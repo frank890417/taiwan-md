@@ -251,8 +251,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "like / awesome",
-    "glossHash": "e2dc6ff2b5a5",
+    "gloss": "great / awesome (厲害 / 讚) vs. powerful (給力)",
+    "glossHash": "4a1fd9c58997",
     "model": "gemma4:12b",
     "notes": "China's 「贊」 = Taiwan's 「讚」 (meaning to praise/great). Taiwan uses the character 「讚」, while China simplified it to 「赞」; it reverts to 「贊」 in Traditional Chinese.",
     "textHash": "156fc8ba9723"
@@ -1053,7 +1053,9 @@
     "fork_cause": "Japanese heritage; Taiwan had direct contact with Japanese food culture during the Japanese colonial period, and 「居酒屋」 (izakaya) became a fixed term.",
     "exceptions": "Taiwan also has 「酒吧」 (bars), but 「居酒屋」 (izakaya) specifically refers to a Japanese-style establishment that serves small dishes.",
     "textHash": "d7702a1fc54b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "izakaya",
+    "glossHash": "e294a250f968"
   },
   "java的類別": {
     "gloss": "Java classes",
@@ -1122,7 +1124,14 @@
   "jiche": {
     "gloss": "motorcycle / scooter / motorbike",
     "glossHash": "07b1c36975b1",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "The number of registered 「機車」(motorcycles) in Taiwan exceeds 14 million, making it one of the regions with the highest motorcycle ownership per thousand people globally. The term 「機車」 reflects the deep connection between Taiwanese society and motorcycles in daily life, and it is also one of the most typical transportation terms preserved from the Japanese legacy. The adjective 「機車」 (e.g., \"他這個人很機車\" - This person is very 'jika' [annoying/difficult]) is a unique semantic expansion in Taiwan, originating from the sense of nuisance that motorcycles (摩托車) cause to pedestrians; this meaning is widely used by the younger generation in Taiwan.",
+    "origin": "The term 「機車」 in Taiwan has two layers of origin: the first is a contraction of \"mechanical vehicles\" from the Japanese rule period, where the Japanese 「機動車」(kidousha) evolved into 「機車」 in Taiwanese colloquial speech, in contrast to the Japanese 「自動車」(jidousha). The second is the underlying Taiwanese (Taiwanese language) layer: the Taiwanese 「機車」(ki-tshia) still refers to bicycles and motorcycles today, with the pronunciation retaining the characteristics of the Japanese loanword. 「摩托車」 is a phonetic translation of the English word \"motor,\" which became the standard translation adopted in China after 1949.",
+    "taiwan_path": "During the Japanese rule period (1895-1945), Taiwan had motorized vehicles, and the Taiwanese colloquial term was 「機車」. After the recovery of the territory, the Mandarin term 「機車」 was retained and solidified. Taiwan is one of the regions with the highest motorcycle density in the world, and many derivative terms such as 「騎機車」 (riding a motorcycle), 「機車族」 (motorcycle tribe), and 「機車行」 (motorcycle shop) exist in abundance. In modern Taiwanese colloquial speech, 「機車」 is also used as an adjective meaning \"troublesome, difficult to deal with, or unreasonable,\" which is a unique Taiwanese semantic evolution not used in China.",
+    "china_path": "After 1949, China adopted Soviet technical standards, and 「摩托車」 became the official name (the Russian мотоциклет also follows the phonetic translation path of the English \"motor\"). After the popularization of electric bicycles in the 2000s, 「電動車」 (electric vehicles) became a new category, and there is a strict distinction between 摩托車 (with engines) and 電動車 (with batteries) in China.",
+    "fork_cause": "The combination of the Japanese loanword base and the divergent linguistic standards developed on both sides of the Taiwan Strait after political division created completely different systems of terminology. Taiwan's 「機車」 retains the Japanese legacy, while China's 「摩托車」 is a direct phonetic translation from English.",
+    "exceptions": "Taiwanese legal documents sometimes use the full name 「機器腳踏車」 (motorized bicycles), but the colloquial term is always 「機車」. The adjectival meaning of 「機車」 (difficult to deal with) exists only in Taiwanese colloquial speech and is not used in formal writing.",
+    "textHash": "1edeee0fd515"
   },
   "jieyun": {
     "gloss": "metro / rapid transit system",
@@ -2299,6 +2308,17 @@
     "fork_cause": "Different naming of parts of the same object (「圈」/「扣」) reflects differences in linguistic habits.",
     "textHash": "142ece792d66"
   },
+  "year_end_party": {
+    "gloss": "year-end company banquet / annual dinner",
+    "glossHash": "d5d5df80a283",
+    "model": "gemma4:12b",
+    "notes": "「尾牙」 (Wěiyá) is a folk culture term unique to Taiwan; it is not used at all in China. Phrases such as 「尾牙抽到大獎」 (winning a big prize at the tail-end party) and 「尾牙秀表演」 (performances at the tail-end party) carry a strong sense of Taiwanese cultural identity.",
+    "origin": "「尾牙」 (Wěiyá) refers to a Taiwanese folk festival; on the 16th day of the 12th lunar month, known as 「尾牙」 (the birthday of the Earth God), employers traditionally hosted banquets for their employees.",
+    "taiwan_path": "Taiwanese business culture retains the term 「尾牙」 (Wěiyá), which currently refers to a year-end party for employees, often featuring lucky draws and performance programs.",
+    "china_path": "China uses the term 「年會」 (Niánhuì, annual meeting), which is typically held before the Lunar New Year and can vary in scale.",
+    "fork_cause": "Taiwan preserves Minnan folk culture (the tradition of the tail-end feast); China has no such folk tradition.",
+    "textHash": "00feb4a25756"
+  },
   "yi-yuan": {
     "gloss": "councillor / city council member",
     "glossHash": "3685ec795bb7",
@@ -2378,7 +2398,14 @@
   "zhe-ji": {
     "gloss": "convolution",
     "glossHash": "813632343c2e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "The divergence of this term exists not only between Taiwan and China, but also within Taiwan: the academic term 「摺積」 and the AI circle's 「卷積」 coexist. This glossary includes the article \"Taiwan's Artificial Intelligence Development and Future Strategies,\" which uses 「卷積神經網路」 (convolutional neural network) as it is the convention in the AI field; however, for topics regarding signal processing, 「摺積」 should be used. Translators should not blindly replace 「卷積」 with 「摺積」.",
+    "origin": "The literal meaning of convolution is to roll up or fold. Taiwan and China each chose a different character for the translation: Taiwan uses 「摺積」 (where 「摺」 means to fold), and China uses 「卷積」 (where 「卷」 means to roll). For the same operation, the two names capture different imagery of the action of \"layering two functions together.\"",
+    "taiwan_path": "Taiwan's fields of signals and systems, communications engineering, and mathematics have long used 「摺積」. The Education Research and Academic and Cultural Information Network (Lecidian) lists convolution as 「摺積」 (physics, acoustics, communications engineering, and mathematics). The \"Cross-Strait Academic Terminology Comparison Table\" lists the mathematical category as 「摺積；疊積；捲積」. Lecture notes for signals and systems at National Taiwan University and digital signal processing materials at Sun Yat-sen University both use 「摺積」. The same Lecidian website lists 「卷積」 under electronic computing and chemistry terms, while the Ocean and Communication Dictionary lists 「捲積」—there were already three ways of writing it within Taiwan, depending on the field.",
+    "china_path": "China uses 「卷期」 as the standard translation, and it is used consistently in mathematics, computer science, and engineering materials. Following the deep learning boom in the 2010s, simplified Chinese materials, framework documents, and online courses flowed in large quantities to Taiwan, making 「卷積神經網路」 (CNN) almost the default notation in Taiwan's AI circle.",
+    "fork_cause": "The split in translation tradition (Taiwan's 「摺積」 and China's 「卷積」) was reshuffled by online platforms in the era of deep learning: Simplified Chinese materials and technical documents became the primary learning materials for Taiwanese engineers, causing 「卷積」 to enter the Taiwanese AI context and run parallel with 「摺積」 which is still used in the signal processing field.",
+    "exceptions": "Taiwanese AI/deep learning texts commonly use 「卷積神經網路」; the fields of signals and systems, communications, and mathematics still use 「摺積」 as the formal term. The meteorological term 「卷積雲」 (cirrocumulus) is a different word and is unrelated to this.",
+    "textHash": "06d8d15e0f13"
   },
   "zhen-tou": {
     "gloss": "Zhentou (Taiwanese ceremonial procession performance)",
@@ -5842,35 +5869,132 @@
   "小費": {
     "notes": "Commonly used in both regions; retained as a record to avoid unnecessary distinction (Zheyu 2026-09-05 standard): China also uses 「小費」 (tip); 「小帳」 is not a standard term in China, and there is no substantial difference.",
     "textHash": "5d825e8b5e4c",
+    "model": "gemma4:12b",
+    "gloss": "tip",
+    "glossHash": "9b8e2621de6e"
+  },
+  "小電驢": {
+    "gloss": "electric bicycle",
+    "glossHash": "66437043542e",
     "model": "gemma4:12b"
   },
   "小鮮肉": {
     "notes": "「奶油小生」(Creamy young heartthrob) was the term used for the same concept in Taiwan during the 1980s and can serve as a generational comparison. Both sides have had discussions regarding the objectification of male appearance in such terms.",
     "origin": "A term that became established in the China entertainment circle around 2014, referring to young and handsome male artists, with the underlying implication of \"using appearance as the primary capital.\" Taiwanese media quickly adopted the term, and it is now commonly seen in entertainment news, making it a highly integrated term. The original terms used in Taiwan were the descriptive 「年輕帥哥」(young handsome guy) and 「奶油小生」(creamy young heartthrob) (used by an earlier generation).",
     "textHash": "00d15ea6383e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "young and handsome men",
+    "glossHash": "9185453082c3"
   },
   "尚比亞": {
     "notes": "The Taiwan and China columns were originally swapped: the Taiwan column contained 「贊比亞」 and the China column contained 「尚比亞」. A literal automated replacement would have replaced the correct Taiwanese usage with the Chinese usage. The Ministry of Foreign Affairs' page for African nations lists 「尚比亞共和國」 (Republic of Zambia); on that same page, 「尚比亞」 appears 3 times, and 「贊比亞」 appears 0 times. The Wikipedia entry for Zambia lists the local translations as 「中國大陸 赞比亚／臺灣 尚比亞」. These have been swapped (identified during the same scan as issue #2025, where reader orlys also reported 「梵穀」).",
     "textHash": "e5dc192fd16e",
+    "model": "gemma4:12b",
+    "gloss": "Zambia",
+    "glossHash": "80a9f95a2d32"
+  },
+  "尬黑": {
+    "gloss": "to smear or expose scandals",
+    "glossHash": "97aca511a8cf",
+    "model": "gemma4:12b"
+  },
+  "尺寸": {
+    "gloss": "size",
+    "glossHash": "374e4b49a461",
+    "model": "gemma4:12b"
+  },
+  "尼日": {
+    "gloss": "Niger",
+    "glossHash": "6dca61c6a213",
+    "model": "gemma4:12b"
+  },
+  "尾端遞迴": {
+    "gloss": "tail recursion",
+    "glossHash": "01708650d6fb",
     "model": "gemma4:12b"
   },
   "尿性": {
     "notes": "Source: caris-events/invade (CC0)",
     "origin": "The term used in China is 「尿性」 (yàoxìng); in Taiwan, the terms 「個性」 (gèxìng) or 「德性」 (déxìng) are used.",
     "textHash": "e7f31c2e3e76",
+    "model": "gemma4:12b",
+    "gloss": "personality / character",
+    "glossHash": "ecac862ffffd"
+  },
+  "尿液常規": {
+    "gloss": "urinalysis",
+    "glossHash": "0d40d5485052",
+    "model": "gemma4:12b"
+  },
+  "局部麻醉": {
+    "gloss": "local anesthesia",
+    "glossHash": "42ed7f2730ec",
+    "model": "gemma4:12b"
+  },
+  "屋齡": {
+    "gloss": "age of the building",
+    "glossHash": "eb8611b27805",
     "model": "gemma4:12b"
   },
   "屏保": {
     "notes": "Source: caris-events/invade (CC0)",
     "origin": "Refers to the 螢幕保護 (screen saver) state that devices such as computers or mobile phones automatically enter after a period of non-use.",
     "textHash": "edd33e155ad1",
+    "model": "gemma4:12b",
+    "gloss": "screen saver",
+    "glossHash": "d2ca3f9e9cbb"
+  },
+  "屏幕文字": {
+    "gloss": "subtitles",
+    "glossHash": "95a29a2beb01",
+    "model": "gemma4:12b"
+  },
+  "屏蔽": {
+    "gloss": "block / hide / shield",
+    "glossHash": "e076ba1c4656",
+    "model": "gemma4:12b"
+  },
+  "展售": {
+    "gloss": "exhibition and sale",
+    "glossHash": "fe2c810b1bb5",
+    "model": "gemma4:12b"
+  },
+  "履歷": {
+    "gloss": "resume",
+    "glossHash": "2967f135b48e",
     "model": "gemma4:12b"
   },
   "山寨": {
     "notes": "Source: caris-events/invade (CC0)",
     "origin": "Originates from Cantonese in China; refers to products that are imitated or counterfeited, which are typically unauthorized or illegal.",
     "textHash": "6343fee2597f",
+    "model": "gemma4:12b",
+    "gloss": "imitation / counterfeit",
+    "glossHash": "86ed9858bb36"
+  },
+  "巡迴醫療": {
+    "gloss": "mobile medical service",
+    "glossHash": "cab2e06b61a7",
+    "model": "gemma4:12b"
+  },
+  "巢狀": {
+    "gloss": "nested",
+    "glossHash": "c5a8eee5cc02",
+    "model": "gemma4:12b"
+  },
+  "工位": {
+    "gloss": "workstation / seat",
+    "glossHash": "676229177afe",
+    "model": "gemma4:12b"
+  },
+  "工作切換": {
+    "gloss": "task switching",
+    "glossHash": "f08292b6a94b",
+    "model": "gemma4:12b"
+  },
+  "工作管理員": {
+    "gloss": "task manager",
+    "glossHash": "9594fae678b3",
     "model": "gemma4:12b"
   },
   "工作群組": {
@@ -8324,7 +8448,10 @@
   "河蟹": {
     "gloss": "censorship / harmony / investigation",
     "glossHash": "223956ab5aa6",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Source: caris-events/invade (CC0)",
+    "origin": "Refers to the early 2000s, when China began using the homophone 「河蟹」(héxiè) for 「和諧 (清查)」 (harmony / screening) for online content, because the latter term was considered a sensitive word at that time.",
+    "textHash": "ca18dde66055"
   },
   "油管": {
     "gloss": "YouTube",
@@ -10364,7 +10491,9 @@
     "notes": "Source: caris-events/invade (CC0)",
     "origin": "A strip-shaped audio equipment typically placed directly below the television. (Taiwan term: 電視音響 / 家庭劇院; China term: 聲霸)",
     "textHash": "998498a2d843",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "home theater (電視音響 / 家庭劇院) vs. Boom3D (聲霸)",
+    "glossHash": "04c4f5f66e1e"
   },
   "職業學校": {
     "gloss": "vocational school",
@@ -10434,7 +10563,9 @@
     "notes": "Netizens on Threads observed that this term 「在台灣也略有使用」(is also used slightly in Taiwan), which belongs to the middle section of the compilation.",
     "origin": "A contraction of 「脫離單身」 (leaving the single life), it is a derivative term from the Bachelor's Day (Double 11) culture in China, and it forms the phrase 「脫貧脫單」 (escaping poverty and escaping singleness) in opposition to 「脫貧」 (escaping poverty). In Taiwan, people describe it descriptively as 「交到男／女朋友」 (getting a boyfriend/girlfriend) or 「終於有對象了」 (finally having a partner); there is no corresponding contracted term, but the economical 「脫單」 (escaping singleness) has already become common among the younger generation in Taiwan and in dating app copy.",
     "textHash": "974c6a003fbe",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "finding a partner (交到對象 / 脫離單身) vs. getting off the market (脫單)",
+    "glossHash": "2be52f85c3b3"
   },
   "腎臟內科": {
     "gloss": "nephrology",
@@ -11968,7 +12099,10 @@
   "踩雷": {
     "gloss": "step on a landmine",
     "glossHash": "76391db008ae",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "F-type synonym/sentiment: This is a term used in Taiwan and is not a typical dialectal variation. The reason it is included is that readers often check if 「踩雷」 is a dialectal term; the answer is: it is already used in Taiwan.",
+    "origin": "The earlier source of the metaphor 「地雷」 (landmine) might be Microsoft's \"Minesweeper\"—released in 1990 with \"Microsoft Entertainment Pack 1\" and becoming a built-in game in Windows 3.1 in 1992. This is a shared childhood memory for Chinese-language computer users on both sides of the Taiwan Strait, predating the internet forum cultures of any specific location. Taiwanese netizens adopted this common metaphor and developed terms like 「地雷店」 (landmine shop), 「地雷片」 (landmine film), and 「踩到地雷」 (stepping on a landmine) (commonly seen on the PTT Gourmet Board in the 2000s) to refer to encountering shops or works that do not live up to their reputations. The Chinese internet also developed a full set of terms including 「踩雷」 (stepping on a landmine), 「避雷」 (avoiding landmines), and 「排雷」 (clearing landmines), which were reinforced by the Xiaohongshu beauty review culture and then flowed back. The usage on both sides is highly similar, serving as an example of parallel development followed by mutual reinforcement, making it difficult to determine a one-way influence.",
+    "textHash": "2f1bc2516525"
   },
   "蹦迪": {
     "gloss": "go to a nightclub",

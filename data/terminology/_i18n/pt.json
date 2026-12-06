@@ -229,7 +229,9 @@
     "fork_cause": "Durante o período de domínio japonês, o Governo Geral promoveu fortemente a construção de 「騎樓」 em Taiwan, tornando-se um elemento arquitetônico emblemático das cidades de Taiwan.",
     "exceptions": "Em algumas regiões de Taiwan, usa-se a expressão coloquial 「亭仔腳」 (em minnanês), especialmente entre a geração mais velha.",
     "textHash": "7e66c2994335",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "Passagem coberta (Taiwan) vs. 廊道 (China)",
+    "glossHash": "d97653f583e3"
   },
   "array": {
     "gloss": "array",
@@ -249,8 +251,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "curtido ou excelente",
-    "glossHash": "e2dc6ff2b5a5",
+    "gloss": "Incrível / Excelente (Taiwan) vs. 給力 (China)",
+    "glossHash": "4a1fd9c58997",
     "model": "gemma4:12b",
     "notes": "O termo chinês 「贊」 é equivalente ao termo taiwanês 「讚」 (com o sentido de elogiar/ser excelente). Taiwan utiliza o caractere 「讚」, enquanto na China ele foi simplificado para 「赞」 e revertido para 「贊」 na versão tradicional.",
     "textHash": "156fc8ba9723"
@@ -917,7 +919,12 @@
   "grassroots": {
     "gloss": "base popular / plebeu",
     "glossHash": "34344f1db5f6",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "O termo chinês 「草根」 (cauderno/base) refere-se a 「基層」 (base/nível básico) e 「平民」 (plebeus/pessoas comuns); Taiwan usa menos 「草根」 como um adjetivo.",
+    "taiwan_path": "Taiwan usa 「基層」, 「平民」 e 「庶民」 (plebeus); 「草根」 aparece apenas ocasionalmente em contextos políticos (como em 「草根運動」).",
+    "china_path": "Em China, 「草根」 é de altíssima frequência: 「草根明星」 (estrela de base), 「草根文化」 (cultura de base), 「草根創業」 (empreendedorismo de base).",
+    "fork_cause": "O termo em inglês grassroots foi amplamente popularizado no cotidiano em China, enquanto em Taiwan é usado apenas em contextos específicos.",
+    "textHash": "c0eacfd750f1"
   },
   "grind-practice": {
     "gloss": "resolver exercícios de exames",
@@ -1176,7 +1183,14 @@
   "jiche": {
     "gloss": "motorcycle / scooter",
     "glossHash": "07b1c36975b1",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "O número de registros de 「機車」 em Taiwan ultrapassa 14 milhões, sendo uma das regiões com maior taxa de posse de motocicletas por mil habitantes no mundo. O termo 「機車」 reflete a profunda conexão da vida cotidiana da sociedade de Taiwan com as motocicletas, sendo também um dos termos de transporte mais típicos que preservam o legado do japonês. O adjetivo 「機車」 (ex: 「他這個人很機車」) é uma expansão semântica exclusiva de Taiwan, originada da sensação de distúrbio que as motocicletas (機車/摩托車) causam aos pedestres; este sentido é amplamente utilizado pela geração jovem em Taiwan.",
+    "origin": "O termo 「機車」 em Taiwan possui dois níveis de origem: o primeiro é a abreviação de 「機械車輛」 (veículos mecânicos) do período de domínio japonês, onde o termo japonês 「機動車」 (kidousha) evoluiu para 「機車」 no dialeto local, em oposição ao japonês 「自動車」 (jidousha). O segundo é a camada do dialeto taiwanês: o termo taiwanês 「機車」 (ki-tshia) ainda se refere a bicicletas com pedal ou motocicletas até hoje, mantendo as características fonéticas do empréstimo do japonês. Já 「摩托車」 é uma transliteração fonética do inglês \"motor\", sendo a tradução padrão adotada pela China após 1949.",
+    "taiwan_path": "Durante o período de domínio japonês (1895-1945), já existiam veículos motorizados em Taiwan, chamados no dialeto taiwanês de 「機車」. Após a recuperação do território, o termo 「機車」 no idioma nacional foi mantido e consolidado. Taiwan é uma das regiões com maior densidade de motocicletas no mundo, com a existência de diversos termos derivados como 「騎機車」, 「機車族」 e 「機車行」. No dialeto taiwanês moderno, 「機車」 também é usado como adjetivo para descrever algo como \"problemático, difícil de lidar ou irracional\", sendo uma evolução semântica única de Taiwan; tal uso não existe na China.",
+    "china_path": "Após 1949, a China adotou padrões técnicos soviéticos, e 「摩托車」 tornou-se o nome oficial (o termo russo мотоциклет também segue a rota de transliteração fonética do inglês \"motor\"). Com a popularização de bicicletas elétricas na década de 2000, 「電動車」 tornou-se uma categoria emergente, e há uma distinção rigorosa entre 摩托車 (com motor) e 電動車 (a bateria) na China.",
+    "fork_cause": "A combinação da base de empréstimos do japonês com as normas linguísticas desenvolvidas separadamente por ambos os lados após a divisão política criou sistemas de vocabulário completamente diferentes. O termo 「機車」 em Taiwan preserva o legado japonês, enquanto 「摩托車」 na China é uma transliteração direta do inglês.",
+    "exceptions": "Documentos legais em Taiwan às vezes utilizam 「機器腳踏車」 (nome completo), mas no dialeto coloquial utiliza-se sempre 「機車」. O sentido adjetivo de 「機車」 (difícil de lidar) existe apenas no dialeto coloquial de Taiwan e não é utilizado em textos formais.",
+    "textHash": "1edeee0fd515"
   },
   "jieyun": {
     "gloss": "metrô ou sistema de transporte rápido",
@@ -1714,7 +1728,9 @@
     "china_path": "O termo 「項目」 em China é aplicado amplamente, cobrindo projetos de engenharia, projetos de pesquisa, projetos imobiliários e trabalhos de projeto de estudantes, sendo uma palavra de uso geral.",
     "fork_cause": "Taiwan preservou o sentido original restrito de 「項目」 (opção/categoria), enquanto China expandiu o termo para uma tradução unificada de project.",
     "textHash": "e19a5f8aedb5",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "projeto",
+    "glossHash": "d422d0ea4101"
   },
   "puppet_theater": {
     "gloss": "teatro de luvas (Budaixi)",
@@ -2322,7 +2338,13 @@
   "xing-dong-zhi-fu": {
     "gloss": "pagamento móvel",
     "glossHash": "b93ac1b33ca0",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "O ecossistema de 「行動支付」 (pagamento móvel) em Taiwan é diversificado, mas fragmentado, formando um contraste nítido com a estrutura de duopólio do Alipay e WeChat Pay na China, o que também reflete o ambiente de concorrência aberta do mercado financeiro de Taiwan.",
+    "origin": "Taiwan chama de 「行動支付」 (pagamento realizado por dispositivos móveis), enquanto a China chama de 「移動支付」 (pagamento por dispositivos móveis); ambos se referem ao mesmo conceito tecnológico, refletindo a diferença de vocabulário entre 「行動 vs 移動」.",
+    "taiwan_path": "O 「行動支付」 de Taiwan tem como principais plataformas o Line Pay, JK Pay e Apple Pay; o governo promove o plano 「行動支付100萬店家」 (1 milhão de lojas com pagamento móvel). A taxa de penetração do 「行動支付」 em Taiwan continua a subir, mas ainda é inferior à da China.",
+    "china_path": "O 「移動支付」 da China é dominado absolutamente pelo Alipay e WeChat Pay, com taxas de penetração e frequência de uso entre as maiores do mundo; o pagamento em dinheiro quase desapareceu nas cidades da China.",
+    "fork_cause": "A diferença de nomenclatura entre 「行動 vs 移動」 se estende ao campo da tecnologia de pagamentos, onde Taiwan e a China apresentam diferenças significativas em seus ecossistemas de 「行動支付」.",
+    "textHash": "51b928597538"
   },
   "xiu-xian": {
     "gloss": "emenda constitucional",
@@ -2470,7 +2492,9 @@
     "china_path": "Devido ao fato de o termo 「小姐」 ter associações negativas em algumas regiões, a China passou a usar 「小姐姐」 ou 「美女」 como formas de tratamento cotidiano, especialmente na internet e entre o público jovem.",
     "fork_cause": "A evolução da percepção do termo 「小姐」 difere entre as sociedades de Taiwan e da China, levando a China a derivar 「小姐姐」 como um termo substituto seguro.",
     "textHash": "41637c6060f3",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "senhorita",
+    "glossHash": "b07658de41db"
   },
   "youpan": {
     "gloss": "pen drive",
@@ -5858,33 +5882,133 @@
     "origin": "Medidas de restrição de contas ou conteúdos em plataformas online. Taiwan usa 「封鎖」 (bloqueio), China usa 「封禁」 (uma combinação de proibição + bloqueio).",
     "textHash": "cc2c01c720b8"
   },
+  "專屬授權": {
+    "gloss": "licença exclusiva",
+    "glossHash": "7d034cc18d7d",
+    "model": "gemma4:12b"
+  },
+  "專案管理": {
+    "gloss": "gestão de projeto",
+    "glossHash": "981e497edaea",
+    "model": "gemma4:12b"
+  },
+  "專業科目": {
+    "gloss": "disciplina especializada",
+    "glossHash": "3cd5272f8469",
+    "model": "gemma4:12b"
+  },
+  "專科生": {
+    "gloss": "estudante de curso técnico",
+    "glossHash": "1b7a6e90e7d5",
+    "model": "gemma4:12b"
+  },
+  "尋呼": {
+    "gloss": "pager",
+    "glossHash": "0c37f8c542ec",
+    "model": "gemma4:12b"
+  },
+  "尋思": {
+    "gloss": "pensar ou refletir",
+    "glossHash": "9160f54d780c",
+    "model": "gemma4:12b"
+  },
+  "尋找": {
+    "gloss": "buscar ou procurar",
+    "glossHash": "7c64fac5a7a2",
+    "model": "gemma4:12b"
+  },
+  "尋軌": {
+    "gloss": "rastreamento de trilhos",
+    "glossHash": "593267f69fda",
+    "model": "gemma4:12b"
+  },
   "對接": {
     "notes": "Já é amplamente utilizado no setor de tecnologia e no ecossistema de startups em Taiwan, sendo um dos termos de jargão profissional com maior penetração.",
     "origin": "Originalmente era um termo aeroespacial (acoplamento de naves espaciais), mas no contexto de trabalho em China, tornou-se um verbo de uso geral para 'estabelecer contato de cooperação entre duas unidades': 「對接需求」(demanda de acoplamento), 「對接窗口」(janela de acoplamento), 「跟客戶對接」(fazer o acoplamento com o cliente). No ambiente de trabalho em Taiwan, costuma-se usar 「接洽」(contato) ou 「聯繫」(contato); no setor público, utiliza-se 「對口單位」(unidade de contato correspondente); e engenheiros utilizam 「串接」 (interconexão/integração de sistemas). O volume de buscas por este termo por leitores de Taiwan em motores de busca continua a subir, indicando que a penetração no ambiente de trabalho está realmente ocorrendo.",
     "textHash": "4e6bc5ded7bf",
+    "model": "gemma4:12b",
+    "gloss": "contato, interface ou conexão",
+    "glossHash": "2a2e9a8c72ea"
+  },
+  "對映": {
+    "gloss": "mapeamento",
+    "glossHash": "5d26b0b80fba",
+    "model": "gemma4:12b"
+  },
+  "對話方塊": {
+    "gloss": "caixa de diálogo",
+    "glossHash": "e5f1ba721aef",
+    "model": "gemma4:12b"
+  },
+  "對講機": {
+    "gloss": "walkie-talkie",
+    "glossHash": "48b2a6b541ab",
+    "model": "gemma4:12b"
+  },
+  "導師": {
+    "gloss": "mentor ou instrutor",
+    "glossHash": "56e0de74fca5",
+    "model": "gemma4:12b"
+  },
+  "導彈": {
+    "gloss": "míssil",
+    "glossHash": "ffa86bbc7d50",
+    "model": "gemma4:12b"
+  },
+  "導火線": {
+    "gloss": "pavio",
+    "glossHash": "6436bc1fdb0e",
     "model": "gemma4:12b"
   },
   "導航": {
     "notes": "navegar",
     "textHash": "1af5ccebe3e3",
+    "model": "gemma4:12b",
+    "gloss": "navegação",
+    "glossHash": "bccfe478ba13"
+  },
+  "導覽列": {
+    "gloss": "barra de navegação",
+    "glossHash": "b1eaba7d6e04",
     "model": "gemma4:12b"
   },
   "小姊姊": {
     "notes": "Fonte: caris-events/invade (CC0)",
     "origin": "Uma mulher bonita, atraente e com corpo esbelto.",
     "textHash": "39d39e15c6ab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "mulher bonita",
+    "glossHash": "c4a49641d2c3"
   },
   "小巴士": {
     "china_path": "Termo usado na China",
     "textHash": "e8fe7118d612",
+    "model": "gemma4:12b",
+    "gloss": "microônibus",
+    "glossHash": "079fcf69e3ba"
+  },
+  "小皇帝": {
+    "gloss": "filha única",
+    "glossHash": "0ade4d928d5b",
+    "model": "gemma4:12b"
+  },
+  "小筆電": {
+    "gloss": "notebook pequeno",
+    "glossHash": "1fdd81f9b764",
+    "model": "gemma4:12b"
+  },
+  "小耳朵": {
+    "gloss": "informante",
+    "glossHash": "0321e2c18d5b",
     "model": "gemma4:12b"
   },
   "小號": {
     "notes": "Fonte: caris-events/invade (CC0)",
     "origin": "Uma conta alternativa criada na internet, 「分身帳號」 (conta alternativa), usada para evitar que outras pessoas reconheçam a própria identidade. Em China, o termo usado é 「小號」 (conta secundária).",
     "textHash": "2363d7232765",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "conta secundária",
+    "glossHash": "791d856afe75"
   },
   "小費": {
     "gloss": "gorjeta",

@@ -56,12 +56,28 @@ BANNED = {
     "de": [r"Festlandchina", r"Chinesisch Taipeh"],
     "pt": [r"China continental", r"Taipé Chinês"],
     "ru": [r"материков\w* Кита", r"Китайский Тайбэй"],
-    "ja": [r"中国大陸", r"チャイニーズタイペイ", r"中華台北"],
-    "ko": [r"중국 본토", r"차이니스 타이베이"],
-    "vi": [r"Trung Quốc đại lục", r"Đài Bắc Trung Hoa"],
+    "ja": [r"中国大陸", r"大陸", r"チャイニーズタイペイ", r"中華台北"],
+    "ko": [r"중국 본토", r"대륙", r"차이니스 타이베이"],
+    "vi": [r"đại lục", r"Đài Bắc Trung Hoa"],
     "id": [r"Tiongkok daratan", r"China daratan", r"Taipei Tionghoa"],
     "hi": [r"मुख्य भूमि चीन"],
     "ar": [r"الصين القارية", r"تايبيه الصينية", r"تايوان الصينية"],
+}
+
+# 各語言怎麼寫「中國」「台灣」。2026-12-06 第一輪把提示寫成 call the PRC "China"，
+# 模型在韓、越、日、俄、阿、法文裡照字面留下英文 China／Taiwan（越南文 170 筆），
+# 所以提示直接給在地寫法，閘門擋下留著英文名稱的譯文。
+NATIVE = {
+    "en": ("China", "Taiwan"), "ja": ("中国", "台湾"), "ko": ("중국", "대만"),
+    "es": ("China", "Taiwán"), "fr": ("la Chine", "Taïwan"), "de": ("China", "Taiwan"),
+    "vi": ("Trung Quốc", "Đài Loan"), "id": ("Tiongkok", "Taiwan"), "pt": ("China", "Taiwan"),
+    "hi": ("चीन", "ताइवान"), "ru": ("Китай", "Тайвань"), "ar": ("الصين", "تايوان"),
+}
+# 這些語言的譯文裡不該出現英文拼法（es 的 China 是正確拼法，但 Taiwan 要寫 Taiwán）
+LITERAL_FORBID = {
+    "ja": ["China", "Taiwan"], "ko": ["China", "Taiwan"], "vi": ["China", "Taiwan"],
+    "ru": ["China", "Taiwan"], "ar": ["China", "Taiwan"], "hi": ["China", "Taiwan"],
+    "fr": ["China", "Taiwan"], "es": ["Taiwan"],
 }
 
 CJK = re.compile(r"[一-鿿]")
@@ -122,7 +138,7 @@ def chat(prompt: str, *, url: str, model: str, timeout: int = 300) -> str:
 
 
 RULES = """Rules (Taiwan.md editorial, non-negotiable):
-- Write from Taiwan's perspective. Call the People's Republic of China simply "China" (or "the PRC" when precision matters), in {lang_name}.
+- Write from Taiwan's perspective. In {lang_name}, write China as "{cn}" and Taiwan as "{tw}". Never leave the English words "China" or "Taiwan" in the text unless that is the normal {lang_name} spelling.
 - NEVER use: "mainland China", "the mainland", "Chinese Taipei", "Taiwan, Province of China", "reunification", or their {lang_name} equivalents.
 - Keep every Chinese word or phrase that is being discussed (anything inside 「」 or matching the Taiwan/China terms) EXACTLY as written in Chinese characters. You may add a short gloss in parentheses after it.
 - Translate faithfully and completely. Do not summarize, do not add facts, do not add opinions.
@@ -138,7 +154,7 @@ def gloss_prompt(batch: list[dict], lang: str) -> str:
         f"Be specific to this exact term, not its category: 128位元 → '128 bits' (not 'a unit of binary data'); "
         f"捷運 → 'metro / rapid transit system'. Do not repeat the Chinese terms in the gloss. "
         f"Use english_hint when given.\n\n"
-        + RULES.format(lang_name=LANG_NAMES[lang])
+        + RULES.format(lang_name=LANG_NAMES[lang], cn=NATIVE[lang][0], tw=NATIVE[lang][1])
         + "\n\nReturn ONLY a JSON object mapping each id to its gloss string.\n\nItems:\n"
         + json.dumps(items, ensure_ascii=False)
     )
@@ -150,7 +166,7 @@ def text_prompt(t: dict, lang: str) -> str:
         f"You are translating explanations from a Taiwanese glossary that compares how Taiwan and China say the same thing.\n"
         f"Taiwan term: {t['taiwan']}\nChina term: {t['china']}\n\n"
         f"Translate every field below from Traditional Chinese into {LANG_NAMES[lang]}.\n\n"
-        + RULES.format(lang_name=LANG_NAMES[lang])
+        + RULES.format(lang_name=LANG_NAMES[lang], cn=NATIVE[lang][0], tw=NATIVE[lang][1])
         + "\n\nReturn ONLY a JSON object with exactly the same keys.\n\n"
         + json.dumps(src, ensure_ascii=False)
     )
@@ -169,9 +185,15 @@ def term_tokens(t: dict) -> list[str]:
 def gate_text(lang: str, src: str, out: str, tokens: list[str]) -> str | None:
     if src and not out.strip():
         return "empty"
+    # 引號內是被討論的中文原詞或原文引述，不算譯文用詞
+    unquoted = re.sub(r"「[^」]*」", "", out).replace("Taiwan.md", "")
     for pat in BANNED["*"] + BANNED.get(lang, []):
-        if re.search(pat, out, flags=re.I):
+        if re.search(pat, unquoted, flags=re.I):
             return f"banned:{pat}"
+    for word in LITERAL_FORBID.get(lang, []):
+        # 不能用 \b：韓文、日文緊接在後時（China는），Unicode 把它們也當字母，邊界不成立
+        if re.search(rf"(?<![A-Za-z]){word}(?![A-Za-z])", unquoted):
+            return f"english-name:{word}"
     for tok in tokens:
         if tok in src and tok not in out:
             return f"lost-term:{tok}"
@@ -184,6 +206,29 @@ def gate_text(lang: str, src: str, out: str, tokens: list[str]) -> str | None:
         if rest and cjk > max(6, 0.25 * len(rest)):
             return f"untranslated-cjk:{cjk}/{len(rest)}"
     return None
+
+
+def revalidate(lang: str, terms: list[dict], out_dir: str) -> dict:
+    """用目前的閘門重驗已存的譯文，不合格的拿掉，下次跑會重翻。"""
+    path = Path(out_dir) / f"{lang}.json"
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    by_id = {t["id"]: t for t in terms}
+    st = {"gloss_dropped": 0, "text_dropped": 0}
+    for i, e in data.items():
+        t = by_id.get(i)
+        if e.get("gloss") and gate_text(lang, "x", e["gloss"], []):
+            e.pop("gloss", None); e.pop("glossHash", None); st["gloss_dropped"] += 1
+        if t and e.get("textHash"):
+            tokens = term_tokens(t)
+            bad = next((k for k in TEXT_FIELDS if e.get(k) and gate_text(lang, t["text"][k], e[k], tokens)), None)
+            if bad:
+                for k in TEXT_FIELDS:
+                    e.pop(k, None)
+                e.pop("textHash", None); st["text_dropped"] += 1
+    save(path, {k: v for k, v in data.items() if any(kk not in ("model",) for kk in v)})
+    return st
 
 
 def parse_json(s: str) -> dict:
@@ -273,8 +318,15 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=0, help="max entries per phase (testing)")
     ap.add_argument("--batch", type=int, default=25, help="glosses per request")
     ap.add_argument("--dry-run", action="store_true", help="translate but do not write files")
+    ap.add_argument("--revalidate", action="store_true", help="re-run gates on stored translations and drop failures (no model calls)")
     ap.add_argument("--out-dir", default=str(OUT_DIR))
     args = ap.parse_args()
+
+    if args.revalidate:
+        terms = load_terms()
+        for lang in [l.strip() for l in args.lang.split(",") if l.strip()]:
+            print(f"[{lang}] revalidate {revalidate(lang, terms, args.out_dir)}", flush=True)
+        return 0
 
     url = os.environ.get("OLLAMA_API_URL")
     model = os.environ.get("OLLAMA_MODEL")
