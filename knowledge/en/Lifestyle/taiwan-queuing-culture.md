@@ -1,16 +1,16 @@
 ---
-title: "Taiwan's Queuing: From Imposed Order to Collectively Maintained Fairness"
-description: 'In 1979, Taipei City once enshrined queuing into urban governance; queues on MRT platforms, restaurant number-calling systems, and lines before popular food stalls later transformed this bodily discipline into the fair language of everyday service. Queuing may seem like a waste of time, yet it allows strangers to share a visible set of rules.'
+title: 'Queuing in Taiwan: From Enforced Order to Mutually Upheld Fairness'
+description: "In January 1979, then-Taipei Mayor Lee Teng-hui proposed the 'Queuing Movement,' integrating first-come-first-served principles and civic literacy into urban governance. After the opening of the MRT Wuzhou Line in 1996, platform markings and the 'exit before entry' rule transformed this physical discipline into a daily commuting ritual, while calling machines turned physical lines into traceable numbers. From restaurant waiting lists and polling station corridors to long queues for contract renewals in front of telecom stores, queuing may seem like a waste of time, but it allows strangers to share a visible set of rules; once something the government taught the people to do, it has now become the yardstick by which the people measure whether a system is fair."
 date: 2026-08-15
 category: 'Lifestyle'
 tags:
   [
-    'lifestyle',
-    'queuing',
+    'Life',
+    'Queuing',
     'MRT',
-    'urban governance',
-    'public etiquette',
-    'consumer culture',
+    'Urban Governance',
+    'Public Etiquette',
+    'Consumer Culture',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Main_Station_platfo
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/排隊.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:4be9409cec6c3551'
 sourceBodyHash: 'sha256:34547022abab25ff'
-translatedAt: '2026-11-07T01:13:57.158303+00:00'
+translatedAt: '2026-12-06T00:20:49.661238+00:00'
 ---
 
 # Taiwan Queuing: From Imposed Order to Collectively Maintained Fairness
