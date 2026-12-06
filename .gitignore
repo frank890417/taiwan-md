@@ -250,3 +250,6 @@ docs/brand/source/.cache/
 # 分片建置的暫存（scripts/core/build-sharded.mjs）
 .shards/
 .shards-summary.json
+
+# 用語庫翻譯腳本的失敗紀錄（本機用，重跑會再試）
+data/terminology/_i18n/_failures.tsv
