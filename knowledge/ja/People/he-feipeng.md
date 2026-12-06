@@ -1,19 +1,20 @@
 ---
 title: '何飛鵬'
-description: '市場より8年先行し、7年連続で赤字を計上した後、台湾最大の出版グループを創設したメディア関係者。'
+description: '台湾のメディア関係者であり、出版経営者です。1987年に『商業周刊』を創刊しましたが、最初の7年間は毎年数千万元規模の赤字が続きました。その後、自ら経営権を手放すことで雑誌を再生させ、台湾で発行部数最大の経済週刊誌へと成長させました。彼が設立した城邦メディアグループは2007年に痞客邦を買収し、毎年利益の2割をデジタル分野への挑戦に投入しました。8年後に黒字転換を果たしたその歩みは、紙媒体がデジタル化の波の中で生き残るための縮図といえます。2020年には金鼎奨特別貢献賞を受賞しました。'
 date: 2026-03-26
-subcategory: '數位與媒體'
+category: 'People'
 tags: ['城邦メディア', '出版業', 'デジタルトランスフォーメーション', '自慢']
-lastVerified: 2026-03-26
-lastHumanReview: false
-translatedFrom: 'People/何飛鵬.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:c6c5b08befa8584a'
-sourceBodyHash: 'sha256:65be42b8cac6c9ca'
-translatedAt: '2026-05-16T22:19:52+00:00'
-category: People
+subcategory: '數位與媒體'
 author: 'Taiwan.md'
 featured: false
+lastVerified: 2026-03-26
+lastHumanReview: false
+curation: 'incubating'
+translatedFrom: 'People/何飛鵬.md'
+sourceCommitSha: 'c481d14f88'
+sourceContentHash: 'sha256:c6c5b08befa8584a'
+sourceBodyHash: 'sha256:65be42b8cac6c9ca'
+translatedAt: '2026-12-06T08:14:58.807346+00:00'
 ---
 
 > **30秒概覧：** 1987年、何飛鵬は商業周刊（中文のみ）を創刊し、創刊から7年間は毎年数千万台湾ドルの赤字を計上しました。現在、彼が創設した城邦媒體集團（中文のみ）は台湾最大の出版王国であるだけでなく、デジタルトランスフォーメーションの波の中で生き残った数少ない伝統メディアです。彼の経歴は、台湾の紙メディアがデジタル化の衝撃に直面した際のサバイバル史そのものです。
