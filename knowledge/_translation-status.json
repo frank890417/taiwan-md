@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T02:44:08+08:00",
-    "zhCommitHead": "b40002a80d",
+    "lastUpdated": "2026-12-07T02:54:11+08:00",
+    "zhCommitHead": "8a533c8d6b",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1211,
-        "fresh": 1188,
+        "fresh": 1189,
         "stale": 9,
         "metadata_stale": 7,
-        "missing": 7,
+        "missing": 6,
         "orphan": 0
       },
       "id": {
@@ -1220,8 +1220,8 @@
           "sourceContentHash": "sha256:5ffbb5b925e1997f",
           "sourceBodyHash": "sha256:cda00c8983ea5b23",
           "translatedAt": "2026-12-06T17:04:09.742370+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "8a533c8d",
+          "translationLastModified": "2026-12-07T02:44:08+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 59353,
@@ -81203,7 +81203,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Society/taiwan-fact-checking-ecosystem.md",
+          "translatedFrom": "Society/台灣的事實查核生態.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:59ac9b88fba11ba7",
+          "sourceBodyHash": "sha256:fee35c3e948e958c",
+          "translatedAt": "2026-12-06T18:44:33.676293+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 52,
+          "bytes": 65894,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Society/taiwan-fact-checking-ecosystem.md",
@@ -109759,8 +109772,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-06T21:29:10+08:00",
-          "translationLastCommit": "db424f89",
-          "translationLastModified": "2026-12-06T14:22:52+08:00",
+          "translationLastCommit": "8a533c8d",
+          "translationLastModified": "2026-12-07T02:44:08+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 25069,
@@ -172109,8 +172122,8 @@
           "sourceContentHash": "sha256:84fedf7e71c858f7",
           "sourceBodyHash": "sha256:11af51a72bee452a",
           "translatedAt": "2026-12-06T18:12:13.035050+00:00",
-          "translationLastCommit": "2fb49151",
-          "translationLastModified": "2026-09-11T04:29:14+08:00",
+          "translationLastCommit": "8a533c8d",
+          "translationLastModified": "2026-12-07T02:44:08+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 40456,
