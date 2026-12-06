@@ -1,0 +1,144 @@
+---
+/**
+ * travel-chapter.template.astro — /travel/<章>/ 四個章節頁共用。
+ * 傳 chapter prop：entry、getting-around、money-and-phone、when-to-go。
+ * 散文與事實來源同 travel.template.astro；章節檔不存在時顯示「這一章還在寫」。
+ */
+import '../styles/budget.css';
+import '../styles/travel.css';
+import '../styles/topics-foundation.css';
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import TopicNav from '../components/topics/TopicNav.astro';
+import TopicCrossLinks from '../components/topics/TopicCrossLinks.astro';
+import TravelStale from '../components/travel/TravelStale.astro';
+import { getLangFromUrl } from '../i18n/utils';
+import {
+  getTopic,
+  isTopicTranslated,
+  localizePath,
+  pickText,
+} from '../utils/topics/registry';
+import { renderArticleHtml } from '../utils/article-render';
+import { renderTravelHtml } from '../utils/travel/facts';
+import { getChapterMd } from '../utils/travel/chapters';
+import {
+  useTravelT,
+  TRAVEL_CHAPTERS,
+  type TravelChapter,
+} from '../i18n/travel';
+
+export interface Props {
+  chapter: TravelChapter;
+}
+const { chapter } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const t = useTravelT(lang);
+const topic = getTopic('travel')!;
+const zhPage = lang === 'zh-TW';
+const fbLang = zhPage ? undefined : 'en';
+const fbDir = !zhPage && lang !== 'en' ? 'ltr' : undefined;
+
+const sp = topic.subpages.find((s) => s.path === `/travel/${chapter}/`)!;
+const title = pickText(sp.title, lang);
+const md = getChapterMd(lang, chapter);
+const rendered = md
+  ? renderTravelHtml(renderArticleHtml(title, md, lang).fullHtml, lang)
+  : null;
+const oldest = rendered?.oldestVerified ?? null;
+
+const others = TRAVEL_CHAPTERS.filter((c) => c !== chapter).map((c) => {
+  const s = topic.subpages.find((x) => x.path === `/travel/${c}/`)!;
+  return { href: localizePath(s.path, lang), title: pickText(s.title, lang) };
+});
+const homeHref = localizePath(topic.path, lang);
+const homeName = pickText(topic.title, lang);
+const origin = Astro.site ? Astro.site.origin : 'https://taiwan.md';
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: t('bc.home'),
+      item: origin + (zhPage ? '/' : `/${lang}/`),
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: homeName,
+      item: origin + homeHref,
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: title,
+      item: origin + localizePath(sp.path, lang),
+    },
+  ],
+};
+---
+
+<Layout
+  lang={lang}
+  title={title}
+  description={t(`chapter.${chapter}.blurb`)}
+  readerSettings={true}
+  noindex={!isTopicTranslated(getTopic('travel'), lang)}
+>
+  <main
+    class="budget-page travel-page tf-surface min-h-screen"
+    lang={fbLang}
+    dir={fbDir}
+  >
+    <nav class="tv-crumb" aria-label="breadcrumb">
+      <a href={homeHref}>← {homeName}</a>
+    </nav>
+    <PageHero
+      eyebrow={homeName}
+      title={title}
+      titleSize="clamp"
+      containerWidth="wide"
+    />
+    <TopicNav lang={lang} topic="travel" />
+    <div class="bp-wrap">
+      {
+        oldest && (
+          <p class="tv-checked">{t('checked.line', { date: oldest })}</p>
+        )
+      }
+    </div>
+
+    <section class="bp-section" id="body">
+      <div class="bp-wrap">
+        {
+          rendered ? (
+            <div class="bp-prose tv-prose" set:html={rendered.html} />
+          ) : (
+            <p class="tv-pending">{t('chapter.pending')}</p>
+          )
+        }
+      </div>
+    </section>
+
+    <section class="bp-section" id="more">
+      <div class="bp-wrap">
+        <p class="tv-back"><a href={homeHref}>← {t('foot.back')}</a></p>
+        <h2 class="bp-h3">{t('foot.other')}</h2>
+        <ul class="tv-others">
+          {
+            others.map((o) => (
+              <li>
+                <a href={o.href}>{o.title}</a>
+              </li>
+            ))
+          }
+        </ul>
+        <TopicCrossLinks lang={lang} currentId="travel" />
+      </div>
+    </section>
+  </main>
+  <TravelStale msg={t('stale.msg')} />
+  <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
+</Layout>

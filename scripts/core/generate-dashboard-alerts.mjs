@@ -435,6 +435,40 @@ try {
   // python 不可用或 JSON 壞掉不擋 prebuild；data-hub-check.py 直接跑會印出原因
 }
 
+// ── 12b. 旅遊手冊事實過期或結構壞（/travel/ 的規定會變，每條標了 cadence 與 verifiedAt）。
+// 期限的算法全在 travel-fact-check.py，這裡只轉發；沒有資料或全正常不產警報。
+try {
+  const tv = JSON.parse(
+    execSync('python3 scripts/tools/travel-fact-check.py --json', {
+      encoding: 'utf8',
+      timeout: 30_000,
+    }),
+  );
+  const tvStale = [...(tv.stale || [])].sort((a, b) => b.ageDays - a.ageDays);
+  const tvErrors = tv.errors || [];
+  if (tvStale.length || tvErrors.length) {
+    const parts = [];
+    if (tvStale.length) {
+      const shown = tvStale
+        .slice(0, 5)
+        .map((s) => `${s.id}（已 ${s.ageDays} 天）`)
+        .join('、');
+      parts.push(
+        `${tvStale.length}/${tv.facts} 條規定逾期未重驗：${shown}${tvStale.length > 5 ? ' 等' : ''}`,
+      );
+    }
+    if (tvErrors.length) parts.push(`結構錯誤 ${tvErrors.length} 處`);
+    addAlert(
+      'travel-facts-stale',
+      'yellow',
+      `旅遊手冊 ${parts.join('；')} — 照官方原頁重驗，改 src/data/travel/；python3 scripts/tools/travel-fact-check.py --stale / --probe`,
+      'travel-fact-check.py × src/data/travel/',
+    );
+  }
+} catch {
+  // python 不可用或 JSON 壞掉不擋 prebuild；travel-fact-check.py 直接跑會印出原因
+}
+
 // ── 13. 對外通道的憑證（週頻才用到的 key 需要日頻心跳，2026-11-29 self-evolve）。
 // Resend 那把 key 只有週報會用；週班停四週，它壞了多久沒人知道，直到寄信那一步
 // 才撞到。這裡每次 prebuild 轉發 outbound-channel-check.py 的讀數：服務明確拒絕

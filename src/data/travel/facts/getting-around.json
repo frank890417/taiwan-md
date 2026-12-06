@@ -1,0 +1,587 @@
+{
+  "chapter": "getting-around",
+  "facts": [
+    {
+      "id": "getting-around.metro-taipei.contactless-card",
+      "claim": {
+        "zh": "臺北捷運閘門可直接感應 Visa、Mastercard、JCB、銀聯、大來、發現卡等信用卡，也可用 Apple Pay、Google Pay、Samsung Pay，不必先買儲值卡。",
+        "en": "Taipei Metro gates accept contactless Visa, Mastercard, JCB, UnionPay, Diners Club and Discover cards, plus Apple Pay, Google Pay and Samsung Pay, so a visitor does not need to buy a stored-value card first."
+      },
+      "short": {
+        "zh": "信用卡直接感應過閘",
+        "en": "tap a contactless card at the gate"
+      },
+      "sourceUrl": "https://www.metro.taipei/cp.aspx?n=CEF54168B23F73B4",
+      "sourceName": {
+        "zh": "臺北大眾捷運股份有限公司",
+        "en": "Taipei Rapid Transit Corporation"
+      },
+      "sourceAnchor": "可持Visa、Mastercard、JCB、銀聯卡、大來卡、發現卡等信用卡直接於",
+      "pageUpdated": "2026-10-20",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "頁面標 115-10-20。進出站是否須同一張卡，北捷頁未見逐字，不寫。新聞曾稱 2026-01 試營運限台新，已被此頁取代。"
+    },
+    {
+      "id": "getting-around.metro-taipei.stored-value",
+      "claim": {
+        "zh": "臺北捷運承認悠遊卡、一卡通、愛金卡三種儲值卡。",
+        "en": "Taipei Metro accepts three stored-value cards: EasyCard, iPASS and icash."
+      },
+      "sourceUrl": "https://www.metro.taipei/cp.aspx?n=CEF54168B23F73B4",
+      "sourceName": {
+        "zh": "臺北大眾捷運股份有限公司",
+        "en": "Taipei Rapid Transit Corporation"
+      },
+      "sourceAnchor": "包含悠遊卡、一卡通、愛金卡等3種儲值卡",
+      "pageUpdated": "2026-10-20",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "getting-around.kaohsiung-metro.contactless-card",
+      "claim": {
+        "zh": "高雄捷運可用 Visa、Mastercard、JCB 感應式信用卡，以及銀聯閃付與美國運通感應式信用卡進站，車資按單程票價計算。",
+        "en": "Kaohsiung Metro accepts contactless Visa, Mastercard and JCB credit cards, plus UnionPay and American Express contactless cards, charged at the single-journey fare."
+      },
+      "sourceUrl": "https://www.krtc.com.tw/Ticket/ticket_more?id=9f77e20ca65049bd9ee65ece382844af",
+      "sourceName": {
+        "zh": "高雄捷運",
+        "en": "Kaohsiung Rapid Transit Corporation"
+      },
+      "sourceAnchor": "持有Visa、Mastercard、JCB感應式信用卡(含Debit卡)",
+      "pageUpdated": "2025-06-09",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "頁面標 2025-06-09，列表頁抓取時顯示 2026-12-03 更新。此頁把 Debit 卡列為適用；搜尋摘要稱另有較新說明指借記卡不適用，未能在官方頁找到，主 session 瀏覽器查 krtc.com.tw 信用卡行動支付相關頁確認。"
+    },
+    {
+      "id": "getting-around.tra.stored-value-cards",
+      "claim": {
+        "zh": "臺鐵可用悠遊卡、一卡通、愛金卡三家發行或聯名的電子票證乘車。",
+        "en": "Taiwan Railway accepts stored-value cards issued or co-branded by EasyCard, iPASS and icash."
+      },
+      "sourceUrl": "https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e76e08178d&subCode=8ae4cac290f06c930190f390e6930537",
+      "sourceName": {
+        "zh": "國營臺灣鐵路股份有限公司",
+        "en": "Taiwan Railway Corporation"
+      },
+      "sourceAnchor": "悠遊卡（EasyCard）、一卡通(iPASS)及愛金卡(icash)",
+      "pageUpdated": "2025-08-01",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "臺鐵是否支援信用卡直接感應，本次未查到官方頁，不寫。"
+    },
+    {
+      "id": "getting-around.easycard.airport-counter",
+      "claim": {
+        "zh": "悠遊卡公司在桃園機場第一、第二航廈入境大廳的電子票證聯合服務櫃檯販售並加值悠遊卡，營業時間為 08:00 至 22:00。",
+        "en": "EasyCard sells and tops up cards at the e-ticketing service counters in the arrivals halls of Taoyuan Airport Terminals 1 and 2, open 08:00 to 22:00."
+      },
+      "sourceUrl": "https://www.easycard.com.tw/new?cls=1&id=1508381854",
+      "sourceName": {
+        "zh": "悠遊卡股份有限公司",
+        "en": "EasyCard Corporation"
+      },
+      "sourceAnchor": "營業時間為早上8點至晚上10點，全年無休",
+      "pageUpdated": "2015-03-02",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "single",
+      "conflicts": [],
+      "expires": null,
+      "note": "官方頁只剩 2015-03-02 新聞稿，營業時間與據點現況需另證。一卡通外國人購買管道本次未查到官方頁。"
+    },
+    {
+      "id": "getting-around.thsr.pass.3-day-price",
+      "claim": {
+        "zh": "高鐵 3 日券連續三天不限次數搭乘，成人 NT$2,200、孩童 NT$1,100。",
+        "en": "The THSR 3-day pass allows unlimited rides over three consecutive days: NT$2,200 for adults, NT$1,100 for children."
+      },
+      "short": {
+        "zh": "3 日券成人 NT$2,200",
+        "en": "3-day pass NT$2,200 for adults"
+      },
+      "sourceUrl": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=1",
+      "sourceName": {
+        "zh": "台灣高鐵",
+        "en": "Taiwan High Speed Rail"
+      },
+      "sourceAnchor": "成人 NT2200",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "中文版頁，G=1；孩童價 NT1100 同頁。頁面未標更新日。"
+    },
+    {
+      "id": "getting-around.thsr.pass.flex-2-day-price",
+      "claim": {
+        "zh": "高鐵彈性 2 日券可在指定七天內任選兩天不限次數搭乘，成人 NT$2,500、孩童 NT$1,250。",
+        "en": "The THSR flexible 2-day pass allows unlimited rides on any two days within a set seven-day window: NT$2,500 for adults, NT$1,250 for children."
+      },
+      "short": {
+        "zh": "彈性 2 日券成人 NT$2,500",
+        "en": "flexible 2-day pass NT$2,500 for adults"
+      },
+      "sourceUrl": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=1",
+      "sourceName": {
+        "zh": "台灣高鐵",
+        "en": "Taiwan High Speed Rail"
+      },
+      "sourceAnchor": "成人 NT2500",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "getting-around.thsr.pass.eligibility",
+      "claim": {
+        "zh": "高鐵周遊券與外籍單程優惠票只賣給短期入境的外籍旅客；以中華民國護照入境或持有效居留證者不適用。",
+        "en": "THSR passes and the foreign-visitor single-ticket discount are for short-stay foreign visitors only; those entering on an ROC passport or holding a valid ROC residence permit are not eligible."
+      },
+      "sourceUrl": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=1",
+      "sourceName": {
+        "zh": "台灣高鐵",
+        "en": "Taiwan High Speed Rail"
+      },
+      "sourceAnchor": "以中華民國護照入境或持有效中華民國居留證之旅客，不適用本產品",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "getting-around.thsr.pass.no-business-car",
+      "claim": {
+        "zh": "高鐵周遊券可搭標準車廂自由座或對號座，商務車廂不適用。",
+        "en": "THSR passes cover standard-car unreserved and reserved seats; the Business Car is not included."
+      },
+      "sourceUrl": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=1",
+      "sourceName": {
+        "zh": "台灣高鐵",
+        "en": "Taiwan High Speed Rail"
+      },
+      "sourceAnchor": "可搭乘標準車廂自由座或對號座，商務車廂不適用",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "getting-around.thsr.pass.collect-ticket",
+      "claim": {
+        "zh": "高鐵周遊券付款後要先兌換日期與訂位，再到高鐵車站售票窗口領取實體票本才能乘車；入站時站務人員會查驗護照正本與票本。",
+        "en": "A THSR pass must be redeemed for a date and seat, then collected as a physical ticket booklet at a THSR station counter before riding; staff check the original passport and booklet at the gate."
+      },
+      "sourceUrl": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=1",
+      "sourceName": {
+        "zh": "台灣高鐵",
+        "en": "Taiwan High Speed Rail"
+      },
+      "sourceAnchor": "前往高鐵各車站售票窗口，領取周遊券票本。",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "getting-around.thsr.foreign-single-discount",
+      "claim": {
+        "zh": "高鐵單程乘車券給外籍旅客：標準車廂對號座，成人享全額票價 85 折、孩童 5 折。",
+        "en": "The THSR foreign-visitor single ticket gives adults 15% off the full fare (85% of the fare) and children 50% off, for reserved seats in the standard car."
+      },
+      "sourceUrl": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=1",
+      "sourceName": {
+        "zh": "台灣高鐵",
+        "en": "Taiwan High Speed Rail"
+      },
+      "sourceAnchor": "成人、孩童分別享全額票價85折、5折之常態優惠",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "頁面同時寫「若有短期促銷則不另行公告」。使用者問的『早鳥』優惠，周遊券專站未見；一般早鳥折扣在 thsrc.com.tw 訂票頁，本次未查。"
+    },
+    {
+      "id": "getting-around.tra.tr-pass.price",
+      "claim": {
+        "zh": "臺鐵 TR-PASS 三日券全票 NT$2,400、優惠票 NT$1,200；五日券全票 NT$3,200、優惠票 NT$1,600。",
+        "en": "Taiwan Railway TR-PASS: 3-day NT$2,400 full fare and NT$1,200 concession; 5-day NT$3,200 full fare and NT$1,600 concession."
+      },
+      "short": {
+        "zh": "三日券 NT$2,400、五日券 NT$3,200",
+        "en": "3-day NT$2,400, 5-day NT$3,200"
+      },
+      "sourceUrl": "https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac279f232440179f503099400b1&subCode=8ae4cac29272a98d01927ad963af13c6",
+      "sourceName": {
+        "zh": "國營臺灣鐵路股份有限公司",
+        "en": "Taiwan Railway Corporation"
+      },
+      "sourceAnchor": "三日券：全票2,400元、優惠票1,200元",
+      "pageUpdated": "2026-09-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "五日券錨點：全票3,200元、優惠票1,600元（同頁，已 grep）。頁面最後更新 2026/09/04，114-06-23 起適用新票價。"
+    },
+    {
+      "id": "getting-around.tra.tr-pass.purchase",
+      "claim": {
+        "zh": "TR-PASS 國內外旅客均可購買，採實名制，須持指定身分證明文件到臺鐵電腦售票車站的售票窗口購買。",
+        "en": "TR-PASS is open to domestic and foreign travelers, is name-registered, and must be bought in person at a ticket counter of a Taiwan Railway station with computerized ticketing, with ID."
+      },
+      "sourceUrl": "https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac279f232440179f503099400b1&subCode=8ae4cac29272a98d01927ad963af13c6",
+      "sourceName": {
+        "zh": "國營臺灣鐵路股份有限公司",
+        "en": "Taiwan Railway Corporation"
+      },
+      "sourceAnchor": "至本公司各電腦售票車站售票窗口辦理購票",
+      "pageUpdated": "2026-09-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "官網頁文只寫窗口辦理，未見線上購買字樣；不等於不能線上買，主 session 若要寫『不能線上買』須再查。實名制錨點：自 113 年 10 月 15 日起，TR-PASS 全面改採「實名制」"
+    },
+    {
+      "id": "getting-around.tra.tr-pass.excluded-trains",
+      "claim": {
+        "zh": "TR-PASS 不能搭觀光列車、郵輪式列車、實名制列車、專開列車，以及商務車廂與特等車廂。",
+        "en": "TR-PASS cannot be used on tourist trains, cruise-style trains, name-registered trains, chartered trains, or Business and Premium cars."
+      },
+      "sourceUrl": "https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac279f232440179f503099400b1&subCode=8ae4cac29272a98d01927ad963af13c6",
+      "sourceName": {
+        "zh": "國營臺灣鐵路股份有限公司",
+        "en": "Taiwan Railway Corporation"
+      },
+      "sourceAnchor": "觀光列車、郵輪式列車、實名制列車、專開列車",
+      "pageUpdated": "2026-09-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "getting-around.idp.valid",
+      "claim": {
+        "zh": "持互惠國核發的有效國際駕照，在台灣短期停留 30 天以內可免辦簽證駕駛汽車；停留超過 30 天須向公路監理機關辦理簽證，簽證最長一年。",
+        "en": "Visitors holding a valid International Driving Permit from a reciprocal country may drive in Taiwan without an endorsement for stays of up to 30 days; beyond 30 days the permit must be endorsed by the motor vehicles authority, for at most one year."
+      },
+      "short": {
+        "zh": "互惠國核發的國際駕照，30 天內免簽證",
+        "en": "an International Driving Permit from a reciprocal country, valid for up to 30 days"
+      },
+      "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013",
+      "sourceName": {
+        "zh": "全國法規資料庫（道路交通安全規則第 55 條）",
+        "en": "Laws and Regulations Database of the Republic of China (Road Traffic Safety Regulations, Art. 55)"
+      },
+      "sourceAnchor": "在我國境內作三十天以內之短期停留者，准予免辦簽證駕駛汽車",
+      "pageUpdated": "2026-11-06",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "條文來源為法務部全國法規資料庫，非公路局；最長一年的錨點：國際駕駛執照之簽證最長為一年；逾 30 天：如停留超過三十天者，仍應向公路監理機關辦理簽證。條文只說『汽車』，同規則第 2 條定義汽車包括機車（錨點：汽車：指在道路上不依軌道或電力架線而以原動機行駛之車輛（包括機車）），但國際駕照能否騎機車、車類範圍，須看公路局頁與互惠國公告。"
+    },
+    {
+      "id": "getting-around.idp.reciprocal-countries",
+      "claim": {
+        "zh": "哪些國家的國際駕照被台灣承認（互惠國名單）。",
+        "en": "Which countries' International Driving Permits Taiwan recognizes (the reciprocity list)."
+      },
+      "sourceUrl": "https://tpcmv.thb.gov.tw/cp.aspx?n=9452",
+      "sourceName": {
+        "zh": "交通部公路局",
+        "en": "Highway Bureau, MOTC"
+      },
+      "sourceAnchor": "",
+      "pageUpdated": null,
+      "verifiedAt": null,
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "unverified",
+      "conflicts": [],
+      "expires": null,
+      "note": "公路局網站回 Incapsula 空頁（curl 212 bytes），抓不到。道安規則 §55-1 稱互惠原則、車類由交通部公告，名單在公路局/交通部公告。須瀏覽器親驗。"
+    },
+    {
+      "id": "getting-around.idp.motorcycle",
+      "claim": {
+        "zh": "外國遊客能否憑國際駕照在台灣租借並騎乘機車，需持何種車類。",
+        "en": "Whether a foreign visitor can rent and ride a motorcycle in Taiwan on an IDP, and which license class is needed."
+      },
+      "sourceUrl": "https://tpcmv.thb.gov.tw/cp.aspx?n=9452",
+      "sourceName": {
+        "zh": "交通部公路局",
+        "en": "Highway Bureau, MOTC"
+      },
+      "sourceAnchor": "",
+      "pageUpdated": null,
+      "verifiedAt": null,
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "unverified",
+      "conflicts": [],
+      "expires": null,
+      "note": "官方頁抓不到。租車業者實務另有要求。法規條文只說汽車（含機車）。須瀏覽器親驗公路局頁。"
+    },
+    {
+      "id": "getting-around.youbike.single-rental",
+      "claim": {
+        "zh": "外國旅客可用 YouBike App 的『單次租車』以信用卡綁定租借，不需要台灣手機號碼；須先 Email 驗證。",
+        "en": "Visitors can rent YouBike through the app's single-rental mode by linking a credit card, with no Taiwan phone number needed; email verification comes first."
+      },
+      "short": {
+        "zh": "單次租車用信用卡",
+        "en": "single rental by credit card"
+      },
+      "sourceUrl": "https://www.youbike.com.tw/region/main/rent-way/single/",
+      "sourceName": {
+        "zh": "YouBike 微笑單車",
+        "en": "YouBike"
+      },
+      "sourceAnchor": "並按步驟進行信用卡綁定",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "會員註冊頁寫會員需台灣手機號碼：欲使用信用卡或電子支付，請用 YouBike APP 註冊。單次租車頁寫騎乘前請務必投保公共自行車傷害險，細節未驗。『不需台灣門號』是官網頁整體推得，非逐字，主 session 寫文時別當引文。"
+    },
+    {
+      "id": "getting-around.youbike.single-rental-deposit",
+      "claim": {
+        "zh": "YouBike 單次租車只收信用卡，租借時預扣授權金 NT$3,000，每次授權 120 小時，還車後授權到期自動取消。",
+        "en": "YouBike single rental accepts credit cards only; NT$3,000 is held on the card as an authorization, valid for 120 hours per rental and released after return."
+      },
+      "sourceUrl": "https://www.youbike.com.tw/region/taipei/rate/",
+      "sourceName": {
+        "zh": "YouBike 微笑單車（臺北）",
+        "en": "YouBike (Taipei)"
+      },
+      "sourceAnchor": "單次租車使用須預扣授權金",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "錨點之外同頁另有『單次租車僅限「信用卡」付款』與『每次授權為 120 小時』。費率與授權金依縣市而異，此為臺北頁。"
+    },
+    {
+      "id": "getting-around.youbike.rate-taipei",
+      "claim": {
+        "zh": "臺北 YouBike 2.0 費率：4 小時內每 30 分鐘 NT$10，4 至 8 小時每 30 分鐘 NT$20，超過 8 小時每 30 分鐘 NT$40；未滿 30 分鐘以 30 分鐘計。",
+        "en": "Taipei YouBike 2.0 rates: NT$10 per 30 minutes within 4 hours, NT$20 per 30 minutes from 4 to 8 hours, NT$40 per 30 minutes beyond 8 hours; any part of 30 minutes counts as 30."
+      },
+      "sourceUrl": "https://www.youbike.com.tw/region/taipei/rate/",
+      "sourceName": {
+        "zh": "YouBike 微笑單車（臺北）",
+        "en": "YouBike (Taipei)"
+      },
+      "sourceAnchor": "4~8 小時內每 30 分鐘 20  元",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "頁面同時寫會員於臺北市租 YouBike 2.0 前 30 分鐘由市府補助免費，但『單次租車（臨時會員）不適用騎乘補助』，所以外國旅客單次租借沒有免費 30 分鐘。10 元一檔的錨點被標籤切斷，已用其他檔錨點。"
+    },
+    {
+      "id": "getting-around.taxi.taipei-fare",
+      "claim": {
+        "zh": "臺北市計程車日間起程 1.25 公里 NT$85，之後每 200 公尺加 NT$5。",
+        "en": "Taipei taxis start at NT$85 for the first 1.25 km, then NT$5 for every further 200 m (daytime)."
+      },
+      "short": {
+        "zh": "起跳 NT$85",
+        "en": "NT$85 flag-down"
+      },
+      "sourceUrl": "https://pto.gov.taipei/News_Content.aspx?n=6B4D38874E971F4B&sms=87415A8B9CE81B16&s=8E2C782694D6EFED",
+      "sourceName": {
+        "zh": "臺北市政府交通局公共運輸處",
+        "en": "Public Transportation Office, Taipei City Government"
+      },
+      "sourceAnchor": "起程1.25公里85元，續程每200公尺5元（日間）",
+      "pageUpdated": "2025-11-26",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "頁面標 114-11-26，稱現行運價自 112-04-01 起。春節加成每趟 NT$30（同頁）。其他縣市費率不同。"
+    },
+    {
+      "id": "getting-around.taxi.taipei-night",
+      "claim": {
+        "zh": "臺北市計程車夜間 23:00 至翌晨 06:00 每趟加收 NT$20，起程價變 NT$105；以上車時間為準。",
+        "en": "Taipei taxis add NT$20 per trip from 23:00 to 06:00, making the flag-down NT$105; the boarding time decides."
+      },
+      "sourceUrl": "https://pto.gov.taipei/News_Content.aspx?n=6B4D38874E971F4B&sms=87415A8B9CE81B16&s=8E2C782694D6EFED",
+      "sourceName": {
+        "zh": "臺北市政府交通局公共運輸處",
+        "en": "Public Transportation Office, Taipei City Government"
+      },
+      "sourceAnchor": "每趟次依日間運價加收20元（即起程運價1.25公里105元",
+      "pageUpdated": "2025-11-26",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "getting-around.airport-mrt.express-stops",
+      "claim": {
+        "zh": "桃園機場捷運直達車只停台北車站（A1）、新北產業園區（A3）、長庚醫院（A8）、機場第一航廈（A12）、機場第二航廈（A13）五站；普通車每站停靠，班距每 15 分鐘一班。",
+        "en": "Taoyuan Airport MRT express trains stop only at Taipei Main (A1), New Taipei Industrial Park (A3), Chang Gung Memorial Hospital (A8), Airport Terminal 1 (A12) and Terminal 2 (A13); commuter trains stop at every station, one every 15 minutes."
+      },
+      "sourceUrl": "https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/timetable-A12",
+      "sourceName": {
+        "zh": "桃園大眾捷運股份有限公司",
+        "en": "Taoyuan Metro Corporation"
+      },
+      "sourceAnchor": "直達車(停靠A1、A3、A8、A12、A13)",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "班距錨點：每15分鐘一班班距（標在『普通車』旁，被標籤切斷，已 grep 同頁）。站名對應為 A3 新北產業園區、A8 長庚醫院由站名清單得，非錨點內容。時刻表公告更新至 116/1/31。"
+    },
+    {
+      "id": "getting-around.airport-mrt.first-last",
+      "claim": {
+        "zh": "機場捷運從機場第一航廈站往台北車站：直達車首班 05:58、末班 22:58；普通車首班 06:07、末班 23:37。",
+        "en": "Airport MRT from Airport Terminal 1 to Taipei Main Station: express trains run from 05:58 to 22:58, commuter trains from 06:07 to 23:37."
+      },
+      "short": {
+        "zh": "直達車首班 05:58、末班 22:58",
+        "en": "express trains 05:58 to 22:58"
+      },
+      "sourceUrl": "https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/departure.php?station=A12",
+      "sourceName": {
+        "zh": "桃園捷運",
+        "en": "Taoyuan Metro"
+      },
+      "sourceAnchor": "往A1台北車站 05:58 末班車 往A13機場第二航廈 23:39 往A21環北 18:37 往A1台北車站 22:58",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "2026-12-06 主 session 用 Chrome 查到查詢網址後 curl 驗證（錨點是去標籤後的文字，probe 會正規化）。官方註明時刻表更新至 116/1/31；普通車末班 23:37 錨點見同頁。第二航廈時間略不同，散文寫「依航廈略有差異」。"
+    },
+    {
+      "id": "getting-around.airport-mrt.fare-and-time",
+      "claim": {
+        "zh": "桃園機場捷運台北車站到機場的票價與直達車、普通車行車時間。",
+        "en": "Taoyuan Airport MRT fare and ride times between Taipei Main Station and the airport, express and commuter."
+      },
+      "sourceUrl": "https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/timetable-search.php",
+      "sourceName": {
+        "zh": "桃園大眾捷運股份有限公司",
+        "en": "Taoyuan Metro Corporation"
+      },
+      "sourceAnchor": "",
+      "pageUpdated": null,
+      "verifiedAt": null,
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "unverified",
+      "conflicts": [],
+      "expires": null,
+      "note": "官網票價與時間由 JS 表單查詢產生，curl 取不到；taoyuan-airport.com 被 Cloudflare 擋（403）。搜尋摘要稱機場官網列直達約 39 分、普通約 53 分，票價 NT$150，但另一頁寫 NT$160，兩者矛盾且全未逐字驗證。不可入稿，須瀏覽器看 tymetro 票價查詢與 taoyuan-airport.com/Airport_MRT。"
+    }
+  ]
+}

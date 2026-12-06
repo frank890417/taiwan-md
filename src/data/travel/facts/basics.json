@@ -1,0 +1,209 @@
+{
+  "chapter": "basics",
+  "facts": [
+    {
+      "id": "basics.emergency.110",
+      "claim": {
+        "zh": "110 是報案與交通事故專線。",
+        "en": "Dial 110 to report a crime or a traffic accident."
+      },
+      "short": {
+        "zh": "撥 110",
+        "en": "dial 110"
+      },
+      "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001064",
+      "sourceName": {
+        "zh": "交通部觀光署",
+        "en": "Tourism Administration, MOTC"
+      },
+      "sourceAnchor": "報案、交通事故",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "觀光署頁電話表，號碼在下一行 <td>110</td>。110 能否直接講英文：官方無明文，不寫。"
+    },
+    {
+      "id": "basics.emergency.119",
+      "claim": {
+        "zh": "119 是火警與緊急救護專線。",
+        "en": "Dial 119 for fire and emergency ambulance."
+      },
+      "short": {
+        "zh": "撥 119",
+        "en": "dial 119"
+      },
+      "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001064",
+      "sourceName": {
+        "zh": "交通部觀光署",
+        "en": "Tourism Administration, MOTC"
+      },
+      "sourceAnchor": "火警、緊急救護",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "號碼在下一行 <td>119</td>。119 能否直接講英文：官方無明文，不寫。"
+    },
+    {
+      "id": "basics.emergency.112",
+      "claim": {
+        "zh": "112 是緊急救難專線。",
+        "en": "112 is the emergency rescue number."
+      },
+      "short": {
+        "zh": "撥 112",
+        "en": "dial 112"
+      },
+      "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001064",
+      "sourceName": {
+        "zh": "交通部觀光署",
+        "en": "Tourism Administration, MOTC"
+      },
+      "sourceAnchor": "緊急救難專線",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "號碼在下一行 <td>112</td>。英文站同號標「Emergency Call (For Bad Cell Phone Reception)」，中英頁用語不同；「手機訊號不佳也可撥」只來自英文站括號，僅取英文站原意，中文頁無此句，宜只寫「緊急救難專線」。；2026-12-06 主 session：claim 拿掉只在英文站括號出現的「訊號不佳也可撥」。"
+    },
+    {
+      "id": "basics.emergency.165",
+      "claim": {
+        "zh": "165 是反詐騙專線，接到陌生來電或可疑訊息時可撥打查證。",
+        "en": "Dial 165, the anti-fraud hotline, to check a suspicious call or message."
+      },
+      "short": {
+        "zh": "撥 165",
+        "en": "dial 165"
+      },
+      "sourceUrl": "https://www.npa.gov.tw/ch/app/data/view?module=wg036&id=19146&serno=97fe77b6-c153-443d-94bc-196a8d4447b2",
+      "sourceName": {
+        "zh": "內政部警政署",
+        "en": "National Police Agency"
+      },
+      "sourceAnchor": "請撥打「165反詐騙專線」或上「165打詐儀錶板」網站查詢",
+      "pageUpdated": "2026-05-22",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "警政署問答頁更新日期 115-05-22。165 的語言（英、客語）官方頁沒抓到，不寫；刑事局公告先前 404。"
+    },
+    {
+      "id": "basics.hotline.tourism",
+      "claim": {
+        "zh": "觀光署 24 小時免付費旅遊諮詢熱線是 0800-011-765。",
+        "en": "The Tourism Administration runs a 24-hour toll-free travel information hotline: 0800-011-765."
+      },
+      "short": {
+        "zh": "撥 0800-011-765",
+        "en": "call 0800-011-765"
+      },
+      "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
+      "sourceName": {
+        "zh": "交通部觀光署（英文站）",
+        "en": "Tourism Administration (English site)"
+      },
+      "sourceAnchor": "24-Hour Toll-Free Travel Information Hotline",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "號碼在同列下一個 <td>。中文頁頁尾「24小時免付費旅遊諮詢熱線：0800-011765」亦同。熱線語言：兩頁都沒寫，不寫。"
+    },
+    {
+      "id": "basics.hotline.1990",
+      "claim": {
+        "zh": "內政部移民署設有 1990 外來人士在臺生活諮詢服務熱線，服務語言共 7 種，中、英、日文 24 小時全年無休。",
+        "en": "The Immigration Agency runs the 1990 hotline for foreign residents, in 7 languages; Chinese, English and Japanese are available 24 hours a day, every day."
+      },
+      "short": {
+        "zh": "撥 1990",
+        "en": "dial 1990"
+      },
+      "sourceUrl": "https://www.npa.gov.tw/ch/app/data/view?module=wg036&id=19146&serno=97fe77b6-c153-443d-94bc-196a8d4447b2",
+      "sourceName": {
+        "zh": "內政部警政署",
+        "en": "National Police Agency"
+      },
+      "sourceAnchor": "服務語言有中、英、日、越南、印尼、泰國及柬埔寨等7種，服務時段分別為中、英、日24小時全年無休",
+      "pageUpdated": "2026-05-22",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "警政署頁轉述移民署；越、印尼、泰、柬四語為週一至週五 9–17 時。觀光署頁電話表亦列 1990。"
+    },
+    {
+      "id": "basics.police.interpreter",
+      "claim": {
+        "zh": "中文不好也能報案：派出所會請外事警察找通譯；深夜可由員警撥 1955 或 1990 建立三方通話，提供 24 小時雙語通譯。",
+        "en": "You can report a crime even if your Chinese is limited: the station contacts a foreign-affairs officer to find an interpreter, and at night officers can set up a three-way call through 1955 or 1990 for 24-hour bilingual interpreting."
+      },
+      "sourceUrl": "https://www.npa.gov.tw/ch/app/data/view?module=wg036&id=19146&serno=97fe77b6-c153-443d-94bc-196a8d4447b2",
+      "sourceName": {
+        "zh": "內政部警政署",
+        "en": "National Police Agency"
+      },
+      "sourceAnchor": "中文不好並不影響報案的過程，各縣市派出所員警會聯繫外事警察尋找通譯協助報案。",
+      "pageUpdated": "2026-05-22",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "三方通話句錨點：輪值同仁將協助撥打勞動部勞動力發展署1955或內政部移民署1990專線並建立三方通話（已 grep 確認）。這不等於 110 可直接講英文。"
+    },
+    {
+      "id": "basics.phone.volte",
+      "claim": {
+        "zh": "台灣 2024 年 6 月 30 日關閉 3G；手機若不支援 VoLTE（4G 語音），可能撥不通 110、112、119 等緊急電話。",
+        "en": "Taiwan shut down its 3G network on 30 June 2024. A phone or SIM that does not support VoLTE (4G voice) may be unable to call 110, 112 or 119."
+      },
+      "short": {
+        "zh": "手機要支援 VoLTE",
+        "en": "a VoLTE-capable phone"
+      },
+      "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
+      "sourceName": {
+        "zh": "交通部觀光署（英文站）",
+        "en": "Tourism Administration (English site)"
+      },
+      "sourceAnchor": "you will be unable to make calls, including emergency numbers 112 110 and 119",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "中文頁同句：因臺灣於2024年6月30日關閉3G網路…可能遇到緊急危難時，無法撥通緊急電話110、112、119等（已 grep 確認於 https://www.taiwan.net.tw/m1.aspx?sNo=0001064）。官方建議換支援 VoLTE 的終端，或用機場租賃業者提供的手機服務。各機型是否受影響：官方未列。"
+    }
+  ]
+}

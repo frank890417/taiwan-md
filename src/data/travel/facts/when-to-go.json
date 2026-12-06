@@ -1,0 +1,332 @@
+{
+  "chapter": "when-to-go",
+  "facts": [
+    {
+      "id": "when-to-go.typhoon.season",
+      "claim": {
+        "zh": "依 1911 至 2015 年的統計，侵襲臺灣的颱風以 8 月最多，其次是 7 月與 9 月，所以 7 至 9 月是臺灣的颱風季。",
+        "en": "In records from 1911 to 2015, typhoons that hit Taiwan were most frequent in August, followed by July and September, which makes July to September the typhoon season."
+      },
+      "short": {
+        "zh": "7 至 9 月是颱風季",
+        "en": "July to September"
+      },
+      "sourceUrl": "https://edu.cwa.gov.tw/PopularScience/wt/wt_30.html",
+      "sourceName": {
+        "zh": "交通部中央氣象署數位科普網",
+        "en": "Central Weather Administration, Science Education"
+      },
+      "sourceAnchor": "月可說是臺灣的颱風季",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [
+        {
+          "claim": {
+            "zh": "英國外交部旅遊建議：臺灣颱風季通常為 5 月至 11 月。",
+            "en": "UK FCDO travel advice: Taiwan's typhoon season normally runs from May to November."
+          },
+          "sourceUrl": "https://www.gov.uk/foreign-travel-advice/taiwan/safety-and-security",
+          "sourceName": {
+            "zh": "英國外交部（FCDO）",
+            "en": "UK Foreign, Commonwealth & Development Office"
+          },
+          "sourceAnchor": "The typhoon season in Taiwan normally runs from May to November"
+        },
+        {
+          "claim": {
+            "zh": "日本外務省：主要颱風季為 7 至 9 月，但全年都可能有颱風來襲。",
+            "en": "Japan MOFA: the main typhoon season is July to September, but typhoons can arrive at any time of year."
+          },
+          "sourceUrl": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_008.html",
+          "sourceName": {
+            "zh": "日本外務省",
+            "en": "Ministry of Foreign Affairs of Japan"
+          },
+          "sourceAnchor": "台湾における主要な台風シーズンは7月から9月ですが、一年を通じて台風が来襲する可能性はあります"
+        }
+      ],
+      "expires": null,
+      "note": "科普頁無更新日；統計期間 1911–2015，已含「8月最多，次為7月和9月」（被 span 切斷，錨點取後半句）。英、日兩個外國政府頁說法不同（5–11 月 vs 主季 7–9 月、全年可能），並列為 conflicts。手冊建議寫成「主季 7–9 月，5–11 月都可能」。"
+    },
+    {
+      "id": "when-to-go.plum-rain.season",
+      "claim": {
+        "zh": "5 月至 6 月是梅雨季節。",
+        "en": "May to June is the plum-rain (Meiyu) season."
+      },
+      "short": {
+        "zh": "5 至 6 月是梅雨季",
+        "en": "May to June"
+      },
+      "sourceUrl": "https://edu.cwa.gov.tw/PopularScience/wt/wt_30.html",
+      "sourceName": {
+        "zh": "交通部中央氣象署數位科普網",
+        "en": "Central Weather Administration, Science Education"
+      },
+      "sourceAnchor": "5月至6月的梅雨季節",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "single",
+      "conflicts": [],
+      "expires": null,
+      "note": "只在科普頁一句話帶過（談降雨與水資源），無專頁定義；搜尋摘要稱「梅雨期開始於5月第5候」，未抓到原頁，不寫。"
+    },
+    {
+      "id": "when-to-go.typhoon.day-off",
+      "claim": {
+        "zh": "停班停課由「通報權責機關」（縣市政府）決定，並須在規定時間前發布；人事行政總處「天然災害停止上班及上課情形」頁可查各縣市即時狀況。",
+        "en": "Work and school closures are decided by each local government, not by the weather agency. The DGPA page on typhoon work and school closures shows the current status for every county and city."
+      },
+      "short": {
+        "zh": "查人事行政總處停班停課頁",
+        "en": "check the DGPA closure page"
+      },
+      "sourceUrl": "https://www.dgpa.gov.tw/typh/daily/nds.html",
+      "sourceName": {
+        "zh": "行政院人事行政總處",
+        "en": "Directorate-General of Personnel Administration"
+      },
+      "sourceAnchor": "通報權責機關決定停止上班及上課時，應於下列時間前對外發布",
+      "pageUpdated": "2026-12-06",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "頁面更新時間 2026/12/06 14:04:15。時限：全日／上午半日須前一日晚間7–10時前；當日風雨增強須4:30前；下午半日／晚間須10:30前。"
+    },
+    {
+      "id": "when-to-go.typhoon.day-off-exempt",
+      "claim": {
+        "zh": "交通運輸、警察、消防、海岸巡防、醫療、關務等機關全年無休，遇天然災害時沒有停止上班的適用；停班停課公告不等於交通停駛。",
+        "en": "Transport, police, fire, coast guard, medical and customs agencies run year-round and are not covered by typhoon work-closure announcements."
+      },
+      "sourceUrl": "https://www.dgpa.gov.tw/typh/daily/nds.html",
+      "sourceName": {
+        "zh": "行政院人事行政總處",
+        "en": "Directorate-General of Personnel Administration"
+      },
+      "sourceAnchor": "尚無停止上班之適用",
+      "pageUpdated": "2026-12-06",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "錨點是整句後半（grep 已確認）；前半「交通運輸、警察、消防、海岸巡防、醫療、關務等業務性質特殊機關」同頁。航班、台鐵取消原則：未查到官方頁。"
+    },
+    {
+      "id": "when-to-go.holidays-2027.calendar",
+      "claim": {
+        "zh": "行政院人事行政總處已公布民國 116 年（2027 年）政府行政機關辦公日曆表。",
+        "en": "The DGPA has published the 2027 (ROC year 116) government office calendar."
+      },
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=41&pid=12982",
+      "sourceName": {
+        "zh": "行政院人事行政總處",
+        "en": "Directorate-General of Personnel Administration"
+      },
+      "sourceAnchor": "中華民國一百一十六年政府行政機關辦公日曆表",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "single",
+      "conflicts": [],
+      "expires": "2027-12-31",
+      "note": "頁面日曆為圖檔與 xlsx（xlsx 內只有節日名稱，無可 grep 的日期），文號 115年5月21日行政院院授人培字第1153026132號函。日期改引觀光署英文站表格（見下條）。"
+    },
+    {
+      "id": "when-to-go.holidays-2027.lunar-new-year",
+      "claim": {
+        "zh": "2027 年農曆春節連假為 2 月 4 日至 2 月 10 日，共 7 天（農曆除夕前一天至初五）。",
+        "en": "The 2027 Lunar New Year holiday runs from 4 to 10 February, 7 days (from the day before Lunar New Year's Eve to the fifth day of the first lunar month)."
+      },
+      "short": {
+        "zh": "2 月 4 至 10 日",
+        "en": "4–10 February"
+      },
+      "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
+      "sourceName": {
+        "zh": "交通部觀光署（英文站）",
+        "en": "Tourism Administration (English site)"
+      },
+      "sourceAnchor": "2027-02-04~2027-02-10",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": "2027-12-31",
+      "note": "來源為觀光署英文站假日表（英文頁，行政院公告轉列）；人事行政總處日曆為圖檔，未能逐字比對日期，兩者建議人工對圖確認。除夕 2/5、初一 2/6。連假前後是否另有調整放假／補班：此頁未列。"
+    },
+    {
+      "id": "when-to-go.holidays-2027.peace-memorial",
+      "claim": {
+        "zh": "2027 年和平紀念日為 2 月 28 日。",
+        "en": "Peace Memorial Day 2027 falls on 28 February."
+      },
+      "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
+      "sourceName": {
+        "zh": "交通部觀光署（英文站）",
+        "en": "Tourism Administration (English site)"
+      },
+      "sourceAnchor": "2027-02-28",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": "2027-12-31",
+      "note": "連假是否補假（2/28 為週日）：此頁未列，不寫。"
+    },
+    {
+      "id": "when-to-go.holidays-2027.children-tomb",
+      "claim": {
+        "zh": "2027 年兒童節為 4 月 4 日、清明節為 4 月 5 日。",
+        "en": "Children's Day 2027 is 4 April and Tomb Sweeping Day is 5 April."
+      },
+      "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
+      "sourceName": {
+        "zh": "交通部觀光署（英文站）",
+        "en": "Tourism Administration (English site)"
+      },
+      "sourceAnchor": "2027-04-05",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": "2027-12-31",
+      "note": "兒童節 2027-04-04 在同頁相鄰一列（grep 已確認）。"
+    },
+    {
+      "id": "when-to-go.holidays-2027.dragon-boat",
+      "claim": {
+        "zh": "2027 年端午節為 6 月 9 日。",
+        "en": "The Dragon Boat Festival in 2027 falls on 9 June."
+      },
+      "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
+      "sourceName": {
+        "zh": "交通部觀光署（英文站）",
+        "en": "Tourism Administration (English site)"
+      },
+      "sourceAnchor": "2027-06-09",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": "2027-12-31",
+      "note": ""
+    },
+    {
+      "id": "when-to-go.holidays-2027.mid-autumn",
+      "claim": {
+        "zh": "2027 年中秋節為 9 月 15 日。",
+        "en": "The Mid-Autumn Festival in 2027 falls on 15 September."
+      },
+      "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
+      "sourceName": {
+        "zh": "交通部觀光署（英文站）",
+        "en": "Tourism Administration (English site)"
+      },
+      "sourceAnchor": "2027-09-15",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": "2027-12-31",
+      "note": ""
+    },
+    {
+      "id": "when-to-go.holidays-2027.national-day",
+      "claim": {
+        "zh": "2027 年國慶日為 10 月 10 日。",
+        "en": "Double Tenth National Day 2027 is 10 October."
+      },
+      "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
+      "sourceName": {
+        "zh": "交通部觀光署（英文站）",
+        "en": "Tourism Administration (English site)"
+      },
+      "sourceAnchor": "2027-10-10",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": "2027-12-31",
+      "note": ""
+    },
+    {
+      "id": "when-to-go.lunar-new-year.thsr",
+      "claim": {
+        "zh": "台灣高鐵公告 2027 年春節疏運期間為 2 月 2 日至 2 月 11 日，車票於 1 月 5 日開放預售。",
+        "en": "Taiwan High Speed Rail lists the 2027 Lunar New Year peak-travel period as 2 to 11 February, with tickets going on sale on 5 January."
+      },
+      "sourceUrl": "https://www.thsrc.com.tw/ArticleContent/60dbfb79-ac20-4280-8ffb-b09e7c94f043",
+      "sourceName": {
+        "zh": "台灣高鐵",
+        "en": "Taiwan High Speed Rail"
+      },
+      "sourceAnchor": "2027/02/02 (二) ~ 2027/02/11 (四)",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": "2027-02-11",
+      "note": "預售日錨點 2027/01/05 (二) 同表下一欄（grep 已確認）。疏運期間表為預估，加開車次細節以高鐵之後的疏運公告為準。臺鐵 116 年春節訂票公告：未找到（只有 116 年元旦）。"
+    },
+    {
+      "id": "when-to-go.climate.taipei",
+      "claim": {
+        "zh": "臺北 1991–2020 年平均氣溫：1 月約 16.4°C、7 月約 29.9°C。",
+        "en": "Taipei's 1991–2020 average temperature is about 16.4°C in January and 29.9°C in July."
+      },
+      "sourceUrl": "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html",
+      "sourceName": {
+        "zh": "交通部中央氣象署",
+        "en": "Central Weather Administration"
+      },
+      "sourceAnchor": "月平均資料為30年平均值",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T3",
+      "confidence": "unverified",
+      "conflicts": [],
+      "expires": null,
+      "note": "氣象署氣候月平均頁的數據靠 JavaScript 載入，原始 HTML 抓不到數字；16.4／29.9 來自搜尋摘要轉述，未驗證，不得渲染成事實。"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+/* travel.css — /travel/（台灣旅遊手冊）。重用 budget.css 的 bp-* 版面，只補事實卡、行內標記、
+ * 緊急資訊框、逾期提示、章節卡片。樸素、像官方須知。 */
+.travel-page .tv-crumb {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0.9rem var(--space-page-x) 0;
+  font-size: 0.85rem;
+  color: var(--bg-ink-soft);
+}
+.travel-page .tv-crumb a {
+  color: var(--bg-ink-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.travel-page .tv-checked {
+  margin: var(--space-4) 0 0;
+  font-size: 0.85rem;
+  color: var(--bg-ink-soft);
+}
+.travel-page .tv-pending {
+  color: var(--bg-ink-soft);
+  font-style: italic;
+}
+.travel-page .tv-prose h2 {
+  font-family: var(--bp-font-head);
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  font-weight: 800;
+  margin: var(--space-7) 0 0.6rem;
+}
+.travel-page .tv-prose h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: var(--space-5) 0 0.4rem;
+}
+.travel-page .tv-prose a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.travel-page .tv-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  margin: var(--space-4) 0;
+}
+.travel-page .tv-prose th,
+.travel-page .tv-prose td {
+  border-bottom: 1px solid var(--color-border);
+  padding: 0.45rem 0.6rem;
+  text-align: start;
+}
+
+/* 事實卡 */
+.travel-page .tv-facts {
+  list-style: none;
+  margin: var(--space-4) 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+.travel-page .tv-fact {
+  border: 1px solid var(--color-border);
+  border-inline-start: 3px solid var(--bg-cat-3, var(--color-accent));
+  background: var(--bg-panel);
+  border-radius: 0 10px 10px 0;
+  padding: 0.7rem 0.95rem;
+}
+.travel-page .tv-fact p {
+  margin: 0;
+}
+.travel-page .tv-fact-claim {
+  line-height: 1.7;
+  color: var(--bg-ink);
+}
+.travel-page .tv-fact-meta {
+  margin-top: 0.3rem !important;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--bg-ink-soft);
+}
+.travel-page .tv-fact-meta a,
+.travel-page .tv-fact-conflict a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.travel-page .tv-fact-conflict {
+  margin-top: 0.3rem !important;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--bg-ink-soft);
+}
+.travel-page .tv-badge {
+  display: inline-block;
+  margin-inline-start: 0.4rem;
+  padding: 0 0.45rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--bg-ink-soft);
+  vertical-align: 0.1em;
+}
+
+/* 行內標記 */
+.travel-page .tv-ref {
+  font-size: 0.7em;
+  margin-inline-start: 0.1em;
+}
+.travel-page .tv-ref a {
+  text-decoration: none;
+  color: var(--bg-ink-soft);
+}
+
+/* 逾期（瀏覽器端加 is-stale） */
+.travel-page .tv-fact-stale {
+  margin-top: 0.4rem !important;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #b45309;
+}
+:root[data-theme='dark'] .travel-page .tv-fact-stale {
+  color: #fbbf24;
+}
+.travel-page .tv-fact.is-stale {
+  border-inline-start-color: #d97706;
+}
+.travel-page .tv-inline.is-stale {
+  text-decoration: underline dotted #d97706;
+  text-underline-offset: 3px;
+}
+.travel-page .tv-inline.is-stale::after {
+  content: '⚠';
+  font-size: 0.75em;
+  margin-inline-start: 0.15em;
+  color: #d97706;
+}
+
+/* 緊急資訊框 */
+.travel-page .tv-emergency-box {
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+  background: var(--bg-surface);
+}
+.travel-page .tv-emergency-box .tv-facts {
+  margin: 0;
+}
+
+/* 章節卡片 */
+.travel-page .tv-chapters {
+  list-style: none;
+  margin: 0 0 var(--space-6);
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+.travel-page .tv-chapters a {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  height: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--bg-surface);
+  color: var(--bg-ink);
+  text-decoration: none;
+}
+.travel-page .tv-chapters a:hover {
+  border-color: var(--color-accent);
+}
+.travel-page .tv-chapter-n {
+  flex: 0 0 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: var(--bg-panel);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.travel-page .tv-chapter-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.travel-page .tv-chapter-title {
+  font-weight: 700;
+  line-height: 1.45;
+}
+.travel-page .tv-chapter-blurb {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--bg-ink-soft);
+}
+.travel-page .tv-back {
+  margin: 0 0 var(--space-4);
+}
+.travel-page .tv-others {
+  margin: 0 0 var(--space-6);
+  padding-inline-start: 1.2rem;
+  line-height: 1.9;
+}
+@media (max-width: 640px) {
+  .travel-page .tv-chapters {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 免簽名單表（入境章） */
+.tv-visa {
+  margin: var(--space-5, 1.5rem) 0;
+}
+.tv-visa-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+.tv-visa-table caption {
+  text-align: left;
+  font-weight: 600;
+  padding-bottom: 0.5em;
+}
+.tv-visa-table th {
+  text-align: left;
+  white-space: nowrap;
+  vertical-align: top;
+  padding: 0.6em 1em 0.6em 0;
+}
+.tv-visa-table td {
+  padding: 0.6em 0;
+  line-height: 1.8;
+}
+.tv-visa-table tr + tr th,
+.tv-visa-table tr + tr td {
+  border-top: 1px solid var(--border-color, rgba(0, 0, 0, 0.1));
+}
+.tv-visa-table sup {
+  font-size: 0.7em;
+  margin-left: 0.1em;
+}
+.tv-visa-foot,
+.tv-visa-notes {
+  font-size: 0.88em;
+  line-height: 1.7;
+  padding-left: 1.4em;
+}
+.tv-visa-cond,
+.tv-visa-not-listed,
+.tv-visa-notes-h {
+  font-size: 0.92em;
+  margin: 0.6em 0;
+}
+.tv-visa.is-stale .tv-fact-stale {
+  display: block;
+}

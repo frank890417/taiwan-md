@@ -1,0 +1,159 @@
+---
+/**
+ * travel.template.astro — /travel/「台灣旅遊手冊」首頁（13 語薄殼共用）。
+ *
+ * 散文：src/data/travel/chapters/{zh,en}/index.md（zh-TW 讀 zh，其他語言讀 en）。
+ * 事實：src/data/travel/facts/*.json，渲染在 src/utils/travel/render-core.ts。
+ * 文案：src/i18n/travel.ts。版面沿用 budget.css，樣式補在 travel.css。
+ * 非中英語言顯示英文內容：main 標 lang="en" dir="ltr"，頁面 noindex（登記檔 languages）。
+ */
+import '../styles/budget.css';
+import '../styles/travel.css';
+import '../styles/topics-foundation.css';
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import TopicNav from '../components/topics/TopicNav.astro';
+import TopicCrossLinks from '../components/topics/TopicCrossLinks.astro';
+import TravelStale from '../components/travel/TravelStale.astro';
+import { getLangFromUrl } from '../i18n/utils';
+import {
+  getTopic,
+  isTopicTranslated,
+  localizePath,
+  pickText,
+} from '../utils/topics/registry';
+import { renderArticleHtml } from '../utils/article-render';
+import { renderTravelHtml, renderChapterFacts } from '../utils/travel/facts';
+import { getChapterMd } from '../utils/travel/chapters';
+import { useTravelT, TRAVEL_CHAPTERS } from '../i18n/travel';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTravelT(lang);
+const topic = getTopic('travel')!;
+const zhPage = lang === 'zh-TW';
+// 非 zh-TW 一律顯示英文內容（含 en 本身）：標 lang=en；RTL 語言要改回 ltr
+const fbLang = zhPage ? undefined : 'en';
+const fbDir = !zhPage && lang !== 'en' ? 'ltr' : undefined;
+
+const md = getChapterMd(lang, 'index');
+const rendered = md
+  ? renderTravelHtml(
+      renderArticleHtml(t('home.title'), md, lang).fullHtml,
+      lang,
+    )
+  : null;
+const emergency = renderChapterFacts('basics', lang);
+
+const used = [...(rendered?.usedIds ?? []), ...emergency.usedIds];
+const dates = [rendered?.oldestVerified, emergency.oldestVerified].filter(
+  Boolean,
+) as string[];
+const oldest = dates.length ? dates.sort()[0] : null;
+void used;
+
+const chapters = TRAVEL_CHAPTERS.map((c) => {
+  const sp = topic.subpages.find((s) => s.path === `/travel/${c}/`)!;
+  return {
+    c,
+    href: localizePath(sp.path, lang),
+    title: pickText(sp.title, lang),
+    blurb: t(`chapter.${c}.blurb`),
+  };
+});
+const origin = Astro.site ? Astro.site.origin : 'https://taiwan.md';
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: t('bc.home'),
+      item: origin + (zhPage ? '/' : `/${lang}/`),
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: pickText(topic.title, lang),
+      item: origin + localizePath(topic.path, lang),
+    },
+  ],
+};
+---
+
+<Layout
+  lang={lang}
+  title={t('meta.title')}
+  description={t('meta.description')}
+  readerSettings={true}
+  noindex={!isTopicTranslated(getTopic('travel'), lang)}
+>
+  <main
+    class="budget-page travel-page tf-surface min-h-screen"
+    lang={fbLang}
+    dir={fbDir}
+  >
+    <PageHero
+      eyebrow={pickText(topic.title, lang)}
+      title={t('home.title')}
+      subtitle={t('home.subtitle')}
+      titleSize="clamp"
+      containerWidth="wide"
+    />
+    <TopicNav lang={lang} topic="travel" />
+    <div class="bp-wrap">
+      {
+        oldest && (
+          <p class="tv-checked">{t('checked.line', { date: oldest })}</p>
+        )
+      }
+    </div>
+
+    {
+      emergency.html && (
+        <section class="bp-section tv-emergency" id="emergency">
+          <div class="bp-wrap">
+            <h2 class="bp-h2">{t('emergency.h')}</h2>
+            <div class="tv-emergency-box" set:html={emergency.html} />
+          </div>
+        </section>
+      )
+    }
+
+    <section class="bp-section" id="intro">
+      <div class="bp-wrap">
+        {
+          rendered ? (
+            <div class="bp-prose tv-prose" set:html={rendered.html} />
+          ) : (
+            <p class="tv-pending">{t('chapter.pending')}</p>
+          )
+        }
+      </div>
+    </section>
+
+    <section class="bp-section" id="chapters">
+      <div class="bp-wrap">
+        <h2 class="bp-h2">{t('chapters.h')}</h2>
+        <ul class="tv-chapters">
+          {
+            chapters.map((c, i) => (
+              <li>
+                <a href={c.href}>
+                  <span class="tv-chapter-n">{i + 1}</span>
+                  <span class="tv-chapter-body">
+                    <span class="tv-chapter-title">{c.title}</span>
+                    <span class="tv-chapter-blurb">{c.blurb}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <TopicCrossLinks lang={lang} currentId="travel" />
+      </div>
+    </section>
+  </main>
+  <TravelStale msg={t('stale.msg')} />
+  <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
+</Layout>

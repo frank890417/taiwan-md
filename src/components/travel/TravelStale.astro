@@ -1,0 +1,35 @@
+---
+/**
+ * TravelStale — 頁尾一小段行內 script：在瀏覽器用今天的日期算事實有沒有逾期，
+ * 逾期的卡加 is-stale 並顯示提示。不能只在 build 時算（沒人重新部署就永遠不會亮）。
+ * monthly 45 天、quarterly 120、semiannual 200、annual 400，event 不算；expires 已過也算。
+ */
+const { msg } = Astro.props as { msg: string };
+---
+
+<script is:inline define:vars={{ msg }}>
+  (function () {
+    var LIMIT = { monthly: 45, quarterly: 120, semiannual: 200, annual: 400 };
+    var now = new Date();
+    var today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    function ts(s) {
+      var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+      return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) : null;
+    }
+    var nodes = document.querySelectorAll('[data-verified][data-cadence]');
+    for (var i = 0; i < nodes.length; i++) {
+      var el = nodes[i];
+      var stale = false;
+      var v = ts(el.getAttribute('data-verified'));
+      var lim = LIMIT[el.getAttribute('data-cadence')];
+      if (v !== null && lim && (today - v) / 86400000 > lim) stale = true;
+      var ex = ts(el.getAttribute('data-expires'));
+      if (ex !== null && today > ex) stale = true;
+      if (!stale) continue;
+      el.classList.add('is-stale');
+      var note = el.querySelector('.tv-fact-stale');
+      if (note) note.hidden = false;
+      else el.setAttribute('title', msg);
+    }
+  })();
+</script>
