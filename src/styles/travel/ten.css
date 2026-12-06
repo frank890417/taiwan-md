@@ -1,6 +1,7 @@
 /* ten.css — tw-ten 行前十件事。識別 token only。
  * 容器 ≥640px 兩欄、由上往下排（左欄 1–5、右欄 6–10），以下一欄。每列是原生 <details>：
- * summary 是「48px 小磚｜編號（Mono，在磚旁的紙上）｜標籤＋short｜展開記號」，展開才是完整 claim 與「看細節」。 */
+ * summary 是「編號（Mono）｜標籤＋short｜展開記號」，展開才是完整 claim 與「看細節」。
+ * 2026-12-07 拿掉每列的小磚（圖跟內容對不上），樣式一併刪除。 */
 .travel-page .tv-ten-wrap {
   container-type: inline-size;
   margin: var(--space-4, 1.5rem) 0;
@@ -28,7 +29,7 @@
 }
 .travel-page .tv-ten .tv-ten-sum {
   display: grid;
-  grid-template-columns: 48px 1.9rem minmax(0, 1fr) 1.1rem;
+  grid-template-columns: 1.9rem minmax(0, 1fr) 1.1rem;
   column-gap: 0.7rem;
   align-items: center;
   padding: 0.5rem 0.15rem;
@@ -41,14 +42,6 @@
 .travel-page .tv-ten .tv-ten-sum:focus-visible {
   outline: 2px solid var(--id-brand);
   outline-offset: -2px;
-}
-.travel-page .tv-ten .tv-ten-tile {
-  display: block;
-  width: 48px;
-  height: 48px;
-  max-height: none;
-  object-fit: cover;
-  border-radius: 0;
 }
 .travel-page .tv-ten .tv-ten-no {
   font-family: var(--tv-font-num);
@@ -104,7 +97,7 @@
 }
 .travel-page .tv-ten .tv-ten-body {
   padding: 0 0.15rem 0.9rem;
-  padding-inline-start: calc(0.15rem + 48px + 0.7rem + 1.9rem + 0.7rem);
+  padding-inline-start: calc(0.15rem + 1.9rem + 0.7rem);
 }
 .travel-page .tv-ten .tv-ten-claim {
   margin: 0 0 0.45rem;
@@ -135,15 +128,11 @@
 }
 @container (max-width: 420px) {
   .travel-page .tv-ten .tv-ten-sum {
-    grid-template-columns: 44px 1.6rem minmax(0, 1fr) 1rem;
+    grid-template-columns: 1.6rem minmax(0, 1fr) 1rem;
     column-gap: 0.55rem;
   }
-  .travel-page .tv-ten .tv-ten-tile {
-    width: 44px;
-    height: 44px;
-  }
   .travel-page .tv-ten .tv-ten-body {
-    padding-inline-start: calc(0.15rem + 44px + 0.55rem);
+    padding-inline-start: calc(0.15rem + 1.6rem + 0.55rem);
   }
 }
 @media (prefers-reduced-motion: reduce) {

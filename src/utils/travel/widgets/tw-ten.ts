@@ -3,28 +3,14 @@
  *   標籤 | 事實 id | 錨點
  * 標籤是兩到四字的名詞（散文 md 裡寫，zh／en 各一份）；錨點是頁內段落 id（entry、getting-around…），可省略。
  *
- * 每列是原生 <details>（照 tw-checklist）：summary 放一片 48 px 小磚、編號（Mono，放在磚旁的紙上）、
+ * 每列是原生 <details>（照 tw-checklist）：summary 放編號（Mono）、
  * 標籤與事實的 short（第一組數字放大）；展開才是完整 claim（帶出處 ↗）與「看細節」連到 #錨點。
  * 預設收合、不靠 JS，內容仍在 HTML 裡。不可渲染的事實整列不畫，編號照實際畫出的列連續編。
- * 小磚十片輪流用現成的分類磚（順序寫死在 TILES），只當裝飾（alt 空）。
+ * 2026-12-07 拿掉每列的小磚：原本輪流套十片分類磚，圖跟內容對不上（評圖第五輪，計程車配調色盤、捷運配古錢）。
  */
 import { esc, type TravelWidget } from '../render-core';
 import { emphasizeNumber } from '../widget-utils';
 
-/** 十列輪流用的分類磚：相鄰兩列（含兩欄並排的同一列）底釉不同色。 */
-const TILES = [
-  'cat-people',
-  'cat-history',
-  'cat-technology',
-  'cat-geography',
-  'cat-art',
-  'cat-economy',
-  'cat-nature',
-  'cat-society',
-  'cat-music',
-  'cat-lifestyle',
-];
-const TILE_DIR = '/brand/tile/render';
 const ANCHOR_RE = /^[a-z0-9][a-z0-9-]*$/;
 
 const widget: TravelWidget = {
@@ -41,7 +27,6 @@ const widget: TravelWidget = {
       ctx.use(id);
       const short = ctx.pick(f.short) || ctx.pick(f.claim);
       const n = items.length + 1;
-      const tile = TILES[(n - 1) % TILES.length];
       const more =
         anchor && ANCHOR_RE.test(anchor)
           ? `<a class="tv-ten-more" href="#${esc(anchor)}">${ctx.zh ? '看細節' : 'Details'}<span class="tv-ten-more-ic" aria-hidden="true">${ctx.icon('arrow-down')}</span></a>`
@@ -49,7 +34,6 @@ const widget: TravelWidget = {
       items.push(
         `<li class="tv-ten-item"><details class="tv-ten-d" data-fact-id="${esc(id)}" ${ctx.staleAttrs(f)}>` +
           `<summary class="tv-ten-sum">` +
-          `<img class="tv-ten-tile" src="${TILE_DIR}/${tile}-256.webp" width="48" height="48" alt="" loading="lazy" decoding="async">` +
           `<span class="tv-ten-no">${String(n).padStart(2, '0')}</span>` +
           `<span class="tv-ten-txt"><span class="tv-ten-label">${esc(label)}</span>` +
           `<span class="tv-ten-short">${emphasizeNumber(short)}</span></span>` +

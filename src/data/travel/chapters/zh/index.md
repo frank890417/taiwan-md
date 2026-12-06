@@ -41,7 +41,7 @@ Geography/台灣地圖怎麼讀
 </details>
 
 ```tw-articles
-rail
+list
 Nature/台灣山岳與登山文化
 Culture/布農族小米歲時祭儀
 Culture/台灣廟會與陣頭文化
@@ -103,8 +103,6 @@ li-you-zong
 ## 入境 {#entry}
 
 ### 你的護照，免簽嗎？
-
-先選護照。免簽天數與條件會跟著變。
 
 ```tw-visa-free
 
@@ -295,13 +293,6 @@ Lifestyle/台灣交通系統 | 台灣人每天怎麼移動：鐵路、公路、�
 
 ```tw-articles
 list
-Lifestyle/台灣捷運發展史
-Lifestyle/台灣機車文化
-Lifestyle/台鐵鳴日號
-```
-
-```tw-articles
-rail
 Lifestyle/台灣高鐵
 Lifestyle/台灣的公車系統
 Lifestyle/台灣YouBike文化與城市微交通革命
@@ -376,10 +367,9 @@ money-and-phone.wifi.itaiwan
 </div>
 
 ```tw-articles
-rail
+list
 Economy/夜市經濟學
 Technology/台灣行動支付
-Food/茶葉蛋
 Food/台灣小吃
 ```
 
@@ -437,11 +427,10 @@ Culture/東港迎王船
 </div>
 
 ```tw-articles
-rail
+list
 Nature/颱風
 Culture/端午節
 Culture/中秋
-Culture/中元節
 ```
 
 ## 出事了 {#help strip}

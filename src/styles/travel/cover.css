@@ -105,9 +105,11 @@
   color: var(--tv-ink-2);
 }
 
-/* ── 牆下：一行文字目錄 ── */
+/* ── 牆下：一行文字目錄 ──
+ * 2026-12-07 藏起來：桌機有 sticky 左欄目錄、窄螢幕有 sticky 分頁列，這一排是第二份（評圖第五輪「目錄重複」）。
+ * 要恢復就把 display 改回 flex。 */
 .travel-page .tv-cover-toc {
-  display: flex;
+  display: none;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0.2rem 0.6rem;

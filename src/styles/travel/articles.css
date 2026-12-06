@@ -517,3 +517,16 @@
   .article-card-cta {
   color: var(--id-ink-2) !important;
 }
+
+/* 2026-12-07 評圖第五輪：分類標籤與「閱讀全文」的顏色是 ArticleCard 依分類寫在行內樣式的橘、紫、綠，
+ * 不在識別手冊的介面色裡。旅遊頁內一律改成墨色加細線；要贏過行內樣式只能用 !important。 */
+.travel-page
+  :is(.tw-articles, .tw-article)
+  :is(.article-card-badge, .article-card-pill) {
+  color: var(--id-ink-2) !important;
+  background: transparent !important;
+  border: 1px solid var(--id-line) !important;
+}
+.travel-page :is(.tw-articles, .tw-article) .article-card-cta {
+  color: var(--id-ink-2) !important;
+}
