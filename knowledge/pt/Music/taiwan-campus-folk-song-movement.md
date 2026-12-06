@@ -1,17 +1,17 @@
 ---
-title: 'O Movimento da Música Popular Taiwanesa'
-description: 'Do "cantar a nossa própria música" à mudança de toda a cena musical em chinês — a revolução cultural dos jovens da década de 1970'
+title: 'Movimento da Música Folclórica de Taiwan'
+description: 'No concerto de Tamkang em 3 de dezembro de 1976, Li Shuang-ze quebrou uma garrafa de Coca-Cola e questionou: "Por que cantamos músicas estrangeiras?", dando início a um movimento musical de dez anos. Desde as "Quatro Rimas da Saudade" de Yang Hsien e os cânticos ancestrais indígenas de Hu De-fu, até a geração de Qi Yu, Tsai Chin, Yeh Chia-hsiu e Li Chien-fu impulsionada pelos prêmios Golden Voice e Folk Song, canções como "Descendente do Dragão" e "Oliveira" espalharam-se pelo mundo de língua chinesa. Após o fim do movimento, o espírito de "cantar as próprias canções" continuou através de artistas como Lo Ta-yu, Cheer Chen e Zhang Xuan.'
 date: 2026-03-18
 category: 'Music'
 tags:
   [
-    'Movimento da Música Popular',
-    'Música Popular Universitária',
-    'Prêmio Jinyin',
-    'Li Shuangze',
-    'Yang Xian',
-    'Hu Defu',
-    'Cantar a nossa própria música',
+    'Movimento da música folclórica',
+    'Música folclórica universitária',
+    'Prêmio Golden Voice',
+    'Li Shuang-ze',
+    'Yang Hsien',
+    'Hu De-fu',
+    'Cantar as próprias canções',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 translatedFrom: 'Music/台灣民歌運動.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:f0f0fee4c84405d0'
 sourceBodyHash: 'sha256:61e39c0d29fd318e'
-translatedAt: '2026-11-02T00:50:34.474127+00:00'
+translatedAt: '2026-12-06T05:46:54.610270+00:00'
 ---
 
 # O Movimento da Música Popular Taiwanesa

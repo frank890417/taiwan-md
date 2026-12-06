@@ -1,17 +1,17 @@
 ---
-title: 'Hung Hsing-fu: A Estrela da Literatura Regionalista que Partiu Precocemente'
-description: 'Um dos novelistas mais importantes da literatura regionalista de Taiwan no pós-guerra. Nascido em uma família de agricultores pobres em Erlin, Changhua, ensinava em uma escola primária básica em Taichung durante o dia e escrevia à noite para registrar a rápida desintegração das zonas rurais de Taiwan. Com obras como "Heimian Qingzai", "Sanxi" e "Wutu", conquistou sucessivos prêmios literários; "Sanxi" e o ensaio "Impressão do Barco de Papel" foram selecionados por muitos anos para os livros didáticos do ensino fundamental e médio. Sem apelos políticos, ele deu voz aos agricultores e às pessoas comuns das camadas mais baixas apenas através de detalhes vívidos da vida cotidiana. Em 1982, durante a noite do tufão Andy, faleceu subitamente em um acidente de carro enquanto voltava para casa, aos trinta e dois anos.'
+title: 'Hong Xingfu: o gigante da literatura nativista que tombou prematuramente'
+description: 'Nasceu em 1949 em Erlin, Changhua, numa família pobre de agricultores por gerações; seu nome de nascimento era Hong Ma-cong, sendo o filho mais velho. Durante o dia, lecionava nas escolas primárias Danan em Xinshe, Taichung, e Shekou em Shengang; à noite, sob a luz de abajur do alojamento dos professores, escreveu obras como "Qingzi de Rosto Negro", "Peça Espalhada" e "Nossa Terra" como crônicas de um campo em rápida desintegração, sem gritar slogans políticos, apenas com detalhes de vida plenos dando voz aos camponeses. "Peça Espalhada" e "Impressão do Barco de Papel" foram selecionadas por longos anos para livros didáticos do ensino fundamental e médio. Na noite do tufão Andy em 1982, ele faleceu repentinamente em um acidente de carro no caminho de volta para casa, aos trinta e dois anos.'
 date: 2026-03-27
 category: 'People'
 tags:
   [
-    'Hung Hsing-fu',
-    'Literatura Regionalista',
-    'Literatura de Taiwan',
-    'Sanxi',
-    'Heimian Qingzai',
-    'Lendas Urbanas',
-    'Pessoas do Campo',
+    'Hong Xingfu',
+    'literatura nativista',
+    'literatura taiwanesa',
+    'Peça Espalhada',
+    'Qingzi de Rosto Negro',
+    'Lendas da Gente Comum',
+    'Gente do Campo',
     'Impressão do Barco de Papel',
     'Literatura de Changhua',
     'Erlin',
@@ -31,10 +31,10 @@ rationale:
   whos_pushing_back: '戰後現代主義純文學觀點對鄉土寫實技巧的質疑、當代課本選文去脈絡化抒情閱讀帶來的詮釋偏誤'
 relatedDiary: ['2026-09-13-005513-pr1712-review']
 translatedFrom: 'People/洪醒夫.md'
-sourceCommitSha: '6e8928c624'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:7a0754dc62002a77'
 sourceBodyHash: 'sha256:f80ea3550618f493'
-translatedAt: '2026-12-02T12:39:39.344361+00:00'
+translatedAt: '2026-12-06T05:51:15.308768+00:00'
 ---
 
 # Hong Hsin-fu: o astro do folclore rural que caiu cedo

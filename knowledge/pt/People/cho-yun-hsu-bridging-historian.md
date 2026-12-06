@@ -1,19 +1,19 @@
 ---
-title: 'Xu Zhuoyun: Escrevendo o longo rio da história da China com apenas dois dedos, os 95 anos do tio-avô de Wang Leehom'
-description: 'O historiador que escreveu o longo fluxo da história da China usando apenas dois dedos. Nascido em Xiamen em 1930, mudou-se para Taiwan com o governo nacionalista em 1949 e chegou a Pittsburgh em 1970. Apesar de ter uma deficiência física congênita que o manteve em uma cadeira de rodas por toda a vida, ele utilizou seus dois dedos funcionais para digitar e concluir quase 40 obras. Ele introduziu métodos das ciências sociais nas aulas de história de Taiwan e rejeitou o "Sinocentrismo", escrevendo a história da China sob a perspectiva das eras populares em sua obra "O Longo Rio". Vencedor do 6º Prêmio Tang de Sinologia em 2024, ele doou todo o prêmio de NT$ 50 milhões para estabelecer a "Bolsa Xu-Sun". Antes de falecer em 2025, deixou a frase: "No momento em que eu der meu último suspiro, ainda estarei aprendendo".'
+title: 'Xu Zhuoyun: escreveu uma longa história da China com dois dedos, os 95 anos do tio-avô materno de Wang Leehom'
+description: 'Nasceu em 1930 em Gulangyu, Xiamen; mudou-se para Taiwan com o governo nacionalista em 1949; foi para Pittsburgh em 1970 como historiador. Com deficiência física congênita, passou a vida em cadeira de rodas. Nos últimos anos, usou dois dedos funcionais para digitar no teclado e revisou o manuscrito oito vezes para concluir "China: Uma Macro História". Ele introduziu métodos de ciências sociais nas salas de aula de historiografia de Taiwan e, com "O Longo Rio: Uma História da China", escreveu a história da China para a era do povo comum, rejeitando o sino-centrismo. Em 2024, recebeu o 6º Prêmio Tang de Sinologia e doou todo o prêmio de 50 milhões de novos dólares taiwaneses para criar a Bolsa Xu-Sun. Faleceu em agosto de 2025 em Pittsburgh, aos 95 anos, tendo dito em vida: "No momento do meu último suspiro, ainda estarei aprendendo".'
 date: 2026-05-22
 category: 'People'
 tags:
   [
-    'Historiador',
-    'Historiografia',
-    'História da China',
-    'História Cultural',
-    'Acadêmico',
+    'historiador',
+    'historiografia',
+    'história da China',
+    'história cultural',
+    'acadêmico',
     'O Longo Rio',
     'Prêmio Tang',
     'Universidade de Pittsburgh',
-    'Acadêmico da Academia Sinica',
+    'acadêmico da Academia Sinica',
     'Wang Leehom',
     'Li Jianfu',
   ]
@@ -38,10 +38,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/許倬雲.md'
-sourceCommitSha: 'a68b05946f'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:a7dc8d1152c0f436'
 sourceBodyHash: 'sha256:5272c869278fa371'
-translatedAt: '2026-12-02T18:29:06.585853+00:00'
+translatedAt: '2026-12-06T05:56:32.057167+00:00'
 ---
 
 # Hsu Cho-yun: Dois dedos escrevem um longo rio da história chinesa, os noventa e cinco anos do tio-avô de Wang Lee-hom
