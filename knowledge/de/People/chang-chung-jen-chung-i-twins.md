@@ -1,14 +1,14 @@
 ---
-title: 'Chang Chung-jen und Chang Chung-yi: Das Leben begann erst nach der Trennung'
-description: 'Im Jahr 1979 gelang es einem multidisziplinären Team von über 36 Personen am National Taiwan University Hospital in einer 12-stündigen Operation, die Brüder Chang Chung-jen und Chang Chung-yi zu trennen. Die beiden wurden 1976 in Kaohsiung geboren und teilten sich ein Becken sowie ein drittes Bein; dies war der erste erfolgreiche Fall der Trennung von siamesischen Zwillingen mit drei Beinen in Asien. Doch die Operation markierte nicht das Ende der Geschichte: Die darauffolgenden Krankheiten, Prothesen, Rehabilitationen, Berufe, Familien und die mediale Aufmerksamkeit ließen die beiden über 40 Jahre hinweg langsam ihre eigenen Leben entwickeln. Gleichzeitig zwangen sie Taiwan dazu, das Verhältnis zwischen medizinischem Durchbruch und individueller Autonomie neu zu überdenken.'
+title: 'Zhang Zhongren und Zhang Zhongyi: Erst nach der Trennung der Körper begann das Leben richtig'
+description: 'Am 23. Dezember 1976 sah die Hebamme im Kreißsaal von Qianjin in Kaohsiung zuerst den Kopf eines Babys, drei Beine und schließlich den Körper und Kopf des anderen Kindes. Drei Jahre später vollzog ein 36-köpfiges interdisziplinäres Team des National Taiwan University Hospital in einer 12-stündigen Operation die erste erfolgreiche Trennung siamesischer Zwillinge mit drei Beinen in Asien. Doch die Operation war kein Schlusspunkt: Die anschließenden Schmerzen, Prothesen, Rehabilitation, Arbeit, Familie und die mediale Aufmerksamkeit ließen die beiden Brüder über 40 Jahre hinweg langsam ihre eigenen Leben entwickeln und brachten Taiwan dazu, die Distanz zwischen medizinischem Durchbruch und persönlicher Autonomie neu zu überdenken.'
 date: 2026-08-20
 category: 'People'
 tags:
   [
-    'Chang Chung-jen',
-    'Chang Chung-yi',
+    'Zhang Zhongren',
+    'Zhang Zhongyi',
     'Siamesische Zwillinge',
-    'Trennungsvorgang',
+    'Trennungsoperation',
     'National Taiwan University Hospital',
   ]
 subcategory: '社會與公益'
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%A4%A7%E9%86%A
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張忠仁與張忠義.md'
-sourceCommitSha: '19ed30a279'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:be170ef9f4f5cc61'
 sourceBodyHash: 'sha256:d6a7dab1ca8fcb0c'
-translatedAt: '2026-12-02T12:47:20.440990+00:00'
+translatedAt: '2026-12-06T09:33:16.799677+00:00'
 ---
 
 > **30-Sekunden-Überblick**: 1979 führten 36 Mediziner der Nationalen Taiwan University Hospital in einem 12-stündigen Eingriff eine Trennungsoperation an Chiang Chung-jen und Chiang Chung-yi durch. Dies war ein bedeutender Durchbruch in der taiwanesischen Medizingeschichte – aber kein Ende der Geschichte der Brüder. Schmerzen, Rehabilitation, Arbeit, Familie und mediale Aufmerksamkeit bildeten erst die wahre, lange Lebensgeschichte.

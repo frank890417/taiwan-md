@@ -1,21 +1,21 @@
 ---
-title: 'Hung Hsing-fu: Ein zu früh verstorbener Superstar der Heimatliteratur'
-description: 'Einer der bedeutendsten Vertreter der taiwanischen Heimatliteratur nach dem Krieg. Er stammte aus einer armen Bauernfamilie in Erlin, Changhua, unterrichtete tagsüber an einer Grundschule in Taichung und schrieb nachts über das sich rasant auflösende ländliche Taiwan. Mit Werken wie „Heimlicher Festtag“ (Heimian Qingzai), „Das Spiel“ (Sanxi) und „Mein Land“ (Wutu) gewann er nacheinander zahlreiche Literaturpreise; „Das Spiel“ sowie der Essay „Eindruck des Papierboots“ wurden über Jahre hinweg in die Lehrbücher für Mittelschulen aufgenommen. Ohne politische Parolen zu rufen, verlieh er Bauern und kleinen Leuten der Unterschicht durch detailreiche Lebensbeschreibungen eine Stimme. In der Nacht des Taifuns Andy im Jahr 1982 kam er auf dem Heimweg bei einem Autounfall ums Leben; er wurde erst 32 Jahre alt.'
+title: 'Hong Xingfu: Eine zu früh verstorbene Größe der nativistischen Literatur'
+description: '1949 in eine arme, seit Generationen bäuerliche Familie in Erlin, Changhua, geboren. Sein Geburtsname war Hong Ma-cong, er war der älteste Sohn der Familie. Tagsüber unterrichtete er an der Daan-Grundschule in Xinshe, Taichung, und an der Shekou-Grundschule in Shengang. Nachts schrieb er unter der Schreibtischlampe im Lehrerwohnheim mit Werken wie „Der schwarzgesichtige Qingzi“, „Dorftheater“ und „Mein Land“ Biografien eines sich rasch auflösenden Dorfes. Ohne politische Parolen zu rufen, ließ er Bauern allein durch reichhaltige Lebensdetails zu Wort kommen. „Dorftheater“ und „Eindrücke von Papierbooten“ waren jahrelang in den Lehrbüchern der Mittel- und Oberschulen vertreten. In der Nacht des Taifuns Andy 1982 starb er auf dem Heimweg bei einem Autounfall im Alter von 32 Jahren.'
 date: 2026-03-27
 category: 'People'
 tags:
   [
-    'Hung Hsing-fu',
-    'Heimatliteratur',
+    'Hong Xingfu',
+    'Nativistische Literatur',
     'Taiwanische Literatur',
-    'Das Spiel',
-    'Heimlicher Festtag',
-    'Alltagslegenden',
-    'Menschen vom Land',
-    'Eindruck des Papierboots',
-    'Literatur aus Changhua',
+    'Dorftheater',
+    'Der schwarzgesichtige Qingzi',
+    'Legenden aus dem Volksleben',
+    'Dorfbewohner',
+    'Eindrücke von Papierbooten',
+    'Changhua-Literatur',
     'Erlin',
-    'Shekou Grundschule',
+    'Shekou-Grundschule',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -31,10 +31,10 @@ rationale:
   whos_pushing_back: '戰後現代主義純文學觀點對鄉土寫實技巧的質疑、當代課本選文去脈絡化抒情閱讀帶來的詮釋偏誤'
 relatedDiary: ['2026-09-13-005513-pr1712-review']
 translatedFrom: 'People/洪醒夫.md'
-sourceCommitSha: '6e8928c624'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:7a0754dc62002a77'
 sourceBodyHash: 'sha256:f80ea3550618f493'
-translatedAt: '2026-12-02T11:05:17.785601+00:00'
+translatedAt: '2026-12-06T09:36:33.701031+00:00'
 ---
 
 # Hong Xingfu: Der früh untergegangene Stern der ländlichen Literatur
