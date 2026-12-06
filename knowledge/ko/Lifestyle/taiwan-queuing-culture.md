@@ -1,9 +1,9 @@
 ---
-title: '대만의 줄 서기: 요구된 질서에서 서로 지켜내는 공정성으로'
-description: '1979년 타이베이시는 줄 서기를 도시 관리에 포함시켰습니다. 지하철 승강장, 식당의 번호표 기계, 인기 있는 음식점 앞의 줄들은 이러한 신체 규율을 일상 서비스의 공정성 언어로 변화시켰습니다. 줄 서기는 시간 낭비처럼 보이지만, 낯선 사람들이 눈에 보이는 규칙을 함께 공유하게 합니다.'
+title: '대만의 줄서기: 요구된 질서에서 서로가 지키는 공정으로'
+description: "1979년 1월, 당시 타이베이 시장이었던 이등휘(李登輝)는 선착순 원칙과 시민 의식을 도시 행정에 도입하기 위해 '줄서기 운동' 구상을 제안했습니다. 1996년 MRT 무자선 개통 이후, 승강장 표시선과 '먼저 내리고 나중에 타기' 규칙은 이러한 신체적 규율을 매일의 출퇴근 동작으로 만들었고, 번호 호출기는 신체의 선을 추적 가능한 번호로 바꾸어 놓았습니다. 식당 대기부터 투표소 복도, 통신사 매장 앞의 긴 계약 대기 줄에 이르기까지, 줄서기는 겉보기에는 시간을 낭비하는 것처럼 보이지만 낯선 이들이 눈에 보이는 하나의 규칙을 공유하게 합니다. 이는 과거 정부가 국민에게 가르치던 것이었으나, 이제는 국민이 제도가 공정한지 확인하는 척도가 되었습니다."
 date: 2026-08-15
 category: 'Lifestyle'
-tags: ['생활', '줄 서기', '지하철', '도시 관리', '공공 예절', '소비 문화']
+tags: ['생활', '줄서기', 'MRT', '도시 행정', '공공 예절', '소비 문화']
 subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Main_Station_platfo
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/排隊.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:4be9409cec6c3551'
 sourceBodyHash: 'sha256:34547022abab25ff'
-translatedAt: '2026-11-07T01:22:01.212875+00:00'
+translatedAt: '2026-12-06T06:55:29.110824+00:00'
 ---
 
 # 타이완 줄서기: 요구된 질서에서 함께 지키는 공평함으로

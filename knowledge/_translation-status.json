@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T14:54:27+08:00",
-    "zhCommitHead": "dfd422ba77",
+    "lastUpdated": "2026-12-06T14:55:45+08:00",
+    "zhCommitHead": "dbb0f40c20",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -20,25 +20,25 @@
     "summary": {
       "en": {
         "total_zh": 1211,
-        "fresh": 1183,
+        "fresh": 1184,
         "stale": 5,
-        "metadata_stale": 19,
+        "metadata_stale": 18,
         "missing": 4,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1211,
-        "fresh": 1186,
+        "fresh": 1187,
         "stale": 2,
-        "metadata_stale": 20,
+        "metadata_stale": 19,
         "missing": 3,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1211,
-        "fresh": 1179,
+        "fresh": 1180,
         "stale": 7,
-        "metadata_stale": 20,
+        "metadata_stale": 19,
         "missing": 5,
         "orphan": 0
       },
@@ -108,9 +108,9 @@
       },
       "de": {
         "total_zh": 1211,
-        "fresh": 1132,
+        "fresh": 1133,
         "stale": 28,
-        "metadata_stale": 49,
+        "metadata_stale": 48,
         "missing": 2,
         "orphan": 0
       }
@@ -51104,20 +51104,18 @@
         "ko": {
           "path": "ko/Lifestyle/taiwan-queuing-culture.md",
           "translatedFrom": "Lifestyle/排隊.md",
-          "sourceCommitSha": "67c4c72fc",
+          "sourceCommitSha": "14d15e8c3d",
           "sourceContentHash": "sha256:4be9409cec6c3551",
           "sourceBodyHash": "sha256:34547022abab25ff",
-          "translatedAt": "2026-11-07T01:22:01.212875+00:00",
+          "translatedAt": "2026-12-06T06:55:29.110824+00:00",
           "translationLastCommit": "eb0b2e09",
           "translationLastModified": "2026-11-07T10:24:51+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 69045,
+          "bytes": 69526,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Lifestyle/taiwan-queuing-culture.md",
@@ -108099,20 +108097,18 @@
         "en": {
           "path": "en/People/lin-liang-childrens-literature.md",
           "translatedFrom": "People/林良.md",
-          "sourceCommitSha": "20dcddf339",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:ff949a14cc54475a",
           "sourceBodyHash": "sha256:99fcaed64626278d",
-          "translatedAt": "2026-11-25T06:00:28.200109+00:00",
+          "translatedAt": "2026-12-06T06:55:03.827535+00:00",
           "translationLastCommit": "0cf1b1fa",
           "translationLastModified": "2026-11-25T15:09:50+08:00",
           "inferred": false,
           "footnoteDefs": 37,
-          "bytes": 34439,
+          "bytes": 34408,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/lin-liang-childrens-literature.md",
@@ -108245,8 +108241,8 @@
           "sourceContentHash": "sha256:ff949a14cc54475a",
           "sourceBodyHash": "sha256:99fcaed64626278d",
           "translatedAt": "2026-12-06T05:19:24.057265+00:00",
-          "translationLastCommit": "a8e78df1",
-          "translationLastModified": "2026-11-25T16:46:18+08:00",
+          "translationLastCommit": "dbb0f40c",
+          "translationLastModified": "2026-12-06T14:54:27+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 67349,
@@ -121337,20 +121333,18 @@
         "ja": {
           "path": "ja/People/tsai-heipi.md",
           "translatedFrom": "People/蔡黑皮.md",
-          "sourceCommitSha": "3f269cde5e",
+          "sourceCommitSha": "4412b8d6bf",
           "sourceContentHash": "sha256:e43b16ae63cbdb17",
           "sourceBodyHash": "sha256:1cde30bd00a46d49",
-          "translatedAt": "2026-11-26T23:31:15.833171+00:00",
+          "translatedAt": "2026-12-06T06:55:16.004805+00:00",
           "translationLastCommit": "0a59dab6",
           "translationLastModified": "2026-11-27T09:02:06+08:00",
           "inferred": false,
           "footnoteDefs": 20,
-          "bytes": 43833,
+          "bytes": 43983,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/tsai-heipi.md",
@@ -121723,20 +121717,18 @@
         "de": {
           "path": "de/People/chi-cheng-flying-antelope.md",
           "translatedFrom": "People/紀政.md",
-          "sourceCommitSha": "0a6f7f667",
+          "sourceCommitSha": "ae8112b21d",
           "sourceContentHash": "sha256:ec85f3e1d7f5d977",
           "sourceBodyHash": "sha256:5932775fa82a34d0",
-          "translatedAt": "2026-11-05T22:20:27.781511+00:00",
+          "translatedAt": "2026-12-06T06:54:53.116614+00:00",
           "translationLastCommit": "8f2cf149",
           "translationLastModified": "2026-11-06T07:09:52+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 16525,
+          "bytes": 16590,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -126563,8 +126555,8 @@
           "sourceContentHash": "sha256:8480ea87d83796bf",
           "sourceBodyHash": "sha256:e0560a69303d3715",
           "translatedAt": "2026-12-06T06:41:05.790222+00:00",
-          "translationLastCommit": "eb69e3eb",
-          "translationLastModified": "2026-11-23T16:44:56+08:00",
+          "translationLastCommit": "dbb0f40c",
+          "translationLastModified": "2026-12-06T14:54:27+08:00",
           "inferred": false,
           "footnoteDefs": 56,
           "bytes": 118010,
@@ -227698,8 +227690,8 @@
           "sourceContentHash": "sha256:8258a0ced6980600",
           "sourceBodyHash": "sha256:3dda77b7510dd761",
           "translatedAt": "2026-12-06T05:36:02.567834+00:00",
-          "translationLastCommit": "2077c41c",
-          "translationLastModified": "2026-11-19T01:18:05+08:00",
+          "translationLastCommit": "dbb0f40c",
+          "translationLastModified": "2026-12-06T14:54:27+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 49617,
