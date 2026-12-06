@@ -38,6 +38,7 @@ const OWNERS = {
   'probe-': 'twmd-news-lens-weekly',
   'data-hub-': 'twmd-data-refresh',
   'outbound-': 'twmd-weekly-report-sun',
+  'changelog-': 'twmd-maintainer',
 };
 function ownerFor(id) {
   for (const [prefix, owner] of Object.entries(OWNERS)) {
@@ -457,6 +458,51 @@ try {
   }
 } catch {
   // python 不可用或逾時不擋 prebuild；outbound-channel-check.py 直接跑會印出原因
+}
+
+// ── 14. /changelog 只渲染最近 N 筆，而歷史比 N 長（2026-12-06 maintainer，issue #2174）。
+// 讀者 idlccp1984 回報「更新只顯示到 9999」：頁面標題那行印的是 commits.length，
+// 上限寫死在兩個地方（generate-changelog-data.js 的 LIMIT 與 changelog.template.astro
+// 傳給 fetchCommitFeed 的數字），歷史超過上限之後，被截掉的那一截不會留下任何痕跡——
+// 頁面只會把上限當成總數印出來。這裡不改上限（一頁已經 17MB，調它是設計決定，
+// 見 OBSERVER-QUEUE），只讓截斷量每次 prebuild 被算出來、有人讀得到。
+// 上限的數字從那兩個檔即時解析，不在這裡寫第三份（REFLEXES #17 計數只住一處）。
+try {
+  const feedSrc = readFileSync(
+    'scripts/core/generate-changelog-data.js',
+    'utf8',
+  );
+  const pageSrc = readFileSync(
+    'src/templates/changelog.template.astro',
+    'utf8',
+  );
+  const feedCap = Number((feedSrc.match(/const LIMIT = (\d+)/) || [])[1]);
+  const pageCap = Number((pageSrc.match(/fetchCommitFeed\((\d+)\)/) || [])[1]);
+  const total = Number(
+    execSync('git rev-list --count HEAD', {
+      encoding: 'utf8',
+      timeout: 20_000,
+    }).trim(),
+  );
+  if (feedCap && pageCap && feedCap !== pageCap) {
+    addAlert(
+      'changelog-cap-drift',
+      'yellow',
+      `/changelog 的上限兩邊不一樣：generate-changelog-data.js 寫 ${feedCap}、changelog.template.astro 寫 ${pageCap} — 兩個數字要一起改，不然預先算好的 feed 跟頁面要的筆數對不上`,
+      'generate-changelog-data.js × changelog.template.astro',
+    );
+  }
+  const cap = Math.min(feedCap || Infinity, pageCap || Infinity);
+  if (Number.isFinite(cap) && total > cap) {
+    addAlert(
+      'changelog-truncated',
+      'yellow',
+      `/changelog 只渲染最近 ${cap.toLocaleString('en-US')} 筆，main 上有 ${total.toLocaleString('en-US')} 筆，${(total - cap).toLocaleString('en-US')} 筆最舊的更新讀者看不到，而頁面把上限當總數印出來（issue #2174）— 一頁已經 17MB × 13 語，要分頁還是改成讀 JSON feed 是設計決定，見 OBSERVER-QUEUE`,
+      'git rev-list --count HEAD × changelog 兩處上限',
+    );
+  }
+} catch {
+  // git 不可用或檔案搬家不擋 prebuild
 }
 
 // ── output ───────────────────────────────────────────────────────────────
