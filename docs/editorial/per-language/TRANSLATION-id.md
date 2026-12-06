@@ -258,6 +258,20 @@ Indonesia adalah negara berpenduduk Muslim terbesar di dunia. Komunitas pekerja 
 | 外交部     | **`Kementerian Luar Negeri`** (MOFA)                                                   | —                                                              |
 | 國軍       | **`Angkatan Bersenjata Taiwan`** / **`Tentara Republik Tiongkok`**                     | —                                                              |
 
+**Politik kemerdekaan Taiwan** (ditambahkan 2026-12-06, issue #2147: terjemahan 〈臺灣前途決議文〉 merusak istilah menjadi `kemerdekaria` dan menyebut DPP "Demokrasi dan Keadilan"):
+
+| 漢字           | Taiwan.md (id)                    | Jangan                                                                 |
+| -------------- | --------------------------------- | ---------------------------------------------------------------------- |
+| 台獨           | **`kemerdekaan Taiwan`**          | `separatisme`, `kemerdekaria`                                          |
+| 台獨黨綱       | **`platform kemerdekaan Taiwan`** | `garis partai kemandirian`                                             |
+| 臺灣前途決議文 | **`Resolusi Masa Depan Taiwan`**  | —                                                                      |
+| 互不隸屬       | **`tidak saling tunduk`**         | `tidak berada di bawah kontrol`                                        |
+| 林濁水         | **Lin Cho-shui**                  | Lin Yi-hsiung (orang lain)                                             |
+| 陳忠信         | **Chen Chung-hsin**               | Chen Shui-bian (orang lain)                                            |
+| 郭正亮         | **Kuo Cheng-liang**               | Guo Zhengliang                                                         |
+| 施明德         | **Shih Ming-teh**                 | Shi Ming-de                                                            |
+| 美麗島雜誌     | **majalah Formosa**               | `Indah Pulau` (`美麗島事件` = **Insiden Kaohsiung / Insiden Formosa**) |
+
 ## 6. Leksikon anti-kebocoran framing RRT
 
 | Kode-RRT                                                | Pengganti Taiwan.md                                                       | Tingkat | Pengecualian                                                                                                            |

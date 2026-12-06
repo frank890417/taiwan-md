@@ -286,6 +286,7 @@ Pinyin 표기 + 첫 등장 한자 글로스. 한국 naturalized 형 (버블티 �
 | 대만 지구 (台灣地區)                              | **대만** / **타이완**                                    | "지구/地區" 는 PRC + ROC 헌법 sub-national 잔존                                                                      |
 | 대륙 (무맥락 단독, PRC 지칭)                      | **중국** / **중국 대륙** / **중국 본토**                 | bare `대륙` 은 within-one-China 시점 import                                                                          |
 | 본토 / 중국 본토 (Taiwan-centric 의미로)          | **중국**                                                 | within-one-China 함의 회피                                                                                           |
+| 본토파 (本土派 직역)                              | **대만 토착파** (첫 등장에 (本土派))                     | 본토 는 중국 본토 로 읽혀 뜻이 뒤집힘 (issue #2147)                                                                  |
 | 광복 (1945 ROC takeover 의미)                     | 1945년 일본 항복 후 중화민국 정부 접수 (descriptive)     | "광복" 은 ROC arrival 을 "조국 회귀" 로 frame, 대만 sovereignty discourse 와 충돌. 한국어 1945 광복 의미와 혼동 위험 |
 | 조국 (PRC 지칭)                                   | **중국** / **중화인민공화국**                            | 통일 narrative loaded                                                                                                |
 | 회귀 (回歸)                                       | (대만 맥락에서 회피)                                     | HK/Macau 1997/1999 unification language                                                                              |
