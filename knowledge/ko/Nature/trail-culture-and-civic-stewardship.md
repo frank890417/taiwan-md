@@ -1,9 +1,9 @@
 ---
-title: '타이완의 등산로 문화와 시민 수호'
-description: '천리등산로협회부터 iTrail 플랫폼까지, 타이완 고유의 등산로 수호 문화와 시민과학 정신을 탐구하다'
+title: '대만의 트레일 문화와 시민의 수호'
+description: "2002년, 린종훙(林宗弘)과 쉬밍첸(徐銘謙)은 산악 애호가들에게 각지의 파손된 트레일 공사 사진을 보내달라고 요청하는 '계단과 작별하기' 캠페인을 시작했습니다. 2006년 황우슝(黃武雄), 오노(小野), 쉬런슈(徐仁修)는 천리 트레일 운동을 일으켰으며, 2012년에는 협회를 통해 '천연 트레일 손실 제로, 시멘트 트레일 증가 제로'를 제안했습니다. 2024년 6월에 시작된 iTrail 대만 트레일 수호 네트워크는 2026년 10월까지 총 2,702건의 보고를 누적했습니다. 협회 자원봉사자들이 신베이와 타이베이 외곽 산책로의 노면 상태를 조사한 결과, 2014년에는 타이베이시 시멘트 트레일 비율이 약 75%로 발표되었으나, 10년 후 재조사에서는 47%로 감소했습니다. 그럼에도 불구하고 신베이와 타이베이 지역의 시멘트 노면은 여전히 약 22km 순증가했습니다."
 date: 2026-03-19
 category: 'Nature'
-tags: ['자연', '등산로', '시민과학', '생태보전']
+tags: ['자연', '트레일', '시민 과학', '생태 보존']
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣步道文化與公民守護.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:d52ac46a55e0087a'
 sourceBodyHash: 'sha256:7ff26ffe138f6405'
-translatedAt: '2026-10-10T16:15:51+08:00'
+translatedAt: '2026-12-05T23:33:33.046996+00:00'
 ---
 
 # 타이완의 등산로 문화와 시민 수호
