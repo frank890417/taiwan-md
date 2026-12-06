@@ -1,9 +1,9 @@
 ---
-title: 'Chi Cheng : 10 records du monde, cinquante ans plus tard elle court encore pour la reconnaissance de Taïwan'
-description: "Chi Cheng, née en 1944 à Hsinchu, surnommée « l'antilope bondissante ». Aux Jeux olympiques de Mexico en 1968, elle a remporté le bronze au 80 mètres haies en 10,51 secondes, devenant la première femme taïwanaise à décrocher une médaille olympique en athlétisme, et a établi 10 records du monde au cours de sa carrière. Après sa retraite, elle a promu des courses sur route à Taïwan, et en 2024, elle a été nommée conseillère nationale à la présidence ; à plus de 80 ans, elle continue de militer pour la reconnaissance de Taïwan, préconisant que Taïwan participe aux Jeux olympiques de Los Angeles 2028 sous le nom de « Taïwan »."
+title: "Ji Cheng : 10 records du monde et une course pour l'identité de Taïwan qui dure depuis cinquante ans"
+description: "La plus grande athlète féminine de l'histoire de l'athlétisme taïwanais. Lors des Jeux olympiques de Mexico en 1968, elle a remporté la médaille de bronze au 80 mètres haies avec un temps de 10,51 secondes, devenant ainsi la première femme taïwanaise à obtenir une médaille olympique en athlétisme, avec un total de dix records du monde au cours de sa carrière. Après sa retraite, elle s'est consacrée à promouvoir la course à pied avec pour mission de « faire courir plus de Taïwanais » et a été nommée conseillère nationale auprès de la présidence en 2024. À plus de quatre-vingts ans, elle continue de militer pour la reconnaissance de son identité, plaidant pour que Taïwan participe aux Jeux olympiques de Los Angeles 2028 sous son propre nom."
 date: 2026-03-19
 category: 'People'
-tags: ['Sport', 'Athlétisme', 'Jeux olympiques', 'Haies', 'Records du monde']
+tags: ['sport', 'athlétisme', 'Jeux olympiques', 'haies', 'record du monde']
 subcategory: '體育'
 author: 'Taiwan.md'
 featured: false
@@ -15,10 +15,10 @@ evolveHistory:
     action: 'seo'
     reason: '照 ARTICLE-INBOX「人物條目 SEO batch」條目。SC 28 天 7,035 曝光 125 點擊（1.78%），查詢「紀政」5,062、「紀政幾歲」97、「紀政近況」93 曝光；description 放進「飛躍的羚羊」與 2024 國策顧問、2028 正名主張等現況。title 經人工審閱過，本輪不動'
 translatedFrom: 'People/紀政.md'
-sourceCommitSha: '0a6f7f667'
+sourceCommitSha: 'ae8112b21d'
 sourceContentHash: 'sha256:ec85f3e1d7f5d977'
 sourceBodyHash: 'sha256:5932775fa82a34d0'
-translatedAt: '2026-11-06T00:17:01.618712+00:00'
+translatedAt: '2026-12-06T07:39:23.629344+00:00'
 ---
 
 # Chi Cheng : 10 records du monde, cinquante ans de course pour la reconnaissance de Taïwan

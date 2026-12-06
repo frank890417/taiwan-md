@@ -1,12 +1,12 @@
 ---
-title: "Les files d'attente à Taïwan : de l'ordre imposé à l'équité mutuellement préservée"
-description: "En 1979, la ville de Taipei avait inscrit les files d'attente dans sa gouvernance urbaine ; les quais du métro, les systèmes de numérotation des restaurants et les files devant les petits restaurants populaires ont ensuite transformé cette discipline corporelle en un langage d'équité du service quotidien. Bien que faire la queue semble perdre du temps, cela permet aux étrangers de partager une règle visible."
+title: "Faire la queue à Taïwan : de l'ordre imposé à l'équité respectée par tous"
+description: "En janvier 1979, Lee Teng-hui, alors maire de Taipei, a lancé le concept du mouvement de la file d'attente, intégrant le principe du premier arrivé, premier servi et le savoir-vivre dans la gouvernance urbaine. Après l'ouverture de la ligne Wuzhou du métro en 1996, les marquages sur les quais et la règle de laisser descendre les passagers avant de monter ont transformé cette discipline corporelle en un geste quotidien de trajet, tandis que les systèmes d'appel numérique ont converti ces lignes physiques en numéros traçables. Qu'il s'agisse de l'attente au restaurant, des couloirs des bureaux de vote ou des longues files devant les boutiques de télécommunications pour changer de forfait, faire la queue semble être une perte de temps, mais cela permet à des inconnus de partager une règle visible ; ce qui était autrefois une chose que le gouvernement enseignait aux citoyens est devenu aujourd'hui l'étalon utilisé par les citoyens pour vérifier l'équité du système."
 date: 2026-08-15
 category: 'Lifestyle'
 tags:
   [
     'vie quotidienne',
-    "files d'attente",
+    "file d'attente",
     'métro',
     'gouvernance urbaine',
     'étiquette publique',
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Main_Station_platfo
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/排隊.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:4be9409cec6c3551'
 sourceBodyHash: 'sha256:34547022abab25ff'
-translatedAt: '2026-11-19T14:04:37.940836+00:00'
+translatedAt: '2026-12-06T06:26:34.282886+00:00'
 ---
 
 # Faire la queue à Taïwan : de l'ordre imposé à l'équité mutuellement respectée
