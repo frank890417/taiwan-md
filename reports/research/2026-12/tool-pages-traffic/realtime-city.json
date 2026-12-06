@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "mode": "realtime",
+    "dims": ["unifiedScreenName", "city", "deviceCategory"],
+    "metrics": ["activeUsers", "screenPageViews"]
+  },
+  "rowCount": 12,
+  "rows": [
+    {
+      "dims": ["開源台灣知識庫 | Taiwan.md", "", "mobile"],
+      "mets": ["42", "50"]
+    },
+    {
+      "dims": ["開源台灣知識庫 | Taiwan.md", "Zhongzheng District", "mobile"],
+      "mets": ["30", "26"]
+    },
+    {
+      "dims": ["開源台灣知識庫 | Taiwan.md", "Da’an District", "mobile"],
+      "mets": ["22", "26"]
+    },
+    {
+      "dims": ["開源台灣知識庫 | Taiwan.md", "Zhongli District", "mobile"],
+      "mets": ["9", "10"]
+    },
+    {
+      "dims": ["開源台灣知識庫 | Taiwan.md", "Zhongshan District", "mobile"],
+      "mets": ["9", "10"]
+    },
+    {
+      "dims": ["開源台灣知識庫 | Taiwan.md", "", "desktop"],
+      "mets": ["8", "8"]
+    },
+    {
+      "dims": ["開源台灣知識庫 | Taiwan.md", "Banqiao District", "mobile"],
+      "mets": ["8", "10"]
+    },
+    {
+      "dims": ["開源台灣知識庫 | Taiwan.md", "East District", "mobile"],
+      "mets": ["7", "6"]
+    },
+    {
+      "dims": ["開源台灣知識庫 | Taiwan.md", "Lingya District", "mobile"],
+      "mets": ["6", "7"]
+    },
+    {
+      "dims": ["開源台灣知識庫 | Taiwan.md", "Sanmin District", "mobile"],
+      "mets": ["5", "8"]
+    },
+    {
+      "dims": ["開源台灣知識庫 | Taiwan.md", "Xinyi District", "mobile"],
+      "mets": ["5", "6"]
+    },
+    {
+      "dims": ["開源台灣知識庫 | Taiwan.md", "Xitun District", "mobile"],
+      "mets": ["4", "7"]
+    }
+  ]
+}

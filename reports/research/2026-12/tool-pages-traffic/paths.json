@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "mode": "report",
+    "start": "2026-11-10",
+    "end": "today",
+    "dims": ["pagePath", "pageTitle"],
+    "metrics": ["screenPageViews"],
+    "filter": ["pageTitle#勞保|租房"]
+  },
+  "rowCount": 0,
+  "rows": []
+}
