@@ -1,6 +1,6 @@
 ---
-title: 'Chi Cheng: Sie stellte 10 Weltrekorde auf, fünfzig Jahre später läuft sie immer noch für Taiwans Anerkennung'
-description: 'Chi Cheng, geboren 1944 in Hsinchu, bekannt als „Fliegende Antilope“. Bei den Olympischen Spielen 1968 in Mexiko-Stadt gewann sie im 80-Meter-Hürdenlauf mit 10,51 Sekunden die Bronzemedaille und wurde damit die erste Taiwanesin, die eine olympische Leichtathletik-Medaille gewann. In ihrer Karriere stellte sie 10 Weltrekorde auf. Nach ihrem Rücktritt förderte sie in Taiwan Straßenlaufveranstaltungen. 2024 wurde sie zur Nationalen Politikberaterin des Präsidialamts ernannt; auch mit über 80 Jahren setzt sie sich weiterhin für die Anerkennung Taiwans ein und fordert, dass Taiwan unter dem Namen „Taiwan“ an den Olympischen Spielen 2028 in Los Angeles teilnimmt.'
+title: 'Chi Cheng: Zehn Weltrekorde aufgestellt und auch nach fünfzig Jahren immer noch im Einsatz für die Anerkennung Taiwans'
+description: 'Die herausragendste Leichtathletin in der Geschichte Taiwans gewann bei den Olympischen Spielen 1968 in Mexiko Bronze über 80 Meter Hürden mit einer Zeit von 10,51 Sekunden. Sie war die erste taiwanesische Frau, die eine olympische Medaille in der Leichtathletik gewann, und stellte im Laufe ihrer Karriere insgesamt zehn Weltrekorde auf. Nach ihrem Rücktritt widmete sie sich der Förderung von Volksläufen unter dem Motto „Mehr Taiwaner zum Laufen bringen“ und wurde 2024 zur Regierungsberaterin des Präsidialamtes ernannt. Auch mit über 80 Jahren setzt sie sich weiterhin für die Bewegung zur internationalen Anerkennung ein und fordert, bei den Olympischen Spielen 2028 in Los Angeles unter dem Namen „Taiwan“ anzutreten.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -16,10 +16,10 @@ evolveHistory:
     action: 'seo'
     reason: '照 ARTICLE-INBOX「人物條目 SEO batch」條目。SC 28 天 7,035 曝光 125 點擊（1.78%），查詢「紀政」5,062、「紀政幾歲」97、「紀政近況」93 曝光；description 放進「飛躍的羚羊」與 2024 國策顧問、2028 正名主張等現況。title 經人工審閱過，本輪不動'
 translatedFrom: 'People/紀政.md'
-sourceCommitSha: '0a6f7f667'
+sourceCommitSha: 'ae8112b21d'
 sourceContentHash: 'sha256:ec85f3e1d7f5d977'
 sourceBodyHash: 'sha256:5932775fa82a34d0'
-translatedAt: '2026-11-05T22:20:27.781511+00:00'
+translatedAt: '2026-12-06T06:54:53.116614+00:00'
 ---
 
 # Chi Cheng: Zehn Weltrekorde, fünfzig Jahre lang weiter für Taiwan gelaufen

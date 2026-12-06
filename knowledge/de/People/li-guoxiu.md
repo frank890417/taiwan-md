@@ -1,15 +1,15 @@
 ---
 title: 'Li Kuo-hsiu'
-description: 'Gründer der Ping-Fong Acting Troupe, als „König der taiwanesischen Komödie“ gefeierter Theatermeister, gründete 1984 gemeinsam mit Lai Sheng-chuan und Li Li-chun die Performance Workshop, etablierte 1986 die Ping-Fong Acting Troupe, verfasste klassische Stücke wie „Shamlet“, „The Peking Opera Revelation“ und „Red Daughter“, trug humanistische Sorge mit Lachen, gewann 1980 den Golden Bell Award für Rundfunkbearbeitung, erhielt 1982 erneut einen Golden Bell Award, starb 2013 an Darmkrebs, hinterließ ein ästhetisches System darüber, wie Komödie menschliches Gewicht tragen kann, das bis heute unzählige taiwanesische Theaterschaffende beeinflusst.'
+description: 'Dramatiker, Schauspieler und Regisseur des modernen taiwanischen Theaters. Er wurde 1955 in Taipeh geboren; sein Vater war ein Meister der Herstellung handgefertigter Peking-Opernschuhe. 1980 gewann er den Golden Bell Award für Schnitt, 1982 wurde er mit dem Golden Bell Award als vielversprechendster Nachwuchsschauspieler ausgezeichnet. 1984 gründete er gemeinsam mit Lai Sheng-chuan und Li Li-chun das Performance Workshop. 1986 설립ierte er die Ping-Feng Theater Company unter dem Motto „Ein Stück inszenieren, eine Gruppe von Freunden gewinnen“ und schrieb Klassiker wie „Shamulet“, „Peking-Oper-Offenbarung“ und „Nüer Hong“. Er verstarb 2013 im Alter von 57 Jahren an Darmkrebs.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Li Kuo-hsiu',
-    'Ping-Fong Acting Troupe',
+    'Ping-Feng Theater Company',
     'Komödie',
     'Theater',
-    'Taiwanesisches Theater',
+    'Taiwanisches Drama',
   ]
 subcategory: '藝術與設計'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李國修.md'
-sourceCommitSha: 'f2b48b60c5'
+sourceCommitSha: 'c481d14f88'
 sourceContentHash: 'sha256:6ce83dd89e705886'
 sourceBodyHash: 'sha256:874193c9926520f1'
-translatedAt: '2026-11-24T04:21:53.211890+00:00'
+translatedAt: '2026-12-06T07:38:26.519622+00:00'
 ---
 
 # Li Guoxiu: Der König der taiwanischen Komödie

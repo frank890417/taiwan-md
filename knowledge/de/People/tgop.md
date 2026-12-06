@@ -1,16 +1,16 @@
 ---
-title: 'TGOP: Sieben Mitglieder, dreizehn Jahre ohne Austritte – eingestellt, aber nicht aufgelöst'
-description: 'TGOP besteht aus den sieben Mitgliedern Zhanrong, Zhanrui, Yinsheng, Jupiter, Dongzai, Nick und Shitou, die größtenteils ehemalige Mitschüler der Schauspielakademie sind. Im Jahr 2016 feierten sie mit „Super Blinde Cover“ die Marke von einer Million Followern; im darauffolgenden Jahr wurden sie die erste YouTuber-Gruppe Taiwans mit über zwei Millionen Abonnenten. Am Tag des Produktionsstopps im Februar 2024 fragte Zhanrong die Medien zuerst: „Gibt es eine Auflösung?“ Ein Unternehmen, zwei Videos pro Monat, sieben Personen, die gemeinsam drehen – das war ihre Art, berühmt zu werden, und zugleich die Last, die sie schließlich ablegten.'
+title: 'The TGOP: Sieben Mitglieder, dreizehn Jahre ohne Austritte, eingestellt, aber nicht aufgelöst'
+description: 'Ein aus sieben Personen bestehendes taiwanesisches Influencer-Kollektiv, dessen Mitglieder größtenteils ehemalige Kommilitonen einer Theaterakademie sind. Im Jahr 2011 luden sie ihr erstes Kurzvideo hoch und wurden durch die Serie „Klassische Zitate“, in der sie abwechselnd Kellner, Ausbilder oder Zahnärzte spielten, berühmt. 2017 wurden sie die erste YouTuber-Gruppe Taiwans mit über zwei Millionen Abonnenten. Sie veröffentlichten jeden 15. und 30. des Monats ein Video und beschäftigten zwanzig Mitarbeiter – der Erfolg brachte jedoch auch eine große Verantwortung mit sich. Im Februar 2024 stellten sie die Produktion von Langformat-Videos ein, lösten die Gruppe jedoch nicht auf; aus alten Videos geschnittene Shorts werden weiterhin regelmäßig hochgeladen.'
 date: 2026-08-17
 category: 'People'
 tags:
   [
-    'TGOP',
+    'The TGOP',
     'TGOP',
     'YouTuber',
-    'Influencer-Gruppe',
-    'Zhanrong & Zhanrui',
-    'Zheng Yinsheng',
+    'Influencer-Kollektiv',
+    'Zhan Rong & Zhan Rui',
+    'Cheng Yin-sheng',
     'Creator Economy',
     'Kurzvideos',
   ]
@@ -39,10 +39,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/這群人.md'
-sourceCommitSha: 'be13f04522'
+sourceCommitSha: 'ae8112b21d'
 sourceContentHash: 'sha256:8480ea87d83796bf'
 sourceBodyHash: 'sha256:e0560a69303d3715'
-translatedAt: '2026-11-19T21:45:28.694029+00:00'
+translatedAt: '2026-12-06T06:24:12.091425+00:00'
 ---
 
 # TGOP: Sieben Mitglieder, dreizehn Jahre ohne Austritte – Einstellung der Updates, aber keine Auflösung
