@@ -124,6 +124,30 @@
     padding-inline-start: var(--space-4);
   }
 }
+/* 放進窄欄時（2026-12 T5b 入境段「通關與行李」佔 4 欄，桌機約 235–300 px）：
+ * 照欄寬（不是視窗寬）改成上面同一種直排，狀態一行、short 一行，不撐出欄外 */
+.travel-page .tv-more > .tv-checklist {
+  container-type: inline-size;
+}
+@container (max-width: 20rem) {
+  .travel-page .tv-ck-sum {
+    grid-template-columns: minmax(0, 1fr) 1.25rem;
+    row-gap: 0.2rem;
+  }
+  .travel-page .tv-ck-state {
+    grid-column: 1;
+  }
+  .travel-page .tv-ck-short {
+    grid-column: 1;
+  }
+  .travel-page .tv-ck-chev {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  .travel-page .tv-ck-claim {
+    padding-inline-start: var(--space-4);
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .travel-page .tv-ck-chev {
     transition: none;

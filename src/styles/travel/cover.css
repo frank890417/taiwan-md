@@ -1,0 +1,228 @@
+/* cover.css — 旅遊手冊首頁封面：旅遊花磚牆＋素面板（TravelCover.astro；2026-12 第二次改版，T1）。
+ * 桌機與平板（≥720）：12×4 牆滿外框（1,200 時每片 100 px），面板佔第 4–9 欄、第 2–3 列（左右上下各 25%）。
+ * 手機（<720）：6×3 牆滿版，面板改成牆下的紙（同一個 h1）。
+ * 識別手冊：字只放在紙上（面板是紙色素底），1px 線、直角、無陰影；釉色只在磚圖裡。 */
+
+.travel-page .tv-cover {
+  padding: var(--space-4, 1.5rem) 0 0;
+}
+.travel-page .tv-cover-frame {
+  box-sizing: content-box;
+  max-width: var(--tv-frame);
+  margin: 0 auto;
+  padding: 0 var(--space-page-x);
+}
+
+/* ── 牆 ── */
+.travel-page .tv-wall {
+  position: relative;
+  container-type: inline-size;
+  /* 牆圖與格位表的欄號是物理位置（第 1 欄在左），ar 頁也不能鏡像，透明連結才會疊在對的格上 */
+  direction: ltr;
+}
+.travel-page .tv-wall-art {
+  position: relative;
+  aspect-ratio: 3 / 1;
+  overflow: hidden;
+  background: var(--tv-paper-3);
+}
+.travel-page .tv-wall-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+}
+.travel-page .tv-wall-tiles,
+.travel-page .tv-wall-links {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: repeat(4, minmax(0, 1fr));
+}
+.travel-page .tv-wall-hole {
+  grid-column: 4 / span 6;
+  grid-row: 2 / span 2;
+}
+.travel-page .tv-wall-m {
+  display: none;
+}
+.travel-page .tv-wall-links {
+  z-index: 1;
+}
+.travel-page .tv-wall a.tv-wall-cell {
+  display: block;
+  border: 0;
+  padding: 0;
+}
+.travel-page .tv-wall a.tv-wall-cell:focus-visible {
+  outline: 3px solid var(--tv-paper);
+  outline-offset: -6px;
+}
+
+/* ── 素面板（h1 住在這裡） ── */
+.travel-page .tv-cover-panel {
+  position: absolute;
+  z-index: 2;
+  inset-block: 25%;
+  inset-inline: 25%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.15rem, 0.6cqi, 0.5rem);
+  padding: 0.5rem clamp(0.75rem, 2cqi, 2rem);
+  background: var(--tv-paper);
+  border: 1px solid var(--tv-line-strong);
+  border-radius: 0;
+  text-align: center;
+}
+.travel-page .tv-cover-kicker {
+  margin: 0;
+  font-family: var(--tv-font-head);
+  font-size: clamp(0.72rem, 1.15cqi, 0.9rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-cover-title {
+  margin: 0;
+  font-family: var(--tv-font-title);
+  font-size: clamp(1.3rem, 3.4cqi, 2.6rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--tv-ink);
+}
+.travel-page .tv-cover-sub {
+  margin: 0;
+  max-width: 32em;
+  font-size: clamp(0.78rem, 1.4cqi, 1.05rem);
+  line-height: 1.5;
+  color: var(--tv-ink-2);
+}
+
+/* ── 牆下：一行文字目錄 ── */
+.travel-page .tv-cover-toc {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.6rem;
+  margin: 0.6rem 0 0;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-cover-toc-label {
+  font-family: var(--tv-font-head);
+  font-weight: 700;
+}
+.travel-page .tv-cover-toc ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* 分隔點掛在項目後面：換行時點留在行尾，不會跑到下一行行首 */
+.travel-page .tv-cover-toc li:not(:last-child)::after {
+  content: '·';
+  margin-inline: 0.45rem;
+  color: var(--tv-line-strong);
+}
+.travel-page .tv-cover-toc a {
+  border: 0;
+  padding: 0;
+  color: var(--tv-ink-2);
+  text-decoration: none;
+}
+.travel-page .tv-cover-toc a:hover,
+.travel-page .tv-cover-toc a:focus-visible {
+  color: var(--tv-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ── 牆下的紙：開場句＋查證戳記（桌機對齊內容欄；外層保留頁面方向，ar 的內容欄在左，padding 才會落在右邊） ── */
+.travel-page .tv-cover-paper {
+  margin: var(--space-4, 1.5rem) 0 0;
+}
+.travel-page .tv-cover-paper .bp-wrap {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+.travel-page .tv-cover-lede,
+.travel-page .tv-cover-lede p {
+  margin: 0;
+  max-width: 36em;
+  font-family: var(--tv-font-title);
+  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+  line-height: 1.6;
+  color: var(--tv-ink);
+}
+@media (min-width: 1024px) {
+  .travel-page .tv-cover-paper {
+    padding-inline-start: calc(var(--tv-toc-w) + var(--tv-toc-gap));
+  }
+}
+
+/* ── 手機：6×3 牆滿版，標題在牆下的紙上 ── */
+@media (max-width: 719px) {
+  .travel-page .tv-cover {
+    padding-top: 0;
+  }
+  .travel-page .tv-cover-frame {
+    padding: 0;
+  }
+  .travel-page .tv-wall-art {
+    aspect-ratio: 2 / 1;
+  }
+  .travel-page .tv-wall-d {
+    display: none;
+  }
+  .travel-page .tv-wall-m {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+  }
+  .travel-page .tv-wall-links.tv-wall-m {
+    inset: 0 0 auto;
+    aspect-ratio: 2 / 1;
+  }
+  .travel-page .tv-cover-panel {
+    position: static;
+    inset: auto;
+    align-items: flex-start;
+    gap: 0.25rem;
+    padding: 1rem var(--space-page-x) 0;
+    background: none;
+    border: 0;
+    text-align: start;
+  }
+  .travel-page .tv-cover-kicker {
+    font-size: 0.8rem;
+  }
+  .travel-page .tv-cover-title {
+    font-size: 1.75rem;
+  }
+  .travel-page .tv-cover-sub {
+    font-size: 0.95rem;
+  }
+  .travel-page .tv-cover-toc,
+  .travel-page .tv-cover-paper {
+    padding: 0 var(--space-page-x);
+  }
+  .travel-page .tv-cover-toc {
+    margin-top: 0.75rem;
+    font-size: 0.78rem;
+  }
+  .travel-page .tv-cover-paper {
+    margin-top: 1rem;
+    margin-bottom: 0.75rem;
+  }
+}

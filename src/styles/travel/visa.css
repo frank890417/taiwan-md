@@ -268,6 +268,75 @@
   }
 }
 
+/* 滿版（容器 ≥720px，2026-12 T5b）：三張天數卡並排一列，天數大字（Mono）在卡頂、條件文字吃整張卡寬；
+ * 列高由最長的那張（14 天，兩組）決定，其他卡靠上。窄欄或手機照舊一張一列、天數在 inline-start。 */
+.travel-page .tv-visa {
+  container-type: inline-size;
+}
+@container (min-width: 720px) {
+  .travel-page .tv-vgroups {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 0.8rem;
+  }
+  .travel-page .tv-vgroup {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.4rem;
+    padding: 0.6rem 0.75rem 0.7rem;
+  }
+  .travel-page .tv-vg-days {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 0.35rem;
+  }
+  .travel-page .tv-vg-u {
+    margin-top: 0;
+  }
+  .travel-page .tv-vg-title {
+    font-size: 1rem !important;
+  }
+  .travel-page .tv-vg-cond {
+    font-size: 0.8rem;
+    line-height: 1.55;
+  }
+  /* 選擇器（標籤在上）與答案卡左右並排；沒有 JS 時選擇器是 hidden，答案卡自己吃滿 */
+  .travel-page .tv-visa-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 0.8rem;
+  }
+  .travel-page .tv-visa-top > .tv-visa-tool {
+    flex: 0 0 min(18rem, 40%);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.3rem;
+    margin-bottom: 0;
+  }
+  .travel-page .tv-visa-top > .tv-visa-tool .tv-visa-select {
+    max-width: none;
+  }
+  .travel-page .tv-visa-top > .tv-visa-answer {
+    flex: 1 1 0;
+    min-width: 0;
+    margin-bottom: 0;
+  }
+  /* 「註記」「注意事項」兩個收合並排；展開後各自一欄清單 */
+  .travel-page .tv-visa-more {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.5rem;
+    align-items: start;
+    margin-top: 0.7rem;
+  }
+  .travel-page .tv-visa-more > details {
+    margin-top: 0;
+  }
+  .travel-page .tv-visa-more :is(.tv-visa-foot, .tv-visa-notes) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 @media (max-width: 719px) {
   .travel-page .tv-vgroup {
     grid-template-columns: 2.8rem 1fr;

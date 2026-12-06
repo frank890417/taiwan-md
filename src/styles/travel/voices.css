@@ -1,0 +1,112 @@
+/* voices.css — tw-voices「他們這樣說」。識別 token only。
+ * 一欄一人：引語宋體大字、姓名、一行身分、出處一行。容器 ≥640px 三欄，以下一欄。
+ * 引號用九重葛色：依識別手冊，這是全頁唯一用到它的地方，其他 travel 樣式不准用。 */
+.travel-page .tv-voices-wrap {
+  container-type: inline-size;
+  margin: var(--space-4, 1.5rem) 0;
+}
+.travel-page .tv-voices {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@container (min-width: 640px) {
+  .travel-page .tv-voices {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 2rem;
+  }
+}
+.travel-page .tv-voices .tv-voice {
+  margin: 0;
+  padding: 1.1rem 0 1.4rem;
+  border-top: 1px solid var(--id-line);
+}
+.travel-page .tv-voices .tv-voice-fig {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin: 0;
+}
+.travel-page .tv-voices .tv-voice-about {
+  margin: 0 0 0.5rem;
+  max-width: none;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--id-ink-3);
+}
+.travel-page .tv-voices .tv-voice-q {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  quotes: none;
+}
+.travel-page .tv-voices .tv-voice-q p {
+  margin: 0;
+  max-width: none;
+  /* 開引號懸在行首外面，引文的字跟下面的姓名對齊 */
+  padding-inline-start: 1em;
+  text-indent: -1em;
+  font-family: var(--tv-font-title);
+  font-size: clamp(1.18rem, 2vw, 1.34rem);
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: 0.02em;
+  color: var(--id-ink-1);
+  text-wrap: pretty;
+}
+.travel-page:lang(en) .tv-voices .tv-voice-q p {
+  padding-inline-start: 0.45em;
+  text-indent: -0.45em;
+  font-size: clamp(1.14rem, 1.9vw, 1.28rem);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.travel-page .tv-voices .tv-voice-mark {
+  color: var(--id-signal);
+}
+.travel-page .tv-voices .tv-voice-who {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  margin-top: auto;
+  padding-top: 0.9rem;
+}
+.travel-page .tv-voices .tv-voice-name {
+  font-family: var(--tv-font-title);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--id-ink-1);
+}
+.travel-page .tv-voices .tv-voice-role {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--id-ink-2);
+}
+.travel-page .tv-voices .tv-voice-src {
+  margin-top: 0.55rem;
+  text-wrap: pretty;
+  font-size: 0.76rem;
+  line-height: 1.55;
+  color: var(--id-ink-3);
+}
+.travel-page .tv-voices .tv-voice-link {
+  color: var(--id-ink-2);
+  border-bottom: 0;
+  padding-bottom: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--id-line-strong);
+  text-underline-offset: 3px;
+}
+.travel-page .tv-voices .tv-voice-link:hover {
+  color: var(--id-ink-1);
+  text-decoration-color: currentColor;
+}
+@media print {
+  .travel-page .tv-voices .tv-voice {
+    break-inside: avoid;
+  }
+}

@@ -1,4 +1,6 @@
-/* year.css — tw-year 一年十二個月一覽。手機：一個月一列；桌機：一個月一欄（subgrid 對齊）。顏色照識別 v3.0。 */
+/* year.css — tw-year 一年十二個月一覽。一個月一欄（subgrid 對齊），各寬度同一種排法；顏色照識別 v3.0。
+ * 2026-12 T5b：三排長條（氣溫、雨量、颱風）各收約三分之一；窄螢幕（欄寬不夠時）整張圖在框裡橫向捲動，
+ * 左邊標籤欄固定不動；季節帶的字放在色條上方的紙上，寬度跨該季的月數，可換行。 */
 .travel-page .tv-year {
   --y-temp: #00806b;
   --y-rain: #3b5bab;
@@ -40,111 +42,102 @@
   line-height: 1.55;
 }
 .travel-page .tv-y-grid {
+  --y-label-w: 6.5rem;
+  --y-col-min: 3.4rem;
   list-style: none;
   margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
+  /* inline-start 不留內距：固定的標籤欄要貼齊框邊，捲過去的欄才不會從縫裡露出來 */
+  padding-block: 0.7rem;
+  padding-inline: 0 0.5rem;
+  display: grid;
+  grid-template-columns: var(--y-label-w) repeat(
+      12,
+      minmax(var(--y-col-min), 1fr)
+    );
+  grid-template-rows: auto auto 6rem 6rem 4rem auto;
+  row-gap: 0.15rem;
   border: 1px solid var(--id-line);
   border-radius: 8px;
   background: var(--id-paper);
-  overflow: hidden;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
 }
 .travel-page .tv-y-labels,
 .travel-page .tv-y-m {
   display: grid;
-  grid-template-columns: 2.6rem 1.1fr 1.35fr 0.6fr;
-  grid-template-areas: 'mo temp rain ty' '. band band band' '. hols hols hols';
-  column-gap: 0.6rem;
-  row-gap: 0.25rem;
-  padding: 0.5rem 0.75rem;
-  align-items: center;
+  grid-template-rows: subgrid;
+  grid-row: 1 / span 6;
+  padding: 0;
+  align-items: stretch;
 }
-.travel-page .tv-y-m {
-  border-top: 1px solid var(--id-line);
-}
+/* 標籤欄：橫向捲動時固定在 inline-start，紙底蓋住捲過去的欄 */
 .travel-page .tv-y-labels {
-  grid-template-areas: 'l0 l2 l3 l4';
+  grid-column: 1;
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 3;
+  padding-inline: 0.5rem;
   font-size: 0.68rem;
   line-height: 1.25;
   color: var(--id-ink-3);
-  background: var(--id-paper-2);
+  background: var(--id-paper);
 }
-.travel-page .tv-y-l0 {
-  grid-area: l0;
+.travel-page .tv-y-labels .tv-y-l {
+  align-self: end;
+  padding-bottom: 0.2rem;
 }
-.travel-page .tv-y-l1,
-.travel-page .tv-y-l5 {
-  display: none;
-}
-.travel-page .tv-y-l2 {
-  grid-area: l2;
-}
-.travel-page .tv-y-l3 {
-  grid-area: l3;
-}
-.travel-page .tv-y-l4 {
-  grid-area: l4;
+.travel-page .tv-y-m + .tv-y-m {
+  border-inline-start: 1px dashed var(--id-line);
 }
 .travel-page .tv-y-mo {
-  grid-area: mo;
   font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
   font-weight: 700;
   font-size: 0.95rem;
+  text-align: center;
+  padding-bottom: 0.2rem;
   color: var(--id-ink-1);
-}
-.travel-page .tv-y-temp {
-  grid-area: temp;
-}
-.travel-page .tv-y-rain {
-  grid-area: rain;
-}
-.travel-page .tv-y-ty {
-  grid-area: ty;
-}
-.travel-page .tv-y-band {
-  grid-area: band;
-}
-.travel-page .tv-y-hols {
-  grid-area: hols;
-}
-.travel-page .tv-y-band:empty,
-.travel-page .tv-y-hols:empty {
-  display: none;
 }
 .travel-page .tv-y-c {
   min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 .travel-page .tv-y-track {
   position: relative;
   display: block;
-  height: 0.5rem;
+  width: 1rem;
+  flex: 1 1 auto;
+  min-height: 0;
   background: var(--id-paper-3);
 }
 .travel-page .tv-y-bar {
   position: absolute;
-  top: 0;
-  bottom: 0;
+  inset-inline: 0;
 }
 .travel-page .tv-y-barT {
-  left: calc(var(--a) * 1%);
-  width: calc((var(--b) - var(--a)) * 1%);
+  bottom: calc(var(--a) * 1%);
+  height: calc((var(--b) - var(--a)) * 1%);
   background: var(--y-temp);
 }
+.travel-page .tv-y-barR,
+.travel-page .tv-y-barY {
+  bottom: 0;
+  height: calc(var(--b) * 1%);
+  min-height: 2px;
+}
 .travel-page .tv-y-barR {
-  left: 0;
-  width: calc(var(--b) * 1%);
   background: var(--y-rain);
 }
 .travel-page .tv-y-barY {
-  left: 0;
-  width: calc(var(--b) * 1%);
   background: var(--y-ty);
 }
 .travel-page .tv-y-n {
   display: flex;
-  gap: 0.35rem;
-  margin-top: 0.2rem;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 0.25rem;
   font-family: var(--y-mono);
   font-variant-numeric: tabular-nums;
   font-size: 0.74rem;
@@ -156,15 +149,6 @@
   font-style: normal;
   color: var(--id-ink-3);
 }
-.travel-page .tv-y-temp .tv-y-n i {
-  order: 1;
-}
-.travel-page .tv-y-temp .tv-y-n b {
-  order: 2;
-}
-.travel-page .tv-y-temp .tv-y-n i::after {
-  content: ' –';
-}
 .travel-page .tv-y-n b {
   font-weight: 600;
 }
@@ -174,20 +158,28 @@
   color: var(--id-ink-3);
   white-space: nowrap;
 }
-.travel-page .tv-y-bd {
+/* 季節帶：月份欄底部一條色條；第一個月的條上方是說明字（紙底，寬＝該季月數，可換行） */
+.travel-page .tv-y-c.tv-y-band {
   display: flex;
-  align-items: center;
-  min-height: 0.4rem;
-  font-size: 0.7rem;
-  line-height: 1.2;
-  color: #fff;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: stretch;
+  gap: 0.2rem;
 }
-.travel-page .tv-y-bd:not(.is-first) {
-  height: 0.4rem;
-}
-.travel-page .tv-y-bd.is-first {
-  padding: 0.12rem 0.45rem;
+.travel-page .tv-y-bdl {
+  position: relative;
   z-index: 2;
+  box-sizing: border-box;
+  width: calc(var(--span, 1) * 100%);
+  padding-inline: 0.3rem;
+  font-size: 0.7rem;
+  line-height: 1.3;
+  color: var(--id-ink-2);
+  background: var(--id-paper);
+}
+.travel-page .tv-y-bd {
+  display: block;
+  height: 0.45rem;
 }
 .travel-page .tv-bd-plum {
   background: var(--y-plum);
@@ -195,150 +187,39 @@
 .travel-page .tv-bd-ty {
   background: var(--y-ty);
 }
-:root[data-theme='dark'] .travel-page .tv-y-bd {
-  color: var(--id-paper);
-}
 .travel-page .tv-y-hols {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.2rem;
+  padding-top: 0.4rem;
 }
 .travel-page .tv-y-hol {
-  padding: 0.1rem 0.5rem;
+  padding: 0.15rem 0.1rem;
   border: 1px solid var(--id-line-strong);
-  border-radius: 16px;
-  font-size: 0.72rem;
+  border-radius: 8px;
+  font-size: 0.66rem;
   line-height: 1.4;
+  text-align: center;
   color: var(--id-ink-1);
 }
 .travel-page .tv-y-hol b {
+  display: block;
   font-family: var(--y-mono);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
 }
 
-@media (min-width: 900px) {
+/* 手機：標籤欄窄一點、長條再矮一點；整張圖寬約 2 倍螢幕，在框裡橫向捲動 */
+@media (max-width: 719px) {
   .travel-page .tv-y-grid {
-    display: grid;
-    grid-template-columns: 6.5rem repeat(12, minmax(0, 1fr));
-    grid-template-rows: auto 1.5rem 9rem 9rem 6rem auto;
-    padding: 0.7rem 0.5rem;
-    row-gap: 0.15rem;
-  }
-  .travel-page .tv-y-labels,
-  .travel-page .tv-y-m {
-    display: grid;
-    grid-template-rows: subgrid;
-    grid-row: 1 / span 6;
-    grid-template-areas: none;
-    grid-template-columns: none;
-    padding: 0;
-    border: 0;
-    column-gap: 0;
-    row-gap: 0;
-    align-items: stretch;
+    --y-label-w: 4.8rem;
+    --y-col-min: 4rem;
+    grid-template-rows: auto auto 5rem 5rem 3.5rem auto;
+    padding-block: 0.6rem;
+    padding-inline: 0 0.4rem;
   }
   .travel-page .tv-y-labels {
-    grid-column: 1;
-    background: none;
-    padding-inline-end: 0.5rem;
-  }
-  .travel-page .tv-y-labels > * {
-    grid-area: auto !important;
-    display: block !important;
-  }
-  .travel-page .tv-y-labels .tv-y-l {
-    align-self: end;
-    padding-bottom: 0.2rem;
-  }
-  .travel-page .tv-y-m > * {
-    grid-area: auto;
-  }
-  .travel-page .tv-y-mo {
-    text-align: center;
-    padding-bottom: 0.2rem;
-  }
-  .travel-page .tv-y-band:empty,
-  .travel-page .tv-y-hols:empty {
-    display: block;
-  }
-  .travel-page .tv-y-band {
-    display: block;
-    position: relative;
-    align-items: stretch;
-  }
-  .travel-page .tv-y-bd {
-    align-self: stretch;
-    height: 1.3rem;
-    font-size: 0.68rem;
-    white-space: nowrap;
-    overflow: visible;
-    position: relative;
-    z-index: 1;
-  }
-  .travel-page .tv-y-bd:not(.is-first) {
-    height: 1.3rem;
-  }
-  .travel-page .tv-y-c {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-  .travel-page .tv-y-track {
-    width: 1rem;
-    flex: 1 1 auto;
-    height: auto;
-    min-height: 0;
-  }
-  .travel-page .tv-y-barT {
-    left: 0;
-    right: 0;
-    width: auto;
-    top: auto;
-    bottom: calc(var(--a) * 1%);
-    height: calc((var(--b) - var(--a)) * 1%);
-  }
-  .travel-page .tv-y-barR,
-  .travel-page .tv-y-barY {
-    left: 0;
-    right: 0;
-    width: auto;
-    top: auto;
-    bottom: 0;
-    height: calc(var(--b) * 1%);
-    min-height: 2px;
-  }
-  .travel-page .tv-y-n {
-    flex-direction: column;
-    align-items: center;
-    gap: 0;
-    margin-top: 0.25rem;
-  }
-  .travel-page .tv-y-temp .tv-y-n i {
-    order: 2;
-  }
-  .travel-page .tv-y-temp .tv-y-n b {
-    order: 1;
-  }
-  .travel-page .tv-y-temp .tv-y-n i::after {
-    content: '';
-  }
-  .travel-page .tv-y-hols {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0.2rem;
-    padding-top: 0.4rem;
-  }
-  .travel-page .tv-y-hol {
-    border-radius: 8px;
-    text-align: center;
-    padding: 0.15rem 0.1rem;
-    font-size: 0.66rem;
-  }
-  .travel-page .tv-y-hol b {
-    display: block;
-  }
-  .travel-page .tv-y-m + .tv-y-m {
-    border-inline-start: 1px dashed var(--id-line);
+    padding-inline: 0.4rem;
   }
 }

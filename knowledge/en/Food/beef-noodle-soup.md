@@ -1,6 +1,6 @@
 ---
 title: 'Beef Noodle Soup'
-description: 'From the dietary taboo of "cows are helpers, do not eat beef" in an agrarian society to the post-war fusion of provincial culinary techniques into braised, clear, and tomato styles, this national dish carries memories of cross-Strait integration; recently, through dedicated food festivals and Michelin recommendations, it has leaped from street food to the global stage as a shining star of Taiwan''s diverse and inclusive food culture.'
+description: 'From the dietary taboo of "cows are helpers, do not eat beef" in an agrarian society to the post-war fusion of provincial culinary techniques into braised, clear, and tomato styles, this national dish carries memories of migrants from different provinces blending their cooking; recently, through dedicated food festivals and Michelin recommendations, it has leaped from street food to the global stage as a shining star of Taiwan''s diverse and inclusive food culture.'
 date: 2026-03-17
 category: 'Food'
 tags:

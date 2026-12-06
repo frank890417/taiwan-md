@@ -1,0 +1,253 @@
+{
+  "scenes": [
+    {
+      "id": "breakfast",
+      "title": {
+        "zh": "早餐店",
+        "en": "Breakfast shops"
+      },
+      "text": {
+        "zh": "飲料杯封膜上印的笑話和星座小語，是誰第一個印的？食力查到的結論是「目前已經不可考了」。",
+        "en": "Who first printed jokes and horoscope lines on the sealing film of drink cups? The food site foodNEXT concluded it is \"no longer traceable.\""
+      },
+      "article": "Food/台灣早餐文化",
+      "sourceClause": "封膜上那些冷笑話與星座運勢是誰第一個印的，飲食媒體查完的結論是「目前已經不可考了」",
+      "footnote": "[^fengmo]",
+      "image": "photo:danbing-soy-milk-taichung-2025",
+      "fallback": "tile:breakfast",
+      "checked": {
+        "url": "https://www.foodnext.net/science/packing/paper/5098136524",
+        "quote": "開始在封口膜的圖案上下足功夫，因此笑話、星座小語等概念就是在當時誕生的。不過第一家這麼做的業者是誰？目前已經不可考了。",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "convenience",
+      "title": {
+        "zh": "便利商店",
+        "en": "Convenience stores"
+      },
+      "text": {
+        "zh": "第一家 7-ELEVEN「長安門市」1980 年 2 月開幕，到 1983 年才開始 24 小時營業。",
+        "en": "Taiwan's first 7-ELEVEN, the Chang'an store, opened in February 1980. It only started opening 24 hours in 1983."
+      },
+      "article": "Lifestyle/台灣便利商店文化",
+      "sourceClause": "1980 年 2 月，第一家 7-ELEVEN「長安門市」開幕。一開始還沒有 24 小時營業，要到 1983 年才全天開門",
+      "footnote": "[^1]",
+      "image": "tile:tea-egg",
+      "checked": {
+        "url": "https://www.7-11.com.tw/Company/esg/aboutus.aspx",
+        "quote": [
+          "1980/02 第一家7-ELEVEN「長安門市」開幕",
+          "1983 開始24小時營業"
+        ],
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "trash-truck",
+      "title": {
+        "zh": "垃圾車",
+        "en": "Garbage trucks"
+      },
+      "text": {
+        "zh": "在台北，聽到〈給愛麗絲〉，就是黃色的垃圾車來了。《紐約時報》為這件事寫過專文。",
+        "en": "In Taipei, when you hear Für Elise, the yellow garbage truck is coming. The New York Times has written a feature about it."
+      },
+      "article": "Lifestyle/台灣垃圾車音樂",
+      "sourceClause": "《紐約時報》與《衛報》皆曾專文指出：「黃色垃圾車軍團播放古典音樂，引發了強烈的巴甫洛夫式反應（Pavlovian response）」",
+      "moreClauses": [
+        "伴隨著旋律，原本閉門不出的居民紛紛拎著大包小包從家門口湧出，像一場默契十足的黃昏密會，朝著那台漆著鵝黃色的移動鐵箱快步走去"
+      ],
+      "footnote": "[^6]",
+      "image": "photo:garbage-truck-xindong-street-2016",
+      "fallback": "tile:trash-truck",
+      "checked": {
+        "url": "https://tw.news.yahoo.com/%E7%B4%90%E6%99%82-%E8%A7%A3%E6%9E%90%E5%8F%B0%E7%81%A3-%E5%9E%83%E5%9C%BE%E8%BB%8A%E6%96%87%E5%8C%96-%E8%AE%9A%E4%B8%96%E7%95%8C%E5%90%8D%E6%9B%B2%E8%AE%8A%E5%8F%AC%E5%96%9A%E4%BF%A1%E8%99%9F%E9%82%84%E6%88%90%E6%B4%BB%E5%8A%9B%E5%85%AC%E6%B0%91%E7%A4%BE%E6%9C%83%E6%94%AF%E6%92%90-084319693.html",
+        "quote": [
+          "《紐約時報》日前特別撰文解析台灣的倒垃圾文化",
+          "在台北街頭，只要聽到世界名曲「給愛麗絲」的音樂響起，就會跟隨著一台漆著黃色外衣的垃圾車"
+        ],
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "scooter",
+      "title": {
+        "zh": "機車瀑布",
+        "en": "Scooter Waterfall"
+      },
+      "text": {
+        "zh": "上班尖峰時間，新北的機車騎士經三重過台北橋進台北，密到像瀑布往下倒，叫作「機車瀑布」。",
+        "en": "At rush hour, as people head to work, scooter riders from New Taipei cross the Taipei Bridge from Sanchong so densely that they look like a waterfall pouring down: the Scooter Waterfall."
+      },
+      "article": "Lifestyle/台北橋機車瀑布",
+      "sourceClause": "這種壯觀的流動感，被海內外攝影師與媒體生動地命名為「機車瀑布」（Scooter Waterfall）",
+      "footnote": "[^11]",
+      "image": "tile:cat-lifestyle",
+      "checked": {
+        "url": "https://time.udn.com/udntime/story/122835/7088971",
+        "quote": "台北大橋在每日上班交通尖峰時間，大量新北市騎士行經三重來到台北市上班，密密麻麻的程度宛如瀑布宣洩而下",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "fried-chicken",
+      "title": {
+        "zh": "鹽酥雞攤",
+        "en": "Fried chicken stands"
+      },
+      "text": {
+        "zh": "選好交給老闆下鍋炸，很多攤子起鍋前會丟一把九層塔，撒胡椒鹽，裝進紙袋。",
+        "en": "Pick what you want and hand it to the vendor for the fryer. Many stalls add a handful of basil at the end, then pepper salt, into a paper bag."
+      },
+      "article": "Food/台灣鹽酥雞",
+      "sourceClause": "你用夾子選好放進籃子，交給老闆，所有東西一起下鍋炸。起鍋前丟一把九層塔爆香，瀝油，撒胡椒鹽，拌蒜末，裝進紙袋",
+      "footnote": "[^6]",
+      "image": "photo:fried-chicken-stall-xinzhong-2014",
+      "fallback": "tile:cat-food",
+      "note": "2026-12-07 回歸審：夾子、籃子、全部一起下鍋在 [^6] 查不到，卡片只取來源撐得住的部分；九層塔照來源寫「很多攤子」。文章 l.36 待修。"
+    },
+    {
+      "id": "temple",
+      "title": {
+        "zh": "廟",
+        "en": "Temples"
+      },
+      "text": {
+        "zh": "俗話說「南王爺、中媽祖」「三月瘋媽祖、四月王爺生」。",
+        "en": "As the saying goes: \"Wangye in the south, Mazu in the center,\" and \"Mazu fever in the third month, Wangye's birthday in the fourth.\""
+      },
+      "article": "Culture/台灣宗教與寺廟文化",
+      "sourceClause": "「王爺信仰尤其盛於南臺灣，與臺灣中部的媽祖信仰並稱，俗曰：『南王爺、中媽祖』，又另稱『三月瘋媽祖、四月王爺生』。」",
+      "footnote": "[^26]",
+      "image": "photo:longshan-temple-incense-burner-dusk",
+      "fallback": "tile:cat-culture"
+    },
+    {
+      "id": "lantern",
+      "title": {
+        "zh": "天燈",
+        "en": "Sky lanterns"
+      },
+      "text": {
+        "zh": "平溪天燈的由來有好幾種說法，其中一種是：早年盜匪來時居民躲進山裡，盜匪走了就放天燈報平安，通知山上的人回家。平溪到 1988 年才第一次對外辦天燈活動。",
+        "en": "Pingxi's lanterns have several origin stories. In one, villagers hid in the hills when bandits came, and once the bandits left, lanterns went up to tell them it was safe to come home. Pingxi first held a lantern event open to outsiders in 1988."
+      },
+      "article": "Culture/天燈",
+      "sourceClause": "**留守村莊的壯丁施放天燈，作為向山上親人報平安的信號**",
+      "moreClauses": [
+        "1988 年（民國 77 年），平溪首次對外舉辦天燈活動 — 在那之前，這是純粹的在地習俗"
+      ],
+      "footnote": "[^9]",
+      "image": "photo:pingxi-lantern-festival-2014",
+      "fallback": "tile:lantern",
+      "checked": {
+        "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6",
+        "quote": [
+          "平溪天燈的起源亦有多種說法…後因盜匪侵擾，天燈轉而成為具有警示及信號的功能，通知躲在山上的村民們可以安心返鄉",
+          "早年十分地區盜匪四處流竄，居民被迫走避山間。盜匪離開後，居民以施放天燈作為報平安的訊息傳達，通知避難山區的人返家",
+          "民國77年(公元1988年)…首次對外舉辦放天燈"
+        ],
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "braised-pork-rice",
+      "title": {
+        "zh": "滷肉飯",
+        "en": "Braised pork rice"
+      },
+      "text": {
+        "zh": "北部人叫「滷肉飯」，南部人叫「肉燥飯」。",
+        "en": "In the north it's lu rou fan; in the south, rou zao fan."
+      },
+      "article": "Food/台灣滷肉飯",
+      "sourceClause": "北部人堅持叫「滷肉飯」，南部人則認為是「肉燥飯」",
+      "footnote": "[^2]",
+      "image": "photo:braised-pork-rice-taichung-2005",
+      "checked": {
+        "url": "https://zh.wikipedia.org/zh-tw/%E8%82%89%E8%87%8A%E9%A3%AF",
+        "quote": "在北台灣，滷肉飯指肉燥飯，在南台灣滷肉飯指的是炕肉飯",
+        "checkedAt": "2026-12-06"
+      },
+      "fallback": "tile:cat-food",
+      "note": "2026-12-07 回歸審：拿掉「同一碗飯」，文章下一句說兩者料理方式不同。照片是台中的魯肉飯（爌肉），合維基〈肉臊飯〉「在南台灣滷肉飯指的是炕肉飯」。"
+    }
+  ],
+  "voices": [
+    {
+      "id": "chen-shu-chu",
+      "quote": {
+        "zh": "謝謝大家沒有嫌棄我路邊攤賣菜。",
+        "en": "Thank you all for not looking down on me for selling vegetables at a roadside stall."
+      },
+      "name": {
+        "zh": "陳樹菊",
+        "en": "Chen Shu-chu"
+      },
+      "role": {
+        "zh": "台東中央市場菜販",
+        "en": "Vegetable vendor, Taitung Central Market"
+      },
+      "article": "People/陳樹菊",
+      "sourceClause": "她上台致詞：「謝謝大家沒有嫌棄我路邊攤賣菜。」",
+      "footnote": "[^13]",
+      "checked": {
+        "url": "https://udn.com/news/story/6928/8791319",
+        "quote": "獲頒台東大學名譽博士 陳樹菊：謝謝大家沒有嫌棄我路邊攤賣菜",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "yen-chang-shou",
+      "quote": {
+        "zh": "在為外國人服務的時候，我不是代表公司，我是代表台灣人。",
+        "en": "When I'm serving people from abroad, I'm not representing the company. I'm representing the people of Taiwan."
+      },
+      "name": {
+        "zh": "嚴長壽",
+        "en": "Chang-Shou Yen"
+      },
+      "role": {
+        "zh": "前亞都麗緻飯店總裁",
+        "en": "Former president, The Landis Taipei"
+      },
+      "article": "People/嚴長壽",
+      "sourceClause": "「在為外國人服務的時候，我不是代表公司，我是代表台灣人。」他後來在訪談中說",
+      "footnote": "[^4]",
+      "checked": {
+        "url": "https://500times.udn.com/wtimes/story/12670/4737416",
+        "quote": "在為外國人服務的時候，我不是代表公司，我是代表台灣人，如果我能讓外國人感動地回去的話，我覺得我做了一件好事。",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "li-you-zong",
+      "context": {
+        "zh": "談颱風天吃泡麵",
+        "en": "On instant noodles during typhoons"
+      },
+      "quote": {
+        "zh": "刻在我們的骨子裡，是曾經活過的符號。",
+        "en": "It's etched into our bones, a sign of the life we once lived."
+      },
+      "name": {
+        "zh": "李又宗",
+        "en": "Li You-zong"
+      },
+      "role": {
+        "zh": "影像工作者",
+        "en": "Filmmaker"
+      },
+      "article": "Society/颱風假",
+      "sourceClause": "停電後電鍋無法使用，全家煮一碗茄汁鯖魚罐頭湯麵，打上一個蛋，左鄰右舍互換不同口味的泡麵——這就是「颱風麵」的由來。他說這個習慣「刻在我們的骨子裡，是曾經活過的符號」。",
+      "footnote": "[^15]",
+      "checked": {
+        "url": "https://www.uho.com.tw/article-64790.html",
+        "quote": "對我們這些七年級來說，那是一種文化記憶使然，刻在我們的骨子裡，是曾經活過的符號。",
+        "checkedAt": "2026-12-06"
+      }
+    }
+  ]
+}

@@ -3,6 +3,8 @@
  * 臺北測站 1991–2020 月平均（最高／最低氣溫、雨量、雨日）＋全台侵臺颱風逐月次數（1911–2025，不是臺北）
  * ＋梅雨／颱風季帶（取自事實 id 的 short）＋2027 節日小標記（取自事實的 dates 欄）。
  * 只呈現資料，不推導最佳月份。數字全部看得見（沒有 JS 也完整）。
+ * 季節帶（2026-12 T5b）：色條只是條，字放在條上方的紙上（.tv-y-bdl），寬度＝該季的月數（--span），
+ * 可以換行，不再被欄寬截斷。版面一律一個月一欄；窄螢幕整張圖橫向捲動、左邊標籤欄固定（year.css）。
  */
 import { esc, type TravelWidget } from '../render-core';
 
@@ -66,7 +68,7 @@ const S = {
       '臺北平均最高／最低 °C',
       '臺北雨量 mm／雨日',
       '侵臺颱風 個',
-      '2027 節日',
+      '2027 主要節日',
     ],
     mo: (i: number) => `${i + 1} 月`,
     unitDay: '日',
@@ -83,7 +85,7 @@ const S = {
       'Taipei mean high / low °C',
       'Taipei rain mm / days',
       'Typhoons hitting Taiwan',
-      '2027 holidays',
+      'Major 2027 holidays',
     ],
     mo: (i: number) => MO_EN[i],
     unitDay: 'd',
@@ -117,8 +119,12 @@ const widget: TravelWidget = {
       (((v - a) / (b - a)) * 100).toFixed(1);
 
     // 季節帶：月份區間從事實 short 的數字讀
-    const bandAt: Array<{ cls: string; label: string; first: boolean } | null> =
-      Array(12).fill(null);
+    const bandAt: Array<{
+      cls: string;
+      label: string;
+      first: boolean;
+      span: number;
+    } | null> = Array(12).fill(null);
     for (const b of BANDS) {
       const f = ctx.byId[b.id];
       if (!ctx.isRenderable(f)) continue;
@@ -132,6 +138,7 @@ const widget: TravelWidget = {
           cls: b.cls,
           label: ctx.pick(f.short),
           first: k === +m[1],
+          span: +m[2] - +m[1] + 1,
         };
     }
 
@@ -195,7 +202,7 @@ const widget: TravelWidget = {
       items.push(
         `<li class="tv-y-m">` +
           `<span class="tv-y-mo">${esc(s.mo(i))}</span>` +
-          `<span class="tv-y-c tv-y-band">${b ? `<span class="tv-y-bd tv-bd-${b.cls}${b.first ? ' is-first' : ''}" title="${esc(b.label)}">${b.first ? esc(b.label) : ''}</span>` : ''}</span>` +
+          `<span class="tv-y-c tv-y-band">${b ? `${b.first ? `<span class="tv-y-bdl" style="--span:${b.span}">${esc(b.label)}</span>` : ''}<span class="tv-y-bd tv-bd-${b.cls}${b.first ? ' is-first' : ''}" title="${esc(b.label)}"></span>` : ''}</span>` +
           `<span class="tv-y-c tv-y-temp"><span class="tv-y-track"><span class="tv-y-bar tv-y-barT" style="--a:${pct(lo[i], tMin, tMax)};--b:${pct(hi[i], tMin, tMax)}"></span></span>` +
           `<span class="tv-y-n"><b>${hi[i]}</b><i>${lo[i]}</i></span></span>` +
           `<span class="tv-y-c tv-y-rain"><span class="tv-y-track"><span class="tv-y-bar tv-y-barR" style="--b:${pct(pr[i], 0, pMax)}"></span></span>` +

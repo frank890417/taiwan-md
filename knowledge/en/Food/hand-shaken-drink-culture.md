@@ -1,6 +1,6 @@
 ---
 title: "Taiwan's Hand-Shaken Drink Culture"
-description: "Starting with the birth of bubble tea in the 1980s, hand-shaken drinks have become one of this island's most iconic lifestyle symbols: from corner shops like 50 Lan and commercial district staples like Gong Tea to traditional Chun Shui Tang and trendy Mixue, colorful signs can be seen everywhere. Expanding into global markets through creative tea beverages, this culture records the Taiwanese people's pursuit of quality of life, passion for innovation, and shared memories."
+description: "Starting with the birth of bubble tea in the 1980s, hand-shaken drinks have become one of this island's most iconic lifestyle symbols: from corner shops like 50 Lan and commercial district staples like Gong Tea to traditional Chun Shui Tang and trendy Milksha, colorful signs can be seen everywhere. Expanding into global markets through creative tea beverages, this culture records the Taiwanese people's pursuit of quality of life, passion for innovation, and shared memories."
 date: 2026-03-19
 category: 'Food'
 tags:

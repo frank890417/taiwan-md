@@ -1,0 +1,332 @@
+{
+  "desktop": {
+    "cols": 12,
+    "rows": 4,
+    "panel": {
+      "col": 4,
+      "row": 2,
+      "w": 6,
+      "h": 2
+    },
+    "cells": [
+      {
+        "col": 1,
+        "row": 1,
+        "kind": "motif",
+        "slug": "sweet-potato",
+        "anchor": "taiwan"
+      },
+      {
+        "col": 2,
+        "row": 1,
+        "kind": "grammar"
+      },
+      {
+        "col": 3,
+        "row": 1,
+        "kind": "grammar"
+      },
+      {
+        "col": 4,
+        "row": 1,
+        "kind": "grammar"
+      },
+      {
+        "col": 5,
+        "row": 1,
+        "kind": "motif",
+        "slug": "breakfast",
+        "anchor": "scenes"
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "kind": "grammar"
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "kind": "grammar"
+      },
+      {
+        "col": 8,
+        "row": 1,
+        "kind": "motif",
+        "slug": "drink",
+        "anchor": "scenes"
+      },
+      {
+        "col": 9,
+        "row": 1,
+        "kind": "grammar"
+      },
+      {
+        "col": 10,
+        "row": 1,
+        "kind": "grammar"
+      },
+      {
+        "col": 11,
+        "row": 1,
+        "kind": "grammar"
+      },
+      {
+        "col": 12,
+        "row": 1,
+        "kind": "motif",
+        "slug": "lantern",
+        "anchor": "scenes"
+      },
+      {
+        "col": 1,
+        "row": 2,
+        "kind": "grammar"
+      },
+      {
+        "col": 2,
+        "row": 2,
+        "kind": "grammar"
+      },
+      {
+        "col": 3,
+        "row": 2,
+        "kind": "motif",
+        "slug": "trash-truck",
+        "anchor": "scenes"
+      },
+      {
+        "col": 10,
+        "row": 2,
+        "kind": "motif",
+        "slug": "hot-spring",
+        "anchor": "scenes"
+      },
+      {
+        "col": 11,
+        "row": 2,
+        "kind": "grammar"
+      },
+      {
+        "col": 12,
+        "row": 2,
+        "kind": "grammar"
+      },
+      {
+        "col": 1,
+        "row": 3,
+        "kind": "grammar"
+      },
+      {
+        "col": 2,
+        "row": 3,
+        "kind": "motif",
+        "slug": "tea-egg",
+        "anchor": "scenes"
+      },
+      {
+        "col": 3,
+        "row": 3,
+        "kind": "grammar"
+      },
+      {
+        "col": 10,
+        "row": 3,
+        "kind": "grammar"
+      },
+      {
+        "col": 11,
+        "row": 3,
+        "kind": "motif",
+        "slug": "transit",
+        "anchor": "getting-around"
+      },
+      {
+        "col": 12,
+        "row": 3,
+        "kind": "grammar"
+      },
+      {
+        "col": 1,
+        "row": 4,
+        "kind": "motif",
+        "slug": "umbrella",
+        "anchor": "when-to-go"
+      },
+      {
+        "col": 2,
+        "row": 4,
+        "kind": "grammar"
+      },
+      {
+        "col": 3,
+        "row": 4,
+        "kind": "grammar"
+      },
+      {
+        "col": 4,
+        "row": 4,
+        "kind": "motif",
+        "slug": "cat-lifestyle",
+        "anchor": "scenes"
+      },
+      {
+        "col": 5,
+        "row": 4,
+        "kind": "grammar"
+      },
+      {
+        "col": 6,
+        "row": 4,
+        "kind": "grammar"
+      },
+      {
+        "col": 7,
+        "row": 4,
+        "kind": "grammar"
+      },
+      {
+        "col": 8,
+        "row": 4,
+        "kind": "grammar"
+      },
+      {
+        "col": 9,
+        "row": 4,
+        "kind": "motif",
+        "slug": "cat-culture",
+        "anchor": "scenes"
+      },
+      {
+        "col": 10,
+        "row": 4,
+        "kind": "grammar"
+      },
+      {
+        "col": 11,
+        "row": 4,
+        "kind": "grammar"
+      },
+      {
+        "col": 12,
+        "row": 4,
+        "kind": "motif",
+        "slug": "cat-economy",
+        "anchor": "money-and-phone"
+      }
+    ]
+  },
+  "mobile": {
+    "cols": 6,
+    "rows": 3,
+    "cells": [
+      {
+        "col": 1,
+        "row": 1,
+        "kind": "motif",
+        "slug": "sweet-potato",
+        "anchor": "taiwan"
+      },
+      {
+        "col": 2,
+        "row": 1,
+        "kind": "grammar"
+      },
+      {
+        "col": 3,
+        "row": 1,
+        "kind": "motif",
+        "slug": "breakfast",
+        "anchor": "scenes"
+      },
+      {
+        "col": 4,
+        "row": 1,
+        "kind": "grammar"
+      },
+      {
+        "col": 5,
+        "row": 1,
+        "kind": "motif",
+        "slug": "drink",
+        "anchor": "scenes"
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "kind": "grammar"
+      },
+      {
+        "col": 1,
+        "row": 2,
+        "kind": "grammar"
+      },
+      {
+        "col": 2,
+        "row": 2,
+        "kind": "motif",
+        "slug": "trash-truck",
+        "anchor": "scenes"
+      },
+      {
+        "col": 3,
+        "row": 2,
+        "kind": "grammar"
+      },
+      {
+        "col": 4,
+        "row": 2,
+        "kind": "motif",
+        "slug": "lantern",
+        "anchor": "scenes"
+      },
+      {
+        "col": 5,
+        "row": 2,
+        "kind": "grammar"
+      },
+      {
+        "col": 6,
+        "row": 2,
+        "kind": "motif",
+        "slug": "hot-spring",
+        "anchor": "scenes"
+      },
+      {
+        "col": 1,
+        "row": 3,
+        "kind": "motif",
+        "slug": "transit",
+        "anchor": "getting-around"
+      },
+      {
+        "col": 2,
+        "row": 3,
+        "kind": "grammar"
+      },
+      {
+        "col": 3,
+        "row": 3,
+        "kind": "motif",
+        "slug": "tea-egg",
+        "anchor": "scenes"
+      },
+      {
+        "col": 4,
+        "row": 3,
+        "kind": "grammar"
+      },
+      {
+        "col": 5,
+        "row": 3,
+        "kind": "motif",
+        "slug": "umbrella",
+        "anchor": "when-to-go"
+      },
+      {
+        "col": 6,
+        "row": 3,
+        "kind": "grammar"
+      }
+    ]
+  }
+}

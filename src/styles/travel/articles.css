@@ -1,0 +1,519 @@
+/* articles.css — 旅遊手冊的文章區塊（tw-articles 三種形式）與行內小卡（tw-article）。
+ * 卡片本體是共用的 ArticleCard.astro（TravelProse.astro 換上），這裡只管旅遊頁上的四件事：
+ *   1. 外層排法：主打大卡寬格、四卡一排（桌機 4 欄／平板 2 欄／手機橫向捲動）、清單列
+ *   2. 識別手冊：卡片 1px 線、8px 圓角、不加陰影、hover 不浮起（ArticleCard 預設 premium
+ *      是 16px 圓角加陰影、embed 是 12px 加 hover 陰影，在這裡蓋回來）；顏色換成 --id-* token，深色自動切
+ *   3. 正文樣式外漏：.tv-prose a 的底線、.bp-prose p 的段距不該進卡片
+ *   4. 深色模式：dark-polish.css 的 [class*='card'] 會替卡片每一層鋪半透明底，歸零
+ * 排法用 container query 看區塊自己的寬，不看視窗：同一個區塊放在主欄或側欄都會挑對欄數。
+ * 方向一律 inline-start／inline-end（ar 頁右到左）。
+ * 2026-12 T5b 壓頁高：區塊外距 --space-5 → --space-4；四卡一排封面 160 → 120 px、卡內距收一點；
+ * 主打大卡封面 16:9 → 2:1；同一排重複的分類磚錯開半片（.tw-tile-alt-*，TravelProse 加）。 */
+
+.travel-page .tw-articles {
+  container-type: inline-size;
+  margin-block: var(--space-4, 1.5rem);
+}
+.travel-page .tw-articles-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+.travel-page .tw-articles-list > li {
+  margin: 0;
+  padding: 0;
+  min-inline-size: 0;
+  display: flex;
+}
+
+/* ── 共用：卡片外框與文字顏色（三種形式加行內小卡）───────────────────── */
+.travel-page :is(.tw-articles, .tw-article) a.article-card,
+.travel-page :is(.tw-articles, .tw-article) a.article-card:hover {
+  color: var(--id-ink-1);
+  text-decoration: none;
+}
+.travel-page :is(.tw-articles, .tw-article) .article-card :is(h3, h4, p) {
+  margin: 0;
+}
+.travel-page :is(.tw-articles, .tw-article) .article-card .article-card-title {
+  font-family: var(--tv-font-title, var(--font-title));
+  color: var(--id-ink-1);
+}
+.travel-page
+  :is(.tw-articles, .tw-article)
+  .article-card:hover
+  .article-card-title {
+  color: var(--id-brand);
+}
+.travel-page :is(.tw-articles, .tw-article) .article-card .article-card-desc {
+  color: var(--id-ink-2);
+}
+
+/* 查證狀態標籤：ArticleCard 寫死淺色，換成 token（🌱 進化中照實顯示，不藏） */
+.travel-page :is(.tw-articles, .tw-article) .article-card-stage.is-incubating {
+  border: 1px dashed var(--id-line-strong);
+  background: var(--id-paper-2);
+  color: var(--id-ink-2);
+}
+.travel-page :is(.tw-articles, .tw-article) .article-card-stage.is-verified {
+  border: 1px solid var(--id-line-strong);
+  background: var(--id-paper-2);
+  color: var(--id-ink-1);
+}
+.travel-page :is(.tw-articles, .tw-article) .article-card-stage.is-standard {
+  border: 1px solid var(--id-line);
+  background: var(--id-paper);
+  color: var(--id-ink-3);
+}
+
+/* ── 主打大卡、四卡一排：premium ───────────────────────────────────── */
+.travel-page .tw-articles .article-card.is-premium {
+  flex: 1 1 auto;
+  margin: 0;
+  border: 1px solid var(--id-line);
+  border-radius: var(--tv-radius, 8px);
+  background: var(--id-paper);
+  box-shadow: none;
+  transition: border-color 0.16s;
+}
+.travel-page .tw-articles .article-card.is-premium:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: var(--id-line-strong);
+  background: var(--id-paper);
+}
+.travel-page .tw-articles .article-card.is-premium .article-card-hero {
+  background-color: var(--id-paper-3);
+}
+.travel-page .tw-articles .article-card.is-premium .article-card-body {
+  padding: 0.8rem 0.9rem 0.9rem;
+  gap: 0.4rem;
+}
+/* 分類與查證狀態兩顆標籤：窄卡（四欄、手機）裡擠不下時換行，不要被卡片裁掉
+ * （ArticleCard 預設不換行，英文頁的 STANDARD ARTICLE 在 1,440 寬四欄會被切掉） */
+.travel-page .tw-articles .article-card.is-premium .article-card-premrow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.5rem;
+  max-inline-size: 100%;
+}
+.travel-page .tw-articles .article-card.is-premium .article-card-badge {
+  white-space: nowrap;
+  padding: 0.2rem 0.5rem;
+  letter-spacing: 0.06em;
+}
+.travel-page .tw-articles .article-card.is-premium .article-card-stage {
+  flex-shrink: 1;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  padding: 0.16rem 0.45rem;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  white-space: normal;
+}
+/* 沒有封面的文章：封面框放分類花磚（TravelProse 給 coverImage＝cat-<分類>.webp、加 .tw-tile-hero），
+ * 取代 ArticleCard 預設的分類色漸層＋圖示。字仍在下半的素色底上，不壓在磚上；磚上不加深色漸層。
+ * 封面是 inline background-image（ArticleCard 的寫法，不是 <img>），所以 srcset 用 image-set() 做：
+ * 根元素帶 --tw-tile-1x／--tw-tile-2x，只有兩個變數都在（style 裡有 --tw-tile-2x）才換，
+ * 而且包在 @supports 裡：不支援 image-set 的瀏覽器若吃到這條，var() 會讓整條失效、封面變空白。
+ * 要贏過 inline 的 background-image 只能用 !important。
+ * 排法：磚高＝封面框高、橫向重複、置中。和 cover 置中比過：cover 把方磚放大到框寬、
+ * 裁掉上下（主打大卡 16:9 框上下各約 22%），四角的花被切掉、只剩中間主圖放大；
+ * 重複保留整塊磚的圖樣，橫框裡讀起來像一面花磚牆。
+ * 要改成 cover：background-size: cover; background-repeat: no-repeat; 兩條即可。 */
+.travel-page
+  .tw-articles
+  .article-card.is-premium.tw-tile-hero
+  .article-card-hero {
+  background-color: var(--id-paper-2);
+  background-position: center;
+  background-size: auto 100%;
+  background-repeat: repeat-x;
+}
+.travel-page
+  .tw-articles
+  .article-card.is-premium.tw-tile-hero
+  .article-card-hero-overlay {
+  display: none;
+}
+@supports (background-image: image-set(url('x.webp') 1x)) {
+  .travel-page
+    .tw-articles
+    .article-card.is-premium.tw-tile-hero[style*='--tw-tile-2x']
+    .article-card-hero {
+    background-image: image-set(
+      var(--tw-tile-1x) 1x,
+      var(--tw-tile-2x) 2x
+    ) !important;
+  }
+}
+/* 同一排重複的分類磚：錯開半片。磚是「高＝封面框高」的正方形，半片＝框高的一半（--tw-hero-h），
+ * 所以只在框高固定的四卡一排用。兩個方向都重複鋪，露出的是磚與磚交會處：
+ * alt-1 斜向錯開（框中央是四片磚的角花）、alt-2 只上下錯開、alt-3 只左右錯開。 */
+.travel-page
+  .tw-articles--rail
+  .article-card.is-premium.tw-tile-hero:is(
+    .tw-tile-alt-1,
+    .tw-tile-alt-2,
+    .tw-tile-alt-3
+  )
+  .article-card-hero {
+  background-repeat: repeat;
+}
+.travel-page
+  .tw-articles--rail
+  .article-card.is-premium.tw-tile-alt-1
+  .article-card-hero {
+  background-position: calc(50% + var(--tw-hero-h) / 2)
+    calc(var(--tw-hero-h) / 2);
+}
+.travel-page
+  .tw-articles--rail
+  .article-card.is-premium.tw-tile-alt-2
+  .article-card-hero {
+  background-position: 50% calc(var(--tw-hero-h) / 2);
+}
+.travel-page
+  .tw-articles--rail
+  .article-card.is-premium.tw-tile-alt-3
+  .article-card-hero {
+  background-position: calc(50% + var(--tw-hero-h) / 2) 0;
+}
+/* 清單列的小方縮圖也一樣：li 帶 --tw-row-tile（同一張磚圖），改用重複鋪的背景、錯開半片（縮圖 3.5rem，半片 1.75rem），
+ * 原本的 <img> 只是藏起來（裝飾圖，alt 空、aria-hidden），版面不變 */
+.travel-page
+  .tw-articles--list
+  .tw-articles-item:is(.tw-tile-alt-1, .tw-tile-alt-2, .tw-tile-alt-3)
+  .article-card.is-row
+  .article-card-rowthumb.is-tile {
+  background-image: var(--tw-row-tile);
+  background-size: 3.5rem 3.5rem;
+  background-repeat: repeat;
+}
+.travel-page
+  .tw-articles--list
+  .tw-articles-item:is(.tw-tile-alt-1, .tw-tile-alt-2, .tw-tile-alt-3)
+  .article-card.is-row
+  .article-card-rowthumb.is-tile
+  img {
+  visibility: hidden;
+}
+.travel-page
+  .tw-articles--list
+  .tw-tile-alt-1
+  .article-card.is-row
+  .article-card-rowthumb.is-tile {
+  background-position: 1.75rem 1.75rem;
+}
+.travel-page
+  .tw-articles--list
+  .tw-tile-alt-2
+  .article-card.is-row
+  .article-card-rowthumb.is-tile {
+  background-position: 0 1.75rem;
+}
+.travel-page
+  .tw-articles--list
+  .tw-tile-alt-3
+  .article-card.is-row
+  .article-card-rowthumb.is-tile {
+  background-position: 1.75rem 0;
+}
+/* 閱讀分鐘：數字用 Mono（顏色是 ArticleCard 給的分類色） */
+.travel-page .tw-articles .article-card.is-premium .article-card-cta-label {
+  font-family: var(--tv-font-num);
+  font-weight: 500;
+}
+
+/* 主打大卡：外層佔 5 到 6 欄的寬格。T1 的內容欄 960 px、12 欄（layout.css .tv-grid），6 欄約 466 px，
+ * 單獨放時上限 480 px；放進 .tv-grid 的 .tv-span-5／.tv-span-6 格裡就填滿那一格（上限比格寬大，不影響）。
+ * 用 px 不用 rem：閱讀設定放大字級時 rem 會跟著變，寬格就不再是「5 到 6 欄」 */
+.travel-page .tw-articles--feature {
+  max-inline-size: var(--tw-feature-max, 480px);
+}
+.travel-page .tw-articles--feature .article-card.is-premium .article-card-hero {
+  block-size: auto;
+  aspect-ratio: 2 / 1;
+}
+.travel-page
+  .tw-articles--feature
+  .article-card.is-premium
+  .article-card-hero-icon {
+  font-size: 3.6rem;
+}
+.travel-page .tw-articles--feature .article-card.is-premium .article-card-body {
+  padding: 1rem 1.2rem 1.15rem;
+  gap: 0.5rem;
+}
+.travel-page
+  .tw-articles--feature
+  .article-card.is-premium
+  .article-card-title {
+  font-size: clamp(1.2rem, 2.2vw, 1.45rem);
+  line-height: 1.4;
+  -webkit-line-clamp: 3;
+}
+.travel-page .tw-articles--feature .article-card.is-premium .article-card-desc {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  -webkit-line-clamp: 3;
+}
+
+/* 四卡一排：手機橫向捲動（一次看到一張多一點，暗示可以滑），寬一點的區塊改格線。
+ * 門檻用 px：站上根字級會隨閱讀設定變（實測 18.9 px），rem 門檻在 1,022 px 寬時還停在 2 欄 */
+.travel-page .tw-articles--rail .tw-articles-list {
+  grid-auto-flow: column;
+  grid-auto-columns: min(78%, 17rem);
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: inline mandatory;
+  scroll-padding-inline: 0;
+  padding-block-end: 0.6rem;
+}
+.travel-page .tw-articles--rail .tw-articles-list > li {
+  scroll-snap-align: start;
+}
+/* 四卡一排的封面框高固定（錯開半片磚要用這個高度） */
+.travel-page .tw-articles--rail .article-card.is-premium {
+  --tw-hero-h: 120px;
+}
+.travel-page .tw-articles--rail .article-card.is-premium .article-card-hero {
+  block-size: var(--tw-hero-h);
+}
+.travel-page .tw-articles--rail .article-card.is-premium .article-card-desc {
+  -webkit-line-clamp: 3;
+}
+@container (min-width: 520px) {
+  .travel-page .tw-articles--rail .tw-articles-list {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow-x: visible;
+    scroll-snap-type: none;
+    padding-block-end: 0;
+  }
+}
+@container (min-width: 860px) {
+  .travel-page .tw-articles--rail .tw-articles-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* ── 清單列：row，小方縮圖在 inline-start，右邊上下兩行「分類＋狀態」「標題＋一行摘要」 ── */
+.travel-page .tw-articles--list .tw-articles-list {
+  gap: 0;
+}
+.travel-page .tw-articles--list .tw-articles-list > li {
+  border-block-start: 1px solid var(--id-line);
+}
+.travel-page .tw-articles--list .tw-articles-list > li:last-child {
+  border-block-end: 1px solid var(--id-line);
+}
+@container (min-width: 720px) {
+  .travel-page .tw-articles--list .tw-articles-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.5rem;
+  }
+  /* 兩欄時最後一列兩格都要收底線 */
+  .travel-page
+    .tw-articles--list
+    .tw-articles-list
+    > li:nth-last-child(2):nth-child(odd) {
+    border-block-end: 1px solid var(--id-line);
+  }
+}
+/* 剛好三篇的清單，夠寬時排成一列三欄（不留兩欄的半空列） */
+@container (min-width: 900px) {
+  .travel-page
+    .tw-articles--list
+    .tw-articles-list:has(> li:nth-child(3):last-child) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .travel-page
+    .tw-articles--list
+    .tw-articles-list:has(> li:nth-child(3):last-child)
+    > li {
+    border-block-end: 1px solid var(--id-line);
+  }
+}
+.travel-page .tw-articles--list .article-card.is-row {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  grid-template-areas:
+    'thumb pills'
+    'thumb body';
+  align-items: start;
+  align-content: start;
+  column-gap: 0.85rem;
+  row-gap: 0.25rem;
+  margin: 0;
+  padding: 0.75rem 0.5rem;
+  border: 1px solid transparent;
+  border-radius: var(--tv-radius, 8px);
+  background: transparent;
+  box-shadow: none;
+}
+.travel-page .tw-articles--list .article-card.is-row:hover {
+  border-color: transparent;
+  background: var(--id-paper-2);
+  transform: none;
+  box-shadow: none;
+}
+/* 沒縮圖（分類沒有花磚）時標籤與標題從最前面開始 */
+.travel-page
+  .tw-articles--list
+  .article-card.is-row:not(:has(.article-card-rowthumb)) {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    'pills'
+    'body';
+}
+.travel-page .tw-articles--list .article-card.is-row .article-card-rowthumb {
+  grid-area: thumb;
+  inline-size: 3.5rem;
+  block-size: 3.5rem;
+  border-radius: 0;
+  background: var(--id-paper-2);
+}
+.travel-page .tw-articles--list .article-card.is-row .article-card-pillgroup {
+  grid-area: pills;
+  margin: 0;
+  flex-wrap: wrap;
+  min-inline-size: 0;
+}
+/* 階段標籤（例：en「Evolving · Awaiting fact-check」）在窄欄（三欄清單、5 欄格裡的清單）可以折行，
+ * 不撐出卡片；做法同四卡一排的 premium 卡 */
+.travel-page .tw-articles--list .article-card.is-row .article-card-stage {
+  flex-shrink: 1;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  white-space: normal;
+}
+.travel-page .tw-articles--list .article-card.is-row .article-card-body {
+  grid-area: body;
+  min-inline-size: 0;
+  gap: 0.15rem;
+}
+.travel-page .tw-articles--list .article-card.is-row .article-card-title {
+  font-size: 1rem;
+  -webkit-line-clamp: 2;
+}
+.travel-page .tw-articles--list .article-card.is-row .article-card-desc {
+  font-size: 0.85rem;
+  -webkit-line-clamp: 1;
+}
+
+/* ── 行內小卡（既有 ```tw-article，ArticleCard embed）：只蓋回圓角與 hover 陰影 ── */
+.travel-page .tw-article {
+  margin-block: var(--space-4, 1.5rem);
+}
+.travel-page .tw-article .article-card.is-embed {
+  margin: 0;
+  border-radius: var(--tv-radius, 8px);
+  background: var(--id-paper);
+  border-color: var(--id-line);
+}
+.travel-page .tw-article .article-card.is-embed:hover {
+  border-color: var(--id-line-strong);
+  background: var(--id-paper);
+  box-shadow: none;
+}
+
+/* ── 深色模式：dark-polish.css 的 [class*='card'] 規則替卡片每一層鋪 6% 底，卡片內歸零。
+ * 選擇器多疊一個 .article-card 才贏過那條（0,6,0）。卡片本體的底用 token 的紙色。 ── */
+:root[data-theme='dark']
+  .travel-page
+  .tw-articles
+  .article-card.article-card
+  :is(
+    .article-card-body,
+    .article-card-premrow,
+    .article-card-premdate,
+    .article-card-title,
+    .article-card-desc,
+    .article-card-cta,
+    .article-card-cta-label,
+    .article-card-cta-arrow,
+    .article-card-hero-icon,
+    .article-card-pillgroup
+  ) {
+  background-color: transparent;
+}
+:root[data-theme='dark']
+  .travel-page
+  .tw-articles
+  .article-card.is-premium.article-card {
+  background-color: var(--id-paper);
+  border-color: var(--id-line);
+}
+:root[data-theme='dark']
+  .travel-page
+  .tw-articles
+  .article-card.is-premium.article-card:hover {
+  border-color: var(--id-line-strong);
+}
+:root[data-theme='dark']
+  .travel-page
+  .tw-articles
+  .article-card.is-premium.article-card
+  .article-card-hero {
+  background-color: var(--id-paper-3);
+}
+:root[data-theme='dark']
+  .travel-page
+  .tw-articles--list
+  .article-card.is-row.article-card {
+  background-color: transparent;
+  border-color: transparent;
+}
+:root[data-theme='dark']
+  .travel-page
+  .tw-articles--list
+  .article-card.is-row.article-card:hover {
+  background-color: var(--id-paper-2);
+}
+:root[data-theme='dark']
+  .travel-page
+  .tw-articles--list
+  .article-card.is-row.article-card
+  .article-card-rowthumb {
+  background-color: var(--id-paper-2);
+}
+:root[data-theme='dark']
+  .travel-page
+  :is(.tw-articles, .tw-article)
+  .article-card.article-card
+  .article-card-stage.is-incubating,
+:root[data-theme='dark']
+  .travel-page
+  :is(.tw-articles, .tw-article)
+  .article-card.article-card
+  .article-card-stage.is-verified {
+  background-color: var(--id-paper-2);
+}
+:root[data-theme='dark']
+  .travel-page
+  :is(.tw-articles, .tw-article)
+  .article-card.article-card
+  .article-card-stage.is-standard {
+  background-color: var(--id-paper);
+}
+/* 分類色是 ArticleCard 用 inline style 寫上去的，深色底上地理、科技這類深色系分類幾乎看不見
+ * （1,440 深色截圖：GEOGRAPHY 標籤與「10 min」）。深色模式下標籤字與閱讀分鐘改用墨色，
+ * 淡色底與外框仍是分類色；要贏過 inline style 只能用 !important，只在深色模式用。 */
+:root[data-theme='dark']
+  .travel-page
+  :is(.tw-articles, .tw-article)
+  .article-card
+  :is(.article-card-badge, .article-card-pill, .article-card-cta) {
+  color: var(--id-ink-1) !important;
+}
+:root[data-theme='dark']
+  .travel-page
+  .tw-articles
+  .article-card
+  .article-card-cta {
+  color: var(--id-ink-2) !important;
+}

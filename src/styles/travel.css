@@ -28,6 +28,10 @@
   --tv-font-num: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', monospace;
   --tv-radius: 8px;
   --tv-radius-chip: 16px;
+  /* 外框（2026-12 單頁）：桌機內容寬 1,200 = 目錄 200 + 間距 40 + 內容 960。規則在 styles/travel/layout.css */
+  --tv-frame: 1200px;
+  --tv-toc-w: 200px;
+  --tv-toc-gap: 40px;
 }
 .travel-page:lang(en) {
   --tv-font-title: 'Newsreader', Georgia, 'Times New Roman', serif;
@@ -83,7 +87,7 @@
   vertical-align: 0.15em;
 }
 .travel-page .tv-prose h3 {
-  margin: var(--space-5, 2rem) 0 0.4rem;
+  margin: var(--space-4, 1.5rem) 0 0.4rem;
   font-family: var(--tv-font-head);
   font-size: 1.1rem;
   font-weight: 700;
@@ -177,7 +181,7 @@
   padding: 0;
 }
 .travel-page .tv-rule {
-  padding: 0.75rem 0;
+  padding: 0.6rem 0;
   border-top: 1px solid var(--tv-line);
   color: var(--tv-ink);
   font-size: 1rem;
@@ -200,21 +204,23 @@
   margin: 0.25rem 0 var(--space-3, 0.75rem);
   border-top: 1px solid var(--id-line);
 }
-.travel-page .tv-more summary {
+/* 只管 .tv-more 自己的 summary（> 子選擇器）：裡面若再包 tw-checklist 的 details，
+ * 那些 summary 走 checklist.css 的格線，不吃這裡的 flex 與箭頭（2026-12 T5b） */
+.travel-page .tv-more > summary {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.6rem 0;
+  padding: 0.5rem 0;
   cursor: pointer;
   list-style: none;
   font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
   font-size: 0.9rem;
   color: var(--id-ink-2);
 }
-.travel-page .tv-more summary::-webkit-details-marker {
+.travel-page .tv-more > summary::-webkit-details-marker {
   display: none;
 }
-.travel-page .tv-more summary::before {
+.travel-page .tv-more > summary::before {
   content: '';
   width: 0.45em;
   height: 0.45em;
@@ -223,17 +229,24 @@
   transform: rotate(-45deg);
   transition: transform 0.15s;
 }
-.travel-page .tv-more[open] summary::before {
+.travel-page .tv-more[open] > summary::before {
   transform: rotate(45deg);
 }
-.travel-page .tv-more:dir(rtl) summary::before {
+.travel-page .tv-more:dir(rtl) > summary::before {
   transform: rotate(135deg);
 }
-.travel-page .tv-more:dir(rtl)[open] summary::before {
+.travel-page .tv-more:dir(rtl)[open] > summary::before {
   transform: rotate(45deg);
 }
 .travel-page .tv-more .tv-rules {
   margin: 0;
+}
+/* 連續幾個收合排成一張清單：只靠上框分隔，中間不再留空（2026-12 T5b 壓頁高） */
+.travel-page .tv-more:has(+ .tv-more) {
+  margin-bottom: 0;
+}
+.travel-page .tv-more + .tv-more {
+  margin-top: 0;
 }
 
 /* 行內標記與出處小圖示 */

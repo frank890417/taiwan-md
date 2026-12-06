@@ -6,6 +6,9 @@
  * 選了以後，上方答案卡由「已渲染的 DOM」組出：國名＋該組標題＋該組共同條件＋該國註記，並把該國 chip 標亮。
  * 名單外的國籍不在選項裡，答案區維持通用說明。中國、香港、澳門不是選項，也不出現在任何提示文字裡
  * （各國註記裡的出生地條件是資料原文，照原樣顯示）。
+ *
+ * 版面包裝（2026-12 T5b）：選擇器與答案卡包在 .tv-visa-top、兩個註記收合包在 .tv-visa-more，
+ * 容器夠寬時（visa.css）各自左右並排；文字與資料不變。
  */
 import { esc, type TravelWidget } from '../render-core';
 
@@ -39,7 +42,7 @@ const S = {
     asterisk: 'Countries marked * have extra conditions, listed below.',
     answerAria: 'Result',
     unit: 'days',
-    seeN: (n: number) => `See ${n} countries`,
+    seeN: (n: number) => (n === 1 ? `See 1 country` : `See ${n} countries`),
     notesN: (n: number) => `Notes (${n})`,
   },
 };
@@ -178,18 +181,20 @@ const widget: TravelWidget = {
     return (
       `<div class="tv-visa" data-verified="${esc(v.verifiedAt)}" data-cadence="${esc(v.cadence)}" data-expires="" ` +
       `data-l-all="${esc(s.condAll)}" data-l-group="${esc(s.condGroup)}" data-l-note="${esc(s.noteFor)}">` +
-      `<div class="tv-visa-tool" hidden><label class="tv-visa-label" for="tv-visa-select">${esc(s.label)}</label>` +
+      `<div class="tv-visa-top"><div class="tv-visa-tool" hidden><label class="tv-visa-label" for="tv-visa-select">${esc(s.label)}</label>` +
       `<select id="tv-visa-select" class="tv-visa-select"><option value="">${esc(s.placeholder)}</option>${options}</select></div>` +
       `<div class="tv-visa-answer" data-visa-answer aria-live="polite" aria-label="${esc(s.answerAria)}">` +
-      `<p class="tv-vans-hint" hidden>${esc(s.hint)}</p><p class="tv-visa-not-listed">${esc(s.notListed)}</p></div>` +
+      `<p class="tv-vans-hint" hidden>${esc(s.hint)}</p><p class="tv-visa-not-listed">${esc(s.notListed)}</p></div></div>` +
       `<p class="tv-visa-cond"><b>${esc(s.condAll)}</b> <span data-visa-shared-cond>${esc(baseCond)}</span></p>` +
       `<div class="tv-vgroups">${groups}</div>` +
+      (foot || general ? '<div class="tv-visa-more">' : '') +
       (foot
         ? `<details class="tv-visa-footbox"><summary>${esc(s.notesN(notes.length))}</summary><ul class="tv-visa-foot">${foot}</ul></details>`
         : '') +
       (general
         ? `<details class="tv-visa-notesbox"><summary>${esc(s.notes)}</summary><ul class="tv-visa-notes">${general}</ul></details>`
         : '') +
+      (foot || general ? '</div>' : '') +
       `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : 'May have changed'}</span></div>`
     );
   },

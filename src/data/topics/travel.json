@@ -6,45 +6,12 @@
     "en": "Travel handbook"
   },
   "description": {
-    "zh": "給第一次來台灣的人：入境、交通、錢與連線、季節。會變的規定都附官方來源與核對日。",
-    "en": "For first-time visitors: entry, getting around, money and phones, and when to go. Rules that change carry their official source and the date we last checked."
+    "zh": "給第一次來台灣的人：先看街上會遇到的人和事，再查入境、交通、錢和天氣。會變的規定都附官方來源與核對日。",
+    "en": "For first-time visitors: the people and places you'll run into, then entry, getting around, money and weather. Rules that change carry their official source and the date we last checked."
   },
   "emoji": "🧳",
   "updated": "2026-12-06",
-  "subpages": [
-    {
-      "path": "/travel/entry/",
-      "title": {
-        "zh": "入境台灣：簽證、入國登記表與海關",
-        "en": "Entering Taiwan: visas, the arrival card and customs"
-      },
-      "navTitle": { "zh": "入境", "en": "Entry" }
-    },
-    {
-      "path": "/travel/getting-around/",
-      "title": {
-        "zh": "在台灣怎麼移動：機場進城、捷運、高鐵與臺鐵",
-        "en": "Getting around Taiwan: airport, metro, high-speed rail and trains"
-      },
-      "navTitle": { "zh": "交通", "en": "Getting around" }
-    },
-    {
-      "path": "/travel/money-and-phone/",
-      "title": {
-        "zh": "錢與連線：現金、刷卡、退稅與手機上網",
-        "en": "Money and phone: cash, cards, tax refunds and SIM cards"
-      },
-      "navTitle": { "zh": "錢與連線", "en": "Money & phone" }
-    },
-    {
-      "path": "/travel/when-to-go/",
-      "title": {
-        "zh": "什麼時候來：颱風、梅雨與連假",
-        "en": "When to visit: typhoons, plum rain and public holidays"
-      },
-      "navTitle": { "zh": "季節與假期", "en": "When to go" }
-    }
-  ],
+  "subpages": [],
   "tools": [],
   "relatedArticles": [],
   "relatedTopics": [],

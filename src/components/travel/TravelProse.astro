@@ -1,0 +1,324 @@
+---
+/**
+ * TravelProse — 旅遊手冊正文：HTML 字串段與文章卡交錯輸出（設計報告 §18.10）。
+ *
+ * 旅遊模板原本 `<div class="bp-prose tv-prose" set:html={rendered.html} />`，set:html 放不進
+ * Astro 元件，所以正文由這裡接手（照 ArticleProse.astro 的做法）：
+ *   1. ```tw-articles 的佔位（widgets/tw-articles.ts 吐的）→ 主打大卡／四卡一排／清單列
+ *   2. ```tw-article 的佔位（article-render.ts 吐的）→ 行內小卡，跟文章頁一樣交給 resolveArticleEmbeds
+ *   3. 其他 HTML 原樣輸出
+ * 卡片一律是共用的 <ArticleCard>，這裡不寫卡片 markup；旅遊頁上的外框、間距與 token 顏色
+ * 在 src/styles/travel/articles.css（模板用 glob 載入整個 styles/travel/）。
+ *
+ * 用法（模板）：
+ *   <div class="bp-prose tv-prose"><TravelProse html={rendered.html} lang={lang} /></div>
+ * 本元件不自己包外層 div，跟 ArticleProse 同一個約定。
+ *
+ * 語言：作者只寫中文路徑。zh-TW 頁用中文文章；en 頁用英文譯文，找不到退回中文；
+ * 其他語言頁（散文是英文）依序找該語譯文、英文譯文、中文。退回中文的卡加 lang="zh-TW"。
+ * knowledge/ 找不到的路徑略過並 console.warn，不讓整頁掛掉；整個區塊都找不到就不輸出。
+ */
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
+import ArticleCard from '../ArticleCard.astro';
+import { resolveArticleEmbeds, trimSummary } from '../../utils/article-embeds';
+import {
+  getArticleByZhPath,
+  type ArticleSummary,
+} from '../../utils/articles-index';
+import {
+  getCategoryConfigs,
+  type CategoryKey,
+} from '../../utils/categoryConfig';
+import { useTranslations } from '../../i18n/utils';
+import {
+  splitArticleBlocks,
+  type ArticlesForm,
+  type ArticlesSlot,
+} from '../../utils/travel/widgets/tw-articles';
+
+export interface Props {
+  html: string;
+  lang: string;
+}
+const { html, lang } = Astro.props;
+
+interface ResolvedCard {
+  article: ArticleSummary;
+  /** 實際命中的語言（可能退回 zh-TW），據此組網址前綴 */
+  lang: string;
+  note?: string;
+}
+type Part =
+  | { kind: 'html'; html: string }
+  | { kind: 'embed'; cards: Array<ResolvedCard & { shipDate: string }> }
+  | { kind: 'articles'; form: ArticlesForm; cards: ResolvedCard[] };
+
+// 一篇：該語譯文 → （非中英頁）英文譯文 → 中文。中文也沒有就是路徑錯了，回 null。
+async function resolveSlot(s: ArticlesSlot): Promise<ResolvedCard | null> {
+  const hit = await getArticleByZhPath(lang, s.cat, s.slug);
+  if (!hit) return null;
+  if (hit.lang === lang || lang === 'zh-TW' || lang === 'en')
+    return { ...hit, note: s.note };
+  const en = await getArticleByZhPath('en', s.cat, s.slug);
+  return { ...(en && en.lang === 'en' ? en : hit), note: s.note };
+}
+
+const parts: Part[] = [];
+for (const seg of splitArticleBlocks(html)) {
+  if (seg.kind === 'html') {
+    // 既有 ```tw-article 行內小卡：跟文章頁同一支解析
+    for (const p of await resolveArticleEmbeds(seg.html, lang)) {
+      if (p.kind === 'html') parts.push(p);
+      else parts.push({ kind: 'embed', cards: p.cards });
+    }
+    continue;
+  }
+  const cards: ResolvedCard[] = [];
+  for (const s of seg.block.slots) {
+    let c: ResolvedCard | null = null;
+    try {
+      c = await resolveSlot(s);
+    } catch (e) {
+      console.warn(`[tw-articles] 查 ${s.cat}/${s.slug} 時出錯，略過：`, e);
+    }
+    if (c) cards.push(c);
+    else
+      console.warn(
+        `[tw-articles] knowledge/ 找不到 ${s.cat}/${s.slug}，略過（${Astro.url.pathname}）`,
+      );
+  }
+  if (seg.block.form === 'feature' && cards.length > 1) {
+    console.warn(
+      `[tw-articles] feature 只放一篇，其餘 ${cards.length - 1} 篇略過（${Astro.url.pathname}）`,
+    );
+    cards.length = 1;
+  }
+  if (cards.length)
+    parts.push({ kind: 'articles', form: seg.block.form, cards });
+}
+
+const hasCards = parts.some((p) => p.kind !== 'html');
+const t = useTranslations(lang as any);
+const categoryConfigs = hasCards ? getCategoryConfigs(t) : null;
+const minLabel = t('latest.minRead' as any);
+// 卡片內容的語言：zh-TW 頁是中文，其他語言頁的正文是英文（模板在 main 標 lang="en"）
+const contentLang = lang === 'zh-TW' ? 'zh-TW' : 'en';
+// ArticleCard 在沒有閱讀分鐘時退回寫死的中文「閱讀全文」，非中文頁自己給一個
+const READ_FALLBACK = lang === 'zh-TW' ? '閱讀全文' : 'Read';
+
+const hrefOf = (c: ResolvedCard) =>
+  `${c.lang === 'zh-TW' ? '' : `/${c.lang}`}/${c.article.category}/${encodeURIComponent(c.article.slug)}`;
+const catOf = (c: ResolvedCard) =>
+  categoryConfigs?.[c.article.category as CategoryKey] ?? undefined;
+const readingOf = (c: ResolvedCard) =>
+  c.article.readingTime
+    ? `${c.article.readingTime} ${minLabel}`
+    : READ_FALLBACK;
+const cardAttrs = (c: ResolvedCard, form: string) => ({
+  'data-ga-section': 'travel_articles',
+  'data-ga-label': form,
+  'data-tw-card-lang': c.lang,
+  ...(c.lang !== contentLang ? { lang: c.lang } : {}),
+});
+
+// 清單列的小方縮圖：跟首頁延伸閱讀同一條規則（src/components/home/hall-data.ts 的 thumbOf，
+// 沒有 export，照抄）：有封面且 scripts/tools/article-thumbs.mjs 產生過 160px 版就用它；
+// 否則用分類花磚。封面放在 /images/ 底下的舊圖沒有縮圖版，也走花磚。
+const RASTER = /\.(webp|jpe?g|png|avif|gif)$/i;
+const publicHas = (p: string) =>
+  existsSync(resolve(process.cwd(), 'public', p.replace(/^\//, '')));
+function rowThumbOf(a: ArticleSummary): { src?: string; isTile: boolean } {
+  const img = a.image || '';
+  if (img.startsWith('/article-images/') && RASTER.test(img)) {
+    const thumb = img
+      .replace(/^\/article-images\//, '/article-images/_thumbs/')
+      .replace(RASTER, '.webp');
+    if (publicHas(thumb)) return { src: thumb, isTile: false };
+  }
+  const tile = `/brand/tile/render/cat-${a.category}-256.webp`;
+  return publicHas(tile) ? { src: tile, isTile: true } : { isTile: false };
+}
+
+// 主打大卡、四卡一排沒有封面時，封面框改放分類花磚（取代 ArticleCard 預設的分類色漸層＋圖示）。
+// ArticleCard premium 的封面是 <div> 的 inline background-image，不是 <img>，放不了 srcset；
+// 所以 coverImage 給 512 版（伺服器 HTML 裡就有這張圖），@2x 用 CSS 變數帶到根元素，
+// articles.css 用 image-set() 換成 1x／2x 兩張（CSS 版的 srcset）。花磚檔不存在就不給，退回原本的漸層。
+function tileHeroOf(a: ArticleSummary) {
+  if (a.image) return null;
+  const one = `/brand/tile/render/cat-${a.category}.webp`;
+  if (!publicHas(one)) return null;
+  const two = `/brand/tile/render/cat-${a.category}@2x.webp`;
+  return {
+    src: one,
+    style: publicHas(two)
+      ? `--tw-tile-1x:url('${one}');--tw-tile-2x:url('${two}')`
+      : undefined,
+  };
+}
+// 同一排第二次以後出現同一片分類磚（例：中秋、中元都是文化磚）：加 tw-tile-alt-1／2／3，
+// articles.css 把磚錯開半片（先斜向露出四片交會的角花，再上下、再左右），讀起來像同一面牆上的另一塊。
+// seen 是這一排自己的計數（每個 rail 區塊各一個 Map），不換圖。
+// 每個文章區塊各自一份計數（模板 JSX 裡寫 new Map<…>() 會被當成標籤，所以放在這裡）
+const newSeenTiles = () => new Map<string, number>();
+const premiumProps = (
+  c: ResolvedCard,
+  form: string,
+  seen?: Map<string, number>,
+) => {
+  const tile = tileHeroOf(c.article);
+  let alt = '';
+  if (tile && seen) {
+    const n = seen.get(tile.src) ?? 0;
+    seen.set(tile.src, n + 1);
+    if (n > 0) alt = ` tw-tile-alt-${((n - 1) % 3) + 1}`;
+  }
+  return {
+    coverImage: c.article.image || tile?.src || undefined,
+    extraClass: tile ? `tw-tile-hero${alt}` : undefined,
+    dataAttrs: {
+      ...cardAttrs(c, form),
+      ...(tile?.style ? { style: tile.style } : {}),
+    },
+  };
+};
+
+// 行內小卡的上站日（跟 ArticleProse 一樣：zh「YYYY 年 M 月 D 日」，其他語言用該語月日年）
+const localeFor = (l: string) =>
+  l === 'en' ? 'en-US' : l === 'zh-TW' ? 'zh-TW' : l;
+function fmtDate(iso: string): string | undefined {
+  if (!iso) return undefined;
+  const dt = new Date(iso);
+  if (Number.isNaN(dt.getTime())) return undefined;
+  if (lang === 'zh-TW')
+    return `${dt.getFullYear()} 年 ${dt.getMonth() + 1} 月 ${dt.getDate()} 日`;
+  return dt.toLocaleDateString(localeFor(lang), {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+  });
+}
+---
+
+{
+  parts.map((p) => {
+    if (p.kind === 'html') return <Fragment set:html={p.html} />;
+
+    if (p.kind === 'embed')
+      return (
+        <div class="tw-article">
+          {p.cards.map((c) => {
+            const cat = catOf(c);
+            return (
+              <ArticleCard
+                density="embed"
+                href={hrefOf(c)}
+                title={c.article.title}
+                description={c.note ?? trimSummary(c.article.description)}
+                categoryLabel={cat?.name}
+                categoryColor={cat?.color}
+                categoryIcon={cat?.icon}
+                date={fmtDate(c.shipDate)}
+                coverImage={c.article.image || undefined}
+                curation={c.article.curation}
+                curationReason={c.article.curationReason}
+                openIn="same-tab"
+                dataAttrs={{
+                  'data-ga-section': 'article_embed',
+                  'data-tw-embed-lang': c.lang,
+                }}
+              />
+            );
+          })}
+        </div>
+      );
+
+    if (p.form === 'feature') {
+      const c = p.cards[0];
+      const cat = catOf(c);
+      return (
+        <div class="tw-articles tw-articles--feature" data-tw-form="feature">
+          <ArticleCard
+            density="premium"
+            href={hrefOf(c)}
+            title={c.article.title}
+            description={c.note ?? c.article.description}
+            categoryLabel={cat?.name}
+            categoryColor={cat?.color}
+            categoryIcon={cat?.icon}
+            readingTime={readingOf(c)}
+            curation={c.article.curation}
+            curationReason={c.article.curationReason}
+            openIn="same-tab"
+            {...premiumProps(c, 'feature')}
+          />
+        </div>
+      );
+    }
+
+    const seenTiles = newSeenTiles();
+    return (
+      <div class={`tw-articles tw-articles--${p.form}`} data-tw-form={p.form}>
+        <ul class="tw-articles-list" role="list">
+          {p.cards.map((c) => {
+            const cat = catOf(c);
+            if (p.form === 'list') {
+              const th = rowThumbOf(c.article);
+              // 清單裡第二次以後出現同一片分類磚（桌機三欄時同一排、手機上下相鄰）：同 rail 的錯半片，
+              // 縮圖是 <img> 不能位移，li 帶磚圖網址給 articles.css 改用可重複鋪的背景畫（同一張圖，不換圖）
+              let rowAlt = 0;
+              if (th.isTile && th.src) {
+                const n = seenTiles.get(th.src) ?? 0;
+                seenTiles.set(th.src, n + 1);
+                if (n > 0) rowAlt = ((n - 1) % 3) + 1;
+              }
+              return (
+                <li
+                  class:list={[
+                    'tw-articles-item',
+                    rowAlt ? `tw-tile-alt-${rowAlt}` : null,
+                  ]}
+                  style={rowAlt ? `--tw-row-tile:url('${th.src}')` : undefined}
+                >
+                  <ArticleCard
+                    density="row"
+                    href={hrefOf(c)}
+                    title={c.article.title}
+                    description={c.note ?? c.article.description}
+                    categoryLabel={cat?.name}
+                    categoryColor={cat?.color}
+                    categoryIcon={cat?.icon}
+                    rowThumb={th.src}
+                    rowThumbIsTile={th.isTile}
+                    curation={c.article.curation}
+                    curationReason={c.article.curationReason}
+                    openIn="same-tab"
+                    dataAttrs={cardAttrs(c, 'list')}
+                  />
+                </li>
+              );
+            }
+            return (
+              <li class="tw-articles-item">
+                <ArticleCard
+                  density="premium"
+                  href={hrefOf(c)}
+                  title={c.article.title}
+                  description={c.note ?? c.article.description}
+                  categoryLabel={cat?.name}
+                  categoryColor={cat?.color}
+                  categoryIcon={cat?.icon}
+                  readingTime={readingOf(c)}
+                  curation={c.article.curation}
+                  curationReason={c.article.curationReason}
+                  openIn="same-tab"
+                  {...premiumProps(c, 'rail', seenTiles)}
+                />
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    );
+  })
+}

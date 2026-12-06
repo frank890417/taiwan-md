@@ -1,6 +1,9 @@
-/* steps.css — tw-steps 流程、tw-prices 價格卡、tw-power 電壓卡。識別 token only。 */
+/* steps.css — tw-steps 流程、tw-prices 價格卡、tw-power 電壓卡。識別 token only。
+ * 2026-12 T5b 壓頁高：外距由 --space-6 收到 --space-4；退稅三步驟容器夠寬時橫排；
+ * 票價卡手機橫向捲動；電壓卡依卡片自己的寬排版（大字不拆數字）。 */
 .travel-page .tv-flow {
-  margin: var(--space-6) 0;
+  container-type: inline-size;
+  margin: var(--space-4) 0;
 }
 /* 一個外框面板：每步一列，列間 1 px 細線；寬度跟正文欄一樣 */
 .travel-page .tv-steps {
@@ -58,6 +61,35 @@
   row-gap: 0.3rem;
   background: var(--id-paper-2);
 }
+/* 容器 ≥720px（滿版）：步驟橫排一列、編號在上、列間改直線；旁支仍是最後一整列 */
+@container (min-width: 720px) {
+  .travel-page .tv-steps {
+    display: grid;
+    grid-template-columns: repeat(var(--tv-steps-n, 3), minmax(0, 1fr));
+  }
+  .travel-page .tv-step {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    align-content: start;
+    row-gap: 0.45rem;
+    padding: var(--space-3, 0.75rem) var(--space-4);
+  }
+  .travel-page .tv-step + .tv-step {
+    border-top: 0;
+    border-inline-start: 1px solid var(--id-line);
+  }
+  .travel-page .tv-step-n {
+    font-size: 2rem;
+  }
+  .travel-page .tv-step-side {
+    grid-column: 1 / -1;
+    padding-block: 0.7rem;
+  }
+  .travel-page .tv-step + .tv-step-side {
+    border-top: 1px solid var(--id-line);
+    border-inline-start: 0;
+  }
+}
 .travel-page .tv-step-side-h {
   font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
   font-size: 0.78rem;
@@ -66,7 +98,7 @@
 
 .travel-page .tv-prices {
   list-style: none;
-  margin: var(--space-6) 0;
+  margin: var(--space-4) 0;
   padding: 0;
   display: grid;
   gap: var(--space-4);
@@ -117,21 +149,44 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+/* 手機：三張票價卡橫向捲動（一次看到一張多一點，暗示可以滑），跟文章四卡一排同一種排法 */
+@media (max-width: 719px) {
+  .travel-page .tv-prices {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(78%, 17rem);
+    gap: 0.75rem;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scroll-snap-type: inline mandatory;
+    padding-block-end: 0.6rem;
+  }
+  .travel-page .tv-price {
+    scroll-snap-align: start;
+    padding: 1rem;
+  }
+}
 
+/* 電壓卡：卡片自己是容器（放 6 欄或滿版都對）。上下三列：大字、插座圖、整句。
+ * 大字字級跟著卡寬縮（cqi），只在空白處換行，數字與單位（110V、220V、60Hz）不拆開。 */
 .travel-page .tv-power {
-  margin: var(--space-6) 0;
-  padding: var(--space-5);
-  display: grid;
-  gap: var(--space-4) var(--space-6);
-  grid-template-columns: 1fr;
+  container-type: inline-size;
+  margin: var(--space-4) 0;
+  padding: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3, 0.75rem) var(--space-5);
   border: 1px solid var(--id-line);
   border-radius: 8px;
   background: var(--id-paper);
 }
 .travel-page .tv-power-main {
+  flex: 1 1 100%;
   display: flex;
   align-items: center;
   gap: 0.6rem;
+  min-width: 0;
 }
 .travel-page .tv-power-ic {
   display: inline-flex;
@@ -139,21 +194,34 @@
   color: var(--id-ink-2);
 }
 .travel-page .tv-power-big {
+  min-width: 0;
   font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-variant-numeric: tabular-nums;
-  font-size: 1.7rem;
+  font-size: clamp(1.15rem, 7cqi, 1.7rem);
   line-height: 1.2;
+  word-break: keep-all;
+  overflow-wrap: normal;
   color: var(--id-brand-strong);
 }
+/* 插座圖一列：占滿一行、兩個插座並排；說明字在窄欄裡自己折行，不撐出框外（en「Three-pin (illustration)」） */
 .travel-page .tv-sockets {
+  flex: 1 1 100%;
+  min-width: 0;
   display: flex;
-  gap: var(--space-5);
+  gap: var(--space-4);
   color: var(--id-ink-1);
+}
+.travel-page .tv-socket svg {
+  width: 2.75rem;
+  height: 2.75rem;
 }
 .travel-page .tv-socket {
   display: inline-flex;
   flex-direction: column;
+  flex: 0 1 auto;
   align-items: center;
+  min-width: 0;
+  text-align: center;
   gap: 0.2rem;
   font-size: 0.8rem;
   font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
@@ -163,14 +231,10 @@
   color: var(--id-ink-3);
 }
 .travel-page .tv-power-sub {
-  grid-column: 1 / -1;
+  flex: 1 1 100%;
+  min-width: 0;
   margin: 0;
   font-size: 0.85rem;
+  line-height: 1.6;
   color: var(--id-ink-3);
-}
-@media (min-width: 720px) {
-  .travel-page .tv-power {
-    grid-template-columns: 1fr auto;
-    align-items: center;
-  }
 }

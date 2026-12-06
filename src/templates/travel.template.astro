@@ -1,23 +1,68 @@
 ---
 /**
- * travel.template.astro — /travel/「台灣旅遊手冊」首頁（13 語薄殼共用）。
+ * travel.template.astro — /travel/「台灣旅遊手冊」單頁（13 語薄殼共用）。
+ * 2026-12 第二次改版：四章併成一頁。T1 立骨架（封面、外框、側邊目錄、段落容器），T5 接手內容。
  *
- * 散文：src/data/travel/chapters/{zh,en}/index.md（zh-TW 讀 zh，其他語言讀 en）。
- * 首頁的答案卡、撥號卡、四章入口、小抄、速查卡全是 md 裡的 tw-* 區塊（widgets/ 渲染）。
- * 事實：src/data/travel/facts/*.json，渲染在 src/utils/travel/render-core.ts。
- * 文案：src/i18n/travel.ts。版面沿用 budget.css，樣式在 travel.css 與 styles/travel/*.css。
- * 非中英語言顯示英文內容：main 標 lang="en" dir="ltr"，頁面 noindex（登記檔 languages）。
+ * 版面：封面 TravelCover（花磚牆＋素面板，牆下開場句與查證戳記）→ 外框 1,200 px
+ * （桌機左 200 側邊目錄 TravelToc＋40 間距＋右 960 內容；<1024 目錄變成封面下一排 sticky 錨點鈕）
+ * → 九個段落 → 怎麼查的 → 其他專題。
+ * 樣式：travel.css（共用）、styles/travel/layout.css（外框、目錄、段首、12 欄格線）、styles/travel/cover.css。
+ *
+ * 內容：src/data/travel/chapters/{zh,en}/index.md 一份（zh-TW 讀 zh，其他語言讀 en）。
+ * 舊的四個章 md（entry、getting-around、money-and-phone、when-to-go）不再被讀，留著備查；
+ * /travel/<章>/ 由 travel-chapter.template.astro 轉址到本頁同名錨點。
+ * ── 段落語法（寫 md 的人看這裡）──
+ *   ## 段名 {#錨點 tile=節首磚 fallback=備用磚 strip}
+ *   - 一行 `##` 加大括號開一段：渲染成 <section id="錨點">，段首是 64 px 節首磚＋宋體段名（h2）。
+ *   - 錨點用 TRAVEL_SECTIONS（src/i18n/travel.ts，介面契約第 1 節）那九個 id；目錄只列 md 裡真的有的段，
+ *     目錄上的字用 i18n 的 sec.<錨點>，段首 h2 用 md 這一行的段名。
+ *   - tile、fallback 都可省略（省略 tile 就不畫磚）。值是 public/brand/tile/render/ 下的檔名去掉 -256.webp，
+ *     例 travel-sweet-potato、cat-economy。travel-<slug>-256.webp 不存在時改用 fallback，fallback 沒給或也不存在
+ *     就用 cat-lifestyle（契約第 2 節；建置時用 fs.existsSync 判斷，不會 404）。
+ *   - strip：在這一段「之前」畫一排花磚收邊（T4 的 .tv-strip，樣式在 styles/travel/strip.css）。
+ *     放在段落外面，所以會落在上一段的「來源（n）」之後。§18.7：全頁只用三處。
+ *   - 段內小標用 `###`。沒有大括號的 `##` 不開新段，留在段內當小標。
+ *   - 第一段之前的文字是開場句，放在封面牆下的紙上；沒寫就顯示 i18n 的 home.subtitle。
+ *   - 段落內容是空的會顯示「這一段還在寫」。每段結尾的「來源（n）」由 render-core 自動附上。
+ *   - 段落內文交給 TravelProse：```tw-articles 與 ```tw-article 會換成文章卡，其餘 HTML 原樣輸出。
+ *   - 收合：一組事實用 ```tw-fact 的 `+ 摘要` 行；整個 widget 收合就用原生
+ *     <details class="tv-more"><summary>摘要</summary>，前後各空一行（摘要不寫事實）。
+ * ── 12 欄格線（內容欄 960 px；給 T4、T5）──
+ *   .tv-grid 包住、子元素加 .tv-span-1 到 .tv-span-12（常用 7＋5、6＋6、4×3、12）；手機（<720）一律整欄。
+ *   md 裡直接寫原生 HTML，每個標籤前後空一行（marked 才會把中間的 tw-* 區塊當 md 處理）：
+ *     <div class="tv-grid">
+ *
+ *     <div class="tv-span-7">
+ *
+ *     （md 或 ```tw-* 區塊）
+ *
+ *     </div>
+ *
+ *     <div class="tv-span-5">
+ *
+ *     （md 或 ```tw-* 區塊）
+ *
+ *     </div>
+ *
+ *     </div>
+ *
+ * 事實：src/data/travel/facts/*.json，渲染在 src/utils/travel/render-core.ts。文案：src/i18n/travel.ts。
+ * 非中英語言顯示英文內容：main 標 lang="en"；文字容器各自標 dir="ltr"，外框保留頁面方向（ar 目錄在右）。
+ * 頁面 noindex 依登記檔 languages。
  */
+import fs from 'node:fs';
+import path from 'node:path';
 import '../styles/budget.css';
 import '../styles/travel.css';
 import '../styles/topics-foundation.css';
-// 每個 widget 的樣式在 src/styles/travel/<widget>.css，一次全載入
+// 每個 widget 的樣式在 src/styles/travel/<widget>.css，一次全載入（layout.css、cover.css 也在這裡）
 import.meta.glob('../styles/travel/*.css', { eager: true });
 import Layout from '../layouts/Layout.astro';
-import TravelHero from '../components/travel/TravelHero.astro';
+import TravelCover from '../components/travel/TravelCover.astro';
+import TravelToc from '../components/travel/TravelToc.astro';
+import TravelProse from '../components/travel/TravelProse.astro';
 import TravelStamp from '../components/travel/TravelStamp.astro';
 import TravelHow from '../components/travel/TravelHow.astro';
-import TopicNav from '../components/topics/TopicNav.astro';
 import TopicCrossLinks from '../components/topics/TopicCrossLinks.astro';
 import TravelStale from '../components/travel/TravelStale.astro';
 import { getLangFromUrl } from '../i18n/utils';
@@ -28,46 +73,104 @@ import {
   pickText,
 } from '../utils/topics/registry';
 import { renderArticleHtml } from '../utils/article-render';
-import { renderTravelHtml, type ChapterCard } from '../utils/travel/facts';
-import {
-  getChapterMd,
-  getChapterMeta,
-  getPhoto,
-} from '../utils/travel/chapters';
-import { useTravelT, TRAVEL_CHAPTERS } from '../i18n/travel';
+import { renderTravelHtml } from '../utils/travel/facts';
+import { getChapterMd, getChapterMeta } from '../utils/travel/chapters';
+import { useTravelT, TRAVEL_HELP_SECTION } from '../i18n/travel';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTravelT(lang);
 const topic = getTopic('travel')!;
 const zhPage = lang === 'zh-TW';
-// 非 zh-TW 一律顯示英文內容（含 en 本身）：標 lang=en；RTL 語言要改回 ltr
+// 非 zh-TW 一律顯示英文內容（含 en 本身）：標 lang=en；RTL 語言的文字容器改回 ltr（外框不改，目錄才會在右邊）
 const fbLang = zhPage ? undefined : 'en';
-const fbDir = !zhPage && lang !== 'en' ? 'ltr' : undefined;
+const fbDir: 'ltr' | undefined = !zhPage && lang !== 'en' ? 'ltr' : undefined;
 
-// 四章入口卡的資料（tw-chapters widget 用）：章名、一句說明、章色、圖示、照片縮圖
-const chapters: ChapterCard[] = TRAVEL_CHAPTERS.map((c) => {
-  const sp = topic.subpages.find((s) => s.path === `/travel/${c}/`)!;
-  const meta = getChapterMeta(c);
-  const photo = getPhoto(meta.photo);
-  return {
-    c,
-    href: localizePath(sp.path, lang),
-    title: pickText(sp.navTitle ?? sp.title, lang),
-    blurb: t(`chapter.${c}.blurb`),
-    icon: meta.icon,
-    color: meta.color,
-    photo: photo ? { src: photo.card ?? photo.path, alt: '' } : null,
-  };
-});
+// ── md 前處理：段落標記 ──
+interface SecMeta {
+  id: string;
+  title: string;
+  tile: string | null;
+  strip: boolean;
+}
+const SEC_RE = /^##\s+(.+?)\s*\{#([a-z0-9-]+)([^}]*)\}\s*$/;
+const FENCE_LINE = /^\s*(```|~~~)/;
+const TILE_DIR = '/brand/tile/render/';
+const tileExists = (name: string) =>
+  /^[a-z0-9-]+$/.test(name) &&
+  fs.existsSync(
+    path.join(process.cwd(), 'public', TILE_DIR, `${name}-256.webp`),
+  );
+function tileSrc(attrs: string): string | null {
+  const kv: Record<string, string> = {};
+  for (const m of attrs.matchAll(/([a-z]+)=([A-Za-z0-9-]+)/g)) kv[m[1]] = m[2];
+  if (!kv.tile) return null;
+  for (const name of [kv.tile, kv.fallback, 'cat-lifestyle'])
+    if (name && tileExists(name)) return `${TILE_DIR}${name}-256.webp`;
+  return null;
+}
+function prepare(md: string): { md: string; secs: SecMeta[] } {
+  const secs: SecMeta[] = [];
+  const out: string[] = [];
+  let fence = false;
+  for (const line of md.split('\n')) {
+    if (FENCE_LINE.test(line)) {
+      fence = !fence;
+      out.push(line);
+      continue;
+    }
+    if (!fence) {
+      const m = line.match(SEC_RE);
+      if (m) {
+        secs.push({
+          id: m[2],
+          title: m[1],
+          tile: tileSrc(m[3]),
+          strip: /(^|\s)strip(\s|$)/.test(m[3]),
+        });
+        // render-core 依 <h2 切段並在每段結尾附來源，所以段落標記必須是 h2
+        out.push('', `<h2 data-tv-sec="${secs.length - 1}"></h2>`, '');
+        continue;
+      }
+    }
+    out.push(line);
+  }
+  return { md: out.join('\n'), secs };
+}
 
-const md = getChapterMd(lang, 'index');
-const rendered = md
+const raw = getChapterMd(lang, 'index');
+const prepared = raw ? prepare(raw) : null;
+const rendered = prepared
   ? renderTravelHtml(
-      renderArticleHtml(t('home.title'), md, lang).fullHtml,
+      renderArticleHtml(t('home.title'), prepared.md, lang).fullHtml,
       lang,
-      chapters,
     )
   : null;
+
+// 渲染後依段落標記切開：第一塊是開場句，之後每塊一段（含該段的來源收合）
+const parts = rendered ? rendered.html.split(/(?=<h2 data-tv-sec=")/) : [];
+const lede =
+  parts[0] && !parts[0].startsWith('<h2 data-tv-sec="')
+    ? parts.shift()!.trim()
+    : '';
+const sections = parts.flatMap((p) => {
+  const m = p.match(/^<h2 data-tv-sec="(\d+)"><\/h2>/);
+  const meta = m ? prepared!.secs[Number(m[1])] : undefined;
+  if (!m || !meta) return [];
+  return [{ ...meta, html: p.slice(m[0].length).trim() }];
+});
+
+const secLabel = (id: string, fallback: string) => {
+  const k = `sec.${id}`;
+  const v = t(k);
+  return v === k ? fallback : v;
+};
+const allItems = sections.map((s) => ({
+  id: s.id,
+  label: secLabel(s.id, s.title),
+}));
+const helpItem = allItems.find((it) => it.id === TRAVEL_HELP_SECTION);
+const tocItems = allItems.filter((it) => it.id !== TRAVEL_HELP_SECTION);
+
 const oldest = rendered?.oldestVerified ?? null;
 const stampText = oldest
   ? t('stamp.line', { date: oldest, n: rendered?.sourceCount ?? 0 })
@@ -106,45 +209,102 @@ const jsonld = {
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400..600&display=swap"
   />
   <main
-    class={`budget-page travel-page tf-surface min-h-screen ${getChapterMeta('index').color}`}
+    class={`budget-page travel-page tv-home tf-surface min-h-screen ${getChapterMeta('index').color}`}
     lang={fbLang}
-    dir={fbDir}
   >
-    <TravelHero
-      chapter="index"
-      title={t('hero.index.title')}
+    <TravelCover
       kicker={pickText(topic.title, lang)}
+      title={t('hero.index.title')}
       sub={t('hero.index.sub')}
-      lang={lang}
-      creditText={(p) => t('photo.credit', p)}
-    />
-    <TopicNav lang={lang} topic="travel" />
-    {
-      stampText && (
-        <TravelStamp
-          text={stampText}
-          date={oldest ?? undefined}
-          how={t('stamp.how')}
-          staleMsg={t('stale.msg')}
-        />
-      )
-    }
+      items={allItems}
+      tocLabel={t('toc.label')}
+      tocAria={t('toc.cover.aria')}
+      cellLabel={t('cover.cell')}
+      dir={fbDir}
+      lang={fbLang}
+    >
+      {
+        lede ? (
+          <div class="tv-cover-lede" set:html={lede} />
+        ) : (
+          <p class="tv-cover-lede">{t('home.subtitle')}</p>
+        )
+      }
+      {
+        stampText && (
+          <TravelStamp
+            text={stampText}
+            date={oldest ?? undefined}
+            how={t('stamp.how')}
+            staleMsg={t('stale.msg')}
+          />
+        )
+      }
+    </TravelCover>
 
-    <section class="bp-section" id="intro">
-      <div class="bp-wrap">
+    <div class="tv-shell">
+      {
+        allItems.length > 0 && (
+          <TravelToc
+            items={tocItems}
+            help={helpItem}
+            label={t('toc.label')}
+            helpAria={t('toc.help.aria')}
+            helpShort={t('toc.help.short')}
+            dir={fbDir}
+            lang={fbLang}
+          />
+        )
+      }
+      <div class="tv-main" dir={fbDir}>
         {
-          rendered ? (
-            <div class="bp-prose tv-prose" set:html={rendered.html} />
+          sections.length > 0 ? (
+            sections.map((s) => (
+              <>
+                {s.strip && <div class="tv-strip" aria-hidden="true" />}
+                <section
+                  id={s.id}
+                  class="tv-sec"
+                  aria-labelledby={`tv-sec-${s.id}-h`}
+                >
+                  <header class="tv-sec-head">
+                    {s.tile && (
+                      <img
+                        class="tv-sec-tile"
+                        src={s.tile}
+                        width="64"
+                        height="64"
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    )}
+                    <h2 class="tv-sec-title" id={`tv-sec-${s.id}-h`}>
+                      {s.title}
+                    </h2>
+                  </header>
+                  {s.html ? (
+                    <div class="tv-sec-body bp-prose tv-prose">
+                      <TravelProse html={s.html} lang={lang} />
+                    </div>
+                  ) : (
+                    <p class="tv-pending">{t('sec.pending')}</p>
+                  )}
+                </section>
+              </>
+            ))
           ) : (
             <p class="tv-pending">{t('chapter.pending')}</p>
           )
         }
       </div>
-    </section>
+    </div>
 
-    <TravelHow heading={t('how.h')} body={t('how.body')} />
+    <div dir={fbDir}>
+      <TravelHow heading={t('how.h')} body={t('how.body')} />
+    </div>
 
-    <section class="bp-section" id="more">
+    <section class="bp-section" id="more" dir={fbDir}>
       <div class="bp-wrap">
         <TopicCrossLinks lang={lang} currentId="travel" />
       </div>

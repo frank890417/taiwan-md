@@ -1,6 +1,6 @@
 ---
 title: "Taiwan's MRT Development History: An Urban Evolution Written in Blood and Money"
-description: "A 209-tonne steel beam fell from the sky, claiming 4 lives, with NT$1.64 billion in compensation; even the Taipei MRT with the highest ridership cannot cover its operating costs with fare revenue alone — the true cost behind Taiwan's MRT systems"
+description: "A 209-metric-ton steel beam fell from the sky, claiming 4 lives, with NT$1.64 billion in compensation; even the Taipei MRT with the highest ridership cannot cover its operating costs with fare revenue alone — the true cost behind Taiwan's MRT systems"
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
@@ -35,10 +35,10 @@ translatedAt: '2026-12-02T11:37:02.452261+00:00'
 # Taiwan's MRT Development History: An Urban Evolution Written in Blood and Money
 
 > **30-Second Overview:** Taiwan's MRT systems have cost over NT$1 trillion over 30 years, yet even the Taipei Metro — with the highest ridership — relies on advertising revenue to turn a profit.
-> From the NT$1.64 billion lawsuit with France's Matra, to the deadly 209-tonne steel beam in Taichung,
+> From the NT$1.64 billion lawsuit with France's Matra, to the deadly 209-metric-ton steel beam in Taichung,
 > this is a story about ambition, cost, and hard-won lessons.
 
-At 4:58 PM on April 10, 2015, at the intersection of Beitun Road and Wenxin Road in Taichung City, a 209-tonne MRT steel beam fell from mid-air. The beam crushed two cars, killing four people and injuring four others.
+At 4:58 PM on April 10, 2015, at the intersection of Beitun Road and Wenxin Road in Taichung City, a 209-metric-ton MRT steel beam fell from mid-air. The beam crushed two cars, killing four people and injuring four others.
 
 The incident occurred during the evening rush hour, yet the construction site was only "protected" by traffic cones, with no road closure or traffic control. Even more absurdly, the traffic maintenance plan explicitly stated that "steel box girder construction must be carried out between 23:30 and 05:30 at night," but the contractor began ground assembly and lifting of the steel box girder that morning, only faxing a construction notice to the Transportation Bureau at 3:15 PM stating that lifting would occur at 4 PM — not an application, merely a notification.
 

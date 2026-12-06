@@ -61,7 +61,7 @@
           "zh": "加拿大",
           "en": "Canada",
           "note": {
-            "zh": "免簽 90 天入境後可申請再延期 90 天",
+            "zh": "以免簽 90 天入境後，可申請延期 90 天",
             "en": "May apply for a further 90 days after arriving."
           }
         },
@@ -358,7 +358,7 @@
           "zh": "英國",
           "en": "United Kingdom",
           "note": {
-            "zh": "僅國籍欄登載「British Citizen」者適用；英國籍免簽 90 天入境後可申請再延期 90 天",
+            "zh": "僅國籍欄登載「British Citizen」者適用；英國籍以免簽 90 天入境後，可申請延期 90 天",
             "en": "Only passports showing \"British Citizen\" in the nationality field; may apply for a further 90 days after arriving."
           }
         },
@@ -514,7 +514,7 @@
       "internal": true
     },
     {
-      "zh": "免簽停留自入境翌日起算，最遲須於期滿當日離境，期滿不得延期；英國、加拿大籍人士入境 90 天後可申請再延期 90 天，最長 180 天。",
+      "zh": "免簽停留自入境翌日起算，最遲須於期滿當日離境，期滿不得延期；英國、加拿大籍人士以免簽 90 天入境後，可申請延期 90 天，最長停留 180 天。",
       "en": "Stays count from the day after arrival and you must leave by the last day; no extensions, except that British and Canadian citizens can apply for a further 90 days (180 days maximum).",
       "sourceAnchor": "期滿不得延期及改換其他停留期限之停留簽證或居留簽證"
     },

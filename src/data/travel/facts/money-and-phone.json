@@ -75,7 +75,7 @@
       },
       "sourceUrl": "https://www.fisc.com.tw/TC/Business?CAID=b38613b7-e55d-4841-bba7-25643821fe1f",
       "sourceName": {
-        "zh": "財團法人金融聯合徵信中心之財金資訊公司",
+        "zh": "財金資訊股份有限公司",
         "en": "Financial Information Service Co. (FISC)"
       },
       "sourceAnchor": "在貼有相同標誌的國內ATM提領台幣",
@@ -96,8 +96,8 @@
         "en": "Hotels and restaurants in Taiwan mostly add a 10% service charge."
       },
       "short": {
-        "zh": "多會加收 10% 服務費",
-        "en": "a 10% service charge is usually added"
+        "zh": "旅館、餐廳多會加收 10% 服務費",
+        "en": "hotels and restaurants mostly add 10%"
       },
       "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001064",
       "sourceName": {
@@ -193,7 +193,7 @@
       "id": "money-and-phone.tax-refund.on-the-spot-cap",
       "claim": {
         "zh": "現場小額退稅：同一天在同一家店累計含稅消費 NT$48,000 以下，可在店裡直接退稅；超過就改到機場或港口辦理。",
-        "en": "On-the-spot refunds at the store apply when same-day spending at one store is NT$48,000 or less including tax."
+        "en": "On-the-spot refunds at the store apply when same-day spending at one store is NT$48,000 or less including tax; above that, claim at the airport or port."
       },
       "short": {
         "zh": "店內現退上限 NT$48,000",
@@ -285,7 +285,7 @@
       "id": "money-and-phone.tax-refund.airport-procedure",
       "claim": {
         "zh": "機場辦理：行李托運前，持入境證照與退稅明細申請表，在電子化自動退稅機具或退稅服務櫃檯掃描；系統會顯示貨物是否要海關查驗，要查驗的先到海關櫃檯。",
-        "en": "At the airport, before checking luggage, scan your passport and refund form at a self-service refund kiosk or counter. The system shows whether customs inspection is needed."
+        "en": "At the airport, before checking luggage, scan your passport and refund form at a self-service refund kiosk or counter. The system shows whether customs inspection is needed; if it is, go to the customs counter first."
       },
       "short": {
         "zh": "托運行李前，到退稅機或櫃檯掃描",
@@ -503,7 +503,7 @@
       },
       "sourceUrl": "https://www.fisc.com.tw/TC/Business?CAID=b38613b7-e55d-4841-bba7-25643821fe1f",
       "sourceName": {
-        "zh": "財團法人金融聯合徵信中心之財金資訊公司",
+        "zh": "財金資訊股份有限公司",
         "en": "Financial Information Service Co. (FISC)"
       },
       "sourceAnchor": "—",

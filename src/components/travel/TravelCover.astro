@@ -1,0 +1,211 @@
+---
+/**
+ * TravelCover — 旅遊手冊首頁封面：一面旅遊花磚牆（2026-12 第二次改版，T1；取代首頁的 TravelHero）。
+ *
+ * - 桌機與平板（≥720）：12×4 牆，滿版面寬（1,200 px 時每片 100 px）。第 4–9 欄、第 2–3 列是一塊 6×2 素面板
+ *   （紙色、1 px 線、直角），裡面放小標、h1、一句副標。面板是 HTML，疊在牆上，牆圖載不到時字照樣讀得到。
+ * - 手機（<720）：6×3 牆，不挖面板；同一個面板改成牆下的紙（同一個 h1，不重複）。
+ * - 牆下：一行文字目錄（爬蟲與螢幕閱讀器讀這一行），再下面是 slot（開場第一句＋查證戳記）。
+ *
+ * 牆圖（介面契約第 2 節，T3 產出）：
+ *   public/brand/tile/render/travel-wall.webp（＋@2x）與 travel-wall-m.webp 兩張都在 → 用烘好的圖；
+ *   否則佔位：現成 cat-*-256.webp 十三片循環排成 HTML 格子牆（桌機 36 格、手機 18 格）。
+ * 格位表 src/data/travel/cover-wall.json 存在時，在 motif 格上疊透明連結（連到該格的錨點，有 aria-label）。
+ * 存在與否都在建置時判斷，不會 404。樣式：src/styles/travel/cover.css。
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+
+interface CoverItem {
+  id: string;
+  label: string;
+}
+export interface Props {
+  kicker: string;
+  title: string;
+  sub: string;
+  /** 牆下文字目錄（也用來給格位連結的 aria-label 找段名） */
+  items: CoverItem[];
+  tocLabel: string;
+  /** 文字目錄 nav 的 aria-label；跟側邊目錄（TravelToc）分開命名，螢幕閱讀器才不會列出兩個同名地標。不給就用 tocLabel */
+  tocAria?: string;
+  /** 透明連結的 aria-label 模板，{name} 換成段名 */
+  cellLabel: string;
+  /** 文字方向（非中英語言顯示英文時傳 ltr／en） */
+  dir?: 'ltr' | 'rtl';
+  lang?: string;
+}
+const { kicker, title, sub, items, tocLabel, tocAria, cellLabel, dir, lang } =
+  Astro.props as Props;
+
+const RENDER = '/brand/tile/render/';
+const has = (file: string) =>
+  fs.existsSync(path.join(process.cwd(), 'public', RENDER, file));
+const WALL_D = 'travel-wall';
+const WALL_M = 'travel-wall-m';
+const realWall = has(`${WALL_D}.webp`) && has(`${WALL_M}.webp`);
+const wall2x = has(`${WALL_D}@2x.webp`);
+
+// 佔位牆：現成十三片主題磚循環
+const CATS = [
+  'lifestyle',
+  'culture',
+  'food',
+  'nature',
+  'economy',
+  'history',
+  'art',
+  'music',
+  'geography',
+  'people',
+  'society',
+  'technology',
+  'politics',
+];
+const tiles = (n: number) =>
+  Array.from({ length: n }, (_, i) => `${RENDER}cat-${CATS[i % 13]}-256.webp`);
+const deskTiles = tiles(36);
+const mobTiles = tiles(18);
+
+// 格位表（T3 產出；還不存在時 glob 回空物件）
+interface Cell {
+  col: number;
+  row: number;
+  kind: string;
+  slug?: string;
+  anchor?: string;
+}
+const wallMods = import.meta.glob('../../data/travel/cover-wall.json', {
+  eager: true,
+}) as Record<string, any>;
+const wallData = Object.values(wallMods)[0];
+const grid = (wallData?.default ?? wallData) as
+  | { desktop?: { cells?: Cell[] }; mobile?: { cells?: Cell[] } }
+  | undefined;
+const nameOf = new Map(items.map((it: CoverItem) => [it.id, it.label]));
+const linkCells = (cells: Cell[] | undefined) =>
+  (cells ?? [])
+    .filter((c) => c.kind === 'motif' && c.anchor && nameOf.has(c.anchor))
+    .map((c) => ({
+      ...c,
+      label: cellLabel.split('{name}').join(nameOf.get(c.anchor!) ?? ''),
+    }));
+const deskLinks = linkCells(grid?.desktop?.cells);
+const mobLinks = linkCells(grid?.mobile?.cells);
+---
+
+<header class="tv-cover">
+  <div class="tv-cover-frame">
+    <div class="tv-wall">
+      <div class="tv-wall-art" aria-hidden="true">
+        {
+          realWall ? (
+            <picture>
+              <source
+                media="(max-width: 719px)"
+                srcset={`${RENDER}${WALL_M}.webp`}
+              />
+              <img
+                class="tv-wall-img"
+                src={`${RENDER}${WALL_D}.webp`}
+                srcset={
+                  wall2x
+                    ? `${RENDER}${WALL_D}.webp 1x, ${RENDER}${WALL_D}@2x.webp 2x`
+                    : undefined
+                }
+                width="1200"
+                height="400"
+                alt=""
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
+          ) : (
+            <>
+              <div class="tv-wall-tiles tv-wall-d">
+                <span class="tv-wall-hole" />
+                {deskTiles.map((src) => (
+                  <img
+                    src={src}
+                    width="100"
+                    height="100"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                ))}
+              </div>
+              <div class="tv-wall-tiles tv-wall-m">
+                {mobTiles.map((src) => (
+                  <img
+                    src={src}
+                    width="100"
+                    height="100"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                ))}
+              </div>
+            </>
+          )
+        }
+      </div>
+      {
+        deskLinks.length > 0 && (
+          <div class="tv-wall-links tv-wall-d">
+            {deskLinks.map((c) => (
+              <a
+                class="tv-wall-cell"
+                href={`#${c.anchor}`}
+                aria-label={c.label}
+                style={`grid-column:${c.col};grid-row:${c.row}`}
+              />
+            ))}
+          </div>
+        )
+      }
+      {
+        mobLinks.length > 0 && (
+          <div class="tv-wall-links tv-wall-m">
+            {mobLinks.map((c) => (
+              <a
+                class="tv-wall-cell"
+                href={`#${c.anchor}`}
+                aria-label={c.label}
+                style={`grid-column:${c.col};grid-row:${c.row}`}
+              />
+            ))}
+          </div>
+        )
+      }
+      <div class="tv-cover-panel" dir={dir} lang={lang}>
+        <p class="tv-cover-kicker">{kicker}</p>
+        <h1 class="tv-cover-title">{title}</h1>
+        <p class="tv-cover-sub">{sub}</p>
+      </div>
+    </div>
+    <nav
+      class="tv-cover-toc"
+      aria-label={tocAria || tocLabel}
+      dir={dir}
+      lang={lang}
+    >
+      <span class="tv-cover-toc-label" aria-hidden="true">{tocLabel}</span>
+      <ol>
+        {
+          items.map((it: CoverItem) => (
+            <li>
+              <a href={`#${it.id}`}>{it.label}</a>
+            </li>
+          ))
+        }
+      </ol>
+    </nav>
+    <div class="tv-cover-paper">
+      <div dir={dir} lang={lang}>
+        <slot />
+      </div>
+    </div>
+  </div>
+</header>

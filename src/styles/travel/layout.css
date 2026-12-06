@@ -1,0 +1,329 @@
+/* layout.css — 旅遊手冊單頁的外框、側邊目錄、段首、12 欄格線（2026-12 第二次改版，T1）。
+ * 只作用在首頁（main 有 .tv-home）。寬度變數 --tv-frame／--tv-toc-w／--tv-toc-gap 在 travel.css。
+ * 方向一律 inline-start／inline-end；ar 頁的外框保留 rtl，目錄自然在右邊。
+ * 識別手冊：紙與墨、1px 線、無陰影；臺灣青只標目前所在段。 */
+
+/* ── 外框：1,200 內容寬（不含兩側頁邊） ── */
+.travel-page.tv-home .tv-shell {
+  box-sizing: content-box;
+  max-width: var(--tv-frame);
+  margin: 0 auto;
+  padding: 0 var(--space-page-x) var(--space-6, 2.5rem);
+  display: grid;
+  grid-template-columns: var(--tv-toc-w) minmax(0, 1fr);
+  column-gap: var(--tv-toc-gap);
+  align-items: start;
+}
+.travel-page.tv-home .tv-main {
+  min-width: 0;
+}
+/* 頁尾兩塊（怎麼查的、其他專題）對齊同一個 1,200 外框 */
+.travel-page.tv-home .bp-wrap {
+  box-sizing: content-box;
+  max-width: var(--tv-frame);
+}
+/* 桌機（≥1024）：兩塊再往內收到內容欄 960 的起始線，跟上面各段的文字同一條邊；目錄那一欄留白（2026-12 T5b） */
+@media (min-width: 1024px) {
+  /* 只對頁尾兩個 .bp-section；封面裡的核對日戳也是 .bp-wrap，不能被推進去 */
+  .travel-page.tv-home .bp-section > .bp-wrap {
+    max-width: calc(var(--tv-frame) - var(--tv-toc-w) - var(--tv-toc-gap));
+    padding-inline-start: calc(
+      var(--space-page-x) + var(--tv-toc-w) + var(--tv-toc-gap)
+    );
+  }
+  /* ar 頁：外框是 rtl（目錄在右），頁尾兩塊的內文卻包在 dir=ltr 裡，留白要放到 inline-end（右邊）才會對齊內容欄 */
+  .travel-page.tv-home:dir(rtl) [dir='ltr'] > .bp-section > .bp-wrap,
+  .travel-page.tv-home:dir(rtl) .bp-section[dir='ltr'] > .bp-wrap {
+    padding-inline-start: var(--space-page-x);
+    padding-inline-end: calc(
+      var(--space-page-x) + var(--tv-toc-w) + var(--tv-toc-gap)
+    );
+  }
+}
+/* 各寬度：其他專題不再自己置中、不再多一層左右內距，起始線跟上面的內容一致 */
+.travel-page.tv-home #more .tn-cross {
+  max-width: none;
+  margin-inline: 0;
+  padding-inline: 0;
+}
+
+/* ── 側邊目錄（桌機） ── */
+.travel-page .tv-toc {
+  position: sticky;
+  top: calc(var(--header-h, 57px) + 1.5rem);
+  max-height: calc(100vh - var(--header-h, 57px) - 3rem);
+  overflow-y: auto;
+  padding: 1.5rem 0 1rem;
+  scrollbar-width: thin;
+}
+.travel-page .tv-toc-label {
+  margin: 0 0 0.6rem;
+  font-family: var(--tv-font-head);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.travel-page .tv-toc-item {
+  margin: 0;
+}
+.travel-page .tv-toc a.tv-toc-link {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.75rem;
+  border: 0;
+  border-inline-start: 2px solid var(--tv-line);
+  font-family: var(--tv-font-head);
+  font-size: 0.92rem;
+  line-height: 1.4;
+  color: var(--tv-ink-2);
+  text-decoration: none;
+}
+.travel-page .tv-toc a.tv-toc-link:hover,
+.travel-page .tv-toc a.tv-toc-link:focus-visible {
+  color: var(--tv-ink);
+  border-inline-start-color: var(--tv-line-strong);
+}
+.travel-page .tv-toc a.tv-toc-link[aria-current] {
+  color: var(--tv-ink);
+  font-weight: 700;
+  border-inline-start-color: var(--tv-brand);
+}
+/* 「出事了」：清單外、常駐電話圖示，緊急電話的捷徑 */
+.travel-page .tv-toc a.tv-toc-help {
+  margin-top: 0.9rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--tv-line);
+  border-radius: var(--tv-radius);
+  color: var(--tv-ink);
+  font-weight: 700;
+}
+.travel-page .tv-toc a.tv-toc-help[aria-current] {
+  border-color: var(--tv-brand);
+}
+.travel-page .tv-toc-help-short {
+  display: none;
+}
+.travel-page .tv-toc-help-ic {
+  display: inline-flex;
+  flex: none;
+  font-size: 1.1rem;
+  color: var(--tv-bad);
+}
+
+/* ── 段落與段首 ──
+ * 2026-12 T5b 壓頁高：段落上內距 --space-6 → --space-4、下內距 --space-3 → 0.5rem、段首下距 1.1 → 0.9rem。
+ * 段首磚 64 px 不動。 */
+.travel-page .tv-sec {
+  padding: var(--space-4, 1.5rem) 0 0.5rem;
+  border-top: 1px solid var(--tv-line);
+}
+.travel-page .tv-sec:first-child {
+  padding-top: 1.5rem;
+  border-top: 0;
+}
+.travel-page .tv-sec-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 0.9rem;
+}
+.travel-page .tv-sec-head img.tv-sec-tile {
+  display: block;
+  flex: none;
+  width: 64px;
+  height: 64px;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+}
+.travel-page .tv-sec-title {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: var(--tv-font-title);
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--tv-ink);
+}
+.travel-page .tv-sec-body > :first-child {
+  margin-top: 0;
+}
+/* 「台灣的樣子」開場第 2–6 句（md 的 .tv-opening 欄）：宋體大字，跟封面牆下第 1 句同一個字級。
+ * 原本借用封面的 .tv-cover-lede，2026-12 T5b 改成專用 class；外觀不變（段距照 .tv-prose p）。 */
+.travel-page .tv-opening,
+.travel-page .tv-opening p {
+  max-width: 36em;
+  font-family: var(--tv-font-title);
+  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+  line-height: 1.6;
+  color: var(--tv-ink);
+}
+
+/* 段內沒有大括號的 ## 是小標，不加段號與上框 */
+.travel-page .tv-sec-body h2::before {
+  content: none;
+}
+.travel-page .tv-sec-body h2 {
+  border-top: 0;
+  padding-top: 0;
+  font-size: 1.3rem;
+}
+
+/* ── 12 欄格線（內容欄 960；給 T4、T5） ── */
+.travel-page .tv-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-4, 1.5rem);
+  align-items: start;
+}
+.travel-page .tv-grid > * {
+  min-width: 0;
+}
+.travel-page .tv-span-1 {
+  grid-column: span 1;
+}
+.travel-page .tv-span-2 {
+  grid-column: span 2;
+}
+.travel-page .tv-span-3 {
+  grid-column: span 3;
+}
+.travel-page .tv-span-4 {
+  grid-column: span 4;
+}
+.travel-page .tv-span-5 {
+  grid-column: span 5;
+}
+.travel-page .tv-span-6 {
+  grid-column: span 6;
+}
+.travel-page .tv-span-7 {
+  grid-column: span 7;
+}
+.travel-page .tv-span-8 {
+  grid-column: span 8;
+}
+.travel-page .tv-span-9 {
+  grid-column: span 9;
+}
+.travel-page .tv-span-10 {
+  grid-column: span 10;
+}
+.travel-page .tv-span-11 {
+  grid-column: span 11;
+}
+.travel-page .tv-span-12 {
+  grid-column: 1 / -1;
+}
+.travel-page .tv-grid > [class*='tv-span-'] > :first-child {
+  margin-top: 0;
+}
+/* 格線的欄是各自的格式化環境，最後一個元素的下外距不會跟格線外的外距合併，會多出一截空白 */
+.travel-page .tv-grid > [class*='tv-span-'] > :last-child {
+  margin-bottom: 0;
+}
+/* 段落中間的格線：跟前一個元素隔開（原本貼著，例：「其他城市」收合下面的「颱風假與連假」） */
+.travel-page .tv-sec-body > .tv-grid:not(:first-child) {
+  margin-top: var(--space-4, 1.5rem);
+}
+@media (max-width: 719px) {
+  .travel-page .tv-grid {
+    gap: var(--space-3, 0.75rem);
+  }
+  .travel-page .tv-grid > [class*='tv-span-'] {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ── 平板與手機（<1024）：目錄變成封面下一排可橫向捲動的 sticky 錨點鈕 ── */
+@media (max-width: 1023px) {
+  .travel-page.tv-home .tv-shell {
+    display: block;
+  }
+  .travel-page .tv-toc {
+    top: var(--header-h, 53px);
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    max-height: none;
+    overflow: visible;
+    margin: 0 calc(-1 * var(--space-page-x));
+    padding: 0.4rem var(--space-page-x);
+    background: var(--tv-paper);
+    border-bottom: 1px solid var(--tv-line);
+  }
+  .travel-page .tv-toc-label {
+    display: none;
+  }
+  .travel-page .tv-toc-list {
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0;
+    gap: 0.25rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .travel-page .tv-toc-list::-webkit-scrollbar {
+    display: none;
+  }
+  .travel-page .tv-toc-item {
+    flex: 0 0 auto;
+  }
+  .travel-page .tv-toc a.tv-toc-link {
+    padding: 0.3rem 0.7rem;
+    border: 1px solid transparent;
+    border-radius: var(--tv-radius-chip);
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+  .travel-page .tv-toc a.tv-toc-link:hover,
+  .travel-page .tv-toc a.tv-toc-link:focus-visible {
+    border-color: var(--tv-line);
+  }
+  .travel-page .tv-toc a.tv-toc-link[aria-current] {
+    border-color: var(--tv-brand);
+  }
+  .travel-page .tv-toc-help-long {
+    display: none;
+  }
+  .travel-page .tv-toc-help-short {
+    display: inline;
+  }
+  .travel-page .tv-toc a.tv-toc-help {
+    flex: none;
+    margin: 0;
+    padding: 0.3rem 0.7rem;
+    border: 1px solid var(--tv-line);
+    border-radius: var(--tv-radius-chip);
+    white-space: nowrap;
+  }
+  /* 錨點跳轉時讓出 sticky 那一排 */
+  .travel-page .tv-sec {
+    scroll-margin-top: 3.25rem;
+  }
+  .travel-page .tv-sec:first-child {
+    padding-top: 1rem;
+  }
+}
+@media (max-width: 719px) {
+  .travel-page .tv-sec {
+    padding-top: 1.25rem;
+  }
+  .travel-page .tv-sec-head {
+    gap: 0.75rem;
+    margin-bottom: 0.8rem;
+  }
+  .travel-page .tv-toc a.tv-toc-help {
+    padding: 0.3rem 0.55rem;
+  }
+}

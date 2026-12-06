@@ -1,0 +1,121 @@
+/* scenes.css — tw-scenes「你會遇到的」場景卡。識別 token only。
+ * 卡片：紙、1px 線、8px 圓角、無陰影。圖嵌在卡裡（四周留紙），照片本身不加圓角；照片署名在卡片最下面一格。
+ * 欄數看容器寬（不看視窗寬），所以不管模板把它放進多寬的欄都對：≥720px 四欄，以下兩欄。
+ * 2026-12 T5b 壓頁高：照片框 1:1 改 3:2（站上場景照多是 3:2、4:3 橫幅），文字區高度由同一列對齊決定，不固定。 */
+.travel-page .tv-scenes-wrap {
+  container-type: inline-size;
+  margin: var(--space-4, 1.5rem) 0;
+}
+.travel-page .tv-scenes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@container (min-width: 720px) {
+  .travel-page .tv-scenes {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}
+/* 每張卡五格（圖、標題、句子、文章連結、照片署名）。subgrid 讓同一列的卡逐格對齊：
+ * 標題對標題、連結對連結；不支援 subgrid 的瀏覽器照樣由上往下排。 */
+.travel-page .tv-scenes .tv-scene {
+  display: grid;
+  grid-row: span 5;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  align-content: start;
+  margin: 0;
+  padding: 0.45rem 0.45rem 0.55rem;
+  border: 1px solid var(--id-line);
+  border-radius: 8px;
+  background: var(--id-paper);
+}
+.travel-page .tv-scenes .tv-scene-fig {
+  margin: 0;
+}
+.travel-page .tv-scenes .tv-scene-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 0;
+  background: var(--id-paper-2);
+}
+.travel-page .tv-scenes .tv-scene-credit {
+  margin: 0.45rem 0.3rem 0;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--id-line);
+  font-size: 0.68rem;
+  line-height: 1.45;
+  color: var(--id-ink-3);
+  overflow-wrap: anywhere;
+}
+.travel-page .tv-scenes .tv-scene-credit a {
+  color: inherit;
+  border-bottom: 0;
+  padding-bottom: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--id-line-strong);
+  text-underline-offset: 2px;
+}
+.travel-page .tv-scenes .tv-scene-title {
+  margin: 0;
+  padding: 0.55rem 0.3rem 0.3rem;
+  border: 0;
+  font-family: var(--tv-font-title);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  color: var(--id-ink-1);
+}
+.travel-page .tv-scenes .tv-scene-text {
+  margin: 0;
+  padding: 0 0.3rem 0.55rem;
+  max-width: none;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--id-ink-2);
+}
+.travel-page .tv-scenes .tv-scene-read {
+  margin: 0;
+  padding: 0 0.3rem;
+  align-self: end;
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+.travel-page .tv-scenes .tv-scene-link {
+  color: var(--id-brand);
+  border-bottom: 0;
+  padding-bottom: 0;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--id-brand) 40%, transparent);
+  text-underline-offset: 3px;
+}
+.travel-page .tv-scenes .tv-scene-link:hover {
+  color: var(--id-brand-strong);
+  text-decoration-color: currentColor;
+}
+@container (max-width: 480px) {
+  .travel-page .tv-scenes .tv-scene {
+    padding: 0.35rem;
+  }
+  .travel-page .tv-scenes .tv-scene-title {
+    font-size: 1.08rem;
+  }
+  .travel-page .tv-scenes .tv-scene-text {
+    font-size: 0.86rem;
+    line-height: 1.65;
+  }
+}
+@media print {
+  .travel-page .tv-scenes .tv-scene {
+    break-inside: avoid;
+  }
+}

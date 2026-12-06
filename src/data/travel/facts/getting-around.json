@@ -252,8 +252,8 @@
         "en": "The THSR foreign-visitor single ticket gives adults 15% off the full fare (85% of the fare) and children 50% off, for reserved seats in the standard car."
       },
       "short": {
-        "zh": "成人 85 折、孩童 5 折",
-        "en": "adults 15% off, children 50% off"
+        "zh": "外籍旅客：成人 85 折、孩童 5 折",
+        "en": "foreign visitors: adults 15% off, children 50% off"
       },
       "sourceUrl": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=1",
       "sourceName": {

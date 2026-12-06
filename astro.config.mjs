@@ -236,7 +236,8 @@ console.log(
 );
 const NOINDEX_PATH_RE = new RegExp(
   // 2026-11-10 專題整合：/embed/…（工具內嵌板，全部 noindex）也不進 sitemap。
-  `^/(?:(?:${NON_DEFAULT_CODES.join('|')})/)?(?:(?:search|assets)/$|embed/)|^/feedback-uxtest/$`,
+  // 2026-12-07 旅遊手冊併成單頁：四個舊章網址只剩轉址頁（noindex），不進 sitemap。
+  `^/(?:(?:${NON_DEFAULT_CODES.join('|')})/)?(?:(?:search|assets)/$|embed/|travel/(?:entry|getting-around|money-and-phone|when-to-go)/$)|^/feedback-uxtest/$`,
 );
 
 // 2026-04-18 δ-late: Semiont pages are zh-TW-only (meta-layer, not translated).

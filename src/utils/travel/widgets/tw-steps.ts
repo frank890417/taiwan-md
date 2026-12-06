@@ -5,6 +5,7 @@
  * 所有步驟合成一個外框面板：每步一列（大號 Mono 編號在 inline-start、句子在右），列間 1 px 細線。
  * 每步只印事實的整句 claim，第一組數字放大。side 是不在流程上的旁支（例：店內現場退稅），
  * 併成面板最後一列，淡底、保留小標。
+ * 容器夠寬（steps.css，≥720px）時步驟橫排成一列、編號在上；旁支仍是最後一整列。<ol> 帶 --tv-steps-n（步驟數）給欄數用。
  */
 import { esc, type TravelWidget } from '../render-core';
 import { rows, emphasizeNumber } from '../widget-utils';
@@ -41,7 +42,7 @@ const widget: TravelWidget = {
       }
     }
     if (!steps.length) return '';
-    return `<div class="tv-flow"><ol class="tv-steps">${steps.join('')}${sides.join('')}</ol></div>`;
+    return `<div class="tv-flow"><ol class="tv-steps" style="--tv-steps-n:${steps.length}">${steps.join('')}${sides.join('')}</ol></div>`;
   },
 };
 export default widget;

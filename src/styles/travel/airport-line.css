@@ -1,7 +1,7 @@
 /* airport-line.css — 機場捷運站點線。手機直向、桌機橫向。識別 token only。 */
 .travel-page .tv-line {
-  margin: var(--space-6) 0;
-  padding: var(--space-4) var(--space-5);
+  margin: var(--space-4) 0;
+  padding: var(--space-3, 0.75rem) var(--space-4);
   border: 1px solid var(--id-line);
   border-radius: 8px;
   background: var(--id-paper);
@@ -10,7 +10,7 @@
   font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
   font-size: 0.8rem;
   color: var(--id-ink-3);
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-3, 0.75rem);
 }
 .travel-page .tv-stns {
   list-style: none;
@@ -67,7 +67,7 @@
   color: var(--id-ink-1);
 }
 .travel-page .tv-line-note {
-  margin: var(--space-4) 0 0;
+  margin: var(--space-3, 0.75rem) 0 0;
   font-size: 0.88rem;
   color: var(--id-ink-2);
 }

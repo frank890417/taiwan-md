@@ -1,6 +1,6 @@
 ---
 title: 'The Ghost Festival: From the Fear of Solitary Souls to a Collective Reconciliation on an Island'
-description: "In Taiwan, the Ghost Festival is more than just reverence for spirits; it is a survival record of colonization, conflict, and ethnic integration. From the bloody reconciliation in Keelung to the extreme 'Ghost Seizing' (Qianggu) in Toudeng, this festival reveals how Taiwanese people transformed fear into a social treaty of peace."
+description: "In Taiwan, the Ghost Festival is more than just reverence for spirits; it is a survival record of colonization, conflict, and ethnic integration. From the bloody reconciliation in Keelung to the extreme 'Ghost Seizing' (Qianggu) in Toucheng, this festival reveals how Taiwanese people transformed fear into a social treaty of peace."
 date: 2026-07-20
 category: 'Culture'
 tags:
@@ -49,11 +49,11 @@ The crucial turning point in this festival is the "lineage-based rotation." In e
 
 > "Rivalry replacing head-breaking"—this centuries-old saying encapsulates the wisdom of the Keelung people in dissolving ethnic hatred through cultural art[^3].
 
-## Vertical Struggle: Ghost Seizing (Qianggu) in Toudeng and Hengchun
+## Vertical Struggle: Ghost Seizing (Qianggu) in Toucheng and Hengchun
 
-If the Keelung festival represents horizontal ethnic reconciliation, then the "Ghost Seizing" (Qianggu) in Toudeng and Hengchun is a vertical record of survival.
+If the Keelung festival represents horizontal ethnic reconciliation, then the "Ghost Seizing" (Qianggu) in Toucheng and Hengchun is a vertical record of survival.
 
-Qianggu originated during the Qing dynasty when wealthy people would donate offerings to the poor after their own rites. To prevent injury during the scramble for these donations, it evolved into an athletic competition: climbing the "solitary platform" (gongpeng). In Toudeng, contestants must climb a pillar coated in thick lard, sometimes over ten meters high, vault over the solitary platform, and then ascend to seize the "Wind Flag" at the top[^4].
+Qianggu originated during the Qing dynasty when wealthy people would donate offerings to the poor after their own rites. To prevent injury during the scramble for these donations, it evolved into an athletic competition: climbing the "solitary platform" (gongpeng). In Toucheng, contestants must climb a pillar coated in thick lard, sometimes over ten meters high, vault over the solitary platform, and then ascend to seize the "Wind Flag" at the top[^4].
 
 This is not merely a test of physical strength; it is an homage to the arduous life of the ancestors. The lard symbolizes the difficulty and slipperiness of survival, while the high-placed Wind Flag was a sacred object believed by early seafarers to ensure safe passage. In Hengchun, among 36 pillars, 4 are left empty for the "good brothers" to climb, illustrating a worldview where humans and ghosts share existence without infringing upon one another[^5].
 
@@ -88,7 +88,7 @@ The Ghost Festival reminds us that peace on this island is not self-evident; it 
 
 [^3]: [Keelung Ghost Festival - Wikipedia](https://zh.wikipedia.org/zh-hant/%E9%9B%9E%E7%B1%A0%E4%B8%AD%E5%85%83%E7%A5%AD) — Describes the origin of the 1855 major conflict and the lineage rotation system.
 
-[^4]: [Toudeng Ghost Festival Qianggu Competition - TransArts Online](https://magazine.ncfta.gov.tw/News_Content2.aspx?n=1954&s=82476) — National Center for Traditional Arts, analyzing the folk sport and religious significance of Qianggu.
+[^4]: [Toucheng Ghost Festival Qianggu Competition - TransArts Online](https://magazine.ncfta.gov.tw/News_Content2.aspx?n=1954&s=82476) — National Center for Traditional Arts, analyzing the folk sport and religious significance of Qianggu.
 
 [^5]: [Hengchun Ghost Seizing and Platform Climbing - Taiwan Religious Culture Map](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=91) — Introducing the Qianggu activity with the most participants across Taiwan and its historical evolution.
 

@@ -1,0 +1,156 @@
+/* ten.css — tw-ten 行前十件事。識別 token only。
+ * 容器 ≥640px 兩欄、由上往下排（左欄 1–5、右欄 6–10），以下一欄。每列是原生 <details>：
+ * summary 是「48px 小磚｜編號（Mono，在磚旁的紙上）｜標籤＋short｜展開記號」，展開才是完整 claim 與「看細節」。 */
+.travel-page .tv-ten-wrap {
+  container-type: inline-size;
+  margin: var(--space-4, 1.5rem) 0;
+}
+.travel-page .tv-ten {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--id-line);
+}
+@container (min-width: 640px) {
+  .travel-page .tv-ten {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(var(--tv-ten-rows, 5), auto);
+    grid-auto-flow: column;
+    column-gap: 2rem;
+  }
+}
+.travel-page .tv-ten .tv-ten-item {
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--id-line);
+}
+.travel-page .tv-ten .tv-ten-sum {
+  display: grid;
+  grid-template-columns: 48px 1.9rem minmax(0, 1fr) 1.1rem;
+  column-gap: 0.7rem;
+  align-items: center;
+  padding: 0.5rem 0.15rem;
+  cursor: pointer;
+  list-style: none;
+}
+.travel-page .tv-ten .tv-ten-sum::-webkit-details-marker {
+  display: none;
+}
+.travel-page .tv-ten .tv-ten-sum:focus-visible {
+  outline: 2px solid var(--id-brand);
+  outline-offset: -2px;
+}
+.travel-page .tv-ten .tv-ten-tile {
+  display: block;
+  width: 48px;
+  height: 48px;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+}
+.travel-page .tv-ten .tv-ten-no {
+  font-family: var(--tv-font-num);
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--id-ink-3);
+}
+.travel-page .tv-ten .tv-ten-txt {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+.travel-page .tv-ten .tv-ten-label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--id-ink-1);
+}
+.travel-page .tv-ten .tv-ten-short {
+  display: block;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--id-ink-2);
+  overflow-wrap: anywhere;
+}
+/* 英文 short 多為小寫起頭（也會用在句中），單獨成行時首字大寫 */
+.travel-page .tv-ten .tv-ten-short::first-letter {
+  text-transform: uppercase;
+}
+.travel-page .tv-ten .tv-ten-short .tv-num {
+  font-family: var(--tv-font-num);
+  font-size: 1.08em;
+  font-weight: 500;
+  color: var(--id-ink-1);
+}
+.travel-page .tv-ten .tv-ten-chev {
+  display: inline-flex;
+  width: 1.1rem;
+  height: 1.1rem;
+  justify-self: end;
+  color: var(--id-ink-3);
+  transition: transform 0.15s ease;
+}
+.travel-page .tv-ten .tv-ten-chev svg,
+.travel-page .tv-ten .tv-ten-more-ic svg {
+  width: 100%;
+  height: 100%;
+}
+.travel-page .tv-ten .tv-ten-d[open] .tv-ten-chev {
+  transform: rotate(180deg);
+}
+.travel-page .tv-ten .tv-ten-body {
+  padding: 0 0.15rem 0.9rem;
+  padding-inline-start: calc(0.15rem + 48px + 0.7rem + 1.9rem + 0.7rem);
+}
+.travel-page .tv-ten .tv-ten-claim {
+  margin: 0 0 0.45rem;
+  max-width: none;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--id-ink-2);
+}
+.travel-page .tv-ten .tv-ten-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  color: var(--id-brand);
+  border-bottom: 0;
+  padding-bottom: 0;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--id-brand) 40%, transparent);
+  text-underline-offset: 3px;
+}
+.travel-page .tv-ten .tv-ten-more:hover {
+  color: var(--id-brand-strong);
+}
+.travel-page .tv-ten .tv-ten-more-ic {
+  display: inline-flex;
+  width: 0.9rem;
+  height: 0.9rem;
+}
+@container (max-width: 420px) {
+  .travel-page .tv-ten .tv-ten-sum {
+    grid-template-columns: 44px 1.6rem minmax(0, 1fr) 1rem;
+    column-gap: 0.55rem;
+  }
+  .travel-page .tv-ten .tv-ten-tile {
+    width: 44px;
+    height: 44px;
+  }
+  .travel-page .tv-ten .tv-ten-body {
+    padding-inline-start: calc(0.15rem + 44px + 0.55rem);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .travel-page .tv-ten .tv-ten-chev {
+    transition: none;
+  }
+}
+.travel-page .tv-ten .tv-ten-claim .tv-inline {
+  font-weight: 400;
+}

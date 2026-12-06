@@ -19,7 +19,7 @@ const zh: Dict = {
     '每一條規定都對照官方原頁逐條比對，並附上來源。各節結尾的「來源」可以展開，看每條用了哪一頁、哪天核對。超過複查期限的那一列會自己標上「可能已變動」，這時以官方頁為準。',
   'hero.kicker': '台灣旅遊手冊',
   'hero.index.title': '台灣旅遊手冊',
-  'hero.index.sub': '入境、交通、錢與連線、季節，先看答案。',
+  'hero.index.sub': '先看街上會遇到的人和事，再查入境、交通、錢和天氣。',
   'hero.entry.sub': '你的護照能不能進、要先填什麼、行李能帶什麼。',
   'hero.getting-around.sub': '從機場進城，到市區交通。',
   'hero.money-and-phone.sub': '付錢、退稅、手機上網。',
@@ -36,6 +36,22 @@ const zh: Dict = {
   'foot.other': '其他章節',
   'stale.msg': '可能已變動，請以官方頁為準',
   'bc.home': '首頁',
+  // 單頁目錄與段名（2026-12 第二次改版）：段落順序與錨點見 TRAVEL_SECTIONS
+  'toc.label': '目錄',
+  'toc.cover.aria': '本頁段落',
+  'toc.help.aria': '出事了：緊急電話',
+  'toc.help.short': '出事了',
+  'cover.cell': '跳到「{name}」',
+  'sec.taiwan': '台灣的樣子',
+  'sec.scenes': '你會遇到的',
+  'sec.voices': '他們這樣說',
+  'sec.ten': '行前十件事',
+  'sec.entry': '入境',
+  'sec.getting-around': '交通',
+  'sec.money-and-phone': '錢與連線',
+  'sec.when-to-go': '什麼時候來',
+  'sec.help': '出事了',
+  'sec.pending': '這一段還在寫。',
 };
 
 const en: Dict = {
@@ -53,7 +69,7 @@ const en: Dict = {
   'hero.kicker': 'Taiwan Travel Handbook',
   'hero.index.title': 'Taiwan Travel Handbook',
   'hero.index.sub':
-    'Entry, getting around, money and phones, seasons: answers first.',
+    "Start with the people and places you'll run into, then look up entry, transport, money and weather.",
   'hero.entry.sub':
     'Can your passport get in, what to file first, what your bag can carry.',
   'hero.getting-around.sub': 'From the airport into town, and around the city.',
@@ -76,6 +92,21 @@ const en: Dict = {
   'foot.other': 'Other chapters',
   'stale.msg': 'May have changed; the official page prevails',
   'bc.home': 'Home',
+  'toc.label': 'Contents',
+  'toc.cover.aria': 'Sections on this page',
+  'toc.help.aria': 'If something goes wrong: emergency numbers',
+  'toc.help.short': 'Emergency',
+  'cover.cell': 'Jump to "{name}"',
+  'sec.taiwan': 'What Taiwan is like',
+  'sec.scenes': "What you'll run into",
+  'sec.voices': 'In their words',
+  'sec.ten': 'Ten things before you go',
+  'sec.entry': 'Arriving',
+  'sec.getting-around': 'Getting around',
+  'sec.money-and-phone': 'Money and phone',
+  'sec.when-to-go': 'When to go',
+  'sec.help': 'If something goes wrong',
+  'sec.pending': 'This section is still being written.',
 };
 
 export const travelUI: Record<string, Dict> = { 'zh-TW': zh, en };
@@ -92,6 +123,31 @@ export function useTravelT(lang: string) {
   };
 }
 
+/**
+ * 單頁手冊的九個段落（錨點 id），順序即目錄順序。介面契約第 1 節，不准改名：
+ * 目錄、封面文字目錄、頁內連結、舊網址轉址都用這組。段名在 t(`sec.<id>`)。
+ * 段落內容與節首磚寫在 src/data/travel/chapters/{zh,en}/index.md（語法見 travel.template.astro 檔頭）。
+ */
+export const TRAVEL_SECTIONS = [
+  'taiwan',
+  'scenes',
+  'voices',
+  'ten',
+  'entry',
+  'getting-around',
+  'money-and-phone',
+  'when-to-go',
+  'help',
+] as const;
+export type TravelSection = (typeof TRAVEL_SECTIONS)[number];
+/** 目錄裡常駐電話圖示的那一項（緊急電話捷徑）。 */
+export const TRAVEL_HELP_SECTION: TravelSection = 'help';
+
+/**
+ * @deprecated 四章已併成單頁（2026-12 第二次改版）。首頁不再用（章卡 tw-chapters 不放了）；
+ * 只剩 travel-chapter.template.astro 的章末「其他章節」還在讀。章頁改成轉址頁後即可刪，
+ * 連同 'chapters.h'、'chapter.<章>.blurb'、'hero.<章>.sub'、'foot.*'、'crumb.home' 這幾個 key。
+ */
 export const TRAVEL_CHAPTERS = [
   'entry',
   'getting-around',

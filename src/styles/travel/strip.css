@@ -1,0 +1,21 @@
+/* strip.css — tw-strip 花磚收邊列。比照 Footer.astro 的 .footer-tiles：同一張磚條橫向重複、高度一片，
+ * 滿內容區寬。不加陰影（src/styles/travel/ 的規定）；顏色只在磚圖裡。
+ * 磚條圖 176px 高，顯示最高 80px，2 倍螢幕也夠，不另載 @2x。 */
+.travel-page .tv-strip {
+  --tv-strip-size: clamp(48px, 6vw, 80px);
+  block-size: var(--tv-strip-size);
+  margin: var(--space-4, 1.5rem) 0;
+  background-image: url('/images/footer-tiles.webp');
+  background-repeat: repeat-x;
+  background-position: center;
+  background-size: auto 100%;
+}
+/* 深色頁面上整條偏亮，照頁尾的做法壓一點亮度與彩度 */
+:root[data-theme='dark'] .travel-page .tv-strip {
+  filter: brightness(0.82) saturate(0.92);
+}
+@media print {
+  .travel-page .tv-strip {
+    display: none;
+  }
+}

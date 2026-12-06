@@ -1,0 +1,119 @@
+---
+/**
+ * TravelToc — 旅遊手冊單頁的側邊目錄（2026-12 第二次改版，T1）。
+ *
+ * - 桌機（≥1024）：內容欄左側 200 px 一欄，sticky，top 對齊導覽列下緣（全站 --header-h，Header.astro 量出來的）。
+ * - 平板與手機（<1024）：封面下方一排可橫向捲動的 sticky 錨點鈕。
+ * - 「出事了」那一項（help）放在清單外、常駐電話圖示：桌機在清單底下，手機釘在那一排的行尾，不會被捲走。
+ * - 方向全用 inline-start／inline-end；ar 頁由外框的 dir 決定目錄在右邊。
+ * - 沒有 JS 時是普通錨點連結；有 JS 時用 IntersectionObserver 標出目前所在段（aria-current="location"）。
+ *
+ * 樣式：src/styles/travel/layout.css（.tv-toc*）。
+ */
+import { iconSvg, icons } from '../../icons/taiwan-icons.mjs';
+
+interface TocItem {
+  id: string;
+  label: string;
+}
+export interface Props {
+  items: TocItem[];
+  /** 常駐電話圖示的那一項；不給就不畫 */
+  help?: TocItem;
+  /** nav 的 aria-label 與桌機清單上方的小標 */
+  label: string;
+  /** help 連結的 aria-label（例「出事了：緊急電話」） */
+  helpAria?: string;
+  /** 手機那一排釘住的短字（en 的段名太長會把清單擠掉）；不給就用 help.label */
+  helpShort?: string;
+  /** 文字方向（非中英語言顯示英文時傳 ltr／en） */
+  dir?: 'ltr' | 'rtl';
+  lang?: string;
+}
+const { items, help, label, helpAria, helpShort, dir, lang } =
+  Astro.props as Props;
+// 站上的圖示表目前沒有電話；有了就自動換上，沒有先用 alert（回報待補）
+const helpIcon = 'phone' in icons ? 'phone' : 'alert';
+---
+
+<nav class="tv-toc" aria-label={label} data-tv-toc dir={dir} lang={lang}>
+  <p class="tv-toc-label" aria-hidden="true">{label}</p>
+  <ol class="tv-toc-list">
+    {
+      items.map((it: TocItem) => (
+        <li class="tv-toc-item">
+          <a class="tv-toc-link" href={`#${it.id}`} data-tv-toc-link={it.id}>
+            {it.label}
+          </a>
+        </li>
+      ))
+    }
+  </ol>
+  {
+    help && (
+      <a
+        class="tv-toc-link tv-toc-help"
+        href={`#${help.id}`}
+        data-tv-toc-link={help.id}
+        aria-label={helpAria}
+      >
+        <span class="tv-toc-help-ic" set:html={iconSvg(helpIcon)} />
+        <span class="tv-toc-help-long">{help.label}</span>
+        <span class="tv-toc-help-short">{helpShort || help.label}</span>
+      </a>
+    )
+  }
+</nav>
+
+<script>
+  // 目前所在段：視窗 30%–35% 那條帶子壓到哪一段就是哪一段。段落是頁內 <section id>。
+  document.querySelectorAll<HTMLElement>('[data-tv-toc]').forEach((nav) => {
+    if (!('IntersectionObserver' in window)) return;
+    const list = nav.querySelector<HTMLElement>('.tv-toc-list');
+    const bySec = new Map<Element, HTMLAnchorElement>();
+    nav
+      .querySelectorAll<HTMLAnchorElement>('[data-tv-toc-link]')
+      .forEach((a) => {
+        const sec = document.getElementById(a.dataset.tvTocLink || '');
+        if (sec) bySec.set(sec, a);
+      });
+    const order = [...bySec.keys()];
+    if (!order.length) return;
+    const shown = new Set<Element>();
+    let current: HTMLAnchorElement | null = null;
+
+    // 手機那一排橫向捲動時，把目前那一顆捲進可見範圍（scrollLeft 增量在 ltr／rtl 都是物理方向）
+    const reveal = (a: HTMLAnchorElement) => {
+      if (!list || !list.contains(a)) return;
+      if (list.scrollWidth <= list.clientWidth + 1) return;
+      const r = a.getBoundingClientRect();
+      const l = list.getBoundingClientRect();
+      if (r.left < l.left) list.scrollLeft += r.left - l.left - 12;
+      else if (r.right > l.right) list.scrollLeft += r.right - l.right + 12;
+    };
+    const mark = (a: HTMLAnchorElement | null) => {
+      if (a === current) return;
+      current?.removeAttribute('aria-current');
+      current = a;
+      if (a) {
+        a.setAttribute('aria-current', 'location');
+        reveal(a);
+      }
+    };
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries)
+          e.isIntersecting ? shown.add(e.target) : shown.delete(e.target);
+        const hit = order.find((s) => shown.has(s));
+        if (hit) mark(bySec.get(hit) ?? null);
+        else if (
+          order[0].getBoundingClientRect().top >
+          window.innerHeight * 0.3
+        )
+          mark(null);
+      },
+      { rootMargin: '-30% 0px -65% 0px' },
+    );
+    order.forEach((s) => io.observe(s));
+  });
+</script>
