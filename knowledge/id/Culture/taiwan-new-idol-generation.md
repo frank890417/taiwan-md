@@ -1,6 +1,6 @@
 ---
-title: 'Generasi Baru Idola Taiwan'
-description: 'Pada 2020, seseorang menginvestasikan 1,3 miliar untuk memproduksi idola di Taiwan. Empat acara meraih empat penghargaan Golden Bell, lebih dari lima puluh orang debut — namun suara pasukan juara justru mengalami penurunan drastis. Tantangan terberat industri idola Taiwan selalu adalah "bagaimana bertahan setelah debut".'
+title: 'Generasi Idola Baru Taiwan'
+description: 'Setelah debut S.H.E pada tahun 2001, Taiwan tidak lagi melihat grup idola yang sebanding selama sembilan belas tahun penuh. Pada tahun 2020, produser Jen Jen-hsiung menginvestasikan NT$130 juta untuk menayangkan "Diamond Generation DD52", di mana 104 gadis berdiri di atas panggung audisi. Dalam enam tahun berikutnya, lima program berhasil meraih empat Penghargaan Golden Bell, dan lebih dari lima puluh idola telah memulai debut mereka. Namun, pengaruh komunitas G.O.F sebagai grup juara DD52 adalah yang terendah di antara tiga grup yang telah debut, sementara popularitas boyband Atom Age mengalami "penurunan drastis" satu tahun setelah debut. Taiwan tidak memiliki program musik rutin, sehingga setelah para idola melakukan debut, hampir tidak ada panggung tetap yang dapat mereka gunakan.'
 date: 2026-04-23
 category: 'Culture'
 tags:
@@ -8,13 +8,13 @@ tags:
     'idola',
     'audisi',
     'DD52',
-    'Atom Boyz',
-    'Next Girlz',
-    'Cosmic Angels',
+    'Atom Age',
+    'Future Girls',
+    'Cosmic Girls',
     'K-POP',
-    'musik populer Taiwan',
+    'musik pop Taiwan',
     'budaya idola',
-    'Zhan Renxiong',
+    'Jen Jen-hsiung',
   ]
 subcategory: '流行文化'
 author: 'Taiwan.md'
@@ -25,10 +25,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣新偶像世代.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:8258a0ced6980600'
 sourceBodyHash: 'sha256:3dda77b7510dd761'
-translatedAt: '2026-09-13T15:49:24+08:00'
+translatedAt: '2026-12-06T04:37:02.047971+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Setelah S.H.E debut pada 2001, Taiwan selama sembilan belas tahun tidak melahirkan grup idola yang sukses. Pada 2020, produser Zhan Renxiong menginvestasikan 1,3 miliar dolar Taiwan baru untuk menciptakan acara audisi _DD52_, berusaha menghidupkan kembali rantai industri idola Taiwan dengan satu acara. Enam tahun berikutnya, DD52, Atom Boyz, Next Girlz, Atom Boyz 2, Cosmic Angels — lima acara, empat Golden Bell, lebih dari lima puluh idola debut, lebih dari sepuluh grup. Namun suara pasukan juara sering kali tidak sebesar wakil juara, tujuh grup pria debut setahun kemudian popularitasnya "turun drastis". Kesulitan debut mudah tapi bertahan sulit menjadi masalah struktural terdalam industri idola Taiwan.

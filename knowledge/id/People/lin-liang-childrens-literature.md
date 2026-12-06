@@ -1,17 +1,17 @@
 ---
-title: 'Lin Liang: Dang Dangkal, Namun Harus Dangkal dan Bermakna'
-description: 'Penulis sastra anak Taiwan. Pada tahun 1946, ia turun dari kapal di Keelung membawa satu kotak buku dari Xiamen. Pada tahun 1948, ia bergabung dengan surat kabar "Guoyu Ribao" yang baru saja didirikan sebagai editor bagian anak-anak, dan menulis sejak saat itu selama tujuh puluh tiga tahun. Ia mengusung seni bahasa yang sederhana, berpendapat bahwa anak-anak layak diperlakukan sebagai pembaca yang utuh. Kolom "Bercerita Melalui Gambar" ia tulis dari tahun 1951 hingga satu minggu sebelum wafat di usia 95 tahun, dengan akumulasi hampir enam ribu artikel; kumpulan esainya "Matahari Kecil" telah dicetak ulang lebih dari seratus tiga puluh kali. Ia menerima Penghargaan Seni dan Sastra Nasional pada tahun 2012, dan pada tahun 2018 menjadi pemenang penghargaan tertua dalam sejarah sastra anak Taiwan.'
+title: 'Lin Liang: Sederhana memang sederhana, tetapi harus sederhana dan bermakna'
+description: 'Seorang pemuda yang turun dari kapal di Keelung membawa sekotak buku dari Xiamen pada tahun 1946, pada tahun 1948 masuk ke Guoyu Ribao yang baru diterbitkan sebagai editor versi anak-anak, dan sejak itu menulis selama tujuh puluh tiga tahun. Ia mengemukakan "Seni Bahasa Sederhana", berpendapat bahwa anak-anak layak diperlakukan sebagai pembaca utuh, kolom "Bicara Melihat Gambar" ditulis dari tahun 1951 hingga seminggu sebelum wafatnya pada usia 95 tahun, menumpuk hampir enam ribu artikel. Kumpulan esai "Matahari Kecil" diterbitkan ulang lebih dari seratus tiga puluh kali, pada 2012 menerima Penghargaan Seni Nasional, pada 2018 menjadi penerima penghargaan tertua dalam sejarah sastra anak-anak Taiwan.'
 date: 2026-04-28
 category: 'People'
 tags:
   [
-    'Sastra Anak',
+    'Sastra Anak-anak',
     'Penulis',
     'Guoyu Ribao',
     'Seni Bahasa Sederhana',
     'Matahari Kecil',
-    'Pelopor Budaya',
-    'Sastra Taiwan Pasca-Perang',
+    'Pionir Budaya',
+    'Sastra Taiwan Pasca Perang',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林良.md'
-sourceCommitSha: '20dcddf339'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:ff949a14cc54475a'
 sourceBodyHash: 'sha256:99fcaed64626278d'
-translatedAt: '2026-11-25T06:43:19.310119+00:00'
+translatedAt: '2026-12-06T04:07:59.047838+00:00'
 ---
 
 > **Ringkasan 30 Detik:**
