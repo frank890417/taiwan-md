@@ -1,21 +1,21 @@
 ---
-title: "Cho Tak-wun: Writing a Long River of Chinese History with Two Fingers, the Ninety-Five Years of Wang Leehom's Great-Uncle"
-description: 'A historian who wrote a long river of Chinese history using only two fingers. Born in Xiamen in 1930, he moved to Taiwan with the Kuomintang in 1949 and arrived in Pittsburgh in 1970. Despite living his entire life in a wheelchair due to a congenital disability, he used two functional fingers to type nearly forty works. He introduced social science methodologies into Taiwanese historical studies and rejected "Sinocentrism," writing a history of China for the common people in his work "River of Eternity." The winner of the 2024 sixth Tang Prize in Sinology, he donated the entire NT$5 million prize to establish the "Cho-Sun Scholarship." Before passing away in 2025, he left behind one final sentence: "At the moment I draw my last breath, I am still learning."'
+title: "Xu Zhuoyun: Writing a Long River of Chinese History with Two Fingers, Wang Leehom's Maternal Great-Uncle's 95 Years"
+description: 'Born in 1930 on Gulangyu Island, Xiamen, he crossed to Taiwan with the Nationalist government in 1949 and became a historian at the University of Pittsburgh in 1970. Born with a congenital limb disability, he spent his life in a wheelchair; in his later years he typed with the only two fingers that could exert force, revising the manuscript eight times to complete China: A New History. He introduced social science methods into Taiwan''s history classrooms, and with The River of Time wrote Chinese history for the common people''s era, rejecting Sinocentrism. In 2024 he won the 6th Tang Prize in Sinology, donating the entire NT$50 million prize to establish the Xu-Sun Scholarship. He passed away in Pittsburgh in August 2025 at the ripe age of 95, having once said, "At the moment I breathe my last, I am still learning."'
 date: 2026-05-22
 category: 'People'
 tags:
   [
-    'Historian',
-    'Historiography',
-    'Chinese History',
-    'Cultural History',
-    'Scholar',
-    'River of Eternity',
+    'historian',
+    'historiography',
+    'Chinese history',
+    'cultural history',
+    'scholar',
+    'The River of Time',
     'Tang Prize',
     'University of Pittsburgh',
-    'Academia Sinica Academician',
+    'Academician of Academia Sinica',
     'Wang Leehom',
-    'Lee Chien-fu',
+    'Li Chien-fu',
   ]
 subcategory: '科學與學術'
 author: 'Taiwan.md'
@@ -38,10 +38,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/許倬雲.md'
-sourceCommitSha: 'a68b05946f'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:a7dc8d1152c0f436'
 sourceBodyHash: 'sha256:5272c869278fa371'
-translatedAt: '2026-12-02T06:54:03.945332+00:00'
+translatedAt: '2026-12-06T09:37:35.344227+00:00'
 ---
 
 # Hsu Cho-yun: Ninety-Five Years of History, Written with Two Fingers—and Wang Leehom’s Maternal Granduncle

@@ -1,17 +1,17 @@
 ---
-title: 'Semiconductor Industry: A 50-Year Materials Revolution from RCA Technology Transfer to GaN and Quantum Packaging'
-description: 'Taiwan''s "Protector of the Nation" dominates global advanced processes through foundry services, but the next 50-year battlefield of materials science—from GaN in fast chargers and CoWoS under AI chips to dilution refrigerators above qubits—has only just begun.'
+title: 'Semiconductor Industry: 50-Year Materials Revolution from RCA Technology Transfer to Gallium Nitride and Quantum Packaging'
+description: "In 1973, ITRI spent US$4.5 million to acquire integrated circuit technology from RCA in the United States, sending 19 engineers to the U.S. for training; this tuition became the first cornerstone of Taiwan's semiconductor kingdom. In 1987, Morris Chang founded TSMC, pioneering the unprecedented pure-play foundry model; four decades later, 2-nanometer mass production in Kaohsiung leads the world, gallium nitride shrinks your fast charger, CoWoS packaging supports NVIDIA's AI chips, the next battlefield has extended to quantum chips and materials science, but Taiwan has yet to secure its foundry position in the quantum era."
 date: 2026-03-17
 category: 'Technology'
 tags:
   [
-    'Semiconductors',
+    'Semiconductor',
     'TSMC',
-    'Taiwan Semiconductor Manufacturing Company',
+    'TSMC',
     'Gallium Nitride',
     '3D Packaging',
     'CoWoS',
-    'Quantum Computing',
+    'Quantum Computer',
     'Advanced Process',
     'Silicon Shield',
     'Materials Science',
@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-05-25'
     url: 'https://x.com/taiwandotmd/status/2058735515021783190'
 translatedFrom: 'Technology/半導體產業.md'
-sourceCommitSha: '8b1c9d0b01'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:53204fc8cdcc05a0'
 sourceBodyHash: 'sha256:308aaeecf6d9f871'
-translatedAt: '2026-12-02T08:32:05.238636+00:00'
+translatedAt: '2026-12-06T09:56:00.888775+00:00'
 ---
 
 # Semiconductor Industry: A 50-Year Materials Revolution from RCA Technology Transfer to GaN and Quantum Packaging

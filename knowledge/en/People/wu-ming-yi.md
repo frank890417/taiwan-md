@@ -1,6 +1,6 @@
 ---
-title: 'Wu Ming-yi: Using Compound Eyes to Rewrite a Vanished Taiwan'
-description: "The youngest son of a leather shoe shop who grew up between the arcades and pedestrian bridges of the Zhonghua Shopping Mall, Wu Ming-yi began his journey into nature writing at age 29 with 'The Butterfly Chronicles' and is now a professor in the Department of Chinese Literature at Dong Hwa University. He weaves insects, bicycles, vanished shopping malls, and Pacific garbage patches into a single pair of compound eyes: his 2011 work 'The Magician on the Overpass' brought the demolished Zhonghua Shopping Mall back to life on paper, and the English translation of his 2015 book 'The Man with the Compound Eyes' was longlisted for the International Booker Prize in 2018, making him the first Taiwanese author to reach the prize's longlist."
+title: 'Wu Ming-yi: Using Compound Eyes to Write Back the Vanishing Taiwan'
+description: "The youngest son of a shoe store in Chung Hua Shopping Mall, at age 29 he embarked on nature writing with The Book of Lost Butterflies, giving himself a deadline: if he couldn't produce results, he would quit. Today he is a professor in the Department of Chinese Literature at National Dong Hwa University, writing insects, bicycles, demolished shopping malls, and the Pacific garbage island into the same compound eyes. The Magician on the Skywalk brought the mall back onto paper; the English translation of The Stolen Bicycle was longlisted for the 2018 International Booker Prize, making him the first Taiwanese writer to enter that prize's longlist."
 date: 2026-07-28
 category: 'People'
 tags:
@@ -8,14 +8,14 @@ tags:
     'Wu Ming-yi',
     'Taiwanese Literature',
     'Nature Writing',
-    'Compound Eyes',
-    'The Man with the Compound Eyes',
-    'The Magician on the Overpass',
-    'Zhonghua Shopping Mall',
+    'Compound-Eyed People',
+    'The Stolen Bicycle',
+    'The Magician on the Skywalk',
+    'Chung Hua Shopping Mall',
     'International Booker Prize',
-    'Shidailun',
+    'Shih Tai-lun',
     'Hualien',
-    'Dong Hwa University',
+    'National Dong Hwa University',
     'Ecological Literature',
   ]
 subcategory: '文學與創作'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: 'd0a3d68bdb'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-12-02T16:08:31.396991+00:00'
+translatedAt: '2026-12-06T09:47:50.528416+00:00'
 ---
 
 # Wu Ming-yi: Writing a Vanishing Taiwan Back into Existence Through Compound Eyes
