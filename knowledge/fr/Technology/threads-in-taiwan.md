@@ -1,16 +1,16 @@
 ---
-title: "Threads à Taïwan : de « Je mange un peu » à la carte d'étudiant égyptienne, comment un mur de publications est devenu un marché de nuit numérique"
-description: "Fin 2025, une carte d'étudiant de l'Université nationale de Taïwan trouvée près du Grand Sphinx d'Égypte devient l'objet d'un appel à témoins transnational sur Threads. Sur ce même mur de publications, les photos culinaires des voyageurs japonais et coréens attirent le chat « Bonjour, je mange un peu ». Le « Tsui » taïwanais mélange posts futiles, entraide, mèmes et débats publics, permettant à des inconnus de s'asseoir brièvement à la même table avant de faire voyager leurs histoires."
+title: "Threads à Taiwan : de « je mange un peu » au certificat d'étudiant perdu en Égypte, comment un mur d'actualités est devenu un marché de nuit numérique"
+description: "Les outils publicitaires de Meta peuvent toucher 6,65 millions d'utilisateurs de Threads à Taiwan, soit près de 30 % de la population internaute de l'île ; cette plateforme surnommée « Cui » est devenue un lieu où la jeune génération est particulièrement disposée à s'exprimer. Du « Je suis XX, je ne suis pas d'accord avec la rentrée » du désespoir saisonnier aux « Bonjour, je mange un peu » qui affluent sous les photos culinaires des touristes japonais et coréens, jusqu'à une carte d'étudiant de l'Université nationale de Taiwan perdue en Égypte et retrouvée grâce à une chaîne de solidarité transnationale d'internautes, ce marché de nuit numérique entasse dans un même fil d'actualités des posts futiles, de l'entraide, des mèmes et des débats publics, tout en faisant émerger les risques de suspension de compte et d'algorithme : les relations accumulées sur un compte pouvant disparaître du jour au lendemain."
 date: 2026-03-24
 category: 'Technology'
 tags:
   [
-    'réseaux sociaux',
-    'culture numérique',
+    'Médias sociaux',
+    'Culture numérique',
     'Threads',
-    'mème',
-    'entraide en ligne',
-    'culture de la jeunesse',
+    'Mèmes',
+    'Entraide en ligne',
+    'Culture jeune',
   ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 45
 curation: 'incubating'
 translatedFrom: 'Technology/Threads在台灣.md'
-sourceCommitSha: '1ec0df23b'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:7fe5c0e65f686049'
 sourceBodyHash: 'sha256:9ab688e1a6cc5330'
-translatedAt: '2026-11-02T03:08:45.235566+00:00'
+translatedAt: '2026-12-06T05:53:29.907379+00:00'
 ---
 
 # Threads à Taïwan : de « Bonjour, j'en mange un peu » à la carte d'étudiant égyptienne, comment un fil d'actualité est devenu un marché de nuit numérique

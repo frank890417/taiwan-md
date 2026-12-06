@@ -1,16 +1,16 @@
 ---
-title: 'Le chat d’Taïwan : comment un faisceau de lumière a pénétré la mémoire locale à travers les veines de jade de Hualien'
-description: 'Le « chat d’Taïwan » désigne le nephrite taïwanais présentant un chatoyance dans la région de Fengtian, à Hualien. La bande lumineuse provient de la combinaison de fibres parallèles et d’un lissage en courbure, ce qui évoque l’histoire du marbre d’asbestos, du transport minier, de la transformation domestique, de l’art du jade et de la préservation par les musées locaux. À partir d’un faisceau de lumière mobile, l’article distingue le minéral et l’effet de chatoyance, puis revient à la manière dont une mine est devenue un lieu de mémoire.'
+title: "L'œil de chat de Taïwan : comment un rayon de lumière s'est inscrit dans la mémoire locale depuis les filons de Hualien"
+description: "L'« œil de chat de Taïwan » n'est pas un surnom pour la chrysoberyl œil-de-chat, mais une variété visuelle de la spathule de Taïwan présentant un effet œil-de-chat dans la région de Fengtien à Hualien : les fibres disposées parallèlement dans la pierre ne révèlent un ruban lumineux qui se déplace avec la lumière qu'après avoir été taillées en facettes selon une orientation précise. Des pierres d'accompagnement autrefois considérées comme des déchets miniers près des mines d'amiante dans les années 1930, à leur redécouverte en 1956 et au pic d'extraction en 1975, jusqu'aux mineurs descendant la montagne avec leurs pierres sur le dos et au bruit du polissage de l'jade où chaque foyer faisait office d'atelier, ce rayon de lumière porte en lui tout le travail et la mémoire locale d'une montagne minière."
 date: 2026-08-22
 category: 'Culture'
 tags:
   [
-    'chat d’Taïwan',
-    'jade taïwanaise',
-    'néphrite chatoyante',
-    'jade de Fengtian',
+    'œil de chat de Taïwan',
+    'jade de Taïwan',
+    'spathule œil-de-chat',
+    'jade de Fengtien',
     'Hualien',
-    'minéraux',
+    'minéral',
     'sculpture sur jade',
   ]
 subcategory: '工藝與美學'
@@ -25,17 +25,17 @@ rationale:
   where_it_hedges: '礦床大多枯竭、形成條件與史前交流均依具體來源頁的敘述保守表達。1975 年期刊只核對官方書目，未引用未開放的全文結論。'
   whos_pushing_back: '可能質疑地方玉產業過度浪漫化、貓眼效應不等於礦物名稱，以及官方展覽圖片權利未明的讀者。'
 image: '/article-images/culture/hualien-jade-landscape-2011.webp'
-imageAlt: 'Paysage montagneux du comté de Hualien, zone où se trouvent les veines de néphrite taïwanaise'
+imageAlt: 'Paysage montagneux du comté de Hualien, la zone où se situent les filons de spathule de Taïwan'
 imageCredit: 'Ken Marshall / Wikimedia Commons'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Landscape_in_Hualien_County_Taiwan.jpg'
 readingTime: 20
 curation: 'incubating'
 translatedFrom: 'Culture/貓眼石.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:51233924254f4114'
 sourceBodyHash: 'sha256:3a79800811848f46'
-translatedAt: '2026-09-22T04:48:28+08:00'
+translatedAt: '2026-12-06T04:36:35.214622+00:00'
 ---
 
 # Le chat d’Taïwan : comment un faisceau de lumière a pénétré la mémoire locale à travers les veines de jade de Hualien

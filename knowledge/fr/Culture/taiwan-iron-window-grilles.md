@@ -30,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:def335d4114c8b87'
+sourceCommitSha: 'cc8c43d5f9'
+sourceContentHash: 'sha256:aba76ea5609c1379'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-29T00:25:05.901366+00:00'
+translatedAt: '2026-12-06T05:25:39.830025+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Les grilles en fer apparaissent dans l'architecture taïwanaise dès la période japonaise ; la guerre interrompt leur usage par la récupération des métaux, puis elles se généralisent à la fin des années 1960 et dans les années 1970 avec l'essor du logement et de la sidérurgie. Elles allient sécurité, éclairage et ornement, tout en fixant sur la rue le métier, la foi et les souvenirs des propriétaires. Du Yuan législatif de 1958 aux relevés de terrain du studio Lao Wu Yan, jusqu'à la préservation des demeures de Lukang, cet article explique pourquoi une ferronnerie anonyme est devenue une histoire de la vie quotidienne.
@@ -133,7 +133,9 @@ La prochaine fois que vous arpenterez une ruelle taïwanaise, ne cherchez pas d'
 
 ## Lectures complémentaires
 
-Pour replacer les grilles dans un cadre architectural plus large, on peut poursuivre avec [l'architecture taïwanaise](/fr/art/taiwanese-architecture/) sur Taiwan.md, et comparer comment quartiers historiques, _terrazzo_ et réemploi des vieilles maisons préservent ensemble la mémoire de l'habitat.
+Si vous souhaitez replacer les fleurs de fer dans un contexte architectural plus large, vous pouvez poursuivre votre lecture avec [l'architecture de Taïwan](/fr/art/taiwanese-architecture/) sur Taiwan.md, afin de comparer la manière dont les quartiers historiques, le _moshi-zi_ (terrazzo) et la réutilisation des vieilles maisons préservent ensemble la mémoire résidentielle.
+
+Pour découvrir un autre type de décoration incrustée dans les façades des vieilles maisons qui témoigne de l'histoire d'un foyer, consultez « [les carreaux de faïence taïwanais](/fr/culture/taiwan-flower-tiles/) ».
 
 ## Références
 

@@ -1,13 +1,13 @@
 ---
-title: "Le festival de la paix Yingwang de Donggang : comment un bateau qui ne prend pas la mer emporte la mémoire d'un lieu"
-description: "Le festival de la paix Yingwang de Donggang n'est pas seulement une fête de temple où l'on brûle un bateau royal ; c'est un ensemble de rituels — bateau royal, cortèges de palanquins, procession, offices du bateau royal et cérémonie d'envoi — qui préservent la mémoire maritime, l'ordre de la foi, les techniques artisanales et l'entraide locale du village portuaire de Pingtung. Cet article aborde le sujet à travers le bateau royal, les sept chefs de quartier, le cycle triennal et la préservation du patrimoine culturel pour comprendre comment ce folklore se perpétue aujourd'hui."
+title: "Festival de la paix de l'accueil des rois de Donggang : un bateau qui ne met jamais à l'eau, comment emporte-t-il la mémoire du lieu ?"
+description: "Tous les trois ans, Donggang dans le Pingtung accueille les Rois inspecteurs célestes lors d'un rituel de huit jours et sept nuits, pour finalement livrer le bateau royal minutieusement construit aux flammes sur la plage. Cette coutume nationale importante ne se limite pas à brûler le bateau royal : de la construction du bateau l'année précédente, à l'invitation des rois, la procession, la cérémonie du bateau royal jusqu'à l'envoi des rois, les sept porteurs de palanquin des angles, les maîtres charpentiers navals et les foyers qui ajoutent des offrandes soutiennent tout ce système de division du travail. Les gens de Donggang utilisent « quelle session » pour marquer mariages et naissances, montrant que le festival est devenu un calendrier commun local. Ici, à travers le bateau royal, les sept angles et la préservation du patrimoine culturel, on comprend comment cette coutume se perpétue à l'époque contemporaine."
 date: 2026-08-18
 category: 'Culture'
 tags:
   [
     'Folklore',
     'Patrimoine culturel immatériel',
-    'Croyance aux Seigneurs royaux',
+    'Culte des Rois',
     'Donggang',
     'Pingtung',
     'Culture maritime',
@@ -21,10 +21,10 @@ lastVerified: 2026-08-18
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Culture/東港迎王船.md'
-sourceCommitSha: '3f9e184dc'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:d56573864b826475'
 sourceBodyHash: 'sha256:1750eec6a44e0473'
-translatedAt: '2026-09-25T16:58:23+08:00'
+translatedAt: '2026-12-06T04:52:55.639711+00:00'
 ---
 
 # Le festival de la paix Yingwang de Donggang
