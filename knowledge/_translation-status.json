@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T05:02:18+08:00",
-    "zhCommitHead": "734f7c08bd",
+    "lastUpdated": "2026-12-07T05:07:51+08:00",
+    "zhCommitHead": "001cd66625",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1211,
-        "fresh": 1196,
+        "fresh": 1197,
         "stale": 4,
         "metadata_stale": 9,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "vi": {
@@ -71802,8 +71802,8 @@
           "sourceContentHash": "sha256:b4d65d3b7386f104",
           "sourceBodyHash": "sha256:3588c948bde865fe",
           "translatedAt": "2026-12-06T20:37:41.352878+00:00",
-          "translationLastCommit": "bfb057c8",
-          "translationLastModified": "2026-09-14T18:56:33+08:00",
+          "translationLastCommit": "001cd666",
+          "translationLastModified": "2026-12-07T05:02:18+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 24579,
@@ -109772,12 +109772,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-06T08:20:20+08:00",
+          "translatedAt": "2026-12-06T21:29:06+08:00",
           "translationLastCommit": "543d36e5",
           "translationLastModified": "2026-12-06T13:24:34+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 22871,
+          "bytes": 25158,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -109935,8 +109935,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-06T21:29:29+08:00",
-          "translationLastCommit": "a7176040",
-          "translationLastModified": "2026-11-05T00:11:01+08:00",
+          "translationLastCommit": "001cd666",
+          "translationLastModified": "2026-12-07T05:02:18+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 24952,
@@ -135364,7 +135364,20 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/yen-jui-chun.md",
+          "translatedFrom": "People/顏睿軍.md",
+          "sourceCommitSha": "2192aa16cc",
+          "sourceContentHash": "sha256:ba6b4135d8d1a424",
+          "sourceBodyHash": "sha256:314fa76e0cb366cc",
+          "translatedAt": "2026-12-06T21:29:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 15348,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -135662,12 +135675,12 @@
           "sourceCommitSha": "22286539e8",
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
-          "translatedAt": "2026-12-06T13:51:00+08:00",
+          "translatedAt": "2026-12-06T21:29:04+08:00",
           "translationLastCommit": "215c50ce",
           "translationLastModified": "2026-12-06T17:32:32+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 14198,
+          "bytes": 15063,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
