@@ -1,13 +1,13 @@
 ---
-title: 'Hacer fila en Taiwán: de un orden impuesto a una equidad compartida'
-description: 'En 1979, la ciudad de Taipéi incorporó el hábito de hacer fila en su gobernanza urbana; los andenes del metro, las máquinas de turnos en restaurantes y las colas ante los puestos de comida más populares transformaron esta disciplina corporal en un lenguaje de equidad para el servicio cotidiano. Hacer fila puede parecer una pérdida de tiempo, pero permite que extraños compartan una regla visible.'
+title: 'Hacer cola en Taiwán: de una orden impuesta a un compromiso mutuo con la equidad'
+description: "En enero de 1979, el entonces alcalde de Taipéi, Lee Teng-hui, propuso la idea del movimiento de hacer cola, integrando el principio de 'primero en llegar, primero en ser atendido' y la educación cívica en la gobernanza urbana; tras la inauguración de la línea Wuzhou del MRT en 1996, las marcas en los andenes y la norma de dejar bajar antes de subir convirtieron esta disciplina corporal en un movimiento cotidiano de transporte, mientras que las máquinas de turnos transformaron las líneas físicas en números rastreables. Desde la espera en restaurantes y los pasillos de los centros de votación hasta las largas filas para cambiar contratos frente a tiendas de telecomunicaciones, hacer cola parece una pérdida de tiempo, pero permite que extraños compartan una regla visible; lo que antes era algo que el gobierno enseñaba al pueblo, hoy se ha convertido en la vara con la que la gente mide si un sistema es justo."
 date: 2026-08-15
 category: 'Lifestyle'
 tags:
   [
     'Vida cotidiana',
-    'Hacer fila',
-    'Metro',
+    'Hacer cola',
+    'MRT',
     'Gobernanza urbana',
     'Etiqueta pública',
     'Cultura de consumo',
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Main_Station_platfo
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/排隊.md'
-sourceCommitSha: '67c4c72fc4'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:4be9409cec6c3551'
 sourceBodyHash: 'sha256:34547022abab25ff'
-translatedAt: '2026-11-19T15:53:54.726696+00:00'
+translatedAt: '2026-12-06T06:26:21.185959+00:00'
 ---
 
 # Hacer cola en Taiwán: de la orden impuesta a la equidad compartida

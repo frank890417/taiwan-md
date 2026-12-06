@@ -1,16 +1,16 @@
 ---
-title: 'Threads en Taiwán: de «yo como un poco» al carné de estudiante egipcio, cómo un muro de actualizaciones se convirtió en un mercado nocturno digital'
-description: 'A finales de 2025, un carné de estudiante de la Universidad Nacional de Taiwán encontrado cerca de la Gran Esfinge en Egipto se volvió viral en Threads para una búsqueda internacional; en ese mismo muro, las fotos de comida de viajeros japoneses y coreanos atraen al gato que dice «hola, yo como un poco». El fenómeno de la plataforma en Taiwán mezcla publicaciones irrelevantes, ayuda mutua, memes y debate público, permitiendo que extraños se sienten brevemente a la misma mesa para continuar una historia y enviarla lejos.'
+title: 'Threads en Taiwán: desde «me como un poco» hasta el carné de estudiante egipcio, cómo un muro de publicaciones se convirtió en un mercado nocturno digital'
+description: 'Las herramientas publicitarias de Meta en Taiwán pueden alcanzar a 6,65 millones de usuarios de Threads, aproximadamente cerca del 30 % de la población internauta de la isla. Esta plataforma, apodada «crujiente», se ha convertido en un lugar donde la generación joven está especialmente dispuesta a expresarse. Desde el «soy XX, no estoy de acuerdo con el inicio de clases» del desánimo estacional, hasta el «hola, me como un poco» que inunda las fotos gastronómicas de turistas japoneses y coreanos, pasando por un carné de la Universidad Nacional de Taiwán perdido en Egipto que fue buscado mediante una cadena de ayuda transfronteriza entre internautas, este mercado nocturno digital aglutina publicaciones triviales, ayuda mutua, memes y debate público en un mismo muro de publicaciones, poniendo también de relieve los riesgos de suspensión de cuentas y de los algoritmos: las relaciones acumuladas en la cuenta, desaparecen en cuanto se dice que no están.'
 date: 2026-03-24
 category: 'Technology'
 tags:
   [
-    'redes sociales',
-    'cultura digital',
+    'Redes sociales',
+    'Cultura digital',
     'Threads',
-    'memes',
-    'ayuda mutua en línea',
-    'cultura juvenil',
+    'Memes',
+    'Ayuda mutua en línea',
+    'Cultura juvenil',
   ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 45
 curation: 'incubating'
 translatedFrom: 'Technology/Threads在台灣.md'
-sourceCommitSha: '1ec0df23b'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:7fe5c0e65f686049'
 sourceBodyHash: 'sha256:9ab688e1a6cc5330'
-translatedAt: '2026-11-02T02:46:01.636138+00:00'
+translatedAt: '2026-12-06T05:52:53.564976+00:00'
 ---
 
 # Threads en Taiwán: de «hola, voy a comer un poco» al carnet de estudiante en Egipto; cómo un muro de noticias se convirtió en un mercado nocturno digital

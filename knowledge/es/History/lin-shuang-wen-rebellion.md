@@ -14,10 +14,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/林爽文事件.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:8769d861b656bda2'
-sourceBodyHash: 'sha256:e4ff63840e8f7331'
-translatedAt: '2026-11-06T15:12:02.712068+00:00'
+sourceCommitSha: 'cc8c43d5f9'
+sourceContentHash: 'sha256:f71ad61008d61c9c'
+sourceBodyHash: 'sha256:c6270640e6c62260'
+translatedAt: '2026-12-06T05:41:25.494172+00:00'
 ---
 
 > **Resumen de 30 segundos:** A finales de 1786, un conflicto local en Daliyi, Changhua, se expandió hasta convertirse en una de las revueltas populares de mayor escala durante el período Qing en Taiwán. Las acciones de Lin Shuangwen, Zhuang Datian, Jin Niang y otros obligaron a la corte Qing a movilizar tropas a través de provincias y, tras la guerra, a reorganizar los puertos de cruce, el sistema de colonos-soldados y la política de fortificación. Este artículo no presenta el incidente simplemente como «el ejército Qing pacifica la revuelta», sino que cuestiona cómo una guerra cambió la forma en que el imperio gobernaba Taiwán.
@@ -39,18 +39,20 @@ Aquí no se puede simplificar la «Sociedad del Cielo y la Tierra» como una org
 
 En el undécimo mes del 51.º año Qianlong, Lin Shuangwen alzó estandartes para resistir a las autoridades. A principios de 1787, los insurgentes tomaron Changhua y mataron al prefecto de Taiwán, Sun Jinggui. Los partidarios del norte de la ruta entraron en Zhuqian (Hsinchu), mientras que al sur, Zhuang Datian reunió a sus seguidores, y los combates en la zona de Fengshan abrieron un frente de guerra independiente. La Exposición Temática Histórica del Museo Nacional de Literatura y Arte de Taiwán conecta estos asedios a las ciudades y las respuestas, mostrando que el incidente no fue un motín de una sola aldea, sino una guerra regional que se conectó rápidamente. [^1]
 
-## Por qué una ciudad resistió tanto tiempo
+## ¿Por qué una ciudad resistió tanto tiempo
 
-Las tropas de Lin Shuangwen asediaron la ciudad de Zhuluo durante un largo periodo. Reportes en inglés indican que Zhuluo, tras perderse, fue asediada nuevamente durante unos seis meses; los refuerzos enviados por el gobierno Qing tuvieron un progreso limitado y tuvieron que pasar a la defensiva. Este detalle es importante porque demuestra que la guerra no terminó inmediatamente con la llegada de las tropas Qing a Taiwán, sino que el resultado fue determinado conjuntamente por las ciudades locales, el grano, los refuerzos y el terreno. [^3]
+Las tropas de Lin Shuangwen sitieron durante mucho tiempo la ciudad de Zhuluo. Informes en inglés señalan que, tras su caída, Zhuluo fue sitiada nuevamente durante aproximadamente seis meses, y los refuerzos enviados por la corte Qing tuvieron un avance limitado, viéndose obligados a pasar a la defensiva. Este detalle es importante, porque muestra que la guerra no terminó en cuanto el ejército Qing llegó a Taiwán, sino que el desenlace lo determinaron conjuntamente las ciudades locales, los suministros de alimentos, los refuerzos y la geografía.[^3]
 
-![«Ilustración del levantamiento del asedio de Zhuluo» en las *Ilustraciones de la pacificación de Taiwán*, que describe el campo de batalla y el terreno de la ciudad donde las tropas Qing rompieron el asedio. Imagen de dominio público en Wikimedia Commons, enlace directo. [^10]](https://commons.wikimedia.org/wiki/Special:FilePath/1787_to_1788_Lifting_the_Siege_at_Zhuluo.jpg)
+![Ilustración del levantamiento del sitio de Zhuluo en el "《平定臺灣戰圖》", que representa el campo de batalla donde el ejército Qing rompió el cerco y la topografía de la ciudad. La imagen es un archivo de dominio público de Wikimedia Commons, se usa enlace directo.](https://commons.wikimedia.org/wiki/Special:FilePath/1787_to_1788_Lifting_the_Siege_at_Zhuluo.jpg)
 
-Zhuluo fue renombrada posteriormente como Jiayi, un hecho generalmente atribuido al reconocimiento del emperador Qianlong a los residentes que defendieron la ciudad. Este topónimo sigue en uso hoy, pero también plantea otra capa de problema: cuando una ciudad recibe un nuevo nombre por ayudar a las autoridades a defenderla, ¿cómo se reescribe la elección de supervivencia de los residentes locales como una historia de lealtad al imperio? [^4]
+_Fuente de la imagen: Wikimedia Commons, dominio público.[^10]_
 
-El gobierno Qing envió sucesivamente al almirante naval y terrestre y al gobernador general para cruzar el mar y dirigir las tropas, pero aún así no pudo terminar la guerra rápidamente. Solo cuando Fu Kang'an llegó a Taiwán al frente de las élites reunidas interprovincialmente, la situación comenzó a revertirse. Las diferentes fuentes no están completamente de acuerdo en los registros sobre la organización y el número de tropas, por lo que este artículo no toma un número único como la única respuesta, sino que confirma el hecho común a todas las fuentes: el gobierno Qing tuvo que movilizar fuerzas militares interprovinciales y gastar más de un año para recuperar el control de Taiwán. [^3] [^5]
+Zhuluo fue renombrada posteriormente como Chiayi, lo que suele atribuirse a la recompensa del emperador Qianlong a los residentes que defendieron la ciudad. Este topónimo sigue en uso hoy, pero también deja otra pregunta: cuando una ciudad recibe un nuevo nombre por haber ayudado a las autoridades a defenderla, ¿cómo se reescribe la elección de supervivencia de los habitantes locales como una historia de lealtad imperial?[^4]
+
+La corte Qing envió sucesivamente almirantes y gobernadores para cruzar el mar y supervisar las tropas, pero aún así no pudo poner fin rápidamente al conflicto. Solo cuando Fuk'anggan llegó a Taiwán al frente de fuerzas de élite reunidas de varias provincias, la situación comenzó a revertirse gradualmente. Dado que las fuentes difieren en los detalles de la organización y el número de tropas, este artículo no toma una sola cifra como respuesta definitiva, sino que solo confirma el hecho hacia el que apuntan todas las fuentes: la corte Qing tuvo que movilizar fuerzas interprovinciales y tardó más de un año en volver a controlar Taiwán.[^3] [^5]
 
 > **📝 Nota del curador**
-> El significado de Zhuluo no radica solo en que «se mantuvo». Hizo que el imperio viera que las ciudades, puertos y la sociedad local de Taiwán debían ser gobernadas en conjunto, y no solo mediante prohibiciones escritas. Las políticas posteriores de puertos, milicias agrícolas y defensa de ciudades son el resultado de empujar el peso de la sociedad local de nuevo ante el imperio.
+> El significado de Zhuluo no reside solo en que "resistió". Hizo ver al imperio que las ciudades, los puertos y la sociedad local de Taiwán debían gobernarse juntos, no bastaba con una sola orden de prohibición. Las posteriores políticas de puertos, colonos militares y defensa de ciudades fueron el resultado de esta ciudad devolviendo el peso de la sociedad local ante el imperio.
 
 ## En los archivos no solo está Lin Shuangwen
 
@@ -64,18 +66,22 @@ La investigación publicada por el Instituto de Historia de Taiwán de la Academ
 
 ## Cómo una imagen convierte la guerra en victoria
 
-![«Ilustraciones de la pacificación de Taiwán (7): Captura del rebelde jefe Lin Shuangwen», 1793, pintadas por Yao Wenhuan y otros, Museo Nacional de Bellas Artes de Taiwán. Imagen de dominio público en Wikimedia Commons, enlace directo. [^12]](https://commons.wikimedia.org/wiki/Special:FilePath/Capture_of_the_rebel_chief_Lin_Shuangwen.jpg)
+![«Ilustraciones de la pacificación de Taiwán (7) Captura del rebelde jefe Lin Shuangwen», 1793, pintado por Yao Wenhan et al., colección del Museo Nacional de Bellas Artes de Taiwán. La imagen es un archivo de dominio público de Wikimedia Commons, se usa enlace directo.](https://commons.wikimedia.org/wiki/Special:FilePath/Capture_of_the_rebel_chief_Lin_Shuangwen.jpg)
 
-![«Ilustraciones de la pacificación de Taiwán» - Ilustración de la batalla de Fangliao, que dispone la montaña, la fortaleza y el ejército en un mismo campo visual. Imagen de dominio público en Wikimedia Commons, enlace directo. [^11]](https://commons.wikimedia.org/wiki/Special:FilePath/1787_Battle_at_Fangliao.jpg)
+_Fuente de la imagen: Wikimedia Commons, dominio público.[^12]_
 
-La explicación de la obra proporcionada por el Museo Nacional de Bellas Artes de Taiwán a través de Google Arts & Culture indica que las _Ilustraciones de la pacificación de Taiwán_ fueron originalmente bosquejadas por Fu Kang'an bajo el mandato del emperador, y luego entregadas a pintores de la corte para ser redibujadas en doce ilustraciones de batalla, completadas en 1793 y presentadas para la inspección imperial. Este conjunto de imágenes dispone la geografía del campo de batalla, la arquitectura, la flora, las figuras y la dinámica del ejército en un mismo campo visual, convirtiendo la guerra en evidencia de victoria que el emperador podía observar. [^8]
+![El mapa de batalla de Fangliao en las «Ilustraciones de la pacificación de Taiwán», la imagen dispone montañas, fortalezas y ejércitos en un mismo campo visual. La imagen es un archivo de dominio público de Wikimedia Commons, se usa enlace directo.](https://commons.wikimedia.org/wiki/Special:FilePath/1787_Battle_at_Fangliao.jpg)
 
-Lin Shuangwen capturado en la imagen no es el único protagonista. La imagen más amplia es la de las montañas, la emboscada, los caballos, las banderas y los oficiales y soldados que lo rodean. Esta composición coloca el fracaso individual dentro de la narrativa de la restauración del orden imperial, haciendo que la «captura en vida» sea el punto final de toda la guerra. Sin embargo, cuanto más completa es la imagen, más se debe preguntar qué no pintó: las casas incendiadas, los ciudadanos de la ciudad hambrientos, los miembros de la sociedad obligados a participar y aquellos muertos que no dejaron su nombre. [^7] [^8]
+_Fuente de la imagen: Wikimedia Commons, dominio público.[^11]_
 
-El _Archivo de Memoria Cultural Nacional_ conserva el artículo «Sobre los vestigios del incidente de Lin Shuangwen», que describe el incidente como un evento de resistencia contra las autoridades de gran influencia y escala durante el reinado Qianlong, y señala que la persecución excesiva por parte de los funcionarios locales fue uno de los factores que expandieron el incidente. Este tipo de datos culturales locales puede complementar la memoria más allá del campo de batalla, pero los términos como «revolución» o «anti-Qing» en ellos deben ser verificados con los archivos del Palacio Nacional, artículos académicos y datos de museos, y no pueden tomarse directamente como la única explicación. [^9]
+El Museo Nacional de Bellas Artes de Taiwán, a través de la descripción de la obra proporcionada por Google Arts & Culture, señala que las «Ilustraciones de la pacificación de Taiwán» fueron originalmente esbozadas por Fuk'anggan por orden del emperador, y luego re-pintadas por pintores de la corte en doce láminas de batalla, completadas en 1793 y presentadas para la revisión imperial. Esta serie de imágenes dispone en un mismo campo visual la geografía del campo de batalla, la arquitectura, la vegetación, las figuras y la dinámica de los ejércitos, y también transforma la guerra en evidencia de victoria que el emperador puede contemplar.[^8]
+
+El Lin Shuangwen capturado en la imagen no es el único protagonista. El cuadro mayor lo componen las montañas, las emboscadas, los caballos, las banderas y los soldados imperiales que lo rodean. Esta composición sitúa el fracaso individual en la narrativa de la restauración del orden imperial, haciendo de la «captura viva» el punto final de toda la guerra. Sin embargo, cuanto más completa es la imagen, más hay que preguntarse qué no pinta: las casas quemadas, los habitantes de la ciudad sin víveres, los fieles forzados a participar, y aquellos muertos que no dejaron nombre.[^7] [^8]
+
+El «Relato sobre los vestigios del incidente de Lin Shuangwen» preservado en el Archivo de Memoria Cultural Nacional describe el incidente como un gran evento anti-oficiales en Taiwán durante el período Qianlong, de amplia influencia y gran escala, y también señala que la actuación excesiva de los oficiales locales fue uno de los factores de la escalada. Este tipo de materiales culturales locales pueden completar la memoria más allá del campo de batalla, pero términos como «revolución» o «anti-Qing» que contienen, aún deben cotejarse con los materiales del Museo del Palacio, artículos académicos y datos de museos, y no pueden tomarse directamente como única explicación.[^9]
 
 > **📝 Nota del curador**
-> Lo que el imperio deja en mayor cantidad es a menudo cómo describe la victoria. Al leer la historia de Taiwán, también hay que desplazar la mirada hacia las personas en los bordes de las imágenes de victoria. Las ilustraciones de batalla llenan el terreno y las fuerzas militares, pero no reservan un lugar igualmente claro para las casas incendiadas, los ciudadanos hambrientos y los muertos sin nombre.
+> Lo que más deja el imperio suele ser cómo describe la victoria. Al leer la historia de Taiwán, hay que dirigir la mirada también a las personas en los márgenes de la imagen de la victoria. El mapa de batalla dibuja con profusión el terreno y las tropas, pero no reserva el mismo lugar claro para las casas quemadas, los habitantes de la ciudad sin víveres y los muertos sin nombre.
 
 ## Después del incidente, Taiwán fue reorganizado
 
@@ -93,9 +99,11 @@ El propio Lin Shuangwen fue finalmente escoltado a Pekín, mientras que Jin Nian
 
 Por lo tanto, la importancia del incidente de Lin Shuangwen no radica solo en que fue una de las rebeliones civiles de mayor escala del período Qing. Es más bien una prueba de estrés que reveló que el método de gobernanza original del imperio Qing ya no era suficiente para Taiwán. Tras la pacificación del incidente, los puertos, las milicias agrícolas, la defensa de ciudades y los archivos cambiaron todos juntos. La isla no obtuvo libertad por ello, pero se vio obligada a volverse más clara dentro del cálculo imperial.
 
-## Lecturas complementarias
+## Lecturas adicionales
 
-Se recomienda complementar la lectura con la investigación de archivos del Palacio Nacional, el análisis de imágenes de las _Ilustraciones de la pacificación de Taiwán_ por el Instituto de Historia de Taiwán de la Academia Sinica, y la exposición temática del período Qing del Museo Nacional de Literatura y Arte de Taiwán. Estas tres entradas ofrecen diferentes métodos para leer la historia desde los archivos, las imágenes y la exposición literaria.
+Se pueden consultar las investigaciones de archivo del Museo Nacional del Palacio, los análisis de imágenes del Instituto de Historia de Taiwán de la Academia Sinica sobre las _Ilustraciones de la pacificación de Taiwán_, y la exposición temática del período Qing del Museo Nacional de Literatura y Arte de Taiwán. Estas tres vías de acceso ofrecen, desde los archivos, las imágenes y la exhibición literaria, distintos enfoques para leer la historia.
+
+- [Lin Shuangwen](/people/林爽文) — protagonista del incidente
 
 ## Referencias
 
