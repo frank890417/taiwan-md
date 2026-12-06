@@ -30,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:def335d4114c8b87'
+sourceCommitSha: 'cc8c43d5f9'
+sourceContentHash: 'sha256:aba76ea5609c1379'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-29T00:29:11.740096+00:00'
+translatedAt: '2026-12-05T23:47:59.155964+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Eisenfensterblumen (Tiechuanghua) tauchten bereits während der japanischen Kolonialzeit in der taiwanischen Architektur auf, wurden jedoch durch die Metallbeschaffung im Krieg unterbrochen. Von den späten 1960er bis zu den 1970er Jahren verbreiteten sie sich mit dem Wohnungsbau und der Stahlversorgung. Sie dienten als Diebstahlschutz, Lichtquelle und Dekoration und hielten gleichzeitig Beruf, Glauben und Familienerinnerungen der Bewohner an der Straße fest. Dieser Artikel beschreibt anhand von Beispielen – von den 48 Fenstern des Legislativ-Yuans 1958 über die Feldstudien von „Lao Yu Yan“ bis hin zur Erhaltung historischer Gebäude in Lukang – warum diese anonymen Eisenarbeiten zu einer Geschichte des alltäglichen Lebens wurden.
@@ -133,7 +133,9 @@ Wenn Sie das nächste Mal durch die Gassen Taiwans gehen, suchen Sie nicht sofor
 
 ## Weiterführende Literatur
 
-Um die Eisenfensterblumen in einen größeren architektonischen Kontext zu setzen, lesen Sie weiter über [taiwanische Architektur](/de/art/taiwanese-architecture/) auf Taiwan.md und vergleichen Sie, wie historische Viertel, Terrazzoböden und die Umnutzung alter Häuser gemeinsam das Gedächtnis des Wohnens bewahren.
+Wer die Eisenfensterblumen in einen größeren architektonischen Kontext einordnen möchte, kann als Nächstes [Taiwan-Architektur](/de/art/taiwanese-architecture/) auf Taiwan.md lesen und vergleichen, wie historische Stadtviertel, Terrazzo und die adaptive Wiederverwendung alter Häuser gemeinsam die Wohn-Erinnerung bewahren.
+
+Eine weitere, ebenfalls in die Fassaden alter Häuser eingelassene Verzierung, die für eine Familie spricht, findet sich in 〈Taiwan-Blumenfliesen〉.
 
 ## Referenzen
 

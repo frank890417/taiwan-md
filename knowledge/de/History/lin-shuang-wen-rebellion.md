@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/林爽文事件.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:8769d861b656bda2'
-sourceBodyHash: 'sha256:e4ff63840e8f7331'
-translatedAt: '2026-11-05T00:49:52.097532+00:00'
+sourceCommitSha: 'cc8c43d5f9'
+sourceContentHash: 'sha256:f71ad61008d61c9c'
+sourceBodyHash: 'sha256:c6270640e6c62260'
+translatedAt: '2026-12-05T23:56:43.939243+00:00'
 ---
 
 > **30-Sekunden-Übersicht:** Ende 1786 weitete sich ein lokaler Konflikt in Daliyi, Changhua, zu einem der größten Volksaufstände der Qing-Zeit in Taiwan aus. Die Aktionen von Lin Shuangwen, Zhuang Datian, Jinniang und anderen zwangen den Qing-Hof, Truppen aus anderen Provinzen herbeizuführen, und führten nach dem Krieg zu einer Neuregelung von Fährhäfen, Tuntian-Soldaten und Stadtbefestigungen. Dieser Artikel beschränkt sich nicht darauf, das Ereignis als „Niederschlagung des Aufstands durch die Qing-Armee“ darzustellen, sondern fragt, wie ein Krieg die Art und Weise veränderte, wie das Kaiserreich Taiwan regierte.
@@ -38,18 +38,20 @@ Man darf die „Tiandihui“ hier nicht zu einer plötzlich auftauchenden Rebell
 
 Im elften Monat des 51. Jahres der Qianlong-Ära hisste Lin Shuangwen die Fahne gegen die Behörde. Anfang 1787 eroberten die Aufständischen Changhua und töteten den Taiwan-Präfekten Sun Jingsui. Nordwärts schlossen sich Aufständische an und drangen in Zhujian (heute Hsinchu) ein, südwärts sammelte Zhuang Datian Gesellschaftsmitglieder, und im Gebiet von Fengshan entstand eine weitere Front. Die historische Themenausstellung des Nationalen Taiwan-Literatur-Museums verknüpft diese Stadtangriffe und Aufrufe und zeigt, dass das Ereignis kein einzelner Dorfaufruhr war, sondern ein rasch zusammenhängender regionaler Krieg.[^1]
 
-## Warum eine Stadt so lange gehalten wurde
+## Warum eine Stadt so lange standhielt
 
-Die Truppen Lin Shuangwens belagerten die Stadt Zhuluo lange Zeit. Ein englischer Bericht weist darauf hin, dass Zhuluo nach dem Fall erneut etwa sechs Monate belagert wurde, die vom Qing-Hof entsandten Verstärkungen nur begrenzte Fortschritte machten und in die Defensive gedrängt waren. Dieses Detail ist wichtig, weil es zeigt, dass der Krieg nicht endete, sobald Qing-Truppen in Taiwan eintrafen, sondern dass lokale Städte, Nahrung, Verstärkungen und Gelände gemeinsam den Kriegsverlauf bestimmten.[^3]
+Die Truppen von Lin Shuangwen belagerten die Stadt Zhuluo über einen langen Zeitraum. Englischen Berichten zufolge wurde Zhuluo nach dem Fall der Stadt noch etwa sechs Monate lang belagert; die von der Qing-Regierung entsandten Verstärkungen konnten nur begrenzt vorankommen und mussten in eine defensive Position wechseln. Dieses Detail ist wichtig, da es verdeutlicht, dass der Krieg nicht sofort endete, als die Qing-Armee in Taiwan eintraf, sondern dass lokale Festungen, Nahrungsmittelvorräte, Verstärkungen und das Gelände gemeinsam den Kriegsverlauf bestimmten.[^3]
 
-![Karte der Aufhebung der Belagerung von Zhuluo in den „Kampfbildern zur Befriedung Taiwans“, die das Schlachtfeld und das Stadtgelände darstellt, auf dem die Qing-Truppen die Belagerung durchbrachen. Das Bild ist eine Public-Domain-Datei von Wikimedia Commons, direkt per Hotlink verwendet.[^10]](https://commons.wikimedia.org/wiki/Special:FilePath/1787_to_1788_Lifting_the_Siege_at_Zhuluo.jpg)
+![Abbildung der Aufhebung der Belagerung von Zhuluo in 《平定臺灣戰圖》 (Kriegsabbildungen zur Befriedung Taiwans), die das Schlachtfeld und das Gelände der Stadt zeigt, als die Qing-Armee die Belagerung durchbrach. Das Bild ist ein gemeinfreies Archiv von Wikimedia Commons; die URL wird direkt verwendet.](https://commons.wikimedia.org/wiki/Special:FilePath/1787_to_1788_Lifting_the_Siege_at_Zhuluo.jpg)
 
-Zhuluo wurde später in Chiayi umbenannt, was üblicherweise als Ergebnis der Belobigung der verteidigenden Einwohner durch Kaiser Qianlong aufgezeichnet wird. Dieser Ortsname wird bis heute verwendet, doch er hinterlässt auch eine andere Frage: Wenn eine Stadt wegen ihrer Unterstützung der offiziellen Verteidigung einen neuen Namen erhält, wie wird die Überlebensentscheidung der lokalen Einwohner dann zur Loyalitätsgeschichte des Reichs umgeschrieben?[^4]
+_Bildquelle: Wikimedia Commons, gemeinfrei.[^10]_
 
-Der Qing-Hof entsandte nacheinander Wasser- und Land-Admirale sowie Statthalter, die das Meer überquerten, um die Truppen zu befehligen, doch der Krieg ließ sich nicht schnell beenden. Erst als Fuk'anggan mit aus mehreren Provinzen zusammengezogenen Elitetruppen in Taiwan eintraf, wandte sich das Blatt allmählich. Verschiedene Quellen weichen in ihren Angaben zu Truppengliederung und Mannschaftsstärke voneinander ab, daher nimmt dieser Artikel keine einzelne Zahl als einzige Antwort, sondern bestätigt nur die von allen Quellen gemeinsam getragene Tatsache: Der Qing-Hof musste überprovinzielle Militärmacht aufbieten und mehr als ein Jahr aufwenden, um die Kontrolle über Taiwan zurückzugewinnen.[^3] [^5]
+Zhuluo wurde später in Chiayi umbenannt, was üblicherweise als Belohnung des Kaisers Qianlong für die Bewohner gilt, die die Verteidigung der Stadt geleistet hatten. Dieser Ortsname wird bis heute verwendet, wirft jedoch eine weitere Frage auf: Wenn eine Stadt einen neuen Namen erhält, weil sie der Regierung bei der Verteidigung geholfen hat – wie werden die Überlebensentscheidungen der lokalen Bevölkerung so umgeschrieben, dass sie zu einer Geschichte kaiserlicher Loyalität werden?[^4]
 
-> **📝 Kuratorennotiz**
-> Die Bedeutung von Zhuluo liegt nicht nur im „Halten“. Sie ließ das Reich sehen, dass Taiwans Städte, Häfen und lokale Gesellschaften gemeinsam regiert werden müssen, nicht nur per Erlass. Die späteren Hafen-, Tuntian- und Stadtverteidigungspolitiken sind allesamt das Ergebnis, mit dem diese Stadt das Gewicht der lokalen Gesellschaft dem Reich wieder vor Augen führte.
+Obwohl die Qing-Regierung nacheinander Admirale und Gouverneure über das Meer entsandte, um die Truppen zu befehligen, gelang es nicht, den Krieg schnell zu beenden. Erst als Fu Kang'an mit Eliteeinheiten eintraf, die aus verschiedenen Provinzen mobilisiert worden waren, wendete sich das Blatt schrittweise. Da die Angaben der verschiedenen Quellen zur Truppenorganisation und zur Anzahl der Soldaten nicht vollständig übereinstimmen, nennt dieser Artikel keine einzelne Zahl als einzige Antwort. Er bestätigt lediglich die Tatsache, an die alle Quellen übereinstimmend hinführen: Die Qing-Regierung musste militärische Kräfte aus verschiedenen Provinzen mobilisieren und mehr als ein Jahr investieren, um die Kontrolle über Taiwan zurückzugewinnen.[^3] [^5]
+
+> **📝 Notiz des Kurators**
+> Die Bedeutung von Zhuluo liegt nicht nur darin, dass sie „standhielt“. Sie ließ das Imperium erkennen, dass die Städte, Häfen und die lokale Gesellschaft in Taiwan gemeinsam verwaltet werden müssen und nicht allein durch ein Dekret kontrolliert werden können. Die späteren Strategien bezüglich der Häfen, der Militärkolonisten (Tunding) und der Stadtverteidigung waren das Ergebnis dieser Stadt, die das Gewicht der lokalen Gesellschaft zurück in das Bewusstsein des Imperiums drängte.
 
 ## In den Archiven steckt nicht nur Lin Shuangwen
 
@@ -61,20 +63,24 @@ Jinniangs Geschichte erinnert zugleich daran, dass Archive nicht gleich transpar
 
 Die im Institut für Taiwan-Geschichte der Academia Sinica veröffentlichte Forschung diskutiert anhand der „Kampfbilder zur Befriedung Taiwans“, wie der Qing-Hof Kriegsbilder produzierte. Die Forschung weist darauf hin, dass diese Bilder nicht nur Schlachtfeldaufzeichnungen sind, sondern auf Befehl Kaiser Qianlongs angefertigt wurden, um die militärischen Errungenschaften des Qing-Hofs zu propagieren. Taiwan-Ureinwohner, Städte und Gelände im Bild wurden in den Betrachtungswinkel des kaiserlichen Sieges gestellt.[^7]
 
-## Wie ein Bild den Krieg zum Sieg macht
+## Wie eine einzige Abbildung einen Krieg in einen Sieg verwandelt
 
-![„Kampfbilder zur Befriedung Taiwans (Sieben): Lebendige Ergreifung des Rebellenanführers Lin Shuangwen“, 1793, gemalt von Yao Wenhan u. a., Sammlung des Nationalen Taiwan-Kunstmuseums. Das Bild ist eine Public-Domain-Datei von Wikimedia Commons, direkt per Hotlink verwendet.[^12]](https://commons.wikimedia.org/wiki/Special:FilePath/Capture_of_the_rebel_chief_Lin_Shuangwen.jpg)
+![《平定臺灣戰圖（七）生擒逆首林爽文》，1793 年，姚文瀚等繪，國立臺灣美術館藏。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wiki/Special:FilePath/Capture_of_the_rebel_chief_Lin_Shuangwen.jpg)
 
-![Kampfbild von Fangliao in den „Kampfbildern zur Befriedung Taiwans“, das Berge, Festungen und Truppenanordnung in einem Blickfeld anordnet. Das Bild ist eine Public-Domain-Datei von Wikimedia Commons, direkt per Hotlink verwendet.[^11]](https://commons.wikimedia.org/wiki/Special:FilePath/1787_Battle_at_Fangliao.jpg)
+_Bildquelle: Wikimedia Commons, gemeinfrei. [^12]_
 
-Das Nationale Taiwan-Kunstmuseum gibt über Google Arts & Culture an, dass die „Kampfbilder zur Befriedung Taiwans“ ursprünglich von Fuk'anggan auf kaiserlichen Befehl als Skizzen gefertigt und dann von Hofmalern zu zwölf Kampfbildern ausgearbeitet wurden, 1793 fertiggestellt und zur kaiserlichen Durchsicht vorgelegt. Diese Bildserie ordnet Schlachtfeldgeografie, Architektur, Pflanzen, Figuren und Truppendynamik in einem Blickfeld an und verwandelt das Kriegsgeschehen in für den Kaiser anschaubare Siegesbeweise.[^8]
+![《平定臺灣戰圖》中的枋寮戰圖，畫面把山地、城寨與軍隊安排在同一個視野裡。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wiki/Special:FilePath/1787_Battle_at_Fangliao.jpg)
 
-Der im Bild gefangene Lin Shuangwen ist nicht der einzige Protagonist. Der größere Bildausschnitt zeigt Berghänge, Hinterhalte, Pferde, Fahnen und die ihn umzingelnden Offizierssoldaten. Diese Komposition setzt das individuelle Scheitern in die Erzählung der Wiederherstellung der kaiserlichen Ordnung, macht die „lebendige Ergreifung“ zum Schlusspunkt des ganzen Krieges. Doch je vollständiger das Bild, desto mehr muss man fragen, was es nicht zeigt: niedergebrannte Häuser, hungernde Stadtbewohner, zwangsrekrutierte Gesellschaftsmitglieder und jene Toten, die keine Namen hinterließen.[^7] [^8]
+_Bildquelle: Wikimedia Commons, gemeinfrei. [^11]_
 
-Das Nationale Kulturgedächtnis bewahrt den Text „Über die Relikte des Lin-Shuangwen-Ereignisses“, der das Ereignis als weitreichenden und großen Anti-Behörden-Vorfall der Qianlong-Zeit beschreibt und auch darauf hinweist, dass die übertriebene Verfolgung durch lokale Beamte ein Faktor für die Ausweitung war. Solche lokalen Kulturmaterialien können Erinnerungen jenseits des Schlachtfelds ergänzen, doch Begriffe wie „Revolution“ oder „Anti-Qing“ darin sollten noch mit Palastmuseum, akademischen Arbeiten und Museumsmaterialien abgeglichen werden und nicht als einzige Deutung genommen werden.[^9]
+Laut den Werkbeschreibungen des Nationalen Museums für Taiwanische Kunst, die über Google Arts & Culture bereitgestellt werden, wurden die Skizzen für die „Karten der Niederschlagung Taiwans“ ursprünglich auf Befehl des Kaisers von Fu Kang'an angefertigt und anschließend von Hofmalern in zwölf Kriegsbilder umgewandelt, die 1793 fertiggestellt und dem Kaiser zur Ansicht vorgelegt wurden. Diese Bilderserie arrangiert die Geografie des Schlachtfelds, Architektur, Pflanzen, Personen und die Dynamik der Truppen in einem gemeinsamen Sichtfeld und verwandelt den Krieg so in einen Beweis für den Sieg, den der Kaiser betrachten konnte. [^8]
 
-> **📝 Kuratorennotiz**
-> Was das Reich am meisten hinterlässt, ist oft, wie es den Sieg beschreibt. Beim Lesen der Taiwan-Geschichte muss man den Blick auch an den Rand der Siegesbilder richten. Die Kampfbilder füllen Gelände und Truppenstärke dicht aus, doch sie lassen für niedergebrannte Häuser, hungernde Stadtbewohner und namenlose Tote keinen ebenso klaren Platz.
+Der gefangene Lin Shuangwen ist nicht der einzige Protagonist in der Darstellung. Das größere Bild umfasst das Gebirgsterrain, Hinterhalte, Pferde, Banner sowie die Beamten und Soldaten, die ihn umzingeln. Diese Komposition stellt das individuelle Scheitern in den Kontext einer Erzählung über die Wiederherstellung der imperialen Ordnung und lässt die „lebendige Gefangennahme“ zum Schlusspunkt des gesamten Krieges werden. Doch je vollständiger die Darstellung ist, desto mehr muss man fragen, was sie nicht zeigt: die niedergebrannten Häuser, die hungernden Stadtbewohner, die zur Teilnahme gezwungenen Gemeindemitglieder und jene Toten, die keinen Namen hinterlassen haben. [^7] [^8]
+
+Das im Nationalen Kulturgedächtnis aufbewahrte Dokument „Über die Relikte des Lin-Shuangwen-Ereignisses“ beschreibt das Ereignis als einen weitreichenden und groß angelegten Widerstand gegen die Beamten in Taiwan während der Qianlong-Ära und weist darauf hin, dass das übermäßige Vorgehen lokaler Beamten einer der Faktoren war, die zur Eskalation der Situation beitrugen. Solche lokalen Kulturdaten können die Erinnerung jenseits des Schlachtfelds ergänzen; Begriffe wie „Revolution“ oder „Widerstand gegen die Qing“ sollten jedoch stets mit den Unterlagen des Palastmuseums, akademischen Arbeiten und Museumsdokumenten abgeglichen werden und dürfen nicht als einzige Interpretation herangezogen werden. [^9]
+
+> **📝 Kuratorische Notiz**
+> Das Imperium hinterlässt am meisten davon, wie es den Sieg beschreibt. Beim Lesen der Geschichte Taiwans muss man den Blick auch auf die Menschen am Rande der Siegesbilder richten. Die Kriegskarten zeichnen das Gelände und die Truppenstärke sehr detailliert aus, lassen aber für die niedergebrannten Häuser, die hungernden Stadtbewohner und die namenlosen Toten keinen ebenso klaren Platz.
 
 ## Nach dem Ereignis wurde Taiwan neu geordnet
 
@@ -94,7 +100,9 @@ Deshalb liegt die Bedeutung des Lin-Shuangwen-Vorfalls nicht nur darin, dass er 
 
 ## Weiterführende Literatur
 
-Weiterlesen kann man die Archivforschung des Palastmuseums, die Bildanalyse der „Kampfbilder zur Befriedung Taiwans“ durch das Institut für Taiwan-Geschichte der Academia Sinica sowie die Qing-Zeit-Themenausstellung des Nationalen Taiwan-Literatur-Museums. Diese drei Zugänge bieten jeweils von Archiven, Bildern und Literaturausstellung her unterschiedliche Lesemethoden.
+Es empfiehlt sich, die Archivstudien des Nationalen Palastmuseums, die Bildanalyse des Instituts für Taiwan-Geschichte der Academia Sinica zur „Grafik der Befriedung Taiwans“ sowie die Themenausstellung zur Qing-Zeit des Nationalen Taiwan-Literatur-Museums zu konsultieren. Diese drei Zugänge bieten durch die Präsentation von Archiven, Bildern und Literatur unterschiedliche Methoden der Geschichtsforschung.
+
+- [Lin Shuangwen](/people/林爽文) — Die Hauptfigur des Ereignisses
 
 ## Quellen
 
