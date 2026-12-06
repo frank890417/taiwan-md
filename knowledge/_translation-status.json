@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T02:54:11+08:00",
-    "zhCommitHead": "8a533c8d6b",
+    "lastUpdated": "2026-12-07T03:25:39+08:00",
+    "zhCommitHead": "faed955664",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1211,
-        "fresh": 1190,
+        "fresh": 1191,
         "stale": 6,
         "metadata_stale": 10,
-        "missing": 5,
+        "missing": 4,
         "orphan": 0
       },
       "es": {
@@ -44867,8 +44867,8 @@
           "sourceContentHash": "sha256:a5453a6f1dbec222",
           "sourceBodyHash": "sha256:8bfc60cfb32ca5a1",
           "translatedAt": "2026-12-06T17:14:42.530977+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "faed9556",
+          "translationLastModified": "2026-12-07T02:54:12+08:00",
           "inferred": false,
           "footnoteDefs": 34,
           "bytes": 75300,
@@ -81209,8 +81209,8 @@
           "sourceContentHash": "sha256:59ac9b88fba11ba7",
           "sourceBodyHash": "sha256:fee35c3e948e958c",
           "translatedAt": "2026-12-06T18:44:33.676293+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "faed9556",
+          "translationLastModified": "2026-12-07T02:54:12+08:00",
           "inferred": false,
           "footnoteDefs": 52,
           "bytes": 65894,
@@ -82139,7 +82139,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Society/taiwan-fraud-and-anti-fraud.md",
+          "translatedFrom": "Society/台灣的詐騙與打詐.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:7e65f8502d11caf3",
+          "sourceBodyHash": "sha256:a65ee738971af088",
+          "translatedAt": "2026-12-06T18:39:31.065781+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 44391,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -135707,12 +135720,12 @@
           "sourceCommitSha": "22286539e8",
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
-          "translatedAt": "2026-12-06T13:51:10+08:00",
+          "translatedAt": "2026-12-06T21:29:16+08:00",
           "translationLastCommit": "413d8040",
           "translationLastModified": "2026-12-06T16:58:54+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 14567,
+          "bytes": 13730,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
