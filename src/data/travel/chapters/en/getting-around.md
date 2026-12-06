@@ -1,95 +1,78 @@
 ## How do I get from Taoyuan Airport to Taipei?
 
-You can take the Airport MRT to Taipei Main Station. Express and commuter trains stop at different stations, so check the sign on the platform.
+The diagram shows the stops of the Airport MRT express.
 
-```tw-fact
-getting-around.airport-mrt.express-stops
-getting-around.airport-mrt.first-last
+```tw-airport-line
+
 ```
 
-The times above are from Terminal 1. For fares and other timetables, see the [Taoyuan Metro website](https://www.tymetro.com.tw/). If your flight lands late, check the last train first.
+The [Taoyuan Metro website](https://www.tymetro.com.tw/) has fares and other timetables.
 
-## Do I need to buy a transit card before riding?
+## Which card or payment works on which system?
 
-{{claim:getting-around.metro-taipei.contactless-card}} Kaohsiung Metro also takes contactless cards, at the single-journey fare.
+Every ticked cell has an official source. For the rest, see the system's own website.
 
-```tw-fact
-getting-around.kaohsiung-metro.contactless-card
+```tw-transit-matrix
+Taipei Metro | getting-around.metro-taipei.contactless-card | getting-around.metro-taipei.stored-value~Accepted | link:https://www.metro.taipei/
+Kaohsiung Metro | getting-around.kaohsiung-metro.contactless-card~Tap at gate | link:https://www.krtc.com.tw/ | link:https://www.krtc.com.tw/
+Taiwan Railway | link:https://www.railway.gov.tw/ | getting-around.tra.stored-value-cards~Accepted | link:https://www.railway.gov.tw/
+THSR | link:https://www.thsrc.com.tw/ | link:https://www.thsrc.com.tw/ | getting-around.thsr.foreign-single-discount~Foreign-visitor single ticket discount
+YouBike | link:https://www.youbike.com.tw/ | link:https://www.youbike.com.tw/ | link:https://www.youbike.com.tw/
 ```
 
-If you want a card for Taipei Metro and Taiwan Railway, get a stored-value card.
-
-```tw-fact
-getting-around.metro-taipei.stored-value
-getting-around.tra.stored-value-cards
-getting-around.easycard.airport-counter
+```tw-tips
+Airport card | getting-around.easycard.airport-counter
 ```
 
-The three cards are EasyCard, iPASS and icash. Confirm that your route accepts the one you hold.
+## What do the THSR pass and TR-PASS cost?
 
-## Should I buy a single THSR ticket or a pass?
-
-The High Speed Rail (THSR) runs between the western cities. Foreign visitors get a discount on single tickets:
-
-```tw-fact
-getting-around.thsr.foreign-single-discount
+```tw-prices
+train | getting-around.thsr.pass.3-day-price | THSR 3-day pass
+train | getting-around.thsr.pass.flex-2-day-price | THSR flexible 2-day pass
+calendar | getting-around.tra.tr-pass.price | TR-PASS
 ```
 
-There are also passes for foreign visitors; compare them with single tickets:
+The conditions, side by side:
 
-```tw-fact
-getting-around.thsr.pass.3-day-price
-getting-around.thsr.pass.flex-2-day-price
+```tw-cols
+# THSR | neutral | train
 getting-around.thsr.pass.eligibility
 getting-around.thsr.pass.no-business-car
 getting-around.thsr.pass.collect-ticket
-```
-
-Note that you must collect the physical ticket booklet at a station counter, with your passport, before you ride.
-
-## Which pass works for Taiwan Railway?
-
-Taiwan Railway (TRA) runs its own network and has its own pass, the TR-PASS.
-
-{{claim:getting-around.tra.tr-pass.price}}
-
-```tw-fact
+# TR-PASS | neutral | train
 getting-around.tra.tr-pass.purchase
 getting-around.tra.tr-pass.excluded-trains
 ```
 
-For TRA fares and timetables, check the [Taiwan Railway website](https://www.railway.gov.tw/).
+For Taiwan Railway fares and timetables, see the [Taiwan Railway website](https://www.railway.gov.tw/).
 
 ## Can I use YouBike for short trips?
 
-Yes. {{claim:getting-around.youbike.single-rental}}
-
-```tw-fact
-getting-around.youbike.single-rental-deposit
-getting-around.youbike.rate-taipei
+```tw-answers
+scooter | getting-around.youbike.single-rental | YouBike single rental
 ```
 
-The deposit is an amount held on your card. For how a bike share became part of a city's public transport, read [Taiwan's YouBike and the micromobility revolution](/en/lifestyle/taiwan-youbike-and-micromobility-revolution).
+```tw-tips
+Deposit | getting-around.youbike.single-rental-deposit
+Taipei rate | getting-around.youbike.rate-taipei
+```
 
-## Can a visitor drive in Taiwan?
+Further reading: [Taiwan's YouBike and the micromobility revolution](/en/lifestyle/taiwan-youbike-and-micromobility-revolution).
 
-It depends on your country. {{claim:getting-around.idp.valid}}
+## Can foreigners drive in Taiwan?
 
-Whether the permit covers motorcycles, and whether your country is on Taiwan's reciprocity list, is for the Highway Bureau to say: see its [official site](https://www.thb.gov.tw/) or ask Taiwan's representative office in your country.
+```tw-answers
+id | getting-around.idp.valid | Driving permit
+```
 
-Watch for scooters at intersections, and look both ways even on a green light.
+For the reciprocal list and motorcycle rules, see the [Highway Bureau (MOTC)](https://www.thb.gov.tw/).
 
 ## How are taxi fares calculated?
 
-The fares below are for Taipei; other cities set their own.
-
-```tw-fact
-getting-around.taxi.taipei-fare
-getting-around.taxi.taipei-night
+```tw-answers
+pin | getting-around.taxi.taipei-fare | Taipei taxi
 ```
 
-Check that the driver starts the meter.
-
-## What about transport during a typhoon?
-
-During a typhoon, check each operator's own notice for trains, flights and mountain roads. The seasonal picture is in [When to go](/en/travel/when-to-go/).
+```tw-tips
+Night | getting-around.taxi.taipei-night
+```

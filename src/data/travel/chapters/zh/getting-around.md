@@ -1,95 +1,78 @@
 ## 從桃園機場怎麼進台北
 
-可以搭機場捷運到台北車站。直達車和普通車停靠的站不同，上車前看清楚月台上的標示。
+圖上是機捷直達車停的站。
 
-```tw-fact
-getting-around.airport-mrt.express-stops
-getting-around.airport-mrt.first-last
+```tw-airport-line
+
 ```
 
-以上時間是從第一航廈出發。票價與班次請看[桃園捷運官網](https://www.tymetro.com.tw/)。班機很晚落地的話，先查末班車時間。
+[桃園捷運官網](https://www.tymetro.com.tw/)有票價與其他班次。
 
-## 在台灣搭車需要先買票卡嗎
+## 哪張卡、哪種付法能搭什麼
 
-在台北搭捷運，{{fact:getting-around.metro-taipei.contactless-card}}，手機錢包也可以，不必先買票卡。高雄捷運也能感應，但規則不同。
+打勾的格子都有官方出處；沒打勾的請看該系統官網。
 
-```tw-fact
-getting-around.kaohsiung-metro.contactless-card
+```tw-transit-matrix
+台北捷運 | getting-around.metro-taipei.contactless-card | getting-around.metro-taipei.stored-value~可用 | link:https://www.metro.taipei/
+高雄捷運 | getting-around.kaohsiung-metro.contactless-card~感應過閘 | link:https://www.krtc.com.tw/ | link:https://www.krtc.com.tw/
+臺鐵 | link:https://www.railway.gov.tw/ | getting-around.tra.stored-value-cards~可用 | link:https://www.railway.gov.tw/
+高鐵 | link:https://www.thsrc.com.tw/ | link:https://www.thsrc.com.tw/ | getting-around.thsr.foreign-single-discount~外籍單程票優惠
+YouBike | link:https://www.youbike.com.tw/ | link:https://www.youbike.com.tw/ | link:https://www.youbike.com.tw/
 ```
 
-想搭台北捷運或臺鐵，可以買儲值卡。
-
-```tw-fact
-getting-around.metro-taipei.stored-value
-getting-around.tra.stored-value-cards
-getting-around.easycard.airport-counter
+```tw-tips
+機場買卡 | getting-around.easycard.airport-counter
 ```
 
-出發前先確認那條路線承認你手上那張卡。
+## 高鐵周遊券與臺鐵 TR-PASS 的價錢
 
-## 要搭高鐵，買單程票還是周遊券
-
-高鐵連接西部城市。外籍旅客買單程票有折扣：
-
-```tw-fact
-getting-around.thsr.foreign-single-discount
+```tw-prices
+train | getting-around.thsr.pass.3-day-price | 高鐵 3 日券
+train | getting-around.thsr.pass.flex-2-day-price | 高鐵彈性 2 日券
+calendar | getting-around.tra.tr-pass.price | 臺鐵 TR-PASS
 ```
 
-另有給外籍旅客的周遊券，可以跟單程票比價：
+條件分開看：
 
-```tw-fact
-getting-around.thsr.pass.3-day-price
-getting-around.thsr.pass.flex-2-day-price
+```tw-cols
+# 高鐵 | neutral | train
 getting-around.thsr.pass.eligibility
 getting-around.thsr.pass.no-business-car
 getting-around.thsr.pass.collect-ticket
-```
-
-最容易漏掉的是領票本這一步：付完款不等於能刷進站，你還要先到車站窗口領實體票本，並帶著護照。
-
-## 臺鐵有周遊券嗎
-
-臺鐵有自己的路網，周遊券叫 TR-PASS。
-
-TR-PASS 的全票價格是{{fact:getting-around.tra.tr-pass.price}}。
-
-```tw-fact
+# 臺鐵 TR-PASS | neutral | train
 getting-around.tra.tr-pass.purchase
 getting-around.tra.tr-pass.excluded-trains
 ```
 
-臺鐵的票價與班次請以[臺鐵官網](https://www.railway.gov.tw/)為準。
+臺鐵票價與班次看[臺鐵官網](https://www.railway.gov.tw/)。
 
 ## 短程移動可以用 YouBike 嗎
 
-可以。{{claim:getting-around.youbike.single-rental}}
-
-```tw-fact
-getting-around.youbike.single-rental-deposit
-getting-around.youbike.rate-taipei
+```tw-answers
+scooter | getting-around.youbike.single-rental | YouBike 單次租車
 ```
 
-授權金是信用卡上預留的額度。這種公共自行車怎麼成為城市交通的一部分，看這篇：[台灣 YouBike 文化與城市微交通革命](/lifestyle/台灣YouBike文化與城市微交通革命)。
+```tw-tips
+授權金 | getting-around.youbike.single-rental-deposit
+臺北費率 | getting-around.youbike.rate-taipei
+```
+
+延伸閱讀：[台灣 YouBike 文化與城市微交通革命](/lifestyle/台灣YouBike文化與城市微交通革命)。
 
 ## 外國人能在台灣自己開車嗎
 
-要看你的國家。{{claim:getting-around.idp.valid}}
+```tw-answers
+id | getting-around.idp.valid | 國際駕照
+```
 
-國際駕照能不能騎機車、你的國家在不在互惠名單上，請看[交通部公路局官方頁](https://www.thb.gov.tw/)，或問台灣駐外館處。
-
-過路口時留意機車，綠燈也要左右看一眼。
+互惠名單與機車規定，請看[交通部公路局官方頁](https://www.thb.gov.tw/)。
 
 ## 計程車車資怎麼算
 
-台北的計程車車資如下，其他縣市請看各地交通局。
-
-```tw-fact
-getting-around.taxi.taipei-fare
-getting-around.taxi.taipei-night
+```tw-answers
+pin | getting-around.taxi.taipei-fare | 臺北計程車
 ```
 
-上車前確認司機開了跳表。
-
-## 颱風天會不會影響交通
-
-颱風期間交通可能停駛或延誤，要看高鐵、臺鐵、航空公司當天的公告，行程不要排太緊。季節的整體狀況看[什麼時候來](/travel/when-to-go/)。
+```tw-tips
+夜間 | getting-around.taxi.taipei-night
+```

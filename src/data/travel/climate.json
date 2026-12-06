@@ -299,7 +299,7 @@
   "typhoons": {
     "period": "1911–2025",
     "total": 382,
-    "months": [0, 0, 0, 1, 9, 25, 99, 109, 93, 33, 13, 1],
+    "months": [null, null, null, 1, 9, 25, 99, 109, 93, 33, 13, 1],
     "perYear": [0, 0, 0, 0.01, 0.08, 0.22, 0.86, 0.95, 0.8, 0.29, 0.11, 0.01],
     "sourceUrl": "https://www.cwa.gov.tw/V8/C/K/Encyclopedia/typhoon/index.html",
     "probeUrl": "https://www.cwa.gov.tw/V8/C/K/Encyclopedia/typhoon/typhoon-38.txt",
@@ -311,6 +311,6 @@
     "verifiedAt": "2026-12-06",
     "verifiedBy": "agent",
     "cadence": "annual",
-    "note": "侵臺颱風：颱風中心在臺灣登陸，或未登陸但在近海經過且陸上有災情。是全台次數，不是單一城市。1–3 月表上沒有列，記 0。"
+    "note": "侵臺颱風：颱風中心在臺灣登陸，或未登陸但在近海經過且陸上有災情。是全台次數，不是單一城市。1–3 月官方表沒有列，記 null（頁面顯示「–」）。逐月相加 383，官方文字總數寫 382，頁面不印總數。"
   }
 }

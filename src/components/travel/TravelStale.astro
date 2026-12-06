@@ -1,7 +1,8 @@
 ---
 /**
  * TravelStale — 頁尾一小段行內 script：在瀏覽器用今天的日期算事實有沒有逾期，
- * 逾期的卡加 is-stale 並顯示提示。不能只在 build 時算（沒人重新部署就永遠不會亮）。
+ * 逾期的那一列（規則列、行內短句、來源列、免簽名單）加 is-stale 並亮出小標「可能已變動」；
+ * 該列所在的「來源」收合區與頁首戳記也跟著變色。不能只在 build 時算（沒人重新部署就永遠不會亮）。
  * monthly 45 天、quarterly 120、semiannual 200、annual 400，event 不算；expires 已過也算。
  */
 const { msg } = Astro.props as { msg: string };
@@ -17,6 +18,7 @@ const { msg } = Astro.props as { msg: string };
       return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) : null;
     }
     var nodes = document.querySelectorAll('[data-verified][data-cadence]');
+    var any = 0;
     for (var i = 0; i < nodes.length; i++) {
       var el = nodes[i];
       var stale = false;
@@ -26,10 +28,21 @@ const { msg } = Astro.props as { msg: string };
       var ex = ts(el.getAttribute('data-expires'));
       if (ex !== null && today > ex) stale = true;
       if (!stale) continue;
+      any++;
       el.classList.add('is-stale');
       var note = el.querySelector('.tv-fact-stale');
       if (note) note.hidden = false;
       else el.setAttribute('title', msg);
+      var box = el.closest('.tv-sources');
+      if (box) box.classList.add('is-stale');
+    }
+    if (any) {
+      var stamps = document.querySelectorAll('.tv-stamp');
+      for (var j = 0; j < stamps.length; j++) {
+        stamps[j].classList.add('is-stale');
+        var flag = stamps[j].querySelector('.tv-stamp-stale');
+        if (flag) flag.hidden = false;
+      }
     }
   })();
 </script>

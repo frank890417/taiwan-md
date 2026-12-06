@@ -8,17 +8,37 @@ import {
   renderFactList,
   renderTravelHtml as renderCore,
   travelStrings,
+  type ChapterCard,
   type FactMap,
   type RenderResult,
   type TravelFact,
+  type TravelWidget,
   type VisaFree,
 } from './render-core';
 import visaFreeData from '../../data/travel/visa-free.json';
+import climateData from '../../data/travel/climate.json';
+import transitData from '../../data/travel/transit.json';
+import { icons, iconSvg } from '../../icons/taiwan-icons.mjs';
 
 const visaFree = visaFreeData as unknown as VisaFree;
 
 export { isRenderable, renderFactList, travelStrings };
-export type { FactMap, RenderResult, TravelFact };
+export type { FactMap, RenderResult, TravelFact, ChapterCard };
+
+// widgets/*.ts 每個 export default（或具名 widget）一個 { kind, render, clientScript? }，自動收進來。
+// glob 放在這裡而不是 render-core，是為了讓 render-core 維持 node 可直接載入。
+const widgetModules = import.meta.glob('./widgets/*.ts', {
+  eager: true,
+}) as Record<string, any>;
+const widgets: TravelWidget[] = Object.values(widgetModules)
+  .flatMap((m) => [m.default, m.widget].filter(Boolean))
+  .filter(
+    (w) => w && typeof w.kind === 'string' && typeof w.render === 'function',
+  );
+
+function icon(name: string, label?: string): string {
+  return name in icons ? iconSvg(name, label ?? '') : '';
+}
 
 const modules = import.meta.glob('../../data/travel/facts/*.json', {
   eager: true,
@@ -59,17 +79,17 @@ export function getFacts(chapter?: string): TravelFact[] {
     .flatMap((f) => f.facts);
 }
 
-export function renderTravelHtml(html: string, lang: string): RenderResult {
-  return renderCore(html, lang, byId, visaFree);
-}
-
-/** 單章可渲染事實的卡片清單（依檔案順序）。 */
-export function renderChapterFacts(
-  chapter: string,
+export function renderTravelHtml(
+  html: string,
   lang: string,
+  chapters: ChapterCard[] = [],
 ): RenderResult {
-  const ids = getFacts(chapter)
-    .filter(isRenderable)
-    .map((f) => f.id);
-  return renderFactList(ids, lang, byId);
+  return renderCore(html, lang, byId, {
+    visa: visaFree,
+    climate: climateData,
+    transit: transitData,
+    widgets,
+    icon,
+    chapters,
+  });
 }

@@ -1,0 +1,85 @@
+{
+  "_doc": "旅遊手冊章頭照片。只用站上 public/article-images/ 已有、且作者／授權／來源三項齊全的照片；三項來自用到它的 knowledge 文章 frontmatter（imageCredit／imageLicense／imageSource）或內文圖說。章與照片的對應在 src/utils/travel/chapters.ts。",
+  "photos": {
+    "shilin-night-market": {
+      "path": "/article-images/food/shilin-night-market-crowd-2015.webp",
+      "width": 960,
+      "height": 720,
+      "alt": {
+        "zh": "士林夜市的人潮",
+        "en": "The crowd at Shilin Night Market"
+      },
+      "credit": "Richy",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TWShiLinNightMarketRichy2.jpg",
+      "article": "knowledge/Food/夜市文化.md",
+      "card": "/travel/cards/shilin-night-market.webp",
+      "cardWidth": 800,
+      "cardHeight": 600
+    },
+    "taoyuan-customs": {
+      "path": "/article-images/lifestyle/ezway-customs-taoyuan-airport-2024.webp",
+      "width": 2400,
+      "height": 1800,
+      "alt": {
+        "zh": "桃園國際機場第一航廈入境區的海關櫃台",
+        "en": "Customs counters in the arrivals area of Taoyuan Airport Terminal 1"
+      },
+      "credit": "Meutnake Ah ManHO",
+      "license": "CC0 1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TW_台灣_Taiwan_台北_Taipei_臺灣桃園機場_Taoyuan_Airport_Terminal_One_入境區_Customs_counter_March_2024_R12S.jpg",
+      "article": "knowledge/Lifestyle/台灣海關報關制度與EZWAY.md",
+      "card": "/travel/cards/taoyuan-customs.webp",
+      "cardWidth": 800,
+      "cardHeight": 600
+    },
+    "thsr-baguashan": {
+      "path": "/article-images/lifestyle/thsr-700t-baguashan-2013.webp",
+      "width": 2400,
+      "height": 1507,
+      "alt": {
+        "zh": "行經八卦山的高鐵 700T 列車",
+        "en": "A THSR 700T train passing Baguashan"
+      },
+      "credit": "Rsa",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:THSR_700T_TR17_20130907.jpg",
+      "article": "knowledge/Lifestyle/台灣交通系統.md",
+      "card": "/travel/cards/thsr-baguashan.webp",
+      "cardWidth": 800,
+      "cardHeight": 502
+    },
+    "raohe-night-market": {
+      "path": "/article-images/food/raohe-street-night-market-entrance-2017.webp",
+      "width": 960,
+      "height": 720,
+      "alt": {
+        "zh": "饒河街夜市東側入口的夜景",
+        "en": "Night view of the eastern entrance to Raohe Street Night Market"
+      },
+      "credit": "Ken Marshall",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Entrance_of_Raohe_Street_Night_Market_20170530_night.jpg",
+      "article": "knowledge/en/Food/taiwanese-street-food.md",
+      "card": "/travel/cards/raohe-night-market.webp",
+      "cardWidth": 800,
+      "cardHeight": 600
+    },
+    "pingxi-lanterns": {
+      "path": "/article-images/culture/pingxi-lantern-release-2023.webp",
+      "width": 1936,
+      "height": 2000,
+      "alt": {
+        "zh": "平溪天燈節施放天燈的特寫",
+        "en": "Close-up of sky lanterns being released at the Pingxi Sky Lantern Festival"
+      },
+      "credit": "鄭惠霙 Vickie399",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%80_%E9%84%AD%E6%83%A0%E9%9C%99.jpg",
+      "article": "knowledge/en/Culture/sky-lanterns-pingxi.md",
+      "card": "/travel/cards/pingxi-lanterns.webp",
+      "cardWidth": 800,
+      "cardHeight": 826
+    }
+  }
+}

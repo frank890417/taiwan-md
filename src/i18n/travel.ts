@@ -12,18 +12,29 @@ const zh: Dict = {
   'meta.title': '台灣旅遊手冊：第一次來台灣要知道的事',
   'meta.description':
     '給第一次來台灣的人：入境、交通、錢與連線、季節。會變的規定都附官方來源與核對日。',
-  'checked.line': '本頁事實核對日：{date}',
-  'emergency.h': '出事打給誰、手機要注意什麼',
+  'stamp.line': '事實核對日 {date} · 比對 {n} 個官方頁',
+  'stamp.how': '怎麼查的',
+  'how.h': '怎麼查的',
+  'how.body':
+    '每一條規定都對照官方原頁逐條比對，並附上來源。各節結尾的「來源」可以展開，看每條用了哪一頁、哪天核對。超過複查期限的那一列會自己標上「可能已變動」，這時以官方頁為準。',
+  'hero.kicker': '台灣旅遊手冊',
+  'hero.index.title': '台灣旅遊手冊',
+  'hero.index.sub': '入境、交通、錢與連線、季節，先看答案。',
+  'hero.entry.sub': '你的護照能不能進、要先填什麼、行李能帶什麼。',
+  'hero.getting-around.sub': '從機場進城，到市區交通。',
+  'hero.money-and-phone.sub': '付錢、退稅、手機上網。',
+  'hero.when-to-go.sub': '颱風、梅雨、連假，先看日曆。',
+  'photo.credit': '照片：{credit} · {license} · Wikimedia Commons',
   'chapters.h': '四章',
   'chapter.entry.blurb': '免簽資格、入國登記表、海關能帶什麼。',
   'chapter.getting-around.blurb': '從機場進城、捷運、高鐵與臺鐵怎麼搭。',
   'chapter.money-and-phone.blurb': '現金與刷卡、退稅、手機上網與 SIM 卡。',
-  'chapter.when-to-go.blurb': '颱風、梅雨季與連假，什麼時候來比較好。',
+  'chapter.when-to-go.blurb': '颱風季、梅雨季與 2027 年節日。',
   'chapter.pending': '這一章還在寫。',
   'crumb.home': '旅遊手冊',
   'foot.back': '回到手冊首頁',
   'foot.other': '其他章節',
-  'stale.msg': '此條可能已變動，請以官方頁為準',
+  'stale.msg': '可能已變動，請以官方頁為準',
   'bc.home': '首頁',
 };
 
@@ -34,8 +45,22 @@ const en: Dict = {
   'meta.title': 'Taiwan Travel Handbook: what to know before your first trip',
   'meta.description':
     'For first-time visitors: entry, getting around, money and phones, and when to go. Rules that change carry their official source and the date we last checked.',
-  'checked.line': 'Facts on this page last checked: {date}',
-  'emergency.h': 'Emergencies and your phone',
+  'stamp.line': 'Checked {date} against {n} official pages',
+  'stamp.how': 'How we check',
+  'how.h': 'How we check',
+  'how.body':
+    'Every rule is compared line by line against the official page and carries its source. The "Sources" panel at the end of each section opens to show which page each rule came from and the day it was verified. A row past its recheck date marks itself "May have changed"; when that happens, the official page prevails.',
+  'hero.kicker': 'Taiwan Travel Handbook',
+  'hero.index.title': 'Taiwan Travel Handbook',
+  'hero.index.sub':
+    'Entry, getting around, money and phones, seasons: answers first.',
+  'hero.entry.sub':
+    'Can your passport get in, what to file first, what your bag can carry.',
+  'hero.getting-around.sub': 'From the airport into town, and around the city.',
+  'hero.money-and-phone.sub': 'Paying, tax refunds, getting your phone online.',
+  'hero.when-to-go.sub':
+    'Typhoons, plum rain, public holidays: check the calendar first.',
+  'photo.credit': 'Photo: {credit} · {license} · Wikimedia Commons',
   'chapters.h': 'Four chapters',
   'chapter.entry.blurb':
     'Visa-free eligibility, the online arrival card, what you can bring through customs.',
@@ -44,12 +69,12 @@ const en: Dict = {
   'chapter.money-and-phone.blurb':
     'Cash and cards, tax refunds, mobile data and SIM cards.',
   'chapter.when-to-go.blurb':
-    'Typhoons, plum rain and public holidays: when to come.',
+    'Typhoon season, plum rain and 2027 public holidays.',
   'chapter.pending': 'This chapter is still being written.',
   'crumb.home': 'Travel handbook',
   'foot.back': 'Back to the handbook home',
   'foot.other': 'Other chapters',
-  'stale.msg': 'This may have changed; check the official page',
+  'stale.msg': 'May have changed; the official page prevails',
   'bc.home': 'Home',
 };
 

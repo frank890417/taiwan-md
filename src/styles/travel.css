@@ -1,36 +1,100 @@
-/* travel.css — /travel/（台灣旅遊手冊）。重用 budget.css 的 bp-* 版面，只補事實卡、行內標記、
- * 緊急資訊框、逾期提示、章節卡片。樸素、像官方須知。 */
+/* travel.css — /travel/（台灣旅遊手冊）共用骨架：章色、戳記、規則列、行內標記、逾期提示、來源收合。
+ * 重用 budget.css 的 bp-* 版面。每個 widget 的樣式在 styles/travel/<widget>.css（模板用 glob 一次載入）。 */
+/* 色彩與字型照識別手冊 v3.0（/brand/）：紙與墨為主，臺灣青只當重點；全部指到 --id-*，深色模式自動切換。
+ * 字型規則不放 @layer（justfont SDK 注入的是 unlayered 樣式，layered 的蓋不過）。 */
+.travel-page {
+  --tv-ink: var(--id-ink-1);
+  --tv-ink-2: var(--id-ink-2);
+  --tv-ink-3: var(--id-ink-3);
+  --tv-paper: var(--id-paper);
+  --tv-paper-2: var(--id-paper-2);
+  --tv-paper-3: var(--id-paper-3);
+  --tv-line: var(--id-line);
+  --tv-line-strong: var(--id-line-strong);
+  --tv-brand: var(--id-brand);
+  --tv-brand-strong: var(--id-brand-strong);
+  --tv-brand-soft: var(--id-brand-soft);
+  --tv-ok: var(--id-ok);
+  --tv-warn: var(--id-warn);
+  --tv-bad: var(--id-bad);
+  /* 舊名保留成別名（其他 widget 的檔可能還在用） */
+  --tv-c: var(--id-brand);
+  --tv-c-text: var(--id-brand);
+  --tv-tint: var(--id-paper-2);
+  --tv-tint-2: var(--id-paper-3);
+  --tv-font-title: var(--font-title);
+  --tv-font-head:
+    'jf-lanyanghei', 'Noto Sans TC', 'Source Han Sans TC', sans-serif;
+  --tv-font-num: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', monospace;
+  --tv-radius: 8px;
+  --tv-radius-chip: 16px;
+}
+.travel-page:lang(en) {
+  --tv-font-title: 'Newsreader', Georgia, 'Times New Roman', serif;
+}
+
 .travel-page .tv-crumb {
   max-width: 1080px;
   margin: 0 auto;
   padding: 0.9rem var(--space-page-x) 0;
   font-size: 0.85rem;
-  color: var(--bg-ink-soft);
+  color: var(--tv-ink-3);
 }
 .travel-page .tv-crumb a {
-  color: var(--bg-ink-soft);
+  color: var(--tv-ink-3);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 .travel-page .tv-checked {
   margin: var(--space-4) 0 0;
   font-size: 0.85rem;
-  color: var(--bg-ink-soft);
+  color: var(--tv-ink-3);
 }
 .travel-page .tv-pending {
-  color: var(--bg-ink-soft);
+  color: var(--tv-ink-3);
   font-style: italic;
 }
+
+/* 標題：h1／h2 襯線（跟文章標題一致），h3 蘭陽黑體。規則不放 @layer。 */
+.travel-page .tv-prose {
+  max-width: none;
+  line-height: 1.6;
+  counter-reset: tvsec;
+}
 .travel-page .tv-prose h2 {
-  font-family: var(--bp-font-head);
-  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
-  font-weight: 800;
-  margin: var(--space-7) 0 0.6rem;
+  counter-increment: tvsec;
+  margin: var(--space-6, 2.5rem) 0 0.6rem;
+  padding: var(--space-4, 1.5rem) 0 0;
+  border-top: 1px solid var(--tv-line);
+  font-family: var(--tv-font-title);
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--tv-ink);
+}
+.travel-page .tv-prose h2::before {
+  content: counter(tvsec, decimal-leading-zero);
+  margin-inline-end: 0.7em;
+  font-family: var(--tv-font-num);
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--tv-ink-3);
+  vertical-align: 0.15em;
 }
 .travel-page .tv-prose h3 {
+  margin: var(--space-5, 2rem) 0 0.4rem;
+  font-family: var(--tv-font-head);
   font-size: 1.1rem;
   font-weight: 700;
-  margin: var(--space-5) 0 0.4rem;
+  color: var(--tv-ink);
+}
+.travel-page .tv-prose p {
+  margin: 0.4rem 0;
+}
+.travel-page .tv-prose > p,
+.travel-page .tv-prose > ul:not([class]) {
+  max-width: 70ch;
 }
 .travel-page .tv-prose a {
   text-decoration: underline;
@@ -44,215 +108,336 @@
 }
 .travel-page .tv-prose th,
 .travel-page .tv-prose td {
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--tv-line);
   padding: 0.45rem 0.6rem;
   text-align: start;
 }
+.travel-page #body.bp-section,
+.travel-page #intro.bp-section {
+  padding-top: 0.6rem;
+  padding-bottom: 1rem;
+}
 
-/* 事實卡 */
-.travel-page .tv-facts {
+/* 頁首戳記：圖示＋事實核對日＋比對頁數＋怎麼查的 */
+.travel-page .tv-stamp {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.15rem 0.5rem;
+  margin: var(--space-3, 0.75rem) 0 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--tv-ink-2);
+}
+.travel-page .tv-stamp-ic {
+  display: inline-flex;
+  font-size: 1.25rem;
+  color: var(--tv-ok);
+}
+.travel-page .tv-stamp-ic-warn {
+  display: none;
+  color: var(--tv-warn);
+}
+.travel-page .tv-stamp.is-stale .tv-stamp-ic-ok {
+  display: none;
+}
+.travel-page .tv-stamp.is-stale .tv-stamp-ic-warn {
+  display: inline-flex;
+}
+.travel-page .tv-stamp-date {
+  font-family: var(--tv-font-num);
+  font-size: 0.95em;
+}
+.travel-page .tv-stamp a {
+  margin-inline-start: 0.2rem;
+  color: var(--tv-brand-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.travel-page .tv-stamp.is-stale {
+  color: var(--tv-warn);
+  font-weight: 600;
+}
+.travel-page .tv-how p {
+  margin: 0;
+  max-width: 62ch;
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: var(--tv-ink-2);
+}
+.travel-page .tv-how .bp-h3 {
+  margin-top: 0;
+  font-family: var(--tv-font-head);
+}
+
+/* 規則列（tw-fact）：一句一列，細線分隔 */
+.travel-page .tv-rules {
   list-style: none;
-  margin: var(--space-4) 0;
+  margin: var(--space-3, 0.75rem) 0;
   padding: 0;
-  display: grid;
-  gap: 0.6rem;
 }
-.travel-page .tv-fact {
-  border: 1px solid var(--color-border);
-  border-inline-start: 3px solid var(--bg-cat-3, var(--color-accent));
-  background: var(--bg-panel);
-  border-radius: 0 10px 10px 0;
-  padding: 0.7rem 0.95rem;
+.travel-page .tv-rule {
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--tv-line);
+  color: var(--tv-ink);
+  font-size: 1rem;
+  line-height: 1.7;
 }
-.travel-page .tv-fact p {
+.travel-page .tv-rule:first-child {
+  border-top: 0;
+}
+.travel-page .tv-rule-dot {
+  display: none;
+}
+.travel-page .tv-prose .tv-rule,
+.travel-page .tv-prose .tv-rule-text {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* tw-fact 摺疊（`+ 標籤`）：原生 details，預設收合，細線上框 */
+.travel-page .tv-more {
+  margin: 0.25rem 0 var(--space-3, 0.75rem);
+  border-top: 1px solid var(--id-line);
+}
+.travel-page .tv-more summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-size: 0.9rem;
+  color: var(--id-ink-2);
+}
+.travel-page .tv-more summary::-webkit-details-marker {
+  display: none;
+}
+.travel-page .tv-more summary::before {
+  content: '';
+  width: 0.45em;
+  height: 0.45em;
+  border-inline-end: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s;
+}
+.travel-page .tv-more[open] summary::before {
+  transform: rotate(45deg);
+}
+.travel-page .tv-more:dir(rtl) summary::before {
+  transform: rotate(135deg);
+}
+.travel-page .tv-more:dir(rtl)[open] summary::before {
+  transform: rotate(45deg);
+}
+.travel-page .tv-more .tv-rules {
   margin: 0;
 }
-.travel-page .tv-fact-claim {
-  line-height: 1.7;
-  color: var(--bg-ink);
-}
-.travel-page .tv-fact-meta {
-  margin-top: 0.3rem !important;
-  font-size: 0.8rem;
-  line-height: 1.6;
-  color: var(--bg-ink-soft);
-}
-.travel-page .tv-fact-meta a,
-.travel-page .tv-fact-conflict a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-.travel-page .tv-fact-conflict {
-  margin-top: 0.3rem !important;
-  font-size: 0.82rem;
-  line-height: 1.6;
-  color: var(--bg-ink-soft);
-}
-.travel-page .tv-badge {
-  display: inline-block;
-  margin-inline-start: 0.4rem;
-  padding: 0 0.45rem;
-  border: 1px solid var(--color-border);
-  border-radius: 999px;
-  font-size: 0.72rem;
-  line-height: 1.5;
-  color: var(--bg-ink-soft);
-  vertical-align: 0.1em;
-}
 
-/* 行內標記 */
+/* 行內標記與出處小圖示 */
 .travel-page .tv-ref {
   font-size: 0.7em;
   margin-inline-start: 0.1em;
 }
 .travel-page .tv-ref a {
   text-decoration: none;
-  color: var(--bg-ink-soft);
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-ref a:hover,
+.travel-page .tv-ref a:focus-visible {
+  color: var(--tv-brand);
+}
+.travel-page .tv-inline {
+  font-weight: 600;
 }
 
-/* 逾期（瀏覽器端加 is-stale） */
+/* 逾期（瀏覽器端加 is-stale，並亮出小標） */
 .travel-page .tv-fact-stale {
-  margin-top: 0.4rem !important;
-  font-size: 0.82rem;
+  display: inline-block;
+  margin-top: 0.15rem;
+  padding: 0 0.5rem;
+  border: 1px solid var(--tv-warn);
+  border-radius: var(--tv-radius-chip);
+  font-size: 0.72rem;
   font-weight: 600;
-  color: #b45309;
+  line-height: 1.6;
+  color: var(--tv-warn);
 }
-:root[data-theme='dark'] .travel-page .tv-fact-stale {
-  color: #fbbf24;
-}
-.travel-page .tv-fact.is-stale {
-  border-inline-start-color: #d97706;
+.travel-page .tv-fact-stale[hidden] {
+  display: none;
 }
 .travel-page .tv-inline.is-stale {
-  text-decoration: underline dotted #d97706;
+  text-decoration: underline dotted var(--tv-warn);
   text-underline-offset: 3px;
 }
 .travel-page .tv-inline.is-stale::after {
   content: '⚠';
   font-size: 0.75em;
   margin-inline-start: 0.15em;
-  color: #d97706;
+  color: var(--tv-warn);
 }
 
-/* 緊急資訊框 */
-.travel-page .tv-emergency-box {
-  border: 1px solid var(--color-border);
-  border-radius: 12px;
-  padding: 0.9rem 1rem;
-  background: var(--bg-surface);
+/* 每個 h2 段落結尾的來源收合 */
+.travel-page .tv-sources {
+  margin: 0.5rem 0 0;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--tv-line);
+  font-size: 0.8rem;
+  color: var(--tv-ink-3);
 }
-.travel-page .tv-emergency-box .tv-facts {
-  margin: 0;
-}
-
-/* 章節卡片 */
-.travel-page .tv-chapters {
-  list-style: none;
-  margin: 0 0 var(--space-6);
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.7rem;
-}
-.travel-page .tv-chapters a {
-  display: flex;
-  gap: 0.75rem;
-  align-items: flex-start;
-  height: 100%;
-  padding: 0.85rem 1rem;
-  border: 1px solid var(--color-border);
-  border-radius: 12px;
-  background: var(--bg-surface);
-  color: var(--bg-ink);
-  text-decoration: none;
-}
-.travel-page .tv-chapters a:hover {
-  border-color: var(--color-accent);
-}
-.travel-page .tv-chapter-n {
-  flex: 0 0 1.6rem;
-  height: 1.6rem;
-  border-radius: 50%;
-  background: var(--bg-panel);
+.travel-page .tv-sources summary {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  font-size: 0.85rem;
+  gap: 0.4rem;
+  cursor: pointer;
+  padding: 0.15rem 0;
+  list-style: none;
+  color: var(--tv-ink-3);
 }
-.travel-page .tv-chapter-body {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
+.travel-page .tv-sources summary::-webkit-details-marker {
+  display: none;
 }
-.travel-page .tv-chapter-title {
-  font-weight: 700;
-  line-height: 1.45;
+.travel-page .tv-sources summary::before {
+  content: '';
+  width: 0.45em;
+  height: 0.45em;
+  border-inline-end: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s;
 }
-.travel-page .tv-chapter-blurb {
-  font-size: 0.88rem;
-  line-height: 1.6;
-  color: var(--bg-ink-soft);
+.travel-page .tv-sources[open] summary::before {
+  transform: rotate(45deg);
 }
+.travel-page .tv-sources:dir(rtl) summary::before {
+  transform: rotate(135deg);
+}
+.travel-page .tv-sources:dir(rtl)[open] summary::before {
+  transform: rotate(45deg);
+}
+.travel-page .tv-sources.is-stale summary {
+  color: var(--tv-warn);
+  font-weight: 600;
+}
+.travel-page .tv-sources-list {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0;
+}
+.travel-page .tv-sources-list > li {
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--tv-line);
+  font-size: 0.82rem;
+  color: var(--tv-ink-2);
+}
+.travel-page .tv-sources-list a {
+  color: var(--tv-brand);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.travel-page .tv-src-date {
+  margin-inline-start: 0.5rem;
+  font-family: var(--tv-font-num);
+  font-size: 0.78rem;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-src-conflict {
+  display: block;
+  margin-top: 0.15rem;
+}
+.travel-page .tv-badge {
+  display: inline-block;
+  margin-inline-start: 0.4rem;
+  padding: 0 0.45rem;
+  border: 1px solid var(--tv-line);
+  border-radius: var(--tv-radius-chip);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+/* 章末導覽 */
 .travel-page .tv-back {
   margin: 0 0 var(--space-4);
 }
-.travel-page .tv-others {
-  margin: 0 0 var(--space-6);
-  padding-inline-start: 1.2rem;
-  line-height: 1.9;
+.travel-page .bp-section.tv-how,
+.travel-page #more.bp-section {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
 }
-@media (max-width: 640px) {
-  .travel-page .tv-chapters {
-    grid-template-columns: 1fr;
-  }
+.travel-page .tv-others {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.4rem 0 var(--space-4);
+}
+.travel-page .tv-others a {
+  display: inline-block;
+  padding: 0.25rem 0.8rem;
+  border: 1px solid var(--tv-line);
+  border-radius: var(--tv-radius-chip);
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: var(--tv-ink);
+}
+.travel-page .tv-others a:hover {
+  border-color: var(--tv-brand);
+  color: var(--tv-brand-strong);
 }
 
-/* 免簽名單表（入境章） */
-.tv-visa {
-  margin: var(--space-5, 1.5rem) 0;
+/* 手機：段距與規則列收緊，整頁不比舊版長太多 */
+@media (max-width: 719px) {
+  .travel-page .tv-prose h2 {
+    margin-top: 1.4rem;
+    padding-top: 0.9rem;
+  }
+  .travel-page .tv-rule,
+  .travel-page .tv-prose .tv-rule,
+  .travel-page .tv-prose .tv-rule-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+  .travel-page .tv-rule {
+    padding: 0.55rem 0;
+  }
+  .travel-page .tv-hero-body {
+    padding-top: 0.6rem;
+  }
 }
-.tv-visa-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.95em;
+@media (max-width: 719px) {
+  .travel-page .tv-prose h2 {
+    margin-top: 1.1rem;
+    padding-top: 0.7rem;
+    margin-bottom: 0.3rem;
+  }
+  .travel-page .tv-rule,
+  .travel-page .tv-prose .tv-rule,
+  .travel-page .tv-prose .tv-rule-text {
+    line-height: 1.55;
+  }
+  .travel-page .tv-rule {
+    padding: 0.45rem 0;
+  }
+  .travel-page .tv-sources {
+    margin-top: 0.3rem;
+    padding-top: 0.2rem;
+  }
 }
-.tv-visa-table caption {
-  text-align: left;
-  font-weight: 600;
-  padding-bottom: 0.5em;
-}
-.tv-visa-table th {
-  text-align: left;
-  white-space: nowrap;
-  vertical-align: top;
-  padding: 0.6em 1em 0.6em 0;
-}
-.tv-visa-table td {
-  padding: 0.6em 0;
-  line-height: 1.8;
-}
-.tv-visa-table tr + tr th,
-.tv-visa-table tr + tr td {
-  border-top: 1px solid var(--border-color, rgba(0, 0, 0, 0.1));
-}
-.tv-visa-table sup {
-  font-size: 0.7em;
-  margin-left: 0.1em;
-}
-.tv-visa-foot,
-.tv-visa-notes {
-  font-size: 0.88em;
-  line-height: 1.7;
-  padding-left: 1.4em;
-}
-.tv-visa-cond,
-.tv-visa-not-listed,
-.tv-visa-notes-h {
-  font-size: 0.92em;
-  margin: 0.6em 0;
-}
-.tv-visa.is-stale .tv-fact-stale {
-  display: block;
+@media (max-width: 719px) {
+  .travel-page .tv-prose h2 {
+    margin-top: 0.9rem;
+    padding-top: 0.6rem;
+  }
+  .travel-page .tv-prose p {
+    margin: 0.3rem 0;
+  }
+  .travel-page .tv-answers,
+  .travel-page .tv-dials {
+    margin: 0.8rem 0;
+  }
 }

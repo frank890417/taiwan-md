@@ -1,0 +1,142 @@
+/* quickcard.css — tw-quickcard 可列印速查卡；列印時整頁只印這一張（一張 A4）。
+ * 列印按鈕是本頁唯一一個實心臺灣青按鈕。 */
+.travel-page .tv-quick {
+  margin: var(--space-4, 1rem) 0;
+  padding: 0.9rem 1rem 0.8rem;
+  border: 1px solid var(--tv-line-strong);
+  border-radius: var(--tv-radius);
+  background: var(--tv-paper);
+}
+.travel-page .tv-quick-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.5rem;
+}
+.travel-page .tv-quick-title {
+  margin: 0 !important;
+  font-family: var(--tv-font-title);
+  font-size: 1.25rem !important;
+  font-weight: 700;
+  color: var(--tv-ink);
+}
+.travel-page .tv-print {
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--tv-brand);
+  border-radius: var(--tv-radius);
+  background: var(--tv-brand);
+  color: var(--id-on-brand);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.travel-page .tv-print:hover,
+.travel-page .tv-print:focus-visible {
+  background: var(--tv-brand-strong);
+  border-color: var(--tv-brand-strong);
+}
+.travel-page .tv-print[hidden] {
+  display: none;
+}
+.travel-page .tv-quick-list {
+  margin: 0;
+  display: grid;
+  gap: 0;
+}
+.travel-page .tv-quick-row {
+  display: grid;
+  grid-template-columns: 6.2rem 1fr;
+  column-gap: 0.7rem;
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--tv-line);
+}
+.travel-page .tv-quick-row:first-child {
+  border-top: 0;
+}
+.travel-page .tv-quick-row dt {
+  font-family: var(--tv-font-head);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-quick-row dd {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.9rem;
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: var(--tv-ink);
+}
+.travel-page .tv-quick-item .tv-num {
+  font-size: 0.95em;
+}
+.travel-page .tv-quick-foot {
+  margin: 0.5rem 0 0;
+  font-family: var(--tv-font-num);
+  font-size: 0.75rem;
+  color: var(--tv-ink-3);
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  /* 只留速查卡本身與它的祖先；其他全部不印（display:none 不留空白頁） */
+  body :not(:has(.tv-quick)):not(.tv-quick):not(.tv-quick *) {
+    display: none !important;
+  }
+  html,
+  body,
+  main.travel-page,
+  .travel-page {
+    background: #fff !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body {
+    display: block !important;
+  }
+  .travel-page .bp-section,
+  .travel-page .bp-wrap,
+  .travel-page .bp-prose {
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    max-width: none !important;
+  }
+  .travel-page .tv-quick {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: #000;
+    break-inside: avoid;
+  }
+  .travel-page .tv-quick-title {
+    font-size: 22pt !important;
+    color: #000;
+  }
+  .travel-page .tv-quick-row {
+    grid-template-columns: 34mm 1fr;
+    padding: 3.2mm 0;
+    border-top: 0.3mm solid #000;
+  }
+  .travel-page .tv-quick-row dt,
+  .travel-page .tv-quick-row dd {
+    font-size: 12pt;
+    color: #000;
+  }
+  .travel-page .tv-quick-foot {
+    font-size: 9pt;
+    color: #000;
+  }
+  .travel-page .tv-print,
+  .travel-page .tv-quick .tv-ref {
+    display: none !important;
+  }
+}

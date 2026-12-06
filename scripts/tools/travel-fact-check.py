@@ -190,7 +190,7 @@ def check_structure(root, fact_files, visa, prose):
         text = p.read_text(encoding='utf-8')
         refs = FACT_INLINE_RE.findall(text)
         for blk in FENCE_RE.findall(text):
-            refs += [ln.strip() for ln in blk.splitlines() if ln.strip()]
+            refs += [ln.strip() for ln in blk.splitlines() if ln.strip() and not ln.strip().startswith('+')]
         for kind, blk in ANY_FENCE_RE.findall(text):
             if kind == 'tw-fact':
                 continue

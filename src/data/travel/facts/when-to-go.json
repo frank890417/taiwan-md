@@ -108,7 +108,7 @@
     {
       "id": "when-to-go.typhoon.day-off-exempt",
       "claim": {
-        "zh": "交通運輸、警察、消防、海岸巡防、醫療、關務等機關全年無休，遇天然災害時沒有停止上班的適用；停班停課公告不等於交通停駛。",
+        "zh": "交通運輸、警察、消防、海岸巡防、醫療、關務等機關全年無休，遇天然災害時沒有停止上班的適用。",
         "en": "Transport, police, fire, coast guard, medical and customs agencies run year-round and are not covered by typhoon work-closure announcements."
       },
       "sourceUrl": "https://www.dgpa.gov.tw/typh/daily/nds.html",
@@ -153,11 +153,11 @@
       "id": "when-to-go.holidays-2027.lunar-new-year",
       "claim": {
         "zh": "2027 年農曆春節連假為 2 月 4 日至 2 月 10 日，共 7 天（農曆除夕前一天至初五）。",
-        "en": "The 2027 Lunar New Year holiday runs from 4 to 10 February, 7 days (from the day before Lunar New Year's Eve to the fifth day of the first lunar month)."
+        "en": "The 2027 Lunar New Year holiday runs from February 4 to 10, 7 days (from the day before Lunar New Year's Eve to the fifth day of the first lunar month)."
       },
       "short": {
         "zh": "2 月 4 至 10 日",
-        "en": "4–10 February"
+        "en": "February 4–10"
       },
       "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
       "sourceName": {
@@ -180,7 +180,7 @@
       "id": "when-to-go.holidays-2027.peace-memorial",
       "claim": {
         "zh": "2027 年和平紀念日為 2 月 28 日。",
-        "en": "Peace Memorial Day 2027 falls on 28 February."
+        "en": "Peace Memorial Day 2027 falls on February 28."
       },
       "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
       "sourceName": {
@@ -203,7 +203,7 @@
       "id": "when-to-go.holidays-2027.children-tomb",
       "claim": {
         "zh": "2027 年兒童節為 4 月 4 日、清明節為 4 月 5 日。",
-        "en": "Children's Day 2027 is 4 April and Tomb Sweeping Day is 5 April."
+        "en": "Children's Day 2027 is April 4 and Tomb Sweeping Day is April 5."
       },
       "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
       "sourceName": {
@@ -226,7 +226,7 @@
       "id": "when-to-go.holidays-2027.dragon-boat",
       "claim": {
         "zh": "2027 年端午節為 6 月 9 日。",
-        "en": "The Dragon Boat Festival in 2027 falls on 9 June."
+        "en": "The Dragon Boat Festival in 2027 falls on June 9."
       },
       "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
       "sourceName": {
@@ -249,7 +249,7 @@
       "id": "when-to-go.holidays-2027.mid-autumn",
       "claim": {
         "zh": "2027 年中秋節為 9 月 15 日。",
-        "en": "The Mid-Autumn Festival in 2027 falls on 15 September."
+        "en": "The Mid-Autumn Festival in 2027 falls on September 15."
       },
       "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
       "sourceName": {
@@ -272,7 +272,7 @@
       "id": "when-to-go.holidays-2027.national-day",
       "claim": {
         "zh": "2027 年國慶日為 10 月 10 日。",
-        "en": "Double Tenth National Day 2027 is 10 October."
+        "en": "Double Tenth National Day 2027 is October 10."
       },
       "sourceUrl": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
       "sourceName": {

@@ -1,0 +1,112 @@
+/* transit-matrix.css — 付法對照表。窄螢幕每列變卡片。 */
+.travel-page .tv-mx-wrap {
+  margin: var(--space-6) 0;
+}
+.travel-page .tv-mx {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.travel-page .tv-mx caption {
+  text-align: start;
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-size: 0.8rem;
+  color: var(--id-ink-3);
+  padding-bottom: var(--space-3);
+}
+.travel-page .tv-mx th,
+.travel-page .tv-mx td {
+  padding: 0.65rem 0.7rem;
+  text-align: start;
+  vertical-align: top;
+  border-bottom: 1px solid var(--id-line);
+}
+.travel-page .tv-mx thead th {
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--id-ink-3);
+  border-bottom-color: var(--id-line-strong);
+}
+.travel-page .tv-mx tbody th {
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-weight: 700;
+  color: var(--id-ink-1);
+  white-space: nowrap;
+}
+.travel-page .tv-mx-cell.is-fact {
+  color: var(--id-ink-1);
+}
+.travel-page .tv-mx-ok {
+  display: inline-flex;
+  vertical-align: -0.2em;
+  margin-inline-end: 0.3rem;
+  color: var(--id-ok);
+  font-size: 1.25rem;
+}
+.travel-page .tv-mx-see {
+  font-size: 0.85rem;
+  color: var(--id-ink-3);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.travel-page .tv-mx-see:hover,
+.travel-page .tv-mx-see:focus-visible {
+  color: var(--id-brand);
+}
+.travel-page .tv-mx-none {
+  color: var(--id-ink-3);
+}
+@media (max-width: 719px) {
+  .travel-page .tv-mx caption {
+    display: block;
+    width: 100%;
+  }
+  .travel-page .tv-mx,
+  .travel-page .tv-mx tbody,
+  .travel-page .tv-mx tr,
+  .travel-page .tv-mx th,
+  .travel-page .tv-mx td {
+    display: block;
+  }
+  .travel-page .tv-mx thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .travel-page .tv-mx tbody tr {
+    margin-bottom: var(--space-4);
+    border: 1px solid var(--id-line);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--id-paper);
+  }
+  .travel-page .tv-mx tbody th {
+    background: var(--id-paper-2);
+    font-size: 1rem;
+  }
+  .travel-page .tv-mx td {
+    display: grid;
+    grid-template-columns: 7.2rem 1fr;
+    column-gap: 0.6rem;
+  }
+  .travel-page .tv-mx td:last-child {
+    border-bottom: 0;
+  }
+  .travel-page .tv-mx td::before {
+    content: attr(data-label);
+    font-size: 0.75rem;
+    color: var(--id-ink-3);
+  }
+  .travel-page .tv-mx-cell.is-fact {
+    grid-template-columns: 7.2rem auto 1fr;
+  }
+  .travel-page .tv-mx-cell.is-fact .tv-mx-ok {
+    grid-column: 2;
+  }
+  .travel-page .tv-mx-cell.is-fact .tv-mx-txt {
+    grid-column: 3;
+  }
+}

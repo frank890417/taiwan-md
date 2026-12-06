@@ -1,0 +1,90 @@
+/* chapters.css — tw-chapters 首頁四章入口卡：照片在上、章號＋章名、一句說明、關鍵答案清單 */
+.travel-page .tv-chapts {
+  list-style: none;
+  margin: var(--space-4, 1rem) 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.8rem;
+}
+.travel-page .tv-chapt {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--tv-line);
+  border-radius: var(--tv-radius);
+  background: var(--tv-paper);
+}
+.travel-page .tv-chapt-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  color: var(--tv-ink);
+  text-decoration: none;
+}
+.travel-page .tv-chapt-media {
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: var(--tv-paper-3);
+  overflow: hidden;
+}
+.travel-page .tv-chapt-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.travel-page .tv-chapt-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.6rem 0.9rem 0;
+}
+.travel-page .tv-chapt-no {
+  font-family: var(--tv-font-num);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-chapt-ic {
+  order: 3;
+  display: inline-flex;
+  margin-inline-start: auto;
+  align-self: center;
+  font-size: 1.25rem;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-chapt-title {
+  font-family: var(--tv-font-title);
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--tv-ink);
+}
+.travel-page .tv-chapt-link:hover .tv-chapt-title {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.travel-page .tv-chapt-blurb {
+  padding: 0 0.9rem 0.7rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--tv-ink-2);
+}
+.travel-page .tv-chapt-keys {
+  list-style: none;
+  margin: 0;
+  padding: 0 0.9rem 0.4rem;
+  display: grid;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.travel-page .tv-chapt-keys li {
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--tv-line);
+}
+@media (min-width: 720px) {
+  .travel-page .tv-chapts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

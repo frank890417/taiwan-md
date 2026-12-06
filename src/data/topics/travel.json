@@ -31,8 +31,8 @@
     {
       "path": "/travel/money-and-phone/",
       "title": {
-        "zh": "錢與網路：現金、刷卡、退稅與手機上網",
-        "en": "Money and phones: cash, cards, tax refunds and SIM cards"
+        "zh": "錢與連線：現金、刷卡、退稅與手機上網",
+        "en": "Money and phone: cash, cards, tax refunds and SIM cards"
       },
       "navTitle": { "zh": "錢與連線", "en": "Money & phone" }
     },

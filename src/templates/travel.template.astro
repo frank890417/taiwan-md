@@ -3,15 +3,20 @@
  * travel.template.astro — /travel/「台灣旅遊手冊」首頁（13 語薄殼共用）。
  *
  * 散文：src/data/travel/chapters/{zh,en}/index.md（zh-TW 讀 zh，其他語言讀 en）。
+ * 首頁的答案卡、撥號卡、四章入口、小抄、速查卡全是 md 裡的 tw-* 區塊（widgets/ 渲染）。
  * 事實：src/data/travel/facts/*.json，渲染在 src/utils/travel/render-core.ts。
- * 文案：src/i18n/travel.ts。版面沿用 budget.css，樣式補在 travel.css。
+ * 文案：src/i18n/travel.ts。版面沿用 budget.css，樣式在 travel.css 與 styles/travel/*.css。
  * 非中英語言顯示英文內容：main 標 lang="en" dir="ltr"，頁面 noindex（登記檔 languages）。
  */
 import '../styles/budget.css';
 import '../styles/travel.css';
 import '../styles/topics-foundation.css';
+// 每個 widget 的樣式在 src/styles/travel/<widget>.css，一次全載入
+import.meta.glob('../styles/travel/*.css', { eager: true });
 import Layout from '../layouts/Layout.astro';
-import PageHero from '../components/PageHero.astro';
+import TravelHero from '../components/travel/TravelHero.astro';
+import TravelStamp from '../components/travel/TravelStamp.astro';
+import TravelHow from '../components/travel/TravelHow.astro';
 import TopicNav from '../components/topics/TopicNav.astro';
 import TopicCrossLinks from '../components/topics/TopicCrossLinks.astro';
 import TravelStale from '../components/travel/TravelStale.astro';
@@ -23,8 +28,12 @@ import {
   pickText,
 } from '../utils/topics/registry';
 import { renderArticleHtml } from '../utils/article-render';
-import { renderTravelHtml, renderChapterFacts } from '../utils/travel/facts';
-import { getChapterMd } from '../utils/travel/chapters';
+import { renderTravelHtml, type ChapterCard } from '../utils/travel/facts';
+import {
+  getChapterMd,
+  getChapterMeta,
+  getPhoto,
+} from '../utils/travel/chapters';
 import { useTravelT, TRAVEL_CHAPTERS } from '../i18n/travel';
 
 const lang = getLangFromUrl(Astro.url);
@@ -35,31 +44,35 @@ const zhPage = lang === 'zh-TW';
 const fbLang = zhPage ? undefined : 'en';
 const fbDir = !zhPage && lang !== 'en' ? 'ltr' : undefined;
 
+// 四章入口卡的資料（tw-chapters widget 用）：章名、一句說明、章色、圖示、照片縮圖
+const chapters: ChapterCard[] = TRAVEL_CHAPTERS.map((c) => {
+  const sp = topic.subpages.find((s) => s.path === `/travel/${c}/`)!;
+  const meta = getChapterMeta(c);
+  const photo = getPhoto(meta.photo);
+  return {
+    c,
+    href: localizePath(sp.path, lang),
+    title: pickText(sp.navTitle ?? sp.title, lang),
+    blurb: t(`chapter.${c}.blurb`),
+    icon: meta.icon,
+    color: meta.color,
+    photo: photo ? { src: photo.card ?? photo.path, alt: '' } : null,
+  };
+});
+
 const md = getChapterMd(lang, 'index');
 const rendered = md
   ? renderTravelHtml(
       renderArticleHtml(t('home.title'), md, lang).fullHtml,
       lang,
+      chapters,
     )
   : null;
-const emergency = renderChapterFacts('basics', lang);
+const oldest = rendered?.oldestVerified ?? null;
+const stampText = oldest
+  ? t('stamp.line', { date: oldest, n: rendered?.sourceCount ?? 0 })
+  : '';
 
-const used = [...(rendered?.usedIds ?? []), ...emergency.usedIds];
-const dates = [rendered?.oldestVerified, emergency.oldestVerified].filter(
-  Boolean,
-) as string[];
-const oldest = dates.length ? dates.sort()[0] : null;
-void used;
-
-const chapters = TRAVEL_CHAPTERS.map((c) => {
-  const sp = topic.subpages.find((s) => s.path === `/travel/${c}/`)!;
-  return {
-    c,
-    href: localizePath(sp.path, lang),
-    title: pickText(sp.title, lang),
-    blurb: t(`chapter.${c}.blurb`),
-  };
-});
 const origin = Astro.site ? Astro.site.origin : 'https://taiwan.md';
 const jsonld = {
   '@context': 'https://schema.org',
@@ -88,35 +101,32 @@ const jsonld = {
   readerSettings={true}
   noindex={!isTopicTranslated(getTopic('travel'), lang)}
 >
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400..600&display=swap"
+  />
   <main
-    class="budget-page travel-page tf-surface min-h-screen"
+    class={`budget-page travel-page tf-surface min-h-screen ${getChapterMeta('index').color}`}
     lang={fbLang}
     dir={fbDir}
   >
-    <PageHero
-      eyebrow={pickText(topic.title, lang)}
-      title={t('home.title')}
-      subtitle={t('home.subtitle')}
-      titleSize="clamp"
-      containerWidth="wide"
+    <TravelHero
+      chapter="index"
+      title={t('hero.index.title')}
+      kicker={pickText(topic.title, lang)}
+      sub={t('hero.index.sub')}
+      lang={lang}
+      creditText={(p) => t('photo.credit', p)}
     />
     <TopicNav lang={lang} topic="travel" />
-    <div class="bp-wrap">
-      {
-        oldest && (
-          <p class="tv-checked">{t('checked.line', { date: oldest })}</p>
-        )
-      }
-    </div>
-
     {
-      emergency.html && (
-        <section class="bp-section tv-emergency" id="emergency">
-          <div class="bp-wrap">
-            <h2 class="bp-h2">{t('emergency.h')}</h2>
-            <div class="tv-emergency-box" set:html={emergency.html} />
-          </div>
-        </section>
+      stampText && (
+        <TravelStamp
+          text={stampText}
+          date={oldest ?? undefined}
+          how={t('stamp.how')}
+          staleMsg={t('stale.msg')}
+        />
       )
     }
 
@@ -132,24 +142,10 @@ const jsonld = {
       </div>
     </section>
 
-    <section class="bp-section" id="chapters">
+    <TravelHow heading={t('how.h')} body={t('how.body')} />
+
+    <section class="bp-section" id="more">
       <div class="bp-wrap">
-        <h2 class="bp-h2">{t('chapters.h')}</h2>
-        <ul class="tv-chapters">
-          {
-            chapters.map((c, i) => (
-              <li>
-                <a href={c.href}>
-                  <span class="tv-chapter-n">{i + 1}</span>
-                  <span class="tv-chapter-body">
-                    <span class="tv-chapter-title">{c.title}</span>
-                    <span class="tv-chapter-blurb">{c.blurb}</span>
-                  </span>
-                </a>
-              </li>
-            ))
-          }
-        </ul>
         <TopicCrossLinks lang={lang} currentId="travel" />
       </div>
     </section>

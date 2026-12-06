@@ -263,7 +263,7 @@
       "id": "money-and-phone.tax-refund.city-refund",
       "claim": {
         "zh": "特約市區退稅：要在申請退稅之日起 20 日內出境，旅客須提供國際信用卡，業者預刷消費金額 7% 當擔保，沒如期出境這筆不退。",
-        "en": "City refund counters require you to leave within 20 days of filing, and put a card pre-authorization of 7% of the spend as security."
+        "en": "City refund counters require you to leave within 20 days of filing. You must provide an international credit card, and the store pre-authorizes 7% of the spend as security; it is not refunded if you do not leave on time."
       },
       "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110023",
       "sourceName": {
@@ -286,6 +286,10 @@
       "claim": {
         "zh": "機場辦理：行李托運前，持入境證照與退稅明細申請表，在電子化自動退稅機具或退稅服務櫃檯掃描；系統會顯示貨物是否要海關查驗，要查驗的先到海關櫃檯。",
         "en": "At the airport, before checking luggage, scan your passport and refund form at a self-service refund kiosk or counter. The system shows whether customs inspection is needed."
+      },
+      "short": {
+        "zh": "托運行李前，到退稅機或櫃檯掃描",
+        "en": "scan at a refund kiosk or counter before checking bags"
       },
       "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sno=0024566",
       "sourceName": {

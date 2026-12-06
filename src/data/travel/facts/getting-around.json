@@ -33,6 +33,10 @@
         "zh": "臺北捷運承認悠遊卡、一卡通、愛金卡三種儲值卡。",
         "en": "Taipei Metro accepts three stored-value cards: EasyCard, iPASS and icash."
       },
+      "short": {
+        "zh": "悠遊卡、一卡通、愛金卡",
+        "en": "EasyCard, iPASS, icash"
+      },
       "sourceUrl": "https://www.metro.taipei/cp.aspx?n=CEF54168B23F73B4",
       "sourceName": {
         "zh": "臺北大眾捷運股份有限公司",
@@ -55,6 +59,10 @@
         "zh": "高雄捷運可用 Visa、Mastercard、JCB 感應式信用卡，以及銀聯閃付與美國運通感應式信用卡進站，車資按單程票價計算。",
         "en": "Kaohsiung Metro accepts contactless Visa, Mastercard and JCB credit cards, plus UnionPay and American Express contactless cards, charged at the single-journey fare."
       },
+      "short": {
+        "zh": "感應式信用卡進站",
+        "en": "tap a contactless card"
+      },
       "sourceUrl": "https://www.krtc.com.tw/Ticket/ticket_more?id=9f77e20ca65049bd9ee65ece382844af",
       "sourceName": {
         "zh": "高雄捷運",
@@ -76,6 +84,10 @@
       "claim": {
         "zh": "臺鐵可用悠遊卡、一卡通、愛金卡三家發行或聯名的電子票證乘車。",
         "en": "Taiwan Railway accepts stored-value cards issued or co-branded by EasyCard, iPASS and icash."
+      },
+      "short": {
+        "zh": "悠遊卡、一卡通、愛金卡",
+        "en": "EasyCard, iPASS, icash"
       },
       "sourceUrl": "https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e76e08178d&subCode=8ae4cac290f06c930190f390e6930537",
       "sourceName": {
@@ -239,6 +251,10 @@
         "zh": "高鐵單程乘車券給外籍旅客：標準車廂對號座，成人享全額票價 85 折、孩童 5 折。",
         "en": "The THSR foreign-visitor single ticket gives adults 15% off the full fare (85% of the fare) and children 50% off, for reserved seats in the standard car."
       },
+      "short": {
+        "zh": "成人 85 折、孩童 5 折",
+        "en": "adults 15% off, children 50% off"
+      },
       "sourceUrl": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=1",
       "sourceName": {
         "zh": "台灣高鐵",
@@ -332,8 +348,8 @@
         "en": "Visitors holding a valid International Driving Permit from a reciprocal country may drive in Taiwan without an endorsement for stays of up to 30 days; beyond 30 days the permit must be endorsed by the motor vehicles authority, for at most one year."
       },
       "short": {
-        "zh": "互惠國核發的國際駕照，30 天內免簽證",
-        "en": "an International Driving Permit from a reciprocal country, valid for up to 30 days"
+        "zh": "互惠國國際駕照，停留 30 天內免辦駕照簽證",
+        "en": "a reciprocal-country IDP, no endorsement for stays up to 30 days"
       },
       "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013",
       "sourceName": {
@@ -542,8 +558,8 @@
         "en": "Airport MRT from Airport Terminal 1 to Taipei Main Station: express trains run from 05:58 to 22:58, commuter trains from 06:07 to 23:37."
       },
       "short": {
-        "zh": "直達車首班 05:58、末班 22:58",
-        "en": "first express train 05:58, last 22:58"
+        "zh": "往台北直達車首班 05:58、末班 22:58",
+        "en": "express to Taipei: first 05:58, last 22:58"
       },
       "sourceUrl": "https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/departure.php?station=A12",
       "sourceName": {

@@ -7,10 +7,13 @@
 import '../styles/budget.css';
 import '../styles/travel.css';
 import '../styles/topics-foundation.css';
+// 每個 widget 的樣式在 src/styles/travel/<widget>.css，一次全載入
+import.meta.glob('../styles/travel/*.css', { eager: true });
 import Layout from '../layouts/Layout.astro';
-import PageHero from '../components/PageHero.astro';
+import TravelHero from '../components/travel/TravelHero.astro';
+import TravelStamp from '../components/travel/TravelStamp.astro';
+import TravelHow from '../components/travel/TravelHow.astro';
 import TopicNav from '../components/topics/TopicNav.astro';
-import TopicCrossLinks from '../components/topics/TopicCrossLinks.astro';
 import TravelStale from '../components/travel/TravelStale.astro';
 import { getLangFromUrl } from '../i18n/utils';
 import {
@@ -21,7 +24,7 @@ import {
 } from '../utils/topics/registry';
 import { renderArticleHtml } from '../utils/article-render';
 import { renderTravelHtml } from '../utils/travel/facts';
-import { getChapterMd } from '../utils/travel/chapters';
+import { getChapterMd, getChapterMeta } from '../utils/travel/chapters';
 import {
   useTravelT,
   TRAVEL_CHAPTERS,
@@ -46,6 +49,9 @@ const rendered = md
   ? renderTravelHtml(renderArticleHtml(title, md, lang).fullHtml, lang)
   : null;
 const oldest = rendered?.oldestVerified ?? null;
+const stampText = oldest
+  ? t('stamp.line', { date: oldest, n: rendered?.sourceCount ?? 0 })
+  : '';
 
 const others = TRAVEL_CHAPTERS.filter((c) => c !== chapter).map((c) => {
   const s = topic.subpages.find((x) => x.path === `/travel/${c}/`)!;
@@ -87,28 +93,34 @@ const jsonld = {
   readerSettings={true}
   noindex={!isTopicTranslated(getTopic('travel'), lang)}
 >
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400..600&display=swap"
+  />
   <main
-    class="budget-page travel-page tf-surface min-h-screen"
+    class={`budget-page travel-page tf-surface min-h-screen ${getChapterMeta(chapter).color}`}
     lang={fbLang}
     dir={fbDir}
   >
-    <nav class="tv-crumb" aria-label="breadcrumb">
-      <a href={homeHref}>← {homeName}</a>
-    </nav>
-    <PageHero
-      eyebrow={homeName}
+    <TravelHero
+      chapter={chapter}
       title={title}
-      titleSize="clamp"
-      containerWidth="wide"
+      kicker={homeName}
+      sub={t(`hero.${chapter}.sub`)}
+      lang={lang}
+      creditText={(p) => t('photo.credit', p)}
     />
     <TopicNav lang={lang} topic="travel" />
-    <div class="bp-wrap">
-      {
-        oldest && (
-          <p class="tv-checked">{t('checked.line', { date: oldest })}</p>
-        )
-      }
-    </div>
+    {
+      stampText && (
+        <TravelStamp
+          text={stampText}
+          date={oldest ?? undefined}
+          how={t('stamp.how')}
+          staleMsg={t('stale.msg')}
+        />
+      )
+    }
 
     <section class="bp-section" id="body">
       <div class="bp-wrap">
@@ -122,11 +134,12 @@ const jsonld = {
       </div>
     </section>
 
+    <TravelHow heading={t('how.h')} body={t('how.body')} />
+
     <section class="bp-section" id="more">
       <div class="bp-wrap">
-        <p class="tv-back"><a href={homeHref}>← {t('foot.back')}</a></p>
-        <h2 class="bp-h3">{t('foot.other')}</h2>
-        <ul class="tv-others">
+        <ul class="tv-others" aria-label={t('foot.other')}>
+          <li><a href={homeHref}>← {t('foot.back')}</a></li>
           {
             others.map((o) => (
               <li>
@@ -135,7 +148,6 @@ const jsonld = {
             ))
           }
         </ul>
-        <TopicCrossLinks lang={lang} currentId="travel" />
       </div>
     </section>
   </main>
