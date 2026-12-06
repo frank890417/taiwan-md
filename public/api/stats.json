@@ -1,20 +1,20 @@
 {
-  "totalArticles": 15648,
+  "totalArticles": 15705,
   "totalCategories": 15,
   "estimatedContributors": 82,
-  "totalTags": 9203,
+  "totalTags": 9222,
   "categories": [
     {
       "name": "people",
-      "count": 3927
+      "count": 3934
     },
     {
       "name": "society",
-      "count": 1708
+      "count": 1729
     },
     {
       "name": "culture",
-      "count": 1535
+      "count": 1544
     },
     {
       "name": "history",
@@ -26,7 +26,7 @@
     },
     {
       "name": "economy",
-      "count": 1159
+      "count": 1179
     },
     {
       "name": "geography",
@@ -68,7 +68,7 @@
   "topTags": [
     {
       "name": "人物",
-      "count": 56
+      "count": 59
     },
     {
       "name": "企業",
@@ -88,11 +88,11 @@
     },
     {
       "name": "政治",
-      "count": 29
+      "count": 30
     },
     {
       "name": "民主化",
-      "count": 29
+      "count": 30
     },
     {
       "name": "原住民族",
@@ -111,16 +111,16 @@
       "count": 25
     },
     {
+      "name": "教育",
+      "count": 25
+    },
+    {
       "name": "원주민",
       "count": 25
     },
     {
       "name": "台南",
       "count": 24
-    },
-    {
-      "name": "教育",
-      "count": 23
     },
     {
       "name": "飲食文化",
@@ -148,39 +148,39 @@
     }
   ],
   "languageDistribution": {
-    "es": 1203,
-    "hi": 1201,
-    "ko": 1203,
-    "en": 1203,
-    "ja": 1204,
-    "vi": 1202,
-    "de": 1203,
-    "fr": 1204,
-    "ru": 1204,
-    "zh-TW": 1210,
-    "id": 1204,
-    "ar": 1203,
-    "pt": 1204
+    "es": 1207,
+    "hi": 1204,
+    "ko": 1208,
+    "en": 1209,
+    "ja": 1209,
+    "vi": 1205,
+    "de": 1209,
+    "fr": 1210,
+    "ru": 1209,
+    "zh-TW": 1211,
+    "id": 1209,
+    "ar": 1205,
+    "pt": 1210
   },
-  "lastUpdated": "2026-12-05T22:05:22.683Z",
-  "stars": 1279,
+  "lastUpdated": "2026-12-06T22:06:14.837Z",
+  "stars": 1286,
   "forks": 193,
-  "zhPages": 1208,
+  "zhPages": 1209,
   "languagePages": {
-    "zh-TW": 1208,
-    "en": 1203,
-    "ja": 1204,
-    "ko": 1203,
-    "es": 1203,
-    "fr": 1204,
-    "vi": 1202,
-    "id": 1204,
-    "pt": 1204,
-    "hi": 1201,
-    "ar": 1203,
-    "ru": 1204,
-    "de": 1203
+    "zh-TW": 1209,
+    "en": 1209,
+    "ja": 1209,
+    "ko": 1208,
+    "es": 1207,
+    "fr": 1210,
+    "vi": 1205,
+    "id": 1209,
+    "pt": 1210,
+    "hi": 1204,
+    "ar": 1205,
+    "ru": 1209,
+    "de": 1209
   },
-  "enPages": 1203,
-  "totalPages": 1208
+  "enPages": 1209,
+  "totalPages": 1209
 }

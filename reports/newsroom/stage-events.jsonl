@@ -1068,3 +1068,4 @@
 {"ts": "2026-12-05T22:05:56Z", "slug": "inbox:聖嬰與台灣的冬天 NEW — 12 月的台北 32 度", "stage": "inbox", "status": "pending", "source": "observed"}
 {"ts": "2026-12-05T22:05:56Z", "slug": "inbox:副署與覆議 NEW — 行政院第 11 度不副署（需哲宇裁定）", "stage": "inbox", "status": "pending", "source": "observed"}
 {"ts": "2026-12-05T22:05:56Z", "slug": "台灣花磚", "stage": "inbox", "status": "pending", "source": "observed"}
+{"ts": "2026-12-06T22:06:49Z", "slug": "這群人", "stage": "ship", "status": "done", "source": "observed", "sha": "323383f27d62"}

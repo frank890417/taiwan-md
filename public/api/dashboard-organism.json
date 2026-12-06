@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T22:05:47.560Z",
+  "lastUpdated": "2026-12-06T22:06:39.774Z",
   "organs": [
     {
       "id": "heart",
@@ -10,16 +10,16 @@
       "score": 90,
       "trend": "up",
       "metrics": {
-        "articlesLast7Days": 173,
-        "articlesLast30Days": 285,
-        "totalArticles": 1208,
+        "articlesLast7Days": 164,
+        "articlesLast30Days": 290,
+        "totalArticles": 1209,
         "selfProducedLast7Days": 0,
         "selfProducedLast30Days": 1,
-        "contributedLast7Days": 173,
+        "contributedLast7Days": 164,
         "newArticlesLast7Days": 13,
         "newArticlesLast30Days": 47,
         "contributedNewLast7Days": 13,
-        "updatedNotNewLast7Days": 160,
+        "updatedNotNewLast7Days": 151,
         "shadowScoreNewOnly": 90
       }
     },
@@ -34,7 +34,7 @@
       "version": "v2-2026-05-16",
       "metrics": {
         "humanReviewedCount": 196,
-        "totalArticles": 1208,
+        "totalArticles": 1209,
         "humanReviewedPercent": 16.2,
         "v2Status": "漂移 — 多維度退化中",
         "v2Components": {
@@ -97,7 +97,7 @@
       "score": 100,
       "trend": "up",
       "metrics": {
-        "recentContributors": 13,
+        "recentContributors": 12,
         "recentSpores": 11,
         "topPerformerCount": 5,
         "topPerformerAvgViews": 239179,
@@ -127,26 +127,26 @@
       "trend": "up",
       "metrics": {
         "languageCoverage": {
-          "zh-TW": 1208,
-          "en": 1201,
-          "ja": 1202,
-          "ko": 1201,
-          "es": 1201,
-          "fr": 1202,
-          "vi": 1200,
-          "id": 1202,
-          "pt": 1202,
-          "hi": 1199,
-          "ar": 1201,
-          "ru": 1202,
-          "de": 1201
+          "zh-TW": 1209,
+          "en": 1207,
+          "ja": 1207,
+          "ko": 1206,
+          "es": 1205,
+          "fr": 1208,
+          "vi": 1203,
+          "id": 1207,
+          "pt": 1208,
+          "hi": 1202,
+          "ar": 1203,
+          "ru": 1207,
+          "de": 1207
         },
         "translationPct": 92,
         "langHealthDetails": {
           "en": {
             "ui": {
-              "filled": 206,
-              "total": 233,
+              "filled": 207,
+              "total": 234,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -230,15 +230,15 @@
               "pct": 92
             },
             "articles": {
-              "count": 1201,
-              "pct": 99
+              "count": 1207,
+              "pct": 100
             },
-            "score": 96
+            "score": 97
           },
           "ja": {
             "ui": {
-              "filled": 206,
-              "total": 233,
+              "filled": 207,
+              "total": 234,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -322,15 +322,15 @@
               "pct": 23
             },
             "articles": {
-              "count": 1202,
+              "count": 1207,
               "pct": 100
             },
             "score": 82
           },
           "ko": {
             "ui": {
-              "filled": 206,
-              "total": 233,
+              "filled": 207,
+              "total": 234,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -414,15 +414,15 @@
               "pct": 92
             },
             "articles": {
-              "count": 1201,
-              "pct": 99
+              "count": 1206,
+              "pct": 100
             },
-            "score": 95
+            "score": 96
           },
           "es": {
             "ui": {
-              "filled": 206,
-              "total": 233,
+              "filled": 207,
+              "total": 234,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -506,15 +506,15 @@
               "pct": 92
             },
             "articles": {
-              "count": 1201,
-              "pct": 99
+              "count": 1205,
+              "pct": 100
             },
-            "score": 95
+            "score": 96
           },
           "fr": {
             "ui": {
-              "filled": 206,
-              "total": 233,
+              "filled": 207,
+              "total": 234,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -598,15 +598,15 @@
               "pct": 38
             },
             "articles": {
-              "count": 1202,
+              "count": 1208,
               "pct": 100
             },
             "score": 85
           },
           "vi": {
             "ui": {
-              "filled": 206,
-              "total": 233,
+              "filled": 207,
+              "total": 234,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -690,15 +690,15 @@
               "pct": 100
             },
             "articles": {
-              "count": 1200,
-              "pct": 99
+              "count": 1203,
+              "pct": 100
             },
             "score": 97
           },
           "id": {
             "ui": {
-              "filled": 205,
-              "total": 233,
+              "filled": 206,
+              "total": 234,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -782,15 +782,107 @@
               "pct": 100
             },
             "articles": {
-              "count": 1202,
+              "count": 1207,
               "pct": 100
             },
             "score": 97
           },
           "pt": {
             "ui": {
-              "filled": 205,
-              "total": 233,
+              "filled": 206,
+              "total": 234,
+              "pct": 88,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2005,
+              "total": 2080,
+              "pct": 96,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 280,
+                  "total": 345,
+                  "pct": 81,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 341,
+                  "total": 351,
+                  "pct": 97,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 12,
+                  "total": 12,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 13,
+              "total": 13,
+              "pct": 100
+            },
+            "articles": {
+              "count": 1208,
+              "pct": 100
+            },
+            "score": 97
+          },
+          "hi": {
+            "ui": {
+              "filled": 207,
+              "total": 234,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -875,106 +967,14 @@
             },
             "articles": {
               "count": 1202,
-              "pct": 100
-            },
-            "score": 97
-          },
-          "hi": {
-            "ui": {
-              "filled": 206,
-              "total": 233,
-              "pct": 88,
-              "kind": "explicit-key-presence",
-              "qualityVerified": false
-            },
-            "pages": {
-              "filled": 2005,
-              "total": 2080,
-              "pct": 96,
-              "kind": "explicit-key-presence",
-              "qualityVerified": false,
-              "details": [
-                {
-                  "page": "about",
-                  "filled": 280,
-                  "total": 345,
-                  "pct": 81,
-                  "kind": "explicit-key-presence",
-                  "qualityVerified": false
-                },
-                {
-                  "page": "contribute",
-                  "filled": 354,
-                  "total": 354,
-                  "pct": 100,
-                  "kind": "explicit-key-presence",
-                  "qualityVerified": false
-                },
-                {
-                  "page": "dashboard",
-                  "filled": 168,
-                  "total": 168,
-                  "pct": 100,
-                  "kind": "explicit-key-presence",
-                  "qualityVerified": false
-                },
-                {
-                  "page": "data",
-                  "filled": 341,
-                  "total": 351,
-                  "pct": 97,
-                  "kind": "explicit-key-presence",
-                  "qualityVerified": false
-                },
-                {
-                  "page": "map",
-                  "filled": 455,
-                  "total": 455,
-                  "pct": 100,
-                  "kind": "explicit-key-presence",
-                  "qualityVerified": false
-                },
-                {
-                  "page": "resources",
-                  "filled": 361,
-                  "total": 361,
-                  "pct": 100,
-                  "kind": "explicit-key-presence",
-                  "qualityVerified": false
-                },
-                {
-                  "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
-                  "pct": 100,
-                  "kind": "explicit-key-presence",
-                  "qualityVerified": false
-                },
-                {
-                  "page": "assets",
-                  "filled": 34,
-                  "total": 34,
-                  "pct": 100,
-                  "kind": "explicit-key-presence",
-                  "qualityVerified": false
-                }
-              ]
-            },
-            "hubs": {
-              "filled": 13,
-              "total": 13,
-              "pct": 100
-            },
-            "articles": {
-              "count": 1199,
               "pct": 99
             },
             "score": 97
           },
           "ar": {
             "ui": {
-              "filled": 206,
-              "total": 233,
+              "filled": 207,
+              "total": 234,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -1058,15 +1058,15 @@
               "pct": 15
             },
             "articles": {
-              "count": 1201,
-              "pct": 99
+              "count": 1203,
+              "pct": 100
             },
             "score": 80
           },
           "ru": {
             "ui": {
-              "filled": 205,
-              "total": 233,
+              "filled": 206,
+              "total": 234,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -1150,15 +1150,15 @@
               "pct": 8
             },
             "articles": {
-              "count": 1202,
+              "count": 1207,
               "pct": 100
             },
             "score": 79
           },
           "de": {
             "ui": {
-              "filled": 231,
-              "total": 233,
+              "filled": 232,
+              "total": 234,
               "pct": 99,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -1242,8 +1242,8 @@
               "pct": 100
             },
             "articles": {
-              "count": 1201,
-              "pct": 99
+              "count": 1207,
+              "pct": 100
             },
             "score": 99
           }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T22:05:22.862Z",
+  "lastUpdated": "2026-12-06T22:06:14.895Z",
   "totals": {
     "contributors": 82,
     "activeWindow": "last 30d"
@@ -7,42 +7,42 @@
   "leaderboard": [
     {
       "login": "frank890417",
-      "commits": 11277,
+      "commits": 11322,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-12-06 03:04:30 +0800",
+      "lastCommitAt": "2026-12-07 02:37:47 +0800",
       "primaryArea": "system",
       "breakdown": {
         "content": 1866,
-        "system": 5774,
-        "translation": 2551
+        "system": 5807,
+        "translation": 2557
       }
     },
     {
       "login": "idlccp1984",
-      "commits": 484,
+      "commits": 485,
       "avatarUrl": "https://avatars.githubusercontent.com/u/271929436?v=4",
       "profileUrl": "https://github.com/idlccp1984",
       "firstCommitAt": "2026-04-03 15:37:37 +0800",
-      "lastCommitAt": "2026-11-27 09:57:57 +0800",
+      "lastCommitAt": "2026-12-06 00:58:16 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 479,
+        "content": 480,
         "system": 1,
         "translation": 0
       }
     },
     {
       "login": "tboydar",
-      "commits": 271,
+      "commits": 274,
       "avatarUrl": "https://avatars.githubusercontent.com/u/169805?v=4",
       "profileUrl": "https://github.com/tboydar",
       "firstCommitAt": "2026-03-23 22:51:19 +0800",
       "lastCommitAt": "2026-12-05 15:29:14 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 164,
+        "content": 166,
         "system": 21,
         "translation": 101
       }
@@ -865,28 +865,28 @@
   "topContent": [
     {
       "login": "idlccp1984",
-      "commits": 484,
+      "commits": 485,
       "avatarUrl": "https://avatars.githubusercontent.com/u/271929436?v=4",
       "profileUrl": "https://github.com/idlccp1984",
       "firstCommitAt": "2026-04-03 15:37:37 +0800",
-      "lastCommitAt": "2026-11-27 09:57:57 +0800",
+      "lastCommitAt": "2026-12-06 00:58:16 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 479,
+        "content": 480,
         "system": 1,
         "translation": 0
       }
     },
     {
       "login": "tboydar",
-      "commits": 271,
+      "commits": 274,
       "avatarUrl": "https://avatars.githubusercontent.com/u/169805?v=4",
       "profileUrl": "https://github.com/tboydar",
       "firstCommitAt": "2026-03-23 22:51:19 +0800",
       "lastCommitAt": "2026-12-05 15:29:14 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 164,
+        "content": 166,
         "system": 21,
         "translation": 101
       }
@@ -937,16 +937,16 @@
   "topSystem": [
     {
       "login": "frank890417",
-      "commits": 11277,
+      "commits": 11322,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-12-06 03:04:30 +0800",
+      "lastCommitAt": "2026-12-07 02:37:47 +0800",
       "primaryArea": "system",
       "breakdown": {
         "content": 1866,
-        "system": 5774,
-        "translation": 2551
+        "system": 5807,
+        "translation": 2557
       }
     },
     {
@@ -1078,7 +1078,7 @@
       }
     }
   ],
-  "weeklyActive": 5,
+  "weeklyActive": 6,
   "monthlyActive": 7,
   "recentlyJoined": [
     {

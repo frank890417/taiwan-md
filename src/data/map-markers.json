@@ -6750,7 +6750,7 @@
     "region": "north",
     "link": "/people/%E7%B4%80%E6%94%BF",
     "lang": "zh-TW",
-    "desc": "紀政，1944 年生於新竹，人稱「飛躍的羚羊」。1968 年墨西哥奧運，她在 80 公尺跨欄以 10 秒 51 奪銅，是台灣第一位贏得奧運田徑獎牌的女性，生涯創下 10 項世界紀錄。退役後她在台灣推動路跑賽事，2024 年獲聘總統府國策顧問；年逾八旬的她仍為台灣正名奔走，主張以「台灣」之名出賽 2028 年洛杉磯奧運。",
+    "desc": "台灣田徑史上最傑出的女子選手，一九六八年墨西哥奧運在女子八十公尺跨欄以十秒五一奪銅，是台灣第一位贏得奧運田徑獎牌的女性，生涯共創下十項世界紀錄。退役後她以「讓更多台灣人跑起來」為志業推動路跑賽事，二〇二四年獲聘總統府國策顧問；年逾八旬仍奔走正名運動，主張以「台灣」之名出賽二〇二八年洛杉磯奧運。",
     "city": "新竹"
   },
   {
@@ -7102,7 +7102,7 @@
     "region": "central",
     "link": "/people/%E9%80%99%E7%BE%A4%E4%BA%BA",
     "lang": "zh-TW",
-    "desc": "這群人（TGOP）是展榮、展瑞、茵聲、木星、董仔、尼克、石頭七個人，多數是戲曲學院同學。2016 年用《超瞎翻唱》慶祝滿百萬追蹤，隔年成為台灣第一組破兩百萬訂閱的 YouTuber。2024 年 2 月停更那天，展榮先問媒體：有解散嗎？一間公司、每月兩支片、七個人一起拍，是他們紅起來的方式，也是最後放下的重量。",
+    "desc": "七個人組成的台灣網紅團體，多數是戲曲學院同學，二〇一一年上傳第一支短片，靠輪流扮演服務生、教官、牙醫的「經典語錄」系列走紅，二〇一七年成為台灣第一組破兩百萬訂閱的 YouTuber。每月十五號與三十號各交一支片、養二十名員工，紅起來的方式也是最後放下的重量；二〇二四年二月停更長片但沒有解散，舊長片剪成的 Shorts 仍固定上架。",
     "city": "台中"
   },
   {
@@ -7533,6 +7533,17 @@
     "lang": "zh-TW",
     "desc": "史上第一位被罷免的直轄市長，四年後當上立法院長。這是什麼樣的政治軌跡？",
     "city": "高雄"
+  },
+  {
+    "title": "顏睿軍：把會消氣的氣球留成雕塑",
+    "lat": 24.154368,
+    "lng": 120.673743,
+    "category": "people",
+    "region": "central",
+    "link": "/people/%E9%A1%8F%E7%9D%BF%E8%BB%8D",
+    "lang": "zh-TW",
+    "desc": "育幼院的孩子送他一顆寫滿名字的紅色大象氣球，一週後消了氣。臺中的氣球創作者顏睿軍四歲因語言治療接觸氣球，自學到 2024 年拿下 Qualatex 指定色賽「仙人掌綠」組冠軍。進陽明交大百川學程後，他花約 250 天實驗環氧樹脂塗佈與旋轉固化，2026 年取得中華民國發明專利，把一種注定會消氣的材料，做成留得住的雕塑。",
+    "city": "台中"
   },
   {
     "title": "寧願燒盡，不願鏽壞：馬偕與他深愛的福爾摩沙",
@@ -9614,14 +9625,14 @@
     "city": "台北"
   },
   {
-    "title": "النقاش حول تايوان والطاقة النووية: بعد 589 ملاحظة مراجعة لمحطة ماغاو، لا يوجد معيار محدد للإجماع الاجتماعي",
+    "title": "النقاش حول تايوان والطاقة النووية: بعد 589 ملاحظة مراجعة لمحطة ثالثة للطاقة النووية، لا يزال المجتمع يفتقر إلى معيار للإجماع",
     "lat": 22.001872,
     "lng": 120.751909,
     "category": "society",
     "region": "south",
     "link": "/society/taiwan-nuclear-debate",
     "lang": "zh-TW",
-    "desc": "في سبتمبر 2026، قدمت اللجنة الوطنية للأمن النووي 589 ملاحظة مراجعة وفقًا لإجراءات تجديد الترخيص بموجب قانون الرقابة على مرافق المفاعلات النووية، وذلك للموافقة على خطة إعادة تشغيل محطة ماغاو النووية التابعة لشركة تايبيه للطاقة الكهربائية. ومع ذلك، لم تحدد اللوائح القانونية ماهية الإجماع الاجتماعي فيما يتعلق بالشروط الثلاثة لإعادة التشغيل. وفي 28 نوفمبر، تم التصويت على القضية رقم 22 بالتزامن مع تسعة استفتاءات أخرى؛ حيث ذكرت مذكرة الحزب الكومنتانغ ضرورة تحويل ما يقرب من 80% من الرأي العام إلى سياسة، بينما قال الأمانة العامة للحزب التقدمي الديمقراطي إن الموافقة تعني إعادة التشغيل و\"القفز بسرعة كبيرة\"، في حين صرحت 34 مجموعة بأن الأمر لا ينبغي أن يُستخدم كتفويض سياسي لإعادة التشغيل.",
+    "desc": "في سبتمبر 2026، قدمت لجنة الأمان النووي 589 ملاحظة مراجعة لاعتماد خطة إعادة تشغيل المحطة النووية الثالثة التابعة لشركة تايبيه للطاقة الكهربائية. ضمن شروط إعادة التشغيل الثلاثة، لا تحدد اللوائح ما الذي يشكل إجماعاً مجتمعياً. في الاستفتاء رقم 22 الذي تم التصويت عليه في 28 نوفمبر، وأعلن عنه المركز المركزي للانتخابات في 4 ديسمبر، بلغت الأصوات المؤيدة حوالي 7.43 مليون صوت والأصوات المعارضة حوالي 4.56 مليون صوت؛ وقبل التصويت، حاول حزب الكومينتانغ تحويل ما يقرب من 80% من استطلاعات الرأي إلى سياسة، بينما قال الأمانة العامة للحزب الديمقراطي التقدمي إن إعادة التشغيل بمجرد الموافقة هي \"قفزة سريعة للغاية\"، وقالت 34 مجموعة إنها لا ينبغي اعتبار ذلك تفويضاً لإعادة التشغيل.",
     "city": "屏東"
   },
   {
@@ -9779,14 +9790,14 @@
     "city": "台北"
   },
   {
-    "title": "Miaoli: Der County, dessen Kehnhals die Staatsverschuldung verdoppelte",
+    "title": "Landkreis Miaoli: Ein Land der Hakka-Resilienz, der in acht Jahren einen Bürgermeister wählte, der die Verschuldung des Haushalts verdoppelte",
     "lat": 24.55523,
     "lng": 120.819336,
     "category": "geography",
     "region": "central",
     "link": "/geography/miaoli-county",
     "lang": "zh-TW",
-    "desc": "Die Kampferbäume in Miaoli machten 95 % des gesamten Taiwan und Sanmi begann mit der Holzschnitzerei aus getrockneten Kampferstümpfen. Im Jahr 2002 wurde das erste Kirschblütenfest in Gongguan Beihe abgehalten. Als Liu Chenghong im Jahr 2008 ein Amt übernahm, das Schulden von 202 Milliarden hatte, belief sich der Kontostand bei seinem Rücktritt im Jahr 2014 auf 67,6 Milliarden. Zwischenzeitlich gab es Vorfälle wie Zhu Fengmin, die Pestizide trank, Zhang Yaofang, die Zwangsräumung und das Hakka Yuanlou, das zu einem Mückenhaus für 120 Millionen umgebaut wurde. Heute leben 530.000 Menschen in diesem County mit dem zweithöchsten Anteil von 62,5 % der Hakka auf Taiwan.",
+    "desc": "Während der japanischen Kolonialzeit stammten 95 % der Kampferproduktion Taiwans aus Miaoli. In Sanyi begann die Holzschnitzkunst mit den Baumstümpfen, die nach der Kampferdestillation übrig blieben; 1958 brachten drei Bewohner des Landkreises Dahu Erdbeerpflanzen aus Luzhou mit; im Jahr 2002 fand im Dorf Beihe in Gongguan das erste Paulownia-Festival statt. Im Jahr 2008 übernahm Liu Cheng-hung einen Landkreis mit einer Verschuldung von etwa NT$ 20,2 Milliarden; bei seinem Ausscheiden im Jahr 2014 belief sich der Buchwert auf NT$ 67,6 Milliarden. Dazwischen liegen der Suizid der 73-jährigen Zhu Feng-min durch Pestizide, die Abrissarbeiten an der Chang-Apotheke und das Schicksal des Hakka-Rundbaus (Kakka Yuanlou), dessen Wert von NT$ 120 Millionen zu einem „Mückenmuseum“ schrumpfte. Heute leben hier 530.000 Menschen in einem Landkreis mit einem Hakka-Anteil von 62,5 %, der zweithöchsten Quote in ganz Taiwan – zwei Identitäten existieren hier gleichzeitig.",
     "city": "苗栗"
   },
   {
@@ -10362,14 +10373,14 @@
     "city": "台北"
   },
   {
-    "title": "Taiwan's Street Trees: A Road Named After a Tree, and a Century-Long Unfinished Decision",
+    "title": "Taiwan's Street Trees: A Road Named After Trees and a Century of Unfinished Decisions",
     "lat": 25.03504,
     "lng": 121.557432,
     "category": "lifestyle",
     "region": "north",
     "link": "/en/lifestyle/taiwan-street-trees",
     "lang": "en",
-    "desc": "At No. 292, Section 2, Qiasong Road, Changhua City, the house number is named after an old Qiasong tree whose age is debated — the road was adapted to the tree, not the tree to the road. From Yasusada Tashiro''s tree-planting theory in 1898, to the widespread planting of blackboard trees in the 1980s, to over six thousand people petitioning in 2026 to ban heading-back pruning, each generation of Taiwanese has made decisions about the trees on the street. Yet that pruning guideline stating \"strictly prohibited\" remains merely \"for reference and use by various agencies\" to this day.",
+    "desc": "The fate of a street tree was half-decided the day it was planted into a pit two meters deep and 1.2 meters wide. From Tashiro Sadayasu''s tree-planting theory in 1898, to the Blackboard Trees labeled as \"political trees\" in the 1980s, and to the more than 6,500 people signing a petition in 2026 to ban topping (pollarding), every generation of Taiwanese people has made decisions on behalf of the trees on their streets. However, the guidelines stating \"strictly prohibited\" remain merely for reference by various agencies today, and Taipei''s street tree population has only increased by about a thousand over thirty-six years.",
     "city": "台北"
   },
   {
@@ -10879,14 +10890,14 @@
     "city": "桃園"
   },
   {
-    "title": "Los árboles de alineación de Taiwán: una calle que lleva el nombre de un árbol y una decisión de cien años sin resolver",
+    "title": "Árboles de alineación en Taiwán: una calle nombrada por árboles y una decisión inconclusa tras cien años",
     "lat": 25.039931,
     "lng": 121.572257,
     "category": "lifestyle",
     "region": "north",
     "link": "/lifestyle/taiwan-street-trees",
     "lang": "zh-TW",
-    "desc": "El n.º 292 de la Sección 2 de la Calle Qiedong, en la ciudad de Changhua, toma su número de un viejo árbol de catalpa cuya edad es motivo de debate: la calle se adaptó al árbol, no el árbol a la calle. Desde la teoría de plantación de Tashiro Ando en 1898, la plantación masiva de alstonia (árbol de la pizarra) en los años 80, hasta la petición de más de seis mil personas en 2026 exigiendo la prohibición de la poda de decapitación (desmoche), cada generación de taiwaneses ha tomado decisiones sobre los árboles de sus calles. Sin embargo, esa guía de poda que establece «prohibición total», hasta hoy sigue siendo solo «para referencia y uso de las distintas agencias».",
+    "desc": "El destino de un árbol de alineación se decidió en gran parte el día que fue plantado en ese hoyo de dos metros de profundidad y uno punto dos metros de ancho. Desde la teoría de plantación de Tashiro Yasusada en 1898, pasando por los árboles de pizarra apodados «árboles políticos» en la década de 1980, hasta la petición firmada por más de 6,500 personas en 2026 para prohibir la poda drástica, cada generación de taiwaneses ha tomado decisiones por los árboles de las calles. Sin embargo, la directriz que indica «prohibición total» sigue siendo hoy solo una referencia para las distintas autoridades, y en treinta y seis años, los árboles de alineación de Taipéi solo han aumentado en poco más de mil ejemplares.",
     "city": "台北"
   },
   {
@@ -11407,14 +11418,14 @@
     "city": "台北"
   },
   {
-    "title": "Les arbres d'alignement de Taïwan : un chemin nommé d'après un arbre, et une décision restée inachevée depuis cent ans",
+    "title": "Les arbres d'alignement à Taïwan : une route nommée par les arbres et une décision inachevée depuis un siècle",
     "lat": 25.032516,
     "lng": 121.559937,
     "category": "lifestyle",
     "region": "north",
     "link": "/lifestyle/taiwan-street-trees",
     "lang": "zh-TW",
-    "desc": "Au numéro 292, segment 2, rue Qiujin, Changhua, la plaque porte le nom d'un vieux citronnier dont l'âge fait l'objet de débats — la route suit l'arbre, et non l'arbre la route. Des théories de plantation de Taniyama Sadayoshi en 1898, aux plantations abrues des années 1980, jusqu'aux plus de six mille signatures recueillies en 2026 pour interiter la taille en tête de mort, chaque génération de Taïwanais a pris des décisions concernant les arbres des rues. Pourtant, le guide de taille indiquant « interdit formellement » n'est encore qu'« à titre de référence pour les autorités ».",
+    "desc": "Le destin d'un arbre d'alignement a été scellé à moitié le jour où il fut planté dans ce trou de deux mètres de profondeur et un mètre vingt de large. De la théorie de plantation de Tashiro Adasune en 1898, aux arbres noirs surnommés « arbres politiques » dans les années 1980, jusqu'aux plus de 6 500 personnes ayant signé une pétition en 2026 pour exiger l'interdiction de la taille drastique, chaque génération de Taïwanais a pris des décisions pour les arbres de la rue. Pourtant, la directive stipulant une « interdiction stricte » ne reste à ce jour qu'une simple référence pour les autorités, et en trente-six ans, le nombre d'arbres d'alignement à Taipei n'a augmenté que d'environ mille spécimens.",
     "city": "台北"
   },
   {
@@ -11616,17 +11627,6 @@
     "city": "桃園"
   },
   {
-    "title": "ताइवान VTuber: V-स्किन से परे, वर्चुअल आइडल को हक़ीक़त में कौन लाता है?",
-    "lat": 22.628798,
-    "lng": 120.294283,
-    "category": "culture",
-    "region": "south",
-    "link": "/culture/taiwan-vtuber",
-    "lang": "zh-TW",
-    "desc": "2017 में Yahoo TV ने हूनी को लॉन्च किया; ताइवान का VTuber उद्योग कॉर्पोरेट प्रयोग से बढ़कर 2025 तक 3,000 से ज़्यादा डेब्यू तक पहुँचा। इसने काऊशुंग की मिस लिन को बिना चेहरा दिखाए राजनीतिक लाइवस्ट्रीम का मौक़ा दिया, नान-ई और पब्लिक टेलीविज़न को किरदार से शिक्षा व सार्वजनिक कॉन्टेंट तक ले गया; साथ ही, स्थानीय निर्माता अब भी जापान की परिपक्व VTuber इंडस्ट्री और ताइवानी दर्शकों के बीच राह खोज रहे हैं।",
-    "city": "高雄"
-  },
-  {
     "title": "तुलुको जनजाति: 2004 में अपना नाम वापस पाया, लेकिन तीन सौ पुराने कबीलों को अभी भी वापस जाना है",
     "lat": 24.162513,
     "lng": 121.626694,
@@ -11660,14 +11660,14 @@
     "city": "台中"
   },
   {
-    "title": "चालान: 1951 की वह पर्ची जिसने पूरी जनता को टैक्स इंस्पेक्टर बना दिया",
+    "title": "इनवॉइस: 1951 का वह कागज़ जिसने पूरे देश को टैक्स निरीक्षक बना दिया",
     "lat": 25.034317,
     "lng": 121.560803,
     "category": "economy",
     "region": "north",
     "link": "/economy/taiwan-uniform-invoice",
     "lang": "zh-TW",
-    "desc": "1951 में, 38 वर्षीय वित्त निदेशक रेन शिएन-छुन ने रसीदों पर लॉटरी नंबर छपवाए, जिससे उपभोक्ताओं का लालच दुकानों की बिक्री-घोषणा पर निगरानी रखने लगा—और एक साल में व्यवसाय कर राजस्व पचहत्तर प्रतिशत बढ़ गया। सत्तर वर्ष बाद, यह व्यवस्था अपने आविष्कारक और उसे जन्म देने वाले सत्तावादी शासन दोनों से ज़्यादा जी चुकी है—जब तक 2024 के कोड-विवाद ने पहली बार यह सवाल नहीं उठाया: यह अब भी भरोसे लायक़ क्यों है?",
+    "desc": "हर दो महीने में एक बार होने वाली लॉटरी, जिसमें अंतिम तीन अंक मिलने पर NT$200 मिलते हैं; यह कागज़ एक रसीद, एक लॉटरी टिकट और देश के लिए एक रिपोर्ट भी है। 1950 के अंत में वित्त विभाग के प्रमुख रेन सिएन-चुन ने दो विधियों का मसौदा तैयार किया, जो 1951 के नए साल से लागू हुईं। इसने उपभोक्ताओं को पुरस्कार जीतने के लिए दुकानदारों से इनवॉइस मांगने के लिए प्रेरित किया, जिससे एक वर्ष में व्यावसायिक कर राजस्व में 75% की वृद्धि हुई; 1986 में जब व्यावसायिक कर को मूल्यवर्धित कर (VAT) में बदल दिया गया, तो यह उद्यमों के बीच लेनदेन श्रृंखला के सत्यापन का प्रमाण बन गया। इसके डिजाइनर को 1955 में 'आतंकवादियों की सूचना न देने' के आरोप में जेल हुई थी, और 2019 में ही उनकी सजा रद्द की गई। यह प्रणाली पिछले 75 वर्षों से निरंतर जारी है, जब तक कि 2024 में डिजिटल पॉइंट संग्रह प्रणाली द्वारा पुरस्कार जीतने की दर को कृत्रिम रूप से बढ़ाने का मामला सामने नहीं आया।",
     "city": "台北"
   },
   {
@@ -12045,6 +12045,17 @@
     "city": "苗栗"
   },
   {
+    "title": "ताइवान का जलवायु संकट और नेट-जीरो परिवर्तन: जिस दिन तीसरे परमाणु संयंत्र पर जनमत संग्रह विफल हुआ, भौतिक सीमाओं के विकल्प की शुरुआत हुई",
+    "lat": 24.747012,
+    "lng": 121.75219,
+    "category": "nature",
+    "region": "north",
+    "link": "/nature/taiwan-climate-change-net-zero-transition",
+    "lang": "zh-TW",
+    "desc": "23 अगस्त, 2025 को तीसरे परमाणु संयंत्र के जीवन विस्तार पर जनमत संग्रह: 4.34 मिलियन सहमति वोट, 74% समर्थन, लेकिन 29.53% मतदान दर के साथ आवश्यक सीमा पार नहीं कर सका; अगले दिन लाई चिंग-ते ने 'परमाणु सुरक्षा सुनिश्चित करना, परमाणु कचरे का समाधान, और सामाजिक सहमति' के तीन सिद्धांत प्रस्तुत किए। सात महीने बाद, ताइपे इलेक्ट्रिक पावर कॉर्पोरेशन (Taipower) ने परमाणु सुरक्षा समिति को विस्तार के लिए आवेदन भेजा, जो 2028 में सबसे पहले पुनरारंभ हो सकता है। यह द्वीप, जो अपनी 98% ऊर्जा आयात पर निर्भर है, ने 2050 तक नेट-जीरो प्राप्त करने के लिए NT$3 ट्रिलियन खर्च करने का वादा किया है, लेकिन भूतापीय ऊर्जा 2030 के लक्ष्य से 27 गुना पीछे है, और लान्यू में 97,672 बैरल परमाणु कचरे के स्थानांतरण का वादा चार बार विफल हो चुका है, जबकि ताइवान का तापमान शताब्दी में 1.6°C बढ़ गया है। लोकतांत्रिक मतदान द्वारा किसी चीज़ को अस्वीकार करना और प्रशासनिक विभाग द्वारा उसी समय उसे आगे बढ़ाना यह दर्शाता है कि ऊर्जा का मुद्दा वास्तव में भौतिक सीमाओं का मुद्दा है।",
+    "city": "宜蘭"
+  },
+  {
     "title": "ताइवान का सफेद डॉल्फिन: कानूनी आवास मिलने के बावजूद, इसे वास्तव में सुरक्षित समुद्री क्षेत्र नहीं मिला",
     "lat": 24.140398,
     "lng": 120.677654,
@@ -12188,14 +12199,14 @@
     "city": "高雄"
   },
   {
-    "title": "राष्ट्रीय आवास और आवास न्याय: सरकार द्वारा बनाए गए सस्ते घर, अंततः किसकी संपत्ति की सीढ़ी को पोषित करते हैं",
+    "title": "सरकारी आवास और आवासीय न्याय: सरकार द्वारा बनाए गए सस्ते घर, अंततः किसके संपत्ति सीढ़ी का निर्माण करते हैं?",
     "lat": 25.025601,
     "lng": 121.559633,
     "category": "society",
     "region": "north",
     "link": "/society/public-housing-justice",
     "lang": "zh-TW",
-    "desc": "1985 में चेंगगोंग राष्ट्रीय आवास NT$670,000 प्रति पिंग पर भी नहीं बिका, बुजुर्ग गांव प्रमुख ने NT$400,000 डाउन पेमेंट जुटाकर खरीदा; चालीस साल बाद उसी पते की कीमत प्रति पिंग NT$1 मिलियन के करीब पहुंच गई। राष्ट्रीय आवास मूल रूप से \"लोगों को घर खरीदने लायक बनाने\" का साधन था, लेकिन इसमें कभी मूल्यवृद्धि वापसी का फाटक नहीं लगाया गया, सार्वजनिक सब्सिडी अंततः शुरुआती खरीदारों की निजी संपत्ति बन गई। 2026 में ताओयुआन ने वह फाटक वापस लगा दिया, जो राष्ट्रीय आवास के लिए माफी मांगने के बराबर है।",
+    "desc": "1985 में सफलता सरकारी आवास (Success Public Housing) की कीमत 67,000 NT$ प्रति त्सिंग थी और वह भी नहीं बिक पा रहा था, लेकिन चालीस साल बाद उसी पते पर औसत कीमत 1 मिलियन NT$ प्रति त्सिंग के करीब पहुँच गई है। 1975 में कानून बनाकर, सरकार ने कम आय वाले परिवारों को बेचने के लिए सरकारी आवास बनाए थे, जिसमें मूल रूप से खरीदार की पात्रता सुनिश्चित करने के लिए एक बंद चक्र (closed loop) प्रणाली थी। 2002 में संशोधन के बाद इसे समाप्त कर दिया गया और यह आधिकारिक तौर पर मुक्त बाजार में प्रवेश कर गया, जिससे सार्वजनिक सब्सिडी से होने वाला मूल्य लाभ पूरी तरह से शुरुआती खरीदारों का हो गया। 2015 में नियमों को रद्द कर दिया गया और केवल किराए पर देने वाले सामाजिक आवास की ओर रुख किया गया; मई 2026 में ताओयुआन में किफायती आवास (Affordable Housing) के लिए कानून पारित हुआ, जिसने पुनर्विक्रय मूल्य को मूल खरीद मूल्य से अधिक न होने देने का प्रतिबंध फिर से लागू कर दिया है, जबकि गृह मंत्रालय केवल किराए पर देने और बेचने नहीं की नीति पर लौटने का तर्क दे रहा है।",
     "city": "台北"
   },
   {
@@ -12749,14 +12760,14 @@
     "city": "高雄"
   },
   {
-    "title": "Perumahan Nasional dan Keadilan Hunian: Rumah Terjangkau yang Dibangun Pemerintah, Akhirnya Menjadi Eskalator Aset Bagi Siapa?",
+    "title": "Perumahan Rakyat dan Keadilan Hunian: Siapa yang Sebenarnya Mendapat Keuntungan dari Rumah Murah Pembangunan Pemerintah?",
     "lat": 25.033085,
     "lng": 121.564716,
     "category": "society",
     "region": "north",
     "link": "/society/public-housing-justice",
     "lang": "zh-TW",
-    "desc": "Pada tahun 1985, perumahan nasional Chenggong dijual NT$67,000 per ping namun tak ada pembeli; seorang ketua RT tua mengumpulkan NT$400,000 sebagai uang muka untuk membelinya; empat puluh tahun kemudian alamat yang sama mendekati NT$1,000,000 per ping. Perumahan nasional seharusnya adalah alat untuk 'membantu rakyat mampu membeli rumah', tetapi tidak pernah dilengkapi gerbang pemulihan nilai tambah, sehingga subsidi publik akhirnya menjadi aset pribadi pembeli awal. Pada 2026, Taoyuan memasang kembali gerbang tersebut, setara dengan mengakui kesalahan perumahan nasional.",
+    "desc": "Pada tahun 1985, perumahan rakyat (Guozhai) di Chenggong masih belum laku dengan harga NT$67.000 per ping, namun empat puluh tahun kemudian, harga rata-rata untuk alamat yang sama mendekati NT$1 juta per ping. Peraturan tahun 1975 menetapkan bahwa pemerintah membangun perumahan rakyat untuk dijual kepada keluarga berpenghasilan rendah, yang awalnya memiliki sistem tertutup di mana pembeli harus memenuhi kualifikasi tertentu. Setelah amandemen hukum pada tahun 2002 menghapus aturan tersebut, perumahan ini resmi memasuki pasar bebas, sehingga peningkatan nilai yang dihasilkan dari subsidi publik sepenuhnya dinikmati oleh pembeli awal. Pada tahun 2015, peraturan tersebut dihapus dan diganti dengan model perumahan sosial yang hanya disewakan tanpa dijual; pada Mei 2026, rancangan undang-undang perumahan terjangkau di Taoyuan telah disetujui dalam pembacaan ketiga untuk memasang kembali batasan agar harga jual kembali tidak melebihi harga pembelian awal, sementara Kementerian Dalam Negeri berpendapat untuk kembali ke model hanya sewa tanpa jual.",
     "city": "台北"
   },
   {
@@ -12767,7 +12778,7 @@
     "region": "south",
     "link": "/society/taiwan-nuclear-debate",
     "lang": "zh-TW",
-    "desc": "Pada September 2026, Komisi Keamanan Nuklir mengajukan 589 opini peninjauan sesuai prosedur pembaruan lisensi Undang-Undang Pengendalian Fasilitas Reaktor Nuklir, guna menetapkan rencana pengoperasian kembali PLTN Ketiga oleh Taipower. Di antara tiga syarat untuk memulai kembali operasional, regulasi tidak merinci bagaimana konsensus sosial harus didefinisikan. Pada 28 November, Kasus ke-22 akan dipungut suaranya bersamaan dengan sembilan referendum lainnya; dalam dokumen alasannya, Partai Kuomintang menyatakan perlunya mengubah hampir 80% opini publik menjadi kebijakan, sementara Sekretaris Jenderal Fraksi Partai Progresif Demokratik mengatakan bahwa memulai kembali operasional segera setelah disetujui adalah hal yang 'terlalu terburu-buru', dan 34 kelompok menyatakan bahwa hal tersebut tidak boleh dijadikan mandat politik untuk pengoperasian kembali.",
+    "desc": "Pada September 2026, Komisi Keamanan Nuklir mengajukan 589 opini peninjauan untuk menyetujui rencana pengoperasian kembali PLTN Ketiga oleh Taipower. Di dalam tiga syarat pengaktifan kembali, regulasi tidak menetapkan apa yang dimaksud dengan konsensus sosial. Referendum Kasus ke-22 yang dilakukan pada pemungutan suara 28 November dan diumumkan oleh Komisi Pemilihan Umum pada 4 Desember, memperoleh sekitar 7,43 juta suara setuju dan sekitar 4,56 juta suara tidak setuju; sebelum pemungutan suara, KMT ingin mengubah hampir 80% hasil jajak pendapat menjadi kebijakan, sementara Sekretaris Jenderal Fraksi DPP mengatakan bahwa mengaktifkan kembali segera setelah disetujui adalah tindakan yang \"terlalu terburu-buru\", dan 34 kelompok menyatakan hal tersebut tidak boleh dijadikan mandat untuk pengaktifan kembali.",
     "city": "屏東"
   },
   {
@@ -13726,6 +13737,17 @@
     "lang": "ja",
     "desc": "台湾の文創園区は、華山1914文化創意産業園区、松山文創園区、駁二芸術特区に代表される旧建築の活用から始まりました。廃止された酒造や煙草工場などの工業施設をクリエイティブ産業の拠点へと転換し、都市再生と産業アップグレードの両立を実現しています。",
     "city": "高雄"
+  },
+  {
+    "title": "台湾花磚：日本の窯元カタログから注文されたレンガが、どうやって屋根の祝福になったか",
+    "lat": 23.483925,
+    "lng": 120.449602,
+    "category": "culture",
+    "region": "south",
+    "link": "/ja/culture/taiwan-flower-tiles",
+    "lang": "ja",
+    "desc": "台湾花磚は日本統治時代に日本から輸入された彩釉浮き彫り磁器タイルで、一般的に1915年から1935年にかけて流通し、戦時中に生産が停止したとされる。日本の窯元ではカタログ番号のついた量産品だったが、台湾では屋根の棟や外壁の高い位置に嵌め込まれ、一家の富貴と子孫繁栄を語る存在となった。壁を切り取って救出するのに4時間かかる作業から書き起こし、花磚がどう伝来し、なぜ消え、嘉義の台湾花磚博物館の人々がそれを救い戻すために払った代償と議論を描く。",
+    "city": "嘉義"
   },
   {
     "title": "台湾の葬送文化と生死観",
@@ -16633,14 +16655,14 @@
   },
   {
     "title": "林爽文事件：清帝国はいかにして台湾統治を学び直したか",
-    "lat": 24.085356,
-    "lng": 120.542837,
+    "lat": 25.105751,
+    "lng": 121.552027,
     "category": "history",
-    "region": "central",
+    "region": "north",
     "link": "/ja/history/lin-shuang-wen-rebellion",
     "lang": "ja",
     "desc": "1786 年末に中部で勃発した林爽文事件は、清廷が「平定」と呼んだ一民変にとどまらず、帝国に台湾の港口、屯丁、築城政策を変更させた。",
-    "city": "彰化"
+    "city": "台北"
   },
   {
     "title": "森山松之助：三つの州庁舎と一つの裁判所で、台湾に官方の顔を描く",
@@ -17677,14 +17699,14 @@
     "city": "屏東"
   },
   {
-    "title": "小虎隊：買ってきた旋律に、自分たちの青春を重ねる",
+    "title": "小虎隊：買ってきたメロディーに、自分たちの青春を重ねて",
     "lat": 22.630025,
     "lng": 120.307817,
     "category": "music",
     "region": "south",
     "link": "/ja/music/little-tigers-taiwan-boy-band",
     "lang": "ja",
-    "desc": "1988年に華視（台湾のテレビ局）で選抜された3人の男性グループ。日本の少年隊を模倣し、日本歌を翻唱したアイドルグループとして登場しました。彼らは五日間で20万枚を売り上げ、台北から高雄までファンに追われ、1991年には海峡を渡りました。部品のほとんどは輸入品でしたが、台湾ではこの世代が最も強固な青春記憶と認識されています。しかし、最も人気があった3人のメンバーは後にすべて海峡を渡ってしまいました。",
+    "desc": "1988年7月、華視のオーディション番組『青春大対抗』で、女子グループ「小貓隊」の伴唱・伴舞として3人の男性が選ばれ、設計されたアイドルグループが結成されました。モデルは日本の少年隊をベンチマークとし、最大のヒット曲「青蘋果樂園」は少年隊の原曲版権を購入して中国語詞を付けたものです。1989年のデビューアルバムは5日間で約20万枚を売り上げ、ファンは台北から高雄まで追いかけ、1991年には青春を海峡の向こうへと歌い届けました。パーツはほぼすべて輸入品でしたが、台湾はそれを一世代で最も確固たる青春の記憶へと代謝させました。",
     "city": "高雄"
   },
   {
@@ -17930,14 +17952,14 @@
     "city": "高雄"
   },
   {
-    "title": "氷河の残影の微笑み：台湾サンショウウオの百年の身世と科学技術による守護の道",
+    "title": "氷河期の遺産が微笑む：台湾サンショウウオの百年の歩みとテクノロジーによる守護の道",
     "lat": 23.506235,
     "lng": 120.700213,
     "category": "nature",
     "region": "south",
     "link": "/ja/nature/formosan-salamander",
     "lang": "ja",
-    "desc": "台湾の高山深くに、五種の固有種サンショウウオがひっそりと氷河期の記憶を担っています。彼らは高山生態系の指標生物であり、百年にわたって科学者たちが絶えず探索し、正名し、さらには命を捧げてきた物語でもあります。2025年の人工孵化技術の突破は、これらの「微笑む高山の精霊」に新たな希望をもたらしました。",
+    "desc": "1919年、日本の学者である楚南仁博氏が阿里山で未だ見ぬ両生類を採集しました。台湾には5種の固有種サンショウウオが存在し、彼らは標高2000メートル以上の渓流の源流に生息しており、世界におけるサンショウウオ属（Hynobius）の最南端の分布域となっています。2016年、頼俊祥博士は奇萊北峰での調査中に崖から転落し殉職しました。2023年からは、台湾大学の朱有田教授チームが台湾大哥大と協力して人工孵化に取り組んでおり、観霧サンショウウオの孵化率は95%に達しています。2025年1月、雪霸国家公園管理処の発表により、そのうち2種の身元が百年にわたり誤認されていたことが明らかになりました。",
     "city": "嘉義"
   },
   {
@@ -18249,14 +18271,14 @@
     "city": "新北"
   },
   {
-    "title": "台湾の歩道文化と公民守護",
+    "title": "台湾のトレイル文化と市民による守護",
     "lat": 25.033356,
     "lng": 121.570194,
     "category": "nature",
     "region": "north",
     "link": "/ja/nature/trail-culture-and-civic-stewardship",
     "lang": "ja",
-    "desc": "千里歩道協会からiTrailプラットフォームまで：台湾独自の歩道守護文化と公民科学の精神を探る",
+    "desc": "2002年、林宗弘と徐銘謙が「石階再見」を発起し、山仲間に各地で破壊されたトレイルの工事写真を送ってもらいました。2006年には黄武雄、小野、徐仁修が千里トレイル運動を発起し、2012年には協会が「天然トレイル零損失、コンクリートトレイル零成長」を提唱しました。2024年6月に発足した iTrail 台湾トレイル守護ネットは、2026年10月までに2702件の報告を集積しました。協会ボランティアが双北（台北・新北）の郊外山岳トレイルの舗装状況を調査し、2014年に台北市のコンクリートトレイル比率がほぼ75%であることを公表、10年後の再調査では47%まで低下しましたが、双北のコンクリート舗装は依然として正味で約22キロメートル増加しています。",
     "city": "台北"
   },
   {
@@ -18414,14 +18436,14 @@
     "city": "花蓮"
   },
   {
-    "title": "張忠仁と張忠義：体が分かれた後、人生は始まったばかり",
+    "title": "張忠仁と張忠義：体が分かれた後、人生はまだ始まったばかりです",
     "lat": 22.629391,
     "lng": 120.307924,
     "category": "people",
     "region": "south",
     "link": "/ja/people/chang-chung-jen-chung-i-twins",
     "lang": "ja",
-    "desc": "1979年、台湾大学病院の36名からなる多科チームが12時間に及ぶ手術を行い、1976年に高雄で生まれ、骨盤と第三の足を共有していた張忠仁・張忠義の両兄弟を分離させ、アジア初の三肢坐骨結合分離双生児の成功記録を打ち立てました。しかし、手術は物語の終止符ではありませんでした。その後の病痛、義足、リハビリ、仕事、家庭、そしてメディアの注視を経て、二人は40年という歳月の中で、少しずつ自分自身の人生を築いてきました。これはまた、台湾が医療の突破口と個人の自律との距離について、改めて考え直すきっかけとなりました。",
+    "desc": "1976年12月23日、高雄市前鎮区の分娩室で、助産師はまず一人の赤ちゃんの頭と三本の脚を見て、最後にもう一人の子供の体と頭を見ました。3年後、台湾大学病院は36人の多科チームが交代で12時間かけて、アジア初となる三肢坐骨連体の男児の分離手術を成功させました。しかし手術は終わりではありません：その後の病気や痛み、義肢、リハビリ、仕事、家族、メディアの注目の中で、二人の兄弟は40年の歳月をかけてそれぞれの人生をゆっくりと築き上げ、台湾社会に医療のブレイクスルーと個人の自立の距離を改めて考えさせました。",
     "city": "高雄"
   },
   {
@@ -18645,14 +18667,14 @@
     "city": "台北"
   },
   {
-    "title": "紀政：10項の世界記録を樹立、50年後も台湾の正名のために走り続ける",
+    "title": "紀政：10個世界記録を樹立、50年経っても台湾の名を世に知らしめるために走り続ける",
     "lat": 24.801099,
     "lng": 120.970982,
     "category": "people",
     "region": "north",
     "link": "/ja/people/chi-cheng-flying-antelope",
     "lang": "ja",
-    "desc": "紀政は1944年、新竹生まれ。「飛躍するガゼル」と呼ばれた。1968年メキシコオリンピックで、女子80メートルハードルにおいて10秒51で銅メダルを獲得し、台湾人女性として初めてオリンピック陸上競技でメダルを獲得した。生涯で10項目の世界記録を樹立。引退後は台湾でロードレース大会の推進に努め、2024年には総統府国策顧問に就任。80歳を超えた今も台湾の正名のために奔走し、2028年ロサンゼルスオリンピックへ「台湾」の名で出場することを主張している。",
+    "desc": "台湾の陸上競技史上、最も傑出した女子選手です。1968年のメキシコオリンピックでは女子80メートルハードルで10秒51の記録で銅メダルを獲得しました。これは台湾の女性として初めて獲得したオリンピック陸上競技のメダルであり、そのキャリアの中で計10個の世界記録を樹立しました。引退後は「より多くの台湾人に走ってもらうこと」を志し、ロードレースの普及に尽力してきました。2024年には総統府の国策顧問に任命されました。80歳を超えた今もなお、2028年のロサンゼルスオリンピックに「台湾」の名で出場することを主張し、正名運動のために奔走しています。",
     "city": "新竹"
   },
   {
@@ -18953,14 +18975,14 @@
     "city": "高雄"
   },
   {
-    "title": "呱吉：「里長選」企画から「上班不要看」終了まで、政治実験が残したもの",
+    "title": "グアジ（呱吉）： 「里長選挙」企画から「上班不要看」の活動停止まで、政治実験が残したもの",
     "lat": 25.027856,
     "lng": 121.559962,
     "category": "people",
     "region": "north",
     "link": "/ja/people/froggy-chiu",
     "lang": "ja",
-    "desc": "呱吉は、本来リアリティ番組として撮る予定だった「里長選」企画を、ネットから議会へと踏み込む「民主開箱」へと推し進めた。彼の物語はネット有名人の参政だけでなく、個人の魅力がいかに公共的コミュニケーションへと変わるか、そして一つのコンテンツチームが流量・政治的表明・組織コストの間でいかに消耗していくかについても語っている。",
+    "desc": "リアリティショーとして企画された里長選挙を、ネットから議会へと繋がる民主主義の「開封動画」へと昇華させたグアジ。彼の物語は、インフルエンサーの政界進出だけでなく、個人の魅力がいかに公共コミュニケーションへと変わり、コンテンツチームがトラフィック、政治的表明、組織コストの間でいかに消耗していくかを描いている。",
     "city": "台北"
   },
   {
@@ -19598,7 +19620,7 @@
     "region": "north",
     "link": "/ja/people/lin-liang-childrens-literature",
     "lang": "ja",
-    "desc": "台湾の児童文学作家。1946年、一箱の本を抱えて廈門から船で基隆に上陸し、1948年に創刊間もない『国語日報』の児童版編集者として入社、以来73年にわたり執筆を続けた。「浅い言葉の芸術」を提唱し、子どもは完全な読者として扱われるべきだと主張。「絵を見て話す」コラムを1951年から95歳で亡くなる直前の週まで書き続け、約6000篇を積み重ねた。エッセイ集『小太陽』は130刷以上の重版を数え、2012年に国家文芸賞を受賞、2018年には台湾児童文学史上最年長の受賞者となった。",
+    "desc": "1946年、一箱の本を抱えて廈門から船で基隆に上陸した青年が、1948年に創刊されたばかりの『国語日報』で児童版編集者となり、以来73年にわたり執筆を続けた。彼は「浅語の芸術」を提唱し、子どもたちが完全な読者として扱われるべきだと主張。「看図説話」コラムを1951年から95歳で逝去する直前の週まで書き続け、約6000篇を積み重ねた。エッセイ集『小太陽』は130刷以上の重版を重ね、2012年に国家文芸賞を受賞、2018年には台湾児童文学史上最年長の受賞者となった。",
     "city": "台北"
   },
   {
@@ -19855,14 +19877,14 @@
     "city": "台北"
   },
   {
-    "title": "阿神：11年間の毎日投稿の後、「永久停止更新」なのになぜ新作があるのか",
+    "title": "阿神：11年間の毎日投稿の後、「永久停止更新」のはずがなぜ新作があるのか",
     "lat": 23.572047,
     "lng": 119.560831,
     "category": "people",
     "region": "islands",
     "link": "/ja/people/red-shin-minecraft-youtuber",
     "lang": "ja",
-    "desc": "チャンネルを開設して10年以上、自ら語るところでは11年間毎日投稿を欠かさなかったゲーム実況クリエイターが、2021年に毎日投稿をやめ、YouTubeを本業から離れて気ままな投稿スタイルに変え、2023年にはメインチャンネルの永久的な更新停止を宣言し、ライブ配信と馬田と共同制作する「搞神馬」のみを残した。3年後、メインチャンネルにMinecraftのコラボ長編動画が再び現れ、チャンネル概要には「退職したから気分で動画を作る」と書かれている。「退職」の二文字を撤回したのは、視聴者がかつて握っていた「決まった次の回」の日常だ。",
+    "desc": "11年間、毎日投稿を一度も途切れさせなかった台湾のゲーム実況クリエイターが自ら語る。2009年にチャンネルを開設し、2021年に毎日投稿をやめ、YouTubeを本業から降りて気ままな投稿スタイルに変えた。2023年にはメインチャンネルを10月15日から永久に更新停止すると発表し、配信と馬田と共同制作する「搞神馬」のみを残した。3年後、メインチャンネルにMinecraftのコラボ長編動画が再び現れ、チャンネル概要には依然として「引退したから好きなときだけ動画を作る」と書かれている。撤回されたのは創作そのものではなく、視聴者がかつて握っていた「次の回の決まった日」だ。",
     "city": "澎湖"
   },
   {
@@ -19899,14 +19921,14 @@
     "city": "台北"
   },
   {
-    "title": "邵友濂：劉銘伝の光の後にいた守成者と、台北省会を真に定着させた人物",
+    "title": "邵友濂：劉銘傳の光環の後の守成者、そして台北省会の真の定着",
     "lat": 25.040493,
     "lng": 121.559472,
     "category": "people",
     "region": "north",
     "link": "/ja/people/shao-you-lian",
     "lang": "ja",
-    "desc": "彼は歴史に「新政を終わらせた」罪人として記されるべき人物なのでしょうか。それとも、清代台湾で最も現実的な財政の番人だったのでしょうか。劉銘伝の大規模建設の後を受け、邵友濂は極度に逼迫した財政のなかで台北から新竹までの鉄道を完成させ、台湾の省会を正式に台北へ定着させました。そして後世に、守成とは退歩なのか、それとも現実により即した別種の統治なのかという、解きにくい問いを残しました。",
+    "desc": "彼は歴史によって「新政を終結させた」罪人と烙印を押されたのか、それとも清代台湾で最も実務的な財政の門番だったのか。劉銘傳の大規模土木事業の後に就任し、極めて逼迫した財政の中で台北から新竹までの鉄道を完成させ、台湾省会を正式に台北に定着させた。そして後世に難解な議論を残した：守成とは果たして後退なのか、それとも現実により沿ったもう一つの統治なのか。",
     "city": "台北"
   },
   {
@@ -20086,14 +20108,14 @@
     "city": "金門"
   },
   {
-    "title": "這群人：7人のメンバーが13年間一度も脱退せず、更新停止はしたものの解散はしていない",
+    "title": "這群人：7人のメンバーが13年間解散せず、更新停止後も活動を継続",
     "lat": 24.155344,
     "lng": 120.674098,
     "category": "people",
     "region": "central",
     "link": "/ja/people/tgop",
     "lang": "ja",
-    "desc": "這群人（TGOP）は、展榮、展瑞、茵聲、木星、董仔、尼克、石頭の7人で構成されており、その多くは演劇学院の同級生です。2016年に『超瞎翻唱』でチャンネル登録者数100万人を達成し、翌年には台湾で初めて登録者数200万人を突破したYouTuberグループとなりました。2024年2月の更新停止の日、展榮はメディアに対し「解散するのですか？」と問いかけました。一つの会社、月に2本の動画、7人で一緒に撮影すること。それが彼らが有名になった方法であり、最後に手放すこととなった重みでもあります。",
+    "desc": "7人で構成される台湾のインフルエンサーグループ。メンバーの多くは演劇学院の同級生であり、2011年に最初のショート動画を投稿しました。店員、教官、歯科医などの「定番のセリフ」シリーズが人気を博し、2017年には台湾で初めてチャンネル登録者数200万人を突破したYouTuberグループとなりました。毎月15日と30日に各1本の動画を投稿し、20名の従業員を雇用してきましたが、その成功ゆえの責任も重くのしかかりました。2024年2月に長尺動画の更新は停止しましたが、グループは解散しておらず、過去の動画を編集したShorts動画は継続して公開されています。",
     "city": "台中"
   },
   {
@@ -20130,14 +20152,14 @@
     "city": "宜蘭"
   },
   {
-    "title": "蔡黒皮：捷運の駅名を背負って育った少年、台湾を26万人の登録者に詰め込む",
+    "title": "蔡黑皮：MRTの駅名と共に育った少年が、台湾を26万人の登録者に届けた物語",
     "lat": 25.176328,
     "lng": 121.445853,
     "category": "people",
     "region": "north",
     "link": "/ja/people/tsai-heipi",
     "lang": "ja",
-    "desc": "台湾の知識系YouTuberです。2002年生まれで、高校時代に交通テーマを扱う人がいないと感じて動画制作を始めました。最初の作品は台北捷運の豆知識です。彼は一人で資料収集、地図作成、台本、編集を担当し、「鉄道吧」シリーズで100本以上の交通建設動画を蓄積しました。2025年初めに9ヶ月間の休止を経て、チャンネル開設12周年に改名して復帰し、「台湾三六零」郷土シリーズを開始しました。同年、第26回金路奨特別貢献賞を受賞し、動画は高校地理の教科書にも採用されています。",
+    "desc": "2002年生まれの蔡覲安（ツァイ・ホンアン）は、高校時代に交通テーマのコンテンツがないと感じたことから動画制作を開始しました。最初の作品は台北MRTの豆知識でした。資料集め、地図作成、脚本、編集までを一人でこなすスタイルで、「鉄道バー」シリーズを通じて100本以上の交通インフラに関する動画を蓄積してきました。2025年初めに9ヶ月間の休止期間を経て、チャンネル開設12周年の節目に改名して復帰。「台湾360」郷土シリーズを展開し、烏坵（ウキウ）のような忘れ去られがちな場所にカメラを向け、同年、第26回金路奨特別貢献賞を受賞。彼の動画は高校の地理教科書にも採用されています。",
     "city": "新北"
   },
   {
@@ -20284,14 +20306,14 @@
     "city": "屏東"
   },
   {
-    "title": "呉明益：複眼で消え去った台湾を書き戻す",
+    "title": "呉明益：複眼で消えた台湾を書き戻す",
     "lat": 25.042241,
     "lng": 121.515797,
     "category": "people",
     "region": "north",
     "link": "/ja/people/wu-ming-yi",
     "lang": "ja",
-    "desc": "中華商場のアーケードと歩道橋の間で育った革靴店の末息子。29歳で『迷蝶誌』を執筆し自然文学への道を歩み始め、現在は東華大学華文系教授を務めています。彼は昆虫、自転車、消え去った商店街、そして太平洋のゴミの島を一つの複眼の中に描き出します。2011年の『天橋上的魔術師』では取り壊された中華商場を紙上に蘇らせ、2015年に出版された『自転車盗難記』の英訳版は2018年に国際ブッカー賞のロングリストにノミネートされました。これは同賞のロングリストに名を連ねた初めての台湾人作家です。",
+    "desc": "中華商場の靴屋の末息子として、29歳の時に『迷蝶誌』で自然書きを始め、成果が出なければ諦めると期限を設けた。現在は東華大学華文系教授として、昆虫、自転車、すでに取り壊された商場、太平洋ゴミベルトを同じ複眼に書き込む。『天橋の魔術師』で商場を紙の上に甦らせ、『単車失竊記』英訳版が2018年に国際ブッカー賞ロングリスト入りし、同賞ロングリスト入りした初の台湾作家となった。",
     "city": "台北"
   },
   {
@@ -20339,14 +20361,14 @@
     "city": "台東"
   },
   {
-    "title": "エドワード・ヤン：エンジニアの冷静な論理で、人の心の熱い孤独を描く",
+    "title": "楊徳昌：エンジニアとして最も冷徹な論理で、人々の心に最も熱い孤独を撮る",
     "lat": 25.039833,
     "lng": 121.568854,
     "category": "people",
     "region": "north",
     "link": "/ja/people/yang-dechang",
     "lang": "ja",
-    "desc": "アメリカで7年間潜水艦のソフトウェアエンジニアを務め、30代前半ですべてを捨てて台湾へ戻り映画を学んだ監督。代表作『牯嶺街少年殺人事件』や『一一（Yi Yi）』などを通じて台北の中産階級の迷いを解剖し、2000年には『一一』でカンヌ国際映画祭の監督賞を受賞、同賞を受賞した初の台湾人監督となりました。しかし、世界中で傑作と称えられるこの映画は、彼の没後17年間、台湾の映画館では上映されていませんでした。彼は最も冷静な手法を用いて、私たちが見過ごしてきた背中を描き出したのです。",
+    "desc": "シアトルで7年間、潜水艦操縦プログラムの仕事を捨て、台湾に戻って映画撮影を学んだ楊徳昌は、わずか7本半の劇映画しか完成させなかった。『牯嶺街少年殺人事件』は製作に5年を要し、『一一』で彼はカンヌ国際映画祭最優秀監督賞を受賞した初の台湾人監督となったが、生前17年間、台湾の映画館で上映されることはなかった。彼は13、4歳の張震を暗室に閉じ込め、怯えた表情を引き出し、また高密度の共同生活を通じて陳湘琪、陳以文ら一世代の映画人を育てた。2007年に亡くなる直前、彼は筆を握り未完成のアニメーションのスケッチを描き続け、旧友に託してから昏睡状態に陥った。",
     "city": "台北"
   },
   {
@@ -20647,14 +20669,14 @@
     "city": "台北"
   },
   {
-    "title": "ベンゾピレン食品安全事件：19日間の報告遅延、1,322店舗が最終的に計上される",
+    "title": "ベンゾピレン食の安全事件：把握から通報まで19日間、1,322店舗が最終的に集計対象に",
     "lat": 24.146922,
     "lng": 120.679321,
     "category": "society",
     "region": "central",
     "link": "/ja/society/benzopyrene-food-safety-incident",
     "lang": "ja",
-    "desc": "2026年7月、中聯油脂の大豆サラダ油の一批からベンゾピレンが基準値の4倍超過で検出され、1,322の下流店舗と複数の学校の給食が影響を受けました。中聯は6月11日に既に認識していたにもかかわらず、6月30日になってようやく主管機関に報告し、その19日間は法律上遅延と判断しにくいものです。食品安全法は「いつあなたに知らせるべきか」を事業者自身に決定させており、これが責任追及よりも修正が難しい問題なのです。",
+    "desc": "法定上限は2.0マイクログラムですが、中聯油脂の大豆サラダ油ロットからは8.1マイクログラムが検出され、約4倍の超過となりました。2026年7月、この読みづらい化学用語「ベンゾピレン」は、国民がレシートをチェックするきっかけとなり、1,322件の下流店舗に対してまず商品の取り下げが求められました。食品安全法では、業者が危害を発見した際は「直ちに」通報すべきとされていますが、「発見」の定義がありませんでした。中聯油脂は6月11日に把握しながら、通報したのは6月30日であり、この19日間を法律で遅延と判断するのは困難でした。その1ヶ月後、法改正案によって「24時間以内」という規定が盛り込まれました。",
     "city": "台中"
   },
   {
@@ -20933,14 +20955,14 @@
     "city": "新北"
   },
   {
-    "title": "毒ジャガイモ：200 ppmの外側にある、30 ppmと14日間と、15年ぶんの食品安全の傷跡",
+    "title": "毒ジャガイモ：200 ppm 以外にも、30 ppm、14 日間、そして 15 年の食品安全の傷跡",
     "lat": 22.682438,
     "lng": 120.491967,
     "category": "society",
     "region": "south",
     "link": "/ja/society/poisoned-potato-cognitive-warfare-taiwan",
     "lang": "ja",
-    "desc": "2026年4月29日、中国国務院台湾事務弁公室の報道官・陳斌華が「毒ジャガイモ」という言葉で頼清徳政権を「またしても国民の健康をアメリカへの媚びの手土産にした」と批判した。だが争点の芯は三層にまたがっている。発芽抑制剤CIPCの残留基準がEU 0.2に対し台湾30 ppmという150倍の落差、国境で実勤85人がどうやって3億個を「一個ずつ検査」するのか、そして2011年の可塑剤事件から積み上がった15年ぶんの食品安全の傷跡——この物語が踏み抜いたのは、その地盤である。",
+    "desc": "2026年1月16日にMOUを締結し、2月13日に署名を完了した台米対等貿易協定は、米国産加工用ジャガイモの少量の発芽を一粒ずつ除去すること、ソラニン（龍葵鹼）が200 ppm未満なら合格とすることを定めた。4月29日、国台弁報道官の陳斌華氏が「毒ジャガイモ」「投名状」と批判し、陸委会、衛福部、行政院が同日反論した。争議は三層にわたる：発芽抑制剤CIPCの残留基準が台湾30 ppm対EU 0.01 ppm、国境での85人の実務担当者が年間3億個の輸入をどう検査するか、そして2011年の可塑剤（塑化劑）事件以来蓄積された15年間の食品安全の傷跡。",
     "city": "屏東"
   },
   {
@@ -21802,14 +21824,14 @@
     "city": "台北"
   },
   {
-    "title": "半導体産業：RCAからの技術移転から窒化ガリウム、量子パッケージングに至る50年の材料革命",
+    "title": "半導体産業：RCA技術移転から窒化ガリウムと量子パッケージングへの50年間の材料革命",
     "lat": 24.798965,
     "lng": 120.971443,
     "category": "technology",
     "region": "north",
     "link": "/ja/technology/taiwan-semiconductor-industry",
     "lang": "ja",
-    "desc": "台湾の「護国神山」はファウンドリとして世界の先端プロセスを制していますが、急速充電器の窒化ガリウム、AIチップ下のCoWoS、量子ビット上の希釈冷凍機など、次の50年の材料科学の戦場は幕を開けたばかりです。",
+    "desc": "1973年、工業技術研究院が450万米ドルを投じて米国RCAから集積回路技術を購入し、19人のエンジニアを米国へ派遣して研修を受けさせた。この学費が台湾半導体王国の第一の基石となった。1987年、張忠謀（モリス・チャン）がTSMCを創業し、前例のない純粋なファウンドリモデルを確立した。40年後、2ナノメートルプロセスが高雄で量産され世界をリードし、窒化ガリウムが急速充電器を小型化し、CoWoSパッケージングがNVIDIAのAIチップを支え、次の戦場は量子チップと材料科学へと広がっているが、量子時代のファウンドリポジションにおいて台湾はまだ獲得していない。",
     "city": "新竹"
   },
   {
@@ -21890,14 +21912,14 @@
     "city": "台北"
   },
   {
-    "title": "금마장: 국어 영화만 받던 시절부터 국적을 불문하기까지, 자국 영화가 자주 패배해도 문을 닫지 않는 이유",
+    "title": "금마장: 국어 영화만 접수하던 것에서 국적 불문으로, 자국 영화가 자주 지더라도 문을 닫지 않다",
     "lat": 24.451785,
     "lng": 118.371485,
     "category": "art",
     "region": "islands",
     "link": "/ko/art/golden-horse-awards",
     "lang": "ko",
-    "desc": "1963년, 양산백과 축영대를 여성 역할로 연기한 홍콩 배우 릉파(凌波)가 타이베이에 시상을 받으러 왔을 때, 심사위원들은 남우주연상과 여우주연상 중 무엇을 주어야 할지 결정하지 못해 특별상을 수여했습니다. 1962년 당시 '국책에 부합'해야 한다는 조건 하에 국어 영화만 접수받았던 이 상은, 이후 매회 심사 기준을 완화하며 1996년에는 중국 대륙 영화를 포함했고, 2007년부터는 화어(중국어) 중심이 아닌 영화도 신청할 수 있게 되었습니다. 이로 인해 대만 영화가 자국 시상식에서 최우수 작품상을 놓치는 일이 빈번해졌음에도 문을 다시 닫지는 않았습니다. 2026년 제63회 금마장에서는 홍콩 영화가 수상했습니다.",
+    "desc": "1963년, 양산보 역을 여장한 홍콩 배우 링보가 타이베이에 와 상을 받았는데, 심사위원들이 남우주연상과 여우주연상 사이에서 결정을 내리지 못해 특별상을 새로 만들었다. 이 상은 1962년 국어 영화만 접수하고 '국책에 협조'해야 했던 상이었으나, 이후 매 회마다 출품 자격을 완화해 1996년 중국 본토 영화를 포함시키고 2007년부터는 중국어가 주가 아닌 영화도 출품할 수 있게 되었다. 대만 영화가 이로 인해 자국 시상식에서 최우수 작품상을 자주 놓쳤음에도 문을 다시 닫지 않았으며, 2026년 제63회에는 최우수 작품상이 홍콩 영화 <선남신녀>에게 돌아갔다.",
     "city": "金門"
   },
   {
@@ -22572,14 +22594,14 @@
     "city": "台北"
   },
   {
-    "title": "타이완 가로수: 나무가 이름 붙인 길, 그리고 백 년째 끝나지 않은 결정",
+    "title": "대만 가로수: 나무 이름으로 명명된 길 하나, 그리고 백 년 동안 끝나지 않은 결정",
     "lat": 25.026619,
     "lng": 121.568147,
     "category": "lifestyle",
     "region": "north",
     "link": "/ko/lifestyle/taiwan-street-trees",
     "lang": "ko",
-    "desc": "장화시 자둥로 2단 292호, 이 주소는 나이를 둘러싸고 말이 분분한 늙은 가동나무 한 그루에서 따온 것이다—길이 나무에 맞춘 것이지 나무가 길에 맞춘 게 아니다. 1898년 다시로 야스사다의 식수론부터 1980년대에 마구잡이로 심어진 흑판나무, 그리고 2026년 6천 명 넘는 사람이 연서명으로 요구한 단두식 가지치기 금지까지, 타이완의 세대마다 거리의 나무를 두고 결정을 내려왔다. 다만 \"일률적으로 금지한다\"라고 적힌 그 가지치기 지침은 오늘까지도 \"각 기관이 참고해 활용\"하는 수준에 머물러 있다.",
+    "desc": "한 그루 가로수의 운명은, 깊이 2미터, 너비 1.2미터의 수혈에 심어진 그날 이미 절반은 결정되었다. 1898년 다시로 안테이의 식수론, 1980년대 '정치나무'라 불린 흑판수에서, 2026년 6,500여 명이 연서해 단두식 전정 금지를 요구하기까지, 대만인은 매 세대마다 거리의 나무를 위해 결정을 내려왔다. 그러나 '일률적으로 사용 금지'라 적힌 지침은 오늘날까지 여전히 각 기관의 참고용에 불과하며, 타이베이의 가로수는 36년간 고작 1,000여 그루만 늘었을 뿐이다.",
     "city": "台北"
   },
   {
@@ -23749,14 +23771,14 @@
     "city": "新竹"
   },
   {
-    "title": "Уличные деревья Тайваня: дорога, названная в честь дерева, и столетнее нерешённое решение",
+    "title": "Тайваньские уличные деревья: дорога, названная в честь дерева, и сто лет невыполненное решение",
     "lat": 25.040095,
     "lng": 121.565561,
     "category": "lifestyle",
     "region": "north",
     "link": "/lifestyle/taiwan-street-trees",
     "lang": "zh-TW",
-    "desc": "Адрес 292 на втором отрезке улицы Цзядун в городе Чжанхуа — номер дома назван в честь старого дерева цзядун с неясным возрастом. Дорога приспосабливалась к дереву, а не дерево к дороге. От теории посадки деревьев Ясудая Ясудзи в 1898 году, через массовые посадки чёрного дерева в 1980-х годах, до петиции более шести тысяч человек в 2026 году с требованием запретить обрезку «на пень» — каждое поколение тайванцев принимало решения о деревьях на улицах. Только вот руководство по обрезке с надписью «полностью запрещено» до сих пор остаётся просто «справочным материалом для использования органами власти».",
+    "desc": "Судьба уличного дерева наполовину решается в тот день, когда его сажают в яму глубиной два метра и шириной 1,2 метра. От теории посадки деревьев Тасиро Антэя 1898 года, через «политические деревья» 1980-х — альстонию, до петиции 2026 года, подписанной более чем 6500 людьми, требующей запретить обрезку «под глыбу», — каждое поколение тайваньцев принимало решения за деревья на улицах. Однако руководство с надписью «категорически запрещено использовать» до сих пор остаётся лишь справочным для различных ведомств, а количество уличных деревьев в Тайбэи за тридцать шесть лет увеличилось лишь на тысячу экземпляров.",
     "city": "台北"
   },
   {
@@ -23848,14 +23870,14 @@
     "city": "台北"
   },
   {
-    "title": "Тайваньский скандал с бенз(а)пиреном: 19 дней между тем, как узнали, и как сообщили — 1322 магазина учли последними",
+    "title": "Инцидент с бензо(а)пиреном: уведомили только через 19 дней, 1322 магазина учли лишь в конце",
     "lat": 24.144796,
     "lng": 120.667796,
     "category": "society",
     "region": "central",
     "link": "/society/benzopyrene-food-safety-incident",
     "lang": "zh-TW",
-    "desc": "В июле 2026 года в масле «Чжунлянь» нашли бенз(а)пирен с четырёхкратным превышением нормы — пострадали 1322 магазина и школьные обеды. Компания знала с 11 июня, сообщила регулятору только 30 июня; эти 19 дней юридически трудно признать просрочкой. Закон оставляет момент уведомления на усмотрение бизнеса — и это труднее исправить, чем найти виновных.",
+    "desc": "Законный предел — 2,0 мкг, в той партии соевого салатного масла Чжунь Лянь Ючжи выявили 8,1 мкг, превышение примерно в четыре раза. В июле 2026 года бензо(а)пирен — это труднопроизносимое химическое название — стал поводом для массовой проверки чеков всей нацией, 1322 нижестоящих магазина были обязаны снять товар с продажи. Закон о безопасности пищевых продуктов требует от бизнесменов немедленно сообщать об обнаруженных угрозах, но не определяет, что считается обнаружением: Чжунь Лянь узнала 11 июня, а уведомила только 30 июня, и эти 19 дней юридически трудно признать просрочкой. Через месяц в проект поправок внесли 24 часа.",
     "city": "台中"
   },
   {
@@ -24332,14 +24354,14 @@
     "city": "台北"
   },
   {
-    "title": "Thảo luận về hạt nhân tại Đài Loan: Sau 589 ý kiến thẩm định của Nhà máy điện hạt nhân số 3, xã hội vẫn chưa có một thước đo cho sự đồng thuận",
+    "title": "Thảo luận về hạt nhân tại Đài Loan: Sau 589 ý kiến thẩm định của Nhà máy điện hạt nhân số 3, xã hội vẫn chưa có một thước đo chung cho sự đồng thuận",
     "lat": 22.007561,
     "lng": 120.752116,
     "category": "society",
     "region": "south",
     "link": "/society/taiwan-nuclear-debate",
     "lang": "zh-TW",
-    "desc": "Vào tháng 9 năm 2026, Hội đồng An toàn Hạt nhân đã đưa ra 589 ý kiến thẩm định theo quy trình gia hạn giấy phép dựa trên Luật Kiểm soát Cơ sở Phản ứng Hạt nhân, nhằm phê duyệt kế hoạch tái vận hành Nhà máy điện hạt nhân số 3 của Taipower. Trong ba điều kiện để khởi động lại, pháp luật không quy định cụ thể thế nào mới được coi là có sự đồng thuận xã hội. Vào ngày 28 tháng 11, khi phương án thứ 22 cùng ngày bỏ phiếu với chín đề án khác, bản lý do của Quốc dân đảng cho rằng cần chuyển hóa gần 80% ý chí dân cư thành chính sách, trong khi cán bộ trưởng nhóm của Đảng Dân tiến tuyên bố việc thông qua để tái vận hành là \"nhảy quá nhanh\", và 34 tổ chức khẳng định không nên dùng điều này làm sự ủy quyền chính trị cho việc khởi động lại.",
+    "desc": "Vào tháng 9 năm 2026, Hội đồng An toàn Hạt nhân đã đưa ra 589 ý kiến thẩm định để phê duyệt kế hoạch tái vận hành Nhà máy điện hạt nhân số 3 của Taipower. Trong ba điều kiện để khởi động lại, pháp luật không quy định cụ thể thế nào mới được coi là có sự đồng thuận xã hội. Cuộc trưng cầu dân ý thứ 22 vào ngày 28 tháng 11 đã được Ủy ban Bầu cử Trung ương công bố thông qua vào ngày 4 tháng 12, với khoảng 7,43 triệu phiếu đồng ý và khoảng 4,56 triệu phiếu không đồng ý; trước khi bỏ phiếu, Đảng Quốc dân muốn chuyển hóa gần 80% kết quả thăm dò dư luận thành chính sách, trong khi Tổng thư ký lập pháp của Đảng Dân tiến cho rằng việc khởi động lại ngay khi vừa thông qua là \"nhảy quá nhanh\", và 34 tổ chức tuyên bố không nên dùng kết quả này làm ủy quyền để tái vận hành.",
     "city": "屏東"
   },
   {

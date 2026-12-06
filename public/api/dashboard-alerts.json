@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T00:45:10.508Z",
+  "lastUpdated": "2026-12-06T22:06:48.694Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
   "count": 6,
@@ -21,25 +21,25 @@
       "firstSeen": "2026-07-05"
     },
     {
-      "id": "cf-404-unknown-path-2026-12-04-d61b6768",
+      "id": "cf-404-unknown-path-2026-12-05-98d4b783",
       "severity": "yellow",
-      "message": "2026-12-04 unknown family 單一路徑 '/__design' 命中 230 > 100/day",
+      "message": "2026-12-05 unknown family 單一路徑 '/apple-touch-icon-240x240-precomposed.png' 命中 123 > 100/day",
       "source": "reports/404-monitor/latest.json",
       "owner": "twmd-maintainer",
-      "firstSeen": "2026-12-05"
+      "firstSeen": "2026-12-06"
     },
     {
-      "id": "cf-404-unknown-path-2026-12-04-8c6afb60",
+      "id": "cf-404-unknown-path-2026-12-05-35058c09",
       "severity": "yellow",
-      "message": "2026-12-04 unknown family 單一路徑 '/__comments' 命中 197 > 100/day",
+      "message": "2026-12-05 unknown family 單一路徑 '/apple-touch-icon-240x240.png' 命中 112 > 100/day",
       "source": "reports/404-monitor/latest.json",
       "owner": "twmd-maintainer",
-      "firstSeen": "2026-12-05"
+      "firstSeen": "2026-12-06"
     },
     {
       "id": "data-hub-stale",
       "severity": "yellow",
-      "message": "資料台灣 9/66 個指標的數字過期：median-earnings（年資料，期間到 2024-12-31，已 705 天）、nhi-coverage（年資料，期間到 2024-12-31，已 705 天）、rd-gdp（年資料，期間到 2024-12-31，已 705 天）、ghg-emissions（年資料，期間到 2024-12-31，已 705 天）、museums（年資料，期間到 2024-12-31，已 705 天） 等 9 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "message": "資料台灣 9/66 個指標的數字過期：median-earnings（年資料，期間到 2024-12-31，已 706 天）、nhi-coverage（年資料，期間到 2024-12-31，已 706 天）、rd-gdp（年資料，期間到 2024-12-31，已 706 天）、ghg-emissions（年資料，期間到 2024-12-31，已 706 天）、museums（年資料，期間到 2024-12-31，已 706 天） 等 9 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json",
       "owner": "twmd-data-refresh",
       "firstSeen": "2026-10-23"
@@ -47,7 +47,7 @@
     {
       "id": "changelog-truncated",
       "severity": "yellow",
-      "message": "/changelog 只渲染最近 9,999 筆，main 上有 19,079 筆，9,080 筆最舊的更新讀者看不到，而頁面把上限當總數印出來（issue #2174）— 一頁已經 17MB × 13 語，要分頁還是改成讀 JSON feed 是設計決定，見 OBSERVER-QUEUE",
+      "message": "/changelog 只渲染最近 9,999 筆，main 上有 19,234 筆，9,235 筆最舊的更新讀者看不到，而頁面把上限當總數印出來（issue #2174）— 一頁已經 17MB × 13 語，要分頁還是改成讀 JSON feed 是設計決定，見 OBSERVER-QUEUE",
       "source": "git rev-list --count HEAD × changelog 兩處上限",
       "owner": "twmd-maintainer",
       "firstSeen": "2026-12-06"

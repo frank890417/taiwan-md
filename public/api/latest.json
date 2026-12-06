@@ -1,8 +1,17 @@
 {
-  "_generated": "2026-12-05T22:05:31.060Z",
+  "_generated": "2026-12-06T22:06:22.532Z",
   "perLang": 30,
   "byLang": {
     "zh-TW": [
+      {
+        "title": "顏睿軍：把會消氣的氣球留成雕塑",
+        "desc": "育幼院的孩子送他一顆寫滿名字的紅色大象氣球，一週後消了氣。臺中的氣球創作者顏睿軍四歲因語言治療接觸氣球，自學到 2024 年拿下 Qualatex 指定色賽「仙人掌綠」組冠軍。進陽明交大百川學程後，他花約 250 天實驗環氧樹脂塗佈與旋轉固化，2026 年取得中華民國發明專利，把一種注定會消氣的材料，做成留得住的雕塑。",
+        "category": "people",
+        "href": "/people/%E9%A1%8F%E7%9D%BF%E8%BB%8D",
+        "date": "2026-12-06T08:42:11+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
       {
         "title": "林爽文事件：清帝國如何重新學會治理臺灣",
         "desc": "1786 年底起於中部的林爽文事件，不只是一場被清廷稱為平定的民變，也迫使帝國改變臺灣的港口、屯丁與築城政策。",
@@ -263,18 +272,45 @@
         "date": "2026-12-04T23:39:14+08:00",
         "readingTime": 15,
         "image": ""
-      },
-      {
-        "title": "苗栗縣：客家硬頸的縣，用八年選出讓縣庫翻倍負債的縣長",
-        "desc": "日治時期苗栗的樟腦產量曾佔全台 95%，三義用煉樟剩下的樹頭起家做木雕，1958 年三位大湖鄉民從蘆洲扛回草莓苗，2002 年公館北河村辦了第一次桐花祭。2008 年劉政鴻接過約 202 億負債的縣，2014 年卸任時帳面已達 676 億，中間是 73 歲的朱馮敏喝下農藥、張藥房被怪手鏟平、1.2 億的客家圓樓變蚊子館。今天 53 萬人住在這個 62.5% 客家比例全台第二高的縣，兩個自我同時活著。",
-        "category": "geography",
-        "href": "/geography/%E8%8B%97%E6%A0%97%E7%B8%A3",
-        "date": "2026-12-04T22:51:49+08:00",
-        "readingTime": 16,
-        "image": "/article-images/geography/miaoli-tung-blossom-festival-2023.webp"
       }
     ],
     "en": [
+      {
+        "title": "The Ghost Festival: From the Fear of Solitary Souls to a Collective Reconciliation on an Island",
+        "desc": "In Taiwan, the Ghost Festival is more than just reverence for spirits; it is a survival record of colonization, conflict, and ethnic integration. From the bloody reconciliation in Keelung to the extreme 'Ghost Seizing' (Qianggu) in Toucheng, this festival reveals how Taiwanese people transformed fear into a social treaty of peace.",
+        "category": "culture",
+        "href": "/en/culture/ghost-festival-zhongyuan",
+        "date": "2026-12-07T01:09:47+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "Beef Noodle Soup",
+        "desc": "From the dietary taboo of \"cows are helpers, do not eat beef\" in an agrarian society to the post-war fusion of provincial culinary techniques into braised, clear, and tomato styles, this national dish carries memories of migrants from different provinces blending their cooking; recently, through dedicated food festivals and Michelin recommendations, it has leaped from street food to the global stage as a shining star of Taiwan's diverse and inclusive food culture.",
+        "category": "food",
+        "href": "/en/food/beef-noodle-soup",
+        "date": "2026-12-07T01:09:47+08:00",
+        "readingTime": null,
+        "image": "/images/wiki/5be514264de6.jpg"
+      },
+      {
+        "title": "Taiwan's Hand-Shaken Drink Culture",
+        "desc": "Starting with the birth of bubble tea in the 1980s, hand-shaken drinks have become one of this island's most iconic lifestyle symbols: from corner shops like 50 Lan and commercial district staples like Gong Tea to traditional Chun Shui Tang and trendy Milksha, colorful signs can be seen everywhere. Expanding into global markets through creative tea beverages, this culture records the Taiwanese people's pursuit of quality of life, passion for innovation, and shared memories.",
+        "category": "food",
+        "href": "/en/food/hand-shaken-drink-culture",
+        "date": "2026-12-07T01:09:47+08:00",
+        "readingTime": 8,
+        "image": "/article-images/food/classic-bubble-tea-2013.webp"
+      },
+      {
+        "title": "Taiwan's MRT Development History: An Urban Evolution Written in Blood and Money",
+        "desc": "A 209-metric-ton steel beam fell from the sky, claiming 4 lives, with NT$1.64 billion in compensation; even the Taipei MRT with the highest ridership cannot cover its operating costs with fare revenue alone — the true cost behind Taiwan's MRT systems",
+        "category": "lifestyle",
+        "href": "/en/lifestyle/history-of-taiwan-mrt-development",
+        "date": "2026-12-07T01:09:47+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
       {
         "title": "Taiwan's Future Resolution: Two Characters, \"Currently,\" Held Up for Twenty-Seven Years",
         "desc": "In 1999, Lin Cho-shui added the two characters \"currently\" before \"Republic of China,\" which displeased the Chen faction. These two characters simultaneously soothed hardliners and middle voters, opening the door for the first peaceful transfer of power in 2000. Twenty-seven years later, Taiwan's young people take it for granted that \"Taiwan has always been independent,\" unaware that this common sense comes from a document full of ambiguity.",
@@ -456,8 +492,8 @@
         "image": ""
       },
       {
-        "title": "Semiconductor Industry: A 50-Year Materials Revolution from RCA Technology Transfer to GaN and Quantum Packaging",
-        "desc": "Taiwan's \"Protector of the Nation\" dominates global advanced processes through foundry services, but the next 50-year battlefield of materials science—from GaN in fast chargers and CoWoS under AI chips to dilution refrigerators above qubits—has only just begun.",
+        "title": "Semiconductor Industry: 50-Year Materials Revolution from RCA Technology Transfer to Gallium Nitride and Quantum Packaging",
+        "desc": "In 1973, ITRI spent US$4.5 million to acquire integrated circuit technology from RCA in the United States, sending 19 engineers to the U.S. for training; this tuition became the first cornerstone of Taiwan's semiconductor kingdom. In 1987, Morris Chang founded TSMC, pioneering the unprecedented pure-play foundry model; four decades later, 2-nanometer mass production in Kaohsiung leads the world, gallium nitride shrinks your fast charger, CoWoS packaging supports NVIDIA's AI chips, the next battlefield has extended to quantum chips and materials science, but Taiwan has yet to secure its foundry position in the quantum era.",
         "category": "technology",
         "href": "/en/technology/taiwan-semiconductor-industry",
         "date": "2026-11-17T10:10:31+08:00",
@@ -507,42 +543,6 @@
         "href": "/en/people/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender",
         "date": "2026-11-17T10:10:31+08:00",
         "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "Taiwan Goat Milk: From Morning Delivery Boxes to the Path of GGM-Certified Pure Goat Milk",
-        "desc": "In 1979, Li Ming-hsing planted the seeds of Taiwan's goat milk industry in Guanmiao. From morning delivery boxes in the early mist to Jianan Goat Milk's 70% market share, this bottle of goat milk carries a collective childhood memory for Taiwanese people. Recently, through \"Goat Admin's\" social media patrols, this legacy subscription industry has gone viral on Threads, showcasing the unique tension between traditional agriculture and digital contexts, while reflecting the real pressures of industrial transformation under a declining birthrate.",
-        "category": "economy",
-        "href": "/en/economy/goat-milk-delivery",
-        "date": "2026-11-17T10:10:31+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "Taiwan Enterprises: Sanchang—Sixty Years within Three Cups of Coffee, a Pair of Shoes, and an Insurance Policy",
-        "desc": "In 1964, three NTU business students founded Sanchanghang with 500,000 TWD, starting with handicraft exports. Sixty years later, it has evolved into Simple Mart (Meilianshe), Sanchang Qiaofu, Chuan Chia Fu (Quanjiafu), and Sanchang Life—a group whose daily operations are woven into the lives of almost every Taiwanese person.",
-        "category": "economy",
-        "href": "/en/economy/mercuries-group",
-        "date": "2026-11-17T10:10:31+08:00",
-        "readingTime": 15,
-        "image": ""
-      },
-      {
-        "title": "CPBL: Thirty-Seven Years, a League That Nearly Died Twice and Came Back",
-        "desc": "On October 26, 2026, the Wei Chuan Dragons shut out the CTBC Brothers 6-0 in Game 6 at the Taipei Dome, clinching their sixth franchise championship, as 38,178 fans threw red streamers onto the field. This article traces back from that title-clinching game, passing through the 1989 founding meeting at the Brothers Hotel, the first pitch on March 17, 1990, the 1999 disbandment of Wei Chuan, the two near-death experiences of the 2008 \"Black Mi\" and 2009 \"Black Elephant\" scandals, then forward to the 2003 merger of the two leagues, Wei Chuan's 2021 return to the top tier, their 2023 fifth championship, the six-team scale, and today's 2025 regular-season average attendance surpassing 10,000. In thirty-seven years, this league nearly vanished twice.",
-        "category": "culture",
-        "href": "/en/culture/chinese-professional-baseball-league",
-        "date": "2026-11-16T22:03:47+08:00",
-        "readingTime": 11,
-        "image": ""
-      },
-      {
-        "title": "Wu Che-Yu (Che-Yu Wu): From Pinball Machines to Venice's White Walls, the Watchmaker Approaching the Soul with 0s and 1s",
-        "desc": "A new media artist who calls himself an \"ancient watchmaker,\" born in Taipei in 1995, graduated from the Department of Electrical Engineering at National Yang Ming Chiao Tung University, and holds a master's in Integrated Digital Media from New York University. In 2021, he became one of the first Taiwanese artists on Art Blocks; at age 26, his assets exceeded NT$100 million, landing him on the cover of Global Views Monthly. In 2022, the FTX collapse wiped him out overnight, yet he said, \"I'm actually glad that event happened.\" In 2023, he held his solo exhibition \"Formula for Everything\" at Taipei 101; in 2024, he brought \"Soul Fish\" to the Personal Structures section of the 60th Venice Biennale; in 2026, he launched the open-source knowledge base Taiwan.md, leaving a Single Source of Truth for Taiwan's knowledge sovereignty in the AI era.",
-        "category": "people",
-        "href": "/en/people/che-yu-wu",
-        "date": "2026-11-16T20:26:30+08:00",
-        "readingTime": 16,
         "image": ""
       }
     ],
@@ -820,6 +820,15 @@
     ],
     "ko": [
       {
+        "title": "차이잉원: 패배의 밤에서 817만 표까지, 조용히 걸어온 총통 8년",
+        "desc": "2012년 79만 표 차이로 낙선한 차이잉원은 8년 후 817만 표로 재선해 타이완 최다 득표 기록을 세웠다. 국제무역법 학자에서 첫 여성 총통이 되어 원주민 사과, 동성혼, 연금 개혁을 이뤘지만 사법·주거·에너지·양안 문제는 남겼다.",
+        "category": "people",
+        "href": "/ko/people/tsai-ing-wen",
+        "date": "2026-12-06T08:47:34+08:00",
+        "readingTime": null,
+        "image": "/article-images/people/tsai-2016-campaign.webp"
+      },
+      {
         "title": "장완안: 변호사 출신의 타이베이 시장, 현직 신분으로 처음 연임에 나서다",
         "desc": "2023년 1월, 취임한 지 얼마 안 된 장완안은 안전모를 쓰고 타이베이 돔에 들어가 법규에 맞아야 사용허가를 내주겠다고 말했다. 4년 동안 그는 엔비디아의 베이터우·스린 과학단지 입주, 도시재생, 무상 학교 급식을 맡았고, 궁관 원형교차로를 철거했으며, 쑹산 공항 이전을 제안했다. 경찰이 동성애자 술집을 수색하자 사과하기도 했다. 2026년 11월 28일 그는 국민당 후보로 78만 1,665표, 53.74%를 얻어 타이베이 시장에 연임되었다.",
         "category": "people",
@@ -1054,8 +1063,8 @@
         "image": "/article-images/culture/truku-people-mori-ushinosuke.webp"
       },
       {
-        "title": "양덕창: 엔지니어의 가장 냉철한 논리로 담아낸, 사람 마음을 울리는 뜨거운 고독",
-        "desc": "미국에서 7년간 잠수함 소프트웨어 엔지니어로 일하다 서른 초반에 모든 것을 포기하고 대만으로 돌아와 영화 공부를 시작한 감독. 《고령가 소년 살인사건》, 《일일》 등의 작품을 통해 타이베이 중산층의 방황을 해부했으며, 2000년 《일일》로 칸 영화제 감독상을 수상하며 이 상을 받은 최초의 대만 감독이 되었다. 하지만 전 세계가 걸작으로 추앙하는 이 영화는 정작 그가 살아있는 17년 동안 대만 영화관에서 상영된 적이 없었다. 그는 가장 냉정한 방식으로 우리가 보지 못했던 뒷모습을 담아냈다.",
+        "title": "양덕창: 엔지니어의 가장 차가운 논리로, 사람 마음 가장 뜨거운 고독을 담아내다",
+        "desc": "시애틀에서 7년간 잠수함 조종 프로그램 일을 그만두고 대만으로 돌아와 영화 연출을 배운 양덕창, 단 7.5편의 극영화만 완성했다: <고령가 소년 살인 사건>을 5년간 기획·제작했고, <하나 그리고 둘>로 칸 영화제 감독상을 수상한 최초의 대만 감독이 되었으나 생전 17년간 대만 극장에서 상영되지 못했다. 13~14세였던 장첸을 어두운 방에 가둬 놀란 표정을 끌어냈고, 고밀도의 공동 생활을 통해 천샹치, 천이원 등 한 세대 영화인들을 배출했다. 2007년 별세 전, 그는 붓을 쥐고 미완성 애니메이션 스케치를 그렸고, 오랜 친구에게 건넨 뒤에야 혼수상태에 빠졌다.",
         "category": "people",
         "href": "/ko/people/yang-dechang",
         "date": "2026-11-02T15:37:02+09:00",
@@ -1079,15 +1088,6 @@
         "date": "2026-10-31T09:39:52+09:00",
         "readingTime": null,
         "image": ""
-      },
-      {
-        "title": "대만 독립 서점 문화: 한 권의 책이 어떻게 한 지역의 거실이 되었는가",
-        "desc": "1912년 타이중 루이청 서국(瑞成書局)과 장웨이수이(蔣渭水)의 문화 서국(文化書局)에서부터 1982년 개업한 탕산 서점(唐山書店)과 원뤄팅 골목(溫羅汀巷弄)까지, 대만 서점은 계몽과 사회 운동의 공간에서 할인 경쟁, 임대료, 디지털 독서에 밀려난 소매업으로 변모했다. 체인과 온라인 유통이 가격을 다시 쓸 때, 관산(關山), 핑린(坪林), 창빈(長濱), 펑후(澎湖)의 소형 서점들은 큐레이션, 강연, 커피, 지역 채집으로 살아남으려 한다. 이곳은 서점이 어떻게 지역의 거실이 되었는지 추적하고, 보조금, 물류, 노동 뒤에 숨은 실제 비용을 살펴본다.",
-        "category": "culture",
-        "href": "/ko/culture/taiwan-independent-bookstores",
-        "date": "2026-10-31T09:39:52+09:00",
-        "readingTime": 13,
-        "image": "/article-images/culture/penghu-independent-bookstore-exterior.webp"
       }
     ],
     "es": [
@@ -1245,8 +1245,8 @@
         "image": ""
       },
       {
-        "title": "Festival de la paz del Señor de Donggang: un barco que nunca zarpa, carga la memoria del lugar",
-        "desc": "El festival de la paz de Donggang no es solo una quema de barco: con el barco real, las carrozas, los recorridos, las ceremonias del barco real y el rito de despedida, se preservan los recuerdos marinos, el orden religioso, las técnicas artesanales y la cooperación comunitaria del puerto pesquero de Pingtung. Este texto analiza el barco real, los \"qijiaotou\", la tradición trienal y la preservación del patrimonio cultural para entender cómo esta costumbre perdura en la actualidad.",
+        "title": "Festival de Bienvenida al Rey en Donggang: Cómo un barco que no toca el agua transporta la memoria local",
+        "desc": "Cada tres años, Donggang en Pingtung celebra con ocho días y siete noches de rituales la llegada del Rey para su inspección celestial, culminando con la quema del barco real meticulosamente construido frente al mar. Este importante folclore nacional no consiste solo en quemar el barco: desde la construcción del barco un año antes, la invitación del Rey, los recorridos procesionales y las ceremonias rituales hasta la despedida del barco, todo se sostiene gracias a la división de tareas entre los grupos de palanquines de los Siete Rincones (Qijiaotou), los maestros constructores y las familias locales. Los habitantes de Donggang utilizan el ciclo de estos festivales para marcar matrimonios y nacimientos, lo que demuestra que la festividad se ha convertido en un calendario comunitario. A través del barco real, los Siete Rincones y la preservación del patrimonio cultural, se puede comprender cómo esta tradición folclórica perdura en la era contemporánea.",
         "category": "culture",
         "href": "/es/culture/donggang-king-boat-festival",
         "date": "2026-11-17T10:10:33+08:00",
@@ -1317,8 +1317,8 @@
         "image": ""
       },
       {
-        "title": "Wu Ming-yi: Escribiendo de nuevo la Taiwán desaparecida a través de ojos compuestos",
-        "desc": "El hijo menor de una zapatería que creció entre los soportales y puentes peatonales del Centro Comercial Chung Hua, comenzó su escritura sobre la naturaleza a los 29 años con \"Crónicas de mariposas perdidas\" y actualmente es profesor en el Departamento de Letras Chinas de la Universidad Dong Hwa. Él integra insectos, bicicletas, centros comerciales desaparecidos y la isla de basura del Pacífico bajo un mismo par de ojos compuestos: su obra de 2011, \"El mago del puente peatonal\", trajo de vuelta al papel el ya demolido Centro Comercial Chung Hua; además, la traducción al inglés de \"El robo de la bicicleta\", publicada en 2015, fue preseleccionada para el International Booker Prize en 2018, convirtiéndolo en el primer escritor taiwanés en entrar en la lista larga de dicho premio.",
+        "title": "Wu Ming-yi: con ojos compuestos recupera por escrito el Taiwán desaparecido",
+        "desc": "El hijo menor de la zapatería del centro comercial Zhonghua, a los 29 años emprendió la escritura naturalista con «El registro de las mariposas perdidas», dándose un plazo: si no lograba resultados, lo dejaría. Ahora es profesor del Departamento de Literatura China de la Universidad Nacional Dong Hwa, y escribe insectos, bicicletas, el centro comercial ya demolido y la isla de basura del Pacífico en el mismo par de ojos compuestos. «El mago de la pasarela» hizo que el centro comercial volviera al papel, y la traducción al inglés de «La bicicleta robada» entró en la lista larga del Premio Booker Internacional en 2018, siendo el primer escritor taiwanés en lograrlo.",
         "category": "people",
         "href": "/es/people/wu-ming-yi",
         "date": "2026-11-17T10:10:33+08:00",
@@ -1409,8 +1409,8 @@
         "image": ""
       },
       {
-        "title": "Prix Golden Horse : de la restriction aux films en mandarin à l'ouverture sans distinction de nationalité, ne fermant jamais la porte malgré les défaites du cinéma local",
-        "desc": "En 1963, l'actrice hongkongaise Ling Bo, qui avait interprété le rôle masculin de Liang Shanbo, est venue à Taipei pour recevoir un prix. Le jury, hésitant entre le prix du meilleur acteur et celui de la meilleure actrice, a créé un prix spécial. Ce prix, qui en 1962 ne récompensait que les films en mandarin pour « s'aligner sur la politique nationale », a progressivement assoupli ses critères d'éligibilité au fil des années : il a intégré les films de Chine continentale en 1996, et depuis 2007, les films qui ne sont pas principalement en chinois peuvent également être nommés. Les films taïwanais perdent souvent le prix du meilleur film de fiction sur leur propre terrain à cause de cela, mais la porte n'a jamais été refermée. Pour la 63e édition en 2026, ce prix a été décerné à un film hongkongais.",
+        "title": "Golden Horse Awards : de l'acceptation exclusive de films en mandarin à l'absence de restriction de nationalité, les films locaux perdent souvent mais la porte reste ouverte",
+        "desc": "En 1963, l'actrice hongkongaise Ling Bo, qui jouait Liang Shanbo en travesti, est venue à Taipei recevoir le prix ; les juges ne pouvant se décider entre le prix du meilleur acteur et celui de la meilleure actrice, durent créer un prix spécial. Ce prix, qui en 1962 n'acceptait que les films en mandarin et devait « coopérer avec la politique nationale », a assoupli ses conditions d'inscription édition après édition : en 1996, les films du continent ont été admis ; à partir de 2007, les films dont la langue principale n'est pas le chinois ont aussi pu s'inscrire. Les films taïwanais perdent ainsi souvent le prix du meilleur film dans leur propre cérémonie, mais la porte n'a pas été refermée ; lors de la 63e édition en 2026, le prix du meilleur film a été décerné au film hongkongais « Good Men, Good Women ».",
         "category": "art",
         "href": "/fr/art/golden-horse-awards",
         "date": "2026-12-05T02:43:56+08:00",
@@ -1418,8 +1418,8 @@
         "image": "/article-images/art/golden-horse-a-foggy-tale-best-film-2025.webp"
       },
       {
-        "title": "Xu Zhuoyun : Écrire le long fleuve de l'histoire de la Chine avec deux doigts, les quatre-vingt-quinze ans de l'arrière-grand-oncle de Wang Leehom",
-        "desc": "L'historien qui a écrit le long fleuve de l'histoire de la Chine avec seulement deux doigts. Né à Xiamen en 1930, il s'est installé à Taïwan avec le gouvernement nationaliste en 1949, puis est arrivé à Pittsburgh en 1970. Malgré un handicap physique de naissance le contraignant à une vie en fauteuil roulant, il a réussi à rédiger près de quarante ouvrages grâce à ses deux doigts capables d'exercer une pression sur un clavier. Il a introduit les méthodes des sciences sociales dans l'enseignement de l'histoire à Taïwan et a rejeté le « sinocentrisme », utilisant son ouvrage « Le long fleuve de l'histoire » pour écrire l'histoire de la Chine à travers l'ère du peuple. Lauréat du 6e prix Tang d'études sinologiques en 2024, il a fait don de l'intégralité de son prix de NT$50 millions pour créer la « Bourse Xu-Sun ». Avant son décès en 2025, il a laissé cette phrase : « Au moment où je rendrai mon dernier souffle, je serai encore en train d'apprendre ».",
+        "title": "Xu Zhuoyun : écrire le long fleuve de l'histoire de la Chine avec deux doigts, les 95 ans du grand-oncle maternel de Wang Leehom",
+        "desc": "Né en 1930 à Gulangyu, Xiamen, il a suivi le gouvernement nationaliste à Taïwan en 1949, puis est arrivé à Pittsburgh en 1970 comme historien. Handicapé moteur congénital, il a passé sa vie en fauteuil roulant ; dans ses dernières années, il tapait au clavier avec ses deux seuls doigts fonctionnels, révisant son manuscrit huit fois pour achever « Jingwei Huaxia ». Il a introduit les méthodes des sciences sociales dans les cours d'histoire de Taïwan, et avec « Wan Gu Jiang He », il a écrit l'histoire de la Chine à l'ère du peuple, rejetant le sino-centrisme. En 2024, il a reçu le prix Tang de sinologie (6e édition) ; il a donné la totalité des NT$50 millions de la prime pour créer la bourse Xu-Sun. Il est décédé en août 2025 à Pittsburgh, à l'âge de 95 ans. De son vivant, il a dit : « Au moment de mon dernier souffle, j'apprends encore. »",
         "category": "people",
         "href": "/fr/people/cho-yun-hsu-bridging-historian",
         "date": "2026-12-05T02:43:56+08:00",
@@ -1908,11 +1908,11 @@
     ],
     "id": [
       {
-        "title": "Resolusi Masa Depan Taiwan: Dua Kata \"Saat Ini\" yang Bertahan Selama Dua Puluh Tujuh Tahun",
-        "desc": "Pada 1999, Lin Cho-shui menambahkan dua kata \"saat ini\" sebelum \"Republik Tiongkok\" dalam Resolusi Masa Depan Taiwan, yang membuat para separuh jauh tidak senang. Dua kata ini menenangkan kelompok separuh jauh dan pemilih tengah, membuka pintu untuk pergantian pertama partai di tahun 2000. Dua puluh tujuh tahun kemudian, generasi muda Taiwan merasa \"Taiwan sudah pasti merdeka\" adalah hal yang wajar, namun mereka tidak menyadari bahwa kesepakatan ini berasal dari sebuah dokumen yang penuh kembigihan.",
+        "title": "Resolusi Masa Depan Taiwan: Dua Kata \"Saat Ini\" yang Bertahan Dua Puluh Tujuh Tahun",
+        "desc": "Pada 1999 Lin Cho-shui menambahkan dua kata \"saat ini\" di depan nama negara Republik Tiongkok. Dua kata itu menenangkan pendukung kemerdekaan dan pemilih tengah, lalu membuka jalan bagi pergantian partai berkuasa pertama pada 2000. Kini anak muda Taiwan menganggap negerinya memang sudah merdeka, tanpa tahu pemahaman itu lahir dari dokumen yang penuh ambiguitas.",
         "category": "history",
         "href": "/id/history/resolution-on-taiwans-future",
-        "date": "2026-12-06T02:50:48+08:00",
+        "date": "2026-12-06T09:30:29+08:00",
         "readingTime": 10,
         "image": ""
       },
@@ -2180,8 +2180,8 @@
     ],
     "pt": [
       {
-        "title": "Golden Horse Awards: De aceitar apenas filmes em mandarim a não questionar a nacionalidade, sem fechar as portas mesmo quando o cinema local perde",
-        "desc": "Em 1963, a atriz de Hong Kong Ling Bo, que interpretou Liang Shanbo em um papel cross-gender, veio a Taipei para receber um prêmio; os jurados não sabiam se deveriam conceder o prêmio de Melhor Ator ou Melhor Atriz e criaram um prêmio especial. Este prêmio, que em 1962 aceitava apenas filmes em mandarim para \"estar alinhado com as políticas nacionais\", foi flexibilizando seus critérios de inscrição edição após edição: incluiu filmes da China continental em 1996 e, a partir de 2007, permitiu a inscrição de filmes que não fossem baseados primariamente na língua chinesa. Por causa disso, os filmes taiwaneses frequentemente perdem o prêmio de Melhor Filme para produções estrangeiras em sua própria casa, mas as portas não foram fechadas novamente. Na 63ª edição em 2026, este prêmio foi concedido a um filme de Hong Kong.",
+        "title": "Golden Horse Awards: de aceitar apenas filmes em mandarim a não questionar nacionalidade, filmes nacionais frequentemente perdem mas a porta não se fecha",
+        "desc": "Em 1963, a atriz de Hong Kong Ling Po, que interpretou Liang Shanbo travestida, veio a Taipei receber o prêmio; o júri não conseguiu decidir entre Melhor Ator e Melhor Atriz, então criou um prêmio especial. Este prêmio, que em 1962 só aceitava filmes em mandarim e tinha que \"cooperar com a política nacional\", foi relaxando a elegibilidade a cada edição: em 1996 incluiu filmes da China continental, e a partir de 2007 filmes não falados principalmente em chinês também puderam concorrer. Filmes taiwaneses frequentemente perdiam assim o prêmio de Melhor Longa-Metragem em casa, mas a porta nunca mais foi fechada; na 63ª edição em 2026, o Melhor Longa-Metragem foi para o filme de Hong Kong \"Bons Homens, Boas Mulheres\".",
         "category": "art",
         "href": "/pt/art/golden-horse-awards",
         "date": "2026-12-05T15:05:00+08:00",
@@ -2252,8 +2252,8 @@
         "image": ""
       },
       {
-        "title": "Hung Hsing-fu: A Estrela da Literatura Regionalista que Partiu Precocemente",
-        "desc": "Um dos novelistas mais importantes da literatura regionalista de Taiwan no pós-guerra. Nascido em uma família de agricultores pobres em Erlin, Changhua, ensinava em uma escola primária básica em Taichung durante o dia e escrevia à noite para registrar a rápida desintegração das zonas rurais de Taiwan. Com obras como \"Heimian Qingzai\", \"Sanxi\" e \"Wutu\", conquistou sucessivos prêmios literários; \"Sanxi\" e o ensaio \"Impressão do Barco de Papel\" foram selecionados por muitos anos para os livros didáticos do ensino fundamental e médio. Sem apelos políticos, ele deu voz aos agricultores e às pessoas comuns das camadas mais baixas apenas através de detalhes vívidos da vida cotidiana. Em 1982, durante a noite do tufão Andy, faleceu subitamente em um acidente de carro enquanto voltava para casa, aos trinta e dois anos.",
+        "title": "Hong Xingfu: o gigante da literatura nativista que tombou prematuramente",
+        "desc": "Nasceu em 1949 em Erlin, Changhua, numa família pobre de agricultores por gerações; seu nome de nascimento era Hong Ma-cong, sendo o filho mais velho. Durante o dia, lecionava nas escolas primárias Danan em Xinshe, Taichung, e Shekou em Shengang; à noite, sob a luz de abajur do alojamento dos professores, escreveu obras como \"Qingzi de Rosto Negro\", \"Peça Espalhada\" e \"Nossa Terra\" como crônicas de um campo em rápida desintegração, sem gritar slogans políticos, apenas com detalhes de vida plenos dando voz aos camponeses. \"Peça Espalhada\" e \"Impressão do Barco de Papel\" foram selecionadas por longos anos para livros didáticos do ensino fundamental e médio. Na noite do tufão Andy em 1982, ele faleceu repentinamente em um acidente de carro no caminho de volta para casa, aos trinta e dois anos.",
         "category": "people",
         "href": "/pt/people/hung-hsing-fu",
         "date": "2026-11-17T10:17:48+08:00",
@@ -2405,8 +2405,8 @@
         "image": "/article-images/culture/duanwu-two-zongzi-styles.webp"
       },
       {
-        "title": "Chi Cheng: estabeleceu 10 recordes mundiais; cinco décadas depois, ainda corre pelo reconhecimento de Taiwan",
-        "desc": "Chi Cheng, nascida em 1944 em Hsinchu, conhecida como \"a gazela saltitante\". Nos Jogos Olímpicos da Cidade do México em 1968, ela conquistou o bronze nos 80 metros com barreiras com 10,51 segundos, tornando-se a primeira mulher de Taiwan a ganhar uma medalha olímpica no atletismo; ao longo da carreira, estabeleceu 10 recordes mundiais. Após se aposentar, promoveu corridas de rua em Taiwan; em 2024, foi nomeada assessora de estratégia nacional do Gabinete Presidencial; aos mais de oitenta anos, continua a lutar pelo reconhecimento de Taiwan, defendendo que o país compita sob o nome \"Taiwan\" nos Jogos Olímpicos de Los Angeles em 2028.",
+        "title": "Chi Cheng: 10 recordes mundiais e, cinquenta anos depois, ainda correndo pelo reconhecimento de Taiwan",
+        "desc": "A mais destacada atleta feminina da história do atletismo de Taiwan, nos Jogos Olímpicos da Cidade do México de 1968 conquistou o bronze nos 80 metros com barreiras femininos com 10,51 segundos, sendo a primeira mulher de Taiwan a ganhar uma medalha olímpica no atletismo; ao longo da carreira estabeleceu dez recordes mundiais. Após se aposentar, dedicou-se a promover corridas de rua com a missão de \"fazer mais taiwaneses correrem\"; em 2024 foi nomeada assessora de políticas nacionais do Gabinete Presidencial; aos mais de oitenta anos, continua ativa no movimento pela retificação do nome, defendendo que Taiwan compita sob o nome \"Taiwan\" nos Jogos Olímpicos de Los Angeles de 2028.",
         "category": "people",
         "href": "/pt/people/chi-cheng-flying-antelope",
         "date": "2026-10-31T08:40:59+08:00",
@@ -2814,8 +2814,8 @@
         "image": ""
       },
       {
-        "title": "غرف التدخين في تايبيه: تلك الصناديق الزجاجية التي تتنفس في مدينة خالية من التدخين",
-        "desc": "في 7 مايو 2026، تم إنشاء صندوق شفاف بجوار مخرج مترو شيمن رقم 6، وهو أول غرفة تدخين خارجية تعمل بالضغط السلبي في تايوان؛ بمجرد فتح الباب، يتدفق الهواء إلى الداخل ولا يهرب إلى الخارج. بينما تسعى تايبيه لتصبح مدينة خالية من التدخين، قامت أولاً ببناء بيوت زجاجية للتدخين في الشوارع. من رواية 1984 التي تصف بصرامة استئصال جزء من الرئة، إلى وصول نسبة التدخين السلبي داخل المباني إلى 3.2% بينما تقترب النسبة خارج الأبواب من النصف، يحمل هذا الصندوق سيجارة قانونية وعقد مساحة عامة لم تنتهِ المدينة من التفاوض عليه بعد.",
+        "title": "غرف التدخين في تايبيه: تلك الصناديق الزجاجية التي تتنفس داخل مدينة خالية من التدخين",
+        "desc": "في 7 مايو 2026، تم إنشاء أول غرفة تدخين خارجية تعمل بالضغط السلبي في تايوان بجوار مخرج مترو شيمن رقم 6: بمجرد فتح الباب، يتدفق الهواء إلى الداخل ولا يخرج إلى الخارج، مما يحبس رائحة الدخان داخل الصندوق الزجاجي الشفاف. هذه هي أحدث مرحلة في مسيرة الأربعين عامًا لمكافحة أضرار التدخين: فبعد استئصال جزء من رئتي يان داو في عام 1984، تأسست مؤسسة دونغ (Dong Foundation)، ومنذ عام 2009 تم حظر التدخين تمامًا داخل المباني، مما أدى إلى انخفاض معدل التعرض للدخان السلبي في الداخل من 27.8% إلى 3.2%، ومع ذلك لا يزال المعدل خارج الأبواب عند 48.9%. حتى جماعات مكافحة التدخين تعارض بناء غرف التدخين، بحجة أنه كلما كانت الغرف أكثر راحة، ابتعدنا أكثر عن الهدف الأساسي وهو تشجيع الناس على الإقلاع عن التدخين.",
         "category": "society",
         "href": "/ar/society/taipei-smoking-room",
         "date": "2026-11-17T10:12:23+08:00",
@@ -3167,8 +3167,8 @@
         "image": ""
       },
       {
-        "title": "Чи Чжэн: установила 10 мировых рекордов, через полвека всё ещё бежит за признание Тайваня",
-        "desc": "Чи Чжэн, родившаяся в 1944 году в Синьчжу, известна как «прыгающая антилопа». На Олимпийских играх 1968 года в Мехико она завоевала бронзу в беге на 80 метров с барьерами с результатом 10,51 секунды, став первой женщиной из Тайваня, выигравшей олимпийскую медаль по лёгкой атлетике; за карьеру она установила 10 мировых рекордов. После завершения спортивной карьеры она способствовала развитию беговых соревнований на Тайване, в 2024 году была назначена советником по национальной политике при президенте; даже в возрасте свыше 80 лет она продолжает бороться за международное признание Тайваня, выступая за участие под названием «Тайвань» на Олимпийских играх 2028 года в Лос-Анджелесе.",
+        "title": "Чи Чжэн: 10 мировых рекордов и бег во имя признания Тайваня спустя пятьдесят лет",
+        "desc": "Самая выдающаяся легкоатлетка в истории Тайваня. На Олимпийских играх 1968 года в Мехико она завоевала бронзовую медаль на дистанции 80 метров с барьерами за 10,51 секунды, став первой женщиной из Тайваня, получившей олимпийскую медаль по легкой атлетике. За свою карьеру она установила 10 мировых рекордов. После завершения спортивной карьеры она посвятила себя продвижению беговых марафонов под девизом «заставить больше тайваньцев начать бегать». В 2024 году она была назначена советником по государственным вопросам при Президентском офисе. Несмотря на возраст более 80 лет, она продолжает участвовать в движении за международное признание, выступая за то, чтобы на Олимпийских играх 2028 года в Лос-Анджелесе выступать под именем «Тайвань».",
         "category": "people",
         "href": "/ru/people/chi-cheng-flying-antelope",
         "date": "2026-10-31T08:40:59+08:00",

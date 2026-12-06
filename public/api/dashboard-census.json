@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "generator": "scripts/tools/article-census.py",
-  "head": "eef083302",
+  "head": "88074df94",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1208,
+  "n": 1209,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-08",
-      "end": "2026-12-06",
+      "start": "2026-11-09",
+      "end": "2026-12-07",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,24 +38,24 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 4, "C": 894, "D": 243 },
-  "curation_counts": { "none": 141, "incubating": 1064, "verified": 3 },
-  "curation_reason_counts": { "none": 379, "unverified": 573, "thin": 112 },
-  "cover_counts": { "local": 314, "none": 894 },
-  "c_subtypes": { "C3": 786, "C2": 102, "C1": 6 },
+  "tier_counts": { "A": 5, "B": 4, "C": 895, "D": 243 },
+  "curation_counts": { "none": 141, "incubating": 1065, "verified": 3 },
+  "curation_reason_counts": { "none": 380, "unverified": 573, "thin": 112 },
+  "cover_counts": { "local": 314, "none": 895 },
+  "c_subtypes": { "C3": 787, "C2": 102, "C1": 6 },
   "distribution": {
     "all": {
-      "n": 1199,
+      "n": 1200,
       "cjk": {
         "p5": 1258,
-        "p10": 1499,
+        "p10": 1496,
         "p25": 2030,
         "p33": 2411,
         "p50": 3134,
         "p75": 4626,
         "p90": 6018,
-        "n": 1199,
-        "mean": 3551.8
+        "n": 1200,
+        "mean": 3550.1
       },
       "fn_defs": {
         "p5": 0,
@@ -65,7 +65,7 @@
         "p50": 12,
         "p75": 20,
         "p90": 37,
-        "n": 1199,
+        "n": 1200,
         "mean": 16.1
       }
     },
@@ -95,17 +95,17 @@
       }
     },
     "no_evidence": {
-      "n": 621,
+      "n": 622,
       "cjk": {
         "p5": 1214,
         "p10": 1364,
-        "p25": 1806,
-        "p33": 2009,
-        "p50": 2672,
+        "p25": 1800,
+        "p33": 2008,
+        "p50": 2668,
         "p75": 3786,
         "p90": 4722,
-        "n": 621,
-        "mean": 2923.3
+        "n": 622,
+        "mean": 2921.0
       },
       "fn_defs": {
         "p5": 0,
@@ -115,22 +115,22 @@
         "p50": 10,
         "p75": 14,
         "p90": 21,
-        "n": 621,
+        "n": 622,
         "mean": 11.4
       }
     },
     "incubating": {
-      "n": 1064,
+      "n": 1065,
       "cjk": {
         "p5": 1245,
         "p10": 1457,
         "p25": 1963,
-        "p33": 2325,
-        "p50": 3131,
+        "p33": 2323,
+        "p50": 3119,
         "p75": 4626,
         "p90": 6043,
-        "n": 1064,
-        "mean": 3542.2
+        "n": 1065,
+        "mean": 3540.2
       },
       "fn_defs": {
         "p5": 0,
@@ -140,22 +140,22 @@
         "p50": 12,
         "p75": 20,
         "p90": 37,
-        "n": 1064,
-        "mean": 16.3
+        "n": 1065,
+        "mean": 16.2
       }
     },
     "recent_45d": {
-      "n": 57,
+      "n": 58,
       "cjk": {
         "p5": 999,
         "p10": 1091,
         "p25": 1280,
-        "p33": 1331,
-        "p50": 2128,
+        "p33": 1459,
+        "p50": 2047,
         "p75": 2867,
         "p90": 4698,
-        "n": 57,
-        "mean": 2438.7
+        "n": 58,
+        "mean": 2421.8
       },
       "fn_defs": {
         "p5": 1,
@@ -165,8 +165,8 @@
         "p50": 6,
         "p75": 15,
         "p90": 37,
-        "n": 57,
-        "mean": 13.7
+        "n": 58,
+        "mean": 13.6
       }
     }
   },
@@ -275,6 +275,28 @@
       }
     ],
     "D": [
+      {
+        "path": "knowledge/People/魏哲家.md",
+        "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": "thin",
+        "reason": "3 軸弱：字數 1322、腳註 5、零媒體",
+        "cover": "none",
+        "cjk": 1322,
+        "fn": 5
+      },
+      {
+        "path": "knowledge/People/陳樹菊.md",
+        "title": "陳樹菊：一個台東菜販，用五十年菜錢捐出數千萬的慈善人生",
+        "category": "People",
+        "curation": null,
+        "curationReason": null,
+        "reason": "3 軸弱：字數 1504、零媒體、段落 26 段／中位 45 字",
+        "cover": "none",
+        "cjk": 1504,
+        "fn": 13
+      },
       {
         "path": "knowledge/Art/EEWH綠建築標章.md",
         "title": "EEWH 綠建築標章：一座亞熱帶島嶼怎麼把氣候寫進建築法規",
@@ -2399,17 +2421,6 @@
         "fn": 5
       },
       {
-        "path": "knowledge/People/陳樹菊.md",
-        "title": "陳樹菊：一個台東菜販，用五十年菜錢捐出數千萬的慈善人生",
-        "category": "People",
-        "curation": null,
-        "curationReason": null,
-        "reason": "3 軸弱：字數 1504、零媒體、段落 26 段／中位 45 字",
-        "cover": "none",
-        "cjk": 1504,
-        "fn": 13
-      },
-      {
         "path": "knowledge/People/陳澄波.md",
         "title": "陳澄波",
         "category": "People",
@@ -2452,17 +2463,6 @@
         "cover": "none",
         "cjk": 1864,
         "fn": 0
-      },
-      {
-        "path": "knowledge/People/魏哲家.md",
-        "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1322、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 1322,
-        "fn": 5
       },
       {
         "path": "knowledge/People/魏德聖.md",
@@ -3061,16 +3061,16 @@
     "knowledge/Technology/報禁解除.md",
     "knowledge/Politics/議員制度.md",
     "knowledge/People/唐新民.md",
-    "knowledge/Politics/九合一選舉是什麼.md",
     "knowledge/People/徐巧芯.md",
-    "knowledge/People/施明德.md",
-    "knowledge/Politics/村里長制度.md",
     "knowledge/Society/太陽花學運.md",
-    "knowledge/Society/台灣的道德課去哪了.md",
-    "knowledge/People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
-    "knowledge/People/黃宏成台灣阿成世界偉人財神總統.md",
+    "knowledge/People/施明德.md",
+    "knowledge/Politics/九合一選舉是什麼.md",
+    "knowledge/Politics/村里長制度.md",
     "knowledge/People/凹與山.md",
+    "knowledge/Society/台灣的道德課去哪了.md",
+    "knowledge/People/魏哲家.md",
     "knowledge/People/賴清德.md",
+    "knowledge/People/陳樹菊.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/台灣官方網站資源重寫.md",
@@ -3601,6 +3601,7 @@
     "knowledge/People/波特王.md",
     "knowledge/People/王冠閎.md",
     "knowledge/People/王大閎.md",
+    "knowledge/People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
     "knowledge/People/王小棣.md",
     "knowledge/People/王建民.md",
     "knowledge/People/王永慶.md",
@@ -3676,16 +3677,15 @@
     "knowledge/People/陳建騏.md",
     "knowledge/People/陳昇.md",
     "knowledge/People/陳映真.md",
-    "knowledge/People/陳樹菊.md",
     "knowledge/People/陳水扁.md",
     "knowledge/People/陳澄波.md",
     "knowledge/People/陳玉勳.md",
     "knowledge/People/陳菊.md",
     "knowledge/People/陽岱鋼.md",
     "knowledge/People/韓國瑜.md",
+    "knowledge/People/顏睿軍.md",
     "knowledge/People/馬偕.md",
     "knowledge/People/高俊明.md",
-    "knowledge/People/魏哲家.md",
     "knowledge/People/魏如萱.md",
     "knowledge/People/魏德聖.md",
     "knowledge/People/魚條.md",
@@ -3693,6 +3693,7 @@
     "knowledge/People/黃光雄.md",
     "knowledge/People/黃國珍.md",
     "knowledge/People/黃土水.md",
+    "knowledge/People/黃宏成台灣阿成世界偉人財神總統.md",
     "knowledge/People/黃少雍.md",
     "knowledge/People/黃春明.md",
     "knowledge/People/黃氏兄弟.md",
@@ -13416,6 +13417,16 @@
       "m": 0,
       "d": 0,
       "f": 0
+    },
+    "knowledge/People/顏睿軍.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 1
     },
     "knowledge/People/館長陳之漢.md": {
       "c": "local",
