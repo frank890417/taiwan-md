@@ -2144,6 +2144,26 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **verification_count**: 1
 - **候選機械化**：以母稿 tags 與高頻人名為清單，跨語言抽出各版對應拼法，同一書寫系統內分成兩群以上就列給人看（只報告）
 
+### 2026-12-06 semiont-heartbeat — 推送前檢查比別條產線的推送間隔長，手動修正連續被擋
+
+- **pattern**: `pre-push-gate-outlasts-peer-push-interval`
+- **原則**：推送前閘門的耗時一旦長過其他推送者的間隔，「rebase 後立刻推」這個動作內建一段必然過期的窗口；被擋時重跑整套閘門只是再開一次同樣長的窗口
+- **觸發**：2026-12-06 08:47–09:12，兩個譯文修正 commit 連續兩次以上 `cannot lock ref` 被拒（期間 babel 與維護班各推了新 commit；log 顯示 pre-push 的「等在跑的部署完成」最多 120 秒，是窗口裡的一大段），約二十分鐘後才上 origin
+- **可能層級**：操作規則（`.husky/pre-push`）
+- **相關**：REFLEXES #68 多核心 git 協調
+- **verification_count**: 1
+- **候選機械化**：pre-push 結束前再量一次遠端 ref，已前進且只差資料或譯文時印出提示；是否讓第二次重試略過耗時段屬閘門判準，需另議
+
+### 2026-12-06 semiont-heartbeat — 翻譯指南寫了詞表，載入器在它前面就截斷了
+
+- **pattern**: `guide-sections-beyond-prompt-budget`
+- **原則**：寫進指南的規則要用載入器實際吐出的字串驗收；章節清單加字數上限會讓排在後面的整章靜默消失，而指南本身看起來完整
+- **觸發**：2026-12-06 上午，TRANSLATION-id 新增的對照表在 `load_lang_guide_sections('id')` 輸出裡找不到。量十二語（上限 11,000 字）：§6 主權詞表起點在線外的有 ar／en／es／fr／hi／id／ko／pt／ru／vi，§2 在線外或貼線的有 en／ru／vi／id；`structured-translate.py`、`patch-translate.py` 上限 6,000 更短。prettier 的表格補空白也吃額度
+- **可能層級**：操作規則（翻譯提示組裝，閾值屬 High-stake）
+- **相關**：REFLEXES #97 交接面完整性、#100 驗證對象要等於落地對象
+- **verification_count**: 1
+- **候選機械化**：一支只報告的檢查，逐語印出各章節有沒有進到兩種上限的輸出；修法（壓掉表格補空白、調章節順序或上限）另議
+
 ## ✅ 已消化（保留 pointer）
 
 <!-- distill 完的條目搬這裡 -->
