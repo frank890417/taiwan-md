@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T11:51:32+08:00",
-    "zhCommitHead": "b03fb788bd",
+    "lastUpdated": "2026-12-06T12:13:48+08:00",
+    "zhCommitHead": "21ce29b680",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -20,57 +20,57 @@
     "summary": {
       "en": {
         "total_zh": 1211,
-        "fresh": 1183,
+        "fresh": 1184,
         "stale": 6,
-        "metadata_stale": 18,
+        "metadata_stale": 17,
         "missing": 4,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1211,
-        "fresh": 1186,
+        "fresh": 1187,
         "stale": 4,
-        "metadata_stale": 18,
+        "metadata_stale": 17,
         "missing": 3,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1211,
-        "fresh": 1179,
+        "fresh": 1180,
         "stale": 8,
-        "metadata_stale": 19,
+        "metadata_stale": 18,
         "missing": 5,
         "orphan": 0
       },
       "es": {
         "total_zh": 1211,
-        "fresh": 1179,
+        "fresh": 1180,
         "stale": 10,
         "metadata_stale": 16,
-        "missing": 6,
+        "missing": 5,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1211,
-        "fresh": 1184,
+        "fresh": 1185,
         "stale": 5,
         "metadata_stale": 19,
-        "missing": 3,
+        "missing": 2,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1211,
-        "fresh": 1175,
+        "fresh": 1176,
         "stale": 13,
         "metadata_stale": 15,
-        "missing": 8,
+        "missing": 7,
         "orphan": 0
       },
       "id": {
         "total_zh": 1211,
-        "fresh": 1180,
+        "fresh": 1181,
         "stale": 9,
-        "metadata_stale": 20,
+        "metadata_stale": 19,
         "missing": 2,
         "orphan": 0
       },
@@ -100,17 +100,17 @@
       },
       "ru": {
         "total_zh": 1211,
-        "fresh": 1189,
+        "fresh": 1190,
         "stale": 3,
         "metadata_stale": 14,
-        "missing": 5,
+        "missing": 4,
         "orphan": 0
       },
       "de": {
         "total_zh": 1211,
-        "fresh": 1135,
+        "fresh": 1136,
         "stale": 28,
-        "metadata_stale": 46,
+        "metadata_stale": 45,
         "missing": 2,
         "orphan": 0
       }
@@ -3604,38 +3604,34 @@
         "ja": {
           "path": "ja/Music/little-tigers-taiwan-boy-band.md",
           "translatedFrom": "Music/小虎隊.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:3550fb52e312828d",
           "sourceBodyHash": "sha256:4cfd214b3bc19b4d",
-          "translatedAt": "2026-09-23T18:41:10+08:00",
+          "translatedAt": "2026-12-06T03:52:44.309421+00:00",
           "translationLastCommit": "2101a31b",
           "translationLastModified": "2026-11-19T01:20:34+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 43857,
+          "bytes": 44009,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Music/little-tigers-taiwan-boy-band.md",
           "translatedFrom": "Music/小虎隊.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:3550fb52e312828d",
           "sourceBodyHash": "sha256:4cfd214b3bc19b4d",
-          "translatedAt": "2026-09-08T15:54:37+08:00",
+          "translatedAt": "2026-12-06T03:53:19.416430+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 36986,
+          "bytes": 37212,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Music/little-tigers-taiwan-boy-band.md",
@@ -14540,7 +14536,20 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/taiwan-online-courses.md",
+          "translatedFrom": "Economy/台灣線上課程.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:6cd7f12f81f280d0",
+          "sourceBodyHash": "sha256:bfb44d22abf6820c",
+          "translatedAt": "2026-12-06T03:53:35.772162+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 31,
+          "bytes": 43918,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Economy/taiwan-online-courses.md",
@@ -14559,7 +14568,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Economy/taiwan-online-courses.md",
+          "translatedFrom": "Economy/台灣線上課程.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:6cd7f12f81f280d0",
+          "sourceBodyHash": "sha256:bfb44d22abf6820c",
+          "translatedAt": "2026-12-06T04:05:24.053902+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 31,
+          "bytes": 54452,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Economy/taiwan-online-courses.md",
@@ -21337,8 +21359,8 @@
           "sourceContentHash": "sha256:dab1935994996805",
           "sourceBodyHash": "sha256:3177611dae174f79",
           "translatedAt": "2026-12-06T02:09:06.666440+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "21ce29b6",
+          "translationLastModified": "2026-12-06T11:51:32+08:00",
           "inferred": false,
           "footnoteDefs": 44,
           "bytes": 47811,
@@ -21350,7 +21372,20 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Economy/taiwan-cryptocurrency-and-virtual-assets.md",
+          "translatedFrom": "Economy/台灣加密貨幣與虛擬資產.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:dab1935994996805",
+          "sourceBodyHash": "sha256:3177611dae174f79",
+          "translatedAt": "2026-12-06T03:56:30.279328+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 44,
+          "bytes": 55480,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -21394,7 +21429,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/taiwan-cryptocurrency-and-virtual-assets.md",
+          "translatedFrom": "Economy/台灣加密貨幣與虛擬資產.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:dab1935994996805",
+          "sourceBodyHash": "sha256:3177611dae174f79",
+          "translatedAt": "2026-12-06T03:47:15.202941+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 44,
+          "bytes": 85402,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Economy/taiwan-cryptocurrency-and-virtual-assets.md",
@@ -108139,20 +108187,18 @@
         "id": {
           "path": "id/People/lin-liang-childrens-literature.md",
           "translatedFrom": "People/林良.md",
-          "sourceCommitSha": "20dcddf339",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:ff949a14cc54475a",
           "sourceBodyHash": "sha256:99fcaed64626278d",
-          "translatedAt": "2026-11-25T06:43:19.310119+00:00",
+          "translatedAt": "2026-12-06T04:07:59.047838+00:00",
           "translationLastCommit": "5d0cc1bf",
           "translationLastModified": "2026-11-25T15:49:53+08:00",
           "inferred": false,
           "footnoteDefs": 37,
-          "bytes": 33898,
+          "bytes": 33824,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/lin-liang-childrens-literature.md",
@@ -162543,8 +162589,8 @@
           "sourceContentHash": "sha256:4084ed4b3480a75a",
           "sourceBodyHash": "sha256:70f421624b5717be",
           "translatedAt": "2026-12-06T03:12:24.805023+00:00",
-          "translationLastCommit": "87b8a46d",
-          "translationLastModified": "2026-12-03T06:10:43+08:00",
+          "translationLastCommit": "21ce29b6",
+          "translationLastModified": "2026-12-06T11:51:32+08:00",
           "inferred": false,
           "footnoteDefs": 33,
           "bytes": 48078,
@@ -227574,20 +227620,18 @@
         "de": {
           "path": "de/Culture/taiwan-new-idol-generation.md",
           "translatedFrom": "Culture/台灣新偶像世代.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:8258a0ced6980600",
           "sourceBodyHash": "sha256:3dda77b7510dd761",
-          "translatedAt": "2026-09-15T19:45:39+08:00",
+          "translatedAt": "2026-12-06T03:52:05.082111+00:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 25452,
+          "bytes": 25908,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -244200,20 +244244,18 @@
         "en": {
           "path": "en/Culture/taiwan-cats-eye-nephrite.md",
           "translatedFrom": "Culture/貓眼石.md",
-          "sourceCommitSha": "998b8bdb1",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:51233924254f4114",
           "sourceBodyHash": "sha256:3a79800811848f46",
-          "translatedAt": "2026-09-22T08:09:26+08:00",
+          "translatedAt": "2026-12-06T03:52:20.800611+00:00",
           "translationLastCommit": "d4313da8",
           "translationLastModified": "2026-09-22T10:20:03+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 36580,
+          "bytes": 36729,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/taiwan-cats-eye-nephrite.md",
