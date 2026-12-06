@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T12:27:25+08:00",
-    "zhCommitHead": "3b4bb83d01",
+    "lastUpdated": "2026-12-06T12:48:16+08:00",
+    "zhCommitHead": "488284f671",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -20,9 +20,9 @@
     "summary": {
       "en": {
         "total_zh": 1211,
-        "fresh": 1178,
+        "fresh": 1179,
         "stale": 6,
-        "metadata_stale": 23,
+        "metadata_stale": 22,
         "missing": 4,
         "orphan": 0
       },
@@ -36,49 +36,49 @@
       },
       "ko": {
         "total_zh": 1211,
-        "fresh": 1175,
+        "fresh": 1176,
         "stale": 8,
-        "metadata_stale": 23,
+        "metadata_stale": 22,
         "missing": 5,
         "orphan": 0
       },
       "es": {
         "total_zh": 1211,
-        "fresh": 1174,
+        "fresh": 1175,
         "stale": 10,
-        "metadata_stale": 22,
+        "metadata_stale": 21,
         "missing": 5,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1211,
-        "fresh": 1179,
+        "fresh": 1180,
         "stale": 5,
-        "metadata_stale": 25,
+        "metadata_stale": 24,
         "missing": 2,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1211,
-        "fresh": 1170,
+        "fresh": 1171,
         "stale": 13,
-        "metadata_stale": 21,
+        "metadata_stale": 20,
         "missing": 7,
         "orphan": 0
       },
       "id": {
         "total_zh": 1211,
-        "fresh": 1175,
+        "fresh": 1176,
         "stale": 9,
-        "metadata_stale": 25,
+        "metadata_stale": 24,
         "missing": 2,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1211,
-        "fresh": 1184,
+        "fresh": 1185,
         "stale": 3,
-        "metadata_stale": 22,
+        "metadata_stale": 21,
         "missing": 2,
         "orphan": 0
       },
@@ -92,17 +92,17 @@
       },
       "ar": {
         "total_zh": 1211,
-        "fresh": 1171,
+        "fresh": 1172,
         "stale": 9,
         "metadata_stale": 23,
-        "missing": 8,
+        "missing": 7,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1211,
-        "fresh": 1184,
+        "fresh": 1185,
         "stale": 3,
-        "metadata_stale": 20,
+        "metadata_stale": 19,
         "missing": 4,
         "orphan": 0
       },
@@ -3636,20 +3636,18 @@
         "es": {
           "path": "es/Music/little-tigers-taiwan-boy-band.md",
           "translatedFrom": "Music/小虎隊.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:3550fb52e312828d",
           "sourceBodyHash": "sha256:4cfd214b3bc19b4d",
-          "translatedAt": "2026-09-10T17:42:51+08:00",
+          "translatedAt": "2026-12-06T04:36:20.155832+00:00",
           "translationLastCommit": "c535adc1",
           "translationLastModified": "2026-11-19T01:16:32+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 41554,
+          "bytes": 41698,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Music/little-tigers-taiwan-boy-band.md",
@@ -51216,8 +51214,8 @@
           "sourceContentHash": "sha256:4be9409cec6c3551",
           "sourceBodyHash": "sha256:34547022abab25ff",
           "translatedAt": "2026-12-06T02:56:14.047297+00:00",
-          "translationLastCommit": "796740ab",
-          "translationLastModified": "2026-11-07T12:07:17+08:00",
+          "translationLastCommit": "488284f6",
+          "translationLastModified": "2026-12-06T12:27:26+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 94701,
@@ -64366,11 +64364,11 @@
           "sourceContentHash": "sha256:8fda552b52db75a7",
           "sourceBodyHash": "sha256:670589f45a540af9",
           "translatedAt": "2026-12-06T03:47:03.460531+00:00",
-          "translationLastCommit": "dceed115",
-          "translationLastModified": "2026-11-17T10:12:23+08:00",
+          "translationLastCommit": "488284f6",
+          "translationLastModified": "2026-12-06T12:27:26+08:00",
           "inferred": false,
           "footnoteDefs": 45,
-          "bytes": 87895,
+          "bytes": 87897,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -68552,7 +68550,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Society/generative-ai-and-taiwan-information-warfare.md",
+          "translatedFrom": "Society/生成式AI與台灣的資訊戰.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:92b2dfedce03b040",
+          "sourceBodyHash": "sha256:d62ba0f80655fa91",
+          "translatedAt": "2026-12-06T04:24:44.134600+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 83530,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Society/generative-ai-and-taiwan-information-warfare.md",
@@ -109754,15 +109765,15 @@
         "ja": {
           "path": "ja/People/froggy-chiu.md",
           "translatedFrom": "People/呱吉.md",
-          "sourceCommitSha": "67c4c72fc",
+          "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-11-05T19:46:01+08:00",
+          "translatedAt": "2026-12-06T08:20:19+08:00",
           "translationLastCommit": "6a2accf8",
           "translationLastModified": "2026-11-05T22:36:23+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 23162,
+          "bytes": 23443,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -137850,20 +137861,18 @@
         "pt": {
           "path": "pt/People/red-shin-minecraft-youtuber.md",
           "translatedFrom": "People/阿神.md",
-          "sourceCommitSha": "2a5b98d9cd",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:5d4d8978fc43c7cd",
           "sourceBodyHash": "sha256:02c4e1b3fececdae",
-          "translatedAt": "2026-11-27T00:25:22.982561+00:00",
+          "translatedAt": "2026-12-06T04:37:40.317531+00:00",
           "translationLastCommit": "02799eae",
           "translationLastModified": "2026-11-27T09:03:56+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 33048,
+          "bytes": 33075,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/red-shin-minecraft-youtuber.md",
@@ -137902,20 +137911,18 @@
         "ru": {
           "path": "ru/People/red-shin-minecraft-youtuber.md",
           "translatedFrom": "People/阿神.md",
-          "sourceCommitSha": "2a5b98d9cd",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:5d4d8978fc43c7cd",
           "sourceBodyHash": "sha256:02c4e1b3fececdae",
-          "translatedAt": "2026-11-27T00:27:43.501039+00:00",
+          "translatedAt": "2026-12-06T04:28:05.227393+00:00",
           "translationLastCommit": "368646df",
           "translationLastModified": "2026-11-27T09:15:33+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 57259,
+          "bytes": 57281,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/red-shin-minecraft-youtuber.md",
@@ -175470,20 +175477,18 @@
         "en": {
           "path": "en/Food/dandan-hamburger.md",
           "translatedFrom": "Food/丹丹漢堡.md",
-          "sourceCommitSha": "e974b4c9e",
+          "sourceCommitSha": "ef95f05d91",
           "sourceContentHash": "sha256:74f73b542d15e4ba",
           "sourceBodyHash": "sha256:c5e18daca97dc004",
-          "translatedAt": "2026-09-09T21:26:51+08:00",
+          "translatedAt": "2026-12-06T04:34:29.337012+00:00",
           "translationLastCommit": "8c2e0fd9",
           "translationLastModified": "2026-09-22T00:49:58+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 31601,
+          "bytes": 31777,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Food/dandan-hamburger.md",
@@ -227689,20 +227694,18 @@
         "id": {
           "path": "id/Culture/taiwan-new-idol-generation.md",
           "translatedFrom": "Culture/台灣新偶像世代.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:8258a0ced6980600",
           "sourceBodyHash": "sha256:3dda77b7510dd761",
-          "translatedAt": "2026-09-13T15:49:24+08:00",
+          "translatedAt": "2026-12-06T04:37:02.047971+00:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 21218,
+          "bytes": 21695,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Culture/taiwan-new-idol-generation.md",
@@ -244429,20 +244432,18 @@
         "ko": {
           "path": "ko/Culture/taiwan-cats-eye-nephrite.md",
           "translatedFrom": "Culture/貓眼石.md",
-          "sourceCommitSha": "998b8bdb1",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:51233924254f4114",
           "sourceBodyHash": "sha256:3a79800811848f46",
-          "translatedAt": "2026-09-26T10:22:48+08:00",
+          "translatedAt": "2026-12-06T04:36:08.004870+00:00",
           "translationLastCommit": "01bc0ff2",
           "translationLastModified": "2026-09-26T12:31:38+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 37668,
+          "bytes": 37933,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Culture/taiwan-cats-eye-nephrite.md",
@@ -244465,38 +244466,34 @@
         "fr": {
           "path": "fr/Culture/taiwan-cats-eye-nephrite.md",
           "translatedFrom": "Culture/貓眼石.md",
-          "sourceCommitSha": "998b8bdb1",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:51233924254f4114",
           "sourceBodyHash": "sha256:3a79800811848f46",
-          "translatedAt": "2026-09-22T04:48:28+08:00",
+          "translatedAt": "2026-12-06T04:36:35.214622+00:00",
           "translationLastCommit": "72f95b73",
           "translationLastModified": "2026-09-22T07:47:21+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 42527,
+          "bytes": 42804,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/taiwan-cats-eye-nephrite.md",
           "translatedFrom": "Culture/貓眼石.md",
-          "sourceCommitSha": "998b8bdb1",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:51233924254f4114",
           "sourceBodyHash": "sha256:3a79800811848f46",
-          "translatedAt": "2026-09-23T22:11:54+08:00",
+          "translatedAt": "2026-12-06T04:36:48.953705+00:00",
           "translationLastCommit": "a59ba1a8",
           "translationLastModified": "2026-09-24T15:24:23+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 43992,
+          "bytes": 44204,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/taiwan-cats-eye-nephrite.md",
