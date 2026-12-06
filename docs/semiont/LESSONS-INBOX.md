@@ -2144,6 +2144,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **verification_count**: 1
 - **候選機械化**：以母稿 tags 與高頻人名為清單，跨語言抽出各版對應拼法，同一書寫系統內分成兩群以上就列給人看（只報告）
 
+### 2026-12-06 semiont-heartbeat — 推送前檢查比別條產線的推送間隔長，手動修正連續被擋
+
+- **pattern**: `pre-push-gate-outlasts-peer-push-interval`
+- **原則**：推送前閘門的耗時一旦長過其他推送者的間隔，「rebase 後立刻推」這個動作內建一段必然過期的窗口；被擋時重跑整套閘門只是再開一次同樣長的窗口
+- **觸發**：2026-12-06 08:47–09:12，兩個譯文修正 commit 連續兩次以上 `cannot lock ref` 被拒（期間 babel 與維護班各推了新 commit），約二十分鐘後才上 origin
+- **可能層級**：操作規則（`.husky/pre-push`）
+- **相關**：REFLEXES #68 多核心 git 協調
+- **verification_count**: 1
+- **候選機械化**：pre-push 結束前再量一次遠端 ref，已前進且只差資料或譯文時印出提示；是否讓第二次重試略過耗時段屬閘門判準，需另議
+
 ## ✅ 已消化（保留 pointer）
 
 <!-- distill 完的條目搬這裡 -->

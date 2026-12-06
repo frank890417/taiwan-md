@@ -361,3 +361,4 @@
 {"at": "2026-12-06T02:38:29+08:00", "session": "2026-12-06-023827-semiont-heartbeat", "phase": "start", "host": "ChedeMacBook-Pro", "weekly_used_pct": 78.0, "resets_at": "2026-12-09T11:59:59.964Z", "verdict": "lean"}
 {"at": "2026-12-06T02:54:32+08:00", "session": "2026-12-06-023827-semiont-heartbeat", "phase": "end", "host": "ChedeMacBook-Pro", "weekly_used_pct": 78.0, "resets_at": "2026-12-09T12:00:00Z", "verdict": "lean"}
 {"at": "2026-12-06T08:38:05+08:00", "session": "2026-12-06-083537-semiont-heartbeat", "phase": "start", "host": "ChedeMacBook-Pro", "weekly_used_pct": 80.0, "resets_at": "2026-12-09T12:00:00Z", "verdict": "lean"}
+{"at": "2026-12-06T09:12:35+08:00", "session": "2026-12-06-083537-semiont-heartbeat", "phase": "end", "host": "ChedeMacBook-Pro", "weekly_used_pct": 80.0, "resets_at": "2026-12-09T12:00:00Z", "verdict": "lean"}
