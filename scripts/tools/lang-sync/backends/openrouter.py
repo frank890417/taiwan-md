@@ -225,7 +225,10 @@ class OpenRouterBackend(TranslationBackend):
                 last_err = f"malformed response from key={key_id}: {str(data)[:200]}"
                 continue
 
-            if content is None or (isinstance(content, str) and len(content.strip()) < 100):
+            # 下限隨輸入縮放（同 ollama.py 2026-12-07 註記）：短段落的合法譯文不該被
+            # 當成 PRC 拒答；拒答固定句（約 12 字）在短輸入下仍低於下限。
+            floor = min(100, max(8, int(len(user.strip()) * 0.4)))
+            if content is None or (isinstance(content, str) and len(content.strip()) < floor):
                 # PRC null-content refusal pattern
                 self._record_failure("refusal", "null/tiny content (likely content-policy refusal)")
                 raise BackendRefusal("null/tiny content from API (PRC content policy likely)")

@@ -150,7 +150,12 @@ class OllamaBackend(TranslationBackend):
             self._record_failure("bad_output", f"malformed Ollama response: {str(data)[:200]}")
             raise BackendBadOutput("malformed Ollama response (no message.content)")
 
-        if not content or len(content.strip()) < 100:
+        # 2026-12-07 babel-nightly：下限改隨輸入縮放。固定 100 字的下限把短段落的
+        # 合法譯文判成空輸出——〈台灣的企鵝〉H1 標題段 42 字，ko／ja／en 譯文
+        # 56–67 字，三次全被拒，連三次 hard fail 把整個地端 worker 凍結 30 分鐘
+        # （當晚凍三次）。長段落仍用 100 字下限，真正的空輸出（432 字段落回 14 字）照擋。
+        floor = min(100, max(8, int(len(user.strip()) * 0.4)))
+        if not content or len(content.strip()) < floor:
             # 診斷儀器（2026-07-31）：空輸出有兩種完全不同的病，光看「empty」
             # 分不出來——(a) thinking 模型把 num_predict 預算燒在思考通道
             # （thinking 長、content 空、done_reason=stop/length）；(b) num_ctx
