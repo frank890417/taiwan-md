@@ -1,8 +1,8 @@
 ---
 title: 'Đồng Đài Tệ: Từ tỷ giá bốn vạn đổi một đồng cho đến khi trở thành tiền tệ quốc gia vào năm 2000'
 description: 'Ngày 15 tháng 6 năm 1949, bốn vạn đồng cũ đã được đổi lấy một đồng mới. Tờ tiền mà người dân dùng để mua bữa sáng hàng ngày này, lại phải đến tận năm 2000 mới chính thức được quy định là tiền tệ của Trung Hoa Dân Quốc. Nó đã trải qua lạm phát phi mã, tiền giấy giới hạn tại Kim Môn và sự tiếp quản của Ngân hàng Trung ương, đồng thời chứa đựng ký ức về núi rừng, Phủ Tổng thống và một hòn đảo. Lịch sử của Đồng Đài Tệ là câu chuyện về cách một cuộc khủng hoảng dần trở thành niềm tin thường nhật.'
+date: 2026-08-17
 category: 'Economy'
-subcategory: '經濟發展'
 tags:
   [
     'Đồng Đài Tệ',
@@ -11,17 +11,23 @@ tags:
     'tiền giấy',
     'Ngân hàng Trung ương',
   ]
+subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
-date: 2026-08-17
-readingTime: 8
+featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
-featured: false
+image: '/article-images/economy/central-bank-roc-main-building-2023.webp'
+imageCredit: 'Yu tptw / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg'
+readingTime: 8
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: 'a8354bde0'
-sourceContentHash: 'sha256:4d797183a6dc8cc5'
-sourceBodyHash: 'sha256:8d5699b86714ee17'
-translatedAt: '2026-09-15T06:51:28+08:00'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:82ff83a5974bef45'
+sourceBodyHash: 'sha256:f0e09241a66b11bc'
+translatedAt: '2026-12-06T12:52:53.440377+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Ngày 15 tháng 6 năm 1949, Đài Loan đã dùng bốn vạn đồng cũ để đổi lấy một đồng mới, cố gắng nhấn nút dừng cho một cuộc lạm phát đã mất kiểm soát. Điều kỳ lạ là, loại tiền tệ thực tế được sử dụng hàng ngày này, lại phải đến tận năm 2000 mới chính thức được quy định là tiền tệ của Trung Hoa Dân Quốc. Do đó, câu chuyện về Đồng Đài Tệ không chỉ là việc đổi tiền, mà còn là một lịch sử về sự đuổi kịp giữa niềm tin, tên gọi pháp lý và đời sống sinh hoạt.
@@ -54,25 +60,25 @@ Một ngày sau khi Đồng Đài Tệ mới được phát hành, Chính phủ 
 
 ## Một tờ tiền, hai cái tên
 
-![Tòa nhà Trụ sở Ngân hàng Đài Loan, ngân hàng này từng phụ trách việc phát hành Đồng Đài Tệ](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bank_of_Taiwan_Head_Office_Building_20070727.jpg/1280px-Bank_of_Taiwan_Head_Office_Building_20070727.jpg)
+![Tòa nhà chính hành Ngân hàng Đài Loan, ngân hàng này từng đảm nhận việc phát hành Đồng Đài Tệ mới](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bank_of_Taiwan_Head_Office_Building_20070727.jpg/1280px-Bank_of_Taiwan_Head_Office_Building_20070727.jpg)
 
-_Hình ảnh: Carpkazu, CC BY-SA 2.5. Xem [Trang chi tiết hình ảnh Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bank_of_Taiwan_Head_Office_Building_20070727.jpg) và [Điều khoản cấp phép](https://creativecommons.org/licenses/by-sa/2.5/deed.en)._
+_Hình ảnh: Carpkazu, CC BY-SA 2.5. Xem [trang chi tiết hình ảnh Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bank_of_Taiwan_Head_Office_Building_20070727.jpg) và [điều khoản cấp phép](https://creativecommons.org/licenses/by-sa/2.5/deed.en)._
 
-Tòa nhà này không phải là cỗ máy phát hành Đồng Đài Tệ mới, nhưng nó lại là một điểm vào tốt trong lịch sử thể chế. Từ năm 1946, Ngân hàng Đài Loan đã phụ trách việc phát hành Đài Tệ hậu chiến và sau này là Đồng Đài Tệ mới. Tên tổ chức in trên tiền đôi khi xuất hiện trước cả thân phận tiền tệ theo pháp luật trong đời sống thường nhật của người dân. [^3]
+Tòa nhà này không phải là máy móc phát hành Đồng Đài Tệ mới, nhưng lại là một lối vào tốt trong lịch sử chế độ. Từ năm 1946, Ngân hàng Đài Loan đảm nhận việc phát hành Đài tệ sau chiến tranh và sau này là Đồng Đài Tệ mới. Tên cơ quan trên tờ tiền đã đi vào đời sống hàng ngày của người dân sớm hơn là danh tính pháp lý của đồng tiền. [^3]
 
-Đồng Đài Tệ mới được lưu hành sớm, nhưng thân phận pháp lý lại mơ hồ trong thời gian dài. Sau khi chính phủ di chuyển đến Đài Loan vào cuối năm 1949, Ngân hàng Trung ương đã thu hẹp tổ chức, và nhiều nghiệp vụ được ủy thác cho Ngân hàng Đài Loan thực hiện, bao gồm cả việc phát hành tiền giấy. Trên tờ tiền in tên Ngân hàng Đài Loan, nhưng quyền sở hữu tiền tệ dần quay trở lại với Ngân hàng Trung ương. [^2]
+Đồng Đài Tệ mới thực tế lưu thông rất sớm, nhưng danh tính pháp lý của nó lại mờ nhạt trong thời gian dài. Cuối năm 1949, sau khi chính phủ chuyển đến Đài Loan, Ngân hàng Trung ương thu hẹp tổ chức, ủy thác nhiều nghiệp vụ cho Ngân hàng Đài Loan lo, trong đó có phát hành tiền giấy. Trên tờ tiền in tên Ngân hàng Đài Loan, nhưng quyền trách nhiệm tiền tệ phía sau lại dần trở về Ngân hàng Trung ương. [^2]
 
-Ngân hàng Trung ương tái hoạt động vào ngày 1 tháng 7 năm 1961, và sau đó vẫn ủy thác cho Ngân hàng Đài Loan đại diện phát hành tiền giấy. Sự sắp xếp này khiến cùng một tờ tiền mang hai thân phận: nó là tiền mà người dân Đài Loan sử dụng hàng ngày, nhưng cũng là di sản thể chế chưa hoàn toàn giải quyết được tên gọi pháp lý và quyền hạn trung ương. [^2] [^3]
+Ngân hàng Trung ương ngày 1 tháng 7 năm 1961 khôi phục hoạt động, sau đó vẫn ủy thác Ngân hàng Đài Loan đại lý phát hành tiền giấy. An排 này khiến cùng một tờ tiền mang hai danh tính: nó là đồng tiền người Đài Loan dùng hàng ngày, cũng là di sản chế độ chưa kịp giải quyết hoàn toàn về tên gọi pháp lý và quyền trách trung ương. [^2] [^3]
 
-![Tòa nhà số 1 và tòa nhà số 2 của Ngân hàng Trung ương, Ngân hàng Trung ương tái hoạt động ở Đài Loan vào năm 1961](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Central_Bank_of_ROC_Main_Building_20230510.jpg/1280px-Central_Bank_of_ROC_Main_Building_20230510.jpg)
+![Tòa nhà thứ nhất và thứ hai của Ngân hàng Trung ương, Ngân hàng Trung ương năm 1961 khôi phục hoạt động tại Đài Loan](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Central_Bank_of_ROC_Main_Building_20230510.jpg/1280px-Central_Bank_of_ROC_Main_Building_20230510.jpg)
 
-_Hình ảnh: Yu tptw, CC BY-SA 4.0. Xem [Trang chi tiết hình ảnh Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg) và [Điều khoản cấp phép](https://creativecommons.org/licenses/by-sa/4.0/deed.en)._
+_Hình ảnh: Yu tptw, CC BY-SA 4.0. Xem [trang chi tiết hình ảnh Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg) và [điều khoản cấp phép](https://creativecommons.org/licenses/by-sa/4.0/deed.en)._
 
-Sự lúng túng này không chỉ được cảm nhận qua các tài liệu quan liêu. Các báo cáo lịch sử của tờ _Taipei Times_ bằng tiếng Anh đã chỉ ra rằng, trong một thời gian dài, Đồng Đài Tệ mới bị coi là "tiền tệ địa phương", ngay cả khi nó đã là công cụ giao dịch hợp pháp trên thực tế của Đài Loan từ lâu. Sau khi Ngân hàng Trung ương tái hoạt động vào năm 1961, sự sắp xếp về quyền phát hành vẫn chưa xóa bỏ được mâu thuẫn về tên gọi này. [^5]
+Sự khó xử này không chỉ cảm nhận được trong văn kiện quan cách. Báo tiếng Anh《Taipei Times》 trong báo cáo lịch sử chỉ ra rằng, Đồng Đài Tệ mới trong một thời gian dài được xem là «tiền tệ địa phương», dù nó sớm đã là công cụ giao dịch hợp pháp thực tế của Đài Loan. Sau khi Ngân hàng Trung ương khôi phục hoạt động năm 1961, sự sắp xếp về quyền phát hành vẫn chưa ngay lập tức xóa bỏ mâu thuẫn tên gọi này. [^5]
 
-Năm 1991, đồng Ngân Nguyên vốn là tiền tệ hợp pháp đã bị bãi bỏ, khiến Đài Loan có một giai đoạn "sử dụng Đồng Đài Tệ mới trên thực tế nhưng văn bản pháp lý vẫn chưa theo kịp". Mãi đến tháng 1 năm 2000, Viện Hành chính mới công bố các quy định phát hành liên quan, xác định rõ ràng tiền tệ của Trung Hoa Dân Quốc là Đồng Đài Tệ mới. Và vào tháng 7 cùng năm, Ngân hàng Trung ương bắt đầu tự mình phát hành Đồng Đài Tệ mới. [^3] [^5]
+Năm 1991, ngân nguyên vốn là tiền tệ pháp định bị bãi bỏ, Đài Loan một thời rơi vào trạng thái «thực tế dùng Đồng Đài Tệ mới, văn bản pháp luật vẫn chưa kịp theo kịp». Cho đến tháng 1 năm 2000, Nguyên chính viện công bố quy định phát hành liên quan, quy định rõ tiền tệ của Trung Hoa Dân Quốc (Đài Loan) là Đồng Đài Tệ mới. Cùng năm tháng 7, Ngân hàng Trung ương bắt đầu trực tiếp phát hành Đồng Đài Tệ mới. [^3] [^5]
 
-📝 Ghi chú người biên tập: Một xã hội có thể sử dụng một loại tiền nào đó như tiền quốc gia trước khi pháp luật công nhận điều mà mọi người đã biết từ nhiều năm trước.
+📝 Ghi chú người bảo tàng: Một xã hội có thể trước dùng một loại tiền thành tiền của quốc gia, pháp luật mới sau nhiều năm công nhận điều mà mọi người sớm đã biết.
 
 ## Tiền giấy Kim Môn, nhắc nhở bạn rằng tiền tệ cũng có địa lý
 
@@ -126,20 +132,20 @@ Nhưng lịch sử mà Đồng Đài Tệ mới để lại vẫn còn trong ví
 
 ## Tài liệu tham khảo
 
-[^1]: [Cục Quản lý Hồ sơ Ủy ban Phát triển Quốc gia: Bốn vạn đổi một đồng: Việc phát hành và lưu thông Đồng Đài Tệ mới](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Dựa trên hồ sơ của Viện Hành chính, Ngân hàng Đài Loan và Ngân hàng Trung ương giải thích cải cách tiền tệ năm 1949, tỷ giá bốn vạn đổi một, giới hạn phát hành, lạm phát phi mã và tiền giấy giới hạn Kim Môn Mã Tổ.
+[^1]: [Cục Quản lý Văn bản Ủy ban Phát triển Quốc gia: 40.000 đổi 1: Phát hành và lưu thông Tân Đài tệ](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Dựa trên hồ sơ của Viện Hành chính, Ngân hàng Đài Loan và Ngân hàng Trung ương để giải thích cải cách chế độ tiền tệ năm 1949, tỷ giá 40.000 đổi 1, giới hạn phát hành, lạm phát dữ dội và tiền giấy giới hạn vùng Kinmen-Matsu.
 
-[^2]: [Cục Quản lý Hồ sơ Ủy ban Phát triển Quốc gia: Từ ngang sang dọc: Việc phát hành và tiến hóa của tiền giấy Đồng Đài Tệ mới](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Dựa trên hồ sơ quốc gia theo dõi tiền giấy khổ ngang, sự tái hoạt động của Ngân hàng Trung ương, việc phát hành phân khu tại các đảo ngoài khơi, thiết kế tờ một trăm đồng và những thay đổi thể chế khi tự phát hành vào năm 2000.
+[^2]: [Cục Quản lý Văn bản Ủy ban Phát triển Quốc gia: Chuyển từ dọc sang ngang: Phát hành và diễn biến tiền giấy Tân Đài tệ](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Sử dụng hồ sơ quốc gia để theo dõi tiền giấy ngang, Ngân hàng Trung ương tái hoạt động, phát hành phân khu ngoại đảo, thiết kế tiền 100 nguyên và thay đổi thể chế phát hành trực tiếp năm 2000.
 
-[^3]: [Bảo tàng Tài chính: Tờ mẫu Đồng Đài Tệ do Ngân hàng Đài Loan phát hành](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Tài liệu lịch sử tiếng Anh của Bộ Tài chính tổng hợp quá trình phát hành Đài Tệ và Đồng Đài Tệ mới, hệ thống dự trữ, sự thay đổi mệnh giá, việc Ngân hàng Trung ương tiếp quản và kỹ thuật in chống giả.
+[^3]: [Bảo tàng Bộ Tài chính: Ngân hàng Đài Loan phát hành tiền mẫu Tân Đài tệ](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Tài liệu lịch sử tiếng Anh của Bộ Tài chính tổng hợp lịch sử phát hành Đài tệ và Tân Đài tệ, chế độ chuẩn bị, thay đổi mệnh giá, Ngân hàng Trung ương tiếp quản và công nghệ in chống giả.
 
-[^4]: [Ngân hàng Trung ương: Tiền giấy và xu Đồng Đài Tệ mới](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — Ngân hàng Trung ương giải thích về bộ tiền tệ mới năm 2000, thành phần mệnh giá, các loại xu và tỷ lệ của các mệnh giá tờ tiền trong tổng giá trị lưu thông vào năm 2014.
+[^4]: [Ngân hàng Trung ương: Tiền giấy và tiền xu Tân Đài tệ](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — Ngân hàng Trung ương giải thích về loạt tiền mới năm 2000, cấu thành mệnh giá, loại tiền xu và tỷ trọng các mệnh giá tiền giấy trong tổng giá trị lưu thông năm 2014.
 
-[^5]: [Taipei Times: Đài Loan theo thời gian: Đồng Đài Tệ mới trở thành tiền tệ quốc gia như thế nào](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Dựa trên báo cáo lịch sử bằng tiếng Anh, phân tích tranh cãi về tên gọi của Đồng Đài Tệ mới từ tiền tệ địa phương đến tiền tệ hợp pháp, sự tái hoạt động của Ngân hàng Trung ương và quy định năm 2000.
+[^5]: [Taipei Times: Taiwan in Time: Làm thế nào Tân Đài tệ trở thành tiền tệ quốc gia](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Bài báo lịch sử tiếng Anh tổng hợp tranh chấp tên gọi của Tân Đài tệ từ tiền tệ địa phương thành tiền tệ pháp định, sự tái hoạt động của Ngân hàng Trung ương và định vị pháp lý năm 2000.
 
-[^6]: [G. E. Makinen: Lạm phát phi mã và ổn định của Đài Loan giai đoạn 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Trang chi tiết bài báo tạp chí kinh tế được thu thập bởi RePEc, ghi lại mục lục và bối cảnh học thuật về nghiên cứu lạm phát và ổn định của Đài Loan từ năm 1945 đến 1952.
+[^6]: [G. E. Makinen: Lạm phát dữ dội tại Đài Loan và ổn định hóa năm 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Trang chi tiết bài báo kinh tế học được lập chỉ mục bởi RePEc, ghi lại thư mục và bối cảnh học thuật về nghiên cứu lạm phát và ổn định hóa tại Đài Loan năm 1945–1952.
 
-[^7]: [Bảo tàng tiền tệ Ngân hàng Trung ương: Tờ tiền và thiết kế kể một câu chuyện](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — Bảo tàng tiền tệ Ngân hàng Trung ương giải thích về núi non, kiến trúc, các loài sinh vật bản địa và hình ảnh chống giả trên tiền giấy hiện hành, đồng thời cung cấp bối cảnh cụ thể của từng mẫu mệnh giá.
+[^7]: [Bảo tàng Tiền tệ Ngân hàng Trung ương: Tiền giấy và thiết kế của nó kể một câu chuyện](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — Bảo tàng Tiền tệ Ngân hàng Trung ương giải thích về núi non, kiến trúc, loài bản địa và hình ảnh chống giả trên tiền giấy hiện hành, cũng như cung cấp bối cảnh cụ thể cho hình vẽ trên từng mệnh giá.
 
-[^8]: [Viện Lịch sử Đài Loan Viện Hàn lâm Khoa học Trung Hoa: Lạm phát phi mã hậu chiến ở Đài Loan (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Trang mục lục học thuật của Viện Nghiên cứu Lịch sử Đài Loan thuộc Viện Hàn lâm Khoa học Trung Hoa, cung cấp tên đề tài chính thức, tạp chí và phạm vi thời gian nghiên cứu về lạm phát phi mã hậu chiến của Ngô Thông Mẫn.
+[^8]: [Viện Sử học Đài Loan, Viện Hàn lâm Trung Hoa: Lạm phát giá dữ dội sau chiến tại Đài Loan (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Trang thư mục học thuật của Viện Sử học Đài Loan, Viện Hàn lâm Trung Hoa, cung cấp tiêu đề chính thức, ấn bản và phạm vi thời gian của nghiên cứu về lạm phát giá dữ dội sau chiến của Ngô Thông Min.
 
-[^9]: [Ngân hàng Đài Loan: Lịch sử ngân hàng](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — Trang lịch sử tiếng Anh của Ngân hàng Đài Loan giải thích bối cảnh thể chế trong hệ thống tài chính thời Nhật trị và hậu chiến, các nghiệp vụ quốc khố và phát hành tiền tệ.
+[^9]: [Ngân hàng Đài Loan: Lịch sử ngân hàng](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — Trang lịch sử tiếng Anh của Ngân hàng Đài Loan giải thích bối cảnh tổ chức của nó trong hệ thống tài chính thời kỳ Nhật trị và sau chiến, kho bạc quốc gia và nghiệp vụ phát hành tiền tệ.
