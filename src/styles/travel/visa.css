@@ -1,0 +1,299 @@
+/* visa.css — tw-visa-free 護照查詢（名單＋答案卡＋選擇器）
+ * 組別用天數的序列色條（border-inline-start，RTL 自動翻面），其餘全是紙與墨。 */
+.travel-page .tv-visa {
+  margin: var(--space-4, 1rem) 0;
+}
+.travel-page .tv-visa-tool {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 0.7rem;
+}
+.travel-page .tv-visa-tool[hidden] {
+  display: none;
+}
+.travel-page .tv-visa-label {
+  font-family: var(--tv-font-head);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-visa-select {
+  width: 100%;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--tv-line-strong);
+  border-radius: var(--tv-radius);
+  background: var(--tv-paper);
+  color: var(--tv-ink);
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+.travel-page .tv-visa-select:focus-visible {
+  outline: 2px solid var(--tv-brand);
+  outline-offset: 2px;
+}
+.travel-page .tv-visa-answer {
+  margin-bottom: 0.9rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--tv-line);
+  border-radius: var(--tv-radius);
+  background: var(--tv-paper);
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--tv-ink-2);
+}
+.travel-page .tv-visa-answer p {
+  margin: 0;
+}
+.travel-page .tv-vans-hint {
+  margin-bottom: 0.3rem !important;
+  font-weight: 700;
+  color: var(--tv-ink);
+}
+.travel-page .tv-visa-answer.is-hit {
+  border-color: var(--tv-brand);
+  background: var(--tv-paper);
+  color: var(--tv-ink);
+}
+.travel-page .tv-vans-name {
+  font-family: var(--tv-font-head);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-vans-big {
+  margin: 0.1rem 0 0.4rem !important;
+  font-family: var(--tv-font-head);
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--tv-ink);
+}
+.travel-page .tv-vans-big .tv-num {
+  font-size: 1.15em;
+}
+.travel-page .tv-vans-cond,
+.travel-page .tv-vans-note {
+  margin-top: 0.3rem !important;
+}
+.travel-page .tv-vans-note {
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--tv-line);
+}
+
+/* 名單 */
+.travel-page .tv-visa-cond {
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--tv-ink-2);
+}
+.travel-page .tv-vgroups {
+  display: grid;
+  gap: 0.7rem;
+}
+.travel-page .tv-vgroup {
+  --vg: var(--tv-line-strong);
+  display: grid;
+  grid-template-columns: 4.2rem 1fr;
+  column-gap: 0.9rem;
+  padding: 0.7rem 0.8rem 0.8rem;
+  border: 1px solid var(--tv-line);
+  border-inline-start: 4px solid var(--vg);
+  border-radius: var(--tv-radius);
+  background: var(--tv-paper);
+}
+.travel-page .tv-vg-a {
+  --vg: #1f8571;
+}
+.travel-page .tv-vg-b {
+  --vg: #4fa392;
+}
+.travel-page .tv-vg-c {
+  --vg: #86c3b5;
+}
+.travel-page .tv-vg-d {
+  --vg: var(--tv-line-strong);
+}
+:root[data-theme='dark'] .travel-page .tv-vg-a {
+  --vg: #3ea592;
+}
+:root[data-theme='dark'] .travel-page .tv-vg-b {
+  --vg: #2a7f71;
+}
+:root[data-theme='dark'] .travel-page .tv-vg-c {
+  --vg: #1f5c52;
+}
+.travel-page .tv-vg-days {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1;
+}
+.travel-page .tv-vg-n {
+  font-family: var(--tv-font-num);
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  color: var(--tv-ink);
+}
+.travel-page .tv-vg-u {
+  margin-top: 0.3rem;
+  font-family: var(--tv-font-head);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-vg-main {
+  min-width: 0;
+}
+/* 同一張卡裡的每一組：細線分隔 */
+.travel-page .tv-vrow + .tv-vrow {
+  margin-top: 0.6rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--id-line);
+}
+/* 國家 chip 收在原生 details，預設收合；沒有 JS 也能點開 */
+.travel-page .tv-vdet > summary,
+.travel-page .tv-visa-footbox > summary {
+  cursor: pointer;
+  padding: 0.15rem 0;
+  font-family: var(--tv-font-head);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--id-ink-2);
+}
+.travel-page .tv-vdet[open] > summary {
+  margin-bottom: 0.4rem;
+}
+.travel-page .tv-visa-footbox {
+  margin-top: 0.8rem;
+}
+.travel-page .tv-visa-footbox[open] > summary {
+  margin-bottom: -0.3rem;
+}
+.travel-page .tv-vg-title {
+  margin: 0 0 0.35rem !important;
+  font-family: var(--tv-font-head);
+  font-size: 1.05rem !important;
+  font-weight: 700;
+  color: var(--tv-ink);
+}
+.travel-page .tv-vg-cond {
+  margin: 0 0 0.5rem;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--tv-ink-2);
+}
+.travel-page .tv-chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+.travel-page .tv-chip {
+  padding: 0.08rem 0.55rem;
+  border: 1px solid var(--tv-line);
+  border-radius: var(--tv-radius-chip);
+  background: var(--tv-paper);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--tv-ink);
+}
+.travel-page .tv-chip-star {
+  margin-inline-start: 0.1em;
+  font-size: 0.8em;
+  color: var(--tv-ink);
+  font-weight: 700;
+}
+.travel-page .tv-chip.is-hit {
+  border-color: var(--tv-brand);
+  background: var(--tv-brand-soft);
+  color: var(--tv-ink);
+  font-weight: 700;
+}
+.travel-page .tv-visa-star {
+  margin: 0.8rem 0 0.3rem;
+  font-size: 0.82rem;
+  color: var(--tv-ink-3);
+}
+
+/* 註記清單：兩欄小字，國名粗體＋註記 ink-2，列間細線 */
+.travel-page .tv-visa-foot,
+.travel-page .tv-visa-notes {
+  list-style: none;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  column-gap: 1.5rem;
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--tv-ink-2);
+}
+.travel-page .tv-visa-foot li,
+.travel-page .tv-visa-notes li {
+  padding: 0.4rem 0;
+  border-top: 1px solid var(--tv-line);
+}
+.travel-page .tv-note-names {
+  font-weight: 700;
+  color: var(--tv-ink);
+}
+.travel-page .tv-visa-notesbox {
+  margin-top: 0.6rem;
+  font-size: 0.82rem;
+}
+.travel-page .tv-visa-notesbox summary {
+  cursor: pointer;
+  padding: 0.15rem 0;
+  font-weight: 700;
+  color: var(--tv-ink-2);
+}
+@media (min-width: 720px) {
+  .travel-page .tv-visa-tool {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  .travel-page .tv-visa-select {
+    max-width: 22rem;
+  }
+  .travel-page .tv-visa-foot,
+  .travel-page .tv-visa-notes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 719px) {
+  .travel-page .tv-vgroup {
+    grid-template-columns: 2.8rem 1fr;
+    column-gap: 0.6rem;
+    padding: 0.6rem 0.65rem 0.7rem;
+  }
+  .travel-page .tv-vg-n {
+    font-size: 2rem;
+  }
+  .travel-page .tv-chip {
+    font-size: 0.8rem;
+    padding: 0.04rem 0.45rem;
+  }
+  .travel-page .tv-chips {
+    gap: 0.25rem;
+  }
+}
+@media (max-width: 719px) {
+  .travel-page .tv-visa-foot li,
+  .travel-page .tv-visa-notes li {
+    padding: 0.3rem 0;
+  }
+  .travel-page .tv-vgroups {
+    gap: 0.5rem;
+  }
+  .travel-page .tv-vg-title {
+    margin-bottom: 0.25rem !important;
+  }
+}

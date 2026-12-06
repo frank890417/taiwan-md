@@ -1,0 +1,105 @@
+/* climate.css — tw-climate-cities 熱圖表（序列五階，識別 v3.0） */
+.travel-page .tv-ccs {
+  --s1: #86c3b5;
+  --s2: #4fa392;
+  --s3: #1f8571;
+  --s4: #006652;
+  --s5: #00463a;
+  --t1: var(--id-ink-1);
+  --t2: var(--id-ink-1);
+  --t3: #fff;
+  --t4: #fff;
+  --t5: #fff;
+  display: grid;
+  gap: var(--space-6);
+  margin: var(--space-4) 0;
+}
+:root[data-theme='dark'] .travel-page .tv-ccs {
+  --s1: #1f5c52;
+  --s2: #2a7f71;
+  --s3: #3ea592;
+  --s4: #6cc8b6;
+  --s5: #a6e6d9;
+  --t1: #fff;
+  --t2: #fff;
+  --t3: #0f1b1f;
+  --t4: #0f1b1f;
+  --t5: #0f1b1f;
+}
+.travel-page .tv-ccs .tv-cc {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 2px;
+  table-layout: fixed;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.62rem;
+}
+.travel-page .tv-ccs .tv-cc caption::first-letter {
+  text-transform: uppercase;
+}
+.travel-page .tv-ccs .tv-cc caption {
+  caption-side: top;
+  text-align: start;
+  margin-bottom: var(--space-4);
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--id-ink-1);
+}
+.travel-page .tv-ccs .tv-cc th,
+.travel-page .tv-ccs .tv-cc td {
+  padding: 0.2rem 0;
+  text-align: center;
+  border: 0;
+}
+.travel-page .tv-ccs .tv-cc thead th {
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-weight: 400;
+  color: var(--id-ink-3);
+  font-size: 0.62rem;
+  overflow: hidden;
+}
+.travel-page .tv-ccs .tv-cc tbody th {
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-weight: 400;
+  color: var(--id-ink-3);
+  text-align: start;
+  width: 2.7rem;
+  white-space: nowrap;
+}
+.travel-page .tv-ccs .tv-cc td[data-s='1'] {
+  background: var(--s1);
+  color: var(--t1);
+}
+.travel-page .tv-ccs .tv-cc td[data-s='2'] {
+  background: var(--s2);
+  color: var(--t2);
+}
+.travel-page .tv-ccs .tv-cc td[data-s='3'] {
+  background: var(--s3);
+  color: var(--t3);
+}
+.travel-page .tv-ccs .tv-cc td[data-s='4'] {
+  background: var(--s4);
+  color: var(--t4);
+}
+.travel-page .tv-ccs .tv-cc td[data-s='5'] {
+  background: var(--s5);
+  color: var(--t5);
+}
+@media (min-width: 900px) {
+  .travel-page .tv-ccs {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+  .travel-page .tv-ccs .tv-cc {
+    font-size: 0.82rem;
+  }
+  .travel-page .tv-ccs .tv-cc thead th {
+    font-size: 0.72rem;
+  }
+  .travel-page .tv-ccs .tv-cc tbody th {
+    width: 3.2rem;
+  }
+}

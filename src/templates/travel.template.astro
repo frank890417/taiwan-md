@@ -1,0 +1,155 @@
+---
+/**
+ * travel.template.astro — /travel/「台灣旅遊手冊」首頁（13 語薄殼共用）。
+ *
+ * 散文：src/data/travel/chapters/{zh,en}/index.md（zh-TW 讀 zh，其他語言讀 en）。
+ * 首頁的答案卡、撥號卡、四章入口、小抄、速查卡全是 md 裡的 tw-* 區塊（widgets/ 渲染）。
+ * 事實：src/data/travel/facts/*.json，渲染在 src/utils/travel/render-core.ts。
+ * 文案：src/i18n/travel.ts。版面沿用 budget.css，樣式在 travel.css 與 styles/travel/*.css。
+ * 非中英語言顯示英文內容：main 標 lang="en" dir="ltr"，頁面 noindex（登記檔 languages）。
+ */
+import '../styles/budget.css';
+import '../styles/travel.css';
+import '../styles/topics-foundation.css';
+// 每個 widget 的樣式在 src/styles/travel/<widget>.css，一次全載入
+import.meta.glob('../styles/travel/*.css', { eager: true });
+import Layout from '../layouts/Layout.astro';
+import TravelHero from '../components/travel/TravelHero.astro';
+import TravelStamp from '../components/travel/TravelStamp.astro';
+import TravelHow from '../components/travel/TravelHow.astro';
+import TopicNav from '../components/topics/TopicNav.astro';
+import TopicCrossLinks from '../components/topics/TopicCrossLinks.astro';
+import TravelStale from '../components/travel/TravelStale.astro';
+import { getLangFromUrl } from '../i18n/utils';
+import {
+  getTopic,
+  isTopicTranslated,
+  localizePath,
+  pickText,
+} from '../utils/topics/registry';
+import { renderArticleHtml } from '../utils/article-render';
+import { renderTravelHtml, type ChapterCard } from '../utils/travel/facts';
+import {
+  getChapterMd,
+  getChapterMeta,
+  getPhoto,
+} from '../utils/travel/chapters';
+import { useTravelT, TRAVEL_CHAPTERS } from '../i18n/travel';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTravelT(lang);
+const topic = getTopic('travel')!;
+const zhPage = lang === 'zh-TW';
+// 非 zh-TW 一律顯示英文內容（含 en 本身）：標 lang=en；RTL 語言要改回 ltr
+const fbLang = zhPage ? undefined : 'en';
+const fbDir = !zhPage && lang !== 'en' ? 'ltr' : undefined;
+
+// 四章入口卡的資料（tw-chapters widget 用）：章名、一句說明、章色、圖示、照片縮圖
+const chapters: ChapterCard[] = TRAVEL_CHAPTERS.map((c) => {
+  const sp = topic.subpages.find((s) => s.path === `/travel/${c}/`)!;
+  const meta = getChapterMeta(c);
+  const photo = getPhoto(meta.photo);
+  return {
+    c,
+    href: localizePath(sp.path, lang),
+    title: pickText(sp.navTitle ?? sp.title, lang),
+    blurb: t(`chapter.${c}.blurb`),
+    icon: meta.icon,
+    color: meta.color,
+    photo: photo ? { src: photo.card ?? photo.path, alt: '' } : null,
+  };
+});
+
+const md = getChapterMd(lang, 'index');
+const rendered = md
+  ? renderTravelHtml(
+      renderArticleHtml(t('home.title'), md, lang).fullHtml,
+      lang,
+      chapters,
+    )
+  : null;
+const oldest = rendered?.oldestVerified ?? null;
+const stampText = oldest
+  ? t('stamp.line', { date: oldest, n: rendered?.sourceCount ?? 0 })
+  : '';
+
+const origin = Astro.site ? Astro.site.origin : 'https://taiwan.md';
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: t('bc.home'),
+      item: origin + (zhPage ? '/' : `/${lang}/`),
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: pickText(topic.title, lang),
+      item: origin + localizePath(topic.path, lang),
+    },
+  ],
+};
+---
+
+<Layout
+  lang={lang}
+  title={t('meta.title')}
+  description={t('meta.description')}
+  readerSettings={true}
+  noindex={!isTopicTranslated(getTopic('travel'), lang)}
+>
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400..600&display=swap"
+  />
+  <main
+    class={`budget-page travel-page tf-surface min-h-screen ${getChapterMeta('index').color}`}
+    lang={fbLang}
+    dir={fbDir}
+  >
+    <TravelHero
+      chapter="index"
+      title={t('hero.index.title')}
+      kicker={pickText(topic.title, lang)}
+      sub={t('hero.index.sub')}
+      lang={lang}
+      creditText={(p) => t('photo.credit', p)}
+    />
+    <TopicNav lang={lang} topic="travel" />
+    {
+      stampText && (
+        <TravelStamp
+          text={stampText}
+          date={oldest ?? undefined}
+          how={t('stamp.how')}
+          staleMsg={t('stale.msg')}
+        />
+      )
+    }
+
+    <section class="bp-section" id="intro">
+      <div class="bp-wrap">
+        {
+          rendered ? (
+            <div class="bp-prose tv-prose" set:html={rendered.html} />
+          ) : (
+            <p class="tv-pending">{t('chapter.pending')}</p>
+          )
+        }
+      </div>
+    </section>
+
+    <TravelHow heading={t('how.h')} body={t('how.body')} />
+
+    <section class="bp-section" id="more">
+      <div class="bp-wrap">
+        <TopicCrossLinks lang={lang} currentId="travel" />
+      </div>
+    </section>
+  </main>
+  <TravelStale msg={t('stale.msg')} />
+  <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
+</Layout>

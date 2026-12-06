@@ -1,0 +1,97 @@
+/* hero.css — 章頭：照片當圖版（在上、不壓字）、圖說、kicker（圖示＋章名＋章號）、h1、副標（TravelHero.astro） */
+.travel-page .tv-hero {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: var(--space-3, 0.75rem) var(--space-page-x) 0;
+}
+.travel-page .tv-hero-fig {
+  margin: 0;
+}
+.travel-page .tv-hero-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 0;
+  background: var(--tv-paper-3);
+}
+.travel-page .tv-credit {
+  margin: 0.35rem 0 0;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-credit a {
+  color: inherit;
+  text-decoration: none;
+}
+.travel-page .tv-credit a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.travel-page .tv-hero-body {
+  padding: 0.8rem 0 0;
+}
+.travel-page .tv-hero-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 0.3rem;
+  font-family: var(--tv-font-head);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-hero-icon {
+  display: inline-flex;
+  font-size: 1.25rem;
+}
+.travel-page .tv-hero-no {
+  font-family: var(--tv-font-num);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.travel-page .tv-hero-no::before {
+  content: '/';
+  margin-inline-end: 0.45rem;
+  color: var(--tv-line-strong);
+}
+.travel-page .tv-hero-title {
+  margin: 0;
+  font-family: var(--tv-font-title);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--tv-ink);
+  text-wrap: balance;
+}
+.travel-page:lang(zh) .tv-hero-title,
+.travel-page .tv-hero-title:lang(zh) {
+  font-weight: 800;
+}
+.travel-page .tv-hero-sub {
+  margin: 0.4rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  color: var(--tv-ink-2);
+  max-width: 44ch;
+}
+@media (min-width: 720px) {
+  .travel-page .tv-hero-img {
+    aspect-ratio: 3 / 1;
+    max-height: 360px;
+  }
+}
+@media (max-width: 719px) {
+  .travel-page .tv-hero-sub {
+    font-size: 1rem;
+    margin-top: 0.25rem;
+  }
+  .travel-page .tv-hero-body {
+    padding-top: 0.5rem;
+  }
+  .travel-page .tv-hero-kicker {
+    margin-bottom: 0.15rem;
+  }
+}

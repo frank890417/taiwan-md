@@ -1,0 +1,532 @@
+{
+  "sourceUrl": "https://www.boca.gov.tw/cp-384-4485-149c7-1.html",
+  "sourceName": {
+    "zh": "外交部領事事務局",
+    "en": "Bureau of Consular Affairs"
+  },
+  "pageUpdated": "2026-07-17",
+  "verifiedAt": "2026-12-06",
+  "cadence": "monthly",
+  "groups": [
+    {
+      "days": 90,
+      "label": {
+        "zh": "免簽 90 天",
+        "en": "90 days visa-free"
+      },
+      "conditions": {
+        "zh": "護照效期須在 6 個月以上（美國、日本只須長於擬停留日期）；須有回程或次一目的地機票及有效簽證；入境口岸查無不良紀錄。",
+        "en": "Passport valid for at least 6 months (US and Japan: longer than the planned stay); a return or onward ticket and any visa needed for the next destination; no adverse record on checks at the port of entry."
+      },
+      "sourceAnchor": "90天免簽證適用國家：阿爾巴尼亞(Albania)",
+      "countries": [
+        {
+          "code": "AL",
+          "zh": "阿爾巴尼亞",
+          "en": "Albania",
+          "note": null
+        },
+        {
+          "code": "AD",
+          "zh": "安道爾",
+          "en": "Andorra",
+          "note": null
+        },
+        {
+          "code": "AU",
+          "zh": "澳大利亞",
+          "en": "Australia",
+          "note": null
+        },
+        {
+          "code": "AT",
+          "zh": "奧地利",
+          "en": "Austria",
+          "note": null
+        },
+        {
+          "code": "BE",
+          "zh": "比利時",
+          "en": "Belgium",
+          "note": null
+        },
+        {
+          "code": "BG",
+          "zh": "保加利亞",
+          "en": "Bulgaria",
+          "note": null
+        },
+        {
+          "code": "CA",
+          "zh": "加拿大",
+          "en": "Canada",
+          "note": {
+            "zh": "免簽 90 天入境後可申請再延期 90 天",
+            "en": "May apply for a further 90 days after arriving."
+          }
+        },
+        {
+          "code": "CL",
+          "zh": "智利",
+          "en": "Chile",
+          "note": null
+        },
+        {
+          "code": "HR",
+          "zh": "克羅埃西亞",
+          "en": "Croatia",
+          "note": null
+        },
+        {
+          "code": "CY",
+          "zh": "賽普勒斯",
+          "en": "Cyprus",
+          "note": null
+        },
+        {
+          "code": "CZ",
+          "zh": "捷克",
+          "en": "Czech Republic",
+          "note": null
+        },
+        {
+          "code": "DK",
+          "zh": "丹麥",
+          "en": "Denmark",
+          "note": null
+        },
+        {
+          "code": "SZ",
+          "zh": "史瓦帝尼",
+          "en": "Eswatini",
+          "note": {
+            "zh": "護照所載出生地為中國、阿富汗、巴基斯坦、奈及利亞、利比亞、伊拉克、伊朗、敘利亞或葉門者不適用",
+            "en": "Not valid if the passport lists a place of birth in China, Afghanistan, Pakistan, Nigeria, Libya, Iraq, Iran, Syria or Yemen."
+          }
+        },
+        {
+          "code": "EE",
+          "zh": "愛沙尼亞",
+          "en": "Estonia",
+          "note": null
+        },
+        {
+          "code": "FI",
+          "zh": "芬蘭",
+          "en": "Finland",
+          "note": null
+        },
+        {
+          "code": "FR",
+          "zh": "法國",
+          "en": "France",
+          "note": null
+        },
+        {
+          "code": "DE",
+          "zh": "德國",
+          "en": "Germany",
+          "note": null
+        },
+        {
+          "code": "GR",
+          "zh": "希臘",
+          "en": "Greece",
+          "note": null
+        },
+        {
+          "code": "GT",
+          "zh": "瓜地馬拉",
+          "en": "Guatemala",
+          "note": null
+        },
+        {
+          "code": "VA",
+          "zh": "教廷",
+          "en": "Holy See (Vatican)",
+          "note": null
+        },
+        {
+          "code": "HN",
+          "zh": "宏都拉斯",
+          "en": "Honduras",
+          "note": {
+            "zh": "僅普通護照適用；護照所載出生地為中國者不適用",
+            "en": "Ordinary passports only; not valid if the passport lists a place of birth in China."
+          }
+        },
+        {
+          "code": "HU",
+          "zh": "匈牙利",
+          "en": "Hungary",
+          "note": null
+        },
+        {
+          "code": "IS",
+          "zh": "冰島",
+          "en": "Iceland",
+          "note": null
+        },
+        {
+          "code": "IE",
+          "zh": "愛爾蘭",
+          "en": "Ireland",
+          "note": null
+        },
+        {
+          "code": "IL",
+          "zh": "以色列",
+          "en": "Israel",
+          "note": null
+        },
+        {
+          "code": "IT",
+          "zh": "義大利",
+          "en": "Italy",
+          "note": null
+        },
+        {
+          "code": "JP",
+          "zh": "日本",
+          "en": "Japan",
+          "note": {
+            "zh": "護照效期只須長於擬停留日期",
+            "en": "Passport validity only needs to exceed the planned stay."
+          }
+        },
+        {
+          "code": "XK",
+          "zh": "科索沃",
+          "en": "Kosovo",
+          "note": null
+        },
+        {
+          "code": "KR",
+          "zh": "韓國",
+          "en": "South Korea",
+          "note": null
+        },
+        {
+          "code": "LV",
+          "zh": "拉脫維亞",
+          "en": "Latvia",
+          "note": null
+        },
+        {
+          "code": "LI",
+          "zh": "列支敦斯登",
+          "en": "Liechtenstein",
+          "note": null
+        },
+        {
+          "code": "LT",
+          "zh": "立陶宛",
+          "en": "Lithuania",
+          "note": null
+        },
+        {
+          "code": "LU",
+          "zh": "盧森堡",
+          "en": "Luxembourg",
+          "note": null
+        },
+        {
+          "code": "MT",
+          "zh": "馬爾他",
+          "en": "Malta",
+          "note": null
+        },
+        {
+          "code": "MH",
+          "zh": "馬紹爾群島",
+          "en": "Marshall Islands",
+          "note": {
+            "zh": "須為符合馬紹爾群島共和國國民定義者",
+            "en": "Must meet the Marshall Islands definition of a national of the Republic of the Marshall Islands."
+          }
+        },
+        {
+          "code": "MC",
+          "zh": "摩納哥",
+          "en": "Monaco",
+          "note": null
+        },
+        {
+          "code": "NL",
+          "zh": "荷蘭",
+          "en": "Netherlands",
+          "note": null
+        },
+        {
+          "code": "NZ",
+          "zh": "紐西蘭",
+          "en": "New Zealand",
+          "note": null
+        },
+        {
+          "code": "MK",
+          "zh": "北馬其頓",
+          "en": "North Macedonia",
+          "note": {
+            "zh": "90 天免簽試辦至 2030-03-31",
+            "en": "90-day visa-free pilot until 2030-03-31."
+          }
+        },
+        {
+          "code": "NO",
+          "zh": "挪威",
+          "en": "Norway",
+          "note": null
+        },
+        {
+          "code": "PW",
+          "zh": "帛琉",
+          "en": "Palau",
+          "note": null
+        },
+        {
+          "code": "PY",
+          "zh": "巴拉圭",
+          "en": "Paraguay",
+          "note": null
+        },
+        {
+          "code": "PL",
+          "zh": "波蘭",
+          "en": "Poland",
+          "note": null
+        },
+        {
+          "code": "PT",
+          "zh": "葡萄牙",
+          "en": "Portugal",
+          "note": null
+        },
+        {
+          "code": "RO",
+          "zh": "羅馬尼亞",
+          "en": "Romania",
+          "note": null
+        },
+        {
+          "code": "SM",
+          "zh": "聖馬利諾",
+          "en": "San Marino",
+          "note": null
+        },
+        {
+          "code": "SK",
+          "zh": "斯洛伐克",
+          "en": "Slovakia",
+          "note": null
+        },
+        {
+          "code": "SI",
+          "zh": "斯洛維尼亞",
+          "en": "Slovenia",
+          "note": null
+        },
+        {
+          "code": "ES",
+          "zh": "西班牙",
+          "en": "Spain",
+          "note": null
+        },
+        {
+          "code": "SE",
+          "zh": "瑞典",
+          "en": "Sweden",
+          "note": null
+        },
+        {
+          "code": "CH",
+          "zh": "瑞士",
+          "en": "Switzerland",
+          "note": null
+        },
+        {
+          "code": "TV",
+          "zh": "吐瓦魯",
+          "en": "Tuvalu",
+          "note": {
+            "zh": "護照所載出生地為中國、阿富汗、巴基斯坦、奈及利亞、利比亞、伊拉克、伊朗、敘利亞或葉門者不適用",
+            "en": "Not valid if the passport lists a place of birth in China, Afghanistan, Pakistan, Nigeria, Libya, Iraq, Iran, Syria or Yemen."
+          }
+        },
+        {
+          "code": "GB",
+          "zh": "英國",
+          "en": "United Kingdom",
+          "note": {
+            "zh": "僅國籍欄登載「British Citizen」者適用；英國籍免簽 90 天入境後可申請再延期 90 天",
+            "en": "Only passports showing \"British Citizen\" in the nationality field; may apply for a further 90 days after arriving."
+          }
+        },
+        {
+          "code": "US",
+          "zh": "美國",
+          "en": "United States",
+          "note": {
+            "zh": "護照效期只須長於擬停留日期；美國緊急護照亦適用",
+            "en": "Passport validity only needs to exceed the planned stay; US emergency passports are also accepted."
+          }
+        }
+      ]
+    },
+    {
+      "days": 30,
+      "label": {
+        "zh": "免簽 30 天",
+        "en": "30 days visa-free"
+      },
+      "conditions": {
+        "zh": "護照效期須在 6 個月以上（美國、日本只須長於擬停留日期）；須有回程或次一目的地機票及有效簽證；入境口岸查無不良紀錄。",
+        "en": "Passport valid for at least 6 months (US and Japan: longer than the planned stay); a return or onward ticket and any visa needed for the next destination; no adverse record on checks at the port of entry."
+      },
+      "sourceAnchor": "30天免簽證適用國家：*貝里斯(Belize)",
+      "countries": [
+        {
+          "code": "BZ",
+          "zh": "貝里斯",
+          "en": "Belize",
+          "note": {
+            "zh": "護照所載出生地為中國、阿富汗、巴基斯坦、奈及利亞、利比亞、伊拉克、伊朗、敘利亞或葉門者不適用",
+            "en": "Not valid if the passport lists a place of birth in China, Afghanistan, Pakistan, Nigeria, Libya, Iraq, Iran, Syria or Yemen."
+          }
+        },
+        {
+          "code": "DO",
+          "zh": "多明尼加",
+          "en": "Dominican Republic",
+          "note": {
+            "zh": "僅普通護照適用",
+            "en": "Ordinary passports only."
+          }
+        },
+        {
+          "code": "MY",
+          "zh": "馬來西亞",
+          "en": "Malaysia",
+          "note": null
+        },
+        {
+          "code": "KN",
+          "zh": "聖克里斯多福",
+          "en": "St. Kitts and Nevis",
+          "note": {
+            "zh": "護照所載出生地為中國、阿富汗、巴基斯坦、奈及利亞、利比亞、伊拉克、伊朗、敘利亞或葉門者不適用",
+            "en": "Not valid if the passport lists a place of birth in China, Afghanistan, Pakistan, Nigeria, Libya, Iraq, Iran, Syria or Yemen."
+          }
+        },
+        {
+          "code": "LC",
+          "zh": "聖露西亞",
+          "en": "Saint Lucia",
+          "note": {
+            "zh": "護照所載出生地為中國、阿富汗、巴基斯坦、奈及利亞、利比亞、伊拉克、伊朗、敘利亞或葉門者不適用",
+            "en": "Not valid if the passport lists a place of birth in China, Afghanistan, Pakistan, Nigeria, Libya, Iraq, Iran, Syria or Yemen."
+          }
+        },
+        {
+          "code": "VC",
+          "zh": "聖文森國",
+          "en": "Saint Vincent and the Grenadines",
+          "note": null
+        },
+        {
+          "code": "SG",
+          "zh": "新加坡",
+          "en": "Singapore",
+          "note": null
+        }
+      ]
+    },
+    {
+      "days": 14,
+      "label": {
+        "zh": "免簽 14 天",
+        "en": "14 days visa-free"
+      },
+      "conditions": {
+        "zh": "護照效期須在 6 個月以上（美國、日本只須長於擬停留日期）；須有回程或次一目的地機票及有效簽證；入境口岸查無不良紀錄。",
+        "en": "Passport valid for at least 6 months (US and Japan: longer than the planned stay); a return or onward ticket and any visa needed for the next destination; no adverse record on checks at the port of entry."
+      },
+      "sourceAnchor": "14天免簽證適⽤國家：*阿曼(Oman)。",
+      "countries": [
+        {
+          "code": "OM",
+          "zh": "阿曼",
+          "en": "Oman",
+          "note": {
+            "zh": "阿曼籍人士如要停留超過 14 天，可改申請電子簽證",
+            "en": "Omani citizens staying beyond 14 days can apply for an e-visa instead."
+          }
+        }
+      ]
+    },
+    {
+      "days": 14,
+      "label": {
+        "zh": "試辦免簽 14 天（試辦至 2027-07-31）",
+        "en": "14 days visa-free (pilot until 2027-07-31)"
+      },
+      "conditions": {
+        "zh": "護照效期須在 6 個月以上（美國、日本只須長於擬停留日期）；須有回程或次一目的地機票及有效簽證；入境口岸查無不良紀錄。泰國、汶萊、菲律賓另須備旅館訂房紀錄、在臺聯絡人資訊及適當財力證明。",
+        "en": "Passport valid for at least 6 months (US and Japan: longer than the planned stay); a return or onward ticket and any visa needed for the next destination; no adverse record on checks at the port of entry. Thailand, Brunei and the Philippines must also show hotel bookings, a local contact and proof of funds."
+      },
+      "sourceAnchor": "試辦14天免簽證適用國家：*泰國(Thailand)",
+      "countries": [
+        {
+          "code": "TH",
+          "zh": "泰國",
+          "en": "Thailand",
+          "note": {
+            "zh": "僅普通護照適用；試辦至 2027-07-31；須備訂房紀錄、在臺聯絡人與財力證明",
+            "en": "Ordinary passports only; pilot until 2027-07-31; hotel booking, local contact and proof of funds required."
+          }
+        },
+        {
+          "code": "BN",
+          "zh": "汶萊",
+          "en": "Brunei",
+          "note": {
+            "zh": "普通護照及 CI 旅行證適用，外交、公務護照不適用；試辦至 2027-07-31；須備訂房紀錄、在臺聯絡人與財力證明",
+            "en": "Ordinary passports and CI travel documents only; pilot until 2027-07-31; hotel booking, local contact and proof of funds required."
+          }
+        },
+        {
+          "code": "PH",
+          "zh": "菲律賓",
+          "en": "Philippines",
+          "note": {
+            "zh": "僅普通護照適用；試辦至 2027-07-31；須備訂房紀錄、在臺聯絡人與財力證明",
+            "en": "Ordinary passports only; pilot until 2027-07-31; hotel booking, local contact and proof of funds required."
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "zh": "領事局頁仍留著已過期的試辦句：俄羅斯籍 21 天免簽試辦至 2022-07-31。俄羅斯現在列在電子簽證名單，不在免簽名單，本名單不列。",
+      "en": "The Bureau of Consular Affairs page still carries an expired pilot line: a 21-day visa-free pilot for Russian citizens until 2022-07-31. Russia is now on the e-visa list, not the visa-free list, so it is not included here.",
+      "sourceAnchor": "俄羅斯籍人士免簽證措施試辦至2022年7月31日",
+      "internal": true
+    },
+    {
+      "zh": "免簽停留自入境翌日起算，最遲須於期滿當日離境，期滿不得延期；英國、加拿大籍人士入境 90 天後可申請再延期 90 天，最長 180 天。",
+      "en": "Stays count from the day after arrival and you must leave by the last day; no extensions, except that British and Canadian citizens can apply for a further 90 days (180 days maximum).",
+      "sourceAnchor": "期滿不得延期及改換其他停留期限之停留簽證或居留簽證"
+    },
+    {
+      "zh": "星號（*）國家另有護照種類或出生地等條件，見各國備註。緊急或臨時護照（美國除外）不適用免簽，須申請簽證或抵臺時辦落地簽。",
+      "en": "Countries marked with an asterisk have extra conditions such as passport type or place of birth; see each country's note. Emergency or temporary passports (except US) are not covered and need a visa or a visa on arrival.",
+      "sourceAnchor": "持用緊急或臨時護照者(美國國民除外)應向我駐外館處申請簽證或於抵達臺灣時申請落地簽證"
+    },
+    {
+      "zh": "免簽可從事觀光、探親、社會訪問、商務、參展、考察、國際交流；工作、傳教等須經許可的活動不在內。",
+      "en": "Visa-free covers tourism, family and social visits, business, exhibitions, inspection tours and international exchange; work, missionary activity and other permit-required activities are not included.",
+      "sourceAnchor": "以免簽證方式入境者倘擬從事依國內其他機關法令須經許可之活動，仍須取得許可"
+    }
+  ]
+}

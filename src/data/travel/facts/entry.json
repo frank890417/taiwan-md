@@ -1,0 +1,1147 @@
+{
+  "chapter": "entry",
+  "facts": [
+    {
+      "id": "entry.visa-free.days-90",
+      "claim": {
+        "zh": "許多國家（含美國、英國、日本、韓國、加拿大、澳洲、紐西蘭、歐盟多數成員國）的護照持有人，免簽證可停留 90 天；完整名單與各國附帶條件見免簽名單。",
+        "en": "Citizens of many countries (including the US, UK, Japan, South Korea, Canada, Australia, New Zealand and most EU member states) can enter Taiwan visa-free for up to 90 days; see the visa-free list for the full list and per-country conditions."
+      },
+      "short": {
+        "zh": "免簽最長 90 天",
+        "en": "up to 90 days visa-free"
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-4485-149c7-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "90天免簽證適用國家：阿爾巴尼亞(Albania)",
+      "pageUpdated": "2026-07-17",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "名單逐國見 src/data/travel/visa-free.json"
+    },
+    {
+      "id": "entry.visa-free.days-30",
+      "claim": {
+        "zh": "馬來西亞、新加坡、聖文森國，以及（附出生地條件的）貝里斯、多明尼加、聖克里斯多福、聖露西亞，免簽證可停留 30 天。",
+        "en": "Citizens of Malaysia, Singapore and Saint Vincent and the Grenadines, plus Belize, the Dominican Republic, St. Kitts and Nevis and Saint Lucia (subject to conditions), can enter visa-free for up to 30 days."
+      },
+      "short": {
+        "zh": "免簽 30 天",
+        "en": "30 days visa-free"
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-4485-149c7-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "30天免簽證適用國家：*貝里斯(Belize)",
+      "pageUpdated": "2026-07-17",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.visa-free.days-14",
+      "claim": {
+        "zh": "阿曼護照持有人免簽證可停留 14 天；泰國、汶萊、菲律賓為試辦 14 天免簽，試辦至 2027-07-31。",
+        "en": "Omani passport holders can enter visa-free for up to 14 days. Thailand, Brunei and the Philippines are on a 14-day visa-free pilot running until 2027-07-31."
+      },
+      "short": {
+        "zh": "免簽 14 天",
+        "en": "14 days visa-free"
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-4485-149c7-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "試辦14天免簽證適用國家：*泰國(Thailand)",
+      "pageUpdated": "2026-07-17",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": "2027-07-31",
+      "note": "阿曼 14 天錨點見 visa-free.json 第三組；泰、汶、菲試辦截止句另見 entry.visa-free.pilot-expiry"
+    },
+    {
+      "id": "entry.visa-free.pilot-expiry",
+      "claim": {
+        "zh": "汶萊、菲律賓、泰國籍人士的 14 天免簽試辦至 2027-07-31止；北馬其頓籍人士的 90 天免簽試辦至 2030-03-31止。",
+        "en": "The 14-day visa-free pilot for Brunei, the Philippines and Thailand runs until 2027-07-31. North Macedonia's 90-day visa-free pilot runs until 2030-03-31."
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-4485-149c7-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "汶萊、菲律賓、泰國籍人士免簽證措施試辦至2027年7月31日",
+      "pageUpdated": "2026-07-17",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": "2027-07-31",
+      "note": "北馬其頓句錨點：北馬其頓籍人士免簽證措施試辦至2030年3月31日（已 grep 確認）"
+    },
+    {
+      "id": "entry.visa-free.passport-validity",
+      "claim": {
+        "zh": "免簽入境的護照效期須在 6 個月以上；美國與日本護照只需長於擬停留日期。",
+        "en": "Your passport must be valid for at least 6 months to enter visa-free. For US and Japanese passports, validity only needs to be longer than your planned stay."
+      },
+      "short": {
+        "zh": "護照效期 6 個月以上",
+        "en": "passport valid 6+ months"
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-4485-149c7-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "適用對象所持護照效期須在6個月以上(含普通、外交、公務護照)",
+      "pageUpdated": "2026-07-17",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.visa-free.onward-ticket",
+      "claim": {
+        "zh": "免簽入境需持有回程機（船）票或次一目的地的機（船）票及有效簽證，且機票須已訂妥離境日期的班次。",
+        "en": "Visa-free entry requires a return or onward ticket (air or sea) with the necessary visa for the next destination, booked for a specific departure date."
+      },
+      "short": {
+        "zh": "需有回程或次一目的地機票",
+        "en": "return or onward ticket required"
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-4485-149c7-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "回程機(船)票或次一目的地之機(船)票及有效簽證",
+      "pageUpdated": "2026-07-17",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.visa-free.no-extension",
+      "claim": {
+        "zh": "免簽停留自入境翌日起算，最遲須於期滿當日離境，期滿不得延期，也不能改換其他停留簽證或居留簽證；急病、天災等重大不可抗力事故可專案改辦。",
+        "en": "Visa-free stays count from the day after arrival, and you must leave by the last day. They cannot be extended or converted to another visa, except by special approval in cases such as acute illness or natural disaster."
+      },
+      "short": {
+        "zh": "免簽不能延期",
+        "en": "visa-free stays cannot be extended"
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-4485-149c7-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "期滿不得延期及改換其他停留期限之停留簽證或居留簽證",
+      "pageUpdated": "2026-07-17",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.visa-free.extend-uk-ca",
+      "claim": {
+        "zh": "英國與加拿大籍人士以免簽 90 天入境後，可申請再延期 90 天，最長停留 180 天。",
+        "en": "British and Canadian citizens who enter visa-free for 90 days can apply for a further 90-day extension, for a maximum stay of 180 days."
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-4485-149c7-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "英國籍、加拿大籍人士以免簽90天入境後，得申請延期90天，最長停留達180天",
+      "pageUpdated": "2026-07-17",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "領事局頁指向「送件須知」附件（cp-384-197-4d733-1.html），本次未讀附件內容"
+    },
+    {
+      "id": "entry.visa-free.thai-bn-ph-docs",
+      "claim": {
+        "zh": "持泰國、汶萊、菲律賓護照免簽入境，須備妥旅館訂房紀錄、在臺聯絡人資訊及適當財力證明，供國境線上查驗。",
+        "en": "Visitors with Thai, Bruneian or Philippine passports entering visa-free must carry hotel booking records, a local contact in Taiwan and adequate proof of funds for inspection at the border."
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-4485-149c7-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "須備妥旅館訂房紀錄、在臺聯絡人資訊及適當財力證明",
+      "pageUpdated": "2026-07-17",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.visa-free.birthplace",
+      "claim": {
+        "zh": "持貝里斯、史瓦帝尼、聖克里斯多福、聖露西亞、吐瓦魯護照者，若護照所載出生地為中國、阿富汗、巴基斯坦、奈及利亞、利比亞、伊拉克、伊朗、敘利亞或葉門，不適用免簽；宏都拉斯護照所載出生地為中國者也不適用。",
+        "en": "Holders of Belize, Eswatini, St. Kitts and Nevis, Saint Lucia or Tuvalu passports whose place of birth is China, Afghanistan, Pakistan, Nigeria, Libya, Iraq, Iran, Syria or Yemen are not eligible for visa-free entry. Honduran passport holders born in China are also excluded."
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-4485-149c7-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "阿富汗、巴基斯坦、奈及利亞、利比亞、伊拉克、伊朗、敘利亞及葉門者，不適用",
+      "pageUpdated": "2026-07-17",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "頁面原句使用「中國大陸」，claim 依站上用語寫「中國」；宏都拉斯句錨點：持宏都拉斯護照所載出生地為中國大陸者，不適用（已 grep 確認）"
+    },
+    {
+      "id": "entry.visa-free.activities",
+      "claim": {
+        "zh": "免簽可從事觀光、探親、社會訪問、商務、參展、考察、國際交流等無須許可的活動；要從事依其他法令須經許可的活動（例如工作、傳教），仍須先取得許可或適當簽證。",
+        "en": "Visa-free entry covers tourism, family visits, social visits, business, exhibitions, inspection tours and international exchange. Activities that need other permits, such as work or missionary activity, still require the proper permit or visa."
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-4485-149c7-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "以免簽證方式入境者倘擬從事依國內其他機關法令須經許可之活動，仍須取得許可",
+      "pageUpdated": "2026-07-17",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T3",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.voa.eligibility",
+      "claim": {
+        "zh": "落地簽證只給適用免簽的國家的國民（美國除外）持緊急或臨時護照、且效期六個月以上者；其他人需事先申請簽證或電子簽證。",
+        "en": "A visa on arrival is only for citizens of visa-exempt countries (except the US) who hold an emergency or temporary passport valid for at least six months. Everyone else needs a visa or e-visa in advance."
+      },
+      "short": {
+        "zh": "落地簽僅限緊急或臨時護照",
+        "en": "visa on arrival only for emergency or temporary passports"
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-195-0a976-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "適用免簽證來台國家之國民(美國除外)持用緊急或臨時護照、且效期六個月以上者",
+      "pageUpdated": "2026-07-14",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.voa.fee-and-stay",
+      "claim": {
+        "zh": "落地簽證費用為簽證費新臺幣 1,600 元加手續費新臺幣 800 元（互惠免簽證費國家國民免繳簽證費），停留自抵達翌日起算 30 天。",
+        "en": "A visa on arrival costs NT$1,600 plus an NT$800 handling fee (the visa fee is waived for citizens of countries with reciprocal waivers) and allows a 30-day stay counted from the day after arrival."
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-195-0a976-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "簽證費新台幣1,600元（美金50元，依互惠原則免收",
+      "pageUpdated": "2026-07-14",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "停留 30 天句錨點：自抵達翌日起算30天（已 grep 確認）"
+    },
+    {
+      "id": "entry.voa.airports",
+      "claim": {
+        "zh": "落地簽證只在臺灣桃園、臺北松山、臺中、高雄小港四個機場辦理；松山、臺中、小港須先領臨時入國許可單，入國後補辦簽證。",
+        "en": "Visas on arrival are only available at Taoyuan, Taipei Songshan, Taichung and Kaohsiung airports. At Songshan, Taichung and Kaohsiung you first get a temporary entry permit and complete the visa afterward."
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-195-0a976-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "臺灣桃園國際機場、臺北松山機場、臺中國際機場、高雄小港國際機場",
+      "pageUpdated": "2026-07-14",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.evisa.countries",
+      "claim": {
+        "zh": "電子簽證適用 20 國：亞美尼亞、巴林、波士尼亞與赫塞哥維納、哥倫比亞、多米尼克、厄瓜多、海地、哈薩克、科威特、模里西斯、蒙特內哥羅、阿曼、巴拿馬、秘魯、卡達、俄羅斯、沙烏地阿拉伯、土耳其、阿拉伯聯合大公國及烏茲別克。",
+        "en": "The e-visa is available to citizens of 20 countries: Armenia, Bahrain, Bosnia and Herzegovina, Colombia, Dominica, Ecuador, Haiti, Kazakhstan, Kuwait, Mauritius, Montenegro, Oman, Panama, Peru, Qatar, Russia, Saudi Arabia, Turkey, the United Arab Emirates and Uzbekistan."
+      },
+      "short": {
+        "zh": "電子簽證適用 20 國",
+        "en": "e-visa for 20 countries"
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-7203-54e31-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "適⽤之20個國家：亞美尼亞*、巴林",
+      "pageUpdated": "2026-08-18",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.evisa.extra-conditions",
+      "claim": {
+        "zh": "哥倫比亞籍須提供有效申根簽證（或居留證）、有效美國居留證或效期逾 180 天的美國簽證；亞美尼亞、哈薩克、烏茲別克籍適用同樣條件，期間為 2026-03-31 至 2027-03-31；俄羅斯僅普通護照適用，期間為 2026-07-07 至 2027-07-06；土耳其僅普通與特別護照適用。",
+        "en": "Colombian applicants must show a valid Schengen visa (or residence permit), a valid US residence permit or a US visa valid for more than 180 days. The same applies to Armenia, Kazakhstan and Uzbekistan from 2026-03-31 to 2027-03-31. Russia is limited to ordinary passports from 2026-07-07 to 2027-07-06. Turkey is limited to ordinary and special passports."
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-7203-54e31-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "適用期間自2026年3月31日至2027年3月31日止",
+      "pageUpdated": "2026-08-18",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "monthly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": "2027-03-31",
+      "note": "俄羅斯到期 2027-07-06；俄羅斯句錨點：俄羅斯僅普通護照適⽤（已 grep 確認）；expires 取最早者"
+    },
+    {
+      "id": "entry.evisa.payment",
+      "claim": {
+        "zh": "電子簽證只收 MasterCard、Visa 或 JCB 信用卡線上付款，不收現金。",
+        "en": "The e-visa system only accepts online payment by MasterCard, Visa or JCB credit card. Cash is not accepted."
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-384-7203-54e31-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "僅接受以MasterCard、Visa或JCB信用卡線上付款，不接受現金支付",
+      "pageUpdated": "2026-08-18",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.evisa.validity",
+      "claim": {
+        "zh": "電子簽證效期為核發日起三個月，限單次入境，最長可停留 30 天，不可延期。",
+        "en": "An e-visa is valid for three months from issue for a single entry, allows a stay of up to 30 days, and cannot be extended."
+      },
+      "short": {
+        "zh": "電子簽證最長停留 30 天",
+        "en": "e-visa stay up to 30 days"
+      },
+      "sourceUrl": "https://www.boca.gov.tw/cp-390-643-5e740-1.html",
+      "sourceName": {
+        "zh": "外交部領事事務局",
+        "en": "Bureau of Consular Affairs, Ministry of Foreign Affairs"
+      },
+      "sourceAnchor": "電子簽證的效期為核發日起算三個月，單次入境，最長可在臺灣停留30天，不可延期",
+      "pageUpdated": "2017-09-30",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "single",
+      "conflicts": [],
+      "expires": null,
+      "note": "Q&A 頁發布 2017-08-15、更新 2017-09-30，是舊頁；現行 eVisa 頁未重述天數，重驗需另找現行來源"
+    },
+    {
+      "id": "entry.twac.window",
+      "claim": {
+        "zh": "外國旅客須在抵達臺灣前 7 天內，到移民署 TWAC 網站線上填寫入國登記表。",
+        "en": "Foreign visitors must complete the Taiwan Arrival Card (TWAC) online on the National Immigration Agency website within 7 days before arriving in Taiwan."
+      },
+      "short": {
+        "zh": "抵達前 7 天內",
+        "en": "within 7 days before arrival"
+      },
+      "sourceUrl": "https://www.immigration.gov.tw/5385/7229/7238/415735/",
+      "sourceName": {
+        "zh": "內政部移民署",
+        "en": "National Immigration Agency, Ministry of the Interior"
+      },
+      "sourceAnchor": "放寬為抵臺前7天內即可上網填報",
+      "pageUpdated": "2026-07-15",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [
+        {
+          "claim": {
+            "zh": "移民署 2025-09-21 的舊公告寫抵達前 3 天內，2026-07-15 已放寬為 7 天。",
+            "en": "An older Immigration Agency notice (2025-09-21) said within 3 days before arrival; it was extended to 7 days on 2026-07-15."
+          },
+          "sourceUrl": "https://www.immigration.gov.tw/5385/7229/7238/398036/",
+          "sourceName": {
+            "zh": "內政部移民署",
+            "en": "National Immigration Agency, Ministry of the Interior"
+          },
+          "sourceAnchor": "外來旅客於抵達臺灣前三天內"
+        }
+      ],
+      "expires": null,
+      "note": "研究稿記領事局寫 7 天、移民署寫 3 天互相衝突；本次實測移民署自己 2026-07-15 已放寬為 7 天，領事局頁（免簽、落地簽）也寫「入國前七天內請至內政部移民署網站填寫」，兩機關現行一致，3 天頁面為舊公告。"
+    },
+    {
+      "id": "entry.twac.required",
+      "claim": {
+        "zh": "入境查驗前一定要完成 TWAC 填報，否則無法通關；外國人持停留簽證或以免簽來臺者都要填。",
+        "en": "You must complete TWAC before immigration inspection or you cannot clear entry. Foreign nationals arriving on a visitor visa or visa-free must file."
+      },
+      "short": {
+        "zh": "入境查驗前一定要填",
+        "en": "must be filed before inspection"
+      },
+      "sourceUrl": "https://www.immigration.gov.tw/5385/7229/7238/398036/",
+      "sourceName": {
+        "zh": "內政部移民署",
+        "en": "National Immigration Agency, Ministry of the Interior"
+      },
+      "sourceAnchor": "外來旅客於入境查驗前請完成TWAC填報，否則將無法進行入境查驗通關手續",
+      "pageUpdated": "2025-09-21",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "single",
+      "conflicts": [],
+      "expires": null,
+      "note": "來源頁為 2025-09-21 新聞稿；領事局現行免簽頁也要求入國前填 TWAC。本條不涵蓋港澳、中國籍旅客，那段待創辦人決定"
+    },
+    {
+      "id": "entry.twac.free-online",
+      "claim": {
+        "zh": "TWAC 免付費，只在移民署官方網站線上填報。",
+        "en": "TWAC is free and is filed only online on the National Immigration Agency's official website."
+      },
+      "sourceUrl": "https://www.immigration.gov.tw/5385/7229/7238/398036/",
+      "sourceName": {
+        "zh": "內政部移民署",
+        "en": "National Immigration Agency, Ministry of the Interior"
+      },
+      "sourceAnchor": "」採線上填報，外來旅客",
+      "pageUpdated": "2025-09-21",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T2",
+      "confidence": "single",
+      "conflicts": [],
+      "expires": null,
+      "note": "原句「TWAC是「免付費」採線上填報」，「免付費」被 strong 標籤切開，錨點取切點後一段"
+    },
+    {
+      "id": "entry.twac.group",
+      "claim": {
+        "zh": "家庭或團客可由其中一人代同行者填報，最多可填 16 人。",
+        "en": "One person can file TWAC for travel companions, up to 16 travelers."
+      },
+      "sourceUrl": "https://www.immigration.gov.tw/5385/7229/7238/398036/",
+      "sourceName": {
+        "zh": "內政部移民署",
+        "en": "National Immigration Agency, Ministry of the Interior"
+      },
+      "sourceAnchor": "最多可填寫16名旅客",
+      "pageUpdated": "2025-09-21",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T2",
+      "confidence": "single",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.egate.visitor-eligibility",
+      "claim": {
+        "zh": "一般外國觀光客入境不能用 e-Gate；外來人口入境可用的，只有在臺居留者、外交官員等，以及美國（限 Global Entry 會員）、韓國、澳洲、義大利、德國、新加坡、馬來西亞、紐西蘭這 8 國持晶片護照的旅客。",
+        "en": "Ordinary foreign tourists cannot use the e-Gate on arrival. Eligible foreign users are residents and diplomats, plus travelers from 8 reciprocal countries holding a chip passport: the US (Global Entry members only), South Korea, Australia, Italy, Germany, Singapore, Malaysia and New Zealand."
+      },
+      "short": {
+        "zh": "一般觀光客不能用 e-Gate",
+        "en": "tourists generally cannot use e-Gate"
+      },
+      "sourceUrl": "https://www.immigration.gov.tw/5385/7445/7889/7892/50764/",
+      "sourceName": {
+        "zh": "內政部移民署",
+        "en": "National Immigration Agency, Ministry of the Interior"
+      },
+      "sourceAnchor": "美國（限Global Entry會員）、韓國、澳洲、義大利、德國",
+      "pageUpdated": "2026-09-23",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "頁面同列在臺居留的港澳與中國居民資格，本期不寫"
+    },
+    {
+      "id": "entry.egate.reciprocal-registration",
+      "claim": {
+        "zh": "互惠國旅客須事先到人工註冊櫃檯，向移民官出示護照並錄存臉部影像與雙手指紋，才能走閘道；未持居留證者入境前還要先線上填好入國登記表。",
+        "en": "Travelers from the reciprocal countries must first register at a manual registration counter, where an officer records their face and fingerprints, before using the gates. Anyone without a residence permit must also file the online arrival card before entering."
+      },
+      "sourceUrl": "https://www.immigration.gov.tw/5385/7445/7889/7892/50764/",
+      "sourceName": {
+        "zh": "內政部移民署",
+        "en": "National Immigration Agency, Ministry of the Interior"
+      },
+      "sourceAnchor": "向移民官出示護照及相關證件後，錄存申請人臉部影像及雙手指紋",
+      "pageUpdated": "2026-09-23",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "未持居留證須先填入國登記表句錨點：若未持有居留證，入境前請務必先行上網填寫入國登記表，始可於入境時使用e-Gate（已 grep 確認）"
+    },
+    {
+      "id": "entry.egate.departure",
+      "claim": {
+        "zh": "離境的外來人口都可以使用自動通關。",
+        "en": "All foreign nationals can use the automated gates when leaving Taiwan."
+      },
+      "short": {
+        "zh": "離境都能用 e-Gate",
+        "en": "anyone can use e-Gate on departure"
+      },
+      "sourceUrl": "https://www.immigration.gov.tw/5385/7445/7889/7892/50764/",
+      "sourceName": {
+        "zh": "內政部移民署",
+        "en": "National Immigration Agency, Ministry of the Interior"
+      },
+      "sourceAnchor": "離境的外來人口均可使用自動通關",
+      "pageUpdated": "2026-09-23",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.customs.cash-ntd",
+      "claim": {
+        "zh": "入境攜帶新臺幣以 100,000 元為限；超過要向海關申報，但超額部分即使申報仍須退運，未申報則超額部分沒入。",
+        "en": "You may bring in at most NT$100,000 in New Taiwan dollars. Above that you must declare it, but the excess is still sent back even if declared, and undeclared excess is confiscated."
+      },
+      "short": {
+        "zh": "新臺幣最多帶 100,000 元",
+        "en": "NT$100,000 limit in New Taiwan dollars"
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "入境旅客攜帶新臺幣以10萬元為限，旅客攜帶新臺幣超逾前開限額者，應主動向海關申報",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.customs.cash-foreign",
+      "claim": {
+        "zh": "外幣現鈔入境不設上限，但超過等值 10,000 美元要在入境時向海關申報，未申報的超額部分沒入。",
+        "en": "There is no limit on foreign currency cash, but anything above the equivalent of US$10,000 must be declared on arrival, and undeclared excess is confiscated."
+      },
+      "short": {
+        "zh": "外幣超過等值 10,000 美元要申報",
+        "en": "declare foreign cash above US$10,000"
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "超過等值美幣1萬元者，應於入境時向海關申報",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.customs.cash-rmb",
+      "claim": {
+        "zh": "攜帶人民幣入境超過 20,000 元要向海關申報，超過部分由海關封存，出境時領回；未申報的超過部分沒入。",
+        "en": "Carrying more than 20,000 renminbi (RMB) requires a declaration. The excess is held by Customs and returned when you leave, and undeclared excess is confiscated."
+      },
+      "short": {
+        "zh": "人民幣超過 20,000 元要申報",
+        "en": "declare RMB above 20,000"
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "攜帶人民幣入境逾2萬元者，應自動向海關申報",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.customs.gold",
+      "claim": {
+        "zh": "攜帶黃金價值超過 20,000 美元要向海關申報，並須另向經濟部國際貿易局申請輸入許可證。",
+        "en": "Gold worth more than US$20,000 must be declared, and an import permit must be obtained separately from the Ministry of Economic Affairs' Trade Administration."
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "攜帶黃金價值逾美幣2萬元者，應向海關申報",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.customs.alcohol",
+      "claim": {
+        "zh": "免稅酒類 1.5 公升（不限瓶數），限年滿 18 歲的旅客。",
+        "en": "The duty-free alcohol allowance is 1.5 liters (any number of bottles), for travelers aged 18 or over."
+      },
+      "short": {
+        "zh": "免稅酒 1.5 公升",
+        "en": "1.5 L duty-free alcohol"
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "酒1.5公升（不限瓶數），以年滿18歲之旅客為限",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.customs.tobacco",
+      "claim": {
+        "zh": "免稅菸品四擇一：捲菸 200 支、雪茄 25 支、菸絲 1 磅，或經衛福部核定通過健康風險評估審查的指定菸品 200 支，限年滿 20 歲的旅客。",
+        "en": "The duty-free tobacco allowance is one of: 200 cigarettes, 25 cigars, 1 lb of loose tobacco, or 200 designated products approved by the Ministry of Health and Welfare after health risk assessment, for travelers aged 20 or over."
+      },
+      "short": {
+        "zh": "免稅香菸 200 支",
+        "en": "200 cigarettes duty-free"
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "捲菸200支或雪茄25支或菸絲1磅",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.customs.general-allowance",
+      "claim": {
+        "zh": "一般行李物品（管制品與菸酒除外）完稅價格總值在新臺幣 35,000 元以下免稅。",
+        "en": "Baggage items other than controlled goods, alcohol and tobacco are duty-free if their total dutiable value is NT$35,000 or less."
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "其完稅價格總值在新臺幣3萬5千元以下者",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.customs.ecig-ban",
+      "claim": {
+        "zh": "禁止攜帶未經健康風險評估審查的加熱菸與電子煙（含組合元件）入境，違者罰新臺幣 50,000 元以上 5,000,000 元以下，並沒入、銷毀或退運。",
+        "en": "Heated tobacco products and e-cigarettes (including components) that have not passed a health risk assessment may not be brought in. Violations carry a fine of NT$50,000 to NT$5,000,000 plus confiscation, destruction or return."
+      },
+      "short": {
+        "zh": "電子煙、加熱菸禁止攜帶",
+        "en": "e-cigarettes and heated tobacco are banned"
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "除處新臺幣5萬元以上5百萬元以下罰鍰",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.customs.drugs-banned",
+      "claim": {
+        "zh": "毒品（如海洛因、嗎啡、鴉片、古柯鹼、大麻、安非他命）禁止攜帶入境。",
+        "en": "Narcotics such as heroin, morphine, opium, cocaine, cannabis and amphetamines may not be brought into Taiwan."
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "毒品危害防制條例所列毒品（如海洛因、嗎啡、鴉片、古柯鹼、大麻、安非他命等）",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T3",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.quarantine.red-line",
+      "claim": {
+        "zh": "攜帶水產品、動植物及其產品的旅客必須走紅線（應申報檯）申報。",
+        "en": "Travelers carrying aquatic products, animals, plants or their products must use the red-line (declaration) channel."
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "攜帶水產品或動植物及其產品者",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.quarantine.fresh-fruit-ban",
+      "claim": {
+        "zh": "禁止攜帶活動物及其產品、活植物及其生鮮產品、新鮮水果入境。",
+        "en": "Live animals and their products, live plants and their fresh products, and fresh fruit may not be brought in."
+      },
+      "short": {
+        "zh": "新鮮水果不能帶",
+        "en": "no fresh fruit"
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "禁止攜帶活動物及其產品、活植物及其生鮮產品、新鮮水果",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "原句後接例外（符合規定的犬貓兔、加工水產品等），claim 未展開"
+    },
+    {
+      "id": "entry.quarantine.agri-limit",
+      "claim": {
+        "zh": "農畜水產品類限帶 6 公斤；食米（白米或糯米）、熟花生、熟蒜頭、乾金針、乾香菇、茶葉各不得超過 1 公斤。",
+        "en": "Agricultural, livestock and fishery products are limited to 6 kg. Rice (white or glutinous), roasted peanuts, cooked garlic, dried lily buds, dried shiitake and tea are each limited to 1 kg."
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "農畜水產品類6公斤",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.quarantine.meat-fine-range",
+      "claim": {
+        "zh": "違規攜帶肉製品（含真空包裝）入境，依動物傳染病防治條例，罰新臺幣 10,000 元以上 1,000,000 元以下。",
+        "en": "Bringing in meat products (including vacuum-packed) in violation of the rules carries a fine of NT$10,000 to NT$1,000,000 under the Animal Infectious Disease Control Act."
+      },
+      "short": {
+        "zh": "肉製品罰 10,000 至 1,000,000 元",
+        "en": "meat fine NT$10,000 to NT$1,000,000"
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "處新臺幣1萬元以上100萬元以下罰鍰",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.quarantine.meat-fine-asf",
+      "claim": {
+        "zh": "從近三年曾發生非洲豬瘟的國家違規攜帶豬肉產品入境，第一次罰新臺幣 200,000 元，第二次罰 1,000,000 元。",
+        "en": "Bringing pork products from a country that has had African swine fever in the past three years carries a NT$200,000 fine for a first offense and NT$1,000,000 for a second."
+      },
+      "short": {
+        "zh": "肉品第一次罰 200,000 元",
+        "en": "first meat offense NT$200,000"
+      },
+      "sourceUrl": "https://asf.aphia.gov.tw/theme_data.php?theme=NewInfoListWS&sub_theme=asf&id=21216",
+      "sourceName": {
+        "zh": "農業部動植物防疫檢疫署",
+        "en": "Animal and Plant Health Inspection Agency, Ministry of Agriculture"
+      },
+      "sourceAnchor": "第一次處以新臺幣20萬元罰鍰，第二次就開罰新臺幣100萬元",
+      "pageUpdated": "2023-12-22",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "single",
+      "conflicts": [
+        {
+          "claim": {
+            "zh": "臺中關頁只列法定罰鍰區間，新臺幣 1 萬元以上 100 萬元以下。",
+            "en": "the Taichung Customs page lists only the statutory range of NT$10,000 to NT$1,000,000."
+          },
+          "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+          "sourceName": {
+            "zh": "財政部關務署臺中關",
+            "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+          },
+          "sourceAnchor": "處新臺幣1萬元以上100萬元以下罰鍰"
+        }
+      ],
+      "expires": null,
+      "note": "來源為 2023-12-22 防檢署非洲豬瘟專區新聞稿，已逾三年；農業部 moa.gov.tw/ws.php?id=2515537（2024-06-27）仍寫「初次查獲即處新臺幣20萬元罰鍰」。哪些國家目前在「近三年有疫情」名單，本次未查。"
+    },
+    {
+      "id": "entry.quarantine.meat-refusal",
+      "claim": {
+        "zh": "外籍旅客違規攜帶豬肉產品被罰款，若無法當場繳清，會被拒絕入境。",
+        "en": "Foreign travelers fined for bringing in pork products and unable to pay on the spot are refused entry."
+      },
+      "short": {
+        "zh": "罰款繳不出會被拒絕入境",
+        "en": "refused entry if the fine is unpaid"
+      },
+      "sourceUrl": "https://www.moa.gov.tw/ws.php?id=2515537",
+      "sourceName": {
+        "zh": "農業部",
+        "en": "Ministry of Agriculture"
+      },
+      "sourceAnchor": "外籍人士如未繳清罰鍰，即拒絕其入境",
+      "pageUpdated": "2024-06-27",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "single",
+      "conflicts": [],
+      "expires": null,
+      "note": "農業部頁為 2024-06-27 轉載消保處新聞稿；asf 2023-12-22 新聞稿同寫「將拒絕其入境並遣返」"
+    },
+    {
+      "id": "entry.medicine.otc",
+      "claim": {
+        "zh": "非處方藥每種至多 12 瓶（盒、罐、條、支），合計不超過 36 瓶；須是原包裝。",
+        "en": "Over-the-counter medicine is limited to 12 bottles (boxes, tubes or similar) per type and 36 in total, in original packaging."
+      },
+      "short": {
+        "zh": "非處方藥每種 12 瓶、合計 36 瓶",
+        "en": "OTC medicine 12 per type, 36 total"
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "非處方藥:每種至多12瓶(盒、罐、條、支)，合計以不超過36瓶",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.medicine.prescription-no-script",
+      "claim": {
+        "zh": "處方藥沒帶醫師處方箋（或證明文件）時，以 2 個月用量為限。",
+        "en": "Prescription medicine carried without a doctor's prescription or supporting document is limited to a 2-month supply."
+      },
+      "short": {
+        "zh": "沒帶處方箋最多 2 個月用量",
+        "en": "2-month supply without a prescription"
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "處方藥:未攜帶醫師處方箋(或證明文件)，以2個月用量為限",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.medicine.prescription-with-script",
+      "claim": {
+        "zh": "處方藥攜帶醫師處方箋（或證明文件）時，不得超過處方箋開立的合理用量，且以 6 個月用量為限。",
+        "en": "Prescription medicine carried with a prescription or supporting document must not exceed the reasonable amount stated on it, and is capped at a 6-month supply."
+      },
+      "short": {
+        "zh": "帶處方箋最多 6 個月用量",
+        "en": "6-month supply with a prescription"
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "不得超過處方箋(或證明文件)開立之合理用量，且以6個月用量為限",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.medicine.controlled",
+      "claim": {
+        "zh": "管制藥品須憑醫療院所醫師處方箋（或證明文件）攜帶，用量不得超過證明開立的合理用量，且以 6 個月用量為限；輸入許可或隨身攜帶證明書洽衛福部食藥署。",
+        "en": "Controlled medicines require a doctor's prescription or certificate, must not exceed the reasonable amount stated, and are capped at a 6-month supply. Import permits and the carry-on certificate for patients are handled by the Taiwan Food and Drug Administration."
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "旅客或隨交通工具服務人員攜帶之管制藥品，須憑醫療院所之醫師處方箋",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "海關頁轉載，未打開食藥署原頁"
+    },
+    {
+      "id": "entry.medicine.original-packaging",
+      "claim": {
+        "zh": "自用藥物限量表所列產品（瓶、盒、罐、條、支、包、袋等）都以原包裝為限。",
+        "en": "Products on the personal-use medicine limits list (bottles, boxes, tubes, sachets and so on) must be in original packaging."
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "均以「原包裝」為限",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "entry.medicine.herbal",
+      "claim": {
+        "zh": "中藥材每種至多 1 公斤，合計不得超過 12 種。",
+        "en": "Chinese herbal materials are limited to 1 kg per type and no more than 12 types in total."
+      },
+      "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
+      "sourceName": {
+        "zh": "財政部關務署臺中關",
+        "en": "Customs Administration, Ministry of Finance (Taichung Customs)"
+      },
+      "sourceAnchor": "中藥材:每種至多1公斤，合計不得超過12種",
+      "pageUpdated": "2026-02-03",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    }
+  ]
+}

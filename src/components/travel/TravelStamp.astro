@@ -1,0 +1,33 @@
+---
+/**
+ * TravelStamp — 頁首戳記：check 圖示＋「事實核對日 … · 比對 N 個官方頁」＋怎麼查的。
+ * 日期傳 date 時單獨用等寬字。逾期時 TravelStale.astro 會加 is-stale（圖示換 alert、色換 warn）並亮出 .tv-stamp-stale。
+ * 連結指向本頁底部的 #how-checked（TravelHow.astro）。
+ */
+import { iconSvg } from '../../icons/taiwan-icons.mjs';
+
+export interface Props {
+  text: string;
+  how: string;
+  staleMsg: string;
+  date?: string;
+}
+const { text, how, staleMsg, date } = Astro.props;
+const at = date ? text.indexOf(date) : -1;
+const before = at >= 0 ? text.slice(0, at) : text;
+const after = at >= 0 ? text.slice(at + (date as string).length) : '';
+---
+
+<div class="bp-wrap">
+  <p class="tv-stamp">
+    <span class="tv-stamp-ic tv-stamp-ic-ok" set:html={iconSvg('check')} />
+    <span class="tv-stamp-ic tv-stamp-ic-warn" set:html={iconSvg('alert')} />
+    <span class="tv-stamp-text"
+      >{before}{at >= 0 && <span class="tv-stamp-date">{date}</span>}{
+        after
+      }</span
+    >
+    <span class="tv-stamp-stale" hidden>· {staleMsg}</span>
+    <a class="tv-stamp-how" href="#how-checked">{how}</a>
+  </p>
+</div>

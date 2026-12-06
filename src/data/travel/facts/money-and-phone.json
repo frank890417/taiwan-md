@@ -1,0 +1,521 @@
+{
+  "chapter": "money-and-phone",
+  "facts": [
+    {
+      "id": "money-and-phone.currency.denominations",
+      "claim": {
+        "zh": "臺灣流通貨幣為新臺幣（NT$）；紙鈔面額 2000、1000、500、200、100 元，硬幣 50、20、10、5、1 元。",
+        "en": "Taiwan's currency is the New Taiwan dollar (NT$). Banknotes come in NT$2,000, 1,000, 500, 200 and 100; coins in NT$50, 20, 10, 5 and 1."
+      },
+      "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001064",
+      "sourceName": {
+        "zh": "交通部觀光署",
+        "en": "Tourism Administration, MOTC"
+      },
+      "sourceAnchor": "臺灣流通貨幣為新臺幣（NT$）：主要流通紙鈔面值有2000、1000、500、200及100元。",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T3",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "原頁寫「主要流通」，未列 NT$1,000 以外的其他版別。"
+    },
+    {
+      "id": "money-and-phone.exchange.where",
+      "claim": {
+        "zh": "外幣可到政府外匯指定銀行或國際觀光飯店兌換，要保留兌換收據。",
+        "en": "Foreign currency can be exchanged at government-designated foreign exchange banks or international tourist hotels. Keep the receipt."
+      },
+      "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001064",
+      "sourceName": {
+        "zh": "交通部觀光署",
+        "en": "Tourism Administration, MOTC"
+      },
+      "sourceAnchor": "兌換外幣可至政府外匯指定銀行或國際觀光飯店",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "原頁後半段談離境前換回新臺幣的收據規定，未另立一條。"
+    },
+    {
+      "id": "money-and-phone.exchange.travelers-cheques",
+      "claim": {
+        "zh": "臺灣的商家多不收旅行支票，持旅行支票者要先到銀行換成新臺幣。",
+        "en": "Most shops in Taiwan do not accept traveler's checks. Exchange them for NT$ at a bank first."
+      },
+      "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001064",
+      "sourceName": {
+        "zh": "交通部觀光署",
+        "en": "Tourism Administration, MOTC"
+      },
+      "sourceAnchor": "臺灣的商家多不收旅行支票",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T3",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "money-and-phone.atm.foreign-cards",
+      "claim": {
+        "zh": "外國旅客可用貼有銀聯、Plus、Cirrus、Visa、Mastercard 等標誌的外國信用卡或金融卡，在貼有相同標誌的國內 ATM 提領新臺幣。",
+        "en": "Visitors can withdraw NT$ at Taiwan ATMs showing the same logo as their foreign credit or debit card (for example UnionPay, Plus, Cirrus, Visa, Mastercard)."
+      },
+      "sourceUrl": "https://www.fisc.com.tw/TC/Business?CAID=b38613b7-e55d-4841-bba7-25643821fe1f",
+      "sourceName": {
+        "zh": "財團法人金融聯合徵信中心之財金資訊公司",
+        "en": "Financial Information Service Co. (FISC)"
+      },
+      "sourceAnchor": "在貼有相同標誌的國內ATM提領台幣",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "single",
+      "conflicts": [],
+      "expires": null,
+      "note": "標誌圖示在原頁是圖片，文字只有「貼有…標誌」；claim 中的卡組織名稱來自圖片檔名推定與研究稿，原頁文字未列名，渲染時建議只寫『相同標誌』。提款手續費與單筆上限原頁未寫。"
+    },
+    {
+      "id": "money-and-phone.service-charge.hotels-restaurants",
+      "claim": {
+        "zh": "旅館、餐廳大多會收 10% 服務費。",
+        "en": "Hotels and restaurants in Taiwan mostly add a 10% service charge."
+      },
+      "short": {
+        "zh": "多會加收 10% 服務費",
+        "en": "a 10% service charge is usually added"
+      },
+      "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001064",
+      "sourceName": {
+        "zh": "交通部觀光署",
+        "en": "Tourism Administration, MOTC"
+      },
+      "sourceAnchor": "在臺灣的旅館、餐廳大都會收取10%的服務費。",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T3",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "觀光署頁沒有計程車、一般餐廳小費的規範，不寫。"
+    },
+    {
+      "id": "money-and-phone.tax-refund.eligibility",
+      "claim": {
+        "zh": "持非中華民國護照入境、入境起在臺停留未滿 183 天的旅客可申請外籍旅客購物退稅。",
+        "en": "Visitors who entered on a non-ROC passport and have stayed in Taiwan fewer than 183 days from entry can claim the foreign-visitor VAT refund."
+      },
+      "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110023",
+      "sourceName": {
+        "zh": "全國法規資料庫（外籍旅客購買特定貨物申請退還營業稅實施辦法）",
+        "en": "Laws & Regulations Database of the Republic of China"
+      },
+      "sourceAnchor": "持非中華民國之護照入境且自入境日起在中華民國境內停留日數未達一百八十三天者",
+      "pageUpdated": "2020-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "觀光署頁另列旅行證、入出境許可證、臨時停留許可證等（臨時停留許可證僅限機場港口辦理）。法規頁修正日期以官網標示為準，此處 2020-12-04 取自研究稿，未在本次抓取中逐字比對。"
+    },
+    {
+      "id": "money-and-phone.tax-refund.threshold",
+      "claim": {
+        "zh": "同一天向同一家特約商店購物，累計含稅消費滿 NT$2,000，才能申請退稅。",
+        "en": "You must spend at least NT$2,000 including tax at the same participating store on the same day to claim a refund."
+      },
+      "short": {
+        "zh": "同日同店滿 NT$2,000",
+        "en": "NT$2,000 at one store on the same day"
+      },
+      "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sno=0024566",
+      "sourceName": {
+        "zh": "交通部觀光署",
+        "en": "Tourism Administration, MOTC"
+      },
+      "sourceAnchor": "同一日向同一特約商店購物累計含稅消費金額在新臺幣2千元以上",
+      "pageUpdated": "2026-11-23",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "money-and-phone.tax-refund.deadline",
+      "claim": {
+        "zh": "購買日起 90 天內要把貨物帶出境；退稅手續須在首次攜貨出境前完成，事後不能補辦。",
+        "en": "Goods must leave Taiwan within 90 days of purchase. The refund must be filed before the goods first leave Taiwan; it cannot be filed afterwards."
+      },
+      "short": {
+        "zh": "購買後 90 天內出境",
+        "en": "leave within 90 days of purchase"
+      },
+      "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sno=0024566",
+      "sourceName": {
+        "zh": "交通部觀光署",
+        "en": "Tourism Administration, MOTC"
+      },
+      "sourceAnchor": "並於90天內將隨行貨物攜帶出境者",
+      "pageUpdated": "2026-11-23",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "「不能補辦」的原句：退稅申請手續務必於首次隨行貨物攜帶出境前完成。（同頁，已 grep 確認）"
+    },
+    {
+      "id": "money-and-phone.tax-refund.on-the-spot-cap",
+      "claim": {
+        "zh": "現場小額退稅：同一天在同一家店累計含稅消費 NT$48,000 以下，可在店裡直接退稅；超過就改到機場或港口辦理。",
+        "en": "On-the-spot refunds at the store apply when same-day spending at one store is NT$48,000 or less including tax."
+      },
+      "short": {
+        "zh": "店內現退上限 NT$48,000",
+        "en": "in-store refund up to NT$48,000"
+      },
+      "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110023",
+      "sourceName": {
+        "zh": "全國法規資料庫（外籍旅客購買特定貨物申請退還營業稅實施辦法）",
+        "en": "Laws & Regulations Database of the Republic of China"
+      },
+      "sourceAnchor": "其累計含稅消費金額在新臺幣四萬八千元以下者，由該特定營業人辦理之退稅",
+      "pageUpdated": "2020-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "研究稿提到網路另有 24,000 說法：本次官方法規原文為四萬八千元，24,000 未在任何官方頁找到。「超過就改到機場」為法規第 11 條後段的意思：店家不得受理現場小額退稅並告知旅客出境時向民營退稅業者申請。"
+    },
+    {
+      "id": "money-and-phone.tax-refund.on-the-spot-lifetime",
+      "claim": {
+        "zh": "現場小額退稅另有累計上限：同一次來臺累計超過 NT$120,000，或同一年度多次來臺累計超過 NT$240,000，店家就不能再受理現場退稅，要改到出境時辦理。",
+        "en": "In-store refunds stop being available once cumulative in-store refunds exceed NT$120,000 on one trip, or NT$240,000 across trips in one year; claim at the airport or port instead."
+      },
+      "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110023",
+      "sourceName": {
+        "zh": "全國法規資料庫（外籍旅客購買特定貨物申請退還營業稅實施辦法）",
+        "en": "Laws & Regulations Database of the Republic of China"
+      },
+      "sourceAnchor": "當年度辦理現場小額退稅含稅消費金額累計超過新臺幣二十四萬元",
+      "pageUpdated": "2020-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "12 萬元錨點：「累計超過新臺幣十二萬元」同頁已 grep 確認；金額是含稅消費金額累計，不是退稅額。"
+    },
+    {
+      "id": "money-and-phone.tax-refund.fee",
+      "claim": {
+        "zh": "退稅業者可以從應退稅額中扣一定比率的手續費；費率由財政部所屬機關與業者議定，退稅明細申請表與收據上要列出手續費資訊。",
+        "en": "Refund operators may deduct a service fee as a percentage of the refund. The rate is agreed between a Ministry of Finance agency and the operator, and the refund form and receipt must show the fee."
+      },
+      "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110023",
+      "sourceName": {
+        "zh": "全國法規資料庫（外籍旅客購買特定貨物申請退還營業稅實施辦法）",
+        "en": "Laws & Regulations Database of the Republic of China"
+      },
+      "sourceAnchor": "得扣取應退稅額一定比率之手續費",
+      "pageUpdated": "2020-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "費率數字未在任何官方頁找到。非官方旅遊網站有「約 20%」之類說法，不採。第 9 條另規定退稅明細申請表及收據應揭露手續費資訊。"
+    },
+    {
+      "id": "money-and-phone.tax-refund.city-refund",
+      "claim": {
+        "zh": "特約市區退稅：要在申請退稅之日起 20 日內出境，旅客須提供國際信用卡，業者預刷消費金額 7% 當擔保，沒如期出境這筆不退。",
+        "en": "City refund counters require you to leave within 20 days of filing. You must provide an international credit card, and the store pre-authorizes 7% of the spend as security; it is not refunded if you do not leave on time."
+      },
+      "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110023",
+      "sourceName": {
+        "zh": "全國法規資料庫（外籍旅客購買特定貨物申請退還營業稅實施辦法）",
+        "en": "Laws & Regulations Database of the Republic of China"
+      },
+      "sourceAnchor": "應於申請退稅之日起二十日內攜帶特定貨物出境",
+      "pageUpdated": "2020-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "7% 預刷錨點：預刷辦理特約市區退稅含稅消費金額百分之七之金額（第 10 條，已 grep）。第 14 條：逾期或未經篩選查驗出境，擔保金不予退還。"
+    },
+    {
+      "id": "money-and-phone.tax-refund.airport-procedure",
+      "claim": {
+        "zh": "機場辦理：行李托運前，持入境證照與退稅明細申請表，在電子化自動退稅機具或退稅服務櫃檯掃描；系統會顯示貨物是否要海關查驗，要查驗的先到海關櫃檯。",
+        "en": "At the airport, before checking luggage, scan your passport and refund form at a self-service refund kiosk or counter. The system shows whether customs inspection is needed."
+      },
+      "short": {
+        "zh": "托運行李前，到退稅機或櫃檯掃描",
+        "en": "scan at a refund kiosk or counter before checking bags"
+      },
+      "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sno=0024566",
+      "sourceName": {
+        "zh": "交通部觀光署",
+        "en": "Tourism Administration, MOTC"
+      },
+      "sourceAnchor": "於行李托運前，持入境證照、退稅明細申請表至電子化自動退稅機具或退稅服務櫃檯掃描證照及退稅明細資料。",
+      "pageUpdated": "2026-11-23",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "money-and-phone.tax-refund.hotline",
+      "claim": {
+        "zh": "外籍旅客 e 化退稅服務辦公室免費專線 0800-880-288；境外撥 +886-2-8978-7436。",
+        "en": "Foreign-visitor refund service hotline: 0800-880-288 (free in Taiwan); from abroad +886-2-8978-7436."
+      },
+      "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sno=0024566",
+      "sourceName": {
+        "zh": "交通部觀光署",
+        "en": "Tourism Administration, MOTC"
+      },
+      "sourceAnchor": "免費服務專線0800-880-288",
+      "pageUpdated": "2026-11-23",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": ""
+    },
+    {
+      "id": "money-and-phone.power.voltage-sockets",
+      "claim": {
+        "zh": "臺灣一般家庭電壓為 110V 或 220V，頻率 60Hz；觀光署頁附二孔、三孔插座圖。帶外國電器要先確認電壓與頻率。",
+        "en": "Household voltage in Taiwan is 110V or 220V at 60Hz. The tourism site shows two-pin and three-pin sockets. Check your devices' voltage and frequency first."
+      },
+      "short": {
+        "zh": "110V 或 220V、60Hz",
+        "en": "110V or 220V at 60Hz"
+      },
+      "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001064",
+      "sourceName": {
+        "zh": "交通部觀光署",
+        "en": "Tourism Administration, MOTC"
+      },
+      "sourceAnchor": "臺灣一般家庭照明及小型器具之電壓為110V或220V，頻率為60Hz",
+      "pageUpdated": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T3",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "插頭型式（A/B 型）原頁只有圖片與「二孔／三孔插座」，沒寫型號字母，標準檢驗局頁未找到，不寫 A/B。"
+    },
+    {
+      "id": "money-and-phone.sim.id-docs",
+      "claim": {
+        "zh": "台灣大哥大旅客預付卡：外籍旅客要帶外國護照（第一證件）加一份第二證件，如效期內居留證、台灣核發的駕照或健保卡、簽證或入出境許可證。",
+        "en": "Taiwan Mobile's tourist prepaid card needs a foreign passport plus a second ID: a valid resident certificate, a Taiwan driver's license or NHI card, a visa, or an entry/exit permit."
+      },
+      "short": {
+        "zh": "台灣大哥大要護照加第二證件",
+        "en": "Taiwan Mobile asks for a passport plus a second ID"
+      },
+      "sourceUrl": "https://www.taiwanmobile.com/events/prepaid/tourist_card/index_tw.html",
+      "sourceName": {
+        "zh": "台灣大哥大",
+        "en": "Taiwan Mobile"
+      },
+      "sourceAnchor": "第一證件正本：外國護照(非陸港澳)、效期內之外僑居留證或入出境許可證(陸港澳)",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [
+        {
+          "claim": {
+            "zh": "中華電信一般預付卡證件查核頁：外國人第一證件為護照或效期內外僑居留證，第二證件為「其他足以辨識身分之證明文件」，未列具體種類。",
+            "en": "Chunghwa Telecom's general ID-check page: foreigners' first ID is a passport or valid resident certificate; the second is any other document that can identify the person, with no list."
+          },
+          "sourceUrl": "https://www.cht.com.tw/home/campaign/document",
+          "sourceName": {
+            "zh": "中華電信",
+            "en": "Chunghwa Telecom"
+          },
+          "sourceAnchor": "第一證件：本國人國民身分證或護照(外國人：護照或效期內外僑居留證"
+        }
+      ],
+      "expires": null,
+      "note": "第二證件錨點：第二證件正本：效期內之外僑居留證、台灣核發之駕照、健保卡、簽證或入出境許可證等身分證明文件（同頁已 grep）。兩家不是互相矛盾，是粒度不同；中華電信旅客卡專頁（prepaidtour）未列證件，也未找到 NCC 官方頁，故只寫台灣大哥大具體規定。遠傳未查。"
+    },
+    {
+      "id": "money-and-phone.sim.esim",
+      "claim": {
+        "zh": "台灣大哥大旅客預付卡在門市取卡時可選實體 SIM 卡或 eSIM；中華電信預付卡也有行動預付 SIM 卡／eSIM。",
+        "en": "Taiwan Mobile's tourist prepaid card can be collected as a physical SIM or an eSIM at the shop. Chunghwa Telecom's prepaid also offers a SIM or eSIM."
+      },
+      "sourceUrl": "https://telecom.taiwanmobile.com/emyfone/action/prepayTraveler.do?method=reserveIndex",
+      "sourceName": {
+        "zh": "台灣大哥大",
+        "en": "Taiwan Mobile"
+      },
+      "sourceAnchor": "門市取卡時可選擇實體SIM卡或eSIM",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "single",
+      "conflicts": [],
+      "expires": null,
+      "note": "eSIM 是門市取卡後的選項，不是在飛機上線上買。中華電信句子錨點：5G/4G行動預付SIM卡/eSIM（https://www.cht.com.tw/home/campaign/prepaidtour/index_tw.html，已 grep）。"
+    },
+    {
+      "id": "money-and-phone.sim.payment",
+      "claim": {
+        "zh": "購買預付卡的付款方式，兩家說法不同：台灣大哥大旅客卡收新台幣、信用卡、銀聯卡、支付寶；中華電信旅客預付卡頁寫「本產品限用台幣現金購買」。",
+        "en": "Payment for tourist prepaid SIMs differs by carrier: Taiwan Mobile lists NT$ cash, credit card, UnionPay and Alipay; Chunghwa Telecom's page says its tourist prepaid product is NT$ cash only."
+      },
+      "sourceUrl": "https://www.taiwanmobile.com/events/prepaid/tourist_card/index_tw.html",
+      "sourceName": {
+        "zh": "台灣大哥大",
+        "en": "Taiwan Mobile"
+      },
+      "sourceAnchor": "付款方式：新台幣/信用卡/銀聯卡/支付寶",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "single",
+      "conflicts": [
+        {
+          "claim": {
+            "zh": "中華電信旅客預付卡頁：本產品限用台幣現金購買。",
+            "en": "Chunghwa Telecom tourist prepaid page: this product can only be bought with NT$ cash."
+          },
+          "sourceUrl": "https://www.cht.com.tw/home/campaign/prepaidtour/index_tw.html",
+          "sourceName": {
+            "zh": "中華電信",
+            "en": "Chunghwa Telecom"
+          },
+          "sourceAnchor": "本產品限用台幣現金購買。"
+        }
+      ],
+      "expires": null,
+      "note": "兩家是不同業者，不一定衝突；若散文要寫『機場買卡帶現金』，只能說中華電信這一家。"
+    },
+    {
+      "id": "money-and-phone.sim.cht-airport-counters",
+      "claim": {
+        "zh": "中華電信旅客預付卡的線上預約功能目前暫停，要到桃園、松山、臺中、高雄小港四座機場內或全臺各地服務中心洽購。",
+        "en": "Chunghwa Telecom's online reservation for tourist prepaid SIMs is currently suspended; buy at its service counters in the four airports or at shops across Taiwan."
+      },
+      "sourceUrl": "https://www.cht.com.tw/home/campaign/prepaidtour/reservation_tw.html",
+      "sourceName": {
+        "zh": "中華電信",
+        "en": "Chunghwa Telecom"
+      },
+      "sourceAnchor": "線上預約功能暫停開放使用，請見諒。",
+      "pageUpdated": null,
+      "verifiedAt": null,
+      "verifiedBy": "agent",
+      "cadence": "event",
+      "tier": "T1",
+      "confidence": "unverified",
+      "conflicts": [],
+      "expires": null,
+      "note": "2026-12-06 probe：原頁找不到錨點。另一錨點：請前往中華電信位於台灣四大機場(TPE/TSA/RMQ/KHH)內及全台灣各地的服務中心洽詢購買（同頁已 grep）。預約功能可能恢復，重驗看這句還在不在。"
+    },
+    {
+      "id": "money-and-phone.wifi.itaiwan",
+      "claim": {
+        "zh": "iTaiwan 免費 Wi-Fi 仍在營運：自 2020 年起免認證，國內外旅客不必註冊，在貼有 iTaiwan 標誌的熱點即可上網。",
+        "en": "iTaiwan free Wi-Fi is still running. Since 2020 no registration is needed for locals or foreign visitors at hotspots showing the iTaiwan icon."
+      },
+      "sourceUrl": "https://itaiwan.gov.tw/ITaiwanArticle/Contents?articleId=81",
+      "sourceName": {
+        "zh": "iTaiwan 無線上網服務（數位發展部）",
+        "en": "iTaiwan (Ministry of Digital Affairs)"
+      },
+      "sourceAnchor": "無論本國民眾或境外旅客均免經註冊，即可在全臺貼有iTaiwan識別圖示",
+      "pageUpdated": null,
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "single",
+      "conflicts": [],
+      "expires": null,
+      "note": "英文錨點：Registration is no longer to required,including local residents and foreign visitors（https://itaiwan.gov.tw/EN/ITaiwanArticle/Contents?articleId=83，已 grep，原文有錯字照抄）。首頁客服電話 0800-081-051 與例行維護公告也在（首頁已 grep）。頁面本身未標更新日（頁尾 © 2022），所以標 single；頻寬與熱點數量本次未寫。"
+    },
+    {
+      "id": "money-and-phone.payments.foreign-card-wallet",
+      "claim": {
+        "zh": "（未查證）外國信用卡可否綁台灣行動支付、境外錢包可用名單",
+        "en": "(unverified) Whether foreign cards can be linked to Taiwan mobile payment apps, and which foreign wallets work"
+      },
+      "sourceUrl": "https://www.fisc.com.tw/TC/Business?CAID=b38613b7-e55d-4841-bba7-25643821fe1f",
+      "sourceName": {
+        "zh": "財團法人金融聯合徵信中心之財金資訊公司",
+        "en": "Financial Information Service Co. (FISC)"
+      },
+      "sourceAnchor": "—",
+      "pageUpdated": null,
+      "verifiedAt": null,
+      "verifiedBy": "agent",
+      "cadence": "quarterly",
+      "tier": "T1",
+      "confidence": "unverified",
+      "conflicts": [],
+      "expires": null,
+      "note": "2026-12-06 probe：原頁找不到錨點。財金公司業務說明頁（國際卡）抓得到，但頁面文字沒有 TWQR／境外錢包／外國卡綁行動支付的敘述（grep TWQR=0）；研究稿只有新聞稿出處。官方頁說不清楚，不渲染。"
+    }
+  ]
+}

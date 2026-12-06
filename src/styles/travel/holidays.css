@@ -1,0 +1,103 @@
+/* holidays.css — tw-holidays 2027 節日時間軸（識別 v3.0） */
+.travel-page .tv-hol {
+  margin: var(--space-4) 0;
+  --h-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+.travel-page .tv-h-axis {
+  margin-bottom: var(--space-4);
+}
+.travel-page .tv-h-months {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  font-family: var(--h-mono);
+  font-size: 0.7rem;
+  color: var(--id-ink-3);
+  text-align: center;
+}
+.travel-page .tv-h-line {
+  position: relative;
+  height: 2.2rem;
+  border: 1px solid var(--id-line);
+  border-radius: 8px;
+  background-image: repeating-linear-gradient(
+    to right,
+    transparent 0,
+    transparent calc(100% / 12 - 1px),
+    var(--id-line) calc(100% / 12 - 1px),
+    var(--id-line) calc(100% / 12)
+  );
+}
+.travel-page .tv-h-tick {
+  position: absolute;
+  top: 50%;
+  left: var(--l);
+  width: var(--w);
+  min-width: 1.15rem;
+  height: 1.15rem;
+  transform: translate(-0.4rem, -50%);
+  border-radius: 16px;
+  background: var(--id-brand);
+  display: grid;
+  place-items: center;
+}
+.travel-page .tv-h-tick em {
+  font-style: normal;
+  font-family: var(--h-mono);
+  font-size: 0.66rem;
+  color: var(--id-on-brand);
+  line-height: 1;
+}
+.travel-page .tv-h-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+}
+.travel-page .tv-h-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.6rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--id-line);
+  border-radius: 8px;
+  background: var(--id-paper);
+}
+.travel-page .tv-h-n {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.3rem;
+  height: 1.3rem;
+  border-radius: 16px;
+  background: var(--id-brand);
+  color: var(--id-on-brand);
+  font-family: var(--h-mono);
+  font-size: 0.72rem;
+}
+.travel-page .tv-h-name {
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-weight: 700;
+  color: var(--id-ink-1);
+}
+.travel-page .tv-h-date {
+  font-family: var(--h-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--id-ink-1);
+}
+.travel-page .tv-h-days {
+  font-family: var(--h-mono);
+  font-size: 0.75rem;
+  padding: 0 0.5rem;
+  border: 1px solid var(--id-line-strong);
+  border-radius: 16px;
+  color: var(--id-ink-2);
+}
+@media (min-width: 900px) {
+  .travel-page .tv-h-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .travel-page .tv-h-line {
+    height: 2.6rem;
+  }
+}

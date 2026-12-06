@@ -1,0 +1,15 @@
+---
+/** TravelHow — 頁尾「怎麼查的」一兩句說明，頁首戳記的連結落在這裡。 */
+export interface Props {
+  heading: string;
+  body: string;
+}
+const { heading, body } = Astro.props;
+---
+
+<section class="bp-section tv-how" id="how-checked">
+  <div class="bp-wrap">
+    <h2 class="bp-h3">{heading}</h2>
+    <p>{body}</p>
+  </div>
+</section>

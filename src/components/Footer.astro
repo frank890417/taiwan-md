@@ -210,6 +210,20 @@ const label = {
     ar: 'المشهد الصوتي',
     ru: 'Звуковой ландшафт',
   }),
+  travel: L({
+    'zh-TW': '旅遊手冊',
+    en: 'Travel handbook',
+    ja: '台湾旅行ハンドブック',
+    ko: '대만 여행 안내서',
+    es: 'Guía de viaje',
+    fr: 'Guide de voyage',
+    vi: 'Cẩm nang du lịch',
+    id: 'Panduan wisata',
+    pt: 'Guia de viagem',
+    hi: 'यात्रा गाइड',
+    ar: 'دليل السفر',
+    ru: 'Путеводитель',
+  }),
   elections: L({
     'zh-TW': '2026 選舉',
     en: '2026 Election',
@@ -472,6 +486,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
         <a href={navHref('/taiwan-shape')}>{t('nav.data.shape')}</a>
         <a href={navHref('/lifetree')}>{label.lifetree}</a>
         <a href={navHref('/bench')}>{t('nav.bench')}</a>
+        <a href={navHref('/travel')}>{label.travel}</a>
         <a href={navHref('/elections/2026')}>{label.elections}</a>
       </div>
       {/* 生命體 · the organism */}

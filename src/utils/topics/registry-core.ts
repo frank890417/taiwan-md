@@ -64,7 +64,14 @@ export interface ToolWithTopic extends TopicTool {
 }
 
 /** 總覽頁的固定排序；不在清單裡的照 id 字母序排在後面。 */
-export const TOPIC_ORDER = ['housing', 'health', 'industry', 'income', 'names'];
+export const TOPIC_ORDER = [
+  'travel',
+  'housing',
+  'health',
+  'industry',
+  'income',
+  'names',
+];
 
 const DEFAULT_LANG = 'zh-TW';
 

@@ -1,0 +1,176 @@
+/* steps.css — tw-steps 流程、tw-prices 價格卡、tw-power 電壓卡。識別 token only。 */
+.travel-page .tv-flow {
+  margin: var(--space-6) 0;
+}
+/* 一個外框面板：每步一列，列間 1 px 細線；寬度跟正文欄一樣 */
+.travel-page .tv-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--id-line);
+  border-radius: 8px;
+  background: var(--id-paper);
+  overflow: hidden;
+}
+.travel-page .tv-step {
+  display: grid;
+  grid-template-columns: 2.6rem 1fr;
+  column-gap: 1rem;
+  align-items: center;
+  padding: var(--space-4);
+}
+.travel-page .tv-step + .tv-step {
+  border-top: 1px solid var(--id-line);
+}
+/* 大號步驟編號；數字放大（.tv-num） */
+.travel-page .tv-step-n {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 2.4rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--id-brand);
+}
+.travel-page .tv-step-body {
+  display: grid;
+  gap: 0.3rem;
+  min-width: 0;
+}
+.travel-page .tv-step-text,
+.travel-page .tv-step-side-text {
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--id-ink-1);
+  overflow-wrap: anywhere;
+}
+.travel-page .tv-step-text .tv-num,
+.travel-page .tv-step-side-text .tv-num {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 1.35em;
+  font-weight: 500;
+  color: var(--id-ink-1);
+}
+/* 另一條路：面板最後一列，淡底、保留小標 */
+.travel-page .tv-step-side {
+  grid-template-columns: 1fr;
+  row-gap: 0.3rem;
+  background: var(--id-paper-2);
+}
+.travel-page .tv-step-side-h {
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-size: 0.78rem;
+  color: var(--id-ink-3);
+}
+
+.travel-page .tv-prices {
+  list-style: none;
+  margin: var(--space-6) 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: 1fr;
+}
+.travel-page .tv-price {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: var(--space-4);
+  border: 1px solid var(--id-line);
+  border-radius: 8px;
+  background: var(--id-paper);
+}
+.travel-page .tv-price-title {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-size: 0.8rem;
+  color: var(--id-ink-3);
+}
+.travel-page .tv-price-title .tv-answer-ic {
+  font-size: 1.5rem;
+  color: currentColor;
+}
+.travel-page .tv-price-big {
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  color: var(--id-ink-1);
+}
+.travel-page .tv-price-sub {
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--id-ink-3);
+}
+.travel-page .tv-price > .tv-ref {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.8rem;
+}
+@media (min-width: 720px) {
+  .travel-page .tv-prices {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.travel-page .tv-power {
+  margin: var(--space-6) 0;
+  padding: var(--space-5);
+  display: grid;
+  gap: var(--space-4) var(--space-6);
+  grid-template-columns: 1fr;
+  border: 1px solid var(--id-line);
+  border-radius: 8px;
+  background: var(--id-paper);
+}
+.travel-page .tv-power-main {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.travel-page .tv-power-ic {
+  display: inline-flex;
+  font-size: 1.5rem;
+  color: var(--id-ink-2);
+}
+.travel-page .tv-power-big {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 1.7rem;
+  line-height: 1.2;
+  color: var(--id-brand-strong);
+}
+.travel-page .tv-sockets {
+  display: flex;
+  gap: var(--space-5);
+  color: var(--id-ink-1);
+}
+.travel-page .tv-socket {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.8rem;
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+}
+.travel-page .tv-socket b {
+  font-weight: 400;
+  color: var(--id-ink-3);
+}
+.travel-page .tv-power-sub {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--id-ink-3);
+}
+@media (min-width: 720px) {
+  .travel-page .tv-power {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_doc": "交通章圖解用的站點資料，出處掛在 factId 那條事實。",
+  "airportMrtExpress": {
+    "factId": "getting-around.airport-mrt.express-stops",
+    "timesFactId": "getting-around.airport-mrt.first-last",
+    "stations": [
+      {
+        "code": "A1",
+        "zh": "台北車站",
+        "en": "Taipei Main Station"
+      },
+      {
+        "code": "A3",
+        "zh": "新北產業園區",
+        "en": "New Taipei Industrial Park"
+      },
+      {
+        "code": "A8",
+        "zh": "長庚醫院",
+        "en": "Chang Gung Memorial Hospital"
+      },
+      {
+        "code": "A12",
+        "zh": "機場第一航廈",
+        "en": "Airport Terminal 1"
+      },
+      {
+        "code": "A13",
+        "zh": "機場第二航廈",
+        "en": "Airport Terminal 2"
+      }
+    ]
+  }
+}

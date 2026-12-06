@@ -1,0 +1,287 @@
+/* answers.css — tw-answers 答案卡、tw-dial 撥號卡、tw-tips 小抄、tw-cols 並排規則欄
+ * 照識別手冊 v3.0：紙與墨、1px 線、8px 圓角；臺灣青只在 hover 與連結出現。 */
+.travel-page .tv-answers,
+.travel-page .tv-dials,
+.travel-page .tv-tips {
+  list-style: none;
+  margin: var(--space-4, 1rem) 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+/* 答案卡：標籤列 → 主值 → 出處小圖示 */
+.travel-page .tv-answers {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+.travel-page .tv-answer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.75rem 0.8rem 0.8rem;
+  border: 1px solid var(--tv-line);
+  border-radius: var(--tv-radius);
+  background: var(--tv-paper);
+}
+.travel-page .tv-answer-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--tv-font-head);
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-answer-ic {
+  display: inline-flex;
+  flex: none;
+  font-size: 1.25rem;
+}
+.travel-page .tv-answer-big {
+  display: block;
+  flex: 1;
+  overflow-wrap: break-word;
+  font-family: var(--tv-font-head);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--tv-ink);
+}
+.travel-page .tv-num {
+  font-family: var(--tv-font-num);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.travel-page .tv-answer .tv-ref {
+  font-size: 0.8rem;
+}
+.travel-page .tv-answer .tv-fact-stale {
+  align-self: flex-start;
+}
+
+/* 撥號卡：號碼特大 → 短標籤；整張是 <a href="tel:"> */
+.travel-page .tv-dials {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.travel-page .tv-dial {
+  position: relative;
+  min-width: 0;
+  border: 1px solid var(--tv-line);
+  border-radius: var(--tv-radius);
+  background: var(--tv-paper);
+}
+.travel-page .tv-dial:hover,
+.travel-page .tv-dial:focus-within {
+  border-color: var(--tv-brand);
+}
+.travel-page .tv-dial-a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  height: 100%;
+  min-width: 0;
+  padding: 0.75rem 0.8rem 0.8rem;
+  color: var(--tv-ink);
+  text-decoration: none;
+  border-radius: var(--tv-radius);
+}
+.travel-page .tv-dial-ic {
+  position: absolute;
+  top: 0.7rem;
+  inset-inline-end: 0.75rem;
+  display: inline-flex;
+  font-size: 1.5rem;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-dial-num {
+  font-family: var(--tv-font-num);
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--tv-ink);
+  white-space: nowrap;
+}
+.travel-page .tv-dial-label {
+  font-family: var(--tv-font-head);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--tv-ink);
+}
+.travel-page .tv-dial-txt {
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--tv-ink-2);
+  overflow-wrap: anywhere;
+}
+.travel-page .tv-dial .tv-ref {
+  vertical-align: baseline;
+  line-height: 1;
+  position: absolute;
+  bottom: 0.55rem;
+  inset-inline-end: 0.7rem;
+}
+.travel-page .tv-dial .tv-fact-stale {
+  margin: 0 0.8rem 0.7rem;
+}
+.travel-page .tv-prose .tv-dial-a,
+.travel-page .tv-prose .tv-chapt-link,
+.travel-page .tv-prose .tv-chapt-link:hover {
+  text-decoration: none;
+}
+@media (max-width: 460px) {
+  .travel-page .tv-dial-long .tv-dial-num {
+    font-size: 1.2rem;
+    line-height: 2.1;
+  }
+}
+
+/* 小抄：定義列表樣式，標籤＋值，列間細線 */
+.travel-page .tv-tips {
+  grid-template-columns: 1fr;
+  gap: 0 2rem;
+}
+.travel-page .tv-tip {
+  display: grid;
+  grid-template-columns: 4.6rem 1fr;
+  align-items: baseline;
+  column-gap: 0.7rem;
+  padding: 0.65rem 0;
+  border-top: 1px solid var(--tv-line);
+  line-height: 1.55;
+}
+.travel-page .tv-tip-label {
+  font-family: var(--tv-font-head);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--tv-ink-3);
+}
+.travel-page .tv-tip-body {
+  font-size: 0.95rem;
+  color: var(--tv-ink);
+}
+.travel-page .tv-tip-link .tv-tip-body {
+  color: var(--tv-brand-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* 並排規則欄：整組是一個外框面板（1px 線、8px 圓角），欄與欄用 1px 細線分隔，不是每欄各自成卡。
+ * 欄頭只有文字；只有 no 欄用警示色＋禁止圖示。 */
+.travel-page .tv-cols {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1px;
+  margin: var(--space-4, 1rem) 0;
+  overflow: hidden;
+  border: 1px solid var(--id-line);
+  border-radius: 8px;
+  background: var(--id-line);
+}
+.travel-page .tv-col {
+  min-width: 0;
+  padding: 0.7rem 0.95rem 0.45rem;
+  background: var(--id-paper);
+}
+.travel-page .tv-col-h {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.2rem !important;
+  font-family: var(--tv-font-head);
+  font-size: 1.02rem !important;
+  font-weight: 700;
+  color: var(--id-ink-1);
+}
+.travel-page .tv-tone-no .tv-col-h {
+  color: var(--id-bad);
+}
+.travel-page .tv-col-ic {
+  display: inline-flex;
+  font-size: 1.2rem;
+}
+.travel-page .tv-col .tv-rules {
+  margin: 0;
+}
+.travel-page .tv-col .tv-rule,
+.travel-page .tv-prose .tv-col .tv-rule-text {
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+.travel-page .tv-col .tv-rule {
+  padding: 0.5rem 0;
+}
+@media (min-width: 720px) {
+  .travel-page .tv-answers {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .travel-page .tv-dials {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .travel-page .tv-tips {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .travel-page .tv-cols {
+    --tv-c: 2;
+    grid-template-columns: repeat(var(--tv-c), minmax(0, 1fr));
+  }
+  .travel-page .tv-cols[data-n='1'] {
+    --tv-c: 1;
+  }
+  .travel-page .tv-cols[data-n='3'],
+  .travel-page .tv-cols[data-n='5'],
+  .travel-page .tv-cols[data-n='6'] {
+    --tv-c: 3;
+  }
+  /* 最後一欄落單時撐滿剩下的格子，不露出分隔線的底色 */
+  .travel-page .tv-cols[data-n='5'] .tv-col:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 719px) {
+  .travel-page .tv-answers {
+    gap: 0.5rem;
+  }
+  .travel-page .tv-answer {
+    gap: 0.15rem;
+    padding: 0.5rem 0.6rem 0.55rem;
+  }
+  .travel-page .tv-answer-label {
+    font-size: 0.78rem;
+    line-height: 1.25;
+  }
+  .travel-page .tv-answer-ic {
+    font-size: 1.05rem;
+  }
+  .travel-page .tv-answer-big {
+    flex: none;
+    font-size: 1.1rem;
+    line-height: 1.25;
+  }
+  .travel-page .tv-col {
+    padding: 0.55rem 0.75rem 0.25rem;
+  }
+  .travel-page .tv-col-h {
+    margin-bottom: 0 !important;
+    font-size: 1rem !important;
+  }
+  .travel-page .tv-col .tv-rule,
+  .travel-page .tv-prose .tv-col .tv-rule-text {
+    font-size: 0.86rem;
+    line-height: 1.45;
+  }
+  .travel-page .tv-col .tv-rule {
+    padding: 0.3rem 0;
+  }
+}
+
+/* 全站的 main a 規則會替每個連結加一條底線（border-bottom），套在整張卡上就像卡片底邊的陰影；旅遊頁的卡片連結歸零 */
+.travel-page a.tv-dial-a,
+.travel-page a.tv-chapt-link {
+  border-bottom: 0 !important;
+}

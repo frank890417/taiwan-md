@@ -1,0 +1,117 @@
+/* airport-line.css — 機場捷運站點線。手機直向、桌機橫向。識別 token only。 */
+.travel-page .tv-line {
+  margin: var(--space-6) 0;
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--id-line);
+  border-radius: 8px;
+  background: var(--id-paper);
+}
+.travel-page .tv-line-cap {
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-size: 0.8rem;
+  color: var(--id-ink-3);
+  margin-bottom: var(--space-4);
+}
+.travel-page .tv-stns {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.travel-page .tv-stn {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.4rem 3rem 1fr;
+  align-items: center;
+  column-gap: 0.5rem;
+  padding: 0.6rem 0;
+}
+.travel-page .tv-stn::before {
+  content: '';
+  position: absolute;
+  left: 0.65rem;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--id-line-strong);
+}
+.travel-page .tv-stn:first-child::before {
+  top: 50%;
+}
+.travel-page .tv-stn:last-child::before {
+  bottom: 50%;
+}
+.travel-page .tv-stn-dot {
+  position: relative;
+  width: 0.85rem;
+  height: 0.85rem;
+  margin-left: 0.22rem;
+  border-radius: 50%;
+  background: var(--id-paper);
+  border: 1px solid var(--id-ink-1);
+}
+.travel-page .tv-stn.is-term .tv-stn-dot {
+  background: var(--id-brand);
+  border-color: var(--id-brand);
+}
+.travel-page .tv-stn-code {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.85rem;
+  color: var(--id-ink-3);
+}
+.travel-page .tv-stn-name {
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-weight: 700;
+  color: var(--id-ink-1);
+}
+.travel-page .tv-line-note {
+  margin: var(--space-4) 0 0;
+  font-size: 0.88rem;
+  color: var(--id-ink-2);
+}
+@media (min-width: 720px) {
+  .travel-page .tv-stns {
+    flex-direction: row;
+  }
+  .travel-page .tv-stn {
+    flex: 1 1 0;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    row-gap: 0.25rem;
+    padding: 0.3rem 0.2rem 0;
+    text-align: center;
+  }
+  .travel-page .tv-stn::before {
+    left: 0;
+    right: 0;
+    top: 0.75rem;
+    bottom: auto;
+    width: auto;
+    height: 1px;
+  }
+  .travel-page .tv-stn:first-child::before {
+    top: 0.75rem;
+    left: 50%;
+  }
+  .travel-page .tv-stn:last-child::before {
+    bottom: auto;
+    right: 50%;
+  }
+  .travel-page .tv-stn-dot {
+    grid-row: 1;
+    margin: 0.32rem 0 0;
+    z-index: 1;
+  }
+  .travel-page .tv-stn-code {
+    grid-row: 2;
+  }
+  .travel-page .tv-stn-name {
+    grid-row: 3;
+    font-size: 0.95rem;
+  }
+  .travel-page .tv-stns {
+    margin-bottom: var(--space-5);
+  }
+}

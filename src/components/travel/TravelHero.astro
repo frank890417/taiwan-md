@@ -1,0 +1,62 @@
+---
+/**
+ * TravelHero — 旅遊手冊首頁與各章共用的章頭：照片、章色、站上圖示、章名、一句副標，
+ * 照片下方一行作者與授權。設定在 src/utils/travel/chapters.ts（CHAPTER_META）與
+ * src/data/travel/media.json。三章以外新增章節只要補設定，這裡自動套用。
+ * 樣式：src/styles/travel/hero.css。
+ */
+import { iconSvg, icons } from '../../icons/taiwan-icons.mjs';
+import { getChapterMeta, getPhoto } from '../../utils/travel/chapters';
+
+export interface Props {
+  chapter: string;
+  title: string;
+  kicker: string;
+  sub: string;
+  lang: string;
+  creditText: (p: { credit: string; license: string }) => string;
+}
+const { chapter, title, kicker, sub, lang, creditText } = Astro.props;
+const meta = getChapterMeta(chapter);
+const photo = getPhoto(meta.photo);
+const zh = lang === 'zh-TW';
+const icon = meta.icon in icons ? iconSvg(meta.icon) : '';
+---
+
+<header class={`tv-hero ${meta.color}${photo ? ' has-photo' : ''}`}>
+  {
+    photo && (
+      <figure class="tv-hero-fig">
+        <img
+          class="tv-hero-img"
+          src={photo.path}
+          srcset={
+            photo.card
+              ? `${photo.card} ${photo.cardWidth}w, ${photo.path} ${photo.width}w`
+              : undefined
+          }
+          sizes="100vw"
+          width={photo.width}
+          height={photo.height}
+          alt={zh ? photo.alt.zh : photo.alt.en}
+          fetchpriority="high"
+          decoding="async"
+        />
+        <figcaption class="tv-credit">
+          <a href={photo.sourceUrl} target="_blank" rel="noopener">
+            {creditText({ credit: photo.credit, license: photo.license })}
+          </a>
+        </figcaption>
+      </figure>
+    )
+  }
+  <div class="tv-hero-body">
+    <p class="tv-hero-kicker">
+      <span class="tv-hero-icon" set:html={icon} />
+      <span>{kicker}</span>
+      {meta.no && <span class="tv-hero-no">{meta.no}</span>}
+    </p>
+    <h1 class="tv-hero-title">{title}</h1>
+    <p class="tv-hero-sub">{sub}</p>
+  </div>
+</header>

@@ -125,6 +125,7 @@ const navConfig = [
     active =
       active ||
       currentPath.startsWith('/elections') ||
+      currentPath.startsWith('/travel') ||
       currentPath.startsWith('/exams') ||
       isTopicsArea;
   }
@@ -173,6 +174,8 @@ const mobileSubLinks: Record<
     { href: navHref('/topics'), label: `📰 ${t('nav.topics')}` },
     { href: navHref('/graph'), label: `🕸️ ${t('nav.graph-view')}` },
     { href: navHref('/terminology'), label: `📖 ${t('nav.terminology')}` },
+    // nav.travel 的 i18n 字串已內含字首 🧳，不重複加
+    { href: navHref('/travel'), label: t('nav.travel') },
     // nav.elections 的 i18n 字串已內含字首 🗳️，不重複加
     { href: navHref('/elections/2026'), label: t('nav.elections') },
     // /exams 只有中文版，其他語言不出這條（送到中文頁跟送到 404 一樣是壞體驗）
@@ -439,6 +442,12 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                           class="dropdown-item dropdown-section-header"
                         >
                           {t('nav.bench')} 🧬
+                        </a>
+                        <a
+                          href={navHref('/travel')}
+                          class="dropdown-item dropdown-section-header"
+                        >
+                          {t('nav.travel')}
                         </a>
                         <a
                           href={navHref('/elections/2026')}

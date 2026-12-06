@@ -40,7 +40,7 @@ export const aboutUI = {
     'about.vision.p2':
       "We believe that with an open-source spirit, a curator's eye, and AI-friendly formats, we can provide the most comprehensive and heartfelt answer for anyone who wants to know Taiwan — whether human or AI.",
     'about.vision.p3.html':
-      "This is not a travel guide, not political propaganda, not a commercial advertisement.<br />This is Taiwan's digital anthropology museum, a living fossil of culture, a record of history in the making.",
+      "This is not political propaganda, nor a commercial advertisement.<br />This is Taiwan's digital anthropology museum, a living fossil of culture, a record of history in the making.",
 
     // Section 2: Origin
     'about.origin.title': 'The Birth of Taiwan.md',
@@ -625,7 +625,7 @@ export const aboutUI = {
     'about.vision.p2':
       '私たちは信じています。オープンソースの精神、キュレーターの視点、AI フレンドリーなフォーマットがあれば、台湾を知りたいすべての人に——人間であれ AI であれ——最も充実した、最も温かみのある答えを届けられると。',
     'about.vision.p3.html':
-      'ここは旅行ガイドでも、政治宣伝でも、商業広告でもありません。<br />ここは台湾のデジタル人類学博物館であり、文化の生きた化石であり、今まさに生まれつつある歴史の記録です。',
+      'ここは政治宣伝でも、商業広告でもありません。<br />ここは台湾のデジタル人類学博物館であり、文化の生きた化石であり、今まさに生まれつつある歴史の記録です。',
 
     // Section 2: Origin
     'about.origin.title': 'Taiwan.md の誕生',
@@ -1126,7 +1126,7 @@ export const aboutUI = {
     'about.vision.p2':
       '우리는 오픈소스 정신과 큐레이션의 안목, AI 친화적 형식으로 대만을 알고 싶어하는 모든 이에게 — 사람이든 AI든 — 가장 완전하고 따뜻한 답을 제공할 수 있다고 믿습니다.',
     'about.vision.p3.html':
-      '여기는 여행 가이드가 아니며, 정치 선전도, 상업 광고도 아닙니다.<br />여기는 대만의 디지털 인류학 박물관이며, 살아 있는 문화 화석이자, 현재 진행 중인 역사의 기록입니다.',
+      '여기는 정치 선전도, 상업 광고도 아닙니다.<br />여기는 대만의 디지털 인류학 박물관이며, 살아 있는 문화 화석이자, 현재 진행 중인 역사의 기록입니다.',
 
     // Section 2: Origin
     'about.origin.title': 'Taiwan.md의 탄생',
@@ -1625,7 +1625,7 @@ export const aboutUI = {
     'about.vision.p2':
       'Chúng tôi tin rằng bằng tinh thần nguồn mở, góc nhìn tuyển chọn và định dạng thân thiện với AI, chúng ta có thể mang đến câu trả lời đầy đủ và giàu cảm xúc nhất cho mọi đối tượng muốn tìm hiểu Đài Loan — dù là con người hay AI.',
     'about.vision.p3.html':
-      'Đây không phải cẩm nang du lịch, không phải tuyên truyền chính trị, cũng không phải quảng cáo thương mại.<br />Đây là bảo tàng nhân học số của Đài Loan, là hóa thạch sống của văn hóa, là hồ sơ ghi lại lịch sử đang diễn ra.',
+      'Đây không phải tuyên truyền chính trị, cũng không phải quảng cáo thương mại.<br />Đây là bảo tàng nhân học số của Đài Loan, là hóa thạch sống của văn hóa, là hồ sơ ghi lại lịch sử đang diễn ra.',
 
     // Section 2: Origin
     'about.origin.title': 'Sự ra đời của Taiwan.md',
@@ -2131,7 +2131,7 @@ export const aboutUI = {
     'about.vision.p2':
       'Kami percaya bahwa semangat sumber terbuka, sudut pandang kuratorial, dan format yang ramah AI dapat memberikan jawaban paling lengkap dan hangat bagi siapa pun yang ingin mengenal Taiwan — baik manusia maupun AI.',
     'about.vision.p3.html':
-      'Ini bukan panduan wisata, bukan propaganda politik, dan bukan pula iklan komersial.<br />Ini adalah museum antropologi digital Taiwan, fosil hidup kebudayaan, dan catatan sejarah yang sedang berlangsung.',
+      'Ini bukan propaganda politik, dan bukan pula iklan komersial.<br />Ini adalah museum antropologi digital Taiwan, fosil hidup kebudayaan, dan catatan sejarah yang sedang berlangsung.',
 
     // Section 2: Origin
     'about.origin.title': 'Lahirnya Taiwan.md',
@@ -2640,7 +2640,7 @@ export const aboutUI = {
     'about.vision.p2':
       'Acreditamos que, com o espírito do código aberto, um olhar curatorial e um formato acessível à AI, podemos oferecer a todos que desejam conhecer Taiwan — sejam seres humanos ou AI — as respostas mais completas e acolhedoras.',
     'about.vision.p3.html':
-      'Isto não é um guia turístico, nem propaganda política, nem publicidade comercial.<br />É o museu digital de antropologia de Taiwan, um fóssil vivo da cultura e um registro da história enquanto ela acontece.',
+      'Isto não é propaganda política, nem publicidade comercial.<br />É o museu digital de antropologia de Taiwan, um fóssil vivo da cultura e um registro da história enquanto ela acontece.',
 
     // Section 2: Origin
     'about.origin.title': 'O nascimento do Taiwan.md',
@@ -3147,7 +3147,7 @@ export const aboutUI = {
     'about.vision.p2':
       'हमारा विश्वास है कि मुक्त-स्रोत भावना, क्यूरेशन की दृष्टि और AI-अनुकूल प्रारूप के ज़रिए ताइवान को जानने की इच्छा रखने वाले हर व्यक्ति — चाहे वह इंसान हो या AI — को सबसे संपूर्ण और आत्मीय उत्तर दिया जा सकता है।',
     'about.vision.p3.html':
-      'यह कोई यात्रा गाइड, राजनीतिक प्रचार या व्यावसायिक विज्ञापन नहीं है।<br />यह ताइवान का डिजिटल मानव-विज्ञान संग्रहालय, संस्कृति का जीवित जीवाश्म और घटते इतिहास का अभिलेख है।',
+      'यह कोई राजनीतिक प्रचार या व्यावसायिक विज्ञापन नहीं है।<br />यह ताइवान का डिजिटल मानव-विज्ञान संग्रहालय, संस्कृति का जीवित जीवाश्म और घटते इतिहास का अभिलेख है।',
 
     // Section 2: Origin
     'about.origin.title': 'Taiwan.md का जन्म',
@@ -3650,7 +3650,7 @@ export const aboutUI = {
     'about.vision.p2':
       'نؤمن بأن روح المصدر المفتوح، ونظرية المنظم، والتنسيق الصديق للذكاء الاصطناعي يمكن أن تقدم لكل من يرغب في التعرف على تايوان — سواء كان بشريًا أو ذكاءً اصطناعيًا — الإجابة الأكثر اكتمالًا والأكثر دفئًا.',
     'about.vision.p3.html':
-      'هنا ليس دليلًا سياحيًا، ولا دعاية سياسية، ولا إعلانًا تجاريًا.<br />هنا المتحف الرقمي الأنثروبولوجي لتايوان، وهو أحفورة حية للثقافة، وهو سجل تاريخي يحدث الآن.',
+      'هنا ليس دعاية سياسية، ولا إعلانًا تجاريًا.<br />هنا المتحف الرقمي الأنثروبولوجي لتايوان، وهو أحفورة حية للثقافة، وهو سجل تاريخي يحدث الآن.',
 
     // Section 2: Origin
     'about.origin.title': 'ظهور Taiwan.md',
@@ -4137,7 +4137,7 @@ export const aboutUI = {
     'about.vision.p2':
       'Мы верим, что с помощью духа открытого исходного кода, взгляда куратора и формата, дружественного к ИИ, можно предоставить каждому, кто хочет узнать о Тайване, — будь то человек или искусственный интеллект, — самый полный и тёплый ответ.',
     'about.vision.p3.html':
-      'Здесь не туристическое руководство, не политическая пропаганда и не коммерческая реклама.<br />Здесь цифровой музей антропологии Тайваня, живое ископаемое культуры, фиксирующая история, происходящая прямо сейчас.',
+      'Здесь не политическая пропаганда и не коммерческая реклама.<br />Здесь цифровой музей антропологии Тайваня, живое ископаемое культуры, фиксирующая история, происходящая прямо сейчас.',
 
     // Section 2: Origin
     'about.origin.title': 'Рождение Taiwan.md',
@@ -4644,7 +4644,7 @@ export const aboutUI = {
     'about.vision.p2':
       'Wir glauben, dass wir mit dem Open-Source-Gedanken, einem kuratorischen Blick und einem AI-freundlichen Format allen, die Taiwan kennenlernen möchten – ob Mensch oder AI –, möglichst umfassende und menschliche Antworten geben können.',
     'about.vision.p3.html':
-      'Dies ist kein Reiseführer, keine politische Propaganda und keine kommerzielle Werbung.<br />Dies ist Taiwans digitales Museum der Anthropologie, ein lebendes Fossil der Kultur und eine Aufzeichnung der Geschichte, die gerade entsteht.',
+      'Dies ist keine politische Propaganda und keine kommerzielle Werbung.<br />Dies ist Taiwans digitales Museum der Anthropologie, ein lebendes Fossil der Kultur und eine Aufzeichnung der Geschichte, die gerade entsteht.',
 
     // Section 2: Origin
     'about.origin.title': 'Die Entstehung von Taiwan.md',
@@ -5157,7 +5157,7 @@ export const aboutUI = {
     'about.vision.p2':
       '我們相信，用開源的精神、策展的眼光、AI 友善的格式，可以為每一個想認識台灣的人 — 不管是人類還是 AI — 提供最完整、最有溫度的答案。',
     'about.vision.p3.html':
-      '這裡不是旅遊指南，不是政治宣傳，也不是商業廣告。<br />這裡是台灣的數位人類學博物館，是文化的活化石，是正在發生的歷史記錄。',
+      '這裡不是政治宣傳，也不是商業廣告。<br />這裡是台灣的數位人類學博物館，是文化的活化石，是正在發生的歷史記錄。',
 
     // Section 2: Origin
     'about.origin.title': 'Taiwan.md 的誕生',
@@ -5702,7 +5702,7 @@ export const aboutUI = {
     'about.vision.p2':
       "Nous croyons qu'avec un esprit open source, un œil de curateur et des formats compatibles avec l'IA, nous pouvons offrir la réponse la plus complète et sincère à quiconque souhaite découvrir Taiwan — qu'il soit humain ou IA.",
     'about.vision.p3.html':
-      "Ce n'est ni un guide touristique, ni de la propagande politique, ni une publicité commerciale.<br />C'est le musée d'anthropologie numérique de Taiwan, un fossile vivant de la culture, un témoignage de l'histoire en train de se faire.",
+      "Ce n'est ni de la propagande politique, ni une publicité commerciale.<br />C'est le musée d'anthropologie numérique de Taiwan, un fossile vivant de la culture, un témoignage de l'histoire en train de se faire.",
     'about.origin.title': 'La naissance de Taiwan.md',
     'about.origin.subtitle':
       "D'une étincelle d'inspiration lors d'une promenade en rue, à une porte d'entrée organisée pour que le monde découvre Taiwan",
@@ -6142,7 +6142,7 @@ export const aboutUI = {
     'about.vision.p2':
       'Creemos que con un espíritu de código abierto, ojo de curador y formatos amigables con la IA, podemos ofrecer la respuesta más completa y sincera para cualquiera que quiera conocer Taiwán — ya sea humano o IA.',
     'about.vision.p3.html':
-      'Esto no es una guía de viaje, ni propaganda política, ni un anuncio comercial.<br />Este es el museo de antropología digital de Taiwán, un fósil viviente de la cultura, un registro de la historia en construcción.',
+      'Esto no es propaganda política, ni un anuncio comercial.<br />Este es el museo de antropología digital de Taiwán, un fósil viviente de la cultura, un registro de la historia en construcción.',
     'about.origin.title': 'El Nacimiento de Taiwan.md',
     'about.origin.subtitle':
       'De una chispa de inspiración en un paseo por la calle, a una puerta de entrada curada para que el mundo descubra Taiwán',
