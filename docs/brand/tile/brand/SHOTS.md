@@ -515,7 +515,129 @@
 | ---------------- | --------- | --------- | ------ |
 | `hero-deep.webp` | 7200×2880 | webp q0.9 | 2.6 MB |
 
+## travel-breakfast
+
+- 參數：1×1 片，ppt 3072，seg 768，貼圖 `travel-breakfast`／高度 `travel-breakfast-height`，釉 gv 2＋燒製瑕疵，陰影 110／map 4096，無磚縫，seed 503
+- 畫布 2048×2048，算圖 15.3 秒，拍攝 2026-12-06 23:09:21 +0800，儀器第 3 組
+
+| 檔案                        | 像素      | 格式       | 大小   |
+| --------------------------- | --------- | ---------- | ------ |
+| `travel-breakfast.webp`     | 512×512   | webp q0.92 | 46 KB  |
+| `travel-breakfast@2x.webp`  | 1024×1024 | webp q0.92 | 116 KB |
+| `travel-breakfast-256.webp` | 256×256   | webp q0.92 | 18 KB  |
+
+## travel-sweet-potato
+
+- 參數：1×1 片，ppt 3072，seg 768，貼圖 `travel-sweet-potato`／高度 `travel-sweet-potato-height`，釉 gv 2＋燒製瑕疵，陰影 110／map 4096，無磚縫，seed 510
+- 畫布 2048×2048，算圖 16.1 秒，拍攝 2026-12-06 23:25:53 +0800，儀器第 3 組
+
+| 檔案                           | 像素      | 格式       | 大小   |
+| ------------------------------ | --------- | ---------- | ------ |
+| `travel-sweet-potato.webp`     | 512×512   | webp q0.92 | 43 KB  |
+| `travel-sweet-potato@2x.webp`  | 1024×1024 | webp q0.92 | 107 KB |
+| `travel-sweet-potato-256.webp` | 256×256   | webp q0.92 | 17 KB  |
+
+## travel-tea-egg
+
+- 參數：1×1 片，ppt 3072，seg 768，貼圖 `travel-tea-egg`／高度 `travel-tea-egg-height`，釉 gv 2＋燒製瑕疵，陰影 110／map 4096，無磚縫，seed 517
+- 畫布 2048×2048，算圖 15.7 秒，拍攝 2026-12-06 23:25:53 +0800，儀器第 3 組
+
+| 檔案                      | 像素      | 格式       | 大小   |
+| ------------------------- | --------- | ---------- | ------ |
+| `travel-tea-egg.webp`     | 512×512   | webp q0.92 | 43 KB  |
+| `travel-tea-egg@2x.webp`  | 1024×1024 | webp q0.92 | 107 KB |
+| `travel-tea-egg-256.webp` | 256×256   | webp q0.92 | 18 KB  |
+
+## travel-trash-truck
+
+- 參數：1×1 片，ppt 3072，seg 768，貼圖 `travel-trash-truck`／高度 `travel-trash-truck-height`，釉 gv 2＋燒製瑕疵，陰影 110／map 4096，無磚縫，seed 524
+- 畫布 2048×2048，算圖 15.9 秒，拍攝 2026-12-06 23:55:19 +0800，儀器第 4 組
+
+| 檔案                          | 像素      | 格式       | 大小   |
+| ----------------------------- | --------- | ---------- | ------ |
+| `travel-trash-truck.webp`     | 512×512   | webp q0.92 | 48 KB  |
+| `travel-trash-truck@2x.webp`  | 1024×1024 | webp q0.92 | 117 KB |
+| `travel-trash-truck-256.webp` | 256×256   | webp q0.92 | 19 KB  |
+
+## travel-lantern
+
+- 參數：1×1 片，ppt 3072，seg 768，貼圖 `travel-lantern`／高度 `travel-lantern-height`，釉 gv 2＋燒製瑕疵，陰影 110／map 4096，無磚縫，seed 531
+- 畫布 2048×2048，算圖 16.8 秒，拍攝 2026-12-06 23:25:54 +0800，儀器第 3 組
+
+| 檔案                      | 像素      | 格式       | 大小   |
+| ------------------------- | --------- | ---------- | ------ |
+| `travel-lantern.webp`     | 512×512   | webp q0.92 | 44 KB  |
+| `travel-lantern@2x.webp`  | 1024×1024 | webp q0.92 | 110 KB |
+| `travel-lantern-256.webp` | 256×256   | webp q0.92 | 17 KB  |
+
+## travel-hot-spring
+
+- 參數：1×1 片，ppt 3072，seg 768，貼圖 `travel-hot-spring`／高度 `travel-hot-spring-height`，釉 gv 2＋燒製瑕疵，陰影 110／map 4096，無磚縫，seed 538
+- 畫布 2048×2048，算圖 15.7 秒，拍攝 2026-12-06 23:25:54 +0800，儀器第 3 組
+
+| 檔案                         | 像素      | 格式       | 大小   |
+| ---------------------------- | --------- | ---------- | ------ |
+| `travel-hot-spring.webp`     | 512×512   | webp q0.92 | 47 KB  |
+| `travel-hot-spring@2x.webp`  | 1024×1024 | webp q0.92 | 115 KB |
+| `travel-hot-spring-256.webp` | 256×256   | webp q0.92 | 19 KB  |
+
+## travel-drink
+
+- 參數：1×1 片，ppt 3072，seg 768，貼圖 `travel-drink`／高度 `travel-drink-height`，釉 gv 2＋燒製瑕疵，陰影 110／map 4096，無磚縫，seed 545
+- 畫布 2048×2048，算圖 16.4 秒，拍攝 2026-12-06 23:25:54 +0800，儀器第 3 組
+
+| 檔案                    | 像素      | 格式       | 大小   |
+| ----------------------- | --------- | ---------- | ------ |
+| `travel-drink.webp`     | 512×512   | webp q0.92 | 49 KB  |
+| `travel-drink@2x.webp`  | 1024×1024 | webp q0.92 | 124 KB |
+| `travel-drink-256.webp` | 256×256   | webp q0.92 | 19 KB  |
+
+## travel-transit
+
+- 參數：1×1 片，ppt 3072，seg 768，貼圖 `travel-transit`／高度 `travel-transit-height`，釉 gv 2＋燒製瑕疵，陰影 110／map 4096，無磚縫，seed 552
+- 畫布 2048×2048，算圖 15.4 秒，拍攝 2026-12-06 23:26:26 +0800，儀器第 3 組
+
+| 檔案                      | 像素      | 格式       | 大小   |
+| ------------------------- | --------- | ---------- | ------ |
+| `travel-transit.webp`     | 512×512   | webp q0.92 | 43 KB  |
+| `travel-transit@2x.webp`  | 1024×1024 | webp q0.92 | 107 KB |
+| `travel-transit-256.webp` | 256×256   | webp q0.92 | 17 KB  |
+
+## travel-umbrella
+
+- 參數：1×1 片，ppt 3072，seg 768，貼圖 `travel-umbrella`／高度 `travel-umbrella-height`，釉 gv 2＋燒製瑕疵，陰影 110／map 4096，無磚縫，seed 559
+- 畫布 2048×2048，算圖 15.6 秒，拍攝 2026-12-06 23:26:26 +0800，儀器第 3 組
+
+| 檔案                       | 像素      | 格式       | 大小   |
+| -------------------------- | --------- | ---------- | ------ |
+| `travel-umbrella.webp`     | 512×512   | webp q0.92 | 45 KB  |
+| `travel-umbrella@2x.webp`  | 1024×1024 | webp q0.92 | 113 KB |
+| `travel-umbrella-256.webp` | 256×256   | webp q0.92 | 18 KB  |
+
+## travel-wall
+
+- 參數：14×6 片，ppt 400，seg 12，貼圖 `travel-wall`／高度 `travel-wall-height`，釉 gv 2＋燒製瑕疵，陰影 840／map 4096，磚縫 1.6，seed 601
+- 相機：正交 1200×400 單位，從 (0,600,0) 看 (0,0,0)，視窗 2400×800
+- 畫布 2400×800，算圖 20.1 秒，拍攝 2026-12-06 23:55:20 +0800，儀器第 4 組
+
+| 檔案                  | 像素     | 格式       | 大小   |
+| --------------------- | -------- | ---------- | ------ |
+| `travel-wall.webp`    | 1200×400 | webp q0.9  | 146 KB |
+| `travel-wall@2x.webp` | 2400×800 | webp q0.88 | 350 KB |
+
+## travel-wall-m
+
+- 參數：8×5 片，ppt 400，seg 12，貼圖 `travel-wall-m`／高度 `travel-wall-m-height`，釉 gv 2＋燒製瑕疵，陰影 480／map 4096，磚縫 1.6，seed 607
+- 相機：正交 600×300 單位，從 (0,600,0) 看 (0,0,0)，視窗 1200×600
+- 畫布 1200×600，算圖 9.6 秒，拍攝 2026-12-06 23:55:20 +0800，儀器第 4 組
+
+| 檔案                 | 像素    | 格式       | 大小   |
+| -------------------- | ------- | ---------- | ------ |
+| `travel-wall-m.webp` | 960×480 | webp q0.88 | 116 KB |
+
 ## 儀器
 
 1. Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）；GPU ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)（Google Inc. (Apple)，最大貼圖 16384）；three.js 0.170.0；主機 darwin 27.2.0 arm64 · Apple M4 Max；產線雜湊 glaze `0df493fe1eea`、build `7fe73e809236`、bake `72076f7667f7`；烘圖時 HEAD `b3fb0371fb`
 2. Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）；GPU ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)（Google Inc. (Apple)，最大貼圖 16384）；three.js 0.170.0；主機 darwin 27.2.0 arm64 · Apple M4 Max；產線雜湊 glaze `0df493fe1eea`、build `3a7ac274d680`、bake `b42c0693b07a`；烘圖時 HEAD `b3fb0371fb`
+3. Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）；GPU ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)（Google Inc. (Apple)，最大貼圖 16384）；three.js 0.170.0；主機 darwin 27.2.0 arm64 · Apple M4 Max；產線雜湊 glaze `0df493fe1eea`、build `be445eb7b3ad`、bake `72076f7667f7`；烘圖時 HEAD `d5273d0344`
+4. Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）；GPU ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)（Google Inc. (Apple)，最大貼圖 16384）；three.js 0.170.0；主機 darwin 27.2.0 arm64 · Apple M4 Max；產線雜湊 glaze `0df493fe1eea`、build `1950f14e022a`、bake `72076f7667f7`；烘圖時 HEAD `d5273d0344`

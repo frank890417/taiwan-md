@@ -1910,5 +1910,459 @@
         "q": 0.9
       }
     ]
+  },
+  {
+    "key": "travel-breakfast",
+    "tex": "travel-breakfast",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "travel-breakfast-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 503,
+    "w": 2048,
+    "h": 2048,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "travel-breakfast.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "travel-breakfast@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
+      },
+      {
+        "file": "travel-breakfast-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "travel-sweet-potato",
+    "tex": "travel-sweet-potato",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "travel-sweet-potato-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 510,
+    "w": 2048,
+    "h": 2048,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "travel-sweet-potato.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "travel-sweet-potato@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
+      },
+      {
+        "file": "travel-sweet-potato-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "travel-tea-egg",
+    "tex": "travel-tea-egg",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "travel-tea-egg-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 517,
+    "w": 2048,
+    "h": 2048,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "travel-tea-egg.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "travel-tea-egg@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
+      },
+      {
+        "file": "travel-tea-egg-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "travel-trash-truck",
+    "tex": "travel-trash-truck",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "travel-trash-truck-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 524,
+    "w": 2048,
+    "h": 2048,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "travel-trash-truck.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "travel-trash-truck@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
+      },
+      {
+        "file": "travel-trash-truck-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "travel-lantern",
+    "tex": "travel-lantern",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "travel-lantern-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 531,
+    "w": 2048,
+    "h": 2048,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "travel-lantern.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "travel-lantern@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
+      },
+      {
+        "file": "travel-lantern-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "travel-hot-spring",
+    "tex": "travel-hot-spring",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "travel-hot-spring-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 538,
+    "w": 2048,
+    "h": 2048,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "travel-hot-spring.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "travel-hot-spring@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
+      },
+      {
+        "file": "travel-hot-spring-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "travel-drink",
+    "tex": "travel-drink",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "travel-drink-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 545,
+    "w": 2048,
+    "h": 2048,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "travel-drink.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "travel-drink@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
+      },
+      {
+        "file": "travel-drink-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "travel-transit",
+    "tex": "travel-transit",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "travel-transit-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 552,
+    "w": 2048,
+    "h": 2048,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "travel-transit.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "travel-transit@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
+      },
+      {
+        "file": "travel-transit-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "travel-umbrella",
+    "tex": "travel-umbrella",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "travel-umbrella-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 559,
+    "w": 2048,
+    "h": 2048,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "travel-umbrella.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "travel-umbrella@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
+      },
+      {
+        "file": "travel-umbrella-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "travel-wall",
+    "tex": "travel-wall",
+    "height": "travel-wall-height",
+    "cols": 14,
+    "rows": 6,
+    "ppt": 400,
+    "seg": 12,
+    "disp": false,
+    "gap": 1.6,
+    "grout": true,
+    "shadow": 840,
+    "map": 4096,
+    "w": 2400,
+    "h": 800,
+    "whole": true,
+    "seed": 601,
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "ortho": [600, 200],
+        "pos": [0, 600, 0],
+        "up": [0, 0, -1],
+        "look": [0, 0, 0],
+        "near": 100,
+        "far": 1200,
+        "vp": [0, 0, 2400, 800]
+      }
+    ],
+    "out": [
+      {
+        "file": "travel-wall.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 1200
+      },
+      {
+        "file": "travel-wall@2x.webp",
+        "fmt": "webp",
+        "q": 0.88
+      }
+    ]
+  },
+  {
+    "key": "travel-wall-m",
+    "tex": "travel-wall-m",
+    "height": "travel-wall-m-height",
+    "cols": 8,
+    "rows": 5,
+    "ppt": 400,
+    "seg": 12,
+    "disp": false,
+    "gap": 1.6,
+    "grout": true,
+    "shadow": 480,
+    "map": 4096,
+    "w": 1200,
+    "h": 600,
+    "whole": true,
+    "seed": 607,
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "ortho": [300, 150],
+        "pos": [0, 600, 0],
+        "up": [0, 0, -1],
+        "look": [0, 0, 0],
+        "near": 100,
+        "far": 1200,
+        "vp": [0, 0, 1200, 600]
+      }
+    ],
+    "out": [
+      {
+        "file": "travel-wall-m.webp",
+        "fmt": "webp",
+        "q": 0.88,
+        "w": 960
+      }
+    ]
   }
 ]

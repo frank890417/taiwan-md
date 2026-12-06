@@ -43,6 +43,11 @@ import {
 import { MOTIFS } from './lib/motifs.mjs';
 import { categoryBlock, familyLine, deepWall } from './lib/family-wall.mjs';
 import { CRAFT } from './lib/motifs-craft.mjs';
+// 旅途母題磚（12/06 旅遊手冊第二次改版）：另一組登記，場景與貼圖都接在最後，既有輸出不動
+import { TRAVEL, TRAVEL_ORDER } from './lib/travel-craft.mjs';
+import { travelTile } from './lib/travel-tiles.mjs';
+// 旅遊手冊封面的花磚牆（12/06）：格位與貼圖在 travel-wall.mjs（模組頂層不畫牆，流水號不會位移）
+import { TRAVEL_WALLS, travelWallSvg } from './travel-wall.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../../..');
@@ -676,6 +681,73 @@ const DEEP_TAKES = {
   'hero-deep': { ...DEEP_GLAZE },
 };
 for (const k of Object.keys(DEEP_TAKES)) SCENES.push(DEEP_SCENE(k));
+// 旅途母題磚（12/06 哲宇：「旅遊手冊header要用花磚來做…其他地方也要用識別手冊來延伸花磚系列的識別」）。
+// 設定照主題磚（cat-*）：一片一個場景、正上方正交；輸出 512／256，HI 再出 @2x 1024。
+// 接在場景表最後：既有場景的設定不變，bake.mjs 算出來的雜湊就不變，不會重燒。
+TRAVEL_ORDER.forEach((s, k) =>
+  SCENES.push({
+    key: `travel-${s}`,
+    tex: `travel-${s}`,
+    line: glaze(CREAM),
+    ...ONE,
+    height: `travel-${s}-height`,
+    seed: 503 + k * 7,
+    w: 1024,
+    h: 1024,
+    icon: true,
+    cams: [],
+    out: [
+      { file: `travel-${s}.webp`, fmt: 'webp', q: 0.92, w: 512 },
+      { file: `travel-${s}-256.webp`, fmt: 'webp', q: 0.92, w: 256 },
+    ],
+  }),
+);
+// 旅遊手冊封面的花磚牆（12/06 哲宇：「旅遊手冊header要用花磚來做 就像我剛給你的書的封面的感覺要引人入勝～」）。
+// 設定照同色系的牆（block）：外圈多燒一片、正上方正交只取中間，牆邊的磚縫與陰影跟牆裡面一樣；凸線釉白（同大牆）。
+// 每片在畫布上 200 px（貼圖 400 px／片）。桌機 12×4 出 1200 寬（≤250 KB）與 @2x 2400 寬；手機 6×3 出 960 寬（≤120 KB）。
+// 接在旅途單片之後：既有場景與旅途單片的設定不變，雜湊不變。檔名是介面契約第 2 節定的（TravelCover.astro 讀）。
+const TRAVEL_WALL_PX = 200;
+const travelWallScene = (key, def, seed, out) => ({
+  key,
+  tex: key,
+  height: `${key}-height`,
+  cols: def.cols + 2,
+  rows: def.rows + 2,
+  ppt: 400,
+  seg: 12,
+  disp: false,
+  gap: 1.6,
+  grout: true,
+  shadow: (Math.max(def.cols, def.rows) + 2) * 60,
+  map: 4096,
+  w: def.cols * TRAVEL_WALL_PX,
+  h: def.rows * TRAVEL_WALL_PX,
+  whole: true,
+  seed,
+  line: glaze(CREAM),
+  ...MAT,
+  cams: [
+    {
+      ortho: [def.cols * 50, def.rows * 50],
+      pos: [0, 600, 0],
+      up: [0, 0, -1],
+      look: [0, 0, 0],
+      near: 100,
+      far: 1200,
+      vp: [0, 0, def.cols * TRAVEL_WALL_PX, def.rows * TRAVEL_WALL_PX],
+    },
+  ],
+  out,
+});
+SCENES.push(
+  travelWallScene('travel-wall', TRAVEL_WALLS['travel-wall'], 601, [
+    { file: 'travel-wall.webp', fmt: 'webp', q: 0.9, w: 1200 },
+    { file: 'travel-wall@2x.webp', fmt: 'webp', q: 0.88 },
+  ]),
+  travelWallScene('travel-wall-m', TRAVEL_WALLS['travel-wall-m'], 607, [
+    { file: 'travel-wall-m.webp', fmt: 'webp', q: 0.88, w: 960 },
+  ]),
+);
 // ── 手冊用圖出 2x（12/04 22:4x 哲宇：「識別手冊裡面的圖有沒有辦法再升級2x解析度啊....我螢幕上看有一點糊」）──
 // 量法：檔案像素 ÷ 手冊上的顯示寬（CSS px）要 ≥ 2，Retina 才不糊（docs/brand/tile/check-res.mjs）。
 // f：畫布放大幾倍（vp 跟著放大）。原本的檔名照舊、寬度不變，只是改從大畫布縮下來；另出一張 @2x，/brand 用 srcset 挑。
@@ -705,6 +777,8 @@ const HI = {
   wall: { f: 1.5, ppt: 480, no2x: true },
   // 主題磚：畫布 2048，512／256 照舊從大畫布縮下來，另出 1024 的 @2x 給首頁 srcset（256 不出 @2x，512 就是它的兩倍）。
   ...Object.fromEntries(CATEGORY_ORDER.map((s) => [`cat-${s}`, { f: 2 }])),
+  // 旅途母題磚：同主題磚
+  ...Object.fromEntries(TRAVEL_ORDER.map((s) => [`travel-${s}`, { f: 2 }])),
 };
 const at2x = (file) => file.replace(/(\.\w+)$/, '@2x$1');
 for (const [i, sc] of SCENES.entries()) {
@@ -956,3 +1030,18 @@ console.log('手冊〈花磚怎麼燒出來〉貼圖 4 張');
 for (const [k, o] of Object.entries(DEEP_TAKES))
   blockTex(k, (mode) => deepWall({ ...o, mode, ppt: 480 }));
 console.log(`首頁深色漸層牆貼圖 ${Object.keys(DEEP_TAKES).length * 3} 張`);
+// 旅途母題磚的貼圖：一樣放最後（理由同上）。之後要加旅遊牆的貼圖，接在這段後面
+for (const s of TRAVEL_ORDER) {
+  const color = recolor(travelTile(TRAVEL[s], 'color'), glaze);
+  fs.writeFileSync(path.join(TEX, `travel-${s}-color.svg`), color);
+  fs.writeFileSync(path.join(TEX, `travel-${s}-fill.svg`), fillOnly(color));
+  fs.writeFileSync(
+    path.join(TEX, `travel-${s}-height.svg`),
+    travelTile(TRAVEL[s], 'height'),
+  );
+}
+console.log(`旅途母題磚貼圖 ${TRAVEL_ORDER.length * 3} 張`);
+// 旅遊手冊封面的花磚牆貼圖：接在旅途母題磚之後（理由同上）。之後再加旅途單片，這段的流水號會位移、牆要重燒（預期內）
+for (const [k, def] of Object.entries(TRAVEL_WALLS))
+  blockTex(k, (mode) => travelWallSvg(def, { mode, ppt: 400 }));
+console.log(`旅遊封面牆貼圖 ${Object.keys(TRAVEL_WALLS).length * 3} 張`);

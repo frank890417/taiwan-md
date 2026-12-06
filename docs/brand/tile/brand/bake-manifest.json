@@ -3346,5 +3346,852 @@
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
+  },
+  "travel-breakfast": {
+    "hash": "9e52caaa68f22975",
+    "ms": 15326,
+    "stats": {
+      "cMed": 0.09429605133964986,
+      "c90": 0.10361298400328496,
+      "l10": 0.5474946144439403,
+      "l90": 0.901773036416492
+    },
+    "files": [
+      "travel-breakfast.webp",
+      "travel-breakfast@2x.webp",
+      "travel-breakfast-256.webp"
+    ],
+    "shot": {
+      "at": "2026-12-06T15:09:21.467Z",
+      "canvas": [2048, 2048],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "travel-breakfast",
+      "height": "travel-breakfast-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 503,
+      "cams": [],
+      "ms": 15326,
+      "outputs": [
+        {
+          "file": "travel-breakfast.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 47010
+        },
+        {
+          "file": "travel-breakfast@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 118524
+        },
+        {
+          "file": "travel-breakfast-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 18868
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "0df493fe1eea",
+        "build": "be445eb7b3ad",
+        "bake": "72076f7667f7",
+        "commit": "d5273d0344",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
+  },
+  "travel-sweet-potato": {
+    "hash": "b3f86f59a27f1c05",
+    "ms": 16093,
+    "stats": {
+      "cMed": 0.07234981441936687,
+      "c90": 0.14680875178432712,
+      "l10": 0.3590587743591975,
+      "l90": 0.7478656924197709
+    },
+    "files": [
+      "travel-sweet-potato.webp",
+      "travel-sweet-potato@2x.webp",
+      "travel-sweet-potato-256.webp"
+    ],
+    "shot": {
+      "at": "2026-12-06T15:25:53.541Z",
+      "canvas": [2048, 2048],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "travel-sweet-potato",
+      "height": "travel-sweet-potato-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 510,
+      "cams": [],
+      "ms": 16093,
+      "outputs": [
+        {
+          "file": "travel-sweet-potato.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 44170
+        },
+        {
+          "file": "travel-sweet-potato@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 109722
+        },
+        {
+          "file": "travel-sweet-potato-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 17354
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "0df493fe1eea",
+        "build": "be445eb7b3ad",
+        "bake": "72076f7667f7",
+        "commit": "d5273d0344",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
+  },
+  "travel-tea-egg": {
+    "hash": "1f514755532baf3a",
+    "ms": 15655,
+    "stats": {
+      "cMed": 0.021968224267843433,
+      "c90": 0.11608742049995371,
+      "l10": 0.34496147795947363,
+      "l90": 0.9238629017216565
+    },
+    "files": [
+      "travel-tea-egg.webp",
+      "travel-tea-egg@2x.webp",
+      "travel-tea-egg-256.webp"
+    ],
+    "shot": {
+      "at": "2026-12-06T15:25:53.743Z",
+      "canvas": [2048, 2048],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "travel-tea-egg",
+      "height": "travel-tea-egg-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 517,
+      "cams": [],
+      "ms": 15655,
+      "outputs": [
+        {
+          "file": "travel-tea-egg.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 43950
+        },
+        {
+          "file": "travel-tea-egg@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 109738
+        },
+        {
+          "file": "travel-tea-egg-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 17960
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "0df493fe1eea",
+        "build": "be445eb7b3ad",
+        "bake": "72076f7667f7",
+        "commit": "d5273d0344",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
+  },
+  "travel-trash-truck": {
+    "hash": "bb02158becad7b6c",
+    "ms": 15875,
+    "stats": {
+      "cMed": 0.11173991762605666,
+      "c90": 0.12196469697054048,
+      "l10": 0.32910432623058083,
+      "l90": 0.8542260852128737
+    },
+    "files": [
+      "travel-trash-truck.webp",
+      "travel-trash-truck@2x.webp",
+      "travel-trash-truck-256.webp"
+    ],
+    "shot": {
+      "at": "2026-12-06T15:55:19.975Z",
+      "canvas": [2048, 2048],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "travel-trash-truck",
+      "height": "travel-trash-truck-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 524,
+      "cams": [],
+      "ms": 15875,
+      "outputs": [
+        {
+          "file": "travel-trash-truck.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 48890
+        },
+        {
+          "file": "travel-trash-truck@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 120062
+        },
+        {
+          "file": "travel-trash-truck-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 19406
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "0df493fe1eea",
+        "build": "1950f14e022a",
+        "bake": "72076f7667f7",
+        "commit": "d5273d0344",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
+  },
+  "travel-lantern": {
+    "hash": "50db84fcef227e27",
+    "ms": 16776,
+    "stats": {
+      "cMed": 0.1118384842212138,
+      "c90": 0.12210454947431874,
+      "l10": 0.28334993991308416,
+      "l90": 0.8564375282269275
+    },
+    "files": [
+      "travel-lantern.webp",
+      "travel-lantern@2x.webp",
+      "travel-lantern-256.webp"
+    ],
+    "shot": {
+      "at": "2026-12-06T15:25:54.184Z",
+      "canvas": [2048, 2048],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "travel-lantern",
+      "height": "travel-lantern-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 531,
+      "cams": [],
+      "ms": 16776,
+      "outputs": [
+        {
+          "file": "travel-lantern.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 44968
+        },
+        {
+          "file": "travel-lantern@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 112144
+        },
+        {
+          "file": "travel-lantern-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 17650
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "0df493fe1eea",
+        "build": "be445eb7b3ad",
+        "bake": "72076f7667f7",
+        "commit": "d5273d0344",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
+  },
+  "travel-hot-spring": {
+    "hash": "eb9e4c91a23340d8",
+    "ms": 15735,
+    "stats": {
+      "cMed": 0.0879130379884933,
+      "c90": 0.09545370427610483,
+      "l10": 0.338127390888343,
+      "l90": 0.799050373278508
+    },
+    "files": [
+      "travel-hot-spring.webp",
+      "travel-hot-spring@2x.webp",
+      "travel-hot-spring-256.webp"
+    ],
+    "shot": {
+      "at": "2026-12-06T15:25:54.389Z",
+      "canvas": [2048, 2048],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "travel-hot-spring",
+      "height": "travel-hot-spring-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 538,
+      "cams": [],
+      "ms": 15735,
+      "outputs": [
+        {
+          "file": "travel-hot-spring.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 48020
+        },
+        {
+          "file": "travel-hot-spring@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 117852
+        },
+        {
+          "file": "travel-hot-spring-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 19670
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "0df493fe1eea",
+        "build": "be445eb7b3ad",
+        "bake": "72076f7667f7",
+        "commit": "d5273d0344",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
+  },
+  "travel-drink": {
+    "hash": "7798f0a6ece89f7c",
+    "ms": 16412,
+    "stats": {
+      "cMed": 0.10445012063817373,
+      "c90": 0.13373919458096606,
+      "l10": 0.2842559377184248,
+      "l90": 0.814676136019376
+    },
+    "files": [
+      "travel-drink.webp",
+      "travel-drink@2x.webp",
+      "travel-drink-256.webp"
+    ],
+    "shot": {
+      "at": "2026-12-06T15:25:54.594Z",
+      "canvas": [2048, 2048],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "travel-drink",
+      "height": "travel-drink-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 545,
+      "cams": [],
+      "ms": 16412,
+      "outputs": [
+        {
+          "file": "travel-drink.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 50088
+        },
+        {
+          "file": "travel-drink@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 126572
+        },
+        {
+          "file": "travel-drink-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 19718
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "0df493fe1eea",
+        "build": "be445eb7b3ad",
+        "bake": "72076f7667f7",
+        "commit": "d5273d0344",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
+  },
+  "travel-transit": {
+    "hash": "3df3dc9410fd450d",
+    "ms": 15427,
+    "stats": {
+      "cMed": 0.10843380922121204,
+      "c90": 0.11337287227550322,
+      "l10": 0.4305669165818451,
+      "l90": 0.7725239786285587
+    },
+    "files": [
+      "travel-transit.webp",
+      "travel-transit@2x.webp",
+      "travel-transit-256.webp"
+    ],
+    "shot": {
+      "at": "2026-12-06T15:26:26.115Z",
+      "canvas": [2048, 2048],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "travel-transit",
+      "height": "travel-transit-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 552,
+      "cams": [],
+      "ms": 15427,
+      "outputs": [
+        {
+          "file": "travel-transit.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 43760
+        },
+        {
+          "file": "travel-transit@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 109422
+        },
+        {
+          "file": "travel-transit-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 17504
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "0df493fe1eea",
+        "build": "be445eb7b3ad",
+        "bake": "72076f7667f7",
+        "commit": "d5273d0344",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
+  },
+  "travel-umbrella": {
+    "hash": "696646e1e22b535e",
+    "ms": 15615,
+    "stats": {
+      "cMed": 0.1112391130752626,
+      "c90": 0.12503571196007277,
+      "l10": 0.3624246303160662,
+      "l90": 0.8311364121387208
+    },
+    "files": [
+      "travel-umbrella.webp",
+      "travel-umbrella@2x.webp",
+      "travel-umbrella-256.webp"
+    ],
+    "shot": {
+      "at": "2026-12-06T15:26:26.302Z",
+      "canvas": [2048, 2048],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "travel-umbrella",
+      "height": "travel-umbrella-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 559,
+      "cams": [],
+      "ms": 15615,
+      "outputs": [
+        {
+          "file": "travel-umbrella.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 46484
+        },
+        {
+          "file": "travel-umbrella@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 116180
+        },
+        {
+          "file": "travel-umbrella-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 18156
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "0df493fe1eea",
+        "build": "be445eb7b3ad",
+        "bake": "72076f7667f7",
+        "commit": "d5273d0344",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
+  },
+  "travel-wall": {
+    "hash": "b6d5600e7bf5a7d9",
+    "ms": 20083,
+    "stats": null,
+    "files": ["travel-wall.webp", "travel-wall@2x.webp"],
+    "shot": {
+      "at": "2026-12-06T15:55:20.318Z",
+      "canvas": [2400, 800],
+      "tiles": [14, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "travel-wall",
+      "height": "travel-wall-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 840,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 601,
+      "cams": [
+        {
+          "ortho": [600, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 2400, 800]
+        }
+      ],
+      "ms": 20083,
+      "outputs": [
+        {
+          "file": "travel-wall.webp",
+          "w": 1200,
+          "h": 400,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 150006
+        },
+        {
+          "file": "travel-wall@2x.webp",
+          "w": 2400,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.88,
+          "bytes": 358814
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "0df493fe1eea",
+        "build": "1950f14e022a",
+        "bake": "72076f7667f7",
+        "commit": "d5273d0344",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
+  },
+  "travel-wall-m": {
+    "hash": "39034085741b361f",
+    "ms": 9560,
+    "stats": null,
+    "files": ["travel-wall-m.webp"],
+    "shot": {
+      "at": "2026-12-06T15:55:20.395Z",
+      "canvas": [1200, 600],
+      "tiles": [8, 5],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "travel-wall-m",
+      "height": "travel-wall-m-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 480,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 607,
+      "cams": [
+        {
+          "ortho": [300, 150],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1200, 600]
+        }
+      ],
+      "ms": 9560,
+      "outputs": [
+        {
+          "file": "travel-wall-m.webp",
+          "w": 960,
+          "h": 480,
+          "fmt": "webp",
+          "q": 0.88,
+          "bytes": 119086
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "0df493fe1eea",
+        "build": "1950f14e022a",
+        "bake": "72076f7667f7",
+        "commit": "d5273d0344",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   }
 }

@@ -879,6 +879,156 @@
       "src": "/brand/tile/render/hero-deep.webp",
       "w": 7200,
       "h": 2880
+    },
+    "travel-breakfast": {
+      "src": "/brand/tile/render/travel-breakfast.webp",
+      "w": 512,
+      "h": 512
+    },
+    "travel-breakfast@2x": {
+      "src": "/brand/tile/render/travel-breakfast@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
+    "travel-breakfast-256": {
+      "src": "/brand/tile/render/travel-breakfast-256.webp",
+      "w": 256,
+      "h": 256
+    },
+    "travel-sweet-potato": {
+      "src": "/brand/tile/render/travel-sweet-potato.webp",
+      "w": 512,
+      "h": 512
+    },
+    "travel-sweet-potato@2x": {
+      "src": "/brand/tile/render/travel-sweet-potato@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
+    "travel-sweet-potato-256": {
+      "src": "/brand/tile/render/travel-sweet-potato-256.webp",
+      "w": 256,
+      "h": 256
+    },
+    "travel-tea-egg": {
+      "src": "/brand/tile/render/travel-tea-egg.webp",
+      "w": 512,
+      "h": 512
+    },
+    "travel-tea-egg@2x": {
+      "src": "/brand/tile/render/travel-tea-egg@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
+    "travel-tea-egg-256": {
+      "src": "/brand/tile/render/travel-tea-egg-256.webp",
+      "w": 256,
+      "h": 256
+    },
+    "travel-trash-truck": {
+      "src": "/brand/tile/render/travel-trash-truck.webp",
+      "w": 512,
+      "h": 512
+    },
+    "travel-trash-truck@2x": {
+      "src": "/brand/tile/render/travel-trash-truck@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
+    "travel-trash-truck-256": {
+      "src": "/brand/tile/render/travel-trash-truck-256.webp",
+      "w": 256,
+      "h": 256
+    },
+    "travel-lantern": {
+      "src": "/brand/tile/render/travel-lantern.webp",
+      "w": 512,
+      "h": 512
+    },
+    "travel-lantern@2x": {
+      "src": "/brand/tile/render/travel-lantern@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
+    "travel-lantern-256": {
+      "src": "/brand/tile/render/travel-lantern-256.webp",
+      "w": 256,
+      "h": 256
+    },
+    "travel-hot-spring": {
+      "src": "/brand/tile/render/travel-hot-spring.webp",
+      "w": 512,
+      "h": 512
+    },
+    "travel-hot-spring@2x": {
+      "src": "/brand/tile/render/travel-hot-spring@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
+    "travel-hot-spring-256": {
+      "src": "/brand/tile/render/travel-hot-spring-256.webp",
+      "w": 256,
+      "h": 256
+    },
+    "travel-drink": {
+      "src": "/brand/tile/render/travel-drink.webp",
+      "w": 512,
+      "h": 512
+    },
+    "travel-drink@2x": {
+      "src": "/brand/tile/render/travel-drink@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
+    "travel-drink-256": {
+      "src": "/brand/tile/render/travel-drink-256.webp",
+      "w": 256,
+      "h": 256
+    },
+    "travel-transit": {
+      "src": "/brand/tile/render/travel-transit.webp",
+      "w": 512,
+      "h": 512
+    },
+    "travel-transit@2x": {
+      "src": "/brand/tile/render/travel-transit@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
+    "travel-transit-256": {
+      "src": "/brand/tile/render/travel-transit-256.webp",
+      "w": 256,
+      "h": 256
+    },
+    "travel-umbrella": {
+      "src": "/brand/tile/render/travel-umbrella.webp",
+      "w": 512,
+      "h": 512
+    },
+    "travel-umbrella@2x": {
+      "src": "/brand/tile/render/travel-umbrella@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
+    "travel-umbrella-256": {
+      "src": "/brand/tile/render/travel-umbrella-256.webp",
+      "w": 256,
+      "h": 256
+    },
+    "travel-wall": {
+      "src": "/brand/tile/render/travel-wall.webp",
+      "w": 1200,
+      "h": 400
+    },
+    "travel-wall@2x": {
+      "src": "/brand/tile/render/travel-wall@2x.webp",
+      "w": 2400,
+      "h": 800
+    },
+    "travel-wall-m": {
+      "src": "/brand/tile/render/travel-wall-m.webp",
+      "w": 960,
+      "h": 480
     }
   },
   "downloads": [
