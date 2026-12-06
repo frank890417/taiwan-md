@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T10:55:34+08:00",
-    "zhCommitHead": "b9b8877c52",
+    "lastUpdated": "2026-12-06T11:08:05+08:00",
+    "zhCommitHead": "1ecebba05f",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -76,25 +76,25 @@
       },
       "pt": {
         "total_zh": 1211,
-        "fresh": 1187,
+        "fresh": 1188,
         "stale": 3,
         "metadata_stale": 16,
-        "missing": 5,
+        "missing": 4,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1211,
-        "fresh": 1159,
+        "fresh": 1160,
         "stale": 21,
-        "metadata_stale": 22,
+        "metadata_stale": 21,
         "missing": 9,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1211,
-        "fresh": 1175,
+        "fresh": 1176,
         "stale": 9,
-        "metadata_stale": 19,
+        "metadata_stale": 18,
         "missing": 8,
         "orphan": 0
       },
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1211,
-        "fresh": 1134,
+        "fresh": 1135,
         "stale": 28,
         "metadata_stale": 46,
-        "missing": 3,
+        "missing": 2,
         "orphan": 0
       }
     },
@@ -10202,20 +10202,18 @@
         "hi": {
           "path": "hi/Economy/taiwan-uniform-invoice.md",
           "translatedFrom": "Economy/發票.md",
-          "sourceCommitSha": "be13f04522",
+          "sourceCommitSha": "2b6d78482c",
           "sourceContentHash": "sha256:3dd86d4390d8efbd",
           "sourceBodyHash": "sha256:971a1a8aa9b5930a",
-          "translatedAt": "2026-11-19T19:00:28.718718+00:00",
+          "translatedAt": "2026-12-06T02:55:59.650850+00:00",
           "translationLastCommit": "1c62c87c",
           "translationLastModified": "2026-11-20T03:20:40+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 127848,
+          "bytes": 128936,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Economy/taiwan-uniform-invoice.md",
@@ -21373,7 +21371,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Economy/taiwan-cryptocurrency-and-virtual-assets.md",
+          "translatedFrom": "Economy/台灣加密貨幣與虛擬資產.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:dab1935994996805",
+          "sourceBodyHash": "sha256:3177611dae174f79",
+          "translatedAt": "2026-12-06T02:57:43.759886+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 44,
+          "bytes": 53070,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -37622,8 +37633,8 @@
           "sourceContentHash": "sha256:53204fc8cdcc05a0",
           "sourceBodyHash": "sha256:308aaeecf6d9f871",
           "translatedAt": "2026-12-06T02:14:24.975509+00:00",
-          "translationLastCommit": "0fc91f14",
-          "translationLastModified": "2026-12-03T05:09:49+08:00",
+          "translationLastCommit": "1ecebba0",
+          "translationLastModified": "2026-12-06T10:55:35+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 61823,
@@ -51114,20 +51125,18 @@
         "ar": {
           "path": "ar/Lifestyle/taiwan-queuing-culture.md",
           "translatedFrom": "Lifestyle/排隊.md",
-          "sourceCommitSha": "67c4c72fc",
+          "sourceCommitSha": "14d15e8c3d",
           "sourceContentHash": "sha256:4be9409cec6c3551",
           "sourceBodyHash": "sha256:34547022abab25ff",
-          "translatedAt": "2026-11-07T03:27:32.803017+00:00",
+          "translatedAt": "2026-12-06T02:56:14.047297+00:00",
           "translationLastCommit": "796740ab",
           "translationLastModified": "2026-11-07T12:07:17+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 94043,
+          "bytes": 94701,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Lifestyle/taiwan-queuing-culture.md",
@@ -73993,8 +74002,8 @@
           "sourceContentHash": "sha256:6f804a54cc46f969",
           "sourceBodyHash": "sha256:891cffde295deb7f",
           "translatedAt": "2026-12-06T01:21:00.384531+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "1ecebba0",
+          "translationLastModified": "2026-12-06T10:55:35+08:00",
           "inferred": false,
           "footnoteDefs": 58,
           "bytes": 75835,
@@ -82095,7 +82104,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Society/taiwan-fraud-and-anti-fraud.md",
+          "translatedFrom": "Society/台灣的詐騙與打詐.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:7e65f8502d11caf3",
+          "sourceBodyHash": "sha256:a65ee738971af088",
+          "translatedAt": "2026-12-06T02:42:08.940800+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 49769,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
