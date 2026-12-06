@@ -1,17 +1,17 @@
 ---
-title: 'Lin Liang: Superficialidade é superficial, mas deve ser profunda e saborosa'
-description: 'Escritor de literatura infantil de Taiwan. Em 1946, desembarcou em Keelung vindo de Xiamen com uma caixa de livros. Em 1948, ingressou no recém-fundado jornal "Guoyu Ribao" como editor da seção infantil, escrevendo desde então por setenta e três anos. Ele propôs a arte da linguagem simples, defendendo que as crianças merecem ser tratadas como leitores completos. Sua coluna "Descrevendo Imagens com Palavras" foi escrita de 1951 até uma semana antes de seu falecimento aos 95 anos, acumulando quase seis mil artigos; sua coletânea de ensaios "Pequeno Sol" teve mais de cento e trinta reimpressões. Em 2012, recebeu o Prêmio Nacional de Artes e, em 2018, tornou-se o premiado mais velho na história da literatura infantil de Taiwan.'
+title: 'Lin Liang: Simples é simples, mas deve ser simples e saboroso'
+description: 'Em 1946, um jovem desembarcou em Keelung vindo de Xiamen carregando uma caixa de livros; em 1948, entrou para o recém-fundado Mandarin Daily News como editor da seção infantil, onde escreveu por setenta e três anos. Ele propôs a "arte da linguagem simples", defendendo que as crianças merecem ser tratadas como leitoras completas; sua coluna "Falar sobre Imagens" durou de 1951 até a semana anterior à sua morte aos 95 anos, acumulando quase seis mil artigos. Sua coletânea de ensaios "Pequeno Sol" teve mais de cento e trinta reimpressões; em 2012 recebeu o Prêmio Nacional de Artes Literárias, e em 2018 tornou-se o mais velho premiado na história da literatura infantil de Taiwan.'
 date: 2026-04-28
 category: 'People'
 tags:
   [
     'Literatura infantil',
     'Escritor',
-    'Guoyu Ribao',
-    'A arte da linguagem simples',
+    'Mandarin Daily News',
+    'Arte da linguagem simples',
     'Pequeno Sol',
     'Pioneiro cultural',
-    'Literatura de Taiwan no pós-guerra',
+    'Literatura taiwanesa do pós-guerra',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林良.md'
-sourceCommitSha: '20dcddf339'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:ff949a14cc54475a'
 sourceBodyHash: 'sha256:99fcaed64626278d'
-translatedAt: '2026-11-25T06:43:32.442536+00:00'
+translatedAt: '2026-12-06T07:35:40.018161+00:00'
 ---
 
 > **30 秒概覽：**

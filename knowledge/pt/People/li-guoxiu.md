@@ -1,15 +1,15 @@
 ---
 title: 'Li Kuo-hsiu'
-description: 'Fundador da Ping-Fong Acting Troupe, aclamado como o rei da comédia de Taiwan e mestre do teatro, em 1984 co-fundou o Performance Workshop com Lai Sheng-chuan e Lee Li-chun, em 1986 fundou a Ping-Fong Acting Troupe, escreveu peças clássicas como "Shamlet", "A Revelação da Ópera de Pequim" e "Filha Vermelha", carregando preocupações humanistas através do riso, ganhou o Golden Bell Award de rádio por edição em 1980, ganhou novamente o Golden Bell Award em 1982, faleceu em 2013 devido a câncer colorretal, deixando um sistema estético sobre como a comédia pode carregar o peso humanista, que ainda influencia inúmeros criadores de teatro de Taiwan.'
+description: 'Dramaturgo, ator e diretor do teatro moderno de Taiwan. Nascido em Taipei em 1955, seu pai era um mestre artesão de botas para ópera de Pequim. Em 1980, recebeu o Golden Bell Award de edição e, em 1982, foi reconhecido com o Golden Bell Award de Melhor Ator Revelação. Em 1984, cofundou o Performance Workshop com Lai Sheng-chuan e Li Li-qun. Em 1986, fundou a Pingfun Performance Group sob o lema "encenar uma peça, fazer muitos amigos", escrevendo clássicos como "Hamlet", "Apocalipse da Ópera de Pequim" e "Nü''er Hong". Faleceu em 2013 aos 57 anos devido ao câncer colorretal.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Li Kuo-hsiu',
-    'Ping-Fong Acting Troupe',
-    'Comédia',
-    'Teatro',
-    'Teatro de Taiwan',
+    'Pingfun Performance Group',
+    'comédia',
+    'teatro',
+    'drama de Taiwan',
   ]
 subcategory: '藝術與設計'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李國修.md'
-sourceCommitSha: 'f2b48b60c5'
+sourceCommitSha: 'c481d14f88'
 sourceContentHash: 'sha256:6ce83dd89e705886'
 sourceBodyHash: 'sha256:874193c9926520f1'
-translatedAt: '2026-11-24T04:38:06.407573+00:00'
+translatedAt: '2026-12-06T08:13:52.662750+00:00'
 ---
 
 # Lee Kuo-hsiu: o rei da comédia taiwanesa

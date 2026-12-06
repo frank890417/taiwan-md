@@ -1,14 +1,14 @@
 ---
-title: 'Ho Fei-peng'
-description: 'Um homem da mídia que esteve à frente do mercado por oito anos, perdeu dinheiro por sete anos consecutivos e acabou fundando o maior grupo editorial de Taiwan.'
+title: 'He Fei-peng'
+description: 'Profissional de mídia e gestor editorial de Taiwan, fundou a revista Business Weekly em 1987. Nos primeiros sete anos, enfrentou prejuízos anuais de dezenas de milhões de NT$, mas posteriormente entregou pessoalmente o controle da gestão para revitalizar a publicação, tornando-a a revista de economia com maior tiragem de Taiwan. O seu grupo de mídia, Cheng Bang Media Group, adquiriu o Pixnet em 2007 e reinvestiu 20% dos lucros anuais em experimentações digitais, revertendo os prejuízos em lucro após oito anos. Ele é um exemplo da sobrevivência da mídia impressa taiwanesa diante da onda digital e recebeu o Prêmio de Contribuição Especial do Golden Pin Awards em 2020.'
 date: 2026-03-26
 category: 'People'
 tags:
   [
-    'Grupo Cidade Mídia',
-    'indústria editorial',
-    'transformação digital',
-    'Autocrítica',
+    'Cheng Bang Media',
+    'Indústria editorial',
+    'Transformação digital',
+    'Orgulho pessoal',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md'
@@ -17,10 +17,10 @@ lastVerified: 2026-03-26
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'People/何飛鵬.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'c481d14f88'
 sourceContentHash: 'sha256:c6c5b08befa8584a'
 sourceBodyHash: 'sha256:65be42b8cac6c9ca'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-06T08:16:33.107389+00:00'
 ---
 
 > **Resumo em 30 segundos:** Em 1987, Ho Fei-peng fundou a _Business Weekly_; nos primeiros sete anos, a revista perdeu dezenas de milhões por ano. Hoje, o Grupo Cidade Mídia que ele criou não é apenas o maior império editorial de Taiwan, mas também um dos poucos veículos tradicionais que sobreviveram à onda de transformação digital. Sua trajetória é, em si, uma história de sobrevivência da imprensa escrita taiwanesa diante do choque digital.

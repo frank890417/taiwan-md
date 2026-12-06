@@ -1,15 +1,15 @@
 ---
-title: 'The Gang: Sete membros, treze anos sem nenhuma saída, pararam de postar mas não se dissolveram'
-description: "The Gang (TGOP) é formado por Zhan Rong, Zhan Rui, Yin Sheng, Jupiter, Dong Zai, Nick e Shitou, a maioria colegas da Academia de Artes Dramáticas. Em 2016, celebraram um milhão de seguidores com o 'Super Blind Cover' e, no ano seguinte, tornaram-se o primeiro grupo de YouTubers de Taiwan a ultrapassar os dois milhões de inscritos. No dia em que pararam de postar, em fevereiro de 2024, Zhan Rong perguntou primeiro à mídia: 'Houve uma dissolução?'. Uma empresa, dois vídeos por mês, sete pessoas filmando juntas — essa foi a maneira como ficaram famosos e também o peso final que decidiram deixar para trás."
+title: 'The Most Popular Group: Sete membros, treze anos sem nenhuma saída, pararam de postar mas não se dissolveram'
+description: 'Um grupo de influenciadores taiwaneses composto por sete pessoas, a maioria ex-colegas da academia de artes dramáticas. Publicaram o primeiro vídeo em 2011 e tornaram-se famosos com a série de "frases clássicas" interpretando garçons, instrutores e dentistas. Em 2017, tornaram-se os primeiros YouTubers de Taiwan a ultrapassar os dois milhões de inscritos. Publicavam vídeos nos dias 15 e 30 de cada mês e mantinham vinte funcionários; o modo como alcançaram o sucesso tornou-se também o peso que finalmente tiveram de deixar. Em fevereiro de 2024, pararam de publicar vídeos longos, mas não se dissolveram, e continuam a lançar Shorts editados de vídeos antigos regularmente.'
 date: 2026-08-17
 category: 'People'
 tags:
   [
-    'The Gang',
+    'The Most Popular Group',
     'TGOP',
     'YouTuber',
     'Grupo de influenciadores',
-    'Zhan Rong e Zhan Rui',
+    'Zhan Rong Zhan Rui',
     'Zheng Yin Sheng',
     'Economia dos criadores',
     'Vídeos curtos',
@@ -39,10 +39,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/這群人.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'ae8112b21d'
 sourceContentHash: 'sha256:8480ea87d83796bf'
 sourceBodyHash: 'sha256:e0560a69303d3715'
-translatedAt: '2026-11-19T06:50:39.501542+00:00'
+translatedAt: '2026-12-06T07:25:06.452988+00:00'
 ---
 
 # TGOP: Sete membros, treze anos sem saídas; as atualizações pararam, mas o grupo não se dissolveu

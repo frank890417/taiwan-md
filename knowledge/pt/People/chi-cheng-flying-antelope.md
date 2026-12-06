@@ -1,6 +1,6 @@
 ---
-title: 'Chi Cheng: estabeleceu 10 recordes mundiais; cinco décadas depois, ainda corre pelo reconhecimento de Taiwan'
-description: 'Chi Cheng, nascida em 1944 em Hsinchu, conhecida como "a gazela saltitante". Nos Jogos Olímpicos da Cidade do México em 1968, ela conquistou o bronze nos 80 metros com barreiras com 10,51 segundos, tornando-se a primeira mulher de Taiwan a ganhar uma medalha olímpica no atletismo; ao longo da carreira, estabeleceu 10 recordes mundiais. Após se aposentar, promoveu corridas de rua em Taiwan; em 2024, foi nomeada assessora de estratégia nacional do Gabinete Presidencial; aos mais de oitenta anos, continua a lutar pelo reconhecimento de Taiwan, defendendo que o país compita sob o nome "Taiwan" nos Jogos Olímpicos de Los Angeles em 2028.'
+title: 'Chi Cheng: 10 recordes mundiais e, cinquenta anos depois, ainda correndo pelo reconhecimento de Taiwan'
+description: 'A mais destacada atleta feminina da história do atletismo de Taiwan, nos Jogos Olímpicos da Cidade do México de 1968 conquistou o bronze nos 80 metros com barreiras femininos com 10,51 segundos, sendo a primeira mulher de Taiwan a ganhar uma medalha olímpica no atletismo; ao longo da carreira estabeleceu dez recordes mundiais. Após se aposentar, dedicou-se a promover corridas de rua com a missão de "fazer mais taiwaneses correrem"; em 2024 foi nomeada assessora de políticas nacionais do Gabinete Presidencial; aos mais de oitenta anos, continua ativa no movimento pela retificação do nome, defendendo que Taiwan compita sob o nome "Taiwan" nos Jogos Olímpicos de Los Angeles de 2028.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -16,10 +16,10 @@ evolveHistory:
     action: 'seo'
     reason: '照 ARTICLE-INBOX「人物條目 SEO batch」條目。SC 28 天 7,035 曝光 125 點擊（1.78%），查詢「紀政」5,062、「紀政幾歲」97、「紀政近況」93 曝光；description 放進「飛躍的羚羊」與 2024 國策顧問、2028 正名主張等現況。title 經人工審閱過，本輪不動'
 translatedFrom: 'People/紀政.md'
-sourceCommitSha: '0a6f7f667'
+sourceCommitSha: 'ae8112b21d'
 sourceContentHash: 'sha256:ec85f3e1d7f5d977'
 sourceBodyHash: 'sha256:5932775fa82a34d0'
-translatedAt: '2026-11-06T00:18:43.611976+00:00'
+translatedAt: '2026-12-06T07:40:36.877971+00:00'
 ---
 
 # Chi Cheng: 10 recordes mundiais, cinquenta anos depois ainda corre pelo nome de Taiwan
