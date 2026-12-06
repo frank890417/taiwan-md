@@ -1,20 +1,20 @@
 ---
-title: "Les arbres d'alignement de Taïwan : un chemin nommé d'après un arbre, et une décision restée inachevée depuis cent ans"
-description: "Au numéro 292, segment 2, rue Qiujin, Changhua, la plaque porte le nom d'un vieux citronnier dont l'âge fait l'objet de débats — la route suit l'arbre, et non l'arbre la route. Des théories de plantation de Taniyama Sadayoshi en 1898, aux plantations abrues des années 1980, jusqu'aux plus de six mille signatures recueillies en 2026 pour interiter la taille en tête de mort, chaque génération de Taïwanais a pris des décisions concernant les arbres des rues. Pourtant, le guide de taille indiquant « interdit formellement » n'est encore qu'« à titre de référence pour les autorités »."
+title: "Les arbres d'alignement à Taïwan : une route nommée par les arbres et une décision inachevée depuis un siècle"
+description: "Le destin d'un arbre d'alignement a été scellé à moitié le jour où il fut planté dans ce trou de deux mètres de profondeur et un mètre vingt de large. De la théorie de plantation de Tashiro Adasune en 1898, aux arbres noirs surnommés « arbres politiques » dans les années 1980, jusqu'aux plus de 6 500 personnes ayant signé une pétition en 2026 pour exiger l'interdiction de la taille drastique, chaque génération de Taïwanais a pris des décisions pour les arbres de la rue. Pourtant, la directive stipulant une « interdiction stricte » ne reste à ce jour qu'une simple référence pour les autorités, et en trente-six ans, le nombre d'arbres d'alignement à Taipei n'a augmenté que d'environ mille spécimens."
 date: 2026-08-04
 category: 'Lifestyle'
 tags:
   [
     "arbres d'alignement",
-    'forêts urbaines',
+    'forêt urbaine',
     'protection des arbres',
-    'tunneles verts',
-    'roi des arbres',
-    'taille en tête de mort',
-    'Taniyama Sadayoshi',
-    'citronnier',
-    'platane de Taïwan',
-    'service des parcs',
+    'tunnel vert',
+    'Shu Wang Gong',
+    'taille drastique',
+    'Tashiro Adasune',
+    'arbre noir',
+    'Koelreuteria elegans',
+    'Service des parcs',
   ]
 subcategory: '街景與公共空間'
 author: 'Taiwan.md'
@@ -35,10 +35,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣行道樹.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:7bab938a85015557'
 sourceBodyHash: 'sha256:800ceb548d451acd'
-translatedAt: '2026-09-24T14:08:19.470580+00:00'
+translatedAt: '2026-12-06T00:21:30.791343+00:00'
 ---
 
 # Taïwan : les arbres d'alignement, une route nommée d'après les arbres, et une décision inachevée depuis cent ans

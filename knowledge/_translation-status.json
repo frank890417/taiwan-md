@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T09:21:25+08:00",
-    "zhCommitHead": "cd517d42a3",
+    "lastUpdated": "2026-12-06T09:37:40+08:00",
+    "zhCommitHead": "c61ded26c0",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1211,
-        "fresh": 1180,
+        "fresh": 1181,
         "stale": 6,
         "metadata_stale": 18,
-        "missing": 7,
+        "missing": 6,
         "orphan": 0
       },
       "ja": {
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1211,
-        "fresh": 1178,
+        "fresh": 1179,
         "stale": 10,
         "metadata_stale": 16,
-        "missing": 7,
+        "missing": 6,
         "orphan": 0
       },
       "fr": {
@@ -65793,8 +65793,8 @@
           "sourceContentHash": "sha256:d55f1999b7d617ed",
           "sourceBodyHash": "sha256:583eba1885d17bb8",
           "translatedAt": "2026-12-06T00:21:46.285087+00:00",
-          "translationLastCommit": "bca36529",
-          "translationLastModified": "2026-11-21T15:14:27+08:00",
+          "translationLastCommit": "c61ded26",
+          "translationLastModified": "2026-12-06T09:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 72,
           "bytes": 124987,
@@ -68333,7 +68333,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/generative-ai-and-taiwan-information-warfare.md",
+          "translatedFrom": "Society/生成式AI與台灣的資訊戰.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:92b2dfedce03b040",
+          "sourceBodyHash": "sha256:d62ba0f80655fa91",
+          "translatedAt": "2026-12-06T01:15:12.183677+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 52870,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/generative-ai-and-taiwan-information-warfare.md",
@@ -68368,7 +68381,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Society/generative-ai-and-taiwan-information-warfare.md",
+          "translatedFrom": "Society/生成式AI與台灣的資訊戰.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:92b2dfedce03b040",
+          "sourceBodyHash": "sha256:d62ba0f80655fa91",
+          "translatedAt": "2026-12-06T01:23:27.727617+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 61386,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -231773,8 +231799,8 @@
           "sourceContentHash": "sha256:aba76ea5609c1379",
           "sourceBodyHash": "sha256:fc143e859b0c1c51",
           "translatedAt": "2026-12-05T23:50:09.816941+00:00",
-          "translationLastCommit": "36db6617",
-          "translationLastModified": "2026-11-29T08:19:03+08:00",
+          "translationLastCommit": "c61ded26",
+          "translationLastModified": "2026-12-06T09:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 27257,

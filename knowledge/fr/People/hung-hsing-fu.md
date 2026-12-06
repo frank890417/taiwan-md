@@ -1,21 +1,21 @@
 ---
-title: 'Hung Sing-fu : une étoile déclinée prématurément de la littérature terrienne'
-description: "L'un des romanciers les plus importants de la littérature terrienne de Taïwan d'après-guerre. Issu d'une famille de paysans pauvres à Erlin, Changhua, il enseignait dans une école primaire de base à Taichung le jour et écrivait la nuit pour témoigner de la décomposition rapide du monde rural taïwanais. Avec des œuvres telles que « Heimian Qingzai », « Sanxi » et « Wutu », il a remporté successivement de nombreux prix littéraires. Ses textes « Sanxi » et l'essai « Impression du bateau en papier » ont été intégrés pendant de nombreuses années aux manuels scolaires du secondaire. Sans jamais brandir de slogans politiques, il a permis aux paysans et aux petites figures de la base de s'exprimer grâce à la richesse de ses détails de vie. Il est décédé tragiquement dans un accident de voiture lors de la nuit du typhon Andy en 1982, à l'âge de trente-deux ans."
+title: 'Hong Xingfu : un géant de la littérature nativiste disparu trop tôt'
+description: "Né en 1949 à Erlin, Changhua, dans une famille pauvre de paysans de génération en génération, son nom de naissance était Hong Ma-cong, et il était l'aîné de la famille. Il enseignait le jour à l'école primaire Danan de Xinshe et à l'école primaire Shekou de Shengang à Taichung, la nuit, sous la lampe de bureau du dortoir des enseignants, il a dressé le portrait d'un village en rapide désintégration avec « Heimian Qingzi », « Sanxi » et « Wutu », sans lancer de slogans politiques, mais seulement grâce à des détails de vie riches pour donner la parole aux paysans. « Sanxi » et « Zhichuan Yinxiang » ont longtemps figuré au programme des collèges et lycées. La nuit du typhon Andy en 1982, il est décédé brutalement dans un accident de voiture sur le chemin du retour, à l'âge de 32 ans."
 date: 2026-03-27
 category: 'People'
 tags:
   [
-    'Hung Sing-fu',
-    'littérature terrienne',
+    'Hong Xingfu',
+    'littérature nativiste',
     'littérature taïwanaise',
     'Sanxi',
-    'Heimian Qingzai',
-    'légendes urbaines',
+    'Heimian Qingzi',
+    'légendes populaires',
     'gens de la campagne',
-    'Impression du bateau en papier',
+    'impressions de bateaux en papier',
     'littérature de Changhua',
     'Erlin',
-    'École primaire Shekou',
+    'école primaire Shekou',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -31,10 +31,10 @@ rationale:
   whos_pushing_back: '戰後現代主義純文學觀點對鄉土寫實技巧的質疑、當代課本選文去脈絡化抒情閱讀帶來的詮釋偏誤'
 relatedDiary: ['2026-09-13-005513-pr1712-review']
 translatedFrom: 'People/洪醒夫.md'
-sourceCommitSha: '6e8928c624'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:7a0754dc62002a77'
 sourceBodyHash: 'sha256:f80ea3550618f493'
-translatedAt: '2026-12-02T12:35:18.610760+00:00'
+translatedAt: '2026-12-06T00:20:52.393188+00:00'
 ---
 
 # Hong Hsin-fu : une étoile montante de la littérature rurale, éteinte prématurément
