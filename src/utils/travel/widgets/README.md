@@ -42,6 +42,10 @@
 
 `tw-fact` 區塊（每行一個事實 id）裡，一行 `+ 標籤` 表示從下一行起的 id 收進原生 `<details class="tv-more">`，預設收合、不靠 JS、內容仍在 HTML 裡。
 
+## tw-checklist 清單
+
+`tw-checklist` 區塊每行 `狀態 | 事實 id`，狀態是 `free`（免稅）、`limit`（有限量）、`declare`（要申報）、`no`（不能帶）、`fine`（罰則）、`info`（須知）；`# 組標題` 一行為可選的分組小標。每列是原生 `<details>`：summary 只有「圖示＋狀態文字＋事實 short（第一組數字放大）」，展開才是完整 claim。事實缺 `short` 時退回整句 claim，所以上這個 widget 的事實應先補 `short`。
+
 ## 三條規矩
 
 1. **數字只從資料來**。widget 裡不寫死任何規定、價格、日期、數量；要的資料不在 JSON 就先補事實（走核對腳本），不要寫進程式或散文。

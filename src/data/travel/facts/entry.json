@@ -700,6 +700,10 @@
         "zh": "攜帶黃金價值超過 20,000 美元要向海關申報，並須另向經濟部國際貿易局申請輸入許可證。",
         "en": "Gold worth more than US$20,000 must be declared, and an import permit must be obtained separately from the Ministry of Economic Affairs' Trade Administration."
       },
+      "short": {
+        "zh": "黃金超過 20,000 美元要申報，另須申請輸入許可證",
+        "en": "declare gold above US$20,000; an import permit is also required"
+      },
       "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
       "sourceName": {
         "zh": "財政部關務署臺中關",
@@ -749,8 +753,8 @@
         "en": "The duty-free tobacco allowance is one of: 200 cigarettes, 25 cigars, 1 lb of loose tobacco, or 200 designated products approved by the Ministry of Health and Welfare after health risk assessment, for travelers aged 20 or over."
       },
       "short": {
-        "zh": "免稅香菸 200 支",
-        "en": "200 cigarettes duty-free"
+        "zh": "免稅菸品四擇一，如捲菸 200 支",
+        "en": "One duty-free tobacco option, e.g. 200 cigarettes"
       },
       "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
       "sourceName": {
@@ -773,6 +777,10 @@
       "claim": {
         "zh": "一般行李物品（管制品與菸酒除外）完稅價格總值在新臺幣 35,000 元以下免稅。",
         "en": "Baggage items other than controlled goods, alcohol and tobacco are duty-free if their total dutiable value is NT$35,000 or less."
+      },
+      "short": {
+        "zh": "一般行李總值新臺幣 35,000 元以下免稅",
+        "en": "general baggage duty-free up to NT$35,000"
       },
       "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
       "sourceName": {
@@ -797,8 +805,8 @@
         "en": "Heated tobacco products and e-cigarettes (including components) that have not passed a health risk assessment may not be brought in. Violations carry a fine of NT$50,000 to NT$5,000,000 plus confiscation, destruction or return."
       },
       "short": {
-        "zh": "電子煙、加熱菸禁止攜帶",
-        "en": "e-cigarettes and heated tobacco are banned"
+        "zh": "未經審查的電子煙、加熱菸不能帶",
+        "en": "Unreviewed e-cigarettes and heated tobacco are banned"
       },
       "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
       "sourceName": {
@@ -822,6 +830,10 @@
         "zh": "毒品（如海洛因、嗎啡、鴉片、古柯鹼、大麻、安非他命）禁止攜帶入境。",
         "en": "Narcotics such as heroin, morphine, opium, cocaine, cannabis and amphetamines may not be brought into Taiwan."
       },
+      "short": {
+        "zh": "毒品禁止攜帶入境",
+        "en": "narcotics may not be brought in"
+      },
       "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
       "sourceName": {
         "zh": "財政部關務署臺中關",
@@ -843,6 +855,10 @@
       "claim": {
         "zh": "攜帶水產品、動植物及其產品的旅客必須走紅線（應申報檯）申報。",
         "en": "Travelers carrying aquatic products, animals, plants or their products must use the red-line (declaration) channel."
+      },
+      "short": {
+        "zh": "帶水產品、動植物及其產品要走紅線申報",
+        "en": "aquatic, animal or plant products: use the red-line channel"
       },
       "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
       "sourceName": {
@@ -867,8 +883,8 @@
         "en": "Live animals and their products, live plants and their fresh products, and fresh fruit may not be brought in."
       },
       "short": {
-        "zh": "新鮮水果不能帶",
-        "en": "no fresh fruit"
+        "zh": "活動物、活植物、新鮮水果不能帶",
+        "en": "No live animals, live plants or fresh fruit"
       },
       "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
       "sourceName": {
@@ -891,6 +907,10 @@
       "claim": {
         "zh": "農畜水產品類限帶 6 公斤；食米（白米或糯米）、熟花生、熟蒜頭、乾金針、乾香菇、茶葉各不得超過 1 公斤。",
         "en": "Agricultural, livestock and fishery products are limited to 6 kg. Rice (white or glutinous), roasted peanuts, cooked garlic, dried lily buds, dried shiitake and tea are each limited to 1 kg."
+      },
+      "short": {
+        "zh": "農畜水產品限帶 6 公斤，米、茶葉等各限 1 公斤",
+        "en": "agri, livestock and fishery products 6 kg; rice, tea and others 1 kg each"
       },
       "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
       "sourceName": {
@@ -941,8 +961,8 @@
         "en": "Bringing pork products from a country that has had African swine fever in the past three years carries a NT$200,000 fine for a first offense and NT$1,000,000 for a second."
       },
       "short": {
-        "zh": "肉品第一次罰 200,000 元",
-        "en": "first meat offense NT$200,000"
+        "zh": "非洲豬瘟國家的豬肉品，初犯罰 200,000 元",
+        "en": "Pork from African swine fever countries: NT$200,000 first fine"
       },
       "sourceUrl": "https://asf.aphia.gov.tw/theme_data.php?theme=NewInfoListWS&sub_theme=asf&id=21216",
       "sourceName": {
@@ -980,8 +1000,8 @@
         "en": "Foreign travelers fined for bringing in pork products and unable to pay on the spot are refused entry."
       },
       "short": {
-        "zh": "罰款繳不出會被拒絕入境",
-        "en": "refused entry if the fine is unpaid"
+        "zh": "罰款無法當場繳清，會被拒絕入境",
+        "en": "Refused entry if the fine isn't paid on the spot"
       },
       "sourceUrl": "https://www.moa.gov.tw/ws.php?id=2515537",
       "sourceName": {
@@ -1083,6 +1103,10 @@
         "zh": "管制藥品須憑醫療院所醫師處方箋（或證明文件）攜帶，用量不得超過證明開立的合理用量，且以 6 個月用量為限；輸入許可或隨身攜帶證明書洽衛福部食藥署。",
         "en": "Controlled medicines require a doctor's prescription or certificate, must not exceed the reasonable amount stated, and are capped at a 6-month supply. Import permits and the carry-on certificate for patients are handled by the Taiwan Food and Drug Administration."
       },
+      "short": {
+        "zh": "管制藥品須憑處方箋，最多 6 個月用量",
+        "en": "controlled medicine needs a prescription, 6 months max"
+      },
       "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
       "sourceName": {
         "zh": "財政部關務署臺中關",
@@ -1105,6 +1129,10 @@
         "zh": "自用藥物限量表所列產品（瓶、盒、罐、條、支、包、袋等）都以原包裝為限。",
         "en": "Products on the personal-use medicine limits list (bottles, boxes, tubes, sachets and so on) must be in original packaging."
       },
+      "short": {
+        "zh": "自用藥物限量表所列產品須原包裝",
+        "en": "listed medicine products must be in original packaging"
+      },
       "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
       "sourceName": {
         "zh": "財政部關務署臺中關",
@@ -1126,6 +1154,10 @@
       "claim": {
         "zh": "中藥材每種至多 1 公斤，合計不得超過 12 種。",
         "en": "Chinese herbal materials are limited to 1 kg per type and no more than 12 types in total."
+      },
+      "short": {
+        "zh": "中藥材每種 1 公斤，合計不超過 12 種",
+        "en": "herbal materials 1 kg per type, 12 types max"
       },
       "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
       "sourceName": {

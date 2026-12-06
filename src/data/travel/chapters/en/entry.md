@@ -43,48 +43,41 @@ entry.egate.departure
 
 ## In your bag: what you can bring, declare or not bring
 
-```tw-cols
-# Duty-free | ok | check
-entry.customs.alcohol
-entry.customs.tobacco
-entry.customs.general-allowance
-# Declare above the limit | warn | alert
-entry.customs.cash-ntd
-entry.customs.cash-foreign
-entry.customs.cash-rmb
-entry.customs.gold
-# Not allowed | no | ban
-entry.customs.ecig-ban
-entry.customs.drugs-banned
+```tw-checklist
+free | entry.customs.alcohol
+free | entry.customs.tobacco
+free | entry.customs.general-allowance
+declare | entry.customs.cash-ntd
+declare | entry.customs.cash-foreign
+declare | entry.customs.cash-rmb
+declare | entry.customs.gold
+no | entry.customs.ecig-ban
+no | entry.customs.drugs-banned
 ```
 
 Details: [Customs Administration](https://web.customs.gov.tw/).
 
 ## What food can you bring?
 
-```tw-cols
-# Not allowed | no | ban
-entry.quarantine.fresh-fruit-ban
-# Red-line channel | warn | alert
-entry.quarantine.red-line
-# Limited amounts | neutral | scroll
-entry.quarantine.agri-limit
-# Fines for meat products | neutral | -
-entry.quarantine.meat-fine-range
-entry.quarantine.meat-fine-asf
-entry.quarantine.meat-refusal
+```tw-checklist
+no | entry.quarantine.fresh-fruit-ban
+declare | entry.quarantine.red-line
+limit | entry.quarantine.agri-limit
+fine | entry.quarantine.meat-fine-range
+fine | entry.quarantine.meat-fine-asf
+fine | entry.quarantine.meat-refusal
 ```
 
 ## How do you carry medicine?
 
-```tw-cols
-# Over the counter | neutral | medical
-entry.medicine.otc
-entry.medicine.original-packaging
-# Prescription and controlled medicines | warn | medical
-entry.medicine.prescription-no-script
-entry.medicine.prescription-with-script
-entry.medicine.controlled
-# Herbal | neutral | leaf
-entry.medicine.herbal
+```tw-checklist
+# Over the counter
+limit | entry.medicine.otc
+info | entry.medicine.original-packaging
+# Prescription and controlled medicines
+limit | entry.medicine.prescription-no-script
+limit | entry.medicine.prescription-with-script
+info | entry.medicine.controlled
+# Herbal
+limit | entry.medicine.herbal
 ```

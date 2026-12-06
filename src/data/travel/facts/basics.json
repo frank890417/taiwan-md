@@ -183,7 +183,7 @@
       "id": "basics.phone.volte",
       "claim": {
         "zh": "台灣 2024 年 6 月 30 日關閉 3G；手機若不支援 VoLTE（4G 語音），可能撥不通 110、112、119 等緊急電話。",
-        "en": "Taiwan shut down its 3G network on 30 June 2024. A phone or SIM that does not support VoLTE (4G voice) may be unable to call 110, 112 or 119."
+        "en": "Taiwan shut down its 3G network on June 30, 2024. A phone or SIM that does not support VoLTE (4G voice) may be unable to call 110, 112 or 119."
       },
       "short": {
         "zh": "手機要支援 VoLTE",
@@ -204,6 +204,136 @@
       "conflicts": [],
       "expires": null,
       "note": "中文頁同句：因臺灣於2024年6月30日關閉3G網路…可能遇到緊急危難時，無法撥通緊急電話110、112、119等（已 grep 確認於 https://www.taiwan.net.tw/m1.aspx?sNo=0001064）。官方建議換支援 VoLTE 的終端，或用機場租賃業者提供的手機服務。各機型是否受影響：官方未列。"
+    },
+    {
+      "id": "basics.local.metro-no-food",
+      "claim": {
+        "zh": "臺北捷運閘門前的黃色標線以內禁止飲食，連白開水也不行；違者罰新臺幣 1,500 元至 7,500 元。",
+        "en": "On the Taipei Metro you may not eat or drink, not even water, past the yellow line in front of the fare gates. The fine is NT$1,500 to NT$7,500."
+      },
+      "short": {
+        "zh": "黃線內連水都不能喝",
+        "en": "No drinking past the yellow line"
+      },
+      "sourceUrl": "https://www.metro.taipei/News_Content.aspx?n=566DA580861CEE77&s=CBB430D2363C29FC",
+      "sourceName": {
+        "zh": "臺北捷運公司常見問答",
+        "en": "Taipei Rapid Transit Corporation FAQ"
+      },
+      "sourceAnchor": "黃色標線以內為禁止飲食區",
+      "pageUpdated": "2026-10-02",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "北捷常見問答（115-10-02 更新）原文：「禁止飲食區範圍係以各車站閘門前之黃色標線為界，黃色標線以內為禁止飲食區…（包含喝白開水、礦泉水）」「依現行大眾捷運法第50條第1項第9款規定…違者處新臺幣1,500元以上7,500元以下罰鍰。」法條另核 law.moj.gov.tw 大眾捷運法第 50 條（115-01-14 修正）第九款與罰鍰區間一致。只查台北，不寫全台；原文另有因病、嬰幼兒可洽服務人員的例外，未收。2026-12-06 主 session curl 親驗。"
+    },
+    {
+      "id": "basics.local.escalator",
+      "claim": {
+        "zh": "臺北捷運的電扶梯兩側都可以站；官方宣導緊握扶手、站穩踏階。",
+        "en": "On Taipei Metro escalators you can stand on either side. The metro asks riders to hold the handrail and stand firmly on the step."
+      },
+      "short": {
+        "zh": "電扶梯兩側都能站",
+        "en": "Stand on either side"
+      },
+      "sourceUrl": "https://www.metro.taipei/News_Content.aspx?n=30CCEFD2A45592BF&sms=72544237BBE4C5F6&s=720C3381BDB1FE7E",
+      "sourceName": {
+        "zh": "臺北捷運公司新聞稿",
+        "en": "Taipei Rapid Transit Corporation press release"
+      },
+      "sourceAnchor": "兩側皆可站立",
+      "pageUpdated": "2024-10-23",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "北捷新聞稿（113-10-23）原文：「臺北捷運持續宣導「緊握扶手、站穩踏階」8字訣，北捷強調電扶梯兩側皆可站立」。舊習慣「靠右站立」官方已不宣導；官方頁沒有「不得行走」一句，不寫。2026-12-06 主 session curl 親驗。"
+    },
+    {
+      "id": "basics.local.no-smoking-transit",
+      "claim": {
+        "zh": "大眾運輸工具、計程車、車站與旅客等候室全面禁菸，違者罰新臺幣 2,000 元至 10,000 元。",
+        "en": "Smoking is banned on public transit, in taxis, and in stations and waiting rooms. The fine is NT$2,000 to NT$10,000."
+      },
+      "short": {
+        "zh": "車站與車上全面禁菸",
+        "en": "No smoking in stations or on transit"
+      },
+      "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070021",
+      "sourceName": {
+        "zh": "菸害防制法第 18、40 條",
+        "en": "Tobacco Hazards Prevention Act, Arts. 18 and 40"
+      },
+      "sourceAnchor": "大眾運輸工具、計程車、遊覽車、車站及旅客等候室",
+      "pageUpdated": "2023-02-15",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "菸害防制法（112-02-15 修正）第 18 條第 1 項第 5 款：「大眾運輸工具、計程車、遊覽車、車站及旅客等候室。」第 40 條第 2 項：「…吸菸者，處新臺幣二千元以上一萬元以下罰鍰。」電子煙「使用」另由第 15 條管，與入境章「攜帶」容易混讀，這條不收。2026-12-06 主 session curl 親驗。"
+    },
+    {
+      "id": "basics.local.tap-water",
+      "claim": {
+        "zh": "臺北自來水事業處說，它供應的自來水可直接飲用；但經建築物蓄水池、水塔儲存的水，若水池水塔沒定期清洗，水質可能改變。",
+        "en": "The Taipei Water Department says its tap water can be drunk straight from the tap. Water stored in a building's tank can change in quality if the tank isn't cleaned regularly."
+      },
+      "short": {
+        "zh": "北市自來水官方說可生飲",
+        "en": "Taipei says tap water is drinkable"
+      },
+      "sourceUrl": "https://www.water.gov.taipei/News_Content.aspx?n=30E4EDA27F6D9953&s=ACBB0EB7E20A1653",
+      "sourceName": {
+        "zh": "臺北自來水事業處常見問答",
+        "en": "Taipei Water Department FAQ"
+      },
+      "sourceAnchor": "可直接飲用",
+      "pageUpdated": "2024-10-21",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "annual",
+      "tier": "T2",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "北水處常見問答（113-10-21 更新）原文：「…完全符合『飲用水水質標準』…可直接飲用。但自來水經建築物蓄水池與水塔的儲存，若水池水塔未定期清洗維護…水質可能因而產生變化」。主詞必須是「臺北自來水事業處說」，條件不可刪；只適用北水處供水範圍。2026-12-06 主 session curl 親驗。"
+    },
+    {
+      "id": "basics.local.taipei-trash",
+      "claim": {
+        "zh": "臺北市的垃圾由垃圾車定時定點收，週三、週日停收；一般垃圾要裝市府專用垃圾袋。",
+        "en": "In Taipei, garbage trucks collect trash at set times and places, with no pickup on Wednesdays or Sundays. General trash must go in the city's official bags."
+      },
+      "short": {
+        "zh": "垃圾用專用袋，等垃圾車",
+        "en": "Official bags; trash trucks only"
+      },
+      "sourceUrl": "https://www.dep.gov.taipei/News_Content.aspx?n=ACEFA960B5A4ACD7&s=A00A0483EDD01410",
+      "sourceName": {
+        "zh": "臺北市環境保護局常見問答",
+        "en": "Taipei City Department of Environmental Protection FAQ"
+      },
+      "sourceAnchor": "週三、週日停收",
+      "pageUpdated": "2026-11-26",
+      "verifiedAt": "2026-12-06",
+      "verifiedBy": "agent",
+      "cadence": "semiannual",
+      "tier": "T1",
+      "confidence": "high",
+      "conflicts": [],
+      "expires": null,
+      "note": "北市環保局常見問答（115-11-26 更新）原文：「環保局垃圾清運以週收5日﹝週三、週日停收﹞並採定時定點垃圾不落地方式收運…一般垃圾應使用本市垃圾費隨袋徵收專用垃圾袋」。僅限臺北市；垃圾車音樂無官方來源，不寫。2026-12-06 主 session curl 親驗。"
     }
   ]
 }
