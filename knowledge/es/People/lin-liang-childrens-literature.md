@@ -1,17 +1,17 @@
 ---
-title: 'Lin Liang: Lo superficial es superficial, pero debe ser profundo y con sabor'
-description: 'Escritor de literatura infantil taiwanese. En 1946, llegó a Keelung desde Xiamen con una caja llena de libros y en 1948 se incorporó como editor de la sección infantil del recién fundado "Guoyu Daily", donde escribió durante setenta y tres años. Propuso el arte del lenguaje sencillo, defendiendo que los niños merecen ser tratados como lectores completos. Su columna "Hablar a través de imágenes" se mantuvo desde 1951 hasta una semana antes de su fallecimiento a los 95 años, acumulando casi seis mil artículos; su colección de ensayos "Pequeño Sol" ha sido reimpresa más de ciento treinta veces. En 2012 recibió el Premio Nacional de las Artes y en 2018 se convirtió en el galardonado de mayor edad en la historia de la literatura infantil de Taiwán.'
+title: 'Lin Liang: Lo sencillo es sencillo, pero debe ser sencillo y con sabor'
+description: 'En 1946, un joven que desembarcó en Keelung desde Xiamen cargando una caja de libros; en 1948 ingresó al recién fundado Guoyu Daily como editor de la sección infantil, y escribió durante setenta y tres años. Propuso el «arte del lenguaje sencillo», defendiendo que los niños merecen ser tratados como lectores completos; su columna «Hablar a partir de imágenes» se publicó desde 1951 hasta una semana antes de su fallecimiento a los 95 años, acumulando casi seis mil artículos. Su colección de ensayos «Pequeño Sol» ha superado las 130 reimpresiones; en 2012 recibió el Premio Nacional de Artes Literarias, y en 2018 se convirtió en el galardonado de mayor edad en la historia de la literatura infantil taiwanesa.'
 date: 2026-04-28
 category: 'People'
 tags:
   [
-    'literatura infantil',
-    'escritor',
+    'Literatura infantil',
+    'Escritor',
     'Guoyu Daily',
-    'el arte del lenguaje sencillo',
+    'Arte del lenguaje sencillo',
     'Pequeño Sol',
-    'pionero cultural',
-    'literatura de Taiwán de la posguerra',
+    'Pionero cultural',
+    'Literatura taiwanesa de posguerra',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林良.md'
-sourceCommitSha: '20dcddf339'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:ff949a14cc54475a'
 sourceBodyHash: 'sha256:99fcaed64626278d'
-translatedAt: '2026-11-25T06:08:27.271613+00:00'
+translatedAt: '2026-12-06T07:33:03.513958+00:00'
 ---
 
 > **Resumen en 30 segundos:**

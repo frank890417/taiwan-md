@@ -1,63 +1,63 @@
 ---
-title: 'He Feipeng'
-description: 'Un profesional de los medios que lideró el mercado durante ocho años, perdió dinero durante siete y terminó fundando el grupo editorial más grande de Taiwán.'
+title: 'He Fei-peng'
+description: 'Periodista y editor taiwanés, fundador de Business Weekly en 1987, pionero en la transformación digital de los medios en Taiwán.'
 date: 2026-03-26
-tags:
-  ['Ciudad Mediática', 'industria editorial', 'transformación digital', 'Ziman']
+category: 'People'
+tags: ['Media City', 'industria editorial', 'transformación digital', 'Ziman']
 subcategory: '數位與媒體'
-lastVerified: 2026-03-26
-lastHumanReview: false
-translatedFrom: 'People/何飛鵬.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:c6c5b08befa8584a'
-sourceBodyHash: 'sha256:65be42b8cac6c9ca'
-translatedAt: '2026-05-16T22:20:03Z'
-category: People
 author: 'Taiwan.md'
 featured: false
+lastVerified: 2026-03-26
+lastHumanReview: false
+curation: 'incubating'
+translatedFrom: 'People/何飛鵬.md'
+sourceCommitSha: 'c481d14f88'
+sourceContentHash: 'sha256:c6c5b08befa8584a'
+sourceBodyHash: 'sha256:65be42b8cac6c9ca'
+translatedAt: '2026-12-06T13:51:04+08:00'
 ---
 
-> **Panorama en 30 segundos:** En 1987, He Feipeng fundó la revista semanal de negocios 商業周刊 (Shangzhou). Durante los primeros siete años, la publicación registró pérdidas anuales de decenas de millones de dólares taiwaneses. Hoy, el grupo 城邦媒體集團 (Chengbang Media Group) que fundó no solo es el mayor imperio editorial de Taiwán, sino uno de los pocos medios tradicionales que ha sobrevivido a la ola de transformación digital. Su trayectoria es, en sí misma, la historia de supervivencia de los medios impresos taiwaneses frente al impacto digital.
+> **Resumen en 30 segundos:** En 1987, He Fei-peng fundó _Business Weekly_, sufriendo pérdidas de decenas de millones cada año durante los primeros siete años. Hoy, el Grupo Media City que fundó no solo es el reino editorial más grande de Taiwán, sino también uno de los pocos medios tradicionales que ha sobrevivido a la ola de la transformación digital. Su trayectoria es la historia de supervivencia de los medios impresos en Taiwán ante el impacto digital.
 
-| 7 años                                                        | 100 millones de NTD                           |
-| ------------------------------------------------------------- | --------------------------------------------- |
-| Tiempo de pérdidas continuas tras la fundación de _Shangzhou_ | Inversión en la adquisición de PIXNET en 2007 |
+| 7 años                                                         | NT$100 millones                                 |
+| -------------------------------------------------------------- | ----------------------------------------------- |
+| Periodo de pérdidas consecutivas tras fundar _Business Weekly_ | Inversión para la adquisición de PIXNET en 2007 |
 
-En 1987, a los 30 años, He Feipeng tomó una decisión audaz: fundar la revista semanal de negocios 商業周刊 (Shangzhou) en una época en la que Taiwán aún no tenía el hábito de leer publicaciones financieras semanales. Fue un comienzo desastroso. Durante siete u ocho años consecutivos, la revista perdió entre 10 y 20 millones de dólares taiwaneses al año.
+En 1987, He Fei-peng, de 30 años, tomó una decisión audaz: fundar _Business Weekly_ en una época en la que en Taiwán aún no existía el hábito de lectura de revistas financieras. Fue un comienzo desastroso. Durante siete u ocho años consecutivos, la revista perdió entre 10 y 20 millones de nuevos dólares taiwaneses cada año.
 
-«Al fundar _Shangzhou_, le llevé ocho años de ventaja al mercado, y perdí dinero durante no menos de ocho años.» — **He Feipeng** (entrevista en podcast de The News Lens)
+«Al fundar _Business Weekly_, me adelanté al mercado ocho años, pero también perdí dinero durante más de ocho años». —**He Fei-peng** (citado en un podcast de entrevista de The News Lens)
 
 > **📝 Nota del curador**
-> Lo más fascinante de la historia de He Feipeng es su «valentía para admitir errores». En una sociedad que venera al CEO heroico, que un fundador pueda decir que se «despidió a sí mismo» para salvar a la empresa resulta más impactante que cualquier libro de autoayuda. Esta es la razón por la que su serie de libros _Ziman_ (自慢), con más de 500 000 ejemplares vendidos en Taiwán, logró resonar con tantos lectores.
+> Lo más fascinante de la historia de He Fei-peng es su «valor para admitir errores». En una sociedad que venera al CEO heroico, que un fundador pueda decir «me despedí a mí mismo» para salvar a la empresa es más impactante que cualquier manual de éxito. Esta es la razón por la cual su serie de libros _Ziman_ (con ventas en Taiwán superiores a las 500,000 copias) ha resonado tanto.
 
-Ante una presión financiera sin fondo, tomó una decisión contraria a todo instinto emprendedor: **se despidió a sí mismo**. Tras reconocer sus propias carencias en gestión, cedió el control operativo y pasó a un segundo plano. Este giro de cesión de poder permitió reconfigurar los recursos, la revista resucitó y terminó convirtiéndose en la publicación semanal de mayor circulación de Taiwán.
+Ante la presión financiera de un pozo sin fondo, tomó una decisión que iba en contra del instinto emprendedor: **se despidió a sí mismo**. Tras reconocer sus puntos ciegos en la gestión, cedió el control operativo y pasó a un segundo plano. Este giro, al renunciar al poder, permitió reasignar recursos, lo que hizo que la revista resucitara y se convirtiera finalmente en la publicación financiera de mayor tirada en Taiwán.
 
 ### Comprar el departamento digital más deficitario
 
-Tras el cambio de milenio, el verdadero desafío apenas comenzaba. Con el auge de internet, el mercado impreso se contraía año tras año.
+Tras el cambio de milenio, los verdaderos desafíos apenas comenzaban. El auge de Internet provocó una contracción anual del mercado impreso.
 
-En 2007, cuando muchos medios tradicionales aún se limitaban a observar, He Feipeng aprobó la adquisición de la plataforma de blogs PIXNET (痞客邦) por 100 millones de dólares taiwaneses. La decisión parecía entonces arrojar dinero al agua: PIXNET registraba pérdidas anuales de hasta 30 millones de NTD, convirtiéndose en la mayor carga financiera del grupo.
+En 2007, mientras muchos medios tradicionales aún observaban con cautela, He Fei-peng decidió adquirir la plataforma de blogs PIXNET por NT$100 millones. En aquel momento, la decisión parecía tirar el dinero: en sus inicios, PIXNET perdía hasta NT$30 millones anuales, convirtiéndose en la mayor carga financiera del grupo.
 
-Pero él entendió algo que otros no veían: los profesionales de los medios impresos no podían salvar a los medios impresos.
+Sin embargo, él comprendió algo fundamental: los profesionales de los medios impresos no pueden salvar a los medios impresos.
 
-«Los trabajadores de los medios tradicionales son "inmigrantes digitales"; necesitamos incorporar a los "nativos digitales".» — **He Feipeng** (entrevista en _數位時代_)
+«Los trabajadores de los medios tradicionales somos "inmigrantes digitales"; necesitamos atraer a "nativos digitales"». —**He Fei-peng** (citado en una entrevista con _Digital Age_)
 
-He Feipeng otorgó una gran autonomía al joven equipo digital. Permitió que el grupo destinara hasta un 20 % de sus ganancias anuales (aproximadamente 80 millones de NTD) a experimentación digital, tolerando un sinfín de ensayos y errores. Tras ocho años de esfuerzo, PIXNET finalmente alcanzó el punto de equilibrio en 2015.
+He Fei-peng otorgó una enorme autonomía al joven equipo digital. Permitió que Media City invirtiera hasta el 20% de sus beneficios anuales (unos NT$80 millones) en experimentos digitales, soportando un proceso interminable de ensayo y error. Tras ocho años de resistencia, PIXNET finalmente alcanzó la rentabilidad en 2015.
 
-### Colisión de valores entre generaciones
+### El choque de valores en el relevo generacional
 
-Sin embargo, al situarse en la cresta de la ola del cambio de era, las declaraciones de He Feipeng también han generado controversia en repetidas ocasiones.
+No obstante, al estar en la cresta de la ola del cambio de era, las declaraciones de He Fei-peng han provocado controversias recurrentes.
 
-En 2014, publicó un editorial titulado _"En defensa de los empresarios"_, en el que intentaba abordar las relaciones laborales en Taiwán, pero fue duramente criticado por las comunidades en línea como «abogado del capital». En años recientes, sus elogios públicos a figuras políticas como [Audrey Tang](/es/people/audrey-tang/) (唐鳳) también han sido cuestionados por los usuarios de PTT (PTT) por considerarlos desconectados de la realidad. Como líder de un grupo que vivió el período de despegue económico, cuando su audiencia pasó de ser «lectores de revistas de negocios» a «internautas con poder discursivo», esta colisión de valores generacionales resulta casi inevitable.
+En 2014, publicó un editorial titulado «Diciendo la verdad por los empresarios», intentando analizar las relaciones laborales en Taiwán, pero fue duramente criticado en las redes sociales como un «lacayo del capital». En años recientes, sus elogios públicos a figuras políticas como [Audrey Tang](/es/people/audrey-tang/) también han sido cuestionados por usuarios de PTT como desconectados de la realidad. Como líder de un grupo que vivió el auge económico, el choque de valores generacionales era casi inevitable cuando su audiencia pasó de ser «lectores financieros que compran revistas» a «usuarios de internet que dominan la opinión pública».
 
-Pero, más allá de la controversia, en 2020 He Feipeng recibió el Premio Especial de Contribución del «Golden Tripod Award» (金鼎獎), el máximo honor de la industria editorial taiwanesa. El medio en inglés _Taipei Times_ señaló en su cobertura que este reconocimiento era un homenaje a su dedicación prolongada a la mejora del entorno editorial de Taiwán.
+Independientemente de las controversias, en 2020, He Fei-peng recibió el Premio de Contribución Especial de los Premios Golden Tripod (金鼎獎), el honor más alto del sector editorial de Taiwán. El medio anglófono _Taipei Times_ señaló en su reportaje que esto era un reconocimiento a su dedicación de largo plazo para mejorar el entorno editorial de Taiwán.
 
-Aquel fundador de revista que en 1987 se angustiaba ante los estados financieros e incluso decidió despedirse a sí mismo, quizás no imaginó que sus ensayos y errores de entonces se convertirían, treinta años después, en la guía de supervivencia más importante para la industria editorial taiwán frente a la enorme ola digital.
+Aquel fundador de revistas de 1987, que se angustiaba ante los estados financieros e incluso decidió despedirse a sí mismo, quizá nunca imaginó que sus errores de aquel entonces se convertirían, treinta años después, en la guía de supervivencia más importante para la industria editorial de Taiwán frente a la gran ola digital.
 
 ## Referencias
 
-- [Sitio web oficial de 城邦媒體集團: Presentación del director ejecutivo](https://www.cite.com.tw/about/ceo) (fuente primaria)
-- [The News Lens: Fundé _Shangzhou_, le llevé ocho años de ventaja al mercado y perdí dinero durante no menos de ocho años](https://www.thenewslens.com/article/145678)
-- [數位時代: La transformación digital de Chengbang a través del punto de equilibrio de PIXNET](https://www.bnext.com.tw/article/43317/cite-media-digital-transformation)
+- [Sitio web oficial del Grupo Media City: Introducción al CEO](https://www.cite.com.tw/about/ceo) (Fuente primaria)
+- [The News Lens: Al fundar Business Weekly, me adelanté al mercado ocho años, pero también perdí dinero durante más de ocho años](https://www.thenewslens.com/article/145678)
+- [Digital Age: De las pérdidas a los beneficios en PIXNET: la transformación digital de Media City](https://www.bnext.com.tw/article/43317/cite-media-digital-transformation)
 - [Taipei Times: Publishing industry honors its own at Golden Tripod Awards](https://www.taipeitimes.com/News/taiwan/archives/2020/09/12/2003743261)
-- [Ministerio de Cultura: Lista de ganadores de la 44.ª edición del Premio Golden Tripod](https://www.moc.gov.tw/information_250_89456.html) (fuente primaria)
+- [Ministerio de Cultura: Lista de ganadores de la 44.ª edición de los Premios Golden Tripod](https://www.moc.gov.tw/information_250_89456.html) (Fuente primaria)

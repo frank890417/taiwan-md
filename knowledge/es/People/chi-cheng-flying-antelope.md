@@ -1,10 +1,9 @@
 ---
-title: 'Chi Cheng: estableció 10 récords mundiales, sigue corriendo por el reconocimiento de Taiwán cincuenta años después'
-description: 'Chi Cheng, nacida en 1944 en Hsinchu, conocida como la «Antílope Voladora». En los Juegos Olímpicos de México 1968, ganó el bronce en los 80 metros vallas con 10,51 segundos, convirtiéndose en la primera mujer taiwanesa en ganar una medalla olímpica de atletismo, estableciendo 10 récords mundiales en su carrera. Tras su retiro, promovió carreras de ruta en Taiwán, y en 2024 fue nombrada asesora de política nacional de la Oficina Presidencial; a sus más de 80 años, sigue abogando por el reconocimiento de Taiwán, insistiendo en competir bajo el nombre «Taiwán» en los Juegos Olímpicos de Los Ángeles 2028.'
+title: 'Chi Cheng: 10 récords mundiales y una carrera de cincuenta años por el reconocimiento de Taiwán'
+description: 'La atleta más destacada en la historia del atletismo taiwanés. En los Juegos Olímpicos de México 1968, ganó la medalla de bronce en los 80 metros vallas con un tiempo de 10.51 segundos, convirtiéndose en la primera mujer taiwanesa en ganar una medalla olímpica de atletismo, y estableció un total de diez récords mundiales a lo largo de su carrera. Tras su retiro, se dedicó profesionalmente a promover carreras populares bajo el lema "hacer que más taiwaneses corran" y fue nombrada asesora de políticas nacionales de la Presidencia en 2024. A pesar de superar los ochenta años, continúa trabajando en el movimiento por el reconocimiento de su identidad, abogando por competir bajo el nombre de "Taiwán" en los Juegos Olímpicos de Los Ángeles 2028.'
 date: 2026-03-19
 category: 'People'
-tags:
-  ['Deportes', 'Atletismo', 'Juegos Olímpicos', 'Vallas', 'Récords mundiales']
+tags: ['Deportes', 'Atletismo', 'Juegos Olímpicos', 'Vallas', 'Récord mundial']
 subcategory: '體育'
 author: 'Taiwan.md'
 featured: false
@@ -16,10 +15,10 @@ evolveHistory:
     action: 'seo'
     reason: '照 ARTICLE-INBOX「人物條目 SEO batch」條目。SC 28 天 7,035 曝光 125 點擊（1.78%），查詢「紀政」5,062、「紀政幾歲」97、「紀政近況」93 曝光；description 放進「飛躍的羚羊」與 2024 國策顧問、2028 正名主張等現況。title 經人工審閱過，本輪不動'
 translatedFrom: 'People/紀政.md'
-sourceCommitSha: '0a6f7f667'
+sourceCommitSha: 'ae8112b21d'
 sourceContentHash: 'sha256:ec85f3e1d7f5d977'
 sourceBodyHash: 'sha256:5932775fa82a34d0'
-translatedAt: '2026-11-06T00:16:38.195441+00:00'
+translatedAt: '2026-12-06T07:39:11.634011+00:00'
 ---
 
 # Chi Cheng: 10 récords mundiales en pista, y cincuenta años después sigue corriendo por el nombre de Taiwán

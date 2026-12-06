@@ -1,15 +1,15 @@
 ---
 title: 'Li Kuo-hsiu'
-description: 'Fundador de la Compañía de Teatro Ping-Fong, aclamado como el rey de la comedia taiwanesa y maestro del teatro, en 1984 cofundó el Taller de Actuación junto con Lai Sheng-chuan y Li Li-chun, en 1986 fundó la Compañía de Teatro Ping-Fong, escribió obras clásicas como «Shamlet», «Apocalipsis de la Ópera de Pekín» y «Vino de Hija Roja», llevando la preocupación humanística a través de la risa; en 1980 ganó el Premio Golden Bell de Radiodifusión por edición, en 1982 volvió a ser reconocido con el Golden Bell, falleció en 2013 a causa de un cáncer de colon, dejando un sistema estético sobre cómo la comedia puede sostener el peso humanístico, que sigue influyendo en innumerables creadores teatrales taiwaneses.'
+description: 'Dramaturgo, actor y director del teatro moderno taiwanés. Nació en Taipei en 1955; su padre era maestro artesano de botas para la ópera de Pekín. En 1980 ganó el Golden Bell Award por edición y en 1982 fue reconocido con el Golden Bell Award como nuevo actor dramático. En 1984 cofundó Performance Workshop junto a Stan Lai y Li Li-qun, y en 1986 fundó el Pingfeng Performing Arts Company bajo el lema "hacer una obra, hacer nuevos amigos". Escribió obras clásicas como "Hamlet", "Revelaciones de la Ópera de Pekín" y "Nü''er Hong". Falleció en 2013 a causa de un cáncer de colon a los 57 años.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Li Kuo-hsiu',
-    'Compañía de Teatro Ping-Fong',
-    'Comedia',
-    'Teatro',
-    'Teatro taiwanés',
+    'Pingfeng Performing Arts Company',
+    'comedia',
+    'teatro',
+    'drama taiwanés',
   ]
 subcategory: '藝術與設計'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李國修.md'
-sourceCommitSha: 'f2b48b60c5'
+sourceCommitSha: 'c481d14f88'
 sourceContentHash: 'sha256:6ce83dd89e705886'
 sourceBodyHash: 'sha256:874193c9926520f1'
-translatedAt: '2026-11-24T04:35:56.106593+00:00'
+translatedAt: '2026-12-06T08:13:10.172786+00:00'
 ---
 
 # Li Kuo-hsiu: El rey de la comedia en Taiwán
