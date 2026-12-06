@@ -336,7 +336,7 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 - **pattern**: `bulk-import-default-becomes-a-public-factual-claim`
 - **原則**：整批匯入外部資料時，必填欄位常常被套一個預設值好讓流程走得過去。如果那個欄位**只是內部分類**，預設值的代價是分類不準；如果它會被**版面印給讀者看**，預設值就升級成一條沒有人查證過的公開斷言，而且它的語氣跟查證過的條目一模一樣。差別不在資料品質，在那個欄位有沒有出口。
-- **觸發**：2026-12-06 維護班核對 issue #2172 的第一期成果時，在 `/es/terminology/` 看到每張卡片都印「A Herencia japonesa」，先假設是 i18n 改動把類型對照弄壞了；回去對中文版同樣是「A 日語遺產」，再回資料層才看清渲染完全正確——A 區塊排在最前面，卡片印的就是 `fork_type`。真正的問題在資料：2,332 筆裡 A 有 113 筆，其中 78 筆來自 `rajatim/zhtw` 整批匯入、**74 筆完全沒有日語證據**（無 `etymology:`、正文無「日語」「日治」），包含 Adidas、Android、Apple、Facebook、Google、IKEA、Nike、Puma、Subway、QR Code、SQL注入攻擊、白帽駭客、木馬程式、土庫曼、多頭市場。「Adidas 跟阿迪达斯的差別是日治時期的日語遺產」是站上對讀者講的錯話，而這一頁 12-05 剛被一篇 Threads 推薦文帶來單日上萬人。74 檔命中 §自主權邊界「>50 檔」，本班只量不動，升 OBSERVER-QUEUE #143。→ `memory/2026-12-06-083000-twmd-maintainer-am.md`
+- **觸發**：2026-12-06 維護班核對 issue #2172 的第一期成果時，在 `/es/terminology/` 看到每張卡片都印「A Herencia japonesa」，先假設是 i18n 改動把類型對照弄壞了；回去對中文版同樣是「A 日語遺產」，再回資料層才看清渲染完全正確——A 區塊排在最前面，卡片印的就是 `fork_type`。真正的問題在資料：2,332 筆裡 A 有 113 筆，其中 78 筆來自 `rajatim/zhtw` 整批匯入、**74 筆完全沒有日語證據**（無 `etymology:`、正文無「日語」「日治」），包含 Adidas、Android、Apple、Facebook、Google、IKEA、Nike、Puma、Subway、QR Code、SQL注入攻擊、白帽駭客、木馬程式、土庫曼、多頭市場。「Adidas 跟阿迪达斯的差別是日治時期的日語遺產」是站上對讀者講的錯話，而這一頁 12-05 剛被一篇 Threads 推薦文帶來單日上萬人。74 檔命中 §自主權邊界「>50 檔」，本班只量不動，升 OBSERVER-QUEUE #143。→ `memory/2026-12-06-085504-twmd-maintainer-am.md`
 - **instances**：
   - 2026-12-06 twmd-maintainer-am 第 1 次——`fork_type` 的匯入預設值 → `docs/semiont/OBSERVER-QUEUE.md` #143
 - **可能層級**：操作規則（匯入 SOP：先判「這個欄位會不會被印給讀者看」再決定能不能套預設）＋ MEMORY §神經迴路「品質把關在匯入時比匯入後便宜 100 倍」的延伸（那條講的是垃圾條目進庫，這條講的是**合格條目帶著一個沒人查過的欄位**進庫）
