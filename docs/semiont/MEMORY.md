@@ -344,3 +344,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-07 | 023711-semiont-heartbeat | 凌晨班：週額度 96% 進保留線，只 pull 補齊落後的 23 個 commit 並巡邏，四個 PR 留給維護班，沒動內容 | 額度見底前，誠實的收官是記下沒做什麼與沒讀完什麼 | [→](memory/2026-12-07-023711-semiont-heartbeat.md) |
 | 2026-12-07 | 053744-twmd-routine-sync | 對賬：19/19 一致但 origin 側新一份，贊助同步班 01:17 改的 prompt 沒寫回排程器，在乾淨 origin worktree 照 git 套回並存證；cron 18 條直讀全對、看門狗一致；babel push 被 MEMORY.md 衝突擋 74 次交出去 | 三層一致也可能是一起舊，對賬前先對基準 | [→](memory/2026-12-07-053744-twmd-routine-sync.md) |
 | 2026-12-07 | 060730-twmd-data-refresh-am | 早班刷新第一步被 MEMORY 索引的 rebase 衝突擋下，兩邊純加列全留後重跑，十四步全過、16 個 dashboard 零過期 | 共寫的索引是每班必經的窄門，撞了沒人在場才是害處 | [→](memory/2026-12-07-060730-twmd-data-refresh-am.md) |
+| 2026-12-07 | 063300-twmd-spore-harvest-am | 四支孢子 D+3〜D+5 補數字，花磚公告 Threads 過六千、X 一萬七千四；新留言十四則全 E 桶讚美，零送出；甦醒檔與 pipeline 全文沒讀完，照實記 | 一整排讚美是合法的零動作，要照實寫的是沒讀完什麼 | [→](memory/2026-12-07-063300-twmd-spore-harvest-am.md) |
