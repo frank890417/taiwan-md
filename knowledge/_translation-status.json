@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T10:00:57+08:00",
-    "zhCommitHead": "fed2f0d6ee",
+    "lastUpdated": "2026-12-06T10:29:41+08:00",
+    "zhCommitHead": "2cc99c2e45",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -20,26 +20,26 @@
     "summary": {
       "en": {
         "total_zh": 1211,
-        "fresh": 1181,
+        "fresh": 1182,
         "stale": 6,
         "metadata_stale": 18,
-        "missing": 6,
+        "missing": 5,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1211,
-        "fresh": 1184,
+        "fresh": 1185,
         "stale": 4,
-        "metadata_stale": 19,
+        "metadata_stale": 18,
         "missing": 4,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1211,
-        "fresh": 1177,
+        "fresh": 1178,
         "stale": 8,
         "metadata_stale": 20,
-        "missing": 6,
+        "missing": 5,
         "orphan": 0
       },
       "es": {
@@ -21320,7 +21320,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Economy/taiwan-cryptocurrency-and-virtual-assets.md",
+          "translatedFrom": "Economy/台灣加密貨幣與虛擬資產.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:dab1935994996805",
+          "sourceBodyHash": "sha256:3177611dae174f79",
+          "translatedAt": "2026-12-06T02:09:06.666440+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 44,
+          "bytes": 47811,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -37605,20 +37618,18 @@
         "ja": {
           "path": "ja/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "8b1c9d0b01",
+          "sourceCommitSha": "8be271e4eb",
           "sourceContentHash": "sha256:53204fc8cdcc05a0",
           "sourceBodyHash": "sha256:308aaeecf6d9f871",
-          "translatedAt": "2026-12-03T01:48:40+08:00",
+          "translatedAt": "2026-12-06T02:14:24.975509+00:00",
           "translationLastCommit": "0fc91f14",
           "translationLastModified": "2026-12-03T05:09:49+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 61452,
+          "bytes": 61823,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Technology/taiwan-semiconductor-industry.md",
@@ -50955,8 +50966,8 @@
           "sourceContentHash": "sha256:4be9409cec6c3551",
           "sourceBodyHash": "sha256:34547022abab25ff",
           "translatedAt": "2026-12-06T00:20:49.661238+00:00",
-          "translationLastCommit": "0f6b501d",
-          "translationLastModified": "2026-11-07T09:41:24+08:00",
+          "translationLastCommit": "2cc99c2e",
+          "translationLastModified": "2026-12-06T10:00:57+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 65016,
@@ -68335,8 +68346,8 @@
           "sourceContentHash": "sha256:92b2dfedce03b040",
           "sourceBodyHash": "sha256:d62ba0f80655fa91",
           "translatedAt": "2026-12-06T01:15:12.183677+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2cc99c2e",
+          "translationLastModified": "2026-12-06T10:00:57+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 52870,
@@ -82024,7 +82035,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/taiwan-fraud-and-anti-fraud.md",
+          "translatedFrom": "Society/台灣的詐騙與打詐.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:7e65f8502d11caf3",
+          "sourceBodyHash": "sha256:a65ee738971af088",
+          "translatedAt": "2026-12-06T02:01:17.242924+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 48005,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
