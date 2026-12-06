@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T04:31:44+08:00",
-    "zhCommitHead": "86cc1f931d",
+    "lastUpdated": "2026-12-07T04:59:07+08:00",
+    "zhCommitHead": "99f922f41a",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1211,
-        "fresh": 1195,
+        "fresh": 1196,
         "stale": 2,
         "metadata_stale": 11,
-        "missing": 3,
+        "missing": 2,
         "orphan": 0
       },
       "ko": {
@@ -60,9 +60,9 @@
       },
       "vi": {
         "total_zh": 1211,
-        "fresh": 1189,
+        "fresh": 1190,
         "stale": 9,
-        "metadata_stale": 7,
+        "metadata_stale": 6,
         "missing": 6,
         "orphan": 0
       },
@@ -92,24 +92,24 @@
       },
       "ar": {
         "total_zh": 1211,
-        "fresh": 1185,
-        "stale": 8,
+        "fresh": 1186,
+        "stale": 7,
         "metadata_stale": 12,
         "missing": 6,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1211,
-        "fresh": 1200,
+        "fresh": 1201,
         "stale": 3,
         "metadata_stale": 5,
-        "missing": 3,
+        "missing": 2,
         "orphan": 0
       },
       "de": {
         "total_zh": 1211,
-        "fresh": 1138,
-        "stale": 27,
+        "fresh": 1139,
+        "stale": 26,
         "metadata_stale": 44,
         "missing": 2,
         "orphan": 0
@@ -14542,8 +14542,8 @@
           "sourceContentHash": "sha256:6cd7f12f81f280d0",
           "sourceBodyHash": "sha256:bfb44d22abf6820c",
           "translatedAt": "2026-12-06T19:36:59.651750+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "99f922f4",
+          "translationLastModified": "2026-12-07T04:31:44+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 42834,
@@ -71798,20 +71798,18 @@
         "de": {
           "path": "de/Society/awakening-foundation.md",
           "translatedFrom": "Society/婦女新知.md",
-          "sourceCommitSha": "6b051e31b",
-          "sourceContentHash": "sha256:32dfc005e4785017",
-          "sourceBodyHash": "sha256:fc834459f5ff6d06",
-          "translatedAt": "2026-09-14T14:50:08+08:00",
+          "sourceCommitSha": "c1e7d4e276",
+          "sourceContentHash": "sha256:b4d65d3b7386f104",
+          "sourceBodyHash": "sha256:3588c948bde865fe",
+          "translatedAt": "2026-12-06T20:37:41.352878+00:00",
           "translationLastCommit": "bfb057c8",
           "translationLastModified": "2026-09-14T18:56:33+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 23841,
+          "bytes": 24579,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+12 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -82158,8 +82156,8 @@
           "sourceContentHash": "sha256:7e65f8502d11caf3",
           "sourceBodyHash": "sha256:a65ee738971af088",
           "translatedAt": "2026-12-06T18:39:31.065781+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "99f922f4",
+          "translationLastModified": "2026-12-07T04:31:44+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 44391,
@@ -84866,18 +84864,18 @@
         "ar": {
           "path": "ar/Society/cognitive-warfare-against-taiwan.md",
           "translatedFrom": "Society/認知作戰.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:0b5ddca64df69aa6",
-          "sourceBodyHash": "sha256:0fcafeba09518f70",
-          "translatedAt": "2026-07-27T01:41:54+08:00",
+          "sourceCommitSha": "84addc798c",
+          "sourceContentHash": "sha256:e88ff1bf14e5b4eb",
+          "sourceBodyHash": "sha256:f4f38273358eca06",
+          "translatedAt": "2026-12-06T20:43:40.751297+00:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
-          "footnoteDefs": 61,
-          "bytes": 73457,
+          "footnoteDefs": 65,
+          "bytes": 92376,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (65→61)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Society/cognitive-warfare-against-taiwan.md",
@@ -128668,12 +128666,12 @@
           "sourceCommitSha": "be13f04522",
           "sourceContentHash": "sha256:b7406ab07a0d09c2",
           "sourceBodyHash": "sha256:5c229e19645654a0",
-          "translatedAt": "2026-12-06T13:51:05+08:00",
+          "translatedAt": "2026-12-06T21:29:10+08:00",
           "translationLastCommit": "ee5e3ccd",
           "translationLastModified": "2026-12-06T15:58:44+08:00",
           "inferred": false,
           "footnoteDefs": 1,
-          "bytes": 17669,
+          "bytes": 17830,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -135344,7 +135342,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/yen-jui-chun.md",
+          "translatedFrom": "People/顏睿軍.md",
+          "sourceCommitSha": "2192aa16cc",
+          "sourceContentHash": "sha256:ba6b4135d8d1a424",
+          "sourceBodyHash": "sha256:314fa76e0cb366cc",
+          "translatedAt": "2026-12-06T21:29:04+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 15153,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -135397,7 +135408,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/yen-jui-chun.md",
+          "translatedFrom": "People/顏睿軍.md",
+          "sourceCommitSha": "2192aa16cc",
+          "sourceContentHash": "sha256:ba6b4135d8d1a424",
+          "sourceBodyHash": "sha256:314fa76e0cb366cc",
+          "translatedAt": "2026-12-06T21:29:24+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 19957,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -137741,20 +137765,18 @@
         "vi": {
           "path": "vi/People/red-shin-minecraft-youtuber.md",
           "translatedFrom": "People/阿神.md",
-          "sourceCommitSha": "2a5b98d9cd",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:5d4d8978fc43c7cd",
           "sourceBodyHash": "sha256:02c4e1b3fececdae",
-          "translatedAt": "2026-11-27T00:58:22.320971+00:00",
+          "translatedAt": "2026-12-06T20:42:45.401463+00:00",
           "translationLastCommit": "ec0e575e",
           "translationLastModified": "2026-11-27T09:20:24+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 40464,
+          "bytes": 40534,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/red-shin-minecraft-youtuber.md",
