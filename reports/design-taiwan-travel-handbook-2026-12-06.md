@@ -5,7 +5,7 @@ session: 2026-12-06-130511-travel-handbook
 pipeline: EVOLVE-PIPELINE Mode 4（THINK → DIVERGE → REPORT，停在 REPORT 等哲宇拍板）
 status: 待哲宇決定，未實作、未寫正式文章
 version: v2（審稿分身 18 條意見處置後定稿，處置表見 §十三）
-research: reports/research/2026-12/travel-handbook/（六份分身研究原檔，commit a8e3c264c3）
+research: reports/research/2026-12/travel-handbook/（六份分身研究原檔，commit b2d4ba9447）
 ---
 
 # 台灣旅遊手冊：研究與撰寫計畫
@@ -341,7 +341,7 @@ B＋D 在第 1、2 條過，第 3 條次佳，第 4 條輸給 A、C。推薦 B�
 
 ## 十三、審稿處置
 
-v1（`6a45fe484f`）交給一位沒有本 session 脈絡的 Sonnet 審稿分身，回 18 條（必改 4、建議 9、小事 5）。處置：
+v1（`09a0748a22`）交給一位沒有本 session 脈絡的 Sonnet 審稿分身，回 18 條（必改 4、建議 9、小事 5）。處置：
 
 | 意見                                           | 處置                                                                                                               |
 | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
