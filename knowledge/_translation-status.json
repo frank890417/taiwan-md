@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T01:14:02+08:00",
-    "zhCommitHead": "21a118ac2e",
+    "lastUpdated": "2026-12-07T01:43:31+08:00",
+    "zhCommitHead": "c17bb976f5",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -60,9 +60,9 @@
       },
       "vi": {
         "total_zh": 1211,
-        "fresh": 1187,
+        "fresh": 1188,
         "stale": 9,
-        "metadata_stale": 8,
+        "metadata_stale": 7,
         "missing": 7,
         "orphan": 0
       },
@@ -92,9 +92,9 @@
       },
       "ar": {
         "total_zh": 1211,
-        "fresh": 1184,
+        "fresh": 1185,
         "stale": 8,
-        "metadata_stale": 13,
+        "metadata_stale": 12,
         "missing": 6,
         "orphan": 0
       },
@@ -44850,20 +44850,18 @@
         "vi": {
           "path": "vi/Art/yeh-ting-hao.md",
           "translatedFrom": "Art/葉廷皓.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "f968b88fb5",
           "sourceContentHash": "sha256:a5453a6f1dbec222",
           "sourceBodyHash": "sha256:8bfc60cfb32ca5a1",
-          "translatedAt": "2026-09-21T13:43:59.375566+00:00",
+          "translatedAt": "2026-12-06T17:14:42.530977+00:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
           "footnoteDefs": 34,
-          "bytes": 70070,
+          "bytes": 75300,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Art/yeh-ting-hao.md",
@@ -74178,20 +74176,18 @@
         "ar": {
           "path": "ar/Society/poisoned-potato-cognitive-warfare-taiwan.md",
           "translatedFrom": "Society/毒馬鈴薯認知作戰.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "2b6d78482c",
           "sourceContentHash": "sha256:6f804a54cc46f969",
           "sourceBodyHash": "sha256:891cffde295deb7f",
-          "translatedAt": "2026-09-24T20:34:32.804264+00:00",
+          "translatedAt": "2026-12-06T17:28:16.124520+00:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
           "footnoteDefs": 58,
-          "bytes": 98239,
+          "bytes": 111151,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Society/poisoned-potato-cognitive-warfare-taiwan.md",
@@ -231704,8 +231700,8 @@
           "sourceContentHash": "sha256:5e5770eef2bf018d",
           "sourceBodyHash": "sha256:ff3076b0f7411892",
           "translatedAt": "2026-12-06T15:38:22.477494+00:00",
-          "translationLastCommit": "9268d1ae",
-          "translationLastModified": "2026-09-19T10:45:13+08:00",
+          "translationLastCommit": "c17bb976",
+          "translationLastModified": "2026-12-07T01:14:02+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 78476,
