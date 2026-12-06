@@ -1,14 +1,15 @@
 ---
-title: 'Industria de semiconductores: 50 años de revolución material, desde la transferencia tecnológica de RCA hasta el nitruro de galio y el empaquetado cuántico'
-description: 'La "montaña sagrada protectora" de Taiwán domina los procesos avanzados globales gracias a la fabricación por encargo, pero el nitruro de galio en los cargadores rápidos, el CoWoS bajo los chips de IA y los refrigeradores de dilución sobre los qubits: el próximo campo de batalla de 50 años de la ciencia de materiales apenas se está desplegando.'
+title: 'Industria de semiconductores: de la transferencia tecnológica de RCA al nitruro de galio y el encapsulado cuántico, 50 años de revolución de materiales'
+description: 'En 1973, el ITRI gastó 4,5 millones de dólares estadounidenses para comprar tecnología de circuitos integrados a la estadounidense RCA, envió a 19 ingenieros a EE. UU. para recibir formación; esa matrícula se convirtió en la primera piedra del reino de semiconductores de Taiwán. En 1987, Morris Chang fundó TSMC, inauguró el inédito modelo de fundición pura; cuarenta años después, la producción en masa de 2 nm en Kaohsiung lidera a nivel mundial, el nitruro de galio reduce el tamaño de tu cargador rápido, el encapsulado CoWoS respalda los chips de IA de NVIDIA, el próximo campo de batalla ya se extiende a los chips cuánticos y la ciencia de materiales, pero Taiwán aún no ha asegurado su posición como fundición en la era cuántica.'
 date: 2026-03-17
 category: 'Technology'
 tags:
   [
     'semiconductores',
     'TSMC',
+    'TSMC',
     'nitruro de galio',
-    'empaquetado 3D',
+    'encapsulado 3D',
     'CoWoS',
     'computadora cuántica',
     'proceso avanzado',
@@ -36,10 +37,10 @@ sporeLinks:
     date: '2026-05-25'
     url: 'https://x.com/taiwandotmd/status/2058735515021783190'
 translatedFrom: 'Technology/半導體產業.md'
-sourceCommitSha: '8b1c9d0b01'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:53204fc8cdcc05a0'
 sourceBodyHash: 'sha256:308aaeecf6d9f871'
-translatedAt: '2026-12-02T20:33:19.959657+00:00'
+translatedAt: '2026-12-06T10:03:30.856813+00:00'
 ---
 
 # Industria de semiconductores: 50 años de revolución material, desde la transferencia tecnológica de RCA hasta el nitruro de galio y el empaquetado cuántico

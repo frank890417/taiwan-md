@@ -1,21 +1,21 @@
 ---
-title: 'Wu Ming-yi: Escribiendo de nuevo la Taiwán desaparecida a través de ojos compuestos'
-description: 'El hijo menor de una zapatería que creció entre los soportales y puentes peatonales del Centro Comercial Chung Hua, comenzó su escritura sobre la naturaleza a los 29 años con "Crónicas de mariposas perdidas" y actualmente es profesor en el Departamento de Letras Chinas de la Universidad Dong Hwa. Él integra insectos, bicicletas, centros comerciales desaparecidos y la isla de basura del Pacífico bajo un mismo par de ojos compuestos: su obra de 2011, "El mago del puente peatonal", trajo de vuelta al papel el ya demolido Centro Comercial Chung Hua; además, la traducción al inglés de "El robo de la bicicleta", publicada en 2015, fue preseleccionada para el International Booker Prize en 2018, convirtiéndolo en el primer escritor taiwanés en entrar en la lista larga de dicho premio.'
+title: 'Wu Ming-yi: con ojos compuestos recupera por escrito el Taiwán desaparecido'
+description: 'El hijo menor de la zapatería del centro comercial Zhonghua, a los 29 años emprendió la escritura naturalista con «El registro de las mariposas perdidas», dándose un plazo: si no lograba resultados, lo dejaría. Ahora es profesor del Departamento de Literatura China de la Universidad Nacional Dong Hwa, y escribe insectos, bicicletas, el centro comercial ya demolido y la isla de basura del Pacífico en el mismo par de ojos compuestos. «El mago de la pasarela» hizo que el centro comercial volviera al papel, y la traducción al inglés de «La bicicleta robada» entró en la lista larga del Premio Booker Internacional en 2018, siendo el primer escritor taiwanés en lograrlo.'
 date: 2026-07-28
 category: 'People'
 tags:
   [
     'Wu Ming-yi',
     'Literatura taiwanesa',
-    'Escritura sobre la naturaleza',
-    'Hombre de ojos compuestos',
-    'El robo de la bicicleta',
-    'El mago del puente peatonal',
-    'Centro Comercial Chung Hua',
-    'International Booker Prize',
-    'Shidailun',
+    'Escritura naturalista',
+    'Persona de ojos compuestos',
+    'La bicicleta robada',
+    'El mago de la pasarela',
+    'Centro comercial Zhonghua',
+    'Premio Booker Internacional',
+    'Shidaidun',
     'Hualien',
-    'Universidad Dong Hwa',
+    'Universidad Nacional Dong Hwa',
     'Literatura ecológica',
   ]
 subcategory: '文學與創作'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: 'd0a3d68bdb'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-12-02T20:39:21.813866+00:00'
+translatedAt: '2026-12-06T10:04:48.666949+00:00'
 ---
 
 # Wu Ming-yi: Escribir de nuevo la Taiwán desaparecida con ojos compuestos
