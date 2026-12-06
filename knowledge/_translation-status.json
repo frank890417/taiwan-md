@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T13:17:46+08:00",
-    "zhCommitHead": "0aad0129d7",
+    "lastUpdated": "2026-12-06T13:22:58+08:00",
+    "zhCommitHead": "7d337e709e",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1211,
-        "fresh": 1179,
-        "stale": 6,
+        "fresh": 1180,
+        "stale": 5,
         "metadata_stale": 22,
         "missing": 4,
         "orphan": 0
@@ -84,9 +84,9 @@
       },
       "hi": {
         "total_zh": 1211,
-        "fresh": 1156,
+        "fresh": 1157,
         "stale": 21,
-        "metadata_stale": 26,
+        "metadata_stale": 25,
         "missing": 8,
         "orphan": 0
       },
@@ -100,9 +100,9 @@
       },
       "ru": {
         "total_zh": 1211,
-        "fresh": 1186,
+        "fresh": 1187,
         "stale": 3,
-        "metadata_stale": 18,
+        "metadata_stale": 17,
         "missing": 4,
         "orphan": 0
       },
@@ -21440,8 +21440,8 @@
           "sourceContentHash": "sha256:dab1935994996805",
           "sourceBodyHash": "sha256:3177611dae174f79",
           "translatedAt": "2026-12-06T04:54:46.869769+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7d337e70",
+          "translationLastModified": "2026-12-06T13:17:46+08:00",
           "inferred": false,
           "footnoteDefs": 44,
           "bytes": 99039,
@@ -75656,11 +75656,11 @@
           "sourceContentHash": "sha256:aab8147d38e7da5e",
           "sourceBodyHash": "sha256:72dccf40750266ac",
           "translatedAt": "2026-12-06T03:46:47.188923+00:00",
-          "translationLastCommit": "58fdf308",
-          "translationLastModified": "2026-11-21T00:47:36+08:00",
+          "translationLastCommit": "7d337e70",
+          "translationLastModified": "2026-12-06T13:17:46+08:00",
           "inferred": false,
           "footnoteDefs": 27,
-          "bytes": 121835,
+          "bytes": 121837,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "hash-match-sha-lost"
@@ -108267,20 +108267,18 @@
         "hi": {
           "path": "hi/People/lin-liang-childrens-literature.md",
           "translatedFrom": "People/林良.md",
-          "sourceCommitSha": "20dcddf339",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:ff949a14cc54475a",
           "sourceBodyHash": "sha256:99fcaed64626278d",
-          "translatedAt": "2026-11-25T07:14:20.515784+00:00",
+          "translatedAt": "2026-12-06T05:19:24.057265+00:00",
           "translationLastCommit": "a8e78df1",
           "translationLastModified": "2026-11-25T16:46:18+08:00",
           "inferred": false,
           "footnoteDefs": 37,
-          "bytes": 67576,
+          "bytes": 67349,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/lin-liang-childrens-literature.md",
@@ -109934,12 +109932,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-11-19T15:31:19.283389+00:00",
+          "translatedAt": "2026-12-06T08:20:28+08:00",
           "translationLastCommit": "af3a30e7",
           "translationLastModified": "2026-11-20T00:50:58+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 31167,
+          "bytes": 32089,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -199545,20 +199543,18 @@
         "en": {
           "path": "en/History/lin-shuang-wen-rebellion.md",
           "translatedFrom": "History/林爽文事件.md",
-          "sourceCommitSha": "ef8369eef5",
-          "sourceContentHash": "sha256:8769d861b656bda2",
-          "sourceBodyHash": "sha256:e4ff63840e8f7331",
-          "translatedAt": "2026-11-19T23:44:07+08:00",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:f71ad61008d61c9c",
+          "sourceBodyHash": "sha256:c6270640e6c62260",
+          "translatedAt": "2026-12-06T05:21:55.361011+00:00",
           "translationLastCommit": "5867793a",
           "translationLastModified": "2026-11-20T03:37:08+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 19599,
+          "bytes": 19745,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+11 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/lin-shuang-wen-rebellion.md",
@@ -232240,20 +232236,18 @@
         "ru": {
           "path": "ru/Culture/taiwan-iron-window-grilles.md",
           "translatedFrom": "Culture/鐵窗花.md",
-          "sourceCommitSha": "28abca0209",
-          "sourceContentHash": "sha256:def335d4114c8b87",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:aba76ea5609c1379",
           "sourceBodyHash": "sha256:fc143e859b0c1c51",
-          "translatedAt": "2026-11-29T00:29:08.399654+00:00",
+          "translatedAt": "2026-12-06T05:19:58.198628+00:00",
           "translationLastCommit": "f98f4bd1",
           "translationLastModified": "2026-11-29T08:31:43+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 34140,
+          "bytes": 34401,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Culture/taiwan-iron-window-grilles.md",

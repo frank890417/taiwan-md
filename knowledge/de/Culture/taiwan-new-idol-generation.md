@@ -1,20 +1,20 @@
 ---
-title: 'Taiwanische Idol-Generationen: Der Kampf ums Überleben nach dem Durchbruch'
-description: 'Im Jahr 2020 investierte jemand 130 Millionen NTD, um in Taiwan Idole zu erschaffen; die anfängliche Hype-Phase der Gewinnergruppen begann jedoch rapide abzufallen. Die größte Herausforderung der taiwanesischen Idolindustrie war und ist das „Leben nach dem Debüt“.'
+title: 'Taiwans neue Idol-Generation'
+description: 'Nach dem Debüt von S.H.E im Jahr 2001 gab es in Taiwan ganze neunzehn Jahre lang keine vergleichbare Idol-Gruppe mehr. Im Jahr 2020 investierte Produzent Ren-Hsiung Chan 130 Millionen New Taiwan Dollar in die Ausstrahlung von »Diamond Girl DD52«, 104 Mädchen traten auf der Casting-Bühne an. In den folgenden sechs Jahren gewannen fünf Sendungen vier Golden Bell Awards, und mehr als fünfzig Idols debütierten. Doch die Social-Media-Reichweite der DD52-Siegergruppe G.O.F war unter den drei Debütgruppen am geringsten, und die Popularität der sieben Boygroups von »Atom Boyz« brach ein Jahr nach ihrem Debüt »klippenartig« ein. Taiwan hat keine regelmäßigen Musikshows, sodass Idols nach ihrem Debüt kaum noch feste Bühnen haben.'
 date: 2026-04-23
 category: 'Culture'
 tags:
   [
     'Idol',
-    'Casting',
+    'Casting-Show',
     'DD52',
-    'Atom Boys',
+    'Atom Boyz',
     'Future Girls',
-    'Cosmic Angels',
+    'Cosmic Cheerleaders',
     'K-Pop',
-    'Taiwan Popmusik',
-    'Idolkultur',
-    'Chien Jen-hsiung',
+    'Taiwanesische Popmusik',
+    'Idol-Kultur',
+    'Ren-Hsiung Chan',
   ]
 subcategory: '流行文化'
 author: 'Taiwan.md'
@@ -25,10 +25,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣新偶像世代.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:8258a0ced6980600'
 sourceBodyHash: 'sha256:3dda77b7510dd761'
-translatedAt: '2026-09-15T19:45:39+08:00'
+translatedAt: '2026-12-06T03:52:05.082111+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Nach der Debütserie S.H.E im Jahr 2001 gab es in Taiwan fast neunzehn Jahre lang keine erfolgreiche Idolgruppe. Im Jahr 2020 investierte Produzent Chien Jen-hsiung (詹仁雄) 130 Millionen NTD für die Casting-Show _Diamond Generation DD52_ (菱格世代), um die taiwanesische Idolindustrie neu zu beleben. In den folgenden sechs Jahren gab es fünf Shows – DD52, Atom Boys (原子少年), Future Girls (未來少女), Atom Boys 2 und Cosmic Angels (宇宙啦啦隊) –, vier Golden Bell Awards, über fünfzig Debüt-Idole und mehr als zehn Gruppen. Doch die Popularität der Siegergruppen schien oft geringer zu sein als die der Zweitplatzierten; sieben männliche Gruppen erlebten nach einem Jahr ihr „abruptes Abfallen“ an Beliebtheit – das Dilemma, leicht entstehen, schwer bestehen, wurde zum tiefsten strukturellen Problem der taiwanesischen Idolindustrie.
