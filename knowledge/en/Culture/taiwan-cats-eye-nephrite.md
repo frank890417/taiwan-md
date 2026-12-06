@@ -1,16 +1,16 @@
 ---
-title: "Taiwan Chatoyancy: How a Ray of Light Moved from Hualien's Ore Veins into Local Memory"
-description: 'Taiwan chatoyancy refers to the material exhibiting chatoyancy in nephrite from the Fengtian area of Hualien, Taiwan. The bright band results from the combination of parallel fibers and curved grinding, which also traces a history involving asbestos mining, worker transport, household processing, jade carving techniques, and preservation by local museums. Starting from a moving light, this article distinguishes between minerals and chatoyancy effects before returning to how a mine becomes local memory.'
+title: "Taiwan Cat's Eye: How a Ray of Light Travels from Hualien's Ore Veins into Local Memory"
+description: "Taiwan Cat's Eye is not a Taiwanese alias for chrysoberyl cat's eye, but rather a visual variety of Taiwan nephrite from the Fengtian area of Hualien that exhibits the cat's eye effect: parallel fibers inside the stone, when cut en cabochon with the correct orientation, produce a single bright band that moves with the light. From the 1930s when it was treated as waste rock alongside asbestos mines, to its rediscovery in 1956, the mining peak in 1975, and then miners carrying stones down the mountains and the sound of jade grinding in homes that doubled as factories — behind a single ray of light lies the labor of an entire mine and local memory."
 date: 2026-08-22
 category: 'Culture'
 tags:
   [
-    'Taiwan Chatoyancy',
-    'Taiwanese Jade',
+    "Taiwan Cat's Eye",
+    'Taiwan Jade',
     "Cat's Eye Nephrite",
     'Fengtian Jade',
     'Hualien',
-    'Mineralogy',
+    'Mineral',
     'Jade Carving',
   ]
 subcategory: '工藝與美學'
@@ -25,17 +25,17 @@ rationale:
   where_it_hedges: '礦床大多枯竭、形成條件與史前交流均依具體來源頁的敘述保守表達。1975 年期刊只核對官方書目，未引用未開放的全文結論。'
   whos_pushing_back: '可能質疑地方玉產業過度浪漫化、貓眼效應不等於礦物名稱，以及官方展覽圖片權利未明的讀者。'
 image: '/article-images/culture/hualien-jade-landscape-2011.webp'
-imageAlt: 'Mountain landscape of Hualien County where the Taiwanese nephrite ore veins are located'
+imageAlt: 'Mountain landscape of Hualien County, the area where Taiwan nephrite veins are located'
 imageCredit: 'Ken Marshall / Wikimedia Commons'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Landscape_in_Hualien_County_Taiwan.jpg'
 readingTime: 20
 curation: 'incubating'
 translatedFrom: 'Culture/貓眼石.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:51233924254f4114'
 sourceBodyHash: 'sha256:3a79800811848f46'
-translatedAt: '2026-09-22T08:09:26+08:00'
+translatedAt: '2026-12-06T03:52:20.800611+00:00'
 ---
 
 # Taiwan Chatoyancy: How a Ray of Light Moved from Hualien's Ore Veins into Local Memory

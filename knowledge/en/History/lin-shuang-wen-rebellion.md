@@ -14,10 +14,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/林爽文事件.md'
-sourceCommitSha: 'ef8369eef5'
-sourceContentHash: 'sha256:8769d861b656bda2'
-sourceBodyHash: 'sha256:e4ff63840e8f7331'
-translatedAt: '2026-11-19T23:44:07+08:00'
+sourceCommitSha: 'cc8c43d5f9'
+sourceContentHash: 'sha256:f71ad61008d61c9c'
+sourceBodyHash: 'sha256:c6270640e6c62260'
+translatedAt: '2026-12-06T05:21:55.361011+00:00'
 ---
 
 > **30-Second Overview:** In late 1786, a local conflict in Daliqi, Changhua, escalated into one of the largest civil rebellions during the Qing period in Taiwan. The actions of figures such as Lin Shuangwen, Zhuang Datian, and Jin Niang forced the Qing court to mobilize troops across provinces and subsequently restructured policies regarding ferry ports, _tunding_ (militia), and city fortifications. Rather than treating this merely as "the Qing army suppressing a rebellion," this article investigates how a war fundamentally changed the empire's method of governing Taiwan.
@@ -39,18 +39,20 @@ One must not simplify the _Tiandihui_ as a suddenly appearing rebel organization
 
 In the eleventh month of the 51st year of Qianlong's reign, Lin Shuangwen raised his flag against the officials. In early 1787, the insurgents captured Changhua and killed the Taiwan Prefect, Sun Jingsuì. Responders in the north then moved into Zhùqiè (modern-daylukang), while in the south, Zhuang Datian gathered followers, creating a separate front of warfare around the Fengshan area. Historical exhibitions by the National Taiwan Literature Center link these sieges and responses together, showing that the event was not a single village riot, but a rapidly interconnected regional war. [^1]
 
-## Why One City Held Out for So Long
+## Why Did a City Hold Out for So Long
 
-Lin Shuangwen's forces conducted a long siege of Zhuluo City. English reports indicate that after Zhuluo fell, it was besieged again for about six months; the reinforcements sent by the Qing court made limited progress and were forced into a defensive posture. This detail is important because it shows that the war did not end immediately upon the arrival of Qing troops in Taiwan; rather, local cities, food supplies, reinforcements, and terrain collectively determined the course of battle. [^3]
+Lin Shuangwen's forces laid siege to Zhuluo City for an extended period. English-language reports note that after Zhuluo fell, it was besieged for about six more months, and the relief forces dispatched by the Qing court made limited progress at one point, forced to shift to defense. This detail matters because it shows the war did not end the moment Qing troops arrived in Taiwan; rather, the outcome was shaped by local cities, grain supplies, reinforcements, and terrain together. [^3]
 
-![Relief of Zhuluo in "Maps of the Pacification of Taiwan," depicting the battlefield where Qing troops broke the siege and the city's topography. Image is a public domain file from Wikimedia Commons, used directly via hotlink. [^10]](https://commons.wikimedia.org/wiki/Special:FilePath/1787_to_1788_Lifting_the_Siege_at_Zhuluo.jpg)
+![《平定臺灣戰圖》中的諸羅解圍圖，描繪清軍突破圍城的戰場與城池地形。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wiki/Special:FilePath/1787_to_1788_Lifting_the_Siege_at_Zhuluo.jpg)
 
-Zhuluo was later renamed Chiayi, which is usually recorded as a result of the Qianlong Emperor rewarding the residents for defending the city. While this place name is still in use today, it leaves behind another question: when a city receives a new name because it assisted the authorities in defense, how are the survival choices of local residents rewritten into an imperial narrative of loyalty and righteousness? [^4]
+_Image source: Wikimedia Commons, public domain. [^10]_
 
-The Qing court dispatched naval and land admirals and governors to oversee the troops across the sea, yet they still could not end the fighting quickly. It was not until Fu Kang'an led elite troops mobilized from other provinces to Taiwan that the situation gradually reversed. Because different sources record troop compositions and numbers inconsistently, this article does not treat a single figure as the sole answer, but confirms the fact pointed to by all sources: the Qing court had to deploy cross-provincial military force and spend over a year to regain control of Taiwan. [^3] [^5]
+Zhuluo was later renamed Chiayi, commonly recorded as the result of the Qianlong Emperor rewarding the city's residents for defending it. This place name remains in use today, yet it also leaves another question: when a city gains a new name for assisting the authorities in its defense, how are the local residents' survival choices rewritten into an imperial story of loyalty? [^4]
+
+The Qing court successively dispatched naval and land admirals and governors to cross the sea and command troops, yet still could not swiftly end the conflict. Only when Fuk'anggan led elite troops assembled from multiple provinces to Taiwan did the situation gradually turn. Different sources give inconsistent accounts of troop organization and numbers, so this article does not treat any single figure as the definitive answer, only confirming the fact that all sources point to: the Qing court had to mobilize cross-provincial military strength and spend more than a year to regain control of Taiwan. [^3] [^5]
 
 > **📝 Curator's Note**
-> The significance of Zhuluo lies not just in "holding out." It showed the empire that Taiwan's cities, ports, and local societies must be governed together; one cannot rely solely on a written ban. Subsequent policies regarding ports, militia, and city defenses were the results of this city pushing the weight of local society back in front of the empire.
+> Zhuluo's significance lies not only in that it "held out." It made the empire see that Taiwan's cities, ports, and local society had to be governed together, not by a single prohibition order alone. The later port, tuntian (military-agricultural colonies), and city defense policies were all the result of this city pushing the weight of local society back before the empire.
 
 ## The Archives Contain More Than Just Lin Shuangwen
 
@@ -62,20 +64,24 @@ Jin Niang's story also reminds us that archives are not synonymous with transpar
 
 Research published by the Institute of Taiwan History at Academia Sinica discusses how the Qing court produced war imagery in "Maps of the Pacification of Taiwan." The study points out that these images were not merely battlefield records; they were produced under the orders of the Qianlong Emperor to propagandize the military achievements of the Qing court. The indigenous people, cities, and terrain depicted in the frames are all viewed through the lens of imperial victory. [^7]
 
-## How One Map Turns War into Victory
+## How a Painting Turns War into Victory
 
-!["Maps of the Pacification of Taiwan (VII): Capture of the Rebel Chief Lin Shuangwen," 1793, painted by Yao Wen-han et al., National Taiwan Art Museum collection. Image is a public domain file from Wikimedia Commons, used directly via hotlink. [^12]](https://commons.wikimedia.org/wiki/Special:FilePath/Capture_of_the_rebel_chief_Lin_Shuangwen.jpg)
+![《平定臺灣戰圖（七）生擒逆首林爽文》，1793 年，姚文瀚等繪，國立臺灣美術館藏。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wiki/Special:FilePath/Capture_of_the_rebel_chief_Lin_Shuangwen.jpg)
 
-![Battle map of Fangliao in "Maps of the Pacification of Taiwan," arranging mountains, forts, and armies within a single field of vision. Image is a public domain file from Wikimedia Commons, used directly via hotlink. [^11]](https://commons.wikimedia.org/wiki/Special:FilePath/1787_Battle_at_Fangliao.jpg)
+_Image source: Wikimedia Commons, public domain.[^12]_
 
-According to descriptions provided by the National Taiwan Art Museum via Google Arts & Culture, the _Maps of the Pacification of Taiwan_ were originally sketched by Fu Kang'an under imperial orders, then redrawn by court painters into twelve battle maps, completed in 1793, and presented for imperial inspection. This set of images arranges battlefield geography, architecture, flora, people, and military dynamics within a single field of vision, transforming the war into evidence of victory for the Emperor to observe. [^8]
+![《平定臺灣戰圖》中的枋寮戰圖，畫面把山地、城寨與軍隊安排在同一個視野裡。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wiki/Special:FilePath/1787_Battle_at_Fangliao.jpg)
 
-The captured Lin Shuangwen is not the only protagonist in the image. The larger scene consists of mountain ranges, ambushes, horses, flags, and the government troops surrounding him. This composition places individual failure within a narrative of restored imperial order, making the "capture" the punctuation mark for the entire war. However, the more complete the image, the more one must ask what it does _not_ draw: the burned houses, the starving citizens, the followers forced into participation, and those dead who left no names. [^7] [^8]
+_Image source: Wikimedia Commons, public domain.[^11]_
 
-The "Traces of the Lin Shuangwen Incident" preserved in the National Digital Memory Bank describes the event as a widespread and large-scale anti-government incident in Taiwan during the Qianlong era, noting that the excessive crackdown by local officials was one factor in its escalation. While such local cultural materials can supplement memories outside the battlefield, terms like "revolution" or "anti-Qing" should be cross-referenced with Palace Museum, academic, and museum data rather than being taken as the sole explanation. [^9]
+According to the artwork description provided by the National Taiwan Museum of Fine Arts via Google Arts & Culture, the _Maps of the Pacification of Taiwan_ were originally drafted by Fuk'anggan on the emperor's orders, then handed to court painters to be redrawn into twelve battle paintings, completed in 1793 and presented for imperial review. This series of images arranges battlefield geography, architecture, flora, figures, and troop movements in a single view, also transforming the war into visible evidence of victory for the emperor.[^8]
+
+The captured Lin Shuangwen in the painting is not the sole protagonist. The larger scene consists of mountain terrain, ambush troops, horses, banners, and the government soldiers surrounding him. This composition places individual failure within the narrative of restored imperial order, making the "capture" the period at the end of the entire war. Yet the more complete the image, the more one must ask what it does not depict: burned houses, food-deprived city residents, coerced sect members, and those dead who left no names.[^7] [^8]
+
+The National Digital Memory Bank's preserved "Discussion of the Lin Shuangwen Incident Sites" describes the event as a large-scale, wide-impact anti-government incident in Taiwan during the Qianlong era, also noting that excessive investigation by local officials was one factor in the escalation. Such local cultural materials can supplement memories beyond the battlefield, but terms like "revolution" or "anti-Qing" within them should still be cross-referenced with National Palace Museum materials, academic papers, and museum data, and cannot be taken as the sole explanation.[^9]
 
 > **📝 Curator's Note**
-> What an empire leaves behind most often is how it describes its victory. When reading Taiwan's history, one must also shift their gaze to the people at the edges of the victory maps. The battle maps fill the terrain and troop numbers densely, but they do not leave equally clear spaces for burned houses, starving citizens, or nameless dead.
+> What empires leave behind the most is often how they describe victory. When reading Taiwan history, one must also shift one's gaze to the people at the edges of the victory painting. The battle maps fill the frame with terrain and troop strength, yet leave no equally clear place for burned houses, food-deprived city residents, and the nameless dead.
 
 ## After the Event, Taiwan Was Reorganized
 
@@ -95,7 +101,9 @@ Therefore, the importance of the Lin Shuangwen Rebellion lies not just in it bei
 
 ## Further Reading
 
-For further reading, consult the archival research of the National Palace Museum, the Institute of Taiwan History at Academia Sinica's visual analysis of the "Maps of the Pacification of Taiwan," and the Qing-era thematic exhibitions by the National Taiwan Literature Center. These three entry points provide different methods of studying history through archives, imagery, and literature.
+One may further consult the National Palace Museum's archival research, the Institute of Taiwan History, Academia Sinica's image analysis of the _Maps of the Pacification of Taiwan_, and the National Taiwan Literature Center's Qing-period thematic exhibition. These three entry points provide different approaches to reading history from archives, images, and literary displays.
+
+- [Lin Shuangwen](/people/林爽文) — Central figure of the incident
 
 ## References
 

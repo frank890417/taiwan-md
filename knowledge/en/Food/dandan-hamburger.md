@@ -1,14 +1,14 @@
 ---
-title: 'Dan Dan Burger: A Bowl of Mian Xian Geng and a Fast-Food Brand That Never Went North'
-description: 'Founded in 1984 in the Qianjin District of Kaohsiung, Dan Dan Burger places burgers, fried chicken, fries, mian xian geng, and lean pork porridge on the same menu. The brand’s long-term concentration in Kaohsiung, Tainan, and Pingtung means that its “southern-only” status has become the primary lens through which readers understand it. Public records explain its origins and menu, but no single official answer exists for why it never expanded north.'
+title: 'Dandan Burger: A Bowl of Oyster Vermicelli, and a Fast-Food Brand That Never Went North'
+description: 'In 1984, Dandan Burger opened its first store on Qixian 2nd Road in Kaohsiung''s Qianjin District, the same year McDonald''s entered Taiwan. For forty years its menu has featured hamburgers, fried chicken, and french fries alongside oyster vermicelli, lean meat congee, and rice cakes, with locations long concentrated in Kaohsiung, Tainan, and Pingtung. The counts of 38 stores in 2008 and 43 stores in early 2019 each have their dates, yet "why not expand north" still has no official answer. Here we clearly document the verifiable addresses, menu items, and years, while leaving the unfindable answers where they are.'
 date: 2026-08-22
 category: 'Food'
 tags:
   [
-    'Dan Dan Burger',
+    'Dandan Burger',
     'Kaohsiung',
     'Southern Fast Food',
-    'Mian Xian Geng',
+    'Oyster Vermicelli',
     'Taiwanese Snacks',
   ]
 subcategory: '經典小吃'
@@ -29,10 +29,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Sunset_over_the_city_centre_of_Kaohsiung,_Taiwan.jpg'
 translatedFrom: 'Food/丹丹漢堡.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:74f73b542d15e4ba'
 sourceBodyHash: 'sha256:c5e18daca97dc004'
-translatedAt: '2026-09-09T21:26:51+08:00'
+translatedAt: '2026-12-06T04:34:29.337012+00:00'
 ---
 
 # Dan Dan Burger: A Bowl of Mian Xian Geng and a Fast-Food Brand That Never Went North
