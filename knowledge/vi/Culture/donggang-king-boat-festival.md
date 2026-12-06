@@ -1,15 +1,15 @@
 ---
-title: 'Lễ hội Đón Vua Bình An ở Đông Harbour: Một con thuyền không lặn biển, mang theo ký ức của địa phương'
-description: 'Lễ hội Đón Vua Bình An ở Đông Harbour không chỉ là một lễ hội đốt thuyền vua, mà còn sử dụng thuyền vua, xe cẩm, hành trình, lễ lễ thuyền vua và lễ tưỏng về vua để bảo tồn ký ức biển, trật tự niềm tin, kỹ thuật thủ công và sự hỗ trợ cộng đồng của vùng bến cảng Phòng Tây. Bài viết đi sâu từ thuyền vua, tiêu đề bảy góc, khoa học ba năm và bảo tồn di sản văn hóa để hiểu cách các phong tục này được duy trì trong thời hiện đại.'
+title: 'Lễ hội Đón Vương bình an tại Đông Cảng: Một con thuyền không hạ thủy, làm thế nào để chở đi ký ức địa phương'
+description: 'Cứ ba năm một kỳ, Đông Cảng, Bình Đông lại tổ chức các nghi lễ kéo dài tám ngày bảy đêm để đón tiếp Vương gia thay trời tuần du, và cuối cùng là đưa con thuyền Vương thuyền được chế tác tỉ mỉ lên ngọn lửa bên bờ biển. Nghi lễ dân gian quan trọng cấp quốc gia này không chỉ đơn thuần là đốt thuyền Vương: từ việc đóng thuyền, thỉnh Vương, rước kiệu, pháp hội thuyền Vương cho đến nghi thức tiễn Vương bắt đầu từ một năm trước đó; sự phân công lao động giữa các đội kiệu Thất Giác Đầu, những người thợ đóng thuyền và các hộ gia đình đã tạo nên một hệ thống hoàn chỉnh. Người dân Đông Cảng dùng khái niệm "kỳ nào" để đánh dấu hôn nhân và sự ra đời, cho thấy lễ hội đã trở thành cuốn lịch chung của địa phương. Từ hình ảnh thuyền Vương, Thất Giác Đầu đến việc bảo tồn di sản văn hóa, chúng ta có thể hiểu được cách thức nghi lễ dân gian này tiếp nối trong thời đại ngày nay.'
 date: 2026-08-18
 category: 'Culture'
 tags:
   [
-    'Phong tục',
+    'Dân gian',
     'Di sản văn hóa phi vật thể',
-    'Tín ngưỡng vua',
-    'Đông Harbour',
-    'Phòng Tây',
+    'Tín ngưỡng Vương gia',
+    'Đông Cảng',
+    'Bình Đông',
     'Văn hóa biển',
     'Xã hội địa phương',
   ]
@@ -21,10 +21,10 @@ lastVerified: 2026-08-18
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Culture/東港迎王船.md'
-sourceCommitSha: '3f9e184dc'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:d56573864b826475'
 sourceBodyHash: 'sha256:1750eec6a44e0473'
-translatedAt: '2026-09-25T16:58:24+08:00'
+translatedAt: '2026-12-06T21:07:49.699394+00:00'
 ---
 
 # Lễ hội Đón Vua Bình An ở Đông Harbour

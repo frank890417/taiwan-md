@@ -1,6 +1,6 @@
 ---
-title: 'A Thần: Sau 11 năm cập nhật hàng ngày, tại sao sau tuyên bố "ngừng cập nhật vĩnh viễn" vẫn có video mới'
-description: 'Một nhà sáng tạo nội dung trò chơi đã xây dựng kênh hơn mười năm và tự nhận rằng chưa từng gián đoạn việc đăng video hàng ngày trong suốt 11 năm. Năm 2021, anh ngừng cập nhật hàng ngày, từ bỏ công việc chính trên YouTube để chuyển sang chế độ đăng tải tùy hứng; đến năm 2023, anh lại tuyên bố dừng cập nhật vĩnh viễn kênh chính, chỉ giữ lại livestream và chương trình Gào Thần Mã do anh cùng Kazuma sản xuất. Ba năm sau, kênh chính bất ngờ xuất hiện video dài hợp tác về Minecraft, trong khi phần giới thiệu kênh vẫn viết rằng "nghỉ hưu rồi tôi thích thì quay". Điều duy nhất bị rút lại ở hai chữ nghỉ hưu chính là lịch phát sóng cố định mà khán giả từng nắm giữ.'
+title: 'A Thần: Sau 11 năm cập nhật hàng ngày, tại sao vẫn có video mới dù đã tuyên bố "ngừng hoạt động vĩnh viễn"'
+description: 'Tự sự của một nhà sáng tạo nội dung trò chơi người Đài Loan, người chưa từng gián đoạn việc đăng video hàng ngày trong suốt 11 năm. Thành lập kênh vào năm 2009, ngừng cập nhật hàng ngày vào năm 2021 và từ bỏ công việc chính trên YouTube để chuyển sang chế độ đăng tải tùy hứng. Năm 2023, anh tuyên bố kênh chính sẽ ngừng cập nhật vĩnh viễn kể từ ngày 15 tháng 10, chỉ giữ lại các buổi livestream và chương trình "Gao Shen Ma" hợp tác cùng Kazemada. Ba năm sau, kênh chính bất ngờ xuất hiện video dài hợp tác về Minecraft, phần giới thiệu kênh vẫn ghi: "Nghỉ hưu rồi, tôi thấy sướng mới quay phim". Thứ mà anh rút lại khi nghỉ hưu không phải là việc sáng tạo, mà là lịch trình ra tập mới cố định mà khán giả từng nắm giữ.'
 date: 2026-07-15
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'A Thần',
     'YouTuber',
     'Minecraft',
-    'Gào Thần Mã',
+    'Gao Shen Ma',
     'Văn hóa mạng Đài Loan',
     'Lao động của nhà sáng tạo',
   ]
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/阿神.md'
-sourceCommitSha: '2a5b98d9cd'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:5d4d8978fc43c7cd'
 sourceBodyHash: 'sha256:02c4e1b3fececdae'
-translatedAt: '2026-11-27T00:58:22.320971+00:00'
+translatedAt: '2026-12-06T20:42:45.401463+00:00'
 ---
 
 > **Tổng quan 30 giây:** Vào ngày 15 tháng 7 năm 2026, kênh chính thức của Á Thần hiển thị 3,31 triệu người theo dõi, 5.622 video; video hợp tác Minecraft mới nhất mới lên sóng một ngày, nhưng phần mô tả vẫn viết "Tôi thích về hưu nên mới quay video". Anh tự thuật rằng trong mười một năm đã đăng tải hàng ngày, năm 2021 bỏ công việc chính thức trên YouTube, năm 2023 lại công bố kênh chính ngưng phát hành video tại thời điểm đó, nhưng giữ lại các phiên trực tiếp và "Gáo Thần Mã" được sản xuất chung với Mã Thiên. Ba trạng thái cộng lại, ý nghĩa của "về hưu" mới hiểu rõ: đăng tải hàng ngày không còn là lời hứa công khai, sáng tạo cũng không kết thúc vĩnh viễn.
