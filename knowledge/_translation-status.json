@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T19:43:05+08:00",
-    "zhCommitHead": "67928e8dec",
+    "lastUpdated": "2026-12-06T20:50:02+08:00",
+    "zhCommitHead": "6daa27108b",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -52,9 +52,9 @@
       },
       "fr": {
         "total_zh": 1211,
-        "fresh": 1193,
+        "fresh": 1194,
         "stale": 5,
-        "metadata_stale": 11,
+        "metadata_stale": 10,
         "missing": 2,
         "orphan": 0
       },
@@ -117253,20 +117253,18 @@
         "fr": {
           "path": "fr/People/yang-dechang.md",
           "translatedFrom": "People/楊德昌.md",
-          "sourceCommitSha": "3a631dabd5",
+          "sourceCommitSha": "14d15e8c3d",
           "sourceContentHash": "sha256:c2aa8f15ab2b1700",
           "sourceBodyHash": "sha256:7119ad62eb825546",
-          "translatedAt": "2026-12-02T18:17:45.958313+00:00",
+          "translatedAt": "2026-12-06T11:43:48.566212+00:00",
           "translationLastCommit": "2daeba88",
           "translationLastModified": "2026-12-03T03:50:24+08:00",
           "inferred": false,
           "footnoteDefs": 92,
-          "bytes": 74190,
+          "bytes": 74432,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/People/yang-dechang.md",
@@ -124019,8 +124017,8 @@
           "sourceContentHash": "sha256:a7dc8d1152c0f436",
           "sourceBodyHash": "sha256:5272c869278fa371",
           "translatedAt": "2026-12-06T10:09:20.644962+00:00",
-          "translationLastCommit": "baf3b6ec",
-          "translationLastModified": "2026-12-03T02:32:14+08:00",
+          "translationLastCommit": "6daa2710",
+          "translationLastModified": "2026-12-06T19:43:05+08:00",
           "inferred": false,
           "footnoteDefs": 68,
           "bytes": 107008,
