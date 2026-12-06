@@ -1,22 +1,22 @@
 ---
-title: 'Wu Ming-yi: Escrevendo de volta a Taiwan desaparecida através de olhos compostos'
-description: 'O filho caçula de uma loja de sapatos, que cresceu entre as arcadas e passarelas do Shopping Zhonghua, iniciou sua escrita sobre a natureza aos 29 anos com "O Diário das Borboletas Perdidas" e hoje é professor no Departamento de Língua e Literatura Chinesa da Universidade Dong Hwa. Ele coloca insetos, bicicletas, o shopping desaparecido e a ilha de lixo do Pacífico sob o mesmo par de olhos compostos: em 2011, "O Mágico na Passarela" trouxe de volta ao papel o extinto Shopping Zhonghua; em 2018, a tradução para o inglês de seu livro de 2015, "O Roubo da Bicicleta", foi selecionada para a longa lista do International Booker Prize, tornando-o o primeiro escritor taiwanense a alcançar tal feito.'
+title: 'Wu Ming-yi: Usando o olho composto para trazer de volta à escrita o Taiwan que desaparece'
+description: "Filho caçula de uma sapataria no Centro Comercial Zhonghua, aos 29 anos iniciou-se na escrita da natureza com 'O Livro das Borboletas Perdidas', impondo a si mesmo um prazo: desistiria se não obtivesse resultados. Atualmente é professor do Departamento de Literatura Chinesa da Universidade Nacional Dong Hwa, reunindo no mesmo olho composto insetos, bicicletas, o shopping demolido e a ilha de lixo do Pacífico. 'O Mágico da Passarela' fez o shopping voltar ao papel, e a tradução inglesa de 'O Roubo da Bicicleta' entrou na lista longa do Prêmio Booker Internacional de 2018, tornando-o o primeiro escritor taiwanês a alcançar esse feito."
 date: 2026-07-28
 category: 'People'
 tags:
   [
     'Wu Ming-yi',
-    'Literatura Taiwanesa',
-    'Escrita sobre a Natureza',
-    'Homem de Olhos Compostos',
+    'Literatura de Taiwan',
+    'Escrita da natureza',
+    'Homem de olho composto',
     'O Roubo da Bicicleta',
-    'O Mágico na Passarela',
-    'Shopping Zhonghua',
-    'International Booker Prize',
-    'Shidailun',
+    'O Mágico da Passarela',
+    'Centro Comercial Zhonghua',
+    'Prêmio Booker Internacional',
+    'Shidaidun',
     'Hualien',
-    'Universidade Dong Hwa',
-    'Literatura Ecológica',
+    'Universidade Nacional Dong Hwa',
+    'Literatura ecológica',
   ]
 subcategory: '文學與創作'
 author: 'Taiwan.md'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: 'd0a3d68bdb'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-12-02T20:35:36.851013+00:00'
+translatedAt: '2026-12-06T09:49:25.751689+00:00'
 ---
 
 # Wu Ming-yi: usando olhos compostos para escrever de volta o Taiwan que desapareceu

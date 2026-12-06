@@ -1,19 +1,20 @@
 ---
-title: 'Indústria de semicondutores: da transferência de tecnologia da RCA ao nitreto de gálio e encapsulamento quântico — 50 anos de revolução em ciência dos materiais'
-description: 'O "escudo de silício" de Taiwan domina o processo avançado global graças à fundição, mas o nitreto de gálio nos carregadores rápidos, o CoWoS sob os chips de IA e os refrigeradores de diluição acima dos qubits mostram que o próximo campo de batalha de 50 anos da ciência dos materiais apenas começou a ser montado.'
+title: 'Indústria de semicondutores: da transferência de tecnologia da RCA ao nitreto de gálio e encapsulamento quântico — 50 anos de revolução em materiais'
+description: 'Em 1973, o ITRI gastou 4,5 milhões de dólares para comprar tecnologia de circuitos integrados da RCA dos EUA, enviando 19 engenheiros para treinamento nos EUA; essa taxa de matrícula tornou-se a primeira pedra angular do reino dos semicondutores de Taiwan. Em 1987, Morris Chang fundou a TSMC, criando o inédito modelo de pure-play foundry; quarenta anos depois, a produção em massa de 2 nm em Kaohsiung lidera o mundo, o nitreto de gálio encolhe seu carregador rápido, a encapsulamento CoWoS sustenta os chips de IA da NVIDIA, o próximo campo de batalha já se estende a chips quânticos e ciência dos materiais, mas a posição de foundry na era quântica, Taiwan ainda não conquistou.'
 date: 2026-03-17
 category: 'Technology'
 tags:
   [
-    'semicondutores',
+    'Semicondutores',
     'TSMC',
-    'nitreto de gálio',
-    'encapsulamento 3D',
+    'TSMC',
+    'Nitreto de gálio',
+    'Encapsulamento 3D',
     'CoWoS',
-    'computador quântico',
-    'processo avançado',
-    'escudo de silício',
-    'ciência dos materiais',
+    'Computador quântico',
+    'Processo avançado',
+    'Escudo de silício',
+    'Ciência dos materiais',
   ]
 subcategory: '半導體與硬體'
 author: 'Taiwan.md'
@@ -36,10 +37,10 @@ sporeLinks:
     date: '2026-05-25'
     url: 'https://x.com/taiwandotmd/status/2058735515021783190'
 translatedFrom: 'Technology/半導體產業.md'
-sourceCommitSha: '8b1c9d0b01'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:53204fc8cdcc05a0'
 sourceBodyHash: 'sha256:308aaeecf6d9f871'
-translatedAt: '2026-12-02T11:13:17.959995+00:00'
+translatedAt: '2026-12-06T09:57:49.131152+00:00'
 ---
 
 # Indústria de semicondutores: da transferência de tecnologia da RCA ao nitreto de gálio e encapsulamento quântico — 50 anos de revolução em ciência dos materiais

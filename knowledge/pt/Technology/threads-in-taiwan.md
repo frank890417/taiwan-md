@@ -1,6 +1,6 @@
 ---
-title: 'Threads em Taiwan: de "Eu como só um pouco" ao cartão de estudante no Egito, como um feed de atualizações se tornou um mercado noturno digital'
-description: 'No final de 2025, um cartão de estudante da Universidade Nacional de Taiwan encontrado perto da Esfinge, no Egito, tornou-se uma busca internacional via Threads; no mesmo feed, fotos de comida de turistas japoneses e coreanos atraem o meme do gato "Olá, eu como só um pouco". O fenômeno "Cui" de Taiwan mistura posts irrelevantes, ajuda mútua, memes e discussões públicas, fazendo com que estranhos se sentem temporariamente à mesma mesa para passar a história adiante.'
+title: 'Threads em Taiwan: de "quero comer um pouco" à carteira de estudante no Egito, como um feed de atualizações se tornou um mercado noturno digital'
+description: 'As ferramentas de anúncio da Meta podem alcançar 6,65 milhões de usuários do Threads em Taiwan, o que representa quase 30% da população online do país. Esta plataforma, apelidada carinhosamente de "Cuí", tornou-se um espaço onde as gerações mais jovens estão particularmente dispostas a se expressar. Desde o desânimo sazonal de "Eu sou tal pessoa e não concordo com o início das aulas", passando pelo fluxo de comentários "Olá, quero comer um pouco" sob fotos de comida de turistas japoneses e coreanos, até a busca internacional coordenada por internautas para encontrar uma carteira de estudante da Universidade Nacional de Taiwan perdida no Egito; este mercado noturno digital mistura posts irrelevantes, ajuda mútua, memes e discussões públicas em um único feed, ao mesmo tempo que revela os riscos de banimentos e algoritmos: as conexões acumuladas em uma conta podem desaparecer num instante.'
 date: 2026-03-24
 category: 'Technology'
 tags:
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 45
 curation: 'incubating'
 translatedFrom: 'Technology/Threads在台灣.md'
-sourceCommitSha: '1ec0df23b'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:7fe5c0e65f686049'
 sourceBodyHash: 'sha256:9ab688e1a6cc5330'
-translatedAt: '2026-11-02T04:49:04.384130+00:00'
+translatedAt: '2026-12-06T08:59:36.050601+00:00'
 ---
 
 # Threads em Taiwan: de "Olá, eu vou comer um pouco" ao cartão de estudante no Egito — como um feed de notícias se tornou um mercado noturno digital

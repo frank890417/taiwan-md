@@ -1,6 +1,6 @@
 ---
-title: 'Golden Horse Awards: De aceitar apenas filmes em mandarim a não questionar a nacionalidade, sem fechar as portas mesmo quando o cinema local perde'
-description: 'Em 1963, a atriz de Hong Kong Ling Bo, que interpretou Liang Shanbo em um papel cross-gender, veio a Taipei para receber um prêmio; os jurados não sabiam se deveriam conceder o prêmio de Melhor Ator ou Melhor Atriz e criaram um prêmio especial. Este prêmio, que em 1962 aceitava apenas filmes em mandarim para "estar alinhado com as políticas nacionais", foi flexibilizando seus critérios de inscrição edição após edição: incluiu filmes da China continental em 1996 e, a partir de 2007, permitiu a inscrição de filmes que não fossem baseados primariamente na língua chinesa. Por causa disso, os filmes taiwaneses frequentemente perdem o prêmio de Melhor Filme para produções estrangeiras em sua própria casa, mas as portas não foram fechadas novamente. Na 63ª edição em 2026, este prêmio foi concedido a um filme de Hong Kong.'
+title: 'Golden Horse Awards: de aceitar apenas filmes em mandarim a não questionar nacionalidade, filmes nacionais frequentemente perdem mas a porta não se fecha'
+description: 'Em 1963, a atriz de Hong Kong Ling Po, que interpretou Liang Shanbo travestida, veio a Taipei receber o prêmio; o júri não conseguiu decidir entre Melhor Ator e Melhor Atriz, então criou um prêmio especial. Este prêmio, que em 1962 só aceitava filmes em mandarim e tinha que "cooperar com a política nacional", foi relaxando a elegibilidade a cada edição: em 1996 incluiu filmes da China continental, e a partir de 2007 filmes não falados principalmente em chinês também puderam concorrer. Filmes taiwaneses frequentemente perdiam assim o prêmio de Melhor Longa-Metragem em casa, mas a porta nunca mais foi fechada; na 63ª edição em 2026, o Melhor Longa-Metragem foi para o filme de Hong Kong "Bons Homens, Boas Mulheres".'
 date: 2026-11-02
 category: 'Art'
 tags:
@@ -12,7 +12,7 @@ tags:
     'Cinema de Hong Kong',
     'Cerimônia de premiação',
     'Festival de Cinema Golden Horse',
-    'Políticas cinematográficas',
+    'Política cinematográfica',
   ]
 subcategory: '電影'
 author: 'Taiwan.md'
@@ -32,10 +32,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/金馬獎.md'
-sourceCommitSha: 'bddc2c98a0'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:c319037b014f6d92'
 sourceBodyHash: 'sha256:e70331ca189709d8'
-translatedAt: '2026-12-03T23:07:20.896444+00:00'
+translatedAt: '2026-12-06T09:54:28.524474+00:00'
 ---
 
 # Golden Horse Awards: de filmes apenas em mandarim a não questionar nacionalidades — mesmo com derrotas frequentes do cinema local, as portas permanecem abertas

@@ -1,17 +1,17 @@
 ---
 article: 'knowledge/Society/苯駢芘食安事件.md'
-title: 'Incidente de segurança alimentar com benzo[a]pireno: notificação após 19 dias, 1.322 estabelecimentos finalmente contabilizados'
-description: 'Em julho de 2026, um lote de óleo de soja para salada da China United Oil & Fat apresentou benzo[a]pireno em concentração quatro vezes acima do limite, afetando 1.322 estabelecimentos a jusante e refeições escolares em múltiplas escolas. A China United já tinha conhecimento em 11 de junho, mas só notificou as autoridades regulatórias em 30 de junho — nesses 19 dias, é difícil caracterizar legalmente como atraso. A Lei de Segurança Alimentar deixa a critério das empresas decidir "quando você deve ser informado", e essa é a questão mais difícil de corrigir do que responsabilizar.'
+title: 'Incidente de Segurança Alimentar com Benzo[a]pireno: Notificação feita 19 dias após o conhecimento, 1.322 lojas incluídas apenas no final'
+description: "O limite legal é de 2,0 microgramas, mas o lote de óleo de soja para salada da Chung Lian Oil testou 8,1 microgramas, cerca de quatro vezes acima do permitido. Em julho de 2026, o termo químico difícil de pronunciar 'Benzo[a]pireno' tornou-se o motivo pelo qual toda a população começou a conferir notas fiscais; 1.322 estabelecimentos na cadeia de distribuição foram obrigados a retirar os produtos das prateleiras. A Lei de Segurança Alimentar exige que as empresas notifiquem 'imediatamente' ao descobrir um perigo, mas não define o que significa 'descobrir': a Chung Lian tomou conhecimento em 11 de junho e só notificou em 30 de junho, tornando juridicamente difícil classificar esses 19 dias como atraso. Um mês depois, uma proposta de alteração legislativa incluiu explicitamente o prazo de 24 horas."
 date: 2026-07-26
 category: 'Society'
 tags:
   [
-    'segurança alimentar',
-    'benzo[a]pireno',
-    'China United Oil & Fat',
-    'lei de segurança alimentar',
-    'sistema regulatório',
-    'direitos do consumidor',
+    'Segurança Alimentar',
+    'Benzo[a]pireno',
+    'Chung Lian Oil',
+    'Lei de Segurança Alimentar',
+    'Sistema de Supervisão',
+    'Direitos do Consumidor',
     '2026',
   ]
 subcategory: '法律與制度'
@@ -35,10 +35,10 @@ sporeLinks:
     url: 'https://x.com/taiwandotmd/status/2081744559860818133'
 curation: 'verified'
 translatedFrom: 'Society/苯駢芘食安事件.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:036e3f58784db1c4'
+sourceCommitSha: '63a5d7b598'
+sourceContentHash: 'sha256:da39db3f5bf79f35'
 sourceBodyHash: 'sha256:03c7ddf0f1c105ec'
-translatedAt: '2026-09-26T11:44:37.273642+00:00'
+translatedAt: '2026-12-06T09:00:20.465984+00:00'
 ---
 
 # Incidente de segurança alimentar com benzo(a)pireno: notificação 19 dias após descoberta, 1.322 lojas finalmente contabilizadas
