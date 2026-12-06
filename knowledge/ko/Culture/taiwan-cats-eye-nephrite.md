@@ -1,14 +1,14 @@
 ---
-title: '타이완 캣아이: 화롄의 광맥에서 지역 기억으로 들어온 한 줄의 빛'
-description: '타이완 캣아이는 화롄 펑톈 일대 타이완 네프라이트에서 나타나는 캣아이 효과의 재료를 가리킨다. 밝은 띠는 평행한 섬유와 호면 연마의 조합에서 비롯되며, 석면 광산, 광부의 운반, 가정 가공, 옥 조각 기술, 지역 박물관의 보존 역사까지 연결된다. 이 글은 움직이는 한 줄의 빛에서 출발하여 광물과 캣아이 효과의 차이를 구분하고, 한 광산이 어떻게 지역 기억이 되었는지 돌아본다.'
+title: '대만 캣츠아이: 한 줄기 빛이 화롄의 광맥에서 지역의 기억으로 스며드는 과정'
+description: '대만 캣츠아이는 금록석 캣츠아이의 대만식 별칭이 아니라, 화롄 펑톈 일대의 대만 섬옥(Taiwanite) 중 캣츠아이 효과가 나타나는 시각적 품종을 말합니다. 돌 속에 평행하게 배열된 섬유가 올바른 방향으로 면을 치고 연마되어야만 빛의 움직임에 따라 이동하는 한 줄기 밝은 띠가 나타납니다. 1930년대 석면 광산 옆에서 폐석 취급을 받던 공생 옥에서 시작하여, 1956년 다시 주목받고 1975년 채굴 정점에 이르기까지, 그리고 광부들이 돌을 등에 지고 산을 내려오던 모습과 가정이 곧 공장이 되어 울려 퍼지던 연마 소리까지, 그 빛의 줄기 뒤에는 광산 전체의 노동과 지역의 기억이 담겨 있습니다.'
 date: 2026-08-22
 category: 'Culture'
 tags:
   [
-    '타이완 캣아이',
-    '타이완 옥',
-    '캣아이 네프라이트',
-    '펑톈 옥',
+    '대만 캣츠아이',
+    '대만옥',
+    '캣츠아이 섬옥',
+    '펑톈옥',
     '화롄',
     '광물',
     '옥 조각',
@@ -25,17 +25,17 @@ rationale:
   where_it_hedges: '礦床大多枯竭、形成條件與史前交流均依具體來源頁的敘述保守表達。1975 年期刊只核對官方書目，未引用未開放的全文結論。'
   whos_pushing_back: '可能質疑地方玉產業過度浪漫化、貓眼效應不等於礦物名稱，以及官方展覽圖片權利未明的讀者。'
 image: '/article-images/culture/hualien-jade-landscape-2011.webp'
-imageAlt: '화롄현의 산지 경관, 타이완 네프라이트 광맥이 위치한 지대'
+imageAlt: '대만 섬옥 광맥이 위치한 화롄현의 산악 경관'
 imageCredit: 'Ken Marshall / Wikimedia Commons'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Landscape_in_Hualien_County_Taiwan.jpg'
 readingTime: 20
 curation: 'incubating'
 translatedFrom: 'Culture/貓眼石.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:51233924254f4114'
 sourceBodyHash: 'sha256:3a79800811848f46'
-translatedAt: '2026-09-26T10:22:48+08:00'
+translatedAt: '2026-12-06T04:36:08.004870+00:00'
 ---
 
 # 타이완 캣아이: 화롄의 광맥에서 지역 기억으로 들어온 한 줄의 빛

@@ -1,10 +1,10 @@
 ---
-title: '소호대: 사 온 멜로디, 스스로의 청춘을 채우다'
-description: '1988년 화TV 오디션 프로그램이 소묘대(小貓隊)를 보조할 세 소년을 뽑아 일본 소년대(少年隊)를 모방한 아이돌 그룹을 탄생시켰다. 5일 만에 20만 장, 팬들을 타이베이에서 가오슝까지 쫓게 만든 열기, 1991년 해협을 건넌 공연. 부품은 거의 다 수입품이었는데 타이완은 그것을 가장 견고한 한 세대의 청춘으로 기억한다. 그리고 가장 빛났던 세 몸은 나중에 모두 해협을 건넜다.'
+title: '소호대: 사들인 멜로디, 자신의 청춘을 채우다'
+description: '1988년 7월, 화시 오디션 프로그램 《청춘대항》이 여자 그룹 소묘대를 위해 세 명의 남성을 뽑아 노래와 춤을 함께 하게 하며 기획된 아이돌 그룹을 탄생시켰다. 모델은 일본의 소년대를 벤치마킹했고, 가장 인기 있었던 〈청사과 낙원〉은 소년대 원곡의 판권을 사들여 중국어 가사를 입혔다. 1989년 첫 앨범이 닷새 만에 20만 장 가까이 팔렸고, 팬들이 타이베이에서 가오슝까지 쫓아다녔으며, 1991년에는 해협을 넘어 청춘을 노래했다. 구성 요소 거의 모두가 수입된 것이었지만, 대만은 이를 한 세대 가장 단단한 청춘의 기억으로 승화시켰다.'
 date: 2026-03-24
 updated: 2026-06-14T12:00:00+00:00
 category: 'Music'
-tags: ['타이완 대중음악', '아이돌 그룹', '소호대', '80년대 음악', '청춘 문화']
+tags: ['대만 대중음악', '아이돌 그룹', '소호대', '80년대 음악', '청춘 문화']
 subcategory: '流行文化'
 author: 'Taiwan.md Contributors'
 difficulty: 'intermediate'
@@ -21,10 +21,10 @@ imageSource: 'https://music.apple.com/tw/album/逍遥游-2025-remastered/1847895
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/小虎隊.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:3550fb52e312828d'
 sourceBodyHash: 'sha256:4cfd214b3bc19b4d'
-translatedAt: '2026-09-08T15:54:37+08:00'
+translatedAt: '2026-12-06T03:53:19.416430+00:00'
 ---
 
 # 소호대: 사 온 멜로디, 스스로의 청춘을 채우다
