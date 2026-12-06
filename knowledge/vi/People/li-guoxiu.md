@@ -1,12 +1,12 @@
 ---
 title: 'Lý Quốc Tu'
-description: 'Người sáng lập Bình Phong Biểu Diễn Ban, bậc thầy sân khấu được mệnh danh là Vua hài kịch Đài Loan. Năm 1984, ông cùng Lại Thanh Xuyên và Lý Lập Quần đồng sáng lập Xưởng biểu diễn; năm 1986, ông thành lập Bình Phong Biểu Diễn Ban, viết nên những tác phẩm kinh điển như "Hamlet", "Khải thị lục Kinh hí", "Nữ nhi hồng", dùng tiếng cười để truyền tải sự quan tâm nhân văn. Năm 1980, ông giành giải Kim Chung về dựng phim; năm 1982, tiếp tục được giải Kim Chung ghi nhận. Ông qua đời vì ung thư đại tràng vào năm 2013, để lại một hệ thống mỹ học về cách hài kịch mang tải sức nặng nhân văn, cho đến nay vẫn tiếp tục ảnh hưởng tới vô số nhà sáng tạo sân khấu Đài Loan.'
+description: 'Nhà viết kịch bản, diễn viên và đạo diễn của sân khấu hiện đại Đài Loan, sinh năm 1955 tại Taipei. Cha ông là thầy thợ chế tác ủng thủ công cho kịch Kinh kịch. Năm 1980, ông giành Giải thưởng Kim Chung phát thanh nhờ biên tập. Năm 1982, ông tiếp tục giành giải Diễn viên mới tại Giải thưởng Kim Chung. Năm 1984, ông cùng với Lại Thanh Xuyên, Lý Lập Qun thành lập Xưởng Biểu Diễn. Năm 1986, ông thành lập Ban Biểu Diễn Bình Phong, với triết lý «Làm một vở kịch, kết bạn một nhóm bạn», viết nên các vở kịch kinh điển như «Sa Mụ Lê Đặc», «Kinh Kịch Khởi Thị Lục», «Nữ Nhi Hồng». Năm 2013, ông qua đời vì ung thư đại tràng, hưởng thọ 57 tuổi.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Lý Quốc Tu',
-    'Bình Phong Biểu Diễn Ban',
+    'Ban Biểu Diễn Bình Phong',
     'Hài kịch',
     'Sân khấu',
     'Kịch nghệ Đài Loan',
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李國修.md'
-sourceCommitSha: 'f2b48b60c5'
+sourceCommitSha: 'c481d14f88'
 sourceContentHash: 'sha256:6ce83dd89e705886'
 sourceBodyHash: 'sha256:874193c9926520f1'
-translatedAt: '2026-11-24T04:45:19.695241+00:00'
+translatedAt: '2026-12-06T08:15:26.540628+00:00'
 ---
 
 # Lý Quốc Tu: Ông vua hài kịch Đài Loan

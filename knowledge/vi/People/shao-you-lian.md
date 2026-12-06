@@ -1,17 +1,17 @@
 ---
-title: 'Thiệu Hữu Minh: Người giữ gìn trong bóng đổ của Lưu Minh Truyền, và người định vị thực sự cho thủ đô Đài Bắc'
-description: 'Ông là tên sát nhân bị lịch sử ghi dấu vì "bãi bỏ tất cả chính sách mới" hay là người gác cửa tài chính thực tế nhất của Đài Loan dưới nhà Thanh? Tiếp nối sau kỳ đại xây dựng của Lưu Minh Truyền, Thiệu Hữu Minh đã hoàn thành tuyến đường sắt từ Đài Bắc đến Tân Trúc giữa tình hình tài chính cực kỳ khó khăn, định vị chính thức thủ đô ở Đài Bắc, và cũng để lại cho thế hệ sau một tranh luận khó giải: việc giữ gìn có phải là lùi bước, hay nó là một hình thức quản trị thực tế hơn?'
+title: 'Thiệu Hữu Liêm: Người kế thừa sau hào quang của Lưu Minh Truyền và sự định vị thực sự cho thủ phủ Đài Bắc'
+description: 'Ông là kẻ tội đồ bị lịch sử ghi dấu bởi việc "chấm dứt tân chính", hay là người gác cổng tài chính thực tế nhất của Đài Loan thời nhà Thanh? Tiếp nối những công trình xây dựng quy mô lớn của Lưu Minh Truyền, Thiệu Hữu Liêm đã hoàn thành tuyến đường sắt từ Đài Bắc đến Tân Trúc trong bối cảnh tài chính cực kỳ kiệt quệ, chính thức định vị thủ phủ tỉnh tại Đài Bắc và để lại một cuộc tranh luận khó giải cho hậu thế: Bảo thủ là sự thụt lùi, hay là một phương thức quản trị thực tế hơn.'
 date: 2026-06-16
 category: 'People'
 tags:
   [
-    'thời kỳ Thanh trị',
-    'tuần phủ Đài Loan',
-    'xây dựng thành phố Đài Bắc',
-    'lịch sử đường sắt',
-    'cải cách tài chính',
+    'Thời kỳ Thanh trị',
+    'Tuần phủ Đài Loan',
+    'Xây dựng thành Đài Bắc',
+    'Lịch sử đường sắt',
+    'Cải cách tài chính',
     'Tăng Kỷ Trạch',
-    'Hiệp ước Ili',
+    'Hiệp ước Y Lý',
     'Lý Hồng Chương',
   ]
 subcategory: '歷史人物'
@@ -23,102 +23,102 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/邵友濂.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '22286539e8'
 sourceContentHash: 'sha256:4246082bf9759556'
 sourceBodyHash: 'sha256:92194eb97c902d4f'
-translatedAt: '2026-11-04T21:39:22.970791+00:00'
+translatedAt: '2026-12-06T13:51:07+08:00'
 ---
 
-> **Cái nhìn 30 giây:** Năm 1891, tuần phủ Đài Loan đầu tiên Lưu Minh Truyền vì bệnh từ chức, để lại một Đài Loan tràn đầy giấc mơ hiện đại nhưng chịu thâm hụt tài chính. Người kế nhiệm Thiệu Hữu Minh thường được mô tả là một cơn gió bảo thủ của "bãi bỏ chính sách mới", nhưng thực tế ông hoàn thành dự án đường sắt từ Đài Bắc đến Tân Trúc dưới tình huống cực kỳ hạn chế khi Phúc Kiến cắt đứt hỗ trợ, và vào năm 1894 chính thức chuyển thủ đô tới Đài Bắc. Vị ngoại giao này từng tham gia đàm phán Hiệp ước Ili, có background là bạn thân của Lý Hồng Chương, bằng tay nghề quan liêu thực tế của mình đã định vị nền tảng kinh tế-chính trị cho Đài Loan trong hơn một thế kỷ tới.
+> **Tóm tắt trong 30 giây:** Năm 1891, Tuần phủ Đài Loan đầu tiên là Lưu Minh Truyền (Liu Ming-chuan) từ chức vì bệnh tật, để lại một Đài Loan đầy rẫy những giấc mơ hiện đại hóa nhưng lại rơi vào thâm hụt tài chính. Người kế nhiệm Thiệu Hữu Liêm (Shao You-lian) thường bị mô tả là phe bảo thủ "bãi bỏ mọi tân chính", nhưng thực tế, trong điều kiện khắc nghiệt khi nguồn hỗ trợ hiệp hưởng từ Phúc Kiến bị cắt đứt, ông đã hoàn thành việc vận hành đoạn đường sắt từ Đài Bắc đến Tân Trúc và chính thức dời thủ phủ tỉnh về Đài Bắc vào năm 1894. Là một nhà ngoại giao từng tham gia đàm phán Hiệp ước Y Lý và có mối quan hệ thông gia với Lý Hồng Chương (Li Hongzhang), ông đã dùng thủ pháp quan liêu thực tế để thiết lập nền tảng cho trọng tâm chính trị - kinh tế của Đài Loan trong suốt một thế kỷ sau đó.
 
-Vào tháng 6 năm 1891, khi Lưu Minh Truyền rời cảng Kỳ Long với giấc mơ "đường sắt toàn Đài Loan" chưa hoàn thành, người nhận lại hòn đảo này là Thiệu Hữu Minh, vốn từng là bộ chính sứ tại Đài Loan, lúc bấy giờ đang giữ chức tuần phủ Hương Nam. Vị tiếp nhiệm này không đối diện với một thí nghiệm phát triển mà là một vũng lầy tài chính với thâm hụt hàng năm cao tới 400.000 lạng bạc, và sắp sửa mất đi sự hỗ trợ tài chính từ Phúc Kiến.
+Tháng 6 năm 1891, khi Lưu Minh Truyền rời cảng Cơ Long với giấc mơ "đường sắt toàn Đài" còn dang dở, người tiếp quản hòn đảo này là Thiệu Hữu Liêm, người từng giữ chức Bố chính sứ Đài Loan và lúc bấy giờ là Tuần phủ Hồ Nam. [^1] Ông không đối mặt với một công trường thí nghiệm phồn vinh, mà là một vũng lầy tài chính với mức thâm hụt hàng năm lên tới 40 vạn lượng, cùng nguy cơ sắp mất đi sự hỗ trợ hiệp hưởng từ Phúc Kiến. [^2]
 
-### Xuất thân danh vọng và sắc sảo ngoại giao
+### Xuất thân hiển hách và bản lĩnh ngoại giao
 
-Thiệu Hữu Minh không phải là viên chức bảo thủ tẻ nhạt theo hình tượng truyền thống. Ông sinh ra trong một gia tộc viên chức giàu có ở Dư Giao, tỉnh Chiết Giang; cha ông Thiệu Xán từng giữ chức tổng bộ trưởng thủy vận, còn anh trai Thiệu Nhật Minh cũng là một quan chức lớn thời cuối nhà Thanh. Gia tộc Thiệu có quan hệ cực kỳ sâu sắc với gia tộc Lý Hồng Chương, người có quyền lực nhất thời: con trai cả của Thiệu Hữu Minh Thiệu Di đã cưới con gái của Lý Chiếu Khánh, em trai Lý Hồng Chương, khiến hai gia tộc trở thành bà con. Nền tảng chính trị sâu sắc này giúp ông thiên hướng hơn tới "ngoại giao thực tế" kiểu Lý Hồng Chương và "ổn định tài chính". Di sản gia tộc này còn nở ra những bông hoa văn học rực rỡ ở thế hệ sau — nhà thơ và tác giả nổi tiếng Thiệu Tuân Mỹ chính là cháu trực tiếp của Thiệu Hữu Minh.
+Thiệu Hữu Liêm không phải là một quan lại bảo thủ khô khan như hình ảnh truyền thống. Ông sinh ra trong một gia đình quan chức tại Dư Dao, Chiết Giang; cha ông là Thiệu Xán (Shao Can) từng giữ chức Tổng đốc Thủy lộ, anh trai là Thiệu Nhật Liêm (Shao Yue-lian) cũng là trọng thần cuối thời Thanh. [^13] Nhà họ Thiệu có mối quan hệ cực kỳ sâu sắc với gia tộc quyền lực nhất thời bấy giờ là Lý Hồng Chương: Trưởng tử của Thiệu Hữu Liêm là Thiệu Di (Shao Yi) đã kết hôn với con gái của Lý Chiêu Khánh (Li Zhaoqing), em trai út của Lý Hồng Chương, khiến hai nhà trở thành thông gia. [^14] Bối cảnh chính trị sâu dày này khiến ông có xu hướng thiên về "ngoại giao thực dụng" và "tài chính ổn định" kiểu Lý Hồng Chương. Nền tảng gia tộc này còn nở rộ những đóa hoa văn chương rực rỡ ở các thế hệ sau — nhà thơ, nhà văn nổi tiếng Thiệu Huân Mỹ (Shao Xunmei) chính là cháu nội của Thiệu Hữu Liêm. [^15]
 
-Trước khi đến Đài Loan, thành tích được ca ngợi nhất của Thiệu Hữu Minh là trên sân khấu ngoại giao. Năm 1880, ông theo Tăng Kỷ Trạch sang Nga để tu đính Hiệp ước Livadiia. Trong cuộc đàm phán khó khăn "giật thức ăn từ hàm sư tử" đó, Thiệu Hữu Minh với tư cách phó tỉnh trưởng đã giúp Tăng Kỷ Trạch cuối cùng ký kết được Hiệp ước Nga-Thanh sửa đổi (tức là Hiệp ước Ili), lấy lại được Ili thành công. Kinh nghiệm này cho ông thấu hiểu mối liên hệ giữa sức mạnh quốc gia và ổn định tài chính dưới sự bao vây của các cường quốc. Tăng Kỷ Trạch thậm chí từng viết thơ tặng Thiệu Hữu Minh trước khi ra sứ mệnh, biểu hiện quyết tâm chung của hai người trong việc bảo vệ lãnh thổ.
+Trước khi đến Đài Loan, thành tựu được ca ngợi nhất của Thiệu Hữu Liêm nằm ở đấu trường ngoại giao. Năm 1880, ông tháp tùng Tăng Kỷ Trạch (Zeng Jize) sang Nga để tu chỉnh Hiệp ước Rivadia. Trong cuộc đàm phán "giành ăn nơi miệng hổ" đầy gian nan đó, với tư cách là trợ thủ, Thiệu Hữu Liêm đã hỗ trợ Tăng Kỷ Trạch ký kết thành công Hiệp ước Trung - Nga sửa đổi (tức Hiệp ước Y Lý), thu hồi thành công vùng Y Lý. [^16] Kinh nghiệm này giúp ông hiểu sâu sắc mối quan hệ mật thiết giữa thực lực quốc gia và sự ổn định tài chính trong bối cảnh các cường quốc vây quanh. Tăng Kỷ Trạch thậm chí đã viết thơ tặng Thiệu Hữu Liêm trước khi đi sứ, bày tỏ quyết tâm chung của cả hai trong việc bảo vệ lãnh thổ. [^17]
 
-### "Người cắt tỉa" trong mùa đông tài chính
+### "Người cắt tỉa" dưới mùa đông tài chính
 
-Khi vừa nhận chức, Thiệu Hữu Minh liền phải đối mặt với cuộc khủng hoảng ngắt khoản hỗ trợ năm năm từ Phúc Kiến. Lúc bấy giờ Đài Loan phải tự cân đối mà khoản thu từ cải cách thuế thời Lưu Minh Truyền vẫn chưa đủ để chi trả cho những khoản chi tiêu xây dựng khổng lồ. Để "cho dân được yên tĩnh" và duy trì hoạt động chính phủ, Thiệu Hữu Minh áp dụng một chính sách cắt giảm cực kỳ gây tranh cãi.
+Sau khi nhậm chức, Thiệu Hữu Liêm ngay lập tức đối mặt với cuộc khủng hoảng mất nguồn cung do thời hạn hiệp hưởng năm năm từ tỉnh Phúc Kiến kết thúc. Khi đó, Đài Loan phải tự lực cánh sinh, nhưng nguồn thu thuế thời kỳ Lưu Minh Truyền vẫn chưa thể chống đỡ được các chi phí xây dựng khổng lồ. [^3] Để "nghỉ ngơi cùng nhân dân" và duy trì hoạt động của chính quyền, Thiệu Hữu Liêm đã áp dụng các chính sách thắt lưng buộc bụng đầy tranh cãi.
 
-Ông liên tiếp đóng cửa trường học Tây phương, trường dạy điện báo và trường dạy tiếp xúc với các dân tộc. Những cơ sở được coi là tiên phong của giáo dục hiện đại Đài Loan đã bị ông xem là "chi phí cao mà hiệu quả chưa rõ ràng". Cùng lúc đó, ông cũng giảm quy mô cục khai thác lâm sản, chuyển từ chủ trương "mở núi và dân hoá các bộ tộc" tích cực sang cách tiếp cận tiêu cực bằng vây cứu quân sự. Liên Hành trong _Tổng sử Đài Loan_ rất không hài lòng về điều này, nhận xét: "Tất cả chính sách mới đều bị bãi bỏ, và sinh lực của Đài Loan bị chặn đứt."
+Ông lần lượt bãi bỏ Tây học đường, Điện báo học đường và Phiên học đường (trường dạy tiếng bản địa). [^4] Những cơ sở vốn được coi là tiên phong cho giáo dục hiện đại tại Đài Loan này, trong mắt Thiệu Hữu Liêm, lại là những gánh nặng "kinh phí không đáng có mà hiệu quả chưa thấy rõ". Đồng thời, ông cũng thu hẹp quy mô của Phủ Khẩn (cơ quan quản lý khai khẩn và đối phó với người bản địa), chuyển từ chính sách "khai sơn phủ phiên" tích cực sang bao vây quân sự thụ động. [^5] Liên Hoành (Lian Heng) trong cuốn _Đài Loan thông sử_ đã bày tỏ sự bất mãn cực độ về điều này khi nhận xét: "Mọi tân chính đều bị bãi bỏ, và sức sống của Đài Loan cũng theo đó mà suy giảm." [^1]
 
-> 📝 **Ghi chú của người curated nội dung:** Chúng ta thường có xu hướng ca ngợi chủ nghĩa anh hùng của những người sáng lập, nhưng thường bỏ qua nỗi đau của người giữ gìn khi phải cắt bỏ cành lá trong mùa hạn hán. Thiệu Hữu Minh không phải là không yêu chính sách mới, mà ông hiểu rõ hơn: một chính phủ phá sản không thể duy trì bất cứ giấc mơ nào.
+> 📝 **Ghi chú của người giám tuyển:** Chúng ta thường có thói quen ca ngợi chủ nghĩa anh hùng của những người khai phá, nhưng lại hay quên mất nỗi đau của những người giữ thành khi phải cắt tỉa cành lá trong thời kỳ hạn hán. Thiệu Hữu Liêm không phải không yêu tân chính, mà ông hiểu rõ hơn ai hết: một chính quyền phá sản thì không thể chống đỡ bất kỳ giấc mơ nào.
 
-### Định vị chính thức thủ đô Đài Bắc và xây dựng
+### Sự định vị chính thức thủ phủ Đài Bắc và công cuộc xây dựng
 
-Dù rút gọn đáng kể trong giáo dục và quân sự, Thiệu Hữu Minh đã thực hiện quyết định hành chính quan trọng nhất ảnh hưởng tới Đài Loan suốt một trăm năm sau: định chính thức thủ đô ở Đài Bắc.
+Mặc dù có sự thoái lui mạnh mẽ về giáo dục và quân sự, Thiệu Hữu Liêm đã đưa ra quyết định hành chính quan trọng nhất ảnh hưởng đến Đài Loan trong một trăm năm sau đó: Chính thức định đô tại Đài Bắc.
 
-Thời kỳ Lưu Minh Truyền dù có kế hoạch xây dựng thành phố tỉnh ở Đài Trung (Kiều Tư Đồ), nhưng do dự án quá lớn lao, ngân sách không đủ, và Đài Bắc đã trở thành trung tâm kinh tế-chính trị thực tế nhờ thương mại trà, Thiệu Hữu Minh vào năm 1894 chính thức thư thỉnh chuyển thủ đô tới Phủ Đài Bắc. Để hoàn chỉnh chức năng thủ đô, ông tích cực xây dựng trong thành Đài Bắc, bao gồm hoàn thành các tòa nhà chính quyền quan trọng, mở rộng phòng thi cử nhân và viện tư vấn quốc gia, đặt nền móng không gian để Đài Bắc sau này trở thành trung tâm hành chính và giáo dục của toàn đảo. Quyết định này kết thúc tình trạng "thủ đô danh nghĩa ở Đài Trung, thực tế ở Đài Bắc" gây trở ngại, xác lập Đài Bắc là thủ phủ của toàn đảo.
+Dù thời Lưu Minh Truyền đã có kế hoạch xây dựng tỉnh thành tại Đài Trung (Kiều Tư Đồ), nhưng do công trình quá lớn, kinh phí thiếu hụt, cộng với việc Đài Bắc đã trở thành trung tâm chính trị - kinh tế thực tế nhờ thương mại trà, nên vào năm 1894, Thiệu Hữu Liêm đã chính thức tấu xin dời thủ phủ về phủ Đài Bắc. [^6] Để hoàn thiện chức năng của thủ phủ, ông tích cực xây dựng trong thành Đài Bắc, bao gồm việc khánh thành các cơ quan công quyền quan trọng, mở rộng khảo bàng (phòng thi) và cống viện (nơi thi cử), đặt nền móng không gian cho Đài Bắc trở thành trung tâm hành chính và giáo dục của toàn Đài sau này. [^18] Quyết định này đã chấm dứt tình trạng khó xử "danh nghĩa ở Đài Trung, thực tế ở Đài Bắc" của thủ phủ Đài Loan, xác lập vị thế của Đài Bắc là thủ phủ của hòn đảo. [^7]
 
-### Cải cách lại trị, tư pháp và những cân nhắc thực tế của Nhà máy máy
+### Những cân nhắc thực tế về quan lại, tư pháp và cục máy móc
 
-Dưới cái nhãn "bãi bỏ chính sách mới", nỗ lực của Thiệu Hữu Minh nhằm cải thiện hiệu quả hành chính thường bị bỏ qua. Trong thời kỳ giữ chức, ông tích cực thanh tẩy cơ cấu quan liêu, chỉnh đốn phong cách làm việc của giới chức, và đẩy mạnh các cải cách tư pháp ban đầu.
+Dưới cái mác "bãi bỏ tân chính", những nỗ lực về hiệu quả hành chính của Thiệu Hữu Liêm thường bị ngó lơ. Trong nhiệm kỳ của mình, ông đã tích cực chấn chỉnh kỷ cương quan lại, chỉnh đốn phong khí quan trường và thúc đẩy những cải cách tư pháp sơ khai. [^3]
 
-Đáng chú ý là thái độ của ông đối với "Nhà máy máy Đài Bắc". Dù ông bị chỉ trích là cắt giảm quân công nghiệp, nhưng thực tế vào năm 1892 ông đã tăng đặt các máy đúc tiền, cố gắng giải quyết vấn đề tài chính thông qua các biện pháp tài chính. Tuy nhiên, nhà máy trong quá trình sản xuất vì quản lý kém, từng xảy ra ba vụ nổ lớn, gây thiệt hại nhân mạng và tài sản nặng nề. Những tai nạn này trở thành nguyên nhân chính dẫn tới quyết định sau này của ông áp dụng chính sách cắt giảm, tránh mở rộng quá mức quy mô công nghiệp.
+Đáng chú ý là thái độ của ông đối với "Cục máy móc Đài Bắc". Mặc dù bị cáo buộc là cắt giảm công nghiệp quân sự, nhưng thực tế vào năm 1892, ông đã tăng cường mua sắm máy đúc tiền nhằm cố gắng giải quyết vấn đề tài chính thông qua các biện pháp tài chính. [^19] Tuy nhiên, do quản lý kém, Cục máy móc đã xảy ra ba vụ nổ nghiêm trọng trong quá trình sản xuất, gây thương vong lớn về người và thiệt hại nặng nề về tài sản. [^3] Những tai nạn này đã trở thành ngòi nổ then chốt khiến ông quyết định áp dụng chính sách thắt chặt, tránh mở rộng quy mô công nghiệp quá mức.
 
-### Đường sắt tới Tân Trúc: điểm dừng thực tế
+### Đường sắt đến Tân Trúc: Điểm dừng thực tế
 
-Về đường sắt đầu tiên của Đài Loan, ký ức của công chúng thường dừng lại ở Lưu Minh Truyền. Tuy nhiên, người thực sự để cho tuyến đường từ Đài Bắc tới Tân Trúc được hoàn thành và đưa vào vận hành lại là Thiệu Hữu Minh.
+Về tuyến đường sắt đầu tiên của Đài Loan, ký ức của đại chúng thường dừng lại ở Lưu Minh Truyền. Tuy nhiên, người thực sự đưa đoạn đường sắt từ Đài Bắc đến Tân Trúc vào vận hành chính là Thiệu Hữu Liêm.
 
-Vào tháng 2 năm 1892, tuyến đường sắt từ Đài Bắc tới Tân Trúc chính thức hoàn thành, toàn tuyến có 16 phòng bán vé tàu (ga). Sau khi kiểm tra, Thiệu Hữu Minh nhận thấy dù đường sắt tiện lợi, nhưng dự án kéo dài về phía nam tới Chương Hóa cần vượt qua sông Đại Giáp sâu sẽ gặp khó khăn về kỹ thuật và chi phí mà Đài Loan thời đó không thể chịu nổi. Vì vậy, ông quyết định để tuyến đường "tạm thời dừng lại" trước, ưu tiên khai thác tuyến hiện có để tìm lợi tức. Theo ghi chép lúc bấy giờ, mỗi ngày đường này bán được hơn 50.000 vé, chứng minh rằng quyết định thực tế của ông thực sự phát huy tác dụng về giao thông.
+Tháng 2 năm 1892, đoạn đường sắt từ Đài Bắc đến Tân Trúc chính thức hoàn thành, toàn tuyến có tổng cộng 16 trạm vé tàu (nhà ga). [^8] Sau khi thị sát, Thiệu Hữu Liêm cho rằng dù đường sắt rất tiện lợi, nhưng công trình kéo dài về phía nam đến Chương Hóa đòi hỏi phải vượt qua sông Đại Giáp sâu thẳm, độ khó kỹ thuật và kinh phí đều nằm ngoài khả năng chi trả của Đài Loan lúc bấy giờ. [^2] Do đó, ông đã quyết đoán quyết định "tạm dừng" việc xây dựng đường sắt, ưu tiên vận hành đoạn hiện có để thu lợi nhuận. [^9] Theo các ghi chép thời đó, lượng vé bán ra trung bình mỗi ngày của đoạn này lên tới hơn năm vạn vé, chứng minh rằng quyết sách thực tế của ông đã phát huy hiệu quả giao thông đáng kể. [^10]
 
-### Chiến tranh Giáp Ngọ và sỉ nhục ở Hiroshima
+### Chiến tranh Giáp Ngọ và nỗi nhục tại Hiroshima
 
-Vào năm 1894, Chiến tranh Giáp Ngọ giữa Nhật Bản và Thanh Trung Quốc bùng nổ, Thiệu Hữu Minh trong thời gian cực ngắn đã tăng gộp quân lính và dũng sĩ lên gần chín mươi đơn vị quân, bố trí quân lực trên toàn Đài Loan. Ông thậm chí tốn kém tiền bạc để mời Lưu Vĩnh Phúc dẫn đầu quân Cờ Đen đổ bộ tới Đài Loan hỗ trợ.
+Giữa năm 1894, chiến tranh Giáp Ngọ (Chiến tranh Trung - Nhật) bùng nổ, Thiệu Hữu Liêm đã tăng cường binh lực lên tới hơn chín mươi doanh trong thời gian cực ngắn, bố phòng tại các cửa ngõ trọng yếu trên toàn Đài Loan. [^11] Ông thậm chí còn chi tiền lớn mời Lưu Vĩnh Phúc (Liu Yong-fu) dẫn dắt Hắc Kỳ quân đến Đài Loan để phối hợp phòng thủ. [^2]
 
-Tuy nhiên, cuối năm 1894 ông bị điều về Hương Nam, rồi liền nhận được nhiệm vụ trọng đại từ triều đình Thanh — cùng Trương Ấm Quế làm toàn quyền đặc sứ sang Nhật đàm phán hòa bình. Vào tháng 2 năm 1895, Thiệu Hữu Minh tới Hiroshima, nhưng lại gặp phải sự từ chối lạnh lẽo từ Ito Hirobumi và Mutsu Munemitsu. Phía Nhật tìm cớ rằng Trương và Thiệu "không có toàn quyền đủ", từ chối đàm phán thực chất, thực tế là chờ quân đội Nhật chiếm được Weihai Wei để lấy thêm chip đàm phán. "Sỉ nhục Hiroshima" này trở thành một dấu vết cuối cùng và nặng nề nhất trong sự nghiệp chính trị của ông.
+Tuy nhiên, cuối năm 1894, ông được điều về Hồ Nam và ngay lập tức được triều đình nhà Thanh giao trọng trách — cùng với Trương Âm Hoán (Zhang Yinhuan) làm đại thần toàn quyền sang Nhật Bản đàm phán hòa bình. Tháng 2 năm 1895, Thiệu Hữu Liêm đến Hiroshima, Nhật Bản, nhưng đã bị Ito Hirobumi và Mutsu Munemitsu lạnh lùng từ chối. Phía Nhật lấy cớ hai ông Trương, Thiệu "không đủ toàn quyền" để từ chối đàm phán thực chất, nhưng thực tế là để chờ đợi quân Nhật chiếm đóng Vị Hải Vệ nhằm giành được lợi thế lớn hơn trên bàn đàm phán. [^20] Nỗi nhục "bị khước từ tại Hiroshima" này đã trở thành dấu chấm cuối cùng và nặng nề nhất trong sự nghiệp chính trị của ông. [^21]
 
-> 📝 **Ghi chú của người curated nội dung:** Thiệu Hữu Minh khi bước vào thời kỳ chiến tranh thì tích cực bố trí quân lực, sau đó gặp sỉ nhục ở Hiroshima, chứng minh rằng ông không hề tiêu cực một chiều. Ông là một viên chức ngoại giao điển hình thời nhà Thanh: khi bình yên thì tìm kiếm ổn định, khi nguy hiểm thì tìm kiếm toàn vẹn, nhưng cuối cùng vẫn không thể chống lại dòng chảy của thời đại.
+> 📝 **Ghi chú của người giám tuyển:** Việc Thiệu Hữu Liêm tích cực bố phòng trước thềm chiến tranh, cũng như nỗi nhục mà ông phải chịu tại Hiroshima sau đó, chứng minh rằng ông không hề thụ động một cách mù quáng. Ông là một quan lại ngoại giao điển hình thời nhà Thanh: cầu sự ổn định khi thái bình, cầu sự vẹn toàn khi nguy nan, nhưng cuối cùng vẫn khó lòng chống lại dòng thác của thời đại.
 
-### Lịch sử đánh giá lật ngược: bảo thủ hay thực tế?
+### Sự đảo ngược trong đánh giá lịch sử: Bảo thủ hay Thực tế?
 
-Trong thời gian dài, Thiệu Hữu Minh đóng vai trò là bộ đối chiếu trong lịch sử Đài Loan với Lưu Minh Truyền. Nhưng nếu nhìn từ góc độ tài chính và địa chính trị, ông giống như người "cắt tỉa" phải cắt bỏ một số cành lá để bảo vệ rễ trong thời kỳ hạn hán. Thủ đô Đài Bắc và vận hành đường sắt mà ông xác định cho tới nay vẫn là xương sống cho hòn đảo này.
+Từ lâu, Thiệu Hữu Liêm luôn đóng vai trò là đối trọng của Lưu Minh Truyền trong lịch sử Đài Loan. Nhưng nếu xem xét từ góc độ tài chính và địa chính trị, ông giống như một "người cắt tỉa" buộc phải cắt bỏ một phần cành lá để bảo vệ bộ rễ trong thời kỳ hạn hán. Việc ông xác lập thủ phủ tại Đài Bắc và vận hành đường sắt cho đến nay vẫn là khung xương sống cho sự vận hành của hòn đảo này.
 
 ---
 
 ### Tài liệu tham khảo
 
-[^1]: [từ 《臺灣通史·度支志》](https://zh.wikisource.org/zh-hant/%E8%87%BA%E7%81%A3%E9%80%9A%E5%8F%B2/%E5%8D%B711) — Liên Hành, _Tổng sử Đài Loan·Phần tài chính_.
+[^1]: [Biên soạn bởi Phòng Nghiên cứu Kinh tế Ngân hàng Đài Loan](https://zh.wikisource.org/zh-hant/%E8%87%BA%E7%81%A3%E9%80%9A%E5%8F%B2/%E5%8D%B711) — Liên Hoành, _Đài Loan thông sử · Độ chi chí_.
 
-[^2]: [Tập 8, Số 2, năm 2011](https://libap.nhu.edu.tw:8081/Ejournal/AO01080206.pdf) — Tạ Kỷ Khang, "Khảo sát chiến thuật quốc phòng của Thiệu Hữu Minh (1891-1894) - Lấy xây dựng Ngoại Vụ làm ví dụ", _Tạp chí Tây Khai_.
+[^2]: [Tập 8, Số 2, năm 2011](https://libap.nhu.edu.tw:8081/Ejournal/AO01080206.pdf) — Tạ Kỷ Khang (Xie Jikang), 〈Thảo luận về phòng thủ Đài Loan của Thiệu Hữu Liêm (1891–1894) — Lấy việc xây dựng Dương vụ làm ví dụ〉, _Nam Khai Học báo_.
 
-[^3]: [Viện Nghiên cứu Lịch sử Hiện đại, Viện Hàn Lâm Sinica](https://www.mh.sinica.edu.tw/Default.aspx) — Hứa Tuyết Kỳ, "Thiệu Hữu Minh với Chính sách Tự cường Mới", ghi lại trong _Hội thảo Phong trào Tự cường thời kỳ cuối Thanh_.
+[^3]: [Viện Nghiên cứu Lịch sử Hiện đại thuộc Trung ương Nghiên cứu](https://www.mh.sinica.edu.tw/Default.aspx) — Hứa Tuyết Cơ (Xu Xueji), 〈Thiệu Hữu Liêm và Tân chính Tự cường〉, trong _Luận văn Hội thảo về Phong trào Tự cường thời kỳ nhà Thanh_.
 
-[^4]: [mục "Thiệu Hữu Minh"](https://tm.ncl.edu.tw/) — Thư viện Quốc gia, Hệ thống _Ký ức Đài Loan_.
+[^4]: [Mục từ "Thiệu Hữu Liêm"](https://tm.ncl.edu.tw/) — Thư viện Quốc gia, Hệ thống _Ký ức Đài Loan_.
 
-[^5]: [Nhà xuất bản Chính Trung, năm 1984](https://books.google.com.tw/books?id=0XQ-AAAAMAAJ) — Quách Đình Dĩ, _Tóm tắt Sự kiện Lịch sử Đài Loan_.
+[^5]: [Nhà xuất bản Chính Trung, năm 1984](https://books.google.com.tw/books?id=0XQ-AAAAMAAJ) — Quách Đình Dĩ (Guo Tingyi), _Khái lược sự kiện lịch sử Đài Loan_.
 
-[^6]: [dẫn từ tài liệu lịch sử](https://m2.allhistory.com/detail/591ac28f55b5427dfa017735) — Toàn Tri Thức, "Phủ Đài Bắc".
+[^6]: [Trích dẫn từ tài liệu văn hiến lịch sử](https://m2.allhistory.com/detail/591ac28f55b5427dfa017735) — Toàn Tri Thức, 〈Phủ Đài Bắc〉.
 
-[^7]: [Học tập từ khóa](https://www.ehanlin.com.tw/app/keyword/%E5%9C%8B%E4%B8%AD/%E6%AD%B7%E5%8F%B2/%E9%82%B5%E5%8F%8B%E6%BF%82.html) — Học viện Hàn Lâm điểm mây, "Lịch sử trung học: Thiệu Hữu Minh".
+[^7]: [Học tập theo từ khóa](https://www.ehanlin.com.tw/app/keyword/%E5%9C%8B%E4%B8%AD/%E6%AD%B7%E5%8F%B2/%E9%82%B5%E5%8F%8B%E6%BF%82.html) — Học viện Vân Đàm Hàn Lâm, 〈Lịch sử Trung học: Thiệu Hữu Liêm〉.
 
-[^8]: [Số 22, tháng 6 năm 2015](http://www.observer-taipei.com/article.php?id=712) — Dương Phượng Bay, "Nói về các ga tàu thời Thanh ở Đài Loan", _Tạp chí Quan sát_.
+[^8]: [Số 22, tháng 6 năm 2015](http://www.observer-taipei.com/article.php?id=712) — Dương Bằng Phi (Yang Pengfei), 〈Bàn về ga tàu hỏa Đài Loan thời nhà Thanh〉, _Tạp chí Quan Sát_.
 
-[^9]: [Năm Quang Tự thứ 18](https://zh.wikisource.org/zh-hant/%E6%B8%85%E5%AD%A3%E8%87%BA%E7%81%A3%E6%B4%8B%E5%8B%99%E5%8F%B2%E6%96%99) — Tài liệu Lịch sử Nước ngoài Thanh ở Đài Loan, "Tuần phủ Đài Loan Thiệu Hữu Minh thư báo cáo tuyến đường sắt Đài Loan dừng tạm thời ở Tân Trúc".
+[^9]: [Năm Quang Tự thứ 18](https://zh.wikisource.org/zh-hant/%E6%B8%85%E5%AD%A3%E8%87%BA%E7%81%A3%E6%B4%8B%E5%8B%99%E5%8F%B2%E6%96%99) — Tư liệu Dương vụ Đài Loan thời Thanh, 〈Tấu báo của Tuần phủ Đài Loan Thiệu Hữu Liêm về việc tạm dừng đường sắt Đài Loan cho đến khi tới Tân Trúc〉.
 
-[^10]: [Quốc Sử Quán Tài liệu Đài Loan](https://www.th.gov.tw/) — Watanabe Yoshinori, _Sách hướng dẫn Đường sắt Đài Loan_, dịch bởi Hoàng Đức Phong.
+[^10]: [Viện Lưu trữ Quốc gia Đài Loan](https://www.th.gov.tw/) — Watanabe Keinosuke, _Sách đọc Đường sắt Đài Loan_, dịch bởi Hoàng Đắc Phong.
 
-[^11]: [ngày 2 tháng 2 năm 2023](https://column.chinadaily.com.cn/a/202302/02/WS63db6355a3102ada8b22d75e.html) — Vương Chí Phu, "Tuần phủ cuối cùng của Đài Loan", _China Daily_.
+[^11]: [Ngày 2 tháng 2 năm 2023](https://column.chinadaily.com.cn/a/202302/02/WS63db6355a3102ada8b22d75e.html) — Uông Nghị Phu (Wang Yifu), 〈Tuần phủ cuối cùng của Đài Loan〉, _China Daily_.
 
-[^12]: [mục "Thiệu Hữu Minh"](https://zh.wikipedia.org/zh-hant/%E9%82%B5%E5%8F%8B%E6%BF%82) — Wikipedia.
+[^12]: [Mục từ 〈Thiệu Hữu Liêm〉](https://zh.wikipedia.org/zh-hant/%E9%82%B5%E5%8F%8B%E6%BF%82) — Wikipedia.
 
-[^13]: [mục "Thiệu Xán"](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E7%81%BF) — Wikipedia.
+[^13]: [Mục từ 〈Thiệu Xán〉](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E7%81%BF) — Wikipedia.
 
-[^14]: [「Giấc mơ gãy trên cầu tà - Huyền thoại năm thế hệ gia tộc Thiệu Tư」](https://www.yuleshow.com/?p=448) — Một góc phúc lạc của Thiệu Tư Các.
+[^14]: [〈Giấc mộng tan nơi cầu nghiêng — Truyền kỳ năm đời phủ họ Thiệu tại Tà Kiều〉](https://www.yuleshow.com/?p=448) — Cuộc sống hạnh phúc của Mai Thụy Các chi hạnh phúc sinh hoạt.
 
-[^15]: [Giới thiệu nhân vật "Thiệu Tuân Mỹ"](https://www.dpm.org.cn/lemmas/241167.html) — Bảo tàng Cố cung.
+[^15]: [Giới thiệu nhân vật 〈Thiệu Huân Mỹ〉](https://www.dpm.org.cn/lemmas/241167.html) — Bảo tàng Cố Cung.
 
-[^16]: [mục "Hiệp ước Ili"](https://zh.wikipedia.org/zh-hant/%E4%BC%8A%E7%8A%81%E6%A2%9D%E7%B4%84) — Wikipedia.
+[^16]: [Mục từ 〈Hiệp ước Y Lý〉](https://zh.wikipedia.org/zh-hant/%E4%BC%8A%E7%8A%81%E6%A2%9D%E7%B4%84) — Wikipedia.
 
-[^17]: [năm 2006](https://www.sis.pku.edu.cn/teachers/docs/20190904102529178998.pdf) — Lý Dương Phàn, "Tăng Kỷ Trạch: Bắt đầu tin rằng Côn Lôn có những ngọn núi khác", ghi lại trong _Kiến thức Thế giới_.
+[^17]: [năm 2006](https://www.sis.pku.edu.cn/teachers/docs/20190904102529178998.pdf) — Lý Dương Phàm (Li Yangfan), 〈Tăng Kỷ Trạch: Khởi tín Côn Luân biệt hữu sơn〉, trong _Tri thức Thế giới_.
 
-[^18]: [「Thành phố Đài Bắc và Thiệu Hữu Minh」](https://culture.gov.taipei/) — Cục Văn hóa Thành phố Đài Bắc.
+[^18]: [〈Thành Đài Bắc và Thiệu Hữu Liêm〉](https://culture.gov.taipei/) — Cục Văn hóa Thành phố Đài Bắc.
 
-[^19]: [mục "Nhà máy máy Đài Bắc"](https://zh.wikipedia.org/zh-hant/%E5%8F%B0%E5%8C%97%E6%A9%9F%E5%99%A8%E5%B1%80) — Wikipedia.
+[^19]: [Mục từ 〈Cục máy móc Đài Bắc〉](https://zh.wikipedia.org/zh-hant/%E5%8F%B0%E5%8C%97%E6%A9%9F%E5%99%A8%E5%B1%80) — Wikipedia.
 
-[^20]: [「Đàm phán Hiroshima và sự không đủ Toàn quyền」](http://1872.cmhk.com/ziliaoku/5110.html) — Cơ sở dữ liệu Công ty Vận tải.
+[^20]: [〈Hội đàm Hiroshima và việc không đủ toàn quyền〉](http://1872.cmhk.com/ziliaoku/5110.html) — Cơ sở dữ liệu Cục Chiêu thương.
 
-[^21]: [「Sỉ nhục Hiroshima - Sự phá vỡ thực sự của mộng tưởng Thiên triều dưới đám mây chiến tranh Giáp Ngọ」](https://view.inews.qq.com/k/20260508A01P7U00) — Tencent News.
+[^21]: [〈Sứ giả bị khước từ tại Hiroshima — Sự tan vỡ thực sự của giấc mộng Thiên triều dưới bóng mây chiến tranh Giáp Ngọ〉](https://view.inews.qq.com/k/20260508A01P7U00) — Tencent News.

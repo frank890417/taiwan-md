@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T17:33:30+08:00",
-    "zhCommitHead": "215c50cea0",
+    "lastUpdated": "2026-12-06T17:34:14+08:00",
+    "zhCommitHead": "184de4370d",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -20,9 +20,9 @@
     "summary": {
       "en": {
         "total_zh": 1211,
-        "fresh": 1189,
+        "fresh": 1190,
         "stale": 5,
-        "metadata_stale": 13,
+        "metadata_stale": 12,
         "missing": 4,
         "orphan": 0
       },
@@ -129477,8 +129477,8 @@
           "sourceContentHash": "sha256:6ce83dd89e705886",
           "sourceBodyHash": "sha256:874193c9926520f1",
           "translatedAt": "2026-12-06T08:13:30.574654+00:00",
-          "translationLastCommit": "a97ff3f2",
-          "translationLastModified": "2026-11-24T14:14:21+08:00",
+          "translationLastCommit": "184de437",
+          "translationLastModified": "2026-12-06T17:33:30+08:00",
           "inferred": false,
           "footnoteDefs": 4,
           "bytes": 12265,
@@ -135649,8 +135649,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-06T13:51:05+08:00",
-          "translationLastCommit": "0183793a",
-          "translationLastModified": "2026-11-05T05:45:09+08:00",
+          "translationLastCommit": "184de437",
+          "translationLastModified": "2026-12-06T17:33:30+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 14703,
@@ -160113,20 +160113,18 @@
         "en": {
           "path": "en/People/hung-hsing-fu.md",
           "translatedFrom": "People/洪醒夫.md",
-          "sourceCommitSha": "6e8928c624",
+          "sourceCommitSha": "5359669ce8",
           "sourceContentHash": "sha256:7a0754dc62002a77",
           "sourceBodyHash": "sha256:f80ea3550618f493",
-          "translatedAt": "2026-12-02T11:16:37.193555+00:00",
+          "translatedAt": "2026-12-06T09:34:00.831246+00:00",
           "translationLastCommit": "11ab20f6",
           "translationLastModified": "2026-12-02T19:50:13+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 29330,
+          "bytes": 29282,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/hung-hsing-fu.md",
@@ -161809,8 +161807,8 @@
           "sourceContentHash": "sha256:c6c5b08befa8584a",
           "sourceBodyHash": "sha256:65be42b8cac6c9ca",
           "translatedAt": "2026-12-06T08:16:08.198722+00:00",
-          "translationLastCommit": "ca2ceca5",
-          "translationLastModified": "2026-10-10T23:40:35+08:00",
+          "translationLastCommit": "184de437",
+          "translationLastModified": "2026-12-06T17:33:30+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 6855,

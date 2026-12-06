@@ -1,9 +1,9 @@
 ---
-title: 'Hà Phi Bằng: Người làm truyền thông đã xây dựng tập đoàn xuất bản lớn nhất Đài Loan sau tám năm dẫn đầu thị trường và bảy năm thua lỗ liên tiếp'
-description: 'Một nhân vật truyền thông, người đã lãnh đạo thị trường trong tám năm, chịu lỗ bảy năm liên tục, và cuối cùng thành lập tập đoàn xuất bản lớn nhất Đài Loan.'
+title: 'Hà Phi Bằng'
+description: 'Nhà làm truyền thông và điều hành xuất bản tại Đài Loan, người đã sáng lập tờ Business Weekly vào năm 1987. Trong bảy năm đầu tiên, tạp chí liên tục thua lỗ hàng chục triệu Đài tệ, nhưng sau đó ông đã tự tay bàn giao quyền điều hành để giúp tạp chí hồi sinh, trở thành tuần báo kinh tế có lượng phát hành lớn nhất Đài Loan. Tập đoàn truyền thông Thành Bang do ông thành lập đã mua lại Pixnet vào năm 2007, mỗi năm đều dành 20% lợi nhuận để đầu tư vào các thử nghiệm kỹ thuật số; sau tám năm đã chuyển từ thua lỗ sang có lãi. Đây là hình ảnh thu nhỏ về sự sinh tồn của truyền thông báo in Đài Loan trước làn sóng kỹ thuật số. Ông đã được trao Giải thưởng Cống hiến Đặc biệt tại Giải Kim Đỉnh vào năm 2020.'
 date: 2026-03-26
 category: 'People'
-tags: ['Truyền thông đô thị', 'ngành xuất bản', 'chuyển đổi số', 'tự sự']
+tags: ['Truyền thông Thành Bang', 'Ngành xuất bản', 'Chuyển đổi số', 'Tự hào']
 subcategory: '數位與媒體'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-03-26
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'People/何飛鵬.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'c481d14f88'
 sourceContentHash: 'sha256:c6c5b08befa8584a'
 sourceBodyHash: 'sha256:65be42b8cac6c9ca'
-translatedAt: '2026-09-22T02:06:15+08:00'
+translatedAt: '2026-12-06T08:16:22.086481+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Năm 1987, Hà Phi Bằng sáng lập tạp chí Thương Chu (Commercial Weekly), và trong bảy năm đầu tiên, tờ báo này thua lỗ hàng chục triệu. Ngày nay, tập đoàn Truyền thông Thành Bang do ông thành lập không chỉ là vương quốc xuất bản lớn nhất Đài Loan mà còn là một trong số ít phương tiện truyền thông truyền thống sống sót qua làn sóng chuyển đổi số. Hành trình của ông chính là câu chuyện sinh tồn của báo chí giấy Đài Loan trước cú sốc kỹ thuật số.
