@@ -1,27 +1,27 @@
 ---
-title: 'Wanhua: O lugar mais movimentado de Taipei durante o domínio Qing, hoje é o distrito com a população mais velha de Taipei'
-description: "O Templo Longshan de Wanhua foi construído em 1738 por pessoas das três cidades de Quanzhou e tem 288 anos até 2026, sendo 137 anos mais antigo que o Distrito de Taipei da dinastia Qing. Uma briga entre Tong'a e os arredores em 1853 forçou as pessoas de Tong'an a se mudarem para Dazhong, semeando uma bifurcação nos dois séculos do norte de Taiwan. Após o período colonial japonês, foi renomeado como Wanhua, estabelecido como distrito em 1990 e ganhou o filme 'Wanhua' em 2010 por Chiu Cheng-che; seu índice de envelhecimento é atualmente de 320,78%, o mais alto da cidade. Esta rua, a mais antiga de Taipei, ainda tem incenso queimando no pátio do templo às seis da manhã."
+title: 'Wanhua (Manka): O lugar mais movimentado de Taipei durante a Dinastia Qing, agora o distrito com a maior idade média da cidade'
+description: "Manka é uma transliteração da palavra 'canoa' em língua Ketagalan. Em 1738, residentes de San-yi (Quanzhou) uniram fundos para construir o Templo Longshan, 137 anos antes da criação da Prefeitura de Taipei pelo governo Qing; em 1853, após um conflito armado conhecido como Dingxiaojiao, os derrotados habitantes de Tong'an foram empurrados para Dadaocheng, plantando a divergência que moldaria o norte de Taiwan por dois séculos. Durante o período colonial japonês, em 1920, o nome foi alterado para Wanhua; em 1990, o Distrito de Wanhua foi estabelecido; em 2010, Niu Cheng-ze lançou o filme 'Manka'. Hoje, seu índice de envelhecimento é de 320,78%, o mais alto de toda a cidade, mas às seis da manhã, o primeiro incenso no pátio do templo ainda queima, mantendo viva esta rua, a mais antiga de Taipei, que percorre seus caminhos há 288 anos."
 date: 2026-05-21
 category: 'Geography'
 tags:
   [
+    'Manka',
     'Wanhua',
-    'Wanhua',
-    'Taipei City',
-    'distrito histórico',
+    'Cidade de Taipei',
+    'Bairro Histórico',
     'Templo Longshan',
     'Bopiliao',
-    "briga Tong'a e arredores",
-    'indígenas Ketagalan',
-    'Concessão Chen Lai-chang',
-    'Uma prefeitura, dois cervos, três Wanhua',
-    'período Qing',
-    'Revisão urbana japonesa',
-    'Templo Qingshui Zushi',
-    'Templo Qingshan',
-    'Huaxi Street',
-    'Qingcao Alley',
-    'série de distritos históricos',
+    'Dingxiaojiao',
+    'Povo Ketagalan',
+    'Loja Chen Laizhangken',
+    'Um Governo, Dois Cervos e Três Manka',
+    'Período de Administração Qing',
+    'Reforma Urbana do Período Colonial Japonês',
+    'Templo do Patriarca Qingshui',
+    'Palácio Qingshan',
+    'Rua Huaxi',
+    'Beco das Ervas (Qingcao Xiang)',
+    'Série de Bairros Históricos',
   ]
 subcategory: '歷史街區 / 台北市萬華區'
 author: 'Taiwan.md Contributors'
@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:2be6a02448305e7a'
 sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-09-24T17:28:01.423011+00:00'
+translatedAt: '2026-12-06T00:37:52.378563+00:00'
 ---
 
 # Wanhua: O lugar mais movimentado de Taipé durante o período Qing, agora é o distrito com a população mais velha de Taipé
