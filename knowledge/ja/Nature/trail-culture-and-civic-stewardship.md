@@ -1,9 +1,9 @@
 ---
-title: '台湾の歩道文化と公民守護'
-description: '千里歩道協会からiTrailプラットフォームまで：台湾独自の歩道守護文化と公民科学の精神を探る'
+title: '台湾のトレイル文化と市民による守護'
+description: '2002年、林宗弘と徐銘謙が「石階再見」を発起し、山仲間に各地で破壊されたトレイルの工事写真を送ってもらいました。2006年には黄武雄、小野、徐仁修が千里トレイル運動を発起し、2012年には協会が「天然トレイル零損失、コンクリートトレイル零成長」を提唱しました。2024年6月に発足した iTrail 台湾トレイル守護ネットは、2026年10月までに2702件の報告を集積しました。協会ボランティアが双北（台北・新北）の郊外山岳トレイルの舗装状況を調査し、2014年に台北市のコンクリートトレイル比率がほぼ75%であることを公表、10年後の再調査では47%まで低下しましたが、双北のコンクリート舗装は依然として正味で約22キロメートル増加しています。'
 date: 2026-03-19
 category: 'Nature'
-tags: ['自然', '歩道', '公民科学', '生態保護']
+tags: ['自然', 'トレイル', '市民科学', '生態保全']
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣步道文化與公民守護.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:d52ac46a55e0087a'
 sourceBodyHash: 'sha256:7ff26ffe138f6405'
-translatedAt: '2026-10-10T16:15:51+08:00'
+translatedAt: '2026-12-05T23:48:20.047775+00:00'
 ---
 
 # 台湾の歩道文化と公民守護
