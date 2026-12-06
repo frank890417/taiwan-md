@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T07:19:57+08:00",
-    "zhCommitHead": "3c550d0f50",
+    "lastUpdated": "2026-12-07T07:49:03+08:00",
+    "zhCommitHead": "a37f545c80",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -60,18 +60,18 @@
       },
       "vi": {
         "total_zh": 1211,
-        "fresh": 1192,
+        "fresh": 1193,
         "stale": 9,
         "metadata_stale": 4,
-        "missing": 6,
+        "missing": 5,
         "orphan": 0
       },
       "id": {
         "total_zh": 1211,
-        "fresh": 1191,
+        "fresh": 1192,
         "stale": 6,
         "metadata_stale": 12,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "pt": {
@@ -92,9 +92,9 @@
       },
       "ar": {
         "total_zh": 1211,
-        "fresh": 1186,
+        "fresh": 1187,
         "stale": 7,
-        "metadata_stale": 12,
+        "metadata_stale": 11,
         "missing": 6,
         "orphan": 0
       },
@@ -109845,8 +109845,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-06T21:29:14+08:00",
-          "translationLastCommit": "e0f45bfe",
-          "translationLastModified": "2026-12-06T13:09:09+08:00",
+          "translationLastCommit": "a37f545c",
+          "translationLastModified": "2026-12-07T07:19:57+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 25521,
@@ -128684,12 +128684,12 @@
           "sourceCommitSha": "be13f04522",
           "sourceContentHash": "sha256:b7406ab07a0d09c2",
           "sourceBodyHash": "sha256:5c229e19645654a0",
-          "translatedAt": "2026-12-06T13:51:07+08:00",
+          "translatedAt": "2026-12-06T21:29:12+08:00",
           "translationLastCommit": "bd7fd92c",
           "translationLastModified": "2026-12-06T15:59:02+08:00",
           "inferred": false,
           "footnoteDefs": 1,
-          "bytes": 21042,
+          "bytes": 21182,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -128703,8 +128703,8 @@
           "sourceContentHash": "sha256:b7406ab07a0d09c2",
           "sourceBodyHash": "sha256:5c229e19645654a0",
           "translatedAt": "2026-12-06T21:29:14+08:00",
-          "translationLastCommit": "284a43dc",
-          "translationLastModified": "2026-12-06T16:58:37+08:00",
+          "translationLastCommit": "a37f545c",
+          "translationLastModified": "2026-12-07T07:19:57+08:00",
           "inferred": false,
           "footnoteDefs": 1,
           "bytes": 16639,
@@ -135422,7 +135422,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/yen-jui-chun.md",
+          "translatedFrom": "People/顏睿軍.md",
+          "sourceCommitSha": "2192aa16cc",
+          "sourceContentHash": "sha256:ba6b4135d8d1a424",
+          "sourceBodyHash": "sha256:314fa76e0cb366cc",
+          "translatedAt": "2026-12-06T21:29:14+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 12641,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/yen-jui-chun.md",
@@ -135763,12 +135776,12 @@
           "sourceCommitSha": "22286539e8",
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
-          "translatedAt": "2026-12-06T13:51:04+08:00",
+          "translatedAt": "2026-12-06T21:29:08+08:00",
           "translationLastCommit": "2a7d76c0",
           "translationLastModified": "2026-12-06T17:19:53+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 14820,
+          "bytes": 14992,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -206638,8 +206651,8 @@
           "sourceContentHash": "sha256:011b3f056f20f689",
           "sourceBodyHash": "sha256:5954629f667758fe",
           "translatedAt": "2026-12-06T21:29:14+08:00",
-          "translationLastCommit": "a8db8877",
-          "translationLastModified": "2026-09-15T06:16:40+08:00",
+          "translationLastCommit": "a37f545c",
+          "translationLastModified": "2026-12-07T07:19:57+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 28050,
@@ -225420,7 +225433,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Culture/taiwan-flower-tiles.md",
+          "translatedFrom": "Culture/台灣花磚.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:3b2fa8f442261e9f",
+          "sourceBodyHash": "sha256:7923b9b2a6e9979d",
+          "translatedAt": "2026-12-06T23:44:53.183053+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 6,
+          "bytes": 18548,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/taiwan-flower-tiles.md",
@@ -244437,20 +244463,18 @@
         "ar": {
           "path": "ar/Culture/taiwan-cats-eye-nephrite.md",
           "translatedFrom": "Culture/貓眼石.md",
-          "sourceCommitSha": "998b8bdb1",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:51233924254f4114",
           "sourceBodyHash": "sha256:3a79800811848f46",
-          "translatedAt": "2026-09-22T04:48:31+08:00",
+          "translatedAt": "2026-12-06T23:40:06.955698+00:00",
           "translationLastCommit": "2160db38",
           "translationLastModified": "2026-09-22T09:29:10+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 48679,
+          "bytes": 49153,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/taiwan-cats-eye-nephrite.md",
