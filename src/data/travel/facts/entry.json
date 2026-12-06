@@ -457,7 +457,10 @@
       "confidence": "high",
       "conflicts": [
         {
-          "claim": "移民署 2025-09-21 新聞稿寫「抵達臺灣前三天內」；該頁已被 2026-07-15 的放寬公告取代，不是現行規定。",
+          "claim": {
+            "zh": "移民署 2025-09-21 的舊公告寫抵達前 3 天內，2026-07-15 已放寬為 7 天。",
+            "en": "An older Immigration Agency notice (2025-09-21) said within 3 days before arrival; it was extended to 7 days on 2026-07-15."
+          },
           "sourceUrl": "https://www.immigration.gov.tw/5385/7229/7238/398036/",
           "sourceName": {
             "zh": "內政部移民署",
@@ -717,7 +720,7 @@
       "id": "entry.customs.alcohol",
       "claim": {
         "zh": "免稅酒類 1.5 公升（不限瓶數），限年滿 18 歲的旅客。",
-        "en": "The duty-free alcohol allowance is 1.5 litres (any number of bottles), for travelers aged 18 or over."
+        "en": "The duty-free alcohol allowance is 1.5 liters (any number of bottles), for travelers aged 18 or over."
       },
       "short": {
         "zh": "免稅酒 1.5 公升",
@@ -935,11 +938,11 @@
       "id": "entry.quarantine.meat-fine-asf",
       "claim": {
         "zh": "從近三年曾發生非洲豬瘟的國家違規攜帶豬肉產品入境，第一次罰新臺幣 200,000 元，第二次罰 1,000,000 元。",
-        "en": "Bringing pork products from a country that has had African swine fever in the past three years carries a NT$200,000 fine for a first offence and NT$1,000,000 for a second."
+        "en": "Bringing pork products from a country that has had African swine fever in the past three years carries a NT$200,000 fine for a first offense and NT$1,000,000 for a second."
       },
       "short": {
         "zh": "肉品第一次罰 200,000 元",
-        "en": "first meat offence NT$200,000"
+        "en": "first meat offense NT$200,000"
       },
       "sourceUrl": "https://asf.aphia.gov.tw/theme_data.php?theme=NewInfoListWS&sub_theme=asf&id=21216",
       "sourceName": {
@@ -955,7 +958,10 @@
       "confidence": "single",
       "conflicts": [
         {
-          "claim": "臺中關頁只寫法條區間「處新臺幣1萬元以上100萬元以下罰鍰」，沒列 20 萬／100 萬的裁罰基準。",
+          "claim": {
+            "zh": "臺中關頁只列法定罰鍰區間，新臺幣 1 萬元以上 100 萬元以下。",
+            "en": "the Taichung Customs page lists only the statutory range of NT$10,000 to NT$1,000,000."
+          },
           "sourceUrl": "https://web.customs.gov.tw/taichung/singlehtml/3148",
           "sourceName": {
             "zh": "財政部關務署臺中關",

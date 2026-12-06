@@ -398,8 +398,8 @@
     {
       "id": "getting-around.youbike.single-rental",
       "claim": {
-        "zh": "外國旅客可用 YouBike App 的『單次租車』以信用卡綁定租借，不需要台灣手機號碼；須先 Email 驗證。",
-        "en": "Visitors can rent YouBike through the app's single-rental mode by linking a credit card, with no Taiwan phone number needed; email verification comes first."
+        "zh": "外國旅客可用 YouBike App 的『單次租車』以信用卡綁定租借；須先 Email 驗證。",
+        "en": "Visitors can rent YouBike through the app's single-rental mode by linking a credit card; email verification comes first."
       },
       "short": {
         "zh": "單次租車用信用卡",
@@ -543,7 +543,7 @@
       },
       "short": {
         "zh": "直達車首班 05:58、末班 22:58",
-        "en": "express trains 05:58 to 22:58"
+        "en": "first express train 05:58, last 22:58"
       },
       "sourceUrl": "https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/departure.php?station=A12",
       "sourceName": {

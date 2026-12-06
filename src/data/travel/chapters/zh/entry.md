@@ -24,7 +24,7 @@ entry.visa-free.thai-bn-ph-docs
 entry.visa-free.activities
 ```
 
-有些國家還附帶出生地條件，上面的免簽名單會列出。免簽停留一般不能延期，英國與加拿大籍是上面那條例外。想用出境再入境來續天數，官方頁沒有規定可以；行程確定會超過天數，請先洽領事事務局。
+有些國家還附帶出生地條件，上面的免簽名單會列出。免簽停留一般不能延期，英國與加拿大籍是上面那條例外。行程確定會超過天數，請先洽領事事務局。
 
 ## 不在免簽名單怎麼辦
 
@@ -47,7 +47,7 @@ entry.voa.fee-and-stay
 
 ## 入國登記表什麼時候填
 
-入國登記表（TWAC）要在網路上先填好。{{claim:entry.twac.window}}{{claim:entry.twac.required}}如果你在網路上看到寫較短天數的舊說法，以上面這條為準。
+{{claim:entry.twac.window}}{{claim:entry.twac.required}}
 
 ```tw-fact
 entry.twac.free-online
@@ -111,7 +111,7 @@ entry.quarantine.meat-fine-asf
 entry.quarantine.meat-refusal
 ```
 
-肉製品是邊境查得最嚴的一類，起因是非洲豬瘟。不確定能不能帶，就走紅線檯，照現場指示處理。
+不確定能不能帶，就走紅線檯，照現場指示處理。
 
 ## 帶藥品入境要注意什麼
 
@@ -128,4 +128,4 @@ entry.medicine.herbal
 
 長期用藥的人，建議出發前請醫師開處方箋或證明文件，並且帶原包裝。
 
-入境之後的交通看[交通](/travel/getting-around/)，換錢與手機網路看[錢與連線](/travel/money-and-phone/)，季節與假期看[季節與假期](/travel/when-to-go/)。
+入境之後的交通看[交通](/travel/getting-around/)，換錢與手機網路看[錢與連線](/travel/money-and-phone/)，颱風與連假看[什麼時候來](/travel/when-to-go/)。

@@ -24,7 +24,7 @@ entry.visa-free.thai-bn-ph-docs
 entry.visa-free.activities
 ```
 
-Some countries carry extra conditions such as birthplace, and the visa-free table above lists them. Visa-free days cannot be extended, so count them before you book. Nothing in the official rules says that leaving and re-entering resets the count. If your plans will run past the limit, contact the Bureau of Consular Affairs first.
+Some countries carry extra conditions such as birthplace, and the visa-free table above lists them. Apart from the UK and Canada exception above, visa-free days cannot be extended, so count them before you book. If your plans will run past the limit, contact the Bureau of Consular Affairs first.
 
 ## What if my country is not on the visa-free list?
 
@@ -47,7 +47,7 @@ For anything else, see the [Bureau of Consular Affairs](https://www.boca.gov.tw/
 
 ## When do I fill in the arrival card?
 
-You file the Taiwan Arrival Card (TWAC) online before you travel. {{claim:entry.twac.window}} {{claim:entry.twac.required}} If you see an older, shorter window quoted elsewhere online, go by the rule above.
+{{claim:entry.twac.window}} {{claim:entry.twac.required}}
 
 ```tw-fact
 entry.twac.free-online

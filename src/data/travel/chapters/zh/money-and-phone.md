@@ -4,7 +4,7 @@
 
 {{claim:money-and-phone.currency.denominations}}
 
-現金不用帶很多，外國卡可以在 ATM 領新臺幣（見下一節）。夜市攤位、小店和早餐店可能只收現金，帶一些零鈔會方便。[夜市](/food/夜市文化)那篇有更多現場的樣子。
+現金不用帶很多，外國卡可以在 ATM 領新臺幣（見下一節）。身上帶一些零鈔，遇到不收卡的店會方便。[夜市](/food/夜市文化)那篇有更多現場的樣子。
 
 ## 外幣在哪裡換，ATM 領得到錢嗎？
 
@@ -26,7 +26,7 @@ money-and-phone.tax-refund.threshold
 money-and-phone.tax-refund.deadline
 ```
 
-店家若是特約商店，金額不大時可以在店裡直接退。{{claim:money-and-phone.tax-refund.on-the-spot-cap}} {{claim:money-and-phone.tax-refund.on-the-spot-lifetime}}
+{{claim:money-and-phone.tax-refund.on-the-spot-cap}} {{claim:money-and-phone.tax-refund.on-the-spot-lifetime}}
 
 超過現場退稅的範圍，或想在出境時辦，有兩條路：
 
@@ -51,6 +51,6 @@ money-and-phone.tax-refund.city-refund
 
 ## 帶來的電器能直接插嗎？
 
-{{claim:money-and-phone.power.voltage-sockets}} 手機充電器、吹風機這類電器，標示上寫有可用電壓，對了才能直接插。
+{{claim:money-and-phone.power.voltage-sockets}}
 
 行程接著往哪走，可以看[交通](/travel/getting-around/)和[什麼時候來](/travel/when-to-go/)。

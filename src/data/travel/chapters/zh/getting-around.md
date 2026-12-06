@@ -17,7 +17,7 @@ getting-around.airport-mrt.first-last
 getting-around.kaohsiung-metro.contactless-card
 ```
 
-想搭臺鐵或各縣市交通，就買儲值卡。
+想搭台北捷運或臺鐵，可以買儲值卡。
 
 ```tw-fact
 getting-around.metro-taipei.stored-value
@@ -29,13 +29,13 @@ getting-around.easycard.airport-counter
 
 ## 要搭高鐵，買單程票還是周遊券
 
-高鐵連接西部城市。只搭一兩趟，外籍旅客買單程票就有折扣。
+高鐵連接西部城市。外籍旅客買單程票有折扣：
 
 ```tw-fact
 getting-around.thsr.foreign-single-discount
 ```
 
-幾天內要來回好幾趟的話，再算周遊券划不划算。
+另有給外籍旅客的周遊券，可以跟單程票比價：
 
 ```tw-fact
 getting-around.thsr.pass.3-day-price
@@ -49,9 +49,9 @@ getting-around.thsr.pass.collect-ticket
 
 ## 臺鐵有周遊券嗎
 
-高鐵只到西部，花蓮、台東、宜蘭沒有高鐵，那一帶的鐵路是臺鐵。臺鐵的周遊券叫 TR-PASS。
+臺鐵有自己的路網，周遊券叫 TR-PASS。
 
-TR-PASS 有兩種：{{fact:getting-around.tra.tr-pass.price}}。
+TR-PASS 的全票價格是{{fact:getting-around.tra.tr-pass.price}}。
 
 ```tw-fact
 getting-around.tra.tr-pass.purchase
@@ -62,7 +62,7 @@ getting-around.tra.tr-pass.excluded-trains
 
 ## 短程移動可以用 YouBike 嗎
 
-可以。外國旅客可以用 YouBike App 的{{fact:getting-around.youbike.single-rental}}綁定租借，要先用 Email 驗證。
+可以。{{claim:getting-around.youbike.single-rental}}
 
 ```tw-fact
 getting-around.youbike.single-rental-deposit

@@ -4,7 +4,7 @@ This chapter covers the practical money and phone questions people ask before ar
 
 {{claim:money-and-phone.currency.denominations}}
 
-You do not need much cash, since you can withdraw NT$ from ATMs with a foreign card (see the next section). Keep some small notes and coins on you: small shops, breakfast places and [night market](/en/food/night-market-culture) stalls may not take cards.
+You do not need much cash, since you can withdraw NT$ from ATMs with a foreign card (see the next section). Keep some small notes and coins on you in case a shop or [night market](/en/food/night-market-culture) stall does not take cards.
 
 ## Where can I exchange money, and do ATMs take foreign cards?
 
@@ -51,6 +51,6 @@ Before you buy a SIM, check this: {{claim:basics.phone.volte}} The emergency-num
 
 ## Can I plug in what I brought?
 
-{{claim:money-and-phone.power.voltage-sockets}} Chargers and hair dryers list their accepted voltage on the label; check it before you plug in.
+{{claim:money-and-phone.power.voltage-sockets}}
 
 For where to go next, see [getting around](/en/travel/getting-around/) and [when to go](/en/travel/when-to-go/).

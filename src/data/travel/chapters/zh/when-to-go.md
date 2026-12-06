@@ -6,7 +6,7 @@
 
 {{claim:when-to-go.typhoon.season}}
 
-別的月份也可能有颱風，所以別把整趟行程押在某一週一定放晴。出發前一週開始看氣象署的颱風消息，比看月份有用。颱風來時，航班、離島船班和山區道路都可能受影響，要向各營運單位分別確認。
+別的月份也可能有颱風，所以別把整趟行程押在某一週一定放晴。出發前一週開始看氣象署的颱風消息。颱風來時，航班、離島船班和山區道路都可能受影響，要向各營運單位分別確認。
 
 ## 梅雨季是什麼時候
 
@@ -16,7 +16,7 @@
 
 「颱風假」的正式說法是停止上班上課。{{claim:when-to-go.typhoon.day-off}}所以同一個颱風，這個縣市放假、隔壁縣市照常上班，是正常的。
 
-對旅客更重要的是這一點。{{claim:when-to-go.typhoon.day-off-exempt}}要搭高鐵、捷運或班機，請看各家營運單位當天的公告。查各縣市狀況，請看[人事行政總處「天然災害停止上班及上課情形」](https://www.dgpa.gov.tw/typh/daily/nds.html)，睡前和起床後各看一次。商店餐廳是否營業不一定，出門前先確認。
+對旅客更重要的是這一點。{{claim:when-to-go.typhoon.day-off-exempt}}要搭高鐵、捷運或班機，請看各家營運單位當天的公告。查各縣市狀況，請看[人事行政總處「天然災害停止上班及上課情形」](https://www.dgpa.gov.tw/typh/daily/nds.html)。商店餐廳是否營業不一定，出門前先確認。
 
 ## 2027 年有哪些主要的連假和節日
 
@@ -35,7 +35,7 @@ when-to-go.holidays-2027.national-day
 
 ## 春節期間搭高鐵要注意什麼
 
-{{claim:when-to-go.lunar-new-year.thsr}}熱門車次很快售完，要搭高鐵就在開賣當天訂。小店可能休息，出門前先查營業時間。臺鐵的春節訂票日期，請看[臺灣鐵路公司官網](https://www.railway.gov.tw/)公告。
+{{claim:when-to-go.lunar-new-year.thsr}}要搭高鐵，記下開賣日期。臺鐵的春節訂票日期，請看[臺灣鐵路公司官網](https://www.railway.gov.tw/)公告。
 
 ## 想多讀
 

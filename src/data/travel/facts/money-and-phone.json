@@ -49,7 +49,7 @@
       "id": "money-and-phone.exchange.travelers-cheques",
       "claim": {
         "zh": "臺灣的商家多不收旅行支票，持旅行支票者要先到銀行換成新臺幣。",
-        "en": "Most shops in Taiwan do not accept traveler's cheques. Exchange them for NT$ at a bank first."
+        "en": "Most shops in Taiwan do not accept traveler's checks. Exchange them for NT$ at a bank first."
       },
       "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001064",
       "sourceName": {
@@ -240,8 +240,8 @@
     {
       "id": "money-and-phone.tax-refund.fee",
       "claim": {
-        "zh": "退稅業者可以從應退稅額中扣一定比率的手續費；費率由財政部所屬機關與業者議定，辦法條文沒有寫數字，退稅單上會揭露。",
-        "en": "Refund operators may deduct a service fee as a percentage of the refund. The rate is set by contract and is not in the regulation; it is disclosed on the refund form."
+        "zh": "退稅業者可以從應退稅額中扣一定比率的手續費；費率由財政部所屬機關與業者議定，退稅明細申請表與收據上要列出手續費資訊。",
+        "en": "Refund operators may deduct a service fee as a percentage of the refund. The rate is agreed between a Ministry of Finance agency and the operator, and the refund form and receipt must show the fee."
       },
       "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110023",
       "sourceName": {

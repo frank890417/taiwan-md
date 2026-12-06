@@ -6,7 +6,7 @@ This chapter covers which months to watch for typhoons and the plum rain, what a
 
 {{claim:when-to-go.typhoon.season}}
 
-Typhoons can come in other months too, so do not bet a whole itinerary on one dry week. Check the Central Weather Administration's typhoon updates before you travel. Flights, ferries to the outlying islands and mountain roads can all be disrupted, and each operator publishes its own notice.
+Typhoons can come in other months too, so do not bet a whole itinerary on one dry week. Check the Central Weather Administration's typhoon updates before you travel. Flights, ferries to the outlying islands and mountain roads can all be disrupted, so check each operator's notice.
 
 ## When is the plum rain?
 
@@ -16,7 +16,7 @@ Typhoons can come in other months too, so do not bet a whole itinerary on one dr
 
 Locals say "typhoon day" (颱風假); officially it is a suspension of work and school. {{claim:when-to-go.typhoon.day-off}} So it is normal for one county to close while its neighbor stays open for the same typhoon.
 
-This matters most for travelers: {{claim:when-to-go.typhoon.day-off-exempt}} A typhoon day does not mean transport stops, so read each operator's notice for high-speed rail, metro or flights. For closures, see the [Directorate-General of Personnel Administration (DGPA) status page](https://www.dgpa.gov.tw/typh/daily/nds.html) (in Chinese), and check it again before bed and after you wake up. Shops and restaurants may or may not open, so confirm before you go.
+This matters most for travelers: {{claim:when-to-go.typhoon.day-off-exempt}} A typhoon day does not mean transport stops, so read each operator's notice for high-speed rail, metro or flights. For closures, see the [DGPA status page](https://www.dgpa.gov.tw/typh/daily/nds.html) (in Chinese). Shops and restaurants may or may not open, so confirm before you go.
 
 ## Which days are the main holidays in 2027?
 
@@ -35,7 +35,7 @@ Attractions, trains and roads may be crowded on these days, so book lodging and 
 
 ## What should I know about high-speed rail at Lunar New Year?
 
-{{claim:when-to-go.lunar-new-year.thsr}} Popular departures sell out fast, so book on the day sales open. Small shops may close, so check opening hours before you go. For Taiwan Railway booking dates, see the notices on its [official site](https://www.railway.gov.tw/).
+{{claim:when-to-go.lunar-new-year.thsr}} If you plan to take the THSR, note the sale date. For Taiwan Railway booking dates, see the notices on its [official site](https://www.railway.gov.tw/).
 
 ## Further reading
 

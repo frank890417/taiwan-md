@@ -29,13 +29,13 @@ The three cards are EasyCard, iPASS and icash. Confirm that your route accepts t
 
 ## Should I buy a single THSR ticket or a pass?
 
-The High Speed Rail (THSR) runs between the western cities. If you only take a trip or two, a single ticket for foreign visitors is already discounted.
+The High Speed Rail (THSR) runs between the western cities. Foreign visitors get a discount on single tickets:
 
 ```tw-fact
 getting-around.thsr.foreign-single-discount
 ```
 
-A pass is worth working out only if you plan many trips in a few days. There are two passes.
+There are also passes for foreign visitors; compare them with single tickets:
 
 ```tw-fact
 getting-around.thsr.pass.3-day-price

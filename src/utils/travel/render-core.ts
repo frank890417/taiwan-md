@@ -250,7 +250,7 @@ export function renderVisaFree(
           if (!c.note) return esc(name(c));
           mark += 1;
           foot.push(
-            `<li value="${mark}">${esc(name(c))}：${esc(pick(c.note, lang))}</li>`,
+            `<li value="${mark}">${esc(name(c))}${lang === 'zh-TW' ? '：' : ': '}${esc(pick(c.note, lang))}</li>`,
           );
           return `${esc(name(c))}<sup>${mark}</sup>`;
         })
