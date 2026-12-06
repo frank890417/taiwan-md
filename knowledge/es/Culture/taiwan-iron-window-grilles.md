@@ -30,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:def335d4114c8b87'
+sourceCommitSha: 'cc8c43d5f9'
+sourceContentHash: 'sha256:aba76ea5609c1379'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-28T22:16:17.871049+00:00'
+translatedAt: '2026-12-05T23:48:58.207661+00:00'
 ---
 
 > **Resumen en 30 segundos:** Las rejas de hierro ya aparecían en la arquitectura taiwanesa durante el período japonés; la guerra interrumpió su producción por la recolección de metales, y a finales de los años 1960 y durante los 1970 se generalizaron con la vivienda y el suministro de acero. Cumplen funciones de seguridad, iluminación y decoración, y además dejan en la calle la profesión, la fe y la memoria familiar de los dueños. Este artículo recorre desde las 48 rejas de la Asamblea Provincial de Taiwán en 1958, hasta los registros de campo del estudio Lao Wu Yan, la preservación de las casas antiguas de Lukang y los edificios históricos, para explicar por qué un elemento de hierro sin firma puede convertirse en historia de la vida cotidiana.
@@ -131,9 +131,11 @@ Esta distinción puede parecer conservadora, pero es el respeto básico al prese
 
 La próxima vez que camines por un callejón de Taiwán, no te apresures a buscar una casa antigua bonita. Mira primero la ventana. Fíjate si tiene un ángulo asimétrico, un motivo que parece recuerdo de viaje, una flor medio tapada por una maceta, o un tramo de pintura negra ya desteñida. Ahí quizá no haya nombre de autor, pero alguien gesticuló frente al herrero, alguien la instaló por seguridad, y alguien puso en el exterior lo que más quiso dejar de su vida.
 
-## Lecturas complementarias
+## Lectura adicional
 
-Si quieres situar la reja en un marco arquitectónico más amplio, puedes continuar con la [arquitectura taiwanesa](/es/art/taiwanese-architecture/) en Taiwan.md, y comparar cómo los barrios históricos, el terrazo y la reutilización de casas antiguas preservan juntos la memoria del habitar.
+Si deseas situar las rejas de hierro en un contexto arquitectónico más amplio, puedes continuar leyendo [Arquitectura de Taiwán](/es/art/taiwanese-architecture/) en Taiwan.md y, a continuación, comparar cómo los barrios históricos, el terrazo y la reutilización de casas antiguas preservan juntos la memoria residencial.
+
+Otro adorno que, de igual manera, se incrusta en la fachada de una casa antigua y habla por una familia: véase «Azulejos florales de Taiwán».
 
 ## Referencias
 

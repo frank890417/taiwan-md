@@ -1,9 +1,9 @@
 ---
-title: 'Cultura de senderos en Taiwán y defensa ciudadana'
-description: 'Desde la Asociación de Senderos Mil Perros hasta la plataforma iTrail, explorando la cultura única de conservación de senderos y el espíritu científico ciudadano de Taiwán.'
+title: 'Cultura de los senderos en Taiwán y la protección ciudadana'
+description: 'En 2002, Lin Zong-hong y Xu Ming-qian lanzaron la campaña "Adiós a los escalones de piedra", pidiendo a los excursionistas que enviaran fotos de obras que dañaban los senderos en diversas regiones. En 2006, Huang Wu-xiong, Ono y Xu Ren-xiu iniciaron el Movimiento de Senderos de Mil Li; en 2012, la asociación propuso "Cero pérdida de senderos naturales y cero crecimiento de senderos de cemento". La red iTrail para la protección de los senderos de Taiwán, lanzada en junio de 2024, acumuló 2702 reportes para octubre de 2026. Los voluntarios de la asociación investigaron el pavimento de los senderos en las colinas de las zonas de Nueva Taipei y Taipéi, revelando en 2014 que la proporción de senderos de cemento en la ciudad de Taipéi era de casi el 75%; diez años después, una nueva inspección mostró que bajó al 47%, aunque el pavimento de cemento en las zonas de Nueva Taipei y Taipéi aumentó netamente unos 22 kilómetros.'
 date: 2026-03-19
 category: 'Nature'
-tags: ['Naturaleza', 'sendero', 'ciencia ciudadana', 'conservación ecológica']
+tags: ['naturaleza', 'senderos', 'ciencia ciudadana', 'conservación ecológica']
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣步道文化與公民守護.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:d52ac46a55e0087a'
 sourceBodyHash: 'sha256:7ff26ffe138f6405'
-translatedAt: '2026-10-10T16:15:51+08:00'
+translatedAt: '2026-12-05T23:33:45.793565+00:00'
 ---
 
 # Cultura de senderos en Taiwán y defensa ciudadana

@@ -1,6 +1,6 @@
 ---
-title: 'Los árboles de alineación de Taiwán: una calle que lleva el nombre de un árbol y una decisión de cien años sin resolver'
-description: 'El n.º 292 de la Sección 2 de la Calle Qiedong, en la ciudad de Changhua, toma su número de un viejo árbol de catalpa cuya edad es motivo de debate: la calle se adaptó al árbol, no el árbol a la calle. Desde la teoría de plantación de Tashiro Ando en 1898, la plantación masiva de alstonia (árbol de la pizarra) en los años 80, hasta la petición de más de seis mil personas en 2026 exigiendo la prohibición de la poda de decapitación (desmoche), cada generación de taiwaneses ha tomado decisiones sobre los árboles de sus calles. Sin embargo, esa guía de poda que establece «prohibición total», hasta hoy sigue siendo solo «para referencia y uso de las distintas agencias».'
+title: 'Árboles de alineación en Taiwán: una calle nombrada por árboles y una decisión inconclusa tras cien años'
+description: 'El destino de un árbol de alineación se decidió en gran parte el día que fue plantado en ese hoyo de dos metros de profundidad y uno punto dos metros de ancho. Desde la teoría de plantación de Tashiro Yasusada en 1898, pasando por los árboles de pizarra apodados «árboles políticos» en la década de 1980, hasta la petición firmada por más de 6,500 personas en 2026 para prohibir la poda drástica, cada generación de taiwaneses ha tomado decisiones por los árboles de las calles. Sin embargo, la directriz que indica «prohibición total» sigue siendo hoy solo una referencia para las distintas autoridades, y en treinta y seis años, los árboles de alineación de Taipéi solo han aumentado en poco más de mil ejemplares.'
 date: 2026-08-04
 category: 'Lifestyle'
 tags:
@@ -9,12 +9,12 @@ tags:
     'bosque urbano',
     'protección de árboles',
     'túnel verde',
-    'Señor Rey de los Árboles',
-    'poda de decapitación (desmoche)',
-    'Tashiro Ando',
-    'alstonia (árbol de la pizarra)',
-    'koelreuteria de Taiwán (árbol de la lluvia de oro)',
-    'Oficina de Parques',
+    'Shu Wang Gong',
+    'poda drástica',
+    'Tashiro Yasusada',
+    'árbol de pizarra',
+    'Koelreuteria elegans',
+    'Departamento de Parques',
   ]
 subcategory: '街景與公共空間'
 author: 'Taiwan.md'
@@ -35,10 +35,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣行道樹.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:7bab938a85015557'
 sourceBodyHash: 'sha256:800ceb548d451acd'
-translatedAt: '2026-09-24T18:18:15.131974+00:00'
+translatedAt: '2026-12-06T00:21:17.036354+00:00'
 ---
 
 # Los árboles de alineación de Taiwán: una carretera nombrada por un árbol, y una decisión que no se completó en cien años

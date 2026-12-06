@@ -1,36 +1,37 @@
 ---
-title: 'La sonrisa de un relicto glacial: la historia centenaria de las salamandras de Taiwán y el camino de su protección tecnológica'
-description: 'En las profundidades de las altas montañas de Taiwán, cinco especies endémicas de salamandra cargan en silencio la memoria de la era glacial. Son indicadores ecológicos de alta montaña y también la historia de un siglo de exploración científica constante, rectificación taxonómica e incluso sacrificio personal. El avance en tecnología de incubación artificial en 2025 trae nueva esperanza para estos "espíritus de la montaña que sonríen".'
+title: 'La sonrisa de los relictos glaciares: la historia centenaria de la salamandra de Taiwán y el camino de su protección tecnológica'
+description: 'En 1919, el erudito japonés Chu Nanrenbo recolectó en Alishan una especie de anfibio nunca antes vista. Taiwán cuenta con cinco especies endémicas de salamandra, que habitan en las cabeceras de arroyos a más de 2000 metros de altitud, constituyendo el límite sur de la distribución mundial del género Hynobius. En 2016, el doctor Lai Junxiang falleció al caer por un acantilado mientras realizaba un estudio en el pico norte de Qilai. Desde 2023, el equipo del profesor Zhu You-tian de la Universidad Nacional de Taiwán, en colaboración con Taiwan Mobile, ha llevado a cabo la incubación artificial de la salamandra de Guanwu, alcanzando una tasa de eclosión del 95 %. En enero de 2025, la Administración del Parque Nacional Shei-Pa anunció que la identidad de dos de esas especies había sido confundida durante un siglo.'
 date: 2026-04-26
-author: 'idlccp1984'
-category: Nature
+category: 'Nature'
 tags:
   [
-    salamandras,
-    relicto glacial,
-    endémico de Taiwán,
-    espíritus de la montaña que sonríen,
-    Lü Guangyang,
-    Lai Junxiang,
-    Zhu Youtian,
-    incubación artificial,
-    conservación ecológica,
-    cambio climático,
-    Parque Nacional Shei-Pa,
-    Taiwan Mobile,
-    Universidad Nacional de Taiwán,
+    'salamandra',
+    'relictos glaciares',
+    'especies endémicas de Taiwán',
+    'espíritus alpinos sonrientes',
+    'Lü Guangyang',
+    'Lai Junxiang',
+    'Zhu You-tian',
+    'incubación artificial',
+    'conservación ecológica',
+    'cambio climático',
+    'Parque Nacional Shei-Pa',
+    'Taiwan Mobile',
+    'Universidad Nacional de Taiwán',
   ]
-readingTime: 15
+subcategory: '野生動物'
+author: 'idlccp1984'
+featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
+readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Nature/台灣山椒魚.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Nature/台灣山椒魚.md'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:f7dcaba73d149276'
 sourceBodyHash: 'sha256:af337db2aac9897d'
-translatedAt: 2026-05-01T20:54:23+08:00
-featured: false
+translatedAt: '2026-12-05T22:53:11.860813+00:00'
 ---
 
 > **Panorama en 30 segundos:** En esta isla subtropical de Taiwán habitan cinco especies de reliquias de la era glacial: las salamandras de montaña. Sobreviven en silencio en los arroyos de alta montaña, por encima de los 2000 metros de altitud, y sus ojos redondos y la curva ascendente de sus comisuras les han valido el apodo de "sonrisas vivientes". Desde un error taxonómico de hace un siglo hasta décadas de incansable búsqueda por parte de científicos, e incluso el sacrificio de vidas humanas, la historia de las salamandras de Taiwán es un milagro ecológico y una profunda reflexión sobre la coexistencia entre el ser humano y la naturaleza. En 2025, Taiwan Mobile y el equipo del profesor Zhu Youtian de la Universidad Nacional de Taiwán lograron con éxito la incubación artificial, abriendo un rayo de esperanza para el futuro de estos espíritus de la montaña.
