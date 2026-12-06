@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T11:12:04+08:00",
-    "zhCommitHead": "d7a65a859b",
+    "lastUpdated": "2026-12-06T11:27:52+08:00",
+    "zhCommitHead": "a6f9f09bcf",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -28,17 +28,17 @@
       },
       "ja": {
         "total_zh": 1211,
-        "fresh": 1185,
+        "fresh": 1186,
         "stale": 4,
         "metadata_stale": 18,
-        "missing": 4,
+        "missing": 3,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1211,
-        "fresh": 1178,
+        "fresh": 1179,
         "stale": 8,
-        "metadata_stale": 20,
+        "metadata_stale": 19,
         "missing": 5,
         "orphan": 0
       },
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1211,
-        "fresh": 1183,
+        "fresh": 1184,
         "stale": 5,
         "metadata_stale": 19,
-        "missing": 4,
+        "missing": 3,
         "orphan": 0
       },
       "vi": {
@@ -51094,8 +51094,8 @@
           "sourceContentHash": "sha256:4be9409cec6c3551",
           "sourceBodyHash": "sha256:34547022abab25ff",
           "translatedAt": "2026-12-06T01:39:02.407414+00:00",
-          "translationLastCommit": "241fc217",
-          "translationLastModified": "2026-11-20T02:32:48+08:00",
+          "translationLastCommit": "a6f9f09b",
+          "translationLastModified": "2026-12-06T11:12:04+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 75178,
@@ -82086,7 +82086,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Society/taiwan-fraud-and-anti-fraud.md",
+          "translatedFrom": "Society/台灣的詐騙與打詐.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:7e65f8502d11caf3",
+          "sourceBodyHash": "sha256:a65ee738971af088",
+          "translatedAt": "2026-12-06T03:08:26.334092+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 52198,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -82095,7 +82108,20 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Society/taiwan-fraud-and-anti-fraud.md",
+          "translatedFrom": "Society/台灣的詐騙與打詐.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:7e65f8502d11caf3",
+          "sourceBodyHash": "sha256:a65ee738971af088",
+          "translatedAt": "2026-12-06T03:17:43.650473+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 56927,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Society/taiwan-fraud-and-anti-fraud.md",
@@ -162491,20 +162517,18 @@
         "ko": {
           "path": "ko/People/wu-ming-yi.md",
           "translatedFrom": "People/吳明益.md",
-          "sourceCommitSha": "d0a3d68bdb",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:4084ed4b3480a75a",
           "sourceBodyHash": "sha256:70f421624b5717be",
-          "translatedAt": "2026-12-02T20:32:20.764978+00:00",
+          "translatedAt": "2026-12-06T03:12:24.805023+00:00",
           "translationLastCommit": "87b8a46d",
           "translationLastModified": "2026-12-03T06:10:43+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 48250,
+          "bytes": 48078,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/People/wu-ming-yi.md",
