@@ -1,16 +1,16 @@
 ---
-title: 'Threads di Taiwan: Dari "Saya Makan Sedikit" hingga Kartu Pelajar Mesir, Bagaimana Sebuah Dinding Status Berubah Menjadi Pasar Malam Digital'
-description: 'Pada akhir tahun 2025, sebuah kartu pelajar Universitas Nasional Taiwan yang ditemukan di dekat Sphinx di Mesir menjadi viral di Threads untuk pencarian lintas negara; di dinding status yang sama, foto makanan dari wisatawan Jepang dan Korea akan mengundang komentar kucing "Halo, saya makan sedikit". Fenomena "Cui" di Taiwan mencampuradukkan unggahan tidak penting, bantuan antar sesama, meme, dan diskusi publik, membuat orang asing duduk di meja yang sama untuk sejenak, lalu meneruskan cerita tersebut ke tempat yang jauh.'
+title: 'Threads di Taiwan: Dari "Saya Makan Sedikit" hingga Kartu Pelajar Mesir, Bagaimana Sebuah Dinding Dinamis Tumbuh Menjadi Pasar Malam Digital'
+description: 'Alat iklan Meta di Taiwan dapat menjangkau 6,65 juta pengguna Threads, sekitar hampir tiga puluh persen populasi internet seluruh Taiwan, platform yang dijuluki "Cru" ini menjadi tempat di mana generasi muda sangat bersedia untuk berbicara. Mulai dari "Saya adalah XX, Saya Tidak Setuju Sekolah Dimulai" musiman yang pesimis, hingga "Halo, Saya Makan Sedikit" yang mengalir di bawah foto makanan wisatawan Jepang-Korea, sampai satu kartu pelajar Universitas Taiwan yang hilang di Mesir ditemukan kembali berkat estafet lintas negara oleh netizen, pasar malam digital ini memasukkan postingan sia-sia, saling menolong, meme, dan diskusi publik ke dalam satu dinding dinamis yang sama, juga mengekspos risiko pemblokiran akun dan algoritma: relasi yang terakumulasi akun, hilang begitu saja.'
 date: 2026-03-24
 category: 'Technology'
 tags:
   [
-    'media sosial',
-    'budaya digital',
+    'Media Sosial',
+    'Budaya Digital',
     'Threads',
-    'meme',
-    'bantuan daring',
-    'budaya pemuda',
+    'Meme',
+    'Bantu Menolong Online',
+    'Budaya Pemuda',
   ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 45
 curation: 'incubating'
 translatedFrom: 'Technology/Threads在台灣.md'
-sourceCommitSha: '1ec0df23b'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:7fe5c0e65f686049'
 sourceBodyHash: 'sha256:9ab688e1a6cc5330'
-translatedAt: '2026-11-02T04:27:01.203190+00:00'
+translatedAt: '2026-12-06T05:54:37.207815+00:00'
 ---
 
 # Threads di Taiwan: Dari "Halo, Saya Makan Sedikit" hingga Kartu Mahasiswa Mesir, Bagaimana Sebuah Tembok Dinamis Menjelma Menjadi Pasar Malam Digital

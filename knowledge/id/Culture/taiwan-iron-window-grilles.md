@@ -30,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:def335d4114c8b87'
+sourceCommitSha: 'cc8c43d5f9'
+sourceContentHash: 'sha256:aba76ea5609c1379'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-28T23:10:50.189582+00:00'
+translatedAt: '2026-12-06T05:16:01.708591+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Jendela besi sudah muncul di arsitektur Taiwan pada masa pendudukan Jepang, terhenti karena pengumpulan logam saat perang, dan pada akhir 1960-an hingga 1970-an menyebar ke perumahan biasa seiring dengan pasokan perumahan dan baja. Ia menggabungkan fungsi anti-maling, pencahayaan, dan dekorasi, serta menaruh pekerjaan, kepercayaan, dan kenangan keluarga pemilik rumah di jalan. Artikel ini menelusuri dari 48 panel jendela Dewan Perwakilan Rakyat Taiwan tahun 1958, ke catatan lapangan Studio Lao Wu Yan, rumah tua Lukang dan pelestarian bangunan sejarah, menjelaskan mengapa sejenis komponen besi tanpa tanda tangan bisa menjadi sejarah kehidupan rakyat biasa.
@@ -133,7 +133,9 @@ Lalu kali depan lewat gang Taiwan, coba jangan buru-buru cari satu rumah tua bag
 
 ## Bacaan Lanjutan
 
-Kalau mau taruh jendela besi ke konteks arsitektur lebih luas, lanjut baca [Arsitektur Taiwan](/id/art/taiwanese-architecture/) di Taiwan.md, lalu bandingin kawasan sejarah, teraso, dan pemanfaatan ulang rumah tua gimana bersama-sama melestarikan kenangan mendiami.
+Jika Anda ingin menempatkan jendela besi berhias (tiechuanghua) kembali ke dalam konteks arsitektur yang lebih luas, Anda dapat melanjutkan dengan membaca [Arsitektur Taiwan](/id/art/taiwanese-architecture/) di Taiwan.md, lalu membandingkan bagaimana distrik bersejarah, lantai terrazzo, dan penggunaan kembali rumah tua bekerja sama dalam melestarikan memori hunian.
+
+Jenis dekorasi lain yang tertanam pada fasad rumah tua dan "berbicara" mewakili identitas sebuah keluarga dapat dilihat dalam 〈[Ubin Berhias Taiwan](/id/culture/taiwan-flower-tiles/)〉.
 
 ## Referensi
 

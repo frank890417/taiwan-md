@@ -19,10 +19,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/林爽文事件.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:8769d861b656bda2'
-sourceBodyHash: 'sha256:e4ff63840e8f7331'
-translatedAt: '2026-11-19T11:41:53.213712+00:00'
+sourceCommitSha: 'cc8c43d5f9'
+sourceContentHash: 'sha256:f71ad61008d61c9c'
+sourceBodyHash: 'sha256:c6270640e6c62260'
+translatedAt: '2026-12-06T05:46:33.018384+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Akhir 1786, konflik lokal di Daliyi, Changhua, melebar menjadi salah satu pemberontakan rakyat terbesar pada masa pemerintahan Qing di Taiwan. Tindakan Lin Shuangwen, Zhuang Datian, Jin Niang, dan lainnya memaksa pemerintah Qing mengirim pasukan dari provinsi lain, dan setelah perang mengatur ulang kebijakan pelabuhan lintas, pasukan tuna, dan pembangunan benteng. Artikel ini tidak hanya mengisahkan peristiwa sebagai «penindakan pemberontakan oleh pasukan Qing», melainkan menanyakan bagaimana sebuah perang mengubah cara kekaisaran memerintah Taiwan.
@@ -46,18 +46,20 @@ Di sini tidak boleh menyederhanakan "Tiandihui" menjadi organisasi pemberontak y
 
 Bulan ke-11 tahun ke-51 Qianlong, Lin Shuangwen mengibarkan bendera memberontak melawan pejabat. Awal 1787, pemberontak merebut Changhua, membunuh Gubernur Taiwan Sun Jingsui. Di jalur utara ada pendukung yang menyerbu Zhujian, di jalur selatan Zhuang Datian mengumpulkan anggota organisasi, perang di sekitar Fengshan membentuk garis pertempuran lain. Pameran sejarah Museum Sastra Nasional Taiwan mengaitkan pengepungan kota dan respons ini, menunjukkan peristiwa bukan sekadar rusuhan satu desa, melainkan perang wilayah yang cepat tersambung.[^1]
 
-## Mengapa Satu Kota Bertahan Lama Begitu
+## Mengapa Sebuah Kota Bertahan Begitu Lama
 
-Pasukan Lin Shuangwen pernah lama mengepung kota Zhuluo. Laporan berbahasa Inggris menyatakan, setelah kehilangan kota, Zhuluo kembali diepung sekitar enam bulan, pasukan bantuan yang dikirim pengadilan Qing sekali pun kemajuan terbatas, hanya bisa beralih ke pertahanan. Detail ini penting, karena menjelaskan perang tidak segera berakhir begitu tentara Qing tiba di Taiwan, melainkan kota lokal, makanan, pasukan bantuan, dan topografi bersama menentukan perang.[^3]
+Pasukan Lin Shuangwen pernah mengepung kota Zhuluo dalam waktu yang lama. Laporan berbahasa Inggris menunjukkan bahwa setelah jatuh, Zhuluo kembali terkepung selama sekitar enam bulan; pasukan bantuan yang dikirim oleh pemerintah Qing sempat mengalami kemajuan yang terbatas dan terpaksa beralih ke mode bertahan. Detail ini sangat penting karena menunjukkan bahwa perang tidak langsung berakhir begitu pasukan Qing tiba di Taiwan, melainkan situasi pertempuran ditentukan bersama oleh kota-kota lokal, persediaan pangan, pasukan bantuan, serta kondisi medan. [^3]
 
-![Gambar pelepasan pengepungan Zhuluo dalam "Gambar Perang Penentangan Taiwan", menggambarkan medan perang tentara Qing menembus pengepungan dan topografi kota. Gambar berdomain publik Wikimedia Commons, menggunakan tautan panas langsung.[^10]](https://commons.wikimedia.org/wiki/Special:FilePath/1787_to_1788_Lifting_the_Siege_at_Zhuluo.jpg)
+![Gambar pelepasan pengepungan Zhuluo dalam 《平定臺灣戰圖》, menggambarkan medan perang dan topografi kota saat pasukan Qing menembus pengepungan. Gambar adalah file domain publik dari Wikimedia Commons, digunakan langsung melalui URL panas.](https://commons.wikimedia.org/wiki/Special:FilePath/1787_to_1788_Lifting_the_Siege_at_Zhuluo.jpg)
 
-Zhuluo kemudian berganti nama Chiayi, biasanya dicatat sebagai hasil penghargaan Kaisar Qianlong kepada warga yang mempertahankan kota. Nama tempat ini masih dipakai sampai sekarang, tapi juga meninggalkan pertanyaan lain: ketika sebuah kota karena membantu pejabat mempertahankan kota mendapat nama baru, pilihan hidup warga lokal bagaimana ditulis ulang menjadi kisah kesetiaan kekaisaran?[^4]
+_Sumber gambar: Wikimedia Commons, domain publik. [^10]_
 
-Pengadilan Qing berturut-turut mengirim Admiral Angkatan Laut/Darat dan Gubernur Jenderal ke pulau memimpin perang, tetap tidak bisa cepat mengakhiri perang. Hingga Fuk'anggan memimpin pasukan unggulan yang dikumpulkan lintas provinsi tiba di Taiwan, situasi baru berbalik perlahan. Berbagai sumber catatan susunan pasukan dan jumlah orang tidak sepenuhnya sama, sehingga artikel ini tidak menjadikan satu angka sebagai jawaban tunggal, hanya mengonfirmasikan fakta yang ditunjuk semua sumber: pengadilan Qing harus menggerakkan kekuatan militer lintas provinsi, dan menghabiskan waktu lebih dari setahun, baru bisa mengendalikan Taiwan kembali.[^3] [^5]
+Zhuluo kemudian berganti nama menjadi Chiayi, yang biasanya dicatat sebagai hasil dari penghargaan Kaisar Qianlong kepada penduduk kota yang telah bertahan. Nama tempat ini masih digunakan hingga saat ini, namun juga meninggalkan lapisan persoalan lain: ketika sebuah kota mendapatkan nama baru karena membantu pemerintah dalam mempertahankan kota, bagaimana pilihan bertahan hidup penduduk setempat ditulis ulang menjadi kisah kesetiaan terhadap kekaisaran? [^4]
+
+Pemerintah Qing mengirimkan laksamana laut dan darat serta gubernur umum untuk menyeberangi selat guna memimpin pasukan, namun tetap tidak dapat mengakhiri peperangan dengan cepat. Baru setelah Fu Kang-an memimpin pasukan elit yang dimobilisasi dari berbagai provinsi tiba di Taiwan, situasi mulai berbalik secara bertahap. Catatan dari berbagai sumber mengenai organisasi dan jumlah pasukan tidak sepenuhnya konsisten, oleh karena itu artikel ini tidak menetapkan satu angka tunggal sebagai jawaban mutlak, melainkan hanya mengonfirmasi fakta yang ditunjukkan oleh semua sumber: pemerintah Qing harus mengerahkan kekuatan militer lintas provinsi dan menghabiskan waktu lebih dari satu tahun untuk dapat kembali mengendalikan Taiwan. [^3] [^5]
 
 > **📝 Catatan Kurator**
-> Arti Zhuluo bukan hanya "bertahan". Ia membuat kekaisaran melihat, kota Taiwan, pelabuhan, dan masyarakat lokal harus dikelola bersama, tidak bisa hanya mengandalkan satu surat larangan. Kebijakan pelabuhan, tunten, dan pertahanan kota kemudian, semuanya adalah hasil kota ini mendorong bobot masyarakat lokal kembali ke hadapan kekaisaran.
+> Makna Zhuluo bukan sekadar "berhasil bertahan". Peristiwa ini membuat kekaisaran menyadari bahwa kota, pelabuhan, dan masyarakat lokal di Taiwan harus dikelola secara bersamaan, tidak bisa hanya mengandalkan selembar surat larangan. Kebijakan pelabuhan, tentara garnisun (_tunding_), dan pertahanan kota di masa mendatang adalah hasil dari bagaimana kota ini mendorong beban realitas masyarakat lokal kembali ke hadapan kekaisaran.
 
 ## Di Arsip Bukan Hanya Lin Shuangwen
 
@@ -69,20 +71,24 @@ Kisah Jin Niang sekaligus mengingatkan, arsip tidak sama dengan kebenaran transp
 
 Penelitian yang diterbitkan Institut Sejarah Taiwan Akademia Sinica, lalu membahas dari "Gambar Penentangan Taiwan" bagaimana pengadilan Qing memproduksi gambar perang. Penelitian menunjuk, gambar-gambar ini bukan hanya catatan medan perang, juga di bawah perintah Kaisar Qianlong diproduksi, untuk mempromosikan prestasi militer pengadilan Qing. Suku asli Taiwan, kota, dan topografi di lukisan, semuanya diletakkan ke sudut pandang kemenangan kekaisaran.[^7]
 
-## Bagaimana Satu Gambar Mengubah Perang Menjadi Kemenangan
+## Bagaimana Sebuah Gambar Mengubah Perang Menjadi Kemenangan
 
-![Gambar "Gambar Perang Penentangan Taiwan (Tujuh) Menangkap Kepala Pemberontak Lin Shuangwen", 1793, Yao Wenhan dkk melukis, koleksi Museum Seni Rupa Nasional Taiwan. Gambar berdomain publik Wikimedia Commons, menggunakan tautan panas langsung.[^12]](https://commons.wikimedia.org/wiki/Special:FilePath/Capture_of_the_rebel_chief_Lin_Shuangwen.jpg)
+![《平定臺灣戰圖（七）生擒逆首林爽文》，1793 年，姚文瀚等繪，國立臺灣美術館藏。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wiki/Special:FilePath/Capture_of_the_rebel_chief_Lin_Shuangwen.jpg)
 
-![Gambar perang Fangliao dalam "Gambar Perang Penentangan Taiwan", pemandangan menempatkan pegunungan, benteng, dan pasukan dalam satu pandangan. Gambar berdomain publik Wikimedia Commons, menggunakan tautan panas langsung.[^11]](https://commons.wikimedia.org/wiki/Special:FilePath/1787_Battle_at_Fangliao.jpg)
+_Sumber gambar: Wikimedia Commons, domain publik. [^12]_
 
-Museum Seni Rupa Nasional Taiwan melalui Google Seni & Budaya memberikan penjelasan karya, menyatakan "Gambar Perang Penentangan Taiwan" awalnya digambar sketsa oleh Fuk'anggan atas perintah kaisar, lalu diserahkan ke pelukis istana digambar ulang jadi dua belas gambar perang, 1793 selesai dan diserahkan untuk dilihat kaisar. Serangkaian gambar ini menata geografi medan perang, bangunan, tumbuhan, tokoh, dan dinamika pasukan dalam satu pandangan, juga mengubah perang menjadi bukti kemenangan yang bisa dilihat kaisar.[^8]
+![《平定臺灣戰圖》中的枋寮戰圖，畫面把山地、城寨與軍隊安排在同一個視野裡。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wiki/Special:FilePath/1787_Battle_at_Fangliao.jpg)
 
-Lin Shuangwen yang tertangkap di gambar bukan satu-satunya tokoh utama. Pemandangan lebih besar adalah lereng gunung, pasukan rahasia, kuda, bendera, dan pasukan resmi yang mengepungnya. Komposisi ini meletakkan kegagalan pribadi dalam narasi pemulihan tatanan kekaisaran, menjadikan "penangkapan hidup" sebagai titik akhir seluruh perang. Tetapi, gambar semakin lengkap, semakin perlu ditanyakan apa yang tidak digambar: rumah yang dibakar, warga kota kekurangan makanan, anggota organisasi yang terpaksa ikut, dan orang mati yang tidak meninggalkan nama.[^7] [^8]
+_Sumber gambar: Wikimedia Commons, domain publik. [^11]_
 
-Memori Budaya Nasional menyimpan "Bicara Situs Warisan Peristiwa Lin Shuangwen", menggambarkan peristiwa sebagai peristiwa anti-pejabat di Taiwan tahun Qianlong yang pengaruh luas, skala besar, juga menunjuk pejabat lokal menyelidiki terlalu keras adalah faktor peristiwa membesar. Sejenis bahan budaya lokal ini bisa melengkapi ingatan di luar medan perang, tapi di antaranya kata-kata seperti "revolusi" atau "anti-Qing", tetap harus disilangkan dengan bahan Museum Palace, makalah akademis, dan bahan museum, tidak bisa langsung dijadikan penafsiran tunggal.[^9]
+Deskripsi karya yang disediakan oleh Museum Seni Nasional Taiwan melalui Google Arts & Culture menunjukkan bahwa 《平定臺灣戰圖》 awalnya dibuat dalam bentuk sketsa oleh Fu Kang-an atas perintah Kaisar, yang kemudian dilukis ulang oleh pelukis istana menjadi dua belas gambar peperangan, dan diselesaikan pada tahun 1793 untuk dipersembahkan kepada Kaisar. Rangkaian citra ini menyusun geografi medan perang, arsitektur, flora, tokoh, serta dinamika pasukan dalam satu bidang pandang yang sama, sekaligus mengubah peristiwa perang menjadi bukti kemenangan yang dapat dinikmati oleh Kaisar. [^8]
+
+Lin Shuangwen yang tertangkap dalam gambar tersebut bukanlah satu-satunya protagonis. Bingkai yang lebih besar menampilkan kontur pegunungan, pasukan penyergap, kuda, panji-panji, serta tentara pemerintah yang mengepungnya. Komposisi ini menempatkan kegagalan individu ke dalam narasi pemulihan tatanan kekaisaran, menjadikan "penangkapan hidup-hidup" sebagai titik penutup dari seluruh peperangan tersebut. Namun, semakin lengkap sebuah citra, semakin penting untuk mempertanyakan apa yang tidak digambarkannya: rumah-rumah yang terbakar, penduduk kota yang kekurangan pangan, jemaah yang terpaksa terlibat, serta mereka yang tewas tanpa meninggalkan nama. [^7] [^8]
+
+〈Bicara Situs Warisan Peristiwa Lin Shuangwen〉 yang disimpan oleh Memori Budaya Nasional mendeskripsikan peristiwa ini sebagai insiden perlawanan terhadap pejabat di Taiwan yang berdampak luas dan berskala besar selama masa pemerintahan Qianlong, serta menunjukkan bahwa tindakan pemeriksaan yang berlebihan oleh pejabat lokal merupakan salah satu faktor meluasnya situasi tersebut. Data budaya lokal semacam ini dapat melengkapi ingatan di luar medan perang, namun istilah-istilah seperti "revolusi" atau "anti-Qing" di dalamnya tetap harus disesuaikan dengan data dari Museum Nasional Palace, makalah akademis, dan materi museum, serta tidak boleh langsung dianggap sebagai satu-satunya penjelasan. [^9]
 
 > **📝 Catatan Kurator**
-> Apa yang paling banyak ditinggalkan kekaisaran, sering kali adalah bagaimana ia menggambarkan kemenangan. Membaca sejarah Taiwan, masih harus mengalihkan pandangan ke orang-orang di pinggir gambar kemenangan. Gambar perang melukis topografi dan kekuatan pasukan penuh, tapi tidak akan untuk rumah yang dibakar, warga kota kekurangan makanan, dan orang mati tanpa nama meninggalkan posisi yang sama jelasnya.
+> Hal yang paling banyak ditinggalkan oleh sebuah kekaisaran sering kali adalah bagaimana ia mendeskripsikan kemenangannya. Saat membaca sejarah Taiwan, kita juga harus mengalihkan pandangan kepada orang-orang yang berada di pinggiran gambar kemenangan tersebut. Gambar peperangan melukiskan topografi dan kekuatan militer dengan sangat padat, namun tidak menyisakan ruang yang sama jelasnya bagi rumah-rumah yang terbakar, penduduk kota yang kelaparan, dan mereka yang tewas tanpa nama.
 
 ## Setelah Peristiwa, Taiwan Diatur Ulang
 
@@ -102,7 +108,9 @@ Jadi, pentingnya peristiwa Lin Shuangwen tidak hanya karena ia salah satu pember
 
 ## Bacaan Lanjutan
 
-Bisa lanjut membaca penelitian arsip Museum Palace, analisis gambar "Gambar Penentangan Taiwan" Institut Sejarah Taiwan Akademia Sinica, dan pameran tema masa Qing Museum Sastra Nasional Taiwan. Tiga masuk ini masing-masing dari arsip, gambar, dan pameran sastra, menyediakan metode baca sejarah yang berbeda.
+Anda dapat membaca lebih lanjut mengenai penelitian arsip di Museum Nasional Palace, analisis citra terhadap 《平定臺灣圖》 (Gambar Penaklukan Taiwan) oleh Institut Sejarah Taiwan Akademia Sinica, serta pameran tematik masa pemerintahan Qing di Museum Sastra Nasional Taiwan. Ketiga sumber ini menawarkan metode pembacaan sejarah yang berbeda melalui penyajian arsip, citra, dan sastra.
+
+- [Lin Shuangwen](/people/林爽文) — Tokoh utama dalam peristiwa ini
 
 ## Referensi
 
