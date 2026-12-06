@@ -35,6 +35,8 @@ export interface TravelFact {
   }>;
   expires?: string | null;
   note?: string;
+  /** 節日等有日期的事實：ISO 日期（YYYY-MM-DD），區間給首尾兩天 */
+  dates?: string[];
 }
 
 export type FactMap = Record<string, TravelFact>;
