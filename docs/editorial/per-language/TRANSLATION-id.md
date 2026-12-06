@@ -31,7 +31,7 @@ audience: 'translator (human + AI)'
 1. **`Taiwan` tanpa perubahan ejaan** di seluruh badan teks, frontmatter, keterangan gambar, dan deskripsi SEO — namanya sudah identik dalam Bahasa Indonesia, tidak perlu di-Indonesiakan. Bentuk institusional formal: **`Republik Tiongkok (Taiwan)`** — jangan pernah `Republik Tiongkok` sendirian (bisa tertukar dengan Republik Rakyat Tiongkok/RRT, nama resmi RRC).
 2. **Prinsip "negara" dipakai dengan percaya diri**: Taiwan.md menyebut Taiwan sebagai `negara` tanpa ragu-ragu — presiden, pemerintah, konstitusi, pemilu, kedaulatan. Hindari kalimat berpagar seperti "wilayah yang menyebut dirinya negara" atau "entitas yang mengklaim status negara" — pemagaran semacam itu adalah bentuk halus dari framing RRT, bukan netralitas.
 3. **Tiongkok / Tionghoa / Cina — tiga kata, tiga makna, jangan tertukar** (jebakan terbesar bahasa ini, lihat §1 dan §6): `Tiongkok` = negara RRT (geopolitik), `Tionghoa` = etnis/budaya Tionghoa (termasuk warisan leluhur sebagian orang Taiwan), `Cina` = istilah lama yang dihindari sejak Keppres No. 12/2014 karena konotasi diskriminatif era Orde Baru. Orang Taiwan disebut **`orang Taiwan`** — bukan `orang Tionghoa`, apalagi `orang Cina`.
-4. **Wade-Giles untuk nama tokoh dan tempat Taiwan, bukan pinyin RRT**: `Tsai Ing-wen` (bukan `Cai Yingwen`), `Kaohsiung` (bukan `Gaoxiong`), `Hsinchu` (bukan `Xinzhu`). Urutan nama: marga dulu, nama diri kemudian, tanpa dibalik ala Barat.
+4. **Wade-Giles untuk nama tokoh dan tempat Taiwan, bukan pinyin RRT**: `Tsai Ing-wen` (bukan `Cai Yingwen`), `Kaohsiung` (bukan `Gaoxiong`), `Hsinchu` (bukan `Xinzhu`). Urutan nama: marga dulu, nama diri kemudian, tanpa dibalik ala Barat. Nama politik yang pernah salah: 林濁水 = `Lin Cho-shui`, 陳忠信 = `Chen Chung-hsin`, 郭正亮 = `Kuo Cheng-liang`, 施明德 = `Shih Ming-teh`; 台獨 = `kemerdekaan Taiwan`.
 5. **Leksikon anti-framing RRT**: dilarang `Taiwan, Tiongkok`, `provinsi Taiwan`, `provinsi pemberontak`/`pulau pemberontak`, `otoritas Taipei`, `reunifikasi` (sebagai fakta), `pulau Taiwan` sebagai pengganti status negara, `satu Tiongkok` tanpa konteks bahwa itu adalah posisi RRT bukan fakta. Lihat tabel lengkap di §6.
 
 ## 1. Penyebutan negara / wilayah
@@ -46,6 +46,9 @@ audience: 'translator (human + AI)'
 | 中國            | **Tiongkok** / **Republik Rakyat Tiongkok (RRT)**                     | Merujuk negara RRT                                               | `Cina` dalam suara narasi Taiwan.md                                               | Selalu dibedakan dari Republik Tiongkok (Taiwan)                                                                                                                                                                                                                                                                                                                                                                                     |
 | 我國            | **Taiwan** / **negara kita** (bila suara adalah kutipan orang Taiwan) | Reformulasi sesuai konteks                                       | Terjemahan literal tanpa rekontekstualisasi                                       | Bergantung konteks kutipan                                                                                                                                                                                                                                                                                                                                                                                                           |
 | 台灣海峽        | **Selat Taiwan**                                                      | Geografi                                                         | `selat Taiwan` huruf kecil di awal kalimat                                        | Kapitalisasi standar nama geografis                                                                                                                                                                                                                                                                                                                                                                                                  |
+| 台獨 / 台獨黨綱 | **kemerdekaan Taiwan** / **platform kemerdekaan Taiwan**              | Selalu                                                           | `separatisme`, `kemerdekaria`                                                     | —                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| 民進黨          | **Partai Progresif Demokratik (DPP)**                                 | Selalu                                                           | `Demokrasi dan Keadilan`                                                          | —                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| 互不隸屬        | **tidak saling tunduk**                                               | Hubungan ROC–RRT                                                 | `tidak berada di bawah kontrol`                                                   | —                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
 **Tentang prinsip "negara" (poin TL;DR #2)**: hindari pelunakan seperti "wilayah otonom" atau "daerah yang diperebutkan" — itu konsesi ke narasi RRT, bukan netralitas. Pakai kosakata kenegaraan penuh: `presiden Taiwan`, `pemerintah Taiwan`, `pemilihan umum Taiwan`, `konstitusi Republik Tiongkok`, `kedaulatan Taiwan`, tanpa tanda kutip ironis atau kualifikasi berlebihan.
 
@@ -64,6 +67,10 @@ audience: 'translator (human + AI)'
 
 | 漢字            | Taiwan.md (id)                | Pinyin RRT (JANGAN) |
 | --------------- | ----------------------------- | ------------------- |
+| 林濁水          | **Lin Cho-shui**              | Lin Zhuoshui        |
+| 陳忠信          | **Chen Chung-hsin**           | Chen Zhongxin       |
+| 郭正亮          | **Kuo Cheng-liang**           | Guo Zhengliang      |
+| 施明德          | **Shih Ming-teh**             | Shi Mingde          |
 | 蔡英文          | **Tsai Ing-wen**              | Cai Yingwen         |
 | 賴清德          | **Lai Ching-te**              | Lai Qingde          |
 | 馬英九          | **Ma Ying-jeou**              | Ma Yingjiu          |
@@ -257,20 +264,6 @@ Indonesia adalah negara berpenduduk Muslim terbesar di dunia. Komunitas pekerja 
 | 總統府     | **`Kantor Kepresidenan`**                                                              | —                                                              |
 | 外交部     | **`Kementerian Luar Negeri`** (MOFA)                                                   | —                                                              |
 | 國軍       | **`Angkatan Bersenjata Taiwan`** / **`Tentara Republik Tiongkok`**                     | —                                                              |
-
-**Politik kemerdekaan Taiwan** (ditambahkan 2026-12-06, issue #2147: terjemahan 〈臺灣前途決議文〉 merusak istilah menjadi `kemerdekaria` dan menyebut DPP "Demokrasi dan Keadilan"):
-
-| 漢字           | Taiwan.md (id)                    | Jangan                                                                 |
-| -------------- | --------------------------------- | ---------------------------------------------------------------------- |
-| 台獨           | **`kemerdekaan Taiwan`**          | `separatisme`, `kemerdekaria`                                          |
-| 台獨黨綱       | **`platform kemerdekaan Taiwan`** | `garis partai kemandirian`                                             |
-| 臺灣前途決議文 | **`Resolusi Masa Depan Taiwan`**  | —                                                                      |
-| 互不隸屬       | **`tidak saling tunduk`**         | `tidak berada di bawah kontrol`                                        |
-| 林濁水         | **Lin Cho-shui**                  | Lin Yi-hsiung (orang lain)                                             |
-| 陳忠信         | **Chen Chung-hsin**               | Chen Shui-bian (orang lain)                                            |
-| 郭正亮         | **Kuo Cheng-liang**               | Guo Zhengliang                                                         |
-| 施明德         | **Shih Ming-teh**                 | Shi Ming-de                                                            |
-| 美麗島雜誌     | **majalah Formosa**               | `Indah Pulau` (`美麗島事件` = **Insiden Kaohsiung / Insiden Formosa**) |
 
 ## 6. Leksikon anti-kebocoran framing RRT
 

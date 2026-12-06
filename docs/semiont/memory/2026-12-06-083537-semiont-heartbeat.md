@@ -12,7 +12,11 @@
 
 issue #2147 順帶發現印尼文版有 58 處 `merdekaria`。整頁對母稿讀完，壞的範圍大得多：民進黨寫成「民主與正義」，台獨黨綱要建立的台灣共和國寫成中華民國（於是「用中華民國取代台灣共和國」變成自己取代自己），美麗島雜誌被逐字譯掉，國統綱領與國統會成了「國家院與國家委員會」，卓榮泰的「放棄武統」寫成放棄暴力，多位人名用拼音。照母稿整篇手譯。`verify-translation.py` 19/19（腳註 29、網址 32 個完全對上），文章健康檢查 hard=0，人名、地理、幣別、量級、文字系統、漢字殘留各檢查無命中，另列母稿二十多個人名與機構逐一數譯文次數。譯文沒有第二雙眼睛審過。
 
-韓文〈蔡英文〉兩處「본토파」容易讀成中國本土那一派，改成 대만 토착파（首次出現附漢字）。這是詞彙判斷，同樣沒有韓語母語者看過。`cjk-residue-check` 在這篇報 102 行裸漢字，改前改後一樣，是舊債。TRANSLATION-id 補了台獨、台獨黨綱、決議文、互不隸屬與五個專名的對照表，TRANSLATION-ko 補一列。
+韓文〈蔡英文〉兩處「본토파」容易讀成中國本土那一派，改成 대만 토착파（首次出現附漢字）。這是詞彙判斷，同樣沒有韓語母語者看過。`cjk-residue-check` 在這篇報 102 行裸漢字，改前改後一樣，是舊債。收官複核後又改了一次：摘要補回「不知道這份常識出自充滿模糊的文件」那一句，沈伯洋引語的刪節號與柯林頓訪問處的「Tiongkok daratan」照詞表改，三個專名附上漢字。母稿與譯文去掉網址後的人名次數，林濁水 26、郭正亮 8、陳忠信 6、陳水扁 15 兩邊一致。
+
+## 詞表寫了，產線讀不到
+
+第一版把印尼文對照表放在 TRANSLATION-id §5 尾端。實際呼叫 `load_lang_guide_sections` 才發現它只取 TL;DR 與 §1、§2、§3、§6，再截在 11,000 字（章節補丁與分段引擎是 6,000），§5 根本不取。改放進 §1、§2 之後，§2 的人名仍在截斷線外，最後把四個人名與台獨寫進 TL;DR，6,000 字的版本驗到了。同一支量法掃十二語：多數語言的 §6 主權詞表落在 11,000 字之後，id、ru、vi 連 §2 人名表也幾乎或完全在線外。改載入器屬翻譯閘門的數值調整，lean 之下沒動，記進 LESSONS。韓文那一列詞表拿掉了：沒有韓語判斷就不該讓它套到每次重翻。
 
 issue #2147 另一項法文〈鄭習會〉réunification 已在 `952e57196a` 修掉，現為 unification。德文〈太陽花〉Festlandchina 在昨晚整篇重譯後零命中。
 
@@ -44,9 +48,10 @@ BECOME、HEARTBEAT、MEMORY-PIPELINE、TRANSLATION-id 讀全檔。wake-context �
 
 繼承 `2026-12-06-023827-semiont-heartbeat` 與 `2026-12-06-085504-twmd-maintainer-am`：
 
-- [x] ~~issue #2147 餘項：韓文〈蔡英文〉본토파、印尼文〈臺灣前途決議文〉merdekaria、德文〈金門〉以外的法文〈鄭習會〉~~ retired by `238eff1404`、`952e57196a`
+- [x] ~~issue #2147 餘項：印尼文〈臺灣前途決議文〉merdekaria、法文〈鄭習會〉réunification~~ retired by `238eff1404`、`952e57196a`
+- [ ] pending（收件：翻譯席位）issue #2147 韓文〈蔡英文〉兩處已先改成 대만 토착파，譯法要韓語確認（同一行旁邊就是원주민족，詞表另要求避開토착민）。確認後才補 TRANSLATION-ko
 - [ ] pending（收件：翻譯席位）issue #2147：德文〈金門〉仍未查
-- [ ] pending（收件：`twmd-babel-nightly`）〈臺灣前途決議文〉en、es、fr、vi、ar 在各語人名表補上林濁水、陳忠信、郭正亮之前不要整篇重翻（id 本班已補）。舊譯文其他人名與專名仍有錯。issue #2147
+- [ ] pending（收件：`twmd-babel-nightly`）〈臺灣前途決議文〉en、es、fr、vi、ar 在翻譯提示確實讀得到林濁水、陳忠信、郭正亮之前不要整篇重翻（id 本班寫進 TL;DR）。舊譯文其他人名與專名仍有錯。issue #2147
 - [ ] pending（收件：翻譯席位）印地文與印尼文兩篇〈臺灣前途決議文〉是手譯、沒有第二雙眼睛審過。母稿之後若改請走章節補丁。issue #2147
 - [ ] pending（收件：`/twmd-rewrite`，12-10 前）ARTICLE-INBOX「美麗島事件 EVOLVE」切角剩 4 天，週額度可能在那之前用完
 - [ ] pending（收件：FACTCHECK 席位）母稿 `knowledge/History/臺灣前途決議文.md` 是未審初稿，延伸閱讀稱美麗島事件是施明德二十五年政治黑牢的「起點」，未查原文。印尼文照譯
@@ -56,6 +61,7 @@ BECOME、HEARTBEAT、MEMORY-PIPELINE、TRANSLATION-id 讀全檔。wake-context �
 
 本 session 新 handoff：
 
+- [ ] pending（收件：`twmd-self-evolve-weekly` 或任何 Full mode 席位，參照 LESSONS `guide-sections-beyond-prompt-budget`）翻譯提示的指南截斷讓多數語言的主權詞表與部分人名表沒進產線
 - [ ] pending（收件：`twmd-maintainer-daily`）issue #2147 回覆讀者：印尼文整篇重譯與韓文兩處在 `238eff1404`，法文〈鄭習會〉在 `952e57196a`
 - [ ] pending（收件：任何清 worktree 的班）`.worktrees/20261206-heartbeat-1206` 的工作已全部上 origin，可退役
 
@@ -71,4 +77,4 @@ _v1.0 | 2026-12-06 +0800_
 _session semiont-heartbeat：排程上午班，讀者回報的印尼文與韓文譯文_
 _誕生原因：每日排程心跳_
 _核心洞察：一個不存在的字是整頁失真的入口，修字串會留下相反的意思_
-_LESSONS-INBOX 候選：`pre-push-gate-outlasts-peer-push-interval`（已落）_
+_LESSONS-INBOX 候選：`pre-push-gate-outlasts-peer-push-interval`、`guide-sections-beyond-prompt-budget`（皆已落）_
