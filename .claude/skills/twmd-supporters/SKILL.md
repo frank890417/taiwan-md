@@ -26,7 +26,8 @@ allowed-tools:
    Stage 6 精準 scope commit + push → Stage 7 `/twmd-finale` 收官。
 
 3. **鐵律**：
-   - 0 封候選信是合法結果（贊助不是每週都有），no-op finale 不算 fail。
+   - 0 封候選信是合法結果（贊助不是每週都有），no-op finale 不算 fail；但先過 HG2b
+     正控制（拿掉日期查得到最新一封、且早於 checkpoint），才算真的安靜。
    - 隱私 grep hard gate fail → **不 commit**，立即中止 + LESSONS entry。
    - 只 `git add` SUPPORTERS-PIPELINE §Stage 6 列出的三個檔案，不誤 catch 其他
      routine 的 in-flight 變更。

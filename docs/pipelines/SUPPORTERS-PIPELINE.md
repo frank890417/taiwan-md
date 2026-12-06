@@ -3,9 +3,9 @@ title: 'SUPPORTERS-PIPELINE'
 description: 'Portaly 贊助通知信（Gmail）→ transactions.json SSOT → 兩個隱私分流 derived view（about-supporters.json / dashboard-supporters.json）。cron routine twmd-supporters-weekly 的 canonical SOP。'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v1.0'
-last_updated: 2026-07-12
-last_session: '2026-07-12-172122-manual'
+current_version: 'v1.1'
+last_updated: 2026-12-07
+last_session: '2026-12-07-011520-twmd-supporters-weekly'
 sister_docs:
   - 'FEEDBACK-TRIAGE-PIPELINE.md'
 upstream_canonical:
@@ -112,6 +112,16 @@ search_threads(query="from:portaly.cc after:{checkpoint-1d}")
 金額也要拉完整 body——第二次證實了理由：6/18 兩筆通知信 snippet 只顯示「您收到了一筆來自
 XX 的贊助支持」，完整 body 才看得到「每月定額 NT$200」。
 
+**HARD GATE（零命中先過正控制，v1.1）**：搜尋回 0 封時，先拿掉日期條件再查一次
+`from:portaly.cc`，取最新一封的日期（`get_message(METADATA_ONLY)` 即可）。兩種結果：
+
+1. 回得出信，且最新一封早於 checkpoint → 查法沒壞，這週的 0 是真的安靜，照下方 Stage 3 走 no-op。
+2. 回空集合、報錯、或最新一封晚於 checkpoint 卻沒被日期查到 → 查法或信箱通道壞了，
+   **不准寫 no-op**，memory 寫明「取不到」並把 Gmail 通道列為 blocked handoff。
+
+理由：「0 封」同時代表「沒人贊助」和「讀不到信」，兩者在輸出上逐字相同（REFLEXES #38
+零維度變體）。2026-10-26／11-30／12-07 三班各自想到要驗，pipeline 沒寫，第三次照 #15 落進閘門。
+
 ---
 
 ## Stage 3 — PARSE
@@ -188,6 +198,7 @@ routine 的 in-flight 變更也不誤 catch。
 | --- | ---------------------------------------------------- | ----- |
 | HG1 | BECOME micro mode ACK                                | 0     |
 | HG2 | 逐字讀 FULL_CONTENT，不靠 snippet 判斷金額/類型      | 2     |
+| HG2b | 0 命中先拿掉日期過正控制，才准走 no-op             | 2     |
 | HG3 | dry-run count 與正式寫入 count 一致                  | 3     |
 | HG4 | about-supporters.json 不含 `amount`                  | 5     |
 | HG5 | dashboard-supporters.json 不含 `name` / `message`    | 5     |
@@ -206,3 +217,5 @@ _v1.0 | 2026-07-12 | 2026-07-12-172122-manual session — 誕生：哲宇 direct
 一個禮拜跑一次」，把兩次人工執行（2026-06-14 / 2026-07-12）沉澱的 SOP（checkpoint 起點 /
 逐字讀信鐵律 / dry-run 先驗 / 隱私 grep hard gate）升格 canonical，供新 routine
 `twmd-supporters-weekly` 與手動 `/twmd-supporters` 共用。_
+
+_v1.1 | 2026-12-07 | 2026-12-07-011520-twmd-supporters-weekly — Stage 2 加 HG2b「零命中先過正控制」：10-26、11-30、12-07 三班都自己去驗 0 封是不是真的安靜，第三次寫進閘門。_

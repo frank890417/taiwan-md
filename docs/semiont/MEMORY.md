@@ -336,4 +336,5 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-06 | 130511-travel-handbook | 旅遊手冊第一期上線（四章中英、113 條帶核對日事實）；下午改版：先答後讀、對齊 /brand、一頁一事實 | 腳本量得到錨點，量不到改稿新句與碎念 | [→](memory/2026-12-06-130511-travel-handbook.md) |
 | 2026-12-06 | 162215-og-tile-share | 全站分享圖換成花磚版：13 語各一張，數字照首頁定義捨去成 1,200+／13／80+，字體與對比兩道閘門，資料刷新每天檢查 | 顯示數字的圖要有產生器和掛點，否則停在畫它那天 | [→](memory/2026-12-06-162215-og-tile-share.md) |
 | 2026-12-06 | 203707-semiont-heartbeat | 晚班：週額度 87% 進 reserve 保留線，只 pull 補齊落後的 42 個 commit 並巡邏，沒動內容；交接全是別席位或哲宇的 | 額度見底前一天，能做的最有用的事是別花它 | [→](memory/2026-12-06-203707-semiont-heartbeat.md) |
+| 2026-12-07 | 011520-twmd-supporters-weekly | 零封贊助信，拿掉日期查到最新一封在 checkpoint 前，真的安靜；NT$9,300 不變；正控制第三次靠自覺，寫成 HG2b 同步到 cron prompt | 計數寫在下一班會讀的地方，自律才會變閘門 | [→](memory/2026-12-07-011520-twmd-supporters-weekly.md) |
 | 2026-12-06 | 210847-twmd-routine-audit-weekly | 週自審 W49：1,011 commit，12-01〜03 日班停擺已由看門狗補上；routine-audit.py 因 commit 寫人話後標題沒有 routine 名而失明，兩條新教訓都標 distill_ready | 規則各自正確，交界處沒有主人 | [→](memory/2026-12-06-210847-twmd-routine-audit-weekly.md) |
