@@ -1,17 +1,17 @@
 ---
-title: "McDonald's Taïwanais (McDonald's Lok) : Le burger apparu devant la gare de Taipei, six ans avant l'original"
-description: "Ouverte en juillet 1978 devant la gare de Taipei, McDonald's Lok était présentée comme la première boutique de burgers taïwanaise. Il ne s'agissait pas du McDonald's américain, mais d'une marque locale née de l'imitation des processus de restauration rapide américains ; d'un simple restaurant rapide à deux étages, on peut voir comment la vie urbaine, la culture de la restauration hors du foyer et la souveraineté des marques se sont croisées dans les années 1980."
+title: "Mak Dang Le : le premier restaurant de hamburgers taïwanais devant la gare de Taipei, six ans avant l'arrivée de l'original"
+description: "Le 8 juillet 1978, devant la gare de Taipei, en face de l'hôtel Hilton, un restaurant rapide américain nommé « Mak Dang Le » a ouvert, servant hamburgers, frites et milkshakes, avec des places au deuxième étage, pour ceux qui veulent déjeuner en une quinzaine de minutes. Ce n'était pas le McDonald's américain, mais une expérience pilote du textile Chen Jin-ding, qui a passé cinq mois à la recherche, gérée par du personnel local ; six ans plus tard, l'original est arrivé et il a progressivement fermé. De ce magasin disparu, on peut voir comment la vie urbaine taïwanaise et la souveraineté des marques se sont croisées dans les années 1980."
 date: 2026-08-27
 category: 'Food'
 tags:
   [
-    'nourriture',
-    'gastronomie taïwanaise',
+    'cuisine',
+    'cuisine taïwanaise',
     'restauration rapide',
     'histoire des marques',
     'gare de Taipei',
     'années 1970',
-    "McDonald's Lok",
+    'Mak Dang Le',
   ]
 subcategory: '品牌史'
 author: 'Taiwan.md Contributors'
@@ -21,24 +21,24 @@ lastVerified: 2026-08-27
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Food/麥當樂.md'
-sourceCommitSha: 'b79e85b11'
-sourceContentHash: 'sha256:1eec7db88151a213'
-sourceBodyHash: 'sha256:09d674a05740ab52'
-translatedAt: '2026-09-11T03:33:24+08:00'
+sourceCommitSha: '6c5d80ea01'
+sourceContentHash: 'sha256:84fedf7e71c858f7'
+sourceBodyHash: 'sha256:11af51a72bee452a'
+translatedAt: '2026-12-06T18:12:13.035050+00:00'
 ---
 
-# McDonald's Lok : Le burger apparu devant la gare de Taipei, six ans avant l'original
+# McDonald's Lok : le restaurant de hamburgers taïwanais apparu devant la gare de Taipei six ans avant l'original
 
-> **En 30 secondes :** Le 8 juillet 1978, une restauration rapide américaine nommée « McDonald's Lok » a ouvert ses portes sur la route Zhongxiao Xi, en face de l'hôtel Hilton, devant la gare de Taipei. Elle servait des hamburgers, des frites et des milk-shakes, utilisant une cuisine ouverte, une production mécanisée et des places au deuxième étage, avec l'objectif de compresser un déjeuner en une quinzaine de minutes. Six ans plus tard, le McDonald's américain ouvrait sa première boutique à Taïwan. Aujourd'hui, on qualifie souvent McDonald's Lok de « version pirate de McDonald's », mais cette étiquette masque un fait plus mémorable : avant l'entrée des grandes chaînes internationales, les acteurs locaux taïwanais ont déjà commencé à imaginer si les citadins pouvaient réorganiser leur déjeuner avec des hamburgers, des frites et des milk-shakes.
+> **Aperçu en 30 secondes :** Le 8 juillet 1978, sur la route Zhongxiao West, devant la gare de Taipei et face à l'hôtel Hilton, a ouvert un restaurant rapide de style américain nommé « McDonald's Lok ». Il servait des hamburgers, des frites et des milkshakes, avec une cuisine ouverte, une production mécanisée et des places à l'étage, dans le but de réduire le déjeuner à une quinzaine de minutes. Six ans plus tard, le McDonald's américain a officiellement ouvert son premier restaurant à Taïwan. Aujourd'hui, on qualifie souvent McDonald's Lok de « version contrefaite de McDonald's », mais ce raccourci masque un fait plus marquant : avant l'arrivée des chaînes internationales, des entrepreneurs locaux taïwanais imaginaient déjà que les citadins pourraient réorganiser leur pause déjeuner autour d'un hamburger, de frites et d'un milkshake.
 
 ```tw-note
 Note
-Les deux images de cet article sont des comparaisons de paysage de la gare de Taipei et de la route Zhongxiao Xi, et non des photos historiques de la boutique originale de McDonald's Lok. Les images sont fournies par eugene_o (CC BY 2.0) et CEphoto, Uwe Aranas (CC BY-SA 3.0) ; lors de l'utilisation, il faut conserver les noms des auteurs, les licences et les liens vers les pages originales de Wikimedia Commons.
+Les deux images de cet article montrent le paysage urbain de la gare de Taipei et de la route Zhongxiao West à titre de comparaison ; il ne s'agit pas de photos historiques du restaurant McDonald's Lok original. Les images sont fournies respectivement par eugene_o (CC BY 2.0) et CEphoto, Uwe Aranas (CC BY-SA 3.0) ; leur utilisation requiert de conserver l'auteur, la licence et le lien vers la page originale sur Wikimedia Commons.
 ```
 
-![Côté route Zhongxiao Xi de la gare de Taipei, comme comparaison de paysage du site de la boutique originale de McDonald's Lok ; Photo par eugene_o, CC BY 2.0, via Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Station_on_Zhongxiao_West_Road_(53948124610).jpg>)
+![Côté route Zhongxiao West de la gare de Taipei, servant de comparaison pour l'emplacement original de McDonald's Lok ; Photo par eugene_o, CC BY 2.0, via Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Station_on_Zhongxiao_West_Road_(53948124610).jpg>)
 
-![Extérieur de la gare de Taipei, comme comparaison de contexte du nœud de transport où se trouvait McDonald's Lok ; Photo par CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Taiwan_Taipei-Station-03.jpg)
+![Façade de la gare de Taipei, servant de contexte pour le nœud de transport où se trouvait McDonald's Lok ; Photo par CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Taiwan_Taipei-Station-03.jpg)
 
 ## Ce restaurant n'était pas aux États-Unis, mais devant la gare de Taipei
 
@@ -142,18 +142,18 @@ Il nous rappelle également que l'histoire de la gastronomie moderne de Taïwan 
 
 C'est pourquoi regarder le mot « copie conforme » aujourd'hui nécessite un peu plus de distance. Il indique la similarité entre McDonald's Lok et McDonald's, mais ne répond pas à une question plus grande : **lorsqu'un lieu n'a pas encore de marque internationale, qui a le droit d'imagener en premier le mode de vie futur de ce lieu ?**
 
-## Une chronologie, deux « premières »
+## Un tableau chronologique, deux « premières »
 
-La relation temporelle entre McDonald's Lok et McDonald's peut être simplement résumée par le tableau ci-dessous. Le « premier » ici doit être qualifié : McDonald's Lok était le pionnier d'une boutique de burgers locale précoce à Taïwan. Le McDonald's américain était la première boutique officielle d'une marque transnationale à Taïwan. Si on les écrit ensemble, on transforme des histoires de niveaux différents en une seule chose.
+La relation chronologique entre McDonald's Lok et McDonald's peut se résumer simplement au tableau ci-dessous. Le terme « première » doit ici être qualifié : McDonald's Lok est le précurseur des chaînes de hamburgers locales à Taïwan. Le McDonald's américain est, quant à lui, la première implantation officielle d'une marque multinationale à Taïwan. Les confondre reviendrait à présenter comme un seul événement des réalités historiques de nature différente.
 
-| Temps           | Événement                                                         | Signification historique                                                                   |
-| --------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| 8 juillet 1978  | Ouverture de McDonald's Lok devant la gare de Taipei              | Les acteurs locaux transforment les repas rapides de style américain en service commercial |
-| 16 juillet 1978 | _Economic Daily_ publie un rapport une semaine après l'ouverture  | Préserve l'emplacement, les personnages, les processus et le langage de la même période    |
-| 28 janvier 1984 | Ouverture du centre Minsheng du McDonald's américain              | La marque de chaîne mondiale entre officiellement sur le marché taïwanais                  |
-| Après 1984      | McDonald's Lok perd progressivement l'avantage du marché et ferme | Le pionnier fait face à la concurrence de la chaîne internationale systématisée            |
+| Date            | Événement                                                            | Signification historique                                                       |
+| --------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| 8 juillet 1978  | Ouverture de McDonald's Lok devant la gare de Taipei                 | Un opérateur local met en service la restauration rapide à l'américaine        |
+| 16 juillet 1978 | L'_Economic Daily_ publie un reportage une semaine après l'ouverture | Consigne l'adresse, les protagonistes, les processus et le langage de l'époque |
+| 28 janvier 1984 | Ouverture du centre Minsheng du McDonald's américain                 | La chaîne multinationale entre officiellement sur le marché taïwanais          |
+| Après 1984      | McDonald's Lok perd progressivement son avantage et ferme            | Le précurseur face à la concurrence d'une chaîne internationale systématisée   |
 
-Les deux premières lignes du tableau proviennent des mêmes données de journaux de la même période, la troisième ligne est confirmée par la chronologie officielle du McDonald's taïwanais, la quatrième est une rétrospective ultérieure du _United Daily News_. Par conséquent, la force des preuves des trois premières dates et la nature narrative de la quatrième ligne ne sont pas exactement les mêmes. Indiquer la distance temporelle des sources est une compétence de base indispensable pour écrire l'histoire des marques locales. [^1] [^2] [^3] [^4]
+Les deux premières lignes du tableau proviennent d'une même source journalistique contemporaine, la troisième est confirmée par la chronologie officielle de McDonald's Taïwan, et la quatrième émane des rétrospectives ultérieures du groupe United Daily News. La force probante des trois premières dates et la nature narrative de la quatrième ne sont donc pas identiques. Signaler la distance temporelle des sources est une exigence fondamentale lorsqu'on écrit l'histoire d'une marque locale.[^1] [^2] [^3] [^4]
 
 ## D'après les sources historiques, une boutique disparue
 
@@ -177,11 +177,11 @@ Le McDonald's Lok de 1978 n'est plus en activité aux numéros 91 à 93 de la ro
 
 Six ans plus tard, l'original McDonald's est arrivé, le système mondial a remplacé la position de marché du pionnier local. Mais l'ordre n'a pas été réécrit : **ce n'est pas parce que McDonald's est arrivé que Taïwan a voulu manger des hamburgers pour la première fois. C'est qu'il y avait déjà des gens à Taïwan qui, devant la gare, avaient fait du hamburger un langage acceptable par la vie urbaine.**
 
-## Autorisations d'images et lectures complémentaires
+## Crédits d'images et lectures complémentaires
 
-[Côté route Zhongxiao Xi de la gare de Taipei : Page d'image Wikimedia Commons, CC BY 2.0](<[https://commons.wikimedia.org/wiki/File:Taipei_Station_on_Zhongxiao_West_Road_(53948124610](https://commons.wikimedia.org/wiki/File:Taipei_Station_on_Zhongxiao_West_Road_(53948124610)>).jpg)
+[Côté Zhongxiao West Road de la gare de Taipei : page d'image Wikimedia Commons, CC BY 2.0](<https://commons.wikimedia.org/wiki/File:Taipei_Station_on_Zhongxiao_West_Road_(53948124610).jpg>)
 
-[Extérieur de la gare de Taipei : Page d'image Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-Station-03.jpg)
+[Extérieur de la gare de Taipei : page d'image Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-Station-03.jpg)
 
 ## Lectures complémentaires
 
