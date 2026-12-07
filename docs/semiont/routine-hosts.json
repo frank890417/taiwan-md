@@ -1,0 +1,50 @@
+{
+  "_doc": "routine 宿主表：哪條 routine 由 launchd＋claude -p 跑、逾時多久。cron 與 model 不寫在這裡，照舊只出現在 ROUTINE.md 排程表（cron 單一出現點）。沒列在 routines 的條目一律留在 Claude Desktop 排程。工具：scripts/tools/routine-host/routine_host.py。設計與決策：reports/routine-host-launchd-eval-2026-12-07.md、ROUTINE.md 註 ²⁹。",
+  "label_prefix": "md.taiwan.routine.",
+  "default_timeout_s": 5400,
+  "desktop_guard": true,
+  "token_files": ["~/.taiwanmd/claude-routine-token"],
+  "routines": {
+    "twmd-embeddings-nightly": {
+      "host": "launchd",
+      "timeout_s": 7200,
+      "since": "2026-12-07",
+      "why": "第一批：無外部依賴；一輪 61–66 分鐘，逾時放寬到兩小時"
+    },
+    "taiwanmd-routine-twmd-feedback-triage": {
+      "host": "launchd",
+      "since": "2026-12-07",
+      "why": "第一批：只用 repo 腳本、gh 與 Supabase env"
+    },
+    "twmd-terminology-trends-monthly": {
+      "host": "launchd",
+      "since": "2026-12-07",
+      "why": "第一批：只用 repo 腳本與 WebSearch"
+    },
+    "twmd-distill-weekly": {
+      "host": "launchd",
+      "since": "2026-12-07",
+      "why": "第一批：只讀寫 docs/semiont"
+    },
+    "twmd-self-evolve-weekly": {
+      "host": "launchd",
+      "since": "2026-12-07",
+      "why": "第一批：只讀寫 repo"
+    },
+    "twmd-news-lens-weekly": {
+      "host": "launchd",
+      "since": "2026-12-07",
+      "why": "第一批：WebSearch／WebFetch 在 CLI 照常可用"
+    },
+    "twmd-babel-nightly": {
+      "host": "launchd",
+      "since": "2026-12-07",
+      "why": "第一批：產線 dispatcher 由 launchctl submit 持有，routine 只巡檢"
+    },
+    "twmd-maintainer-daily": {
+      "host": "launchd",
+      "since": "2026-12-07",
+      "why": "第一批：pipeline 不依賴 Desktop 工具；部分班次自選的內建瀏覽器預覽在 CLI 沒有"
+    }
+  }
+}

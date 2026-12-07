@@ -44,3 +44,64 @@ def test_missing_key_is_no_key(monkeypatch, tmp_path):
     r = occ.probe_resend()
     assert r["status"] == "no-key"
     assert r["http"] is None
+
+
+# ── 2026-12-07：現行通道改成 Cloudflare 寄信中繼 ───────────────────────────
+import json
+import threading
+from http.server import BaseHTTPRequestHandler, HTTPServer
+
+
+def _serve(code):
+    class H(BaseHTTPRequestHandler):
+        def do_GET(self):
+            self.send_response(code)
+            self.send_header("content-length", "2")
+            self.end_headers()
+            self.wfile.write(b"{}")
+
+        def log_message(self, *a):
+            pass
+
+    srv = HTTPServer(("127.0.0.1", 0), H)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return srv
+
+
+def _relay(monkeypatch, code):
+    srv = _serve(code)
+    monkeypatch.setenv("CF_MAIL_RELAY_URL", f"http://127.0.0.1:{srv.server_port}")
+    monkeypatch.setenv("CF_MAIL_RELAY_KEY", "k")
+    try:
+        return occ.probe_cf_relay()
+    finally:
+        srv.shutdown()
+
+
+def test_relay_ok(monkeypatch):
+    assert _relay(monkeypatch, 200)["status"] == "ok"
+
+
+def test_relay_rejecting_key_is_dead(monkeypatch):
+    assert _relay(monkeypatch, 401)["status"] == "dead"
+    assert _relay(monkeypatch, 404)["status"] == "dead"
+
+
+def test_relay_5xx_is_unknown(monkeypatch):
+    assert _relay(monkeypatch, 503)["status"] == "unknown"
+
+
+def test_relay_missing_key_is_no_key(monkeypatch, tmp_path):
+    monkeypatch.delenv("CF_MAIL_RELAY_KEY", raising=False)
+    monkeypatch.setattr(occ, "CF_RELAY_KEY_PATH", tmp_path / "absent.key")
+    assert occ.probe_cf_relay()["status"] == "no-key"
+
+
+def test_resend_is_no_longer_probed_by_default(monkeypatch, capsys):
+    # 舊版預設只量 Resend：停用的帳號會讓 dashboard 永遠亮紅燈
+    monkeypatch.setenv("CF_MAIL_RELAY_KEY", "k")
+    monkeypatch.setenv("CF_MAIL_RELAY_URL", "http://127.0.0.1:9")
+    monkeypatch.setattr("sys.argv", ["x", "--json"])
+    occ.main()
+    chans = [c["channel"] for c in json.loads(capsys.readouterr().out)["channels"]]
+    assert chans == ["cf-relay"]

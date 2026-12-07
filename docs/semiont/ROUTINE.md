@@ -565,15 +565,15 @@ quality_gate: # 對應 WEEKLY-REPORT-PIPELINE §觀察者 callout 模板
   - reports/weekly/dossier/YYYY-MM-DD.md 存在（prep tool 跑過）
   - reports/weekly/YYYY-MM-DD.md 存在且 > 5KB（dossier 不算 — 必須是 Semiont 親手寫的）
   - article-health.py --check=prose-health hard=0
-  - Resend API status 200/201/202 + message id 寫進 commit message
+  - 寄信每批 status=200（Cloudflare 傳輸，2026-12-07 起）+ message id 寫進 commit message
   - commit 標題含 🧬 [routine] prefix
   - 7 章節 coverage（identity / 做了什麼 / 學到什麼 / 看到專案 / 懷疑什麼 / 給觀察者 / 給下一個我）
 
 escalation: # 對應 pipeline §Stage 5 失敗處置
   - 1x fail → next 週日 retry
   - prose-health hard fail → 不 push + LESSONS entry「routine quality fail: weekly-report — prose-health hard」
-  - Resend 401/403 (Cloudflare) → LESSONS entry + 不 retry（API 問題等觀察者）
-  - Resend 429 → 30 min 後 retry 一次
+  - 寄信 401（中繼密鑰／Worker 問題）→ LESSONS entry + 不 retry（等觀察者）
+  - 寄信 429／E_DAILY_LIMIT_EXCEEDED → 30 min 後 retry 一次
   - 連 2 週 fail → 暫停 routine + telegram alert
 ```
 

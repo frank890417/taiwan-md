@@ -11,9 +11,9 @@ struct AboutView: View {
                     "Taiwan.md is an open-source knowledge base about Taiwan: more than a thousand curated, sourced long-form articles on history, geography, culture and people, written in Taiwanese people's own words and translated into 13 languages. Every article's source and edit history is public on GitHub, and anyone can submit a correction.",
                     "Taiwan.md は台湾についてのオープンソースの知識ベースです。歴史、地理、文化、人物などを扱う出典付きの長文記事が千本以上あり、台湾の人びと自身の言葉で書かれ、13 言語に翻訳されています。すべての記事の原文と編集履歴は GitHub で公開され、だれでも訂正を提案できます。"))
                 Text(L.t(
-                    "這個 App 把全部內容裝進手機：沒有網路也能讀、也能搜。內容每天跟網站同步。",
-                    "This app keeps all of it on your phone: readable and searchable without a connection, and synced with the website daily.",
-                    "このアプリはすべてのコンテンツを端末に保存します。ネットがなくても読めて検索でき、毎日サイトと同期します。"))
+                    "這個 App 把全部內容裝進手機：沒有網路也能讀、也能搜。內容會定期更新。",
+                    "This app keeps all of it on your phone: readable and searchable without a connection, and updated regularly.",
+                    "このアプリはすべてのコンテンツを端末に保存します。ネットがなくても読めて検索でき、定期的に更新されます。"))
                 VStack(alignment: .leading, spacing: 10) {
                     Link(destination: URL(string: "https://taiwan.md/")!) { Label("taiwan.md", systemImage: "globe") }
                     Link(destination: URL(string: "https://github.com/frank890417/taiwan-md")!) { Label("GitHub", systemImage: "chevron.left.forwardslash.chevron.right") }

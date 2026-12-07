@@ -14,7 +14,10 @@ outbound-channel-check.py — 對外通道的憑證還活著嗎（零成本、�
   唯讀端點，壞了就進 dashboard-alerts，由每天都醒來的班先看到。
 
 量什麼：
-  resend — GET https://api.resend.com/domains（不寄信、不計費）
+  cf-relay — GET <週報寄信 Worker>/health（帶 cf-mail-relay.key；不寄信）。2026-12-07 起
+             週報走 Cloudflare Email Service，這是現行通道。
+  resend   — GET https://api.resend.com/domains（不寄信、不計費）。帳號 2026-11 被停用，
+             預設不再量（會永遠報 dead）；--with-resend 才量，只為還原舊路徑時用。
 
 四種讀數分開印（REFLEXES #85：「不知道」不借用「沒事」的符號）：
   ok       2xx，或 401 restricted_api_key（只能寄信的 key 讀不了 /domains，
@@ -42,6 +45,8 @@ from pathlib import Path
 
 RESEND_KEY_PATH = Path.home() / ".config/taiwan-md/credentials/resend.key"
 RESEND_PROBE_URL = "https://api.resend.com/domains"
+CF_RELAY_KEY_PATH = Path.home() / ".config/taiwan-md/credentials/cf-mail-relay.key"
+CF_RELAY_URL = "https://taiwanmd-weekly-mail.cheyuwu.workers.dev"
 USER_AGENT = "taiwan-md-outbound-check/1.0 (+https://taiwan.md)"
 TIMEOUT_S = 8
 
@@ -123,6 +128,44 @@ def probe_resend():
     }
 
 
+def probe_cf_relay():
+    key = os.environ.get("CF_MAIL_RELAY_KEY", "").strip()
+    if not key and CF_RELAY_KEY_PATH.exists():
+        key = CF_RELAY_KEY_PATH.read_text().strip()
+    if not key:
+        return {
+            "channel": "cf-relay",
+            "status": "no-key",
+            "http": None,
+            "detail": "這台機器沒有週報寄信中繼的密鑰，量不到",
+        }
+    base = os.environ.get("CF_MAIL_RELAY_URL", CF_RELAY_URL).rstrip("/")
+    req = urllib.request.Request(
+        f"{base}/health",
+        headers={"Authorization": f"Bearer {key}", "User-Agent": USER_AGENT, "Accept": "application/json"},
+    )
+    http_status = None
+    try:
+        with urllib.request.urlopen(req, timeout=TIMEOUT_S) as resp:
+            http_status = resp.status
+    except urllib.error.HTTPError as e:
+        http_status = e.code
+    except Exception as e:
+        return {
+            "channel": "cf-relay",
+            "status": "unknown",
+            "http": None,
+            "detail": f"連不上（{type(e).__name__}），這次沒量到",
+        }
+    status = classify_resend(http_status, "")  # 同一套分法：2xx ok、5xx／429 unknown、其餘 dead
+    detail = {
+        "ok": "中繼 Worker 在線、密鑰有效",
+        "dead": f"中繼 Worker 拒絕這把密鑰或已被移除：HTTP {http_status}",
+        "unknown": f"服務端暫時性錯誤 HTTP {http_status}，這次沒量到",
+    }[status]
+    return {"channel": "cf-relay", "status": status, "http": http_status, "detail": detail}
+
+
 ICON = {"ok": "✅", "dead": "❌", "no-key": "➖", "unknown": "❔"}
 
 
@@ -130,9 +173,12 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--strict", action="store_true")
+    ap.add_argument("--with-resend", action="store_true", help="一併量舊的 Resend 通道（帳號已停用，預設不量）")
     args = ap.parse_args()
 
-    results = [probe_resend()]
+    results = [probe_cf_relay()]
+    if args.with_resend:
+        results.append(probe_resend())
 
     if args.json:
         print(json.dumps({"channels": results}, ensure_ascii=False))
