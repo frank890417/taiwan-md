@@ -1,14 +1,14 @@
 ---
-title: 'Vương Vĩnh Khánh: Tiệm gạo, Dự án Sáu Nhẹ hai mươi năm chiến đấu, vở kịch tranh tài sản sau khi ông qua đời'
-description: 'Vương Vĩnh Khánh là người Tân Điển, Đài Bắc, sinh năm 1917 trong một gia đình nông dân nghèo khó. 15 tuổi bỏ học, vay tiền cha mẹ mở tiệm gạo, đi từng nhà ghi chép chu kỳ tiêu thụ gạo của mỗi hộ gia đình. Năm 1954 ông thành lập Công ty Nhựa Đài Loan (Formosa Plastics), sau này được mệnh danh là "Thần kinh doanh". Năm 1973 đề xuất Dự án Sáu Nhẹ, bị chính phủ từ chối liên tục, kéo dài gần hai mươi năm mới được chấp thuận, năm 1998 sản xuất hàng loạt tại Mạch Liêu, Vân Lâm. Năm 2008 ông qua đời tại New York, hưởng thọ 92 tuổi, cuộc tranh tài sản của gia đình sau khi ông qua đời kéo dài đến khoảng năm 2022.'
+title: 'Vương Vĩnh Khánh: Từ tiệm gạo đến dự án Lục Khánh suốt hai mươi năm huyết chiến, và cuộc tranh chấp tài sản sau khi qua đời'
+description: 'Từ một người học việc tại tiệm gạo trở thành "Thần kinh doanh", ông đã dành 92 năm cuộc đời để hoàn thiện chuỗi công nghiệp dài nhất trong lịch sử công nghiệp Đài Loan. Sinh năm 1917 tại một gia đình nông dân nghèo ở Tân Điếm, Đài Bắc, năm 15 tuổi ông bỏ học, vay 200 Yên Nhật để mở tiệm gạo và ghi chép tỉ mỉ chu kỳ dùng gạo của từng hộ gia đình; năm 1954 thành lập Tập đoàn Formosa Plastics (Đài Loan Tô Nhựa), năm 1973 đề xuất dự án Khu liên hợp hóa dầu Lai Mộc (Lục Khánh) nhưng bị chính phủ từ chối nhiều lần, sau gần hai mươi năm đấu tranh mới được phê duyệt và bắt đầu sản xuất hàng loạt tại Mạch Liêu, Vân Lâm vào năm 1998; ông cũng lấy tên mẹ mình để thành lập Bệnh viện Trường Canh. Năm 2008, ông qua đời tại New York hưởng thọ 92 tuổi, cuộc tranh chấp tài sản giữa ba dòng họ sau khi ông mất kéo dài đến khoảng năm 2022.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Công nghệ và Doanh nghiệp',
-    'Tập đoàn Formosa',
+    'Công nghệ và doanh nghiệp',
+    'Tập đoàn Formosa Plastics',
     'Công nghiệp hóa dầu',
-    'Sáu Nhẹ',
+    'Lục Khánh',
     'Doanh nhân',
   ]
 subcategory: '科技與企業'
@@ -22,10 +22,10 @@ evolveHistory:
     action: 'seo'
     reason: 'SC 28 天 13,511 曝光 100 點擊（0.74%），查詢「王永慶哪裡人」56、「王永慶是誰」22 曝光；description 第一句先答台北新店人，從 181 字履歷串縮短。title 經人工審閱過，本輪不動'
 translatedFrom: 'People/王永慶.md'
-sourceCommitSha: '0a6f7f667'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:09b83ca512f814fd'
 sourceBodyHash: 'sha256:2035945bf29ced7a'
-translatedAt: '2026-11-06T00:17:27.616462+00:00'
+translatedAt: '2026-12-06T23:17:20.948550+00:00'
 ---
 
 # Vương Vĩnh Khánh: Từ tiệm gạo đến cuộc chiến hai mươi năm tại Lục Khánh, và vở kịch tranh chấp tài sản sau khi qua đời
