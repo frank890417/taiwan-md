@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T08:18:15+08:00",
-    "zhCommitHead": "a34f991673",
-    "totalZh": 1211,
+    "lastUpdated": "2026-12-07T08:56:44+08:00",
+    "zhCommitHead": "f7995eafab",
+    "totalZh": 1212,
     "activeLanguages": [
       "en",
       "ja",
@@ -19,99 +19,99 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1211,
-        "fresh": 1195,
-        "stale": 5,
-        "metadata_stale": 9,
-        "missing": 2,
+        "total_zh": 1212,
+        "fresh": 1187,
+        "stale": 6,
+        "metadata_stale": 16,
+        "missing": 3,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1211,
-        "fresh": 1196,
-        "stale": 2,
-        "metadata_stale": 11,
-        "missing": 2,
+        "total_zh": 1212,
+        "fresh": 1187,
+        "stale": 3,
+        "metadata_stale": 19,
+        "missing": 3,
         "orphan": 0
       },
       "ko": {
-        "total_zh": 1211,
-        "fresh": 1193,
-        "stale": 6,
-        "metadata_stale": 10,
-        "missing": 2,
+        "total_zh": 1212,
+        "fresh": 1184,
+        "stale": 7,
+        "metadata_stale": 18,
+        "missing": 3,
         "orphan": 0
       },
       "es": {
-        "total_zh": 1211,
-        "fresh": 1190,
-        "stale": 9,
-        "metadata_stale": 9,
+        "total_zh": 1212,
+        "fresh": 1182,
+        "stale": 11,
+        "metadata_stale": 16,
         "missing": 3,
         "orphan": 0
       },
       "fr": {
-        "total_zh": 1211,
-        "fresh": 1197,
-        "stale": 4,
-        "metadata_stale": 9,
-        "missing": 1,
+        "total_zh": 1212,
+        "fresh": 1188,
+        "stale": 5,
+        "metadata_stale": 17,
+        "missing": 2,
         "orphan": 0
       },
       "vi": {
-        "total_zh": 1211,
-        "fresh": 1194,
-        "stale": 9,
-        "metadata_stale": 4,
-        "missing": 4,
+        "total_zh": 1212,
+        "fresh": 1186,
+        "stale": 10,
+        "metadata_stale": 11,
+        "missing": 5,
         "orphan": 0
       },
       "id": {
-        "total_zh": 1211,
-        "fresh": 1192,
-        "stale": 6,
-        "metadata_stale": 12,
-        "missing": 1,
+        "total_zh": 1212,
+        "fresh": 1183,
+        "stale": 8,
+        "metadata_stale": 19,
+        "missing": 2,
         "orphan": 0
       },
       "pt": {
-        "total_zh": 1211,
-        "fresh": 1202,
-        "stale": 3,
-        "metadata_stale": 5,
-        "missing": 1,
+        "total_zh": 1212,
+        "fresh": 1193,
+        "stale": 4,
+        "metadata_stale": 13,
+        "missing": 2,
         "orphan": 0
       },
       "hi": {
-        "total_zh": 1211,
-        "fresh": 1170,
-        "stale": 20,
-        "metadata_stale": 14,
+        "total_zh": 1212,
+        "fresh": 1163,
+        "stale": 21,
+        "metadata_stale": 21,
         "missing": 7,
         "orphan": 0
       },
       "ar": {
-        "total_zh": 1211,
-        "fresh": 1188,
+        "total_zh": 1212,
+        "fresh": 1180,
         "stale": 7,
-        "metadata_stale": 10,
-        "missing": 6,
+        "metadata_stale": 18,
+        "missing": 7,
         "orphan": 0
       },
       "ru": {
-        "total_zh": 1211,
-        "fresh": 1201,
-        "stale": 3,
-        "metadata_stale": 5,
-        "missing": 2,
+        "total_zh": 1212,
+        "fresh": 1192,
+        "stale": 5,
+        "metadata_stale": 12,
+        "missing": 3,
         "orphan": 0
       },
       "de": {
-        "total_zh": 1211,
-        "fresh": 1140,
-        "stale": 26,
-        "metadata_stale": 44,
-        "missing": 1,
+        "total_zh": 1212,
+        "fresh": 1131,
+        "stale": 28,
+        "metadata_stale": 51,
+        "missing": 2,
         "orphan": 0
       }
     },
@@ -21396,7 +21396,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/taiwan-cryptocurrency-and-virtual-assets.md",
+          "translatedFrom": "Economy/台灣加密貨幣與虛擬資產.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:dab1935994996805",
+          "sourceBodyHash": "sha256:3177611dae174f79",
+          "translatedAt": "2026-12-07T02:51:18+08:00",
+          "translationLastCommit": "fc9b3466",
+          "translationLastModified": "2026-12-07T02:54:53+08:00",
+          "inferred": false,
+          "footnoteDefs": 44,
+          "bytes": 51370,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Economy/taiwan-cryptocurrency-and-virtual-assets.md",
@@ -24549,8 +24562,8 @@
     },
     "Economy/羊奶.md": {
       "zh": {
-        "lastCommit": "69b3afd9",
-        "lastModified": "2026-08-04T10:19:04+08:00",
+        "lastCommit": "fbc4a394",
+        "lastModified": "2026-12-06T09:29:13+08:00",
         "contentHash": "sha256:d3d8b87838fde0c1",
         "bodyHash": "sha256:3f673eef58308631"
       },
@@ -24568,8 +24581,10 @@
           "footnoteDefs": 15,
           "bytes": 19080,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Economy/goat-milk-delivery.md",
@@ -24584,8 +24599,10 @@
           "footnoteDefs": 15,
           "bytes": 17953,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Economy/goat-milk-delivery.md",
@@ -24600,8 +24617,10 @@
           "footnoteDefs": 15,
           "bytes": 18614,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Economy/goat-milk-delivery.md",
@@ -24616,8 +24635,10 @@
           "footnoteDefs": 15,
           "bytes": 21168,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Economy/goat-milk-delivery.md",
@@ -24632,8 +24653,10 @@
           "footnoteDefs": 15,
           "bytes": 22621,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Economy/goat-milk-delivery.md",
@@ -24648,8 +24671,10 @@
           "footnoteDefs": 15,
           "bytes": 24667,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Economy/goat-milk-delivery.md",
@@ -24664,8 +24689,10 @@
           "footnoteDefs": 15,
           "bytes": 17766,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Economy/goat-milk-delivery.md",
@@ -24680,8 +24707,10 @@
           "footnoteDefs": 15,
           "bytes": 20484,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Economy/goat-milk-delivery.md",
@@ -24696,8 +24725,10 @@
           "footnoteDefs": 15,
           "bytes": 40185,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Economy/goat-milk-delivery.md",
@@ -24712,8 +24743,10 @@
           "footnoteDefs": 15,
           "bytes": 26434,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Economy/goat-milk-delivery.md",
@@ -24728,8 +24761,10 @@
           "footnoteDefs": 15,
           "bytes": 32431,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Economy/goat-milk-delivery.md",
@@ -24744,8 +24779,10 @@
           "footnoteDefs": 15,
           "bytes": 20321,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -27478,20 +27515,18 @@
         "vi": {
           "path": "vi/Technology/artificial-intelligence-industry.md",
           "translatedFrom": "Technology/AI人工智慧產業.md",
-          "sourceCommitSha": "69b3afd91",
+          "sourceCommitSha": "f6d049f619",
           "sourceContentHash": "sha256:bc36a1af91d28cb5",
           "sourceBodyHash": "sha256:9d1ac9fec38fa5d4",
-          "translatedAt": "2026-09-19T01:37:22+08:00",
+          "translatedAt": "2026-12-07T00:26:35.485294+00:00",
           "translationLastCommit": "2283d5b9",
           "translationLastModified": "2026-09-19T07:44:29+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 14985,
+          "bytes": 15693,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Technology/artificial-intelligence-industry.md",
@@ -33047,8 +33082,8 @@
     },
     "Technology/開源社群與g0v.md": {
       "zh": {
-        "lastCommit": "ab9964d6",
-        "lastModified": "2026-11-24T08:47:14+08:00",
+        "lastCommit": "fbc4a394",
+        "lastModified": "2026-12-06T09:29:13+08:00",
         "contentHash": "sha256:49bc798dac7c0848",
         "bodyHash": "sha256:3eab141a44932c8b"
       },
@@ -33066,8 +33101,10 @@
           "footnoteDefs": 8,
           "bytes": 16613,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Technology/open-source-and-g0v.md",
@@ -33082,8 +33119,10 @@
           "footnoteDefs": 8,
           "bytes": 19819,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Technology/open-source-and-g0v.md",
@@ -33098,8 +33137,10 @@
           "footnoteDefs": 8,
           "bytes": 19231,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Technology/open-source-and-g0v.md",
@@ -33114,8 +33155,10 @@
           "footnoteDefs": 8,
           "bytes": 19157,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Technology/open-source-and-g0v.md",
@@ -33130,8 +33173,10 @@
           "footnoteDefs": 8,
           "bytes": 19471,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Technology/open-source-and-g0v.md",
@@ -33146,8 +33191,10 @@
           "footnoteDefs": 8,
           "bytes": 22288,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Technology/open-source-and-g0v.md",
@@ -33162,8 +33209,10 @@
           "footnoteDefs": 8,
           "bytes": 18708,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Technology/open-source-and-g0v.md",
@@ -33178,8 +33227,10 @@
           "footnoteDefs": 8,
           "bytes": 18915,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Technology/open-source-and-g0v.md",
@@ -33194,8 +33245,10 @@
           "footnoteDefs": 8,
           "bytes": 36467,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Technology/open-source-and-g0v.md",
@@ -33210,8 +33263,10 @@
           "footnoteDefs": 8,
           "bytes": 24219,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Technology/open-source-and-g0v.md",
@@ -33226,8 +33281,10 @@
           "footnoteDefs": 8,
           "bytes": 29743,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Technology/open-source-and-g0v.md",
@@ -33242,8 +33299,10 @@
           "footnoteDefs": 8,
           "bytes": 19155,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -53877,8 +53936,8 @@
     },
     "Lifestyle/八仙海岸.md": {
       "zh": {
-        "lastCommit": "2f70fdfc",
-        "lastModified": "2026-12-02T14:52:34+08:00",
+        "lastCommit": "fbc4a394",
+        "lastModified": "2026-12-06T09:29:13+08:00",
         "contentHash": "sha256:cfb51b6fe4e19819",
         "bodyHash": "sha256:2b13237e3bf933e6"
       },
@@ -53898,8 +53957,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "zh-moved-forward",
-          "commitsBehind": 2,
-          "diffSummary": "+17 -3"
+          "commitsBehind": 3,
+          "diffSummary": "+18 -4"
         },
         "ja": {
           "path": "ja/Lifestyle/formosa-fun-coast.md",
@@ -53914,8 +53973,10 @@
           "footnoteDefs": 11,
           "bytes": 19266,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Lifestyle/formosa-fun-coast.md",
@@ -53930,8 +53991,10 @@
           "footnoteDefs": 11,
           "bytes": 15013,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Lifestyle/formosa-fun-coast.md",
@@ -53946,8 +54009,10 @@
           "footnoteDefs": 11,
           "bytes": 19627,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "zh-moved-forward",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Lifestyle/formosa-fun-coast.md",
@@ -53962,8 +54027,10 @@
           "footnoteDefs": 11,
           "bytes": 18845,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Lifestyle/formosa-fun-coast.md",
@@ -53978,8 +54045,10 @@
           "footnoteDefs": 11,
           "bytes": 23272,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Lifestyle/formosa-fun-coast.md",
@@ -53994,8 +54063,10 @@
           "footnoteDefs": 11,
           "bytes": 18895,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "zh-moved-forward",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Lifestyle/formosa-fun-coast.md",
@@ -54010,8 +54081,10 @@
           "footnoteDefs": 11,
           "bytes": 18363,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Lifestyle/formosa-fun-coast.md",
@@ -54026,8 +54099,10 @@
           "footnoteDefs": 11,
           "bytes": 36201,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Lifestyle/formosa-fun-coast.md",
@@ -54042,8 +54117,10 @@
           "footnoteDefs": 11,
           "bytes": 25624,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Lifestyle/formosa-fun-coast.md",
@@ -54058,8 +54135,10 @@
           "footnoteDefs": 11,
           "bytes": 30324,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "zh-moved-forward",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Lifestyle/formosa-fun-coast.md",
@@ -54074,8 +54153,10 @@
           "footnoteDefs": 11,
           "bytes": 19112,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "zh-moved-forward",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -71762,20 +71843,18 @@
         "ar": {
           "path": "ar/Society/awakening-foundation.md",
           "translatedFrom": "Society/婦女新知.md",
-          "sourceCommitSha": "6b051e31b",
-          "sourceContentHash": "sha256:32dfc005e4785017",
-          "sourceBodyHash": "sha256:fc834459f5ff6d06",
-          "translatedAt": "2026-09-12T02:30:20+08:00",
+          "sourceCommitSha": "c1e7d4e276",
+          "sourceContentHash": "sha256:b4d65d3b7386f104",
+          "sourceBodyHash": "sha256:3588c948bde865fe",
+          "translatedAt": "2026-12-07T00:38:31.611318+00:00",
           "translationLastCommit": "5b0f4129",
           "translationLastModified": "2026-10-10T23:03:20+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 30360,
+          "bytes": 31517,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+12 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Society/awakening-foundation.md",
@@ -82244,7 +82323,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Society/taiwan-fraud-and-anti-fraud.md",
+          "translatedFrom": "Society/台灣的詐騙與打詐.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:7e65f8502d11caf3",
+          "sourceBodyHash": "sha256:a65ee738971af088",
+          "translatedAt": "2026-12-07T02:34:30+08:00",
+          "translationLastCommit": "747b4cf1",
+          "translationLastModified": "2026-12-07T02:48:53+08:00",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 98037,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -97378,6 +97470,52 @@
         }
       }
     },
+    "Nature/黃喉貂.md": {
+      "zh": {
+        "lastCommit": "9fd13d08",
+        "lastModified": "2026-12-07T08:43:28+08:00",
+        "contentHash": "sha256:d14ce9c5dc2c2760",
+        "bodyHash": "sha256:dcf1cc59833ee2c8"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Nature/台灣溫泉與地熱.md": {
       "zh": {
         "lastCommit": "a4f368cf",
@@ -109894,12 +110032,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-06T08:20:28+08:00",
+          "translatedAt": "2026-12-07T00:28:48.807453+00:00",
           "translationLastCommit": "cfb20d5d",
           "translationLastModified": "2026-12-06T14:06:46+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 32089,
+          "bytes": 33037,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -135373,8 +135511,8 @@
           "sourceContentHash": "sha256:ba6b4135d8d1a424",
           "sourceBodyHash": "sha256:314fa76e0cb366cc",
           "translatedAt": "2026-12-06T21:29:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cfca9571",
+          "translationLastModified": "2026-12-07T08:18:16+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 13835,
@@ -135768,8 +135906,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-06T21:29:06+08:00",
-          "translationLastCommit": "2f2f4e76",
-          "translationLastModified": "2026-11-05T06:35:02+08:00",
+          "translationLastCommit": "cfca9571",
+          "translationLastModified": "2026-12-07T08:18:16+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 14636,
@@ -153692,20 +153830,18 @@
         "hi": {
           "path": "hi/People/tieniu-jie-ge.md",
           "translatedFrom": "People/鐵牛杰哥.md",
-          "sourceCommitSha": "be13f0452",
+          "sourceCommitSha": "4412b8d6bf",
           "sourceContentHash": "sha256:015dd447dc8ae669",
           "sourceBodyHash": "sha256:9ab8023205bdc033",
-          "translatedAt": "2026-11-19T04:43:09.333325+00:00",
+          "translatedAt": "2026-12-07T00:27:09.508374+00:00",
           "translationLastCommit": "7f6c217b",
           "translationLastModified": "2026-11-19T13:27:53+08:00",
           "inferred": false,
           "footnoteDefs": 44,
-          "bytes": 105861,
+          "bytes": 106170,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/tieniu-jie-ge.md",
@@ -177861,8 +177997,8 @@
     },
     "Food/台灣麵食文化.md": {
       "zh": {
-        "lastCommit": "9094012f",
-        "lastModified": "2026-09-07T09:02:54+08:00",
+        "lastCommit": "fbc4a394",
+        "lastModified": "2026-12-06T09:29:13+08:00",
         "contentHash": "sha256:bd2837ec0fbef900",
         "bodyHash": "sha256:a96dfd18a42fc656"
       },
@@ -177880,8 +178016,10 @@
           "footnoteDefs": 0,
           "bytes": 17269,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Food/taiwanese-noodle-culture.md",
@@ -177896,8 +178034,10 @@
           "footnoteDefs": 0,
           "bytes": 16544,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Food/taiwanese-noodle-culture.md",
@@ -177912,8 +178052,10 @@
           "footnoteDefs": 0,
           "bytes": 16791,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Food/taiwanese-noodle-culture.md",
@@ -177928,8 +178070,10 @@
           "footnoteDefs": 0,
           "bytes": 19051,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Food/taiwanese-noodle-culture.md",
@@ -177944,8 +178088,10 @@
           "footnoteDefs": 0,
           "bytes": 20502,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Food/taiwanese-noodle-culture.md",
@@ -177960,8 +178106,10 @@
           "footnoteDefs": 0,
           "bytes": 21157,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Food/taiwanese-noodle-culture.md",
@@ -177976,8 +178124,10 @@
           "footnoteDefs": 0,
           "bytes": 16541,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Food/taiwanese-noodle-culture.md",
@@ -177992,8 +178142,10 @@
           "footnoteDefs": 0,
           "bytes": 17488,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Food/taiwanese-noodle-culture.md",
@@ -178008,8 +178160,10 @@
           "footnoteDefs": 0,
           "bytes": 39299,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Food/taiwanese-noodle-culture.md",
@@ -178024,8 +178178,10 @@
           "footnoteDefs": 0,
           "bytes": 26405,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Food/taiwanese-noodle-culture.md",
@@ -178040,8 +178196,10 @@
           "footnoteDefs": 0,
           "bytes": 26567,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Food/taiwanese-noodle-culture.md",
@@ -178056,8 +178214,10 @@
           "footnoteDefs": 0,
           "bytes": 18684,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -206955,8 +207115,8 @@
     },
     "Geography/台灣島嶼地理特色與形成.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
+        "lastCommit": "fbc4a394",
+        "lastModified": "2026-12-06T09:29:13+08:00",
         "contentHash": "sha256:d82f573c8035bd6e",
         "bodyHash": "sha256:e12316843009e7dd"
       },
@@ -206974,8 +207134,10 @@
           "footnoteDefs": 12,
           "bytes": 19261,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Geography/geography-and-geology.md",
@@ -206990,8 +207152,10 @@
           "footnoteDefs": 12,
           "bytes": 18929,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Geography/geography-and-geology.md",
@@ -207006,8 +207170,10 @@
           "footnoteDefs": 12,
           "bytes": 18095,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Geography/geography-and-geology.md",
@@ -207022,8 +207188,10 @@
           "footnoteDefs": 12,
           "bytes": 20829,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Geography/geography-and-geology.md",
@@ -207038,8 +207206,10 @@
           "footnoteDefs": 12,
           "bytes": 20165,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Geography/geography-and-geology.md",
@@ -207054,8 +207224,10 @@
           "footnoteDefs": 12,
           "bytes": 22146,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Geography/geography-and-geology.md",
@@ -207070,8 +207242,10 @@
           "footnoteDefs": 12,
           "bytes": 18470,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Geography/geography-and-geology.md",
@@ -207086,8 +207260,10 @@
           "footnoteDefs": 12,
           "bytes": 20122,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Geography/geography-and-geology.md",
@@ -207102,8 +207278,10 @@
           "footnoteDefs": 12,
           "bytes": 42379,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Geography/geography-and-geology.md",
@@ -207118,8 +207296,10 @@
           "footnoteDefs": 12,
           "bytes": 27214,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Geography/geography-and-geology.md",
@@ -207134,8 +207314,10 @@
           "footnoteDefs": 12,
           "bytes": 32814,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Geography/geography-and-geology.md",
@@ -207150,17 +207332,19 @@
           "footnoteDefs": 12,
           "bytes": 19179,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
     "Geography/漯底山.md": {
       "zh": {
-        "lastCommit": "4a95859b",
-        "lastModified": "2026-08-15T17:13:46+08:00",
-        "contentHash": "sha256:833f85e006d23e04",
-        "bodyHash": "sha256:fa90458e0d20dada"
+        "lastCommit": "fbc4a394",
+        "lastModified": "2026-12-06T09:29:13+08:00",
+        "contentHash": "sha256:c66eb20f2787d26d",
+        "bodyHash": "sha256:72685fe6bdfef347"
       },
       "translations": {
         "en": {
@@ -207176,8 +207360,10 @@
           "footnoteDefs": 13,
           "bytes": 18712,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+18 -6"
         },
         "ja": {
           "path": "ja/Geography/tadian-mountain.md",
@@ -207192,8 +207378,10 @@
           "footnoteDefs": 13,
           "bytes": 20830,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+18 -6"
         },
         "ko": {
           "path": "ko/Geography/tadian-mountain.md",
@@ -207208,8 +207396,10 @@
           "footnoteDefs": 13,
           "bytes": 19616,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+18 -6"
         },
         "es": {
           "path": "es/Geography/tadian-mountain.md",
@@ -207224,8 +207414,10 @@
           "footnoteDefs": 13,
           "bytes": 19361,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+18 -6"
         },
         "fr": {
           "path": "fr/Geography/tadian-mountain.md",
@@ -207240,8 +207432,10 @@
           "footnoteDefs": 13,
           "bytes": 20852,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+18 -6"
         },
         "vi": {
           "path": "vi/Geography/tadian-mountain.md",
@@ -207256,8 +207450,10 @@
           "footnoteDefs": 13,
           "bytes": 23205,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+18 -6"
         },
         "id": {
           "path": "id/Geography/tadian-mountain.md",
@@ -207272,8 +207468,10 @@
           "footnoteDefs": 13,
           "bytes": 19175,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+18 -6"
         },
         "pt": {
           "path": "pt/Geography/tadian-mountain.md",
@@ -207288,8 +207486,10 @@
           "footnoteDefs": 13,
           "bytes": 19933,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+18 -6"
         },
         "hi": {
           "path": "hi/Geography/tadian-mountain.md",
@@ -207304,8 +207504,10 @@
           "footnoteDefs": 13,
           "bytes": 39834,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+18 -6"
         },
         "ar": {
           "path": "ar/Geography/tadian-mountain.md",
@@ -207320,8 +207522,10 @@
           "footnoteDefs": 13,
           "bytes": 25568,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+18 -6"
         },
         "ru": {
           "path": "ru/Geography/tadian-mountain.md",
@@ -207336,8 +207540,10 @@
           "footnoteDefs": 13,
           "bytes": 31310,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+18 -6"
         },
         "de": {
           "path": "de/Geography/tadian-mountain.md",
@@ -207352,8 +207558,10 @@
           "footnoteDefs": 13,
           "bytes": 19488,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+18 -6"
         }
       }
     },
@@ -212223,8 +212431,8 @@
     },
     "Geography/台灣五大地形與地理結構.md": {
       "zh": {
-        "lastCommit": "b1a5fea0",
-        "lastModified": "2026-11-17T08:06:27+08:00",
+        "lastCommit": "fbc4a394",
+        "lastModified": "2026-12-06T09:29:13+08:00",
         "contentHash": "sha256:51364b574313e11f",
         "bodyHash": "sha256:aa95a7b2cb0e4dcb"
       },
@@ -212242,8 +212450,10 @@
           "footnoteDefs": 9,
           "bytes": 17318,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Geography/taiwan-five-major-landforms-and-geographic-structure.md",
@@ -212258,8 +212468,10 @@
           "footnoteDefs": 9,
           "bytes": 19060,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Geography/taiwan-five-major-landforms-and-geographic-structure.md",
@@ -212274,8 +212486,10 @@
           "footnoteDefs": 9,
           "bytes": 16455,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Geography/taiwan-five-major-landforms-and-geographic-structure.md",
@@ -212290,8 +212504,10 @@
           "footnoteDefs": 9,
           "bytes": 18558,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Geography/taiwan-five-major-landforms-and-geographic-structure.md",
@@ -212306,8 +212522,10 @@
           "footnoteDefs": 9,
           "bytes": 21454,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Geography/taiwan-five-major-landforms-and-geographic-structure.md",
@@ -212322,8 +212540,10 @@
           "footnoteDefs": 9,
           "bytes": 22313,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Geography/taiwan-five-major-landforms-and-geographic-structure.md",
@@ -212338,8 +212558,10 @@
           "footnoteDefs": 9,
           "bytes": 18222,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Geography/taiwan-five-major-landforms-and-geographic-structure.md",
@@ -212354,8 +212576,10 @@
           "footnoteDefs": 9,
           "bytes": 18352,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Geography/taiwan-five-major-landforms-and-geographic-structure.md",
@@ -212370,8 +212594,10 @@
           "footnoteDefs": 9,
           "bytes": 41109,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Geography/taiwan-five-major-landforms-and-geographic-structure.md",
@@ -212386,8 +212612,10 @@
           "footnoteDefs": 9,
           "bytes": 24821,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Geography/taiwan-five-major-landforms-and-geographic-structure.md",
@@ -212402,8 +212630,10 @@
           "footnoteDefs": 9,
           "bytes": 31934,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Geography/taiwan-five-major-landforms-and-geographic-structure.md",
@@ -212418,8 +212648,10 @@
           "footnoteDefs": 9,
           "bytes": 18808,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -222123,8 +222355,8 @@
     },
     "Culture/澎湖民俗文化.md": {
       "zh": {
-        "lastCommit": "e974b4c9",
-        "lastModified": "2026-09-05T21:34:09+08:00",
+        "lastCommit": "fbc4a394",
+        "lastModified": "2026-12-06T09:29:13+08:00",
         "contentHash": "sha256:e71b837d32f8708d",
         "bodyHash": "sha256:9b0e9ffb81c95f4e"
       },
@@ -222142,8 +222374,10 @@
           "footnoteDefs": 12,
           "bytes": 17836,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Culture/penghu-folk-culture.md",
@@ -222158,8 +222392,10 @@
           "footnoteDefs": 12,
           "bytes": 19497,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Culture/penghu-folk-culture.md",
@@ -222174,8 +222410,10 @@
           "footnoteDefs": 12,
           "bytes": 17068,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Culture/penghu-folk-culture.md",
@@ -222190,8 +222428,10 @@
           "footnoteDefs": 12,
           "bytes": 21103,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Culture/penghu-folk-culture.md",
@@ -222206,8 +222446,10 @@
           "footnoteDefs": 12,
           "bytes": 20247,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Culture/penghu-folk-culture.md",
@@ -222222,8 +222464,10 @@
           "footnoteDefs": 12,
           "bytes": 22678,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Culture/penghu-folk-culture.md",
@@ -222238,8 +222482,10 @@
           "footnoteDefs": 12,
           "bytes": 18142,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Culture/penghu-folk-culture.md",
@@ -222254,8 +222500,10 @@
           "footnoteDefs": 12,
           "bytes": 19748,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Culture/penghu-folk-culture.md",
@@ -222270,8 +222518,10 @@
           "footnoteDefs": 12,
           "bytes": 40941,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Culture/penghu-folk-culture.md",
@@ -222286,8 +222536,10 @@
           "footnoteDefs": 12,
           "bytes": 27408,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Culture/penghu-folk-culture.md",
@@ -222302,8 +222554,10 @@
           "footnoteDefs": 12,
           "bytes": 30140,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Culture/penghu-folk-culture.md",
@@ -222318,8 +222572,10 @@
           "footnoteDefs": 12,
           "bytes": 20428,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -225447,12 +225703,12 @@
           "sourceCommitSha": "cc8c43d5f9",
           "sourceContentHash": "sha256:3b2fa8f442261e9f",
           "sourceBodyHash": "sha256:7923b9b2a6e9979d",
-          "translatedAt": "2026-12-06T23:44:53.183053+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translatedAt": "2026-12-07T02:19:44+08:00",
+          "translationLastCommit": "971f71a1",
+          "translationLastModified": "2026-12-07T02:30:21+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 18548,
+          "bytes": 18681,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -238057,9 +238313,9 @@
     },
     "Culture/校園順口溜.md": {
       "zh": {
-        "lastCommit": "69b3afd9",
-        "lastModified": "2026-08-04T10:19:04+08:00",
-        "contentHash": "sha256:e5fd53530b9e999c",
+        "lastCommit": "fbc4a394",
+        "lastModified": "2026-12-06T09:29:13+08:00",
+        "contentHash": "sha256:508db92c080bdf8c",
         "bodyHash": "sha256:201c8b949857fdd7"
       },
       "translations": {
@@ -238076,8 +238332,8 @@
           "footnoteDefs": 21,
           "bytes": 18066,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "metadata-stale",
+          "reason": "sha-lost-body-match"
         },
         "ja": {
           "path": "ja/Culture/schoolyard-rhymes.md",
@@ -238092,8 +238348,10 @@
           "footnoteDefs": 21,
           "bytes": 24532,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ko": {
           "path": "ko/Culture/schoolyard-rhymes.md",
@@ -238108,8 +238366,8 @@
           "footnoteDefs": 21,
           "bytes": 18504,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "metadata-stale",
+          "reason": "sha-lost-body-match"
         },
         "es": {
           "path": "es/Culture/schoolyard-rhymes.md",
@@ -238124,8 +238382,8 @@
           "footnoteDefs": 21,
           "bytes": 21553,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "metadata-stale",
+          "reason": "sha-lost-body-match"
         },
         "fr": {
           "path": "fr/Culture/schoolyard-rhymes.md",
@@ -238140,8 +238398,8 @@
           "footnoteDefs": 21,
           "bytes": 22077,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "metadata-stale",
+          "reason": "sha-lost-body-match"
         },
         "vi": {
           "path": "vi/Culture/schoolyard-rhymes.md",
@@ -238156,8 +238414,8 @@
           "footnoteDefs": 21,
           "bytes": 23510,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "metadata-stale",
+          "reason": "sha-lost-body-match"
         },
         "id": {
           "path": "id/Culture/schoolyard-rhymes.md",
@@ -238172,8 +238430,8 @@
           "footnoteDefs": 21,
           "bytes": 17376,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "metadata-stale",
+          "reason": "sha-lost-body-match"
         },
         "pt": {
           "path": "pt/Culture/schoolyard-rhymes.md",
@@ -238188,8 +238446,8 @@
           "footnoteDefs": 21,
           "bytes": 19217,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "metadata-stale",
+          "reason": "sha-lost-body-match"
         },
         "hi": {
           "path": "hi/Culture/schoolyard-rhymes.md",
@@ -238204,8 +238462,8 @@
           "footnoteDefs": 21,
           "bytes": 36761,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "metadata-stale",
+          "reason": "sha-lost-body-match"
         },
         "ar": {
           "path": "ar/Culture/schoolyard-rhymes.md",
@@ -238220,8 +238478,8 @@
           "footnoteDefs": 21,
           "bytes": 26551,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "metadata-stale",
+          "reason": "sha-lost-body-match"
         },
         "ru": {
           "path": "ru/Culture/schoolyard-rhymes.md",
@@ -238236,8 +238494,8 @@
           "footnoteDefs": 21,
           "bytes": 30775,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "metadata-stale",
+          "reason": "sha-lost-body-match"
         },
         "de": {
           "path": "de/Culture/schoolyard-rhymes.md",
@@ -238252,8 +238510,8 @@
           "footnoteDefs": 21,
           "bytes": 19315,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "metadata-stale",
+          "reason": "sha-lost-body-match"
         }
       }
     },
