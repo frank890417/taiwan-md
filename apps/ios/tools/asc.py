@@ -8,6 +8,7 @@
   asc.py screenshots            上傳 store/screenshots/*.png 到繁中 6.9 吋
   asc.py build <build 號>       版本 1.0 選定 build
   asc.py review-notes           審查備註與聯絡資訊（姓名、email；電話要本人在網頁填）
+  asc.py promo-text             只改宣傳文字（promotionalText，三語）；已上架的版本也能改、不用送審；改完讀回
   asc.py submit                 送審（App 隱私與 DSA 只能在網頁完成，先完成再跑）
 
 金鑰：環境變數 ASC_KEY_ID／ASC_ISSUER_ID，或 ~/.muse/secrets/asc.json；私鑰在
@@ -326,6 +327,37 @@ def cmd_submit():
         'type': 'reviewSubmissions', 'id': open_sub['id'], 'attributes': {'submitted': True}}})
     print('  送審 ✓', r['data']['attributes']['state'], r['data']['attributes'].get('submittedDate'))
     print('  版本狀態', version()['attributes']['appStoreState'])
+
+
+def cmd_promo_text():
+    """只 PATCH promotionalText（不碰描述、關鍵字、網址、版權、類別），改完 GET 讀回。
+    宣傳文字是 App Store 唯一不用新版本、不用審查就能改的文字欄位。"""
+    meta = json.load(open(os.path.join(STORE, 'metadata.json'), encoding='utf-8'))
+    v = version()
+    print('版本', v['attributes']['versionString'], v['attributes']['appStoreState'])
+    have = {l['attributes']['locale']: l for l in
+            get(f"v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")['data']}
+    bad = 0
+    for loc, m in meta['locales'].items():
+        if loc not in have:
+            print('  ', loc, '版本沒有這個在地化，略過')
+            bad += 1
+            continue
+        old = have[loc]['attributes'].get('promotionalText')
+        new = m['promotionalText']
+        if old == new:
+            print('  ', loc, '已是新文字，不動')
+            continue
+        call('PATCH', f"v1/appStoreVersionLocalizations/{have[loc]['id']}", {'data': {
+            'type': 'appStoreVersionLocalizations', 'id': have[loc]['id'], 'attributes': {'promotionalText': new}}})
+        back = get(f"v1/appStoreVersionLocalizations/{have[loc]['id']}")['data']['attributes']['promotionalText']
+        ok = back == new
+        bad += 0 if ok else 1
+        print('  ', loc, '讀回' + ('一致 ✓' if ok else '不一致 ✗'))
+        print('     舊：', old)
+        print('     新：', back)
+    if bad:
+        raise SystemExit(1)
 
 
 if __name__ == '__main__':
