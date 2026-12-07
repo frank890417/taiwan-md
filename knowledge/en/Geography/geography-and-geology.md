@@ -1,9 +1,9 @@
 ---
-title: "Taiwan's Island Geography: Features and Formation"
-description: "Explore Taiwan's unique island geography, from plate tectonics to landform structures, uncovering the natural mysteries of the island of Formosa"
+title: 'Geographical Characteristics and Formation of Taiwan'
+description: 'The Philippine Sea Plate pushes against the Eurasian Plate toward the northwest at a rate of 8.2 cm per year, causing Taiwan to rise from the seabed into a high mountain island. From sea level to Yushan (Jade Mountain) at 3,952 meters, the horizontal distance is less than 150 kilometers. The five major mountain ranges are arranged in a wild goose formation, and even the longest river, the Zhuoshui River, is only 186.6 kilometers long. Orogeny is still ongoing, leaving behind 36 officially announced active faults. The 1999 921 earthquake was caused by the movement of the Chelungpu Fault, claiming 2,415 lives; since then, Taiwan has begun establishing a management system for geologically sensitive areas, directly transforming geographical research into disaster prevention policies.'
 date: 2026-03-18
 category: 'Geography'
-tags: ['geography', 'geology', 'island', 'plate tectonics', 'landforms']
+tags: ['Geography', 'Geology', 'Island', 'Plate Tectonics', 'Topography']
 subcategory: '島嶼與海洋'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣島嶼地理特色與形成.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d82f573c8035bd6e'
 sourceBodyHash: 'sha256:e12316843009e7dd'
-translatedAt: '2026-09-21T00:58:23+08:00'
+translatedAt: '2026-12-07T04:07:19.509529+00:00'
 ---
 
 # Taiwan's Island Geography: Features and Formation

@@ -1,17 +1,17 @@
 ---
-title: 'Taiwan Goat Milk: From Morning Delivery Boxes to the Path of GGM-Certified Pure Goat Milk'
-description: 'In 1979, Li Ming-hsing planted the seeds of Taiwan''s goat milk industry in Guanmiao. From morning delivery boxes in the early mist to Jianan Goat Milk''s 70% market share, this bottle of goat milk carries a collective childhood memory for Taiwanese people. Recently, through "Goat Admin''s" social media patrols, this legacy subscription industry has gone viral on Threads, showcasing the unique tension between traditional agriculture and digital contexts, while reflecting the real pressures of industrial transformation under a declining birthrate.'
+title: 'Taiwanese Goat Milk: From Morning Delivery Boxes to the Journey of GGM-Certified Pure Goat Milk'
+description: 'At five in the morning, a milkman placing glass bottles into green delivery boxes at the doorstep is a childhood memory for many Taiwanese people. This journey began in 1979 with Li Ming-hsing''s six goats in Guanmiao, Tainan: in 1985, 108 goat farmers established the Chiannan Goat Milk Marketing Cooperative; in 1998, gel electrophoresis was developed to prevent cow milk adulteration, leading to the creation of the GGM mark. Amidst the challenges of a declining birthrate and imported goat milk powder, total production in 2024 fell to just 10,283 metric tons. Yet, this "daily subscription model"—which predates streaming platforms—is seeing a resurgence in 2025 through viral "goat-themed" Coast Guard interactions on Threads.'
 date: 2026-07-30
 category: 'Economy'
 tags:
   [
     'Agriculture',
-    'Goat Milk',
-    'Jianan Goat Milk',
-    'GGM Label',
-    'Goat Milk',
-    'Cooperatives',
-    'Childhood Memories',
+    'Goat milk',
+    'Chiannan Goat Milk',
+    'GGM mark',
+    'Goat milk',
+    'Cooperative',
+    'Childhood memories',
   ]
 subcategory: '農業經濟'
 author: 'Taiwan.md Contributors'
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為傳統農業轉型應優先談補貼與政策，而非社群行銷敘事的讀者；質疑「情懷行銷」掩蓋產業結構性衰退的評論者。'
 curation: 'incubating'
 translatedFrom: 'Economy/羊奶.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d3d8b87838fde0c1'
 sourceBodyHash: 'sha256:3f673eef58308631'
-translatedAt: '2026-08-09T10:51:39+08:00'
+translatedAt: '2026-12-07T04:05:04.462281+00:00'
 ---
 
 # Taiwan Goat Milk: From Morning Delivery Boxes to the Path of GGM-Certified Pure Goat Milk

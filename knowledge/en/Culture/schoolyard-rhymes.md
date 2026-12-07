@@ -1,20 +1,20 @@
 ---
-title: 'Taiwan Schoolyard Rhymes: Cross-Generational Humor from "ABC Dog Bites Pig" to "Alibaba Farts"'
-description: 'Exploring decades of oral culture in Taiwan''s schools, from the language-blending "ABC Dog Bites Pig" to the surreal chain rhymes of "Grandma''s Underwear" and "Alibaba," analyzing how these nursery rhymes carry children''s collective memory and rebellious spirit.'
+title: 'Taiwan Campus Rhymes: Cross-Generational Humor from "ABC Dog Bites Pig" to "Ali Baba Spanks Bottom"'
+description: '"Grandma''s underwear, three hundred sixty degrees, flies up and down to the student affairs office." Children on elementary school playgrounds recite these lines in perfect rhythm, often leaving adults baffled. From musician Shi Fu-zhen''s Taiwanese nursery rhyme "Da Ma Jiao" (Asphalt) written during martial law in the 1960s, to the hybrid "ABC Dog Bites Pig" of the 1970s–1990s, to former president Chen Shui-bian personally replying to the "owe a spanking" rhyme on Threads in 2026, and Generation Alpha chanting the code "67" — these seemingly meaningless fragments are secret bases children build in the cracks of the system, and a miniature social history of Taiwan.'
 date: 2026-07-28
 category: 'Culture'
 tags:
   [
     'Nursery Rhymes',
-    'Schoolyard Rhymes',
+    'Catchy Rhymes',
     'Campus Culture',
-    'Taiwanese Language',
+    'Taiwanese',
     'Social Observation',
     'Memes',
     'Indigenous Peoples',
-    'Generation 67',
-    'Alibaba',
-    'Shih Fu-chin',
+    '67',
+    'Ali Baba',
+    'Shi Fu-zhen',
   ]
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
@@ -24,153 +24,153 @@ lastHumanReview: false
 readingTime: 30
 curation: 'incubating'
 translatedFrom: 'Culture/校園順口溜.md'
-sourceCommitSha: '03b3aaae8'
-sourceContentHash: 'sha256:e5fd53530b9e999c'
+sourceCommitSha: 'fbc4a394b2'
+sourceContentHash: 'sha256:508db92c080bdf8c'
 sourceBodyHash: 'sha256:201c8b949857fdd7'
-translatedAt: '2026-08-09T15:34:31+08:00'
+translatedAt: '2026-12-07T11:11:37+08:00'
 ---
 
-> **Thirty-Second Overview:** In Taiwan's schools, there exists an oral tradition not recorded in textbooks but demonstrating remarkable vitality within the ten-minute recess. This "mini-history" begins with Taiwanese-language creative nursery rhymes of era significance, contrasts with memory mnemonics co-opted by the system, and delves into playground physical games and modern memes filled with rebellious color. From the 2000s' "Chen Shui-bian scolds you for needing a beating" to the 2026 Alpha generation's "Sigma" code, these rhymes reflect Taiwan's social changes, differences in gender perspectives, and how children build their own secret bases in the cracks of discipline.
+> **Thirty-Second Overview:** Taiwan's campuses harbor an oral tradition unrecorded in textbooks, yet displaying astonishing vitality during ten-minute breaks. This "little history" begins with era-significant Taiwanese creative nursery rhymes, contrasts them with mnemonic rhymes co-opted by the system, then delves into playground physical games and modern memes full of rebellious color. From the 2000s' "Chen Shui-bian scolds you owe a spanking" to Generation Alpha's "Sigma" code in 2026, these catchy rhymes reflect Taiwan's social transformation, gender perspective differences, and how children build their own secret bases in the cracks of discipline.
 
-In Taiwan's elementary school playgrounds or after-school care pickup buses, you might hear a group of children reciting in unison: "Grandma's underwear, 360 degrees, flying up and down to the Dean's Office." These surreal, slightly taboo sentences often leave adults present bewildered. This phenomenon is widespread across Taiwan's campuses, representing a cross-generational collective memory.
+On Taiwan's elementary school playgrounds or in the vans shuttling kids to after-school care, you may have heard a group of children chanting in perfect rhythm: "Grandma's underwear, three hundred sixty degrees, flies up and down to the student affairs office." These sentences, brimming with surrealism and a hint of taboo, often leave adults present utterly baffled. This phenomenon exists widely across campuses throughout Taiwan, forming a collective memory that spans generations.
 
-### Roots and Creation: The Foundation of Taiwanese Rhymes and Shih Fu-chin's Breakthrough
+### Origins and Creation: The Taiwanese Rhyme Substrate and Shi Fu-zhen's Breakthrough
 
-To understand the foundation of Taiwan's schoolyard oral culture, one must distinguish between traditional folk songs and creations with specific historical contexts. Classics like _Tian Wu Wu_ (Sky is Dark) and _Xi Bei Yu Zhi Zhi Luo_ (Northwest Rain Falls Straight Down) demonstrate "linguistic resilience" [^1]. However, many mistakenly believe _Da Ma Jiao_ (Asphalt/Tar) is an "old folk song," but it is actually an original work by musician Shih Fu-chin (施福珍) in the 1960s [^2]. This song broke through the strict Mandarin policy restrictions during the Martial Law era, becoming one of the few Taiwanese-language creative nursery rhymes to enter the public eye.
+To understand the bedrock of Taiwan's campus oral culture, one must distinguish traditional folk rhymes from creative works with historical context. Classics like "Sky Dark Dark" (_Thiann U U_) and "Northwest Rain Falls Straight Down" (_Sai-pak Ho̍h Ti̍t-ti̍h Lo̍h_) demonstrate "linguistic resilience" [^1]. However, many mistakenly believe "Da Ma Jiao" (Asphalt) is an "old folk rhyme"; in fact, it is an original work from the 1960s by musician Shi Fu-zhen [^2]. This song broke through strict Mandarin-only policy restrictions during the martial law era, becoming one of the few Taiwanese creative nursery rhymes to enter the public eye.
 
-In the 1970s to 1990s, the most famous hybrid nursery rhyme was undoubtedly "ABC Dog Bites Pig." The complete version of this rhyme is: "ABC dog bites pig, Uncle sits on an airplane, suddenly feels cold, calls the doctor to treat him, treats the leg bone, big and small limbs, treats the leg bone, big and small limbs" [^3]. It mixes the linguistic feel remaining from the Japanese colonial period with the post-war Mandarin policy, serving as a living specimen of "linguistic hybridity."
+In the 1970s through 1990s, the most famous hybrid nursery rhyme was undoubtedly "ABC Dog Bites Pig." The full version reads: "ABC dog bites pig, grandpa's son sits on an airplane, shivers from the cold, calls the doctor to treat him, treats the leg bones big and small, treats the leg bones big and small." [^3] It simultaneously blends the linguistic residue of the Japanese colonial period with postwar Mandarin policy, serving as a living specimen of "language hybridization."
 
-### Discipline and Co-option: Memory Mnemonics Within the System and Their Parody
+### Discipline and Co-option: Institutional Mnemonics and Their Parodies
 
-There exists a category of schoolyard rhymes "co-opted by the system," taught by teachers or textbooks, aiming to simplify memorization through rhythm. Interestingly, children often perform secondary creation on these official mnemonics, dissolving the boredom of learning and the sense of authority through absurd narratives [^4].
+Campuses host a category of "system-co-opted" catchy rhymes, transmitted by teachers or textbooks, aiming to simplify memorization through rhythm. Interestingly, children often engage in secondary creation on these official mnemonics, dissolving the tedium and authority of learning through absurd narratives [^4].
 
-| Category   | Classic Mnemonic                                                                              | Children's Parody Version (Example of Power Dissolution)                                                        |
-| :--------- | :-------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------- |
-| Calendar   | 1, 3, 5, 7, 8, 10, 12 have 31 days, never wrong                                               | "1, 3, 5, 7, 8, 10, 12 have 31 days, teachers beating people never wrong"                                       |
-| History    | If hungry, boil one eagle every day (Russia, Germany, France, USA, Japan, Austria, Italy, UK) | Parody image: A group of hungry ghosts in the forest setting up a pot to boil a giant eagle, queuing for meals. |
-| Literature | Three Sus, Liu, Zeng, Wang; Han and Ouyang make eight families                                | "Three Soviet Liu Trees once King, K-drama Oppas make eight families"                                           |
-| Literacy   | With side read side, without side read middle                                                 | "With side read side, without side read middle, middle no word read two sides"                                  |
+| Category   | Classic Mnemonic                                                   | Children's Parody Version (Power-Dissolution Instances)                                                      |
+| :--------- | :----------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------- |
+| Calendar   | One three five seven eight ten twelve, thirty-one days never wrong | "One three five seven eight ten twelve, teacher hits people never wrong"                                     |
+| History    | Hungry then, daily stew an eagle (Rus-Ger-Fra-US-Jap-Aus-Ital-Eng) | Parody scene: a horde of hungry ghosts in a forest setting up pots to stew a giant eagle, queuing for meals. |
+| Literature | Three Su Liu Zeng Wang, Han Ou together eight masters              | "Three Soviet willow trees once great king, Korean drama oppas together eight families"                      |
+| Literacy   | Has radical read radical, no radical read middle                   | "Has radical read radical, no radical read middle, middle no character read both sides"                      |
 
-### Physical Space on the Playground: Physical Games and Interactive Rhymes
+### Physical Space of the Playground: Body Games and Interactive Rhymes
 
-Rhymes are not just sound; they are closely tied to "playground space" and "physical interaction":
+Catchy rhymes involve not only sound but also tight integration with "playground space" and "bodily interaction":
 
-1. **《East West South North Qia Bei Bei》**: Combined with paper-folding games, "East West South North Qia Bei Bei, break glass you must pay. Break glass you don't pay, I'll just call you Qia Bei Bei" [^5].
-2. **《Stir-fried Radish》**: Combines physical contact, "Stir-fry radish, stir-fry radish, chop chop chop, wrap dumplings, wrap dumplings, pinch pinch pinch, good child, good child, top notch" [^6].
-3. **《007 Ah 007》**: Originated from a guessing game in Hong Kong schools, evolving in Taiwan to "load bullets, protect net, shoot you dead," still active in after-school care and lower grades [^7].
+1.  **《East West North North Precisely North North》**: Accompanies an origami game, "East west north north precisely north north, break the glass you pay. Break the glass you don't pay, I'll call you precisely north north." [^5]
+2.  **《Stir-Fry Radish》**: Combines physical contact, "Stir-fry radish, stir-fry radish, chop chop chop, wrap dumplings, wrap dumplings, pinch pinch pinch, good child, good child, top notch." [^6]
+3.  **《007 Ah 007》**: Originating from a Hong Kong campus guessing game, it evolved in Taiwan into "load bullet, shield, shoot you dead," remaining active in after-school care and lower grades today [^7].
 
-### The Duet of Power Reversal: Grandma's Underwear and Falling into the Washing Machine
+### Duet of Power Reversal: Grandma's Underwear and Falling into the Washing Machine
 
-These two are often seen as the same series, but their structures differ. The "Grandma's Underwear" series became popular starting in 2020, core to which is combining the most private object with serious administrative units (Dean's Office, Police Station) [^8].
+These two are often viewed as the same series but structurally differ. The "Grandma's Underwear" series, popular from 2020 onward, centers on combining the most intimate garment with serious administrative units (student affairs office, police station) [^8].
 
 https://www.facebook.com/ETtoday/videos/1858087451533054/
 
-> Video: Modern elementary students reciting the "Grandma's Underwear" rhyme in a Rap version [^9].
+> Video: Modern elementary students rapping the catchy "Grandma's Underwear" rhyme. [^9]
 
-"1234567, Grandma fell into the washing machine" is another independent short rhyme, centered on the "giggling" bystander perspective and the physical threat of "burning the little penis" [^10]. There are many variants, such as "Dad broke the air conditioner, Grandma thrown into washing machine, Mom has no little penis" [^11].
+Meanwhile, "1234567, Grandma Falls into the Washing Machine" is an independent short rhyme, centered on the onlooker's "hee hee" and the bodily threat of "burn off the little weenie" [^10]. Variants abound, such as "Dad broke the air conditioner, Grandma thrown into washing machine, Mom has no little weenie" [^11].
 
-### The Wandering Aesthetics of Alibaba and Chain Rhymes
+### Ali Baba and the Wandering Aesthetics of Chain Rhymes
 
-The most representative "wandering rhymes" are the "Alibaba" and "Strongman" series. Both often spread as independent openings:
+The most representative "wandering-style catchy rhymes" are the "Ali Baba" and "Hercules" series. Both often circulate as independent openers:
 
-- **Alibaba Series**: Usually introduced by "Rock Paper Scissors, Rock covers Diaper," entering a long narrative: "Underwear stuck in the contact book, given to teacher as a gift. Teacher looked very angry, kicked you to the USA. US Miss is so beautiful, gives you a box of chocolate. Walking eating farting, Alibaba farts!" [^12].
-- **Strongman Series**: Opening is "Once there was a strongman, pushed me to the Principal's Office. Principal asked me what's up, I said I can do magic. Produced a big underwear, given to Principal as a gift. Principal looked very angry, kicked me to the USA..." [^12].
+- **Ali Baba series**: Usually opens with "Rock paper scissors, rock wraps diaper," entering a long narrative: "Underwear clipped in the contact book, gifted to teacher as present. Teacher saw it got angry, one kick sent you to America. American miss so pretty, gave you a box of chocolates. Walk eat walk fart, Ali Baba spanks bottom!" [^12]
+- **Hercules series**: Opener: "Once there was a Hercules, pushed me to the principal's office. Principal asked what's the matter, I said I know magic. Conjured a big underwear, gifted to principal as present. Principal saw it got angry, chased me to America..." [^12]
 
 ### Deconstruction of Classic Literature and Cartoons
 
-Globally famous cartoon characters and classic literature are not spared. This type of parody demonstrates children's humorous deconstruction of sacred and serious things:
+World-famous cartoon characters and classic literature also escape unscathed. These parodies showcase children's humorous deconstruction of the sacred and serious:
 
-- **《Ren Zhi Chu》**: "Ren Zhi Chu, nature is good, you study, I捣蛋 (make trouble), you shower, I peek, see two atomic bombs, blow me to pieces!" [^13]
-- **《Chuang Qian Ming Yue Guang》**: "Bright moonlight before the bed, Li Bai drinks soy milk, drank a big vat, pooped in a pants" [^13]
-- **《Father Sun Yat-sen》**: "Father Sun Yat-sen, came to Alishan, saw Lin Daiyu, washing vigorously. Long live, long live, long live long live!" [^13]
-- **《Invincible Iron Man》 (Grendizer)**: "Invincible Iron Man, wipe ding dang, wipe ding dang. Scientific weapons on body, body tall tens of zhang. Not afraid of hardship, not afraid of difficulty, toilet paper wipes butt, brave and strong!" [^13]
-- **《Add Oil Effort》**: "Add oil effort, poop must use force, if can't come out no matter, at least fart a bit" [^13]
+- **《Human Nature》** (_Ren Zhi Chu_): "Human nature at start, nature originally good, you study I make trouble, you shower I peek, see two atomic bombs, blew me to smithereens!" [^13]
+- **《Moonlight Before Bed》** (_Chuang Qian Ming Yue Guang_): "Moonlight before bed, Li Bai drinks soy milk, drank a big vat, pooped a pants-full." [^13]
+- **《Founding Father Sun Yat-sen》** (_Guo Fu Sun Zhong Shan_): "Founding Father Sun Yat-sen, arrived at Alishan, saw Lin Dai-yu, bathing _peng peng_. Long live, long live, long long live!" [^13]
+- **《Invincible Iron King Kong》** (_Wu Di Tie Jin Gang_ — _Mazinger Z_): "Invincible Iron King Kong, wipe Ding Dong, wipe Ding Dong. Scientific weapons on body, height several tens of zhang. Not afraid of hardship, not afraid of difficulty, toilet paper wipes bottom, brave and strong!" [^13]
+- **《Add Oil Work Hard》** (_Jia You Nu Li_): "Add oil work hard, poop must use force, can't push out no matter, at least fart one." [^13]
 
-### The Protagonist's Own Return: Chen Shui-bian and the "Need a Beating" Dialogue
+### The Principal Responds: Chen Shui-bian and the "Owe a Spanking" Dialogue
 
-The most era-specific political parody poem is complete as: "Your mood I understand, seeing beauty nosebleed, bleeding until midnight twelve, find homework not written, call Chen Shui-bian, Chen Shui-bian scolds you for needing a beating" [^14].
+The most era-defining political mockery poem in full: "Your mood I understand, see beauty nosebleed flows, flows to midnight twelve, discover homework not written, call Chen Shui-bian, Chen Shui-bian scolds you owe a spanking!" [^14].
 
-This schoolyard meme received a divine reply twenty years later. In May 2026, former President Chen Shui-bian personally replied on Threads: "Chen Shui-bian says you need a beating" [^15]. This interaction, where the protagonist actively joins the subculture, has become a classic case of coexistence between Taiwan's political figures and schoolyard memes.
+This campus meme received a divine reply twenty years later. In May 2026, former president Chen Shui-bian personally replied on Threads: "Chen Shui-bian says you owe a spanking" [^15]. This interaction, where the subject voluntarily joined the subculture, became a classic case of symbiosis between a Taiwanese political figure and campus memes.
 
-### Chain Reaction: The Linking Aesthetics of "Miss Miss Don't Be Angry"
+### Chain Reaction: The Linked Aesthetics of "Miss Miss Don't Be Angry"
 
-Another classic is "Miss Miss Don't Be Angry." The most charming aspect of this nursery rhyme is its "Ding Zhen (Link)" structure: "Miss Miss don't be angry, tomorrow take you to see opera. See what opera? See your dad runny nose. Nose, nose, shave head. Head, head, throw into sea. Sea, sea, Sea Dragon King. King, king, bastard. Egg, egg, swing. Pull, pull, morning glory..." [^16].
+Another classic is "Miss Miss Don't Be Angry." The charm of this nursery rhyme lies in its "ding-zhen" (linked verse) structure: "Miss miss don't be angry, tomorrow take you to watch show. Watch what show? Watch your dad runny nose. Snot, snot, shave head bald. Head, head, throw into sea. Sea, sea, sea dragon king. King, king, king turtle egg. Egg, egg, swing on swing. Pull, pull, pull morning glory..." [^16].
 
-Depending on the region, versions differ significantly:
+Versions differ significantly by region:
 
-- **Southern Sea Line Version**: Connects to "Flower Prince, you are my toilet paper, wipe my butt every day."
-- **Central/Northern Version**: Connects to "Flower Fairy, paper plane, machine gun, Gun Big Brother, Gaozi Opera, Xi Xi dead mouse love to dance."
+- **Southern coastal version**: Continues "Flower playboy, you are my toilet paper, every day help me wipe butt."
+- **Central-northern version**: Continues "Flower fairy, paper airplane, machine gun, gun big brother, glove puppetry, _xi xi_ dead mouse loves to dance."
 
-### Academic Consensus on Little Rubber Ball: From Malan Flower to Banana Oil
+### Academic Consensus on "Little Ball": From Malan Flower to Banana Oil
 
-Regarding the origin of "Little rubber ball, banana oil, flowers bloom everywhere twenty-one," there is a clear consensus in academic and folklore collection circles: it originated from the Chinese northern jump-rope song "Malan flowers bloom twenty-one" [^17]. After entering Taiwan, it evolved into "Little rubber ball banana oil." The "Economic History Theory" currently popular on the internet is mostly later fabrication, lacking empirical support.
+Regarding the origin of "Little ball, banana oil, ground full of flowers twenty-one," academia and folklore collectors have reached clear consensus: it derives from the Northern Chinese jump-rope rhyme "Malan Blooms Twenty-One" [^17]. After transmission to Taiwan it evolved into "Little ball banana oil." The currently popular "economic history theory" online is mostly later fabrication lacking empirical support.
 
-Additionally, regarding the numerical analysis of "28, 29, 31," urban legends often associate them with murder case dates, but folklorists believe this is merely simple rhyming and rhythmic stacking, aimed at coordinating the cycle of jump rope or shuttlecock kicking.
+Additionally, regarding the numerical analysis of "28, 29, 31," urban legends often associate them with murder case dates, but folklorists believe this is merely pure rhyme and rhythmic stacking, intended to match the action cycles of jump rope or shuttlecock kicking.
 
-### Specific Stratification of Localization: Hakka, Indigenous, and Offshore Islands
+### Localized Concrete Layers: Hakka, Indigenous, and Outlying Islands
 
-Taiwan's schoolyard rhymes present specific local variants depending on geography and ethnic environment:
+Taiwan campus catchy rhymes present concrete localized variants by geography and ethnicity:
 
-- **Hakka Areas**: The complete lyrics for the famous _Bo Gong Bo Po_ are: "Bo Gong Bo Po, no dead chicken no dead goose, dead a duck like bat lady, pork looks like starfruit, if love eat then eat, if not eat I also no way..." [^18].
-- **Indigenous Villages**: Contemporary village schools have produced highly humorous hybrid rhymes, such as the parody version of the classic _Mountain Children_: "Mountain children, mountain children, Ai Le! Mountain children aren't wearing pants, Ai Sha! Mountain children ride Gogoro, hit utility pole, Zan La!" [^19].
-- **Offshore Islands (Kinmen)**: Appearances such as "Hong Long Hong Long Ping Peng Beng, thunder of nine heavens sounds by me" parodying the military _Artillery Song_.
+- **Hakka areas**: The famous "Lord and Lady of the Earth" (_Pak-kong Pak-po_) full lyrics: "Lord and Lady of the Earth, no chicken no goose, only a duck like a bat, pork slices like starfruit, want eat you eat, don't eat we also no way..." [^18].
+- **Indigenous tribal villages**: Contemporary tribal campuses have produced highly humorous hybrid rhymes, such as a parody of the classic "Children on the Mountain": "Children on the mountain, children on the mountain, yi-le! Children on the mountain all don't wear pants, _ai-sat_! Children on the mountain ride Gogoro, hit utility pole, awesome!" [^19].
+- **Outlying islands (Kinmen)**: Fragments appear parodying the military's "Artillery Song," such as "Rumble rumble bang boom, nine heavens' thunder sounded by me."
 
-### Alpha Generation's Global Mix: From Skibidi to 67
+### Generation Alpha's Globalized Mashup: From Skibidi to 67
 
-By 2026, the Alpha Generation's (Gen Alpha) schoolyard language has connected with global short videos. The most famous is the code "67" (Six Seven). It originated from the rhythmic words of an American rapper, but in Taiwan schools evolved into a "only we understand" tacit code, often accompanied by rhythm: "6 7, 6 7, 6 7, 6 7, 678910!" [^20].
+By 2026, Generation Alpha's campus language has connected with global short-video platforms. Most famous is the code "67" (Six Seven). Originating from an American rapper's rhythmic lyrics, in Taiwan campuses it evolved into a "only we understand" tacit code, the command often accompanied by rhythm: "6 7, 6 7, 6 7, 6 7, 678910!" [^20].
 
-Additionally, vocabulary like "Ohio" (absurd), "Rizz" (charm), "Sigma" (powerful), and "Fanum Tax" (stealing friend's food) are used mixed with Taiwanese and Mandarin. Children mimic _Skibidi Toilet_ movements, singing together "Skibidi dop dop dop yes yes." This shows contemporary schoolyard rhymes have shifted from "local language hybridity" to "global meme synchronicity" [^21].
+Moreover, vocabulary like "Ohio" (absurd), "Rizz" (charisma), "Sigma" (powerful), and "Fanum Tax" (stealing friend's food) are now mixed with Taiwanese and Mandarin. Children imitate _Skibidi Toilet_ movements, chanting in unison "Skibidi dop dop dop yes yes." This shows contemporary campus catchy rhymes have shifted from "local language hybridization" to "global meme synchronicity" [^21].
 
-### Meme Evolution in the Digital Age: Jie Ge Don't and Cannot Be Lewd
+### Meme Evolution in the Digital Age: Jie-ge Don't and No Lewd
 
-Entering the digital age, the source of schoolyard rhymes has shifted from oral transmission to internet memes. A 2013 Ministry of Education promotional short video unexpectedly created the legend of "Jie Ge Don't," with lines "Let me see," "Jie Ge, don't!" remaining universal codes in schools ten years later. The spread of such memes reflects how children's subculture transforms originally serious material with educational meaning into "inside jokes" with social function.
+Entering the digital age, the source of campus catchy rhymes shifted from oral transmission to internet memes. A 2013 Ministry of Education promotional short accidentally created the "Jie-ge Don't" legend; lines like "Let me see," "Jie-ge, don't!" remain universal campus codes a decade later. The spread of such memes reflects how children's subculture transforms originally educational serious material into "inside jokes" with social function.
 
-The same phenomenon occurred with the viral "Cannot Be Lewd" in 2021. Originally just a meme image of a Shiba Inu being scolded, it developed a complex "Lewd Card" system in Taiwan. In elementary schools, students simulate dealing cards with hand gestures, shouting "Cannot Be Lewd!" This is both a language game and an identity tag based on digital empathy.
+The same phenomenon occurred with the 2021 viral "No Lewd" (_Bu Ke Yi Se Se_). Originally just a meme image of a Shiba Inu being scolded, in Taiwan it developed a complex "Lewd Card" system. In elementary campuses, students use hand gestures to simulate playing cards, shouting "No lewd!" This is both a language game and an identity label based on digital resonance.
 
 ### Linguistic Resilience and Children's Secret Base
 
-The evolution of Taiwan's schoolyard rhymes is a micro-history of Taiwan's society. From Shih Fu-chin's _Da Ma Jiao_ breaking through the era, to the Alpha Generation's global mix, these seemingly meaningless fragments are actually "secret bases" built by children in the cracks of the system.
+The evolution of Taiwan campus catchy rhymes is a miniature social history of Taiwan. From Shi Fu-zhen's "Da Ma Jiao" breaking through its era, to Generation Alpha's globalized mashup, these seemingly meaningless fragments are in fact the "secret bases" children build in the cracks of the system.
 
 ## References
 
-[^1]: [Fun Talk "Nursery Rhymes": From Tian Wu Wu to Bai Lu Si](https://news.owlting.com/articles/736570) — Chairman Yang Zheng-kuan analyzes the background of Taiwan's traditional Taiwanese rhymes.
+[^1]: [Discussing "Children's Songs": From Sky Dark Dark to White Egret](https://news.owlting.com/articles/736570) — Chair Yang Cheng-kuan analyzes the background of traditional Taiwanese rhymes.
 
-[^2]: [Shih Fu-chin and Taiwan Nursery Rhymes: The Original History of Da Ma Jiao](http://www.dang.idv.tw/child.htm) — Record of musician Shih Fu-chin creating _Da Ma Jiao_ in the 1960s.
+[^2]: [Shi Fu-zhen and Taiwan Nursery Rhymes: The Original History of Da Ma Jiao](http://www.dang.idv.tw/child.htm) — Record of musician Shi Fu-zhen's 1960s creation of "Da Ma Jiao."
 
-[^3]: [Overseas Education Biweekly: ABC Dog Bites Pig Complete Lyrics](https://biweekly.huayuworld.org/Material/372/Text) — Records the complete content of the classic Taiwanese rhyme.
+[^3]: [Overseas Chinese Education Biweekly: Complete Lyrics of ABC Dog Bites Pig](https://biweekly.huayuworld.org/Material/372/Text) — Documents the complete content of the classic Taiwanese rhyme.
 
-[^4]: [Mnemonic: Association and Parody of If Hungry Boil One Eagle Every Day](https://www.businessweekly.com.tw/careers/blog/17571) — Explores how historical mnemonics are mocked by students.
+[^4]: [Mnemonics: Hungry Then Daily Stew an Eagle - Association and Parody](https://www.businessweekly.com.tw/careers/blog/17571) — Explores how historical mnemonics are mocked by students.
 
-[^5]: [East West South North Qia Bei Bei: 1980-90s Physical Paper-Folding Game](https://quoted.shiquan.tw/happy/jingle) — Classic schoolyard rhyme list.
+[^5]: [East West North North Precisely North North: 1980s-90s Physical Origami Game](https://quoted.shiquan.tw/happy/jingle) — Classic campus catchy rhyme list.
 
-[^6]: [Fun Talk "Nursery Rhymes": Stir-fried Radish and Physical Interaction](https://news.owlting.com/articles/736570) — Details physical interaction rhymes in Mandarin nursery rhymes.
+[^6]: [Discussing "Children's Songs": Stir-Fry Radish and Physical Interaction](https://news.owlting.com/articles/736570) — Details physical interaction rhymes in Mandarin nursery rhymes.
 
-[^7]: [007 Ah 007: Evolution from Hong Kong Guessing Game to Taiwan Schools](https://quoted.shiquan.tw/happy/jingle) — Describes the localization process of the 007 game.
+[^7]: [007 Ah 007: From Hong Kong Guessing Game to Taiwan Campus Evolution](https://quoted.shiquan.tw/happy/jingle) — Describes the localization process of the 007 game.
 
-[^8]: [GeekVine: Aunt San's Eloquence Cannot Beat Elementary Students' Rhymes](https://vocus.cc/article/694a44c7fd89780001b61d69) — Volunteer mother observes the challenge of schoolyard rhymes to administrative authority.
+[^8]: [The Reporter: A-San's Eloquence No Match for Elementary Students' Catchy Rhymes](https://vocus.cc/article/694a44c7fd89780001b61d69) — Volunteer mother observes campus rhymes challenging administrative authority.
 
-[^9]: [ETtoday: Grandma's Underwear 360 Degrees Elementary Students Know This RAP](https://www.facebook.com/ETtoday/videos/1858087451533054/) — Reports the phenomenon of schoolyard rhyme popularity.
+[^9]: [ETtoday: Grandma's Underwear 360 Degrees Elementary Students All Know This Rap](https://www.facebook.com/ETtoday/videos/1858087451533054/) — Reports on the campus catchy rhyme popularity phenomenon.
 
-[^10]: [1234567 Grandma Fell Into Washing Machine: 2025 Popular Taboo Rhyme](https://quoted.shiquan.tw/happy/jingle) — Records the current high-frequency short rhyme appearing in schools.
+[^10]: [1234567 Grandma Falls into Washing Machine: 2025 Trending Taboo Rhyme](https://quoted.shiquan.tw/happy/jingle) — Records the short rhyme currently high-frequency on campuses.
 
-[^11]: [Yahoo News: "Mom Has No Little Penis!" Doctor Startled by Child's Rhyme](https://tw.news.yahoo.com/媽媽沒有小雞雞-醫師驚聞孩子順口溜-票家長無奈-很流行-110748668.html) — Reports pediatrician Chen Mu-rong observing this phenomenon in the clinic.
+[^11]: [Yahoo News: "Mom Has No Weenie!" Pediatrician Stunned by Children's Rhyme](https://tw.news.yahoo.com/媽媽沒有小雞雞-醫師驚聞孩子順口溜-票家長無奈-很流行-110748668.html) — Reports pediatrician Chen Mu-rong observing this phenomenon in clinic.
 
-[^12]: [Alibaba Farts: Structure and Variants of Chain Rhymes](https://www.ettoday.net/news/20181130/1315918.htm) — Netizens recall classic chain rhymes.
+[^12]: [Ali Baba Spanks Bottom: Structure and Variants of Chain Catchy Rhymes](https://www.ettoday.net/news/20181130/1315918.htm) — Netizens recall classic chain catchy rhymes.
 
-[^13]: [Classic Campus Parody: Ren Zhi Chu, Li Bai, and Invincible Iron Man](https://quoted.shiquan.tw/happy/jingle) — Records parodies of classic literature and cartoons.
+[^13]: [Classic Campus Parodies: Human Nature, Li Bai, and Invincible Iron King Kong](https://quoted.shiquan.tw/happy/jingle) — Records parody catchy rhymes adapting classic literature and cartoons.
 
-[^14]: [Your Mood I Understand: Chen Shui-bian and Need a Beating Rhyme Complete Version](https://quoted.shiquan.tw/happy/jingle) — Records early 2000s political parody poems.
+[^14]: [Your Mood I Understand: Chen Shui-bian and Owe a Spanking Rhyme Complete Version](https://quoted.shiquan.tw/happy/jingle) — Records early 2000s political mockery poem.
 
-[^15]: [Liberty Times: Chen Shui-bian First Responds to "Need a Beating" Rhyme](https://news.ltn.com.tw/news/politics/breakingnews/5442226) — Reports Chen Shui-bian's cross-generational interaction with netizens on Threads.
+[^15]: [Liberty Times: Chen Shui-bian First Responds to "Owe a Spanking" Rhyme](https://news.ltn.com.tw/news/politics/breakingnews/5442226) — Reports Chen Shui-bian's cross-generational interaction with netizens on Threads.
 
-[^16]: [Era and Regional Differences of "Miss Miss Don't Be Angry"](https://cwhung.blogspot.com/2021/03/blog-post.html) — Hong Zhi-wen (H Jun)'s in-depth analysis of the evolution of different regional versions.
+[^16]: [The Era and Regional Differences of "Miss Miss Don't Be Angry"](https://cwhung.blogspot.com/2021/03/blog-post.html) — Hong Chih-wen (H-Jun) deep analysis of version evolution across regions.
 
-[^17]: [Little Rubber Ball and Malan Flower: Evolution Path of Cross-Strait Nursery Rhymes](https://dailyview.tw/popular/detail/2846) — Analyzes the consensus that "Little Rubber Ball Banana Oil" originates from northern nursery rhymes.
+[^17]: [Little Ball and Malan Flower: Evolutionary Path of Cross-Strait Nursery Rhymes](https://dailyview.tw/popular/detail/2846) — Analyzes the consensus that "Little Ball Banana Oil" originates from Northern nursery rhyme.
 
-[^18]: [Hakka Nursery Rhyme: Lyrics and Folklore Meaning of Bo Gong Bo Po](https://chakcg.kcg.gov.tw/cp.aspx?n=C50BB032098F960A&s=0B42AC70D6A2EC34) — Classic Hakka rhyme recorded by the Hakka Affairs Council.
+[^18]: [Hakka Nursery Rhyme: Lord and Lady of the Earth Lyrics and Folklore Significance](https://chakcg.kcg.gov.tw/cp.aspx?n=C50BB032098F960A&s=0B42AC70D6A2EC34) — Hakka Affairs Council recorded classic Hakka rhyme.
 
-[^19]: [Threads: Mountain Children Not Wearing Pants and Gogoro Parody Version](https://www.threads.com/@aida._.beautystudio/post/DGaw9pizKfi/) — Records contemporary hybrid rhymes popular in village schools.
+[^19]: [Threads: Mountain Children No Pants and Gogoro Parody Version](https://www.threads.com/@aida._.beautystudio/post/DGaw9pizKfi/) — Records contemporary hybrid catchy rhyme popular in tribal campuses.
 
-[^20]: [Instagram: Mysterious Number 67 Goes Viral! SIX-SEVEN New Trendy Word](https://www.instagram.com/p/DQtGqqHEuK9/) — Reports the origin and popularity of the Alpha Generation's latest code 67.
+[^20]: [Instagram: Mysterious Number 67 Explodes! SIX-SEVEN Becomes New Slang](https://www.instagram.com/p/DQtGqqHEuK9/) — Reports on Generation Alpha's latest code 67 origin and popularity.
 
-[^21]: [Alpha Generation's Global Code: Skibidi and 67 School Popularity](https://quoted.shiquan.tw/happy/jingle) — Records the evolution of contemporary global schoolyard memes.
+[^21]: [Generation Alpha's Globalized Codes: Skibidi and 67 Campus Popularity](https://quoted.shiquan.tw/happy/jingle) — Records evolution of contemporary campus globalized memes.

@@ -1,17 +1,17 @@
 ---
-title: "Pescadores' Folk Culture: The Rituals of Penghu Islands"
-description: "On the fifteenth day of the first lunar month, over two hundred temples in Penghu simultaneously toss divination blocks and offer rice cakes weighing forty-seven kilograms—this archipelago, blown by the northeast monsoon for four centuries, exchanges sailors for turtles, traps retreating fish with tidal racks, and sings through the winter's loneliness."
+title: 'Penghu Folk Culture'
+description: 'On the Lantern Festival night of 2025, a 47,000-jin rice-flour turtle sat before the Longmen Guanyin Temple in Huxi, Penghu. The person who cast eight consecutive holy crescent-moon blocks took it home, and must return 48,500 jin next year. In Taiwanese, "turtle" (ku) sounds like "return" (kui), and as early as 1767, Assistant Magistrate Hu Jianwei recorded the "begging for turtle" ritual in the "Penghu Chronicle." On these islands where the northeast monsoon blows from October to March, people cast divination blocks to beg for turtles, build stone weirs to trap fish left by the ebbing tide, and when winter keeps them from going to sea, they sing improvised call-and-response baoge (praise songs). For over 250 years, those kneeling before the temple to ask the gods have always sought the same thing: the safe return of those who go out to sea.'
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
     'Penghu',
     'Lantern Festival',
-    'Turtle Seeking',
-    'Island Culture',
+    'Begging for Turtle',
+    'Outlying Island Culture',
     'Temples',
     'Folk Customs',
-    'Tidal Racks',
+    'Stone Weirs',
     'Mazu',
   ]
 subcategory: '離島文化'
@@ -22,10 +22,10 @@ lastHumanReview: true
 readingTime: 12
 imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡片圖暫缺，待補圖'
 translatedFrom: 'Culture/澎湖民俗文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:e71b837d32f8708d'
 sourceBodyHash: 'sha256:9b0e9ffb81c95f4e'
-translatedAt: '2026-09-08T15:54:33+08:00'
+translatedAt: '2026-12-07T04:13:48.656946+00:00'
 ---
 
 # Penghu Folk Culture

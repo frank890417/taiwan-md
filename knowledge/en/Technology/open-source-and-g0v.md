@@ -1,6 +1,6 @@
 ---
-title: 'Open Source Community and g0v'
-description: 'In February 2020, while the world was scrambling to buy masks, a group of programmers in Taiwan built a system in 72 hours that let people check mask inventory at 13,000 convenience stores. No government mandate, no budget support—just one conviction: change society with code. This is g0v Zero-Time Government, a remarkable experiment in "forking the government."'
+title: 'Open Source Communities and g0v'
+description: 'On February 6, 2020, the government announced the release of mask inventory data from 13,000 contracted pharmacies across Taiwan. Two days later, the first mask map went online, and by the following day, there were already over 100 versions available. The story began in October 2012, when Hung Chia-liang grew increasingly frustrated watching a promotional video produced by the government at a cost of over NT$40 million, so he changed the "o" in gov.tw to a "0". With no boss, no budget, and no office, g0v evolved from visualizing 500-page budget documents to providing non-stop live streaming during the 318 Sunflower Movement for 24 days. The conclusion of this experiment is: to fork the government is not to overthrow it, but to prove that better possibilities exist.'
 date: 2026-03-23
 category: 'Technology'
 tags: ['Technology', 'Open Source Community', 'g0v', 'Civic Tech']
@@ -11,10 +11,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/開源社群與g0v.md'
-sourceCommitSha: 'ab9964d668'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:49bc798dac7c0848'
 sourceBodyHash: 'sha256:3eab141a44932c8b'
-translatedAt: '2026-11-24T11:37:35+08:00'
+translatedAt: '2026-12-07T04:10:42.047655+00:00'
 ---
 
 # Open Source Community and g0v

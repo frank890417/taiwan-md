@@ -1,16 +1,16 @@
 ---
-title: "Taiwan's Five Landforms and Geographic Structures: From Mountain Ranges to Plains"
-description: "Explore Taiwan's unique geographic structure, from the Central Mountain Range to the western plains, and understand the island's diverse landforms"
+title: "Taiwan's Five Major Landforms and Geographical Structures: From Mountain Ranges to Plains"
+description: 'From sea level to the 3,952-meter summit of Yushan, a horizontal distance of less than 150 kilometers allows Taiwan to traverse four ecological zones: tropical, subtropical, temperate, and frigid. On this 36,000 square kilometer island, mountains account for 29% and hills/plateaus account for 40%, leaving less than one-third as usable plains to support over 23 million people. The five major mountain ranges—Central, Xueshan, Yushan, Alishan, and Coastal—run north to south. This asymmetrical structure of "mountains in the east, plains in the west" results in over 90% of the population living in the western half. This geographical structure is both a constraint on Taiwan''s development and the source of its uniqueness.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
-    'geography',
-    'landforms',
-    'mountain ranges',
-    'plains',
+    'Geography',
+    'Landforms',
+    'Mountain Ranges',
+    'Plains',
     'Taiwan',
-    'physical geography',
+    'Physical Geography',
   ]
 subcategory: '地形與地質'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣五大地形與地理結構.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:51364b574313e11f'
 sourceBodyHash: 'sha256:aa95a7b2cb0e4dcb'
-translatedAt: '2026-09-21T00:58:23+08:00'
+translatedAt: '2026-12-07T04:09:09.202740+00:00'
 ---
 
 # Taiwan's Five Landforms and Geographic Structures: From Mountain Ranges to Plains

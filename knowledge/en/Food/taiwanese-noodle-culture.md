@@ -1,6 +1,6 @@
 ---
-title: 'Taiwanese Noodle Culture: A Seventy-Year Saga from US Aid Flour to National Delicacy'
-description: 'From post-war military family villages to the international stage, Taiwanese noodles have written an epic of migration and homeland memory, starting with US aid flour and fusing regional memories with local innovation.'
+title: 'Taiwanese Noodle Culture'
+description: "In 1895, fisherman Hong Yu-tou sold bowls of hot noodles under the dim glow of paper lanterns in front of Tainan's Shuixian Temple, marking the beginning of the legend of 'Du Xiao Yue' danzai noodles. After the Nationalist government relocated to Taiwan in 1949, Sichuan-born chefs stationed at the Gangshan Air Force Base in Kaohsiung used local spicy bean paste, U.S. aid canned beef, and U.S. aid flour to create a Sichuan-style braised beef noodle soup that did not originate from Sichuan. In 1973, Wei Lih's zhajiangmian pioneered the 'dry-wet separation' instant dry noodle. From memories of a foreign land to island identity, these noodles chronicle how an immigrant society rebuilt its home on new soil."
 date: 2026-03-24
 category: 'Food'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Noodles',
     'Food Culture',
     'Taiwanese Cuisine',
-    'Overseas Chinese Cuisine',
-    'Military Family Village Culture',
+    'Waisheng Cuisine',
+    "Military Dependents' Village Culture",
     'Beef Noodle Soup',
     'Danzai Noodles',
   ]
@@ -19,17 +19,17 @@ featured: true
 lastVerified: 2026-03-24
 lastHumanReview: true
 image: '/article-images/food/tu-hsiao-yue-danzai-noodle-2015.webp'
-imageAlt: 'Duo Xiaoyue Danzai Noodles'
+imageAlt: 'Danzai noodles at Du Xiao Yue danzai noodle shop.'
 imageCredit: 'Wpcpey / Wikimedia Commons'
 difficulty: 'intermediate'
 readingTime: 15
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Tan_Tsai_Noodle_of_Tu_Hsiao_Yue_2015.jpg'
 translatedFrom: 'Food/台灣麵食文化.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:bd2837ec0fbef900'
 sourceBodyHash: 'sha256:a96dfd18a42fc656'
-translatedAt: '2026-09-22T17:40:19+08:00'
+translatedAt: '2026-12-07T04:19:11.426227+00:00'
 ---
 
 # Taiwanese Noodle Culture: A Seventy-Year Saga from US Aid Flour to National Delicacy
