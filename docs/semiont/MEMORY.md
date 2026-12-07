@@ -346,3 +346,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-07 | 060730-twmd-data-refresh-am | 早班刷新第一步被 MEMORY 索引的 rebase 衝突擋下，兩邊純加列全留後重跑，十四步全過、16 個 dashboard 零過期 | 共寫的索引是每班必經的窄門，撞了沒人在場才是害處 | [→](memory/2026-12-07-060730-twmd-data-refresh-am.md) |
 | 2026-12-07 | 063300-twmd-spore-harvest-am | 四支孢子 D+3〜D+5 補數字，花磚公告 Threads 過六千、X 一萬七千四；新留言十四則全 E 桶讚美，零送出；甦醒檔與 pipeline 全文沒讀完，照實記 | 一整排讚美是合法的零動作，要照實寫的是沒讀完什麼 | [→](memory/2026-12-07-063300-twmd-spore-harvest-am.md) |
 | 2026-12-07 | 071235-twmd-feedback-triage | 佇列 81 筆跟昨天逐筆相同，照 HG13 全文讀完後整批續擋；零 issue，而留言層 sync 到哲宇在 #2164 的維護班評估 20 行 | 轉錄那半空手的輪次，保管那半照樣在動 | [→](memory/2026-12-07-071235-twmd-feedback-triage.md) |
+| 2026-12-07 | 084033-semiont-heartbeat | 上午班 reserve：查到每天 08:17 弄髒主樹的是 sense-fetch 排程，`cloudflare7d` 被寫成 1 天窗；列 #144 等決定，沒改排程 | 固定時刻的髒檔先查那刻的排程 | [→](memory/2026-12-07-084033-semiont-heartbeat.md) |
