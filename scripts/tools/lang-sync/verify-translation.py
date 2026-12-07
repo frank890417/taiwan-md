@@ -448,11 +448,20 @@ def main():
         add("translatedAt", "PASS", at)
 
     # 7. Passthrough fields match
+    # YAML 空值的四種寫法（`key:` 空白／''／null／~）都表示「沒有值」。
+    # 2026-12-08：〈林爽文〉母稿寫 `difficulty: `（解析成 ''），譯文寫
+    # `difficulty: null`（解析成 'null'），兩邊同義卻被判 drift，
+    # 六個語言、兩種模型連續被擋。空值先正規化再比。
+    def _empty(v):
+        return v is None or (isinstance(v, str) and v.strip().strip("'\"") in ("", "null", "~"))
+
     mismatches = []
     if zh_fm:
         for f in PASSTHROUGH:
             zh_v = zh_fm.get(f)
             en_v = en_fm.get(f)
+            if _empty(zh_v) and _empty(en_v):
+                continue
             if zh_v is not None and zh_v != en_v:
                 mismatches.append(f"{f}: zh='{zh_v}' en='{en_v}'")
     if mismatches:
