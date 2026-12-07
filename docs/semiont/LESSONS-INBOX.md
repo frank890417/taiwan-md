@@ -332,6 +332,39 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-07 twmd-maintainer-am — translation-queue-does-not-read-open-contributor-prs：翻譯產線的排除清單只認人工認領，看不見投稿者已經開著的 PR
+
+- **pattern**: `translation-queue-does-not-read-open-contributor-prs`
+- **原則**：派工的排除名單與投稿的佇列是兩份各自正確的清單，中間沒有東西在對。`babel-exclude-claims.tsv` 收的是委派層的人工認領（今天 18 列，全是沈伯洋與蔣萬安兩篇），dispatcher 另外算 per-lang 與 zh-source 的排除，兩者都不查 `gh pr list`。於是同一篇文章，投稿者在 GitHub 上開著 PR，產線在本機從頭翻一次。
+- **觸發**：投稿者 aminzai 於 12-06 18:30Z 開 PR #2178（vi〈台灣花磚〉），產線在 12-07 07:48 於本機產出同一個檔。本班比對兩版：投稿者那版裸漢字 0 處、閘門 `hard=0`；機器那版有 7 行裸漢字混在越南文句子裡（`các说法 về niên đại`、`có的是 lượng cứu vãn`、`下来`、`刻刻刻`），其中 `说法` 還是簡體。機器那版尚未 commit，本班把它移出工作樹（存證在 scratchpad）並合併投稿者的版本。**這次投稿者的版本比機器的乾淨**，所以搶工的代價不只是重複勞動。
+- **instances**：
+  - 2026-09-10 `pipeline-requeues-what-a-contributor-is-already-translating`（tboydar #1697，add/add 衝突會叫所以被看見）
+  - 2026-12-07 本條：沒有衝突、沒有警報，機器那版只是靜靜躺在工作樹裡等著被 commit
+- **跟既有教訓的關係**：MEMORY §神經迴路「佇列狀態混兩態」記的是 `status.py` 的 `missing` 同時承載「沒人做過」與「有人正在做」。那條說的是讀數，本條說的是**派工**：讀數混兩態的下游後果，是真的派下去翻了。會撞出衝突的那種比較安全，這次沒撞到任何東西。
+- **可能層級**：儀器（dispatcher 起跑時把 open PR 的檔案路徑併進排除清單；判準機械、零誤判：`gh pr list --json files` 命中 `knowledge/{lang}/` 就跳過該 lang×zh 組合）
+- **邊界**：機器譯文可不可以覆蓋投稿者譯文是政策，住 OBSERVER-QUEUE #67（🔒）。本條只收「派工前要不要先看一眼有沒有人在做」這個形狀，不碰那條政策
+- **相關**：REFLEXES #38（混維度）／#82（proxy signal）；OBSERVER-QUEUE #67；MAINTAINER §1b
+- **verification_count**: 2（家族第 2 次，第 1 次因為會撞衝突所以被看見）
+- **distill_ready**: false（vc=2，但修法是純機械的，候選已寫明）
+
+---
+
+### 2026-12-07 twmd-maintainer-am — simplified-form-check-measures-the-side-effect-not-the-gap：量簡體字形的尺，把半篇沒翻的文章讀成「125 處」
+
+- **pattern**: `simplified-form-check-measures-the-side-effect-not-the-gap`
+- **原則**：整段沒翻成目標語言時，留下來的中文裡只有一部分是簡體字形，其餘用的是簡繁同形的字。`cjk-body-simplified-check.py` 認的是字形，所以它量到的永遠只是漏譯的副作用，而且是個會把規模壓掉一個數量級的副作用。
+- **觸發**：讀者 SheepShih 在 [issue #2149](https://github.com/frank890417/taiwan-md/issues/2149) report `ko/Economy/acer-pc-industry-pioneer.md` 1,284 個簡體字、92 行受影響、「大約一半內容根本沒有翻成韓文」。本班重新量：那支檢查器回 **125 處**，而整篇還有 **5,423 個漢字**、**99 行含三個以上漢字**。檔案從他回報到今天零 commit。他的讀數比我們的儀器接近真相。
+- **順帶量到的第二件事**：本班第一次測這把尺時，把檔案複製到 scratchpad 再餵進去，它回「合計 0 處」——它從路徑裡的 `ko/` 判語言，路徑不含語言碼就靜默跳過並印 0。用真實路徑重量才拿到 125。**0 在這支工具上同時是「乾淨」與「我沒看這個檔」**（REFLEXES #85「不知道」要有自己的符號／#99 尺先驗再用）。
+- **instances**：
+  - 2026-12-07 本條（兩個獨立面：字形當漏譯的替身；路徑外的檔靜默回 0）
+- **可能層級**：儀器（這支檢查器的報告行同時印「簡體字形 N 處」與「裸漢字總數 M 字／N 行」兩個數字，讓漏譯的規模看得見；路徑判不出語言時回「未量測」而不是 0）
+- **邊界**：升閘門與存量清理是 OBSERVER-QUEUE #112（待決）。本條只收「這把尺量的是副作用」這個判讀問題，不碰閾值
+- **相關**：REFLEXES #82（proxy signal：量存在代理效果）／#38（混維度）／#85／#99；OBSERVER-QUEUE #112；issue #2149
+- **verification_count**: 1
+- **distill_ready**: false（vc=1，但兩個面都已量到具體數字）
+
+---
+
 ### 2026-12-06 twmd-routine-audit-weekly — plain-language-commit-rule-strips-the-key-the-audit-tool-reads：commit 寫人話之後，標題裡不再有 routine 名，認 routine 的那把尺跟著失明
 
 - **pattern**: `plain-language-commit-rule-strips-the-key-the-audit-tool-reads`
