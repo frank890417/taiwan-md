@@ -1,6 +1,6 @@
 ---
-title: '大象體操：歌を歌わないのに音楽が聞こえる台湾のトリオ'
-description: '高師大附中の合唱団と雄女の合唱団の学生楽団から、大象體操は13年間、ボーカルなしの台湾のサウンドを世界に届けました。2024年にゴールデンマイク賞の審査員賞を受賞した後、彼らは長期休止を発表しました。同時に公開されるドキュメンタリー『夢よりもリアル』は、2023年のツアー直前に瀕死の状態にあったことを明らかにしています。'
+title: 'エレファント・ジム：誰も歌っていないのに歌が聴こえる台湾の3人組'
+description: '日本のFuji Rockのレッドステージでフルセットを演奏し、観客3〜4千人が最初から最後まで一言の歌詞も聞こえなかったが、これは演奏事故ではない。なぜならエレファント・ジムにはそもそもボーカルがいないからだ。2012年2月に高雄で結成され、兄の張凱翔がギター、妹の張凱婷がベースを主旋律の位置に置き、弟分の涂嘉欽がドラムを担当。13年間でCamp Flog Gnaw、3度のSXSW出演、英国ArcTangentへの出演を果たし、アメリカのインディーレーベルTopshelfと契約。2024年に金曲奨審査員賞を受賞した後、長い活動休止期間に入ることを発表し、ドキュメンタリー『夢よりも真実』がツアー直前の解散寸前の状況を明かした。'
 date: 2026-06-18
 category: 'Music'
 tags:
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Elephant_Gym_Portland_2024
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/大象體操.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:f9e17206eee03c4e'
 sourceBodyHash: 'sha256:b2179659aae39566'
-translatedAt: '2026-10-10T04:33:46.136049+00:00'
+translatedAt: '2026-12-07T19:41:06.473891+00:00'
 ---
 
 # 大象體操：歌を歌わないのに聴こえる台湾の3人組
