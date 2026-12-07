@@ -1,18 +1,18 @@
 ---
-title: 'Văn hóa tín ngưỡng và đền chùa ở đảo Bạch Hổ'
-description: 'Vào đêm rằm tháng Giêng hàng năm, hơn hai trăm ngôn viên ở Bạch Hổ đồng thời cúng tế, xếp chất bốn mươi bảy ngàn cân con rùa thịt lên bàn thờ — một quần đảo đã bị gió mùa Đông Bắc thổi qua bốn trăm năm, dùng con rùa để đổi lấy sự an toàn khi ra biển, dùng bẫy đá để giữ cá khi thủy triền rút, và dùng ca khúc đối đáp để trùền tải nỗi cô đơn suốt cả mùa đông.'
+title: 'Văn hóa dân gian Bành Hồ'
+description: 'Vào đêm Nguyên tiêu năm 2025, trước cung Quan Âm Long Môn ở Hồ Tây, Bành Hồ có đặt một con rùa bọc gạo nặng 47.000 cân; những người gieo được tám miếng thánh bả (shèng jiǎo) sẽ được mang về, và phải hoàn trả 48.500 cân vào năm sau. Trong tiếng Đài Loan, từ "rùa" đồng âm với từ "trở về". Từ năm 1767, Thông phán Hồ Kiến Vĩ đã ghi chép về tục xin rùa trong cuốn "Bành Hồ Kỷ Lược". Trên hòn đảo nơi gió mùa Đông Bắc thổi từ tháng 10 đến tháng 3 năm sau, người dân gieo quẻ xin rùa, đắp đá làm bẫy cá (thạch hộ) để giữ cá khi thủy triều rút, và nếu mùa đông không thể ra khơi, họ sẽ hát những bài ca đối đáp ngẫu hứng gọi là Bao ca. Suốt hơn 250 năm qua, điều mà người dân vẫn luôn quỳ trước đền thờ để cầu xin thần linh chỉ có một: mong cho những người ra khơi được trở về bình an.'
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
-    'Bạch Hổ',
-    'Tết Nguyên Đán',
-    'cúng rùa',
-    'văn hóa đảo',
-    'đền chùa',
-    'tín ngưỡng',
-    'bẫy đá',
-    'Thánh Mẫng',
+    'Bành Hồ',
+    'Tết Nguyên tiêu',
+    'Xin rùa',
+    'Văn hóa đảo xa',
+    'Cung miếu',
+    'Dân gian',
+    'Thạch hộ',
+    'Mẫu Tổ',
   ]
 subcategory: '離島文化'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ lastHumanReview: true
 readingTime: 12
 imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡片圖暫缺，待補圖'
 translatedFrom: 'Culture/澎湖民俗文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:e71b837d32f8708d'
 sourceBodyHash: 'sha256:9b0e9ffb81c95f4e'
-translatedAt: '2026-09-09T11:45:55+08:00'
+translatedAt: '2026-12-07T04:16:06.873540+00:00'
 ---
 
 # Văn hóa tín ngưỡng và đền chùa ở đảo Bạch Hổ

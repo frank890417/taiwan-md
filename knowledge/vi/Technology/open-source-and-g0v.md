@@ -1,6 +1,6 @@
 ---
 title: 'Cộng đồng mã nguồn mở và g0v'
-description: 'Tháng 2 năm 2020, khi toàn thế giới vẫn đang đua nhau mua khẩu trang, một nhóm lập trình viên tại Taiwan chỉ mất 72 giờ để cho phép 13.000 cửa hàng tiện lợi có thể tra cứu tồn kho khẩu trang. Không có mệnh lệnh chính phủ, không có ngân sách hỗ trợ, chỉ có một niềm tin: dùng mã nguồn để thay đổi xã hội. Đó chính là g0v Chính phủ Zero, một thử nghiệm kỳ diệu về "fork chính phủ".'
+description: 'Vào ngày 6 tháng 2 năm 2020, chính phủ đã công bố dữ liệu tồn kho khẩu trang của 13.000 nhà thuốc liên kết trên toàn Đài Loan; hai ngày sau đó, bản đồ khẩu trang đầu tiên đã được đưa lên trực tuyến, và chỉ một ngày sau khi ra mắt, số lượng phiên bản đã vượt quá 100. Câu chuyện bắt đầu từ tháng 10 năm 2012, khi Cao Gia Lương (Gao Jialiang) cảm thấy vô cùng phẫn nộ khi xem các video quảng cáo mà chính phủ đã chi hơn NT$40 triệu để sản xuất, nên ông đã đổi chữ "o" trong gov.tw thành số "0". Không có sếp, không có ngân sách, cũng không có văn phòng, g0v đã đi từ việc trực quan hóa cuốn sổ ngân sách dài hơn 500 trang cho đến việc duy trì phát trực tiếp liên tục suốt 24 ngày trong phong trào học sinh 318. Kết luận của cuộc thử nghiệm này là: fork chính phủ không phải là lật đổ chính phủ, mà là chứng minh rằng luôn có những khả năng tốt đẹp hơn.'
 date: 2026-03-23
 category: 'Technology'
 tags: ['Công nghệ', 'Cộng đồng mã nguồn mở', 'g0v', 'Công nghệ công dân']
@@ -11,10 +11,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/開源社群與g0v.md'
-sourceCommitSha: 'ab9964d668'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:49bc798dac7c0848'
 sourceBodyHash: 'sha256:3eab141a44932c8b'
-translatedAt: '2026-11-24T04:15:44.363445+00:00'
+translatedAt: '2026-12-07T04:09:44.620844+00:00'
 ---
 
 # Cộng đồng mã nguồn mở và g0v

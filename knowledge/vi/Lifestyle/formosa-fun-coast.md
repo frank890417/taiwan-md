@@ -1,12 +1,12 @@
 ---
-title: 'Bờ biển Bát Tiên: Từ công viên nước của miền Bắc Đài Loan đến một mùa hè đang dần tan biến'
-description: 'Mùa hè năm 1989, Công viên Bát Tiên (八仙樂園) khai trương tại bờ biển Bát Lý, mang đến cho miền Bắc Đài Loan công viên nước đầu tiên với các máng trượt, dòng sông lười và hồ bơi nước biển. Sau đó, nơi đây phát triển thêm suối nước nóng Đại Đường và khách sạn, trở thành khu nghỉ dưỡng lưu trú qua đêm thay vì chỉ là điểm vui chơi giải trí. Sau sự cố tiệc tùng năm 2015, công viên đã đóng cửa cho đến nay; các máng trượt bị dỡ bỏ, khu thương mại tan rã, để lại một mùa hè đang dần tan biến.'
+title: 'Bờ biển Bát Tiên: Từ công viên nước của miền Bắc Đài Loan đến một mùa hè đang dần biến mất'
+description: 'Với chi phí mua đất và đầu tư thiết bị ban đầu hơn NT$2.6 tỷ, mức giá vé hơn NT$300 từng là đắt nhất Đài Loan thời bấy giờ, Công viên Giải trí Bát Tiên khai trương vào ngày 8 tháng 7 năm 1989 tại Bát Lý, thành phố Tân Bắc, đã nhanh chóng trở thành lựa chọn hàng đầu để giải nhiệt ở vùng ngoại ô Đài Bắc. Ban đầu nơi đây có 5 máng trượt nước và dòng sông lười dài 730 mét, đến khoảng năm 2007 tiếp tục phát triển thêm Suối nước nóng Đại Đường và khu nghỉ dưỡng Thi Bạc nhằm chuyển mình từ một khu vui chơi nước mùa hè thành một thành phố nghỉ dưỡng bốn mùa. Sau sự cố tại bữa tiệc màu sắc vào ngày 27 tháng 6 năm 2015, công viên đã ngừng hoạt động cho đến nay; hầu hết các máng trượt đã bị dỡ bỏ, các cửa hàng đồ bơi xung quanh đều đã đóng cửa, và trong kho vẫn còn chất đống những chiếc phao bơi không bán được.'
 date: 2026-12-02
 category: 'Lifestyle'
 tags:
   [
     'Bờ biển Bát Tiên',
-    'Công viên Bát Tiên',
+    'Công viên giải trí Bát Tiên',
     'Công viên chủ đề',
     'Công viên nước',
     'Suối nước nóng Đại Đường',
@@ -23,10 +23,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/八仙海岸.md'
-sourceCommitSha: '2f70fdfc99'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:cfb51b6fe4e19819'
 sourceBodyHash: 'sha256:2b13237e3bf933e6'
-translatedAt: '2026-12-03T20:05:15+08:00'
+translatedAt: '2026-12-07T04:11:54.219236+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Ngày 8 tháng 7 năm 1989, Công viên Bát Tiên khai trương tại Bát Lý, thành phố Tân Bắc, là công viên nước quy mô lớn đầu tiên ở miền Bắc Đài Loan.[^9] Khi mới mở cửa, công viên có năm máng trượt, dòng sông lười dài 730 mét và hồ bơi nước biển sức chứa 5.000 người. Năm 2001, nơi này đổi tên thành Bờ biển Bát Tiên, và vào khoảng năm 2007, khu vực suối nước nóng Đại Đường cùng khách sạn Thi Phách Ôn Lữ (詩泊溫旅) được xây dựng thêm, với tham vọng chuyển mình từ một điểm vui chơi mùa hè thành khu nghỉ dưỡng bốn mùa. Ngày 27 tháng 6 năm 2015, một vụ tai nạn xảy ra trong bữa tiệc màu sắc do một đơn vị thuê địa điểm tổ chức đã khiến công viên phải đóng cửa kể từ đó. Nhìn lại vào năm 2025, hồ bơi nơi xảy ra sự cố đã biến mất, và phần lớn các máng trượt cũng đã bị dỡ bỏ.

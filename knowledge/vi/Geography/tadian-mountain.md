@@ -1,17 +1,17 @@
 ---
-title: 'Lộ Thị: Núi biển 53m cao với đống bùn núi lửa và di tích quân sự — Thiên đường của khu vực cấm'
-description: 'Núi Lộ Thị ở khu vực Mỵ Tho, cao 53m, kết hợp đống bùn núi lửa, thảm đá cằn cỗi và di tích chiến tranh, cùng lối đi khoảng 2km để ngắm cảnh biển được bảo tồn qua kiểm duyệt quân sự.'
+title: 'Lạc Đỉ Sơn: Núi lửa bùn ven biển cao 53 mét, thế giới mặt trăng do khu cấm quân sự để lại'
+description: 'Hai miệng phun bùn có đường kính khoảng 3 đến 5 cm ẩn náu trên núi Lạc Đỉ Sơn cao khoảng 53 mét tại Mi Tu, Cao Hùng. Năm 1742, "Trùng tu Phúc Kiến Đài Quan phủ chí" đã ghi tên "Áo Đỉ Sơn". Từ thời kỳ Nhật trị, nơi đây được quy hoạch thành khu vực quản lý quân sự. Năm 2006, sau khi quân đội rút trạm, bàn giao cho Văn phòng quận Mi Tu quản lý, mới dần chuyển thành công viên tự nhiên. Hiện nay đi một vòng khoảng 2 km trên đường vòng, địa hình xấu đá bùn xám trắng cùng tồn tại với các pháo đài, hào, trại canh; pháo đài ở điểm cao nhất trở thành đài quan sát: đường phân chia quân sự đã rút lui, nhưng thời gian địa chất không hề rút lui.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
     'Địa lý',
     'Tự nhiên',
-    'Núi bùn núi lửa',
-    'Định dạng đá cằn cỗi',
+    'Núi lửa bùn',
+    'Địa hình xấu',
     'Cao Hùng',
-    'Khu vực Mỵ Tho',
-    'Lối đi',
+    'Quận Mi Tu',
+    'Đường đi bộ',
     'Di tích quân sự',
   ]
 subcategory: '地標'
@@ -22,10 +22,10 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Geography/漯底山.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:833f85e006d23e04'
-sourceBodyHash: 'sha256:fa90458e0d20dada'
-translatedAt: '2026-09-18T22:35:08+08:00'
+sourceCommitSha: 'fbc4a394b2'
+sourceContentHash: 'sha256:c66eb20f2787d26d'
+sourceBodyHash: 'sha256:72685fe6bdfef347'
+translatedAt: '2026-12-07T03:56:22.844104+00:00'
 ---
 
 # Lộ Thị: Núi biển 53m cao với đống bùn núi lửa và di tích quân sự — Thiên đường của khu vực cấm
@@ -75,27 +75,27 @@ Bản ghi của Bảo tàng Lịch sử Thành phố Cao Hùng mang tiêu đề 
 
 Câu truyện này không thể thay thế cho lý giải địa chất của núi bùn núi lửa, nhưng nó giữ lại một kiến thức địa phương khác: khi trẻ em hỏi "tại sao bên bờ biển lại có một ngọn núi nhỏ?", người lớn sẽ trả lời bằng những ngọn núi, vị thần và địa danh quen thuộc. Bách khoa địa chất nói về chất lỏng áp suất và sự tích lũy bùn, trong khi truyền thuyền nói về thần núi và Thần Lô. Khi hai câu chuyện được đặt cạnh nhau, Lộ Thị không chỉ là một hình thái địa chất được đo lường, mà còn là một không gian sống được quan sát, hỏi và kể lại bởi cư dân địa phương. [^4] [^10]
 
-## Đi vòng, đọc ba tầm nhìn
+## Đi một vòng, đọc ba quy mô
 
-Con đường chính của Lộ Thị khoảng 2km, độ cao dao động từ 23m đến 53m, chênh lệch khoảng 30m, đi bộ mất khoảng 1 giờ. Bề mặt đường bao gồm đá cẩm thạch, thang máy xích đá và nhựa nhựa, phía bắc bên ngoài và phía tây nam có thêm con đường đất, một số đoạn có dây chào. Những thông tin này đến từ hồ sơ lộ trình, nhưng thực tế có thể thay đổi do thi công, mùa mưa hoặc bảo trì. [^6]
+Tuyến đường vòng chính của núi Lộ Thị dài khoảng 2 km, độ cao khoảng 23 đến 53 m, độ chênh lệch khoảng 30 m, đi bộ khoảng 1 giờ. Mặt đường bao gồm gạch men, cầu thang bộ đường gỗ và nhựa đường, vòng ngoài phía bắc và phía tây nam另有 đường mòn đất, một số đoạn đường có dây kéo. Những dữ liệu này đến từ ghi chép tuyến đường leo núi, tình trạng đường thực tế vẫn có thể thay đổi do thi công, mùa mưa hoặc bảo trì. [^6]
 
-| Tầm nhìn   | Nội dung có thể nhận biết dọc đường                                      | Nguồn tương ứng |
-| ---------- | ------------------------------------------------------------------------ | --------------- |
-| Địa hình   | Thảm đá cằn cỗi, thạch nhũ thẳm, núi bùn núi lửa và hai vết phun bùn nhỏ | [^1] [^3]       |
-| Quân sự    | Trạm canh, hầm hào, hào thẳng, trạm gác và khu vực quan sát              | [^7] [^8]       |
-| Địa phương | Tên cũ Lộ Thị, tầng lớp văn hóa Thạch Mạn, cảng Mỵ La và bãi biển        | [^5] [^10]      |
+| Quy mô quan sát | Nội dung có thể nhận biết dọc đường                                      | Nguồn tương ứng |
+| --------------- | ------------------------------------------------------------------------ | --------------- |
+| Địa hình        | Badland đất nung, rãnh xói mòn, núi lửa bùn và hai miệng phun bùn nhỏ    | [^1] [^3]       |
+| Quân sự         | Lều pháo, hào, rãnh hào, trạm canh và đài quan sát điểm cao              | [^7] [^8]       |
+| Địa phương      | Cũ tên Ô Địa Sơn, văn hóa tầng Đô Tùng, cảng Mi La và cộng đồng ven biển | [^5] [^10]      |
 
-Nơi đáng dừng lại và chậm lại là khoảnh khắc từ khu rừng xanh tới bề mặt đá cằn cỗi phơi ra. Đoạn đường trước có thể có bóng râm và thực vật bản địa, nhưng góc quay tiếp theo bỗng nhiên xuất hiện thung lũng xám trắng. Cả trang mạng du lịch Cao Hùng và dữ liệu của chính quyền thành phố đều đề cập rằng khu vực có đồng thời thảm đá cằn cỗi, thực vật bản địa, tầm nhìn biển và cơ sở vật chất quân sự, và sự chuyển đổi "xanh - xám - mật ong" chính là nhịp thẩm mĩ rõ rệt nhất của Lộ Thị. [^2] [^7] [^8]
+Điều đáng để chậm bước lại nhất, là khoảnh khắc từ dưới bóng cây xanh bước ra đất nung trơ trọi. Đoạn đường trước có thể có bóng cây và thực vật bản địa, nhưng cua góc tiếp theo lại bỗng xuất hiện rãnh xói mòn màu xám trắng. Trang web du lịch Cao Hùng và tư liệu Thành phố Cao Hùng đều nhắc đến, công viên đồng thời có badland đất nung, thực vật bản địa, nhìn ra biển và cơ sở quân sự, sự xen kẽ này của «xanh — xám trắng — ngụy trang» chính là nhịp điệu thị giác rõ nét nhất của núi Lộ Thị. [^2] [^7] [^8]
 
-Trạm canh ở đỉnh cao sau này trở thành khu vực quan sát. Theo tài liệu chính thức, từ trên cao, bạn có thể nhìn thấy khu vực Mỵ Tho, Thợ Mộng lớn nhỏ, Nam Lao, Vĩnh An và cảng Thịnh Đạt; khi thời tiết đẹp, cũng có thể nhìn thấy hướng vịnh biển Đài Loan. Trước đây, nơi đây được sử dụng cho quan sát quân sự, nhưng giờ đây, nó cho phép du khách thông thường ngắm nhìn biển và hoàng hôn — chức năng đã thay đổi, nhưng ký ức về vị trí vẫn không biến mất. [^2] [^7]
+Lều pháo ở điểm cao sau này trở thành đài quan sát. Tư liệu chính thức ghi chép, từ nơi cao có thể nhìn xa khu phố Mi La, Đại Cảng Sơn - Tiểu Cảng Sơn, Nam Lao, Vĩnh An và khu vực cảng Hưng Đạt, khi thời tiết tốt cũng có thể thấy hướng Eo biển Đài Loan. [^2] [^7] Trước đây độ cao này phục vụ quan sát quân sự, nay cho du khách thường xem bờ biển và hoàng hôn, chức năng thay đổi, ký ức để lại ở vị trí đó không hề mất đi. [^2] [^7]
 
-Phía bắc của khu vực có một con suối nhỏ, sau đó được lắp đặt cây cầu quan sát hình thang để cho phép lối đi vượt qua độ chênh lệch địa hình. Cây cầu là một công trình, nhưng nó cũng nhắc nhở du khách rằng tuyến đường ở đây không phải là một con đường phẳng được đục lông xuống, mà là một tuyến đường đi bộ được bố trí theo địa hình tự nhiên. [^6] [^7]
+Phía bắc công viên vốn có một rãnh núi, sau đó thêm cầu treo cảnh quan dạng thang bậc, cho phép đường bộ vượt qua độ chênh lệch địa hình. [^6] [^7] Cầu treo bản thân là một thiết施, nhưng nó cũng nhắc nhở du khách: tuyến đường ở đây không phải là làm phẳng đồi núi rồi铺成 đường bằng, mà là sắp xếp đi theo địa hình gốc. [^6] [^7]
 
-> **📝 Ghi chú của nhà biên tập**
-> Điều đáng chú ý nhất ở khu vực quan sát không chỉ là "có thể nhìn xa bao nhiêu", mà là cách nó thay đổi hướng động lực của việc quan sát: cùng một đỉnh cao, từng được sử dụng để phòng thủ, giờ đây mời mọ người lên để ngắm biển.
+> **📝 Ghi chú người策展**
+> Điều đáng xem nhất ở đài quan sát, không chỉ là «xem được bao xa», mà là nó đảo chiều quyền lực nhìn: cùng một điểm cao, xưa dùng để phòng thủ, nay mời người thường lên xem biển.
 
-_Để xem thêm: [Cảnh quan đá cằn cỗi ở Lộ Thị](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG)_
-_Ảnh: Ảnh của chính quyền thành phố Cao Hùng, cảnh quan đá cằn cỗi ở Lộ Thị._ [^9]
+_Mở rộng quan sát: [Cảnh quan đá nung Công viên Tự nhiên Lộ Thị](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG)_
+_Ảnh: Hình ảnh Chính quyền Thành phố Cao Hùng, cảnh quan đá nung núi Lộ Thị._ [^9]
 
 ## Núi, biển và hành trình địa phương
 
@@ -123,28 +123,28 @@ Khi chúng ta rời khỏi khu vực quan sát, gió biển vẫn thổi từ ph
 
 ## Tài liệu tham khảo
 
-[^1]: [Chính quyền khu vực Mỵ Tho, Cao Hùng: Công viên Tự nhiên Lộ Thị](https://mituo.kcg.gov.tw/cp.aspx?n=4FA80C03A5F771A1) — Thông tin về quy mô địa hình, độ cao, đặc điểm đá cằn cỗi, vết phun bùn và lịch sử phát triển của công viên.
+[^1]: [Văn phòng huyện Mituo, thành phố Cao Hsiung: Công viên tự nhiên Đà Đỉ Sơn](https://mituo.kcg.gov.tw/cp.aspx?n=4FA80C03A5F771A1) — Phạm vi địa hình, độ cao, đặc tính niêm thạch, miệng phun bùn và lịch sử hình thành công viên.
 
-[^2]: [Trang mạng du lịch Cao Hùng: Công viên Tự nhiên Lộ Thị](https://khh.travel/zh-tw/attractions/detail/137/) — Thông tin về cảnh quan, cơ sở vật chất, địa chỉ, giờ mở cửa và thông tin quan sát.
+[^2]: [Mạng du lịch Cao Hsiung: Công viên tự nhiên Đà Đỉ Sơn](https://khh.travel/zh-tw/attractions/detail/137/) — Cảnh quan, thiết施, địa chỉ, giờ mở cửa và thông tin quan cảnh.
 
-[^3]: [Mạng lưới Bảo tồn Địa hình Đài Loan: Lộ Thị núi bùn núi lửa](https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?id=kVsq7hIIvoI=&Sn=48) — Thông tin đăng ký cảnh quan, tọa độ, địa chất đá cằn cỗi, lịch sử kiểm duyệt quân sự và mối đe dọa bảo vệ.
+[^3]: [Mạng bảo tồn địa cảnh Đài Loan: Núi lửa bùn Đà Đỉ Sơn](https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?id=kVsq7hIIvoI=&Sn=48) — Dữ liệu đăng ký địa cảnh, tọa độ, địa chất niêm thạch, lịch sử quản chế quân sự và đe dọa bảo tồn.
 
-[^4]: [Trung tâm Điều tra Địa chất và Quản lý Khoáng sản Bộ Kinh tế: Bách khoa địa chất 〈Núi bùn núi lửa〉](https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite/ct?xItem=143331&ctNode=1233&mp=105) — Các điều kiện tạo thành núi bùn núi lửa trên đất liền, cơ chế chất lỏng và bùn.
+[^4]: [Trung tâm điều tra địa chất và quản lý khoáng sản Bộ Kinh tế: Bách khoa địa chất <Núi lửa bùn>](https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite/ct?xItem=143331&ctNode=1233&mp=105) — Điều kiện hình thành núi lửa bùn trên cạn, cơ chế chất lỏng và bùn nhão.
 
-[^5]: [Chính quyền khu vực Mỵ Tho, Cao Hùng: Lịch sử lớn của Mỵ Tho](https://mituo.kcg.gov.tw/cp.aspx?n=7A70AD4D8EDD3C97) — Hồ sơ tài liệu về tên Lộ Thị, tầng lớp văn hóa Thạch Mạn và lịch sử địa phương.
+[^5]: [Văn phòng huyện Mituo, thành phố Cao Hsiung: Đại sự Mituo](https://mituo.kcg.gov.tw/cp.aspx?n=7A70AD4D8EDD3C97) — Hồ sơ văn헌 Ôa Đỉ Sơn, lớp văn hóa Đô Tùng và lịch sử địa phương.
 
-[^6]: [Ghi chép bản đồ: Lộ trình bộ đường Lộ Thị](https://hiking.biji.co/index.php?q=trail&act=detail&id=390) — Thông tin về độ dài lộ trình, chênh lệch, loại lối đi, thời gian, phản hồi tình trạng và thông tin giao thông.
+[^6]: [Ghi chép hành trình: Đường bộ Công viên tự nhiên Đà Đỉ Sơn](https://hiking.biji.co/index.php?q=trail&act=detail&id=390) — Độ dài tuyến đường, độ chênh lệch cao độ, loại đường bộ, thời gian, báo cáo tình trạng đường và thông tin giao thông.
 
-[^7]: [Văn phòng Tin tức Chính quyền Thành phố Cao Hùng: Lộ Thị Mỵ Tho](https://kcginfo.kcg.gov.tw/Publish_Content.aspx?n=A22859B204186560&sms=6A6B57F5FE966020&s=9B156BE7E35FB9F5&chapt=7199&sort=1) — Lịch sử kiểm duyệt quân sự, vị trí địa lý, cây cầu quan sát, cảnh quan và lời nhắc cho du khách.
+[^7]: [Cục Tin tức thành phố Cao Hsiung: Mituo Đà Đỉ Sơn](https://kcginfo.kcg.gov.tw/Publish_Content.aspx?n=A22859B204186560&sms=6A6B57F5FE966020&s=9B156BE7E35FB9F5&chapt=7199&sort=1) — Diễn biến quản chế quân sự, vị trí địa lý, cầu treo, cảnh quan và lưu ý tham quan.
 
-[^8]: [Chính quyền Thành phố Cao Hùng: Khám phá núi ven 〈Lộ Thị Mỵ Tho〉](https://takao.kcg.gov.tw/article/2032) — Di tích quân sự, quy mô cảnh quan, cây cầu và thông tin giao thông.
+[^8]: [Chính phủ thành phố Cao Hsiung: Du ngoạn ngoại ô · Nghỉ trưa nửa ngày <Mituo Đà Đỉ Sơn>](https://takao.kcg.gov.tw/article/2032) — Di tích quân sự, quy mô địa cảnh, cầu treo và thông tin giao thông.
 
-[^9]: [Ảnh của Chính quyền Thành phố Cao Hùng: Thảm đá cằn cỗi Lộ Thị](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG) — Đường dẫn trực tiếp ảnh do người dùng cung cấp từ Chính quyền Thành phố Cao Hùng.
+[^9]: [Hình ảnh chính phủ thành phố Cao Hsiung: Địa hình xấu niêm thạch Đà Đỉ Sơn](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG) — Liên kết trực tiếp hình ảnh chính phủ thành phố Cao Hsiung do người dùng cung cấp.
 
-[^10]: [Bảo tàng Lịch sử Thành phố Cao Hùng: Truyền thuyền của Lộ Thị](https://crh.khm.gov.tw/khstory/storyDetail.aspx?ID=247) — Câu chuyện địa phương do Trương Triển viết và thông tin nền của Lộ Thị.
+[^10]: [Bảo tàng Lịch sử thành phố Cao Hsiung: Truyền thuyết nguồn gốc Đà Đỉ Sơn](https://crh.khm.gov.tw/khstory/storyDetail.aspx?ID=247) — Truyền thuyết địa phương và tư liệu nền tảng Đà Đỉ Sơn do Trương Triết Nam soạn thảo.
 
-[^11]: [Wikimedia Commons: Đá cằn cỗi ở Lộ Thị.jpeg](https://upload.wikimedia.org/wikipedia/commons/4/47/%E6%BC%AF%E5%BA95%E5%B1%B1%E5%B2%A9%E7%9F%B3.jpeg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) — Đường dẫn trực tiếp ảnh do người dùng cung cấp từ Wikimedia.
+[^11]: [Wikimedia Commons: Đá Đà Đỉ Sơn.jpeg](https://upload.wikimedia.org/wikipedia/commons/4/47/%E6%BC%AF%E5%BA95%E5%B1%B1%E5%B2%A9%E7%9F%B3.jpeg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) — Liên kết trực tiếp hình ảnh Wikimedia do người dùng cung cấp.
 
-[^12]: [Trung tâm Thông tin Môi trường: Đưa Lộ Thị vào Quốc gia Thiên nhiên Quốc gia Thạch Sơn](https://e-info.org.tw/node/80384) — Thảo luận chính sách và nền tảng bảo vệ môi trường trong việc đưa Lộ Thị vào Quốc gia Thiên nhiên Quốc gia Thạch Sơn vào năm 2012.
+[^12]: [Trung tâm Thông tin Môi trường: Địa phương tranh luận đưa Đà Đỉ Sơn vào Công viên Tự nhiên Quốc gia Thọ Sơn](https://e-info.org.tw/node/80384) — Thảo luận chính sách và bối cảnh bảo tồn năm 2012 về nỗ lực địa phương đưa vào công viên tự nhiên quốc gia.
 
-[^13]: [Đi bộ DOC của Bộ Giáo dục: Kế hoạch lịch trình khu vực Mỵ Tho, Cao Hùng](https://itaiwan.moe.gov.tw/docitravel/map_info.php?area=s&docid=319&id=67) — Sự kết nối giữa Lộ Thị, di tích văn hóa Thạch Mạn, khu phố biển Nam Lao và công nghiệp truyền thống địa phương.
+[^13]: [Bộ Giáo dục đi thực tế DOC: Kế hoạch hành trình du lịch huyện Mituo, thành phố Cao Hsiung](https://itaiwan.moe.gov.tw/docitravel/map_info.php?area=s&docid=319&id=67) — Hành trình liên kết Đà Đỉ Sơn, di tích văn hóa Đô Tùng, hành lang ánh sáng bờ biển Nam Liêu và ngành nghề truyền thống địa phương.

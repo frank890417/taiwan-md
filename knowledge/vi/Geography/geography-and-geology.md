@@ -1,9 +1,9 @@
 ---
-title: 'Đặc trưng địa lý và hình thành của đảo Đài Loan'
-description: 'Khám phá những đặc trưng địa lý độc đáo của Đài Loan, từ động lực kiến tạo đến cấu trúc địa hình, hiểu rõ những bí ẩn tự nhiên của đảo Felonhma-xa'
+title: 'Đặc điểm địa lý và sự hình thành của đảo Đài Loan'
+description: 'Mảng biển Philippines mỗi năm đẩy mảng Á-Âu về phía tây bắc với tốc độ 8,2 cm, khiến Đài Loan nhô lên từ đáy biển thành một hòn đảo núi cao. Từ mực nước biển đến đỉnh Ngọc Sơn cao 3952 mét, khoảng cách theo chiều ngang chưa đầy 150 km. Năm dãy núi lớn xếp hàng như cánh chim, và dòng sông Trọc Thủy dài nhất cũng chỉ có 186,6 km. Các hoạt động kiến tạo núi vẫn đang tiếp diễn, để lại 36 đường đứt gãy đang hoạt động đã được công bố; trận đại động đất 921 năm 1999 do sự dịch chuyển của đứt gãy Xa Lung Phố gây ra đã cướp đi sinh mạng của 2415 người, kể từ đó Đài Loan bắt đầu thiết lập hệ thống quản lý khu vực nhạy cảm về địa chất, chuyển hóa trực tiếp các nghiên cứu địa lý thành chính sách phòng chống thiên tai.'
 date: 2026-03-18
 category: 'Geography'
-tags: ['Địa lý', 'Địa chất', 'Đảo', 'Động lực kiến tạo', 'Địa hình']
+tags: ['Địa lý', 'Địa chất', 'Đảo', 'Chuyển động mảng kiến tạo', 'Địa hình']
 subcategory: '島嶼與海洋'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣島嶼地理特色與形成.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d82f573c8035bd6e'
 sourceBodyHash: 'sha256:e12316843009e7dd'
-translatedAt: '2026-09-21T00:58:30+08:00'
+translatedAt: '2026-12-07T04:05:53.696071+00:00'
 ---
 
 # Đặc trưng địa lý và hình thành của đảo Đài Loan

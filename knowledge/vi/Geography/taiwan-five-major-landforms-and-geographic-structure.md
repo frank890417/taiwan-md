@@ -1,10 +1,10 @@
 ---
-title: 'Năm Địa Hình và Cấu Trúc Địa Lý của Đài Loan: Diện Mạo Đảo Giữa Núi Sông'
-description: 'Khám phá cấu trúc địa lý độc đáo của Đài Loan, từ dãy núi trung tâm đến đồng bằng phía Tây, nhận thức sự đa dạng về địa hình của hòn đảo này.'
+title: 'Năm dạng địa hình và cấu trúc địa lý của Đài Loan: Từ dãy núi đến đồng bằng trên diện mạo một hòn đảo'
+description: 'Từ mực nước biển lên đến đỉnh Ngọc Sơn cao 3.952 mét, với khoảng cách theo chiều ngang chưa đầy 150 km, Đài Loan đã băng qua bốn đới sinh thái: nhiệt đới, cận nhiệt đới, ôn đới và hàn đới trong phạm vi này. Trên hòn đảo rộng 36.000 km², vùng núi chiếm 29%, đồi núi và cao nguyên chiếm 40%, trong khi diện tích đồng bằng có thể canh tác chưa tới một phần ba nhưng lại nuôi sống hơn 23 triệu người. Năm dãy núi lớn gồm Trung Ương, Tuyết Sơn, Ngọc Sơn, Alishan và Dãy núi ven biển chạy dọc theo trục Bắc-Nam; cấu trúc bất đối xứng với đặc điểm "núi lệch về phía Đông, đồng bằng lệch về phía Tây" khiến hơn 90% dân số sinh sống ở nửa phía Tây. Cấu trúc địa lý này vừa là hạn chế cho sự phát triển của Đài Loan, vừa là nguồn gốc tạo nên nét đặc trưng riêng biệt.'
 date: 2026-03-18
 category: 'Geography'
 tags:
-  ['Địa lý', 'Địa hình', 'Dãy núi', 'Đồng bằng', 'Đài Loan', 'Địa lý tự nhiên']
+  ['địa lý', 'địa hình', 'dãy núi', 'đồng bằng', 'Đài Loan', 'địa lý tự nhiên']
 subcategory: '地形與地質'
 author: 'Taiwan.md'
 featured: true
@@ -14,10 +14,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣五大地形與地理結構.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:51364b574313e11f'
 sourceBodyHash: 'sha256:aa95a7b2cb0e4dcb'
-translatedAt: '2026-11-18T16:31:06.186113+00:00'
+translatedAt: '2026-12-07T04:08:07.622783+00:00'
 ---
 
 # Năm Địa Hình và Cấu Trúc Địa Lý của Đài Loan: Diện Mạo Đảo Giữa Núi Sông

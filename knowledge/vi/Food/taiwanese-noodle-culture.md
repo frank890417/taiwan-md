@@ -1,17 +1,17 @@
 ---
-title: 'Văn hóa mỳ ẩm thực của Đài Loan: Bảy mương năm từ bột mỳ hỗ trợ Mỹ đến món ăn dân mục tiêu'
-description: 'Từ các khu tập trung tị nạn sau chiến tranh đến sân khấu quốc tế, mỳ ẩm thực của Đài Loan trong bảy mương năm, bắt đầu từ bột mỹ hỗ trợ, hòa trộn ký ức tỉnh thành và đổi mới bản địa, viết nên một bài thơ ẩm thực của người nhập cư và quê hương'
+title: 'Văn hóa mì Đài Loan'
+description: 'Năm 1895, dưới ánh đèn lồng mờ ảo trước đền Thủy Tiên ở Tainan, ngư dân Hồng Dụ Đầu đã bán từng bát mì nóng hổi, khởi đầu cho huyền thoại về món mì Danzai của thương hiệu "Độ Tiểu Nguyệt". Sau khi Chính phủ Quốc dân di cư đến Đài Loan vào năm 1949, những đầu bếp gốc Tứ Xuyên đóng quân tại căn cứ không quân Cương Sơn, Cao Hùng đã sử dụng tương đậu bản địa, thịt bò hộp và bột mì viện trợ từ Hoa Kỳ để tạo ra món mì bò kho hương vị Tứ Xuyên nhưng không hoàn toàn giống nguyên bản; đến năm 1973, mì xào Wei-li đã tiên phong cho dòng mì ăn liền kiểu "tách rời nước sốt". Từ những ký ức nơi xứ người đến sự đồng nhất về bản sắc đảo quốc, những món mì này đã viết nên câu chuyện về cách một xã hội nhập cư tái thiết quê hương trên vùng đất mới.'
 date: 2026-03-24
 category: 'Food'
 tags:
   [
-    'mỳ',
-    'văn hóa ẩm thực',
-    'ẩm thực Đài Loan',
-    'món ăn từ tỉnh lược',
-    'văn hóa khu tập trung tị nạn',
-    'mỳ bò kho',
-    'mỳ nhỏ',
+    'Mì',
+    'Văn hóa ẩm thực',
+    'Ẩm thực Đài Loan',
+    'Món ăn ngoại tỉnh',
+    'Văn hóa thôn quân nhân',
+    'Mì bò',
+    'Mì Danzai',
   ]
 subcategory: '主食與麵食'
 author: 'Taiwan.md'
@@ -19,17 +19,17 @@ featured: true
 lastVerified: 2026-03-24
 lastHumanReview: true
 image: '/article-images/food/tu-hsiao-yue-danzai-noodle-2015.webp'
-imageAlt: 'Mỳ nhỏ của cửa hàng Độ nhỏ tháng ở Đài Loan'
+imageAlt: 'Món mì Danzai tại tiệm mì Độ Tiểu Nguyệt'
 imageCredit: 'Wpcpey / Wikimedia Commons'
 difficulty: 'intermediate'
 readingTime: 15
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Tan_Tsai_Noodle_of_Tu_Hsiao_Yue_2015.jpg'
 translatedFrom: 'Food/台灣麵食文化.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:bd2837ec0fbef900'
 sourceBodyHash: 'sha256:a96dfd18a42fc656'
-translatedAt: '2026-09-23T05:53:44+08:00'
+translatedAt: '2026-12-07T04:20:30.429872+00:00'
 ---
 
 # Văn hóa mỳ ẩm thực của Đài Loan: Bảy mương năm từ bột mỹ hỗ trợ đến món ăn dân mục tiêu
