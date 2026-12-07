@@ -1,20 +1,20 @@
 ---
-title: 'Những vần điệu trường học Đài Loan: Từ "ABC Chó cắn Lợn" đến "Bà Ngoại Quần Lót" và siêu thực kỳ lạ'
-description: 'Khám phá nền văn hóa lời nói lưu truyền trong trường học Đài Loan qua nhiều thập kỷ, từ "ABC Chó cắn Lợn" phản ánh sự pha trộn ngôn ngữ, đến "Bà Ngoại Quần Lót" và "A Lý Bà Ba" với những vần điệu siêu thực, giải mã cách những tác phẩm trẻ em này mang theo ký ức tập thể của trẻ em và tinh thần nổi loạn.'
+title: 'Vè học đường Đài Loan: Từ "ABC chó cắn lợn" đến "Alibaba đánh mông" - Những tiếng cười xuyên thế hệ'
+description: 'Từ câu vè "Quần lót của bà, xoay 360 độ, bay lên bay xuống bay tới phòng học vụ", những giai điệu trẻ thơ trên sân trường tiểu học thường khiến người lớn ngơ ngác. Từ bài đồng dao tiếng Đài "Đả Mã Kiều" sáng tác bởi Thi Phúc Trân (Shi Fuzhen) thời kỳ thiết quân luật những năm 1960, đến sự pha trộn "ABC chó cắn lợn" thập niên 1970-1990, và gần đây là phản hồi của Trần Thủy Biển (Chen Shui-bian) về câu vè "thiếu đòn" trên Threads năm 2026 hay mật mã "67" của thế hệ Alpha, những lời nói ngẫu hứng này chính là căn cứ bí mật mà trẻ em xây dựng trong kẽ hở của hệ thống giáo dục, đồng thời cũng là một cuốn lịch sử xã hội Đài Loan thu nhỏ.'
 date: 2026-07-28
 category: 'Culture'
 tags:
   [
-    'nhạc trẻ em',
-    'vần điệu',
-    'văn hoá trường học',
-    'tiếng Mân Nam',
-    'quan sát xã hội',
-    'meme',
-    'người bản địa',
+    'Đồng dao',
+    'Câu vè',
+    'Văn hóa học đường',
+    'Tiếng Đài',
+    'Quan sát xã hội',
+    'Meme',
+    'Người bản địa',
     '67',
-    'A Lý Bà Ba',
-    'Thí Phúc Trân',
+    'Alibaba',
+    'Thi Phúc Trân',
   ]
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
@@ -22,155 +22,155 @@ featured: false
 lastVerified: 2026-07-28
 lastHumanReview: false
 readingTime: 30
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Culture/校園順口溜.md'
-sourceCommitSha: '03b3aaae8'
-sourceContentHash: 'sha256:e5fd53530b9e999c'
+sourceCommitSha: 'fbc4a394b2'
+sourceContentHash: 'sha256:508db92c080bdf8c'
 sourceBodyHash: 'sha256:201c8b949857fdd7'
-translatedAt: '2026-08-09T08:07:25+08:00'
+translatedAt: '2026-12-07T12:53:20+08:00'
 ---
 
-> **Tóm tắt ba mươi giây:** Trong trường học Đài Loan, tồn tại một loại truyền thống lời nói không được ghi chép trong sách giáo khoa, nhưng lại bộc lộ sức sống lạ thường trong mười phút giải lao. Phần "lịch sử nhỏ" này khởi đầu từ những bài hát trẻ em tiếng Mân Nam mang tính biểu tượng của thời đại, so sánh với những vần điệu ghi nhớ bị thể chế thu dung, rồi sâu vào những trò chơi toàn thân trên sân chơi và những meme hiện đại đầy tính nổi loạn. Từ "Trần Thủy Biển chửi bạn xứng đáng bị đánh" vào những năm 2000 đến "Sigma" bí mật của thế hệ α vào năm 2026, những vần điệu này phản ánh sự thay đổi xã hội Đài Loan, sự khác biệt về góc nhìn giới tính, và cách trẻ em tạo dựng một căn cứ bí mật riêng của mình trong những khoảng trống của sự kỷ luật.
+> **Tóm tắt trong 30 giây:** Trong các trường học tại Đài Loan tồn tại một truyền thống truyền miệng không được ghi chép trong sách giáo khoa, nhưng lại thể hiện sức sống kinh ngạc chỉ trong mười phút giải lao. "Cuốn sử nhỏ" này bắt đầu từ những bài đồng dao tiếng Đài mang ý nghĩa thời đại, đối chiếu với các câu khẩu quyết ký ức bị hệ thống hóa, rồi đi sâu vào các trò chơi vận động trên sân trường và những meme hiện đại đầy tính nổi loạn. Từ câu vè "Trần Thủy Biển mắng bạn thiếu đòn" của những năm 2000 đến mật mã "Sigma" của thế hệ Alpha năm 2026, những câu vè này phản ánh sự biến đổi của xã hội Đài Loan, sự khác biệt về góc nhìn giới tính và cách trẻ em thiết lập căn cứ bí mật của riêng mình trong kẽ hở của kỷ luật.
 
-Trên sân chơi trường tiểu học Đài Loan hoặc trong xe đón học sinh, bạn có thể nghe một nhóm trẻ em nhịp nhàng chanting: "Bà ngoại quần lót, ba trăm sáu mươi độ, bay lên bay xuống bay tới văn phòng phó hiệu trưởng." Những câu nói đầy màu sắc siêu thực và hơi cấm kỵ này thường khiến người lớn nghe cũng bối rối. Hiện tượng này tồn tại rộng rãi trên toàn bộ trường học Đài Loan, là ký ức tập thể vượt qua thế hệ.
+Tại sân trường tiểu học ở Đài Loan hay trên xe đưa đón lớp học thêm, bạn có thể nghe thấy một nhóm trẻ em đồng thanh đọc theo nhịp điệu: "Quần lót của bà, xoay 360 độ, bay lên bay xuống bay tới phòng học vụ." Những câu nói mang màu sắc siêu thực và hơi hướng cấm kỵ này thường khiến người lớn có mặt tại đó phải ngơ ngác. Hiện tượng này tồn tại phổ biến trong các trường học trên toàn Đài Loan, là một ký ức tập thể xuyên thế hệ.
 
-### Nguồn gốc và sáng tác: Nền tảng vần điệu tiếng Mân Nam và bước đột phá của Thí Phúc Trân
+### Nguồn gốc và sáng tạo: Nền tảng của vè tiếng Đài và sự đột phá của Thi Phúc Trân
 
-Để hiểu được nền tảng của nền văn hóa lời nói trường học Đài Loan, phải phân biệt giữa dân ca truyền thống và những tác phẩm sáng tác có nền tảng thời đại. Những kinh điển như "Trời tối mịt mù", "Mưa Tây Bắc rơi thẳng" thể hiện "tính kỳ cục của ngôn ngữ"[^1]. Tuy nhiên, nhiều người nhầm lẫn "Nhai nhựa đường" (từ từ đó không phải dân ca cổ xưa, thực ra là tác phẩm sáng tác của nhạc sĩ Thí Phúc Trân thời những năm 1960[^2]. Bài hát này vượt qua hạn chế nghiêm ngặt của chính sách tiếng Quốc Ngữ trong thời kỳ thiết quân luật, trở thành một trong số ít tác phẩm tiếng Mân Nam được đưa vào tầm mắt công chúng.
+Để hiểu được nền tảng văn hóa truyền miệng trong học đường Đài Loan, cần phân biệt giữa dân ca truyền thống và các tác phẩm sáng tạo gắn liền với bối cảnh thời đại. Những tác phẩm kinh điển như "Thiên Ô Ô" hay "Tây Bắc Vũ Trực Trực Lạc" đã thể hiện "sức bền ngôn ngữ" [^1]. Tuy nhiên, nhiều người lầm tưởng bài "Đả Mã Kiều" (Bitumen/Nhựa đường) là dân ca cổ, nhưng thực tế đây là tác phẩm nguyên bản của nhạc sĩ Thi Phúc Trân (Shi Fuzhen) vào những năm 1960 [^2]. Bài hát này đã phá vỡ những hạn chế nghiêm ngặt của chính sách Quốc ngữ trong thời kỳ thiết quân luật, trở thành một trong số ít các bài đồng dao sáng tác bằng tiếng Đài có thể tiếp cận được đại chúng.
 
-Trong giai đoạn 1970 đến 1990, vần điệu lai tạo nổi tiếng nhất không gì khác ngoài "ABC Chó cắn Lợn". Bản hoàn chỉnh của vần điệu này là: "ABC chó cắn lợn, ông ngoại ngồi máy bay, bị rơi một chút lạnh sừng sợ, gọi bác sĩ đến chữa, chữa một chút chân xương to xương nhỏ, chữa một chút chân xương to xương nhỏ."[^3]. Nó vừa hỗn hợp các cảm giác ngôn ngữ còn lại từ thời kỳ Nhật trị vừa chính sách tiếng Quốc Ngữ sau chiến tranh, là một mẫu vật sống động của "sự pha trộn ngôn ngữ".
+Vào giai đoạn từ thập niên 1970 đến 1990, bài đồng dao pha trộn nổi tiếng nhất không gì khác ngoài "ABC chó cắn lợn". Phiên bản đầy đủ của câu vè này là: "ABC chó cắn lợn, ông nội ngồi máy bay, đi một chút lạnh run cầm cập, gọi bác sĩ đến chữa cho ông, chữa một chút xương chân to nhỏ, chữa một chút xương chân to nhỏ." [^3]. Nó là một mẫu vật sống của sự "lai tạp ngôn ngữ", kết hợp giữa cảm giác ngôn ngữ còn sót lại từ thời kỳ Nhật thuộc và chính sách Quốc ngữ sau chiến tranh.
 
-### Kỷ luật và Thu dung: Những vần điệu ghi nhớ bị thu dung bởi thể chế và những lần tái sáng tác của chúng
+### Kỷ luật và thu nạp: Khẩu quyết ký ức trong hệ thống và những bản chế giễk
 
-Trong trường học tồn tại một loại vần điệu "bị thu dung bởi thể chế", được giáo viên hoặc sách giáo khoa truyền dạy, nhằm mục đích đơn giản hóa quá trình ghi nhớ thông qua nhịp điệu. Điều thú vị là trẻ em thường tiến hành tái sáng tác những vần điệu chính thức này, bằng cách vô lý hóa câu chuyện để tiêu hủy bầu không khí nhàm chán của việc học tập và bầu không khí có quyền lực[^4].
+Trong trường học tồn tại một loại câu vè "được hệ thống hóa", do giáo viên hoặc sách giáo khoa truyền dạy nhằm đơn giản hóa quá trình ghi nhớ thông qua vần điệu. Điều thú vị là trẻ em thường thực hiện "sáng tạo thứ cấp" trên các khẩu quyết chính thức này, thông qua việc hư cấu hóa các câu chuyện để xóa tan sự khô khan và cảm giác quyền uy của việc học tập [^4].
 
-| Loại    | Vần điệu cổ điển                                                       | Phiên bản trẻ em phá hủy (ví dụ tiêu hủy quyền lực)                                                      |
-| :------ | :--------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------- |
-| Lịch    | Một ba năm bảy tám mười hai, ba mươi một ngày không bao giờ sai        | "Một ba năm bảy tám mười hai, giáo viên đánh người không bao giờ sai"                                    |
-| Lịch sử | Đói nói, mỗi ngày nấu một con đại bàng (Nga Đức Pháp Mỹ Nhật Áo Ý Anh) | Bức tranh hỗn loạn: một nhóm ma đói đốt lửa trong rừng và nấu một con đại bàng khổng lồ, xếp hàng để ăn. |
-| Văn học | Ba Tô Liễu Tăng Vương, Hàn Âu cùng tám gia                             | "Ba con sâu Liên Xô cây liễu Tăng vương lớn, series Hàn oppa chung tám gia"                              |
-| Học chữ | Có cạnh đọc cạnh, không cạnh niệm giữa                                 | "Có cạnh đọc cạnh, không cạnh niệm giữa, giữa không chữ đọc hai cạnh"                                    |
+| Loại hình    | Khẩu quyết kinh điển                                                   | Phiên bản chế giễc của trẻ em (Ví dụ về việc giải tỏa quyền lực)                                              |
+| :----------- | :--------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------ |
+| Lịch pháp    | Một ba năm bảy tám mười (lạc), ba mươi mốt ngày không sai lệch         | "Một ba năm bảy tám mười, thầy cô đánh người không sai lệch"                                                  |
+| Lịch sử      | Nếu đói, mỗi ngày nấu một con đại bàng (Nga-Đức-Pháp-Mỹ-Nhật-Áo-Ý-Anh) | Hình ảnh chế giễc: Một đám quỷ đói đang dựng nồi trong rừng để nấu một con đại bàng khổng lồ xếp hàng chờ ăn. |
+| Văn học      | Ba Tô Liễu Tăng Vương, Hàn Âu Cộng Bát Gia                             | "Ba cây liễu Liên Xô Tăng Đại Vương, Oppa phim Hàn Cộng Bát Gia"                                              |
+| Nhận mặt chữ | Có biên đọc biên, không biên đọc giữa                                  | "Có biên đọc biên, không biên đọc giữa, giữa không có chữ đọc cả hai bên"                                     |
 
-### Không gian vật lý trên sân chơi: Trò chơi động tác và vần điệu tương tác
+### Không gian vật lý trên sân trường: Trò chơi vận động và vè tương tác
 
-Vần điệu ngoài tiếng nói còn kết nối chặt chẽ với "không gian sân chơi" và "tương tác động tác":
+Ngoài âm thanh, các câu vè còn gắn liền chặt chẽ với "không gian sân trường" và "tương tác cơ thể":
 
-1.  **"Đông Tây Nam Bắc Chạp Bắc Bắc"**: kết hợp với trò chơi gấp giấy, "Đông Tây Nam Bắc chạp bắc bắc, bạn phải bồi tiền kính. Bạn không bồi tiền kính, tôi sẽ gọi bạn chạp bắc bắc."[^5]
-2.  **"Xào Cà Rốt"**: kết hợp với tiếp xúc cơ thể, "Xào cà rốt, xào cà rốt, cắt cắt cắt, gói bánh dumplings, gói bánh dumplings, nắn nắn nắn, đứa trẻ tốt, đứa trẻ tốt, hô hào hô."[^6]
-3.  **"007 Ah 007"**: bắt nguồn từ trò chơi đoán của trường học Hồng Kông, lây lan sang Đài Loan rồi tiến hóa thành "lắp đạn, lưới bảo vệ, bắn chết bạn", vẫn hoạt động tích cực trong các lớp học cuối và trường chăm sóc trẻ[^7].
+1. **《Đông Tây Nam Bắc Chạp Bắc Bắc》**: Kết hợp với trò chơi gấp giấy, "Đông Tây Nam Bắc chạp bắc bắc, làm vỡ kính thì phải đền. Làm vỡ kính mà không đền, tôi sẽ gọi bạn là chạp bắc bắc." [^5]
+2. **《Xào củ cải》**: Kết hợp với tiếp xúc cơ thể, "Xào củ cải, xào củ cải, cắt cắt cắt, gói sủi cảo, gói sủi cảo, nặn nặn nặn, bé ngoan, bé ngoan, tuyệt vời nhất." [^6]
+3. **《007 à 007》**: Nguồn gốc từ trò chơi đoán thẻ ở các trường học Hồng Kông, khi truyền đến Đài Loan đã biến đổi thành "nạp đạn, lưới bảo vệ, bắn chết bạn", đến nay vẫn còn phổ biến trong các lớp học thêm và học sinh lớp nhỏ [^7].
 
-### Bản nhạc đảo chiều quyền lực kép: Quần Lót Bà Ngoại và Rơi vào Máy Giặt
+### Bản hòa tấu đảo ngược quyền lực: Quần lót của bà và rơi vào máy giặt
 
-Hai bài này thường bị coi là cùng một loạt, nhưng cấu trúc khác nhau. Loạt "Quần lót bà ngoại" bắt đầu phổ biến từ năm 2020, cốt lõi là kết hợp vật thể riêng tư nhất với các đơn vị hành chính nghiêm túc (Văn phòng phó hiệu trưởng, cảnh sát)[^8].
+Hai bài này thường được coi là cùng một series, nhưng thực tế cấu trúc lại khác nhau. Series "Quần lót của bà" bắt đầu thịnh hành từ năm 2020, với cốt lõi là kết hợp những vật dụng riêng tư nhất với các đơn vị hành chính nghiêm túc (Phòng học vụ, đồn cảnh sát) [^8].
 
 https://www.facebook.com/ETtoday/videos/1858087451533054/
 
-> Video: Những bài vần điệu "Quần lót bà ngoại" mà học sinh tiểu học hiện đại thều lôi cuốn nhịp Rap.[^9]
+> Video: Bản Rap câu vè "Quần lót của bà" đang được học sinh tiểu học hiện đại hát rất trôi chảy. [^9]
 
-Trong khi đó, "Một hai ba bốn năm sáu bảy, bà ngoại rơi vào máy giặt" là một vần điệu ngắn độc lập khác, với "cười hê hê" khi quan sát và "đốt chết chim chích nhỏ" như hình phạt cơ thể là lõi[^10]. Có nhiều biến thể, chẳng hạn như "Bố làm hỏng máy lạnh, bà ngoại bị vứt vào máy giặt, mẹ không có chim chích nhỏ"[^11].
+Trong khi đó, "1234567, bà rơi vào máy giặt" lại là một câu vè ngắn độc lập khác, lấy cốt lõi là sự quan sát "cười hi hi" và lời đe dọa cơ thể "đốt cháy cái ấy nhỏ" [^10]. Có rất nhiều biến thể, chẳng hạn như "Bố làm hỏng máy lạnh, bà ném vào máy giặt, mẹ không có cái ấy nhỏ" [^11].
 
-### A Lý Bà Ba và Thẩm Mỹ Lưu Lạc của Vần Điệu Liên Kết
+### Alibaba và thẩm mỹ du mục của các câu vè liên hoàn
 
-Đại diện điển hình nhất của "vần điệu lưu lạc" là loạt "A Lý Bà Ba" và "Người Lực Sĩ". Cả hai thường được lưu truyền như những cách mở đầu độc lập:
+Đại diện tiêu biểu nhất cho "vè kiểu du mục" là series "Alibaba" và "Người lực sĩ". Cả hai thường được truyền miệng như những lời mở đầu độc lập:
 
-- **Loạt A Lý Bà Ba**: thường bắt đầu bằng "Kéo kiếm đá giấy, đá gói bỉm tả", sau đó vào câu chuyện dài: "Quần lót mắc kẹt trong sổ liên lạc, tặng thầy giáo làm quà. Thầy giáo thấy rất tức giận, một chân đá bạn sang Mỹ. Cô gái Mỹ thực sự đẹp, tặng bạn một hộp socola. Vừa đi vừa ăn vừa nổi khí, A Lý Bà Ba đánh bầu ngực!"[^12].
-- **Loạt Người Lực Sĩ**: cách mở đầu là "Từ xưa có một người lực sĩ, đẩy tôi vào phòng hiệu trưởng. Hiệu trưởng hỏi bạn sao, tôi nói tôi biết biến phép thuật. Biến ra một chiếc quần lót to, tặng hiệu trưởng làm quà. Hiệu trưởng thấy rất tức giận, đuổi tôi sang Mỹ..."[^12].
+- **Series Alibaba**: Thường bắt đầu bằng "Oẳn tù tì, đá bao bọc tã lót", sau đó dẫn vào một câu chuyện dài: "Quần lót kẹp trong sổ liên lạc, đem tặng thầy cô làm quà. Thầy cô xem xong rất tức giận, một cước đá bạn sang tận Mỹ. Cô gái Mỹ thật xinh đẹp, tặng bạn một hộp chocolate. Vừa đi vừa ăn vừa đánh rắm, Alibaba đánh mông!" [^12].
+- **Series Người lực sĩ**: Lời mở đầu là "Ngày xửa ngày xưa có một người lực sĩ, đẩy tôi vào phòng hiệu trưởng. Hiệu trưởng hỏi tôi có chuyện gì, tôi nói tôi biết làm ảo thuật. Biến ra một chiếc quần lót lớn, đem tặng hiệu trưởng làm quà. Hiệu trưởng xem xong rất tức giận, tống tôi sang tận Mỹ..." [^12].
 
-### Giải mã văn học kinh điển và hoạt hình
+### Giải cấu trúc văn học kinh điển và hoạt hình
 
-Những nhân vật hoạt hình nổi tiếng toàn cầu và văn học kinh điển cũng không thoát khỏi định mệnh. Loại giải mã phá hủy này thể hiện cách trẻ em bằng hài hước giải mã những sự vật thiêng liêng, nghiêm túc:
+Các nhân vật hoạt hình nổi tiếng thế giới và văn học kinh điển cũng không thoát khỏi "kiếp nạn" này. Những màn chế giễc này thể hiện sự giải cấu trúc hài hước của trẻ em đối với những thứ thiêng liêng và nghiêm túc:
 
-- **"Lúc người mới sinh"**: "Khi người mới sinh, bản chất tốt, bạn đọc sách, tôi làm loạn, bạn tắm, tôi lén nhìn, nhìn thấy hai quả bom nguyên tử, nổ tôi thành mảnh rơi!"[^13]
-- **"Ánh trăng sáng trước giường"**: "Ánh trăng sáng trước giường, Lý Bạch uống nước đậu, uống một dàn lớn, bã ra một quần áo."[^13]
-- **"Quốc Phụ Tôn Trung Sơn"**: "Quốc Phụ Tôn Trung Sơn, tới A Lý Sơn, thấy Lâm Đình Ngọc, đang tắm sạch sẽ. Vạn tuế, vạn tuế, vạn vạn tuế!"[^13]
-- **"Vô Địch Thiết Kim Cương"**: "Vô Địch Thiết Kim Cương, lau đi lau đi, lau đi. Vũ khí khoa học trên thân, chiều cao cơ thể mấy mươi trượng. Không sợ khó khổ, không sợ khó, giấy vệ sinh lau mông, dũng cảm lại mạnh mẽ!"[^13]
-- **"Thêm dầu cố gắng"**: "Thêm dầu cố gắng, đi vệ sinh phải dùng sức, không đi được cũng không sao, ít nhất cũng phóng một tiếng nổ."[^13]
+- **《Nhân Chi Sơ》**: "Nhân chi sơ, tính bản thiện, bạn đọc sách, tôi phá phách, bạn tắm rửa, tôi nhìn trộm, thấy hai quả bom nguyên tử, nổ tung tôi thành mảnh vụn!" [^13]
+- **《Sàng tiền minh nguyệt quang》**: "Ánh trăng sáng trước giường, Lý Bạch uống sữa đậu nành, uống một hũ thật lớn, đi vệ sinh ra cả quần." [^13]
+- **《Quốc phụ Tôn Trung Sơn》**: "Quốc phụ Tôn Trung Sơn, đến núi Alishan, thấy Lâm Đại Ngọc, đang tắm táp. Vạn tuế, vạn tuế, vạn vạn tuế!" [^13]
+- **《Robot vô địch (Mazinger Z)》**: "Robot vô địch, mờ ding dang, mờ ding dang. Vũ khí khoa học trên thân mình, dáng người cao lớn mấy chục trượng. Không sợ khổ, không sợ khó, dùng giấy vệ sinh lau mông, dũng cảm và mạnh mẽ!" [^13]
+- **《Cố gắng nỗ lực》**: "Cố gắng nỗ lực, đi vệ sinh phải dùng sức, không ra được cũng không sao, ít nhất cũng phải đánh một cái rắm." [^13]
 
-### Khi người liên quan trả lời: Trần Thủy Biển và cuộc đối thoại "Xứng đáng bị đánh"
+### Phản hồi từ người trong cuộc: Trần Thủy Biển và cuộc đối thoại về việc "thiếu đòn"
 
-Bài thơ châm biếm chính trị đầy tính thời đại nhất là phiên bản hoàn chỉnh: "Cảm xúc của bạn tôi hiểu, thấy cô gái xinh gái chảy máu mũi, chảy tới nửa đêm mười hai, phát hiện ra bài tập chưa viết, gọi điện cho Trần Thủy Biển, Trần Thủy Biển chửi bạn xứng đáng bị đánh!"[^14].
+Bài thơ trào phúng chính trị mang đậm hơi thở thời đại có bản đầy đủ là: "Tâm trạng của bạn tôi hiểu rõ, thấy mỹ nữ thì chảy máu mũi, chảy đến tận 12 giờ đêm, phát hiện bài tập chưa làm xong, gọi điện cho Trần Thủy Biển, Trần Thủy Biển mắng bạn thiếu đòn!" [^14].
 
-Trò chơi meme của trường học này chào đón một lời trả lời thần kỳ hai mươi năm sau. Năm 2026 tháng 5, cựu tổng thống Trần Thủy Biển tự trả lời trên Threads: "Trần Thủy Biển nói bạn xứng đáng bị đánh"[^15]. Cuộc tương tác này khi chủ thể chính tích cực tham gia nền văn hóa phụ của chúng tôi, trở thành trường hợp cổ điển của nhân vật chính trị Đài Loan và meme trường học cộng sinh.
+Meme học đường này đã nhận được một phản hồi "thần thánh" sau hai mươi năm. Vào tháng 5 năm 2026, cựu Tổng thống Trần Thủy Biển (Chen Shui-bian) đã đích thân phản hồi trên Threads: "Trần Thủy Biển nói bạn thiếu đòn" [^15]. Sự tương tác chủ động tham gia vào tiểu văn hóa này của nhân vật chính đã trở thành một trường hợp kinh điển về sự cộng sinh giữa các chính trị gia Đài Loan và meme học đường.
 
-### Phản ứng liên kết: Thẩm mỹ kế tiếp của "Cô gái cô gái đừng tức"
+### Phản ứng dây chuyền: Thẩm mỹ tiếp nối "Tiểu thư, tiểu thư đừng giận"
 
-Một bài kinh điển khác là "Cô gái cô gái đừng tức". Điều quyến rũ nhất của bài thơ này nằm trong cấu trúc "đầu cắn đuôi" của nó: "Cô gái cô gái đừng tức, ngày mai tôi mang bạn đi xem kịch. Xem kịch gì? Thấy bố bạn chảy máu mũi. Mũi, mũi, cạo đầu. Đầu, đầu, quăng xuống biển. Biển, biển, vua rồng biển. Vua, vua, rùa xấu. Trứng, trứng, xích đu. Kéo, kéo, kéo cây bìm bà..."[^16].
+Một bài kinh điển khác là "Tiểu thư, tiểu thư đừng giận". Điểm hấp dẫn nhất của bài đồng dao này nằm ở cấu trúc "đỉnh chân" (nối chữ liên hoàn): "Tiểu thư, tiểu thư đừng giận, ngày mai đưa bạn đi xem kịch. Xem kịch gì? Xem bố bạn chảy nước mũi. Mũi, mũi, cạo trọc đầu. Đầu, đầu, ném xuống biển. Biển, biển, Long Vương biển. Vương, vương, đồ khốn nạn. Đản, đản, chơi xích đu. Kiều, kiều, hoa đậu biếc..." [^16].
 
-Theo vùng địa lý khác nhau, phiên bản khác biệt đáng kể:
+Tùy theo vùng miền mà các phiên bản có sự khác biệt đáng kể:
 
-- **Phiên bản ven biển miền nam**: tiếp tục "Ông chủ hoa, bạn là giấy vệ sinh của tôi, mỗi ngày giúp tôi lau mông."
-- **Phiên bản miền trung và bắc**: tiếp tục "Tiên hoa, giấy bay, máy bay, súng máy, anh lớn súng, kịch lạc dân gian, mối quan hệ chết chuột yêu nhảy."
+- **Bản ven biển phía Nam**: Tiếp nối là "Công tử hào hoa, bạn là giấy vệ sinh của tôi, ngày nào cũng giúp tôi lau mông".
+- **Bản miền Trung và Bắc**: Tiếp nối là "Tiên nữ hoa, máy bay giấy, súng liên thanh, anh cả súng, hát kịch, con chuột chết thích nhảy múa".
 
-### Bóng bàn nhỏ thành đồng thuận khoa học: Từ Hoa Mão Lan đến Dầu Chuối
+### Sự đồng thuận học thuật về quả bóng nhỏ: Từ hoa Mã Lan đến dầu chuối
 
-Về nguồn gốc của "Bóng bàn nhỏ, dầu chuối, rơi khắp đất hai mươi mốt", giới học thuật và thu thập dân gian đã có sự đồng thuận rõ ràng: nó bắt nguồn từ bài hát nhảy dây phía bắc Trung Quốc "Hoa Mão Lan nở hai mươi mốt"[^17]. Sau khi được truyền tới Đài Loan, nó tiến hóa thành "Bóng bàn nhỏ dầu chuối." Hầu hết những "lý thuyết lịch sử kinh tế" hiện nổi trên mạng là những sáng tác sau này của mọi người, thiếu hỗ trợ bằng chứng.
+Về nguồn gốc của câu "Quả bóng nhỏ, dầu chuối, hoa nở đầy đất hai mươi mốt", giới học thuật và dân tộc học đã có sự đồng thuận rõ ràng: Nó bắt nguồn từ bài hát nhảy dây ở miền Bắc Trung Quốc là "Mã lan khai hoa nhị thập nhất" [^17]. Khi truyền vào Đài Loan, nó biến đổi thành "Quả bóng nhỏ dầu chuối". Những "thuyết lịch sử kinh tế" đang lưu hành trên mạng hiện nay đa phần là sự suy diễn của hậu thế, thiếu bằng chứng thực tế.
 
-Ngoài ra, về phân tích số "28, 29, 31", những câu chuyện thành phố thường liên tưởng đến ngày giết người, nhưng các học giả dân tộc học tin rằng đây chỉ là xếp chồng đơn giản nhịp điệu và vần, nhằm mục đích kết hợp với động tác nhảy dây hoặc đá khiếp.
+Ngoài ra, về việc giải mã các con số "28, 29, 31", các truyền thuyết đô thị thường liên tưởng chúng với ngày xảy ra các vụ án mạng, nhưng các học giả dân gian cho rằng đây chỉ đơn thuần là sự sắp xếp vần điệu và nhịp điệu nhằm phù hợp với chu kỳ động tác nhảy dây hoặc đá cầu.
 
-### Phân tầng cụ thể địa phương hóa: Tiếng Khách Gia, Người Bản Địa và Hải Đảo
+### Sự phân tầng địa phương hóa: Tiếng Khách Gia, người bản địa và hải đảo
 
-Vần điệu trường học Đài Loan thay đổi theo địa lý và môi trường tộc, hiển thị các biến thể cụ thể của địa phương:
+Các câu vè học đường Đài Loan thể hiện những biến thể địa phương cụ thể tùy theo môi trường địa lý và sắc tộc:
 
-- **Khu vực tiếng Khách Gia**: bài hát nổi tiếng "Ông Thầy Cụ Bà Thầy Cụ" có toàn bộ lời là: "Ông thầy cụ bà thầy cụ, không làm gà không làm ngỗng, làm con vịt giống dơi, thịt lợn từng mảnh giống cây nhót, yêu ăn bạn ăn, không ăn tôi cũng không có cách nào..."[^18].
-- **Bộ lạc người bản địa**: những vần điệu lai tạo cực kỳ hài hước xuất hiện trong trường học phần bộ lạc hiện đại, chẳng hạn như phiên bản phá hủy kinh điển "Đứa trẻ trên núi": "Đứa trẻ trên núi, đứa trẻ trên núi, iwe! Đứa trẻ trên núi đều không mặc quần, ái yê! Đứa trẻ trên núi đi xe Gogoro, đâm vào điện, đó đúng rồi!"[^19].
-- **Hải đảo (Kim Môn)**: xuất hiện các đoạn phá hủy bài hát "Bài Hát Của Binh Sĩ Pháo Binh" quân sự: "Ầm ầm ầm ầm ping pong boom, sấm sét chín ngày do tôi xoay."
+- **Khu vực tiếng Khách Gia**: Lời đầy đủ của bài "Bá Công Bá Bà" nổi tiếng là: "Bá Công Bá Bà, không ăn gà không ăn ngỗng, ăn con vịt giống như dơi, thịt lợn giống như quả thanh trà, muốn ăn thì ăn, không ăn tôi cũng chẳng biết làm sao..." [^18].
+- **Bộ lạc người bản địa**: Tại các trường học trong bộ lạc đương đại đã xuất hiện những bài vè pha trộn đầy hài hước, chẳng hạn như phiên bản chế giễc bài kinh điển "Đứa trẻ trên núi": "Đứa trẻ trên núi, đứa trẻ trên núi, ái chà! Đứa trẻ trên núi đều không mặc quần, ái chà! Đứa trẻ trên núi cưỡi Gogoro, đâm vào cột điện, tuyệt vời!" [^19].
+- **Khu vực hải đảo (Kim Môn)**: Xuất hiện các đoạn chế giễc bài "Bài hát pháo binh" của quân đội như "Ầm ầm đoàng đoàng păng bùng, sấm sét chín tầng do ta vang lên".
 
-### Sự trộn lẫn toàn cầu của thế hệ α: Từ Skibidi đến 67
+### Sự pha trộn toàn cầu hóa của thế hệ Alpha: Từ Skibidi đến 67
 
-Đến năm 2026, ngôn ngữ trường học của thế hệ α đã kết nối với video ngắn toàn cầu. Nổi tiếng nhất là mã "67" (Six Seven). Nó bắt nguồn từ những từ nhịp của một rapper nổi tiếng ở Mỹ, nhưng ở trường học Đài Loan nó tiến hóa thành một mã bí mật "chỉ chúng tôi hiểu", lệnh thường kèm theo nhịp: "6 7, 6 7, 6 7, 6 7, 678910!"[^20].
+Đến năm 2026, ngôn ngữ học đường của thế hệ Alpha (Gen Alpha) đã kết nối với các video ngắn toàn cầu. Nổi tiếng nhất là mật mã "67" (Six Seven). Nó bắt nguồn từ lời rap của các rapper Mỹ, nhưng tại các trường học Đài Loan, nó đã biến thành một loại mật mã ngầm "chỉ chúng ta mới hiểu", khẩu lệnh thường đi kèm nhịp điệu: "6 7, 6 7, 6 7, 6 7, 678910!" [^20].
 
-Ngoài ra, các từ vựng như "Ohio" (hoang dã), "Rizz" (魅力), "Sigma" (mạnh mẽ) và "Fanum Tax" (lén ăn đồ ăn của bạn bè) đã trộn lẫn với tiếng Mân Nam, tiếng Quốc Ngữ. Trẻ em sẽ bắt chước động tác của "Skibidi Toilet", cùng hát "Skibidi dop dop dop có có." Điều này cho thấy vần điệu trường học hiện đại đã chuyển từ "pha trộn ngôn ngữ địa phương" sang "sự đồng thời của meme toàn cầu"[^21].
+Ngoài ra, các từ vựng như "Ohio" (vô lý), "Rizz" (sức hút), "Sigma" (mạnh mẽ) và "Fanum Tax" (ăn vụng đồ ăn của bạn) đã được sử dụng pha trộn với tiếng Đài và tiếng Quốc ngữ. Trẻ em sẽ bắt chước động tác của "Skibidi Toilet" và đồng thanh hát "Skibidi dop dop dop yes yes". Điều này cho thấy các câu vè học đường đương đại đã chuyển từ "lai tạp ngôn ngữ địa phương" sang "đồng bộ meme toàn cầu" [^21].
 
-### Tiến hóa meme ở thời kỳ số hoá: Để Jie Ge yên tĩnh và Không được sắc sủi
+### Sự tiến hóa của meme trong kỷ nguyên số: "Anh Kiệt đừng mà" và "Không được sắc sắc"
 
-Bước vào thời kỳ số hoá, nguồn gốc của vần điệu trường học từ sự truyền miệng chuyển sang meme trên mạng. Năm 2013, một video quảng cáo của Bộ Giáo dục tạo ra "Jie Ge đừng có" huyền thoại, trong đó những lời thoại như "Cho tôi xem", "Jie Ge, đừng có!" vẫn là mã bí mật phổ biến của trường học mười năm sau. Sự lưu truyền của loại meme này phản ánh cách nền văn hóa phụ trẻ em chuyển hoá vật liệu nghiêm túc có mục đích giáo dục ban đầu thành "nội bộ trò đùa" có chức năng xã hội.
+Bước vào kỷ nguyên số, nguồn gốc của các câu vè học đường chuyển từ truyền miệng sang meme trên mạng. Một đoạn video tuyên truyền của Bộ Giáo dục năm 2013 đã vô tình tạo nên huyền thoại "Anh Kiệt đừng mà" (Jie-ge bu yao), với những lời thoại như "Để anh xem nào", "Anh Kiệt, đừng mà!" vẫn là mật mã phổ biến trong học đường mười năm sau đó. Sự lan truyền của loại meme này phản ánh cách tiểu văn hóa trẻ em chuyển hóa những tư liệu nghiêm túc vốn mang tính giáo dục thành những "trò đùa nội bộ" có chức năng giao tiếp xã hội.
 
-Hiện tượng tương tự cũng xảy ra với "Không được sắc sủi" nổ tung năm 2021. Bản gốc chỉ là một hình meme của một chú chó dễ thương bị chỉ trích, nhưng ở Đài Loan nó phát triển thành một hệ thống "thẻ sắc sủi" phức tạp. Trong trường tiểu học, học sinh sẽ mô phỏng ra cách bài với cử chỉ tay, hô "Không được sắc sủi!" Đây vừa là trò chơi ngôn ngữ vừa là nhãn hiệu nhận dạng bản thân dựa trên sự đồng cảm số hoá.
+Hiện tượng tương tự cũng xảy ra với trào lưu "Không được sắc sắc" (Bù kěyǐ sè sè) bùng nổ năm 2021. Vốn dĩ chỉ là một bức ảnh chế về một chú chó Shiba bị khiển trách, nhưng tại Đài Loan, nó đã phát triển thành một hệ thống "thẻ bài sắc sắc" phức tạp. Trong các trường tiểu học, học sinh sẽ dùng cử chỉ tay để mô phỏng việc đánh bài và hô vang "Không được sắc sắc!". Đây vừa là trò chơi ngôn ngữ, vừa là một nhãn dán nhận diện bản sắc dựa trên sự đồng cảm kỹ thuật số.
 
-### Tính kỳ cục của ngôn ngữ và căn cứ bí mật của trẻ em
+### Sức bền của ngôn ngữ và căn cứ bí mật của trẻ em
 
-Tiến hóa của vần điệu trường học Đài Loan là một lịch sử xã hội Đài Loan thu nhỏ. Từ bước đột phá thời kỳ của "Nhai Nhựa Đường" của Thí Phúc Trân, đến sự trộn lẫn toàn cầu của thế hệ α, những câu nói vô nghĩa dường như này, thực ra là căn cứ bí mật mà trẻ em xây dựng cho mình trong khoảng trống của kỷ luật.
+Sự tiến hóa của các câu vè học đường Đài Loan là một cuốn lịch sử xã hội Đài Loan thu nhỏ. Từ sự đột phá trong thời đại của "Đả Mã Kiều" của Thi Phúc Trân đến sự pha trộn toàn cầu hóa của thế hệ Alpha, những lời nói ngẫu hứng tưởng chừng vô nghĩa này thực chất chính là "căn cứ bí mật" mà trẻ em xây dựng trong kẽ hở của hệ thống.
 
-## Tài liệu Tham Khảo
+## Tài liệu tham khảo
 
-[^1]: [Nói chuyện thú vị về "Nhạc trẻ em": Từ Trời Tối Mịt Mù đến Cánh Cò Trắng](https://news.owlting.com/articles/736570) — Chủ tịch Dương Chính Khoan giải mã nền tảng vần điệu tiếng Mân Nam truyền thống Đài Loan.
+[^1]: [Chuyện thú vị về "Nhạc thiếu nhi": Từ Thiên Ô Ô đến Bạch Lộc Thố](https://news.owlting.com/articles/736570) — Chủ nhiệm Dương Chính Khoan phân tích bối cảnh các bài vè tiếng Đài truyền thống.
 
-[^2]: [Thí Phúc Trân và Nhạc Trẻ em Đài Loan: Lịch Sử Sáng Tác của "Nhai Nhựa Đường"](http://www.dang.idv.tw/child.htm) — Ghi nhận của nhạc sĩ Thí Phúc Trân sáng tác "Nhai Nhựa Đường" vào những năm 1960.
+[^2]: [Thi Phúc Trân và đồng dao Đài Loan: Lịch sử nguyên bản của Đả Mã Kiều](http://www.dang.idv.tw/child.htm) — Ghi chép về việc nhạc sĩ Thi Phúc Trân sáng tác "Đả Mã Kiều" vào những năm 1960.
 
-[^3]: [Tạp Chí Kỳ Báo Giáo Dục: Toàn Bộ Lời "ABC Chó Cắn Lợn"](https://biweekly.huayuworld.org/Material/372/Text) — Ghi chép nội dung hoàn chỉnh của vần điệu tiếng Mân Nam kinh điển.
+[^3]: [Tuần báo Giáo dục Kiều dân: Lời đầy đủ của ABC chó cắn lợn](https://biweekly.huayuworld.org/Material/372/Text) — Ghi lại nội dung đầy đủ của bài vè tiếng Đài kinh điển.
 
-[^4]: [Thuật Ghi Nhớ: Liên Tưởng và Phá Hủy của "Đói Nói Mỗi Ngày Nấu Một Con Đại Bàng"](https://www.businessweekly.com.tw/careers/blog/17571) — Khám phá cách những vần điệu ghi nhớ lịch sử bị học sinh chế giễu.
+[^4]: [Mẹo ghi nhớ: Sự liên tưởng và chế giễc về câu "Nếu đói mỗi ngày nấu một con đại bàng"](https://www.businessweekly.com.tw/careers/blog/17571) — Thảo luận về cách học sinh trêu chọc các khẩu quyết lịch sử.
 
-[^5]: [Đông Tây Nam Bắc Chạp Bắc Bắc: Trò Chơi Gấp Giấy Động Tác của Thập Niên 1980-90](https://quoted.shiquan.tw/happy/jingle) — Danh sách vần điệu trường học kinh điển.
+[^5]: [Đông Tây Nam Bắc Chạp Bắc Bắc: Trò chơi vận động gấp giấy thập niên 1980-90](https://quoted.shiquan.tw/happy/jingle) — Danh sách các câu vè học đường kinh điển.
 
-[^6]: [Nói Chuyện Thú Vị về "Nhạc Trẻ em": "Xào Cà Rốt" và Tương Tác Động Tác](https://news.owlting.com/articles/736570) — Chi tiết danh sách vần điệu nhạc quốc ngữ với tương tác động tác.
+[^6]: [Chuyện thú vị về "Nhạc thiếu nhi": Xào củ cải và tương tác cơ thể](https://news.owlting.com/articles/736570) — Liệt kê chi tiết các bài vè tương tác vận động trong đồng dao Quốc ngữ.
 
-[^7]: [007 Ah 007: Tiến Hóa từ Đoán Trò Chơi Hồng Kông sang Trường Học Đài Loan](https://quoted.shiquan.tw/happy/jingle) — Mô tả quá trình địa phương hóa của trò chơi 007.
+[^7]: [007 à 007: Từ trò đoán thẻ Hồng Kông đến sự tiến hóa tại học đường Đài Loan](https://quoted.shiquan.tw/happy/jingle) — Mô tả quá trình địa phương hóa của trò chơi 007.
 
-[^8]: [Phương Cách Hộp: Kỹ Năng Nói Của Bà Không Kém Vần Điệu của Học Sinh Tiểu Học](https://vocus.cc/article/694a44c7fd89780001b61d69) — Quan sát của mẹ tình nguyện viên về thách thức của vần điệu trường học đối với quyền lực hành chính.
+[^8]: [Makeout: Khẩu tài của bà A Tang không đấu lại câu vè của học sinh tiểu học](https://vocus.cc/article/694a44c7fd89780001b61d69) — Quan sát của các bà mẹ tình nguyện về việc câu vè thách thức quyền uy hành chính.
 
-[^9]: [ETtoday: "Quần Lót Bà Ngoại" 360 Độ Các Học Sinh Tiểu Học Đều Biết Bài Rap Này](https://www.facebook.com/ETtoday/videos/1858087451533054/) — Báo cáo hiện tượng phổ biến của vần điệu trường học.
+[^9]: [ETtoday: Bản Rap "Quần lót của bà" 360 độ mà học sinh tiểu học đều biết](https://www.facebook.com/ETtoday/videos/1858087451533054/) — Đưa tin về hiện tượng phổ biến của câu vè học đường.
 
-[^10]: [Một Hai Ba Bốn Năm Sáu Bảy Bà Ngoại Rơi Vào Máy Giặt: Vần Điệu Cấm Kỵ Lưu Hành Năm 2025](https://quoted.shiquan.tw/happy/jingle) — Ghi chép các vần điệu ngắn tần suất cao hiện tại của trường học.
+[^10]: [1234567 Bà rơi vào máy giặt: Câu vè cấm kỵ thịnh hành năm 2025](https://quoted.shiquan.tw/happy/jingle) — Ghi lại các câu vè ngắn xuất hiện với tần suất cao tại trường học hiện nay.
 
-[^11]: [Yahoo Tin Tức: "Mẹ Không Có Chim Chích Nhỏ!" Bác Sĩ Nhi Khoa Ngạc Nhiên Nghe Con Trai Vần Điệu](https://tw.news.yahoo.com/媽媽沒有小雞雞-醫師驚聞孩子順口溜-票家長無奈-很流行-110748668.html) — Báo cáo bác sĩ nhi khoa Trần Mộc Vinh quan sát thấy hiện tượng này trong phòng khám.
+[^11]: [Yahoo News: "Mẹ không có cái ấy nhỏ!" Bác sĩ kinh ngạc khi nghe câu vè của trẻ em](https://tw.news.yahoo.com/媽媽沒有小雞雞-醫師驚聞孩子順口溜-票家長無奈-很流行-110748668.html) — Đưa tin về việc bác sĩ nhi khoa Trần Mộc Vinh quan sát thấy hiện tượng này tại phòng khám.
 
-[^12]: [A Lý Bà Ba Đánh Mông: Cấu Trúc và Biến Thể của Vần Điệu Liên Kết](https://www.ettoday.net/news/20181130/1315918.htm) — Hồi ức của người dùng mạng về vần điệu liên kết kinh điển.
+[^12]: [Alibaba đánh mông: Cấu trúc và biến thể của các câu vè liên hoàn](https://www.ettoday.net/news/20181130/1315918.htm) — Người dùng mạng hồi tưởng về các câu vè liên hoàn kinh điển.
 
-[^13]: [Giải Mã Văn Học Kinh Điển Trường Học: "Lúc Người Mới Sinh", "Lý Bạch" và "Vô Địch Thiết Kim Cương"](https://quoted.shiquan.tw/happy/jingle) — Ghi chép những vần điệu phá hủy phiên bản sửa chữa của văn học kinh điển và hoạt hình.
+[^13]: [Chế giễc kinh điển học đường: Nhân Chi Sơ, Lý Bạch và Robot vô địch](https://quoted.shiquan.tw/happy/jingle) — Ghi lại các câu vè chế từ văn học và hoạt hình kinh điển.
 
-[^14]: [Cảm Xúc Của Bạn Tôi Hiểu: Phiên Bản Hoàn Chỉnh của "Trần Thủy Biển Và Vần Điệu Xứng Đáng Bị Đánh"](https://quoted.shiquan.tw/happy/jingle) — Ghi chép thơ châm biếm chính trị thời đầu thập niên 2000.
+[^14]: [Tâm trạng của bạn tôi hiểu rõ: Bản đầy đủ của Trần Thủy Biển và câu vè thiếu đòn](https://quoted.shiquan.tw/happy/jingle) — Ghi lại bài thơ trào phúng chính trị đầu những năm 2000.
 
-[^15]: [Tự Do Nhật Báo: Trần Thủy Biển Lần Đầu Tiên Trả Lời Vần Điệu "Xứng Đáng Bị Đánh"](https://news.ltn.com.tw/news/politics/breakingnews/5442226) — Báo cáo cuộc tương tác xuyên thế hệ của Trần Thủy Biển với những người dùng mạng trên Threads.
+[^15]: [Liberty Times: Trần Thủy Biển lần đầu phản hồi câu vè "thiếu đòn"](https://news.ltn.com.tw/news/politics/breakingnews/5442226) — Đưa tin về sự tương tác xuyên thế hệ của Trần Thủy Biển với cư dân mạng trên Threads.
 
-[^16]: ["Cô Gái Cô Gái Đừng Tức" Thời Đại và Khác Biệt Địa Phương](https://cwhung.blogspot.com/2021/03/blog-post.html) — Phân tích sâu của Hồng Trí Văn (H-quân) về tiến hóa phiên bản các khu vực khác nhau.
+[^16]: ["Tiểu thư, tiểu thư đừng giận" và sự khác biệt về thời đại cũng như vùng miền](https://cwhung.blogspot.com/2021/03/blog-post.html) — Phân tích chuyên sâu của Hồng Trí Văn (H Quân) về sự tiến hóa các phiên bản vùng miền khác nhau.
 
-[^17]: [Bóng Bàn Nhỏ và Hoa Mão Lan: Con Đường Tiến Hóa của Nhạc Trẻ em Hai Bờ](https://dailyview.tw/popular/detail/2846) — Phân tích sự đồng thuận về "Bóng Bàn Nhỏ Dầu Chuối" bắt nguồn từ nhạc trẻ em phương bắc.
+[^17]: [Quả bóng nhỏ và hoa Mã Lan: Lộ trình tiến hóa của đồng dao hai bờ](https://dailyview.tw/popular/detail/2846) — Phân tích sự đồng thuận về nguồn gốc "Quả bóng nhỏ dầu chuối" từ đồng dao phương Bắc.
 
-[^18]: [Nhạc Trẻ em Khách Gia: Lời "Ông Thầy Cụ Bà Thầy Cụ" và Ý Nghĩa Dân Tộc Học](https://chakcg.kcg.gov.tw/cp.aspx?n=C50BB032098F960A&s=0B42AC70D6A2EC34) — Ghi chép của Ủy Ban Khách Gia những vần điệu kinh điển.
+[^18]: [Đồng dao Khách Gia: Lời bài hát Bá Công Bá Bà và ý nghĩa dân gian](https://chakcg.kcg.gov.tw/cp.aspx?n=C50BB032098F960A&s=0B42AC70D6A2EC34) — Các bài vè Khách Gia kinh điển được Ủy ban Phát triển Vấn đề Dân tộc Khách Gia ghi chép.
 
-[^19]: [Threads: "Đứa Trẻ Trên Núi" Không Mặc Quần và Phiên Bản Phá Hủy Gogoro](https://www.threads.com/@aida._.beautystudio/post/DGaw9pizKfi/) — Ghi chép của vần điệu lai tạo hiện đại phổ biến trong trường học bộ lạc.
+[^19]: [Threads: Phiên bản chế giễc "Đứa trẻ trên núi không mặc quần" và Gogoro](https://www.threads.com/@aida._.beautystudio/post/DGaw9pizKfi/) — Ghi lại các câu vè pha trộn đương đại thịnh hành trong các trường học bộ lạc.
 
-[^20]: [Instagram: Con Số Bí Mật 67 Nổ Tung! SIX-SEVEN Trở Thành Chữ Mới Thời Thượng](https://www.instagram.com/p/DQtGqqHEuK9/) — Báo cáo về nguồn gốc và sự phổ biến của mã bí mật 67 của thế hệ α.
+[^20]: [Instagram: Con số bí ẩn 67 gây bão! SIX-SEVEN trở thành từ lóng mới](https://www.instagram.com/p/DQtGqqHEuK9/) — Đưa tin về nguồn gốc và sự phổ biến của mật mã 67 mới nhất của thế hệ Alpha.
 
-[^21]: [Mã Bí Mật Toàn Cầu của Thế Hệ α: "Skibidi" và Sự Phổ Biến Meme 67 Của Trường Học](https://quoted.shiquan.tw/happy/jingle) — Ghi chép tiến hóa của meme toàn cầu hiện đại trong trường học.
+[^21]: [Mật mã toàn cầu hóa của thế hệ Alpha: Sự phổ biến Skibidi và 67 tại học đường](https://quoted.shiquan.tw/happy/jingle) — Ghi lại sự tiến hóa của các meme toàn cầu trong học đường đương đại.
