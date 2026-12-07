@@ -1,9 +1,9 @@
 ---
 title: 'Lee Teng-hui'
-description: "From agricultural economist to the Chinese-speaking world's first democratic leader: a life of contrasts"
+description: 'The contrasting life of an agricultural economist who became the first democratic leader in the Chinese-speaking world'
 date: 2026-03-22
 category: 'People'
-tags: ['Figures', 'Politics', 'Democratization', 'President']
+tags: ['People', 'Politics', 'Democratization', 'President']
 subcategory: '政治與民主'
 author: 'Taiwan.md'
 featured: false
@@ -16,159 +16,158 @@ translatedFrom: 'People/李登輝.md'
 sourceCommitSha: 'be13f04522'
 sourceContentHash: 'sha256:b7406ab07a0d09c2'
 sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-06T21:29:02+08:00'
+translatedAt: '2026-12-07T12:53:14+08:00'
 ---
 
-> **30-second overview:** A man born during the Japanese colonial era, raised speaking Japanese, who earned a Ph.D. in agricultural economics, ultimately became the Chinese-speaking world's first democratic leader. He used 12 years to peacefully transition Taiwan from an authoritarian system to democratic politics, but the price was triggering the Taiwan Strait missile crisis and being labeled the "godfather of black-gold politics."
+> **30-Second Overview:** An agricultural economics PhD who was born during the Japanese colonial period and grew up speaking Japanese, eventually becoming the first democratic leader in the Chinese-speaking world. Over 12 years, he transitioned Taiwan from an authoritarian system to a democracy through peaceful means, though at the cost of triggering the Third Taiwan Strait Crisis and being labeled the "Godfather of Black Gold."
 
 ## From Iwasato Masao to Lee Teng-hui
 
-On the afternoon of June 9, 1995, at Cornell University's Olin Lecture. A 72-year-old man delivered a speech in English titled "The People's Will Resides in My Heart." The audience was packed with U.S. political and academic figures; CNN broadcast live; the whole world was watching.
+On the afternoon of June 9, 1995, at the Cornell University Olin Lecture, a 72-year-old man delivered a speech in English titled "What the People Desire is Always in My Heart." The audience was filled with American political and academic figures; CNN broadcast it live, and the whole world was watching.
 
-But few knew that this man's first language was actually Japanese. His name at birth was **Iwasato Masao** (岩里政男), a 1923 farm boy from Japanese-era Taiwan. He grew up speaking Japanese, receiving a Japanese education, even winning a scholarship to Kyoto Imperial University — in that era, this was nearly impossible for a Taiwanese person.
+Yet few knew that this man's first language was actually Japanese. At birth, his name was **Iwasato Masao** (岩里政男), a son of a farming family in Taiwan during the Japanese colonial period in 1923. He spoke Japanese and received a Japanese education from childhood, even earning a scholarship to Kyoto Imperial University—a feat that was nearly impossible for a Taiwanese person at that time.
 
-> **💡 Did you know?**
-> Lee Teng-hui was one of the very few _bensheng ren_ (native Taiwanese) students to receive a Japanese Imperial University scholarship. He chose agricultural economics because he saw the social injustice of farmers' labor being disproportionate to their harvest.
+> **💡 Did You Know?**
+> Lee Teng-hui was one of the very few local (_benshengren_) students in Taiwan to receive a scholarship from a Japanese Imperial University. He chose agricultural economics because he witnessed the social injustice where farmers' labor was disproportionate to their harvests.
 
-Yet war changed everything. In 1945 Japan was defeated, Taiwan underwent "retrocession," and Iwasato Masao was forced to leave Kyoto Imperial University, returning to a Taiwan that spoke Chinese. From then on, he became Lee Teng-hui.
+However, war changed everything. After Japan's defeat in 1945 and Taiwan's "retrocession," Iwasato Masao was forced to leave Kyoto Imperial University and return to a Chinese-speaking Taiwan. From then on, he became Lee Teng-hui.
 
-This sense of identity rupture would follow him his entire life.
+This sense of identity fragmentation would follow him for the rest of his life.
 
 ## The Scholar's Political Ambition
 
-In 1968, when Lee Teng-hui returned to Taiwan with a Ph.D. in agricultural economics from Cornell University, no one imagined this scholar would change Taiwan's history. He dutifully returned to work at the Joint Commission on Rural Reconstruction (JCRR), researching Taiwan's agricultural policy, publishing papers, a standard technocrat.
+When Lee Teng-hui returned to Taiwan after earning his PhD in agricultural economics from Cornell University in 1968, no one imagined this scholar would change Taiwan's history. He dutifully returned to work at the Council of Agriculture, researching Taiwan's agricultural policies, publishing papers, and acting as a standard technocrat.
 
 The turning point came in 1972.
 
-**That year, Chiang Ching-kuo became Premier and took a liking to this 49-year-old agricultural expert.** Lee Teng-hui was recruited as a minister without portfolio, becoming the youngest cabinet member in Chiang Ching-kuo's administration. From that moment, Lee Teng-hui ended his scholarly career and embarked on a political path with no return.
+**That year, Chiang Ching-kuo took over as Premier and took notice of this 49-year-old agricultural expert.** Lee Teng-hui was recruited as a Minister without Portfolio, becoming the youngest member of Chiang Ching-kuo's cabinet. From that moment, Lee ended his career as a scholar and embarked on a political path from which there was no turning back.
 
-But this was no accident. Chiang Ching-kuo was pushing a "localization" policy, needing capable, educated _bensheng ren_ elites to balance the _waisheng ren_-dominated power structure. Lee Teng-hui's Cornell doctorate, fluent English, and agricultural expertise perfectly fit Chiang Ching-kuo's needs.
+This was no accident. Chiang Ching-kuo was promoting "localization" policies and needed capable, educated Taiwanese elites to balance the power structure dominated by Mainlanders (_waishengren_). Lee's Cornell PhD, fluent English, and agricultural expertise perfectly met Chiang's needs.
 
-> **📝 Curator's note**
-> This choice rewrote Taiwan's history. If Chiang Ching-kuo had not promoted Lee Teng-hui that year, Taiwan's democratization process might have been completely different.
+> **📝 Curator's Note**
+> This choice rewrote Taiwan's history. Had Chiang Ching-kuo not promoted Lee Teng-hui, the process of democratization in Taiwan might have been entirely different.
 
-Over the next decade, Lee Teng-hui climbed from minister without portfolio: Mayor of Taipei (1978–1981), Taiwan Provincial Governor (1981–1984), Vice President (1984–1988). Each post was political seasoning, and each a battlefield of power struggles.
+Over the next decade, Lee climbed the ranks from Minister without Portfolio to Mayor of Taipei (1978–1981), Chairman of Taiwan Province (1981–1984), and Vice President (1984–1988). Every position was a period of political training and a battlefield for power struggles.
 
-On January 13, 1988, Chiang Ching-kuo passed away. Under the Constitution, Vice President Lee Teng-hui succeeded to the presidency.
+On January 13, 1988, Chiang Ching-kuo passed away. According to the Constitution, Vice President Lee Teng-hui succeeded him as President.
 
-At that moment, many thought he was merely a transitional puppet. After all, he was a _bensheng ren_ in a KMT system dominated by _waisheng ren_ — how far could he go?
+At that moment, many believed he was merely a transitional puppet. After all, he was a local (_benshengren_); how far could he go within the Kuomintang (KMT) system dominated by Mainlanders?
 
-They all guessed wrong.
+They were all wrong.
 
-## Victor of the Power Game
+## Winner of the Power Games
 
-After succeeding to the presidency, Lee Teng-hui immediately faced internal KMT power challenges. Party elders led by Chiang Soong Mei-ling, Lien Chan (father of Lien Sheng-wen), and various military leaders and politicians all doubted this "Taiwanese boy" could control the overall situation.
+Upon succeeding as President, Lee Teng-hui immediately faced internal power challenges within the KMT. Party elders led by Chiang Ching-kuo's widow Soong Mei-ling, Lien Chan (the father of Lien Sheng-wen), and various military political figures did not believe this "Taiwanese kid" could control the situation.
 
-Thus erupted the famous "mainstream vs. non-mainstream" struggle.
+Thus began the famous struggle between the "Mainstream" and "Non-mainstream" factions.
 
-Lee Teng-hui displayed astonishing political skill. On one hand he appeased party elders, on the other he courted local factions and financial conglomerates; on one hand he pushed democratic reform, on the other he consolidated personal power. In 1991, Chiang Soong Mei-ling left Taiwan in disappointment, moving to Long Island, New York, never to return.
+Lee Teng-hui demonstrated astonishing political maneuvering. He appeased party elders while courting local factions and business conglomerates; he pushed for democratic reform while simultaneously consolidating his personal power. In 1991, Soong Mei-ling left Taiwan in disappointment, moving to Long Island, New York, never to return.
 
-**The price of the power struggle was the proliferation of black-gold politics.**
+**The price of the power struggle was the proliferation of "Black Gold" politics.**
 
-To counter the non-mainstream faction within the party, Lee Teng-hui nominated large numbers of people with financial conglomerate backgrounds or even underworld connections to run for office. These people had no political philosophy, only knowing how to pursue private gain through traditional patronage networks. Thus "black-gold politics" rapidly developed in the 1990s, and Lee Teng-hui was criticized as the "godfather of black-gold."
+To combat the Non-mainstream faction within the party, Lee nominated a large number of candidates with ties to business conglomerates or even organized crime. These individuals lacked political ideology and sought only private interests through traditional personal connections. Consequently, "Black Gold politics" (_heijin zhengzhi_) flourished in the 1990s, and Lee was criticized as the "Godfather of Black Gold."
 
-But this is political reality: to advance democracy, one must first grasp power. And to grasp power, one must compromise with reality.
+But this was the reality of politics: to promote democracy, one must first grasp power. And to grasp power, one must compromise with reality.
 
-> **⚠️ Controversial perspective**
-> Whether Lee Teng-hui is "Mr. Democracy" or the "godfather of black-gold" remains debated today. Supporters believe he made necessary choices in a specific time and space; critics argue he opened the floodgates to the monetization of Taiwan politics.
+> **⚠️ Controversial Viewpoint**
+> Whether Lee Teng-hui was "Mr. Democracy" or the "Godfather of Black Gold" remains a subject of debate. Supporters believe he made necessary choices within a specific historical context; critics argue he set a precedent for the monetization of Taiwan's politics.
 
-## The Quiet Revolution's Six Constitutional Amendments
+## Six Constitutional Amendments of the Quiet Revolution
 
 Lee Teng-hui's true historical contribution was completing Taiwan's democratic transition through six constitutional amendments.
 
-**On July 15, 1987, martial law was lifted.** This martial law, in effect for 38 years and 56 days, finally entered history. Newspaper bans and party bans were lifted; Taiwan society breathed free air again.
+**On July 15, 1987, martial law was lifted.** The martial law decree, which had been in effect for 38 years and 56 days, finally became history. With the lifting of press and party bans, Taiwanese society regained its sense of freedom.
 
-But the real challenge was institutional reform.
+But the real challenge lay in institutional reform.
 
-The biggest problem was the "ten-thousand-year legislature" — those central representatives elected in 1947 on the mainland had already held office for 40-plus years, yet still "represented" constituencies that no longer existed. This was the greatest obstacle to democratization.
+The biggest problem was the "Permanent Congress"—those central legislators elected on the mainland in 1947 who had been in office for over 40 years, still "representing" constituencies that no longer existed. This was the greatest obstacle to democratization.
 
-In 1991, Lee Teng-hui pushed the first constitutional amendment, letting these senior central representatives "retire with honors." The first-term central representatives finally all stepped down; the "ten-thousand-year legislature" became history.
+In 1991, Lee Teng-hui pushed for the first constitutional amendment to allow these veteran central legislators to "retire honorably." The first generation of central legislators finally all stepped down, making the "Permanent Congress" a thing of the past.
 
-A series of institutional reconstructions followed:
+This was followed by a series of institutional reconstructions:
 
-- **1991**: First amendment, retirement of senior central representatives
-- **1992**: Second amendment, establishing popular election of provincial governors and mayors
-- **1994**: Third amendment, establishing direct presidential election
-- **1997**: Fourth amendment, freezing the provincial level, adjusting central-local powers, and shortening the presidential term from six years to four years[^term]
-- **1999–2000**: Fifth and sixth amendments, abolishing the National Assembly (the fifth amendment had extended National Assembly delegates' terms, later declared unconstitutional by Constitutional Court Interpretation No. 499)
+- **1992**: The second amendment established the direct election of provincial and municipal leaders.
+- **1994**: The third amendment established the direct election of the President.
+- **1997**: The fourth amendment froze the Taiwan Provincial Government, adjusted central-local authority, and shortened the presidential term from six years to four[^term].
+- **1999–2000**: The fifth and sixth amendments abolished the National Assembly (the fifth amendment had extended the terms of National Assembly members, which was later declared unconstitutional by Judicial Yuan Interpretation No. 499).
 
-Every amendment was the result of political wrestling. Lee Teng-hui had to find balance points among KMT internal factions, with the DPP, and under pressure from all sectors of society.
+Every amendment was the result of political maneuvering. Lee Teng-hui had to find a balance between the KMT, the Democratic Progressive Party (DPP), and various social sectors.
 
-> **📊 Source**
-> According to Constitutional Court data, Taiwan's Constitution was amended 6 times during Lee Teng-hui's tenure, averaging one amendment every 2 years, demonstrating the intensive pace of constitutional engineering during the transition period.
+> **📊 Data Source**
+> According to Constitutional Court data, the Taiwan Constitution underwent six amendments during Lee Teng-hui's tenure, averaging one every two years, demonstrating the intensity of the constitutional engineering during the transition period.
 
-**On March 23, 1996, Taiwan held its first direct presidential election.** Lee Teng-hui won with 54% of the vote, becoming the Chinese-speaking world's first popularly elected president.
+**On March 23, 1996, Taiwan held its first direct presidential election.** Lee Teng-hui was elected with a high vote share of 54%, becoming the first democratically elected president in the Chinese-speaking world.
 
-The backdrop to this election was the 1995–1996 Taiwan Strait missile crisis.
+The backdrop of this election was the 1995–1996 Third Taiwan Strait Crisis.
 
 ## The Butterfly Effect of the Cornell Speech
 
-Back to that 1995 Cornell speech.
+Returning to that 1995 Cornell speech.
 
-In his speech, Lee Teng-hui for the first time put forward the concept of the "Republic of China on Taiwan," touching Beijing's red line. China immediately launched a series of military exercises, from July 1995 continuing to March 1996, firing missiles into waters near Taiwan, attempting to influence the presidential election.
+In his speech, Lee Teng-hui first proposed the concept of "the Republic of China in Taiwan," which touched Beijing's red line. China immediately launched a series of military exercises from July 1995 to March 1996, firing missiles near the coast of Taiwan in an attempt to influence the presidential election.
 
-**The crisis peak was the second round of exercises on March 8–15, 1996.** China conducted "joint combat readiness exercises" in waters near Taiwan, simulating an attack on Taiwan. The U.S. immediately dispatched two carrier battle groups through the Taiwan Strait, and the brink-of-war crisis finally eased.
+**The peak of the crisis was the second round of military exercises from March 8–15, 1996.** China conducted "joint combat readiness exercises" in waters near Taiwan, simulating an invasion. The United States subsequently dispatched two carrier battle groups through the Taiwan Strait, and a potential war in the Taiwan Strait was only averted at the last moment.
 
-But ironically, the missile crisis instead consolidated Taiwan's democracy. Facing external threat, the Taiwanese people united more strongly, and Lee Teng-hui's prestige peaked. In the March 23 presidential election, he defeated his opponents by a landslide, winning a historic 5.84 million votes.
+Paradoxically, the missile crisis actually consolidated Taiwan's democracy. Faced with an external threat, the people of Taiwan became more united, and Lee Teng-hui's prestige reached its peak. In the March 23 presidential election, he defeated his opponent by a wide margin, achieving a historic victory with 5.84 million votes.
 
-**One speech triggered a missile crisis, yet unexpectedly completed democratic consolidation.** This is the complexity of cross-Strait relations: conflict and reconciliation, threat and opportunity, often separated by a single line.
+**A single speech triggered a missile crisis, but unexpectedly completed the consolidation of democracy.** This is the complexity of Cross-Strait relations: conflict and reconciliation, threat and opportunity, often exist on a razor's edge.
 
-> **📝 Curator's note**
-> Many scholars view the 1995 Cornell speech as a watershed in cross-Strait relations. From that point on, cross-Strait relations moved from "one China, respective interpretations" toward more complex sovereignty disputes.
+> **📝 Curator's Note**
+> Many scholars view the 1995 Cornell speech as a watershed moment in Cross-Strait relations. Since then, relations have moved from "One China, different interpretations" toward more complex sovereignty disputes.
 
-## The Two-States Theory and Political Legacy
+## The Two-State Theory and Political Legacy
 
-In July 1999, during an interview with Deutsche Welle, Lee Teng-hui defined cross-Strait relations as "special state-to-state relations" — the famous "two-states theory."
+In July 1999, during an interview with Deutsche Welle, Lee Teng-hui defined Cross-Strait relations as a "special state-to-state relationship," which became the famous "Two-State Theory."
 
-This statement again triggered an uproar. Beijing fiercely condemned Lee Teng-hui as a "Taiwan independence separatist," and cross-Strait relations rapidly deteriorated. Even within the party, some criticized Lee Teng-hui for being "too radical."
+This statement once again caused a massive uproar. Beijing harshly criticized Lee as a "Taiwan independence element," and Cross-Strait relations deteriorated rapidly. Even within his own party, some criticized Lee for being "too radical."
 
-But from Lee Teng-hui's perspective, this was a factual description of reality. The two sides of the Taiwan Strait are indeed governed by two different governments, neither subordinate to the other — if this is not "state-to-state relations," what is?
+But from Lee's perspective, this was an honest description of reality. The two sides of the Taiwan Strait were indeed governed by two different governments that were not subordinate to one another; if that wasn't a "state-to-state relationship," what was?
 
-**In March 2000, Lee Teng-hui supported Lien Chan in the presidential election, but the KMT lost to Chen Shui-bian.** Twelve years in power finally ended.
+**In March 2000, Lee Teng-hui supported Lien Chan in the presidential election, but the KMT lost to Chen Shui-bian.** His 12 years of governance finally came to an end.
 
-On May 20 that year, Lee Teng-hui held an inauguration ceremony at the Presidential Office, formally handing over the seals to Chen Shui-bian. At that moment, Taiwan completed the Chinese-speaking world's first democratic party rotation of power.
+On May 20 of that same year, Lee held a handover ceremony at the Presidential Office, officially passing the seal to Chen Shui-bian. At that moment, Taiwan completed the first democratic party rotation in the Chinese-speaking world.
 
-## Contradictory Historical Evaluations
+## A Contradictory Historical Evaluation
 
-After Lee Teng-hui's passing, evaluations of him polarized:
+After Lee Teng-hui's passing, evaluations of him have been polarized:
 
-**In supporters' eyes**: Mr. Democracy, father of Taiwan's democracy, driver of the Quiet Revolution. U.S. Secretary of State Pompeo called him the "architect of Taiwan's transformation into a democratic beacon"; the White House praised his "adherence to term limits and stepping down as a model of democratic governance for the world."
+**Lee Teng-hui in the eyes of supporters**: Mr. Democracy, the Father of Taiwan's democracy, and the architect of the Quiet Revolution. U.S. Secretary of State Mike Pompeo called him "the architect of Taiwan's transformation into a beacon of democracy," and the White House praised him for "stepping down in accordance with term limits, serving as a model for democratic governance worldwide."
 
-**In critics' eyes**: Godfather of black-gold politics, Taiwan independence separatist, originator of the KMT's split. Hung Hsiu-chu criticized him for "moving from democracy into black-gold"; Chinese state media labeled him a "sinner of the nation."
+**Lee Teng-hui in the eyes of critics**: The Godfather of Black Gold, a Taiwan independence element, and the person responsible for splitting the KMT. Hung Hsiu-chu criticized him for "moving from democracy into black gold," while Chinese state media called him a "traitor to the nation."
 
-But perhaps the most balanced evaluation comes from Tsai Ing-wen: "Without Lee Teng-hui, there would be no Taiwan democracy today."
+But perhaps the most balanced evaluation came from Tsai Ing-wen: "Without Lee Teng-hui, there would be no Taiwan democracy as we know it today."
 
-**This evaluation pinpoints history's core question: transitional justice vs. political reality, idealism vs. pragmatism.** Lee Teng-hui chose the latter, bearing all the controversy, but the outcome was Taiwan's democratic system.
+**This evaluation points to the core historical question: transitional justice vs. political reality, idealism vs. pragmatism.** Lee chose the latter, at the cost of bearing all the controversy, but the result was Taiwan's democratic system.
 
-> **✦** "Born Japanese, yet not truly Japanese; after the war became Chinese, yet not truly Chinese. This is the Taiwanese tragedy, struggling and entangled between identities."
+> **✦** "Born Japanese, yet not truly Japanese; became Chinese after the war, yet not truly Chinese. This is the sorrow of Taiwanese people, struggling and entangled within identity."
 >
-> — Legislator Freddy Lim (Lin Ch'ang-tso) on Lee Teng-hui
+> —— Legislator Lin Chih-chang (林昶佐) on Lee Teng-hui
 
-## The Price and Meaning of Democracy
+## The Cost and Meaning of Democracy
 
-Lee Teng-hui's life is a microcosm of Taiwan's modern history: from colony to retrocession, from martial law to freedom, from authoritarianism to democracy. He was both a witness to history and a creator of history.
+Lee Teng-hui's life was a microcosm of modern Taiwanese history: from colonization to retrocession, from martial law to freedom, and from authoritarianism to democracy. He was both a witness to history and a creator of it.
 
-His achievements are undeniable: without a bloody coup, he completed the transition from an authoritarian system to democratic politics, establishing the Chinese-speaking world's first stable democratic system.
+His achievements are undeniable: completing the transition from an authoritarian system to democratic politics without a bloody coup, establishing the first stable democratic system in the Chinese-speaking world.
 
-His controversies are also real: compromising with black-gold politics to consolidate power, intensifying cross-Strait relations to counter China, splitting the KMT in the name of localization.
+His controversies are also real: compromising with "black gold" to consolidate power, intensifying Cross-Strait relations to confront China, and splitting the KMT for the sake of localization.
 
-**But history is never black and white.** Democratization is a complex political engineering project, requiring balance between ideals and reality. Lee Teng-hui made his choices, bore his responsibilities, and endured his criticisms.
+**But history is never black and white.** Democratization is a complex political project that requires finding a balance between ideals and reality. Lee Teng-hui made his choices, bore his responsibilities, and endured his criticisms.
 
-On July 30, 2020, Lee Teng-hui passed away in Taipei at age 97. At his farewell ceremony, Tsai Ing-wen said: "President Lee used his life to lay the democratic foundation for Taiwan."
+On July 30, 2020, Lee Teng-hui passed away in Taipei at the age of 97. At his farewell ceremony, Tsai Ing-wen said: "President Lee used his life to lay the democratic foundation for Taiwan."
 
-Seated below were political figures from all parties, and many ordinary citizens. In that moment, regardless of political stance, everyone was bidding farewell to an era: an era moving from authoritarianism to democracy, an era full of contradictions yet also full of hope.
+Sitting in the audience were politicians from various parties and many ordinary citizens. In that moment, regardless of political stance, everyone was saying goodbye to an era: an era moving from authoritarianism toward democracy, an era full of contradictions yet also full of hope.
 
-Lee Teng-hui is gone, but the democratic system he left behind remains. The presidential election every four years, each party rotation, every person's right to speak freely — these things that today seem taken for granted were once won with their lives by Lee Teng-hui's generation.
+Lee Teng-hui is gone, but the democratic system he left behind remains. The presidential elections every four years, every party rotation, and the right of every individual to speak freely—these things that seem taken for granted today were once fought for with the lives of Lee Teng-hui's generation.
 
-This is perhaps his most important political legacy: imperfect, but real; controversial, but enduring; full of human flaws, yet carrying democratic hope.
+Perhaps this is his most important political legacy: imperfect, but real; controversial, but enduring; full of human flaws, yet carrying the hope of democracy.
 
 ## References
 
-[^term]: [Central Election Commission — Summary of Past Presidential and Vice Presidential Elections](https://web.cec.gov.tw/central/article/19170) — The fourth constitutional amendment in 1997 shortened the presidential term from six years to four, applicable from the ninth-term president onward. Thanks to @kidmoon0087 for the correction (Issue #331).
+[^term]: [Central Election Commission - Summary of Presidential and Vice Presidential Elections](https://web.cec.gov.tw/central/article/19170) — The fourth constitutional amendment in 1997 shortened the presidential term from six years to four, applicable starting from the ninth presidency. Thanks to @kidmoon0087 for the correction (Issue #331).
 
-- [Lee Teng-hui passes away: Leader of the "Quiet Revolution," "Mr. Democracy" and "Pro-Japanese Traitor Who Humiliated the Nation"](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
-- [President Lee Teng-hui's 1995 Visit to Cornell University — Wikipedia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
-- [Lee Teng-hui, Taiwan's 'father of democracy', dies aged 97 — The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
-- [Japanese Childhood and Agricultural Economics — OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
-- [Quiet Revolution — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
-- [Taiwan Black-Gold Politics — Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+- [Lee Teng-hui passes away: The "Mr. Democracy" who led the "Quiet Revolution" and the pro-Japanese faction accused of "losing sovereignty"](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
+- [President Lee Teng-hui's 1995 trip to Cornell University - Wikipedia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
+- [Lee Teng-hui, Taiwan's 'father of democracy', dies aged 97 - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
+- [Japanese Childhood and Agricultural Economics - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
+- [Quiet Revolution - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
+- [Taiwan Black Gold Politics - Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)

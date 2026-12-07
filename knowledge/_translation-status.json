@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T17:11:35+08:00",
-    "zhCommitHead": "915a0b0da1",
+    "lastUpdated": "2026-12-07T17:24:34+08:00",
+    "zhCommitHead": "7da7fbf160",
     "totalZh": 1212,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1212,
-        "fresh": 1196,
+        "fresh": 1197,
         "stale": 9,
         "metadata_stale": 3,
-        "missing": 4,
+        "missing": 3,
         "orphan": 0
       },
       "id": {
@@ -64683,7 +64683,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Society/doublethink-lab.md",
+          "translatedFrom": "Society/台灣民主實驗室.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:6ceb4537a3a1b038",
+          "sourceBodyHash": "sha256:1552e5d243b14d6d",
+          "translatedAt": "2026-12-07T09:14:04.118842+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 54,
+          "bytes": 75001,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Society/doublethink-lab.md",
@@ -65923,8 +65936,8 @@
           "sourceContentHash": "sha256:d55f1999b7d617ed",
           "sourceBodyHash": "sha256:583eba1885d17bb8",
           "translatedAt": "2026-12-07T07:19:20.329246+00:00",
-          "translationLastCommit": "26b074c4",
-          "translationLastModified": "2026-11-21T23:59:43+08:00",
+          "translationLastCommit": "7da7fbf1",
+          "translationLastModified": "2026-12-07T17:11:35+08:00",
           "inferred": false,
           "footnoteDefs": 72,
           "bytes": 187132,
@@ -135982,8 +135995,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-07T12:53:23+08:00",
-          "translationLastCommit": "078b35c5",
-          "translationLastModified": "2026-12-06T17:20:10+08:00",
+          "translationLastCommit": "7da7fbf1",
+          "translationLastModified": "2026-12-07T17:11:35+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 29079,
