@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T22:05:14.465239Z",
+  "lastUpdated": "2026-12-07T22:42:03.579783Z",
   "schemaVersion": "1.1",
   "totals": {
     "count": 172,
@@ -67,7 +67,7 @@
       "url": "https://x.com/taiwandotmd/status/2128837766951878784",
       "highlight": "同 #179 Threads 版內文，X 四張圖（1、2、3、5，JPEG），/brand UTM s180",
       "views_7d": null,
-      "views_latest": 17469,
+      "views_latest": 17700,
       "engagements_7d": null,
       "rate_7d": null,
       "backfilled": true
@@ -83,10 +83,10 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DghxS9mIw2F",
       "highlight": "識別手冊整本改版公告：新標誌是一片花磚，演算法《萬花磚》「燒」出第一面牆《島嶼釉記》160 片；引吳哲宇 12-04 口述（阿嬤家的花磚、不同立場拼成牆、第一個概念型的版本）；配圖八張 2160×2880，最後一行 /brand UTM s179。草稿與圖在 reports/announcements/brand-v3-2026-12-04/",
       "views_7d": null,
-      "views_latest": 6010,
+      "views_latest": null,
       "engagements_7d": null,
       "rate_7d": null,
-      "backfilled": true
+      "backfilled": false
     },
     {
       "n": 178,
@@ -99,7 +99,7 @@
       "url": "https://x.com/taiwandotmd/status/2128011875770343745",
       "highlight": "同 Threads 版：嵌入式小卡上線公告，連 /embed/",
       "views_7d": null,
-      "views_latest": 6559,
+      "views_latest": 6585,
       "engagements_7d": null,
       "rate_7d": null,
       "backfilled": true
@@ -323,7 +323,7 @@
     {
       "week": "2026-W49",
       "published": 6,
-      "avgViews": 7939
+      "avgViews": 12142
     }
   ],
   "harvestStatus": [
@@ -1994,8 +1994,8 @@
       "publishDate": "2026-12-02",
       "daysSincePublish": 6,
       "withinHarvestWindow": true,
-      "harvestCount": 3,
-      "lastHarvest": "2026-12-07 06:41"
+      "harvestCount": 4,
+      "lastHarvest": "2026-12-08 06:41"
     },
     {
       "n": 178,
@@ -2004,8 +2004,8 @@
       "publishDate": "2026-12-02",
       "daysSincePublish": 6,
       "withinHarvestWindow": true,
-      "harvestCount": 2,
-      "lastHarvest": "2026-12-07 06:41"
+      "harvestCount": 3,
+      "lastHarvest": "2026-12-08 06:41"
     },
     {
       "n": 179,
@@ -2014,8 +2014,8 @@
       "publishDate": "2026-12-04",
       "daysSincePublish": 4,
       "withinHarvestWindow": true,
-      "harvestCount": 3,
-      "lastHarvest": "2026-12-07 06:41"
+      "harvestCount": 4,
+      "lastHarvest": "2026-12-08 06:41"
     },
     {
       "n": 180,
@@ -2024,8 +2024,8 @@
       "publishDate": "2026-12-04",
       "daysSincePublish": 4,
       "withinHarvestWindow": true,
-      "harvestCount": 2,
-      "lastHarvest": "2026-12-07 06:41"
+      "harvestCount": 3,
+      "lastHarvest": "2026-12-08 06:41"
     },
     {
       "n": 181,

@@ -356,3 +356,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-08 | 053909-twmd-routine-sync | 對賬零漂移：19 份 prompt 與 18 條 cron 全對、看門狗一致；launchd 第一批八條都缺權杖與冒煙測試，Desktop 照舊開著沒動 | 交接的閘門在 git 外，對賬只能量不能代做 | [→](memory/2026-12-08-053909-twmd-routine-sync.md) |
 | 2026-12-08 | 060120-twmd-embeddings-nightly | 重建 13 語 15,591 向量零失敗、verify PASS，`e370891331`；本機落後 0 無分岔；44.6 分鐘回到區間，越界兩夜是暫時的 | 事先定好的觸發條件讓文件不必來回改 | [→](memory/2026-12-08-060120-twmd-embeddings-nightly.md) |
 | 2026-12-08 | 060745-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期，Resend 紅燈熄；薪資中位數照主計總處原頁換成 2025 年 56.6 萬，資料台灣過期 9→8 | 被點名的那一行自己寫著下一期何時出 | [→](memory/2026-12-08-060745-twmd-data-refresh-am.md) |
+| 2026-12-08 | 064213-twmd-spore-harvest-am | Chrome 擴充沒連上、內建瀏覽器的 Threads 登出，四支孢子改用登出視角補數字，Threads 瀏覽只有約數故不寫；動態頁沒掃到；甦醒檔分頁讀完 | 看不到的範圍寫成看不到，不寫成沒有 | [→](memory/2026-12-08-064213-twmd-spore-harvest-am.md) |
