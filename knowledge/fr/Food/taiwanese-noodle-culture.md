@@ -1,17 +1,17 @@
 ---
-title: "La culture des nouilles à Taïwan : de la farine d'aide américaine au plat national, une épopée gastronomique sur sept décennies"
-description: "De l'ère des villages militaires post-guerre à la scène internationale, les nouilles taïwanaises ont écrit une épopée culinaire de l'immigration et du retour aux sources, en partant de la farine d'aide américaine pour fusionner les mémoires régionales avec l'innovation locale."
+title: 'La culture des nouilles à Taiwan'
+description: "En 1895, le pêcheur Hong Yu-tou vendait des bols de nouilles chaudes sous la lueur des lanternes en papier devant le temple Shuixian de Tainan ; la légende des « danzai noodles » de Du Xiao Yue a ainsi commencé. Après le retrait du gouvernement nationaliste à Taiwan en 1949, des chefs originaires du Sichuan stationnés à la base aérienne de Gangshan à Kaohsiung ont utilisé de la pâte de haricots épicée locale, du bœuf en conserve et de la farine provenant de l'aide américaine pour créer un « bœuf braisé à la sauce soja style Sichuan » qui ne vient pas du Sichuan ; en 1973, les nouilles instantanées Wei Lih aux haricots noirs ont inauguré l'ère des nouilles sèches instantanées à « séparation sec-humide ». De la mémoire de l'exil à l'identité insulaire, ces nouilles racontent comment une société d'immigrants a rebâti son foyer sur une nouvelle terre."
 date: 2026-03-24
 category: 'Food'
 tags:
   [
-    'nouilles',
-    'culture alimentaire',
-    'cuisine taïwanaise',
-    'plats des migrants',
-    'culture des villages militaires',
-    'nouilles au bœuf',
-    'danzai mian',
+    'Nouilles',
+    'Culture culinaire',
+    'Cuisine taïwanaise',
+    "Cuisine des provinciaux d'origine continentale",
+    'Culture des villages de dépendants militaires',
+    'Nouilles au bœuf',
+    'Nouilles danzai',
   ]
 subcategory: '主食與麵食'
 author: 'Taiwan.md'
@@ -19,17 +19,17 @@ featured: true
 lastVerified: 2026-03-24
 lastHumanReview: true
 image: '/article-images/food/tu-hsiao-yue-danzai-noodle-2015.webp'
-imageAlt: 'Danzai Mian du restaurant Do Xiaoyue'
+imageAlt: 'Nouilles danzai du restaurant Du Xiao Yue'
 imageCredit: 'Wpcpey / Wikimedia Commons'
 difficulty: 'intermediate'
 readingTime: 15
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Tan_Tsai_Noodle_of_Tu_Hsiao_Yue_2015.jpg'
 translatedFrom: 'Food/台灣麵食文化.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:bd2837ec0fbef900'
 sourceBodyHash: 'sha256:a96dfd18a42fc656'
-translatedAt: '2026-09-22T14:22:24+08:00'
+translatedAt: '2026-12-07T04:20:39.201504+00:00'
 ---
 
 # La culture des nouilles à Taïwan : une histoire de sept décennies, de la farine d'aide américaine au plat national

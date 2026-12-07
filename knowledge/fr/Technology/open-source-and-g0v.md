@@ -1,9 +1,9 @@
 ---
-title: 'Communautés open source et g0v'
-description: "En février 2020, alors que le monde entier se ruait sur les masques, un groupe de programmeurs taïwanais a mis en place en 72 heures un système permettant de consulter les stocks de masques dans 13 000 pharmacies. Sans ordre gouvernemental, sans budget, seulement une conviction : changer la société par le code. C'est g0v, le « gouvernement zéro », une étrange expérience de « fork du gouvernement »."
+title: 'Communauté open source et g0v'
+description: "Le 6 février 2020, le gouvernement a annoncé l'ouverture des données de stock de masques de 13 000 pharmacies contractées à travers Taïwan. Deux jours plus tard, la première carte des masques a été mise en ligne, et le lendemain de sa mise en ligne, les versions dépassaient déjà la centaine. L'histoire commence en octobre 2012, lorsque Kao Chia-liang, en regardant la vidéo promotionnelle produite par le gouvernement pour plus de 40 millions de NT$, s'est mis de plus en plus en colère, et a remplacé le « o » de gov.tw par un « 0 ». Sans patron, sans budget, sans bureau, g0v a réalisé la visualisation d'un budget de plus de 500 pages jusqu'à la diffusion en direct ininterrompue pendant 24 jours du mouvement étudiant du 18 mars. La conclusion de cette expérience est la suivante : forker le gouvernement n'est pas le renverser, mais prouver qu'il existe de meilleures possibilités."
 date: 2026-03-23
 category: 'Technology'
-tags: ['Technologie', 'communautés open source', 'g0v', 'civic tech']
+tags: ['Technologie', 'Communauté open source', 'g0v', 'Technologie civique']
 subcategory: '開源社群'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/開源社群與g0v.md'
-sourceCommitSha: 'ab9964d668'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:49bc798dac7c0848'
 sourceBodyHash: 'sha256:3eab141a44932c8b'
-translatedAt: '2026-11-24T11:37:46+08:00'
+translatedAt: '2026-12-07T04:09:52.102882+00:00'
 ---
 
 # Communautés open source et g0v

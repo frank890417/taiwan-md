@@ -1,12 +1,12 @@
 ---
-title: 'Côte de Baxian (八仙) : du parc aquatique du nord de Taïwan à un été qui disparaît'
-description: "À l'été 1989, le parc Baxian (八仙) ouvre sur la côte de Bali (八里), offrant au nord de Taïwan son premier grand parc aquatique avec toboggans, rivière lente et piscine d'eau de mer ; il s'agrandit ensuite de sources thermales Datang (大唐) et d'hôtels pour devenir une station quatre saisons, mais un accident lors d'une fête en 2015 entraîne sa fermeture définitive, le démantèlement des installations et le déclin du quartier commerçant, ne laissant derrière lui qu'un été en voie d'effacement."
+title: "Côte de Baxian : d'un parc aquatique du nord de Taïwan à un été en voie de disparition"
+description: "Avec un investissement foncier et matériel initial de plus de NT$2,6 milliards, son prix d'entrée de plus de NT$300 était le plus élevé de Taïwan à l'époque. Inauguré le 8 juillet 1989 dans le district de Bali à New Taipei City, le parc de Baxian est rapidement devenu la destination privilégiée pour échapper à la chaleur près de Taipei. Le complexe disposait initialement de cinq toboggans aquatiques et d'une rivière lente de 730 mètres, avant d'ajouter vers 2007 les sources thermales Datang et le complexe Shibowenlü, dans l'espoir de transformer ce lieu de baignade estival en une station de villégiature utilisable en toute saison. Depuis l'accident lors d'une fête colorée le 27 juin 2015, le parc est fermé ; la plupart des toboggans ont été démontés, les magasins de maillots de bain environnants ont tous fermé leurs portes, et les entrepôts sont encore remplis de bouées invendues."
 date: 2026-12-02
 category: 'Lifestyle'
 tags:
   [
     'Côte de Baxian',
-    'Parc Baxian',
+    'Parc de Baxian',
     'Parc à thème',
     'Parc aquatique',
     'Sources thermales Datang',
@@ -23,10 +23,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/八仙海岸.md'
-sourceCommitSha: '2f70fdfc99'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:cfb51b6fe4e19819'
 sourceBodyHash: 'sha256:2b13237e3bf933e6'
-translatedAt: '2026-12-03T20:05:14+08:00'
+translatedAt: '2026-12-07T04:11:40.464215+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Le 8 juillet 1989, le parc Baxian (八仙) ouvre à Bali (八里), New Taipei, premier grand parc aquatique du nord de Taïwan.[^9] À l'ouverture, il compte cinq toboggans, une rivière lente de 730 m et une piscine d'eau de mer de 5 000 places. En 2001, il devient « Côte de Baxian », vers 2007 s'ajoutent les sources thermales Datang (大唐) et l'hôtel Shipu (詩泊), dans l'espoir de transformer un lieu estival en station quatre saisons. Le 27 juin 2015, une fête colorée louant le site provoque un accident ; le parc ferme dès lors, et en 2025, la piscine de l'accident a disparu, la plupart des toboggans ont été démolis.

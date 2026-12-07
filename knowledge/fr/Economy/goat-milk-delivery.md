@@ -1,17 +1,17 @@
 ---
-title: 'Taïwan : Du panier de lait frais du matin à la certification GGM, le chemin du lait de chèvre pur'
-description: "En 1979, Li Mingxing a planté la graine de l'industrie du lait de chèvre à Guanyue. Du panier de distribution matinal dans le brouillard à l'aube, jusqu'à la marque Jiannan qui détient 70 % de parts de marché, ce lait de chèvre porte la mémoire collective de l'enfance des Taïwanais. Récemment, grâce aux « patrouilles communautaires » de l'« assistant chèvre » sur les réseaux sociaux, cette industrie d'abonnement traditionnelle refait surface sur Threads, révélant la tension unique entre agriculture traditionnelle et contexte numérique, tout en reflétant la pression réelle de la transformation industrielle face au déclin de la natalité."
+title: 'Lait de chèvre à Taïwan : du coffret de livraison matinal au parcours du lait de chèvre pur certifié GGM'
+description: "À cinq heures du matin, le livreur déposant les bouteilles en verre dans le coffret vert devant la porte fait partie des souvenirs d'enfance de nombreux Taïwanais. Cette aventure a débuté en 1979 avec les 6 chèvres de Li Ming-hsing à Guanmiao, Tainan : en 1985, 108 éleveurs ont fondé la coopérative de commercialisation du lait de chèvre de Jianan ; en 1998, l'élaboration de la méthode d'électrophorèse sur gel a permis de prévenir le mélange avec du lait de vache, favorisant ainsi la création du label GGM. Face à la baisse de la natalité et à la concurrence de la poudre de lait de chèvre importée, la production totale n'était plus que de 10 283 tonnes en 2024. Pourtant, ce système d'« abonnement quotidien », bien antérieur aux plateformes de streaming, connaît un regain de popularité en 2025 grâce à l'interaction humoristique des « rédacteurs de chèvres » sur Threads."
 date: 2026-07-30
 category: 'Economy'
 tags:
   [
     'Agriculture',
     'Lait de chèvre',
-    'Lait de chèvre Jiannan',
+    'Lait de chèvre de Jianan',
     'Label GGM',
     'Lait de chèvre',
     'Coopérative',
-    "Mémoire de l'enfance",
+    "Souvenirs d'enfance",
   ]
 subcategory: '農業經濟'
 author: 'Taiwan.md Contributors'
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為傳統農業轉型應優先談補貼與政策，而非社群行銷敘事的讀者；質疑「情懷行銷」掩蓋產業結構性衰退的評論者。'
 curation: 'incubating'
 translatedFrom: 'Economy/羊奶.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d3d8b87838fde0c1'
 sourceBodyHash: 'sha256:3f673eef58308631'
-translatedAt: '2026-08-09T10:51:40+08:00'
+translatedAt: '2026-12-07T04:03:03.305462+00:00'
 ---
 
 # Taïwan : Du panier de lait frais du matin à la certification GGM, le chemin du lait de chèvre pur

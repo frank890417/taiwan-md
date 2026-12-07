@@ -1,18 +1,18 @@
 ---
-title: 'La montagne de Lo-di : un volcan boueux côtier de 53 mètres, un monde lunaire laissé par la zone militaire interdite'
-description: "La montagne de Lo-di à Mida, Kaohsiung, présente une combinaison unique de terrain argileux, de deux petites évents de boue et de vestiges de guerre, offrant une randonnée d'environ 2 kilomètres où l'on observe comment le paysage côtier a été préservé sous contrôle militaire."
+title: "Luo Di Shan : un volcan de boue côtier de 53 mètres de haut, un monde lunaire issu d'une zone militaire interdite"
+description: "Deux évents de boue d'environ 3 à 5 cm de diamètre sont cachés sur la montagne de Luo Di Shan, qui culmine à environ 53 mètres dans le district de Mito à Kaohsiung. Dès 1742, l'ouvrage historique des annales de la préfecture de Taiwan mentionnait déjà le nom d'Ao Di Shan. Depuis l'époque coloniale japonaise, ce site a été planifié comme zone de contrôle militaire. Ce n'est qu'après le retrait des troupes en 2006 et la gestion par le bureau du district de Mito que le lieu est progressivement devenu un parc naturel. Aujourd'hui, en parcourant la boucle de sentier d'environ 2 kilomètres, on découvre la coexistence entre les terres dégradées de mudstone grisâtre et les vestiges militaires tels que bunkers, tranchées et postes de garde. Le bunker situé au point culminant sert désormais de belvédère : si les frontières militaires ont disparu, le temps géologique, lui, demeure."
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'Géographie',
-    'Nature',
-    'Volcan boueux',
-    'Terrain difficile',
+    'géographie',
+    'nature',
+    'volcan de boue',
+    'terrain accidenté',
     'Kaohsiung',
-    'Mida',
-    'Randonnée',
-    'Vestiges militaires',
+    'district de Mito',
+    'sentier',
+    'vestiges militaires',
   ]
 subcategory: '地標'
 author: 'idlccp02'
@@ -22,10 +22,10 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Geography/漯底山.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:833f85e006d23e04'
-sourceBodyHash: 'sha256:fa90458e0d20dada'
-translatedAt: '2026-09-20T00:52:39+08:00'
+sourceCommitSha: 'fbc4a394b2'
+sourceContentHash: 'sha256:c66eb20f2787d26d'
+sourceBodyHash: 'sha256:72685fe6bdfef347'
+translatedAt: '2026-12-07T03:54:39.081338+00:00'
 ---
 
 # La montagne de Lo-di : un volcan boueux côtier de 53 mètres, un monde lunaire laissé par la zone militaire interdite
@@ -75,27 +75,27 @@ Le « Conte d'origine de Lo-di » du Musée historique de Kaohsiung, rédigé pa
 
 Cette légende ne peut pas remplacer l'explication géologique du volcan boueux, mais elle conserve une autre forme de savoir local : comment les adultes répondaient aux enfants qui demandaient « pourquoi y a-t-il une petite montagne au bord de la mer », en utilisant des montagnes, des dieux et des noms de lieux familiers. L'encyclopédie géologique parle de fluides sous haute pression et de sédimentation boueuse ; la légende parle de divinités montagnardes et de Lei Gong. En plaçant ces deux récits ensemble, Lo-di n'est pas seulement un relief mesuré, mais aussi une scène de vie observée, questionnée et racontée par les résidents locaux.[^4] [^10]
 
-## Une promenade pour lire trois échelles
+## Une boucle, trois échelles de lecture
 
-Le sentier principal en circuit à Lo-di fait environ 2 kilomètres, avec une altitude variant entre 23 et 53 mètres, un dénivelé d'environ 30 mètres, et une marche d'environ 1 heure. Le sol comprend des pavés, des marches de passerelle en bois et du bitume ; le périmètre nord et le sud-ouest ont des sentiers de terre, et certaines sections sont équipées de cordes de sécurité. Ces informations proviennent des registres de randonnée, mais l'état réel peut changer en raison de travaux, de la saison des pluies ou de l'entretien.[^6]
+La principale boucle de Lo-di mesure environ 2 km, avec une altitude comprise entre 23 et 53 mètres et un dénivelé d'environ 30 mètres ; le parcours se parcourt en environ 1 heure à pied. Le revêtement comprend des pavés, des escaliers sur passerelles en bois et de l'asphalte. Sur la boucle extérieure au nord et du côté sud-ouest, il existe d'autres sentiers de terre, certains segments étant équipés de cordes d'appui. Ces données proviennent de registres de randonnée ; l'état réel des sentiers peut varier en fonction des travaux, de la saison des pluies ou de la maintenance. [^6]
 
-| Échelle d'observation | Contenu identifiable sur le parcours                                                      | Référence  |
-| --------------------- | ----------------------------------------------------------------------------------------- | ---------- |
-| Topographie           | Terrain difficile argileux, ravines, volcan boueux et les deux petits évents de boue      | [^1] [^3]  |
-| Militaire             | Casemates, tranchées, fossés, postes d'observation et plateformes d'observation           | [^7] [^8]  |
-| Local                 | Ancien nom Aodi Shan, couches culturelles Tsian Song, Mida Port et établissements côtiers | [^5] [^10] |
+| Échelle de lecture | Éléments identifiables en cours de route                                                     | Sources correspondantes |
+| ------------------ | -------------------------------------------------------------------------------------------- | ----------------------- |
+| Topographique      | Badlands de mudstone, ravines, volcans boueux et deux petites cheminées de boue              | [^1] [^3]               |
+| Militaire          | Bunker, tranchées, fossés, postes de garde et belvédère sur point haut                       | [^7] [^8]               |
+| Locale             | Ancien nom d'Aodi Shan, couche culturelle Tsian Song, port de Milo et établissements côtiers | [^5] [^10]              |
 
-Le moment le plus propice à ralentir est celui où l'on passe de la verdure au terrain argileux nu. Le tronçon précédent peut avoir de l'ombre et de la végétation indigène, mais le virage suivant présente soudainement des ravines gris clair. Le site web du tourisme de Kaohsiung et les données municipales mentionnent que le parc possède simultanément un terrain difficile argileux, une végétation indigène, une vue côtière et des installations militaires ; cette alternance « vert — gris clair — camouflage » est le rythme visuel le plus distinctif de Lo-di.[^2] [^7] [^8]
+Le moment qui mérite le plus de ralentir le pas est celui où l'on passe de l'ombre des arbres aux zones de mudstone à nu. Si la première partie du chemin offre ombre et flore indigène, le tournant suivant révèle soudainement des ravines gris-blanc. Les données du site web du tourisme de Kaohsiung et de la municipalité de Kaohsiung mentionnent que le parc combine badlands de mudstone, flore indigène, vues côtières et installations militaires ; cette alternance « vert — gris-blanc — camouflage » constitue le rythme visuel le plus distinctif de Lo-di. [^2] [^7] [^8]
 
-Les casemates du point culminant sont devenues des plateformes d'observation. Les documents officiels indiquent que depuis les hauteurs, on peut apercevoir le quartier de Mida, Gangshan, Nanliao, Yong'an et la zone de Xingda Port par beau temps, avec une vue sur le détroit de Taïwan. Ce qui servait autrefois à l'observation militaire est maintenant utilisé par les visiteurs pour admirer la côte et le coucher du soleil ; la fonction a changé, mais la mémoire laissée par le lieu n'a pas disparu.[^2] [^7]
+Le bunker situé sur le point haut est devenu un belvédère. Les documents officiels indiquent que depuis les hauteurs, on peut contempler les quartiers de Mito, les zones de Da et Xiao Gangshan, Nanliao, Yong'an et la région du port de Xingda ; par beau temps, il est également possible d'apercevoir le détroit de Taïwan. Autrefois, cette hauteur servait à l'observation militaire ; aujourd'hui, elle permet aux visiteurs d'admirer la côte et le coucher du soleil. La fonction a changé, mais la mémoire liée à cet emplacement demeure. [^2] [^7]
 
-Le nord du parc abritait autrefois un fossé, et une passerelle panoramique en escalier y a été ajoutée pour permettre au sentier de franchir les différences d'altitude. La passerelle est une installation, mais elle rappelle aussi aux visiteurs que le parcours n'est pas une surface nivelée, mais qu'il suit le relief original.[^6] [^7]
+Un ravin existait initialement sur le côté nord du parc, où un pont suspendu paysager avec escaliers a été ajouté par la suite pour permettre au sentier de franchir le dénivelé. Le pont est une installation technique, mais il rappelle aussi aux visiteurs que ce parcours n'a pas été conçu en nivelant la colline pour en faire une route plate, mais en s'adaptant à la topographie d'origine. [^6] [^7]
 
-> **📝 Note du curateur**
-> Ce qui mérite le plus d'attention sur la plateforme d'observation, ce n'est pas seulement « jusqu'où on peut voir », mais comment elle a inversé le pouvoir de l'observation : le même point haut servait autrefois à la défense, et invite maintenant les gens ordinaires à monter pour regarder la mer.
+> **📝 Note du commissaire**
+> Ce qui est le plus remarquable au belvédère, ce n'est pas seulement « jusqu'où l'on peut voir », c'est la manière dont il a inversé le pouvoir de regard : ce même point élevé, autrefois utilisé pour la défense, invite désormais le grand public à s'y tenir pour contempler la mer.
 
-_Lecture complémentaire : [Paysage argileux du parc naturel de Lo-di](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG)_
-_Photo : Image de la municipalité de Kaohsiung, Paysage argileux de Lo-di.[^9]_
+_Pour aller plus loin : [Paysages de mudstone du parc naturel de Lo-di](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG)_
+_Photo : Image de la municipalité de Kaohsiung, paysages de mudstone de Lo-di. _ [^9]
 
 ## Le parcours local : montagne, mer et culture
 
@@ -123,28 +123,28 @@ En descendant de la plateforme d'observation, le vent marin souffle toujours du 
 
 ## Références
 
-[^1]: [Autorité du quartier de Mida, Kaohsiung : Parc naturel de Lo-di](https://mituo.kcg.gov.tw/cp.aspx?n=4FA80C03A5F771A1) — Étendue du terrain, altitude, caractéristiques argileuses, évents de boue et histoire du parc.
+[^1]: [Bureau du district de Mi-tuo, ville de Kaohsiung : Parc naturel de Lodi Mountain](https://mituo.kcg.gov.tw/cp.aspx?n=4FA80C03A5F771A1) — Étendue topographique, altitude, caractéristiques des mudstones, évents de boue et historique du parc.
 
-[^2]: [Site web du tourisme de Kaohsiung : Parc naturel de Lo-di](https://khh.travel/zh-tw/attractions/detail/137/) — Paysage, installations, adresse, heures d'ouverture et informations sur la vue.
+[^2]: [Site de tourisme de Kaohsiung : Parc naturel de Lodi Mountain](https://khh.travel/zh-tw/attractions/detail/137/) — Paysages, installations, adresse, horaires d'ouverture et informations sur les points de vue.
 
-[^3]: [Réseau de conservation des paysages de Taïwan : Volcan boueux de Lo-di](https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?id=kVsq7hIIvoI=&Sn=48) — Données d'enregistrement du paysage, coordonnées, géologie argileuse et menaces de conservation militaire.
+[^3]: [Réseau de conservation des paysages de Taïwan : Volcan de boue de Lodi Mountain](https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?id=kVsq7hIIvoI=&Sn=48) — Données d'enregistrement du paysage, coordonnées, géologie des mudstones, historique de la zone sous contrôle militaire et menaces pour la conservation.
 
-[^4]: [Centre de recherche géologique et minière du Ministère de l'économie : Encyclopédie géologique « Volcan boueux »](https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite/ct?xItem=143331&ctNode=1233&mp=105) — Conditions de formation des volcans boueux terrestres, mécanismes fluides et boueux.
+[^4]: [Centre de recherche géologique et de gestion minière du ministère de l'Économie : Encyclopédie géologique 〈Volcan de boue〉](https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite/ct?xItem=143331&ctNode=1233&mp=105) — Conditions de formation des volcans de boue terrestres, mécanismes des fluides et de la boue.
 
-[^5]: [Autorité du quartier de Mida, Kaohsiung : Chronique de Mida](https://mituo.kcg.gov.tw/cp.aspx?n=7A70AD4D8EDD3C97) — Enregistrement historique d'Aodi Shan, couches culturelles Tsian Song et histoire locale.
+[^5]: [Bureau du district de Mi-tuo, ville de Kaohsiung : Les grandes chroniques de Mi-tuo](https://mituo.kcg.gov.tw/cp.aspx?n=7A70AD4D8EDD3C97) — Registres documentaires de Lodi Mountain, couche culturelle de Tsatsong et histoire locale.
 
-[^6]: [Notes de randonnée : Sentier du parc naturel de Lo-di](https://hiking.biji.co/index.php?q=trail&act=detail&id=390) — Longueur du parcours, dénivelé, type de sentier, temps, rapports d'état et informations de transport.
+[^6]: [Notes de randonnée : Sentiers du parc naturel de Lodi Mountain](https://hiking.biji.co/index.php?q=trail&act=detail&id=390) — Longueur du parcours, dénivelé, type de sentier, durée, rapports sur l'état des chemins et informations de transport.
 
-[^7]: [Bureau des nouvelles de la municipalité de Kaohsiung : Mida Lo-di](https://kcginfo.kcg.gov.tw/Publish_Content.aspx?n=A22859B204186560&sms=6A6B57F5FE966020&s=9B156BE7E35FB9F5&chapt=7199&sort=1) — Histoire du contrôle militaire, position géographique, passerelle, paysage et rappels pour les visiteurs.
+[^7]: [Bureau d'information de la municipalité de Kaohsiung : Mi-tuo Lodi Mountain](https://kcginfo.kcg.gov.tw/Publish_Content.aspx?n=A22859B204186560&sms=6A6B57F5FE966020&s=9B156BE7E35FB9F5&chapt=7199&sort=1) — Historique du contrôle militaire, emplacement géographique, pont suspendu, paysages et conseils de visite.
 
-[^8]: [Kaohsiung City: Se promener dans les collines environnantes - Loisirs d'une demi-journée (Mida Lo-di)](https://takao.kcg.gov.tw/article/2032) — Vestiges militaires, échelle du paysage, passerelle et informations de transport.
+[^8]: [Municipalité de Kaohsiung : Promenade en colline ・ Demi-journée de détente 〈Mi-tuo Lodi Mountain〉](https://takao.kcg.gov.tw/article/2032) — Vestiges militaires, échelle du paysage, pont suspendu et informations de transport.
 
-[^9]: [Image municipale de Kaohsiung : Terrain difficile argileux de Lo-di](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG) — Lien direct vers l'image fournie par la municipalité de Kaohsiung.
+[^9]: [Images de la municipalité de Kaohsiung : Terrains accidentés de mudstone de Lodi Mountain](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG) — Lien direct vers les images de la municipalité de Kaohsiung fournies par l'utilisateur.
 
-[^10]: [Musée historique de Kaohsiung : Conte d'origine de Lo-di](https://crh.khm.gov.tw/khstory/storyDetail.aspx?ID=247) — Légende locale rédigée par Chang Zhe-nan et données contextuelles sur Lo-di.
+[^10]: [Musée d'histoire de la ville de Kaohsiung : Légendes sur l'origine de Lodi Mountain](https://crh.khm.gov.tw/khstory/storyDetail.aspx?ID=247) — Légendes locales rédigées par Chang Zhe-nan et données contextuelles sur Lodi Mountain.
 
-[^11]: [Wikimedia Commons : Roches de Lo-di.jpeg](https://upload.wikimedia.org/wikipedia/commons/4/47/%E6%BC%AF%E5%BA95%E5%B1%B1%E5%B2%A9%E7%9F%B3.jpeg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) — Lien direct vers l'image fournie par Wikimedia.
+[^11]: [Wikimedia Commons : Roches de Lodi Mountain.jpeg](https://upload.wikimedia.org/wikipedia/commons/4/47/%E6%BC%AF%E5%BA95%E5%B1%B1%E5%B2%A9%E7%9F%B3.jpeg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) — Lien direct vers l'image Wikimedia fournie par l'utilisateur.
 
-[^12]: [Centre d'information environnementale : Dispute locale pour inclure Lo-di dans le parc national de Shou Shan](https://e-info.org.tw/node/80384) — Discussion politique et contexte de conservation en 2012 concernant l'inclusion dans le parc national.
+[^12]: [Centre d'information environnementale : Intégration locale de Lodi Mountain au parc national de Shoushan](https://e-info.org.tw/node/80384) — Discussions politiques et contexte de conservation concernant la demande locale de 2012 pour inclure le site dans un parc national.
 
-[^13]: [Go Reading DOC du Ministère de l'Éducation : Planification d'un itinéraire dans le quartier de Mida, Kaohsiung](https://itaiwan.moe.gov.tw/docitravel/map_info.php?area=s&docid=319&id=67) — Itinéraire reliant Lo-di, les sites culturels Tsian Song, la galerie lumineuse côtière de Nanliao et les industries traditionnelles locales.
+[^13]: [Ministère de l'Éducation DOC : Planification d'itinéraire dans le district de Mi-tuo, ville de Kaohsiung](https://itaiwan.moe.gov.tw/docitravel/map_info.php?area=s&docid=319&id=67) — Itinéraire reliant Lodi Mountain, le site culturel de Tsatsong, la galerie côtière de Nanliao et les industries traditionnelles locales.

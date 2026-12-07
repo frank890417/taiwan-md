@@ -1,16 +1,16 @@
 ---
-title: 'Les cinq grandes formations géomorphologiques de Taïwan et sa structure géographique : des chaînes de montagnes aux plaines, le visage insulaire'
-description: 'Explorez la structure géographique unique de Taïwan, de la Chaîne centrale aux plaines occidentales, et découvrez la diversité géomorphologique de cette île.'
+title: 'Les cinq grands reliefs et la structure géographique de Taïwan : des montagnes aux plaines, le visage insulaire'
+description: "Du niveau de la mer au sommet du mont Yu (3 952 m), la distance horizontale est inférieure à 150 km ; sur cette distance, Taïwan traverse quatre zones écologiques : tropicale, subtropicale, tempérée et boréale. Sur une île de 36 000 km², les montagnes occupent 29 %, les collines et plateaux 40 %, les plaines utilisables moins d'un tiers, pourtant elles nourrissent plus de 23 millions d'habitants. Les cinq grandes chaînes de montagnes — Centrale, Xueshan, Yushan, Alishan et Côtière — s'étirent du nord au sud ; la structure asymétrique « montagnes à l'est, plaines à l'ouest » fait que plus de 90 % de la population vit dans la moitié occidentale. Une telle géographie est à la fois une contrainte pour le développement de Taïwan et la source de son originalité."
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
-    'géographie',
-    'géomorphologie',
-    'chaînes de montagnes',
-    'plaines',
+    'Géographie',
+    'Relief',
+    'Chaîne de montagnes',
+    'Plaine',
     'Taïwan',
-    'géographie physique',
+    'Géographie physique',
   ]
 subcategory: '地形與地質'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣五大地形與地理結構.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:51364b574313e11f'
 sourceBodyHash: 'sha256:aa95a7b2cb0e4dcb'
-translatedAt: '2026-09-21T00:58:28+08:00'
+translatedAt: '2026-12-07T04:08:04.282990+00:00'
 ---
 
 # Les cinq grandes formations géomorphologiques de Taïwan et sa structure géographique : des chaînes de montagnes aux plaines, le visage insulaire

@@ -1,17 +1,17 @@
 ---
 title: 'Culture folklorique de Penghu'
-description: "Chaque année, le quinzième jour du premier mois lunaire, plus de deux cents temples de Penghu jettent simultanément les blocs de divination, et quarante-sept mille catties de tortues de riz s'empilent sur les tables d'offrande — cet archipel battu par la mousson du nord-est depuis quatre cents ans utilise le rituel du *ki-ku* pour faire revenir ceux qui sont partis en mer, les enclos de pierre pour piéger les poissons à marée basse, et les chants *po-kua* en duo pour chanter la solitude de tout un hiver."
+description: "La nuit de la Fête des Lanternes 2025, devant le temple Longmen Guanyin de Huxi, à Penghu, était exposée une tortue de riz de 47 000 jin ; la personne qui a obtenu huit fois le signe sacré l'a emportée, et devra en restituer 48 500 jin l'année prochaine. En taïwanais, « tortue » (ku) est homophone de « retour » (kui) ; dès 1767, le magistrat adjoint Hu Jianwei a consigné la coutume de demander la tortue dans les « Mémoires sur Penghu ». Sur ces îles où la mousson du nord-est souffle d'octobre à mars de l'année suivante, les gens jettent les blocs de divination pour demander la tortue, construisent des enclos de pierre pour piéger les poissons à marée basse, et quand l'hiver les empêche de sortir en mer, ils chantent des chants d'improvisation en alternance. Depuis plus de deux cent cinquante ans, ce que l'on demande aux divinités en s'agenouillant devant le temple, c'est toujours la même chose : que ceux qui sont partis en mer reviennent."
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
     'Penghu',
     'Fête des Lanternes',
-    'ki-ku',
-    'culture insulaire',
-    'temples',
-    'folklore',
-    'enclos de pierre',
+    'Quête de la tortue',
+    'Culture insulaire',
+    'Temples',
+    'Folklore',
+    'Enclos de pierre',
     'Mazu',
   ]
 subcategory: '離島文化'
@@ -22,10 +22,10 @@ lastHumanReview: true
 readingTime: 12
 imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡片圖暫缺，待補圖'
 translatedFrom: 'Culture/澎湖民俗文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:e71b837d32f8708d'
 sourceBodyHash: 'sha256:9b0e9ffb81c95f4e'
-translatedAt: '2026-09-08T15:54:42+08:00'
+translatedAt: '2026-12-07T04:16:16.830157+00:00'
 ---
 
 # Culture folklorique de Penghu
