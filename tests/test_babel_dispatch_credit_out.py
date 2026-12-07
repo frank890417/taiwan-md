@@ -62,5 +62,10 @@ def test_markers_match_openrouter_402_body():
     other = ('HTTP 402 on key=default: {"error":{"message":"This request requires more credits, '
              'or fewer max_tokens. You requested up to 8000 tokens, but can only afford 7701."}}')
     assert any(m in other for m in MODULE.CREDIT_OUT_MARKERS)
+    # 2026-12-07：Tier 6 直連 Anthropic，額度用完是 HTTP 400（不是 402）
+    anthropic = ('anthropic: became unavailable → HTTP 400 credit balance is too low (Console API 額度用完): '
+                 '{"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is '
+                 'too low to access the Anthropic API."}}')
+    assert any(m in anthropic for m in MODULE.CREDIT_OUT_MARKERS)
     # 429 限流不是餘額用盡，不能讓付費層被誤停
     assert not any(m in "HTTP 429 on key=acc2: rate limited" for m in MODULE.CREDIT_OUT_MARKERS)

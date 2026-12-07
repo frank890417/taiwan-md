@@ -3,9 +3,9 @@ title: 'SQUEEZE-MODELS-MAX-PIPELINE'
 description: '多語 batch sync 主流程 — priority schema P0/P1/P2/P2.5/P3 + Tier 0a Sonnet diff-patch + 4-tier cascade + Z0-Z6 stage spine + §義務鐵律推 100% + v4.4 對齊 translate.py v4.3（owl-alpha 移出 default / preflight 冷凍 / audit-quality.py 已存在）'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v4.15'
-last_updated: 2026-10-16
-last_session: '2026-09-27-031342-twmd-distill-weekly（§Tier 0b bump 必同步 passthrough）'
+current_version: 'v4.16'
+last_updated: 2026-12-07
+last_session: '2026-12-07 Claude Code session（Tier 6 改直連 Anthropic Haiku 5.5，花 Ultra 方案每月 API 額度）'
 production_signal: 'scripts/tools/lang-sync/translate.py §DEFAULT_CASCADE_ID docstring（本檔 cascade 描述必須鏡射它；audit 時 diff 這兩處，REFLEXES #56 rule (a)）'
 sister_docs:
   - 'TRANSLATION-PIPELINE.md'
@@ -23,6 +23,13 @@ upstream_canonical:
 # 榨模型MAX — 多語 batch sync 主流程 v4.13
 
 > **第一性原理**：用所有手邊免費 model 同時平行打、refusal 當作 first-class 結果記錄、最終跨批次統合補空缺，把單一 model 的天花板（rate limit / content policy / quality）拆成許多小天花板加起來逼近 100%。Tier 4 Local LLM 永不漏接 sovereignty-sensitive topics。
+>
+> v4.16（2026-12-07，哲宇「用 1+2」）：**Tier 6 改直連 Anthropic、模型換 Haiku 5.5**（`anthropic:claude-haiku-5-5`）——
+> 花的是 Ultra 方案每月 US$200 的 Console API 額度（當期沒用完就過期），不再花 OpenRouter 儲值；
+> 單價是 Haiku 4.5 的十分之一。`backends/anthropic.py` 送 effort=low、只收 text block（5.5 預設開 thinking）、
+> max_tokens 8192→32000、下限 1024；額度用完是 HTTP 400「credit balance is too low」（不是 402），
+> 已加進 dispatcher 的 `CREDIT_OUT_MARKERS` 與容量失敗字樣——不加會記成文章的難篇帳、付費層每輪重撞。
+> 每夜上限與資格限制不變。
 >
 > v4.14（2026-09-27 twmd-distill-weekly）：§Tier 0b 補「bump 必同步 passthrough 欄位」一段（LESSONS `metadata-stale-bump-assumes-frontmatter-unchanged` → REFLEXES #38）。
 >
@@ -576,10 +583,10 @@ Action: purged 19 + ship → status.py 確認 fresh count 反映正確真實基�
 
 ### Tier 6/7 — 付費 restricted delegation（OBSERVER-QUEUE #18，2026-09-05 拍板；不在 default cascade）
 
-| Model                                            | 速度  | 資格限制                                | 每夜上限 | 配置狀態（2026-09-05）        | 注意                                                                  |
-| ------------------------------------------------ | ----- | --------------------------------------- | -------- | ----------------------------- | --------------------------------------------------------------------- |
-| `anthropic:claude-haiku-4-5-20251001`（Tier 6）  | ~180s | P0 missing 或 CRITICAL(<0.5) 截斷檔     | 10 篇    | ❌ `ANTHROPIC_API_KEY` 未設定 | `backends/anthropic.py`，付費 per-token，不受 PRC content policy 影響 |
-| `gemini-paid:gemini-2.5-pro`（Tier 7，最後手段） | ~60s  | 同 Tier 6，且該篇 Tier 6 也已失敗過一次 | 3 篇     | ❌ `GEMINI_API_KEY` 未設定    | `backends/gemini.py` GeminiPaidBackend，跟訂閱版 CLI 認證完全獨立     |
+| Model                                            | 速度  | 資格限制                                | 每夜上限 | 配置狀態（2026-09-05）        | 注意                                                                                                                                                                                           |
+| ------------------------------------------------ | ----- | --------------------------------------- | -------- | ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `anthropic:claude-haiku-5-5`（Tier 6）           | ~180s | P0 missing 或 CRITICAL(<0.5) 截斷檔     | 10 篇    | ❌ `ANTHROPIC_API_KEY` 未設定 | `backends/anthropic.py`，付費 per-token，不受 PRC content policy 影響；2026-12-07 起 Haiku 5.5、花 Ultra 方案每月 Console API 額度（當期沒用完就過期），額度用完 dispatcher 判 credit-out 停派 |
+| `gemini-paid:gemini-2.5-pro`（Tier 7，最後手段） | ~60s  | 同 Tier 6，且該篇 Tier 6 也已失敗過一次 | 3 篇     | ❌ `GEMINI_API_KEY` 未設定    | `backends/gemini.py` GeminiPaidBackend，跟訂閱版 CLI 認證完全獨立                                                                                                                              |
 
 ### Tier 2 — Free verified（在 production cascade）
 
@@ -736,11 +743,11 @@ Tier 4: Ollama qwen3.6:35b (LOCAL「永遠收下」；主權定位 pending 決�
 Tier 5: fleet HTTP 直打（roadmap P0-2 收編進 DEFAULT_CASCADE 第 5 位；`fleet-endpoint.sh` adapter，
         cron env 層 sabotage CLI 時的繞道，embeddings 鏈連夜驗證過的同型路徑）
    ↓ rare — 免費／訂閱池全滅時才碰，付費起跳
-Tier 6: Anthropic Haiku API backend（`anthropic:claude-haiku-4-5-20251001`，見
+Tier 6: Anthropic Haiku API backend（`anthropic:claude-haiku-5-5`，見
         `backends/anthropic.py`）——**資格限制**：只服務 status.py 標 `missing`
         的 P0，或 audit-quality.py 同一把尺判定 CRITICAL(<0.5) 的截斷檔；**每夜
         上限 10 篇**（`BABEL_TIER6_NIGHTLY_CAP`，可調）。用
-        `--worker-tier6 haiku=anthropic:claude-haiku-4-5-20251001` 掛進
+        `--worker-tier6 haiku=anthropic:claude-haiku-5-5` 掛進
         babel-dispatch.py；不進 DEFAULT_CASCADE（資格限制只能在 dispatcher 的
         restricted worker 機制強制，放進一般 cascade 會對所有任務開放，直接撞
         07-25 哲宇因算力爆炸關過 rewrite 的前車之鑑）
