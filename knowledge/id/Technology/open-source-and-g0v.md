@@ -1,9 +1,9 @@
 ---
 title: 'Komunitas Open Source dan g0v'
-description: 'Pada Februari 2020, saat dunia berebut masker, sekelompok programmer Taiwan membuat peta stok masker dalam 72 jam. Tanpa perintah pemerintah atau anggaran, hanya dengan keyakinan: mengubah masyarakat melalui kode. Inilah g0v (Zero Government), sebuah eksperimen unik "fork pemerintah".'
+description: 'Pada 6 Februari 2020, pemerintah mengumumkan pembukaan data stok masker dari 13.000 apotek mitra di seluruh Taiwan, dan dua hari kemudian peta masker pertama diluncurkan; dalam satu hari setelah peluncuran, jumlah versinya telah melampaui 100. Cerita ini bermula pada Oktober 2012, ketika Hung Chia-liang merasa semakin geram melihat video promosi yang dibuat pemerintah dengan biaya lebih dari NT$40 juta, lalu ia mengubah huruf "o" pada gov.tw menjadi "0". g0v, yang tidak memiliki bos, anggaran, maupun kantor, telah berkembang dari visualisasi buku anggaran setebal lebih dari 500 halaman hingga siaran langsung tanpa henti selama 24 hari saat Gerakan Mahasiswa 318. Kesimpulan dari eksperimen ini adalah: melakukan "fork" terhadap pemerintah bukanlah untuk menggulingkan pemerintah, melainkan untuk membuktikan adanya kemungkinan yang lebih baik.'
 date: 2026-03-23
 category: 'Technology'
-tags: ['Teknologi', 'Komunitas Open Source', 'g0v', 'Civic Tech']
+tags: ['Teknologi', 'Komunitas Open Source', 'g0v', 'Teknologi Warga']
 subcategory: '開源社群'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/開源社群與g0v.md'
-sourceCommitSha: 'ab9964d668'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:49bc798dac7c0848'
 sourceBodyHash: 'sha256:3eab141a44932c8b'
-translatedAt: '2026-11-24T11:37:51+08:00'
+translatedAt: '2026-12-07T04:09:55.745774+00:00'
 ---
 
 # Komunitas Open Source dan g0v

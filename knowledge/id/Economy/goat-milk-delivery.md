@@ -1,16 +1,16 @@
 ---
-title: 'Susu Kambing Taiwan: Dari Kotak Segar Pagi ke Sertifikasi GGM Perjalanan Susu Kambing Murni'
-description: 'Tahun 1979, Lee Ming-hsing menanam benih industri susu kambing Taiwan di Guanmiao. Dari kotak segar pagi di tengah kabut pagi, hingga Jia-nan Susu Kambing yang menguasai 70% pangsa pasar, botol susu kambing ini mengangkut kenangan masa kecil kolektif orang Taiwan. Belakangan, lewat "patrol media sosial" oleh "Yang Xiao-bian", industri langganan lama ini kembali viral di Threads, menampilkan tegangan unik tabrakan pertanian tradisional dengan konteks digital, serta memantulkan tekanan nyata transformasi industri di bawah laju kelahiran rendah.'
+title: 'Susu Kambing Taiwan: Dari Kotak Pengiriman Pagi Hari hingga Perjalanan Susu Kambing Murni Bersertifikasi GGM'
+description: 'Pukul lima pagi, petugas pengantar meletakkan botol kaca ke dalam kotak pengiriman hijau di depan pintu merupakan kenangan masa kecil bagi banyak orang Taiwan. Perjalanan ini dimulai pada tahun 1979 dengan 6 ekor kambing perah milik Li Ming-hsing di Guanmiao, Tainan: pada tahun 1985 sebanyak 108 peternak kambing mendirikan Koperasi Pemasaran Susu Kambing Jianan, dan pada tahun 1998 metode elektroforesis gel dikembangkan untuk mencegah pencampuran dengan susu sapi, yang kemudian melahirkan label GGM. Di tengah tekanan penurunan angka kelahiran dan bubuk susu kambing impor, total produksi pada tahun 2024 hanya tersisa 10.283 metrik ton; namun sistem "berlangganan harian" yang lebih tua dari platform streaming ini kembali populer pada tahun 2025 berkat interaksi unik di Threads.'
 date: 2026-07-30
 category: 'Economy'
 tags:
   [
     'Pertanian',
     'Susu Kambing',
-    'Jia-nan Susu Kambing',
-    'Logo GGM',
-    'Susu Kambing',
-    'Koperatif',
+    'Susu Kambing Jianan',
+    'Label GGM',
+    'Susu Kambing Murni',
+    'Koperasi',
     'Kenangan Masa Kecil',
   ]
 subcategory: '農業經濟'
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為傳統農業轉型應優先談補貼與政策，而非社群行銷敘事的讀者；質疑「情懷行銷」掩蓋產業結構性衰退的評論者。'
 curation: 'incubating'
 translatedFrom: 'Economy/羊奶.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d3d8b87838fde0c1'
 sourceBodyHash: 'sha256:3f673eef58308631'
-translatedAt: '2026-08-09T15:02:42+08:00'
+translatedAt: '2026-12-07T04:03:30.664931+00:00'
 ---
 
 # Susu Kambing Taiwan: Dari Kotak Segar Pagi ke Sertifikasi GGM Perjalanan Susu Kambing Murni

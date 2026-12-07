@@ -1,18 +1,18 @@
 ---
-title: 'Lutui-shan: Gunung liat lumpur 53 meter tinggi di tepi laut, bulan-bulan luar angkasa di zona militer'
-description: 'Gunung liat lumpur di tepi laut di Lutui-shan, Distrik Mitou, Kaohsiung, menggabungkan formasi liat lumpur, dua mata air kecil, dan situs perang yang masih utuh. Sekitar 2 km jalan kaki mengungkapkan betapa pemandangan pesisir dilindungi oleh kontrol militer.'
+title: 'Luo Di Shan: Gunung Lumpur Pesisir Setinggi 53 Meter, Dunia Bulan yang Tersisa dari Kawasan Terlarang Militer'
+description: 'Dua lubang semburan lumpur berdiameter sekitar 3 hingga 5 cm tersembunyi di Gunung Luo Di setinggi sekitar 53 meter di Mito, Kaohsiung. Nama "Ao Di Shan" telah tercatat dalam buku "Chongxiu Fujian Taiwan Fu Zhi" pada tahun 1742. Sejak masa penjajahan Jepang, area ini ditetapkan sebagai zona kontrol militer, dan setelah militer menarik pos mereka pada tahun 2006, pengelolaan diserahkan kepada Kantor Distrik Mito, yang secara bertahap mengubahnya menjadi taman alam. Kini, menyusuri jalur melingkar sepanjang sekitar 2 kilometer, bentang alam batuan lumpur abu-abu keputihan berdampingan dengan bunker, parit, dan pos penjaga; bunker di titik tertinggi kini berfungsi sebagai menara pengintai: batas militer telah ditarik, namun waktu geologis tetap abadi.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'geografi',
-    'alam',
-    'gunung liat lumpur',
-    'formasi liat',
+    'Geografi',
+    'Alam',
+    'Gunung Lumpur',
+    'Bentang Alam Buruk',
     'Kaohsiung',
-    'Distrik Mitou',
-    'jalan kaki',
-    'situs militer',
+    'Distrik Mito',
+    'Jalur Berjalan Kaki',
+    'Situs Militer',
   ]
 subcategory: '地標'
 author: 'idlccp02'
@@ -22,10 +22,10 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Geography/漯底山.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:833f85e006d23e04'
-sourceBodyHash: 'sha256:fa90458e0d20dada'
-translatedAt: '2026-09-25T16:58:24+08:00'
+sourceCommitSha: 'fbc4a394b2'
+sourceContentHash: 'sha256:c66eb20f2787d26d'
+sourceBodyHash: 'sha256:72685fe6bdfef347'
+translatedAt: '2026-12-07T03:56:11.811336+00:00'
 ---
 
 # Lutui-shan: Gunung liat lumpur 53 meter tinggi di tepi laut, bulan-bulan luar angkasa di zona militer
@@ -75,27 +75,27 @@ Catatan kurator Museum Sejarah Kaohsiung "Legenda Lutui-shan" ditulis oleh Zhang
 
 Legenda ini tidak bisa menggantikan penjelasan geologi gunung liat lumpur, namun ia melestarikan pengetahuan lokal lain: ketika anak-anak bertanya "kenapa di tepi laut ada gunung kecil?", orang dewasa menjawab dengan gunung, dewa, dan nama tempat yang dikenal. Ensiklopedia geologi berbicara tentang fluida bertekanan tinggi dan endapan lumpur, sementara legenda berbicara tentang dewa gunung dan Thien Guo. Dua narasi yang ditempatkan bersama, Lutui-shan tidak hanya menjadi bentuk yang diukur, juga menjadi tempat yang diperhatikan, ditanyakan, dan diceritakan oleh warga setempat. [^4] [^10]
 
-## Berjalan sekeliling, membaca tiga dimensi
+## Satu putaran, tiga skala pembacaan
 
-Lintasan utama Lutui-shan berupa lintasan melingkar sejauh sekitar 2 km, dengan ketinggian antara 23 hingga 53 meter, perbedaan ketinggian sekitar 30 meter, dan membutuhkan waktu sekitar 1 jam untuk berjalan. Permukaan jalan terdiri dari ubin, tangga jembatan kayu, dan aspal; di sebelah utara dan selatan barat ada jalur tanah, sebagian jalan memiliki tali tarik. Informasi ini berasal dari catatan jalur pendakian, kondisi sebenarnya mungkin berubah akibat konstruksi, musim hujan, atau pemeliharaan. [^6]
+Rute melingkar utama di Lutui-shan berjarak sekitar 2 km, dengan ketinggian antara 23 hingga 53 meter dan perbedaan elevasi sekitar 30 meter, yang dapat ditempuh dengan berjalan kaki selama kurang lebih 1 jam. Permukaan jalan terdiri dari ubin, tangga jalan setapak kayu, dan aspal; di sisi utara jalur luar dan sisi barat daya terdapat jalur tanah lainnya, di mana beberapa bagian dilengkapi dengan tali pegangan. Data ini berasal dari catatan rute pendakian, namun kondisi jalan yang sebenarnya dapat berubah karena konstruksi, musim hujan, atau pemeliharaan. [^6]
 
-| Dimensi yang dilihat | Yang bisa dilihat di sepanjang jalan                                                   | Sumber yang sesuai |
-| -------------------- | -------------------------------------------------------------------------------------- | ------------------ |
-| Bentuk               | Formasi liat, alur, gunung liat lumpur, dan dua mata air kecil                         | [^1] [^3]          |
-| Militer              | Benteng, parit, parit, pos penjagaan, dan gazebo di titik tinggi                       | [^7] [^8]          |
-| Lokal                | Nama lama Lutui-shan, lapisan budaya Fangsong, pelabuhan Mitou, dan permukiman pesisir | [^5] [^10]         |
+| Skala Pengamatan | Konten yang Dapat Diidentifikasi di Sepanjang Jalan                                                | Sumber Terkait |
+| :--------------- | :------------------------------------------------------------------------------------------------- | :------------- |
+| Topografi        | _Badlands_ batu lanau, parit erosi, gunung lumpur, dan dua lubang semburan lumpur kecil            | [^1] [^3]      |
+| Militer          | Bunker, lubang perlindungan, parit pertahanan, pos penjagaan, dan dek observasi di titik tertinggi | [^7] [^8]      |
+| Lokal            | Nama lama Lutui-shan, lapisan budaya Tsao-sung, Pelabuhan Milo, dan pemukiman pesisir              | [^5] [^10]     |
 
-Tempat yang paling pantas untuk dilihat perlahan adalah saat kita berjalan dari tumbuhan hijau menuju permukaan liat yang terbuka. Beberapa bagian sebelumnya mungkin memiliki rindang pohon dan tumbuhan asli, namun di tikungan berikutnya tiba-tiba muncul alur berwarna putih abu-abu. Situs wisata Kaohsiung dan data Kementerian Pariwisata Kaohsiung semuanya menyebutkan, kawasan ini memiliki formasi liat, tumbuhan asli, pemandangan laut, dan fasilitas militer. Campuran "hijau-putih-abu-abu" ini adalah irama visual paling mencolok dari Lutui-shan. [^2] [^7] [^8]
+Momen yang paling layak untuk dinikmati dengan langkah perlahan adalah saat berpindah dari area pepohonan rindang menuju lahan batu lanau yang terbuka. Bagian jalan sebelumnya mungkin dinaungi pohon dan tanaman asli, namun di tikungan berikutnya, tiba-tiba muncul parit-parit berwarna abu-abu keputihan. Baik situs web wisata Kaohsiung maupun data Pemerintah Kota Kaohsiung menyebutkan bahwa kawasan ini memiliki kombinasi antara _badlands_ batu lanau, tanaman asli, pemandangan pesisir, dan fasilitas militer; pergantian visual antara "hijau—abu-abu putih—kamuflase" inilah yang menjadi ritme visual paling mencolok di Lutui-shan. [^2] [^7] [^8]
 
-Gazebo di titik tinggi kemudian berubah menjadi tempat pengamatan. Data resmi mencatat, dari atas kita bisa melihat seluruh jalan Mitou, Gangshan, Nan'ao, Yong'an, dan pelabuhan Xingda; pada hari yang cerah, kita juga bisa melihat ke arah Selat Taiwan. Dulu, ketinggian ini digunakan untuk pengamatan militer, kini digunakan untuk pengunjung menikmati pemandangan laut dan senja. Fungsinya berubah, namun ingatan tempatnya tidak hilang. [^2] [^7]
+Bunker di titik tertinggi kini telah berubah menjadi dek observasi. Data resmi mencatat bahwa dari ketinggian tersebut, pengunjung dapat memandang distrik Mito, Gangshan besar dan kecil, Nanliao, Yong'an, serta kawasan Pelabuhan Xingda; saat cuaca cerah, arah Selat Taiwan juga dapat terlihat. Dahulu ketinggian ini berfungsi untuk pengamatan militer, namun sekarang memungkinkan wisatawan umum untuk menikmati pemandangan pesisir dan matahari terbenam; fungsinya telah berubah, tetapi memori yang ditinggalkan oleh lokasinya tidak pernah hilang. [^2] [^7]
 
-Di sebelah utara kawasan ini, semula ada alur gunung, kemudian ditambahkan gazebo bergantung sebagai tangga pemandangan, sehingga jalur pendakian bisa melewati perbedaan ketinggian. Gazebo ini adalah fasilitas, namun juga mengingatkan pengunjung: rute di sini bukanlah meratakan gunung untuk membuat jalan datar, melainkan mengikuti bentuk alami gunung. [^6] [^7]
+Di sisi utara kawasan ini awalnya terdapat sebuah celah gunung, yang kemudian ditambahkan jembatan gantung lanskap bertingkat agar jalur pendakian dapat melintasi perbedaan elevasi medan. Jembatan gantung itu sendiri adalah sebuah fasilitas, namun ia juga mengingatkan pengunjung: rute di sini bukanlah jalan datar yang dibuat dengan meratakan bukit, melainkan jalur yang disusun mengikuti topografi asli. [^6] [^7]
 
-> **📝 Catatan kurator**
-> Yang paling patut dilihat di gazebo pengamatan bukan hanya "seberapa jauh kita bisa melihat", melainkan ia mengubah kekuasaan untuk melihat: dari puncak yang sama, dulu digunakan untuk pertahanan, kini mengundang orang umum untuk duduk dan menikmati pemandangan laut.
+> **📝 Catatan Kurator**
+> Hal yang paling layak dilihat dari dek observasi bukan sekadar "seberapa jauh jarak pandangnya", melainkan bagaimana ia mengubah arah kekuasaan dalam memandang: titik tinggi yang sama, yang dulunya digunakan untuk pertahanan, kini mengundang masyarakat umum untuk berdiri di sana dan menatap laut.
 
-_Anda juga dapat melihat: [Pemandangan formasi liat di Taman Nasional Lutui-shan](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG)_
-_Foto: Kementerian Pariwisata Kaohsiung, pemandangan formasi liat di Lutui-shan._ [^9]
+_Baca selengkapnya: [Lanskap batu lanau di Taman Alam Lutui-shan](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG)_
+_Foto: Gambar Pemerintah Kota Kaohsiung, lanskap batu lanau Lutui-shan. _ [^9]
 
 ## Gunung, laut, dan rute wisata lokal
 
@@ -123,28 +123,28 @@ Saat kita turun dari gazebo pengamatan, angin laut masih terasa dari arah barat,
 
 ## Referensi
 
-[^1]: [Kantor Kelur Desa Mitou, Kaohsiung: Taman Nasional Lutui-shan](https://mituo.kcg.gov.tw/cp.aspx?n=4FA80C03A5F771A1) — Rentang bentuk, elevasi, karakteristik liat, mata air kecil, dan sejarah taman.
+[^1]: [Kantor Urusan Distrik Mi-tuo, Kota Kaohsiung: Taman Alam Luodi Shan](https://mituo.kcg.gov.tw/cp.aspx?n=4FA80C03A5F771A1) — Cakupan topografi, elevasi, karakteristik batu serpih (mudstone), lubang semburan lumpur, dan sejarah perkembangan taman.
 
-[^2]: [Situs Wisata Kaohsiung: Taman Nasional Lutui-shan](https://khh.travel/zh-tw/attractions/detail/137/) — Pemandangan, fasilitas, alamat, waktu buka, dan informasi pengamatan.
+[^2]: [Jaringan Wisata Kaohsiung: Taman Alam Luodi Shan](https://khh.travel/zh-tw/attractions/detail/137/) — Lanskap, fasilitas, alamat, jam operasional, dan informasi pemandangan.
 
-[^3]: [Jaringan Konservasi Landskap Taiwan: Gunung liat lumpur Lutui-shan](https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?id=kVsq7hIIvoI=&Sn=48) — Data pendaftaran pemandangan, koordinat, geologi liat, sejarah kontrol militer, dan ancaman konservasi.
+[^3]: [Jaringan Konservasi Lanskap Taiwan: Gunung Lumpur Luodi Shan](https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?id=kVsq7hIIvoI=&Sn=48) — Data registrasi lanskap, koordinat, geologi batu serpih, sejarah kontrol militer, dan ancaman konservasi.
 
-[^4]: [Pusat Penelitian Geologi dan Pengelolaan Pertambangan Kementerian Ekonomi: Ensiklopedia Geologi "Gunung liat lumpur"](https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite/ct?xItem=143331&ctNode=1233&mp=105) — Kondisi pembentukan gunung liat lumpur darar, fluida, dan mekanisme lumpur.
+[^4]: [Pusat Survei Geologi dan Manajemen Pertambangan, Kementerian Ekonomi: Ensiklopedia Geologi <Gunung Lumpur>](https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite/ct?xItem=143331&ctNode=1233&mp=105) — Kondisi pembentukan gunung lumpur darat, mekanisme fluida, dan lumpur.
 
-[^5]: [Kantor Kelur Desa Mitou, Kaohsiung: Sejarah Mitou](https://mituo.kcg.gov.tw/cp.aspx?n=7A70AD4D8EDD3C97) — Catatan nama Lutui-shan, lapisan budaya Fangsong, dan sejarah lokal.
+[^5]: [Kantor Urusan Distrik Mi-tuo, Kota Kaohsiung: Sejarah Besar Mi-tuo](https://mituo.kcg.gov.tw/cp.aspx?n=7A70AD4D8EDD3C97) — Catatan literatur Luodi Shan, lapisan budaya Tsatsong, dan sejarah lokal.
 
-[^6]: [Catatan Pendaki: Jalur Pendakian Taman Nasional Lutui-shan](https://hiking.biji.co/index.php?q=trail&act=detail&id=390) — Panjang jalur, perbedaan ketinggian, jenis jalur, waktu, laporan kondisi, dan informasi transportasi.
+[^6]: [Catatan Mendaki: Jalur Pendakian Taman Alam Luodi Shan](https://hiking.biji.co/index.php?q=trail&act=detail&id=390) — Panjang rute, perbedaan ketinggian, tipe jalur, waktu tempuh, laporan kondisi jalan, dan informasi transportasi.
 
-[^7]: [Kantor Berita Kementerian Pariwisata Kaohsiung: Lutui-shan di Mitou](https://kcginfo.kcg.gov.tw/Publish_Content.aspx?n=A22859B204186560&sms=6A6B57F5FE966020&s=9B156BE7E35FB9F5&chapt=7199&sort=1) — Sejarah kontrol militer, lokasi geografis, gazebo, pemandangan, dan pengingat kunjungan.
+[^7]: [Biro Informasi Pemerintah Kota Kaohsiung: Mi-tuo Luodi Shan](https://kcginfo.kcg.gov.tw/Publish_Content.aspx?n=A22859B204186560&sms=6A6B57F5FE966020&s=9B156BE7E35FB9F5&chapt=7199&sort=1) — Sejarah kontrol militer, lokasi geografis, jembatan gantung, lanskap, dan pengingat kunjungan.
 
-[^8]: [Kementerian Pariwisata Kaohsiung: Menjelajah Gunung Setengah Hari "Lutui-shan di Mitou"](https://takao.kcg.gov.tw/article/2032) — Situs militer, skala pemandangan, gazebo, dan informasi transportasi.
+[^8]: [Pemerintah Kota Kaohsiung: Menjelajah Perbukitan ・ Waktu Luang Setengah Hari <Mi-tuo Luodi Shan>](https://takao.kcg.gov.tw/article/2032) — Sisa-sisa militer, skala lanskap, jembatan gantung, dan informasi transportasi.
 
-[^9]: [Foto Kementerian Pariwisata Kaohsiung: Formasi liat Lutui-shan](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG) — Tautan langsung foto yang disediakan pengguna dari Kementerian Pariwisata Kaohsiung.
+[^9]: [Gambar Pemerintah Kota Kaohsiung: Lahan Buruk Batu Serpih Luodi Shan](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG) — Tautan langsung ke gambar Pemerintah Kota Kaohsiung yang disediakan oleh pengguna.
 
-[^10]: [Museum Sejarah Kaohsiung: Legenda Lutui-shan](https://crh.khm.gov.tw/khstory/storyDetail.aspx?ID=247) — Legenda lokal yang ditulis oleh Zhang Zhi-nan dan latar belakang Lutui-shan.
+[^10]: [Museum Sejarah Kota Kaohsiung: Legenda Asal-usul Luodi Shan](https://crh.khm.gov.tw/khstory/storyDetail.aspx?ID=247) — Legenda lokal yang ditulis oleh Zhang Zhenan dan data latar belakang Luodi Shan.
 
-[^11]: [Wikimedia Commons: Lutui-shan Rock.jpeg](https://upload.wikimedia.org/wikipedia/commons/4/47/%E6%BC%AF%E5%BA95%E5%B1%B1%E5%B2%A9%E7%9F%B3.jpeg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) — Tautan langsung foto yang disediakan pengguna dari Wikimedia.
+[^11]: [Wikimedia Commons: Batuan Luodi Shan.jpeg](https://upload.wikimedia.org/wikipedia/commons/4/47/%E6%BC%AF%E5%BA95%E5%B1%B1%E5%B2%A9%E7%9F%B3.jpeg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) — Tautan langsung ke gambar Wikimedia yang disediakan oleh pengguna.
 
-[^12]: [Pusat Informasi Lingkungan: Taman Nasional Shoushan mengusulkan untuk memasukkan Lutui-shan](https://e-info.org.tw/node/80384) — Diskusi kebijakan dan latar belakang konservasi pada tahun 2012 untuk memasukkan ke Taman Nasional Shoushan.
+[^12]: [Pusat Informasi Lingkungan: Usulan Inklusi Luodi Shan ke dalam Taman Nasional Gunung Shoushan](https://e-info.org.tw/node/80384) — Diskusi kebijakan tahun 2012 mengenai upaya lokal untuk memasukkan area tersebut ke dalam taman nasional dan latar belakang konservasi.
 
-[^13]: [Walking DOC Kementerian Pendidikan: Rencana Rute Wisata di Distrik Mitou, Kaohsiung](https://itaiwan.moe.gov.tw/docitravel/map_info.php?area=s&docid=319&id=67) — Rute yang menggabungkan Lutui-shan, situs budaya Fangsong, galeri pesisir Nan'ao, dan industri tradisional lokal.
+[^13]: [Program Walk DOC, Kementerian Pendidikan: Perencanaan Rute Wisata Distrik Mi-tuo, Kota Kaohsiung](https://itaiwan.moe.gov.tw/docitravel/map_info.php?area=s&docid=319&id=67) — Rute wisata yang menghubungkan Luodi Shan, situs warisan budaya Tsatsong, koridor cahaya pesisir Nanliao, dan industri tradisional lokal.

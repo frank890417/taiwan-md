@@ -1,17 +1,17 @@
 ---
-title: 'Budaya Mie Taiwān: Tujuh Puluh Tahun dari tepung bantuan AS hingga kuliner nasional'
-description: 'Dari permukiman veteran pasca-perang hingga panggung internasional, mie Taiwān dalam tujuh puluh tahun berkembang dari tepung bantuan AS, bersatu dengan kenangan provinsi dan inovasi lokal, menulis epik makanan migran dan tanah air'
+title: 'Budaya Mi Taiwan'
+description: 'Pada tahun 1895, di bawah cahaya redup lampion kertas di depan Kuil Shuixian, Tainan, seorang nelayan bernama Hong Yutou menjual semangkuk mi hangat; dari sinilah legenda mi Danzai "Du Xiaoyue" bermula. Setelah pemerintah nasional pindah ke Taiwan pada tahun 1949, koki asal Sichuan yang ditempatkan di pangkalan Angkatan Udara Gangshan, Kaohsiung, menggunakan pasta kedelai pedas lokal, kaleng daging sapi bantuan AS, dan tepung terigu bantuan AS untuk menciptakan mi semur daging sapi rasa Sichuan yang sebenarnya tidak berasal dari Sichuan; pada tahun 1973, Wei Lih Zha Jiang Mian mempelopori tren mi instan kering dengan konsep "pemisahan bumbu dan mi". Dari memori tanah rantau hingga identitas pulau, mi-mi ini menuliskan bagaimana masyarakat imigran membangun kembali rumah mereka di tanah baru.'
 date: 2026-03-24
 category: 'Food'
 tags:
   [
-    'mie',
+    'mi',
     'budaya kuliner',
-    'kuliner Taiwān',
-    'masakan luar pulau',
-    'budaya permukiman veteran',
-    'mie daging sapi',
-    'mie daging babi',
+    'masakan Taiwan',
+    'masakan luar provinsi',
+    'budaya desa militer',
+    'mi daging sapi',
+    'mi Danzai',
   ]
 subcategory: '主食與麵食'
 author: 'Taiwan.md'
@@ -19,17 +19,17 @@ featured: true
 lastVerified: 2026-03-24
 lastHumanReview: true
 image: '/article-images/food/tu-hsiao-yue-danzai-noodle-2015.webp'
-imageAlt: 'Mie daging babi dari toko Doushuiyue'
+imageAlt: 'Mi Danzai di kedai mi Danzai Du Xiaoyue'
 imageCredit: 'Wpcpey / Wikimedia Commons'
 difficulty: 'intermediate'
 readingTime: 15
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Tan_Tsai_Noodle_of_Tu_Hsiao_Yue_2015.jpg'
 translatedFrom: 'Food/台灣麵食文化.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:bd2837ec0fbef900'
 sourceBodyHash: 'sha256:a96dfd18a42fc656'
-translatedAt: '2026-09-23T14:55:55+08:00'
+translatedAt: '2026-12-07T04:16:21.160631+00:00'
 ---
 
 # Budaya Mie Taiwān: Tujuh Puluh Tahun dari tepung bantuan AS hingga kuliner nasional

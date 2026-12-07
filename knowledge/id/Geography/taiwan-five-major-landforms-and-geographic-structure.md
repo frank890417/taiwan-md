@@ -1,12 +1,12 @@
 ---
 title: 'Lima Bentuk Lahan Utama dan Struktur Geografis Taiwan: Dari Pegunungan ke Dataran Rendah, Tampilan Pulau'
-description: 'Jelajahi struktur geografis unik Taiwan, dari Pegunungan Tengah ke dataran rendah barat, kenali keberagaman bentuk lahan pulau ini'
+description: 'Dari permukaan laut ke puncak Gunung Yu (Yushan) setinggi 3.952 meter, jarak horizontal kurang dari 150 kilometer, Taiwan dalam jarak ini melintasi empat zona ekologi: tropis, subtropis, templer, dan boreal. Di pulau seluas 36.000 kilometer persegi, dataran tinggi menduduki 29%, bukit dan dataran tinggi (plateau) menduduki 40%, dataran rendah yang dapat digunakan kurang dari sepertiga, namun mendukung lebih dari 23 juta jiwa. Lima rangkaian gunung utama — Pegunungan Tengah, Pegunungan Xueshan, Pegunungan Yushan, Pegunungan Alishan, dan Pegunungan Pantai — melintang dari utara ke selatan; struktur asimetris "pegunungan cenderung ke timur, dataran rendah cenderung ke barat" menyebabkan lebih dari 90% populasi tinggal di separuh barat. Struktur geografis seperti ini adalah batasan sekaligus sumber keunikan bagi perkembangan Taiwan.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
     'Geografi',
-    'Bentuk Lahan',
+    'Topografi',
     'Pegunungan',
     'Dataran Rendah',
     'Taiwan',
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣五大地形與地理結構.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:51364b574313e11f'
 sourceBodyHash: 'sha256:aa95a7b2cb0e4dcb'
-translatedAt: '2026-09-20T22:35:45.557337+00:00'
+translatedAt: '2026-12-07T04:08:35.604505+00:00'
 ---
 
 # Lima Bentuk Lahan Utama Taiwan dan Struktur Geografisnya: Dari Pegunungan ke Dataran Rendah, Lanskap Pulau

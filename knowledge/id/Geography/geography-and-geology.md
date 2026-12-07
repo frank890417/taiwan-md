@@ -1,9 +1,9 @@
 ---
-title: 'Karakteristik Geografis dan Pembentukan Taiwan'
-description: 'Eksplorasi karakteristik geografis pulau Taiwan yang unik, mulai dari aktivitas lempeng hingga struktur topografi, untuk memahami misteri alam Formosa.'
+title: 'Karakteristik Geografis dan Pembentukan Pulau Taiwan'
+description: 'Lempeng Laut Filipina mendorong Lempeng Eurasia ke arah barat laut dengan kecepatan 8,2 cm per tahun, yang menyebabkan Taiwan terangkat dari dasar laut menjadi sebuah pulau pegunungan tinggi. Dari permukaan laut hingga Gunung Yushan setinggi 3952 meter, jarak horizontalnya kurang dari 150 km. Lima rangkaian pegunungan utama tersusun dalam formasi barisan angsa, dan Sungai Zhuoshui yang terpanjang pun hanya sepanjang 186,6 km. Proses pembentukan gunung masih terus berlangsung, meninggalkan 36 patahan aktif yang telah diumumkan; gempa bumi besar 921 pada tahun 1999 disebabkan oleh pergeseran Patahan Chelongpu yang merenggut 2415 nyawa, yang sejak saat itu mendorong Taiwan untuk mulai membangun sistem manajemen zona sensitif geologi dan mengubah penelitian geografis secara langsung menjadi kebijakan pencegahan bencana.'
 date: 2026-03-18
 category: 'Geography'
-tags: ['Geografi', 'Geologi', 'Pulau', 'Aktivitas Lempeng', 'Topografi']
+tags: ['geografi', 'geologi', 'pulau', 'pergerakan lempeng', 'topografi']
 subcategory: '島嶼與海洋'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣島嶼地理特色與形成.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d82f573c8035bd6e'
 sourceBodyHash: 'sha256:e12316843009e7dd'
-translatedAt: '2026-09-21T00:58:31+08:00'
+translatedAt: '2026-12-07T04:06:05.641095+00:00'
 ---
 
 # Karakteristik Geografis dan Pembentukan Taiwan

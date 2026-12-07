@@ -1,6 +1,6 @@
 ---
 title: 'Budaya Rakyat Penghu'
-description: 'Setiap tahun pada tanggal lima belas bulan pertama kalender Masehi, lebih dari dua ratus pura di Penghu melempar bui secara bersamaan, dan empat puluh tujuh ribu kilogram kue kacang berbentuk kura-kura ditumpuk di meja persembahan — kepulauan ini yang telah tertiup angin musim timur laut selama empat ratus tahun, menggunakan ritual meminta kura-kura untuk mengembalikan orang-orang yang pergi ke laut, menggunakan stone weir untuk menangkap ikan saat air surut, dan menggunakan lagu balas pantun untuk menyanyikan kesepian sepanjang musim dingin.'
+description: 'Pada malam Cap Go Meh tahun 2025, di depan Kuil Guanlong Guanyin di Huxi, Penghu, terdapat seekor kue beras berbentuk kura-kura berat 47.000 jin; orang yang berhasil melempar delapan cangkir suci membawanya pulang, dan tahun depan harus mengembalikan 48.500 jin. Dalam dialek Taiwan, "kura-kura" berbunyi sama dengan "kembali"; pada tahun 1767, Tongpan Hu Jianwei telah mencatat ritual meminta kura-kura dalam "Catatan Singkat Penghu". Di pulau yang ditiup angin monsun timur laut dari Oktober hingga Maret tahun berikutnya, warga melempar cangkir untuk meminta kura-kura, menumpuk batu stone weir guna menjebak ikan saat air surut, dan saat musim dingin tidak dapat pergi ke laut mereka menyanyikan lagu balas pantun improvisasi. Selama lebih dari 250 tahun, doa yang dibacakan sambil berlutut di hadapan kuil kepada para dewa tetap sama: agar para nelayan yang pergi ke laut selamat pulang.'
 date: 2026-03-24
 category: 'Culture'
 tags:
@@ -9,9 +9,9 @@ tags:
     'Cap Go Meh',
     'Meminta Kura-kura',
     'Budaya Pulau Terpencil',
-    'Pura',
+    'Kuil',
     'Budaya Rakyat',
-    'Stone Weir',
+    'Jebakan Ikan Batu',
     'Mazu',
   ]
 subcategory: '離島文化'
@@ -22,10 +22,10 @@ lastHumanReview: true
 readingTime: 12
 imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡片圖暫缺，待補圖'
 translatedFrom: 'Culture/澎湖民俗文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:e71b837d32f8708d'
 sourceBodyHash: 'sha256:9b0e9ffb81c95f4e'
-translatedAt: '2026-09-09T19:34:15+08:00'
+translatedAt: '2026-12-07T04:12:43.070315+00:00'
 ---
 
 # Budaya Rakyat Penghu
