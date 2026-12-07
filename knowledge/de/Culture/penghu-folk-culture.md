@@ -1,17 +1,17 @@
 ---
-title: 'Volkskultur der Penghu-Inseln'
-description: 'Am 15. Tag des ersten Mondmonats wirft Penghu jährlich mehr als 200 Tempel gleichzeitig Würfel, und eine 47.000-Kilogramm-Schale aus Reis und Schildkröte wird auf dem Altar aufgestapelt. Diese Insel, die schon vierhundert Jahre vom Nordostwind geformt wird, tauscht die Schildkröte gegen das, was zur See bringt, fängt Fische in Steinmauern ein, und singt den ganzen Winter über die Einsamkeit weg.'
+title: 'Penghu-Volksbräuche'
+description: 'Am Laternenfestabend 2025 stand vor dem Longmen-Guanyin-Tempel in Huxi, Penghu, eine 47.000 Jin schwere Reisteig-Schildkröte. Wer acht heilige Wurfblöcke warf, durfte sie mitnehmen und musste im nächsten Jahr 48.500 Jin zurückgeben. Das taiwanische Wort für „Schildkröte“ (gu) klingt wie „Rückkehr“ (gui); bereits 1767 notierte der Vizepräfekt Hu Jianwei in den „Aufzeichnungen über Penghu“ das Erbitten von Schildkröten. Auf der Insel, wo der Nordostmonsun von Oktober bis März des Folgejahres weht, werfen die Menschen Wurfblöcke, um Schildkröten zu erbitten, bauen Steinfischwehre, die die bei Ebbe zurückbleibenden Fische fangen, und singen im Winter, wenn sie nicht aufs Meer hinauskönnen, improvisierte Wechselgesänge. Seit über 250 Jahren knien die Menschen vor dem Tempel und fragen die Götter immer dasselbe: Lasst die hinausgefahrenen Fischer zurückkehren.'
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
     'Penghu',
-    'Lantern Festival',
-    'Turtle Offering',
+    'Laternenfest',
+    'Schildkrötenbitte',
     'Inselkultur',
     'Tempel',
-    'Volkskultur',
-    'Steinmauern',
+    'Volksbräuche',
+    'Steinfischwehre',
     'Mazu',
   ]
 subcategory: '離島文化'
@@ -22,10 +22,10 @@ lastHumanReview: true
 readingTime: 12
 imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡片圖暫缺，待補圖'
 translatedFrom: 'Culture/澎湖民俗文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:e71b837d32f8708d'
 sourceBodyHash: 'sha256:9b0e9ffb81c95f4e'
-translatedAt: '2026-09-10T03:36:28+08:00'
+translatedAt: '2026-12-07T04:13:14.806205+00:00'
 ---
 
 # Volkskultur der Penghu-Inseln

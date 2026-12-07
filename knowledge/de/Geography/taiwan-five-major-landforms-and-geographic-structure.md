@@ -1,10 +1,17 @@
 ---
-title: 'Die fünf großen Landformen und die geologische Struktur Taiwans: Insellandschaft von Bergen bis Ebenen'
-description: 'Erkundung der einzigartigen geografischen Struktur Taiwans, von den Zentralgebirgen bis zu den Westebenen, und das Verständnis der topografischen Vielfalt dieser Insel.'
+title: 'Taiwans fünf große Landformen und geologische Strukturen: Das Inselprofil von Gebirgen bis zu Ebenen'
+description: 'Vom Meeresspiegel bis zum Gipfel des Yushan auf 3.952 Metern beträgt die horizontale Distanz weniger als 150 Kilometer, wobei Taiwan auf dieser Strecke vier ökologische Zonen durchquert: Tropen, Subtropen, gemäßigte und kalte Zonen. Auf der 36.000 Quadratkilometer großen Insel nehmen Gebirge 29 % und Hügel sowie Plateaus 40 % ein; die nutzbaren Ebenen machen weniger als ein Drittel aus, ernähren jedoch über 23 Millionen Menschen. Die fünf großen Gebirgszüge – Zentralgebirge, Xueshan-Gebirge, Yushan-Gebirge, Alishan-Gebirge und das Küstengebirge – erstrecken sich von Nord nach Süd. Diese asymmetrische Struktur, bei der die Gebirge im Osten und die Ebenen im Westen liegen, führt dazu, dass über 90 % der Bevölkerung in der westlichen Hälfte leben. Diese geografische Beschaffenheit ist sowohl eine Einschränkung für die Entwicklung Taiwans als auch die Quelle seiner Einzigartigkeit.'
 date: 2026-03-18
 category: 'Geography'
 tags:
-  ['Geographie', 'Topografie', 'Berge', 'Ebenen', 'Taiwan', 'Naturgeographie']
+  [
+    'Geografie',
+    'Landformen',
+    'Gebirge',
+    'Ebenen',
+    'Taiwan',
+    'Physische Geografie',
+  ]
 subcategory: '地形與地質'
 author: 'Taiwan.md'
 featured: true
@@ -14,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣五大地形與地理結構.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:51364b574313e11f'
 sourceBodyHash: 'sha256:aa95a7b2cb0e4dcb'
-translatedAt: '2026-11-18T13:15:13.967624+00:00'
+translatedAt: '2026-12-07T04:08:59.068541+00:00'
 ---
 
 # Die fünf großen Landformen und die geologische Struktur Taiwans: Insellandschaft von Bergen bis Ebenen

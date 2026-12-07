@@ -1,16 +1,16 @@
 ---
 title: 'Taiwanesische Nudelkultur'
-description: 'Von Militärsiedlungen nach dem Krieg zur internationalen Bühne: Taiwanesische Nudelgerichte entstanden in siebzig Jahren aus amerikanischer Hilfsmehl, verschmolzen Provinzerinnerungen und lokale Innovationen und schrieben eine Lebensmittelepopöe der Migration und Heimat'
+description: '1895 verkaufte der Fischer Hong Yu-tou vor dem Shuixian-Tempel in Tainan im schwachen Licht von Papierlaternen Schüsseln heißer Nudeln – so begann die Legende der Danzai-Nudeln von „Du Xiaoyue“. Nachdem die nationalistische Regierung 1949 nach Taiwan übersiedelte, kreierten Sichuan-Köche, die auf dem Luftwaffenstützpunkt Gangshan in Kaohsiung stationiert waren, mit lokaler scharfer Bohnenpaste, US-Hilfslieferungen von Rindfleischkonserven und US-Hilfsmehl eine „sichuanartige“ rotgeschmorte Rindfleischnudelsuppe, die nicht aus Sichuan stammte; 1973 schuf Wei Lihs Zhajiangmian die Pionierleistung der „Trocken-Nass-Trennung“ bei Instantnudeln. Von fremder Erinnerung zur insularen Identität schrieben diese Nudeln die Geschichte davon, wie eine Einwanderergesellschaft in einem neuen Land ihre Heimat wiederaufbaute.'
 date: 2026-03-24
 category: 'Food'
 tags:
   [
-    'Nudeln',
-    'Essenskultur',
+    'Nudelgerichte',
+    'Esskultur',
     'Taiwanesische Küche',
-    'Provinzküche',
-    'Militärsiedlung-Kultur',
-    'Rindfleischnudeln',
+    'Waisheng-Küche',
+    'Kultur der Militärdependenzendörfer',
+    'Rindfleischnudelsuppe',
     'Danzai-Nudeln',
   ]
 subcategory: '主食與麵食'
@@ -19,17 +19,17 @@ featured: true
 lastVerified: 2026-03-24
 lastHumanReview: true
 image: '/article-images/food/tu-hsiao-yue-danzai-noodle-2015.webp'
-imageAlt: 'Danzai-Nudeln aus dem Tu-Hsiao-Yue-Nudelgeschäft'
+imageAlt: 'Danzai-Nudeln im Du-Xiaoyue-Laden'
 imageCredit: 'Wpcpey / Wikimedia Commons'
 difficulty: 'intermediate'
 readingTime: 15
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Tan_Tsai_Noodle_of_Tu_Hsiao_Yue_2015.jpg'
 translatedFrom: 'Food/台灣麵食文化.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:bd2837ec0fbef900'
 sourceBodyHash: 'sha256:a96dfd18a42fc656'
-translatedAt: '2026-09-09T14:15:07+08:00'
+translatedAt: '2026-12-07T04:18:34.651857+00:00'
 ---
 
 # Taiwanesische Nudelkultur: Eine siebzigjährige Saga von Hilfsmehl zu Nationalgericht

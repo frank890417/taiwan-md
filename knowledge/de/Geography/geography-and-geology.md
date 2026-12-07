@@ -1,9 +1,9 @@
 ---
 title: 'Geografische Merkmale und Entstehung der Insel Taiwan'
-description: 'Erkundung der einzigartigen Insengeographie Taiwans, von der Plattentektonik bis zur Topostruktur, um die natürlichen Geheimnisse der Insel Formosa zu verstehen.'
+description: 'Die Philippinische Platte schiebt sich jährlich mit einer Geschwindigkeit von 8,2 cm gegen die Eurasische Platte, wodurch Taiwan vom Meeresboden zu einer Hochgebinsel aufstieg. Vom Meeresspiegel bis zum 3952 Meter hohen Yushan beträgt die horizontale Distanz weniger als 150 Kilometer. Die fünf großen Gebirgsketten sind in einer gänseartigen Formation angeordnet, und selbst der längste Fluss, der Zhuoshui-Fluss, ist nur 186,6 Kilometer lang. Die Gebirgsbildung hält noch immer an und hinterlässt 36 als aktiv gemeldete Verwerfungen. Das schwere Erdbeben vom 21. September 1999 wurde durch die Verschiebung der Chelongpu-Verwerfung verursacht, forderte 2415 Todesopfer und führte dazu, dass Taiwan ein systematisches Management für geologisch sensible Gebiete einführte, um geographische Forschung direkt in Katastrophenschutzmaßnahmen umzusetzen.'
 date: 2026-03-18
 category: 'Geography'
-tags: ['Geografie', 'Geologie', 'Insel', 'Plattentektonik', 'Topographie']
+tags: ['Geografie', 'Geologie', 'Insel', 'Plattentektonik', 'Topografie']
 subcategory: '島嶼與海洋'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣島嶼地理特色與形成.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d82f573c8035bd6e'
 sourceBodyHash: 'sha256:e12316843009e7dd'
-translatedAt: '2026-09-21T00:58:38+08:00'
+translatedAt: '2026-12-07T04:07:09.066938+00:00'
 ---
 
 # Geografische Merkmale und Entstehung der Insel Taiwan

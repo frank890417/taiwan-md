@@ -1,6 +1,6 @@
 ---
 title: 'Open-Source-Community und g0v'
-description: 'Im Februar 2020, als die Welt noch Masken hortete, ermöglichten taiwanesische Programmierer in 72 Stunden die Bestandsabfrage für 13.000 Convenience Stores. Ohne Regierungsauftrag oder Budget, nur getrieben von der Überzeugung: Gesellschaft durch Code verändern. Das ist g0v (Zero Government), ein faszinierendes Experiment eines „Fork der Regierung“.'
+description: 'Am 6. Februar 2020 gab die Regierung die Öffnung der Maskenbestandsdaten von 13.000 Vertragsapotheken in ganz Taiwan bekannt. Zwei Tage später ging die erste Maskenkarte online, und am Tag nach dem Launch gab es bereits über 100 Versionen. Die Geschichte beginnt im Oktober 2012, als Kao Chia-liang beim Ansehen eines von der Regierung für über 40 Millionen NT$ produzierten Werbefilms immer wütender wurde und das „o“ in gov.tw in eine „0“ änderte. Ohne Chef, ohne Budget, ohne Büro visualisierte g0v zunächst ein über 500 Seiten umfassendes Budgetbuch und lieferte dann während der 24 Tage der Sonnenblumen-Bewegung einen ununterbrochenen Livestream. Das Fazit dieses Experiments: Die Regierung zu forken bedeutet nicht, sie zu stürzen, sondern zu beweisen, dass es bessere Möglichkeiten gibt.'
 date: 2026-03-23
 category: 'Technology'
 tags: ['Technologie', 'Open-Source-Community', 'g0v', 'Civic Tech']
@@ -11,10 +11,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/開源社群與g0v.md'
-sourceCommitSha: 'ab9964d668'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:49bc798dac7c0848'
 sourceBodyHash: 'sha256:3eab141a44932c8b'
-translatedAt: '2026-11-24T11:38:05+08:00'
+translatedAt: '2026-12-07T04:10:57.747932+00:00'
 ---
 
 # Open-Source-Community und g0v

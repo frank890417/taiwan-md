@@ -1,6 +1,6 @@
 ---
-title: 'Luodishan: 53 Meter hoher Küsten-Schlammvulkan, eine Mondlandschaft, die ein militärisches Sperrgebiet hinterlassen hat'
-description: 'Luodishan in Mituo, Kaohsiung, vereint Schlammfelsen-Badlands, zwei kleine Schlammquellen und Kriegsrelikte; ein rund 2 Kilometer langer Rundweg zeigt, wie die Küstenlandschaft durch militärische Kontrolle bewahrt wurde.'
+title: 'Luodishan: Ein 53 Meter hoher Küsten-Schlammvulkan, eine Mondlandschaft in einer ehemaligen Militärzone'
+description: 'Zwei etwa 3 bis 5 cm große Schlammaustrittsstellen verbergen sich auf dem etwa 53 Meter hohen Luodishan in Mitu, Kaohsiung. Bereits im Jahr 1742 wurde der Name „Aodi Shan“ in den überarbeiteten Aufzeichnungen der Präfektur Taiwan in Fujian erwähnt. Seit der japanischen Kolonialzeit war dieses Gebiet als militärisches Sperrgebiet ausgewiesen. Erst nachdem das Militär im Jahr 2006 seine Posten abgezogen und die Verwaltung an das Bezirksamt von Mitu übergeben hatte, konnte sich der Ort schrittweise in einen Naturpark verwandeln. Heute existieren auf einem etwa 2 Kilometer langen Rundwanderweg grauweiße Schlammgestein-Badlands neben Bunkern, Schützengräben und Wachtürmen; der Bunker auf dem höchsten Punkt dient nun als Aussichtsplattform: Die militärischen Grenzen sind verschwunden, doch die geologische Zeit bleibt bestehen.'
 date: 2026-03-23
 category: 'Geography'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Schlammvulkan',
     'Badlands',
     'Kaohsiung',
-    'Bezirk Mituo',
+    'Bezirk Mitu',
     'Wanderweg',
     'Militärrelikte',
   ]
@@ -22,10 +22,10 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Geography/漯底山.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:833f85e006d23e04'
-sourceBodyHash: 'sha256:fa90458e0d20dada'
-translatedAt: '2026-09-12T19:24:15+08:00'
+sourceCommitSha: 'fbc4a394b2'
+sourceContentHash: 'sha256:c66eb20f2787d26d'
+sourceBodyHash: 'sha256:72685fe6bdfef347'
+translatedAt: '2026-12-07T04:01:03.429079+00:00'
 ---
 
 # Luodishan: 53 Meter hoher Küsten-Schlammvulkan, eine Mondlandschaft, die ein militärisches Sperrgebiet hinterlassen hat
@@ -75,27 +75,27 @@ Das Kaohsiung Museum of History veröffentlichte „Die Legende von Luodishans H
 
 Diese Legende kann die geologische Erklärung des Schlammvulkans nicht ersetzen, aber sie bewahrt ein anderes lokales Wissen: Wenn Kinder fragen: „Warum gibt es am Meer einen kleinen Hügel?“, antworten Erwachsene mit vertrauten Bergen, Gottheiten und Ortsnamen. Die geologische Enzyklopädie spricht von Hochdruckfluiden und Schlammsedimentation, die Legende von Berggott und Donnergott. Beide Erzählungen nebeneinander machen Luodishan nicht nur zu vermessener Topografie, sondern auch zu einem Lebensraum, den Einheimische immer wieder betrachten, befragen und weitererzählen. [^4] [^10]
 
-## Eine Runde gehen, drei Maßstäbe lesen
+## Ein Rundgang in drei Maßstäben
 
-Luodishans Haupt-Rundweg ist etwa 2 Kilometer lang, Höhenlage etwa 23 bis 53 Meter, Höhendifferenz etwa 30 Meter, Gehzeit etwa 1 Stunde. Der Belag umfasst Pflastersteine, Holzstegtreppen und Asphalt, die nördliche Außenschleife und die südwestliche Seite haben zusätzlich Erdpfade, manche Abschnitte sind mit Seilen gesichert. Diese Daten stammen aus Wanderprotokollen, die tatsächliche Wegbeschaffenheit kann sich durch Bauarbeiten, Regenzeit oder Wartung ändern. [^6]
+Die Hauptschleife des Luodishan umfasst etwa 2 km, liegt auf einer Höhe von ca. 23 bis 53 Metern mit einem Höhenunterschied von etwa 30 Metern und ist in etwa einer Stunde zu Fuß begehbar. Der Boden besteht aus Steinplatten, Holzstegtreppen und Asphalt; an der Nordseite des Außenrings sowie im Südwesten gibt es zudem Erdpfade, wobei einige Abschnitte mit Seilen zur Unterstützung ausgestattet sind. Diese Angaben basieren auf Wanderroutenaufzeichnungen; die tatsächlichen Bedingungen können sich durch Bauarbeiten, die Regenzeit oder Wartungsmaßnahmen ändern. [^6]
 
-| Betrachtungsmaßstab | Entlang des Weges Erkennbares                                                       | Entsprechende Quellen |
-| ------------------- | ----------------------------------------------------------------------------------- | --------------------- |
-| Landform            | Schlammstein-Badlands, Erosionsrinnen, Schlammvulkan und zwei kleine Schlammquellen | [^1] [^3]             |
-| Militär             | Bunker, Schützengräben, Gräben, Wachtposten und Aussichtspunkt auf dem Hochpunkt    | [^7] [^8]             |
-| Lokal               | Alter Name Aodi-Shan, Tengsong-Kulturschicht, Miluo-Hafen und Küstensiedlungen      | [^5] [^10]            |
+| Betrachtungsskala | Entdeckbare Inhalte entlang des Weges                                                          | Entsprechende Quellen |
+| :---------------- | :--------------------------------------------------------------------------------------------- | :-------------------- |
+| Topografie        | Mudstone-Badlands, Erosionsrinnen, Schlammvulkane und zwei kleine Schlammaustrittsstellen      | [^1] [^3]             |
+| Militär           | Bunker, Schützengräben, Gräben, Posten und Aussichtsplattformen auf strategischen Höhenpunkten | [^7] [^8]             |
+| Lokal             | Alter Name von Luodishan, Tengsong-Kulturschicht, Mituo-Hafen und Küstensiedlungen             | [^5] [^10]            |
 
-Am lohnendsten ist es, den Schritt zu verlangsamen, wenn man vom Grün in die freiliegenden Schlammfelsen tritt. Der vorige Abschnitt mag Baumschatten und Urpflanzen haben, die nächste Kurve öffnet plötzlich graue Rinnen. Sowohl die Kaohsiung-Reise-Website als auch Daten der Stadtregierung Kaohsiung erwähnen, dass der Park gleichzeitig Schlammstein-Badlands, Urpflanzen, Küstenausblick und Militäreinrichtungen aufweist; dieser Wechsel von „Grün – Grauweiß – Tarnfarben“ ist Luodishans markantester visueller Rhythmus. [^2] [^7] [^8]
+Am lohnendsten ist es, den Schritt zu verlangsamen, wenn man vom schattigen Grün zu den freiliegenden Mudstone-Flächen übergeht. Während der erste Abschnitt noch von Bäumen und einheimischer Vegetation geprägt sein mag, erscheinen hinter der nächsten Kurve plötzlich grauweiße Schluchten. Sowohl die Kaohsiung-Reise-Website als auch Informationen der Stadtregierung Kaohsiung weisen darauf hin, dass der Park gleichzeitig Mudstone-Badlands, einheimische Pflanzen, Küstenpanoramen und militärische Anlagen bietet. Dieser Wechsel zwischen „Grün – Grauweiß – Camouflage“ bildet den markantesten visuellen Rhythmus des Luodishan. [^2] [^7] [^8]
 
-Der Bunker auf dem Hochpunkt wurde später zum Aussichtspunkt. Offizielle Aufzeichnungen vermerken: Von der Höhe aus blickt man auf Mituo-Straßenzüge, Groß- und Klein-Gangshan, Nanliao, Yong'an und den Bereich um den Hafen Xingda; bei gutem Wetter reicht der Blick bis in Richtung Taiwanstraße. Früher diente die Höhe der militärischen Beobachtung, heute lädt sie gewöhnliche Besucher ein, Küste und Sonnenuntergang zu betrachten; die Funktion änderte sich, die am Ort verbliebene Erinnerung nicht. [^2] [^7]
+Der Bunker auf dem höchsten Punkt wurde später in eine Aussichtsplattform umgewandelt. Offiziellen Unterlagen zufolge kann man von dort oben die Viertel von Mituo, Daguangshan, Daguangshan, Nanliao, Yongan und den Bereich des Xingda-Hafens überblicken; bei gutem Wetter ist auch ein Blick in Richtung der Taiwanstraße möglich. Während diese Höhe früher militärischen Beobachtungszwecken diente, ermöglicht sie heute Besuchern den Blick auf die Küste und den Sonnenuntergang – die Funktion hat sich geändert, doch die Erinnerung an den Ort bleibt bestehen. [^2] [^7]
 
-An der Nordseite des Parks gab es ursprünglich eine Bergschlucht, später wurde eine treppenförmige Landschafts-Hängebrücke ergänzt, damit der Weg den Geländesprung überqueren kann. Die Brücke selbst ist eine Einrichtung, aber sie erinnert auch daran: Die Route wurde nicht durch Planieren des Hügels zur Ebene angelegt, sondern folgt der ursprünglichen Topografie. [^6] [^7]
+An der Nordseite des Parks gab es ursprünglich eine Schlucht, in die später eine terrassenförmige Landschaftshängebrücke integriert wurde, um den Höhenunterschied des Wanderwegs zu überwinden. Die Hängebrücke ist zwar eine technische Einrichtung, sie erinnert die Besucher jedoch auch daran, dass die Route hier nicht durch das Ebnen der Hügel als ebener Weg angelegt wurde, sondern sich dem ursprünglichen Gelände anpasst. [^6] [^7]
 
 > **📝 Kuratorische Notiz**
-> Am Aussichtspunkt lohnt sich nicht nur „wie weit man sieht“, sondern dass er die Blickrichtung umkehrt: Derselbe Hochpunkt, einst zur Verteidigung genutzt, lädt jetzt die Allgemeinheit ein, hinaufzusteigen und aufs Meer zu schauen.
+> Das Beste an der Aussichtsplattform ist nicht nur die Frage „Wie weit kann man sehen?“, sondern dass sie die Perspektive des Sehens verändert hat: Derselbe erhöhte Punkt, der einst zur Verteidigung diente, lädt heute jedermann dazu ein, hinaufzusteigen und aufs Meer zu schauen.
 
-_Weiterführend: [Luodishan-Naturpark Schlammstein-Landschaft](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG)_
-_Foto: Stadtregierung Kaohsiung, Luodishan-Schlammstein-Landschaft._ [^9]
+_Weiterführende Informationen: [Mudstone-Landschaft im Luodishan-Naturpark](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG)_
+_Fotos: Bilder der Stadtregierung Kaohsiung, Mudstone-Landschaft im Luodishan. [^9]_
 
 ## Berg, Meer und lokale Reiseroute
 
@@ -123,28 +123,28 @@ Steigt man vom Aussichtspunkt hinab, weht der Meereswind weiter von der Westseit
 
 ## Referenzen
 
-[^1]: [Bezirksamt Mituo, Stadt Kaohsiung: Luodishan-Naturpark](https://mituo.kcg.gov.tw/cp.aspx?n=4FA80C03A5F771A1) — Topografischer Umfang, Höhe, Schlammstein-Eigenschaften, Schlammquellen und Parkgeschichte.
+[^1]: [Gemeindeamt Mitu, Kaohsiung: Lodi-Shan Naturpark](https://mituo.kcg.gov.tw/cp.aspx?n=4FA80C03A5F771A1) — Topografischer Bereich, Höhe, Merkmale des Tonsteins, Schlammausbrüche und Geschichte des Parks.
 
-[^2]: [Kaohsiung-Reise-Website: Luodishan-Naturpark](https://khh.travel/zh-tw/attractions/detail/137/) — Landschaft, Einrichtungen, Adresse, Öffnungszeiten und Aussichtsinformationen.
+[^2]: [Kaohsiung Tourismusnetzwerk: Lodi-Shan Naturpark](https://khh.travel/zh-tw/attractions/detail/137/) — Landschaft, Einrichtungen, Adresse, Öffnungszeiten und Informationen zu Aussichtspunkten.
 
-[^3]: [Taiwan Landscape Conservation Network: Luodishan-Schlammvulkan](https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?id=kVsq7hIIvoI=&Sn=48) — Landschaftsregisterdaten, Koordinaten, Schlammstein-Geologie, Militärsperrgeschichte und Schutzbedrohungen.
+[^3]: [Taiwan Landscape Conservation Network: Lodi-Shan Schlammvulkan](https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?id=kVsq7hIIvoI=&Sn=48) — Daten zur Landschaftsregistrierung, Koordinaten, Tonstein-Geologie, militärische Kontrollgeschichte und Erhaltungsbedrohungen.
 
-[^4]: [Zentrum für Geologische Erkundung und Bergbauverwaltung, Wirtschaftsministerium: Geologische Enzyklopädie 〈Schlammvulkan〉](https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite/ct?xItem=143331&ctNode=1233&mp=105) — Entstehungsbedingungen von Land-Schlammvulkanen, Fluid- und Schlammmechanismen.
+[^4]: [Zentrum für geologische Untersuchungen und Bergbaumanagement des Wirtschaftsministeriums: Geologische Enzyklopädie 〈Schlammvulkan〉](https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite/ct?xItem=143331&ctNode=1233&mp=105) — Bildungsbedingungen von terrestrischen Schlammvulkanen, Fluide und Schlammmechanismen.
 
-[^5]: [Bezirksamt Mituo, Stadt Kaohsiung: Mituo-Chronik](https://mituo.kcg.gov.tw/cp.aspx?n=7A70AD4D8EDD3C97) — Dokumentarische Aufzeichnungen zu Aodi-Shan, Tengsong-Kulturschicht und Lokalgeschichte.
+[^5]: [Gemeindeamt Mitu, Kaohsiung: Die große Geschichte von Mitu](https://mituo.kcg.gov.tw/cp.aspx?n=7A70AD4D8EDD3C97) — Dokumentationen über den Aodi-Berg, die Tsatsong-Kulturschicht und die Lokalgeschichte.
 
-[^6]: [Wander-Notizen: Luodishan-Naturpark-Wanderweg](https://hiking.biji.co/index.php?q=trail&act=detail&id=390) — Streckenlänge, Höhendifferenz, Wegetyp, Zeit, Zustandsberichte und Verkehrsanbindung.
+[^6]: [Wandernotizen: Wanderwege im Lodi-Shan Naturpark](https://hiking.biji.co/index.php?q=trail&act=detail&id=390) — Routenlänge, Höhenunterschied, Wegtyp, Dauer, Berichte zum Straßenzustand und Verkehrsinformationen.
 
-[^7]: [Nachrichtenamt der Stadtregierung Kaohsiung: Mituo Luodishan](https://kcginfo.kcg.gov.tw/Publish_Content.aspx?n=A22859B204186560&sms=6A6B57F5FE966020&s=9B156BE7E35FB9F5&chapt=7199&sort=1) — Militärsperrgeschichte, geografische Lage, Hängebrücke, Landschaft und Besuchs-Hinweise.
+[^7]: [Presseabteilung der Stadtverwaltung Kaohsiung: Mitu Lodi-Shan](https://kcginfo.kcg.gov.tw/Publish_Content.aspx?n=A22859B204186560&sms=6A6B57F5FE966020&s=9B156BE7E35FB9F5&chapt=7199&sort=1) — Geschichte der militärischen Kontrolle, geografische Lage, Hängebrücke, Landschaft und Hinweise für Besucher.
 
-[^8]: [Stadtregierung Kaohsiung: Streifzug durch die Vorberge – Halbtages-Muße 〈Mituo Luodishan〉](https://takao.kcg.gov.tw/article/2032) — Militärrelikte, Landschaftsmaßstab, Hängebrücke und Verkehrsanbindung.
+[^8]: [Stadtverwaltung Kaohsiung: Ausflug in die Hügel – Ein halber freier Tag 〈Mitu Lodi-Shan〉](https://takao.kcg.gov.tw/article/2032) — Militärische Überreste, Ausmaß der Landschaft, Hängebrücke und Verkehrsinformationen.
 
-[^9]: [Stadtregierung Kaohsiung Bilder: Luodishan-Schlammstein-Badlands](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG) — Vom Nutzer bereitgestellter direkter Link zu Stadtregierung Kaohsiung Bildern.
+[^9]: [Stadtverwaltung Kaohsiung Bilder: Lodi-Shan Tonstein-Badlands](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG) — Direktlink zu Bildern der Stadtverwaltung Kaohsiung, bereitgestellt von Nutzern.
 
-[^10]: [Kaohsiung Museum of History: Die Legende von Luodishans Herkunft](https://crh.khm.gov.tw/khstory/storyDetail.aspx?ID=247) — Von Zhang Zhenan verfasste lokale Legende und Hintergrundinformationen zu Luodishan.
+[^10]: [Historisches Museum der Stadt Kaohsiung: Legenden über den Ursprung des Lodi-Shan](https://crh.khm.gov.tw/khstory/storyDetail.aspx?ID=247) — Von Zhang Zhenan verfasste lokale Legenden und Hintergrundinformationen zum Lodi-Shan.
 
-[^11]: [Wikimedia Commons: Luodishan-Felsen.jpeg](https://upload.wikimedia.org/wikipedia/commons/4/47/%E6%BC%AF%E5%BA95%E5%B1%B1%E5%B2%A9%E7%9F%B3.jpeg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) — Vom Nutzer bereitgestellter direkter Wikimedia-Bildlink.
+[^11]: [Wikimedia Commons: Lodi-Shan Gestein.jpeg](https://upload.wikimedia.org/wikipedia/commons/4/47/%E6%BC%AF%E5%BA95%E5%B1%B1%E5%B2%A9%E7%9F%B3.jpeg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) — Direktlink zu einem Wikimedia-Bild, bereitgestellt von Nutzern.
 
-[^12]: [Umwelt-Informationszentrum: Shoushan-Nationalpark – Einheimische fordern Aufnahme von Luodishan](https://e-info.org.tw/node/80384) — Policy-Diskussion und Schutzhintergrund der lokalen Forderung zur Aufnahme in den Nationalen Naturpark 2012.
+[^12]: [Umweltinformationszentrum: Aufnahme des Lodi-Shan in den Shoushan Nationalpark durch lokale Initiativen](https://e-info.org.tw/node/80384) — Politische Diskussionen und Erhaltungshintergrund zur lokalen Bemühung um die Eingliederung in den Nationalpark im Jahr 2012.
 
-[^13]: [Bildungsministerium DOC Spaziergang: Reiseplanung Bezirk Mituo, Stadt Kaohsiung](https://itaiwan.moe.gov.tw/docitravel/map_info.php?area=s&docid=319&id=67) — Verknüpfung von Luodishan, Tengsong-Kulturstätte, Nanliao-Küsten-Lichtkorridor und lokalen traditionellen Industrien.
+[^13]: [Bildungsministerium DOC: Reiseplanung für den Bezirk Mitu, Kaohsiung](https://itaiwan.moe.gov.tw/docitravel/map_info.php?area=s&docid=319&id=67) — Eine zusammenhängende Reiseroute über den Lodi-Shan, die Tsatsong-Kulturerbestätte, die Nanliao Küstenkorridor und das lokale traditionelle Gewerbe.

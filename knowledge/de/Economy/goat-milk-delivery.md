@@ -1,13 +1,13 @@
 ---
-title: 'Taiwan-Ziegenmilch: Der Weg von der frischen Lieferung am Morgen zur GGM-zertifizierten Milch'
-description: '1979 legte Li Ming-hsing (李明興) den Grundstein für die Ziegenmilchindustrie in Taiwan. Von den frischen Lieferungen im Morgennebel bis zur Jia Nan Goat Milk, die sieben Prozent des Marktes hält, trägt diese Ziegenmilch die kollektiven Kindheitserinnerungen der Taiwaneser. In jüngster Zeit erlebte dieses traditionelle Abonnementgeschäft durch das soziale "Yang Xiao Bian" (羊小編) auf Threads ein Wiederaufleben und spiegelt die reale Herausforderung des Industrieschwungs im Kontext alter Landwirtschaft und digitaler Medien wider, insbesondere angesichts der sinkenden Geburtenraten.'
+title: 'Taiwanisches Ziegenmilch-Erbe: Vom morgendlichen Lieferdienst bis zum Weg der GGM-zertifizierten reinen Ziegenmilch'
+description: 'Um fünf Uhr morgens stellt der Milchlieferant die Glasflaschen in die grünen Milchkisten vor der Tür – eine Kindheitserinnerung für viele Menschen in Taiwan. Dieser Weg begann 1979 mit nur sechs Ziegen von Li Ming-hsing in Guanmiao, Tainan: 1985 gründeten 108 Ziegenzüchter die Jianan Goat Milk Marketing Cooperative; 1998 wurde die Gelelektrophorese-Methode entwickelt, um die Beimischung von Kuhmilch zu verhindern, was zur Einführung des GGM-Siegels führte. Inmitten der Herausforderungen durch den Geburtenrückgang und importiertes Ziegenmilchpulver belief sich die Gesamtproduktion im Jahr 2024 auf nur noch 10.283 Tonnen. Dieses „tägliche Abonnement-Modell“, das älter ist als Streaming-Plattformen, erlebt jedoch im Jahr 2025 durch die humorvollen Interaktionen der Küstenwache auf Threads eine neue Renaissance.'
 date: 2026-07-30
 category: 'Economy'
 tags:
   [
     'Landwirtschaft',
     'Ziegenmilch',
-    'Jia Nan Goat Milk',
+    'Jianan Ziegenmilch',
     'GGM-Siegel',
     'Ziegenmilch',
     'Genossenschaft',
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為傳統農業轉型應優先談補貼與政策，而非社群行銷敘事的讀者；質疑「情懷行銷」掩蓋產業結構性衰退的評論者。'
 curation: 'incubating'
 translatedFrom: 'Economy/羊奶.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d3d8b87838fde0c1'
 sourceBodyHash: 'sha256:3f673eef58308631'
-translatedAt: '2026-09-19T01:37:32+08:00'
+translatedAt: '2026-12-07T04:04:52.736788+00:00'
 ---
 
 # Taiwan-Ziegenmilch: Der Weg von der frischen Lieferung am Morgen zur GGM-zertifizierten Milch
