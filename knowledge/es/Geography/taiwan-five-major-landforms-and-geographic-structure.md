@@ -1,6 +1,6 @@
 ---
-title: 'Las cinco grandes formas del relieve y la estructura geográfica de Taiwán: de las cordilleras a las llanuras, la fisonomía de la isla'
-description: 'Explora la estructura geográfica única de Taiwán, desde la Cordillera Central hasta las llanuras occidentales, y conoce la diversidad geomorfológica de esta isla'
+title: 'Las cinco grandes formas del relieve y la estructura geográfica de Taiwán: desde montañas hasta llanuras'
+description: 'Desde el nivel del mar hasta la cima del monte Yushan a 3,952 metros, con una distancia horizontal de menos de 150 kilómetros, Taiwán atraviesa cuatro zonas ecológicas: tropical, subtropical, templada y fría. En esta isla de 36,000 km², las montañas ocupan el 29% y las colinas y mesetas el 40%, mientras que las llanuras utilizables representan menos de un tercio, pero sustentan a más de 23 millones de personas. Las cinco grandes cordilleras —Central, Xueshan, Yushan, Alishan y la Cordillera Costera— recorren la isla de norte a sur. Esta estructura asimétrica de "montañas al este y llanuras al oeste" hace que más del 90% de la población viva en la mitad occidental. Esta configuración geográfica es tanto una limitación para el desarrollo de Taiwán como la fuente de su singularidad.'
 date: 2026-03-18
 category: 'Geography'
 tags:
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣五大地形與地理結構.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:51364b574313e11f'
 sourceBodyHash: 'sha256:aa95a7b2cb0e4dcb'
-translatedAt: '2026-09-21T00:58:27+08:00'
+translatedAt: '2026-12-07T04:07:54.988962+00:00'
 ---
 
 # Las cinco grandes formas del relieve y la estructura geográfica de Taiwán: de las cordilleras a las llanuras, la fisonomía de la isla

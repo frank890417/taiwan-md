@@ -1,17 +1,17 @@
 ---
-title: 'Cultura folclórica de Penghu'
-description: 'Cada año, en el décimo quinto día del primer mes lunar, más de doscientas ermitas en Penghu lanzan suerte y apilan cuarenta y siete mil kilos de arroz en montones sobre las mesas de ofrenda. Esta isla, azotada por el viento del noreste durante cuatrocientos años, intercambia tortugas por salidas al mar, atrapa peces con piedras de guijarros durante la bajamar y canta canciones de amor durante todo el invierno para llenar el silencio.'
+title: 'Cultura popular de Penghu'
+description: 'En la noche del Festival de los Faroles de 2025, frente al Templo Longmen Guanyin en Huxi, Penghu, se colocó una tortuga de arroz de 47,000 jin; la persona que lanzó ocho bloques sagrados se la llevó, y al año siguiente debe devolver 48,500 jin. En taiwanés, «tortuga» suena igual que «regreso»; ya en 1767, el subprefecto Hu Jianwei lo registró en los «Anales de Penghu». En la isla donde el monzón del noreste sopla de octubre a marzo del año siguiente, la gente lanza bloques de adivinación para pedir tortugas, construye pesqueras de piedra para atrapar los peces que quedan en la marea baja, y en invierno, cuando no pueden salir al mar, cantan canciones de respuesta improvisadas. Durante más de 250 años, lo que se pide arrodillados ante el templo es siempre lo mismo: que los que van al mar regresen.'
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
     'Penghu',
-    'Festivo de los Linchazos',
-    'Tortuga de la suerte',
-    'Cultura de islas',
-    'Ermitas',
+    'Festival de los Faroles',
+    'Pedir tortugas',
+    'Cultura de islas periféricas',
+    'Templos',
     'Folclore',
-    'Piedras de guijarro',
+    'Pesqueras de piedra',
     'Mazu',
   ]
 subcategory: '離島文化'
@@ -22,10 +22,10 @@ lastHumanReview: true
 readingTime: 12
 imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡片圖暫缺，待補圖'
 translatedFrom: 'Culture/澎湖民俗文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:e71b837d32f8708d'
 sourceBodyHash: 'sha256:9b0e9ffb81c95f4e'
-translatedAt: '2026-09-08T15:54:39+08:00'
+translatedAt: '2026-12-07T04:11:54.166668+00:00'
 ---
 
 # Cultura folclórica de Penghu

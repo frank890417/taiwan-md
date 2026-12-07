@@ -1,17 +1,17 @@
 ---
-title: 'Cultura de la comida con fideos en Taiwán: setenta años desde la harina estadounidense hasta el plato nacional'
-description: 'Desde los asentamientos militares posguerra hasta el escenario internacional, la comida con fideos de Taiwán ha escrito una épica gastronómica de inmigración y tierra natal, comenzando con la harina de ayuda estadounidense y fusionándose con recuerdos provinciales e innovación local.'
+title: 'Cultura de los fideos de Taiwán'
+description: 'En 1895, el pescador Hong Yu-tou vendía cuencos de fideos calientes bajo la tenue luz de linternas de papel frente al templo Shuixian en Tainan; así comenzó la leyenda de los fideos danzi de Du Xiao Yue. En 1949, tras el traslado del gobierno nacionalista a Taiwán, chefs de Sichuan destinados en la base aérea de Gangshan en Kaohsiung utilizaron pasta de chile picante local, carne de res enlatada de ayuda estadounidense y harina de ayuda estadounidense para crear un fideo de res estofado al estilo Sichuan que no provenía de Sichuan. En 1973, los fideos con salsa de soja frita de Wei Lih pioneros la separación de componentes secos y húmedos en los fideos instantáneos secos. Desde recuerdos de tierras lejanas hasta la identidad insular, estos fideos narran cómo la sociedad inmigrante reconstruyó su hogar en una nueva tierra.'
 date: 2026-03-24
 category: 'Food'
 tags:
   [
-    'comida con fideos',
-    'cultura alimentaria',
-    'cocina taiwanesa',
-    'platos de provincias',
-    'cultura de asentamientos militares',
-    'nio-rou mian (fideos de carne de res)',
-    'danzai mian',
+    'Fideos',
+    'Cultura gastronómica',
+    'Cocina taiwanesa',
+    'Cocina de los continentales',
+    'Cultura de los pueblos militares',
+    'Fideos de res',
+    'Fideos danzi',
   ]
 subcategory: '主食與麵食'
 author: 'Taiwan.md'
@@ -19,17 +19,17 @@ featured: true
 lastVerified: 2026-03-24
 lastHumanReview: true
 image: '/article-images/food/tu-hsiao-yue-danzai-noodle-2015.webp'
-imageAlt: 'Danzai Mian de la tienda Do Xiaoyue'
+imageAlt: 'Fideos danzi del restaurante Du Xiao Yue'
 imageCredit: 'Wpcpey / Wikimedia Commons'
 difficulty: 'intermediate'
 readingTime: 15
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Tan_Tsai_Noodle_of_Tu_Hsiao_Yue_2015.jpg'
 translatedFrom: 'Food/台灣麵食文化.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:bd2837ec0fbef900'
 sourceBodyHash: 'sha256:a96dfd18a42fc656'
-translatedAt: '2026-09-22T17:40:43+08:00'
+translatedAt: '2026-12-07T04:15:26.584365+00:00'
 ---
 
 # Cultura de la comida con fideos en Taiwán: una evolución de setenta años desde la harina estadounidense hasta el plato nacional

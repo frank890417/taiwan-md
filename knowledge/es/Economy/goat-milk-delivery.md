@@ -1,17 +1,17 @@
 ---
-title: 'Leche de cabra en Taiwán: desde las cajas de reparto matutino hasta el camino de la leche pura con certificación GGM'
-description: 'En 1979, Li Ming-hsing plantó la semilla de la industria de la leche de cabra en Guanmiao, Taiwán. Desde las cajas de reparto entre la niebla del amanecer hasta la Cooperativa Jianan, que posee el 70% del mercado, esta botella de leche de cabra contiene los recuerdos colectivos de la infancia taiwanesa. Recientemente, a través de la interacción en redes sociales del "Editor de Cabras", esta antigua industria de suscripción ha vuelto a ser tendencia en Threads, mostrando la tensión única entre la agricultura tradicional y el contexto digital, reflejando también la presión real de la transformación industrial ante la baja natalidad.'
+title: 'Leche de cabra en Taiwán: desde las cajas de entrega matutina hasta el camino de la leche pura con certificación GGM'
+description: 'A las cinco de la mañana, cuando los repartidores colocan las botellas de vidrio en las cajas verdes de entrega en la puerta, se despiertan los recuerdos de infancia de muchos taiwaneses. Este camino comenzó en 1979 con las 6 cabras de Li Ming-hsing en Guanmiao, Tainan: en 1985, 108 productores fundaron la Cooperativa de Comercialización de Leche de Cabra de Jianan; en 1998, se desarrolló el método de electroforesis de gel para prevenir la mezcla con leche de vaca, lo que dio origen a la marca GGM. Bajo la presión de la baja natalidad y la leche de cabra en polvo importada, la producción total en 2024 fue de solo 10,283 toneladas métricas; sin embargo, este sistema de «suscripción diaria», anterior incluso a las plataformas de streaming, ha vuelto a ganar popularidad en 2025 gracias a la interacción de los «editores de cabras» en Threads.'
 date: 2026-07-30
 category: 'Economy'
 tags:
   [
     'Agricultura',
-    'leche de cabra',
-    'Cooperativa Jianan',
-    'sello GGM',
-    'leche de cabra pura',
-    'cooperativas',
-    'recuerdos de la infancia',
+    'Leche de cabra',
+    'Leche de cabra Jianan',
+    'Marca GGM',
+    'Leche de cabra',
+    'Cooperativa',
+    'Recuerdos de la infancia',
   ]
 subcategory: '農業經濟'
 author: 'Taiwan.md Contributors'
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為傳統農業轉型應優先談補貼與政策，而非社群行銷敘事的讀者；質疑「情懷行銷」掩蓋產業結構性衰退的評論者。'
 curation: 'incubating'
 translatedFrom: 'Economy/羊奶.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d3d8b87838fde0c1'
 sourceBodyHash: 'sha256:3f673eef58308631'
-translatedAt: '2026-08-09T10:51:39+08:00'
+translatedAt: '2026-12-07T04:02:49.285051+00:00'
 ---
 
 # Leche de cabra en Taiwán: desde las cajas de reparto matutino hasta el camino de la leche pura con certificación GGM

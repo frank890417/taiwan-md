@@ -1,9 +1,9 @@
 ---
 title: 'Características geográficas y formación de la isla de Taiwán'
-description: 'Explora las características geográficas únicas de Taiwán, desde el movimiento de las placas hasta la estructura del terreno, y descubre los misterios naturales de la isla de Formosa'
+description: 'La placa del Mar Filipino empuja hacia el noroeste la placa Euroasiática a una velocidad de 8,2 cm por año, lo que ha provocado que Taiwán emerja del fondo marino hasta convertirse en una isla montañosa. Desde el nivel del mar hasta el monte Yushan, de 3952 metros, la distancia horizontal es de menos de 150 km. Las cinco grandes cordilleras están dispuestas en formación de vuelo de ganso, y el río Zhuoshui, el más largo, tiene solo 186,6 km. El movimiento orogénico continúa, dejando 36 fallas activas declaradas; el gran terremoto del 21 de septiembre de 1999 fue causado por el desplazamiento de la falla de Chelongpu, cobrándose 2415 vidas. Desde entonces, Taiwán comenzó a establecer un sistema de gestión de zonas geológicamente sensibles, transformando directamente la investigación geográfica en políticas de prevención de desastres.'
 date: 2026-03-18
 category: 'Geography'
-tags: ['Geografía', 'Geología', 'Isla', 'Movimiento de placas', 'Relieve']
+tags: ['geografía', 'geología', 'isla', 'movimiento de placas', 'topografía']
 subcategory: '島嶼與海洋'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣島嶼地理特色與形成.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d82f573c8035bd6e'
 sourceBodyHash: 'sha256:e12316843009e7dd'
-translatedAt: '2026-09-21T00:58:27+08:00'
+translatedAt: '2026-12-07T04:05:41.625015+00:00'
 ---
 
 # Características geográficas y formación de la isla de Taiwán

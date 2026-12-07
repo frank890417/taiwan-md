@@ -1,18 +1,18 @@
 ---
-title: 'Luodishan: un volcán de lodo costero de 53 metros, el paisaje lunar que dejó una zona militar restringida'
-description: 'El Luodishan de Mituo, Kaohsiung, combina badlands de lutita, dos pequeños respiraderos de lodo y vestigios bélicos en un circuito de unos 2 km que muestra cómo el control militar preservó el paisaje costero.'
+title: 'Luodishan: volcán de lodo costero de 53 metros de altura, paisaje lunar dejado por la zona militar restringida'
+description: 'Dos respiraderos de lodo de aproximadamente 3 a 5 centímetros de diámetro se esconden en el Luodishan de unos 53 metros de altura en Mituo, Kaohsiung. El "Chongxiu Fujian Taiwan Fu Zhi" de 1742 ya registraba el nombre "Aodi Shan"; desde la época de la ocupación japonesa se planificó como zona de control militar, y tras la retirada de las fuerzas militares en 2006 y su traspaso a la oficina del distrito de Mituo, se convirtió gradualmente en un parque natural. Hoy, al recorrer el sendero circular de aproximadamente 2 kilómetros, coexisten las tierras baldías de lutita grisácea con búnkeres, trincheras y puestos de vigilancia; el búnker en el punto más alto se ha convertido en un mirador: la línea militar se retiró, pero el tiempo geológico no.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'geografía',
-    'naturaleza',
-    'volcán de lodo',
-    'badlands',
+    'Geografía',
+    'Naturaleza',
+    'Volcán de lodo',
+    'Tierras baldías',
     'Kaohsiung',
-    'distrito de Mituo',
-    'sendero',
-    'vestigios militares',
+    'Distrito de Mituo',
+    'Sendero',
+    'Restos militares',
   ]
 subcategory: '地標'
 author: 'idlccp02'
@@ -22,10 +22,10 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Geography/漯底山.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:833f85e006d23e04'
-sourceBodyHash: 'sha256:fa90458e0d20dada'
-translatedAt: '2026-09-18T00:53:02+08:00'
+sourceCommitSha: 'fbc4a394b2'
+sourceContentHash: 'sha256:c66eb20f2787d26d'
+sourceBodyHash: 'sha256:72685fe6bdfef347'
+translatedAt: '2026-12-07T03:53:55.652982+00:00'
 ---
 
 # Luodishan: un volcán de lodo costero de 53 metros, el paisaje lunar que dejó una zona militar restringida
@@ -75,27 +75,27 @@ El Museo de Historia de la Ciudad de Kaohsiung publica «Leyenda del origen del 
 
 Esta leyenda no reemplaza la explicación geológica del volcán de lodo, pero preserva otro tipo de saber local: cómo los adultos responden con montes, deidades y topónimos familiares cuando un niño pregunta «¿por qué hay una colina junto al mar?». La enciclopedia geológica habla de fluidos a alta presión y sedimentación de lodo; la leyenda habla de dioses de la montaña y del trueno. Juntas, las dos narrativas hacen del Luodishan no solo un relieve medido, sino un escenario de vida que los vecinos han mirado, preguntado y contado una y otra vez.[^4] [^10]
 
-## Una vuelta, tres escalas de lectura
+## Dar una vuelta, leer tres escalas
 
-El circuito principal del Luodishan ronda los 2 km, con cotas entre 23 y 53 metros y un desnivel de unos 30 metros; se recorre en aproximadamente 1 hora. El firme incluye baldosas, escalones de pasarela de madera y asfalto; el anillo exterior norte y el suroeste tienen tramos de senda de tierra, y algunos sectores disponen de cuerdas de apoyo. Estos datos proceden de registros de senderismo; el estado real puede variar por obras, temporada de lluvias o mantenimiento.[^6]
+La ruta circular principal del Luodishan tiene unos 2 kilómetros, con una altitud de entre 23 y 53 metros, un desnivel de unos 30 metros y se recorre a pie en aproximadamente 1 hora. El pavimento incluye baldosas, escaleras de pasarela de madera y asfalto; en el anillo exterior norte y en el suroeste hay además senderos de tierra, y algunos tramos disponen de cuerdas de apoyo. Estos datos proceden de registros de rutas de senderismo; las condiciones reales del camino pueden seguir cambiando por obras, temporada de lluvias o mantenimiento.[^6]
 
-| Escala de observación | Qué se puede identificar en el recorrido                                                      | Fuentes    |
-| --------------------- | --------------------------------------------------------------------------------------------- | ---------- |
-| Relieve               | Badlands de lutita, cárcavas, volcán de lodo y dos pequeños respiraderos                      | [^1] [^3]  |
-| Militar               | Búnkeres, trincheras, fosos, puestos de vigilancia y mirador en el punto alto                 | [^7] [^8]  |
-| Local                 | Antiguo nombre Aodi Shan, capa cultural de Tengsong, puerto de Miluo y asentamientos costeros | [^5] [^10] |
+| Escala de observación | Contenido reconocible a lo largo del recorrido                                                     | Fuentes correspondientes |
+| --------------------- | -------------------------------------------------------------------------------------------------- | ------------------------ |
+| Relieve               | Tierras baldías de lutita, surcos de erosión, volcanes de lodo y dos pequeños respiraderos de lodo | [^1] [^3]                |
+| Militar               | Búnkeres, fosos, trincheras, puestos de guardia y mirador en el punto más alto                     | [^7] [^8]                |
+| Local                 | Antiguo nombre de Aodishan, capa cultural de Tengsong, puerto de Miro y asentamientos costeros     | [^5] [^10]               |
 
-Lo que más merece frenar el paso es el momento en que se pasa de la sombra verde a la lutita desnuda. Un tramo puede tener arbolado y plantas nativas, y en la siguiente curva aparecen de golpe cárcavas grisáceas. Tanto la web de turismo de Kaohsiung como los datos municipales mencionan que el parque reúne badlands de lutita, flora nativa, vistas al mar e instalaciones militares; esa alternancia «verde — grisáceo — camuflaje» es el ritmo visual más nítido del Luodishan.[^2] [^7] [^8]
+Lo que más merece la pena tomarse con calma es el momento en que se pasa de la sombra verde a la lutita expuesta. El tramo anterior puede tener sombra de árboles y plantas nativas, y en la siguiente curva aparecen de pronto barrancos grisáceos. Tanto la web de turismo de Kaohsiung como los datos del gobierno municipal de Kaohsiung mencionan que el parque cuenta a la vez con tierras baldías de lutita, plantas nativas, vistas al mar e instalaciones militares; esta alternancia de «verde — grisáceo — camuflaje» es precisamente el ritmo visual más nítido del Luodishan.[^2] [^7] [^8]
 
-El búnker del punto alto se ha convertido en mirador. Las fuentes oficiales consignan que desde allí se divisan el casco urbano de Mituo, el Gran y el Pequeño Gangshan, Nanzhuo, Yong'an y la zona del puerto de Xingda; con buen tiempo también se ve hacia el estrecho de Taiwán. Antes esa altura servía para observación militar; ahora invita al público a ver la costa y la puesta de sol. La función cambió, pero la memoria del lugar permanece.[^2] [^7]
+El búnker del punto más alto se convirtió después en mirador. Según los datos oficiales, desde lo alto se divisan el barrio de Mituo, el Gran y Pequeño Gangshan, Niaoliao, Yong'an y la zona del puerto de Singda; con buen tiempo también se puede ver en dirección al Estrecho de Taiwán. Antes la altura servía para la observación militar, ahora permite a los visitantes contemplar la costa y el atardecer; la función cambió, pero la memoria que dejó el lugar no ha desaparecido.[^2] [^7]
 
-En el flanco norte había una hondonada que luego se salvó con un puente colgante escalonado, permitiendo que el sendero franquee el desnivel. El puente es una instalación, pero también recuerda al caminante que el trazado no allanó la colina para hacer una pista plana, sino que sigue el relieve original.[^6] [^7]
+En el lado norte del parque había originalmente un barranco de montaña; después se añadió un puente colgante escalonado para que el sendero pudiera salvar el desnivel del terreno. El puente colgante es en sí una instalación, pero también recuerda al visitante: la ruta aquí no se trazó allanando la colina para hacer un camino llano, sino que se dispuso siguiendo el relieve original.[^6] [^7]
 
 > **📝 Nota del curador**
-> Lo que más vale la pena en el mirador no es solo «hasta dónde se ve», sino que invierte la dirección de la mirada: el mismo punto alto que servía para defender, ahora invita a la gente común a subir y mirar el mar.
+> Lo que más merece la pena ver en el mirador no es solo «hasta dónde se ve», sino que invirtió la dirección del poder de mirar: la misma altura, antes usada para defender, ahora invita a la gente común a subir y mirar el mar.
 
-_Ver también: [Paisaje de lutita del parque natural del Luodishan](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG)_
-_Foto: Gobierno de la ciudad de Kaohsiung, paisaje de lutita del Luodishan._ [^9]
+_Extensión: [Paisaje de lutita del parque natural del Luodishan](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG)_
+_Foto: Gobierno municipal de Kaohsiung, paisaje de lutita del Luodishan._ [^9]
 
 ## Montaña, mar y recorrido local
 
@@ -123,28 +123,28 @@ Al bajar del mirador, el viento del mar sigue soplando desde el oeste, y las cá
 
 ## Referencias
 
-[^1]: [Oficina distrital de Mituo, ciudad de Kaohsiung: Parque natural del Luodishan](https://mituo.kcg.gov.tw/cp.aspx?n=4FA80C03A5F771A1) — Alcance del relieve, cota, características de la lutita, respiraderos e historia del parque.
+[^1]: [Oficina del Distrito de Mituo, Ciudad de Kaohsiung: Parque Natural de Luodishan](https://mituo.kcg.gov.tw/cp.aspx?n=4FA80C03A5F771A1) — Alcance topográfico, altitud, características de la lutita, bocas de erupción de lodo e historia del parque.
 
-[^2]: [Web de turismo de Kaohsiung: Parque natural del Luodishan](https://khh.travel/zh-tw/attractions/detail/137/) — Paisaje, instalaciones, dirección, horario y datos del mirador.
+[^2]: [Red de Turismo de Kaohsiung: Parque Natural de Luodishan](https://khh.travel/zh-tw/attractions/detail/137/) — Paisaje, instalaciones, dirección, horario de apertura e información de miradores.
 
-[^3]: [Red de conservación paisajística de Taiwán: Volcán de lodo del Luodishan](https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?id=kVsq7hIIvoI=&Sn=48) — Datos de inventario paisajístico, coordenadas, geología de lutita, historia de zona militar y amenazas de conservación.
+[^3]: [Red de Conservación del Paisaje de Taiwán: Volcán de Lodo de Luodishan](https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?id=kVsq7hIIvoI=&Sn=48) — Datos de registro del paisaje, coordenadas, geología de lutita, historia de control militar y amenazas de conservación.
 
-[^4]: [Centro de Estudios Geológicos y Gestión Minera del Ministerio de Asuntos Económicos: Enciclopedia geológica «Volcán de lodo»](https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite/ct?xItem=143331&ctNode=1233&mp=105) — Condiciones de formación, mecanismo de fluidos y lodo en volcanes de lodo terrestres.
+[^4]: [Centro de Estudios Geológicos y Gestión Minera del Ministerio de Asuntos Económicos: Enciclopedia Geológica <Volcán de Lodo>](https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite/ct?xItem=143331&ctNode=1233&mp=105) — Condiciones de formación de volcanes de lodo terrestres, mecanismos de fluidos y lodo.
 
-[^5]: [Oficina distrital de Mituo, ciudad de Kaohsiung: Grandes efemérides de Mituo](https://mituo.kcg.gov.tw/cp.aspx?n=7A70AD4D8EDD3C97) — Registros documentales de Aodi Shan, capa cultural de Tengsong e historia local.
+[^5]: [Oficina del Distrito de Mituo, Ciudad de Kaohsiung: Grandes Acontecimientos de Mituo](https://mituo.kcg.gov.tw/cp.aspx?n=7A70AD4D8EDD3C97) — Registros documentales de Aodishan, capa cultural de Tengsong e historia local.
 
-[^6]: [Notas de senderismo: Parque natural del Luodishan](https://hiking.biji.co/index.php?q=trail&act=detail&id=390) — Longitud, desnivel, tipología de sendero, tiempo, partes de estado y datos de transporte.
+[^6]: [Notas de Senderismo: Sendero del Parque Natural de Luodishan](https://hiking.biji.co/index.php?q=trail&act=detail&id=390) — Longitud de la ruta, desnivel, tipo de sendero, tiempo, informes de condiciones del camino e información de transporte.
 
-[^7]: [Oficina de noticias del gobierno municipal de Kaohsiung: Luodishan de Mituo](https://kcginfo.kcg.gov.tw/Publish_Content.aspx?n=A22859B204186560&sms=6A6B57F5FE966020&s=9B156BE7E35FB9F5&chapt=7199&sort=1) — Evolución de la zona militar, ubicación geográfica, puente colgante, paisaje y avisos para la visita.
+[^7]: [Oficina de Noticias del Gobierno de la Ciudad de Kaohsiung: Mituo Luodishan](https://kcginfo.kcg.gov.tw/Publish_Content.aspx?n=A22859B204186560&sms=6A6B57F5FE966020&s=9B156BE7E35FB9F5&chapt=7199&sort=1) — Historia del control militar, ubicación geográfica, puente colgante, paisaje y recordatorios para la visita.
 
-[^8]: [Gobierno municipal de Kaohsiung: Paseo por las colinas suburbanas · medio día de ocio «Luodishan de Mituo»](https://takao.kcg.gov.tw/article/2032) — Vestigios militares, escala del paisaje, puente colgante e información de transporte.
+[^8]: [Gobierno de la Ciudad de Kaohsiung: Paseo por las Colinas Suburbanas · Medio Día de Ocio <Mituo Luodishan>](https://takao.kcg.gov.tw/article/2032) — Restos militares, escala del paisaje, puente colgante e información de transporte.
 
-[^9]: [Imágenes del gobierno municipal de Kaohsiung: Badlands de lutita del Luodishan](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG) — Enlace directo a imagen proporcionada por el gobierno municipal de Kaohsiung.
+[^9]: [Imágenes del Gobierno de la Ciudad de Kaohsiung: Tierras Baldías de Lutita de Luodishan](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG) — Enlace directo a imagen del Gobierno de la Ciudad de Kaohsiung proporcionado por el usuario.
 
-[^10]: [Museo de Historia de la Ciudad de Kaohsiung: Leyenda del origen del Luodishan](https://crh.khm.gov.tw/khstory/storyDetail.aspx?ID=247) — Leyenda local y datos de fondo del Luodishan, por Chang Che-nan.
+[^10]: [Museo de Historia de la Ciudad de Kaohsiung: Leyenda del Origen de Luodishan](https://crh.khm.gov.tw/khstory/storyDetail.aspx?ID=247) — Leyenda local e información de fondo de Luodishan escrita por Zhang Zhenan.
 
-[^11]: [Wikimedia Commons: Roca del Luodishan.jpeg](https://upload.wikimedia.org/wikipedia/commons/4/47/%E6%BC%AF%E5%BA95%E5%B1%B1%E5%B2%A9%E7%9F%B3.jpeg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) — Enlace directo a imagen proporcionada por Wikimedia.
+[^11]: [Wikimedia Commons: Roca de Luodishan.jpeg](https://upload.wikimedia.org/wikipedia/commons/4/47/%E6%BC%AF%E5%BA95%E5%B1%B1%E5%B2%A9%E7%9F%B3.jpeg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) — Enlace directo a imagen de Wikimedia proporcionado por el usuario.
 
-[^12]: [Centro de Información Ambiental: Vecinos piden integrar Luodishan en el Parque Natural Nacional de Shoushan](https://e-info.org.tw/node/80384) — Debate político y trasfondo de conservación de 2012 sobre la integración en el parque nacional.
+[^12]: [Centro de Información Ambiental: Discusión Local para Incluir Luodishan en el Parque Natural Nacional de Shoushan](https://e-info.org.tw/node/80384) — Discusión política y contexto de conservación de 2012 sobre la solicitud local de inclusión en el parque natural nacional.
 
-[^13]: [Ministerio de Educación «Walking DOC»: Planificación de recorrido por el distrito de Mituo, Kaohsiung](https://itaiwan.moe.gov.tw/docitravel/map_info.php?area=s&docid=319&id=67) — Ruta que enlaza Luodishan, yacimiento cultural de Tengsong, galería de luz costera de Nanzhuo e industrias tradicionales locales.
+[^13]: [Ministerio de Educación - Documento de Recorrido: Planificación de Itinerario del Distrito de Mituo, Ciudad de Kaohsiung](https://itaiwan.moe.gov.tw/docitravel/map_info.php?area=s&docid=319&id=67) — Itinerario conectado que incluye Luodishan, el sitio cultural de Tengsong, el Corredor Costero de Nanliao y las industrias tradicionales locales.
