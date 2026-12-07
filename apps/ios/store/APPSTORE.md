@@ -26,7 +26,7 @@
 
 **副標題**（30 字內）：台灣開源知識庫，離線也能讀
 
-**宣傳文字**（170 字內）：一千多篇有出處的台灣長文，13 種語言，沒有網路也能讀、也能搜。內容每天跟網站同步。
+**宣傳文字**（170 字內）：一千多篇有出處的台灣長文，13 種語言，沒有網路也能讀、也能搜。內容定期更新。
 
 **描述**：
 
@@ -54,7 +54,7 @@ Taiwan.md 是一個開源的台灣知識庫。一千多篇策展長文，從二�
 
 **Subtitle**: Open knowledge of Taiwan, offline
 
-**Promotional text**: 1,000+ sourced long-form articles about Taiwan in 13 languages. Read and search everything without a connection; content syncs with the website daily.
+**Promotional text**: 1,000+ sourced long-form articles about Taiwan in 13 languages. Read and search everything without a connection; content is updated regularly.
 
 **Description**:
 

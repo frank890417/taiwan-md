@@ -87,9 +87,9 @@ struct PacksView: View {
                     }
                 }
             } footer: {
-                Text(L.t("內容每天跟網站同步。每個語言約 9–12 MB，下載後完全離線可用。",
-                         "Content syncs with the website daily. Each language is about 9–12 MB and works fully offline once downloaded.",
-                         "コンテンツは毎日サイトと同期します。各言語 9〜12 MB ほどで、ダウンロード後は完全にオフラインで使えます。"))
+                Text(L.t("內容會定期更新。每個語言約 9–12 MB，下載後完全離線可用。",
+                         "Content is updated regularly. Each language is about 9–12 MB and works fully offline once downloaded.",
+                         "コンテンツは定期的に更新されます。各言語 9〜12 MB ほどで、ダウンロード後は完全にオフラインで使えます。"))
             }
             Section(L.t("語言", "Languages", "言語")) {
                 ForEach(ContentLanguage.allCases) { lang in

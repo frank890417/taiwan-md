@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """
-send-email-resend.py — Resend API 寄信 helper
+send-email-resend.py — 週報寄信 helper（檔名沿用，2026-12-07 起預設走 Cloudflare）
 
-從 ~/.config/taiwan-md/credentials/resend.key 讀 API key（永遠不從 stdin 接、不複述、
-不寫進 log），把 markdown 檔轉成 HTML email 寄出。
+把 markdown 檔轉成 HTML email 寄出。兩條傳輸：
+  cloudflare（預設）：POST 到 taiwanmd-weekly-mail Worker（workers/weekly-mail），
+      由它用 Cloudflare Email Service 寄。密鑰從 CF_MAIL_RELAY_KEY 或
+      ~/.config/taiwan-md/credentials/cf-mail-relay.key 讀。寄件人由 Worker 固定。
+  resend（--transport resend）：舊路徑。Resend 帳號 2026-11 被停用，保留只為還原。
+密鑰永遠不從 stdin 接、不複述、不寫進 log。
 
 Usage（單收件人，向後相容）:
     python3 scripts/tools/send-email-resend.py \\
@@ -16,8 +20,11 @@ Usage（BCC 廣播給共生圈，v2）:
         --reply-to <email> --audience-footer
 
 Env override:
-    RESEND_API_KEY  (取代讀檔；CI/Routine 用)
-    RESEND_FROM     (取代預設 onboarding@resend.dev)
+    CF_MAIL_RELAY_KEY   (cloudflare 傳輸：取代讀檔)
+    CF_MAIL_RELAY_URL   (cloudflare 傳輸：取代預設 Worker 網址)
+    WEEKLY_MAIL_TRANSPORT  (cloudflare｜resend)
+    RESEND_API_KEY  (resend 傳輸：取代讀檔；CI/Routine 用)
+    RESEND_FROM     (resend 傳輸：取代預設 onboarding@resend.dev)
 
 Exit code: 0 = sent（或 --dry-run 成功渲染），非 0 = fail（含 Resend response body 寫 stderr）
 """
@@ -36,6 +43,9 @@ from pathlib import Path
 DEFAULT_FROM = 'Taiwan.md <onboarding@resend.dev>'
 KEY_PATH = Path.home() / ".config/taiwan-md/credentials/resend.key"
 RESEND_ENDPOINT = "https://api.resend.com/emails"
+
+CF_RELAY_URL = "https://taiwanmd-weekly-mail.cheyuwu.workers.dev"
+CF_RELAY_KEY_PATH = Path.home() / ".config/taiwan-md/credentials/cf-mail-relay.key"
 
 # 連結改寫預設值（見 --link-base-repo / --site-base / --md-dir）
 DEFAULT_LINK_BASE_REPO = "https://github.com/frank890417/taiwan-md/blob/main"
@@ -71,6 +81,19 @@ def load_key() -> str:
     if KEY_PATH.stat().st_mode & 0o077:
         print(f"⚠️  {KEY_PATH} 權限太寬 — 建議 chmod 600", file=sys.stderr)
     return KEY_PATH.read_text().strip()
+
+
+def load_relay_key() -> str:
+    env = os.environ.get("CF_MAIL_RELAY_KEY", "").strip()
+    if env:
+        return env
+    if not CF_RELAY_KEY_PATH.exists():
+        print(f"❌ Cloudflare relay key not found: {CF_RELAY_KEY_PATH}", file=sys.stderr)
+        print("   Set CF_MAIL_RELAY_KEY env or place key at the path above (chmod 600).", file=sys.stderr)
+        sys.exit(2)
+    if CF_RELAY_KEY_PATH.stat().st_mode & 0o077:
+        print(f"⚠️  {CF_RELAY_KEY_PATH} 權限太寬 — 建議 chmod 600", file=sys.stderr)
+    return CF_RELAY_KEY_PATH.read_text().strip()
 
 
 # ─────────────────────────────────────────────────────────
@@ -420,12 +443,54 @@ def send(
         return {"status": -1, "body": "", "error": str(e)}
 
 
+def send_cf(
+    api_key: str,
+    to: str,
+    from_: str,  # 不用：寄件人由 Worker 固定（參數只為跟 send() 同介面）
+    subject: str,
+    html: str,
+    text: str,
+    reply_to: str | None = None,
+    bcc: list[str] | None = None,
+) -> dict:
+    """經 taiwanmd-weekly-mail Worker 寄出。回傳形狀同 send()：status 200 且 body.ok 才算成功。"""
+    payload = {"to": [to], "subject": subject, "html": html, "text": text}
+    if bcc:
+        payload["bcc"] = bcc
+    if reply_to:
+        payload["reply_to"] = reply_to
+    base = os.environ.get("CF_MAIL_RELAY_URL", CF_RELAY_URL).rstrip("/")
+    req = urllib.request.Request(
+        f"{base}/send",
+        data=json.dumps(payload).encode("utf-8"),
+        method="POST",
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Content-Type": "application/json",
+            "User-Agent": "taiwan-md-weekly-report/1.1 (+https://taiwan.md)",
+            "Accept": "application/json",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            body = json.loads(resp.read().decode())
+            # Worker 回 200 一定帶 ok:true；仍檢查，避免中間層回 200 的錯誤頁被當成寄出
+            status = resp.status if isinstance(body, dict) and body.get("ok") is True else -2
+            return {"status": status, "body": body}
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", errors="replace")
+        return {"status": e.code, "body": body, "error": str(e)}
+    except Exception as e:
+        return {"status": -1, "body": "", "error": str(e)}
+
+
 def _chunk_list(items: list[str], size: int):
     for i in range(0, len(items), size):
         yield items[i : i + size]
 
 
 def send_broadcast(
+    sender,
     api_key: str,
     to: str,
     from_: str,
@@ -444,10 +509,10 @@ def send_broadcast(
         if idx > 1:
             print(
                 f"[send-email] ⚠️  chunk {idx}/{total}: Resend 沒有純 bcc 寄送模式，"
-                f"這批會重複寄一封給主收件人 {to!r}（預期內的重複遞送）",
+                f"這批會重複寄一封給主收件人（預期內的重複遞送）",
                 file=sys.stderr,
             )
-        result = send(api_key, to, from_, subject, html, text, reply_to=reply_to, bcc=chunk)
+        result = sender(api_key, to, from_, subject, html, text, reply_to=reply_to, bcc=chunk)
         status = result.get("status")
         body = result.get("body")
         msg_id = body.get("id") if isinstance(body, dict) else None
@@ -470,6 +535,12 @@ def main():
     ap.add_argument("--subject", required=True)
     ap.add_argument("--markdown", required=True, help="Path to markdown file")
     ap.add_argument("--from", dest="from_", default=os.environ.get("RESEND_FROM", DEFAULT_FROM))
+    ap.add_argument(
+        "--transport",
+        choices=["cloudflare", "resend"],
+        default=os.environ.get("WEEKLY_MAIL_TRANSPORT", "cloudflare"),
+        help="cloudflare（預設，經 taiwanmd-weekly-mail Worker）｜resend（舊路徑，帳號已被停用）",
+    )
     ap.add_argument("--bcc", help="Comma-separated BCC recipients, e.g. a@x.com,b@y.com")
     ap.add_argument(
         "--bcc-from-json",
@@ -546,8 +617,11 @@ def main():
         md_dir=args.md_dir,
     )
 
+    sender_note = (
+        "（寄件人由 Worker 固定，--from 不生效）" if args.transport == "cloudflare" else f" from={args.from_!r}"
+    )
     print(
-        f"[send-email] to={args.to} subject={args.subject!r} from={args.from_!r} "
+        f"[send-email] transport={args.transport} to={args.to} subject={args.subject!r}{sender_note} "
         f"reply_to={args.reply_to!r} bcc={len(bcc_list)} recipients",
         file=sys.stderr,
     )
@@ -557,15 +631,18 @@ def main():
         html_bytes = len(html.encode("utf-8"))
         out_path.write_text(html, encoding="utf-8")
         print(
-            f"[send-email] DRY RUN — no Resend API call made; "
+            f"[send-email] DRY RUN — no mail sent, no API call made; "
             f"wrote html_bytes={html_bytes} to {out_path}",
             file=sys.stderr,
         )
         sys.exit(0)
 
-    api_key = load_key()
+    if args.transport == "cloudflare":
+        sender, api_key = send_cf, load_relay_key()
+    else:
+        sender, api_key = send, load_key()
     _results, any_failed = send_broadcast(
-        api_key, args.to, args.from_, args.subject, html, md, args.reply_to, bcc_list
+        sender, api_key, args.to, args.from_, args.subject, html, md, args.reply_to, bcc_list
     )
     if any_failed:
         sys.exit(1)
