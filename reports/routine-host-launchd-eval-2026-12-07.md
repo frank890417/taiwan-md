@@ -3,7 +3,7 @@ title: 'routine 宿主評估：mouhouse 從 Claude Desktop 排程改成 launchd�
 description: '哲宇問「能不能像 Mac Studio 那樣透過程式自動掛上去、轉過去會不會比較好」。結論：分批遷。現役 14 條裡 12 條可以搬（其中 2 條要先改寫一步），從沒建成的 review-stock 直接用新做法建；讀社群的 spore-harvest 與讀信的 supporters 兩條在長效權杖下官方明寫接不上，先留 Desktop 或改寫。本報告只評估，沒有動任何排程。'
 type: 'audit-doc'
 status: 'active'
-current_version: 'v1.0'
+current_version: 'v1.1'
 last_updated: 2026-12-07
 last_session: '2026-12-07-routine-host-launchd-eval'
 related:
@@ -193,6 +193,27 @@ Desktop 贏的只有兩樣：⑥ 的關機補跑，以及它內建 Chrome 擴充
 
 ---
 
+## 8. 執行紀錄（2026-12-07 晚，哲宇：「先幫我把安全的遷移好，然後都要記得妥善驗證跟紀錄」）
+
+做法跟 §5 的草案有一處不同：不用 routine-sync 檔尾的一次性指令逐批停用 Desktop，改成讓兩邊自己對得上。runner 開跑前讀 Desktop 的 `scheduled-tasks.json`，同一條在 Desktop 還開著就讓位；routine-sync 每天 05:30 依 `routine_host.py ready` 決定 Desktop 那條該關還是該開。這樣 plist 可以先全部載入不會雙跑，回滾也只是 Desktop 那條重新打開。SSOT 沒有搬家：cron 與模型仍只在 ROUTINE.md 排程表，新增的 `docs/semiont/routine-hosts.json` 只寫哪條歸 launchd、逾時多久。設計細節在 ROUTINE.md 註 ²⁹。
+
+第一批登記八條（不依賴 Desktop 專屬工具）：embeddings、feedback-triage、terminology-trends、distill、self-evolve、news-lens、babel、maintainer。weekly-report 與 routine-audit 原列「直接搬」，但體檢那步要讀排程器清單，先留在 Desktop，等那步改讀 runner 紀錄再搬。
+
+| 步驟                                | 結果                                                                                                      | 證據                                                     |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| 本機假 claude 測六種情境            | 讓位、正常跑、額度用完、不在宿主表、逾時、讀不到 Desktop 狀態，全部照設計；權杖沒有出現在任何 log 或紀錄  | 本 session 測試輸出                                      |
+| live dump 合併                      | Desktop 還開著的條目不合併；切換後的條目以 `host: launchd` 取代 Desktop 那筆                              | `routine-live-normalize.py` 測試後還原，沒有提交測試產物 |
+| 推上 main、mouhouse 拉下            | `e6009babd5`；mouhouse 以 merge 拉下（本機有 babel 產線的分岔，照 routine 平常做法）                      | git log                                                  |
+| mouhouse 產生器 dry-run             | 八條 cron 轉 launchd 時刻、模型、逾時都對；八條 Desktop 狀態讀成 enabled                                  | `routine_host.py plan`                                   |
+| mouhouse 載入 plist                 | 八支 `md.taiwan.routine.*` 全部 loaded，`launchctl print` 看得到日曆觸發                                  | `routine_host.py install`                                |
+| launchd 環境觸發一次                | `launchctl kickstart` distill，runner 在 launchd 環境讀到 Desktop 狀態並讓位，沒有跑 claude               | `last_yield_reason: desktop-still-enabled`               |
+| routine-sync 新 prompt 寫進 Desktop | `routine-sync.py --apply`；被覆蓋的機器版逐字等於上一版 git，存證檔移到 mouhouse `~/.taiwanmd/` 沒進 repo | `cmp` 相同                                               |
+| 權杖                                | ⏳ 等哲宇跑 `claude setup-token` 後用 `store-token` 存入                                                  | —                                                        |
+| Haiku 冒煙測試（launchd 環境）      | ⏳ 權杖存入後跑                                                                                           | —                                                        |
+| 切換與首輪實跑                      | ⏳ 冒煙測試過後，下一個 05:30 routine-sync 關掉 Desktop 那八條，launchd 從各自下一個排程時刻接手          | —                                                        |
+
+**模型會跟著變**：切到 launchd 的條目照排程表的 Model 欄跑。embeddings 從 Opus 5.5 改跑 Haiku（註 ²⁸ 的條款：連兩輪 verify fail 就升回 Sonnet），babel、news-lens、feedback-triage 從 Opus 改跑 Sonnet。這是 10-10 的決定第一次真的生效，第一週要看品質有沒有掉。
+
 ## 附錄 A：官方文件查證
 
 由 claude-code-guide 代查，只採官方文件，引文不超過 15 字。
@@ -225,6 +246,7 @@ Desktop 贏的只有兩樣：⑥ 的關機補跑，以及它內建 Chrome 擴充
 
 ---
 
+_v1.1 | 2026-12-07 | §8 執行紀錄：第一批八條登記、plist 載入、守門驗證；權杖與冒煙測試待哲宇_
 _v1.0 | 2026-12-07 | side session routine-host-launchd-eval（主線派工）_
 _誕生原因：哲宇問 Taiwan.md 的排程能不能比照 Mac Studio，用程式掛 launchd 跑 `claude -p`_
 _核心發現：(1) 裝看門狗之後登入過期仍停兩次，長效權杖一年一次就解掉 (2) 10-10 的模型釘選沒進排程器，六條該跑 Sonnet／Haiku 的仍在跑 Opus 5.5 (3) 長效權杖下 Chrome 整合與 claude.ai 連接器都關，spore-harvest 與 supporters 兩條要另外處理_
