@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T13:43:03+08:00",
-    "zhCommitHead": "a316ef6419",
+    "lastUpdated": "2026-12-07T15:16:51+08:00",
+    "zhCommitHead": "cb9d4cb9ac",
     "totalZh": 1212,
     "activeLanguages": [
       "en",
@@ -44,26 +44,26 @@
       },
       "es": {
         "total_zh": 1212,
-        "fresh": 1192,
+        "fresh": 1193,
         "stale": 10,
         "metadata_stale": 7,
-        "missing": 3,
+        "missing": 2,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1212,
-        "fresh": 1197,
+        "fresh": 1198,
         "stale": 4,
-        "metadata_stale": 9,
+        "metadata_stale": 8,
         "missing": 2,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1212,
-        "fresh": 1194,
+        "fresh": 1195,
         "stale": 9,
         "metadata_stale": 4,
-        "missing": 5,
+        "missing": 4,
         "orphan": 0
       },
       "id": {
@@ -92,17 +92,17 @@
       },
       "ar": {
         "total_zh": 1212,
-        "fresh": 1191,
+        "fresh": 1192,
         "stale": 6,
-        "metadata_stale": 9,
+        "metadata_stale": 8,
         "missing": 6,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1212,
-        "fresh": 1201,
+        "fresh": 1202,
         "stale": 3,
-        "metadata_stale": 5,
+        "metadata_stale": 4,
         "missing": 3,
         "orphan": 0
       },
@@ -1316,20 +1316,18 @@
         "ru": {
           "path": "ru/Music/taiwan-instrument-making-from-houli-saxophones-to-global-music-factories.md",
           "translatedFrom": "Music/台灣樂器製造.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:5ffbb5b925e1997f",
           "sourceBodyHash": "sha256:cda00c8983ea5b23",
-          "translatedAt": "2026-09-26T13:03:24.072598+00:00",
+          "translatedAt": "2026-12-07T06:26:22.522693+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 81392,
+          "bytes": 81819,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Music/taiwan-instrument-making-from-houli-saxophones-to-global-music-factories.md",
@@ -40297,20 +40295,18 @@
         "ar": {
           "path": "ar/Art/taiwanese-cinema.md",
           "translatedFrom": "Art/台灣電影.md",
-          "sourceCommitSha": "b1a5fea00e",
+          "sourceCommitSha": "1fd605b8a4",
           "sourceContentHash": "sha256:801c0bf77fbb44e8",
           "sourceBodyHash": "sha256:d018fcf42d34d25c",
-          "translatedAt": "2026-11-24T03:21:59.939289+00:00",
+          "translatedAt": "2026-12-07T06:24:54.224161+00:00",
           "translationLastCommit": "d5aaa8a3",
           "translationLastModified": "2026-11-24T12:38:46+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 99701,
+          "bytes": 100135,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Art/taiwanese-cinema.md",
@@ -54045,8 +54041,8 @@
           "sourceContentHash": "sha256:cfb51b6fe4e19819",
           "sourceBodyHash": "sha256:2b13237e3bf933e6",
           "translatedAt": "2026-12-07T04:12:36.086863+00:00",
-          "translationLastCommit": "d5b76371",
-          "translationLastModified": "2026-12-04T05:26:39+08:00",
+          "translationLastCommit": "cb9d4cb9",
+          "translationLastModified": "2026-12-07T13:43:03+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 26325,
@@ -68499,7 +68495,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Society/generative-ai-and-taiwan-information-warfare.md",
+          "translatedFrom": "Society/生成式AI與台灣的資訊戰.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:92b2dfedce03b040",
+          "sourceBodyHash": "sha256:d62ba0f80655fa91",
+          "translatedAt": "2026-12-07T06:50:06.969104+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 71331,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Society/generative-ai-and-taiwan-information-warfare.md",
@@ -86974,7 +86983,20 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Society/penguins-in-taiwan.md",
+          "translatedFrom": "Society/台灣的企鵝.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:185ab3b992900167",
+          "sourceBodyHash": "sha256:aed9c312bdc8464d",
+          "translatedAt": "2026-12-07T06:38:41.241606+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 71,
+          "bytes": 66751,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Society/penguins-in-taiwan.md",
@@ -153710,20 +153732,18 @@
         "fr": {
           "path": "fr/People/tieniu-jie-ge.md",
           "translatedFrom": "People/鐵牛杰哥.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "4412b8d6bf",
           "sourceContentHash": "sha256:015dd447dc8ae669",
           "sourceBodyHash": "sha256:9ab8023205bdc033",
-          "translatedAt": "2026-11-06T04:56:25.428552+00:00",
+          "translatedAt": "2026-12-07T06:42:26.406101+00:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
           "footnoteDefs": 44,
-          "bytes": 54537,
+          "bytes": 54467,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/People/tieniu-jie-ge.md",
@@ -178098,8 +178118,8 @@
           "sourceContentHash": "sha256:bd2837ec0fbef900",
           "sourceBodyHash": "sha256:a96dfd18a42fc656",
           "translatedAt": "2026-12-07T04:21:00.541436+00:00",
-          "translationLastCommit": "0dcda7cd",
-          "translationLastModified": "2026-09-23T16:42:30+08:00",
+          "translationLastCommit": "cb9d4cb9",
+          "translationLastModified": "2026-12-07T13:43:03+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 27285,
@@ -215088,8 +215108,8 @@
           "sourceContentHash": "sha256:2b8d67aa5824f2f2",
           "sourceBodyHash": "sha256:cf2c3e11ea1bbb06",
           "translatedAt": "2026-12-07T04:32:14.024690+00:00",
-          "translationLastCommit": "93342fa3",
-          "translationLastModified": "2026-12-05T00:47:17+08:00",
+          "translationLastCommit": "cb9d4cb9",
+          "translationLastModified": "2026-12-07T13:43:03+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 77559,
@@ -222360,8 +222380,8 @@
           "sourceContentHash": "sha256:e71b837d32f8708d",
           "sourceBodyHash": "sha256:9b0e9ffb81c95f4e",
           "translatedAt": "2026-12-07T11:11:51+08:00",
-          "translationLastCommit": "a1e2b6fc",
-          "translationLastModified": "2026-10-10T23:41:04+08:00",
+          "translationLastCommit": "cb9d4cb9",
+          "translationLastModified": "2026-12-07T13:43:03+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 26509,
