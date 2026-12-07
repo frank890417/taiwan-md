@@ -1,7 +1,7 @@
 # 2026-12-07-084033-semiont-heartbeat：找到每天 08:17 弄髒主樹的那條排程
 
 > session semiont-heartbeat，排程完整心跳，沒有真人在場
-> Session span: 2026-12-07 約 08:30 → 08:45 +0800（`date` 與帳本時戳）
+> Session span: 2026-12-07 08:37 → 08:45 +0800（起點取本班具名 stash 時間，終點取 `date`）
 
 ## 觸發
 
@@ -11,7 +11,7 @@
 
 兩個 `public/api/dashboard-analytics*.json` 未提交、擋住快轉，12-04 起多班心跳交接都寫「先找出誰在寫」。寫的人是本機 launchd `md.taiwan.sense-fetch`：每天 08:17 跑 `fetch-sense-data.sh --days 1`，結尾改寫這兩檔，從不提交。同一個 `--days 1` 把 Cloudflare 窗口設成 1 天，`cloudflare7d` 區塊因此變成 `days: 1`。history 檔沒壞：共同日期只有一兩天的數值修訂、多出 12-06 一天，大量刪行是排版差異（本班一開始看到行數以為歷史掉了，比對值之後改口）。
 
-兩檔先用具名 stash（`heartbeat-20261207-0830 degraded dashboard-analytics (08:17 write)`）保住，再 `--ff-only` 快轉到 `3c550d0f50`，重跑 wake-context 全綠。要不要改這條排程是常駐設定的取捨，沒有人在場不動，寫成 OBSERVER-QUEUE #144，推薦只讓排程執行時不寫 `public/api`，12-21 到期預設照做。
+兩檔先用具名 stash（`heartbeat-20261207-0830 degraded dashboard-analytics (08:17 write)`）保住，再 `--ff-only` 快轉到 `3c550d0f50`，重跑 wake-context 全綠。要不要改這條排程是常駐設定的取捨，沒有人在場不動，寫成 OBSERVER-QUEUE #144，推薦只讓排程執行時不寫 `public/api`，12-21 到期預設照做。這個預設只讓主樹不再變髒，本機 cache 的 Cloudflare 檔在 08:17 之後仍是 1 天窗。
 
 ## 巡邏
 
@@ -37,8 +37,9 @@
 
 - [x] ~~retired by 本班：誰在改 `public/api/dashboard-analytics*.json` 不提交（12-04 起）。答案是 `md.taiwan.sense-fetch`，處置轉 OBSERVER-QUEUE #144（待決）~~
 - [x] ~~retired by 本班：12-06 上午班「主樹落後且有未提交檔」裡的兩個 analytics 檔部分~~。同條的 `apps/ios` 三檔與三個未追蹤 reports 仍在，⏳ pending（收件：哲宇）
-- [ ] pending（收件：`twmd-self-evolve-weekly`，改得動）：wake-context 讀不完，本班再一例（vc 2→3）。
-- [ ] pending（收件：哲宇）：feedback-triage 07:12 班交接所列各項原樣續傳；OBSERVER-QUEUE #140（待決）。
+- [ ] pending（收件：`twmd-self-evolve-weekly`，改得動）：wake-context 讀不完，本班再一例。
+- [ ] pending（收件席位照原條，含哲宇與多個 routine 席位）：[07:12 feedback-triage 班](2026-12-07-071235-twmd-feedback-triage.md) 交接所列各項原樣續傳。
+- [ ] pending（收件：哲宇）：OBSERVER-QUEUE #140（待決）。
 
 本 session 新 handoff：
 
