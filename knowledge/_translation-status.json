@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-08T06:13:55+08:00",
-    "zhCommitHead": "575948a5f7",
+    "lastUpdated": "2026-12-08T07:12:24+08:00",
+    "zhCommitHead": "5c0f203b28",
     "totalZh": 1212,
     "activeLanguages": [
       "en",
@@ -36,17 +36,17 @@
       },
       "ko": {
         "total_zh": 1212,
-        "fresh": 1196,
+        "fresh": 1197,
         "stale": 7,
-        "metadata_stale": 8,
+        "metadata_stale": 7,
         "missing": 1,
         "orphan": 0
       },
       "es": {
         "total_zh": 1212,
-        "fresh": 1194,
+        "fresh": 1195,
         "stale": 10,
-        "metadata_stale": 7,
+        "metadata_stale": 6,
         "missing": 1,
         "orphan": 0
       },
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1212,
-        "fresh": 1204,
+        "fresh": 1205,
         "stale": 3,
         "metadata_stale": 4,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "de": {
         "total_zh": 1212,
-        "fresh": 1141,
+        "fresh": 1142,
         "stale": 26,
         "metadata_stale": 44,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       }
     },
@@ -5836,20 +5836,18 @@
         "ko": {
           "path": "ko/Music/sunset-rollercoaster.md",
           "translatedFrom": "Music/落日飛車.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:a199eb8f6aa7f0fc",
           "sourceBodyHash": "sha256:2680b892b33ad9fa",
-          "translatedAt": "2026-09-24T03:47:10.147931+00:00",
+          "translatedAt": "2026-12-07T22:55:39.156723+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 48575,
+          "bytes": 48870,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Music/sunset-rollercoaster.md",
@@ -110012,12 +110010,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-06T21:29:02+08:00",
+          "translatedAt": "2026-12-07T12:53:14+08:00",
           "translationLastCommit": "234a28a7",
           "translationLastModified": "2026-12-07T03:45:20+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 22749,
+          "bytes": 21312,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -110030,12 +110028,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-06T21:29:04+08:00",
+          "translatedAt": "2026-12-07T12:53:15+08:00",
           "translationLastCommit": "9f329517",
           "translationLastModified": "2026-12-07T03:34:17+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 26847,
+          "bytes": 24390,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -110085,8 +110083,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-07T12:53:19+08:00",
-          "translationLastCommit": "3dc18128",
-          "translationLastModified": "2026-12-07T02:44:08+08:00",
+          "translationLastCommit": "34353789",
+          "translationLastModified": "2026-12-08T06:13:55+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 24720,
@@ -133167,10 +133165,36 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/lin-shuang-wen.md",
+          "translatedFrom": "People/林爽文.md",
+          "sourceCommitSha": "35697babb9",
+          "sourceContentHash": "sha256:75540e2637099df6",
+          "sourceBodyHash": "sha256:8f50f19bc6275741",
+          "translatedAt": "2026-12-07T22:41:43.763190+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 5,
+          "bytes": 35706,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/lin-shuang-wen.md",
+          "translatedFrom": "People/林爽文.md",
+          "sourceCommitSha": "35697babb9",
+          "sourceContentHash": "sha256:75540e2637099df6",
+          "sourceBodyHash": "sha256:8f50f19bc6275741",
+          "translatedAt": "2026-12-07T12:53:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 5,
+          "bytes": 20911,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -153901,20 +153925,18 @@
         "es": {
           "path": "es/People/tieniu-jie-ge.md",
           "translatedFrom": "People/鐵牛杰哥.md",
-          "sourceCommitSha": "be13f0452",
+          "sourceCommitSha": "4412b8d6bf",
           "sourceContentHash": "sha256:015dd447dc8ae669",
           "sourceBodyHash": "sha256:9ab8023205bdc033",
-          "translatedAt": "2026-11-19T02:57:46.419492+00:00",
+          "translatedAt": "2026-12-07T22:56:20.471261+00:00",
           "translationLastCommit": "1ad042b1",
           "translationLastModified": "2026-11-19T11:49:20+08:00",
           "inferred": false,
           "footnoteDefs": 44,
-          "bytes": 51543,
+          "bytes": 51425,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/tieniu-jie-ge.md",
