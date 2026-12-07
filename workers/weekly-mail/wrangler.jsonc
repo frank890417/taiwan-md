@@ -1,0 +1,18 @@
+{
+  // Taiwan.md 週報寄信中繼（2026-12-07，取代被停用的 Resend）。
+  // 週報由 scripts/tools/send-email-resend.py 以 HTTPS POST 交給這支 Worker，
+  // Worker 用 Cloudflare Email Service 的 send_email binding 寄出。
+  // 寄件網域借用已在 Cloudflare 啟用的 mail.course.monolab.world；
+  // taiwan.md 要不要自己開寄件網域是 DNS 的事（見 README）。
+  "name": "taiwanmd-weekly-mail",
+  "main": "src/index.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "vars": {
+    "MAIL_FROM_ADDRESS": "weekly@mail.course.monolab.world",
+    "MAIL_FROM_NAME": "Taiwan.md 週報",
+  },
+  "send_email": [{ "name": "EMAIL" }],
+  // secrets: RELAY_SECRET（共用密鑰；呼叫端放在 ~/.config/taiwan-md/credentials/cf-mail-relay.key）
+}

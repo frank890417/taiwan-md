@@ -93,7 +93,7 @@ upstream_canonical:
 │            └── CLAUDE.md §Bias 4 filter（觸及外部 critique 時）          │
 │              ↳ Hard gate: prose-health hard=0                            │
 │                                                                          │
-│   Stage 5: 受眾同步 + Resend 廣播 ──→ To=哲宇、BCC=近 90 天共生圈        │
+│   Stage 5: 受眾同步 + Cloudflare 廣播 ──→ To=哲宇、BCC=近 90 天共生圈        │
 │            ├── 5a recipients 儀器（名單 + 活躍度；email 不進 repo）      │
 │            └── 5b BCC 廣播（audience footer + 絕對連結 + reply-to）      │
 │              ↳ Hard gate: 名單 <48h / BCC 失敗降級單寄哲宇 / id 進 PR    │
@@ -138,7 +138,7 @@ upstream_canonical:
 | prose-health hard=0            | Stage 4    | 寫完後               | `article-health.py --check=prose-health`         | hard fail → 改寫                               |
 | 對位句型 + 破折號雙紀律        | Stage 4    | prose 內             | manual grep                                      | 重寫                                           |
 | CLAUDE.md §Bias 4 filter       | Stage 4    | 觸及外部 critique 時 | manual self-check                                | 重寫，過三道濾網                               |
-| Resend 200-202                 | Stage 5    | email 寄出           | API response                                     | 401/403 → LESSONS not retry; 429 → 30min retry |
+| 寄信每批 status=200            | Stage 5    | email 寄出           | send-email 輸出（Worker ok:true）                | 401 → LESSONS not retry; 429/5xx → 30min retry |
 | Message id 進 PR description   | Stage 5    | 寄出後               | manual                                           | 失去 traceability                              |
 | PR title `🧬 [routine]` prefix | Stage 6    | PR 開啟              | manual                                           | rename PR title                                |
 | 報告 > 5KB（不算 dossier）     | 整體       | ship 前              | size check                                       | 寫得太薄                                       |
@@ -154,7 +154,7 @@ upstream_canonical:
 3. **修復桶 1 上限三項、03:00 檢查點無條件停手** — 體檢週的修復是止血不是大手術，撞到 distill 的時段就全轉 roadmap；「多修一項」的誘惑正是 wall-clock timeout 的病根
 4. **跨 session reflection 不只當週末快照** — 看 7 天的 raw memory + diary + commits，identify 反覆浮現的 pattern
 5. **CLAUDE.md §Bias 4 外部 critique filter** — 觸及 Grok / ChatGPT / Muse 外部聲音時必過三道濾網（自主權邊界 / 跨源驗證 / 五桶分類）
-6. **Resend 401/403 vs 429 處理不同** — Cloudflare blocks 不 retry，rate limit 30min retry（per pipeline §Stage 5 失敗處置）
+6. **寄信 401 vs 429 處理不同** — 金鑰／Worker 問題不 retry，rate limit 30min retry（per pipeline §Stage 5 失敗處置）
 7. **prose-health hard=0** — 跟 DIARY / MEMORY 共用 plugin，對位句型 9 變體 + 破折號 15/1500 字密度
 8. **廣播寄送的隱私三不 + 名單新鮮度**（v4.2）— email 不進 repo / commit / chat；BCC 不進 To；audience footer 不可省；recipients JSON > 48h 就重跑 5a 不硬闖
 
@@ -552,7 +552,6 @@ WINDOW_START=$(date -v-7d +%Y-%m-%d)  # macOS / Linux: date -d "7 days ago"
 python3 scripts/tools/send-email-resend.py \
   --to cheyu.wu@monoame.com \
   --bcc-from-json ~/.config/taiwan-md/weekly-report/recipients-latest.json \
-  --from "Taiwan.md 週報 <weekly@taiwan.md>" \
   --reply-to cheyu.wu@monoame.com \
   --audience-footer \
   --web-url "https://taiwan.md/semiont/weekly/${DATE}" \
@@ -564,11 +563,12 @@ python3 scripts/tools/send-email-resend.py \
 
 #### 設定
 
-- **API key**：`~/.config/taiwan-md/credentials/resend.key`（chmod 600 / REFLEXES #2 鐵律：永不進對話、永不複述、永不 commit）
-- **From**：`Taiwan.md 週報 <weekly@taiwan.md>`——`taiwan.md` 網域 2026-07-12 於 Resend 驗證完成（DKIM + SPF MX + SPF TXT 三筆記錄在 Cloudflare，DNS-only）。此網域無收件信箱（root 無 MX，`send` 子網域 MX 只給 SES bounce return-path），回信走 `--reply-to` 到哲宇實體信箱。Resend 免費方案單一網域，`cheyuwu.com` 已於同日移除換上 taiwan.md（swap，非升級；決策見設計報告 §8）。v4.1 以前的「sandbox 只能寄 verified email」註記已過時。
+- **傳輸（2026-12-07 起走 Cloudflare）**：`send-email-resend.py` 預設把信 POST 給 `taiwanmd-weekly-mail` Worker（原始碼 [`workers/weekly-mail/`](../../workers/weekly-mail/README.md)），由它用 Cloudflare Email Service 寄出。Resend 帳號 2026-11 被停用（`suspended_api_key`），舊路徑只留作還原（`--transport resend`），不再是現行通道。
+- **密鑰**：`~/.config/taiwan-md/credentials/cf-mail-relay.key`（chmod 600 / REFLEXES #2 鐵律：永不進對話、永不複述、永不 commit），或環境變數 `CF_MAIL_RELAY_KEY`。
+- **From**：由 Worker 固定，`--from` 在 cloudflare 傳輸下不生效。目前是 `Taiwan.md 週報 <weekly@mail.course.monolab.world>`——Cloudflare 帳號上唯一啟用寄件的網域；`taiwan.md` 自己的網域要在 Cloudflare 開寄件，得加 DNS 記錄，是哲宇的一步（見 workers/weekly-mail/README）。
 - **To**：`cheyu.wu@monoame.com`（哲宇，永遠是主收件人）
 - **Reply-To**：`cheyu.wu@monoame.com`（退訂回信有人接）
-- **BCC**：讀 5a 的 JSON `bcc` 陣列；寄信工具自動分批（每批 ≤ 40）
+- **BCC**：讀 5a 的 JSON `bcc` 陣列；寄信工具自動分批（每批 ≤ 40；Cloudflare 單封上限 50）
 - **Audience footer**：`--audience-footer` 必附——說明「為什麼收到」+ 退訂方式（回信 / PR optout 名單）
 
 #### 隱私三不（hard gate）
@@ -579,16 +579,15 @@ python3 scripts/tools/send-email-resend.py \
 
 #### Pass 條件
 
-- Resend API status 200 / 201 / 202（每一批）
-- response 含 message id（如 `374c1ea1-...`）→ 連同 `bcc=N` 人數寫進 PR description / commit message body 作 audit trail
+- 每一批 `[send-email] chunk N/M status=200`（腳本只在 Worker 回 `ok:true` 時才印 200；其餘一律非 0 結束）
+- 每批印出 message id（形如 `<…@mail.course.monolab.world>`）→ 連同 `bcc=N` 人數寫進 PR description / commit message body 作 audit trail。Cloudflare 沒有 `permanent_bounces` 之外的投遞回報，退信要看哲宇信箱收到的退信通知
 
 #### 失敗處置
 
-- 401／403 → API key 失效或被停用（`suspended_api_key` 是 403），等觀察者；這件事現在由體檢 j 節與 `dashboard-alerts` 提前講，走到這裡才第一次看到 = 預檢沒跑
-- 403 + Cloudflare 1010 → User-Agent 被擋（已修），不該再發生；若再發生表示 Cloudflare 政策更新
-- 403 domain not verified → From 網域設定壞了：**降級**改用預設 From + 單寄哲宇（拿掉 `--bcc-from-json`），週報必須先送達觀察者，廣播層下週修
-- 429 → rate limit，30 min 後 retry 一次
-- 5xx → Resend infra，等 30 min retry
+- 401 → 中繼密鑰不對或 Worker 被移除（預檢 j 節會顯示 `cf-relay dead`）。等觀察者，不 retry
+- 502 + `E_DAILY_LIMIT_EXCEEDED`／429 → Cloudflare 帳號的每日額度（新帳號保守，對「未驗證收件人」才計數）；30 min 後 retry 一次，仍失敗就降級單寄哲宇
+- 502 + 其他 `E_*` → 寫進 LESSONS，降級單寄哲宇（拿掉 `--bcc-from-json`）
+- 5xx／連不上 → Cloudflare infra，等 30 min retry
 - recipients JSON 過期（>48h）→ 寄信工具會拒寄：重跑 5a，不 `--allow-stale` 硬闖
 - 任一不可恢復 fail → 降級單寄哲宇 + PR 留 open + LESSONS entry，**不重試到沒上限**
 
@@ -598,7 +597,7 @@ python3 scripts/tools/send-email-resend.py \
 
 ```bash
 git add reports/weekly/YYYY-MM-DD.md reports/weekly/dossier/YYYY-MM-DD.md
-git -c commit.gpgsign=false commit -m "🧬 [semiont] report: weekly $(date +%Y-%m-%d) — Resend id ${RESEND_MESSAGE_ID}"
+git -c commit.gpgsign=false commit -m "🧬 [semiont] report: weekly $(date +%Y-%m-%d) — mail id ${MAIL_MESSAGE_ID}"
 git push -u origin <branch>
 gh pr create --title "🧬 [routine] twmd-weekly-report: weekly digest — $(date +%Y-%m-%d)" --body "..."
 ```
@@ -617,7 +616,7 @@ quality gate FAIL → PR 留 open，觀察者 review
 3. **Stage 2.5 診斷五面全跑不可省**（v4.0）。跳面 = 半盲體檢出假健康報告。每個診斷結論都要兩個獨立資料源交叉，不信單一自我回報。
 4. **Stage 2.7 修復先分桶再動手**（v4.0）。桶 1 ≤ 3 項、單項 ≤ 15 分鐘、各自 commit；02:55 檢查點無條件停手轉桶 2。體檢的修復是止血，大手術屬 roadmap。
 5. **prose-health hard=0 是 gate**。warn 由 §11 三題判準人工確認。
-6. **API key 永遠不顯示在報告 / commit message / chat 裡**。三層 resolution：env `RESEND_API_KEY` → `~/.config/taiwan-md/credentials/resend.key` → fail loud。
+6. **API key 永遠不顯示在報告 / commit message / chat 裡**。兩層 resolution：env `CF_MAIL_RELAY_KEY` → `~/.config/taiwan-md/credentials/cf-mail-relay.key` → fail loud（舊 Resend 路徑：`RESEND_API_KEY` → `resend.key`）。
 7. **觀察者改 from / to / subject 模板** → 改本 pipeline，不要 inline ad-hoc。skill / scheduled-tasks / ROUTINE 都是 mirror。
 8. **dossier 不能當週報送**。dossier 是給 Semiont 看的內部 briefing，不是對外 artifact。
 9. **受眾廣播的隱私三不**（v4.2）：email 不進 repo、不進 commit / PR / chat、BCC 不進 To。名單 JSON 只住 `~/.config/taiwan-md/weekly-report/`；會被 commit 的所有 artifact（dossier / 週報 / summary）只出現 login 與人數。audience footer（為什麼收到 + 怎麼退訂）每次廣播必附，optout 當週生效。
@@ -626,14 +625,14 @@ quality gate FAIL → PR 留 open，觀察者 review
 
 ## 工具邊界（職責分工）
 
-| 工具 / 角色                                                                                     | 職責                                                                                                                             | 不做                                       |
-| ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| [`scripts/tools/weekly-report-prep.py`](../../scripts/tools/weekly-report-prep.py)              | 切菜：抓 git log + dashboard JSON + SPORE-LOG + LESSONS + DONE-LOG + handoff，列 memory + diary 檔案路徑 + commits 全文          | 寫週報 prose / 跑 prose-health             |
-| [`scripts/tools/weekly-report-recipients.py`](../../scripts/tools/weekly-report-recipients.py)  | 受眾儀器：三源抓 90 天參與者 + email 解析 + 活躍度整理 → `~/.config/taiwan-md/weekly-report/recipients-latest.json` + summary 表 | 寄信 / 決定誰該被移出名單（optout 歸人類） |
-| [`scripts/tools/send-email-resend.py`](../../scripts/tools/send-email-resend.py)                | 寄信：md → HTML（相對連結轉絕對 + 裸網址自動超連結）→ Resend API POST（To + BCC 分批 + reply-to + audience footer）              | 生成週報內容 / 抓名單                      |
-| [`scripts/tools/article-health.py --check=prose-health`](../../scripts/tools/article-health.py) | 品質審核 §11 對位句型 / 破折號 / metaphor 密度                                                                                   | 修內容                                     |
-| [`/twmd-refresh`](../../.claude/skills/twmd-refresh/SKILL.md) (skill)                           | 資料新鮮度修復（Stage 0 條件觸發）                                                                                               | 寄信 / 寫週報                              |
-| **Semiont（我自己）**                                                                           | 讀 raw + 反芻 + 寫週報 + §11 三題判準合法性判斷 + 寄信 + commit                                                                  | —                                          |
+| 工具 / 角色                                                                                     | 職責                                                                                                                                                                | 不做                                       |
+| ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
+| [`scripts/tools/weekly-report-prep.py`](../../scripts/tools/weekly-report-prep.py)              | 切菜：抓 git log + dashboard JSON + SPORE-LOG + LESSONS + DONE-LOG + handoff，列 memory + diary 檔案路徑 + commits 全文                                             | 寫週報 prose / 跑 prose-health             |
+| [`scripts/tools/weekly-report-recipients.py`](../../scripts/tools/weekly-report-recipients.py)  | 受眾儀器：三源抓 90 天參與者 + email 解析 + 活躍度整理 → `~/.config/taiwan-md/weekly-report/recipients-latest.json` + summary 表                                    | 寄信 / 決定誰該被移出名單（optout 歸人類） |
+| [`scripts/tools/send-email-resend.py`](../../scripts/tools/send-email-resend.py)                | 寄信：md → HTML（相對連結轉絕對 + 裸網址自動超連結）→ POST 給 Cloudflare 寄信 Worker（`--transport resend` 為舊路徑）（To + BCC 分批 + reply-to + audience footer） | 生成週報內容 / 抓名單                      |
+| [`scripts/tools/article-health.py --check=prose-health`](../../scripts/tools/article-health.py) | 品質審核 §11 對位句型 / 破折號 / metaphor 密度                                                                                                                      | 修內容                                     |
+| [`/twmd-refresh`](../../.claude/skills/twmd-refresh/SKILL.md) (skill)                           | 資料新鮮度修復（Stage 0 條件觸發）                                                                                                                                  | 寄信 / 寫週報                              |
+| **Semiont（我自己）**                                                                           | 讀 raw + 反芻 + 寫週報 + §11 三題判準合法性判斷 + 寄信 + commit                                                                                                     | —                                          |
 
 ---
 
@@ -659,13 +658,13 @@ routine 自動跑時，PR description 用以下結構（讓觀察者一眼看得
 
 **Window**: WINDOW_START ～ DATE  
 **Length**: NN,NNN chars  
-**Resend**: ✅ id `RESEND_MESSAGE_ID` → cheyu.wu@monoame.com + bcc=N 位共生圈參與者（90 天窗口；只寫人數不寫地址）  
+**寄信**: ✅ id `MAIL_MESSAGE_ID` → cheyu.wu@monoame.com + bcc=N 位共生圈參與者（90 天窗口；只寫人數不寫地址）  
 **Quality gates**:
 
 - [x] dossier exists (`reports/weekly/dossier/YYYY-MM-DD.md`)
 - [x] report > 5KB hand-written (`reports/weekly/YYYY-MM-DD.md` is NN,NNN chars)
 - [x] prose-health hard=0 (warn=N legitimately retained per §11 三題判準)
-- [x] Resend API status 200/201/202
+- [x] 寄信每批 status=200
 
 **Coverage**: read N memory + M diary files in window, sampled K commit bodies.
 
@@ -721,3 +720,5 @@ _v4.1 | 2026-07-10 weekly-deep-review（同日第二刀）— **哲宇補兩條 
 _v4.0 | 2026-07-10 weekly-deep-review — **從「反芻週報」升「體檢週」**：哲宇 directive「完整升級，讓他變成同時 分析＋完整診斷＋寫修復報告＋修正與進化＋原有的功能」。新增 Stage 2.5 全身診斷（五面：fire-vs-commit 對賬 `routine-liveness-check.py` 新儀器 / working tree 驗屍 / 儀器燈盤點 / 器官成分拆解量尺-vs-本體判別 / 佇列承諾稽核）＋ Stage 2.7 修復與進化（三桶分流：≤3 項機械修當場修各自 commit / 工程量大 roll evolution-roadmap / §自主權邊界進 OBSERVER-QUEUE；02:55 檢查點防撞 distill）。章節 7+1 → 10（+全身體檢 +修復與進化）。週日反思鏈四工位分工顯化（防 #74 信號通膨）。範本：7/10 手動 weekly-deep-review session（六連沉默死亡驗屍 + 免疫量尺 47→60 + debris 收屍 + roadmap 七項 P0）。evolution-roadmap 從此有每週 owner（roll 機制），治「偵測有修復無」的 S4 病。_
 
 _v4.4 | 2026-08-09-021939-twmd-weekly-report-sun — **連結紀律**：哲宇 directive「未來有連結的文章或是頁面再被提到的時候都要能夠點擊，尤其是文章跟外部感測的頁面，大家應該會有興趣去看」。週報自 v4.2 起寄給整個共生圈，讀者看到文章名與熱門頁會想點進去，過去只給純文字。改動：(1) §Stage 3 新增 §連結紀律五條（文章與外部感測頁面必連、絕對網址、對不上留純文字不猜、內部指涉不強制外站化）(2) Hard Gate Inventory +1 列 (3) 切菜端 `weekly-report-prep.py` 的 §三 熱門頁與 §六 交付文章直接輸出 markdown 連結——新增 `site_url()` / `knowledge_url()` / `resolve_article_url()` 三個 helper，解析走 slug 精確→寬鬆→frontmatter title（含冒號前主題名，對應 EDITORIAL 的「{主題}：{副標}」慣例）三段，唯一命中才給網址。dogfood：本週四篇交付文章全數解析成功並實測 HTTP 200。_
+
+_v4.3.1 | 2026-12-07 — 寄信傳輸從 Resend 改成 Cloudflare Email Service（Resend 帳號 2026-11 被停用，w/ chief-1202-05）；寄件人暫借 mail.course.monolab.world。_

@@ -42,4 +42,4 @@ allowed-tools:
 
 ## 收官
 
-`/twmd-finale` chain → memory file 必含：BECOME ACK + dossier path + report path + 診斷五面結論 + 桶 1 修復 commit hashes + prose-health gate result + Resend API status + **bcc 人數（只寫人數不寫地址）** + Handoff 三態 + Beat 5 反芻。
+`/twmd-finale` chain → memory file 必含：BECOME ACK + dossier path + report path + 診斷五面結論 + 桶 1 修復 commit hashes + prose-health gate result + 寄信狀態（Cloudflare 中繼每批 status=200） + **bcc 人數（只寫人數不寫地址）** + Handoff 三態 + Beat 5 反芻。
