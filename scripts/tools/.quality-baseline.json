@@ -1,8 +1,8 @@
 {
   "version": "ssot-1.0",
-  "timestamp": "2026-12-06T22:06:28Z",
-  "total": 1211,
-  "flagged": 752,
+  "timestamp": "2026-12-07T22:05:33Z",
+  "total": 1212,
+  "flagged": 753,
   "files": [
     {
       "file": "music/台灣KTV文化.md",
@@ -1573,6 +1573,11 @@
       "file": "nature/台灣氣候危機與淨零轉型.md",
       "score": 6,
       "reasons": "空洞詞6個; 分號10個; 英式短句開場6處; 稀薄段落×1"
+    },
+    {
+      "file": "nature/黃喉貂.md",
+      "score": 4,
+      "reasons": "空洞詞9個; 未人工審核; 稀薄段落×1"
     },
     {
       "file": "nature/台灣溫泉與地熱.md",

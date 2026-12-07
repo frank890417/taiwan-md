@@ -967,7 +967,7 @@
         "zh-TW": "全年總薪資中位數",
         "en": "Median annual earnings"
       },
-      "value": 546000,
+      "value": 566000,
       "format": "number",
       "prefix": {
         "zh-TW": "",
@@ -978,15 +978,15 @@
         "en": ""
       },
       "period": {
-        "zh-TW": "2024 年",
-        "en": "2024"
+        "zh-TW": "2025 年",
+        "en": "2025"
       },
-      "asOf": "2024-12-31",
+      "asOf": "2025-12-31",
       "compare": {
-        "value": 525000,
+        "value": 546000,
         "period": {
-          "zh-TW": "2023 年",
-          "en": "2023"
+          "zh-TW": "2024 年",
+          "en": "2024"
         }
       },
       "source": {
@@ -994,13 +994,13 @@
           "zh-TW": "行政院主計總處",
           "en": "DGBAS, Executive Yuan"
         },
-        "url": "https://www.stat.gov.tw/News_Content.aspx?n=2716&s=235514"
+        "url": "https://www.stat.gov.tw/News_Content.aspx?n=2716&s=236912"
       },
       "basis": "official",
       "cadence": "annual",
       "insight": {
-        "zh-TW": "一半的受僱者一年領不到 54.6 萬元，平均每月約 4.55 萬；女性 51.2 萬、男性 58.5 萬。2025 年的數字 11 月底發布。",
-        "en": "Half of employees earn less than NT$546,000 a year, about NT$45,500 a month; women NT$512,000, men NT$585,000. The 2025 figure is due in late November."
+        "zh-TW": "一半的受僱者一年領不到 56.6 萬元，平均每月約 4.72 萬，比前一年多 3.6%（含本國籍全時、部分工時與產業移工）；只算本國籍全時員工是 60.2 萬。",
+        "en": "Half of employees earn less than NT$566,000 a year, about NT$47,200 a month, up 3.6% on the year (counting full-time nationals, part-timers and migrant workers); for full-time nationals alone the median is NT$602,000."
       },
       "why": {
         "zh-TW": "中位數比平均數更接近一般人的薪水。2016 到 2024 年最低工資漲了三成七，中位數只漲一成八，薪資底部和中間的距離在縮小。",

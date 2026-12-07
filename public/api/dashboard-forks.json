@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "totalDetected": 17,
   "publicConfirmed": 5,
   "privateOrUnconfirmed": 12,
@@ -25,7 +25,7 @@
       "cognitiveLayer": "yes",
       "health": "semi-active",
       "firstSeen": "2026-04",
-      "views365d": 1037
+      "views365d": 1053
     },
     {
       "label": "HongKong.md",

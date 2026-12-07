@@ -355,3 +355,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-08 | 004659-twmd-babel-nightly | 修復後續跑：dispatcher 活著卻兩小時零產出，因為唯一可做的〈黃喉貂〉缺 slug；補 slug 後十二語派工、en 已 kept；passthrough 把空值兩種寫法判成漂移，〈林爽文〉六語被擋，修比對；缺口 152→133 | 缺口數字跟可做的工作中間隔著濾網 | [→](memory/2026-12-08-004659-twmd-babel-nightly.md) |
 | 2026-12-08 | 053909-twmd-routine-sync | 對賬零漂移：19 份 prompt 與 18 條 cron 全對、看門狗一致；launchd 第一批八條都缺權杖與冒煙測試，Desktop 照舊開著沒動 | 交接的閘門在 git 外，對賬只能量不能代做 | [→](memory/2026-12-08-053909-twmd-routine-sync.md) |
 | 2026-12-08 | 060120-twmd-embeddings-nightly | 重建 13 語 15,591 向量零失敗、verify PASS，`e370891331`；本機落後 0 無分岔；44.6 分鐘回到區間，越界兩夜是暫時的 | 事先定好的觸發條件讓文件不必來回改 | [→](memory/2026-12-08-060120-twmd-embeddings-nightly.md) |
+| 2026-12-08 | 060745-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期，Resend 紅燈熄；薪資中位數照主計總處原頁換成 2025 年 56.6 萬，資料台灣過期 9→8 | 被點名的那一行自己寫著下一期何時出 | [→](memory/2026-12-08-060745-twmd-data-refresh-am.md) |

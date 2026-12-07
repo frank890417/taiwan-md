@@ -23,7 +23,7 @@ Taiwan.md is an open-source, curated, AI-friendly knowledge base that helps the 
 
 ## ✨ Features
 
-- 📖 **1209 curated articles** (zh-TW SSOT) across 14 categories — projected to **13 languages** = 15,717 article-versions
+- 📖 **1210 curated articles** (zh-TW SSOT) across 14 categories — projected to **13 languages** = 15,730 article-versions
 - 🌐 **Multilingual** — 繁體中文 (SSOT) + English + 日本語 + 한국어 + Español + Français + Tiếng Việt + Bahasa Indonesia + Português + हिन्दी + العربية + Русский + Deutsch — 13 languages (2026-07-25 主權的巴別塔加入 ar/ru，站上首次 RTL；2026-09-05 de 出生)
 - 📱 **[iOS App](https://apps.apple.com/us/app/taiwan-md/id6829697941)** — every article on your iPhone, readable and searchable offline in 13 languages; free, no account, no tracking (App Store, since 2026-11-07 · [台灣區](https://apps.apple.com/tw/app/taiwan-md/id6829697941))
 - 🤖 **AI-native** — [`llms.txt`](https://taiwan.md/llms.txt), [`robots.txt`](https://taiwan.md/robots.txt), structured Markdown SSOT
@@ -96,28 +96,28 @@ a human — that boundary is the design, not a limitation. The full contract is
 
 | Metric                         | Count |
 | ------------------------------ | ----- |
-| 📄 Total articles (zh-TW SSOT) | 1209  |
-| 🇹🇼 Chinese (zh-TW)             | 1209  |
-| 🇺🇸 English (en)                | 1209  |
-| 🇯🇵 日本語 (ja)                 | 1209  |
-| 🇰🇷 한국어 (ko)                 | 1208  |
-| 🇪🇸 Español (es)                | 1207  |
-| 🇫🇷 Français (fr)               | 1210  |
-| 🇻🇳 Tiếng Việt (vi)             | 1205  |
-| 🇮🇩 Bahasa Indonesia (id)       | 1209  |
-| 🇵🇹 Português (pt)              | 1210  |
-| 🇮🇳 हिन्दी (hi)                 | 1204  |
-| 🇸🇦 العربية (ar)                | 1205  |
-| 🇷🇺 Русский (ru)                | 1209  |
-| 🌐 Deutsch (de)                | 1209  |
+| 📄 Total articles (zh-TW SSOT) | 1210  |
+| 🇹🇼 Chinese (zh-TW)             | 1210  |
+| 🇺🇸 English (en)                | 1211  |
+| 🇯🇵 日本語 (ja)                 | 1210  |
+| 🇰🇷 한국어 (ko)                 | 1211  |
+| 🇪🇸 Español (es)                | 1211  |
+| 🇫🇷 Français (fr)               | 1211  |
+| 🇻🇳 Tiếng Việt (vi)             | 1210  |
+| 🇮🇩 Bahasa Indonesia (id)       | 1211  |
+| 🇵🇹 Português (pt)              | 1211  |
+| 🇮🇳 हिन्दी (hi)                 | 1207  |
+| 🇸🇦 العربية (ar)                | 1207  |
+| 🇷🇺 Русский (ru)                | 1211  |
+| 🌐 Deutsch (de)                | 1211  |
 | 📂 Categories                  | 14    |
 | 🕸️ Knowledge graph nodes       | 220+  |
 | 🔗 Resource websites           | 146+  |
 | 👥 Contributors                | 82    |
-| ⭐ GitHub Stars                | 1286  |
-| 🍴 Forks                       | 193   |
-| 📅 Articles last 7 days        | 164   |
-| 📅 Articles last 30 days       | 290   |
+| ⭐ GitHub Stars                | 1293  |
+| 🍴 Forks                       | 195   |
+| 📅 Articles last 7 days        | 165   |
+| 📅 Articles last 30 days       | 291   |
 
 <!-- STATS:END -->
 

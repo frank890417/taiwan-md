@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "generator": "scripts/tools/article-census.py",
-  "head": "88074df94",
+  "head": "302e4887a",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1209,
+  "n": 1210,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-09",
-      "end": "2026-12-07",
+      "start": "2026-11-10",
+      "end": "2026-12-08",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -39,13 +39,13 @@
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
   "tier_counts": { "A": 5, "B": 4, "C": 895, "D": 243 },
-  "curation_counts": { "none": 141, "incubating": 1065, "verified": 3 },
-  "curation_reason_counts": { "none": 380, "unverified": 573, "thin": 112 },
-  "cover_counts": { "local": 314, "none": 895 },
+  "curation_counts": { "none": 141, "incubating": 1066, "verified": 3 },
+  "curation_reason_counts": { "none": 381, "unverified": 573, "thin": 112 },
+  "cover_counts": { "local": 315, "none": 895 },
   "c_subtypes": { "C3": 787, "C2": 102, "C1": 6 },
   "distribution": {
     "all": {
-      "n": 1200,
+      "n": 1201,
       "cjk": {
         "p5": 1258,
         "p10": 1496,
@@ -54,8 +54,8 @@
         "p50": 3134,
         "p75": 4626,
         "p90": 6018,
-        "n": 1200,
-        "mean": 3550.1
+        "n": 1201,
+        "mean": 3550.9
       },
       "fn_defs": {
         "p5": 0,
@@ -63,9 +63,9 @@
         "p25": 7,
         "p33": 9,
         "p50": 12,
-        "p75": 20,
+        "p75": 21,
         "p90": 37,
-        "n": 1200,
+        "n": 1201,
         "mean": 16.1
       }
     },
@@ -95,17 +95,17 @@
       }
     },
     "no_evidence": {
-      "n": 622,
+      "n": 623,
       "cjk": {
         "p5": 1214,
         "p10": 1364,
-        "p25": 1800,
+        "p25": 1806,
         "p33": 2008,
-        "p50": 2668,
+        "p50": 2672,
         "p75": 3786,
         "p90": 4722,
-        "n": 622,
-        "mean": 2921.0
+        "n": 623,
+        "mean": 2923.5
       },
       "fn_defs": {
         "p5": 0,
@@ -115,12 +115,12 @@
         "p50": 10,
         "p75": 14,
         "p90": 21,
-        "n": 622,
+        "n": 623,
         "mean": 11.4
       }
     },
     "incubating": {
-      "n": 1065,
+      "n": 1066,
       "cjk": {
         "p5": 1245,
         "p10": 1457,
@@ -128,9 +128,9 @@
         "p33": 2323,
         "p50": 3119,
         "p75": 4626,
-        "p90": 6043,
-        "n": 1065,
-        "mean": 3540.2
+        "p90": 6018,
+        "n": 1066,
+        "mean": 3541.1
       },
       "fn_defs": {
         "p5": 0,
@@ -138,10 +138,10 @@
         "p25": 7,
         "p33": 9,
         "p50": 12,
-        "p75": 20,
-        "p90": 37,
-        "n": 1065,
-        "mean": 16.2
+        "p75": 21,
+        "p90": 36,
+        "n": 1066,
+        "mean": 16.3
       }
     },
     "recent_45d": {
@@ -152,10 +152,10 @@
         "p25": 1280,
         "p33": 1459,
         "p50": 2047,
-        "p75": 2867,
+        "p75": 3140,
         "p90": 4698,
         "n": 58,
-        "mean": 2421.8
+        "mean": 2459.4
       },
       "fn_defs": {
         "p5": 1,
@@ -163,10 +163,10 @@
         "p25": 2,
         "p33": 3,
         "p50": 6,
-        "p75": 15,
+        "p75": 16,
         "p90": 37,
         "n": 58,
-        "mean": 13.6
+        "mean": 13.9
       }
     }
   },
@@ -296,6 +296,17 @@
         "cover": "none",
         "cjk": 1504,
         "fn": 13
+      },
+      {
+        "path": "knowledge/History/日治時期.md",
+        "title": "日治時期",
+        "category": "History",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "3 軸弱：字數 1697、腳註 5、零媒體",
+        "cover": "none",
+        "cjk": 1697,
+        "fn": 5
       },
       {
         "path": "knowledge/Art/EEWH綠建築標章.md",
@@ -1143,17 +1154,6 @@
         "cover": "none",
         "cjk": 2313,
         "fn": 9
-      },
-      {
-        "path": "knowledge/History/日治時期.md",
-        "title": "日治時期",
-        "category": "History",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：字數 1697、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 1697,
-        "fn": 5
       },
       {
         "path": "knowledge/History/東寧王國.md",
@@ -2957,6 +2957,7 @@
     "knowledge/People/李宗盛.md",
     "knowledge/Politics/歡樂無法黨.md",
     "knowledge/Society/電網韌性.md",
+    "knowledge/People/Ceylan.md",
     "knowledge/Art/歌仔戲.md",
     "knowledge/Art/總統府.md",
     "knowledge/Culture/原住民織布.md",
@@ -3020,7 +3021,6 @@
     "knowledge/Lifestyle/電線桿與變電箱.md",
     "knowledge/Nature/台灣白海豚.md",
     "knowledge/People/3度C.md",
-    "knowledge/People/Ceylan.md",
     "knowledge/People/Cheap.md",
     "knowledge/People/丁日昌.md",
     "knowledge/People/八炯.md",
@@ -3060,18 +3060,18 @@
     "knowledge/Technology/地震預警系統.md",
     "knowledge/Technology/報禁解除.md",
     "knowledge/Politics/議員制度.md",
-    "knowledge/People/唐新民.md",
     "knowledge/People/徐巧芯.md",
+    "knowledge/People/唐新民.md",
+    "knowledge/People/凹與山.md",
+    "knowledge/People/魏哲家.md",
     "knowledge/Society/太陽花學運.md",
     "knowledge/People/施明德.md",
-    "knowledge/Politics/九合一選舉是什麼.md",
-    "knowledge/Politics/村里長制度.md",
-    "knowledge/People/凹與山.md",
     "knowledge/Society/台灣的道德課去哪了.md",
-    "knowledge/People/魏哲家.md",
     "knowledge/People/賴清德.md",
     "knowledge/People/陳樹菊.md",
+    "knowledge/People/田馥甄.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
+    "knowledge/History/日治時期.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/台灣官方網站資源重寫.md",
     "knowledge/About/文章如何誕生.md",
@@ -3373,7 +3373,6 @@
     "knowledge/History/平埔族.md",
     "knowledge/History/心戰.md",
     "knowledge/History/戒嚴時期.md",
-    "knowledge/History/日治時期.md",
     "knowledge/History/日治時期臺灣社會運動.md",
     "knowledge/History/東寧王國.md",
     "knowledge/History/森山松之助與日治州廳建築.md",
@@ -3605,7 +3604,6 @@
     "knowledge/People/王小棣.md",
     "knowledge/People/王建民.md",
     "knowledge/People/王永慶.md",
-    "knowledge/People/田馥甄.md",
     "knowledge/People/白先勇.md",
     "knowledge/People/盧廣仲.md",
     "knowledge/People/盧彥勳.md",
@@ -3707,11 +3705,13 @@
     "knowledge/Politics/309本里長帳簿.md",
     "knowledge/Politics/中央政府總預算.md",
     "knowledge/Politics/中選會制度.md",
+    "knowledge/Politics/九合一選舉是什麼.md",
     "knowledge/Politics/來來來怎麼樣怎麼樣.md",
     "knowledge/Politics/台灣不在籍投票.md",
     "knowledge/Politics/台灣公投制度.md",
     "knowledge/Politics/投票權門檻歷史.md",
     "knowledge/Politics/政治獻金透明度.md",
+    "knowledge/Politics/村里長制度.md",
     "knowledge/Politics/直轄市山地原住民區長.md",
     "knowledge/Politics/總統的寵物.md",
     "knowledge/Politics/選舉公報.md",
@@ -10617,6 +10617,16 @@
       "m": 0,
       "d": 0,
       "f": 3
+    },
+    "knowledge/Nature/黃喉貂.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
     },
     "knowledge/Nature/黃魚鴞.md": {
       "c": "local",

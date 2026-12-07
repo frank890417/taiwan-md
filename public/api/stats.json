@@ -1,20 +1,20 @@
 {
-  "totalArticles": 15705,
+  "totalArticles": 15734,
   "totalCategories": 15,
   "estimatedContributors": 82,
-  "totalTags": 9222,
+  "totalTags": 9257,
   "categories": [
     {
       "name": "people",
-      "count": 3934
+      "count": 3940
     },
     {
       "name": "society",
-      "count": 1729
+      "count": 1736
     },
     {
       "name": "culture",
-      "count": 1544
+      "count": 1546
     },
     {
       "name": "history",
@@ -26,7 +26,7 @@
     },
     {
       "name": "economy",
-      "count": 1179
+      "count": 1180
     },
     {
       "name": "geography",
@@ -46,7 +46,7 @@
     },
     {
       "name": "nature",
-      "count": 533
+      "count": 546
     },
     {
       "name": "music",
@@ -143,44 +143,44 @@
       "count": 20
     },
     {
-      "name": "経済",
+      "name": "인물",
       "count": 19
     }
   ],
   "languageDistribution": {
-    "es": 1207,
-    "hi": 1204,
-    "ko": 1208,
-    "en": 1209,
-    "ja": 1209,
-    "vi": 1205,
-    "de": 1209,
-    "fr": 1210,
-    "ru": 1209,
-    "zh-TW": 1211,
-    "id": 1209,
-    "ar": 1205,
-    "pt": 1210
+    "es": 1211,
+    "hi": 1207,
+    "ko": 1211,
+    "en": 1211,
+    "ja": 1210,
+    "vi": 1210,
+    "de": 1211,
+    "fr": 1211,
+    "ru": 1211,
+    "zh-TW": 1212,
+    "id": 1211,
+    "ar": 1207,
+    "pt": 1211
   },
-  "lastUpdated": "2026-12-06T22:06:14.837Z",
-  "stars": 1286,
-  "forks": 193,
-  "zhPages": 1209,
+  "lastUpdated": "2026-12-07T22:05:19.117Z",
+  "stars": 1293,
+  "forks": 195,
+  "zhPages": 1210,
   "languagePages": {
-    "zh-TW": 1209,
-    "en": 1209,
-    "ja": 1209,
-    "ko": 1208,
-    "es": 1207,
-    "fr": 1210,
-    "vi": 1205,
-    "id": 1209,
-    "pt": 1210,
-    "hi": 1204,
-    "ar": 1205,
-    "ru": 1209,
-    "de": 1209
+    "zh-TW": 1210,
+    "en": 1211,
+    "ja": 1210,
+    "ko": 1211,
+    "es": 1211,
+    "fr": 1211,
+    "vi": 1210,
+    "id": 1211,
+    "pt": 1211,
+    "hi": 1207,
+    "ar": 1207,
+    "ru": 1211,
+    "de": 1211
   },
-  "enPages": 1209,
-  "totalPages": 1209
+  "enPages": 1211,
+  "totalPages": 1210
 }
