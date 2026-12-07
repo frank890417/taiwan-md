@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T22:29:18+08:00",
-    "zhCommitHead": "216e134931",
+    "lastUpdated": "2026-12-08T00:54:52+08:00",
+    "zhCommitHead": "e540bd273d",
     "totalZh": 1212,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1212,
-        "fresh": 1197,
+        "fresh": 1198,
         "stale": 5,
         "metadata_stale": 8,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "ja": {
@@ -76,9 +76,9 @@
       },
       "pt": {
         "total_zh": 1212,
-        "fresh": 1202,
+        "fresh": 1203,
         "stale": 3,
-        "metadata_stale": 5,
+        "metadata_stale": 4,
         "missing": 2,
         "orphan": 0
       },
@@ -1266,20 +1266,18 @@
         "pt": {
           "path": "pt/Music/taiwan-instrument-making-from-houli-saxophones-to-global-music-factories.md",
           "translatedFrom": "Music/台灣樂器製造.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:5ffbb5b925e1997f",
           "sourceBodyHash": "sha256:cda00c8983ea5b23",
-          "translatedAt": "2026-11-18T08:45:49.131369+00:00",
+          "translatedAt": "2026-12-07T14:31:03.059545+00:00",
           "translationLastCommit": "531b6f08",
           "translationLastModified": "2026-11-18T17:59:27+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 55294,
+          "bytes": 55578,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Music/taiwan-instrument-making-from-houli-saxophones-to-global-music-factories.md",
@@ -97460,7 +97458,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Nature/formosan-yellow-throated-marten.md",
+          "translatedFrom": "Nature/黃喉貂.md",
+          "sourceCommitSha": "9fd13d08d7",
+          "sourceContentHash": "sha256:d14ce9c5dc2c2760",
+          "sourceBodyHash": "sha256:dcf1cc59833ee2c8",
+          "translatedAt": "2026-12-08T00:51:30+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 30449,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -128872,8 +128883,8 @@
           "sourceContentHash": "sha256:b7406ab07a0d09c2",
           "sourceBodyHash": "sha256:5c229e19645654a0",
           "translatedAt": "2026-12-07T12:44:38.150927+00:00",
-          "translationLastCommit": "010cf0aa",
-          "translationLastModified": "2026-12-07T09:11:03+08:00",
+          "translationLastCommit": "8286f4d4",
+          "translationLastModified": "2026-12-07T22:29:18+08:00",
           "inferred": false,
           "footnoteDefs": 1,
           "bytes": 22675,
@@ -136026,8 +136037,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-07T12:53:25+08:00",
-          "translationLastCommit": "010cf0aa",
-          "translationLastModified": "2026-12-07T09:11:03+08:00",
+          "translationLastCommit": "8286f4d4",
+          "translationLastModified": "2026-12-07T22:29:18+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 18958,
