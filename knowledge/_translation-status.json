@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-08T00:54:52+08:00",
-    "zhCommitHead": "e540bd273d",
+    "lastUpdated": "2026-12-08T02:26:25+08:00",
+    "zhCommitHead": "47da75cf15",
     "totalZh": 1212,
     "activeLanguages": [
       "en",
@@ -28,90 +28,90 @@
       },
       "ja": {
         "total_zh": 1212,
-        "fresh": 1197,
+        "fresh": 1198,
         "stale": 2,
         "metadata_stale": 10,
-        "missing": 3,
+        "missing": 2,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1212,
-        "fresh": 1193,
+        "fresh": 1195,
         "stale": 7,
-        "metadata_stale": 9,
-        "missing": 3,
+        "metadata_stale": 8,
+        "missing": 2,
         "orphan": 0
       },
       "es": {
         "total_zh": 1212,
-        "fresh": 1193,
+        "fresh": 1194,
         "stale": 10,
         "metadata_stale": 7,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1212,
-        "fresh": 1198,
+        "fresh": 1199,
         "stale": 4,
         "metadata_stale": 8,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1212,
-        "fresh": 1197,
+        "fresh": 1198,
         "stale": 9,
         "metadata_stale": 3,
-        "missing": 3,
+        "missing": 2,
         "orphan": 0
       },
       "id": {
         "total_zh": 1212,
-        "fresh": 1191,
+        "fresh": 1192,
         "stale": 7,
         "metadata_stale": 12,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1212,
-        "fresh": 1203,
+        "fresh": 1204,
         "stale": 3,
         "metadata_stale": 4,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1212,
-        "fresh": 1178,
+        "fresh": 1179,
         "stale": 17,
         "metadata_stale": 11,
-        "missing": 6,
+        "missing": 5,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1212,
-        "fresh": 1193,
+        "fresh": 1194,
         "stale": 5,
         "metadata_stale": 8,
-        "missing": 6,
+        "missing": 5,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1212,
-        "fresh": 1203,
+        "fresh": 1204,
         "stale": 3,
         "metadata_stale": 4,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "de": {
         "total_zh": 1212,
-        "fresh": 1140,
+        "fresh": 1141,
         "stale": 26,
         "metadata_stale": 44,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       }
     },
@@ -1270,8 +1270,8 @@
           "sourceContentHash": "sha256:5ffbb5b925e1997f",
           "sourceBodyHash": "sha256:cda00c8983ea5b23",
           "translatedAt": "2026-12-07T14:31:03.059545+00:00",
-          "translationLastCommit": "531b6f08",
-          "translationLastModified": "2026-11-18T17:59:27+08:00",
+          "translationLastCommit": "dd2f42c4",
+          "translationLastModified": "2026-12-08T00:54:53+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 55578,
@@ -1388,20 +1388,18 @@
         "ko": {
           "path": "ko/Music/sodagreen.md",
           "translatedFrom": "Music/蘇打綠.md",
-          "sourceCommitSha": "ac048ecf8",
+          "sourceCommitSha": "14d15e8c3d",
           "sourceContentHash": "sha256:0b7436a5f5ecebd9",
           "sourceBodyHash": "sha256:343b0b4aed90195f",
-          "translatedAt": "2026-07-31T15:37:14Z",
+          "translatedAt": "2026-12-07T18:20:10.713552+00:00",
           "translationLastCommit": "2cce03d5",
           "translationLastModified": "2026-10-10T23:40:51+08:00",
           "inferred": false,
           "footnoteDefs": 51,
-          "bytes": 74105,
+          "bytes": 74374,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Music/sodagreen.md",
@@ -97474,37 +97472,180 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Nature/formosan-yellow-throated-marten.md",
+          "translatedFrom": "Nature/黃喉貂.md",
+          "sourceCommitSha": "9fd13d08d7",
+          "sourceContentHash": "sha256:d14ce9c5dc2c2760",
+          "sourceBodyHash": "sha256:dcf1cc59833ee2c8",
+          "translatedAt": "2026-12-08T00:51:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 36434,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Nature/formosan-yellow-throated-marten.md",
+          "translatedFrom": "Nature/黃喉貂.md",
+          "sourceCommitSha": "9fd13d08d7",
+          "sourceContentHash": "sha256:d14ce9c5dc2c2760",
+          "sourceBodyHash": "sha256:dcf1cc59833ee2c8",
+          "translatedAt": "2026-12-08T00:51:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 31832,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Nature/formosan-yellow-throated-marten.md",
+          "translatedFrom": "Nature/黃喉貂.md",
+          "sourceCommitSha": "9fd13d08d7",
+          "sourceContentHash": "sha256:d14ce9c5dc2c2760",
+          "sourceBodyHash": "sha256:dcf1cc59833ee2c8",
+          "translatedAt": "2026-12-08T00:51:33+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 33831,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Nature/formosan-yellow-throated-marten.md",
+          "translatedFrom": "Nature/黃喉貂.md",
+          "sourceCommitSha": "9fd13d08d7",
+          "sourceContentHash": "sha256:d14ce9c5dc2c2760",
+          "sourceBodyHash": "sha256:dcf1cc59833ee2c8",
+          "translatedAt": "2026-12-08T00:51:34+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 35207,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Nature/formosan-yellow-throated-marten.md",
+          "translatedFrom": "Nature/黃喉貂.md",
+          "sourceCommitSha": "9fd13d08d7",
+          "sourceContentHash": "sha256:d14ce9c5dc2c2760",
+          "sourceBodyHash": "sha256:dcf1cc59833ee2c8",
+          "translatedAt": "2026-12-08T00:51:34+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 39214,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Nature/formosan-yellow-throated-marten.md",
+          "translatedFrom": "Nature/黃喉貂.md",
+          "sourceCommitSha": "9fd13d08d7",
+          "sourceContentHash": "sha256:d14ce9c5dc2c2760",
+          "sourceBodyHash": "sha256:dcf1cc59833ee2c8",
+          "translatedAt": "2026-12-08T00:51:36+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 33216,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Nature/formosan-yellow-throated-marten.md",
+          "translatedFrom": "Nature/黃喉貂.md",
+          "sourceCommitSha": "9fd13d08d7",
+          "sourceContentHash": "sha256:d14ce9c5dc2c2760",
+          "sourceBodyHash": "sha256:dcf1cc59833ee2c8",
+          "translatedAt": "2026-12-08T00:51:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 33410,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Nature/formosan-yellow-throated-marten.md",
+          "translatedFrom": "Nature/黃喉貂.md",
+          "sourceCommitSha": "9fd13d08d7",
+          "sourceContentHash": "sha256:d14ce9c5dc2c2760",
+          "sourceBodyHash": "sha256:dcf1cc59833ee2c8",
+          "translatedAt": "2026-12-08T00:51:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 50780,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Nature/formosan-yellow-throated-marten.md",
+          "translatedFrom": "Nature/黃喉貂.md",
+          "sourceCommitSha": "9fd13d08d7",
+          "sourceContentHash": "sha256:d14ce9c5dc2c2760",
+          "sourceBodyHash": "sha256:dcf1cc59833ee2c8",
+          "translatedAt": "2026-12-08T00:51:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 43874,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Nature/formosan-yellow-throated-marten.md",
+          "translatedFrom": "Nature/黃喉貂.md",
+          "sourceCommitSha": "9fd13d08d7",
+          "sourceContentHash": "sha256:d14ce9c5dc2c2760",
+          "sourceBodyHash": "sha256:dcf1cc59833ee2c8",
+          "translatedAt": "2026-12-08T00:51:39+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 48645,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Nature/formosan-yellow-throated-marten.md",
+          "translatedFrom": "Nature/黃喉貂.md",
+          "sourceCommitSha": "9fd13d08d7",
+          "sourceContentHash": "sha256:d14ce9c5dc2c2760",
+          "sourceBodyHash": "sha256:dcf1cc59833ee2c8",
+          "translatedAt": "2026-12-08T00:51:40+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 32270,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
