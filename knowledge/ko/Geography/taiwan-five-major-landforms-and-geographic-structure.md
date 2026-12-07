@@ -1,9 +1,9 @@
 ---
-title: '타이완의 5대 지형과 지리구조：산맥에서 평원까지의 섬의 풍경'
-description: '타이완의 독특한 지리구조를 탐색하며, 중앙산맥에서 서부 평원까지, 이 섬의 지형 다양성을 알아보기'
+title: '대만의 5대 지형과 지리 구조: 산맥에서 평원에 이르는 섬의 모습'
+description: "해수면에서 3,952m 높이의 위산 정상까지 수평 거리는 150km가 채 되지 않지만, 대만은 이 짧은 거리 안에서 열대, 아열대, 온대, 한대의 네 가지 생태대를 가로지릅니다. 3.6만 km²의 섬 면적 중 산지가 29%, 구릉과 대지가 40%를 차지하며, 이용 가능한 평지는 3분의 1에도 미치지 못하지만 2,300만 명 이상의 인구를 부양하고 있습니다. 중앙산맥, 설산, 위산, 알리산, 해안산맥의 5대 산맥이 남북으로 길게 뻗어 있으며, '산맥은 동쪽에, 평원은 서쪽에' 치우친 비대칭 구조로 인해 인구의 90% 이상이 서부 지역에 거주합니다. 이러한 지리적 구조는 대만 발전의 제약인 동시에 독특함의 원천이기도 합니다."
 date: 2026-03-18
 category: 'Geography'
-tags: ['지리', '지형', '산맥', '평원', '타이완', '자연지리']
+tags: ['지리', '지형', '산맥', '평원', '대만', '자연지리']
 subcategory: '地形與地質'
 author: 'Taiwan.md'
 featured: true
@@ -13,10 +13,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣五大地形與地理結構.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:51364b574313e11f'
 sourceBodyHash: 'sha256:aa95a7b2cb0e4dcb'
-translatedAt: '2026-09-21T00:58:26+08:00'
+translatedAt: '2026-12-07T04:07:43.684885+00:00'
 ---
 
 # 타이완의 5대 지형과 지리구조：산맥에서 평원까지의 섬의 풍경

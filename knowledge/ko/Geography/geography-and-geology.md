@@ -1,9 +1,9 @@
 ---
-title: '타이완의 섬 지리적 특성과 형성 과정'
-description: '판 구조 운동부터 지형 구조까지, 타이완만의 독특한 섬 지리적 특성을 탐구하며 포르모사 섬의 자연적 신비를 이해한다.'
+title: '대만 섬의 지리적 특성과 형성'
+description: '필리핀해 판이 매년 8.2cm의 속도로 유라시아 판을 북서쪽으로 밀어붙이며, 대만을 해저에서 솟아오른 고산 섬으로 만들었습니다. 해수면에서 3,952m에 달하는 위산(玉山)까지의 수평 거리는 150km 미만입니다. 다섯 개의 주요 산맥은 기러기 행렬처럼 늘어서 있으며, 가장 긴 탁수계(濁水溪) 또한 길이는 186.6km에 불과합니다. 조산 운동은 여전히 진행 중이며, 36개의 공고된 활성 단층이 남아 있습니다. 1999년 921 대지진은 처롱푸 단층의 이동으로 인해 발생하여 2,415명의 인명 피해를 냈으며, 이후 대만은 지질 민감 구역 관리 제도를 체계적으로 구축하여 지리 연구를 방재 정책으로 직접 전환하기 시작했습니다.'
 date: 2026-03-18
 category: 'Geography'
-tags: ['지리', '지질', '섬', '판구조운동', '지형']
+tags: ['지리', '지질', '섬', '판 구조 운동', '지형']
 subcategory: '島嶼與海洋'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣島嶼地理特色與形成.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d82f573c8035bd6e'
 sourceBodyHash: 'sha256:e12316843009e7dd'
-translatedAt: '2026-09-21T00:58:26+08:00'
+translatedAt: '2026-12-07T04:05:30.025827+00:00'
 ---
 
 # 타이완의 섬 지리적 특성과 형성 과정

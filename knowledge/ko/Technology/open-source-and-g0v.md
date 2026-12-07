@@ -1,9 +1,9 @@
 ---
 title: '오픈소스 커뮤니티와 g0v'
-description: "2020년 2월, 전 세계가 마스크를 사재기하던 시절 타이완의 프로그래머들은 단 72시간 만에 13,000개 편의점의 마스크 재고를 조회할 수 있게 만들었다. 정부의 명령도, 예산 지원도 없었다. 오직 '코드로 사회를 바꾼다'는 신념뿐이었다. 이것이 바로 '정부를 포크(fork)한' 기묘한 실험, g0v 제로시 정부(零時政府)의 이야기다."
+description: "2020년 2월 6일, 정부는 대만 전역 13,000개 지정 약국의 마스크 재고 데이터를 공개한다고 발표했습니다. 이틀 후 첫 번째 마스크 지도가 출시되었으며, 출시 다음 날 버전은 이미 100개를 넘어섰습니다. 이야기는 2012년 10월로 거슬러 올라갑니다. 가오자량(高嘉良)은 정부가 NT$4,000만 이상을 들여 제작한 홍보 영상을 보며 화가 치밀어 올랐고, gov.tw의 'o'를 '0'으로 바꾸었습니다. 상사도, 예산도, 사무실도 없는 g0v는 500페이지가 넘는 예산서 시각화부터 318 학원 민주화 운동 당시 24일간 끊김 없이 이어졌던 라이브 스트리밍까지 해냈습니다. 이 실험의 결론은 다음과 같습니다. 정부를 포크(fork)하는 것은 정부를 전복하는 것이 아니라, 더 나은 가능성이 있음을 증명하는 것입니다."
 date: 2026-03-23
 category: 'Technology'
-tags: ['Technology', '오픈소스 커뮤니티', 'g0v', '시민 테크(Civic Tech)']
+tags: ['기술', '오픈소스 커뮤니티', 'g0v', '시민 기술']
 subcategory: '開源社群'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/開源社群與g0v.md'
-sourceCommitSha: 'ab9964d668'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:49bc798dac7c0848'
 sourceBodyHash: 'sha256:3eab141a44932c8b'
-translatedAt: '2026-11-24T11:37:40+08:00'
+translatedAt: '2026-12-07T04:09:20.995799+00:00'
 ---
 
 # 오픈소스 커뮤니티와 g0v
