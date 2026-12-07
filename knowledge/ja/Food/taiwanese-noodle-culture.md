@@ -1,9 +1,9 @@
 ---
-title: '台湾麺食文化'
-description: '戦後の眷村から国際舞台へ、台湾麺食が七十年間で米援小麦粉から始まり、省籍の記憶と本土の革新を融合し、移民と故郷の食文化叙事詩を綴った'
+title: '台湾の麺食文化'
+description: '1895年、漁民の洪芋頭が台南の水仙宮前の紙提灯の微かな光の下で一杯一杯の熱い麺を売り、「度小月」担仔麺の伝説が始まりました。1949年、国民政府が台湾に移転した後、高雄岡山空軍基地に駐屯していた四川出身の料理人が、現地の辛い豆瓣醤、米国援助の牛肉缶詰と小麦粉を使って、四川発祥ではない四川風紅焼牛肉麺を作り上げました。1973年、維力炸醬麺が「乾湿分離」の即席乾麺の先駆けとなりました。異郷の記憶から島へのアイデンティティへ、これらの麺は移民社会が新しい土地でいかに家庭を再建したかを記しています。'
 date: 2026-03-24
 category: 'Food'
-tags: ['麺食', '食文化', '台湾料理', '外省菜', '眷村文化', '牛肉麺', '担仔麺']
+tags: ['麺食', '食文化', '台湾料理', '外省料理', '眷村文化', '牛肉麺', '担仔麺']
 subcategory: '主食與麵食'
 author: 'Taiwan.md'
 featured: true
@@ -17,10 +17,10 @@ readingTime: 15
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Tan_Tsai_Noodle_of_Tu_Hsiao_Yue_2015.jpg'
 translatedFrom: 'Food/台灣麵食文化.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:bd2837ec0fbef900'
 sourceBodyHash: 'sha256:a96dfd18a42fc656'
-translatedAt: '2026-09-23T18:41:10+08:00'
+translatedAt: '2026-12-07T04:20:09.033627+00:00'
 ---
 
 # 台湾麺食文化：米援小麦粉から国民的美食へ、七十年の演義
