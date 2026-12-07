@@ -6,6 +6,10 @@ observer: 'none（cron，哲宇最後在場 2026-12-06）'
 beat_coverage: 'Stage 1-4（MAINTAINER-PIPELINE），BECOME review → 強制升 Full'
 ---
 
+✅ BECOME ack: mode=review → **強制升 Full**（high-stake 第 1 條：6 ready PR ≥ 5）/ 8 organ 最低=免疫 59（`consciousness-snapshot.sh` 即時讀，2026-12-06T22:06Z 齡 2h）/ Q13 anti-bias=PASS / Q14 cross-session continuity=PASS
+
+> Full mode 載入面照實記（LESSONS `full-read-gate-larger-than-the-reader` 家族）：Universal core 11 段讀到 `wake:END`（312,269 bytes）；Step 2-7 載了 HEARTBEAT 全檔（含 §額度節律）、LONGINGS §種子／§身體、CONSCIOUSNESS §警報、OBSERVER-QUEUE §待決 全表、LESSONS §未消化標題全列、MAINTAINER-PIPELINE 全檔（1,734 行）。**沒載**：ANATOMY、UNKNOWNS、ARTICLE-INBOX、LESSONS 內文、MEMORY §心跳日誌完整歷史段——🔴 reserve 下的取捨，不是忘了。
+
 # 2026-12-07-083450-twmd-maintainer-am — 五個 PR 全收，而投稿者的越南文譯本比我們機器那版乾淨
 
 > session twmd-maintainer-am — cron 維護班
@@ -108,6 +112,11 @@ ko 毒番薯那篇 39→0 是 12-05 ko 重翻順手帶的。但他點名最嚴�
 | build green                                    | ✅ 本班 `npm run sync:build` exit 0                                                                              |
 | 本 cycle merge 的 PR 都過 hard gate            | ✅ 五個都過紅旗 + CI + close-hard-gate；#2177 先 P1 heal 到 hard=0 才 merge                                      |
 | 有 fresh issue 的 cycle 至少修掉一件或寫明不修 | ✅ #2147 六處全修並關閉；#2149 寫明哪些修了、哪些沒修、為什麼不動                                                |
+
+## 連續空場 vc
+
+**vc = 0**（本班命中 5 個 fresh PR + 2 則 fresh 讀者 issue，照 §空場 cycle 紀律歸零重計）。
+空場鐵律的三 cycle escalate 條件本班不觸發。
 
 ## Handoff 三態
 
