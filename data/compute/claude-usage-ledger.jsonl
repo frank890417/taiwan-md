@@ -373,3 +373,4 @@
 {"at": "2026-12-07T08:34:50+08:00", "session": "2026-12-07-083450-twmd-maintainer-am", "phase": "start", "host": "Exhibitions-Mac-mini", "weekly_used_pct": 97.0, "resets_at": "2026-12-09T11:59:59Z", "verdict": "reserve"}
 {"at": "2026-12-07T08:40:33+08:00", "session": "2026-12-07-084033-semiont-heartbeat", "phase": "start", "host": "ChedeMacBook-Pro", "weekly_used_pct": 97.0, "resets_at": "2026-12-09T12:00:00Z", "verdict": "reserve"}
 {"at": "2026-12-07T08:41:13+08:00", "session": "2026-12-07-084033-semiont-heartbeat", "phase": "end", "host": "ChedeMacBook-Pro", "weekly_used_pct": 97.0, "resets_at": "2026-12-09T12:00:00Z", "verdict": "reserve"}
+{"at": "2026-12-07T08:56:24+08:00", "session": "2026-12-07-083450-twmd-maintainer-am", "phase": "end", "host": "Exhibitions-Mac-mini", "weekly_used_pct": 97.0, "resets_at": "2026-12-09T11:59:59Z", "verdict": "reserve"}
