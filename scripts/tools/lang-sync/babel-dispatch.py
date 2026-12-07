@@ -125,6 +125,10 @@ CREDIT_OUT_MARKERS = (
     "Insufficient credits",
     "requires more credits",      # 同一個 402 的另一種措辭：餘額只夠更小的 max_tokens
     "add more credits",
+    # 2026-12-07：Tier 6 直連 Anthropic（Ultra 方案每月 Console API 額度）。額度用完回 HTTP 400
+    # 「Your credit balance is too low to access the Anthropic API」，backends/anthropic.py 原文帶出。
+    # 下一期額度到帳前錢不會回來，跟 OpenRouter 402 同一種處置。
+    "credit balance is too low",
 )
 OBSERVER_QUEUE_MD = REPO / "docs" / "semiont" / "OBSERVER-QUEUE.md"
 
@@ -1962,6 +1966,9 @@ def process_task(worker: Worker, lang: str, group_path: Path, zh_path: str,
         "Name or service not known",
         "Network is unreachable",
         "No route to host",
+        # Anthropic 直連額度用完是 HTTP 400（不是 402），上面沒有一條認得；不加的話會記成
+        # 這篇文章的難篇帳、付費層每輪重撞（2026-12-07，見 CREDIT_OUT_MARKERS）
+        "credit balance is too low",
     )
     capacity_fail = (not ok) and any(m in primary_output for m in CAPACITY_FAIL_MARKERS)
     if capacity_fail:
@@ -1986,8 +1993,8 @@ def process_task(worker: Worker, lang: str, group_path: Path, zh_path: str,
                 "ts": datetime.now().astimezone().isoformat(timespec="seconds"),
                 "event": f"{worker.tier}_credit_out", "tier": worker.tier, "worker": worker.label,
             })
-            log(f"💳 {worker.tier} 帳戶餘額用盡（HTTP 402）— 本 run 起不再把缺檔派給 {worker.tier}，"
-                f"交回地端與免費 worker；要恢復需要儲值（經費決定）")
+            log(f"💳 {worker.tier} 帳戶餘額用盡（OpenRouter 402／Anthropic 400 credit balance）— 本 run 起不再把缺檔派給 "
+                f"{worker.tier}，交回地端與免費 worker；要恢復需要儲值或等下一期 API 額度（經費決定）")
 
     just_exhausted = False
     with state.lock:
@@ -2418,7 +2425,7 @@ def main() -> None:
     ap.add_argument("--worker-tier6", action="append", dest="worker_tier6", default=[],
                      metavar="label=backendspec[@host]",
                      help="Tier 6 restricted worker (OBSERVER-QUEUE #18，2026-09-05 拍板) — "
-                          "e.g. 'haiku=anthropic:claude-haiku-4-5-20251001'. Only claims tasks "
+                          "e.g. 'haiku=anthropic:claude-haiku-5-5'. Only claims tasks "
                           "in compute_restricted_eligible() (P0 missing OR CRITICAL(<0.5) "
                           "truncated); capped at --tier6-nightly-cap successes per run.")
     ap.add_argument("--worker-tier7", action="append", dest="worker_tier7", default=[],

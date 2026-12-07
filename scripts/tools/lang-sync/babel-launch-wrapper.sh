@@ -56,8 +56,12 @@ SKIP_LANES="$("$PY" scripts/tools/lang-sync/babel-weak-lanes.py --explain $FLEET
 
 # 本機加掛的 dispatcher 參數（2026-09-26 哲宇「翻譯率 100% 模式，大幅度利用
 # OpenRouter／Haiku／Sonnet」）。典型內容是付費 Tier 6 worker 與它的額度：
-#   --worker-tier6 haiku1=openrouter:anthropic/claude-haiku-4.5
+#   --worker-tier6 haiku1=anthropic:claude-haiku-5-5
 #   --tier6-nightly-cap 120
+# 2026-12-07 起 Tier 6 改直連 Anthropic（backends/anthropic.py；key 放
+# ~/.config/taiwan-md/credentials/.env 的 ANTHROPIC_API_KEY=）：花的是 Ultra 方案每月
+# US$200 的 Console API 額度（當期沒用完就過期），不再花 OpenRouter 儲值。額度用完
+# dispatcher 會判 credit-out、本 run 停派 Tier 6。舊寫法 openrouter:anthropic/claude-haiku-4.5 仍可用（花儲值）。
 # 放在 repo 外（~/.config/taiwan-md/）而不寫進本檔：付費 lane 花的是觀察者儲值的
 # 錢，是當下的決定，不是夜班常駐配置——寫進本檔等於每次 keepalive 重生都自動
 # 花錢，決定一變就得改 repo；放本機檔案，刪掉就回到純免費產線。
