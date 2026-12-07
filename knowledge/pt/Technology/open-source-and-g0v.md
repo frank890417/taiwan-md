@@ -1,6 +1,6 @@
 ---
 title: 'Comunidade de código aberto e g0v'
-description: 'Em fevereiro de 2020, enquanto o mundo todo corria para comprar máscaras, um grupo de programadores em Taiwan levou 72 horas para permitir que 13.000 farmácias de conveniência consultassem o estoque de máscaras. Sem ordens do governo, sem apoio orçamentário, apenas uma convicção: usar código para mudar a sociedade. Este é o g0v governo zero, um estranho experimento de "fork do governo".'
+description: 'Em 6 de fevereiro de 2020, o governo anunciou a abertura dos dados de estoque de máscaras de 13.000 farmácias conveniadas em toda Taiwan. Dois dias depois, o primeiro mapa de máscaras foi lançado, e no dia seguinte ao lançamento já existiam mais de 100 versões. A história começa em outubro de 2012, quando Kao Chia-liang assistia, cada vez mais indignado, a um vídeo promocional no qual o governo gastou mais de NT$40 milhões. Ele então trocou o "o" de gov.tw por um "0". Sem chefes, sem orçamento, sem escritório, o g0v foi da visualização de um orçamento de mais de 500 páginas à transmissão ao vivo ininterrupta de 24 dias durante o Movimento dos Girassóis (318). A conclusão deste experimento é: fazer um fork do governo não é derrubar o governo, mas provar que existe uma possibilidade melhor.'
 date: 2026-03-23
 category: 'Technology'
 tags: ['Tecnologia', 'Comunidade de código aberto', 'g0v', 'Tecnologia cívica']
@@ -11,10 +11,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/開源社群與g0v.md'
-sourceCommitSha: 'ab9964d668'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:49bc798dac7c0848'
 sourceBodyHash: 'sha256:3eab141a44932c8b'
-translatedAt: '2026-11-24T11:37:54+08:00'
+translatedAt: '2026-12-07T04:10:30.021545+00:00'
 ---
 
 # Comunidade de código aberto e g0v

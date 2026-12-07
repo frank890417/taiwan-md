@@ -1,9 +1,9 @@
 ---
-title: 'Características e formação da geografia insular de Taiwan'
-description: 'Explore as características geográficas únicas de Taiwan, desde o movimento das placas até a estrutura do relevo, e descubra os mistérios naturais da Ilha Formosa'
+title: 'Características Geográficas e Formação da Ilha de Taiwan'
+description: 'A Placa do Mar das Filipinas empurra a Placa Euroasiática para noroeste a uma velocidade de 8,2 cm por ano, fazendo com que Taiwan se elevasse do fundo do mar para se tornar uma ilha montanhosa. Do nível do mar ao Monte Jade (Yushan), que possui 3.952 metros de altitude, a distância horizontal é inferior a 150 quilômetros. As cinco grandes cadeias de montanhas estão dispostas em linha, e o Rio Zhuoshui, o mais longo, tem apenas 186,6 quilômetros. O movimento orogênico continua em curso, deixando 36 falhas ativas declaradas; o grande terremoto de 921 em 1999 foi causado pelo deslocamento da Falha de Chelongpu, vitimando 2.415 pessoas. Desde então, Taiwan começou a estabelecer um sistema de gestão de zonas geologicamente sensíveis, transformando diretamente a pesquisa geográfica em políticas de prevenção de desastres.'
 date: 2026-03-18
 category: 'Geography'
-tags: ['geografia', 'geologia', 'ilha', 'movimento de placas', 'relevo']
+tags: ['geografia', 'geologia', 'ilha', 'movimento de placas', 'topografia']
 subcategory: '島嶼與海洋'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣島嶼地理特色與形成.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d82f573c8035bd6e'
 sourceBodyHash: 'sha256:e12316843009e7dd'
-translatedAt: '2026-09-21T00:58:33+08:00'
+translatedAt: '2026-12-07T04:06:17.863811+00:00'
 ---
 
 # Características e formação da geografia insular de Taiwan

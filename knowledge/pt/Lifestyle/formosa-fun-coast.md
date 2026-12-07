@@ -1,17 +1,17 @@
 ---
-title: 'Costa Pa-hsien (八仙海岸): do parque aquático do norte de Taiwan a um verão que está a desaparecer'
-description: "No verão de 1989, o Parque Pa-hsien (八仙樂園) abriu na costa de Pa-li (八里), com escorregas aquáticos, rio lento e piscina de água do mar, dando ao norte de Taiwan o seu primeiro grande parque aquático. Mais tarde, surgiram as Termas Ta T'ang (大唐溫泉) e um hotel, transformando o local de um lugar para brincar na água numa estância de férias onde se podia pernoitar. Após um acidente numa festa em 2015, encerrou definitivamente: os escorregas foram desmantelados, o comércio local fechou, restando um verão que se apaga."
+title: 'Costa de Baxian: De um parque aquático no norte de Taiwan a um verão que está desaparecendo'
+description: 'Com um investimento inicial em terreno e equipamentos superior a NT$ 2,6 bilhões, o preço do ingresso de mais de NT$ 300 era o mais caro entre os parques de diversões de Taiwan na época. Inaugurado em 8 de julho de 1989 em Bali, Nova Taipei, o Parque Baxian rapidamente se tornou a escolha principal para fugir do calor nos arredores de Taipei. O local contava inicialmente com cinco toboáguas e um rio lento de 730 metros; por volta de 2007, expandiu-se com as termas Datang e o complexo Shibo para tentar transformar o parque aquático de verão em uma cidade de férias de quatro estações. Após um acidente durante uma festa colorida em 27 de junho de 2015, o parque encerrou suas atividades e permanece fechado até hoje; a maioria dos toboáguas foi desmontada, as lojas de trajes de banho vizinhas fecharam todas e os armazéns ainda guardam boias que não foram vendidas.'
 date: 2026-12-02
 category: 'Lifestyle'
 tags:
   [
-    'Costa Pa-hsien',
-    'Parque Pa-hsien',
-    'parque temático',
-    'parque aquático',
-    "Termas Ta T'ang",
-    'Pa-li',
-    'termas',
+    'Costa de Baxian',
+    'Parque Baxian',
+    'Parque temático',
+    'Parque aquático',
+    'Termas Datang',
+    'Bali',
+    'Termas',
   ]
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/八仙海岸.md'
-sourceCommitSha: '2f70fdfc99'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:cfb51b6fe4e19819'
 sourceBodyHash: 'sha256:2b13237e3bf933e6'
-translatedAt: '2026-12-03T20:05:18+08:00'
+translatedAt: '2026-12-07T04:12:07.402998+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A 8 de julho de 1989, o Parque Pa-hsien (八仙樂園) inaugurou em Pa-li (八里), Nova Taipé (新北市), sendo o primeiro grande parque aquático do norte de Taiwan. [^9] Na abertura, contava com cinco escorregas aquáticos, um rio lento de 730 metros e uma piscina de água do mar com capacidade para cinco mil pessoas. Em 2001, mudou o nome para Costa Pa-hsien (八仙海岸); por volta de 2007, surgiram as Termas Ta T'ang (大唐溫泉) e o Hotel Shih-po (詩泊溫旅), numa tentativa de transformar o parque de verão num resort de quatro estações. A 27 de junho de 2015, uma festa de cores alugada no local sofreu um acidente, e o parque encerrou definitivamente; em 2025, a piscina do acidente já desaparecera e a maioria dos escorregas fora desmantelada.

@@ -1,14 +1,14 @@
 ---
-title: 'As cinco grandes formações geográficas e estruturas da ilha de Taiwan: do relevo montanhoso aos planaltos'
-description: 'Explore a estrutura geográfica única de Taiwan, do maciço central às planícies ocidentais, reconhecendo a diversidade topográfica desta ilha'
+title: 'As Cinco Grandes Formações Geográficas e Estrutura Geológica de Taiwan: Da Montanha à Planície'
+description: 'Do nível do mar ao topo do Monte Jade, a 3.952 metros de altitude, com uma distância horizontal de menos de 150 quilômetros, Taiwan atravessa quatro zonas ecológicas: tropical, subtropical, temperada e fria. Em uma ilha de 36.000 km², as montanhas ocupam 29% e as colinas e platôs ocupam 40%, restando menos de um terço de planícies utilizáveis para sustentar mais de 23 milhões de pessoas. As cinco grandes cadeias de montanhas — Central, Xueshan, Jade, Alishan e Costeira — estendem-se verticalmente de norte a sul. A estrutura assimétrica de "montanhas ao leste e planícies ao oeste" faz com que mais de 90% da população viva na metade ocidental. Essa configuração geográfica é tanto uma limitação para o desenvolvimento de Taiwan quanto a fonte de sua singularidade.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
     'geografia',
-    'relevo',
-    'cordilheiras',
-    'planícies',
+    'topografia',
+    'cadeias de montanhas',
+    'planície',
     'Taiwan',
     'geografia física',
   ]
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣五大地形與地理結構.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:51364b574313e11f'
 sourceBodyHash: 'sha256:aa95a7b2cb0e4dcb'
-translatedAt: '2026-09-21T00:58:33+08:00'
+translatedAt: '2026-12-07T04:08:20.032513+00:00'
 ---
 
 # As cinco grandes formações geográficas e estruturas da ilha de Taiwan: do relevo montanhoso aos planaltos

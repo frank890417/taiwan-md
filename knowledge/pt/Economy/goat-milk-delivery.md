@@ -1,17 +1,17 @@
 ---
-title: 'Leite de cabra de Taiwan: das caixas de entrega matinal à certificação GGM do leite de cabra puro'
-description: 'Em 1979, Li Ming-xing plantou a semente da indústria de leite de cabra de Taiwan em Guantian. Das caixas de entrega na neblina matinal até a Jia Nan Leite de Cabra com 70% de participação de mercado, esta garrafa de leite de cabra carrega a memória coletiva de infância dos taiwaneses. Nos últimos anos, através da "patrulha social" do "Pequeno Editor Cabra", esta indústria veterana de assinatura voltou a ficar popular no Threads, mostrando a tensão única da colisão entre agricultura tradicional e contexto digital, e refletindo a pressão real da transformação industrial sob o declínio da natalidade.'
+title: 'Leite de cabra em Taiwan: do sistema de entrega matinal às certificações GGM para o leite puro de cabra'
+description: "Às cinco da manhã, o entregador coloca as garrafas de vidro na caixa verde de entrega na porta, uma memória de infância para muitos taiwaneses. Este caminho começou em 1979 com as 6 cabras de Li Ming-xing em Guanmiao, Tainan: em 1985, 108 produtores fundaram a Cooperativa de Comercialização de Leite de Cabra de Jianan; em 1998, desenvolveu-se o método de eletroforese de gel para evitar a mistura com leite de vaca, impulsionando a criação do selo GGM. Sob a pressão da baixa taxa de natalidade e do leite de cabra em pó importado, a produção total em 2024 foi de apenas 10.283 toneladas métricas; no entanto, este sistema de 'assinatura diária', que surgiu antes das plataformas de streaming, voltou a ganhar popularidade em 2025 através da interação criativa da marca nas redes sociais como o Threads."
 date: 2026-07-30
 category: 'Economy'
 tags:
   [
     'Agricultura',
     'Leite de cabra',
-    'Jia Nan Leite de Cabra',
+    'Cooperativa de Leite de Cabra de Jianan',
     'Selo GGM',
-    'Leite de cabra',
+    'Leite de cabra puro',
     'Cooperativa',
-    'Memória de infância',
+    'Memórias de infância',
   ]
 subcategory: '農業經濟'
 author: 'Taiwan.md Contributors'
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為傳統農業轉型應優先談補貼與政策，而非社群行銷敘事的讀者；質疑「情懷行銷」掩蓋產業結構性衰退的評論者。'
 curation: 'incubating'
 translatedFrom: 'Economy/羊奶.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:d3d8b87838fde0c1'
 sourceBodyHash: 'sha256:3f673eef58308631'
-translatedAt: '2026-08-09T15:02:43+08:00'
+translatedAt: '2026-12-07T04:03:44.454476+00:00'
 ---
 
 # Leite de cabra de Taiwan: das caixas de entrega matinal à certificação GGM do leite de cabra puro

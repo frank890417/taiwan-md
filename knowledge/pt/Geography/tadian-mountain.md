@@ -1,18 +1,18 @@
 ---
-title: 'Luodishan: vulcão de lama costeiro de 53 metros, o mundo lunar deixado por uma zona militar restrita'
-description: 'O Luodishan em Mituo, Kaohsiung, combina terrenos baldios de rocha argilosa, duas pequenas bocas de erupção de lama e vestígios de guerra; uma trilha circular de cerca de 2 km revela como a paisagem costeira foi preservada pelo controle militar.'
+title: 'Luo Di Shan: Um vulcão de lama costeiro de 53 metros, um mundo lunar deixado por uma zona militar restrita'
+description: 'Dois orifícios de ejeção de lama com cerca de 3 a 5 cm de diâmetro estão escondidos no monte Luo Di Shan, em Mito, Kaohsiung, a aproximadamente 53 metros de altura. O nome "Ao Di Shan" já constava no registro histórico de 1742; desde o período do domínio japonês, esta área foi planejada como uma zona de controle militar. Somente após a retirada das guarnições militares em 2006 e a transferência da gestão para a subprefeitura de Mito é que o local começou a se transformar gradualmente em um parque natural. Hoje, ao percorrer a trilha circular de cerca de 2 quilômetros, as terras de lama cinza-esbranquiçada coexistem com bunkers, trincheiras e postos de observação, sendo que o bunker no ponto mais alto tornou-se um mirante: as fronteiras militares foram removidas, mas o tempo geológico permanece.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'geografia',
-    'natureza',
-    'vulcão de lama',
-    'terreno baldio',
+    'Geografia',
+    'Natureza',
+    'Vulcão de lama',
+    'Terreno acidentado',
     'Kaohsiung',
-    'distrito de Mituo',
-    'trilha',
-    'vestígios militares',
+    'Distrito de Mito',
+    'Trilha',
+    'Ruínas militares',
   ]
 subcategory: '地標'
 author: 'idlccp02'
@@ -22,10 +22,10 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Geography/漯底山.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:833f85e006d23e04'
-sourceBodyHash: 'sha256:fa90458e0d20dada'
-translatedAt: '2026-09-22T04:48:30+08:00'
+sourceCommitSha: 'fbc4a394b2'
+sourceContentHash: 'sha256:c66eb20f2787d26d'
+sourceBodyHash: 'sha256:72685fe6bdfef347'
+translatedAt: '2026-12-07T03:57:43.958515+00:00'
 ---
 
 # Luodishan: vulcão de lama costeiro de 53 metros, o mundo lunar deixado por uma zona militar restrita
@@ -75,27 +75,27 @@ A "Lenda da origem do Luodishan" do Museu de História da Cidade de Kaohsiung, e
 
 Essa lenda não substitui a explicação geológica do vulcão de lama, mas preserva outro tipo de conhecimento local: quando a criança pergunta "por que há uma pequena montanha à beira-mar", como o adulto responde com montanhas, divindades e nomes de lugares familiares. A enciclopédia geológica fala de fluidos de alta pressão e sedimentação de lama; a lenda fala de deuses da montanha e do Trovão. As duas narrativas juntas fazem do Luodishan não apenas um terreno medido, mas também um cenário de vida observado, questionado e narrado repetidamente pelos moradores locais. [^4] [^10]
 
-## Uma volta, três escalas de leitura
+## Um passeio, três escalas de leitura
 
-A trilha circular principal do Luodishan tem cerca de 2 km, altitude entre aproximadamente 23 e 53 metros, desnível de cerca de 30 metros, caminhada de cerca de 1 hora. O piso inclui ladrilhos, degraus de passarela de madeira e asfalto; o anel externo norte e o sudoeste têm também trilhas de terra, alguns trechos com cordas. Esses dados vêm de registros de trilhas, as condições reais podem mudar por obras, estação chuvosa ou manutenção. [^6]
+A principal rota circular do Luodishan tem cerca de 2 km de extensão, com altitude entre 23 e 53 metros e um desnível de aproximadamente 30 metros, levando cerca de 1 hora para ser percorrida a pé. O terreno inclui pavimentação de tijolos, escadas em passarelas de madeira e asfalto; no anel externo ao norte e na parte sudoeste, existem trilhas de terra com cordas de apoio em alguns trechos. Estes dados provêm de registros de rotas de caminhada, mas as condições reais podem mudar devido a obras, à estação chuvosa ou manutenção. [^6]
 
-| Escala de observação | Conteúdo reconhecível ao longo do percurso                                                          | Fontes correspondentes |
-| -------------------- | --------------------------------------------------------------------------------------------------- | ---------------------- |
-| Terreno              | Terreno baldio de rocha argilosa, sulcos de erosão, vulcão de lama e duas pequenas bocas de erupção | [^1] [^3]              |
-| Militar              | Bunkers, trincheiras, valas, postos de vigia e mirante no ponto alto                                | [^7] [^8]              |
-| Local                | Antigo nome Montanha do Fundo Côncavo, camada cultural Tengsong, porto de Miro e povoados costeiros | [^5] [^10]             |
+| Escala de observação | Conteúdo identificável ao longo do caminho                                                  | Fonte correspondente |
+| -------------------- | ------------------------------------------------------------------------------------------- | -------------------- |
+| Geológica            | Terreno de lama (badlands), ravinas, vulcões de lama e duas pequenas crateras de lama       | [^1] [^3]            |
+| Militar              | Bunkers, trincheiras, fossos, postos de observação e mirantes em pontos elevados            | [^7] [^8]            |
+| Local                | Antigo nome de Luodishan, camada cultural Tengsong, porto de Milo e assentamentos costeiros | [^5] [^10]           |
 
-O momento que mais merece passos lentos é a transição da sombra verde para o terreno nu de rocha argilosa. O trecho anterior pode ter sombra de árvores e plantas nativas, e a próxima curva revela de repente sulcos acinzentados. O site de turismo de Kaohsiung e dados do governo da cidade mencionam que o parque possui simultaneamente terreno baldio de rocha argilosa, plantas nativas, vista costeira e instalações militares, essa alternância "verde — acinzentado — camuflado" é o ritmo visual mais nítido do Luodishan. [^2] [^7] [^8]
+O momento que mais merece uma pausa é a transição da sombra das árvores para o terreno exposto de lama de argila. Enquanto o primeiro trecho pode oferecer sombra e vegetação nativa, a próxima curva revela subitamente ravinas de cor cinza-esbranquiçada. Tanto o site de turismo de Kaohsiung quanto os dados do Governo da Cidade de Kaohsiung mencionam que o parque combina terrenos de lama de argila, vegetação nativa, vistas costeiras e instalações militares; essa alternância entre "verde — cinza-esbranquiçado — camuflagem" é o ritmo visual mais marcante do Luodishan. [^2] [^7] [^8]
 
-O bunker no ponto alto virou mirante. Registros oficiais indicam que do alto se avista o bairro de Mituo, Grande e Pequeno Gangshan, Naliao, Yong'an e a área do porto de Xingda, e com bom tempo também se vê a direção do estreito de Taiwan. Antes, a altura servia à observação militar; agora convida o público geral a ver o litoral e o pôr do sol; a função mudou, a memória do lugar não desapareceu. [^2] [^7]
+O bunker no ponto mais alto tornou-se, posteriormente, um mirante. Registros oficiais indicam que, do alto, é possível avistar os bairros de Mito, as áreas de Dagao e Xiaogang, Nanliao, Yong'an e a região do Porto de Xingda; em dias de tempo limpo, também é possível ver em direção ao Estreito de Taiwan. Antigamente, esta altitude servia à observação militar; hoje, permite que os visitantes apreciem a costa e o pôr do sol. A função mudou, mas as memórias deixadas pela localização permanecem. [^2] [^7]
 
-No lado norte do parque havia originalmente um vale, depois foi instalada uma ponte suspensa paisagística em degraus, permitindo que a trilha transponha o desnível. A ponte em si é uma instalação, mas também lembra o visitante: o percurso não aplainou a colina para fazer estrada plana, mas seguiu o terreno original para dispor a caminhada. [^6] [^7]
+No lado norte do parque, havia originalmente uma ravina que foi posteriormente equipada com uma ponte suspensa paisagística em degraus, permitindo que a trilha atravesse o desnível do terreno. A ponte é uma instalação, mas também serve como um lembrete para os visitantes: as rotas aqui não foram criadas nivelando as colinas para fazer estradas planas, mas sim organizadas seguindo a topografia original. [^6] [^7]
 
-> **📝 Nota do curador**
-> O que mais vale ver no mirante não é apenas "até onde se enxerga", mas que ele inverteu a direção do olhar: o mesmo ponto alto, antes usado para defender, agora convida pessoas comuns a subir e ver o mar.
+> **📝 Nota do Curador**
+> O que há de mais valioso no mirante não é apenas "o quão longe se pode ver", mas como ele mudou a direção do poder da observação: o mesmo ponto elevado, que outrora servia para defesa, agora convida as pessoas comuns a subirem para contemplar o mar.
 
-_Leitura complementar: [Paisagem de rocha argilosa do Parque Natural do Luodishan](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG)_
-_Foto: Governo da Cidade de Kaohsiung, paisagem de rocha argilosa do Luodishan._ [^9]
+_Para saber mais: [Paisagem de lama de argila no Parque Natural do Luodishan](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG)_
+_Foto: Imagens do Governo da Cidade de Kaohsiung, paisagem de lama de argila do Luodishan. [^9]_
 
 ## Montanha, mar e roteiro local
 
@@ -123,28 +123,28 @@ Ao descer do mirante, o vento do mar ainda sopra do lado oeste, os sulcos de roc
 
 ## Referências
 
-[^1]: [Administração do Distrito de Mituo, Cidade de Kaohsiung: Parque Natural do Luodishan](https://mituo.kcg.gov.tw/cp.aspx?n=4FA80C03A5F771A1) — Extensão do terreno, altitude, características da rocha argilosa, bocas de erupção e história do parque.
+[^1]: [Escritório do Distrito de Miduo, Cidade de Kaohsiung: Parque Natural de Lodingshan](https://mituo.kcg.gov.tw/cp.aspx?n=4FA80C03A5F771A1) — Extensão topográfica, altitude, características do argilito, fontes de lama e histórico do parque.
 
-[^2]: [Turismo de Kaohsiung: Parque Natural do Luodishan](https://khh.travel/zh-tw/attractions/detail/137/) — Paisagem, instalações, endereço, horário de funcionamento e informações do mirante.
+[^2]: [Rede de Turismo de Kaohsiung: Parque Natural de Lodingshan](https://khh.travel/zh-tw/attractions/detail/137/) — Paisagens, instalações, endereço, horário de funcionamento e informações de observação.
 
-[^3]: [Rede de Conservação de Paisagens de Taiwan: Vulcão de Lama do Luodishan](https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?id=kVsq7hIIvoI=&Sn=48) — Dados de registro de paisagem, coordenadas, geologia de rocha argilosa, história de controle militar e ameaças à conservação.
+[^3]: [Rede de Conservação de Paisagens de Taiwan: Vulcão de Lama de Lodingshan](https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?id=kVsq7hIIvoI=&Sn=48) — Dados de registro da paisagem, coordenadas, geologia de argilito, histórico de controle militar e ameaças à conservação.
 
-[^4]: [Centro de Levantamento Geológico e Gestão Mineira do Ministério da Economia: Enciclopédia Geológica "Vulcão de Lama"](https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite/ct?xItem=143331&ctNode=1233&mp=105) — Condições de formação de vulcões de lama terrestres, fluidos e mecanismo de lama.
+[^4]: [Centro de Investigação Geológica e Gestão de Mineração do Ministério da Economia: Enciclopédia Geológica 〈Vulcão de Lama〉](https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite/ct?xItem=143331&ctNode=1233&mp=105) — Condições de formação de vulcões de lama terrestres, mecanismos de fluidos e lama.
 
-[^5]: [Administração do Distrito de Mituo, Cidade de Kaohsiung: Grandes Acontecimentos de Mituo](https://mituo.kcg.gov.tw/cp.aspx?n=7A70AD4D8EDD3C97) — Registros documentais da Montanha do Fundo Côncavo, camada cultural Tengsong e história local.
+[^5]: [Escritório do Distrito de Miduo, Cidade de Kaohsiung: Grandes Histórias de Miduo](https://mituo.kcg.gov.tw/cp.aspx?n=7A70AD4D8EDD3C97) — Registros literários de Aodishan, camada cultural de Tsatsong e história local.
 
-[^6]: [Notas de Trilha: Trilha do Parque Natural do Luodishan](https://hiking.biji.co/index.php?q=trail&act=detail&id=390) — Extensão da rota, desnível, tipo de trilha, tempo, relatos de condições e informações de transporte.
+[^6]: [Notas de Caminhada: Trilhas do Parque Natural de Lodingshan](https://hiking.biji.co/index.php?q=trail&act=detail&id=390) — Comprimento da rota, desnível, tipo de trilha, tempo estimado, relatos de condições das trilhas e informações de transporte.
 
-[^7]: [Escritório de Notícias do Governo da Cidade de Kaohsiung: Luodishan de Mituo](https://kcginfo.kcg.gov.tw/Publish_Content.aspx?n=A22859B204186560&sms=6A6B57F5FE966020&s=9B156BE7E35FB9F5&chapt=7199&sort=1) — História do controle militar, posição geográfica, ponte suspensa, paisagem e alertas de visita.
+[^7]: [Departamento de Informação do Governo Municipal de Kaohsiung: Miduo Lodingshan](https://kcginfo.kcg.gov.tw/Publish_Content.aspx?n=A22859B204186560&sms=6A6B57F5FE966020&s=9B156BE7E35FB9F5&chapt=7199&sort=1) — Histórico de controle militar, localização geográfica, ponte suspensa, paisagens e avisos para visitantes.
 
-[^8]: [Governo da Cidade de Kaohsiung: Passeio nas Colinas Suburbanas · Meio Dia de Lazer "Luodishan de Mituo"](https://takao.kcg.gov.tw/article/2032) — Vestígios militares, escala da paisagem, ponte suspensa e informações de transporte.
+[^8]: [Governo Municipal de Kaohsiung: Passeio pelas Montanhas • Meio Dia de Lazer 〈Miduo Lodingshan〉](https://takao.kcg.gov.tw/article/2032) — Ruínas militares, escala da paisagem, ponte suspensa e informações de transporte.
 
-[^9]: [Imagens do Governo da Cidade de Kaohsiung: Terreno Baldio de Rocha Argilosa do Luodishan](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG) — Link direto para imagens fornecidas por usuários do Governo da Cidade de Kaohsiung.
+[^9]: [Imagens do Governo Municipal de Kaohsiung: Terreno Árido de Argilito de Lodingshan](https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yODUvY2tmaWxlLzQ3MmFhMWM2LWFlYTAtNDU2NS1hMTdlLTE2ZDUzMmE0NmFjZkAxMDI0eDc2OC5qcGc%3d&n=RFNDMDM2MTYuSlBH&Icon=.JPG) — Link direto para imagens fornecidas pelo usuário do Governo Municipal de Kaohsiung.
 
-[^10]: [Museu de História da Cidade de Kaohsiung: Lenda da Origem do Luodishan](https://crh.khm.gov.tw/khstory/storyDetail.aspx?ID=247) — Lenda local escrita por Zhang Zhenan e dados de fundo do Luodishan.
+[^10]: [Museu Histórico Municipal de Kaohsiung: Lendas sobre a Origem de Lodingshan](https://crh.khm.gov.tw/khstory/storyDetail.aspx?ID=247) — Lendas locais escritas por Zhang Zhenan e dados de contexto sobre Lodingshan.
 
-[^11]: [Wikimedia Commons: Rocha do Luodishan.jpeg](https://upload.wikimedia.org/wikipedia/commons/4/47/%E6%BC%AF%E5%BA95%E5%B1%B1%E5%B2%A9%E7%9F%B3.jpeg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) — Link direto para imagem do Wikimedia fornecida por usuário.
+[^11]: [Wikimedia Commons: Rochas de Lodingshan.jpeg](https://upload.wikimedia.org/wikipedia/commons/4/47/%E6%BC%AF%E5%BA95%E5%B1%B1%E5%B2%A9%E7%9F%B3.jpeg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) — Link direto para imagem da Wikimedia fornecida pelo usuário.
 
-[^12]: [Centro de Informação Ambiental: Moradores Locais Buscam Incluir Luodishan no Parque Natural Nacional de Shoushan](https://e-info.org.tw/node/80384) — Discussão de política e contexto de conservação de 2012 sobre inclusão no parque natural nacional.
+[^12]: [Centro de Informações Ambientais: Inclusão de Lodingshan no Parque Nacional de Shoushan por Iniciativa Local](https://e-info.org.tw/node/80384) — Discussões políticas e contexto de conservação de 2012 sobre o esforço local para incluir a área no Parque Nacional.
 
-[^13]: [Ministério da Educação "Caminhando DOC": Planejamento de Roteiro do Distrito de Mituo, Cidade de Kaohsiung](https://itaiwan.moe.gov.tw/docitravel/map_info.php?area=s&docid=319&id=67) — Roteiro conectando Luodishan, sítio cultural Tengsong, Corredor de Luz Costeiro de Naliao e indústrias tradicionais locais.
+[^13]: [DOC (Documentary Travel) do Ministério da Educação: Planejamento de Roteiro no Distrito de Miduo, Cidade de Kaohsiung](https://itaiwan.moe.gov.tw/docitravel/map_info.php?area=s&docid=319&id=67) — Roteiro conectando Lodingshan, o sítio arqueológico cultural de Tsatsong, o corredor costeiro de Nanliao e as indústrias tradicionais locais.

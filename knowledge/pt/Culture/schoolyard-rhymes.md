@@ -1,20 +1,20 @@
 ---
-title: 'Rimas de recreio em Taiwan: do "ABC cão morde porco" ao "Ali Babá bate bumbum" — humor intergeracional'
-description: 'Explora a cultura oral transmitida há décadas nos recreios de Taiwan, desde a rima pioneira "ABC cão morde porco" que reflete o entrelaçamento linguístico, até as cantigas em cadeia surrealistas de "Cueca da vovó" e "Ali Babá", analisando como esses versos infantis carregam a memória coletiva e o espírito rebelde das crianças.'
+title: 'Travaessas Escolares de Taiwan: do "ABC cão morde porco" ao humor intergeracional de "Alibaba bate no bumbum"'
+description: '"A calcinha da vovó, 360 graus, voa para cima e para baixo até o setor de assuntos estudantis." Frases ditas em coro por crianças nos pátios escolares costumam deixar os adultos confusos. De cantigas em taiwanês como "Da Ma Jiao", criadas por Shi Fu-zhen na era da Lei Marcial, ao hibridismo "ABC cão morde porco" (1970-1990), até a resposta de Chen Shui-bian no Threads em 2026 sobre o verso "falta de educação" e os códigos "67" da Geração Alpha, esses fragmentos aparentemente sem sentido são bases secretas criadas pelas crianças nas frestas do sistema e uma micro-história da sociedade de Taiwan.'
 date: 2026-07-28
 category: 'Culture'
 tags:
   [
-    'cantigas de roda',
-    'rimas de recreio',
+    'cantigas infantis',
+    'rimas',
     'cultura escolar',
     'taiwanês',
     'observação social',
     'memes',
     'povos indígenas',
     '67',
-    'Ali Babá',
-    'Shih Fu-chen',
+    'Alibaba',
+    'Shi Fu-zhen',
   ]
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
@@ -24,153 +24,153 @@ lastHumanReview: false
 readingTime: 30
 curation: 'incubating'
 translatedFrom: 'Culture/校園順口溜.md'
-sourceCommitSha: '03b3aaae8'
-sourceContentHash: 'sha256:e5fd53530b9e999c'
+sourceCommitSha: 'fbc4a394b2'
+sourceContentHash: 'sha256:508db92c080bdf8c'
 sourceBodyHash: 'sha256:201c8b949857fdd7'
-translatedAt: '2026-08-09T15:02:43+08:00'
+translatedAt: '2026-12-07T11:11:48+08:00'
 ---
 
-> **Visão geral em trinta segundos:** Nos recreios de Taiwan existe uma tradição oral que não consta nos livros didáticos, mas revela uma vitalidade surpreendente nos dez minutos do intervalo. Esta "pequena história" parte de cantigas de roda em taiwanês com significado de época, contrapõe-nas aos mnemônicos incorporados pelo sistema, e aprofunda-se nos jogos corporais do pátio e nos memes modernos carregados de rebeldia. Do "Chen Shui-bian xinga você de 'devendo uma surra'" dos anos 2000 ao sinal "Sigma" da geração α em 2026, essas rimas refletem as transformações da sociedade taiwanesa, as diferenças de perspectiva de gênero e como as crianças constroem seu próprio refúgio secreto nas frestas da disciplina.
+> **Resumo em trinta segundos:** Existe em Taiwan uma tradição oral que não consta nos livros didáticos, mas que demonstra uma vitalidade surpreendente durante os dez minutos de intervalo. Esta "micro-história" parte de cantigas criativas em taiwanês com significado histórico, contrasta com fórmulas de memória absorvidas pelo sistema e explora jogos corporais no pátio e memes modernos carregados de rebeldia. Do "Chen Shui-bian xinga você de mal-educado" dos anos 2000 ao código "Sigma" da Geração Alpha em 2026, essas rimas refletem as mudanças na sociedade de Taiwan, as diferenças de perspectiva de gênero e como as crianças constroem seus próprios refúgios nas brechas da disciplina.
 
-Nos pátios de escolas primárias ou nas vans do programa pós-aula de Taiwan, você pode ouvir um grupo de crianças recitando em uníssono, com ritmo preciso: "A cueca da vovó, trezentos e sessenta graus, voa pra cima voa pra baixo voa até a diretoria de assuntos estudantis." Esse tipo de frase, carregada de surrealismo e com um toque de tabu, costuma deixar os adultos presentes completamente perplexos. O fenômeno está disseminado por todo o território e constitui uma memória coletiva que atravessa gerações.
+Nos pátios das escolas primárias de Taiwan ou nos carros de transporte escolar, você pode ter ouvido um grupo de crianças recitando ritmicamente: "A calcinha da vovó, 360 graus, voa para cima e para baixo até o setor de assuntos estudantis." Essas frases surreais e levemente tabus costumam deixar os adultos presentes completamente confusos. Esse fenômeno é amplamente difundido em todas as escolas do país, sendo uma memória coletiva que atravessa gerações.
 
-### Raiz e criação: o fundo taiwanês das cantigas e o avanço de Shih Fu-chen
+### Origens e Criação: A base das rimas em taiwanês e a inovação de Shi Fu-zhen
 
-Para compreender o substrato da cultura oral escolar em Taiwan, é preciso distinguir as cantigas populares tradicionais das criações com pano de fundo histórico. Clássicos como "Céu escuro, escuro" e "Chuva noroeste caindo reta" exibem a "resiliência linguística"[^1]. Contudo, muitos tomam por "cantiga antiga" a "Batendo asfalto" (piche), que na verdade é obra original do músico Shih Fu-chen (施福珍) nos anos 1960[^2]. Essa canção rompeu, durante a lei marcial, as estritas restrições da política de língua nacional, tornando-se uma das raras cantigas de roda criadas em taiwanês a alcançar o grande público.
+Para entender a base da cultura oral escolar em Taiwan, é preciso distinguir entre o folclore tradicional e as criações com contexto histórico. Clássicos como "Tian Wu Wu" e "Xi Bei Yu Zhi Zhi Luo" demonstram a "resiliência linguística"[^1]. No entanto, muitos pensam erroneamente que "Da Ma Jiao" (Asfalto) é uma canção folclórica antiga, quando na verdade é uma obra original do músico Shi Fu-zhen (施福珍) da década de 1960[^2]. Esta canção rompeu as rígidas restrições da política de promoção do mandarim durante a Lei Marcial, tornando-se uma das poucas cantigas criativas em taiwanês a alcançar o grande público.
 
-Já nos anos 1970 a 1990, a mais famosa cantiga híbrida é, sem dúvida, "ABC cão morde porco". A versão completa reza: "ABC cão morde porco, vovozinho senta no avião, treme uma vez frio gelado, chama médico pra tratar ele, trata um pouco osso da perna grosso-fino, trata um pouco osso da perna grosso-fino."[^3]. Ela mistura simultaneamente o resquício linguístico da era japonesa com a política de língua nacional do pós-guerra, servindo como espécime vivo de "híbrido linguístico".
+Entre as décadas de 1970 e 1990, a rima híbrida mais famosa foi "ABC cão morde porco". A versão completa é: "ABC cão morde porco, o vovô anda de avião, faz um barulho geladinho, chama o médico para curá-lo, cura o osso da perna, cura o osso da perna."[^3]. Ela mistura a sonoridade remanescente do período de ocupação japonesa com as políticas de mandarim do pós-guerra, sendo um espécime vivo de "hibridismo linguístico".
 
-### Disciplina e cooptação: mnemônicos do sistema e suas paródias
+### Disciplina e Absorção: Fórmulas de memória do sistema e suas paródias
 
-No ambiente escolar existe uma categoria de rimas "cooptadas pelo sistema", transmitidas por professores ou livros didáticos, com o objetivo de simplificar a memorização através da rima. O curioso é que as crianças costumam fazer uma segunda criação sobre esses mnemônicos oficiais, dissolvendo o tédio e a sensação de autoridade do aprendizado por meio de narrativas absurdas[^4].
+Existem nas escolas rimas que foram "absorvidas pelo sistema", ensinadas por professores ou livros didáticos para simplificar a memorização através da rima. Curiosamente, as crianças costumam fazer uma segunda criação dessas fórmulas oficiais, usando narrativas absurdas para dissipar o tédio do aprendizado e o senso de autoridade[^4].
 
-| Categoria     | Mnemônico clássico                                                                                   | Versão parodiada pelas crianças (exemplo de dissolução do poder)                                                            |
-| :------------ | :--------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------- |
-| Calendário    | Um três cinco sete oito dez doze, trinta e um dias nunca falha                                       | "Um três cinco sete oito dez doze, professor bate em gente nunca falha"                                                     |
-| História      | Com fome, todo dia cozinha uma águia (Russo Alemão Francês Americano Japonês Austro Italiano Inglês) | Cena paródica: bando de fantasmas famintos na floresta armando panela pra cozinhar filé de águia gigante na fila do almoço. |
-| Literatura    | Três Su Liu Zeng Wang, Han Ou juntos oito famílias                                                   | "Três árvores salgueiro da União Soviética já foram rei, dorama coreano oppa juntos oito famílias"                          |
-| Alfabetização | Tem radical lê radical, sem radical lê o meio                                                        | "Tem radical lê radical, sem radical lê o meio, meio sem caractere lê os dois lados"                                        |
+| Categoria     | Fórmula Clássica                                                                                                 | Versão Parodiada pelas Crianças (Exemplo de subversão de poder)                                                                      |
+| :------------ | :--------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------- |
+| Calendário    | 1, 3, 5, 7, 8, 10, 12; trinta e um dias sem erro                                                                 | "1, 3, 5, 7, 8, 10, 12; o professor bate sem erro"                                                                                   |
+| História      | Se tiver fome, cozinhe uma águia diariamente (Rússia, Alemanha, França, EUA, Japão, Áustria, Itália, Inglaterra) | Cena parodiada: um grupo de fantasmas famintos em uma floresta cozinhando uma águia gigante em um caldeirão para fazer fila e comer. |
+| Literatura    | Três Su, Liu, Zeng, Wang; Han, Ou, Gong, Ba famílias                                                             | "Três reis de salgueiros da União Soviética, os oppas de dramas coreanos das oito famílias"                                          |
+| Alfabetização | Com borda lê-se a borda, sem borda lê-se o meio                                                                  | "Com borda lê-se a borda, sem borda lê-se o meio, no meio sem letra lê-se as duas bordas"                                            |
 
-### O espaço físico do recreio: jogos corporais e cantigas interativas
+### O Espaço Físico do Pátio: Jogos Corporais e Rimas Interativas
 
-As rimas de recreio não são apenas sonoras; estão intimamente ligadas ao "espaço do pátio" e à "interação corporal":
+Além do som, as rimas estão intimamente ligadas ao "espaço do pátio" e à "interação física":
 
-1.  **《Leste Oeste Norte Sul exato Norte Norte》**: Acompanha o jogo de dobrar papel, "Leste Oeste Norte Sul exato Norte Norte, quebrou o vidro você paga. Quebrou o vidro não paga, eu chamo você de exato Norte Norte."[^5]
-2.  **《Refogando nabo》**: Combina contato físico, "Refogando nabo, refogando nabo, corta corta corta, fazendo pastel, fazendo pastel, aperta aperta aperta, bom menino, bom menino, show de bola."[^6]
-3.  **《007 ah 007》**: Originário do jogo de adivinhação (morra) dos recreios de Hong Kong, chegou a Taiwan e evoluiu para "carrega bala, rede de proteção, atira pra matar", mantendo-se ativo até hoje no pós-aula e nas séries iniciais[^7].
+1.  **"Dong Xi Nan Bei Cha Bei Bei"**: Combinado com jogos de dobradura: "Leste, oeste, sul, norte, cha bei bei, se quebrar o vidro você tem que pagar. Se quebrar o vidro e não pagar, eu vou te chamar de cha bei bei."[^5]
+2.  **"Chǎo Luó Bo" (Refogar rabanete)**: Combinado com contato físico: "Refoga rabanete, refoga rabanete, corta, corta, corta; faz guioza, faz guioza, aperta, aperta, aperta; criança boa, criança boa, nota dez!"[^6]
+3.  **"007 Ah 007"**: Originado de jogos de adivinhação em escolas de Hong Kong, evoluiu em Taiwan para "carrega a bala, rede de proteção, atira em você", permanecendo ativo em centros de reforço escolar e entre alunos das séries iniciais[^7].
 
-### Dueto de inversão de poder: Cueca da vovó e Caiu na máquina de lavar
+### O Dueto da Inversão de Poder: A calcinha da vovó e o cair na máquina de lavar
 
-Essas duas cantigas são frequentemente vistas como da mesma série, mas têm estrutura distinta. A série "Cueca da vovó" ganhou popularidade a partir de 2020; seu núcleo é combinar o objeto mais íntimo com órgãos administrativos sérios (diretoria de assuntos estudantis, delegacia)[^8].
+Estas duas rimas são frequentemente vistas como parte da mesma série, mas possuem estruturas diferentes. A série "A calcinha da vovó" tornou-se popular a partir de 2020, tendo como núcleo a combinação de objetos íntimos com unidades administrativas sérias (setor de assuntos estudantis, delegacia)[^8].
 
 https://www.facebook.com/ETtoday/videos/1858087451533054/
 
-> Vídeo: Alunos de escola primária moderna cantando rap da "Cueca da vovó" com facilidade.[^9]
+> Vídeo: Versão Rap da rima "A calcinha da vovó", popular entre alunos do ensino fundamental moderno.[^9]
 
-Já "1234567, vovó caiu na máquina de lavar" é outra cantiga curta independente, centrada na observação "rindo à toa" e na ameaça corporal "queimou o pinto"[^10]. As variantes são numerosas, como "Papai estragou o ar-condicionado, vovó jogada na máquina de lavar, mamãe não tem pinto"[^11].
+Já "1234567, a vovó caiu na máquina de lavar" é outra rima curta independente, centrada no olhar de quem observa com riso e na ameaça corporal de "queimar o pinto"[^10]. Existem muitas variantes, como "Papai quebrou o ar-condicionado, vovó jogou na máquina de lavar, mamãe não tem pinto"[^11].
 
-### Ali Babá e a estética errante das cantigas em cadeia
+### Alibaba e a Estética Errante das Rimas em Cadeia
 
-As "cantigas errantes em cadeia" têm como representantes máximos as séries "Ali Babá" e "Homem forte". Ambas costumam circular como aberturas independentes:
+As rimas mais representativas do estilo "errante" são as séries "Alibaba" e "O Forte". Ambas costumam circular como introduções independentes:
 
-- **Série Ali Babá**: Geralmente começa com "Tesoura pedra papel, pedra embrulha fralda", entrando numa narrativa longa: "Cueca presa no caderno de comunicação, entregue pro professor de presente. Professor viu ficou bravo, um chute te mandou prós Estados Unidos. Moça americana é linda, te dá uma caixa de chocolate. Andando comendo peidando, Ali Babá bate bumbum!"[^12].
-- **Série Homem forte**: Abertura: "Antigamente tinha um homem forte, me empurrou pra sala do diretor. Diretor perguntou que assunto, eu disse que sei mágica. Tirei uma cueca grande, dei pro diretor de presente. Diretor viu ficou bravo, me expulsou prós Estados Unidos..."[^12].
+- **Série Alibaba**: Geralmente começa com "Pedra, papel ou tesoura, a pedra embrulha a fralda", evoluindo para uma narrativa longa: "A calcinha ficou presa no caderno de notas, entregue ao professor como presente. O professor ficou bravo e te chutou até os EUA. A senhorita americana é linda, te dá uma caixa de chocolate. Enquanto caminha, come e solta pum, Alibaba bate no bumbum!"[^12].
+- **Série O Forte**: Começa com "Era uma vez um homem forte, que me empurrou para a diretoria. O diretor perguntou o que houve, eu disse que sei fazer mágica. Fiz aparecer uma calcinha gigante, para dar ao diretor de presente. O diretor ficou bravo e me mandou para os EUA..."[^12].
 
-### Desconstrução de literatura clássica e desenhos animados
+### Desconstrução da Literatura Clássica e Desenhos Animados
 
-Personagens mundialmente famosos de desenhos e obras clássicas também não escapam. Essas paródias mostram o humor desconstruidor das crianças diante do sagrado e do solene:
+Personagens famosos de desenhos animados e obras literárias clássicas também não escapam. Esse tipo de paródia demonstra a desconstrução humorística que as crianças fazem de coisas sagradas ou sérias:
 
-- **《Natureza humana》**: "Natureza humana, bondade inata, você estuda, eu apronto, você banha, eu espião, vejo duas bombas atômicas, me explodem em pedacinhos!"[^13]
-- **《Luz da lua diante da cama》**: "Luz da lua diante da cama, Li Bai bebe leite de soja, bebeu um tanque grande, fez cocô na calça toda."[^13]
-- **《Pai da pátria Sun Yat-sen》**: "Pai da pátria Sun Yat-sen, chegou no Monte Ali, viu Lin Daiyu, justamente lavando peitinhos. Viva, viva, viva viva viva!"[^13]
-- **《Invencível Mazinger Z》**: "Invencível Mazinger Z, Mônica Ding Dong, Mônica Ding Dong. Arma científica no corpo, estatura alta alta dezenas de léguas. Não teme sofrer, não teme difícil, papel higiênico limpa bumbum, corajoso e forte!"[^13]
-- **《Força esforço》**: "Força esforço, fazer cocô tem que fazer força, não sai não tem problema, pelo menos solta um peido."[^13]
+- **"Ren Zhi Chu" (O início do homem)**: "No início do homem, a natureza é boa; você estuda, eu faço bagunça; você toma banho, eu espio; vi duas bombas atômicas e fui explodido em pedaços!"[^13]
+- **"Chuang Qian Ming Yue Guang" (Poema de Li Bai)**: "A luz da lua brilha diante da cama, Li Bai bebe soja, bebeu um tanque inteiro, e sujou a calça toda."[^13]
+- **"Guó Fù Sun Zhongshan" (Sun Yat-sen)**: "O Pai da Nação, Sun Yat-sen, chegou à montanha Alishan, viu Lin Daiyu lavando o bumbum. Vida longa, vida longa, vida longuíssima!"[^13]
+- **"Wu Di Tie Jin Gang" (Robocop/Gigante de Ferro)**: "Robocop, ding-dang, ding-dang. Armas científicas no corpo, altura de dezenas de metros. Não tem medo de dor nem dificuldade, usa papel higiênico para limpar o bumbum, corajoso e forte!"[^13]
+- **"Jiayou Nuli" (Esforce-se)**: "Esforce-se, faça força para evacuar; se não sair, não tem problema, pelo menos solte um pum."[^13]
 
-### O próprio protagonista responde: Chen Shui-bian e o diálogo do "devendo surra"
+### Resposta do Protagonista: Chen Shui-bian e o diálogo com o "falta de educação"
 
-A mais marcante poesia de zombaria política da época tem versão completa: "Seu sentimento eu entendo, vê moça bonita sangra o nariz, sangra até meia-noite, descobre que lição de casa não fez, liga pro Chen Shui-bian, Chen Shui-bian xinga você de 'devendo surra'!"[^14].
+A versão completa da sátira política mais emblemática da era é: "Eu entendo seu sentimento, vê uma beleza e sangra o nariz, sangra até meia-noite, percebe que não fez a lição, liga para Chen Shui-bian, Chen Shui-bian te xinga de mal-educado!"[^14].
 
-Vinte anos depois, esse meme escolar ganhou uma resposta divina. Em maio de 2026, o ex-presidente Chen Shui-bian (陳水扁) respondeu pessoalmente no Threads: "Chen Shui-bian diz que você deve surra"[^15]. Essa interação em que o próprio protagonista adere à subcultura tornou-se caso clássico de simbiose entre figura política taiwanesa e meme escolar.
+Este meme escolar recebeu uma resposta histórica vinte anos depois. Em maio de 2026, o ex-presidente Chen Shui-bian respondeu pessoalmente no Threads: "Chen Shui-bian diz que você é mal-educado"[^15]. Essa interação, onde o próprio protagonista se junta à subcultura, tornou-se um caso clássico de simbiose entre figuras políticas de Taiwan e memes escolares.
 
-### Reação em cadeia: A estética do encadeamento de "Moça moça não fique brava"
+### Reação em Cadeia: A estética da rima encadeada "Senhorita, não fique brava"
 
-Outro clássico é "Moça moça não fique brava". O mais fascinante nessa cantiga é sua estrutura de "encadeamento (corrente)": "Moça moça não fique brava, amanhã levo você ver peça. Ver que peça? Ver seu pai escorrendo catarro. Catarro, catarro, careca. Cabeça, cabeça, joga no mar. Mar, mar, rei dragão do mar. Rei, rei, filho da puta. Ovo, ovo, balança no balanço. Puxa, puxa, flor de trepadeira..."[^16].
+Outro clássico é "Senhorita, senhorita, não fique brava". O charme desta cantiga reside na sua estrutura de encadeamento (repetição do final de uma frase no início da próxima): "Senhorita, senhorita, não fique brava, amanhã te levo para ver uma peça. Ver que peça? Ver seu pai com o nariz escorrendo. Escorrendo, escorrendo, raspar a cabeça. Cabeça, cabeça, jogar no mar. Mar, mar, Rei Dragão. Rei, rei, seu canalha. Canalha, canalha, andar de balanço. Balanço, balanço, flor de feijão..."[^16].
 
-Conforme a região, as versões divergem significativamente:
+Dependendo da região, as variações são significativas:
 
-- **Versão litoral sul**: Continua "Flor playboy, você é meu papel higiênico, todo dia me ajuda limpar o bumbum".
-- **Versão centro-norte**: Continua "Flor fada, avião de papel, metralhadora, irmão mais velho arma, ópera de bonecos, esse esse rato morto gosta de dançar".
+- **Versão do litoral sul**: Termina com "Playboy, você é meu papel higiênico, me ajuda a limpar o bumbum todo dia".
+- **Versão do centro-norte**: Termina com "Fada das flores, avião de papel, metralhadora, irmão metralhadora, ópera de Taiwan, o rato velho adora dançar".
 
-### Consenso acadêmico sobre a bolinha: de Flor de orquídea a Óleo de banana
+### Consenso Acadêmico sobre a "Pequena Bola": De flores de Malan ao óleo de banana
 
-Quanto à origem de "Bolinha, óleo de banana, flor por todo chão vinte e um", a academia e a coleta folclórica já têm consenso claro: provém da cantiga do norte da China para pular elástico "Orquídea floresce vinte e um"[^17]. Transmitida a Taiwan, transformou-se em "Bolinha óleo de banana". A "teoria de história econômica" que circula na internet atualmente é, em sua maioria, elucubração posterior, sem suporte empírico.
+Sobre a origem de "Pequena bola, óleo de banana, flores espalhadas por vinte e um", há um consenso claro entre acadêmicos e coletores de folclore: ela deriva da canção de pular elástico do norte da China, "Malan Kaihua Ershiyiyi" (A flor de Malan floresce vinte e uma)[^17]. Ao chegar em Taiwan, evoluiu para "Pequena bola, óleo de banana". As "teorias de história econômica" populares na internet são, em sua maioria, invenções posteriores sem suporte factual.
 
-Além disso, sobre a análise dos números "28, 29, 31", lendas urbanas costumam associá-los a datas de crimes, mas folcloristas consideram que se trata apenas de empilhamento de rimas e ritmo, visando acompanhar o ciclo de movimentos de pular corda ou chutar peteca.
+Além disso, sobre a análise numérica de "28, 29, 31", lendas urbanas tentam associá-los a datas de homicídios, mas estudiosos do folclore acreditam que se trata apenas de uma acumulação de rimas e ritmo para acompanhar o ciclo de pular corda ou jogar o _jianzi_ (peteca).
 
-### Camadas concretas de localização: Hakka, povos originários e ilhas
+### Camadas de Localização: Hakka, Indígenas e Ilhas Remotas
 
-As rimas de recreio de Taiwan apresentam variantes locais concretas conforme a geografia e o ambiente étnico:
+As rimas escolares em Taiwan apresentam variações locais específicas conforme a geografia e o ambiente étnico:
 
-- **Área Hakka**: A famosa "Senhor da terra Senhora da terra" tem letra completa: "Senhor da terra Senhora da terra, sem galinha sem ganso, patinho parece morcego, carne de porco parece carambola, quer comer você come, não come a gente também não liga..."[^18].
-- **Aldeias povos originários**: Nas escolas das aldeias contemporâneas surgiram cantigas híbridas cheias de humor, como a paródia do clássico "Crianças da montanha": "Crianças da montanha, crianças da montanha, ei! Crianças da montanha não usam calça nenhuma, baixinho! Crianças da montanha andando de Gogoro, bateu no poste, show!"[^19].
-- **Região insular (Kinmen)**: Aparecem trechos parodiando o "Hino da artilharia" militar, como "Rumble rumble bang bang, trovão dos nove céus por mim ressoa".
+- **Áreas Hakka**: A letra completa da famosa "Bo Gong Bo Po" é: "Vovô e vovó, sem frango nem pato, o patinho parece um morcego, o porco parece uma carambola, se quiser comer, coma; se não quiser, não há nada que eu possa fazer..."[^18].
+- **Tribos Indígenas**: Em escolas de comunidades indígenas contemporâneas, surgiram rimas híbridas humorísticas, como a paródia do clássico "Crianças da Montanha": "Crianças da montanha, crianças da montanha, ai meu Deus! As crianças da montanha não usam calças, ai meu Deus! As crianças da montanha andam de Gogoro, bateram no poste, que demais!"[^19].
+- **Regiões de ilhas remotas (Kinmen)**: Surgiram trechos parodiando a "Canção da Artilharia" militar, como "Rumble rumble ping pang peng, o trovão dos nove céus soa por mim".
 
-### Mistura globalizada da geração α: de Skibidi a 67
+### A Mistura Global da Geração Alpha: De Skibidi a 67
 
-Chegando a 2026, a linguagem escolar da geração α (Gen α) já está conectada aos curtas globais. O mais famoso é, sem dúvida, o sinal "67" (Six Seven). Originou-se nas rimas rítmicas de um rapper americano, mas nos recreios de Taiwan virou um "sinal que só a gente entende", com comando geralmente acompanhado de ritmo: "6 7, 6 7, 6 7, 6 7, 678910!"[^20].
+Em 2026, a linguagem escolar da Geração Alpha já está conectada aos vídeos curtos globais. O mais famoso é o código "67" (Six Seven). Originou-se de letras rítmicas de rappers americanos, mas nas escolas de Taiwan evoluiu para um código de cumplicidade do tipo "só nós entendemos", geralmente acompanhado de ritmo: "6 7, 6 7, 6 7, 6 7, 678910!"[^20].
 
-Além disso, vocábulos como "Ohio" (absurdo), "Rizz" (carisma), "Sigma" (poderoso) e "Fanum Tax" (roubar comida do amigo) já se misturam ao taiwanês e ao mandarim. As crianças imitam os movimentos de "Skibidi Toilet", cantando em coro "Skibidi dop dop dop yes yes". Isso mostra que as rimas de recreio contemporâneas passaram da "hibridação linguística local" para a "coexistência global de memes"[^21].
+Além disso, termos como "Ohio" (absurdo), "Rizz" (carisma), "Sigma" (poderoso) e "Fanum Tax" (roubar comida de amigos) são usados misturados ao taiwanês e mandarim. As crianças imitam os movimentos de _Skibidi Toilet_, cantando em coro "Skibidi dop dop dop yes yes". Isso mostra que as rimas escolares contemporâneas passaram do "hibridismo linguístico local" para a "sincronia de memes globais"[^21].
 
-### Evolução dos memes na era digital: Jie Ge não e Não pode safadeza
+### Evolução dos Memes na Era Digital: "Jie-ge, não!" e "Não pode ser safado"
 
-Na era digital, a fonte das rimas de recreio migrou da transmissão oral para os memes da internet. Em 2013, um curta de conscientização do Ministério da Educação criou acidentalmente a lenda do "Jie Ge não", com as falas "Deixa eu ver", "Jie Ge, não!" que, dez anos depois, seguem como sinal combinado nos recreios. A propagação desse tipo de meme reflete como a subcultura infantil transforma material originalmente sério e educativo em "piada interna" com função social.
+Na era digital, a fonte das rimas escolares mudou da tradição oral para os memes da internet. Em 2013, um vídeo educativo do Ministério da Educação criou acidentalmente a lenda de "Jie-ge, não!" (irmão Jie, não!). As falas "Deixe-me ver" e "Irmão Jie, não!" continuam sendo códigos universais nas escolas dez anos depois. A disseminação desses memes reflete como a subcultura infantil transforma materiais sérios de cunho educativo em "piadas internas" com função social.
 
-Fenômeno análogo ocorreu com o "Não pode safadeza", viral em 2021. Originalmente apenas uma imagem de meme de um shiba inu sendo repreendido, em Taiwan desenvolveu um complexo sistema de "cartas safadeza". No recreio da primária, os alunos simulam jogar cartas com gestos, gritando "Não pode safadeza!" Isso é tanto jogo de linguagem quanto rótulo de identidade baseado na empatia digital.
+O mesmo fenômeno ocorreu com o sucesso de "Não pode ser safado" (_bu keyi sese_) em 2021. O que começou como um meme de um cachorro Shiba Inu sendo repreendido, desenvolveu em Taiwan um complexo sistema de "cartas de safadeza". Nas escolas primárias, os alunos simulam o jogo de cartas com gestos, gritando "Não pode ser safado!". Isso é tanto um jogo linguístico quanto um rótulo de identidade baseado na empatia digital.
 
-### Resiliência da língua e o refúgio secreto das crianças
+### A Resiliência da Língua e o Refúgio das Crianças
 
-A evolução das rimas de recreio em Taiwan é uma história social em miniatura. Da ruptura de época da "Batendo asfalto" de Shih Fu-chen à mistura globalizada da geração α, esses fragmentos aparentemente sem sentido são, na verdade, o "refúgio secreto" que as crianças constroem nas frestas do sistema.
+A evolução das rimas escolares em Taiwan é uma micro-história da sociedade taiwanesa. Da ruptura da era de Shi Fu-zhen com "Da Ma Jiao" à mistura global da Geração Alpha, esses fragmentos aparentemente sem sentido são, na verdade, os "refúgios secretos" que as crianças constroem nas frestas do sistema.
 
 ## Referências
 
-[^1]: [Conversa sobre "cantigas infantis": do céu escuro à garça branca](https://news.owlting.com/articles/736570) — Presidente Yang Cheng-kuan analisa o contexto das cantigas tradicionais em taiwanês.
+[^1]: [Conversa sobre "Cantigas de Criança": De Tian Wu Wu a Garça Branca](https://news.owlting.com/articles/736570) — Análise do presidente Yang Cheng-kuan sobre o contexto das rimas tradicionais em taiwanês.
 
-[^2]: [Shih Fu-chen e as cantigas infantis de Taiwan: história original de Batendo asfalto](http://www.dang.idv.tw/child.htm) — Registro da criação de "Batendo asfalto" pelo músico Shih Fu-chen nos anos 1960.
+[^2]: [Shi Fu-zhen e as Cantigas de Taiwan: A história original de Da Ma Jiao](http://www.dang.idv.tw/child.htm) — Registro da criação de "Da Ma Jiao" pelo músico Shi Fu-zhen na década de 1960.
 
-[^3]: [Quinzenário do ensino no exterior: letra completa de ABC cão morde porco](https://biweekly.huayuworld.org/Material/372/Text) — Registra o conteúdo completo da clássica cantiga em taiwanês.
+[^3]: [Boletim Quinzenal de Educação para Estrangeiros: Letra completa de ABC cão morde porco](https://biweekly.huayuworld.org/Material/372/Text) — Registro do conteúdo completo da rima clássica em taiwanês.
 
-[^4]: [Mnemônica: Com fome todo dia cozinha uma águia — associação e paródia](https://www.businessweekly.com.tw/careers/blog/17571) — Discute como mnemônicos históricos são zombados por alunos.
+[^4]: [Mnemônica: Associações e paródias de "Se tiver fome, cozinhe uma águia diariamente"](https://www.businessweekly.com.tw/careers/blog/17571) — Explora como fórmulas históricas são satirizadas por estudantes.
 
-[^5]: [Leste Oeste Norte Sul exato Norte Norte: jogo corporal de dobrar papel nos anos 1980-90](https://quoted.shiquan.tw/happy/jingle) — Lista de clássicas rimas de recreio.
+[^5]: [Dong Xi Nan Bei Cha Bei Bei: Jogos corporais de dobradura nas décadas de 1980-90](https://quoted.shiquan.tw/happy/jingle) — Lista de rimas escolares clássicas.
 
-[^6]: [Conversa sobre "cantigas infantis": Refogando nabo e interação corporal](https://news.owlting.com/articles/736570) — Detalha cantigas em mandarim com interação corporal.
+[^6]: [Conversa sobre "Cantigas de Criança": Refogar rabanete e interação corporal](https://news.owlting.com/articles/736570) — Detalha rimas com interação física em cantigas de mandarim.
 
-[^7]: [007 ah 007: da adivinhação de Hong Kong à evolução nos recreios de Taiwan](https://quoted.shiquan.tw/happy/jingle) — Descreve o processo de localização do jogo 007.
+[^7]: [007 Ah 007: Da adivinhação de Hong Kong à evolução nas escolas de Taiwan](https://quoted.shiquan.tw/happy/jingle) — Descreve o processo de localização do jogo 007.
 
-[^8]: [The Reporter: O talento de fala da A-san não vence as rimas dos primários](https://vocus.cc/article/694a44c7fd89780001b61d69) — Mãe voluntária observa o desafio das rimas de recreio à autoridade administrativa.
+[^8]: [Fangzi: A oratória da mãe voluntária não supera as rimas dos alunos](https://vocus.cc/article/694a44c7fd89780001b61d69) — Observação de uma mãe voluntária sobre o desafio das rimas ao poder administrativo.
 
-[^9]: [ETtoday: Cueca da vovó 360 graus primários todos sabem esse rap](https://www.facebook.com/ETtoday/videos/1858087451533054/) — Reporta o fenômeno da popularidade das rimas de recreio.
+[^9]: [ETtoday: A calcinha da vovó 360 graus, todos os alunos do fundamental sabem este RAP](https://www.facebook.com/ETtoday/videos/1858087451533054/) — Reportagem sobre o fenômeno da popularidade das rimas escolares.
 
-[^10]: [1234567 vovó caiu na máquina de lavar: cantiga tabu popular em 2025](https://quoted.shiquan.tw/happy/jingle) — Registra a cantiga curta de alta frequência nos recreios atuais.
+[^10]: [1234567 a vovó caiu na máquina de lavar: Rimas tabus populares em 2025](https://quoted.shiquan.tw/happy/jingle) — Registro de rimas curtas de alta frequência nas escolas atuais.
 
-[^11]: [Yahoo Notícias: "Mamãe não tem pinto!" Pediatra espantado ao ouvir rima de criança](https://tw.news.yahoo.com/媽媽沒有小雞雞-醫師驚聞孩子順口溜-票家長無奈-很流行-110748668.html) — Reporta o pediatra Chen Mu-jung observando o fenômeno no consultório.
+[^11]: [Yahoo News: "Mamãe não tem pinto!" Médico ouve rimas de crianças](https://tw.news.yahoo.com/媽媽沒有小雞雞-醫師驚聞孩子順口溜-票家長無奈-很流行-110748668.html) — Reportagem sobre o pediatra Chen Mu-rong observando este fenômeno em seu consultório.
 
-[^12]: [Ali Babá bate bumbum: estrutura e variantes da cantiga em cadeia](https://www.ettoday.net/news/20181130/1315918.htm) — Internautas recordam clássicas cantigas em cadeia.
+[^12]: [Alibaba bate no bumbum: Estrutura e variantes das rimas em cadeia](https://www.ettoday.net/news/20181130/1315918.htm) — Internautas relembram rimas clássicas em sequência.
 
-[^13]: [Paródias clássicas de recreio: Natureza humana, Li Bai e Invencível Mazinger Z](https://quoted.shiquan.tw/happy/jingle) — Registra paródias de literatura clássica e desenhos.
+[^13]: [Paródias Escolares Clássicas: Ren Zhi Chu, Li Bai e Robocop](https://quoted.shiquan.tw/happy/jingle) — Registro de paródias de literatura clássica e desenhos animados.
 
-[^14]: [Seu sentimento eu entendo: Chen Shui-bian e a rima do "devendo surra" versão completa](https://quoted.shiquan.tw/happy/jingle) — Registra a poesia de zombaria política do início dos anos 2000.
+[^14]: [Eu entendo seu sentimento: A versão completa da rima política de Chen Shui-bian](https://quoted.shiquan.tw/happy/jingle) — Registro da sátira política do início dos anos 2000.
 
-[^15]: [Liberty Times: Chen Shui-bian responde pela primeira vez à rima do "devendo surra"](https://news.ltn.com.tw/news/politics/breakingnews/5442226) — Reporta a interação intergeracional de Chen Shui-bian com internautas no Threads.
+[^15]: [Liberty Times: Chen Shui-bian responde pela primeira vez à rima "falta de educação"](https://news.ltn.com.tw/news/politics/breakingnews/5442226) — Reportagem sobre a interação intergeracional de Chen Shui-bian com internautas no Threads.
 
-[^16]: [Diferenças de época e região de "Moça moça não fique brava"](https://cwhung.blogspot.com/2021/03/blog-post.html) — Hong Chih-wen (Sr. H) analisa em profundidade a evolução das versões regionais.
+[^16]: ["Senhorita, senhorita, não fique brava" e suas diferenças regionais e temporais](https://cwhung.blogspot.com/2021/03/blog-post.html) — Análise profunda de Hung Chih-wen (H Jun) sobre a evolução das versões regionais.
 
-[^17]: [Bolinha e Flor de orquídea: caminho evolutivo das cantigas dos dois lados do estreito](https://dailyview.tw/popular/detail/2846) — Analisa o consenso de que "Bolinha óleo de banana" origina-se de cantiga do norte.
+[^17]: [Pequena bola e flor de Malan: Caminhos evolutivos das cantigas dos dois lados do estreito](https://dailyview.tw/popular/detail/2846) — Analisa o consenso de que "Pequena bola, óleo de banana" deriva de cantigas do norte.
 
-[^18]: [Cantiga Hakka: letra e significado folclórico de Senhor da terra Senhora da terra](https://chakcg.kcg.gov.tw/cp.aspx?n=C50BB032098F960A&s=0B42AC70D6A2EC34) — Conselho Hakka registra clássica cantiga Hakka.
+[^18]: [Cantiga Hakka: Letra e significado folclórico de Bo Gong Bo Po](https://chakcg.kcg.gov.tw/cp.aspx?n=C50BB032098F960A&s=0B42AC70D6A2EC34) — Rima clássica Hakka registrada pela Comissão de Assuntos Hakka.
 
-[^19]: [Threads: Crianças da montanha sem calça e paródia Gogoro](https://www.threads.com/@aida._.beautystudio/post/DGaw9pizKfi/) — Registra a cantiga híbrida contemporânea popular nas escolas das aldeias.
+[^19]: [Threads: Versão paródia "Crianças da montanha sem calças e Gogoro"](https://www.threads.com/@aida._.beautystudio/post/DGaw9pizKfi/) — Registro de rimas híbridas contemporâneas populares em escolas de comunidades indígenas.
 
-[^20]: [Instagram: Número misterioso 67 explode! SIX-SEVEN vira nova gíria](https://www.instagram.com/p/DQtGqqHEuK9/) — Reporta a origem e popularidade do novo sinal 67 da geração α.
+[^20]: [Instagram: O misterioso número 67 explode! SIX-SEVEN torna-se gíria moderna](https://www.instagram.com/p/DQtGqqHEuK9/) — Reportagem sobre a origem e popularidade do novo código 67 da Geração Alpha.
 
-[^21]: [Sinais globalizados da geração α: Skibidi e 67 na popularidade escolar](https://quoted.shiquan.tw/happy/jingle) — Registra a evolução dos memes globalizados nos recreios atuais.
+[^21]: [Códigos globais da Geração Alpha: Skibidi e 67 na cultura escolar](https://quoted.shiquan.tw/happy/jingle) — Registro da evolução dos memes globais nas escolas contemporâneas.

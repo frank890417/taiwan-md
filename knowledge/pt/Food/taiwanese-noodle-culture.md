@@ -1,16 +1,16 @@
 ---
-title: 'Cultura dos macarrões de Taiwan'
-description: 'Das vilas militares do pós-guerra ao palco internacional, os macarrões de Taiwan, em setenta anos a partir da farinha de ajuda americana, fundem memórias provinciais e inovação local, escrevendo uma epopeia culinária de imigração e terra natal.'
+title: 'Cultura de Massas de Taiwan'
+description: "Em 1895, sob a luz suave das lanternas de papel em frente ao Templo Shuixian, em Tainan, o pescador Hong Yutou vendia tigelas de massa quente; assim começou a lenda do 'Du Xiaoyue' Danzai Noodles. Após a transferência do governo nacional para Taiwan em 1949, chefs originários de Sichuan estacionados na base aérea de Gangshan, em Kaohsiung, utilizaram pasta de feijão fermentado picante local, carne bovina enlatada e farinha provenientes da ajuda dos EUA para criar o Noodle de Carne Ensopado (Hong Shao Niu Rou Mian) com sabor de Sichuan, mas que não era originário de lá; em 1973, o instantâneo Wei Lih Zha Jiang Mian inaugurou a tendência de massas secas de conveniência com 'separação de molho e massa'. De memórias de terras distantes à identidade da ilha, estas massas narram como uma sociedade de imigrantes reconstruiu seus lares em uma nova terra."
 date: 2026-03-24
 category: 'Food'
 tags:
   [
-    'macarrões',
+    'massas',
     'cultura gastronômica',
-    'culinária de Taiwan',
-    'culinária waisheng',
-    'cultura de vilas militares',
-    'macarrão com carne bovina',
+    'culinária taiwanesa',
+    'cozinha de fora da província',
+    'cultura das vilas militares',
+    'noodle de carne bovina',
     'danzai noodles',
   ]
 subcategory: '主食與麵食'
@@ -19,17 +19,17 @@ featured: true
 lastVerified: 2026-03-24
 lastHumanReview: true
 image: '/article-images/food/tu-hsiao-yue-danzai-noodle-2015.webp'
-imageAlt: 'Macarrão danzai da loja Du Xiao Yue'
+imageAlt: 'Danzai noodles na loja de Danzai Noodles Du Xiaoyue'
 imageCredit: 'Wpcpey / Wikimedia Commons'
 difficulty: 'intermediate'
 readingTime: 15
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Tan_Tsai_Noodle_of_Tu_Hsiao_Yue_2015.jpg'
 translatedFrom: 'Food/台灣麵食文化.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:bd2837ec0fbef900'
 sourceBodyHash: 'sha256:a96dfd18a42fc656'
-translatedAt: '2026-09-23T05:53:45+08:00'
+translatedAt: '2026-12-07T04:20:44.804837+00:00'
 ---
 
 # Cultura dos macarrões de Taiwan: da farinha de ajuda americana à comida nacional em setenta anos

@@ -1,14 +1,14 @@
 ---
-title: 'Cultura Popular de Penghu'
-description: 'Todos os anos, no décimo quinto dia do primeiro mês lunar, mais de duzentos templos em Penghu lançam simultaneamente os blocos de adivinhação, e quarenta e sete mil quilos de tartarugas de arroz empilham-se nas mesas de oferendas — este arquipélago soprado pelo monção nordeste há quatrocentos anos usa o pedido de tartarugas para trazer de volta os que vão ao mar, usa armadilhas de pedra para prender os peixes da maré baixa, e usa cantos de resposta para cantar a solidão de um inverno inteiro.'
+title: 'Cultura Folclórica de Penghu'
+description: 'Na noite do Festival das Lanternas de 2025, diante do Templo Longmen Guanyin em Huxi, Penghu, havia uma tartaruga de arroz de 47.000 jin; a pessoa que lançou oito blocos sagrados levou-a embora, devendo devolver 48.500 jin no ano seguinte. Em taiwanês, "tartaruga" (guī) soa como "retorno" (guī), e o magistrado Hu Jianwei já registrava o pedido de tartaruga no "Resumo de Penghu" de 1767. Na ilha onde o monção nordeste sopra de outubro a março do ano seguinte, as pessoas lançam blocos de adivinhação para pedir tartarugas, empilham armadilhas de pedra para prender peixes na maré baixa, e no inverno, quando não podem ir ao mar, cantam canções de louvor improvisadas em dueto. Há mais de 250 anos, ajoelhados diante do templo a perguntar aos deuses, a súplica é sempre a mesma: que os que vão ao mar voltem.'
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
     'Penghu',
     'Festival das Lanternas',
-    'Pedido de Tartarugas',
-    'Cultura Insular',
+    'Pedir a Tartaruga',
+    'Cultura das Ilhas Periféricas',
     'Templos',
     'Folclore',
     'Armadilhas de Pedra',
@@ -22,10 +22,10 @@ lastHumanReview: true
 readingTime: 12
 imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡片圖暫缺，待補圖'
 translatedFrom: 'Culture/澎湖民俗文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'fbc4a394b2'
 sourceContentHash: 'sha256:e71b837d32f8708d'
 sourceBodyHash: 'sha256:9b0e9ffb81c95f4e'
-translatedAt: '2026-09-09T19:34:16+08:00'
+translatedAt: '2026-12-07T04:17:01.475181+00:00'
 ---
 
 # Cultura Popular de Penghu
