@@ -1,7 +1,7 @@
 # 2026-12-08-190519-timeline-redesign — /timeline 改版成年表冊：七個模組、64 張封面、時代資料補齊 13 語，停在合併前
 
 > session timeline-redesign — 主線派工（哲宇指定 Fable 當指揮官，Opus 子代理執行；中途用量上限後由 Opus 5.5 接手指揮）
-> Session span: 19:05 → 21:40 +0800（約 2 小時 35 分，6 commits，分支 `claude/timeline-redesign-37d590`，沒有 push、沒有合 main）
+> Session span: 19:05 → 21:40 +0800（約 2 小時 50 分，8 commits，分支 `claude/timeline-redesign-37d590`，沒有 push、沒有合 main）
 > 資料來源：`git log %ai`、transcript 起點時間
 
 ## 觸發
@@ -18,11 +18,11 @@
 
 時代資料原本只有六語。七個語言各一位譯者、另一位審稿（審稿只列問題不改檔），審稿意見全數採納後用新寫的 `scripts/tools/timeline-eras-i18n.mjs` 合併，只加語言鍵，既有六語逐字未動，落在 `beadef4a3d`。審稿抓到的重點是俄文把野百合譯成萱草、阿拉伯文「唐山」會被讀成河北唐山市，以及兩語 1971 年那條中華民國沒加（台灣）。
 
-封面由六位子代理在 Commons 找了 180 張候選，我把每批排成樣張（附方形裁切預覽）逐張看過才定稿，同一張圖只給一篇。63 張新入庫加一篇沿用，落在 `5b88d3fbff`，選圖理由逐張寫在 `media/picks.json`。
+封面由六位子代理在 Commons 找了 186 張候選，我把每批排成樣張（附方形裁切預覽）逐張看過才定稿，同一張圖只給一篇。63 張新入庫加一篇沿用，落在 `5b88d3fbff`，選圖理由逐張寫在 `media/picks.json`。
 
 ## 驗收
 
-`npm run build` 過、網址契約 dead 0，十項門檻九項過，`0440401cf9` 放了改版後截圖與兩張前後對照。沒過的是頁長：手機 23,487 px（門檻 19,000，改版前 23,688），桌機 17,015（改版前 13,982）。門檻當初沒算到新增的封面、總覽、收尾與每列縮圖，再壓就得改規格或藏內容，所以停在這裡寫進報告第十一節。
+`npm run build` 過、網址契約 dead 0，十項門檻九項過，`0440401cf9` 放了改版後截圖與兩張前後對照。回報前又對 build 版重跑一輪：13 語 × 390／1440 沒有橫向溢出、GA 標記數一致、關 JS 內容齊全，目錄跳轉等捲動停下後落在導覽列下 24–32 px；hi／ru／vi／pt／id 五語第一次被看見，都正常。宜蘭開票照原尺寸看得到計票板，換成 2000 年選舉公報，八田與一縮圖改從左緣裁。沒過的是頁長：手機 23,487 px（門檻 19,000，改版前 23,688），桌機 17,015（改版前 13,982）。門檻當初沒算到新增的封面、總覽、收尾與每列縮圖，再壓就得改規格或藏內容，所以停在這裡寫進報告第十一節。
 
 ## 收官 checklist
 
@@ -32,7 +32,7 @@
 | Timestamp 精確               | ✅（起點取 transcript，其餘取 git log） |
 | Handoff 三態已審視           | ✅                                      |
 | CONSCIOUSNESS 反映最新狀態   | ❌ 本分支未合併，合併後由主線更新       |
-| 自我檢查工具 PASS            | 見 prose-health 結果                    |
+| 自我檢查工具 PASS            | ✅ prose-health hard=0，score 2/3       |
 
 ## Handoff 三態
 
@@ -44,8 +44,9 @@
 - [ ] 頁長是否再壓（三個選項與估計值在設計報告 §十一），要改規格所以等哲宇決定
 - [ ] 封面四欄同步到 12 語譯文檔（約 64×12 檔，`lang-sync/bump-source-sha.py --apply --zh-list`），超過 50 檔，需哲宇點頭
 - [ ] 站上多語人物文章標題的機器翻譯錯誤（vi／ru／hi／ar 最多，清單在各語審稿檔 `i18n/review.*.json` 的 problem 欄與譯者回報），另開 babel 修正
-- [ ] 戒嚴天數：時代資料寫 38 年 56 天，多份翻譯規範寫 57 天，需查證後統一
+- [ ] 戒嚴天數已算清：1949-05-20 到 1987-07-15 是 38 年 56 天（站上與時代資料都對）；es／hi／id／pt／ru／vi 六份翻譯規範寫 57 天（含首尾計），交給 babel 席位改規範表
 - [ ] 首頁 `hall-data.ts`、`TravelProse.astro` 的縮圖規則改用共用的 `src/utils/article-thumb.ts`
+- [ ] 合併後 768 份譯文（64 篇×12 語）會變成 metadata-stale；用 `lang-sync/bump-source-sha.py --apply --zh-list reports/assets/timeline-redesign-2026-12-08/media/manifest.json` 只抄封面四欄、不重翻，跟合併一起做（>50 檔，等哲宇點頭）
 - [ ] 〈荷西明鄭時期〉〈蓬萊米〉補封面會被 prettier 動到正文，依 11/19 報告 §九另案
 
 ## Beat 5 — 反芻
