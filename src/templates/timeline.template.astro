@@ -104,6 +104,7 @@ const eras = await Promise.all(
     yearsLabel: L(era.yearsLabel),
     title: L(era.title),
     subtitle: L(era.subtitle),
+    huimu: era.huimu ? L(era.huimu) : '',
     intro: L(era.intro),
     anchors: await Promise.all((era.anchors as string[]).map(resolveRef)),
     articles: await Promise.all((era.articles as string[]).map(resolveRef)),
@@ -278,6 +279,7 @@ const jsonLd = JSON.stringify({
                 yearsLabel={era.yearsLabel}
                 title={era.title}
                 subtitle={era.subtitle}
+                huimu={era.huimu}
                 intro={era.intro}
                 eventsLabel={t('timeline.events')}
                 events={era.events}
