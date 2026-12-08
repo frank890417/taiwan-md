@@ -359,3 +359,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-08 | 064213-twmd-spore-harvest-am | Chrome 擴充沒連上、內建瀏覽器的 Threads 登出，四支孢子改用登出視角補數字，Threads 瀏覽只有約數故不寫；動態頁沒掃到；甦醒檔分頁讀完 | 看不到的範圍寫成看不到，不寫成沒有 | [→](memory/2026-12-08-064213-twmd-spore-harvest-am.md) |
 | 2026-12-08 | 223807-routine-host | 排程宿主評估後，第一批八條改由 launchd＋claude -p 跑；Desktop 開著就讓位，routine-sync 依 ready 開關；權杖存入、冒煙測試過，12-09 05:30 自動切換 | 測試說 ok 時也要看實際模型：舊 CLI 讓 haiku 對到 4.5 | [→](memory/2026-12-07-223807-routine-host.md) |
 | 2026-12-08 | 190519-timeline-redesign | /timeline 改版成年表冊：七個模組、64 張封面逐張看樣張定稿、時代資料補齊 13 語；build 與九項門檻過，手機頁長沒過，停在合併前等哲宇 | 子代理篩得過規格，畫面要看裁切後的樣張 | [→](memory/2026-12-08-190519-timeline-redesign.md) |
+| 2026-12-09 | 070312-twmd-feedback-triage | 82 筆全文讀完：81 筆是舊攻擊列與對照列整批續擋，唯一的新真讀者（菜國人，AI 影片建議）開成 #2200；兩道對賬 126/126、125/126 | 窗口外坐著的才是真讀者，`⛔` 消失才算看完 | [→](memory/2026-12-09-070312-twmd-feedback-triage.md) |
