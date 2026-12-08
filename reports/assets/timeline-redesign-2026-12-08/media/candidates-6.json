@@ -1,0 +1,463 @@
+[
+  {
+    "article": "knowledge/Music/台灣民歌運動.md",
+    "candidates": [
+      {
+        "file": "Chyiyu.jpg",
+        "name": "chyi-yu-concert-2012",
+        "credit": "Hweimeng",
+        "license": "CC BY-SA 4.0",
+        "width": 1600,
+        "height": 1200,
+        "aspect": 1.33,
+        "year": "2012",
+        "page": "https://commons.wikimedia.org/wiki/File:Chyiyu.jpg",
+        "note": "齊豫 2012 年演唱會的演出照（依描述：chyi yu in 2012 concert）。齊豫是文章點名的金韻獎世代民歌歌手，〈橄欖樹〉也是文中提到的代表曲，有名有姓的民歌人物在台上演唱，比校園建築更直接對題。",
+        "risk": "演出時間比民歌運動晚三十多年；未看圖，構圖待確認（Commons 另有裁切版 Chyiyu (cropped).jpg）。"
+      },
+      {
+        "file": "Tamkang University Chinese Palace-style Classrooms 04 20250804.jpg",
+        "name": "tamkang-palace-style-classrooms-2025",
+        "credit": "阿道",
+        "license": "CC BY-SA 4.0",
+        "width": 4000,
+        "height": 2662,
+        "aspect": 1.5,
+        "year": "2025",
+        "page": "https://commons.wikimedia.org/wiki/File:Tamkang_University_Chinese_Palace-style_Classrooms_04_20250804.jpg",
+        "note": "淡江大學宮燈教室（2025 年 8 月攝）。淡江是文章開場 1976 年「淡江事件」李雙澤砸可樂瓶所在的學校，宮燈教室是淡江校園的代表地標。",
+        "risk": "只是淡江校園地標，不是 1976 年那場演唱會的確切場地（演唱會在校內哪棟建築沒有查證，Commons 也找不到李雙澤或淡江事件的紀念物）；同組另有 01–03 三張同日拍攝可替換；未看圖。"
+      },
+      {
+        "file": "胡德夫接受凤凰URadio专访.jpeg",
+        "name": "hu-te-fu-radio-interview-2014",
+        "credit": "Ivanafansu",
+        "license": "CC0",
+        "width": 2448,
+        "height": 3264,
+        "aspect": 0.75,
+        "year": "2014",
+        "page": "https://commons.wikimedia.org/wiki/File:%E8%83%A1%E5%BE%B7%E5%A4%AB%E6%8E%A5%E5%8F%97%E5%87%A4%E5%87%B0URadio%E4%B8%93%E8%AE%BF.jpeg",
+        "note": "胡德夫 2014 年接受電台專訪。文章把他列為民歌運動三位先驅之一（把原住民古調帶進民歌）。",
+        "risk": "直幅 3:4，比例 0.75 剛好卡在下限，裁成橫幅或方形可能切到頭部；拍攝場合是鳳凰衛視旗下 URadio 的專訪；未看圖。Commons 另一張胡德夫照（2026 年中新社）附帶政治表述，不列入。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/民主化.md",
+    "candidates": [
+      {
+        "file": "美麗島雜誌社高雄服務處原址.JPG",
+        "name": "formosa-magazine-kaohsiung-office-site-2011",
+        "credit": "祥龍",
+        "license": "CC BY 3.0",
+        "width": 1200,
+        "height": 1488,
+        "aspect": 0.81,
+        "year": "2011",
+        "page": "https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E9%BA%97%E5%B3%B6%E9%9B%9C%E8%AA%8C%E7%A4%BE%E9%AB%98%E9%9B%84%E6%9C%8D%E5%8B%99%E8%99%95%E5%8E%9F%E5%9D%80.JPG",
+        "note": "美麗島雜誌社高雄服務處的原址（2011 年攝），Commons 歸在 Historical Sites of Injustice（不義遺址）分類。對應文章概覽的 1979 年 12 月 10 日高雄事件，也就是後面美麗島大審的起點。目前沒有和其他批次撞圖。",
+        "risk": "近直幅（0.806），原圖寬 1200 px；描述只有一行，未看圖，構圖待確認。撞圖說明：開場的景美第一法庭內景（景美人權文化園區…第一法庭內部.jpg、第一法庭01.jpg）已是 candidates-5〈美麗島事件〉與 candidates-1〈戒嚴時期〉的候選；自由時代總編輯室.jpg 已定稿給〈鄭南榕〉；1949 戒嚴令布告是〈戒嚴時期〉〈國民政府遷台與戰後重建〉的第一候選，所以這三張都不列。另：本文 description 寫「高雄軍事法庭」，但〈國家人權博物館〉〈美麗島事件〉都寫大審在景美，建議順手核對。"
+      },
+      {
+        "file": "景美人權文化園區警備總司令部軍法處第一法庭外部-1.jpg",
+        "name": "jingmei-first-court-exterior-2021",
+        "credit": "人人生來平等",
+        "license": "CC BY-SA 4.0",
+        "width": 4032,
+        "height": 2268,
+        "aspect": 1.78,
+        "year": "2021",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E7%BE%8E%E4%BA%BA%E6%AC%8A%E6%96%87%E5%8C%96%E5%9C%92%E5%8D%80%E8%AD%A6%E5%82%99%E7%B8%BD%E5%8F%B8%E4%BB%A4%E9%83%A8%E8%BB%8D%E6%B3%95%E8%99%95%E7%AC%AC%E4%B8%80%E6%B3%95%E5%BA%AD%E5%A4%96%E9%83%A8-1.jpg",
+        "note": "景美白色恐怖紀念園區的警總軍法處第一法庭外觀與標示牌（依描述）。1980 年 3 月美麗島大審在這棟法庭開庭，就是本文開場的場景；選外觀這張是為了跟〈美麗島事件〉〈戒嚴時期〉用的法庭內景錯開。",
+        "risk": "和〈美麗島事件〉的候選是同一棟建築，若兩篇都放在時間軸上仍會顯得重複；未看圖，標示牌是否清楚待確認。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/Society/野百合學運.md",
+    "candidates": [
+      {
+        "file": "從二月政爭到三月學運 04.jpg",
+        "name": "wild-lily-sit-in-cks-square-1990",
+        "credit": "台灣新生報",
+        "license": "OGDL-Taiwan-1.0",
+        "width": 830,
+        "height": 522,
+        "aspect": 1.59,
+        "year": "1990",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%BE%9E%E4%BA%8C%E6%9C%88%E6%94%BF%E7%88%AD%E5%88%B0%E4%B8%89%E6%9C%88%E5%AD%B8%E9%81%8B_04.jpg",
+        "note": "台灣新生報記者 1990 年 3 月 19 日在中正紀念堂廣場拍的三月學運（野百合）現場；依描述，學生在廣場靜坐、搭帳篷、舉布條要求國會全面改選。來源是國家文化記憶庫，OGDL 授權。",
+        "risk": "原圖只有 830 px 寬，當大封面會偏糊；01–04 四張共用同一段描述，看不出彼此差別，未看圖，構圖待確認；這張在 Commons 另有裁切版（783 px，寬度不足）。同組 03 已是 candidates-1〈台灣民主轉型〉的第二候選，兩篇若都用這組要錯開編號。"
+      },
+      {
+        "file": "從二月政爭到三月學運 01.jpg",
+        "name": "wild-lily-students-cks-square-1990",
+        "credit": "台灣新生報",
+        "license": "OGDL-Taiwan-1.0",
+        "width": 828,
+        "height": 522,
+        "aspect": 1.59,
+        "year": "1990",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%BE%9E%E4%BA%8C%E6%9C%88%E6%94%BF%E7%88%AD%E5%88%B0%E4%B8%89%E6%9C%88%E5%AD%B8%E9%81%8B_01.jpg",
+        "note": "同一批台灣新生報 1990 年 3 月 19 日中正紀念堂廣場的學運照片（同組第 01 張），OGDL 授權。",
+        "risk": "原圖 828 px 寬；與 04 共用描述，未看圖，構圖待確認。同組還有 02、03 可替換。"
+      },
+      {
+        "file": "Wild-lily-movement.jpg",
+        "name": "wild-lily-protest-1990",
+        "credit": "Bubbha",
+        "license": "CC BY-SA 3.0",
+        "width": 832,
+        "height": 542,
+        "aspect": 1.54,
+        "year": "1990",
+        "page": "https://commons.wikimedia.org/wiki/File:Wild-lily-movement.jpg",
+        "note": "上傳者 Bubbha 自己在 1990 年 3 月 18 日拍的野百合學運現場（掃描自照片），不同於新生報那組的另一個來源。",
+        "risk": "原圖 832 px 寬；授權 CC BY-SA 3.0（另有 GFDL 雙授權）；站上越南語等譯本〈第一次總統直選〉內文已引用這張；未看圖。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/台灣選舉與政黨政治.md",
+    "candidates": [
+      {
+        "file": "Songshan District No.576 Polling Station at 8th Floor, Taipei City Minsheng Community Center 20160116.jpg",
+        "name": "songshan-polling-station-576-2016",
+        "credit": "玄史生",
+        "license": "CC0",
+        "width": 4000,
+        "height": 2248,
+        "aspect": 1.78,
+        "year": "2016",
+        "page": "https://commons.wikimedia.org/wiki/File:Songshan_District_No.576_Polling_Station_at_8th_Floor,_Taipei_City_Minsheng_Community_Center_20160116.jpg",
+        "note": "2016 年總統選舉投票日下午，台北市松山區第 576 投票所（民生社區活動中心八樓）。拍的是投票所本身，不偏任何一方。",
+        "risk": "未看圖，構圖待確認（是否拍到可辨識的選民或候選人海報）。"
+      },
+      {
+        "file": "General election 2020 vote counting begins at Yilan Xinmin Hall.jpg",
+        "name": "yilan-vote-counting-2020",
+        "credit": "tenz1225",
+        "license": "CC BY-SA 2.0",
+        "width": 4032,
+        "height": 3024,
+        "aspect": 1.33,
+        "year": "2020",
+        "page": "https://commons.wikimedia.org/wiki/File:General_election_2020_vote_counting_begins_at_Yilan_Xinmin_Hall.jpg",
+        "note": "2020 年總統與立委選舉，宜蘭新民堂投票所開票開始（依描述）。開票是文章「選票一張一張爭取出來」最直接的畫面。",
+        "risk": "同一組照片裡有一張檔名明寫是某位候選人的選票被唱票；這張若拍到唱票員舉起的選票，看得出投給誰就不中立，必須看圖確認；描述只有一行，未看圖。同攝影者同場另有 Vote counting begins in Taiwan's 2020 general election.jpg 可替換。"
+      },
+      {
+        "file": "Public announcement papers of Presidential Election of Republic of China (Taiwan) 2000.jpg",
+        "name": "presidential-election-bulletin-2000",
+        "credit": "臺灣省臺北縣選舉委員會",
+        "license": "Public domain",
+        "width": 2048,
+        "height": 1507,
+        "aspect": 1.36,
+        "year": "2000",
+        "page": "https://commons.wikimedia.org/wiki/File:Public_announcement_papers_of_Presidential_Election_of_Republic_of_China_(Taiwan)_2000.jpg",
+        "note": "2000 年第十任總統副總統選舉的選舉公報正面（臺北縣選委會印發，國立臺灣歷史博物館館藏）。2000 年是文章寫的第一次政黨輪替；選舉公報是官方文書，照例並列各組候選人。",
+        "risk": "公報上有候選人照片與政見，縮成 48 px 只剩文字塊；是否五組候選人都在正面，依描述推定、未看圖；授權依據 PD-ROC-exempt，Commons 來源是台史博臉書貼文。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/臺灣前途決議文.md",
+    "candidates": [
+      {
+        "file": "台灣新社會智庫顧問林濁水.jpg",
+        "name": "lin-cho-shui-voa-2012",
+        "credit": "美國之音 張永泰",
+        "license": "Public domain",
+        "width": 4000,
+        "height": 3000,
+        "aspect": 1.33,
+        "year": "2012",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E6%96%B0%E7%A4%BE%E6%9C%83%E6%99%BA%E5%BA%AB%E9%A1%A7%E5%95%8F%E6%9E%97%E6%BF%81%E6%B0%B4.jpg",
+        "note": "林濁水（美國之音 2012 年攝，時任台灣新社會智庫顧問）。文章開場就是他在「國號」前加了「目前」兩個字。橫幅照。",
+        "risk": "照片比 1999 年決議文晚 13 年；美國之音公有領域；未看圖，構圖待確認。"
+      },
+      {
+        "file": "Lin Cho-shui in Spring Tea Party 20030214.jpg",
+        "name": "lin-cho-shui-2003",
+        "credit": "玄史生",
+        "license": "CC0",
+        "width": 851,
+        "height": 1072,
+        "aspect": 0.79,
+        "year": "2003",
+        "page": "https://commons.wikimedia.org/wiki/File:Lin_Cho-shui_in_Spring_Tea_Party_20030214.jpg",
+        "note": "林濁水 2003 年 2 月出席民進黨新春聯誼茶會（時任立委），年代比較接近 1999 年。",
+        "risk": "近直幅（0.794），原圖寬 851 px；場合是政黨內部茶會（不是造勢），但背景可能有黨徽；未看圖。"
+      },
+      {
+        "file": "民進黨中央黨部.jpg",
+        "name": "dpp-headquarters-2012",
+        "credit": "美國之音 張永泰",
+        "license": "Public domain",
+        "width": 4000,
+        "height": 3000,
+        "aspect": 1.33,
+        "year": "2012",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%B0%91%E9%80%B2%E9%BB%A8%E4%B8%AD%E5%A4%AE%E9%BB%A8%E9%83%A8.jpg",
+        "note": "民進黨中央黨部（美國之音 2012 年攝，依描述）。決議文是民進黨黨代表大會的決議。",
+        "risk": "是 2012 年的台北黨部，不是 1999 年在高雄通過決議文的會場；畫面可能有黨旗黨徽，屬單一政黨符號；描述只有一行，未看圖。前兩張都不行時才用。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/Society/民主制度.md",
+    "candidates": [
+      {
+        "file": "Presidential Building and Judicial Yuan Building 20050702.jpg",
+        "name": "presidential-office-judicial-yuan-aerial-2005",
+        "credit": "Allen Timothy Chang",
+        "license": "CC BY-SA 3.0",
+        "width": 1024,
+        "height": 768,
+        "aspect": 1.33,
+        "year": "2005",
+        "page": "https://commons.wikimedia.org/wiki/File:Presidential_Building_and_Judicial_Yuan_Building_20050702.jpg",
+        "note": "從新光人壽摩天大樓觀景台俯瞰總統府，左上方是司法院（依描述）。總統府與司法院同框，對應文章〈五權分立與半總統制〉；建築畫面，不偏任何一方。",
+        "risk": "原圖只有 1024 px；2005 年舊照；未看圖。沒選 CEphoto 的總統府正面照，因為〈總統府〉一文已用同攝影者的 01a 那張。"
+      },
+      {
+        "file": "五月二十日 中華民國第十四任總統、副總統宣誓就職典禮 (26520213374).jpg",
+        "name": "presidential-inauguration-ceremony-2016",
+        "credit": "總統府",
+        "license": "CC BY 2.0",
+        "width": 5214,
+        "height": 3476,
+        "aspect": 1.5,
+        "year": "2016",
+        "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E6%9C%88%E4%BA%8C%E5%8D%81%E6%97%A5_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%AC%AC%E5%8D%81%E5%9B%9B%E4%BB%BB%E7%B8%BD%E7%B5%B1%E3%80%81%E5%89%AF%E7%B8%BD%E7%B5%B1%E5%AE%A3%E8%AA%93%E5%B0%B1%E8%81%B7%E5%85%B8%E7%A6%AE_(26520213374).jpg",
+        "note": "2016 年 5 月 20 日第十四任總統、副總統宣誓就職典禮（總統府官方照）。2016 年政黨輪替是文章列的七個關鍵節點之一，宣誓就職是權力和平移轉的正式場合。",
+        "risk": "主角是單一政黨的總統，雖是國家正式典禮、不是造勢，仍偏向特定政治人物；未看圖。"
+      },
+      {
+        "file": "20261128 183235 Taichung Vote counting.jpg",
+        "name": "taichung-dali-vote-counting-2026",
+        "credit": "Saimmx",
+        "license": "CC0",
+        "width": 4080,
+        "height": 3060,
+        "aspect": 1.33,
+        "year": "2026",
+        "page": "https://commons.wikimedia.org/wiki/File:20261128_183235_Taichung_Vote_counting.jpg",
+        "note": "2026 年 11 月 28 日地方選舉，台中大里的開票現場。開票是民主制度最日常的運作畫面。",
+        "risk": "與〈台灣選舉與政黨政治〉的開票候選同類，兩篇都用開票會重複；可能拍到被唱票的選票，看得出投給誰就不中立，未看圖；同組另有 181601 一張。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/台灣轉型正義.md",
+    "candidates": [
+      {
+        "file": "政治受難者蔡焜霖 20140623.jpg",
+        "name": "tsai-kun-lin-press-conference-2014",
+        "credit": "美國之音 張永泰",
+        "license": "Public domain",
+        "width": 4000,
+        "height": 3000,
+        "aspect": 1.33,
+        "year": "2014",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%94%BF%E6%B2%BB%E5%8F%97%E9%9B%A3%E8%80%85%E8%94%A1%E7%84%9C%E9%9C%96_20140623.jpg",
+        "note": "白色恐怖政治受難者蔡焜霖，2014 年出席國家人權博物館籌備處與台師大歷史系的合作簽約記者會（美國之音）。他就是本文開場那個在綠島關了十年的人。",
+        "risk": "記者會場景，未看圖，構圖待確認（是否以他為主體）；美國之音公有領域。"
+      },
+      {
+        "file": "10.05 總統出席「反省記憶-平復司法不法之第一波刑事有罪判決撤銷公告儀式」.jpg",
+        "name": "conviction-revocation-ceremony-2018",
+        "credit": "總統府",
+        "license": "CC BY 2.0",
+        "width": 2507,
+        "height": 1672,
+        "aspect": 1.5,
+        "year": "2018",
+        "page": "https://commons.wikimedia.org/wiki/File:10.05_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%8F%8D%E7%9C%81%E8%A8%98%E6%86%B6-%E5%B9%B3%E5%BE%A9%E5%8F%B8%E6%B3%95%E4%B8%8D%E6%B3%95%E4%B9%8B%E7%AC%AC%E4%B8%80%E6%B3%A2%E5%88%91%E4%BA%8B%E6%9C%89%E7%BD%AA%E5%88%A4%E6%B1%BA%E6%92%A4%E9%8A%B7%E5%85%AC%E5%91%8A%E5%84%80%E5%BC%8F%E3%80%8D.jpg",
+        "note": "2018 年 10 月 5 日「平復司法不法之第一波刑事有罪判決撤銷公告儀式」（總統府官方照）。對應文章主軸「撤銷了近六千份有罪判決」。",
+        "risk": "畫面主角可能是時任總統，屬正式典禮非造勢；和〈國家人權博物館〉現用的 nhrm-tsai-unveil-2018 不是同一張，但同屬「總統出席典禮」，並排可能顯得重複；未看圖。"
+      },
+      {
+        "file": "12.10「2017世界人權日」紀念活動出席的政治受難者前輩 (38238623954).jpg",
+        "name": "political-victims-human-rights-day-2017",
+        "credit": "總統府",
+        "license": "CC BY 2.0",
+        "width": 2048,
+        "height": 1365,
+        "aspect": 1.5,
+        "year": "2017",
+        "page": "https://commons.wikimedia.org/wiki/File:12.10%E3%80%8C2017%E4%B8%96%E7%95%8C%E4%BA%BA%E6%AC%8A%E6%97%A5%E3%80%8D%E7%B4%80%E5%BF%B5%E6%B4%BB%E5%8B%95%E5%87%BA%E5%B8%AD%E7%9A%84%E6%94%BF%E6%B2%BB%E5%8F%97%E9%9B%A3%E8%80%85%E5%89%8D%E8%BC%A9_(38238623954).jpg",
+        "note": "2017 年世界人權日紀念活動，出席的政治受難者前輩（總統府官方照；Commons 把這張歸在蔡焜霖分類）。以受難者為主體。",
+        "risk": "未看圖，人物是否清楚可辨待確認。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/台海危機與兩岸關係發展.md",
+    "candidates": [
+      {
+        "file": "2022.06.21 Jhaishan Tunnel interior.jpg",
+        "name": "jhaishan-tunnel-interior-2022",
+        "credit": "人人生來平等",
+        "license": "CC BY-SA 4.0",
+        "width": 4032,
+        "height": 3024,
+        "aspect": 1.33,
+        "year": "2022",
+        "page": "https://commons.wikimedia.org/wiki/File:2022.06.21_Jhaishan_Tunnel_interior.jpg",
+        "note": "金門翟山坑道內部（2022 年攝）。文章收尾〈金門的花崗岩坑道〉直接寫到翟山坑道；是戰地遺址，不涉現實政治表態。",
+        "risk": "坑道內光線暗，縮圖可能偏黑；未看圖。同分類另有 翟山坑道.jpg（6016×4016）等多張可替換。"
+      },
+      {
+        "file": "USS Independence (CV-62) underway at sea on 10 March 1996.jpeg",
+        "name": "uss-independence-taiwan-strait-crisis-1996",
+        "credit": "U.S. Navy",
+        "license": "Public domain",
+        "width": 2485,
+        "height": 1945,
+        "aspect": 1.28,
+        "year": "1996",
+        "page": "https://commons.wikimedia.org/wiki/File:USS_Independence_(CV-62)_underway_at_sea_on_10_March_1996.jpeg",
+        "note": "美國海軍獨立號航空母艦 1996 年 3 月 10 日在西太平洋作業、F-14 起飛（美國海軍照）。文章寫 1996 年飛彈危機時美國派出獨立號與尼米茲號兩個航艦戰鬥群，拍攝日期正落在文章開場的飛彈試射期間。",
+        "risk": "主體是美軍，不是台灣本身；美國海軍公有領域。"
+      },
+      {
+        "file": "Mashan Observation Post 27879011111 2b6237efd6 o.jpg",
+        "name": "mashan-observation-post-2016",
+        "credit": "LiCheng Shih",
+        "license": "CC BY 2.0",
+        "width": 6016,
+        "height": 4016,
+        "aspect": 1.5,
+        "year": "2016",
+        "page": "https://commons.wikimedia.org/wiki/File:Mashan_Observation_Post_27879011111_2b6237efd6_o.jpg",
+        "note": "金門馬山觀測所（2016 年攝）。文章寫馬山到對岸角嶼最近只有 1.8 公里。",
+        "risk": "描述只有一行，未看圖，構圖待確認。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/Technology/赤燭遊戲.md",
+    "candidates": [],
+    "none_reason": "Commons 上找不到授權清楚的赤燭團隊、演出或活動照片，也沒有官方釋出的自由授權圖。查過：Commons 檔案搜尋（Red Candle Games、\"Red Candle\"、赤燭、姚舜庭、Detention、Devotion、Nine Sols、返校、還願）；分類搜尋（沒有赤燭、返校、還願、九日的分類）；2017–2026 各年「Taipei Game Show」分類（只比對檔名關鍵字，每個分類最多取 500 檔、不含子分類；2020 的分類沒有檔案；只找到 2017 一張、2022 兩張獨立遊戲區服務台照，看不出跟赤燭有關）；中英文維基〈赤燭遊戲〉〈Detention〉〈Devotion〉〈Nine Sols〉條目的用圖（Red Candle Games.jpg、Detention-game-logo.jpg、Devotion - Steam cover image.png、Devotion video game gameplay.png、I0 nine-sols-promotional-art.jpg 都是維基本地的合理使用檔，Commons 查無此檔）。Commons 上唯一相關的是 Nine Sols logo black.svg（標為公有領域），但它是 SVG 標誌，依規定不收；遊戲截圖與封面圖屬合理使用，也不收。"
+  },
+  {
+    "article": "knowledge/Music/滅火器樂團.md",
+    "candidates": [
+      {
+        "file": "01.01 中華民國106年元旦總統府升旗音樂會中,滅火器樂團的演出 (32015326765).jpg",
+        "name": "fire-ex-new-year-flag-concert-2017",
+        "credit": "總統府",
+        "license": "CC BY 2.0",
+        "width": 5760,
+        "height": 3840,
+        "aspect": 1.5,
+        "year": "2017",
+        "page": "https://commons.wikimedia.org/wiki/File:01.01_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B106%E5%B9%B4%E5%85%83%E6%97%A6%E7%B8%BD%E7%B5%B1%E5%BA%9C%E5%8D%87%E6%97%97%E9%9F%B3%E6%A8%82%E6%9C%83%E4%B8%AD,%E6%BB%85%E7%81%AB%E5%99%A8%E6%A8%82%E5%9C%98%E7%9A%84%E6%BC%94%E5%87%BA_(32015326765).jpg",
+        "note": "滅火器在 2017 年元旦總統府升旗音樂會的現場演出（總統府官方照，CC BY 2.0）。授權清楚的樂團現場照。",
+        "risk": "場合是總統府主辦的元旦升旗，是國家典禮不是競選，但仍屬官方政治場合，背景可能有國旗或總統府；EXIF 時間是 2016-12-31，描述寫活動在 2017/01/01，名稱用活動日 2017；未看圖。同組另有總統、副總統上台向樂團致意的照片，不列；同場另有 31641142450 等鏡頭可替換。"
+      },
+      {
+        "file": "01.01 中華民國106年元旦總統府升旗音樂會中,滅火器樂團主唱楊大正的演出 (31977417766).jpg",
+        "name": "fire-ex-sam-yang-new-year-concert-2017",
+        "credit": "總統府",
+        "license": "CC BY 2.0",
+        "width": 4440,
+        "height": 2960,
+        "aspect": 1.5,
+        "year": "2017",
+        "page": "https://commons.wikimedia.org/wiki/File:01.01_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B106%E5%B9%B4%E5%85%83%E6%97%A6%E7%B8%BD%E7%B5%B1%E5%BA%9C%E5%8D%87%E6%97%97%E9%9F%B3%E6%A8%82%E6%9C%83%E4%B8%AD,%E6%BB%85%E7%81%AB%E5%99%A8%E6%A8%82%E5%9C%98%E4%B8%BB%E5%94%B1%E6%A5%8A%E5%A4%A7%E6%AD%A3%E7%9A%84%E6%BC%94%E5%87%BA_(31977417766).jpg",
+        "note": "同一場演出，主唱楊大正（依描述：Sam Yang, the lead singer of Fire Ex, performs live）。",
+        "risk": "同上場合疑慮；未看圖。"
+      },
+      {
+        "file": "A campaign of Sunflower Movement 20150318.jpg",
+        "name": "sam-yang-sunflower-anniversary-2015",
+        "credit": "MiNe",
+        "license": "CC BY 2.0",
+        "width": 3240,
+        "height": 2160,
+        "aspect": 1.5,
+        "year": "2015",
+        "page": "https://commons.wikimedia.org/wiki/File:A_campaign_of_Sunflower_Movement_20150318.jpg",
+        "note": "2015 年 3 月 18 日太陽花學運一週年「人民重返國會、民主轉大人」活動，主唱楊大正在台北濟南路上演出（依描述）。文章〈2014：立法院裡的那首歌〉寫的就是這段，場合不是國家典禮。",
+        "risk": "是社運紀念活動的舞台，畫面可能有標語布條，政治色彩比元旦升旗更明顯；描述只寫楊大正，不一定拍到全團；未看圖。Commons 另有 2015 年 KKBOX 音樂風雲榜記者會的團員合照（CC BY 2.0），不是演出照、同框有非團員，不列；Gene Wang 拍的楊大正獨照是直幅 0.667，比例不過。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/Society/台灣媒體與新聞自由.md",
+    "candidates": [
+      {
+        "file": "2010-10-16 newsstand at Taipei.jpg",
+        "name": "taipei-newsstand-2010",
+        "credit": "tomscoffin",
+        "license": "CC BY 2.0",
+        "width": 2144,
+        "height": 1428,
+        "aspect": 1.5,
+        "year": "2010",
+        "page": "https://commons.wikimedia.org/wiki/File:2010-10-16_newsstand_at_Taipei.jpg",
+        "note": "2010 年台北街頭報攤（依描述）。多家報紙並陳，對應文章寫的報禁解除後報業多元。",
+        "risk": "描述只有一行，未看圖；報紙頭版可能有可辨識的政治人物或某報系特別顯眼，需看圖確認中立。"
+      },
+      {
+        "file": "Bach Auricon PRO-600 Special of China TV 20150912 1.jpg",
+        "name": "ctv-auricon-news-film-camera-2015",
+        "credit": "Solomon203",
+        "license": "CC BY-SA 4.0",
+        "width": 3600,
+        "height": 2700,
+        "aspect": 1.33,
+        "year": "2015",
+        "page": "https://commons.wikimedia.org/wiki/File:Bach_Auricon_PRO-600_Special_of_China_TV_20150912_1.jpg",
+        "note": "2015 年「金鐘五十．響」特展展出的中視 1971–1981 年外景用 Bach Auricon PRO-600 電影攝影機。老三台壟斷時代的新聞器材，對應文章〈戒嚴時期：黨國媒體體制〉。",
+        "risk": "展品照，主體是器材，跟「新聞自由」的連結要靠圖說；機身可能有中視標誌；未看圖。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/Nature/台灣環境運動史.md",
+    "candidates": [
+      {
+        "file": "1995.9.3 全國反核大遊行 大肚子隊.jpg",
+        "name": "anti-nuclear-march-pregnant-mothers-1995",
+        "credit": "陳裕琪",
+        "license": "CC BY-SA 4.0",
+        "width": 2973,
+        "height": 2051,
+        "aspect": 1.45,
+        "year": "1995",
+        "page": "https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8B%E5%8F%8D%E6%A0%B8%E5%A4%A7%E9%81%8A%E8%A1%8C_%E5%A4%A7%E8%82%9A%E5%AD%90%E9%9A%8A.jpg",
+        "note": "1995 年 9 月 3 日全國反核大遊行的「大肚子隊」（陳裕琪拍攝上傳，Commons 歸在主婦聯盟分類）。當年的遊行現場照，對應文章〈反核運動的持續戰線〉。",
+        "risk": "Commons 分類標有布條旗幟（Nobori），畫面應有標語布條；反核至今仍有政治爭議；未看圖。"
+      },
+      {
+        "file": "Distant view of the Taichung Power Plant.jpg",
+        "name": "taichung-power-plant-distant-2007",
+        "credit": "H.T. Yu",
+        "license": "CC BY-SA 2.0",
+        "width": 2848,
+        "height": 2136,
+        "aspect": 1.33,
+        "year": "2007",
+        "page": "https://commons.wikimedia.org/wiki/File:Distant_view_of_the_Taichung_Power_Plant.jpg",
+        "note": "2007 年遠眺台中火力發電廠；描述提到它曾被 CARMA 統計為全球二氧化碳排放量最高的電廠。對應文章〈空污防制的漫長抗戰〉寫的台中火力發電廠。",
+        "risk": "畫面是污染源，不是運動本身；未看圖。"
+      }
+    ],
+    "none_reason": ""
+  }
+]
