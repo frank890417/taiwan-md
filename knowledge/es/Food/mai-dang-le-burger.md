@@ -1,6 +1,6 @@
 ---
-title: "McDonald's: La cadena de hamburguesas taiwanesa que apareció frente a la Estación de Taipéi, seis años antes de encontrar la versión original"
-description: "Abierta en 1978 frente a la Estación de Taipéi, McDonald's fue llamada la primera tienda especializada en hamburguesas de Taiwán. No era McDonald's estadounidense, sino una marca local que investigó y replicó el proceso de comida rápida estadounidense; desde un restaurante de dos pisos, se puede ver cómo la vida urbana, la cultura de comer fuera y la soberanía de marca convergieron en la década de 1980."
+title: "McDonald's: la hamburguesería taiwanesa que apareció primero frente a la estación de Taipéi, seis años antes de la llegada del original"
+description: "El 8 de julio de 1978, frente a la estación de Taipéi, frente al Hotel Hilton, abrió un restaurante de comida rápida estadounidense llamado «McDonald's», que servía hamburguesas, papas fritas y batidos, con asientos en el segundo piso, pensado para resolver el almuerzo en una decena de minutos. No era el McDonald's estadounidense, sino un experimento pionero del empresario textil Chen Chin-ting, quien pasó cinco meses investigándolo y fue operado por personal local; seis años después llegó el original y este cerró gradualmente. Desde este local desaparecido, puede verse cómo la vida urbana taiwanesa y la soberanía de marca se entrelazaron en la década de 1980."
 date: 2026-08-27
 category: 'Food'
 tags:
@@ -9,9 +9,9 @@ tags:
     'gastronomía taiwanesa',
     'comida rápida',
     'historia de marcas',
-    'Estación de Taipéi',
+    'estación de Taipéi',
     'década de 1970',
-    "McDonald's",
+    "McDonald's taiwanés",
   ]
 subcategory: '品牌史'
 author: 'Taiwan.md Contributors'
@@ -21,24 +21,24 @@ lastVerified: 2026-08-27
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Food/麥當樂.md'
-sourceCommitSha: 'b79e85b11'
-sourceContentHash: 'sha256:1eec7db88151a213'
-sourceBodyHash: 'sha256:09d674a05740ab52'
-translatedAt: '2026-09-11T02:20:27+08:00'
+sourceCommitSha: '6c5d80ea01'
+sourceContentHash: 'sha256:84fedf7e71c858f7'
+sourceBodyHash: 'sha256:11af51a72bee452a'
+translatedAt: '2026-12-08T18:52:22.256866+00:00'
 ---
 
-# McDonald's: La cadena de hamburguesas taiwanesa que apareció frente a la Estación de Taipéi, seis años antes de encontrar la versión original
+# McDonald's: la hamburguesería taiwanesa que apareció primero frente a la Estación de Taipéi, seis años antes de encontrarse con el original
 
-> **Resumen en 30 segundos:** El 8 de julio de 1978, en la carretera Zhongxiao Xi, frente al Hotel Hilton y frente a la Estación de Taipéi, se abrió un restaurante de comida rápida estadounidense llamado "McDonald's". Servía hamburguesas, papas fritas y batidos, utilizando una cocina abierta, producción mecanizada y asientos en el segundo piso, con el objetivo de comprimir un almuerzo en unos diez minutos. Seis años después, McDonald's estadounidense abrió oficialmente su primera tienda en Taiwán. Hoy en día, a menudo se llama a McDonald's la "versión pirata de McDonald's", pero esta simplificación oculta un hecho más digno de recordar: antes de la entrada de las cadenas de marcas internacionales, los empresarios locales ya comenzaban a imaginar si las personas en la ciudad podían reorganizar su almuerzo con hamburguesas, papas fritas y batidos.
+> **Resumen en 30 segundos:** El 8 de julio de 1978, frente a la Estación de Taipéi, en la calle Zhongxiao Oeste, frente al Hotel Hilton, abrió un restaurante rápido de estilo estadounidense llamado «McDonald's». Servía hamburguesas, papas fritas y batidos, con cocina abierta, producción mecanizada y asientos en el segundo piso, con el objetivo de comprimir una comida de mediodía a poco más de diez minutos. Seis años después, el McDonald's estadounidense abrió oficialmente su primera tienda en Taiwán. Hoy en día, a menudo se llama al McDonald's local la «versión pirata de McDonald's», pero este apodo oculta algo más digno de recordar: antes de que las marcas de cadenas internacionales entraran en escena, los empresarios locales de Taiwán ya habían empezado a imaginar si la gente en las ciudades podía reorganizar su almuerzo con hamburguesas, papas fritas y batidos.
 
 ```tw-note
 Nota
-Las dos imágenes en este artículo son comparaciones del paisaje de la Estación de Taipéi y la carretera Zhongxiao Xi, no fotos históricas de la tienda original de McDonald's. Las imágenes fueron proporcionadas por eugene_o (CC BY 2.0) y CEphoto, Uwe Aranas (CC BY-SA 3.0) respectivamente; al usarlas se debe conservar el autor, la licencia y el enlace a la página original de Wikimedia Commons.
+Las dos imágenes de este artículo son vistas comparativas de la Estación de Taipéi y la calle Zhongxiao Oeste, no son fotos históricas de la tienda original de McDonald's. Las imágenes fueron proporcionadas respectivamente por eugene_o (CC BY 2.0) y CEphoto, Uwe Aranas (CC BY-SA 3.0); al usarlas se debe conservar la atribución al autor, la licencia y el enlace a la página original en Wikimedia Commons.
 ```
 
-![Lado de la carretera Zhongxiao Xi de la Estación de Taipéi, como comparación del paisaje del sitio de la tienda original de McDonald's; Foto por eugene_o, CC BY 2.0, vía Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Station_on_Zhongxiao_West_Road_(53948124610).jpg>)
+![Lado de la calle Zhongxiao Oeste de la Estación de Taipéi, vista comparativa del sitio original de McDonald's; Foto de eugene_o, CC BY 2.0, vía Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Station_on_Zhongxiao_West_Road_(53948124610).jpg>)
 
-![Exterior de la Estación de Taipéi, como contraste de fondo del nodo de transporte donde se encontraba McDonald's; Foto por CEphoto, Uwe Aranas, CC BY-SA 3.0, vía Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Taiwan_Taipei-Station-03.jpg)
+![Exterior de la Estación de Taipéi, vista comparativa de fondo del nudo de transporte donde estaba McDonald's; Foto de CEphoto, Uwe Aranas, CC BY-SA 3.0, vía Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Taiwan_Taipei-Station-03.jpg)
 
 ## La tienda no estaba en Estados Unidos, sino frente a la Estación de Taipéi
 
@@ -142,18 +142,18 @@ También nos recuerda que la historia moderna de la alimentación de Taiwán no 
 
 Por eso, al volver a ver "piratería" hoy, se necesita un poco más de distancia. Señala la similitud entre McDonald's y McDonald's, pero no responde una pregunta más grande: **¿cuándo un lugar aún no tiene una marca internacional, quién tiene el derecho de imaginar primero el estilo de vida futuro para este lugar?**
 
-## Una línea de tiempo, dos "primeras"
+## Un cuadro cronológico, dos «primeras tiendas»
 
-La relación temporal entre McDonald's y McDonald's puede ser organizada simplemente con la siguiente tabla. El "primero" aquí debe tener calificativos: McDonald's fue el pionero de las primeras cadenas de hamburguesas locales en Taiwán. McDonald's estadounidense fue la primera tienda de la marca transnacional que abrió oficialmente en Taiwán. Si se escriben juntos, se convertiría la historia de diferentes niveles en la misma cosa.
+La relación temporal entre McDonald's (local) y McDonald's estadounidense puede resumirse sencillamente en el siguiente cuadro. Aquí «primera tienda» debe llevar un calificador: McDonald's (local) fue el pionero de las primeras cadenas locales de hamburguesas en Taiwán. McDonald's estadounidense, en cambio, fue la primera tienda en la que una marca multinacional se estableció formalmente en Taiwán. Si se mezclan ambas, se termina presentando como un mismo hecho historias de diferentes niveles.
 
-| Tiempo              | Evento                                                                   | Significado histórico                                                                  |
-| ------------------- | ------------------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
-| 8 de julio de 1978  | Apertura de McDonald's frente a la Estación de Taipéi                    | El empresario local convirtió la comida rápida estadounidense en un servicio comercial |
-| 16 de julio de 1978 | El _Economic Daily_ publicó el informe una semana después de la apertura | Conserva la ubicación, personajes, flujo y lenguaje de la época                        |
-| 28 de enero de 1984 | Apertura del Centro Minsheng de McDonald's estadounidense                | La cadena global entró oficialmente al mercado taiwanés                                |
-| Después de 1984     | McDonald's perdió gradualmente la ventaja de mercado y cerró             | El pionero enfrentó la competencia de la cadena internacional sistematizada            |
+| Tiempo              | Evento                                                                     | Significado histórico                                                                |
+| ------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| 8 de julio de 1978  | McDonald's (local) abre frente a la Estación de Taipéi                     | Un operador local convierte la comida rápida estadounidense en un servicio comercial |
+| 16 de julio de 1978 | El _Economic Daily_ publica un reportaje una semana después de la apertura | Preserva la ubicación, personas, procesos y el lenguaje de la época                  |
+| 28 de enero de 1984 | McDonald's estadounidense abre el centro Minsheng                          | La marca de cadena global entra formalmente en el mercado taiwanés                   |
+| Después de 1984     | McDonald's (local) pierde gradualmente su ventaja de mercado y cierra      | El pionero se enfrenta a la competencia de una cadena internacional sistematizada    |
 
-Las dos primeras filas de la tabla provienen de los mismos datos de periódicos de la época, la tercera fila fue confirmada por la cronología oficial de McDonald's en Taiwán, y la cuarta fila es la retrospectiva posterior del _United Daily News_. Por lo tanto, la intensidad de la evidencia de las tres primeras fechas y la naturaleza narrativa de la cuarta fila no son completamente iguales. Marcar la distancia temporal de las fuentes es una habilidad básica indispensable al escribir la historia de marcas locales. [^1] [^2] [^3] [^4]
+Las dos primeras filas del cuadro provienen del mismo material periodístico contemporáneo, la tercera fila está confirmada por la cronología oficial de McDonald's Taiwán, y la cuarta fila es una retrospectiva posterior del grupo United Daily News. Por tanto, la solidez probatoria de las tres primeras fechas y la naturaleza narrativa de la cuarta fila no son completamente iguales. Señalar la distancia temporal de las fuentes es una habilidad básica indispensable al escribir la historia de una marca local.[^1] [^2] [^3] [^4]
 
 ## Desde las fuentes históricas, ver una tienda ya desaparecida
 
@@ -179,9 +179,9 @@ Seis años después, la versión original de McDonald's llegó, y el sistema glo
 
 ## Licencias de imágenes y lecturas adicionales
 
-[Lado de la carretera Zhongxiao Xi de la Estación de Taipéi: Página de imagen de Wikimedia Commons, CC BY 2.0](<[https://commons.wikimedia.org/wiki/File:Taipei_Station_on_Zhongxiao_West_Road_(53948124610](https://commons.wikimedia.org/wiki/File:Taipei_Station_on_Zhongxiao_West_Road_(53948124610)>).jpg)
+[Costado de la carretera Chung-hsiao West de la estación de Taipéi: página de imagen de Wikimedia Commons, CC BY 2.0](<https://commons.wikimedia.org/wiki/File:Taipei_Station_on_Zhongxiao_West_Road_(53948124610).jpg>)
 
-[Exterior de la Estación de Taipéi: Página de imagen de Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-Station-03.jpg)
+[Exterior de la estación de Taipéi: página de imagen de Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-Station-03.jpg)
 
 ## Lecturas adicionales
 
