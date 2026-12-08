@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-08T16:50:12+08:00",
-    "zhCommitHead": "e80e2f242f",
+    "lastUpdated": "2026-12-08T17:20:35+08:00",
+    "zhCommitHead": "5dd3ffc9b8",
     "totalZh": 1212,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1212,
-        "fresh": 1200,
-        "stale": 6,
+        "fresh": 1201,
+        "stale": 5,
         "metadata_stale": 6,
         "missing": 0,
         "orphan": 0
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1212,
-        "fresh": 1197,
+        "fresh": 1199,
         "stale": 5,
         "metadata_stale": 6,
-        "missing": 4,
+        "missing": 2,
         "orphan": 0
       },
       "ru": {
@@ -14619,7 +14619,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/taiwan-online-courses.md",
+          "translatedFrom": "Economy/台灣線上課程.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:6cd7f12f81f280d0",
+          "sourceBodyHash": "sha256:bfb44d22abf6820c",
+          "translatedAt": "2026-12-08T09:02:01.658884+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 31,
+          "bytes": 61130,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Economy/taiwan-online-courses.md",
@@ -81294,7 +81307,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Society/taiwan-fact-checking-ecosystem.md",
+          "translatedFrom": "Society/台灣的事實查核生態.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:59ac9b88fba11ba7",
+          "sourceBodyHash": "sha256:fee35c3e948e958c",
+          "translatedAt": "2026-12-08T08:50:42.082411+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 52,
+          "bytes": 69096,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Society/taiwan-fact-checking-ecosystem.md",
@@ -84807,18 +84833,18 @@
         "ko": {
           "path": "ko/Society/cognitive-warfare-against-taiwan.md",
           "translatedFrom": "Society/認知作戰.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:0b5ddca64df69aa6",
-          "sourceBodyHash": "sha256:0fcafeba09518f70",
-          "translatedAt": "2026-07-25T15:19:31+08:00",
+          "sourceCommitSha": "84addc798c",
+          "sourceContentHash": "sha256:e88ff1bf14e5b4eb",
+          "sourceBodyHash": "sha256:f4f38273358eca06",
+          "translatedAt": "2026-12-08T08:51:15.836724+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
-          "footnoteDefs": 61,
-          "bytes": 54590,
+          "footnoteDefs": 65,
+          "bytes": 58193,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (65→61)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Society/cognitive-warfare-against-taiwan.md",
@@ -136367,8 +136393,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-08T11:33:50+08:00",
-          "translationLastCommit": "57568f12",
-          "translationLastModified": "2026-12-07T17:24:56+08:00",
+          "translationLastCommit": "5dd3ffc9",
+          "translationLastModified": "2026-12-08T16:50:12+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 14889,
