@@ -1,0 +1,317 @@
+/* timeline.css — /timeline 年表冊的頁面層樣式（2026-12-08 改版，L5）。
+ *
+ * 設計：reports/design-timeline-redesign-2026-12-08.md §四、§七；
+ * 元件約定：reports/assets/timeline-redesign-2026-12-08/CONTRACT.md。
+ * 元件（src/components/timeline/Timeline*.astro）各自帶 scoped 樣式，這裡只管：
+ *   - 字體變數與全頁共用的小標 .tl-label
+ *   - 版心與桌機側欄格線（.tl-shell）、章內 slot 的排法（.tl-split）
+ *   - 序、收尾兩段
+ *   - 蓋掉會干擾的全站規則（main img、main a）與 ArticleCard 的行內分類色
+ *
+ * 顏色只用 --id-*（深色模式自動切換，不寫 dark:）；直角、1px 線、不加陰影；
+ * 方向一律邏輯屬性；斷點 720／1024。
+ *
+ * 權重提醒：元件 scoped 樣式是 `.x[data-astro-cid-…]`，權重 (0,2,0)，跟這裡的
+ * `.timeline-page .x` 一樣，誰贏看載入順序、dev 與 build 不保證相同。所以：
+ * 元件自己設過的值不在這裡蓋；這裡要壓低權重的用 :where()。
+ */
+
+.timeline-page {
+  --tl-font-num:
+    'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo,
+    var(--font-interface);
+  --tl-font-display: 'Newsreader', 'Noto Serif TC', serif;
+  /* 跟 TimelineOverview 的 .tl-ov-inner 同一組頁邊，總覽、章、收尾的起始線對齊 */
+  --tl-gutter: clamp(1rem, 4vw, 2.5rem);
+  /* 全站 body 鋪了一層紙→紙次的漸層，整頁會偏灰，總覽與收尾的紙次色帶就分不出來。
+     這頁整頁是紙白（CONTRACT §5），色帶才看得到 */
+  background-color: var(--id-paper);
+  color: var(--id-ink-1);
+}
+/* 阿拉伯文：字型清單第一支是等寬字時，Chromium 替阿拉伯字母找備援會挑等寬的 Courier New
+   （CDP getPlatformFontsForNode 實測，就算清單後面有介面字型也一樣），小標、年數、
+   閱讀連結會排成一格一格斷開的字母。這頁的阿拉伯文版數字也改用介面字型，字母才連寫 */
+.timeline-page:lang(ar) {
+  --tl-font-num: var(--font-interface);
+}
+
+/* ── 全站規則的干擾 ─────────────────────────────────────────────────────
+   main img 有 max-height 400px 與 12px 圓角、main a 有底線（border-bottom）、
+   底內距與 transition: all，都在 global.css 的 @layer base。這裡不分層所以一定贏；
+   用 :where() 壓到最低權重，元件自己寫的邊框與內距照樣生效。 */
+:where(.timeline-page) img {
+  max-block-size: none;
+  border-radius: 0;
+}
+:where(.timeline-page) a {
+  border-block-end: 0;
+  padding-block-end: 0;
+}
+
+/* ── 小標（「關鍵時刻」「從這篇讀起」這種）──────────────────────────────
+   兩個 class 的權重：全站啟用 justfont 時 .jf-active main p（0,1,2）、
+   .jf-active h3（0,1,1）會換掉單一 class 的字型。外距用 :where() 壓低，
+   封面、目錄的小標各自在元件裡排位置。 */
+.timeline-page .tl-label {
+  font-family: var(--tl-font-num);
+  font-size: 0.72rem;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--id-ink-3);
+}
+.timeline-page .tl-label:lang(ar) {
+  letter-spacing: 0;
+}
+:where(.timeline-page) .tl-label {
+  margin: 0;
+}
+
+/* ── 序 ────────────────────────────────────────────────────────────── */
+.timeline-page .tl-prologue {
+  box-sizing: border-box;
+  max-inline-size: calc(40rem + 2 * var(--tl-gutter));
+  margin-inline: auto;
+  padding-block: var(--space-7) var(--space-8);
+  padding-inline: var(--tl-gutter);
+  text-align: center;
+}
+.timeline-page .tl-prologue-note {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+  font-weight: 500;
+  line-height: 1.75;
+  color: var(--id-ink-1);
+  text-wrap: balance;
+}
+.timeline-page .tl-prologue-source {
+  margin: 0.75rem 0 0;
+  font-family: var(--font-interface);
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--id-ink-2);
+  text-wrap: pretty;
+}
+
+/* 序與收尾的文字連結：墨色、1px 線，滑過換臺灣青 */
+.timeline-page .tl-prologue-link,
+.timeline-page .tl-outro-link {
+  font-family: var(--font-interface);
+  font-weight: 600;
+  color: var(--id-ink-1);
+  text-decoration: none;
+  border-block-end: 1px solid var(--id-line-strong);
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+.timeline-page .tl-prologue-link:hover,
+.timeline-page .tl-prologue-link:focus-visible,
+.timeline-page .tl-outro-link:hover,
+.timeline-page .tl-outro-link:focus-visible {
+  color: var(--id-brand);
+  border-block-end-color: var(--id-brand);
+}
+.timeline-page .tl-prologue-link:focus-visible,
+.timeline-page .tl-outro-link:focus-visible {
+  outline: 2px solid var(--id-brand);
+  outline-offset: 2px;
+}
+
+/* ── 版心與側欄 ───────────────────────────────────────────────────────
+   目錄（TimelineToc 的 <nav>）跟八章放在同一個父層，sticky 才會一路跟到最後一章。
+   <1024：一欄，目錄是黏頂的橫列（元件自己用 calc(50% - 50vw) 出血到螢幕邊）。
+   ≥1024：左欄 200px 放目錄，右欄放八章；ar 頁格線跟著 dir 走，目錄在右邊。
+   這一層不能設 overflow（hidden／auto 會讓 sticky 失效）。 */
+.timeline-page .tl-shell {
+  box-sizing: border-box;
+  max-inline-size: var(--container-wide);
+  margin-inline: auto;
+  padding-inline: var(--tl-gutter);
+}
+.timeline-page .tl-chapters {
+  min-inline-size: 0;
+  padding-block-start: var(--space-6);
+}
+/* 章與章之間的留白在每一章的下緣（TimelineChapter）；最後一章接收尾色帶，收小一點 */
+.timeline-page .tl-chapters > .tl-chapter:last-child {
+  padding-block-end: var(--space-8);
+}
+@media (min-width: 1024px) {
+  .timeline-page .tl-shell {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    column-gap: clamp(2rem, 4vw, 4rem);
+    align-items: start;
+    padding-block-start: var(--space-8);
+  }
+  .timeline-page .tl-chapters {
+    padding-block-start: 0;
+  }
+}
+
+/* ── 章內 slot：主幹大卡、人物、文章列 ─────────────────────────────────── */
+.timeline-page .tl-chapter-body > * + * {
+  margin-block-start: var(--space-6);
+}
+/* 只有一篇主幹的章：大卡佔左半，右半放人物（沒有人物放文章列）。手機一欄。 */
+.timeline-page .tl-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--space-6);
+}
+@media (min-width: 720px) {
+  .timeline-page .tl-split {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-4);
+    align-items: start;
+  }
+}
+
+/* ── ArticleCard 的分類色 ─────────────────────────────────────────────
+   分類標籤、分類小標、閱讀分鐘是 ArticleCard 依分類寫在行內樣式的顏色，識別手冊規定
+   類別色不上介面。這頁一律改成墨色加細線（同旅遊手冊 src/styles/travel/articles.css
+   最後一段）；要贏過行內樣式只能用 !important。 */
+.timeline-page
+  :is(.tl-anchors, .tl-articles)
+  :is(.article-card-badge, .article-card-pill) {
+  color: var(--id-ink-2) !important;
+  background: transparent !important;
+  border: 1px solid var(--id-line) !important;
+}
+.timeline-page .tl-anchors :is(.article-card-cta, .article-card-hero-icon) {
+  color: var(--id-ink-2) !important;
+}
+
+/* ── 收尾 ──────────────────────────────────────────────────────────── */
+.timeline-page .tl-outro {
+  background-color: var(--id-paper-2);
+  border-block-start: 1px solid var(--id-line);
+}
+.timeline-page .tl-outro-inner {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--space-5);
+  max-inline-size: var(--container-wide);
+  margin-inline: auto;
+  padding-block: var(--space-8);
+  padding-inline: var(--tl-gutter);
+}
+.timeline-page .tl-outro-title {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0;
+  color: var(--id-ink-1);
+  text-wrap: balance;
+}
+.timeline-page .tl-outro-body {
+  max-inline-size: 36em;
+  margin: 0.85rem 0 0;
+  font-family: var(--font-reading);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.85;
+  color: var(--id-ink-2);
+  text-wrap: pretty;
+}
+.timeline-page .tl-outro-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 1.5rem;
+  row-gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.timeline-page .tl-outro-stat {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-interface);
+  font-weight: 400;
+}
+.timeline-page .tl-outro-num {
+  font-family: var(--tl-font-num);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--id-ink-1);
+}
+.timeline-page .tl-outro-stat-label {
+  font-family: var(--font-interface);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--id-ink-3);
+}
+.timeline-page .tl-outro-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--space-5);
+  row-gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  padding-block-start: var(--space-4);
+  border-block-start: 1px solid var(--id-line);
+  list-style: none;
+}
+.timeline-page .tl-outro-links > li {
+  margin: 0;
+  padding: 0;
+}
+/* 觸控區 44px：上下內距撐高，底線貼在字下 */
+.timeline-page .tl-outro-link {
+  display: inline-block;
+  padding-block: 0.7rem 0.15rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media (min-width: 720px) {
+  .timeline-page .tl-outro-stat + .tl-outro-stat {
+    padding-inline-start: 1.5rem;
+    border-inline-start: 1px solid var(--id-line);
+  }
+}
+@media (min-width: 1024px) {
+  .timeline-page .tl-outro-inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'text stats'
+      'links links';
+    column-gap: var(--space-8);
+    align-items: end;
+  }
+  .timeline-page .tl-outro-text {
+    grid-area: text;
+  }
+  .timeline-page .tl-outro-stats {
+    grid-area: stats;
+  }
+  .timeline-page .tl-outro-links {
+    grid-area: links;
+  }
+}
+@media (max-width: 719.98px) {
+  .timeline-page .tl-prologue {
+    padding-block: var(--space-6);
+  }
+  .timeline-page .tl-outro-inner {
+    padding-block: var(--space-6);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-page .tl-prologue-link,
+  .timeline-page .tl-outro-link {
+    transition: none;
+  }
+}

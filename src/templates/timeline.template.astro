@@ -1,41 +1,46 @@
 ---
 /**
- * /timeline — 時間台灣（history timeline）v2。
+ * /timeline — 時間台灣（history timeline）v3：年表冊。
  *
- * /map 把 854 篇文章沿空間展開（地理台灣），這一頁沿時間展開（時間台灣）：
- * 從史前南島到當代，八個時代由上往下一條垂直軸線，每個時代接站上的文章。
- * 分期依據：曹永和臺灣島史觀 + NMTH「斯土斯民」八展區 + History Hub 既有分期
- * （design: reports/timeline-page-design-2026-07-16.md；
- *  v2 進化: reports/timeline-page-evolution-2026-07-16.md — 展區編號＋時代房間
- *  色調＋人物列＋事件連結＋時間進度條＋序章出處＋雙軸互導＋JSON-LD）。
+ * /map 把文章沿空間展開（地理台灣），這一頁沿時間展開（時間台灣）。
+ * 2026-12-08 改版（設計：reports/design-timeline-redesign-2026-12-08.md；
+ * 元件約定：reports/assets/timeline-redesign-2026-12-08/CONTRACT.md）：
+ *   封面（歷史花磚牆＋紙卡）→ 序 → 總覽（比例條＋八列索引）→ 八章 → 收尾。
+ *   桌機左側常駐目錄，手機是黏頂錨點列。八個時代色、頂端進度條、沙漠提示（死碼）拿掉，
+ *   顏色只走 --id-*；頁面層樣式在 src/styles/timeline.css。
  *
  * 資料層：src/data/timeline-eras.json（策展 SSOT — 時代 metadata + 事件 +
- * 文章/人物 slug 清單，Localized inline struct 六語）。文章 ref（Category/中文slug）
+ * 文章/人物 slug 清單，Localized inline struct）。文章 ref（Category/中文slug）
  * 在 build 時 resolve：zh 索引查不到 = throw（fail-loud，slug typo 打斷 build；
  * REFLEXES #52）；翻譯缺口是另一種 cause（REFLEXES #38），fallback 連 zh 路徑。
  * 跨語 slug 解析走 getLangSwitchPath（_translations.json registry），不重造輪子。
- * 人物 chip 短名從文章標題「名字：副標」切出，不在資料層重複維護。
+ * 人物短名從文章標題「名字：副標」切出，不在資料層重複維護。
+ * 封面：本語言文章沒有就用中文原文的（譯文檔目前沒有封面欄，這條退路真的會走到）。
  *
- * 全部內容 server-render 在初始 HTML（graph.md visible-by-default 鐵律）——
- * 六語的台灣史骨架對 AI 爬蟲完整可讀，是主權的巴別塔在頁面層的落地。
- * client JS 只有漸進增強：era chip 的 IntersectionObserver active 追蹤（含
- * 橫向自動捲入）與 chip bar 底部的時間進度條；關 JS 頁面功能完整。
+ * 全部內容 server-render 在初始 HTML（graph.md visible-by-default 鐵律）。
+ * client JS 只有目錄的目前位置標示（TimelineToc 自帶）；關 JS 頁面功能完整。
  */
 import Layout from '../layouts/Layout.astro';
-import PageHero from '../components/PageHero.astro';
-import ArticleCard from '../components/ArticleCard.astro';
+import TimelineCover from '../components/timeline/TimelineCover.astro';
+import TimelineOverview from '../components/timeline/TimelineOverview.astro';
+import TimelineToc from '../components/timeline/TimelineToc.astro';
+import TimelineChapter from '../components/timeline/TimelineChapter.astro';
+import TimelineAnchors from '../components/timeline/TimelineAnchors.astro';
+import TimelineFigures from '../components/timeline/TimelineFigures.astro';
+import TimelineArticles from '../components/timeline/TimelineArticles.astro';
 import erasData from '../data/timeline-eras.json';
 import { getArticlesIndex } from '../utils/articles-index';
 import type { ArticleSummary } from '../utils/articles-index';
-import { getCategoryConfigs } from '../utils/categoryConfig';
 import { getLangSwitchPath } from '../utils/getLangSwitchPath';
+import { rowThumbOf } from '../utils/article-thumb';
+import { getEraBand } from '../components/home/home-data';
 import { useTranslations, getLangFromUrl } from '../i18n/utils';
+import '../styles/timeline.css';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const isZh = lang === 'zh-TW';
 const langPrefix = isZh ? '' : `/${lang}`;
-const cats = getCategoryConfigs(t) as Record<string, any>;
 
 type Localized = Record<string, string>;
 const L = (v: string | Localized | undefined): string => {
@@ -50,9 +55,11 @@ const langIndex = isZh ? zhIndex : await getArticlesIndex(lang);
 interface ResolvedArticle {
   entry: ArticleSummary;
   href: string;
+  /** 封面：本語言文章的 image，沒有就用中文原文的；都沒有是 undefined（空字串算沒有） */
+  image?: string;
 }
 
-// ref 'Category/中文slug' → 本語言的 { entry, href }。
+// ref 'Category/中文slug' → 本語言的 { entry, href, image }。
 // zh 索引是存在性 hard gate：查不到 = timeline-eras.json 打錯字 = build 直接失敗。
 async function resolveRef(ref: string): Promise<ResolvedArticle> {
   const slash = ref.indexOf('/');
@@ -64,8 +71,10 @@ async function resolveRef(ref: string): Promise<ResolvedArticle> {
       `timeline-eras.json: article ref "${ref}" not found in zh knowledge index — fix the slug`,
     );
   }
+  const coverOf = (entry: ArticleSummary) =>
+    entry.image || zhEntry?.image || undefined;
   const zhUrl = `/${catSlug}/${encodeURIComponent(slugZh)}`;
-  if (isZh) return { entry: zhEntry, href: zhUrl };
+  if (isZh) return { entry: zhEntry, href: zhUrl, image: coverOf(zhEntry) };
 
   const sw = await getLangSwitchPath(zhUrl);
   const swEntry = sw.langs?.[lang];
@@ -77,31 +86,43 @@ async function resolveRef(ref: string): Promise<ResolvedArticle> {
     const langEntry = (langIndex.get(catLang) || []).find(
       (a) => a.slug === slugLang,
     );
-    if (langEntry) return { entry: langEntry, href: link };
-    return { entry: zhEntry, href: link };
+    if (langEntry)
+      return { entry: langEntry, href: link, image: coverOf(langEntry) };
+    return { entry: zhEntry, href: link, image: coverOf(zhEntry) };
   }
   // 翻譯缺口（不是錯誤）：fallback 到 zh 文章路徑，標題沿用 zh。
-  return { entry: zhEntry, href: zhUrl };
+  return { entry: zhEntry, href: zhUrl, image: coverOf(zhEntry) };
 }
 
-// 人物 chip 短名：People 文章標題慣例「名字：副標」→ 取名字段。
+// 人物短名：People 文章標題慣例「名字：副標」→ 取名字段。
 const figureName = (title: string) => title.split(/[：:]/)[0].trim();
 
 const eras = await Promise.all(
-  erasData.eras.map(async (era: any) => ({
-    ...era,
-    resolvedAnchors: await Promise.all(era.anchors.map(resolveRef)),
-    resolvedArticles: await Promise.all(era.articles.map(resolveRef)),
-    resolvedFigures: await Promise.all(
-      (era.figures ?? []).map(async (fig: any) => ({
-        ...(await resolveRef(fig.ref ?? fig)),
-        name: fig.name as Localized | undefined,
-      })),
+  erasData.eras.map(async (era: any, i: number) => ({
+    id: era.id as string,
+    num: String(i + 1).padStart(2, '0'),
+    yearsLabel: L(era.yearsLabel),
+    title: L(era.title),
+    subtitle: L(era.subtitle),
+    intro: L(era.intro),
+    anchors: await Promise.all((era.anchors as string[]).map(resolveRef)),
+    articles: await Promise.all((era.articles as string[]).map(resolveRef)),
+    figures: await Promise.all(
+      (era.figures ?? []).map(async (fig: any) => {
+        const r = await resolveRef(fig.ref ?? fig);
+        return {
+          href: r.href,
+          name: fig.name ? L(fig.name) : figureName(r.entry.title),
+          image: r.image,
+        };
+      }),
     ),
-    resolvedEvents: await Promise.all(
+    events: await Promise.all(
       era.events.map(async (ev: any) => ({
-        ...ev,
-        resolvedLink: ev.link ? await resolveRef(ev.link) : null,
+        year: L(ev.year),
+        title: L(ev.title),
+        desc: L(ev.desc),
+        href: ev.link ? (await resolveRef(ev.link)).href : undefined,
       })),
     ),
   })),
@@ -109,20 +130,57 @@ const eras = await Promise.all(
 
 const resolvedIslandView = await resolveRef('History/台灣島史觀');
 
+// ── 統計（封面與收尾共用同一組數字，從資料算，不寫死）───────────────────────
+// 文章數是「不重複」的篇數：主幹、文章列、人物、事件連結裡的 ref 去重。
 const totalEvents = eras.reduce((n, e) => n + e.events.length, 0);
-const totalLinked = eras.reduce(
-  (n, e) =>
-    n +
-    e.resolvedAnchors.length +
-    e.resolvedArticles.length +
-    e.resolvedFigures.length,
-  0,
-);
+const uniqueRefs = new Set<string>();
+for (const era of erasData.eras as any[]) {
+  for (const r of era.anchors ?? []) uniqueRefs.add(r);
+  for (const r of era.articles ?? []) uniqueRefs.add(r);
+  for (const f of era.figures ?? []) uniqueRefs.add(f.ref ?? f);
+  for (const ev of era.events ?? []) if (ev.link) uniqueRefs.add(ev.link);
+}
+const stats = [
+  { value: eras.length, label: t('timeline.statEras') },
+  { value: totalEvents, label: t('timeline.statEvents') },
+  { value: uniqueRefs.size, label: t('timeline.statArticles') },
+];
 
-// 時間進度條：八個時代 accent 串成的漸層（era bar 底部，隨捲動填滿）。
-const progressGradient = `linear-gradient(90deg, ${erasData.eras
-  .map((e: any) => e.color)
-  .join(', ')})`;
+// ── 總覽：起訖年沿用首頁的 getEraBand（只取 start／end，用 id 對）──────────
+const thisYear = new Date().getFullYear();
+const band = getEraBand(lang);
+const bandById = new Map((band?.eras ?? []).map((b) => [b.id, b]));
+const overviewEras = eras.map((era) => {
+  const b = bandById.get(era.id);
+  const start = b ? b.start : null;
+  const end = b ? b.end : thisYear;
+  const first = era.anchors[0];
+  const thumb = first
+    ? rowThumbOf(first.image, first.entry.category)
+    : { isTile: false };
+  return {
+    id: era.id,
+    num: era.num,
+    title: era.title,
+    subtitle: era.subtitle,
+    yearsLabel: era.yearsLabel,
+    start,
+    end,
+    durationLabel:
+      start === null
+        ? null
+        : t('timeline.durationYears').replace('{n}', String(end - start)),
+    thumb: thumb.src ? { src: thumb.src, isTile: thumb.isTile } : undefined,
+  };
+});
+
+const tocItems = eras.map((era) => ({
+  id: era.id,
+  num: era.num,
+  label: era.subtitle,
+}));
+
+const coverWall = '/brand/tile/render/hub-history.webp';
 
 // JSON-LD：八時代 ItemList（AI-SEO 主權層，semantic HTML 之上的結構化資料）。
 const jsonLd = JSON.stringify({
@@ -148,457 +206,159 @@ const jsonLd = JSON.stringify({
   description={t('timeline.meta.description')}
   readerSettings
 >
+  <link rel="preload" as="image" href={coverWall} />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400..600&display=swap"
+  />
   <div class="timeline-page">
-    <PageHero
-      bgVariant="solid"
-      bgColor="#26201a"
-      bgTone="dark"
-      titleVariant="inherit"
-      containerWidth="wide"
-      eyebrow={t('timeline.eyebrow')}
+    <TimelineCover
+      kicker={t('timeline.eyebrow')}
       title={t('timeline.title')}
       subtitle={t('timeline.subtitle')}
-      accentColor="rgba(255,255,255,0.7)"
+      stats={stats}
     />
 
-    {/* Sticky era bar — 8 時代 chip + 時間進度條 */}
-    <nav
-      id="era-bar"
-      aria-label={t('timeline.jumpLabel')}
-      class="sticky top-[64px] z-20 border-b border-[var(--color-border)] bg-[color-mix(in_srgb,var(--color-bg)_95%,transparent)] backdrop-blur-sm max-[768px]:top-[56px]"
-    >
-      <div
-        class="mx-auto flex max-w-[var(--container-wide)] gap-2 overflow-x-auto px-6 py-3 max-[768px]:px-4"
-      >
-        {
-          eras.map((era) => (
-            <a
-              href={`#${era.id}`}
-              class="era-chip flex-shrink-0 whitespace-nowrap rounded-full border border-[var(--color-border)] px-3 py-1.5 text-xs font-semibold text-[var(--color-ink-soft)] no-underline transition-all"
-              style={`--era-color:${era.color}`}
-              data-era={era.id}
-            >
-              <span
-                class="mr-1.5 inline-block h-2 w-2 rounded-full align-[0.05em]"
-                style={`background:${era.color}`}
-              />
-              {L(era.subtitle)}
-            </a>
-          ))
-        }
-      </div>
-      <div class="h-[2px] w-full">
-        <div
-          id="era-progress"
-          class="h-full w-0"
-          style={`background:${progressGradient}`}
-        >
-        </div>
-      </div>
-    </nav>
-
-    <main
-      class="mx-auto max-w-[var(--container-article)] px-6 pb-24 pt-10 max-[768px]:px-4"
-    >
-      {/* 序章：島史觀 framing + 出處 */}
-      <p
-        class="mx-auto mb-3 max-w-[640px] text-center font-[family-name:var(--font-title)] text-[1.05rem] italic leading-relaxed text-[var(--color-ink-soft)]"
-      >
-        {t('timeline.heroNote')}
-      </p>
-      <p
-        class="mx-auto mb-14 max-w-[640px] text-center text-[0.88rem] text-[var(--color-ink-soft)] opacity-90"
-      >
-        {t('timeline.prologueSource')}
+    {/* 序：這條軸怎麼讀＋史觀出處 */}
+    <section class="tl-prologue">
+      <p class="tl-prologue-note">{t('timeline.heroNote')}</p>
+      <p class="tl-prologue-source">
+        {t('timeline.prologueSource')}{' '}
         <a
           href={resolvedIslandView.href}
-          class="ml-1 font-semibold text-[#8a6d3b] no-underline hover:underline"
+          class="tl-prologue-link"
           data-ga-section="timeline_page"
           data-ga-label="prologue_island_view"
         >
-          {t('timeline.prologueSourceCta')} →
+          {t('timeline.prologueSourceCta')}
         </a>
       </p>
+    </section>
 
-      {
-        eras.map((era, eraIdx) => (
-          <section
-            id={era.id}
-            class="era-section grid scroll-mt-[140px] grid-cols-[30px_1fr] gap-x-5 pt-6 max-[768px]:grid-cols-[22px_1fr] max-[768px]:gap-x-3"
-            data-era={era.id}
-            style={`--era-color:${era.color}; background:linear-gradient(180deg, color-mix(in srgb, ${era.color} 5%, transparent), transparent 360px)`}
-          >
-            {/* 左側 spine：時代 dot + 連接線（/latest TimelineDay 同款視覺語言） */}
-            <div class="flex flex-col items-center">
-              <div
-                class="mt-[0.55rem] h-4 w-4 flex-shrink-0 rounded-full border-[3px] border-[var(--color-bg)] shadow-[0_0_0_2px_var(--era-color)]"
-                style={`background:${era.color}`}
+    <TimelineOverview
+      label={t('timeline.overviewLabel')}
+      title={t('timeline.overviewTitle')}
+      note={t('timeline.overviewNote')}
+      eras={overviewEras}
+    />
+
+    {/* 目錄的父層要包住八章全部，sticky 才會一路跟到最後一章 */}
+    <div class="tl-shell">
+      <TimelineToc label={t('timeline.tocLabel')} items={tocItems} />
+      <div class="tl-chapters">
+        {
+          eras.map((era, i) => {
+            const single = era.anchors.length === 1;
+            const hasFigures = era.figures.length > 0;
+            const anchors = (
+              <TimelineAnchors
+                lang={lang}
+                label={t('timeline.anchorsLabel')}
+                items={era.anchors}
+                eager={i === 0}
               />
-              {eraIdx < eras.length - 1 && (
-                <div
-                  class="mt-2 w-[2px] flex-1"
-                  style={`background:linear-gradient(to bottom, ${era.color}, color-mix(in srgb, ${eras[eraIdx + 1].color} 60%, var(--color-border)))`}
-                />
-              )}
-            </div>
+            );
+            const figures = hasFigures && (
+              <TimelineFigures
+                label={t('timeline.figures')}
+                figures={era.figures}
+              />
+            );
+            const articles = era.articles.length > 0 && (
+              <TimelineArticles
+                lang={lang}
+                label={t('timeline.articlesLabel')}
+                items={era.articles}
+              />
+            );
+            return (
+              <TimelineChapter
+                id={era.id}
+                num={era.num}
+                yearsLabel={era.yearsLabel}
+                title={era.title}
+                subtitle={era.subtitle}
+                intro={era.intro}
+                eventsLabel={t('timeline.events')}
+                events={era.events}
+              >
+                {single ? (
+                  <Fragment>
+                    {/* 只有一篇主幹：大卡佔左半，右半放人物（沒有人物就放文章列） */}
+                    <div class="tl-split">
+                      {anchors}
+                      {hasFigures ? figures : articles}
+                    </div>
+                    {hasFigures && articles}
+                  </Fragment>
+                ) : (
+                  <Fragment>
+                    {anchors}
+                    {figures}
+                    {articles}
+                  </Fragment>
+                )}
+              </TimelineChapter>
+            );
+          })
+        }
+      </div>
+    </div>
 
-            <div class="min-w-0 pb-16">
-              {/* 時代 header：展區編號浮水印 + 年代大字 + 標題 */}
-              <header class="relative mb-6 pr-24 max-[768px]:pr-16">
-                <span
-                  aria-hidden="true"
-                  class="pointer-events-none absolute -top-3 right-0 select-none font-[family-name:var(--font-title)] font-black leading-none"
-                  style={`font-size:clamp(3.2rem,8vw,5.5rem); color:${era.color}; opacity:0.13`}
-                >
-                  {String(eraIdx + 1).padStart(2, '0')}
-                </span>
-                <p
-                  class="m-0 font-[family-name:var(--font-title)] text-[1.45rem] font-bold tracking-wide max-[768px]:text-[1.15rem]"
-                  style={`color:${era.color}`}
-                >
-                  {L(era.yearsLabel)}
-                </p>
-                <h2 class="m-0 mt-1 font-[family-name:var(--font-title)] text-[2rem] font-black leading-tight text-[var(--color-ink)] max-[768px]:text-[1.6rem]">
-                  {L(era.title)}
-                </h2>
-                <p class="m-0 mt-1 text-[0.85rem] font-semibold uppercase tracking-[0.12em] text-[var(--color-ink-soft)]">
-                  {L(era.subtitle)}
-                </p>
-                <p class="m-0 mt-4 max-w-[720px] text-[1rem] leading-[1.85] text-[var(--color-ink-soft)]">
-                  {L(era.intro)}
-                </p>
-              </header>
-
-              {/* 這個時代的臉 */}
-              {era.resolvedFigures.length > 0 && (
-                <Fragment>
-                  <h3 class="mb-3 mt-7 text-[0.78rem] font-bold uppercase tracking-[0.14em] text-[var(--color-ink-soft)] opacity-80">
-                    {t('timeline.figures')}
-                  </h3>
-                  <div class="flex flex-wrap gap-2">
-                    {era.resolvedFigures.map(
-                      ({
-                        entry,
-                        href,
-                        name,
-                      }: ResolvedArticle & { name?: Localized }) => (
-                        <a
-                          href={href}
-                          class="figure-chip rounded-full border px-3.5 py-1.5 text-[0.88rem] font-semibold text-[var(--color-ink)] no-underline transition-colors"
-                          style={`border-color:color-mix(in srgb, ${era.color} 40%, transparent)`}
-                          data-ga-section="timeline_page"
-                          data-ga-label="figure_chip"
-                        >
-                          {name ? L(name) : figureName(entry.title)}
-                        </a>
-                      ),
-                    )}
-                  </div>
-                </Fragment>
-              )}
-
-              {/* 關鍵時刻（有站內文章的事件直接連過去） */}
-              <h3 class="mb-3 mt-8 text-[0.78rem] font-bold uppercase tracking-[0.14em] text-[var(--color-ink-soft)] opacity-80">
-                {t('timeline.events')}
-              </h3>
-              <ol class="era-events m-0 list-none p-0">
-                {era.resolvedEvents.map((ev: any) => (
-                  <li
-                    class="grid grid-cols-[110px_1fr] gap-x-4 border-l-2 py-2 pl-4 max-[600px]:grid-cols-1 max-[600px]:gap-y-0.5"
-                    style={`border-color:color-mix(in srgb, ${era.color} 35%, transparent)`}
-                  >
-                    <span
-                      class="font-[family-name:var(--font-title)] text-[0.95rem] font-bold leading-[1.7]"
-                      style={`color:${era.color}`}
-                    >
-                      {L(ev.year)}
-                    </span>
-                    <p class="m-0 text-[0.95rem] leading-[1.7] text-[var(--color-ink)]">
-                      {ev.resolvedLink ? (
-                        <a
-                          href={ev.resolvedLink.href}
-                          class="event-link font-bold text-[var(--color-ink)] underline decoration-2 underline-offset-[3px] transition-colors"
-                          style={`text-decoration-color:color-mix(in srgb, ${era.color} 45%, transparent)`}
-                          data-ga-section="timeline_page"
-                          data-ga-label="event_link"
-                        >
-                          {L(ev.title)}
-                        </a>
-                      ) : (
-                        <strong>{L(ev.title)}</strong>
-                      )}
-                      <span class="text-[var(--color-ink-soft)]">
-                        {' — '}
-                        {L(ev.desc)}
-                      </span>
-                    </p>
-                  </li>
-                ))}
-              </ol>
-
-              {/* 沙漠誠實標示（明鄭）：缺口是邀請函 */}
-              {era.desertNote && (
-                <aside
-                  class="mt-6 rounded-lg border-l-4 px-5 py-4"
-                  style={`border-color:${era.color}; background:color-mix(in srgb, ${era.color} 7%, transparent)`}
-                >
-                  <p class="m-0 text-[0.9rem] font-bold text-[var(--color-ink)]">
-                    {t('timeline.desertTitle')}
-                  </p>
-                  <p class="m-0 mt-1 text-[0.9rem] leading-relaxed text-[var(--color-ink-soft)]">
-                    {L(era.desertNote)}
-                  </p>
-                  <a
-                    href={`${langPrefix}/contribute`}
-                    class="mt-2 inline-block text-[0.85rem] font-semibold no-underline hover:underline"
-                    style={`color:${era.color}`}
-                    data-ga-section="timeline_page"
-                    data-ga-label="desert_contribute"
-                  >
-                    {t('timeline.desertCta')} →
-                  </a>
-                </aside>
-              )}
-
-              {/* 主幹文章（大卡） */}
-              <h3 class="mb-3 mt-8 text-[0.78rem] font-bold uppercase tracking-[0.14em] text-[var(--color-ink-soft)] opacity-80">
-                {t('timeline.anchorsLabel')}
-              </h3>
-              <div class="flex flex-col gap-3">
-                {era.resolvedAnchors.map(({ entry, href }: ResolvedArticle) => {
-                  const cfg = cats[entry.category] || {};
-                  return (
-                    <ArticleCard
-                      density="detailed"
-                      href={href}
-                      title={entry.title}
-                      description={entry.description}
-                      categoryLabel={cfg.name}
-                      categoryIcon={cfg.icon}
-                      categoryColor={cfg.color || '#64748b'}
-                      coverImage={entry.image || undefined}
-                      imageLoading="lazy"
-                      readingTime={
-                        entry.readingTime
-                          ? `${entry.readingTime} ${t('latest.minRead')}`
-                          : undefined
-                      }
-                      footnotes={entry.footnotes}
-                      curation={entry.curation}
-                      curationReason={entry.curationReason}
-                      openIn="same-tab"
-                      dataAttrs={{ 'data-ga-section': 'timeline_page' }}
-                    />
-                  );
-                })}
-              </div>
-
-              {/* 這個時代的文章（row 密度雙欄） */}
-              {era.resolvedArticles.length > 0 && (
-                <Fragment>
-                  <h3 class="mb-2 mt-7 text-[0.78rem] font-bold uppercase tracking-[0.14em] text-[var(--color-ink-soft)] opacity-80">
-                    {t('timeline.articlesLabel')}
-                  </h3>
-                  <div class="grid grid-cols-2 gap-x-6 max-[768px]:grid-cols-1">
-                    {era.resolvedArticles.map(
-                      ({ entry, href }: ResolvedArticle) => {
-                        const cfg = cats[entry.category] || {};
-                        return (
-                          <ArticleCard
-                            density="row"
-                            href={href}
-                            title={entry.title}
-                            description={entry.description}
-                            categoryLabel={cfg.name}
-                            categoryIcon={cfg.icon}
-                            categoryColor={cfg.color || '#64748b'}
-                            curation={entry.curation}
-                            curationReason={entry.curationReason}
-                            openIn="same-tab"
-                            dataAttrs={{ 'data-ga-section': 'timeline_page' }}
-                          />
-                        );
-                      },
-                    )}
-                  </div>
-                </Fragment>
-              )}
-            </div>
-          </section>
-        ))
-      }
-
-      {/* 終章：你也是寫歷史的人 */}
-      <section
-        class="mt-4 rounded-2xl border border-[var(--color-border)] bg-[var(--color-bg-soft)] px-8 py-12 text-center max-[768px]:px-5"
-      >
-        <h2
-          class="m-0 font-[family-name:var(--font-title)] text-[1.7rem] font-black text-[var(--color-ink)]"
-        >
-          {t('timeline.outroTitle')}
-        </h2>
-        <p
-          class="mx-auto mb-0 mt-4 max-w-[560px] text-[0.98rem] leading-[1.85] text-[var(--color-ink-soft)]"
-        >
-          {t('timeline.outroBody')}
-        </p>
-        <div
-          class="mt-7 flex flex-wrap items-baseline justify-center gap-x-10 gap-y-3"
-        >
+    {/* 收尾：你也是寫歷史的人 */}
+    <section class="tl-outro" aria-labelledby="tl-outro-title">
+      <div class="tl-outro-inner">
+        <div class="tl-outro-text">
+          <h2 id="tl-outro-title" class="tl-outro-title">
+            {t('timeline.outroTitle')}
+          </h2>
+          <p class="tl-outro-body">{t('timeline.outroBody')}</p>
+        </div>
+        <ul class="tl-outro-stats" role="list">
           {
-            [
-              [eras.length, t('timeline.statEras')],
-              [totalEvents, t('timeline.statEvents')],
-              [totalLinked, t('timeline.statArticles')],
-            ].map(([n, label]) => (
-              <p class="m-0">
-                <span class="font-[family-name:var(--font-title)] text-[1.9rem] font-black text-[var(--color-ink)]">
-                  {n}
-                </span>
-                <span class="ml-1.5 text-[0.85rem] text-[var(--color-ink-soft)]">
-                  {label}
-                </span>
-              </p>
+            stats.map((s) => (
+              <li class="tl-outro-stat">
+                <span class="tl-outro-num">{s.value}</span>{' '}
+                <span class="tl-outro-stat-label">{s.label}</span>
+              </li>
             ))
           }
-        </div>
-        <div class="mt-7 flex flex-wrap justify-center gap-3">
-          <a
-            href={`${langPrefix}/contribute`}
-            class="rounded-full bg-[#1a3c34] px-6 py-2.5 text-[0.9rem] font-bold text-white no-underline transition-opacity hover:opacity-85"
-            data-ga-section="timeline_page"
-            data-ga-label="outro_contribute"
-          >
-            {t('timeline.outroContribute')}
-          </a>
-          <a
-            href={`${langPrefix}/history`}
-            class="rounded-full border border-[var(--color-border)] px-6 py-2.5 text-[0.9rem] font-bold text-[var(--color-ink)] no-underline transition-colors hover:border-[var(--color-ink-soft)]"
-            data-ga-section="timeline_page"
-            data-ga-label="outro_history"
-          >
-            {t('timeline.outroHistory')}
-          </a>
-          <a
-            href={`${langPrefix}/map`}
-            class="rounded-full border border-[var(--color-border)] px-6 py-2.5 text-[0.9rem] font-bold text-[var(--color-ink)] no-underline transition-colors hover:border-[var(--color-ink-soft)]"
-            data-ga-section="timeline_page"
-            data-ga-label="outro_map"
-          >
-            {t('timeline.outroMap')} →
-          </a>
-        </div>
-      </section>
-    </main>
+        </ul>
+        <ul class="tl-outro-links" role="list">
+          <li>
+            <a
+              href={`${langPrefix}/contribute`}
+              class="tl-outro-link"
+              data-ga-section="timeline_page"
+              data-ga-label="outro_contribute"
+            >
+              {t('timeline.outroContribute')}
+            </a>
+          </li>
+          <li>
+            <a
+              href={`${langPrefix}/history`}
+              class="tl-outro-link"
+              data-ga-section="timeline_page"
+              data-ga-label="outro_history"
+            >
+              {t('timeline.outroHistory')}
+            </a>
+          </li>
+          <li>
+            <a
+              href={`${langPrefix}/map`}
+              class="tl-outro-link"
+              data-ga-section="timeline_page"
+              data-ga-label="outro_map"
+            >
+              {t('timeline.outroMap')}
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
 
     <script is:inline type="application/ld+json" set:html={jsonLd} />
   </div>
 </Layout>
-
-<style>
-  /* Era chip / 人物 chip / 事件連結的 hover 態吃 --era-color（Tailwind 做不了 per-era 動態色） */
-  .era-chip.is-active {
-    border-color: var(--era-color);
-    color: var(--era-color);
-    background: color-mix(in srgb, var(--era-color) 10%, transparent);
-  }
-  .era-chip:hover {
-    border-color: var(--era-color);
-    color: var(--era-color);
-  }
-  .figure-chip:hover {
-    border-color: var(--era-color);
-    color: var(--era-color);
-    background: color-mix(in srgb, var(--era-color) 8%, transparent);
-  }
-  .era-events .event-link:hover {
-    color: var(--era-color);
-    text-decoration-color: var(--era-color);
-  }
-  #era-progress {
-    transition: width 0.1s linear;
-  }
-</style>
-
-<script is:inline>
-  (function () {
-    var chips = document.querySelectorAll('.era-chip');
-    var sections = document.querySelectorAll('.era-section');
-    if (!chips.length || !sections.length) return;
-
-    var currentActive = null;
-
-    function setActive(id) {
-      if (id === currentActive) return;
-      currentActive = id;
-      var activeChip = null;
-      chips.forEach(function (c) {
-        var on = c.getAttribute('data-era') === id;
-        c.classList.toggle('is-active', on);
-        if (on) activeChip = c;
-      });
-      // Active chip 自動捲入視野：只捲 chip bar 自己的水平軸。
-      // ⚠️ 不用 scrollIntoView——它會把「頁面」這個祖先捲動容器一起接管，
-      // 在 IntersectionObserver 回呼（= 使用者正在捲頁）裡觸發時會打斷
-      // 頁面捲動，整頁捲起來卡卡的（2026-07-16 哲宇 callout 的病根）。
-      var bar = activeChip && activeChip.parentElement;
-      if (bar && bar.scrollWidth > bar.clientWidth) {
-        var left =
-          activeChip.offsetLeft -
-          bar.offsetLeft -
-          (bar.clientWidth - activeChip.offsetWidth) / 2;
-        bar.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
-      }
-    }
-
-    if ('IntersectionObserver' in window) {
-      var observer = new IntersectionObserver(
-        function (entries) {
-          for (var i = 0; i < entries.length; i++) {
-            if (entries[i].isIntersecting) {
-              setActive(entries[i].target.getAttribute('data-era'));
-              break;
-            }
-          }
-        },
-        { rootMargin: '-130px 0px -60% 0px', threshold: 0 },
-      );
-      sections.forEach(function (s) {
-        observer.observe(s);
-      });
-    }
-
-    // Chip click：立即點亮（不等捲動 settle）
-    chips.forEach(function (chip) {
-      chip.addEventListener('click', function () {
-        setActive(chip.getAttribute('data-era'));
-      });
-    });
-
-    // 時間進度條：頁面捲動比例 → chip bar 底部漸層填滿
-    var bar = document.getElementById('era-progress');
-    if (bar) {
-      var ticking = false;
-      var update = function () {
-        var max = document.documentElement.scrollHeight - window.innerHeight;
-        var pct =
-          max > 0
-            ? Math.min(100, Math.max(0, (window.scrollY / max) * 100))
-            : 0;
-        bar.style.width = pct + '%';
-        ticking = false;
-      };
-      window.addEventListener(
-        'scroll',
-        function () {
-          if (!ticking) {
-            ticking = true;
-            requestAnimationFrame(update);
-          }
-        },
-        { passive: true },
-      );
-      update();
-    }
-  })();
-</script>

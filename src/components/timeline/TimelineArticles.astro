@@ -1,0 +1,290 @@
+---
+/**
+ * TimelineArticles — /timeline 每一章的文章列（小標「這個時代的文章」）。
+ *
+ * 每列是共用的 <ArticleCard density="row">，加小方縮圖（rowThumb／rowThumbIsTile）：
+ * 封面的 160 px 縮圖版，沒有就用分類花磚 256 版（src/utils/article-thumb.ts 的 rowThumbOf）。
+ *
+ * 傳給 ArticleCard 的值照舊模板（timeline.template.astro 改版前 L396–425）的算法：標題、描述、
+ * 分類名／圖示／分類色（getCategoryConfigs(t)）、查證狀態（curation／curationReason，徽章顯示與否交給
+ * ArticleCard 依 density 決定，row 預設顯示）。不傳腳註數、閱讀分鐘、日期。
+ * 跟舊模板不同的一處：分類色不再墊寫死的灰色備援（缺分類設定時讓 ArticleCard 用它自己的預設色）。
+ *
+ * 排法：auto-fill 格線，容器寬時兩欄、窄時一欄（看容器，不看視窗）。
+ * 列與列之間 1px 線：每個 li 上緣一條線，整張清單往上推 1px、外層 overflow: clip 把第一排的線切掉，
+ * 不必知道現在是幾欄。
+ * 列的內部排法由這裡接手（ArticleCard 自己說有縮圖的列由使用端排；它的手機版格線沒有縮圖的位置）：
+ * 縮圖在 inline-start 佔兩行，右邊上「分類＋狀態」、下「標題＋一行描述」。做法同旅遊手冊清單列。
+ * 深色模式另有一段：dark-polish.css 的 [class*='card']（0,6,0）要用更高的權重歸零。
+ */
+import ArticleCard from '../ArticleCard.astro';
+import type { ArticleSummary } from '../../utils/articles-index';
+import { getCategoryConfigs } from '../../utils/categoryConfig';
+import { rowThumbOf } from '../../utils/article-thumb';
+import { useTranslations } from '../../i18n/utils';
+import type { Lang } from '../../types';
+
+interface ReadingItem {
+  entry: ArticleSummary;
+  href: string;
+  image?: string;
+}
+export interface Props {
+  lang: string;
+  label: string;
+  items: ReadingItem[];
+}
+
+const { lang, label, items } = Astro.props;
+const t = useTranslations(lang as Lang);
+const cats = getCategoryConfigs(t);
+
+const rows = items.map(({ entry, href, image }) => ({
+  entry,
+  href,
+  cfg: cats[entry.category],
+  thumb: rowThumbOf(image, entry.category),
+}));
+---
+
+{
+  rows.length > 0 && (
+    <div class="tl-articles">
+      <h3 class="tl-label">{label}</h3>
+      <div class="tl-articles-rule">
+        <ul class="tl-articles-list" role="list">
+          {rows.map(({ entry, href, cfg, thumb }) => (
+            <li class="tl-articles-item">
+              <ArticleCard
+                density="row"
+                href={href}
+                title={entry.title}
+                description={entry.description}
+                categoryLabel={cfg?.name}
+                categoryIcon={cfg?.icon}
+                categoryColor={cfg?.color}
+                rowThumb={thumb.src}
+                rowThumbIsTile={thumb.isTile}
+                curation={entry.curation}
+                curationReason={entry.curationReason}
+                titleTag="h4"
+                openIn="same-tab"
+                extraClass="tl-row"
+                dataAttrs={{ 'data-ga-section': 'timeline_page' }}
+              />
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  )
+}
+
+<style>
+  /* flow-root：overflow: clip 不會自己長出新的格式化環境，少了它清單的 -1px 上外距會穿出去
+     跟這層的外距合併，第一排的線就切不掉 */
+  .tl-articles-rule {
+    display: flow-root;
+    overflow: clip;
+    margin-block-start: 0.75rem;
+  }
+  .tl-articles-list {
+    list-style: none;
+    margin-block: -1px 0;
+    margin-inline: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+    column-gap: var(--space-5);
+    row-gap: 0;
+  }
+  .tl-articles-item {
+    display: flex;
+    min-inline-size: 0;
+    margin: 0;
+    padding: 0;
+    border-block-start: 1px solid var(--id-line);
+  }
+
+  /* ── 一列：縮圖 | 分類＋狀態 / 標題＋描述 ── */
+  .tl-articles-list :global(.article-card.is-row.tl-row) {
+    flex: 1 1 auto;
+    display: grid;
+    grid-template-columns: 3rem minmax(0, 1fr);
+    grid-template-areas:
+      'thumb pills'
+      'thumb body';
+    align-items: start;
+    align-content: start;
+    column-gap: 0.75rem;
+    row-gap: 0.25rem;
+    margin: 0;
+    padding: 0.75rem 0.5rem;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--id-ink-1);
+    text-decoration: none;
+    box-shadow: none;
+    transform: none;
+    transition: background-color 0.16s;
+  }
+  .tl-articles-list :global(.article-card.is-row.tl-row:hover) {
+    background: var(--id-paper-2);
+    box-shadow: none;
+    transform: none;
+  }
+  /* 外層 overflow: clip，焦點框畫在框內才不會被切 */
+  .tl-articles-list :global(.article-card.is-row.tl-row:focus-visible) {
+    outline: 2px solid var(--id-brand);
+    outline-offset: -2px;
+  }
+  /* 沒縮圖（分類沒有花磚）時標籤與標題從最前面開始 */
+  .tl-articles-list
+    :global(.article-card.is-row.tl-row:not(:has(.article-card-rowthumb))) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      'pills'
+      'body';
+  }
+  .tl-articles-list :global(.article-card.tl-row .article-card-rowthumb) {
+    grid-area: thumb;
+    inline-size: 3rem;
+    block-size: 3rem;
+    border-radius: 0;
+    background: var(--id-paper-2);
+  }
+  .tl-articles-list :global(.article-card.tl-row .article-card-pillgroup) {
+    grid-area: pills;
+    flex-wrap: wrap;
+    min-inline-size: 0;
+    margin: 0;
+  }
+  .tl-articles-list :global(.article-card.tl-row .article-card-pill) {
+    margin: 0;
+    border-radius: 16px;
+  }
+  /* 狀態標籤（例：en「Evolving · Awaiting fact-check」）在窄欄可以折行，不撐出列 */
+  .tl-articles-list :global(.article-card.tl-row .article-card-stage) {
+    flex-shrink: 1;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    border-radius: 16px;
+    white-space: normal;
+  }
+  .tl-articles-list
+    :global(.article-card.tl-row .article-card-stage.is-incubating) {
+    border: 1px dashed var(--id-line-strong);
+    background: var(--id-paper-2);
+    color: var(--id-ink-2);
+  }
+  .tl-articles-list
+    :global(.article-card.tl-row .article-card-stage.is-verified) {
+    border: 1px solid var(--id-line-strong);
+    background: var(--id-paper-2);
+    color: var(--id-ink-1);
+  }
+  .tl-articles-list
+    :global(.article-card.tl-row .article-card-stage.is-standard) {
+    border: 1px solid var(--id-line);
+    background: var(--id-paper);
+    color: var(--id-ink-3);
+  }
+  .tl-articles-list :global(.article-card.tl-row .article-card-body) {
+    grid-area: body;
+    min-inline-size: 0;
+    gap: 0.15rem;
+  }
+  .tl-articles-list :global(.article-card.tl-row .article-card-title) {
+    margin: 0;
+    font-family: var(--font-title);
+    font-size: 1rem;
+    line-height: 1.45;
+    color: var(--id-ink-1);
+    -webkit-line-clamp: 2;
+    transition: color 0.16s;
+  }
+  .tl-articles-list :global(.article-card.tl-row:hover .article-card-title),
+  .tl-articles-list
+    :global(.article-card.tl-row:focus-visible .article-card-title) {
+    color: var(--id-brand);
+  }
+  .tl-articles-list :global(.article-card.tl-row .article-card-desc) {
+    margin: 0;
+    font-family: var(--font-reading);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--id-ink-2);
+    -webkit-line-clamp: 1;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tl-articles-list :global(.article-card.tl-row),
+    .tl-articles-list :global(.article-card.tl-row .article-card-title) {
+      transition: none;
+    }
+  }
+
+  /* ── 深色模式：dark-polish.css 的 [class*='card']（0,6,0）會替列與每一層鋪 6% 底；
+     下面每條至少 0,7,0。顏色仍只用 --id-*。 ── */
+  :global(
+    :root[data-theme='dark']
+      .tl-articles-list
+      .article-card.article-card.is-row.tl-row
+  ) {
+    background-color: transparent;
+    border-color: transparent;
+  }
+  :global(
+    :root[data-theme='dark']
+      .tl-articles-list
+      .article-card.article-card.is-row.tl-row:hover
+  ) {
+    background-color: var(--id-paper-2);
+  }
+  :global(
+    :root[data-theme='dark']
+      .tl-articles-list
+      .article-card.is-row.tl-row
+      :is(
+        .article-card-body,
+        .article-card-pillgroup,
+        .article-card-title,
+        .article-card-desc
+      )
+  ) {
+    background-color: transparent;
+  }
+  :global(
+    :root[data-theme='dark']
+      .tl-articles-list
+      .article-card.is-row.tl-row
+      .article-card-rowthumb
+  ) {
+    background-color: var(--id-paper-2);
+  }
+  :global(
+    :root[data-theme='dark']
+      .tl-articles-list
+      .article-card.is-row.tl-row
+      .article-card-stage.is-incubating
+  ),
+  :global(
+    :root[data-theme='dark']
+      .tl-articles-list
+      .article-card.is-row.tl-row
+      .article-card-stage.is-verified
+  ) {
+    background-color: var(--id-paper-2);
+    border-color: var(--id-line-strong);
+  }
+  :global(
+    :root[data-theme='dark']
+      .tl-articles-list
+      .article-card.is-row.tl-row
+      .article-card-stage.is-standard
+  ) {
+    background-color: var(--id-paper);
+    border-color: var(--id-line);
+  }
+</style>

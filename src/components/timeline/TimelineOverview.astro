@@ -1,0 +1,373 @@
+---
+/**
+ * TimelineOverview — /timeline 年表冊的總覽段（2026-12-08 改版，L1）。
+ *
+ * 先給全貌：一條照年數畫的比例條（裝飾，aria-hidden），加八列時代索引（真正的資訊與入口）。
+ * 設計：reports/design-timeline-redesign-2026-12-08.md §三、§四；
+ * 跨元件約定：reports/assets/timeline-redesign-2026-12-08/CONTRACT.md。
+ *
+ * 比例條：史前（start === null）固定窄寬、虛線邊，表示不照比例；其餘各段用 flex-grow
+ * 設成 end - start 的年數。每段有最小寬度放得下兩位數編號，所以很窄的螢幕上短的時代
+ * 會被墊寬，比例只是近似。不用任何彩色。
+ */
+interface OverviewEra {
+  id: string;
+  num: string;
+  title: string;
+  subtitle: string;
+  yearsLabel: string;
+  start: number | null;
+  end: number;
+  durationLabel: string | null;
+  thumb?: { src: string; isTile: boolean };
+}
+
+interface Props {
+  label: string;
+  title: string;
+  note: string;
+  eras: OverviewEra[];
+}
+
+const { label, title, note, eras } = Astro.props;
+
+const segments = eras.map((era) => ({
+  num: era.num,
+  years: era.start === null ? null : Math.max(era.end - era.start, 1),
+}));
+
+// 桌機兩欄、順序直排：01–04 左欄、05–08 右欄
+const rows = Math.max(Math.ceil(eras.length / 2), 1);
+// 有任何一列有縮圖，就替每一列都留縮圖欄，讓編號與標題上下對齊
+const hasThumbs = eras.some((era) => era.thumb);
+---
+
+<section class="tl-ov" aria-labelledby="tl-ov-title">
+  <div class="tl-ov-inner">
+    <p class="tl-label">{label}</p>
+    <h2 id="tl-ov-title" class="tl-ov-title">{title}</h2>
+
+    <div class="tl-ov-bar" aria-hidden="true">
+      {
+        segments.map((seg) =>
+          seg.years === null ? (
+            <span class="tl-ov-seg tl-ov-seg--pre">
+              <span class="tl-ov-seg-num">{seg.num}</span>
+            </span>
+          ) : (
+            <span class="tl-ov-seg" style={`flex-grow: ${seg.years}`}>
+              <span class="tl-ov-seg-num">{seg.num}</span>
+            </span>
+          ),
+        )
+      }
+    </div>
+
+    <p class="tl-ov-note">{note}</p>
+
+    <ol
+      class:list={['tl-ov-list', hasThumbs && 'tl-ov-list--thumbs']}
+      style={`--tl-ov-rows: ${rows}`}
+      role="list"
+    >
+      {
+        eras.map((era, i) => (
+          <li class="tl-ov-item" data-col-top={i % rows === 0 ? '' : undefined}>
+            <a
+              class="tl-ov-link"
+              href={`#${era.id}`}
+              data-ga-section="timeline_page"
+              data-ga-label="overview_era"
+            >
+              {era.thumb && (
+                <img
+                  class="tl-ov-thumb"
+                  src={era.thumb.src}
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                  decoding="async"
+                />
+              )}
+              <span class="tl-ov-num">{era.num}</span>{' '}
+              <span class="tl-ov-text">
+                <span class="tl-ov-name">{era.title}</span>{' '}
+                <span class="tl-ov-meta">
+                  <span class="tl-ov-sub">{era.subtitle}</span>
+                  <span class="tl-ov-years">{era.yearsLabel}</span>
+                </span>
+              </span>
+              {era.durationLabel && (
+                <>
+                  {' '}
+                  <span class="tl-ov-dur">{era.durationLabel}</span>
+                </>
+              )}
+            </a>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
+
+<style>
+  .tl-ov {
+    --tl-ov-num-font: var(
+      --tl-font-num,
+      'IBM Plex Mono',
+      ui-monospace,
+      'SF Mono',
+      Menlo,
+      monospace
+    );
+    inline-size: 100%;
+    background-color: var(--id-paper-2);
+    color: var(--id-ink-1);
+  }
+
+  .tl-ov-inner {
+    box-sizing: border-box;
+    max-inline-size: var(--container-wide);
+    margin-inline: auto;
+    padding-block: var(--space-8);
+    padding-inline: clamp(1rem, 4vw, 2.5rem);
+  }
+
+  /* 全域 h2 帶 800 字重與負字距，這裡蓋回來 */
+  .tl-ov-title {
+    margin: 0.5rem 0 var(--space-5);
+    max-inline-size: 26em;
+    font-family: var(--font-title);
+    font-size: clamp(1.6rem, 3.2vw, 2.6rem);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0;
+    color: var(--id-ink-1);
+    text-wrap: balance;
+  }
+
+  :global(:root:is(:lang(zh-TW), :lang(ja), :lang(ko))) .tl-ov-title {
+    letter-spacing: 0.02em;
+  }
+
+  /* ── 比例條 ─────────────────────────────────────────── */
+  .tl-ov-bar {
+    display: flex;
+    flex-wrap: nowrap;
+    block-size: 2.5rem;
+    background-color: var(--id-paper);
+  }
+
+  .tl-ov-seg {
+    display: flex;
+    flex: 1 1 0%;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    /* 放得下兩位數編號 */
+    min-inline-size: 2.9em;
+    overflow: hidden;
+    border: 1px solid var(--id-ink-1);
+    border-inline-start-width: 0;
+    font-family: var(--tl-ov-num-font);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.7rem;
+    line-height: 1;
+    color: var(--id-ink-2);
+  }
+
+  .tl-ov-seg:first-child {
+    border-inline-start-width: 1px;
+  }
+
+  /* 史前：固定窄寬、虛線邊（沒有起點，不照比例）；跟 1624 的交界維持實線 */
+  .tl-ov-seg--pre {
+    flex: 0 0 5%;
+    border-block-style: dashed;
+    border-inline-start-style: dashed;
+    border-block-color: var(--id-line-strong);
+    border-inline-start-color: var(--id-line-strong);
+    color: var(--id-ink-3);
+  }
+
+  .tl-ov-note {
+    margin: 0.65rem 0 var(--space-6);
+    max-inline-size: 48em;
+    font-family: var(--font-interface);
+    font-size: 0.82rem;
+    line-height: 1.6;
+    color: var(--id-ink-3);
+  }
+
+  /* ── 八列索引 ───────────────────────────────────────── */
+  .tl-ov-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(var(--tl-ov-rows, 4), auto);
+    grid-auto-flow: column;
+    column-gap: clamp(1.5rem, 4vw, 3.5rem);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .tl-ov-item {
+    margin: 0;
+    padding: 0;
+    border-block-start: 1px solid var(--id-line);
+  }
+
+  /* 每一欄的第一列上面不畫線：線只在列與列之間 */
+  .tl-ov-item[data-col-top] {
+    border-block-start: 0;
+  }
+
+  /* 全域 main a 會加底線與顏色，這裡全部蓋掉 */
+  .tl-ov-link {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: 'num text dur';
+    column-gap: 0.9rem;
+    align-items: center;
+    box-sizing: border-box;
+    min-block-size: 44px;
+    padding-block: 0.75rem;
+    padding-inline: 0;
+    border: 0;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .tl-ov-list--thumbs .tl-ov-link {
+    grid-template-columns: 48px auto minmax(0, 1fr) auto;
+    grid-template-areas: 'thumb num text dur';
+  }
+
+  /* 全域 main img 有 max-height 與 12px 圓角，這裡蓋掉 */
+  .tl-ov-thumb {
+    grid-area: thumb;
+    display: block;
+    inline-size: 48px;
+    block-size: 48px;
+    max-inline-size: none;
+    max-block-size: none;
+    margin: 0;
+    box-sizing: border-box;
+    border: 1px solid var(--id-line);
+    border-radius: 0;
+    object-fit: cover;
+    background-color: var(--id-paper);
+  }
+
+  .tl-ov-num {
+    grid-area: num;
+    font-family: var(--tl-ov-num-font);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.85rem;
+    line-height: 1;
+    color: var(--id-ink-3);
+  }
+
+  .tl-ov-text {
+    grid-area: text;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    min-inline-size: 0;
+  }
+
+  .tl-ov-name {
+    font-family: var(--font-title);
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--id-ink-1);
+  }
+
+  /* 用 flex 排，模板原始碼裡兩個 span 之間的換行不會變成多出來的空白；
+     太長時年份整段換到下一行 */
+  .tl-ov-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    font-family: var(--font-interface);
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--id-ink-3);
+  }
+
+  /* 慣稱與年份之間的間隔號（標點，不算顯示文字）：中日文用「・」，
+     其他語言用前後留空的「·」，免得拉丁、阿拉伯、天城文頁面裡出現全形字。
+     報讀時它也是兩段之間的停頓，所以不藏 */
+  .tl-ov-years::before {
+    content: '·';
+    margin-inline: 0.45em;
+    font-family: var(--font-interface);
+  }
+
+  :global(:root:is(:lang(zh-TW), :lang(ja))) .tl-ov-years::before {
+    content: '・';
+    margin-inline: 0;
+  }
+
+  /* 不鎖 nowrap：德文「vor ca. 30.000 Jahren – 17. Jahrhundert」在 390 寬一行放不下，
+     鎖住會被版面切掉。短的年份照樣整段換到下一行（flex-wrap），只有一行放不下時才在內部折行 */
+  .tl-ov-years {
+    min-inline-size: 0;
+    font-family: var(--tl-ov-num-font);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tl-ov-dur {
+    grid-area: dur;
+    font-family: var(--tl-ov-num-font);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    color: var(--id-ink-2);
+    white-space: nowrap;
+  }
+
+  .tl-ov-link:hover .tl-ov-name,
+  .tl-ov-link:focus-visible .tl-ov-name {
+    color: var(--id-brand);
+  }
+
+  .tl-ov-link:focus-visible {
+    outline: 2px solid var(--id-brand);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .tl-ov-name {
+      transition: color 0.15s ease;
+    }
+  }
+
+  /* 手機：一欄，照順序往下排 */
+  @media (max-width: 719.98px) {
+    .tl-ov-inner {
+      padding-block: var(--space-6);
+    }
+
+    .tl-ov-bar {
+      block-size: 2.25rem;
+    }
+
+    .tl-ov-list {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: none;
+      grid-auto-flow: row;
+    }
+
+    .tl-ov-item[data-col-top]:not(:first-child) {
+      border-block-start: 1px solid var(--id-line);
+    }
+
+    .tl-ov-link {
+      column-gap: 0.75rem;
+    }
+  }
+</style>

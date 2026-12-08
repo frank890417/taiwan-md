@@ -1,0 +1,131 @@
+---
+/**
+ * TimelineFigures — /timeline 每一章的人物（小標「這個時代的臉」）。
+ *
+ * 取代舊模板的 .figure-chip（純文字膠囊）：每位一個連結，56×56 方形頭像加名字。
+ * 頭像是封面的 160 px 縮圖版，沒有就用人物分類花磚 256 版（src/utils/article-thumb.ts 的 rowThumbOf）；
+ * 兩種都沒有時不畫圖，名字照樣顯示。直角、1px 線框，不要膠囊、填色背景、圓形頭像。
+ * 名字由模板算好傳進來（資料層的多語名字，或從文章標題「名字：副標」切出來的）。
+ *
+ * 排法：auto-fill 格線，欄寬至少 9.5rem，看容器寬度自己排欄數。觸控高度至少 56px。
+ * 全站 main img（400px 上限、12px 圓角）與 main a（底線、padding、transition: all）在 @layer base，
+ * 這裡每一項都明寫蓋掉。
+ */
+import { rowThumbOf } from '../../utils/article-thumb';
+
+interface Figure {
+  href: string;
+  name: string;
+  image?: string;
+}
+export interface Props {
+  label: string;
+  figures: Figure[];
+}
+
+const { label, figures } = Astro.props;
+
+const people = figures.map((f) => ({
+  ...f,
+  thumb: rowThumbOf(f.image, 'people'),
+}));
+---
+
+{
+  people.length > 0 && (
+    <div class="tl-figures">
+      <h3 class="tl-label">{label}</h3>
+      <ul class="tl-figures-list" role="list">
+        {people.map(({ href, name, thumb }) => (
+          <li class="tl-figures-item">
+            <a
+              href={href}
+              class="tl-figure"
+              data-ga-section="timeline_page"
+              data-ga-label="figure_chip"
+            >
+              {thumb.src && (
+                <img
+                  class:list={['tl-figure-img', { 'is-tile': thumb.isTile }]}
+                  src={thumb.src}
+                  alt=""
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                  decoding="async"
+                />
+              )}
+              <span class="tl-figure-name">{name}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+<style>
+  .tl-figures-list {
+    list-style: none;
+    margin: 0.75rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr));
+    gap: 0.75rem;
+  }
+  .tl-figures-item {
+    display: flex;
+    min-inline-size: 0;
+    margin: 0;
+    padding: 0;
+  }
+  .tl-figure {
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-inline-size: 0;
+    min-block-size: 56px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: var(--id-ink-1);
+    text-decoration: none;
+    transition: color 0.16s;
+  }
+  .tl-figure:hover,
+  .tl-figure:focus-visible {
+    color: var(--id-brand);
+  }
+  .tl-figure:focus-visible {
+    outline: 2px solid var(--id-brand);
+    outline-offset: 2px;
+  }
+  .tl-figure-img {
+    flex: none;
+    display: block;
+    inline-size: 56px;
+    block-size: 56px;
+    max-inline-size: none;
+    max-block-size: none;
+    margin: 0;
+    object-fit: cover;
+    border: 1px solid var(--id-line);
+    border-radius: 0;
+    background: var(--id-paper-2);
+  }
+  .tl-figure-name {
+    min-inline-size: 0;
+    font-family: var(--font-interface);
+    font-size: 0.95rem;
+    line-height: 1.35;
+    color: inherit;
+    overflow-wrap: break-word;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tl-figure {
+      transition: none;
+    }
+  }
+</style>

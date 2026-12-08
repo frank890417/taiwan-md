@@ -1,0 +1,406 @@
+---
+/**
+ * TimelineChapter：/timeline 年表冊的一章。
+ * 章首（大編號＋年份＋標題＋慣稱＋墨線）→ 導言與「關鍵時刻」年表 → 預設 slot。
+ *
+ * 約定：reports/assets/timeline-redesign-2026-12-08/CONTRACT.md §4（ChapterProps）、§5（掛鉤）。
+ * 設計：reports/design-timeline-redesign-2026-12-08.md §三、§四「章」、§五。
+ *
+ * 年表沿用文內年表模組 .tw-timeline 的結構與 class（樣式在全站載入的
+ * src/styles/article-modules.css），但由這裡自己輸出：renderVizBlock() 會把整格
+ * 文字跳脫，事件連結放不進去。模組的外框、年份色、進場位移在下方 <style> 蓋掉。
+ *
+ * 所有顯示文字都由模板翻好傳進來，這裡不寫死任何字串。
+ */
+interface Props {
+  id: string;
+  num: string;
+  yearsLabel: string;
+  title: string;
+  subtitle: string;
+  intro: string;
+  eventsLabel: string;
+  events: { year: string; title: string; desc: string; href?: string }[];
+}
+
+const { id, num, yearsLabel, title, subtitle, intro, eventsLabel, events } =
+  Astro.props;
+
+// ── 年份欄寬 ───────────────────────────────────────────────────────────
+// 模組預設 3.6em，放不下「約 3 萬年前」「c. 30,000 BP」「Edad del Hierro」。
+// 以這一章最長的年份字串估視覺寬度：全形字（漢字、假名、諺文、全形符號）算 1em，
+// 其他字元算 0.62em（等寬字的字寬約 0.6em，多留一點）。
+// 結果是 <li> 字級的 em（--tl-year-col 在 <li> 的 grid-template-columns 才解析），
+// 所以要乘上年份本身的字級比例 YEAR_FONT_EM（要跟 <style> 裡 .tw-timeline-year 的
+// font-size 一致）。
+const YEAR_FONT_EM = 0.92;
+const YEAR_COL_MIN = 3.6;
+const YEAR_COL_PAD = 0.4;
+// 手機上年份欄超過這個寬度，改成年份獨立一行、在事件名上方。
+const YEAR_STACK_AT = 6;
+
+function isFullWidth(cp: number): boolean {
+  return (
+    (cp >= 0x1100 && cp <= 0x115f) || // 諺文字母
+    (cp >= 0x2e80 && cp <= 0x303e) || // 部首、CJK 標點
+    (cp >= 0x3041 && cp <= 0x33ff) || // 假名、注音、CJK 相容
+    (cp >= 0x3400 && cp <= 0x4dbf) || // 擴充 A
+    (cp >= 0x4e00 && cp <= 0x9fff) || // 基本漢字
+    (cp >= 0xa960 && cp <= 0xa97f) || // 諺文擴充 A
+    (cp >= 0xac00 && cp <= 0xd7a3) || // 諺文音節
+    (cp >= 0xd7b0 && cp <= 0xd7ff) || // 諺文擴充 B
+    (cp >= 0xf900 && cp <= 0xfaff) || // 相容漢字
+    (cp >= 0xfe30 && cp <= 0xfe4f) || // 直排相容形式
+    (cp >= 0xff00 && cp <= 0xff60) || // 全形 ASCII
+    (cp >= 0xffe0 && cp <= 0xffe6) || // 全形符號
+    (cp >= 0x20000 && cp <= 0x3fffd) // 擴充 B 以後
+  );
+}
+
+function visualWidth(s: string): number {
+  let w = 0;
+  for (const ch of s) {
+    w += isFullWidth(ch.codePointAt(0) ?? 0) ? 1 : 0.62;
+  }
+  return w;
+}
+
+const hasEvents = events.length > 0;
+const widestYear = events.reduce(
+  (max, ev) => Math.max(max, visualWidth(ev.year)),
+  0,
+);
+const yearCol = Math.max(
+  YEAR_COL_MIN,
+  Math.ceil((widestYear * YEAR_FONT_EM + YEAR_COL_PAD) * 10 - 1e-6) / 10,
+);
+const stackYearsOnMobile = yearCol > YEAR_STACK_AT;
+const hasLead = Boolean(intro) || hasEvents;
+const hasBody = Astro.slots.has('default');
+---
+
+<section id={id} class="tl-chapter" data-tl-chapter>
+  <header class="tl-chapter-head">
+    <span class="tl-chapter-num" aria-hidden="true">{num}</span>
+    <hgroup class="tl-chapter-titles">
+      {yearsLabel && <p class="tl-chapter-years">{yearsLabel}</p>}
+      <h2 class="tl-chapter-title">{title}</h2>
+      {subtitle && <p class="tl-chapter-subtitle">{subtitle}</p>}
+    </hgroup>
+  </header>
+
+  {
+    hasLead && (
+      <div class="tl-chapter-lead">
+        {intro && <p class="tl-chapter-intro">{intro}</p>}
+        {hasEvents && (
+          <div class="tl-chapter-events">
+            <h3 class="tl-label">{eventsLabel}</h3>
+            <ol
+              class:list={[
+                'tw-timeline',
+                'tl-events',
+                { 'tl-events--stack': stackYearsOnMobile },
+              ]}
+              style={`--tl-year-col: ${yearCol}em`}
+            >
+              {events.map((ev) => (
+                <li class="tw-timeline-item">
+                  <div class="tw-timeline-year">{ev.year}</div>
+                  <div class="tw-timeline-node" />
+                  <div class="tw-timeline-content">
+                    <div class="tw-timeline-title">
+                      {ev.href ? (
+                        <a
+                          href={ev.href}
+                          class="tl-event-link"
+                          data-ga-section="timeline_page"
+                          data-ga-label="event_link"
+                        >
+                          {ev.title}
+                        </a>
+                      ) : (
+                        ev.title
+                      )}
+                    </div>
+                    {ev.desc && <div class="tw-timeline-desc">{ev.desc}</div>}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        )}
+      </div>
+    )
+  }
+
+  {
+    hasBody && (
+      <div class="tl-chapter-body">
+        <slot />
+      </div>
+    )
+  }
+</section>
+
+<style>
+  /* ── 章 ─────────────────────────────────────────────────────────────
+     章與章之間不換底色，靠大編號、墨線與留白分段（CONTRACT §5）。 */
+  /* 章與章之間的留白全部放在下緣，章的上緣就是章首：
+     錨點跳轉時 html 的 scroll-padding-top（導覽列高＋16px，global.css）加上這裡的
+     scroll-margin-top，章首落在導覽列下 1.5rem，跟桌機側邊目錄的頂端同一條線。
+     <1024 再讓出黏頂錨點列（TimelineToc，44px）。第一章上方的留白由模板給。 */
+  .tl-chapter {
+    scroll-margin-top: 0.5rem;
+    padding-block: 0 calc(clamp(var(--space-8), 9vw, 8rem) + var(--space-5));
+  }
+  @media (max-width: 1023.98px) {
+    .tl-chapter {
+      scroll-margin-top: calc(44px + 0.5rem);
+    }
+  }
+
+  /* ── 章首：照識別手冊 .b-ch-head ─────────────────────────────────────
+     大編號在行首（grid 跟著 dir 走，阿拉伯文頁自動到另一側），
+     年份、標題、慣稱疊三行、底對齊；底下一條滿寬墨線。 */
+  .tl-chapter-head {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: clamp(1.25rem, 3vw, var(--space-7));
+    align-items: end;
+    padding-block-end: var(--space-4);
+    border-block-end: 1px solid var(--id-ink-1);
+  }
+  .tl-chapter-num {
+    display: block;
+    font-family: var(--tl-font-display, 'Newsreader', 'Noto Serif TC', serif);
+    font-weight: 400;
+    font-size: clamp(4rem, 9vw, 9.5rem);
+    line-height: 0.78;
+    letter-spacing: -0.02em;
+    font-variant-numeric: lining-nums;
+    color: var(--id-ink-1);
+  }
+  .tl-chapter-titles {
+    min-width: 0;
+    margin: 0;
+  }
+  .tl-chapter-years {
+    margin: 0;
+    font-family: var(
+      --tl-font-num,
+      'IBM Plex Mono',
+      ui-monospace,
+      'SF Mono',
+      Menlo,
+      monospace
+    );
+    font-variant-numeric: tabular-nums;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: var(--id-ink-3);
+  }
+  .tl-chapter-title {
+    margin: 0.35rem 0 0;
+    font-family: var(--font-title);
+    font-size: clamp(1.8rem, 3.6vw, 3rem);
+    font-weight: 700;
+    line-height: 1.2;
+    /* 全站 h2 是 -0.02em；字距歸零，阿拉伯文連寫不受影響 */
+    letter-spacing: 0;
+    color: var(--id-ink-1);
+    text-wrap: balance;
+  }
+  .tl-chapter-subtitle {
+    margin: 0.4rem 0 0;
+    font-family: var(--font-title);
+    font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--id-ink-2);
+  }
+
+  /* ── 章身第一排：導言＋關鍵時刻 ─────────────────────────────────────── */
+  .tl-chapter-lead {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-6);
+    margin-block-start: var(--space-6);
+  }
+  .tl-chapter-intro {
+    max-width: 38em;
+    margin: 0;
+    font-family: var(--font-reading);
+    font-size: 1.05rem;
+    line-height: 1.85;
+    color: var(--id-ink-1);
+  }
+  .tl-chapter-events {
+    min-width: 0;
+  }
+
+  /* ── 年表：文內年表模組平放在紙上 ───────────────────────────────────
+     選擇器都帶 .tl-events，比 article-modules.css 的單一 class 高一級，
+     不靠載入順序。 */
+  .tl-events.tw-timeline {
+    --tl-ev-gap: 0.9em;
+    list-style: none;
+    /* 跟主幹大卡、人物、文章列的小標下方同一個間距 */
+    margin-block: 0.75rem 0;
+    margin-inline: 0;
+    padding: 0;
+    padding-inline-start: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    /* 模組的捲動進場帶位移；這頁只准淡入與顏色轉場，整個拿掉 */
+    animation: none;
+    color: var(--id-ink-1);
+  }
+  .tl-events .tw-timeline-item {
+    /* 節點欄中線到行首的距離：年份欄＋欄距＋節點欄的一半 */
+    --tl-node-x: calc(var(--tl-year-col, 3.6em) + var(--tl-ev-gap) + 0.6em);
+    position: relative;
+    grid-template-columns: var(--tl-year-col, 3.6em) 1.2em minmax(0, 1fr);
+    column-gap: var(--tl-ev-gap);
+    row-gap: 0;
+    /* 模組預設 1.5rem；這頁一章最多八條，收緊一點 */
+    padding-block-end: 1rem;
+  }
+  .tl-events .tw-timeline-item:last-child {
+    padding-block-end: 0;
+  }
+  .tl-events .tw-timeline-year {
+    align-self: baseline;
+    padding-block-start: 0;
+    font-family: var(
+      --tl-font-num,
+      'IBM Plex Mono',
+      ui-monospace,
+      'SF Mono',
+      Menlo,
+      monospace
+    );
+    font-variant-numeric: tabular-nums;
+    /* 要跟 frontmatter 的 YEAR_FONT_EM 一致 */
+    font-size: 0.92em;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--id-ink-2);
+    text-align: end;
+  }
+  .tl-events .tw-timeline-content {
+    align-self: baseline;
+    min-width: 0;
+  }
+
+  /* 節點：臺灣青小圓點（--color-accent）沿用模組。
+     模組外圈用 box-shadow 疊一圈 --color-surface，深色模式下那是 --id-paper-2，
+     平放在紙上會多一圈底色；改成 outline 加間距，間距透出紙色。 */
+  .tl-events .tw-timeline-node {
+    position: static;
+    align-self: start;
+    box-shadow: none;
+    outline: 1px solid var(--id-line);
+    outline-offset: 3px;
+  }
+  /* 連接線：模組把線掛在 0.7em 高的節點上，height 的 100% 只是節點高，
+     說明文字一長，線就接不到下一個節點。改成以整列 <li> 為基準：
+     從本節點下緣再空一點，一路畫到這一列底部（下一個節點上緣前一點）。 */
+  .tl-events .tw-timeline-item:not(:last-child) .tw-timeline-node::before {
+    inset-inline: var(--tl-node-x) auto;
+    inset-block: 1.4em 0;
+    height: auto;
+    margin-inline-start: -1px;
+    transform: none;
+    background: var(--id-line);
+  }
+
+  .tl-events .tw-timeline-title {
+    font-family: var(--font-title);
+    font-weight: 700;
+    line-height: 1.5;
+    color: var(--id-ink-1);
+  }
+  .tl-events .tw-timeline-desc {
+    margin-block-start: 0.2em;
+    line-height: 1.6;
+    color: var(--id-ink-2);
+  }
+
+  /* 事件名連結：蓋掉全站 main a 的底邊線與 transition: all（global.css:404-423，
+     在 @layer base，這裡沒分層，直接贏）。
+     行內元素的上下 padding 不改排版、只放大點擊範圍，讓觸控區接近 44px。 */
+  .tl-event-link {
+    padding-block: 0.7rem;
+    border-block-end: 0;
+    font-weight: 700;
+    color: var(--id-ink-1);
+    text-decoration: none;
+    transition: none;
+  }
+  .tl-event-link:hover,
+  .tl-event-link:focus-visible {
+    color: var(--id-brand);
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+  }
+
+  /* ── slot：主幹文章、人物、文章列由模板排進來 ────────────────────────── */
+  .tl-chapter-body {
+    margin-block-start: var(--space-6);
+  }
+
+  /* ── 寬桌機：導言與關鍵時刻各半 ─────────────────────────────────────
+     1024 剛出現側欄時內容欄只有約 750px，5／12 的導言欄一行只剩十幾個中文字；
+     1024–1279 維持上下兩排（導言上限 38em），1280 起才並排，各佔一半
+     （1440 寬實測導言欄 515px，一行約 26 字；5／12 是 429px、約 22 字）。 */
+  @media (min-width: 1280px) {
+    .tl-chapter-lead {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: clamp(var(--space-6), 4vw, var(--space-8));
+    }
+    .tl-chapter-lead > :only-child {
+      grid-column: 1 / -1;
+    }
+  }
+
+  /* ── 手機 ─────────────────────────────────────────────────────────── */
+  @media (max-width: 719.98px) {
+    /* 大編號（clamp 下限 4rem）在上，年份、標題、慣稱在下；
+       譯文標題長，並排會把標題擠成很多行。 */
+    .tl-chapter-head {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 0.75rem;
+      align-items: start;
+    }
+
+    /* 年份欄超過 6em 的章：年份獨立一行，在事件名上方 */
+    .tl-events.tl-events--stack .tw-timeline-item {
+      --tl-node-x: 0.6em;
+      grid-template-columns: 1.2em minmax(0, 1fr);
+      row-gap: 0.15em;
+    }
+    .tl-events.tl-events--stack .tw-timeline-node {
+      grid-column: 1;
+      grid-row: 1;
+    }
+    .tl-events.tl-events--stack .tw-timeline-year {
+      grid-column: 2;
+      grid-row: 1;
+      text-align: start;
+    }
+    .tl-events.tl-events--stack .tw-timeline-content {
+      grid-column: 2;
+      grid-row: 2;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .tl-event-link {
+      transition: color 0.2s ease;
+    }
+  }
+</style>
