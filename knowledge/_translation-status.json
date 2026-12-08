@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-09T06:25:03+08:00",
-    "zhCommitHead": "3d3cbe2b7c",
+    "lastUpdated": "2026-12-09T06:29:05+08:00",
+    "zhCommitHead": "293a65dbf3",
     "totalZh": 1212,
     "activeLanguages": [
       "en",
@@ -100,9 +100,9 @@
       },
       "ru": {
         "total_zh": 1212,
-        "fresh": 1206,
+        "fresh": 1205,
         "stale": 3,
-        "metadata_stale": 3,
+        "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
       },
@@ -129075,18 +129075,20 @@
         "ru": {
           "path": "ru/People/lee-teng-hui.md",
           "translatedFrom": "People/李登輝.md",
-          "sourceCommitSha": "5b88d3fb",
+          "sourceCommitSha": "be13f04522",
           "sourceContentHash": "sha256:b7406ab07a0d09c2",
           "sourceBodyHash": "sha256:5c229e19645654a0",
-          "translatedAt": "2026-12-08T11:33:46+08:00",
+          "translatedAt": "2026-12-08T16:50:36+08:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 1,
-          "bytes": 27186,
+          "bytes": 27405,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+4 -0"
         },
         "de": {
           "path": "de/People/lee-teng-hui.md",
@@ -136276,12 +136278,12 @@
           "sourceCommitSha": "22286539e8",
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
-          "translatedAt": "2026-12-08T11:33:36+08:00",
+          "translatedAt": "2026-12-08T16:50:28+08:00",
           "translationLastCommit": "8a729845",
           "translationLastModified": "2026-12-08T15:56:47+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 14504,
+          "bytes": 14274,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -136385,8 +136387,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-08T16:50:36+08:00",
-          "translationLastCommit": "44e1b543",
-          "translationLastModified": "2026-12-08T16:44:21+08:00",
+          "translationLastCommit": "293a65db",
+          "translationLastModified": "2026-12-09T06:25:03+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 21980,
