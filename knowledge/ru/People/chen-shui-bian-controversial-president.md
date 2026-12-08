@@ -22,8 +22,12 @@ lastHumanReview: false
 readingTime: 18
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/people/chen-shui-bian-228-memorial-speech-2008.webp'
+imageCredit: 'davidreid / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_President_Chen_Shui-bian_(%E9%99%B3%E6%B0%B4%E6%89%81%E7%B8%BD%E7%B5%B1)_giving_a_speech_at_the_228_Memorial_in_Taipei.jpg'
 translatedFrom: 'People/陳水扁.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:f51e056dbe61a84c'
 sourceBodyHash: 'sha256:be5f4cfa04f53c22'
 translatedAt: '2026-09-22T08:09:31+08:00'

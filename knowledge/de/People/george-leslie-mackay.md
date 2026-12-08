@@ -19,9 +19,13 @@ lastVerified: 2026-03-31
 lastHumanReview: true
 readingTime: 8
 curation: incubating
+image: '/article-images/people/george-leslie-mackay-portrait.webp'
+imageCredit: '佚名 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E5%81%95%E7%89%A7%E5%B8%AB%E7%85%A7%E7%89%87.jpg'
 translatedFrom: 'People/馬偕.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:82108803d2637942'
+sourceCommitSha: '5b88d3fb'
+sourceContentHash: 'sha256:b7d6932f284b6cf0'
 sourceBodyHash: 'sha256:d3315bfee0561cb1'
 translatedAt: '2026-08-18T23:46:51+08:00'
 ---

@@ -12,8 +12,12 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 relatedDiary: ['2026-07-16-154753-compassionate-kirch']
+image: '/article-images/history/baxian-caves-changbin-2011.webp'
+imageCredit: 'Bernard Gagnon / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Bashian_Caves_01.jpg'
 translatedFrom: 'History/史前時代與原住民.md'
-sourceCommitSha: 'a1eb11f45'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:3b733793cef0fe14'
 sourceBodyHash: 'sha256:e6a1e14a24970623'
 translatedAt: '2026-08-03T21:46:28+08:00'

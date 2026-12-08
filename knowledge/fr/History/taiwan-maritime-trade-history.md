@@ -19,8 +19,12 @@ lastHumanReview: false
 difficulty: 'beginner'
 readingTime: 9
 curation: 'incubating'
+image: '/article-images/history/taijiang-dutch-port-de-vera.webp'
+imageCredit: 'Pedro de Vera / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Description_of_the_Dutch_port_on_Formosa_Island_(Taiwan),_drawing_1626.jpg'
 translatedFrom: 'History/台灣海洋貿易史.md'
-sourceCommitSha: '0fdd33305'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:3828ee010a982636'
 sourceBodyHash: 'sha256:1b234f51be7edbb9'
 translatedAt: '2026-10-15T18:51:45.486928+00:00'

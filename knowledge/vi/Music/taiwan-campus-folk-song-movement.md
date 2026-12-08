@@ -20,8 +20,12 @@ readingTime: 12
 featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
+image: '/article-images/music/tamkang-palace-style-classrooms-2025.webp'
+imageCredit: '阿道 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Tamkang_University_Chinese_Palace-style_Classrooms_04_20250804.jpg'
 translatedFrom: 'Music/台灣民歌運動.md'
-sourceCommitSha: 'b3d91b836c'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:f0f0fee4c84405d0'
 sourceBodyHash: 'sha256:61e39c0d29fd318e'
 translatedAt: '2026-12-05T05:01:34.855488+00:00'

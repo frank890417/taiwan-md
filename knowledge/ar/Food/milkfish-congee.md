@@ -20,6 +20,10 @@ lastVerified: 2026-07-02
 lastHumanReview: false
 readingTime: 7
 curation: 'incubating'
+image: '/article-images/food/taiwan-breakfast-tainan-milkfish-congee.webp'
+imageCredit: 'Sin-siōng / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8D%97%E9%A3%B2%E9%A3%9F_%E8%99%B1%E7%9B%AE%E9%AD%9A%E9%B9%B9%E7%B2%A5.jpg'
 translatedFrom: 'Food/虱目魚粥.md'
 sourceCommitSha: '03b3aaae8'
 sourceContentHash: 'sha256:7cca8a0f488ac56f'

@@ -19,11 +19,14 @@ author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
-image: ''
+image: '/article-images/history/formosans-dapper-1670.webp'
 curation: 'incubating'
 curationReason: 'unverified'
+imageCredit: 'Olfert Dapper / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Formosans.jpg'
 translatedFrom: 'History/福爾摩沙.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:7935e86b210536e5'
 sourceBodyHash: 'sha256:dd15e8c65b7a98f1'
 translatedAt: '2026-11-18T16:47:32.549902+00:00'

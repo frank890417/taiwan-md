@@ -23,8 +23,12 @@ featured: false
 lastVerified: 2026-04-01
 lastHumanReview: false
 curation: 'incubating'
+image: '/article-images/nature/formosan-landlocked-salmon-cijiawan-2018.webp'
+imageCredit: 'Kyo chen / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E6%B3%A2%E5%85%89%E5%BD%B1%E4%B8%AD%E7%9A%84%E6%AB%BB%E8%8A%B1%E9%89%A4%E5%90%BB%E9%AE%AD.jpg'
 translatedFrom: 'Nature/台灣島嶼博物學.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:371da55946bd0c24'
 sourceBodyHash: 'sha256:7e95d6d709cb27df'
 translatedAt: '2026-08-04T14:00:17+08:00'

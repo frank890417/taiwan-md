@@ -20,8 +20,12 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/people/lai-ho-public-order-police-law-incident-release.webp'
+imageCredit: '吳慶堂／旭周寫真館（賴和紀念館提供） / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%85%A7.jpg'
 translatedFrom: 'People/賴和.md'
-sourceCommitSha: '2556505034'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:3c703a9a3c1bb21e'
 sourceBodyHash: 'sha256:12da8a5e75f1d767'
 translatedAt: '2026-11-27T02:23:09.010333+00:00'

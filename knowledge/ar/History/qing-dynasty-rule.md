@@ -11,8 +11,12 @@ lastVerified: 2026-03-19
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
+imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'c0bd2a3557'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:69c6b6d1e07b3c07'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
 translatedAt: '2026-11-29T19:34:00.507323+00:00'

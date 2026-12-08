@@ -19,11 +19,14 @@ author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
-image: ''
+image: '/article-images/history/la-galissonniere-bombards-keelung-1887.webp'
 curation: 'incubating'
 curationReason: 'unverified'
+imageCredit: 'Charles-Lucien Huard / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:La_Galissonniere_at_Keelung.jpg'
 translatedFrom: 'History/清法戰爭.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:0d133f631d4db985'
 sourceBodyHash: 'sha256:f135e504997bf040'
 translatedAt: '2026-11-18T16:56:14.612158+00:00'

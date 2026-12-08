@@ -18,9 +18,13 @@ featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
 curation: incubating
+image: '/article-images/people/yamuliao-xingan-temple-neimen-2022.webp'
+imageCredit: 'Pbdragonwang / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%B4%A8%E6%AF%8D%E5%AF%AE%E8%88%88%E5%AE%89%E5%AE%AE_(cropped).jpg'
 translatedFrom: 'People/朱一貴.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:5087a025052f43f4'
+sourceCommitSha: '5b88d3fb'
+sourceContentHash: 'sha256:59a6177c37cf5305'
 sourceBodyHash: 'sha256:731cd7121531d2ac'
 translatedAt: '2026-08-12T16:35:12Z'
 ---

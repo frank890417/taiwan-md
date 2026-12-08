@@ -18,11 +18,14 @@ author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
-image: ''
+image: '/article-images/people/swinhoes-pheasant-male-daxueshan-2014.webp'
 curation: 'incubating'
 curationReason: 'unverified'
+imageCredit: 'Charles Lam / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Lophura_swinhoii,_male,_Daxueshan,_Taichung,_Taiwan_(12576730894).jpg'
 translatedFrom: 'People/史溫侯.md'
-sourceCommitSha: 'fce3f18534'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:38dbb4ed46592a20'
 sourceBodyHash: 'sha256:6175f72a885c5908'
 translatedAt: '2026-11-28T01:10:12.585748+00:00'

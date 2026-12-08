@@ -18,8 +18,12 @@ lastVerified: 2026-03-19
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp'
+imageCredit: '寺人孟子 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A5%E8%8C%B6%E8%A1%8C%E5%85%A7%E5%B1%95%E7%A4%BA%E7%9A%84%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1.jpg'
 translatedFrom: 'Art/日治時期文學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:ddd002a147d6d0f3'
 sourceBodyHash: 'sha256:e76df226350c4a5f'
 translatedAt: '2026-08-09T11:16:34+08:00'

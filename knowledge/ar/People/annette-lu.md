@@ -10,8 +10,12 @@ featured: false
 lastVerified: 2026-03-22
 lastHumanReview: false
 curation: 'incubating'
+image: '/article-images/people/annette-lu-maritime-forum-legislative-yuan-2013.webp'
+imageCredit: '美國之音 張永泰 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%89%8D%E5%89%AF%E7%B8%BD%E7%B5%B1%E5%91%82%E7%A7%80%E8%93%AE.jpg'
 translatedFrom: 'People/呂秀蓮.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:4f2e975be9df55bf'
 sourceBodyHash: 'sha256:e2af78942d7ac0ac'
 translatedAt: '2026-08-04T17:42:37+08:00'

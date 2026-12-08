@@ -14,15 +14,18 @@ tags:
   - 'Liu Yung-fu'
   - 'Tang Ching-sung'
   - 'Chiu Feng-chia'
-image: ''
+image: '/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp'
 featured: true
 author: Taiwan.md
 lastVerified: 2026-04-12
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+imageCredit: '林高志 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_Formosa_in_National_Taiwan_Museum_20180123.jpg'
 translatedFrom: 'History/乙未之役.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:fc7bac7e7a555233'
 sourceBodyHash: 'sha256:6abb82a8cf5a2a95'
 translatedAt: '2026-05-01T01:46:13+08:00'

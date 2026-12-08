@@ -21,8 +21,12 @@ lastHumanReview: false
 readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/history/white-terror-judgment-document-1953.webp'
+imageCredit: '中華民國政府 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Archived_document_judgement_white_terror_Taiwan_1953.jpg'
 translatedFrom: 'History/台灣白色恐怖.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:1c4df7a1034d9237'
 sourceBodyHash: 'sha256:decacb8f3924c150'
 translatedAt: '2026-11-18T16:00:35.014304+00:00'

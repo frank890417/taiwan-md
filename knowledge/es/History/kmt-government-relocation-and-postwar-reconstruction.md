@@ -20,8 +20,12 @@ readingTime: 18
 featured: true
 lastVerified: 2026-05-16
 lastHumanReview: true
+image: '/article-images/history/land-reform-acts-display-2021.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Land_for_tilling_20210313.jpg'
 translatedFrom: History/國民政府遷台與戰後重建.md
-sourceCommitSha: '9c5ad569'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:a28bcadbb01460c5'
 sourceBodyHash: 'sha256:fdd1a6127fff34df'
 translatedAt: '2026-05-17T05:33:00Z'

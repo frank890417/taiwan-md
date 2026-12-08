@@ -21,8 +21,12 @@ lastVerified: 2026-03-31
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/people/tu-tsung-ming-chiang-wei-shui-medical-students.webp'
+imageCredit: '佚名（文化部國家文化記憶庫） / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%94%A3%E6%B8%AD%E6%B0%B4%E8%88%87%E6%9D%9C%E8%81%B0%E6%98%8E%E7%AD%89%E4%BA%BA.jpg'
 translatedFrom: 'People/杜聰明.md'
-sourceCommitSha: '00dc1f6e04'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:cda33c38cf5ae9bc'
 sourceBodyHash: 'sha256:f0f1f0e7889b7e24'
 translatedAt: '2026-11-25T05:59:44.701274+00:00'
