@@ -1,6 +1,6 @@
 ---
-title: 'Iron Ox Wu Chia-wei: "Jie-ge, Don''t" Viral for 13 Years, the Actor Who Played Jie-ge Went from Declining to Accepting Calmly'
-description: 'In 2013, Wu Chia-wei, who worked in publishing, told the camera, "I''m the one who played Jie-ge." He played the perpetrator in a gender equality education film by the National Academy for Educational Research; the line "Jie-ge, don''t" from the film went viral for 13 years. He declined all invitations to reprise Jie-ge and once regretted it, but later said he would "calmly accept that he is Jie-ge," taking commercial gigs and performing in a meme musical. The film''s original message was: boys can be sexually assaulted too.'
+title: 'Iron Ox Wu Chia-wei: "Jie-ge, Don''t" Viral for 13 Years; the Actor Who Played Jie-ge Goes from Declining to Accepting the Role'
+description: 'In July 2013, Wu Chia-wei, who was working in the publishing industry, told the camera, "Jie-ge was played by me." He portrayed the perpetrator in the National Academy for Educational Research''s gender-equality educational film "If I Had Known Earlier: Boys Can Be Sexually Assaulted Too," and the line "Jie-ge, don''t" went viral for 13 years. He declined all invitations to reprise the role of Jie-ge, once regretted it, but later said he wanted to "calmly accept that I am Jie-ge," taking on game advertisements and appearing in a meme musical; in 2023 he said he still couldn''t figure out how to explain to his son that this was a role his dad had played. The film''s original purpose was to teach students that boys can also be sexually assaulted.'
 date: 2026-08-19
 category: 'People'
 tags:
@@ -10,8 +10,8 @@ tags:
     'Jie-ge',
     "Jie-ge, Don't",
     "Jie-ge, Don't",
-    'If Only I Knew Boys Could Be Sexually Assaulted Too',
-    'WanGAME',
+    'If I Had Known Earlier: Boys Can Be Sexually Assaulted Too',
+    'Wan Game',
     'YouTuber',
     'Meme',
     'Gender Equality Education',
@@ -42,10 +42,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/鐵牛杰哥.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4412b8d6bf'
 sourceContentHash: 'sha256:015dd447dc8ae669'
 sourceBodyHash: 'sha256:9ab8023205bdc033'
-translatedAt: '2026-11-06T16:18:33.598275+00:00'
+translatedAt: '2026-12-08T17:10:00.375734+00:00'
 ---
 
 In July 2013, Wu Chia-wei spoke to ETtoday's camera about a character he had played: "Everyone, Jie-ge was played by me; I'm not that bad in real life..."[^1]

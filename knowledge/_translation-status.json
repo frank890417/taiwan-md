@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-09T02:16:30+08:00",
-    "zhCommitHead": "1e0f141741",
+    "lastUpdated": "2026-12-09T02:45:00+08:00",
+    "zhCommitHead": "770837bd93",
     "totalZh": 1212,
     "activeLanguages": [
       "en",
@@ -108,9 +108,9 @@
       },
       "de": {
         "total_zh": 1212,
-        "fresh": 1149,
+        "fresh": 1150,
         "stale": 26,
-        "metadata_stale": 37,
+        "metadata_stale": 36,
         "missing": 0,
         "orphan": 0
       }
@@ -110231,8 +110231,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-08T16:50:36+08:00",
-          "translationLastCommit": "fa63a8bb",
-          "translationLastModified": "2026-12-08T14:51:26+08:00",
+          "translationLastCommit": "770837bd",
+          "translationLastModified": "2026-12-09T02:16:30+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 35496,
@@ -154197,20 +154197,18 @@
         "de": {
           "path": "de/People/tieniu-jie-ge.md",
           "translatedFrom": "People/鐵牛杰哥.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "4412b8d6bf",
           "sourceContentHash": "sha256:015dd447dc8ae669",
           "sourceBodyHash": "sha256:9ab8023205bdc033",
-          "translatedAt": "2026-11-05T03:48:22.887544+00:00",
+          "translatedAt": "2026-12-08T18:17:37.800789+00:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
           "footnoteDefs": 44,
-          "bytes": 51085,
+          "bytes": 51488,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
