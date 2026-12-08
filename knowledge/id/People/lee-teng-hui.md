@@ -1,6 +1,6 @@
 ---
 title: 'Lee Teng-hui'
-description: 'Dari sarjana ekonomi pertanian menjadi pemimpin demokrat pertama di dunia Tionghoa, kehidupan penuh kontras'
+description: 'Dari sarjana ekonomi pertanian ke pemimpin demokratis pertama di dunia Tionghoa: kehidupan penuh kontras'
 date: 2026-03-22
 category: 'People'
 tags: ['Tokoh', 'Politik', 'Demokratisasi', 'Presiden']
@@ -16,160 +16,158 @@ translatedFrom: 'People/李登輝.md'
 sourceCommitSha: 'be13f04522'
 sourceContentHash: 'sha256:b7406ab07a0d09c2'
 sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-07T12:53:21+08:00'
+translatedAt: '2026-12-08T11:33:39+08:00'
 ---
 
-> **Ringkasan 30 detik:** Seorang dokter ekonomi pertanian yang lahir di era kolonial Jepang, dibesarkan berbahasa Jepang,
-> akhirnya menjadi pemimpin demokrat pertama di dunia Tionghoa. Ia memakan waktu 12 tahun mengubah Taiwan dari rezim otoriter
-> menuju demokrasi secara damai, namun bayarannya memicu krisis rudal Selat Taiwan dan dijuluki "Bapak Politik Uang Hitam".
+> **Ringkasan 30 detik:** Seorang doktor ekonomi pertanian yang lahir di era kolonial Jepang, dibesarkan berbahasa Jepang, akhirnya menjadi pemimpin demokratis pertama di dunia Tionghoa. Ia memakan waktu 12 tahun mengubah Taiwan dari rezim otoriter ke demokrasi secara damai, namun bayarannya memicu krisis rudal Selat Taiwan dan dijuluki "ayah angkat politik hitam-uang".
 
 ## Dari Iwasato Masao ke Lee Teng-hui
 
-9 Juni 1995 sore, Pidato Cendekiawan Olin di Universitas Cornell AS. Seorang pria berusia 72 tahun berpidato dalam bahasa Inggris, bertajuk "Keinginan Rakyat, Selalu di Hatiku". Penonton penuh sesama akademisi dan politisi AS, CNN siaran langsung, dunia menonton.
+9 Juni 1995 sore, kuliah tamu Catedra Olin di Universitas Cornell, AS. Seorang pria berusia 72 tahun berpidato dalam bahasa Inggris, bertajuk "Keinginan Rakyat, Selalu di Hatiku". Penonton penuh para pakar politik dan akademisi AS, CNN siaran langsung, dunia menonton.
 
-Namun jarang yang tahu, bahasa ibunya sebenarnya adalah Jepang. Nama kelahirannya adalah **Iwasato Masao** (岩里政男), 1923, anak petani di Taiwan masa kolonial Jepang. Dari kecil berbahasa Jepang, mendapat pendidikan Jepang, bahkan mendapat beasiswa Universitas Kekaisaran Kyoto——pada era itu, hal ini hampir mustahil bagi orang Taiwan.
+Namun jarang yang tahu, bahasa ibunya sebenarnya adalah Jepang. Nama kelahirannya adalah **Iwasato Masao** (岩里政男), anak petani Taiwan pada 1923 di era kolonial Jepang. Dari kecil berbahasa Jepang, mendapat pendidikan Jepang, bahkan mendapat beasiswa Universitas Kekaisaran Kyoto — pada era itu, hal ini hampir mustahil bagi orang Taiwan.
 
 > **💡 Tahukah Anda**
-> Lee Teng-hui adalah salah satu orang Taiwan _bensheng_ (本省籍) yang sangat sedikit mendapat beasiswa Universitas Kekaisaran Jepang. Ia memilih ekonomi pertanian karena melihat ketidakadilan sosial di mana tenaga kerja petani tidak sebanding dengan hasil panen.
+> Lee Teng-hui adalah salah satu orang Taiwan _bensheng_ (本省籍) yang sangat sedikit mendapat beasiswa Universitas Kekaisaran Jepang. Ia memilih ekonomi pertanian karena melihat ketidakadilan sosial di mana buruh tani bekerja keras tapi hasil panen tidak sebanding.
 
-Namun perang mengubah segalanya. 1945 Jepang kalah, Taiwan "kembali ke pangkuan negara", Iwasato Masao terpaksa meninggalkan Universitas Kekaisaran Kyoto, kembali ke Taiwan yang berbahasa Mandarin. Mulai saat itu, ia menjadi Lee Teng-hui.
+Namun perang mengubah segalanya. 1945, Jepang kalah, Taiwan "kembali ke pangkuan negara" (光復), Iwasato Masao terpaksa meninggalkan Universitas Kekaisaran Kyoto, kembali ke Taiwan yang berbahasa Mandarin. Mulai saat itulah, ia menjadi Lee Teng-hui.
 
 Rasa terbelahnya identitas ini, akan menemaninya seumur hidup.
 
 ## Ambisi Politik Seorang Sarjana
 
-1968, Lee Teng-hui pulang negeri setelah meraih gelar doktor ekonomi pertanian dari Universitas Cornell AS, tak ada yang menyangka sarjana ini akan mengubah sejarah Taiwan. Ia jujur kembali bekerja di JCRR (農復會), meneliti kebijakan pertanian Taiwan, menerbitkan makalah, menjadi teknokrat standar.
+1968, Lee Teng-hui pulang ke Taiwan setelah meraih gelar doktor ekonomi pertanian dari Universitas Cornell, tak ada yang menyangka sarjana ini akan mengubah sejarah Taiwan. Ia dengan tulus kembali bekerja di JCRR (農復會), meneliti kebijakan pertanian Taiwan, menerbitkan makalah, menjalani karir teknokrat standar.
 
 Titik baliknya pada 1972.
 
-**Tahun itu, Chiang Ching-kuo menjabat Premier, mengincar pakar pertanian berusia 49 tahun ini.** Lee Teng-hui dipekerjakan sebagai Menteri Tanpa Portfolio, menjadi anggota kabinet termuda era Chiang Ching-kuo. Mulai saat itu, Lee Teng-hui mengakhiri karir sarjana, melangkah ke jalan politik tanpa titik kembali.
+**Tahun itu, Chiang Ching-kuo (蔣經國) menjabat Premier, dan mengincar pakar pertanian berusia 49 tahun ini.** Lee Teng-hui diangkat jadi Menteri Tanpa Portefeuille, jadi anggota kabinet termuda era Chiang Ching-kuo. Mulai saat itu, Lee Teng-hui mengakhiri karir sarjana, melangkah ke jalan politik yang tak ada kembali.
 
-Tapi ini bukan kebetulan. Chiang Ching-kuo saat itu mendorong kebijakan "pelokalan" (本土化), butuh elit _bensheng_ berkapabilitas dan berpendidikan untuk menyeimbangkan struktur kekuasaan yang didominasi _waishengren_ (外省人). Gelar doktor Cornell Lee Teng-hui, kemampuan bahasa Inggris lancar, dan latar belakang keahlian pertanian, sepenuhnya memenuhi kebutuhan Chiang Ching-kuo.
+Tapi ini bukan kebetulan. Chiang Ching-kuo saat itu mendorong kebijakan "pelokalan" (本土化), butuh elit _bensheng_ berkapabilitas dan berpendidikan untuk menyeimbangkan struktur kekuasaan yang didominasi _waishengren_ (外省人). Gelar doktor Cornell Lee Teng-hui, lancar bahasa Inggris, dan latar belakang keahlian pertanian, sepenuhnya memenuhi kebutuhan Chiang Ching-kuo.
 
 > **📝 Catatan Kurator**
-> Pilihan ini menulis ulang sejarah Taiwan. Andai Chiang Ching-kuo tahun itu tidak mengangkat Lee Teng-hui, proses demokratisasi Taiwan mungkin benar-benar berbeda.
+> Pilihan ini menulis ulang sejarah Taiwan. Andai Chiang Ching-kuo tak mengangkat Lee Teng-hui tahun itu, proses demokratisasi Taiwan mungkin benar-benar berbeda.
 
-Selama sepuluh tahun ke depan, Lee Teng-hui naik pangkat dari Menteri Tanpa Portfolio: Walikota Taipei (1978-1981), Gubernur Provinsi Taiwan (1981-1984), Wakil Presiden (1984-1988). Setiap jabatan adalah latihan politik, juga medan pertarungan kekuasaan.
+Sepuluh tahun berikutnya, Lee Teng-hui naik pangkat bertahap: Walikota Taipei (1978-1981), Gubernur Provinsi Taiwan (1981-1984), Wakil Presiden (1984-1988). Setiap jabatan adalah latihan politik, sekaligus medan perang perebutan kekuasaan.
 
 13 Januari 1988, Chiang Ching-kuo meninggal dunia. Menurut konstitusi, Wakil Presiden Lee Teng-hui menggantikan jabatan Presiden.
 
-Saat itu, banyak yang mengira ia hanya boneka sementara. Lagipula, ia orang _bensheng_, di dalam sistem KMT yang dikendalikan _waishengren_, bisa maju sejauh mana?
+Saat itu, banyak orang mengira ia cuma Presiden peralihan boneka. Lagipula, ia orang _bensheng_, di dalam sistem KMT yang dikendalikan _waishengren_, bisa maju sejauh mana?
 
-Mereka semua salah tebak.
+Mereka semua salah sangka.
 
 ## Pemenang Permainan Kekuasaan
 
-Lee Teng-hui baru menjabat Presiden, segera menghadapi tantangan kekuasaan internal KMT. Dipimpin Soong Mei-ling (蔣宋美齡), ayah Lien Chan (連勝文) yaitu Lien Chan (連戰), dan berbagai pemimpin militer-politik, tidak percaya "anak Taiwan" (台灣囝仔) ini bisa menguasai keseluruhan.
+Pasca menjabat Presiden, Lee Teng-hui langsung menghadapi tantangan kekuasaan internal KMT. Para veteran parti berkepala Soong Mei-ling (蔣宋美齡), Lien Chan (連戰) ayah Lien Sheng-wen (連勝文), dan berbagai jenderal-politisi, tak percaya "anak Taiwan" (台灣囝仔) ini bisa menguasai situasi.
 
-Maka terjadilah pertarungan "Aliran Utama vs Non-Aliran Utama" (主流 vs 非主流) yang terkenal.
+Muncullah pertarungan "Aliran Utama vs Non-Aliran Utama" (主流 vs 非主流) yang terkenal.
 
-Lee Teng-hui menunjukkan keahlian politik menakjubkan. Sisi satu menenangkan kader senior partai, sisi lain menggaet aliran lokal dan konglomerat; sisi satu mendorong reformasi demokrasi, sisi lain mengukuhkan kekuasaan pribadi. 1991, Soong Mei-ling pergi ke AS dengan hati hampa, menetap di Long Island New York, tidak pernah kembali lagi.
+Lee Teng-hui menunjukkan keahlian politik menakjubkan. Sambil menenangkan veteran parti, ia menggaet faksi daerah dan konglomerat; sambil mendorong reformasi demokrasi, ia mengukuhkan kekuasaan pribadi. 1991, Soong Mei-ling pergi ke AS dengan hati hampa, menetap di Long Island New York, tak pernah kembali lagi.
 
-**Harga pertarungan kekuasaan adalah meluapnya politik uang hitam.**
+**Harga perebutan kekuasaan itu adalah meledak-politiknya uang hitam (hitam-uang / 黑金政治).**
 
-Untuk melawan non-aliran utama internal partai, Lee Teng-hui massal mencalonkan orang-orang berlatar konglomerat bahkan bermuatan mafia. Orang-orang ini tak punya ideologi politik, hanya tahu mengejar keuntungan pribadi lewat saluran keakraban tradisional. Maka "politik uang hitam" (黑金政治) pada 1990-an berkembang pesat, Lee Teng-hui juga dikritik sebagai "Bapak Politik Uang Hitam" (黑金教父).
+Untuk melawan faksi non-aliran utama di dalam parti, Lee Teng-hui masif mengusung calon berlatarkan konglomerat bahkan bermuatan prasejarah gelap. Orang-orang ini tak punya ideologi politik, hanya tahu mengejar keuntungan pribadi lewat jalur _guanxi_ tradisional. Akibatnya "politik hitam-uang" di era 1990-an berkembang pesat, Lee Teng-hui pun dicela jadi "Ayah Angkat Politik Hitam-Uang" (黑金教父).
 
-Tapi inilah realitas politik: untuk mendorong demokrasi, harus dulu menguasai kekuasaan. Dan untuk menguasai kekuasaan, harus berkompromi dengan realitas.
+Tapi inilah realitas politik: untuk mendorong demokrasi, mesti dulu pegang kekuasaan. Dan untuk pegang kekuasaan, mesti berkompromi dengan realita.
 
 > **⚠️ Pandangan Kontroversial**
-> Soal Lee Teng-hui "Bapak Demokrasi" (民主先生) atau "Bapak Politik Uang Hitam", hingga kini masih beragam pandangan. Pendukung berpendapat ia pada ruang-waktu khusus membuat pilihan yang perlu; pengkritik berpendapat ia membuka pintu politisasi uang di Taiwan.
+> Soal Lee Teng-hui "Bapak Demokrasi" atau "Ayah Angkat Politik Hitam-Uang", hingga kini masih pro-kontra. Pendukung berpendapat ia membuat pilihan yang perlu pada ruang-waktu tertentu; kritikus menilai ia membuka pintu politisasi uang di Taiwan.
 
 ## Revolusi Tenang: Enam Kali Amandemen Konstitusi
 
 Kontribusi sejarah Lee Teng-hui yang sesungguhnya, adalah menyelesaikan transformasi demokrasi Taiwan lewat enam kali amandemen konstitusi.
 
-**15 Juli 1987, pencabutan Hukum Darurat.** Hukum darurat yang berlaku 38 tahun 56 hari, akhirnya masuk sejarah. Larangan media, larangan partai dicabut, masyarakat Taiwan kembali menarik napas bebas.
+**15 Juli 1987, pencabutan Hukum Darurat (戒嚴).** Hukum darurat yang berjalan 38 tahun 56 hari, akhirnya jadi sejarah. Larangan terbitan surat kabar, larangan pembentukan partai, dicabut; masyarakat Taiwan kembali bernapas udara kebebasan.
 
 Tapi tantangan nyata adalah reformasi sistem.
 
-Masalah terbesar adalah "Parlemen Abadi" (萬年國會)——para anggota legislatif pusat (中央民代) terpilih 1947 di daratan, sudah menjabat 40 tahun lebih, yet masih "mewakili" daerah pemilihan yang sudah tidak ada. Ini penghalang terbesar demokratisasi.
+Masalah terbesar: "Parlemen Abadi" (萬年國會) — para anggota legislatif pusat (中央民代) terpilih 1947 di daratan, sudah menjabat 40-an tahun, tapi masih "mewakili" daerah pemilihan yang sudah tak ada. Ini rintangan terbesar demokratisasi.
 
-1991, Lee Teng-hui mendorong amandemen pertama, memaksa para senior legislatif pusat ini "pensiun dengan hormat". Anggota legislatif pusat periode pertama total pensiun, "Parlemen Abadi" jadi sejarah.
+1991, Lee Teng-hui mendorong amandemen pertama, memaksa para senior legislatif pusat "pensiun dengan hormat" (榮退). Angkatan pertama legislatif pusat total mundur, "Parlemen Abadi" jadi sejarah.
 
 Lalu rangkaian pembangunan sistem kembali:
 
-- **1992**: Amandemen kedua, menetapkan pemilihan umum Gubernur/Walikota
+- **1992**: Amandemen kedua, menetapkan pemilihan umum Gubernur Provinsi dan Walikota Kota Madya
 - **1994**: Amandemen ketiga, menetapkan pemilihan umum Presiden langsung
-- **1997**: Amandemen keempat, "bekukan provinsi" (凍省), menyesuaikan kewenangan pusat-daerah, dan memendekkan masa jabatan Presiden dari enam tahun jadi empat tahun[^term]
-- **1999–2000**: Amandemen kelima dan keenam, menghapus Majelis Rakyat Nasional (amandemen kelima sempat memperpanjang masa jabatan anggota Majelis Rakyat, kemudian dinyatakan inkonstitusional oleh Mahkamah Konstitusi Putusan Nomor 499)
+- **1997**: Amandemen keempat, "bekukan provinsi" (凍省), atur ulang kewenangan pusat-daerah, dan singkat masa jabatan Presiden dari enam jadi empat tahun[^term]
+- **1999–2000**: Amandemen kelima dan keenam, hapus Majelis Rakyat Nasional (國民大會) (amandemen kelima sempat memperpanjang masa jabatan anggota Majelis Rakyat, lalu dinyatakan melanggar konstitusi oleh Mahkamah Konstitusi Putusan Nomor 499)
 
-Setiap amandemen adalah hasil pertarungan politik. Lee Teng-hui harus di internal KMT, dengan DPP, dan tekanan masyarakat mencari titik keseimbangan.
+Setiap amandemen adalah hasil perebutan politik. Lee Teng-hui harus cari titik keseimbangan di antara internal KMT, dengan DPP, dan tekanan berbagai lapisan masyarakat.
 
 > **📊 Sumber Data**
-> Berdasarkan data Mahkamah Konstitusi, konstitusi Taiwan masa jabatan Lee Teng-hui total 6 kali amandemen, rata-rata 2 tahun sekali amandemen, menunjukkan kepadatan proyek konstitusional masa transisi.
+> Berdasarkan data Mahkamah Konstitusi, konstitusi Taiwan di masa jabatan Lee Teng-hui total diamandemen 6 kali, rata-rata setiap 2 tahun sekali, menunjukkan kepadatan proyek konstitusional masa transisi.
 
-**23 Maret 1996, Taiwan menggelar pemilihan umum Presiden langsung pertama.** Lee Teng-hui terpilih dengan suara 54%, menjadi presiden terpilih langsung pertama di dunia Tionghoa.
+**23 Maret 1996, Taiwan gelar pemilihan umum Presiden langsung pertama.** Lee Teng-hui menang 54% suara, jadi Presiden terpilih rakyat pertama di dunia Tionghoa.
 
 Latar belakang pemilu ini adalah krisis rudal Selat Taiwan 1995-1996.
 
-## Efek Kupu-kupu Pidato Cornell
+## Efek Kupu-Kupu Pidato Cornell
 
 Kembali ke pidato Cornell 1995 itu.
 
-Lee Teng-hui dalam pidato pertama kali mengemukakan konsep "Republik Tiongkok di Taiwan" (中華民國在台灣), menyentuh garis merah Beijing. Tiongkok segera gelar serangkaian latihan militer, dari Juli 1995 berlanjut hingga Maret 1996, menembakkan rudal ke perairan dekat Taiwan, bermaksud mempengaruhi pemilu Presiden.
+Lee Teng-hui dalam pidato pertama kali mengemukakan konsep "Republik Tiongkok di Taiwan" (中華民國在台灣), menyentuh garis merah Beijing. Tiongkok (RRT) segera gelar serangkaian latihan militer, dari Juli 1995 berlanjut hingga Maret 1996, menembak rudal ke perairan dekat Taiwan, bermaksud memengaruhi pemilu Presiden.
 
-**Puncak krisis adalah latihan militer putaran kedua 8-15 Maret 1996.** Tiongkok di perairan dekat Taiwan gelar "Latihan Siap Tempur Gabungan" (聯合戰備演習), mensimulasikan operasi serbu Taiwan. AS segera mengirim dua grup tempur aircraft carrier menembus Selat Taiwan, krisis perang Selat Taiwan yang satu sentuhan langsung meledak baru mereda.
+**Puncak krisis: latihan militer tahap kedua 8-15 Maret 1996.** Tiongkok gelar "Latihan Siap Tempur Gabungan" (聯合戰備演習) di perairan dekat Taiwan, simulasi invasi. AS segera kirim dua grup tempur aircraft carrier melintasi Selat Taiwan, krisis perang yang mengancam baru mereda.
 
-Tapi ironisnya, krisis rudal justru mengukuhkan demokrasi Taiwan. Menghadapi ancaman luar, masyarakat Taiwan lebih solid, reputasi Lee Teng-hui mencapai puncak. 23 Maret pemilu Presiden, ia dengan selisih besar mengalahkan lawan, meraih 5,84 juta suara kemenangan sejarah.
+Tapi ironisnya, krisis rudal justru mengukuhkan demokrasi Taiwan. Menghadapi ancaman luar, orang Taiwan makin solid, popularitas Lee Teng-hui puncak. 23 Maret pemilu Presiden, ia menang tipis lawan dengan suara 5,84 juta, kemenangan sejarah.
 
-**Satu pidato, memicu krisis rudal, tak disengaja justru mengukuhkan demokrasi.** Inilah kompleksitas hubungan Selat Taiwan: konfrontasi dan rekonsiliasi, ancaman dan peluang, sering hanya berjarak sehelai rambut.
+**Satu pidato, memicu krisis rudal, tapi tak terduga justru mengukuhkan demokrasi.** Inilah kompleksitas hubungan lintas selat: konfrontasi dan rekonsiliasi, ancaman dan peluang, sering cuma separated by a thin line.
 
 > **📝 Catatan Kurator**
-> Pidato Cornell 1995 dianggap banyak sarjana sebagai garis pemisah hubungan Selat Taiwan. Sejak itu, hubungan kedua pantai dari "Satu Tiongkok, Masing-masing Ekspresi" (一個中國，各自表述), menuju perselisihan kedaulatan lebih kompleks.
+> Pidato Cornell 1995 dipandang banyak sarjana sebagai garis pemisah hubungan lintas selat. Sejak itu, hubungan kedua pantai dari "Satu Tiongkok, Masing-masing Ekspresi" (一個中國，各自表述), bergerak ke kontroversi kedaulatan lebih kompleks.
 
 ## Teori Dua Negara dan Warisan Politik
 
-Juli 1999, Lee Teng-hui saat wawancara _Deutsche Welle_, memposisikan hubungan kedua pantai sebagai "hubungan negara dengan negara yang khusus" (特殊的國與國關係), inilah "Teori Dua Negara" (兩國論) yang terkenal.
+Juli 1999, Lee Teng-hui saat wawancara Deutsche Welle, mendefinisikan hubungan lintas selat sebagai "hubungan negara dengan negara yang khusus" (特殊的國與國關係), inilah "Teori Dua Negara" (兩國論) yang terkenal.
 
-Ekspresi ini kembali memicu gelombang besar. Beijing keras mengecam Lee Teng-hui "pembelah kemerdekaan Taiwan" (台獨分子), hubungan kedua pantai cepat memburuk. Bahkan internal partai ada yang menilai Lee Teng-hui "terlalu radikal".
+Ungkapan ini lagi memicu gelombang. Beijing keras menuduh Lee Teng-hui "pembelah Taiwan" (台獨分子), hubungan lintas selat cepat memburuk. Bahkan internal parti ada yang menilai Lee Teng-hui "terlalu radikal".
 
-Tapi dari sudut pandang Lee Teng-hui, ini jujur menggambarkan realitas. Kedua pantai Selat Taiwan memang dikendalikan dua pemerintah berbeda, tidak saling tunduk (互不隸屬), kalau bukan "hubungan negara dengan negara" itu apa?
+Tapi dari sudut pandang Lee Teng-hui, ini cuma deskripsi realita apa adanya. Kedua sisi Selat Taiwan memang dikendalikan dua pemerintah berbeda, tidak saling tunduk (互不隸屬), kalau bukan "hubungan negara dengan negara" itu apa?
 
-**Maret 2000, Lee Teng-hui di pemilu Presiden mendukung Lien Chan, tapi KMT kalah dari Chen Shui-bian.** 12 tahun penguasaan berakhir.
+**Maret 2000, Lee Teng-hui di pemilu Presiden mendukung Lien Chan, tapi KMT kalah dari Chen Shui-bian (陳水扁).** 12 tahun kepemerintahan berakhir.
 
-20 Mei tahun itu, Lee Teng-hui di Istana Presiden menggelar upacara serah jabatan, menyerahkan segel kepresidenan kepada Chen Shui-bian. Saat itu, Taiwan menyelesaikan pergantian kekuasaan partai demokrat pertama di dunia Tionghoa.
+20 Mei 2000 tahun itu, Lee Teng-hui di Istana Presiden gelar upacara serah jabatan, menyerahkan segel kepresidenan ke Chen Shui-bian. Saat itulah, Taiwan menyelesaikan pergantian kekuasaan partai demokratis pertama di dunia Tionghoa.
 
 ## Penilaian Sejarah yang Kontradiktif
 
-Lee Teng-hui meninggal dunia, penilaian soal belah dua ekstrem:
+Usai Lee Teng-hui meninggal, penilaian soal belah dua:
 
-**Di mata pendukung**: Bapak Demokrasi (民主先生)、Bapak Demokrasi Taiwan (台灣民主之父)、Pelopor Revolusi Tenang (寧靜革命的推手). Sekretaris Negara AS Pompeo menyebutnya "Arsitek transformasi Taiwan jadi mercusuar demokrasi", Gedung Putih memuji "menepati batas masa jabatan mundur, teladan tata kelola demokrasi dunia".
+**Di mata pendukung**: Bapak Demokrasi, Ayah Demokrasi Taiwan, pelopor Revolusi Tenang. Menlu AS Pompeo sebut ia "arsitek Taiwan jadi mercusuar demokrasi", Gedung Putih puji ia "mundur patut batas jabatan, teladan tata kelola demokrasi dunia".
 
-**Di mata pengkritik**: Bapak Politik Uang Hitam (黑金教父)、Pembelah Kemerdekaan Taiwan (台獨分子)、Pemicu pecahnya KMT (國民黨分裂的始作俑者). Hung Hsiu-chu (洪秀柱) menilai ia "dari demokrasi masuk politik uang hitam", media resmi Tiongkok menyebutnya "dosa bangsa" (民族罪人).
+**Di mata kritikus**: Ayah Angkat Politik Hitam-Uang, pembelah Taiwan, pelopor pecahnya KMT. Hung Hsiu-chu (洪秀柱) kritik ia "dari demokrasi masuk politik hitam-uang", media resmi Tiongkok sebut ia "pendosa bangsa".
 
-Tapi penilaian paling adil mungkin dari Tsai Ing-wen (蔡英文): "Tanpa Lee Teng-hui, tak ada demokrasi Taiwan hari ini."
+Tapi penilaian paling masuk akal mungkin dari Tsai Ing-wen (蔡英文): "Tanpa Lee Teng-hui, tak ada demokrasi Taiwan hari ini."
 
-**Penilaian ini menyingkap inti masalah sejarah: keadilan transisi vs realitas politik, idealisme vs pragmatisme.** Lee Teng-hui memilih yang kedua, bayarannya menanggung semua kontroversi, tapi hasilnya adalah sistem demokrasi Taiwan.
+**Penilaian ini menyingkap inti masalah sejarah: keadilan transisi vs realita politik, idealisme vs pragmatisme.** Lee Teng-hui pilih yang kedua, bayarnya menanggung semua kontroversi, tapi hasilnya sistem demokrasi Taiwan.
 
-> **✦** "Lahir jadi orang Jepang, tapi bukan orang Jepang asli; perang berakhir jadi orang Tiongkok, tapi bukan orang Tiongkok asli. Inilah kesedihan orang Taiwan, berjuang di antara pengakuan identitas."
+> **✦** "Lahir jadi orang Jepang, tapi bukan orang Jepang asli; lepas perang jadi orang Tiongkok, tapi bukan orang Tiongkok asli. Inilah kesedihan orang Taiwan, berjuang di antara identitas."
 >
-> ——Anggota Legislatif Lin Chang-tso (林昶佐) menilai Lee Teng-hui
+> — Anggota Legislatif Lin Chang-tso (林昶佐) menilai Lee Teng-hui
 
 ## Harga dan Makna Demokrasi
 
-Hidup Lee Teng-hui, adalah cerminan sejarah modern Taiwan: dari kolonial ke "kembali ke pangkuan negara", dari hukum darurat ke kebebasan, dari otoriter ke demokrasi. Ia baik saksi sejarah, lebih pencipta sejarah.
+Hidup Lee Teng-hui, adalah cermin sejarah modern Taiwan: dari kolonial ke "pemulihan", dari hukum darurat ke kebebasan, dari otoriter ke demokrasi. Ia sekaligus saksi sejarah, dan pencipta sejarah.
 
-Prestasinya tak bisa disangkal: tanpa pergantian darah, menyelesaikan transformasi rezim otoriter ke politik demokrasi, mendirikan demokrasi stabil pertama di dunia Tionghoa.
+Pencapaiannya tak bisa disangkal: tanpa revolusi darah, menyelesaikan transisi rezim otoriter ke politik demokrasi, mendirikan demokrasi stabil pertama di dunia Tionghoa.
 
-Kontroversinya juga nyata: untuk mengukuhkan kekuasaan kompromi dengan politik uang hitam, untuk menentang Tiongkok memicu krisis hubungan kedua pantai, untuk pelokalan memecah belah KMT.
+Kontroversinya juga nyata: demi mengukuhkan kekuasaan kompromi dengan politik hitam-uang, demi melawan Tiongkok memicu krisis hubungan lintas selat, demi pelokalan memecah belah KMT.
 
-**Tapi sejarah tidak pernah hitam putih.** Demokratisasi adalah proyek politik kompleks, butuh keseimbangan di antara ideal dan realitas. Lee Teng-hui membuat pilihannya, menanggung tanggung jawabnya, juga menanggung kritikan.
+**Tapi sejarah tidak pernah hitam-putih.** Demokratisasi adalah proyek politik kompleks, butuh keseimbangan di antara ideal dan realita. Lee Teng-hui buat pilihannya, tanggung jawabnya, dan terima kritiknya.
 
-30 Juli 2020, Lee Teng-hui meninggal di Taipei, berusia 97 tahun. Di upacara pemakamannya, Tsai Ing-wen berkata: "Presiden Lee pakai satu hidupnya, untuk Taiwan meletakkan fondasi demokrasi."
+30 Juli 2020, Lee Teng-hui meninggal di Taipei, berusia 97 tahun. Di upacara pemakamannya, Tsai Ing-wen berkata: "Presiden Lee pakai satu hidupnya, meletakkan fondasi demokrasi untuk Taiwan."
 
-Di hadapan duduk tokoh politik berbagai partai, dan banyak warga biasa. Saat itu, tak peduli posisi politik, semua mengucapkan selamat tinggal pada sebuah era: era dari otoriter menuju demokrasi, era penuh kontradiksi tapi juga penuh harapan.
+Di hadapan duduk tokoh politik berbagai partai, dan banyak warga biasa. Di saat itu, tak peduli posisi politik, semua mengucapkan selamat tinggal ke satu era: era dari otoriter menuju demokrasi, era penuh kontradiksi tapi juga penuh harapan.
 
-Lee Teng-hui pergi, tapi sistem demokrasi yang ia tinggalkan masih ada. Setiap empat tahun sekali pemilu Presiden, setiap pergantian kekuasaan partai, hak tiap orang bicara bebas——hal-hal yang hari ini kelihatan wajar, dulu adalah apa yang generasi Lee Teng-hui perjuangkan dengan nyawa.
+Lee Teng-hui pergi, tapi sistem demokrasi yang ia tinggalkan masih ada. Pemilu Presiden setiap empat tahun, setiap pergantian kekuasaan partai, hak tiap orang bicara bebas — hal-hal yang hari ini kelihatan wajar, dulu adalah hal yang diperjuangkan nyawa oleh generasi Lee Teng-hui.
 
-Ini mungkin warisan politik paling penting ia: tidak sempurna, tapi nyata; penuh kontroversi, tapi berkelanjutan; penuh cacat kemanusiaan, tapi menopang harapan demokrasi.
+Mungkin inilah warisan politik paling penting ia: tak sempurna, tapi nyata; ada kontroversi, tapi berkelanjutan; penuh cacat kemanusiaan, tapi menopang harapan demokrasi.
 
 ## Referensi
 
-[^term]: [Komisi Pemilihan Umum Pusat - Ringkasan Pemilihan Umum Presiden/Wakil Presiden Sepanjang Masa](https://web.cec.gov.tw/central/article/19170) — Amandemen keempat 1997 memendekkan masa jabatan Presiden dari enam tahun menjadi empat tahun, berlaku mulai Presiden ke-9. Terima kasih @kidmoon0087 koreksi (Issue #331).
+[^term]: [Komisi Pemilihan Umum Pusat - Ringkasan Pemilihan Umum Presiden dan Wakil Presiden Sepanjang Masa](https://web.cec.gov.tw/central/article/19170) — Amandemen keempat 1997 mempersingkat masa jabatan Presiden dari enam jadi empat tahun, berlaku mulai Presiden kesembilan. Terima kasih @kidmoon0087 atas koreksi (Issue #331).
 
-- [Lee Teng-hui Meninggal: Pelopor "Revolusi Tenang" "Bapak Demokrasi" dan "Menjual Martabat Negara" Pro-Jepang](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
+- [Lee Teng-hui Meninggal: Pemimpin "Revolusi Tenang" "Bapak Demokrasi" dan "Menyerahkan Kedaulatan" Pro-Jepang](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
 - [Kunjungan Presiden Lee Teng-hui ke Universitas Cornell 1995 - Wikipedia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
-- [Lee Teng-hui, 'Bapak Demokrasi' Taiwan, Meninggal Dunia Usia 97 Tahun - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
+- [Lee Teng-hui, 'Bapak Demokrasi' Taiwan, Meninggal Usia 97 Tahun - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
 - [Masa Kecil di Jepang dan Ekonomi Pertanian - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
 - [Revolusi Tenang - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
-- [Politik Uang Hitam Taiwan - Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+- [Politik Hitam-Uang Taiwan - Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
