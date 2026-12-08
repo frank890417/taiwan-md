@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-08T21:10:00+08:00",
-    "zhCommitHead": "48239d2192",
+    "lastUpdated": "2026-12-08T22:11:09+08:00",
+    "zhCommitHead": "bdb5de9c3a",
     "totalZh": 1212,
     "activeLanguages": [
       "en",
@@ -52,9 +52,9 @@
       },
       "fr": {
         "total_zh": 1212,
-        "fresh": 1200,
+        "fresh": 1201,
         "stale": 4,
-        "metadata_stale": 8,
+        "metadata_stale": 7,
         "missing": 0,
         "orphan": 0
       },
@@ -77991,20 +77991,18 @@
         "fr": {
           "path": "fr/Society/benzopyrene-food-safety-incident.md",
           "translatedFrom": "Society/苯駢芘食安事件.md",
-          "sourceCommitSha": "69b3afd91",
-          "sourceContentHash": "sha256:036e3f58784db1c4",
+          "sourceCommitSha": "63a5d7b598",
+          "sourceContentHash": "sha256:da39db3f5bf79f35",
           "sourceBodyHash": "sha256:03c7ddf0f1c105ec",
-          "translatedAt": "2026-09-24T18:21:53.478022+00:00",
+          "translatedAt": "2026-12-08T13:11:15.197736+00:00",
           "translationLastCommit": "96ddb296",
           "translationLastModified": "2026-10-10T22:58:04+08:00",
           "inferred": false,
           "footnoteDefs": 74,
-          "bytes": 108507,
+          "bytes": 111308,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Society/benzopyrene-food-safety-incident.md",
@@ -128929,8 +128927,8 @@
           "sourceContentHash": "sha256:b7406ab07a0d09c2",
           "sourceBodyHash": "sha256:5c229e19645654a0",
           "translatedAt": "2026-12-08T16:50:25+08:00",
-          "translationLastCommit": "9227075f",
-          "translationLastModified": "2026-12-08T15:53:38+08:00",
+          "translationLastCommit": "bdb5de9c",
+          "translationLastModified": "2026-12-08T21:10:00+08:00",
           "inferred": false,
           "footnoteDefs": 1,
           "bytes": 17913,
@@ -208061,8 +208059,8 @@
           "sourceContentHash": "sha256:d42a13d401176a58",
           "sourceBodyHash": "sha256:240cad04d9fcb9fe",
           "translatedAt": "2026-12-08T11:23:34.766383+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "bdb5de9c",
+          "translationLastModified": "2026-12-08T21:10:00+08:00",
           "inferred": false,
           "footnoteDefs": 36,
           "bytes": 64034,
