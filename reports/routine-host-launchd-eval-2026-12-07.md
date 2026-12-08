@@ -3,7 +3,7 @@ title: 'routine 宿主評估：mouhouse 從 Claude Desktop 排程改成 launchd�
 description: '哲宇問「能不能像 Mac Studio 那樣透過程式自動掛上去、轉過去會不會比較好」。結論：分批遷。現役 14 條裡 12 條可以搬（其中 2 條要先改寫一步），從沒建成的 review-stock 直接用新做法建；讀社群的 spore-harvest 與讀信的 supporters 兩條在長效權杖下官方明寫接不上，先留 Desktop 或改寫。本報告只評估，沒有動任何排程。'
 type: 'audit-doc'
 status: 'active'
-current_version: 'v1.1'
+current_version: 'v1.2'
 last_updated: 2026-12-07
 last_session: '2026-12-07-routine-host-launchd-eval'
 related:
@@ -199,18 +199,20 @@ Desktop 贏的只有兩樣：⑥ 的關機補跑，以及它內建 Chrome 擴充
 
 第一批登記八條（不依賴 Desktop 專屬工具）：embeddings、feedback-triage、terminology-trends、distill、self-evolve、news-lens、babel、maintainer。weekly-report 與 routine-audit 原列「直接搬」，但體檢那步要讀排程器清單，先留在 Desktop，等那步改讀 runner 紀錄再搬。
 
-| 步驟                                | 結果                                                                                                      | 證據                                                     |
-| ----------------------------------- | --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
-| 本機假 claude 測六種情境            | 讓位、正常跑、額度用完、不在宿主表、逾時、讀不到 Desktop 狀態，全部照設計；權杖沒有出現在任何 log 或紀錄  | 本 session 測試輸出                                      |
-| live dump 合併                      | Desktop 還開著的條目不合併；切換後的條目以 `host: launchd` 取代 Desktop 那筆                              | `routine-live-normalize.py` 測試後還原，沒有提交測試產物 |
-| 推上 main、mouhouse 拉下            | `e6009babd5`；mouhouse 以 merge 拉下（本機有 babel 產線的分岔，照 routine 平常做法）                      | git log                                                  |
-| mouhouse 產生器 dry-run             | 八條 cron 轉 launchd 時刻、模型、逾時都對；八條 Desktop 狀態讀成 enabled                                  | `routine_host.py plan`                                   |
-| mouhouse 載入 plist                 | 八支 `md.taiwan.routine.*` 全部 loaded，`launchctl print` 看得到日曆觸發                                  | `routine_host.py install`                                |
-| launchd 環境觸發一次                | `launchctl kickstart` distill，runner 在 launchd 環境讀到 Desktop 狀態並讓位，沒有跑 claude               | `last_yield_reason: desktop-still-enabled`               |
-| routine-sync 新 prompt 寫進 Desktop | `routine-sync.py --apply`；被覆蓋的機器版逐字等於上一版 git，存證檔移到 mouhouse `~/.taiwanmd/` 沒進 repo | `cmp` 相同                                               |
-| 權杖                                | ⏳ 等哲宇跑 `claude setup-token` 後用 `store-token` 存入                                                  | —                                                        |
-| Haiku 冒煙測試（launchd 環境）      | ⏳ 權杖存入後跑                                                                                           | —                                                        |
-| 切換與首輪實跑                      | ⏳ 冒煙測試過後，下一個 05:30 routine-sync 關掉 Desktop 那八條，launchd 從各自下一個排程時刻接手          | —                                                        |
+| 步驟                                | 結果                                                                                                                                                                                                                                            | 證據                                                     |
+| ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| 本機假 claude 測六種情境            | 讓位、正常跑、額度用完、不在宿主表、逾時、讀不到 Desktop 狀態，全部照設計；權杖沒有出現在任何 log 或紀錄                                                                                                                                        | 本 session 測試輸出                                      |
+| live dump 合併                      | Desktop 還開著的條目不合併；切換後的條目以 `host: launchd` 取代 Desktop 那筆                                                                                                                                                                    | `routine-live-normalize.py` 測試後還原，沒有提交測試產物 |
+| 推上 main、mouhouse 拉下            | `e6009babd5`；mouhouse 以 merge 拉下（本機有 babel 產線的分岔，照 routine 平常做法）                                                                                                                                                            | git log                                                  |
+| mouhouse 產生器 dry-run             | 八條 cron 轉 launchd 時刻、模型、逾時都對；八條 Desktop 狀態讀成 enabled                                                                                                                                                                        | `routine_host.py plan`                                   |
+| mouhouse 載入 plist                 | 八支 `md.taiwan.routine.*` 全部 loaded，`launchctl print` 看得到日曆觸發                                                                                                                                                                        | `routine_host.py install`                                |
+| launchd 環境觸發一次                | `launchctl kickstart` distill，runner 在 launchd 環境讀到 Desktop 狀態並讓位，沒有跑 claude                                                                                                                                                     | `last_yield_reason: desktop-still-enabled`               |
+| routine-sync 新 prompt 寫進 Desktop | `routine-sync.py --apply`；被覆蓋的機器版逐字等於上一版 git，存證檔移到 mouhouse `~/.taiwanmd/` 沒進 repo                                                                                                                                       | `cmp` 相同                                               |
+| 12-08 05:30 routine-sync 第一次對賬 | 新的第 4a 步照設計執行：八條 `ready` 都回 `no-token, smoke-not-ok-within-14d`，Desktop 照舊開著                                                                                                                                                 | memory `2026-12-08-053909-twmd-routine-sync`             |
+| 權杖                                | ✅ 12-08 11:28 哲宇存入（600 權限）                                                                                                                                                                                                             | `ls -la`                                                 |
+| Haiku 冒煙測試（launchd 環境）      | 第一次 ok，但實際模型是 `claude-haiku-4-5`：mouhouse CLI 2.1.220 太舊，`haiku` 別名對到舊模型。CLI 升到 2.1.337 後重跑 ok，`claude-haiku-5-5`；`sonnet`／`opus` 別名分別對到 `claude-sonnet-5-5`／`claude-opus-5-5`；gh 認證在 launchd 環境可讀 | `routine_host.py smoke` 兩次輸出                         |
+| 八條 ready                          | ✅ 全部 ready=Y                                                                                                                                                                                                                                 | `routine_host.py status`                                 |
+| 切換與首輪實跑                      | ⏳ 12-09 05:30 routine-sync 關掉 Desktop 那八條；最早的 launchd 實跑是 12-09 07:00 feedback-triage、08:30 maintainer，embeddings 與 babel 從 12-10 起                                                                                           | —                                                        |
 
 **模型會跟著變**：切到 launchd 的條目照排程表的 Model 欄跑。embeddings 從 Opus 5.5 改跑 Haiku（註 ²⁸ 的條款：連兩輪 verify fail 就升回 Sonnet），babel、news-lens、feedback-triage 從 Opus 改跑 Sonnet。這是 10-10 的決定第一次真的生效，第一週要看品質有沒有掉。
 
@@ -246,6 +248,7 @@ Desktop 贏的只有兩樣：⑥ 的關機補跑，以及它內建 Chrome 擴充
 
 ---
 
+_v1.2 | 2026-12-08 | §8：權杖存入、冒煙測試過（含 CLI 升級修正模型別名）、八條 ready_
 _v1.1 | 2026-12-07 | §8 執行紀錄：第一批八條登記、plist 載入、守門驗證；權杖與冒煙測試待哲宇_
 _v1.0 | 2026-12-07 | side session routine-host-launchd-eval（主線派工）_
 _誕生原因：哲宇問 Taiwan.md 的排程能不能比照 Mac Studio，用程式掛 launchd 跑 `claude -p`_
