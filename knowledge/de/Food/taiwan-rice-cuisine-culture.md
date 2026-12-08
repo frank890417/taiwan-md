@@ -1,14 +1,14 @@
 ---
-title: 'Taiwans Reiskultur'
-description: 'Von 85 auf 42 Kilogramm pro Jahr: Die Ernährungsrevolution und kulturelle Beharrlichkeit einer Reisinseln'
+title: 'Taiwanesische Reiskultur'
+description: 'Der durchschnittliche jährliche Reiskonsum der Taiwaner sank von 85 Kilogramm im Jahr 1985 auf 42,1 Kilogramm im Jahr 2024; 2022 überstieg der Fleischkonsum erstmals den Getreidekonsum. Vom Ponlai-Reis der japanischen Kolonialzeit und den Reisfadennudeln, die vom Jiufeng-Wind in Hsinchu geweht werden, bis zum Nord-Süd-Zongzi-Streit am Drachenbootfest und den festlichen Reiskuchen: Reis war einst die Definition einer „Hauptmahlzeit“ selbst. Angesichts der Welle aus Auswärtsessen, Lieferplattformen und der Westernisierung der Ernährung versuchen Reismehl-Bäckereien, lokale Marken und Ernährungs- und Landwirtschaftsbildung, diesem Reis-Inselstaat das Ritual des gemeinsamen Essens am Tisch zurückzugeben.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
     'Reisgerichte',
     'Reis',
-    'traditionelle Kultur',
-    'Festessen',
+    'Traditionelle Kultur',
+    'Festtagsgerichte',
     'Landwirtschaft',
     'Ernährungswandel',
   ]
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/rice-dumpling-zongzi.webp'
-imageAlt: 'Zongzi (粽子) zum Drachenbootfest'
+imageAlt: 'Zongzi zum Drachenbootfest'
 imageCredit: 'WeeWZ / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Rice_Dumpling_(Zongzi).jpg
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:d06ea631387761c6'
 sourceBodyHash: 'sha256:1e5405f424ed35fc'
-translatedAt: '2026-09-09T14:15:07+08:00'
+translatedAt: '2026-12-07T23:45:11.533778+00:00'
 ---
 
 # Taiwans Reiskultur
