@@ -1,7 +1,7 @@
 # 2026-12-08-190519-timeline-redesign — /timeline 改版成年表冊：七個模組、64 張封面、時代資料補齊 13 語，停在合併前
 
 > session timeline-redesign — 主線派工（哲宇指定 Fable 當指揮官，Opus 子代理執行；中途用量上限後由 Opus 5.5 接手指揮）
-> Session span: 19:05 → 21:40 +0800（約 2 小時 50 分，8 commits，分支 `claude/timeline-redesign-37d590`，沒有 push、沒有合 main）
+> Session span: 19:05 → 22:25 +0800（約 3 小時 20 分，10 commits 含一次併入 main 與譯文同步；`6cc7af76e6` 推上 main）
 > 資料來源：`git log %ai`、transcript 起點時間
 
 ## 觸發
@@ -40,13 +40,13 @@
 
 本 session 新 handoff（收件席位都是主線／哲宇，因為全部卡在合併前）：
 
-- [ ] 哲宇看頁面後決定是否合併 `claude/timeline-redesign-37d590`；合併後在正式站再看一次中文標題字體（justfont 只在 taiwan.md 網域生效）。參照：設計報告 §十一
+- [x] ~~哲宇看頁面後決定是否合併；合併後在正式站再看中文標題字體~~ retired 22:20：哲宇 21:59 回「合併並跑 bump」，`6cc7af76e6` 推上 main，部署與三個閘門綠燈，正式站 jf-active 已生效
 - [ ] 頁長是否再壓（三個選項與估計值在設計報告 §十一），要改規格所以等哲宇決定
-- [ ] 封面四欄同步到 12 語譯文檔（約 64×12 檔，`lang-sync/bump-source-sha.py --apply --zh-list`），超過 50 檔，需哲宇點頭
+- [x] ~~封面四欄同步到 12 語譯文檔~~ retired：bump 760 份（含〈虱目魚粥〉12 份用 sync_passthrough_fields 補），正文零變動
 - [ ] 站上多語人物文章標題的機器翻譯錯誤（vi／ru／hi／ar 最多，清單在各語審稿檔 `i18n/review.*.json` 的 problem 欄與譯者回報），另開 babel 修正
 - [ ] 戒嚴天數已算清：1949-05-20 到 1987-07-15 是 38 年 56 天（站上與時代資料都對）；es／hi／id／pt／ru／vi 六份翻譯規範寫 57 天（含首尾計），交給 babel 席位改規範表
 - [ ] 首頁 `hall-data.ts`、`TravelProse.astro` 的縮圖規則改用共用的 `src/utils/article-thumb.ts`
-- [ ] 合併後 768 份譯文（64 篇×12 語）會變成 metadata-stale；用 `lang-sync/bump-source-sha.py --apply --zh-list reports/assets/timeline-redesign-2026-12-08/media/manifest.json` 只抄封面四欄、不重翻，跟合併一起做（>50 檔，等哲宇點頭）
+- [ ] 7 份譯文帶既有缺陷過不了 pre-commit，留在 metadata-stale：en／fr／ja／ko〈蔣中正〉footnote-format 各 14 處、fr／ko〈羅發號事件〉與 ko〈乙未之役〉wikilink-target。收件席位 babel（修正文缺陷後 bump 即可，正文缺陷它動得了）
 - [ ] 〈荷西明鄭時期〉〈蓬萊米〉補封面會被 prettier 動到正文，依 11/19 報告 §九另案
 
 ## Beat 5 — 反芻
