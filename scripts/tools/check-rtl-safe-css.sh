@@ -46,6 +46,16 @@ SURFACE=(
   "src/components/FootnoteCard.astro"
   "src/styles/global.css"
   "src/styles/dark-polish.css"
+  # /timeline 年表冊（2026-12-08 改版，全部邏輯屬性）
+  "src/templates/timeline.template.astro"
+  "src/styles/timeline.css"
+  "src/components/timeline/TimelineCover.astro"
+  "src/components/timeline/TimelineOverview.astro"
+  "src/components/timeline/TimelineToc.astro"
+  "src/components/timeline/TimelineChapter.astro"
+  "src/components/timeline/TimelineAnchors.astro"
+  "src/components/timeline/TimelineArticles.astro"
+  "src/components/timeline/TimelineFigures.astro"
 )
 
 # ── 已知債（掛號要附行號與日期，還清就刪乾淨）────────────────────────────────

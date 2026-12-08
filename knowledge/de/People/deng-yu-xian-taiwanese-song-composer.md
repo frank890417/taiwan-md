@@ -24,8 +24,12 @@ readingTime: 7
 #   where_it_hedges: "Der ursprüngliche Titel von „Blume in der Regennacht“ – „Frühlingsregen“ (春之雨) – bedarf weiterer Quellenbelege (P0⚠️); die Falschüberlieferung „in Taipeh gestorben“ wurde entfernt, Zhudong-Krankenhaus ist korrekt"
 curation: 'incubating'
 curationReason: 'thin'
+image: '/article-images/people/teng-yu-hsien-bust-longtan-lake-2016.webp'
+imageCredit: 'Outlookxp / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%BE%8D%E6%BD%AD%E5%A4%A7%E6%B1%A0_%E9%84%A7%E9%9B%A8%E8%B3%A2%E8%83%B8%E5%83%8F_20160417.jpg'
 translatedFrom: 'People/鄧雨賢.md'
-sourceCommitSha: '22286539'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:03f4c1611aa95a6c'
 sourceBodyHash: 'sha256:0d86dfd69dceab10'
 translatedAt: '2026-08-18T01:45:41+08:00'

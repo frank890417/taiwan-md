@@ -20,8 +20,12 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/people/lai-ching-te-order-of-sun-yat-sen-2024.webp'
+imageCredit: '中華民國總統府 / Wikimedia Commons'
+imageLicense: 'CC BY 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%B3%B4%E6%B8%85%E5%BE%B7%E4%B8%AD%E5%B1%B1%E5%8B%B3%E7%AB%A0_1.jpg'
 translatedFrom: 'People/賴清德.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:5933733fa0ffe284'
 sourceBodyHash: 'sha256:759fc6aa29cdf9f0'
 translatedAt: '2026-10-04T06:26:44+08:00'

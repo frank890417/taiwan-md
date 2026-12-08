@@ -11,8 +11,12 @@ lastVerified: 2026-03-31
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/history/jingmei-first-court-bench-2023.webp'
+imageCredit: '吳蕙宇 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%B3%95%E5%BA%AD01.jpg'
 translatedFrom: 'History/美麗島事件.md'
-sourceCommitSha: '456d0c5d3b'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:26e63cb539ad7891'
 sourceBodyHash: 'sha256:d01a1ac916e2c03d'
 translatedAt: '2026-12-04T05:06:45+08:00'

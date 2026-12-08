@@ -18,8 +18,12 @@ lastVerified: 2026-03-31
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/history/tsai-kun-lin-press-conference-2014.webp'
+imageCredit: '美國之音 張永泰 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%94%BF%E6%B2%BB%E5%8F%97%E9%9B%A3%E8%80%85%E8%94%A1%E7%84%9C%E9%9C%96_20140623.jpg'
 translatedFrom: 'History/台灣轉型正義.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:c532a9d95ccbcaaf'
 sourceBodyHash: 'sha256:530ea0ffb4d07e77'
 translatedAt: '2026-09-12T12:53:10+08:00'

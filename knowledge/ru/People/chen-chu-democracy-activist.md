@@ -11,8 +11,12 @@ lastVerified: 2026-04-17
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
+image: '/article-images/people/chen-chu-national-human-rights-commission-opening-2020.webp'
+imageCredit: '中華民國總統府（攝影：Wang Yu Ching） / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Chen_Chu_at_the_opening_ceremony_of_National_Human_Rights_Commission_at_Control_Yuan_20200801.jpg'
 translatedFrom: 'People/陳菊.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:b0c2ac2ae0cad64d'
 sourceBodyHash: 'sha256:5121ea375a0a93ff'
 translatedAt: '2026-11-04T22:20:04.161921+00:00'

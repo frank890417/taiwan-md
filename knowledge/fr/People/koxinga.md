@@ -20,8 +20,12 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/people/zeelandia-surrender-koxinga-tent-1675.webp'
+imageCredit: 'Jan van Baden / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Surrender_of_Zeelandia.jpg'
 translatedFrom: 'People/鄭成功.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:29ee16f25cde68b4'
 sourceBodyHash: 'sha256:fa9994749dd8a224'
 translatedAt: '2026-11-04T23:47:31.934627+00:00'

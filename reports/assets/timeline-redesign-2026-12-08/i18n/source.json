@@ -1,0 +1,954 @@
+[
+  {
+    "path": "eras[0].yearsLabel",
+    "zh-TW": "約 3 萬年前–17 世紀",
+    "en": "c. 30,000 years ago – 17th century",
+    "fr": "il y a ~30 000 ans – XVIIᵉ siècle",
+    "es": "hace ~30 000 años – siglo XVII"
+  },
+  {
+    "path": "eras[0].title",
+    "zh-TW": "島的第一批人",
+    "en": "The Island's First Peoples",
+    "fr": "Les premiers habitants de l'île",
+    "es": "Los primeros habitantes de la isla"
+  },
+  {
+    "path": "eras[0].subtitle",
+    "zh-TW": "史前與南島起源",
+    "en": "Prehistory & Austronesian origins",
+    "fr": "Préhistoire et origines austronésiennes",
+    "es": "Prehistoria y orígenes austronesios"
+  },
+  {
+    "path": "eras[0].intro",
+    "zh-TW": "在任何政權抵達之前，這座島已經有三萬年的人類故事。長濱文化的人在八仙洞敲打石器；六千年前，大坌坑文化的聚落開始農耕。語言學與考古證據指向同一件事：台灣很可能是南島語族的原鄉，今天從馬達加斯加到復活節島的四億人，語言的根都連回這座島。原住民族不是「史前」的註腳，是持續生活到今天的主體。",
+    "en": "Long before any regime arrived, this island already held thirty thousand years of human stories. People of the Changbin culture knapped stone tools in the Baxian Caves; six thousand years ago, Dapenkeng farming settlements appeared. Linguistics and archaeology point to the same conclusion: Taiwan is very likely the homeland of the Austronesian peoples — the linguistic roots of 400 million people from Madagascar to Easter Island trace back to this island. Indigenous peoples are not a footnote to 'prehistory'; they are living subjects of this story to this day.",
+    "fr": "Bien avant l'arrivée de tout régime, cette île portait déjà trente mille ans d'histoires humaines. Les gens de la culture de Changbin taillaient la pierre dans les grottes de Baxian ; il y a six mille ans apparaissaient les villages agricoles de Dapenkeng. La linguistique et l'archéologie convergent : Taïwan est très probablement le foyer d'origine des peuples austronésiens — les racines linguistiques de 400 millions de personnes, de Madagascar à l'île de Pâques, remontent à cette île. Les peuples autochtones ne sont pas une note de bas de page de la « préhistoire » : ils en sont les sujets vivants jusqu'à aujourd'hui.",
+    "es": "Mucho antes de la llegada de cualquier régimen, esta isla ya guardaba treinta mil años de historias humanas. La gente de la cultura Changbin tallaba herramientas de piedra en las cuevas de Baxian; hace seis mil años aparecieron los asentamientos agrícolas de Dapenkeng. La lingüística y la arqueología apuntan a lo mismo: Taiwán es muy probablemente la tierra de origen de los pueblos austronesios — las raíces lingüísticas de 400 millones de personas, de Madagascar a la Isla de Pascua, se remontan a esta isla. Los pueblos indígenas no son una nota al pie de la «prehistoria»: son protagonistas vivos hasta hoy."
+  },
+  {
+    "path": "eras[0].events[0].year",
+    "zh-TW": "約 3 萬年前",
+    "en": "c. 30,000 BP",
+    "fr": "~30 000 ans",
+    "es": "~30 000 años"
+  },
+  {
+    "path": "eras[0].events[0].title",
+    "zh-TW": "長濱文化",
+    "en": "Changbin culture",
+    "fr": "Culture de Changbin",
+    "es": "Cultura Changbin"
+  },
+  {
+    "path": "eras[0].events[0].desc",
+    "zh-TW": "台灣目前最早的人類活動證據，以台東八仙洞遺址最具代表性。",
+    "en": "The earliest evidence of human activity in Taiwan, best represented by the Baxian Caves in Taitung.",
+    "fr": "La plus ancienne trace d'activité humaine à Taïwan, illustrée par les grottes de Baxian à Taitung.",
+    "es": "La evidencia más antigua de actividad humana en Taiwán, representada por las cuevas de Baxian en Taitung."
+  },
+  {
+    "path": "eras[0].events[1].year",
+    "zh-TW": "約 6 千年前",
+    "en": "c. 6,000 BP",
+    "fr": "~6000 ans",
+    "es": "~6000 años"
+  },
+  {
+    "path": "eras[0].events[1].title",
+    "zh-TW": "大坌坑文化",
+    "en": "Dapenkeng culture",
+    "fr": "Culture de Dapenkeng",
+    "es": "Cultura Dapenkeng"
+  },
+  {
+    "path": "eras[0].events[1].desc",
+    "zh-TW": "新石器時代的農耕聚落出現；台灣被認為是南島語族擴散的可能原鄉。",
+    "en": "Neolithic farming settlements appear; Taiwan is considered the likely homeland of the Austronesian expansion.",
+    "fr": "Apparition de villages agricoles néolithiques ; Taïwan est considérée comme le foyer probable de l'expansion austronésienne.",
+    "es": "Aparecen asentamientos agrícolas neolíticos; Taiwán se considera la probable cuna de la expansión austronesia."
+  },
+  {
+    "path": "eras[0].events[2].year",
+    "zh-TW": "鐵器時代",
+    "en": "Iron Age",
+    "fr": "Âge du fer",
+    "es": "Edad del Hierro"
+  },
+  {
+    "path": "eras[0].events[2].title",
+    "zh-TW": "十三行文化",
+    "en": "Shisanhang culture",
+    "fr": "Culture de Shisanhang",
+    "es": "Cultura Shisanhang"
+  },
+  {
+    "path": "eras[0].events[2].desc",
+    "zh-TW": "北台灣出現懂得煉鐵的聚落，台灣進入鐵器時代。",
+    "en": "Iron-smelting settlements appear in northern Taiwan as the island enters the Iron Age.",
+    "fr": "Des villages maîtrisant la métallurgie du fer apparaissent dans le nord de Taïwan.",
+    "es": "Asentamientos que dominan la fundición de hierro aparecen en el norte de Taiwán."
+  },
+  {
+    "path": "eras[0].events[3].title",
+    "zh-TW": "進入歐洲航海文獻",
+    "en": "Enters European navigation records",
+    "fr": "Entre dans les archives maritimes européennes",
+    "es": "Entra en los registros náuticos europeos"
+  },
+  {
+    "path": "eras[0].events[3].desc",
+    "zh-TW": "西班牙船長 Gali 的航海日誌記下「As Ilhas Fermosas」；「福爾摩沙」之名要到荷蘭時代之後才真正確立。",
+    "en": "Spanish captain Francisco Gali's log records 'As Ilhas Fermosas'; the name 'Formosa' only became established after the Dutch era.",
+    "fr": "Le journal du capitaine espagnol Francisco Gali note « As Ilhas Fermosas » ; le nom « Formosa » ne s'imposera qu'après l'époque hollandaise.",
+    "es": "El diario del capitán español Francisco Gali registra «As Ilhas Fermosas»; el nombre «Formosa» solo se consolidó tras la era neerlandesa."
+  },
+  {
+    "path": "eras[1].title",
+    "zh-TW": "世界航線上的福爾摩沙",
+    "en": "Formosa on the World's Sea Lanes",
+    "fr": "Formosa sur les routes du monde",
+    "es": "Formosa en las rutas del mundo"
+  },
+  {
+    "path": "eras[1].subtitle",
+    "zh-TW": "荷西競逐",
+    "en": "Dutch & Spanish rivalry",
+    "fr": "Rivalité hollando-espagnole",
+    "es": "Pugna neerlandesa y española"
+  },
+  {
+    "path": "eras[1].intro",
+    "zh-TW": "十七世紀，台灣第一次被寫進世界貿易地圖。荷蘭東印度公司在大員蓋起熱蘭遮城，西班牙人在北邊的基隆、淡水築堡；鹿皮、蔗糖與絲綢從這裡流向日本與歐洲。對島上的原住民聚落來說，這是第一次與殖民體制正面相遇。",
+    "en": "In the 17th century, Taiwan was written onto the world's trade map for the first time. The Dutch East India Company built Fort Zeelandia at Tayouan while the Spanish fortified Keelung and Tamsui in the north; deerskin, sugar and silk flowed from here to Japan and Europe. For the island's Indigenous communities, it was the first head-on encounter with colonial rule.",
+    "fr": "Au XVIIᵉ siècle, Taïwan fut inscrite pour la première fois sur la carte du commerce mondial. La Compagnie néerlandaise des Indes orientales bâtit le fort Zeelandia à Tayouan tandis que les Espagnols fortifiaient Keelung et Tamsui au nord ; peaux de cerf, sucre et soie partaient d'ici vers le Japon et l'Europe. Pour les communautés autochtones de l'île, ce fut la première rencontre frontale avec le régime colonial.",
+    "es": "En el siglo XVII, Taiwán entró por primera vez en el mapa del comercio mundial. La Compañía Neerlandesa de las Indias Orientales levantó el fuerte Zeelandia en Tayouan, mientras los españoles fortificaban Keelung y Tamsui en el norte; pieles de ciervo, azúcar y seda fluían desde aquí hacia Japón y Europa. Para las comunidades indígenas fue el primer encuentro frontal con el régimen colonial."
+  },
+  {
+    "path": "eras[1].events[0].title",
+    "zh-TW": "荷蘭東印度公司抵達大員",
+    "en": "The Dutch East India Company arrives at Tayouan",
+    "fr": "La VOC arrive à Tayouan",
+    "es": "La VOC llega a Tayouan"
+  },
+  {
+    "path": "eras[1].events[0].desc",
+    "zh-TW": "在今天的台南建立商館與熱蘭遮城，台灣南部進入荷蘭統治。",
+    "en": "A trading post and Fort Zeelandia are built in present-day Tainan; southern Taiwan comes under Dutch rule.",
+    "fr": "Un comptoir et le fort Zeelandia sont bâtis dans l'actuelle Tainan ; le sud de Taïwan passe sous domination néerlandaise.",
+    "es": "Se construyen una factoría y el fuerte Zeelandia en la actual Tainan; el sur de Taiwán queda bajo dominio neerlandés."
+  },
+  {
+    "path": "eras[1].events[1].title",
+    "zh-TW": "西班牙人進入北台灣",
+    "en": "The Spanish enter northern Taiwan",
+    "fr": "Les Espagnols entrent dans le nord",
+    "es": "Los españoles entran en el norte"
+  },
+  {
+    "path": "eras[1].events[1].desc",
+    "zh-TW": "於基隆、淡水築城，與南方的荷蘭人對峙。",
+    "en": "Forts rise at Keelung and Tamsui, facing off against the Dutch in the south.",
+    "fr": "Des forts s'élèvent à Keelung et Tamsui, face aux Néerlandais du sud.",
+    "es": "Levantan fuertes en Keelung y Tamsui, frente a los neerlandeses del sur."
+  },
+  {
+    "path": "eras[1].events[2].title",
+    "zh-TW": "荷蘭驅逐西班牙",
+    "en": "The Dutch expel the Spanish",
+    "fr": "Les Néerlandais chassent les Espagnols",
+    "es": "Los neerlandeses expulsan a los españoles"
+  },
+  {
+    "path": "eras[1].events[2].desc",
+    "zh-TW": "荷蘭東印度公司擊敗西班牙人，成為島上唯一的歐洲殖民勢力。",
+    "en": "The VOC defeats the Spanish, becoming the island's sole European colonial power.",
+    "fr": "La VOC défait les Espagnols et devient la seule puissance coloniale européenne de l'île.",
+    "es": "La VOC derrota a los españoles y queda como única potencia colonial europea en la isla."
+  },
+  {
+    "path": "eras[2].title",
+    "zh-TW": "海上王朝",
+    "en": "The Kingdom on the Sea",
+    "fr": "Le royaume sur la mer",
+    "es": "El reino del mar"
+  },
+  {
+    "path": "eras[2].subtitle",
+    "zh-TW": "明鄭時期",
+    "en": "The Zheng (Tungning) era",
+    "fr": "L'ère Zheng (Tungning)",
+    "es": "La era Zheng (Tungning)"
+  },
+  {
+    "path": "eras[2].intro",
+    "zh-TW": "1662 年，鄭成功在九個月的圍城後迫使荷蘭人開城投降，在台灣建立東寧王國——漢人政權第一次以這座島為根據地。二十一年間，制度與移民陸續上岸，直到 1683 年施琅的艦隊攻下澎湖。",
+    "en": "In 1662, after a nine-month siege, Koxinga (Zheng Chenggong) forced the Dutch to surrender and founded the Kingdom of Tungning — the first Han regime based on this island. For twenty-one years, institutions and migrants came ashore, until Shi Lang's fleet took Penghu in 1683.",
+    "fr": "En 1662, après neuf mois de siège, Koxinga (Zheng Chenggong) contraignit les Néerlandais à la reddition et fonda le royaume de Tungning — le premier régime han établi sur cette île. Pendant vingt-et-un ans, institutions et migrants débarquèrent, jusqu'à la prise de Penghu par la flotte de Shi Lang en 1683.",
+    "es": "En 1662, tras nueve meses de asedio, Koxinga (Zheng Chenggong) forzó la rendición neerlandesa y fundó el Reino de Tungning: el primer régimen han con base en esta isla. Durante veintiún años llegaron instituciones y migrantes, hasta que la flota de Shi Lang tomó Penghu en 1683."
+  },
+  {
+    "path": "eras[2].events[0].title",
+    "zh-TW": "熱蘭遮城開城",
+    "en": "Fort Zeelandia surrenders",
+    "fr": "Le fort Zeelandia se rend",
+    "es": "Se rinde el fuerte Zeelandia"
+  },
+  {
+    "path": "eras[2].events[0].desc",
+    "zh-TW": "鄭成功擊敗荷蘭長官揆一，建立東寧王國。",
+    "en": "Koxinga defeats Dutch governor Frederick Coyett and founds the Kingdom of Tungning.",
+    "fr": "Koxinga défait le gouverneur Frederick Coyett et fonde le royaume de Tungning.",
+    "es": "Koxinga derrota al gobernador Frederick Coyett y funda el Reino de Tungning."
+  },
+  {
+    "path": "eras[2].events[1].title",
+    "zh-TW": "澎湖海戰",
+    "en": "The Battle of Penghu",
+    "fr": "La bataille de Penghu",
+    "es": "La batalla de Penghu"
+  },
+  {
+    "path": "eras[2].events[1].desc",
+    "zh-TW": "施琅攻下澎湖，鄭氏投降，明鄭三代二十一年落幕。",
+    "en": "Shi Lang takes Penghu and the Zheng regime surrenders, ending twenty-one years and three generations of Tungning rule.",
+    "fr": "Shi Lang prend Penghu, le régime Zheng capitule : fin de vingt-et-un ans et trois générations de Tungning.",
+    "es": "Shi Lang toma Penghu y el régimen Zheng se rinde: acaban veintiún años y tres generaciones de Tungning."
+  },
+  {
+    "path": "eras[3].title",
+    "zh-TW": "唐山過台灣",
+    "en": "Crossing the Black Water Ditch",
+    "fr": "La traversée depuis Tangshan",
+    "es": "La travesía desde Tangshan"
+  },
+  {
+    "path": "eras[3].subtitle",
+    "zh-TW": "清領時期",
+    "en": "The Qing era",
+    "fr": "L'ère Qing",
+    "es": "La era Qing"
+  },
+  {
+    "path": "eras[3].intro",
+    "zh-TW": "1684 年，台灣被併入清帝國版圖，卻在渡台禁令下長期是帝國的邊陲。兩百年間，移民一波波渡過黑水溝，「一府二鹿三艋舺」的港市依序興起；民變與械鬥不斷，直到十九世紀末的開港與建省，台灣才在世界貿易與帝國防線上重新變得重要。",
+    "en": "In 1684 Taiwan was annexed into the Qing empire, yet under the crossing ban it long remained the empire's frontier. For two centuries migrants braved the Black Water Ditch wave after wave, and the port towns of 'first Tainan, second Lukang, third Bangka' rose in turn; uprisings and feuds never ceased, until the treaty ports and provincehood of the late 19th century made Taiwan matter again — to world trade and to the empire's defenses.",
+    "fr": "En 1684, Taïwan fut annexée à l'empire Qing, mais resta longtemps sa périphérie sous l'interdiction de traversée. Deux siècles durant, les migrants franchirent vague après vague le « fossé d'eau noire », et les ports de « d'abord Tainan, puis Lukang, puis Bangka » s'élevèrent tour à tour ; révoltes et vendettas ne cessèrent qu'avec l'ouverture des ports et l'érection en province à la fin du XIXᵉ siècle.",
+    "es": "En 1684 Taiwán fue anexionada al imperio Qing, pero bajo la prohibición de cruce siguió siendo mucho tiempo la periferia del imperio. Durante dos siglos los migrantes cruzaron ola tras ola la «Zanja de Agua Negra», y los puertos de «primero Tainan, segundo Lukang, tercero Bangka» florecieron por turnos; revueltas y feudos no cesaron hasta que los puertos abiertos y la provincia de finales del XIX devolvieron a Taiwán su importancia."
+  },
+  {
+    "path": "eras[3].events[0].title",
+    "zh-TW": "併入清帝國",
+    "en": "Annexed by the Qing empire",
+    "fr": "Annexion par l'empire Qing",
+    "es": "Anexión al imperio Qing"
+  },
+  {
+    "path": "eras[3].events[0].desc",
+    "zh-TW": "設台灣府，隸屬福建省；同時頒布渡台禁令，限制移民攜眷來台。",
+    "en": "Taiwan Prefecture is established under Fujian Province; a crossing ban restricts migrants from bringing families.",
+    "fr": "La préfecture de Taïwan est créée sous le Fujian ; l'interdiction de traversée empêche d'emmener sa famille.",
+    "es": "Se crea la prefectura de Taiwán bajo Fujian; la prohibición de cruce impide llevar a las familias."
+  },
+  {
+    "path": "eras[3].events[1].title",
+    "zh-TW": "朱一貴事件",
+    "en": "The Zhu Yigui uprising",
+    "fr": "Le soulèvement de Zhu Yigui",
+    "es": "El levantamiento de Zhu Yigui"
+  },
+  {
+    "path": "eras[3].events[1].desc",
+    "zh-TW": "清領台灣的民變年代揭幕；其後林爽文（1786）、戴潮春（1862）事件相繼爆發。",
+    "en": "The age of uprisings under Qing rule begins; the Lin Shuangwen (1786) and Dai Chaochun (1862) revolts follow.",
+    "fr": "L'ère des révoltes sous les Qing s'ouvre ; suivront celles de Lin Shuangwen (1786) et Dai Chaochun (1862).",
+    "es": "Comienza la era de las revueltas bajo los Qing; siguen las de Lin Shuangwen (1786) y Dai Chaochun (1862)."
+  },
+  {
+    "path": "eras[3].events[2].title",
+    "zh-TW": "開港通商",
+    "en": "Treaty ports open",
+    "fr": "Ouverture des ports",
+    "es": "Apertura de puertos"
+  },
+  {
+    "path": "eras[3].events[2].desc",
+    "zh-TW": "天津條約後，淡水、安平、雞籠、打狗陸續開港，茶、糖、樟腦銷向世界。",
+    "en": "After the Treaty of Tianjin, Tamsui, Anping, Keelung and Takau open in turn; tea, sugar and camphor ship worldwide.",
+    "fr": "Après le traité de Tianjin, Tamsui, Anping, Keelung et Takau ouvrent tour à tour ; thé, sucre et camphre partent vers le monde.",
+    "es": "Tras el Tratado de Tianjin abren Tamsui, Anping, Keelung y Takau; té, azúcar y alcanfor parten al mundo."
+  },
+  {
+    "path": "eras[3].events[3].title",
+    "zh-TW": "牡丹社事件",
+    "en": "The Mudan Incident",
+    "fr": "L'incident de Mudan",
+    "es": "El incidente de Mudan"
+  },
+  {
+    "path": "eras[3].events[3].desc",
+    "zh-TW": "日本出兵恆春半島；清廷從消極治理轉向積極經營台灣。",
+    "en": "Japan sends troops to the Hengchun peninsula; the Qing court shifts from neglect to active governance of Taiwan.",
+    "fr": "Le Japon envoie des troupes dans la péninsule de Hengchun ; la cour Qing passe à une gouvernance active de Taïwan.",
+    "es": "Japón envía tropas a la península de Hengchun; la corte Qing pasa a gobernar Taiwán activamente."
+  },
+  {
+    "path": "eras[3].events[4].title",
+    "zh-TW": "台灣建省",
+    "en": "Taiwan becomes a province",
+    "fr": "Taïwan devient une province",
+    "es": "Taiwán se convierte en provincia"
+  },
+  {
+    "path": "eras[3].events[4].desc",
+    "zh-TW": "劉銘傳出任首任巡撫，鐵路、電報與新式建設陸續展開。",
+    "en": "Liu Mingchuan becomes the first governor; railways, telegraphs and modern works begin.",
+    "fr": "Liu Mingchuan devient premier gouverneur ; chemins de fer, télégraphe et travaux modernes commencent.",
+    "es": "Liu Mingchuan es el primer gobernador; comienzan ferrocarriles, telégrafos y obras modernas."
+  },
+  {
+    "path": "eras[3].events[5].title",
+    "zh-TW": "馬關條約",
+    "en": "The Treaty of Shimonoseki",
+    "fr": "Le traité de Shimonoseki",
+    "es": "El Tratado de Shimonoseki"
+  },
+  {
+    "path": "eras[3].events[5].desc",
+    "zh-TW": "清帝國把台灣割讓給日本。",
+    "en": "The Qing empire cedes Taiwan to Japan.",
+    "fr": "L'empire Qing cède Taïwan au Japon.",
+    "es": "El imperio Qing cede Taiwán a Japón."
+  },
+  {
+    "path": "eras[3].figures[0].name",
+    "zh-TW": "朱一貴",
+    "en": "Chu Yi-kuei",
+    "fr": "Zhu Yigui",
+    "es": "Chu Yi-kuei"
+  },
+  {
+    "path": "eras[3].figures[1].name",
+    "zh-TW": "郁永河",
+    "en": "Yu Yonghe",
+    "fr": "Yu Yonghe",
+    "es": "Yu Yong-he"
+  },
+  {
+    "path": "eras[3].figures[2].name",
+    "zh-TW": "劉銘傳",
+    "en": "Liu Ming-chuan",
+    "fr": "Liu Ming-chuan",
+    "es": "Liu Ming-chuan"
+  },
+  {
+    "path": "eras[3].figures[3].name",
+    "zh-TW": "馬偕",
+    "en": "George Mackay",
+    "fr": "George Mackay",
+    "es": "George Mackay"
+  },
+  {
+    "path": "eras[3].figures[4].name",
+    "zh-TW": "史溫侯",
+    "en": "Robert Swinhoe",
+    "fr": "Robert Swinhoe",
+    "es": "Robert Swinhoe"
+  },
+  {
+    "path": "eras[4].title",
+    "zh-TW": "殖民與現代化",
+    "en": "Colonial Rule and Modernization",
+    "fr": "Colonisation et modernisation",
+    "es": "Colonización y modernización"
+  },
+  {
+    "path": "eras[4].subtitle",
+    "zh-TW": "日治時期",
+    "en": "The Japanese era",
+    "fr": "L'ère japonaise",
+    "es": "La era japonesa"
+  },
+  {
+    "path": "eras[4].intro",
+    "zh-TW": "五十年的殖民統治是一場不對等的現代化：縱貫鐵路、自來水、公學校與嘉南大圳改變了島的地貌，警察國家與差別待遇也同時降臨。武裝抗日在 1915 年後轉入政治與文化——文化協會、議會請願，一代台灣人開始用現代的語言爭取自己的位置。",
+    "en": "Fifty years of colonial rule brought an unequal modernization: trunk railways, running water, public schools and the Chianan Canal reshaped the island, while a police state and systematic discrimination arrived with them. After 1915, armed resistance turned political and cultural — through the Taiwan Cultural Association and petitions for a parliament, a generation of Taiwanese began claiming their place in a modern voice.",
+    "fr": "Cinquante ans de domination coloniale apportèrent une modernisation inégale : chemin de fer, eau courante, écoles publiques et canal de Chianan transformèrent l'île, tandis qu'arrivaient l'État policier et la discrimination. Après 1915, la résistance armée devint politique et culturelle — avec l'Association culturelle de Taïwan et les pétitions pour un parlement, une génération se mit à revendiquer sa place dans une langue moderne.",
+    "es": "Cincuenta años de dominio colonial trajeron una modernización desigual: el ferrocarril troncal, el agua corriente, las escuelas públicas y el canal de Chianan transformaron la isla, mientras llegaban también el estado policial y la discriminación. Tras 1915 la resistencia armada se volvió política y cultural: con la Asociación Cultural de Taiwán y las peticiones de un parlamento, una generación empezó a reclamar su lugar con lenguaje moderno."
+  },
+  {
+    "path": "eras[4].events[0].title",
+    "zh-TW": "乙未之役",
+    "en": "The War of 1895",
+    "fr": "La guerre de 1895",
+    "es": "La guerra de 1895"
+  },
+  {
+    "path": "eras[4].events[0].desc",
+    "zh-TW": "馬關條約割台，台灣民主國曇花一現，各地武裝抵抗持續數月。",
+    "en": "After the cession, the short-lived Republic of Formosa rises and falls; armed resistance continues for months across the island.",
+    "fr": "Après la cession, l'éphémère République de Formose naît et tombe ; la résistance armée dure des mois.",
+    "es": "Tras la cesión, la efímera República de Formosa nace y cae; la resistencia armada dura meses."
+  },
+  {
+    "path": "eras[4].events[1].title",
+    "zh-TW": "縱貫鐵路全線通車",
+    "en": "The trunk railway is completed",
+    "fr": "Le chemin de fer troncal est achevé",
+    "es": "Se completa el ferrocarril troncal"
+  },
+  {
+    "path": "eras[4].events[1].desc",
+    "zh-TW": "基隆到高雄一日可達，全島第一次被鐵路縫起來。",
+    "en": "Keelung to Kaohsiung in a single day — the island is stitched together by rail for the first time.",
+    "fr": "De Keelung à Kaohsiung en un jour — l'île est cousue par le rail pour la première fois.",
+    "es": "De Keelung a Kaohsiung en un día: la isla queda cosida por el ferrocarril por primera vez."
+  },
+  {
+    "path": "eras[4].events[2].title",
+    "zh-TW": "西來庵事件",
+    "en": "The Tapani (Xilai Temple) Incident",
+    "fr": "L'incident de Tapani",
+    "es": "El incidente de Tapani"
+  },
+  {
+    "path": "eras[4].events[2].desc",
+    "zh-TW": "最後一場大規模武裝抗日；此後反抗運動轉向政治與文化。",
+    "en": "The last large-scale armed uprising; resistance turns to politics and culture thereafter.",
+    "fr": "Le dernier grand soulèvement armé ; la résistance devient politique et culturelle.",
+    "es": "El último gran levantamiento armado; la resistencia se vuelve política y cultural."
+  },
+  {
+    "path": "eras[4].events[3].title",
+    "zh-TW": "台灣文化協會成立",
+    "en": "The Taiwan Cultural Association is founded",
+    "fr": "Fondation de l'Association culturelle de Taïwan",
+    "es": "Se funda la Asociación Cultural de Taiwán"
+  },
+  {
+    "path": "eras[4].events[3].desc",
+    "zh-TW": "蔣渭水與林獻堂發起，演講、讀報與議會請願啟蒙一整個世代。",
+    "en": "Founded by Chiang Wei-shui and Lin Hsien-tang; lectures, reading circles and parliament petitions awaken a generation.",
+    "fr": "Fondée par Chiang Wei-shui et Lin Hsien-tang ; conférences, cercles de lecture et pétitions éveillent une génération.",
+    "es": "Fundada por Chiang Wei-shui y Lin Hsien-tang; charlas, círculos de lectura y peticiones despiertan a una generación."
+  },
+  {
+    "path": "eras[4].events[4].title",
+    "zh-TW": "霧社事件",
+    "en": "The Musha (Wushe) Incident",
+    "fr": "L'incident de Wushe",
+    "es": "El incidente de Wushe"
+  },
+  {
+    "path": "eras[4].events[4].desc",
+    "zh-TW": "莫那·魯道率賽德克族人起事，日治時期規模最大的原住民武裝抗日；同年嘉南大圳完工。",
+    "en": "Mona Rudao leads the Seediq uprising, the largest Indigenous armed resistance of the era; the Chianan Canal is completed the same year.",
+    "fr": "Mona Rudao mène le soulèvement seediq, la plus grande résistance autochtone armée de l'époque ; le canal de Chianan est achevé la même année.",
+    "es": "Mona Rudao lidera el alzamiento seediq, la mayor resistencia indígena armada de la era; ese año se termina el canal de Chianan."
+  },
+  {
+    "path": "eras[4].events[5].title",
+    "zh-TW": "二戰結束",
+    "en": "World War II ends",
+    "fr": "Fin de la Seconde Guerre mondiale",
+    "es": "Termina la Segunda Guerra Mundial"
+  },
+  {
+    "path": "eras[4].events[5].desc",
+    "zh-TW": "日本投降，五十年殖民統治落幕。",
+    "en": "Japan surrenders; fifty years of colonial rule come to an end.",
+    "fr": "Le Japon capitule ; cinquante ans de domination coloniale s'achèvent.",
+    "es": "Japón se rinde; terminan cincuenta años de dominio colonial."
+  },
+  {
+    "path": "eras[4].figures[0].name",
+    "zh-TW": "蔣渭水",
+    "en": "Chiang Wei-shui",
+    "fr": "Chiang Wei-shui",
+    "es": "Chiang Wei-shui"
+  },
+  {
+    "path": "eras[4].figures[1].name",
+    "zh-TW": "八田與一",
+    "en": "Yoichi Hatta",
+    "fr": "Hatta Yoichi",
+    "es": "Yoichi Hatta"
+  },
+  {
+    "path": "eras[4].figures[2].name",
+    "zh-TW": "莫那·魯道",
+    "en": "Mona Rudao",
+    "fr": "Mona Rudao",
+    "es": "Mona Rudao"
+  },
+  {
+    "path": "eras[4].figures[3].name",
+    "zh-TW": "杜聰明",
+    "en": "Du Congming",
+    "fr": "Du Cong-ming",
+    "es": "Du Congming"
+  },
+  {
+    "path": "eras[4].figures[4].name",
+    "zh-TW": "賴和",
+    "en": "Lai Ho",
+    "fr": "Lai Ho",
+    "es": "Lai Ho"
+  },
+  {
+    "path": "eras[4].figures[5].name",
+    "zh-TW": "鄧雨賢",
+    "en": "Deng Yuxian",
+    "fr": "Deng Yu-xian",
+    "es": "Deng Yuxian"
+  },
+  {
+    "path": "eras[4].figures[6].name",
+    "zh-TW": "陳澄波",
+    "en": "Chen Cheng-po",
+    "fr": "Chen Cheng-po",
+    "es": "Chen Cheng-po"
+  },
+  {
+    "path": "eras[5].title",
+    "zh-TW": "戒嚴的年代",
+    "en": "The Martial Law Years",
+    "fr": "Les années de loi martiale",
+    "es": "Los años de la ley marcial"
+  },
+  {
+    "path": "eras[5].subtitle",
+    "zh-TW": "戰後台灣",
+    "en": "Postwar Taiwan",
+    "fr": "Taïwan d'après-guerre",
+    "es": "El Taiwán de posguerra"
+  },
+  {
+    "path": "eras[5].intro",
+    "zh-TW": "戰後的台灣在期待中迎來新政府，卻在 1947 年的槍聲裡碎裂。二二八之後是三十八年的戒嚴與白色恐怖；同一段時間，土地改革、加工出口區與十大建設把台灣推成「經濟奇蹟」。壓抑與起飛並存，是這個年代的兩張臉。",
+    "en": "Postwar Taiwan welcomed its new government with hope, only to be shattered by gunfire in 1947. After the 228 Incident came thirty-eight years of martial law and White Terror; in those same decades, land reform, export processing zones and the Ten Major Construction Projects propelled Taiwan into an 'economic miracle'. Repression and takeoff, side by side — the two faces of this era.",
+    "fr": "Taïwan d'après-guerre accueillit son nouveau gouvernement avec espoir, avant d'être brisée par les coups de feu de 1947. Après l'incident 228 vinrent trente-huit ans de loi martiale et de Terreur blanche ; dans les mêmes décennies, réforme agraire, zones franches d'exportation et Dix Grands Chantiers propulsèrent le « miracle économique ». Répression et décollage, côte à côte — les deux visages de cette époque.",
+    "es": "El Taiwán de posguerra recibió con esperanza a su nuevo gobierno, hasta que los disparos de 1947 lo quebraron. Tras el Incidente 228 vinieron treinta y ocho años de ley marcial y Terror Blanco; en esas mismas décadas, la reforma agraria, las zonas de procesamiento de exportaciones y las Diez Grandes Construcciones impulsaron el «milagro económico». Represión y despegue, las dos caras de esta era."
+  },
+  {
+    "path": "eras[5].events[0].title",
+    "zh-TW": "中華民國接收台灣",
+    "en": "The Republic of China takes over Taiwan",
+    "fr": "La République de Chine reprend Taïwan",
+    "es": "La República de China asume Taiwán"
+  },
+  {
+    "path": "eras[5].events[0].desc",
+    "zh-TW": "二戰結束，行政長官公署接收台灣，台灣人普遍抱著脫離殖民的期待。",
+    "en": "As WWII ends, the provincial administration takes over; Taiwanese widely hope for an end to colonial rule.",
+    "fr": "À la fin de la guerre, l'administration provinciale prend le relais ; les Taïwanais espèrent en finir avec le colonialisme.",
+    "es": "Al acabar la guerra, la administración provincial asume el control; los taiwaneses esperan dejar atrás el colonialismo."
+  },
+  {
+    "path": "eras[5].events[1].title",
+    "zh-TW": "二二八事件",
+    "en": "The 228 Incident",
+    "fr": "L'incident 228",
+    "es": "El Incidente 228"
+  },
+  {
+    "path": "eras[5].events[1].desc",
+    "zh-TW": "查緝私菸的衝突蔓延全島，政府鎮壓造成大量死傷，成為此後數十年的禁忌。",
+    "en": "A crackdown on contraband cigarettes ignites island-wide unrest; the government's suppression kills many and becomes a taboo for decades.",
+    "fr": "Une descente contre des cigarettes de contrebande embrase toute l'île ; la répression fait de nombreuses victimes et devient un tabou pour des décennies.",
+    "es": "Una redada contra cigarrillos de contrabando desata disturbios en toda la isla; la represión causa numerosas víctimas y se vuelve tabú durante décadas."
+  },
+  {
+    "path": "eras[5].events[2].title",
+    "zh-TW": "戒嚴與遷台",
+    "en": "Martial law and the retreat to Taiwan",
+    "fr": "Loi martiale et repli sur Taïwan",
+    "es": "Ley marcial y retirada a Taiwán"
+  },
+  {
+    "path": "eras[5].events[2].desc",
+    "zh-TW": "中華民國政府遷台；戒嚴令實施 38 年 56 天，白色恐怖時代開始。",
+    "en": "The ROC government retreats to Taiwan; martial law lasts 38 years and 56 days, and the White Terror begins.",
+    "fr": "Le gouvernement de la République de Chine se replie sur Taïwan ; la loi martiale durera 38 ans et 56 jours, la Terreur blanche commence.",
+    "es": "El gobierno de la República de China se retira a Taiwán; la ley marcial dura 38 años y 56 días y comienza el Terror Blanco."
+  },
+  {
+    "path": "eras[5].events[3].year",
+    "zh-TW": "1950 年代",
+    "en": "1950s",
+    "fr": "Années 1950",
+    "es": "Años 1950"
+  },
+  {
+    "path": "eras[5].events[3].title",
+    "zh-TW": "土地改革",
+    "en": "Land reform",
+    "fr": "Réforme agraire",
+    "es": "Reforma agraria"
+  },
+  {
+    "path": "eras[5].events[3].desc",
+    "zh-TW": "從三七五減租到耕者有其田，農村結構重組，為工業化鋪路。",
+    "en": "From rent reduction to 'land to the tiller', rural society is restructured, paving the way for industrialization.",
+    "fr": "De la baisse des fermages à « la terre au laboureur », les campagnes se restructurent, ouvrant la voie à l'industrialisation.",
+    "es": "De la rebaja de rentas al «la tierra para quien la trabaja»: el campo se reestructura y abre paso a la industrialización."
+  },
+  {
+    "path": "eras[5].events[4].title",
+    "zh-TW": "退出聯合國",
+    "en": "Leaving the United Nations",
+    "fr": "Départ de l'ONU",
+    "es": "Salida de la ONU"
+  },
+  {
+    "path": "eras[5].events[4].desc",
+    "zh-TW": "10 月 25 日，中華民國失去聯合國席位，台灣的國際處境劇變。",
+    "en": "On October 25 the ROC loses its UN seat; Taiwan's international standing changes drastically.",
+    "fr": "Le 25 octobre, la République de Chine perd son siège à l'ONU ; la position internationale de Taïwan bascule.",
+    "es": "El 25 de octubre la República de China pierde su asiento en la ONU; la posición internacional de Taiwán cambia drásticamente."
+  },
+  {
+    "path": "eras[5].events[5].title",
+    "zh-TW": "十大建設",
+    "en": "The Ten Major Construction Projects",
+    "fr": "Les Dix Grands Chantiers",
+    "es": "Las Diez Grandes Construcciones"
+  },
+  {
+    "path": "eras[5].events[5].desc",
+    "zh-TW": "石油危機中逆勢投資基礎建設，高速公路、大煉鋼廠與桃園機場陸續完成。",
+    "en": "Counter-cyclical infrastructure investment amid the oil crisis: the freeway, steel mill and Taoyuan airport follow.",
+    "fr": "Investissements d'infrastructure à contre-courant pendant la crise pétrolière : autoroute, aciérie et aéroport de Taoyuan.",
+    "es": "Inversión en infraestructuras a contracorriente durante la crisis del petróleo: autopista, acería y aeropuerto de Taoyuan."
+  },
+  {
+    "path": "eras[5].events[6].title",
+    "zh-TW": "美麗島事件",
+    "en": "The Formosa (Meilidao) Incident",
+    "fr": "L'incident de Formosa",
+    "es": "El incidente de Formosa"
+  },
+  {
+    "path": "eras[5].events[6].desc",
+    "zh-TW": "12 月 10 日高雄的人權遊行遭鎮壓；其後的大審判反而喚醒整個社會。",
+    "en": "A human-rights march in Kaohsiung on December 10 is suppressed; the trials that follow awaken society instead.",
+    "fr": "La marche pour les droits humains à Kaohsiung, le 10 décembre, est réprimée ; les procès qui suivent réveillent la société.",
+    "es": "La marcha por los derechos humanos en Kaohsiung el 10 de diciembre es reprimida; los juicios posteriores despiertan a la sociedad."
+  },
+  {
+    "path": "eras[5].events[7].title",
+    "zh-TW": "新竹科學園區成立",
+    "en": "The Hsinchu Science Park opens",
+    "fr": "Ouverture du parc scientifique de Hsinchu",
+    "es": "Abre el Parque Científico de Hsinchu"
+  },
+  {
+    "path": "eras[5].events[7].desc",
+    "zh-TW": "半導體產業在此起步，日後長成「護國群山」。",
+    "en": "The semiconductor industry takes root here, later growing into the 'sacred mountains protecting the nation'.",
+    "fr": "L'industrie des semi-conducteurs y prend racine, avant de devenir les « montagnes sacrées protégeant la nation ».",
+    "es": "La industria de semiconductores echa raíces aquí y crecerá hasta ser las «montañas que protegen la nación»."
+  },
+  {
+    "path": "eras[5].figures[0].name",
+    "zh-TW": "蔣中正",
+    "en": "Chiang Kai-shek",
+    "fr": "Tchang Kaï-chek",
+    "es": "Chiang Kai-shek"
+  },
+  {
+    "path": "eras[5].figures[1].name",
+    "zh-TW": "孫運璿",
+    "en": "Sun Yun-suan",
+    "fr": "Sun Yun-suan",
+    "es": "Sun Yun-suan"
+  },
+  {
+    "path": "eras[5].figures[2].name",
+    "zh-TW": "陳映真",
+    "en": "Chen Yingzhen",
+    "fr": "Chen Yingzhen",
+    "es": "Chen Yingzhen"
+  },
+  {
+    "path": "eras[5].figures[3].name",
+    "zh-TW": "三毛",
+    "en": "San Mao",
+    "fr": "San Mao",
+    "es": "San Mao"
+  },
+  {
+    "path": "eras[5].figures[4].name",
+    "zh-TW": "郭金發",
+    "en": "Kuo Chin-fa",
+    "fr": "Kuo Chin-fa",
+    "es": "Kuo Chin-fa"
+  },
+  {
+    "path": "eras[6].title",
+    "zh-TW": "寧靜革命",
+    "en": "The Quiet Revolution",
+    "fr": "La révolution tranquille",
+    "es": "La revolución silenciosa"
+  },
+  {
+    "path": "eras[6].subtitle",
+    "zh-TW": "民主化",
+    "en": "Democratization",
+    "fr": "Démocratisation",
+    "es": "Democratización"
+  },
+  {
+    "path": "eras[6].intro",
+    "zh-TW": "從解嚴到首次政黨輪替只用了十三年。街頭、法庭、國會與投票所輪流當主場，一部憲政體制在不流血的改革中被翻新——台灣用一場「寧靜革命」把自己變成民主國家。",
+    "en": "From the end of martial law to the first transfer of power took just thirteen years. Streets, courtrooms, parliament and polling booths took turns as the main stage while a constitutional order was rebuilt without bloodshed — Taiwan made itself a democracy through a 'quiet revolution'.",
+    "fr": "De la levée de la loi martiale à la première alternance, il ne fallut que treize ans. Rues, tribunaux, parlement et urnes se relayèrent comme scène principale tandis que l'ordre constitutionnel se refondait sans effusion de sang — Taïwan s'est faite démocratie par une « révolution tranquille ».",
+    "es": "Del fin de la ley marcial a la primera alternancia pasaron solo trece años. Calles, tribunales, parlamento y urnas se turnaron como escenario principal mientras el orden constitucional se renovaba sin derramar sangre: Taiwán se hizo democracia mediante una «revolución silenciosa»."
+  },
+  {
+    "path": "eras[6].events[0].title",
+    "zh-TW": "民進黨成立",
+    "en": "The DPP is founded",
+    "fr": "Fondation du PDP",
+    "es": "Se funda el PDP"
+  },
+  {
+    "path": "eras[6].events[0].desc",
+    "zh-TW": "9 月 28 日，戒嚴令尚未解除，第一個實質反對黨先誕生了。",
+    "en": "On September 28, with martial law still in force, the first real opposition party is born.",
+    "fr": "Le 28 septembre, la loi martiale encore en vigueur, le premier vrai parti d'opposition voit le jour.",
+    "es": "El 28 de septiembre, con la ley marcial aún vigente, nace el primer partido opositor real."
+  },
+  {
+    "path": "eras[6].events[1].title",
+    "zh-TW": "解除戒嚴",
+    "en": "Martial law is lifted",
+    "fr": "Levée de la loi martiale",
+    "es": "Se levanta la ley marcial"
+  },
+  {
+    "path": "eras[6].events[1].desc",
+    "zh-TW": "7 月 15 日，38 年戒嚴落幕。",
+    "en": "On July 15, thirty-eight years of martial law come to an end.",
+    "fr": "Le 15 juillet, trente-huit ans de loi martiale prennent fin.",
+    "es": "El 15 de julio terminan treinta y ocho años de ley marcial."
+  },
+  {
+    "path": "eras[6].events[2].title",
+    "zh-TW": "野百合學運",
+    "en": "The Wild Lily student movement",
+    "fr": "Le mouvement étudiant du Lys sauvage",
+    "es": "El movimiento estudiantil del Lirio Silvestre"
+  },
+  {
+    "path": "eras[6].events[2].desc",
+    "zh-TW": "3 月 16 日起，學生集結中正紀念堂廣場，要求國會全面改選、廢除臨時條款。",
+    "en": "From March 16, students fill Chiang Kai-shek Memorial plaza, demanding full parliamentary re-election and an end to the Temporary Provisions.",
+    "fr": "À partir du 16 mars, les étudiants occupent l'esplanade du mémorial Tchang Kaï-chek, exigeant le renouvellement complet du parlement.",
+    "es": "Desde el 16 de marzo los estudiantes llenan la plaza del Memorial de Chiang Kai-shek exigiendo la reelección total del parlamento."
+  },
+  {
+    "path": "eras[6].events[3].title",
+    "zh-TW": "憲政改革啟動",
+    "en": "Constitutional reform begins",
+    "fr": "Début de la réforme constitutionnelle",
+    "es": "Comienza la reforma constitucional"
+  },
+  {
+    "path": "eras[6].events[3].desc",
+    "zh-TW": "廢除動員戡亂時期臨時條款，「萬年國會」退場，隔年立法院全面改選。",
+    "en": "The Temporary Provisions are abolished and the 'eternal parliament' retires; the Legislative Yuan is fully re-elected the next year.",
+    "fr": "Les Dispositions temporaires sont abolies, le « parlement éternel » se retire ; le Yuan législatif est entièrement renouvelé l'année suivante.",
+    "es": "Se derogan las Disposiciones Temporales y el «parlamento eterno» se retira; al año siguiente se renueva todo el Yuan Legislativo."
+  },
+  {
+    "path": "eras[6].events[4].title",
+    "zh-TW": "首次總統直選",
+    "en": "The first direct presidential election",
+    "fr": "Première élection présidentielle directe",
+    "es": "Primera elección presidencial directa"
+  },
+  {
+    "path": "eras[6].events[4].desc",
+    "zh-TW": "3 月 23 日，台灣人第一次直接選出自己的總統。",
+    "en": "On March 23, the Taiwanese people directly elect their president for the first time.",
+    "fr": "Le 23 mars, les Taïwanais élisent directement leur président pour la première fois.",
+    "es": "El 23 de marzo, los taiwaneses eligen directamente a su presidente por primera vez."
+  },
+  {
+    "path": "eras[6].events[5].title",
+    "zh-TW": "首次政黨輪替",
+    "en": "The first transfer of power",
+    "fr": "Première alternance au pouvoir",
+    "es": "Primera alternancia en el poder"
+  },
+  {
+    "path": "eras[6].events[5].desc",
+    "zh-TW": "陳水扁當選總統，政權和平轉移，民主鞏固跨出關鍵一步。",
+    "en": "Chen Shui-bian wins the presidency; power changes hands peacefully — a key step in consolidating democracy.",
+    "fr": "Chen Shui-bian remporte la présidence ; le pouvoir change de mains pacifiquement — une étape clé de la consolidation démocratique.",
+    "es": "Chen Shui-bian gana la presidencia; el poder cambia de manos en paz, un paso clave para consolidar la democracia."
+  },
+  {
+    "path": "eras[6].figures[0].name",
+    "zh-TW": "李登輝",
+    "en": "Lee Teng-hui",
+    "fr": "Lee Teng-hui",
+    "es": "Lee Teng-hui"
+  },
+  {
+    "path": "eras[6].figures[1].name",
+    "zh-TW": "鄭南榕",
+    "en": "Zheng Nanrong",
+    "fr": "Zheng Nanrong",
+    "es": "Zheng Nanrong"
+  },
+  {
+    "path": "eras[6].figures[2].name",
+    "zh-TW": "施明德",
+    "en": "Shih Ming-te",
+    "fr": "Shih Ming-teh",
+    "es": "Shih Ming-teh"
+  },
+  {
+    "path": "eras[6].figures[3].name",
+    "zh-TW": "呂秀蓮",
+    "en": "Annette Lu Hsiu-lien",
+    "fr": "Annette Lu",
+    "es": "Annette Lu"
+  },
+  {
+    "path": "eras[6].figures[4].name",
+    "zh-TW": "陳菊",
+    "en": "Chen Chu",
+    "fr": "Chen Chu",
+    "es": "Chen Chu"
+  },
+  {
+    "path": "eras[7].yearsLabel",
+    "zh-TW": "2000–現在",
+    "en": "2000–present",
+    "fr": "2000–aujourd'hui",
+    "es": "2000–presente"
+  },
+  {
+    "path": "eras[7].title",
+    "zh-TW": "交會仍在進行",
+    "en": "The Crossroads Continues",
+    "fr": "La rencontre continue",
+    "es": "El cruce continúa"
+  },
+  {
+    "path": "eras[7].subtitle",
+    "zh-TW": "當代台灣",
+    "en": "Contemporary Taiwan",
+    "fr": "Taïwan contemporain",
+    "es": "Taiwán contemporáneo"
+  },
+  {
+    "path": "eras[7].intro",
+    "zh-TW": "政黨輪替成為日常，公民社會學會上街，也學會立法。半導體把這座島放進全世界的口袋，同婚合法化讓它成為亞洲第一；地緣張力沒有消失，但台灣人已經習慣一邊面對，一邊把日子過成自己的樣子。歷史沒有寫完——最新的一段，正在你我手上。",
+    "en": "Transfers of power became routine; civil society learned to take the streets and to legislate. Semiconductors put this island in everyone's pocket, and marriage equality made it Asia's first; geopolitical tension has not gone away, but the Taiwanese have learned to face it while living life on their own terms. History is not finished — its newest chapter is being written by you and me.",
+    "fr": "L'alternance est devenue routine ; la société civile a appris à descendre dans la rue comme à légiférer. Les semi-conducteurs ont mis cette île dans la poche du monde entier, et le mariage pour tous en a fait la première en Asie ; la tension géopolitique n'a pas disparu, mais les Taïwanais ont appris à l'affronter tout en vivant à leur façon. L'histoire n'est pas finie — son chapitre le plus récent s'écrit entre vous et moi.",
+    "es": "La alternancia se volvió rutina; la sociedad civil aprendió a salir a la calle y a legislar. Los semiconductores metieron esta isla en el bolsillo del mundo y el matrimonio igualitario la hizo primera en Asia; la tensión geopolítica no ha desaparecido, pero los taiwaneses han aprendido a afrontarla mientras viven a su manera. La historia no está terminada: su capítulo más nuevo se escribe entre tú y yo."
+  },
+  {
+    "path": "eras[7].events[0].title",
+    "zh-TW": "太陽花學運",
+    "en": "The Sunflower Movement",
+    "fr": "Le mouvement des Tournesols",
+    "es": "El Movimiento Girasol"
+  },
+  {
+    "path": "eras[7].events[0].desc",
+    "zh-TW": "學生佔領立法院 24 天，重新定義了公民參與。",
+    "en": "Students occupy the Legislative Yuan for 24 days, redefining civic participation.",
+    "fr": "Les étudiants occupent le Yuan législatif pendant 24 jours et redéfinissent la participation citoyenne.",
+    "es": "Los estudiantes ocupan el Yuan Legislativo durante 24 días y redefinen la participación ciudadana."
+  },
+  {
+    "path": "eras[7].events[1].title",
+    "zh-TW": "釋字第 748 號",
+    "en": "Interpretation No. 748",
+    "fr": "Interprétation n° 748",
+    "es": "Interpretación n.º 748"
+  },
+  {
+    "path": "eras[7].events[1].desc",
+    "zh-TW": "大法官宣告民法未保障同婚違憲——亞洲第一個由最高司法機關承認同婚權利的國家。",
+    "en": "The grand justices rule that excluding same-sex marriage is unconstitutional — a first for any top court in Asia.",
+    "fr": "Les grands juges déclarent inconstitutionnelle l'exclusion du mariage homosexuel — une première pour une haute cour en Asie.",
+    "es": "Los magistrados declaran inconstitucional excluir el matrimonio igualitario: primera vez en Asia que lo hace un alto tribunal."
+  },
+  {
+    "path": "eras[7].events[2].title",
+    "zh-TW": "國家人權博物館成立",
+    "en": "The National Human Rights Museum opens",
+    "fr": "Ouverture du Musée national des droits humains",
+    "es": "Abre el Museo Nacional de Derechos Humanos"
+  },
+  {
+    "path": "eras[7].events[2].desc",
+    "zh-TW": "白色恐怖的不義遺址成為面向公眾的記憶機構。",
+    "en": "Sites of White Terror injustice become public institutions of memory.",
+    "fr": "Les lieux d'injustice de la Terreur blanche deviennent des institutions publiques de mémoire.",
+    "es": "Los lugares de la injusticia del Terror Blanco se convierten en instituciones públicas de memoria."
+  },
+  {
+    "path": "eras[7].events[3].title",
+    "zh-TW": "同婚合法化",
+    "en": "Marriage equality becomes law",
+    "fr": "Le mariage pour tous devient loi",
+    "es": "El matrimonio igualitario es ley"
+  },
+  {
+    "path": "eras[7].events[3].desc",
+    "zh-TW": "5 月 24 日專法施行，台灣成為亞洲第一個同婚合法的國家。",
+    "en": "The special act takes effect on May 24; Taiwan becomes the first country in Asia to legalize same-sex marriage.",
+    "fr": "La loi spéciale entre en vigueur le 24 mai ; Taïwan devient le premier pays d'Asie à légaliser le mariage homosexuel.",
+    "es": "La ley especial entra en vigor el 24 de mayo; Taiwán es el primer país de Asia en legalizar el matrimonio igualitario."
+  },
+  {
+    "path": "eras[7].events[4].title",
+    "zh-TW": "大罷免",
+    "en": "The Great Recall",
+    "fr": "Le Grand Rappel",
+    "es": "La Gran Revocatoria"
+  },
+  {
+    "path": "eras[7].events[4].desc",
+    "zh-TW": "朝小野大的格局下爆發史上最大規模罷免行動，公民動能持續改寫規則。",
+    "en": "Under a divided government, the largest recall campaign in history erupts; civic energy keeps rewriting the rules.",
+    "fr": "Dans un contexte de gouvernement minoritaire éclate la plus grande campagne de rappel de l'histoire ; l'énergie citoyenne continue de réécrire les règles.",
+    "es": "Bajo un gobierno dividido estalla la mayor campaña revocatoria de la historia; la energía cívica sigue reescribiendo las reglas."
+  },
+  {
+    "path": "eras[7].figures[0].name",
+    "zh-TW": "陳水扁",
+    "en": "Chen Shui-bian",
+    "fr": "Chen Shui-bian",
+    "es": "Chen Shui-bian"
+  },
+  {
+    "path": "eras[7].figures[1].name",
+    "zh-TW": "馬英九",
+    "en": "Ma Ying-jeou",
+    "fr": "Ma Ying-jeou",
+    "es": "Ma Ying-jeou"
+  },
+  {
+    "path": "eras[7].figures[2].name",
+    "zh-TW": "蔡英文",
+    "en": "Tsai Ing-wen",
+    "fr": "Tsai Ing-wen",
+    "es": "Tsai Ing-wen"
+  },
+  {
+    "path": "eras[7].figures[3].name",
+    "zh-TW": "賴清德",
+    "en": "Lai Ching-te",
+    "fr": "Lai Ching-te",
+    "es": "Lai Ching-te"
+  }
+]

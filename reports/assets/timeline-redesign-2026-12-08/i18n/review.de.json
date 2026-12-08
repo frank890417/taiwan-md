@@ -1,0 +1,16 @@
+[
+  {
+    "path": "eras[3].intro",
+    "severity": "low",
+    "current": "dann Mengjia“",
+    "problem": "艋舺的 Mengjia 是普通話拼音讀法；TRANSLATION-de §2–3 原則是沿用英文既有羅馬化，英、法、西文版都用 Bangka（台語 Báng-kah，也是 Bangka Lungshan Temple 的通行寫法）。站上德文地名頁標題用 Mengjia，所以列低優先。",
+    "suggestion": "1684 wurde Taiwan vom Qing-Reich annektiert, blieb unter dem Überfahrtsverbot jedoch lange ein Randgebiet des Reiches. Zwei Jahrhunderte lang überquerten Siedler Welle um Welle den Schwarzwassergraben, und nacheinander blühten die Hafenstädte auf, die das Sprichwort „Erst Tainan, dann Lukang, dann Bangka“ aufzählt. Aufstände und bewaffnete Fehden rissen nicht ab. Erst mit der Öffnung der Häfen und der Erhebung zur eigenen Provinz im späten 19. Jahrhundert gewann Taiwan wieder an Bedeutung, für den Welthandel ebenso wie für die Verteidigungslinie des Reiches."
+  },
+  {
+    "path": "eras[4].figures[5].name",
+    "severity": "low",
+    "current": "Deng Yuxian",
+    "problem": "同一排人物德文版已把杜聰明寫成威妥瑪 Tu Tsung-ming、賴和寫成 Lai Ho，只有鄧雨賢留拼音 Deng Yuxian，前後不一。英文版也用 Deng Yuxian，所以可改可不改。",
+    "suggestion": "Teng Yu-hsien"
+  }
+]

@@ -18,8 +18,12 @@ lastVerified: 2026-03-23
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/society/wild-lily-students-cks-square-1990.webp'
+imageCredit: '台灣新生報 / Wikimedia Commons'
+imageLicense: 'OGDL-Taiwan-1.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%BE%9E%E4%BA%8C%E6%9C%88%E6%94%BF%E7%88%AD%E5%88%B0%E4%B8%89%E6%9C%88%E5%AD%B8%E9%81%8B_01.jpg'
 translatedFrom: 'Society/野百合學運.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:bc1d9c831c947934'
 sourceBodyHash: 'sha256:5699382224a6d5e2'
 translatedAt: '2026-11-04T18:45:08.684298+00:00'

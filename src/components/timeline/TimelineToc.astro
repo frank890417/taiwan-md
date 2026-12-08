@@ -1,0 +1,311 @@
+---
+/**
+ * TimelineToc — /timeline 的時代目錄（2026-12 改版，L2）。
+ *
+ * - 桌機（≥1024）：側邊常駐直排清單，sticky，top 對齊導覽列下緣再空 1.5rem（全站 --header-h，Header.astro 量的）。
+ *   自己不設寬度，模板的格線給它一欄。清單行首一條 1px 的線當軌道，目前那一章換成 2px 臺灣青。
+ * - 手機與平板（<1024）：一排可橫捲的黏頂錨點列，左右貼齊螢幕，高 44px；目前那一章底下 2px 臺灣青。
+ * - 方向全用邏輯屬性；ar 頁由頁面的 dir 決定軌道與起始邊。
+ * - 沒有 JS 時是普通錨點連結；有 JS 時用 IntersectionObserver 標出目前那一章（aria-current="location"）。
+ *
+ * 範本：src/components/travel/TravelToc.astro、src/styles/travel/layout.css（.tv-toc*）。
+ * 約定：reports/assets/timeline-redesign-2026-12-08/CONTRACT.md §4 TocProps、§5 掛鉤。
+ */
+interface TocItem {
+  /** 章的錨點 id（對到 <section id data-tl-chapter>） */
+  id: string;
+  /** '01'…'08' */
+  num: string;
+  label: string;
+}
+export interface Props {
+  /** nav 的 aria-label 與桌機清單上方的小標 */
+  label: string;
+  items: TocItem[];
+}
+const { label, items } = Astro.props as Props;
+---
+
+<nav class="tl-toc" aria-label={label} data-tl-toc>
+  <p class="tl-label tl-toc-label" aria-hidden="true">{label}</p>
+  <ol class="tl-toc-list">
+    {
+      items.map((it: TocItem) => (
+        <li class="tl-toc-item">
+          <a
+            class="tl-toc-link"
+            href={`#${it.id}`}
+            data-tl-toc-link={it.id}
+            data-ga-section="timeline_page"
+            data-ga-label="toc_link"
+          >
+            <span class="tl-toc-num">{it.num}</span>
+            <span class="tl-toc-text">{it.label}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ol>
+</nav>
+
+<style>
+  /* ── 手機與平板（<1024）：一排可橫捲的黏頂錨點列 ── */
+  .tl-toc {
+    position: sticky;
+    top: var(--header-h, 57px);
+    /* 壓過內容，低於全站導覽列（1001） */
+    z-index: 20;
+    /* 放在格線或 flex 裡時不被拉長，sticky 才會動 */
+    align-self: start;
+    /* 滿版：從置中的頁面欄往兩側撐到螢幕邊。模板的父層不是置中滿寬欄時，設 --tl-toc-bleed 蓋掉 */
+    margin-inline: var(--tl-toc-bleed, calc(50% - 50vw));
+    background: var(--id-paper);
+    border-block-end: 1px solid var(--id-line);
+  }
+  .tl-toc-label {
+    display: none;
+  }
+  .tl-toc-list {
+    display: flex;
+    gap: 0.25rem;
+    margin: 0;
+    /* 往下蓋住外框那條 1px 底線：目前那一項的 2px 線就壓在底線上，整排高 44px */
+    margin-block-end: -1px;
+    padding-block: 0;
+    padding-inline: var(--space-page-x, 1rem);
+    list-style: none;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .tl-toc-list::-webkit-scrollbar {
+    display: none;
+  }
+  .tl-toc-item {
+    flex: none;
+    margin: 0;
+  }
+  /* 全站 `main a` 會加底線、底內距與 transition: all（global.css，@layer base），這裡逐項蓋掉 */
+  .tl-toc-link {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: baseline;
+    align-content: center;
+    column-gap: 0.45rem;
+    min-height: 44px;
+    padding-block: 0;
+    padding-inline: 0.5rem;
+    border: 0;
+    border-block-end: 2px solid transparent;
+    font-family: var(--font-interface);
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.4;
+    white-space: nowrap;
+    color: var(--id-ink-2);
+    text-decoration: none;
+    transition:
+      color 0.15s ease,
+      border-color 0.15s ease;
+  }
+  .tl-toc-link:focus-visible {
+    /* 清單是捲動容器，往外畫的框會被切掉 */
+    outline-offset: -2px;
+  }
+  .tl-toc-link[aria-current] {
+    color: var(--id-ink-1);
+    border-block-end-color: var(--id-brand);
+  }
+  .tl-toc-num {
+    font-family: var(
+      --tl-font-num,
+      'IBM Plex Mono',
+      ui-monospace,
+      'SF Mono',
+      Menlo,
+      monospace
+    );
+    font-variant-numeric: tabular-nums;
+    font-size: 0.8em;
+    letter-spacing: 0.02em;
+    color: var(--id-ink-3);
+    transition: color 0.15s ease;
+  }
+  .tl-toc-link[aria-current] .tl-toc-num {
+    color: inherit;
+  }
+  @media (hover: hover) {
+    .tl-toc-link:hover,
+    .tl-toc-link:hover .tl-toc-num {
+      color: var(--id-ink-1);
+    }
+  }
+
+  /* ── 桌機（≥1024）：側邊常駐直排清單 ── */
+  @media (min-width: 1024px) {
+    .tl-toc {
+      top: calc(var(--header-h, 110px) + 1.5rem);
+      z-index: auto;
+      margin-inline: 0;
+      max-height: calc(100vh - var(--header-h, 110px) - 3rem);
+      overflow-y: auto;
+      overflow-x: hidden;
+      scrollbar-width: thin;
+      background: none;
+      border-block-end: 0;
+    }
+    .tl-toc-label {
+      display: block;
+      margin: 0;
+      margin-block-end: 0.75rem;
+    }
+    .tl-toc-list {
+      display: block;
+      margin-block-end: 0;
+      padding-inline: 0;
+      overflow: visible;
+      /* 軌道：1px 線；每項往外退 1px，讓目前那一項的 2px 線蓋在軌道上 */
+      border-inline-start: 1px solid var(--id-line);
+    }
+    .tl-toc-link {
+      grid-template-columns: auto minmax(0, 1fr);
+      column-gap: 0.6rem;
+      margin-inline-start: -1px;
+      padding-block: 0.6rem;
+      padding-inline: 0.85rem 0;
+      border-block-end: 0;
+      border-inline-start: 2px solid transparent;
+      font-size: 0.9rem;
+      white-space: normal;
+      overflow-wrap: break-word;
+    }
+    .tl-toc-link[aria-current] {
+      font-weight: 700;
+      border-inline-start-color: var(--id-brand);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tl-toc-link,
+    .tl-toc-num {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  // 目前讀到哪一章：在視窗裡畫一條判定線，「上緣已經過了這條線的最後一章」就是目前那一章。
+  // 判定線＝頂端被擋住的高度（--header-h；手機與平板再加這一排自己的高度）往下取可見區的 25%，
+  // 而且至少比錨點跳轉的落點（html 的 scroll-padding-top＋章的 scroll-margin-top，兩者相加）低一點，
+  // 點目錄跳過去的那一章一定會被判成目前那一章。
+  // IntersectionObserver 只看那條 1px 高的線：有章的上下緣跨過它時才重新判定，平常不做事。
+  const DESKTOP = '(min-width: 1024px)';
+  const REDUCE = '(prefers-reduced-motion: reduce)';
+
+  const chapters = Array.from(
+    document.querySelectorAll<HTMLElement>('[data-tl-chapter]'),
+  );
+
+  const px = (v: string) => {
+    const n = parseFloat(v);
+    return Number.isFinite(n) ? n : 0;
+  };
+
+  function setup(nav: HTMLElement) {
+    const list = nav.querySelector<HTMLElement>('.tl-toc-list');
+    const links = new Map<string, HTMLAnchorElement>();
+    nav
+      .querySelectorAll<HTMLAnchorElement>('[data-tl-toc-link]')
+      .forEach((a) => {
+        const id = a.dataset.tlTocLink;
+        if (id) links.set(id, a);
+      });
+    if (!links.size) return;
+
+    const desktop = window.matchMedia(DESKTOP);
+    const reduce = window.matchMedia(REDUCE);
+    let current: HTMLAnchorElement | null = null;
+    let line = 0;
+    let io: IntersectionObserver | null = null;
+
+    const measureLine = () => {
+      const vh = window.innerHeight;
+      const root = getComputedStyle(document.documentElement);
+      const covered =
+        px(root.getPropertyValue('--header-h')) +
+        (desktop.matches ? 0 : nav.offsetHeight);
+      const landing =
+        px(root.scrollPaddingTop) +
+        px(getComputedStyle(chapters[0]).scrollMarginTop);
+      const reading = covered + (vh - covered) * 0.25;
+      return Math.round(Math.min(vh - 1, Math.max(reading, landing + 8)));
+    };
+
+    // 手機那一排：目前那一項不在可見範圍時，只捲這一排自己。
+    // 不用「捲進視野」那支元素方法：它會連整頁一起捲，使用者正在捲頁時會被往回拉（2026-07-16 修過）。
+    // 位移用畫面座標的差值：scrollLeft 往大一律是往實體右邊捲，ltr 與 rtl 都一樣，rtl 不必另算。
+    const reveal = (a: HTMLAnchorElement) => {
+      if (!list || desktop.matches) return;
+      if (list.scrollWidth <= list.clientWidth + 1) return;
+      const r = a.getBoundingClientRect();
+      const box = list.getBoundingClientRect();
+      if (r.left >= box.left && r.right <= box.right) return;
+      // 捲到置中，前後兩章也看得到
+      const delta = r.left + r.width / 2 - (box.left + box.width / 2);
+      const behavior: ScrollBehavior = reduce.matches ? 'auto' : 'smooth';
+      list.scrollBy({ left: delta, behavior });
+    };
+
+    const mark = (a: HTMLAnchorElement | null) => {
+      if (a === current) return;
+      current = a;
+      links.forEach((el) => {
+        if (el === a) el.setAttribute('aria-current', 'location');
+        else el.removeAttribute('aria-current');
+      });
+      if (a) reveal(a);
+    };
+
+    const pick = () => {
+      let hit: HTMLElement | null = null;
+      for (const s of chapters) {
+        const r = s.getBoundingClientRect();
+        if (r.height > 0 && r.top <= line) hit = s;
+      }
+      mark(hit ? (links.get(hit.id) ?? null) : null);
+    };
+
+    const observe = () => {
+      io?.disconnect();
+      line = measureLine();
+      const below = Math.max(0, window.innerHeight - line - 1);
+      const watcher = new IntersectionObserver(pick, {
+        rootMargin: `-${line}px 0px -${below}px 0px`,
+      });
+      chapters.forEach((s) => watcher.observe(s));
+      io = watcher;
+    };
+
+    observe();
+
+    // 視窗大小變了（含跨過 1024 斷點、手機網址列收合）就重量判定線
+    let timer = 0;
+    window.addEventListener(
+      'resize',
+      () => {
+        window.clearTimeout(timer);
+        timer = window.setTimeout(observe, 150);
+      },
+      { passive: true },
+    );
+    // 判定線剛好落在章與章之間的空白、又一次跳到另一段空白時，線上沒有東西進出；捲動停下時補判一次
+    window.addEventListener('scrollend', pick, { passive: true });
+  }
+
+  if (chapters.length && 'IntersectionObserver' in window) {
+    document
+      .querySelectorAll<HTMLElement>('[data-tl-toc]')
+      .forEach((nav) => setup(nav));
+  }
+</script>

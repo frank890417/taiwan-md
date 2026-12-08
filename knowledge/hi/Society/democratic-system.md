@@ -20,8 +20,12 @@ created: 2026-03-17
 readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
+image: '/article-images/society/presidential-office-judicial-yuan-aerial-2005.webp'
+imageCredit: 'Allen Timothy Chang / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Presidential_Building_and_Judicial_Yuan_Building_20050702.jpg'
 translatedFrom: 'Society/民主制度.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:a8881c70e208776a'
 sourceBodyHash: 'sha256:aa50a47b41dff196'
 translatedAt: '2026-11-06T02:40:36+08:00'

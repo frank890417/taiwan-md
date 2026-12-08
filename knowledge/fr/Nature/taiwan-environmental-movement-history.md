@@ -19,8 +19,12 @@ lastVerified: 2026-03-20
 lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
+image: '/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp'
+imageCredit: '陳裕琪 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8B%E5%8F%8D%E6%A0%B8%E5%A4%A7%E9%81%8A%E8%A1%8C_%E5%A4%A7%E8%82%9A%E5%AD%90%E9%9A%8A.jpg'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '50face4e0'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:cbbf72d4561854f5'
 sourceBodyHash: 'sha256:3fd7536d13ffa312'
 translatedAt: '2026-11-04T14:27:05.242381+00:00'

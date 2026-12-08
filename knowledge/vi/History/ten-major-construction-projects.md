@@ -20,8 +20,12 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
+image: '/article-images/history/north-link-railway-opening-train-1980.webp'
+imageCredit: '行政院新聞局 / Wikimedia Commons'
+imageLicense: 'CC BY 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8C%97%E8%BF%B4%E9%90%B5%E8%B7%AF%E9%80%9A%E8%BB%8ADR2700%E5%9E%8B%E6%9F%B4%E6%B2%B9%E8%BB%8A%E6%96%BC%E5%8D%97%E8%81%96%E6%B9%96%E7%AB%99.jpg'
 translatedFrom: 'History/十大建設.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:c56d8ded11ccacaf'
 sourceBodyHash: 'sha256:b63c0b30d24f0d0a'
 translatedAt: '2026-11-06T14:34:39.298769+00:00'

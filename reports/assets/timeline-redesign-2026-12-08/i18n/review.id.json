@@ -1,0 +1,30 @@
+[
+  {
+    "path": "eras[4].figures[4].name",
+    "severity": "medium",
+    "current": "Lai He",
+    "problem": "賴和寫成中國的漢語拼音「Lai He」。依據是 id 規範 TL;DR #4 與 §2（台灣人物用威妥瑪拼音，不用中國的漢語拼音；§6 列為中度），不是站上的用量：站上 id 文章「Lai He」58 次、「Lai Ho」20 次，兩種都有。原文對照的 en 欄是「Lai Ho」，他本人那篇的 slug 也是 lai-ho-father-of-taiwanese-literature。另外：這位人物在 id 站上的文章標題目前也用同一個拼法，只改人物名而不改文章標題，名字會跟點進去的文章標題對不上，建議兩邊一起改。",
+    "suggestion": "Lai Ho"
+  },
+  {
+    "path": "eras[4].figures[3].name",
+    "severity": "medium",
+    "current": "Du Cong-ming",
+    "problem": "杜聰明寫成「Du Cong-ming」：漢語拼音的音節加上威妥瑪的連字號，兩套混用。依 id 規範 TL;DR #4 應用威妥瑪拼音。站上 id 文章「Tu Tsung-ming」27 次（包括他本人那篇的內文）、「Du Cong-ming」5 次。en 欄是拼音「Du Congming」，所以這條的依據是 id 規範，不是英文。另外：這位人物在 id 站上的文章標題目前也用同一個拼法，只改人物名而不改文章標題，名字會跟點進去的文章標題對不上，建議兩邊一起改。",
+    "suggestion": "Tu Tsung-ming"
+  },
+  {
+    "path": "eras[4].figures[5].name",
+    "severity": "low",
+    "current": "Deng Yuxian",
+    "problem": "鄧雨賢寫成漢語拼音「Deng Yuxian」，依 id 規範 TL;DR #4 應用威妥瑪拼音「Teng Yu-hsien」。四筆裡這筆最弱，所以只列 low：en 欄同樣是拼音，站上 id 文章「Deng Yuxian」30 次、「Teng Yu-hsien」8 次（後者見於音樂類文章與 People Hub）。另外：這位人物在 id 站上的文章標題目前也用同一個拼法，只改人物名而不改文章標題，名字會跟點進去的文章標題對不上，建議兩邊一起改。",
+    "suggestion": "Teng Yu-hsien"
+  },
+  {
+    "path": "eras[5].figures[4].name",
+    "severity": "medium",
+    "current": "Guo Jin-fa",
+    "problem": "郭金發寫成「Guo Jin-fa」，是漢語拼音加連字號的混合寫法。en 欄是「Kuo Chin-fa」，站上 id 文章「Kuo Chin-fa」32 次、「Guo Jin-fa」1 次，他本人那篇的 slug 是 kuo-chin-fa-taiwanese-singer。依據同為 id 規範 TL;DR #4。另外：這位人物在 id 站上的文章標題目前也用同一個拼法，只改人物名而不改文章標題，名字會跟點進去的文章標題對不上，建議兩邊一起改。",
+    "suggestion": "Kuo Chin-fa"
+  }
+]

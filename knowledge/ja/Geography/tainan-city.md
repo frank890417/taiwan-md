@@ -34,8 +34,12 @@ lastHumanReview: false
 featured: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/geography/chihkan-tower-tainan-dusk-2018.webp'
+imageCredit: 'Kdm852 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Chihkan_Tower,_Tainan_at_dusk.jpg'
 translatedFrom: 'Geography/台南市.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:a92ec79c444536b4'
 sourceBodyHash: 'sha256:2dcae5a0df1cbb16'
 translatedAt: '2026-05-19T05:08:06+08:00'

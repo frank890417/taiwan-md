@@ -20,8 +20,12 @@ lastVerified: 2026-03-19
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/society/ctv-auricon-news-film-camera-2015.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Bach_Auricon_PRO-600_Special_of_China_TV_20150912_1.jpg'
 translatedFrom: 'Society/台灣媒體與新聞自由.md'
-sourceCommitSha: 'b3d91b836c'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:582905028c9e4b0e'
 sourceBodyHash: 'sha256:cbd2decd38c4f756'
 translatedAt: '2026-12-04T20:51:58.441773+00:00'

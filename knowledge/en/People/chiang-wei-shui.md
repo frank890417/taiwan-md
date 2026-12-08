@@ -21,8 +21,12 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/people/chiang-wei-shui-portrait-1922.webp'
+imageCredit: '佚名 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Chiang_Wei-shui_photo.jpg'
 translatedFrom: 'People/蔣渭水.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:01b765cf1533e92c'
 sourceBodyHash: 'sha256:70dc8164d3983fc6'
 translatedAt: '2026-09-21T21:38:54+08:00'

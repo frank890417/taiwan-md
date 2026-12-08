@@ -1,0 +1,51 @@
+[
+  {
+    "path": "eras[5].events[4].desc",
+    "severity": "high",
+    "current": "Trung Hoa Dân Quốc mất ghế",
+    "problem": "1971 年聯合國席位一句單寫「Trung Hoa Dân Quốc」。vi 規範 §1（中華民國列）明定：語境可能與中華人民共和國混淆時，不可單用「Trung Hoa Dân Quốc」，要寫「Trung Hoa Dân Quốc (Đài Loan)」。§11 白名單只豁免 1949 年以前、憲法與機構正式名稱的用法，1971 年不在其內；席位轉給中華人民共和國正是最容易混淆兩個「Trung Hoa」的語境。印尼文同一句已寫「Republik Tiongkok (Taiwan)」。1945 年與 1949 年那兩條屬白名單範圍，不必改。（站上 vi 文章也有幾處單寫，是既有習慣，不是規範允許。）",
+    "suggestion": "Ngày 25 tháng 10, Trung Hoa Dân Quốc (Đài Loan) mất ghế tại Liên Hợp Quốc; vị thế quốc tế của Đài Loan thay đổi đột ngột."
+  },
+  {
+    "path": "eras[3].events[4].title",
+    "severity": "medium",
+    "current": "Đài Loan được nâng lên thành tỉnh",
+    "problem": "史實正確（1885 年清朝建省），也不是規範禁用詞，問題在清晰度與跨語一致：事件標題可能脫離章節單獨被讀到，「Đài Loan được nâng lên thành tỉnh」沒說是哪個政權的省，「nâng lên」（升格）又帶正面評價，原文「台灣建省」是中性的。印尼文同條已寫「Taiwan Menjadi Provinsi Qing」，越南文補上「nhà Thanh」後兩語一致，也跟本譯稿 eras[3].intro 在帝國語境下說「lập tỉnh」相呼應。",
+    "suggestion": "Đài Loan trở thành một tỉnh của nhà Thanh"
+  },
+  {
+    "path": "eras[7].intro",
+    "severity": "medium",
+    "current": "trở thành nơi đầu tiên ở châu Á",
+    "problem": "這句中文只寫「亞洲第一」，譯成「nơi」（地方）不算誤譯，問題是跟同一份譯稿 eras[7].events[3].desc 的「quốc gia đầu tiên ở châu Á」不一致；站上 vi 文章「quốc gia đầu tiên ở châu Á」出現 9 次，「nơi đầu tiên ở châu Á」只有 1 次。（審稿人判斷，規範沒有明寫：用「nơi」閃避「quốc gia」，讀起來像越南媒體不稱台灣為國家的寫法，跟 vi 規範 §1「自然地稱台灣為 quốc gia」的方向相反。）",
+    "suggestion": "Chuyển giao quyền lực giữa các đảng đã thành chuyện thường ngày; xã hội dân sự học được cách xuống đường, và cũng học được cách làm luật. Những con chip bán dẫn đưa hòn đảo này vào túi áo của cả thế giới, còn việc hợp pháp hóa hôn nhân đồng giới khiến Đài Loan trở thành quốc gia đầu tiên ở châu Á làm được điều đó; căng thẳng địa chính trị chưa hề biến mất, nhưng người Đài Loan đã quen vừa đối diện với nó, vừa sống cuộc đời theo cách của riêng mình. Lịch sử vẫn chưa viết xong — chương mới nhất đang nằm trong tay bạn và tôi."
+  },
+  {
+    "path": "eras[0].intro",
+    "severity": "low",
+    "current": "quê hương gốc của ngữ tộc Nam Đảo",
+    "problem": "越南語言學裡「ngữ tộc」指語系底下的語族分支（例如 ngữ tộc Malay-Polynesia）；南島語系是「ngữ hệ Nam Đảo」。中文「南島語族」在這裡指說南島語的人群，對應越南文是「các dân tộc Nam Đảo / người Nam Đảo」，vi 規範 §4、§5 也用「dân tộc Nam Đảo」。站上 vi 文章「ngữ tộc Nam Đảo」也出現 17 次，是既有慣用，所以列 low。",
+    "suggestion": "Từ rất lâu trước khi bất kỳ chính quyền nào đặt chân đến, hòn đảo này đã mang trong mình ba vạn năm câu chuyện của con người. Những người thuộc văn hóa Changbin từng ghè đẽo công cụ đá trong động Bát Tiên; sáu nghìn năm trước, các làng của văn hóa Dapenkeng bắt đầu làm nông. Ngôn ngữ học và khảo cổ học cùng chỉ về một điều: Đài Loan rất có thể là quê hương gốc của các dân tộc Nam Đảo — bốn trăm triệu người ngày nay, từ Madagascar đến đảo Phục Sinh, đều có gốc rễ ngôn ngữ nối về hòn đảo này. Các dân tộc bản địa không phải lời chú thích bên lề của “thời tiền sử”, mà là những chủ thể vẫn tiếp tục sống cho đến tận hôm nay."
+  },
+  {
+    "path": "eras[0].events[1].desc",
+    "severity": "low",
+    "current": "nơi ngữ tộc Nam Đảo có thể đã khởi đầu cuộc lan tỏa của mình",
+    "problem": "同 eras[0].intro：「ngữ tộc」層級用錯，改成「các dân tộc Nam Đảo」；順手去掉「cuộc lan tỏa của mình」的翻譯腔。「có thể」（可能）保留，對應原文的「可能原鄉」。",
+    "suggestion": "Các làng nông nghiệp thời đồ đá mới xuất hiện; Đài Loan được xem là nơi các dân tộc Nam Đảo có thể đã bắt đầu lan tỏa."
+  },
+  {
+    "path": "eras[3].intro",
+    "severity": "low",
+    "current": "vượt qua “rãnh nước đen” Hắc Thủy Câu",
+    "problem": "「rãnh nước」在越南文一般指路邊排水溝，「nước đen」又常指污水，「rãnh nước đen」讀起來像黑水排水溝，失去海峽險流的意思。站上 vi 既有寫法是不加註的「vượt qua Hắc Thủy Câu」；建議沿用，只加「vùng biển」（海域）點出是海。屬註解寫法的取捨，列 low。",
+    "suggestion": "Năm 1684, nhà Thanh sáp nhập Đài Loan vào lãnh thổ của mình, nhưng vì lệnh cấm vượt biển, hòn đảo suốt một thời gian dài chỉ là vùng biên viễn của đế quốc. Trong hai trăm năm, hết đợt này đến đợt khác, người di cư liều mình vượt qua vùng biển Hắc Thủy Câu, và các thương cảng lần lượt nổi lên theo thứ tự “nhất Đài Nam, nhì Lộc Cảng, tam Bangka”; dân biến và xung đột vũ trang giữa các phe nhóm không lúc nào ngớt. Phải đến khi mở cảng và lập tỉnh vào cuối thế kỷ 19, Đài Loan mới lại trở nên quan trọng đối với thương mại thế giới và tuyến phòng thủ của đế quốc."
+  },
+  {
+    "path": "eras[3].events[3].title",
+    "severity": "low",
+    "current": "Sự kiện Mẫu Đơn",
+    "problem": "「Mẫu Đơn」單獨出現就是「牡丹花」，讀者看不出是地名（排灣族的牡丹社）。站上 vi 文章寫這個事件用的是「Sự kiện Mudan」（en 欄也是 Mudan Incident），沒有「Mẫu Đơn」的用例。",
+    "suggestion": "Sự kiện Mudan"
+  }
+]

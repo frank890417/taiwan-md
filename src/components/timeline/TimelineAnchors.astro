@@ -1,0 +1,368 @@
+---
+/**
+ * TimelineAnchors — /timeline 每一章的主幹文章大卡（小標「從這篇讀起」）。
+ *
+ * 卡片一律是共用的 <ArticleCard density="premium">（封面在上），這裡不寫卡片 markup。
+ * 封面一定有值：文章封面，沒有就用分類花磚 512 版（src/utils/article-thumb.ts 的 coverOrTile）。
+ * 是花磚時卡片根元素多一個 is-tile，封面改成「磚高＝封面框高、橫向重複、置中」，看得到整片磚的主圖案
+ * （旅遊手冊主打大卡的做法，src/styles/travel/articles.css 的 .tw-tile-hero）。
+ *
+ * 傳給 ArticleCard 的值照舊模板（timeline.template.astro 改版前 L363–394）的算法：分類名、圖示、分類色
+ * 從 getCategoryConfigs(t) 取；閱讀分鐘「{n} {latest.minRead}」；腳註數、查證狀態直接傳文章摘要的欄位。
+ * 兩處不同：
+ *   - 分類色不再墊寫死的灰色備援（缺分類設定時讓 ArticleCard 用它自己的預設色）。
+ *   - 沒有閱讀分鐘時 premium 的 CTA 會退回 ArticleCard 寫死的中文「閱讀全文」，非中文頁會漏中文；
+ *     改給 timeline.prologueSourceCta（13 語都有的「讀這篇／Read the article」）。
+ *
+ * 排法：auto-fit 格線，容器夠寬時兩篇並排，只有一篇時那一張佔滿容器（模板會把只有一篇的章放進半寬的格子）。
+ * 顏色只用 --id-*；ArticleCard 寫死的圓角、陰影、hover 浮起、白底、查證狀態色在這裡蓋掉。
+ * 深色模式另有一段：dark-polish.css 的 [class*='card']（權重 0,6,0）會替卡片每一層鋪半透明底，要用更高的權重歸零。
+ */
+import ArticleCard from '../ArticleCard.astro';
+import type { ArticleSummary } from '../../utils/articles-index';
+import { getCategoryConfigs } from '../../utils/categoryConfig';
+import { coverOrTile } from '../../utils/article-thumb';
+import { useTranslations } from '../../i18n/utils';
+import type { Lang } from '../../types';
+
+interface ReadingItem {
+  entry: ArticleSummary;
+  href: string;
+  image?: string;
+}
+export interface Props {
+  lang: string;
+  label: string;
+  items: ReadingItem[];
+  eager?: boolean;
+}
+
+const { lang, label, items, eager = false } = Astro.props;
+const t = useTranslations(lang as Lang);
+const cats = getCategoryConfigs(t);
+const minRead = t('latest.minRead');
+const readFallback = t('timeline.prologueSourceCta');
+
+// 封面裁切焦點：封面框是 2:1（手機 3:1），預設置中裁。主體不在中間、置中會被切掉的圖登記在這裡，
+// 用 class 把 background-position 往上移（2026-12-08 第二輪逐張看過 12 張大卡的 2:1／3:1 裁切）：
+//   - 戒嚴佈告：標題「臺灣省政府／臺灣省警備總司令部／佈告」在上半，置中裁到手機只剩一角 → 靠上
+//   - 同婚彩虹旗：三行標語在 23–65% 高，手機 3:1 置中時第一行貼著上緣 → 40%
+// 這份對照表之後應該搬到資料層（例如文章 frontmatter 加一個封面焦點欄位），不該長在元件裡。
+const COVER_FOCUS: Record<string, string> = {
+  '/article-images/history/martial-law-proclamation-1949.webp': 'tl-focus-top',
+  '/article-images/society/same-sex-marriage-bill-rainbow-flag-2019.webp':
+    'tl-focus-upper',
+};
+
+// 同一章第二次出現同一片分類磚（例：二二八與戒嚴都是歷史磚、並排）：加 is-tile-alt，
+// 磚改從框的起點鋪（第一張是置中），兩張讀起來是同一面牆上錯開的兩段，不是同一張圖印兩次
+const seenTiles = new Map<string, number>();
+const cards = items.map(({ entry, href, image }) => {
+  const cfg = cats[entry.category];
+  const cover = coverOrTile(image, entry.category);
+  let alt = false;
+  if (cover.isTile && cover.src) {
+    const n = seenTiles.get(cover.src) ?? 0;
+    seenTiles.set(cover.src, n + 1);
+    alt = n % 2 === 1;
+  }
+  const hasMinutes = Boolean(entry.readingTime);
+  return {
+    entry,
+    href,
+    cfg,
+    cover,
+    // tl-anchor-noread：沒有閱讀分鐘、CTA 換成「讀這篇」時，這句用介面字型（等寬字只給數字）
+    extraClass: [
+      'tl-anchor',
+      cover.isTile && 'is-tile',
+      alt && 'is-tile-alt',
+      !hasMinutes && 'tl-anchor-noread',
+      !cover.isTile && cover.src && COVER_FOCUS[cover.src],
+    ]
+      .filter(Boolean)
+      .join(' '),
+    readingTime: hasMinutes ? `${entry.readingTime} ${minRead}` : readFallback,
+  };
+});
+---
+
+{
+  cards.length > 0 && (
+    <div class="tl-anchors">
+      <h3 class="tl-label">{label}</h3>
+      <div class="tl-anchors-grid">
+        {cards.map(({ entry, href, cfg, cover, extraClass, readingTime }) => (
+          <ArticleCard
+            density="premium"
+            href={href}
+            title={entry.title}
+            description={entry.description}
+            categoryLabel={cfg?.name}
+            categoryIcon={cfg?.icon}
+            categoryColor={cfg?.color}
+            coverImage={cover.src}
+            imageLoading={eager ? 'eager' : 'lazy'}
+            readingTime={readingTime}
+            footnotes={entry.footnotes}
+            curation={entry.curation}
+            curationReason={entry.curationReason}
+            titleTag="h4"
+            openIn="same-tab"
+            extraClass={extraClass}
+            dataAttrs={{ 'data-ga-section': 'timeline_page' }}
+          />
+        ))}
+      </div>
+    </div>
+  )
+}
+
+<style>
+  .tl-anchors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: var(--space-4);
+    margin-block-start: 0.75rem;
+  }
+
+  /* ── 卡片外框：1px 線、8px 圓角、不加陰影、hover 不浮起 ── */
+  .tl-anchors-grid :global(.article-card.is-premium.tl-anchor) {
+    min-inline-size: 0;
+    margin: 0;
+    border: 1px solid var(--id-line);
+    border-radius: 8px;
+    background: var(--id-paper);
+    color: var(--id-ink-1);
+    text-decoration: none;
+    box-shadow: none;
+    transform: none;
+    transition: border-color 0.16s;
+  }
+  .tl-anchors-grid :global(.article-card.is-premium.tl-anchor:hover) {
+    border-color: var(--id-line-strong);
+    background: var(--id-paper);
+    box-shadow: none;
+    transform: none;
+  }
+  .tl-anchors-grid :global(.article-card.is-premium.tl-anchor:focus-visible) {
+    outline: 2px solid var(--id-brand);
+    outline-offset: 2px;
+  }
+
+  /* ── 封面：框高跟著卡寬（2:1），寬卡最高 16rem ── */
+  .tl-anchors-grid :global(.article-card.tl-anchor .article-card-hero) {
+    block-size: auto;
+    aspect-ratio: 2 / 1;
+    max-block-size: 16rem;
+    background-color: var(--id-paper-3);
+  }
+  /* 照片封面的裁切焦點（對照表在 frontmatter 的 COVER_FOCUS）。橫向都是置中，只往上移 */
+  .tl-anchors-grid
+    :global(.article-card.tl-anchor.tl-focus-top .article-card-hero) {
+    background-position: 50% 0%;
+  }
+  .tl-anchors-grid
+    :global(.article-card.tl-anchor.tl-focus-upper .article-card-hero) {
+    background-position: 50% 40%;
+  }
+  /* 分類花磚當封面：cover 會把方磚放大到框寬、裁掉上下，四角的花被切掉；
+     改成磚高＝框高、橫向重複、置中，整片磚的圖樣都在。磚上不加深色漸層。
+     ArticleCard 的封面是 inline background-image（只寫 image 一項），size／repeat／position 不必 !important。 */
+  .tl-anchors-grid :global(.article-card.tl-anchor.is-tile .article-card-hero) {
+    background-color: var(--id-paper-2);
+    background-position: center;
+    background-size: auto 100%;
+    background-repeat: repeat-x;
+  }
+  /* 同一章的第二片同款磚從框的起點鋪：框是 2:1 時剛好跟置中的那張錯開半片磚 */
+  .tl-anchors-grid
+    :global(.article-card.tl-anchor.is-tile.is-tile-alt .article-card-hero) {
+    background-position: 0 0;
+  }
+  .tl-anchors-grid
+    :global(.article-card.tl-anchor.is-tile .article-card-hero-overlay) {
+    display: none;
+  }
+
+  /* ── 內文 ── */
+  .tl-anchors-grid :global(.article-card.tl-anchor .article-card-body) {
+    padding: 1rem 1.25rem 1.25rem;
+    gap: 0.5rem;
+  }
+  /* 分類與查證狀態兩顆標籤：窄卡擠不下時換行，不要被卡片裁掉 */
+  .tl-anchors-grid :global(.article-card.tl-anchor .article-card-premrow) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.5rem;
+    max-inline-size: 100%;
+  }
+  .tl-anchors-grid :global(.article-card.tl-anchor .article-card-badge) {
+    white-space: nowrap;
+    padding: 0.2rem 0.55rem;
+    border-radius: 16px;
+    letter-spacing: 0.06em;
+  }
+  .tl-anchors-grid :global(.article-card.tl-anchor .article-card-stage) {
+    flex-shrink: 1;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    padding: 0.16rem 0.5rem;
+    border-radius: 16px;
+    text-transform: none;
+    letter-spacing: 0.02em;
+    white-space: normal;
+  }
+  .tl-anchors-grid
+    :global(.article-card.tl-anchor .article-card-stage.is-incubating) {
+    border: 1px dashed var(--id-line-strong);
+    background: var(--id-paper-2);
+    color: var(--id-ink-2);
+  }
+  .tl-anchors-grid
+    :global(.article-card.tl-anchor .article-card-stage.is-verified) {
+    border: 1px solid var(--id-line-strong);
+    background: var(--id-paper-2);
+    color: var(--id-ink-1);
+  }
+  .tl-anchors-grid
+    :global(.article-card.tl-anchor .article-card-stage.is-standard) {
+    border: 1px solid var(--id-line);
+    background: var(--id-paper);
+    color: var(--id-ink-3);
+  }
+  .tl-anchors-grid :global(.article-card.tl-anchor .article-card-title) {
+    margin: 0;
+    font-family: var(--font-title);
+    font-size: 1.2rem;
+    line-height: 1.45;
+    color: var(--id-ink-1);
+    -webkit-line-clamp: 3;
+    transition: color 0.16s;
+  }
+  .tl-anchors-grid :global(.article-card.tl-anchor:hover .article-card-title),
+  .tl-anchors-grid
+    :global(.article-card.tl-anchor:focus-visible .article-card-title) {
+    color: var(--id-brand);
+  }
+  .tl-anchors-grid :global(.article-card.tl-anchor .article-card-desc) {
+    margin: 0;
+    font-family: var(--font-reading);
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: var(--id-ink-2);
+    -webkit-line-clamp: 3;
+  }
+  .tl-anchors-grid :global(.article-card.tl-anchor .article-card-cta-label) {
+    font-family: var(
+      --tl-font-num,
+      'IBM Plex Mono',
+      ui-monospace,
+      'SF Mono',
+      Menlo,
+      monospace
+    );
+    font-variant-numeric: tabular-nums;
+    font-weight: 500;
+  }
+  .tl-anchors-grid
+    :global(.article-card.tl-anchor.tl-anchor-noread .article-card-cta-label) {
+    font-family: var(--font-interface);
+    font-variant-numeric: normal;
+    font-weight: 600;
+  }
+
+  /* ── 手機：封面 3:1、描述最多兩行（第二輪縮短頁長；大卡仍是圖在上） ── */
+  @media (max-width: 719.98px) {
+    .tl-anchors-grid :global(.article-card.tl-anchor .article-card-hero) {
+      aspect-ratio: 3 / 1;
+    }
+    .tl-anchors-grid :global(.article-card.tl-anchor .article-card-desc) {
+      -webkit-line-clamp: 2;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tl-anchors-grid :global(.article-card.tl-anchor),
+    .tl-anchors-grid :global(.article-card.tl-anchor .article-card-title) {
+      transition: none;
+    }
+  }
+
+  /* ── 深色模式：dark-polish.css 的 [class*='card']（0,6,0）會替卡片根元素與每一層鋪 6% 底、
+     把框線換成 --color-border。下面每條都至少 0,7,0 才贏得過；顏色仍只用 --id-*。 ── */
+  :global(
+    :root[data-theme='dark']
+      .tl-anchors-grid
+      .article-card.article-card.is-premium.tl-anchor
+  ) {
+    background-color: var(--id-paper);
+    border-color: var(--id-line);
+  }
+  :global(
+    :root[data-theme='dark']
+      .tl-anchors-grid
+      .article-card.article-card.is-premium.tl-anchor:hover
+  ) {
+    background-color: var(--id-paper);
+    border-color: var(--id-line-strong);
+  }
+  :global(
+    :root[data-theme='dark']
+      .tl-anchors-grid
+      .article-card.is-premium.tl-anchor
+      :is(
+        .article-card-body,
+        .article-card-premrow,
+        .article-card-title,
+        .article-card-desc,
+        .article-card-cta,
+        .article-card-cta-label,
+        .article-card-cta-arrow,
+        .article-card-hero-icon,
+        .article-card-hero-overlay
+      )
+  ) {
+    background-color: transparent;
+  }
+  :global(
+    :root[data-theme='dark']
+      .tl-anchors-grid
+      .article-card.is-premium.tl-anchor
+      .article-card-hero
+  ) {
+    background-color: var(--id-paper-3);
+  }
+  :global(
+    :root[data-theme='dark']
+      .tl-anchors-grid
+      .article-card.is-premium.tl-anchor.is-tile
+      .article-card-hero
+  ) {
+    background-color: var(--id-paper-2);
+  }
+  :global(
+    :root[data-theme='dark']
+      .tl-anchors-grid
+      .article-card.is-premium.tl-anchor
+      .article-card-stage.is-incubating
+  ),
+  :global(
+    :root[data-theme='dark']
+      .tl-anchors-grid
+      .article-card.is-premium.tl-anchor
+      .article-card-stage.is-verified
+  ) {
+    background-color: var(--id-paper-2);
+    border-color: var(--id-line-strong);
+  }
+  :global(
+    :root[data-theme='dark']
+      .tl-anchors-grid
+      .article-card.is-premium.tl-anchor
+      .article-card-stage.is-standard
+  ) {
+    background-color: var(--id-paper);
+    border-color: var(--id-line);
+  }
+</style>

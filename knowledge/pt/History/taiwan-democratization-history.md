@@ -18,8 +18,12 @@ lastHumanReview: false
 featured: true
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/history/jingmei-first-court-exterior-2021.webp'
+imageCredit: '人人生來平等 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%99%AF%E7%BE%8E%E4%BA%BA%E6%AC%8A%E6%96%87%E5%8C%96%E5%9C%92%E5%8D%80%E8%AD%A6%E5%82%99%E7%B8%BD%E5%8F%B8%E4%BB%A4%E9%83%A8%E8%BB%8D%E6%B3%95%E8%99%95%E7%AC%AC%E4%B8%80%E6%B3%95%E5%BA%AD%E5%A4%96%E9%83%A8-1.jpg'
 translatedFrom: 'History/民主化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:0f572861e1f79f7d'
 sourceBodyHash: 'sha256:b51e57f04bd06fc2'
 translatedAt: '2026-07-19T00:08:21+08:00'

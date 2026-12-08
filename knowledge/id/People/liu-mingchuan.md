@@ -20,8 +20,12 @@ lastVerified: 2026-06-16
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
+image: '/article-images/people/liu-mingchuan-bust-daqian-pavilion-2024.webp'
+imageCredit: '阿道 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Bust_of_Liu_Mingchuan_in_Da_Qian_Pavilion_20240401.jpg'
 translatedFrom: 'People/劉銘傳.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:b08d77d5c87852a1'
 sourceBodyHash: 'sha256:65e36904f67e17ed'
 translatedAt: '2026-11-04T20:29:44.247279+00:00'

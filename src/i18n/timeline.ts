@@ -41,6 +41,13 @@ export const timelineUI = {
       "This axis is stitched from the site's articles, and it is nowhere near finished — some eras are still nearly blank. Taiwan.md is an open-source knowledge base: every blank space is an invitation.",
     'timeline.outroContribute': 'Contribute an article',
     'timeline.outroHistory': 'Browse the History section',
+    'timeline.overviewLabel': 'Eight eras',
+    'timeline.overviewTitle':
+      'Since 1624, Qing rule accounts for more than half of four centuries',
+    'timeline.overviewNote':
+      'Bar length follows the number of years. Prehistory is not to scale.',
+    'timeline.durationYears': '{n} years',
+    'timeline.tocLabel': 'Eras',
   },
   ja: {
     'timeline.figures': 'この時代の顔',
@@ -74,6 +81,13 @@ export const timelineUI = {
       'この軸はサイトの記事で縫い上げられており、まだ完成には程遠い。ほとんど空白の時代もある。Taiwan.md はオープンソースの知識庫——空白はすべて招待状だ。',
     'timeline.outroContribute': '記事を寄稿する',
     'timeline.outroHistory': '歴史カテゴリを見る',
+    'timeline.overviewLabel': '八つの時代',
+    'timeline.overviewTitle':
+      '1624年以来の四百年、その半分以上を清朝統治が占める',
+    'timeline.overviewNote':
+      '横棒の長さは年数に比例する。先史には起点がないため、比例していない。',
+    'timeline.durationYears': '{n}年',
+    'timeline.tocLabel': '時代',
   },
   ko: {
     'timeline.figures': '이 시대의 얼굴',
@@ -107,6 +121,13 @@ export const timelineUI = {
       '이 축은 사이트의 글들로 엮였고, 아직 완성과는 거리가 멀다. 거의 비어 있는 시대도 있다. Taiwan.md는 오픈소스 지식 베이스다. 모든 공백은 초대장이다.',
     'timeline.outroContribute': '글 기고하기',
     'timeline.outroHistory': '역사 카테고리 보기',
+    'timeline.overviewLabel': '여덟 개의 시대',
+    'timeline.overviewTitle':
+      '1624년 이후 400년, 그 절반 이상을 청 통치기가 차지한다',
+    'timeline.overviewNote':
+      '막대 길이는 햇수에 비례한다. 선사시대는 시작점이 없어 비례에 맞추지 않았다.',
+    'timeline.durationYears': '{n}년',
+    'timeline.tocLabel': '시대',
   },
   es: {
     'timeline.figures': 'Rostros de esta era',
@@ -140,6 +161,13 @@ export const timelineUI = {
       'Este eje está cosido con los artículos del sitio y dista mucho de estar terminado: algunas eras siguen casi en blanco. Taiwan.md es una base de conocimiento de código abierto: cada vacío es una invitación.',
     'timeline.outroContribute': 'Aportar un artículo',
     'timeline.outroHistory': 'Explorar la sección de Historia',
+    'timeline.overviewLabel': 'Ocho eras',
+    'timeline.overviewTitle':
+      'De los cuatro siglos que van desde 1624, más de la mitad transcurrió bajo el gobierno Qing',
+    'timeline.overviewNote':
+      'La longitud de cada barra sigue el número de años. La prehistoria no tiene punto de partida y no está a escala.',
+    'timeline.durationYears': '{n} años',
+    'timeline.tocLabel': 'Eras',
   },
   fr: {
     'timeline.figures': 'Visages de cette ère',
@@ -174,6 +202,13 @@ export const timelineUI = {
       "Cet axe est cousu des articles du site et il est loin d'être achevé : certaines ères restent presque vides. Taiwan.md est une base de connaissances open source — chaque blanc est une invitation.",
     'timeline.outroContribute': 'Proposer un article',
     'timeline.outroHistory': 'Parcourir la section Histoire',
+    'timeline.overviewLabel': 'Huit ères',
+    'timeline.overviewTitle':
+      "Sur les quatre siècles écoulés depuis 1624, plus de la moitié s'est déroulée sous la domination Qing",
+    'timeline.overviewNote':
+      "La longueur des barres suit le nombre d'années. La préhistoire, sans point de départ, n'est pas à l'échelle.",
+    'timeline.durationYears': '{n} ans',
+    'timeline.tocLabel': 'Ères',
   },
   vi: {
     'timeline.figures': 'Những gương mặt của thời đại',
@@ -208,6 +243,13 @@ export const timelineUI = {
       'Trục thời gian này được kết nối từ các bài viết trên trang, nhưng vẫn còn lâu mới hoàn chỉnh — một số thời đại gần như vẫn còn bỏ trống. Taiwan.md là một kho tri thức nguồn mở: mỗi khoảng trống đều là một lời mời.',
     'timeline.outroContribute': 'Đóng góp một bài viết',
     'timeline.outroHistory': 'Duyệt chuyên mục lịch sử',
+    'timeline.overviewLabel': 'Tám thời đại',
+    'timeline.overviewTitle':
+      'Trong bốn thế kỷ kể từ năm 1624, thời Thanh cai trị chiếm hơn một nửa',
+    'timeline.overviewNote':
+      'Độ dài mỗi thanh tương ứng với số năm. Thời tiền sử không có điểm khởi đầu nên không vẽ theo tỷ lệ.',
+    'timeline.durationYears': '{n} năm',
+    'timeline.tocLabel': 'Các thời đại',
   },
   id: {
     'timeline.figures': 'Wajah zaman ini',
@@ -242,6 +284,13 @@ export const timelineUI = {
       'Linimasa ini dirajut dari artikel-artikel di situs ini, dan penulisannya masih jauh dari selesai—beberapa era bahkan nyaris kosong. Taiwan.md adalah basis pengetahuan sumber terbuka: setiap bagian yang kosong merupakan sebuah undangan.',
     'timeline.outroContribute': 'Kontribusikan sebuah artikel',
     'timeline.outroHistory': 'Jelajahi kategori sejarah',
+    'timeline.overviewLabel': 'Delapan era',
+    'timeline.overviewTitle':
+      'Dari empat abad sejak 1624, lebih dari separuhnya berada di bawah pemerintahan Qing',
+    'timeline.overviewNote':
+      'Panjang batang mengikuti jumlah tahun. Prasejarah tidak memiliki titik awal sehingga tidak digambar sesuai skala.',
+    'timeline.durationYears': '{n} tahun',
+    'timeline.tocLabel': 'Era',
   },
   pt: {
     'timeline.figures': 'Os rostos desta era',
@@ -276,11 +325,18 @@ export const timelineUI = {
       'Esta linha do tempo é costurada com os artigos do site, mas está longe de estar completa — algumas eras ainda estão quase em branco. Taiwan.md é uma base de conhecimento de código aberto: cada espaço em branco é um convite.',
     'timeline.outroContribute': 'Contribua com um artigo',
     'timeline.outroHistory': 'Explorar a categoria de história',
+    'timeline.overviewLabel': 'Oito eras',
+    'timeline.overviewTitle':
+      'Dos quatro séculos desde 1624, mais da metade se passou sob domínio Qing',
+    'timeline.overviewNote':
+      'O comprimento de cada barra segue o número de anos. A pré-história não tem ponto de partida e não está em escala.',
+    'timeline.durationYears': '{n} anos',
+    'timeline.tocLabel': 'Eras',
   },
   hi: {
     'timeline.figures': 'इस युग के चेहरे',
     'timeline.prologueSource':
-      'इस पृष्ठ की काल-विभाजन पद्धति इतिहासकार त्साओ युंग-हो द्वारा 1990 में प्रस्तुत ‘‘ताइवान द्वीप-केंद्रित इतिहास-दृष्टि’’ से ली गई है।',
+      'इस पृष्ठ की काल-विभाजन पद्धति इतिहासकार त्साओ युंग-हो द्वारा 1990 में प्रस्तुत “ताइवान द्वीप-केंद्रित इतिहास-दृष्टि” से ली गई है।',
     'timeline.prologueSourceCta': 'यह लेख पढ़ें',
     'timeline.outroMap': 'ताइवान का भूगोल: मानचित्र',
     'timeline.statEras': 'युग',
@@ -292,13 +348,13 @@ export const timelineUI = {
     'timeline.meta.title':
       'समय में ताइवान: प्रागैतिहासिक काल से वर्तमान तक की ऐतिहासिक समयरेखा',
     'timeline.meta.description':
-      'ऊपर से नीचे स्क्रॉल कर ताइवान के हर युग को खोलें: ऑस्ट्रोनेशियाई उद्गम, डच-स्पेनी होड़, झेंग शासन, छिंग शासन, जापानी शासन, मार्शल लॉ और लोकतंत्रीकरण से लेकर समकालीन दौर तक——हर युग साइट पर उपलब्ध गहन लेखों और शोध से जुड़ा है।',
+      'ऊपर से नीचे स्क्रॉल कर ताइवान के हर युग को खोलें: ऑस्ट्रोनेशियाई उद्गम, डच-स्पेनी होड़, झेंग शासन, छिंग शासन, जापानी शासन, मार्शल लॉ और लोकतंत्रीकरण से लेकर समकालीन दौर तक—हर युग साइट पर उपलब्ध गहन लेखों और शोध से जुड़ा है।',
     'timeline.eyebrow': 'प्रागैतिहासिक काल से वर्तमान तक',
     'timeline.title': 'समय में ताइवान',
     'timeline.subtitle':
       'मानचित्र इस द्वीप को स्थान के आयाम में खोलता है, जबकि यह पृष्ठ इसे समय के क्रम में खोलता है। प्रागैतिहासिक काल से वर्तमान तक स्क्रॉल करें; हर युग साइट पर उपलब्ध लेखों और शोध से जुड़ा है।',
     'timeline.heroNote':
-      'मंच है द्वीप और मुख्य पात्र हैं लोग——सत्ताएँ तो केवल आने-जाने वाले कलाकार हैं।',
+      'मंच है द्वीप और मुख्य पात्र हैं लोग—सत्ताएँ तो केवल आने-जाने वाले कलाकार हैं।',
     'timeline.jumpLabel': 'किसी युग पर जाएँ',
     'timeline.events': 'निर्णायक क्षण',
     'timeline.anchorsLabel': 'यहाँ से पढ़ना शुरू करें',
@@ -307,14 +363,21 @@ export const timelineUI = {
     'timeline.desertCta': 'आइए, मिलकर लिखें',
     'timeline.outroTitle': 'आप भी इतिहास लिखने वालों में हैं',
     'timeline.outroBody':
-      'यह समयरेखा साइट पर उपलब्ध लेखों को जोड़कर बुनी गई है, और इसका लेखन अभी पूरा होने से बहुत दूर है——कुछ युग अब भी लगभग रिक्त हैं।Taiwan.md एक ओपन-सोर्स ज्ञानकोश है: हर रिक्त स्थान एक आमंत्रण है।',
+      'यह समयरेखा साइट पर उपलब्ध लेखों को जोड़कर बुनी गई है, और इसका लेखन अभी पूरा होने से बहुत दूर है—कुछ युग अब भी लगभग रिक्त हैं। Taiwan.md एक ओपन-सोर्स ज्ञानकोश है: हर रिक्त स्थान एक आमंत्रण है।',
     'timeline.outroContribute': 'एक लेख का योगदान दें',
     'timeline.outroHistory': 'इतिहास श्रेणी देखें',
+    'timeline.overviewLabel': 'आठ युग',
+    'timeline.overviewTitle':
+      '1624 से अब तक के चार सौ वर्षों में आधे से अधिक समय छिंग शासन का रहा',
+    'timeline.overviewNote':
+      'पट्टियों की लंबाई वर्षों की संख्या के अनुपात में है। प्रागैतिहासिक काल का कोई आरंभ-बिंदु नहीं है, इसलिए उसे अनुपात में नहीं दिखाया गया है।',
+    'timeline.durationYears': '{n} वर्ष',
+    'timeline.tocLabel': 'युग',
   },
   ar: {
     'timeline.figures': 'وجوه هذه الحقبة',
     'timeline.prologueSource':
-      'تستند منهجية تقسيم هذه الصفحة إلى «رؤية تاريخ جزيرة تايوان» التي طرحها المؤرخ تساو يونغ-هيو في عام 1990.',
+      'يستند تقسيم الحقب في هذه الصفحة إلى «منظور تاريخ جزيرة تايوان» الذي طرحه المؤرخ تساو يونغ-هو عام 1990.',
     'timeline.prologueSourceCta': 'اقرأ هذا المقال',
     'timeline.outroMap': 'تايوان الجغرافية: الخريطة',
     'timeline.statEras': 'حقبة',
@@ -322,33 +385,40 @@ export const timelineUI = {
     'timeline.statArticles': 'مقال متصل بالمحور',
     'timeline.outroLinked': 'مقال متصل بهذا المحور',
     'nav.timeline': 'تايوان الزمنية',
-    'nav.timeline.subtitle': 'فكّ شفرة الجزيرة عبر الزمن',
+    'nav.timeline.subtitle': 'تاريخ الجزيرة حقبةً بعد حقبة',
     'timeline.meta.title':
       'تايوان الزمنية: خط زمني من ما قبل التاريخ إلى الحاضر',
     'timeline.meta.description':
-      'انزلق من الأعلى إلى الأسفل لفك شفرة كل حقبة في تايوان: أصول الشعوب الأسترونيزية، التنافس بين الهولنديين والأسبان، عهد مينغ تشنغ، الحكم الصيني، الحكم الياباني، حالة الطوارئ، التحول الديمقراطي وحتى العصر المعاصر. كل حقبة تليها مقالات بحثية عميقة.',
+      'مرّر من الأعلى إلى الأسفل لتستعرض حقب تاريخ تايوان واحدةً تلو الأخرى: أصول الشعوب الأسترونيزية، والتنافس بين الهولنديين والإسبان، وعهد مينغ تشنغ، وعهد تشينغ، وفترة الحكم الياباني، والأحكام العرفية، والتحول الديمقراطي، وصولًا إلى الحاضر — وكل حقبة موصولة بمقالات وأبحاث معمّقة على الموقع.',
     'timeline.eyebrow': 'من ما قبل التاريخ إلى الحاضر',
     'timeline.title': 'تايوان الزمنية',
     'timeline.subtitle':
-      'ترسم الخريطة هذه الجزيرة عبر المكان، وتُفكّ هذه الصفحة شفراتها عبر الزمن. انزلق من عصور ما قبل التاريخ إلى يومنا هذا، حيث تلي كل حقبة مقالات ودراسات.',
+      'ترسم الخريطة هذه الجزيرة عبر المكان، وتبسطها هذه الصفحة على امتداد الزمن. مرّر من عصور ما قبل التاريخ حتى يومنا هذا، وستجد كل حقبة موصولة بمقالات الموقع ودراساته.',
     'timeline.heroNote':
       'الجزيرة هي المسرح، والإنسان هو البطل — الأنظمة السياسية مجرد ممثلين يأتون ويذهبون.',
     'timeline.jumpLabel': 'انتقل إلى حقبة معينة',
     'timeline.events': 'لحظات مفصلية',
     'timeline.anchorsLabel': 'ابدأ القراءة من هنا',
     'timeline.articlesLabel': 'مقالات هذه الحقبة',
-    'timeline.desertTitle': 'هذه الفترة رقيقة جدًا',
+    'timeline.desertTitle': 'هذه الحقبة ما زال محتواها شحيحًا',
     'timeline.desertCta': 'اكتبها معنا',
     'timeline.outroTitle': 'أنت أيضًا كاتب للتاريخ',
     'timeline.outroBody':
-      'هذا المحور مُخيط بمقالات الموقع، وهو بعيد كل البعد عن الاكتمال — بعض الحقوب لا تزال شبه فارغة. Taiwan.md هو مخزن معرفي مفتوح المصدر: كل فراغ هو دعوة.',
+      'هذا المحور منسوج من مقالات الموقع، وما زال بعيدًا كل البعد عن الاكتمال — بعض الحقب لا تزال شبه فارغة. Taiwan.md قاعدة معرفية مفتوحة المصدر: كل فراغ فيها دعوة.',
     'timeline.outroContribute': 'ساهم بمقال',
     'timeline.outroHistory': 'تصفح تصنيف التاريخ',
+    'timeline.overviewLabel': 'ثماني حقب',
+    'timeline.overviewTitle':
+      'من أربعة قرون منذ عام 1624، مضى أكثر من نصفها تحت حكم أسرة تشينغ',
+    'timeline.overviewNote':
+      'طول كل شريط يتبع عدد السنوات. ما قبل التاريخ ليس له نقطة بداية، فلم يُرسم وفق المقياس.',
+    'timeline.durationYears': 'عدد السنوات: {n}',
+    'timeline.tocLabel': 'الحقب',
   },
   ru: {
     'timeline.figures': 'Лица этой эпохи',
     'timeline.prologueSource':
-      'Метод периодизации на этой странице основан на «истории острова Тайвань», предложенной историком Цао Юнхэном в 1990 году.',
+      'Метод периодизации на этой странице основан на «истории острова Тайвань», предложенной историком Цао Юнхэ в 1990 году.',
     'timeline.prologueSourceCta': 'Читать статью',
     'timeline.outroMap': 'Географический Тайвань: карта',
     'timeline.statEras': 'эпох',
@@ -360,7 +430,7 @@ export const timelineUI = {
     'timeline.meta.title':
       'Временной Тайвань: историческая хронология от доисторических времён до наших дней',
     'timeline.meta.description':
-      'Прокручивая вниз, разворачиваем каждую эпоху Тайваня: от происхождения народов аустронезийской семьи, через голландско-испанское соперничество, эпоху Минской Чжэн, правление династии Цин, японское управление, военное положение, демократизацию до современности — к каждой эпохе примыкают глубокие статьи и исследования.',
+      'Прокручивая вниз, разворачиваем каждую эпоху Тайваня: от происхождения народов австронезийской семьи, через голландско-испанское соперничество, эпоху Чжэн (королевство Дуннин), правление династии Цин, японское колониальное правление, военное положение, демократизацию до современности — к каждой эпохе примыкают глубокие статьи и исследования.',
     'timeline.eyebrow': 'От доисторических времён до наших дней',
     'timeline.title': 'Временной Тайвань',
     'timeline.subtitle':
@@ -378,11 +448,18 @@ export const timelineUI = {
       'Эта ось сшита статьями с платформы, и она далеко не завершена — некоторые эпохи почти пусты. Taiwan.md — это открытая база знаний: каждый пустой участок — это приглашение.',
     'timeline.outroContribute': 'Внести статью',
     'timeline.outroHistory': 'Просмотреть категорию истории',
+    'timeline.overviewLabel': 'Восемь эпох',
+    'timeline.overviewTitle':
+      'Из четырёх веков, прошедших с 1624 года, больше половины пришлось на правление династии Цин',
+    'timeline.overviewNote':
+      'Длина полосы соответствует числу лет. У доисторического периода нет начальной точки, поэтому он показан не в масштабе.',
+    'timeline.durationYears': 'Лет: {n}',
+    'timeline.tocLabel': 'Эпохи',
   },
   de: {
     'timeline.figures': 'Gesichter dieser Epoche',
     'timeline.prologueSource':
-      'Die Periodisierung auf dieser Seite beruht auf dem 1990 vom Historiker Cao Yonghe entwickelten Konzept einer „Geschichte der Insel Taiwan“.',
+      'Die Periodisierung auf dieser Seite beruht auf dem 1990 vom Historiker Tsao Yung-ho entwickelten Konzept einer „Geschichte der Insel Taiwan“.',
     'timeline.prologueSourceCta': 'Artikel lesen',
     'timeline.outroMap': 'Taiwan geografisch: Karte',
     'timeline.statEras': 'Epochen',
@@ -413,6 +490,13 @@ export const timelineUI = {
       'Diese Zeitleiste ist aus den Artikeln der Website zusammengenäht, doch sie ist noch lange nicht fertig – manche Epochen sind noch nahezu leer. Taiwan.md ist eine quelloffene Wissenssammlung: Jede Lücke ist eine Einladung.',
     'timeline.outroContribute': 'Einen Artikel beitragen',
     'timeline.outroHistory': 'Kategorie Geschichte durchsuchen',
+    'timeline.overviewLabel': 'Acht Epochen',
+    'timeline.overviewTitle':
+      'Von vier Jahrhunderten seit 1624 entfällt mehr als die Hälfte auf die Qing-Herrschaft',
+    'timeline.overviewNote':
+      'Die Balkenlänge entspricht der Zahl der Jahre. Die Vorgeschichte hat keinen Anfangspunkt und ist nicht maßstabsgetreu.',
+    'timeline.durationYears': '{n} Jahre',
+    'timeline.tocLabel': 'Epochen',
   },
   'zh-TW': {
     'timeline.figures': '這個時代的臉',
@@ -447,5 +531,10 @@ export const timelineUI = {
       '這條軸線是用站上的文章縫起來的，而它遠遠沒有寫完——有些時代還幾乎空白。Taiwan.md 是開源的知識庫：每一段空白，都是一張邀請函。',
     'timeline.outroContribute': '貢獻一篇文章',
     'timeline.outroHistory': '瀏覽歷史分類',
+    'timeline.overviewLabel': '八個時代',
+    'timeline.overviewTitle': '1624 年以來的四百年，清治佔了一半以上',
+    'timeline.overviewNote': '橫條長度照年數畫。史前沒有起點，不照比例。',
+    'timeline.durationYears': '{n} 年',
+    'timeline.tocLabel': '時代',
   },
 };

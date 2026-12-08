@@ -22,8 +22,12 @@ lastVerified: 2026-10-07
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/society/same-sex-marriage-bill-rainbow-flag-2019.webp'
+imageCredit: '葉又嘉 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%90%8C%E5%A9%9A%E6%B3%95%E6%A1%88.jpg'
 translatedFrom: 'Society/台灣同婚與性別平權.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:53dce2454f2bc650'
 sourceBodyHash: 'sha256:a975eff83abc0a3e'
 translatedAt: '2026-11-17T19:57:41.369091+00:00'

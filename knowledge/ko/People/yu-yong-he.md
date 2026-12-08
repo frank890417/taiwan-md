@@ -22,8 +22,12 @@ lastHumanReview: true
 readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/people/longfenggu-geothermal-beitou-2017.webp'
+imageCredit: '寺人孟子 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%BE%8D%E9%B3%B3%E8%B0%B7%E5%9C%B0%E7%86%B1%E6%99%AF%E8%A7%80%E5%8D%80.jpg'
 translatedFrom: 'People/郁永河.md'
-sourceCommitSha: 'eaf22e5cf8'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:4070459913f1808f'
 sourceBodyHash: 'sha256:f14cb1a2a50dc23e'
 translatedAt: '2026-11-25T04:08:23.928319+00:00'

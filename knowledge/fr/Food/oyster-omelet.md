@@ -23,8 +23,12 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
+image: '/article-images/food/oyster-omelette-liuhe-night-market-2015.webp'
+imageCredit: 'Chi-Hung Lin / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Oyster_omelette_closeup_in_Liouho_Night_Market.jpg'
 translatedFrom: 'Food/蚵仔煎.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:2d7f3f53fc22a03b'
 sourceBodyHash: 'sha256:dfebf81490e7a3d9'
 translatedAt: '2026-11-05T03:58:19.033251+00:00'

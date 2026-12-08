@@ -12,8 +12,12 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/people/lee-teng-hui-taipei-mayor-shuiyuan-road-inspection-1979.webp'
+imageCredit: '台灣新生報 / Wikimedia Commons'
+imageLicense: 'OGDL-Taiwan-1.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8C%97%E5%B8%82%E9%95%B7%E6%9D%8E%E7%99%BB%E8%BC%9D%E5%B7%A1%E8%A6%96%E6%B0%B4%E6%BA%90%E5%BF%AB%E9%80%9F%E9%81%93%E8%B7%AF%E5%B7%A5%E7%A8%8B_01.jpg'
 translatedFrom: 'People/李登輝.md'
-sourceCommitSha: 'be13f04522'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:b7406ab07a0d09c2'
 sourceBodyHash: 'sha256:5c229e19645654a0'
 translatedAt: '2026-12-08T16:50:31+08:00'

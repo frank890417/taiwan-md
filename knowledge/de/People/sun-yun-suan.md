@@ -19,8 +19,12 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
+image: '/article-images/people/sun-yun-suan-chongqing-south-road-residence-2015.webp'
+imageCredit: 'Leeilan54 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E5%AE%9C%E8%98%AD-%E5%AD%AB%E9%81%8B%E7%92%BF%E9%87%8D%E6%85%B6%E5%8D%97%E8%B7%AF%E5%AF%93%E6%89%80.jpg'
 translatedFrom: 'People/孫運璿.md'
-sourceCommitSha: '22286539'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:9327b2569000f076'
 sourceBodyHash: 'sha256:b9a6db1720ddc955'
 translatedAt: '2026-09-07T09:44:55+08:00'
