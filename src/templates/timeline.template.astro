@@ -282,19 +282,18 @@ const jsonLd = JSON.stringify({
                 eventsLabel={t('timeline.events')}
                 events={era.events}
               >
-                {single ? (
-                  <Fragment>
-                    {/* 只有一篇主幹：大卡佔左半，右半放人物（沒有人物就放文章列） */}
-                    <div class="tl-split">
-                      {anchors}
-                      {hasFigures ? figures : articles}
-                    </div>
-                    {hasFigures && articles}
-                  </Fragment>
+                {/* 人物放在導言下方（≥1280 跟導言疊在左欄，年表在右欄）。
+                    slot 要寫在 TimelineChapter 的直接子層，寫在變數上不會生效 */}
+                <Fragment slot="side">{figures}</Fragment>
+                {single && articles ? (
+                  /* 只有一篇主幹：≥1024 大卡在左、文章列在右 */
+                  <div class="tl-split">
+                    {anchors}
+                    {articles}
+                  </div>
                 ) : (
                   <Fragment>
                     {anchors}
-                    {figures}
                     {articles}
                   </Fragment>
                 )}

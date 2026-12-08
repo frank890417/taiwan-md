@@ -8,6 +8,8 @@
  * 名字由模板算好傳進來（資料層的多語名字，或從文章標題「名字：副標」切出來的）。
  *
  * 排法：auto-fill 格線，欄寬至少 9.5rem，看容器寬度自己排欄數。觸控高度至少 56px。
+ * 欄寬下限可由外層用 --tl-figure-min 調（TimelineChapter 的 side slot 在 ≥1280 用它控制欄數，
+ * 讓左欄的人物跟右欄年表的高度接近）。
  * 全站 main img（400px 上限、12px 圓角）與 main a（底線、padding、transition: all）在 @layer base，
  * 這裡每一項都明寫蓋掉。
  */
@@ -70,7 +72,10 @@ const people = figures.map((f) => ({
     margin: 0.75rem 0 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr));
+    grid-template-columns: repeat(
+      auto-fill,
+      minmax(min(100%, var(--tl-figure-min, 9.5rem)), 1fr)
+    );
     gap: 0.75rem;
   }
   .tl-figures-item {

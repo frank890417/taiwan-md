@@ -86,7 +86,14 @@ interface TocProps {
 }
 
 // ── L3 ─────────────────────────────────────────────
-// TimelineChapter.astro（有預設 slot：模板會把 TimelineAnchors、TimelineFigures、TimelineArticles 排進來）
+// TimelineChapter.astro，兩個 slot（2026-12-08 第二輪改）：
+//   - side（具名）：導言下方的短內容，模板放 TimelineFigures（`<Fragment slot="side">`，
+//     要寫在 TimelineChapter 的直接子層）。≥1280 導言＋side 疊在左欄、年表在右欄跨兩列；
+//     DOM 順序是 導言 → 年表 → side，<1280 照這個順序由上往下。side 裡的人物在 ≥1280 排成一欄
+//     （TimelineChapter 設 --tl-figure-min: 100%，TimelineFigures 讀這個變數決定欄寬下限）。
+//   - 預設：TimelineAnchors、TimelineArticles。只有一篇主幹的章包一層 .tl-split，
+//     ≥1024 大卡在左、文章列在右；兩篇主幹的章是兩張大卡並排、文章列在下。
+//   兩個 slot 都先 render 成字串、去空白後才決定要不要輸出外框（空的運算式不會留下空殼）。
 interface ChapterProps {
   id: string; // section 的 id，不能改
   num: string; // '01'…'08'
@@ -100,7 +107,11 @@ interface ChapterProps {
 
 // ── L4 ─────────────────────────────────────────────
 // 三個元件都要能自己適應容器寬度（模板會把它們放進不同寬度的格子：
-// 只有一篇主幹文章的章，右半邊會放人物或文章列）。用 auto-fill／auto-fit 的格線，不要寫死欄數。
+// 只有一篇主幹文章的章，≥1024 大卡佔左半、文章列佔右半；人物在章首的 side slot）。
+// 用 auto-fill／auto-fit 的格線，不要寫死欄數。
+// TimelineAnchors 另有兩個由元件自己加的 class：tl-anchor-noread（沒有閱讀分鐘，CTA「讀這篇」改用介面字型）、
+// tl-focus-top／tl-focus-upper（照片封面的裁切焦點，對照表在元件的 COVER_FOCUS，之後應搬到資料層）。
+// 手機（<720）大卡封面 3:1、描述最多兩行；其他寬度 2:1、最高 16rem。
 interface ReadingItem {
   entry: ArticleSummary; // 本語言的文章摘要（沒有譯文時是中文原文的）
   href: string;
@@ -123,7 +134,7 @@ interface ArticlesProps {
   items: ReadingItem[];
 }
 
-// TimelineFigures.astro
+// TimelineFigures.astro（欄寬下限可由外層用 --tl-figure-min 調，預設 9.5rem）
 interface FiguresProps {
   label: string; // 小標「這個時代的臉」
   figures: { href: string; name: string; image?: string }[]; // image 同上，是封面路徑

@@ -135,11 +135,11 @@
 }
 .timeline-page .tl-chapters {
   min-inline-size: 0;
-  padding-block-start: var(--space-6);
+  padding-block-start: var(--space-5);
 }
 /* 章與章之間的留白在每一章的下緣（TimelineChapter）；最後一章接收尾色帶，收小一點 */
 .timeline-page .tl-chapters > .tl-chapter:last-child {
-  padding-block-end: var(--space-8);
+  padding-block-end: var(--space-7);
 }
 @media (min-width: 1024px) {
   .timeline-page .tl-shell {
@@ -147,27 +147,29 @@
     grid-template-columns: 200px minmax(0, 1fr);
     column-gap: clamp(2rem, 4vw, 4rem);
     align-items: start;
-    padding-block-start: var(--space-8);
+    padding-block-start: var(--space-7);
   }
   .timeline-page .tl-chapters {
     padding-block-start: 0;
   }
 }
 
-/* ── 章內 slot：主幹大卡、人物、文章列 ─────────────────────────────────── */
+/* ── 章內預設 slot：主幹大卡、文章列（人物在 TimelineChapter 的 side slot）──
+   區塊間距 2.5rem→2rem（第二輪收一級，跟章內導言、年表之間同一級）。 */
 .timeline-page .tl-chapter-body > * + * {
-  margin-block-start: var(--space-6);
+  margin-block-start: var(--space-5);
 }
-/* 只有一篇主幹的章：大卡佔左半，右半放人物（沒有人物放文章列）。手機一欄。 */
+/* 只有一篇主幹的章：≥1024 大卡在左、文章列在右（兩篇主幹的章是兩張大卡並排、文章列在下）。
+   1024 以下一欄：720–1023 的內容欄放兩欄，文章列一行只剩十來個字。 */
 .timeline-page .tl-split {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  row-gap: var(--space-6);
+  row-gap: var(--space-5);
 }
-@media (min-width: 720px) {
+@media (min-width: 1024px) {
   .timeline-page .tl-split {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: var(--space-4);
+    column-gap: var(--space-5);
     align-items: start;
   }
 }

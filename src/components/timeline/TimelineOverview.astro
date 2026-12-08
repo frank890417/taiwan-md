@@ -300,14 +300,16 @@ const hasThumbs = eras.some((era) => era.thumb);
 
   /* 慣稱與年份之間的間隔號（標點，不算顯示文字）：中日文用「・」，
      其他語言用前後留空的「·」，免得拉丁、阿拉伯、天城文頁面裡出現全形字。
-     報讀時它也是兩段之間的停頓，所以不藏 */
-  .tl-ov-years::before {
+     報讀時它也是兩段之間的停頓，所以不藏。
+     掛在慣稱的尾巴（::after），不掛在年份的開頭：年份整段換到下一行時，
+     間隔號留在上一行行尾，不會變成新一行的第一個字。 */
+  .tl-ov-sub:not(:empty)::after {
     content: '·';
     margin-inline: 0.45em;
     font-family: var(--font-interface);
   }
 
-  :global(:root:is(:lang(zh-TW), :lang(ja))) .tl-ov-years::before {
+  :global(:root:is(:lang(zh-TW), :lang(ja))) .tl-ov-sub:not(:empty)::after {
     content: '・';
     margin-inline: 0;
   }

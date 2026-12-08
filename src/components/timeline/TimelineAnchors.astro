@@ -43,6 +43,17 @@ const cats = getCategoryConfigs(t);
 const minRead = t('latest.minRead');
 const readFallback = t('timeline.prologueSourceCta');
 
+// 封面裁切焦點：封面框是 2:1（手機 3:1），預設置中裁。主體不在中間、置中會被切掉的圖登記在這裡，
+// 用 class 把 background-position 往上移（2026-12-08 第二輪逐張看過 12 張大卡的 2:1／3:1 裁切）：
+//   - 戒嚴佈告：標題「臺灣省政府／臺灣省警備總司令部／佈告」在上半，置中裁到手機只剩一角 → 靠上
+//   - 同婚彩虹旗：三行標語在 23–65% 高，手機 3:1 置中時第一行貼著上緣 → 40%
+// 這份對照表之後應該搬到資料層（例如文章 frontmatter 加一個封面焦點欄位），不該長在元件裡。
+const COVER_FOCUS: Record<string, string> = {
+  '/article-images/history/martial-law-proclamation-1949.webp': 'tl-focus-top',
+  '/article-images/society/same-sex-marriage-bill-rainbow-flag-2019.webp':
+    'tl-focus-upper',
+};
+
 // 同一章第二次出現同一片分類磚（例：二二八與戒嚴都是歷史磚、並排）：加 is-tile-alt，
 // 磚改從框的起點鋪（第一張是置中），兩張讀起來是同一面牆上錯開的兩段，不是同一張圖印兩次
 const seenTiles = new Map<string, number>();
@@ -55,17 +66,23 @@ const cards = items.map(({ entry, href, image }) => {
     seenTiles.set(cover.src, n + 1);
     alt = n % 2 === 1;
   }
+  const hasMinutes = Boolean(entry.readingTime);
   return {
     entry,
     href,
     cfg,
     cover,
-    extraClass: ['tl-anchor', cover.isTile && 'is-tile', alt && 'is-tile-alt']
+    // tl-anchor-noread：沒有閱讀分鐘、CTA 換成「讀這篇」時，這句用介面字型（等寬字只給數字）
+    extraClass: [
+      'tl-anchor',
+      cover.isTile && 'is-tile',
+      alt && 'is-tile-alt',
+      !hasMinutes && 'tl-anchor-noread',
+      !cover.isTile && cover.src && COVER_FOCUS[cover.src],
+    ]
       .filter(Boolean)
       .join(' '),
-    readingTime: entry.readingTime
-      ? `${entry.readingTime} ${minRead}`
-      : readFallback,
+    readingTime: hasMinutes ? `${entry.readingTime} ${minRead}` : readFallback,
   };
 });
 ---
@@ -139,6 +156,15 @@ const cards = items.map(({ entry, href, image }) => {
     aspect-ratio: 2 / 1;
     max-block-size: 16rem;
     background-color: var(--id-paper-3);
+  }
+  /* 照片封面的裁切焦點（對照表在 frontmatter 的 COVER_FOCUS）。橫向都是置中，只往上移 */
+  .tl-anchors-grid
+    :global(.article-card.tl-anchor.tl-focus-top .article-card-hero) {
+    background-position: 50% 0%;
+  }
+  .tl-anchors-grid
+    :global(.article-card.tl-anchor.tl-focus-upper .article-card-hero) {
+    background-position: 50% 40%;
   }
   /* 分類花磚當封面：cover 會把方磚放大到框寬、裁掉上下，四角的花被切掉；
      改成磚高＝框高、橫向重複、置中，整片磚的圖樣都在。磚上不加深色漸層。
@@ -238,6 +264,22 @@ const cards = items.map(({ entry, href, image }) => {
     );
     font-variant-numeric: tabular-nums;
     font-weight: 500;
+  }
+  .tl-anchors-grid
+    :global(.article-card.tl-anchor.tl-anchor-noread .article-card-cta-label) {
+    font-family: var(--font-interface);
+    font-variant-numeric: normal;
+    font-weight: 600;
+  }
+
+  /* ── 手機：封面 3:1、描述最多兩行（第二輪縮短頁長；大卡仍是圖在上） ── */
+  @media (max-width: 719.98px) {
+    .tl-anchors-grid :global(.article-card.tl-anchor .article-card-hero) {
+      aspect-ratio: 3 / 1;
+    }
+    .tl-anchors-grid :global(.article-card.tl-anchor .article-card-desc) {
+      -webkit-line-clamp: 2;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {

@@ -1,7 +1,15 @@
 ---
 /**
  * TimelineChapter：/timeline 年表冊的一章。
- * 章首（大編號＋年份＋標題＋慣稱＋墨線）→ 導言與「關鍵時刻」年表 → 預設 slot。
+ * 章首（大編號＋年份＋標題＋慣稱＋墨線）→ 導言、「關鍵時刻」年表、side slot → 預設 slot。
+ *
+ * 兩個 slot：
+ *   - side：放在導言下方的短內容（模板放「這個時代的臉」）。≥1280 導言與年表並排時，
+ *     它跟導言疊在左欄、年表在右欄獨佔，補掉導言下方的空白。DOM 順序是
+ *     導言 → 年表 → side，手機與平板照這個順序由上往下。
+ *   - 預設：主幹大卡與文章列，接在導言＋年表那一排的下面。
+ * 模板傳進來的 slot 可能是空的（例：沒有人物的章），所以先 render 成字串、去掉空白後
+ * 才決定要不要輸出外框（Astro.slots.has 在子層是空的運算式時也會回 true）。
  *
  * 約定：reports/assets/timeline-redesign-2026-12-08/CONTRACT.md §4（ChapterProps）、§5（掛鉤）。
  * 設計：reports/design-timeline-redesign-2026-12-08.md §三、§四「章」、§五。
@@ -75,8 +83,14 @@ const yearCol = Math.max(
   Math.ceil((widestYear * YEAR_FONT_EM + YEAR_COL_PAD) * 10 - 1e-6) / 10,
 );
 const stackYearsOnMobile = yearCol > YEAR_STACK_AT;
-const hasLead = Boolean(intro) || hasEvents;
-const hasBody = Astro.slots.has('default');
+
+const renderSlot = async (name: string) =>
+  Astro.slots.has(name) ? (await Astro.slots.render(name)).trim() : '';
+const sideHtml = await renderSlot('side');
+const bodyHtml = await renderSlot('default');
+const hasSide = sideHtml.length > 0;
+const hasLead = Boolean(intro) || hasEvents || hasSide;
+const hasBody = bodyHtml.length > 0;
 ---
 
 <section id={id} class="tl-chapter" data-tl-chapter>
@@ -91,7 +105,14 @@ const hasBody = Astro.slots.has('default');
 
   {
     hasLead && (
-      <div class="tl-chapter-lead">
+      <div
+        class:list={[
+          'tl-chapter-lead',
+          {
+            'tl-chapter-lead--split': hasEvents && (Boolean(intro) || hasSide),
+          },
+        ]}
+      >
         {intro && <p class="tl-chapter-intro">{intro}</p>}
         {hasEvents && (
           <div class="tl-chapter-events">
@@ -130,17 +151,12 @@ const hasBody = Astro.slots.has('default');
             </ol>
           </div>
         )}
+        {hasSide && <div class="tl-chapter-side" set:html={sideHtml} />}
       </div>
     )
   }
 
-  {
-    hasBody && (
-      <div class="tl-chapter-body">
-        <slot />
-      </div>
-    )
-  }
+  {hasBody && <div class="tl-chapter-body" set:html={bodyHtml} />}
 </section>
 
 <style>
@@ -149,10 +165,12 @@ const hasBody = Astro.slots.has('default');
   /* 章與章之間的留白全部放在下緣，章的上緣就是章首：
      錨點跳轉時 html 的 scroll-padding-top（導覽列高＋16px，global.css）加上這裡的
      scroll-margin-top，章首落在導覽列下 1.5rem，跟桌機側邊目錄的頂端同一條線。
-     <1024 再讓出黏頂錨點列（TimelineToc，44px）。第一章上方的留白由模板給。 */
+     <1024 再讓出黏頂錨點列（TimelineToc，44px）。第一章上方的留白由模板給。
+     2026-12-08 第二輪：頁面太長，章距收一級（1440 寬 160→120px、390 寬 96→72px）；
+     章首的大編號與墨線仍是明顯的分段。 */
   .tl-chapter {
     scroll-margin-top: 0.5rem;
-    padding-block: 0 calc(clamp(var(--space-8), 9vw, 8rem) + var(--space-5));
+    padding-block: 0 calc(clamp(var(--space-7), 7vw, 6rem) + var(--space-4));
   }
   @media (max-width: 1023.98px) {
     .tl-chapter {
@@ -220,12 +238,16 @@ const hasBody = Astro.slots.has('default');
     color: var(--id-ink-2);
   }
 
-  /* ── 章身第一排：導言＋關鍵時刻 ─────────────────────────────────────── */
+  /* ── 章身第一排：導言＋關鍵時刻＋side（人物）─────────────────────────
+     章內區塊間距 2.5rem→2rem（第二輪收一級，跟 timeline.css 的 slot 間距同一級）。 */
   .tl-chapter-lead {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    row-gap: var(--space-6);
-    margin-block-start: var(--space-6);
+    row-gap: var(--space-5);
+    margin-block-start: var(--space-5);
+  }
+  .tl-chapter-side {
+    min-width: 0;
   }
   .tl-chapter-intro {
     max-width: 38em;
@@ -265,8 +287,8 @@ const hasBody = Astro.slots.has('default');
     grid-template-columns: var(--tl-year-col, 3.6em) 1.2em minmax(0, 1fr);
     column-gap: var(--tl-ev-gap);
     row-gap: 0;
-    /* 模組預設 1.5rem；這頁一章最多八條，收緊一點 */
-    padding-block-end: 1rem;
+    /* 模組預設 1.5rem；這頁一章最多八條，收緊一點（第二輪縮頁長 1rem→0.75rem） */
+    padding-block-end: 0.75rem;
   }
   .tl-events .tw-timeline-item:last-child {
     padding-block-end: 0;
@@ -348,22 +370,37 @@ const hasBody = Astro.slots.has('default');
     text-underline-offset: 0.22em;
   }
 
-  /* ── slot：主幹文章、人物、文章列由模板排進來 ────────────────────────── */
+  /* ── 預設 slot：主幹大卡與文章列由模板排進來 ─────────────────────────── */
   .tl-chapter-body {
-    margin-block-start: var(--space-6);
+    margin-block-start: var(--space-5);
   }
 
-  /* ── 寬桌機：導言與關鍵時刻各半 ─────────────────────────────────────
+  /* ── 寬桌機：左欄導言＋side、右欄關鍵時刻 ───────────────────────────
      1024 剛出現側欄時內容欄只有約 750px，5／12 的導言欄一行只剩十幾個中文字；
-     1024–1279 維持上下兩排（導言上限 38em），1280 起才並排，各佔一半
-     （1440 寬實測導言欄 515px，一行約 26 字；5／12 是 429px、約 22 字）。 */
+     1024–1279 維持上下排（導言上限 38em），1280 起才並排，各佔一半
+     （1440 寬實測導言欄 515px，一行約 26 字；5／12 是 429px、約 22 字）。
+     導言只有四五行、年表有五到八條，左欄只放導言會在下方留幾百 px 空白；
+     side（人物）疊在導言下面，年表跨兩列。第二列是 1fr：年表比左欄長時，
+     多出來的高度給第二列，side 貼著導言（align-items: start），不會被拉開。 */
   @media (min-width: 1280px) {
-    .tl-chapter-lead {
+    .tl-chapter-lead--split {
       grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      grid-template-rows: auto 1fr;
+      grid-template-areas:
+        'intro events'
+        'side events';
       column-gap: clamp(var(--space-6), 4vw, var(--space-8));
+      align-items: start;
     }
-    .tl-chapter-lead > :only-child {
-      grid-column: 1 / -1;
+    .tl-chapter-lead--split > .tl-chapter-intro {
+      grid-area: intro;
+    }
+    .tl-chapter-lead--split > .tl-chapter-events {
+      grid-area: events;
+    }
+    .tl-chapter-lead--split > .tl-chapter-side {
+      grid-area: side;
+      --tl-figure-min: 100%;
     }
   }
 
