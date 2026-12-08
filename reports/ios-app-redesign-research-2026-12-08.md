@@ -2,7 +2,7 @@
 title: 'iOS App 改版研究：內容永遠最新、精選推播、登入'
 date: 2026-12-08
 type: 'research-decision'
-status: 'draft（業界查證與 GA 更新未完成，見 §七）'
+status: 'v1.0（限制見 §七）'
 related:
   - 'reports/ios-app-research-2026-11-02.md'
   - 'reports/ios-app-implementation-plan-2026-11-02.md'
@@ -12,7 +12,7 @@ related:
 # iOS App 改版研究：內容永遠最新、精選推播、登入
 
 > 給哲宇。研究＋決策報告，沒有改 app 程式碼。
-> 本班中途撞到用量上限，§七 列出沒做完的部分，結論以已查到的一手證據為準。
+> 現況數字來自 repo、App Store Connect API、GitHub Release、GA4 唯讀查詢（皆 2026-12-08）。業界與 Apple 條款出處列在 §八。
 
 ## 一句話結論
 
@@ -20,7 +20,7 @@ App 現在的內容本身已經是 `knowledge/` 的投影（同一支 `renderArt
 
 ## 三個最關鍵的建議
 
-1. **樣式跟著內容包走，不跟著 App 走。** `tokens.css`、`article-modules.css` 改成內容包裡的一張表，App 只保留讀取器外殼與 `reader.js`。CSS 不是可執行程式碼，不牴觸審查條款 2.5.2；JS 留在 App 本體。做完之後網站改版，App 不用動。
+1. **樣式跟著內容包走，不跟著 App 走。** `tokens.css`、`article-modules.css` 改成內容包裡的一張表，App 只保留讀取器外殼與 `reader.js`。CSS 不是可執行程式碼，不牴觸審查條款 2.5.2，JS 留在 App 本體。做完之後網站改版，App 不用動。
 2. **推播先做「不需要伺服器的推播」。** 網站多產一支 `api/app-feed.json`（精選＝已發孢子的文章＋週報），App 用背景更新抓它，有新的就發本機通知。零裝置識別碼、零後端，符合 App 現在「不收集任何資料」的隱私標籤。等需要準時送達再上 APNs＋Cloudflare Worker。
 3. **登入不是好用的前提。** 收藏與閱讀進度用 iCloud（CloudKit 私有資料庫）同步，不經過我們的伺服器、也不用帳號。只有「回報勘誤」「讀者確認」這類要對外留下身份的動作，才請讀者用 Sign in with Apple 登入，接到現有 Supabase。
 
@@ -80,16 +80,34 @@ App 刻意不收任何分析資料（`PrivacyInfo.xcprivacy` 收集類型為空�
 
 推論：一週內拿到 12 月內容的裝置大約是幾十台的量級，中文為主、英文次之。zh-TW、en、ja 是內建包，這裡的下載數只算「已安裝且有開 App 的人拿到更新」，不是新安裝。
 
-這跟 11 月研究的判斷一致：82.6% 的台灣讀者從搜尋進來讀一篇就走，App 不是拉新管道，它服務的是會回來的那 12% 常客，以及想在手機上留一份不受網路過濾影響的副本的人。
+### 1.5 網站讀者（GA4，2026-11-10 → 12-07，28 天）
 
-### 1.5 精選在 repo 裡是什麼
+台灣讀者 60,991 人（中國 95,480 人裡多數是 11 月研究已辨識的自動流量，這裡不採用）。
+
+| 台灣讀者的平台 | 人數   | 比例  | 每人互動 | 每人頁數 |
+| -------------- | ------ | ----- | -------- | -------- |
+| iPhone         | 28,025 | 46.0% | 47 秒    | 1.37     |
+| Android 手機   | 14,011 | 23.0% | 87 秒    | 1.56     |
+| Windows 桌機   | 13,803 | 22.6% | 128 秒   | 1.74     |
+| Mac            | 3,854  | 6.3%  | 113 秒   | 2.48     |
+| iPad           | 868    | 1.4%  | 104 秒   | 1.52     |
+
+- iPhone 從 11 月的 35.9% 升到 46.0%，仍是台灣最大平台，但**每人只停 47 秒，是所有平台最短**（11 月是 71 秒）。長文在 iPhone Safari 上讀得最淺，這是 App 閱讀體驗唯一有大量人口可以爭取的地方。
+- 回訪讀者 7,406 人，佔台灣讀者約 11%，iPhone 回訪約 9%。App 的目標讀者就是這一小群。
+- 台灣工作階段來源：自然搜尋 62%、直接造訪 19%、推薦連結 14%、AI 助理 374 次。
+- iOS 讀者國家：台灣 28,890、日本 3,454、美國 2,400，其後澳洲、新加坡、英國、香港、越南、德國、加拿大各 500–800。海外台灣人與日本讀者是第二群。
+- 推薦來源裡出現 `web.toddleapp.com`（學校教學平台）26 次，以及多個 `officeapps.live.com`（在 Word 裡點連結）來源。量很小，但它說明「老師備課、學生寫報告時引用」這個情境是真的，而且發生在桌機與網頁上。
+
+結論跟 11 月研究一致：多數人從搜尋進來讀一篇就走，App 不是拉新管道。它服務的是會回來的那一成常客、海外與日本讀者，以及想在手機上留一份不受網路過濾影響的副本的人。
+
+### 1.6 精選在 repo 裡是什麼
 
 - `featured: true` 是一個旗標，zh 有 179 篇，用於首頁展間與 App「精選」列。它沒有「何時被選上」的時間點，不能直接當推播訊號。
 - 真正有時間點的策展訊號是**孢子**：`docs/factory/spore-log.json` 174 筆，近幾個月每月 6–12 支，每支對應一篇被挑出來推的文章。
 - 另外有每週日的週報（BCC 給近 90 天共生圈，12/07 起改走 Cloudflare Email Service）。
 - `public/api/latest.json` 已經每天產出各語最新 30 篇。
 
-### 1.6 登入現況
+### 1.7 登入現況
 
 - Supabase 已上線，網站回報掛件支援 Google、GitHub、Email magic link（`src/scripts/feedback/backend.ts`），`twmd-feedback-triage` 每天把回報轉成 issue。
 - 11/02 那班遇到 92 筆回報裡 74 筆是用 Taiwan.md 自己 SOP 用語偽裝的提示注入（要求貼出 service key）。任何新的寫入入口都會吃到同一批攻擊。
@@ -99,17 +117,17 @@ App 刻意不收任何分析資料（`PrivacyInfo.xcprivacy` 收集類型為空�
 
 ## 二、App 存在的理由
 
-| 情境                       | 網站（含加到主畫面）夠嗎 | App 才做得到的                               |
-| -------------------------- | ------------------------ | -------------------------------------------- |
-| 搜尋進來讀一篇             | 夠，而且比較快           | 無                                           |
-| 常客想知道有新文章         | 弱（要自己記得回來）     | 通知、Widget、「今日一篇」                   |
-| 通勤、飛機、山區離線讀     | 弱（PWA 快取不可控）     | 13 語全文＋全文搜尋整包離線                  |
-| 網路被過濾的環境           | 做不到                   | 裝置上的完整副本（主權保存）                 |
-| 收藏、讀到哪、跨裝置接著讀 | 要帳號                   | iCloud 同步，不需帳號                        |
-| 老師上課、研究者查證       | 夠（引用網址最重要）     | Spotlight 找收藏、捷徑「在 Taiwan.md 搜尋…」 |
-| 外國讀者旅行前讀           | 夠                       | 離線包，旅途中不用網路                       |
+| 情境                       | 網站（含加到主畫面）夠嗎             | App 才做得到的                 |
+| -------------------------- | ------------------------------------ | ------------------------------ |
+| 搜尋進來讀一篇             | 夠，而且比較快                       | 無                             |
+| 常客想知道有新文章         | 弱（要自己記得回來）                 | 通知、Widget、「今日一篇」     |
+| 通勤、飛機、山區離線讀     | 弱（PWA 快取不可控）                 | 13 語全文＋全文搜尋整包離線    |
+| 網路被過濾的環境           | 做不到                               | 裝置上的完整副本（主權保存）   |
+| 收藏、讀到哪、跨裝置接著讀 | 要帳號                               | iCloud 同步，不需帳號          |
+| 老師備課、學生寫報告       | 夠（實際發生在桌機與 Word 裡，§1.5） | 一鍵複製引用、Spotlight 找收藏 |
+| 外國讀者旅行前讀           | 夠                                   | 離線包，旅途中不用網路         |
 
-直說：**一次性讀者用網站就好**，App 不要去搶這群人。App 的投資報酬集中在「回訪」與「離線副本」兩件事，改版都應該往這兩件事加碼，其餘照抄網站即可。
+直說：**一次性讀者用網站就好**，App 不要去搶這群人。App 的投資報酬集中在三件事：iPhone 上讀得比 Safari 舒服（47 秒那一格）、把常客叫回來、離線副本。改版都往這三件事加碼，其餘照抄網站即可。
 
 ---
 
@@ -126,10 +144,10 @@ App 刻意不收任何分析資料（`PrivacyInfo.xcprivacy` 收集類型為空�
 
 ### 3.2 方案 B 怎麼做
 
-1. **樣式進包**：`pack.py` 多一張 `assets(name, body, sha256)`，放 `tokens.css`、`article-modules.css`；`ReaderDocument` 改成優先讀包內樣式，讀不到才用 App 內建版。`sync-web-assets.sh` 退役，主樹那三個未 commit 檔就不用再處理。`reader.js` 留在 App 本體（下載可執行程式碼會碰 2.5.2）。
+1. **樣式進包**：`pack.py` 多一張 `assets(name, body, sha256)`，放 `tokens.css`、`article-modules.css`。`ReaderDocument` 改成優先讀包內樣式，讀不到才用 App 內建版。`sync-web-assets.sh` 退役，主樹那三個未 commit 檔就不用再處理。`reader.js` 留在 App 本體：條款 2.5.2 不允許下載會新增或改變功能的程式碼，樣式表只改外觀，JS 會改行為，兩者要分開放。
 2. **包裡記讀取器契約版本**：`meta` 加 `readerContract`。網站若出現需要新 JS 才能動的模組（例如互動圖表），產包時偵測到超出 App 能力的模組，HTML 退成靜態卡片加「在網站開啟」連結，不會出現壞掉的區塊。
 3. **每日產包**：排到 mouhouse 的 launchd（今天剛搬過去的 routine 宿主），或 GitHub Actions 排程（11 月規劃 §八原案）。產包全量不到 30 秒，失敗就不上傳、App 繼續用舊包。
-4. **增量更新**：每語整包約 9–13 MB，每天整包下載太重。產包時同時產 `delta-{lang}-{日期}.json`（只含 `contentHash` 變了的篇），App 有 delta 就套 delta，落後太多才抓整包。
+4. **增量更新**：每語整包約 9–13 MB，每天整包下載會吃掉讀者的行動數據。產包時同時產 `delta-{lang}-{日期}.json`（只含 `contentHash` 變了的篇），App 有 delta 就套 delta，落後太多才抓整包。
 5. **App 首頁「最新」列**：有網路時直接讀 `api/latest.json` 顯示標題，點進去若本機包還沒有這篇，就先用網路版 HTML 顯示（同一支渲染器產的），下次產包再收進離線包。
 
 做完之後，網站改版 App 不用動，只有「讀取器外殼本身要新能力」才需要發新版。
@@ -150,7 +168,7 @@ App 刻意不收任何分析資料（`PrivacyInfo.xcprivacy` 收集類型為空�
 | P1   | App 背景更新（`BGAppRefreshTask`）抓 `app-feed.json`，有新條目就發本機通知          | 無                           | 不送任何識別碼，隱私標籤不用改           |
 | P2   | APNs：Cloudflare Worker 存裝置 token 與訂閱分類（D1），孢子發布流程呼叫 Worker 發送 | Worker＋D1＋APNs 金鑰（.p8） | 要收裝置 token，隱私標籤要改、政策要更新 |
 
-P1 的限制是 iOS 決定背景更新何時跑，常用 App 一天數次、少開的 App 可能好幾天才一次，通知會晚。對「精選文章」這種不追時效的內容，晚半天可以接受，所以建議先做 P1，等真的有「選舉開票夜」這種追時效的需求再上 P2。
+P1 的限制是 iOS 決定背景更新何時跑：Apple 開發者論壇的官方回覆說，時機主要看裝置狀態與使用習慣，常開的 App 拿到較多次、固定時段開的 App 會在那之前先更新、很少開的 App 可能完全拿不到（見參考資料）。所以通知會晚，對很少開 App 的人甚至不會來。對「精選文章」這種不追時效的內容，晚半天可以接受，所以建議先做 P1，等真的有「選舉開票夜」這種追時效的需求再上 P2。
 
 ### 4.3 不打擾的原則
 
@@ -158,11 +176,17 @@ P1 的限制是 iOS 決定背景更新何時跑，常用 App 一天數次、少�
 - 每週最多 2 則，22:00–08:00 不發。
 - 可以只訂某幾個分類，或只收週報。
 - 通知點進去直接開那篇文章，不開首頁。
+- 條款 4.5.4：推播不能是 App 運作的必要條件，帶推廣性質的推播要先在 App 內明確同意、也要能在 App 內關掉。精選文章推播比較接近推廣，照這個標準做。
+
+業界參照：
+
+- 紐約時報 2014 年起讓讀者訂主題推播，由專職編輯團隊決定推什麼，主要看兩個數字：點開率與取消訂閱率。他們觀察到讀者沒點開某主題的推播，下一則就不該再推同主題。另一個提醒是美聯社提供十幾個主題開關，實際去調的人很少，所以分類開關做三四個就好。
+- 推播廠商 Pushwoosh 2025 年分析 213 個新聞 App，發推頻率跟取消率幾乎無相關，iOS 推播同意率約五成。這份資料來自推播廠商自家客戶，只當參考。新聞 App 平均一天 8 則的節奏不適合我們：Taiwan.md 不是即時新聞，一週兩則以內才符合「策展」的身份。
 
 ### 4.4 跟 routine 飛輪怎麼接
 
 - P1：孢子發布流程（SPORE-PUBLISH-PIPELINE）多一步「append `app-feed` 一行」，週報流程 Stage 5 同樣一行。網站部署後 App 自己會抓到，不需要新 routine。
-- P2：同一步改成「append 一行＋呼叫 Worker」。發送是對外動作，屬 MANIFESTO §自主權邊界「對外溝通」；哲宇已授權孢子內容 OK 即發（2026-06-14），推播要不要沿用這份授權是 §六 的決策題。
+- P2：同一步改成「append 一行＋呼叫 Worker」。發送是對外動作，屬 MANIFESTO §自主權邊界「對外溝通」。哲宇已授權孢子內容 OK 即發（2026-06-14），推播要不要沿用這份授權是 §六 的決策題。
 
 ---
 
@@ -177,14 +201,18 @@ P1 的限制是 iOS 決定背景更新何時跑，常用 App 一天數次、少�
 | 讀者確認（複核轉正） | 需要獨立帳號 | 同上，每個 Apple ID 一票，對接未建的 `article_confirmations` |
 | 推播偏好             | 不需要       | 存本機，P2 才跟著 token 存 Worker                            |
 
+維基百科 App 是反面參照：閱讀清單同步要登入維基帳號，設計上是選擇加入、沒同意就不存伺服器，但自建同步後端仍是它的事故高發區（11 月研究引用的 T431140，有使用者一千多筆收藏消失）。我們沒有人力維護同步後端，CloudKit 把這件事交給 Apple，也讓我們的伺服器碰不到讀者的閱讀紀錄。
+
 ### 5.2 跟網站帳號怎麼通
 
-網站的 Supabase 已有 Google／GitHub／Email。App 加 Apple 登入後，同一個 email 在 Supabase 會是兩個 identity，需要開 Supabase 的「同 email 自動連結」或在設定頁提供手動綁定。Sign in with Apple 若讀者選「隱藏我的 email」，會拿到中繼 email，就連不上網站帳號，這點要在登入頁說清楚，不強求。
+網站回報掛件在 Supabase 上已經開了 Google、GitHub、Email 三種登入。App 加 Apple 登入後，同一個 email 在 Supabase 會是兩個 identity，需要開 Supabase 的「同 email 自動連結」或在設定頁提供手動綁定。Sign in with Apple 若讀者選「隱藏我的 email」，會拿到中繼 email，就連不上網站帳號，這點要在登入頁說清楚，不強求。
 
 ### 5.3 審查與隱私
 
-- App 內若提供 Google 登入，條款 4.8 要求同時提供 Sign in with Apple（或同等隱私的登入）。建議 App 只放 Apple 登入，最單純。
-- 有帳號就必須在 App 內提供刪除帳號（5.1.1(v)）。
+- App 內若提供 Google 登入，條款 4.8 要求同時提供一個有隱私保護的登入選項，而且登入要在 App 內完成，不能把人丟到外部瀏覽器。建議 App 只放 Apple 登入，最單純。
+- 有帳號就必須在 App 內提供刪除帳號（5.1.1(v)）。只有停用不算數，用 Sign in with Apple 的話刪除時要呼叫 Apple 的 REST API 撤銷 token，而且這條全球適用，不只在法律要求的地區。
+- Supabase 官方建議 iOS 用原生 Sign in with Apple 拿 ID token，再呼叫 `signInWithIdToken`，不走網頁 OAuth 跳轉。只做 iOS 可以不設 Services ID。常見失敗是 nonce 不一致（送 Apple 的要雜湊、送 Supabase 的要原文）。Apple 只在第一次登入時給名字，要當下存起來。
+- iCloud 同步：CloudKit 私有資料庫的資料算在讀者自己的 iCloud 容量裡，開發者不付費，我們也讀不到內容。讀者 iCloud 滿了會同步失敗，要在 App 內提示。
 - 登入只在送出回報或確認時觸發（延用網站設計的「先寫再登入」），讀、搜、收藏永遠不要求登入。
 - 新入口會吃到 11/02 那批提示注入：App 送出的回報走同一條 triage 管線，`page_kind`、`category` 這類欄位要由 App 端填固定值，不讓使用者自由輸入。
 
@@ -192,7 +220,7 @@ P1 的限制是 iOS 決定背景更新何時跑，常用 App 一天數次、少�
 
 - 閱讀紀錄與收藏留在讀者的裝置與 iCloud，我們的伺服器不知道誰讀了什麼。
 - 唯一會離開裝置的是讀者主動送出的回報、確認，與（P2 才有的）推播 token。
-- 內容包同時放 GitHub Release；若要多一個不在美國單一供應商上的副本，Cloudflare R2 鏡像是 11 月規劃已列的退路。
+- 內容包同時放 GitHub Release。若要多一個不在美國單一供應商上的副本，Cloudflare R2 鏡像是 11 月規劃已列的退路。
 
 ---
 
@@ -226,15 +254,42 @@ P1 的限制是 iOS 決定背景更新何時跑，常用 App 一天數次、少�
 
 ---
 
-## 七、本班沒做完的部分
+## 七、限制
 
-- **業界做法未重新查證**：派工要求用 WebSearch 查維基百科、NYT、Readwise、Artifact 的更新與推播策略，以及審查條款 4.2 的最新解讀。本班用量到上限沒做。§四、§五引用的 Apple 條款編號（2.5.2、4.2、4.8、5.1.1(v)）來自 11 月研究報告與既有知識，送審前要對照 Apple 最新版 App Review Guidelines 再確認一次。同類 App 的比較請先看 `reports/ios-app-research-2026-11-02.md` §四（附出處網址）。
-- **GA4 沒更新**：本機缺 `~/.config/taiwan-md/venv`（`google.analytics` 模組不在），讀者平台數字沿用 11 月研究（2026-10-05 → 11-02）。
-- **甦醒只讀了 wake-context 的 MANIFESTO 身份核心、handoff、現況段**，沒有讀完全份到 `wake:END`，跟 BECOME §1.3 的完整讀取規則不符，照實記下。
 - 工作量都是估算，以一個熟 SwiftUI 的開發者計。
+- App 本身沒有任何使用數據，§1.4 的裝置數是從 Release 下載次數推的量級，不是安裝數。若想知道 App 真實留存，可以在 App Store Connect 網頁開「App 分析」（Apple 匿名彙總、不需在 App 裡加追蹤），現有 API 金鑰讀不到。
+- 業界資料多是 2014–2019 年的報導，或推播廠商自家客戶的統計，只當方向參考。Apple 條款會改版，送審前對照當時的 App Review Guidelines 原文。
+- 2.5.2 的條文原文本次沒有直接讀到（搜尋只拿到開發者論壇的轉述），「樣式表可以下載、JS 不行」的判斷依據是條文精神與 11 月規劃的既有論證，送 1.1 版時在審查備註寫清楚內容包只有 HTML 與 CSS。
+- 甦醒只讀了 wake-context 的 MANIFESTO 身份核心、handoff、現況段，沒有讀完全份到 `wake:END`，跟 BECOME §1.3 的完整讀取規則不符，照實記下。
+
+## 八、參考資料
+
+Apple 條款與平台行為：
+
+- App Review Guidelines（4.2、4.5.4、4.8、2.5.2）：<https://developer.apple.com/app-store/review/guidelines/>
+- 5.1.1(v) 帳號刪除：<https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/>
+- 推廣推播要先同意：<https://developer.apple.com/app-store/subscriptions/>
+- 背景更新的頻率由系統決定：<https://developer.apple.com/forums/thread/729824>、<https://developer.apple.com/forums/thread/725675>
+- CloudKit 私有資料庫算讀者容量：<https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase>、<https://developer.apple.com/forums/thread/80756>
+- 2.5.2 論壇轉述：<https://developer.apple.com/forums/thread/52161>
+
+登入：
+
+- Supabase 原生 Sign in with Apple：<https://supabase.com/docs/guides/auth/social-sign-in/auth-apple?platform=swift>、<https://supabase.com/docs/reference/swift/auth-signinwithidtoken>
+- nonce 不一致的已知問題：<https://github.com/supabase/auth-js/pull/603>
+
+閱讀與新聞 App：
+
+- 維基百科閱讀清單同步是選擇加入、要登入，使用者沒同意前不存伺服器：<https://www.mediawiki.org/wiki/Wikimedia_Apps/Synced_Reading_Lists>、<https://apps.apple.com/us/app/wikipedia/id324715238>
+- Readwise Reader 讓讀者選哪些分類離線快取，Feed 預設不快取以免 App 膨脹：<https://docs.readwise.io/reader/docs/faqs>
+- 紐約時報推播團隊：<https://digiday.com/media/inside-new-york-times-new-push-notifications-team/>、<https://www.niemanlab.org/2015/08/push-it-a-look-behind-the-scenes-of-a-new-york-times-notification/>
+- 推播數量越來越多，出版者轉向精準推送（含美聯社主題開關少有人用）：<https://digiday.com/media/push-notifications-pile-publishers-look-get-targeted>
+- Pushwoosh 2025 新聞 App 推播研究（廠商資料）：<https://www.pushwoosh.com/blog/push-notifications-news-apps/>
+- 11 月研究的同類 App 比較（Wikipedia、Kiwix、Readwise、Artifact、Apple News、報導者、《海上的島》）：`reports/ios-app-research-2026-11-02.md` §四
 
 🧬
 
 ---
 
-_v0.1 | 2026-12-08 ios-app-redesign-research — 主線派工的研究報告，用量上限前落檔_
+_v1.0 | 2026-12-08 ios-app-redesign-research — 補 GA4 28 天數據、Apple 條款與業界出處_
+_v0.1 | 2026-12-08 ios-app-redesign-research — 主線派工的研究報告初稿_
