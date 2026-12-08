@@ -1,5 +1,5 @@
 {
-  "$comment": "時間台灣（/timeline）策展資料層 SSOT。時代分期依據：曹永和臺灣島史觀 + NMTH 斯土斯民八展區 + knowledge/History/_History Hub.md 既有分期。事件年份逐條對站內已查核文章驗證（reports/timeline-page-design-2026-07-16.md §八）。文章引用格式 Category/slug，對應 knowledge/ 路徑；template 於 build 時 fail-loud 驗證 zh 索引存在。多語策略：Localized inline struct（幾何與 slug 語言無關，文字欄六語）。 v2（2026-07-16 進化）：新增 figures（時代人物列，People 從 articles 抽出）與 events[].link（事件連到站內文章，同一條 fail-loud resolve）。人物 chip 短名由 template 從文章標題「名字：副標」切出，不在此重複。",
+  "$comment": "時間台灣（/timeline）策展資料層 SSOT。時代分期依據：曹永和臺灣島史觀 + NMTH 斯土斯民八展區 + knowledge/History/_History Hub.md 既有分期。事件年份逐條對站內已查核文章驗證（reports/timeline-page-design-2026-07-16.md §八）。文章引用格式 Category/slug，對應 knowledge/ 路徑；template 於 build 時 fail-loud 驗證 zh 索引存在。多語策略：Localized inline struct（幾何與 slug 語言無關，文字欄十三語；2026-12-08 補齊 de/pt/ru/vi/id/hi/ar，用 scripts/tools/timeline-eras-i18n.mjs 合併與檢查）。 v2（2026-07-16 進化）：新增 figures（時代人物列，People 從 articles 抽出）與 events[].link（事件連到站內文章，同一條 fail-loud resolve）。人物 chip 短名由 template 從文章標題「名字：副標」切出，不在此重複。",
   "eras": [
     {
       "id": "austronesian",
@@ -10,7 +10,14 @@
         "ja": "約3万年前–17世紀",
         "ko": "약 3만 년 전–17세기",
         "es": "hace ~30 000 años – siglo XVII",
-        "fr": "il y a ~30 000 ans – XVIIᵉ siècle"
+        "fr": "il y a ~30 000 ans – XVIIᵉ siècle",
+        "de": "vor ca. 30.000 Jahren – 17. Jahrhundert",
+        "pt": "há c. 30.000 anos – século 17",
+        "ru": "ок. 30 000 лет назад — 17 век",
+        "vi": "Khoảng 30.000 năm trước – thế kỷ 17",
+        "id": "± 30.000 tahun lalu – abad ke-17",
+        "hi": "लगभग 30,000 वर्ष पूर्व – 17वीं सदी",
+        "ar": "قبل نحو 30,000 عام – القرن الـ17"
       },
       "title": {
         "zh-TW": "島的第一批人",
@@ -18,7 +25,14 @@
         "ja": "島の最初の人びと",
         "ko": "섬의 첫 사람들",
         "es": "Los primeros habitantes de la isla",
-        "fr": "Les premiers habitants de l'île"
+        "fr": "Les premiers habitants de l'île",
+        "de": "Die ersten Menschen der Insel",
+        "pt": "Os primeiros povos da ilha",
+        "ru": "Первые люди острова",
+        "vi": "Những cư dân đầu tiên của hòn đảo",
+        "id": "Para Penghuni Pertama Pulau Ini",
+        "hi": "द्वीप के पहले बाशिंदे",
+        "ar": "أهل الجزيرة الأوائل"
       },
       "subtitle": {
         "zh-TW": "史前與南島起源",
@@ -26,7 +40,14 @@
         "ja": "先史とオーストロネシアの起源",
         "ko": "선사시대와 오스트로네시아 기원",
         "es": "Prehistoria y orígenes austronesios",
-        "fr": "Préhistoire et origines austronésiennes"
+        "fr": "Préhistoire et origines austronésiennes",
+        "de": "Vorgeschichte und austronesische Ursprünge",
+        "pt": "Pré-história e origens austronésias",
+        "ru": "Доисторическая эпоха и австронезийские истоки",
+        "vi": "Tiền sử và cội nguồn Nam Đảo",
+        "id": "Prasejarah dan Asal-Usul Austronesia",
+        "hi": "प्रागैतिहासिक काल और ऑस्ट्रोनेशियाई उद्गम",
+        "ar": "ما قبل التاريخ والأصول الأسترونيزية"
       },
       "intro": {
         "zh-TW": "在任何政權抵達之前，這座島已經有三萬年的人類故事。長濱文化的人在八仙洞敲打石器；六千年前，大坌坑文化的聚落開始農耕。語言學與考古證據指向同一件事：台灣很可能是南島語族的原鄉，今天從馬達加斯加到復活節島的四億人，語言的根都連回這座島。原住民族不是「史前」的註腳，是持續生活到今天的主體。",
@@ -34,7 +55,14 @@
         "ja": "いかなる政権が来るよりも前に、この島にはすでに3万年の人類の物語があった。長浜文化の人びとは八仙洞で石器を打ち、6千年前には大坌坑文化の集落が農耕を始めた。言語学と考古学は同じ結論を指す：台湾はオーストロネシア語族の原郷である可能性が高い。マダガスカルからイースター島まで4億人の言語の根が、この島につながっている。原住民族は「先史」の脚注ではなく、今日まで生き続ける主体である。",
         "ko": "어떤 정권이 도착하기 훨씬 전부터 이 섬에는 이미 3만 년의 인류 이야기가 있었다. 창빈 문화 사람들은 바셴 동굴에서 석기를 만들었고, 6천 년 전에는 다번컹 문화의 농경 취락이 나타났다. 언어학과 고고학은 같은 결론을 가리킨다. 타이완은 오스트로네시아어족의 원향일 가능성이 높으며, 마다가스카르에서 이스터섬까지 4억 명의 언어적 뿌리가 이 섬으로 이어진다. 원주민족은 '선사'의 각주가 아니라 오늘날까지 살아가는 주체다.",
         "es": "Mucho antes de la llegada de cualquier régimen, esta isla ya guardaba treinta mil años de historias humanas. La gente de la cultura Changbin tallaba herramientas de piedra en las cuevas de Baxian; hace seis mil años aparecieron los asentamientos agrícolas de Dapenkeng. La lingüística y la arqueología apuntan a lo mismo: Taiwán es muy probablemente la tierra de origen de los pueblos austronesios — las raíces lingüísticas de 400 millones de personas, de Madagascar a la Isla de Pascua, se remontan a esta isla. Los pueblos indígenas no son una nota al pie de la «prehistoria»: son protagonistas vivos hasta hoy.",
-        "fr": "Bien avant l'arrivée de tout régime, cette île portait déjà trente mille ans d'histoires humaines. Les gens de la culture de Changbin taillaient la pierre dans les grottes de Baxian ; il y a six mille ans apparaissaient les villages agricoles de Dapenkeng. La linguistique et l'archéologie convergent : Taïwan est très probablement le foyer d'origine des peuples austronésiens — les racines linguistiques de 400 millions de personnes, de Madagascar à l'île de Pâques, remontent à cette île. Les peuples autochtones ne sont pas une note de bas de page de la « préhistoire » : ils en sont les sujets vivants jusqu'à aujourd'hui."
+        "fr": "Bien avant l'arrivée de tout régime, cette île portait déjà trente mille ans d'histoires humaines. Les gens de la culture de Changbin taillaient la pierre dans les grottes de Baxian ; il y a six mille ans apparaissaient les villages agricoles de Dapenkeng. La linguistique et l'archéologie convergent : Taïwan est très probablement le foyer d'origine des peuples austronésiens — les racines linguistiques de 400 millions de personnes, de Madagascar à l'île de Pâques, remontent à cette île. Les peuples autochtones ne sont pas une note de bas de page de la « préhistoire » : ils en sont les sujets vivants jusqu'à aujourd'hui.",
+        "de": "Lange bevor irgendeine Herrschaft hier Fuß fasste, barg diese Insel bereits dreißigtausend Jahre menschlicher Geschichte. Die Menschen der Changbin-Kultur schlugen in den Baxian-Höhlen Steinwerkzeuge zurecht; vor sechstausend Jahren begannen die Siedlungen der Dapenkeng-Kultur mit dem Ackerbau. Sprachwissenschaft und Archäologie weisen in dieselbe Richtung: Taiwan ist sehr wahrscheinlich die Urheimat der austronesischen Völker. Die Sprachen von 400 Millionen Menschen, die heute zwischen Madagaskar und der Osterinsel leben, wurzeln auf dieser Insel. Die indigenen Völker sind keine Fußnote der „Vorgeschichte“, sondern eigenständige Akteure, die bis heute hier leben.",
+        "pt": "Muito antes da chegada de qualquer regime, esta ilha já guardava trinta mil anos de histórias humanas. Nas cavernas de Baxian, homens e mulheres da cultura Changbin lascavam ferramentas de pedra; há seis mil anos, as aldeias da cultura Dapenkeng começaram a cultivar a terra. A linguística e a arqueologia apontam na mesma direção: Taiwan é muito provavelmente a terra de origem dos povos austronésios — as línguas dos 400 milhões de pessoas que hoje vivem de Madagascar à Ilha de Páscoa têm suas raízes nesta ilha. Os povos indígenas não são uma nota de rodapé da “pré-história”: são sujeitos que seguem vivendo esta história até hoje.",
+        "ru": "Задолго до прихода какой-либо власти у этого острова уже было тридцать тысяч лет человеческой истории. Люди культуры Чанбинь оббивали каменные орудия в пещерах Басяньдун; шесть тысяч лет назад в поселениях культуры Дабэнькэн начали возделывать землю. Лингвистика и археология указывают на одно и то же: Тайвань, весьма вероятно, — прародина австронезийских народов, и языки 400 миллионов человек, живущих сегодня от Мадагаскара до острова Пасхи, уходят корнями сюда. Коренные народы — не сноска к «доисторической эпохе», а самостоятельные действующие лица истории, которые живут здесь и сегодня.",
+        "vi": "Từ rất lâu trước khi bất kỳ chính quyền nào đặt chân đến, hòn đảo này đã mang trong mình ba vạn năm câu chuyện của con người. Những người thuộc văn hóa Changbin từng ghè đẽo công cụ đá trong động Bát Tiên; sáu nghìn năm trước, các làng của văn hóa Dapenkeng bắt đầu làm nông. Ngôn ngữ học và khảo cổ học cùng chỉ về một điều: Đài Loan rất có thể là quê hương gốc của các dân tộc Nam Đảo — bốn trăm triệu người ngày nay, từ Madagascar đến đảo Phục Sinh, đều có gốc rễ ngôn ngữ nối về hòn đảo này. Các dân tộc bản địa không phải lời chú thích bên lề của “thời tiền sử”, mà là những chủ thể vẫn tiếp tục sống cho đến tận hôm nay.",
+        "id": "Sebelum rezim mana pun tiba, pulau ini sudah menyimpan tiga puluh ribu tahun kisah manusia. Orang-orang budaya Changbin memangkas batu menjadi perkakas di Gua Baxian; enam ribu tahun lalu, permukiman budaya Dapenkeng mulai bercocok tanam. Bukti linguistik dan arkeologi menunjuk ke hal yang sama: Taiwan kemungkinan besar adalah tanah asal rumpun Austronesia—akar bahasa dari 400 juta orang masa kini, dari Madagaskar hingga Pulau Paskah, berpangkal di pulau ini. Masyarakat adat bukan catatan kaki dari “prasejarah”, melainkan subjek yang terus hidup hingga hari ini.",
+        "hi": "किसी भी सत्ता के यहाँ पहुँचने से पहले ही इस द्वीप पर तीस हज़ार वर्षों की मानव कहानी रची जा चुकी थी। चांगबिन संस्कृति के लोग बाशियान गुफाओं में पत्थर के औज़ार गढ़ते थे; छह हज़ार वर्ष पहले दापेनकेंग संस्कृति की बस्तियों ने खेती शुरू की। भाषाविज्ञान और पुरातत्व के साक्ष्य एक ही बात की ओर इशारा करते हैं: बहुत संभव है कि ताइवान ही ऑस्ट्रोनेशियाई लोगों का मूल घर हो—आज मेडागास्कर से ईस्टर द्वीप तक फैले 40 करोड़ लोगों की भाषाओं की जड़ें इसी द्वीप से जुड़ती हैं। मूल निवासी “प्रागैतिहास” का फ़ुटनोट भर नहीं हैं, बल्कि आज तक जीते-जागते इस कहानी के मुख्य पात्र हैं।",
+        "ar": "قبل أن تصل أي سلطة حاكمة، كانت لهذه الجزيرة حكاية بشرية عمرها ثلاثون ألف عام. في كهوف با شيان، كان أهل ثقافة تشانغبين يطرقون الحجر ليصنعوا أدواتهم؛ وقبل ستة آلاف عام، بدأت مستوطنات ثقافة دابينكينغ تزرع الأرض. وتشير اللسانيات والأدلة الأثرية إلى النتيجة نفسها: من المرجّح جدًا أن تكون تايوان الموطن الأصلي للشعوب الأسترونيزية، فلغات 400 مليون إنسان يعيشون اليوم بين مدغشقر وجزيرة الفصح تعود جذورها إلى هذه الجزيرة. والشعوب الأصلية ليست حاشيةً في فصل «ما قبل التاريخ»، بل ذاتٌ فاعلة لم تنقطع حياتها حتى اليوم."
       },
       "events": [
         {
@@ -44,7 +72,14 @@
             "ja": "約3万年前",
             "ko": "약 3만 년 전",
             "es": "~30 000 años",
-            "fr": "~30 000 ans"
+            "fr": "~30 000 ans",
+            "de": "vor ca. 30.000 Jahren",
+            "pt": "há c. 30.000 anos",
+            "ru": "ок. 30 000 лет назад",
+            "vi": "Khoảng 30.000 năm trước",
+            "id": "± 30.000 tahun lalu",
+            "hi": "लगभग 30,000 वर्ष पूर्व",
+            "ar": "قبل نحو 30,000 عام"
           },
           "title": {
             "zh-TW": "長濱文化",
@@ -52,7 +87,14 @@
             "ja": "長浜文化",
             "ko": "창빈 문화",
             "es": "Cultura Changbin",
-            "fr": "Culture de Changbin"
+            "fr": "Culture de Changbin",
+            "de": "Die Changbin-Kultur",
+            "pt": "Cultura Changbin",
+            "ru": "Культура Чанбинь",
+            "vi": "Văn hóa Changbin",
+            "id": "Budaya Changbin",
+            "hi": "चांगबिन संस्कृति",
+            "ar": "ثقافة تشانغبين"
           },
           "desc": {
             "zh-TW": "台灣目前最早的人類活動證據，以台東八仙洞遺址最具代表性。",
@@ -60,7 +102,14 @@
             "ja": "台湾最古の人類活動の証拠。台東の八仙洞遺跡が代表的。",
             "ko": "타이완에서 가장 오래된 인류 활동의 증거로, 타이둥 바셴 동굴 유적이 대표적이다.",
             "es": "La evidencia más antigua de actividad humana en Taiwán, representada por las cuevas de Baxian en Taitung.",
-            "fr": "La plus ancienne trace d'activité humaine à Taïwan, illustrée par les grottes de Baxian à Taitung."
+            "fr": "La plus ancienne trace d'activité humaine à Taïwan, illustrée par les grottes de Baxian à Taitung.",
+            "de": "Die bislang ältesten Spuren menschlicher Aktivität in Taiwan; die bekannteste Fundstätte sind die Baxian-Höhlen in Taitung.",
+            "pt": "Os vestígios de atividade humana mais antigos já encontrados em Taiwan; o sítio mais emblemático é o das cavernas de Baxian, em Taitung.",
+            "ru": "Древнейшие из известных на сегодня следов человека на Тайване; главный памятник — пещеры Басяньдун в Тайдуне.",
+            "vi": "Bằng chứng sớm nhất về hoạt động của con người tại Đài Loan được biết đến cho đến nay, tiêu biểu nhất là di chỉ động Bát Tiên ở Đài Đông.",
+            "id": "Bukti aktivitas manusia tertua yang ditemukan di Taiwan sejauh ini, dengan situs Gua Baxian di Taitung sebagai yang paling representatif.",
+            "hi": "ताइवान में मानव गतिविधि का अब तक मिला सबसे पुराना साक्ष्य; ताइतुंग की बाशियान गुफाएँ इसका सबसे प्रमुख स्थल हैं।",
+            "ar": "أقدم دليل معروف حتى الآن على نشاط بشري في تايوان، ويُعدّ موقع كهوف با شيان في تايتونغ أبرز شواهده."
           },
           "link": "History/史前時代與原住民"
         },
@@ -71,7 +120,14 @@
             "ja": "約6千年前",
             "ko": "약 6천 년 전",
             "es": "~6000 años",
-            "fr": "~6000 ans"
+            "fr": "~6000 ans",
+            "de": "vor ca. 6.000 Jahren",
+            "pt": "há c. 6.000 anos",
+            "ru": "ок. 6000 лет назад",
+            "vi": "Khoảng 6.000 năm trước",
+            "id": "± 6.000 tahun lalu",
+            "hi": "लगभग 6,000 वर्ष पूर्व",
+            "ar": "قبل نحو 6,000 عام"
           },
           "title": {
             "zh-TW": "大坌坑文化",
@@ -79,7 +135,14 @@
             "ja": "大坌坑文化",
             "ko": "다번컹 문화",
             "es": "Cultura Dapenkeng",
-            "fr": "Culture de Dapenkeng"
+            "fr": "Culture de Dapenkeng",
+            "de": "Die Dapenkeng-Kultur",
+            "pt": "Cultura Dapenkeng",
+            "ru": "Культура Дабэнькэн",
+            "vi": "Văn hóa Dapenkeng",
+            "id": "Budaya Dapenkeng",
+            "hi": "दापेनकेंग संस्कृति",
+            "ar": "ثقافة دابينكينغ"
           },
           "desc": {
             "zh-TW": "新石器時代的農耕聚落出現；台灣被認為是南島語族擴散的可能原鄉。",
@@ -87,7 +150,14 @@
             "ja": "新石器時代の農耕集落が出現。台湾はオーストロネシア語族拡散の原郷と考えられている。",
             "ko": "신석기 농경 취락이 나타났다. 타이완은 오스트로네시아어족 확산의 원향으로 여겨진다.",
             "es": "Aparecen asentamientos agrícolas neolíticos; Taiwán se considera la probable cuna de la expansión austronesia.",
-            "fr": "Apparition de villages agricoles néolithiques ; Taïwan est considérée comme le foyer probable de l'expansion austronésienne."
+            "fr": "Apparition de villages agricoles néolithiques ; Taïwan est considérée comme le foyer probable de l'expansion austronésienne.",
+            "de": "Jungsteinzeitliche Bauerndörfer entstehen; Taiwan gilt als möglicher Ausgangspunkt der austronesischen Ausbreitung.",
+            "pt": "Surgem aldeias agrícolas do Neolítico; considera-se Taiwan o provável berço da expansão austronésia.",
+            "ru": "Появляются земледельческие поселения эпохи неолита; Тайвань считается возможной прародиной, откуда началось расселение австронезийских народов.",
+            "vi": "Các làng nông nghiệp thời đồ đá mới xuất hiện; Đài Loan được xem là nơi các dân tộc Nam Đảo có thể đã bắt đầu lan tỏa.",
+            "id": "Permukiman pertanian Neolitikum bermunculan; Taiwan dipandang sebagai kemungkinan tanah asal persebaran rumpun Austronesia.",
+            "hi": "नवपाषाण काल की खेतिहर बस्तियाँ उभरीं; ताइवान को ऑस्ट्रोनेशियाई लोगों के फैलाव का संभावित मूल स्थान माना जाता है।",
+            "ar": "ظهور مستوطنات زراعية من العصر الحجري الحديث؛ ويُعتقد أن تايوان هي الموطن المحتمل الذي انطلق منه انتشار الشعوب الأسترونيزية."
           },
           "link": "History/史前時代與原住民"
         },
@@ -98,7 +168,14 @@
             "ja": "鉄器時代",
             "ko": "철기시대",
             "es": "Edad del Hierro",
-            "fr": "Âge du fer"
+            "fr": "Âge du fer",
+            "de": "Eisenzeit",
+            "pt": "Idade do Ferro",
+            "ru": "Железный век",
+            "vi": "Thời đại đồ sắt",
+            "id": "Zaman Besi",
+            "hi": "लौह युग",
+            "ar": "العصر الحديدي"
           },
           "title": {
             "zh-TW": "十三行文化",
@@ -106,7 +183,14 @@
             "ja": "十三行文化",
             "ko": "스싼항 문화",
             "es": "Cultura Shisanhang",
-            "fr": "Culture de Shisanhang"
+            "fr": "Culture de Shisanhang",
+            "de": "Die Shisanhang-Kultur",
+            "pt": "Cultura Shisanhang",
+            "ru": "Культура Шисаньхан",
+            "vi": "Văn hóa Shisanhang",
+            "id": "Budaya Shisanhang",
+            "hi": "शिसानहांग संस्कृति",
+            "ar": "ثقافة شي سان هانغ"
           },
           "desc": {
             "zh-TW": "北台灣出現懂得煉鐵的聚落，台灣進入鐵器時代。",
@@ -114,7 +198,14 @@
             "ja": "北台湾に製鉄を知る集落が現れ、台湾は鉄器時代に入る。",
             "ko": "북부 타이완에 제철 기술을 가진 취락이 나타나며 철기시대로 접어든다.",
             "es": "Asentamientos que dominan la fundición de hierro aparecen en el norte de Taiwán.",
-            "fr": "Des villages maîtrisant la métallurgie du fer apparaissent dans le nord de Taïwan."
+            "fr": "Des villages maîtrisant la métallurgie du fer apparaissent dans le nord de Taïwan.",
+            "de": "Im Norden Taiwans entstehen Siedlungen, die Eisen verhütten können; Taiwan tritt in die Eisenzeit ein.",
+            "pt": "Surgem no norte aldeias que dominam a fundição do ferro: Taiwan entra na Idade do Ferro.",
+            "ru": "На севере Тайваня появляются поселения, где умеют выплавлять железо: Тайвань вступает в железный век.",
+            "vi": "Ở miền bắc Đài Loan xuất hiện những khu định cư biết luyện sắt; Đài Loan bước vào thời đại đồ sắt.",
+            "id": "Di Taiwan utara muncul permukiman yang menguasai peleburan besi; Taiwan pun memasuki Zaman Besi.",
+            "hi": "उत्तरी ताइवान में लोहा गलाना जानने वाली बस्तियाँ उभरीं और ताइवान लौह युग में दाख़िल हुआ।",
+            "ar": "ظهرت في شمال تايوان مستوطنات تتقن صهر الحديد، ودخلت تايوان العصر الحديدي."
           },
           "link": "History/史前時代與原住民"
         },
@@ -126,7 +217,14 @@
             "ja": "ヨーロッパの航海文献に登場",
             "ko": "유럽 항해 문헌에 등장",
             "es": "Entra en los registros náuticos europeos",
-            "fr": "Entre dans les archives maritimes européennes"
+            "fr": "Entre dans les archives maritimes européennes",
+            "de": "Taiwan erscheint in europäischen Seefahrtsberichten",
+            "pt": "Taiwan entra nos registros náuticos europeus",
+            "ru": "Остров появляется в европейских морских записях",
+            "vi": "Xuất hiện trong ghi chép hàng hải châu Âu",
+            "id": "Tercatat dalam Arsip Pelayaran Eropa",
+            "hi": "यूरोपीय नौवहन अभिलेखों में दर्ज",
+            "ar": "الجزيرة تدخل سجلات الملاحة الأوروبية"
           },
           "desc": {
             "zh-TW": "西班牙船長 Gali 的航海日誌記下「As Ilhas Fermosas」；「福爾摩沙」之名要到荷蘭時代之後才真正確立。",
@@ -134,7 +232,14 @@
             "ja": "スペイン船長ガリの航海日誌に「As Ilhas Fermosas」と記される。「フォルモサ」の名が定着するのはオランダ時代以降。",
             "ko": "스페인 선장 갈리의 항해일지에 'As Ilhas Fermosas'가 기록된다. '포르모사'라는 이름은 네덜란드 시대 이후에야 정착했다.",
             "es": "El diario del capitán español Francisco Gali registra «As Ilhas Fermosas»; el nombre «Formosa» solo se consolidó tras la era neerlandesa.",
-            "fr": "Le journal du capitaine espagnol Francisco Gali note « As Ilhas Fermosas » ; le nom « Formosa » ne s'imposera qu'après l'époque hollandaise."
+            "fr": "Le journal du capitaine espagnol Francisco Gali note « As Ilhas Fermosas » ; le nom « Formosa » ne s'imposera qu'après l'époque hollandaise.",
+            "de": "Das Logbuch des spanischen Kapitäns Francisco Gali verzeichnet „As Ilhas Fermosas“; der Name „Formosa“ setzt sich erst nach der niederländischen Zeit wirklich durch.",
+            "pt": "O diário de bordo do capitão espanhol Francisco Gali registra “As Ilhas Fermosas”; o nome “Formosa” só se firmaria de fato depois do período neerlandês.",
+            "ru": "Испанский капитан Франсиско Гали заносит в судовой журнал «As Ilhas Fermosas»; само название «Формоза» окончательно закрепится лишь после голландского периода.",
+            "vi": "Nhật ký hàng hải của thuyền trưởng người Tây Ban Nha Francisco Gali ghi lại cái tên “As Ilhas Fermosas”; phải đến sau thời Hà Lan, tên gọi “Formosa” mới thực sự được xác lập.",
+            "id": "Catatan pelayaran kapten Spanyol Gali menyebut “As Ilhas Fermosas”; nama “Formosa” baru benar-benar mapan setelah era Belanda.",
+            "hi": "स्पेनी कप्तान Gali के जहाज़ी रोज़नामचे में “As Ilhas Fermosas” दर्ज हुआ; “फॉर्मोसा” नाम डच दौर के बाद ही सचमुच स्थापित हुआ।",
+            "ar": "دوّن القبطان الإسباني فرانسيسكو غالي في سجل رحلته عبارة «As Ilhas Fermosas»؛ أما اسم «فورموزا» فلم يترسّخ فعلًا إلا بعد الحقبة الهولندية."
           },
           "link": "History/福爾摩沙"
         }
@@ -158,7 +263,14 @@
         "ja": "世界航路の上のフォルモサ",
         "ko": "세계 항로 위의 포르모사",
         "es": "Formosa en las rutas del mundo",
-        "fr": "Formosa sur les routes du monde"
+        "fr": "Formosa sur les routes du monde",
+        "de": "Formosa auf den Seewegen der Welt",
+        "pt": "Formosa nas rotas marítimas do mundo",
+        "ru": "Формоза на мировых морских путях",
+        "vi": "Formosa trên hải trình thế giới",
+        "id": "Formosa di Jalur Pelayaran Dunia",
+        "hi": "दुनिया के समुद्री मार्गों पर फॉर्मोसा",
+        "ar": "فورموزا على خطوط الملاحة العالمية"
       },
       "subtitle": {
         "zh-TW": "荷西競逐",
@@ -166,7 +278,14 @@
         "ja": "オランダ・スペインの角逐",
         "ko": "네덜란드·스페인 각축",
         "es": "Pugna neerlandesa y española",
-        "fr": "Rivalité hollando-espagnole"
+        "fr": "Rivalité hollando-espagnole",
+        "de": "Niederländisch-spanische Konkurrenz",
+        "pt": "Disputa entre neerlandeses e espanhóis",
+        "ru": "Голландско-испанское соперничество",
+        "vi": "Cuộc tranh giành giữa Hà Lan và Tây Ban Nha",
+        "id": "Persaingan Belanda-Spanyol",
+        "hi": "डच-स्पेनी होड़",
+        "ar": "التنافس بين الهولنديين والإسبان"
       },
       "intro": {
         "zh-TW": "十七世紀，台灣第一次被寫進世界貿易地圖。荷蘭東印度公司在大員蓋起熱蘭遮城，西班牙人在北邊的基隆、淡水築堡；鹿皮、蔗糖與絲綢從這裡流向日本與歐洲。對島上的原住民聚落來說，這是第一次與殖民體制正面相遇。",
@@ -174,7 +293,14 @@
         "ja": "17世紀、台湾は初めて世界の貿易地図に書き込まれた。オランダ東インド会社は大員にゼーランディア城を築き、スペイン人は北の基隆・淡水に砦を構えた。鹿皮、砂糖、絹がここから日本とヨーロッパへ流れた。島の原住民集落にとっては、植民地体制との最初の正面からの出会いだった。",
         "ko": "17세기, 타이완은 처음으로 세계 무역 지도에 등장했다. 네덜란드 동인도회사는 타이오안에 젤란디아 요새를 세웠고, 스페인은 북쪽 지룽과 단수이에 성채를 쌓았다. 사슴 가죽과 설탕, 비단이 이곳에서 일본과 유럽으로 흘러갔다. 섬의 원주민 공동체에게는 식민 체제와의 첫 정면 조우였다.",
         "es": "En el siglo XVII, Taiwán entró por primera vez en el mapa del comercio mundial. La Compañía Neerlandesa de las Indias Orientales levantó el fuerte Zeelandia en Tayouan, mientras los españoles fortificaban Keelung y Tamsui en el norte; pieles de ciervo, azúcar y seda fluían desde aquí hacia Japón y Europa. Para las comunidades indígenas fue el primer encuentro frontal con el régimen colonial.",
-        "fr": "Au XVIIᵉ siècle, Taïwan fut inscrite pour la première fois sur la carte du commerce mondial. La Compagnie néerlandaise des Indes orientales bâtit le fort Zeelandia à Tayouan tandis que les Espagnols fortifiaient Keelung et Tamsui au nord ; peaux de cerf, sucre et soie partaient d'ici vers le Japon et l'Europe. Pour les communautés autochtones de l'île, ce fut la première rencontre frontale avec le régime colonial."
+        "fr": "Au XVIIᵉ siècle, Taïwan fut inscrite pour la première fois sur la carte du commerce mondial. La Compagnie néerlandaise des Indes orientales bâtit le fort Zeelandia à Tayouan tandis que les Espagnols fortifiaient Keelung et Tamsui au nord ; peaux de cerf, sucre et soie partaient d'ici vers le Japon et l'Europe. Pour les communautés autochtones de l'île, ce fut la première rencontre frontale avec le régime colonial.",
+        "de": "Im 17. Jahrhundert wurde Taiwan zum ersten Mal auf der Landkarte des Welthandels verzeichnet. Die Niederländische Ostindien-Kompanie errichtete in Tayouan das Fort Zeelandia, im Norden befestigten die Spanier Keelung und Tamsui; Hirschhäute, Rohrzucker und Seide gelangten von hier aus nach Japan und Europa. Für die indigenen Dörfer der Insel war es die erste unmittelbare Begegnung mit kolonialer Herrschaft.",
+        "pt": "No século 17, Taiwan entrou pela primeira vez no mapa do comércio mundial. A Companhia Neerlandesa das Índias Orientais (VOC) ergueu o Fort Zeelandia em Tayouan, enquanto os espanhóis construíam fortes em Keelung e Tamsui, no norte; peles de cervo, açúcar e seda partiam daqui rumo ao Japão e à Europa. Para as aldeias indígenas da ilha, foi o primeiro contato direto com um regime colonial.",
+        "ru": "В семнадцатом веке Тайвань впервые оказался на карте мировой торговли. Голландская Ост-Индская компания построила в Даюане форт Зеландия, испанцы возвели укрепления на севере — в Цзилуне и Даньшуе; оленьи шкуры, сахар и шёлк уходили отсюда в Японию и Европу. Для поселений коренных народов острова это была первая встреча лицом к лицу с колониальной системой.",
+        "vi": "Vào thế kỷ 17, lần đầu tiên Đài Loan được ghi tên lên bản đồ thương mại thế giới. Công ty Đông Ấn Hà Lan dựng pháo đài Zeelandia ở Tayouan, người Tây Ban Nha xây thành lũy ở Cơ Long và Đạm Thủy phía bắc; da hươu, đường mía và tơ lụa từ đây đổ về Nhật Bản và châu Âu. Với các làng bản địa trên đảo, đây là lần đầu tiên họ đối mặt trực diện với chế độ thực dân.",
+        "id": "Pada abad ke-17, Taiwan untuk pertama kalinya masuk ke peta perdagangan dunia. Kongsi Dagang Hindia Timur Belanda (VOC) membangun Fort Zeelandia di Tayouan, sementara orang Spanyol mendirikan benteng di Keelung dan Tamsui di utara; kulit rusa, gula, dan sutra mengalir dari sini ke Jepang dan Eropa. Bagi permukiman masyarakat adat di pulau ini, inilah perjumpaan langsung pertama mereka dengan sistem kolonial.",
+        "hi": "17वीं सदी में ताइवान पहली बार विश्व व्यापार के नक़्शे पर दर्ज हुआ। डच ईस्ट इंडिया कंपनी ने तायोवान में ज़ीलैंडिया किला खड़ा किया, तो उत्तर में स्पेनियों ने कीलुंग और तम्सुई में किलेबंदी की; हिरण की खाल, गन्ने की चीनी और रेशम यहाँ से जापान और यूरोप तक पहुँचने लगे। द्वीप की मूल निवासी बस्तियों के लिए यह औपनिवेशिक व्यवस्था से पहला सीधा आमना-सामना था।",
+        "ar": "في القرن السابع عشر، رُسمت تايوان على خريطة التجارة العالمية للمرة الأولى. شيّدت شركة الهند الشرقية الهولندية قلعة زيلانديا في دايوان، وبنى الإسبان حصونهم شمالًا في كيلونغ ودان شوي؛ ومن هنا انسابت جلود الأيائل والسكر والحرير نحو اليابان وأوروبا. أما مجتمعات الشعوب الأصلية في الجزيرة، فكانت تلك أول مواجهة مباشرة لها مع النظام الاستعماري."
       },
       "events": [
         {
@@ -185,7 +311,14 @@
             "ja": "オランダ東インド会社、大員に到達",
             "ko": "네덜란드 동인도회사, 타이오안 도착",
             "es": "La VOC llega a Tayouan",
-            "fr": "La VOC arrive à Tayouan"
+            "fr": "La VOC arrive à Tayouan",
+            "de": "Die Niederländische Ostindien-Kompanie erreicht Tayouan",
+            "pt": "A Companhia Neerlandesa das Índias Orientais chega a Tayouan",
+            "ru": "Голландская Ост-Индская компания прибывает в Даюань",
+            "vi": "Công ty Đông Ấn Hà Lan đến Tayouan",
+            "id": "VOC Tiba di Tayouan",
+            "hi": "डच ईस्ट इंडिया कंपनी का तायोवान आगमन",
+            "ar": "شركة الهند الشرقية الهولندية تصل إلى دايوان"
           },
           "desc": {
             "zh-TW": "在今天的台南建立商館與熱蘭遮城，台灣南部進入荷蘭統治。",
@@ -193,7 +326,14 @@
             "ja": "現在の台南に商館とゼーランディア城を建設。南部台湾はオランダ統治下に入る。",
             "ko": "지금의 타이난에 상관과 젤란디아 요새를 세우고, 남부 타이완이 네덜란드 통치에 들어간다.",
             "es": "Se construyen una factoría y el fuerte Zeelandia en la actual Tainan; el sur de Taiwán queda bajo dominio neerlandés.",
-            "fr": "Un comptoir et le fort Zeelandia sont bâtis dans l'actuelle Tainan ; le sud de Taïwan passe sous domination néerlandaise."
+            "fr": "Un comptoir et le fort Zeelandia sont bâtis dans l'actuelle Tainan ; le sud de Taïwan passe sous domination néerlandaise.",
+            "de": "Im heutigen Tainan entstehen eine Handelsniederlassung und das Fort Zeelandia; der Süden Taiwans kommt unter niederländische Herrschaft.",
+            "pt": "Na atual Tainan, são erguidos um entreposto comercial e o Fort Zeelandia; o sul de Taiwan passa ao domínio neerlandês.",
+            "ru": "На месте нынешнего Тайнаня строятся фактория и форт Зеландия; юг Тайваня переходит под власть голландцев.",
+            "vi": "Thương điếm và pháo đài Zeelandia được dựng lên tại vùng nay là Đài Nam; miền nam Đài Loan bắt đầu nằm dưới quyền cai trị của Hà Lan.",
+            "id": "Kantor dagang dan Fort Zeelandia didirikan di wilayah yang kini menjadi Tainan; Taiwan bagian selatan mulai berada di bawah kekuasaan Belanda.",
+            "hi": "आज के ताइनान में व्यापारिक कोठी और ज़ीलैंडिया किला बना; दक्षिणी ताइवान डच शासन के अधीन आ गया।",
+            "ar": "أُقيم مركز تجاري وقلعة زيلانديا في موقع تاينان اليوم، وخضع جنوب تايوان للحكم الهولندي."
           },
           "link": "History/荷西明鄭時期"
         },
@@ -205,7 +345,14 @@
             "ja": "スペイン人、北台湾に進出",
             "ko": "스페인, 북부 타이완 진출",
             "es": "Los españoles entran en el norte",
-            "fr": "Les Espagnols entrent dans le nord"
+            "fr": "Les Espagnols entrent dans le nord",
+            "de": "Die Spanier kommen nach Nordtaiwan",
+            "pt": "Os espanhóis chegam ao norte de Taiwan",
+            "ru": "Испанцы приходят на север Тайваня",
+            "vi": "Người Tây Ban Nha tiến vào miền bắc Đài Loan",
+            "id": "Spanyol Memasuki Taiwan Utara",
+            "hi": "स्पेनियों का उत्तरी ताइवान में प्रवेश",
+            "ar": "الإسبان يدخلون شمال تايوان"
           },
           "desc": {
             "zh-TW": "於基隆、淡水築城，與南方的荷蘭人對峙。",
@@ -213,7 +360,14 @@
             "ja": "基隆・淡水に築城し、南のオランダ人と対峙する。",
             "ko": "지룽과 단수이에 성을 쌓고 남쪽의 네덜란드와 대치한다.",
             "es": "Levantan fuertes en Keelung y Tamsui, frente a los neerlandeses del sur.",
-            "fr": "Des forts s'élèvent à Keelung et Tamsui, face aux Néerlandais du sud."
+            "fr": "Des forts s'élèvent à Keelung et Tamsui, face aux Néerlandais du sud.",
+            "de": "Sie errichten Festungen in Keelung und Tamsui und stehen den Niederländern im Süden gegenüber.",
+            "pt": "Constroem fortes em Keelung e Tamsui e ficam frente a frente com os neerlandeses do sul.",
+            "ru": "Они возводят крепости в Цзилуне и Даньшуе и противостоят голландцам на юге.",
+            "vi": "Họ xây thành ở Cơ Long và Đạm Thủy, đối đầu với người Hà Lan ở phía nam.",
+            "id": "Orang Spanyol membangun benteng di Keelung dan Tamsui, berhadap-hadapan dengan Belanda di selatan.",
+            "hi": "कीलुंग और तम्सुई में किले बनाकर वे दक्षिण के डचों के आमने-सामने आ डटे।",
+            "ar": "بنوا حصونًا في كيلونغ ودان شوي، في مواجهة الهولنديين في الجنوب."
           },
           "link": "Geography/基隆市"
         },
@@ -225,7 +379,14 @@
             "ja": "オランダ、スペインを駆逐",
             "ko": "네덜란드, 스페인 축출",
             "es": "Los neerlandeses expulsan a los españoles",
-            "fr": "Les Néerlandais chassent les Espagnols"
+            "fr": "Les Néerlandais chassent les Espagnols",
+            "de": "Die Niederländer vertreiben die Spanier",
+            "pt": "Os neerlandeses expulsam os espanhóis",
+            "ru": "Голландцы изгоняют испанцев",
+            "vi": "Hà Lan đánh đuổi Tây Ban Nha",
+            "id": "Belanda Mengusir Spanyol",
+            "hi": "डचों ने स्पेनियों को खदेड़ा",
+            "ar": "الهولنديون يطردون الإسبان"
           },
           "desc": {
             "zh-TW": "荷蘭東印度公司擊敗西班牙人，成為島上唯一的歐洲殖民勢力。",
@@ -233,7 +394,14 @@
             "ja": "オランダ東インド会社がスペイン人を破り、島で唯一のヨーロッパ植民勢力となる。",
             "ko": "네덜란드 동인도회사가 스페인을 물리치고 섬의 유일한 유럽 식민 세력이 된다.",
             "es": "La VOC derrota a los españoles y queda como única potencia colonial europea en la isla.",
-            "fr": "La VOC défait les Espagnols et devient la seule puissance coloniale européenne de l'île."
+            "fr": "La VOC défait les Espagnols et devient la seule puissance coloniale européenne de l'île.",
+            "de": "Die VOC besiegt die Spanier und ist fortan die einzige europäische Kolonialmacht auf der Insel.",
+            "pt": "A VOC derrota os espanhóis e se torna a única potência colonial europeia na ilha.",
+            "ru": "Голландская Ост-Индская компания разбивает испанцев и становится единственной европейской колониальной силой на острове.",
+            "vi": "Công ty Đông Ấn Hà Lan đánh bại người Tây Ban Nha, trở thành thế lực thực dân châu Âu duy nhất trên đảo.",
+            "id": "VOC mengalahkan Spanyol dan menjadi satu-satunya kekuatan kolonial Eropa di pulau ini.",
+            "hi": "डच ईस्ट इंडिया कंपनी ने स्पेनियों को हराया और द्वीप पर इकलौती यूरोपीय औपनिवेशिक शक्ति बन गई।",
+            "ar": "هزمت شركة الهند الشرقية الهولندية الإسبان، وأصبحت القوة الاستعمارية الأوروبية الوحيدة في الجزيرة."
           }
         }
       ],
@@ -256,7 +424,14 @@
         "ja": "海の王朝",
         "ko": "바다의 왕조",
         "es": "El reino del mar",
-        "fr": "Le royaume sur la mer"
+        "fr": "Le royaume sur la mer",
+        "de": "Das Königreich auf dem Meer",
+        "pt": "O reino sobre o mar",
+        "ru": "Морская династия",
+        "vi": "Vương triều trên biển",
+        "id": "Kerajaan Bahari",
+        "hi": "समुद्री राजवंश",
+        "ar": "مملكة البحر"
       },
       "subtitle": {
         "zh-TW": "明鄭時期",
@@ -264,7 +439,14 @@
         "ja": "鄭氏（東寧）時代",
         "ko": "정씨(둥닝) 시대",
         "es": "La era Zheng (Tungning)",
-        "fr": "L'ère Zheng (Tungning)"
+        "fr": "L'ère Zheng (Tungning)",
+        "de": "Die Zheng-Zeit (Tungning)",
+        "pt": "Período Zheng (Tungning)",
+        "ru": "Эпоха Чжэн (Дуннин)",
+        "vi": "Thời kỳ Minh–Trịnh",
+        "id": "Masa Zheng (Tungning)",
+        "hi": "झेंग (डोंगनिंग) शासन काल",
+        "ar": "عهد مينغ تشنغ (دونغنينغ)"
       },
       "intro": {
         "zh-TW": "1662 年，鄭成功在九個月的圍城後迫使荷蘭人開城投降，在台灣建立東寧王國——漢人政權第一次以這座島為根據地。二十一年間，制度與移民陸續上岸，直到 1683 年施琅的艦隊攻下澎湖。",
@@ -272,7 +454,14 @@
         "ja": "1662年、鄭成功は9か月の包囲戦の末にオランダ人を開城させ、台湾に東寧王国を建てた。漢人政権が初めてこの島を本拠地とした。21年のあいだ制度と移民が次々に上陸し、1683年、施琅の艦隊が澎湖を落とすまで続いた。",
         "ko": "1662년, 정성공은 9개월의 포위전 끝에 네덜란드의 항복을 받아내고 타이완에 둥닝 왕국을 세웠다. 한인 정권이 처음으로 이 섬을 근거지로 삼은 것이다. 21년 동안 제도와 이주민이 잇따라 상륙했고, 1683년 시랑의 함대가 펑후를 함락하며 막을 내렸다.",
         "es": "En 1662, tras nueve meses de asedio, Koxinga (Zheng Chenggong) forzó la rendición neerlandesa y fundó el Reino de Tungning: el primer régimen han con base en esta isla. Durante veintiún años llegaron instituciones y migrantes, hasta que la flota de Shi Lang tomó Penghu en 1683.",
-        "fr": "En 1662, après neuf mois de siège, Koxinga (Zheng Chenggong) contraignit les Néerlandais à la reddition et fonda le royaume de Tungning — le premier régime han établi sur cette île. Pendant vingt-et-un ans, institutions et migrants débarquèrent, jusqu'à la prise de Penghu par la flotte de Shi Lang en 1683."
+        "fr": "En 1662, après neuf mois de siège, Koxinga (Zheng Chenggong) contraignit les Néerlandais à la reddition et fonda le royaume de Tungning — le premier régime han établi sur cette île. Pendant vingt-et-un ans, institutions et migrants débarquèrent, jusqu'à la prise de Penghu par la flotte de Shi Lang en 1683.",
+        "de": "1662 zwang Koxinga (Zheng Chenggong) die Niederländer nach neunmonatiger Belagerung zur Kapitulation und gründete in Taiwan das Königreich Tungning: Zum ersten Mal machte eine han-chinesische Herrschaft diese Insel zu ihrer Machtbasis. Einundzwanzig Jahre lang kamen Institutionen und Siedler an Land, bis die Flotte von Shi Lang 1683 Penghu eroberte.",
+        "pt": "Em 1662, depois de nove meses de cerco, Koxinga (Zheng Chenggong) obrigou os neerlandeses a abrir os portões e a se render, e fundou em Taiwan o Reino de Tungning — pela primeira vez, um regime han fazia desta ilha a sua base. Durante vinte e um anos, instituições e imigrantes foram chegando à costa, até que, em 1683, a frota de Shi Lang tomou Penghu.",
+        "ru": "В 1662 году, после девятимесячной осады, Чжэн Чэнгун (Коксинга) вынудил голландцев сдать крепость и основал на Тайване королевство Дуннин — впервые ханьская власть сделала этот остров своей опорой. Двадцать один год сюда прибывали переселенцы, а вместе с ними — институты управления, пока в 1683 году флот Ши Лана не взял Пэнху.",
+        "vi": "Năm 1662, sau chín tháng vây hãm, Trịnh Thành Công (Koxinga) buộc người Hà Lan mở cổng thành đầu hàng và lập nên Vương quốc Đông Ninh tại Đài Loan — lần đầu tiên một chính quyền người Hán lấy hòn đảo này làm căn cứ. Suốt hai mươi mốt năm, thể chế và người di cư lần lượt cập bờ, cho đến năm 1683, khi hạm đội của Thi Lang đánh chiếm Bành Hồ.",
+        "id": "Pada 1662, setelah pengepungan sembilan bulan, Koxinga (Zheng Chenggong) memaksa Belanda membuka gerbang benteng dan menyerah, lalu mendirikan Kerajaan Tungning di Taiwan—untuk pertama kalinya sebuah rezim Han menjadikan pulau ini pangkalannya. Selama dua puluh satu tahun, berbagai lembaga dan gelombang migran berturut-turut mendarat di pulau ini, hingga armada Shi Lang merebut Penghu pada 1683.",
+        "hi": "1662 में नौ महीने की घेराबंदी के बाद कॉक्सिंगा (झेंग चेंगगोंग) ने डचों को किले के फाटक खोलकर आत्मसमर्पण करने पर मजबूर किया और ताइवान में डोंगनिंग राज्य की स्थापना की—पहली बार किसी हान सत्ता ने इस द्वीप को अपना आधार बनाया। अगले इक्कीस वर्षों तक शासन-व्यवस्थाएँ और प्रवासी एक के बाद एक इस तट पर उतरते रहे, जब तक कि 1683 में शि लांग के बेड़े ने पेंघू पर क़ब्ज़ा नहीं कर लिया।",
+        "ar": "في عام 1662، وبعد حصار دام تسعة أشهر، أرغم كوكسينغا (تشنغ تشنغ كونغ) الهولنديين على فتح أبواب القلعة والاستسلام، وأسّس في تايوان مملكة دونغنينغ — فكانت أول سلطة لشعب الهان تتخذ من هذه الجزيرة قاعدةً لها. وعلى مدى إحدى وعشرين سنة، رست على شواطئها المؤسسات والمهاجرون تباعًا، حتى استولى أسطول شي لانغ على بنغهو عام 1683."
       },
       "events": [
         {
@@ -283,7 +472,14 @@
             "ja": "ゼーランディア城、開城",
             "ko": "젤란디아 요새 항복",
             "es": "Se rinde el fuerte Zeelandia",
-            "fr": "Le fort Zeelandia se rend"
+            "fr": "Le fort Zeelandia se rend",
+            "de": "Fort Zeelandia ergibt sich",
+            "pt": "A rendição do Fort Zeelandia",
+            "ru": "Форт Зеландия сдаётся",
+            "vi": "Pháo đài Zeelandia mở cổng đầu hàng",
+            "id": "Fort Zeelandia Menyerah",
+            "hi": "ज़ीलैंडिया किले का आत्मसमर्पण",
+            "ar": "قلعة زيلانديا تستسلم"
           },
           "desc": {
             "zh-TW": "鄭成功擊敗荷蘭長官揆一，建立東寧王國。",
@@ -291,7 +487,14 @@
             "ja": "鄭成功がオランダ長官コイエットを破り、東寧王国を建てる。",
             "ko": "정성공이 네덜란드 장관 코예트를 물리치고 둥닝 왕국을 세운다.",
             "es": "Koxinga derrota al gobernador Frederick Coyett y funda el Reino de Tungning.",
-            "fr": "Koxinga défait le gouverneur Frederick Coyett et fonde le royaume de Tungning."
+            "fr": "Koxinga défait le gouverneur Frederick Coyett et fonde le royaume de Tungning.",
+            "de": "Koxinga besiegt den niederländischen Gouverneur Frederick Coyett und gründet das Königreich Tungning.",
+            "pt": "Koxinga derrota o governador neerlandês Frederick Coyett e funda o Reino de Tungning.",
+            "ru": "Чжэн Чэнгун побеждает голландского губернатора Фредерика Койета и основывает королевство Дуннин.",
+            "vi": "Trịnh Thành Công đánh bại thống đốc người Hà Lan Frederick Coyett và lập nên Vương quốc Đông Ninh.",
+            "id": "Koxinga mengalahkan gubernur Belanda Frederick Coyett dan mendirikan Kerajaan Tungning.",
+            "hi": "कॉक्सिंगा ने डच गवर्नर फ्रेडरिक कॉयेट को हराकर डोंगनिंग राज्य की स्थापना की।",
+            "ar": "هزم كوكسينغا الحاكم الهولندي فريدريك كوييت، وأسّس مملكة دونغنينغ."
           },
           "link": "People/鄭成功"
         },
@@ -303,7 +506,14 @@
             "ja": "澎湖海戦",
             "ko": "펑후 해전",
             "es": "La batalla de Penghu",
-            "fr": "La bataille de Penghu"
+            "fr": "La bataille de Penghu",
+            "de": "Die Seeschlacht von Penghu",
+            "pt": "A batalha naval de Penghu",
+            "ru": "Морское сражение у Пэнху",
+            "vi": "Hải chiến Bành Hồ",
+            "id": "Pertempuran Laut Penghu",
+            "hi": "पेंघू का नौसैनिक युद्ध",
+            "ar": "معركة بنغهو البحرية"
           },
           "desc": {
             "zh-TW": "施琅攻下澎湖，鄭氏投降，明鄭三代二十一年落幕。",
@@ -311,7 +521,14 @@
             "ja": "施琅が澎湖を攻略し鄭氏は降伏。三代21年の東寧支配が幕を閉じる。",
             "ko": "시랑이 펑후를 함락하자 정씨 정권이 항복하고, 3대 21년의 둥닝 통치가 끝난다.",
             "es": "Shi Lang toma Penghu y el régimen Zheng se rinde: acaban veintiún años y tres generaciones de Tungning.",
-            "fr": "Shi Lang prend Penghu, le régime Zheng capitule : fin de vingt-et-un ans et trois générations de Tungning."
+            "fr": "Shi Lang prend Penghu, le régime Zheng capitule : fin de vingt-et-un ans et trois générations de Tungning.",
+            "de": "Shi Lang erobert Penghu, die Familie Zheng kapituliert: Nach drei Generationen und einundzwanzig Jahren endet das Königreich Tungning.",
+            "pt": "Shi Lang toma Penghu e os Zheng se rendem: chegam ao fim três gerações e vinte e um anos de domínio Zheng.",
+            "ru": "Ши Лан захватывает Пэнху, дом Чжэн капитулирует: двадцать один год правления трёх поколений Чжэн подходит к концу.",
+            "vi": "Thi Lang chiếm Bành Hồ, họ Trịnh đầu hàng; hai mươi mốt năm cai trị qua ba đời của chính quyền Minh–Trịnh khép lại.",
+            "id": "Shi Lang merebut Penghu dan keluarga Zheng menyerah; dua puluh satu tahun kekuasaan tiga generasi Zheng pun berakhir.",
+            "hi": "शि लांग ने पेंघू पर क़ब्ज़ा किया और झेंग सत्ता ने आत्मसमर्पण कर दिया; तीन पीढ़ियों और इक्कीस वर्षों का झेंग शासन ख़त्म हुआ।",
+            "ar": "استولى شي لانغ على بنغهو واستسلم آل تشنغ، فطُويت صفحة مينغ تشنغ بعد ثلاثة أجيال وإحدى وعشرين سنة."
           },
           "link": "History/荷西明鄭時期"
         }
@@ -334,7 +551,14 @@
         "ja": "唐山から台湾へ",
         "ko": "탕산에서 타이완으로",
         "es": "La travesía desde Tangshan",
-        "fr": "La traversée depuis Tangshan"
+        "fr": "La traversée depuis Tangshan",
+        "de": "Über den Schwarzwassergraben",
+        "pt": "A travessia rumo a Taiwan",
+        "ru": "Через Чёрную воду",
+        "vi": "Vượt biển sang Đài Loan",
+        "id": "Menyeberangi Parit Air Hitam",
+        "hi": "काले पानी की खाई के पार",
+        "ar": "عبور المياه السوداء إلى تايوان"
       },
       "subtitle": {
         "zh-TW": "清領時期",
@@ -342,7 +566,14 @@
         "ja": "清朝統治期",
         "ko": "청 통치기",
         "es": "La era Qing",
-        "fr": "L'ère Qing"
+        "fr": "L'ère Qing",
+        "de": "Die Qing-Herrschaft",
+        "pt": "Período Qing",
+        "ru": "Период цинского правления",
+        "vi": "Thời kỳ Thanh trị",
+        "id": "Masa Pemerintahan Qing",
+        "hi": "छिंग शासन काल",
+        "ar": "عهد تشينغ"
       },
       "intro": {
         "zh-TW": "1684 年，台灣被併入清帝國版圖，卻在渡台禁令下長期是帝國的邊陲。兩百年間，移民一波波渡過黑水溝，「一府二鹿三艋舺」的港市依序興起；民變與械鬥不斷，直到十九世紀末的開港與建省，台灣才在世界貿易與帝國防線上重新變得重要。",
@@ -350,7 +581,14 @@
         "ja": "1684年、台湾は清帝国の版図に組み込まれたが、渡台禁令の下で長らく帝国の辺境だった。二百年のあいだ移民は波のように黒水溝（台湾海峡）を渡り、「一府二鹿三艋舺」の港町が順に興った。民変と械闘は絶えず、19世紀末の開港と建省でようやく、台湾は世界貿易と帝国防衛線の上で再び重要になった。",
         "ko": "1684년 타이완은 청 제국의 판도에 편입되었지만, 도항 금지령 아래 오랫동안 제국의 변경이었다. 200년 동안 이주민들이 파도처럼 헤이수이거우(타이완 해협)를 건넜고, '일부 이록 삼멍가'의 항구 도시들이 차례로 일어났다. 민란과 계투가 끊이지 않다가, 19세기 말의 개항과 성 승격으로 타이완은 세계 무역과 제국 방어선 위에서 다시 중요해졌다.",
         "es": "En 1684 Taiwán fue anexionada al imperio Qing, pero bajo la prohibición de cruce siguió siendo mucho tiempo la periferia del imperio. Durante dos siglos los migrantes cruzaron ola tras ola la «Zanja de Agua Negra», y los puertos de «primero Tainan, segundo Lukang, tercero Bangka» florecieron por turnos; revueltas y feudos no cesaron hasta que los puertos abiertos y la provincia de finales del XIX devolvieron a Taiwán su importancia.",
-        "fr": "En 1684, Taïwan fut annexée à l'empire Qing, mais resta longtemps sa périphérie sous l'interdiction de traversée. Deux siècles durant, les migrants franchirent vague après vague le « fossé d'eau noire », et les ports de « d'abord Tainan, puis Lukang, puis Bangka » s'élevèrent tour à tour ; révoltes et vendettas ne cessèrent qu'avec l'ouverture des ports et l'érection en province à la fin du XIXᵉ siècle."
+        "fr": "En 1684, Taïwan fut annexée à l'empire Qing, mais resta longtemps sa périphérie sous l'interdiction de traversée. Deux siècles durant, les migrants franchirent vague après vague le « fossé d'eau noire », et les ports de « d'abord Tainan, puis Lukang, puis Bangka » s'élevèrent tour à tour ; révoltes et vendettas ne cessèrent qu'avec l'ouverture des ports et l'érection en province à la fin du XIXᵉ siècle.",
+        "de": "1684 wurde Taiwan vom Qing-Reich annektiert, blieb unter dem Überfahrtsverbot jedoch lange ein Randgebiet des Reiches. Zwei Jahrhunderte lang überquerten Siedler Welle um Welle den Schwarzwassergraben, und nacheinander blühten die Hafenstädte auf, die das Sprichwort „Erst Tainan, dann Lukang, dann Bangka“ aufzählt. Aufstände und bewaffnete Fehden rissen nicht ab. Erst mit der Öffnung der Häfen und der Erhebung zur eigenen Provinz im späten 19. Jahrhundert gewann Taiwan wieder an Bedeutung, für den Welthandel ebenso wie für die Verteidigungslinie des Reiches.",
+        "pt": "Em 1684, o Império Qing anexou Taiwan, que, sob a proibição de travessia, permaneceu por muito tempo à margem do império. Ao longo de dois séculos, levas e levas de imigrantes cruzaram o “Fosso das Águas Negras”, e os portos do ditado “primeiro Tainan, segundo Lukang, terceiro Bangka” floresceram um após o outro; revoltas populares e confrontos armados entre comunidades não davam trégua. Só com a abertura dos portos e a elevação à categoria de província, no fim do século 19, Taiwan voltou a ganhar importância no comércio mundial e na linha de defesa do império.",
+        "ru": "В 1684 году Тайвань был присоединён к Цинской империи, но из-за запрета на переселение надолго остался её окраиной. Два столетия переселенцы волна за волной пересекали «Чёрную воду» (Хэйшуйгоу), и один за другим поднимались портовые города, о которых говорили: «первый — Тайнань, второй — Луган, третий — Мэнцзя». Восстания и вооружённые стычки между общинами не утихали; лишь открытие портов и учреждение провинции в конце девятнадцатого века снова сделали Тайвань важным — и для мировой торговли, и для обороны империи.",
+        "vi": "Năm 1684, nhà Thanh sáp nhập Đài Loan vào lãnh thổ của mình, nhưng vì lệnh cấm vượt biển, hòn đảo suốt một thời gian dài chỉ là vùng biên viễn của đế quốc. Trong hai trăm năm, hết đợt này đến đợt khác, người di cư liều mình vượt qua vùng biển Hắc Thủy Câu, và các thương cảng lần lượt nổi lên theo thứ tự “nhất Đài Nam, nhì Lộc Cảng, tam Bangka”; dân biến và xung đột vũ trang giữa các phe nhóm không lúc nào ngớt. Phải đến khi mở cảng và lập tỉnh vào cuối thế kỷ 19, Đài Loan mới lại trở nên quan trọng đối với thương mại thế giới và tuyến phòng thủ của đế quốc.",
+        "id": "Pada 1684, Taiwan dimasukkan ke dalam wilayah Kekaisaran Qing, tetapi di bawah larangan menyeberang ke Taiwan, pulau ini lama tetap menjadi pinggiran kekaisaran. Selama dua abad, para migran gelombang demi gelombang mengarungi “Parit Air Hitam”, dan kota-kota pelabuhan dalam ungkapan “pertama Tainan, kedua Lukang, ketiga Manka” bangkit silih berganti. Pemberontakan rakyat dan bentrokan bersenjata antarkelompok terus terjadi. Baru setelah pelabuhan-pelabuhan dibuka dan Taiwan dijadikan provinsi Qing pada akhir abad ke-19, pulau ini kembali penting—bagi perdagangan dunia dan bagi garis pertahanan kekaisaran.",
+        "hi": "1684 में ताइवान को छिंग साम्राज्य में मिला लिया गया, पर ताइवान आने पर लगे प्रतिबंधों के कारण यह लंबे समय तक साम्राज्य का सीमांत इलाक़ा ही बना रहा। दो सौ वर्षों तक प्रवासी लहर-दर-लहर “काले पानी की खाई” पार करते रहे, और “पहला ताइनान, दूसरा लुकांग, तीसरा मंग्का” कहे जाने वाले बंदरगाह-नगर बारी-बारी से उभरे; विद्रोह और गुटों के ख़ूनी संघर्ष थमने का नाम नहीं लेते थे। 19वीं सदी के आख़िर में बंदरगाहों के खुलने और प्रांत का दर्जा मिलने के बाद ही ताइवान विश्व व्यापार और साम्राज्य की रक्षा-पंक्ति, दोनों में फिर से अहम हो उठा।",
+        "ar": "في عام 1684 ضُمّت تايوان إلى إمبراطورية تشينغ، لكنها بقيت طويلًا على هامش الإمبراطورية في ظل حظر العبور إليها. وعلى مدى قرنين، عبر المهاجرون «المياه السوداء» موجةً بعد موجة، ونهضت مدن الموانئ تباعًا: «أولًا تاينان، ثانيًا لوكانغ، ثالثًا مانغكا». ولم تهدأ الانتفاضات ولا الاقتتال بين الجماعات، إلى أن جاء فتح الموانئ وتحويل الجزيرة إلى مقاطعة في أواخر القرن التاسع عشر، فاستعادت تايوان أهميتها في التجارة العالمية وفي خطوط دفاع الإمبراطورية."
       },
       "events": [
         {
@@ -361,7 +599,14 @@
             "ja": "清帝国に編入",
             "ko": "청 제국 편입",
             "es": "Anexión al imperio Qing",
-            "fr": "Annexion par l'empire Qing"
+            "fr": "Annexion par l'empire Qing",
+            "de": "Annexion durch das Qing-Reich",
+            "pt": "Anexação ao Império Qing",
+            "ru": "Присоединение к Цинской империи",
+            "vi": "Sáp nhập vào đế quốc Thanh",
+            "id": "Aneksasi oleh Kekaisaran Qing",
+            "hi": "छिंग साम्राज्य में विलय",
+            "ar": "الضمّ إلى إمبراطورية تشينغ"
           },
           "desc": {
             "zh-TW": "設台灣府，隸屬福建省；同時頒布渡台禁令，限制移民攜眷來台。",
@@ -369,7 +614,14 @@
             "ja": "台湾府を設置し福建省に編入。同時に渡台禁令が敷かれ、家族を連れた移民が制限される。",
             "ko": "타이완부를 설치해 푸젠성에 소속시키고, 도항 금지령으로 가족 동반 이주를 제한한다.",
             "es": "Se crea la prefectura de Taiwán bajo Fujian; la prohibición de cruce impide llevar a las familias.",
-            "fr": "La préfecture de Taïwan est créée sous le Fujian ; l'interdiction de traversée empêche d'emmener sa famille."
+            "fr": "La préfecture de Taïwan est créée sous le Fujian ; l'interdiction de traversée empêche d'emmener sa famille.",
+            "de": "Die Präfektur Taiwan wird eingerichtet und der Provinz Fujian unterstellt; zugleich wird ein Überfahrtsverbot erlassen, das Siedlern untersagt, ihre Familien nach Taiwan mitzubringen.",
+            "pt": "É criada a prefeitura de Taiwan, subordinada à província de Fujian; ao mesmo tempo, uma proibição de travessia restringe a vinda de imigrantes acompanhados da família.",
+            "ru": "Учреждается префектура Тайвань в составе провинции Фуцзянь; тогда же вводится запрет на переселение на Тайвань, ограничивающий право мигрантов брать с собой семьи.",
+            "vi": "Phủ Đài Loan được thành lập, trực thuộc tỉnh Phúc Kiến; lệnh cấm vượt biển cũng được ban hành, hạn chế người di cư đưa gia quyến sang Đài Loan.",
+            "id": "Prefektur Taiwan dibentuk di bawah Provinsi Fujian; bersamaan dengan itu diberlakukan larangan menyeberang ke Taiwan yang membatasi migran membawa serta keluarga.",
+            "hi": "ताइवान प्रीफ़ेक्चर बनाया गया, जो फ़ुच्यान प्रांत के अधीन था; साथ ही ताइवान आने पर प्रतिबंध लगे, जिनके तहत प्रवासियों के परिवार साथ लाने पर रोक थी।",
+            "ar": "أُنشئت «محافظة تايوان» تابعةً لمقاطعة فوجيان؛ وصدر في الوقت نفسه حظر العبور إلى تايوان، الذي قيّد اصطحاب المهاجرين لعائلاتهم."
           },
           "link": "History/清治時期"
         },
@@ -381,7 +633,14 @@
             "ja": "朱一貴事件",
             "ko": "주일귀의 난",
             "es": "El levantamiento de Zhu Yigui",
-            "fr": "Le soulèvement de Zhu Yigui"
+            "fr": "Le soulèvement de Zhu Yigui",
+            "de": "Der Aufstand des Zhu Yigui",
+            "pt": "A revolta de Chu I-kuei",
+            "ru": "Восстание Чжу Игуя",
+            "vi": "Sự kiện Chu Nhất Quý",
+            "id": "Pemberontakan Zhu Yigui",
+            "hi": "झू यीगुई विद्रोह",
+            "ar": "حادثة زو ييغوي"
           },
           "desc": {
             "zh-TW": "清領台灣的民變年代揭幕；其後林爽文（1786）、戴潮春（1862）事件相繼爆發。",
@@ -389,7 +648,14 @@
             "ja": "清朝統治下の民変の時代が幕を開ける。林爽文（1786）、戴潮春（1862）の乱が続く。",
             "ko": "청 통치기 민란의 시대가 막을 올린다. 임상문(1786), 대조춘(1862)의 난이 뒤따랐다.",
             "es": "Comienza la era de las revueltas bajo los Qing; siguen las de Lin Shuangwen (1786) y Dai Chaochun (1862).",
-            "fr": "L'ère des révoltes sous les Qing s'ouvre ; suivront celles de Lin Shuangwen (1786) et Dai Chaochun (1862)."
+            "fr": "L'ère des révoltes sous les Qing s'ouvre ; suivront celles de Lin Shuangwen (1786) et Dai Chaochun (1862).",
+            "de": "Damit beginnt die Zeit der Volksaufstände unter Qing-Herrschaft; es folgen die Erhebungen von Lin Shuangwen (1786) und Dai Chaochun (1862).",
+            "pt": "Abre-se a era das revoltas populares sob o domínio Qing; seguem-se as de Lin Shuangwen (1786) e Dai Chaochun (1862).",
+            "ru": "Открывается эпоха народных восстаний на Тайване под властью Цин; затем вспыхнут восстания Линь Шуанвэня (1786) и Дай Чаочуня (1862).",
+            "vi": "Mở màn thời kỳ dân biến ở Đài Loan dưới thời Thanh trị; sau đó, các cuộc nổi dậy của Lâm Sảng Văn (1786) và Đái Triều Xuân (1862) lần lượt bùng nổ.",
+            "id": "Era pemberontakan rakyat di Taiwan pada masa Qing dimulai; menyusul kemudian pemberontakan Lin Shuangwen (1786) dan Dai Chaochun (1862).",
+            "hi": "छिंग शासन में ताइवान के जन-विद्रोहों का दौर शुरू हुआ; इसके बाद लिन शुआंगवेन (1786) और दाई चाओचुन (1862) के विद्रोह भड़के।",
+            "ar": "بداية عصر الانتفاضات الشعبية في تايوان تحت حكم تشينغ؛ وتوالت بعدها حادثتا لين شوانغ ون (1786) وداي تشاو تشون (1862)."
           },
           "link": "People/朱一貴"
         },
@@ -401,7 +667,14 @@
             "ja": "開港通商",
             "ko": "개항 통상",
             "es": "Apertura de puertos",
-            "fr": "Ouverture des ports"
+            "fr": "Ouverture des ports",
+            "de": "Die Häfen öffnen sich dem Handel",
+            "pt": "Abertura dos portos ao comércio",
+            "ru": "Открытие портов для торговли",
+            "vi": "Mở cảng thông thương",
+            "id": "Pelabuhan Dibuka untuk Perdagangan",
+            "hi": "बंदरगाह विदेशी व्यापार के लिए खुले",
+            "ar": "فتح الموانئ للتجارة"
           },
           "desc": {
             "zh-TW": "天津條約後，淡水、安平、雞籠、打狗陸續開港，茶、糖、樟腦銷向世界。",
@@ -409,7 +682,14 @@
             "ja": "天津条約の後、淡水・安平・鶏籠・打狗が順に開港。茶、砂糖、樟脳が世界へ売られていく。",
             "ko": "톈진 조약 이후 단수이, 안핑, 지룽, 다거우가 차례로 개항하고 차, 설탕, 장뇌가 세계로 팔려나간다.",
             "es": "Tras el Tratado de Tianjin abren Tamsui, Anping, Keelung y Takau; té, azúcar y alcanfor parten al mundo.",
-            "fr": "Après le traité de Tianjin, Tamsui, Anping, Keelung et Takau ouvrent tour à tour ; thé, sucre et camphre partent vers le monde."
+            "fr": "Après le traité de Tianjin, Tamsui, Anping, Keelung et Takau ouvrent tour à tour ; thé, sucre et camphre partent vers le monde.",
+            "de": "Nach dem Vertrag von Tianjin öffnen nacheinander Tamsui, Anping, Keelung und Takau; Tee, Zucker und Kampfer gehen in alle Welt.",
+            "pt": "Depois do Tratado de Tianjin, os portos de Tamsui, Anping, Keelung e Takau se abrem um após o outro; chá, açúcar e cânfora ganham o mundo.",
+            "ru": "После Тяньцзиньского договора один за другим открываются порты Даньшуй, Аньпин, Цзилун и Дагоу; чай, сахар и камфора расходятся по всему миру.",
+            "vi": "Sau Hiệp ước Thiên Tân, các cảng Đạm Thủy, An Bình, Cơ Long và Takau lần lượt mở cửa; trà, đường và long não theo tàu đi khắp thế giới.",
+            "id": "Setelah Perjanjian Tianjin, Tamsui, Anping, Keelung, dan Takau dibuka satu per satu; teh, gula, dan kapur barus mengalir ke pasar dunia.",
+            "hi": "तियानजिन संधि के बाद तम्सुई, अनपिंग, कीलुंग और ताकाओ के बंदरगाह एक-एक कर खुले; चाय, चीनी और कपूर दुनिया भर में बिकने लगे।",
+            "ar": "بعد معاهدة تيانجين، فُتحت تباعًا موانئ دان شوي وآنبينغ وكيلونغ وتاكاو، وانطلق الشاي والسكر والكافور إلى أسواق العالم."
           },
           "link": "History/19世紀的樟腦戰爭"
         },
@@ -421,7 +701,14 @@
             "ja": "牡丹社事件",
             "ko": "무단서 사건",
             "es": "El incidente de Mudan",
-            "fr": "L'incident de Mudan"
+            "fr": "L'incident de Mudan",
+            "de": "Der Mudan-Zwischenfall",
+            "pt": "O Incidente de Mudan",
+            "ru": "Инцидент Муданьшэ",
+            "vi": "Sự kiện Mudan",
+            "id": "Peristiwa Mudan",
+            "hi": "मुदान घटना",
+            "ar": "حادثة مودان"
           },
           "desc": {
             "zh-TW": "日本出兵恆春半島；清廷從消極治理轉向積極經營台灣。",
@@ -429,7 +716,14 @@
             "ja": "日本が恒春半島に出兵。清朝は消極統治から台湾の積極経営へ転じる。",
             "ko": "일본이 헝춘 반도에 출병하자, 청 조정은 소극적 통치에서 적극 경영으로 돌아선다.",
             "es": "Japón envía tropas a la península de Hengchun; la corte Qing pasa a gobernar Taiwán activamente.",
-            "fr": "Le Japon envoie des troupes dans la péninsule de Hengchun ; la cour Qing passe à une gouvernance active de Taïwan."
+            "fr": "Le Japon envoie des troupes dans la péninsule de Hengchun ; la cour Qing passe à une gouvernance active de Taïwan.",
+            "de": "Japan schickt Truppen auf die Hengchun-Halbinsel; der Qing-Hof geht von passiver Verwaltung zum aktiven Ausbau Taiwans über.",
+            "pt": "O Japão envia tropas à península de Hengchun; a corte Qing abandona a administração passiva e passa a investir ativamente em Taiwan.",
+            "ru": "Япония отправляет войска на полуостров Хэнчунь; цинский двор переходит от пассивного управления Тайванем к активному освоению острова.",
+            "vi": "Nhật Bản đưa quân đến bán đảo Hằng Xuân; triều đình nhà Thanh chuyển từ chỗ cai quản cầm chừng sang tích cực kiến thiết Đài Loan.",
+            "id": "Jepang mengirim pasukan ke Semenanjung Hengchun; pemerintah Qing beralih dari tata kelola yang pasif ke pengelolaan Taiwan secara aktif.",
+            "hi": "जापान ने हेंगचुन प्रायद्वीप पर सैनिक भेजे; छिंग दरबार ताइवान को लेकर उदासीनता छोड़कर उसके सक्रिय प्रशासन की ओर मुड़ा।",
+            "ar": "أرسلت اليابان قواتها إلى شبه جزيرة هنغتشون؛ فتحوّل بلاط تشينغ من التراخي في حكم تايوان إلى إدارتها بنشاط."
           }
         },
         {
@@ -440,7 +734,14 @@
             "ja": "台湾、省に昇格",
             "ko": "타이완 성 승격",
             "es": "Taiwán se convierte en provincia",
-            "fr": "Taïwan devient une province"
+            "fr": "Taïwan devient une province",
+            "de": "Taiwan wird Qing-Provinz",
+            "pt": "Taiwan se torna província do Império Qing",
+            "ru": "Тайвань становится провинцией Цинской империи",
+            "vi": "Đài Loan trở thành một tỉnh của nhà Thanh",
+            "id": "Taiwan Menjadi Provinsi Qing",
+            "hi": "ताइवान को प्रांत का दर्जा",
+            "ar": "تايوان تصبح مقاطعة في إمبراطورية تشينغ"
           },
           "desc": {
             "zh-TW": "劉銘傳出任首任巡撫，鐵路、電報與新式建設陸續展開。",
@@ -448,7 +749,14 @@
             "ja": "劉銘伝が初代巡撫に就任。鉄道、電信、近代建設が次々と始まる。",
             "ko": "류밍촨이 초대 순무로 부임하고 철도, 전신 등 근대 건설이 시작된다.",
             "es": "Liu Mingchuan es el primer gobernador; comienzan ferrocarriles, telégrafos y obras modernas.",
-            "fr": "Liu Mingchuan devient premier gouverneur ; chemins de fer, télégraphe et travaux modernes commencent."
+            "fr": "Liu Mingchuan devient premier gouverneur ; chemins de fer, télégraphe et travaux modernes commencent.",
+            "de": "Liu Ming-chuan wird erster Gouverneur; Eisenbahn, Telegrafie und moderne Bauvorhaben kommen nach und nach in Gang.",
+            "pt": "Liu Ming-chuan assume o cargo de primeiro governador; ferrovias, telégrafo e obras modernas começam a sair do papel.",
+            "ru": "Первым губернатором назначен Лю Минчуань; прокладываются железная дорога и телеграф, одна за другой начинаются современные стройки.",
+            "vi": "Lưu Minh Truyền nhậm chức tuần phủ đầu tiên; đường sắt, điện báo và nhiều công trình kiểu mới lần lượt được triển khai.",
+            "id": "Liu Mingchuan menjadi gubernur pertama; pembangunan rel kereta api, jaringan telegraf, dan berbagai proyek modern pun dimulai.",
+            "hi": "ल्यू मिंग-चुआन पहले गवर्नर बने; रेलवे, टेलीग्राफ़ और आधुनिक निर्माण कार्य एक-एक कर शुरू हुए।",
+            "ar": "تولّى ليو مينغ تشوان منصب أول حاكم للمقاطعة، وانطلقت تباعًا مشاريع السكك الحديدية والبرق والعمران الحديث."
           },
           "link": "People/劉銘傳"
         },
@@ -460,7 +768,14 @@
             "ja": "下関条約",
             "ko": "시모노세키 조약",
             "es": "El Tratado de Shimonoseki",
-            "fr": "Le traité de Shimonoseki"
+            "fr": "Le traité de Shimonoseki",
+            "de": "Der Vertrag von Shimonoseki",
+            "pt": "O Tratado de Shimonoseki",
+            "ru": "Симоносекский договор",
+            "vi": "Hiệp ước Mã Quan",
+            "id": "Perjanjian Shimonoseki",
+            "hi": "शिमोनोसेकी संधि",
+            "ar": "معاهدة شيمونوسيكي"
           },
           "desc": {
             "zh-TW": "清帝國把台灣割讓給日本。",
@@ -468,7 +783,14 @@
             "ja": "清帝国が台湾を日本に割譲する。",
             "ko": "청 제국이 타이완을 일본에 할양한다.",
             "es": "El imperio Qing cede Taiwán a Japón.",
-            "fr": "L'empire Qing cède Taïwan au Japon."
+            "fr": "L'empire Qing cède Taïwan au Japon.",
+            "de": "Das Qing-Reich tritt Taiwan an Japan ab.",
+            "pt": "O Império Qing cede Taiwan ao Japão.",
+            "ru": "Цинская империя уступает Тайвань Японии.",
+            "vi": "Đế quốc Thanh cắt nhượng Đài Loan cho Nhật Bản.",
+            "id": "Kekaisaran Qing menyerahkan Taiwan kepada Jepang.",
+            "hi": "छिंग साम्राज्य ने ताइवान को जापान के हवाले कर दिया।",
+            "ar": "تنازلت إمبراطورية تشينغ عن تايوان لليابان."
           },
           "link": "History/乙未之役"
         }
@@ -490,7 +812,14 @@
             "ja": "朱一貴",
             "ko": "주이구이",
             "es": "Chu Yi-kuei",
-            "fr": "Zhu Yigui"
+            "fr": "Zhu Yigui",
+            "de": "Zhu Yigui",
+            "pt": "Chu I-kuei",
+            "ru": "Чжу Игуй",
+            "vi": "Chu Nhất Quý",
+            "id": "Zhu Yigui",
+            "hi": "झू यीगुई",
+            "ar": "زو ييغوي"
           }
         },
         {
@@ -501,7 +830,14 @@
             "ja": "郁永河",
             "ko": "위융허",
             "es": "Yu Yong-he",
-            "fr": "Yu Yonghe"
+            "fr": "Yu Yonghe",
+            "de": "Yu Yonghe",
+            "pt": "Yu Yonghe",
+            "ru": "Юй Юнхэ",
+            "vi": "Úc Vĩnh Hà",
+            "id": "Yu Yonghe",
+            "hi": "यू योंगहे",
+            "ar": "يو يونغخه"
           }
         },
         {
@@ -512,7 +848,14 @@
             "ja": "劉銘伝",
             "ko": "류명전",
             "es": "Liu Ming-chuan",
-            "fr": "Liu Ming-chuan"
+            "fr": "Liu Ming-chuan",
+            "de": "Liu Ming-chuan",
+            "pt": "Liu Ming-chuan",
+            "ru": "Лю Минчуань",
+            "vi": "Lưu Minh Truyền",
+            "id": "Liu Mingchuan",
+            "hi": "ल्यू मिंग-चुआन",
+            "ar": "ليو مينغ تشوان"
           }
         },
         {
@@ -523,7 +866,14 @@
             "ja": "マッカイ",
             "ko": "조지 매케이",
             "es": "George Mackay",
-            "fr": "George Mackay"
+            "fr": "George Mackay",
+            "de": "George Leslie Mackay",
+            "pt": "George MacKay",
+            "ru": "Джордж Маккей",
+            "vi": "George Leslie Mackay",
+            "id": "George MacKay",
+            "hi": "जॉर्ज मैके",
+            "ar": "جورج ماكاي"
           }
         },
         {
@@ -534,7 +884,14 @@
             "ja": "スウィンホー",
             "ko": "스원후",
             "es": "Robert Swinhoe",
-            "fr": "Robert Swinhoe"
+            "fr": "Robert Swinhoe",
+            "de": "Robert Swinhoe",
+            "pt": "Robert Swinhoe",
+            "ru": "Роберт Суинхоу",
+            "vi": "Robert Swinhoe",
+            "id": "Robert Swinhoe",
+            "hi": "रॉबर्ट स्विनहो",
+            "ar": "روبرت سوينهو"
           }
         }
       ]
@@ -549,7 +906,14 @@
         "ja": "植民地と近代化",
         "ko": "식민 통치와 근대화",
         "es": "Colonización y modernización",
-        "fr": "Colonisation et modernisation"
+        "fr": "Colonisation et modernisation",
+        "de": "Kolonialherrschaft und Modernisierung",
+        "pt": "Colonialismo e modernização",
+        "ru": "Колониализм и модернизация",
+        "vi": "Cai trị thuộc địa và hiện đại hóa",
+        "id": "Kolonialisme dan Modernisasi",
+        "hi": "औपनिवेशिक शासन और आधुनिकीकरण",
+        "ar": "الاستعمار والتحديث"
       },
       "subtitle": {
         "zh-TW": "日治時期",
@@ -557,7 +921,14 @@
         "ja": "日本統治時代",
         "ko": "일본 통치 시대",
         "es": "La era japonesa",
-        "fr": "L'ère japonaise"
+        "fr": "L'ère japonaise",
+        "de": "Die japanische Kolonialzeit",
+        "pt": "Período do domínio japonês",
+        "ru": "Период японского колониального правления",
+        "vi": "Thời kỳ Nhật trị",
+        "id": "Masa Pemerintahan Jepang",
+        "hi": "जापानी शासन काल",
+        "ar": "فترة الحكم الياباني"
       },
       "intro": {
         "zh-TW": "五十年的殖民統治是一場不對等的現代化：縱貫鐵路、自來水、公學校與嘉南大圳改變了島的地貌，警察國家與差別待遇也同時降臨。武裝抗日在 1915 年後轉入政治與文化——文化協會、議會請願，一代台灣人開始用現代的語言爭取自己的位置。",
@@ -565,7 +936,14 @@
         "ja": "50年の植民地統治は不平等な近代化だった。縦貫鉄道、水道、公学校、嘉南大圳が島の姿を変えると同時に、警察国家と差別待遇もやってきた。武装抗日は1915年以降、政治と文化に転じる。文化協会、議会設置請願——ひとつの世代の台湾人が、近代の言葉で自らの居場所を求め始めた。",
         "ko": "50년의 식민 통치는 불평등한 근대화였다. 종관 철도, 상수도, 공학교, 자난 대수로가 섬의 모습을 바꾸는 동시에 경찰국가와 차별 대우도 함께 왔다. 무장 항일은 1915년 이후 정치와 문화로 방향을 틀었다. 문화협회와 의회 설치 청원을 통해, 한 세대의 타이완인들이 근대의 언어로 자신의 자리를 요구하기 시작했다.",
         "es": "Cincuenta años de dominio colonial trajeron una modernización desigual: el ferrocarril troncal, el agua corriente, las escuelas públicas y el canal de Chianan transformaron la isla, mientras llegaban también el estado policial y la discriminación. Tras 1915 la resistencia armada se volvió política y cultural: con la Asociación Cultural de Taiwán y las peticiones de un parlamento, una generación empezó a reclamar su lugar con lenguaje moderno.",
-        "fr": "Cinquante ans de domination coloniale apportèrent une modernisation inégale : chemin de fer, eau courante, écoles publiques et canal de Chianan transformèrent l'île, tandis qu'arrivaient l'État policier et la discrimination. Après 1915, la résistance armée devint politique et culturelle — avec l'Association culturelle de Taïwan et les pétitions pour un parlement, une génération se mit à revendiquer sa place dans une langue moderne."
+        "fr": "Cinquante ans de domination coloniale apportèrent une modernisation inégale : chemin de fer, eau courante, écoles publiques et canal de Chianan transformèrent l'île, tandis qu'arrivaient l'État policier et la discrimination. Après 1915, la résistance armée devint politique et culturelle — avec l'Association culturelle de Taïwan et les pétitions pour un parlement, une génération se mit à revendiquer sa place dans une langue moderne.",
+        "de": "Fünfzig Jahre Kolonialherrschaft brachten eine Modernisierung unter ungleichen Vorzeichen: Die Nord-Süd-Bahn, Leitungswasser, öffentliche Schulen und der Chianan-Kanal veränderten das Gesicht der Insel; zugleich hielten Polizeistaat und Diskriminierung Einzug. Nach 1915 verlagerte sich der bewaffnete Widerstand gegen Japan in Politik und Kultur. Mit der Taiwanischen Kulturvereinigung und den Petitionen für ein Parlament begann eine Generation von Taiwanern, ihren Platz in der Sprache der Moderne einzufordern.",
+        "pt": "Cinquenta anos de domínio colonial trouxeram uma modernização desigual: a ferrovia de norte a sul, a água encanada, as escolas públicas e o canal de Chianan mudaram a paisagem da ilha, e com eles chegaram também o Estado policial e a discriminação. Depois de 1915, a resistência armada aos japoneses deu lugar à luta política e cultural — com a Associação Cultural de Taiwan e as petições por um parlamento, toda uma geração de taiwaneses começou a reivindicar seu lugar com a linguagem da modernidade.",
+        "ru": "Пятьдесят лет колониального правления обернулись неравноправной модернизацией: магистральная железная дорога, водопровод, общественные школы и канал Цзянань изменили облик острова, а вместе с ними пришли полицейское государство и дискриминация. После 1915 года вооружённое сопротивление японскому правлению перешло в политику и культуру: через Тайваньскую культурную ассоциацию и петиции о создании парламента целое поколение тайваньцев начало отстаивать своё место на языке современности.",
+        "vi": "Năm mươi năm cai trị thuộc địa là một cuộc hiện đại hóa bất bình đẳng: đường sắt dọc đảo, nước máy, trường công lập và hệ thống kênh Gia Nam làm thay đổi diện mạo hòn đảo, trong khi nhà nước cảnh sát và sự đối xử phân biệt cũng ập đến cùng lúc. Sau năm 1915, cuộc kháng Nhật vũ trang chuyển hướng sang chính trị và văn hóa — qua Hiệp hội Văn hóa Đài Loan và phong trào thỉnh nguyện lập nghị viện, cả một thế hệ người Đài Loan bắt đầu dùng ngôn ngữ của thời hiện đại để giành lấy vị trí của chính mình.",
+        "id": "Lima puluh tahun pemerintahan kolonial adalah modernisasi yang timpang: jalur kereta api utara–selatan, air ledeng, sekolah umum, dan Saluran Irigasi Chianan mengubah wajah pulau ini, sementara negara polisi dan perlakuan diskriminatif datang bersamaan. Setelah 1915, perlawanan bersenjata terhadap Jepang beralih ke ranah politik dan budaya—lewat Asosiasi Kebudayaan Taiwan dan petisi pembentukan parlemen, satu generasi orang Taiwan mulai memperjuangkan tempat mereka sendiri dengan bahasa yang modern.",
+        "hi": "पचास वर्षों का औपनिवेशिक शासन एक असमान आधुनिकीकरण था: उत्तर-दक्षिण मुख्य रेलमार्ग, नल का पानी, सार्वजनिक स्कूल और चियानान नहर ने द्वीप की सूरत बदल दी, पर इन्हीं के साथ पुलिस राज और भेदभाव भी आया। 1915 के बाद जापानी शासन के ख़िलाफ़ सशस्त्र संघर्ष राजनीति और संस्कृति की राह पर मुड़ गया—ताइवान सांस्कृतिक संघ और संसद के लिए याचिकाओं के ज़रिए ताइवानियों की एक पूरी पीढ़ी ने आधुनिक भाषा में अपनी जगह के लिए आवाज़ उठानी शुरू की।",
+        "ar": "كانت خمسون سنة من الحكم الاستعماري تحديثًا غير متكافئ: فالسكك الحديدية الطولية وشبكات مياه الشرب والمدارس العامة وقنوات تشيانان الكبرى غيّرت ملامح الجزيرة، وحلّت معها في الوقت نفسه الدولة البوليسية والمعاملة التمييزية. وبعد عام 1915، تحوّلت مقاومة الحكم الياباني من السلاح إلى ميدان السياسة والثقافة — من جمعية الثقافة التايوانية إلى عرائض المطالبة بمجلس نيابي — وبدأ جيل من التايوانيين ينتزع مكانه بلغة العصر الحديث."
       },
       "events": [
         {
@@ -576,7 +954,14 @@
             "ja": "乙未戦争",
             "ko": "을미전쟁",
             "es": "La guerra de 1895",
-            "fr": "La guerre de 1895"
+            "fr": "La guerre de 1895",
+            "de": "Der Krieg von 1895",
+            "pt": "A Guerra de Yiwei (1895)",
+            "ru": "Война 1895 года",
+            "vi": "Chiến tranh Ất Mùi",
+            "id": "Perang 1895",
+            "hi": "1895 का युद्ध",
+            "ar": "حرب عام 1895"
           },
           "desc": {
             "zh-TW": "馬關條約割台，台灣民主國曇花一現，各地武裝抵抗持續數月。",
@@ -584,7 +969,14 @@
             "ja": "割譲後、台湾民主国は短命に終わり、各地の武装抵抗が数か月続く。",
             "ko": "할양 이후 타이완 민주국은 단명했고, 각지의 무장 저항이 수개월간 이어졌다.",
             "es": "Tras la cesión, la efímera República de Formosa nace y cae; la resistencia armada dura meses.",
-            "fr": "Après la cession, l'éphémère République de Formose naît et tombe ; la résistance armée dure des mois."
+            "fr": "Après la cession, l'éphémère République de Formose naît et tombe ; la résistance armée dure des mois.",
+            "de": "Mit dem Vertrag von Shimonoseki wird Taiwan abgetreten; die Republik Formosa ist nur von kurzer Dauer, doch vielerorts hält der bewaffnete Widerstand noch monatelang an.",
+            "pt": "O Tratado de Shimonoseki entrega Taiwan ao Japão; a República de Formosa tem vida efêmera, e a resistência armada se estende por meses em toda a ilha.",
+            "ru": "По Симоносекскому договору Тайвань отходит Японии; Тайваньская демократическая республика мелькает и исчезает, а вооружённое сопротивление по всему острову продолжается несколько месяцев.",
+            "vi": "Hiệp ước Mã Quan cắt Đài Loan cho Nhật Bản; Đài Loan Dân chủ Quốc sớm nở tối tàn, còn các cuộc kháng chiến vũ trang khắp nơi kéo dài nhiều tháng.",
+            "id": "Taiwan diserahkan lewat Perjanjian Shimonoseki; Republik Demokratik Taiwan hanya seumur jagung, dan perlawanan bersenjata di berbagai daerah berlangsung berbulan-bulan.",
+            "hi": "शिमोनोसेकी संधि के तहत ताइवान सौंपे जाने के बाद अल्पजीवी “फॉर्मोसा गणराज्य” पलभर चमककर बुझ गया; द्वीप भर में सशस्त्र प्रतिरोध महीनों तक चलता रहा।",
+            "ar": "بعد التنازل عن تايوان بموجب معاهدة شيمونوسيكي، قامت جمهورية تايوان الديمقراطية ولم تدم إلا قليلًا، واستمرت المقاومة المسلحة في أنحاء الجزيرة عدة أشهر."
           },
           "link": "History/乙未之役"
         },
@@ -596,7 +988,14 @@
             "ja": "縦貫鉄道が全線開通",
             "ko": "종관 철도 전 구간 개통",
             "es": "Se completa el ferrocarril troncal",
-            "fr": "Le chemin de fer troncal est achevé"
+            "fr": "Le chemin de fer troncal est achevé",
+            "de": "Die Nord-Süd-Bahn ist vollendet",
+            "pt": "A ferrovia de norte a sul é concluída",
+            "ru": "Магистральная железная дорога открыта на всём протяжении",
+            "vi": "Đường sắt dọc đảo thông xe toàn tuyến",
+            "id": "Jalur Kereta Api Utara–Selatan Rampung",
+            "hi": "उत्तर-दक्षिण मुख्य रेलमार्ग पूरा हुआ",
+            "ar": "اكتمال خط السكك الحديدية الطولي"
           },
           "desc": {
             "zh-TW": "基隆到高雄一日可達，全島第一次被鐵路縫起來。",
@@ -604,7 +1003,14 @@
             "ja": "基隆から高雄まで一日で到達。島が初めて鉄道でひとつに縫い合わされた。",
             "ko": "지룽에서 가오슝까지 하루 만에 닿게 되며, 섬이 처음으로 철도로 이어졌다.",
             "es": "De Keelung a Kaohsiung en un día: la isla queda cosida por el ferrocarril por primera vez.",
-            "fr": "De Keelung à Kaohsiung en un jour — l'île est cousue par le rail pour la première fois."
+            "fr": "De Keelung à Kaohsiung en un jour — l'île est cousue par le rail pour la première fois.",
+            "de": "Von Keelung nach Kaohsiung an einem einzigen Tag: Zum ersten Mal näht die Eisenbahn die ganze Insel zusammen.",
+            "pt": "De Keelung a Kaohsiung em um só dia: pela primeira vez, a ilha inteira é costurada pelos trilhos.",
+            "ru": "Из Цзилуна до Гаосюна теперь можно доехать за один день: железная дорога впервые сшивает остров воедино.",
+            "vi": "Từ Cơ Long đến Cao Hùng chỉ mất một ngày — lần đầu tiên cả hòn đảo được đường ray khâu liền lại.",
+            "id": "Perjalanan Keelung–Kaohsiung dapat ditempuh dalam sehari—untuk pertama kalinya seluruh pulau dijahit menjadi satu oleh rel kereta.",
+            "hi": "कीलुंग से काऊशुंग तक एक ही दिन में पहुँचना मुमकिन हुआ—पहली बार पूरा द्वीप रेल से एक सूत्र में पिरो दिया गया।",
+            "ar": "صار السفر من كيلونغ إلى كاوشيونغ ممكنًا في يوم واحد، وخِيطت الجزيرة كلها بالسكك الحديدية لأول مرة."
           },
           "link": "History/台灣鐵道史"
         },
@@ -616,7 +1022,14 @@
             "ja": "西来庵事件",
             "ko": "시라이안 사건",
             "es": "El incidente de Tapani",
-            "fr": "L'incident de Tapani"
+            "fr": "L'incident de Tapani",
+            "de": "Der Tapani-Zwischenfall (Xilai-Tempel)",
+            "pt": "O Incidente de Tapani (Templo Xilai)",
+            "ru": "Инцидент в храме Силайань (Тапани)",
+            "vi": "Sự kiện Tây Lai Am (Tapani)",
+            "id": "Peristiwa Tapani (Kelenteng Xilai)",
+            "hi": "तापानी (शिलाई मंदिर) घटना",
+            "ar": "حادثة معبد شيلاي (تاباني)"
           },
           "desc": {
             "zh-TW": "最後一場大規模武裝抗日；此後反抗運動轉向政治與文化。",
@@ -624,7 +1037,14 @@
             "ja": "最後の大規模武装蜂起。以後、抵抗運動は政治と文化へ向かう。",
             "ko": "마지막 대규모 무장 봉기. 이후 저항 운동은 정치와 문화로 향한다.",
             "es": "El último gran levantamiento armado; la resistencia se vuelve política y cultural.",
-            "fr": "Le dernier grand soulèvement armé ; la résistance devient politique et culturelle."
+            "fr": "Le dernier grand soulèvement armé ; la résistance devient politique et culturelle.",
+            "de": "Der letzte große bewaffnete Aufstand gegen die japanische Herrschaft; danach verlagert sich der Widerstand in Politik und Kultur.",
+            "pt": "A última grande revolta armada contra o domínio japonês; a partir daí, a resistência se volta para a política e a cultura.",
+            "ru": "Последнее крупное вооружённое выступление против японского правления; после него сопротивление уходит в политику и культуру.",
+            "vi": "Cuộc kháng Nhật vũ trang quy mô lớn cuối cùng; từ đó phong trào phản kháng chuyển sang con đường chính trị và văn hóa.",
+            "id": "Perlawanan bersenjata berskala besar yang terakhir terhadap Jepang; sesudahnya gerakan perlawanan beralih ke jalur politik dan budaya.",
+            "hi": "जापानी शासन के ख़िलाफ़ आख़िरी बड़ा सशस्त्र विद्रोह; इसके बाद प्रतिरोध आंदोलन राजनीति और संस्कृति की ओर मुड़ गया।",
+            "ar": "آخر انتفاضة مسلحة واسعة ضد الحكم الياباني؛ وبعدها اتجهت حركة المقاومة إلى السياسة والثقافة."
           }
         },
         {
@@ -635,7 +1055,14 @@
             "ja": "台湾文化協会が発足",
             "ko": "타이완 문화협회 창립",
             "es": "Se funda la Asociación Cultural de Taiwán",
-            "fr": "Fondation de l'Association culturelle de Taïwan"
+            "fr": "Fondation de l'Association culturelle de Taïwan",
+            "de": "Gründung der Taiwanischen Kulturvereinigung",
+            "pt": "Nasce a Associação Cultural de Taiwan",
+            "ru": "Основана Тайваньская культурная ассоциация",
+            "vi": "Hiệp hội Văn hóa Đài Loan ra đời",
+            "id": "Asosiasi Kebudayaan Taiwan Didirikan",
+            "hi": "ताइवान सांस्कृतिक संघ की स्थापना",
+            "ar": "تأسيس جمعية الثقافة التايوانية"
           },
           "desc": {
             "zh-TW": "蔣渭水與林獻堂發起，演講、讀報與議會請願啟蒙一整個世代。",
@@ -643,7 +1070,14 @@
             "ja": "蔣渭水と林献堂が発起。講演会、読報会、議会設置請願が世代全体を啓蒙する。",
             "ko": "장웨이수이와 린셴탕이 발기했다. 강연과 신문 읽기 모임, 의회 청원이 한 세대를 일깨웠다.",
             "es": "Fundada por Chiang Wei-shui y Lin Hsien-tang; charlas, círculos de lectura y peticiones despiertan a una generación.",
-            "fr": "Fondée par Chiang Wei-shui et Lin Hsien-tang ; conférences, cercles de lecture et pétitions éveillent une génération."
+            "fr": "Fondée par Chiang Wei-shui et Lin Hsien-tang ; conférences, cercles de lecture et pétitions éveillent une génération.",
+            "de": "Ins Leben gerufen von Chiang Wei-shui und Lin Hsien-tang; Vorträge, Zeitungslesestuben und Parlamentspetitionen klären eine ganze Generation auf.",
+            "pt": "Criada por Chiang Wei-shui e Lin Hsien-tang, desperta toda uma geração com palestras, rodas de leitura de jornais e petições por um parlamento.",
+            "ru": "Инициаторы — Цзян Вэйшуй и Линь Сяньтан; лекции, чтение газет и петиции о создании парламента пробуждают целое поколение.",
+            "vi": "Do Tưởng Vị Thủy và Lâm Hiến Đường khởi xướng; những buổi diễn thuyết, đọc báo và phong trào thỉnh nguyện lập nghị viện đã khai sáng cả một thế hệ.",
+            "id": "Diprakarsai Chiang Wei-shui dan Lin Hsien-tang; ceramah, kelompok baca koran, dan petisi parlemen membangkitkan kesadaran satu generasi.",
+            "hi": "चियांग वे-शुई और लिन श्येन-तांग की पहल पर बने इस संघ ने भाषणों, अख़बार-वाचन सभाओं और संसद-याचिकाओं के ज़रिए एक पूरी पीढ़ी को जगाया।",
+            "ar": "أطلقها تشيانغ وي شوي ولين شيانتانغ، فأيقظت المحاضراتُ وحلقاتُ قراءة الصحف وعرائضُ المطالبة بمجلس نيابي جيلًا كاملًا."
           },
           "link": "People/蔣渭水"
         },
@@ -655,7 +1089,14 @@
             "ja": "霧社事件",
             "ko": "우서 사건",
             "es": "El incidente de Wushe",
-            "fr": "L'incident de Wushe"
+            "fr": "L'incident de Wushe",
+            "de": "Der Musha-Zwischenfall (Wushe)",
+            "pt": "O Incidente de Wushe (Musha)",
+            "ru": "Инцидент Ушэ",
+            "vi": "Sự kiện Vụ Xã",
+            "id": "Peristiwa Musha (Wushe)",
+            "hi": "वुशे (मुशा) घटना",
+            "ar": "حادثة ووشه (موشا)"
           },
           "desc": {
             "zh-TW": "莫那·魯道率賽德克族人起事，日治時期規模最大的原住民武裝抗日；同年嘉南大圳完工。",
@@ -663,7 +1104,14 @@
             "ja": "モーナ・ルダオ率いるセデック族が蜂起。日本統治期最大の原住民武装抗日となる。同年、嘉南大圳が完成。",
             "ko": "모나 루다오가 이끄는 세디크족이 봉기한, 일본 통치기 최대의 원주민 무장 항일. 같은 해 자난 대수로가 완공됐다.",
             "es": "Mona Rudao lidera el alzamiento seediq, la mayor resistencia indígena armada de la era; ese año se termina el canal de Chianan.",
-            "fr": "Mona Rudao mène le soulèvement seediq, la plus grande résistance autochtone armée de l'époque ; le canal de Chianan est achevé la même année."
+            "fr": "Mona Rudao mène le soulèvement seediq, la plus grande résistance autochtone armée de l'époque ; le canal de Chianan est achevé la même année.",
+            "de": "Mona Rudao führt die Seediq in den Aufstand, den größten bewaffneten Widerstand Indigener während der japanischen Kolonialzeit; im selben Jahr wird der Chianan-Kanal fertiggestellt.",
+            "pt": "Mona Rudao lidera o levante do povo seediq, a maior resistência armada indígena de todo o domínio japonês; no mesmo ano, o canal de Chianan é concluído.",
+            "ru": "Мона Рудао поднимает народ седек на восстание — крупнейшее за время японского правления вооружённое выступление коренных народов; в том же году завершается строительство канала Цзянань.",
+            "vi": "Mona Rudao dẫn dắt người Seediq nổi dậy — cuộc kháng Nhật vũ trang lớn nhất của người bản địa trong thời kỳ Nhật trị; cùng năm đó, hệ thống kênh Gia Nam hoàn thành.",
+            "id": "Mona Rudao memimpin orang-orang Seediq bangkit melawan—perlawanan bersenjata masyarakat adat terbesar pada masa pemerintahan Jepang; pada tahun yang sama Saluran Irigasi Chianan rampung.",
+            "hi": "मोना रुडो के नेतृत्व में सेडीक लोगों ने विद्रोह किया—जापानी शासन काल में मूल निवासियों का सबसे बड़ा सशस्त्र प्रतिरोध; उसी वर्ष चियानान नहर भी बनकर तैयार हुई।",
+            "ar": "قاد مونا روداو أبناء شعب السييدق في انتفاضة كانت أكبر مقاومة مسلحة خاضتها الشعوب الأصلية ضد الحكم الياباني طوال تلك الفترة؛ وفي العام نفسه اكتمل بناء قنوات تشيانان الكبرى."
           },
           "link": "People/莫那·魯道"
         },
@@ -675,7 +1123,14 @@
             "ja": "第二次世界大戦が終結",
             "ko": "제2차 세계대전 종전",
             "es": "Termina la Segunda Guerra Mundial",
-            "fr": "Fin de la Seconde Guerre mondiale"
+            "fr": "Fin de la Seconde Guerre mondiale",
+            "de": "Ende des Zweiten Weltkriegs",
+            "pt": "Fim da Segunda Guerra Mundial",
+            "ru": "Конец Второй мировой войны",
+            "vi": "Chiến tranh thế giới thứ hai kết thúc",
+            "id": "Perang Dunia II Berakhir",
+            "hi": "द्वितीय विश्वयुद्ध का अंत",
+            "ar": "نهاية الحرب العالمية الثانية"
           },
           "desc": {
             "zh-TW": "日本投降，五十年殖民統治落幕。",
@@ -683,7 +1138,14 @@
             "ja": "日本が降伏し、50年の植民地統治が幕を下ろす。",
             "ko": "일본이 항복하며 50년의 식민 통치가 막을 내린다.",
             "es": "Japón se rinde; terminan cincuenta años de dominio colonial.",
-            "fr": "Le Japon capitule ; cinquante ans de domination coloniale s'achèvent."
+            "fr": "Le Japon capitule ; cinquante ans de domination coloniale s'achèvent.",
+            "de": "Japan kapituliert; fünfzig Jahre Kolonialherrschaft gehen zu Ende.",
+            "pt": "O Japão se rende, e cinquenta anos de domínio colonial chegam ao fim.",
+            "ru": "Япония капитулирует; полвека колониального правления подходят к концу.",
+            "vi": "Nhật Bản đầu hàng, năm mươi năm cai trị thuộc địa khép lại.",
+            "id": "Jepang menyerah; lima puluh tahun pemerintahan kolonial berakhir.",
+            "hi": "जापान ने आत्मसमर्पण किया और पचास वर्षों का औपनिवेशिक शासन ख़त्म हुआ।",
+            "ar": "استسلمت اليابان، وأُسدل الستار على خمسين عامًا من الحكم الاستعماري."
           }
         }
       ],
@@ -705,7 +1167,14 @@
             "ja": "蔣渭水",
             "ko": "장위수",
             "es": "Chiang Wei-shui",
-            "fr": "Chiang Wei-shui"
+            "fr": "Chiang Wei-shui",
+            "de": "Chiang Wei-shui",
+            "pt": "Chiang Wei-shui",
+            "ru": "Цзян Вэйшуй",
+            "vi": "Tưởng Vị Thủy",
+            "id": "Chiang Wei-shui",
+            "hi": "चियांग वे-शुई",
+            "ar": "تشيانغ وي شوي"
           }
         },
         {
@@ -716,7 +1185,14 @@
             "ja": "八田與一",
             "ko": "핫타 요이치",
             "es": "Yoichi Hatta",
-            "fr": "Hatta Yoichi"
+            "fr": "Hatta Yoichi",
+            "de": "Yoichi Hatta",
+            "pt": "Yoichi Hatta",
+            "ru": "Ёити Хатта",
+            "vi": "Hatta Yoichi",
+            "id": "Yoichi Hatta",
+            "hi": "योइची हत्ता",
+            "ar": "يويتشي هاتا"
           }
         },
         {
@@ -727,7 +1203,14 @@
             "ja": "モーナ・ルダオ",
             "ko": "모나·루다오",
             "es": "Mona Rudao",
-            "fr": "Mona Rudao"
+            "fr": "Mona Rudao",
+            "de": "Mona Rudao",
+            "pt": "Mona Rudao",
+            "ru": "Мона Рудао",
+            "vi": "Mona Rudao",
+            "id": "Mona Rudao",
+            "hi": "मोना रुडो",
+            "ar": "مونا روداو"
           }
         },
         {
@@ -738,7 +1221,14 @@
             "ja": "杜聰明",
             "ko": "두총명",
             "es": "Du Congming",
-            "fr": "Du Cong-ming"
+            "fr": "Du Cong-ming",
+            "de": "Tu Tsung-ming",
+            "pt": "Tu Tsung-ming",
+            "ru": "Ду Цунмин",
+            "vi": "Đỗ Thông Minh",
+            "id": "Tu Tsung-ming",
+            "hi": "दू त्सोंग-मिंग",
+            "ar": "دو تسونغ مينغ"
           }
         },
         {
@@ -749,7 +1239,14 @@
             "ja": "賴和",
             "ko": "라이허",
             "es": "Lai Ho",
-            "fr": "Lai Ho"
+            "fr": "Lai Ho",
+            "de": "Lai Ho",
+            "pt": "Lai Ho",
+            "ru": "Лай Хэ",
+            "vi": "Lại Hòa",
+            "id": "Lai Ho",
+            "hi": "लाई हो",
+            "ar": "لاي هو"
           }
         },
         {
@@ -760,7 +1257,14 @@
             "ja": "鄧雨賢",
             "ko": "덩위셴",
             "es": "Deng Yuxian",
-            "fr": "Deng Yu-xian"
+            "fr": "Deng Yu-xian",
+            "de": "Teng Yu-hsien",
+            "pt": "Teng Yu-hsien",
+            "ru": "Дэн Юйсянь",
+            "vi": "Đặng Vũ Hiền",
+            "id": "Teng Yu-hsien",
+            "hi": "डेंग युशियान",
+            "ar": "دينغ يو-شيان"
           }
         },
         {
@@ -771,7 +1275,14 @@
             "ja": "陳澄波",
             "ko": "천청보",
             "es": "Chen Cheng-po",
-            "fr": "Chen Cheng-po"
+            "fr": "Chen Cheng-po",
+            "de": "Chen Cheng-po",
+            "pt": "Chen Cheng-po",
+            "ru": "Чэнь Чэнбо",
+            "vi": "Trần Trừng Ba",
+            "id": "Chen Cheng-po",
+            "hi": "चेन चेंग-पो",
+            "ar": "تشن تشنغ بو"
           }
         }
       ]
@@ -786,7 +1297,14 @@
         "ja": "戒厳の時代",
         "ko": "계엄의 시대",
         "es": "Los años de la ley marcial",
-        "fr": "Les années de loi martiale"
+        "fr": "Les années de loi martiale",
+        "de": "Die Jahre des Kriegsrechts",
+        "pt": "Os anos da lei marcial",
+        "ru": "Годы военного положения",
+        "vi": "Những năm tháng thiết quân luật",
+        "id": "Tahun-Tahun Darurat Militer",
+        "hi": "मार्शल लॉ का दौर",
+        "ar": "زمن الأحكام العرفية"
       },
       "subtitle": {
         "zh-TW": "戰後台灣",
@@ -794,7 +1312,14 @@
         "ja": "戦後台湾",
         "ko": "전후 타이완",
         "es": "El Taiwán de posguerra",
-        "fr": "Taïwan d'après-guerre"
+        "fr": "Taïwan d'après-guerre",
+        "de": "Taiwan in der Nachkriegszeit",
+        "pt": "Taiwan no pós-guerra",
+        "ru": "Послевоенный Тайвань",
+        "vi": "Đài Loan thời hậu chiến",
+        "id": "Taiwan Pascaperang",
+        "hi": "युद्धोत्तर ताइवान",
+        "ar": "تايوان ما بعد الحرب"
       },
       "intro": {
         "zh-TW": "戰後的台灣在期待中迎來新政府，卻在 1947 年的槍聲裡碎裂。二二八之後是三十八年的戒嚴與白色恐怖；同一段時間，土地改革、加工出口區與十大建設把台灣推成「經濟奇蹟」。壓抑與起飛並存，是這個年代的兩張臉。",
@@ -802,7 +1327,14 @@
         "ja": "戦後の台湾は期待のなかで新政府を迎えたが、1947年の銃声で砕かれた。二・二八事件の後には38年の戒厳令と白色テロが続く。同じ時代に、土地改革、輸出加工区、十大建設が台湾を「経済奇跡」へ押し上げた。抑圧と離陸の共存——それがこの時代の二つの顔である。",
         "ko": "전후 타이완은 기대 속에 새 정부를 맞았지만 1947년의 총성으로 부서졌다. 2·28 사건 이후 38년의 계엄과 백색테러가 이어졌다. 같은 시기에 토지개혁, 수출가공구, 10대 건설이 타이완을 '경제 기적'으로 밀어올렸다. 억압과 도약의 공존, 그것이 이 시대의 두 얼굴이다.",
         "es": "El Taiwán de posguerra recibió con esperanza a su nuevo gobierno, hasta que los disparos de 1947 lo quebraron. Tras el Incidente 228 vinieron treinta y ocho años de ley marcial y Terror Blanco; en esas mismas décadas, la reforma agraria, las zonas de procesamiento de exportaciones y las Diez Grandes Construcciones impulsaron el «milagro económico». Represión y despegue, las dos caras de esta era.",
-        "fr": "Taïwan d'après-guerre accueillit son nouveau gouvernement avec espoir, avant d'être brisée par les coups de feu de 1947. Après l'incident 228 vinrent trente-huit ans de loi martiale et de Terreur blanche ; dans les mêmes décennies, réforme agraire, zones franches d'exportation et Dix Grands Chantiers propulsèrent le « miracle économique ». Répression et décollage, côte à côte — les deux visages de cette époque."
+        "fr": "Taïwan d'après-guerre accueillit son nouveau gouvernement avec espoir, avant d'être brisée par les coups de feu de 1947. Après l'incident 228 vinrent trente-huit ans de loi martiale et de Terreur blanche ; dans les mêmes décennies, réforme agraire, zones franches d'exportation et Dix Grands Chantiers propulsèrent le « miracle économique ». Répression et décollage, côte à côte — les deux visages de cette époque.",
+        "de": "Voller Erwartung empfing Taiwan nach dem Krieg seine neue Regierung, doch im Gewehrfeuer von 1947 zerbrach diese Hoffnung. Auf den Zwischenfall vom 28. Februar folgten achtunddreißig Jahre Kriegsrecht und Weißer Terror; in denselben Jahrzehnten machten Bodenreform, Exportverarbeitungszonen und die zehn großen Bauprojekte Taiwan zum „Wirtschaftswunder“. Unterdrückung und Aufschwung zugleich: Das sind die zwei Gesichter dieser Epoche.",
+        "pt": "Taiwan recebeu com esperança o novo governo do pós-guerra, mas se despedaçou sob os tiros de 1947. Depois do Incidente 228 vieram trinta e oito anos de lei marcial e Terror Branco; no mesmo período, a reforma agrária, as zonas de processamento de exportação e as Dez Grandes Construções transformaram Taiwan num “milagre econômico”. Repressão e decolagem, lado a lado: as duas faces desta época.",
+        "ru": "Послевоенный Тайвань с надеждой встречал новое правительство, но в 1947 году эти надежды разбились под выстрелами. За инцидентом 228 последовали тридцать восемь лет военного положения и Белого террора; в те же десятилетия земельная реформа, зоны экспортной переработки и «Десять крупных строек» превратили Тайвань в «экономическое чудо». Подавление и взлёт шли бок о бок — таковы два лица этой эпохи.",
+        "vi": "Đài Loan sau chiến tranh đón chính quyền mới trong niềm mong đợi, để rồi niềm mong đợi ấy vỡ vụn trong tiếng súng năm 1947. Sau Sự kiện 228 là ba mươi tám năm thiết quân luật và Khủng bố Trắng; cũng trong quãng thời gian ấy, cải cách ruộng đất, các khu chế xuất và Mười đại công trình đã đưa Đài Loan trở thành một “kỳ tích kinh tế”. Đàn áp và cất cánh song hành — đó là hai gương mặt của thời đại này.",
+        "id": "Taiwan pascaperang menyambut pemerintahan baru dengan penuh harap, tetapi kemudian hancur berkeping-keping dalam letusan senjata tahun 1947. Setelah Peristiwa 228 datang tiga puluh delapan tahun darurat militer dan Teror Putih; pada kurun yang sama, reforma agraria, zona pengolahan ekspor, dan Sepuluh Proyek Besar mendorong Taiwan menjadi sebuah “keajaiban ekonomi”. Represi dan lepas landas berjalan berdampingan—itulah dua wajah zaman ini.",
+        "hi": "युद्ध के बाद ताइवान ने उम्मीदों के साथ नई सरकार का स्वागत किया, पर 1947 की गोलियों की आवाज़ में वे उम्मीदें बिखर गईं। 228 की घटना के बाद अड़तीस वर्षों का मार्शल लॉ और श्वेत आतंक आया; उसी दौर में भूमि सुधार, निर्यात प्रसंस्करण क्षेत्रों और दस बड़ी परियोजनाओं ने ताइवान को “आर्थिक चमत्कार” में बदल दिया। दमन और उड़ान साथ-साथ चले—यही इस दौर के दो चेहरे हैं।",
+        "ar": "استقبلت تايوان بعد الحرب حكومةً جديدة بكثير من الأمل، لكنها تمزّقت على وقع الرصاص عام 1947. وبعد حادثة 28 فبراير جاءت ثمانية وثلاثون عامًا من الأحكام العرفية والإرهاب الأبيض؛ وفي الفترة ذاتها، دفع الإصلاح الزراعي ومناطق تجهيز الصادرات والمشاريع العشرة الكبرى تايوان نحو «المعجزة الاقتصادية». قمعٌ وانطلاقٌ جنبًا إلى جنب: وجهان لهذه الحقبة."
       },
       "events": [
         {
@@ -813,7 +1345,14 @@
             "ja": "中華民国が台湾を接収",
             "ko": "중화민국의 타이완 접수",
             "es": "La República de China asume Taiwán",
-            "fr": "La République de Chine reprend Taïwan"
+            "fr": "La République de Chine reprend Taïwan",
+            "de": "Die Republik China übernimmt Taiwan",
+            "pt": "A República da China assume o controle de Taiwan",
+            "ru": "Китайская Республика принимает управление Тайванем",
+            "vi": "Trung Hoa Dân Quốc tiếp quản Đài Loan",
+            "id": "Republik Tiongkok Mengambil Alih Taiwan",
+            "hi": "चीन गणराज्य ने ताइवान का प्रशासन संभाला",
+            "ar": "جمهورية الصين تتسلّم تايوان"
           },
           "desc": {
             "zh-TW": "二戰結束，行政長官公署接收台灣，台灣人普遍抱著脫離殖民的期待。",
@@ -821,7 +1360,14 @@
             "ja": "終戦後、行政長官公署が台湾を接収。台湾人は植民地からの脱却に期待を抱いた。",
             "ko": "종전 후 행정장관공서가 타이완을 접수했고, 타이완인들은 식민 지배의 종식을 기대했다.",
             "es": "Al acabar la guerra, la administración provincial asume el control; los taiwaneses esperan dejar atrás el colonialismo.",
-            "fr": "À la fin de la guerre, l'administration provinciale prend le relais ; les Taïwanais espèrent en finir avec le colonialisme."
+            "fr": "À la fin de la guerre, l'administration provinciale prend le relais ; les Taïwanais espèrent en finir avec le colonialisme.",
+            "de": "Mit dem Ende des Zweiten Weltkriegs übernimmt das Amt des Generalverwalters die Insel; die Menschen in Taiwan hoffen weithin auf ein Ende der Kolonialherrschaft.",
+            "pt": "Com o fim da Segunda Guerra Mundial, o Gabinete do Chefe Executivo assume a administração de Taiwan; os taiwaneses, em sua maioria, esperam enfim deixar para trás o domínio colonial.",
+            "ru": "Вторая мировая война окончена; управление островом переходит к Канцелярии административного главы Тайваня, и тайваньцы в большинстве своём ждут конца колониальной эпохи.",
+            "vi": "Chiến tranh thế giới thứ hai kết thúc, Văn phòng Trưởng quan Hành chính tiếp quản Đài Loan; phần đông người Đài Loan mang theo kỳ vọng được thoát khỏi thân phận thuộc địa.",
+            "id": "Perang Dunia II usai dan Kantor Kepala Eksekutif mengambil alih Taiwan; orang Taiwan umumnya berharap dapat terlepas dari penjajahan.",
+            "hi": "द्वितीय विश्वयुद्ध समाप्त होने पर मुख्य प्रशासक कार्यालय ने ताइवान का प्रशासन अपने हाथ में लिया; ज़्यादातर ताइवानियों को उम्मीद थी कि अब औपनिवेशिक शासन से छुटकारा मिलेगा।",
+            "ar": "مع نهاية الحرب العالمية الثانية، تسلّم مكتب الحاكم الإداري تايوان، وكان التايوانيون يأملون على نطاق واسع في الخلاص من الاستعمار."
           },
           "link": "History/國民政府遷台與戰後重建"
         },
@@ -833,7 +1379,14 @@
             "ja": "二・二八事件",
             "ko": "2·28 사건",
             "es": "El Incidente 228",
-            "fr": "L'incident 228"
+            "fr": "L'incident 228",
+            "de": "Der Zwischenfall vom 28. Februar (228)",
+            "pt": "O Incidente 228",
+            "ru": "Инцидент 228",
+            "vi": "Sự kiện 228",
+            "id": "Peristiwa 228",
+            "hi": "228 की घटना",
+            "ar": "حادثة 28 فبراير"
           },
           "desc": {
             "zh-TW": "查緝私菸的衝突蔓延全島，政府鎮壓造成大量死傷，成為此後數十年的禁忌。",
@@ -841,7 +1394,14 @@
             "ja": "闇タバコ摘発の衝突が全島に広がり、政府の鎮圧で多数の死傷者が出た。以後数十年の禁忌となる。",
             "ko": "밀수 담배 단속에서 비롯된 충돌이 섬 전체로 번졌고, 정부의 진압으로 많은 사상자가 났다. 이후 수십 년의 금기가 됐다.",
             "es": "Una redada contra cigarrillos de contrabando desata disturbios en toda la isla; la represión causa numerosas víctimas y se vuelve tabú durante décadas.",
-            "fr": "Une descente contre des cigarettes de contrebande embrase toute l'île ; la répression fait de nombreuses victimes et devient un tabou pour des décennies."
+            "fr": "Une descente contre des cigarettes de contrebande embrase toute l'île ; la répression fait de nombreuses victimes et devient un tabou pour des décennies.",
+            "de": "Ein Zusammenstoß bei einer Razzia gegen geschmuggelte Zigaretten weitet sich auf die ganze Insel aus; die Niederschlagung durch die Regierung fordert zahlreiche Tote und Verletzte und wird für Jahrzehnte zum Tabu.",
+            "pt": "Um confronto durante a apreensão de cigarros contrabandeados se alastra por toda a ilha; a repressão do governo deixa um grande número de mortos e feridos e se torna tabu por décadas.",
+            "ru": "Стычка во время облавы на контрабандные сигареты перерастает в волнения по всему острову; правительственные репрессии оборачиваются множеством убитых и раненых, а сама тема на десятилетия становится запретной.",
+            "vi": "Một vụ xung đột khi truy bắt thuốc lá lậu lan ra khắp đảo; cuộc đàn áp của chính quyền gây thương vong lớn và trở thành điều cấm kỵ suốt nhiều thập niên sau đó.",
+            "id": "Bentrokan dalam razia rokok selundupan menjalar ke seluruh pulau; penumpasan oleh pemerintah menelan banyak korban tewas dan luka, dan peristiwa ini menjadi tabu selama puluhan tahun sesudahnya.",
+            "hi": "तस्करी की सिगरेट पकड़ने को लेकर हुआ टकराव पूरे द्वीप में फैल गया; सरकारी दमन में बड़ी संख्या में लोग मारे गए और घायल हुए, और यह घटना दशकों तक वर्जित विषय बनी रही।",
+            "ar": "امتدّ إلى الجزيرة كلها صدامٌ اندلع أثناء ملاحقة السجائر المهرّبة، وأوقع قمعُ الحكومة أعدادًا كبيرة من القتلى والجرحى، وظلّت الحادثة من المحرّمات لعقود."
           },
           "link": "History/二二八事件"
         },
@@ -853,7 +1413,14 @@
             "ja": "戒厳令と台湾移転",
             "ko": "계엄령과 타이완 이전",
             "es": "Ley marcial y retirada a Taiwán",
-            "fr": "Loi martiale et repli sur Taïwan"
+            "fr": "Loi martiale et repli sur Taïwan",
+            "de": "Kriegsrecht und Rückzug nach Taiwan",
+            "pt": "A lei marcial e a retirada para Taiwan",
+            "ru": "Военное положение и переезд на Тайвань",
+            "vi": "Thiết quân luật và việc chính phủ dời sang Đài Loan",
+            "id": "Darurat Militer dan Pemindahan Pemerintahan ke Taiwan",
+            "hi": "मार्शल लॉ और सरकार का ताइवान स्थानांतरण",
+            "ar": "الأحكام العرفية والانتقال إلى تايوان"
           },
           "desc": {
             "zh-TW": "中華民國政府遷台；戒嚴令實施 38 年 56 天，白色恐怖時代開始。",
@@ -861,7 +1428,14 @@
             "ja": "中華民国政府が台湾へ移転。戒厳令は38年56日続き、白色テロの時代が始まる。",
             "ko": "중화민국 정부가 타이완으로 옮겨온다. 계엄령은 38년 56일간 이어졌고 백색테러의 시대가 시작됐다.",
             "es": "El gobierno de la República de China se retira a Taiwán; la ley marcial dura 38 años y 56 días y comienza el Terror Blanco.",
-            "fr": "Le gouvernement de la République de Chine se replie sur Taïwan ; la loi martiale durera 38 ans et 56 jours, la Terreur blanche commence."
+            "fr": "Le gouvernement de la République de Chine se replie sur Taïwan ; la loi martiale durera 38 ans et 56 jours, la Terreur blanche commence.",
+            "de": "Die Regierung der Republik China verlegt ihren Sitz nach Taiwan; das Kriegsrecht gilt 38 Jahre und 56 Tage, die Zeit des Weißen Terrors beginnt.",
+            "pt": "O governo da República da China se retira para Taiwan; a lei marcial vigora por 38 anos e 56 dias, e começa a era do Terror Branco.",
+            "ru": "Правительство Китайской Республики переезжает на Тайвань; военное положение продлится 38 лет и 56 дней — начинается эпоха Белого террора.",
+            "vi": "Chính phủ Trung Hoa Dân Quốc dời sang Đài Loan; lệnh thiết quân luật kéo dài 38 năm 56 ngày, thời kỳ Khủng bố Trắng bắt đầu.",
+            "id": "Pemerintah Republik Tiongkok pindah ke Taiwan; darurat militer berlaku selama 38 tahun 56 hari, dan era Teror Putih pun dimulai.",
+            "hi": "चीन गणराज्य की सरकार ताइवान स्थानांतरित हो गई; मार्शल लॉ 38 वर्ष 56 दिन तक लागू रहा और श्वेत आतंक का दौर शुरू हुआ।",
+            "ar": "انتقلت حكومة جمهورية الصين إلى تايوان؛ وفُرضت الأحكام العرفية لتستمر 38 عامًا و56 يومًا، وبدأ عهد الإرهاب الأبيض."
           },
           "link": "History/戒嚴時期"
         },
@@ -872,7 +1446,14 @@
             "ja": "1950年代",
             "ko": "1950년대",
             "es": "Años 1950",
-            "fr": "Années 1950"
+            "fr": "Années 1950",
+            "de": "1950er-Jahre",
+            "pt": "Anos 1950",
+            "ru": "1950-е годы",
+            "vi": "Thập niên 1950",
+            "id": "1950-an",
+            "hi": "1950 का दशक",
+            "ar": "عقد 1950"
           },
           "title": {
             "zh-TW": "土地改革",
@@ -880,7 +1461,14 @@
             "ja": "土地改革",
             "ko": "토지개혁",
             "es": "Reforma agraria",
-            "fr": "Réforme agraire"
+            "fr": "Réforme agraire",
+            "de": "Bodenreform",
+            "pt": "Reforma agrária",
+            "ru": "Земельная реформа",
+            "vi": "Cải cách ruộng đất",
+            "id": "Reforma Agraria",
+            "hi": "भूमि सुधार",
+            "ar": "الإصلاح الزراعي"
           },
           "desc": {
             "zh-TW": "從三七五減租到耕者有其田，農村結構重組，為工業化鋪路。",
@@ -888,7 +1476,14 @@
             "ja": "三七五減租から耕者有其田へ。農村構造が再編され、工業化への道が敷かれた。",
             "ko": "소작료 인하에서 경자유전까지, 농촌 구조가 재편되며 공업화의 길이 닦였다.",
             "es": "De la rebaja de rentas al «la tierra para quien la trabaja»: el campo se reestructura y abre paso a la industrialización.",
-            "fr": "De la baisse des fermages à « la terre au laboureur », les campagnes se restructurent, ouvrant la voie à l'industrialisation."
+            "fr": "De la baisse des fermages à « la terre au laboureur », les campagnes se restructurent, ouvrant la voie à l'industrialisation.",
+            "de": "Von der Pachtsenkung auf 37,5 Prozent bis zum Grundsatz „Das Land dem, der es bebaut“: Die Agrarstruktur wird neu geordnet und ebnet den Weg zur Industrialisierung.",
+            "pt": "Da redução dos arrendamentos a 37,5% da colheita à política de “a terra para quem a cultiva”, o campo se reestrutura e abre caminho para a industrialização.",
+            "ru": "Сначала арендную плату снижают до 37,5 % урожая, затем проводят программу «земля — тому, кто её обрабатывает»: деревня перестраивается, открывая путь индустриализации.",
+            "vi": "Từ chính sách giảm tô xuống mức 37,5% đến “người cày có ruộng”, cơ cấu nông thôn được tái tổ chức, mở đường cho công nghiệp hóa.",
+            "id": "Dari pembatasan sewa tanah maksimal 37,5% hingga program “tanah bagi penggarapnya”, struktur pedesaan ditata ulang dan membuka jalan bagi industrialisasi.",
+            "hi": "लगान को फ़सल के 37.5% तक सीमित करने से लेकर “ज़मीन जोतने वाले की” नीति तक, ग्रामीण ढाँचा नए सिरे से गढ़ा गया और औद्योगीकरण की राह खुली।",
+            "ar": "بدءًا من تحديد الإيجارات الزراعية بسقف 37.5% ووصولًا إلى «الأرض لمن يفلحها»، أُعيد تشكيل بنية الريف، ومُهّد الطريق للتصنيع."
           }
         },
         {
@@ -899,7 +1494,14 @@
             "ja": "国連脱退",
             "ko": "유엔 탈퇴",
             "es": "Salida de la ONU",
-            "fr": "Départ de l'ONU"
+            "fr": "Départ de l'ONU",
+            "de": "Austritt aus den Vereinten Nationen",
+            "pt": "A saída da ONU",
+            "ru": "Выход из ООН",
+            "vi": "Rút khỏi Liên Hợp Quốc",
+            "id": "Keluar dari PBB",
+            "hi": "संयुक्त राष्ट्र से निकास",
+            "ar": "الانسحاب من الأمم المتحدة"
           },
           "desc": {
             "zh-TW": "10 月 25 日，中華民國失去聯合國席位，台灣的國際處境劇變。",
@@ -907,7 +1509,14 @@
             "ja": "10月25日、中華民国は国連の議席を失い、台湾の国際的立場は激変する。",
             "ko": "10월 25일 중화민국이 유엔 의석을 잃으며 타이완의 국제적 처지가 급변한다.",
             "es": "El 25 de octubre la República de China pierde su asiento en la ONU; la posición internacional de Taiwán cambia drásticamente.",
-            "fr": "Le 25 octobre, la République de Chine perd son siège à l'ONU ; la position internationale de Taïwan bascule."
+            "fr": "Le 25 octobre, la République de Chine perd son siège à l'ONU ; la position internationale de Taïwan bascule.",
+            "de": "Am 25. Oktober verliert die Republik China (Taiwan) ihren Sitz in den Vereinten Nationen; Taiwans internationale Lage ändert sich grundlegend.",
+            "pt": "Em 25 de outubro, a República da China (Taiwan) perde seu assento na ONU, e a situação internacional de Taiwan muda drasticamente.",
+            "ru": "25 октября Китайская Республика (Тайвань) теряет место в ООН; международное положение Тайваня резко меняется.",
+            "vi": "Ngày 25 tháng 10, Trung Hoa Dân Quốc (Đài Loan) mất ghế tại Liên Hợp Quốc; vị thế quốc tế của Đài Loan thay đổi đột ngột.",
+            "id": "Pada 25 Oktober, Republik Tiongkok (Taiwan) kehilangan kursinya di PBB; posisi internasional Taiwan berubah drastis.",
+            "hi": "25 अक्टूबर को चीन गणराज्य (ताइवान) ने संयुक्त राष्ट्र में अपनी सीट खो दी; ताइवान की अंतरराष्ट्रीय स्थिति में भारी उलटफेर हुआ।",
+            "ar": "في 25 أكتوبر، فقدت جمهورية الصين (تايوان) مقعدها في الأمم المتحدة، وتبدّل وضع تايوان الدولي تبدّلًا جذريًا."
           },
           "link": "History/退出聯合國"
         },
@@ -919,7 +1528,14 @@
             "ja": "十大建設",
             "ko": "10대 건설",
             "es": "Las Diez Grandes Construcciones",
-            "fr": "Les Dix Grands Chantiers"
+            "fr": "Les Dix Grands Chantiers",
+            "de": "Die zehn großen Bauprojekte",
+            "pt": "As Dez Grandes Construções",
+            "ru": "Десять крупных строек",
+            "vi": "Mười đại công trình",
+            "id": "Sepuluh Proyek Besar",
+            "hi": "दस बड़ी परियोजनाएं",
+            "ar": "المشاريع العشرة الكبرى"
           },
           "desc": {
             "zh-TW": "石油危機中逆勢投資基礎建設，高速公路、大煉鋼廠與桃園機場陸續完成。",
@@ -927,7 +1543,14 @@
             "ja": "石油危機のさなかに逆張りのインフラ投資。高速道路、製鉄所、桃園空港が次々に完成する。",
             "ko": "석유 위기 속의 역발상 인프라 투자. 고속도로, 제철소, 타오위안 공항이 잇따라 완공된다.",
             "es": "Inversión en infraestructuras a contracorriente durante la crisis del petróleo: autopista, acería y aeropuerto de Taoyuan.",
-            "fr": "Investissements d'infrastructure à contre-courant pendant la crise pétrolière : autoroute, aciérie et aéroport de Taoyuan."
+            "fr": "Investissements d'infrastructure à contre-courant pendant la crise pétrolière : autoroute, aciérie et aéroport de Taoyuan.",
+            "de": "Mitten in der Ölkrise wird antizyklisch in die Infrastruktur investiert: die Autobahn, ein großes Stahlwerk und der Flughafen Taoyuan entstehen nacheinander.",
+            "pt": "Em plena crise do petróleo, uma aposta na contramão em infraestrutura: a rodovia expressa, a grande siderúrgica e o aeroporto de Taoyuan ficam prontos um após o outro.",
+            "ru": "В разгар нефтяного кризиса государство вопреки спаду вкладывается в инфраструктуру: строятся скоростная автомагистраль, крупный металлургический комбинат, аэропорт Таоюань.",
+            "vi": "Đi ngược xu thế, dồn vốn vào hạ tầng ngay giữa cơn khủng hoảng dầu mỏ: đường cao tốc, nhà máy luyện thép lớn và sân bay Đào Viên lần lượt hoàn thành.",
+            "id": "Investasi infrastruktur yang melawan arus di tengah krisis minyak: jalan bebas hambatan, pabrik baja raksasa, dan Bandara Taoyuan rampung satu demi satu.",
+            "hi": "तेल संकट के बीच धारा के उलट बुनियादी ढाँचे में निवेश किया गया; एक्सप्रेसवे, विशाल इस्पात कारख़ाना और ताओयुआन हवाई अड्डा एक-एक कर बनकर तैयार हुए।",
+            "ar": "في خضمّ أزمة النفط، ضُخّت استثمارات في البنية التحتية عكس التيار، فاكتمل تباعًا الطريق السريع ومصنع الصلب الكبير ومطار تاويوان."
           },
           "link": "History/十大建設"
         },
@@ -939,7 +1562,14 @@
             "ja": "美麗島事件",
             "ko": "메이리다오 사건",
             "es": "El incidente de Formosa",
-            "fr": "L'incident de Formosa"
+            "fr": "L'incident de Formosa",
+            "de": "Der Kaohsiung-Zwischenfall (Formosa-Zwischenfall)",
+            "pt": "O Incidente Formosa (Meilidao)",
+            "ru": "Гаосюнский инцидент (Мэйлидао)",
+            "vi": "Sự kiện Mỹ Lệ Đảo",
+            "id": "Peristiwa Formosa (Meilidao)",
+            "hi": "मेइलीडाओ घटना",
+            "ar": "حادثة جزيرة الجمال"
           },
           "desc": {
             "zh-TW": "12 月 10 日高雄的人權遊行遭鎮壓；其後的大審判反而喚醒整個社會。",
@@ -947,7 +1577,14 @@
             "ja": "12月10日、高雄の人権デモが鎮圧される。しかし続く大裁判が、かえって社会を目覚めさせた。",
             "ko": "12월 10일 가오슝의 인권 행진이 진압됐지만, 뒤이은 재판이 오히려 사회를 일깨웠다.",
             "es": "La marcha por los derechos humanos en Kaohsiung el 10 de diciembre es reprimida; los juicios posteriores despiertan a la sociedad.",
-            "fr": "La marche pour les droits humains à Kaohsiung, le 10 décembre, est réprimée ; les procès qui suivent réveillent la société."
+            "fr": "La marche pour les droits humains à Kaohsiung, le 10 décembre, est réprimée ; les procès qui suivent réveillent la société.",
+            "de": "Am 10. Dezember wird in Kaohsiung eine Demonstration für Menschenrechte niedergeschlagen; der anschließende Großprozess rüttelt die ganze Gesellschaft erst recht wach.",
+            "pt": "Em 10 de dezembro, uma marcha pelos direitos humanos em Kaohsiung é reprimida; o grande julgamento que se segue acaba, paradoxalmente, despertando a sociedade inteira.",
+            "ru": "10 декабря в Гаосюне подавлено шествие в защиту прав человека; громкий судебный процесс, последовавший за этим, напротив, пробуждает всё общество.",
+            "vi": "Ngày 10 tháng 12, cuộc tuần hành vì nhân quyền ở Cao Hùng bị đàn áp; phiên tòa lớn sau đó lại khiến cả xã hội thức tỉnh.",
+            "id": "Pawai hak asasi manusia di Kaohsiung pada 10 Desember dibubarkan paksa; pengadilan besar yang menyusul justru membangunkan seluruh masyarakat.",
+            "hi": "10 दिसंबर को काऊशुंग में मानवाधिकार जुलूस को कुचल दिया गया; इसके बाद चले बड़े मुक़दमों ने उलटे पूरे समाज को जगा दिया।",
+            "ar": "في 10 ديسمبر، قُمعت مسيرة لحقوق الإنسان في كاوشيونغ؛ فإذا بالمحاكمة الكبرى التي أعقبتها توقظ المجتمع بأسره."
           },
           "link": "History/美麗島事件"
         },
@@ -959,7 +1596,14 @@
             "ja": "新竹サイエンスパーク設立",
             "ko": "신주 과학단지 설립",
             "es": "Abre el Parque Científico de Hsinchu",
-            "fr": "Ouverture du parc scientifique de Hsinchu"
+            "fr": "Ouverture du parc scientifique de Hsinchu",
+            "de": "Gründung des Wissenschaftsparks Hsinchu",
+            "pt": "Nasce o Parque Científico de Hsinchu",
+            "ru": "Основан Синьчжуский научный парк",
+            "vi": "Công viên Khoa học Tân Trúc ra đời",
+            "id": "Taman Sains Hsinchu Didirikan",
+            "hi": "शिनचू साइंस पार्क की स्थापना",
+            "ar": "تأسيس حديقة هسينتشو العلمية"
           },
           "desc": {
             "zh-TW": "半導體產業在此起步，日後長成「護國群山」。",
@@ -967,7 +1611,14 @@
             "ja": "半導体産業がここから歩み出し、のちに「護国の山々」へと育つ。",
             "ko": "반도체 산업이 이곳에서 첫발을 떼어, 훗날 '나라를 지키는 산맥'으로 자란다.",
             "es": "La industria de semiconductores echa raíces aquí y crecerá hasta ser las «montañas que protegen la nación».",
-            "fr": "L'industrie des semi-conducteurs y prend racine, avant de devenir les « montagnes sacrées protégeant la nation »."
+            "fr": "L'industrie des semi-conducteurs y prend racine, avant de devenir les « montagnes sacrées protégeant la nation ».",
+            "de": "Hier nimmt die Halbleiterindustrie ihren Anfang; später wächst sie zur „schützenden Bergkette des Landes“ heran.",
+            "pt": "É aqui que a indústria de semicondutores dá os primeiros passos; mais tarde, ela se tornaria as “montanhas que protegem o país”.",
+            "ru": "Здесь зарождается полупроводниковая индустрия, которая со временем вырастет в «горы, защищающие страну».",
+            "vi": "Ngành bán dẫn khởi đầu từ đây, về sau lớn mạnh thành “những ngọn núi hộ quốc”.",
+            "id": "Industri semikonduktor bermula di sini dan kelak tumbuh menjadi “barisan gunung pelindung negara”.",
+            "hi": "सेमीकंडक्टर उद्योग ने यहीं से शुरुआत की, जो आगे चलकर “देश की रक्षा करने वाली पर्वतमाला” बना।",
+            "ar": "هنا انطلقت صناعة أشباه الموصلات، التي نمت لاحقًا لتصبح «الجبال الحارسة للوطن»."
           },
           "link": "Technology/半導體產業"
         }
@@ -995,7 +1646,14 @@
             "ja": "蔣中正",
             "ko": "장제스",
             "es": "Chiang Kai-shek",
-            "fr": "Tchang Kaï-chek"
+            "fr": "Tchang Kaï-chek",
+            "de": "Chiang Kai-shek",
+            "pt": "Chiang Kai-shek",
+            "ru": "Чан Кайши",
+            "vi": "Tưởng Giới Thạch",
+            "id": "Chiang Kai-shek",
+            "hi": "चियांग काई-शेक",
+            "ar": "تشيانغ كاي شيك"
           }
         },
         {
@@ -1006,7 +1664,14 @@
             "ja": "孫運璿",
             "ko": "손윤쉐안",
             "es": "Sun Yun-suan",
-            "fr": "Sun Yun-suan"
+            "fr": "Sun Yun-suan",
+            "de": "Sun Yun-suan",
+            "pt": "Sun Yun-suan",
+            "ru": "Сунь Юньсюань",
+            "vi": "Tôn Vận Tuyền",
+            "id": "Sun Yun-suan",
+            "hi": "सन युन-सुएन",
+            "ar": "سون يون-شوان"
           }
         },
         {
@@ -1017,7 +1682,14 @@
             "ja": "陳映真",
             "ko": "천잉전",
             "es": "Chen Yingzhen",
-            "fr": "Chen Yingzhen"
+            "fr": "Chen Yingzhen",
+            "de": "Chen Yingzhen",
+            "pt": "Chen Ying-chen",
+            "ru": "Чэнь Инчжэнь",
+            "vi": "Trần Ánh Chân",
+            "id": "Chen Yingzhen",
+            "hi": "चेन यिंग-झेन",
+            "ar": "تشن ينغ تشن"
           }
         },
         {
@@ -1028,7 +1700,14 @@
             "ja": "三毛",
             "ko": "三毛",
             "es": "San Mao",
-            "fr": "San Mao"
+            "fr": "San Mao",
+            "de": "Sanmao",
+            "pt": "Sanmao",
+            "ru": "Саньмао",
+            "vi": "Tam Mao",
+            "id": "Sanmao",
+            "hi": "सान माओ",
+            "ar": "سانماو"
           }
         },
         {
@@ -1039,7 +1718,14 @@
             "ja": "郭金発",
             "ko": "궈진파오",
             "es": "Kuo Chin-fa",
-            "fr": "Kuo Chin-fa"
+            "fr": "Kuo Chin-fa",
+            "de": "Kuo Chin-fa",
+            "pt": "Kuo Chin-fa",
+            "ru": "Го Цзиньфа",
+            "vi": "Quách Kim Phát",
+            "id": "Kuo Chin-fa",
+            "hi": "कुओ चिन-फ़ा",
+            "ar": "قوو جين فا"
           }
         }
       ]
@@ -1054,7 +1740,14 @@
         "ja": "静かなる革命",
         "ko": "조용한 혁명",
         "es": "La revolución silenciosa",
-        "fr": "La révolution tranquille"
+        "fr": "La révolution tranquille",
+        "de": "Die stille Revolution",
+        "pt": "A revolução silenciosa",
+        "ru": "Тихая революция",
+        "vi": "Cuộc cách mạng thầm lặng",
+        "id": "Revolusi Senyap",
+        "hi": "शांत क्रांति",
+        "ar": "الثورة الهادئة"
       },
       "subtitle": {
         "zh-TW": "民主化",
@@ -1062,7 +1755,14 @@
         "ja": "民主化",
         "ko": "민주화",
         "es": "Democratización",
-        "fr": "Démocratisation"
+        "fr": "Démocratisation",
+        "de": "Demokratisierung",
+        "pt": "Democratização",
+        "ru": "Демократизация",
+        "vi": "Dân chủ hóa",
+        "id": "Demokratisasi",
+        "hi": "लोकतंत्रीकरण",
+        "ar": "التحول الديمقراطي"
       },
       "intro": {
         "zh-TW": "從解嚴到首次政黨輪替只用了十三年。街頭、法庭、國會與投票所輪流當主場，一部憲政體制在不流血的改革中被翻新——台灣用一場「寧靜革命」把自己變成民主國家。",
@@ -1070,7 +1770,14 @@
         "ja": "戒厳令の解除から初の政権交代まで、わずか13年。街頭、法廷、国会、投票所が代わる代わる主舞台となり、憲政体制は流血なき改革のなかで刷新された。台湾は「静かなる革命」によって自らを民主国家に変えたのである。",
         "ko": "계엄 해제에서 첫 정권 교체까지 겨우 13년이 걸렸다. 거리와 법정, 국회와 투표소가 번갈아 주 무대가 되었고, 헌정 체제는 피 흘리지 않는 개혁 속에 새로 쓰였다. 타이완은 '조용한 혁명'으로 스스로를 민주국가로 만들었다.",
         "es": "Del fin de la ley marcial a la primera alternancia pasaron solo trece años. Calles, tribunales, parlamento y urnas se turnaron como escenario principal mientras el orden constitucional se renovaba sin derramar sangre: Taiwán se hizo democracia mediante una «revolución silenciosa».",
-        "fr": "De la levée de la loi martiale à la première alternance, il ne fallut que treize ans. Rues, tribunaux, parlement et urnes se relayèrent comme scène principale tandis que l'ordre constitutionnel se refondait sans effusion de sang — Taïwan s'est faite démocratie par une « révolution tranquille »."
+        "fr": "De la levée de la loi martiale à la première alternance, il ne fallut que treize ans. Rues, tribunaux, parlement et urnes se relayèrent comme scène principale tandis que l'ordre constitutionnel se refondait sans effusion de sang — Taïwan s'est faite démocratie par une « révolution tranquille ».",
+        "de": "Von der Aufhebung des Kriegsrechts bis zum ersten Machtwechsel vergingen nur dreizehn Jahre. Straße, Gerichtssaal, Parlament und Wahllokal wurden abwechselnd zur Hauptbühne, während eine ganze Verfassungsordnung in unblutigen Reformen erneuert wurde. Mit einer „stillen Revolution“ machte Taiwan sich selbst zu einer Demokratie.",
+        "pt": "Do fim da lei marcial à primeira alternância de poder bastaram treze anos. As ruas, os tribunais, o parlamento e as urnas se revezaram como palco principal, enquanto toda uma ordem constitucional era reformada sem derramamento de sangue — com uma “revolução silenciosa”, Taiwan se transformou num país democrático.",
+        "ru": "От отмены военного положения до первой смены правящей партии прошло всего тринадцать лет. Главной ареной по очереди становились улица, зал суда, парламент и избирательный участок, а конституционный строй обновлялся в ходе бескровных реформ. Так, через «тихую революцию», Тайвань сам сделал себя демократической страной.",
+        "vi": "Từ khi bãi bỏ thiết quân luật đến lần đầu chuyển giao quyền lực giữa các đảng, Đài Loan chỉ mất mười ba năm. Đường phố, tòa án, nghị trường và điểm bỏ phiếu lần lượt trở thành sân khấu chính, trong khi cả một thể chế hiến chính được làm mới qua những cải cách không đổ máu — bằng một “cuộc cách mạng thầm lặng”, Đài Loan đã tự biến mình thành một quốc gia dân chủ.",
+        "id": "Dari pencabutan darurat militer hingga peralihan kekuasaan antarpartai yang pertama hanya memakan waktu tiga belas tahun. Jalanan, ruang sidang, parlemen, dan bilik suara bergantian menjadi panggung utama, sementara tatanan konstitusional diperbarui lewat reformasi tanpa pertumpahan darah—Taiwan menjadikan dirinya negara demokrasi melalui sebuah “revolusi senyap”.",
+        "hi": "मार्शल लॉ हटने से लेकर पहली बार सत्ता परिवर्तन होने तक केवल तेरह वर्ष लगे। सड़कें, अदालतें, संसद और मतदान केंद्र बारी-बारी से मुख्य मंच बने, और बिना ख़ून बहाए सुधारों के ज़रिए पूरी संवैधानिक व्यवस्था नए सिरे से गढ़ी गई—एक “शांत क्रांति” के सहारे ताइवान ने ख़ुद को लोकतांत्रिक देश में बदल लिया।",
+        "ar": "لم يستغرق الطريق من رفع الأحكام العرفية إلى أول تداول للسلطة بين الأحزاب سوى ثلاثة عشر عامًا. تناوبت الشوارع وقاعات المحاكم والبرلمان ومراكز الاقتراع على صدارة المشهد، وتجدّد نظام دستوري بأكمله عبر إصلاحات بلا إراقة دماء — هكذا حوّلت تايوان نفسها إلى دولة ديمقراطية بـ«ثورة هادئة»."
       },
       "events": [
         {
@@ -1081,7 +1788,14 @@
             "ja": "民進党結成",
             "ko": "민진당 창당",
             "es": "Se funda el PDP",
-            "fr": "Fondation du PDP"
+            "fr": "Fondation du PDP",
+            "de": "Gründung der Demokratischen Fortschrittspartei (DPP)",
+            "pt": "Nasce o Partido Democrático Progressista",
+            "ru": "Основана Демократическая прогрессивная партия",
+            "vi": "Đảng Dân chủ Tiến bộ ra đời",
+            "id": "Partai Progresif Demokratik (DPP) Didirikan",
+            "hi": "डेमोक्रेटिक प्रोग्रेसिव पार्टी की स्थापना",
+            "ar": "تأسيس الحزب الديمقراطي التقدمي"
           },
           "desc": {
             "zh-TW": "9 月 28 日，戒嚴令尚未解除，第一個實質反對黨先誕生了。",
@@ -1089,7 +1803,14 @@
             "ja": "9月28日、戒厳令がまだ解かれぬうちに、最初の実質的な野党が誕生した。",
             "ko": "9월 28일, 계엄령이 풀리기도 전에 첫 실질적 야당이 먼저 태어났다.",
             "es": "El 28 de septiembre, con la ley marcial aún vigente, nace el primer partido opositor real.",
-            "fr": "Le 28 septembre, la loi martiale encore en vigueur, le premier vrai parti d'opposition voit le jour."
+            "fr": "Le 28 septembre, la loi martiale encore en vigueur, le premier vrai parti d'opposition voit le jour.",
+            "de": "Am 28. September, noch bevor das Kriegsrecht aufgehoben ist, entsteht die erste echte Oppositionspartei.",
+            "pt": "Em 28 de setembro, antes mesmo do fim da lei marcial, nasce o primeiro partido de oposição de fato.",
+            "ru": "28 сентября, ещё до отмены военного положения, появляется первая настоящая оппозиционная партия.",
+            "vi": "Ngày 28 tháng 9, khi lệnh thiết quân luật còn chưa được bãi bỏ, đảng đối lập thực chất đầu tiên đã ra đời.",
+            "id": "Pada 28 September, ketika darurat militer belum dicabut, partai oposisi sejati yang pertama justru sudah lahir lebih dulu.",
+            "hi": "28 सितंबर को, जब मार्शल लॉ अभी हटा भी नहीं था, पहला वास्तविक विपक्षी दल अस्तित्व में आ गया।",
+            "ar": "في 28 سبتمبر، وقبل أن تُرفع الأحكام العرفية، وُلد أول حزب معارض حقيقي."
           },
           "link": "History/台灣選舉與政黨政治"
         },
@@ -1101,7 +1822,14 @@
             "ja": "戒厳令解除",
             "ko": "계엄 해제",
             "es": "Se levanta la ley marcial",
-            "fr": "Levée de la loi martiale"
+            "fr": "Levée de la loi martiale",
+            "de": "Aufhebung des Kriegsrechts",
+            "pt": "O fim da lei marcial",
+            "ru": "Отмена военного положения",
+            "vi": "Bãi bỏ thiết quân luật",
+            "id": "Darurat Militer Dicabut",
+            "hi": "मार्शल लॉ की समाप्ति",
+            "ar": "رفع الأحكام العرفية"
           },
           "desc": {
             "zh-TW": "7 月 15 日，38 年戒嚴落幕。",
@@ -1109,7 +1837,14 @@
             "ja": "7月15日、38年におよぶ戒厳令が幕を下ろす。",
             "ko": "7월 15일, 38년의 계엄이 막을 내린다.",
             "es": "El 15 de julio terminan treinta y ocho años de ley marcial.",
-            "fr": "Le 15 juillet, trente-huit ans de loi martiale prennent fin."
+            "fr": "Le 15 juillet, trente-huit ans de loi martiale prennent fin.",
+            "de": "Am 15. Juli enden 38 Jahre Kriegsrecht.",
+            "pt": "Em 15 de julho, chegam ao fim 38 anos de lei marcial.",
+            "ru": "15 июля заканчиваются 38 лет военного положения.",
+            "vi": "Ngày 15 tháng 7, 38 năm thiết quân luật khép lại.",
+            "id": "Pada 15 Juli, darurat militer yang berlangsung 38 tahun berakhir.",
+            "hi": "15 जुलाई को 38 वर्षों का मार्शल लॉ ख़त्म हुआ।",
+            "ar": "في 15 يوليو، طُويت صفحة 38 عامًا من الأحكام العرفية."
           },
           "link": "History/戒嚴時期"
         },
@@ -1121,7 +1856,14 @@
             "ja": "野百合学生運動",
             "ko": "들백합 학생운동",
             "es": "El movimiento estudiantil del Lirio Silvestre",
-            "fr": "Le mouvement étudiant du Lys sauvage"
+            "fr": "Le mouvement étudiant du Lys sauvage",
+            "de": "Die Studentenbewegung der Wilden Lilie",
+            "pt": "O Movimento Estudantil do Lírio Selvagem",
+            "ru": "Студенческое движение «Дикая лилия»",
+            "vi": "Phong trào sinh viên Hoa Bách Hợp Dại (Wild Lily)",
+            "id": "Gerakan Mahasiswa Wild Lily",
+            "hi": "वाइल्ड लिली छात्र आंदोलन",
+            "ar": "حركة «الزنبق البري» الطلابية"
           },
           "desc": {
             "zh-TW": "3 月 16 日起，學生集結中正紀念堂廣場，要求國會全面改選、廢除臨時條款。",
@@ -1129,7 +1871,14 @@
             "ja": "3月16日から学生が中正紀念堂広場に集結し、国会の全面改選と臨時条項の廃止を求めた。",
             "ko": "3월 16일부터 학생들이 중정기념당 광장에 모여 국회 전면 개선과 임시조관 폐지를 요구했다.",
             "es": "Desde el 16 de marzo los estudiantes llenan la plaza del Memorial de Chiang Kai-shek exigiendo la reelección total del parlamento.",
-            "fr": "À partir du 16 mars, les étudiants occupent l'esplanade du mémorial Tchang Kaï-chek, exigeant le renouvellement complet du parlement."
+            "fr": "À partir du 16 mars, les étudiants occupent l'esplanade du mémorial Tchang Kaï-chek, exigeant le renouvellement complet du parlement.",
+            "de": "Ab dem 16. März versammeln sich Studierende auf dem Platz vor der Chiang-Kai-shek-Gedächtnishalle und fordern die vollständige Neuwahl des Parlaments sowie die Abschaffung der Übergangsbestimmungen.",
+            "pt": "A partir de 16 de março, estudantes se reúnem na praça do Memorial Chiang Kai-shek e exigem a renovação completa do parlamento e a abolição das Disposições Temporárias.",
+            "ru": "С 16 марта студенты собираются на площади перед Мемориальным залом Чан Кайши и требуют полностью переизбрать парламент и отменить Временные положения.",
+            "vi": "Từ ngày 16 tháng 3, sinh viên tụ họp tại quảng trường Đài tưởng niệm Tưởng Giới Thạch, đòi bầu lại toàn bộ quốc hội và bãi bỏ Điều khoản Tạm thời.",
+            "id": "Mulai 16 Maret, mahasiswa berkumpul di pelataran Aula Peringatan Chiang Kai-shek, menuntut pemilihan ulang parlemen secara menyeluruh dan penghapusan Ketentuan Sementara.",
+            "hi": "16 मार्च से छात्र चियांग काई-शेक स्मारक हॉल के प्रांगण में जुटे और संसद के पूर्ण पुनर्निर्वाचन तथा अस्थायी प्रावधानों को रद्द करने की माँग की।",
+            "ar": "ابتداءً من 16 مارس، احتشد الطلاب في ساحة قاعة تشيانغ كاي شيك التذكارية، مطالبين بإعادة انتخاب البرلمان بالكامل وإلغاء الأحكام المؤقتة."
           },
           "link": "Society/野百合學運"
         },
@@ -1141,7 +1890,14 @@
             "ja": "憲政改革が始動",
             "ko": "헌정 개혁 시작",
             "es": "Comienza la reforma constitucional",
-            "fr": "Début de la réforme constitutionnelle"
+            "fr": "Début de la réforme constitutionnelle",
+            "de": "Beginn der Verfassungsreform",
+            "pt": "Começa a reforma constitucional",
+            "ru": "Начало конституционной реформы",
+            "vi": "Khởi động cải cách hiến chính",
+            "id": "Reformasi Konstitusi Dimulai",
+            "hi": "संवैधानिक सुधारों की शुरुआत",
+            "ar": "انطلاق الإصلاح الدستوري"
           },
           "desc": {
             "zh-TW": "廢除動員戡亂時期臨時條款，「萬年國會」退場，隔年立法院全面改選。",
@@ -1149,7 +1905,14 @@
             "ja": "動員戡乱時期臨時条項が廃止され、「万年国会」が退場。翌年、立法院は全面改選される。",
             "ko": "동원감란시기 임시조관이 폐지되고 '만년국회'가 물러났다. 이듬해 입법원이 전면 개선된다.",
             "es": "Se derogan las Disposiciones Temporales y el «parlamento eterno» se retira; al año siguiente se renueva todo el Yuan Legislativo.",
-            "fr": "Les Dispositions temporaires sont abolies, le « parlement éternel » se retire ; le Yuan législatif est entièrement renouvelé l'année suivante."
+            "fr": "Les Dispositions temporaires sont abolies, le « parlement éternel » se retire ; le Yuan législatif est entièrement renouvelé l'année suivante.",
+            "de": "Die Übergangsbestimmungen für die Zeit der Mobilmachung zur Niederschlagung der kommunistischen Rebellion werden aufgehoben, das „ewige Parlament“ tritt ab; im Jahr darauf wird der Legislativ-Yuan vollständig neu gewählt.",
+            "pt": "São abolidas as Disposições Temporárias do “período de mobilização contra a rebelião”; o “parlamento eterno” sai de cena e, no ano seguinte, o Yuan Legislativo é renovado por completo.",
+            "ru": "Отменены Временные положения периода мобилизации для подавления мятежа; «вечный парламент» уходит со сцены, а через год Законодательный юань переизбирается в полном составе.",
+            "vi": "Điều khoản Tạm thời trong thời kỳ Động viên dẹp loạn bị bãi bỏ, “quốc hội vạn niên” rút lui; năm sau, Viện Lập pháp được bầu lại toàn bộ.",
+            "id": "Ketentuan Sementara Masa Mobilisasi Penumpasan Pemberontakan dihapus dan “parlemen abadi” mundur dari panggung; setahun kemudian seluruh kursi Yuan Legislatif dipilih ulang.",
+            "hi": "“कम्युनिस्ट विद्रोह के दमन हेतु लामबंदी काल” के अस्थायी प्रावधान रद्द हुए, “आजीवन संसद” विदा हुई और अगले वर्ष विधायी युआन का पूर्ण पुनर्निर्वाचन हुआ।",
+            "ar": "أُلغيت «الأحكام المؤقتة لفترة التعبئة لقمع التمرد»، وخرج «البرلمان الأبدي» من المشهد، وفي العام التالي أُعيد انتخاب مجلس اليوان التشريعي بالكامل."
           },
           "link": "History/台灣民主轉型"
         },
@@ -1161,7 +1924,14 @@
             "ja": "初の総統直接選挙",
             "ko": "첫 총통 직선",
             "es": "Primera elección presidencial directa",
-            "fr": "Première élection présidentielle directe"
+            "fr": "Première élection présidentielle directe",
+            "de": "Erste direkte Präsidentschaftswahl",
+            "pt": "A primeira eleição presidencial direta",
+            "ru": "Первые прямые президентские выборы",
+            "vi": "Cuộc bầu cử tổng thống trực tiếp đầu tiên",
+            "id": "Pemilihan Presiden Langsung Pertama",
+            "hi": "पहला प्रत्यक्ष राष्ट्रपति चुनाव",
+            "ar": "أول انتخابات رئاسية مباشرة"
           },
           "desc": {
             "zh-TW": "3 月 23 日，台灣人第一次直接選出自己的總統。",
@@ -1169,7 +1939,14 @@
             "ja": "3月23日、台湾の人びとが初めて自らの手で総統を選んだ。",
             "ko": "3월 23일, 타이완 사람들이 처음으로 자신의 총통을 직접 뽑았다.",
             "es": "El 23 de marzo, los taiwaneses eligen directamente a su presidente por primera vez.",
-            "fr": "Le 23 mars, les Taïwanais élisent directement leur président pour la première fois."
+            "fr": "Le 23 mars, les Taïwanais élisent directement leur président pour la première fois.",
+            "de": "Am 23. März wählen die Taiwaner zum ersten Mal ihren Präsidenten direkt.",
+            "pt": "Em 23 de março, os taiwaneses elegem diretamente o seu próprio presidente pela primeira vez.",
+            "ru": "23 марта тайваньцы впервые избирают своего президента прямым голосованием.",
+            "vi": "Ngày 23 tháng 3, người Đài Loan lần đầu tiên trực tiếp bầu ra tổng thống của mình.",
+            "id": "Pada 23 Maret, rakyat Taiwan untuk pertama kalinya memilih presiden mereka sendiri secara langsung.",
+            "hi": "23 मार्च को ताइवान के लोगों ने पहली बार सीधे अपना राष्ट्रपति चुना।",
+            "ar": "في 23 مارس، انتخب التايوانيون رئيسهم بالاقتراع المباشر لأول مرة."
           },
           "link": "History/民主化"
         },
@@ -1181,7 +1958,14 @@
             "ja": "初の政権交代",
             "ko": "첫 정권 교체",
             "es": "Primera alternancia en el poder",
-            "fr": "Première alternance au pouvoir"
+            "fr": "Première alternance au pouvoir",
+            "de": "Der erste Machtwechsel",
+            "pt": "A primeira alternância de poder",
+            "ru": "Первая смена правящей партии",
+            "vi": "Lần đầu chuyển giao quyền lực giữa các đảng",
+            "id": "Peralihan Kekuasaan Antarpartai Pertama",
+            "hi": "पहला सत्ता परिवर्तन",
+            "ar": "أول تداول للسلطة بين الأحزاب"
           },
           "desc": {
             "zh-TW": "陳水扁當選總統，政權和平轉移，民主鞏固跨出關鍵一步。",
@@ -1189,7 +1973,14 @@
             "ja": "陳水扁が総統に当選し、政権は平和裏に移行。民主主義の定着へ決定的な一歩となる。",
             "ko": "천수이볜이 총통에 당선되고 정권이 평화적으로 이양된다. 민주주의 공고화의 결정적 한 걸음이었다.",
             "es": "Chen Shui-bian gana la presidencia; el poder cambia de manos en paz, un paso clave para consolidar la democracia.",
-            "fr": "Chen Shui-bian remporte la présidence ; le pouvoir change de mains pacifiquement — une étape clé de la consolidation démocratique."
+            "fr": "Chen Shui-bian remporte la présidence ; le pouvoir change de mains pacifiquement — une étape clé de la consolidation démocratique.",
+            "de": "Chen Shui-bian wird zum Präsidenten gewählt; die Macht wechselt friedlich die Hände, ein entscheidender Schritt zur Festigung der Demokratie.",
+            "pt": "Chen Shui-bian é eleito presidente; o poder muda de mãos de forma pacífica, um passo decisivo na consolidação da democracia.",
+            "ru": "Президентом избран Чэнь Шуйбянь; власть мирно переходит из рук в руки — ключевой шаг к укреплению демократии.",
+            "vi": "Trần Thủy Biển đắc cử tổng thống, quyền lực được chuyển giao trong hòa bình — một bước then chốt trên con đường củng cố dân chủ.",
+            "id": "Chen Shui-bian terpilih sebagai presiden; kekuasaan berpindah tangan secara damai—langkah kunci dalam konsolidasi demokrasi.",
+            "hi": "चेन शुई-बियान राष्ट्रपति चुने गए और सत्ता का शांतिपूर्ण हस्तांतरण हुआ—लोकतंत्र को मज़बूत करने की दिशा में यह एक निर्णायक क़दम था।",
+            "ar": "فاز تشن شوي بيان بالرئاسة، وانتقلت السلطة سلميًا، فخطا ترسيخ الديمقراطية خطوة حاسمة."
           },
           "link": "People/陳水扁"
         }
@@ -1211,7 +2002,14 @@
             "ja": "李登輝",
             "ko": "이덩후이",
             "es": "Lee Teng-hui",
-            "fr": "Lee Teng-hui"
+            "fr": "Lee Teng-hui",
+            "de": "Lee Teng-hui",
+            "pt": "Lee Teng-hui",
+            "ru": "Ли Дэнхуэй",
+            "vi": "Lý Đăng Huy",
+            "id": "Lee Teng-hui",
+            "hi": "ली टेंग-हुई",
+            "ar": "لي تنغ هوي"
           }
         },
         {
@@ -1222,7 +2020,14 @@
             "ja": "鄭南榕",
             "ko": "정남용",
             "es": "Zheng Nanrong",
-            "fr": "Zheng Nanrong"
+            "fr": "Zheng Nanrong",
+            "de": "Cheng Nan-jung",
+            "pt": "Cheng Nan-jung",
+            "ru": "Чжэн Наньжун",
+            "vi": "Trịnh Nam Dung",
+            "id": "Cheng Nan-jung",
+            "hi": "चेंग नान-जुंग",
+            "ar": "تشنغ نان جونغ"
           }
         },
         {
@@ -1233,7 +2038,14 @@
             "ja": "施明德",
             "ko": "스밍더",
             "es": "Shih Ming-teh",
-            "fr": "Shih Ming-teh"
+            "fr": "Shih Ming-teh",
+            "de": "Shih Ming-teh",
+            "pt": "Shih Ming-teh",
+            "ru": "Ши Миндэ",
+            "vi": "Thi Minh Đức",
+            "id": "Shih Ming-teh",
+            "hi": "शिह मिंग-तेह",
+            "ar": "شيه مينغ ديه"
           }
         },
         {
@@ -1244,7 +2056,14 @@
             "ja": "呂秀蓮",
             "ko": "뤼슈렌",
             "es": "Annette Lu",
-            "fr": "Annette Lu"
+            "fr": "Annette Lu",
+            "de": "Annette Lu",
+            "pt": "Annette Lu",
+            "ru": "Люй Сюлянь",
+            "vi": "Lữ Tú Liên",
+            "id": "Lu Hsiu-lien",
+            "hi": "एनेट लू श्यू-लिएन",
+            "ar": "أنيت لو"
           }
         },
         {
@@ -1255,7 +2074,14 @@
             "ja": "陳菊",
             "ko": "진국",
             "es": "Chen Chu",
-            "fr": "Chen Chu"
+            "fr": "Chen Chu",
+            "de": "Chen Chu",
+            "pt": "Chen Chu",
+            "ru": "Чэнь Цзюй",
+            "vi": "Trần Cúc",
+            "id": "Chen Chu",
+            "hi": "चेन चू",
+            "ar": "تشن تشو"
           }
         }
       ]
@@ -1269,7 +2095,14 @@
         "ja": "2000–現在",
         "ko": "2000–현재",
         "es": "2000–presente",
-        "fr": "2000–aujourd'hui"
+        "fr": "2000–aujourd'hui",
+        "de": "2000–heute",
+        "pt": "2000–hoje",
+        "ru": "2000 — наши дни",
+        "vi": "2000–nay",
+        "id": "2000–kini",
+        "hi": "2000–वर्तमान",
+        "ar": "2000–الحاضر"
       },
       "title": {
         "zh-TW": "交會仍在進行",
@@ -1277,7 +2110,14 @@
         "ja": "交わりはつづく",
         "ko": "교차는 계속된다",
         "es": "El cruce continúa",
-        "fr": "La rencontre continue"
+        "fr": "La rencontre continue",
+        "de": "Die Begegnungen gehen weiter",
+        "pt": "A confluência continua",
+        "ru": "Встреча продолжается",
+        "vi": "Cuộc giao thoa vẫn tiếp diễn",
+        "id": "Pertemuan yang Terus Berlangsung",
+        "hi": "संगम अब भी जारी है",
+        "ar": "التلاقي ما زال مستمرًا"
       },
       "subtitle": {
         "zh-TW": "當代台灣",
@@ -1285,7 +2125,14 @@
         "ja": "現代台湾",
         "ko": "현대 타이완",
         "es": "Taiwán contemporáneo",
-        "fr": "Taïwan contemporain"
+        "fr": "Taïwan contemporain",
+        "de": "Taiwan in der Gegenwart",
+        "pt": "Taiwan contemporâneo",
+        "ru": "Современный Тайвань",
+        "vi": "Đài Loan đương đại",
+        "id": "Taiwan Kontemporer",
+        "hi": "समकालीन ताइवान",
+        "ar": "تايوان المعاصرة"
       },
       "intro": {
         "zh-TW": "政黨輪替成為日常，公民社會學會上街，也學會立法。半導體把這座島放進全世界的口袋，同婚合法化讓它成為亞洲第一；地緣張力沒有消失，但台灣人已經習慣一邊面對，一邊把日子過成自己的樣子。歷史沒有寫完——最新的一段，正在你我手上。",
@@ -1293,7 +2140,14 @@
         "ja": "政権交代は日常になり、市民社会は街頭に出ることも、立法することも学んだ。半導体はこの島を世界中のポケットに入れ、同性婚の合法化はアジア初となった。地政学的な緊張は消えていないが、台湾の人びとはそれと向き合いながら、自分らしい日々を生きることに慣れている。歴史はまだ書き終わっていない——最新の一節は、あなたとわたしの手の中にある。",
         "ko": "정권 교체는 일상이 되었고, 시민사회는 거리로 나서는 법도 입법하는 법도 배웠다. 반도체는 이 섬을 전 세계의 주머니에 넣었고, 동성혼 합법화는 아시아 최초가 되었다. 지정학적 긴장은 사라지지 않았지만, 타이완 사람들은 그것을 마주하면서도 자기다운 일상을 살아가는 데 익숙해졌다. 역사는 아직 다 쓰이지 않았다. 가장 새로운 한 단락은 당신과 나의 손에 있다.",
         "es": "La alternancia se volvió rutina; la sociedad civil aprendió a salir a la calle y a legislar. Los semiconductores metieron esta isla en el bolsillo del mundo y el matrimonio igualitario la hizo primera en Asia; la tensión geopolítica no ha desaparecido, pero los taiwaneses han aprendido a afrontarla mientras viven a su manera. La historia no está terminada: su capítulo más nuevo se escribe entre tú y yo.",
-        "fr": "L'alternance est devenue routine ; la société civile a appris à descendre dans la rue comme à légiférer. Les semi-conducteurs ont mis cette île dans la poche du monde entier, et le mariage pour tous en a fait la première en Asie ; la tension géopolitique n'a pas disparu, mais les Taïwanais ont appris à l'affronter tout en vivant à leur façon. L'histoire n'est pas finie — son chapitre le plus récent s'écrit entre vous et moi."
+        "fr": "L'alternance est devenue routine ; la société civile a appris à descendre dans la rue comme à légiférer. Les semi-conducteurs ont mis cette île dans la poche du monde entier, et le mariage pour tous en a fait la première en Asie ; la tension géopolitique n'a pas disparu, mais les Taïwanais ont appris à l'affronter tout en vivant à leur façon. L'histoire n'est pas finie — son chapitre le plus récent s'écrit entre vous et moi.",
+        "de": "Machtwechsel sind zum Alltag geworden; die Zivilgesellschaft hat gelernt, auf die Straße zu gehen und Gesetze mitzugestalten. Halbleiter haben diese Insel in die Hosentaschen der ganzen Welt gebracht, und als erstes Land Asiens hat Taiwan die Ehe für alle eingeführt. Die geopolitischen Spannungen sind nicht verschwunden, doch die Taiwaner haben gelernt, sich ihnen zu stellen und zugleich ihr Leben nach eigenen Vorstellungen zu leben. Die Geschichte ist noch nicht zu Ende geschrieben: Ihr neuestes Kapitel liegt jetzt in unser aller Händen.",
+        "pt": "A alternância no poder virou rotina; a sociedade civil aprendeu a ir às ruas — e também a legislar. Os semicondutores puseram esta ilha no bolso do mundo inteiro, e a legalização do casamento entre pessoas do mesmo sexo fez dela pioneira na Ásia; a tensão geopolítica não desapareceu, mas os taiwaneses se acostumaram a encará-la sem deixar de levar a vida do seu próprio jeito. A história ainda não terminou de ser escrita — o capítulo mais recente está nas nossas mãos: nas suas e nas minhas.",
+        "ru": "Смена партий у власти стала обычным делом; гражданское общество научилось выходить на улицы — и писать законы. Полупроводники положили этот остров в карман всему миру, а легализация однополых браков сделала его первым в Азии; геополитическое напряжение никуда не делось, но тайваньцы привыкли смотреть ему в лицо и при этом жить по-своему. История не дописана — её новейшая глава сейчас в руках у нас с вами.",
+        "vi": "Chuyển giao quyền lực giữa các đảng đã thành chuyện thường ngày; xã hội dân sự học được cách xuống đường, và cũng học được cách làm luật. Những con chip bán dẫn đưa hòn đảo này vào túi áo của cả thế giới, còn việc hợp pháp hóa hôn nhân đồng giới khiến Đài Loan trở thành quốc gia đầu tiên ở châu Á làm được điều đó; căng thẳng địa chính trị chưa hề biến mất, nhưng người Đài Loan đã quen vừa đối diện với nó, vừa sống cuộc đời theo cách của riêng mình. Lịch sử vẫn chưa viết xong — chương mới nhất đang nằm trong tay bạn và tôi.",
+        "id": "Peralihan kekuasaan antarpartai menjadi hal biasa; masyarakat sipil belajar turun ke jalan, sekaligus belajar membuat undang-undang. Semikonduktor menaruh pulau ini di saku seluruh dunia, dan legalisasi pernikahan sesama jenis menjadikannya yang pertama di Asia; ketegangan geopolitik tidak hilang, tetapi orang Taiwan sudah terbiasa menghadapinya sambil tetap menjalani hidup dengan cara mereka sendiri. Sejarah belum selesai ditulis—babak terbarunya ada di tangan kita.",
+        "hi": "सत्ता परिवर्तन अब रोज़मर्रा की बात हो गया है; नागरिक समाज ने सड़कों पर उतरना भी सीखा और क़ानून बनवाना भी। सेमीकंडक्टरों ने इस द्वीप को पूरी दुनिया की जेब तक पहुँचा दिया, और समलैंगिक विवाह को वैध बनाकर यह एशिया का पहला देश बना; भू-राजनीतिक तनाव मिटा नहीं, पर ताइवानी लोग उसका सामना करते हुए भी अपनी ज़िंदगी अपने ढंग से जीने के आदी हो चुके हैं। इतिहास अभी पूरा नहीं लिखा गया—उसका सबसे नया अध्याय आपके और मेरे हाथों में है।",
+        "ar": "صار تداول السلطة بين الأحزاب أمرًا اعتياديًا، وتعلّم المجتمع المدني أن ينزل إلى الشارع، وتعلّم أيضًا أن يصوغ القوانين. وضعت أشباه الموصلات هذه الجزيرة في جيوب العالم كله، وجعلها تقنين زواج المثليين الأولى في آسيا؛ لم تختفِ التوترات الجيوسياسية، لكن التايوانيين اعتادوا أن يواجهوها وهم يعيشون أيامهم على طريقتهم. لم يُكتب التاريخ كاملًا بعد — وأحدث فصوله الآن بين يديك ويديّ."
       },
       "events": [
         {
@@ -1304,7 +2158,14 @@
             "ja": "ひまわり学生運動",
             "ko": "해바라기 운동",
             "es": "El Movimiento Girasol",
-            "fr": "Le mouvement des Tournesols"
+            "fr": "Le mouvement des Tournesols",
+            "de": "Die Sonnenblumenbewegung",
+            "pt": "O Movimento dos Girassóis",
+            "ru": "Движение «Подсолнух»",
+            "vi": "Phong trào Hoa Hướng Dương",
+            "id": "Gerakan Mahasiswa Bunga Matahari",
+            "hi": "सनफ्लावर छात्र आंदोलन",
+            "ar": "حركة عباد الشمس الطلابية"
           },
           "desc": {
             "zh-TW": "學生佔領立法院 24 天，重新定義了公民參與。",
@@ -1312,7 +2173,14 @@
             "ja": "学生が立法院を24日間占拠し、市民参加を定義し直した。",
             "ko": "학생들이 입법원을 24일간 점거하며 시민 참여를 다시 정의했다.",
             "es": "Los estudiantes ocupan el Yuan Legislativo durante 24 días y redefinen la participación ciudadana.",
-            "fr": "Les étudiants occupent le Yuan législatif pendant 24 jours et redéfinissent la participation citoyenne."
+            "fr": "Les étudiants occupent le Yuan législatif pendant 24 jours et redéfinissent la participation citoyenne.",
+            "de": "Studierende besetzen 24 Tage lang den Legislativ-Yuan und definieren bürgerschaftliche Teilhabe neu.",
+            "pt": "Estudantes ocupam o Yuan Legislativo por 24 dias e redefinem a participação cidadã.",
+            "ru": "Студенты на 24 дня занимают Законодательный юань и по-новому определяют, что значит гражданское участие.",
+            "vi": "Sinh viên chiếm giữ Viện Lập pháp suốt 24 ngày, định nghĩa lại sự tham gia của công dân.",
+            "id": "Mahasiswa menduduki Yuan Legislatif selama 24 hari dan mendefinisikan ulang partisipasi warga.",
+            "hi": "छात्रों ने 24 दिनों तक विधायी युआन पर क़ब्ज़ा रखा और नागरिक भागीदारी की परिभाषा ही बदल दी।",
+            "ar": "احتلّ الطلاب مجلس اليوان التشريعي 24 يومًا، وأعادوا تعريف المشاركة المدنية."
           },
           "link": "Society/太陽花學運"
         },
@@ -1324,7 +2192,14 @@
             "ja": "司法院釈字第748号",
             "ko": "대법관 해석 제748호",
             "es": "Interpretación n.º 748",
-            "fr": "Interprétation n° 748"
+            "fr": "Interprétation n° 748",
+            "de": "Verfassungsauslegung Nr. 748",
+            "pt": "Interpretação nº 748",
+            "ru": "Толкование № 748",
+            "vi": "Giải thích số 748",
+            "id": "Interpretasi No. 748",
+            "hi": "न्यायिक व्याख्या संख्या 748",
+            "ar": "التفسير رقم 748"
           },
           "desc": {
             "zh-TW": "大法官宣告民法未保障同婚違憲——亞洲第一個由最高司法機關承認同婚權利的國家。",
@@ -1332,7 +2207,14 @@
             "ja": "大法官が、同性婚を保障しない民法を違憲と判断。アジアで初めて最高司法機関が同性婚の権利を認めた。",
             "ko": "대법관들이 동성혼을 보장하지 않는 민법을 위헌으로 판단했다. 아시아 최초로 최고 사법기관이 동성혼 권리를 인정한 것이다.",
             "es": "Los magistrados declaran inconstitucional excluir el matrimonio igualitario: primera vez en Asia que lo hace un alto tribunal.",
-            "fr": "Les grands juges déclarent inconstitutionnelle l'exclusion du mariage homosexuel — une première pour une haute cour en Asie."
+            "fr": "Les grands juges déclarent inconstitutionnelle l'exclusion du mariage homosexuel — une première pour une haute cour en Asie.",
+            "de": "Die Verfassungsrichter erklären es für verfassungswidrig, dass das Zivilgesetzbuch die gleichgeschlechtliche Ehe nicht schützt: Erstmals in Asien erkennt das höchste Gericht eines Landes das Recht auf gleichgeschlechtliche Ehe an.",
+            "pt": "Os juízes constitucionais do Yuan Judicial declaram inconstitucional a falta de proteção ao casamento entre pessoas do mesmo sexo no Código Civil — Taiwan se torna o primeiro país da Ásia em que a mais alta instância judicial reconhece esse direito.",
+            "ru": "Судьи Судебного юаня признают неконституционным то, что Гражданский кодекс не защищает однополые браки: Тайвань становится первой страной Азии, где право на такой брак признал высший судебный орган.",
+            "vi": "Các Đại pháp quan tuyên bố việc Bộ luật Dân sự không bảo đảm hôn nhân đồng giới là vi hiến — lần đầu tiên ở châu Á, cơ quan tư pháp tối cao của một quốc gia công nhận quyền kết hôn đồng giới.",
+            "id": "Dewan Hakim Agung menyatakan hukum perdata yang tidak menjamin pernikahan sesama jenis bertentangan dengan konstitusi—Taiwan menjadi negara pertama di Asia yang lembaga peradilan tertingginya mengakui hak pernikahan sesama jenis.",
+            "hi": "संवैधानिक न्यायाधीशों ने घोषित किया कि नागरिक संहिता में समलैंगिक विवाह को संरक्षण न देना असंवैधानिक है—इस तरह ताइवान एशिया का पहला देश बना, जिसकी सर्वोच्च न्यायिक संस्था ने समलैंगिक विवाह के अधिकार को मान्यता दी।",
+            "ar": "قضى القضاة الدستوريون بأن عدم حماية القانون المدني لزواج المثليين مخالف للدستور — لتصبح تايوان أول دولة في آسيا تعترف أعلى هيئة قضائية فيها بحق زواج المثليين."
           },
           "link": "Society/台灣同婚與性別平權"
         },
@@ -1344,7 +2226,14 @@
             "ja": "国家人権博物館が開館",
             "ko": "국가인권박물관 개관",
             "es": "Abre el Museo Nacional de Derechos Humanos",
-            "fr": "Ouverture du Musée national des droits humains"
+            "fr": "Ouverture du Musée national des droits humains",
+            "de": "Gründung des Nationalen Menschenrechtsmuseums",
+            "pt": "É criado o Museu Nacional dos Direitos Humanos",
+            "ru": "Открыт Национальный музей прав человека",
+            "vi": "Bảo tàng Nhân quyền Quốc gia ra đời",
+            "id": "Museum Hak Asasi Manusia Nasional Didirikan",
+            "hi": "राष्ट्रीय मानवाधिकार संग्रहालय की स्थापना",
+            "ar": "تأسيس المتحف الوطني لحقوق الإنسان"
           },
           "desc": {
             "zh-TW": "白色恐怖的不義遺址成為面向公眾的記憶機構。",
@@ -1352,7 +2241,14 @@
             "ja": "白色テロの不義の遺跡が、公衆に開かれた記憶の機関となる。",
             "ko": "백색테러의 불의의 현장이 대중을 향한 기억의 기관이 된다.",
             "es": "Los lugares de la injusticia del Terror Blanco se convierten en instituciones públicas de memoria.",
-            "fr": "Les lieux d'injustice de la Terreur blanche deviennent des institutions publiques de mémoire."
+            "fr": "Les lieux d'injustice de la Terreur blanche deviennent des institutions publiques de mémoire.",
+            "de": "Unrechtsstätten aus der Zeit des Weißen Terrors werden zu öffentlichen Orten der Erinnerung.",
+            "pt": "Os sítios de injustiça do Terror Branco se tornam instituições de memória abertas ao público.",
+            "ru": "Места несправедливостей эпохи Белого террора становятся публичными институциями памяти.",
+            "vi": "Những địa điểm từng chứng kiến bất công thời Khủng bố Trắng trở thành thiết chế ký ức mở cửa cho công chúng.",
+            "id": "Situs-situs ketidakadilan era Teror Putih menjadi lembaga ingatan yang terbuka bagi publik.",
+            "hi": "श्वेत आतंक के दौर में हुए अन्याय के स्थल अब आम जनता के लिए खुली स्मृति-संस्था बन गए।",
+            "ar": "تحوّلت مواقع الظلم من حقبة الإرهاب الأبيض إلى مؤسسة للذاكرة مفتوحة للجمهور."
           },
           "link": "History/國家人權博物館"
         },
@@ -1364,7 +2260,14 @@
             "ja": "同性婚が合法化",
             "ko": "동성혼 합법화",
             "es": "El matrimonio igualitario es ley",
-            "fr": "Le mariage pour tous devient loi"
+            "fr": "Le mariage pour tous devient loi",
+            "de": "Die Ehe für alle wird Gesetz",
+            "pt": "O casamento entre pessoas do mesmo sexo é legalizado",
+            "ru": "Легализация однополых браков",
+            "vi": "Hôn nhân đồng giới được hợp pháp hóa",
+            "id": "Pernikahan Sesama Jenis Dilegalkan",
+            "hi": "समलैंगिक विवाह को क़ानूनी मान्यता",
+            "ar": "تقنين زواج المثليين"
           },
           "desc": {
             "zh-TW": "5 月 24 日專法施行，台灣成為亞洲第一個同婚合法的國家。",
@@ -1372,7 +2275,14 @@
             "ja": "5月24日に特別法が施行され、台湾はアジアで初めて同性婚を合法化した国となる。",
             "ko": "5월 24일 특별법이 시행되며, 타이완은 아시아 최초로 동성혼을 합법화한 나라가 된다.",
             "es": "La ley especial entra en vigor el 24 de mayo; Taiwán es el primer país de Asia en legalizar el matrimonio igualitario.",
-            "fr": "La loi spéciale entre en vigueur le 24 mai ; Taïwan devient le premier pays d'Asie à légaliser le mariage homosexuel."
+            "fr": "La loi spéciale entre en vigueur le 24 mai ; Taïwan devient le premier pays d'Asie à légaliser le mariage homosexuel.",
+            "de": "Am 24. Mai tritt das Sondergesetz in Kraft; Taiwan wird das erste Land Asiens, in dem gleichgeschlechtliche Paare heiraten dürfen.",
+            "pt": "A lei especial entra em vigor em 24 de maio, e Taiwan se torna o primeiro país da Ásia a legalizar o casamento entre pessoas do mesmo sexo.",
+            "ru": "24 мая вступает в силу специальный закон: Тайвань становится первой страной в Азии, где однополые браки законны.",
+            "vi": "Ngày 24 tháng 5, đạo luật chuyên biệt có hiệu lực; Đài Loan trở thành quốc gia đầu tiên ở châu Á hợp pháp hóa hôn nhân đồng giới.",
+            "id": "Undang-undang khusus mulai berlaku pada 24 Mei; Taiwan menjadi negara pertama di Asia yang melegalkan pernikahan sesama jenis.",
+            "hi": "24 मई को विशेष क़ानून लागू हुआ और ताइवान एशिया का पहला देश बना जहाँ समलैंगिक विवाह वैध है।",
+            "ar": "في 24 مايو دخل القانون الخاص حيّز التنفيذ، فأصبحت تايوان أول دولة في آسيا تُقنّن زواج المثليين."
           },
           "link": "Society/台灣同婚與性別平權"
         },
@@ -1384,7 +2294,14 @@
             "ja": "大リコール",
             "ko": "대파면 운동",
             "es": "La Gran Revocatoria",
-            "fr": "Le Grand Rappel"
+            "fr": "Le Grand Rappel",
+            "de": "Die große Abwahlwelle",
+            "pt": "A Grande Revogação",
+            "ru": "Великая волна отзыва",
+            "vi": "Đại bãi miễn",
+            "id": "Recall Massal",
+            "hi": "महा रिकॉल",
+            "ar": "حملة العزل الكبرى"
           },
           "desc": {
             "zh-TW": "朝小野大的格局下爆發史上最大規模罷免行動，公民動能持續改寫規則。",
@@ -1392,7 +2309,14 @@
             "ja": "少数与党の構図の下、史上最大規模のリコール運動が起こる。市民のエネルギーはルールを書き換え続けている。",
             "ko": "여소야대 구도에서 사상 최대 규모의 파면 운동이 일어난다. 시민의 동력은 계속 규칙을 다시 쓰고 있다.",
             "es": "Bajo un gobierno dividido estalla la mayor campaña revocatoria de la historia; la energía cívica sigue reescribiendo las reglas.",
-            "fr": "Dans un contexte de gouvernement minoritaire éclate la plus grande campagne de rappel de l'histoire ; l'énergie citoyenne continue de réécrire les règles."
+            "fr": "Dans un contexte de gouvernement minoritaire éclate la plus grande campagne de rappel de l'histoire ; l'énergie citoyenne continue de réécrire les règles.",
+            "de": "Während die Regierungspartei im Parlament in der Minderheit ist, kommt es zur bislang größten Abwahlwelle; die Kraft der Zivilgesellschaft schreibt die Regeln immer wieder neu.",
+            "pt": "Com a oposição em maioria no Yuan Legislativo, eclode a maior campanha de revogação de mandatos já vista; a mobilização cidadã continua a reescrever as regras.",
+            "ru": "В условиях, когда у правящей партии нет большинства в парламенте, разворачивается крупнейшая в истории кампания по отзыву депутатов; гражданская энергия продолжает переписывать правила.",
+            "vi": "Trong cục diện đảng cầm quyền ở thế thiểu số còn phe đối lập chiếm đa số tại Viện Lập pháp, làn sóng bãi miễn quy mô lớn nhất lịch sử bùng nổ; sức mạnh công dân tiếp tục viết lại luật chơi.",
+            "id": "Ketika partai penguasa menjadi minoritas di parlemen, meletuslah gelombang pemungutan suara recall terbesar dalam sejarah; energi warga terus menulis ulang aturan main.",
+            "hi": "विधायिका में सत्तारूढ़ दल अल्पमत में और विपक्ष बहुमत में—इसी समीकरण के बीच इतिहास का सबसे बड़ा रिकॉल अभियान छिड़ा; नागरिक ऊर्जा लगातार नियम नए सिरे से लिख रही है।",
+            "ar": "في ظل أغلبية برلمانية للمعارضة وأقلية للحزب الحاكم، اندلعت أكبر حملة عزل في التاريخ، وما زال زخم المواطنين يعيد كتابة القواعد."
           },
           "link": "History/大罷免"
         }
@@ -1419,7 +2343,14 @@
             "ja": "陳水扁",
             "ko": "천수이볜",
             "es": "Chen Shui-bian",
-            "fr": "Chen Shui-bian"
+            "fr": "Chen Shui-bian",
+            "de": "Chen Shui-bian",
+            "pt": "Chen Shui-bian",
+            "ru": "Чэнь Шуйбянь",
+            "vi": "Trần Thủy Biển",
+            "id": "Chen Shui-bian",
+            "hi": "चेन शुई-बियान",
+            "ar": "تشن شوي بيان"
           }
         },
         {
@@ -1430,7 +2361,14 @@
             "ja": "馬英九",
             "ko": "마잉주",
             "es": "Ma Ying-jeou",
-            "fr": "Ma Ying-jeou"
+            "fr": "Ma Ying-jeou",
+            "de": "Ma Ying-jeou",
+            "pt": "Ma Ying-jeou",
+            "ru": "Ма Инцзю",
+            "vi": "Mã Anh Cửu",
+            "id": "Ma Ying-jeou",
+            "hi": "मा यिंग-जो",
+            "ar": "ما يينغ جيو"
           }
         },
         {
@@ -1441,7 +2379,14 @@
             "ja": "蔡英文",
             "ko": "채잉웬",
             "es": "Tsai Ing-wen",
-            "fr": "Tsai Ing-wen"
+            "fr": "Tsai Ing-wen",
+            "de": "Tsai Ing-wen",
+            "pt": "Tsai Ing-wen",
+            "ru": "Цай Инвэнь",
+            "vi": "Thái Anh Văn",
+            "id": "Tsai Ing-wen",
+            "hi": "त्साई इंग-वेन",
+            "ar": "تساي إنغ ون"
           }
         },
         {
@@ -1452,7 +2397,14 @@
             "ja": "頼清徳",
             "ko": "라이칭더",
             "es": "Lai Ching-te",
-            "fr": "Lai Ching-te"
+            "fr": "Lai Ching-te",
+            "de": "Lai Ching-te",
+            "pt": "Lai Ching-te",
+            "ru": "Лай Циндэ",
+            "vi": "Lại Thanh Đức",
+            "id": "Lai Ching-te",
+            "hi": "लाई चिंग-ते",
+            "ar": "لاي تشينغ تي"
           }
         }
       ]
