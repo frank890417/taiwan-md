@@ -1,21 +1,21 @@
 ---
-title: '台湾写真'
-description: '張照堂が1965年に現代写真革命を牽引し、阮義忠の『人と土地』がドキュメンタリー美学を確立して以来、台湾の写真は光と影の中で島の物語を記録してきました'
+title: '台湾の写真'
+description: '1901年、鹿港出身の施強が「二我寫真館」を設立しました。これは文献に記録されている、台湾人によって開設された最古の写真館です。1965年には、当時22歳の張照堂と鄭桑溪が「現代写真二人展」を開催しました。これは当時の主流であったサロン様式のスタイルとは大きく異なり、写真界に激しい論争を巻き起こしました。1987年には阮義忠が『人と土地』を発表し、消えゆこうとしている伝統的な生活様式にレンズを向けました。2021年4月には国家写真文化センターが設立され、映像は個人の創作から体系的な保存へと移行しています。前衛的な実験と人文的なドキュメンタリーという異なる言語を用いながらも、それらは同じ一つの島を記録しているのです。'
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Art'
-subcategory: '視覺藝術'
 tags: ['写真', '視覚芸術', '張照堂', '阮義忠', 'ドキュメンタリー']
-readingTime: 10
+subcategory: '視覺藝術'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
-featured: false
-translatedFrom: 'Art/台灣攝影.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:9e4daeb9f4939ca2'
-sourceBodyHash: 'sha256:80c79b7fd0c73431'
-translatedAt: '2026-05-15T15:39:39+08:00'
 difficulty: 'beginner'
+readingTime: 10
+translatedFrom: 'Art/台灣攝影.md'
+sourceCommitSha: '3b1a0da451'
+sourceContentHash: 'sha256:25503827bcb08105'
+sourceBodyHash: 'sha256:80c79b7fd0c73431'
+translatedAt: '2026-12-09T02:22:58.968699+00:00'
 ---
 
 # 台湾写真
@@ -100,21 +100,21 @@ difficulty: 'beginner'
 
 ## 参考文献
 
-[^1]: [鄧南光 — ウィキペディア](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — 台湾写真三剣客（鄧南光、張才、李鳴鵰）の背景および活躍時期。
-
-[^2]: [張照堂 — ウィキペディア](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — 張照堂の生没年（1943–2024）および学歴の確認。
-
-[^3]: [写真家・張照堂が81歳で死去 — 聯合新聞網](https://udn.com/news/story/6898/7874899) — 1965年の「現代写真二人展」および張照堂の死去情報の確認。
-
-[^4]: [人と土地：阮義忠の古典的写真集 — 博客来](https://www.books.com.tw/products/0010712291) — 阮義忠のドキュメンタリー写真集（1987年初版、2016年再版）。
-
-[^5]: [国家写真文化センター — ウィキペディア](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — 2021年4月の正式設立日の確認。
-
-[^6]: [国家写真文化センター](https://ncpi.ntmofa.gov.tw/) — 機関の機能、収蔵政策および展示計画。
-
-[^7]: [張乾琦 — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — 張乾琦のマグナム・フォトス正会員であることの確認および作品の範囲。
-
 **関連記事**
 
-- [台湾の写真家・張照堂インタビュー — 端傳媒](https://theinitium.com/project/20181020-photo-changchaotang)
-- [国家写真文化センターの収蔵と研究](https://ncpi.ntmofa.gov.tw/)
+- [台湾のフォトグラファー、張照堂へのインタビュー — 端傳媒](https://theinitium.com/project/20181020-photo-changchaotang)
+- [国立写真文化センターの収蔵と研究](https://ncpi.ntmofa.gov.tw/)
+
+[^1]: [鄧南光 — Wikipedia](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — 台湾写真界の三剣客（鄧南光、張才、李鳴鵰）の経歴および活動時期。
+
+[^2]: [張照堂 — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — 張照堂の生没年（1943-2024）および学習背景の確認。
+
+[^3]: [写真家・張照堂が81歳で逝去 — 聯合新聞網](https://udn.com/news/story/6898/7874899) — 1965年の「現代写真二人展」および張照堂の逝去に関する情報の確認。
+
+[^4]: [人と土地：阮義忠 決定版写真集 — ブックブログ（博客來）](https://www.books.com.tw/products/0010712291) — 阮義忠のドキュメンタリー写真集（1987年初版、本資料は2016年重版）。
+
+[^5]: [国立写真文化センター — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — 2021年4月の正式設立日の確認。
+
+[^6]: [国立写真文化センター](https://ncpi.ntmofa.gov.tw/) — 機関の機能、収蔵政策および展示計画。
+
+[^7]: [張乾琦 — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — 張乾琦がMagnum Photosの正式メンバーであること、および作品の範囲の確認。
