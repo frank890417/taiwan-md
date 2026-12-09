@@ -1,258 +1,267 @@
 ---
-title: 'Tchang Kaï-chek'
-description: "Ses statues sont en train d'être démontées, mais les fondations qu'il a posées — que vous les appeliez construction ou carcans — soutiennent encore chaque route, chaque école, chaque élection de cette île."
+title: 'Chiang Kai-shek'
+description: "Ses statues en bronze sont en train d'être démontées, mais les fondations qu'il a posées — qu'on les appelle constructions ou chaînes — soutiennent encore chaque route, chaque école, chaque élection de cette île."
 date: 2026-03-31
-tags:
-  [politique, histoire, loi martiale, justice transitionnelle, guerre froide]
-subcategory: '政治人物'
 category: 'People'
+tags:
+  [
+    'politique',
+    'histoire',
+    'loi martiale',
+    'justice transitionnelle',
+    'guerre froide',
+  ]
+subcategory: '政治人物'
 author: 'Taiwan.md'
-readingTime: 15
 featured: false
 lastVerified: 2026-03-31
+lastHumanReview: false
+image: '/article-images/people/chiang-kai-shek-official-portrait.webp'
+imageCredit: '佚名 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/蔣中正.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:ad64f216ed170575'
 sourceBodyHash: 'sha256:447dc5d1bea38591'
-translatedAt: '2026-04-14T19:17:00+08:00'
-lastHumanReview: false
+translatedAt: '2026-12-09T06:29:21+08:00'
 ---
 
-> **En 30 secondes :** Tchang Kaï-chek (1887–1975) a gouverné Taïwan pendant 26 ans. La loi martiale qu'il a instaurée a duré 38 ans (1949–1987), faisant de Taïwan l'un des régimes de loi martiale les plus longs de l'histoire mondiale. Il a conduit la réforme agraire et instauré la scolarité obligatoire de neuf ans, jetant les bases du miracle économique taïwanais. Mais il a aussi envoyé l'armée réprimer l'incident du 28 Février, et son régime a ordonné l'exécution de milliers de personnes durant la période de la Terreur blanche. Un seul homme, deux bilans historiques radicalement opposés — un débat qui divise encore la société taïwanaise aujourd'hui.
-
----
-
-Le 10 décembre 1949, sur l'aérodrome de Fenghuangshan à Chengdu, un avion décollait.
-À son bord, Tchang Kaï-chek ne devait plus jamais poser le pied sur le continent chinois.
-
-Il emportait avec lui les trésors du Palais impérial, les réserves d'or, une armée défaite — et tout un gouvernement. Dans son sillage déferla sur Taïwan plus de deux millions de militaires et de civils, fuyant sous les canons ennemis, persuadés pour la plupart de n'être partis que pour un temps.[^5]
-
-Cette traversée allait devenir le tournant le plus décisif de l'histoire moderne de Taïwan.
+> **Aperçu en 30 secondes :** Chiang Kai-shek (1887–1975) a gouverné Taïwan pendant 26 ans, la loi martiale a duré 38 ans (1949–1987), l'une des plus longues de l'histoire mondiale. Il a simultanément impulsé la réforme agraire et l'enseignement obligatoire de neuf ans, posant les bases de l'envol économique de Taïwan ; il a aussi envoyé l'armée réprimer l'incident du 228, dirigeant la période de la Terreur blanche où des milliers de personnes furent exécutées. Un même homme, deux bilans historiques radicalement opposés, qui divisent encore la société taïwanaise aujourd'hui.
 
 ---
 
-## De Whampoa à Nankin : la conquête du pouvoir
+Le 10 décembre 1949, aéroport de Fenghuangshan à Chengdu, un avion décolle.
+À son bord, Chiang Kai-shek, qui ne remettra plus jamais les pieds en Chine continentale pour le reste de sa vie.
 
-Tchang Kaï-chek est né en 1887 à Fenghua, dans la province du Zhejiang. De son vrai nom Ruiyuan, il adopta plus tard le prénom Zhongzheng et le nom de courtoisie Jieshi. Après des études militaires au Japon, il adhère en 1908 à la Ligue jurée (Tongmenghui) et rallie la révolution de Sun Yat-sen.
+Il emporte les trésors du Musée du Palais, les réserves d'or, une armée en déroute, un gouvernement. Avec lui affluent à Taïwan plus de 2 millions de militaires et de civils — fuyant sous les tirs d'artillerie ennemis, la plupart croyant ne partir que temporairement.[^5]
 
-En 1924, Sun Yat-sen le nomme directeur de l'École militaire de Whampoa — le coup de maître de toute sa carrière. Les officiers formés à Whampoa constitueront le noyau dur de son appareil militaro-politique. En 1926, il prend la tête de l'Expédition du Nord ; après la victoire en 1928, il devient le dirigeant suprême de facto de la République de Chine.
-
-En 1927, lors de la « purge du 12 avril », Tchang déclenche à Shanghai un coup de force militaire pour éliminer les communistes et la gauche du Guomindang. Le Parti communiste désigne cet événement sous le terme de « Terreur blanche » — une expression que l'on emploiera aussi, plus tard, pour qualifier son régime à Taïwan.
-
-Durant les huit années de résistance contre le Japon (1937–1945), Tchang est le commandant en chef de la Chine. En 1943, à la Conférence du Caire, il s'assoit aux côtés de Roosevelt et Churchill pour entériner, sur la scène internationale, le retour de Taïwan à la Chine.
-
-La guerre civile qui s'ensuit tourne au désastre pour le gouvernement nationaliste. L'hyperinflation ravage le pays, les populations perdent toute confiance. En janvier 1949, Tchang annonce son « retrait provisoire » du pouvoir, tout en continuant à tirer les ficelles en coulisses. La situation devenant sans issue, il quitte Chengdu pour Taïwan et entame le dernier chapitre de sa vie.[^13]
+Cette traversée devient le plus grand tournant de l'histoire moderne de Taïwan.
 
 ---
 
-## L'île sous la loi martiale : 38 ans de décret
+## De Whampoa à Nankin : la voie vers le pouvoir
 
-Le 19 mai 1949, sur ordre de Tchang Kaï-chek, Chen Cheng proclame la loi martiale sur l'ensemble du territoire taïwanais.
+Chiang Kai-shek, né en 1887 à Fenghua (Zhejiang), nom d'origine Ruiyuan, changé plus tard en Zhongzheng, nom de courtoisie Jieshi. Jeune, il étudie au Japon les affaires militaires, rejoint la Tongmenghui en 1908, suit Sun Yat-sen dans la révolution.
 
-Ce décret ne sera levé que le 15 juillet 1987 par Chiang Ching-kuo — après 38 ans d'application ininterrompue, l'une des périodes de loi martiale les plus longues du monde à cette époque.[^14]
+En 1924, Sun Yat-sen le charge de fonder l'Académie militaire de Whampoa et d'en devenir le directeur — le pas le plus décisif de sa vie. Les officiers formés à Whampoa deviendront l'ossature de son commandement militaire et politique. En 1926, l'expédition du Nord, Chiang en est le commandant en chef ; 1928, après sa réussite, il devient le dirigeant effectif de la République de Chine.
 
-Sous la loi martiale, les Taïwanais sont privés des libertés fondamentales de réunion, d'association et d'expression. Les « Dispositions provisoires effectives durant la période de mobilisation pour la suppression de la rébellion communiste » suspendent la Constitution et confèrent au président des pouvoirs d'urgence quasi illimités. Les « Règlements pour la répression de la rébellion » punissent de la peine capitale quiconque « tenterait de porter atteinte à la forme de l'État, d'usurper le territoire national ou de renverser le gouvernement par des moyens illégaux ». Pour être qualifié de « rebelle », un simple rapport de la police secrète suffisait souvent.
+Lors du « 12 avril 1927 » (purge du 12 avril), Chiang déclenche un coup d'État militaire à Shanghai, épurant le Parti communiste et l'aile gauche du Kuomintang. Le PCC nomme cela « Terreur blanche » — ce terme servira plus tard à décrire son règne à Taïwan.
 
-> **⚠️ Point de controverse**
-> Le caractère nécessaire de la loi martiale fait toujours l'objet d'interprétations radicalement opposées. Ses défenseurs font valoir que les années 1950 étaient marquées par une véritable menace d'infiltration communiste, que l'éclatement de la guerre de Corée confirma la réalité du danger. Ses détracteurs estiment que la menace fut délibérément grossie, que la loi martiale servit d'instrument de répression de l'opposition et de maintien du régime, plus que de défense de Taïwan.
+Pendant les huit ans de la guerre de résistance (1937–1945), Chiang est le commandant suprême de la résistance chinoise face à l'invasion japonaise, et participe en 1943 à la conférence du Caire aux côtés de Roosevelt et Churchill, actant le consensus international sur le retour de Taïwan à la Chine.
 
----
-
-## L'incident du 28 Février : la question à laquelle on ne peut pas échapper
-
-Le 28 février 1947, à Taipei, un contrôle douanier dégénère en soulèvement armé généralisé. Le mécontentement des Taïwanais de souche face à la gestion de la période d'après-guerre éclate au grand jour.
-
-Après le déclenchement de l'incident, Chen Yi temporise et négocie tout en demandant secrètement à Tchang Kaï-chek d'envoyer des troupes. À partir du 8 mars, l'armée débarque à Taïwan et procède à une répression massive : arrestations et exécutions sommaires d'élites taïwanaises de souche se multiplient dans tout le pays.
-
-En 2006, le Rapport de recherche sur la responsabilité de l'incident du 28 Février, publié par la Fondation mémorielle du 28 Février, l'affirme explicitement :
-
-« Nous estimons que Tchang Kaï-chek, président du gouvernement national, porte la plus lourde responsabilité dans l'incident du 28 Février à Taïwan. » (Tiré du Rapport de recherche sur la responsabilité de l'incident du 28 Février, Fondation mémorielle du 28 Février, 2006)[^1]
-
-Le rapport conclut que Tchang avait ignoré les avertissements des censeurs avant l'incident, protégé Chen Yi après les faits, et que, bien qu'il eût reçu les pétitions de la population civile taïwanaise, il avait choisi d'écouter exclusivement les rapports à sens unique de la police secrète et pris rapidement la décision d'envoyer l'armée, aggravant ainsi le bilan meurtrier.
-
-L'ancien président du Guomindang, Ma Ying-jeou, a défendu une position inverse, déclarant publiquement que Tchang Kaï-chek avait « plus de mérites que de fautes » et qu'il ne fallait pas le juger sur la foi de témoignages partiaux.
-
-Le nombre de victimes reste à ce jour impossible à établir avec précision. Les estimations varient de quelques milliers à vingt ou trente mille personnes. Le flou même de ce chiffre fait partie de la plaie historique.[^1]
+Mais la guerre civile qui suit voit le gouvernement nationaliste reculer sans cesse. L'hyperinflation hors contrôle, le cœur du peuple perdu. En janvier 1949, Chiang annonce sa « retraite », mais continue de tirer les ficelles dans l'ombre. La donne étant scellée, il quitte Chengdu pour Taïwan, entamant le dernier chapitre de sa vie.[^13]
 
 ---
 
-## La Terreur blanche : un juge suprême
+## L'île sous loi martiale : 38 ans d'état d'exception
 
-La Terreur ne s'arrêta pas avec le 28 Février.
+Le 19 mai 1949, Chiang Kai-shek ordonne à Chen Cheng de promulguer la loi martiale sur l'ensemble de Taïwan.
 
-Dans les cinq premières années des années 1950, entre 4 000 et 5 000 personnes furent exécutées à Taïwan, et plus de 8 000 condamnées à des peines allant de dix ans à la prison à vie. Les victimes avaient entre 17 et 84 ans : environ 60 % étaient des Taïwanais de souche (benshengren), et environ 40 % des mainlandais (waishengren) — ces derniers étant surreprésentés, ne constituant alors que 15 % de la population totale. (Source : article Wikipédia sur la Terreur blanche taïwanaise, citant les statistiques du Fonds d'indemnisation des cas de trahison et d'espionnage sous la loi martiale)[^2]
+Cet ordre ne sera levé que le 15 juillet 1987 par Chiang Ching-kuo — soit 38 ans plus tard, l'une des lois martiales les plus longues au monde à l'époque.[^14]
 
-Des chercheurs du forum « Penser Taïwan » ont établi que Tchang Kaï-chek jouait un rôle de « juge suprême » dans les procès politiques[^15] — les services secrets lui soumettaient les dossiers, et c'est lui qui tranchait souvent entre la vie et la mort. S'appuyant sur les « Dispositions provisoires » de 1948 pour geler la Constitution, et sur la Loi martiale, les « Règlements pour la répression de la rébellion » et le « Règlement pour l'élimination des agents communistes en période de mobilisation » comme instruments de contrôle, il édifiait une architecture de terreur politique placée sous le signe de la lutte « anticommuniste ».
+Sous la loi martiale, les Taïwanais perdent les libertés fondamentales de réunion, d'association, d'expression. Les « Dispositions temporaires effectives pendant la période de mobilisation pour la répression de la rébellion » vident la Constitution de sa substance, octroyant au président des pouvoirs d'urgence quasi illimités. La « Loi de répression de la rébellion » prévoit la peine de mort pour quiconque « vise à détruire le système national, usurper le territoire national, renverser le gouvernement par des moyens illégaux ». La qualification de « rébellion » ne requiert souvent qu'une dénonciation d'un agent secret.
 
-Les deux derniers prisonniers politiques encore détenus à vie depuis les années 1950, Lin Shu-yang et Li Chin-mu, ne furent libérés qu'en 1984, après avoir accompli plus de 34 ans et demi de détention.[^11]
+> **⚠️ Point de vue controversé**
+> La nécessité de la loi martiale fait encore l'objet d'interprétations opposées : les partisans estiment que les années 1950 faisaient face à une réelle menace d'infiltration communiste, la guerre de Corée confirmant le danger. Les critiques considèrent que la menace a été sciemment exagérée, la loi martiale devenant un instrument de répression de la dissidence, davantage un moyen de préserver le pouvoir qu'une nécessité de défendre Taïwan.
 
 ---
 
-## La réforme agraire : même un régime autoritaire peut faire juste
+## [Incident du 228](/fr/history/228-incident/) : la question qu'on ne peut éluder
 
-Pendant que la Terreur blanche sévissait sur le front politique, une toute autre révolution se jouait dans les campagnes.
+Le 28 février 1947, un conflit lors d'un contrôle anti-contrebande à Taipei déclenche une insurrection armée à l'échelle de l'île. Le mécontentement des « benshengren » (Taïwanais d'avant 1945) face à l'administration d'après-guerre trouve ce jour-là son exutoire.
 
-De 1949 à 1953, le gouvernement nationaliste conduisit à Taïwan une réforme agraire en trois étapes :
+Après l'éclatement, Chen Yi tergiverse, négocie, mais demande secrètement à Chiang Kai-shek d'envoyer des troupes. À partir du 8 mars, l'armée débarque, lance une répression à grande échelle, arrête et fusille les élites benshengren dans diverses localités.
 
-1. **1949 : Réduction du fermage aux trois septièmes** — le loyer exigé des fermiers fut plafonné à 37,5 % de la récolte, contre 50 % auparavant.
-2. **1951 : Vente des terres domaniales** — les terres publiques confisquées à l'époque japonaise furent cédées aux paysans par paiements échelonnés.
-3. **1953 : La terre à celui qui la cultive** — les terres privées excédentaires furent expropriées de force, les propriétaires indemnisés, et les parcelles revendues aux fermiers.
+La Fondation du 228, dans son « Rapport d'étude sur l'attribution des responsabilités de l'incident du 228 » (2006), affirme sans ambiguïté :
 
-Cette réforme transforma Taïwan d'une société de fermiers en une société de propriétaires cultivateurs, fit bondir la productivité agricole et jeta les bases d'une société stable propice à l'industrialisation.
+« Nous estimons que le président du gouvernement national Chiang Kai-shek porte la responsabilité maximale dans l'incident du 228 à Taïwan. » (extrait du « Rapport d'étude sur l'attribution des responsabilités de l'incident du 228 », Fondation du 228, 2006)[^1]
+
+Le rapport établit que Chiang a ignoré les avertissements des commissaires de surveillance avant l'événement, a couvert Chen Yi après coup, et alors qu'il recevait des pétitions de la société civile taïwanaise, a choisi de n'écouter que les rapports unilatéraux des services secrets, décidant l'envoi rapide de troupes, aggravant la tragédie.
+
+L'ancien président du KMT Ma Ying-jeou adopte une position différente, ayant déclaré publiquement que Chiang Kai-shek avait « plus de mérites que de fautes », et qu'on ne devrait pas le juger sur des propos partiaux.
+
+Le nombre de morts reste impossible à établir précisément. Les estimations varient de quelques milliers à deux ou trois dizaines de milliers. Cette imprécision même fait partie de la cicatrice historique.[^1]
+
+---
+
+## [Terreur blanche à Taïwan](/fr/history/taiwan-white-terror/) : un juge suprême
+
+Après le 228, la terreur ne s'arrête pas.
+
+Dans les cinq premières années des années 1950, 4 000 à 5 000 personnes sont exécutées à Taïwan, plus de 8 000 condamnées à 10 ans de prison à la perpétuité. Les victimes ont de 17 à 84 ans, environ 60 % de benshengren, 40 % de waishengren (Chinois arrivés après 1945) — la proportion de waishengren est plus élevée, alors qu'ils ne représentent que 15 % de la population totale de l'époque. (Source : article Wikipédia « Période de la Terreur blanche à Taïwan », citant les statistiques de la « Fondation d'indemnisation pour les procès injustes de rébellion et d'espionnage pendant la période de loi martiale »)[^2]
+
+Le forum « Penser Taïwan » souligne que Chiang Kai-shek a joué le rôle de « juge suprême » dans les procès politiques[^15] — les services secrets remontaient les dossiers, et c'était souvent lui qui tranchait vie ou mort. Il gèle la Constitution par les « Dispositions temporaires » de 1948, puis use de la « Loi martiale », de la « Loi de répression de la rébellion », de la « Loi d'épuration des espions communistes pendant la période de répression de la rébellion » comme armes, érigeant un appareil de terreur au nom de l'« anticommunisme ».
+
+Les deux derniers prisonniers politiques à vie des années 1950, Lin Shu-yang et Li Chin-mu, après avoir purgé plus de 34 ans et 6 mois, ne sont libérés qu'en 1984.[^11]
+
+---
+
+## Réforme agraire : l'autoritarisme peut aussi bien faire
+
+Pendant que la Terreur blanche sévit sur la scène politique, les campagnes vivent une révolution d'un tout autre ordre.
+
+De 1949 à 1953, le gouvernement nationaliste mène à Taïwan une réforme agraire en trois étapes :
+
+1. **1949 : Réduction des fermages à 37,5 %** — le loyer maximal des métayers passe de 50 % à 37,5 %
+2. **1951 : Mise en concession des terres publiques** — les terres publiques confisquées à l'époque japonaise sont vendues aux paysans par paiements échelonnés
+3. **1953 : La terre à qui la travaille** — expropriation forcée des terres privées excédentaires, indemnisation des propriétaires, revente aux métayers
+
+Cette réforme fait passer Taïwan d'une société de métayers à une société de propriétaires cultivateurs, la productivité agricole bondit, et pose une base sociale stable pour l'industrialisation.
 
 > **💡 Le saviez-vous ?**
-> L'incapacité du gouvernement nationaliste à conduire une réforme agraire sur le continent fut l'une des raisons majeures de la perte du soutien rural et de la défaite face aux communistes. Arrivé à Taïwan, ce même gouvernement accomplit ce qu'il n'avait pas réussi à faire sur le continent. Cette ironie de l'histoire s'explique en partie par un facteur structurel : en tant que « gouvernement venu de l'extérieur », le Guomindang n'avait aucun lien politique avec les propriétaires terriens taïwanais.
+> Le gouvernement nationaliste n'avait pas réussi à mener la réforme agraire sur le continent, ce qui lui fit perdre le soutien paysan et contribua à sa défaite face aux communistes. À Taïwan, le même gouvernement change d'île et accomplit ce qu'il n'avait pu faire sur le continent. C'est l'ironie de l'histoire, mais aussi le facteur structurel qui permit la réussite de la réforme à Taïwan : le gouvernement nationaliste était un « pouvoir extérieur », sans dette politique envers les propriétaires terriens taïwanais.
 
 ---
 
-## La scolarité obligatoire de neuf ans et les réalisations éducatives
+## L'enseignement obligatoire de neuf ans et la construction éducative
 
-En 1963, lors d'une visite à Kinmen, Tchang Kaï-chek demande de tester par anticipation la scolarité obligatoire de neuf ans. Le 27 juin 1967, lors d'une assemblée commémorative, il déclare :
+1963, lors d'une inspection à Kinmen, Chiang Kai-shek ordonne l'expérimentation de l'enseignement obligatoire de neuf ans. Le 27 juin 1967, à la réunion mensuelle commémorative du Père de la Nation, il annonce :
 
-« Après le succès de la politique "la terre à celui qui la cultive", nous devons accélérer la mise en œuvre de la scolarité obligatoire de neuf ans. Les résultats du développement économique et social actuel nous permettront de résoudre ce problème : nous pouvons l'envisager avec optimisme. » (Tiré du site historique du ministère de l'Éducation de la République de Chine)[^8]
+« Après avoir réussi la politique "la terre à qui la travaille", il faut accélérer la mise en œuvre de l'enseignement obligatoire de neuf ans. Avec les fruits du développement socio-économique de la phase actuelle, résoudre le problème de l'enseignement obligatoire de neuf ans ne peut qu'aboutir favorablement. » (source : site historique du Ministère de l'Éducation de la République de Chine)[^8]
 
-En septembre 1968, la scolarité obligatoire de neuf ans entre en vigueur : les trois années du collège (junior high school) deviennent gratuites et obligatoires.[^7]
+En septembre 1968, l'enseignement obligatoire de neuf ans entre officiellement en vigueur, les trois ans de collège (junior high) intégrés au gratuit obligatoire.[^7]
 
-Cette politique constitue un jalon authentique dans l'histoire de l'éducation à Taïwan. Dans les années 1950, le taux d'alphabétisation progresse rapidement ; dans les années 1980, la qualité du capital humain taïwanais devient l'un des atouts majeurs pour attirer les investisseurs étrangers et soutenir le modèle de croissance industrielle tournée vers l'exportation.
-
----
-
-## Les dix grands chantiers : le fils achève le jeu du père
-
-En 1972, Chiang Ching-kuo devient président du Conseil exécutif. Tchang Kaï-chek, gravement malade, lui transfère progressivement la gestion des affaires courantes. C'est Chiang Ching-kuo qui annonce le lancement des « Dix grands chantiers » (1975–1980) : autoroute nationale, aéroport international Chiang Kaï-chek (aujourd'hui Taoyuan), ligne ferroviaire nord-est, port de Taichung, port de Su'ao, électrification du réseau ferroviaire, et création de China Steel, de China Shipbuilding, de l'industrie pétrochimique et de centrales nucléaires.
-
-Ces réalisations sont souvent créditées au bilan « de l'ère Tchang Kaï-chek » — mais à strictement parler, les Dix grands chantiers relevaient des décisions de Chiang Ching-kuo, et leur achèvement eut lieu après la mort de Tchang Kaï-chek en 1975.
-
-Cette confusion est en elle-même révélatrice de la complexité de l'héritage des deux Chiang : le père posa le cadre politique et institutionnel, le fils impulsa la modernisation économique — difficile de démêler leurs mérites respectifs.
+Cette politique est un véritable jalon dans l'histoire de l'éducation à Taïwan. Au début des années 1950, le taux d'alphabétisation augmente fortement ; dans les années 1980, la qualité de la main-d'œuvre taïwanaise devient l'un des atouts majeurs pour attirer les investissements étrangers et propulser l'industrie d'exportation.
 
 ---
 
-## Reconquérir le continent : un rêve jamais abandonné
+## Les dix grands chantiers : le fils achève la partie du père
 
-Tout le gouvernement de Taïwan par Tchang Kaï-chek reposait sur un postulat : la « reconquête du continent ».
+1973, Chiang Kai-shek âgé et malade, les affaires courantes sont gérées par le Premier ministre Chiang Ching-kuo. Ce dernier lance le plan des « dix grands chantiers » (1975–1980), couvrant autoroutes, aéroport international Chiang Kai-shek (aujourd'hui aéroport de Taoyuan), chemin de fer du Nord, port de Taichung, port de Su'ao, électrification ferroviaire, ainsi que l'acier (China Steel), la construction navale (CSBC), la pétrochimie, les centrales nucléaires.
 
-La nécessité de la loi martiale, l'ampleur du budget militaire, la rigidité du contrôle politique — toutes ces mesures trouvaient leur justification officielle dans ce discours : « Nous nous préparons au combat, la contre-offensive peut survenir à tout moment. »
+Ces chantiers sont habituellement comptés dans « l'héritage de l'ère Chiang Kai-shek » — mais strictement parlant, les dix grands chantiers sont une décision de Chiang Ching-kuo, réalisés après la mort de Chiang Kai-shek (1975).
 
-Mais ce postulat ne se concrétisa jamais.
-
-En 1950, l'éclatement de la guerre de Corée pousse la 7e flotte américaine à défendre le détroit de Taïwan. Taïwan est provisoirement en sécurité — mais les troupes nationalistes n'ont plus aucune occasion de reprendre l'offensive. En 1958, lors de la bataille de Kinmen du 23 août, Kinmen résiste aux bombardements, mais la contre-offensive n'a pas lieu. En 1971, la République de Chine est contrainte de quitter l'ONU, perdant définitivement sa légitimité en tant que « représentante de la Chine » sur la scène internationale.
-
-Ce coup fut ressenti comme une humiliation profonde par Tchang Kaï-chek, alors âgé de 84 ans — ses journaux intimes en témoignent. Il ne changea pourtant pas de position : reconquête du continent, Chine unique, refus catégorique de toute solution à « deux Chines ».
-
-Le slogan de la « reconquête du continent » fut enseigné pendant des décennies à Taïwan. Il finit par devenir une formule dont même ceux qui la prononçaient savaient qu'elle ne se réaliserait jamais.
+Cette confusion illustre elle-même la complexité de l'héritage politique des deux Chiang : le père forge le squelette politique et institutionnel, le fils impulse la modernisation économique, les mérites sont indissociables.
 
 ---
 
-## Les dernières années et la succession : dans l'ombre de Chiang Ching-kuo
+## Reconquête du continent : un rêve jamais abandonné
 
-En 1972, Chiang Ching-kuo est nommé président du Conseil exécutif. Tchang Kaï-chek, gravement malade, lui délègue progressivement la gestion des affaires de l'État.
+Tout le règne de Chiang Kai-shek à Taïwan repose sur un postulat : « la reconquête du continent ».
 
-Le 5 avril 1975, Tchang Kaï-chek décède à Taipei, à l'âge de 87 ans. Taïwan observe un mois de deuil national. Les écoles ferment, les lieux de divertissement cessent leur activité, et les chants funèbres résonnent sur toutes les ondes radio pendant trente jours consécutifs.
+La nécessité de la loi martiale, l'énorme budget militaire, le contrôle politique strict, la raison officielle est toujours : « nous sommes en préparation de guerre, la reconquête peut survenir à tout moment. »
 
-Sa dépouille est exposée au mausolée de Cihu à Daxi, en attente du jour où il pourra « regagner le continent et reposer dans sa terre natale » — une attente qui se poursuit encore aujourd'hui.
+Mais ce postulat ne se réalisera jamais.
 
-> **📝 Note de présentation**
-> Avant la mort de Tchang Kaï-chek, Chiang Ching-kuo détenait déjà le véritable pouvoir politique. Les historiens s'accordent généralement à dire que la lente libéralisation entamée à Taïwan à la fin des années 1970 résulte des choix politiques de Chiang Ching-kuo, et non de ceux de Tchang Kaï-chek. Cela dit, père et fils partageaient la même vision politique fondamentale : tous deux défendaient l'autoritarisme à parti unique et considéraient la démocratie comme un moyen et non comme une fin. La différence est que Chiang Ching-kuo, au soir de sa vie, franchit le pas de la levée de la loi martiale.
+1950, guerre de Corée, la 7e flotte américaine protège le détroit de Taïwan, l'île est temporairement en sécurité, mais cela signifie aussi que l'armée de Chiang n'a plus l'occasion de reconquérir. 1958, bataille d'artillerie du 23 août (Quemoy), Kinmen résiste sous les obus, mais pas de reconquête. 1971, la République de Chine est contrainte de quitter l'ONU, perdant définitivement son siège de « représentant de la Chine » sur la scène internationale.
 
----
+Ce choc frappe durement Chiang Kai-shek, 84 ans. Son journal note une profonde humiliation. Mais il ne change pas de cap : reconquête du continent, une seule Chine, refus catégorique des « deux Chinas ».
 
-## Le retournement du jugement de la postérité
-
-Après la mort de Tchang Kaï-chek en 1975, la machine du Guomindang-État lança une vaste entreprise de construction d'un culte de la personnalité : des directives imposèrent l'érection de statues dans chaque école, caserne et lieu public ; les élèves saluaient les statues chaque jour ; les manuels scolaires le célébraient comme le « sauveur de la nation » et le « phare de la liberté ».
-
-Avant la levée de la loi martiale, on dénombrait environ 4 500 statues de Tchang Kaï-chek sur l'ensemble de l'île.[^10] Rapporté à la superficie de Taïwan, cela représentait en moyenne 3 statues par mile carré — une densité supérieure à celle des statues de Bismarck dans l'Allemagne nazie à son apogée (environ 500), comparable au culte de Lénine en URSS. (Source : The Independent Critique, citant les recherches du professeur Sergiusz Michalski)[^10]
-
-Après la levée de la loi martiale, et surtout à partir de l'approfondissement de la démocratisation dans les années 1990, le regard commença à se retourner. La vision historique centrée sur Taïwan s'affirma, les blessures du 28 Février furent reconnues, et les victimes de la Terreur blanche furent progressivement réhabilitées. Celui qui avait été présenté comme un sauveur devint, aux yeux d'une partie des Taïwanais, un persécuteur.
-
-Le professeur Ming Chu-cheng, du département de sciences politiques de l'Université nationale de Taïwan (représentant du courant favorable) : « En considérant l'ensemble de la vie de Tchang, ce qui lui vaut la plus grande admiration de la postérité, c'est son refus acharné du communisme... Le "miracle taïwanais" célébré depuis cinquante ans par la communauté internationale n'aurait probablement pas été possible sans les fondations qu'il a posées. » (Tiré de l'article Wikipédia sur l'évaluation de Tchang Kaï-chek, citant Ming Chu-cheng)[^4]
-
-Le professeur Li Hsiao-feng, spécialiste de l'histoire de Taïwan (représentant du courant critique) : Après la prise en main de Taïwan, Tchang Kaï-chek « n'écoutait pas la voix de la population civile, seulement les rapports à sens unique de la police secrète », prit la décision rapide d'envoyer l'armée lors de l'incident du 28 Février, et laissa les bourreaux s'en tirer sans être inquiétés — « toutes ces actions aggravèrent la dégradation de la situation ». (Tiré du texte « Tchang Kaï-chek et l'incident du 28 Février » sur le site personnel du professeur Li Hsiao-feng)[^3]
+Le slogan « reconquête du continent » est enseigné à Taïwan pendant des décennies. Plus tard, il devient un slogan que même ceux qui le scandent savent irréalisable.
 
 ---
 
-## La controverse autour des symboles autoritaires, en cours
+## Dernières années et succession : l'ombre de Chiang Ching-kuo
 
-En 2006, le gouvernement Chen Shui-bian engage une politique de « de-chiangisation » : l'armée est invitée à retirer les statues de ses casernes, et le « Mémorial national Chiang Kaï-chek » est brièvement rebaptisé « Parc commémoratif de la démocratie de Taïwan ». Le démontage des panneaux et l'avenir des murs d'enceinte deviennent eux-mêmes des enjeux politiques.[^10]
+1972, Chiang Ching-kuo devient Premier ministre. Chiang Kai-shek est déjà gravement malade, la gestion quotidienne glisse vers son fils.
 
-En 2017, la loi sur la promotion de la justice transitionnelle est adoptée ; en 2018, la Commission pour la promotion de la justice transitionnelle est créée, chargée par la loi de « supprimer les symboles autoritaires ». Le sort des statues de Tchang Kaï-chek disséminées dans le pays devient l'objet d'une controverse permanente.[^9]
+Le 5 avril 1975, Chiang Kai-shek meurt à Taipei à 87 ans. Deuil national d'un mois dans toute l'île. Écoles fermées, lieux de divertissement clos, musiques funèbres à la radio pendant trente jours entiers.
 
-Le site officiel du Mémorial national Chiang Kaï-chek reconnaît aujourd'hui ouvertement, sous le thème « De l'autoritarisme à la dé-autoritarisation » : « Sous le régime autoritaire, les dirigeants contrôlaient étroitement la pensée, réprimaient les voix critiques et façonnaient le culte de l'homme fort à travers les systèmes éducatif et culturel. »[^6]
+Sa dépouille est placée au lac Cihu à Daxi, en attendant « la reconquête du continent, le retour au pays pour l'enterrement » — cette attente se poursuit encore aujourd'hui.
 
-Pourtant, le mémorial est toujours là. Démolir ? Reconstruire ? Rebaptiser ? Le débat se rallume tous les quelques années, révélant à chaque fois les fractures profondes de la société taïwanaise dans son rapport à l'interprétation de l'Histoire.
-
-En 2006, les journaux intimes de Tchang Kaï-chek (1917–2001) furent déposés à l'Institut Hoover de l'Université Stanford, mis à la disposition des chercheurs.[^12] Ces journaux permettent d'entrevoir les états d'âme de Tchang au moment de grandes décisions — notamment son sentiment d'humiliation lors du retrait de l'ONU en 1971, et son regard complexe sur le peuple taïwanais. Certaines pages auraient été retirées par la famille Chiang ; elles seront déclassifiées en 2035.
-
-> **⚠️ Point de controverse**
-> La querelle des statues reflète une question plus profonde : que faire des vestiges matériels d'un régime autoritaire — les supprimer, les conserver ou les réinterpréter ? Certains soutiennent que conserver les traces du régime fournit un support à la mémoire historique, et que les effacer ne constitue pas nécessairement une justice transitionnelle. D'autres estiment que maintenir dans l'espace public un hommage à un persécuteur inflige une double peine aux victimes.
+> **📝 Note du commissaire**
+> Avant la mort de Chiang Kai-shek, Chiang Ching-kuo détenait déjà le pouvoir effectif. Les historiens s'accordent à dire que la lente libéralisation entamée à Taïwan à la fin des années 1970 relève des choix de Chiang Ching-kuo, non de la ligne de Chiang Kai-shek. Mais père et fils sont foncièrement proches dans leur pensée politique : tous deux soutiennent le parti unique autoritaire, voient la démocratie comme un outil et non un but, la différence tenant seulement à ce que Chiang Ching-kuo, en fin de vie, franchit le pas de la levée de la loi martiale.
 
 ---
 
-## Un homme peut-il être à la fois bâtisseur et bourreau ?
+## Renversement de l'évaluation après sa mort
+
+Après la mort de Chiang Kai-shek en 1975, la machine du parti-État KMT lance une vaste construction idolâtrique : publication des « Directives pour l'érection des statues en bronze du Président Chiang », imposant des statues dans écoles, casernes, lieux publics ; les élèves saluent la statue chaque jour ; les manuels le glorifient en « sauveur de la nation », « phare de la liberté ».
+
+Avant la levée de la loi martiale, Taïwan compte environ 4 500 statues de Chiang Kai-shek.[^10] Rapporté à la surface de l'île, cela fait en moyenne 3 statues par mile carré — densité supérieure à celle des statues de Bismarck dans l'Allemagne nazie à son apogée (environ 500), comparable au culte de Lénine en URSS. (Source : _Tianxia Independent Review_, citant les recherches du professeur Sergiusz Michalski)[^10]
+
+Après la levée de la loi martiale, surtout dans les années 1990 avec l'approfondissement de la démocratisation, l'évaluation bascule. L'essor de l'histoire locale taïwanaise, la reconnaissance des blessures du 228, la réhabilitation progressive des victimes de la Terreur blanche. Celui qu'on avait façonné en sauveur devient, aux yeux d'une autre partie des Taïwanais, un bourreau.
+
+Le professeur Ming Chu-cheng (représentant des arguments favorables), Département de science politique de l'Université nationale de Taïwan : « En rétrospective sur la vie de Chiang, ce qui est le plus loué par la postérité, c'est son esprit ferme dans le refus du communisme… Le "miracle de Taïwan" salué internationalement depuis 50 ans, sans les fondations qu'il a posées, aurait été difficile à réaliser. » (source : Wikipédia « Évaluation de Chiang Kai-shek », citant Ming Chu-cheng)[^4]
+
+L'historien taïwanais Lee Hsiao-feng (représentant des arguments critiques) : Après avoir pris Taïwan, Chiang Kai-shek « n'a pas écouté la voix du peuple, n'a écouté que les rapports unilatéraux des services secrets », a pris la décision rapide d'envoyer des troupes lors du 228, a laissé les auteurs impunis, « tous ces actes ont aggravé la tragédie de l'événement ». (source : site personnel du professeur Lee Hsiao-feng, article « Chiang Kai-shek et l'incident du 228 »)[^3]
+
+---
+
+## La controverse sur les symboles autoritaires : un présent continu
+
+2006, le gouvernement Chen Shui-bian lance la « déchiangisation » : demande à l'armée de retirer les statues des casernes, rebaptise brièvement le « Mémorial Chiang Kai-shek » en « Parc mémorial de la démocratie à Taïwan », la plaque est démontée, le sort du mur d'enceinte devient un enjeu politique.[^10]
+
+2017, adoption de la « Loi de promotion de la justice transitionnelle », 2018 création du « Comité de promotion de la justice transitionnelle » (Promotion Committee), inscrivant « le retrait des symboles autoritaires » dans ses attributions légales, le sort des statues de Chiang Kai-shek devient une controverse persistante.[^9]
+
+Le site officiel du Mémorial Chiang Kai-shek affiche aujourd'hui comme thème « De l'autoritarisme à la dé-autoritarisation », reconnaissant : « Sous le système autoritaire, les autorités contrôlaient strictement la pensée, réprimaient les opinions critiques, et façonnaient le culte du homme fort par les systèmes éducatif et culturel. »[^6]
+
+Mais le Mémorial est toujours là. Démolir ? Transformer ? Renommer ? Tous les quelques ans, le débat repart, chaque fois refléchissant les fractures profondes de la société taïwanaise sur l'interprétation de l'histoire.
+
+2006, le journal de Chiang Kai-shek (1917–2001) est déposé à l'Institut Hoover de l'Université Stanford, accessible aux chercheurs.[^12] Ces journaux permettent d'entrevoir son for intérieur lors des grandes décisions — dont l'humiliation du retrait de l'ONU en 1971, et sa vision complexe des Taïwanais. Certaines parties ont été supprimées par les descendants Chiang, et seront déclassifiées en 2035.
+
+> **⚠️ Point de vue controversé**
+> La querelle des statues renvoie à un problème plus profond : que faire des vestiges matériels laissés par le pouvoir autoritaire ? Les retirer, les conserver, ou les réinterpréter ? Certains estiment que conserver ces vestiges fournit un support à la mémoire historique, les effacer n'équivaut pas à la justice transitionnelle. D'autres estiment que continuer à glorifier un persécuteur dans l'espace public inflige une seconde blessure aux victimes.
+
+---
+
+## Un homme peut-il être à la fois bâtisseur et persécuteur ?
 
 Cette question n'a pas de réponse rapide.
 
-Dans l'histoire, voir les fautes et les mérites d'un personnage historique coexister dans le même tableau n'est pas rare : le réseau autoroutier de l'Allemagne nazie existe toujours, Staline a à la fois industrialisé l'URSS et organisé le Goulag, Mao Zedong est à la fois associé à la « prospérité » et à la famine.
+Les figures historiques aux mérites et fautes entremêlés ne sont pas rares : le réseau autoroutier de l'Allemagne nazie existe encore, Staline a dirigé l'industrialisation de l'URSS et le Goulag, Mao Zedong se tient à la fois dans la « prospérité » et la « famine ».
 
-Mais la difficulté de Taïwan tient à ce que ce débat n'est pas clos — non pas parce que la distance historique est insuffisante, mais parce que les descendants des victimes sont encore en vie, tout comme les bénéficiaires du régime qui a persécuté leurs proches. Chacun porte des émotions et des pertes bien réelles.
+Mais la difficulté de Taïwan tient à ce que ce débat n'est pas clos — non pas parce que la distance historique serait insuffisante, mais parce que les descendants des victimes sont encore vivants, les bénéficiaires du système des bourreaux le sont aussi, les deux camps portent de vraies émotions et de vraies pertes.
 
-Tchang Kaï-chek a conduit la réforme agraire, donnant des terres à des centaines de milliers de paysans ; il a aussi envoyé l'armée réprimer l'incident du 28 Février, faisant périr des milliers de personnes. Il a instauré la scolarité obligatoire de neuf ans, faisant bondir le taux d'alphabétisation ; il a aussi maintenu Taïwan sous la loi martiale pendant 38 ans, étouffant la vie politique des Taïwanais. Il a protégé Taïwan d'une domination communiste ; il a aussi conduit les Taïwanais à vivre pendant des décennies dans la peur et le silence.
+Chiang Kai-shek a poussé la réforme agraire, des centaines de milliers de paysans ont obtenu la terre ; il a aussi envoyé l'armée réprimer le 228, des milliers sont morts. Il a impulsé l'enseignement de neuf ans, le taux d'alphabétisation a bondi ; il a aussi verrouillé la pensée politique des Taïwanais par la loi martiale pendant 38 ans. Il a préservé Taïwan de la mainmise du PCC ; il a aussi fait vivre les Taïwanais dans la peur et le silence pendant des décennies.
 
-Tous ces faits sont l'œuvre du même homme.
+Tous ces faits sont l'œuvre d'un même homme.
 
-| Mérites (arguments des partisans)                                           | Fautes (arguments des détracteurs)                                                            |
-| --------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| Réforme agraire (réduction du fermage, « la terre à celui qui la cultive ») | Répression militaire du 28 Février, des milliers de morts                                     |
-| Scolarité obligatoire de neuf ans (1968)                                    | Terreur blanche : 4 000 à 5 000 exécutions dans les années 1950                               |
-| Contribution aux fondations du miracle économique taïwanais                 | 38 ans de loi martiale, suppression de la liberté d'expression, de réunion et d'association   |
-| Protection de Taïwan contre la domination communiste                        | Suspension de la Constitution par les Dispositions provisoires, dictature personnelle durable |
-| Transfert du patrimoine culturel (trésors du Palais, intellectuels)         | Culte de la personnalité : 4 500 statues, éducation partisane                                 |
-
----
-
-## Note de présentation
-
-Ce texte tente de mettre dans le même cadre deux visages de Taïwan : le paysan qui a obtenu ses terres grâce à la réforme agraire, et le père qui a perdu son fils à cause d'un rapport de dénonciation — tous deux sont des Taïwanais d'une même page d'histoire.
-
-La place de Tchang Kaï-chek dans l'histoire ne trouvera pas de réponse définitive tant que le paysage politique taïwanais n'aura pas achevé sa recomposition. Ce n'est pas là une carence des historiens, c'est l'état normal d'une société démocratique — le droit d'interpréter l'Histoire fait partie de la compétition politique.
-
-Ses statues sont en train d'être démontées. Mais les routes qu'il a laissées, les écoles qu'il a laissées, les blessures qu'il a laissées — tout cela est encore là.
+| Mérites (arguments des partisans)                                                 | Fautes (arguments des critiques)                                                     |
+| --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| Réforme agraire (réduction à 37,5 %, la terre à qui la travaille)                 | Répression armée du 228, milliers de morts                                           |
+| Enseignement obligatoire de neuf ans (1968)                                       | Terreur blanche : 4 000–5 000 exécutions dans les années 1950                        |
+| A posé les bases de l'envol économique de Taïwan                                  | 38 ans de loi martiale, répression des libertés d'expression, réunion, association   |
+| A préservé Taïwan, résisté au pouvoir communiste                                  | Dispositions de mobilisation vidant la Constitution, dictature personnelle prolongée |
+| A apporté patrimoines culturels (trésors du Musée du Palais, talents académiques) | Culte du chef : 4 500 statues, éducation parti-État                                  |
 
 ---
 
-**Pour aller plus loin :** Incident du 28 Février · Terreur blanche taïwanaise · Période de la loi martiale · Transition démocratique de Taïwan · Justice transitionnelle à Taïwan · Incident de Formose · Lee Teng-hui
+## Note du commissaire
+
+Cet article tente de placer deux Taïwan dans le même cadre : ce paysan qui a obtenu sa terre grâce à la réforme agraire, et ce père qui a perdu son fils à cause d'une lettre de dénonciation, sont tous deux des Taïwanais sous la même histoire.
+
+Le positionnement historique de Chiang Kai-shek, tant que l'écosystème politique taïwanais n'aura pas achevé sa recomposition, n'aura pas de réponse finale. Ce n'est pas un manquement des historiens, c'est l'état normal d'une société démocratique — le droit d'interpréter l'histoire fait partie de la compétition politique.
+
+Ses statues sont en train d'être démontées. Mais les routes qu'il a laissées, les écoles qu'il a laissées, les blessures qu'il a laissées, sont encore là.
+
+---
+
+**Pour aller plus loin :** [Incident du 228](/fr/history/228-incident/) · [Terreur blanche à Taïwan](/fr/history/taiwan-white-terror/) · [Période de loi martiale](/fr/history/martial-law-era/) · [Démocratisation de Taïwan](/fr/history/taiwan-democratization/) · [Justice transitionnelle à Taïwan](/fr/history/taiwan-transitional-justice/) · [Incident de Kaohsiung / Formose](/fr/history/kaohsiung-incident-formosa-incident/) · [Lee Teng-hui](/fr/people/lee-teng-hui/)
 
 ---
 
 ## Références
 
-[^1]: [Rapport de recherche sur la responsabilité de l'incident du 28 Février](https://www.228.org.tw/228_overview.php?sn=77) (Fondation mémorielle du 28 Février, 2006)
+[^1]: [Rapport d'étude sur l'attribution des responsabilités de l'incident du 228](https://www.228.org.tw/228_overview.php?sn=77) — (Fondation du 228, 2006)
 
-[^2]: [Terreur blanche taïwanaise](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%99%BD%E8%89%B2%E6%81%90%E6%80%96%E6%99%82%E6%9C%9F) (Wikipédia, citant les statistiques du Fonds d'indemnisation des cas de trahison et d'espionnage sous la loi martiale)
+[^2]: [Période de la Terreur blanche à Taïwan](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%99%BD%E8%89%B2%E6%81%90%E6%80%96%E6%99%82%E6%9C%9F) — (Wikipédia, citant les statistiques de la « Fondation d'indemnisation pour les procès injustes de rébellion et d'espionnage pendant la période de loi martiale »)
 
-[^3]: [Tchang Kaï-chek et l'incident du 28 Février](https://www.jimlee.org.tw/article_detail.php?SN=8737&currentPage=7&AtricleCategory=1) (Professeur Li Hsiao-feng)
+[^3]: [Chiang Kai-shek et l'incident du 228](https://www.jimlee.org.tw/article_detail.php?SN=8737&currentPage=7&AtricleCategory=1) — (Professeur Lee Hsiao-feng)
 
-[^4]: [Évaluation de Tchang Kaï-chek](https://zh.wikipedia.org/zh-tw/%E5%B0%8D%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%9A%84%E8%A9%95%E5%83%B9) (Wikipédia, citant le professeur Ming Chu-cheng et d'autres chercheurs)
+[^4]: [Évaluation de Chiang Kai-shek](https://zh.wikipedia.org/zh-tw/%E5%B0%8D%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%9A%84%E8%A9%95%E5%83%B9) — (Wikipédia, citant Ming Chu-cheng et d'autres universitaires)
 
-[^5]: [Retraite du gouvernement de la République de Chine à Taïwan](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%94%BF%E5%BA%9C%E9%81%B7%E5%8F%B0) (Wikipédia)
+[^5]: [Transfert du gouvernement de la République de Chine à Taïwan](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%94%BF%E5%BA%9C%E9%81%B7%E5%8F%B0) — (Wikipédia)
 
-[^6]: [Mémorial national Chiang Kaï-chek — De l'autoritarisme à la dé-autoritarisation](https://www.cksmh.gov.tw/cp.aspx?n=6001) (Site officiel du Mémorial)
+[^6]: [Mémorial national Chiang Kai-shek — De l'autoritarisme à la dé-autoritarisation](https://www.cksmh.gov.tw/cp.aspx?n=6001) — (Site officiel du Mémorial Chiang Kai-shek)
 
-[^7]: [Scolarité obligatoire de neuf ans à Taïwan](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E4%B9%9F%E5%B9%B4%E5%9C%8B%E6%B0%91%E7%BE%A9%E5%8B%99%E6%95%99%E8%82%B2) (Wikipédia)
+[^7]: [Enseignement obligatoire de neuf ans à Taïwan](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E4%B9%9F%E5%B9%B4%E5%9C%8B%E6%B0%91%E7%BE%A9%E5%8B%99%E6%95%99%E8%82%B2) — (Wikipédia)
 
-[^8]: [Mise en œuvre de la scolarité obligatoire de neuf ans](https://history.moe.gov.tw/Policy/Detail/0697417e-275b-44f3-98ec-3d906f6c7747) (Site historique du ministère de l'Éducation de la République de Chine)
+[^8]: [Mise en œuvre de l'enseignement obligatoire de neuf ans](https://history.moe.gov.tw/Policy/Detail/0697417e-275b-44f3-98ec-3d906f6c7747) — (Site historique du Ministère de l'Éducation de la République de Chine)
 
-[^9]: [Au cœur de deux visites guidées différentes mais coexistantes : l'impact de la transition sur les guides bénévoles du Mémorial Chiang Kaï-chek](https://www.twreporter.org/a/228-2022-chiang-kai-shek-memorial-hall) (The Reporter)
+[^9]: [Entrer dans deux visites guidées distinctes mais coexistantes, le choc transitionnel des bénévoles du Mémorial Chiang Kai-shek](https://www.twreporter.org/a/228-2022-chiang-kai-shek-memorial-hall) — (The Reporter) (voir l'article original pour les données complémentaires)
 
-[^10]: [De-chiangisation](https://zh.wikipedia.org/zh-tw/%E5%8E%BB%E8%94%A3%E5%8C%96) (Wikipédia, incluant des données sur la densité des statues citant les recherches de Sergiusz Michalski)
+[^10]: [Déchiangisation](https://zh.wikipedia.org/zh-tw/%E5%8E%BB%E8%94%A3%E5%8C%96) — (Wikipédia, incluant les données sur la densité des statues citant les recherches de Sergiusz Michalski)
 
-[^11]: [Introduction à la Terreur blanche](https://taiwantrc.org/taiwan-history/white-terror-history/) (Taiwan Truth and Reconciliation Foundation)
+[^11]: [Introduction à la Terreur blanche](https://taiwantrc.org/taiwan-history/white-terror-history/) — (Association taïwanaise pour la promotion de la vérité et de la réconciliation)
 
-[^12]: [Journaux intimes de Tchang Kaï-chek](https://zh.wikipedia.org/zh-hant/%E8%94%A3%E4%B8%AD%E6%AD%A3%E6%97%A5%E8%A8%98) (Wikipédia, Institut Hoover, Université Stanford)
+[^12]: [Journal de Chiang Kai-shek](https://zh.wikipedia.org/zh-hant/%E8%94%A3%E4%B8%AD%E6%AD%A3%E6%97%A5%E8%A8%98) — (Wikipédia, Institut Hoover de l'Université Stanford)
 
-[^13]: [Chiang Kai-shek](https://en.wikipedia.org/wiki/Chiang_Kai-shek) (Wikipédia anglophone)
+[^13]: [Chiang Kai-shek](https://en.wikipedia.org/wiki/Chiang_Kai-shek) — (Wikipédia en anglais)
 
-[^14]: [How Taiwan's Authoritarian Past Shapes Its Security Politics Today](https://thediplomat.com/2024/11/how-taiwans-authoritarian-past-shapes-its-security-politics-today/) (The Diplomat, 2024)
+[^14]: [Comment le passé autoritaire de Taïwan façonne sa politique de sécurité aujourd'hui](https://thediplomat.com/2024/11/how-taiwans-authoritarian-past-shapes-its-security-politics-today/) — (The Diplomat, 2024)
 
-[^15]: Source à compléter (lien vers l'article original du forum « Penser Taïwan »)
+[^15]: Source à compléter (lien original du forum « Penser Taïwan »)
