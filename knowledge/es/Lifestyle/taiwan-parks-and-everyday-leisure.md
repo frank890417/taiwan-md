@@ -1,10 +1,10 @@
 ---
-title: 'Parques en Taiwán y la vida cotidiana de ocio'
-description: "En el Parque Forestal de Da'an al amanecer, los mayores practican tai chi; por la tarde, los padres juegan con sus hijos; al atardecer, los trabajadores pasean; y de noche, el parque pertenece a quienes pasean perros o buscan silencio."
+title: 'Parques de Taiwán y ocio cotidiano'
+description: 'A las cinco y media de la madrugada, las farolas del Parque Forestal de Daan en Taipéi aún están encendidas y, mientras suena música tradicional por los altavoces, más de veinte ancianos ya practican tai chi junto al estanque. La mañana pertenece a los mayores, la tarde a los padres con niños, el atardecer a los trabajadores que salen de sus oficinas y la noche profunda a quienes pasean a sus perros; un mismo parque actúa como sala de estar comunitaria para diferentes grupos en distintos horarios. A finales de 2015, un grupo de padres inició el movimiento de "Parques Temáticos" para sustituir los uniformes juegos infantiles prefabricados por parques inclusivos; las negociaciones sobre cómo distribuir las instalaciones han convertido también al parque en un microcosmos de la democracia local.'
 date: 2026-03-18
 category: 'Lifestyle'
 tags:
-  ['parques', 'ocio', 'cultura social', 'multigeneracional', 'vida cotidiana']
+  ['parques', 'ocio', 'cultura social', 'intergeneracional', 'vida cotidiana']
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md'
 featured: false
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣公園與日常休閒.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:5711dca50c2efd19'
 sourceBodyHash: 'sha256:62cca1f3ce3fb047'
-translatedAt: '2026-10-15T15:59:47+08:00'
+translatedAt: '2026-12-09T02:44:45.270588+00:00'
 ---
 
 # Parques en Taiwán y la vida cotidiana de ocio

@@ -1,11 +1,11 @@
 ---
-title: 'Vacaciones por tifón: ¿De quién es el descanso y de quién el trabajo?'
-description: 'La muerte de una maestra en Changhua en 2001 dio origen al sistema de vacaciones por tifón de Taiwán. Más de veinte años después, el 81% de los trabajadores siguen trabajando normalmente durante la tormenta, y un 37.7% no recibe su salario. Cada verano, un anuncio de cierre divide a la sociedad taiwanesa según las líneas de clase: los oficinistas navegan en sus teléfonos mientras están en casa, y los obreros del comercio mayorista, agrícola y pesquero salen a trabajar durante el mismo tifón.'
+title: 'Días de descanso por tifón: ¿el descanso de quién o el turno de quién?'
+description: 'A finales de julio de 2001, con la llegada del tifón Toraji, la profesora Hsu Pi-lan de la Escuela Primaria Qingshan en el condado de Changhua falleció tras caer en una zanja mientras protegía a sus alumnos, lo que impulsó al gobierno a establecer un sistema más claro de días de descanso por tifón. La suspensión de labores es decidida por los alcaldes de cada condado; un estudio reveló que por cada día adicional de descanso otorgado, la tasa de votos para la reelección aumenta en promedio un 2%. Sin embargo, una encuesta de yes123 a 1,330 trabajadores mostró que el 81% ha tenido que trabajar normalmente durante un tifón; según una investigación de 1111 Job Bank, el 37.7% de quienes asistieron no recibió remuneración alguna. Cerca de 800,000 trabajadores migrantes extranjeros a veces ni siquiera reciben la notificación. Este descanso nunca ha sido para todos.'
 date: 2026-05-09
 category: 'Society'
 tags:
   [
-    'Vacaciones por tifón',
+    'días de descanso por tifón',
     'derechos laborales',
     'prevención de desastres',
     'clima de Taiwán',
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/颱風假.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:a1f455d597d80f3d'
 sourceBodyHash: 'sha256:8d3f66b5c4593a14'
-translatedAt: '2026-10-10T12:07:01+08:00'
+translatedAt: '2026-12-09T02:52:16.744235+00:00'
 ---
 
 # Vacaciones por tifón: ¿De quién es el descanso y de quién el trabajo?

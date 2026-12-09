@@ -1,32 +1,32 @@
 ---
-title: 'Sin entrar a la bodega, no hay cómo dormir: treinta años de las comunidades de videojuegos en Taiwán'
-description: 'A finales de la década de 1990, un sitio web de fondo negro con texto blanco contenía guías y trucos del noventa por ciento de los videojuegos para consola en Taiwán. Los jugadores lo llamaban «la bodega». Luego llegó Gamebase. Luego llegó Bahamut. Tres nombres, tres épocas, un camino desde el módem de conexión telefónica hasta una comunidad de seis millones de miembros.'
+title: 'Sin entrar en Cellar, ¿cómo dormir?: Treinta años de la comunidad de videojuegos de Taiwán'
+description: "A finales de los años 90, tras el chirrido del módem de 56K, la pantalla mostraba el 'Cellar' de fondo negro y letras blancas; según los usuarios de PTT, este recopilaba las guías del 90 % de los juegos del mercado PC de Taiwán. Hacia 2005, el Cellar se volvió inaccesible sin previo aviso; Game Base, lanzado en 2000, reinó unos cinco años hasta que una remodelación y un ciberataque lo hundieron; Bahamut, nacido en 1996 desde el BBS de la Universidad Central, con 247 usuarios conectados el primer día, superó los 6 millones de miembros en 2025. La vida o muerte de una comunidad depende de quién está dispuesto a quedarse, no de quién llegó primero."
 date: 2026-04-23
+category: 'Technology'
 tags:
   [
-    'Bodega',
-    'Gamebase',
+    'Cellar',
+    'Game Base',
     'Bahamut',
-    'comunidad de videojuegos',
+    'Comunidad de videojuegos',
     'BBS',
     'Chen Chien-hung',
     'GNN',
-    'videojuegos taiwaneses',
+    'Videojuegos de Taiwán',
   ]
 subcategory: '社群與數位文化'
 author: 'zaious'
-readingTime: 10
-category: 'Technology'
-lastVerified: 2026-04-23
 featured: false
+lastVerified: 2026-04-23
 lastHumanReview: false
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Technology/不入地窖焉能睡覺.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Technology/不入地窖焉能睡覺.md'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d882a7c06037e89c'
 sourceBodyHash: 'sha256:abaef255e91e930b'
-translatedAt: 2026-05-01T22:19:10+08:00
+translatedAt: '2026-12-09T03:00:55.341841+00:00'
 ---
 
 > Las comunidades en línea de jugadores taiwaneses han cambiado de hogar tres veces en treinta años. La «Bodega» de finales de los noventa era un tesoro negro repleto de trucos; el «Gamebase» del año 2000 fue el primer portal de videojuegos en chino; «Bahamut», que brotó de un BBS de la Universidad Central Nacional en 1996, superó los seis millones de miembros en 2025 y se convirtió en uno de los cinco sitios web con mayor tráfico de Taiwán. Estos tres nombres trazan la ruta de migración de las comunidades de videojuegos taiwanas desde la era de la conexión telefónica hasta la era móvil, y registran una verdad: la supervivencia de una comunidad depende de quién está dispuesto a quedarse, no de quién llegó primero.
