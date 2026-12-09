@@ -1,9 +1,9 @@
 ---
-title: 'Peta Budaya 16 Kelompok Masyarakat Adat Taiwan'
-description: '“16” bukanlah angka yang terbentuk secara alami, melainkan hasil perundingan. Dari sekitar 210.000 orang Amis hingga 441 orang Kanakanavu, kedalaman budaya masyarakat adat Taiwan jauh melampaui daftar resmi mana pun.'
+title: 'Peta Budaya 16 Suku Asli Taiwan'
+description: 'Lebih dari 620.000 orang terdaftar sebagai penduduk asli Taiwan, mencakup sekitar 2,6% dari total populasi Taiwan; di antaranya suku Amis berjumlah sekitar 210.000 orang, sementara suku Kanakanavu hanya berjumlah 441 orang. Angka "16" merupakan hasil dari negosiasi politik: suku Seediq baru mendapatkan pengakuan identitasnya secara terpisah dari suku Atayal pada tahun 2008, dan diperkirakan keturunan suku Siraya yang berjumlah puluhan ribu orang masih menunggu pengakuan resmi. Musim ikan terbang suku Tao, harmoni vokal Bagu He-yin suku Bunun, upacara lima tahunan suku Paiwan, ditambah dengan mayoritas bahasa suku yang berada dalam kondisi terancam punah, membentuk sebuah peta budaya yang terus berkembang dan bukanlah versi final.'
 date: 2026-03-29
 category: 'Culture'
-tags: ['Masyarakat adat', 'Budaya', 'Ritual', 'Bahasa', 'Kreasi kontemporer']
+tags: ['Penduduk Asli', 'Budaya', 'Upacara Adat', 'Bahasa', 'Karya Kontemporer']
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民族16族文化地圖.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:36ecabdcaffefea4'
 sourceBodyHash: 'sha256:561ea7184d1651ca'
-translatedAt: '2026-11-05T04:01:33.571515+00:00'
+translatedAt: '2026-12-09T02:14:12.604228+00:00'
 ---
 
 # Peta Budaya 16 Kelompok Masyarakat Adat Taiwan

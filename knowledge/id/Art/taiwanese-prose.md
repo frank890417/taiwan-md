@@ -1,16 +1,16 @@
 ---
-title: 'Esai Taiwan'
-description: 'Dari kerinduan tanah air para pendatang dari daratan menuju identitas lokal, dari para sastrawan pria menuju lanskap sastra yang didominasi perempuan. Selama setengah abad, bentuk sastra yang paling dekat dengan kehidupan namun paling sulit didefinisikan, bagaimana ia menjadi pembawa kenangan emosional orang Taiwan?'
+title: 'Prosa Taiwan'
+description: 'Pada tahun 1954, Qi Jun menerbitkan kumpulan prosa pertama berjudul "Qin Xin", yang secara khusus menulis tentang masakan ibu, obrolan tetangga, dan camilan masa kecil, membuktikan bahwa hal-hal kecil pun dapat membawa emosi mendalam dan memori budaya. Sejak saat itu, penulis perempuan seperti Lin Hai-yin, Lin Wen-yueh, Zhang Xiao-feng, hingga Jian Zhen, telah mendominasi bentuk sastra yang paling dekat dengan kehidupan sehari-hari ini. Selain penulisan tentang keseharian, terdapat pula penulisan alam oleh Liu Ke-xiang dan Wu Ming-yi, serta sastra kuliner oleh Jiao Tong dan Tsai Chu-er; keakraban layaknya surat dan buku harian serta dukungan dari budaya suplemen sastra adalah alasan mendalam di balik pergeseran gender ini.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
-    'Esai',
-    'Sastra',
-    'Sejarah Sastra Taiwan',
-    'Penulis Perempuan',
-    'Penulisan Kehidupan',
-    'Penulisan Alam',
+    'prosa',
+    'sastra',
+    'sejarah sastra Taiwan',
+    'penulis perempuan',
+    'penulisan keseharian',
+    'penulisan alam',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣散文.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:9f56c23ee6489760'
 sourceBodyHash: 'sha256:2c9c292fec3fdb34'
-translatedAt: '2026-11-17T21:54:00.417774+00:00'
+translatedAt: '2026-12-09T02:17:04.081594+00:00'
 ---
 
 # Sastra Esai Taiwan: Lanskap Sastra yang Dibalik oleh Penulis Wanita

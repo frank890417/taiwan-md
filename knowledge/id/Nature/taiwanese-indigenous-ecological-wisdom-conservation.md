@@ -1,17 +1,17 @@
 ---
-title: 'Kearifan Ekologi Masyarakat Adat Taiwan dan Konservasi Lingkungan'
-description: 'Mengeksplorasi pengetahuan ekologi tradisional yang terakumulasi selama ribuan tahun oleh masyarakat adat Taiwan, serta nilai penting dan cara praktik mereka dalam konservasi lingkungan modern'
+title: 'Kebijaksanaan Ekologis dan Konservasi Lingkungan Masyarakat Adat Taiwan'
+description: 'Pengetahuan Ekologi Tradisional (TEK) mencakup pengamatan terhadap lingkungan alam, aturan pengelolaan sumber daya, dan gaya hidup simbiosis, yang merupakan sistem pengetahuan yang dikembangkan oleh masyarakat adat Taiwan selama ribuan tahun. Suku Tao mengatur penangkapan ikan dan larangan menangkap ikan berdasarkan musim terbang ikan; etika berburu suku Bunun melarang perburuan induk hewan yang sedang hamil; dan suku Atayal mengelola hutan dengan membaginya ke dalam empat tingkatan manajemen. Desa Sima Kus mengembangkan ekowisata melalui pengelolaan bersama; sementara kegiatan berburu tradisional berada di antara batasan Undang-Undang Konservasi Satwa Liar dan perlindungan Undang-Undang Dasar Masyarakat Adat, di mana pemerintah mulai mengeksplorasi mekanisme pengelolaan bersama.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'masyarakat adat',
-    'kearifan ekologi',
-    'konservasi lingkungan',
-    'pengetahuan tradisional',
-    'Inisiatif Satoyama',
-    'budaya perburuan',
-    'pembangunan berkelanjutan',
+    'Masyarakat Adat',
+    'Kebijaksanaan Ekologis',
+    'Konservasi Lingkungan',
+    'Pengetahuan Tradisional',
+    'Inisiatif Risan',
+    'Budaya Berburu',
+    'Pembangunan Berkelanjutan',
   ]
 subcategory: '原住民生態智慧'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣原住民生態智慧與環境保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d162c579da0f2b9c'
 sourceBodyHash: 'sha256:e7b3f8c1b339cc47'
-translatedAt: '2026-11-05T13:46:50.871592+00:00'
+translatedAt: '2026-12-09T01:39:50.145314+00:00'
 ---
 
 # Kearifan Ekologi Masyarakat Adat Taiwan dan Konservasi Lingkungan

@@ -1,18 +1,18 @@
 ---
-title: 'Peta Zhongyue Taiwan: Memilih Kuil Sebelum Mencari Pasangan'
-description: 'Pada akhir 1990-an, sebuah situs web berlatar hitam bertuliskan putih dipenuhi panduan dan kode rahasia untuk 90% permainan PC di Taiwan, yang oleh para pemain disebut "Cellar". Kemudian Gamebase hadir, lalu Bahamut muncul. Tiga nama, tiga era, sebuah jalur migrasi dari modem dial-up menuju komunitas dengan 6 juta anggota.'
+title: 'Tanpa Dungeon, Tak Bisa Tidur: Tiga Dekade Komunitas Game Taiwan'
+description: 'Pada akhir 1990-an, setelah suara bising modem 56K berakhir, layar hitam dengan teks putih "Dungeon" muncul di monitor. Menurut perkiraan pengguna PTT, situs ini menyimpan panduan untuk sembilan puluh persen game di pasar PC Taiwan. Sekitar tahun 2005, Dungeon tiba-tiba tidak dapat diakses tanpa pengumuman; Game Base yang diluncurkan pada tahun 2000 menduduki takhta selama sekitar lima tahun sebelum akhirnya tumbang akibat pembaruan situs dan insiden peretasan; Bahamut, yang bermula dari BBS Universitas Nasional Chung Hsing pada tahun 1996 dengan 247 pengguna pada hari pertama, telah melampaui 6 juta anggota pada tahun 2025. Hidup mati sebuah komunitas bergantung pada siapa yang bersedia untuk terus bertahan, bukan tentang siapa yang datang lebih dulu.'
 date: 2026-04-23
 category: 'Technology'
 tags:
   [
-    'Cellar',
-    'Gamebase',
+    'Dungeon',
+    'Game Base',
     'Bahamut',
-    'Komunitas Permainan',
+    'Komunitas Game',
     'BBS',
-    'Chen Chien-hung',
+    'Chen Jian-hong',
     'GNN',
-    'Permainan Taiwan',
+    'Game Taiwan',
   ]
 subcategory: '社群與數位文化'
 author: 'zaious'
@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/不入地窖焉能睡覺.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d882a7c06037e89c'
 sourceBodyHash: 'sha256:abaef255e91e930b'
-translatedAt: '2026-07-26T21:33:21+08:00'
+translatedAt: '2026-12-09T01:50:25.261008+00:00'
 ---
 
 > Persebaran daring para pemain permainan Taiwan telah berganti rumah tiga kali selama tiga puluh tahun. "Cellar" di akhir 1990-an adalah sebuah peti hitam yang penuh dengan kode rahasia; "Gamebase" pada tahun 2000 adalah portal permainan berbahasa Mandarin pertama; "Bahamut" yang tumbuh dari BBS Universitas Nasional Chung Cheng pada 1996, pada tahun 2025 telah melampaui 6 juta anggota, menjadi situs web dengan lima besar lalu lintas di seluruh Taiwan. Ketiga nama ini menandai rute migrasi komunitas permainan Taiwan dari era dial-up ke era seluler, sekaligus mencatat satu hal: hidup matinya sebuah komunitas bergantung pada siapa yang bersedia terus tinggal, bukan siapa yang lebih dulu datang.

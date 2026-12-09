@@ -1,15 +1,15 @@
 ---
-title: 'Budaya Komunitas dan Lingkungan di Taiwan'
-description: 'Lingkungan (Li) adalah sel terkecil dalam masyarakat demokratis Taiwan: Kepala Lingkungan mengumpulkan warga untuk rapat, ketua blok melaporkan informasi dari pintu ke pintu, dan universitas komunitas mengadakan kelas di ruang kelas sebelah. Artikel ini dimulai dari sistem lingkungan tingkat paling dasar, menelusuri gerakan pembangunan komunitas serta eksperimen universitas komunitas, melihat bagaimana partisipasi warga berubah dari penerima pasif menjadi penggerak perubahan aktif, serta bagaimana jaringan akar rumput ini memperkuat ketahanan sosial Taiwan.'
+title: 'Budaya Kelurahan dan Komunitas Taiwan'
+description: 'Satu kelurahan dihuni oleh ratusan hingga ribuan penduduk, kepala kelurahan dipilih langsung oleh penduduk, masa jabatan empat tahun, dapat dipilih kembali tanpa batas jumlah kali, sedangkan kepala lingkungan adalah jabatan tanpa gaji, saat badai datang mereka pergi ke setiap rumah untuk memeriksa kondisi lansia yang tinggal sendirian. Kebijakan pembangunan komunitas sejak 1994 mendorong warga untuk mengajukan usulan secara mandiri, pada 1998 universitas komunitas pertama di Taiwan didirikan di Distrik Wenshan, Kota Taipei, beberapa pemerintah daerah kemudian membuka sebagian anggaran untuk usulan dan pemungutan suara warga. Penuaan populasi, kekurangan sumber daya, dan politisasi, adalah tantangan yang dihadapi dalam pengembangan komunitas.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'Sistem Lingkungan',
+    'Sistem Kelurahan dan Lingkungan',
     'Pembangunan Komunitas',
     'Universitas Komunitas',
     'Partisipasi Warga',
-    'Otonomi Lokal',
+    'Otonomi Daerah',
   ]
 subcategory: '社會運動'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣社區與里文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:d3e50c45b46c2a95'
 sourceBodyHash: 'sha256:7ec3aa6a3ad15e3e'
-translatedAt: '2026-10-15T20:30:58.560521+00:00'
+translatedAt: '2026-12-09T01:43:46.773285+00:00'
 ---
 
 # Budaya Komunitas Taiwan dan Sistem _Li_
