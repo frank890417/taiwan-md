@@ -1,6 +1,6 @@
 ---
 title: 'NET: Dari Stok Ekspor hingga Lemari Pakaian Nasional, Merek Pakaian Lokal yang Paling Misterius'
-description: 'Didirikan pada 1991, NET bermula dari stok ekspor di "Pasar Ibu Rumah Tangga" Keelung dan bertahan selama tiga dekade di tengah gempuran fast fashion. Ia bukan sekadar merek lokal dengan jumlah gerai terbanyak di Taiwan, tetapi juga legenda bisnis yang hangat di hati masyarakat Taiwan karena aksi amal "tutup toko untuk berbuat baik" selama 15 tahun berturut-turut dan sengketa kepemilikan di Keelung East Coast Plaza baru-baru ini.'
+description: 'Pada akhir 1960-an, Huang Teng-lung yang berasal dari keluarga petani di Dongshi, Yunlin, mendirikan "Housewife Mall" di Keelung untuk menjual stok sisa ekspor. Pada tahun 1991, ia mendirikan merek pribadinya, NET, dengan toko pertama dibuka di Nanjing East Road, Taipei, dan pada tahun 1993 mengubah nama Housewife Mall secara menyeluruh. Setelah merek fast fashion internasional masuk ke Taiwan, perusahaan ini mengambil alih restoran legendaris Yongfu Lou yang telah tutup di Distrik Timur pada tahun 2019 dengan biaya sewa NT$3,2 juta per bulan, dan pada tahun 2024 pendapatannya melampaui NT$8 miliar. Sejak tahun 2009, setiap menjelang Tahun Baru Imlek, mereka menutup toko selama satu jam khusus untuk melayani anak-anak dari keluarga kurang mampu, sementara pada awal 2024, perusahaan terlibat dalam sengketa hukum dengan Pemerintah Kota Keelung terkait hak kepemilikan Keelung East Coast Plaza.'
 date: 2026-07-22
 category: 'Economy'
 tags:
@@ -21,10 +21,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/NET.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:34ffbb88716e1c90'
 sourceBodyHash: 'sha256:401833a7ed0b48dd'
-translatedAt: '2026-11-19T01:12:17+08:00'
+translatedAt: '2026-12-09T03:21:54.176802+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Merek pakaian lokal Taiwan, NET (Zhufu Clothing), berawal dari "Pasar Ibu Rumah Tangga" pada era 1960-an. Di bawah kepemimpinan pendirinya, Huang Teng-lung, merek ini berhasil bertransformasi dan bertahan hingga kini setelah raksasa internasional seperti Uniqlo dan Zara memasuki Taiwan. Hal yang paling dikagumi dari NET bukanlah desainnya, melainkan tanggung jawab sosialnya yang rendah hati namun mendalam—melakukan aksi "tutup toko untuk membeli pakaian" bagi anak-anak dari keluarga kurang mampu selama 15 tahun berturut-turut. Namun, perusahaan yang biasanya bersikap rendah hati ini baru-baru ini secara langka terlibat dalam perselisihan hukum dengan pemerintah terkait sengketa kepemilikan di Keelung East Coast Plaza, menunjukkan karakter mereknya yang "lembut namun tangguh".

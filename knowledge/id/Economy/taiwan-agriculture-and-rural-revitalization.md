@@ -1,6 +1,6 @@
 ---
 title: 'Pertanian dan Regenerasi Pedesaan Taiwan'
-description: 'Dari pemuliaan beras Penglai pada masa penjajahan Jepang dan reformasi agraria pasca-perang, hingga pertanian presisi dan ekonomi rantai pangan saat ini, sektor pertanian di pulau ini telah bertransformasi dari kerajaan produksi padi massal menjadi paradigma baru yang memadukan kreativitas dan keberlanjutan. Pemuda yang kembali ke desa menggunakan siaran langsung ponsel yang dipadukan dengan pengiriman langsung dari sumbernya untuk memungkinkan konsumen melakukan pemesanan di muka, sehingga desa-desa pedesaan yang sempat kehilangan populasi kini bangkit kembali sebagai fondasi penting bagi budaya dan ekologi.'
+description: 'Di ladang daun bawang Sanxing, Yilan, seorang pemuda berusia 33 tahun yang kembali ke kampung halaman menggunakan ponsel untuk melakukan siaran langsung saat memanen dan memperkenalkan daun bawang organik Sanxing; konsumen di Taipei di ujung layar lainnya telah melakukan pemesanan awal. 50 tahun yang lalu, para petani masih merasa cemas akan kelebihan produksi beras, dan kaum muda berbondong-bondong meninggalkan desa untuk bekerja di pabrik. Di antara masa itu terdapat "Program Keunggulan Kesehatan Pertanian Presisi" pada tahun 2009, dan "Undang-Undang Regenerasi Pedesaan" tahun 2010 yang menetapkan pembentukan dana sebesar NT$150 miliar. Pada awal tahun 2024, sektor pertanian, kehutanan, perikanan, dan peternakan primer hanya menyumbang 1,5% dari PDB, namun nilai tambah bruto jika rantai pangan dihitung mencapai NT$1,7449 triliun dengan penyerapan tenaga kerja sekitar 2 juta orang.'
 date: 2026-03-18
 category: 'Economy'
 tags:
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業與農村再生.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:bea7a776566a0bbd'
 sourceBodyHash: 'sha256:760025faea8ce9a0'
-translatedAt: '2026-10-15T21:37:33.998472+00:00'
+translatedAt: '2026-12-09T03:30:53.645861+00:00'
 ---
 
 # Pertanian dan Pembangunan Pedesaan di Taiwan

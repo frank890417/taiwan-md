@@ -1,14 +1,14 @@
 ---
-title: 'Sastra Masyarakat Adat Taiwan'
-description: 'Sejak tahun 1932, majalah "Ri-ban no Tomo" mulai menerbitkan karya intelektual masyarakat adat, menandai transisi dari tradisi lisan ke era tulisan; kini mencakup 16 suku dengan 42 dialek, menjadi jembatan sastra Taiwan menuju dunia Austronesia di Pasifik.'
+title: 'Sastra Pribumi'
+description: 'Pada tahun 1932, majalah pada masa pendudukan Jepang untuk pertama kalinya menerbitkan karya para intelektual pribumi, membawa mitos, legenda, lagu ritual, dan doa yang telah dituturkan secara lisan selama ribuan tahun dari suara ke dalam bentuk tulisan. Setelah pencabutan darurat militer pada tahun 1987, majalah seperti "Yuan Bao" dan "Hunter Culture" mulai diterbitkan, dan pada tahun 1993 Sun Ta-chuan mendirikan Penerbit Majalah Budaya Shan Hai; sebagian besar penulis memilih untuk menulis dalam bahasa Mandarin. Saat ini, bahasa dari 16 suku dan 42 dialek telah diklasifikasikan sebagai bahasa yang terancam punah, di mana mereka yang mampu berbicara bahasa suku dengan lancar sebagian besar adalah anggota suku berusia 70 hingga 80 tahun ke atas. Garis keturunan sastra tertua di Taiwan ini sedang berlomba dengan kecepatan kepunahan bahasa.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'Sastra',
-    'Masyarakat Adat',
+    'Pribumi',
     'Sastra Lisan',
-    'Austronesia',
+    'Bahasa Austronesia',
     'Revitalisasi Budaya',
   ]
 subcategory: '文學'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/原住民文學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:c3ce92b18e6d1aeb'
 sourceBodyHash: 'sha256:621573191262d79d'
-translatedAt: '2026-10-15T20:18:00+08:00'
+translatedAt: '2026-12-09T03:45:50.881398+00:00'
 ---
 
 # Sastra Masyarakat Adat

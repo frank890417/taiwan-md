@@ -1,6 +1,6 @@
 ---
-title: 'Kata Serapan Taiwan dan Fenomena Kontak Bahasa'
-description: 'Dari Bento hingga Video: Sejarah Kontak Bahasa di Pulau ini, Mengungkap Bagaimana Taiwan Menjadi Laboratorium Penggabungan Kata Serapan Terbaik di Dunia'
+title: 'Kata Serapan dan Fenomena Kontak Bahasa di Taiwan'
+description: 'Seorang warga Taiwan membeli nasi bungkus di minimarket, membayar dengan kartu EasyCard, tidak ada yang mempertanyakan keturunannya; tetapi ketika orang yang sama mengatakan "video ini sangat menyentuh hati", "polisi bahasa Tionghoa" muncul di internet. Pulau ini membawa sejarah kontak bahasa berlapisan lima: bahasa orang asli, bahasa Jepang pada masa pendudukan Jepang, bahasa Inggris pasca perang, istilah Tionghoa yang paling kontroversial saat ini, serta bahasa warga baru Asia Tenggara. Undang-Undang Toubon Prancis dan kebijakan pelestarian bahasa Islandia seringkali efektivitasnya terbatas; linguistik mengingatkan: setiap kata serapan adalah jejak sebuah hubungan.'
 date: 2026-03-23
 category: 'Culture'
 tags:
@@ -20,10 +20,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣外來語與語言接觸.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:eec4f271a84a1f94'
 sourceBodyHash: 'sha256:8e1b986c4cf0a1f3'
-translatedAt: '2026-11-05T04:44:17.764641+00:00'
+translatedAt: '2026-12-09T03:24:58.700766+00:00'
 ---
 
 > **30 detik ringkasan:** Fenomena "kata serapan" yang paling sering dikritik orang Taiwan sebenarnya menunjukkan bahwa Taiwan sendiri adalah laboratorium penggabungan kata serapan paling sukses di dunia.  

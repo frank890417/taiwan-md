@@ -1,20 +1,20 @@
 ---
-title: 'Zhushan: Kota Pertama di Pegunungan, yang Kemudian Menyerahkan Namanya kepada Bambu'
-description: 'Kota Zhushan di sudut barat daya Kabupaten Nantou, dulunya bernama Linji-pu dan merupakan pusat administrasi Kabupaten Yunlin; pada tahun 1920 namanya berubah menjadi Zhushan karena hutan bambu yang lebat. Kota kecil berpenduduk hampir 50.000 jiwa ini menyatukan sejarah pemukiman era Ming Zheng, penyeberangan sungai sukarela di Sungai Zhuoshui, pengangkut bambu dengan rakit, pusat pelatihan anyaman bambu, gempa bumi 921, hingga renovasi stasiun bus lama dalam satu garis waktu.'
+title: 'Zhushan: Kota Pertama di Pegunungan Depan, yang Kemudian Menyerahkan Namanya kepada Bambu'
+description: 'Pada tahun 1886, Kabupaten Yunlin didirikan dengan pusat pemerintahan di Linjipu, tepat di tepi selatan Sungai Zhuoshui, sehingga dijuluki sebagai "Kota Pertama di Pegunungan Depan". Setelah banjir besar melanda Sungai Zhuoshui pada tahun 1893, pusat pemerintahan dipindahkan ke Douliu, dan wilayah ini baru berganti nama menjadi Zhushan pada tahun 1920 karena hutan bambunya yang lebat. Namun, bambu telah menyatu dalam kehidupan sehari-hari kota kecil di Nantou ini jauh sebelum pergantian nama tersebut; sejak Dinasti Qing, para pengemudi rakit bambu sudah mengangkut material bambu di sini. Pada masa pendudukan Jepang, didirikan pusat pelatihan kerajinan bambu, dan pada tahun 2015, lantai dua stasiun bus lama menggunakan 5.500 bilah bambu untuk menutupi langit-langitnya. Di kota kecil yang sama ini, terdapat pula sejarah konflik antara pemukim Ming Zheng dengan suku Tsou di Lufudu, tradisi Yongji Yidu, Kuil Lianxing, Kuil Zinan, serta peristiwa Gempa Bumi 921.'
 date: 2026-11-01
 category: 'Geography'
 tags:
   [
     'Zhushan',
-    'Kabupaten Nantau',
-    'Linji-pu',
+    'Kabupaten Nantou',
+    'Linjipu',
     'Pusat Kabupaten Yunlin',
     'Anyaman Bambu',
-    'Cih Nan Gong',
-    'Lian Xing Gong',
+    'Kuil Zinan',
+    'Kuil Lianxing',
     'Yongji Yidu',
     'Gempa Bumi 921',
-    'Regenerasi Lokal',
+    'Revitalisasi Lokal',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
@@ -29,10 +29,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Geography/竹山鎮.md'
-sourceCommitSha: '036975f23'
-sourceContentHash: 'sha256:0d139b37b2b76ae2'
+sourceCommitSha: '7ee64d7512'
+sourceContentHash: 'sha256:c7fb3b17bd5abd56'
 sourceBodyHash: 'sha256:9c545fc3c704ac06'
-translatedAt: '2026-11-03T20:22:15+08:00'
+translatedAt: '2026-12-09T03:17:28.898414+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Kota Zhushan terletak di sudut barat daya Kabupaten Nantau, di tepi selatan Sungai Zhuoshui dan tepi timur Sungai Qingshui. Dengan luas sekitar 247 km², ini adalah kota (town) terbesar kedua di Taiwan. Pada September 2026, jumlah penduduk terdaftarnya adalah 49.392 jiwa. [^1] [^2] Pada era Dinasti Qing, tempat ini bernama Linji-pu. Ketika Kabupaten Yunlin didirikan pada tahun 1886, pusat pemerintahannya berada di sini, sehingga dijuluki sebagai "Kota Pertama di Pegunungan"; barulah pada tahun 1920 namanya diubah menjadi "Zhushan" karena hutan bambu yang lebat di sekitarnya. [^1] Artikel ini akan membahas sejarah tersebut, menyatukan kisah pemukiman, penyeberangan sungai, Mazu dan Tu Di Gong, anyaman bambu, gempa bumi, serta sebuah stasiun bus lama dalam satu kota kecil.
@@ -97,22 +97,22 @@ Pusat pemerintahan "Kota Pertama di Pegunungan" hanya bertahan selama tujuh tahu
 
 ## Referensi
 
-[^1]: [Wikipedia: Kota Zhushan (Taiwan)](<https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%8E%AE_(%E5%8F%B0%E7%81%A3)>) — Luas sekitar 247 km², kota terbesar kedua di Taiwan; tahun 1665 Lin Ji memimpin 200 milisi untuk membuka lahan, kematian Lin Ji dalam serangan Oktober 1668 yang memberi nama "Linji-pu", berbagai variasi penulisan nama Lin Ji; tahun 1886 pusat Kabupaten Yunlin berada di Desa Yunlin, pindah ke Douliu pada 1893; berubah menjadi Zhushan pada 1920 karena hutan bambu; digabungkan ke Kabupaten Nantau pada 1950; Candi Lian Xing tercatat berdiri tahun 1742; tradisi obor bambu dalam perayaan Lampion Zhushan.
+[^1]: [Wikipedia: Kota Zhushan (Taiwan)](<https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%8E%AE_(%E5%8F%B0%E7%81%A3)>) — Luas wilayah sekitar 247 kilometer persegi, kota terbesar kedua di Taiwan; pada tahun 1665 Lin Yi memimpin 200 orang tun-ding untuk membuka lahan, dan meninggal karena diserang pada Oktober 1668 yang menjadi asal nama "Lin Yi Pu"; berbagai variasi penulisan nama Lin Yi; pada tahun 1886 ibu kota Kabupaten Yunlin ditetapkan di desa Yunlin, lalu pindah ke Douliu pada tahun 1893; pada tahun 1920 namanya diubah menjadi Zhushan karena banyaknya hutan bambu; pada tahun 1950 masuk ke wilayah Kabupaten Nantou; Kuil Lianxing mencatat tahun 1742; tradisi api bambu dalam perayaan Festival Lampion di Zhushan.
 
-[^2]: [Kantor Urusan Kependudukan Kota Zhushan, Kabupaten Nantau](https://jshr.nantou.gov.tw/) — Statistik penduduk halaman utama: September tahun ke-115 Republik Tiongkok (2026), 28 desa, 476 lingkungan, 21.087 rumah tangga, total populasi 49.392 jiwa.
+[^2]: [Kantor Urusan Kependudukan Kota Zhushan, Kabupaten Nantou](https://jshr.nantou.gov.tw/) — Statistik penduduk di halaman utama: pada September tahun ke-115 era Minguo (2026), terdiri dari 28 desa dan 476 lingkungan, dengan jumlah rumah tangga sebanyak 21.087, dan total populasi 49.392 orang.
 
-[^3]: [Wikipedia: Prasasti Yongji Yidu](https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E6%BF%9F%E7%BE%A9%E6%B8%A1%E7%A2%91) — Didirikan pada tahun ke-5 Guangxu (1879) di Cih Nan Gong Sheliao dan Kuil Zhuoshui Fuxing; prasasti menyebut Sungai Zhuoshui "seperti Sungai Kuning"; kapal terakhir harus tetap beroperasi meski hanya satu penumpang; jembatan bambu sementara dipasang saat musim kemarau; diambil alih pemerintah Jepang pada 1911, berakhir setelah penyelesaian Jembatan Gantung Jiji tahun 1934.
+[^3]: [Wikipedia: Prasasti Amal Yongji](https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E6%BF%9F%E7%BE%A9%E6%B8%A1%E7%A2%91) — Didirikan pada tahun kelima era Guangxu (1879) di Kuil Zinan, Sheliao dan Kuil Fuxing, Zhuoshui; prasasti menyebutkan bahwa Sungai Zhuoshui "memiliki kekuatan seperti Sungai Kuning"; kapal terakhir tetap harus mendayung meskipun hanya membawa satu orang; jembatan bambu sementara dipasang selama musim kemarau; diambil alih oleh pemerintah Jepang pada tahun 1911, dan dihentikan setelah Jembatan Gantung Jiji selesai dibangun pada tahun 1934.
 
-[^4]: [Wikipedia: Candi Lian Xing Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%80%A3%E8%88%88%E5%AE%AE) — Menerima pembagian dupa dari Kuil Beigang Chaotian pada tahun ke-21 Qianlong (1756), awalnya bernama Tian Shang Gong; prasasti larangan pemerasan pengemudi rakit bambu tahun ke-4 Daoguang (1824); Mazu berwajah hitam menetap di Candi Lian Xing sejak 1912; ditetapkan sebagai monumen bersejarah tingkat kabupaten pada 9 Agustus 2000.
+[^4]: [Wikipedia: Kuil Lianxing Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%80%A3%E8%88%88%E5%AE%AE) — Menerima percikan api suci dari Kuil Chaotian di Beigang pada tahun ke-21 era Qianlong (1756), awalnya bernama Kuil Tianshang; prasasti pelarangan pemerasan terhadap pekerja rakit bambu pada tahun ke-4 era Daoguang (1824); Mazu Wajah Hitam menetap secara permanen di Kuil Lianxing sejak tahun 1912; ditetapkan sebagai monumen bersejarah tingkat kabupaten pada 9 Agustus 2000.
 
-[^5]: [Wikipedia: Cih Nan Gong Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE) — Dibangun melalui penggalangan dana penduduk Sheliao dan Houpu-zai pada tahun ke-10 Qianlong (1745), memuja Fude Zhengshen; jumlah maksimal lemparan _jiaobei_ untuk meminjam uang adalah NT$600; bersama dengan Kuil Nanshan Fude di Hongludi dan Kuil Fu'an di Checheng dikenal sebagai tiga kuil Tu Di Gong terbesar; tradisi "Makan Minuman Ding" dan "Meminjam Uang" terdaftar sebagai aset budaya folklor.
+[^5]: [Wikipedia: Kuil Zinan Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE) — Dibangun melalui penggalangan dana oleh penduduk Sheliao dan Houpu-zai pada tahun ke-10 era Qianlong (1745), dengan pemujaan utama terhadap Dewa Tu Di (Fude Zhengshen); jumlah maksimal uang keberuntungan yang dipinjam melalui metode lempar blok (jiaobei) adalah NT$600; bersama dengan Kuil Nanshan Fude di Hongludi dan Kuil Fu'an di Checheng, dikenal sebagai tiga kuil Dewa Tanah terbesar; tradisi "Minum Arak Ding" di Kuil Zinan Sheliao Zhushan dan praktik "meminjam uang" terdaftar sebagai aset budaya rakyat.
 
-[^6]: [Majalah Guanghua Taiwan: Melihat Zhushan, Studi Regenerasi Kota oleh He Pei-jun (Zeng Lanshu, Mei 2019)](https://www.taiwan-panorama.com/Articles/Details?CatId=10&Guid=f9d2d545-4a2d-4811-a4f7-3e0e7216f511) — Hutan bambu seluas lima hingga enam ribu _jia_ di Zhushan dan pusat distribusi material bambu tahun 1970–80; pernyataan He Pei-jun mengenai penurunan penduduk dari 80.000 ke 50.000, migrasi pasca-921 dan jalan tol yang memutar melewati pusat kota; pendirian Small Town Cultural and Creative pada 2010, menyewa rumah NT$7.000 per bulan untuk program tukar akomodasi; renovasi lantai dua stasiun Taixi menjadi Zhuqingting dengan 5.500 bilah bambu pada 2015; kembalinya layanan bus dan kedai es Taixi pada 2019; klaster kewirausahaan kaum muda.
+[^6]: [Majalah Guanghua Taiwan: Melihat Zhushan - Studi tentang Kelahiran Kembali Kota Kecil oleh He Peijun (Zeng Lanshu, Mei 2019)](https://www.taiwan-panorama.com/Articles/Details?CatId=10&Guid=f9d2d545-4a2d-4811-a4f7-3e0e7216f511) — Zhushan memiliki lima hingga enam ribu hektar hutan bambu dan merupakan pusat distribusi material bambu pada era 1970–1980-an; menurut He Peijun, populasi penduduk berkurang dari 80.000 menjadi 50.000 orang, terjadi migrasi setelah gempa 921, dan jalan tol mengitari pusat kota; pendirian industri kreatif kota kecil pada tahun 2010 dengan sistem sewa rumah untuk pertukaran kerja (work exchange) sebesar NT$7.000 per bulan; pada tahun 2015 menggunakan 5.500 bilah bambu untuk merenovasi lantai dua bus Taixi menjadi Zhuqing Ting; pada tahun 2019 layanan bus kembali beroperasi dan pembukaan kedai es (bingguo shi); komunitas kewirausahaan pemuda.
 
-[^7]: [Wikipedia: Huang Tu-shan](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — Lahir di Nantau tahun 1926, masuk ke Pusat Pelatihan Kerajinan Material Bambu Distrik Zhushan tahun 1939, belajar dari Ikeda dan Nijin; menjabat di Institut Penelitian Kerajinan Nantau (sekarang Pusat Penelitian dan Pengembangan Kerajinan Nasional Taiwan) sejak 1964; menerima Penghargaan Pencapaian Kerajinan Nasional tahun 2008, pelestari seni tradisional anyaman bambu tahun 2010; wafat pada 23 Desember 2020 dalam usia 94 tahun.
+[^7]: [Wikipedia: Huang Tu-shan](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — Lahir di Nantou pada tahun 1926, masuk ke Institut Pelatihan Kerajinan Bambu Distrik Zhushan pada tahun 1939 dan berguru kepada Ikeda serta Ershen; menjabat di Institut Penelitian Kerajinan Nantou (sekarang Pusat Penelitian dan Pengembangan Kerajinan Nasional Taiwan) sejak tahun 1964; menerima Penghargaan Pencapaian Kerajinan Nasional pada tahun 2008, dan ditetapkan sebagai pelestari seni tradisional penting kerajinan anyaman bambu pada tahun 2010; wafat pada 23 Desember 2020 di usia 94 tahun.
 
-[^8]: [Wikipedia: Gempa Bumi Besar 921](https://zh.wikipedia.org/zh-tw/921%E5%A4%A7%E5%9C%B0%E9%9C%87) — Sesar Chelongpu membentang dari Tongtou, Nantau ke utara melalui Zhushan; mengutip "Catatan Gempa Bumi 921 Kota Zhushan" dari Kantor Urusan Kota Zhushan: 118 korban jiwa, 49 luka berat di seluruh kota, 2.711 rumah runtuh total, 2.973 rumah runtuh sebagian, bangunan di jalan Jishan hancur seluruhnya, sekitar tiga puluh rumah di Yushan Xincheng runtuh total; Taman Konservasi Sesar Chelongpu dibuka pada 30 Januari 2013.
+[^8]: [Wikipedia: Gempa Bumi Besar 921](https://zh.wikipedia.org/zh-tw/921%E5%A4%A7%E5%9C%B0%E9%9C%87) — Sesar Chelongpu membentang dari Tongtou, Nantou ke arah utara melewati Zhushan; mengutip "Catatan Gempa Bumi 921 di Kota Zhushan" oleh Kantor Pemerintah Kota Zhushan: 118 orang tewas di seluruh kota, 49 luka berat, 2.711 rumah hancur total, dan 2.973 rumah hancur sebagian; semua rumah di jalan pegunungan Jishan hancur total, dan sekitar tiga puluh rumah di Yushan Xincheng hancur total; Taman Konservasi Sesar Chelongpu dibuka pada 30 Januari 2013.
 
-[^9]: [Majalah Yuanjian: Penginapan Terindah di Taiwan, "Sky Courtyard" di Tengah Hutan](https://www.gvm.com.tw/article/25835) — Sky Courtyard terletak di area Da'an, Zhushan, didirikan tahun 2005, merupakan renovasi dari rumah kuno seratus tahun oleh He Pei-jun dan sepupunya Gu Meng-wei.
+[^9]: [Majalah Yomi: Penginapan Terindah di Taiwan - "Courtyard in the Sky" di Tengah Hutan (22-03-2014)](https://www.gvm.com.tw/article/25835) — Courtyard in the Sky terletak di area Gunung Da'an, Kota Zhushan, didirikan pada tahun 2005; sebelumnya merupakan rumah kuno berusia seratus tahun yang terbengkalai, direnovasi secara langsung oleh He Peijun dan sepupunya, Gu Mengwei.
 
-[^10]: [Future City @天下: Stasiun Tua Menjadi Kedai Es, Menarik 600 Orang untuk Tukar Akomodasi di Desa Gunung](https://futurecity.cw.com.tw/article/1002) — Berbagi pengalaman He Pei-jun dalam salon inovasi tata kota: tahun pertama program tukar keahlian menarik lebih dari 600 orang, menghasilkan 12 film pendek, 4 produk kreatif, dan 2 situs web; menggunakan lebih dari 5.500 bilah bambu untuk merenovasi restoran lantai dua dan kedai es lantai satu stasiun; bus kembali beroperasi di stasiun tersebut.
+[^10]: [Future City @天下: Stasiun Tua Diubah Menjadi Kedai Es, Menarik 600 Orang untuk Program Pertukaran Kerja di Desa Pegunungan (08-10-2019)](https://futurecity.cw.com.tw/article/1002) — Berbagi pengalaman He Peijun dalam salon inovasi tata kelola kota: spesialisasi pertukaran kerja menarik lebih dari 600 orang pada tahun pertama, menyelesaikan 12 film pendek, 4 produk kreatif, dan 2 situs web; menggunakan lebih dari 5.500 bilah bambu untuk merenovasi restoran di lantai dua stasiun dan kedai es di lantai satu; layanan bus kembali ke stasiun.
