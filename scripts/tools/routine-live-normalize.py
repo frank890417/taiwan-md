@@ -46,6 +46,33 @@ KEEP_FIELDS = [
 ]
 
 
+def merge_launchd(tasks):
+    """launchd 接手的條目（routine-hosts.json 標 launchd 且 Desktop 已停用）以 launchd 狀態取代
+    Desktop 那筆：enabled＝plist 載入中、lastRunAt＝runner 最近一輪開跑時間。沒有這步，切換後
+    Desktop 那筆是 disabled，routine-sync 會把它當漂移「修」回 enabled，遷移等於被撤銷（ROUTINE.md 註 ²⁹）。
+    工具不在或出錯時照舊用 Desktop 那份，並印警告。"""
+    tool = REPO_ROOT / "scripts" / "tools" / "routine-host" / "routine_host.py"
+    if not tool.exists():
+        return tasks, 0
+    try:
+        r = subprocess.run(
+            [sys.executable, str(tool), "live-entries"],
+            capture_output=True, text=True, timeout=60,
+        )
+        entries = json.loads(r.stdout) if r.returncode == 0 else None
+    except (subprocess.SubprocessError, ValueError):
+        entries = None
+    if entries is None:
+        print("⚠️ routine_host.py live-entries 失敗，launchd 條目沿用 Desktop 狀態")
+        return tasks, 0
+    by_id = {t["taskId"]: t for t in tasks}
+    for e in entries:
+        by_id[e["taskId"]] = e
+    if entries:
+        print(f"🔀 launchd 接手 {len(entries)} 條：{', '.join(e['taskId'] for e in entries)}")
+    return list(by_id.values()), len(entries)
+
+
 def main():
     args = sys.argv[1:]
     session = "unknown"
@@ -73,13 +100,15 @@ def main():
             dropped += 1  # 私人 routine，不落公開 repo
             continue
         tasks.append({k: t.get(k) for k in KEEP_FIELDS})
+    tasks, merged = merge_launchd(tasks)
     tasks.sort(key=lambda t: t["taskId"])
 
     tz = timezone(timedelta(hours=8))
     out = {
         "fetched_at": datetime.now(tz).isoformat(timespec="seconds"),
         "fetched_by": session,
-        "source": "mcp scheduled-tasks list_scheduled_tasks",
+        "source": "mcp scheduled-tasks list_scheduled_tasks"
+        + (f" + launchd ({merged})" if merged else ""),
         "note": "S1 根治第一塊磚（dna-audit 2026-07-05）：live scheduler 狀態 git 可見化。"
         "只含 twmd-/taiwanmd- 任務（私人 routine 已過濾），"
         "消費者 = routine-sync-check.py v3 三層比對。",

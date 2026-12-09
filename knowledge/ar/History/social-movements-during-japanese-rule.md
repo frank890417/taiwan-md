@@ -20,8 +20,12 @@ lastVerified: 2026-04-27
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/history/police-law-incident-badges-2019.webp'
+imageCredit: '寺人孟子 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%85%A5%E7%8D%84%E6%AD%A3%E7%BE%A9%E7%AB%A0%E8%88%87%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%AB%A0.jpg'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:fbdfa92c6cd4f978'
 sourceBodyHash: 'sha256:404b899a07fee60d'
 translatedAt: '2026-07-25T12:45:44+08:00'

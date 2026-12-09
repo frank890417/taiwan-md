@@ -19,9 +19,13 @@ featured: false
 lastVerified: 2026-05-11
 lastHumanReview: false
 readingTime: 15
+image: '/article-images/people/hatta-yoichi-briefing-ishizuka-wushantou-1929.webp'
+imageCredit: '佚名（來源：ncpi.ntmofa.gov.tw） / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Governor-General_Ishizuka_visits_Wushantou_and_received_a_briefing_on_the_progress_of_construction_of_Kanan_Irrigation_System.jpg'
 translatedFrom: 'People/八田與一.md'
-sourceCommitSha: '2faa5728b'
-sourceContentHash: 'sha256:3b062f454b74892b'
+sourceCommitSha: '5b88d3fb'
+sourceContentHash: 'sha256:9f1665215c6b5da8'
 sourceBodyHash: 'sha256:2885ebb0691722a3'
 translatedAt: '2026-08-19T00:03:53+08:00'
 ---

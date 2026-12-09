@@ -24,8 +24,12 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
+image: '/article-images/history/kinmen-beishan-broadcasting-wall-2013.webp'
+imageCredit: 'Mnb / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%96%80%E5%8C%97%E5%B1%B1%E6%92%AD%E9%9F%B3%E7%AB%99.jpg'
 translatedFrom: 'History/心戰.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:5c60d44b5f8680b8'
 sourceBodyHash: 'sha256:2904cf32d3eb3626'
 translatedAt: '2026-11-05T05:22:41.820666+00:00'

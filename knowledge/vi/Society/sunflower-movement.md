@@ -17,8 +17,12 @@ lastVerified: 2026-04-12
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/society/sunflower-occupied-legislative-chamber-2014.webp'
+imageCredit: '美國之音（Voice of America） / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Occupy_Taiwan_Legislature_by_VOA_(1).jpg'
 translatedFrom: 'Society/太陽花學運.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:f622a7c42dce34d6'
 sourceBodyHash: 'sha256:2558980b3f59cb6f'
 translatedAt: '2026-08-09T10:41:15+08:00'

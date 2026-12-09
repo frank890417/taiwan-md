@@ -22,8 +22,12 @@ featured: true
 lastVerified: 2026-04-14
 lastHumanReview: true
 readingTime: '14min'
+image: '/article-images/music/fire-ex-sam-yang-new-year-concert-2017.webp'
+imageCredit: '總統府 / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:01.01_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B106%E5%B9%B4%E5%85%83%E6%97%A6%E7%B8%BD%E7%B5%B1%E5%BA%9C%E5%8D%87%E6%97%97%E9%9F%B3%E6%A8%82%E6%9C%83%E4%B8%AD,%E6%BB%85%E7%81%AB%E5%99%A8%E6%A8%82%E5%9C%98%E4%B8%BB%E5%94%B1%E6%A5%8A%E5%A4%A7%E6%AD%A3%E7%9A%84%E6%BC%94%E5%87%BA_(31977417766).jpg'
 translatedFrom: 'Music/滅火器樂團.md'
-sourceCommitSha: '4b6d28c54'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:ff50a058e16cd318'
 sourceBodyHash: 'sha256:4b22b6f4b3e09c1b'
 translatedAt: '2026-07-26T08:50:55+08:00'

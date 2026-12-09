@@ -1,6 +1,6 @@
 ---
-title: "McDonald's (Mai Dang Le): The Taiwanese Burger Joint That Preceded the Original at Taipei Main Station by Six Years"
-description: 'Opened in 1978 in front of Taipei Main Station, "Mai Dang Le" was hailed as Taiwan''s first burger specialty store. It was not the American McDonald''s, but an early local brand that researched and imitated American fast-food processes; from this second-floor fast-casual restaurant, we can see how Taiwan''s urban life, dining culture, and brand sovereignty intersected in the 1980s.'
+title: "McDonald's: The Taiwanese Burger Shop That Appeared First in Front of Taipei Station, Only to Encounter the Original Six Years Later"
+description: 'On July 8, 1978, in front of Taipei Station, opposite the Hilton Hotel, an American-style fast-food restaurant named "McDonald''s" opened, serving hamburgers, fries, and milkshakes, with seating on the second floor, aiming to provide a lunch in just ten-odd minutes. It was not the American McDonald''s, but a pioneering experiment by textile businessman Chen Chin-ting, who spent five months researching it, operated by local staff; six years later when the original entered the market, it gradually ceased operations. From this vanished shop, one can see how Taiwan''s urban life and brand sovereignty intersected in the 1980s.'
 date: 2026-08-27
 category: 'Food'
 tags:
@@ -9,9 +9,9 @@ tags:
     'Taiwanese cuisine',
     'fast food',
     'brand history',
-    'Taipei Main Station',
+    'Taipei Station',
     '1970s',
-    'Mai Dang Le',
+    "McDonald's (Taiwan)",
   ]
 subcategory: '品牌史'
 author: 'Taiwan.md Contributors'
@@ -21,24 +21,24 @@ lastVerified: 2026-08-27
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Food/麥當樂.md'
-sourceCommitSha: 'b79e85b11'
-sourceContentHash: 'sha256:1eec7db88151a213'
-sourceBodyHash: 'sha256:09d674a05740ab52'
-translatedAt: '2026-09-11T02:20:27+08:00'
+sourceCommitSha: '6c5d80ea01'
+sourceContentHash: 'sha256:84fedf7e71c858f7'
+sourceBodyHash: 'sha256:11af51a72bee452a'
+translatedAt: '2026-12-07T19:40:14.283216+00:00'
 ---
 
-# McDonald's (Mai Dang Le): The Taiwanese Burger Joint That Preceded the Original at Taipei Main Station by Six Years
+# Mai Dang Le: The Taiwanese Burger Joint That Appeared in Front of Taipei Main Station Six Years Before the Original
 
-> **30-Second Overview:** On July 8, 1978, an American-style fast-casual restaurant named "Mai Dang Le" (麥當樂) opened on Zhongxiao West Road, opposite the Hilton Hotel in front of Taipei Main Station. It served burgers, fries, and milkshakes, employing an open kitchen, mechanized preparation, and second-floor seating, aiming to compress a lunch meal into just over ten minutes. Six years later, the American McDonald's officially opened its first store in Taiwan. Today, people often refer to Mai Dang Le as a "knock-off McDonald's," but this shorthand obscures a more noteworthy fact: before international chain brands entered the market, local Taiwanese entrepreneurs were already imagining whether people in the city could rearrange their lunches around burgers, fries, and milkshakes.
+> **30-second overview:** On July 8, 1978, on Zhongxiao West Road in front of Taipei Main Station, opposite the Hilton Hotel, an American-style fast-food restaurant named "Mai Dang Le" opened. It served hamburgers, french fries, and milkshakes, using an open kitchen, mechanized preparation, and second-floor seating, aiming to compress a lunch into ten-odd minutes. Six years later, the American McDonald's officially opened its first store in Taiwan. Today people often call Mai Dang Le a "knockoff McDonald's," but this label obscures something more worth remembering: before international chain brands entered, local Taiwanese operators had already begun imagining whether city dwellers could use hamburgers, french fries, and milkshakes to rearrange their lunchtime.
 
 ```tw-note
 Note
-Both images in this article are landscape comparisons of the Taipei Main Station and Zhongxiao West Road, not historical photos of the original Mai Dang Le store. The images are provided by eugene_o (CC BY 2.0) and CEphoto, Uwe Aranas (CC BY-SA 3.0) respectively; author, license, and Wikimedia Commons original page links must be retained when used.
+The two images in this article are both landscape comparisons of Taipei Main Station and Zhongxiao West Road, not historical photos of the original Mai Dang Le store. The images were provided by eugene_o (CC BY 2.0) and CEphoto, Uwe Aranas (CC BY-SA 3.0) respectively; when used, the author, license, and Wikimedia Commons original page links must be retained.
 ```
 
-![Zhongxiao West Road side of Taipei Main Station, serving as a landscape comparison for the original site of Mai Dang Le; Photo by eugene_o, CC BY 2.0, via Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Station_on_Zhongxiao_West_Road_(53948124610).jpg>)
+![Zhongxiao West Road side of Taipei Main Station, as landscape comparison of the original Mai Dang Le site; Photo by eugene_o, CC BY 2.0, via Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Station_on_Zhongxiao_West_Road_(53948124610).jpg>)
 
-![Exterior of Taipei Main Station, serving as a background comparison for the transportation hub where Mai Dang Le was located; Photo by CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Taiwan_Taipei-Station-03.jpg)
+![Exterior of Taipei Main Station, as background comparison of the transportation node where Mai Dang Le was located; Photo by CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Taiwan_Taipei-Station-03.jpg)
 
 ## That Store Was Not in the U.S., But in Front of Taipei Main Station
 
@@ -142,18 +142,18 @@ It also reminds us that Taiwan's modern dining history did not start from the da
 
 This is also why looking at the word "knock-off" today requires a bit more distance. It points out the similarity between Mai Dang Le and McDonald's, but does not answer a larger question: **when a place has no international brand, who has the right to first imagine the future lifestyle for this place?**
 
-## A Timeline, Two "Firsts"
+## A Timeline, Two "First Stores"
 
-The temporal relationship between Mai Dang Le and McDonald's can be simply organized with the table below. The "first" here must have qualifiers: Mai Dang Le was the pioneer of early local burger specialty stores in Taiwan. The American McDonald's was the first to officially open stores as a transnational brand in Taiwan. If the two are mixed, it would turn historical layers of different levels into the same thing.
+The chronological relationship between Mai Dang Le and McDonald's can be simply organized with the table below. Here, "first store" must carry a qualifier: Mai Dang Le was the pioneer among early local burger specialty shops in Taiwan. The US McDonald's was the first multinational brand to officially open stores in Taiwan. If the two are conflated, different layers of history get told as the same thing.
 
-| Time             | Event                                                         | Historical Significance                                                      |
-| ---------------- | ------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| July 8, 1978     | Mai Dang Le Opens in Front of Taipei Main Station             | Local entrepreneurs turn American fast-casual meals into commercial services |
-| July 16, 1978    | _Economic Daily News_ Publishes Report One Week After Opening | Preserves store location, figures, processes, and contemporary language      |
-| January 28, 1984 | American McDonald's Minsheng Center Opens                     | Global chain brand officially enters the Taiwan market                       |
-| After 1984       | Mai Dang Le Gradually Loses Market Advantage and Closes       | Pioneer faces competition from systematic international chains               |
+| Time             | Event                                                         | Historical Significance                                                |
+| ---------------- | ------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| July 8, 1978     | Mai Dang Le opens in front of Taipei Station                  | Local operator turns American-style fast food into commercial service  |
+| July 16, 1978    | _Economic Daily News_ publishes report one week after opening | Preserves store location, people, processes, and contemporary language |
+| January 28, 1984 | US McDonald's Minsheng Center opens                           | Global chain brand officially enters Taiwan market                     |
+| After 1984       | Mai Dang Le gradually loses market advantage and closes       | Pioneer faces competition from systematized international chain        |
 
-The first two rows in the table come from the same contemporary newspaper material; the third row is confirmed by the Taiwan McDonald's official timeline; the fourth row is the later retrospective of the United Daily News System. Therefore, the evidence strength of the first three dates and the narrative nature of the fourth row are not entirely the same. Marking the time distance of sources is an indispensable basic skill when writing local brand history. [^1] [^2] [^3] [^4]
+The first two rows in the table come from the same contemporary newspaper source, the third row is confirmed by the official Taiwan McDonald's timeline, and the fourth row is a later retrospective by the United Daily News System. Therefore, the evidentiary strength of the first three dates and the narrative nature of the fourth row are not entirely the same. Marking the temporal distance of sources is a basic skill that cannot be omitted when writing local brand history.[^1] [^2] [^3] [^4]
 
 ## From Historical Materials to a Disappeared Store
 
@@ -179,9 +179,9 @@ Six years later, the original McDonald's came, the global system replaced the lo
 
 ## Image Licenses and Further Reading
 
-[Taipei Main Station on Zhongxiao West Road: Wikimedia Commons Image Page, CC BY 2.0](<[https://commons.wikimedia.org/wiki/File:Taipei_Station_on_Zhongxiao_West_Road_(53948124610](https://commons.wikimedia.org/wiki/File:Taipei_Station_on_Zhongxiao_West_Road_(53948124610)>).jpg)
+[Taipei Station Zhongxiao West Road Side: Wikimedia Commons Image Page, CC BY 2.0](<https://commons.wikimedia.org/wiki/File:Taipei_Station_on_Zhongxiao_West_Road_(53948124610).jpg>)
 
-[Taipei Main Station Exterior: Wikimedia Commons Image Page, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-Station-03.jpg)
+[Taipei Station Exterior: Wikimedia Commons Image Page, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-Station-03.jpg)
 
 ## Further Reading
 

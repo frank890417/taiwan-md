@@ -1,0 +1,484 @@
+[
+  {
+    "article": "knowledge/History/史前時代與原住民.md",
+    "candidates": [
+      {
+        "file": "Bashian Caves 01.jpg",
+        "name": "baxian-caves-changbin-2011",
+        "credit": "Bernard Gagnon",
+        "license": "CC BY-SA 3.0",
+        "width": 2985,
+        "height": 2145,
+        "aspect": 1.39,
+        "year": "2011",
+        "page": "https://commons.wikimedia.org/wiki/File:Bashian_Caves_01.jpg",
+        "note": "台東長濱八仙洞的海蝕洞崖壁外觀，大洞口居中、四周是海岸林。這裡是長濱文化（2–3 萬年前）的遺址，也是文章開場講的地點；中、英文維基的八仙洞條目都用這張。",
+        "risk": "Commons 描述誤寫成「Hualien County」（八仙洞在台東長濱，靠近花蓮縣界）；同一攝影者的其他八仙洞照片多拍洞內佛像，這張是外觀，沒有佛像。"
+      },
+      {
+        "file": "月形石柱05.jpg",
+        "name": "beinan-moon-shaped-pillar-2019",
+        "credit": "姜明雄",
+        "license": "CC0",
+        "width": 6000,
+        "height": 4000,
+        "aspect": 1.5,
+        "year": "2019",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%88%E5%BD%A2%E7%9F%B3%E6%9F%B105.jpg",
+        "note": "卑南遺址公園的月形石柱，單一主體居中、背景是山與草地，畫面乾淨，是台灣史前文物最常見的代表圖像。",
+        "risk": "文章正文沒有寫卑南遺址（只在 16 族名單出現卑南族），選它是照「史前文物」方向；repo 已有 culture/beinan-stone-pillar.webp，是同一根石柱的另一張照片，兩處封面題材會重疊。"
+      },
+      {
+        "file": "Beinan Archaeological Site1a.jpg",
+        "name": "beinan-moon-pillar-torii-ryuzo-1896",
+        "credit": "鳥居龍藏",
+        "license": "Public domain",
+        "width": 800,
+        "height": 668,
+        "aspect": 1.2,
+        "year": "約 1896",
+        "page": "https://commons.wikimedia.org/wiki/File:Beinan_Archaeological_Site1a.jpg",
+        "note": "鳥居龍藏約 1896 年在卑南遺址拍的月形石柱，兩名當地人站在石柱旁，是這根石柱最早的照片。屬於當時的影像。",
+        "risk": "寬度剛好 800 px，當全頁最大的卡片會偏糊；年份是「約 1896」；同樣是文章沒寫到的卑南遺址。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/熱蘭遮城.md",
+    "candidates": [
+      {
+        "file": "Zeelandia from Dutch.jpg",
+        "name": "fort-zeelandia-vingboons-1635",
+        "credit": "Johannes Vingboons",
+        "license": "Public domain",
+        "width": 3532,
+        "height": 1966,
+        "aspect": 1.8,
+        "year": "約 1635",
+        "page": "https://commons.wikimedia.org/wiki/File:Zeelandia_from_Dutch.jpg",
+        "note": "Vingboons 約 1635 年的水彩鳥瞰：熱蘭遮城的稜堡與城下的商館、倉庫在畫面中央，前景是大員水道與船。文章「蓋在沙洲上的堡壘」講的就是這座城。",
+        "risk": "原稿紙上有繪圖方格線，放大看得到；同一幅畫另有 1000 px 的小檔（Bird's-Eye View of Fort Zeelandia and Warehouses, 1635.jpg），這張是高解析版。"
+      },
+      {
+        "file": "Atlas Blaeu-Van der Hem - Taioan.jpg",
+        "name": "taioan-zeelandia-blaeu-van-der-hem",
+        "credit": "Joan Blaeu（Atlas Blaeu–Van der Hem）",
+        "license": "Public domain",
+        "width": 1875,
+        "height": 1198,
+        "aspect": 1.57,
+        "year": "1644 年以後",
+        "page": "https://commons.wikimedia.org/wiki/File:Atlas_Blaeu-Van_der_Hem_-_Taioan.jpg",
+        "note": "Atlas Blaeu–Van der Hem 收的彩色鳥瞰圖〈TAIOAN〉：大員市鎮、熱蘭遮城與港內帆船，色彩飽滿，上方有圖題與圖例。",
+        "risk": "Commons 作者欄寫 Joan Blaeu（地圖集出版者），分類卻標為 Vingboons 的水彩，署名定稿前請再確認；城堡在畫面右側偏小，主體是市鎮與港口；年份只知「1644 年以後」，所以檔名不帶年份。"
+      },
+      {
+        "file": "Gezicht op Fort Zeelandia op Taiwan, 1632, RP-P-OB-75.470.jpg",
+        "name": "fort-zeelandia-etching-rechteren",
+        "credit": "佚名版畫家（Rijksmuseum 藏）",
+        "license": "CC0",
+        "width": 5644,
+        "height": 4500,
+        "aspect": 1.25,
+        "year": "1644–1646（描繪 1632 年景象）",
+        "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_Fort_Zeelandia_op_Taiwan,_1632,_RP-P-OB-75.470.jpg",
+        "note": "Rijksmuseum 藏的蝕刻版畫，畫的是 1632 年從水道望向熱蘭遮城，前景是荷蘭船隊，城堡在右上的沙丘上。",
+        "risk": "Commons 作者欄只寫「Rijksmuseum」（收藏單位），實際版畫家佚名；掃描含紙邊；城堡在右上角、占畫面比例小，裁成橫幅時主體是船。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/People/鄭成功.md",
+    "candidates": [
+      {
+        "file": "Surrender of Zeelandia.jpg",
+        "name": "zeelandia-surrender-koxinga-tent-1675",
+        "credit": "Jan van Baden",
+        "license": "Public domain",
+        "width": 1843,
+        "height": 1017,
+        "aspect": 1.81,
+        "year": "1675",
+        "page": "https://commons.wikimedia.org/wiki/File:Surrender_of_Zeelandia.jpg",
+        "note": "1675 年《被遺誤的福爾摩沙》（'t Verwaerloosde Formosa）的插圖：荷蘭使節到國姓爺的帳前，四周是鄭軍陣營。文章引用的正是揆一這本回憶錄，畫的也是 1662 年荷蘭人交城這一刻。",
+        "risk": "這是群像版畫，鄭成功本人坐在帳篷裡、在畫面中很小；Rijksmuseum 藏的同一版畫有 6666 px 的 CC0 掃描（Audiëntie bij een Chinese vorst, RP-P-1878-A-483.jpg），但含紙邊和手寫註記；Rijksmuseum 的標題只寫「謁見中國君主」，「投降圖」是通行說法。"
+      },
+      {
+        "file": "Tainan Taiwan Koxingas-Shrine-01.jpg",
+        "name": "koxinga-shrine-tainan-2015",
+        "credit": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 4.0",
+        "width": 5760,
+        "height": 3840,
+        "aspect": 1.5,
+        "year": "2015",
+        "page": "https://commons.wikimedia.org/wiki/File:Tainan_Taiwan_Koxingas-Shrine-01.jpg",
+        "note": "台南延平郡王祠正面，建築居中、對稱，畫面乾淨。文章「四個政權，四種鄭成功」寫到這座祠：清代官祀、日治改為開山神社、1963 年改建。",
+        "risk": "現存建築是 1963 年改建後的樣子，不是清代原貌。"
+      },
+      {
+        "file": "〈鄭成功畫像〉.jpg",
+        "name": "koxinga-portrait-national-taiwan-museum",
+        "credit": "丘崈（翻拍）",
+        "license": "CC0",
+        "width": 3072,
+        "height": 4080,
+        "aspect": 0.75,
+        "year": "17 世紀中葉（畫作）；2026 年翻拍",
+        "page": "https://commons.wikimedia.org/wiki/File:%E3%80%88%E9%84%AD%E6%88%90%E5%8A%9F%E7%95%AB%E5%83%8F%E3%80%89.jpg",
+        "note": "國立臺灣博物館藏的國寶〈鄭成功畫像〉，鄭成功穿綠袍正面端坐，是公認最接近本人的肖像。",
+        "risk": "比例 0.753，只比門檻高一點，實際是直幅；臉在畫面上方約五分之一處，橫幅置中裁切會把臉切掉，要用就得把裁切對齊上緣；這是展場翻拍，兩側看得到畫框。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/東寧王國.md",
+    "candidates": [
+      {
+        "file": "Exterior of Tainan Confucius Temple in November 2017.jpg",
+        "name": "tainan-confucius-temple-dacheng-hall-2017",
+        "credit": "Nick-D",
+        "license": "CC BY-SA 4.0",
+        "width": 4608,
+        "height": 3456,
+        "aspect": 1.33,
+        "year": "2017",
+        "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Tainan_Confucius_Temple_in_November_2017.jpg",
+        "note": "台南孔廟大成殿正面，主體居中、構圖對稱。文章「陳永華與三田」寫到陳永華在東寧時期主持興建這座台灣第一座孔廟（全臺首學）。",
+        "risk": "孔廟在清代以後多次重修，今天的建築不是東寧時期原貌；Commons 描述寫 1665 年建成、文章寫 1666 年。"
+      },
+      {
+        "file": "Confucius Temple Tainan - Quan Tai Shou Xue Gate 臺南孔廟全臺首學 (2026) - IMG 02.jpg",
+        "name": "tainan-confucius-temple-quantai-shouxue-plaque-2026",
+        "credit": "Chainwit.",
+        "license": "CC BY 4.0",
+        "width": 5712,
+        "height": 4284,
+        "aspect": 1.33,
+        "year": "2026",
+        "page": "https://commons.wikimedia.org/wiki/File:Confucius_Temple_Tainan_-_Quan_Tai_Shou_Xue_Gate_%E8%87%BA%E5%8D%97%E5%AD%94%E5%BB%9F%E5%85%A8%E8%87%BA%E9%A6%96%E5%AD%B8_(2026)_-_IMG_02.jpg",
+        "note": "台南孔廟入口「全臺首學」匾額特寫，紅牆、綠匾、金字，畫面以四個大字為主。",
+        "risk": "匾額年代我沒有查證，不能說是東寧原物；主體是文字，裁成小方圖時字可能被切。"
+      },
+      {
+        "file": "Tainan Taiwan Fort-Provintia-01.jpg",
+        "name": "chihkan-tower-tainan-2015",
+        "credit": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "width": 5032,
+        "height": 3355,
+        "aspect": 1.5,
+        "year": "2015",
+        "page": "https://commons.wikimedia.org/wiki/File:Tainan_Taiwan_Fort-Provintia-01.jpg",
+        "note": "台南赤崁樓（荷蘭普羅民遮城舊址）。文章寫鄭成功登陸後改赤崁為「東都明京」、設承天府，這裡是那段歷史的地點。",
+        "risk": "對得上的只有地點：今天看到的樓閣是清末以後重建，前排的贔屭碑是乾隆年間平定林爽文事件的紀念碑，跟東寧沒有直接關係。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/清治時期.md",
+    "candidates": [
+      {
+        "file": "Taiwan di li tu.jpg",
+        "name": "taiwan-dili-tu-kangxi-map-section",
+        "credit": "佚名（清康熙年間）",
+        "license": "Public domain",
+        "width": 1636,
+        "height": 995,
+        "aspect": 1.64,
+        "year": "康熙中期（1684 年以後）",
+        "page": "https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg",
+        "note": "清康熙年間彩繪〈臺灣地里圖〉的一段：上方是青綠山脈，下方是河流、村社與官署，色彩清楚。是清朝剛把台灣納入版圖時的官方視角，對應文章「施琅平台與初期治理」。",
+        "risk": "這只是長卷的一段；同一件作品另有美國國會圖書館的全幅掃描（Taiwan di li tu LOC gm71005037.jpg，23500 px），但整體昏暗，縮小後看不清，所以沒列；府城局部另有「台灣地里圖 section.jpg」（1326 px）可以替換。"
+      },
+      {
+        "file": "Takow harbour, Formosa by John Thomson Wellcome L0056431 (cropped).jpg",
+        "name": "takow-harbour-john-thomson-1871",
+        "credit": "John Thomson（Wellcome Collection）",
+        "license": "CC BY 4.0",
+        "width": 4275,
+        "height": 4335,
+        "aspect": 0.99,
+        "year": "1871",
+        "page": "https://commons.wikimedia.org/wiki/File:Takow_harbour,_Formosa_by_John_Thomson_Wellcome_L0056431_(cropped).jpg",
+        "note": "John Thomson 1871 年拍的打狗港（今高雄）：前景是坡地植物，中景是潟湖與港口。打狗是天津條約後開放的四個通商口岸之一，對應文章「晚清危機：沈葆楨改革與開港」。",
+        "risk": "Commons 作者欄是空的，作者是依檔案描述「Photograph by John Thomson, 1871」與 Wellcome 館藏資訊確定的；黑白、近正方形，畫面偏靜。"
+      },
+      {
+        "file": "臺北城北門.jpg",
+        "name": "taipei-north-gate-chengen-2018",
+        "credit": "Chenjn168",
+        "license": "CC BY-SA 4.0",
+        "width": 3968,
+        "height": 2976,
+        "aspect": 1.33,
+        "year": "2018",
+        "page": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8C%97%E5%9F%8E%E5%8C%97%E9%96%80.jpg",
+        "note": "臺北府城北門（承恩門）夜景，城門居中。文章寫沈葆楨奏設臺北府，這座 1884 年完工的城門是清末建設留存至今的遺構。",
+        "risk": "文章沒有直接寫北門；這是今天的夜景，前景坐著不少民眾。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/日治時期.md",
+    "candidates": [
+      {
+        "file": "Government-General Building in Taihoku.jpg",
+        "name": "government-general-building-taihoku",
+        "credit": "臺灣教育會（《臺灣寫真大觀》）",
+        "license": "Public domain",
+        "width": 3442,
+        "height": 2562,
+        "aspect": 1.34,
+        "year": "1930 年代初",
+        "page": "https://commons.wikimedia.org/wiki/File:Government-General_Building_in_Taihoku.jpg",
+        "note": "1930 年代初的臺灣總督府廳舍正面，塔樓居中、建築占滿畫面中段。文章「殖民統治體制」第一句就是總督府。",
+        "risk": "左上角有原書的手寫標題字；年份只知道是 1930 年代初，所以檔名不帶年份；repo 已有 covers/category-history-presidential-office-building.webp（今天的總統府），是同一棟建築。"
+      },
+      {
+        "file": "Prince Kitashirakawa passing in front of the Government-General of Taiwan's new office building.jpg",
+        "name": "government-general-building-procession-1916",
+        "credit": "臺灣教育會（《大正五年北白川宮臺灣行事寫真帖》）",
+        "license": "Public domain",
+        "width": 3323,
+        "height": 2478,
+        "aspect": 1.34,
+        "year": "1916",
+        "page": "https://commons.wikimedia.org/wiki/File:Prince_Kitashirakawa_passing_in_front_of_the_Government-General_of_Taiwan%27s_new_office_building.jpg",
+        "note": "北白川宮成久王訪台時，車隊經過興建中的總督府新廳舍：街上有馬車、騎兵、行人與電線桿，是有街景的當時影像。",
+        "risk": "Commons 日期欄寫 1917-11-02，但出處寫真帖是「大正五年」（1916），我判斷拍攝年是 1916、1917 可能是出版日期，請再確認；主題是皇族巡視（殖民儀典），而且總督府當時還沒完工（1919 年落成）。"
+      },
+      {
+        "file": "C. 1920 to 1929 Office of the Governor-General of Taiwan.jpg",
+        "name": "government-general-office-postcard",
+        "credit": "佚名（美國國會圖書館藏明信片）",
+        "license": "Public domain",
+        "width": 3251,
+        "height": 2141,
+        "aspect": 1.52,
+        "year": "1920 年代",
+        "page": "https://commons.wikimedia.org/wiki/File:C._1920_to_1929_Office_of_the_Governor-General_of_Taiwan.jpg",
+        "note": "1920 年代的總督府明信片，建築正面完整、解析度高。",
+        "risk": "作者佚名，只能確定收藏單位是美國國會圖書館（World Digital Library）；天空處印有明信片標題字；跟第一候選拍的是同一棟建築、角度相近，是備案。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/二二八事件.md",
+    "candidates": [
+      {
+        "file": "228 by Li Jun.jpg",
+        "name": "terrible-inspection-huang-rong-can-1947",
+        "credit": "黃榮燦（署名力軍）",
+        "license": "Public domain",
+        "width": 1920,
+        "height": 1400,
+        "aspect": 1.37,
+        "year": "約 1947",
+        "page": "https://commons.wikimedia.org/wiki/File:228_by_Li_Jun.jpg",
+        "note": "黃榮燦的木刻版畫〈恐怖的檢查〉：查緝員持槍、賣菸婦人倒地、群眾奔逃，刻的正是文章開場 2 月 27 日傍晚的那一幕。黑白對比強，主體在畫面中央。",
+        "risk": "Commons 標為 PD-Taiwan（作者 1952 年過世），但同時列在「Works copyrighted in the U.S.」分類：在美國可能仍受著作權保護，網站主機若在美國要斟酌；年份為約 1947。"
+      },
+      {
+        "file": "Taipei Peace Memorial Park Monument (75565427).jpeg",
+        "name": "taipei-228-memorial-monument-2014",
+        "credit": "Oliver Propst",
+        "license": "CC BY-SA 3.0",
+        "width": 2048,
+        "height": 1365,
+        "aspect": 1.5,
+        "year": "2014",
+        "page": "https://commons.wikimedia.org/wiki/File:Taipei_Peace_Memorial_Park_Monument_(75565427).jpeg",
+        "note": "台北二二八和平紀念公園的二二八紀念碑全景。文章寫 1995 年李登輝在紀念碑落成典禮上代表政府道歉。",
+        "risk": "紀念碑與立方體構件分在畫面左右兩側，前景有路燈和樹叢，主體不算集中；repo 已有 history/cross-party-228-memorial-park-2005.webp（公園空拍），題材相近但畫面不同。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/戒嚴時期.md",
+    "candidates": [
+      {
+        "file": "Martial law order taiwan may 1949.jpg",
+        "name": "martial-law-proclamation-1949",
+        "credit": "臺灣省政府、臺灣省警備總司令部",
+        "license": "Public domain",
+        "width": 925,
+        "height": 685,
+        "aspect": 1.35,
+        "year": "1949",
+        "page": "https://commons.wikimedia.org/wiki/File:Martial_law_order_taiwan_may_1949.jpg",
+        "note": "1949 年臺灣省政府與警備總司令部聯名的戒嚴佈告「戒字第一號」，署名陳誠。文章第一句講的就是這份戒嚴令，屬於當時的公文書影。",
+        "risk": "寬只有 925 px，當最大卡片會偏糊；整張都是文字，縮小後只看得出是一張公告；Commons 來源欄是「Unknown source」，授權依據是 PD-ROC-exempt（政府公文）。"
+      },
+      {
+        "file": "景美人權文化園區警備總司令部軍法處第一法庭內部.jpg",
+        "name": "jingmei-garrison-command-first-courtroom-2021",
+        "credit": "人人生來平等（Commons 使用者）",
+        "license": "CC BY-SA 4.0",
+        "width": 4032,
+        "height": 2268,
+        "aspect": 1.78,
+        "year": "2021",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E7%BE%8E%E4%BA%BA%E6%AC%8A%E6%96%87%E5%8C%96%E5%9C%92%E5%8D%80%E8%AD%A6%E5%82%99%E7%B8%BD%E5%8F%B8%E4%BB%A4%E9%83%A8%E8%BB%8D%E6%B3%95%E8%99%95%E7%AC%AC%E4%B8%80%E6%B3%95%E5%BA%AD%E5%85%A7%E9%83%A8.jpg",
+        "note": "白色恐怖景美紀念園區的警總軍法處第一法庭，從被告席的欄杆望向審判席。戒嚴時期平民由軍事法庭審判，文章寫警備總部掌管行政與司法。",
+        "risk": "文章正文沒有直接寫到景美；作者是 Commons 使用者名稱，署名照錄；repo 已有 history/nhrm-jingmei-park.webp（園區入口招牌），跟這張不重複。"
+      },
+      {
+        "file": "景美人權文化園區警備總司令部仁愛樓看守所外部.jpg",
+        "name": "jingmei-renai-building-detention-center-2021",
+        "credit": "人人生來平等（Commons 使用者）",
+        "license": "CC BY-SA 4.0",
+        "width": 4032,
+        "height": 2268,
+        "aspect": 1.78,
+        "year": "2021",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E7%BE%8E%E4%BA%BA%E6%AC%8A%E6%96%87%E5%8C%96%E5%9C%92%E5%8D%80%E8%AD%A6%E5%82%99%E7%B8%BD%E5%8F%B8%E4%BB%A4%E9%83%A8%E4%BB%81%E6%84%9B%E6%A8%93%E7%9C%8B%E5%AE%88%E6%89%80%E5%A4%96%E9%83%A8.jpg",
+        "note": "景美園區仁愛樓看守所的外觀，屋頂圍著鐵絲網，入口在畫面中央。",
+        "risk": "跟第二候選同一位作者、同一天拍攝；文章沒有直接寫景美看守所。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/台灣民主轉型.md",
+    "candidates": [
+      {
+        "file": "自由時代總編輯室.jpg",
+        "name": "freedom-era-weekly-editor-office-2026",
+        "credit": "Dy0ykidd",
+        "license": "CC BY 4.0",
+        "width": 3264,
+        "height": 2448,
+        "aspect": 1.33,
+        "year": "2026",
+        "page": "https://commons.wikimedia.org/wiki/File:%E8%87%AA%E7%94%B1%E6%99%82%E4%BB%A3%E7%B8%BD%E7%B7%A8%E8%BC%AF%E5%AE%A4.jpg",
+        "note": "鄭南榕紀念館保留的《自由時代週刊》總編輯室：燒焦的桌椅、牆面與天花板保持原狀。1989 年 4 月 7 日鄭南榕在這裡自焚，就是文章的開場。",
+        "risk": "畫面整體昏暗、焦黑雜亂，縮成小卡可能只剩一片暗色；題材沉重，當整章最大的卡片要確認調性合適。"
+      },
+      {
+        "file": "從二月政爭到三月學運 03.jpg",
+        "name": "wild-lily-student-sit-in-1990",
+        "credit": "台灣新生報",
+        "license": "OGDL-Taiwan-1.0",
+        "width": 828,
+        "height": 526,
+        "aspect": 1.57,
+        "year": "1990",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%BE%9E%E4%BA%8C%E6%9C%88%E6%94%BF%E7%88%AD%E5%88%B0%E4%B8%89%E6%9C%88%E5%AD%B8%E9%81%8B_03.jpg",
+        "note": "1990 年 3 月學運（野百合）期間，學生在中正紀念堂廣場舉布條、旗幟抗議，台灣新生報記者拍攝。對應文章「六千朵野百合 vs 天安門」，是當時的現場照片。",
+        "risk": "寬只有 828 px，當最大卡片會明顯偏糊；黑白新聞照，學生面孔清楚可辨（公開集會）；授權是 OGDL-Taiwan-1.0，需標示出處。"
+      },
+      {
+        "file": "Liberty Square and flying pigeons 20130216.jpg",
+        "name": "liberty-square-gate-pigeons-2013",
+        "credit": "Karl Baron",
+        "license": "CC BY 2.0",
+        "width": 3264,
+        "height": 2448,
+        "aspect": 1.33,
+        "year": "2013",
+        "page": "https://commons.wikimedia.org/wiki/File:Liberty_Square_and_flying_pigeons_20130216.jpg",
+        "note": "中正紀念堂「自由廣場」牌樓正面與飛鴿，題字清楚、構圖置中。野百合學運就在這片廣場靜坐。",
+        "risk": "這是今天的場景，不是事件現場；牌樓 2007 年改題「自由廣場」本身有政治爭議。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/Society/太陽花學運.md",
+    "candidates": [
+      {
+        "file": "Occupy Taiwan Legislature by VOA (1).jpg",
+        "name": "sunflower-occupied-legislative-chamber-2014",
+        "credit": "美國之音（Voice of America）",
+        "license": "Public domain",
+        "width": 3008,
+        "height": 2000,
+        "aspect": 1.5,
+        "year": "2014",
+        "page": "https://commons.wikimedia.org/wiki/File:Occupy_Taiwan_Legislature_by_VOA_(1).jpg",
+        "note": "2014 年 3 月 20 日凌晨，學生佔領中的立法院議場全景：主席台掛滿黃色布條，議場坐滿學生。repo 現有的兩張太陽花照片都在場外，這張是議場內部。",
+        "risk": "授權依據是美國政府作品（VOA）屬公有領域；人物多、畫面細碎，裁成小方圖時重點是主席台與國旗、國父遺像。"
+      },
+      {
+        "file": "Sunflower student movement in Taiwan (3).jpg",
+        "name": "sunflower-chamber-exit-day-2014",
+        "credit": "Artemas Liu",
+        "license": "CC BY 2.0",
+        "width": 3600,
+        "height": 2400,
+        "aspect": 1.5,
+        "year": "2014",
+        "page": "https://commons.wikimedia.org/wiki/File:Sunflower_student_movement_in_Taiwan_(3).jpg",
+        "note": "4 月 10 日退場當天的議場主席台：國父遺像下掛著寫有佔領時數的布條，學生在台上整理，四周是攝影記者。對應文章「清明節的握手」之後的退場。",
+        "risk": "Commons 描述只有英文泛稱（Students' mass protest … to end occupation），日期依 EXIF 為 2014-04-10；學生面孔可辨（公開事件）。"
+      },
+      {
+        "file": "Occupy Taiwan Legislature by VOA (6).jpg",
+        "name": "sunflower-chamber-panorama-2014",
+        "credit": "美國之音（Voice of America）",
+        "license": "Public domain",
+        "width": 3008,
+        "height": 2000,
+        "aspect": 1.5,
+        "year": "2014",
+        "page": "https://commons.wikimedia.org/wiki/File:Occupy_Taiwan_Legislature_by_VOA_(6).jpg",
+        "note": "3 月 21 日的立法院議事大堂全景，主席台上擺著向日葵與布條，前景是物資與學生。",
+        "risk": "前景堆滿水瓶、物資，比第一候選雜；跟第一候選是同一場景。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/Society/台灣同婚與性別平權.md",
+    "candidates": [
+      {
+        "file": "台灣同婚法案.jpg",
+        "name": "same-sex-marriage-bill-rainbow-flag-2019",
+        "credit": "葉又嘉",
+        "license": "CC BY-SA 4.0",
+        "width": 1263,
+        "height": 791,
+        "aspect": 1.6,
+        "year": "2019",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%90%8C%E5%A9%9A%E6%B3%95%E6%A1%88.jpg",
+        "note": "2019 年 5 月 17 日法案通過當天，支持者高舉一面寫著手寫標語的彩虹旗慶祝。主體是彩虹旗，占滿畫面中央。對應文章「2019年5月17日：歷史性的66票」。",
+        "risk": "檔案描述只寫「台灣同性婚姻法案通過」，沒寫拍攝地點，不能確定是在立法院外；寬 1263 px，偏小。"
+      },
+      {
+        "file": "2017 Light Up Taiwan activity P1260153.jpg",
+        "name": "chi-chia-wei-light-up-taiwan-2017",
+        "credit": "KOKUYO",
+        "license": "CC BY-SA 4.0",
+        "width": 5184,
+        "height": 3888,
+        "aspect": 1.33,
+        "year": "2017",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_Light_Up_Taiwan_activity_P1260153.jpg",
+        "note": "2017 年 5 月 24 日釋字第 748 號公布當晚的「點亮台灣亞洲燈塔」活動，畫面中央的白髮長者在人群與相機間高舉燈光，一旁是彩虹旗。這張檔案的 Commons 分類標有祁家威，對應文章主角與「釋字748」段落。",
+        "risk": "metadata 只有日期和活動名稱，沒寫地點；畫面中誰是祁家威是依 Commons 分類推斷，請人眼確認；在世人物，是公開活動場合。"
+      },
+      {
+        "file": "Crowd at the opening performance of Taiwan Pride 2019.jpg",
+        "name": "taiwan-pride-opening-crowd-2019",
+        "credit": "Lei Kuang",
+        "license": "CC BY-SA 4.0",
+        "width": 4032,
+        "height": 3024,
+        "aspect": 1.33,
+        "year": "2019",
+        "page": "https://commons.wikimedia.org/wiki/File:Crowd_at_the_opening_performance_of_Taiwan_Pride_2019.jpg",
+        "note": "2019 台灣同志遊行開場的人潮，從台北市政府拍出去，有彩虹氣球拱門與旗幟。同婚合法後的第一次遊行，對應文章「台北同志大遊行」。",
+        "risk": "遊行在 10 月，不是 5 月立法現場；畫面是遠景人群，沒有單一主體。"
+      }
+    ],
+    "none_reason": ""
+  }
+]

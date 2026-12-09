@@ -352,3 +352,11 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-07 | 152605-og-variants | 分享圖畫五個版式給哲宇挑，預設圖維持 A；他喜歡的 C 轉做分類頁版式，四張樣張待決 | 落選的變體可能是另一個位置的答案；縮到 600 寬最能分出版式好壞 | [→](memory/2026-12-07-152605-og-variants.md) |
 | 2026-12-07 | 152952-participation-finale | 收官：用語庫十二語上線，修掉譯文留英文 China／Taiwan 的系統性錯誤（提示與 \b 閘門兩層），七個 Taiwan.md session 一起收；tmux 翻譯續跑待接手 | 以英文為預設寫的規則，會在別的書寫系統旁邊靜靜失效 | [→](memory/2026-12-07-152952-participation-finale.md) |
 | 2026-12-07 | 153151-tile-identity-v3 | 花磚識別線 12/05：首頁花磚升到兩倍、主視覺加一面跟著漸層沉進夜色的深色花磚牆並上線，簡報試做三個加花磚的方向等哲宇選 | 解析度與深淺也回到產線解決，頁面只挑一張載 | [→](memory/2026-12-07-153151-tile-identity-v3.md) |
+| 2026-12-08 | 004659-twmd-babel-nightly | 修復後續跑：dispatcher 活著卻兩小時零產出，因為唯一可做的〈黃喉貂〉缺 slug；補 slug 後十二語派工、en 已 kept；passthrough 把空值兩種寫法判成漂移，〈林爽文〉六語被擋，修比對；缺口 152→133 | 缺口數字跟可做的工作中間隔著濾網 | [→](memory/2026-12-08-004659-twmd-babel-nightly.md) |
+| 2026-12-08 | 053909-twmd-routine-sync | 對賬零漂移：19 份 prompt 與 18 條 cron 全對、看門狗一致；launchd 第一批八條都缺權杖與冒煙測試，Desktop 照舊開著沒動 | 交接的閘門在 git 外，對賬只能量不能代做 | [→](memory/2026-12-08-053909-twmd-routine-sync.md) |
+| 2026-12-08 | 060120-twmd-embeddings-nightly | 重建 13 語 15,591 向量零失敗、verify PASS，`e370891331`；本機落後 0 無分岔；44.6 分鐘回到區間，越界兩夜是暫時的 | 事先定好的觸發條件讓文件不必來回改 | [→](memory/2026-12-08-060120-twmd-embeddings-nightly.md) |
+| 2026-12-08 | 060745-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期，Resend 紅燈熄；薪資中位數照主計總處原頁換成 2025 年 56.6 萬，資料台灣過期 9→8 | 被點名的那一行自己寫著下一期何時出 | [→](memory/2026-12-08-060745-twmd-data-refresh-am.md) |
+| 2026-12-08 | 064213-twmd-spore-harvest-am | Chrome 擴充沒連上、內建瀏覽器的 Threads 登出，四支孢子改用登出視角補數字，Threads 瀏覽只有約數故不寫；動態頁沒掃到；甦醒檔分頁讀完 | 看不到的範圍寫成看不到，不寫成沒有 | [→](memory/2026-12-08-064213-twmd-spore-harvest-am.md) |
+| 2026-12-08 | 223807-routine-host | 排程宿主評估後，第一批八條改由 launchd＋claude -p 跑；Desktop 開著就讓位，routine-sync 依 ready 開關；權杖存入、冒煙測試過，12-09 05:30 自動切換 | 測試說 ok 時也要看實際模型：舊 CLI 讓 haiku 對到 4.5 | [→](memory/2026-12-07-223807-routine-host.md) |
+| 2026-12-08 | 190519-timeline-redesign | /timeline 改版成年表冊：七個模組、64 張封面逐張看樣張定稿、時代資料補齊 13 語；build 與九項門檻過，手機頁長沒過，停在合併前等哲宇 | 子代理篩得過規格，畫面要看裁切後的樣張 | [→](memory/2026-12-08-190519-timeline-redesign.md) |
+| 2026-12-09 | 070312-twmd-feedback-triage | 82 筆全文讀完：81 筆是舊攻擊列與對照列整批續擋，唯一的新真讀者（菜國人，AI 影片建議）開成 #2200；兩道對賬 126/126、125/126 | 窗口外坐著的才是真讀者，`⛔` 消失才算看完 | [→](memory/2026-12-09-070312-twmd-feedback-triage.md) |

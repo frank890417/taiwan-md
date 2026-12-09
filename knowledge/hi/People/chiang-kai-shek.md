@@ -11,8 +11,12 @@ lastHumanReview: false
 featured: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/people/chiang-kai-shek-official-portrait.webp'
+imageCredit: '佚名 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg'
 translatedFrom: 'People/蔣中正.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:ad64f216ed170575'
 sourceBodyHash: 'sha256:447dc5d1bea38591'
 translatedAt: '2026-07-25T18:48:02+08:00'

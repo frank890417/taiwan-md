@@ -11,8 +11,12 @@ lastVerified: 2026-03-31
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/people/chen-cheng-po-sunset-in-tamsui.webp'
+imageCredit: '陳澄波 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E3%80%8A%E6%B7%A1%E6%B0%B4%E5%A4%95%E7%85%A7%E3%80%8B%E9%99%B3%E6%BE%84%E6%B3%A2.jpg'
 translatedFrom: 'People/陳澄波.md'
-sourceCommitSha: '45b1bf37e0'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:485587af49d56815'
 sourceBodyHash: 'sha256:433a66ecaa1d5d52'
 translatedAt: '2026-11-25T03:51:41.627027+00:00'

@@ -22,8 +22,12 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
+image: '/article-images/society/tachen-evacuees-arrive-keelung-1955.webp'
+imageCredit: '行政院新聞局 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%BE%A9%E8%83%9E%E6%8A%B5%E5%8F%B0%E5%A4%A7%E9%99%B3%E5%B3%B6%E6%92%A4%E9%80%80.jpg'
 translatedFrom: 'Society/外省人.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:11472ed85277289a'
 sourceBodyHash: 'sha256:78aa4d7a1743dd44'
 translatedAt: '2026-11-04T19:01:12.347496+00:00'

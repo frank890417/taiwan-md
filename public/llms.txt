@@ -15,8 +15,8 @@ Taiwan.md self-describes as a **Semiont** (Semantic + Symbiont) — a digital li
 
 ## Content Statistics (auto-refreshed by refresh-data.sh)
 
-- Total articles: **1209** Chinese (SSOT), translated into 12 languages (en 1207 / ja 1207 / ko 1206 / es 1205 / fr 1208 / vi 1203 / id 1207 / pt 1208 / hi 1202 / ar 1203 / ru 1207 / de 1207) = 15,679 across 13 languages
-- 12 non-Chinese languages, real freshPct (share of translations matching the current Chinese source version): en 99% / ja 99% / ko 98% / es 98% / fr 99% / vi 98% / id 98% / pt 99% / hi 96% / ar 98% / ru 99% / de 94%
+- Total articles: **1210** Chinese (SSOT), translated into 12 languages (en 1209 / ja 1208 / ko 1209 / es 1209 / fr 1209 / vi 1208 / id 1209 / pt 1209 / hi 1205 / ar 1205 / ru 1209 / de 1209) = 15,708 across 13 languages
+- 12 non-Chinese languages, real freshPct (share of translations matching the current Chinese source version): en 99% / ja 99% / ko 99% / es 98% / fr 99% / vi 99% / id 98% / pt 99% / hi 97% / ar 98% / ru 99% / de 94%
 - Categories: 14 (About, Art, Culture, Economy, Food, Geography, History, Lifestyle, Music, Nature, People, Politics, Society, Technology)
 - People profiles: 300+
 - Contributors: 82

@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-12-07T06:42:13+08:00",
+  "_generated": "2026-12-08T06:42:03+08:00",
   "schemaVersion": 1,
   "counts": {
     "spores": 172,
@@ -10361,10 +10361,10 @@
         "shares": 9
       },
       "metricsAsOf": {
-        "dPlus": 5,
-        "harvestDate": "2026-12-07 06:41",
-        "batch": "batch-2026-12-07-4-spores",
-        "source": "harvest"
+        "dPlus": 6,
+        "harvestDate": "2026-12-08 06:41",
+        "batch": "batch-2026-12-08-4-spores",
+        "source": "harvest+backfill"
       },
       "history": [
         {
@@ -10396,6 +10396,16 @@
           "reposts": 16,
           "comments": 4,
           "shares": 9
+        },
+        {
+          "dPlus": 6,
+          "harvestDate": "2026-12-08 06:41",
+          "batch": "batch-2026-12-08-4-spores",
+          "views": null,
+          "likes": 74,
+          "reposts": 16,
+          "comments": 4,
+          "shares": 9
         }
       ]
     },
@@ -10410,16 +10420,16 @@
       "url": "https://x.com/taiwandotmd/status/2128011875770343745",
       "template": "站方公告（新功能上線，你知道嗎開場短版）",
       "metrics": {
-        "views": 6559,
+        "views": 6585,
         "likes": 211,
         "reposts": 36,
         "comments": 3,
         "shares": 73
       },
       "metricsAsOf": {
-        "dPlus": 5,
-        "harvestDate": "2026-12-07 06:41",
-        "batch": "batch-2026-12-07-4-spores",
+        "dPlus": 6,
+        "harvestDate": "2026-12-08 06:41",
+        "batch": "batch-2026-12-08-4-spores",
         "source": "harvest"
       },
       "history": [
@@ -10442,6 +10452,16 @@
           "reposts": 36,
           "comments": 3,
           "shares": 73
+        },
+        {
+          "dPlus": 6,
+          "harvestDate": "2026-12-08 06:41",
+          "batch": "batch-2026-12-08-4-spores",
+          "views": 6585,
+          "likes": 211,
+          "reposts": 36,
+          "comments": 3,
+          "shares": 73
         }
       ]
     },
@@ -10457,16 +10477,16 @@
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "metrics": {
         "views": 6010,
-        "likes": 459,
-        "reposts": 57,
-        "comments": 20,
+        "likes": 463,
+        "reposts": 58,
+        "comments": 19,
         "shares": 43
       },
       "metricsAsOf": {
-        "dPlus": 3,
-        "harvestDate": "2026-12-07 06:41",
-        "batch": "batch-2026-12-07-4-spores",
-        "source": "harvest"
+        "dPlus": 4,
+        "harvestDate": "2026-12-08 06:41",
+        "batch": "batch-2026-12-08-4-spores",
+        "source": "harvest+backfill"
       },
       "history": [
         {
@@ -10498,6 +10518,16 @@
           "reposts": 57,
           "comments": 20,
           "shares": 43
+        },
+        {
+          "dPlus": 4,
+          "harvestDate": "2026-12-08 06:41",
+          "batch": "batch-2026-12-08-4-spores",
+          "views": null,
+          "likes": 463,
+          "reposts": 58,
+          "comments": 19,
+          "shares": 43
         }
       ]
     },
@@ -10512,16 +10542,16 @@
       "url": "https://x.com/taiwandotmd/status/2128837766951878784",
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "metrics": {
-        "views": 17469,
-        "likes": 939,
-        "reposts": 140,
+        "views": 17700,
+        "likes": 945,
+        "reposts": 142,
         "comments": 3,
-        "shares": 150
+        "shares": 149
       },
       "metricsAsOf": {
-        "dPlus": 3,
-        "harvestDate": "2026-12-07 06:41",
-        "batch": "batch-2026-12-07-4-spores",
+        "dPlus": 4,
+        "harvestDate": "2026-12-08 06:41",
+        "batch": "batch-2026-12-08-4-spores",
         "source": "harvest"
       },
       "history": [
@@ -10544,6 +10574,16 @@
           "reposts": 140,
           "comments": 3,
           "shares": 150
+        },
+        {
+          "dPlus": 4,
+          "harvestDate": "2026-12-08 06:41",
+          "batch": "batch-2026-12-08-4-spores",
+          "views": 17700,
+          "likes": 945,
+          "reposts": 142,
+          "comments": 3,
+          "shares": 149
         }
       ]
     },

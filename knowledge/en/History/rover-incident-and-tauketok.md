@@ -18,8 +18,12 @@ lastVerified: 2026-04-27
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/history/rover-case-south-formosa-map-legendre-1869.webp'
+imageCredit: 'Charles W. Le Gendre / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Notes_of_travel_in_Formosa_1869.jpg'
 translatedFrom: 'History/羅發號事件與卓杞篤.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:4e90be2fbc74d7ed'
 sourceBodyHash: 'sha256:38c21c047f01bdbf'
 translatedAt: '2026-05-01T01:46:13+08:00'

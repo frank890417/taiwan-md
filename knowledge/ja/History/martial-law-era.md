@@ -9,8 +9,12 @@ author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-05-16
 lastHumanReview: true
+image: '/article-images/history/martial-law-proclamation-1949.webp'
+imageCredit: '臺灣省政府、臺灣省警備總司令部 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Martial_law_order_taiwan_may_1949.jpg'
 translatedFrom: 'History/戒嚴時期.md'
-sourceCommitSha: '217edf31a'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:e8a5eefcc576a838'
 sourceBodyHash: 'sha256:028c0bee94ad5d00'
 translatedAt: '2026-08-06T07:38:32+08:00'

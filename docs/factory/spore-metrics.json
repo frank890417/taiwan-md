@@ -7973,6 +7973,18 @@
       "source": "chrome-mcp"
     },
     {
+      "spore": 177,
+      "dPlus": 6,
+      "at": "2026-12-08 06:41",
+      "batch": "batch-2026-12-08-4-spores",
+      "views": null,
+      "likes": 74,
+      "reposts": 16,
+      "comments": 4,
+      "shares": 9,
+      "source": "harvest"
+    },
+    {
       "spore": 178,
       "dPlus": 4,
       "at": "2026-12-06 06:40",
@@ -7995,6 +8007,18 @@
       "comments": 3,
       "shares": 73,
       "source": "chrome-mcp"
+    },
+    {
+      "spore": 178,
+      "dPlus": 6,
+      "at": "2026-12-08 06:41",
+      "batch": "batch-2026-12-08-4-spores",
+      "views": 6585,
+      "likes": 211,
+      "reposts": 36,
+      "comments": 3,
+      "shares": 73,
+      "source": "harvest"
     },
     {
       "spore": 179,
@@ -8033,6 +8057,18 @@
       "source": "chrome-mcp"
     },
     {
+      "spore": 179,
+      "dPlus": 4,
+      "at": "2026-12-08 06:41",
+      "batch": "batch-2026-12-08-4-spores",
+      "views": null,
+      "likes": 463,
+      "reposts": 58,
+      "comments": 19,
+      "shares": 43,
+      "source": "harvest"
+    },
+    {
       "spore": 180,
       "dPlus": 2,
       "at": "2026-12-06 06:40",
@@ -8055,6 +8091,18 @@
       "comments": 3,
       "shares": 150,
       "source": "chrome-mcp"
+    },
+    {
+      "spore": 180,
+      "dPlus": 4,
+      "at": "2026-12-08 06:41",
+      "batch": "batch-2026-12-08-4-spores",
+      "views": 17700,
+      "likes": 945,
+      "reposts": 142,
+      "comments": 3,
+      "shares": 149,
+      "source": "harvest"
     }
   ]
 }

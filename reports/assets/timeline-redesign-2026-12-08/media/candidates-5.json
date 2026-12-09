@@ -1,0 +1,471 @@
+[
+  {
+    "article": "knowledge/History/乙未之役.md",
+    "candidates": [
+      {
+        "file": "Flag of the Republic of Formosa in National Taiwan Museum 20180123.jpg",
+        "name": "yellow-tiger-flag-national-taiwan-museum-2018",
+        "credit": "林高志",
+        "license": "CC BY-SA 4.0",
+        "width": 2780,
+        "height": 1996,
+        "aspect": 1.393,
+        "year": "2018",
+        "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_Formosa_in_National_Taiwan_Museum_20180123.jpg",
+        "note": "國立臺灣博物館展出的臺灣民主國藍地黃虎旗。文章 30 秒概覽與末節〈一面旗，一個問題〉都以這面旗收束，是民主國最具代表性的實物；旗面填滿畫面，裁方形也完整。",
+        "risk": "Commons 描述只寫「in the National Taiwan Museum」，未說是否原件；同館另兩張 Commons 照片（2011、2019）標為 Replica，且 Commons 上臺博館提供的〈藍地黃虎旗.jpg〉描述為高橋雲亭依振天府原件所製。文案不要稱「原件」，展品身分待確認。"
+      },
+      {
+        "file": "劉永福為臺灣民主國成曉諭臺灣人民告示.JPG",
+        "name": "liu-yongfu-republic-of-formosa-proclamation-1895",
+        "credit": "Pbdragonwang",
+        "license": "CC0",
+        "width": 1651,
+        "height": 1626,
+        "aspect": 1.015,
+        "year": "1895",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%8A%89%E6%B0%B8%E7%A6%8F%E7%82%BA%E8%87%BA%E7%81%A3%E6%B0%91%E4%B8%BB%E5%9C%8B%E6%88%90%E6%9B%89%E8%AB%AD%E8%87%BA%E7%81%A3%E4%BA%BA%E6%B0%91%E5%91%8A%E7%A4%BA.JPG",
+        "note": "劉永福為臺灣民主國成立曉諭臺灣人民的告示（1895），2015 年攝於國立臺灣歷史博物館（CC0）。民主國一方的當時文書，對應文章〈民主國〉與〈劉永福的最後〉兩節。",
+        "risk": "館藏文書翻拍，畫面以直書文字為主，48 px 下只剩紙張與紅印的質感。"
+      },
+      {
+        "file": "The landing of Japanese troops at Fangliao.jpg",
+        "name": "japanese-troops-landing-fangliao-1895",
+        "credit": "小川一真（Ogawa Kazumasa）",
+        "license": "Public domain",
+        "width": 1685,
+        "height": 1100,
+        "aspect": 1.532,
+        "year": "1895",
+        "page": "https://commons.wikimedia.org/wiki/File:The_landing_of_Japanese_troops_at_Fangliao.jpg",
+        "note": "1895 年日軍在枋寮登陸的現場照片，出自《征臺軍凱旋紀念帖》，是乙未戰爭的當時影像。",
+        "risk": "出自日軍凱旋紀念帖，是征服者視角；主體（海灘與遠方船隻）小、對比低，小縮圖辨識度弱。建議排在前兩張之後。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/日治時期臺灣社會運動.md",
+    "candidates": [
+      {
+        "file": "治警事件出獄紀念照.jpg",
+        "name": "police-law-incident-release-photo-1924",
+        "credit": "賴和紀念館（典藏）",
+        "license": "Public domain",
+        "width": 2532,
+        "height": 1980,
+        "aspect": 1.279,
+        "year": "1924",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%85%A7.jpg",
+        "note": "治警事件出獄紀念照（Commons 描述：賴和與同志在治安警察法違反事件後出獄的紀念照）。文章以 1923 年 12 月 16 日的全島大檢舉開場，這是那場事件的當時影像。",
+        "risk": "Commons 作者欄為整批上傳共用的「吳慶堂；旭周寫真館；unknown」，實際攝影者不確定，credit 以典藏的賴和紀念館為準；年份為 circa 1924。照片裱在帶題字的紙板上，合照本身約占畫面中央六成，裁切需留意。照片中有哪些人 Commons 未列，不要在文案寫特定人物在其中。candidates-2.json 的〈賴和〉也提了同一張（lai-ho-public-order-police-law-incident-release），定稿時只給一篇用。"
+      },
+      {
+        "file": "治警事件入獄正義章與出獄紀念章.jpg",
+        "name": "police-law-incident-badges-2019",
+        "credit": "寺人孟子",
+        "license": "CC BY-SA 4.0",
+        "width": 4592,
+        "height": 3448,
+        "aspect": 1.332,
+        "year": "2019",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%85%A5%E7%8D%84%E6%AD%A3%E7%BE%A9%E7%AB%A0%E8%88%87%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%AB%A0.jpg",
+        "note": "治警事件的「入獄正義章」與「出獄紀念章」實物（臺大醫學人文博物館展出）。直接對應文章開場的治警事件，物件居中、輪廓清楚。",
+        "risk": "畫面下方有展示說明牌文字，方形或橫幅裁切時需避開。"
+      },
+      {
+        "file": "Memorial steles and Chiang Wei-shui statue, Chiang Wei-shui Memorial Park 20130214.jpg",
+        "name": "chiang-wei-shui-park-memorial-steles-2013",
+        "credit": "lienyuan lee",
+        "license": "CC BY 3.0",
+        "width": 6000,
+        "height": 4000,
+        "aspect": 1.5,
+        "year": "2013",
+        "page": "https://commons.wikimedia.org/wiki/File:Memorial_steles_and_Chiang_Wei-shui_statue,_Chiang_Wei-shui_Memorial_Park_20130214.jpg",
+        "note": "蔣渭水紀念公園內的臺灣民眾黨黨員紀念碑、臺灣文化協會會員紀念碑與蔣渭水銅像。紀念的正是文章所寫的文協與這場運動的參與者。",
+        "risk": "今日紀念地，非當時影像；銅像在畫面右側，非居中。碑名「臺灣民眾黨」與現今政黨同名，封面放大後碑文若讀得到，可能被誤讀成現今政黨的宣傳，請定稿的人判斷。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/Art/日治時期文學.md",
+    "candidates": [
+      {
+        "file": "Lōa Hô 06.jpg",
+        "name": "lai-he-with-friends-chen-xugu-residence",
+        "credit": "賴和紀念館（典藏）",
+        "license": "Public domain",
+        "width": 1658,
+        "height": 1208,
+        "aspect": 1.373,
+        "year": "",
+        "page": "https://commons.wikimedia.org/wiki/File:L%C5%8Da_H%C3%B4_06.jpg",
+        "note": "賴和與友人攝於陳虛谷宅（賴和紀念館藏）。文章以專節稱賴和為「台灣新文學之父」，這是他本人的橫幅合照。",
+        "risk": "拍攝年份只知 1945 年以前，檔名因此不帶年份；合照中哪一位是賴和 Commons 未標，需人工確認。作者欄同為整批共用的「吳慶堂；旭周寫真館；unknown」，credit 以賴和紀念館為準。"
+      },
+      {
+        "file": "楊逵文學紀念館.jpg",
+        "name": "yang-kui-literature-memorial-museum-2011",
+        "credit": "Pbdragonwang",
+        "license": "CC BY-SA 4.0",
+        "width": 1558,
+        "height": 1075,
+        "aspect": 1.449,
+        "year": "2011",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%A5%8A%E9%80%B5%E6%96%87%E5%AD%B8%E7%B4%80%E5%BF%B5%E9%A4%A8.jpg",
+        "note": "臺南新化的楊逵文學紀念館正面。文章〈左翼文學的興起〉以楊逵為首位代表作家，建築居中、館名清楚。",
+        "risk": "今日紀念館，只代表文章中的一位作家，不是整個日治文學。"
+      },
+      {
+        "file": "新芳春茶行內展示的臺灣民報.jpg",
+        "name": "taiwan-minpao-display-sin-hong-choon-2017",
+        "credit": "寺人孟子",
+        "license": "CC BY-SA 4.0",
+        "width": 5520,
+        "height": 4144,
+        "aspect": 1.332,
+        "year": "2017",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A5%E8%8C%B6%E8%A1%8C%E5%85%A7%E5%B1%95%E7%A4%BA%E7%9A%84%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1.jpg",
+        "note": "新芳春茶行展示的《臺灣民報》。文章有專節〈《台灣民報》：新文學的搖籃〉，張我軍的〈致台灣青年的一封信〉即刊於此報。",
+        "risk": "畫面偏暗，報紙在展櫃裡，小縮圖辨識度弱。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/國民政府遷台與戰後重建.md",
+    "candidates": [
+      {
+        "file": "Martial law order taiwan may 1949.jpg",
+        "name": "martial-law-proclamation-1949",
+        "credit": "臺灣省政府、臺灣省警備總司令部",
+        "license": "Public domain",
+        "width": 925,
+        "height": 685,
+        "aspect": 1.35,
+        "year": "1949",
+        "page": "https://commons.wikimedia.org/wiki/File:Martial_law_order_taiwan_may_1949.jpg",
+        "note": "1949 年 5 月 20 日臺灣省政府與臺灣省警備總司令部發布的戒嚴布告。文章〈戒嚴令與白色恐怖〉一節的當時文書。",
+        "risk": "不是遷台本身的畫面（1949 登船／撤退照在 Commons 只有 480、600 px 寬，過不了門檻）。Commons 標「Unknown source」（未載出處），授權依 PD-ROC-exempt（政府公文）；寬 925 px，略高於下限。以文字為主，48 px 下只剩版面。同一張也可能被〈台灣白色恐怖〉或戒嚴相關文章用到，定稿時避免重複。"
+      },
+      {
+        "file": "Land for tilling 20210313.jpg",
+        "name": "land-reform-acts-display-2021",
+        "credit": "Solomon203",
+        "license": "CC BY-SA 4.0",
+        "width": 2400,
+        "height": 1350,
+        "aspect": 1.778,
+        "year": "2021",
+        "page": "https://commons.wikimedia.org/wiki/File:Land_for_tilling_20210313.jpg",
+        "note": "國父紀念館展出的《耕地三七五減租條例》《實施耕者有其田條例》合訂本複製件。對應文章開場的三七五減租引言與〈土地改革的三階段〉。",
+        "risk": "展櫃照片，左側有說明牌，書影本身偏小；展區名稱「民生主義的實現」帶官方敘事色彩，但畫面只有法規書影。整體偏弱。"
+      },
+      {
+        "file": "Chen Cheng meets and talks with Yen Chia-kan.jpg",
+        "name": "chen-cheng-yen-chia-kan-photo-display-2025",
+        "credit": "阿道",
+        "license": "CC BY-SA 4.0",
+        "width": 2703,
+        "height": 2285,
+        "aspect": 1.183,
+        "year": "2025",
+        "page": "https://commons.wikimedia.org/wiki/File:Chen_Cheng_meets_and_talks_with_Yen_Chia-kan.jpg",
+        "note": "國史館總統副總統文物館陳列的陳誠與嚴家淦合影複製品。嚴家淦是文章開場人物，陳誠是文章裡發布戒嚴令的人。",
+        "risk": "這是翻拍展品，原照片的攝影者與著作權狀態 Commons 未載，上傳者只就自己的翻拍授權 CC BY-SA；畫面下緣有展示說明文字。排最後。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/台灣白色恐怖.md",
+    "candidates": [
+      {
+        "file": "Archived document judgement white terror Taiwan 1953.jpg",
+        "name": "white-terror-judgment-document-1953",
+        "credit": "中華民國政府",
+        "license": "Public domain",
+        "width": 1377,
+        "height": 694,
+        "aspect": 1.984,
+        "year": "1953",
+        "page": "https://commons.wikimedia.org/wiki/File:Archived_document_judgement_white_terror_Taiwan_1953.jpg",
+        "note": "1953 年 3 月 24 日黃溫恭一案的判決執行文書。當時的國家公文，呈現的是審判與執行的程序本身，畫面莊重、不聳動。",
+        "risk": "文件屬特定受難者（黃溫恭）的案卷，用作全文封面是否妥當請人判斷；Commons 來源為「台灣回憶探險團」，授權依 PD-ROC-exempt。全文字畫面在 48 px 下只剩紙張與印章的質感。"
+      },
+      {
+        "file": "馬場町刑場151357.jpg",
+        "name": "machangding-memorial-mound-2020",
+        "credit": "林高志",
+        "license": "CC BY-SA 4.0",
+        "width": 4225,
+        "height": 2227,
+        "aspect": 1.897,
+        "year": "2020",
+        "page": "https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E5%A0%B4%E7%94%BA%E5%88%91%E5%A0%B4151357.jpg",
+        "note": "馬場町紀念公園的紀念丘。Commons 描述：1950 年代初期為槍決政治犯的刑場，約 1954 年停用，2000 年改建為紀念公園。文章開場即在馬場町，標籤也列馬場町。",
+        "risk": "請核對：文章開場寫陳智雄 1963 年在「台北馬場町」受刑，但本檔描述說馬場町約 1954 年停用；Commons〈安坑刑場.jpg〉（文化部國家文化記憶庫來源）的描述把陳智雄列在安坑刑場的受難者中，同時也說缺乏進一步佐證。若文章開場地點需改，封面也要跟著改。"
+      },
+      {
+        "file": "Taipei Taiwan Memorial-to-the-Victims-of-the-White-Terror-01.jpg",
+        "name": "white-terror-victims-memorial-taipei-2014",
+        "credit": "Uwe Aranas（CEphoto）",
+        "license": "CC BY-SA 3.0",
+        "width": 5760,
+        "height": 3840,
+        "aspect": 1.5,
+        "year": "2014",
+        "page": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Memorial-to-the-Victims-of-the-White-Terror-01.jpg",
+        "note": "臺北凱達格蘭大道與懷寧街口的白色恐怖政治受難者紀念碑（介壽公園西北角）。不是綠島，角度與站上〈綠島監獄〉的封面不同。",
+        "risk": "紀念碑牆面低矮，畫面大半是樹，48 px 下主體不夠突出。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/台灣眷村歷史.md",
+    "candidates": [
+      {
+        "file": "桃園縣龜山鄉憲光二村.JPG",
+        "name": "xianguang-second-village-guishan-2008",
+        "credit": "Ignooor",
+        "license": "Public domain",
+        "width": 2592,
+        "height": 1944,
+        "aspect": 1.333,
+        "year": "2008",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%A1%83%E5%9C%92%E7%B8%A3%E9%BE%9C%E5%B1%B1%E9%84%89%E6%86%B2%E5%85%89%E4%BA%8C%E6%9D%91.JPG",
+        "note": "2008 年 5 月的桃園龜山憲光二村：低矮的瓦頂平房與牆上標語（內容為環境清潔宣導，無政治口號）。是眷村改建拆除前的實景。",
+        "risk": "不是文章開場的龍岡忠貞新村；授權模板為 PD-link（原上傳於中文維基、作者 Ignooor 釋出），請人確認。"
+      },
+      {
+        "file": "大運新村- 未拆除前.jpg",
+        "name": "dayun-new-village-keelung",
+        "credit": "張國強的家",
+        "license": "CC BY-SA 4.0",
+        "width": 1121,
+        "height": 793,
+        "aspect": 1.414,
+        "year": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%81%8B%E6%96%B0%E6%9D%91-_%E6%9C%AA%E6%8B%86%E9%99%A4%E5%89%8D.jpg",
+        "note": "基隆仁愛區大運新村拆除前的眷村舊照（Commons 分類為 20 世紀照片）。對應文章〈拆除與保存的拉鋸〉。",
+        "risk": "拍攝年份未載（上傳日 2021-08-04），檔名不帶年份；以 own work 授權，作者是家族帳號，需信任其為拍攝者；寬 1121 px。"
+      },
+      {
+        "file": "Zhong-zhen Village 2025-11-14.jpg",
+        "name": "zhongzhen-village-cultural-park-2025",
+        "credit": "Foxy1219",
+        "license": "CC BY-SA 4.0",
+        "width": 4160,
+        "height": 3120,
+        "aspect": 1.333,
+        "year": "2025",
+        "page": "https://commons.wikimedia.org/wiki/File:Zhong-zhen_Village_2025-11-14.jpg",
+        "note": "桃園平鎮的忠貞新村文化園區，即文章開場那座 1954 年為滇緬孤軍眷屬而建的忠貞新村今貌。",
+        "risk": "今日園區外牆是彩繪、背後是高樓，現代感重，看不出竹籬笆年代的樣子；對題度靠地點而非畫面。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/十大建設.md",
+    "candidates": [
+      {
+        "file": "北迴鐵路通車DR2700型柴油車於南聖湖站.jpg",
+        "name": "north-link-railway-opening-train-1980",
+        "credit": "行政院新聞局",
+        "license": "CC BY 4.0",
+        "width": 1000,
+        "height": 971,
+        "aspect": 1.03,
+        "year": "1980",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E8%BF%B4%E9%90%B5%E8%B7%AF%E9%80%9A%E8%BB%8ADR2700%E5%9E%8B%E6%9F%B4%E6%B2%B9%E8%BB%8A%E6%96%BC%E5%8D%97%E8%81%96%E6%B9%96%E7%AB%99.jpg",
+        "note": "1980 年北迴鐵路通車，DR2700 型柴油車掛通車花牌（國家檔案資料）。北迴鐵路是十大建設之一，這是落成當下的影像；車頭居中、近方形。",
+        "risk": "只代表十項中的一項。"
+      },
+      {
+        "file": "臺灣西部幹線鐵路電氣化通車典禮與EMU100型電聯車.jpg",
+        "name": "western-line-electrification-ceremony-1979",
+        "credit": "台灣新生報",
+        "license": "CC BY 3.0",
+        "width": 819,
+        "height": 532,
+        "aspect": 1.539,
+        "year": "1979",
+        "page": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E7%81%A3%E8%A5%BF%E9%83%A8%E5%B9%B9%E7%B7%9A%E9%90%B5%E8%B7%AF%E9%9B%BB%E6%B0%A3%E5%8C%96%E9%80%9A%E8%BB%8A%E5%85%B8%E7%A6%AE%E8%88%87EMU100%E5%9E%8B%E9%9B%BB%E8%81%AF%E8%BB%8A.jpg",
+        "note": "1979 年 7 月 1 日西部幹線鐵路電氣化通車典禮與 EMU100 型電聯車。Commons 描述明寫鐵路電氣化為十大建設之一。",
+        "risk": "寬 819 px，接近下限；同批〈台灣新生報〉檔案有的授權標 Attribution（不收），這張是 CC BY 3.0，入庫時以本檔授權為準。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/退出聯合國.md",
+    "candidates": [
+      {
+        "file": "South China Morning Post 27 Oct 1971.png",
+        "name": "roc-delegation-walkout-un-1971",
+        "credit": "South China Morning Post",
+        "license": "Public domain",
+        "width": 1916,
+        "height": 1324,
+        "aspect": 1.447,
+        "year": "1971",
+        "page": "https://commons.wikimedia.org/wiki/File:South_China_Morning_Post_27_Oct_1971.png",
+        "note": "1971 年《南華早報》刊出的聯大現場照：中華民國常駐代表劉鍇率代表團走出大會議場。是文章開場「代表團魚貫離席」那一刻的當時影像。",
+        "risk": "授權依 PD Hong Kong；照片出處未查證，若實為通訊社照片而非南華早報自拍，PD Hong Kong 的依據就不成立；美國版權狀態也未載，請人特別看。畫面高反差、顆粒粗。另：文章寫周書楷走下講台，這張圖說領隊的是劉鍇。"
+      },
+      {
+        "file": "United Nations General Assembly Hall (3).jpg",
+        "name": "un-general-assembly-hall-2011",
+        "credit": "Basil D Soufi",
+        "license": "CC BY-SA 3.0",
+        "width": 5184,
+        "height": 3456,
+        "aspect": 1.5,
+        "year": "2011",
+        "page": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg",
+        "note": "紐約聯合國大會議場正面講台與徽章，文章開場場景所在的會場。",
+        "risk": "2011 年的會場現況，非 1971 年。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/美麗島事件.md",
+    "candidates": [
+      {
+        "file": "景美人權文化園區警備總司令部軍法處第一法庭內部.jpg",
+        "name": "jingmei-first-court-interior-2021",
+        "credit": "人人生來平等",
+        "license": "CC BY-SA 4.0",
+        "width": 4032,
+        "height": 2268,
+        "aspect": 1.778,
+        "year": "2021",
+        "page": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E7%BE%8E%E4%BA%BA%E6%AC%8A%E6%96%87%E5%8C%96%E5%9C%92%E5%8D%80%E8%AD%A6%E5%82%99%E7%B8%BD%E5%8F%B8%E4%BB%A4%E9%83%A8%E8%BB%8D%E6%B3%95%E8%99%95%E7%AC%AC%E4%B8%80%E6%B3%95%E5%BA%AD%E5%85%A7%E9%83%A8.jpg",
+        "note": "白色恐怖景美紀念園區的第一法庭內部。文章明寫 1980 年 3 月 18 日美麗島軍法大審在景美看守所第一法庭開庭、連審 9 天，這就是那間審判庭。畫面莊重、無人物。",
+        "risk": ""
+      },
+      {
+        "file": "美麗島雜誌第一期 Formosa - The Magazine of TAIWAN's Democratic Movement (No. 1).jpg",
+        "name": "formosa-magazine-issue-1-cover-1979",
+        "credit": "Christopher Adams",
+        "license": "CC BY 2.0",
+        "width": 2592,
+        "height": 1936,
+        "aspect": 1.339,
+        "year": "1979",
+        "page": "https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E9%BA%97%E5%B3%B6%E9%9B%9C%E8%AA%8C%E7%AC%AC%E4%B8%80%E6%9C%9F_Formosa_-_The_Magazine_of_TAIWAN%27s_Democratic_Movement_(No._1).jpg",
+        "note": "《美麗島》雜誌第一期封面（2011 年翻拍）。文章第一節即寫這份雜誌，刊名就是事件名。",
+        "risk": "翻拍 1979 年出版品，封面設計本身的著作權未處理（Commons 以翻拍者 CC BY 2.0 授權）；封面紅底大字，偏宣傳品樣貌。"
+      },
+      {
+        "file": "第一法庭01.jpg",
+        "name": "jingmei-first-court-bench-2023",
+        "credit": "吳蕙宇",
+        "license": "CC BY-SA 4.0",
+        "width": 4000,
+        "height": 2252,
+        "aspect": 1.776,
+        "year": "2023",
+        "page": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%B3%95%E5%BA%AD01.jpg",
+        "note": "同一間景美第一法庭，正面審判席視角，構圖居中。可與第一張擇一。",
+        "risk": "Commons 描述只有 Wiki Loves Monuments 樣板文字，地點靠分類「The First Court, Jing-Mei White Terror Memorial Park」判定。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/History/心戰.md",
+    "candidates": [
+      {
+        "file": "金門北山播音站.jpg",
+        "name": "kinmen-beishan-broadcasting-wall-2013",
+        "credit": "Mnb",
+        "license": "CC BY-SA 4.0",
+        "width": 3264,
+        "height": 2448,
+        "aspect": 1.333,
+        "year": "2013",
+        "page": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%96%80%E5%8C%97%E5%B1%B1%E6%92%AD%E9%9F%B3%E7%AB%99.jpg",
+        "note": "金門北山斷崖的心戰播音牆。文章開頭點名的「北山播音牆」本體，牆面喇叭孔陣列居中、輪廓明確。",
+        "risk": "陰天、色調灰；牆頂有一面小國旗。"
+      },
+      {
+        "file": "古宁头播音墙.JPG",
+        "name": "kinmen-beishan-broadcasting-wall-side-2015",
+        "credit": "BreakdownDiode",
+        "license": "CC BY-SA 4.0",
+        "width": 4320,
+        "height": 3240,
+        "aspect": 1.333,
+        "year": "2015",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E5%AE%81%E5%A4%B4%E6%92%AD%E9%9F%B3%E5%A2%99.JPG",
+        "note": "同一座北山播音牆的側面晴天照。",
+        "risk": "與第一張同主體，擇一即可；側面角度看不到喇叭孔陣列。"
+      },
+      {
+        "file": "2022.06.20 Mashan Observation Port interior.jpg",
+        "name": "kinmen-mashan-broadcasting-station-interior-2022",
+        "credit": "人人生來平等",
+        "license": "CC BY-SA 4.0",
+        "width": 4032,
+        "height": 3024,
+        "aspect": 1.333,
+        "year": "2022",
+        "page": "https://commons.wikimedia.org/wiki/File:2022.06.20_Mashan_Observation_Port_interior.jpg",
+        "note": "金門馬山播音站內部的播音桌與觀測窗。文章並列馬山觀測所與北山播音牆。",
+        "risk": "室內畫面元素雜，小縮圖辨識度低。"
+      }
+    ],
+    "none_reason": ""
+  },
+  {
+    "article": "knowledge/Society/外省人.md",
+    "candidates": [
+      {
+        "file": "義胞抵台大陳島撤退.jpg",
+        "name": "tachen-evacuees-arrive-keelung-1955",
+        "credit": "行政院新聞局",
+        "license": "Public domain",
+        "width": 1024,
+        "height": 1028,
+        "aspect": 0.996,
+        "year": "1955",
+        "page": "https://commons.wikimedia.org/wiki/File:%E7%BE%A9%E8%83%9E%E6%8A%B5%E5%8F%B0%E5%A4%A7%E9%99%B3%E5%B3%B6%E6%92%A4%E9%80%80.jpg",
+        "note": "1955 年 2 月 9 日首批大陳居民抵達基隆港，一家人與協助人員。文章第一節點名大陳義胞，這是渡海來台當下的人像。",
+        "risk": "三張候選都是大陳撤退，只代表外省族群中的一群，文章開場的 1949 台北車站人潮在 Commons 找不到；Commons 標「Works copyrighted in the U.S.」（台灣為公有領域，美國可能仍受保護）；畫中是可辨識的一般民眾。"
+      },
+      {
+        "file": "80-G-654920.jpg",
+        "name": "tachen-evacuation-beach-1955",
+        "credit": "美國海軍（National Archives 80-G-654920）",
+        "license": "Public domain",
+        "width": 1167,
+        "height": 933,
+        "aspect": 1.251,
+        "year": "1955",
+        "page": "https://commons.wikimedia.org/wiki/File:80-G-654920.jpg",
+        "note": "1955 年 2 月大陳撤退時，軍民在海灘上排隊等候登上第七艦隊船艦。美國海軍照片，授權最乾淨。",
+        "risk": "同樣只代表大陳一群；Commons 另有同一張的高解析 PNG（〈80-G-654920 Tachen Islands evacuation, February 1955.png〉，6226×5116），需要時可改用。"
+      },
+      {
+        "file": "大陳義胞住進新居.jpg",
+        "name": "tachen-settlers-new-homes-1956",
+        "credit": "行政院新聞局",
+        "license": "Public domain",
+        "width": 1024,
+        "height": 679,
+        "aspect": 1.508,
+        "year": "1956",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%99%B3%E7%BE%A9%E8%83%9E%E4%BD%8F%E9%80%B2%E6%96%B0%E5%B1%85.jpg",
+        "note": "1956 年大陳新村將落成，居民赤腳站在碎石路上。對應文章「35 個大陳新村中落地生根」。",
+        "risk": "同上，只代表大陳一群；Commons 標「Works copyrighted in the U.S.」；原圖說用「義胞」等官方用語，畫面本身平實。"
+      }
+    ],
+    "none_reason": ""
+  }
+]

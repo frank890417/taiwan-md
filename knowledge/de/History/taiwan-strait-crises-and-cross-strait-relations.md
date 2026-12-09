@@ -24,8 +24,12 @@ sporeLinks:
   ]
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/history/uss-independence-taiwan-strait-crisis-1996.webp'
+imageCredit: 'U.S. Navy / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:USS_Independence_(CV-62)_underway_at_sea_on_10_March_1996.jpeg'
 translatedFrom: 'History/台海危機與兩岸關係發展.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:292f82300f3a8a11'
 sourceBodyHash: 'sha256:dbb56e0c9c904d7c'
 translatedAt: '2026-09-21T21:38:57+08:00'

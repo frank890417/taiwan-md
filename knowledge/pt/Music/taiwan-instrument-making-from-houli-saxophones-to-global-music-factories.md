@@ -1,17 +1,17 @@
 ---
-title: 'A indústria taiwanesa de instrumentos musicais: mãos de Taiwan nos sons do mundo'
-description: 'No fim da década de 1940, o restaurador de pinturas Chang Lien-chang desmontou, ao lado de um local incendiado em Houli, um saxofone japonês enegrecido pelo fogo e soldou o primeiro instrumento de metal de Taiwan; mais tarde, os Jupiter das bandas escolares, os quatro milhões de violões da linha de Nanzih e os pentes musicais de Wufeng que tilintam nas lojas de Otaru passaram, todos, pelas mãos de taiwaneses. A memória dessa cadeia produtiva sonora merece ser preservada mais do que percentuais heroicos usados em disputas.'
+title: 'A indústria de fabricação de instrumentos musicais de Taiwan: as mãos de Taiwan na música mundial'
+description: 'Nos finais da década de 1940, o mestre em montagem de quadros de Houli, Zhang Lianchang, desmontou um saxofone japonês carbonizado por um incêndio em quase quatrocentas peças, soldando com prata para criar o primeiro tubo de metal de Taiwan. A partir desse cobre recuperado, Houli cresceu até se tornar um aglomerado de cerca de trinta fábricas de instrumentos; a Jupiter, de Guoling em Zhongli, entrou nas bandas escolares americanas; as guitarras Yamaha da zona de processamento de Nanzhi foram exportadas para mais de setenta países; os mecanismos de caixas de música da Xieying em Wufeng ainda hoje tilintam nas lojas de Otaru. Essa memória de uma cadeia de suprimentos que faz soar vale mais ser preservada do que qualquer número isolado de participação de mercado.'
 date: 2026-07-17
 category: 'Music'
 tags:
   [
-    'fabricação de instrumentos musicais',
-    'saxofones de Houli',
-    'violões',
-    'caixas de música',
-    'KHS',
+    'Fabricação de instrumentos musicais',
+    'Saxofones de Houli',
+    'Guitarras',
+    'Caixas de música',
+    'Kung Hsueh She',
     'Jupiter',
-    'manufatura de precisão',
+    'Fabricação de precisão',
     'Taichung',
     'Kaohsiung',
   ]
@@ -33,10 +33,10 @@ relatedDiary: ['2026-07-17-221115-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣樂器製造.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:5ffbb5b925e1997f'
 sourceBodyHash: 'sha256:cda00c8983ea5b23'
-translatedAt: '2026-11-18T08:45:49.131369+00:00'
+translatedAt: '2026-12-07T14:31:03.059545+00:00'
 ---
 
 # A indústria taiwanesa de instrumentos musicais: mãos de Taiwan nos sons do mundo

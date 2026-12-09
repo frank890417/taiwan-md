@@ -19,8 +19,12 @@ lastHumanReview: true
 readingTime: 9
 curation: 'incubating'
 curationReason: 'thin'
+image: '/article-images/people/shih-ming-teh-election-review-forum-2014.webp'
+imageCredit: '美國之音 張永泰 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Shih_Ming-teh_20141201.jpg'
 translatedFrom: 'People/施明德.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:c7a690e21bd72631'
 sourceBodyHash: 'sha256:f379180b5e8bcecc'
 translatedAt: '2026-11-04T21:49:07.892275+00:00'

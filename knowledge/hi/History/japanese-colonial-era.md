@@ -11,8 +11,12 @@ lastVerified: 2026-03-19
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/history/government-general-building-taihoku.webp'
+imageCredit: '臺灣教育會（《臺灣寫真大觀》） / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Government-General_Building_in_Taihoku.jpg'
 translatedFrom: 'History/日治時期.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:ab038fc6af555335'
 sourceBodyHash: 'sha256:c1f42478c12060a3'
 translatedAt: '2026-11-18T14:48:49.975391+00:00'

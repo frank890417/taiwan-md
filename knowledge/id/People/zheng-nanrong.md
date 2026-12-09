@@ -19,8 +19,12 @@ lastVerified: 2026-05-13
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/people/nylon-cheng-liberty-foundation-building-2009.webp'
+imageCredit: 'MiNe / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%84%AD%E5%8D%97%E6%A6%95%E7%B4%80%E5%BF%B5%E6%9C%83%E9%A4%A8_MiNe-KissX_103-5082RG_(3415446310).jpg'
 translatedFrom: 'People/鄭南榕.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:8c5f343cec62a07b'
 sourceBodyHash: 'sha256:91b4c7638f35fd2f'
 translatedAt: '2026-11-19T00:38:22.253468+00:00'

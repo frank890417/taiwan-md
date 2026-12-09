@@ -1,15 +1,15 @@
 ---
-title: 'Industri Pembuatan Instrumen Musik Taiwan: Tangan Taiwan yang Melewati Suara Musik Dunia'
-description: 'Pada akhir 1940-an, Zhang Lianchang, seorang ahli seni bingkai lukisan dari Houli, membongkar sebuah saksofon Jepang yang hangus terbakar di dekat lokasi kebakaran, lalu mengelasnya menjadi tiup tembaga Taiwan pertama; kemudian, Jupiter tim sekolah, empat juta gitar di jalur Nanziz, dan sisir musik Wufeng yang berdering di toko Otaru, semuanya pernah melewati tangan orang Taiwan. Memori rantai pasok yang dapat bersuara ini lebih layak untuk ditinggalkan daripada persentase pahlawan yang suka berkelahi.'
+title: 'Industri Alat Musik Taiwan: Tangan Taiwan yang Telah Melintasi Nada Musik Dunia'
+description: "Pada akhir 1940-an, pengrajin pemasangan lukisan Houli, Zhang Lianchang, membongkar sebuah saksofon Jepang yang terbakar hitam dalam kebakaran menjadi hampir empat ratus bagian, lalu mengelasnya dengan perak Longyin untuk menghasilkan saluran tembaga pertama Taiwan. Dimulai dari tembaga yang diselamatkan itu, Houli berkembang menjadi klaster alat musik dengan sekitar tiga puluh pabrik. Jupiter di Guoling, Zhongli, masuk ke pasar marching band sekolah Amerika; gitar Yamaha di Kawasan Proses Ekspor Nanzih pernah diekspor ke lebih dari tujuh puluh negara; mesin musik lonceng Xieying di Wufeng hingga kini masih berbunyi 'ding-dong' di toko-toko di Otaru. Kenangan rantai pasokan yang bersuara ini lebih layak disimpan daripada angka pangsa pasar tunggal apa pun."
 date: 2026-07-17
 category: 'Music'
 tags:
   [
-    'Pembuatan Instrumen Musik',
+    'Pembuatan Alat Musik',
     'Saksofon Houli',
     'Gitar',
     'Kotak Musik',
-    'Kung Hsueh She',
+    'Gongxueshe',
     'Jupiter',
     'Manufaktur Presisi',
     'Taichung',
@@ -33,10 +33,10 @@ relatedDiary: ['2026-07-17-221115-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣樂器製造.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:5ffbb5b925e1997f'
 sourceBodyHash: 'sha256:cda00c8983ea5b23'
-translatedAt: '2026-11-18T07:20:25.053197+00:00'
+translatedAt: '2026-12-07T23:26:56.455741+00:00'
 ---
 
 # Industri Pembuatan Instrumen Musik Taiwan: Tangan Taiwan yang Melewati Suara Musik Dunia

@@ -20,8 +20,12 @@ lastVerified: 2026-03-31
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+image: '/article-images/history/terrible-inspection-huang-rong-can-1947.webp'
+imageCredit: '黃榮燦（署名力軍） / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:228_by_Li_Jun.jpg'
 translatedFrom: 'History/二二八事件.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '5b88d3fb'
 sourceContentHash: 'sha256:99bda6e7dc861382'
 sourceBodyHash: 'sha256:3ffe04bee42caf48'
 translatedAt: '2026-08-09T09:26:48+08:00'

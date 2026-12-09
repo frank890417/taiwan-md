@@ -1,0 +1,93 @@
+[
+  {
+    "path": "eras[3].intro",
+    "severity": "medium",
+    "current": "terceiro Manka",
+    "problem": "艋舺在清代俗諺裡應作 Bangka（台語 Báng-kah；英、法、西文版都用 Bangka）。Manka 是日本 1920 年把艋舺改名「萬華」後的日語讀音，放在清代「一府二鹿三艋舺」裡是時代錯置。",
+    "suggestion": "Em 1684, o Império Qing anexou Taiwan, que, sob a proibição de travessia, permaneceu por muito tempo à margem do império. Ao longo de dois séculos, levas e levas de imigrantes cruzaram o “Fosso das Águas Negras”, e os portos do ditado “primeiro Tainan, segundo Lukang, terceiro Bangka” floresceram um após o outro; revoltas populares e confrontos armados entre comunidades não davam trégua. Só com a abertura dos portos e a elevação à categoria de província, no fim do século 19, Taiwan voltou a ganhar importância no comércio mundial e na linha de defesa do império."
+  },
+  {
+    "path": "eras[4].events[3].desc",
+    "severity": "medium",
+    "current": "Criada por Jiang Wei-shui e Lin Hsien-tang, desperta toda uma geração com palestras, rodas de leitura de jornais e petições por um parlamento.",
+    "problem": "蔣渭水寫成 Jiang Wei-shui 是拼音姓＋威妥瑪名的混搭，違反 TRANSLATION-pt §2／TL;DR #2（台灣人名用 Wade-Giles，不用中國拼音）；同頁蔣中正寫 Chiang Kai-shek、同句林獻堂寫 Lin Hsien-tang，同一個「蔣」姓前後不一。英、法、西、德文版都是 Chiang Wei-shui。（站上葡文人物頁標題也是 Jiang Wei-shui，應另案一起改。）",
+    "suggestion": "Criada por Chiang Wei-shui e Lin Hsien-tang, desperta toda uma geração com palestras, rodas de leitura de jornais e petições por um parlamento."
+  },
+  {
+    "path": "eras[4].figures[0].name",
+    "severity": "medium",
+    "current": "Jiang Wei-shui",
+    "problem": "同上一筆：人物名應作 Chiang Wei-shui（TRANSLATION-pt §2 Wade-Giles），並與 events[3] 的寫法一致。",
+    "suggestion": "Chiang Wei-shui"
+  },
+  {
+    "path": "eras[4].figures[4].name",
+    "severity": "medium",
+    "current": "Lai He",
+    "problem": "賴和的 Lai He 是中國拼音；依 TRANSLATION-pt §2 應用威妥瑪 Lai Ho，英、法、西、德文版也都是 Lai Ho。（站上葡文人物頁標題同樣是 Lai He，應另案改。）",
+    "suggestion": "Lai Ho"
+  },
+  {
+    "path": "eras[5].figures[4].name",
+    "severity": "medium",
+    "current": "Guo Jinfa",
+    "problem": "郭金發的 Guo Jinfa 是中國拼音；依 TRANSLATION-pt §2 應作 Kuo Chin-fa，英、法、西文版也是 Kuo Chin-fa。（站上葡文人物頁標題同樣要改。）",
+    "suggestion": "Kuo Chin-fa"
+  },
+  {
+    "path": "eras[5].events[4].desc",
+    "severity": "medium",
+    "current": "Em 25 de outubro, a República da China perde seu assento na ONU, e a situação internacional de Taiwan muda drasticamente.",
+    "problem": "TRANSLATION-pt TL;DR #5 與 §1 規定中華民國寫 República da China (Taiwan)，「nunca República da China sozinha」；§11 白名單只豁免 1949 年前與憲法、機構正式名。1971 年已在台灣，加 (Taiwan) 不會時代錯置，也能避免巴西讀者讀成中華人民共和國。德文版同一條已加 (Taiwan)，葡文應比照。（1945 接收與 1949 遷台兩條屬白名單範圍，不必改。）",
+    "suggestion": "Em 25 de outubro, a República da China (Taiwan) perde seu assento na ONU, e a situação internacional de Taiwan muda drasticamente."
+  },
+  {
+    "path": "eras[7].events[1].desc",
+    "severity": "medium",
+    "current": "Os grandes juízes declaram",
+    "problem": "「Os grandes juízes」是英文 Grand Justices 的直譯，葡文讀起來像「偉大的法官們」，不是機構名。改成「司法院大法官」的說明性寫法。",
+    "suggestion": "Os juízes constitucionais do Yuan Judicial declaram inconstitucional a falta de proteção ao casamento entre pessoas do mesmo sexo no Código Civil — Taiwan se torna o primeiro país da Ásia em que a mais alta instância judicial reconhece esse direito."
+  },
+  {
+    "path": "eras[4].figures[3].name",
+    "severity": "low",
+    "current": "Du Congming",
+    "problem": "杜聰明的 Du Congming 是中國拼音，TRANSLATION-pt §2 要求威妥瑪 Tu Tsung-ming（德文版已這樣寫）。英文版也用 Du Congming，所以列為低優先；同一排人物（Chen Cheng-po 等）都是威妥瑪，改了比較一致。",
+    "suggestion": "Tu Tsung-ming"
+  },
+  {
+    "path": "eras[4].figures[5].name",
+    "severity": "low",
+    "current": "Deng Yuxian",
+    "problem": "鄧雨賢的 Deng Yuxian 是中國拼音，依 TRANSLATION-pt §2 應作 Teng Yu-hsien。英文版也用 Deng Yuxian，列為低優先。",
+    "suggestion": "Teng Yu-hsien"
+  },
+  {
+    "path": "eras[1].intro",
+    "severity": "low",
+    "current": "o primeiro encontro frontal com",
+    "problem": "「encontro frontal」是「正面相遇」的直譯，葡文多用於車輛對撞（colisão frontal），放在這裡不自然。",
+    "suggestion": "No século 17, Taiwan entrou pela primeira vez no mapa do comércio mundial. A Companhia Neerlandesa das Índias Orientais (VOC) ergueu o Fort Zeelandia em Tayouan, enquanto os espanhóis construíam fortes em Keelung e Tamsui, no norte; peles de cervo, açúcar e seda partiam daqui rumo ao Japão e à Europa. Para as aldeias indígenas da ilha, foi o primeiro contato direto com um regime colonial."
+  },
+  {
+    "path": "eras[4].events[0].desc",
+    "severity": "low",
+    "current": "O Tratado de Shimonoseki entrega Taiwan ao Japão; a República Democrática de Taiwan tem vida efêmera, e a resistência armada se estende por meses em toda a ilha.",
+    "problem": "台灣民主國在葡文通行名稱是 República de Formosa（pt.wikipedia 條目標題即此；英、法、西文版也都用 Formosa 系名稱）。直譯 República Democrática de Taiwan 容易被讀成現代國名。（站上葡文〈乙未之役〉標題用直譯，若改要一起改。）",
+    "suggestion": "O Tratado de Shimonoseki entrega Taiwan ao Japão; a República de Formosa tem vida efêmera, e a resistência armada se estende por meses em toda a ilha."
+  },
+  {
+    "path": "eras[5].events[7].desc",
+    "severity": "low",
+    "current": "É aqui que a indústria de semicondutores dá os primeiros passos; mais tarde, ela se tornaria as “montanhas sagradas que protegem o país”.",
+    "problem": "中文原文是「護國群山」，刻意不是「護國神山」；sagradas 是跟著英文版加上的，德、俄文版都沒有加。",
+    "suggestion": "É aqui que a indústria de semicondutores dá os primeiros passos; mais tarde, ela se tornaria as “montanhas que protegem o país”."
+  },
+  {
+    "path": "eras[3].events[0].desc",
+    "severity": "low",
+    "current": "É criada a Prefeitura de Taiwan, subordinada à província de Fujian; ao mesmo tempo, uma proibição de travessia restringe a vinda de imigrantes acompanhados da família.",
+    "problem": "（回應譯者的疑慮）prefeitura 這個詞本身可以保留：後面接「subordinada à província de Fujian」已表明是行政區，西、法文版也用 prefectura／préfecture。真正讓它像巴西「市政府」的是大寫 P 的「Prefeitura de Taiwan」（跟 Prefeitura de São Paulo 同形）；改小寫，與同句小寫的 província de Fujian 一致即可。",
+    "suggestion": "É criada a prefeitura de Taiwan, subordinada à província de Fujian; ao mesmo tempo, uma proibição de travessia restringe a vinda de imigrantes acompanhados da família."
+  }
+]

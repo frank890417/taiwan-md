@@ -1,0 +1,207 @@
+---
+/**
+ * TimelineCover — /timeline 年表冊的封面（2026-12-08 改版，L1）。
+ *
+ * 歷史主題的花磚牆（hub-history.webp，8×4 片、可無縫重複）滿版鋪一條，上面壓一張紙。
+ * 所有文字都在紙上，牆只是裝飾。設計：reports/design-timeline-redesign-2026-12-08.md §四；
+ * 跨元件約定：reports/assets/timeline-redesign-2026-12-08/CONTRACT.md。
+ *
+ * 牆的高度是磚邊長的整數倍（桌機 3 排、手機 2 排），背景從上緣開始鋪，
+ * 所以上下兩條邊都切在磚縫上。這個元件本身是 100% 寬，模板要把它放在
+ * 不受版心限制的位置才會滿版。
+ */
+interface Props {
+  kicker: string;
+  title: string;
+  subtitle: string;
+  stats: { value: number | string; label: string }[];
+}
+
+const { kicker, title, subtitle, stats } = Astro.props;
+---
+
+<header class="tl-cover">
+  <div class="tl-cover-wall" aria-hidden="true"></div>
+  <div class="tl-cover-sheet">
+    <p class="tl-label tl-cover-kicker">{kicker}</p>
+    <h1 class="tl-cover-title hero-title">{title}</h1>
+    <p class="tl-cover-subtitle">{subtitle}</p>
+    {
+      stats.length > 0 && (
+        <ul class="tl-cover-stats" role="list">
+          {stats.map((s) => (
+            <li class="tl-cover-stat">
+              <span class="tl-cover-stat-value">{s.value}</span>{' '}
+              <span class="tl-cover-stat-label">{s.label}</span>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+</header>
+
+<style>
+  .tl-cover {
+    /* 一片磚的邊長。牆圖 1600×800 是 8×4 片（一片 200px、沒有 @2x），鋪成 8 片寬。
+       兩倍螢幕上一片不能超過 100 CSS px，不然會糊（同主題頁 .hub-band 的 800px 鋪法）；
+       磚變小了，排數加到 4，紙卡上下還看得到牆 */
+    --tl-tile: 100px;
+    --tl-cover-rows: 4;
+    /* 牆與紙疊在同一格：紙比牆矮時紙垂直置中壓在牆上；
+       紙比牆高時（長語言換行）格子跟著紙長高，牆仍維持整數排、置中，紙的上下緣伸出牆外 */
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    inline-size: 100%;
+  }
+
+  .tl-cover-wall {
+    grid-area: 1 / 1;
+    /* 阿拉伯文頁不鏡像 */
+    direction: ltr;
+    block-size: calc(var(--tl-tile) * var(--tl-cover-rows));
+    background-color: var(--id-paper-3);
+    background-image: url('/brand/tile/render/hub-history.webp');
+    background-repeat: repeat;
+    /* 上緣從磚邊開始鋪；水平置中時畫面正中是一條磚縫 */
+    background-position: center top;
+    background-size: calc(var(--tl-tile) * 8) auto;
+  }
+
+  /* 牆不換圖，壓一點亮度與彩度（同頁尾花磚條 Footer.astro .footer-tiles） */
+  :global(html[data-theme='dark']) .tl-cover-wall {
+    filter: brightness(0.82) saturate(0.92);
+  }
+
+  .tl-cover-sheet {
+    grid-area: 1 / 1;
+    position: relative;
+    justify-self: center;
+    inline-size: min(46rem, calc(100% - 3rem));
+    box-sizing: border-box;
+    padding-block: clamp(1.5rem, 2.6vw, 2.25rem);
+    padding-inline: clamp(1.5rem, 4vw, 3rem);
+    border-radius: 2px;
+    background-color: var(--id-paper);
+    background-image: url('/brand/paper/paper-grain.webp');
+    background-size: 640px auto;
+    background-blend-mode: multiply;
+    /* 全頁唯一的陰影，值照 HallBook .book-cover-sheet */
+    box-shadow:
+      0 1px 2px rgb(0 0 0 / 0.14),
+      0 26px 50px -24px rgb(0 0 0 / 0.55);
+    color: var(--id-ink-1);
+    text-align: center;
+  }
+
+  /* 紙紋平均亮度約 0.97，疊在深色紙上 multiply 幾乎看不見、只會讓紙變濁，深色時拿掉 */
+  :global(html[data-theme='dark']) .tl-cover-sheet {
+    background-image: none;
+  }
+
+  /* 字型、字級、顏色由全域 .tl-label 管，這裡只排位置 */
+  .tl-cover-kicker {
+    margin: 0 0 0.85rem;
+  }
+
+  .tl-cover-title {
+    margin: 0;
+    font-family: var(--font-title);
+    font-size: clamp(2rem, 4.2vw, 3.4rem);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0;
+    color: var(--id-ink-1);
+    text-wrap: balance;
+  }
+
+  :global(:root:is(:lang(zh-TW), :lang(ja), :lang(ko))) .tl-cover-title {
+    letter-spacing: 0.04em;
+  }
+
+  .tl-cover-subtitle {
+    margin: 0.75rem auto 0;
+    max-inline-size: 34em;
+    font-family: var(--font-reading);
+    font-size: clamp(0.98rem, 1.3vw, 1.12rem);
+    line-height: 1.7;
+    color: var(--id-ink-2);
+    text-wrap: pretty;
+  }
+
+  .tl-cover-stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: baseline;
+    column-gap: 1.5rem;
+    row-gap: 0.35rem;
+    margin: 1.25rem 0 0;
+    padding: 1rem 0 0;
+    border-block-start: 1px solid var(--id-line);
+    list-style: none;
+  }
+
+  .tl-cover-stat {
+    margin: 0;
+    padding: 0;
+  }
+
+  .tl-cover-stat-value {
+    font-family: var(
+      --tl-font-num,
+      'IBM Plex Mono',
+      ui-monospace,
+      'SF Mono',
+      Menlo,
+      monospace
+    );
+    font-variant-numeric: tabular-nums;
+    font-size: 1.35rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--id-ink-1);
+  }
+
+  .tl-cover-stat-label {
+    font-family: var(--font-interface);
+    font-size: 0.82rem;
+    line-height: 1.4;
+    color: var(--id-ink-3);
+  }
+
+  /* 桌機：項目之間一條細直線 */
+  @media (min-width: 720px) {
+    .tl-cover-stat + .tl-cover-stat {
+      padding-inline-start: 1.5rem;
+      border-inline-start: 1px solid var(--id-line);
+    }
+  }
+
+  /* 手機：牆縮成兩排，紙往下蓋住牆的最後半排，其餘伸到牆下的紙面上 */
+  @media (max-width: 719.98px) {
+    .tl-cover {
+      /* 400 寬以上 25vw 會超過 100px，兩倍螢幕會糊 */
+      --tl-tile: min(25vw, 100px);
+      --tl-cover-rows: 2;
+      display: block;
+    }
+
+    .tl-cover-sheet {
+      inline-size: auto;
+      margin-block-start: calc(var(--tl-tile) * -0.5);
+      margin-inline: 1rem;
+      padding-block: 1.5rem;
+      padding-inline: 1.25rem;
+    }
+
+    .tl-cover-kicker {
+      margin-block-end: 0.65rem;
+    }
+
+    .tl-cover-stats {
+      column-gap: 1.1rem;
+    }
+  }
+</style>
