@@ -1,20 +1,20 @@
 ---
-title: 'Zhushan: Einst die erste Stadt vor den Bergen, später den Namen dem Bambus überlassen'
-description: 'Die Stadt Zhushan im Südwesten des Landkreises Nantou hieß in der Qing-Zeit Linpibu, war einst Sitz der Präfektur Yunlin und als „erste Stadt vor den Bergen“ bekannt; erst 1920 erhielt sie wegen der dichten Bambuswälder den Namen Zhushan. Diese knapp 50.000 Einwohner zählende Kleinstadt vereint Ming-Zheng-Landgewinnung, die Yidu-Fähre über den Zhuoshui-Fluss, Bambusflößer, die Bambusweberei-Übungsstätte, das 921-Erdbeben und den Umbau eines alten Busbahnhofs auf einer Zeitlinie.'
+title: 'Zhushan: Einst die erste Stadt der Vorberge, später dem Bambus den Namen überlassen'
+description: 'Im Jahr 1886 wurde der Landkreis Yunlin gegründet, dessen Verwaltungssitz sich am Südufer des Zhuoshui-Flusses in Linjipu befand, weshalb er als „erste Stadt der Vorberge“ bekannt war. Nach einer verheerenden Überschwemmung des Zhuoshui-Flusses im Jahr 1893 wurde die Kreisverwaltung nach Douliu verlegt, und erst 1920 erhielt der Ort aufgrund seiner dichten Bambuswälder den Namen Zhushan. Doch der Bambus war schon lange vor der Namensänderung Teil des Alltags dieser Kleinstadt in Nantou; bereits in der Qing-Dynastie transportierten Flößer auf Bambusflößen Baumaterialien. Während der japanischen Kolonialzeit wurde eine Lehrwerkstatt für Bambuskunst eingerichtet, und im Jahr 2015 wurden im zweiten Stock des alten Busbahnhofs die Decken aus 5.500 Bambusstreifen geflochten. In derselben Kleinstadt finden sich zudem Spuren der Landerschließung durch Ming Zheng, Konflikte mit den Tsou-Indigenen von Lufudu, die Yongji-Wohltätigkeitsüberführung, die Lianxing-Tempel, der Zinan-Tempel sowie die Folgen des 921-Erdbebens.'
 date: 2026-11-01
 category: 'Geography'
 tags:
   [
     'Zhushan',
     'Landkreis Nantou',
-    'Linpibu',
-    'Präfektur Yunlin',
-    'Bambusweberei',
-    'Zinannan-Tempel',
+    'Linjipu',
+    'ehemalige Kreisstadt von Yunlin',
+    'Bambusflechterei',
+    'Zinan-Tempel',
     'Lianxing-Tempel',
-    'Yongji-Yidu',
+    'Yongji-Wohltätigkeitsüberführung',
     '921-Erdbeben',
-    'lokale Revitalisierung',
+    'Regionalentwicklung',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
@@ -29,10 +29,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Geography/竹山鎮.md'
-sourceCommitSha: '036975f23'
-sourceContentHash: 'sha256:0d139b37b2b76ae2'
+sourceCommitSha: '7ee64d7512'
+sourceContentHash: 'sha256:c7fb3b17bd5abd56'
 sourceBodyHash: 'sha256:9c545fc3c704ac06'
-translatedAt: '2026-11-03T20:22:38+08:00'
+translatedAt: '2026-12-09T03:20:56.346891+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Die Stadt Zhushan liegt im Südwesten des Landkreises Nantou, am Südufer des Zhuoshui-Flusses und am Ostufer des Qingshui-Flusses, hat eine Fläche von rund 247 Quadratkilometern und ist damit die flächenmäßig zweitgrößte Stadt Taiwans. Im September 2026 zählte das Haushaltsregister 49.392 Einwohner. [^1] [^2] In der Qing-Zeit hieß sie Linpibu; 1886, bei der Gründung des Landkreises Yunlin, befand sich der Verwaltungssitz hier, daher der Titel „erste Stadt vor den Bergen“; erst 1920 wurde sie wegen der dichten Bambuswälder in „Zhushan“ umbenannt. [^1] Dieser Artikel spannt vom Namen ausgehend den Bogen von Landgewinnung, Fährhafen, Mazu und Tudigong, Bambusweberei, Erdbeben bis hin zu einem alten Busbahnhof – alles in ein und derselben Kleinstadt.
@@ -95,24 +95,24 @@ Die Präfekturstadt „erste Stadt vor den Bergen“ währte nur sieben Jahre, d
 - [Sun Link Sea: Wie ein Wasserfall ein Holzfällerlager zurück in den Wald führte](/de/nature/shanlinxi-forest)
 - [Taiwanesisches traditionelles Kunsthandwerk und immaterielle Kulturgüter](/de/culture/traditional-crafts-intangible-cultural-heritage)
 
-## Quellen
+## Referenzen
 
-[^1]: [Wikipedia: Zhushan (Taiwan)](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%8E%AE_(%E5%8F%B0%E7%81%A3) — Fläche ca. 247 km², flächenmäßig zweitgrößte Stadt Taiwans; 1665 Lin Pi führt 200 Tuntian-Soldaten an, 10/1668 bei Überfall getötet und „Linpibu“ benannt; Lin Pis Name in多种 Schreibweisen; 1886 Yunlin-Verwaltungssitz in Yunlin-Li, 1888 Verlegung nach Douliu; 1920 Umbenennung in Zhushan wegen Bambuswälder; 1950 Zuteilung an Landkreis Nantou; Lianxing-Tempel in Liste mit 1742; Zhushan Ying Yuanxiao mit Bambusrohr-Fackeln.
+[^1]: [Wikipedia: Stadt Zhushan (Taiwan)](<https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%8E%AE_(%E5%8F%B0%E7%81%A3)>) — Fläche ca. 247 km², zweitgrößte Gemeinde Taiwans; 1665 führte Lin Yi 200 Siedler an, um das Land zu erschließen; im Oktober 1668 wurde er angegriffen und getötet, woraus der Name „Lin-yi-pu“ entstand (verschiedene Schreibweisen für den Namen Lin Yi); 1886 wurde der Verwaltungssitz des Landkreises Yunlin in Yunlin-Li angesiedelt, 1893 nach Douliu verlegt; 1920 aufgrund der dichten Bambuswälder in Zhushan umbenannt; 1950 dem Landkreis Nantou zugeordnet; die Auflistung des Lianxing-Palastes datiert auf 1742; das Bambusrohrfeuer beim Zhushan Yuanxiao-Fest.
 
-[^2]: [Haushaltsamt der Stadt Zhushan, Landkreis Nantou](https://jshr.nantou.gov.tw/) — Startseite Bevölkerungsstatistik: September 2026 (Jahr 115 der Republik), 28 Dörfer, 476 Nachbarschaften, 21.087 Haushalte, Gesamtbevölkerung 49.392 Personen.
+[^2]: [Zivilstandsamt der Stadt Zhushan, Landkreis Nantou](https://jshr.nantou.gov.tw/) — Bevölkerungsstatistik auf der Startseite: Im September des Jahres 115 der Republik China (2026) gab es 28 Dörfer und 476 Nachbarschaften, 21.087 Haushalte und eine Gesamtbevölkerung von 49.392 Personen.
 
-[^3]: [Wikipedia: Yongji-Yidu-Stein](https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E6%BF%9F%E7%BE%A9%E6%B8%A1%E7%A2%91) — 1879 (Guangxu 5.) an Zinannan-Tempel in Sheliao und Zhuoshui-Fuxing-Tempel errichtet; Inschrift nennt Zhuoshui-Fluss „wie der Gelbe Fluss“; letzte Fähre muss auch bei nur einem Fahrgast übersetzen; Trockenzeit provisorische Bambusbrücke; 1911 von japanischer Regierung übernommen, 1934 nach Fertigstellung der Jiji-Hängebrücke eingestellt.
+[^3]: [Wikipedia: Yongji-Yidu-Gedenkstein](https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E6%BF%9F%E7%BE%A9%E6%B8%A1%E7%A2%91) — Im fünften Jahr der Guangxu-Ära (1879) in den Zhinan-Palast in Sheliao und dem Fuxing-Palast in Zhuoshui errichtet; die Inschrift beschreibt den Zhuoshui-Fluss als „mächtig wie der Gelbe Fluss“; das letzte Boot musste auch bei nur einer Person übergesetzt werden; während der Trockenzeit wurden provisorische Bambusbrücken errichtet; 1911 von der japanischen Regierung übernommen, endete der Betrieb nach der Fertigstellung der Jiji-Hängebrücke im Jahr 1934.
 
-[^4]: [Wikipedia: Lianxing-Tempel Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%80%A3%E8%88%88%E5%AE%AE) — 1756 (Qianlong 21.) durch Geisterteilung vom Chaotian-Tempel Beigang gegründet, ursprünglicher Name Tianshang-Gong; 1824 (Daoguang 4.) Stein „Verbot der Erpressung von Bambusflößer-Fährleuten“; schwarzgesichtige Mazu seit 1912 dauerhaft im Lianxing-Tempel; 9.8.2000 als kreisdefiniertes Denkmal eingestuft.
+[^4]: [Wikipedia: Lianxing-Palast in Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%80%A3%E8%88%88%E5%AE%AE) — Im 21. Jahr der Qianlong-Ära (1756) eine Teilung des Beigang Chaotian-Palastes, ursprünglich Tian Shang Gong genannt; im 4. Jahr der Daoguang-Ära (1824) wurde ein Gedenkstein gegen Erpressungen durch Bambusfloßfahrer errichtet; die „Schwarzkopf-Mazu“ ist seit 1912 dauerhaft im Lianxing-Palast ansässig; am 9. August 2000 als Denkmal auf Kreisebene eingestuft.
 
-[^5]: [Wikipedia: Zinannan-Tempel Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE) — 1745 (Qianlong 10.) von Sheliao- und Houtouzi-Bewohnern durch Spenden errichtet, Hauptgottheit Fude Zhengshen; Geldleihen durch Mondblöcke max. 600 NT$; zusammen mit Henglu Nanshan-Fude-Tempel und Checheng Fuan-Tempel als „drei große Tudigong-Tempel“; „Zhushan Sheliao Zinannan-Tempel Dingjiu“ und „Geldleihen“ als immaterielle Kulturgüter registriert.
+[^5]: [Wikipedia: Zhinan-Palast in Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE) — Im 10. Jahr der Qianlong-Ära (1745) durch Spenden der Bewohner von Sheliao und Houpu-zai erbaut, geweiht dem Fude Zhengshen; die höchste Summe für das „Lei-Fa-Jin“ (Glücksgeld-Ritual) betrug NT$600; zusammen mit dem Nanshan Fude-Palast in Honglu-di und dem Fu'an-Palast in Checheng gehört er zu den drei großen Erdtutel-Tempeln (Tudigong); das „Essen von Ding-Ji“ im Zhinan-Palast sowie das „Geldleihen“ sind als immaterielles Kulturerbe gelistet.
 
-[^6]: [Taiwan Panorama: Zhushan entdecken – He Peijuns Kleinstadt-Revitalisierungslehre (Zeng Lanshu, Mai 2019)](https://www.taiwan-panorama.com/Articles/Details?CatId=10&Guid=f9d2d545-4a2d-4811-a4f7-3e0e7216f511) — Zhushan fünf- bis sechstausend Jia Bambuswald und 1970–80er Bambusumschlagplatz; He Peijun: Einwohner von 80.000 auf 50.000 gesunken, post-921 Abwanderung und Autobahnabfahrt umgeht Stadtzentrum; 2010 Gründung Small Town Cultural Creative, monatlich 7.000 NT$ Miete für Fachwissen-gegen-Unterkunft; 2015 Umbau Taixi-Busbahnhof 2. Stock mit 5.500 Bambusstreifen zu Zhuqingting; 2019 Busse kehren zurück, 1. Stock Eisdessert-Laden; junges Gründercluster.
+[^6]: [Taiwan Guanghua Magazine: Zhushan sehen – He Peijun und die Theorie der Kleinstadt-Renaissance (Tseng Lan-shu, Mai 2019)](https://www.taiwan-panorama.com/Articles/Details?CatId=10&Guid=f9d2d545-4a2d-4811-a4f7-3e0e7216f511) — Zhushan besaß fünf- bis sechntausend Hektar Bambuswald und war in den 1970er und 80er Jahren ein Zentrum für Bambusholz; laut He Peijun sank die Einwohnerzahl von 80.000 auf 50.000, verstärkt durch Abwanderung nach dem Jiji-Erdbeben und den Bau des Autobahnkreuzes am Stadtzentrum; Gründung der Kleinstadt-Kreativwirtschaft im Jahr 2010, monatliche Miete von NT$7.000 für Workations; 2015 Umgestaltung des zweiten Stocks des Taixi-Busbahnhofs zum „Zhuqing-Hof“ unter Verwendung von 5.500 Bambusstreifen; 2019 Wiederaufnahme des Busverkehrs und Eröffnung der Taixi-Eisdiele; ein Cluster für junge Unternehmer.
 
-[^7]: [Wikipedia: Huang Tushan](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — 1926 in Nantou geboren, 1939 Eintritt in Bambuswerkkunst-Übungsstätte des Landkreises Zhushan, Schüler von Ikeda und Futagami; 1964 Eintritt in Nantou-Kunsthandwerks-Forschungsstätte (heute Nationale Forschungs- und Entwicklungsstelle für Kunsthandwerk Taiwan); 2008 Nationaler Kunsthandwerks-Verdienstpreis, 2010 Bewahrer der wichtigen traditionellen Kunst „Bambusweberei“; verstorben 23.12.2020, 94 Jahre alt.
+[^7]: [Wikipedia: Huang Tu-shan](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — Geboren 1926 in Nantou, 1939 Aufnahme in die Zhushan-Präfektur-Lehranstalt für Bambushandwerk, Schüler von Ikeda und Ershen; ab 1964 tätig am Nantou Kunsthandwerks-Institut (heute National Taiwan Craft Research and Development Institute); 2008 Auszeichnung mit dem Nationalen Kunsthandwerks-Preis, 2010 als wichtiger Bewahrer der traditionellen Bambusflechtkunst; verstorben am 23. Dezember 2020 im Alter von 94 Jahren.
 
-[^8]: [Wikipedia: 921-Erdbeben](https://zh.wikipedia.org/zh-tw/921%E5%A4%A7%E5%9C%B0%E9%9C%87) — Chelungpu-Bruch von Nantou Tongtou nach Norden über Zhushan; zitiert Zhushaner Stadtamt _Chronik des 921-Erdbebens in der Stadt Zhushan_: 118 Tote, 49 Schwerverletzte, 2.711 Totalschaden, 2.973 Teilschaden, Jishan-Straße Häuser vollständig zerstört, Xinyushan ca. 30 Häuser Totalschaden; Chelungpu-Bruch-Erhaltungspark am 30.1.2013 eröffnet.
+[^8]: [Wikipedia: Jiji-Erdbeben (921)](https://zh.wikipedia.org/zh-tw/921%E5%A4%A7%E5%9C%B0%E9%9C%87) — Die Chelongpu-Verwerfung erstreckt sich von Tongtou in Nantou nach Norden durch Zhushan; unter Berufung auf die Chronik des Zhushan Gemeindeamtes „Dokumentation des 921-Erdbebens in Zhushan“: 118 Todesopfer im gesamten Gemeindegebiet, 49 Schwerverletzte, 2.711 vollständig zerstörte Häuser, 2.973 teilweise zerstörte Häuser; alle Gebäude an den Bergstraßen wurden komplett zerstört, etwa 30 Haushalte in Yushan Xincheng wurden vollständig vernichtet; der Chelongpu-Verwerfungs-Gedenkpark wurde am 30. Januar 2013 eröffnet.
 
-[^9]: [Global Views Monthly: Taiwans schönste Pension – „Hof des Himmels“ in den Bergen (22.03.2014)](https://www.gvm.com.tw/article/25835) — Hof des Himmels in Daan-Shan-Region Zhushan, 2005 gegründet, Vorlage verfallenes hundertjähriges Sanheyuan, eigenhändige Renovierung durch He Peijun und Cousin Gu Mengwei (古孟偉).
+[^9]: [Yuanjian Magazine: Taiwans schönstes Gästehaus – „Himmelsgarten“ inmitten der Wälder (22.03.2014)](https://www.gvm.com.tw/article/25835) — Der „Himmelsgarten“ befindet sich im Daan-Berggebiet der Stadt Zhushan, wurde 2005 gegründet und war zuvor ein verfallenes, hundert Jahre altes Haus, das von He Peijun und seinem Cousin Gu Meng-wei eigenhändig renoviert wurde.
 
-[^10]: [Future City @ Tianxia: Alter Bahnhof wird Eisdessert-Laden, lockt 600 Menschen zum Bergdorf-Austausch (08.10.2019)](https://futurecity.cw.com.tw/article/1002) — He Peijun bei Urban Governance Innovation Salon: erstes Fachwissen-gegen-Unterkunft-Jahr 600+ Teilnehmer, 12 Mikrofilme, 4 Kulturprodukte, 2 Webseiten; 5.500+ Bambusstreifen für 2. Stock Restaurant, 1. Stock Eisdessert-Laden; Busse kehren zum Bahnhof zurück.
+[^10]: [Future City @天下: Alter Bahnhof zum Eisladen umgewandelt, zieht 600 Menschen für Workations in das Bergdorf (08.10.2019)](https://futurecity.cw.com.tw/article/1002) — He Peijun bei einem Austausch im Salon für urbane Governance-Innovation: Spezialisierung auf Workations mit über 600 Besuchern im ersten Jahr, Produktion von 12 Kurzfilmen, 4 Kreativprodukten und 2 Websites; Umgestaltung des Restaurants im zweiten Stock und der Eisdiele im ersten Stock des Bahnhofs mit über 5.500 Bambusstreifen; Busse kehren zum Bahnhof zurück.

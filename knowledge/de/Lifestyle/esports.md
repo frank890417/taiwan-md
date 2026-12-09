@@ -1,6 +1,6 @@
 ---
-title: 'E-Sport: Vom Netzcafé-Jungen zur Weltbühne – Taiwans Arena der Resilienz und Chancen'
-description: 'Der TPA-Sieg 2012 entfachte einst die Leidenschaft für E-Sport in Taiwan, doch die Branchenentwicklung verlief nicht reibungslos. Von den Schwierigkeiten von Cheng-Cheng Tseng (Toyz) bis zur E-Sport-Gesetzgebung suchte Taiwans E-Sport zwischen Ruhm und Herausforderungen nach seiner Positionierung und zeigte in der globalen Hardware-Lieferkette, in diversen Communities und im KI-Trend seine einzigartige Resilienz und unendlichen Chancen.'
+title: 'E-Sport: Vom Internetcafé-Jungen zur Weltbühne – Taiwans Arena der Resilienz und Chancen'
+description: '2012 besiegten die Taipei Assassins (TPA) im Finale der League-of-Legends-Weltmeisterschaft in Los Angeles das südkoreanische Team Azubu Frost mit 3:1 und holten den Titel. Schon 2001 gewann Tseng Cheng-cheng bei den World Cyber Games im Spiel Age of Empires II und wurde damit Taiwans erster E-Sport-Weltmeister, arbeitete danach zeitweise als Möbelpacker für monatlich NT$20.000. 2017 nahm der Legislativ-Yuan per Drittlesung eine Gesetzesänderung vor, die die E-Sport-Branche in die Sportindustrie eingliederte. Die durchschnittliche Karriere eines Profis dauert lediglich etwa fünf Jahre. Abseits der Wettkämpfe kontrollieren die vier taiwanesischen Hersteller ASUS, MSI, Gigabyte und ASRock mehr als 75 % des weltweiten Mainboard-Markts. Der Glanz von Taiwans E-Sport geht stets mit den Wachstumsschmerzen der Branche einher.'
 date: 2026-05-11
 category: 'Lifestyle'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Taiwan',
     'League of Legends',
     'TPA',
-    'Toyz (Cheng-Cheng Tseng)',
+    'Tseng Cheng-cheng',
     'Sportindustrie',
     'E-Sport-Hardware',
     'Kampfspiele',
@@ -27,10 +27,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/電競.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:e2d50ea1d51f4c24'
 sourceBodyHash: 'sha256:4fe3e0718f755e56'
-translatedAt: '2026-11-19T02:27:35.508867+00:00'
+translatedAt: '2026-12-09T02:51:27.347138+00:00'
 ---
 
 # E-Sport: Vom Internetcafé-Jungen auf die Weltbühne – Taiwans Arena der Resilienz und Chancen
