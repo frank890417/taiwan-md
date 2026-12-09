@@ -1,18 +1,18 @@
 ---
-title: 'Diputados de lista de partido en el Legislativo: 1,1 millones de votos para 3 escaños, 350.000 votos sin un solo escaño'
-description: 'En el recuento del 13 de enero de 2024, el New Power Party obtuvo 353.412 votos de partido y no consiguió ningún escaño de lista, tras haber obtenido 3 escaños con 1.098.100 votos hace cuatro años. La Constitución establece un umbral del 5% para los 34 escaños de lista; proporcionalmente, un 2,94% bastaría para un escaño, pero los votos entre ambos valores no se convierten en escaños, aumentando la proporción de los partidos que superan el umbral. La Interpretación n.º 721 declaró constitucional este umbral en 2014, aunque los magistrados del Tribunal Constitucional debatieron con sus propios datos sobre a quién bloqueaba realmente.'
+title: 'Diputados de lista nacional del Yuan Legislativo: 1,10 millones de votos consiguen 3 escaños, 350 mil votos no consiguen ninguno'
+description: 'El 13 de enero de 2024, tras el recuento, el Partido del Poder de la Era obtuvo 353.412 votos de lista, sin conseguir ningún escaño de lista nacional; cuatro años antes, con 1.098.100 votos, había logrado 3 escaños. La Constitución establece un umbral del 5 % para los 34 escaños de lista nacional; por proporción pura, alrededor del 2,94 % bastaría para un escaño, pero los votos que quedan entre ambos porcentajes no se traducen en escaños, sino que amplifican la proporción de los partidos que superan el umbral; en 2020, el 13,69 % de los votos de lista de partidos que no superaron el umbral no se convirtieron en escaños. La Interpretación No 721 del Consejo de Grandes Jueces declaró constitucional el umbral en 2014, pero las opiniones de los grandes jueces discrepan en las cifras, discutiendo cuántas personas quedaron realmente excluidas.'
 date: 2026-10-23
 category: 'Politics'
 tags:
   [
     'Política',
-    'Legislativo',
-    'Diputados de lista',
-    'Votos de partido',
+    'Yuan Legislativo',
+    'Diputados de lista nacional',
+    'Votos de lista',
     'Umbral del 5%',
-    'Sistema de voto dual por distrito',
-    'Interpretación n.º 721',
-    'New Power Party',
+    'Sistema de dos votos en circunscripción uninominal',
+    'Interpretación No 721',
+    'Partido del Poder de la Era',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -20,7 +20,7 @@ featured: false
 lastVerified: 2026-10-23
 lastHumanReview: false
 image: '/article-images/politics/legislative-yuan-chamber-gate.webp'
-imageAlt: 'Entrada principal de la sala de sesiones del Legislativo'
+imageAlt: 'Puerta principal del hemiciclo del Yuan Legislativo'
 imageCredit: '宙龍 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%AB%8B%E6%B3%95%E9%99%A2%E8%AD%B0%E5%A0%B4%E6%AD%A3%E9%96%80.jpg'
@@ -32,10 +32,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Politics/立法院不分區立委.md'
-sourceCommitSha: '32789bc38'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4963c1d92fad5520'
 sourceBodyHash: 'sha256:7286e57028da8d03'
-translatedAt: '2026-10-24T01:32:39+08:00'
+translatedAt: '2026-12-09T01:50:28.003001+00:00'
 ---
 
 > **Resumen en 30 segundos:** De los 113 escaños del Legislativo, 34 son diputados de lista (no circunscritos), determinados por los votos de partido; un partido debe superar el 5% de los votos para obtener escaños[^1]. Según la proporción de los 34 escaños, aproximadamente un 2,94% de los votos bastaría para un escaño, pero los votos situados entre ambos valores son excluidos, y los escaños restantes se recalculan según la proporción de los partidos que superaron el umbral. En 2020, el 13,69% de los votos de partido no se tradujeron en escaños; en 2024, fue el 7,18%[^3][^5]. En 2014, mediante la Interpretación n.º 721, los magistrados declararon constitucional este umbral, aunque en las opiniones de la misma resolución se debatió con cifras distintas sobre a cuántas personas bloqueaba realmente[^2].

@@ -1,15 +1,15 @@
 ---
-title: 'El Centro Nacional de Artes Escénicas Wei-Wu-Ying: Cómo un cuartel militar se convirtió en un teatro sin muros'
-description: 'En 1992, un movimiento social sacó al Cuartel Wei-Wu-Ying de Kaohsiung de su destino como terreno militar y lo devolvió al debate público; el 13 de octubre de 2018, tras 15 años y una inversión de 10.750 millones de yuanes, se inauguró. Cuatro salas se ocultan bajo un tejado similar a un árbol de banyán, pero la verdadera pregunta que este edificio intenta responder es si el arte puede convertirse en el día a día de la ciudad antes incluso de vender entradas.'
+title: 'Centro Nacional de Artes y Cultura de Weiwuying: Cómo un cuartel militar se convirtió en un teatro sin muros'
+description: 'En 1992, el Weiwuying de Fengshan, Kaohsiung, era todavía un cuartel militar separado de la ciudad por altos muros. La sociedad civil inició el "Movimiento de la Revolución Verde del Sur" para luchar por la creación de un parque urbano y un recinto de espectáculos de nivel internacional en el sur. El 13 de octubre de 2018, tras 15 años de construcción y una inversión de aproximadamente NT$10.75 mil millones, se inauguró este Centro Nacional de Artes y Cultura. La arquitecta holandesa Francine Houben se inspiró en los antiguos árboles banyan para diseñar un techo compuesto por 4,560 paneles metálicos que alberga la ópera, la sala de conciertos, el teatro y la sala de espectáculos, con una capacidad total combinada de 5,984 asientos. La Plaza del Banyan bajo el techo está abierta las 24 horas, permitiendo que la gente pasee o practique tai chi incluso antes de comprar una entrada.'
 date: 2026-08-14
 category: 'Art'
 tags:
   [
-    'Wei-Wu-Ying',
+    'Weiwuying',
     'Kaohsiung',
     'Arquitectura',
     'Artes escénicas',
-    'Igualdad cultural',
+    'Equidad cultural',
   ]
 subcategory: '表演藝術'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'Art/衛武營.md'
-sourceCommitSha: '7fddc5077'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:839c2636244d1802'
 sourceBodyHash: 'sha256:55b6ef5e6d0d8a5c'
-translatedAt: '2026-09-11T17:26:58+08:00'
+translatedAt: '2026-12-09T01:21:34.422662+00:00'
 ---
 
 > **Resumen en 30 segundos:** El Centro Nacional de Artes Escénicas Wei-Wu-Ying se encuentra en Fengshan, Kaohsiung; su前身 (antecedente) fue un terreno militar fuertemente custodiado, que se inauguró oficialmente el 13 de octubre de 2018. Cuenta con un teatro de ópera, una sala de conciertos, un teatro dramático y una sala de espectáculos, pero se niega a ser una caja a la que solo se pueda acceder comprando entradas: la Plaza del Banyán bajo el tejado permite que el paseo, el taichí, el yoga, el piano público y las actuaciones compartan el mismo espacio. El verdadero desafío de este edificio nunca ha sido solo cuántos espectadores puede albergar, sino cómo una instalación cultural de nivel nacional puede ser utilizada realmente por la ciudad.

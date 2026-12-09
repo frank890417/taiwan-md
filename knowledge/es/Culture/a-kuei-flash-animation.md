@@ -1,16 +1,16 @@
 ---
-title: 'Animación de A-Kui: Cómo un personaje de Flash entró en las clases de informática, los discos y las campañas de prevención sanitaria de los taiwaneses'
-description: 'En 1999, Chang Jung-kuei y Chunshui Tang crearon a A-Kui con Flash: un personaje de rostro redondo y voz peculiar. De los videos compartidos por correo a los discos, el cine, los sitios web japoneses y las campañas contra el SARS, la pregunta que deja A-Kui es: cuando un sitio web deja de actualizarse, ¿en qué se apoya un personaje de internet para seguir vivo en la memoria de los taiwaneses?'
+title: 'Animación de Ah Gui: Cómo un personaje de Flash llegó a las clases de informática, los discos y la prevención de epidemias en Taiwán'
+description: 'En 1999, Chang Jung-gui fundó Chun Shui Tang Technology and Entertainment, creando con Flash a Ah Gui, un personaje de cara redonda y voz peculiar cuyas animaciones cortas de pocos minutos eran fáciles de compartir entre compañeros. En 2001, el disco "El paraíso feliz de Ah Gui" dejó el destino del personaje al voto de los internautas mediante la campaña "Un voto por persona para salvar al rehén", lo que provocó sobrecargas en el servidor en varias ocasiones. Ah Gui también apareció en la película "Ah Gui te pega", lanzó sitios web en Japón y China, y en 2003 presentó la "Guía de Ah Gui contra el SARS" para enseñar a los niños a usar mascarillas, lavarse las manos y medirse la temperatura. Aunque su sitio web oficial ha dejado de actualizarse, muchas personas aún lo reconocen por su voz y algunos fragmentos.'
 date: 2026-09-02
 category: 'Culture'
 tags:
   [
-    'Animación de A-Kui',
+    'Animación de Ah Gui',
     'Flash',
-    'Chunshui Tang',
-    'Chang Jung-kuei',
+    'Chun Shui Tang',
+    'Chang Jung-gui',
     'Cultura de internet',
-    'Animación de Taiwán',
+    'Animación taiwanesa',
   ]
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '「全球首部全 Flash 電影」與「亞洲十大傑出人物」均以資料來源的記錄方式保守轉述，避免把跨來源的宣稱寫成無爭議定論。'
   whos_pushing_back: '熟悉 Flash 歷史的人可能認為阿貴的技術創新被高估。保存研究者也會提醒，官方網站停止更新後，社群記憶不能代替原始檔案。'
 translatedFrom: 'Culture/阿貴動畫.md'
-sourceCommitSha: '8730173b1'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:e24d7260c5b6a2bc'
 sourceBodyHash: 'sha256:00444a759deb7a89'
-translatedAt: '2026-09-10T23:37:21+08:00'
+translatedAt: '2026-12-09T01:28:39.519354+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 1999, Chang Jung-kuei y Chunshui Tang crearon a A-Kui con Flash. Este personaje de rostro redondo y voz peculiar, primero se difundió como un video corto compartido en redes, luego entró en videojuegos en línea, discos, cine e incluso se convirtió en el protagonista de las campañas de prevención del SARS en 2003. Lo más memorable de A-Kui no es que estuviera en todas partes, sino que permitió a los taiwaneses ver por primera vez: un personaje de internet puede ser criado colectivamente por su audiencia, pero también puede quedar reducido a solo su voz y algunos fragmentos cuando el sitio web deja de actualizarse. [^1] [^2] [^3]
