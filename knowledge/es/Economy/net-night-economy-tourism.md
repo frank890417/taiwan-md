@@ -1,22 +1,30 @@
 ---
-title: 'NET: De inventario de exportación al armario nacional, la historia más misteriosa de una marca local'
-description: "Fundada en 1991, NET comenzó con el inventario de exportación del 'Centro Comercial para Madres', y ha perdurado durante treinta años bajo la presión de la moda rápida. No es solo la marca de ropa local con más tiendas en Taiwán; también se ha convertido en un mito comercial lleno de calidez en el corazón de los taiwaneses debido a sus 15 años de 'donaciones corporativas' y la reciente disputa por la propiedad del Centro Comercial East Coast de Keelung."
+title: 'NET: del stock de exportación al armario nacional, la marca de moda local más enigmática'
+description: 'A finales de la década de 1960, Huang Teng-long, originario de una familia campesina de Dongshi, Yunlin, fundó en Keelung el «Supermercado para Amas de Casa», que vendía el inventario sobrante de exportación. En 1991 fundó su propia marca NET; la primera tienda abrió en la calle Nanjing Este de Taipéi, y en 1993 cambió el nombre de todos los Supermercados para Amas de Casa. Tras la entrada de marcas internacionales de moda rápida en Taiwán, en 2019 asumió el alquiler mensual de NT$3,2 millones del veterano restaurante Yongfu Lou en el distrito este, que había cerrado, y en 2024 los ingresos superaron los NT$8.000 millones. Desde 2009, cada año antes del Año Nuevo Lunar cierra una hora para atender exclusivamente a niños de familias vulnerables; a principios de 2024 entabló una batalla legal con el gobierno municipal de Keelung por los derechos de propiedad de la Plaza de la Costa Este de Keelung.'
 date: 2026-07-22
 category: 'Economy'
+tags:
+  [
+    'NET',
+    'marca taiwanesa',
+    'industria de la moda',
+    'empresa social',
+    'Plaza de la Costa Este de Keelung',
+  ]
 subcategory: '企業列傳'
-tags: ['NET', '台灣品牌', '服飾產業', '社會企業', '基隆東岸廣場']
-readingTime: 28
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-07-22
 lastHumanReview: false
-featured: false
+readingTime: 28
+relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/NET.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:34ffbb88716e1c90'
 sourceBodyHash: 'sha256:401833a7ed0b48dd'
-translatedAt: '2026-07-23T23:06:50+08:00'
-author: 'Taiwan.md Contributors'
+translatedAt: '2026-12-09T03:21:51.587935+00:00'
 ---
 
 > **Resumen de 30 segundos:** NET (Zhu Fu Clothing), una marca local de Taiwán, se originó en los 'Centros Comerciales para Madres' de la década de 1960. Sobrevivió hasta hoy después de que gigantes internacionales como Uniqlo y Zara entraran al mercado. Lo más conocido de NET no es su diseño, sino su responsabilidad social discreta pero profunda: donar ropa a los necesitados durante 15 años consecutivos. Sin embargo, esta empresa, siempre modesta, ha llegado recientemente a litigios con el gobierno debido a la disputa por la propiedad del Centro Comercial East Coast de Keelung, mostrando su esencia de marca "suave pero resistente".

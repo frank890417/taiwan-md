@@ -1,15 +1,15 @@
 ---
-title: 'Tamkang High School: Một khuôn viên trường học, cách nào tóm tắt lịch sử giáo dục hiện đại của Đài Loan'
-description: 'Điều mà Tamkang High School xứng đáng được viết, không phải là tuổi của trường, mà là nó đã để lại sự xung đột giữa giáo dục tuân huyndon, giáo dục nữ đồng, và hệ thống thực dân trên cùng một khuôn viên trường học.'
+title: 'Đàn Giang Trung học: Một khuôn viên trường học, làm sao cô đọng được lịch sử giáo dục hiện đại Đài Loan'
+description: 'Tháp bát giác hoàn thành năm 1925 có lẽ là ấn tượng đầu tiên sâu sắc nhất của nhiều người đối với Đàn Giang Trung học. Trường học này ở Đàn Thủy thường lấy năm 1914 làm thời điểm thành lập chính thức, nguồn gốc lại phải truy nguyên đến Học đường Oxford do Mã Hiệp thành lập năm 1882 và Học đường Nữ Đàn Thủy năm 1884. Từ năm 1936, chính quyền thuộc địa Nhật Bản tiếp quản, sau khi được cấp phép chính thức năm 1938, mới được đưa vào thể chế chính quy cho phép thi cử thăng cấp đầy đủ hơn. Sau chiến tranh, hai trường nam nữ trải qua sự sáp nhập, tách biệt và tái hợp nhất, trở thành Trường Trung học Cao cấp Tư nhân Đàn Giang ngày nay, để lại truyền giáo, giáo dục nữ giới và thống trị thuộc địa cùng một khuôn viên trường học.'
 date: 2026-03-24
 category: 'History'
 tags:
   [
-    'Tân Trúc',
-    'Tamkang High School',
-    'lịch sử giáo dục',
-    'Thái Anh Văn',
-    'thời kỳ thực dân Nhật',
+    'Đàn Thủy',
+    'Đàn Giang Trung học',
+    'Giáo dục sử',
+    'Mã Hiệp',
+    'Nhật trị thời kỳ',
   ]
 subcategory: '殖民與帝國'
 author: 'Terry'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/淡江中學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:6515803df49cd854'
 sourceBodyHash: 'sha256:68be41dd8378b384'
-translatedAt: '2026-07-26T11:16:39+08:00'
+translatedAt: '2026-12-09T02:17:56.369733+00:00'
 ---
 
 > **30 giây tổng quan:**

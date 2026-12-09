@@ -1,13 +1,13 @@
 ---
-title: 'Carte culturelle des 16 peuples autochtones de Taïwan'
-description: "« 16 » n'est pas un chiffre né de lui-même — c'est le fruit d'une négociation. Des 210 000 Amis aux 441 Kanakanavu, la richesse culturelle des peuples autochtones de Taïwan dépasse de loin n'importe quel registre officiel."
+title: 'Carte culturelle des 16 tribus autochtones de Taïwan'
+description: "Plus de 620 000 personnes sont enregistrées comme autochtones de Taïwan, soit environ 2,6 % de la population totale. Parmi elles, les Amis comptent environ 210 000 personnes, tandis que les Kanakanavu ne sont que 441. Le chiffre « 16 » est le résultat de négociations politiques : les Seediq n'ont été officiellement reconnus comme distincts des Atayal qu'en 2008, et on estime que des dizaines de milliers de descendants des Siraya attendent toujours une reconnaissance officielle. La saison de la pêche au poisson volant des Yami, le chant polyphonique des Bunun, les cérémonies quinquennales des Paiwan, ainsi que la plupart des langues autochtones en danger, constituent une carte culturelle évolutive qui n'est pas encore une version définitive."
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
     'peuples autochtones',
     'culture',
-    'cérémonies',
+    'festivals',
     'langues',
     'création contemporaine',
   ]
@@ -20,10 +20,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民族16族文化地圖.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:36ecabdcaffefea4'
 sourceBodyHash: 'sha256:561ea7184d1651ca'
-translatedAt: '2026-11-05T07:01:52.206345+00:00'
+translatedAt: '2026-12-09T02:07:07.800647+00:00'
 ---
 
 # Carte culturelle des 16 peuples autochtones de Taïwan

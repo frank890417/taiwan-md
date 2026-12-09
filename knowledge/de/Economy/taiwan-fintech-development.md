@@ -1,16 +1,17 @@
 ---
-title: 'Die Entwicklung der FinTech-Szene in Taiwan'
-description: 'Als ein Wall-Street-Whiz vor zehn Jahren zurückkehrte, um in Taiwan eine mobile Zahlungs-App zu gründen, endete er 2025 mit geräumten Konten unter tausend Euro – ein Symbol für Taiwans FinTech-Dekade zwischen „Open for Innovation“ und „Crash for Control“.'
+title: 'Entwicklung des Finanztechnologiesektors in Taiwan'
+description: 'Im Juli 2025 beschlagnahmte ein Gericht die Muttergesellschaft von Jiekou Pay; die Gesamtsumme auf fünf Bankkonten belief sich auf weniger als NT$1.000. Der Gründer ist Hu Yijia, der 2015 nach Taiwan zurückkehrte, um ein Unternehmen zu gründen, und von den Medien als „Wall Street Golden Boy“ bezeichnet wurde. Im selben Jahrzehnt verabschiedete Taiwan mit dem „Fintech Innovation Sandbox Act“ das erste Gesetz dieser Art in Asien, um regulatorische Sandkästen zu schaffen. Bis Ende 2025 erreichte die Zahl der Nutzer von E-Payment-Konten 34,45 Millionen, während drei reine Online-Banken kumulierte Verluste von über NT$9 Milliarden verzeichneten. Eine zu lockere Regulierung könnte das nächste Jiekou hervorbringen, eine zu strenge würde Innovationen im Sandkasten ersticken.'
 date: 2026-04-06
 category: 'Economy'
 tags:
   [
+    'Finanztechnologie',
     'FinTech',
-    'Digitale Banken',
-    'Mobile Zahlungen',
-    'Regulierungs-Sandbox',
+    'Digitales Banking',
+    'Mobile Payment',
+    'Regulatorische Sandbox',
     'Reine Online-Banken',
-    'Elektronische Zahlungen',
+    'E-Payment',
   ]
 subcategory: '金融與科技'
 author: 'Taiwan.md'
@@ -21,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣金融科技發展.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4a1f10aaddce056e'
 sourceBodyHash: 'sha256:7f55fdd7f7687d07'
-translatedAt: '2026-11-18T16:04:34.473152+00:00'
+translatedAt: '2026-12-09T03:12:08.537000+00:00'
 ---
 
 # Die Entwicklung der FinTech-Szene in Taiwan

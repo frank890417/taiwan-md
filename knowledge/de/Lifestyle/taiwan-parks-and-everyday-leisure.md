@@ -1,16 +1,10 @@
 ---
-title: 'Taiwans Parks und tägliche Freizeit'
-description: 'Im Daan-Waldpark am frühen Morgen üben Senioren Tai Chi und Waidan Gong zur traditionellen Musik, nachmittags spielen Eltern mit ihren Kindern, abends spazieren Berufstätige nach der Arbeit, und nachts gehört der Park den Hundegängern und jenen Seelen, die Ruhe suchen; ein und derselbe Park wechselt zu verschiedenen Zeiten seine Nutzer, bildet ein soziales Feld generationsübergreifender Nutzung und spiegelt den Rhythmus und die Wärme des taipeier Großstadtalltags wider.'
+title: 'Taiwans Parks und der Alltag in der Freizeit'
+description: 'Um halb sechs Uhr morgens leuchten die Straßenlaternen im Daan-Forest-Park in Taipeh noch, während aus den Lautsprechern traditionelle Musik schallt und bereits über zwanzig Senioren am Teich Tai Chi praktizieren. Der frühe Morgen gehört den Älteren, der Nachmittag den Eltern mit Kindern, der Abend den Berufstätigen nach der Arbeit und die späte Nacht den Hundebesitzern – derselbe Park fungiert abwechselnd als gemeinschaftliches Wohnzimmer für verschiedene Bevölkerungsgruppen. Ende 2015 starteten Eltern die „Charaktervolle Parks“-Bewegung, um die einheitlichen Standard-Spielgeräte durch inklusive Spielplätze zu ersetzen; die Verhandlungen darüber, wie die Ausstattung verteilt werden sollte, machten den Park zudem zu einem Spiegelbild der Basisdemokratie.'
 date: 2026-03-18
 category: 'Lifestyle'
 tags:
-  [
-    'Parks',
-    'Freizeit',
-    'Sozialkultur',
-    'generationsübergreifend',
-    'Alltagsleben',
-  ]
+  ['Parks', 'Freizeit', 'Sozialkultur', 'Generationenübergreifend', 'Alltag']
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md'
 featured: false
@@ -19,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣公園與日常休閒.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:5711dca50c2efd19'
 sourceBodyHash: 'sha256:62cca1f3ce3fb047'
-translatedAt: '2026-10-15T21:31:54.432668+00:00'
+translatedAt: '2026-12-09T05:51:51.869492+00:00'
 ---
 
 # Taiwans Parks und der Alltag der Freizeit

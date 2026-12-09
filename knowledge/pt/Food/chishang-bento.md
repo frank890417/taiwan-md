@@ -1,16 +1,16 @@
 ---
-title: 'Chishang Bento: da caixa de madeira na plataforma ao sinônimo do arroz de Taiwan'
-description: 'De duas bolas de arroz embrulhadas em folhas de bambu na plataforma no final do período colonial japonês, até uma rede de marcas ramificada, o Chishang Bento usou oitenta anos para transformar o nome de uma estação no leste de Taiwan no mais alto padrão do arroz taiwanês. A caixa de madeira fina é um sistema de gestão de humidade; o incidente do arroz com cádmio de 1982 foi o ponto de virada na transferência da hegemonia do arroz do rio Choshui para o vale longitudinal de Hualien-Taitung; a onda de falsificações de 1996 forçou a emissão da primeira marca de certificação de indicação geográfica de Taiwan.'
+title: 'Chishang Bento: das caixas de madeira na plataforma ao sinônimo da culinária de arroz de Taiwan'
+description: "Durante a era Showa, a linha Hualien-Taitung levava oito horas para ir de Hualien a Taitung de trem a vapor; as duas bolas de arroz embrulhadas em folhas de bambu na plataforma da estação de Chishang foram o ponto de partida do arroz de Chishang. Em 1962, entrou-se na era das caixas de madeira; os poros da madeira absorviam o excesso de umidade do arroz, preservando a textura 'Q' elástica do arroz 'Feia Bonita' nº 139 de Kaohsiung. Após o incidente do arroz com cádmio em 1982, as coordenadas do bom arroz mudaram do rio Zhuoshui para o Vale Longitudinal de Hualien-Taitung; em 1996, a onda de falsificações atingiu o pico, e a Prefeitura de Chishang promoveu em 2005 a primeira marca de certificação de indicação geográfica de Taiwan."
 date: 2026-08-06
 category: 'Food'
 tags:
   [
     'Arroz de Chishang',
     'Bento ferroviário',
-    'Wu Tao',
+    'Gourmet',
     'Cultura de Taitung',
-    'História alimentar',
-    'Arroz do rio Choshui',
+    'História da culinária',
+    'Arroz do rio Zhuoshui',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/池上便當.md'
-sourceCommitSha: 'a5f19502c'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:7c102d9a72b4f209'
 sourceBodyHash: 'sha256:5f29317bb49115c6'
-translatedAt: '2026-08-09T15:02:43+08:00'
+translatedAt: '2026-12-09T03:39:34.667323+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A partir de duas bolas de arroz embrulhadas em folhas de bambu na plataforma no final do período colonial japonês, o Chishang Bento usou oitenta anos para transformar o nome de uma estação no leste de Taiwan no mais alto padrão da culinária de arroz de Taiwan. É um preciso "sistema de gestão de humidade" — a caixa de madeira fina absorve a humidade, preservando a textura Q elástica do arroz "Feia Bonita" Kaohsiung 139. Sob a sombra da poluição industrial ocidental e do incidente do arroz com cádmio nos anos 1980, o arroz de Chishang, valendo-se das fontes de água puras do vale longitudinal oriental, completou a transferência histórica da hegemonia do bom arroz das mãos do "arroz do rio Choshui".

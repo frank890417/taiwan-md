@@ -1,6 +1,6 @@
 ---
-title: 'Água encanada de Taiwan: um século de engenharia e ansiedade com a seca por trás da torneira'
-description: 'Em 1885, Taipei já tinha poços, filtração e desinfecção; em 2026, ainda tratamos a torneira como ruído de fundo. Dos canais da era japonesa à fundação da Taiwan Water Corporation em 1974, passando pela seca, vazamentos e poluição da água bruta, este artigo questiona algo cotidiano, mas não trivial: quanta engenharia pública uma gota de água precisa percorrer para surgir na hora certa ao girar a torneira.'
+title: 'Água encanada em Taiwan: um projeto centenário por trás das torneiras e a ansiedade com a seca'
+description: 'No início do pós-guerra, a taxa de cobertura de água encanada em Taiwan era de cerca de 10%, chegando a 93,1% em 2013. O abastecimento público de Taipei começou entre 1885 e 1890, durante o período de Liu Ming-chuan, com a perfuração de poços, filtragem e desinfecção dentro da cidade; seguido pelo projeto da fonte de água do rio Xindian em 1907, até a fusão de 128 estações de tratamento de toda a província para a criação da Companhia de Água de Taiwan em 1974. Por trás das torneiras, conectam-se tubulações com uma taxa de vazamento de 13,10% em 2022, decisões de alocação durante períodos de seca e captações onde quase um quarto do curso superior não possui zonas de proteção de qualidade e quantidade de água. O ato de abrir a torneira é um contrato público renovado todos os dias.'
 date: 2026-08-17
 category: 'Geography'
 tags:
@@ -20,13 +20,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/自來水.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:864c8353d91be2c4'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:e131a5138ee829f9'
 sourceBodyHash: 'sha256:300f2a84fb69ef78'
-translatedAt: '2026-11-05T16:44:46.947306+00:00'
+translatedAt: '2026-12-09T02:57:29.409973+00:00'
 ---
 
-> **Visão geral em 30 segundos:** Entre 1885 e 1890, Taipei já ensaiava a abertura de poços, filtração e desinfecção para abastecimento público. A obra do manancial do rio Xindian em 1907 trouxe a água encanada moderna para a cidade. No pós-guerra, a taxa de cobertura de água encanada em toda a ilha subiu de cerca de 10% para 93,1% em 2013, mas a água não se tornou por isso algo que «simplesmente aparece». A torneira de hoje ainda está ligada a captações, estações de tratamento, dezenas de milhares de quilômetros de tubulações, gestão inter-regional e às escolhas difíceis de cada seca.
+> **Resumo em 30 segundos:** Entre 1885 e 1890, Taipei já apresentava tentativas de abastecimento público por meio da perfuração de poços, filtragem e desinfecção. O projeto da fonte de água do rio Xindian, em 1907, trouxe a água encanada moderna para a cidade. Após a guerra, a taxa de cobertura de abastecimento de água em todo o Taiwan saltou de cerca de 10% para 93,1% em 2013, mas isso não significa que a água se tornou algo que "aparece naturalmente". Por trás de cada torneira hoje, ainda existem captações, estações de tratamento, dezenas de milhares de quilômetros de tubulações, despacho inter-regional e as escolhas difíceis feitas a cada período de seca.
 
 ## Antes de girar a torneira
 

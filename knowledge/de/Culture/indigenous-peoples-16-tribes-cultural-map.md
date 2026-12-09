@@ -1,9 +1,10 @@
 ---
-title: 'Kulturelle Landkarte der 16 indigenen Völker Taiwans'
-description: 'Die Zahl „16“ ist nicht natürlich gewachsen, sondern das Ergebnis von Verhandlungen. Von den 210.000 Amis bis zu den 441 Angehörigen der Kanakanavu – die kulturelle Tiefe der indigenen Völker Taiwans geht weit über jede offizielle Namensliste hinaus.'
+title: 'Kulturkarte der 16 indigenen Völker Taiwans'
+description: 'Über 620.000 Menschen sind als indigene Völker Taiwans registriert, was etwa 2,6 % der Gesamtbevölkerung entspricht. Darunter befinden sich etwa 210.000 Amis, während die Kanakanavu nur 441 Angehörige zählen. Die Zahl „16“ ist das Ergebnis politischer Verhandlungen: Erst im Jahr 2008 wurde das Volk der Seediq offiziell von der Klassifizierung der Atayal getrennt, und Schätzungen zufolge warten zehntausende Nachfahren der Siraya noch immer auf ihre Anerkennung. Die Fliegender-Fisch-Saison der Yami, die Polyphonie der Bunun, das Fünfjahresfest der Paiwan sowie die vielen vom Aussterben bedrohten Sprachen bilden eine sich stetig verändernde Kulturkarte, die keineswegs eine endgültige Version darstellt.'
 date: 2026-03-29
 category: 'Culture'
-tags: ['Indigene Völker', 'Kultur', 'Feste', 'Sprache', 'Zeitgenössische Kunst']
+tags:
+  ['Indigene Völker', 'Kultur', 'Rituale', 'Sprache', 'Zeitgenössische Kunst']
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +14,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民族16族文化地圖.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:36ecabdcaffefea4'
 sourceBodyHash: 'sha256:561ea7184d1651ca'
-translatedAt: '2026-11-04T21:39:36.922553+00:00'
+translatedAt: '2026-12-09T02:15:54.829503+00:00'
 ---
 
 # Kulturelle Landkarte der 16 indigenen Völker Taiwans

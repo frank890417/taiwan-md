@@ -1,14 +1,14 @@
 ---
-title: 'Cultura de sobremesas geladas de Taiwan'
-description: 'O amor dos taiwaneses por sobremesas geladas é raro no mundo, com lojas lotadas mesmo no inverno; esta cultura remonta à era colonial japonesa com a introdução da tecnologia de fabricação de gelo, passando pela popularização do gelo raspado após a guerra e o surgimento do gelo de neve nas décadas posteriores, Chen Xi de Taichung desenvolveu o gelo de feijão doce inspirado no shigōri japonês, o gelo de manga de Yujing ganhou fama internacional, chegando a impulsionar a indústria de pesca com refrigeração e fabricação de gelo, sendo uma história evolutiva com marcos temporais concretos e rastreáveis.'
+title: 'Cultura de Sobremesas Geladas em Taiwan'
+description: "Mesmo no inverno, com temperaturas de apenas 10 graus, as lojas de gelados em Taiwan continuam cheias. A técnica de fabricação de gelo foi introduzida pelos japoneses durante o período colonial; os primeiros raspados eram de gelo puro. Em 1938, Chen Xi vendia gelado de feijão doce em carrinhos perto da Estação de Comboios de Taichung; em 1946, Chen Dewang começou a vender gelado com carrinhos, o que mais tarde se tornou a famosa Yizhong Fengren Ice. Na década de 1980, o 'Snow Ice' surgiu ao transformar blocos de gelo raspados em uma textura densa como flocos de neve; em 1997, as casas de gelado na rua Yongkang transformaram o gelado de manga fresca no seu carro-chefe, expandindo-se para a China, Japão e Estados Unidos após um novo começo em 2012. As formas mudam, mas a obsessão por comer gelados permanece a mesma."
 date: 2026-03-19
 category: 'Food'
 tags:
   [
     'sobremesas geladas',
-    'gelo de manga',
-    'gelo de neve',
-    'gelo raspado',
+    'gelado de manga',
+    'snow ice',
+    'raspado de gelo',
     'ICE MONSTER',
   ]
 subcategory: '烘焙與甜點'
@@ -17,17 +17,17 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/taipei-mango-shaved-ice.webp'
-imageAlt: 'Gelo de manga de Taipei'
+imageAlt: 'Gelado de manga em Taipei'
 imageCredit: 'SuperMidget（English Wikivoyage） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_mangguobing.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣冰品文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:27df03c894312c34'
 sourceBodyHash: 'sha256:4ecce4b2cd02de2a'
-translatedAt: '2026-10-15T20:34:29.457181+00:00'
+translatedAt: '2026-12-09T05:42:11.545215+00:00'
 ---
 
 # Cultura de sobremesas geladas de Taiwan

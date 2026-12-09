@@ -1,6 +1,6 @@
 ---
-title: 'Pariwisata dan Budaya Hidup Inklusif Segala Usia di Taiwan: Ketika Kemanusiaan Menjadi Fasilitas Tanpa Hambatan'
-description: 'Mengamati dari perspektif keluarga bagaimana masyarakat Taiwan melalui kehangatan kemanusiaan dan fasilitas inklusif, dalam menuju masyarakat super-lansia, mendefinisikan ulang makna "berkeluarga bepergian bersama".'
+title: 'Pariwisata dan Budaya Hidup Inklusif Segala Usia di Taiwan: Ketika Kehangatan Manusia Menjadi Fasilitas Tanpa Hambatan'
+description: 'Pada akhir 2025, populasi Taiwan berusia 65 tahun ke atas mencapai 4.673.155 orang, atau 20,06%, memasuki masyarakat super-lansia, perjalanan dari masyarakat lanjut usia ke sini memakan waktu kurang dari delapan tahun. Regulasi disabilitas direvisi sejak 1980, MRT memiliki lift tanpa hambatan, sektor swasta membangun bus tanpa hambatan pada 2014, Dinas Pariwisata mulai subsidi perjalanan wisata grup tanpa hambatan pada 2024. Di tempat perangkat keras belum sepenuhnya memadai, kekurangannya ditutupi oleh "kemahiran sosial" yang "menyesuaikan situasi": melihat pengguna kursi roda, penyandang disabilitas visual, atau lansia yang membutuhkan bantuan, karyawan toko dan orang asing akan proaktif menulurkan tangan. Perjalanan keluarga tiga generasi, membuat setiap anggota baik penerima perawatan maupun pemberi perawatan.'
 date: 2026-03-23
 category: 'Society'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Society/台灣全齡共融旅遊與生活文化.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:0f023e33872fbd7d'
 sourceBodyHash: 'sha256:feac8eaeb6d3ca9d'
-translatedAt: '2026-11-02T16:19:29.233046+00:00'
+translatedAt: '2026-12-09T03:01:41.092441+00:00'
 ---
 
 > **Ringkasan 30 Detik:**

@@ -1,22 +1,22 @@
 ---
-title: '淡江中学校：一つのキャンパスに凝縮された台湾近代教育史'
-description: '淡江中学校で最も書き値するのは、それが十分に古いということではなく、宣教、女子教育、そして殖民体制の葛藤をすべて一つのキャンパスに留めてきたということです。'
+title: '淡江中学：一つのキャンパスに凝縮された台湾近代教育史'
+description: '1925年に完成した八角塔は、多くの人々にとって淡江中学に対する最も深い第一印象かもしれません。淡水にあるこの学校は、通常1914年を正式な創立年としていますが、その源流は遡ること1882年にマッケイが創設したオックスフォード学堂や、1884年の淡水女学堂にまで及びます。1936年から日本統治政府による接管が始まり、1938年に正式に認可されたことで、進学可能な正規の教育体制へと完全に組み込まれました。戦後、男女両校は合併、分離、そして再統合を経て現在の私立淡江高級中学となり、宣教、女子教育、そして植民地統治の歴史を一つのキャンパスの中に留めています。'
 date: 2026-03-24
-author: 'Terry'
 category: 'History'
+tags: ['淡水', '淡江中学', '教育史', 'マッケイ', '日本統治時代']
 subcategory: '殖民與帝國'
-tags: ['淡水', '淡江中学校', '教育史', 'マッカイ', '日本統治時期']
-readingTime: 8
+author: 'Terry'
+featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-featured: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/淡江中學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:6515803df49cd854'
 sourceBodyHash: 'sha256:68be41dd8378b384'
-translatedAt: '2026-05-01T18:02:56+08:00'
+translatedAt: '2026-12-09T02:16:16.423258+00:00'
 ---
 
 > **30秒概要：**

@@ -1,15 +1,15 @@
 ---
-title: "Suku Hla'alua: Dari 'Tsou Selatan' ke Nama Sendiri, Apa yang Dijaga Upacara Miatungusu"
-description: "Pada 26 Juni 2014, Suku Hla'alua menjadi suku asli ke-15 yang diakui resmi di Taiwan. Ini bukan memutus hubungan dengan suku Tsou, melainkan di antara empat desa Taoyuan, Upacara Miatungusu, dan bahasa suku yang terancam punah, mengembalikan nama yang pernah digabungkan kepada orang-orang yang menggunakannya."
+title: 'Suku La''alua: Dari "Nan Zou" hingga Nama Sendiri, Apa yang Dijaga oleh Festival Kerang Suci'
+description: 'Pada 26 Juni 2014, Eksekutif disahkan untuk melakukan perubahan nama resmi; suku La''alua (Hla’alua), yang sebelumnya dikategorikan sebagai bagian dari suku Tsou dan disebut "Nan Zou", menjadi suku asli ke-15 di Taiwan. Anggota suku berharap hal ini dipahami sebagai "saudara laki-laki yang telah dewasa dan perlu memisahkan diri". Mereka terutama tinggal di Distrik Taoyuan dan Distrik Namasya, Kota Kaohsiung, yang terdiri dari empat desa: Paijian, Meilu, Tazuo, dan Yan''er. Dalam Festival Kerang Suci, pendeta utama mencelupkan kerang suci ke dalam arak, dan perubahan warna cangkang menjadi merah melambangkan bahwa Dewa Kerang telah minum dengan puas. Di tengah celah antara bahasa Bunun dan bahasa Mandarin, bahasa asli suku ini perlahan-lahan kehilangan ruang penggunaannya dalam kehidupan sehari-hari.'
 date: 2026-08-18
 category: 'Culture'
 tags:
   [
-    "Suku Hla'alua",
+    "Suku La'alua",
     "Hla'alua",
-    'Upacara Miatungusu',
+    'Festival Kerang Suci',
     'Suku Asli',
-    'Revitalisasi Bahasa Suku',
+    'Revitalisasi Bahasa Ibu',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/拉阿魯哇族.md'
-sourceCommitSha: '0692df4d6'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:2b7f1bca46070aff'
 sourceBodyHash: 'sha256:136fcbce54ee6de7'
-translatedAt: '2026-10-21T02:07:01.314417+00:00'
+translatedAt: '2026-12-09T02:04:30.302014+00:00'
 ---
 
 > **Ringkasan 30 detik:** Pada 26 Juni 2014, suku Lha'alua dan suku Kanakanavu resmi diakui sebagai suku ke-15 dan ke-16 di Taiwan. Cerita suku Lha'alua bukan hanya soal "pemisahan" administratif: melibatkan empat komunitas di Taoyuan, upacara kudus berbasis cangkang, dan sebuah bahasa yang perlahan-hari memudar di antara bahasa Blung, Mandarin, dan sistem pendidikan. Pengakuan nama sebenarnya bertujuan agar suku bisa bercerita dengan nama dan bahasa sendiri.

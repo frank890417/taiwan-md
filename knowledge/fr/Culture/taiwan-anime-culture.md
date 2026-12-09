@@ -1,31 +1,31 @@
 ---
-title: "La culture taïwanaise du manga et de l'animation"
-description: "Doraemon, Slam Dunk et Sailor Moon étaient le langage commun des adolescents taïwanais dans les années 1980-1990 ; le Fancy Frontier (FF), le plus grand salon de doujinshi de Taïwan, a tenu plus de 40 éditions depuis 1999 et attire plus de cent mille visiteurs par événement ; les cercles de doujinshi et de cosplay ont formé les créateurs de Detention et Devotion — la culture taïwanaise du manga et de l'animation n'est pas une imitation du divertissement importé, c'est la mémoire commune et le terreau créatif de deux générations."
+title: "Culture de l'animation et des mangas à Taïwan"
+description: "En octobre 1979, la chaîne CTS a diffusé pour la première fois la version doublée en mandarin de « Mazinger Z », marquant le début de l'influence de l'animation japonaise sur plusieurs générations. Des œuvres comme « Slam Dunk » ou « Sailor Moon » constituent des souvenirs d'enfance partagés après l'école. En 1999, un groupe de passionnés a organisé le premier festival Kaitake Anime à l'Université nationale de Taïwan ; depuis, plus de 40 éditions ont eu lieu, attirant chacune plus de cent mille visiteurs. Le terme « otaku » est passé d'une connotation péjorative à une identité culturelle neutre, voire positive, tandis que le doujinshi est devenu une plateforme d'apprentissage à faible risque : de nombreux membres des équipes créatives de jeux tels que « Detention » ou « Devotion » sont issus du milieu du doujinshi. Cette culture otaku, bien qu'apparemment marginale, a formé la prochaine génération de talents pour l'industrie créative."
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '網路文化'
 tags:
   [
-    'manga et animation',
+    'animation et manga',
     'culture otaku',
     'cosplay',
     'doujinshi',
-    'Fancy Frontier',
+    'Kaitake Anime Festival',
     'FF',
     'VTuber',
     'sous-culture',
   ]
-readingTime: 9
+subcategory: '網路文化'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
-featured: false
+difficulty: 'beginner'
+readingTime: 9
 translatedFrom: 'Culture/台灣動漫文化.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:4f2929a499d24ac8'
 sourceBodyHash: 'sha256:87f8032127a53d42'
-translatedAt: '2026-05-24T05:06:33+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-09T02:04:01.967895+00:00'
 ---
 
 # La culture taïwanaise du manga et de l'animation

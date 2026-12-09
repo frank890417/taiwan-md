@@ -1,11 +1,11 @@
 ---
 title: 'Inklusives Reisen und Lebensstil für alle Generationen in Taiwan: Wenn Herzlichkeit zur Barrierefreiheit wird'
-description: 'Aus der Perspektiv einer Familie betrachtet: Wie die taiwanische Gesellschaft durch zwischenmenschliche Wärme und inklusive Einrichtungen den Begriff „Reisen als Familie“ auf dem Weg in eine superalternde Gesellschaft neu definiert.'
+description: 'Bis Ende 2025 wird die Zahl der über 65-Jährigen in Taiwan auf 4.673.155 Menschen steigen, was einem Anteil von 20,06 % entspricht und damit den Eintritt in eine superalternde Gesellschaft markiert – ein Prozess, der weniger als acht Jahre nach dem Erreichen der alternden Gesellschaft erfolgt. Die Gesetze für Menschen mit Behinderungen wurden seit 1980 kontinuierlich reformiert: Die MRT verfügt über barrierefreie Aufzüge, im privaten Sektor wurden ab 2014 barrierefreie Busse eingeführt, und die Tourismusbehörde subventioniert seit 2024 barrierefreie Gruppenreisen. Wo die Infrastruktur noch nicht perfekt ist, wird dies durch ein gesellschaftliches Einvernehmen der „situativen Hilfsbereitschaft“ ausgeglichen: Wenn Rollstuhlfahrer, Sehbehinderte oder ältere Menschen Hilfe benötigen, bieten Verkäufer und Fremde proaktiv ihre Unterstützung an. Familienreisen mit drei Generationen unter einem Dach führen dazu, dass jedes Mitglied sowohl Pflegebedürftiger als auch Pflegender ist.'
 date: 2026-03-23
 category: 'Society'
 tags:
   [
-    'Generationenübergreifende Inklusion',
+    'Inklusion aller Generationen',
     'Barrierefreies Reisen',
     'Superalternde Gesellschaft',
     'Familienkultur',
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Society/台灣全齡共融旅遊與生活文化.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:0f023e33872fbd7d'
 sourceBodyHash: 'sha256:feac8eaeb6d3ca9d'
-translatedAt: '2026-11-02T15:24:05.885340+00:00'
+translatedAt: '2026-12-09T03:04:16.061137+00:00'
 ---
 
 > **30-Sekunden-Überblick:**

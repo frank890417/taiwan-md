@@ -1,16 +1,16 @@
 ---
-title: 'Prosa de Taiwan: a paisagem literária redefinida pelas escritoras'
-description: 'Do exílio dos forasteiros à identidade local, do intelectual masculino à voz feminina dominante. Como uma forma literária, a mais próxima da vida cotidiana e difícil de definir, se tornou o suporte da memória afetiva dos taiwaneses?'
+title: 'Prosa de Taiwan'
+description: 'Em 1954, Qi Jun publicou a primeira coletânea de ensaios, "Qin Xin", focada nos pratos feitos pela mãe, conversas com vizinhos e lanches da infância, provando que pequenos detalhes podem carregar profundas emoções e memórias culturais. Desde então, de Lin Hai-yin, Lin Wen-yue e Chang Hsiao-feng até Chien Chen, as escritoras mulheres lideraram esta forma literária mais próxima do cotidiano. Além dos relatos sobre a vida cotidiana, há também a escrita sobre a natureza de Liu Ke-xiang e Wu Ming-yi, e a literatura gastronômica de Jiao Tong e Tsai Chu-er; a proximidade semelhante a cartas e diários, aliada ao apoio da cultura dos suplementos literários, são as razões profundas para essa inversão de gênero.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'prosa',
     'literatura',
-    'história da literatura taiwanesa',
+    'história da literatura de Taiwan',
     'escritoras',
-    'escrita de vida',
-    'escrita natural',
+    'relatos do cotidiano',
+    'escrita sobre a natureza',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣散文.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:9f56c23ee6489760'
 sourceBodyHash: 'sha256:2c9c292fec3fdb34'
-translatedAt: '2026-11-17T22:24:10.640475+00:00'
+translatedAt: '2026-12-09T02:14:23.459729+00:00'
 ---
 
 # Prosa de Taiwan: a paisagem literária redefinida pelas escritoras

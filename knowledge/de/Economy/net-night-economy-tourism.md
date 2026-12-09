@@ -1,12 +1,12 @@
 ---
-title: 'NET: Vom Auslagerungsbestand zum Kleiderschrank der Nation – Die mysteriöse lokale Modemarke'
-description: 'NET, gegründet 1991, begann mit Überbeständen aus „Hausfrauen-Märkten“ in Keelung und hat trotz des Fast-Fashion-Drucks dreißig Jahre überlebt. Sie ist nicht nur die lokal am weitesten verbreitete Modemarke auf Taiwan, sondern auch eine kommerzielle Legende, bekannt für ihre 15 Jahre der „geschlossenen Wohltätigkeit“ und den jüngsten Eigentumsstreit in Keelung East Coast Plaza.'
+title: 'NET: Vom Exportüberschuss zum nationalen Kleiderschrank – die geheimnisvollste heimische Modemarke'
+description: 'In den späten 1960er Jahren gründete Huang Teng-long, der aus einer Bauernfamilie in Dongshi, Yunlin, stammte, in Keelung den „Housewife Market“, der Exportüberschüsse verkaufte. 1991 gründete er seine Eigenmarke NET, das erste Geschäft eröffnete in der Nanjing East Road in Taipei, 1993 benannte er den Housewife Market vollständig um. Nachdem internationale Fast-Fashion-Marken nach Taiwan vorgedrungen waren, übernahm NET 2019 für eine monatliche Miete von NT$3,2 Millionen das geschlossene traditionsreiche Restaurant Yongfu Lou im östlichen Stadtteil, und 2024 übertraf der Umsatz NT$8 Milliarden. Seit 2009 schließt das Unternehmen jeweils eine Stunde vor dem Frühlingsfest, um speziell Kindern aus benachteiligten Familien zu dienen; Anfang 2024 führte es wegen der Eigentumsrechte am Keelung East Coast Plaza einen Rechtsstreit mit der Stadtregierung Keelung.'
 date: 2026-07-22
 category: 'Economy'
 tags:
   [
     'NET',
-    'Marken Taiwan',
+    'Taiwan-Marke',
     'Modeindustrie',
     'Sozialunternehmen',
     'Keelung East Coast Plaza',
@@ -21,10 +21,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/NET.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:34ffbb88716e1c90'
 sourceBodyHash: 'sha256:401833a7ed0b48dd'
-translatedAt: '2026-11-18T17:07:20.884589+00:00'
+translatedAt: '2026-12-09T03:23:31.023484+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Die taiwanesische Modemarke NET (Zhufu Apparel) entstand aus „Hausfrauen-Märkten“ der 1960er Jahre und wurde von ihrem Gründer Huang Teng-lung transformiert, um bis heute zu bestehen, nachdem internationale Giganten wie Uniqlo und Zara auf Taiwan eingedrungen waren. Was NET am meisten bekannt machte, war nicht ihr Designgefühl, sondern ihre unaufdringliche, aber tiefgreifende soziale Verantwortung – die 15 Jahre lang „geschlossene Kleiderabholung“ für benachteiligte Kinder. Doch dieses bisher zurückhaltende Unternehmen geriet kürzlich in einen Eigentumsstreit mit der Regierung bezüglich Keelung East Coast Plaza und zeigte damit seinen Charakter von „sanfter Hartnäckigkeit“.

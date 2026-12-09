@@ -1,18 +1,18 @@
 ---
-title: 'Anggota Legislatif Tidak Terikat Daerah Pemilihan: 1,1 Juta Suara Raih 3 Kursi, 350 Ribu Suara Tidak Dapat Satu Pun'
-description: 'Pada 13 Januari 2024, Era Kekuatan memperoleh 353.412 suara partai namun tidak mendapatkan kursi legislatif tidak terikat daerah pemilihan, sedangkan empat tahun sebelumnya partai yang sama meraih 3 kursi dengan 1.098.100 suara. Konstitusi menetapkan ambang batas 5% untuk 34 kursi tidak terikat daerah pemilihan, sedangkan proporsionalnya sekitar 2,94% sudah cukup untuk satu kursi; suara di antara keduanya tidak dikonversi menjadi kursi, justru memperbesar proporsi partai yang lolos ambang batas. Putusan Mahkamah Konstitusi Nomor 721 Tahun 2014 menyatakan ambang batas tersebut konstitusional, namun para hakim konstitusi dalam opini mereka masing-masing menggunakan data pemilu untuk berdebat siapa yang sebenarnya diblokir oleh ambang batas tersebut.'
+title: 'Anggota Legislatif Tanpa Dapil: 1,1 juta suara mendapat 3 kursi, 350 ribu suara tidak mendapat satu kursi pun'
+description: 'Penghitungan suara pada 13 Januari 2024 menunjukkan New Power Party memperoleh 353.412 suara partai, namun tidak mendapatkan satu pun kursi anggota legislatif tanpa dapil, padahal empat tahun lalu mereka berhasil meraih 3 kursi dengan 1.098.100 suara. Konstitusi menetapkan ambang batas 5% untuk 34 kursi tanpa dapil; secara proporsional sekitar 2,94% sebenarnya sudah cukup untuk satu kursi, namun suara yang berada di antara kedua angka tersebut tidak dikonversi menjadi kursi, melainkan digunakan untuk memperbesar proporsi partai yang telah melewati ambang batas. Pada tahun 2020, sebanyak 13,69% suara partai yang tidak melewati ambang batas tidak mendapatkan kursi sama sekali. Penafsiran Konstitusi No. 721 pada tahun 2014 menyatakan bahwa ambang batas tersebut konstitusional, namun pendapat para hakim konstitusi menggunakan angka yang berbeda-beda dalam memperdebatkan seberapa banyak orang yang sebenarnya terhambat oleh aturan ini.'
 date: 2026-10-23
 category: 'Politics'
 tags:
   [
     'Politik',
-    'Yuan Legislatif',
-    'Anggota Legislatif Tidak Terikat Daerah Pemilihan',
+    'Legislatif',
+    'Anggota Legislatif Tanpa Dapil',
     'Suara Partai',
     'Ambang Batas 5%',
-    'Sistem Dua Suara Daerah Tunggal',
-    'Putusan Mahkamah Konstitusi Nomor 721',
-    'Era Kekuatan',
+    'Sistem Dua Suara di Daerah Pemilihan Tunggal',
+    'Penafsiran Konstitusi No. 721',
+    'New Power Party',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -20,7 +20,7 @@ featured: false
 lastVerified: 2026-10-23
 lastHumanReview: false
 image: '/article-images/politics/legislative-yuan-chamber-gate.webp'
-imageAlt: 'Pintu Utama Ruang Sidang Yuan Legislatif'
+imageAlt: 'Pintu utama ruang sidang Legislatif'
 imageCredit: '宙龍 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%AB%8B%E6%B3%95%E9%99%A2%E8%AD%B0%E5%A0%B4%E6%AD%A3%E9%96%80.jpg'
@@ -32,10 +32,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Politics/立法院不分區立委.md'
-sourceCommitSha: '32789bc38'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4963c1d92fad5520'
 sourceBodyHash: 'sha256:7286e57028da8d03'
-translatedAt: '2026-10-24T02:23:02+08:00'
+translatedAt: '2026-12-09T01:48:15.017005+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Di antara 113 kursi Yuan Legislatif terdapat 34 kursi anggota legislatif tidak terikat daerah pemilihan, yang ditentukan oleh suara partai; partai harus memperoleh minimal 5% suara untuk mendapatkan kursi[^1]. Berdasarkan proporsi 34 kursi, sekitar 2,94% suara sudah cukup untuk satu kursi. Ambang batas 5% menggeser garis ini ke atas sekitar 2 poin persen; suara partai yang berada di antara 2,94% dan 5% dikecualikan, dan kursi yang tersisa dibagikan kembali secara proporsional di antara partai yang lolos ambang batas. Pada 2020, 13,69% suara partai tidak dikonversi menjadi kursi, pada 2024 sebesar 7,18%[^3][^5]. Hakim konstitusi pada 2014 melalui Putusan Nomor 721 menyatakan ambang batas ini konstitusional, namun dalam opini yang sama para hakim berargumen berbeda mengenai berapa banyak pemilih yang sebenarnya diblokir[^2].

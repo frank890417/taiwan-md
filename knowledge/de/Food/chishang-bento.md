@@ -1,16 +1,16 @@
 ---
-title: 'Chishang Bento: Vom Holzfach bis zum Synonym für Reis in ganz Taiwan'
-description: 'Von den Bambusrollen auf dem Bahnsteig am Ende der japanischen Kolonialzeit zu einer expandierenden Kette – Chishang Bento hat in acht Jahrzehnten den Namen eines Bahnhofs im Osten Taiwans zum höchsten Standard des Reises gemacht. Das dünne Holzfach ist ein Feuchtigkeitsmanagementsystem; der Chrom-Reis-Vorfall von 1982 markierte den Wendepunkt, als die Reisherrschaft von der Tsuchi Creek in das Hoa-Dong Valley wechselte, und der Fälschungsboom von 1996 führte zur ersten geografischen Herkunftsmarke Taiwans.'
+title: 'Chishang-Bento: Von der Holzkiste auf dem Bahnsteig zum Synonym für Taiwans Reisgerichte'
+description: 'In der Shōwa-Ära brauchte die Hualien-Taitung-Strecke mit Dampfzügen acht Stunden von Hualien nach Taitung. Die beiden in Bambusblätter gewickelten Reisbällchen auf dem Bahnsteig von Chishang waren der Ausgangspunkt des Chishang-Reisbällchens. 1962 begann die Ära der Holzkisten: Die Holzporen absorbierten die überschüssige Feuchtigkeit des Reises und bewahrten die Q-Textur des Kaohsiung Nr. 139 „Ugly Beauty“ Reises. Nach dem Cadmium-Reis-Skandal 1982 verlagerte sich das Anbaugebiet für guten Reis vom Zhuoshui-Fluss ins Huadong-Tal. 1996 erreichte die Fälschungswelle ihren Höhepunkt; 2005 führte die Gemeindeverwaltung Chishang als erste in Taiwan ein geografisches Herkunftszeichen ein.'
 date: 2026-08-06
 category: 'Food'
 tags:
   [
-    'Chishangreis',
-    'Eisenbahnbento',
-    'Wutao',
-    'TaitungKultur',
-    'Essgeschichte',
-    'TsuchiCreekReis',
+    'Chishang-Reis',
+    'Bahnhofsbento',
+    'Feinschmecker',
+    'Taitung-Kultur',
+    'Esskulturgeschichte',
+    'Zhuoshui-Fluss-Reis',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/池上便當.md'
-sourceCommitSha: 'a5f19502c'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:7c102d9a72b4f209'
 sourceBodyHash: 'sha256:5f29317bb49115c6'
-translatedAt: '2026-09-12T19:24:15+08:00'
+translatedAt: '2026-12-09T03:40:13.023986+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Was als zwei Bambusrollen auf dem Bahnsteig am Ende der japanischen Kolonialzeit begann, hat Chishang Bento in acht Jahrzehnten zum höchsten Standard des Reises für ganz Taiwan gemacht. Es ist ein präzises „Feuchtigkeitsmanagementsystem“ – das dünne Holzfach absorbiert Feuchtigkeit und bewahrt die Q-Elastizität des Reis Nr. 139 aus Kaohsiung. Im Schatten der industriellen Verschmutzung im Westen und dem Chrom-Reis-Vorfall der 1980er Jahre vollzog Chishangreis den historischen Transfer der Reiskönigsherrschaft von der Tsuchi Creek in das östliche Tal, dank der reinen Wasserquellen des Ostens.

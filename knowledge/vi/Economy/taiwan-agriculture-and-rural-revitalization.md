@@ -1,16 +1,16 @@
 ---
-title: 'Nông nghiệp và tái thiết nông thôn tại Đài Loan'
-description: 'Từ giống gạo Hinohara thời Nhật thuộc, cải cách ruộng đất sau chiến tranh, đến nông nghiệp tinh hoa và kinh tế chuỗi thực phẩm ngày nay, nền nông nghiệp của hòn đảo này đã chuyển mình từ vương quốc lúa gạo sản lượng lớn sang một hình mẫu mới kết hợp giữa sáng tạo và bền vững.'
+title: 'Nông nghiệp và tái sinh nông thôn Đài Loan'
+description: 'Trong ruộng hành tại xã Tam Tinh, huyện Giâm Lan, một thanh niên 33 tuổi quay về quê dùng điện thoại trực tiếp thu hoạch, giới thiệu hành Tam Tinh hữu cơ, người tiêu dùng ở Đài Bắc ở đầu màn hình kia đã đặt hàng trước. 50 năm trước, nông dân còn lo lắng vì năng lực sản xuất lúa dư thừa, thanh niên lớn 떠나 quê hương đến nhà máy làm việc. Giữa hai thời điểm đó là "Kế hoạch Nông nghiệp Tinh tế Sức khỏe Xuất sắc" năm 2009, và "Điều lệ Tái sinh Nông thôn" năm 2010 quy định thành lập quỹ NT$150 tỷ. Năm 2024, ngành nông lâm ngư nghiệp sơ cấp chỉ chiếm 1,5% GDP, nhưng tính cả chuỗi giá trị nông thực phẩm thì giá trị sản xuất gộp đạt NT$1744,9 tỷ, tạo việc làm cho khoảng 2 triệu người.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
     'Nông nghiệp',
-    'Tái thiết nông thôn',
-    'Nông nghiệp tinh hoa',
+    'Tái sinh nông thôn',
+    'Nông nghiệp tinh tế',
     'Nông nghiệp hữu cơ',
-    'Thanh niên về quê lập nghiệp',
-    'Hệ thống Hiệp hội Nông nghiệp',
+    'Thanh niên quay về quê',
+    'Hệ thống nông hội',
     'Xây dựng cộng đồng',
   ]
 subcategory: '農業經濟'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業與農村再生.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:bea7a776566a0bbd'
 sourceBodyHash: 'sha256:760025faea8ce9a0'
-translatedAt: '2026-10-17T04:20:43+08:00'
+translatedAt: '2026-12-09T05:35:08.430626+00:00'
 ---
 
 # Nông nghiệp và tái thiết nông thôn tại Đài Loan

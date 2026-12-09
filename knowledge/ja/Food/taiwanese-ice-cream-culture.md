@@ -1,9 +1,9 @@
 ---
-title: '台湾の氷菓子文化'
-description: '台湾人の氷菓子に対する愛着は世界でも類を見ないほどで、冬でも多くの客で賑わいます。この文化は、日本統治時代に製氷技術が導入されたことにまで遡ることができます。戦後の削り氷（剉冰）の普及や、その後の雪花氷（スノーアイス）の登場を経て、台中では陳溪氏が日本の四果氷を参考に蜜豆氷を発展させ、玉井のマンゴー氷は海外でも名を馳せました。さらには製氷・冷蔵技術による漁業の発展をもたらすなど、具体的な歴史的節目を辿ることができる進化の歴史を持っています。'
+title: '台湾の氷菓文化'
+description: '気温が10度しかない冬でも、台湾の氷屋は依然として満員です。日本統治時代に製氷技術が日本人によって伝えられ、最初のかき氷は「清冰（氷のみ）」でした。1938年、陳溪が台中駅周辺でリヤカーを引いて蜜豆氷を売り歩き、1946年には陳德旺がリヤカーで氷を売り、後に「一中豐仁冰」となりました。1980年代には雪花氷が氷ブロックを削る方式に変わり、口当たりが雪のようにきめ細かくなりました。1997年には永康街の氷館が新鮮なマンゴー氷を看板メニューにし、2012年に再出発してから中国、日本、アメリカへ進出しました。形は変わっても、氷を食べ尽くす執念は変わりません。'
 date: 2026-03-19
 category: 'Food'
-tags: ['氷菓子', 'マンゴー氷', '雪花氷', '削り氷', 'ICE MONSTER']
+tags: ['氷菓', 'マンゴー氷', '雪花氷', 'かき氷', 'ICE MONSTER']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_mangguobing.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣冰品文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:27df03c894312c34'
 sourceBodyHash: 'sha256:4ecce4b2cd02de2a'
-translatedAt: '2026-10-15T20:36:18.055807+00:00'
+translatedAt: '2026-12-09T05:30:10.954248+00:00'
 ---
 
 # 台湾の氷菓文化

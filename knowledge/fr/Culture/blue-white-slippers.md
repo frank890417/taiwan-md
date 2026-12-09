@@ -1,15 +1,15 @@
 ---
-title: 'Les claques bleu et blanc : comment une simple sandale en caoutchouc militaire est devenue un objet du quotidien taïwanais'
-description: "Dans les années 1950, l'Usine de caoutchouc de la Garde logistique a transformé la technologie des fournitures militaires en sandales civiles ; plus tard, l'industrie privée a rendu ce modèle omniprésent grâce à des matières premières bon marché et à une production mécanisée. Les claques bleu et blanc ne sont pas seulement un symbole de l'identité taïwanaise, elles portent aussi, sur une seule et même paire, la pénurie matérielle d'après-guerre, la transition industrielle et la réinterprétation culturelle."
+title: 'Sandales bleu et blanc : comment une paire de tongs en caoutchouc militaire est entrée dans le quotidien des Taïwanais'
+description: "Dans les années 1950, les conseillers militaires américains ont remarqué que de nombreux habitants avaient l'habitude de marcher pieds nus. Le ministère de la Défense a alors chargé l'usine de caoutchouc de Tainan, qui produisait des bottes militaires, de développer des tongs légères ; le code couleur bleu et blanc provient de l'emblème de la République de Chine de l'époque. Par la suite, le secteur privé a amélioré la production de masse en utilisant des matières premières moins coûteuses et une fabrication mécanisée. Les sandales bleu et blanc ont ainsi envahi les salles de bain, les dortoirs et les entrées de maisons, avant d'être réinterprétées par le designer Yang Zi-xing sous forme d'imprimés. Les « cinq records mondiaux » circulant sur Internet ne font l'objet d'aucune certification indépendante, et après 1988, une partie de l'industrie du caoutchouc s'est délocalisée. Une chaussure peut rester, mais l'industrie qui la fabrique peut quitter son lieu d'origine."
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Claques bleu et blanc',
-    'Culture taïwanaise',
-    'Industrie du caoutchouc',
-    'Vie populaire',
-    'Design',
+    'sandales bleu et blanc',
+    'culture taïwanaise',
+    'industrie du caoutchouc',
+    'vie quotidienne',
+    'design',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/藍白拖.md'
-sourceCommitSha: '3361e3c7b'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:675177be724b899f'
 sourceBodyHash: 'sha256:b49d2c25bf9e1e8b'
-translatedAt: '2026-09-12T04:37:12+08:00'
+translatedAt: '2026-12-09T04:25:43.805615+00:00'
 ---
 
 ![Image d'en-tête des claques bleu et blanc.](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%E8%97%8D%E7%99%BD%E6%8B%96.jpg/500px-%E8%97%8D%E7%99%BD%E6%8B%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)

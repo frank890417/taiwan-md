@@ -1,14 +1,14 @@
 ---
-title: 'Animasi A-gui: Sebuah Karakter Flash, Bagaimana Ia Masuk ke Kelas Komputer, Album, dan Kampanye Pencegahan Wabah Orang Taiwan'
-description: 'Pada tahun 1999, Chang Rong-gui bersama Chun Shui Tang menciptakan A-gui dengan wajah bulat dan suara khas menggunakan Flash. Dari video pendek yang diteruskan, A-gui melangkah ke album, film, situs web Jepang, dan kampanye SARS. Pertanyaan yang ditinggalkan A-gui adalah: ketika situs web berhenti diperbarui, apa yang harus diandalkan seorang karakter internet untuk terus hidup di kenangan orang Taiwan?'
+title: 'Animasi Ah Gui: Bagaimana satu karakter Flash masuk ke kelas komputer, piringan hitam, dan kampanye pencegahan epidemi di Taiwan'
+description: 'Pada tahun 1999, Chang Jung-gui mendirikan Chun Shui Tang Technology & Entertainment, menciptakan Ah Gui dengan wajah bulat dan suara unik melalui Flash yang mudah dibagikan kepada teman sekolah. Pada tahun 2001, album "Ah Gui''s Happy Paradise" menggunakan sistem pemungutan suara daring untuk menentukan nasib karakter tersebut, yang sempat membebani server. Ah Gui juga muncul dalam film "Ah Gui Strikes You", meluncurkan situs web di Jepang dan Tiongkok, serta menjadi tokoh kampanye pencegahan SARS pada tahun 2003. Kini situs resminya telah berhenti diperbarui, namun banyak orang masih mengenalinya melalui suara dan beberapa cuplikannya.'
 date: 2026-09-02
 category: 'Culture'
 tags:
   [
-    'Animasi A-gui',
+    'Animasi Ah Gui',
     'Flash',
     'Chun Shui Tang',
-    'Chang Rong-gui',
+    'Chang Jung-gui',
     'budaya internet',
     'animasi Taiwan',
   ]
@@ -25,139 +25,141 @@ rationale:
   where_it_hedges: '「全球首部全 Flash 電影」與「亞洲十大傑出人物」均以資料來源的記錄方式保守轉述，避免把跨來源的宣稱寫成無爭議定論。'
   whos_pushing_back: '熟悉 Flash 歷史的人可能認為阿貴的技術創新被高估。保存研究者也會提醒，官方網站停止更新後，社群記憶不能代替原始檔案。'
 translatedFrom: 'Culture/阿貴動畫.md'
-sourceCommitSha: '8730173b1'
-sourceContentHash: 'sha256:e731c57f65bf71e6'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:e24d7260c5b6a2bc'
 sourceBodyHash: 'sha256:00444a759deb7a89'
-translatedAt: '2026-09-13T09:11:08.395049+00:00'
+translatedAt: '2026-12-09T08:55:34+08:00'
 ---
 
-> **Ringkasan 30 Detik:** 1999, Chang Jung-kuei bersama Chun Shui Tang menciptakan A-kuei dengan Flash. Karakter berwajah bulat dengan suara khas ini pertama kali beredar di video pendek internet, kemudian masuk ke game online, album, film, situs web Jepang, bahkan menjadi tokoh utama kampanye pencegahan SARS pada 2003. Hal paling berkesan dari A-kuei justru bukan kehadirannya yang pernah di mana-mana, melainkan ia memperlihatkan kepada orang Taiwan untuk pertama kalinya: seorang karakter internet bisa dibesarkan bersama penonton, dan mungkin setelah situs berhenti diperbarui, hanya tersisa suara dan klip-klipnya.[^1] [^2] [^3]
+> **Ringkasan 30 Detik:** Pada tahun 1999, Chang Jung-gui dan Chun Shui Tang menciptakan Ah Gui menggunakan Flash. Karakter berwajah bulat dengan suara unik ini awalnya disebarkan melalui video pendek di internet, kemudian merambah ke gim daring, piringan hitam, film, situs web Jepang, bahkan menjadi tokoh utama kampanye pencegahan SARS pada tahun 2003. Hal yang paling patut diingat dari Ah Gui bukanlah keberadaannya yang sempat ada di mana-mana, melainkan bagaimana ia memperlihatkan kepada orang Taiwan untuk pertama kalinya: bahwa sebuah karakter internet dapat "dibesarkan" bersama oleh penonton, namun juga bisa hanya menyisakan suara dan cuplikan setelah situs webnya berhenti diperbarui. [^1] [^2] [^3]
 
 ```tw-timeline
-1999 | A-kuei diluncurkan | Chang Jung-kuei mendirikan Chun Shui Tang, karakter berwajah bulat mulai beredar dari video yang diteruskan
-2001 | Album menyerahkan nasib karakter ke pemungutan suara | 《A-kuei de Kuaile Tiantang》 «Satu Orang Satu Suara Selamatkan Rou-piao», server mengalami beban berlebih berkali-kali
-2001 | Situs film membuka partisipasi penonton | iThome mencatat trailer 《A-kuei Chui Ni O》 dan rencana partisipasi produksi
-2002 | Keluar dari Taiwan | Taipei Times melaporkan A-kuei meluncurkan situs web Jepang dan Tiongkok
-2003 | Beralih ke tugas pencegahan wabah | «Rahasia A-kuei Lawan SARS» mengajarkan memakai masker, mencuci tangan, mengukur suhu telinga
+1999 | Ah Gui online | Chang Jung-gui mendirikan Chun Shui Tang, karakter berwajah bulat mulai tersebar melalui video pendek yang dibagikan.
+2001 | Nasib karakter ditentukan lewat pemungutan suara di album | "Ah Gui's Happy Paradise" menggunakan sistem "satu orang satu suara untuk menyelamatkan si daging", server sempat mengalami beban berlebih berkali-kali.
+2001 | Situs film membuka partisipasi penonton | iThome mencatat rencana trailer "Ah Gui Strikes You" dan rencana keterlibatan penonton dalam produksi.
+2002 | Melangkah ke luar Taiwan | Taipei Times melaporkan peluncuran situs web Ah Gui di Jepang dan Tiongkok.
+2003 | Beralih ke misi pencegahan epidemi | "Rahasia Ah Gui Melawan SARS" mengajarkan cara memakai masker, mencuci tangan, dan mengukur suhu telinga.
 Sumber: Bao Shiguang, iThome, Taipei Times
 ```
 
-## 1999, Seorang Karakter Berwajah Bulat Muncul dari Jaringan Dial-up
+## 1999, Sebuah Karakter Berwajah Bulat Muncul dari Internet Dial-up
 
-Pada tahun 1999, Chang Jung-kuei mendirikan Perusahaan Chun Shui Tang Teknologi Hiburan, mulai memproduksi seri animasi Flash A-kuei. Saat itu internet belum seperti gulir tak terbatas di ponsel, melainkan sebuah komputer di rumah, pelajaran komputer di sekolah, dan waktu menunggu animasi dimuat. Humor A-kuei tumbuh dari kehidupan semacam itu: wajah bulat, desain sederhana, alur cerita dekat dengan kehidupan sehari-hari, ditambah suara yang sekali dengar langsung teringat.[^1] [^2] [^10]
+Pada tahun 1999, Chang Jung-gui mendirikan Chun Shui Tang Technology & Entertainment dan mulai memproduksi seri animasi Flash Ah Gui. Saat itu, internet bukanlah guliran tanpa batas di ponsel, melainkan sebuah komputer di rumah, kelas komputer di sekolah, dan waktu menunggu animasi dimuat. Humor Ah Gui tumbuh dari kehidupan seperti ini: wajah bulat, desain sederhana, alur cerita yang dekat dengan keseharian, ditambah dengan suara yang langsung diingat begitu didengar. [^1] [^2] [^10]
 
-Titik awal ini kecil, namun ambisinya tidak kecil. Laporan media menuliskan imajinasi Chang Jung-kuei sebagai "Mimpi Disney Generasi E". Meet Kumpulan Startup mencatat, konsep awalnya adalah menjadikan internet sebagai tempat latihan kartun digital. Hasilnya yang pertama terlihat bukanlah film panjang, melainkan animasi pendek yang bisa disaksikan dalam beberapa menit, sangat mudah dibagikan ke teman sekelas.[^1] [^10]
+Titik awal ini sangat kecil, namun ambisinya tidaklah kecil. Laporan menuliskan imajinasi Chang Jung-gui sebagai "Mimpi Disney Generasi E". Meet Entrepreneurship Gathering mencatat bahwa konsep awalnya adalah menjadikan internet sebagai tempat latihan untuk kartun digital. Hasilnya, yang pertama kali terlihat bukanlah film panjang tertentu, melainkan animasi pendek berdurasi beberapa menit yang sangat mudah dibagikan kepada teman sekolah. [^1] [^10]
 
-📝 **Catatan Kurator:** Panggung pertama A-kuei bukan bioskop, melainkan komputer di mana pembaca bersedia meneruskan tautan ke orang berikutnya.
+📝 **Catatan Kurator:** Panggung pertama Ah Gui bukanlah bioskop, melainkan komputer di mana pembaca bersedia meneruskan tautannya ke orang berikutnya.
 
-## Karakter Bukan Daftar Setelan, Melainkan Sekelompok Manusia yang Terkenang
+## Karakter Bukan Sekadar Lembar Spesifikasi, Melainkan Sekelompok Orang yang Akan Diingat
 
-A-kuei dengan cepat tidak lagi hanya protagonis. Nenek menggosok kulit kaki dengan pisau dapur, Ibu A-kuei jago menawar, Guru A-kuei punya tahi lalat di wajah dan seharian mencari pria yang baik. Deskripsi-deskripsi ini efektif bukan karena seberapa presisinya, melainkan karena setiap karakter seolah keluar dari keluarga, sekolah, atau tetangga Taiwan, penonton bisa tertawa dulu, lalu mengenali sosok yang akrab. [^1]
+Ah Gui dengan cepat menjadi lebih dari sekadar tokoh utama. Nenek yang menggunakan pisau dapur untuk mengikis kulit kaki, Ibu Ah Gui yang ahli menawar harga, Guru Ah Gui yang memiliki tahi lalat di wajah dan sepanjang hari mencari pria baik—deskripsi ini efektif bukan karena kerinciannya, melainkan karena setiap karakter terasa seperti keluar dari keluarga, sekolah, atau lingkungan tetangga di Taiwan. Penonton bisa tertawa terlebih dahulu, baru kemudian menyadari bahwa karakter tersebut mirip dengan seseorang yang mereka kenal. [^1]
 
-Awal 2000-an, "lokal" semacam ini bukan slogan promosi, melainkan sebuah karakter yang membawa nada bicara, gerak-gerik, dan kekonyolan ke dalam kehidupan sehari-hari. A-kuei tak perlu menjelaskan dulu dia animasi jenis apa, penonton di saat "ini mirip teman sekelas ku" "di rumah ku juga ada yang begitu" sudah menempatkannya.
+Pada awal tahun 2000-an, "lokalitas" ini bukanlah slogan propaganda, melainkan cara sebuah karakter membawa nada bicara, gerakan, dan kecanggungan ke dalam kehidupan sehari-hari. Ah Gui tidak perlu menjelaskan jenis animasi apa dirinya; penonton secara otomatis menentukan posisinya saat merasa "ini mirip teman sekelasku" atau "di rumahku juga ada orang seperti ini".
 
-Ini juga salah satu perbedaan A-kuei dengan karakter animasi besar. Ia tidak menggosok kehidupan jadi pemandangan asing, melainkan mengambil latihan di kelas komputer, omelan antar keluarga, pacaran, dan tawar-menawar langsung jadi bahan lucu. Hal-hal kecil ini tak butuh diterjemahkan, namun bisa beredar di antara generasi berbeda di Taiwan.
+Inilah salah satu perbedaan antara Ah Gui dengan karakter animasi skala besar. Ia tidak memoles kehidupan menjadi pemandangan eksotis, melainkan langsung mengambil latihan di kelas komputer, omelan antar anggota keluarga, urusan asmara, hingga aksi menawar harga sebagai bahan lelucon. Hal-hal kecil ini tidak perlu diterjemahkan, namun dapat tersebar di antara berbagai generasi di Taiwan.
 
-📝 **Catatan Kurator:** Rasa lokal A-kuei tak ada pada apa yang dikenakan karakternya, melainkan pada dia tahu orang Taiwan akan memutar bola mata untuk hal-hal kecil apa.
+📝 **Catatan Kurator:** Rasa lokal Ah Gui bukan terletak pada apa yang dikenakan karakternya, melainkan pada pemahamannya tentang hal-hal kecil apa yang membuat orang Taiwan memutar bola mata.
 
-## Dari Menonton Animasi, ke Bersama Menentukan Siapa yang Tetap
+## Dari Menonton Animasi, Hingga Bersama-sama Menentukan Siapa yang Bertahan
 
-Chun Shui Tang juga membuat permainan kecil daring. Bao Shiguang menyebutkan "Mengisi Balon": pemain menekan tombol yang ditentukan dengan cepat, membuat A-kuei dan Meng-chang berlomba siapa yang pertama memecahkan balon. Permainan semacam ini sangat sederhana, namun mengubah menonton menjadi berpartisipasi. A-kuei tidak hanya tampil di layar, tetapi juga duduk di samping keyboard pengguna.[^1]
+Chun Shui Tang juga membuat gim daring kecil. Bao Shiguang menyebutkan gim "Meniup Balon": pemain harus menekan tombol tertentu dengan cepat agar Ah Gui dan Mengzhang berlomba siapa yang lebih dulu meletuskan balon. Gim semacam ini sangat sederhana, namun mengubah aktivitas menonton menjadi aktivitas fisik. Ah Gui tidak hanya tampil di layar, tetapi juga seolah duduk di samping papan ketik pengguna. [^1]
 
-Tahun 2001, Chun Shui Tang merilis album karakter kartun daring "Surga Bahagia A-kuei". Promosi album dirancang sebagai "Satu Orang Satu Suara Selamatkan Sandera": karakter Kota Chun Shui diculik, yang mendapat suara terendah akan hilang dari cerita. Chu Ko-wen sempat tertinggal, warganet menggalang dukungan, dan bahkan bersama mencari cara menuliskannya kembali ke alur cerita. Pencatatan melaporkan, kegiatan tersebut bahkan beberapa kali menyebabkan server jaringan A-kuei kelebihan beban.[^1]
+Pada tahun 2001, Chun Shui Tang merilis piringan hitam karakter kartun internet bertajuk _Ah Gui's Happy Paradise_. Promosi album ini dirancang dengan konsep "satu orang satu suara untuk menyelamatkan si daging": karakter di Kota Chun Shui diculik, dan mereka yang memiliki tingkat dukungan terendah akan menghilang dari cerita. Karakter Zhu Ge-wen sempat tertinggal, namun netizen melancarkan aksi permohonan dan bersama-sama mencari cara agar ia tetap ditulis kembali ke dalam alur cerita. Laporan mencatat bahwa kegiatan ini bahkan beberapa kali menyebabkan beban berlebih pada server internet Ah Gui. [^1]
 
-Kontras di sini sangat menarik: pasar album fisik sudah mulai menurun, namun A-kuei justru menggunakan pemungutan suara daring untuk menciptakan peristiwa bagi album. Partisipasi penonton bukan hanya "suka atau tidak suka", melainkan langsung mengubah nasib karakter. Dilihat dari hari ini, ini seperti versi awal interaksi media sosial. Kembali ke 2001, ini lebih seperti sekelompok orang yang tiba-tiba menyadari bahwa mereka bisa menyelamatkan karakter pendukung.
+Kontras di sini sangat menarik: saat pasar piringan hitam fisik mulai menurun, Ah Gui justru menggunakan pemungutan suara daring untuk menciptakan peristiwa bagi album tersebut. Partisipasi penonton bukan sekadar "suka atau tidak suka", melainkan langsung mengubah nasib karakter. Jika dilihat hari ini, ini tampak seperti versi awal dari interaksi media sosial. Namun pada tahun 2001, ini lebih terasa seperti sekelompok orang yang tiba-tiba menyadari bahwa mereka bisa menyelamatkan karakter pendukung.
 
 ## Sebuah Animasi Pendek, Mulai Melangkah ke Luar
 
-A-kuei berikutnya menuju layar yang lebih besar. 《A-kuei Tui Ni O》 diterbitkan oleh Chun Shui Tang Teknologi Hiburan, Taiwan Film Network mencatat informasi sutradara, penulis naskah, dan produser. Beberapa sumber menggambarkannya sebagai film animasi yang sepenuhnya dibuat dengan Flash. [^3] [^8] [^9]
+Tahap selanjutnya bagi Ah Gui adalah layar yang lebih besar. _Ah Gui Strikes You_ diterbitkan oleh Chun Shui Tang Technology & Entertainment; situs Taiwan Movie Network mencatat informasi sutradara, penulis skenario, dan produser film tersebut. Berbagai sumber data mendeskripsikannya sebagai film animasi yang seluruhnya dibuat dengan Flash. [^3] [^8] [^9]
 
-Laporan iThome tahun 2001 sudah mencatat perencanaan situs web film: penonton bisa menonton trailer, juga bisa berpartisipasi dalam kelahiran film. Pengaturan ini melanjutkan kebiasaan A-kuei sejak dulu, agar karya tidak hanya menyerahkan hasil jadi kepada penonton, melainkan juga membagikan proses pembuatannya. [^4]
+Laporan iThome tahun 2001 telah mencatat rencana situs web film tersebut: penonton dapat melihat trailer dan juga berpartisipasi dalam kelahiran film tersebut. Pengaturan ini melanjutkan kebiasaan asli Ah Gui, di mana karya tersebut tidak hanya memberikan produk jadi kepada penonton, tetapi juga membagikan proses produksinya. [^4]
 
-A-kuei juga pernah melangkah ke luar Taiwan. Taipei Times pada 2002 melaporkan peluncuran situs web Jepang dan Tiongkok. Unit budaya lokal kemudian saat menelaah kembali A-kuei, menempatkan animasi, film, dan game dalam satu kenangan budaya yang sama. Penyebarannya yang lintas batas tidak menjamin keberhasilan jangka panjang, namun membuktikan bahwa sebuah lawakan khas Taiwan pernah memiliki kesempatan untuk menemukan penonton lain lewat internet. [^5] [^6]
+Ah Gui juga pernah melangkah ke luar Taiwan. Taipei Times melaporkan pada tahun 2002 bahwa ia meluncurkan situs web di Jepang dan Tiongkok. Ketika unit budaya lokal meninjau kembali Ah Gui di kemudian hari, mereka menempatkan animasi, film, dan gim dalam satu garis memori budaya yang sama. Penyebarannya lintas batas mungkin tidak selalu berarti kesuksesan jangka panjang, namun membuktikan bahwa sebuah lelucon yang sangat khas Taiwan pernah memiliki kesempatan untuk menemukan penonton lain melalui internet. [^5] [^6]
 
-📝 **Catatan Kurator:** Internet membuat A-kuei bergerak cepat, namun tidak menguruskan setiap arsip yang tertinggal di setiap hentian.
+📝 **Catatan Kurator:** Internet membuat Ah Gui melangkah dengan cepat, namun tidak menjagakan arsip dari setiap pemberhentiannya.
 
-## Dari lisensi karakter ke sebuah dunia yang dapat digunakan
+## Dari Lisensi Karakter Menjadi Sebuah Dunia yang Dapat Digunakan
 
-Ekspansi A-kuei tidak hanya mengandalkan jumlah tayangan. Chun Shui Tang memasukkan karakter ke dalam kaset, game online, film, dan kegiatan penyuluhan, setara dengan memecah sekelompok tokoh yang sama menjadi titik masuk yang berbeda: orang yang ingin mendengar lagu membeli kaset, orang yang ingin bermain mainkan game, orang yang ingin mengikuti cerita menonton animasi, orang tua dan anak lalu bertemu kembali dengan A-kuei di dalam konten penyuluhan. Setiap bentuk menambahkan satu konteks penggunaan bagi karakter.[^1] [^2] [^3]
+Ekspansi Ah Gui tidak hanya mengandalkan jumlah pemutaran. Chun Shui Tang memasukkan karakter ke dalam piringan hitam, gim daring, film, dan kampanye edukasi, yang berarti memecah satu set karakter menjadi berbagai pintu masuk: mereka yang ingin mendengar lagu membeli piringan hitam, mereka yang ingin bermain memainkan gim, mereka yang ingin mengikuti cerita menonton animasi, sementara orang tua dan anak-anak bertemu kembali dengan Ah Gui melalui konten kampanye. Setiap format menambah satu konteks penggunaan bagi karakter tersebut. [^1] [^2] [^3]
 
-《Surga Bahagia A-kuei》 terutama menunjukkan transisi ini. Ini bukan hanya mengumpulkan soundtrack animasi menjadi kaset, aktivitas promosi juga menyerahkan keputusan keberadaan karakter ke pemungutan suara. Krisis Chu Ko-wen memberi alasan bagi penonton untuk ikut campur, dan permintaan netizen mengubah diskusi online menjadi bahan cerita. Karakter dengan demikian memiliki lapisan kehidupan kedua: tim asli merancang tokoh, penonton lalu menggunakan pemungutan suara dan diskusi menentukan tokoh mana yang layak terus muncul.[^1]
+_Ah Gui's Happy Paradise_ secara khusus menunjukkan transformasi ini. Ini bukan sekadar mengumpulkan musik latar animasi ke dalam piringan hitam; kegiatan promosinya bahkan menyerahkan nasib karakter kepada pemungutan suara. Krisis yang dialami Zhu Ge-wen memberi alasan bagi penonton untuk terlibat, dan permohonan netizen mengubah diskusi daring menjadi materi alur cerita. Karakter tersebut pun mendapatkan lapisan kehidupan kedua: tim asli merancang tokoh, sementara penonton menggunakan pemungutan suara dan diskusi untuk menentukan karakter mana yang layak terus tampil. [^1]
 
-Model ini hari ini terlihat sangat seperti pengelolaan komunitas, tetapi dulu harus mengandalkan email, komentar situs web, dan kapasitas server yang terbatas. Beberapa kali menyebabkan beban server berlebihan, yang既是batasan teknis,也是jejak fisik yang ditinggalkan popularitas. Jumlah orang tidak hanya ditampilkan di halaman statistik, tetapi juga langsung mempengaruhi apakah sebuah situs web bisa dibuka atau tidak.
+Pola ini tampak sangat mirip dengan pengelolaan komunitas (community management) saat ini, namun pada masa itu harus mengandalkan email, pesan di situs web, dan kapasitas server yang terbatas. Beban server yang berlebih berkali-kali merupakan batasan teknis sekaligus jejak fisik dari popularitasnya. Jumlah orang tidak hanya muncul di halaman statistik, tetapi juga berdampak langsung pada apakah sebuah situs web dapat dibuka atau tidak.
 
-Proyek film mendorong logika ini ke skala yang lebih besar. iThome dalam laporan 2001 menyebutkan, situs web film mengatur trailer dan mekanisme partisipasi. Taiwan Film Network menyimpan data produksi dan distribusi《A-kuei Tui Ni O》。Dari situs web ke film, A-kuei melanjutkan pertanyaan yang sama: apakah penonton menonton setelah karya selesai, atau bisa masuk lebih awal ke dalam proses produksi?[^3] [^4]
+Proyek film mendorong logika ini ke skala yang lebih besar. Laporan iThome tahun 2001 menyebutkan bahwa situs web film mengatur mekanisme trailer dan partisipasi. Taiwan Movie Network menyimpan data produksi dan distribusi _Ah Gui Strikes You_. Dari situs web hingga film, Ah Gui melanjutkan pertanyaan yang sama: apakah penonton harus menonton setelah karya selesai, atau dapat masuk ke dalam proses produksi lebih awal? [^3] [^4]
 
-## Imajinasi dan Realitas Teknis "Film Full Flash"
+## Imajinasi Teknis dan Realitas "Film Full Flash"
 
-Beberapa sumber merujuk "A-kuei Tui Ni O" sebagai film animasi full Flash. Makna klaim ini terletak pada fakta bahwa ia mendorong teknologi yang saat itu mayoritas dianggap sebagai konten web, ke dalam imajinasi narasi film panjang dan skala bioskop. Data film yang disimpan oleh Taiwan Film Network memberikan landasan bagi klaim tersebut dengan adanya judul karya、perusahaan penerbit、dan kru produksi yang dapat diverifikasi。[^3] [^9]
+Berbagai sumber data menyebut _Ah Gui Strikes You_ sebagai film animasi "full Flash". Makna dari pernyataan ini adalah penggunaan teknologi yang pada saat itu sebagian besar dianggap sebagai konten web, untuk mendorong imajinasi narasi durasi panjang dan skala layar lebar. Data katalog yang disimpan oleh Taiwan Movie Network memberikan objek nyata berupa nama karya, perusahaan distribusi, dan kru produksi untuk diteliti. [^3] [^9]
 
-Namun, "full Flash" secara teknis tidak berarti produksi sederhana. Desain karakter、storyboard、pengisian suara、musik、animasi、penyuntingan、dan rendering、masih memerlukan kolaborasi antar profesi yang berbeda. Hanya saja produksi visual dan media pemutaran keduanya mengarah ke Flash. Jika hanya dicatat sebagai pencapaian "pertama", akan melewatkan hal yang paling penting: tim konten Taiwan pernah mencoba menggunakan alat era internet untuk mengerjakan sebuah karya animasi yang memerlukan durasi tontonan lama。
+Namun, "full Flash" secara teknis tidak berarti produksinya mudah. Desain karakter, storyboard, pengisian suara, musik, gerakan, penyuntingan, dan ekspor tetap memerlukan kolaborasi berbagai profesi. Hanya saja, produksi visual dan media pemutaran keduanya mengarah pada Flash. Jika hanya mencatatnya sebagai sebuah rekor "yang pertama", maka bagian yang benar-benar penting akan terlewatkan: tim konten Taiwan pernah mencoba menggunakan alat era internet untuk menangani karya animasi yang membutuhkan durasi tonton yang lama.
 
-Hal ini juga menjelaskan paradoks A-kuei. Kegenalannya berasal dari kesederhanaan, namun ambisinya menuntutnya memasuki produksi film panjang yang kompleks. Ia bergantung pada internet untuk sirkulasi cepat, namun film justru memerlukan distribusi fisik dan promosi. Kelincahan animasi pendek dan bobot industri film panjang, bertemu pada satu karakter yang sama。
+Ini juga menjelaskan kontradiksi Ah Gui. Daya kenalnya berasal dari kesederhanaan, namun ambisinya menuntutnya masuk ke dalam produksi film panjang yang kompleks. Ia mengandalkan penyebaran cepat melalui internet, sementara film memerlukan distribusi dan promosi fisik. Fleksibilitas animasi pendek dan bobot industri film panjang bertemu dalam satu karakter yang sama.
 
-## Situs Web Jepang dan "Lokal" sebagai Titik Keluar
+## Situs Web Jepang dan Ekspor "Lokalitas"
 
-Laporan Taipei Times tahun 2002 mencatat peluncuran situs web Jepang dan Tiongkok oleh A-kuei. Detail ini patut diperhatikan, karena ia tidak memahami "lokal" sebagai konten yang hanya bisa beredar di dalam Taiwan. A-kuei terlebih dahulu menggunakan kehidupan Taiwan sebagai sumber humor, lalu mencoba melampaui batas bahasa dan pasar melalui situs web.[^5]
+Laporan Taipei Times tahun 2002 mencatat peluncuran situs web Ah Gui di Jepang dan Tiongkok. Detail ini patut diperhatikan karena ia tidak memahami "lokalitas" sebagai konten yang hanya bisa berputar di dalam Taiwan saja. Ah Gui menggunakan kehidupan di Taiwan sebagai sumber lelucon terlebih dahulu, kemudian mencoba melintasi batas bahasa dan pasar melalui situs web. [^5]
 
-Melintas batas tidak berarti semua lelucon bisa dipahami apa adanya. Bentuk karakter, ritme gerak, dan suara bisa melampaui sebagian hambatan bahasa, namun hubungan keluarga, istilah sekolah, dan sindiran khas Taiwan perlu diolah ulang. A-kuei melangkah ke luar negeri, yang sebenarnya dihadapinya adalah terjemahan budaya: detail apa yang harus dipertahankan, dan lelucon apa yang perlu mencari pintu masuk baru.
+Lintas batas tidak berarti semua lelucon dapat dipahami secara utuh. Bentuk fisik karakter, ritme gerakan, dan suara dapat melewati sebagian hambatan bahasa, namun hubungan keluarga, istilah sekolah, dan gaya sindiran khas Taiwan memerlukan pengolahan ulang. Ketika Ah Gui melangkah ke luar negeri, yang benar-benar dihadapi adalah penerjemahan budaya: detail mana yang harus dipertahankan, dan cara bercanda mana yang perlu pintu masuk baru.
 
-Unit budaya lokal dan media kemudian menempatkan A-kuei berdampingan dengan Doraemon, memasukkannya ke dalam narasi "Sepuluh Tokoh Terbaik Asia". Gelar ini membawa visibilitas, namun juga cenderung meratakan sejarah pop yang kompleks menjadi sekadar sebuah medali. Cara membaca yang lebih tepat adalah: A-kuei pernah terlihat dalam narasi publik budaya pop Asia, sedangkan dampak nyatanya tetap harus diverifikasi item per item — karya, situs web, game, dan kenangan penonton.[^6] [^7]
+Unit budaya lokal dan media di kemudian hari menyejajarkan Ah Gui dengan Doraemon, memasukkannya ke dalam narasi "Sepuluh Tokoh Terkemuka di Asia". Gelar semacam ini membawa visibilitas, namun juga berisiko meratakan sejarah populer yang kompleks menjadi sekadar sebuah medali. Pembacaan yang lebih akurat adalah: Ah Gui pernah terlihat dalam narasi publik budaya populer Asia, namun pengaruh nyatanya tetap harus diperiksa satu per satu melalui karya, situs web, gim, dan memori penonton. [^6] [^7]
 
-📝 **Catatan Kurator:** "Lokal" bagi A-kuei bukanlah tembok pagar, melainkan titik awal yang bisa membawa kehidupan sehari-hari Taiwan ke luar, lalu menerima pemahaman ulang dari orang lain.
+📝 **Catatan Kurator:** "Lokalitas" Ah Gui bukanlah sebuah tembok, melainkan titik awal yang dapat membawa keseharian Taiwan untuk kemudian dipahami kembali oleh orang lain.
 
-## Saat SARS, A-kuei Mengambil Tugas Berbeda
+## Saat SARS, Ah Gui Mengambil Misi Berbeda
 
-Pada tahun 2003, saat wabah SARS melonjak, Chun Shui Tang bersama tim game dan pendidikan lainnya meluncurkan animasi dan game pencegahan wabah untuk anak-anak. "Rahasia A-kuei Melawan SARS" milik Chun Shui Tang menggunakan animasi untuk menjelaskan pemakaian masker, mencuci tangan, mengukur suhu telinga, dan mengurangi kunjungan ke tempat umum, serta menyebut orang yang menjalani isolasi mandiri sebagai "bodhisattva hidup".[^1]
+Pada tahun 2003, saat epidemi SARS meningkat, Chun Shui Tang bersama tim gim dan edukasi lainnya meluncurkan animasi dan gim pencegahan epidemi yang ditujukan bagi anak-anak. "Rahasia Ah Gui Melawan SARS" dari Chun Shui Tang menggunakan animasi untuk menjelaskan cara memakai masker, mencuci tangan, mengukur suhu telinga, dan mengurangi aktivitas di tempat umum, serta menyebut mereka yang menjalani isolasi mandiri sebagai "Bodhisattva yang Hidup". [^1]
 
-Tokoh yang sama, saat sebelumnya masih bercerita lelucon tentang keluarga dan sekolah, tiba-tiba harus menjelaskan kepada anak-anak bagaimana virus menyebar. Kepercayaan padanya tidak berasal dari keahlian medis, melainkan dari fakta bahwa anak-anak sudah mengenal suaranya. Pesan publik meminjam tokoh yang akrab, dan tokoh itu pertama kali memikul tugas "membuat orang memahami hal yang penting".
+Karakter yang sama, sesaat sebelumnya masih menceritakan lelucon tentang keluarga dan sekolah, sesaat kemudian harus menjelaskan kepada anak-anak bagaimana virus menyebar. Kredibilitasnya tidak berasal dari keahlian medis, melainkan karena anak-anak sudah mengenali suaranya. Pesan publik meminjam karakter yang akrab, sementara karakter tersebut untuk pertama kalinya mengemban misi "membuat orang memahami sesuatu yang penting".
 
-Sejarah ini juga mengingatkan kita, saat tokoh digunakan oleh lembaga publik, humor dan tanggung jawab hadir bersamaan. Animasi dapat mengurangi rasa jarak, namun tidak bisa menggantikan informasi yang benar. Nilai A-kuei terletak pada kemampuannya menyampaikan konsep pencegahan wabah ke tempat di mana anak-anak bersedia berhenti dan menonton.
+Sejarah ini juga mengingatkan kita bahwa ketika sebuah karakter digunakan oleh lembaga publik, lelucon dan tanggung jawab akan hadir secara bersamaan. Animasi dapat mengurangi jarak emosional, namun tidak dapat menggantikan informasi yang benar. Nilai Ah Gui terletak pada kemampuannya menyampaikan konsep pencegahan epidemi ke tempat di mana anak-anak bersedia berhenti untuk menonton.
 
-Meninjau kembali A-kuei hari ini, bayangan paling mudah terjerumus adalah „dahulu ia sangat populer, sehingga secara alami akan terus tersimpan”. Data justru memberikan ending lain: situs resmi telah berhenti diperbarui, berita baru muncul sporadis di halaman Facebook, banyak orang mengenalinya lewat suara dan beberapa klip.[^1]
+## Tidak Semua Bintang Internet Dapat Dilestarikan
 
-Ini bukan masalah khas A-kuei. Kehilangan teknologi Flash membuat segenap generasi karya internet menghadapi persoalan format, server, hak cipta, dan preservasi. Ketika situs asli tidak lagi dipelihara, hasil pencarian, video repost, dan kenangan penonton justru menjadi gerbang utama. Gerbang masih ada, tidak berarti alur utuh karya masih ada.
+Melihat kembali Ah Gui hari ini, imajinasi yang paling mudah terjebak adalah "ia pernah sangat populer, jadi tentu saja ia akan terus ada". Namun data memberikan akhir yang berbeda: situs web resminya telah berhenti diperbarui, berita baru muncul secara sporadis di halaman Facebook, dan banyak orang mengenalinya hanya melalui suara dan beberapa cuplikan. [^1]
 
-Oleh karena itu, A-kuei tidak cocok dikemas sebagai „klasik animasi Taiwan” tanpa retak. Ia memang meninggalkan kenangan lintas generasi, dan memang membiarkan penonton berpartisipasi dalam nasib karakter. Sekaligus, ia mengingatkan kita bahwa kecepatan popularitas budaya internet sering kali melampaui sistem preservasi. Hari ini masih ingat satu replik, besok mungkin hanya tersisa tautan rusak.
+Ini bukan masalah unik milik Ah Gui saja. Hilangnya teknologi Flash membuat seluruh generasi karya internet menghadapi kesulitan dalam hal format, server, hak cipta, dan pelestarian. Ketika situs web asli tidak lagi dipelihara, hasil pencarian, video yang dibagikan ulang, dan memori penonton akan menjadi pintu masuk utama. Adanya pintu masuk tidak berarti konteks lengkap dari sebuah karya masih ada.
 
-## A-kuei Meninggalkan Sebuah Gerbang
+Oleh karena itu, Ah Gui tidak cocok untuk disegel sebagai "Klasik Animasi Taiwan" yang tanpa celah. Ia memang meninggalkan memori lintas generasi, dan ia memang melibatkan penonton dalam menentukan nasib karakter. Di saat yang sama, ia mengingatkan kita bahwa kecepatan popularitas budaya internet seringkali lebih cepat daripada sistem pelestariannya. Hari ini kita mungkin masih ingat satu baris dialog, besok mungkin hanya tersisa tautan yang rusak.
 
-Masalah preservasi punya lapisan lain: versi asli suatu karya, versi suntingan kemudian, versi siaran TV, materi game, dan arsip simpanan penonton, mungkin masing-masing hidup di tempat berbeda. Semuanya bisa membuktikan A-kuei pernah ada, namun tidak tentu bisa disusun kembali ke urutan produksi yang utuh. Peneliti jika hanya melihat artikel nostalgia belakangan, mudah sekali mencampurkan karya awal 1999, kegiatan interaktif 2001, dan materi pencegahan wabah 2003 jadi satu titik waktu yang sama.
+## Yang Ditinggalkan Ah Gui adalah Sebuah Pintu Masuk
 
-Oleh karena itu, meninjau kembali A-kuei memerlukan preservasi dua jenis material sekaligus. Satu adalah karya itu sendiri, meliputi animasi, dubbing, game, dan daftar film. Yang lain adalah jejak peredaran, meliputi koran, situs web, kegiatan voting, kondisi server, dan respons penonton. Yang pertama menjawab „apa yang dilakukan A-kuei”, yang kedua menjawab „bagaimana orang Taiwan membawanya ke dalam kehidupan”.
+Masalah pelestarian memiliki dimensi lain: versi asli sebuah karya, versi suntingan kemudian, versi siaran televisi, aset gim, dan arsip yang disimpan penonton, mungkin masing-masing hidup di tempat yang berbeda. Semuanya dapat membuktikan bahwa Ah Gui pernah ada, namun belum tentu dapat disusun kembali menjadi urutan produksi yang lengkap. Jika peneliti hanya melihat artikel nostalgia belakangan, mereka akan mudah mencampuradukkan karya awal tahun 1999, aktivitas interaktif tahun 2001, dan materi pencegahan epidemi tahun 2003 menjadi satu titik waktu yang sama.
+
+Oleh karena itu, meninjau kembali Ah Gui memerlukan pelestarian dua jenis materi secara bersamaan. Pertama adalah karyanya itu sendiri, termasuk animasi, pengisian suara, gim, dan katalog film. Kedua adalah jejak sirkulasinya, termasuk surat kabar, situs web, kegiatan pemungutan suara, kondisi server, dan respons penonton. Yang pertama menjawab "apa yang dilakukan Ah Gui", yang kedua menjawab "bagaimana orang Taiwan membawanya ke dalam kehidupan mereka".
 
 ## Mengapa Masih Ada Orang yang Mengingat Suara Itu Hari Ini
 
-A-kuei diingat, berkaitan dengan visualnya sama seperti dengan suaranya. Bentuk wajah bulat membuatnya langsung dikenali, suara khasnya lalu membuatnya tetap dikenali bahkan tanpa visual. Memori semacam ini sangat cocok untuk internet awal: file mungkin rusak, teman justru akan meniru suaranya sekali bicara dan seluruh animasi terpanggil kembali. [^1]
+Ah Gui diingat bukan hanya karena visualnya, tetapi juga karena suaranya. Desain wajah bulat membuatnya mudah dikenali sekilas, sementara suara uniknya memungkinkannya tetap dikenali bahkan saat tidak ada gambar. Jenis ingatan ini sangat cocok untuk era awal internet: file mungkin sudah tidak berfungsi, namun teman akan menggunakan satu baris tiruan suara untuk memanggil kembali seluruh animasi tersebut. [^1]
 
-Siswa kelas 7 dan 8 mengingat A-kuei, juga sering bukan satu karya tunggal, melainkan rangkaian tempat: pelajaran komputer, komputer desktop di rumah, iklan TV, game situs web, toko kaset dan bioskop. A-kuei melintas di lanskap-lanskap itu, barulah dari "seorang karakter Flash" menjadi koordinat bersama satu generasi.
+Ingatan generasi ketujuh dan kedelapan tentang Ah Gui seringkali bukan berupa satu karya tunggal, melainkan rangkaian tempat: kelas komputer, komputer desktop di rumah, iklan televisi, gim situs web, toko kaset, dan bioskop. Ah Gui melewati pemandangan-pemandangan ini, barulah ia berubah dari "sebuah karakter Flash" menjadi koordinat bersama bagi satu generasi.
 
-Memori bersama ini tak perlu diromantisir. Ia mungkin mengabaikan orang yang tak online, juga bisa mengira potongan yang disunting ulang nanti sebagai versi asli. Nostalgia adalah pintu masuk penelitian, bukan ujung bukti. Untuk memahami A-kuei, memori tetap harus dikembalikan ke tanggal, media, dan sumber.
+Memori bersama ini tidak perlu diromantisasi. Ia mungkin mengabaikan mereka yang tidak menggunakan internet, atau mungkin salah mengira cuplikan yang disunting ulang sebagai versi asli. Nostalgia adalah pintu masuk penelitian, bukan akhir dari bukti. Untuk memahami Ah Gui, ingatan tetap harus ditempatkan kembali dalam konteks tanggal, media, dan sumbernya.
 
-Kisah A-kuei bermula dari film pendek Flash 1999, lewat game online, interaksi kaset 2001, film full-Flash, situs web Jepang, serta kampanye SARS 2003. Ia tak menyelesaikan seluruh versi mimpi besar "Disney versi Taiwan", justru menyelesaikan hal yang lebih sulit direncanakan: membuat sejumlah orang bersama-sama memiliki satu karakter.
+Kisah Ah Gui dimulai dari video pendek Flash tahun 1999, melalui gim daring, interaksi piringan hitam tahun 2001, film full Flash, situs web Jepang, hingga kampanye SARS tahun 2003. Ia tidak menyelesaikan seluruh versi dari mimpi besar "Disney versi Taiwan", namun ia menyelesaikan sesuatu yang lebih sulit untuk direncanakan: membuat sekelompok orang memiliki satu karakter secara bersama-sama.
 
-Karakter itu pernah muncul di pelajaran komputer, pernah menyuruh orang tekan tombol mengisi balon sampai pecah, juga pernah meminta anak-anak cuci tangan, pakai masker. Hidupnya tak hanya di file, tapi juga saat penonton saling bertanya "kamu masih ingat?" — sesaat pulih.
+Karakter itu pernah muncul di kelas komputer, pernah meminta orang menekan tombol untuk meletuskan balon, dan pernah meminta anak-anak mencuci tangan serta memakai masker. Kehidupannya tidak hanya ada dalam file, tetapi juga pulih sejenak saat para penonton saling berkata, "Apakah kamu masih ingat?".
 
-Jadi, pertanyaan sejati yang A-kuei tinggalkan bukan "apakah ia masih hits", melainkan apakah kita mau menyimpan karya generasi internet berikutnya. Saat seorang karakter wajah bulat mencongak dari layar, mungkin ia hanya bercanda. Mungkin juga ia justru meninggalkan bukti bagi orang masa depan, bagaimana orang Taiwan pernah tertawa bersama.
+Jadi, pertanyaan yang benar-benar ditinggalkan oleh Ah Gui bukanlah "apakah ia masih populer", melainkan apakah kita bersedia melestarikan karya dari generasi internet berikutnya. Saat sebuah karakter berwajah bulat mengintip dari layar, ia mungkin hanya sedang menceritakan sebuah lelucon. Atau mungkin, ia sedang meninggalkan bukti bagi orang di masa depan tentang bagaimana orang Taiwan pernah tertawa bersama-sama.
 
 ## Referensi
 
-[^1]: [Lin Zi-han, 〈Animasi Lokal 'A-kuei' yang Sangat Mengena hingga Terbit Kaset dan Game Kecil〉, Bao Shiguang, 2023-07-08](https://time.udn.com/udntime/story/122835/7275767) — Asal mula 1999, Chang Jung-kuei, karakter, game, interaksi kaset 2001, situs resmi berhenti update, dan promosi SARS 2003.
+[^1]: [Lin Tzu-han, 〈Animasi Lokal dengan Empati Kuat "Ah Gui" Populer Hingga Merilis Piringan Hitam dan Gim Kecil〉, Bao Shiguang, 2023-07-08](https://time.udn.com/udntime/story/122835/7275767) — Asal-usul tahun 1999, Chang Jung-gui, karakter, gim, interaksi piringan hitam tahun 2001, penghentian pembaruan situs resmi, dan kampanye SARS tahun 2003.
 
-[^2]: [Perusahaan Chun Shui Tang Teknologi Hiburan, Taiwan Film Network](https://taiwancinema.bamid.gov.tw/Company/PrintFrameContent?ContentUrl=12676) — Pendirian perusahaan, penanggung jawab Chang Jung-kuei dan situs A-kuei, konteks film.
+[^2]: [Chun Shui Tang Technology & Entertainment Co., Ltd., Taiwan Movie Network](https://taiwancinema.bamid.gov.tw/Company/PrintFrameContent?ContentUrl=12676) — Pendirian perusahaan, penanggung jawab Chang Jung-gui dan situs web Ah Gui, konteks film.
 
-[^3]: [《A-kuei Tui Ni O》, Taiwan Film Network](https://taiwancinema.bamid.gov.tw/Film/PrintFrameContent?ContentUrl=12070) — Perusahaan distribusi film, sutradara, penulis skenario, dan data produksi.
+[^3]: [《Ah Gui Strikes You》, Taiwan Movie Network](https://taiwancinema.bamid.gov.tw/Film/PrintFrameContent?ContentUrl=12070) — Perusahaan distribusi film, sutradara, penulis skenario, dan data produser.
 
-[^4]: [〈Chun Shui Tang Mendirikan Situs Film Kartun 'A-kuei Tui Ni O', Diperkirakan Selesai Pertengahan Tahun Depan〉, iThome](https://www.ithome.com.tw/news/15638) — Situs film dan informasi partisipasi penonton dalam produksi.
+[^4]: [〈Chun Shui Tang Mendirikan Situs Web Film Kartun "Ah Gui Strikes You", Diperkirakan Selesai Pertengahan Tahun Depan〉, iThome](https://www.ithome.com.tw/news/15638) — Informasi situs web film dan partisipasi penonton dalam produksi.
 
-[^5]: [〈Clowning around on the Internet〉, Taipei Times, 2002-10-27](https://www.taipeitimes.com/News/feat/archives/2002/10/27/0000177338) — Liputan situs A-kuei di Jepang dan China.
+[^5]: [〈Clowning around on the Internet〉, Taipei Times, 2022-10-27](https://www.taipeitimes.com/News/feat/archives/2002/10/27/0000177338) — Laporan tentang situs web Ah Gui di Jepang dan Tiongkok.
 
-[^6]: [〈Pride of Taiwan! Karakter Anime A-kuei Masuk Daftar 10 Tokoh Terbaik Asia〉, Fuzhong 15, 2016-10-19](https://www.fuzhong15.ntpc.gov.tw/xmdoc/cont?xsmsid=0G292513671208750637&sid=0G293356727911578043) — Konteks animasi, film, dan game A-kuei dalam pameran budaya lokal, serta catatan gelar media.
+[^6]: [〈Kebanggaan Taiwan! Karakter Anime Ah Gui Masuk dalam Sepuluh Tokoh Terkemuka di Asia〉, Fuzhong 15, 2016-10-19](https://www.fuzhong15.ntpc.gov.tw/xmdoc/cont?xsmsid=0G292513671208750637&sid=0G293356727911578043) — Konteks animasi, film, dan gim Ah Gui dalam pameran budaya lokal, serta catatan mengenai gelar media.
 
-[^7]: [〈Ingat 'A-kuei'? Dia Seperti Doraemon Juga Merupakan 10 Tokoh Terbaik Asia〉, ETtoday, 2016-02-01](https://www.ettoday.net/news/20160201/641694.htm) — Kenangan massa dan tinjauan media terhadap gelar A-kuei.
+[^7]: [〈Ingat "Ah Gui"? Ia Sama Seperti Doraemon, Masuk dalam Sepuluh Tokoh Terkemuka di Asia〉, ETtoday, 2016-02-01](https://www.ettoday.net/news/20160201/641694.htm) — Tinjauan memori publik dan media terhadap gelar Ah Gui.
 
-[^8]: [〈A-kuei〉, Wikipedia, Ensiklopedia Bebas](https://zh.wikipedia.org/zh-hant/%E9%98%BF%E8%B2%B4) — Indeks silang data dasar seri. Fakta kunci diverifikasi dengan sumber resmi dan berita.
+[^8]: [〈Ah Gui〉, Wikipedia, Ensiklopedia Bebas](https://zh.wikipedia.org/zh-hant/%E9%98%BF%E8%B2%B4) — Indeks silang data dasar seri. Fakta kunci diverifikasi dengan sumber resmi dan berita.
 
-[^9]: [〈A-kuei Tui Ni O〉, Wikipedia, Ensiklopedia Bebas](https://zh.wikipedia.org/zh-hant/%E9%98%BF%E8%B2%B4%E6%A7%8C%E4%BD%A0%E5%96%94) — Indeks silang latar belakang film. Informasi produksi kunci diverifikasi dengan Taiwan Film Network.
+[^9]: [〈Ah Gui Strikes You〉, Wikipedia, Ensiklopedia Bebas](https://zh.wikipedia.org/zh-hant/%E9%98%BF%E8%B2%B4%E6%A7%8C%E4%BD%A0%E5%96%94) — Indeks silang latar belakang film. Informasi produksi kunci diverifikasi dengan Taiwan Movie Network.
 
-[^10]: [〈Memposisikan Pabrik Mimpi Asia〉, Meet Kumpulan Startup, 2000-06-01](https://meet.bnext.com.tw/articles/view/8297) — Konsep kreatif Chang Jung-kuei dan laporan awal tentang internet sebagai tempat latihan.
+[^10]: [〈Mencoba Posisi di DreamWorks Asia〉, Meet Entrepreneurship Gathering, 2000-06-01](https://meet.bnext.com.tw/articles/view/8297) — Laporan awal mengenai konsep kreatif Chang Jung-gui dan penggunaan internet sebagai tempat latihan.

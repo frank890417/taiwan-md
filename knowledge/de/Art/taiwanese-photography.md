@@ -1,15 +1,15 @@
 ---
-title: 'Fotografie von Taiwan: Von der modernen Revolution durch Chang Chao-tang bis zur dokumentarischen Ästhetik Ruan Yi-zhong'
-description: 'Die Fotografie Taiwans, die mit der modernen fotografischen Revolution durch Chang Chao-tang im Jahr 1965 begann und durch Ruan Yi-zhongs „Mensch und Land“ definiert wurde, erzählt die Geschichte der Insel in Licht und Schatten.'
+title: 'Taiwanische Fotografie'
+description: '1901 gründete der Lukang-Bewohner Shi Qiang das „Erwo-Fotostudio“, das laut Dokumenten das früheste von Taiwanern eröffnete Fotostudio war. 1965 veranstalteten der 22-jährige Chang Chao-tang und Cheng Sang-xi die „Ausstellung moderner Fotografie zu zweit“, die sich stark vom damals vorherrschenden Salon-Stil unterschied und in der Fotoszene heftige Kontroversen auslöste. 1987 veröffentlichte Nguyen Yi-chung „Menschen und Land“, wobei er seine Kamera auf traditionelle Lebensweisen richtete, die kurz vor dem Verschwinden standen. Im April 2021 wurde das Nationale Zentrum für Fotokultur gegründet, wodurch Bilder von individueller Schöpfung hin zu systematischer Bewahrung übergingen. Avantgarde-Experimente und humanistische Dokumentarfotografie sprechen unterschiedliche Sprachen, doch sie dokumentieren dieselbe Insel.'
 date: 2026-03-20
 category: 'Art'
 tags:
   [
     'Fotografie',
-    'bildende Kunst',
+    'Visuelle Kunst',
     'Chang Chao-tang',
-    'Ruan Yi-zhong',
-    'Dokumentation',
+    'Nguyen Yi-chung',
+    'Dokumentarfotografie',
   ]
 subcategory: '視覺藝術'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: true
 difficulty: 'beginner'
 readingTime: 10
 translatedFrom: 'Art/台灣攝影.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:9e4daeb9f4939ca2'
+sourceCommitSha: '3b1a0da451'
+sourceContentHash: 'sha256:25503827bcb08105'
 sourceBodyHash: 'sha256:80c79b7fd0c73431'
-translatedAt: '2026-09-11T16:37:41+08:00'
+translatedAt: '2026-12-09T02:40:10.956016+00:00'
 ---
 
 # Fotografie von Taiwan
@@ -107,21 +107,21 @@ Erfolgreiche Fotografen Taiwans finden oft ein Gleichgewicht zwischen Globalisie
 
 ## Referenzen
 
-[^1]: [Deng Nan-guang — Wikipedia](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — – Hintergrund und aktive Zeitspanne der „Drei Schwerter“ (Deng Nan-guang, Chang Cai, Li Ming-diao)
+**Weiterführende Literatur**
 
-[^2]: [Chang Chao-tang — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — – Bestätigung des Geburts- und Todesjahres von Chang Chao-tang (1943–2024) und seines Bildungshintergrunds
+- [Interview mit dem taiwanesischen Fotografen Chang Chao-tang — The Initium](https://theinitium.com/project/20181020-photo-changchaotang)
+- [Sammlung und Forschung des Nationalen Zentrums für Fotokultur](https://ncpi.ntmofa.gov.tw/)
 
-[^3]: [Fotograf Chang Chao-tang stirbt mit 81 Jahren — United News Agency](https://udn.com/news/story/6898/7874899) — – Bestätigung der „Modernen Fotoausstellung“ im Jahr 1965 und des Todes von Chang Chao-tang
+[^1]: [Deng Nan-guang — Wikipedia](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — Hintergrund und aktive Zeit der „Drei Meister der taiwanesischen Fotografie“ (Deng Nan-guang, Chang Tsai, Li Ming-diao).
 
-[^4]: [Mensch und Land: Klassische Fotobuchserie Ruan Yi-zhong — Bloggle](https://www.books.com.tw/products/0010712291) — – Die Dokumentarfotobuchserie von Ruan Yi-zhong (erste Auflage 1987, diese ist eine Neuauflage von 2016)
+[^2]: [Chang Chao-tang — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — Bestätigung von Chang Chao-tangs Lebensdaten (1943–2024) und Bildungshintergrund.
 
-[^5]: [Nationales Zentrum für Kulturfotografie — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — – Bestätigung des offiziellen Gründungsdatums im April 2021
+[^3]: [Fotograf Chang Chao-tang stirbt mit 81 — United Daily News](https://udn.com/news/story/6898/7874899) — Bestätigung der „Moderne Fotografie Doppelausstellung“ von 1965 und der Todesnachricht von Chang Chao-tang.
 
-[^6]: [Nationales Zentrum für Kulturfotografie](https://ncpi.ntmofa.gov.tw/) — – Funktionen der Institution, Sammlungsrichtlinien und Ausstellungsprojekte
+[^4]: [Mensch und Land: Ruan Yi-zhongs klassischer Fotoband — Books.com.tw](https://www.books.com.tw/products/0010712291) — Ruan Yi-zhongs dokumentarischer Fotoband (Erstausgabe 1987, dies ist die Neuauflage von 2016).
 
-[^7]: [Chang Qianqi — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — – Bestätigung der offiziellen Mitgliedschaft von Chang Qianqi bei Magnum Photos und des Umfangs seiner Werke
+[^5]: [Nationales Zentrum für Fotokultur — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — Bestätigung des offiziellen Gründungsdatums im April 2021.
 
-**Weiterführende Lektüre**
+[^6]: [Nationales Zentrum für Fotokultur](https://ncpi.ntmofa.gov.tw/) — Institutionelle Funktionen, Sammlungsrichtlinien und Ausstellungspläne.
 
-- [Interview mit dem Fotografen Taiwans Chang Chao-tang — Duan Media](https://theinitium.com/project/20181020-photo-changchaotang)
-- [Sammlung und Forschung des Nationalen Zentrums für Kulturfotografie](https://ncpi.ntmofa.gov.tw/)
+[^7]: [Chang Chien-chi — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — Bestätigung, dass Chang Chien-chi Vollmitglied von Magnum Photos ist, und sein Werksspektrum.

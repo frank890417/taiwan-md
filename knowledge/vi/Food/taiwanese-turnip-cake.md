@@ -1,16 +1,16 @@
 ---
-title: 'Bánh cuốn hành (bánh cần): Từ lễ tế thời Minh Tây sang bữa sáng dưới cây cổ thụ'
-description: 'Một chiếc bánh cuốn hành từng là lễ vật năm mới biến thành bữa sáng hàng ngày: Nơi gặp gỡ của gạo tẻ, lò bánh địa phương và di sản truyền thắng ba trăm năm'
+title: 'Bánh củ cải: Từ tế lễ Minh Trinh đến bữa sáng tại Đại Thụ Hạ - ký ức ẩm thực từ gạo'
+description: 'Củ cải trắng, gạo địa phương và nước là nguyên liệu cơ bản của bánh củ cải kiểu Đài Loan truyền thống. Trong tiếng Đài Loan, củ cải gọi là "cài thâu", bánh củ cải cũng thường gọi là "cài thâu kóe", củ cải trắng tượng trưng cho "hảo thái đầu" (điềm lành), còn "kóe" (bánh) mượn âm chỉ sự thăng tiến bước bước cao. Truyền thuyết địa phương cho rằng hậu nhân dùng bánh để tế lễ cho Chu Thuật Quý vào cuối thời Minh Trinh, kỹ thuật liên quan mới công khai vào chợ trong thời kỳ Nhật trị. Từ hàng Lâm Trinh Bánh khởi nghiệp năm 1964 tại Đại Đào Thành Taipei, quầy chiên tại Đại Thụ Hạ Đẩu Liâu Vân Lâm, đến bánh củ cải tại Nga Mi Tân Trúc vẫn hấp bằng củi, món ăn làm từ gạo này đã từ bàn thờ ngày Tết bước vào chợ và các quầy bữa sáng.'
 date: 2026-08-20
 category: 'Food'
 tags:
   [
-    'bánh cuốn hành',
-    'bánh cần',
-    'gạo tẻ',
-    'ăn uống lễ tết',
-    'bữa sáng Đài Loan',
-    'văn hóa bánh',
+    'Bánh củ cải',
+    'Bánh cài thâu',
+    'Món ăn làm từ gạo',
+    'Ẩm thực ngày Tết',
+    'Bữa sáng Đài Loan',
+    'Văn hóa bánh truyền thống',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
 image: '/article-images/food/luobogao-turnip-cake-2020.webp'
-imageAlt: 'Bánh cuốn hành'
+imageAlt: 'Bánh củ cải'
 imageCredit: 'Rick888chen / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%98%BF%E8%94%94%E7%B3%95.jpg'
@@ -27,10 +27,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蘿蔔糕.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:bfc99220dad6565a'
 sourceBodyHash: 'sha256:a28947ebbfc382fe'
-translatedAt: '2026-11-07T00:54:13.369058+00:00'
+translatedAt: '2026-12-09T05:43:58.563504+00:00'
 ---
 
 # Bánh cuốn hành: Từ lễ tế thời Minh Tây sang bữa sáng dưới cây cổ thụ

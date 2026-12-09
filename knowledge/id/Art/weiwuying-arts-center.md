@@ -1,15 +1,15 @@
 ---
-title: 'Weiwuying Pusat Seni Budaya Nasional: Bagaimana Sebuah Markas Militer Berubah Menjadi Teater Tanpa Tembok'
-description: 'Pada 1992, gerakan sipil menarik masa depan lahan militer Weiwuying Kaohsiung kembali ke diskusi publik; pada 13 Oktober 2018, setelah 15 tahun dan 10,75 miliar dolar Taiwan baru, bangunan itu diresmikan. Empat hall tersembunyi di bawah atap seperti pohon beringin, namun pertanyaan fundamental bangunan ini adalah apakah seni bisa menjadi kehidupan sehari-hari kota sebelum seseorang membeli tiket.'
+title: 'Pusat Seni dan Budaya Nasional Weiwuying: Bagaimana Sebuah Barak Militer Menjadi Teater Tanpa Dinding'
+description: 'Pada tahun 1992, Weiwuying di Fengshan, Kaohsiung, masih merupakan barak militer yang terpisah dari kota oleh tembok tinggi. Gerakan sipil "Revolusi Hijau Selatan" diluncurkan untuk memperjuangkan taman kota dan gedung pertunjukan kelas internasional di wilayah selatan. Pada 13 Oktober 2018, Pusat Seni dan Budaya Nasional yang dibangun selama 15 tahun dengan biaya sekitar NT$10,75 miliar resmi dibuka. Arsitek Belanda, Francine Houben, mengambil inspirasi dari pohon beringin tua, menggunakan atap yang terdiri dari 4.560 pelat logam untuk menaungi gedung opera, konser, teater, dan aula pertunjukan, dengan total kapasitas 5.984 kursi di keempat ruangan tersebut. Alun-alun pohon beringin di bawah atap terbuka 24 jam, memungkinkan orang untuk berjalan-jalan atau melakukan tai chi bahkan sebelum membeli tiket.'
 date: 2026-08-14
 category: 'Art'
 tags:
   [
     'Weiwuying',
     'Kaohsiung',
-    'arsitektur',
-    'seni pertunjukan',
-    'kesetaraan budaya',
+    'Arsitektur',
+    'Seni Pertunjukan',
+    'Kesetaraan Budaya',
   ]
 subcategory: '表演藝術'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'Art/衛武營.md'
-sourceCommitSha: '7fddc5077'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:839c2636244d1802'
 sourceBodyHash: 'sha256:55b6ef5e6d0d8a5c'
-translatedAt: '2026-09-12T19:57:13+08:00'
+translatedAt: '2026-12-09T02:58:25.291702+00:00'
 ---
 
 > **Ringkasan 30 detik:** Pusat Seni Budaya Nasional Weiwuying berlokasi di Fengshan, Kaohsiung, bekas lahan militer yang ketat dijaga, diresmikan secara resmi pada 13 Oktober 2018. Ia memiliki opera house, konser hall, teater drama, dan hall pertunjukan, namun tidak dirancang sebagai kotak yang hanya bisa dimasuki dengan tiket: alun-alun beringin di bawah atap memungkinkan berjalan kaki, tai chi, yoga, piano publik, dan pertunjukan berbagi ruang yang sama. Tantangan arsitektur ini bukan sekadar berapa banyak penonton yang bisa ditampung, melainkan bagaimana fasilitas budaya tingkat nasional benar-benar digunakan oleh kota.

@@ -1,17 +1,17 @@
 ---
-title: 'Trí tuệ sinh thái và bảo vệ môi trường của các dân tộc bản địa Đài Loan'
-description: 'Khám phá kiến thức sinh thái truyền thống được tích lũy qua hàng ngàn năm của các dân tộc bản địa Đài Loan, cũng như giá trị quan trọng và cách thức thực tiễn của chúng trong bảo vệ môi trường hiện đại'
+title: 'Trí tuệ sinh thái và bảo tồn môi trường của người bản địa Đài Loan'
+description: 'Kiến thức sinh thái truyền thống (TEK) bao gồm các quan sát về môi trường tự nhiên, quy luật quản lý tài nguyên và lối sống cộng sinh, là hệ thống tri thức được các dân tộc bản địa Đài Loan phát triển qua hàng nghìn năm. Người Tao sắp xếp việc đánh bắt và cấm đánh bắt dựa theo mùa cá bay; người Bunun có đạo đức săn bắn quy định không được săn bắt thú cái đang mang thai; người Atayal quản lý rừng núi theo bốn cấp độ khác nhau. Bộ lạc Sima Kus cùng nhau kinh doanh để phát triển du lịch sinh thái; hoạt động săn bắn truyền thống hiện nằm giữa sự hạn chế của "Luật Bảo tồn Động vật Hoang dã" và sự bảo hộ của "Luật Cơ bản về Dân tộc Bản địa", chính phủ đang bắt đầu nghiên cứu các cơ chế đồng quản lý.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'dân tộc bản địa',
-    'trí tuệ sinh thái',
-    'bảo vệ môi trường',
-    'kiến thức truyền thống',
-    'lề sườn tự nhiên',
-    'văn hóa thợ săn',
-    'phát triển bền vững',
+    'Dân tộc bản địa',
+    'Trí tuệ sinh thái',
+    'Bảo tồn môi trường',
+    'Kiến thức truyền thống',
+    'Sáng kiến Lishen',
+    'Văn hóa săn bắn',
+    'Phát triển bền vững',
   ]
 subcategory: '原住民生態智慧'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣原住民生態智慧與環境保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d162c579da0f2b9c'
 sourceBodyHash: 'sha256:e7b3f8c1b339cc47'
-translatedAt: '2026-11-04T20:20:21.643332+00:00'
+translatedAt: '2026-12-09T01:48:01.490363+00:00'
 ---
 
 # Trí tuệ sinh thái và bảo vệ môi trường của các dân tộc bản địa Đài Loan

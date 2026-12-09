@@ -1,15 +1,15 @@
 ---
-title: 'Từ vựng mượn ngoại và hiện tượng tiếp xúc ngôn ngữ ở Đài Loan'
-description: 'Từ bữa ăn nhẹ đến video: Câu chuyện lịch sử tiếp xúc ngôn ngữ của một hòn đảo, hé lộ cách Đài Loan trở thành phòng thí nghiệm hòa trộn từ vựng mượn ngoại thành công nhất thế giới'
+title: 'Hiện tượng ngoại lai ngữ và tiếp xúc ngôn ngữ tại Đài Loan'
+description: 'Một người Đài Loan mua cơm hộp tại cửa hàng tiện lợi và thanh toán bằng thẻ EasyCard sẽ không bị ai nghi ngờ về tính bản địa; nhưng khi cùng người đó nói câu "video này rất có tâm" (zhī yǔ), các "cảnh sát ngôn ngữ mạng" lập tức xuất hiện. Hòn đảo này đang mang trên mình lịch sử tiếp xúc của năm tầng ngôn ngữ: ngôn ngữ của người bản địa, tiếng Nhật thời kỳ thuộc địa, tiếng Anh sau chiến tranh, thuật ngữ Trung Quốc gây tranh cãi nhất hiện nay, và ngôn ngữ của những cư dân mới từ Đông Nam Á. Chính sách bảo vệ ngôn ngữ của Pháp hay Iceland thường mang lại hiệu quả hạn chế, nhưng ngôn ngữ học nhắc nhở chúng ta rằng: mỗi từ ngoại lai đều là dấu vết của một mối quan hệ.'
 date: 2026-03-23
 category: 'Culture'
 tags:
   [
     'Ngôn ngữ học',
-    'Xã hội ngôn ngữ học',
+    'Ngôn ngữ học xã hội',
     'Văn hóa Đài Loan',
     'Tiếp xúc ngôn ngữ',
-    'Từ vựng mượn ngoại',
+    'Ngoại lai ngữ',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣外來語與語言接觸.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:eec4f271a84a1f94'
 sourceBodyHash: 'sha256:8e1b986c4cf0a1f3'
-translatedAt: '2026-11-05T05:46:23.620465+00:00'
+translatedAt: '2026-12-09T03:23:57.092934+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Hiện tượng từ vựng mượn ngoại mà người Đài Loan thường chỉ trích nhất, thực ra Đài Loan chính là phòng thí nghiệm hòa trộn từ vựng mượn ngoại thành công nhất thế giới.

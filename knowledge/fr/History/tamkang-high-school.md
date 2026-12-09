@@ -1,29 +1,29 @@
 ---
-title: "Le Lycée Tamkang : comment un seul campus condense l'histoire de l'éducation à Taïwan"
-description: "Ce qui rend le Lycée Tamkang digne d'être écrit, ce n'est pas son ancienneté, mais le fait qu'il a inscrit sur un même campus les tensions entre mission évangélisatrice, éducation des femmes et système colonial."
+title: "Lycée Tamkang : comment un seul campus condense l'histoire de l'éducation moderne à Taïwan"
+description: "La tour octogonale achevée en 1925 est peut-être la première et la plus profonde impression que beaucoup gardent du lycée Tamkang. Cette école de Tamsui est généralement considérée comme fondée officiellement en 1914, mais ses racines remontent à l'Oxford School fondée par Mackay en 1882 et à l'école des filles de Tamsui en 1884. À partir de 1936, le gouvernement colonial japonais a pris le contrôle, et après son homologation officielle en 1938, elle a intégré un système éducatif formel permettant la poursuite d'études supérieures. Après la guerre, les écoles de garçons et de filles ont connu des phases de fusion, de séparation et de réintégration pour devenir l'actuel lycée privé Tamkang, conservant au sein d'un même campus l'héritage de l'évangélisation, de l'éducation des femmes et de la gouvernance coloniale."
 date: 2026-03-24
+category: 'History'
 tags:
   [
     'Tamsui',
     'Lycée Tamkang',
-    "histoire de l'éducation",
-    'George Mackay',
-    'période coloniale japonaise',
+    "Histoire de l'éducation",
+    'Mackay',
+    'Époque coloniale japonaise',
   ]
 subcategory: '殖民與帝國'
-category: 'History'
 author: 'Terry'
-readingTime: 8
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: History/淡江中學.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'History/淡江中學.md'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:6515803df49cd854'
 sourceBodyHash: 'sha256:68be41dd8378b384'
-translatedAt: 2026-05-01T22:19:06+08:00
+translatedAt: '2026-12-09T02:16:52.735043+00:00'
 ---
 
 > **En 30 secondes :**

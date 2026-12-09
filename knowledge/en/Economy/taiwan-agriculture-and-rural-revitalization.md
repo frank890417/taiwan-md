@@ -1,15 +1,15 @@
 ---
-title: 'Taiwanese Agriculture and Rural Regeneration'
-description: "From Japanese-era rice breeding and post-war land reform to today's precision agriculture and agri-food chains, Taiwan's agriculture has evolved from a mass-produced rice kingdom into a new paradigm of creativity and sustainability."
+title: 'Taiwan Agriculture and Rural Regeneration'
+description: 'In the scallion fields of Sansing Township, Yilan, a 33-year-old returnee youth livestreams the harvest and introduces organic Sansing scallions via smartphone, while consumers in Taipei on the other side of the screen have already placed pre-orders. Fifty years ago, farmers worried about rice overproduction, and young people left their hometowns en masse to work in factories. In between came the 2009 "Refined Agriculture Health Excellence Program" and the 2010 Rural Regeneration Act, which mandated a NT$150 billion fund. In 2024, primary agriculture, forestry, fisheries, and livestock accounted for only 1.5% of GDP, but when the agri-food chain is included, the gross production value reached NT$1.7449 trillion, employing about 2 million people.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
     'Agriculture',
     'Rural Regeneration',
-    'Precision Agriculture',
-    'Organic Farming',
-    'Youth Return to Farming',
+    'Refined Agriculture',
+    'Organic Agriculture',
+    'Youth Returning Home',
     "Farmers' Association System",
     'Community Building',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業與農村再生.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:bea7a776566a0bbd'
 sourceBodyHash: 'sha256:760025faea8ce9a0'
-translatedAt: '2026-10-15T20:17:52+08:00'
+translatedAt: '2026-12-09T03:26:34.336139+00:00'
 ---
 
 # Taiwanese Agriculture and Rural Regeneration

@@ -1,17 +1,17 @@
 ---
-title: "Les savoirs écologiques des peuples autochtones de Taïwan et la protection de l'environnement"
-description: 'Exploration des savoirs écologiques traditionnels accumulés depuis des millénaires par les peuples autochtones de Taïwan, et de leur valeur précieuse pour la conservation environnementale contemporaine'
+title: "Sagesse écologique et conservation de l'environnement des peuples autochtones de Taïwan"
+description: "Les connaissances écologiques traditionnelles (CET) comprennent l'observation de l'environnement naturel, les règles de gestion des ressources et les modes de vie symbiotiques ; il s'agit d'un système de connaissances développé par les peuples autochtones de Taïwan au fil de milliers d'années de vie. Le peuple Tao organise la pêche et les interdictions de pêche selon la saison du poisson volant ; l'éthique de chasse des Bunun interdit de chasser les femelles gestantes ; les Atayal divisent les forêts en quatre niveaux de gestion. La tribu de Smangus développe l'écotourisme par une gestion commune ; la chasse traditionnelle se trouve prise entre les restrictions de la « Loi sur la conservation de la faune » et les garanties de la « Loi fondamentale des peuples autochtones », le gouvernement commençant à explorer des mécanismes de cogestion."
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'peuples autochtones',
-    'savoirs écologiques',
-    "protection de l'environnement",
-    'connaissances traditionnelles',
-    'initiative Satoyama',
-    'culture de la chasse',
-    'développement durable',
+    'Peuples autochtones',
+    'Sagesse écologique',
+    "Conservation de l'environnement",
+    'Connaissances traditionnelles',
+    'Initiative Satoyama',
+    'Culture de la chasse',
+    'Développement durable',
   ]
 subcategory: '原住民生態智慧'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣原住民生態智慧與環境保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d162c579da0f2b9c'
 sourceBodyHash: 'sha256:e7b3f8c1b339cc47'
-translatedAt: '2026-11-04T20:20:15.482743+00:00'
+translatedAt: '2026-12-09T01:43:18.803480+00:00'
 ---
 
 # Les savoirs écologiques des peuples autochtones de Taïwan et la protection de l'environnement

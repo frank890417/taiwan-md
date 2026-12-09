@@ -1,16 +1,16 @@
 ---
-title: '로브고: 명나라 정씨 왕조 제사에서 대나무 그늘 아래 아침 식사까지의 미식 기억'
-description: '한 조각의 로브고가 어떻게 명절 공양품에서 일상적인 아침 식사로 변모했는가: 재래미, 지역 과행, 그리고 300년 전통이 교차하는 대만의 맛'
+title: '무떡: 명정 제사에서 큰 나무 아래 아침식사까지의 쌀 음식 기억'
+description: "흰 무, 토종 쌀, 물은 전통 대만식 무떡의 기본 재료이다. 대만어에서는 무를 '채두(菜頭)'라고 부르며, 무떡도 흔히 '채두궈(菜頭粿)'라고 부른다. 흰 무는 '좋은 징조(好彩頭)'를 상징하며, '고(糕)'는 발음이 비슷한 '단계마다 높아지다(步步高升)'라는 바람을 담고 있다. 지역 전승에 따르면 후대 사람들이 떡(糕粿)으로 명정 말기의 주술계에게 제사를 지냈다고 한다. 관련 기술이 일제강점기에 이르러서야 비교적 공개적으로 시장에 진입했다. 1964년 타이베이 다다오청에서 창업한 임정 떡집, 운린 더우류 큰 나무 아래의 지짐 노점에서부터, 여전히 장작불로 찌는 신주 아메이의 채두빤(菜頭粄)에 이르기까지, 이 쌀 음식이 명절 제사상에서 시장과 아침식사 노점으로 들어왔다."
 date: 2026-08-20
 category: 'Food'
-tags: ['로브고', '채두과', '미식', '명절 음식', '대만 아침 식사', '과 문화']
+tags: ['무떡', '채두궈', '쌀 음식', '명절 음식', '대만 아침식사', '떡 문화']
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
 image: '/article-images/food/luobogao-turnip-cake-2020.webp'
-imageAlt: '로브고(蘿蔔糕)'
+imageAlt: '무떡'
 imageCredit: 'Rick888chen / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%98%BF%E8%94%94%E7%B3%95.jpg'
@@ -19,10 +19,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蘿蔔糕.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:bfc99220dad6565a'
 sourceBodyHash: 'sha256:a28947ebbfc382fe'
-translatedAt: '2026-11-07T00:59:45.532638+00:00'
+translatedAt: '2026-12-09T05:31:43.548321+00:00'
 ---
 
 # 로브고: 명나라 정씨 왕조 제사에서 대나무 그늘 아래 아침 식사까지의 미식 기억

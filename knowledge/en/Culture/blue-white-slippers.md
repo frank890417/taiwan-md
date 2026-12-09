@@ -1,15 +1,15 @@
 ---
-title: 'Blue-and-White Slippers: How a Military Rubber Sandal Became Part of Daily Life in Taiwan'
-description: 'In the 1950s, the Joint Logistics General Department Rubber Factory converted military technology into civilian slippers; later, the private sector popularized them through low-cost materials and mechanized production. The blue-and-white slipper is not just a symbol of Taiwanese flavor; it also wears the post-war material scarcity, industrial transformation, and cultural reinterpretation on a single pair of shoes.'
+title: 'Blue and White Slippers: How a Pair of Military Rubber Flip-flops Became Part of Taiwanese Daily Life'
+description: 'In the 1950s, US military advisors noticed many locals were used to going barefoot. The Ministry of National Defense instructed the Tainan Joint Logistics Rubber Factory—which produced military boots—to develop lightweight slippers, with the blue and white color scheme inspired by the Republic of China''s national emblem at the time. Later, private enterprises improved mass production using cheaper raw materials and mechanized processes, bringing these blue and white slippers into bathrooms, dormitories, and homes, before designer Yang Tzu-hsing transformed them into printed patterns. The "five world records" circulating online lack independent certification, and since 1988, parts of the rubber footwear industry have moved overseas. A pair of shoes may remain, but the industry that manufactured it might leave its original home.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Blue-and-white slippers',
-    'Taiwanese culture',
-    'rubber industry',
-    'civilian life',
-    'design',
+    'Blue and White Slippers',
+    'Taiwanese Culture',
+    'Rubber Industry',
+    'Grassroots Life',
+    'Design',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/藍白拖.md'
-sourceCommitSha: '3361e3c7b'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:675177be724b899f'
 sourceBodyHash: 'sha256:b49d2c25bf9e1e8b'
-translatedAt: '2026-09-11T14:52:45+08:00'
+translatedAt: '2026-12-09T04:18:43.043778+00:00'
 ---
 
 ![Blue-and-white slipper homepage image.](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%E8%97%8D%E7%99%BD%E6%8B%96.jpg/500px-%E8%97%8D%E7%99%BD%E6%8B%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)

@@ -1,15 +1,15 @@
 ---
-title: 'Las chanclas militares azules y blancas: cómo unas zapatillas de goma militares entraron en la vida cotidiana de los taiwaneses'
-description: 'En la década de 1950, la Fábrica de Goma de la Cuarta Brigada de Apoyo convirtió la tecnología militar en chanclas civiles; más tarde, la producción mecanizada con materiales baratos las popularizó. Las chanclas azules y blancas no son solo un símbolo del sabor local, sino que también reflejan la escasez material de posguerra, la transformación industrial y la reinterpretación cultural en un solo par de zapatos.'
+title: 'Chanclas azul y blanco: cómo un par de chanclas de goma militares entró en la vida cotidiana de los taiwaneses'
+description: 'En la década de 1950, el grupo asesor militar estadounidense notó que muchos civiles tenían la costumbre de andar descalzos; el Ministerio de Defensa instruyó a la fábrica de caucho de logística conjunta de Tainan, que producía botas militares, a desarrollar chanclas ligeras. La combinación de colores azul y blanco se tomó del emblema nacional de la República de China de la época. Posteriormente, el sector privado mejoró y produjo en masa las chanclas azul y blanco con materias primas más baratas y producción mecanizada, y estas entraron en baños, dormitorios y entradas de las casas, hasta que el diseñador Yang Tzu-hsing las convirtió en estampados. Los «cinco récords mundiales» que circulan en internet carecen de certificación independiente, y después de 1988 parte de la industria del calzado de caucho también se trasladó al extranjero. Un par de zapatos puede quedarse, pero la industria que lo fabrica puede marcharse de su lugar original.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'chanclas azules y blancas',
-    'cultura de Taiwán',
-    'industria del caucho',
-    'vida popular',
-    'diseño',
+    'Chanclas azul y blanco',
+    'Cultura taiwanesa',
+    'Industria del caucho',
+    'Vida cotidiana',
+    'Diseño',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/藍白拖.md'
-sourceCommitSha: '3361e3c7b'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:675177be724b899f'
 sourceBodyHash: 'sha256:b49d2c25bf9e1e8b'
-translatedAt: '2026-09-11T15:21:42+08:00'
+translatedAt: '2026-12-09T02:57:13.659920+00:00'
 ---
 
 ![Imagen principal de las chanclas azules y blancas.](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%E8%97%8D%E7%99%BD%E6%8B%96.jpg/500px-%E8%97%8D%E7%99%BD%E6%8B%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)

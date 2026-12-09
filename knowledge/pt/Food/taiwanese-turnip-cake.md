@@ -1,16 +1,16 @@
 ---
-title: 'Bolo de nabo: da oferenda ritual de Ming-Zheng ao café da manhã sob a grande árvore — uma memória de comida de arroz'
-description: 'Como um bolo de nabo passou de oferenda festiva a café da manhã cotidiano: o sabor de Taiwan onde o arroz nativo, as lojas locais de kue e trezentos anos de tradição se encontram'
+title: 'Bolo de rabanete: das oferendas de Ming Zheng às memórias do café da manhã sob a grande árvore'
+description: 'Rabanete branco, arroz local e água são os ingredientes básicos do tradicional bolo de rabanete taiwanês. Em dialeto taiwanês, o rabanete é chamado de "caitou", e o bolo também é frequentemente referido como "caitou guo". O rabanete branco simboliza "boa sorte", enquanto a palavra para bolo ("gao") é usada pelo seu som semelhante para expressar o desejo de progresso constante. Segundo tradições locais, os descendentes usavam esses bolos em oferendas a Zhu Shugui, do final da era de Ming Zheng, e as técnicas relacionadas só entraram no mercado de forma mais aberta durante o período de ocupação japonesa. Desde a Lin Zhen Guo Xing em Dadaocheng, Taipei, estabelecida em 1964, passando pelas chapa de fritura sob a grande árvore em Douliu, Yunlin, até os bolos de rabanete ainda cozidos a lenha em Emei, Hsinchu, este alimento à base de arroz passou das mesas de oferendas festivas para o mercado e as barracas de café da manhã.'
 date: 2026-08-20
 category: 'Food'
 tags:
   [
-    'bolo de nabo',
-    'chhài-thâu-ké',
-    'comida de arroz',
-    'alimentação festiva',
-    'café da manhã de Taiwan',
-    'cultura do kue',
+    'bolo de rabanete',
+    'caitou guo',
+    'alimentos à base de arroz',
+    'culinária festiva',
+    'café da manhã taiwanês',
+    'cultura do guo',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
 image: '/article-images/food/luobogao-turnip-cake-2020.webp'
-imageAlt: 'Bolo de nabo (蘿蔔糕)'
+imageAlt: 'Bolo de rabanete'
 imageCredit: 'Rick888chen / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%98%BF%E8%94%94%E7%B3%95.jpg'
@@ -27,10 +27,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蘿蔔糕.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:bfc99220dad6565a'
 sourceBodyHash: 'sha256:a28947ebbfc382fe'
-translatedAt: '2026-11-07T00:55:48.791670+00:00'
+translatedAt: '2026-12-09T05:20:40.577897+00:00'
 ---
 
 # Bolo de nabo: da oferenda ritual de Ming-Zheng ao café da manhã sob a grande árvore — uma memória de comida de arroz

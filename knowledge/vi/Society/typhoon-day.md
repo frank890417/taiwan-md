@@ -1,16 +1,16 @@
 ---
-title: 'Nghỉ do bão: Kỳ nghỉ của ai, ca làm của ai?'
-description: 'Chế độ nghỉ do bão tại Đài Loan được hình thành từ sự hy sinh của một giáo viên năm 2001. Hơn hai thập kỷ sau, 81% lao động vẫn phải đi làm trong mưa bão và 37,7% hoàn toàn không được trả lương.'
+title: 'Nghỉ lễ do bão: Kỳ nghỉ của ai, ca làm của ai'
+description: 'Cuối tháng 7 năm 2001, khi cơn bão Tao-chi đổ bộ, cô giáo Hứa Bích Lan (Xu Bilan) tại trường Tiểu học Thanh Sơn, huyện Chương Hóa đã hy sinh khi đang bảo vệ học sinh khỏi rơi xuống mương thoát nước, sự việc này đã thúc đẩy chính phủ thiết lập chế độ nghỉ lễ do bão rõ ràng hơn. Việc quyết định cho nghỉ làm thuộc thẩm quyền của Thị trưởng các thành phố và Huyện trưởng các huyện; một nghiên cứu chỉ ra rằng mỗi ngày cho nghỉ đúng quy định sẽ giúp tỷ lệ phiếu bầu tái đắc cử tăng trung bình 2%. Tuy nhiên, khảo sát của yes123 trên 1.330 người lao động cho thấy 81% từng phải đi làm bình thường trong ngày bão; theo khảo sát của 1111 Nhân lực, có tới 37,7% những người phải đi làm không được trả lương hoàn toàn. Gần 800.000 lao động di cư nước ngoài đôi khi thậm chí còn không nhận được thông báo. Kỳ nghỉ này chưa bao giờ là kỳ nghỉ dành cho tất cả mọi người.'
 date: 2026-05-09
 category: 'Society'
 tags:
   [
-    'Nghỉ do bão',
+    'Nghỉ lễ do bão',
     'Quyền lợi lao động',
     'Phòng chống thiên tai',
     'Khí hậu Đài Loan',
     'Vấn đề xã hội',
-    'Lao động di trú',
+    'Lao động di cư nước ngoài',
     'Bão',
   ]
 subcategory: '社會制度'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/颱風假.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:a1f455d597d80f3d'
 sourceBodyHash: 'sha256:8d3f66b5c4593a14'
-translatedAt: '2026-10-10T23:27:02+08:00'
+translatedAt: '2026-12-09T02:52:30.946955+00:00'
 ---
 
 # Nghỉ do bão: Kỳ nghỉ của ai, ca làm của ai?

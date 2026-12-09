@@ -1,15 +1,15 @@
 ---
-title: "L'eau potable à Taïwan : L'ingénierie centenaire derrière le robinet et l'anxiété de la sécheresse"
-description: "En 1885, des puits étaient déjà creusés, filtrés et désinfectés dans le Taipei colonial ; en 2026, nous traitons toujours le robinet comme un bruit de fond. Des conduits d'eau de l'ère japonaise à la création de Taiwan Water Corporation en 1974, en passant par la sécheresse, les fuites et la pollution des eaux brutes, cet article interroge une chose quotidienne mais non banale : combien d'ingénierie publique une goutte d'eau doit-elle traverser pour apparaître ponctuellement lorsque vous ouvrez le robinet ?"
+title: "L'eau du robinet à Taïwan : un siècle d'ingénierie derrière le robinet et l'anxiété face à la sécheresse"
+description: "Au début de l'après-guerre, le taux de couverture de l'eau du robinet à Taïwan était d'environ 10 %, atteignant 93,1 % en 2013. L'approvisionnement public en eau de Taipei a débuté sous l'ère Liu Mingchuan (1885-1890) avec le forage de puits, la filtration et la désinfection dans la ville, suivi par le projet de la source de la rivière Xindian en 1907, jusqu'à la fusion en 1974 de 128 usines de traitement d'eau de la province pour former la Taiwan Water Corporation. Derrière le robinet se cachent encore les canalisations avec un taux de fuite de 13,10 % en 2022, les arbitrages d'allocation en période de sécheresse, ainsi que près d'un quart des prises d'eau en amont qui ne sont pas situées dans des zones de protection de la qualité et de la quantité de l'eau potable. Ouvrir le robinet est un acte qui renouvelle chaque jour un contrat public."
 date: 2026-08-17
 category: 'Geography'
 tags:
   [
-    'eau potable',
-    'ressources en eau',
-    'ingénierie publique',
-    'sécheresse',
-    'eau potable',
+    'Eau du robinet',
+    'Ressources en eau',
+    'Travaux publics',
+    'Sécheresse',
+    'Eau potable',
   ]
 subcategory: '水文與水資源'
 author: 'Taiwan.md Contributors'
@@ -20,13 +20,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/自來水.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:864c8353d91be2c4'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:e131a5138ee829f9'
 sourceBodyHash: 'sha256:300f2a84fb69ef78'
-translatedAt: '2026-11-05T17:11:14.974775+00:00'
+translatedAt: '2026-12-09T02:58:31.954804+00:00'
 ---
 
-> **Aperçu en 30 secondes :** De 1885 à 1890, des tentatives publiques d'alimentation en eau, incluant le creusement de puits, la filtration et la désinfection, sont apparues à Taipei. L'ingénierie de la source d'eau de la rivière Xindian en 1907 a introduit l'eau potable moderne dans la ville. Le taux de pénétration de l'approvisionnement en eau à travers toute l'île est passé d'environ 10 % après la guerre à 93,1 % en 2013, mais l'eau n'est pas devenue pour autant une chose « qui apparaît naturellement ». Le robinet d'aujourd'hui est toujours relié aux prises d'eau, aux stations de traitement, à des dizaines de kilomètres de canalisations, à la répartition inter-régionale et aux arbitrages effectués lors de chaque sécheresse.
+**Aperçu en 30 secondes :** De 1885 à 1890, Taipei a déjà connu des tentatives d'approvisionnement public en eau avec forage de puits, filtration et désinfection. Le projet de source d'eau de la rivière Xindian de 1907 a apporté l'eau courante moderne dans la ville. Après-guerre, le taux de couverture de l'approvisionnement en eau à Taïwan est passé d'environ 10 % à 93,1 % en 2013, mais l'eau n'est pas devenue pour autant quelque chose qui « va de soi ». Derrière le robinet d'aujourd'hui se trouvent encore les points de captage, les usines de traitement d'eau, des dizaines de milliers de kilomètres de canalisations, la gestion interrégionale, ainsi que les arbitrages à chaque épisode de sécheresse.
 
 ## Avant d'ouvrir le robinet
 

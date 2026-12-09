@@ -1,15 +1,15 @@
 ---
 title: 'Nhiếp ảnh Đài Loan'
-description: 'Từ cuộc cách mạng nhiếp ảnh hiện đại do Trương Chiếu Đường khởi xướng năm 1965, tới bộ sưu tập kinh điển «Con người và Đất nước» của Nguyễn Nghĩa Trung định hình thẩm mỹ phóng sự, nhiếp ảnh Đài Loan ghi lại câu chuyện của đảo quốc trong ánh sáng và bóng tối'
+description: 'Năm 1901, người Lộc Cảng Thi Cường thành lập "Phòng chụp ảnh Nhị Ngã", là nơi chụp ảnh đầu tiên do người Đài Loan mở theo tài liệu ghi chép. Năm 1965, Trương Chiếu Đường 22 tuổi cùng Trịnh Sang Khê tổ chức "Triển lãm nhiếp ảnh đôi hiện đại", khác hẳn với phong cách salon phổ biến lúc bấy giờ, gây tranh gay gắt trong giới nhiếp ảnh; năm 1987 Nguyễn Nghĩa Trung công bố tác phẩm "Con người và đất đai", nhắm ống kính vào lối sống truyền thống sắp biến mất. Tháng 4 năm 2021 Trung tâm Văn hóa Nhiếp ảnh Quốc gia thành lập, hình ảnh từ sáng tác cá nhân chuyển sang bảo tồn hệ thống. Thực nghiệm tiền phong và ghi chép nhân văn dùng ngôn ngữ khác nhau, nhưng đều ghi lại cùng một hòn đảo.'
 date: 2026-03-20
 category: 'Art'
 tags:
   [
-    'nhiếp ảnh',
-    'thị giác',
+    'Nhiếp ảnh',
+    'Nghệ thuật thị giác',
     'Trương Chiếu Đường',
     'Nguyễn Nghĩa Trung',
-    'phóng sự',
+    'Kỷ thực',
   ]
 subcategory: '視覺藝術'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: true
 difficulty: 'beginner'
 readingTime: 10
 translatedFrom: 'Art/台灣攝影.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:9e4daeb9f4939ca2'
+sourceCommitSha: '3b1a0da451'
+sourceContentHash: 'sha256:25503827bcb08105'
 sourceBodyHash: 'sha256:80c79b7fd0c73431'
-translatedAt: '2026-08-09T12:06:28+08:00'
+translatedAt: '2026-12-09T02:26:52.482875+00:00'
 ---
 
 # Nhiếp ảnh Đài Loan
@@ -107,21 +107,21 @@ Những nhiếp ảnh gia Đài Loan thành công thường tìm được sự c
 
 ## Tài liệu tham khảo
 
-[^1]: [Đặng Nam Quang — Wikipedia tiếng Việt](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — Bối cảnh và thời kỳ hoạt động của ba kiếm sĩ nhiếp ảnh Đài Loan (Đặng Nam Quang, Trương Tài, Lý Minh Điêu).
-
-[^2]: [Trương Chiếu Đường — Wikipedia tiếng Việt](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — Xác nhận năm sinh mất của Trương Chiếu Đường (1943-2024) và bối cảnh học tập.
-
-[^3]: [Nhiếp ảnh gia Trương Chiếu Đường 81 tuổi qua đời — VnExpress](https://udn.com/news/story/6898/7874899) — Xác nhận «Triển lãm Nhiếp ảnh Hiện đại Hai người» năm 1965 và tin tức Trương Chiếu Đường qua đời.
-
-[^4]: [Con người và Đất nước: Bộ sưu tập nhiếp ảnh kinh điển của Nguyễn Nghĩa Trung — Phương Hà Sách](https://www.books.com.tw/products/0010712291) — Nguyễn Nghĩa Trung bộ sưu tập nhiếp ảnh phóng sự (lần xuất bản lần đầu 1987, bản tái bản 2016).
-
-[^5]: [Trung tâm Văn hóa Nhiếp ảnh Quốc gia — Wikipedia tiếng Việt](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — Xác nhận ngày thành lập chính thức tháng 4 năm 2021.
-
-[^6]: [Trung tâm Văn hóa Nhiếp ảnh Quốc gia](https://ncpi.ntmofa.gov.tw/) — Chức năng của tổ chức, chính sách sưu tập và kế hoạch triển lãm.
-
-[^7]: [Trương Kiền Khỳ — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — Xác nhận Trương Kiền Khỳ là thành viên chính thức của Magnum Photos và các lĩnh vực sáng tác.
-
 **Đọc thêm**
 
-- [Phỏng vấn độc quyền nhà nhiếp ảnh Đài Loan Trương Chiếu Đường — Initium](https://theinitium.com/project/20181020-photo-changchaotang)
-- [Sưu tập và nghiên cứu Trung tâm Văn hóa Nhiếp ảnh Quốc gia](https://ncpi.ntmofa.gov.tw/)
+- [Phỏng vấn chuyên sâu nhiếp ảnh gia Đài Loan Trương Chiếu Đường — Initium Media](https://theinitium.com/project/20181020-photo-changchaotang)
+- [Điển藏 và nghiên cứu Trung tâm Văn hóa Nhiếp ảnh Quốc gia](https://ncpi.ntmofa.gov.tw/)
+
+[^1]: [Đặng Nam Quang — Wikipedia](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — Bối cảnh và thời kỳ hoạt động của "Tam kiếm khách nhiếp ảnh Đài Loan" (Đặng Nam Quang, Trương Tài, Lý Minh Điêu).
+
+[^2]: [Trương Chiếu Đường — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — Xác nhận năm sinh và mất của Trương Chiếu Đường (1943-2024)及背景 học vấn.
+
+[^3]: [Nhiếp ảnh gia Trương Chiếu Đường qua đời ở tuổi 81 — United Daily News](https://udn.com/news/story/6898/7874899) — Xác nhận "Triển lãm nhiếp ảnh hiện đại hai người" năm 1965 và tin tức qua đời của Trương Chiếu Đường.
+
+[^4]: [Con người và đất đai: Bộ sưu tập nhiếp ảnh kinh điển của Nguyễn Nghĩa Trung — Books.com.tw](https://www.books.com.tw/products/0010712291) — Bộ sưu tập nhiếp ảnh kỷ thực của Nguyễn Nghĩa Trung (ấn bản đầu tiên 1987, đây là bản tái版発行 2016).
+
+[^5]: [Trung tâm Văn hóa Nhiếp ảnh Quốc gia — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — Xác nhận ngày thành lập chính thức tháng 4 năm 2021.
+
+[^6]: [Trung tâm Văn hóa Nhiếp ảnh Quốc gia](https://ncpi.ntmofa.gov.tw/) — Chức năng cơ quan, chính sách điển藏 và kế hoạch triển lãm.
+
+[^7]: [Trương Kiện Khí — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — Xác nhận Trương Kiện Khí là thành viên chính thức của Magnum Photos và phạm vi tác phẩm.

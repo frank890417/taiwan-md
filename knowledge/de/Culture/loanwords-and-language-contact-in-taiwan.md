@@ -1,15 +1,15 @@
 ---
-title: 'Taiwanische Fremdwörter und Sprachkontaktphänomene'
-description: 'Vom Bento bis zum Video: Die Geschichte des Sprachkontakts auf einer Insel, die Taiwan zu einem der erfolgreichsten Labore für sprachliche Mischung weltweit gemacht hat'
+title: 'Lehnwörter und Sprachkontaktphänomene in Taiwan'
+description: 'Ein Taiwanese kauft in einem Convenience-Store ein Bento und bezahlt mit einer EasyCard – niemand würde deshalb seine Einheimischkeit in Frage stellen; doch wenn dieselbe Person sagt: „Dieses Video ist sehr berührend“, tauchen im Internet die „Sprachpolizisten“ auf. Diese Insel trägt fünf Schichten Sprachkontaktgeschichte: indigene Sprachen, Japanisch aus der Kolonialzeit, Englisch nach dem Krieg, die derzeit umstrittensten chinesischen Ausdrücke sowie die Sprachen der neuen Einwohner aus Südostasien. Frankreichs Toubon-Gesetz und Islands Sprachschutzpolitik zeigen oft nur begrenzte Wirkung; die Linguistik erinnert daran: Jedes Lehnwort ist die Spur einer Beziehung.'
 date: 2026-03-23
 category: 'Culture'
 tags:
   [
     'Linguistik',
     'Soziolinguistik',
-    'taiwanische Kultur',
+    'Taiwanesische Kultur',
     'Sprachkontakt',
-    'Fremdwörter',
+    'Lehnwörter',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣外來語與語言接觸.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:eec4f271a84a1f94'
 sourceBodyHash: 'sha256:8e1b986c4cf0a1f3'
-translatedAt: '2026-11-04T21:35:23.719771+00:00'
+translatedAt: '2026-12-09T03:25:50.534910+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Das Phänomen der „Fremdsprachen“ (外來語), das die Menschen in Taiwan am häufigsten kritisieren, ist tatsächlich ein weltweit erfolgreiches Labor für sprachliche Mischung.

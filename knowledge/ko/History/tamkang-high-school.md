@@ -1,22 +1,22 @@
 ---
-title: '타이중고등학교: 하나의 캠퍼스에 압축된 타이완 근대 교육사'
-description: '타이중고등학교에서 가장 쓸 만한 이야기는 그 학교가 오래되었다는 것이 아니라, 선교, 여성 교육, 식민 체제 사이의 긴장이 모두 하나의 캠퍼스 안에 남아 있다는 것이다.'
+title: '단강중학: 하나의 캠퍼스에 응축된 대만 근대 교육사'
+description: '1925년에 완공된 팔각탑은 많은 이들에게 단강중학에 대한 가장 깊은 첫인상일 것입니다. 단수에이 위치한 이 학교는 보통 1914년을 정식 개교 연도로 보지만, 그 뿌리는 거슬러 올라가면 마카이(MacKay)가 1882년에 설립한 옥스퍼드 학당과 1884년의 단수 여학당에 닿아 있습니다. 1936년부터 일본 식민 정부가 인수하고 1938년 정식 인가를 받은 후에야 상급 학교 진학이 가능한 정규 체제로 온전히 편입되었습니다. 전후 남녀 양교는 통합과 분리, 재통합의 과정을 거쳐 오늘날의 사립 단강고등학교가 되었으며, 선교와 여성 교육, 그리고 식민 통치의 역사를 하나의 캠퍼스 안에 간직하고 있습니다.'
 date: 2026-03-24
-tags: ['단수이', '타이중고등학교', '교육사', '조지 마크(馬偕)', '일제강점기']
-subcategory: '殖民與帝國'
 category: 'History'
+tags: ['단수이', '단강중학', '교육사', '마카이', '일제강점기']
+subcategory: '殖民與帝國'
 author: 'Terry'
-readingTime: 8
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: History/淡江中學.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'History/淡江中學.md'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:6515803df49cd854'
 sourceBodyHash: 'sha256:68be41dd8378b384'
-translatedAt: 2026-05-01T22:19:01+08:00
+translatedAt: '2026-12-09T02:16:28.842971+00:00'
 ---
 
 > **30초 개요:**

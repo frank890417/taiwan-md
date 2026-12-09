@@ -1,16 +1,16 @@
 ---
-title: 'El ferrocarril forestal de Alishan: 71,6 km construidos para la madera, preservados para la cultura'
-description: 'Iniciado en 1906 e inaugurado en 1912, el ferrocarril forestal de Alishan transportó madera de ciprés desde la montaña hasta Chiayi y permaneció interrumpido 15 años tras los tifones Morakot y Dujuan. En 2024 se restableció la circulación en toda la línea, transformándose de vía de explotación forestal en paisaje cultural. La verdadera cuestión, ahora que el tren vuelve a subir, no es cómo conquistar el bosque, sino cómo seguir funcionando entre desastres, turismo y preservación.'
+title: 'Ferrocarril Forestal de Alishan: 71.6 km creados para el transporte de madera y preservados por la cultura'
+description: 'Desde una altitud de unos 30 metros en Chiayi hasta la estación de Alishan a 2216 metros, esta vía estrecha de 762 mm gana altura mediante curvas helicoidales y zigzags. Su construcción comenzó en 1906 para transportar madera de alta montaña hacia abajo, lo que convirtió a Chiayi en la «Capital de la Madera». El tifón Morakot de 2009 causó 421 desastres, provocando una suspensión del servicio durante 15 años. En 2019, el «Paisaje Forestal y Ferroviario de Alishan» fue registrado como el primer paisaje cultural importante de nivel nacional en Taiwán, y el 6 de julio de 2024 se restableció el servicio en toda la línea. Un ferrocarril nacido para la explotación forestal que hoy debe aprender a respetar la velocidad, la pendiente y la incertidumbre del bosque.'
 date: 2026-08-20
 category: 'Geography'
 tags:
   [
     'Alishan',
-    'ferrocarril forestal',
-    'paisaje cultural',
-    'ferrocarril',
+    'Ferrocarril forestal',
+    'Paisaje cultural',
+    'Ferrocarril',
     'Chiayi',
-    'período colonial japonés',
+    'Periodo de ocupación japonesa',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -21,17 +21,17 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/阿里山林業鐵路.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:d2f1e34fdbd007bc'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:c3c53ea59f494ff0'
 sourceBodyHash: 'sha256:c28d645ae239af32'
-translatedAt: '2026-11-05T23:10:51+08:00'
+translatedAt: '2026-12-09T02:55:22.101982+00:00'
 ---
 
-> **Resumen en 30 segundos:** El ferrocarril forestal de Alishan no es un simple trenecito turístico que lleva visitantes a ver el amanecer. Se comenzó en 1906 para bajar la madera de la alta montaña, se inauguró hasta Erwanping en 1912 y solo después fue derivando hacia el transporte de pasajeros y el turismo. El tifón Morakot de 2009 lo dejó paralizado 15 años. Hoy, sus 71,6 km vuelven a unir la llanura de Chiayi, los poblados forestales y el bosque de alta montaña. Cuando un ferrocarril nacido para explotar el bosque se convierte en patrimonio cultural, ¿qué es lo que realmente hay que preservar: los rieles o toda la historia de la convivencia entre el ser humano y la montaña?[^1] [^2] [^3]
+> **Resumen en 30 segundos:** El ferrocarril forestal de Alishan no es simplemente un pequeño tren turístico para que los pasajeros vean el amanecer. Su construcción comenzó en 1906 con el fin de transportar madera desde las altas montañas hacia la base, llegando inicialmente hasta Erwanping en 1912, antes de transformarse gradualmente en un servicio de transporte de pasajeros y turismo. Tras quedar paralizado durante 15 años debido al tifón Morakot en 2009, esta ruta de 71,6 kilómetros vuelve hoy a conectar la llanura de Chiayi con los asentamientos forestales y los bosques de alta montaña. Cuando un ferrocarril nacido para la explotación forestal se convierte en patrimonio cultural, ¿qué es lo que realmente debemos preservar: las vías o toda la historia de la relación entre el ser humano y la montaña? [^1] [^2] [^3]
 
 ![Tren del ferrocarril forestal de Alishan](https://upload.wikimedia.org/wikipedia/commons/9/9a/Alishan_Forest_Railway.jpg)
 
-_Imagen: Tren del ferrocarril forestal de Alishan. Autor Naplee12. CC BY-SA 3.0. Página de la imagen e información de licencia en [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg).[^9]_
+_Foto: Tren del ferrocarril forestal de Alishan. Autor: Naplee12. CC BY-SA 3.0. Para la página de la imagen y la información de la licencia, consulta [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg). [^9]_
 
 ## Lo primero que atraviesa el tren no es el paisaje, es un desnivel
 

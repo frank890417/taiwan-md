@@ -1,22 +1,22 @@
 ---
-title: 'Esports: Dari Anak Warnet hingga Panggung Dunia, Arena Ketangguhan dan Peluang Taiwan'
-description: 'Kemenangan TPA pada 2012 pernah menyalakan semangat esports Taiwan, namun perkembangan industri tidaklah mulus. Dari kesulitan Tseng Cheng-sheng hingga esports masuk dalam hukum, esports Taiwan mencari posisinya di tengah kemuliaan dan tantangan, sambil menunjukkan ketangguhan unik dan peluang tak terbatas dalam rantai pasokan perangkat keras global, komunitas beragam, dan gelombang AI.'
+title: 'E-sports: Dari Anak Warnet ke Panggung Dunia, Arena Ketangguhan dan Peluang Taiwan'
+description: 'Tahun 2012, Taipei Assassins (TPA) di final Kejuaraan Dunia League of Legends di Los Angeles mengalahkan Azubu Frost dari Korea Selatan dengan skor 3 lawan 1 dan meraih juara. Lebih awal, pada 2001, Tseng Cheng-cheng memenangkan cabang Age of Empires II di World Cyber Games, menjadi juara dunia e-sports pertama Taiwan, namun kemudian pernah menjadi buruh muatan dengan penghasilan NT$20.000 per bulan. Tahun 2017, Lembaga Legislatif menyahkan amandemen undang-undang yang memasukkan industri e-sports ke dalam industri olahraga. Rata-rata karir pemain hanya sekitar lima tahun. Di luar arena, lebih dari 75% pasar motherboard global dikuasai oleh empat perusahaan Taiwan: ASUS, MSI, Gigabyte, dan ASRock. Kejayaan e-sports Taiwan selalu disertai rasa sakit pertumbuhan industri.'
 date: 2026-05-11
 category: 'Lifestyle'
 tags:
   [
-    'esports',
+    'E-sports',
     'Taiwan',
     'League of Legends',
     'TPA',
-    'Tseng Cheng-sheng',
-    'industri olahraga',
-    'perangkat keras esports',
-    'permainan pertarungan',
-    'budaya streaming',
-    'esports AI',
-    'kesehatan mental',
-    'Legends of Runeterra',
+    'Tseng Cheng-cheng',
+    'Industri Olahraga',
+    'Perangkat Keras E-sports',
+    'Game Pertarungan',
+    'Budaya Streaming',
+    'E-sports AI',
+    'Kesehatan Mental',
+    'Arena of Valor',
   ]
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md Contributors'
@@ -27,10 +27,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/電競.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:e2d50ea1d51f4c24'
 sourceBodyHash: 'sha256:4fe3e0718f755e56'
-translatedAt: '2026-11-19T03:47:01.851375+00:00'
+translatedAt: '2026-12-09T05:05:17.015348+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada tahun 2012, tim Taiwan Taipei Assassins (TPA) menjuarai Kejuaraan Dunia 《League of Legends》, menyulut semangat esports bagi banyak orang Taiwan. Namun, di balik kejayaan ini terdapat perjalanan sulit industri esports Taiwan, mulai dari perjuangan pemain solo di masa awal hingga dukungan kebijakan dan transformasi pendidikan dalam beberapa tahun terakhir. Ini bukan sekadar tentang permainan, melainkan kisah kompleks tentang impian, realitas, dan identitas nasional, yang sekaligus menunjukkan posisi kunci Taiwan dalam rantai pasok perangkat keras esports global serta pesona unik komunitas gim yang beragam. Menghadapi ekosistem industri yang berubah cepat, esports Taiwan tengah mengubah tantangan menjadi ketahanan dan peluang melalui bimbingan karier pemain, penerapan teknologi AI, dan pembangunan fasilitas lokal, untuk terus bersinar di panggung global.

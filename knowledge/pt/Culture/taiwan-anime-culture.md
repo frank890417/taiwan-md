@@ -1,6 +1,6 @@
 ---
-title: 'Cultura de anime e mangá em Taiwan'
-description: 'Doraemon, Slam Dunk e Sailor Moon eram a linguagem comum dos adolescentes de Taiwan nos anos 1980-90; o Fancy Frontier (FF) realiza-se desde 1999 com mais de 40 edições, atraindo mais de cem mil pessoas por evento; dōjinshi e cosplay formaram os criadores de "Detention" e "Devotion" — a cultura de anime e mangá de Taiwan não é imitação de entretenimento estrangeiro, é a memória comum e o solo criativo de duas gerações.'
+title: 'Cultura de Anime e Mangá em Taiwan'
+description: 'Em outubro de 1979, a TTV transmitiu pela primeira vez a versão dublada em mandarim de "Mazinger Z", tornando os animes japoneses o pano de fundo do crescimento de várias gerações; "Slam Dunk" e "Sailor Moon" são memórias compartilhadas após o horário escolar. Em 1999, um grupo de entusiastas organizou o Kaidaku Anime Festival na Universidade Nacional Taiwan, que já ultrapassou 40 edições, atraindo mais de cem mil pessoas por evento. O termo "otaku" deixou de ser pejorativo para se tornar uma identidade cultural neutra ou até positiva, enquanto as doujinshis servem como um palco de prática de baixo risco: muitos membros das equipes criativas de "Detention" e "Devotion" têm histórico em criações doujin. A cultura otaku, aparentemente não convencional, acabou por cultivar a próxima geração de talentos para a indústria criativa.'
 date: 2026-03-20
 category: 'Culture'
 tags:
@@ -8,8 +8,8 @@ tags:
     'anime e mangá',
     'cultura otaku',
     'cosplay',
-    'dōjinshi',
-    'Fancy Frontier',
+    'doujinshi',
+    'Kaidaku Anime Festival',
     'FF',
     'VTuber',
     'subcultura',
@@ -22,10 +22,10 @@ lastHumanReview: true
 difficulty: 'beginner'
 readingTime: 9
 translatedFrom: 'Culture/台灣動漫文化.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:4f2929a499d24ac8'
 sourceBodyHash: 'sha256:87f8032127a53d42'
-translatedAt: '2026-07-26T08:50:55+08:00'
+translatedAt: '2026-12-09T02:04:43.173842+00:00'
 ---
 
 # Cultura de anime e mangá em Taiwan

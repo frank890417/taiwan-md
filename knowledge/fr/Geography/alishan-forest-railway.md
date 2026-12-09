@@ -1,6 +1,6 @@
 ---
-title: "Le chemin de fer forestier d'Alishan : 71,6 km construits pour le bois, préservés pour la culture"
-description: "Mis en chantier en 1906 et mis en service en 1912, le chemin de fer forestier d'Alishan a d'abord acheminé le bois de cèdre vers Chiayi, avant d'être interrompu pendant 15 ans suite aux typhons Morakot et Dujuan. La réouverture complète de la ligne en 2024 transforme cet ancien corridor d'exploitation forestière en paysage culturel. Maintenant que les trains remontent la montagne, la vraie question n'est plus comment conquérir la forêt, mais comment faire coexister risques naturels, tourisme et préservation."
+title: "Le chemin de fer forestier d'Alishan : une ligne de 71,6 km construite pour le bois, préservée pour la culture"
+description: "Depuis Chiayi à environ 30 m d'altitude jusqu'à la gare d'Alishan à 2 216 m, cette voie étroite de 762 mm gagne de la hauteur grâce à des boucles en spirale et des renversements en Z. Elle a été mise en chantier en 1906 pour faire descendre le bois des hautes montagnes, et Chiayi a été surnommée « capitale du bois » grâce à l'industrie du bois. Le typhon Morakot en 2009 a laissé 421 sites endommagés, entraînant l'arrêt du trafic pendant 15 ans. En 2019, le « chemin de fer forestier d'Alishan » a été inscrit comme premier paysage culturel important de niveau national à Taïwan, et le 6 juillet 2024, la ligne entière a repris du service. Une ligne née pour l'exploitation forestière, qui doit aujourd'hui apprendre à respecter la vitesse, la pente et l'incertitude de la forêt."
 date: 2026-08-20
 category: 'Geography'
 tags:
@@ -10,7 +10,7 @@ tags:
     'paysage culturel',
     'chemin de fer',
     'Chiayi',
-    'époque coloniale japonaise',
+    'période coloniale japonaise',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -21,17 +21,17 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/阿里山林業鐵路.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:d2f1e34fdbd007bc'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:c3c53ea59f494ff0'
 sourceBodyHash: 'sha256:c28d645ae239af32'
-translatedAt: '2026-11-05T23:10:57+08:00'
+translatedAt: '2026-12-09T02:56:21.936176+00:00'
 ---
 
-> **Aperçu en 30 secondes :** Le chemin de fer forestier d'Alishan n'est pas un simple petit train touristique emmenant les voyageurs admirer le lever du soleil. Il a été mis en chantier en 1906 pour faire descendre le bois des hautes montagnes, mis en service jusqu'à Erwanping en 1912, avant de se tourner progressivement vers le transport de voyageurs et le tourisme. Le typhon Morakot de 2009 l'a à nouveau arrêté pendant 15 ans. Aujourd'hui, cette ligne de 71,6 km reconnecte la plaine de Chiayi, les villages forestiers et les forêts de haute montagne. Lorsqu'un chemin de fer né pour exploiter la forêt devient un bien culturel, que cherche-t-on à préserver au juste : les rails, ou toute l'histoire de la relation entre les humains et la montagne ?[^1] [^2] [^3]
+> **Aperçu en 30 secondes :** Le chemin de fer forestier d'Alishan n'est pas un simple petit train touristique emmenant les voyageurs admirer le lever du soleil. Il a été mis en chantier en 1906 pour faire descendre le bois des hautes montagnes, a atteint Erwanping en 1912, avant de se tourner progressivement vers le transport de passagers et le tourisme. Le typhon Morakot l'a de nouveau mis à l'arrêt pendant 15 ans en 2009. Aujourd'hui, cette ligne de 71,6 km relie à nouveau la plaine de Chiayi, les villages forestiers et les forêts de haute montagne. Lorsqu'un chemin de fer né pour exploiter la forêt devient un bien culturel, que cherchons-nous à préserver au juste : les rails, ou l'histoire entière de la relation entre l'humain et la montagne ?[^1] [^2] [^3]
 
 ![Train du chemin de fer forestier d'Alishan](https://upload.wikimedia.org/wikipedia/commons/9/9a/Alishan_Forest_Railway.jpg)
 
-_Image : Train du chemin de fer forestier d'Alishan. Auteur Naplee12. CC BY-SA 3.0. Page de l'image et informations de licence sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg).[^9]_
+_Fig. : Train du chemin de fer forestier d'Alishan. Auteur Naplee12. CC BY-SA 3.0. Page de l'image et informations de licence sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg).[^9]_
 
 ## Ce que le train traverse d'abord, ce n'est pas le paysage, c'est un dénivelé
 

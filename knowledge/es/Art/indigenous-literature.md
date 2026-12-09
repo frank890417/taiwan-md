@@ -1,15 +1,15 @@
 ---
 title: 'Literatura indígena'
-description: 'Desde la publicación de obras intelectuales en 1932, la literatura de los pueblos indígenas de Taiwán ha pasado de la tradición oral a la escrita, representando una revolución del pensamiento y un puente hacia el mundo austronesio.'
+description: 'En 1932, durante el período de ocupación japonesa, una revista publicó por primera vez obras de intelectuales indígenas; mitos, leyendas, cantos rituales y oraciones transmitidos oralmente durante miles de años pasaron del sonido al papel. Tras el levantamiento de la ley marcial en 1987, se fundaron sucesivamente «Yuanbao» y «Cultura del Cazador»; en 1993, Sun Ta-chuan estableció la Editorial de Cultura Montaña y Mar, y la mayoría de los escritores optaron por escribir en chino. Hoy en día, las lenguas de los 16 pueblos y 42 dialectos están catalogadas como lenguas en peligro de extinción; quienes hablan con fluidez su lengua materna son principalmente personas mayores de 70 u 80 años. Esta veta literaria más antigua de Taiwán está corriendo una carrera contra la velocidad de la desaparición de las lenguas.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
-    'literatura',
-    'pueblos indígenas',
-    'literatura oral',
-    'lenguas austronesias',
-    'revitalización cultural',
+    'Literatura',
+    'Pueblos indígenas',
+    'Literatura oral',
+    'Lenguas austronesias',
+    'Revitalización cultural',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/原住民文學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:c3ce92b18e6d1aeb'
 sourceBodyHash: 'sha256:621573191262d79d'
-translatedAt: '2026-10-15T20:18:33+08:00'
+translatedAt: '2026-12-09T03:41:39.047651+00:00'
 ---
 
 # Literatura indígena

@@ -1,12 +1,12 @@
 ---
 title: 'Littérature autochtone'
-description: "Depuis 1932, la publication d'œuvres d'intellectuels autochtones a marqué le passage de l'oralité à l'écrit, transformant une tradition millénaire en une révolution de la pensée."
+description: "En 1932, sous l'occupation japonaise, des magazines ont publié pour la première fois les œuvres d'intellectuels autochtones, faisant passer les mythes, légendes, chants rituels et prières transmis oralement depuis des millénaires de l'oralité à l'écrit. Après la levée de la loi martiale en 1987, des publications telles que « Yuan Bao » et « Culture du Chasseur » ont vu le jour, puis en 1993, Sun Ta-chuan a fondé la maison d'édition Shanhai Culture ; la plupart des écrivains choisissaient alors d'écrire en chinois. Aujourd'hui, les langues des 16 tribus et des 42 dialectes sont considérées comme étant en danger, et ceux qui parlent couramment ces langues sont majoritairement des membres de la communauté âgés de 70 à 80 ans ou plus. Ce lignage littéraire, le plus ancien de Taïwan, est engagé dans une course contre la montre face à la disparition des langues."
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'littérature',
-    'autochtones',
+    'autochtone',
     'littérature orale',
     'langues austronésiennes',
     'revitalisation culturelle',
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/原住民文學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:c3ce92b18e6d1aeb'
 sourceBodyHash: 'sha256:621573191262d79d'
-translatedAt: '2026-10-16T00:52:57+08:00'
+translatedAt: '2026-12-09T03:41:51.448688+00:00'
 ---
 
 # Littérature autochtone

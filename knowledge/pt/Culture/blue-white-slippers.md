@@ -1,14 +1,14 @@
 ---
-title: 'Chinelo azul e branco: como um chinelo de borracha militar entrou no cotidiano dos taiwaneses'
-description: 'Na década de 1950, a Fábrica de Borracha Conjunta transformou tecnologia militar em chinelos civis; depois, a indústria privada, com matérias-primas baratas e produção mecanizada, popularizou-os. O chinelo azul e branco não é apenas um símbolo de "taiwanesidade"; ele carrega na mesma sola a escassez material do pós-guerra, a transformação industrial e a reinterpretação cultural.'
+title: 'Chinelos Azul e Branco: Como um par de chinelos de borracha militar entrou no cotidiano dos taiwaneses'
+description: "Na década de 1950, a missão de consultores militares dos EUA notou que muitos cidadãos tinham o hábito de andar descalços. O Ministério da Defesa instruiu a fábrica de borracha Tainan Liaison, responsável pela produção de botas militares, a desenvolver chinelos leves; as cores azul e branco foram inspiradas no emblema nacional da República da China da época. Posteriormente, o setor privado aprimorou a produção em massa utilizando matérias-primas mais baratas e processos mecanizados, fazendo com que os chinelos azul e branco entrassem em banheiros, dormitórios e portas de casa, sendo mais tarde transformados em estampas pelo designer Yang Zi-xing. Os 'cinco recordes mundiais' que circulam na internet carecem de certificação independente, e após 1988, parte da indústria de calçados de borracha já havia se transferido para o exterior. Um par de chinelos pode permanecer, mas a indústria que os fabrica pode deixar o seu lugar de origem."
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'chinelo azul e branco',
-    'cultura de Taiwan',
+    'chinelos azul e branco',
+    'cultura taiwanesa',
     'indústria da borracha',
-    'vida popular',
+    'vida cotidiana',
     'design',
   ]
 subcategory: '工藝與美學'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/藍白拖.md'
-sourceCommitSha: '3361e3c7b'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:675177be724b899f'
 sourceBodyHash: 'sha256:b49d2c25bf9e1e8b'
-translatedAt: '2026-09-12T19:57:16+08:00'
+translatedAt: '2026-12-09T02:58:37.390926+00:00'
 ---
 
 ![Chinelo azul e branco na página inicial.](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%E8%97%8D%E7%99%BD%E6%8B%96.jpg/500px-%E8%97%8D%E7%99%BD%E6%8B%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)

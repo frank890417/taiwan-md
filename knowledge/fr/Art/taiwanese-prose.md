@@ -1,16 +1,16 @@
 ---
-title: 'La prose taïwanaise : un paysage littéraire redéfini par les femmes'
-description: "De l'attachement aux racines de la province d'origine à l'identité locale, du lettré masculin au paysage littéraire dirigé par les femmes. En plus d'un demi-siècle, la forme littéraire la plus proche de la vie quotidienne s'est-elle imposée comme le support de la mémoire émotionnelle taïwanaise ?"
+title: 'Prose taïwanaise'
+description: "En 1954, Qi Jun publie son premier recueil de proses « Cœur de qin », consacré aux plats de sa mère, aux bavardages des voisins et aux friandises de l'enfance, prouvant que les petites choses peuvent aussi porter des émotions profondes et une mémoire culturelle. Par la suite, de Lin Haiyin à Lin Wenyue, Zhang Xiaofeng jusqu'à Jian Mei, les écrivaines ont dominé cette forme littéraire la plus proche de la vie quotidienne. Outre l'écriture du quotidien, on trouve l'écriture de la nature de Liu Kexiang et Wu Mingyi, ainsi que la littérature culinaire de Jiao Tong et Cai Zhuer ; l'affinité épistolaire et journalière et le soutien des suppléments littéraires sont les raisons profondes de ce renversement de genre."
 date: 2026-03-24
 category: 'Art'
 tags:
   [
-    'prose',
-    'littérature',
-    'histoire de la littérature taïwanaise',
-    'femmes écrivaines',
-    'écriture de la vie',
-    'écriture naturelle',
+    'Prose',
+    'Littérature',
+    'Histoire de la littérature taïwanaise',
+    'Écrivaines',
+    'Écriture du quotidien',
+    'Écriture de la nature',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣散文.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:9f56c23ee6489760'
 sourceBodyHash: 'sha256:2c9c292fec3fdb34'
-translatedAt: '2026-11-17T21:53:53.058651+00:00'
+translatedAt: '2026-12-09T02:13:59.658894+00:00'
 ---
 
 # La prose taïwanaise : un paysage littéraire redéfini par les femmes

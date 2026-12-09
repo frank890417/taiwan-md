@@ -1,16 +1,16 @@
 ---
-title: 'Taiwan-Spross: Die literarische Landschaft, die von Frauenautorinnen auf den Kopf gestellt wurde'
-description: 'Von der ausländischen Heimatkunde zur örtlichen Identität, von männlichen Gelehrten zu einer von Frauen dominierten literarischen Szene. Wie die in den letzten fünfzig Jahren engste und doch schwer fassbare literarische Form Taiwanische Emotionen und Erinnerungen trägt.'
+title: 'Taiwanische Essays'
+description: '1954 veröffentlichte Qi Jun mit „Qinxin“ den ersten Essayband, der von den Gerichten der Mutter, dem Plausch mit Nachbarn und Kindheitssnacks handelte und bewies, dass auch kleine Dinge tiefe Emotionen und kulturelle Erinnerungen tragen können. Seitdem haben Schriftstellerinnen wie Lin Hai-yin, Lin Wen-yüeh, Chang Hsiao-feng bis hin zu Chien Cheng diese literarische Form, die dem Alltag am nächsten steht, maßgeblich geprägt. Neben der Alltagsliteratur gibt es die Naturprosa von Liu Ke-xiang und Wu Ming-yi sowie die kulinarische Literatur von Jiao Tong und Tsai Chu-er; die Vertrautheit, die an Briefe oder Tagebücher erinnert, sowie die Förderung durch die Beilagenkultur sind die tieferliegenden Gründe für diesen geschlechtsspezifischen Wandel.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
-    'Prosa',
+    'Essay',
     'Literatur',
-    'Taiwanische Literaturgeschichte',
-    'Frauenautorinnen',
-    'Lebensschreiben',
-    'Naturschreiben',
+    'Literaturgeschichte Taiwans',
+    'Schriftstellerinnen',
+    'Alltagsliteratur',
+    'Naturprosa',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣散文.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:9f56c23ee6489760'
 sourceBodyHash: 'sha256:2c9c292fec3fdb34'
-translatedAt: '2026-10-10T12:07:03+08:00'
+translatedAt: '2026-12-09T02:19:49.359466+00:00'
 ---
 
 # Taiwan-Spross: Die literarische Landschaft, die von Frauenautorinnen auf den Kopf gestellt wurde

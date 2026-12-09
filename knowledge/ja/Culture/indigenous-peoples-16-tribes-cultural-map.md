@@ -1,9 +1,9 @@
 ---
-title: '台湾原住民族16族の文化地図'
-description: '「16」は自然に生まれた数字ではなく、交渉の結果です。21万人のアミ族から441人のカナカナブ族まで、台湾原住民族の文化的厚みはどの公式名簿よりもはるかに深いものです。'
+title: '台湾原住民族16部族文化マップ'
+description: '62万人以上が台湾原住民族として登録されており、これは台湾全人口の約2.6%にあたります。その内訳は、アミ族が約21万人である一方、カナカナフ族はわずか441人です。「16」という数字は政治交渉の結果でもあります。例えばセデック族は2008年になってようやく泰雅族の分類から分離して名称を正しましたが、数万人の子孫がいると推定されるシラヤ族は今も承認を待っています。タオ族のトビウオ漁の季節、ブヌン族の八部合音、パイワン族の五年祭、そして危機に瀕している多くの部族語などが織りなす、変化し続ける未完の文化マップです。'
 date: 2026-03-29
 category: 'Culture'
-tags: ['先住民族', '文化', '祭典', '言語', '現代創作']
+tags: ['原住民族', '文化', '祭典', '言語', '現代アート']
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民族16族文化地圖.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:36ecabdcaffefea4'
 sourceBodyHash: 'sha256:561ea7184d1651ca'
-translatedAt: '2026-11-05T05:14:47.156778+00:00'
+translatedAt: '2026-12-09T02:05:58.144600+00:00'
 ---
 
 # 台湾原住民族16族文化マップ

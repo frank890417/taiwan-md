@@ -1,29 +1,29 @@
 ---
-title: "Tamkang High School: How One Campus Concentrates Taiwan's Modern Education History"
-description: "What is most worth writing about Tamkang High School is not that it is old enough, but that it packed the tensions between missionary education, women's education, and colonial governance all into the same campus."
+title: 'Tamkang High School: How One Campus Condenses the Modern History of Education in Taiwan'
+description: "The octagonal tower completed in 1925 is perhaps the deepest first impression many have of Tamkang High School. While this Tamsui school is usually cited as being officially founded in 1914, its roots trace back to the Oxford Academy founded by Dr. James W. Mackay in 1882 and the Tamsui Girls' School in 1884. Following takeover by the Japanese colonial government in 1936 and official registration in 1938, it was fully integrated into a formal academic system. After the war, the boys' and girls' schools underwent mergers, separations, and reintegrations to become today's private Tamkang High School, preserving a legacy of missionary work, women's education, and colonial governance within a single campus."
 date: 2026-03-24
+category: 'History'
 tags:
   [
     'Tamsui',
     'Tamkang High School',
-    'education history',
-    'Mackay',
-    'Japanese colonial period',
+    'History of Education',
+    'Dr. James W. Mackay',
+    'Japanese Colonial Period',
   ]
 subcategory: '殖民與帝國'
-category: 'History'
 author: 'Terry'
-readingTime: 8
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: History/淡江中學.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'History/淡江中學.md'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:6515803df49cd854'
 sourceBodyHash: 'sha256:68be41dd8378b384'
-translatedAt: '2026-05-01T12:53:58+08:00'
+translatedAt: '2026-12-09T02:16:05.396286+00:00'
 ---
 
 > **30-second overview:**

@@ -1,10 +1,10 @@
 ---
 title: 'Vie nocturne et culture KTV'
-description: "Les KTV en box privé ont connu un essor dans les années 1990, avec l'expansion de marques telles que Cashbox, Holiday et Star Cineplex. Avec plus de 100 000 chansons disponibles et une gamme allant des suites présidentielles luxueuses aux salles festives abordables, le KTV est devenu le divertissement et le lieu de rencontre privilégiés de la population. Cependant, l'incendie du KTV Myth World en 1992 ayant fait 16 morts, ainsi que celui du Cashbox (branche de Linsen) en 2020 ayant fait 6 morts, ces deux tragédies ont poussé la société à se confronter sérieusement à la sécurité des issues de secours dans les box. La compétition entre les géants du secteur et les réformes de sécurité s'entremêlent pour façonner la vie nocturne de l'île."
+description: "Une fois la porte de la salle privée franchie, devant le micro, les écarts de profession et d'âge s'effacent temporairement. Le KTV en salle privée a émergé dans les années 1990, devenant l'un des trois piliers de la vie nocturne taïwanaise aux côtés des restaurants de nuit et des marchés de nuit. Cashbox et Holiday ont rivalisé pendant des décennies, jusqu'à ce que la Commission du commerce équitable interdise pour la quatrième fois leur fusion en 2019. Les salles privées ont également payé un prix lourd : l'incendie du KTV Myth World en 1992 a fait 16 victimes, et le feu au Cashbox de Linsen en 2020 a causé la mort de 6 personnes, le système d'alerte ayant été désactivé à l'époque. Derrière l'image de cette « île sans nuit » se cache une immense main-d'œuvre dédiée aux services nocturnes."
 date: 2026-03-17
 category: 'Lifestyle'
 tags:
-  ['vie quotidienne', 'vie nocturne', 'KTV', 'restauration nocturne', 'Taïwan']
+  ['vie quotidienne', 'vie nocturne', 'KTV', 'restaurants de nuit', 'Taïwan']
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/夜生活與KTV文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:b34cbc0681b4b3a1'
 sourceBodyHash: 'sha256:4439d8751309731f'
-translatedAt: '2026-10-15T20:33:19.638687+00:00'
+translatedAt: '2026-12-09T02:20:33.286035+00:00'
 ---
 
 # Vie nocturne et culture du KTV

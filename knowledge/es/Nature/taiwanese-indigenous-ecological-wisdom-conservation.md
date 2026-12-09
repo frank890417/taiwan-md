@@ -1,15 +1,15 @@
 ---
-title: 'La sabiduría ecológica indígena de Taiwán y la conservación ambiental'
-description: 'Exploración del conocimiento ecológico tradicional acumulado por los pueblos indígenas de Taiwán a lo largo de milenios, así como su valor y sus formas de aplicación en la conservación ambiental contemporánea'
+title: 'Sabiduría ecológica de los pueblos indígenas de Taiwán y conservación del medio ambiente'
+description: 'El conocimiento ecológico tradicional (TEK) incluye la observación del entorno natural, las leyes de gestión de recursos y un estilo de vida simbiótico, constituyendo un sistema de conocimientos desarrollado por los pueblos indígenas de Taiwán a lo largo de miles de años. El pueblo Tao organiza la pesca y los periodos de veda según la temporada de peces voladores; la ética de caza del pueblo Bunun dicta que no se deben cazar hembras gestantes; y el pueblo Atayal gestiona los bosques dividiéndolos en cuatro niveles. La tribu de Sima Kus desarrolla el ecoturismo mediante la gestión comunitaria; mientras que la caza tradicional se encuentra entre las restricciones de la Ley de Conservación de la Vida Silvestre y las protecciones de la Ley Fundamental de los Pueblos Indígenas, lo que ha llevado al gobierno a explorar mecanismos de cogestión.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
     'pueblos indígenas',
     'sabiduría ecológica',
-    'conservación ambiental',
+    'conservación del medio ambiente',
     'conocimiento tradicional',
-    'Iniciatura Satoyama',
+    'iniciativa Risan',
     'cultura de caza',
     'desarrollo sostenible',
   ]
@@ -22,10 +22,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣原住民生態智慧與環境保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d162c579da0f2b9c'
 sourceBodyHash: 'sha256:e7b3f8c1b339cc47'
-translatedAt: '2026-11-04T20:20:09.747855+00:00'
+translatedAt: '2026-12-09T01:43:02.459660+00:00'
 ---
 
 # La sabiduría ecológica indígena de Taiwán y la conservación ambiental

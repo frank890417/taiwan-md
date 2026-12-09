@@ -1,15 +1,15 @@
 ---
-title: 'Công viên và đời sống giải trí thường nhật tại Đài Loan'
-description: 'Tại Công viên Đại An vào sáng sớm, người cao tuổi tập Thái Cực Quyền theo nhạc quốc nhạc hoặc luyện Ngoại Đan Công; buổi chiều là lúc phụ huynh đưa trẻ nhỏ vui chơi; buổi tối là thời gian tản bộ của giới văn phòng; và đêm muộn thuộc về những người dắt chó đi dạo cùng những tâm hồn cần sự tĩnh lặng. Cùng một công viên nhưng luân phiên xuất hiện vào các khung giờ khác nhau, tạo nên một không gian giao lưu đa thế hệ, phản chiếu nhịp sống và hơi ấm của đô thị Đài Bắc.'
+title: 'Công viên Đài Loan và đời sống giải trí thường nhật'
+description: 'Vào lúc 5 giờ 30 phút sáng, đèn đường tại Công viên Đại An, Đài Bắc vẫn còn thắp sáng, tiếng nhạc cổ truyền vang lên từ loa, và hơn hai mươi người cao tuổi đã đang tập Thái Cực Quyền bên bờ ao. Buổi sáng thuộc về người cao tuổi, buổi chiều dành cho các bậc phụ huynh đưa trẻ nhỏ đi chơi, buổi chiều tối là thời gian của nhân viên văn phòng sau giờ làm, và đêm muộn lại thuộc về những người dắt chó đi dạo; cùng một công viên nhưng luân phiên trở thành phòng khách cộng đồng của nhiều nhóm đối tượng khác nhau. Cuối năm 2015, các bậc phụ huynh đã khởi xướng phong trào "Công viên đặc sắc", thay thế các thiết bị vui chơi rập khuôn bằng sân chơi hòa nhập; quá trình thương thảo về việc phân bổ cơ sở vật chất cũng biến công viên trở thành hình ảnh thu nhỏ của nền dân chủ cơ sở.'
 date: 2026-03-18
 category: 'Lifestyle'
 tags:
   [
-    'Công viên',
-    'Giải trí',
-    'Văn hóa giao lưu',
-    'Đa thế hệ',
-    'Đời sống thường nhật',
+    'công viên',
+    'giải trí',
+    'văn hóa giao tiếp',
+    'liên thế hệ',
+    'đời sống thường nhật',
   ]
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣公園與日常休閒.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:5711dca50c2efd19'
 sourceBodyHash: 'sha256:62cca1f3ce3fb047'
-translatedAt: '2026-10-15T15:59:49+08:00'
+translatedAt: '2026-12-09T02:45:09.636933+00:00'
 ---
 
 # Công viên và đời sống giải trí thường nhật tại Đài Loan

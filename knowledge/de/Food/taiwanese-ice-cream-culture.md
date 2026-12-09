@@ -1,9 +1,9 @@
 ---
-title: 'Die taiwanische Eis-Kultur'
-description: 'Die Liebe der Taiwaner zu Eisprodukten ist weltweit einzigartig; selbst im Winter sind die Läden gut besucht. Diese Kultur lässt sich bis auf die Einführung von Eisherstellungstechniken während der japanischen Kolonialzeit zurückführen. Sie entwickelte sich über die Verbreitung von Shaved Ice nach dem Krieg bis hin zum Erscheinen von Schneeeis (Xuehua Bing). In Taichung entwickelte Chen Xi unter Bezugnahme auf das japanische Shiguobing das Miedou-Eis, während das Yujing-Mangoeis weltberühmt wurde und sogar die Eisproduktion sowie die kühlende Fischerei vorantrieb. Es ist eine Evolutionsgeschichte mit konkreten zeitlichen Meilensteinen.'
+title: 'Taiwanesische Eisdessert-Kultur'
+description: 'Auch bei Wintertemperaturen von nur 10 Grad sind Taiwans Eisdielen noch immer gut besucht. Während der japanischen Kolonialzeit brachten die Japaner die Eisherstellungstechnik mit; das früheste Schab-Eis war reines Eis. 1938 verkaufte Chen Xi mit einem Karren in der Nähe des Bahnhofs Taichung Honigbohnen-Eis; 1946 verkaufte Chen Dewang mit einem Karren Eis, woraus später das berühmte „Yizhong Feng Ren Ice“ wurde. In den 1980er Jahren wechselte Schneeeis von Schab-Eis zu Eisblöcken, die Textur wurde fein und dicht wie Schneeflocken. 1997 machte das Eislokal in der Yongkang-Straße frisches Mango-Eis zu seinem Markenzeichen; nach einem Neuanfang 2012 expandierte es nach China, Japan und in die USA. Die Formen ändern sich, doch die Leidenschaft, Eis bis zum letzten Löffel zu essen, bleibt unverändert.'
 date: 2026-03-19
 category: 'Food'
-tags: ['Eisprodukte', 'Mangoeis', 'Schneeeis', 'Shaved Ice', 'ICE MONSTER']
+tags: ['Eisdesserts', 'Mango-Eis', 'Schneeeis', 'Schab-Eis', 'ICE MONSTER']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_mangguobing.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣冰品文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:27df03c894312c34'
 sourceBodyHash: 'sha256:4ecce4b2cd02de2a'
-translatedAt: '2026-10-15T20:46:25.291516+00:00'
+translatedAt: '2026-12-09T05:45:35.131918+00:00'
 ---
 
 # Die Eisikkultur Taiwans

@@ -1,28 +1,28 @@
 ---
 title: 'Fotografia de Taiwan'
-description: 'Da revolução da fotografia moderna liderada por Chang Chao-tang em 1965, até a definição da estética documental por Juan I-chung em "Homens e a Terra", a fotografia de Taiwan registra as histórias da ilha em luz e sombra'
+description: 'Em 1901, Shi Qiang, um morador de Lukang, fundou o "Estúdio de Fotografia Er Wo", que consta nos registros como a primeira casa de fotografia aberta por um taiwanês. Em 1965, Zhang Zhaotang e Zheng Sangxi, ambos com 22 anos, realizaram a "Exposição Dupla de Fotografia Moderna", que divergia drasticamente do estilo de salão predominante na época, gerando intensos debates no meio fotográfico; em 1987, Ruan Yizhong lançou "Homem e Terra", direcionando sua lente para os modos de vida tradicionais prestes a desaparecer. Em abril de 2021, foi fundado o Centro Nacional de Cultura Fotográfica, fazendo com que a imagem passasse da criação individual para a preservação sistemática. A vanguarda experimental e a linguagem documental humanista são diferentes, mas ambas registram a mesma ilha.'
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Art'
-subcategory: '視覺藝術'
 tags:
   [
     'fotografia',
     'artes visuais',
-    'Chang Chao-tang',
-    'Juan I-chung',
-    'documental',
+    'Zhang Zhaotang',
+    'Ruan Yizhong',
+    'documentalismo',
   ]
-readingTime: 10
+subcategory: '視覺藝術'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
-featured: false
-translatedFrom: 'Art/台灣攝影.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:9e4daeb9f4939ca2'
-sourceBodyHash: 'sha256:80c79b7fd0c73431'
-translatedAt: '2026-07-26T02:07:21+08:00'
 difficulty: 'beginner'
+readingTime: 10
+translatedFrom: 'Art/台灣攝影.md'
+sourceCommitSha: '3b1a0da451'
+sourceContentHash: 'sha256:25503827bcb08105'
+sourceBodyHash: 'sha256:80c79b7fd0c73431'
+translatedAt: '2026-12-09T02:25:23.918153+00:00'
 ---
 
 # Fotografia de Taiwan
@@ -107,21 +107,21 @@ Fotógrafos taiwaneses bem-sucedidos costumam encontrar equilíbrio entre global
 
 ## Referências
 
-[^1]: [Teng Nan-kuang — Wikipédia](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — Contexto e período ativo dos Três Mosqueteiros da Fotografia de Taiwan (Teng Nan-kuang, Chang Tsai, Li Ming-tiao).
+**Leituras Adicionais**
 
-[^2]: [Chang Chao-tang — Wikipédia](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — Confirma ano de nascimento e falecimento de Chang Chao-tang (1943-2024) e formação.
+- [Entrevista com o fotógrafo taiwanês Chang Chao-tang — The Initium](https://theinitium.com/project/20181020-photo-changchaotang)
+- [Acervo e Pesquisa do Centro Nacional de Cultura Fotográfica](https://ncpi.ntmofa.gov.tw/)
 
-[^3]: [Falecimento do fotógrafo Chang Chao-tang aos 81 anos — UDN](https://udn.com/news/story/6898/7874899) — Confirma a "Exposição Dupla de Fotografia Moderna" de 1965 e notícia do falecimento de Chang Chao-tang.
+[^1]: [Teng Nan-kuang — Wikipédia](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — Contexto e períodos de atividade dos três grandes mestres da fotografia de Taiwan (Teng Nan-kuang, Chang Tsai e Li Ming-diu).
 
-[^4]: [_Homens e a Terra_: fotolivro clássico de Juan I-chung — Books.com.tw](https://www.books.com.tw/products/0010712291) — Fotolivro documental de Juan I-chung (1ª ed. 1987, esta é a reimpressão de 2016).
+[^2]: [Chang Chao-tang — Wikipédia](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — Confirmação do ano de nascimento e falecimento de Chang Chao-tang (1943-2024) e sua formação acadêmica.
 
-[^5]: [Centro Nacional de Cultura Fotográfica — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — Confirma data de estabelecimento formal em abril de 2021.
+[^3]: [O fotógrafo Chang Chao-tang faleceu aos 81 anos — UDN News](https://udn.com/news/story/6898/7874899) — Confirmação da 'Exposição de Fotografia Moderna em Dupla' de 1965 e a notícia do falecimento de Chang Chao-tang.
 
-[^6]: [Centro Nacional de Cultura Fotográfica](https://ncpi.ntmofa.gov.tw/) — Funções institucionais, política de acervo e programa de exposições.
+[^4]: [Homem e Terra: Coleção de Fotografia Clássica de Ruan Yi-chung — Books.com.tw](https://www.books.com.tw/products/0010712291) — Coleção de fotografia documental de Ruan Yi-chung (primeira edição em 1987, esta é a reimpressão de 2016).
 
-[^7]: [Chang Chien-chi — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — Confirma Chang Chien-chi como membro efetivo da Magnum Photos e escopo de sua obra.
+[^5]: [Centro Nacional de Cultura Fotográfica — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — Confirmação da data de fundação oficial em abril de 2021.
 
-**Leitura complementar**
+[^6]: [Centro Nacional de Cultura Fotográfica](https://ncpi.ntmofa.gov.tw/) — Funções da instituição, políticas de acervo e planos de exposição.
 
-- [Entrevista exclusiva com o fotógrafo taiwanês Chang Chao-tang — The Initium Media](https://theinitium.com/project/20181020-photo-changchaotang)
-- [Acervo e pesquisa do Centro Nacional de Cultura Fotográfica](https://ncpi.ntmofa.gov.tw/)
+[^7]: [Chang Qian-chi — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — Confirmação de que Chang Qian-chi é um membro oficial da Magnum Photos e o escopo de seu trabalho.

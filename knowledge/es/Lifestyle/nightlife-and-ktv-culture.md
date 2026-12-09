@@ -1,6 +1,6 @@
 ---
-title: 'Vida nocturna y cultura KTV'
-description: 'El KTV en salas privadas surgió en la década de 1990 con marcas como Cashbox y Holiday; tras tragedias de incendios, la seguridad se ha vuelto prioritaria en la vida nocturna de Taiwán.'
+title: 'Vida nocturna y cultura del KTV'
+description: 'Al abrir la puerta del privado, frente al micrófono, las diferencias de profesión y edad se desvanecen temporalmente. Los KTV de privados surgieron en la década de 1990 y, junto con los restaurantes nocturnos y los mercados nocturnos, se convirtieron en los tres pilares de la vida nocturna de Taiwán. Cashbox y Holiday KTV compitieron durante décadas, y en 2019 la Comisión de Comercio Justo prohibió por cuarta vez su fusión. Los privados también han pagado un precio trágico: el incendio intencionado en el KTV Myth World en 1992 causó 16 muertes, y el incendio en la sucursal Lin Sen de Cashbox en 2020 dejó 6 fallecidos, cuando el sistema de alerta estaba desactivado. Detrás de la imagen de la «isla que nunca duerme» hay una enorme fuerza laboral de servicios nocturnos.'
 date: 2026-03-17
 category: 'Lifestyle'
 tags: ['Vida', 'Vida nocturna', 'KTV', 'Restaurantes nocturnos', 'Taiwán']
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/夜生活與KTV文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:b34cbc0681b4b3a1'
 sourceBodyHash: 'sha256:4439d8751309731f'
-translatedAt: '2026-10-16T00:52:53+08:00'
+translatedAt: '2026-12-09T02:20:40.468699+00:00'
 ---
 
 # Vida nocturna y cultura KTV

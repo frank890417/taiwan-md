@@ -1,9 +1,9 @@
 ---
-title: '夜の文化とKTV（カラオケ）文化'
-description: '1990年代に台頭した個室式KTVは、CashboxやHolidayなどのブランドが拡大し、10万曲以上のラインナップと多様なルームタイプで国民的娯楽となりました。しかし、1992年の神話世界KTV放火事件や2020年のCashbox林森店火災といった悲劇を経て、社会全体で個室内の避難安全が問われることとなりました。'
+title: 'ナイトライフとKTV文化'
+description: '個室のドアを開け、マイクを握れば、職業や年齢の差は一時的に消え去ります。ボックス型KTV（カラオケ）は1990年代に台頭し、深夜食堂や夜市と並んで台湾のナイトライフにおける三大柱となりました。Cashbox（錢櫃）とHoliday KTV（好樂迪）は数十年にわたり競合しており、2019年には公正取引委員会によって4度目の合併禁止命令が出されました。また、個室型カラオケは悲劇的な代償も払ってきました。1992年の神話世界KTV放火事件では16人が犠牲となり、2020年のCashbox林森店の火災では、警告システムがオフになっていたために6人が死亡しました。「不夜城」というイメージの裏側には、膨大な夜間サービスに従事する人々が存在しています。'
 date: 2026-03-17
 category: 'Lifestyle'
-tags: ['生活', '夜遊び', 'KTV', '深夜食堂', '台湾']
+tags: ['生活', 'ナイトライフ', 'KTV', '深夜食堂', '台湾']
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/夜生活與KTV文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:b34cbc0681b4b3a1'
 sourceBodyHash: 'sha256:4439d8751309731f'
-translatedAt: '2026-10-15T20:18:30+08:00'
+translatedAt: '2026-12-09T02:20:11.054337+00:00'
 ---
 
 # 夜の文化とKTV（カラオケ）文化

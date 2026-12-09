@@ -1,6 +1,6 @@
 ---
 title: 'Entreprise taïwanaise : Chunghwa Telecom'
-description: "Anciennement issue de la Direction générale des télécommunications du ministère des Transports, cette entreprise fondée en 1996 et privatisée en 2005 est le plus grand opérateur de télécommunications de Taïwan. Avec un chiffre d'affaires de NT$ 230,03 milliards en 2024, une capitalisation boursière proche du billion de NT$ et environ 30 000 employés, elle détient plus de 90 % de parts de marché sur la téléphonie fixe et compte environ 12 millions d'abonnés mobiles, se classant ainsi au premier rang de l'île. Le leader des télécommunications s'est activement tourné ces dernières années vers trois nouveaux secteurs : le cloud, l'IDC (centres de données) et la cybersécurité, enregistrant une croissance annuelle de plus de 50 % par secteur. C'est une infrastructure clé soutenant la résilience numérique de Taïwan."
+description: "Le 1er juillet 1996, la Direction générale des télécommunications du ministère des Transports a été restructurée pour devenir Chunghwa Telecom. Cette entreprise d'État, qui détenait le monopole du réseau fixe, a achevé sa privatisation en août 2005 lorsque la part du capital public est descendue sous les 50 %. En 2024, son chiffre d'affaires s'élevait à NT$ 230,03 milliards. Bien que sa part de marché de la téléphonie fixe soit supérieure à 90 %, les revenus de la voix sur réseau fixe ne représentent plus qu'un chiffre unique de son chiffre d'affaires ; ce déficit est comblé par le cloud (+46 % par an), l'IDC (+62 %) et la cybersécurité (+56 %). Ce passage du rôle de fournisseur de « lignes » à celui d'intégrateur de « solutions » a pris environ dix ans, tandis que ses concurrents se sont étendus des opérateurs de télécommunications traditionnels aux géants technologiques internationaux tels que Google et Amazon."
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：中華電信.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:dd196b4a3bebe6fe'
 sourceBodyHash: 'sha256:85923df8ecf92741'
-translatedAt: '2026-10-15T20:36:51.770700+00:00'
+translatedAt: '2026-12-09T02:39:37.529247+00:00'
 ---
 
 > **Vue d’ensemble en 30 secondes**

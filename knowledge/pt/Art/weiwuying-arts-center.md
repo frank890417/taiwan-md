@@ -1,15 +1,15 @@
 ---
-title: 'Centro Nacional de Artes Culturais de Weiwuying: como um quartel se tornou um teatro sem muros'
-description: 'Em 1992, um movimento civil trouxe o futuro do Weiwuying de Kaohsiung, de uso militar, de volta ao debate público; em 13 de outubro de 2018, após 15 anos e 107,5 bilhões de novos dólares taiwaneses em obras, foi inaugurado. Quatro salas de espetáculo estão abrigadas sob um telhado semelhante a uma figueira, mas a verdadeira questão que esta arquitetura responde é se a arte pode se tornar o cotidiano da cidade antes mesmo de se comprar um ingresso.'
+title: 'Centro Nacional de Artes e Cultura de Weiwuying: como um quartel militar se tornou um teatro sem muros'
+description: 'Em 1992, o campo militar de Weiwuying, em Fengshan, Kaohsiung, ainda era separado da cidade por muros altos. A sociedade civil lançou o "Movimento Revolução Verde do Sul" para reivindicar um parque metropolitano e um local de espetáculos de nível internacional no sul de Taiwan. Em 13 de outubro de 2018, após 15 anos e um investimento de cerca de NT$10,75 bilhões, o Centro Nacional de Artes e Cultura foi inaugurado. O arquiteto holandês Francine Houben inspirou-se em uma velha figueira-de-bengala para criar um telhado composto por 4560 painéis metálicos que abriga uma ópera, uma sala de concertos, um teatro dramático e um auditório, somando 5984 lugares no total. A praça da figueira sob o telhado fica aberta 24 horas; antes mesmo de comprar ingressos, as pessoas já vão lá caminhar e praticar tai chi.'
 date: 2026-08-14
 category: 'Art'
 tags:
   [
     'Weiwuying',
     'Kaohsiung',
-    'arquitetura',
-    'artes cênicas',
-    'equidade cultural',
+    'Arquitetura',
+    'Artes cênicas',
+    'Equidade cultural',
   ]
 subcategory: '表演藝術'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'Art/衛武營.md'
-sourceCommitSha: '7fddc5077'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:839c2636244d1802'
 sourceBodyHash: 'sha256:55b6ef5e6d0d8a5c'
-translatedAt: '2026-09-13T05:56:50+08:00'
+translatedAt: '2026-12-09T01:22:47.947566+00:00'
 ---
 
 > **Visão geral em 30 segundos:** O Centro Nacional de Artes Culturais de Weiwuying está localizado em Fengshan, Kaohsiung, e sua origem é um terreno militar estritamente vigiado; foi inaugurado oficialmente em 13 de outubro de 2018. Ele possui uma casa de ópera, uma sala de concertos, um teatro dramático e um teatro de espetáculos, mas não se fez em uma caixa acessível apenas com ingresso: a praça da figueira sob o telhado permite que caminhadas, tai chi, ioga, piano público e apresentações compartilhem o mesmo espaço. O desafio desta arquitetura nunca foi apenas quantos espectadores pode acomodar, mas como uma instalação cultural de nível nacional pode ser verdadeiramente usada pela cidade.

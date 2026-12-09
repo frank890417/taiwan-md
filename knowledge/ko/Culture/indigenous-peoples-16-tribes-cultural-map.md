@@ -1,9 +1,9 @@
 ---
-title: '타이완 원주민 16족 문화 지도'
-description: '"16"은 자연적으로 생겨난 숫자가 아니라 협상의 결과다. 21만 아메이족에서 441명의 카나카나부족까지, 타이완 원주민의 문화적 두께는 그 어떤 공식 명부보다 훨씬 깊다.'
+title: '대만 원주민 16개 부족 문화 지도'
+description: "62만 명 이상의 인구가 대만 원주민으로 등록되어 있으며, 이는 대만 전체 인구의 약 2.6%를 차지합니다. 그중 아미족은 약 21만 명인 반면, 카나카나푸족은 441명에 불과합니다. '16'이라는 숫자는 정치적 협상의 결과입니다. 세데크족은 2008년이 되어서야 태야족의 분류에서 벗어나 정식 명칭을 인정받았으며, 수만 명으로 추정되는 시라야족 후손들은 여전히 인정을 기다리고 있습니다. 다오족의 날치 축제, 부눈족의 팔부합음, 파이완족의 오년제와 더불어 대부분 멸종 위기에 처한 부족 언어들은, 여전히 변화하고 있는 미완성의 문화 지도를 구성하고 있습니다."
 date: 2026-03-29
 category: 'Culture'
-tags: ['원주민', '문화', '제전', '언어', '당대 창작']
+tags: ['원주민', '문화', '축제', '언어', '현대 창작']
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民族16族文化地圖.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:36ecabdcaffefea4'
 sourceBodyHash: 'sha256:561ea7184d1651ca'
-translatedAt: '2026-11-05T14:53:24+08:00'
+translatedAt: '2026-12-09T02:06:09.792381+00:00'
 ---
 
 # 타이완 원주민 16족 문화 지도

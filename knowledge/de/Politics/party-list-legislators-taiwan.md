@@ -1,17 +1,17 @@
 ---
-title: 'Parlamentsmitglieder der Liste: 1,1 Millionen Stimmen für 3 Sitze, 350.000 Stimmen ohne einen einzigen Sitz'
-description: 'Bei der Auszählung am 13. Januar 2024 erhielt die New Power Party (時代力量) 353.412 Parteienstimmen und keinen einzigen Sitz auf der Liste, während sie vor vier Jahren mit 1.098.100 Stimmen noch 3 Sitze errang. Die Verfassung legt für die 34 Listenmandate eine 5 %-Hürde fest; rein proportional wären ca. 2,94 % für einen Sitz ausreichend. Stimmen zwischen diesen Werten werden nicht in Mandate umgewandelt, was den Anteil der Parteien über der Hürde vergrößert. Die Interpretation Nr. 721 des Verfassungsgerichts erklärte die Hürde 2014 für verfassungsgemäß, doch die Richter debattierten in ihren Gutachten anhand unterschiedlicher Zahlen darüber, wen sie tatsächlich ausgeschlossen hat.'
+title: 'Legislativ-Yuan: 1,1 Mio. Stimmen bringen 3 Listenmandate, 350.000 Stimmen bleiben ohne Sitz'
+description: 'Bei der Auszählung am 13. Januar 2024 erhielt die New Power Party 353.412 Parteistimmen, gewann aber kein einziges Listenmandat; vier Jahre zuvor hatte sie mit 1.098.100 Stimmen drei Sitze errungen. Die Verfassung setzt für die 34 Listenmandate eine 5%-Hürde fest; rein proportional würden rund 2,94 % für ein Mandat genügen. Stimmen, die zwischen diesen beiden Schwellen liegen, werden nicht in Sitze umgewandelt, sondern verstärken den Anteil der Parteien, die die Hürde überwinden. 2020 gingen 13,69 % der Parteistimmen an Parteien, die an der Hürde scheiterten, ohne dass sie in Mandate umgesetzt wurden. Die Verfassungsgerichtsentscheidung Nr. 721 erklärte die Hürde 2014 für verfassungsgemäß, doch die Richter stritten in ihren Begründungen mit unterschiedlichen Zahlen darüber, wie viele Wähler sie tatsächlich ausschließt.'
 date: 2026-10-23
 category: 'Politics'
 tags:
   [
     'Politik',
-    'Legislativversammlung',
-    'Listenmandate',
-    'Parteienstimmen',
-    '5 %-Hürde',
-    'Verhältniswahlrecht mit Direktmandaten',
-    'Interpretation Nr. 721',
+    'Legislativ-Yuan',
+    'Listenabgeordnete',
+    'Parteistimmen',
+    '5%-Hürde',
+    'Einpersonenwahlkreise mit zwei Stimmen',
+    'Verfassungsgerichtsentscheidung Nr. 721',
     'New Power Party',
   ]
 subcategory: '選舉制度'
@@ -20,7 +20,7 @@ featured: false
 lastVerified: 2026-10-23
 lastHumanReview: false
 image: '/article-images/politics/legislative-yuan-chamber-gate.webp'
-imageAlt: 'Der Haupteingang des Sitzungssaals der Legislativversammlung'
+imageAlt: 'Haupteingang des Plenarsaals des Legislativ-Yuans'
 imageCredit: '宙龍 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%AB%8B%E6%B3%95%E9%99%A2%E8%AD%B0%E5%A0%B4%E6%AD%A3%E9%96%80.jpg'
@@ -32,10 +32,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Politics/立法院不分區立委.md'
-sourceCommitSha: '32789bc38'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4963c1d92fad5520'
 sourceBodyHash: 'sha256:7286e57028da8d03'
-translatedAt: '2026-10-24T01:24:43+08:00'
+translatedAt: '2026-12-09T01:49:40.531165+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Von den 113 Sitzen der Legislativversammlung sind 34 Listenmandate, die durch Parteienstimmen bestimmt werden. Eine Partei muss mindestens 5 % der Stimmen erreichen, um Mandate zu erhalten[^1]. Rein proportional entsprächen 34 Sitze etwa 2,94 % der Stimmen für einen Sitz; Stimmen in diesem Bereich werden ausgeschlossen, und die verbleibenden Sitze werden nach dem Anteil der Parteien neu berechnet, die die Hürde überschritten haben. Im Jahr 2020 entfielen 13,69 % der Parteienstimmen auf Parteien ohne Mandat, im Jahr 2024 waren es 7,18 %[^3][^5]. Das Verfassungsgericht erklärte diese Hürde 2014 mit der Interpretation Nr. 721 für verfassungsgemäß, wobei die Richter in ihren Gutachten uneins darüber waren, wie viele Stimmen dadurch tatsächlich verloren gingen[^2].

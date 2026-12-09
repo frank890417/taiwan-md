@@ -1,13 +1,11 @@
 ---
 title: '台湾のアニメ・マンガ文化'
-description: '「ドラえもん」「スラムダンク」「美少女戦士セーラームーン」は1980〜90年代の台湾の青少年たちの共通言語でした。開拓動漫祭（Fancy Frontier）は1999年の初開催から現在まで40回以上を数え、毎回10万人以上の来場者を集めています。同人誌とcosplayが『返校』『還願』の生みの親を育てた——台湾のアニメ・マンガ文化は、外来エンターテインメントの模倣ではなく、2つの世代にわたる共通の記憶と創作の土壌なのです。'
+description: '1979年10月、華視（CTS）で国語吹き替え版『マジンガーZ』が初放送されて以来、日本のアニメは数世代にわたる成長の背景となりました。『スラムダンク』や『美少女戦士セーラームーン』は、放課後の共通の思い出です。1999年には愛好家たちが台湾大学で「開拓動漫祭」を開催し、現在では40回を超え、毎回10万人以上の来場者を記録しています。「オタク（宅）」という言葉は、蔑称から中性的、さらにはポジティブな文化的アイデンティティへと変化しました。また、同人誌は最もリスクの低い練習の舞台となっています。『返校』や『還願』の制作チームの多くが同人活動の経験を持っており、一見メインストリームではないオタク文化が、クリエイティブ産業の次世代を担う人材を育んでいます。'
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '網路文化'
 tags:
   [
-    'アニメ',
+    'アニメ・マンガ',
     'オタク文化',
     'コスプレ',
     '同人誌',
@@ -16,16 +14,18 @@ tags:
     'VTuber',
     'サブカルチャー',
   ]
-readingTime: 9
+subcategory: '網路文化'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
-featured: false
+difficulty: 'beginner'
+readingTime: 9
 translatedFrom: 'Culture/台灣動漫文化.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:4f2929a499d24ac8'
 sourceBodyHash: 'sha256:87f8032127a53d42'
-translatedAt: '2026-05-24T05:06:32+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-09T02:02:48.496662+00:00'
 ---
 
 # 台湾のアニメ・マンガ文化

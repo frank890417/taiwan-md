@@ -1,6 +1,6 @@
 ---
-title: 'Préstamos lingüísticos y fenómenos de contacto de lenguas en Taiwán'
-description: 'Del bento al video: una historia del contacto lingüístico en una isla que revela cómo Taiwán se convirtió en el laboratorio de integración de préstamos lingüísticos más exitoso del mundo'
+title: 'Préstamos lingüísticos y fenómenos de contacto lingüístico en Taiwán'
+description: 'Un taiwanés compra un bento en una tienda de conveniencia y paga con su tarjeta EasyCard, y nadie cuestiona su autenticidad local; pero cuando esa misma persona dice «este video es muy conmovedor», aparecen en internet los «policías del idioma chino». Esta isla lleva cinco capas de historia de contacto lingüístico: lenguas indígenas, japonés de la época colonial, inglés de la posguerra, el chino actual más controvertido y las lenguas de los nuevos residentes del sudeste asiático. La ley Toubon de Francia y las políticas de protección lingüística de Islandia suelen tener efectos limitados; la lingüística nos recuerda: cada préstamo lingüístico es el rastro de una relación.'
 date: 2026-03-23
 category: 'Culture'
 tags:
@@ -20,10 +20,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣外來語與語言接觸.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:eec4f271a84a1f94'
 sourceBodyHash: 'sha256:8e1b986c4cf0a1f3'
-translatedAt: '2026-11-05T07:01:51.371510+00:00'
+translatedAt: '2026-12-09T03:23:49.249376+00:00'
 ---
 
 > **Resumen en 30 segundos:** El fenómeno de los préstamos lingüísticos que los taiwaneses suelen criticar con mayor frecuencia es, en realidad, un reflejo de que Taiwán mismo es el laboratorio más exitoso del mundo para la integración de palabras prestadas.

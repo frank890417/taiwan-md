@@ -1,9 +1,9 @@
 ---
-title: '藍白拖：軍用橡膠拖鞋が台湾人の日常に進んだ物語'
-description: '1950年代、聯勤橡膠廠が軍需技術を民用のスリッパに転換しました。その後、民間が安価な原料と機械化生産によってそれを普及させました。藍白拖は台湾の象徴を超えて、戦後の物資不足、産業の転換、そして文化の再解釈を一足の中に詰め込んでいます。'
+title: '青白スリッパ：軍用ゴムスリッパ一足が、いかに台湾人の日常に溶け込んだか'
+description: '1950年代、米軍顧問団が多くの住民が裸足で過ごす習慣があることに気づき、国防部が軍靴を製造していた台南の聯勤ゴム工場に軽量スリッパの開発を指示しました。青白の配色は当時の中華民国国章に由来します。その後、民間でより安価な原料と機械化生産により改良・量産され、青白スリッパは浴室、寮、玄関先へと広まり、デザイナーの楊子興によってプリント柄としても取り入れられました。インターネットで流布している「5項目の世界記録」には独立した認証がなく、1988年以降、一部のゴム靴産業は海外へ移転しました。一足のスリッパが残り続けても、それを製造した産業が元の場所を離れてしまうことがあります。'
 date: 2026-08-15
 category: 'Culture'
-tags: ['藍白拖', '台湾文化', '橡膠産業', '庶民生活', 'デザイン']
+tags: ['青白スリッパ', '台湾文化', 'ゴム産業', '庶民生活', 'デザイン']
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/藍白拖.md'
-sourceCommitSha: '3361e3c7b'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:675177be724b899f'
 sourceBodyHash: 'sha256:b49d2c25bf9e1e8b'
-translatedAt: '2026-09-15T19:45:22+08:00'
+translatedAt: '2026-12-09T01:20:54.563337+00:00'
 ---
 
 ![藍白拖のトップ画像。](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%E8%97%8D%E7%99%BD%E6%8B%96.jpg/500px-%E8%97%8D%E7%99%BD%E6%8B%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)

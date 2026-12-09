@@ -1,9 +1,9 @@
 ---
 title: '밤문화와 KTV 문화'
-description: '룸 형태의 KTV는 1990년대에 부흥하였으며, Cashbox(錢櫃), Holiday KTV(好樂迪), Star Station(星聚點) 등의 브랜드가 확산되었습니다. 10만 곡 이상의 노래와 호화로운 대통령실부터 가성비 좋은 즐거운 룸까지 갖추어 KTV는 국민적인 엔터테인먼트이자 모임의 첫 번째 선택지가 되었습니다. 하지만 1992년 신화세계(神話世界) KTV 방화 사건으로 인한 16명 사망과 2020년 Cashbox 임센점 화재로 인한 6명 사망이라는 두 비극적인 사건은 사회 전체가 룸 내부의 탈출 안전 문제를 직시하게 만들었습니다. 양대 브랜드의 경쟁과 안전 개혁이 맞물리며 대만의 밤문화가 형성되었습니다.'
+description: "룸의 문을 열고 마이크를 잡는 순간, 직업과 연령의 격차는 잠시 사라진다. 룸 형태의 KTV는 1990년대에 부흥하며 심야 식당, 야시장과 함께 대만 밤문화의 3대 지주로 자리 잡았다. Cashbox(錢櫃)와 Holiday KTV(好樂迪)는 수십 년간 경쟁해 왔으며, 공정거래위원회는 2019년 두 기업의 결합을 네 번째로 금지했다. 룸 문화가 치른 대가는 참혹하기도 했다. 1992년 신화세계(神話世界) KTV 방화 사건으로 16명이 사망했고, 2020년 Cashbox 린선점 화재 당시에는 경보 시스템이 꺼져 있어 6명이 사망했다. '불야성'의 이미지 뒤에는 거대한 야간 서비스 인력이 존재한다."
 date: 2026-03-17
 category: 'Lifestyle'
-tags: ['생활', '밤문화', 'KTV', '심야식당', '대만']
+tags: ['생활', '밤문화', 'KTV', '심야 식당', '대만']
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/夜生活與KTV文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:b34cbc0681b4b3a1'
 sourceBodyHash: 'sha256:4439d8751309731f'
-translatedAt: '2026-10-15T20:46:54.270196+00:00'
+translatedAt: '2026-12-09T02:20:22.106903+00:00'
 ---
 
 # 밤 문화와 KTV 문화

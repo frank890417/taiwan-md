@@ -340,12 +340,13 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **instances**：
   - 2026-09-10 `pipeline-requeues-what-a-contributor-is-already-translating`（tboydar #1697，add/add 衝突會叫所以被看見）
   - 2026-12-07 本條：沒有衝突、沒有警報，機器那版只是靜靜躺在工作樹裡等著被 commit
+  - 2026-12-09 twmd-maintainer-am：aminzai #2193（vi〈黃喉貂〉）還開著時，產線已把同一篇翻好並推上 main，檔名還不一樣（`yellow-throated-marten.md` 對 `formosan-yellow-throated-marten.md`）。檔名不同所以 git 沒有衝突，合併後同一篇會有兩個網址。本班留投稿者那版、`git mv` 回正典檔名、舊網址 301（`d1b964aba2`）。**這次比 12-07 更安靜：機器那版已經 commit 上線，不是躺在工作樹**
 - **跟既有教訓的關係**：MEMORY §神經迴路「佇列狀態混兩態」記的是 `status.py` 的 `missing` 同時承載「沒人做過」與「有人正在做」。那條說的是讀數，本條說的是**派工**：讀數混兩態的下游後果，是真的派下去翻了。會撞出衝突的那種比較安全，這次沒撞到任何東西。
 - **可能層級**：儀器（dispatcher 起跑時把 open PR 的檔案路徑併進排除清單；判準機械、零誤判：`gh pr list --json files` 命中 `knowledge/{lang}/` 就跳過該 lang×zh 組合）
 - **邊界**：機器譯文可不可以覆蓋投稿者譯文是政策，住 OBSERVER-QUEUE #67（🔒）。本條只收「派工前要不要先看一眼有沒有人在做」這個形狀，不碰那條政策
 - **相關**：REFLEXES #38（混維度）／#82（proxy signal）；OBSERVER-QUEUE #67；MAINTAINER §1b
-- **verification_count**: 2（家族第 2 次，第 1 次因為會撞衝突所以被看見）
-- **distill_ready**: false（vc=2，但修法是純機械的，候選已寫明）
+- **verification_count**: 3（家族第 3 次；12-09 那次換了檔名，連衝突的可能都沒有）
+- **distill_ready**: true（vc=3，修法是純機械的，候選已寫明：dispatcher 起跑時讀 `gh pr list --json files`）
 
 ---
 
@@ -357,6 +358,7 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **順帶量到的第二件事**：本班第一次測這把尺時，把檔案複製到 scratchpad 再餵進去，它回「合計 0 處」——它從路徑裡的 `ko/` 判語言，路徑不含語言碼就靜默跳過並印 0。用真實路徑重量才拿到 125。**0 在這支工具上同時是「乾淨」與「我沒看這個檔」**（REFLEXES #85「不知道」要有自己的符號／#99 尺先驗再用）。
 - **instances**：
   - 2026-12-07 本條（兩個獨立面：字形當漏譯的替身；路徑外的檔靜默回 0）
+  - 2026-12-09 twmd-maintainer-am：#2196 把 `ko/Economy/acer-pc-industry-pioneer.md` 的簡體字形清掉了，這把尺會說這篇「已修好」。本班重量，整篇還有 **3,840 個漢字**（12-07 是 5,423）。字形換成繁體，段落仍是中文。替身痊癒了，病還在
 - **可能層級**：儀器（這支檢查器的報告行同時印「簡體字形 N 處」與「裸漢字總數 M 字／N 行」兩個數字，讓漏譯的規模看得見；路徑判不出語言時回「未量測」而不是 0）
 - **邊界**：升閘門與存量清理是 OBSERVER-QUEUE #112（待決）。本條只收「這把尺量的是副作用」這個判讀問題，不碰閾值
 - **相關**：REFLEXES #82（proxy signal：量存在代理效果）／#38（混維度）／#85／#99；OBSERVER-QUEUE #112；issue #2149

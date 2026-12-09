@@ -1,20 +1,20 @@
 ---
-title: 'Zhushan: a primeira cidade de Qian Shan, que depois deu o nome ao bambu'
-description: 'Zhushan, no sudoeste do condado de Nantou, chamava-se Linpibu na era Qing, foi sede do condado de Yunlin e ostentou o título de "primeira cidade de Qian Shan"; só em 1920 adotou o nome atual pela abundância de bambuzais. Esta pequena cidade de cerca de 50 mil habitantes sobrepõe, numa mesma linha do tempo, o povoamento de Ming-Zheng, a travessia solidária do rio Zhuoshui, os barqueiros de jangadas de bambu, a escola de artesanato em bambu, o terramoto de 921 e a reinvenção de uma antiga estação rodoviária.'
+title: 'Zhushan: A primeira cidade da região montanhosa, que depois cedeu seu nome ao bambu'
+description: 'Em 1886, quando o condado de Yunlin foi estabelecido, a sede do condado ficava em Linyipú, na margem sul do rio Zhuoshui, razão pela qual era chamada de "a primeira cidade da região montanhosa". Em 1893, após as inundações devastadoras do rio Zhuoshui, a sede foi transferida para Douliu, e apenas em 1920 o local foi renomeado como Zhushan devido à densa floresta de bambu. No entanto, o bambu já fazia parte do cotidiano desta pequena cidade de Nantou muito antes da mudança de nome; já na Dinastia Qing, trabalhadores utilizavam balsas de bambu para o transporte de materiais. Durante o período colonial japonês, foi estabelecido um centro de aprendizagem de artesanato em bambu e, em 2015, o segundo andar da antiga estação de ônibus foi decorado com um teto feito de 5.500 tiras de bambu. Na mesma cidade, encontram-se também a história do assentamento de Ming Zheng e os conflitos com o povo Tsou de Lufudu, o abrigo de caridade Yongji, os templos Lianxing e Zinan, além das memórias do terremoto de 921.'
 date: 2026-11-01
 category: 'Geography'
 tags:
   [
     'Zhushan',
-    'condado de Nantou',
-    'Linpibu',
-    'sede do condado de Yunlin',
-    'artesanato em bambu',
-    'Zinamgong',
-    'Lianxinggong',
-    'travessia solidária de Yongji',
-    'terramoto de 921',
-    'revitalização local',
+    'Condado de Nantou',
+    'Linyipú',
+    'Sede do Condado de Yunlin',
+    'Tecelagem de bambu',
+    'Templo Zinan',
+    'Templo Lianxing',
+    'Abrigo de caridade Yongji',
+    'Terremoto de 921',
+    'Revitalização local',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
@@ -29,10 +29,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Geography/竹山鎮.md'
-sourceCommitSha: '036975f23'
-sourceContentHash: 'sha256:0d139b37b2b76ae2'
+sourceCommitSha: '7ee64d7512'
+sourceContentHash: 'sha256:c7fb3b17bd5abd56'
 sourceBodyHash: 'sha256:9c545fc3c704ac06'
-translatedAt: '2026-11-03T20:22:19+08:00'
+translatedAt: '2026-12-09T03:18:49.942106+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Zhushan fica no sudoeste do condado de Nantou, na margem sul do rio Zhuoshui e na margem leste do rio Qingshui, com área de cerca de 247 km², sendo a segunda maior cidade (鎮) de Taiwan em área, e população registada de 49 392 habitantes em setembro de 2026.[^1] [^2] Na era Qing chamava-se Linpibu; em 1886, quando se criou o condado de Yunlin, a sede condal instalou-se aqui, daí o epíteto "primeira cidade de Qian Shan"; só em 1920, pela densidade de bambuzais, passou a chamar-se "Zhushan".[^1] Este artigo parte do nome para reunir, numa só povoação, o povoamento militar, o porto de travessia, Mazu e o Deus da Terra, o artesanato em bambu, o sismo e uma velha estação rodoviária.
@@ -97,22 +97,22 @@ A sede de "primeira cidade de Qian Shan" durou sete anos; o bambu ficou trezento
 
 ## Referências
 
-[^1]: [Wikipédia: Zhushan (Taiwan)](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%8E%AE_(%E5%8F%B0%E7%81%A3) — Área de cerca de 247 km², segunda maior cidade (鎮) de Taiwan; 1665 Lin Pi lidera 200 camponeses-soldado no povoamento, outubro de 1668 emboscada mortal e origem de "Linpibu", múltiplas grafias do nome de Lin Pi; 1886 sede do condado de Yunlin em Yunlin, 1887 transferência para Douliu; 1920 renomeação para Zhushan pela densidade de bambuzais; 1950 integração no condado de Nantou; Lianxinggong registado como fundado em 1742; tochas de bambu na Procissão das Lanternas de Zhushan.
+[^1]: [Wikipédia: Vila de Zhushan (Taiwan)](<https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%8E%AE_(%E5%8F%B0%E7%81%A3)>) — Área de aproximadamente 247 km², a segunda maior vila de Taiwan; em 1665, Lin Yi liderou 200 colonos para o cultivo da terra e faleceu sob ataque em outubro de 1668, dando origem ao nome "Lin'yipu"; diversas grafias para o nome de Lin Yi; em 1886, a sede do condado de Yunlin foi estabelecida em Yunlin Li, sendo transferida para Douliu em 1893; renomeada para Zhushan em 1920 devido à densa vegetação de bambu; integrada ao condado de Nantou em 1950; o Templo Lianxing é datado de 1742; a tradição das tochas de bambu no festival de Lanternas de Zhushan.
 
-[^2]: [Cartório de Zhushan, Condado de Nantou](https://jshr.nantou.gov.tw/) — Estatísticas populacionais na página inicial: setembro de 2026 (ano 115 da República), 28 aldeias, 476 vizinhanças, 21 087 agregados, total de 49 392 habitantes.
+[^2]: [Escritório de Registro Civil da Vila de Zhushan, Condado de Nantou](https://jshr.nantou.gov.tw/) — Estatísticas populacionais na página inicial: em setembro do ano 115 da República da China (2026), possui 28 vilas e 476 vizinhanças, com 21.087 domicílios e uma população total de 49.392 pessoas.
 
-[^3]: [Wikipédia: Marco da Travessia Solidária de Yongji](https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E6%BF%9F%E7%BE%A9%E6%B8%A1%E7%A2%91) — Erguido em 1879 (5.º ano de Guangxu) no Zinamgong de Sheliao e no Fuxinggong do Zhuoshui; inscrição qualifica o Zhuoshui de "ímpeto igual ao do Rio Amarelo"; última barca obrigada a partir mesmo com um só passageiro; ponte provisória de bambu na seca; 1911 assumido pelo governo japonês, 1934 extinto com a conclusão da ponte suspensa de Jiji.
+[^3]: [Wikipédia: Estela da Travessia Filantrópica de Yongji](https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E6%BF%9F%E7%BE%A9%E6%B8%A1%E7%A2%91) — Erguida em 1879 (5º ano da era Guangxu) nos templos Zinan e Fuxing; a inscrição descreve o rio Zhuoshui como tendo "a força do Rio Amarelo"; o último barco de travessia devia operar mesmo que carregasse apenas uma pessoa; pontes de bambu temporárias eram montadas durante a estação seca; assumida pelo governo japonês em 1911 e encerrada após a conclusão da Ponte Suspensa de Jiji em 1934.
 
-[^4]: [Wikipédia: Lianxinggong de Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%80%A3%E8%88%88%E5%AE%AE) — 1756 (21.º ano de Qianlong) incensaria do Tianhougong de Beigang, nome original Tianhougong; marco de 1824 (4.º ano de Daoguang) proíbe extorsão a barqueiros de jangadas de bambu; Mazu de face negra reside permanentemente desde 1912; classificado monumento histórico condal a 9 de agosto de 2000.
+[^4]: [Wikipédia: Templo Lianxing de Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%80%A3%E8%88%88%E5%AE%AE) — Recebeu uma réplica da divindade do Templo Chaotian de Beigang no 21º ano de Qianlong (1756), originalmente chamado Templo Tianshang; em 1824 (4º ano de Daoguang), foi erguida uma estela proibindo a extorsão por parte dos barqueiros de balsas de bambu; a Mazu de Rosto Negro reside permanentemente no Templo Lianxing desde 1912; listado como monumento histórico do condado em 9 de agosto de 2000.
 
-[^5]: [Wikipédia: Zinamgong de Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE) — 1745 (10.º ano de Qianlong) erguido por moradores de Sheliao e Houpouzi, dedicado a Fude Zhengshen; empréstimo por lançamento de blocos até 600 NT$; com Nanshan Fudegong de Hehuanlu e Fuan'gong de Checheng forma os "três grandes templos do Deus da Terra de Taiwan"; "beber vinho de Ding do Zinamgong de Sheliao" e "empréstimo" registados como bens culturais imateriais.
+[^5]: [Wikipédia: Templo Zinan de Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE) — Construído em 1745 (10º ano de Qianlong) por meio de doações dos residentes de Sheliao e Houpu-zai, dedicado ao Deus da Terra (Fude Zhengshen); o valor máximo de "dinheiro emprestado para prosperidade" via sorteio de blocos de adivinhação é de NT$600; junto com os templos Nanshan Fude e Chengcheng Fu'an, é um dos três grandes templos dedicados ao Deus da Terra; as tradições de "beber o vinho de tributo do povo" e o "empréstimo de dinheiro" no Templo Zinan de Sheliao, Zhushan, são classificadas como patrimônio cultural folclórico.
 
-[^6]: [Taiwan Panorama: A reinvenção de Zhushan por He Peijun (Tseng Lan-shu, maio de 2019)](https://www.taiwan-panorama.com/Articles/Details?CatId=10&Guid=f9d2d545-4a2d-4811-a4f7-3e0e7216f511) — Cinco a seis mil _jia_ de bambuzais e entreposto de bambu nos anos 1970–80; He Peijun refere queda de 80 mil para 50 mil habitantes, fuga pós-921 e acesso rodoviário que contorna o centro; 2010 fundação da Pequena Cidade Cultura Criativa, arrendamento a 7 000 NT$/mês com troca de competência por alojamento; 2015 revestimento do 2.º andar da estação Taixi com 5 500 ripas de bambu criando o Espaço Cultural Bambu Verde; 2019 regresso dos autocarros e casa de gelados no rés-do-chão; aglomerado empreendedor jovem.
+[^6]: [Revista Taiwan Guanghua: Vendo Zhushan - A Pedagogia da Criação de Pequenas Cidades de He Peijun (Zeng Lanshu, maio de 2019)](https://www.taiwan-panorama.com/Articles/Details?CatId=10&Guid=f9d2d545-4a2d-4811-a4f7-3e0e7216f511) — Zhushan possuía cinco a seis mil hectares de florestas de bambu e foi um centro de distribuição de bambu nas décadas de 1970 e 1980; He Peijun relata que a população caiu de 80.000 para 50.000 habitantes, com migração após o terremoto de 921 e a construção de um viaduto que contornou o centro da vila; em 2010, estabeleceu-se a cultura criativa local, com aluguéis de NT$7.000 por mês para intercâmbio de hospedagem; em 2015, utilizou 5.500 lâminas de bambu para reformar o segundo andar do terminal de ônibus de Taixi no "Bamboo Green Garden"; em 2019, o serviço de ônibus foi restaurado e abriu-se a sorveteria Taixi; polo de empreendedorismo jovem.
 
-[^7]: [Wikipédia: Huang Tushan](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — Nascido em 1926 em Nantou, 1939 ingressa na Escola de Artesanato em Bambu do Distrito de Zhushan, discípulo de Ikeda e Futagami; 1964 entra no Instituto de Artesanato de Nantou (hoje Centro Nacional de Investigação e Desenvolvimento de Artesanato de Taiwan); 2008 Prémio Nacional de Realização em Artesanato, 2010 preservador da arte tradicional do bambu; faleceu a 23 de dezembro de 2020, aos 94 anos.
+[^7]: [Wikipédia: Huang Tu-shan](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — Nascido em Nantou em 1926; ingressou na Escola de Aprendizado de Artesanato de Bambu do Distrito de Zhushan em 1939, sendo discípulo de Ikeda e Ershen; trabalhou no Instituto de Pesquisa de Artesanato de Nantou (atual Centro Nacional de Pesquisa e Desenvolvimento de Artesanato de Taiwan) a partir de 1964; recebeu o Prêmio Nacional de Conquista Artesanal em 2008 e foi reconhecido como preservador da arte tradicional de tecelagem de bambu em 2010; faleceu em 23 de dezembro de 2020, aos 94 anos.
 
-[^8]: [Wikipédia: Grande Sismo de 921](https://zh.wikipedia.org/zh-tw/921%E5%A4%A7%E5%9C%B0%E9%9C%87) — Falha de Chelungpu parte de Tongtou, Nantou, para norte atravessando Zhushan; cita o _Relato do Sismo de 921 em Zhushan_ da prefeitura: 118 mortos, 49 feridos graves, 2 711 habitações totalmente destruídas, 2 973 parcialmente destruídas, casas da estrada Jishan integralmente arruinadas, cerca de trinta casas em Yushan Xincheng totalmente destruídas; Parque de Preservação da Falha de Chelungpu inaugurado a 30 de janeiro de 2013.
+[^8]: [Wikipédia: Terremoto de 921](https://zh.wikipedia.org/zh-tw/921%E5%A4%A7%E5%9C%B0%E9%9C%87) — A falha de Chelongpu estende-se de Tongtou, Nantou, para o norte através de Zhushan; conforme o "Relato do Terremoto de 921 na Vila de Zhushan" da prefeitura local: 118 mortos na vila, 49 feridos graves, 2.711 casas totalmente destruídas e 2.973 parcialmente destruídas; as casas no caminho das montanhas foram completamente devastadas e cerca de 30 residências em Yushan Xincheng foram totalmente destruídas; o Parque de Preservação da Falha de Chelongpu foi inaugurado em 30 de janeiro de 2013.
 
-[^9]: [Revista Vision: A mais bela pousada de Taiwan — "Pátio do Céu" entre a montanha e a floresta (22-03-2014)](https://www.gvm.com.tw/article/25835) — Pátio do Céu em Daan, Zhushan, fundada em 2005, antecedente um _sanheyuan_ centenário abandonado, restaurado por He Peijun e o primo Gu Mengwei.
+[^9]: [Revista Newsweek Taiwan: A pousada mais bonita de Taiwan - "O Quintal do Céu" entre montanhas e florestas (22-03-2014)](https://www.gvm.com.tw/article/25835) — O Quintal do Céu está localizado na área de Dashan, em Zhushan; fundado em 2005, era originalmente uma casa antiga de cem anos abandonada, restaurada manualmente por He Peijun e seu primo Gu Mengwei.
 
-[^10]: [Cidade Futura @ Tianxia: Antiga estação vira casa de gelados, atrai 600 pessoas para troca de competência por alojamento na montanha (08-10-2019)](https://futurecity.cw.com.tw/article/1002) — Partilha de He Peijun no Salão de Inovação em Governação Urbana: primeiro ano mais de 600 participantes, 12 microfilmes, 4 produtos culturais criativos, 2 sítios web; mais de 5 500 ripas de bambu no revestimento do 2.º andar da estação, casa de gelados no 1.º andar; autocarros de volta à estação.
+[^10]: [Future City @天下: Estação antiga transformada em sorveteria atrai 600 pessoas para intercâmbio em vila montanhosa (08-10-2019)](https://futurecity.cw.com.tw/article/1002) — Relato de He Peijun no Salão de Inovação de Governança Urbana: especializou-se no sistema de intercâmbio de hospedagem, recebendo mais de 600 pessoas no primeiro ano; produziu 12 microfilmes, 4 produtos criativos e 2 sites; utilizou mais de 5.500 lâminas de bambu para reformar o restaurante no segundo andar da estação e a sorveteria no primeiro andar; o serviço de ônibus retornou à estação.

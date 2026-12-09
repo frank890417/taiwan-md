@@ -1,14 +1,14 @@
 ---
-title: 'Sepatu Selop Biru Putih: Bagaimana Sepatu Karet Militer Masuk ke Kehidupan Sehari-hari Orang Taiwan'
-description: 'Pada tahun 1950-an, pabrik karet militer mengubah teknologi kebutuhan militer menjadi sandal sipil; kemudian masyarakat membuatnya populer dengan bahan baku murah dan produksi mekanis. Sepatu Biru Putih bukan hanya simbol rasa Taiwan, tetapi juga membawa kelangkaan materi pasca-perang, transformasi industri, dan reinterpretasi budaya dalam satu alas kaki.'
+title: 'Selop Biru Putih: Sepasang Selop Karet Militer, Bagaimana Masuk ke Kehidupan Sehari-hari Orang Taiwan'
+description: 'Pada tahun 1950-an, tim penasihat militer AS memperhatikan banyak warga Taiwan biasa berjalan kaki telanjang, sehingga Kementerian Pertahanan menginstruksikan Pabrik Karet Logistik Gabungan Tainan yang memproduksi sepatu militer untuk mengembangkan selop ringan. Warna biru putih diambil dari lambang negara Republik China saat itu. Kemudian sektor swasta memproduksi massal dengan bahan baku lebih murah dan produksi terotomatisasi, sehingga selop biru putih masuk ke kamar mandi, asrama, dan pintu rumah, lalu diubah menjadi motif cetak oleh desainer Yang Tzu-hsing. "Lima rekor dunia" yang beredar di internet kekurangan sertifikasi independen, dan setelah 1988 sebagian industri sepatu karet juga sudah pindah ke luar negeri. Sepasang sepatu bisa tetap ada, tapi industri yang memproduksinya mungkin meninggalkan tempat asalnya.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Sepatu Biru Putih',
+    'Selop Biru Putih',
     'Budaya Taiwan',
     'Industri Karet',
-    'Kehidupan Rakyat',
+    'Kehidupan Warga Biasa',
     'Desain',
   ]
 subcategory: '工藝與美學'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/藍白拖.md'
-sourceCommitSha: '3361e3c7b'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:675177be724b899f'
 sourceBodyHash: 'sha256:b49d2c25bf9e1e8b'
-translatedAt: '2026-09-14T00:53:31+08:00'
+translatedAt: '2026-12-09T05:20:48.999363+00:00'
 ---
 
 ![Gambar utama Sepatu Biru Putih.](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%E8%97%8D%E7%99%BD%E6%8B%96.jpg/500px-%E8%97%8D%E7%99%BD%E6%8B%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)

@@ -1,13 +1,13 @@
 ---
-title: 'Cultura de los postres helados en Taiwán'
-description: 'El amor de los taiwaneses por los postres helados es poco común en el mundo, ya que los locales se llenan incluso en invierno. Esta cultura se remonta a la introducción de las técnicas de fabricación de hielo durante el período de ocupación japonesa, pasando por la popularización del hielo raspado tras la guerra y la aparición del hielo de nieve (snowflake ice). En Taichung, Chen Xi desarrolló el helado de judías dulces basándose en el postre japonés de cuatro frutas; el helado de mango de Yujing se hizo famoso en el extranjero e incluso impulsó la industria pesquera de refrigeración. Es una historia de evolución con hitos temporales concretos.'
+title: 'Cultura de postres helados de Taiwán'
+description: 'Incluso en inviernos con temperaturas de solo 10 °C, las heladerías de Taiwán siguen llenas. Durante la época colonial japonesa, la tecnología de fabricación de hielo fue introducida por los japoneses; el primer hielo raspado era hielo simple. En 1938, Chen Xi vendía hielo con frijoles dulces desde un carrito cerca de la estación de tren de Taichung; en 1946, Chen De-wang vendía hielo desde un carrito, lo que más tarde se convirtió en el famoso Hielo Fengren de Yizhong. En la década de 1980, el hielo de copo de nieve cambió a raspar bloques de hielo, con una textura delicada como copos de nieve. En 1997, la heladería de la calle Yongkang hizo del hielo de mango fresco su especialidad; tras reabrir en 2012, se expandió a China, Japón y Estados Unidos. Las formas cambian, pero la obsesión por comer hielo hasta el final no ha cambiado.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
     'postres helados',
-    'helado de mango',
-    'hielo de nieve',
+    'hielo de mango',
+    'hielo de copo de nieve',
     'hielo raspado',
     'ICE MONSTER',
   ]
@@ -17,17 +17,17 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/taipei-mango-shaved-ice.webp'
-imageAlt: 'Helado de mango en Taipéi'
+imageAlt: 'Hielo de mango en Taipéi'
 imageCredit: 'SuperMidget（English Wikivoyage） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_mangguobing.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣冰品文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:27df03c894312c34'
 sourceBodyHash: 'sha256:4ecce4b2cd02de2a'
-translatedAt: '2026-10-15T20:40:31.348982+00:00'
+translatedAt: '2026-12-09T05:47:20.027117+00:00'
 ---
 
 # Cultura de los postres helados en Taiwán

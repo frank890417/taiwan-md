@@ -1,29 +1,29 @@
 ---
-title: 'Tamkang High School: cómo un solo campus condensa la historia educativa moderna de Taiwán'
-description: 'Lo que hace más valioso escribir sobre Tamkang High School no es su antigüedad, sino el hecho de que en un mismo campus conviven las tensiones entre la educación misionera, la educación femenina y el sistema colonial.'
+title: 'Escuela Secundaria Tamkang: Cómo un solo campus condensa la historia de la educación moderna en Taiwán'
+description: 'La torre octogonal terminada en 1925 es, posiblemente, la primera y más profunda impresión que muchos tienen de la Escuela Secundaria Tamkang. Aunque esta escuela de Tamsui suele citar 1914 como su año de fundación oficial, sus raíces se remontan a la Escuela Oxford fundada por Mackay en 1882 y a la Escuela Femenina de Tamsui en 1884. A partir de 1936, el gobierno colonial japonés tomó el control, y tras su registro oficial en 1938, se integró plenamente en un sistema educativo formal que permitía la continuación de estudios superiores. Tras la guerra, las escuelas masculina y femenina pasaron por procesos de fusión, separación y reintegración hasta convertirse en la actual Escuela Secundaria Privada Tamkang, manteniendo la labor misionera, la educación femenina y la administración colonial en un mismo campus.'
 date: 2026-03-24
-author: 'Terry'
 category: 'History'
-subcategory: '殖民與帝國'
 tags:
   [
     'Tamsui',
-    'Tamkang High School',
-    'historia de la educación',
-    'George Mackay',
-    'período colonial japonés',
+    'Escuela Secundaria Tamkang',
+    'Historia de la educación',
+    'Mackay',
+    'Periodo de dominio japonés',
   ]
-readingTime: 8
+subcategory: '殖民與帝國'
+author: 'Terry'
+featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-featured: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/淡江中學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:6515803df49cd854'
 sourceBodyHash: 'sha256:68be41dd8378b384'
-translatedAt: '2026-05-02T01:17:17+08:00'
+translatedAt: '2026-12-09T02:16:40.878361+00:00'
 ---
 
 > **Resumen en 30 segundos:**

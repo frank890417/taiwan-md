@@ -1,16 +1,16 @@
 ---
-title: 'Kue Lobak: Dari Persembahan Ming Zheng hingga Sarapan Nasi di Bawah Pohon Besar'
-description: 'Bagaimana satu keping kue lobak berubah dari persembahan tahun baru menjadi sarapan sehari-hari: rasa Taiwan yang lahir dari pertemuan beras lokal, toko kue tradisional, dan warisan tiga abad'
+title: 'Kue Lobak: Dari Ritual Pemujaan Ming Zheng hingga Memori Makanan Beras di Bawah Pohon Besar saat Sarapan'
+description: 'Lobak putih, beras lokal, dan air adalah bahan dasar kue lobak tradisional Taiwan. Dalam bahasa Hokkien, lobak disebut sebagai "caí-thâu", dan kue lobak juga sering disebut "caí-thâu-kóe". Lobak putih melambangkan "keberuntungan", sementara kata "kue" digunakan sebagai homofon untuk mendoakan kemajuan dalam karier atau kehidupan. Menurut tradisi setempat, keturunan menggunakan kue ini untuk memuja Zhu Shugui pada akhir era Ming Zheng, dan keterampilan terkait baru mulai masuk ke pasar secara terbuka pada masa penjajahan Jepang. Dari Toko Kue Lin Zhen di Dadaocheng, Taipei yang berdiri sejak 1964, wajan penggorengan di bawah pohon besar di Douliu, Yunlin, hingga Caì-thâu-pán di Emei, Hsinchu yang masih dikukus menggunakan kayu bakar, makanan beras ini telah berpindah dari meja persembahan hari raya ke pasar dan kedai sarapan.'
 date: 2026-08-20
 category: 'Food'
 tags:
   [
     'Kue Lobak',
-    'Kue Sayuran Lobak',
+    'Caí-thâu-kóe',
     'Makanan Beras',
-    'Hidangan Tahun Baru',
+    'Kuliner Hari Raya',
     'Sarapan Taiwan',
-    'Budaya Kue Tradisional',
+    'Budaya Kue',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
 image: '/article-images/food/luobogao-turnip-cake-2020.webp'
-imageAlt: 'Kue Lobak'
+imageAlt: 'Kue lobak'
 imageCredit: 'Rick888chen / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%98%BF%E8%94%94%E7%B3%95.jpg'
@@ -27,10 +27,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蘿蔔糕.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:bfc99220dad6565a'
 sourceBodyHash: 'sha256:a28947ebbfc382fe'
-translatedAt: '2026-11-06T21:10:36.966030+00:00'
+translatedAt: '2026-12-09T05:41:58.359878+00:00'
 ---
 
 # Kue Lobak: Dari Persembahan Ming Zheng hingga Sarapan Nasi di Bawah Pohon Besar

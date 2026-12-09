@@ -1,256 +1,260 @@
 ---
 title: 'Chiang Kai-shek'
-description: 'His bronze statues are being removed, but the foundations he laid — whether you call them construction or shackles — still support every road, every school, and every election on this island.'
+description: 'His statues are being removed, but the foundations he laid—whether you call them construction or shackles—still uphold every road, every school, every election on this island.'
 date: 2026-03-31
-tags: ['politics', 'history', 'martial law', 'transitional justice', 'Cold War']
+category: 'People'
+tags: ['Politics', 'History', 'Martial Law', 'Transitional Justice', 'Cold War']
 subcategory: '政治人物'
+author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-31
 lastHumanReview: false
+image: '/article-images/people/chiang-kai-shek-official-portrait.webp'
+imageCredit: '佚名 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/蔣中正.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:ad64f216ed170575'
 sourceBodyHash: 'sha256:447dc5d1bea38591'
-translatedAt: '2026-05-01T14:11:02+08:00'
-category: People
-author: 'Taiwan.md'
+translatedAt: '2026-12-09T06:29:17+08:00'
 ---
 
-> **30-second overview:** Chiang Kai-shek (1887–1975) ruled Taiwan for 26 years under a martial law that lasted 38 years (1949–1987) — one of the longest in world history. He simultaneously promoted land reform and nine-year compulsory education, laying the groundwork for Taiwan's economic takeoff; he also sent troops to suppress the 228 Incident and presided over a White Terror period during which thousands were executed. One person, two diametrically opposed historical records — a debate that continues to divide Taiwanese society today.
+> **30-Second Overview:** Chiang Kai-shek (1887–1975) ruled Taiwan for 26 years; martial law lasted 38 years (1949–1987), one of the longest continuous periods of martial law in world history. He simultaneously advanced land reform and nine-year compulsory education, laying the foundation for Taiwan's economic takeoff; he also dispatched troops to suppress the 228 Incident and presided over the White Terror era in which thousands were executed. One man, two diametrically opposed historical records—Taiwan society still debates him today.
 
 ---
 
-On December 10, 1949, a plane took off from Chengdu's Fenghuangshan Airport.
-Chiang Kai-shek, on board, would never again set foot on the Chinese mainland.
+On December 10, 1949, at Chengdu Fenghuangshan Airport, a plane took off.
+Chiang Kai-shek, aboard that plane, would never set foot on the Chinese mainland again for the rest of his life.
 
-He took with him the National Palace Museum artifacts, gold reserves, a defeated army, and a government. Joining him in the flood of people pouring into Taiwan were more than 2 million soldiers and civilians — fleeing across the strait under enemy artillery fire, most believing their departure was only temporary.[^5]
+He took with him the National Palace Museum artifacts, the gold reserves, a defeated army, and a government. Surging into Taiwan alongside him were more than two million military personnel and civilians—fleeing across the sea under enemy artillery fire, most believing it would be only a temporary departure from home.[^5]
 
 This crossing became the most consequential watershed in Taiwan's modern history.
 
 ---
 
-## From Whampoa to Nanjing: The Road to Power
+## From Whampoa to Nanjing: The Path to Power
 
-Chiang Kai-shek was born in 1887 in Fenghua, Zhejiang, originally named Ruiyuan, later renamed Zhongzheng, courtesy name Jieshi. He studied military affairs in Japan in his youth, joined the Tongmenghui in 1908, and followed Sun Yat-sen's revolutionary cause.
+Chiang Kai-shek was born in 1887 in Fenghua, Zhejiang. His birth name was Ruiyuan; he later changed it to Chung-cheng, with the courtesy name Kai-shek. In his youth he studied military affairs in Japan and joined the Tongmenghui in 1908, following Sun Yat-sen in revolution.
 
-In 1924, Sun Yat-sen appointed him to establish the Whampoa Military Academy and serve as its commandant — the most pivotal move of his life. Whampoa-trained officers would become the backbone of his military and political command. In 1926 he served as commander-in-chief of the Northern Expedition; following its success in 1928, he became the de facto paramount leader of the Republic of China.
+In 1924, Sun Yat-sen tasked him with founding the Whampoa Military Academy and serving as its commandant—this was the most critical move of his life. The Whampoa clique of officers would later become the backbone of his military and political command. In 1926, as Commander-in-Chief of the Northern Expedition, Chiang led the campaign; after its success in 1928, he became the de facto paramount leader of the Republic of China.
 
-The "April 12 Purge" of 1927 saw Chiang stage a military coup in Shanghai, purging Communists and left-wing Kuomintang members. The CCP called this the "White Terror" — a term that would later be applied to his rule in Taiwan as well.
+In the "April 12 Purge" of 1927, Chiang launched a military coup in Shanghai, purging Communists and the KMT left wing. The CCP labeled this "White Terror"—a term that would later also be used to describe his rule in Taiwan.
 
-During the eight-year War of Resistance against Japan (1937–1945), Chiang was China's supreme commander against Japanese invasion, and at the 1943 Cairo Conference stood alongside Roosevelt and Churchill to establish the international consensus that Taiwan would be returned to China.
+During the eight years of the War of Resistance (1937–1945), Chiang was the supreme commander of China's resistance against Japanese invasion. At the 1943 Cairo Conference he stood alongside Roosevelt and Churchill, establishing the international consensus that Taiwan would be returned to China.
 
-But the subsequent civil war against the Communists saw the Nationalist government retreat step by step. Hyperinflation spiraled out of control, and popular support collapsed. In January 1949, Chiang declared himself "retired," though he continued to pull strings behind the scenes. With the outcome certain, he fled from Chengdu to Taiwan, beginning the final chapter of his life.[^13]
-
----
-
-## An Island Under Martial Law: 38 Years of Decree
-
-On May 19, 1949, Chiang Kai-shek ordered Chen Cheng to proclaim martial law across all of Taiwan.
-
-This decree would not be lifted until July 15, 1987, when Chiang Ching-kuo announced its termination — a span of 38 years, at the time one of the longest continuous periods of martial law in the world.[^14]
-
-Under martial law, Taiwanese people lost basic freedoms of assembly, association, and speech. The Temporary Provisions Effective During the Period of Communist Rebellion suspended the constitution, granting the president virtually unlimited emergency powers. The Statute for the Punishment of Rebellion stipulated that anyone who "intends to destroy the national polity, usurp territory, or overturn the government by illegal means" could be sentenced to death. Determining what constituted "rebellion" often required nothing more than a secret police informant's report.
-
-> **⚠️ Contested viewpoint**
-> The question of whether martial law was necessary remains a subject of competing interpretations. Supporters argue that the 1950s genuinely faced the real threat of Communist infiltration, and the outbreak of the Korean War confirmed the danger. Critics contend the threat was deliberately exaggerated, and martial law became a tool for suppressing dissent — more a means of preserving the regime than of defending Taiwan.
+But in the subsequent Chinese Civil War, the Nationalist Government suffered successive defeats. Hyperinflation spiraled out of control; popular support evaporated. In January 1949 Chiang announced his "retirement," but continued to pull strings behind the scenes. Once the outcome was certain, he departed Chengdu for Taiwan, beginning the final chapter of his life.[^13]
 
 ---
 
-## The [228 Incident](/en/history/228-incident/): The Question That Cannot Be Avoided
+## Island Under Martial Law: 38 Years of Decree
 
-On February 28, 1947, a smuggling confrontation in Taipei ignited an island-wide armed uprising. The accumulated resentment of Taiwanese people toward the postwar takeover found its outlet that day.
+On May 19, 1949, Chiang Kai-shek ordered Chen Cheng to promulgate martial law, covering all of Taiwan.
 
-After the incident erupted, Chen Yi on one hand stalled and negotiated, while secretly requesting that Chiang Kai-shek send troops. Beginning March 8, military forces landed on Taiwan, launching large-scale suppression and arresting and executing Taiwanese elites across the island.
+This order remained in force until July 15, 1987, when Chiang Ching-kuo announced its lifting—38 years in total, one of the longest continuous periods of martial law in the world at that time.[^14]
 
-The 228 Memorial Foundation's 2006 "Research Report on the Attribution of Responsibility" explicitly stated:
+Under martial law, the people of Taiwan lost basic freedoms of assembly, association, and speech. The _Temporary Provisions Effective During the Period of National Mobilization for Suppression of the Communist Rebellion_ hollowed out the Constitution, granting the president near-unlimited emergency powers. The _Betrayers Punishment Act_ stipulated that anyone "intending to subvert the state system, usurp state territory, or overthrow the government by illegal means" could receive the death penalty. The definition of "rebellion" often required nothing more than a secret police informant's report.
 
-"We find that Chiang Kai-shek, as Chairman of the National Government, bears the greatest responsibility for Taiwan's 228 Incident." (from the _Research Report on the Attribution of Responsibility for the 228 Incident_, 228 Memorial Foundation, 2006)[^1]
-
-The report concluded that Chiang had ignored warnings from Control Yuan commissioners before the incident, sheltered Chen Yi afterward, and — while receiving petitions from Taiwanese civilians — chose to heed only the one-sided accounts of secret police agencies, swiftly deciding to send troops, which deepened the tragedy.
-
-Former Kuomintang chairman Ma Ying-jeou held a different position, having publicly stated that Chiang Kai-shek's "merits outweigh his faults" and that he should not be judged on partial accounts.
-
-The death toll remains impossible to establish precisely. Estimates from various sources range from several thousand to twenty or thirty thousand. The very ambiguity of that figure is itself part of the historical wound.[^1]
+> **⚠️ Contested Perspective**
+> The necessity of martial law remains subject to opposing interpretations to this day: supporters argue that the 1950s faced a genuine threat of Communist infiltration, and the outbreak of the Korean War confirmed the perilous situation. Critics contend the threat was deliberately exaggerated, that martial law became a tool for suppressing dissent, and that preserving the regime took precedence over the genuine defense of Taiwan.
 
 ---
 
-## [Taiwan's White Terror](/en/history/taiwan-white-terror/): The Ultimate Judge
+## [228 Incident](/en/history/228-incident/): The Most Unavoidable Question
+
+On February 28, 1947, a tobacco confiscation dispute in Taipei ignited an island-wide armed uprising. Mainlanders' (benshengren) grievances against the postwar administration found an outlet that day.
+
+After the incident erupted, Chen Yi stalled and negotiated on one hand, while secretly requesting Chiang Kai-shek to send troops on the other. Beginning March 8, troops landed on Taiwan and launched large-scale suppression, arresting and executing local elites across the island.
+
+The 228 Incident Memorial Foundation's 2006 _Report on Responsibility Attribution_ stated unequivocally:
+
+"We believe that National Government Chairman Chiang Kai-shek bears the greatest responsibility for Taiwan's 228 Incident." (From _Report on Responsibility Attribution for the 228 Incident_, 228 Incident Memorial Foundation, 2006)[^1]
+
+The report determined that Chiang ignored warnings from Control Yuan members beforehand, protected Chen Yi afterward, and upon receiving petitions from Taiwanese civilians, chose to heed only the one-sided accounts of intelligence agencies, deciding to dispatch troops swiftly—deepening the tragedy's severity.
+
+Former KMT Chairman Ma Ying-jeou holds a different view, having publicly stated that Chiang Kai-shek's "merits outweigh his faults" and that he should not be judged by one-sided accounts.
+
+The death toll remains impossible to tally precisely. Estimates range from several thousand to twenty or thirty thousand. The ambiguity of this number is itself part of the historical wound.[^1]
+
+---
+
+## [Taiwan White Terror](/en/history/taiwan-white-terror/): An Ultimate Arbiter
 
 After the 228 Incident, the terror did not end.
 
-In the first five years of the 1950s, between 4,000 and 5,000 people were executed in Taiwan, with more than 8,000 others sentenced to terms ranging from ten years to life imprisonment. Victims ranged in age from 17 to 84; native Taiwanese (benshengren) accounted for roughly 60%, mainlanders (waishengren) for roughly 40% — a disproportionately high share given that mainlanders constituted only about 15% of the total population at the time. (Source: Wikipedia article on Taiwan's White Terror period, citing statistics from the Foundation for Compensation of Improper Verdicts during the Martial Law Period)[^2]
+In the first five years of the 1950s, 4,000 to 5,000 people were executed in Taiwan, and more than 8,000 were sentenced to ten years to life imprisonment. Victims ranged in age from 17 to 84; benshengren accounted for approximately 60%, waishengren approximately 40%—but waishengren suffered a higher proportional toll, as they constituted only 15% of the total population at the time. (Source: Wikipedia entry "White Terror (Taiwan)," citing statistics from the "Foundation for the Compensation of Improper Verdicts in Sedition and Spy Cases During the Martial Law Period")[^2]
 
-Research by the "Thinking Taiwan" forum has characterized Chiang Kai-shek's role in political trials as that of the "ultimate judge"[^15] — secret police agencies would submit cases upward, and the final determination of life or death often rested with him. He used the 1948 Temporary Provisions Effective During the Period of Communist Rebellion to freeze the constitution, then wielded the Martial Law, the Statute for the Punishment of Rebellion, and the Statute for Suppression of Communist Bandits During the Period of Communist Rebellion as weapons, constructing a framework of terror conducted under the banner of "anti-communism."
+Research by the "Think Taiwan" forum indicates that Chiang Kai-shek played the role of "ultimate arbiter" in political trials[^15]—intelligence agencies would submit cases upward, and he would often make the final life-or-death determination. Using the 1948 _Temporary Provisions Effective During the Period of National Mobilization for Suppression of the Communist Rebellion_ to freeze the Constitution, and wielding the _Martial Law_, _Betrayers Punishment Act_, and _Regulations for the Investigation and Suppression of Bandits and Spies During the Period of National Mobilization_ as weapons, he constructed a terror regime architecture in the name of "anti-communism."
 
-The last two lifetime political prisoners from the 1950s, Lin Shuyang and Li Jinmu, were not released until 1984, after serving more than 34 years and 6 months.[^11]
+The last two political prisoners serving life sentences from the 1950s, Lin Shu-yang and Li Chin-mu, were not released until 1984, after serving more than 34 years and six months.[^11]
 
 ---
 
-## Land Reform: Authoritarianism Can Get Things Right
+## Land Reform: Authoritarianism Can Also Do the Right Thing
 
-While White Terror raged through the political sphere, a dramatically different revolution was taking place in the countryside.
+While White Terror raged in the political sphere, a revolution of an entirely different nature unfolded in the countryside.
 
-Between 1949 and 1953, the Nationalist government implemented three-stage land reform in Taiwan:
+From 1949 to 1953, the Nationalist Government implemented three phases of land reform in Taiwan:
 
-1. **1949: 37.5% Rent Reduction** — Tenant farm rents were reduced from an earlier ceiling of 50% to 37.5% of the harvest
-2. **1951: Sale of Public Lands** — Public lands confiscated during the Japanese colonial period were sold to farmers on installment payments
-3. **1953: Land to the Tiller** — Excess private agricultural land was compulsorily purchased and resold to tenant farmers after compensating landlords
+1. **1949: 37.5% Rent Reduction** — Tenant farmers' rent capped at 37.5%, down from the previous 50% ceiling
+2. **1951: Public Land Release** — Public lands confiscated during the Japanese era sold to farmers on installment plans
+3. **1953: Land to the Tiller** — Compulsory purchase of private landholdings exceeding the ceiling, with compensation to landlords and resale to tenant farmers
 
-This program transformed Taiwan from a tenant-farmer society to an owner-cultivator society, dramatically boosting agricultural productivity and laying a stable social foundation for industrialization.
+This reform transformed Taiwan from a tenant-farmer society into an owner-farmer society, dramatically raising agricultural productivity and laying a stable social foundation for industrialization.
 
-> **💡 Did you know**
-> The Nationalist government's failure to push through land reform on the mainland was one of the key reasons it lost rural support and was ultimately defeated by the Communists. In Taiwan, the same government on a different island accomplished what it could not do on the mainland. This is history's irony, and also the structural factor that enabled Taiwan's reform to succeed: as an "outside regime," the Nationalist government had no political obligations to Taiwan's landlords.
+> **💡 Did You Know**
+> The Nationalist Government's failure to carry out land reform on the mainland was one of the key reasons it lost rural support and was ultimately defeated by the Communists. In Taiwan, the same government, on a different island, accomplished what it could not do on the mainland. This is history's irony, and also a structural factor enabling Taiwan's reform success: the Nationalist Government was an "outside regime" with no political baggage vis-à-vis Taiwanese landlords.
 
 ---
 
 ## Nine-Year Compulsory Education and Educational Development
 
-In 1963, while on an inspection tour of Kinmen, Chiang Kai-shek instructed that nine-year compulsory education be piloted there first. On June 27, 1967, at a Sun Yat-sen Memorial Monthly Meeting, he announced:
+In 1963, while inspecting Kinmen, Chiang Kai-shek instructed a trial run of nine-year compulsory national education. On June 27, 1967, at the Founding Father Memorial Month meeting, he announced:
 
-"Following the successful promotion of the Land to the Tiller policy, we must accelerate the implementation of nine-year compulsory education. Given the overall results of the current stage of social and economic development, using these achievements to resolve the nine-year compulsory education problem is certain to succeed." (from the Ministry of Education, Republic of China, historical website)[^8]
+"Following the successful implementation of the Land-to-the-Tiller policy, we must accelerate the promotion of nine-year compulsory education. Given the achievements of our society and economy at this stage, solving the nine-year compulsory education problem will surely be achieved with optimism." (Source: Ministry of Education Departmental History website)[^8]
 
-In September 1968, nine-year national compulsory education was formally implemented, incorporating the three years of junior high school (junior secondary) into free compulsory education.[^7]
+In September 1968, nine-year compulsory national education was formally implemented, incorporating three years of junior high school into free compulsory education.[^7]
 
-This policy was a genuine milestone in Taiwan's educational history. In the early 1950s, Taiwan's literacy rate rose sharply, and by the 1980s, the quality of Taiwan's human capital had become one of the core competitive advantages attracting foreign investment and driving export-oriented industrialization.
-
----
-
-## The Ten Major Construction Projects: A Son Completing His Father's Game
-
-By 1973, Chiang Kai-shek was elderly and seriously ill, with day-to-day governance gradually transferred to Premier Chiang Ching-kuo. Chiang Ching-kuo announced the launch of the "Ten Major Construction Projects" (1975–1980), encompassing a national highway system, Chiang Kai-shek International Airport (now Taoyuan Airport), the North-Link Railway, Taichung Harbor, Su'ao Harbor, electrification of the railway network, and China Steel, China Shipbuilding, the petrochemical industry, and nuclear power plants.
-
-These projects are typically counted as part of "the legacy of the Chiang Kai-shek era" — but strictly speaking, the Ten Major Construction Projects were Chiang Ching-kuo's decisions, completed after Chiang Kai-shek's death in 1975.
-
-This conflation itself illustrates the complexity of the two Chiangs' political legacies: the father built the political and institutional skeleton, the son drove economic modernization, and the achievements cannot be cleanly separated.
+This policy was a genuine milestone in Taiwan's educational history. In the early 1950s, Taiwan's literacy rate rose sharply; by the 1980s, the quality of Taiwan's human capital had become one of the core competitive advantages attracting foreign investment and driving export-oriented industry.
 
 ---
 
-## Counterattacking the Mainland: A Dream Never Abandoned
+## Ten Major Construction Projects: The Son Completes the Father's Game
 
-Everything about Chiang Kai-shek's rule in Taiwan was built on one premise: "counterattacking the mainland."
+In 1973, Chiang Kai-shek was elderly and ailing; actual governance was handled by Premier Chiang Ching-kuo. Chiang Ching-kuo announced the launch of the "Ten Major Construction Projects" (1975–1980), covering freeways, Chiang Kai-shek International Airport (now Taoyuan Airport), the North-link Line, Taichung Port, Su'ao Port, railway electrification, as well as China Steel, CSBC Corporation, petrochemical industry, and nuclear power plants.
 
-The necessity of martial law, the enormous military budget, the tight political controls — the official rationale was always: "We are preparing for war; we may counterattack at any moment."
+These projects are usually grouped together as "the legacy of the Chiang Kai-shek era"—but strictly speaking, the Ten Major Construction Projects were Chiang Ching-kuo's decisions, completed only after Chiang Kai-shek's death (1975).
 
-But this premise was never fulfilled.
-
-When the Korean War broke out in 1950, the U.S. Seventh Fleet defended the Taiwan Strait, keeping Taiwan temporarily safe, but also meaning Chiang's forces had no opportunity to counterattack. In the 1958 Second Taiwan Strait Crisis, Kinmen held out under bombardment, but the counterattack never came. In 1971, the Republic of China was forced out of the United Nations, losing completely its status as international "representative of China."
-
-That year's shock was an enormous blow to the 84-year-old Chiang Kai-shek. His diary records that he felt deeply humiliated. But he did not change his position: counterattack the mainland, one China, absolutely no acceptance of "two Chinas."
-
-The slogan "counterattack the mainland" was taught in Taiwan for decades. Later, it became a slogan that even the people saying it knew would never come to pass.
+This conflation itself illustrates the complexity of the two Chiangs' political legacy: the father built the political and institutional skeleton; the son drove economic modernization; their achievements are difficult to cleanly separate.
 
 ---
 
-## Later Years and Succession: Chiang Ching-kuo's Shadow
+## Retake the Mainland: A Dream Never Abandoned
 
-In 1972, Chiang Ching-kuo became premier. By then Chiang Kai-shek was gravely ill, with day-to-day governance gradually transferred to his son.
+Everything Chiang Kai-shek did in Taiwan rested on a single premise: "Retake the Mainland."
 
-On April 5, 1975, Chiang Kai-shek died in Taipei at the age of 87. A one-month national mourning period was declared across Taiwan. Schools suspended classes, entertainment venues closed, and funeral music played on radio broadcasts for thirty straight days.
+The necessity of martial law, the massive military budget, the tight political control—the official justification for all of it was: "We are preparing for war; a counteroffensive could come at any time."
 
-His remains were placed at Cihu in Dasi, awaiting "the day of counterattacking the mainland and returning home for burial" — a wait that continues to this day.
+But this premise was never realized.
 
-> **📝 Curator's note**
-> Before Chiang Kai-shek's death, Chiang Ching-kuo had already assumed real political power. Historians generally agree that the gradual liberalization that began in Taiwan in the late 1970s was a policy choice by Chiang Ching-kuo, not a continuation of Chiang Kai-shek's course. But father and son were essentially alike in political thought: both supported one-party authoritarianism, both saw democracy as a tool rather than a goal — the difference was only that Chiang Ching-kuo took the step of lifting martial law at the end of his life.
+The 1950 Korean War brought the U.S. Seventh Fleet to the Taiwan Strait, temporarily securing Taiwan—but also meaning the Nationalist army had no opportunity to counterattack. The 1958 Second Taiwan Strait Crisis (August 23 Artillery Battle) saw Kinmen hold out under bombardment, but no counteroffensive materialized. In 1971, the Republic of China was forced to withdraw from the United Nations, losing its international status as the "representative of China" entirely.
 
----
+This blow was immense for the 84-year-old Chiang Kai-shek. His diary records a deep sense of humiliation. But he did not change his stance: retake the mainland, one China, absolutely no "two Chinas."
 
-## The Reversal of Historical Judgment After Death
-
-After Chiang Kai-shek's death in 1975, the KMT party-state machinery launched a massive idol-construction campaign: regulations were issued requiring schools, military barracks, and public spaces to erect statues; students bowed to statues daily; textbooks praised him as the "savior of the nation" and "beacon of freedom."
-
-Before martial law was lifted, Taiwan had approximately 4,500 Chiang Kai-shek statues.[^10] By Taiwan's land area, that averages 3 per square mile — a density higher than that of Bismarck statues in Nazi Germany at their peak (approximately 500), comparable to the Soviet cult of Lenin. (Source: _Commonwealth_ independent commentary, citing scholar Sergiusz Michalski's research)[^10]
-
-After the lifting of martial law, particularly following the deepening of democratization in the 1990s, assessments began to reverse. A nativist historical consciousness emerged in Taiwan; the wounds of the 228 Incident were confronted; victims of the White Terror were gradually rehabilitated. The person once cast as a savior was, in the eyes of another portion of Taiwanese, a perpetrator.
-
-National Taiwan University political science professor Ming Chu-cheng (representative of the supportive position): "Looking back on Chiang's life, what is most praised by posterity is his resolute spirit in resisting communism... The 'Taiwan Miracle' admired internationally over these fifty years could hardly have been achieved without the foundation he laid." (from the Wikipedia article on assessments of Chiang Kai-shek, citing Ming Chu-cheng)[^4]
-
-Taiwan historian Lee Hsiao-feng (representative of the critical position): After Chiang accepted Taiwan, he "paid no heed to civilian voices, only listening to the one-sided accounts of secret police," made the swift decision to send troops during the 228 Incident, and allowed the perpetrators to escape unscathed, "actions which deepened the event's devastation." (from Professor Lee Hsiao-feng's personal website, "Chiang Kai-shek and the 228 Incident")[^3]
+The slogan "Retake the Mainland" was taught in Taiwan for decades. Later, it became a slogan that even those chanting it knew would never happen.
 
 ---
 
-## The Ongoing Controversy Over Authoritarian Symbols
+## Final Years and Succession: Chiang Ching-kuo's Shadow
 
-In 2006, the Chen Shui-bian administration began promoting "de-Chiangification": requiring the military to remove statues from barracks, and briefly renaming "Chiang Kai-shek Memorial Hall" to "Taiwan Democracy Memorial Park" — after the plaque was removed, even the question of whether the surrounding walls should remain became a political flashpoint.[^10]
+In 1972, Chiang Ching-kuo became Premier. By then Chiang Kai-shek was seriously ill, and daily affairs gradually transferred to his son.
 
-In 2017, the Act on Promoting Transitional Justice was passed; in 2018 the Transitional Justice Commission (促轉會) was established, formally including "removal of authoritarian symbols" in its statutory mandate, making the fate of Chiang Kai-shek statues across Taiwan an ongoing controversy.[^9]
+On April 5, 1975, Chiang Kai-shek died in Taipei at age 87. The island declared a month of national mourning. Schools suspended classes; entertainment venues closed; dirges played on the radio for thirty full days.
 
-The Chiang Kai-shek Memorial Hall's official website now honestly addresses "From Authoritarianism to De-authoritarianization" as a theme, acknowledging: "Under the authoritarian system, the authorities tightly controlled thought, suppressed criticism, and shaped a cult of personality through the education and cultural systems."[^6]
+His body was placed at Cihu in Daxi, awaiting the day of "counteroffensive and return for burial in his hometown"—a wait that continues to this day.
 
-But the memorial hall itself remains in place. Remove it? Rebuild it? Rename it? Every few years the debate resurfaces, each time reflecting the deep fault lines in Taiwanese society over the interpretation of history.
-
-In 2006, Chiang Kai-shek's diaries (1917–2001) were brought to Stanford University's Hoover Institution and opened for scholarly access.[^12] These diaries allowed historians to glimpse his inner state during major decisions — including the humiliation he felt at Taiwan's 1971 expulsion from the United Nations, and his complex feelings about the Taiwanese people. Some content was removed by Chiang family descendants; portions remain classified until 2035.
-
-> **⚠️ Contested viewpoint**
-> The statue controversy reflects a deeper question: what should be done with the material remnants of authoritarian rule — removed, preserved, or reinterpreted? Some argue that preserving authoritarian relics provides a vehicle for historical memory, and eliminating them does not necessarily equate to transitional justice. Others contend that continuing to glorify a perpetrator in public space is a second injury to survivors.
+> **📝 Curator's Note**
+> Before Chiang Kai-shek's death, Chiang Ching-kuo had already grasped actual political power. Historians generally agree that the gradual liberalization beginning in the late 1970s was Chiang Ching-kuo's policy choice, not Chiang Kai-shek's line. But father and son were essentially similar in political thought: both supported one-party authoritarianism, both viewed democracy as a tool rather than a goal—the difference lay only in Chiang Ching-kuo taking the step of lifting martial law at the end of his life.
 
 ---
 
-## Can One Person Be Both Builder and Perpetrator?
+## Posthumous Reversal of Evaluation
+
+After Chiang Kai-shek's death in 1975, the KMT party-state apparatus launched a massive idol-construction campaign: issuing the _Guidelines for Erecting Bronze Statues of President Chiang_, requiring schools, military bases, and public venues to install statues; students saluted the statues daily; textbooks extolled him as "savior of the nation" and "beacon of freedom."
+
+Before the lifting of martial law, Taiwan had approximately 4,500 Chiang Kai-shek bronze statues.[^10] By Taiwan's land area, that averaged three statues per square mile—a density higher than Bismarck statues in Nazi Germany at its peak (approximately 500), comparable to the Lenin cult in the Soviet Union. (Source: _Tianxia Independent Review_, citing research by scholar Sergiusz Michalski)[^10]
+
+After martial law ended, especially as democratization deepened in the 1990s, evaluations began to reverse. A Taiwan-centric historical perspective emerged; the wounds of the 228 Incident were confronted; White Terror victims were rehabilitated one by one. The man once molded as a savior became, in the eyes of another group of Taiwanese, a perpetrator.
+
+Professor Ming Chu-cheng of NTU Department of Political Science (representative supportive argument): "Looking back on Chiang's life, what posterity praises most is his unyielding spirit in resisting communism... The 'Taiwan Miracle' acclaimed internationally these 50 years would have been difficult to achieve without the foundation he laid." (From Wikipedia "Evaluation of Chiang Kai-shek," citing Ming Chu-cheng)[^4]
+
+Taiwan historian Lee Hsiao-feng (representative critical argument): After taking over Taiwan, Chiang Kai-shek "did not listen to the people's voices, only to the one-sided words of secret police," making the decision to swiftly dispatch troops during the 228 Incident, and allowing perpetrators to go unpunished—"all these actions deepened the tragedy's devastation." (From Professor Lee Hsiao-feng's personal website article "Chiang Kai-shek and the 228 Incident")[^3]
+
+---
+
+## Ongoing Controversy Over Authoritarian Symbols
+
+In 2006, the Chen Shui-bian administration began promoting "de-Chiang-ization": ordering the military to remove statues from bases, and briefly renaming "Chiang Kai-shek Memorial Hall" to "Taiwan Democracy Memorial Park." After the plaque was removed, even the fate of the surrounding walls became a political flashpoint.[^10]
+
+In 2017, the _Act on Promoting Transitional Justice_ passed; in 2018 the Transitional Justice Commission was established, formally listing "removal of authoritarian symbols" as a statutory power. The fate of Chiang Kai-shek statues across the country became a continuing controversy.[^9]
+
+The Chiang Kai-shek Memorial Hall's official website now adopts the theme "From Authoritarianism to De-authoritarianization," frankly acknowledging: "Under the authoritarian system, the authorities tightly controlled thought, suppressed critical opinions, and shaped a strongman cult through the education and cultural systems."[^6]
+
+But the Memorial Hall itself remains in place. Remove? Rebuild? Rename? Every few years the debate reignites, each time reflecting the deep fissures in Taiwanese society over historical interpretation.
+
+In 2006, Chiang Kai-shek's diaries (1917–2001) were transferred to the Hoover Institution at Stanford University and opened to scholars.[^12] These diaries allow historians to glimpse his inner state during major decisions—including his sense of humiliation at the 1971 UN withdrawal, and his complex views of the Taiwanese people. Some content was redacted by Chiang family descendants and will be declassified in 2035.
+
+> **⚠️ Contested Perspective**
+> The statue controversy reflects a deeper question: Should the material remnants of authoritarian rule be removed, preserved, or reinterpreted? Some argue that preserving authoritarian sites themselves provides a vessel for historical memory, and that erasing them does not equal transitional justice. Others argue that continuing to extol a perpetrator in public space constitutes a second injury to victims.
+
+---
+
+## Can One Person Be Both Builder and Persecutor?
 
 There is no quick answer to this question.
 
-Historical figures embodying both achievements and atrocities are not unusual: Nazi Germany's Autobahn network still exists, Stalin drove Soviet industrialization while also driving the Gulag, Mao Zedong was responsible for both "prosperity" and famine.
+Historical figures embodying both merit and fault are not uncommon: Nazi Germany's autobahn network still exists; Stalin oversaw Soviet industrialization and the Gulag; Mao Zedong presided over both "prosperity" and "famine."
 
-But Taiwan's difficulty lies in the fact that this debate has not yet concluded — not because sufficient historical distance doesn't exist, but because the descendants of victims are still alive, as are the beneficiaries of the perpetrator system, and both sides have genuine emotions and losses.
+But Taiwan's difficulty lies in the fact that this debate has not ended—not because historical distance is insufficient, but because the victims' descendants are still alive, and the beneficiaries of the perpetrator system are still alive, and both sides have real emotions and losses.
 
-Chiang Kai-shek promoted land reform, giving hundreds of thousands of farmers their own land; he also sent troops to suppress the 228 Incident, killing thousands of people. He promoted nine-year compulsory education, dramatically raising Taiwan's literacy rate; he also used martial law to blockade Taiwanese people's political thought for 38 years. He kept Taiwan from being ruled by the Communists; he also kept Taiwanese people living in fear and silence for decades.
+Chiang Kai-shek pushed land reform, giving hundreds of thousands of farmers land; he also dispatched troops to suppress the 228 Incident, causing thousands of deaths. He advanced nine-year compulsory education, dramatically raising Taiwan's literacy rate; he also used martial law to seal off Taiwanese political thought for 38 years. He held Taiwan against Communist rule; he also made Taiwanese live in fear and silence for decades.
 
-All of these facts were carried out by the same person.
+All these facts were done by the same person.
 
-| Achievements (supportive argument)                                          | Faults (critical argument)                                                                        |
-| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Land reform (37.5% rent reduction, Land to the Tiller)                      | Suppression of 228 Incident, thousands killed                                                     |
-| Nine-year compulsory education (1968)                                       | White Terror: 4,000–5,000 executed in the 1950s                                                   |
-| Contributed to laying Taiwan's economic foundations                         | 38 years of martial law, suppression of speech, assembly, association                             |
-| Kept Taiwan from Communist rule                                             | Mobilization for Suppression of Rebellion suspended constitution, long-term personal dictatorship |
-| Brought cultural assets (National Palace Museum artifacts, academic talent) | Cult of personality: 4,500 statues, party-state education                                         |
+| Achievements (Supportive Arguments)                                         | Faults (Critical Arguments)                                                       |
+| --------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| Land reform (37.5% rent reduction, Land to the Tiller)                      | Dispatched troops to suppress 228 Incident, thousands killed                      |
+| Promoted nine-year compulsory education (1968)                              | White Terror: 4,000–5,000 executed in 1950s                                       |
+| Helped lay foundation for Taiwan's economic takeoff                         | 38 years of martial law, suppressing speech, assembly, association                |
+| Defended Taiwan, resisted Communist rule                                    | _Temporary Provisions_ hollowed out Constitution, long-term personal dictatorship |
+| Brought cultural assets (National Palace Museum artifacts, academic talent) | Personality cult: 4,500 statues, party-state education                            |
 
 ---
 
 ## Curator's Note
 
-What this article attempts to do is place two Taiwans in the same frame: the farmer who received land through land reform, and the father who lost a son to a single informant's report — both are Taiwanese people from the same period of history.
+What this article attempts is to place two Taiwans in the same frame: the farmer who gained land through land reform, and the father who lost his son to a single informant's letter—both are Taiwanese under the same history.
 
-Chiang Kai-shek's historical standing will not have a final answer before Taiwan's political landscape is fully reconstituted. This is not a failure of historians, but the normal state of a democratic society — the right to interpret history is part of political competition.
+Chiang Kai-shek's historical positioning will not have a final answer until Taiwan's political ecology has fully restructured. This is not historians' dereliction; it is the normal state of a democratic society—the right to interpret history is part of political competition.
 
-His bronze statues are being removed. But the roads he left, the schools he left, the wounds he left — all remain.
+His statues are being removed. But the roads he left, the schools he left, the wounds he left—they are all still here.
 
 ---
 
-**Further reading:** [228 Incident](/en/history/228-incident/) · [Taiwan's White Terror](/en/history/taiwan-white-terror/) · [Martial Law Era](/en/history/martial-law-era/) · [Taiwan's Democratization](/en/history/taiwan-democratization/) · Taiwan's Transitional Justice (台灣轉型正義) · [Kaohsiung Incident (Formosa Incident)](/en/history/kaohsiung-incident-formosa-incident/) · [Lee Teng-hui](/en/people/lee-teng-hui/)
+**Further Reading:** [228 Incident](/en/history/228-incident/) · [Taiwan White Terror](/en/history/taiwan-white-terror/) · [Martial Law Era](/en/history/martial-law-era/) · [Taiwan Democratization](/en/history/taiwan-democratization/) · [Taiwan Transitional Justice](/en/history/taiwan-transitional-justice/) · [Kaohsiung Incident / Formosa Incident](/en/history/kaohsiung-incident-formosa-incident/) · [Lee Teng-hui](/en/people/lee-teng-hui/)
 
 ---
 
 ## References
 
-[^1]: [Research Report on the Attribution of Responsibility for the 228 Incident](https://www.228.org.tw/228_overview.php?sn=77) (228 Memorial Foundation, 2006)
+[^1]: [Report on Responsibility Attribution for the 228 Incident](https://www.228.org.tw/228_overview.php?sn=77) — (228 Incident Memorial Foundation, 2006)
 
-[^2]: [Taiwan's White Terror Period](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%99%BD%E8%89%B2%E6%81%90%E6%80%96%E6%99%82%E6%9C%9F) (Wikipedia, citing statistics from the Foundation for Compensation of Improper Verdicts during the Martial Law Period)
+[^2]: [White Terror (Taiwan)](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%99%BD%E8%89%B2%E6%81%90%E6%80%96%E6%99%82%E6%9C%9F) — (Wikipedia, citing statistics from the "Foundation for the Compensation of Improper Verdicts in Sedition and Spy Cases During the Martial Law Period")
 
-[^3]: [Chiang Kai-shek and the 228 Incident](https://www.jimlee.org.tw/article_detail.php?SN=8737&currentPage=7&AtricleCategory=1) (Professor Lee Hsiao-feng)
+[^3]: [Chiang Kai-shek and the 228 Incident](https://www.jimlee.org.tw/article_detail.php?SN=8737&currentPage=7&AtricleCategory=1) — (Professor Lee Hsiao-feng)
 
-[^4]: [Assessments of Chiang Kai-shek](https://zh.wikipedia.org/zh-tw/%E5%B0%8D%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%9A%84%E8%A9%95%E5%83%B9) (Wikipedia, citing scholars including Ming Chu-cheng)
+[^4]: [Evaluation of Chiang Kai-shek](https://zh.wikipedia.org/zh-tw/%E5%B0%8D%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%9A%84%E8%A9%95%E5%83%B9) — (Wikipedia, citing Ming Chu-cheng and other scholars)
 
-[^5]: [Relocation of the Republic of China Government to Taiwan](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%94%BF%E5%BA%9C%E9%81%B7%E5%8F%B0) (Wikipedia)
+[^5]: [Retreat of the Republic of China Government to Taiwan](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%94%BF%E5%BA%9C%E9%81%B7%E5%8F%B0) — (Wikipedia)
 
-[^6]: [National Chiang Kai-shek Memorial Hall — From Authoritarianism to De-authoritarianization](https://www.cksmh.gov.tw/cp.aspx?n=6001) (Chiang Kai-shek Memorial Hall official)
+[^6]: [National Chiang Kai-shek Memorial Hall—From Authoritarianism to De-authoritarianization](https://www.cksmh.gov.tw/cp.aspx?n=6001) — (Chiang Kai-shek Memorial Hall Official)
 
-[^7]: [Taiwan's Nine-Year National Compulsory Education](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E4%B9%9F%E5%B9%B4%E5%9C%8B%E6%B0%91%E7%BE%A9%E5%8B%99%E6%95%99%E8%82%B2) (Wikipedia)
+[^7]: [Taiwan's Nine-Year Compulsory Education](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E4%B9%9F%E5%B9%B4%E5%9C%8B%E6%B0%91%E7%BE%A9%E5%8B%99%E6%95%99%E8%82%B2) — (Wikipedia)
 
-[^8]: [Implementation of Nine-Year National Compulsory Education](https://history.moe.gov.tw/Policy/Detail/0697417e-275b-44f3-98ec-3d906f6c7747) (Ministry of Education, Republic of China, historical website)
+[^8]: [Implementation of Nine-Year Compulsory Education](https://history.moe.gov.tw/Policy/Detail/0697417e-275b-44f3-98ec-3d906f6c7747) — (Ministry of Education Departmental History Website)
 
-[^9]: [Walking Through Two Different Coexisting Tours: The Transformation Impact on Chiang Kai-shek Memorial Hall Volunteers](https://www.twreporter.org/a/228-2022-chiang-kai-shek-memorial-hall) (The Reporter)
+[^9]: [Entering Two Divergent Yet Coexisting Tours: The Transitional Impact on Chiang Kai-shek Memorial Hall Volunteers](https://www.twreporter.org/a/228-2022-chiang-kai-shek-memorial-hall) — (The Reporter) (see original link for supplementary data)
 
-[^10]: [De-Chiangification](https://zh.wikipedia.org/zh-tw/%E5%8E%BB%E8%94%A3%E5%8C%96) (Wikipedia, including statue density data citing Sergiusz Michalski's research)
+[^10]: [De-Chiang-ization](https://zh.wikipedia.org/zh-tw/%E5%8E%BB%E8%94%A3%E5%8C%96) — (Wikipedia, including statue density data citing Sergiusz Michalski research)
 
-[^11]: [Introduction to the White Terror](https://taiwantrc.org/taiwan-history/white-terror-history/) (Taiwan Alliance for Truth and Reconciliation)
+[^11]: [Introduction to White Terror](https://taiwantrc.org/taiwan-history/white-terror-history/) — (Taiwan Association for Truth and Reconciliation)
 
-[^12]: [Chiang Kai-shek's Diaries](https://zh.wikipedia.org/zh-hant/%E8%94%A3%E4%B8%AD%E6%AD%A3%E6%97%A5%E8%A8%98) (Wikipedia, Stanford University Hoover Institution)
+[^12]: [Chiang Kai-shek Diaries](https://zh.wikipedia.org/zh-hant/%E8%94%A3%E4%B8%AD%E6%AD%A3%E6%97%A5%E8%A8%98) — (Wikipedia, Hoover Institution at Stanford University)
 
-[^13]: [Chiang Kai-shek](https://en.wikipedia.org/wiki/Chiang_Kai-shek) (English Wikipedia)
+[^13]: [Chiang Kai-shek](https://en.wikipedia.org/wiki/Chiang_Kai-shek) — (English Wikipedia)
 
-[^14]: [How Taiwan's Authoritarian Past Shapes Its Security Politics Today](https://thediplomat.com/2024/11/how-taiwans-authoritarian-past-shapes-its-security-politics-today/) (The Diplomat, 2024)
+[^14]: [How Taiwan's Authoritarian Past Shapes Its Security Politics Today](https://thediplomat.com/2024/11/how-taiwans-authoritarian-past-shapes-its-security-politics-today/) — (The Diplomat, 2024)
 
-[^15]: Source pending (original link from "Thinking Taiwan" forum)
+[^15]: Source pending ("Think Taiwan" forum original link)

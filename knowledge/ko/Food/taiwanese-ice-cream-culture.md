@@ -1,9 +1,9 @@
 ---
 title: '대만의 빙과 문화'
-description: '대만 사람들의 빙과에 대한 사랑은 세계적으로도 보기 드물어, 겨울에도 손님들로 북적입니다. 이 문화는 일제강점기 제빙 기술의 도입으로 거슬러 올라가며, 전후 쉐이브드 아이스(剉冰)의 보급과 눈꽃빙수(雪花冰)의 등장, 타이중의 천시(陳溪)가 일본식 사과빙수를 참고해 개발한 미두빙(蜜豆冰), 해외까지 이름을 떨친 위진 망고 빙수, 그리고 제빙 및 냉장 어업의 발전까지 구체적인 시간적 흐름을 따라 진화해 온 역사를 가지고 있습니다.'
+description: '기온이 10도밖에 되지 않는 겨울에도 대만의 빙수 가게는 여전히 손님들로 북적입니다. 일제강점기 시절 제빙 기술이 일본인을 통해 전해졌으며, 가장 초기의 빙수는 청빙(清冰)이었습니다. 1938년 천시(陳溪)가 타이중 기차역 인근에서 수레를 끌며 팥빙수를 팔았고, 1946년 천더왕(陳德旺)이 수레로 빙수를 팔기 시작한 것이 훗날 이중펑런빙(一中豐仁冰)이 되었습니다. 1980년대에는 얼음 블록을 갈아 만드는 설화빙(雪花冰)이 등장하여 눈꽃처럼 부드러운 식감을 선보였고, 1997년 용캉제(永康街)의 빙수 전문점이 신선한 망고 빙수를 시그니처 메뉴로 만들었으며, 2012년 재출발 이후에는 중국, 일본, 미국까지 진출했습니다. 형태는 변해도 빙수를 향한 집념은 변하지 않습니다.'
 date: 2026-03-19
 category: 'Food'
-tags: ['빙과', '망고 빙수', '눈꽃빙수', '쉐이브드 아이스', 'ICE MONSTER']
+tags: ['빙과', '망고 빙수', '설화빙', '빙수', 'ICE MONSTER']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_mangguobing.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣冰品文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:27df03c894312c34'
 sourceBodyHash: 'sha256:4ecce4b2cd02de2a'
-translatedAt: '2026-10-15T20:36:28.855726+00:00'
+translatedAt: '2026-12-09T05:41:15.052647+00:00'
 ---
 
 # 타이완 빙과 문화

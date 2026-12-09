@@ -1,11 +1,11 @@
 ---
-title: 'Văn hóa cộng đồng và đơn vị phường, ấp tại Đài Loan'
-description: 'Phường (lý) là tế bào nhỏ nhất trong xã hội dân chủ của Đài Loan: Trưởng phường triệu tập cư dân họp hành, tổ trưởng khu phố đến từng nhà thông báo, và các trường đại học cộng đồng đang giảng dạy ngay tại những lớp học kế bên. Bài viết này bắt đầu từ hệ thống phường, ấp ở cấp cơ sở nhất, đi qua phong trào kiến tạo cộng đồng và các thử nghiệm về đại học cộng đồng, để thấy được sự tham gia của công dân đã chuyển đổi từ tiếp nhận thụ động sang chủ động cải tạo như thế nào, cũng như cách mạng lưới cơ sở này nâng đỡ khả năng phục hồi xã hội của Đài Loan.'
+title: 'Văn hóa cộng đồng và đơn vị hành chính cấp Lý tại Đài Loan'
+description: 'Một khu Lý là nơi sinh sống của từ vài trăm đến vài nghìn cư dân. Trưởng Lý do người dân trực tiếp bầu chọn với nhiệm kỳ bốn năm, có thể tái đắc cử không giới hạn số lần; trong khi đó, Tổ trưởng Tổ dân phố là vị trí không hưởng lương, thường đi từng nhà thăm hỏi những người cao tuổi sống một mình khi bão đến. Kể từ chính sách kiến tạo cộng đồng năm 1994, cư dân được khuyến khích tự đề xuất các dự án, và vào năm 1998, trường đại học cộng đồng đầu tiên tại Đài Loan đã được thành lập tại quận Văn Sơn, thành phố Đài Bắc. Một số chính quyền địa phương còn dành một phần ngân sách để người dân tự đề xuất và bỏ phiếu. Tuy nhiên, tình trạng già hóa dân số, thiếu hụt nguồn lực và sự chính trị hóa đang là những thách thức mà sự phát triển cộng đồng phải đối mặt.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'Hệ thống phường ấp',
+    'Chế độ Lý - Tổ',
     'Kiến tạo cộng đồng',
     'Đại học cộng đồng',
     'Sự tham gia của công dân',
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣社區與里文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:d3e50c45b46c2a95'
 sourceBodyHash: 'sha256:7ec3aa6a3ad15e3e'
-translatedAt: '2026-10-15T22:05:20.679101+00:00'
+translatedAt: '2026-12-09T04:25:56.104327+00:00'
 ---
 
 # Văn hóa thôn xóm Đài Loan

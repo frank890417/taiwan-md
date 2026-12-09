@@ -1,15 +1,16 @@
 ---
-title: 'Taiwanische Popkultur: Von Anime zu eigenen Kreationen'
-description: 'Doraemon, Basketball und Magical Girls waren die gemeinsame Sprache der Jugend in Taiwan in den 80er und 90ern; Fancy Frontier hat seit 1999 über 40 Veranstaltungen mit zehntausenden Besuchern abgehalten; Fan-Magazine und Cosplay haben Kreative wie jene hinter "Reboot" und "Wish" hervorgebracht – die taiwanesische Popkultur ist kein Nachahmung ausländischer Unterhaltung, sondern ein gemeinsames Gedächtnis und Boden der Kreation zweier Generationen.'
+title: 'Taiwanische Anime- und Manga-Kultur'
+description: 'Im Oktober 1979 wurde die mandarin-sprachige Synchronfassung von „Mazinger Z“ auf CTS erstausgestrahlt, womit japanische Animationen zum Hintergrund für das Aufwachsen mehrerer Generationen wurden; „Slam Dunk“ und „Sailor Moon“ gehören zur gemeinsamen Erinnerung nach der Schule. 1999 organisierten eine Gruppe von Enthusiasten das erste Kaidaku Anime Festival an der NTU, das bis heute über 40 Ausgaben umfasst und jeweils mehr als hunderttausend Besucher anzieht. Der Begriff „Otaku“ wandelte sich von einer abwertenden Bezeichnung zu einer neutralen oder sogar positiven kulturellen Identität, während Doujinshi (Fanpublikationen) eine risikoarme Plattform zum Üben boten: Viele Mitglieder der Teams hinter „Detention“ und „Devotion“ haben einen Hintergrund in der Doujin-Szene. So hat die scheinbar nicht-mainstreamige Otaku-Kultur die nächste Generation von Talenten für die Kreativwirtschaft hervorgebracht.'
 date: 2026-03-20
 category: 'Culture'
 tags:
   [
-    'Anime',
+    'Anime und Manga',
     'Otaku-Kultur',
     'Cosplay',
-    'Fanfiction',
-    'Fancy Frontier',
+    'Doujinshi',
+    'Kaidaku Anime Festival',
+    'FF',
     'VTuber',
     'Subkultur',
   ]
@@ -21,10 +22,10 @@ lastHumanReview: true
 difficulty: 'beginner'
 readingTime: 9
 translatedFrom: 'Culture/台灣動漫文化.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:4f2929a499d24ac8'
 sourceBodyHash: 'sha256:87f8032127a53d42'
-translatedAt: '2026-09-17T06:43:49+08:00'
+translatedAt: '2026-12-09T02:12:45.065757+00:00'
 ---
 
 # Taiwanische Popkultur

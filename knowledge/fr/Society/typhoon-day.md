@@ -1,17 +1,17 @@
 ---
-title: 'Les jours de congé dus aux typhons : dont le jour, quel travail ?'
-description: "En 2001, la mort d'une enseignante à Changhua a engendré le système des congés pour typhons à Taïwan. Plus de vingt ans plus tard, 81 % des travailleurs continuent de travailler en cas de tempête, et 37,7 % ne reçoivent pas leur salaire. Chaque été, un avis d'arrêt de travail tranche les lignes de classe de la société taïwanaise : les cols blancs font défiler leur téléphone à la maison, tandis que les ouvriers du commerce de gros, de l'agriculture et de la pêche sortent au travail sous le même typhon."
+title: 'Congé typhon : de qui le congé, de qui le travail'
+description: "Fin juillet 2001, le typhon Toraji frappe. L'enseignante Hsu Pi-lan de l'école primaire Qingshan dans le comté de Changhua tombe dans un égout et meurt en protégeant des élèves, ce qui pousse le gouvernement à établir un système de congé typhon plus clair. La décision de suspendre le travail revient aux maires des comtés et villes. Une étude découvre que chaque jour de congé supplémentaire augmente en moyenne de 2 % le taux de réélection. Mais une enquête de yes123 auprès de 1 330 travailleurs montre que 81 % ont déjà dû travailler normalement par temps de typhon ; dans l'enquête de la banque d'emploi 1111, 37,7 % de ceux qui se sont présentés n'ont reçu aucun salaire. Près de 800 000 travailleurs migrants étrangers ne reçoivent parfois même pas la notification. Ce congé n'a jamais été le congé de tous."
 date: 2026-05-09
 category: 'Society'
 tags:
   [
-    'congé pour typhons',
-    'droits des travailleurs',
-    'prévention des catastrophes',
-    'climat taïwanais',
-    'enjeux sociaux',
-    'migrants étrangers',
-    'typhon',
+    'Congé typhon',
+    'Droits du travail',
+    'Prévention des catastrophes',
+    'Climat de Taïwan',
+    'Questions sociales',
+    'Travailleurs migrants étrangers',
+    'Typhon',
   ]
 subcategory: '社會制度'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/颱風假.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:a1f455d597d80f3d'
 sourceBodyHash: 'sha256:8d3f66b5c4593a14'
-translatedAt: '2026-10-10T16:54:47+08:00'
+translatedAt: '2026-12-09T02:52:39.822660+00:00'
 ---
 
 # Les jours de congé dus aux typhons : dont le jour, quel travail ?

@@ -1,15 +1,15 @@
 ---
-title: 'Turismo y cultura de vida inclusiva para todas las edades en Taiwán: cuando la calidez humana se convierte en accesibilidad'
-description: 'Desde una perspectiva familiar, se observa cómo la sociedad taiwanesa utiliza tanto su calidez humana como sus instalaciones inclusivas para redefinir el significado de "viajar en familia" en el camino hacia una sociedad de superenvejecimiento.'
+title: 'Turismo y cultura de vida inclusiva para todas las edades en Taiwán: cuando el calor humano se convierte en instalaciones accesibles'
+description: 'Para finales de 2025, la población de Taiwán de 65 años o más alcanzó los 4.673.155 personas, representando el 20.06%, entrando en una sociedad superenvejecida; pasó de sociedad envejecida a superenvejecida en menos de ocho años. Las regulaciones sobre discapacidad física y mental se han revisado continuamente desde 1980; el metro cuenta con ascensores accesibles, el sector privado creó autobuses accesibles en 2014, y la Administración de Turismo comenzó a subsidiar viajes grupales accesibles en 2024. Donde el hardware aún no está lo suficientemente perfeccionado, se complementa con el entendimiento social de «según la situación»: al ver a usuarios de silla de ruedas, personas con discapacidad visual o personas mayores que necesitan ayuda, los empleados y extraños tienden la mano proactivamente. Los viajes familiares de tres generaciones hacen que cada miembro sea tanto receptor de cuidados como cuidador.'
 date: 2026-03-23
 category: 'Society'
 tags:
   [
-    'inclusión generacional',
-    'turismo accesible',
-    'sociedad de superenvejecimiento',
-    'cultura familiar',
-    'resiliencia social',
+    'Inclusión para todas las edades',
+    'Turismo accesible',
+    'Sociedad superenvejecida',
+    'Cultura familiar',
+    'Resiliencia social',
   ]
 subcategory: '無障礙與共融'
 author: 'alstontsai0816'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Society/台灣全齡共融旅遊與生活文化.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:0f023e33872fbd7d'
 sourceBodyHash: 'sha256:feac8eaeb6d3ca9d'
-translatedAt: '2026-11-02T15:59:47.205575+00:00'
+translatedAt: '2026-12-09T03:07:04.369821+00:00'
 ---
 
 > **Resumen en 30 segundos:**

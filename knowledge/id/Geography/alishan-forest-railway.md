@@ -1,16 +1,16 @@
 ---
-title: 'Kereta Api Kehutanan Alishan: Sebuah Jalur 71,6 Kilometer yang Dibangun untuk Mengangkut Kayu ke Gunung dan Ditinggalkan sebagai Warisan Budaya'
-description: 'Kereta Api Kehutanan Alishan yang mulai dibangun pada 1906 dan resmi beroperasi pada 1912, pernah mengangkut kayu sipris ke Chiayi, dan juga pernah terhenti selama 15 tahun pasca bencana angin Morakot dan Dujuan. Pada 2024 seluruh jalur kembali beroperasi, ia berubah dari jalur transportasi penebangan menjadi lanskap budaya. Setelah kereta kembali naik ke gunung, masalah sebenarnya bukan bagaimana menaklukkan hutan, melainkan bagaimana terus beroperasi di antara bencana, pariwisata, dan pelestarian.'
+title: 'Kereta Api Hutan Alishan: Jalur 71,6 km yang Dibangun untuk Kayu dan Dipertahankan demi Budaya'
+description: 'Mendaki dari ketinggian sekitar 30 meter di Chiayi hingga mencapai Stasiun Alishan di ketinggian 2.216 meter, jalur rel sempit berukuran 762 mm ini memperoleh ketinggian melalui lintasan spiral dan pola zig-zag. Konstruksinya dimulai pada tahun 1906 untuk mengangkut kayu dari pegunungan tinggi ke bawah, yang membuat Chiayi dijuluki sebagai "Kota Kayu". Badai Morakot pada tahun 2009 meninggalkan 421 titik kerusakan, menyebabkan jalur ini berhenti beroperasi selama 15 tahun. Pada tahun 2019, "Alishan Forestry and Railway" terdaftar sebagai Lanskap Budaya Penting tingkat nasional pertama di Taiwan, dan seluruh jalur kembali beroperasi pada 6 Juli 2024. Sebuah jalur kereta api yang lahir untuk pengembangan hutan, kini harus belajar menghormati kecepatan, kemiringan, dan ketidakpastian alam hutan.'
 date: 2026-08-20
 category: 'Geography'
 tags:
   [
     'Alishan',
-    'Kereta Api Kehutanan',
+    'Kereta Api Hutan',
     'Lanskap Budaya',
     'Jalur Kereta Api',
     'Chiayi',
-    'Masa Pendudukan Jepang',
+    'Era Penjajahan Jepang',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -21,17 +21,17 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/阿里山林業鐵路.md'
-sourceCommitSha: 'ef8369eef5'
-sourceContentHash: 'sha256:d2f1e34fdbd007bc'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:c3c53ea59f494ff0'
 sourceBodyHash: 'sha256:c28d645ae239af32'
-translatedAt: '2026-11-19T15:11:28.990647+00:00'
+translatedAt: '2026-12-09T02:53:14.227288+00:00'
 ---
 
-> **Ringkasan 30 detik:** Kereta Api Hutan Alishan bukan sekadar kereta api wisata kecil yang mengangkut penumpang melihat matahari terbit. Rel ini mulai dibangun pada 1906 untuk mengangkut kayu hutan pegunungan ke bawah, pada 1912 sudah mencapai Erwanping, baru kemudian beralih secara bertahap ke angkutan penumpang dan pariwisata. Badai Morakot pada 2009 membuatnya berhenti operasi selama 15 tahun. Hari ini, rute sepanjang 71,6 kilometer ini kembali menghubungkan Dataran Chiayi, permukiman kehutanan, dan hutan pegunungan. Saat sebuah rel yang lahir untuk mengeksploitasi hutan menjadi aset budaya, apakah yang harus kita simpan: rel-relnya, atau seluruh sejarah kehidupan berdampingan antara manusia dan gunung?[^1] [^2] [^3]
+> **Ringkasan 30 Detik:** Kereta Api Hutan Alishan bukan sekadar kereta wisata kecil yang mengangkut penumpang untuk melihat matahari terbit. Pembangunannya dimulai pada tahun 1906 untuk mengangkut kayu dari pegunungan ke bawah, dan pada tahun 1912 jalur ini telah terhubung hingga Erwanping sebelum akhirnya secara bertahap beralih fungsi menjadi transportasi penumpang dan wisata. Badai Morakot pada tahun 2009 sempat membuatnya berhenti beroperasi selama 15 tahun. Saat ini, rute sepanjang 71,6 kilometer ini kembali menghubungkan dataran Chiayi, pemukiman kehutanan, dan hutan pegunungan tinggi. Ketika sebuah jalur kereta api yang lahir untuk pengembangan hutan menjadi aset budaya, apa sebenarnya yang harus kita lestarikan: rel keretanya, atau seluruh sejarah interaksi antara manusia dan gunung? [^1] [^2] [^3]
 
 ![Kereta Api Hutan Alishan](https://upload.wikimedia.org/wikipedia/commons/9/9a/Alishan_Forest_Railway.jpg)
 
-_Gambar: Kereta Api Hutan Alishan. Foto oleh Naplee12. CC BY-SA 3.0. Halaman gambar dan info lisensi lihat [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg).[^9]_
+_Foto: Kereta Api Hutan Alishan. Penulis Naplee12. CC BY-SA 3.0. Informasi halaman gambar dan lisensi dapat dilihat di [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg). [^9]_
 
 ## Yang pertama dilalui kereta api bukan pemandangan, melainkan perbedaan ketinggian
 

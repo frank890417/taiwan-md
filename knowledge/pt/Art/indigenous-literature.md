@@ -1,6 +1,6 @@
 ---
 title: 'Literatura Indígena'
-description: 'Desde la publicación de obras intelectuais em 1932, a literatura dos povos indígenas de Taiwan evoluiu da tradição oral para a escrita, representando uma revolução de pensamento e um elo vital com o mundo Austronésio.'
+description: 'Em 1932, durante o período de domínio japonês, uma revista publicou pela primeira vez obras de intelectuais indígenas. Mitos, lendas, cânticos rituais e orações transmitidos oralmente há milhares de anos passaram da oralidade para o papel. Após a suspensão da lei marcial em 1987, foram fundados sucessivamente o "Boletim Original" e a "Cultura do Caçador"; em 1993, Sun Ta-chuan criou a Editora de Cultura Montanha-Mar, e a maioria dos escritores optou por escrever em chinês. Atualmente, as línguas dos 16 povos e 42 dialetos estão todas classificadas como línguas em perigo de extinção; quem as fala fluentemente são principalmente idosos com 70 a 80 anos ou mais. Esta veia literária mais antiga de Taiwan está correndo contra a velocidade do desaparecimento das línguas.'
 date: 2026-03-24
 category: 'Art'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Literatura',
     'Povos Indígenas',
     'Literatura Oral',
-    'Austronésio',
+    'Austronésia',
     'Revitalização Cultural',
   ]
 subcategory: '文學'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/原住民文學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:c3ce92b18e6d1aeb'
 sourceBodyHash: 'sha256:621573191262d79d'
-translatedAt: '2026-10-15T20:18:38+08:00'
+translatedAt: '2026-12-09T03:42:53.381397+00:00'
 ---
 
 # Literatura Indígena

@@ -1,6 +1,6 @@
 ---
-title: 'Typhontage: Wessen frei, wessen Dienst'
-description: 'Der Tod einer Lehrerin in Changhua 2001 löste Taiwans Typhontag-Regelung aus. Über zwanzig Jahre später müssen 81 % der Arbeitnehmer bei Taifunen dennoch zur Arbeit, 37,7 % erhalten überhaupt kein Gehalt. Jeden Sommer schneidet eine einzige behördliche Arbeitsunterbrechungs-Ankündigung präzise entlang der Klassenlinien der taiwanesischen Gesellschaft: Büroangestellte scrollen zu Hause auf ihren Handys, während Arbeiter im Groß- und Einzelhandel, in Landwirtschaft, Fischerei und Viehzucht bei demselben Taifun weiter zur Arbeit müssen.'
+title: 'Typhontage: Wessen freier Tag, wessen Schicht?'
+description: 'Ende Juli 2001 traf Taifun Toraji Taiwan. Die Lehrerin Hsu Pi-lan von der Qingshan-Grundschule im Landkreis Changhua stürzte in einen Entwässerungsgraben, als sie Schüler schützte, und kam ums Leben. Dies veranlasste die Regierung, ein klareres System für Typhontage einzuführen. Die Entscheidung über Arbeits- und Schulausfall liegt bei den Bürgermeistern der Landkreise und kreisfreien Städte. Eine Studie ergab, dass jeder zusätzliche freie Tag die Wiederwahlquote im Durchschnitt um 2 % erhöht. Doch eine Umfrage von yes123 unter 1330 Arbeitnehmern ergab, dass 81 % an Taifuntagen regulär zur Arbeit erschienen; in einer Erhebung von 1111 Job Bank erhielten 37,7 % derer, die dennoch zur Arbeit kamen, überhaupt keinen Lohn. Fast 800.000 ausländische Wanderarbeiter erhalten manchmal nicht einmal die Benachrichtigung. Dieser freie Tag war nie für alle da.'
 date: 2026-05-09
 category: 'Society'
 tags:
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/颱風假.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:a1f455d597d80f3d'
 sourceBodyHash: 'sha256:8d3f66b5c4593a14'
-translatedAt: '2026-10-11T00:56:55+08:00'
+translatedAt: '2026-12-09T04:54:32.527757+00:00'
 ---
 
 # Typhontage: Wessen frei, wessen Dienst

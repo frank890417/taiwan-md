@@ -1,15 +1,15 @@
 ---
-title: 'Animação A-Gui: Um Personagem Flash, Como Entrou nas Aulas de Computador, Discos e Campanhas de Prevenção de Taiwan'
-description: 'Em 1999, Chang Jung-kuei (張榮貴) e a Spring House (春水堂) criaram A-Gui com Flash — rosto redondo, voz peculiar. De curtas compartilhadas a discos, filmes, sites japoneses e campanhas contra a SARS. A questão que A-Gui deixa: quando o site para de atualizar, como um personagem da internet continua vivo na memória dos taiwaneses?'
+title: 'Animação A-Gui: como um personagem Flash entrou nas aulas de informática, álbuns e campanhas de prevenção de epidemias dos taiwaneses'
+description: "Em 1999, Zhang Ronggui fundou a Chun Shui Tang Technology Entertainment, criando com Flash o A-Gui de rosto redondo e voz peculiar, cujas curtas animações de poucos minutos eram facilmente compartilhadas entre colegas. Em 2001, o álbum 'O Paraíso Feliz do A-Gui' usou o lema 'Um voto por pessoa para salvar o cupom de carne' para deixar a permanência do personagem nas mãos da votação dos internautas, fazendo os servidores sobrecarregarem várias vezes. O A-Gui também chegou ao filme 'A-Gui Te Dá um Soco', lançou sites no Japão e na China, e em 2003, com 'Segredos do A-Gui contra a SARS', ensinou crianças a usar máscara, lavar as mãos e medir a temperatura no ouvido. Hoje, o site oficial parou de ser atualizado, e muitos o reconhecem apenas pela voz e alguns trechos."
 date: 2026-09-02
 category: 'Culture'
 tags:
   [
     'Animação A-Gui',
     'Flash',
-    'Spring House',
-    'Chang Jung-kuei',
-    'Cultura da Internet',
+    'Chun Shui Tang',
+    'Zhang Ronggui',
+    'Cultura da internet',
     'Animação de Taiwan',
   ]
 subcategory: '網路文化'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '「全球首部全 Flash 電影」與「亞洲十大傑出人物」均以資料來源的記錄方式保守轉述，避免把跨來源的宣稱寫成無爭議定論。'
   whos_pushing_back: '熟悉 Flash 歷史的人可能認為阿貴的技術創新被高估。保存研究者也會提醒，官方網站停止更新後，社群記憶不能代替原始檔案。'
 translatedFrom: 'Culture/阿貴動畫.md'
-sourceCommitSha: '8730173b1'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:e24d7260c5b6a2bc'
 sourceBodyHash: 'sha256:00444a759deb7a89'
-translatedAt: '2026-09-10T07:58:50+08:00'
+translatedAt: '2026-12-09T01:30:30.826782+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Em 1999, Chang Jung-kuei e a Spring House criaram A-Gui com Flash. Esse personagem de rosto redondo e voz peculiar começou em curtas compartilhadas na rede, depois entrou em jogos online, discos, filmes, sites japoneses e, em 2003, virou protagonista de campanhas de prevenção contra a SARS. O mais memorável em A-Gui não é ter estado em todo lugar, mas ter mostrado aos taiwaneses pela primeira vez: um personagem da internet pode ser "criado" junto com o público, e pode restar apenas voz e fragmentos quando o site para de atualizar.[^1] [^2] [^3]

@@ -1,6 +1,6 @@
 ---
-title: 'Perkembangan FinTech di Taiwan'
-description: "Seorang 'anak emas' Wall Street kembali ke Taiwan untuk mendirikan pembayaran seluler, namun sembilan tahun kemudian perusahaannya disita dan saldo rekeningnya kurang dari seribu yuan—ini bukan sekadar kisah satu orang, melainkan dekade perkembangan teknologi finansial di seluruh pulau yang terombang-ambing antara 'keterbukaan' dan 'hilangnya kendali'."
+title: 'Perkembangan Teknologi Finansial di Taiwan'
+description: 'Pada Juli 2025, pengadilan menyita perusahaan induk Jiekou Pay, dengan total saldo di lima rekening bank kurang dari NT$1.000. Pendirinya adalah Hu Yi-jia, yang kembali ke Taiwan untuk berwirausaha pada tahun 2015 dan dijuluki oleh media sebagai "Golden Boy Wall Street". Dalam dekade yang sama, Taiwan mengesahkan undang-undang khusus pertama di Asia, yaitu "Peraturan Eksperimen Inovasi Teknologi Finansial" untuk membuka sandbox regulasi; jumlah pengguna akun pembayaran elektronik mencapai 34,45 juta orang pada akhir tahun 2025, sementara tiga bank digital murni mencatatkan akumulasi kerugian lebih dari NT$9 miliar. Regulasi yang terlalu longgar akan melahirkan Jiekou berikutnya, namun regulasi yang terlalu ketat akan membuat inovasi mati di dalam sandbox.'
 date: 2026-04-06
 category: 'Economy'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Perbankan Digital',
     'Pembayaran Seluler',
     'Sandbox Regulasi',
-    'Bank Online Murni',
+    'Bank Digital Murni',
     'Pembayaran Elektronik',
   ]
 subcategory: '金融與科技'
@@ -22,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣金融科技發展.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4a1f10aaddce056e'
 sourceBodyHash: 'sha256:7f55fdd7f7687d07'
-translatedAt: '2026-11-18T17:01:52.375417+00:00'
+translatedAt: '2026-12-09T03:08:17.726275+00:00'
 ---
 
 # Perkembangan FinTech di Taiwan

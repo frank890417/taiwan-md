@@ -1,16 +1,16 @@
 ---
-title: 'Hộp cơm Chishang: Từ hộp gỗ mỏng trên sân ga đến biểu tượng của cơm ngon toàn Đài Loan'
-description: 'Từ hai cơm nắp lá tre trên sân ga cuối thời Nhật trị, đến mở rộng thành các thương hiệu chuỗi, hộp cơm Chishang đã dùng tám mươi năm để biến tên một ga tàu Đông Đài Loan thành tiêu chuẩn cao nhất của cơm Đài Loan. Hộp gỗ mỏng là một hệ thống quản lý độ ẩm; sự kiện cột năm 1982 là mốc chuyển tiếp quyền cơm từ sông Trưỡng Thủy sang thung lũng dọc Hoa-Đông; và sự giả mạo năm 1996 đã buộc nảy sinh nhãn hiệu chứng minh địa lý đầu tiên toàn Đài Loan.'
+title: 'Cơm hộp Chi Shang: Từ hộp gỗ trên sân ga đến biểu tượng ẩm thực gạo của Đài Loan'
+description: "Vào thời kỳ Chiêu Hòa, tuyến đường sắt Hoa Đông mất tám tiếng đồng hồ để tàu hơi nước chạy từ Hoa Liên đến Đài Đông; những nắm cơm bọc trong lá tre trên sân ga ga Chi Shang chính là khởi nguồn của cơm gói Chi Shang. Năm 1962, kỷ nguyên hộp gỗ bắt đầu, các lỗ hổng trong thớ gỗ giúp hấp thụ độ ẩm dư thừa của cơm, giữ trọn độ dẻo dai của giống gạo 'Sửu Mỹ Nhân' số 139 vùng Cao Hùng. Sau sự cố gạo Cadmium năm 1982, tọa độ của gạo ngon đã chuyển dịch từ Trọc Thủy Khê về phía thung lũng Hoa Đông; đến năm 1996, tình trạng hàng giả đạt đỉnh điểm, khiến chính quyền xã Chi Shang phải thúc đẩy việc áp dụng chứng nhận chỉ dẫn địa lý đầu tiên tại Đài Loan vào năm 2005."
 date: 2026-08-06
 category: 'Food'
 tags:
   [
-    'cơm Chishang',
-    'hộp cơm tàu hoả',
-    'Ngộ Tàu',
-    'văn hoá Đài Đông',
-    'lịch sử ẩm thực',
-    'cơm sông Trưỡng Thủy',
+    'Gạo Chi Shang',
+    'Cơm hộp đường sắt',
+    'Ngộ Thao',
+    'Văn hóa Đài Đông',
+    'Lịch sử ẩm thực',
+    'Gạo Trọc Thủy Khê',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -18,12 +18,12 @@ featured: false
 lastVerified: 2026-08-06
 lastHumanReview: false
 readingTime: 10
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Food/池上便當.md'
-sourceCommitSha: 'a5f19502c'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:7c102d9a72b4f209'
 sourceBodyHash: 'sha256:5f29317bb49115c6'
-translatedAt: '2026-08-09T08:07:25+08:00'
+translatedAt: '2026-12-09T03:30:41.078871+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Bắt đầu từ hai cơm nắp lá tre trên sân ga cuối thời Nhật trị, hộp cơm Chishang đã dùng tám mươi năm để biến tên một ga tàu Đông Đài Loan thành tiêu chuẩn cao nhất của cơm Đài Loan. Đó là một "hệ thống quản lý độ ẩm" tinh vi — hộp gỗ mỏng hút ẩm từ cơm, giữ chặt độ dẻo của giống gạo Kaohsiung 139 "thành nữ xấu lạ". Dưới bóng của ô nhiễm công nghiệp miền Tây và sự kiện cột năm những năm 1980, cơm Chishang, nhờ nguồn nước sạch từ thung lũng dọc Hoa-Đông, hoàn thành sự chuyển giao quyền cơm ngon từ sông Trưỡng Thủy sang tay mình.

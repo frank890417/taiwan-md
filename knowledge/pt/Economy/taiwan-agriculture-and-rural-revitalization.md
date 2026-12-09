@@ -1,17 +1,17 @@
 ---
-title: 'Agricultura e Regeneração Rural em Taiwan'
-description: 'Da seleção de sementes de arroz durante o período colonial à agricultura de precisão atual, a agricultura de Taiwan evoluiu de um reino de produção em massa para um novo modelo de criatividade e sustentabilidade.'
+title: 'Agricultura e Regeneração Rural de Taiwan'
+description: 'Nos campos de cebolinha de Sansing, no condado de Yilan, um jovem de 33 anos que retornou à sua terra natal transmite ao vivo a colheita e apresenta a cebolinha orgânica de Sansing pelo celular; do outro lado da tela, consumidores de Taipei já fizeram pedidos de pré-venda. Cinquenta anos atrás, os agricultores ainda se preocupavam com o excesso de capacidade de produção de arroz, e os jovens deixavam suas cidades natais em massa para trabalhar em fábricas. Entre esses períodos, houve o "Plano de Excelência em Agricultura Refinada e Saudável" de 2009 e a "Lei de Regeneração Rural" de 2010, que estabeleceu um fundo de NT$150 bilhões. Em 2024, a agricultura, silvicultura, pesca e pecuária primárias representavam apenas 1,5% do PIB, mas o valor bruto de produção da cadeia agroalimentar atingia NT$1,7449 trilhão, empregando cerca de 2 milhões de pessoas.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
     'Agricultura',
     'Regeneração Rural',
-    'Agricultura de Precisão',
+    'Agricultura Refinada',
     'Agricultura Orgânica',
-    'Jovens no Campo',
-    'Sistema de Associações Agrícolas',
-    'Desenvolvimento Comunitário',
+    'Retorno de Jovens ao Campo',
+    'Sistema de Associações de Agricultores',
+    'Construção Comunitária',
   ]
 subcategory: '農業經濟'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業與農村再生.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:bea7a776566a0bbd'
 sourceBodyHash: 'sha256:760025faea8ce9a0'
-translatedAt: '2026-10-15T20:18:02+08:00'
+translatedAt: '2026-12-09T03:31:36.089240+00:00'
 ---
 
 # Agricultura e Regeneração Rural em Taiwan

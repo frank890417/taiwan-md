@@ -1,30 +1,32 @@
 ---
-title: 'Sem entrar na adega, como poderias dormir? Trinta anos da comunidade de jogos de Taiwan'
-description: 'No final dos anos 1990, um site de fundo preto e texto branco estava repleto de guias e códigos para nove em cada dez jogos single-player de Taiwan; os jogadores chamavam-no de «adega». Depois veio a Gamebase, depois veio a Bahamut. Três nomes, três eras, um caminho que vai da internet discada a uma comunidade de 6 milhões de membros.'
+title: "Sem entrar no 'Dungeon', como poder dormir: Trinta anos da comunidade de jogos de Taiwan"
+description: 'No final dos anos 1990, após o chiado do modem 56K, o "Dungeon" com fundo preto e letras brancas surgia na tela. Segundo estimativas de usuários do PTT, ele continha guias de 90% dos jogos do mercado de PC em Taiwan. Por volta de 2005, o Dungeon ficou inacessível sem qualquer aviso; o GameBase, lançado em 2000, ocupou o trono por cerca de cinco anos antes de cair devido a reformulações e ataques de hackers; já o Bahamut, que surgiu do BBS da Universidade Central em 1996 com 247 usuários no primeiro dia, ultrapassou 6 milhões de membros em 2025. A sobrevivência de uma comunidade depende de quem está disposto a permanecer, não de quem chegou primeiro.'
 date: 2026-04-23
-author: 'zaious'
 category: 'Technology'
-subcategory: '社群與數位文化'
 tags:
-  - 'adega'
-  - 'Gamebase'
-  - 'Bahamut'
-  - 'comunidade de jogos'
-  - 'BBS'
-  - 'Chen Chien-hung'
-  - 'GNN'
-  - 'jogos de Taiwan'
-readingTime: 10
+  [
+    'Dungeon',
+    'GameBase',
+    'Bahamut',
+    'Comunidade de jogos',
+    'BBS',
+    'Chen Jian-hong',
+    'GNN',
+    'Jogos de Taiwan',
+  ]
+subcategory: '社群與數位文化'
+author: 'zaious'
+featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
-featured: false
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/不入地窖焉能睡覺.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d882a7c06037e89c'
 sourceBodyHash: 'sha256:abaef255e91e930b'
-translatedAt: '2026-07-25T15:39:18+08:00'
+translatedAt: '2026-12-09T01:50:36.474261+00:00'
 ---
 
 > A comunidade online dos jogadores de Taiwan mudou de casa três vezes em trinta anos. A «adega» do final dos anos 1990 era um tesouro negro repleto de códigos; a «Gamebase» de 2000 foi o primeiro portal de jogos em chinês; a «Bahamut», nascida em 1996 no BBS da Universidade Central, atingiu em 2025 mais de 6 milhões de membros, tornando-se um dos cinco sites de maior tráfego em Taiwan. Estes três nomes marcam a rota de migração da comunidade de jogos taiwanesa da era discada à era móvel, e registam uma verdade: a vida ou morte de uma comunidade depende de quem está disposto a ficar, não de quem chegou primeiro.

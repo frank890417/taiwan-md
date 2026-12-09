@@ -1,15 +1,15 @@
 ---
-title: 'Grande salsicha envolve pequena salsicha: a salsicha de arroz glutinoso não é pão, mas envolve a salsicha no cachorro-quente de Taiwan'
-description: 'Na década de 1990, o "grande salsicha envolve pequena salsicha" que circulava em Hualien e nos mercados noturnos usava a salsicha de arroz glutinoso cortada como invólucro, recheada com salsicha grelhada, alho, vegetais em conserva e molhos. Parece um cachorro-quente taiwanês, mas o que o torna especial não é a semelhança, e sim como o arroz, a carne, o carvão, o jogo de dados e os gestos do vendedor entram juntos num saco de papel, transformando o alimento base num invólucro para comer caminhando.'
+title: 'Intestino grosso envolve intestino delgado: a salsicha de arroz glutinoso não é pão, mas embrulha a salsicha como o cachorro-quente de Taiwan'
+description: 'Os vendedores abrem uma salsicha de arroz glutinoso grelhada no carvão, colocam uma linguiça estilo Taiwan no interior e perguntam se você quer alho, repolho em conserva, pó de amendoim ou molhos. É frequentemente chamado de "cachorro-quente taiwanês", mas a camada externa é de arroz glutinoso. A narrativa de origem hakka de Hualien e a popularidade nos anos 1990 ainda devem ser vistas como narrativas locais em circulação; nos registros públicos não há um único arquivo histórico suficiente para provar um único inventor. Desde o jogo de dados para ganhar linguiças, o processo de fabricação de lojas específicas até as discussões de segurança alimentar sobre aditivos nas linguiças, um saco de papel reúne simultaneamente pratos de arroz, carnes, carvão e o ritmo de comida pronta dos mercados noturnos.'
 date: 2026-08-16
 category: 'Food'
 tags:
   [
-    'Grande salsicha envolve pequena salsicha',
-    'petisco taiwanês',
-    'mercado noturno',
-    'salsicha',
-    'salsicha de arroz glutinoso',
+    'Intestino grosso envolve intestino delgado',
+    'Petiscos taiwaneses',
+    'Mercados noturnos',
+    'Linguiças',
+    'Salsicha de arroz glutinoso',
   ]
 subcategory: '飲食場景'
 author: 'Taiwan.md Contributors'
@@ -19,44 +19,44 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/大腸包小腸.md'
-sourceCommitSha: 'f9736f867'
-sourceContentHash: 'sha256:ffeaf97d752181df'
-sourceBodyHash: 'sha256:b546f7c4ab790d17'
-translatedAt: '2026-09-13T15:49:25+08:00'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:3f97cae5733af4e2'
+sourceBodyHash: 'sha256:3e8a8c6a8e1706a0'
+translatedAt: '2026-12-09T05:08:46.669476+00:00'
 ---
 
-# Grande salsicha envolve pequena salsicha: a salsicha de arroz glutinoso não é pão, mas envolve a salsicha no cachorro-quente de Taiwan
+# Grande salsicha envolve pequena salsicha: a salsicha de arroz glutinoso não é pão, mas envolve a salsicha como o cachorro-quente de Taiwan
 
 ## Visão geral em trinta segundos
 
-O "grande salsicha envolve pequena salsicha" usa a salsicha de arroz glutinoso aberta como camada externa, coloca dentro a salsicha grelhada no carvão, e adiciona alho, vegetais em conserva, pó de amendoim ou molhos conforme o gosto. Costuma ser chamado de "cachorro-quente taiwanês", mas o verdadeiramente interessante não está em saber se parece com um cachorro-quente, e sim em como os vendedores taiwaneses combinam o prato de arroz, a carne, o carvão e o ritmo de comida pronta dos mercados noturnos num formato que se come caminhando. A alegação de que se originou dos hakka de Hualien e se popularizou na década de 1990 deve ser vista, por ora, como uma narrativa local em circulação, e não como uma conclusão comprovada por um único arquivo histórico.
+O "Grande salsicha envolve pequena salsicha" usa uma salsicha de arroz glutinoso aberta como camada externa, coloca uma salsicha assada no carvão dentro, e adiciona alho, repolho em conserva, amendoim em pó ou molhos conforme o gosto. É frequentemente chamado de "cachorro-quente taiwanês", mas o realmente interessante não está em saber se parece ou não com um cachorro-quente, e sim em como os vendedores de Taiwan combinam pratos de arroz, carnes, carvão e o ritmo de comida pronta dos mercados noturnos em um formato que se come caminhando. Sobre a narrativa de que se originou dos hakka de Hualien e se popularizou nos anos 1990, por ora deve ser vista como uma narrativa local em circulação, não como uma conclusão comprovada por um único arquivo histórico.
 
-Na década de 1990, as narrativas locais taiwanesas sobre o "grande salsicha envolve pequena salsicha" começaram a ligar Hualien, os hakka, o lanche para levar ao trabalho e os mercados noturnos. Essas versões aparecem repetidamente em diferentes artigos, mas as fontes públicas atualmente disponíveis não incluem nenhum arquivo histórico capaz de provar sozinho um único inventor. [^1] [^2]
+Nos anos 1990, as narrativas locais taiwanesas sobre o "Grande salsicha envolve pequena salsicha" começaram a ligar Hualien, os hakka, lanches para levar ao trabalho e mercados noturnos. Essas versões aparecem repetidamente em diferentes artigos, mas as fontes públicas disponíveis não incluem um único arquivo histórico que prove sozinho quem foi o inventor único.[^1] [^2]
 
-Deixemos de lado a pressa de perguntar quem inventou. Diante da banca, você vê uma salsicha de arroz glutinoso aberta, com a pele levemente tostada pelo carvão. O vendedor enfia outra salsicha brilhante de óleo lá dentro, e então pergunta se você quer alho, vegetais em conserva, pó de amendoim ou molho. O gesto é rápido, mas empilha no mesmo saco de papel um prato principal, um item de carne e todo um repertório de temperos de mercado noturno. [^3]
+Deixe a pergunta sobre quem inventou para depois. Diante da banca, você vê uma salsicha de arroz glutinoso aberta, com a pele levemente tostada pelo carvão. O vendedor enfia outra salsicha brilhante de óleo lá dentro, e então pergunta se você quer alho, repolho em conserva, amendoim em pó ou molho. O gesto é rápido, mas empilha no mesmo saco de papel um prato principal, uma carne e todo um costume de temperos de mercado noturno.[^3]
 
-Ele costuma ser traduzido como "cachorro-quente taiwanês" porque a forma de fato lembra: a camada externa é um invólucro que se segura na mão, e dentro há uma salsicha. Mas a camada externa não é pão, é arroz glutinoso. A "grande salsicha" também não é uma salsicha de carne maior, mas uma salsicha de arroz glutinoso com arroz dentro de uma tripa. Autores gastronômicos em inglês, ao desmontar este petisco, também o descrevem como uma "salsicha de arroz glutinoso maior e mais grossa que, aberta, vira o pão", recebendo então uma salsicha de porco mais fina. [^4]
+É mais facilmente traduzido como "cachorro-quente taiwanês", porque a forma de fato se parece: a camada externa é algo que se segura na mão, e dentro há uma salsicha. No entanto, a camada externa não é pão, mas arroz glutinoso. O "Grande salsicha" também não é uma salsicha de carne maior, mas uma salsicha de arroz glutinoso com arroz dentro de uma tripa. Escritores gastronômicos em inglês, ao de fato desmontar este petisco, também o descrevem como uma "salsicha de arroz glutinoso maior e mais grossa que, aberta, vira o bun", na qual se coloca uma salsicha de porco mais fina.[^4]
 
-> O "grande salsicha envolve pequena salsicha" não é trocar o cachorro-quente por um sabor taiwanês, mas devolver ao arroz o lugar do "pão".
+> O "Grande salsicha envolve pequena salsicha" não é trocar o cachorro-quente por um sabor taiwanês, mas devolver ao arroz o lugar do "pão".
 
 ![Grande salsicha envolve pequena salsicha, camada externa de salsicha de arroz glutinoso, recheio de salsicha taiwanesa](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/%E9%A6%99%E8%85%B8.jpg/1280px-%E9%A6%99%E8%85%B8.jpg)
 
-Imagem: [Birgitcharis17／Wikimedia Commons〈salsicha.jpg〉](https://commons.wikimedia.org/wiki/File:%E9%A6%99%E8%85%B8.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). A imagem usa link remoto, não foi baixada nem alterada.
+Imagem: [Birgitcharis17／Wikimedia Commons〈香腸.jpg〉](https://commons.wikimedia.org/wiki/File:%E9%A6%99%E8%85%B8.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). A imagem usa link remoto, não foi baixada nem modificada.
 
 ## Primeiro, separe as duas salsichas
 
-"Grande salsicha" e "pequena salsicha" são a parte do nome que mais induz a erro. Este nome não classifica biologicamente pelo tamanho do produto final, mas brinca com uma metáfora intuitiva baseada em dois tipos de tripa e dois tipos de recheio. A salsicha de arroz glutinoso geralmente usa tripa de porco recheada com arroz e ingredientes. A salsicha, por sua vez, usa tripa recheada com carne temperada. O processo de uma loja registrada por órgãos de turismo locais separa exatamente essas duas salsichas em duas linhas de produção diferentes. [^5]
+「大腸」 e 「小腸」 são a parte do nome que mais induz a erro. Esta designação não classifica o produto final por tamanho numa lógica biológica, mas usa uma metáfora intuitiva baseada em dois tipos de tripa e dois tipos de recheio. A salsicha de arroz glutinoso costuma ser feita enchendo membrana de intestino de porco com arroz e ingredientes. A linguiça taiwanesa, por sua vez, usa tripa para envolver carne temperada. O fluxo de trabalho dos estabelecimentos registados pelos órgãos de turismo locais separa exatamente estas duas salsichas em duas linhas de produção distintas.[^5]
 
-| Nome                                                    | O que realmente vai no produto final                                                                 | Papel na hora de comer                                   |
-| ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
-| Salsicha de arroz glutinoso, ou seja, "grande salsicha" | Arroz glutinoso, gordura, cebolinha frita, camarão seco, etc., colocados em tripa de porco e cozidos | Camada externa; aberta, como um pão feito de arroz       |
-| Salsicha taiwanesa, ou seja, "pequena salsicha"         | Carne moída, especiarias e temperos, embutidos em tripa e secos ou curados                           | Camada interna; fornece gordura, doçura e aroma de carne |
+| Nome                                                    | O que realmente vai dentro do produto final                                                                         | Papel na hora de comer                                     |
+| ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| Salsicha de arroz glutinoso, ou seja, "grande salsicha" | Arroz glutinoso, gordura, cebolinha frita, camarão seco, etc., enchidos em membrana de intestino de porco e cozidos | Camada externa; aberta ao meio, como um pão feito de arroz |
+| Linguiça taiwanesa, ou seja, "pequena salsicha"         | Carne moída, especiarias e temperos, enchidos em tripa e secos ou cozidos                                           | Camada interna; fornece gordura, doçura e aroma de carne   |
 
-Não é uma receita idêntica em todas as bancas. O método da "Irmã Mais Velha Chen de Fanwu", registrado pela Área Cênica Nacional da Costa de Yunlin-Chiayi-Tainan, deixa o arroz glutinoso de grão longo de molho por cerca de 2 horas, mistura com banha, cebolinha frita e camarão seco, enche manualmente tripas de porco e coze. A salsicha leva carne de porco, especiarias e temperos em tripa, secando antes. Esses dados são o processo de uma loja específica, não devem ser elevados a padrão único para toda Taiwan. [^5]
+Não é uma receita idêntica em todas as barracas. O método registado da «Irmã Mais Velha Chen de Fanwu» pela Área Cênica Nacional da Costa de Yunlin-Chiayi-Tainan consiste em deixar o arroz glutinoso de grão longo de molho por cerca de 2 horas, misturá-lo com banha de porco, cebolinha frita e camarão seco, enchê-lo à mão em membrana de intestino de porco e cozinhar. A linguiça, por sua vez, é feita com carne de porco, especiarias e temperos, enchidos em tripa e previamente secos ao sol. Estes dados refletem o processo de um estabelecimento específico e não devem ser elevados a padrão único para toda Taiwan.[^5]
 
-A montagem final no carvão é que faz virar "envelopa" e não duas salsichas lado a lado. Naquela loja, após o pedido, ambas as salsichas são aquecidas, a de arroz é aberta, recebem molho, alho e vegetais salgados, e por fim a salsicha de carne entra. Parece só combinação, mas cada etapa lida com textura: a salsicha de arroz deve sustentar o corte, a de carne deve recuperar calor rápido, os acompanhamentos devem cortar a pegajosidade e a untuosidade do arroz e da carne. [^5]
+A montagem final sobre a brasa é que transforma as duas em um «pacote» (包), e não apenas duas linguiças lado a lado. Ao receber o pedido, o estabelecimento aquece a salsicha de arroz e a linguiça na brasa, abre a salsicha de arroz, adiciona molhos, alho e vegetais em conserva, e por fim coloca a linguiça dentro. Parece apenas uma combinação, mas cada etapa lida com a textura: a salsicha de arroz precisa sustentar o corte, a linguiça precisa recuperar o calor em pouco tempo, e os acompanhamentos devem cortar a pegajosidade do arroz e a untuosidade da carne.[^5]
 
-O "envelopa" do nome é um verbo, não só aparência. Primeiro a salsicha de arroz é aberta, depois a de carne é colocada. Primeiro a mão do vendedor, depois a forma que o leitor conhece.
+O «包» no nome é um verbo, não apenas uma aparência. Primeiro a salsicha de arroz é aberta, então a linguiça é colocada dentro. Primeiro existem as mãos do vendedor, depois a forma familiar aos leitores.
 
 ## O arroz no lugar do pão
 

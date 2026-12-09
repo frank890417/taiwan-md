@@ -1,32 +1,32 @@
 ---
-title: 'Dans la cave pour dormir : trente ans de communautés gaming taïwanaises'
-description: "À la fin des années 1990, un site noir et blanc regorgeait de guides et d'astuces pour près de 90 % des jeux solo à Taïwan. Les joueurs l'appelaient « la Cave ». Puis sont arrivés Gamebase, puis Bahamut. Trois noms, trois époques, un même chemin : du modem 56K à une communauté de 6 millions de membres."
+title: 'Sans le Cellier, comment dormir : trente ans de la communauté gaming à Taïwan'
+description: "À la fin des années 1990, une fois les sifflements du modem 56K terminés, le « Cellier » (Di Jiao) apparaissait sur l'écran avec son texte blanc sur fond noir. Selon les utilisateurs de PTT, il recelait les guides de 90 % des jeux du marché PC taïwanais. Vers 2005, sans aucun préavis, le Cellier est devenu inaccessible ; GameBase, en ligne depuis 2000, a régné pendant environ cinq ans avant de succomber à une refonte et à des incidents de piratage ; Bahamut, qui a débuté en 1996 via le BBS de l'Université Centrale avec 247 utilisateurs dès son premier jour, a dépassé les 6 millions de membres en 2025. La survie d'une communauté dépend de la volonté des gens de rester, et non de qui est arrivé le premier."
 date: 2026-04-23
+category: 'Technology'
 tags:
   [
-    '地窖',
-    '遊戲基地',
-    '巴哈姆特',
-    '遊戲社群',
+    'Cellier',
+    'GameBase',
+    'Bahamut',
+    'Communauté gaming',
     'BBS',
-    '陳建弘',
+    'Chen Jian-hong',
     'GNN',
-    '台灣遊戲',
+    'Jeux vidéo Taïwan',
   ]
 subcategory: '社群與數位文化'
 author: 'zaious'
-readingTime: 10
-category: 'Technology'
-lastVerified: 2026-04-23
 featured: false
+lastVerified: 2026-04-23
 lastHumanReview: false
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/不入地窖焉能睡覺.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d882a7c06037e89c'
 sourceBodyHash: 'sha256:abaef255e91e930b'
-translatedAt: '2026-05-01T20:54:17+08:00'
+translatedAt: '2026-12-09T01:49:58.757413+00:00'
 ---
 
 > Les rassemblements en ligne des joueurs taïwanais ont changé de maison en trente ans. « La Cave », à la fin des années 1990, était un trésor noir regorgeant d'astuces. « Gamebase », en 2000, fut le premier portail web dédié au jeu vidéo en chinois. « Bahamut », né d'un BBS de l'Université nationale centrale en 1996, a franchi en 2025 le cap des 6 millions de membres, devenant l'un des cinq sites les plus visités de Taïwan. Ces trois noms jalonnent le parcours migratoire des communautés gaming taïwanaises, de l'époque du modem à celle du mobile. Ils attestent aussi d'une vérité : la survie d'une communauté dépend de ceux qui acceptent d'y rester, bien plus que de ceux qui sont arrivés les premiers.

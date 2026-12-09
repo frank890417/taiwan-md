@@ -1,21 +1,21 @@
 ---
-title: 'Esports: de garotos de lan house ao palco mundial, a arena de resiliência e oportunidades de Taiwan'
-description: 'O título da TPA em 2012 acendeu a paixão pelo esports em Taiwan, mas o desenvolvimento da indústria não foi tranquilo. Das dificuldades de Tseng Cheng-cheng à legalização do esports, o esports de Taiwan busca seu lugar entre glórias e desafios, exibindo resiliência única e oportunidades infinitas na cadeia global de suprimentos de hardware, comunidades diversas e na onda da IA.'
+title: 'eSports: Dos garotos das LAN houses ao palco mundial, uma arena de resiliência e oportunidades em Taiwan'
+description: 'Em 2012, a equipe Taipei Assassins (TPA) venceu o Azubu Frost da Coreia do Sul por 3 a 1 na final do Campeonato Mundial de League of Legends em Los Angeles. Antes disso, em 2001, Tseng Cheng-cheng tornou-se o primeiro campeão mundial de eSports de Taiwan ao vencer na categoria Age of Empires II no World Cyber Games, mas acabou trabalhando como carregador com um salário mensal de NT$ 20.000. Em 2017, a aprovação de uma lei pelo Legislativo incluiu os eSports na indústria esportiva. A carreira média de um jogador é de apenas cerca de cinco anos. Fora das arenas, mais de 75% do mercado global de placas-mãe é controlado por quatro fabricantes taiwanesas: ASUS, MSI, Gigabyte e ASRock. O brilho dos eSports em Taiwan sempre vem acompanhado pelas dores do crescimento industrial.'
 date: 2026-05-11
 category: 'Lifestyle'
 tags:
   [
-    'esports',
+    'eSports',
     'Taiwan',
     'League of Legends',
     'TPA',
     'Tseng Cheng-cheng',
-    'indústria do esporte',
-    'hardware de esports',
-    'jogos de luta',
-    'cultura de streaming',
-    'esports com IA',
-    'saúde mental',
+    'Indústria esportiva',
+    'Hardware de eSports',
+    'Jogos de luta',
+    'Cultura de streaming',
+    'IA nos eSports',
+    'Saúde mental',
     'Arena of Valor',
   ]
 subcategory: '休閒與娛樂'
@@ -27,10 +27,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/電競.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:e2d50ea1d51f4c24'
 sourceBodyHash: 'sha256:4fe3e0718f755e56'
-translatedAt: '2026-11-18T21:27:22.200790+00:00'
+translatedAt: '2026-12-09T02:50:02.722590+00:00'
 ---
 
 > **Resumo em 30 segundos:** Em 2012, a equipe taiwanesa Taipei Assassins (TPA) conquistou o título no Campeonato Mundial de 《League of Legends》, inflamando a paixão pelo esports de inúmeros taiwaneses. No entanto, por trás dessa glória, há uma trajetória difícil da indústria de esports em Taiwan — desde a luta solitária dos primeiros jogadores até a recente transformação educacional e o apoio governamental. Esta não é apenas uma história sobre jogos, mas um relato complexo sobre sonhos, realidade e identidade nacional, que também demonstra a posição estratégica de Taiwan na cadeia de suprimentos global de hardware para esports e o charme único de sua comunidade de jogadores diversificada. Diante de um ecossistema industrial em rápida mudança, o esports em Taiwan está transformando desafios em resiliência e oportunidades por meio de orientação de carreira para atletas, integração de tecnologia de IA e construção de infraestrutura local, continuando a brilhar no cenário global.

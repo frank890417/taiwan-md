@@ -1,9 +1,9 @@
 ---
-title: '람바이투오(藍白拖, 파란색과 흰색 슬리퍼): 군용 고무 슬리퍼가 어떻게 대만인의 일상으로 들어왔는가'
-description: '1950년대, 연근 고무공장은 군수 기술을 민간 슬리퍼로 전환했다. 이후 민간은 저렴한 원료와 기계화 생산으로 이를 보급시켰다. 람바이투오는 단순한 대만적 상징이 아니라, 전후 물질적 빈곤, 산업 전환, 문화적 재해석을 하나의 신발에 입은 것이다.'
+title: '청백 슬리퍼: 한 켤레의 군용 고무 슬리퍼가 어떻게 대만 사람들의 일상에 스며들었나'
+description: "1950년대, 미군 고문단이 많은 주민들이 맨발로 다니는 습관을 알아차리고, 국방부가 군화를 생산하던 타이난 연합군수 고무공장에 경량 슬리퍼 개발을 지시했다. 청백 색상은 당시 중화민국 국장에서 따왔다. 이후 민간에서 더 저렴한 원료와 기계화 생산으로 개량·대량생산하여 청백 슬리퍼가 욕실, 기숙사, 현관으로 들어갔고, 디자이너 양쯔싱(楊子興)이 패턴으로 재해석했다. 인터넷에 떠도는 '다섯 가지 세계 기록'은 독립 인증이 부족하며, 1988년 이후 일부 고무 신발 산업도 해외로 이전했다. 한 켤레의 신발은 남을 수 있지만, 그것을 만든 산업은 원래의 장소를 떠날 수 있다."
 date: 2026-08-15
 category: 'Culture'
-tags: ['람바이투오', '대만 문화', '고무 산업', '서민 생활', '디자인']
+tags: ['청백 슬리퍼', '대만 문화', '고무 산업', '서민 생활', '디자인']
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/藍白拖.md'
-sourceCommitSha: '3361e3c7b'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:675177be724b899f'
 sourceBodyHash: 'sha256:b49d2c25bf9e1e8b'
-translatedAt: '2026-09-13T02:14:51+08:00'
+translatedAt: '2026-12-09T01:19:05.557646+00:00'
 ---
 
 ![람바이투오 첫 페이지 이미지.](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%E8%97%8D%E7%99%BD%E6%8B%96.jpg/500px-%E8%97%8D%E7%99%BD%E6%8B%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)

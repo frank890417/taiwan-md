@@ -1,31 +1,31 @@
 ---
-title: 'Taiwan Anime & Manga Culture'
-description: "'Doraemon,' 'Slam Dunk,' and 'Sailor Moon' were the shared language of Taiwanese teens in the 1980s and '90s; Fancy Frontier has held over 40 editions since 1999, drawing over 100,000 attendees per event; doujinshi and cosplay nurtured the creators of 'Detention' and 'Devotion'—Taiwan's anime and manga culture is not an imitation of imported entertainment, but the shared memory and creative soil of two generations."
+title: 'Taiwanese Anime Culture'
+description: 'In October 1979, the Mandarin-dubbed version of "Mazinger Z" premiered on CTS, marking the beginning of Japanese animation as a backdrop for several generations. "Slam Dunk" and "Sailor Moon" became shared memories after school. In 1999, a group of enthusiasts organized the first KaTak Anime Festival at National Taiwan University; to this day, it has held over 40 editions, attracting hundreds of thousands of visitors per event. The term "Otaku" has evolved from a derogatory label into a neutral or even positive cultural identity, while Doujinshi serves as a low-risk stage for practice: many members of the creative teams behind "Detention" and "Devotion" have backgrounds in Doujinshi creation. This seemingly non-mainstream Otaku culture has nurtured the next generation of talent for the creative industries.'
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '網路文化'
 tags:
   [
-    '動漫',
-    '宅文化',
+    'Anime',
+    'Otaku Culture',
     'cosplay',
-    '同人誌',
-    '開拓動漫祭',
+    'Doujinshi',
+    'KaTak Anime Festival',
     'FF',
     'VTuber',
-    '次文化',
+    'Subculture',
   ]
-readingTime: 9
+subcategory: '網路文化'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
-featured: false
+difficulty: 'beginner'
+readingTime: 9
 translatedFrom: 'Culture/台灣動漫文化.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:4f2929a499d24ac8'
 sourceBodyHash: 'sha256:87f8032127a53d42'
-translatedAt: '2026-05-24T05:06:32+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-09T02:02:36.389734+00:00'
 ---
 
 # Taiwan Anime & Manga Culture

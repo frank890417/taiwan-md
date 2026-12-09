@@ -1,15 +1,15 @@
 ---
-title: 'SMA Tamkang: Satu Kampus, Bagaimana Merangkum Sejarah Pendidikan Modern Taiwan'
-description: 'Yang paling patut ditulis tentang SMA Tamkang bukan karena usianya yang tua, melainkan karena ia menyimpan tarikan tarik antara pendidikan misi, pendidikan perempuan, dan rezim kolonial di dalam satu kampus yang sama.'
+title: 'Sekolah Menengah Tamkang: Satu Kampus, Bagaimana Merangkum Sejarah Pendidikan Modern Taiwan'
+description: "Menara berdelapan sudut yang selesai dibangun pada tahun 1925, mungkin adalah kesan pertama yang paling mendalam bagi banyak orang terhadap Sekolah Menengah Tamkang. Sekolah di Tamsui ini biasanya menganggap tahun 1914 sebagai waktu pendirian resmi, namun asal-usulnya harus ditelusuri kembali ke Oxford College yang didirikan oleh George Leslie Mackay pada tahun 1882 dan Tamsui Girls' School pada tahun 1884. Mulai tahun 1936, pemerintah kolonial Jepang mengambil alih, dan setelah resmi terdaftar pada tahun 1938, barulah sekolah ini sepenuhnya terintegrasi ke dalam sistem formal yang memungkinkan kelanjutan pendidikan. Pasca perang, kedua sekolah putra dan putri mengalami penggabungan, pemisahan, dan integrasi kembali, menjadi Sekolah Menengah Atas Swasta Tamkang hari ini, menyimpan sejarah misi keagamaan, pendidikan perempuan, dan pemerintahan kolonial di satu kampus yang sama."
 date: 2026-03-24
 category: 'History'
 tags:
   [
     'Tamsui',
-    'SMA Tamkang',
-    'Sejarah Pendidikan',
-    'Mackay',
-    'Masa Pendudukan Jepang',
+    'Sekolah Menengah Tamkang',
+    'sejarah pendidikan',
+    'George Leslie Mackay',
+    'masa kolonial Jepang',
   ]
 subcategory: '殖民與帝國'
 author: 'Terry'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/淡江中學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:6515803df49cd854'
 sourceBodyHash: 'sha256:68be41dd8378b384'
-translatedAt: '2026-07-25T06:34:15+08:00'
+translatedAt: '2026-12-09T02:21:24.053250+00:00'
 ---
 
 > **Ringkasan 30 Detik:**

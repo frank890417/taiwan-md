@@ -1,163 +1,170 @@
 ---
-title: "L'incident du Rover : une bataille que 181 hommes n'ont pas pu gagner, Tauketok l'a réglée en 45 minutes"
-description: "En 1867, 181 soldats américains furent repoussés dans les jungles de la péninsule de Hengchun par les Paiwan, et leur commandant périt au combat. Trois mois plus tard, Tauketok, grand chef des dix-huit communautés de Langqiao, s'assit et conclut en 45 minutes le Traité du Cap Sud. Cet accord préserva temporairement son peuple de l'extermination, mais l'autre signataire, Charles Le Gendre, porta sept ans plus tard les mêmes renseignements à l'Empire du Japon et contribua à planifier l'expédition de 1874."
+title: "L'incident du Rover : la bataille que 181 hommes ne purent gagner, Tokitok la régla en 45 minutes"
+description: "En 1867, 181 soldats américains dans la jungle de la péninsule de Hengchun furent repoussés par les Paiwan, leur commandant fut tué. Trois mois plus tard, le grand chef des dix-huit communautés de Langqiao, Tokitok, s'assit et en 45 minutes conclut l'alliance de Nanke. Cet accord épargna temporairement son peuple de l'extermination, mais l'autre signataire, Lee Seng-te, sept ans plus tard, apportant les mêmes renseignements, passa au service de l'Empire japonais et contribua à planifier l'expédition de 1874."
 date: 2026-04-27
-author: Taiwan.md
-category: History
-subcategory: 殖民與帝國
+category: 'History'
 tags:
-  - Incident du Rover
-  - Paiwan
-  - Tauketok
-  - Traité du Cap Sud
-  - Diplomatie autochtone
-  - Seqalu
-  - XIXe siècle
+  [
+    'Incident du Rover',
+    'Paiwan',
+    'Tokitok',
+    'Alliance de Nanke',
+    'Diplomatie autochtone',
+    'Skaro',
+    'XIXe siècle',
+  ]
+subcategory: '殖民與帝國'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-27
 lastHumanReview: false
-featured: false
+researchReport: 'reports/research/2026-04/羅發號事件與卓杞篤.md'
+image: '/article-images/history/rover-case-south-formosa-map-legendre-1869.webp'
+imageCredit: 'Charles W. Le Gendre / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Notes_of_travel_in_Formosa_1869.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: History/羅發號事件與卓杞篤.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'History/羅發號事件與卓杞篤.md'
+sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:4e90be2fbc74d7ed'
 sourceBodyHash: 'sha256:38c21c047f01bdbf'
-translatedAt: 2026-05-01T22:19:06+08:00
+translatedAt: '2026-12-08T22:49:12.611730+00:00'
 ---
 
-# L'incident du Rover : une bataille que 181 hommes n'ont pas pu gagner, Tauketok l'a réglée en 45 minutes
+# L'incident du Rover : 181 hommes ne peuvent gagner la guerre, Coqidu la règle en 45 minutes
 
-> **En 30 secondes :** En mars 1867, le navire marchand américain Rover s'échoua au sud de la péninsule de Hengchun. Le capitaine, sa femme et 12 membres d'équipage, une fois à terre, furent tués par la communauté paiwan de Kulaljuc. 181 soldats américains tentèrent une expédition punitive, furent repoussés et leur commandant fut tué. Trois mois plus tard, Tauketok, grand chef des dix-huit communautés de Langqiao, s'assit dans un lieu-dit appelé Chuhuo (« le feu qui sort ») et, en 45 minutes, négocia le Traité du Cap Sud avec le consul américain [[Le Gendre]]. Cet accord diplomatique exista en dehors du regard des autorités [[Dynastie Qing|Qing]]. Il protégea son peuple, mais l'autre signateur, sept ans plus tard, emporta tout ce qu'il avait appris sur le sud de Taïwan à l'Empire du Japon.
+> **Aperçu en 30 secondes :** En mars 1867, le navire commercial américain Rover fait naufrage sur les rochers de la pointe sud de la péninsule de Hengchun. Le capitaine, son épouse et 12 membres d'équipage débarquent et trouvent la mort dans la communauté paiwane de Kucilju. 181 soldats américains tentent une représaille armée, sont repoussés et leur commandant trouve la mort. Trois mois plus tard, Coqidu, grand chef des dix-huit communautés de Langqiao, s'assoit sur une clairière appelée Chuhuo et négocie pendant 45 minutes avec le consul américain [Charles Le Gendre](/fr/people/charles-le-gendre/), aboutissant à l'Alliance du Cap Sud, un accord diplomatique conclu hors du regard de la [cour Qing](/fr/history/qing-dynasty-rule/). Cet accord protège son peuple, mais la partie adverse emporte, sept ans plus tard, toute sa connaissance du sud de Taïwan vers l'Empire japonais.
 
 ---
 
-## Le matin aux Sept Étoiles
+## L'aube aux rochers des Sept Étoiles
 
-Le 12 mars 1867, le navire marchand américain Rover, en route de Shantou vers Niuzhuang, s'échoua sur les récifs des Sept Étoiles (Qixingyan), à l'extrémité sud de la péninsule de Hengchun[^2]. Le capitaine Joseph W. Hunt, accompagné de sa femme Mercy et de membres d'équipage, prit un canot de sauvetage et rama vers le rivage.
+Le 12 mars 1867, le navire commercial américain Rover, en route de Shantou vers Niuzhuang, fait naufrage sur les rochers des Sept Étoiles à la pointe sud de la péninsule de Hengchun[^2]. Le capitaine Joseph W. Hunt, son épouse Mercy et les membres d'équipage prennent un canot de sauvetage pour ramer vers le rivage.
 
-Ils ignoraient à qui appartenait la plage derrière eux.
+Ils ne savent pas à qui appartient le territoire derrière cette plage.
 
-Les hommes qui débarquèrent ne revinrent pas. Quatorze membres d'équipage, dont le capitaine et sa femme, furent tués à Kulaljuc (aujourd'hui le village de She Ding, dans la ville de Hengchun, comté de Pingtung). Un seul marin d'origine cantonaise s'échappa de la lisière de la jungle et porta la nouvelle à Takau (Kaohsiung)[^2].
+Ceux qui ont débarqué ne reviennent pas. Quatorze membres d'équipage, dont le couple du capitaine, trouvent la mort à la communauté de Kucilju (Kulaljuc, aujourd'hui le village de Sheiding dans le canton de Hengchun, comté de Pingtung). Seul un marin originaire du Guangdong s'échappe depuis la lisière de la jungle et porte la nouvelle à Takao[^2].
 
-La nouvelle atteignit Xiamen, puis le consul américain à Xiamen, [[Le Gendre]].
+La nouvelle parvient à Xiamen, au consul américain à Xiamen, [Charles Le Gendre](/fr/people/charles-le-gendre/).
 
-## Les Américains dans la jungle
+## L'armée américaine entre dans la jungle
 
-Le Gendre s'adressa d'abord aux autorités Qing. La réponse du gouverneur général du Fujian et du Zhejiang fut d'une clarté glaçante : « Les sauvages indigènes de Taïwan vivent dans des cavernes comme des singes, ne figurent pas sur nos registres et sont hors de portée de notre autorité civilisatrice. »[^3] C'était le territoire des barbares, cela ne nous regardait pas.
+Charles Le Gendre s'adresse d'abord à la cour Qing. La réponse du gouverneur général du Fujian et du Zhejiang est d'une clarté glaciale : « Les indigènes de Taïwan vivent dans des grottes et des nids, ne figurent pas sur les cartes, et sont hors de portée de la civilisation. »[^3] C'est un pays de barbares, cela ne nous concerne pas.
 
-La marine américaine décida d'agir seule. En juin 1867, l'USS Hartford débarqua 181 soldats dans une tentative d'assaut[^4].
+La marine américaine décide de régler l'affaire elle-même. En juin 1867, l'USS Hartford déploie 181 soldats pour tenter un débarquement forcé[^4].
 
-La jungle obéit à d'autres règles de combat. Les Paiwan combattaient sur leur propre terre, connaissaient chaque vallée, chaque pente. Les Américains tombèrent dans une embuscade. Le commandant Alexander MacKenzie fut touché et tué. Les 181 hommes regagnèrent la mer[^4].
+La jungle se fait la guerre autrement. Les Paiwan combattent sur leur propre terrain, connaissant chaque vallée, chaque pente. L'armée américaine tombe dans une embuscade, le commandant Alexander MacKenzie est mortellement blessé, et les 181 hommes battent en retraite vers la mer[^4].
 
-La marine de la première puissance mondiale avait perdu dans les jungles de la péninsule de Hengchun.
+La marine de la première puissance mondiale perd la guerre dans la jungle de la péninsule de Hengchun.
 
-## Ce qui s'était passé il y a longtemps
+## Il y a très longtemps
 
-En octobre 1867, Le Gendre et Tauketok se retrouvèrent enfin face à face. Tauketok expliqua pourquoi Kulaljuc avait tué ces hommes.
+En octobre 1867, Le Gendre et Coqidu s'assirent enfin face à face. Coqidu expliqua pourquoi la communauté de Guizilou avait tué ces hommes.
 
-« Il y a très longtemps, les Blancs ont presque exterminé la communauté de Kulaljuc ; il n'en resta que trois survivants, et depuis, la vengeance se transmet de génération en génération. »[^5]
+« Il y a très longtemps, les Blancs ont presque exterminé la communauté de Guizilou, ne laissant que trois survivants, si bien que la vengeance s'est transmise de génération en génération. »[^5]
 
-C'était une mémoire accumulée au fil des générations, non une haine circonstancielle. Les objets archéologiques mis au jour à Kulaljuc racontent une autre histoire : des pièces d'argent mexicaines de l'empère espagnol, des céramiques du Fujian et du Guangdong[^6]. Depuis des siècles, cette communauté était un acteur actif du commerce, qui avait vu toutes sortes d'étrangers et savait ce que les étrangers apportaient.
+C'est une mémoire accumulée au fil des générations, et non une haine passagère. Les artefacts découverts à Guizilou racontent une autre histoire : des pièces d'argent mexicaines de l'époque de l'Empire espagnol, des céramiques du Fujian et du Guangdong[^6]. Depuis des siècles, ils étaient des commerçants actifs, ils avaient vu toutes sortes d'étrangers et savaient ce que ces derniers apportaient.
 
-> **💡 Le saviez-vous ?**
-> Les fouilles archéologiques menées par l'Academia Sinica sur le site de Kulaljuc (aujourd'hui le village de She Ding) ont mis au jour des pièces de 8 reales mexicaines de l'empère espagnol ainsi que des porcelaines du Fujian et du Guangdong. Cette communauté paiwan participait depuis des siècles aux échanges commerciaux transpacifiques, et n'avait rien d'une tribu isolée.
+> **💡 Saviez-vous que**
+> Les fouilles archéologiques de l'Academia Sinica sur le site de Guizilou (aujourd'hui le village de Shetou) ont mis au jour des pièces de 8 réaux mexicaines de l'époque de l'Empire espagnol, ainsi que de la porcelaine provenant du Fujian et du Guangdong. Cette communauté paiwan participait depuis des siècles aux échanges commerciaux transpacifiques, loin de l'image d'une tribu isolée que l'on se fait habituellement.
 
-## 45 minutes à Chuhuo
+## Les 45 minutes de Chuhuo
 
-Le 10 octobre 1867, à midi, dans un lieu-dit appelé Chuhuo (« le feu qui sort »), au sud de Hengchun, les flammes du gaz naturel souterrain étaient presque invisibles en plein jour[^7].
+Le 10 octobre 1867, à midi, dans un lieu appelé Chuhuo, à l'extérieur de la ville de Hengchun, les flammes de gaz naturel souterraines étaient à peine visibles en plein jour[^7].
 
-Deux hommes assis par terre.
+Deux hommes étaient assis par terre.
 
-Les hommes de Le Gendre n'étaient pas armés. Les fusils de Tauketok reposaient sur ses genoux, et environ 200 membres de son peuple formaient un cercle autour d'eux.
+Les hommes de Charles Le Gendre n'étaient pas armés. Le fusil de Coqidu reposait sur ses genoux, et 200 membres de sa tribu l'entouraient.
 
-Tauketok avait alors environ 50 ans. Le Gendre décrivit son apparence dans un rapport à l'ambassadeur des États-Unis : « Parole concise et agréable, physionomie avenante, faisant preuve d'un caractère résolu ; de petite taille, voire trapue, les épaules larges et solides, les cheveux gris, l'énergie abondante, la décision ferme. »[^7]
+Coqidu avait alors environ 50 ans. Dans son rapport au ministre des États-Unis, Charles Le Gendre nota son apparence : « un langage concis et agréable, une physionomie aimable, un caractère résolu ; de taille modeste, on pourrait dire petit, aux épaules larges et solides, cheveux grisonnants, plein d'énergie, décidé. »[^7]
 
-> **✦** « Si vous voulez résoudre cela par la force, nous répondrons par la force, et les conséquences seront ce qu'elles seront ; mais si vous préférez une résolution pacifique, nous pouvons garantir une paix éternelle. » — Tauketok[^5]
+> **✦** « Si vous souhaitez régler cela par la force, nous nous battrons inévitablement, et les conséquences ne pourront être garanties ; en revanche, si vous espérez une solution pacifique, la paix éternelle pourra être assurée. » — Coqidu[^5]
 
-Tauketok savait que les 181 Américains avaient échoué. Il savait aussi que les États-Unis n'abandonneraient pas pour autant. Il choisit la diplomatie plutôt que la force, mais depuis une position où l'adversaire lui aussi ne pouvait pas l'emporter. Ces 45 minutes aboutirent à un accord oral.
+Coqidu savait que les 181 soldats américains avaient échoué. Il savait aussi que les États-Unis n'abandonneraient pas si facilement. Il choisit la diplomatie plutôt que la force, mais depuis une position où l'adversaire ne pouvait pas non plus l'emporter. Ces 45 minutes aboutirent à un accord oral.
 
 ## Trois clauses, un engagement
 
-L'accord oral du 10 octobre 1867 fut formalisé par un mémorandum écrit le 28 février 1869[^8]. Ce Traité du Cap Sud comportait trois clauses[^10] :
+L'accord oral du 10 octobre 1867 a été consigné dans un mémorandum écrit le 28 février 1869[^8]. Cette alliance de Nanke comporte trois clauses[^10] :
 
-- **Signalisation par drapeau rouge** : les naufragés étrangers hissant un drapeau rouge sur leur voile ou leur mât seraient reconnus comme demandant de l'aide et ne seraient pas attaqués.
-- **Procédure pour le ravitaillement** : les étrangers ayant besoin de ravitaillement devraient suivre une procédure en contactant le chef, et non entrer directement dans les villages.
-- **Non-entrée en montagne** : les étrangers ne pénétreraient pas dans les territoires villageois montagneux des Paiwan.
+- **Reconnaissance du drapeau rouge** : Si des étrangers naufragés hissent un drapeau rouge sur leurs voiles ou leur mât, les membres de la tribu l'identifient comme un signal de détresse et ne les attaquent pas
+- **Procédure pour le ravitaillement** : Si des étrangers ont besoin de ravitaillement, ils doivent suivre la procédure et contacter le chef de tribu, sans entrer directement dans le village
+- **Interdiction d'entrer en territoire montagnard** : Les étrangers ne doivent pas pénétrer dans le territoire des villages de montagne des Paiwan
 
-Cet accord existait en dehors de la juridiction administrative [[Dynastie Qing|Qing]]. Les signataires étaient Tauketok et Le Gendre, représentant respectivement la chefferie des dix-huit communautés de Langqiao et le consulat des États-Unis. Ce n'était pas un traité officiel entre Taïwan et les États-Unis, et les autorités Qing n'y furent jamais associées.
+Cet accord existe en dehors de la sphère administrative de la [cour Qing](/fr/history/qing-dynasty-rule/). Les deux parties signataires sont Coqidu et Lee Sin-de, représentant respectivement la confédération des dix-huit communautés de Langqiao et le consulat des États-Unis ; il ne s'agit pas d'un traité formel entre Taïwan et les États-Unis, la cour Qing n'y ayant pris aucune part du début à la fin.
 
-Ces trois clauses, rédigées avec une grande concision, couvraient les scénarios de confrontation les plus probables entre étrangers et autochtones : le signal de détresse en cas de naufrage, la définition des limites de la procédure de ravitaillement, et le principe de non-entrée dans les territoires montagneux. Chaque clause semblait tirer une leçon concrète de l'incident du Rover.
+Ces trois clauses, d'une grande concision à l'écrit, couvrent pourtant les scénarios où étrangers et membres de la tribu risquent le plus l'affrontement direct : du signal d'identification pour le sauvetage en mer, à la définition des limites de la procédure de ravitaillement, jusqu'au principe de non-entrée en territoire montagnard. Chacune d'elles semble être la concrétisation des leçons tirées de l'incident du Rover.
 
 > **📝 Note du commissaire**
-> La chefferie Seqalu dirigée par Tauketok était un groupe formé par des descendants Puyuma de Zhiben qui avaient migré vers la péninsule de Hengchun plusieurs siècles auparavant et s'étaient progressivement paiwanisés. Zhulabashe (aujourd'hui le village de Lide, canton de Manzhou, comté de Pingtung) était la première des quatre communautés principales, les trois autres étant Shemali, Maozi et Longluan[^9]. Les recherches de la Commission des peuples autochtones indiquent que le Traité du Cap Sud permit à Tauketok de « maintenir son autorité et de consolider la structure des dix-huit communautés ». L'accomplissement diplomatique envers l'extérieur était aussi une consolidation politique envers l'intérieur.
+> La chefferie de Seqaru dirigée par Coqidu est un groupe formé par des descendants des Puyuma de Zhiben qui ont migré vers la péninsule de Hengchun il y a plusieurs centaines d'années et se sont progressivement paiwanisés. La communauté de Zhubushu (aujourd'hui le village de Lide, township de Manzhou, comté de Pingtung) est la première des quatre communautés principales, les trois autres étant Shemali, Maozai et Longluan[^9]. Les recherches du Conseil des peuples autochtones indiquent que l'Alliance de Nanke a permis à Coqidu de « maintenir sa propre autorité et, par là même, de consolider à nouveau la structure des dix-huit communautés ». Un exploit diplomatique vers l'extérieur qui est aussi une consolidation politique vers l'intérieur.
 
-## Les filles messagères
+## Les filles comme émissaires
 
-Après la conclusion de l'accord oral, Tauketok prit une disposition diplomatique inattendue : il envoya deux de ses filles comme messagères pour transmettre la parole. Les recherches documentaires de GJ Taiwan rapportent qu'elles refusèrent de s'agenouiller lors de leur rencontre avec des fonctionnaires Qing[^7].
+Après la conclusion de l'accord oral, Coqidu eut recours à un arrangement diplomatique inattendu : il dépêcha ses deux filles comme émissaires pour transmettre les messages. Selon les recherches documentaires de Juzhen Taiwan, elles refusèrent de s'agenouiller lors de leur rencontre avec des officiels de la dynastie Qing[^7].
 
-Le 4 mars 1872, Le Gendre se rendit pour la dernière fois à Zhulabashe, accompagné d'un photographe — c'était leur troisième rencontre[^8]. Ce fut la dernière image que la relation diplomatique construite entre Le Gendre et Tauketok depuis les années 1860 put laisser.
+Le 4 mars 1872, Le Gendre se rendit pour la dernière fois à Zhujiaobu, accompagné d'un photographe ; il s'agissait de leur troisième rencontre[^8]. C'est le dernier témoignage visuel de la relation diplomatique que Le Gendre et Coqidu avaient construite ensemble depuis les années 1860.
 
-Au moment de se séparer, après avoir parlé, Tauketok dit : « Nous avons assez parlé, il est temps de nous quitter ; ne gaspillons pas cette rencontre si amicale en paroles inutiles. »[^5]
+Au moment de se séparer après leur entretien, Coqidu déclara : « Nous avons assez parlé, il est temps de se quitter, ne gâchons pas une rencontre si amicale en vains mots. »[^5]
 
 ---
 
-1. **1867/03/12** — Le Rover s'échoue aux Sept Étoiles, 14 morts
-2. **1867/06/19** — Échec du débarquement de 181 Américains, le commandant MacKenzie tué
+1. **1867/03/12** — Le Rover s'échoue sur le rocher Qixingyan, 14 morts
+2. **1867/06/19** — Échec du débarquement de 181 soldats américains, le commandant MacKenzie tué
 3. **1867/10/10** — Accord oral de Chuhuo, 45 minutes
-4. **1869/02/28** — Signature du mémorandum écrit du Traité du Cap Sud
-5. **1872/03/04** — Troisième rencontre, Zhulabashe, avec photographe
-6. **1874** — Incident de Mudan, le Japon envoie des troupes à la péninsule de Hengchun
+4. **1869/02/28** — Signature du mémorandum écrit de l'Alliance de Nanke
+5. **1872/03/04** — Troisième rencontre, Zhujiaobu, avec photographe
+6. **1874** — Incident de Mudan, le Japon envoie des troupes sur la péninsule de Hengchun
 
 ---
 
 ## L'autre moitié de l'accord
 
-En 1874, l'Empire du Japon débarqua par mer sur la péninsule de Hengchun, dans ce que l'histoire retint comme l'[[Histoire et mouvement de dénomination des peuples autochtones de Taïwan|Incident de Mudan]].
+En 1874, l'Empire du Japon débarqua depuis la mer sur la péninsule de Hengchun, connu dans l'histoire sous le nom d'[incident de Mudan](/fr/history/indigenous-peoples-history-and-naming-movement/).
 
-L'un des conseillers aux côtés des Japonais était [[Le Gendre]]. Il apporta avec lui toutes les informations accumulées en sept ans sur la péninsule de Hengchun : les routes, l'emplacement des communautés, le nom de chaque chef, la topographie montagneuse. Il apporta aussi un argument juridique qu'il avait depuis longtemps élaboré : les « territoires sauvages » ne relevaient pas de la juridiction [[Dynastie Qing|Qing]] et constituaient une terra nullius (terre sans maître). Cet argument devint ultérieurement le fondement juridique de l'expédition japonaise[^10].
+Parmi les conseillers du côté japonais se trouvait [Charles Le Gendre](/fr/people/charles-le-gendre/). Il apporta avec lui l'ensemble des renseignements accumulés pendant sept ans sur la péninsule de Hengchun : routes, emplacements des communautés tribales, noms des différents chefs, topographie des montagnes. Ainsi que l'argument juridique qu'il avait préparé depuis longtemps : le « territoire » n'appartenait pas à la juridiction de la [dynastie Qing](/fr/history/qing-dynasty-rule/), constituant une _terra nullius_ (terre sans maître). Cet argument devint par la suite la base juridique de l'expédition militaire japonaise[^10].
 
-Le Traité du Cap Sud permit à Tauketok de protéger son peuple contre les représailles américaines. Mais la validité de l'accord était liée aux signataires. Une fois Le Gendre parti, l'accord retombait à zéro. Les connaissances qu'il emportait n'étaient soumises à aucune contrainte et suivaient le plus offrant.
+L'Alliance de Nanke permit à Coqidu de protéger son peuple, l'épargnant des représailles de l'armée américaine. Mais la validité de l'accord n'était liée qu'aux signataires. Une fois Le Gendre parti, l'accord devint caduc. Les connaissances qu'il emportait n'avaient aucune force contraignante ; elles suivaient simplement le plus offrant.
 
-Le lieu de Chuhuo existe encore, les flammes du gaz naturel souterrain brûlent toujours.
+Cet endroit où jaillit le feu existe encore, les flammes de gaz naturel souterraines continuent de brûler.
 
-L'année de la mort de Tauketok n'est pas établie avec certitude dans les sources : certaines indiquent 1872, d'autres 1874[^1].
+L'année du décès de Coqidu n'a pas de réponse définitive dans les sources historiques ; certains disent 1872, d'autres 1874[^1].
 
-« Of course, words we can speak, but who of us can see in each other's heart? »
+« Bien sûr, nous pouvons prononcer des mots, mais qui parmi nous peut voir dans le cœur de l'autre ? »
 
-Cette phrase fut consignée par Le Gendre, prononcée par Tauketok.
+C'est Le Gendre qui a noté cette phrase, prononcée par Coqidu.
 
 ---
 
-## Pour aller plus loin
+## Lectures complémentaires
 
-L'incident du Rover est un carrefour de l'histoire taïwanaise : l'autonomie diplomatique des peuples autochtones, les limites de la souveraineté Qing, l'ingérence de l'impérialisme occidental et les convoitises japonaises sur Taïwan se sont concentrés dans le même espace géographique entre 1867 et 1874.
+L'incident du Rover est un carrefour dans l'histoire de Taïwan : l'autonomie diplomatique des peuples autochtones, les frontières de l'autorité Qing, l'intervention de l'impérialisme occidental, ainsi que les visées du Japon sur Taïwan, se trouvent hautement compressés dans le même espace géographique durant les sept années 1867-1874.
 
-Le récit de cet article se concentre sur la perspective de Tauketok, mais chaque fil tendu mène ailleurs. L'histoire de Le Gendre a ses propres amont et aval, la réponse Qing « ne figurent pas sur nos registres » est un microcosme de l'ambiguïté frontalière de toute la période de domination Qing à Taïwan, et l'identité des Seqalu a pris un autre chemin un siècle plus tard.
+Le récit de cet article se concentre sur la perspective de Coqidu, mais chaque fil conduit ailleurs. L'histoire de Li Xiande a sa propre chronologie ; la réponse du Qing « ne figure pas sur la carte » est le reflet en miniature des frontières floues de toute l'ère de gouvernance de Taïwan ; l'identité des Skaro a, un siècle plus tard, emprunté une autre voie.
 
-Les entrées suivantes complètent cet article depuis leurs propres angles :
+Les entrées ci-dessous complètent cet article sous leurs angles respectifs :
 
-- [Le Gendre](/people/Le Gendre) : Le consul américain qui signa le traité avec Tauketok, puis passa au service du gouvernement japonais comme conseiller. Les articles de la série C-1 abordent la même histoire depuis la perspective de Le Gendre.
-- [Dynastie Qing](/history/Dynastie Qing) : La réponse du gouverneur général « ne figurent pas sur nos registres » lors de l'incident du Rover prend une signification plus profonde dans le contexte des problèmes frontaliers de la période Qing à Taïwan.
-- [Histoire et mouvement de dénomination des peuples autochtones de Taïwan](/history/Histoire-et-mouvement-de-dénomination-des-peuples-autochtones-de-Taïwan) : L'identité contemporaine des Seqalu, radicalement différente de la classification « sauvages bruts » de la période Qing, et le récit qui se déploie au même endroit.
+- [Li Xiande](/fr/people/charles-le-gendre) : consul américain ayant traité avec Coqidu, devenu par la suite conseiller du gouvernement japonais. La série d'articles C-1 examine la même période sous l'angle de Li Xiande.
+- [Époque Qing à Taïwan](/fr/history/qing-dynasty-rule) : la réponse du gouverneur-général du Fujian et du Zhejiang « ne figure pas sur la carte » lors de l'incident du Rover prend une signification plus profonde dans le contexte des questions frontalières sous l'administration Qing.
+- [Histoire des peuples autochtones de Taïwan et mouvement pour la rectification des noms](/fr/history/indigenous-peoples-history-and-naming-movement) : l'identité contemporaine des Skaro diffère radicalement de la classification en « sauvages non soumis » (shengfan) sous les Qing ; les deux récits se déploient sur un même territoire.
 
 ## Références
 
-[^1]: [Wikipédia : Tauketok](https://zh.wikipedia.org/zh-tw/%E5%8D%93%E6%9D%9E%E7%AF%A4) — Données biographiques et controverse sur l'année de décès (1872 ou 1874)
+[^1]: [Wikipédia : Coqidu](https://zh.wikipedia.org/zh-tw/%E5%8D%93%E6%9D%9E%E7%AF%A4) — Données biographiques et controverse sur l'année de décès (1872 ou 1874)
 
 [^2]: [Wikipédia : Incident du Rover](https://zh.wikipedia.org/zh-tw/%E7%BE%85%E7%99%BC%E8%99%9F%E4%BA%8B%E4%BB%B6) — Date du naufrage, lieu de l'échouage, nombre de morts
 
-[^3]: [The News Lens : L'incident du Rover et le Traité du Cap Sud confirment que l'est de Taïwan n'appartenait pas à la dynastie Qing](https://www.thenewslens.com/article/135149) — Citation de la réponse du gouverneur général du Fujian et du Zhejiang
+[^3]: [TNL Analyse clé : L'incident du Rover et l'Alliance de Nanke, confirmant que l'est de Taïwan n'appartenait pas à la dynastie Qing](https://www.thenewslens.com/article/135149) — Citation de la réponse originale du gouverneur général du Fujian et du Zhejiang
 
-[^4]: [Wikipedia: Rover incident](https://en.wikipedia.org/wiki/Rover_incident) — Échec du débarquement des 181 hommes de l'USS Hartford, mort de MacKenzie (1867-06-19)
+[^4]: [Wikipédia : Incident du Rover](https://en.wikipedia.org/wiki/Rover_incident) — Échec du débarquement de 181 hommes de l'USS Hartford, mort de MacKenzie (19 juin 1867)
 
-[^5]: [Revue électronique de littérature autochtone : Le général Le Gendre et le chef Tauketok](https://ihc.cip.gov.tw/EJournal/EJournalCat/141) — Trois citations de Tauketok dans le rapport de Le Gendre à l'ambassadeur des États-Unis du 8 novembre 1867
+[^5]: [Revue électronique des documents des peuples autochtones : Le général Charles Le Gendre et le chef Coqidu](https://ihc.cip.gov.tw/EJournal/EJournalCat/141) — Trois citations de Coqidu extraites du rapport du 8 novembre 1867 de Le Gendre au ministre des États-Unis
 
-[^6]: [Sinica : Les révélations archéologiques de l'incident du Rover](https://research.sinica.edu.tw/seqalu-paiwan-rover-formosa-archaeology-abandoned-village/) — Rapport sur la découverte de pièces d'argent mexicaines espagnoles et de céramiques asiatiques à Kulaljuc
+[^6]: [Yan Zhi You Wu : Dévoilement archéologique de l'incident du Rover](https://research.sinica.edu.tw/seqalu-paiwan-rover-formosa-archaeology-abandoned-village/) — Rapport de fouille sur les pièces d'argent mexicaines espagnoles et la céramique asiatique mises au jour à Guizailu
 
-[^7]: [GJ Taiwan : Tauketok dans les documents et ses trois rencontres avec Le Gendre](https://www.gjtaiwan.com/new/?p=89735) — Description physique de Tauketok (citée dans le rapport de Le Gendre) ; mention des filles messagères
+[^7]: [Juzhen Taiwan : Coqidu dans les documents et ses trois rencontres avec Le Gendre](https://www.gjtaiwan.com/new/?p=89735) — Description physique de Coqidu (citée du rapport de Le Gendre) ; mention de l'envoyée de sa fille
 
-[^8]: [Revue électronique de littérature autochtone : De l'incident du Rover au Traité du Cap Sud](https://ihc.cip.gov.tw/EJournal/EJournalCat/487) — Dates des trois rencontres, mémorandum écrit du 1869-02-28, troisième rencontre avec photographe
+[^8]: [Revue électronique des documents des peuples autochtones : De l'incident du Rover à l'Alliance de Nanke](https://ihc.cip.gov.tw/EJournal/EJournalCat/487) — Dates des trois rencontres, mémorandum écrit du 28 février 1869, présence d'un photographe lors de la troisième
 
-[^9]: [Wikipédia : Seqalu](https://zh.wikipedia.org/zh-tw/%E6%96%AF%E5%8D%A1%E7%BE%85%E4%BA%BA) — Origine des Seqalu et les quatre communautés principales
+[^9]: [Wikipédia : Peuple Skaro](https://zh.wikipedia.org/zh-tw/%E6%96%AF%E5%8D%A1%E7%BE%85%E4%BA%BA) — Origine des Skaro et leurs quatre villages principaux
 
-[^10]: [Wikipédia : Traité du Cap Sud](https://zh.wikipedia.org/wiki/%E5%8D%97%E5%B2%AC%E4%B9%8B%E7%9B%9F) — Contenu des trois clauses ; argument de la terra nullius et fondement juridique de l'incident de Mudan
+[^10]: [Wikipédia : Alliance de Nanke](https://zh.wikipedia.org/wiki/%E5%8D%97%E5%B2%AC%E4%B9%8B%E7%9B%9F) — Contenu des trois clauses ; argument du terra nullius et base juridique de l'incident de Mudan

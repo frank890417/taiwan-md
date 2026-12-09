@@ -1,16 +1,16 @@
 ---
-title: 'La prosa de Taiwán: un paisaje literario reescrito por escritoras'
-description: 'Desde la nostalgia del emigrante hasta la identidad local, desde el escritor masculino al panorama literario dominado por las mujeres. ¿Cómo se ha convertido esta forma literaria, tan cercana a la vida pero difícil de definir, en el depósito de la memoria emocional de los taiwaneses?'
+title: 'Prosa taiwanesa'
+description: 'En 1954, Qi Jun publicó la primera colección de ensayos titulada "Qin Xin", centrada en los platos cocinados por su madre, las charlas con los vecinos y los bocadillos de su infancia, demostrando que los pequeños detalles pueden portar emociones profundas y memoria cultural. Desde entonces, escritoras como Lin Hai-yin, Lin Wen-yueh, Chang Hsiao-feng y Jian Zhen han liderado esta forma literaria tan cercana a la vida cotidiana. Más allá del relato de lo cotidiano, existen también las crónicas de la naturaleza de Liu Ke-xiang y Wu Ming-yi, así como la literatura gastronómica de Jiao Tong y Tsai Chu-er; la cercanía propia de las cartas y diarios, junto al apoyo de la cultura de los suplementos literarios, son las razones profundas de este cambio de paradigma de género.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'prosa',
     'literatura',
-    'historia literaria de Taiwán',
+    'historia de la literatura taiwanesa',
     'escritoras',
-    'escritura cotidiana',
-    'escritura natural',
+    'relatos de la vida cotidiana',
+    'crónicas de la naturaleza',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣散文.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:9f56c23ee6489760'
 sourceBodyHash: 'sha256:2c9c292fec3fdb34'
-translatedAt: '2026-11-17T22:23:31.863393+00:00'
+translatedAt: '2026-12-09T02:13:28.506368+00:00'
 ---
 
 # La prosa de Taiwán: un paisaje literario reescrito por escritoras

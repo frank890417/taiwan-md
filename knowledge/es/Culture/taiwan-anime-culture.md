@@ -1,31 +1,31 @@
 ---
-title: 'La cultura del anime y el manga en Taiwán'
-description: '"Doraemon", "Slam Dunk" y "Sailor Moon" fueron el lenguaje común de los adolescentes taiwaneses en las décadas de 1980 y 1990; el Fancy Frontier (FF), el mayor evento de doujinshi de Taiwán, se celebra desde 1999 y ha superado las 40 ediciones, atrayendo a más de cien mil personas por evento; el doujinshi y el cosplay formaron a los creadores de "Detention" y "Devotion" — la cultura del anime y el manga en Taiwán no es una imitación del entretenimiento extranjero, sino la memoria compartida de dos generaciones y un terreno fértil para la creatividad.'
+title: 'Cultura del anime y manga en Taiwán'
+description: 'En octubre de 1979, la cadena TTV emitió por primera vez la versión doblada al mandarín de "Mazinger Z", marcando el inicio de una era donde el anime japonés se convirtió en el trasfondo de crecimiento de varias generaciones; "Slam Dunk" y "Sailor Moon" son recuerdos compartidos de la etapa escolar. En 1999, un grupo de aficionados organizó el primer KaTi Festival de Anime en la Universidad Nacional de Taiwán, el cual ha superado las 40 ediciones y atrae a más de cien mil personas en cada evento. El término "otaku" ha pasado de ser una palabra despectiva a convertirse en una identidad cultural neutra o incluso positiva, mientras que los fanzines (doujinshi) sirven como la plataforma de práctica con menor riesgo: muchos miembros de los equipos creativos de "Detention" y "Devotion" tienen antecedentes en la creación de contenido fan. Esta cultura otaku, aparentemente no convencional, ha formado a la próxima generación de talentos para la industria creativa.'
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '網路文化'
 tags:
   [
-    'anime',
+    'anime y manga',
     'cultura otaku',
     'cosplay',
-    'doujinshi',
-    'Fancy Frontier',
+    'fanzines',
+    'KaTi Festival de Anime',
     'FF',
     'VTuber',
     'subcultura',
   ]
-readingTime: 9
+subcategory: '網路文化'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
-featured: false
+difficulty: 'beginner'
+readingTime: 9
 translatedFrom: 'Culture/台灣動漫文化.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:4f2929a499d24ac8'
 sourceBodyHash: 'sha256:87f8032127a53d42'
-translatedAt: '2026-05-24T05:06:33+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-09T02:03:49.213810+00:00'
 ---
 
 # La cultura del anime y el manga en Taiwán

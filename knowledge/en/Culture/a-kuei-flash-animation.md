@@ -1,16 +1,16 @@
 ---
-title: 'Ah Gui Animation: How a Flash Character Entered Taiwan’s Computer Classes, Records, and Public Health Campaigns'
-description: 'In 1999, Chang Jung-kuei and Chunshuitang created Ah Gui, a round-faced character with a distinctive voice, using Flash. From forwarded short videos, Ah Gui expanded into records, films, Japanese websites, and SARS public health campaigns. The question Ah Gui leaves us is: when a website stops updating, what keeps an online character alive in Taiwan’s memory?'
+title: 'A-Gui Animation: How a Flash Character Entered Taiwanese Computer Classes, Albums, and Epidemic Prevention Campaigns'
+description: "In 1999, Chang Jung-kuei founded Chun Shui Tang Technology Entertainment and created A-Gui — a round-faced character with a distinctive voice — using Flash. The short animations, each just a few minutes long, spread easily among classmates. The 2001 album 'A-Gui's Happy Paradise' put the character's fate to a netizen vote with the slogan 'One person, one vote to save A-Gui,' crashing the servers multiple times. A-Gui also starred in the film 'A-Gui Hammers You,' launched Japanese and Chinese websites, and in 2003 taught children to wear masks, wash hands, and take ear temperatures through 'A-Gui's Anti-SARS Secrets.' Today the official website is no longer updated, yet many still recognize the character by its voice and a handful of clips."
 date: 2026-09-02
 category: 'Culture'
 tags:
   [
-    'Ah Gui Animation',
+    'A-Gui Animation',
     'Flash',
-    'Chunshuitang',
+    'Chun Shui Tang',
     'Chang Jung-kuei',
     'Internet Culture',
-    'Taiwan Animation',
+    'Taiwanese Animation',
   ]
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '「全球首部全 Flash 電影」與「亞洲十大傑出人物」均以資料來源的記錄方式保守轉述，避免把跨來源的宣稱寫成無爭議定論。'
   whos_pushing_back: '熟悉 Flash 歷史的人可能認為阿貴的技術創新被高估。保存研究者也會提醒，官方網站停止更新後，社群記憶不能代替原始檔案。'
 translatedFrom: 'Culture/阿貴動畫.md'
-sourceCommitSha: '8730173b1'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:e24d7260c5b6a2bc'
 sourceBodyHash: 'sha256:00444a759deb7a89'
-translatedAt: '2026-09-10T23:37:20+08:00'
+translatedAt: '2026-12-09T05:14:43.725870+00:00'
 ---
 
 > **30-Second Overview:** In 1999, Chang Jung-kuei and Chunshuitang created Ah Gui using Flash. This round-faced character with a distinctive voice first circulated as forwarded online shorts, later entering online games, records, films, Japanese websites, and even becoming the star of SARS prevention campaigns in 2003. What makes Ah Gui most memorable is not that it was once ubiquitous, but that it allowed Taiwan’s people to see for the first time: an online character can be raised together by its audience, yet may be left with only its voice and fragments once the website stops updating. [^1] [^2] [^3]

@@ -1,29 +1,30 @@
 ---
-title: "NET: From Export Overstock to the National Wardrobe—The Story of Taiwan's Most Mysterious Local Apparel Brand"
-description: "Established in 1991, NET began with export overstock from Keelung's 'Housewife Market.' For thirty years, it has survived amidst the pressure of fast fashion. It is not only the local apparel brand with the most stores across Taiwan, but also a commercial legend embodying warmth for Taiwanese people due to its continuous 15 years of 'store donations' and the recent property rights dispute at Keelung East Coast Plaza."
+title: "NET: From Export Surplus to National Wardrobe, Taiwan's Most Mysterious Local Apparel Brand"
+description: 'In the late 1960s, Huang Teng-long, who came from a farming family in Dongshi, Yunlin, founded "Housewife Mall" in Keelung to sell leftover export stock. In 1991, he established his own brand, NET, opening its first store on Nanjing East Road in Taipei, and fully rebranded Housewife Mall in 1993. After international fast-fashion brands entered Taiwan, the company took over the shuttered veteran Eastern District restaurant Yongfu Lou in 2019 with a monthly rent of NT$3.2 million; by 2024, its revenue exceeded NT$8 billion. Since 2009, they have closed their stores for one hour every Lunar New Year to serve children from underprivileged families, and in early 2024, the company entered a legal battle with the Keelung City Government over the ownership of Keelung East Coast Plaza.'
 date: 2026-07-22
-author: 'Taiwan.md Contributors'
 category: 'Economy'
-subcategory: '企業列傳'
 tags:
   [
     'NET',
-    'Taiwan Brand',
+    'Taiwanese Brand',
     'Apparel Industry',
     'Social Enterprise',
     'Keelung East Coast Plaza',
   ]
-readingTime: 28
+subcategory: '企業列傳'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-07-22
 lastHumanReview: false
-featured: false
+readingTime: 28
+relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/NET.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:34ffbb88716e1c90'
 sourceBodyHash: 'sha256:401833a7ed0b48dd'
-translatedAt: '2026-07-23T23:06:50+08:00'
+translatedAt: '2026-12-09T03:12:19.945644+00:00'
 ---
 
 > **30 Second Overview:** Taiwan's local apparel brand, NET (Zhu Fu Clothing), originated from the "Housewife Market" of the 1960s. Led by founder Huang Teng-lung, it has successfully survived even after international giants like Uniqlo and Zara entered the market. What is most recognizable about NET is not its design sensibility, but its quiet yet profound social responsibility—donating clothes to underprivileged children for 15 consecutive years. However, this usually low-key enterprise recently found itself in a rare legal battle with the government over property rights at Keelung East Coast Plaza, showcasing its brand's "gentle yet resilient" core.

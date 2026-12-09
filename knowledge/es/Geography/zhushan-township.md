@@ -1,20 +1,20 @@
 ---
-title: 'Zhushan: la primera ciudad de las montañas, que luego entregó su nombre al bambú'
-description: 'Zhushan, en el suroeste de la provincia de Nantou, fue la sede del condado de Yunlin y la "primera ciudad de las montañas"; en 1920 cambió su nombre debido a sus densos bosques de bambú.'
+title: 'Zhushan: La primera ciudad de la zona montañosa, cuyo nombre fue entregado al bambú'
+description: 'En 1886, cuando se estableció el condado de Yunlin, la capital del condado se encontraba en Linjipu, a la orilla sur del río Zhuoshui, por lo que se le conocía como la "primera ciudad de la zona montañosa". Tras las inundaciones del río Zhuoshui en 1893, la capital se trasladó a Douliu, y no fue hasta 1920 cuando este lugar cambió su nombre a Zhushan debido a sus densos bosques de bambú. Sin embargo, el bambú ya formaba parte de la vida cotidiana de este pequeño pueblo de Nantou mucho antes del cambio de nombre; durante la dinastía Qing, los barqueros utilizaban balsas de bambú para transportar materiales. Durante el período de ocupación japonesa, se estableció un centro de aprendizaje de artesanías de bambú, y en 2015, el segundo piso de la antigua estación de autobuses fue decorado con un techo tejido con 5,500 tiras de bambú. En este mismo pueblo también convergen la historia de los asentamientos de Ming Zheng y el conflicto con el pueblo Tsou de Lufudu, el refugio de Yongji, los templos Lianxing y Zinan, y el terremoto del 921.'
 date: 2026-11-01
 category: 'Geography'
 tags:
   [
     'Zhushan',
-    'Nantou',
-    'Lin-yi-pu',
-    'sede de Yunlin',
-    'tejido de bambú',
-    'Zinan Temple',
-    'Lianxing Temple',
-    'Yongji Yidu',
-    'terremoto del 921',
-    'regeneración local',
+    'Condado de Nantou',
+    'Linjipu',
+    'Antigua capital de Yunlin',
+    'Tejido de bambú',
+    'Templo Zinan',
+    'Templo Lianxing',
+    'Refugio de Yongji',
+    'Terremoto del 921',
+    'Revitalización local',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
@@ -29,10 +29,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Geography/竹山鎮.md'
-sourceCommitSha: '036975f23'
-sourceContentHash: 'sha256:0d139b37b2b76ae2'
+sourceCommitSha: '7ee64d7512'
+sourceContentHash: 'sha256:c7fb3b17bd5abd56'
 sourceBodyHash: 'sha256:9c545fc3c704ac06'
-translatedAt: '2026-11-03T20:21:59+08:00'
+translatedAt: '2026-12-09T03:14:06.693890+00:00'
 ---
 
 > **Resumen en 30 segundos:** El municipio de Zhushan se encuentra en el suroeste de la provincia de Nantou, en la orilla sur del río Zhuoshui y la orilla este del río Qingshui. Con una superficie de aproximadamente 247 km², es el segundo municipio más grande de Taiwán; en septiembre de 2026, su población registrada era de 49.392 personas. [^1] [^2] Durante la dinastía Qing se llamaba Lin-yi-pu (林圯埔). En 1886, cuando se estableció el condado de Yunlin, la capital del condado se situó aquí, por lo que se le conocía como la "primera ciudad de las montañas"; no fue hasta 1920 cuando cambió su nombre a "Zhushan" (竹山) debido a la abundancia de bosques de bambú cercanos. [^1] Este artículo comienza por su nombre para situar el asentamiento, los cruces de ríos, el culto a Mazu y Tudigong, el tejido de bambú, el terremoto y la remodelación de una antigua estación de autobuses en un mismo hilo temporal.
@@ -97,22 +97,22 @@ La capital del condado como "primera ciudad de las montañas" solo duró siete a
 
 ## Referencias
 
-[^1]: [Wikipedia: Municipio de Zhushan (Taiwán)](<https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%8E%AE_(%E5%8F%B0%E7%81%A3)>) — Superficie de aprox. 247 km², segundo municipio más grande de Taiwán; Lin-yi lideró la colonización con 200 personas en 1665, muerte en ataque en octubre de 1668 dando origen al nombre "Lin-yi-pu", diversas grafías del nombre de Lin-yi; capital de Yunlin en Yunlin-li en 1886 y traslado a Douliu en 1893; cambio de nombre a Zhushan en 1920 por los bosques de bambú; integración en Nantou en 1950; el templo Lianxing registra su fundación en 1742; las antorchas de tubos de bambú del festival de Zhushan.
+[^1]: [Wikipedia: Zhushan (Taiwán)](<https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%8E%AE_(%E5%8F%B0%E7%81%A3)>) — Con una superficie de aproximadamente 247 km², es el segundo municipio más grande de Taiwán; en 1665, Lin Yi lideró a 200 colonos para iniciar el cultivo, y falleció tras un ataque en octubre de 1668, lo que dio origen al nombre "Lin Yi Pu"; existen diversas formas de escribir el nombre de Lin Yi; en 1886, la sede del condado de Yunlin se estableció en Yunlin Li, y en 1893 se trasladó a Douliu; en 1920, cambió su nombre a Zhushan debido a la densa vegetación de bambú; en 1950, fue asignado al condado de Nantou; el templo Lianxing Gong está registrado con fecha de 1742; las antorchas de tubos de bambú durante el festival de Yuanxiao en Zhushan.
 
-[^2]: [Oficina de Registro Civil del Municipio de Zhushan, Nantou](https://jshr.nantou.gov.tw/) — Estadísticas poblacionales: septiembre del año 115 de la República de China (2026), 28 barrios, 476 vecindarios, 21.087 hogares, población total de 49.392 personas.
+[^2]: [Oficina de Registro Civil de la Ciudad de Zhushan, Condado de Nantou](https://jshr.nantou.gov.tw/) — Estadísticas poblacionales de la página principal: en septiembre del año 115 de la República de China (2026), cuenta con 28 vecindarios y 476 comunidades, 21,087 hogares y una población total de 49,392 personas.
 
-[^3]: [Wikipedia: Estela de Yongji Yidu](https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E6%BF%9F%E7%BE%A9%E6%B8%A1%E7%A2%91) — Erigida en 1779 frente al templo Zinan en Sheliao y el templo Fuxing en Zhuoshui; la inscripción describe el río Zhuoshui como «tan impetuoso como el Río Amarillo»; la última barca debía realizar el cruce incluso con un solo pasajero; puentes de bambú temporales en época seca; gestionado por el gobierno japonés desde 1911 hasta la finalización del puente colgante de Jiji en 1934.
+[^3]: [Wikipedia: Estela de la Caridad de Yongji](https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E6%BF%9F%E7%BE%A9%E6%B8%A1%E7%A2%91) — Erigida en 1879 en el Templo Zinan de Sheliao y en el Templo Fuxing de Zhuoshui; la inscripción describe al río Zhuoshui como "con una fuerza similar al Río Amarillo"; incluso si el último bote solo transportaba a una persona, debía realizar el cruce; durante la estación seca se instalaban puentes temporales de bambú; el gobierno japonés asumió su gestión en 1911 y cesó tras la finalización del puente colgante de Jiji en 1934.
 
-[^4]: [Wikipedia: Templo Lianxing de Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%80%A3%E8%88%88%E5%AE%AE) — Trasladado desde el Templo Chao-tian de Beigang en 1756, originalmente llamado Tianshang Gong; estela contra la extorsión a barqueros de bambú de 1824; Mazu de rostro negro establecida permanentemente en Lianxing desde 1912; declarado monumento histórico provincial el 9 de agosto de 2000.
+[^4]: [Wikipedia: Templo Lianxing Gong de Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%80%A3%E8%88%88%E5%AE%AE) — En 1756, recibió una rama espiritual del Templo Chaotian de Beigang y originalmente se llamó Templo Tianshang; en 1824, se erigió una estela prohibiendo la extorsión a los transportistas de balsas de bambú; la Mazu de Cara Negra reside permanentemente en el templo Lianxing Gong desde 1912; fue declarado monumento histórico del condado el 9 de agosto de 2000.
 
-[^5]: [Wikipedia: Templo Zinan de Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE) — Construido en 1745 por residentes de Sheliao y Houpu-zai, dedicado a Tudigong; préstamo de dinero mediante _jiaobei_ hasta NT$600; uno de los tres grandes templos de Tudigong junto con Nanshan Fude y Fu'an; las tradiciones de "beber vino de Ding" y el "préstamo de dinero" son patrimonio cultural folclórico.
+[^5]: [Wikipedia: Templo Zinan de Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE) — Construido en 1745 mediante donaciones de los residentes de Sheliao y Houpu-zai, dedicado principalmente al Dios de la Tierra (Fude Zhengshen); el préstamo de dinero para la fortuna mediante el lanzamiento de bloques de adivinación (jiaobei) puede ser de hasta NT$600; junto con el Templo Nanshan Fude en Hongludi y el Templo Fu'an en Checheng, forma parte de los tres grandes templos del Dios de la Tierra; la tradición de "beber vino de tributo" en el Templo Zinan de Zhushan y el "préstamo de dinero" son considerados patrimonio cultural folclórico.
 
-[^6]: [Revista Guanghua de Taiwán: Ver Zhushan, la pedagogía de la regeneración local de He Pei-chun (Tseng Lan-shu, mayo de 2019)](https://www.taiwan-panorama.com/Articles/Details?CatId=10&Guid=f9d2d545-4a2d-4811-a4f7-3e0e7216f511) — Bosques de bambú en Zhushan y centro de distribución en los años 70-80; reducción de población de 80.000 a 50.000 según He Pei-chun, emigración tras el 921 y desvío de turistas por la nueva vía de acceso; fundación de Pequeño Pueblo Creativo en 2010 con alquiler de vivienda por NT$7.000 al mes para intercambio de habilidades; remodelación del segundo piso de la estación de Taixi con 5.500 tiras de bambú en 2015; restablecimiento del servicio de autobuses y heladería en 2019; núcleo de emprendimiento juvenil.
+[^6]: [Revista Guanghua de Taiwán: Ver Zhushan, la teoría del renacimiento de un pequeño pueblo por He Peijun (Tseng Lan-shu, mayo de 2019)](https://www.taiwan-panorama.com/Articles/Details?CatId=10&Guid=f9d2d545-4a2d-4811-a4f7-3e0e7216f511) — Zhushan contaba con bosques de cinco a seis mil hectáreas de bambú y fue un centro de distribución de madera de bambú en las décadas de 1970 y 1980; He Peijun señala que la población disminuyó de 80,000 a 50,000 habitantes, hubo migración tras el terremoto de 921 y la autopista rodeó el centro del pueblo; en 2010 se fundó la industria cultural creativa local, con un sistema de alojamiento por intercambio que costaba NT$7,000 mensuales; en 2015, se remodeló el segundo piso de la terminal de Taixi utilizando 5,500 láminas de bambú para crear el Jardín de Bambú Verde; en 2019 se restauró el servicio de autobuses y la heladería Taixi; un núcleo de emprendimiento juvenil.
 
-[^7]: [Wikipedia: Huang Tu-shan](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — Nacido en Nantou en 1926, ingresó en el Centro de Aprendizaje de Artesanía de Bambú del Distrito de Zhushan en 1939 bajo la tutela de Ikeda y Nijin; trabajó en el Instituto de Artesanía de Nantou (actual Centro de Investigación y Desarrollo de la Artesanía de Taiwán) desde 1964; Premio Nacional a los Logros en Artesanía en 2008, preservador del arte tradicional del tejido de bambú en 2010; falleció el 23 de diciembre de 2020 a los 94 años.
+[^7]: [Wikipedia: Huang Tu-shan](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — Nacido en Nantou en 1926, ingresó en 1939 al Instituto de Aprendizaje de Artesanía de Bambú del Distrito de Zhushan, siendo discípulo de Ikeda y Ershen; desde 1964 trabajó en el Instituto de Investigación de Artesanía de Nantou (actual Centro de Investigación y Desarrollo de la Artesanía de Taiwán); recibió el Premio Nacional a los Logros en Artesanía en 2008 y fue reconocido como preservador de la técnica tradicional de tejido de bambú en 2010; falleció el 23 de diciembre de 2020 a la edad de 94 años.
 
-[^8]: [Wikipedia: Terremoto del 921](https://zh.wikipedia.org/zh-tw/921%E5%A4%A7%E5%9C%B0%E9%9C%87) — La falla de Chelongpu se extiende desde Tongtou, Nantou hacia el norte pasando por Zhushan; según el registro del municipio de Zhushan: 118 fallecidos, 49 heridos graves, 2.711 casas destruidas totalmente y 2.973 parcialmente, destrucción total en Jishan, colapso de unas treinta casas en Yushan Xincheng; inauguración del Parque de Preservación de la Falla de Chelongpu el 30 de enero de 2013.
+[^8]: [Wikipedia: Terremoto de 921](https://zh.wikipedia.org/zh-tw/921%E5%A4%A7%E5%9C%B0%E9%9C%87) — La falla de Chelongpu se extiende desde Tongtou, Nantou, hacia el norte pasando por Zhushan; según el "Registro del Terremoto de 921 en la Ciudad de Zhushan" de la oficina municipal: 118 personas fallecieron en todo el municipio, 49 resultaron gravemente heridas, 2,711 hogares colapsaron totalmente y 2,973 sufrieron daños parciales; las viviendas en los caminos de montaña de Jishan fueron completamente destruidas y unas treinta casas en Yushan Xincheng colapsaron totalmente; el Parque de Preservación de la Falla de Chelongpu se inauguró el 30 de enero de 2013.
 
-[^9]: [Revista View Magazine: El alojamiento más bello de Taiwán, "El patio del cielo" entre montañas y bosques (22-03-2014)](https://www.gvm.com.tw/article/25835) — Ubicado en la zona de Dashan, Zhushan, fundado en 2005 a partir de una antigua casa tradicional restaurada por He Pei-chun y su primo Gu Meng-wei.
+[^9]: [Revista View Magazine: La casa de huéspedes más hermosa de Taiwán, "El Patio del Cielo" entre montañas y bosques (22-03-2014)](https://www.gvm.com.tw/article/25835) — El Patio del Cielo se encuentra en la zona de Dashan, en la ciudad de Zhushan; fue fundado en 2005 tras ser una antigua casa centenaria abandonada, restaurada por He Peijun y su primo Gu Meng-wei.
 
-[^10]: [Future City @天下: Antigua estación convertida en heladería atrae a 600 personas para intercambio de alojamiento (08-10-2019)](https://futurecity.cw.com.tw/article/1002) — Compartido por He Pei-chun en un foro de innovación urbana: más de 600 personas en el primer año de intercambio, creación de 12 cortometrajes, 4 productos creativos y 2 sitios web; remodelación de la estación con más de 5.500 tiras de bambú para el restaurante del segundo piso y la heladería del primero; regreso de los autobuses a la estación.
+[^10]: [Future City @天下: Una antigua estación convertida en heladería atrae a 600 personas para alojamiento de intercambio (08-10-2019)](https://futurecity.cw.com.tw/article/1002) — He Peijun compartió su experiencia en un salón de innovación de gobernanza urbana: su especialidad es el intercambio de alojamiento, con más de 600 personas en el primer año, completando 12 microfilmes, 4 productos creativos y 2 sitios web; utilizó más de 5,500 láminas de bambú para remodelar el restaurante del segundo piso y la heladería del primero de la estación; los autobuses han vuelto a pasar por la estación.

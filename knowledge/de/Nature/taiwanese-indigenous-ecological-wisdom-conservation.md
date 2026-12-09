@@ -1,14 +1,14 @@
 ---
-title: 'Taiwans indigenes Umweltwissen und Naturschutz'
-description: 'Erörtert das traditionelle ökologische Wissen der taiwanesischen indigenen Völker, das über Jahrtausende angesammelt wurde, und seinen Wert für den modernen Umweltschutz'
+title: 'Ökologische Weisheit und Naturschutz der indigenen Völker Taiwans'
+description: 'Traditionelles ökologisches Wissen (TEK) umfasst die Beobachtung der natürlichen Umwelt, Regeln für Ressourcenmanagement und eine symbiotische Lebensweise. Es ist ein Wissenssystem, das die indigenen Völker Taiwans über Jahrtausende entwickelt haben. Die Tao (Da Wu) richten ihren Fischfang und Fangverbote nach der Fliegfisch-Saison aus, die Jagdethik der Bunun verbietet die Jagd auf trächtige Weibchen, und die Atayal unterteilen die Bergwälder in vier Verwaltungsstufen. Das Dorf Smangus entwickelt Ökotourismus durch gemeinschaftliche Bewirtschaftung; die traditionelle Jagd steht jedoch zwischen den Beschränkungen des „Wildtierschutzgesetzes“ und den Garantien des „Grundgesetzes der indigenen Völker“. Die Regierung beginnt, Ko-Management-Mechanismen zu erforschen.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'Indigener Völker',
-    'Umweltwissen',
+    'Indigene Völker',
+    'Ökologische Weisheit',
     'Naturschutz',
-    'traditionelles Wissen',
+    'Traditionelles Wissen',
     'Satoyama-Initiative',
     'Jagdkultur',
     'Nachhaltige Entwicklung',
@@ -22,10 +22,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣原住民生態智慧與環境保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d162c579da0f2b9c'
 sourceBodyHash: 'sha256:e7b3f8c1b339cc47'
-translatedAt: '2026-11-05T23:56:02.922708+00:00'
+translatedAt: '2026-12-09T05:28:42.601395+00:00'
 ---
 
 # Taiwans indigenes Umweltwissen und Naturschutz

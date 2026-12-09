@@ -1,6 +1,6 @@
 ---
 title: 'Taiwanese Enterprises: Chunghwa Telecom'
-description: "Reformed from the Directorate General of Telecommunications under the Ministry of Transportation and Communications, established in 1996, and fully privatized in 2005, this is Taiwan's largest telecommunications operator. In 2024, it recorded revenue of NT$230.03 billion with a market capitalization of nearly NT$1 trillion and approximately 30,000 employees. It holds over 90% of the landline market share and ranks first in Taiwan with about 12 million mobile users. In recent years, the industry leader has actively pivoted toward three emerging sectors—cloud services, IDC, and cybersecurity—each growing by over 50% annually, serving as critical infrastructure supporting Taiwan's digital resilience."
+description: 'On July 1, 1996, the Directorate General of Telecommunications under the Ministry of Transportation and Communications was restructured into Chunghwa Telecom. This state-owned enterprise, which once held a monopoly on fixed-line networks, completed its privatization in August 2005 when government ownership fell below 50%. In 2024, its revenue reached NT$230.03 billion; while its market share of landline telephony exceeds 90%, fixed-line voice revenue has dropped to a single-digit percentage of total revenue. This gap is being filled by cloud services (up 46% YoY), IDC (up 62%), and cybersecurity (up 56%). The transition from providing "pipelines" to integrating "solutions" took approximately ten years, and its competitors have expanded from telecom peers to international tech giants like Google and Amazon.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：中華電信.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:dd196b4a3bebe6fe'
 sourceBodyHash: 'sha256:85923df8ecf92741'
-translatedAt: '2026-10-15T20:38:26.804391+00:00'
+translatedAt: '2026-12-09T02:38:43.397180+00:00'
 ---
 
 > **30-Second Overview**

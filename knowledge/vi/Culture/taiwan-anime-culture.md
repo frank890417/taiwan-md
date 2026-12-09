@@ -1,18 +1,18 @@
 ---
-title: 'Văn hóa anime Đài Loan'
-description: 'Doraemon, Slam Dunk, Sailor Moon là ngôn ngữ chung của thanh niên Đài Loan những năm 1980-90; Fancy Frontier từ 1999 đến nay đã tổ chức hơn 40 lần, mỗi lần thu hút chục vạn người; manga đồng nhân và cosplay tạo dựng những tác giả của "Đà Nẵng của bóng ma" "Đông nguyện"——văn hóa anime Đài Loan không phải bắt chước từ giải trí ngoại nhập, mà là ký ức chung và đất nuôi dưỡng sáng tạo của hai thế hệ.'
+title: 'Văn hóa Anime và Manga Đài Loan'
+description: 'Tháng 10 năm 1979, đài CTS lần đầu tiên phát sóng phiên bản lồng tiếng Quan Thoại của bộ phim "Mazinger Z", đánh dấu sự khởi đầu của kỷ nguyên hoạt hình Nhật Bản trở thành bối cảnh trưởng thành cho nhiều thế hệ. Những tác phẩm như "Slam Dunk" hay "Thủy thủ Mặt Trăng" đã trở thành ký ức chung sau mỗi giờ tan học. Năm 1999, một nhóm những người cùng đam mê đã tổ chức Lễ hội Anime Khai Phá tại Đại học Quốc gia Đài Loan, đến nay đã trải qua hơn 40 kỳ với sức hút hàng trăm nghìn lượt người tham dự mỗi sự kiện. Thuật ngữ "Otaku" từ một từ mang nghĩa tiêu cực đã chuyển sang sắc thái trung tính, thậm chí là một bản sắc văn hóa tích cực; trong khi đó, Doujinshi chính là sân chơi thực hành ít rủi ro nhất: nhiều thành viên trong đội ngũ sáng tạo của các tác phẩm như "Detention" (Phản Hiệu) hay "Devotion" (Hoàn Nguyện) vốn có xuất thân từ cộng đồng sáng tác Doujin. Văn hóa Otaku tưởng chừng như phi chủ lưu này thực chất đã nuôi dưỡng nên thế hệ tài năng tiếp theo cho ngành công nghiệp sáng tạo.'
 date: 2026-03-20
 category: 'Culture'
 tags:
   [
-    'anime',
-    'văn hóa otaku',
-    'cosplay',
-    'manga đồng nhân',
-    'Fancy Frontier',
+    'Anime và Manga',
+    'Văn hóa Otaku',
+    'Cosplay',
+    'Doujinshi',
+    'Lễ hội Anime Khai Phá',
     'FF',
     'VTuber',
-    'văn hóa phụ',
+    'Tiểu văn hóa',
   ]
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ lastHumanReview: true
 difficulty: 'beginner'
 readingTime: 9
 translatedFrom: 'Culture/台灣動漫文化.md'
-sourceCommitSha: '85926aa3'
-sourceContentHash: 'sha256:f93b35ef1b93fca641561cd5d927f81fcd83247ce0502db1a994c3e24165eff1'
-sourceBodyHash: 'sha256:65037529d418b13ec5cf6cb4bc39835838ee728cf1779cabc8e1a5012b0132ff'
-translatedAt: 2026-07-31T00:00:00Z
+sourceCommitSha: '3b1a0da451'
+sourceContentHash: 'sha256:4f2929a499d24ac8'
+sourceBodyHash: 'sha256:87f8032127a53d42'
+translatedAt: '2026-12-09T02:04:17.655402+00:00'
 ---
 
 # Văn hóa anime Đài Loan

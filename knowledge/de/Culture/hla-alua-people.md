@@ -1,15 +1,15 @@
 ---
-title: "Hla'alua: Von den „Süd-Tsou“ zu ihrem eigenen Namen – was das Miatungusu-Fest bewahrt"
-description: "Am 26. Juni 2014 wurden die Hla'alua als 15. indigene Volksgruppe Taiwans offiziell anerkannt. Dies bedeutet keinen Bruch mit den Tsou, sondern dass ein einst zusammengefügter Name in den vier Gemeinden von Taoyuan, beim Miatungusu-Fest und in der vom Aussterben bedrohten Sprache an jene zurückgegeben wurde, die ihn tragen."
+title: 'Hla’alua: Vom „Süd-Tsou“ zum eigenen Namen – Was das Heilige Muschelfest bewahrt'
+description: 'Am 26. Juni 2014 genehmigte der Exekutiv-Yuan die offizielle Namensänderung: Die Hla’alua, die früher dem Tsou-Stamm untergeordnet und als „Süd-Tsou“ bezeichnet wurden, wurden zum 15. indigenen Volk Taiwans erklärt. Die Stammesmitglieder hoffen, dass dies als ein Zeichen verstanden wird, nach dem „die Brüder erwachsen geworden sind und nun eigene Haushalte gründen müssen“. Sie leben hauptsächlich in den Distrikten Taoyuan und Namasia der Stadt Kaohsiung und setzen sich aus den vier Siedlungen Paijian, Meilu, Taza und Yan’er zusammen. Beim Heiligen Muschelfest taucht der Hauptpriester die heilige Muschel in Wein; wenn die Schale rot wird, symbolisiert dies, dass der Muschel-Gott bereits genossen hat. In der Lücke zwischen der Bunun-Sprache und dem Mandarin verliert die indigene Sprache allmählich ihren Raum im Alltag.'
 date: 2026-08-18
 category: 'Culture'
 tags:
   [
+    'Hla’alua',
     "Hla'alua",
-    "Hla'alua",
-    'Miatungusu',
-    'indigene Völker',
-    'Sprachrevitalisierung',
+    'Heiliges Muschelfest',
+    'Indigene Völker',
+    'Revitalisierung der indigenen Sprachen',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/拉阿魯哇族.md'
-sourceCommitSha: '0692df4d6'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:2b7f1bca46070aff'
 sourceBodyHash: 'sha256:136fcbce54ee6de7'
-translatedAt: '2026-10-21T02:08:46.921752+00:00'
+translatedAt: '2026-12-09T02:05:36.729414+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Am 26. Juni 2014 erhielten die Hla'alua und die Kanakanavu die offizielle Anerkennung und wurden zur 15. bzw. 16. indigenen Volksgruppe Taiwans. Die Geschichte der Hla'alua ist nicht nur eine administrative «Teilung»: Sie betrifft die vier Gemeinden von Taoyuan, das Miatungusu-Fest mit seinen Muscheln im Zentrum und eine Sprache, die in den Zwängen von Bunun, Guoyu und dem Bildungssystem allmählich ihren Alltagsraum verlor. Was die Namenskorrektur wirklich zurückerobern will, ist das Recht der Angehörigen, ihre eigene Geschichte in ihrem eigenen Namen zu erzählen.
