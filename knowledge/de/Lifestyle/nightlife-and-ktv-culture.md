@@ -1,9 +1,9 @@
 ---
 title: 'Nachtleben und KTV-Kultur'
-description: 'KTV-Privatkabinen boomten in den 1990er Jahren mit Marken wie Cashbox und Holiday; trotz tragischer Brände (1992 Mythos-Welt, 2020 Cashbox Linsen) bleibt KTV ein zentraler Pfeiler der taiwanesischen Unterhaltung.'
+description: 'Sobald man die Tür der Kabine öffnet und das Mikrofon in die Hand nimmt, treten berufliche Unterschiede und Altersgrenzen vorübergehend in den Hintergrund. Die KTV-Kabinen (Karaoke) erlebten in den 1990er Jahren ihren Aufstieg und bilden neben den Mitternachtsgaststätten und Nachtmärkten die drei Säulen des taiwanesischen Nachtlebens. Cashbox und Holiday KTV konkurrieren seit Jahrzehnten, wobei die Wettbewerbsbehörde im Jahr 2019 bereits zum vierten Mal einen Zusammenschluss der beiden Unternehmen untersagte. Auch die Kabinen mussten schmerzhafte Opfer bringen: Bei einem Brand in der Myth World KTV im Jahr 1992 kamen 16 Menschen ums Leben, und beim Feuer im Cashbox-Store in der Linsen Road im Jahr 2020 starben 6 Personen, da das Warnsystem zu diesem Zeitpunkt abgeschaltet war. Hinter dem Bild der „Insel ohne Nacht“ steht eine gewaltige Anzahl an Arbeitskräften im nächtlichen Dienstleistungssektor.'
 date: 2026-03-17
 category: 'Lifestyle'
-tags: ['Leben', 'Nachtleben', 'KTV', 'Mitternachtssnacks', 'Taiwan']
+tags: ['Leben', 'Nachtleben', 'KTV', 'Mitternachtsgaststätten', 'Taiwan']
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/夜生活與KTV文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:b34cbc0681b4b3a1'
 sourceBodyHash: 'sha256:4439d8751309731f'
-translatedAt: '2026-10-15T20:18:07+08:00'
+translatedAt: '2026-12-09T02:26:50.349979+00:00'
 ---
 
 # Nachtleben und KTV-Kultur

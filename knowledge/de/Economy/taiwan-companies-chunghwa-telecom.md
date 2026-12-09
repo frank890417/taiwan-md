@@ -1,13 +1,13 @@
 ---
 title: 'Taiwanisches Unternehmen: Chunghwa Telecom'
-description: 'Das 1996 gegründete und 2005 vollständig privatisierte Unternehmen entstand aus der Umstrukturierung der Telegrafenbehörde des Verkehrsministeriums. Als größter Telekommunikationsanbieter Taiwans verzeichnete es im Jahr 2024 einen Umsatz von NT$230,03 Milliarden, eine Marktkapitalisierung von fast einer Billion NT$ und beschäftigt etwa 30.000 Mitarbeiter. Mit einem Marktanteil von über 90 % bei Festnetzanschlüssen und rund 12 Millionen Mobilfunkkunden ist das Unternehmen landesweit führend. Der Branchenprimus konzentriert sich in den letzten Jahren verstärkt auf die drei wachsenden Geschäftsfelder Cloud, IDC (Rechenzentren) und Cybersicherheit, die jeweils jährlich um über 50 % gewachsen sind, und stellt eine entscheidende Infrastruktur zur Unterstützung der digitalen Resilienz Taiwans dar.'
+description: 'Am 1. Juli 1996 wurde die Telegrafenbehörde des Verkehrsministeriums in Chunghwa Telecom umstrukturiert. Dieses staatliche Unternehmen, das ein Monopol im Festnetz besaß, vollzog im August 2005 durch die Senkung der Staatsbeteiligung auf unter 50 % die Privatisierung. Im Jahr 2024 belief sich der Umsatz auf NT$ 230,03 Milliarden; während der Marktanteil bei Festnetztelefonen über 90 % liegt, ist der Umsatz aus Festnetzgesprächen auf einen einstelligen Prozentsatz des Gesamtumsatzes gesunken. Diese Lücke wird durch ein Wachstum von 46 % im Cloud-Bereich, 62 % im IDC-Sektor und 56 % bei Cybersicherheit geschlossen. Der Wandel vom reinen Anbieter von „Leitungen“ hin zum Integrator von „Lösungen“ dauerte etwa zehn Jahre, wobei sich das Wettbewerbsumfeld von der Telekommunikationsbranche bis hin zu internationalen Tech-Giganten wie Google und Amazon ausgeweitet hat.'
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
     'Wirtschaft',
     'Unternehmen',
-    'Telekommunikationsbranche',
+    'Telekommunikation',
     'Digitale Transformation',
     'Privatisierung staatlicher Unternehmen',
   ]
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：中華電信.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:dd196b4a3bebe6fe'
 sourceBodyHash: 'sha256:85923df8ecf92741'
-translatedAt: '2026-11-18T16:06:57.427950+00:00'
+translatedAt: '2026-12-09T02:48:21.242023+00:00'
 ---
 
 > **30-Sekunden-Überblick**

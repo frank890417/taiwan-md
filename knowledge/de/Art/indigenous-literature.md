@@ -1,6 +1,6 @@
 ---
 title: 'Indigene Literatur'
-description: 'Im Jahr 1932 begann die während der japanischen Kolonialzeit erscheinende Zeitschrift „Riban no Tomo“ mit der Veröffentlichung von Werken indigener Intellektueller. Damit traten die indigenen Völker, deren Kultur über Jahrtausende durch mündlich überlieferte Mythen, rituellen Gesänge, Gebete und den आठ-stimmigen Gesang der Bunun geprägt war, endlich in das Zeitalter der schriftlichen Schöpfung ein. Bis heute haben 16 Stämme mit 42 Dialekten und fast 590.000 Angehörigen den Übergang vom wortlosen Gesang zum geschriebenen Wort vollzogen. Dies stellt nicht nur einen Wechsel des Mediums dar, sondern ist eine Revolution der Denkweise und zugleich eines der am meisten vernachlässigten Kapitel in der Literaturgeschichte Taiwans.'
+description: 'Im Jahr 1932 veröffentlichte eine Zeitschrift während der japanischen Kolonialzeit erstmals Werke indigener Intellektueller, wodurch Mythen, Legenden, ritueller Gesänge und Gebete, die über Jahrtausende mündlich überliefert wurden, den Weg vom Klang aufs Papier fanden. Nach dem Ende der martialischen Ausgangssperre im Jahr 1987 wurden Zeitschriften wie „Yuanbao“ und „Hunter Culture“ gegründet; 1993 gründete Sun Ta-chuan das Shan-Hai Kulturmagazin, wobei die meisten Autoren sich für das Schreiben in chinesischer Sprache entschieden. Heute gelten die Sprachen der 16 Stämme und 42 Dialekte als gefährdet, und diejenigen, die die indigenen Sprachen fließend sprechen können, sind meist über 70 oder 80 Jahre alt. Diese älteste literarische Blutlinie Taiwans befindet sich in einem Wettlauf gegen das Verschwinden der Sprache.'
 date: 2026-03-24
 category: 'Art'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Literatur',
     'Indigene Völker',
     'Mündliche Literatur',
-    'Austronesische Sprachen',
+    'Austronesisch',
     'Kulturelle Wiederbelebung',
   ]
 subcategory: '文學'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/原住民文學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:c3ce92b18e6d1aeb'
 sourceBodyHash: 'sha256:621573191262d79d'
-translatedAt: '2026-10-15T20:38:16.954023+00:00'
+translatedAt: '2026-12-09T02:02:25.644645+00:00'
 ---
 
 # Literatur der indigenen Völker

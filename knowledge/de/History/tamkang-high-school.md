@@ -1,6 +1,6 @@
 ---
-title: 'Tamkang High School: Ein Schulgelände und how it condenses Taiwans moderne Bildungsgeschichte'
-description: 'Tamkang High School is wertvoll nicht darin, dass es alt ist, sondern dass es Missionierung, Frauenbildung und Kolonialherrschaft alle in einem Schulgelände belassen hat.'
+title: 'Tamkang High School: Wie ein Campus die moderne Bildungsgeschichte Taiwans konzentriert'
+description: "Der 1925 fertiggestellte achteckige Turm ist für viele der tiefste erste Eindruck von der Tamkang High School. Diese Schule in Tamsui wird meist auf das Gründungsjahr 1914 datiert, ihre Wurzeln reichen jedoch zurück bis zur 1882 von Dr. Maxwell gegründeten Oxford Academy und der Tamsui Girls' School von 1884. Ab 1936 übernahm die japanische Kolonialregierung die Verwaltung; erst nach der offiziellen Anerkennung im Jahr 1938 wurde sie vollständig in das reguläre Bildungssystem mit Aufstiegsmöglichkeiten integriert. Nach dem Krieg durchliefen die Koedukations- und getrennten Schulen Phasen der Fusion, Trennung und erneuten Integration, bis sie zur heutigen privaten Tamkang High School wurden, die Missionierung, Frauenbildung und Kolonialverwaltung auf demselben Campus vereint."
 date: 2026-03-24
 category: 'History'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Tamsui',
     'Tamkang High School',
     'Bildungsgeschichte',
-    'Mackay',
-    'Zeit der japanischen Kolonialherrschaft',
+    'Dr. Maxwell',
+    'Japanische Kolonialzeit',
   ]
 subcategory: '殖民與帝國'
 author: 'Terry'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/淡江中學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:6515803df49cd854'
 sourceBodyHash: 'sha256:68be41dd8378b384'
-translatedAt: '2026-09-15T19:45:39+08:00'
+translatedAt: '2026-12-09T02:21:36.523612+00:00'
 ---
 
 > **30 秒概覽：**

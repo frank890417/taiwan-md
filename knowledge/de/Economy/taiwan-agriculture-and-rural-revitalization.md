@@ -1,17 +1,17 @@
 ---
-title: 'Landwirtschaft und ländliche Revitalisierung in Taiwan'
-description: 'Von der Sortierung von Honge-Reis während der japanischen Kolonialzeit über die Landreform nach dem Krieg bis hin zur heutigen Präzisionslandwirtschaft: Taiwans Agrarsektor wandelt sich vom Reisproduktionsreich zu einem Modell für Kreativität und Nachhaltigkeit.'
+title: 'Taiwanische Landwirtschaft und ländliche Erneuerung'
+description: 'In den Frühlingszwiebelfeldern der Gemeinde Sanxing in Yilan nutzt ein 33-jähriger Rückkehrer das Smartphone für Livestreams, um die Ernte und die Bio-Sanxing-Frühlingszwiebeln vorzustellen; die Verbraucher in Taipeh am anderen Ende des Bildschirms haben bereits Vorbestellungen aufgegeben. Vor 50 Jahren machten sich die Bauern noch Sorgen über die Überproduktion von Reis, während junge Menschen massenhaft aufs Land flüchteten, um in Fabriken zu arbeiten. Dazwischen liegen das „Programm für exzellente Präzisionslandwirtschaft und Gesundheit“ aus dem Jahr 2009 sowie das „Gesetz zur ländlichen Erneuerung“ von 2010, das die Einrichtung eines Fonds in Höhe von NT$150 Milliarden festlegte. Anfang 2024 machten die primären Land-, Forst-, Fischerei- und Viehwirtschaftssektoren nur 1,5 % des BIP aus, doch die Bruttowertschöpfung unter Einbeziehung der gesamten Agrar- und Lebensmittelkette belief sich auf NT$1,7449 Billionen und beschäftigte etwa 2 Millionen Menschen.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
     'Landwirtschaft',
-    'ländliche Revitalisierung',
+    'Ländliche Erneuerung',
     'Präzisionslandwirtschaft',
-    'ökologische Landwirtschaft',
+    'Ökologische Landwirtschaft',
     'Rückkehr junger Menschen aufs Land',
-    'Bauernverbandssystem',
-    'Gemeinschaftsentwicklung',
+    'Landwirtschaftlicher Genossenschaften',
+    'Gemeinschaftsaufbau',
   ]
 subcategory: '農業經濟'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業與農村再生.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:bea7a776566a0bbd'
 sourceBodyHash: 'sha256:760025faea8ce9a0'
-translatedAt: '2026-11-18T16:21:52.347772+00:00'
+translatedAt: '2026-12-09T01:57:27.796440+00:00'
 ---
 
 # Landwirtschaft und ländliche Revitalisierung in Taiwan
