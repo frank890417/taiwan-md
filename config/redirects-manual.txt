@@ -232,3 +232,4 @@
 # 保留 /de/people/yang-dechang：那是 en 與其餘十二語共用的 slug，而且實測 0 行裸 CJK 殘留
 # （另一份 [^11] 的「500輯」沒譯出）。退役的那個路徑從 2026-09-09 起就在線上，所以補 301。
 /de/people/edward-yang /de/people/yang-dechang 301
+/vi/nature/yellow-throated-marten /vi/nature/formosan-yellow-throated-marten/ 301
