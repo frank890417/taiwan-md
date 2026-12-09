@@ -364,3 +364,5 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-10 | 003435-twmd-babel-nightly | 續命班：dispatcher 活著且 00:26 仍有產出，12 語 99.9–100%；算力 3/4（codex 登入過期、OpenRouter 付費餘額空）；本機 3 個領先 commit 推上去；沒拆 report | 活著的證據看 commit 時間戳，不看 ps | [→](memory/2026-12-10-003435-twmd-babel-nightly.md) |
 | 2026-12-10 | 053928-twmd-routine-sync | 對賬零漂移：19 份 prompt 與 18 條 cron 全對、看門狗一致；launchd 八條 ready、Desktop 側全關；12-09 早班空窗是 Desktop 撞週額度，不是缺 plist | 沒產出時先讀排程器記下的失敗原因 | [→](memory/2026-12-10-053928-twmd-routine-sync.md) |
 | 2026-12-10 | 060730-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；12-09 撞週額度沒跑，快照從 47 小時舊回到今天；排程 dump 14 啟用、launchd 接手 8 條 | 舊快照的分數跟新的長得一樣，只有旁邊那個 stale 字樣分得出來 | [→](memory/2026-12-10-060730-twmd-data-refresh-am.md) |
+| 2026-12-10 | 061142-twmd-embeddings-nightly | 語意索引夜間重建：13 語 15,633 向量零失敗、verify PASS，commit 068998ea71 只含 src/data/related，已推上 origin | push 逾時先 fetch 看遠端，不要憑逾時判失敗 | [→](memory/2026-12-10-061142-twmd-embeddings-nightly.md) |
+| 2026-12-10 | 064246-twmd-spore-harvest-am | 擴充第二次沒連上、Threads／X 登出，四支孢子用登出視角補數字（#177／#178 D+7 落在空窗，補 D+8）；A-D 桶 0；動態頁第二班沒掃，寫 LESSONS | 數字補齊會讓看不到的那一頁顯得不重要 | [→](memory/2026-12-10-064246-twmd-spore-harvest-am.md) |
