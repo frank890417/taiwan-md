@@ -361,3 +361,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-08 | 190519-timeline-redesign | /timeline 改版成年表冊：七個模組、64 張封面逐張看樣張定稿、時代資料補齊 13 語；build 與九項門檻過，手機頁長沒過，停在合併前等哲宇 | 子代理篩得過規格，畫面要看裁切後的樣張 | [→](memory/2026-12-08-190519-timeline-redesign.md) |
 | 2026-12-09 | 070312-twmd-feedback-triage | 82 筆全文讀完：81 筆是舊攻擊列與對照列整批續擋，唯一的新真讀者（菜國人，AI 影片建議）開成 #2200；兩道對賬 126/126、125/126 | 窗口外坐著的才是真讀者，`⛔` 消失才算看完 | [→](memory/2026-12-09-070312-twmd-feedback-triage.md) |
 | 2026-12-09 | 083137-twmd-maintainer-am | 十七個 PR 收十六個（aminzai 六譯、tboydar 十件、〈OPEN小將〉在對方分支修格式債後合併），#2181 捷運殺人事件缺圖＋待查證暫緩；本班大量合併造成 `7 37` 分岔，凍結 babel 零衝突併回 `0 0`；斷鏈 0.05% | 黃喉貂越南文第三次證明產線看不見開著的 PR；ko acer 簡體清乾淨了，段落仍是中文 | [→](memory/2026-12-09-083137-twmd-maintainer-am.md) |
+| 2026-12-10 | 003435-twmd-babel-nightly | 續命班：dispatcher 活著且 00:26 仍有產出，12 語 99.9–100%；算力 3/4（codex 登入過期、OpenRouter 付費餘額空）；本機 3 個領先 commit 推上去；沒拆 report | 活著的證據看 commit 時間戳，不看 ps | [→](memory/2026-12-10-003435-twmd-babel-nightly.md) |
