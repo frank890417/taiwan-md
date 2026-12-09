@@ -1,11 +1,11 @@
 ---
-title: 'Trung tâm Văn hóa Nghệ thuật Quốc gia Vệ Vũ Anh: Một Khu Quân Đồn Biến Thành Nhà Hát Không Tường Bao'
-description: 'Năm 1992, các phong trào dân sự đã kéo tương lai của khu quân đội Vệ Vũ Anh khỏi mục đích quân sự trở về cuộc thảo luận công cộng; vào ngày 13 tháng 10 năm 2018, dự án trị giá 10.75 tỷ Đài tệ trong 15 năm đã khánh thành. Bốn nhà hát nằm dưới mái vòm như cây đa, nhưng điều mà kiến trúc này thực sự muốn trả lời là liệu nghệ thuật có thể trở thành sinh hoạt thường nhật của đô thị trước khi cần mua vé hay không.'
+title: 'Trung tâm Văn hóa Nghệ thuật Quốc gia Weiwuying: Từ một doanh trại quân đội trở thành nhà hát không tường bao'
+description: 'Năm 1992, Weiwuying tại Phượng Sơn, Cao Hùng vẫn là một khu quân sự bị ngăn cách với thành phố bởi những bức tường cao. Phong trào "Cách mạng Xanh Phương Nam" của người dân đã được khởi xướng nhằm đấu tranh cho việc xây dựng công viên đô thị và các địa điểm biểu diễn đẳng cấp quốc tế tại miền Nam. Vào ngày 13 tháng 10 năm 2018, Trung tâm Văn hóa Nghệ thuật Quốc gia với kinh phí khoảng NT$10,75 tỷ sau 15 năm xây dựng đã chính thức khai trương. Kiến trúc sư người Hà Lan Francine Houben đã lấy cảm hứng từ những cây đa cổ thụ để thiết kế mái nhà bằng 4.560 tấm kim loại, bao trọn nhà hát opera, phòng hòa nhạc, nhà hát kịch và khán phòng biểu diễn, với tổng cộng 5.984 chỗ ngồi trong bốn khu vực này. Quảng trường cây đa dưới mái nhà mở cửa 24 giờ mỗi ngày, nơi mọi người có thể đến đi dạo hoặc tập thái cực quyền ngay cả khi chưa mua vé.'
 date: 2026-08-14
 category: 'Art'
 tags:
   [
-    'Vệ Vũ Anh',
+    'Weiwuying',
     'Cao Hùng',
     'Kiến trúc',
     'Nghệ thuật biểu diễn',
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'Art/衛武營.md'
-sourceCommitSha: '7fddc5077'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:839c2636244d1802'
 sourceBodyHash: 'sha256:55b6ef5e6d0d8a5c'
-translatedAt: '2026-09-14T00:53:30+08:00'
+translatedAt: '2026-12-09T01:28:52.751156+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Trung tâm Văn hóa Nghệ thuật Quốc gia Vệ Vũ Anh tọa lạc tại Phượng Sơn, Cao Hùng, trước đây là khu quân sự được canh phòng nghiêm ngặt, và chính thức khai trương vào ngày 13 tháng 10 năm 2018. Nơi đây có nhà hát opera, phòng hòa nhạc, nhà hát kịch và nhà diễn xướng, nhưng nó không tự giới hạn mình như một chiếc hộp chỉ để bán vé: quảng trường cây đa dưới mái vòm cho phép đi dạo, Thái Cực Quyền, yoga, đàn piano công cộng và các buổi biểu diễn chia sẻ cùng một không gian. Vấn đề của kiến trúc này chưa bao giờ chỉ là nó có thể chứa được bao nhiêu khán giả, mà là làm thế nào để cơ sở văn hóa cấp quốc gia thực sự được thành phố sử dụng.

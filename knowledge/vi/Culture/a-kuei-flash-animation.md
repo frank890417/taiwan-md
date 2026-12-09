@@ -1,15 +1,15 @@
 ---
-title: 'Hoạt hình A-kuei: Một nhân vật Flash, làm sao bước vào lớp học, đĩa nhạc và tuyên truyền phòng chống dịch của người Đài Loan'
-description: 'Năm 1999, Trương Vinh Quý và Xuân Thủy Đường dùng Flash tạo ra A-kuei với khuôn mặt tròn và giọng nói độc đáo. Nó từ đoạn video chuyển tiếp đến đĩa nhạc, phim ảnh, trang web Nhật và tuyên truyền chống SARS. Vấn đề A-kuei để lại là: khi trang web ngừng cập nhật, một nhân vật internet phải dựa vào điều gì để tiếp tục sống trong ký ức của người Đài Loan?'
+title: 'Hoạt hình A Quý: Từ một nhân vật Flash đến bài học máy tính, đĩa nhạc và chiến dịch phòng chống dịch bệnh tại Đài Loan'
+description: 'Năm 1999, Trương Vinh Quý thành lập Chun Shui Tang Technology & Entertainment, sử dụng Flash để tạo ra nhân vật A Quý với khuôn mặt tròn và giọng nói đặc biệt; những đoạn hoạt hình ngắn chỉ mất vài phút để xem này rất dễ dàng được truyền tay giữa bạn bè cùng lớp. Năm 2001, đĩa nhạc "Thiên đường hạnh phúc của A Quý" đã tổ chức bình chọn trực tuyến "Mỗi người một phiếu cứu lấy nhân vật", khiến máy chủ nhiều lần rơi vào tình trạng quá tải. A Quý còn xuất hiện trong bộ phim điện ảnh "A Quý nện cậu đấy", ra mắt các trang web tại Nhật Bản và Trung Quốc, đồng thời vào năm 2003 đã phát hành "Bí kíp kháng SARS của A Quý" để hướng dẫn trẻ em đeo khẩu trang, rửa tay và đo nhiệt độ tai. Hiện nay, trang web chính thức đã ngừng cập nhật, nhưng nhiều người vẫn nhận ra nhân vật này qua giọng nói và một vài đoạn phim ngắn.'
 date: 2026-09-02
 category: 'Culture'
 tags:
   [
-    'Hoạt hình A-kuei',
+    'Hoạt hình A Quý',
     'Flash',
-    'Xuân Thủy Đường',
+    'Chun Shui Tang',
     'Trương Vinh Quý',
-    'Văn hóa internet',
+    'Văn hóa mạng',
     'Hoạt hình Đài Loan',
   ]
 subcategory: '網路文化'
@@ -18,17 +18,17 @@ featured: false
 lastVerified: 2026-09-02
 lastHumanReview: false
 readingTime: 8
-curation: incubating
+curation: 'incubating'
 rationale:
-  why_this_hook: 'Đặt A-kuei trở lại lịch sử nội dung internet Đài Loan, quan sát một nhân vật Flash có ngưỡng cửa thấp như thế nào đi qua các đoạn video, trò chơi, đĩa nhạc, phim ảnh và tuyên truyền y tế công cộng.'
-  whats_excluded: 'Không viết A-kuei thành một lịch sử toàn diện của ngành hoạt hình Đài Loan, không liệt kê tất cả các nhân vật và hàng hóa, và không viết các danh hiệu bảng xếp hạng truyền thông thành các giải thưởng chính thức.'
-  where_it_hedges: '「Bộ phim Flash toàn bộ đầu tiên trên toàn cầu」và「Mười nhân vật xuất sắc hàng đầu của Châu Á」đều được chuyển tập một cách bảo thủ theo cách ghi lại từ nguồn dữ liệu, tránh viết các tuyên bố chéo nguồn thành kết luận không gây tranh cãi.'
-  whos_pushing_back: 'Những người quen thuộc với lịch sử Flash có thể cho rằng sự đổi mới kỹ thuật của A-kuei bị coi cao. Các nhà nghiên cứu bảo tồn cũng sẽ nhắc nhở, sau khi trang web chính thức ngừng cập nhật, ký ức cộng đồng không thể thay thế các tệp gốc.'
-translatedFrom: Culture/阿貴動畫.md
-sourceCommitSha: 8730173b1
-sourceContentHash: sha256:e24d7260c5b6a2bc
-sourceBodyHash: sha256:00444a759deb7a89
-translatedAt: 2026-09-09T15:01:50+08:00
+  why_this_hook: '把阿貴放回台灣網路內容史，觀察一個低門檻 Flash 角色如何穿過短片、遊戲、唱片、電影與公共衛生宣導。'
+  whats_excluded: '不把阿貴寫成台灣動畫產業的完整通史，不列出所有角色與商品，也不把媒體榜單稱號寫成正式獎項。'
+  where_it_hedges: '「全球首部全 Flash 電影」與「亞洲十大傑出人物」均以資料來源的記錄方式保守轉述，避免把跨來源的宣稱寫成無爭議定論。'
+  whos_pushing_back: '熟悉 Flash 歷史的人可能認為阿貴的技術創新被高估。保存研究者也會提醒，官方網站停止更新後，社群記憶不能代替原始檔案。'
+translatedFrom: 'Culture/阿貴動畫.md'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:e24d7260c5b6a2bc'
+sourceBodyHash: 'sha256:00444a759deb7a89'
+translatedAt: '2026-12-09T01:39:39.013663+00:00'
 ---
 
 > **Tổng quan 30 giây:** Năm 1999, Trương Vinh Quý và Xuân Thủy Đường dùng Flash tạo ra A-kuei. Nhân vật này có khuôn mặt tròn và giọng nói độc đáo, lần đầu được chuyển tiếp trong các đoạn video trực tuyến, sau đó vào trò chơi trực tuyến, đĩa nhạc, phim ảnh, trang web Nhật, thậm chí vào năm 2003 trở thành nhân vật chính trong tuyên truyền phòng chống SARS. Điều đáng nhớ nhất về A-kuei, chính xác là không phải nó từng ở khắp nơi, mà là nó cho phép người Đài Loan lần đầu tiên thấy: một nhân vật internet có thể được người xem cùng nhau nuôi dưỡng, và cũng có thể chỉ còn lại giọng nói và đoạn trích sau khi trang web ngừng cập nhật. [^1] [^2] [^3]

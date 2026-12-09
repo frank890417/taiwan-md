@@ -1,14 +1,14 @@
 ---
-title: 'Đôi xỏ kéo: Một đôi dép cao su quân dụng, cách thức xuyên vào cuộc sống hàng ngày của người Đài Loan'
-description: 'Vào những năm 1950, nhà máy cao su Liên Quân đã chuyển công nghệ quân sự sang sản xuất dép dân dụng; sau đó, người dân sử dụng nguyên liệu rẻ tiền và sản xuất hóa học để phổ biến chúng. Đôi xỏ kéo không chỉ là biểu tượng đặc trưng của Đài Loan mà còn chứa đựng sự thiếu hụt vật chất sau chiến tranh, chuyển đổi công nghiệp và cách giải thích văn hóa mới trong một chiếc giày duy nhất.'
+title: 'Dép lê xanh trắng: Đôi dép cao su quân dụng đã đi vào đời sống thường nhật của người Đài Loan như thế nào'
+description: 'Vào những năm 1950, đoàn cố vấn quân sự Hoa Kỳ nhận thấy nhiều người dân có thói quen đi chân trần, Bộ Quốc phòng đã chỉ thị Nhà máy Cao su Liên cần Đài Nam (nơi sản xuất giày quân dụng) nghiên cứu phát triển loại dép nhẹ; màu sắc xanh trắng được lấy từ quốc huy Trung Hoa Dân Quốc thời bấy giờ. Sau đó, khu vực tư nhân đã cải tiến và sản xuất hàng loạt bằng cách sử dụng nguyên liệu rẻ hơn cùng quy trình cơ giới hóa, đưa dép xanh trắng vào phòng tắm, ký túc xá và cửa mỗi gia đình, rồi sau đó được nhà thiết kế Dương Tử Hưng chuyển hóa thành các họa tiết in ấn. "Năm kỷ lục thế giới" lan truyền trên mạng thiếu sự chứng thực độc lập, và sau năm 1988, một phần ngành công nghiệp giày cao su cũng đã chuyển dịch ra nước ngoài. Một đôi dép có thể ở lại, nhưng ngành công nghiệp tạo ra nó có thể sẽ rời khỏi nơi nó từng bắt đầu.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Đôi xỏ kéo',
+    'Dép xanh trắng',
     'Văn hóa Đài Loan',
     'Ngành công nghiệp cao su',
-    'Cuộc sống thông thường',
+    'Đời sống bình dân',
     'Thiết kế',
   ]
 subcategory: '工藝與美學'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/藍白拖.md'
-sourceCommitSha: '3361e3c7b'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:675177be724b899f'
 sourceBodyHash: 'sha256:b49d2c25bf9e1e8b'
-translatedAt: '2026-09-14T00:53:30+08:00'
+translatedAt: '2026-12-09T01:21:48.075629+00:00'
 ---
 
 ![Trang chủ của đôi xỏ kéo.](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%E8%97%8D%E7%99%BD%E6%8B%96.jpg/500px-%E8%97%8D%E7%99%BD%E6%8B%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)

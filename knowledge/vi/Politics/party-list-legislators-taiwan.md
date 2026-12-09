@@ -1,18 +1,18 @@
 ---
-title: 'Nghị sĩ lập pháp không phân khu: 1,1 triệu phiếu chỉ giành được 3 ghế, 350 nghìn phiếu mất trắng không còn ghế nào'
-description: 'Kết quả kiểm phiếu ngày 13/01/2024 cho thấy Thời Đại Lực lượng (New Power Party) nhận được 353.412 phiếu đảng, không giành được ghế lập pháp không phân khu nào, trong khi bốn năm trước họ đã có 3 ghế nhờ 1.098.100 phiếu. Hiến pháp đặt ra ngưỡng 5% cho 34 ghế không phân khu; theo tỷ lệ, chỉ cần khoảng 2,94% là đủ một ghế, nhưng số phiếu nằm giữa hai con số này sẽ không được quy đổi thành ghế mà thay vào đó làm tăng tỷ trọng của các đảng đã vượt ngưỡng. Giải thích số 721 năm 2014 xác nhận ngưỡng này là hợp hiến, nhưng các bản ý kiến của thẩm phán Hiến pháp lại tranh luận bằng những con số bầu cử khác nhau về việc nó thực sự đã ngăn cản ai.'
+title: 'Nghị sĩ không phân khu của Lập pháp viện: 1,1 triệu phiếu giành được 3 ghế, 350 nghìn phiếu không còn một ghế nào'
+description: 'Trong đợt kiểm phiếu ngày 13 tháng 1 năm 2024, đảng Thời Đại Sức Lượng nhận được 353.412 phiếu bầu cho đảng, nhưng không giành được bất kỳ ghế nghị sĩ không phân khu nào, trong khi bốn năm trước họ đã giành được 3 ghế nhờ 1.098.100 phiếu. Hiến pháp thiết lập ngưỡng 5% cho 34 ghế không phân khu; nếu tính theo tỷ lệ thì chỉ cần khoảng 2,94% là đủ một ghế, nhưng số phiếu nằm giữa hai mức này sẽ không được quy đổi thành ghế mà thay vào đó làm tăng tỷ trọng của các đảng đã vượt qua ngưỡng. Năm 2020, 13,69% phiếu bầu cho các đảng không vượt qua ngưỡng đã không được chuyển đổi thành ghế. Giải thích số 721 năm 2014 đã xác định ngưỡng này là hợp hiến, nhưng các bản ý kiến của thẩm phán Hiến pháp lại đưa ra những con số khác nhau, gây tranh cãi về việc thực tế nó đã ngăn cản bao nhiêu người.'
 date: 2026-10-23
 category: 'Politics'
 tags:
   [
     'Chính trị',
     'Lập pháp viện',
-    'Nghị sĩ lập pháp không phân khu',
-    'Phiếu đảng',
+    'Nghị sĩ không phân khu',
+    'Phiếu bầu cho đảng',
     'Ngưỡng 5%',
-    'Hệ thống hai phiếu đơn vị bầu cử',
+    'Hệ thống bầu cử hai phiếu tại đơn vị bầu cử duy nhất',
     'Giải thích số 721',
-    'Thời Đại Lực lượng',
+    'Thời Đại Sức Lượng',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -20,7 +20,7 @@ featured: false
 lastVerified: 2026-10-23
 lastHumanReview: false
 image: '/article-images/politics/legislative-yuan-chamber-gate.webp'
-imageAlt: 'Cổng chính hội trường Lập pháp viện'
+imageAlt: 'Cửa chính của hội trường nghị sự Lập pháp viện'
 imageCredit: '宙龍 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%AB%8B%E6%B3%95%E9%99%A2%E8%AD%B0%E5%A0%B4%E6%AD%A3%E9%96%80.jpg'
@@ -32,10 +32,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Politics/立法院不分區立委.md'
-sourceCommitSha: '32789bc38'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4963c1d92fad5520'
 sourceBodyHash: 'sha256:7286e57028da8d03'
-translatedAt: '2026-10-24T01:32:41+08:00'
+translatedAt: '2026-12-09T01:50:13.143476+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Trong tổng số 113 ghế tại Lập pháp viện, có 34 ghế là nghị sĩ lập pháp không phân khu, được quyết định bởi phiếu đảng; tỷ lệ phiếu của đảng phải vượt quá 5% mới có thể giành được ghế[^1]. Theo tỷ lệ của 34 ghế này, khoảng 2,94% số phiếu đã có thể đổi lấy một ghế, nhưng số phiếu nằm giữa mức 2,94% và 5% sẽ bị loại bỏ, các ghế còn lại sẽ được tính toán lại tỷ lệ dựa trên số phiếu của các đảng đã vượt ngưỡng. Năm 2020, có 13,69% phiếu đảng không đổi được ghế, còn năm 2024 là 7,18%[^3][^5]. Năm 2014, các thẩm phán Hiến pháp đã ra Giải thích số 721 xác nhận ngưỡng này là hợp hiến, nhưng trong cùng một văn bản giải thích, các bản ý kiến lại có những lập luận trái chiều về việc nó đã ngăn cản bao nhiêu người[^2].

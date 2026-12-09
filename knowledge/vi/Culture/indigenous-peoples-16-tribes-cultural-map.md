@@ -1,6 +1,6 @@
 ---
 title: 'Bản đồ văn hóa 16 dân tộc bản địa Đài Loan'
-description: '“16” không phải là một con số hình thành tự nhiên, mà là kết quả của thương lượng. Từ dân tộc Amis với 210.000 người đến dân tộc Kanakanavu chỉ có 441 người, chiều sâu văn hóa của các dân tộc bản địa Đài Loan vượt xa bất kỳ danh mục chính thức nào.'
+description: 'Có hơn 620.000 người đăng ký là dân tộc bản địa Đài Loan, chiếm khoảng 2,6% tổng dân số cả nước; trong đó người Amis có khoảng 210.000 người, trong khi người Kanakanavu chỉ có 441 người. Con số "16" là kết quả của các cuộc đàm phán chính trị: tộc Seediq mãi đến năm 2008 mới được công nhận danh tính riêng biệt khỏi tộc Atayal, và ước tính hàng vạn hậu duệ của tộc Siraya vẫn đang chờ đợi sự thừa nhận. Mùa lễ hội cá bay của người Tao, kỹ thuật hát bát bộ hợp âm của người Bunun, lễ hội Ngũ niên của người Paiwan, cùng với phần lớn các ngôn ngữ dân tộc đang trong tình trạng nguy cấp, đã tạo nên một bản đồ văn hóa vẫn đang biến đổi và chưa phải là phiên bản cuối cùng.'
 date: 2026-03-29
 category: 'Culture'
 tags: ['Dân tộc bản địa', 'Văn hóa', 'Lễ hội', 'Ngôn ngữ', 'Sáng tác đương đại']
@@ -13,10 +13,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民族16族文化地圖.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:36ecabdcaffefea4'
 sourceBodyHash: 'sha256:561ea7184d1651ca'
-translatedAt: '2026-11-05T06:04:15.839466+00:00'
+translatedAt: '2026-12-09T02:07:40.772517+00:00'
 ---
 
 # Bản đồ văn hóa 16 dân tộc bản địa Đài Loan
