@@ -1,13 +1,13 @@
 ---
-title: 'Pueblo Hla''alua: de ser considerados "Nanzo" a tener su propio nombre, ¿qué protege el ritual de la concha sagrada?'
-description: "El 26 de junio de 2014, el pueblo Hla'alua se convirtió en el decimoquinto grupo indígena oficialmente reconocido en Taiwán. Esto no significa romper vínculos con el pueblo Tsou, sino devolver un nombre que alguna vez fue absorbido a quienes lo usan, entre las cuatro comunidades de Taoyuan, el ritual de la concha sagrada y su lengua en peligro de extinción."
+title: 'Pueblo Hla’alua: De ser llamados «Nan Tsou» a tener su propio nombre, ¿qué preserva el Festival de la Concha Sagrada?'
+description: 'El 26 de junio de 2014, el Yuan Ejecutivo aprobó el cambio de nombre oficial. El pueblo Hla’alua, que anteriormente estaba clasificado bajo la etnia Tsou como «Nan Tsou», se convirtió en el decimoquinto grupo indígena de Taiwán. Los miembros del clan desean que esto se entienda como «hermanos que han crecido y necesitan formar sus propias familias». Se asientan principalmente en los distritos de Taoyuan y Namasia, en la ciudad de Kaohings, y están compuestos por las cuatro comunidades de Pai-chien, Mei-lu, Ta-tsa y Yan-er. Durante el Festival de la Concha Sagrada, el sacerdote principal sumerge la concha sagrada en vino; cuando la concha se torna rojiza, simboliza que el dios de la concha ha bebido lo suficiente. Entre el uso del idioma Bunun y el mandarín, su lengua materna está perdiendo gradualmente su espacio en la vida cotidiana.'
 date: 2026-08-18
 category: 'Culture'
 tags:
   [
-    "Pueblo Hla'alua",
+    'Pueblo Hla’alua',
     "Hla'alua",
-    'Ritual de la concha sagrada',
+    'Festival de la Concha Sagrada',
     'Pueblos indígenas',
     'Revitalización lingüística',
   ]
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/拉阿魯哇族.md'
-sourceCommitSha: '0692df4d6'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:2b7f1bca46070aff'
 sourceBodyHash: 'sha256:136fcbce54ee6de7'
-translatedAt: '2026-10-21T02:05:42.370651+00:00'
+translatedAt: '2026-12-09T03:45:12.522095+00:00'
 ---
 
 > **Resumen en 30 segundos:** El 26 de junio de 2014, los pueblos Hla'alua y Kanakanavu fueron oficialmente reconocidos, convirtiéndose en el decimoquinto y decimosexto pueblo indígena de Taiwán. La historia del pueblo Hla'alua no es solo una «división administrativa»: involucra a las Cuatro Aldeas de Taoyuan, la Fiesta de la Concha Sagrada centrada en las conchas, y una lengua que ha perdido gradualmente su espacio de uso cotidiano entre la lengua Bunun, la lengua nacional y el sistema educativo. La verdadera reivindicación del nombre busca devolver a los miembros del pueblo la capacidad de contar sus propias historias con su propio nombre.

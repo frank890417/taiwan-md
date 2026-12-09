@@ -1,15 +1,15 @@
 ---
-title: 'Taiwán: El ingenio civil detrás del grifo y la ansiedad por la sequía'
-description: 'En 1885, en la ciudad de Taipéi ya se perforaban pozos, se filtraba y desinfectaba el agua; en 2026, seguimos tratando el grifo como un sonido de fondo. Desde los sistemas de agua de la era colonial japonesa, la creación de la Empresa de Agua Potable de Taiwán en 1974, hasta la sequía, las fugas y la contaminación del agua cruda, este artículo cuestiona algo cotidiano pero no trivial: cuánta ingeniería civil debe atravesar una gota de agua para aparecer puntualmente cuando abres el grifo.'
+title: 'Agua corriente en Taiwán: un proyecto centenario tras el grifo y la ansiedad por la sequía'
+description: 'En los inicios de la posguerra, la tasa de cobertura del suministro de agua corriente en toda Taiwán era de aproximadamente el 10%, llegando al 93.1% en 2013. El suministro público de agua en Taipéi comenzó con la perforación de pozos, filtrado y desinfección durante la era de Liu Ming-chuan entre 1885 y 1890; seguido por el proyecto de la fuente de agua del río Xindian en 1907, hasta la fusión de las 128 plantas de tratamiento de toda la provincia para fundar la Compañía de Agua de la Provincia de Taiwán en 1974. Tras el grifo se conectan tuberías con una tasa de fuga del 13.10% en 2022, decisiones de gestión durante las sequías y tomas de agua donde casi una cuarta parte de las zonas río arriba no cuenta con zonas protegidas para la calidad y cantidad del agua potable. El acto de abrir el grifo es un contrato público que se renueva cada día.'
 date: 2026-08-17
 category: 'Geography'
 tags:
   [
-    'Agua potable',
-    'Recursos hídricos',
-    'Ingeniería civil',
-    'Sequía',
-    'Agua potable',
+    'agua corriente',
+    'recursos hídricos',
+    'obras públicas',
+    'sequía',
+    'agua potable',
   ]
 subcategory: '水文與水資源'
 author: 'Taiwan.md Contributors'
@@ -20,13 +20,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/自來水.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:864c8353d91be2c4'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:e131a5138ee829f9'
 sourceBodyHash: 'sha256:300f2a84fb69ef78'
-translatedAt: '2026-11-19T11:26:03.570372+00:00'
+translatedAt: '2026-12-09T04:25:30.577781+00:00'
 ---
 
-> **Resumen en 30 segundos:** Entre 1885 y 1890, Taipéi ya experimentó intentos de suministro público de agua mediante la perforación de pozos, filtración y desinfección. El proyecto de la cuenca de captación del río Xindian en 1907 introdujo el agua potable moderna en la ciudad. La tasa de cobertura de suministro de agua en todo Taiwán pasó de aproximadamente el 10% en los años posteriores a la guerra hasta el 93,1 % en 2013, pero el agua no se convirtió por ello en algo «que aparece por arte de magia». El grifo de hoy sigue conectado a puntos de captación, plantas de tratamiento, decenas de miles de kilómetros de tuberías, transferencias interregionales y a los sacrificios que cada sequía impone.
+> **Resumen en 30 segundos:** Entre 1885 y 1890, en Taipéi ya se habían realizado intentos de suministro público de agua mediante la excavación de pozos, filtración y desinfección. La obra del suministro de agua del río Xindian en 1907 introdujo el agua corriente moderna en la ciudad. Tras la guerra, la tasa de cobertura de suministro de agua en todo Taiwán pasó de aproximadamente un 10 % al 93,1 % en 2013; sin embargo, esto no significa que el agua se haya convertido en algo que «aparece de forma natural». Detrás del grifo de hoy todavía hay tomas de agua, plantas de tratamiento, decenas de miles de kilómetros de tuberías, gestión interregional y decisiones difíciles cada vez que ocurre una sequía.
 
 ## Antes de abrir el grifo
 
