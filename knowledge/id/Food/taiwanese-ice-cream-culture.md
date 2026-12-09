@@ -1,26 +1,26 @@
 ---
-title: 'Budaya Es di Taiwan'
-description: 'Kegemaran masyarakat Taiwan terhadap hidangan es sangat jarang ditemukan di belahan dunia lain, bahkan saat musim dingin pun gerai tetap ramai pengunjung; budaya ini dapat ditelusuri kembali ke masa pendudukan Jepang saat teknologi pembuatan es diperkenalkan, melewati era populernya es serut pasca-perang hingga munculnya es serut salju (snow ice). Dari perkembangan es empat rasa ala Jepang yang dikembangkan menjadi es kacang merah manis oleh Chen Xi di Taichung, hingga es mangga Yujing yang terkenal di mancanegara, budaya ini bahkan turut mendorong industri perikanan pendingin; sebuah sejarah evolusi dengan garis waktu yang jelas.'
+title: 'Budaya Hidangan Es Taiwan'
+description: 'Bahkan di musim dingin saat suhu hanya 10 derajat, kedai es di Taiwan tetap ramai pengunjung. Teknologi pembuatan es dibawa oleh orang Jepang selama masa penjajahan Jepang, dan es serut pertama adalah es bening; pada tahun 1938, Chen Xi mulai menjajakan es kacang merah dengan gerobak di sekitar Stasiun Kereta Api Taichung, dan pada tahun 1946, Chen Dewang menjual es dengan gerobak yang kemudian berkembang menjadi Es Yizhong Fengren. Pada tahun 1980-an, es serut berubah menjadi es salju (snow ice) dengan tekstur lembut seperti salju; pada tahun 1997, sebuah kedai es di Jalan Yongkang menjadikan es mangga segar sebagai menu andalan, yang setelah memulai kembali pada tahun 2012, telah merambah ke Tiongkok, Jepang, dan Amerika Serikat. Meskipun bentuknya berubah, kegemaran untuk terus menikmati es tidak pernah berubah.'
 date: 2026-03-19
 category: 'Food'
-tags: ['hidangan es', 'es mangga', 'es serut salju', 'es serut', 'ICE MONSTER']
+tags: ['hidangan es', 'es mangga', 'es salju', 'es serut', 'ICE MONSTER']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/taipei-mango-shaved-ice.webp'
-imageAlt: 'Es mangga di Taipei'
+imageAlt: 'Es mangga Taipei'
 imageCredit: 'SuperMidget（English Wikivoyage） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_mangguobing.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣冰品文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:27df03c894312c34'
 sourceBodyHash: 'sha256:4ecce4b2cd02de2a'
-translatedAt: '2026-10-15T22:39:52.986211+00:00'
+translatedAt: '2026-12-09T05:48:24.720282+00:00'
 ---
 
 # Budaya Es Kelvin di Taiwan
