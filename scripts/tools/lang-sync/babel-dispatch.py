@@ -13,7 +13,7 @@ work).
 Ported straight from the two legacy scripts (2026-07-24, still running
 alongside this dispatcher — see --order below):
   - verify_group  (hard gate: verify-translation.py + cjk-leak-check.py +
-    article-health.py --profile=pre-commit)
+    cjk-body-simplified-check.py（ja/ko）+ article-health.py --profile=pre-commit)
   - git_lock_commit (loud commit failure + article-health quarantine
     recovery + single retry, using the SAME lock dir the legacy dispatchers
     use: /tmp/taiwan-md-git.lock — mutual exclusion across all engines)
@@ -476,11 +476,19 @@ def git_lock_commit(lang: str, worker_labels: set, files: list, log: Logger) -> 
 
 # ────────────────────────── verify trio + HEAD-restore (ported + amended) ──────────────────────────
 
+def _translation_lang(trans_path: str) -> str:
+    """從譯文路徑取語言碼；en_path 可能帶或不帶 knowledge/ 前綴。"""
+    parts = Path(trans_path).parts
+    if parts and parts[0] == "knowledge":
+        parts = parts[1:]
+    return parts[0] if parts else ""
+
+
 def verify_one(zh_path: str, trans_path: str, log: Logger) -> tuple[bool, Optional[str]]:
     """The hard gate, in execution order: target-language-check.py →
-    verify-translation.py → cjk-leak-check.py → article-health.py
-    --profile=pre-commit → currency-identity-check.py → numeral-magnitude-check.py
-    → degenerate-repetition-check.py. Ported from dispatch-node-v3.sh
+    verify-translation.py → cjk-leak-check.py → cjk-body-simplified-check.py（ja/ko）
+    → article-health.py --profile=pre-commit → currency-identity-check.py →
+    numeral-magnitude-check.py → degenerate-repetition-check.py. Ported from dispatch-node-v3.sh
     verify_group() (per-article body), minus the unlink side effect — the caller
     decides disposition via restore_head_or_quarantine().
 
@@ -527,6 +535,18 @@ def verify_one(zh_path: str, trans_path: str, log: Logger) -> tuple[bool, Option
         cwd=REPO, capture_output=True, text=True,
     )
     leak_fail = r2.returncode != 0
+    lang = _translation_lang(trans_path)
+    simplified_fail = False
+    if lang in ("ja", "ko"):
+        # ja/ko 正文的簡體字形：cjk-leak-check 對這兩種語言只掃功能詞與書目區，
+        # cjk-body-simplified-check 補上正文這一格（issue #2149）。
+        r2b = subprocess.run(
+            ["python3", "scripts/tools/lang-sync/cjk-body-simplified-check.py",
+             "--files", trans_path, "--lang-of-files", lang, "--strict"],
+            cwd=REPO, capture_output=True, text=True,
+        )
+        # 只認 --strict 的 exit 1（有命中）；exit 2 是工具自己壞了，不擋。
+        simplified_fail = r2b.returncode == 1
     r3 = subprocess.run(
         ["python3", "scripts/tools/article-health.py", trans_path, "--profile=pre-commit", "--quiet"],
         cwd=REPO, capture_output=True, text=True,
@@ -575,8 +595,9 @@ def verify_one(zh_path: str, trans_path: str, log: Logger) -> tuple[bool, Option
         cwd=REPO, capture_output=True, text=True,
     )
     degenerate_fail = r6.returncode == 1
-    ok = (out1.get("fails", 1) == 0 and not leak_fail and not health_fail
-          and not currency_fail and not magnitude_fail and not degenerate_fail)
+    ok = (out1.get("fails", 1) == 0 and not leak_fail and not simplified_fail
+          and not health_fail and not currency_fail and not magnitude_fail
+          and not degenerate_fail)
     if ok:
         return True, None
     # 失敗原因要帶「是哪幾項」不只「有幾項」——2026-07-27 診斷 verify 類失敗時
@@ -596,6 +617,9 @@ def verify_one(zh_path: str, trans_path: str, log: Logger) -> tuple[bool, Option
         reason = "health" + (f" [{', '.join(hnames[:4])}]" if hnames else "")
     elif leak_fail:
         reason = "leak"
+    elif simplified_fail and out1.get("fails", 1) == 0:
+        n = re.search(r"(\d+) 處", r2b.stdout)
+        reason = f"simplified-body[{n.group(1) if n else '?'}]"
     elif currency_fail and out1.get("fails", 1) == 0:
         # 只在 verify 本身過關時記成幣別失敗，既有的 verify 家族統計不被改標
         n = re.search(r"(\d+) 處裸幣別", r4.stdout)
