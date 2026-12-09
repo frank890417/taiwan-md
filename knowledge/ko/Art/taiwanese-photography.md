@@ -1,9 +1,9 @@
 ---
 title: '대만 사진'
-description: '장자탕(張照堂)이 1965년 현대 사진 혁명을 이끌고, 阮義忠(완의충)의 《인과토지(人與土地)》가 다큐멘터리 미학을 정립한 이래, 대만 사진은 빛과 그림자 속에서 섬의 이야기를 기록해 왔다'
+description: "1901년, 루강 출신의 스창(施強)이 '이아사진관(二我寫真館)'을 설립하였는데, 이는 문헌에 기록된 대만인 최초의 사진관이다. 1965년에는 22세의 장자오탕(張照堂)과 정상시(鄭桑溪)가 당시 주류였던 살롱 스타일과는 확연히 다른 '현대 사진 2인전'을 개최하여 사진계에 격렬한 논쟁을 불러일으켰다. 1987년에는 루안이중(阮義忠)이 《사람과 땅》을 발표하며 사라져가는 전통적인 삶의 방식을 카메라에 담았다. 2021년 4월 국가사진문화센터가 설립되면서 영상은 개인의 창작을 넘어 체계적인 보존의 단계로 나아갔다. 전위적인 실험과 인문주의적 기록이라는 서로 다른 언어는 결국 같은 섬을 기록하고 있다."
 date: 2026-03-20
 category: 'Art'
-tags: ['사진', '시각예술', '장자탕', '완의충', '다큐멘터리']
+tags: ['사진', '시각 예술', '장자오탕', '루안이중', '기록']
 subcategory: '視覺藝術'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: true
 difficulty: 'beginner'
 readingTime: 10
 translatedFrom: 'Art/台灣攝影.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:9e4daeb9f4939ca2'
+sourceCommitSha: '3b1a0da451'
+sourceContentHash: 'sha256:25503827bcb08105'
 sourceBodyHash: 'sha256:80c79b7fd0c73431'
-translatedAt: '2026-05-15T15:39:39+08:00'
+translatedAt: '2026-12-09T02:23:44.156576+00:00'
 ---
 
 # 대만 사진
@@ -98,23 +98,23 @@ translatedAt: '2026-05-15T15:39:39+08:00'
 
 성공적인 대만 사진가들은 세계화와 토착화 사이에서 균형을 찾는다. 작품은 국제적 시야를 가지면서도 대만의 문화적 토양에 뿌리내리고 있다. 일제강점기 세 검객의 거리 스냅샷에서 장자탕의 실존주의 실험, 완의충의 인문적 다큐멘터리, 그리고 매그넘 무대 위에서의 장첸치 조사 보도에 이르기까지, 대만 사진은 서로 다른 언어로 각 시대에 같은 섬을 기록해 왔다.
 
-## 참고 문헌
+## 참고 자료
 
-[^1]: [덩난광(鄧南光) — 위키백과](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — 대만 사진 세 검객(덩난광, 장재, 리명규)의 배경 및 활동 시기.
+**연관 읽기**
 
-[^2]: [장자탕(張照堂) — 위키백과](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — 장자탕의 생몰년(1943–2024) 및 학력 배경 확인.
+- [대만 사진가 장자오탕(張照堂) 인터뷰 — 더 이니셔엄(The Initium)](https://theinitium.com/project/20181020-photo-changchaotang)
+- [국가사진문화센터 소장 및 연구](https://ncpi.ntmofa.gov.tw/)
 
-[^3]: [사진가 장자탕 81세로 서거 — 연합뉴스](https://udn.com/news/story/6898/7874899) — 1965년 「현대 사진 2인전」 및 장자탕 서거 소식 확인.
+[^1]: [덩난광(鄧南光) — 위키백과](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — 대만 사진계의 3인방(덩난광, 장차이, 리밍디아오)의 배경 및 활동 시기.
 
-[^4]: [인과토지: 완의충 고전 사진집 — 보크스닷컴(博客來)](https://www.books.com.tw/products/0010712291) — 완의충 다큐멘터리 사진집(1987년 초판, 2016년 재판).
+[^2]: [장자오탕(張照堂) — 위키백과](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — 장자오탕의 생몰 연도(1943-2024) 및 학습 배경 확인.
 
-[^5]: [국가사진문화센터 — 위키백과](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — 2021년 4월 정식 설립일 확인.
+[^3]: [사진가 장자오탕 81세로 별세 — 유니언 뉴스 네트워크(UDN)](https://udn.com/news/story/6898/7874899) — 1965년 '현대 사진 2인전' 및 장자오탕의 별세 소식 확인.
 
-[^6]: [국가사진문화센터](https://ncpi.ntmofa.gov.tw/) — 기관 기능, 장책 정책 및 전시 계획.
+[^4]: [사람과 땅: 루안이중(阮義忠) 클래식 사진집 — 북센(Books.com.tw)](https://www.books.com.tw/products/0010712291) — 루안이중의 기록 사진집 (1987년 초판, 본 자료는 2016년 재판).
 
-[^7]: [장첸치(張乾琦) — 매그넘 포토스](https://www.magnumphotos.com/photographer/chien-chi-chang/) — 장첸치의 매그넘 포토스 정회원 자격 및 작품 범위 확인.
+[^5]: [국가사진문화센터 — 위키백과](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — 2021년 4월 공식 설립 날짜 확인.
 
-**더 읽기**
+[^6]: [국가사진문화센터](https://ncpi.ntmofa.gov.tw/) — 기관의 기능, 소장 정책 및 전시 계획.
 
-- [대만 사진가 장자탕 인터뷰 — 단미디어(端傳媒)](https://theinitium.com/project/20181020-photo-changchaotang)
-- [국가사진문화센터 장책 및 연구](https://ncpi.ntmofa.gov.tw/)
+[^7]: [장첸치(張乾琦) — 매그넘 포토스(Magnum Photos)](https://www.magnumphotos.com/photographer/chien-chi-chang/) — 장첸치가 매그넘 포토스의 정식 회원임을 확인 및 작품 범주.
