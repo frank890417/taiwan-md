@@ -1,18 +1,18 @@
 ---
-title: 'Députés at-large du Yuan législatif : 1,10 million de voix pour 3 sièges, 350 000 voix et pas un siège'
-description: "Le 13 janvier 2024, le New Power Party obtient 353 412 voix de parti sans remporter aucun siège at-large ; quatre ans plus tôt, il en avait obtenu 3 avec 1 098 100 voix. La Constitution fixe un seuil de 5 % pour les 34 sièges at-large, alors qu'environ 2,94 % suffiraient proportionnellement pour un siège ; les voix entre les deux sont exclues, gonflant la part des partis ayant franchi le seuil. L'Interprétation n° 721 du Conseil des grands juges a validé ce seuil en 2014, mais les opinions concordantes et discordantes s'opposent sur le nombre de voix qu'il a réellement bloquées."
+title: 'Yuan législatif – députés de liste nationale : 1,10 million de voix pour 3 sièges, 350 000 voix sans aucun siège'
+description: "Le dépouillement du 13 janvier 2024 a vu le Nouveau Parti du Pouvoir obtenir 353 412 voix de parti, sans remporter aucun siège de liste nationale ; quatre ans plus tôt, il en avait remporté 3 avec 1 098 100 voix. La Constitution fixe un seuil de 5 % pour les 34 sièges de liste nationale ; selon la proportionnalité, environ 2,94 % suffiraient pour un siège. Les voix se situant entre ces deux seuils ne se convertissent pas en sièges et servent plutôt à augmenter la proportion des partis ayant franchi le seuil. En 2020, les 13,69 % de voix de parti qui n'ont pas franchi le seuil n'ont pas été convertis en sièges. L'interprétation n° 721 a déclaré le seuil constitutionnel en 2014, mais les opinions des grands juges avancent chacune leurs propres chiffres, débattant du nombre exact de personnes qu'il exclut."
 date: 2026-10-23
 category: 'Politics'
 tags:
   [
     'Politique',
     'Yuan législatif',
-    'députés at-large',
-    'voix de parti',
-    'seuil de 5 %',
-    'système à deux votes dans uninominal',
+    'Députés de liste nationale',
+    'Voix de parti',
+    'Seuil de 5 %',
+    'Système uninominal à deux votes',
     'Interprétation n° 721',
-    'New Power Party',
+    'Nouveau Parti du Pouvoir',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -20,7 +20,7 @@ featured: false
 lastVerified: 2026-10-23
 lastHumanReview: false
 image: '/article-images/politics/legislative-yuan-chamber-gate.webp'
-imageAlt: "Porte principale de l'hémicycle du Yuan législatif"
+imageAlt: "Entrée principale de l'hémicycle du Yuan législatif"
 imageCredit: '宙龍 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%AB%8B%E6%B3%95%E9%99%A2%E8%AD%B0%E5%A0%B4%E6%AD%A3%E9%96%80.jpg'
@@ -32,10 +32,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Politics/立法院不分區立委.md'
-sourceCommitSha: '32789bc38'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4963c1d92fad5520'
 sourceBodyHash: 'sha256:7286e57028da8d03'
-translatedAt: '2026-10-24T01:32:40+08:00'
+translatedAt: '2026-12-09T01:49:04.103088+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Sur les 113 sièges du Yuan législatif, 34 sont des députés at-large, attribués selon les voix de parti ; un parti doit franchir le seuil de 5 % pour obtenir des sièges[^1]. Proportionnellement aux 34 sièges, environ 2,94 % des voix suffiraient pour un siège ; les voix comprises entre les deux sont exclues, et les sièges restants sont répartis proportionnellement entre les partis ayant franchi le seuil. En 2020, 13,69 % des voix de parti n'ont pas été converties en sièges, contre 7,18 % en 2024[^3][^5]. En 2014, les grands juges ont déclaré ce seuil constitutionnel par l'Interprétation n° 721, mais les opinions jointes à cette interprétation divergent sur le nombre de voix qu'il a réellement bloquées[^2].

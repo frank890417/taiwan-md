@@ -1,15 +1,15 @@
 ---
-title: "Grand intestin enveloppant le petit : le saucisson de riz gluant n'est pas du pain, mais il transforme la saucisse en un hot-dog taïwanais"
-description: "Dans les années 1990, le « grand intestin enveloppant le petit », né à Hualien et dans les marchés de nuit, utilise un saucisson de riz gluant fendu comme enveloppe pour y insérer une saucisse grillée, agrémentée d'ail, de légumes fermentés et de sauces. Ressemblant à un hot-dog taïwanais, sa véritable spécificité réside dans la manière dont le riz, la viande, le charbon de bois, les jeux de dés et les gestes des vendeurs convergent dans un même sac en papier, transformant le plat principal en une enveloppe comestible et transportable."
+title: "Grand saucisson de riz et petite saucisse : le riz gluant n'est pas du pain, mais il transforme la saucisse en hot-dog taïwanais"
+description: "Le vendeur ouvre une saucisse de riz gluant grillée au charbon de bois, y insère une saucisse taïwanaise, puis vous demande si vous voulez de l'ail, du chou chinois mariné, de la poudre d'arachide ou de la sauce. On l'appelle souvent le « hot-dog taïwanais », bien que l'enveloppe soit faite de riz gluant. Les origines Hakka à Hualien et les théories populaires des années 1990 doivent encore être considérées comme des récits locaux en circulation, car aucun document historique officiel ne permet d'identifier un inventeur unique. Entre le jeu de dés pour la fabrication des saucisses, les procédés de boutiques spécifiques et les débats sur la sécurité alimentaire concernant les additifs, ce sachet en papier renferme à lui seul le rythme de la cuisine de rue : riz, viande, charbon de bois et ambiance de marché nocturne."
 date: 2026-08-16
 category: 'Food'
 tags:
   [
-    'Grand intestin enveloppant le petit',
-    'Snacks taïwanais',
-    'Marchés de nuit',
+    'Grand saucisson de riz et petite saucisse',
+    'Spécialités taïwanaises',
+    'Marché nocturne',
     'Saucisse',
-    'Saucisson de riz gluant',
+    'Saucisse de riz gluant',
   ]
 subcategory: '飲食場景'
 author: 'Taiwan.md Contributors'
@@ -19,44 +19,44 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/大腸包小腸.md'
-sourceCommitSha: 'f9736f867'
-sourceContentHash: 'sha256:ffeaf97d752181df'
-sourceBodyHash: 'sha256:b546f7c4ab790d17'
-translatedAt: '2026-09-12T04:06:33+08:00'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:3f97cae5733af4e2'
+sourceBodyHash: 'sha256:3e8a8c6a8e1706a0'
+translatedAt: '2026-12-09T01:39:25.426340+00:00'
 ---
 
-# Grand intestin enveloppant le petit : le saucisson de riz gluant n'est pas du pain, mais il transforme la saucisse en un hot-dog taïwanais
+# Le « grand intestin enveloppant le petit » : le riz gluant n'est pas du pain, mais il transforme la saucisse en hot-dog taïwanais
 
 ## Aperçu en trente secondes
 
-Le « grand intestin enveloppant le petit » utilise un saucisson de riz gluant fendu en couche externe, dans laquelle est insérée une saucisse grillée au charbon de bois, puis assaisonnée selon les goûts avec de l'ail, des légumes fermentés, de la poudre d'arachide ou des sauces. Souvent qualifié de « hot-dog taïwanais », l'intérêt réel ne réside pas dans sa ressemblance avec un hot-dog, mais dans la façon dont les vendeurs de Taïwan assemblent les aliments à base de riz, les produits carnés, le feu de bois et le rythme rapide des marchés de nuit en une forme portable, à consommer en marchant. Les récits locaux attribuant son origine aux Hakka de Hualien et à sa popularisation dans les années 1990 restent, à ce jour, des narrations locales en circulation plutôt que des conclusions historiques validées par un seul fichier d'archives.
+Le _dàcháng bāo xiǎocháng_ (grand intestin enveloppant le petit) utilise un riz gluant ouvert comme couche externe, dans lequel on insère une saucisse grillée au charbon de bois, avant d'ajouter de l'ail, du chou chinois mariné (_suāncài_), de la poudre d'arachide ou des sauces selon les goûts. Il est souvent appelé « hot-dog taïwanais », mais l'aspect réellement intéressant ne réside pas dans sa ressemblance avec un hot-dog, mais plutôt dans la manière dont les vendeurs taïwanais composent une forme comestible en marchant, mêlant produits à base de riz, viande, feu de bois et le rythme de consommation immédiate des marchés de nuit. Quant aux théories selon lesquelles il proviendrait des Hakka de Hualien ou qu'il aurait été popularisé dans les années 1990, elles doivent être considérées pour l'instant comme des récits locaux circulant couramment, plutôt que comme des faits établis par des archives historiques uniques.
 
-Dans les années 1990, les récits locaux taïwanais sur le « grand intestin enveloppant le petit » ont commencé à relier Hualien, la culture Hakka, les collations pour le travail itinérant et les marchés de nuit. Ces récits apparaissent de manière répétée dans différents articles, mais les données publiques actuellement visibles ne comportent aucun fichier historique unique capable de prouver à lui seul l'inventeur exclusif. [^1] [^2]
+Dans les années 1990, le récit local taïwanais concernant le « grand intestin enveloppant le petit » a commencé à lier Hualien, la culture Hakka, les collations emportées pour le travail et les marchés de nuit. Ces récits apparaissent de manière répétée dans différents articles, mais aucune donnée publique disponible actuellement ne constitue un document historique suffisant pour prouver l'existence d'un inventeur unique. [^1] [^2]
 
-Plutôt que de chercher précipitamment l'inventeur, observons la scène devant le stand : une saucisson de riz gluant fendu, dont la peau est légèrement carbonisée par le feu. Le vendeur y insère une saucisse brillante, puis demande si vous souhaitez de l'ail, des légumes fermentés, de la poudre d'arachide ou de la sauce. Ce geste, rapide, superpose dans un même sac en papier un plat principal, une viande et les habitudes d'assaisonnement des marchés de nuit. [^3]
+Ne vous précipitez pas pour demander qui l'a inventé. Debout devant l'étal, ce que vous voyez est un riz gluant ouvert, dont la peau a été légèrement grillée par le charbon de bois. Le vendeur insère une autre saucisse luisante à l'intérieur, puis vous demande si vous voulez de l'ail, du chou chinois mariné, de la poudre d'arachide ou des sauces. Ce geste est rapide, mais il superpose un féculent, une viande et un ensemble d'habitudes d'assaisonnement typiques des marchés de nuit dans un même sachet en papier. [^3]
 
-Il est facile de le traduire par « hot-dog taïwanais » car la forme correspond effectivement : une enveloppe tenue à la main contenant une saucisse. Cependant, l'enveloppe n'est pas du pain, mais du riz gluant. Le « grand intestin » n'est pas une saucisse de viande plus grosse, mais un saucisson de riz gluant où le riz est enveloppé dans un boyau. Les auteurs anglophones de livres de cuisine ont effectivement déconstruit cette collation en la décrivant comme un « plus grand et plus épais saucisson de riz gluant fendu servant de pain (bun) », dans lequel est insérée une saucisse de porc plus fine. [^4]
+Il est très souvent traduit par « hot-dog taïwanais » car la forme y ressemble effectivement : une enveloppe que l'on tient à la main contenant une saucisse. Cependant, l'enveloppe n'est pas du pain, mais du riz gluant. Le « grand intestin » n'est pas non plus une saucisse de viande plus grosse, mais un _nuòmǐcháng_ (riz gluant en forme de saucisse) dont le riz est contenu dans un boyau. Lorsque des rédacteurs culinaires anglophones décortiquent réellement cette collation, ils la décrivent également comme un « riz gluant plus gros et plus épais qui, une fois ouvert, devient un _bun_ », dans lequel on place une saucisse de porc plus fine. [^4]
 
-> Le « grand intestin enveloppant le petit » ne consiste pas à remplacer le hot-dog par une version taïwanaise, mais à rendre la place du « pain » au riz.
+> Le _dàcháng bāo xiǎocháng_ ne consiste pas à remplacer le hot-dog par une saveur taïwanaise, mais à rendre la place du « pain » au riz.
 
-![Grand intestin enveloppant le petit, enveloppe en saucisson de riz gluant, saucisse taïwanaise à l'intérieur](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/%E9%A6%99%E8%85%B8.jpg/1280px-%E9%A6%99%E8%85%B8.jpg)
+![Dàcháng bāo xiǎocháng, avec du riz gluant en couche externe et une saucisse taïwanaise à l'intérieur](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/%E9%A6%99%E8%85%B8.jpg/1280px-%E9%A6%99%E8%85%B8.jpg)
 
-Fig. : [Birgitcharis17 / Wikimedia Commons <Saucisse.jpg>](https://commons.wikimedia.org/wiki/File:%E9%A6%99%E8%85%B8.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Image utilisée via lien distant, sans téléchargement ni modification.
+Image : [Birgitcharis17／Wikimedia Commons 〈香腸.jpg〉](https://commons.wikimedia.org/wiki/File:%E9%A6%99%E8%85%B8.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Utilisation d'un lien distant, sans téléchargement ni modification.
 
-## Séparer d'abord les deux saucissons
+## Séparer d'abord les deux saucisses
 
-« Grand intestin » et « petit intestin » sont les termes les plus sujets à confusion dans le nom. Cette dénomination ne repose pas sur une classification biologique selon la taille du produit fini, mais sur une métaphore intuitive basée sur deux types de boyaux et deux types de farces. Le saucisson de riz gluant est généralement farci de riz et d'ingrédients dans une membrane de boyau de porc. La saucisse est farcie de viande assaisonnée dans un boyau. Le processus des magasins enregistré par les unités de tourisme local sépare précisément ces deux saucissons en deux lignes de production distinctes. [^5]
+Le « grand intestin » (_dàcháng_) et le « petit intestin » (_xiǎocháng_) sont les éléments les plus propices à la confusion dans ce nom. Cette appellation ne repose pas sur une classification biologique basée sur la taille du produit fini, mais plutôt sur une métaphore intuitive jouant sur deux types de boyaux et deux types de farces. Le saucisson de riz gluant est généralement constitué de riz et d'ingrédients mélangés, puis enrobé dans une membrane d'intestin de porc. La saucisse, quant à elle, consiste en une farce de viande assaisonnée insérée dans un boyau. Les processus de fabrication répertoriés par les offices de tourisme locaux séparent précisément ces deux éléments en deux lignes de production distinctes. [^5]
 
-| Nom                                                         | Ce que contient réellement le produit fini                                                                                   | Rôle à la dégustation                                        |
-| ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| Saucisson de riz gluant, c'est-à-dire le « grand intestin » | Riz gluant, graisse, oignons rouges séchés, crevettes séchées, etc., cuits après insertion dans la membrane de boyau de porc | Couche externe ; fendue, elle fait office de pain de riz     |
-| Saucisse taïwanaise, c'est-à-dire le « petit intestin »     | Viande hachée, épices et assaisonnements, insérés dans le boyau puis séchés ou cuits                                         | Couche interne ; apporte graisse, douceur et arôme de viande |
+| Nom                                                 | Ce qui constitue réellement le produit fini                                                                                | Rôle lors de la dégustation                                         |
+| :-------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------ |
+| Saucisson de riz gluant, soit le « grand intestin » | Riz gluant, matières grasses, échalotes, crevettes séchées, etc., cuits après avoir été mis en membrane d'intestin de porc | Couche externe ; ouvert comme un pain de riz                        |
+| Saucisse taïwanaise, soit le « petit intestin »     | Viande hachée, épices et assaisonnements, séchée ou cuite après avoir été mise en boyau                                    | Couche interne ; apporte le gras, la sucrosité et l'arôme de viande |
 
-Ce n'est pas une recette identique pour tous les vendeurs. La méthode de « Sœur Chen de Zhuangwu » enregistrée par la Zone Scénique Nationale du Littoral Yun-Jia-Nan consiste à faire tremper le riz gluant pendant environ 2 heures, à le mélanger avec de la graisse de porc, des oignons rouges et des crevettes séchées, à l'insérer manuellement dans la membrane de boyau de porc avant de le cuire. La saucisse est farcie de porc, d'épices et d'assaisonnements dans un boyau, puis séchée à l'avance. Ces données décrivent le processus d'un magasin spécifique et ne doivent pas être élevées au rang de norme unique pour tout le pays. [^5]
+Ces recettes ne sont pas identiques chez tous les vendeurs. La méthode de « Sœur Chen de Zhuangwu », enregistrée par la Zone scénique nationale du littoral Yun-Jia-Nan, consiste à faire tremper le riz gluant pendant environ 2 heures, puis à le mélanger avec de la graisse de porc, des échalotes et des crevettes séchées, avant de l'insérer manuellement dans une membrane d'intestin de porc pour le faire cuire. La saucisse est faite de porc, d'épices et d'assaisonnements mis en boyau et séchés au préalable. Ces données décrivent le processus d'un établissement spécifique et ne doivent pas être considérées comme la norme unique à Taïwan. [^5]
 
-L'assemblage final sur le feu de bois est ce qui en fait un « enveloppement » plutôt que deux saucisses posées côte à côte. Après la commande, le magasin réchauffe le saucisson de riz et la saucisse, fend le premier, ajoute la sauce, l'ail et les légumes salés, puis y insère la saucisse. Apparemment simple, chaque étape gère la texture : le saucisson de riz doit résister à la fente, la saucisse doit retrouver sa température rapidement, et les ingrédients doivent couper la viscosité et la lourdeur du riz et de la viande. [^5]
+C'est l'assemblage final sur les braises de charbon qui transforme cet ensemble en un « sandwich » (_bāo_) plutôt qu'en deux saucisses côte à côte. Une fois la commande passée, le vendeur fait chauffer le saucisson de riz et la saucisse, ouvre le saucisson de riz pour y ajouter des sauces, de l'ail et des légumes saumurés, puis insère enfin la saucisse à l'intérieur. Bien que cela puisse sembler être un simple assemblage, chaque étape vise à maîtriser la texture : le riz gluant doit pouvoir maintenir l'ouverture, la saucisse doit retrouver sa température en peu de temps, et les garnitures doivent trancher avec le côté collant et gras du riz et de la viande. [^5]
 
-Le « enveloppement » dans le nom est un verbe, pas seulement une apparence. Le saucisson de riz est fendu avant que la saucisse ne soit insérée. La main du vendeur précède la forme familière du lecteur.
+Le terme « enveloppé » (_bāo_) contenu dans le nom est un verbe, pas seulement une description visuelle. Il faut d'abord que le saucisson de riz soit ouvert pour que la saucisse puisse y être insérée. C'est grâce aux mains du vendeur que prend forme l'objet que vous connaissez. [^5]
 
 ## Le riz placé à la position du pain
 

@@ -1,17 +1,17 @@
 ---
-title: 'Agriculture et régénération rurale à Taïwan'
-description: "De la sélection du riz Ponlai à l'époque coloniale japonaise à la réforme agraire d'après-guerre, en passant par l'agriculture de précision et l'économie de la chaîne agroalimentaire d'aujourd'hui, l'agriculture de cette île a muté d'un royaume rizicole de production de masse vers un nouveau paradigme alliant créativité et durabilité, où des jeunes de retour au pays utilisent le streaming mobile et la vente directe pour permettre aux consommateurs de précommander, faisant revivre des villages ruraux vidés de leur population comme fondements culturels et écologiques essentiels."
+title: 'Agriculture et revitalisation rurale à Taïwan'
+description: "Dans les champs d'oignons de la township de Sansing à Yilan, un jeune de 33 ans revenu au pays utilise son téléphone pour diffuser en direct la récolte et présenter l'oignon biologique de Sansing ; de l'autre côté de l'écran, des consommateurs de Taipei ont déjà passé commande en prévente. Il y a 50 ans, les agriculteurs s'inquiétaient encore de la surproduction de riz, et les jeunes quittaient massivement leur village pour travailler en usine. Entre les deux, le « Plan d'excellence pour une agriculture raffinée et saine » de 2009 et la « Loi sur la revitalisation rurale » de 2010, qui prévoyait un fonds de NT$150 milliards. En 2024, l'agriculture, la sylviculture, la pêche et l'élevage primaires ne représentent que 1,5 % du PIB, mais si l'on inclut la chaîne agroalimentaire, la valeur brute de production atteint NT$1 744,9 milliards, pour environ 2 millions d'emplois."
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
-    'agriculture',
-    'régénération rurale',
-    'agriculture de précision',
-    'agriculture biologique',
-    'retour des jeunes à la campagne',
-    "système des associations d'agriculteurs",
-    'construction communautaire',
+    'Agriculture',
+    'Revitalisation rurale',
+    'Agriculture raffinée',
+    'Agriculture biologique',
+    'Retour des jeunes au pays',
+    "Système des associations d'agriculteurs",
+    'Développement communautaire',
   ]
 subcategory: '農業經濟'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業與農村再生.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:bea7a776566a0bbd'
 sourceBodyHash: 'sha256:760025faea8ce9a0'
-translatedAt: '2026-10-15T20:17:58+08:00'
+translatedAt: '2026-12-09T01:55:02.105580+00:00'
 ---
 
 # Agriculture et régénération rurale à Taïwan

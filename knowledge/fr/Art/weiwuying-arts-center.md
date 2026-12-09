@@ -1,6 +1,6 @@
 ---
-title: 'Le Centre national des arts de la scène de Weiwuying : comment un camp militaire est devenu un théâtre sans murs'
-description: "En 1992, un mouvement citoyen a arraché le camp militaire de Weiwuying à Kaohsiung à son destin de zone militaire pour le replacer dans le débat public ; le 13 octobre 2018, après 15 ans et 10,75 milliards de dollars neufs de Taïwan de travaux, il ouvrit ses portes. Quatre salles sont dissimulées sous un toit semblable à un banyan, mais la véritable question que ce bâtiment doit résoudre est de savoir si l'art peut devenir le quotidien de la ville avant même d'avoir été acheté sous forme de billet."
+title: 'Centre national des arts et de la culture de Weiwuying : comment une caserne militaire est devenue un théâtre sans murs'
+description: "En 1992, le camp militaire de Weiwuying à Fengshan, Kaohsiung, était encore séparé de la ville par de hauts murs. La société civile a lancé le « Mouvement de la révolution verte du Sud » pour réclamer un parc urbain et une salle de spectacle internationale dans le sud. Le 13 octobre 2018, après 15 ans et un budget d'environ NT$10,75 milliards, le Centre national des arts et de la culture a ouvert ses portes. L'architecte néerlandaise Francine Houben, inspirée par un vieux banyan, a conçu un toit composé de 4560 panneaux métalliques qui abrite un opéra, une salle de concert, un théâtre dramatique et une salle de spectacle ; les quatre salles totalisent 5984 places assises. La place du banyan sous le toit est ouverte 24 heures sur 24 ; les gens viennent s'y promener, faire du tai-chi avant même d'acheter un billet."
 date: 2026-08-14
 category: 'Art'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'Art/衛武營.md'
-sourceCommitSha: '7fddc5077'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:839c2636244d1802'
 sourceBodyHash: 'sha256:55b6ef5e6d0d8a5c'
-translatedAt: '2026-09-12T05:39:41+08:00'
+translatedAt: '2026-12-09T01:22:13.138267+00:00'
 ---
 
 > **En bref (30 secondes) :** Le Centre national des arts de la scène de Weiwuying est situé à Fengshan, à Kaohsiung. Ancienne zone militaire strictement surveillée, il a été officiellement inauguré le 13 octobre 2018. Il dispose d'une salle d'opéra, d'une salle de concert, d'une salle de théâtre et d'une salle de spectacle, mais refuse de se réduire à une boîte fermée accessible uniquement par l'achat d'un billet : la place du banyan sous le toit permet aux promenades, au tai-chi, au yoga, au piano public et aux performances de partager le même espace. La difficulté de ce bâtiment ne réside pas seulement dans sa capacité d'accueil, mais dans la manière dont une installation culturelle de niveau national peut être véritablement utilisée par la ville.
