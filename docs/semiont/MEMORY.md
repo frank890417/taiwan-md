@@ -363,3 +363,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-09 | 083137-twmd-maintainer-am | 十七個 PR 收十六個（aminzai 六譯、tboydar 十件、〈OPEN小將〉在對方分支修格式債後合併），#2181 捷運殺人事件缺圖＋待查證暫緩；本班大量合併造成 `7 37` 分岔，凍結 babel 零衝突併回 `0 0`；斷鏈 0.05% | 黃喉貂越南文第三次證明產線看不見開著的 PR；ko acer 簡體清乾淨了，段落仍是中文 | [→](memory/2026-12-09-083137-twmd-maintainer-am.md) |
 | 2026-12-10 | 003435-twmd-babel-nightly | 續命班：dispatcher 活著且 00:26 仍有產出，12 語 99.9–100%；算力 3/4（codex 登入過期、OpenRouter 付費餘額空）；本機 3 個領先 commit 推上去；沒拆 report | 活著的證據看 commit 時間戳，不看 ps | [→](memory/2026-12-10-003435-twmd-babel-nightly.md) |
 | 2026-12-10 | 053928-twmd-routine-sync | 對賬零漂移：19 份 prompt 與 18 條 cron 全對、看門狗一致；launchd 八條 ready、Desktop 側全關；12-09 早班空窗是 Desktop 撞週額度，不是缺 plist | 沒產出時先讀排程器記下的失敗原因 | [→](memory/2026-12-10-053928-twmd-routine-sync.md) |
+| 2026-12-10 | 060730-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；12-09 撞週額度沒跑，快照從 47 小時舊回到今天；排程 dump 14 啟用、launchd 接手 8 條 | 舊快照的分數跟新的長得一樣，只有旁邊那個 stale 字樣分得出來 | [→](memory/2026-12-10-060730-twmd-data-refresh-am.md) |

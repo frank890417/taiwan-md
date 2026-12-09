@@ -381,7 +381,7 @@
     "region": "south",
     "link": "/art/%E8%A1%9B%E6%AD%A6%E7%87%9F",
     "lang": "zh-TW",
-    "desc": "1992 年，民間運動把高雄衛武營從軍事用地的未來拉回公共討論；2018 年 10 月 13 日，歷經 15 年、107.5 億元的工程開幕。四個廳院藏在榕樹般的屋頂下，但這座建築真正要回答的，是藝術能不能在沒有買票以前先成為城市日常。",
+    "desc": "1992 年，高雄鳳山的衛武營還是與城市隔著高牆的軍事營區，民間發起「南方綠色革命運動」爭取都會公園與南部的國際級表演場館。2018 年 10 月 13 日，歷時 15 年、經費約 107.5 億元的國家藝術文化中心開幕，荷蘭建築師法蘭馨・侯班以老榕樹為靈感，用 4560 片金屬板的屋頂收進歌劇院、音樂廳、戲劇院與表演廳，四個廳院室內合計 5984 席。屋頂下的榕樹廣場 24 小時開放，人們還沒買票，就先來散步、打太極。",
     "city": "高雄"
   },
   {
@@ -471,6 +471,17 @@
     "lang": "zh-TW",
     "desc": "2000 年 11 月，台灣第一座陶瓷專業博物館在新北市鶯歌區開館，由簡學義設計，以「土、水、火、風」四元素為理念。這座清水模建築把鶯歌從窯業小鎮重新定位為陶藝殿堂，2004 年起的台灣國際陶藝雙年展讓在地工藝接軌全球。",
     "city": "新北"
+  },
+  {
+    "title": "OPEN小將：一隻把便利商店變成角色舞台的宇宙犬",
+    "lat": 25.047644,
+    "lng": 121.513656,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/openchan",
+    "lang": "zh-TW",
+    "desc": "2005年亮相的OPEN小將，從7-ELEVEN集點贈品與爆米花包裝走進主題門市、路跑、大氣球遊行、公益合作與跨品牌授權。當小桃與雪鈴兔波波的角色關係改變，也引發粉絲對畫風、比例與品牌記憶的爭議。本文追查官方設定、公開活動與可查證報導，分開事實與粉絲觀察。",
+    "city": "台北"
   },
   {
     "title": "一同走過從前：要往前走，先知道我們是怎麼來的",
@@ -601,7 +612,7 @@
     "region": "east",
     "link": "/culture/%E5%8F%B0%E7%81%A3%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F16%E6%97%8F%E6%96%87%E5%8C%96%E5%9C%B0%E5%9C%96",
     "lang": "zh-TW",
-    "desc": "「16」不是自然生成的數字，是談判的結果。從21萬阿美族到441人的卡那卡那富族，台灣原住民族的文化厚度遠超過任何一份官方名冊。",
+    "desc": "超過 62 萬人登記為台灣原住民族，約佔全台人口 2.6%，其中阿美族約 21 萬人，卡那卡那富族只有 441 人。「16」是政治談判的結果：賽德克族到 2008 年才從泰雅族的分類中正名，估計有數萬人的西拉雅族後裔仍在等待承認。達悟族的飛魚季、布農族的八部合音、排灣族的五年祭，加上多數處於瀕危狀態的族語，構成一張仍在變動、不是最終版本的文化地圖。",
     "city": "台東"
   },
   {
@@ -804,14 +815,14 @@
   },
   {
     "title": "台灣製香文化與香腳原鄉",
-    "lat": 23.477575,
-    "lng": 120.447757,
+    "lat": 24.055,
+    "lng": 120.437,
     "category": "culture",
-    "region": "south",
+    "region": "central",
     "link": "/culture/%E5%8F%B0%E7%81%A3%E8%A3%BD%E9%A6%99%E6%96%87%E5%8C%96%E8%88%87%E9%A6%99%E8%85%B3%E5%8E%9F%E9%84%89",
     "lang": "zh-TW",
-    "desc": "從嘉義雲霄社區的百年香腳技藝，到台灣遍布全島的製香產業——一門關於虔誠、手藝與堅持的古老行業",
-    "city": "嘉義"
+    "desc": "「雲霄厝一年四季皆開花，開的是香腳花」。嘉義市地藏庵附近的雲霄社區曾是南台灣最大的香腳產地，婦女為協助家計，家家戶戶剖香腳。製香師傅將香腳浸水後撥、滾、甩、抖、搓，反覆 4 到 6 次讓香粉均勻附著。從 1756 年創立的鹿港施金玉沐香齋到新港香藝文化園區，手工製香在機械化與低價進口的雙重壓力下，靠天然原料、生活薰香與文化觀光尋找新定位。",
+    "city": "彰化"
   },
   {
     "title": "台灣諧音禁忌文化：為什麼「四」讓整個社會跳過樓層？",
@@ -953,7 +964,7 @@
     "region": "south",
     "link": "/culture/%E6%8B%89%E9%98%BF%E9%AD%AF%E5%93%87%E6%97%8F",
     "lang": "zh-TW",
-    "desc": "2014 年 6 月 26 日，拉阿魯哇族成為臺灣第 15 個獲正式認定的原住民族。這不是與鄒族切斷關係，而是在桃源四社、聖貝祭與瀕危族語之間，把一個曾被合併的名字重新交還給使用它的人。",
+    "desc": "2014 年 6 月 26 日，行政院核定正名，過去被歸在鄒族之下、稱作「南鄒」的拉阿魯哇族（Hla’alua）成為臺灣第 15 個原住民族，族人希望這被理解成「兄弟都長大成人、需要分家」。他們主要聚居高雄市桃源區與那瑪夏區，由排剪、美壠、塔蠟、雁爾四社組成；聖貝祭上，主祭將聖貝浸入酒中，貝殼轉紅象徵貝神已經暢飲。在布農語與國語的夾縫中，族語正逐漸失去日常使用空間。",
     "city": "高雄"
   },
   {
@@ -1162,7 +1173,7 @@
     "region": "south",
     "link": "/culture/%E8%97%8D%E7%99%BD%E6%8B%96",
     "lang": "zh-TW",
-    "desc": "1950年代，聯勤橡膠廠把軍需技術轉成民用拖鞋；後來民間以廉價原料與機械化生產讓它普及。藍白拖不只是台味符號，也把戰後物質匱乏、工業轉型與文化再詮釋穿在同一雙鞋上。",
+    "desc": "1950 年代，美軍顧問團注意到許多民眾習慣赤腳，國防部指示生產軍靴的台南聯勤橡膠廠研發輕便拖鞋，藍白配色取自當時的中華民國國徽。後來民間以較便宜的原料與機械化生產改良量產，藍白拖走進浴室、宿舍與家門口，再被設計師楊子興轉成印花。網路流傳的「五項世界紀錄」缺乏獨立認證，1988 年後部分橡膠鞋業也已外移。一雙鞋可以留下來，製造它的產業卻可能離開原來的地方。",
     "city": "台南"
   },
   {
@@ -1222,8 +1233,8 @@
   },
   {
     "title": "台灣鐵窗花：一扇防盜窗，怎麼焊出一戶人家的自傳",
-    "lat": 24.055,
-    "lng": 120.437,
+    "lat": 24.056133,
+    "lng": 120.444101,
     "category": "culture",
     "region": "central",
     "link": "/culture/%E9%90%B5%E7%AA%97%E8%8A%B1",
@@ -1349,7 +1360,7 @@
     "region": "north",
     "link": "/economy/NET",
     "lang": "zh-TW",
-    "desc": "1991年成立的NET，從基隆「主婦商場」的外銷庫存起家，在快時尚夾擊下屹立三十年。它不僅是全台門市最多的本土服飾品牌，更因連續 15 年「封館行善」與近期基隆東岸廣場的產權爭議，成為台灣人心中最具溫度的商業傳奇。",
+    "desc": "1960 年代末，雲林東勢農家出身的黃騰龍在基隆成立「主婦商場」，銷售外銷剩下的庫存貨。1991 年他創立自有品牌 NET，第一家店開在台北南京東路，1993 年將主婦商場全面更名。國際快時尚品牌進軍台灣後，它在 2019 年以每月 320 萬台幣租金接手熄燈的東區老牌餐廳永福樓，2024 年營收突破 80 億台幣。2009 年起每年春節前封館一小時，專門服務弱勢家庭的孩子，2024 年初則因基隆東岸廣場產權與基隆市政府展開法律戰。",
     "city": "基隆"
   },
   {
@@ -1745,7 +1756,7 @@
     "region": "central",
     "link": "/economy/%E5%8F%B0%E7%81%A3%E8%BE%B2%E6%A5%AD%E8%88%87%E8%BE%B2%E6%9D%91%E5%86%8D%E7%94%9F",
     "lang": "zh-TW",
-    "desc": "從日治時期的蓬萊米育種、戰後的土地改革，到今日的精緻農業與農食鏈經濟，這座島嶼的農業從量產稻米王國蛻變為創意與永續並存的新典範，返鄉青年以手機直播結合產地直送讓消費者下單預購，使流失人口的農村村落重生為文化與生態的重要根基。",
+    "desc": "宜蘭三星鄉的蔥田裡，33 歲的返鄉青年用手機直播採收、介紹有機三星蔥，螢幕另一端的台北消費者已經下單預購。50 年前，農民還在為稻米產能過剩發愁，青年大舉離鄉到工廠打工。中間隔著 2009 年的「精緻農業健康卓越方案」，和 2010 年明定設置 1500 億元基金的《農村再生條例》。2024 年初級農林漁牧業只占 GDP 1.5%，把農食鏈算進來的生產毛額卻有 1 兆 7449 億元、就業約 200 萬人。",
     "city": "雲林"
   },
   {
@@ -1954,7 +1965,7 @@
     "region": "central",
     "link": "/food/%E5%8F%B0%E7%81%A3%E5%86%B0%E5%93%81%E6%96%87%E5%8C%96",
     "lang": "zh-TW",
-    "desc": "台灣人對冰品的熱愛世界少有，冬天依然高朋滿座；這項文化可追溯至日治時期製冰技術引進，歷經戰後剉冰普及與年代雪花冰出現，台中陳溪參考日本四果冰發展出蜜豆冰，玉井芒果冰揚名海外，甚至帶動製冰冷藏漁業，是一條有具體時間節點可追溯的演變史。",
+    "desc": "氣溫只有 10 度的冬天，台灣的冰店依然高朋滿座。日治時期製冰技術隨日本人傳入，最早的刨冰是清冰；1938 年陳溪在台中火車站一帶推車叫賣蜜豆冰，1946 年陳德旺推車賣冰，後來成了一中豐仁冰。1980 年代雪花冰改刨冰磚，口感綿密如雪花；1997 年永康街的冰館把新鮮芒果冰做成招牌，2012 年重新出發後開到中國、日本與美國。形式在變，冰吃到底的執念沒有變。",
     "city": "台中"
   },
   {
@@ -2240,7 +2251,7 @@
     "region": "east",
     "link": "/food/%E5%A4%A7%E8%85%B8%E5%8C%85%E5%B0%8F%E8%85%B8",
     "lang": "zh-TW",
-    "desc": "1990年代，花蓮與夜市流傳的「大腸包小腸」把切開的糯米腸當作外殼，夾入烤香腸，再放進蒜頭、酸菜與醬料。它看似一份台式熱狗，真正特別之處卻不在像不像，而在米、肉、炭火、骰子遊戲與攤販手勢，如何同時進入一個紙袋，並把主食改造成可以邊走邊吃的外殼。",
+    "desc": "攤販剖開一條炭火烤過的糯米腸，塞進台式香腸，再問你要不要蒜頭、酸菜、花生粉或醬料。它常被稱為「台式熱狗」，外層卻是糯米。花蓮客家起源與 1990 年代流行的說法，目前仍應視為流通中的地方敘事，公開資料裡沒有一份歷史檔案足以單獨證明唯一發明者。從打香腸的骰子遊戲、特定店家的製程到香腸添加物的食安討論，一個紙袋裡同時疊著米食、肉品、炭火與夜市的即食節奏。",
     "city": "花蓮"
   },
   {
@@ -2343,6 +2354,17 @@
     "city": "新竹"
   },
   {
+    "title": "會客菜：一袋不能帶骨、不能帶生蔥的台灣味",
+    "lat": 25.039282,
+    "lng": 121.572729,
+    "category": "food",
+    "region": "north",
+    "link": "/food/%E6%9C%83%E5%AE%A2%E8%8F%9C",
+    "lang": "zh-TW",
+    "desc": "接見日，家屬隔著玻璃遞進一袋菜，監所人員先秤重、再剪開、翻攪，確認沒有骨頭、沒有生蔥、沒有粉狀調味料。會客菜是台灣監所特有的飲食文化：二公斤上限、葷素禁忌、香腸雞鴨的諧音，以及 2025 年新制把米飯放回來、把糕點刪掉。這篇從土城女子看守所的規定，看一袋台灣味的重量如何同時裝著思念與風險。",
+    "city": "台北"
+  },
+  {
     "title": "棺材板：從晦氣名稱到台南和洋混血的珍饈",
     "lat": 22.993827,
     "lng": 120.222779,
@@ -2361,7 +2383,7 @@
     "region": "east",
     "link": "/food/%E6%B1%A0%E4%B8%8A%E4%BE%BF%E7%95%B6",
     "lang": "zh-TW",
-    "desc": "從日治末期月台上的兩顆竹葉飯糰，到開枝散葉的連鎖品牌，池上便當用八十年把一個東台灣車站的名字變成台灣米的最高標準。薄木盒是一套濕度管理系統，1982 年的鎘米事件是米權從濁水溪移轉到花東縱谷的轉折，1996 年的仿冒潮則逼出了全台第一張地理標誌證明標章。",
+    "desc": "昭和年間的花東線，蒸汽火車從花蓮到台東要開八個小時，池上站月台上包在竹葉裡的兩顆飯糰，就是池上飯包的起點。1962 年進入木盒時代，木材孔隙吸收米飯多餘水氣，守住高雄 139 號「醜美人」米的 Q 彈。1982 年鎘米事件後，好米的座標從濁水溪移向花東縱谷；1996 年仿冒潮達到高峰，池上鄉公所在 2005 年推動全台第一個地理標誌證明標章。",
     "city": "台東"
   },
   {
@@ -2526,7 +2548,7 @@
     "region": "north",
     "link": "/food/%E8%98%BF%E8%94%94%E7%B3%95",
     "lang": "zh-TW",
-    "desc": "一塊蘿蔔糕如何從年節供品變成日常早餐：在來米、地方粿行與三百年傳承交會出的台灣滋味",
+    "desc": "白蘿蔔、在來米和水，是傳統台式蘿蔔糕的基本材料。台語稱蘿蔔為「菜頭」，蘿蔔糕也常叫作「菜頭粿」，白蘿蔔象徵「好彩頭」，「糕」則借音寄託步步高升。地方傳承說法指後人以糕粿祭拜明鄭末期的朱術桂，相關技藝到日治時期才較公開進入市場。從台北大稻埕 1964 年起家的林貞粿行、雲林斗六大樹下的煎台，到新竹峨眉仍以柴火蒸製的菜頭粄，這塊米食從年節供桌走進市場與早餐攤。",
     "city": "桃園"
   },
   {
@@ -3450,7 +3472,7 @@
     "region": "central",
     "link": "/geography/%E7%AB%B9%E5%B1%B1%E9%8E%AE",
     "lang": "zh-TW",
-    "desc": "南投縣西南角的竹山鎮，清代叫林圯埔，曾是雲林縣城所在、號稱「前山第一城」；1920 年才因竹林密布改名竹山。這座近五萬人的小鎮，把明鄭屯墾、濁水溪義渡、竹排船伕、竹編傳習所、921 地震與一間舊客運站的改造，疊在同一條時間線上。",
+    "desc": "1886 年雲林縣設縣，縣城就在濁水溪南岸的林圯埔，因此有「前山第一城」之稱；1893 年濁水溪氾濫成災，縣治遷往斗六，1920 年這裡才因竹林密布改名竹山。竹子卻早在改名之前就進入這座南投小鎮的日常，清代已有竹排船伕運送竹材。日治時期設了竹材工藝傳習所，2015 年舊客運站二樓又用 5500 條竹片編成天花板。同一座小鎮裡，還有明鄭屯墾與鄒族魯富都人的衝突、永濟義渡、連興宮、紫南宮與 921 地震。",
     "city": "南投"
   },
   {
@@ -3472,7 +3494,7 @@
     "region": "north",
     "link": "/geography/%E8%87%AA%E4%BE%86%E6%B0%B4",
     "lang": "zh-TW",
-    "desc": "1885 年臺北城裡有人鑿井、過濾、消毒，2026 年我們仍把水龍頭當成背景音。從日治時期的水道、1974 年成立的台水，到乾旱、漏水與原水污染，這篇文章追問一件日常卻不日常的事：一滴水要經過多少公共工程，才會在你轉開水龍頭時準時出現。",
+    "desc": "戰後初期，全台自來水供水普及率約 10%，到 2013 年達 93.1%。臺北的公共給水從 1885 至 1890 年劉銘傳時期在城內鑿井、過濾、消毒發軔，接著是 1907 年新店溪水源地工程，再到 1974 年合併全省 128 個水廠成立台灣省自來水公司。水龍頭背後還連著 2022 年漏水率 13.10% 的管線、乾旱時的調度取捨，以及近四分之一上游沒有劃設自來水水質水量保護區的取水口。轉開水龍頭這個動作，是一份每天重新簽署的公共契約。",
     "city": "台北"
   },
   {
@@ -3593,7 +3615,7 @@
     "region": "south",
     "link": "/geography/%E9%98%BF%E9%87%8C%E5%B1%B1%E6%9E%97%E6%A5%AD%E9%90%B5%E8%B7%AF",
     "lang": "zh-TW",
-    "desc": "1906 年開工、1912 年通車的阿里山林業鐵路，曾把檜木送下嘉義，也曾在莫拉克與杜鵑風災後中斷 15 年。2024 年全線復駛，它從伐木運輸線變成文化景觀。列車重新上山後，真正的問題不是如何征服森林，而是如何在災害、觀光與保存之間繼續運轉。",
+    "desc": "從海拔約 30 公尺的嘉義爬升到 2216 公尺的阿里山站，這條 762 毫米窄軌靠螺旋線與 Z 字形折返取得高度。它在 1906 年為了把高山林木運下山而動工，嘉義也因木材產業被稱為「木材之都」。2009 年莫拉克風災留下 421 處災害，讓它停駛 15 年。2019 年「阿里山林業暨鐵道」登錄為台灣第一個國家級重要文化景觀，2024 年 7 月 6 日全線恢復通車。一條為開發森林而生的鐵路，如今得學會尊重森林的速度、坡度和不確定性。",
     "city": "嘉義"
   },
   {
@@ -4077,7 +4099,7 @@
     "region": "south",
     "link": "/history/%E5%B9%B3%E5%9F%94%E6%97%8F",
     "lang": "zh-TW",
-    "desc": "2026 年 7 月 30 日，行政院正式核定西拉雅族為第 17 個法定原住民族，終結了平埔族群長達百年的「行政消失」。從荷治時期戶口冊上的四萬人，到 1950 年代國民政府登記疏漏造成的集體隱形，再到今日 8 個族群仍在排隊申請核定，這場正名揭開了台灣多元文化史觀的新頁。",
+    "desc": "2026 年 7 月 30 日，行政院長卓榮泰敲下議事槌，核定西拉雅族為第 17 個法定原住民族，打破長達 30 年的正名僵局。1905 年戶口調查裡登記為「熟番」的平埔族群還有 4 萬 6432 人，1950 年代卻因行政公文傳達疏漏與社會歧視，大批族人沒能在期限內完成登記，在官方文件上集體隱形，被行政系統「格式化」。另有 8 個族群仍在排隊申請核定，參政席次與教育加分的爭論才要開始。",
     "city": "台南"
   },
   {
@@ -4176,7 +4198,7 @@
     "region": "north",
     "link": "/history/%E6%B7%A1%E6%B1%9F%E4%B8%AD%E5%AD%B8",
     "lang": "zh-TW",
-    "desc": "淡江中學最值得寫的，不是它夠老，而是它把宣教、女子教育與殖民體制的拉扯，都留在同一座校園裡。",
+    "desc": "1925 年落成的八角塔，可能是許多人對淡江中學最深的第一印象。這所淡水的學校通常以 1914 年為正式創校時間，源頭卻要上溯馬偕 1882 年創辦的牛津學堂與 1884 年的淡水女學堂。1936 年起日本殖民政府接管，1938 年正式立案後，才更完整納入可升學的正規體制。戰後男女兩校歷經合併、分設與再整合，成為今天的私立淡江高級中學，把宣教、女子教育與殖民治理留在同一座校園。",
     "city": "新北"
   },
   {
@@ -4550,7 +4572,7 @@
     "region": "north",
     "link": "/lifestyle/%E5%8F%B0%E7%81%A3%E5%85%AC%E5%9C%92%E8%88%87%E6%97%A5%E5%B8%B8%E4%BC%91%E9%96%92",
     "lang": "zh-TW",
-    "desc": "清晨的大安森林公園裡，長者跟著國樂打太極、練外丹功，午後家長帶孩子嬉戲，傍晚上班族下班散步，深夜屬於遛狗的人與需要安靜的靈魂；同一座公園在不同時段輪替登場，構成跨世代交錯使用的社交場域，也映照出台北都會日常的節奏與溫度。",
+    "desc": "凌晨五點半，台北大安森林公園的路燈還亮著，音響放著國樂，二十幾位長者已在池塘邊打太極拳。清晨屬於長者，下午屬於帶小孩的家長，傍晚屬於下班的上班族，深夜屬於遛狗的人，同一座公園輪流當不同人群的社區客廳。2015 年底家長發起「特色公園」運動，把千篇一律的罐頭遊具換成共融式遊戲場；設施該怎麼分配的協商，也讓公園成了基層民主的縮影。",
     "city": "台北"
   },
   {
@@ -4726,7 +4748,7 @@
     "region": "north",
     "link": "/lifestyle/%E5%A4%9C%E7%94%9F%E6%B4%BB%E8%88%87KTV%E6%96%87%E5%8C%96",
     "lang": "zh-TW",
-    "desc": "包廂式KTV在1990年代興起，錢櫃、好樂迪、星聚點等品牌開枝散葉，超過10萬首歌、從豪華總統包廂到平價歡樂包，讓KTV成為全民娛樂與聚會首選；但1992年神話世界KTV縱火16死、2020年錢櫃林森店火災6死，兩起憾事逼全社會正視包廂逃生安全，雙雄競爭與安全改革交織成島嶼夜生活。",
+    "desc": "推開包廂的門，麥克風之前，職業與年齡的差距暫時退場。包廂式 KTV 在 1990 年代興起，和深夜食堂、夜市並列台灣夜生活三大支柱，錢櫃與好樂迪競爭數十年，2019 年公平會第四度禁止兩家結合。包廂也付出過慘痛代價：1992 年神話世界 KTV 縱火案 16 人罹難，2020 年錢櫃林森店火災 6 人死亡，當時預警系統被關閉。「不夜島」的圖像背後，是龐大的夜間服務人力。",
     "city": "台北"
   },
   {
@@ -4847,7 +4869,7 @@
     "region": "north",
     "link": "/lifestyle/%E9%9B%BB%E7%AB%B6",
     "lang": "zh-TW",
-    "desc": "2012年TPA奪冠曾點燃台灣電競熱血，但產業發展並非一帆風順。從曾政承的困境到電競入法，台灣電競在榮耀與挑戰中尋找定位，更在全球硬體供應鏈、多元社群與AI浪潮中，展現獨特韌性與無限機會。",
+    "desc": "2012 年，台北暗殺星（TPA）在洛杉磯的《英雄聯盟》世界大賽決賽以 3 比 1 擊敗韓國的 Azubu Frost 奪冠。更早的 2001 年，曾政承在世界電子競技大賽《世紀帝國II》項目奪冠，成為台灣首位電競世界冠軍，之後卻一度當起月領兩萬的搬運工。2017 年立法院三讀修法，把電子競技業納入運動產業。選手職涯平均僅約五年。賽場之外，全球超過 75% 的主機板市場由華碩、微星、技嘉、華擎四家台廠掌握。台灣電競的輝煌，總伴隨著產業的陣痛。",
     "city": "新北"
   },
   {
@@ -5155,7 +5177,7 @@
     "region": "east",
     "link": "/nature/%E5%8F%B0%E7%81%A3%E5%8E%9F%E4%BD%8F%E6%B0%91%E7%94%9F%E6%85%8B%E6%99%BA%E6%85%A7%E8%88%87%E7%92%B0%E5%A2%83%E4%BF%9D%E8%82%B2",
     "lang": "zh-TW",
-    "desc": "探討台灣原住民族數千年來累積的傳統生態知識，以及在現代環境保育中的重要價值與實踐方式",
+    "desc": "傳統生態知識（TEK）包含對自然環境的觀察、資源管理的法則與共生的生活方式，是台灣原住民族生活數千年發展出的知識體系。達悟族依飛魚季安排捕撈與禁漁，布農族的狩獵倫理規定懷孕的母獸不能獵捕，泰雅族把山林分成四個層級管理。司馬庫斯部落以共同經營發展生態旅遊；傳統狩獵則夾在《野生動物保育法》的限制與《原住民族基本法》的保障之間，政府開始探索共管機制。",
     "city": "花蓮"
   },
   {
@@ -8004,7 +8026,7 @@
     "region": "north",
     "link": "/society/%E5%8F%B0%E7%81%A3%E5%85%A8%E9%BD%A1%E5%85%B1%E8%9E%8D%E6%97%85%E9%81%8A%E8%88%87%E7%94%9F%E6%B4%BB%E6%96%87%E5%8C%96",
     "lang": "zh-TW",
-    "desc": "從家庭視角觀察台灣社會如何透過人情味與共融設施，在邁向超高齡社會的路上，重新定義「一家人一起旅行」的意義。",
+    "desc": "2025 年底，台灣 65 歲以上人口達 467 萬 3155 人、占 20.06%，進入超高齡社會，從高齡社會走到這裡不到八年。身心障礙法規自 1980 年起一路修訂，捷運有了無障礙電梯，民間在 2014 年打造無障礙巴士，觀光署 2024 年起補助無障礙團體旅遊。硬體還不夠完善的地方，靠「看情況」的社會默契補上：看到輪椅使用者、視障者或長輩需要協助，店員與陌生人會主動伸手。三代同堂的家族旅遊，讓每個成員既是被照顧者，也是照顧者。",
     "city": "台北"
   },
   {
@@ -8059,7 +8081,7 @@
     "region": "north",
     "link": "/society/%E5%8F%B0%E7%81%A3%E5%90%8C%E5%A9%9A%E8%88%87%E6%80%A7%E5%88%A5%E5%B9%B3%E6%AC%8A",
     "lang": "zh-TW",
-    "desc": "從戒嚴期被羈押的出櫃者到亞洲第一部同婚法，祁家威 33 年的請願、公證與訴訟，怎麼讓台灣重新定義婚姻",
+    "desc": "2019 年 5 月 24 日上午 8 點 00 分 46 秒，台南市安南區戶政事務所辦好全台第一對同性伴侶的結婚登記，當天全台共 526 對完成登記。祁家威為這一天花了 33 年：1986 年他在戒嚴下公開出櫃、向立法院請願，同年被以「傷害罪」羈押約 5 個月，此後公證與登記先後被拒，他聲請的釋憲案在 2017 年換來釋字第 748 號解釋，2019 年 5 月 17 日立法院三讀施行法。曾被社會與媒體當成「麻煩製造者」的人，等到台灣成為亞洲第一個同婚合法的國家。",
     "city": "台北"
   },
   {
@@ -8268,7 +8290,7 @@
     "region": "north",
     "link": "/society/%E5%8F%B0%E7%81%A3%E7%A4%BE%E5%8D%80%E8%88%87%E9%87%8C%E6%96%87%E5%8C%96",
     "lang": "zh-TW",
-    "desc": "里是台灣民主社會最小的細胞：里長召集居民開會、鄰長逐鄰回報，隔壁教室的社區大學在上課。這篇從最基層的里鄰制度談起，走過社區營造運動與社區大學的實驗，看公民參與怎麼從被動接受轉為主動改造，以及這套基層網絡如何撐起台灣的社會韌性。",
+    "desc": "一個里住著數百到數千位居民，里長由居民直接選舉，任期四年、連選得連任且沒有次數限制，鄰長則是無給職，颱風來時挨家挨戶關心獨居老人。1994 年起的社區營造政策鼓勵居民自主提案，1998 年台灣第一所社區大學在台北市文山區成立，一些地方政府再把部分預算開放給居民提案、投票。人口老化、資源不足與政治化，則是社區發展正在面對的難題。",
     "city": "台北"
   },
   {
@@ -8774,7 +8796,7 @@
     "region": "central",
     "link": "/society/%E9%A2%B1%E9%A2%A8%E5%81%87",
     "lang": "zh-TW",
-    "desc": "2001 年彰化一位老師殉職催生了台灣的颱風假制度。二十多年後，81% 勞工仍在風雨中照常上班，37.7% 完全拿不到薪資。每年夏天，一紙停班公告沿著台灣社會的階級線精準切開——白領在家刷手機，批發零售、農漁牧的工人在同一場颱風裡繼續出門。",
+    "desc": "2001 年 7 月底桃芝颱風來襲，彰化縣青山國小老師許碧蘭為保護學生跌落排水溝殉職，促使政府建立更明確的颱風假制度。停班由各縣市長決定，一項研究發現每多放對一天，連任得票率平均增加 2%。但 yes123 調查 1330 名勞工，81% 曾在颱風天照常上班；1111 人力銀行的調查裡，曾出勤者有 37.7% 完全不給薪。近 80 萬外籍移工有時連通知都收不到。這份假，從來不是所有人的假。",
     "city": "彰化"
   },
   {
@@ -9027,7 +9049,7 @@
     "region": "central",
     "link": "/technology/%E5%8F%B0%E7%81%A3%E8%87%AA%E8%A1%8C%E8%BB%8A%E7%94%A2%E6%A5%AD",
     "lang": "zh-TW",
-    "desc": "從1970年代的傳統代工起步，到跨世紀的A-Team競合聯盟，再到如今引領全球高端碳纖維、電動輔助自行車（e-bike）與ESG綠色製造浪潮，台灣「自行車王國」如何憑藉堅韌的供應鏈聚落再創盛世？",
+    "desc": "1970 年代初期石油危機引發歐美自行車熱潮，台中的中小企業接下大量代工訂單，1972 年巨大與美利達相繼創立。1990 年代末中國低成本製造崛起，產業一度面臨空洞化，2003 年整車廠與十多家核心零組件供應商打破「同行如敵國」的禁忌組成 A-Team，導入豐田式精實生產，從價格競爭跳到價值競爭。如今 Specialized、Trek、Pinarello 的高端車款背後，靠的仍是台中與彰化一帶的供應鏈聚落。",
     "city": "台中"
   },
   {
@@ -9339,14 +9361,14 @@
     "city": "新竹"
   },
   {
-    "title": "مقاطعة مياو لي: المقاطعة ذات الرقبة الصعبة من الكاكيا، التي اختارت محافظًا زاد ديونها بمقدار الضعف خلال ثماني سنوات",
+    "title": "مقاطعة مياولي: مقاطعة الهاكا الصامدة، التي اختارت في ثماني سنوات حاكماً ضاعف ديون الخزانة",
     "lat": 24.559935,
     "lng": 120.813729,
     "category": "geography",
     "region": "central",
     "link": "/geography/miaoli-county",
     "lang": "zh-TW",
-    "desc": "احتلت أشجار الصنوبر في مياو لي 95% من تايوان، وبدأت سانغ ي باستخدام رؤوس الأشجار المعالجة لصناعة النحت الخشبي. أقيم مهرجان زهرة الكرز لأول مرة في قرية غونغكان بي هو عام 2002. في عام 2008، تولى لي تشينغ هونغ مقاطعة مثقلة بـ 202 مليار من الديون، وعندما ترك المنصب في عام 2014، بلغ الرصيد 67.6 مليار. حدثت خلالها قضايا مثل شرب تشانغ فونغ مين مبيدات زراعية، وهدم تشيانغ ياو فانغ، وبناء متحف للبعوض باستخدام 120 مليون من منزل الكاكيا الدائري. اليوم، يعيش 530 ألف شخص في هذه المقاطعة ذات نسبة الكاكيا البالغة 62.5%، وهي ثاني أعلى نسبة في تايوان.",
+    "desc": "خلال فترة الحكم الياباني، كان إنتاج الكافور في مياولي يشكل 95% من إجمالي إنتاج تايوان؛ حيث بدأ سكان سان يي صناعة النحت على الخشب باستخدام جذوع الأشجار المتبقية من تقطير الكافور. وفي عام 1958، نقل ثلاثة من سكان بلدة داهو شتلات الفراولة من لوتشو، وفي عام 2002، أقام قرية بي خه في غوانغوان أول مهرجان لأزهار التونغ. استلم ليو جينغ هونغ المقاطعة في عام 2008 وهي مثقلة بديون تبلغ حوالي 20.2 مليار دولار تايواني، وعند مغادرته منصبه في عام 2014، وصل الديون المسجلة إلى 67.6 مليار دولار تايواني. تخللت تلك الفترة أحداث مأساوية مثل انتحار تشو فونغ مين البالغة من العمر 73 عاماً بتناول المبيدات الحشرية، وهدم صيدلية تشانغ بالجرافات، وتحول مبنى هاكا الدائري الذي بلغت قيمته 120 مليون دولار تايواني إلى متحف للبعوض. اليوم، يعيش 530 ألف شخص في هذه المقاطعة التي تتمتع ثاني أعلى نسبة هاكا في تايوان بنسبة 62.5%، حيث يتعايش هويتان في آن واحد.",
     "city": "苗栗"
   },
   {
@@ -10505,14 +10527,14 @@
     "city": "苗栗"
   },
   {
-    "title": "Taiwan's Nuclear Energy Debate: After the 589 Review Opinions on the Third Nuclear Power Plant, There Is Still No Yardstick for Social Consensus",
+    "title": "Discussions on Taiwan and Nuclear Energy: After the 589 Review Comments on Nuclear III, Society Still Lacks a Yardstick for Consensus",
     "lat": 22.013314,
     "lng": 120.746067,
     "category": "society",
     "region": "south",
     "link": "/en/society/taiwan-nuclear-debate",
     "lang": "en",
-    "desc": "In September 2026, the Atomic Energy Council issued 589 review opinions under the license renewal procedure of the Nuclear Reactor Facility Regulation Act, approving Taipower''s plan to restart the Third Nuclear Power Plant. Among the three conditions for restart, the regulations do not specify what constitutes social consensus. On November 28, Referendum No. 22 was voted on the same day as the nine-in-one elections. The KMT''s rationale stated it would turn nearly 80% public opinion into policy; the DPP caucus whip said passage would mean restarting \"too fast\"; 34 groups said it should not be used as political authorization for restart.",
+    "desc": "In September 2026, the Nuclear Safety Commission proposed 589 review comments to approve Taipower''s plan for the restart of Nuclear III. Among the three conditions for restarting, regulations do not specify what constitutes social consensus. Regarding Referendum Case No. 22 voted on November 28, which was officially announced by the Central Election Commission on December 4, there were approximately 7.43 million votes in favor and approximately 4.56 million votes against; before the vote, the Kuomintang sought to turn nearly 80% of polls into policy, while the Democratic Progressive Party caucus secretary stated that restarting based solely on passage would be \"jumping the gun,\" and 34 groups argued it should not be used as authorization for a restart.",
     "city": "屏東"
   },
   {
@@ -10624,6 +10646,17 @@
     "lang": "zh-TW",
     "desc": "Administrativamente, Zhongli es un distrito de la ciudad de Taoyuan, pero en la vida cotidiana suele considerarse el núcleo de otra ciudad en el sur de Taoyuan. Desde Jianzaili, el antiguo Distrito de Zhongli del condado de Taoyuan hasta el actual Distrito de Zhongli de la ciudad de nivel prefectura, comprender su historia, transporte, campus universitarios, industria, grupos étnicos, el río Laojie, la gastronomía y la identidad local permite entender que «Zhongli es diferente a Taoyuan» no es solo una discusión trivial, sino el resultado de la superposición a largo plazo entre el nombre administrativo, el ciclo de vida urbano y la regionalización norte-sur de Taoyuan.",
     "city": "桃園"
+  },
+  {
+    "title": "Bento de Chishang: de las cajas de madera en el andén al símbolo del arroz en Taiwán",
+    "lat": 23.128988,
+    "lng": 121.210143,
+    "category": "food",
+    "region": "east",
+    "link": "/food/chishang-bento",
+    "lang": "zh-TW",
+    "desc": "En la era Showa, el tren de vapor tardaba ocho horas de Hualien a Taitung; los onigiri envueltos en hojas de bambú en la estación de Chishang fueron el origen. En 1962 llegó la caja de madera, cuya porosidad absorbe la humedad para preservar la textura elástica del arroz Kaohsiung n.º 139 «Chumeiren». Tras el incidente del arroz con cadmio en 1982, el eje del buen arroz se desplazó del río Zhuoshui al valle de Huadong; ante la crisis de falsificaciones de 1996, la alcaldía de Chishang impulsó en 2005 la primera Indicación Geográfica Protegida de Taiwán.",
+    "city": "台東"
   },
   {
     "title": "Cinavu: el mijo envuelto en hojas del pueblo Paiwan, y la capa de hojas de physalis que se come junto",
@@ -11242,14 +11275,14 @@
     "city": "新竹"
   },
   {
-    "title": "Comté de Miaoli : le comté des Hakka au cou raide, qui a élu en huit ans un magistrat ayant doublé la dette du Trésor départemental",
+    "title": "Comté de Miaoli : le comté hakka obstiné qui a élu un magistrat ayant doublé la dette du comté en huit ans",
     "lat": 24.562394,
     "lng": 120.824167,
     "category": "geography",
     "region": "central",
     "link": "/geography/miaoli-county",
     "lang": "zh-TW",
-    "desc": "Sous l'ère japonaise, le camphre de Miaoli représentait 95 % de la production taïwanaise ; Sanyi a bâti sa sculpture sur bois à partir de souches de camphrier. En 2002, le village de Beigang à Gongguan a accueilli la première Fête des fleurs de tung. En 2008, Liu Cheng-hong a hérité d'un comté endetté de 20,2 milliards de NT$ ; en 2014, à la fin de son mandat, la dette comptable atteignait 67,6 milliards. Entre ces deux chiffres : Feng-min Zhu s'est empoisonnée au pesticide, la pharmacie de la famille Chang a été rasée au bulldozer, le bâtiment circulaire Hakka a coûté 120 millions de NT$ pour devenir un « éléphant blanc ». Aujourd'hui, 530 000 personnes vivent dans ce comté où la proportion de Hakka — 62,5 % — est la deuxième plus élevée de Taïwan.",
+    "desc": "Pendant la période coloniale japonaise, la production de camphre de Miaoli représentait autrefois 95 % du total de Taïwan. Sanyi a développé son industrie de la sculpture sur bois en utilisant les souches d'arbres restantes du raffinage du camphre. En 1958, trois habitants du canton de Dahu ont rapporté des plants de fraises depuis Luzhou. En 2002, le village de Beihe dans le canton de Gongguan a organisé le premier Festival des fleurs de tung. En 2008, Liu Cheng-hung a repris un comté endetté d'environ NT$20,2 milliards ; à son départ en 2014, les comptes affichaient NT$67,6 milliards. Entre-temps, Zhu Feng-min, âgée de 73 ans, a bu du pesticide, la pharmacie Zhang a été rasée par une pelleteuse, et le bâtiment circulaire hakka coûtant NT$120 millions est devenu un repaire à moustiques. Aujourd'hui, 530 000 personnes vivent dans ce comté où les Hakka constituent 62,5 % de la population, le deuxième taux le plus élevé de Taïwan ; deux identités y coexistent simultanément.",
     "city": "苗栗"
   },
   {
@@ -11649,17 +11682,6 @@
     "city": "台南"
   },
   {
-    "title": "रात के बाज़ार की अर्थशास्त्र: एक ब्रांडहीन व्यावसायिक चमत्कार",
-    "lat": 24.154017,
-    "lng": 120.672364,
-    "category": "economy",
-    "region": "central",
-    "link": "/economy/night-market-economics",
-    "lang": "zh-TW",
-    "desc": "तलाशें कि ताइवान के रात के बाज़ार कैसे बिना ब्रांड, सजावट और निश्चित स्थान के लगभग 400 अरब का वार्षिक उत्पादन मूल्य बनाते हैं",
-    "city": "台中"
-  },
-  {
     "title": "इनवॉइस: 1951 का वह कागज़ जिसने पूरे देश को टैक्स निरीक्षक बना दिया",
     "lat": 25.034317,
     "lng": 121.560803,
@@ -11704,14 +11726,14 @@
     "city": "新北"
   },
   {
-    "title": "डा चांग बाओ शाओ चांग (大腸包小腸)： नुओमी चांग (糯米腸) ब्रेड नहीं, फिर भी सॉसेज को ताइवान का हॉट डॉग बना देती है",
+    "title": "दा-चांग-बाओ-सिओ-चांग: स्टिकी राइस सॉसेज ब्रेड नहीं है, फिर भी इसने सॉसेज को ताइवान के हॉट डॉग में बदल दिया है",
     "lat": 23.985105,
     "lng": 121.605577,
     "category": "food",
     "region": "east",
     "link": "/food/da-chang-bao-xiao-chang",
     "lang": "zh-TW",
-    "desc": "1990 के दशक में, हुआलिएन (花蓮) और नाइट मार्केट में प्रचलित \"डा चांग बाओ शाओ चांग\" ने कटे हुए नुओमी चांग (糯米腸) को बाहरी आवरण बनाया, उसमें ग्रिल्ड सॉसेज भरी, फिर लहसुन, अचार और सॉस डाले। यह ताइवानी हॉट डॉग जैसा दिखता है, लेकिन इसकी असली खासियत दिखावे में नहीं, बल्कि इस बात में है कि चावल, मांस, लकड़ी का कोयला, पासे का खेल और विक्रेता के हाथों के इशारे कैसे एक साथ एक पेपर बैग में समा जाते हैं, और मुख्य भोजन को चलते-फिरते खाने लायक आवरण में बदल देते हैं।",
+    "desc": "एक विक्रेता कोयले की आग पर भुने हुए स्टिकी राइस सॉसेज को बीच से काटता है, उसमें ताइवानी सॉसेज भरता है, और फिर आपसे पूछता है कि क्या आपको लहसुन, अचार, मूंगफली का पाउडर या सॉस चाहिए। इसे अक्सर 'ताइवानी हॉट डॉग' कहा जाता है, लेकिन इसकी बाहरी परत स्टिकी राइस की होती है। हुआलियन के हाक्का मूल और 1990 के दशक में प्रचलित कहानियों को वर्तमान में स्थानीय आख्यानों के रूप में देखा जाना चाहिए; सार्वजनिक रिकॉर्ड में ऐसा कोई ऐतिहासिक दस्तावेज़ नहीं है जो किसी एक आविष्कारक को प्रमाणित कर सके। सॉसेज बनाने वाले पासे के खेल से लेकर विशिष्ट दुकानों की निर्माण प्रक्रिया और सॉसेज में मिलावट पर खाद्य सुरक्षा चर्चाओं तक, एक कागज़ के थैले में चावल, मांस, कोयले की आग और नाइट मार्केट की तात्कालिक लय समाहित है।",
     "city": "花蓮"
   },
   {
@@ -12177,6 +12199,17 @@
     "city": "台北"
   },
   {
+    "title": "बेन्ज़(a)पायरीन खाद्य सुरक्षा घटना: जानकारी मिलने के 19 दिन बाद सूचना दी गई, अंततः 1,322 दुकानों को गणना में शामिल किया गया",
+    "lat": 24.14683,
+    "lng": 120.677937,
+    "category": "society",
+    "region": "central",
+    "link": "/society/benzopyrene-food-safety-incident",
+    "lang": "zh-TW",
+    "desc": "कानूनी सीमा 2.0 माइक्रोग्राम है, जबकि झोंग्लियन ऑयल (Zhonglian Oil) के सोयाबीन सलाद तेल के बैच में 8.1 माइक्रोग्राम पाया गया, जो सीमा से लगभग चार गुना अधिक है। जुलाई 2026 में, बेन्ज़(a)पायरीन जैसा कठिन रासायनिक नाम लोगों के लिए रसीदें चेक करने का एक माध्यम बन गया, और 1,322 डाउनस्ट्रीम स्टोरों को उत्पादों को हटाने के लिए कहा गया। खाद्य सुरक्षा कानून व्यवसायों से खतरे का पता चलते ही \"तुरंत\" सूचित करने की मांग करता है, लेकिन यह परिभाषित नहीं करता कि \"पता चलने\" का क्या अर्थ है: झोंग्लियन को 11 जून को जानकारी मिली थी, लेकिन उन्होंने 30 जून को सूचना दी, और कानूनी रूप से उन 19 दिनों को विलंबित घोषित करना कठिन है। एक महीने बाद, कानून संशोधन मसौदे में 24 घंटे की समय सीमा को शामिल कर दिया गया।",
+    "city": "台中"
+  },
+  {
     "title": "भूकंप: भूगाय के साथ नृत्य करती द्वीप की स्मृति",
     "lat": 23.996024,
     "lng": 121.595343,
@@ -12364,14 +12397,14 @@
     "city": "高雄"
   },
   {
-    "title": "Kereta Api Kehutanan Alishan: Sebuah Jalur 71,6 Kilometer yang Dibangun untuk Mengangkut Kayu ke Gunung dan Ditinggalkan sebagai Warisan Budaya",
+    "title": "Kereta Api Hutan Alishan: Jalur 71,6 km yang Dibangun untuk Kayu dan Dipertahankan demi Budaya",
     "lat": 23.517165,
     "lng": 120.692584,
     "category": "geography",
     "region": "south",
     "link": "/geography/alishan-forest-railway",
     "lang": "zh-TW",
-    "desc": "Kereta Api Kehutanan Alishan yang mulai dibangun pada 1906 dan resmi beroperasi pada 1912, pernah mengangkut kayu sipris ke Chiayi, dan juga pernah terhenti selama 15 tahun pasca bencana angin Morakot dan Dujuan. Pada 2024 seluruh jalur kembali beroperasi, ia berubah dari jalur transportasi penebangan menjadi lanskap budaya. Setelah kereta kembali naik ke gunung, masalah sebenarnya bukan bagaimana menaklukkan hutan, melainkan bagaimana terus beroperasi di antara bencana, pariwisata, dan pelestarian.",
+    "desc": "Mendaki dari ketinggian sekitar 30 meter di Chiayi hingga mencapai Stasiun Alishan di ketinggian 2.216 meter, jalur rel sempit berukuran 762 mm ini memperoleh ketinggian melalui lintasan spiral dan pola zig-zag. Konstruksinya dimulai pada tahun 1906 untuk mengangkut kayu dari pegunungan tinggi ke bawah, yang membuat Chiayi dijuluki sebagai \"Kota Kayu\". Badai Morakot pada tahun 2009 meninggalkan 421 titik kerusakan, menyebabkan jalur ini berhenti beroperasi selama 15 tahun. Pada tahun 2019, \"Alishan Forestry and Railway\" terdaftar sebagai Lanskap Budaya Penting tingkat nasional pertama di Taiwan, dan seluruh jalur kembali beroperasi pada 6 Juli 2024. Sebuah jalur kereta api yang lahir untuk pengembangan hutan, kini harus belajar menghormati kecepatan, kemiringan, dan ketidakpastian alam hutan.",
     "city": "嘉義"
   },
   {
@@ -12430,14 +12463,14 @@
     "city": "高雄"
   },
   {
-    "title": "Miaoli: Kabupaten dengan leher keras Hakka, memilih bupati yang melipatgandakan utang kas kabupaten selama delapan tahun",
+    "title": "Kabupaten Miaoli: Kabupaten Hakka yang keras kepala, dalam delapan tahun memilih bupati yang membuat utang kas daerah melonjak dua kali lipat",
     "lat": 24.553539,
     "lng": 120.827792,
     "category": "geography",
     "region": "central",
     "link": "/geography/miaoli-county",
     "lang": "zh-TW",
-    "desc": "Cemara di Miaoli pada masa pemerintahan Jepang mencakup 95% dari seluruh Taiwan, dan Sanmi memulai bisnis ukiran kayu menggunakan kepala pohon cemara. Festival bunga kersen pertama diadakan di Gongguan Beihe Village pada tahun 2002. Pada tahun 2008, Liu Chenghong mengambil alih kabupaten dengan utang 202 miliar, dan saat mengundurkan diri pada tahun 2014, angkanya mencapai 67,6 miliar. Di tengahnya, ada insiden Chu Fengmin meminum pestisida, penggusuran paksa oleh Zhang Yaofang, dan Panti Bunga Hakka yang dibangun menjadi museum nyamuk dengan biaya 120 juta. Hari ini, 530 ribu orang tinggal di kabupaten ini dengan persentase Hakka tertinggi kedua di Taiwan sebesar 62,5%.",
+    "desc": "Pada masa pendudukan Jepang, produksi kapur barus Miaoli pernah mencapai 95% dari seluruh Taiwan, Sanyi memulai usaha ukiran kayu dari sisa batang kayu setelah pengolahan kapur barus, pada 1958 tiga warga Desa Dahu membawa bibit stroberi dari Luzhou, pada 2002 Desa Beihe di Gongguan menggelar Festival Bunga Tung pertama. Pada 2008, Liu Cheng-hung menerima kabupaten dengan utang sekitar NT$20,2 miliar, saat meninggalkan jabatan pada 2014 catatan keuangan sudah mencapai NT$67,6 miliar, di antaranya Zhu Feng-min berusia 73 tahun meminum pestisida, Apotek Zhang digusur oleh alat berat, dan Rumah Bulat Hakka senilai NT$120 juta berubah menjadi kandang nyamuk. Saat ini 530.000 orang tinggal di kabupaten ini yang memiliki proporsi Hakka 62,5%, tertinggi kedua di seluruh Taiwan, dua identitas diri hidup berdampingan.",
     "city": "苗栗"
   },
   {
@@ -12584,14 +12617,14 @@
     "city": "台南"
   },
   {
-    "title": "SMA Tamkang: Satu Kampus, Bagaimana Merangkum Sejarah Pendidikan Modern Taiwan",
+    "title": "Sekolah Menengah Tamkang: Satu Kampus, Bagaimana Merangkum Sejarah Pendidikan Modern Taiwan",
     "lat": 25.164661,
     "lng": 121.438067,
     "category": "history",
     "region": "north",
     "link": "/history/tamkang-high-school",
     "lang": "zh-TW",
-    "desc": "Yang paling patut ditulis tentang SMA Tamkang bukan karena usianya yang tua, melainkan karena ia menyimpan tarikan tarik antara pendidikan misi, pendidikan perempuan, dan rezim kolonial di dalam satu kampus yang sama.",
+    "desc": "Menara berdelapan sudut yang selesai dibangun pada tahun 1925, mungkin adalah kesan pertama yang paling mendalam bagi banyak orang terhadap Sekolah Menengah Tamkang. Sekolah di Tamsui ini biasanya menganggap tahun 1914 sebagai waktu pendirian resmi, namun asal-usulnya harus ditelusuri kembali ke Oxford College yang didirikan oleh George Leslie Mackay pada tahun 1882 dan Tamsui Girls' School pada tahun 1884. Mulai tahun 1936, pemerintah kolonial Jepang mengambil alih, dan setelah resmi terdaftar pada tahun 1938, barulah sekolah ini sepenuhnya terintegrasi ke dalam sistem formal yang memungkinkan kelanjutan pendidikan. Pasca perang, kedua sekolah putra dan putri mengalami penggabungan, pemisahan, dan integrasi kembali, menjadi Sekolah Menengah Atas Swasta Tamkang hari ini, menyimpan sejarah misi keagamaan, pendidikan perempuan, dan pemerintahan kolonial di satu kampus yang sama.",
     "city": "新北"
   },
   {
@@ -13211,14 +13244,14 @@
     "city": "台北"
   },
   {
-    "title": "衛武営国家芸術文化センター：ある軍営がいかにして「囲いのない劇場」になったか",
+    "title": "衛武営（ウェイウイン）国家芸術文化センター：軍営がいかにして「壁のない劇場」へと変貌を遂げたのか",
     "lat": 22.632976,
     "lng": 120.302286,
     "category": "art",
     "region": "south",
     "link": "/ja/art/weiwuying-arts-center",
     "lang": "ja",
-    "desc": "1992年、民間運動が高雄の衛武営を軍事用地の未来から公共の議論へと引き戻した。2018年10月13日、15年、107.5億円の工事を経て開業。4つのホールがガジュマルのような屋根の下に隠れているが、この建築が真に問うているのは、芸術がチケットを買う前から都市の日常になり得るかどうかだ。",
+    "desc": "1992年、高雄市鳳山（フォンシャン）の衛武営は高い壁に囲まれた軍事施設でしたが、市民による「南方グリーン革命運動」により、都市公園と南部を代表する国際的な公演会場の確保が実現しました。2015年に開館した同センターは、オランダ人建築家フランシーヌ・ヴァン・ホーエン（Francine van Hoorn）が老榕樹（ガジュマル）から着想を得て設計。4,560枚の金属板による屋根の下には、オペラハウス、コンサートホール、劇場、パフォーマンスホールが集結し、計5,984席を備えています。屋根下の「榕樹広場」は24時間開放されており、チケットを買う前から人々が散歩や太極拳を楽しむ憩いの場となっています。",
     "city": "高雄"
   },
   {
@@ -13310,14 +13343,14 @@
     "city": "高雄"
   },
   {
-    "title": "藍白拖：軍用橡膠拖鞋が台湾人の日常に進んだ物語",
+    "title": "青白スリッパ：軍用ゴムスリッパ一足が、いかに台湾人の日常に溶け込んだか",
     "lat": 22.998246,
     "lng": 120.22422,
     "category": "culture",
     "region": "south",
     "link": "/ja/culture/blue-white-slippers",
     "lang": "ja",
-    "desc": "1950年代、聯勤橡膠廠が軍需技術を民用のスリッパに転換しました。その後、民間が安価な原料と機械化生産によってそれを普及させました。藍白拖は台湾の象徴を超えて、戦後の物資不足、産業の転換、そして文化の再解釈を一足の中に詰め込んでいます。",
+    "desc": "1950年代、米軍顧問団が多くの住民が裸足で過ごす習慣があることに気づき、国防部が軍靴を製造していた台南の聯勤ゴム工場に軽量スリッパの開発を指示しました。青白の配色は当時の中華民国国章に由来します。その後、民間でより安価な原料と機械化生産により改良・量産され、青白スリッパは浴室、寮、玄関先へと広まり、デザイナーの楊子興によってプリント柄としても取り入れられました。インターネットで流布している「5項目の世界記録」には独立した認証がなく、1988年以降、一部のゴム靴産業は海外へ移転しました。一足のスリッパが残り続けても、それを製造した産業が元の場所を離れてしまうことがあります。",
     "city": "台南"
   },
   {
@@ -13471,7 +13504,7 @@
     "region": "south",
     "link": "/ja/culture/hla-alua-people",
     "lang": "ja",
-    "desc": "2014年6月26日、ラアルア族は台湾で15番目に正式に認定された原住民族となりました。これは鄒族との関係を断つことではなく、桃源四社、聖貝祭、そして危機に瀕した言語の間で、かつて統合されていた名前を、それを使う人々の元へと再び取り戻すプロセスなのです。",
+    "desc": "2014年6月26日、行政院による名称変更の承認により、かつて鄒族の一部として「南鄒」と呼ばれていたラアルア族（Hla’alua）が台湾で15番目の原住民族となりました。族の人々は、これを「兄弟が成長し、分家が必要になったこと」として捉えています。彼らは主に高雄市桃源区と那瑪夏区に居住しており、パイジェン、メイロウ、タワ、アンエル（排剪、美壠、塔蠟、雁爾）の4つの社から構成されています。聖貝祭では、主祭が聖なる貝を酒に浸し、貝殻が赤く染まることは貝の神が十分に飲み干したことを象徴します。ブヌン語と中国語（国語）の狭間で、独自の言語は日常的な使用空間を徐々に失いつつあります。",
     "city": "高雄"
   },
   {
@@ -13486,14 +13519,14 @@
     "city": "新竹"
   },
   {
-    "title": "台湾原住民族16族の文化地図",
+    "title": "台湾原住民族16部族文化マップ",
     "lat": 22.029234,
     "lng": 121.545985,
     "category": "culture",
     "region": "east",
     "link": "/ja/culture/indigenous-peoples-16-tribes-cultural-map",
     "lang": "ja",
-    "desc": "「16」は自然に生まれた数字ではなく、交渉の結果です。21万人のアミ族から441人のカナカナブ族まで、台湾原住民族の文化的厚みはどの公式名簿よりもはるかに深いものです。",
+    "desc": "62万人以上が台湾原住民族として登録されており、これは台湾全人口の約2.6%にあたります。その内訳は、アミ族が約21万人である一方、カナカナフ族はわずか441人です。「16」という数字は政治交渉の結果でもあります。例えばセデック族は2008年になってようやく泰雅族の分類から分離して名称を正しましたが、数万人の子孫がいると推定されるシラヤ族は今も承認を待っています。タオ族のトビウオ漁の季節、ブヌン族の八部合音、パイワン族の五年祭、そして危機に瀕している多くの部族語などが織りなす、変化し続ける未完の文化マップです。",
     "city": "台東"
   },
   {
@@ -13615,6 +13648,17 @@
     "link": "/ja/culture/national-theater-and-concert-hall",
     "lang": "ja",
     "desc": "1987年の落成時、両庁院は蒋中正を記念する宮殿式建築であり、鉄柵門が市民を外に締め出していました。2003年に朱宗慶がその門を撤去し、2004年には台湾初の行政法人となりました。オランダFlentrop社のパイプオルガンの4,172本の音管が壁の裏に埋め込まれ、芸術総監督の劉怡汝氏は、芸術文化施設は「見えない障壁」を見抜くべきだと語っています。",
+    "city": "台北"
+  },
+  {
+    "title": "OPEN小将：便利店をキャラクターの舞台に変えた宇宙犬",
+    "lat": 25.034364,
+    "lng": 121.511993,
+    "category": "culture",
+    "region": "north",
+    "link": "/ja/culture/openchan",
+    "lang": "ja",
+    "desc": "2005年に登場したOPEN小将は、7-ELEVENの集点ノベルティやポップコーンのパッケージからテーマ店舗、ランニングイベント、大型バルーンパレード、公益活動、ブランド横断のライセンスへと広がってきました。小桃とユキリウサギのポポの関係が変わったことで、絵柄や比率、ブランドの記憶をめぐるファンの議論も起きています。本稿は公式設定、公開イベント、検証可能な報道を追い、事実とファンの観察を分けて整理します。",
     "city": "台北"
   },
   {
@@ -13783,15 +13827,15 @@
     "city": "新北"
   },
   {
-    "title": "台湾の製香文化と香脚の原郷",
-    "lat": 23.472267,
-    "lng": 120.454407,
+    "title": "台湾の製香文化と香足の故郷",
+    "lat": 24.055766,
+    "lng": 120.442449,
     "category": "culture",
-    "region": "south",
+    "region": "central",
     "link": "/ja/culture/taiwan-incense-making-culture-and-heritage",
     "lang": "ja",
-    "desc": "嘉義の雲霄コミュニティに伝わる百年の香脚技術から、台湾全島に広がる製香産業まで——信仰、技、そして忍耐にまつわる古き業種について",
-    "city": "嘉義"
+    "desc": "「雲霄厝は一年四季花が咲き、咲くのは香足の花」。嘉義市地蔵庵付近の雲霄社区はかつて南台湾最大の香足産地であり、女性たちが家計を助けるため家家户户で香足を剖いた。製香師匠は香足を水に浸し、撥・滾・甩・抖・搓の動作を繰り返し4〜6回行って香粉を均一に付着させる。1756年創業の鹿港・施金玉沐香齋から新港香芸文化園区まで、手工製香は機械化と安価な輸入品の二重の圧力の中で、天然原料・生活薫香・文化観光により新たな位置づけを模索している。",
+    "city": "彰化"
   },
   {
     "title": "台湾の独立系書店文化：一冊の本がいかにして地域の居間となるのか",
@@ -14289,14 +14333,14 @@
     "city": "南投"
   },
   {
-    "title": "「NET：輸出在庫から国民のクローゼットへ、この最も神秘的な地元アパレルブランド」",
+    "title": "NET：輸出在庫から国民のワードローブへ、最も謎に包まれた台湾ローカルアパレルブランド",
     "lat": 25.130278,
     "lng": 121.738961,
     "category": "economy",
     "region": "north",
     "link": "/ja/economy/net-night-economy-tourism",
     "lang": "ja",
-    "desc": "「1991年設立のNETは、基隆の「婦人商場」の輸出在庫から創業し、ファストファッションとの競争の中で30年間存続してきました。同社は全台湾で最も多くの店舗を持つ地元アパレルブランドであるだけでなく、15年間にわたる「館内寄付活動」や近年の基隆東岸広場の所有権争いにより、台湾の人々にとって最も温かい商業的な伝説となっています。」",
+    "desc": "1960年代後半、雲林県東勢の農家出身である黄騰龍氏は、基隆市に「主婦商場」を設立し、輸出用の余剰在庫を販売しました。1991年に自社ブランド「NET」を立ち上げ、台北市の南京東路に第一号店を開店、1993年には主婦商場の名称を全面的に変更しました。国際的なファストファッションブランドが台湾に進出した後も、2019年には月額NT$320万の賃料で閉店した東区の老舗レストラン「永福楼」を引き継ぎ、2024年の売上高はNT$80億を突破しました。2009年からは毎年春節前に1時間店舗を閉鎖し、恵まれない家庭の子どもたちのために特別なサービスを提供しています。一方、2024年初頭には基隆東岸プラザの所有権を巡り、基隆市政府との法的紛争に発展しました。",
     "city": "基隆"
   },
   {
@@ -14351,7 +14395,7 @@
     "region": "central",
     "link": "/ja/economy/taiwan-agriculture-and-rural-revitalization",
     "lang": "ja",
-    "desc": "日本統治時代の蓬莱米（ほうらいまい）育種から戦後の土地改革、そして今日の精緻農業と農食チェーン経済まで。台湾の農業は「米の大量生産王国」から、創造性と持続可能性が共存する新たなモデルへと変貌を遂げました。帰郷した若者たちがライブ配信を活用して産地直送を実現し、人口流出に悩んだ農村は、文化と生態系の重要な基盤として再生しています。",
+    "desc": "宜蘭三星郷のネギ畑で、33歳のUターン青年がスマホで収穫をライブ配信し、有機三星ネギを紹介すると、画面の向こう側にいる台北の消費者がすでに予約注文を入れていた。50年前、農民はまだ米の生産過剰に頭を悩ませ、若者が大挙して故郷を離れ工場で働きに出ていた。その間に2009年の「精緻農業健康卓越方案」、そして2010年にNT$1,500億の基金設置を明記した『農村再生条例』があった。2024年には第1次産業（農林漁牧業）がGDPのわずか1.5%を占めるに過ぎないが、フードチェーンを含めた生産額はNT$1兆7449億に達し、約200万人を雇用している。",
     "city": "雲林"
   },
   {
@@ -14450,7 +14494,7 @@
     "region": "north",
     "link": "/ja/economy/taiwan-fintech-development",
     "lang": "ja",
-    "desc": "ウォール街出身の若者が台湾でモバイル決済を立ち上げ、9年後、会社は差し押さえられ口座残高は1000元未満に――これは一人の物語ではなく、「開放」と「制御不能」の間で揺れ動く島国のフィンテック10年の記録です。",
+    "desc": "2025年7月、裁判所が街口支付（JKOPAY）の親会社を差し押さえた際、5つの銀行口座の預金合計はNT$1,000に満たなかった。創業者である胡亦嘉氏は、2015年に台湾へ戻り起業し、メディアから「ウォール街の神童」と呼ばれた人物です。同じ10年の間に、台湾ではアジア初の特別法である『金融科技創新実験条例（フィンテック革新実験条例）』が可決され、レギュラトリー・サンドボックスが導入されました。電子決済口座の利用者は2025年末までに3,445万回に達しましたが、ネット専業銀行3行の累計損失はNT$90億を超えています。規制が緩すぎれば次の街口支付を生み出し、厳しすぎればイノベーションはサンドボックスの中で窒息してしまいます。",
     "city": "台北"
   },
   {
@@ -14784,14 +14828,14 @@
     "city": "嘉義"
   },
   {
-    "title": "池上便当：月台の木片箱から台湾全土の米食の代名詞へ",
+    "title": "池上弁当：從ホームの木製弁当箱から台湾を代表する米の名産地へ",
     "lat": 23.116133,
     "lng": 121.21138,
     "category": "food",
     "region": "east",
     "link": "/ja/food/chishang-bento",
     "lang": "ja",
-    "desc": "日本統治末期の月台で売られていた2つの竹葉飯糰から、枝葉を広げるチェーンブランドへ。池上便当は80年かけて、東台湾の一駅の名を台湾米の最高基準へと変えた。薄い木箱は精密な「湿度管理システム」であり、1982年のカドミウム米事件は米の覇権が濁水渓から花東縦谷へ移る転機となった。1996年の模倣ブームは、台湾初の地理的表示証明標章を生み出すことになった。",
+    "desc": "昭和時代の花東線では、蒸気機関車で花蓮から台東まで8時間もかかりました。池上駅のホームで竹の葉に包まれていた2つのおにぎりが、池上弁当の始まりです。1962年には木製弁当箱の時代を迎え、木材の隙間が米の余分な水分を吸収することで、高雄139号「醜美人」米のモチモチとした食感を保ちました。1982年のカドミウム米事件後、良質な米の産地は濁水渓から花東縦谷へと移り変わりました。1996年には模倣品が急増したため、池上郷役場は2005年に台湾で初めての地理的表示（GI）保護制度を推進しました。",
     "city": "台東"
   },
   {
@@ -14817,14 +14861,14 @@
     "city": "台南"
   },
   {
-    "title": "大腸包小腸：糯米腸はパンではないが、ソーセージを台湾のホットドッグに変貌させた経緯",
+    "title": "大腸包小腸：もち米ソーセージはパンではないが、台湾風ホットドッグを生んだ",
     "lat": 23.985496,
     "lng": 121.601298,
     "category": "food",
     "region": "east",
     "link": "/ja/food/da-chang-bao-xiao-chang",
     "lang": "ja",
-    "desc": "1990年代に花蓮や夜市で広まった「大腸包小腸」は、切開したもち米腸を外皮とし、焼きソーセージを挟み、ニンニク、酸菜、調味料などを加えたものです。これは台湾式ホットドッグのように見えますが、真の特異性は見た目ではなく、米食、肉、炭火、サイコロゲーム、屋台の仕草が紙袋一つに収まり、主食を歩きながら食べられる外皮へと変貌した点にあります。",
+    "desc": "炭火で焼いたもち米ソーセージを割り、そこに台湾風ソーセージを挟み、ニンニクや酸菜、ピーナッツパウダー、ソースを加えるかどうかを聞かれる。これは「台湾風ホットドッグ」とも呼ばれますが、外側はもち米でできています。花蓮の客家文化に由来するという説や1990年代に流行した説がありますが、これらは現在も流通している地方の伝承とみなすべきであり、公開資料の中に唯一の発明者を証明する歴史的記録は存在しません。ソーセージ作りにおけるサイコロ遊びから、特定の店の製法、添加物に関する食の安全の議論まで、紙袋の中には米料理、肉、炭火、そして夜市の即席のリズムが凝縮されています。",
     "city": "花蓮"
   },
   {
@@ -15090,6 +15134,17 @@
     "lang": "ja",
     "desc": "台南保安路72号、黄賢明（こう・けんめい／ホアン・シェンミン）の阿明豬心冬粉は午後5時開店、毎晩大行列、2022年ミシュラン・ビブグルマン掲載。核心は食材ではなく——豚心は安価な労働者の内臓肉——調理法にある：豚心スライスをアルミカップに入れ湯煎で加熱し、温度を外側からゆっくり染み込ませ、臭みなく、硬くなく、ほのかな甘みを持つ豚心を作り出す。",
     "city": "台南"
+  },
+  {
+    "title": "面会菜：一袋「骨なし・生ネギなし」に込められた台湾の味",
+    "lat": 25.02578,
+    "lng": 121.56475,
+    "category": "food",
+    "region": "north",
+    "link": "/ja/food/prison-visit-meals",
+    "lang": "ja",
+    "desc": "面会の日、家族がガラス越しに手渡す一袋の料理。監獄ではまず計量し、袋を開けて中身をかき混ぜ、骨や生ネギ、粉末調味料が含まれていないかを確認します。「面会菜」は台湾の矯正施設特有の食文化です。2キログラムの上限、肉の種類によるタブー、そして2025年の新制度による「白米の復活」と「菓子類の削除」。土城女子看守所の規定を通じ、一袋の料理に込められた思慕とリスクの重みを紐解きます。",
+    "city": "台北"
   },
   {
     "title": "飯糰：朝の「安眠薬」から欧米で爆発的人気となった「台湾版ブリトー」へ",
@@ -15389,14 +15444,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾の氷菓子文化",
+    "title": "台湾の氷菓文化",
     "lat": 25.035793,
     "lng": 121.567326,
     "category": "food",
     "region": "north",
     "link": "/ja/food/taiwanese-ice-cream-culture",
     "lang": "ja",
-    "desc": "台湾人の氷菓子に対する愛着は世界でも類を見ないほどで、冬でも多くの客で賑わいます。この文化は、日本統治時代に製氷技術が導入されたことにまで遡ることができます。戦後の削り氷（剉冰）の普及や、その後の雪花氷（スノーアイス）の登場を経て、台中では陳溪氏が日本の四果氷を参考に蜜豆氷を発展させ、玉井のマンゴー氷は海外でも名を馳せました。さらには製氷・冷蔵技術による漁業の発展をもたらすなど、具体的な歴史的節目を辿ることができる進化の歴史を持っています。",
+    "desc": "気温が10度しかない冬でも、台湾の氷屋は依然として満員です。日本統治時代に製氷技術が日本人によって伝えられ、最初のかき氷は「清冰（氷のみ）」でした。1938年、陳溪が台中駅周辺でリヤカーを引いて蜜豆氷を売り歩き、1946年には陳德旺がリヤカーで氷を売り、後に「一中豐仁冰」となりました。1980年代には雪花氷が氷ブロックを削る方式に変わり、口当たりが雪のようにきめ細かくなりました。1997年には永康街の氷館が新鮮なマンゴー氷を看板メニューにし、2012年に再出発してから中国、日本、アメリカへ進出しました。形は変わっても、氷を食べ尽くす執念は変わりません。",
     "city": "台北"
   },
   {
@@ -15510,14 +15565,14 @@
     "city": "台南"
   },
   {
-    "title": "阿里山林業鉄道：木材を運ぶために山へ登り、文化を残すために走った 71.6 キロメートル",
+    "title": "阿里山林業鉄道：木材を運び、文化を残した71.6キロの軌跡",
     "lat": 23.504048,
     "lng": 120.707552,
     "category": "geography",
     "region": "south",
     "link": "/ja/geography/alishan-forest-railway",
     "lang": "ja",
-    "desc": "1906 年着工、1912 年開業の阿里山林業鉄道は、かつて檜材を嘉義へ運び、モーラック台風とドゥジュアン台風の災害で 15 年間運休しました。2024 年全線運転再開により、伐木輸送線から文化景観へと変貌しました。列車が再び山へ登る今、真の課題は森林を征服することではなく、災害・観光・保存の狭間でいかに走り続けるかです。",
+    "desc": "標高約30メートルの嘉義から2,216メートルの阿里山駅まで、この762ミリナローゲージ鉄道は、螺旋状の線路やZ字型の折り返しを利用して高低差を克服しています。1906年に高山の木材を運び出すために建設が始まり、嘉義もまた木材産業によって「木材の都」と呼ばれてきました。2009年のモラケ台風による421箇所の災害被害を受け、15年間にわたる運休を余儀なくされました。2019年には「阿里山林業および鉄道」が台湾初の国家級重要文化景観に登録され、2024年7月6日に全線で運転を再開しました。森林開発のために誕生した鉄道は今、森林の速度、勾配、そして不確実性を尊重することを学んでいます。",
     "city": "嘉義"
   },
   {
@@ -15862,14 +15917,14 @@
     "city": "新北"
   },
   {
-    "title": "苗栗県：客家硬頸の県、8年で県庫の負債を倍増させた県長を選んだ県",
+    "title": "苗栗県：客家の粘り強さが息づく県、8年間で県庫の負債を倍増させた知事",
     "lat": 24.560165,
     "lng": 120.816092,
     "category": "geography",
     "region": "central",
     "link": "/ja/geography/miaoli-county",
     "lang": "ja",
-    "desc": "日本統治期、苗栗の樟脳生産量は台湾全体の 95% を占め、三義は樟の煉製で残った樹根から木彫業を興した。2002 年、公館郷北河村で第 1 回客家桐花祭が開かれた。2008 年、劉政鴻は 202 億元の負債を抱えた県を引き継ぎ、2014 年の退任時には帳簿上 676 億元に達していた。その間には朱馮敏の農薬自殺、張薬房の強制撤去、1.2 億元を投じた客家円楼の蚊子館化があった。今日、53 万人が客家人口比率 62.5% と台湾で 2 番目に高いこの県で暮らしている。",
+    "desc": "日治時代、苗栗の樟脳生産量は台湾全体の95%を占めていました。三義では樟脳を精製した後の切り株から木彫りが始まり、1958年には大湖の3人の住民が蘆洲からイチゴの苗を持ち帰り、2002年には公館の北河村で初めての桐花祭が開催されました。2008年に劉政鴻氏が約NT$202億の負債を抱える県を引き継ぎましたが、2014年の退任時には帳簿上の負債はNT$676億に達していました。その間には、73歳の朱馮敏氏による農薬自殺、張薬房の取り壊し、そしてNT$1.2億を投じた客家円楼が蚊の展示館へと変わるなどの出来事がありました。今日、53万人が暮らすこの県は、客家の割合が62.5%と台湾で2番目に高く、二つの自己が共存しています。",
     "city": "苗栗"
   },
   {
@@ -16181,14 +16236,14 @@
     "city": "新北"
   },
   {
-    "title": "台湾の公営水道：水栓の背後にある百年のインフラと干ばつへの不安",
+    "title": "台湾の水道：蛇口の裏側に隠された百年の歴史と干ばつの不安",
     "lat": 25.031777,
     "lng": 121.564364,
     "category": "geography",
     "region": "north",
     "link": "/ja/geography/taiwan-tap-water",
     "lang": "ja",
-    "desc": "1885 年の台北には井戸を掘り、水を濾過・殺菌する試みが行われていました。2026 年の私たちも今なお水栓を背景音と思っています。日本統治時代の水道、1974 年に設立された台水（台湾自来水公司）、そして干ばつ、漏水、原水汚染──この記事は、水栓を開けた時に水が出てくるまで、どれだけの公共工事が必要かを追究します。",
+    "desc": "戦後初期、台湾全土の水道普及率は約10%でしたが、2013年には93.1%に達しました。台北の公共給水は、1885年から1890年にかけての劉銘伝時代に城内で井戸を掘り、ろ過や消毒を開始し、その後1907年の新店渓水源地工事へと続き、1974年には全省128の水源施設を統合して台湾省自来水公司が設立されました。蛇口の裏側には、2022年時点で漏水率13.10%となっている配管、干ばつ時の配水調整、そして取水口の約4分の1が上流に水道水質・水量保護区を設定されていないという現状が繋がっています。蛇口をひねるという行為は、毎日更新される公共の契約なのです。",
     "city": "台北"
   },
   {
@@ -16412,14 +16467,14 @@
     "city": "台北"
   },
   {
-    "title": "竹山：前山第一城、のちにその名を竹に譲る",
+    "title": "竹山：前山第一城、後に竹に名を譲った",
     "lat": 23.744802,
     "lng": 120.682851,
     "category": "geography",
     "region": "central",
     "link": "/ja/geography/zhushan-township",
     "lang": "ja",
-    "desc": "南投県の南西端にある竹山鎮は、清代には林圯埔と呼ばれ、かつて雲林県城が置かれ「前山第一城」と称された。1920年になって周囲の竹林が密生していたことから竹山と改名された。人口約5万人のこの小さな町には、明鄭の屯田開墾、濁水渓の義渡、竹筏の船頭、竹編み伝習所、921地震、そして一軒の旧バスターミナルの再生が、同じ時間軸上に重なり合っている。",
+    "desc": "1886年に雲林県が設置され、県庁所在地は濁水渓南岸の林圯埔に置かれたため、「前山第一城」と呼ばれた。1893年に濁水渓が氾濫し災害となり、県庁が斗六へ移転。1920年になって、竹林が密生していたことから竹山と改名された。しかし竹は改名以前からこの南投の小さな町の日常に溶け込んでおり、清代には竹筏の船頭が竹材を運んでいた。日治時代には竹材工芸伝習所が設けられ、2015年には旧バスターミナルの2階で5500本の竹ひごを使って天井が編まれた。同じ町の中には、明鄭時代の屯田とツオ族ルフドゥ人の衝突、永済義渡、連興宮、紫南宮、そして921地震の記憶も残っている。",
     "city": "南投"
   },
   {
@@ -17116,14 +17171,14 @@
     "city": "嘉義"
   },
   {
-    "title": "淡江中学校：一つのキャンパスに凝縮された台湾近代教育史",
+    "title": "淡江中学：一つのキャンパスに凝縮された台湾近代教育史",
     "lat": 25.168359,
     "lng": 121.447128,
     "category": "history",
     "region": "north",
     "link": "/ja/history/tamkang-high-school",
     "lang": "ja",
-    "desc": "淡江中学校で最も書き値するのは、それが十分に古いということではなく、宣教、女子教育、そして殖民体制の葛藤をすべて一つのキャンパスに留めてきたということです。",
+    "desc": "1925年に完成した八角塔は、多くの人々にとって淡江中学に対する最も深い第一印象かもしれません。淡水にあるこの学校は、通常1914年を正式な創立年としていますが、その源流は遡ること1882年にマッケイが創設したオックスフォード学堂や、1884年の淡水女学堂にまで及びます。1936年から日本統治政府による接管が始まり、1938年に正式に認可されたことで、進学可能な正規の教育体制へと完全に組み込まれました。戦後、男女両校は合併、分離、そして再統合を経て現在の私立淡江高級中学となり、宣教、女子教育、そして植民地統治の歴史を一つのキャンパスの中に留めています。",
     "city": "新北"
   },
   {
@@ -17226,14 +17281,14 @@
     "city": "高雄"
   },
   {
-    "title": "eスポーツ：ネットカフェの少年から世界の舞台へ、台湾のレジリエンスと機会が交差する競技場",
+    "title": "eスポーツ：ネットカフェの少年たちから世界の舞台へ、台湾のレジリエンスと機会の競技場",
     "lat": 25.009586,
     "lng": 121.467183,
     "category": "lifestyle",
     "region": "north",
     "link": "/ja/lifestyle/esports",
     "lang": "ja",
-    "desc": "2012年のTPA優勝は台湾のeスポーツ熱を燃え上がらせましたが、産業発展は決して順風満帆ではありませんでした。曽政承の苦境からeスポーツの法制化まで、台湾のeスポーツは栄光と課題のなかで自らの位置づけを探り、さらに世界的なハードウェア供給網、多元的なコミュニティ、AIの波のなかで、独自のレジリエンスと無限の機会を示しています。",
+    "desc": "2012年、台北アサシンズ（TPA）がロサンゼルスで開催された『League of Legends』世界選手権決勝で、韓国のAzubu Frostを3対1で破り優勝しました。それより前の2001年、曾政承（ツェン・ジェンチェン）が世界電子競技大会『Age of Empires II』部門で優勝し、台湾初のeスポーツ世界チャンピオンとなりましたが、その後一時は月給NT$20,000の運搬作業員として働くことになりました。2017年、立法院で三読による法改正が行われ、eスポーツ産業がスポーツ産業に組み込まれました。選手のキャリアは平均わずか約5年です。競技シーンの外では、世界のマザーボード市場の75%以上をASUS、MSI、GIGABYTE、ASRockの4社の台湾メーカーが握っています。台湾eスポーツの栄光は、常に産業の成長痛を伴ってきました。",
     "city": "新北"
   },
   {
@@ -17347,14 +17402,14 @@
     "city": "高雄"
   },
   {
-    "title": "夜の文化とKTV（カラオケ）文化",
+    "title": "ナイトライフとKTV文化",
     "lat": 25.035882,
     "lng": 121.55873,
     "category": "lifestyle",
     "region": "north",
     "link": "/ja/lifestyle/nightlife-and-ktv-culture",
     "lang": "ja",
-    "desc": "1990年代に台頭した個室式KTVは、CashboxやHolidayなどのブランドが拡大し、10万曲以上のラインナップと多様なルームタイプで国民的娯楽となりました。しかし、1992年の神話世界KTV放火事件や2020年のCashbox林森店火災といった悲劇を経て、社会全体で個室内の避難安全が問われることとなりました。",
+    "desc": "個室のドアを開け、マイクを握れば、職業や年齢の差は一時的に消え去ります。ボックス型KTV（カラオケ）は1990年代に台頭し、深夜食堂や夜市と並んで台湾のナイトライフにおける三大柱となりました。Cashbox（錢櫃）とHoliday KTV（好樂迪）は数十年にわたり競合しており、2019年には公正取引委員会によって4度目の合併禁止命令が出されました。また、個室型カラオケは悲劇的な代償も払ってきました。1992年の神話世界KTV放火事件では16人が犠牲となり、2020年のCashbox林森店の火災では、警告システムがオフになっていたために6人が死亡しました。「不夜城」というイメージの裏側には、膨大な夜間サービスに従事する人々が存在しています。",
     "city": "台北"
   },
   {
@@ -17464,7 +17519,7 @@
     "region": "north",
     "link": "/ja/lifestyle/taiwan-parks-and-everyday-leisure",
     "lang": "ja",
-    "desc": "早朝の大安森林公園では、高齢者たちが国楽に合わせて太極拳や外丹功に励み、午後は親たちが子供を連れて遊び、夕方は会社員が仕事帰りに散歩を楽しみ、深夜は犬の散歩をする人や静寂を求める人たちの時間となります。同じ公園が時間帯によって役割を変えながら登場することで、世代を超えて交差する社交の場となり、台北の都市生活における日常のリズムと温もりを映し出しています。",
+    "desc": "午前5時半、台北の大安森林公園ではまだ街灯が灯っており、スピーカーからは中国伝統音楽が流れています。池のほとりでは、すでに20人以上の高齢者たちが太極拳に励んでいます。早朝は高齢者の時間、午後は子供連れの親たちの時間、夕方は仕事帰りの会社員たちの時間、そして深夜は犬の散歩をする人たちの時間。一つの公園が、時間帯によって異なる人々が集うコミュニティのリビングルームへと姿を変えます。2015年末には、画一的な既製品の遊具をユニバーサルデザインの遊び場へと変える「特色公園」運動が保護者たちによって起こされました。施設の配置に関する協議のプロセスは、公園を草の根民主主義の縮図ともしていきました。",
     "city": "台北"
   },
   {
@@ -18249,14 +18304,14 @@
     "city": "南投"
   },
   {
-    "title": "台湾原住民族の生態知恵と環境保全",
+    "title": "台湾先住民族の生態学的知恵と環境保全",
     "lat": 23.985929,
     "lng": 121.597785,
     "category": "nature",
     "region": "east",
     "link": "/ja/nature/taiwanese-indigenous-ecological-wisdom-conservation",
     "lang": "ja",
-    "desc": "台湾原住民族が数千年にわたって蓄積してきた伝統的生態知識と、現代の環境保全における重要な価値および実践方法について考察します",
+    "desc": "伝統的な生態学的知識（TEK）には、自然環境への観察、資源管理の法則、そして共生するライフスタイルが含まれており、台湾の先住民族が数千年にわたって発展させてきた知識体系です。タオ族はトビウオの漁期に合わせて漁の実施や禁漁期間を定め、ブヌン族の狩猟倫理では妊娠中の母獣を狩ることを禁じており、タイヤル族は山林を4つの階層に分けて管理しています。シマクスの部族は共同経営によるエコツーリズムを展開しています。また、伝統的な狩猟は「野生動物保護法」による制限と「原住民族基本法」による保障の間にあり、政府は共同管理メカニズムの模索を開始しています。",
     "city": "花蓮"
   },
   {
@@ -18744,14 +18799,14 @@
     "city": "台北"
   },
   {
-    "title": "蔣中正",
+    "title": "蔣介石（しょうかいせき）",
     "lat": 25.030591,
     "lng": 121.527947,
     "category": "people",
     "region": "north",
     "link": "/ja/people/chiang-kai-shek",
     "lang": "ja",
-    "desc": "彼の銅像は今まではかき消されつつあるが、彼が築いた地基――それを建設と呼ぼうと、枷と呼ぼうと――は、この島のあらゆる道、あらゆる学校、あらゆる選挙を今も支えている。",
+    "desc": "彼の銅像は今、撤去されつつある。しかし、彼が築いた基礎——それを「建設」と呼ぶか「枷鎖」と呼ぶかは別として——は、この島のあらゆる道、あらゆる学校、あらゆる選挙を今も支えている。",
     "city": "台北"
   },
   {
@@ -19008,14 +19063,14 @@
     "city": "高雄"
   },
   {
-    "title": "グアジ（呱吉）： 「里長選挙」企画から「上班不要看」の活動停止まで、政治実験が残したもの",
+    "title": "呱吉：「里長選擧」企畫から「上班不要看」終了まで、政治実験が残したもの",
     "lat": 25.027856,
     "lng": 121.559962,
     "category": "people",
     "region": "north",
     "link": "/ja/people/froggy-chiu",
     "lang": "ja",
-    "desc": "リアリティショーとして企画された里長選挙を、ネットから議会へと繋がる民主主義の「開封動画」へと昇華させたグアジ。彼の物語は、インフルエンサーの政界進出だけでなく、個人の魅力がいかに公共コミュニケーションへと変わり、コンテンツチームがトラフィック、政治的表明、組織コストの間でいかに消耗していくかを描いている。",
+    "desc": "呱吉は、本来リアリティ番組として撮る予定だった里長選擧企畫を、ネットから議会へと踏み込む「民主主義の開箱（アンボクシング）」へと推し進めた。彼の物語はネット紅人の参政だけでなく、個人の魅力がいかに公共的コミュニケーションへと変わるか、そして一つのコンテンツチームが流量、政治的表明、組織コストの間でいかに消耗していくかについても語っている。",
     "city": "台北"
   },
   {
@@ -19657,6 +19712,17 @@
     "city": "台北"
   },
   {
+    "title": "林爽文：羅漢腳の皇帝、しかし台湾の王にはなれず",
+    "lat": 24.079783,
+    "lng": 120.540699,
+    "category": "people",
+    "region": "central",
+    "link": "/ja/people/lin-shuang-wen",
+    "lang": "ja",
+    "desc": "朱一貴の後、天地会の首領として大里から起こり、1787年に民変を率いて一時は台湾全土を席巻したものの、一年後に漳州・泉州・客家の族群対立に敗れ、凌遅刑に処されるまでの経緯。そして彼の死後に起きたことも取り上げる。",
+    "city": "彰化"
+  },
+  {
     "title": "王齊麟と李洋（麟洋ペア）",
     "lat": 25.037674,
     "lng": 121.565845,
@@ -19954,14 +20020,14 @@
     "city": "台北"
   },
   {
-    "title": "邵友濂（しょう・ゆうれん）：劉銘傳の光芒に隠れた守成者、そして台北省都の真の定着者",
+    "title": "邵友濂（しょう・ゆうれん）：劉銘傳の光芒に隠れた守成者、そして台北省都の真の定着",
     "lat": 25.040493,
     "lng": 121.559472,
     "category": "people",
     "region": "north",
     "link": "/ja/people/shao-you-lian",
     "lang": "ja",
-    "desc": "彼は「新政を終わらせた罪人」か、それとも清代台湾における最も現実的な財政の番人だったのか。劉銘傳による大規模な建設事業の後、極度の財政難の中で邵友濂は台北から新竹に至る鉄道の運行を完成させ、台湾の省都を正式に台北へと定着させた。彼は後世に「守成とは退歩なのか、それとも現実的な統治の別形態なのか」という難解な議論を残している。",
+    "desc": "彼は「新政を終わらせた」罪人なのか、それとも清代台湾における最も現実的な財政の番人だったのか。劉銘傳による大規模な建設事業の後、極度の財政難の中で邵友濂は台北から新竹に至る鉄道を完成させ、台湾の省都を正式に台北へと定着させた。そして後世に「守成とは退歩なのか、それとも現実的な統治の形なのか」という難解な議論を残した。",
     "city": "台北"
   },
   {
@@ -20889,14 +20955,14 @@
     "city": "高雄"
   },
   {
-    "title": "台湾の全世代共生型観光と生活文化：人の温かみがバリアフリーになる時",
+    "title": "台湾の全世代共生の旅行と生活文化：人情味がバリアフリー設備になるとき",
     "lat": 25.03183,
     "lng": 121.566776,
     "category": "society",
     "region": "north",
     "link": "/ja/society/inclusive-travel-taiwan",
     "lang": "ja",
-    "desc": "家族の視点から、台湾社会がどのように人情味と共生施設を通じて、超高齢社会へと向かう道のりの中で「家族全員での旅行」の意味を再定義しているのかを考察します。",
+    "desc": "2025年末、台湾の65歳以上人口は467万3155人に達し、20.06%を占め、超高齢社会に入りました。高齢社会からここまでわずか8年足らずです。障害者関連法規は1980年から改正が続き、MRTにはバリアフリー対応エレベーターが設置され、民間では2014年にバリアフリーバスが導入され、観光局は2024年からバリアフリー団体旅行への補助を開始しました。ハード面がまだ十分でない部分は、「状況を見て」という社会的な阿吽の呼吸で補われています：車椅子利用者、視覚障害者、高齢者が助けを必要としているのを見かけると、店員や見知らぬ人が進んで手を差し伸べます。三世代同居の家族旅行は、各メンバーがケアされる側であると同時にケアする側でもあることを可能にします。",
     "city": "台北"
   },
   {
@@ -20975,6 +21041,17 @@
     "lang": "ja",
     "desc": "1992年に李登輝と連戦が建設を指示し、2011年10月29日にようやく開館した国立台湾歴史博物館は、台南市安南区に位置し、曹永和が1990年に提唱した「台湾島史観」を実体的な展示空間として具現化しました。常設展の8つの展示区は、オーストロネシア語族の上陸から始まり、第8展示区「あなたも歴史を書く人」へと続いています。14万点の収蔵品は「政府資料開放授權條款 第1.0版」の下で公開され、商用および二次利用が許可されており、館長の張隆志は博物館を「全市民が共筆・共創する行動プラットフォーム」と位置づけています。",
     "city": "台南"
+  },
+  {
+    "title": "台湾のペンギン：屏東の砕氷をまく零度の館、海生館のペンギン競売、そして日本から借りてきたキングペンギン",
+    "lat": 25.039633,
+    "lng": 121.566986,
+    "category": "society",
+    "region": "north",
+    "link": "/ja/society/penguins-in-taiwan",
+    "lang": "ja",
+    "desc": "2023年の報道記録によれば、屏東にある国立海洋生物博物館（海生館）では、飼育員が毎朝8時にペンギンの歩く通路に砕氷を敷く。館内は一年中零度に保たれているが、館外は気象署が一年中暑いと分類する南西区にある。台北市立動物園は2020年、日本からキングペンギンのペアを借り受けて繁殖を試みた。2023年、台湾全土のキングペンギンはわずか15羽だったが、海生館のペンギンは2022年に約140羽まで増え、3回目の公開競売を行った。エアコンは零度を作り出せても、ちょうどよいペンギンの数までは作り出せない。",
+    "city": "台北"
   },
   {
     "title": "身心障害者：126万人、うち半数が65歳以上という構造",
@@ -21285,14 +21362,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾のコミュニティと里（リ）文化",
+    "title": "台湾のコミュニティと里文化",
     "lat": 25.037047,
     "lng": 121.567694,
     "category": "society",
     "region": "north",
     "link": "/ja/society/taiwan-neighborhood-and-li-culture",
     "lang": "ja",
-    "desc": "「里」は台湾の民主社会における最小の細胞です。里長が住民を集めて会議を開き、隣組長が戸別訪問で報告を行い、隣の教室ではコミュニティ大学が開講されています。この記事では、最も基礎的な里・隣制度から始まり、コミュニティ形成運動やコミュニティ大学の試みを経て、市民参加がいかに受動的なものから能動的な変革へと進化したのか、そしてこの草の根ネットワークがいかに台湾の社会的なレジリエンスを支えているのかを紐解きます。",
+    "desc": "一つの里には数百人から数千人の住民が暮らし、里長は住民の直接選挙で選ばれ、任期は4年、再選・連続当選が可能で回数制限はありません。隣長は無給の役職で、台風が来ると戸別訪問で独居老人を気遣います。1994年から始まったコミュニティづくり政策は住民の自主提案を促し、1998年には台湾初のコミュニティカレッジが台北市文山区に設立されました。一部の地方政府では予算の一部を住民提案・投票に開放しています。人口高齢化、資源不足、政治化は、コミュニティ発展が直面する課題です。",
     "city": "台北"
   },
   {
@@ -21439,14 +21516,14 @@
     "city": "彰化"
   },
   {
-    "title": "台風の休日：誰のための休みか、誰のための勤務か",
+    "title": "台風休暇：誰の休暇、誰の出勤",
     "lat": 24.087308,
     "lng": 120.532541,
     "category": "society",
     "region": "central",
     "link": "/ja/society/typhoon-day",
     "lang": "ja",
-    "desc": "2001年に彰化で起きたある教師の殉職が台湾の台風の休日制度を生み出しました。20年以上経った今も、労働者の81%は風雨の中通常通りに出勤し、37.7%は全く賃金を受け取れていません。毎年夏、市町村長が休業を宣言する瞬間、この紙切れは台湾社会の階級線に正確に切り込みます――ホワイトカラーは自宅でスマートフォンを操作しますが、卸売・小売業や農業・漁業に従事する労働者は同じ台風の中で出勤し続けます。",
+    "desc": "2001年7月下旬、桃芝颱風が襲来し、彰化県青山国小の教師・許碧蘭氏が生徒を守ろうとして側溝に転落し殉職したことをきっかけに、政府はより明確な台風休暇制度を整備した。休業は各県市長が決定するが、ある研究では休業日を1日増やすごとに現職の得票率が平均2%上昇することが分かった。しかし、yes123が1330人の労働者を調査したところ、81%が台風の日に通常通り出勤した経験があり、1111人力銀行の調査では出勤経験者の37.7%が全く給与を支払われていなかった。約80万人の外国人移住労働者は、時には通知すら受け取れない。この休暇は、決してすべての人の休暇ではなかった。",
     "city": "彰化"
   },
   {
@@ -21769,14 +21846,14 @@
     "city": "嘉義"
   },
   {
-    "title": "循環するグローバルハイエンドの心臓：台湾自転車産業のOEM王国からイノベーションハブへの変遷史",
+    "title": "世界を回すハイエンドの心臓：台湾自転車産業、代工王国からイノベーションの枢軸への転換史",
     "lat": 24.155841,
     "lng": 120.678445,
     "category": "technology",
     "region": "central",
     "link": "/ja/technology/taiwan-bicycle-industry",
     "lang": "ja",
-    "desc": "1970年代の伝統的な受託生産から、世紀をまたぐA-Team競合アライアンス、そして現在では世界のハイエンドカーボンファイバー、電動アシスト自転車（e-bike）、ESGグリーン製造の潮流を牽引する台湾「自転車王国」は、いかにして強靭なサプライチェーン集積地によって再興したのでしょうか？",
+    "desc": "1970年代初期の石油危機が欧米の自転車ブームを引き起こし、台中の中小企業が大量のOEM受注を獲得、1972年にジャイアント（Giant）とメリダ（Merida）が相次いで創業。1990年代末に中国の低コスト製造が台頭し、産業は一時空洞化の危機に直面したが、2003年に完成車メーカーと十数社の核心部品サプライヤーが「同業他社は敵国」のタブーを破って「A-Team」を結成、トヨタ式リーン生産を導入し、価格競争から価値競争へとシフト。現在ではスペシャライズド、トレック、ピナレロといったトップブランドのハイエンドモデルの裏側を支えているのも、依然として台中・彰化一帯のサプライチェーン集積地である。",
     "city": "台中"
   },
   {
@@ -22033,17 +22110,6 @@
     "city": "新北"
   },
   {
-    "title": "대만 향 제조 문화와 향발(香腳)의 고향",
-    "lat": 24.054018,
-    "lng": 120.442249,
-    "category": "culture",
-    "region": "central",
-    "link": "/ko/culture/taiwan-incense-making-culture-and-heritage",
-    "lang": "ko",
-    "desc": "자이(嘉義) 운소(雲霄) 커뮤니티의 백 년 향발 기술에서 대만 전역에 걸친 향 제조 산업까지 — 경건함, 수공예, 그리고 고집에 관한 오래된 업(業)",
-    "city": "彰化"
-  },
-  {
     "title": "황금시대의 여운: 맹신호부터 플라스틱 컵까지, 대만의 차가 바꾼 100년의 용기",
     "lat": 23.752878,
     "lng": 120.688986,
@@ -22198,14 +22264,14 @@
     "city": "高雄"
   },
   {
-    "title": "로브고: 명나라 정씨 왕조 제사에서 대나무 그늘 아래 아침 식사까지의 미식 기억",
+    "title": "무떡: 명정 제사에서 큰 나무 아래 아침식사까지의 쌀 음식 기억",
     "lat": 25.001013,
     "lng": 121.306984,
     "category": "food",
     "region": "north",
     "link": "/ko/food/taiwanese-turnip-cake",
     "lang": "ko",
-    "desc": "한 조각의 로브고가 어떻게 명절 공양품에서 일상적인 아침 식사로 변모했는가: 재래미, 지역 과행, 그리고 300년 전통이 교차하는 대만의 맛",
+    "desc": "흰 무, 토종 쌀, 물은 전통 대만식 무떡의 기본 재료이다. 대만어에서는 무를 '채두(菜頭)'라고 부르며, 무떡도 흔히 '채두궈(菜頭粿)'라고 부른다. 흰 무는 '좋은 징조(好彩頭)'를 상징하며, '고(糕)'는 발음이 비슷한 '단계마다 높아지다(步步高升)'라는 바람을 담고 있다. 지역 전승에 따르면 후대 사람들이 떡(糕粿)으로 명정 말기의 주술계에게 제사를 지냈다고 한다. 관련 기술이 일제강점기에 이르러서야 비교적 공개적으로 시장에 진입했다. 1964년 타이베이 다다오청에서 창업한 임정 떡집, 운린 더우류 큰 나무 아래의 지짐 노점에서부터, 여전히 장작불로 찌는 신주 아메이의 채두빤(菜頭粄)에 이르기까지, 이 쌀 음식이 명절 제사상에서 시장과 아침식사 노점으로 들어왔다.",
     "city": "桃園"
   },
   {
@@ -22572,14 +22638,14 @@
     "city": "台北"
   },
   {
-    "title": "타이중고등학교: 하나의 캠퍼스에 압축된 타이완 근대 교육사",
+    "title": "단강중학: 하나의 캠퍼스에 응축된 대만 근대 교육사",
     "lat": 25.169874,
     "lng": 121.444752,
     "category": "history",
     "region": "north",
     "link": "/ko/history/tamkang-high-school",
     "lang": "ko",
-    "desc": "타이중고등학교에서 가장 쓸 만한 이야기는 그 학교가 오래되었다는 것이 아니라, 선교, 여성 교육, 식민 체제 사이의 긴장이 모두 하나의 캠퍼스 안에 남아 있다는 것이다.",
+    "desc": "1925년에 완공된 팔각탑은 많은 이들에게 단강중학에 대한 가장 깊은 첫인상일 것입니다. 단수에이 위치한 이 학교는 보통 1914년을 정식 개교 연도로 보지만, 그 뿌리는 거슬러 올라가면 마카이(MacKay)가 1882년에 설립한 옥스퍼드 학당과 1884년의 단수 여학당에 닿아 있습니다. 1936년부터 일본 식민 정부가 인수하고 1938년 정식 인가를 받은 후에야 상급 학교 진학이 가능한 정규 체제로 온전히 편입되었습니다. 전후 남녀 양교는 통합과 분리, 재통합의 과정을 거쳐 오늘날의 사립 단강고등학교가 되었으며, 선교와 여성 교육, 그리고 식민 통치의 역사를 하나의 캠퍼스 안에 간직하고 있습니다.",
     "city": "新北"
   },
   {
@@ -22812,6 +22878,17 @@
     "lang": "ko",
     "desc": "2014년, 금문 작은 먹거리 가게 아들이 '금문 1969'라는 군복 디자인을 입고 런던 졸업 패션 위크 런웨이에 올라 국제 1위를 차지했다. 그러나 대만으로 돌아와 구직 활동을 하자 인사 담당자가 이력서를 가짜로 여겼는데, '아무런 보도도 찾을 수 없다'는 이유였다. 그는 분개해 직접 미디어를 만들었고, 이후 한 줄에 28자를 넘지 않는 치유의 짧은 문장을 쓰기 시작해 누적 30만 부 이상 팔렸다. 전쟁 역사를 담은 옷장은 아무도 보지 않았고, 그는 '한 마디 위로'를 팔기로 했다. 대만의 주의력 시장이 사는 것은 슬쩍 한눈에 다 읽히는 문장이지, 만들어진 물건이 아니다.",
     "city": "金門"
+  },
+  {
+    "title": "린솽원(林爽文): 나한족(羅漢腳)의 황제, 그러나 타이완의 왕이 될 수는 없었다",
+    "lat": 23.48735,
+    "lng": 120.451077,
+    "category": "people",
+    "region": "south",
+    "link": "/ko/people/lin-shuang-wen",
+    "lang": "ko",
+    "desc": "주이구이(朱一貴) 이후, 이 천지회(天地會) 지도자는 다리(大里)에서 기병해 1787년 민란을 일으켜 한때 타이완을 휩쓸었으나, 1년 뒤 장저우(漳州)·취안저우(泉州)·하카(客家) 민족 분열에 패배해 능지처참당한 과정. 또한 그가 죽은 뒤 무슨 일이 일어났는지도 다룬다.",
+    "city": "嘉義"
   },
   {
     "title": "모나 루다오: 20대만달러 주화에 새겨진 항일 영웅, 그리고 중국도 일본도 없는 세계",
@@ -23320,14 +23397,14 @@
     "city": "高雄"
   },
   {
-    "title": "Esports: de garotos de lan house ao palco mundial, a arena de resiliência e oportunidades de Taiwan",
+    "title": "eSports: Dos garotos das LAN houses ao palco mundial, uma arena de resiliência e oportunidades em Taiwan",
     "lat": 25.011966,
     "lng": 121.466915,
     "category": "lifestyle",
     "region": "north",
     "link": "/lifestyle/esports",
     "lang": "zh-TW",
-    "desc": "O título da TPA em 2012 acendeu a paixão pelo esports em Taiwan, mas o desenvolvimento da indústria não foi tranquilo. Das dificuldades de Tseng Cheng-cheng à legalização do esports, o esports de Taiwan busca seu lugar entre glórias e desafios, exibindo resiliência única e oportunidades infinitas na cadeia global de suprimentos de hardware, comunidades diversas e na onda da IA.",
+    "desc": "Em 2012, a equipe Taipei Assassins (TPA) venceu o Azubu Frost da Coreia do Sul por 3 a 1 na final do Campeonato Mundial de League of Legends em Los Angeles. Antes disso, em 2001, Tseng Cheng-cheng tornou-se o primeiro campeão mundial de eSports de Taiwan ao vencer na categoria Age of Empires II no World Cyber Games, mas acabou trabalhando como carregador com um salário mensal de NT$ 20.000. Em 2017, a aprovação de uma lei pelo Legislativo incluiu os eSports na indústria esportiva. A carreira média de um jogador é de apenas cerca de cinco anos. Fora das arenas, mais de 75% do mercado global de placas-mãe é controlado por quatro fabricantes taiwanesas: ASUS, MSI, Gigabyte e ASRock. O brilho dos eSports em Taiwan sempre vem acompanhado pelas dores do crescimento industrial.",
     "city": "新北"
   },
   {
@@ -23573,14 +23650,14 @@
     "city": "桃園"
   },
   {
-    "title": "Алишанская лесная железная дорога: 71,6 км, поднявшая древесину в горы и оставшаяся для культуры",
+    "title": "Алишаньская лесовозная железная дорога: 71,6 км пути, созданного для вывоза древесины и сохранившего культурное наследие",
     "lat": 23.503351,
     "lng": 120.698167,
     "category": "geography",
     "region": "south",
     "link": "/geography/alishan-forest-railway",
     "lang": "zh-TW",
-    "desc": "Начатая в 1906 г. и открытая в 1912 г. Алишанская лесная железная дорога когда-то доставляла гиноковую древесину в Цзяи, а после тайфунов «Морак» и «Дуцзюань» прерывалась на 15 лет. В 2024 г. движение по всей линии возобновилось, и она из лесозаготовительной перевозки превратилась в культурный ландшафт. После того как поезда снова поехали в горы, настоящая проблема не в том, как покорить лес, а в том, как продолжать движение между стихийными бедствиями, туризмом и сохранением.",
+    "desc": "Поднимаясь от отметки около 30 метров над уровнем моря в Цзяи до станции Алишань на высоте 2216 метров, эта узкоколейная дорога шириной 762 мм преодолевает перепады высот с помощью спиральных и зигзагообразных участков. Строительство началось в 1906 году для транспортировки высокогорной древесины вниз, из-за чего Цзяи также называют «столицей древесины». Тайфун Молаке в 2009 году нанес 421 повреждение, из-за чего движение было приостановлено на 15 лет. В 2019 году «Алишаньский лесной и железнодорожный ландшафт» был внесен в список первых национальных важных культурных ландшафтов Тайваня, а 6 июля 2024 года было полностью возобновлено движение по всей линии. Железная дорога, рожденная для освоения лесов, теперь должна научиться учитывать скорость, уклон и непредсказуемость самой природы.",
     "city": "嘉義"
   },
   {
@@ -24046,14 +24123,14 @@
     "city": "台南"
   },
   {
-    "title": "Hộp cơm Chishang: Từ hộp gỗ mỏng trên sân ga đến biểu tượng của cơm ngon toàn Đài Loan",
+    "title": "Cơm hộp Chi Shang: Từ hộp gỗ trên sân ga đến biểu tượng ẩm thực gạo của Đài Loan",
     "lat": 23.128699,
     "lng": 121.221973,
     "category": "food",
     "region": "east",
     "link": "/food/chishang-bento",
     "lang": "zh-TW",
-    "desc": "Từ hai cơm nắp lá tre trên sân ga cuối thời Nhật trị, đến mở rộng thành các thương hiệu chuỗi, hộp cơm Chishang đã dùng tám mươi năm để biến tên một ga tàu Đông Đài Loan thành tiêu chuẩn cao nhất của cơm Đài Loan. Hộp gỗ mỏng là một hệ thống quản lý độ ẩm; sự kiện cột năm 1982 là mốc chuyển tiếp quyền cơm từ sông Trưỡng Thủy sang thung lũng dọc Hoa-Đông; và sự giả mạo năm 1996 đã buộc nảy sinh nhãn hiệu chứng minh địa lý đầu tiên toàn Đài Loan.",
+    "desc": "Vào thời kỳ Chiêu Hòa, tuyến đường sắt Hoa Đông mất tám tiếng đồng hồ để tàu hơi nước chạy từ Hoa Liên đến Đài Đông; những nắm cơm bọc trong lá tre trên sân ga ga Chi Shang chính là khởi nguồn của cơm gói Chi Shang. Năm 1962, kỷ nguyên hộp gỗ bắt đầu, các lỗ hổng trong thớ gỗ giúp hấp thụ độ ẩm dư thừa của cơm, giữ trọn độ dẻo dai của giống gạo 'Sửu Mỹ Nhân' số 139 vùng Cao Hùng. Sau sự cố gạo Cadmium năm 1982, tọa độ của gạo ngon đã chuyển dịch từ Trọc Thủy Khê về phía thung lũng Hoa Đông; đến năm 1996, tình trạng hàng giả đạt đỉnh điểm, khiến chính quyền xã Chi Shang phải thúc đẩy việc áp dụng chứng nhận chỉ dẫn địa lý đầu tiên tại Đài Loan vào năm 2005.",
     "city": "台東"
   },
   {
@@ -24101,14 +24178,14 @@
     "city": "台南"
   },
   {
-    "title": "Đường sắt lâm nghiệp An Mỹ: Một tuyến đường dài 71,6 km đưa gỗ xuống núi, lưu giữ văn hóa",
+    "title": "Đường sắt lâm nghiệp Alishan: Hành trình 71,6 km vì gỗ rừng và di sản văn hóa",
     "lat": 23.516791,
     "lng": 120.706502,
     "category": "geography",
     "region": "south",
     "link": "/geography/alishan-forest-railway",
     "lang": "zh-TW",
-    "desc": "Đường sắt lâm nghiệp An Mỹ khai công năm 1906, thông xe năm 1912, từng vận gỗ thiều xuống Chiayi, và từng ngừng hoạt động 15 năm sau bão Morakot và bão Du Juan. Năm 2024 toàn tuyến khôi phục chạy lại, chuyển từ đường vận tải khai thác gỗ thành di sản văn hóa. Khi tàu hỏa lại lên núi, vấn đề thực không phải là làm sao chinh phục rừng, mà là làm sao tiếp tục vận hành giữa thiên tai, du lịch và bảo tồn.",
+    "desc": "Từ độ cao khoảng 30 mét tại Gia Nghĩa leo lên ga Alishan ở độ cao 2.216 mét, tuyến đường ray hẹp khổ 762 mm này chinh phục độ cao nhờ các đường xoắn ốc và đoạn đường gấp khúc hình chữ Z. Tuyến đường được khởi công vào năm 1906 nhằm vận chuyển gỗ từ vùng núi cao xuống, và Gia Nghĩa cũng nhờ ngành công nghiệp gỗ mà được mệnh danh là \"Thủ phủ gỗ\". Sau cơn bão Morakot năm 2009 để lại 421 điểm thiệt hại, tuyến đường đã phải ngừng hoạt động trong 15 năm. Năm 2019, \"Lâm nghiệp và Đường sắt Alishan\" đã được ghi danh là Cảnh quan Văn hóa Quan trọng cấp quốc gia đầu tiên của Đài Loan, và toàn tuyến đã chính thức thông xe trở lại vào ngày 6 tháng 7 năm 2024. Một tuyến đường sắt vốn sinh ra để khai thác rừng, giờ đây phải học cách tôn trọng tốc độ, độ dốc và những biến số của thiên nhiên.",
     "city": "嘉義"
   },
   {

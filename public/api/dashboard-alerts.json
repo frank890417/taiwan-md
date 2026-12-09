@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T22:07:45.505Z",
+  "lastUpdated": "2026-12-09T22:07:25.133Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
   "count": 5,
@@ -13,25 +13,25 @@
       "firstSeen": "2026-07-05"
     },
     {
-      "id": "cf-404-unknown-path-2026-12-06-35058c09",
+      "id": "memory-index-rows",
       "severity": "yellow",
-      "message": "2026-12-06 unknown family 單一路徑 '/apple-touch-icon-240x240.png' 命中 108 > 100/day",
-      "source": "reports/404-monitor/latest.json",
-      "owner": "twmd-maintainer",
-      "firstSeen": "2026-12-07"
+      "message": "MEMORY.md 索引 inline 86 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
+      "source": "MEMORY.md",
+      "owner": "twmd-distill-weekly",
+      "firstSeen": "2026-12-09"
     },
     {
-      "id": "cf-404-unknown-path-2026-12-06-98d4b783",
+      "id": "routine-silent-twmd-spore-harvest-am",
       "severity": "yellow",
-      "message": "2026-12-06 unknown family 單一路徑 '/apple-touch-icon-240x240-precomposed.png' 命中 107 > 100/day",
-      "source": "reports/404-monitor/latest.json",
-      "owner": "twmd-maintainer",
-      "firstSeen": "2026-12-07"
+      "message": "routine twmd-spore-harvest-am 沉默死亡：2026-12-08T22:40 fire 後 23.5h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-10 06:39（台北），還有 0 小時",
+      "source": "routine-live-state.json × git log",
+      "owner": "twmd-spore-harvest-am",
+      "firstSeen": "2026-12-09"
     },
     {
       "id": "data-hub-stale",
       "severity": "yellow",
-      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 707 天）、rd-gdp（年資料，期間到 2024-12-31，已 707 天）、ghg-emissions（年資料，期間到 2024-12-31，已 707 天）、museums（年資料，期間到 2024-12-31，已 707 天）、isbn-titles（年資料，期間到 2024-12-31，已 707 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 709 天）、rd-gdp（年資料，期間到 2024-12-31，已 709 天）、ghg-emissions（年資料，期間到 2024-12-31，已 709 天）、museums（年資料，期間到 2024-12-31，已 709 天）、isbn-titles（年資料，期間到 2024-12-31，已 709 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json",
       "owner": "twmd-data-refresh",
       "firstSeen": "2026-10-23"
@@ -39,7 +39,7 @@
     {
       "id": "changelog-truncated",
       "severity": "yellow",
-      "message": "/changelog 只渲染最近 9,999 筆，main 上有 19,346 筆，9,347 筆最舊的更新讀者看不到，而頁面把上限當總數印出來（issue #2174）— 一頁已經 17MB × 13 語，要分頁還是改成讀 JSON feed 是設計決定，見 OBSERVER-QUEUE",
+      "message": "/changelog 只渲染最近 9,999 筆，main 上有 19,569 筆，9,570 筆最舊的更新讀者看不到，而頁面把上限當總數印出來（issue #2174）— 一頁已經 17MB × 13 語，要分頁還是改成讀 JSON feed 是設計決定，見 OBSERVER-QUEUE",
       "source": "git rev-list --count HEAD × changelog 兩處上限",
       "owner": "twmd-maintainer",
       "firstSeen": "2026-12-06"
