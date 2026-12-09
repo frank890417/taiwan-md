@@ -1,9 +1,9 @@
 ---
 title: 'Nightlife and KTV Culture'
-description: "Private room-style KTV rose to prominence in the 1990s, with brands like Cashbox, Holiday KTV, and Star Cine spreading across the country. Offering over 100,000 songs and ranging from luxurious presidential suites to budget-friendly fun rooms, KTV became the top choice for public entertainment and social gatherings. However, tragic incidents—such as the 1992 Myth World KTV arson that killed 16 people and the 2020 Cashbox Linsen Store fire that killed 6—forced society to confront the safety of private room escapes. The interplay between fierce competition among industry giants and subsequent safety reforms defines the island's nightlife."
+description: 'Pushing open the door to a private room, the gap in profession and age temporarily fades away before the microphone. Private-room KTV rose to prominence in the 1990s, standing alongside late-night eateries and night markets as one of the three pillars of Taiwan''s nightlife. Cashbox and Holiday KTV have competed for decades, with the Fair Trade Commission banning their merger for the fourth time in 2019. These private rooms have also come at a heavy cost: the 1992 Myth World KTV arson attack which claimed 16 lives, and the 2020 fire at Cashbox''s Linsen branch that killed 6 people when the warning system had been turned off. Behind the image of the "sleepless island" lies a massive workforce dedicated to nighttime services.'
 date: 2026-03-17
 category: 'Lifestyle'
-tags: ['Lifestyle', 'Nightlife', 'KTV', 'Late-night Dining', 'Taiwan']
+tags: ['Life', 'Nightlife', 'KTV', 'Late-night eateries', 'Taiwan']
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/夜生活與KTV文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:b34cbc0681b4b3a1'
 sourceBodyHash: 'sha256:4439d8751309731f'
-translatedAt: '2026-10-15T20:36:08.290090+00:00'
+translatedAt: '2026-12-09T02:20:00.290751+00:00'
 ---
 
 # Nightlife and KTV Culture

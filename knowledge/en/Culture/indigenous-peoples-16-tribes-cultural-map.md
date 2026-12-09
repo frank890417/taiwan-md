@@ -1,15 +1,15 @@
 ---
-title: "Taiwan's 16 Indigenous Peoples: A Cultural Map"
-description: '"16" is not a naturally occurring number—it is the result of negotiation. From 210,000 Amis to 441 Kanakanavu, Taiwan''s indigenous peoples possess a cultural depth far exceeding any official roster.'
+title: 'Cultural Map of the 16 Indigenous Peoples of Taiwan'
+description: 'Over 620,000 people are registered as Indigenous peoples of Taiwan, accounting for approximately 2.6% of the total population. Among them, the Amis population is about 210,000, while the Kanakanavu consist of only 441 people. The number "16" is a result of political negotiations: the Seediq people were not officially recognized as distinct from the Atayal until 2008, and tens of thousands of estimated Siraya descendants are still awaiting official recognition. From the Yami (Tao) flying fish season and the Bunun polyphonic singing to the Paiwan five-year ritual, combined with many endangered languages, this constitutes a cultural map that is still evolving and is not a final version.'
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'indigenous peoples',
-    'culture',
-    'ceremonies',
-    'languages',
-    'contemporary art',
+    'Indigenous Peoples',
+    'Culture',
+    'Festivals',
+    'Language',
+    'Contemporary Creation',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民族16族文化地圖.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:36ecabdcaffefea4'
 sourceBodyHash: 'sha256:561ea7184d1651ca'
-translatedAt: '2026-11-05T08:00:12.107209+00:00'
+translatedAt: '2026-12-09T02:05:47.018933+00:00'
 ---
 
 # Taiwan's 16 Indigenous Peoples: A Cultural Map

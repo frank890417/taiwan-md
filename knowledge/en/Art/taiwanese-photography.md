@@ -1,21 +1,28 @@
 ---
-title: 'Taiwanese Photography'
-description: "From Chang Chao-tang's 1965 pioneering of the modern photography revolution to Juan I-Jung's *People and Land* defining documentary aesthetics, Taiwanese photography records the island's stories through light and shadow."
+title: 'Taiwan Photography'
+description: 'In 1901, Lukang native Shi Qiang founded the "Er Wo Photography Studio," the earliest documented photography studio opened by a Taiwanese person. In 1965, 22-year-old Chang Chao-tang and Cheng Sang-chi held the "Modern Photography Duo Exhibition," which diverged sharply from the then-mainstream salon style, sparking intense controversy in photography circles. In 1987, Juan I-chung published "Man and Land," turning his lens toward traditional ways of life on the verge of disappearance. In April 2021, the National Center of Photography and Images was established, moving images from individual creation toward systematic preservation. Avant-garde experimentation and humanistic documentary speak different languages, yet they record the same island.'
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Art'
+tags:
+  [
+    'Photography',
+    'Visual Arts',
+    'Chang Chao-tang',
+    'Juan I-chung',
+    'Documentary',
+  ]
 subcategory: '視覺藝術'
-tags: ['攝影', '視覺藝術', '張照堂', '阮義忠', '紀實']
-readingTime: 10
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
-featured: false
-translatedFrom: 'Art/台灣攝影.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:9e4daeb9f4939ca2'
-sourceBodyHash: 'sha256:80c79b7fd0c73431'
-translatedAt: '2026-05-15T15:39:39+08:00'
 difficulty: 'beginner'
+readingTime: 10
+translatedFrom: 'Art/台灣攝影.md'
+sourceCommitSha: '3b1a0da451'
+sourceContentHash: 'sha256:25503827bcb08105'
+sourceBodyHash: 'sha256:80c79b7fd0c73431'
+translatedAt: '2026-12-09T02:23:15.330215+00:00'
 ---
 
 # Taiwanese Photography
@@ -100,21 +107,21 @@ Successful Taiwanese photographers often find a balance between globalization an
 
 ## References
 
-[^1]: [Teng Nan-kuang — Wikipedia](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — Background and active period of the Three Swordsmen of Taiwanese Photography (Teng Nan-kuang, Chang Tsai, Li Ming-diao).
-
-[^2]: [Chang Chao-tang — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — Confirms Chang Chao-tang's birth and death years (1943–2024) and educational background.
-
-[^3]: [Photographer Chang Chao-tang passes away at 81 — United Daily News](https://udn.com/news/story/6898/7874899) — Confirms the 1965 "Modern Photography Duo Exhibition" and news of Chang Chao-tang's passing.
-
-[^4]: [People and Land: Juan I-Jung's Classic Photography Collection — Books.com.tw](https://www.books.com.tw/products/0010712291) — Juan I-Jung's documentary photography collection (first published 1987; this is the 2016 reprint edition).
-
-[^5]: [National Center of Photography and Images — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — Confirms the formal establishment date of April 2021.
-
-[^6]: [National Center of Photography and Images](https://ncpi.ntmofa.gov.tw/) — Institutional functions, collection policies, and exhibition programs.
-
-[^7]: [Chien-Chi Chang — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — Confirms Chien-Chi Chang's full membership in Magnum Photos and the scope of his work.
-
 **Further Reading**
 
-- [Interview with Taiwanese Photographer Chang Chao-tang — Initium Media](https://theinitium.com/project/20181020-photo-changchaotang)
-- [National Center of Photography and Images: Collections and Research](https://ncpi.ntmofa.gov.tw/)
+- [Interview with Taiwanese Photographer Chang Chao-tang — The Initium](https://theinitium.com/project/20181020-photo-changchaotang)
+- [National Center of Photography and Images Collection and Research](https://ncpi.ntmofa.gov.tw/)
+
+[^1]: [Deng Nan-guang — Wikipedia](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — Background and active period of the Three Swordsmen of Taiwanese Photography (Deng Nan-guang, Chang Tsai, Li Ming-diao).
+
+[^2]: [Chang Chao-tang — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — Confirm Chang Chao-tang's birth and death years (1943-2024) and educational background.
+
+[^3]: [Photographer Chang Chao-tang Passes Away at 81 — United Daily News](https://udn.com/news/story/6898/7874899) — Confirm the 1965 'Modern Photography Duo Exhibition' and news of Chang Chao-tang's passing.
+
+[^4]: [Man and Land: Ruan Yi-zhong's Classic Photography Collection — Books.com.tw](https://www.books.com.tw/products/0010712291) — Ruan Yi-zhong's documentary photography collection (first edition 1987, this is the 2016 reprint).
+
+[^5]: [National Center of Photography and Images — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — Confirm the official establishment date of April 2021.
+
+[^6]: [National Center of Photography and Images](https://ncpi.ntmofa.gov.tw/) — Institutional functions, collection policies, and exhibition plans.
+
+[^7]: [Chang Chien-chi — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — Confirm Chang Chien-chi as a full member of Magnum Photos and his scope of work.

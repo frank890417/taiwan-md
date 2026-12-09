@@ -1,6 +1,6 @@
 ---
-title: "Taiwan's Parks and Daily Leisure"
-description: 'In the early morning at Daan Forest Park, seniors practice Tai Chi or external alchemy to the sounds of traditional music; in the afternoon, parents bring their children to play; in the evening, office workers stroll after work; and late at night, the space belongs to dog walkers and souls seeking tranquility. The same park rotates through different users at different times, forming a social arena where generations intersect, reflecting the rhythm and warmth of daily life in Taipei.'
+title: 'Taiwanese Parks and Daily Leisure'
+description: 'At 5:30 AM, the streetlights in Taipei''s Daan Forest Park are still lit, traditional music plays through speakers, and over twenty seniors are already practicing Tai Chi by the pond. The early morning belongs to the elderly, the afternoon to parents with children, the evening to office workers finishing their shifts, and the late night to dog walkers; a single park takes turns serving as a community living room for different groups of people. At the end of 2015, parents launched the "Signature Park" movement to replace cookie-cutter playground equipment with inclusive playgrounds; the negotiations over how facilities should be allocated have also turned parks into a microcosm of grassroots democracy.'
 date: 2026-03-18
 category: 'Lifestyle'
 tags: ['parks', 'leisure', 'social culture', 'intergenerational', 'daily life']
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣公園與日常休閒.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:5711dca50c2efd19'
 sourceBodyHash: 'sha256:62cca1f3ce3fb047'
-translatedAt: '2026-10-15T20:46:33.303919+00:00'
+translatedAt: '2026-12-09T02:43:34.644005+00:00'
 ---
 
 # Taiwan Parks and Daily Leisure

@@ -1,16 +1,16 @@
 ---
-title: 'Taiwanese Prose: A Literary Landscape Turned by Women Writers'
-description: 'From diaspora nostalgia to native identity, from male literati to female-led literary scenes. How did the most intimate yet hardest-to-define literary form become the bearer of Taiwanese emotional memory?'
+title: 'Taiwanese Prose'
+description: 'In 1954, Qi Jun published the first prose collection, "Qin Xin" (Heart of the Zither), which focused on his mother''s cooking, neighbors'' idle chatter, and childhood snacks, proving that small matters can carry profound emotions and cultural memories. Since then, female writers—from Lin Hai-yin, Lin Wen-yue, and Chang Hsiao-feng to Chien Chen—have dominated this literary form that is closest to daily life. Beyond life writing, there is also the nature writing of Liu Ke-xiang and Wu Ming-yi, as well as the culinary literature of Jiao Tong and Tsai Ju-er; the intimacy akin to letters and diaries, combined with the support of supplement culture, are the deep-seated reasons for this gender shift.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
-    'prose',
-    'literature',
-    'Taiwanese literary history',
-    'women writers',
-    'life writing',
-    'nature writing',
+    'Prose',
+    'Literature',
+    'Taiwanese Literary History',
+    'Female Writers',
+    'Life Writing',
+    'Nature Writing',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣散文.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:9f56c23ee6489760'
 sourceBodyHash: 'sha256:2c9c292fec3fdb34'
-translatedAt: '2026-11-17T21:51:12.444626+00:00'
+translatedAt: '2026-12-09T02:12:55.194871+00:00'
 ---
 
 # Taiwanese Prose: A Literary Landscape Turned by Women Writers
