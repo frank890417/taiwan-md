@@ -1,9 +1,9 @@
 ---
 title: 'Đời sống về đêm và văn hóa KTV'
-description: 'Mô hình KTV phòng riêng bùng nổ vào những năm 1990 với sự lan tỏa mạnh mẽ của các thương hiệu như Cashbox, Holiday và Star Cineplex. Với kho tàng hơn 100.000 bài hát cùng nhiều lựa chọn từ phòng Tổng thống sang trọng đến phòng giải trí bình dân, KTV đã trở thành lựa chọn hàng đầu cho các hoạt động vui chơi và tụ tập của mọi tầng lớp nhân dân. Tuy nhiên, những thảm kịch như vụ hỏa hoạn tại KTV Myth World năm 1992 khiến 16 người tử vong và vụ cháy tại Cashbox chi nhánh Lâm Sâm năm 2020 khiến 6 người thiệt mạng đã buộc toàn xã hội phải nhìn nhận nghiêm túc về an toàn thoát hiểm trong phòng kín. Sự cạnh tranh giữa các ông lớn cùng những cải cách về an toàn đã đan xen tạo nên diện mạo đời sống về đêm tại hòn đảo này.'
+description: 'Khi đẩy cửa phòng hát bước vào, trước chiếc micro, mọi khoảng cách về nghề nghiệp và tuổi tác đều tạm thời biến mất. Mô hình KTV phòng riêng trỗi dậy vào những năm 1990, cùng với các quán ăn khuya và chợ đêm tạo thành ba trụ cột chính của đời sống về đêm tại Đài Loan. Cuộc cạnh tranh giữa Cashbox và Holiday đã kéo dài nhiều thập kỷ, khiến Ủy ban Công bằng lần thứ tư cấm hai thương hiệu này sáp nhập vào năm 2019. Các phòng hát cũng từng phải trả giá đắt: vụ hỏa hoạn tại KTV Myth World năm 1992 khiến 16 người thiệt mạng, và vụ cháy tại Cashbox chi nhánh Lâm Sen năm 2020 làm 6 người tử vong do hệ thống cảnh báo bị tắt vào thời điểm đó. Đằng sau hình ảnh về một "hòn đảo không ngủ" là lực lượng lao động khổng lồ trong ngành dịch vụ đêm.'
 date: 2026-03-17
 category: 'Lifestyle'
-tags: ['Đời sống', 'Đời sống về đêm', 'KTV', 'Ẩm thực đêm', 'Đài Loan']
+tags: ['Đời sống', 'Đời sống về đêm', 'KTV', 'Quán ăn khuya', 'Đài Loan']
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/夜生活與KTV文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:b34cbc0681b4b3a1'
 sourceBodyHash: 'sha256:4439d8751309731f'
-translatedAt: '2026-10-15T17:18:28.226642+00:00'
+translatedAt: '2026-12-09T02:20:45.296604+00:00'
 ---
 
 # Văn hóa đêm và KTV

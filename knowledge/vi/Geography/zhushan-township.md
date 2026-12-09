@@ -1,18 +1,18 @@
 ---
-title: 'Trúc Sơn: Thành phố số một vùng tiền sơn, sau đó nhường tên cho tre trúc'
-description: 'Thị trấn Trúc Sơn nằm ở góc Tây Nam huyện Nam Đầu, từng là nơi đặt huyện thành của Vân Lâm và được mệnh danh là "Thành phố số một vùng tiền sơn"; đến năm 1920 mới đổi tên thành Trúc Sơn do rừng tre dày đặc. Thị trấn với gần 50.000 dân này lưu giữ dòng thời gian đan xen giữa lịch sử khai khẩn của Minh Chính, bến đò nghĩa độ bên sông Trọc Thủy, phu bè tre, xưởng truyền dạy đan tre, trận động đất 921 và sự cải tạo một trạm xe khách cũ.'
+title: 'Trúc Sơn: Thành phố đầu tiên của vùng tiền sơn, sau đó nhường tên cho loài tre'
+description: 'Năm 1886, khi huyện Vân Lâm được thành lập, huyện thành nằm tại Lâm Kỷ Phố bên bờ nam sông Trọc Thủy, do đó nơi đây có danh xưng là "Thành phố đầu tiên của vùng tiền sơn"; năm 1893, lũ lụt sông Trọc Thủy gây ra thảm họa khiến trị sở huyện phải chuyển đến Đấu Lục, mãi đến năm 1920, nơi này mới đổi tên thành Trúc Sơn do rừng tre dày đặc. Tuy nhiên, loài tre đã len lỏi vào đời sống thường nhật của thị trấn nhỏ thuộc Nam Đầu này từ rất lâu trước khi việc đổi tên diễn ra, thời nhà Thanh đã có những phu thuyền dùng bè tre để vận chuyển vật liệu. Thời kỳ Nhật trị, một cơ sở truyền dạy thủ công mỹ nghệ tre đã được thiết lập, đến năm 2015, tầng hai của trạm xe khách cũ lại được trang trí bằng trần nhà đan từ 5.500 thanh tre. Trong cùng một thị trấn nhỏ này còn lưu dấu những xung đột giữa cuộc khai khẩn đất đai thời Minh Trịnh với người Lỗ Phú Đô thuộc tộc người Trâu, các hoạt động nghĩa độ Vĩnh Tế, đền Liên Hưng, đền Tử Nam và trận động đất 921.'
 date: 2026-11-01
 category: 'Geography'
 tags:
   [
     'Trúc Sơn',
     'huyện Nam Đầu',
-    'Lâm Kỳ Phố',
+    'Lâm Kỷ Phố',
     'huyện thành Vân Lâm',
     'đan tre',
-    'Tử Nam Cung',
-    'Liên Hưng Cung',
-    'Nghĩa độ Vĩnh Tế',
+    'đền Tử Nam',
+    'đền Liên Hưng',
+    'nghĩa độ Vĩnh Tế',
     'động đất 921',
     'kiến tạo địa phương',
   ]
@@ -29,10 +29,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Geography/竹山鎮.md'
-sourceCommitSha: '036975f23'
-sourceContentHash: 'sha256:0d139b37b2b76ae2'
+sourceCommitSha: '7ee64d7512'
+sourceContentHash: 'sha256:c7fb3b17bd5abd56'
 sourceBodyHash: 'sha256:9c545fc3c704ac06'
-translatedAt: '2026-11-03T20:22:08+08:00'
+translatedAt: '2026-12-09T03:15:44.690301+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Thị trấn Trúc Sơn nằm ở góc Tây Nam huyện Nam Đầu, bên bờ nam sông Trọc Thủy và bờ đông sông Thanh Thủy, diện tích khoảng 247 km², là thị trấn lớn thứ hai Đài Loan về diện tích; tính đến tháng 9 năm 2026, dân số hộ tịch là 49.392 người. [^1] [^2] Vào thời nhà Thanh, nơi đây có tên là Lâm Kỳ Phố (林圯埔). Khi huyện Vân Lâm được thành lập vào năm 1886, huyện thành được đặt tại đây, nên mới có danh hiệu "Thành phố số một vùng tiền sơn"; mãi đến năm 1920, do rừng tre gần đó mọc dày đặc, nơi này mới đổi tên thành "Trúc Sơn" (竹山). [^1] Bài viết này bắt đầu từ cái tên để đưa các yếu tố khai khẩn, bến đò, Mẫu Tổ và Thổ Địa Công, nghề đan tre, động đất và một trạm xe khách cũ trở lại cùng một dòng chảy trong thị trấn nhỏ này.
@@ -97,22 +97,22 @@ Huyện trị của "Thành phố số một vùng tiền sơn" chỉ tồn tạ
 
 ## Tài liệu tham khảo
 
-[^1]: [Wikipedia: Thị trấn Trúc Sơn (Đài Loan)](<https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%8E%AE_(%E5%8F%B0%E7%81%A3)>) — Diện tích khoảng 247 km², là thị trấn lớn thứ hai Đài Loan; năm 1665 Lâm Kỳ dẫn 200 quân đồn điền đến khai khẩn, tháng 10 năm 1668 bị tập kích tử vong và cái tên "Lâm Kỳ Phố" được hình thành, các cách viết khác nhau của tên Lâm Kỳ; năm 1886 huyện trị Vân Lâm đặt tại Vân Lâm Lý, năm 1893 chuyển đến Đấu Lục; năm 1920 đổi tên thành Trúc Sơn do rừng tre dày đặc; năm 1950 thuộc huyện Nam Đầu; Liên Hưng Cung được ghi nhận thành lập năm 1742; lễ đuốc ống tre trong lễ nghênh Nguyên Tiêu của Trúc Sơn.
+[^1]: [Wikipedia: Trấn Trúc Sơn (Đài Loan)](<https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%8E%AE_(%E5%8F%B0%E7%81%A3)>) — Diện tích khoảng 247 km², là trấn có diện tích lớn thứ hai toàn Đài Loan; năm 1665 Lâm Dĩ dẫn theo 200 đinh dân vào khai khẩn, tháng 10 năm 1668 bị tấn công tử vong và được đặt tên là 「Lâm Dĩ Phố」, các cách viết khác nhau của tên Lâm Dĩ; năm 1886 huyện Trình Vân được đặt trị sở tại lý Vân Lâm, năm 1893 chuyển đến Đẩu Lục; năm 1920 đổi tên thành Trúc Sơn do rừng trúc dày đặc; năm 1950 sáp nhập vào huyện Nam Đầu; Liên Hưng Cung được ghi chép là xây dựng năm 1742; hoạt động đốt ống tre trong lễ đón Nguyên tiêu tại Trúc Sơn.
 
-[^2]: [Văn phòng Hành chính Thị trấn Trúc Sơn, huyện Nam Đầu](https://jshr.nantou.gov.tw/) — Thống kê dân số trang chủ: Tháng 9 năm Dân Quốc thứ 115 (2026), gồm 28 lý, 476 lân, 21.087 hộ, tổng dân số là 49.392 người.
+[^2]: [Văn phòng Hành chính Trấn Trúc Sơn, huyện Nam Đầu](https://jshr.nantou.gov.tw/) — Thống kê dân số trang chủ: Tháng 9 năm Dân Quốc thứ 115 (năm 2026), gồm 28 lý 476 lân, 21.087 hộ, tổng dân số là 49.392 người.
 
-[^3]: [Wikipedia: Bia Vĩnh Tế Nghĩa Độ](https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E6%BF%9F%E7%BE%A9%E6%B8%A1%E7%A2%91) — Dựng tại Tử Nam Cung Xã Liêu và Phúc Hưng Cung sông Trọc Thủy vào năm Quang Tự thứ 5 (1879); văn bia nói sông Trọc Thủy "thế như Hoàng Hà"; chuyến tàu cuối cùng dù chỉ chở một người cũng phải chèo qua; mùa nước cạn bắc cầu tre tạm thời; được chính quyền Nhật tiếp quản từ năm 1911, kết thúc sau khi cầu treo Tập Tập hoàn thành năm 1934.
+[^3]: [Wikipedia: Bia Nghĩa Độ Vĩnh Tế](https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E6%BF%9F%E7%BE%A9%E6%B8%A1%E7%A2%91) — Năm Quang Tự thứ năm (1879) dựng bia tại Tử Nam Cung, Xã Liêu và Phúc Hưng Cung, Trọc Thủy; văn bia mô tả sông Trọc Thủy 「thế như Hoàng Hà」; chuyến tàu cuối cùng dù chỉ chở một người cũng phải chèo qua; vào mùa nước cạn có lắp cầu tre tạm thời; năm 1911 do chính quyền Nhật Bản tiếp quản, sau khi cầu treo Tập Tập hoàn thành vào năm 1934 thì hoạt động này chấm dứt.
 
-[^4]: [Wikipedia: Liên Hưng Cung Trúc Sơn](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%80%A3%E8%88%88%E5%AE%AE) — Phân linh từ Bắc Cảng Triều Thiên Cung vào năm Càn Long thứ 21 (1756), tên gốc là Thiên Thượng Cung; Bia nghiêm cấm tống tiền phu bè tre năm Đạo Quang thứ 4 (1824); Mẫu Tổ mặt đen ngự vĩnh viễn tại Liên Hưng Cung từ năm 1912; được liệt kê là di tích cấp huyện vào ngày 9 tháng 8 năm 2000.
+[^4]: [Wikipedia: Liên Hưng Cung Trúc Sơn](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%80%A3%E8%88%88%E5%AE%AE) — Năm Càn Long thứ hai mươi mốt (1756) phân linh từ Bắc Cảng Triều Thiên Cung, tên ban đầu là Thiên Thượng Cung; năm Đạo Quang thứ tư (1824) có bia nghiêm cấm việc tống tiền phu chèo bè tre; Mẫu Tổ Mặt Đen bắt đầu trú ngụ vĩnh viễn tại Liên Hưng Cung từ năm 1912; ngày 9 tháng 8 năm 2000 được liệt kê là di tích cấp huyện.
 
-[^5]: [Wikipedia: Tử Nam Cung Trúc Sơn](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE) — Do cư dân Xã Liêu và Hậu Phố Tử quyên góp xây dựng vào năm Càn Long thứ 10 (1745), thờ chính Phúc Đức Chính Thần; gieo quẻ mượn tiền tối đa NT$600; cùng với Nam Sơn Phúc Đức Cung ở Hồng Lô Địa và Phúc An Cung ở Xa Thành là ba ngôi đền Thổ Địa lớn nhất; "ăn rượu Đinh" và "mượn tiền" tại Tử Nam Cung Xã Liêu Trúc Sơn được liệt kê là di sản văn hóa dân gian.
+[^5]: [Wikipedia: Tử Nam Cung Trúc Sơn](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE) — Năm Càn Long thứ mười (1745) do cư dân Xã Liêu và Hậu Phố Tử góp vốn xây miếu, thờ chính Thổ Địa Chính Thần; số tiền mượn để cầu tài lộc lớn nhất khi gieo quẻ là NT$600; cùng với Nam Sơn Phúc Đức Cung tại Hồng Lô Địa và Xa Thành Phúc An Cung được mệnh danh là ba ngôi miếu Thổ Địa lớn nhất; 「Trúc Sơn Xã Liêu Tử Nam Cung ăn rượu Đinh」 và 「mượn tiền」 được liệt kê là di sản văn hóa dân gian.
 
-[^6]: [Tạp chí Quang Hoa Đài Loan: Nhìn thấy Trúc Sơn - Học thuyết kiến tạo thị trấn của Hà Bồi Quân (Tăng Lan Thục, tháng 5 năm 2019)](https://www.taiwan-panorama.com/Articles/Details?CatId=10&Guid=f9d2d545-4a2d-4811-a4f7-3e0e7216f511) — Rừng tre rộng 5-6 ngàn giáp tại Trúc Sơn và là trung tâm tập kết vật liệu tre những năm 1970–80; dân số giảm từ 8 vạn xuống 5 vạn theo Hà Bồi Quân, sự di cư sau động đất 921 và nút giao cao tốc đi vòng qua trung tâm; thành lập Tiểu Trấn Văn Sáng năm 2010, thuê nhà 7.000 Đài tệ mỗi tháng để đổi chỗ ở; cải tạo tầng hai trạm xe khách Đài Tây bằng 5.500 thanh tre thành Trúc Thanh Đình năm 2015; xe buýt quay lại và tiệm kem Đài Tây năm 2019; cụm khởi nghiệp thanh niên.
+[^6]: [Tạp chí Quang Hoa Đài Loan: Nhìn thấy Trúc Sơn - Học thuyết sáng tạo thị trấn nhỏ của Hà Bồi Quân (Tăng Lan Thục, tháng 5 năm 2019)](https://www.taiwan-panorama.com/Articles/Details?CatId=10&Guid=f9d2d545-4a2d-4811-a4f7-3e0e7216f511) — Trúc Sơn là nơi có rừng trúc dày đặc với 5.000 đến 6.000 giáp trúc và là trung tâm tập kết vật liệu tre trong những năm 1970–1980; Hà Bồi Quân cho biết dân số đã giảm từ 8 vạn xuống còn 5 vạn người, sự di cư sau trận động đất 921 và việc đường cao tốc chạy vòng qua trung tâm trấn; năm 2010 thành lập văn hóa sáng tạo thị trấn nhỏ, hình thức đổi lưu trú lấy công việc với giá thuê phòng 7.000 Đài tệ mỗi tháng; năm 2015 dùng 5.500 thanh tre cải tạo tầng hai của bến xe Đài Tây thành Trúc Thanh Đình; năm 2019 khôi phục tuyến xe buýt và tiệm kem Đài Tây; quần thể khởi nghiệp của thanh niên.
 
-[^7]: [Wikipedia: Hoàng Đồ Sơn](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — Sinh năm 1926 tại Nam Đầu, năm 1939 thi đỗ vào Xưởng truyền dạy nghệ thuật tre trúc quận Trúc Sơn, theo học Ikeda và Nijin; từ năm 1964 làm việc tại Viện Nghiên cứu Thủ công mỹ nghệ Nam Đầu (nay là Trung tâm Nghiên cứu và Phát triển Thủ công Mỹ nghệ Quốc gia Đài Loan); nhận giải Thành tựu Thủ công Mỹ nghệ Quốc gia năm 2008, người bảo tồn nghệ thuật truyền thống đan tre năm 2010; qua đời ngày 23 tháng 12 năm 2020, thọ 94 tuổi.
+[^7]: [Wikipedia: Hoàng Đồ Sơn](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — Sinh năm 1926 tại Nam Đầu, năm 1939 thi đỗ vào Sở Truyền dạy Nghề thủ công Tre Trúc Quận Trúc Sơn, theo học các thầy Ikeda và Nhị Thần; từ năm 1964 đảm nhiệm chức vụ tại Viện Nghiên cứu Thủ công Nam Đầu (nay là Trung tâm Phát triển Nghiên cứu Thủ công Quốc gia Đài Loan); năm 2008 nhận Giải thưởng Thành tựu Thủ công Quốc gia, năm 2010 là người bảo tồn nghệ thuật truyền thống quan trọng về đan tre; mất ngày 23 tháng 12 năm 2020, hưởng thọ 94 tuổi.
 
-[^8]: [Wikipedia: Động đất 921](https://zh.wikipedia.org/zh-tw/921%E5%A4%A7%E5%9C%B0%E9%9C%87) — Đứt gãy Xa Lung Phố kéo dài từ Đồng Đầu, Nam Đầu về phía Bắc qua Trúc Sơn; trích dẫn "Ghi chép thực tế động đất 921 thị trấn Trúc Sơn" của văn phòng thị trấn: toàn thị trấn có 118 người tử vong, 49 người bị thương nặng, 2.711 nhà sập hoàn toàn, 2.973 nhà sập một phần, nhà cửa dọc đường Tập Sơn bị phá hủy hết, khoảng 30 hộ tại Ngọc Sơn Tân Thành bị sập; Công viên Bảo tồn Đứt gãy Xa Lung Phố khánh thành ngày 30 tháng 1 năm 2013.
+[^8]: [Wikipedia: Động đất 921](https://zh.wikipedia.org/zh-tw/921%E5%A4%A7%E5%9C%B0%E9%9C%87) — Đứt gãy Xa Lung Phố kéo dài từ Thống Đầu, Nam Đầu về phía bắc đi qua Trúc Sơn; trích dẫn từ cuốn 「Kỷ sự động đất 921 tại trấn Trúc Sơn」 của Văn phòng Trấn Trúc Sơn: toàn trấn có 118 người tử vong, 49 người bị thương nặng, 2.711 hộ bị sập hoàn toàn, 2.973 hộ bị sập một phần, các ngôi nhà tại Tập Sơn đều bị phá hủy hoàn toàn, khoảng 30 hộ tại Ngọc Sơn Tân Thành bị sập hoàn toàn; Khu bảo tồn đứt gãy Xa Lung Phố khánh thành vào ngày 30 tháng 1 năm 2013.
 
-[^9]: [Tạp chí Viễn Kiến: Homestay đẹp nhất Đài Loan - "Sân trời" giữa núi rừng (22-03-2014)](https://www.gvm.com.tw/article/25835) — Sân trời nằm tại khu vực Đại An Sơn, Trúc Sơn, thành lập năm 2005, tiền thân là ngôi nhà cổ trăm tuổi bị bỏ hoang, do Hà Bồi Quân và anh họ Cổ Mạnh Vĩ (古孟偉) tự tay cải tạo.
+[^9]: [Tạp chí Viễn Kiến: Homestay đẹp nhất Đài Loan - 「Sân trời」 giữa núi rừng (22-03-2014)](https://www.gvm.com.tw/article/25835) — Sân trời tọa lạc tại khu vực Đại An Sơn, trấn Trúc Sơn, thành lập năm 2005, tiền thân là một ngôi nhà cổ trăm tuổi bị bỏ hoang, do Hà Bồi Quân và anh họ Cổ Mạnh Vĩ tự tay trùng tu.
 
-[^10]: [Thành phố Tương lai @ Thiên Hạ: Trạm xe cũ cải tạo thành tiệm kem, thu hút 600 người đến núi rừng đổi chỗ ở (08-10-2019)](https://futurecity.cw.com.tw/article/1002) — Chia sẻ của Hà Bồi Quân tại salon đổi mới quản trị đô thị: năm đầu tiên đổi kỹ năng lấy chỗ ở có hơn 600 người, hoàn thành 12 phim ngắn, 4 sản phẩm văn hóa sáng tạo, 2 trang web; dùng hơn 5.500 thanh tre cải tạo nhà hàng tầng hai và tiệm kem tầng một của trạm xe; xe buýt quay trở lại trạm.
+[^10]: [Thành phố Tương lai @ Thiên Hạ: Biến ga tàu cũ thành tiệm kem, thu hút 600 người đến lưu trú tại làng núi (08-10-2019)](https://futurecity.cw.com.tw/article/1002) — Chia sẻ của Hà Bồi Quân tại Salon Đổi mới Quản trị Đô thị: chuyên môn về đổi lưu trú đã thu hút hơn 600 người trong năm đầu tiên, hoàn thành 12 bộ phim ngắn, 4 sản phẩm văn hóa sáng tạo và 2 trang web; dùng hơn 5.500 thanh tre cải tạo nhà hàng tầng hai và tiệm kem tầng một của nhà ga; xe buýt đã quay trở lại nhà ga.

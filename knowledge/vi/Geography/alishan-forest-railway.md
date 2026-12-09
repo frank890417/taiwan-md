@@ -1,16 +1,16 @@
 ---
-title: 'Đường sắt lâm nghiệp An Mỹ: Một tuyến đường dài 71,6 km đưa gỗ xuống núi, lưu giữ văn hóa'
-description: 'Đường sắt lâm nghiệp An Mỹ khai công năm 1906, thông xe năm 1912, từng vận gỗ thiều xuống Chiayi, và từng ngừng hoạt động 15 năm sau bão Morakot và bão Du Juan. Năm 2024 toàn tuyến khôi phục chạy lại, chuyển từ đường vận tải khai thác gỗ thành di sản văn hóa. Khi tàu hỏa lại lên núi, vấn đề thực không phải là làm sao chinh phục rừng, mà là làm sao tiếp tục vận hành giữa thiên tai, du lịch và bảo tồn.'
+title: 'Đường sắt lâm nghiệp Alishan: Hành trình 71,6 km vì gỗ rừng và di sản văn hóa'
+description: 'Từ độ cao khoảng 30 mét tại Gia Nghĩa leo lên ga Alishan ở độ cao 2.216 mét, tuyến đường ray hẹp khổ 762 mm này chinh phục độ cao nhờ các đường xoắn ốc và đoạn đường gấp khúc hình chữ Z. Tuyến đường được khởi công vào năm 1906 nhằm vận chuyển gỗ từ vùng núi cao xuống, và Gia Nghĩa cũng nhờ ngành công nghiệp gỗ mà được mệnh danh là "Thủ phủ gỗ". Sau cơn bão Morakot năm 2009 để lại 421 điểm thiệt hại, tuyến đường đã phải ngừng hoạt động trong 15 năm. Năm 2019, "Lâm nghiệp và Đường sắt Alishan" đã được ghi danh là Cảnh quan Văn hóa Quan trọng cấp quốc gia đầu tiên của Đài Loan, và toàn tuyến đã chính thức thông xe trở lại vào ngày 6 tháng 7 năm 2024. Một tuyến đường sắt vốn sinh ra để khai thác rừng, giờ đây phải học cách tôn trọng tốc độ, độ dốc và những biến số của thiên nhiên.'
 date: 2026-08-20
 category: 'Geography'
 tags:
   [
-    'An Mỹ',
-    'đường sắt lâm nghiệp',
-    'cảnh quan văn hóa',
-    'đường sắt',
-    'Chiayi',
-    'thời kỳ Nhật trị',
+    'Alishan',
+    'Đường sắt lâm nghiệp',
+    'Cảnh quan văn hóa',
+    'Đường sắt',
+    'Gia Nghĩa',
+    'Thời kỳ Nhật trị',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -21,17 +21,17 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/阿里山林業鐵路.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:d2f1e34fdbd007bc'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:c3c53ea59f494ff0'
 sourceBodyHash: 'sha256:c28d645ae239af32'
-translatedAt: '2026-11-05T19:46:15+08:00'
+translatedAt: '2026-12-09T02:56:07.202954+00:00'
 ---
 
-> **Tóm tắt 30 giây:** Đường sắt lâm nghiệp An Mỹ không phải là một chuyến tàu hỏa du lịch đơn thuần chở khách ngắm bình minh. Nó khai công năm 1906 để vận gỗ rừng cao xuống núi, năm 1912 trước hết thông đến Nhị Vạn Bình, sau đó mới dần chuyển sang khách vận và du lịch. Bão Morakot năm 2009 khiến nó đình trệ 15 năm. Hôm nay tuyến đường dài 71,6 km này lại nối liền bình nguyên Chiayi, các ấp lâm nghiệp và rừng núi cao. Khi một đường sắt sinh ra để khai thác rừng trở thành tài sản văn hóa, điều chúng ta cần bảo tồn究竟是 đường ray, hay là toàn bộ lịch sử tương xử giữa con người và núi rừng?[^1] [^2] [^3]
+> **Tóm tắt trong 30 giây:** Đường sắt Lâm nghiệp Alishan không đơn thuần là một chuyến tàu du lịch chở khách đi ngắm bình minh. Được khởi công vào năm 1906 nhằm vận chuyển gỗ từ vùng núi cao xuống, tuyến đường này thông xe đến Nhị Vạn Bình (Erwanping) vào năm 1912, sau đó mới dần chuyển sang mục đích vận chuyển hành khách và du lịch. Cơn bão Morakot năm 2009 đã khiến tuyến đường phải tạm dừng hoạt động trong suốt 15 năm. Ngày nay, lộ trình dài 71,6 km này đã kết nối trở lại đồng bằng Chiayi, các khu định cư lâm nghiệp và những cánh rừng trên núi cao. Khi một tuyến đường sắt vốn sinh ra để khai thác rừng trở thành di sản văn hóa, điều chúng ta cần bảo tồn thực sự là những thanh ray, hay là cả một giai đoạn lịch sử về cách con người chung sống với núi rừng? [^1] [^2] [^3]
 
-![阿里山林業鐵路列車](https://upload.wikimedia.org/wikipedia/commons/9/9a/Alishan_Forest_Railway.jpg)
+![Tàu đường sắt Lâm nghiệp Alishan](https://upload.wikimedia.org/wikipedia/commons/9/9a/Alishan_Forest_Railway.jpg)
 
-_Ảnh: Tàu hỏa đường sắt lâm nghiệp An Mỹ. Tác giả Naplee12. CC BY-SA 3.0. Trang ảnh và thông tin cấp phép xem tại [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg)。[^9]_
+_Ảnh: Tàu đường sắt Lâm nghiệp Alishan. Tác giả Naplee12. CC BY-SA 3.0. Xem trang hình ảnh và thông tin cấp phép tại [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg). [^9]_
 
 ## Chuyến tàu trước hết xuyên qua không phải phong cảnh, mà là một đoạn chênh lệch cao độ
 

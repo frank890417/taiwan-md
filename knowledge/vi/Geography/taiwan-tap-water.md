@@ -1,15 +1,15 @@
 ---
-title: 'Đài Loan nước máy: Hành trình công trình công cộng hàng trăm năm và lo âu hạn hán'
-description: 'Năm 1885, trong thành phố Đài Bắc đã có người thổ hội, lọc và khử trùng nước; đến năm 2026, chúng ta vẫn coi nước chảy từ vòi nước như nhạc nền. Từ hệ thống cấp nước thời nhật chiếm, đến viên nước tài nguyên Đài Loan được thành lập năm 1974, cho tới hạn hán, rò rỉ và ô nhiễm nguồn nước nguyên liệu, bài viết này điều tra một sự kiện hàng ngày nhưng không phải điều hiện hữu: một giọt nước phải trải qua bao nhiêu dự án công trình mới xuất hiện khi bạn mở vòi nước.'
+title: 'Nước máy Đài Loan: Công trình thế kỷ đằng sau vòi nước và nỗi lo hạn hán'
+description: 'Vào đầu thời kỳ hậu chiến, tỷ lệ phổ cập nước máy trên toàn Đài Loan chỉ khoảng 10%, đến năm 2013 đã đạt mức 93,1%. Hệ thống cấp nước công cộng tại Đài Bắc đã bắt đầu từ việc đào giếng, lọc và khử trùng trong thành phố dưới thời Lưu Minh Truyền (Liu Ming-chuan) từ năm 1885 đến 1890, tiếp nối là dự án nguồn nước sông Tân Điếm năm 1907, và sau đó là việc hợp nhất 128 nhà máy nước toàn tỉnh để thành lập Công ty Nước máy Tỉnh Đài Loan vào năm 1974. Đằng sau mỗi vòi nước là hệ thống đường ống với tỷ lệ rò rỉ 13,10% vào năm 2022, những sự điều tiết ưu tiên khi hạn hán, cùng gần một phần tư các điểm lấy nước ở thượng nguồn chưa được thiết lập khu vực bảo vệ chất lượng và lưu lượng nước máy. Hành động vặn vòi nước chính là một bản khế ước công cộng được ký kết lại mỗi ngày.'
 date: 2026-08-17
 category: 'Geography'
 tags:
   [
-    'Nước máy',
-    'Tài nguyên nước',
-    'Công trình công cộng',
-    'Hạn hán',
-    'Nước uống',
+    'nước máy',
+    'tài nguyên nước',
+    'công trình công cộng',
+    'hạn hán',
+    'nước uống',
   ]
 subcategory: '水文與水資源'
 author: 'Taiwan.md Contributors'
@@ -20,13 +20,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/自來水.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:864c8353d91be2c4'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:e131a5138ee829f9'
 sourceBodyHash: 'sha256:300f2a84fb69ef78'
-translatedAt: '2026-11-05T17:12:24.584268+00:00'
+translatedAt: '2026-12-09T02:58:12.048877+00:00'
 ---
 
-> **30 giây tóm tắt:** Từ năm 1885 đến 1890, Đài Bắc đã thử nghiệm cấp nước công cộng bằng cách thổ hội, lọc và khử trùng. Năm 1907, dự án nguồn nước sông Tân Thập (Shin-tse) mang đưa hệ thống cấp nước hiện đại vào thành phố. Sau chiến tranh, tỷ lệ cấp nước trên toàn đảo tăng từ khoảng 10% lên 93,1% vào năm 2013, nhưng nước không trở nên "tự nhiên xuất hiện". Ngày nay, vòi nước vẫn kết nối với các trạm lấy nước, nhà máy lọc, hàng chục nghìn km ống dẫn, phân phối liên khu vực và mỗi lần hạn hán đều đòi hỏi sự lựa chọn.
+> **Tóm tắt trong 30 giây:** Từ năm 1885 đến 1890, Đài Bắc đã có những nỗ lực cung cấp nước công cộng thông qua việc đào giếng, lọc và khử trùng. Công trình nguồn nước sông Tân Điếm (Xindian) vào năm 1907 đã chính thức đưa nước máy hiện đại vào thành phố. Sau chiến tranh, tỷ lệ phủ sóng cấp nước trên toàn Đài Loan đã tăng từ khoảng 10% lên mức 93,1% vào năm 2013, nhưng nguồn nước không vì thế mà trở thành thứ "tự nhiên luôn có sẵn". Đằng sau mỗi vòi nước ngày nay là sự kết nối của các điểm thu nước, nhà máy xử lý nước, hàng vạn km đường ống, hệ thống điều tiết liên khu vực, cũng như những sự đánh đổi trong mỗi đợt hạn hán.
 
 ## Trước khi mở vòi nước
 

@@ -1,16 +1,16 @@
 ---
-title: 'Văn hoá sản xuất hương của Đài Loan và nguồn gốc nghề hương'
-description: 'Từ kỹ năng chiếc hương truyền thống hơn một trăm năm của cộng đồng Vân Tiêu tại Chiayi, đến ngành sản xuất hương trải rộng khắp Đài Loan — một nghề cổ xưa về lòng thánh kính, kỹ thuật thủ công và sự kiên trì'
+title: 'Văn hóa làm hương tại Đài Loan và quê hương của lõi hương (Xiangjiao)'
+description: '"Tại Vân Tiêu, bốn mùa đều nở hoa, đó là hoa lõi hương". Cộng đồng Vân Tiêu gần chùa Địa Tạng Am tại thành phố Gia Nghĩa từng là nơi sản xuất lõi hương lớn nhất miền Nam Đài Loan. Dưới áp lực của cơ giới hóa và hàng nhập khẩu giá rẻ, nghề làm hương thủ công đang tìm vị thế mới qua nguyên liệu tự nhiên và du lịch văn hóa.'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
-    'sản xuất hương',
-    'thủ công truyền thống',
-    'văn hoá tôn giáo',
-    'Chiayi',
-    'chiếc hương',
-    'dân gian tín ngưỡng',
+    'Làm hương',
+    'Thủ công truyền thống',
+    'Văn hóa tôn giáo',
+    'Gia Nghĩa',
+    'Lõi hương (Xiangjiao)',
+    'Tín ngưỡng dân gian',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
@@ -20,134 +20,134 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Culture/台灣製香文化與香腳原鄉.md'
-sourceCommitSha: 'f712b724'
-sourceContentHash: 'sha256:90f09bc6a0a80e4d'
+sourceCommitSha: 'c860b3c684'
+sourceContentHash: 'sha256:6251751356813e34'
 sourceBodyHash: 'sha256:396be33a77ed6ba1'
-translatedAt: 2026-07-31T08:30:00Z
+translatedAt: '2026-12-09T08:55:30+08:00'
 ---
 
-# Văn hoá sản xuất hương của Đài Loan và nguồn gốc nghề hương
+# Văn hóa làm hương tại Đài Loan và quê hương của lõi hương (Xiangjiao)
 
-## Cái nhìn 30 giây
+## Tổng quan trong 30 giây
 
-Trong văn hoá tôn giáo truyền thống của Đài Loan, hương là phương tiện nối kết con người với các vị thần, cũng là một nghề thủ công tay truyền kéo dài hàng trăm năm. Từ cộng đồng Vân Tiêu tại Chiayi với "nguồn gốc nghề hương" — kỹ năng làm chiếc hương hơn một trăm năm tuổi, cho tới các cửa hàng hương truyền thống tại Lộc H港như ngôi nhà thờ hương thành lập năm 1756 và khu vực văn hoá hương tại Tân Hương, ngành sản xuất hương của Đài Loan là minh chứng sống động của nền tảng đức tin dân gian sâu sắc của đảo.
+Trong văn hóa tôn giáo truyền thống của Đài Loan, hương là cầu nối giữa con người và thần linh, đồng thời cũng là một môn nghệ thuật thủ công đã tồn tại hàng trăm năm. Từ "quê hương của lõi hương" tại cộng đồng Vân Tiêu, Gia Nghĩa, đến những tiệm hương trăm tuổi thành lập từ năm 1756 tại Lộc Cảng, hay Khu văn hóa nghệ thuật hương tại Tân Cảng, ngành sản xuất hương của Đài Loan là minh chứng cho nền tảng tín ngưỡng dân gian sâu sắc của hòn đảo này.
 
-Ngành công nghiệp hương Đài Loan đang gặp áp lực kép từ cơ giới hoá và cạnh tranh hàng nhập khẩu giá rẻ, nhưng vẫn còn một nhóm thợ thủ công bền bỉ tuân theo phương pháp tay truyền cổ, coi chất lượng là một vấn đề lương tâm.
+Dưới áp lực kép từ sự cơ giới hóa và cạnh tranh của hàng nhập khẩu giá rẻ, ngành làm hương Đài Loan vẫn có một nhóm nghệ nhân kiên trì với phương pháp thủ công truyền thống, coi chất lượng là vấn đề lương tâm.
 
-Công nghệ cốt lõi của ngành này là: sản xuất chiếc hương, phối trộn bột hương, múc bột lên hương nhiều lần, phơi khô định hình, mỗi bước đều phải dựa vào cảm xúc tay, không thể hoàn toàn thay thế bằng máy móc.
+Kỹ thuật cốt lõi của ngành này bao gồm: chế tác lõi hương (xiangjiao), pha trộn bột hương, lăn bột lên lõi nhiều lần và phơi khô định hình; mỗi bước đều phải dựa vào cảm giác của đôi tay, không thể thay thế hoàn toàn bằng máy móc.
 
 ## Tại sao điều này lại quan trọng
 
-Văn hoá sản xuất hương thể hiện sự kết nối chặt chẽ giữa đức tin dân gian và cuộc sống hàng ngày của Đài Loan. Trong một xã hội hiện đại hoá cao độ, những thợ sản xuất hương bền bỉ theo truyền thống cổ đã bảo tồn kỹ thuật thủ công cổ xưa, đồng thời duy trì tinh thần văn hoá "hương đúng thì tâm bái mới đúng".
+Văn hóa làm hương thể hiện sự kết nối chặt chẽ giữa tín ngưỡng dân gian và đời sống thường nhật tại Đài Loan. Trong một xã hội hiện đại hóa cao độ, những nghệ nhân kiên trì với phương pháp truyền thống này không chỉ bảo tồn kỹ thuật thủ công cổ xưa mà còn gìn giữ tinh thần văn hóa: "Hương có chuẩn thì lòng bái thần mới chính".
 
-Hành trình phát triển của ngành sản xuất hương cho thấy cộng đồng địa phương Đài Loan như thế nào hình thành sự nhận dạng văn hoá độc đáo xung quanh kỹ thuật truyền thống. Lịch sử cộng đồng Vân Tiêu với "nhà nhà mở chiếc hương" phản ánh một khía cạnh phổ biến trước thời công nghiệp hoá — những phụ nữ Đài Loan tích cóp thu nhập từ công việc thủ công để nuôi gia đình.
+Quá trình phát triển của ngành làm hương cho thấy cách các cộng đồng địa phương tại Đài Loan hình thành bản sắc văn hóa độc đáo xoay quanh các kỹ nghệ truyền thống. Lịch sử "nhà nhà đều xẻ lõi hương" tại cộng đồng Vân Tiêu phản ánh diện mạo phổ biến của phụ nữ Đài Loan thời kỳ trước công nghiệp hóa, khi họ dùng nghề thủ công để phụ giúp kinh tế gia đình.
 
-Đối với việc hiểu biết đức tin tôn giáo Đài Loan, truyền thừa thủ công tay truyền và kinh tế địa phương, văn hoá sản xuất hương cung cấp một trường hợp quan sát cụ thể.
+Đối với việc tìm hiểu đời sống tôn giáo, sự kế thừa thủ công mỹ nghệ và ngành công nghiệp địa phương của Đài Loan, văn hóa làm hương cung cấp một trường hợp quan sát cụ thể.
 
-## Nguồn gốc nghề hương: Cộng đồng Vân Tiêu tại Chiayi
+## Quê hương lõi hương: Cộng đồng Vân Tiêu, Gia Nghĩa
 
-### Câu chuyện bông hương chiếc hương hơn một trăm năm
+### Câu chuyện về loài hoa lõi hương trăm năm
 
-Cộng đồng Vân Tiêu gần Đền Địa Tạng tại thành phố Chiayi, do mối liên hệ địa lý khác, đã phát triển ngành mở chiếc hương kéo dài hơn một trăm năm gắn chặt với ngôi miếu này nơi hương khí rộn ràng. Vào thời đó cuộc sống khó khăn, phụ nữ cộng đồng Vân Tiêu để đỡ lo lắng gia tài đã rèn luyện kỹ thuật mở chiếc hương thão luyện, hầu như nhà nào cũng lấy nghề mở chiếc hương làm sinh kế.
+Cộng đồng Vân Tiêu nằm gần chùa Địa Tạng Am (Dizang An) tại thành phố Gia Nghĩa, nhờ mối liên hệ địa lý đã gắn bó chặt chẽ với ngôi chùa có hỏa khí sầm uất này, từ đó phát triển nghề xẻ lõi hương trong hơn một thế kỷ. Trong thời đại cuộc sống còn nhiều khó khăn, phụ nữ ở cộng đồng Vân Tiêu để giúp đỡ gia đình, ai nấy đều luyện được kỹ năng xẻ lõi hương điêu luyện, hầu như nhà nào cũng lấy việc xẻ lõi hương làm nghề.
 
-Cộng đồng Vân Tiêu từng là vùng sản xuất chiếc hương lớn nhất miền Nam Đài Loan, được tôn vinh là "nguồn gốc nghề hương". Ở địa phương lưu truyền lời khen: "Nhà Vân Tiêu bốn mùa đều nở hoa, hoa nở là hương chiếc", mô tả sinh động cảnh mỗi nhà đều đang sản xuất chiếc hương. Những sợi tre tinh xảo được buộc thành hình nấm tròn xinh đẹp, như những đóa hoa nở rộ, trở thành phong cảnh địa phương độc đáo nhất của Vân Tiêu.
+Cộng đồng Vân Tiêu từng là nơi sản xuất lõi hương lớn nhất miền Nam Đài Loan, được mệnh danh là "quê hương của lõi hương". Địa phương có câu ca ngợi: "Tại Vân Tiêu, bốn mùa đều nở hoa, đó là hoa lõi hương", mô tả một cách hình tượng cảnh tượng nhộn nhịp khi nhà nhà đều làm lõi hương vào thời điểm đó. Những sợi tre tinh xảo được buộc thành hình nấm xinh đẹp như những bông hoa đang nở, trở thành phong cảnh đặc trưng nhất của cộng đồng Vân Tiêu.
 
-### Kỹ thuật của thợ thủ công và lòng kiên trì
+### Tay nghề và sự kiên trì của nghệ nhân
 
-**Thầy mở chiếc hương Khưu Tân Vân** tích lũy toàn bộ hành trình tiến hóa của ngành (theo sau là các ghi chép phỏng vấn của chính quyền thành phố Chiayi, tài liệu điều tra thực địa). Chị từ bé đã học theo mẹ mở chiếc hương, cứ tiếp tục cho tới khi kỹ thuật mở chiếc hương tay truyền bị máy móc thay thế. Dưới bàn tay khéo léo của chị, sử dụng dao tre cắt như vẫy tay bình thường, hiểu rõ bản chất gỗ tre. Chỉ chút lát, những mảnh tre mỏng đã biến thành sợi tre mềm như ngón tay, rất nhiều chiếc hương được buộc thành hình nấm tròn xinh đẹp của bông hương chiếc hương.
+Câu chuyện của nghệ nhân xẻ lõi hương Khâu Cẩm Vân (Qiu Jinyun) đã tóm gọn quá trình tiến hóa của toàn ngành (dưới đây là nội dung trích dẫn từ hồ sơ phỏng vấn của chính quyền thành phố Gia Nghĩa, tài liệu điều tra thực địa). Bà bắt đầu theo mẹ học xẻ lõi hương từ cấp tiểu học và làm việc cho đến khi nghề xẻ lõi hương thủ công bị thay thế bởi máy móc. Dưới đôi tay khéo léo của bà, việc dùng dao chẻ tre nhẹ nhàng như đang vẫy tay, bà am hiểu tường tận đặc tính của tre. Chỉ trong một hai phút, những lát tre mỏng có thể biến thành những sợi dây tre mềm mại, hàng loạt lõi hương được buộc thành hình nấm xinh đẹp.
 
-**Thầy sản xuất hương tay truyền Thái Tăng Thành** lại thể hiện một mặt khác của quy trình sản xuất hương. Trước cái vồng tròn cao gần 2 mét, anh nhúng chiếc hương đã chuẩn bị sẵn vào nước, sau đó thực hiện các động tác liên tục: múc, cuộn, giật, rung, xoa, để bột hương pha trộn từ dược liệu Trung Quốc cổ và gỗ đàn hương bám đều trên từng chiếc hương. Cùng quá trình này cần lặp lại 4 tới 6 lần, mới tạo nên những thanh hương tinh tế sạch sẽ với các quy cách khác nhau như thước 3, thước 6, thước 7, thước 8.
+Nghệ nhân làm hương thủ công Thái Tăng Thành (Cai Zengcheng) lại cho thấy một khía cạnh khác của quy trình sản xuất. Trước chiếc chậu tròn rộng gần 2 mét, ông ngâm lõi hương đã chuẩn bị sẵn vào nước, sau đó thực hiện các động tác liên tục: gạt, lăn, vẩy, lắc, xoa để bột hương (được pha trộn từ thảo dược và đàn hương) bám đều lên từng cây hương. Quy trình tương tự cần được lặp lại từ 4 đến 6 lần mới có thể tạo ra những cây hương tinh tế với các kích thước khác nhau như 1 thốn, 1.5 thốn, 1.7 thốn hay 1.8 thốn.
 
-Thầy Thái nhấn mạnh, xưa kia một thầy thợ một ngày phải làm 150 cân hương, sản xuất hương tay truyền là một nghề của lương tâm và lòng chân thành. Từng thanh hương phải có đầu nhọn xinh đẹp và phần đuôi thanh lịch, từ từ đỉnh tới đuôi phải đều đặn không được thô có mỏng, chiếc hương phải thẳng lối. Theo ghi chép điều tra thực địa, anh thường nói: "Mỗi thanh hương phải xinh đẹp, kỹ cháy được, không được cong vẹo hay gãy chiếc, hương đúng thì tâm bái mới đúng, hương cháy xinh thì người bái hương tâm trí tự nhiên bình an." (lời nói, trích từ ghi chép văn hoá sản xuất hương của chính quyền thành phố Chiayi)[^5]
+Thầy Thái nhấn mạnh rằng, trước đây một nghệ nhân có thể làm tới 150 cân hương mỗi ngày; làm hương thủ công là một nghề đòi hỏi lương tâm và sự tận tâm. Mỗi cây hương đều phải có đầu nhọn đẹp mắt và phần đuôi tinh tế, từ đỉnh đến cuối phải đều đặn không chỗ to chỗ nhỏ, lõi hương phải thẳng tắp. Theo ghi chép điều tra thực địa, ông thường nói: "Mỗi cây hương phải đẹp, dễ cháy, không được cong queo hay gãy lõi; hương có chuẩn thì lòng bái thần mới chính, hương cháy đẹp thì người bái thần tự nhiên sẽ thấy bình an." (Lời kể trực tiếp, trích từ hồ sơ văn hóa làm hương của thành phố Gia Nghĩa) [^5]
 
-## Sơ đồ ngành sản xuất hương toàn đảo
+## Bản đồ ngành làm hương toàn đảo
 
-### Lộc Hương: Truyền thừa của các cửa hàng hương hơn một trăm năm
+### Lộc Cảng: Sự kế thừa của những tiệm hương trăm tuổi
 
-Ngành sản xuất hương tại Lộc Hương, Chương Hóa cũng có lịch sử lâu đời, trong đó **Thi Kim Ngọc Mộc Hương Trai** thành lập năm 1756, đã truyền thừa qua tám thế hệ, vượt quá 260 năm. Ngành sản xuất hương tại Lộc Hương nổi tiếng với kỹ thuật thủ công tinh tế, đặc biệt là rất kỹ lưỡng trong lựa chọn hương liệu. Gỗ trầm lâu đời là báu vật được khai thác từ tầng đất sau biến động địa chất, trải qua hàng trăm thậm chí hàng nghìn năm, hấp thụ tinh hoa mặt trăng mặt trời, quý hơn gỗ đàn hương được thu hoạch chỉ sau 60 tới 100 năm, được coi là hương ngon tuyệt vời nhất.
+Ngành làm hương tại Lộc Cảng, Chương Hóa cũng có lịch sử lâu đời, trong đó **Thi Sâm Kim Ngọc Mộc Hương Trai** (Shi Jinyu Mu Xiang Zhai) được thành lập vào năm 1756, đã truyền qua tám thế hệ với hơn 260 năm lịch sử. Nghề làm hương ở Lộc Cảng nổi tiếng với kỹ nghệ thủ công tinh xảo, đặc biệt là sự cầu kỳ trong việc lựa chọn hương liệu. Gỗ trầm (Agarwood) là báu vật được khai thác từ lòng đất qua những biến động địa chất, trải qua hàng trăm thậm chí hàng nghìn năm hấp thụ tinh hoa nhật nguyệt; so với gỗ đàn hương thu hoạch sau 60 đến 100 năm, nó quý giá hơn nhiều và được coi là cực phẩm trong các loại hương.
 
-Ngành sản xuất hương tại Lộc Hương đối mặt với cạnh tranh từ những sản phẩm hương giá rẻ từ Trung Quốc đại lục, nhưng thông qua việc duy trì chất lượng và nguyên liệu thiên nhiên, đã thành công bảo vệ được thị trường khách hàng trung bình và cao cấp. Nhu cầu hiện đại về hương thơm đã mở rộng từ mục đích tôn giáo đơn thuần, sang những nhu cầu giảm stress cuộc sống và làm sạch môi trường, mở ra không gian thị trường mới cho ngành sản xuất hương truyền thống.
+Ngành làm hương Lộc Cảng phải đối mặt với sự cạnh tranh từ các sản phẩm hương giá rẻ từ Trung Quốc đại lục, nhưng thông qua việc kiên trì giữ vững chất lượng và nguyên liệu tự nhiên, họ đã thành công bảo vệ được phân khúc khách hàng trung và cao cấp. Nhu cầu về hương thơm của con người hiện đại đã mở rộng từ mục đích tôn giáo thuần túy sang giảm căng thẳng trong cuộc sống và thanh lọc môi trường, tạo ra không gian thị trường mới cho nghề làm hương truyền thống.
 
-### Tân Hương: Mô hình mới của du lịch văn hoá
+### Tân Cảng: Mô hình mới của du lịch văn hóa
 
-Tân Hương, Chiayi vào khoảng năm 2002 đã thành lập khu vực văn hoá hương đầu tiên của Đài Loan với "hương" làm chủ đề — **Khu vực Văn hoá Hương Tân Hương**, nâng cao ngành sản xuất hương truyền thống lên cấp độ nghệ thuật văn hoá. Khu vực này không chỉ bảo tồn kỹ thuật sản xuất hương, mà còn thông qua các triển lãm và hoạt động trải nghiệm, cho phép du khách hiểu sâu sắc tầm quan trọng của hương trong văn hoá Đài Loan.
+Vào khoảng năm 2002, Tân Cảng, Gia Nghĩa đã xây dựng khu văn hóa đầu tiên tại Đài Loan lấy chủ đề về "Hương" — **Khu văn hóa nghệ thuật hương Tân Cảng**, nâng tầm ngành sản xuất hương truyền thống lên mức độ văn hóa nghệ thuật. Khu này không chỉ bảo tồn kỹ nghệ làm hương mà còn thông qua các hoạt động triển lãm và trải nghiệm để du khách hiểu sâu hơn về vị thế quan trọng của hương trong văn hóa Đài Loan.
 
-Mô hình Tân Hương thể hiện khả năng chuyển hướng của ngành truyền thống: từ ngành sản xuất tinh khiết sang du lịch văn hoá, trong khi duy trì tinh thần thủ công, cũng đưa ngành vào một sự sống mới.
+Mô hình Tân Cảng cho thấy khả năng chuyển đổi của các ngành truyền thống: từ sản xuất thuần túy chuyển sang du lịch văn hóa, vừa giữ được tinh thần nghề nghiệp, vừa bơm thêm sức sống mới cho ngành công nghiệp.
 
-### Những trung tâm sản xuất hương quan trọng khác
+### Các trung tâm làm hương khác
 
-Tài Nam, Chương Hóa Mỹ, Nghi Lan Đầu Thành và những nơi khác cũng có những nhà sản xuất hương quan trọng, tạo thành một mạng lưới ngành sản xuất hương rải rác khắp đảo. Những nhà sản xuất hương này mỗi cái phát triển những đặc điểm và chuyên môn khác nhau, một số chuyên về hương tôn giáo, một số phát triển thị trường hương thơm cuộc sống, cùng nhau duy trì đa dạng văn hoá sản xuất hương Đài Loan.
+Đài Nam, Hòa Mỹ (Chương Hóa), Đậu Thành (Yilan) cũng có những nhà sản xuất hương quan trọng, tạo thành một mạng lưới ngành hương trải khắp hòn đảo. Mỗi đơn vị này đều phát triển những đặc trưng và chuyên môn riêng, có nơi chuyên về hương dùng trong tôn giáo, có nơi khai thác thị trường hương thơm sinh hoạt, cùng nhau duy trì sự đa dạng của văn hóa làm hương Đài Loan.
 
-## Tinh hoa của kỹ thuật sản xuất hương
+## Tinh hoa của kỹ nghệ làm hương
 
-Sản xuất hương tay truyền là một kỹ thuật phức hợp kết hợp lý thuyết vật liệu, kỹ thuật thủ công và phán đoán cảm giác. Chất lượng hương phụ thuộc vào ba khâu: lựa chọn nguyên liệu, thực hiện quy trình, và phán đoán chất lượng cuối cùng. Mỗi khâu đều cần các thầy thợ tích lũy kinh nghiệm nhiều năm.
+Làm hương thủ công là một kỹ nghệ phức hợp kết hợp giữa khoa học vật liệu, kỹ thuật chế tác và khả năng cảm nhận giác quan. Chất lượng của hương phụ thuộc vào ba khâu: lựa chọn nguyên liệu, thực hiện quy trình và đánh giá chất lượng cuối cùng. Mỗi khâu đều đòi hỏi người nghệ nhân phải tích lũy kinh nghiệm nhiều năm.
 
 ### Lựa chọn và xử lý nguyên liệu
 
-Sản xuất hương truyền thống chủ yếu dùng nguyên liệu thiên nhiên, bao gồm gỗ đàn hương, gỗ trầm hương, gỗ não hương và nhiều loại gỗ hương khác, phối kết với dược liệu Trung Quốc cổ như đinh hương, quế, cam tùng v.v. Chiếc hương chủ yếu sử dụng tre, cần lựa chọn những thân tre có kết cấu chặt chẽ, độ đàn hồi tốt, trải qua các bước xẻ rách, phơi khô v.v. xử lý.
+Làm hương truyền thống chủ yếu dùng nguyên liệu tự nhiên, bao gồm các loại gỗ thơm như đàn hương, trầm hương, long não... kết hợp với các vị thuốc Đông y như đinh hương, quế, cam tùng... Lõi hương chủ yếu sử dụng tre, cần chọn loại tre có thớ chặt và độ đàn hồi tốt, trải qua các bước chẻ và phơi nắng.
 
-### Quy trình sản xuất hương hoàn toàn
+### Quy trình làm hương hoàn chỉnh
 
-1. **Sản xuất chiếc hương**: xẻ tre thành từng sợi mỏng, buộc thành từng bó
-2. **Phối trộn bột hương**: theo công thức truyền thống phối trộn những loại hương liệu khác nhau
-3. **Dán bột hương**: nhúng chiếc hương vào nước rồi cuộn lên bột hương
-4. **Múc bột lên lặp lại**: lặp lại 4 tới 6 lần, đảm bảo bột hương bám đều đặn
-5. **Phơi khô định hình**: xử lý phơi khô tự nhiên hoặc sấy nướng
-6. **Kiểm tra chất lượng đóng gói**: chọn những sản phẩm hương chất lượng tốt để đóng gói
+1. **Chế tác lõi hương**: Chẻ tre thành sợi nhỏ, buộc thành bó.
+2. **Pha trộn bột hương**: Pha chế các loại hương liệu theo công thức truyền thống.
+3. **Nhúng bột lên lõi**: Ngâm lõi hương vào nước rồi lăn qua bột hương.
+4. **Lặp lại việc nhúng bột**: Thực hiện lặp lại 4 đến 6 lần để đảm bảo bột hương bám đều.
+5. **Phơi khô định hình**: Phơi khô tự nhiên hoặc xử lý sấy khô.
+6. **Kiểm tra và đóng gói**: Sàng lọc các sản phẩm chất lượng cao để đóng gói.
 
-### Tiêu chuẩn phán đoán chất lượng
+### Tiêu chuẩn đánh giá chất lượng
 
-Đặc điểm của hương tay truyền chất lượng cao bao gồm: chiếc hương thẳng lối không cong vẹo, bột hương phân bố đều đặn, tro hương khi cháy không dễ rơi, mùi hương thuần khiết không chua xót. Các thầy thợ truyền thống nhấn mạnh, hương thật sự tốt phải "hương đúng tâm đúng", khi cháy có thể mang lại cho người cảm giác tĩnh tâm bình an.
+Đặc điểm của hương thủ công chất lượng cao bao gồm: lõi hương thẳng không cong, bột hương phân bổ đều, tro hương không dễ rơi khi cháy, mùi hương thuần khiết không nồng gắt. Các nghệ nhân truyền thống nhấn mạnh rằng, hương thực sự tốt phải là "hương chuẩn tâm chuẩn", khi cháy có thể mang lại cảm giác bình yên và an lạc cho con người.
 
-## Thách thức và chuyển hướng mà ngành phải đối mặt
+## Thách thức và chuyển đổi của ngành
 
-### Cơ giới hoá và cạnh tranh nhập khẩu
+### Cơ giới hóa và cạnh tranh nhập khẩu
 
-Sau những năm 1990, theo sự phát triển của kỹ thuật sản xuất hương máy móc và sự nhập vào thị trường của những sản phẩm hương giá rẻ từ Trung Quốc đại lục, sản xuất hương tay truyền của Đài Loan đối mặt với thách thức khắc nghiệt. Nhiều thầy thợ lớn tuổi, thế hệ trẻ ít sẵn sàng đầu tư vào ngành khó khăn này, kỹ thuật truyền thừa xuất hiện nguy cơ ngắt quãng.
+Từ sau thập niên 1990, cùng với sự phát triển của kỹ thuật làm hương bằng máy móc và sự xâm nhập của các sản phẩm hương giá rẻ từ Trung Quốc đại lục vào thị trường, nghề làm hương thủ công truyền thống của Đài Loan đã đối mặt với những thách thức nghiêm trọng. Nhiều nghệ nhân lão thành đã cao tuổi, thế hệ trẻ ít mặn mà với ngành nghề vất vả này, dẫn đến nguy cơ đứt gãy trong việc kế thừa kỹ nghệ.
 
-### Chuyển hướng và sáng tạo
+### Chuyển đổi và đổi mới
 
-Trước thách thức, những nhà sản xuất hương Đài Loan chủ động tìm kiếm con đường chuyển hướng:
+Đối mặt với thách thức, các nhà sản xuất hương Đài Loan đang tích cực tìm kiếm con đường chuyển đổi:
 
-1. **Phân hóa chất lượng**: duy trì sử dụng nguyên liệu thiên nhiên, chiến thắng bằng chất lượng
-2. **Mở rộng thị trường**: từ thị trường tôn giáo mở rộng sang thị trường hương thơm cuộc sống
-3. **Du lịch văn hoá**: kết hợp trải nghiệm du lịch, quảng bá văn hoá hương
-4. **Kinh doanh thương hiệu**: thiết lập hình ảnh thương hiệu, nâng cao giá trị gia tăng sản phẩm
+1. **Khác biệt hóa chất lượng**: Kiên trì sử dụng nguyên liệu tự nhiên để thắng bằng chất lượng.
+2. **Mở rộng thị trường**: Từ thị trường tôn giáo mở rộng sang thị trường hương thơm sinh hoạt.
+3. **Du lịch văn hóa**: Kết hợp trải nghiệm du lịch để quảng bá văn hóa hương.
+4. **Quản trị thương hiệu**: Xây dựng hình ảnh thương hiệu, nâng cao giá trị gia tăng cho sản phẩm.
 
-### Nỗ lực truyền thừa kỹ thuật
+### Nỗ lực kế thừa kỹ nghệ
 
-Để không để kỹ thuật hương tiêu tán, từ những năm 2010 trở lại đây xuất hiện nhiều người thế hệ thứ hai từ bỏ những cơ hội sự nghiệp khác, chọn ở lại quê hương tiếp tục kinh doanh sản xuất hương. Họ trong khi duy trì kỹ thuật truyền thống, cũng cố gắng ngoại nhập những khái niệm quản lý hiện đại, để ngành sản xuất hương cổ xưa tìm được chỗ đứng mới trên thị trường.
+Để không làm mai một văn hóa hương, từ sau thập niên 2010 đã xuất hiện nhiều trường hợp thế hệ thứ hai từ bỏ các cơ hội nghề nghiệp khác để chọn ở lại quê hương tiếp nối sự nghiệp làm hương. Họ vừa giữ gìn kỹ nghệ truyền thống, vừa thử nghiệm lồng ghép các triết lý kinh doanh hiện đại, giúp ngành làm hương cổ xưa tìm thấy chỗ đứng mới trên thị trường.
 
-## Nội hàm tinh thần của văn hoá hương
+## Nội hàm tinh thần của văn hóa hương
 
-### Kết nối giữa tôn giáo và cuộc sống
+### Sự kết nối giữa tôn giáo và đời sống
 
-Trong đức tin tôn giáo của Đài Loan, hương là phương tiện nối kết con người với các vị thần. Lễ tắm hương bái không chỉ là một nghi lễ tôn giáo, mà còn thể hiện sự kính trọng của con người đối với các vị thần, sự tưởng niệm các tổ tiên, cũng như những lời cầu cho cuộc sống tốt đẹp. Những thầy thợ sản xuất hương hiểu rõ trách nhiệm này, vì vậy khi sản xuất từng thanh hương đều mang theo tâm thái thánh kính.
+Trong đời sống tôn giáo tại Đài Loan, hương là phương tiện kết nối con người với thần linh. Thắp hương bái tế không chỉ là một nghi thức tôn giáo, mà còn thể hiện sự kính ngưỡng đối với thần linh, lòng tưởng nhớ tổ tiên và những nguyện ước về một cuộc sống tốt đẹp. Các nghệ nhân làm hương hiểu rõ trách nhiệm này, vì vậy họ luôn giữ tâm thế thành kính khi chế tác mỗi cây hương.
 
-### Thể hiện tinh thần thợ thủ công
+### Sự thể hiện tinh thần nghệ nhân
 
-Văn hoá sản xuất hương Đài Loan thể hiện tinh thần thợ thủ công sâu sắc: sự chịu khó trong chất lượng, sự bền bỉ với truyền thống, sự tinh tiến trong kỹ thuật. Những thầy thợ sản xuất hương này thường làm suốt hàng chục năm, trong quy trình lặp lại mài dũa kỹ năng, trong dòng chảy năm tháng sâu hoá hiểu biết về hương. Họ trong khi sản xuất hàng hóa, truyền thừa của là một lối sống và giá trị văn hoá.
+Văn hóa làm hương Đài Loan thể hiện tinh thần nghệ nhân sâu sắc: sự chấp niệm với chất lượng, sự kiên trì với truyền thống và sự trau dồi kỹ nghệ. Những nghệ nhân này thường gắn bó với nghề hàng chục năm, mài giũa kỹ năng qua những công đoạn lặp đi lặp lại, làm sâu sắc thêm sự hiểu biết về hương qua sự tích lũy của thời gian. Khi họ chế tác sản phẩm, cái họ truyền lại chính là một lối sống và các giá trị văn hóa.
 
-### Mở rộng ý nghĩa trong hiện đại
+### Sự mở rộng ý nghĩa hiện đại
 
-Trong cuộc sống hiện đại, ý nghĩa của hương đã vượt quá mục đích tôn giáo thuần tuý. Thắp một thanh hương tốt, có thể là khoảnh khắc yên tĩnh trong cuộc sống bận rộn, có thể là tạo dựng bầu không khí trong không gian gia đình, cũng có thể là kết nối cảm xúc với văn hoá truyền thống. Sự chuyển hoá từ chức năng thực dụng sang an ủi tinh thần này, thể hiện khả năng thích nghi và sức sống của thủ công cổ xưa trong xã hội hiện đại.
+Trong cuộc sống hiện đại, ý nghĩa của hương đã vượt xa mục đích tôn giáo thuần túy. Thắp một nén hương tốt có thể là khoảnh khắc tĩnh lặng giữa cuộc sống bận rộn, có thể là cách tạo không khí cho không gian sống, cũng có thể là sự kết nối cảm xúc với văn hóa truyền thống. Sự chuyển hóa từ chức năng thực dụng sang an ủi tinh thần này cho thấy khả năng thích nghi và sức sống của thủ công mỹ nghệ trong xã hội hiện đại.
 
-## Tuy niệm mở rộng
+## Suy ngẫm mở rộng
 
-Bảo tồn và phát triển văn hoá sản xuất hương Đài Loan, phản ánh một vấn đề lớn hơn: trong quá trình hiện đại hoá nhanh chóng, chúng ta xử lý như thế nào với mối quan hệ với văn hoá truyền thống? Trường hợp ngành sản xuất hương nói với chúng ta, sự sinh tồn của thủ công cổ không thể chỉ dựa vào tình cảm và bảo vệ, mà còn cần tìm vị trí và giá trị mới trong sự thay đổi thời đại.
+Việc bảo tồn và phát triển văn hóa làm hương Đài Loan phản ánh một vấn đề lớn hơn: Trong quá trình hiện đại hóa nhanh chóng, chúng ta xử lý mối quan hệ với văn hóa truyền thống như thế nào? Trường hợp của ngành làm hương cho chúng ta thấy rằng, sự tồn tại của thủ công mỹ nghệ không thể chỉ dựa vào cảm xúc hay sự bảo hộ, mà cần phải tìm thấy vị thế và giá trị mới trong sự biến đổi của thời đại.
 
-Bông hương chiếc hương của cộng đồng Vân Tiêu, khu vực văn hoá của Tân Hương, những cửa hàng hương hơn một trăm năm của Lộc Hương, những nỗ lực quản lý thương hiệu hoá hiện đại, văn hoá sản xuất hương Đài Loan đang trải qua một quá trình chuyển hướng sâu sắc. Quá trình chuyển hướng này vừa là thách thức, vừa là cơ hội — làm thế nào duy trì tinh thần thủ công trong khi ôm lấy sáng tạo, làm thế nào bảo tồn đặc sắc văn hoá trong làn sóng toàn cầu hoá, làm thế nào để kỹ thuật truyền thống tái nở rực rỡ trong xã hội hiện đại, đều là những chủ đề đáng được tiếp tục quan tâm.
+Từ những bông hoa lõi hương ở Vân Tiêu, khu văn hóa ở Tân Cảng, những tiệm hương trăm tuổi ở Lộc Cảng đến những nỗ lực kinh doanh thương hiệu hiện đại, văn hóa làm hương Đài Loan đang trải qua một cuộc chuyển mình sâu sắc. Quá trình này vừa là thách thức, vừa là cơ hội — làm thế nào để ôm lấy sự đổi mới mà vẫn giữ được tinh thần nghề nghiệp, làm thế nào để duy trì đặc sắc văn hóa trong làn sóng toàn cầu hóa, và làm thế nào để kỹ nghệ truyền thống nở hoa trở lại trong xã hội hiện đại, đều là những chủ đề đáng để tiếp tục quan tâm.
 
-Đối với những người muốn hiểu sâu sắc văn hoá Đài Loan, văn hoá sản xuất hương cung cấp một điểm khởi đầu tuyệt vời: nó vừa là vật mang văn hoá tôn giáo, vừa là kết tinh của nghệ thuật thủ công; vừa có độ sâu lịch sử, vừa có chuyển hoá hiện đại. Phía sau từng ngọn khói hương cuộn tản lên, đều chứa đựng trí tuệ của thợ thủ công, sức mạnh của đức tin, cũng như ý nghĩa sâu sắc của truyền thừa văn hoá.
+Đối với những ai muốn hiểu sâu về văn hóa Đài Loan, văn hóa làm hương cung cấp một điểm tiếp cận tuyệt vời: nó vừa là vật mang của văn hóa tôn giáo, vừa là kết tinh của nghệ thuật thủ công; vừa có chiều dày lịch sử, vừa có sự chuyển hóa hiện đại. Đằng sau mỗi làn khói hương nghi ngút bay lên đều ẩn chứa trí tuệ của người nghệ nhân, sức mạnh của tín ngưỡng và ý nghĩa sâu sắc của sự kế thừa văn hóa.
 
 ## Tài liệu tham khảo
 
-[^1]: Chính quyền thành phố Chiayi, 〈Kỹ thuật mở chiếc hương, sản xuất hương truyền thống〉, https://www.chiayi.gov.tw/News_Content.aspx?n=512&s=216163
+[^1]: Chính quyền thành phố Gia Nghĩa, 〈Kỹ thuật xẻ lõi hương và làm hương truyền thống〉, https://www.chiayi.gov.tw/News_Content.aspx?n=512&s=216163
 
-[^2]: Công ty Cổ phần Thi Kim Ngọc Mộc Hương Trai, 〈Hương thứ nhất Lộc Hương〉, https://www.scy1756.com.tw/
+[^2]: Công ty TNHH Thi Sâm Kim Ngọc Mộc Hương Trai, 〈Hương số một Lộc Cảng〉, https://www.scy1756.com.tw/
 
-[^3]: Đại học Tân Thế Giới, 〈Sản xuất hương tay truyền suy tàn, thế hệ thứ hai sản xuất hương và những thầy thợ đầu bạc bền bỉ bảo vệ〉, ngày 24 tháng 5 năm 2021, https://shuj.shu.edu.tw/blog/2021/05/24/%E5%82%B3%E7%B5%B1%E6%89%8B%E5%B7%A5%E8%A3%BD%E9%A6%99%E5%BC%8F%E5%BE%AE-%E9%A6%99%E4%BA%8C%E4%BB%A3%E8%88%87%E8%80%81%E5%B8%AB%E5%82%85%E6%BD%9B%E5%BF%83%E6%8D%8D%E8%A1%9B/
+[^3]: Thế giới nhỏ Đại học Thế Tân (Shih Hsin), 〈Sự suy yếu của nghề làm hương thủ công truyền thống: Thế hệ thứ hai và các nghệ nhân lão thành cùng tâm huyết bảo vệ〉, ngày 24 tháng 5 năm 2021, https://shuj.shu.edu.tw/blog/2021/05/24/%E5%82%B3%E7%B5%B1%E6%89%8B%E5%B7%A5%E8%A3%BD%E9%A6%99%E5%BC%8F%E5%BE%AE-%E9%A6%99%E4%BA%8C%E4%BB%A3%E8%88%87%E8%80%81%E5%B8%AB%E5%82%85%E6%BD%9B%E5%BF%83%E6%8D%8D%E8%A1%9B/
 
-[^4]: PeoPo Tin tức Công dân, 〈Ngành hoàng hôn Sản xuất hương tay truyền〉, https://www.peopo.org/news/276081
+[^4]: PeoPo Citizen News, 〈Ngành công nghiệp hoàng hôn: Làm hương thủ công〉, https://www.peopo.org/news/276081
 
-[^5]: Ghi chép điều tra thực địa Văn hoá sản xuất hương của Phòng Văn hoá chính quyền thành phố Chiayi; cũng có thể tham khảo Tạp chí Quang Hoa Đài Loan, 〈Văn hoá chiếc hương của cộng đồng Vân Tiêu, Chiayi〉, https://www.taiwan-panorama.com/
+[^5]: Hồ sơ thực địa văn hóa làm hương của Cục Văn hóa thành phố Gia Nghĩa; cũng có thể tham khảo Tạp chí Quang Hoa Đài Loan, 〈Văn hóa lõi hương tại cộng đồng Vân Tiêu, Gia Nghĩa〉, https://www.taiwan-panorama.com/
