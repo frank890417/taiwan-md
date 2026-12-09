@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-09T18:26:44+08:00",
-    "zhCommitHead": "fa8ec6292d",
+    "lastUpdated": "2026-12-09T19:13:23+08:00",
+    "zhCommitHead": "e65f038dd5",
     "totalZh": 1214,
     "activeLanguages": [
       "en",
@@ -44,9 +44,9 @@
       },
       "es": {
         "total_zh": 1214,
-        "fresh": 1199,
+        "fresh": 1200,
         "stale": 9,
-        "metadata_stale": 5,
+        "metadata_stale": 4,
         "missing": 1,
         "orphan": 0
       },
@@ -17568,20 +17568,18 @@
         "es": {
           "path": "es/Economy/taiwan-companies-chunghwa-telecom.md",
           "translatedFrom": "Economy/台灣企業：中華電信.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "3b1a0da451",
           "sourceContentHash": "sha256:dd196b4a3bebe6fe",
           "sourceBodyHash": "sha256:85923df8ecf92741",
-          "translatedAt": "2026-10-15T21:34:20.370312+00:00",
+          "translatedAt": "2026-12-09T10:27:50.575222+00:00",
           "translationLastCommit": "c535adc1",
           "translationLastModified": "2026-11-19T01:16:32+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 18035,
+          "bytes": 18151,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Economy/taiwan-companies-chunghwa-telecom.md",
@@ -110217,8 +110215,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-09T15:57:06+08:00",
-          "translationLastCommit": "d75e05e9",
-          "translationLastModified": "2026-12-09T14:54:50+08:00",
+          "translationLastCommit": "e65f038d",
+          "translationLastModified": "2026-12-09T18:26:44+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 20185,
@@ -178051,8 +178049,8 @@
           "sourceContentHash": "sha256:3edb606fbd21fa43",
           "sourceBodyHash": "sha256:dbc0cc59c1ad4b71",
           "translatedAt": "2026-12-09T15:57:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e65f038d",
+          "translationLastModified": "2026-12-09T18:26:44+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 19760,
