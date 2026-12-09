@@ -1,9 +1,10 @@
 ---
 title: 'Kehidupan Malam dan Budaya KTV'
-description: 'KTV tipe bilik berkembang pesat pada 1990-an dengan merek seperti Cashbox dan Holiday; meski menjadi hiburan utama, tragedi kebakaran tahun 1992 dan 2020 menuntut reformasi keselamatan.'
+description: 'Saat pintu ruang privat dibuka dan mikrofon dipegang, perbedaan profesi dan usia seolah menghilang sementara. KTV tipe ruang privat mulai berkembang pesat pada tahun 1990-an, menjadi salah satu dari tiga pilar utama kehidupan malam Taiwan bersama dengan kedai makan larut malam dan pasar malam. Cashbox dan Holiday telah bersaing selama puluhan tahun, hingga Komisi Perdagangan Adil melarang penggabungan keduanya untuk keempat kalinya pada tahun 2019. Ruang privat ini juga pernah menelan harga yang sangat mahal: kebakaran KTV Myth World pada tahun 1992 yang merenggut 16 nyawa, serta kebakaran Cashbox cabang Linsen pada tahun 2020 yang menyebabkan 6 orang tewas karena sistem peringatan dini dimatikan saat itu. Di balik citra "Pulau Tanpa Malam", terdapat tenaga kerja layanan malam yang sangat besar.'
 date: 2026-03-17
 category: 'Lifestyle'
-tags: ['Gaya Hidup', 'Kehidupan Malam', 'KTV', 'Kedai Larut Malam', 'Taiwan']
+tags:
+  ['Gaya Hidup', 'Kehidupan Malam', 'KTV', 'Kedai Makan Larut Malam', 'Taiwan']
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/夜生活與KTV文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:b34cbc0681b4b3a1'
 sourceBodyHash: 'sha256:4439d8751309731f'
-translatedAt: '2026-10-15T20:18:00+08:00'
+translatedAt: '2026-12-09T02:24:39.339699+00:00'
 ---
 
 # Kehidupan Malam dan Budaya KTV

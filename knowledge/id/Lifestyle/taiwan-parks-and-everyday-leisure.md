@@ -1,15 +1,15 @@
 ---
 title: 'Taman di Taiwan dan Rekreasi Sehari-hari'
-description: 'Di Taman Hutan Daan pada dini hari, lansia berlatih Tai Chi dan Waidan Gong mengikuti musik tradisional; di siang hari orang tua membawa anak bermain; di sore hari pekerja berjalan santai setelah pulang kantor; dan larut malam menjadi milik para pemilik anjing serta jiwa yang mencari ketenangan. Taman yang sama bergantian digunakan di waktu yang berbeda, membentuk ruang sosial lintas generasi sekaligus mencerminkan ritme dan kehangatan kehidupan urban di Taipei.'
+description: 'Pukul setengah enam pagi, lampu jalan di Taman Hutan Daan, Taipei masih menyala, musik tradisional mengalun dari pengeras suara, dan dua puluh lebih lansia telah melakukan tai chi di tepi kolam. Pagi hari milik para lansia, siang hari milik orang tua yang membawa anak-anak, sore hari milik pekerja yang baru pulang kantor, dan larut malam milik mereka yang mengajak anjing berjalan-jalan; taman yang sama bergantian menjadi ruang tamu komunitas bagi berbagai kelompok masyarakat. Pada akhir tahun 2015, para orang tua menginisiasi gerakan "Taman Berkarakter" untuk mengganti peralatan bermain standar yang seragam dengan taman bermain inklusif; negosiasi mengenai bagaimana fasilitas harus didistribusikan juga menjadikan taman sebagai miniatur demokrasi akar rumput.'
 date: 2026-03-18
 category: 'Lifestyle'
 tags:
   [
-    'Taman',
-    'Rekreasi',
-    'Budaya Sosial',
-    'Lintas Generasi',
-    'Kehidupan Sehari-hari',
+    'taman',
+    'rekreasi',
+    'budaya sosial',
+    'lintas generasi',
+    'kehidupan sehari-hari',
   ]
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣公園與日常休閒.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:5711dca50c2efd19'
 sourceBodyHash: 'sha256:62cca1f3ce3fb047'
-translatedAt: '2026-10-15T12:42:56+08:00'
+translatedAt: '2026-12-09T02:45:21.403449+00:00'
 ---
 
 # Taman di Taiwan dan Rekreasi Sehari-hari

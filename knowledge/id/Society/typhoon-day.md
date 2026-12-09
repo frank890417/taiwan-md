@@ -1,17 +1,17 @@
 ---
-title: 'Cuti Badai: Milik Siapa, Kerja Siapa'
-description: 'Kecelamatan seorang guru di Changhua pada 2001 melahirkan sistem cuti badai Taiwan. Lebih dari dua puluh tahun kemudian, 81% pekerja masih bekerja di tengah badai, 37.7% tidak mendapatkan gaji sama sekali. Setiap musim panas, pengumuman libur menyayat masyarakat Taiwan sepanjang garis kelas — pekerja kantor di rumah menggulung ponsel, sementara pekerja ritel, pertanian, dan perikanan tetap keluar di tengah badai yang sama.'
+title: 'Libur Topan: Libur Siapa, Kerja Siapa'
+description: 'Pada akhir Juli 2001, saat Topan Tao-chi menerjang, seorang guru di Sekolah Dasar Qingshan, Kabupaten Changhua, bernama Xu Bi-lan, gugur dalam tugas setelah terjatuh ke selokan demi melindungi murid-muridnya. Peristiwa ini mendorong pemerintah untuk menetapkan sistem libur topan yang lebih jelas. Keputusan untuk meliburkan kerja ditentukan oleh masing-masing wali kota atau bupati; sebuah penelitian menemukan bahwa setiap satu hari tambahan libur dapat meningkatkan rata-rata persentase suara pemilihan kembali sebesar 2%. Namun, survei yes123 terhadap 1.330 pekerja menunjukkan bahwa 81% tetap bekerja seperti biasa saat hari topan; dalam survei dari bank tenaga kerja 1111, sebanyak 37,7% dari mereka yang masuk kerja tidak menerima gaji sama sekali. Hampir 800.000 pekerja migran asing terkadang bahkan tidak menerima pemberitahuan sama sekali. Libur ini tidak pernah menjadi libur bagi semua orang.'
 date: 2026-05-09
 category: 'Society'
 tags:
   [
-    'Cuti Badai',
-    'Hak Pekerja',
-    'Penanggulangan Bencana',
+    'Libur Topan',
+    'Hak Tenaga Kerja',
+    'Mitigasi Bencana',
     'Iklim Taiwan',
     'Isu Sosial',
-    'Pekerja Migran',
-    'Badai',
+    'Pekerja Migran Asing',
+    'Topan',
   ]
 subcategory: '社會制度'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/颱風假.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:a1f455d597d80f3d'
 sourceBodyHash: 'sha256:8d3f66b5c4593a14'
-translatedAt: '2026-10-10T11:05:03+08:00'
+translatedAt: '2026-12-09T02:49:49.199792+00:00'
 ---
 
 # Cuti Badai: Milik Siapa, Kerja Siapa

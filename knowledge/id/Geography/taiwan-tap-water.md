@@ -1,16 +1,10 @@
 ---
-title: 'Air Ledeng Taiwan: Rekayasa Seratus Tahun dan Kecemasan Kekeringan di Balik Keran Air'
-description: 'Pada tahun 1885 di kota Taipei, ada orang yang menggali sumur, menyaring, dan mendisinfeksi; pada tahun 2026 kita masih memperlakukan keran air sebagai suara latar belaka. Dari saluran air masa penjajahan Jepang, Taiwan Water Corporation yang didirikan pada 1974, hingga kekeringan, kebocoran, dan pencemaran air baku, artikel ini menanyakan satu hal yang sehari-hari namun tak sehari-hari: sebutir air harus melewati berapa banyak proyek infrastruktur publik, baru bisa keluar tepat waktu saat Anda membuka keran.'
+title: 'Air Keran Taiwan: Proyek Berabad-abad di Balik Keran Air dan Kecemasan Kekeringan'
+description: 'Pada awal pasca-perang, tingkat penetrasi cakupan air keran di seluruh Taiwan hanya sekitar 10%, namun meningkat hingga 93,1% pada tahun 2013. Pasokan air publik di Taipei dimulai dari era Liu Mingchuan (1885–1890) dengan penggalian sumur, filtrasi, dan disinfeksi di dalam kota, diikuti oleh proyek sumber air Sungai Xindian pada tahun 1907, hingga penggabungan 128 pabrik air di seluruh provinsi untuk mendirikan Perusahaan Air Taiwan pada tahun 1974. Di balik keran air terdapat jaringan pipa dengan tingkat kebocoran 13,10% pada tahun 2022, dilema alokasi saat kekeringan, serta hampir seperempat titik pengambilan air di hulu yang tidak memiliki zona perlindungan kualitas dan kuantitas air minum. Tindakan memutar keran air adalah sebuah kontrak publik yang diperbarui setiap hari.'
 date: 2026-08-17
 category: 'Geography'
 tags:
-  [
-    'air ledeng',
-    'sumber daya air',
-    'infrastruktur publik',
-    'kekeringan',
-    'air minum',
-  ]
+  ['air keran', 'sumber daya air', 'proyek publik', 'kekeringan', 'air minum']
 subcategory: '水文與水資源'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -20,13 +14,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/自來水.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:864c8353d91be2c4'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:e131a5138ee829f9'
 sourceBodyHash: 'sha256:300f2a84fb69ef78'
-translatedAt: '2026-11-05T07:17:49.208466+00:00'
+translatedAt: '2026-12-09T02:56:47.578490+00:00'
 ---
 
-> **Ringkasan 30 Detik:** Pada 1885–1890, Taipei sudah memiliki upaya penyediaan air publik berupa pengeboran sumur, penyaringan, dan disinfeksi. Proyek sumber air Sungai Xindian pada 1907 membawa air minum modern ke kota. Pasca-perang, tingkat akses air minum di seluruh Taiwan naik dari sekitar 10% menjadi 93,1% pada 2013, namun air tak dengan demikian menjadi hal yang "otomatis hadir". Kran hari ini, di baliknya tetap tersambung ke titik pengambilan, instalasi pengolahan air, puluhan ribu kilometer pipa, pengaturan lintas wilayah, serta pilihan-pilihan setiap kali kekeringan datang.
+> **Ringkasan 30 Detik:** Antara tahun 1885 hingga 1890, upaya penyediaan air publik melalui penggalian sumur, filtrasi, dan disinfeksi telah muncul di Taipei. Proyek sumber air Sungai Xindian pada tahun 1907 membawa sistem air keran modern ke dalam kota. Pasca-perang, tingkat cakupan pasokan air di seluruh Taiwan meningkat dari sekitar 10% hingga mencapai 93,1% pada tahun 2013, namun hal ini tidak membuat air menjadi sesuatu yang "muncul secara alami". Di balik kran air saat ini, masih terdapat koneksi ke titik pengambilan air, instalasi penjernihan air, puluhan ribu kilometer pipa, pengalihan air antarwilayah, serta keputusan sulit yang harus diambil setiap kali terjadi kekeringan.
 
 ## Sebelum Membuka Kran
 

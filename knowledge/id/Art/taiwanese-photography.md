@@ -1,22 +1,22 @@
 ---
 title: 'Fotografi Taiwan'
-description: 'Dari revolusi fotografi modern yang dipelopori Chang Chao-tang pada 1965, hingga "Manusia dan Tanah" karya Juan I-jong yang mendefinisikan estetika dokumenter — fotografi Taiwan merekam kisah pulau ini dalam permainan cahaya dan bayangan.'
+description: 'Pada tahun 1901, Shi Qiang dari Lukang mendirikan "Studio Foto Er Wo", yang menurut catatan dokumen merupakan studio foto pertama yang dibuka oleh warga Taiwan. Pada tahun 1965, Zhang Zhaotang dan Zheng Sangxi yang berusia 22 tahun mengadakan "Pameran Duo Fotografi Modern", yang sangat berbeda dari gaya salon arus utama saat itu dan memicu perdebatan sengit di kalangan fotografer; pada tahun 1987, Ruan Yizhong merilis "Manusia dan Tanah", mengarahkan lensa ke arah gaya hidup tradisional yang hampir punah. Pada April 2021, Pusat Budaya Fotografi Nasional didirikan, menandai transisi citra dari kreasi pribadi menuju pelestarian sistematis. Bahasa eksperimental avant-garde dan dokumenter humaniora berbeda, namun keduanya merekam pulau yang sama.'
 date: 2026-03-20
 category: 'Art'
 tags:
-  ['Fotografi', 'Seni visual', 'Chang Chao-tang', 'Juan I-jong', 'Dokumenter']
+  ['fotografi', 'seni visual', 'Zhang Zhaotang', 'Ruan Yizhong', 'dokumenter']
 subcategory: '視覺藝術'
-author: 'Taiwan.md'
+author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-21
-lastHumanReview: false
+lastHumanReview: true
 difficulty: 'beginner'
 readingTime: 10
 translatedFrom: 'Art/台灣攝影.md'
-sourceCommitSha: '18157ab5'
-sourceContentHash: 'sha256:9e4daeb9f4939ca2'
+sourceCommitSha: '3b1a0da451'
+sourceContentHash: 'sha256:25503827bcb08105'
 sourceBodyHash: 'sha256:80c79b7fd0c73431'
-translatedAt: '2026-08-28T22:13:53+08:00'
+translatedAt: '2026-12-09T02:34:59.938327+00:00'
 ---
 
 # Fotografi Taiwan
@@ -104,21 +104,21 @@ Fotografer Taiwan yang berhasil biasanya menemukan keseimbangan antara globalisa
 
 ## Referensi
 
-[^1]: [鄧南光 — Wikipedia](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — Latar belakang dan masa aktif Tiga Pendekar Fotografi Taiwan (Deng Nan-guang, Chang Tsai, Lee Ming-tiao).
+**Bacaan Lanjutan**
 
-[^2]: [張照堂 — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — Konfirmasi tahun lahir dan wafat Chang Chao-tang (1943–2024) serta latar pendidikannya.
+- [Wawancara Fotografer Taiwan Chang Chao-tang — The Initium](https://theinitium.com/project/20181020-photo-changchaotang)
+- [Koleksi dan Penelitian Pusat Kebudayaan Fotografi Nasional](https://ncpi.ntmofa.gov.tw/)
 
-[^3]: [Fotografer Chang Chao-tang wafat pada usia 81 — UDN](https://udn.com/news/story/6898/7874899) — Konfirmasi "Pameran Duo Fotografi Modern" 1965 dan berita wafatnya Chang Chao-tang.
+[^1]: [Teng Nan-kuang — Wikipedia](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — Latar belakang dan masa aktif tiga tokoh utama fotografi Taiwan (Teng Nan-kuang, Chang Tsai, Li Ming-diu).
 
-[^4]: [人與土地: album foto klasik Juan I-jong — Books.com.tw](https://www.books.com.tw/products/0010712291) — Album fotografi dokumenter Juan I-jong (terbitan pertama 1987; ini edisi cetak ulang 2016).
+[^2]: [Chang Chao-tang — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — Konfirmasi tahun kelahiran dan kematian Chang Chao-tang (1943-2024) serta latar belakang pendidikannya.
 
-[^5]: [國家攝影文化中心 — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — Konfirmasi tanggal pendirian resmi pada April 2021.
+[^3]: [Fotografer Chang Chao-tang Wafat pada Usia 81 Tahun — UDN News](https://udn.com/news/story/6898/7874899) — Konfirmasi mengenai "Pameran Berpasangan Fotografi Modern" tahun 1965 dan berita wafatnya Chang Chao-tang.
+
+[^4]: [Manusia dan Tanah: Koleksi Fotografi Klasik Ruan Yi-chung — Books.com.tw](https://www.books.com.tw/products/0010712291) — Koleksi fotografi dokumenter Ruan Yi-chung (edisi pertama tahun 1987, ini adalah cetakan ulang tahun 2016).
+
+[^5]: [Pusat Kebudayaan Fotografi Nasional — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — Konfirmasi tanggal pendirian resmi pada April 2021.
 
 [^6]: [Pusat Kebudayaan Fotografi Nasional](https://ncpi.ntmofa.gov.tw/) — Fungsi lembaga, kebijakan koleksi, dan rencana pameran.
 
-[^7]: [Chien-Chi Chang — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — Konfirmasi status Chien-Chi Chang sebagai anggota resmi Magnum Photos dan cakupan karyanya.
-
-**Bacaan Lanjutan**
-
-- [Wawancara khusus dengan fotografer Taiwan Chang Chao-tang — Initium Media](https://theinitium.com/project/20181020-photo-changchaotang)
-- [Koleksi dan riset Pusat Kebudayaan Fotografi Nasional](https://ncpi.ntmofa.gov.tw/)
+[^7]: [Chang Qian-chi — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — Konfirmasi bahwa Chang Qian-chi adalah anggota resmi Magnum Photos serta cakupan karyanya.

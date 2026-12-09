@@ -1,6 +1,6 @@
 ---
 title: 'Perusahaan Taiwan: Chunghwa Telecom'
-description: 'Dibentuk dari restrukturisasi Direktorat Jenderal Telekomunikasi Kementerian Perhubungan, didirikan pada 1996, dan menyelesaikan privatisasi pada 2005, Chunghwa Telecom adalah operator telekomunikasi terbesar di Taiwan. Pada 2024, pendapatannya mencapai NT$230,03 miliar, nilai pasar mendekati NT$1 triliun, dengan sekitar 30.000 karyawan. Pangsa pasar telepon tetap melebihi 90%, dan pelanggan seluler sekitar 12 juta, menduduki peringkat pertama di Taiwan. Pemimpin telekomunikasi ini dalam beberapa tahun terakhir secara aktif beralih ke tiga bisnis baru: cloud, IDC, dan keamanan siber, masing-masing tumbuh lebih dari 50% per tahun, menjadikannya infrastruktur kunci yang mendukung ketahanan digital Taiwan.'
+description: 'Pada 1 Juli 1996, Biro Telekomunikasi Kementerian Transportasi diubah menjadi Chunghwa Telecom. Perusahaan milik negara yang memonopoli jaringan tetap ini menyelesaikan privatisasinya pada Agustus 2005 setelah kepemilikan saham pemerintah turun di bawah 50%. Dengan pendapatan sebesar NT$230 miliar pada tahun 2024, pangsa pasar telepon kabel domestik melampaui 90%, namun pendapatan suara jaringan tetap telah turun menjadi angka satu digit dari total pendapatan. Celah tersebut ditutupi oleh pertumbuhan layanan cloud sebesar 46%, IDC sebesar 62%, dan keamanan siber sebesar 56%. Transisi identitas dari penyedia "pipa" menjadi integrator "solusi" memakan waktu sekitar sepuluh tahun, dengan kompetitor yang meluas dari sesama perusahaan telekomunikasi hingga raksasa teknologi internasional seperti Google dan Amazon.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Perusahaan',
     'Industri Telekomunikasi',
     'Transformasi Digital',
-    'Privatisasi BUMN',
+    'Privatisasi Perusahaan Negara',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：中華電信.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:dd196b4a3bebe6fe'
 sourceBodyHash: 'sha256:85923df8ecf92741'
-translatedAt: '2026-11-18T17:10:26.249982+00:00'
+translatedAt: '2026-12-09T02:40:02.518930+00:00'
 ---
 
 > **Ringkasan 30 Detik**
