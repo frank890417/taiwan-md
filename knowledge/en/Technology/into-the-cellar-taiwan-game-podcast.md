@@ -1,32 +1,32 @@
 ---
-title: "Into the Cellar, or You Cannot Sleep: Thirty Years of Taiwan's Gaming Community"
-description: 'In the late 1990s, a black-on-white website held walkthroughs and cheat codes for nine-tenths of all single-player games in Taiwan — players called it the Cellar. Then came Gamebase, then Bahamut. Three names, three eras, one road from dial-up modems to a community of 6 million members.'
+title: "Without the Cellar, How Can You Sleep? Thirty Years of Taiwan's Gaming Communities"
+description: 'In the late 1990s, after the 56K modem finished its screeching handshake, the black-on-white "Cellar" appeared on screen; according to PTT users, it contained walkthroughs for 90% of the PC games on the Taiwan market. Around 2005, the Cellar went offline without any announcement; Gamebase, which launched in 2000 and held the throne for about five years, fell due to a redesign and a hacking incident; Bahamut, which started in 1996 from the National Central University BBS and had 247 users on its first day, surpassed 6 million members in 2025. The life and death of a community depends on who is willing to stay, not on who arrived first.'
 date: 2026-04-23
+category: 'Technology'
 tags:
   [
     'Cellar',
     'Gamebase',
     'Bahamut',
-    'Gaming Community',
+    'Gaming Communities',
     'BBS',
-    'Chen Jian-hong',
+    'Chen Chien-hung',
     'GNN',
-    'Taiwan Gaming',
+    'Taiwanese Games',
   ]
 subcategory: '社群與數位文化'
 author: 'zaious'
-readingTime: 10
-category: 'Technology'
-lastVerified: 2026-04-23
 featured: false
+lastVerified: 2026-04-23
 lastHumanReview: false
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/不入地窖焉能睡覺.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d882a7c06037e89c'
 sourceBodyHash: 'sha256:abaef255e91e930b'
-translatedAt: '2026-05-01T08:56:11+08:00'
+translatedAt: '2026-12-09T01:47:47.523783+00:00'
 ---
 
 > Taiwan's online gaming communities have moved house three times in thirty years. The late-1990s "Cellar" was a dark vault stuffed with cheat codes; the year-2000 "Gamebase" was the first Chinese-language gaming portal; and "Bahamut," grown from a National Central University BBS in 1996, would reach 6 million members by 2025 to become one of Taiwan's top-five websites by traffic. These three names mark the migration route of Taiwan's gaming community from dial-up to mobile — and document one truth: the life and death of a community depends on who is willing to stay, not on who arrived first.

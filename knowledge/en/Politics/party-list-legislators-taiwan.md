@@ -1,17 +1,17 @@
 ---
-title: 'Legislative Yuan At-Large Seats: 1.1 Million Votes Yielded 3 Seats, 350,000 Votes Left with Zero'
-description: "On January 13, 2024, the New Power Party received 353,412 party votes but failed to secure a single at-large seat, compared to three seats won four years ago with 1,098,100 votes. The Constitution sets a 5% threshold for the 34 at-large seats; while approximately 2.94% would suffice for one seat under proportional calculation, votes falling between these two figures are discarded, effectively increasing the proportion of parties that pass the threshold. In 2014, Constitutional Court Interpretation No. 721 ruled this threshold constitutional, though justices' opinions clashed over exactly whom it excluded."
+title: 'Legislative Yuan At-Large Legislators: 1.1 Million Votes Won 3 Seats, 350,000 Votes Won None'
+description: "On January 13, 2024, vote counting took place. The New Power Party received 353,412 party votes but won zero at-large seats. Four years earlier, it secured 3 seats with 1,098,100 votes. The Constitution sets a 5% threshold for the 34 at-large seats; proportionally, about 2.94% would be enough for one seat. Votes falling between these two thresholds do not translate into seats but instead amplify the proportion of parties that clear the threshold. In 2020, 13.69% of party votes from parties that failed to clear the threshold did not translate into any seats. Constitutional Interpretation No. 721 in 2014 ruled the threshold constitutional, yet the justices' opinions cited different numbers, debating exactly how many people it excluded."
 date: 2026-10-23
 category: 'Politics'
 tags:
   [
     'Politics',
     'Legislative Yuan',
-    'At-large Legislators',
+    'At-Large Legislators',
     'Party Votes',
     '5% Threshold',
-    'Single-member District Two-vote System',
-    'Interpretation No. 721',
+    'Single-Member District Two-Vote System',
+    'Constitutional Interpretation No. 721',
     'New Power Party',
   ]
 subcategory: '選舉制度'
@@ -32,10 +32,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Politics/立法院不分區立委.md'
-sourceCommitSha: '32789bc38'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4963c1d92fad5520'
 sourceBodyHash: 'sha256:7286e57028da8d03'
-translatedAt: '2026-10-24T01:24:33+08:00'
+translatedAt: '2026-12-09T01:42:52.268712+00:00'
 ---
 
 > **30-Second Overview:** Of the 113 seats in the Legislative Yuan, 34 are at-large seats determined by party votes; a political party must receive over 5% of the vote to qualify for these seats[^1]. Based on the 34 seats, approximately 2.94% of the vote would be enough to secure one seat. Votes falling between 2.94% and 5% are excluded, and the remaining seats are redistributed among the parties that passed the threshold. In 2020, 13.69% of party votes did not translate into seats; in 2024, it was 7.18%[^3][^5]. In 2014, the Constitutional Court ruled this threshold constitutional via Interpretation No. 721, but the concurring and dissenting opinions within that same ruling disagreed on how many people it actually blocked[^2].

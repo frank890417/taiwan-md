@@ -1,17 +1,17 @@
 ---
-title: "Taiwan's FinTech Development"
-description: "A Wall Street golden boy returns to Taiwan to launch a mobile payment platform; nine years later, the company is seized and its account balances total less than a thousand dollars. This is not just one person's story—it is the story of an entire island's decade-long tug-of-war between 'openness' and 'loss of control' in FinTech."
+title: 'Taiwan Fintech Development'
+description: 'In July 2025, the court seized the parent company of JKOPAY; the combined deposits in five bank accounts totaled less than NT$1,000. The founder was Hugo Hu (胡亦嘉), who returned to Taiwan to start up in 2015 and was dubbed the "Wall Street golden boy" by the media. Over that same decade, Taiwan passed Asia''s first dedicated fintech law, the Financial Technology Development and Innovative Experimentation Act, launching a regulatory sandbox; by the end of 2025, e-payment accounts reached 34.45 million users, while the three internet-only banks accumulated losses exceeding NT$9 billion. Too loose regulation breeds the next JKOPAY; too tight, and innovation suffocates in the sandbox.'
 date: 2026-04-06
 category: 'Economy'
 tags:
   [
+    'Fintech',
     'FinTech',
-    'FinTech',
-    'Digital Banking',
-    'Mobile Payment',
-    'Regulatory Sandbox',
-    'Pure Online Bank',
-    'Electronic Payment',
+    'digital banking',
+    'mobile payment',
+    'regulatory sandbox',
+    'internet-only bank',
+    'electronic payment',
   ]
 subcategory: '金融與科技'
 author: 'Taiwan.md'
@@ -22,148 +22,148 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣金融科技發展.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4a1f10aaddce056e'
 sourceBodyHash: 'sha256:7f55fdd7f7687d07'
-translatedAt: '2026-09-17T22:47:31.073086+00:00'
+translatedAt: '2026-12-09T08:55:10+08:00'
 ---
 
-# Taiwan's FinTech Development
+# Taiwan Fintech Development
 
-> **30-Second Overview:** On July 10, 2025, the parent company of Taiwan’s largest local mobile payment platform, "Jiekou Pay" (街口支付), was seized by the court, with deposits across five bank accounts totaling less than a thousand dollars. Nine years earlier, when founder Hu Yijia returned to Taiwan from Wall Street, he said he wanted to make Taiwan’s payments as convenient as China’s. What happened in between? Taiwan’s FinTech journey began with a 2015 policy white paper, moving through regulatory sandboxes, mobile payment wars, three pure online banks accumulating NT$9 billion in losses, to the central bank’s digital New Taiwan dollar pilot—each step a tightrope walk between "let innovation run" and "don’t let it crash."
+> **30-second overview:** On July 10, 2025, the parent company of Taiwan's largest homegrown mobile payment service, JKOPAY, was seized by the court; the combined deposits in five bank accounts totaled less than NT$1,000. Nine years earlier, founder Hugo Hu (胡亦嘉) returned from Wall Street to Taiwan, saying he wanted to make payments in Taiwan as convenient as in China. What happened in between? Taiwan's fintech journey began with a 2015 policy white paper, progressed through the regulatory sandbox, the mobile payment wars, three internet-only banks accumulating NT$9 billion in losses, to the central bank's digital New Taiwan dollar pilot — every step a tightrope walk between "letting innovation run" and "keeping it from crashing."
 
 ## The Wall Street Golden Boy Returns
 
-In 2015, a man in his early thirties returned to Taiwan from China and founded Jiekou Pay.
+In 2015, a young man in his early 30s returned from China to Taiwan and founded JKOPAY.
 
-His name is Hu Yijia. He graduated from the Department of Applied Mathematics at National Chiao Tung University, holds a master’s degree from Columbia University, and worked as a hedge fund analyst on Wall Street with an annual salary exceeding ten million New Taiwan dollars. The media dubbed him the "Wall Street Golden Boy." But what brought him back to Taiwan was not nostalgia: having spent several years in Suzhou, China, he witnessed firsthand how Alipay and WeChat Pay changed the consumption habits of over a billion people, and he wanted to bring that same transformation to Taiwan. [^1]
+His name was Hugo Hu (胡亦嘉), a graduate of National Chiao Tung University's Department of Applied Mathematics with a master's from Columbia University. He had worked as a hedge fund analyst on Wall Street, earning an annual salary of over NT$10 million. The media called him the "Wall Street golden boy." But it wasn't homesickness that brought him back to Taiwan: he had spent several years in Suzhou, China, where he witnessed Alipay and WeChat Pay transform the consumption habits of over a billion people, and he wanted to bring the same thing to Taiwan.[^1]
 
-His family background is equally notable: his grandfather, Hu Xin, served as a bodyguard for Chiang Kai-shek, and his father, Hu Dingwu, served as chairman of Development Financial Holdings and Taipei 101. Hu Yijia had access to financial circles’ networks from birth. [^2]
+His family background was also remarkable: his grandfather Hu Hsin (胡炘) was Chiang Kai-shek's chief bodyguard; his father Hu Ting-wu (胡定吾) served as chairman of CDIB Capital Group (開發金控) and chairman of Taipei 101. Hugo Hu had financial-circle connections from birth.[^2]
 
-Jiekou Pay obtained its electronic payment license in 2018 and officially launched, capturing market share through high-reward incentives. By 2020, Jiekou had become Taiwan’s largest local mobile payment brand, with over 6 million users. Hu Yijia publicly challenged LINE Pay, stating plans to list Jiekou on the Taiwan OTC Exchange (GET) in 2024 and on the Taiwan Stock Exchange (TWSE) in 2025. [^3]
+JKOPAY obtained an e-payment license in 2018 and officially launched, using high cashback rewards to capture market share. By 2020, JKOPAY had become Taiwan's largest homegrown mobile payment brand, with over 6 million users. Hugo Hu publicly challenged LINE Pay and declared plans to list on the Taipei Exchange's Emerging Stock Board in 2024 and the main board in 2025.[^3]
 
-Then things began to turn.
+Then things took a turn.
 
-## The Day 3.6 Billion Vanished
+## The Day NT$3.6 Billion Vanished
 
-In 2023, Zhan Jingchao, chairman of Taishan Enterprise, acquired a 40% stake in Jiekou FinTech for NT$3.6 billion. However, Taishan’s internal management struggle erupted shortly after; the new team, once it took control of the board, filed a lawsuit against the transaction.
+In 2023, Taishan Enterprise (泰山企業) Chairman Chan Ching-chao (詹景超) acquired a 40% stake in JKOPAY Financial Technology for NT$3.6 billion. But Taishan soon erupted in a management-rights dispute, and the new team that took control of the board sued over the transaction.
 
-In July 2025, the court ruled the transaction invalid, ordering Jiekou FinTech to return the NT$3.6 billion. During the execution of the seizure, court personnel discovered a startling fact: the combined deposits in Jiekou FinTech’s five bank accounts totaled less than a thousand dollars. [^4]
+In July 2025, the court ruled the transaction invalid and ordered JKOPAY Financial Technology to return the NT$3.6 billion. During enforcement, court officers discovered something striking: the combined deposits in JKOPAY Financial Technology's five bank accounts totaled less than NT$1,000.[^4]
 
-On the day of the seizure, nearly 300 employees were temporarily notified to work from home, and the office sign was taken down. Hu Yijia was subsequently indicted by prosecutors for special breach of trust, placed under travel restrictions, and at one point faced monitoring via an electronic ankle bracelet. [^5]
+On the day of the seizure, nearly 300 employees were suddenly told to work from home, and the office signage was removed. Hugo Hu was subsequently indicted by prosecutors for special breach of trust, barred from leaving the country, and at one point faced electronic ankle monitoring.[^5]
 
-> **📝 Curator’s Note**
-> Jiekou Pay’s user funds are safe—under the _Electronic Payment Institution Management Act_, all stored value is held in trust accounts by custodian banks, completely isolated from the parent company’s finances. The Financial Supervisory Commission (FSC) has repeatedly emphasized this. But the image of "accounts holding less than a thousand dollars" has severely damaged the foundation of trust in Taiwan’s fintech startups.
+> **📝 Curator's Note**
+> User funds in JKOPAY itself remain safe — under the Electronic Payment Institutions Management Regulations, all stored-value funds are held in independent trust accounts by trustee banks, completely segregated from the parent company's finances. The FSC has repeatedly emphasized this point. But the image of "accounts with less than NT$1,000" has already severely damaged the trust foundation of Taiwan's startup finance.
 
-This is not the first time Hu Yijia has clashed with regulators. As early as 2020, the FSC fined him NT$3 million and removed him from his board position at Jiekou Investment Trust due to seven violations involving its "Tuofubao" product: misleading investors and undermining corporate governance. His response at the time was to publicly publish an article attacking the FSC. [^6]
+This was not Hugo Hu's first clash with regulators. As early as 2020, the FSC fined JKOPAY NT$3 million for seven violations involving the "Tuofu Bao" (託付寶) product, including misleading investors and undermining corporate governance, and removed Hugo Hu from his directorship at JKOPAY Securities Investment Trust. His response at the time was to publicly post a rebuttal against the FSC.[^6]
 
-Jiekou’s story is a microcosm of Taiwan’s FinTech decade: policy opened the door, but those who rush through may not arrive safely.
+JKOPAY's story is a microcosm of Taiwan's fintech decade: policy opened the door, but those who rush too fast don't necessarily arrive safely.
 
-## A Law That Changed the Rules of the Game
+## One Law Changes the Rules of the Game
 
-Let’s go back to 2015. That year, the FSC released the _FinTech Development Strategy White Paper_, declaring Taiwan’s intent to embrace FinTech. Two years later, the _FinTech Innovation and Experimental Act_ was passed by the Legislative Yuan: this was Asia’s first specialized law, making Taiwan one of the few countries globally with a legal framework for a "regulatory sandbox." [^7]
+Back to 2015. That year, the FSC released the _Financial Technology Development Strategy White Paper_, declaring Taiwan's embrace of FinTech. Two years later, the _Financial Technology Development and Innovative Experimentation Act_ passed the Legislative Yuan: Asia's first dedicated fintech law, making Taiwan one of the few countries in the world with a legal framework for a "regulatory sandbox."[^7]
 
-The sandbox’s logic is simple: You have a financial innovation idea, but current regulations don’t allow it? Apply to enter the sandbox, experiment within a limited scope, and if successful, the law is amended to legalize it; if it fails, you are not penalized.
+The sandbox logic is simple: you have a financial innovation idea, but current regulations don't allow it? Apply to enter the sandbox, experiment within a limited scope; if it succeeds, the law is amended to legalize it; if it fails, you don't get penalized.
 
-It sounds ideal, but in practice, it is more conservative than imagined.
+It sounds beautiful, but execution turned out more conservative than imagined.
 
-Joinvest is one of the few successful cases to graduate from the sandbox—the company operates a bond group-buying platform, allowing retail investors to jointly purchase bonds previously accessible only to institutional investors. Entering the sandbox for experimentation in 2021, it received FSC recognition for being "innovative and conducive to financial inclusion," directly prompting amendments to the _Standards for the Establishment of Securities Firms_. [^8]
+Joinvest is one of the few success stories to graduate from the sandbox — the company operates a bond group-purchase platform allowing retail investors to pool funds to buy bonds originally accessible only to institutional investors. It entered the sandbox in 2021, and the FSC recognized it as "innovative and conducive to financial inclusion," directly driving amendments to the _Standards for the Establishment of Securities Firms_.[^8]
 
-But the numbers on the other side are less flattering. Seven years after the sandbox launched, the cumulative number of approved experimental cases is not large, and even fewer have "graduated" and prompted regulatory amendments. Critics argue that Taiwan’s sandbox has too high a threshold, too slow an approval process, and too short an experimental period, becoming a system that "looks open but is actually conservative." [^9]
+But the numbers on the other side are less flattering. Seven years since the sandbox launched, the cumulative number of approved experiments is not high, and those that truly "graduated" and drove regulatory amendments are even fewer. Critics say Taiwan's sandbox has too high a threshold, too slow a review, and too short an experimentation period, turning it into a system that "looks open but is actually conservative."[^9]
 
-> "Taiwan’s regulatory sandbox has one of the most complete legal frameworks in the world, but the problem is not the framework—it is the speed of execution."
-> — Chambers and Partners, _Fintech 2025: Taiwan_ [^9]
+> "Taiwan's regulatory sandbox is one of the most complete legal frameworks in the world, but the problem isn't the framework — it's the speed of execution."
+> ——Chambers and Partners, _Fintech 2025: Taiwan_[^9]
 
 ## The Payment War in Your Pocket
 
-In 2026 Taiwan, walking into any convenience store and pulling out your phone to pay has become more common than pulling out a wallet.
+In 2026 Taiwan, walk into any convenience store and at checkout, pulling out a phone is already more common than pulling out a wallet.
 
-According to FSC statistics, by the end of 2025, the total number of electronic payment account users across Taiwan reached 34.45 million people—on an island of 23 million people, this figure means most adults have at least one electronic payment account. The government’s target of "90% mobile payment penetration by 2025" has basically been met. [^10]
+According to FSC statistics, as of the end of 2025, total e-payment account users in Taiwan reached 34.45 million — on an island of 23 million people, this figure means most adults have at least one e-payment account. The government's target of "90% mobile payment penetration by 2025" has been basically met.[^10]
 
-But "penetration" does not mean "unification." Taiwan’s mobile payment market is a chaotic battle:
+But "penetration" doesn't mean "unification." Taiwan's mobile payment market is a melee:
 
-LINE Pay, leveraging LINE’s social foundation, holds the top spot with over 8 million users. iPASS MONEY (from iPASS Ticketing) rose to first place in user numbers by leveraging its electronic ticketing base. Jiekou Pay, before the controversy erupted, still had over 6 million users. Add in All Pay, Allwin Pay, EasyWallet, Taiwan Pay, Apple Pay, and Google Pay—consumers have an average of three to four payment apps on their phones, and store counters are covered with QR code stickers from different brands. [^11]
+LINE Pay, leveraging LINE's social foundation, sits firmly at the top with over 8 million users. iPASS MONEY (一卡通票證) leveraged its e-ticket base to surge to first place in user count. JKOPAY still had over 6 million users before the controversy erupted. Add All Pay (全支付), Quan Ying Pay (全盈支付), EasyWallet (悠遊付), Taiwan Pay, Apple Pay, Google Pay — the average consumer has three or four payment apps on their phone, and store counters are plastered with QR code stickers from different brands.[^11]
 
 > **💡 Did You Know**
-> Taiwan’s mobile payment fragmentation is partly due to convenience store systems aligning with specific partners: 7-ELEVEN promotes OPEN Wallet and icash Pay, while FamilyMart promotes Allwin Pay. The payment landscape of these two major supermarket chains essentially determines which app is in the pockets of Taiwan’s population.
+> Taiwan's mobile payment fragmentation is partly because the convenience store chains each back their own: 7-ELEVEN pushes OPEN Wallet and icash Pay; FamilyMart pushes Quan Ying Pay. The two major convenience store chains' payment territories, to a certain extent, determine which app ends up in Taiwanese pockets.
 
-This is completely different from China’s "Alipay + WeChat Pay" duopoly. Taiwan has no single dominant super-app; instead, there is a blossoming of many flowers—or, more honestly, a fragmentation among many warlords. Consumers are more convenient (they can swipe their phones everywhere), but integration efficiency is low, and every player is burning cash to grab market share.
+This is completely different from China's "Alipay + WeChat Pay" duopoly. Taiwan has no single dominant super-app; instead it's a hundred flowers blooming — or more honestly, a hundred warlords dividing the territory. Consumers benefit (you can pay by phone everywhere), but integration efficiency is low, and every player burns money fighting for market share.
 
 ## Three Banks, NT$9 Billion in Tuition
 
-In 2021, Taiwan welcomed the year of the pure online bank.
+2021 marked the inaugural year of internet-only banks in Taiwan.
 
-LINE Bank, LiTech Bank, and Future Bank (Jianglai Bank) opened successively. Their selling point is "no need to visit a bank branch"—online account opening, high-interest savings accounts, and 24-hour service, using technology to redesign the traditional banking experience.
+LINE Bank, Rakuten Bank, and Next Bank (將來銀行) opened successively. Their selling point was "no need to visit a bank" — online account opening, high-yield demand deposits, 24-hour service, using technology to redesign the traditional banking experience.
 
-Four years later, the numbers on the balance sheet are brutal: the three have accumulated losses exceeding NT$9 billion. [^12]
+Four years later, the numbers on the balance sheet are brutal: the three banks accumulated losses exceeding NT$9 billion.[^12]
 
-But the story of losses has different readings. LINE Bank’s user count reached 2.29 million, with a deposit-to-loan ratio of 85.93%. In December 2025, it achieved Taiwan’s first-ever monthly pre-tax profit among pure online banks—an amount of NT$11 million, small but symbolically significant. LINE Bank stated it aims to break NT$100 million in annual profit in 2026, eliminating accumulated losses within three and a half years. [^13]
+But the loss story has different readings. LINE Bank's user base surged to 2.29 million, with a loan-to-deposit ratio of 85.93%, and in December 2025 it achieved the first single-month pre-tax profit in Taiwan's internet-only bank history — NT$11 million, a small amount but with enormous symbolic significance. LINE Bank declared it would turn a full-year profit exceeding NT$100 million in 2026 and wipe out accumulated losses within three and a half years.[^13]
 
-Future Bank has 550,000 users, LiTech Bank has 320,000; the scale gap is obvious, but they are also narrowing losses. LiTech is approaching the capital increase red line and is planning a new round of capital injection. [^14]
+Next Bank has 550,000 users; Rakuten Bank has 320,000 — the scale gap is clear, but both are narrowing losses. Rakuten is already approaching its capital increase red line and is planning a new round of fundraising.[^14]
 
-> **📝 Curator’s Note**
-> The dilemma of pure online banks is not unique to Taiwan. The challenge for challenger banks worldwide—from Monzo in the UK to Nubank in Brazil—is that the early stages involve burning cash for scale. The real question is: Taiwan’s market has only 23 million people, and the density of traditional banks is among the highest globally (more than one branch per square kilometer). Pure online banks must compete with 38 commercial banks for the same customer base. The NT$9 billion in tuition buys the opportunity to survive in this crowded market.
+> **📝 Curator's Note**
+> The internet-only banks' predicament is not unique to Taiwan. Challenger banks worldwide — the UK's Monzo, Brazil's Nubank — all burned money for scale in the early years. The real question is: Taiwan's market has only 23 million people, traditional bank density is among the world's highest (more than one branch per square kilometer), and internet-only banks must fight 38 commercial banks for the same pool of people. The NT$9 billion tuition buys a chance to survive in this crowded market.
 
-## The Digital Hakka Coin: The Central Bank’s Caution
+## Digital Hakka Coin: The Central Bank's Caution
 
-As central banks worldwide study digital currency (CBDC), Taiwan’s central bank has taken a very Taiwan-specific path.
+While central banks worldwide research central bank digital currencies (CBDC), Taiwan's central bank took a very Taiwan path.
 
-In 2025, the central bank collaborated with the Ministry of Digital Affairs and the Hakka Affairs Council to launch the "Digital Hakka Coin" pilot—not issuing a digital New Taiwan dollar all at once, but first testing on a small scale across 11 counties/cities and 70 Hakka cultural key development zones. Users can spend using de-identified, anonymous wallets, valid until June 30, 2026. [^15]
+In 2025, the Central Bank, the Ministry of Digital Affairs (moda), and the Hakka Affairs Council jointly launched the "Digital Hakka Coin" pilot — not a full-scale launch of a digital New Taiwan dollar, but a small-scale test across 70 Hakka cultural key development zones in 11 counties and cities. Users can spend with de-identified anonymous wallets, valid until June 30, 2026.[^15]
 
-Central Bank Governor Yang Chin-lung maintains a consistently cautious attitude. He stated the central bank will hold multiple public hearings and forums in 2025 to collect opinions from all sectors, but regarding the formal issuance of a digital New Taiwan dollar, there is "no specific timeline." [^16]
+Central Bank Governor Yang Chin-long (楊金龍) has maintained a consistently cautious stance. He said the Central Bank would hold multiple public hearings and forums in 2025 to widely gather opinions, but regarding the formal issuance of a digital New Taiwan dollar, there is "no concrete timetable."[^16]
 
-This rhythm of "test a small piece first, listen to opinions, then decide" forms a sharp contrast with China’s large-scale push of the digital yuan. Taiwan’s central bank does not want to be a pioneer; it wants to be the follower who makes no mistakes.
+This "test a small patch first, listen to opinions before deciding" rhythm forms a sharp contrast with China's large-scale rollout of the digital yuan. Taiwan's central bank doesn't want to be a pioneer; it wants to be the follower that doesn't make mistakes.
 
 ## An Island's Financial Experiment
 
 Ten years have passed.
 
-How much of the vision depicted in that 2015 white paper—Taiwan becoming an Asia-Pacific fintech hub—has been realized? The answer: partially, but not in the way originally imagined.
+How much of the vision painted in that 2015 white paper — Taiwan becoming an Asia-Pacific fintech hub — has been realized? The answer: partially, but not in the way originally imagined.
 
-Mobile payments have indeed become widespread, but not through a single super app; rather, through a melee of over a dozen brands. Pure online banks have indeed arrived, but the three combined still have fewer than 3.2 million accounts, a negligible share of Taiwan's total bank accounts. The regulatory sandbox has indeed operated, but its graduation rate is so low it raises questions about whether it is a springboard or a display case.
+Mobile payment has indeed become ubiquitous, but not through a single super-app — through a melee of over a dozen brands. Internet-only banks have indeed arrived, but the three combined have fewer than 3.2 million accounts, a negligible share of Taiwan's total bank accounts. The regulatory sandbox is indeed operating, but the graduation rate is so low it raises doubts whether it's a springboard or a display case.
 
-The Jiekou Pay NT$3.6 billion storm made one thing clear: the biggest tension in Taiwan's fintech has never been a technology problem—it is a trust problem. Regulation too loose breeds the next Jiekou Pay; regulation too tight suffocates innovation in the sandbox.
+The JKOPAY NT$3.6 billion storm made one thing clear: Taiwan fintech's biggest tension has never been a technology problem — it's a trust problem. Regulation too loose breeds the next JKOPAY; regulation too tight, and innovation suffocates in the sandbox.
 
-In December 2025, LINE Bank reported its first month of profit—the amount too small to matter, but the entire industry was watching. Hu Yijia wears an electronic ankle bracelet; LINE Bank counts its first dollar of profit. Same island, same industry, two starkly different outcomes unfolding simultaneously.
+In December 2025, LINE Bank reported its first month of profit, an amount small enough to ignore, but the entire industry is watching. Hugo Hu wears an electronic ankle monitor; LINE Bank counts its first penny of profit. Same island, same industry, two starkly different endings unfolding simultaneously.
 
 **Further Reading**:
 
 - [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry) — Taiwan's other industry that started with policy support and ultimately changed the global landscape
-- [Startup Ecosystem](/en/economy/taiwan-startup-ecosystem-overview) — The full picture of Taiwan's startup scene where Jiekou Pay operates
+- [Startup Ecosystem](/en/economy/taiwan-startup-ecosystem-overview) — The full picture of Taiwan's startup scene where JKOPAY resides
 - [E-commerce and Digital Payment Ecosystem](/en/technology/e-commerce-and-digital-payment-ecosystem) — The e-commerce infrastructure behind mobile payments
-- [Taiwan Mobile Payment](/en/technology/taiwan-mobile-payment) — Unpacking the three thresholds between mobile wallets, merchant acceptance, common QR, and cash backup
-- [Taiwan Stock Market and Capital Markets](/en/economy/taiwan-stock-market) — From shouted phone orders to scheduled investments by phone swipe, the evolution of financial infrastructure and capital markets
+- [Taiwan Mobile Payment](/en/technology/taiwan-mobile-payment) — Unpacking the three thresholds between phone wallets, merchant acceptance, common QR, and cash backup
+- [Taiwan Stock Market and Capital Markets](/en/economy/taiwan-stock-market) — From shout-out trading to scheduled mobile investing, the evolution of financial infrastructure and capital markets
 
 ## References
 
-[^1]: [SETN News <No Need for Dad! Wall Street Golden Boy Crosses into Tech, Hu Yijia Creates Mobile Payment APP>](https://www.setn.com/News.aspx?NewsID=102101) — Background report on Hu Yijia’s return to Taiwan from Wall Street to start a business, including his Columbia University degree and hedge fund experience.
+[^1]: [SETN News, "Not Relying on Dad! Wall Street Golden Boy Crosses into Tech, Hugo Hu Creates Mobile Payment APP"](https://www.setn.com/News.aspx?NewsID=102101) — Background report on Hugo Hu's return from Wall Street to start up in Taiwan, including Columbia University education and hedge fund experience.
 
-[^2]: [ETtoday <Prominent Family Background! Wealth Third Generation "Academic Genius" Hu Yijia Abandons NT$20 Million Salary to Create Jiekou Pay>](https://www.ettoday.net/news/20180326/1138208.htm) — Hu Yijia’s family background: grandfather Hu Xin (bodyguard), father Hu Dingwu (Chairman of Development Financial Holdings, Chairman of Taipei 101).
+[^2]: [ETtoday, "Prominent Family Background! Wealthy Third-Generation 'Academic Elite' Hugo Hu Gives Up NT$20 Million Salary, Founds JKOPAY"](https://www.ettoday.net/news/20180326/1138208.htm) — Hugo Hu's family background: grandfather Hu Hsin (chief bodyguard), father Hu Ting-wu (CDIB Capital Group chairman, Taipei 101 chairman).
 
-[^3]: [Mirror News <Jiekou Pay Declares War, Hu Yijia Allies with Taishin to Battle LINE>](https://www.mirrormedia.mg/story/20190402fin007/) — Jiekou Pay’s market strategy to challenge LINE Pay and its IPO plans.
+[^3]: [The Reporter, "JKOPAY Throws Down the Gauntlet, Hugo Hu Allies with Taishin to Battle LINE"](https://www.mirrormedia.mg/story/20190402fin007/) — JKOPAY's market strategy challenging LINE Pay and IPO plans.
 
-[^4]: [CTEE News <The Vanishing NT$3.6 Billion — Almost Caused a "One Loss, All Lose" Chain Reaction>](https://www.ctee.com.tw/news/20250720700014-430301) — In 2025, the NT$3.6 billion equity transaction between Taishan and Jiekou FinTech was ruled invalid; during seizure, deposits in five accounts totaled less than a thousand dollars.
+[^4]: [Commercial Times, "The Vanished NT$3.6 Billion — Nearly Triggered a 'One Loss, All Lose' Chain Reaction"](https://www.ctee.com.tw/news/20250720700014-430301) — 2025 ruling that Taishan-JKOPAY Financial Technology NT$3.6 billion equity transaction was invalid; seizure revealed five accounts with combined deposits under NT$1,000.
 
-[^5]: [ETtoday <Jiekou’s "Wall Street Golden Boy" Reduced to Electronic Ankle Bracelet Monitoring, NT$3.6 Billion Dispute Seized>](https://www.ettoday.net/news/20250712/2994873.htm) — Details of Hu Yijia being indicted for special breach of trust, placed under travel restrictions, and monitored via electronic ankle bracelet.
+[^5]: [ETtoday, "JKOPAY 'Wall Street Golden Boy' Reduced to Electronic Ankle Monitor, NT$3.6 Billion Dispute Leads to Seizure"](https://www.ettoday.net/news/20250712/2994873.htm) — Details of Hugo Hu's indictment for special breach of trust, exit ban, and electronic ankle monitoring.
 
-[^6]: [Voice Tank <Jiekou’s Vanishing NT$3.6 Billion: From Chinese Payment Experience to "Startup Exceptionalism">](https://voicettank.org/20250714-1/) — Reviewing Jiekou’s "Tuofubao" violation penalty history and the FSC’s regulatory challenges.
+[^6]: [Think Tank, "JKOPAY's Vanished NT$3.6 Billion: From China Payment Experience to 'Startup Exceptionalism'"](https://voicettank.org/20250714-1/) — Review of JKOPAY's "Tuofu Bao" violation fine history and the FSC's supervisory challenges.
 
-[^7]: [ICLG, _Fintech Laws and Regulations Report 2025: Taiwan_](https://iclg.com/practice-areas/fintech-laws-and-regulations/taiwan) — Taiwan’s _FinTech Innovation and Experimental Act_ took effect in April 2018, becoming Asia’s first FinTech specialized law.
+[^7]: [ICLG, _Fintech Laws and Regulations Report 2025: Taiwan_](https://iclg.com/practice-areas/fintech-laws-and-regulations/taiwan) — Taiwan's _Financial Technology Development and Innovative Experimentation Act_ took effect April 2018, Asia's first dedicated fintech law.
 
-[^8]: [Global Legal Insights, _Fintech Laws and Regulations 2025: Taiwan_](https://www.globallegalinsights.com/practice-areas/fintech-laws-and-regulations/taiwan/) — Joinvest’s bond group-buying platform graduated from the sandbox and prompted amendments to the _Standards for the Establishment of Securities Firms_.
+[^8]: [Global Legal Insights, _Fintech Laws and Regulations 2025: Taiwan_](https://www.globallegalinsights.com/practice-areas/fintech-laws-and-regulations/taiwan/) — Joinvest bond group-purchase platform graduated from sandbox and drove amendments to the _Standards for the Establishment of Securities Firms_.
 
-[^9]: [Chambers and Partners, _Fintech 2025: Taiwan — Trends and Developments_](https://practiceguides.chambers.com/practice-guides/fintech-2025/taiwan/trends-and-developments) — International legal community’s evaluation of Taiwan’s regulatory sandbox: "complete framework but insufficient execution speed."
+[^9]: [Chambers and Partners, _Fintech 2025: Taiwan — Trends and Developments_](https://practiceguides.chambers.com/practice-guides/fintech-2025/taiwan/trends-and-developments) — International legal community's assessment of Taiwan's regulatory sandbox as "complete framework but insufficient execution speed."
 
-[^10]: [National Development Council <Mobile Payment Penetration Hits Record High, Moving Toward a Digital National New Life>](https://www.ndc.gov.tw/nc_27_33762) — Government set a 90% mobile payment penetration target for 2025; total electronic payment account users reached 34.45 million.
+[^10]: [National Development Council, "Mobile Payment Penetration Rate Hits New High, Advancing Toward New Digital National Life"](https://www.ndc.gov.tw/nc_27_33762) — Government set 90% mobile payment penetration target for 2025; total e-payment account users reached 34.45 million.
 
-[^11]: [Storm.MG <Jiekou Lost! The Electronic Payment Taiwan People Love Most Has "7.08 Million Users">](https://www.storm.mg/lifestyle/11083093) — Rankings of user numbers for iPASS, Jiekou Pay, and All Pay; monthly transactions reached NT$390 million.
+[^11]: [Storm Media, "JKOPAY Lost! Taiwan's Favorite E-Payment Is This One '7.08 Million Users'"](https://www.storm.mg/lifestyle/11083093) — iPASS, JKOPAY, All Pay user count rankings, monthly transactions NT$3.9 billion.
 
-[^12]: [Storm.MG <Taiwan’s 3 Pure Online Banks "Accumulated Losses Exceed NT$9 Billion"! FSC Reveals Key Reasons for Losses>](https://www.storm.mg/lifestyle/11106859) — As of the end of 2025, the three pure online banks accumulated losses of NT$9.072 billion, including user counts and deposit-to-loan ratios.
+[^12]: [Storm Media, "Taiwan's 3 Internet-Only Banks 'Accumulated Losses Exceed NT$9 Billion'! FSC Reveals Key Reasons for Losses"](https://www.storm.mg/lifestyle/11106859) — As of end-2025, three internet-only banks accumulated losses of NT$9.072 billion, including each bank's user count and loan-to-deposit ratio data.
 
-[^13]: [PChome News <Pure Online Banks May Say Goodbye to Cash-Burning Period, LINE Bank Turns Monthly Profit 0.11 Billion>](https://news.pchome.com.tw/finance/cardu/20260304/index-17725686541784241003.html) — LINE Bank achieved its first monthly pre-tax profit of NT$11 million in December 2025, aiming for NT$100 million in annual profit in 2026.
+[^13]: [PChome News, "Internet-Only Banks May Bid Farewell to Money-Burning Era, LINE Bank Turns Profitable with NT$11 Million in Single Month"](https://news.pchome.com.tw/finance/cardu/20260304/index-17725686541784241003.html) — LINE Bank achieved first single-month pre-tax profit of NT$11 million in December 2025, targets full-year profit exceeding NT$100 million in 2026.
 
-[^14]: [CTEE News <User Count Breaks 3 Million but Still Accumulates NT$8.7 Billion in Losses... Pure Online Banks Struggle for Profit, This One Named Fastest to Turnaround>](https://www.ctee.com.tw/news/20260102700085-439901) — Current status of user counts and capital increase plans for the three pure online banks; LINE Bank is named as the fastest to turn around.
+[^14]: [Commercial Times, "Account Openings Exceed 3 Million Yet Accumulated Losses of NT$8.7 Billion... Internet-Only Banks Push for Profitability, This One Named Most Likely to Turn Around First"](https://www.ctee.com.tw/news/20260102700085-439901) — Current status of three internet-only banks' user counts and capital increase plans, LINE Bank named most likely to turn around first.
 
-[^15]: [BlockTempo <2025 Annual <Taiwan Cryptocurrency Industry Report>>](https://www.blocktempo.com/2025-taiwan-cryptocurrency-industry-report/) — The central bank and Hakka Affairs Council launched the "Digital Hakka Coin" pilot, covering 11 counties/cities and 70 Hakka cultural key zones, valid until June 2026.
+[^15]: [BlockTempo, "2025 Taiwan Crypto Industry Report"](https://www.blocktempo.com/2025-taiwan-cryptocurrency-industry-report/) — Central Bank and Hakka Affairs Council launch "Digital Hakka Coin" pilot, covering 70 Hakka cultural key zones in 11 counties/cities, valid until June 2026.
 
-[^16]: [XREX <"Digital New Taiwan Dollar" Is Coming! Central Bank Launches CBDC Prototype Platform>](https://xrex.io/taiwan-cbdc-zh/) — Central Bank Governor Yang Chin-lung stated he will hold public hearings to collect opinions widely, but formal issuance has "no specific timeline."
+[^16]: [XREX, "'Digital New Taiwan Dollar' Is Here! Central Bank Launches CBDC Prototype Platform"](https://xrex.io/taiwan-cbdc-zh/) — Central Bank Governor Yang Chin-long says public hearings will be held to widely gather opinions, but formal issuance has "no concrete timetable."

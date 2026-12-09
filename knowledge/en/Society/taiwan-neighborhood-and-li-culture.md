@@ -1,11 +1,11 @@
 ---
 title: 'Taiwanese Neighborhood and Village Culture'
-description: "Villages (Li) are the smallest cells of Taiwan's democratic society: village chiefs convene resident meetings, neighborhood leaders report door-to-door, and community colleges hold classes in nearby classrooms. This article starts from the grassroots neighborhood system, traces the history of the community building movement and community college experiments, and examines how civic participation has shifted from passive reception to active transformation, as well as how this grassroots network sustains Taiwan's social resilience."
+description: "A village (li) is home to hundreds or thousands of residents. The village chief is directly elected by the residents for a four-year term, with no limit on consecutive re-elections. Neighborhood heads (linzhang) serve in an unpaid capacity, checking on elderly people living alone house by house during typhoons. Since 1994, community building policies have encouraged residents to submit their own proposals, and in 1998, Taiwan's first community college was established in the Wenshan District of Taipei City. Some local governments even allow residents to propose and vote on how portions of the budget are spent. Population aging, resource shortages, and politicization are the challenges currently facing community development."
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'Neighborhood System',
+    'Village and Neighborhood System',
     'Community Building',
     'Community College',
     'Civic Participation',
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣社區與里文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:d3e50c45b46c2a95'
 sourceBodyHash: 'sha256:7ec3aa6a3ad15e3e'
-translatedAt: '2026-10-15T19:27:29.903685+00:00'
+translatedAt: '2026-12-09T01:34:31.895604+00:00'
 ---
 
 # Community and Li Culture in Taiwan

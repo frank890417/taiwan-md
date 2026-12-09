@@ -1,6 +1,6 @@
 ---
-title: 'Weiwuying National Center for the Arts: How a Military Barracks Became a Theater Without Walls'
-description: 'In 1992, a civic movement pulled Kaohsiung’s Weiwuying from the future of military use back into public discourse; on October 13, 2018, after 15 years and NT$10.75 billion in construction, it opened. Four auditoriums are hidden beneath a banyan-tree-like roof, but the building’s true question is whether art can become part of the city’s daily life before anyone buys a ticket.'
+title: 'Weiwuying National Opera and Performing Arts Center: How a Military Camp Became a Theater Without Walls'
+description: 'In 1992, Weiwuying in Fengshan, Kaohsiung, was still a military camp separated from the city by high walls. The grassroots "Southern Green Revolution Movement" was launched to fight for an urban park and an international-class performing arts venue in southern Taiwan. On October 13, 2018, after 15 years of construction and a budget of approximately NT$10.75 billion, the National Opera and Performing Arts Center opened. Dutch architect Francine Houben drew inspiration from old banyan trees, using a roof made of 4,560 metal panels to house an opera house, a concert hall, a theater, and a recital hall, with a total indoor seating capacity of 5,984 across the four venues. The Banyan Plaza beneath the roof is open 24 hours a day, allowing people to stroll or practice Tai Chi even before they have bought tickets.'
 date: 2026-08-14
 category: 'Art'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'Art/衛武營.md'
-sourceCommitSha: '7fddc5077'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:839c2636244d1802'
 sourceBodyHash: 'sha256:55b6ef5e6d0d8a5c'
-translatedAt: '2026-09-11T16:59:55+08:00'
+translatedAt: '2026-12-09T01:18:11.153454+00:00'
 ---
 
 > **30-Second Overview:** The Weiwuying National Center for the Arts is located in Fengshan, Kaohsiung. Its predecessor was a heavily guarded military zone, officially opened on October 13, 2018. It features an opera house, concert hall, theater, and performance hall, but refuses to be a box that can only be entered by buying a ticket: the Banyan Plaza under the roof allows walking, Tai Chi, yoga, public pianos, and performances to share the same space. The building’s challenge has never been merely about how many audiences it can hold, but how a national-level cultural facility can truly be used by the city.

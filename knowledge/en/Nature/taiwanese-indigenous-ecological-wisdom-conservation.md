@@ -1,17 +1,17 @@
 ---
-title: 'Taiwanese Indigenous Ecological Wisdom and Environmental Conservation'
-description: "Exploring the traditional ecological knowledge accumulated by Taiwan's indigenous peoples over thousands of years, and its important value and practical applications in modern environmental conservation"
+title: 'Indigenous Ecological Wisdom and Environmental Conservation in Taiwan'
+description: "Traditional Ecological Knowledge (TEK) encompasses observations of the natural environment, resource management laws, and symbiotic lifestyles, forming a knowledge system developed by Taiwan's Indigenous peoples over thousands of years. The Tao people schedule fishing and implement bans based on flying fish seasons; the Bunun people follow hunting ethics that prohibit hunting pregnant animals; and the Atayal people manage mountain forests through a four-tier hierarchical system. The Simaku tribe develops ecotourism through community management, while traditional hunting exists between the restrictions of the Wildlife Conservation Act and the protections of the Indigenous Peoples Basic Act, prompting the government to explore co-management mechanisms."
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'indigenous peoples',
-    'ecological wisdom',
-    'environmental conservation',
-    'traditional knowledge',
-    'satoyama initiative',
-    'hunting culture',
-    'sustainable development',
+    'Indigenous Peoples',
+    'Ecological Wisdom',
+    'Environmental Conservation',
+    'Traditional Knowledge',
+    'Risanchang Initiative',
+    'Hunting Culture',
+    'Sustainable Development',
   ]
 subcategory: '原住民生態智慧'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣原住民生態智慧與環境保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d162c579da0f2b9c'
 sourceBodyHash: 'sha256:e7b3f8c1b339cc47'
-translatedAt: '2026-11-04T20:18:45.464526+00:00'
+translatedAt: '2026-12-09T01:25:04.409418+00:00'
 ---
 
 # Taiwanese Indigenous Ecological Wisdom and Environmental Conservation

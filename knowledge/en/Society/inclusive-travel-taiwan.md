@@ -1,13 +1,13 @@
 ---
-title: "Taiwan's All-Ages Inclusive Travel and Living Culture: When Human Warmth Becomes Accessible Facilities"
-description: 'Observing from a family perspective how Taiwanese society, through human warmth and inclusive facilities, redefines the meaning of "family traveling together" on the path toward a super-aged society.'
+title: "Taiwan's All-Age Inclusive Tourism and Lifestyle Culture: When Human Warmth Becomes an Accessibility Feature"
+description: 'By the end of 2025, Taiwan''s population aged 65 and above will reach 4,673,155, accounting for 20.06%, marking its entry into a super-aged society—a transition of less than eight years from an aging society. Disability regulations have undergone continuous revisions since 1980; the MRT now features accessible elevators, the private sector introduced accessible buses in 2014, and the Tourism Administration has been subsidizing accessible group tours since 2024. In areas where hardware is not yet perfect, a social unspoken agreement of "reading the situation" fills the gap: when seeing wheelchair users, the visually impaired, or the elderly in need of help, shop staff and strangers will proactively offer assistance. Multi-generational family travel allows every member to be both a care recipient and a caregiver.'
 date: 2026-03-23
 category: 'Society'
 tags:
   [
-    'All-Ages Inclusion',
+    'All-age Inclusion',
     'Accessible Tourism',
-    'Super-Aged Society',
+    'Super-aged Society',
     'Family Culture',
     'Social Resilience',
   ]
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Society/台灣全齡共融旅遊與生活文化.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:0f023e33872fbd7d'
 sourceBodyHash: 'sha256:feac8eaeb6d3ca9d'
-translatedAt: '2026-11-02T16:20:06.549576+00:00'
+translatedAt: '2026-12-09T01:49:21.494018+00:00'
 ---
 
 > **30-Second Overview:**
