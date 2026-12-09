@@ -1,11 +1,11 @@
 ---
-title: 'Les parcs de Taïwan et les loisirs du quotidien'
-description: "Au parc forestier de Daan, les aînés pratiquent le tai-chi au lever du soleil, tandis que les familles s'y retrouvent l'après-midi et les travailleurs le soir ; un espace social intergénérationnel qui reflète le rythme urbain de Taipei."
+title: 'Parcs de Taïwan et loisirs quotidiens'
+description: "À cinq heures et demie du matin, les lampadaires du parc forestier de Daan à Taipei sont encore allumés, la musique traditionnelle résonne sur les haut-parleurs, et plus d'une vingtaine de personnes âgées pratiquent déjà le tai-chi au bord de l'étang. Le petit matin appartient aux seniors, l'après-midi aux parents avec leurs enfants, la fin de journée aux employés rentrant du travail, et la nuit tardive aux promeneurs de chiens ; un même parc sert de salon communautaire tournant pour différents groupes de personnes. Fin 2015, des parents ont lancé le mouvement des « parcs thématiques » pour remplacer les équipements de jeu standardisés par des aires de jeux inclusives ; les négociations sur la répartition des installations ont également fait du parc un microcosme de la démocratie locale."
 date: 2026-03-18
 category: 'Lifestyle'
 tags:
   [
-    'parcs',
+    'parc',
     'loisirs',
     'culture sociale',
     'intergénérationnel',
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣公園與日常休閒.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:5711dca50c2efd19'
 sourceBodyHash: 'sha256:62cca1f3ce3fb047'
-translatedAt: '2026-10-15T15:59:48+08:00'
+translatedAt: '2026-12-09T02:44:56.290314+00:00'
 ---
 
 # Les parcs de Taïwan et les loisirs du quotidien

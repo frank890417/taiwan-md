@@ -1,28 +1,28 @@
 ---
-title: 'La photographie taïwanaise'
-description: "De la révolution de la photographie moderne initiée par Chang Chao-Tang en 1965 à l'esthétique documentaire définie par Juan I-Jong dans « L'Homme et la Terre », la photographie taïwanaise raconte l'histoire de l'île à travers la lumière et l'ombre."
+title: 'Photographie à Taïwan'
+description: "En 1901, Shi Qiang, un habitant de Lukang, a fondé le « Studio Er Wo », qui est documenté comme le premier studio photographique ouvert par un Taïwanais. En 1965, Chang Chao-tang et Cheng Sang-hsi, âgés de 22 ans, ont organisé une « exposition photographique moderne en duo », dont le style différait radicalement du courant salon de l'époque, provoquant de vifs débats dans le milieu de la photographie. En 1987, Ruan Yi-zhong a publié « L'Homme et la Terre », dirigeant son objectif vers les modes de vie traditionnels sur le point de disparaître. En avril 2021, le Centre National de la Culture Photographique a été créé, faisant passer l'image de la création individuelle à une conservation systématique. Bien que l'expérimentation avant-gardiste et le langage documentaire humaniste diffèrent, ils enregistrent tous deux la même île."
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Art'
-subcategory: '視覺藝術'
 tags:
   [
     'photographie',
     'arts visuels',
-    'Chang Chao-Tang',
-    'Juan I-Jong',
-    'photographie documentaire',
+    'Chang Chao-tang',
+    'Ruan Yi-zhong',
+    'documentaire',
   ]
-readingTime: 10
+subcategory: '視覺藝術'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
-featured: false
-translatedFrom: 'Art/台灣攝影.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:9e4daeb9f4939ca2'
-sourceBodyHash: 'sha256:80c79b7fd0c73431'
-translatedAt: '2026-05-15T15:39:40+08:00'
 difficulty: 'beginner'
+readingTime: 10
+translatedFrom: 'Art/台灣攝影.md'
+sourceCommitSha: '3b1a0da451'
+sourceContentHash: 'sha256:25503827bcb08105'
+sourceBodyHash: 'sha256:80c79b7fd0c73431'
+translatedAt: '2026-12-09T02:24:27.391417+00:00'
 ---
 
 # La photographie taïwanaise
@@ -107,21 +107,21 @@ Les photographes taïwanais qui réussissent trouvent souvent un équilibre entr
 
 ## Références
 
-[^1]: [Teng Nan-Kuang — Wikipédia](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — Contexte et période d''activité des Trois épées de la photographie taïwanaise (Teng Nan-Kuang, Tsang Tsai, Li Ming-Diao).
+**Lectures complémentaires**
 
-[^2]: [Chang Chao-Tang — Wikipédia](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — Confirmation des dates de vie de Chang Chao-Tang (1943-2024) et de son parcours d''études.
+- [Entretien avec le photographe taïwanais Chang Chao-tang — The Initium](https://theinitium.com/project/20181020-photo-changchaotang)
+- [Collections et recherches du Centre national de la culture photographique](https://ncpi.ntmofa.gov.tw/)
 
-[^3]: [Le photographe Chang Chao-Tang s''éteint à 81 ans — United Daily News](https://udn.com/news/story/6898/7874899) — Confirmation de l''exposition « Photographie moderne en duo » de 1965 et de l''annonce du décès de Chang Chao-Tang.
+[^1]: [Deng Nan-guang — Wikipédia](https://zh.wikipedia.org/wiki/%E9%84%A7%E5%8D%97%E5%85%89) — Contexte et période d'activité des trois grands maîtres de la photographie taïwanaise (Deng Nan-guang, Chang Tsai et Li Ming-dieu).
 
-[^4]: [L''Homme et la Terre : recueil classique de photographies de Juan I-Jong — Books.com.tw](https://www.books.com.tw/products/0010712291) — Recueil de photographies documentaires de Juan I-Jong (première édition 1987, réédition 2016).
+[^2]: [Chang Chao-tang — Wikipédia](https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%85%A7%E5%A0%82) — Confirmation des dates de naissance et de décès de Chang Chao-tang (1943-2024) et de son parcours académique.
 
-[^5]: [Centre national de la photographie et de la culture visuelle — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — Confirmation de la date d''inauguration officielle en avril 2021.
+[^3]: [Décès du photographe Chang Chao-tang à l'âge de 81 ans — UDN](https://udn.com/news/story/6898/7874899) — Confirmation de l'exposition « Duo de photographie moderne » en 1965 et de l'annonce du décès de Chang Chao-tang.
 
-[^6]: [Centre national de la photographie et de la culture visuelle](https://ncpi.ntmofa.gov.tw/) — Fonctions de l''institution, politique de collection et programme d''expositions.
+[^4]: [L'Homme et la Terre : Collection classique de photographies de Ruan Yi-chung — Books.com.tw](https://www.books.com.tw/products/0010712291) — Recueil de photographies documentaires de Ruan Yi-chung (première édition en 1987, il s'agit de la réédition de 2016).
 
-[^7]: [Chien-Chi Chang — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — Confirmation du statut de membre titulaire de Chien-Chi Chang chez Magnum Photos et de la portée de ses œuvres.
+[^5]: [Centre national de la culture photographique — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83) — Confirmation de la date de création officielle en avril 2021.
 
-**Pour aller plus loin**
+[^6]: [Centre national de la culture photographique](https://ncpi.ntmofa.gov.tw/) — Fonctions de l'institution, politique de conservation et programmes d'exposition.
 
-- [Entretien avec le photographe taïwanais Chang Chao-Tang — Initium Media](https://theinitium.com/project/20181020-photo-changchaotang)
-- [Collection et recherche du Centre national de la photographie et de la culture visuelle](https://ncpi.ntmofa.gov.tw/)
+[^7]: [Chang Qian-chi — Magnum Photos](https://www.magnumphotos.com/photographer/chien-chi-chang/) — Confirmation du statut de membre officiel de Magnum Photos de Chang Qian-chi et de la portée de ses œuvres.

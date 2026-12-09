@@ -1,21 +1,21 @@
 ---
-title: 'E-sport : des jeunes des cybercafés à la scène mondiale, l’arène de la résilience et des opportunités de Taïwan'
-description: 'Le titre remporté par TPA en 2012 avait enflammé la passion taïwanaise pour l’e-sport, mais le développement du secteur n’a pas été linéaire. Des difficultés de Tseng Cheng-cheng à l’intégration de l’e-sport dans la loi, l’e-sport taïwanais cherche sa place entre gloire et défis, tout en révélant une résilience singulière et d’immenses opportunités au sein de la chaîne mondiale d’approvisionnement en matériel, de communautés diversifiées et de la vague de l’IA.'
+title: "Esport : de l'adolescent en cybercafé à la scène mondiale, une arène de résilience et d'opportunités pour Taïwan"
+description: "En 2012, l'équipe Taipei Assassins (TPA) a remporté les finales du championnat du monde de League of Legends à Los Angeles en battant l'équipe coréenne Azubu Frost sur le score de 3 à 1. Plus tôt encore, en 2001, Tseng Cheng-cheng remportait le titre mondial de Age of Empires II lors du World Cyber Games, devenant ainsi le premier champion du monde d'esport de Taïwan, avant de devenir brièvement un manutentionnaire gagnant 20 000 dollars taïwanais par mois. En 2017, une modification législative adoptée par le Yuan législatif a intégré l'industrie de l'esport dans le secteur des industries sportives. La carrière moyenne d'un joueur n'est que d'environ cinq ans. En dehors des arènes de compétition, plus de 75 % du marché mondial des cartes mères est contrôlé par quatre fabricants taïwanais : ASUS, MSI, Gigabyte et ASRock. La gloire de l'esport taïwanais s'accompagne toujours des douleurs de croissance de son industrie."
 date: 2026-05-11
 category: 'Lifestyle'
 tags:
   [
-    'e-sport',
+    'Esport',
     'Taïwan',
     'League of Legends',
     'TPA',
     'Tseng Cheng-cheng',
-    'industrie du sport',
-    'matériel e-sport',
-    'jeux de combat',
-    'culture du streaming',
-    'IA et e-sport',
-    'santé mentale',
+    'Industrie du sport',
+    'Matériel esport',
+    'Jeux de combat',
+    'Culture du streaming',
+    'Esport IA',
+    'Santé mentale',
     'Arena of Valor',
   ]
 subcategory: '休閒與娛樂'
@@ -27,10 +27,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/電競.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:e2d50ea1d51f4c24'
 sourceBodyHash: 'sha256:4fe3e0718f755e56'
-translatedAt: '2026-11-18T21:48:18.975941+00:00'
+translatedAt: '2026-12-09T02:49:26.242934+00:00'
 ---
 
 > **Résumé en 30 secondes :** En 2012, l'équipe taïwanaise Taipei Assassins (TPA) a remporté les championnats du monde de 《League of Legends》, enflammant la passion pour l'e-sport chez d'innombrables Taïwanais. Cependant, derrière cette gloire se cache le parcours difficile de l'industrie de l'e-sport à Taïwan, passant de la lutte solitaire des premiers joueurs aux récents soutiens politiques et transformations éducatives. Il ne s'agit pas seulement de jeux vidéo, mais d'une histoire complexe mêlant rêves, réalité et identité nationale ; elle illustre également la position clé de Taïwan dans la chaîne d'approvisionnement mondiale du matériel e-sportif ainsi que le charme unique de sa communauté de joueurs diversifiée. Face à un écosystème industriel en mutation rapide, l'e-sport taïwanais transforme les défis en résilience et en opportunités grâce à l'accompagnement de carrière des joueurs, l'intégration de l'IA et la construction d'infrastructures locales, continuant ainsi de briller sur la scène mondiale.
