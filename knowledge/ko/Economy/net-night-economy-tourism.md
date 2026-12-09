@@ -1,22 +1,23 @@
 ---
-title: 'NET: 수출 재고에서 국민 옷장으로, 이 가장 신비로운 토종(土種) 의류 브랜드'
-description: "1991년에 설립된 NET은 지룽의 '주부 상점' 수출 재고를 기반으로 시작하여 패스트 패션과의 경쟁 속에서도 30년을 버텨냈다. 이곳은 대만 전역에서 가장 많은 매장을 가진 토종 의류 브랜드일 뿐만 아니라, 15년간 이어온 '봉관(封館) 기부 활동'과 최근 지룽 동안 광장(東岸廣場)의 소유권 분쟁으로 인해 대만인들의 마음속에 가장 따뜻한 상업적 전설로 자리매김을 것이다."
+title: 'NET: 수출 재고에서 국민의 옷장으로, 가장 신비로운 토종 의류 브랜드'
+description: "1960년대 말, 운린 둥스 농가 출신의 황텅룽이 기륭에 '주부상장'을 설립해 수출 남은 재고 물품을 판매했다. 1991년 그는 자사 브랜드 NET을 창립했고, 첫 매장은 타이베이 난징동로에 열렸으며, 1993년 주부상장을 전면 개명했다. 국제 패스트패션 브랜드가 대만에 진출한 후, 2019년 월세 NT$320만으로 동구의 오래된 맛집 영복루를 인수했고, 2024년 매출이 NT$80억을 돌파했다. 2009년부터 매년 설날 전 휴관 1시간을 실시해 취약계층 아이들을 전담 서비스했고, 2024년 초에는 기륭 동안 광장 소유권을 두고 기륭시정부와 법적 분쟁을 벌였다."
 date: 2026-07-22
-author: 'Taiwan.md Contributors'
 category: 'Economy'
+tags: ['NET', '대만 브랜드', '의류 산업', '사회적 기업', '기륭 동안 광장']
 subcategory: '企業列傳'
-tags: ['NET', '타이완 브랜드', '의류 산업', '사회 기업', '지룽 동안 광장']
-readingTime: 28
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-07-22
 lastHumanReview: false
-featured: false
+readingTime: 28
+relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/NET.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:34ffbb88716e1c90'
 sourceBodyHash: 'sha256:401833a7ed0b48dd'
-translatedAt: '2026-07-23T23:06:50+08:00'
+translatedAt: '2026-12-09T16:26:36.528023+00:00'
 ---
 
 > **30초 요약:** 대만 토종 의류 브랜드 NET(주부복장)은 1960년대 '주부 상점'에서 기원했으며, 창립자 황등룡(黃騰龍)의 리더십으로 유니클로(Uniqlo), 자라(Zara) 등 국제 거물들이 대만에 진출한 이후에도 생존해 왔다. NET이 가장 잘 알려진 것은 디자인 감각이 아니라, 조용하면서도 깊은 사회적 책임감—즉 15년간 취약 계층 아동들을 위한 '봉관 구매 활동'이다. 하지만 이 늘 겸손했던 기업은 최근 지룽 동안 광장의 소유권 분쟁으로 인해 정부와 법정에서 맞서는 모습을 보이며, '온화하면서도 강인한' 브랜드 본질을 드러내고 있다.
