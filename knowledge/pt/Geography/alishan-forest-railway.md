@@ -1,6 +1,6 @@
 ---
-title: 'Ferrovia Florestal de Alishan: uma linha de 71,6 km que subiu a montanha pela madeira e ficou para a cultura'
-description: 'A Ferrovia Florestal de Alishan, iniciada em 1906 e inaugurada em 1912, transportou cipreste para Chiayi e ficou paralisada por 15 anos após os tufões Morakot e Dujuan. Em 2024, a linha completa retomou operações, transformando-se de linha de transporte madeireiro em paisagem cultural. Após os trens voltarem a subir a montanha, a verdadeira questão não é como conquistar a floresta, mas como continuar operando entre desastres, turismo e preservação.'
+title: 'Ferrovia Florestal de Alishan: uma linha de 71,6 km construída para transportar madeira e preservar a cultura'
+description: 'De Chiayi, a cerca de 30 metros de altitude, até a estação de Alishan, a 2.216 metros, esta ferrovia de bitola estreita de 762 mm ganha altitude por meio de espirais e ziguezagues. A construção começou em 1906 para transportar a madeira das montanhas, e Chiayi também ficou conhecida como "Capital da Madeira" devido à indústria madeireira. O tufão Morakot em 2009 deixou 421 pontos de danos, fazendo com que a linha parasse por 15 anos. Em 2019, a "Ferrovia e Indústria Florestal de Alishan" foi registrada como a primeira paisagem cultural importante de nível nacional de Taiwan, e em 6 de julho de 2024 a linha toda retomou a operação. Uma ferrovia nascida para explorar a floresta, que hoje deve aprender a respeitar a velocidade, a inclinação e a incerteza da floresta.'
 date: 2026-08-20
 category: 'Geography'
 tags:
@@ -21,17 +21,17 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/阿里山林業鐵路.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:d2f1e34fdbd007bc'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:c3c53ea59f494ff0'
 sourceBodyHash: 'sha256:c28d645ae239af32'
-translatedAt: '2026-11-05T23:11:08+08:00'
+translatedAt: '2026-12-09T02:53:32.721190+00:00'
 ---
 
-> **Visão geral em 30 segundos:** A Ferrovia Florestal de Alishan não é um simples trenzinho turístico que leva visitantes ver o nascer do sol. Ela começou em 1906 para transportar a madeira das montanhas para baixo, inaugurou o trecho até Erwanping em 1912 e só depois virou gradativamente para transporte de passageiros e turismo. O tufão Morakot em 2009 a paralisou por 15 anos. Hoje, esta linha de 71,6 km reconecta a planície de Chiayi, os povoados madeireiros e a floresta de alta montanha. Quando uma ferrovia nascida para explorar a floresta se torna patrimônio cultural, o que devemos preservar afinal são os trilhos, ou toda a história da convivência entre pessoas e montanha?[^1] [^2] [^3]
+**Resumo em 30 segundos:** A Ferrovia Florestal de Alishan não é um simples trenzinho turístico que leva passageiros para ver o nascer do sol. Ela começou a ser construída em 1906 para transportar madeira das montanhas, chegou a Erwanping em 1912 e só depois passou gradualmente ao transporte de passageiros e ao turismo. O tufão Morakot, em 2009, fez com que ela parasse por 15 anos. Hoje, esta linha de 71,6 quilômetros reconecta a planície de Chiayi, os povoados florestais e a floresta de montanha. Quando uma ferrovia nascida para explorar a floresta se torna patrimônio cultural, o que devemos preservar afinal: os trilhos ou toda a história da convivência entre pessoas e montanhas?[^1] [^2] [^3]
 
 ![Trem da Ferrovia Florestal de Alishan](https://upload.wikimedia.org/wikipedia/commons/9/9a/Alishan_Forest_Railway.jpg)
 
-_Imagem: Trem da Ferrovia Florestal de Alishan. Autor Naplee12. CC BY-SA 3.0. Página da imagem e informações de licença no [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg).[^9]_
+_Figura: Trem da Ferrovia Florestal de Alishan. Autor Naplee12. CC BY-SA 3.0. Página da imagem e informações de licença em [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg).[^9]_
 
 ## O trem atravessa primeiro, não a paisagem, mas um grande desnível
 

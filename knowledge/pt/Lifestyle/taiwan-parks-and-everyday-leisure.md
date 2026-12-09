@@ -1,10 +1,10 @@
 ---
-title: 'Parques de Taiwan e o lazer cotidiano'
-description: 'No Parque Florestal de Daan ao amanhecer, idosos praticam Tai Chi; à tarde, famílias brincam; ao entardecer, trabalhadores passeiam; e à noite, o espaço pertence aos donos de cães e às almas que buscam silêncio.'
+title: 'Parques de Taiwan e lazer cotidiano'
+description: 'Às cinco e meia da manhã, as luzes do Parque Florestal de Da''an em Taipei ainda estão acesas, os alto-falantes tocam música tradicional chinesa, e mais de vinte idosos já praticam tai chi à beira do lago. A madrugada pertence aos idosos, a tarde aos pais com crianças, o entardecer aos trabalhadores que saem do trabalho, a noite profunda aos que passeiam com cães; o mesmo parque serve alternadamente como sala de estar comunitária para diferentes grupos. No final de 2015, pais lançaram o movimento "Parques Característicos", substituindo equipamentos padronizados por playgrounds inclusivos; a negociação sobre como alocar as instalações também fez do parque um microcosmo da democracia de base.'
 date: 2026-03-18
 category: 'Lifestyle'
 tags:
-  ['parques', 'lazer', 'cultura social', 'intergeracional', 'vida cotidiana']
+  ['Parques', 'Lazer', 'Cultura social', 'Intergeracional', 'Vida cotidiana']
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md'
 featured: false
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣公園與日常休閒.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:5711dca50c2efd19'
 sourceBodyHash: 'sha256:62cca1f3ce3fb047'
-translatedAt: '2026-10-15T15:59:52+08:00'
+translatedAt: '2026-12-09T02:45:36.565390+00:00'
 ---
 
 # Parques de Taiwan e o lazer cotidiano

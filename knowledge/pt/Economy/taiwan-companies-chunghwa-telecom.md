@@ -1,6 +1,6 @@
 ---
 title: 'Empresa de Taiwan: Chunghwa Telecom'
-description: 'Reestruturada a partir da Direção Geral de Telecomunicações do Ministério dos Transportes, fundada em 1996 e privatizada em 2005, é a maior operadora de telecomunicações de Taiwan. Em 2024, registrou uma receita de NT$ 230,03 bilhões, valor de mercado de quase um trilhão de NT$ e cerca de 30.000 funcionários. Possui mais de 90% de participação no mercado de telefonia fixa e lidera o país com aproximadamente 12 milhões de usuários móveis; nos últimos anos, a líder do setor tem se voltado ativamente para três novos segmentos: nuvem, IDC (Data Center) e segurança cibernética, com crescimento anual superior a 50%, sendo uma infraestrutura fundamental que sustenta a resiliência digital de Taiwan.'
+description: 'Em 1 de julho de 1996, a Direção Geral de Telecomunicações do Ministério dos Transportes foi reestruturada como Chunghwa Telecom. Esta empresa estatal, que detinha o monopólio da rede fixa, completou o seu processo de privatização em agosto de 2005, quando a participação do capital estatal caiu para menos de 50%. Em 2024, a receita atingiu NT$ 230 bilhões; embora a sua quota de mercado de telefonia fixa seja superior a 90%, a receita proveniente de voz na rede fixa baixou para uma proporção de um dígito da receita total, sendo essa lacuna preenchida pelo crescimento de 46% em Cloud, 62% em IDC e 56% em cibersegurança. A transição de fornecedora de "infraestrutura" para integradora de "soluções" levou cerca de dez anos, e os seus concorrentes expandiram-se de empresas de telecomunicações para gigantes tecnológicas internacionais como Google e Amazon.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：中華電信.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:dd196b4a3bebe6fe'
 sourceBodyHash: 'sha256:85923df8ecf92741'
-translatedAt: '2026-10-15T21:05:21.604482+00:00'
+translatedAt: '2026-12-09T02:40:14.809892+00:00'
 ---
 
 > **Visão geral em 30 segundos**
