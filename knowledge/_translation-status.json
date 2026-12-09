@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-09T23:59:46+08:00",
-    "zhCommitHead": "f4a607c7b2",
+    "lastUpdated": "2026-12-10T00:26:48+08:00",
+    "zhCommitHead": "d6879550e1",
     "totalZh": 1214,
     "activeLanguages": [
       "en",
@@ -36,9 +36,9 @@
       },
       "ko": {
         "total_zh": 1214,
-        "fresh": 1203,
+        "fresh": 1204,
         "stale": 5,
-        "metadata_stale": 6,
+        "metadata_stale": 5,
         "missing": 0,
         "orphan": 0
       },
@@ -25634,20 +25634,18 @@
         "ko": {
           "path": "ko/Economy/net-night-economy-tourism.md",
           "translatedFrom": "Economy/NET.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c860b3c684",
           "sourceContentHash": "sha256:34ffbb88716e1c90",
           "sourceBodyHash": "sha256:401833a7ed0b48dd",
-          "translatedAt": "2026-07-23T23:06:50+08:00",
+          "translatedAt": "2026-12-09T16:26:36.528023+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 23,
-          "bytes": 17819,
+          "bytes": 18097,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/net-night-economy-tourism.md",
@@ -110143,8 +110141,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-09T14:08:58.557463+00:00",
-          "translationLastCommit": "a68fda68",
-          "translationLastModified": "2026-12-09T12:24:09+08:00",
+          "translationLastCommit": "d6879550",
+          "translationLastModified": "2026-12-09T23:59:46+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 24159,
