@@ -1,16 +1,16 @@
 ---
-title: 'Feriado de Tufão: De Quem é o Férias e De Quem é o Trabalho?'
-description: 'A tragédia de uma professora em Changhua em 2001 deu origem ao sistema de feriado por tufão em Taiwan. Mais de vinte anos depois, 81% dos trabalhadores ainda trabalham normalmente na tempestade; 37,7% não recebem salário algum. Todo verão, um anúncio de fechamento divide a sociedade taiwanesa pelas classes: executivos navegam no celular em casa, enquanto trabalhadores do atacado, varejo e agropecuária saem para trabalhar sob o mesmo tufão.'
+title: 'Folga por Tifão: De quem é a folga, de quem é o trabalho'
+description: 'No final de julho de 2001, com a chegada do tufão Tao, a professora Hsu Pi-lan, da Escola Primária Qingshan em Changhua, faleceu ao cair em uma vala de drenagem para proteger seus alunos, o que impulsionou o governo a estabelecer um sistema mais claro de folgas por tufão. A suspensão do trabalho é decidida pelos prefeitos de cada condado; um estudo descobriu que cada dia extra de folga concedido aumenta, em média, 2% na taxa de votos para a reeleição. No entanto, uma pesquisa da yes123 com 1.330 trabalhadores revelou que 81% trabalharam normalmente durante dias de tufão; em uma pesquisa do 1111 Job Bank, 37,7% daqueles que trabalharam não receberam salário algum. Quase 800 mil trabalhadores migrantes estrangeiros às vezes nem sequer recebem o aviso. Esta folga nunca foi uma folga para todos.'
 date: 2026-05-09
 category: 'Society'
 tags:
   [
-    'Feriado de Tufão',
-    'Direitos Trabalhistas',
-    'Prevenção de Desastres',
+    'Folga por tufão',
+    'Direitos trabalhistas',
+    'Prevenção de desastres',
     'Clima de Taiwan',
-    'Questões Sociais',
-    'Migrantes Estrangeiros',
+    'Questões sociais',
+    'Trabalhadores migrantes estrangeiros',
     'Tufão',
   ]
 subcategory: '社會制度'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/颱風假.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:a1f455d597d80f3d'
 sourceBodyHash: 'sha256:8d3f66b5c4593a14'
-translatedAt: '2026-10-10T16:54:47+08:00'
+translatedAt: '2026-12-09T04:04:13.245661+00:00'
 ---
 
 # Feriado de Tufão: De Quem é o Férias e De Quem é o Trabalho?

@@ -1,29 +1,30 @@
 ---
-title: 'NET: De estoques de exportação ao guarda-roupa nacional, a marca de vestuário local mais misteriosa'
-description: "Fundada em 1991, a NET começou com estoques de exportação no 'Mercado das Donas de Casa' de Keelung e permaneceu firme por trinta anos sob o ataque do fast fashion. Não é apenas a marca de vestuário local com mais lojas em Taiwan, mas também se tornou a lenda comercial mais calorosa no coração dos taiwaneses devido à sua campanha 'Loja Fechada para Caridade' contínua por 15 anos e à recente controvérsia sobre a propriedade da Praça da Costa Leste de Keelung."
+title: 'NET: do estoque de exportação ao guarda-roupa nacional, a marca de moda local mais misteriosa'
+description: 'No final da década de 1960, Huang Teng-long, nascido em uma família de agricultores em Dongshi, Yunlin, fundou o "Supermercado Dona de Casa" em Keelung, vendendo estoque remanescente de exportação. Em 1991, ele criou sua própria marca NET, com a primeira loja na Rua Nanjing Leste em Taipei, e em 1993 renomeou totalmente o Supermercado Dona de Casa. Após a entrada de marcas internacionais de fast fashion em Taiwan, em 2019 a empresa assumiu o antigo restaurante Yongfu Lou, no distrito leste, que havia fechado, pagando aluguel mensal de NT$3,2 milhões, e em 2024 a receita ultrapassou NT$8 bilhões. Desde 2009, a loja fecha uma hora antes do Ano Novo Lunar a cada ano para atender exclusivamente crianças de famílias vulneráveis, e no início de 2024 entrou em uma disputa legal com o governo da cidade de Keelung sobre os direitos de propriedade da Praça da Costa Leste de Keelung.'
 date: 2026-07-22
-author: 'Taiwan.md Contributors'
 category: 'Economy'
-subcategory: '企業列傳'
 tags:
   [
     'NET',
-    'marca de Taiwan',
-    'indústria de vestuário',
-    'empresa social',
+    'Marca de Taiwan',
+    'Indústria de moda',
+    'Empresa social',
     'Praça da Costa Leste de Keelung',
   ]
-readingTime: 28
+subcategory: '企業列傳'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-07-22
 lastHumanReview: false
-featured: false
+readingTime: 28
+relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/NET.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:34ffbb88716e1c90'
 sourceBodyHash: 'sha256:401833a7ed0b48dd'
-translatedAt: '2026-07-25T21:33:46+08:00'
+translatedAt: '2026-12-09T03:22:19.093751+00:00'
 ---
 
 > **Resumo em 30 segundos:** A marca de vestuário local taiwanesa NET (Zhu Fu Clothing) tem origem no "Mercado das Donas de Casa" (Zhu Fu Shang Chang) dos anos 1960. Liderada pelo fundador Huang Teng-long, a empresa conseguiu se transformar e sobreviver até hoje mesmo após a entrada de gigantes internacionais como Uniqlo e Zara no mercado. O que mais se destaca na NET não é o seu senso de design, mas a sua responsabilidade social discreta, porém profunda: a campanha "Loja Fechada para Vestir" (Feng Guan Gou Yi) para crianças e jovens em situação de vulnerabilidade, realizada continuamente por 15 anos. No entanto, esta empresa sempre discreta recentemente entrou raramente nos tribunais contra o governo devido a disputas de propriedade na Praça da Costa Leste de Keelung, revelando a base de marca "suave, porém resiliente" da NET.

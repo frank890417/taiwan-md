@@ -1,11 +1,11 @@
 ---
-title: 'Turismo e Cultura de Vida Inclusiva para Todas as Idades em Taiwan: Quando a Hospitalidade se Torna uma Facilidade de Acessibilidade'
-description: 'Observando sob uma perspectiva familiar como a sociedade taiwanesa utiliza a hospitalidade e instalações inclusivas para redefinir o significado de "viajar em família" no caminho rumo a uma sociedade superenvelhecida.'
+title: 'Turismo e cultura de vida inclusiva para todas as idades em Taiwan: quando o toque humano se torna uma instalação acessível'
+description: 'Até o final de 2025, a população de Taiwan com 65 anos ou mais atingiu 4.673.155 pessoas, representando 20,06%, entrando numa sociedade superenvelhecida; a transição de sociedade envelhecida para superenvelhecida levou menos de oito anos. A legislação sobre deficiência tem sido revista desde 1980, o metro ganhou elevadores acessíveis, a sociedade civil criou autocarros acessíveis em 2014 e a Administração de Turismo começou a subsidiar viagens em grupo acessíveis a partir de 2024. Onde o hardware ainda não está totalmente aperfeiçoado, a lacuna é preenchida por um entendimento social de «avaliar a situação»: ao verem utilizadores de cadeira de rodas, pessoas com deficiência visual ou idosos a precisar de ajuda, funcionários e estranhos estendem a mão espontaneamente. Viagens familiares de três gerações fazem de cada membro tanto alguém que recebe cuidado como alguém que cuida.'
 date: 2026-03-23
 category: 'Society'
 tags:
   [
-    'Inclusão de todas as idades',
+    'Inclusão para todas as idades',
     'Turismo acessível',
     'Sociedade superenvelhecida',
     'Cultura familiar',
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Society/台灣全齡共融旅遊與生活文化.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:0f023e33872fbd7d'
 sourceBodyHash: 'sha256:feac8eaeb6d3ca9d'
-translatedAt: '2026-11-02T16:19:50.153330+00:00'
+translatedAt: '2026-12-09T03:02:31.572292+00:00'
 ---
 
 > **Visão geral em 30 segundos:**

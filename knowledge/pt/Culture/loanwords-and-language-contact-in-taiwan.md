@@ -1,15 +1,15 @@
 ---
-title: 'Empréstimos linguísticos e fenômenos de contato linguístico em Taiwan'
-description: 'Do bento ao vídeo: uma história de contato linguístico de uma ilha, revelando como Taiwan se tornou o laboratório de fusão de empréstimos linguísticos mais bem-sucedido do mundo'
+title: 'Estrangeirismos e Fenômenos de Contato Linguístico em Taiwan'
+description: 'Um taiwanês comprando um bento em uma loja de conveniência e pagando com o cartão EasyCard não terá sua identidade local questionada; mas quando a mesma pessoa diz que "este vídeo é muito sincero" (usando uma expressão típica da China continental), os "policiais linguísticos" da internet aparecem. Esta ilha carrega cinco camadas de história de contato linguístico: as línguas indígenas, o japonês do período colonial, o inglês do pós-guerra, os termos chineses atualmente mais controversos e as línguas dos novos imigrantes do Sudeste Asiático. Enquanto a lei Toubon na França e as políticas de proteção linguística da Islândia costumam ter efeitos limitados, a linguística nos lembra: cada estrangeirismo é o rastro de um relacionamento.'
 date: 2026-03-23
 category: 'Culture'
 tags:
   [
-    'Linguística',
-    'Sociolinguística',
-    'Cultura de Taiwan',
-    'Contato linguístico',
-    'Empréstimos linguísticos',
+    'linguística',
+    'sociolinguística',
+    'cultura de Taiwan',
+    'contato linguístico',
+    'estrangeirismos',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣外來語與語言接觸.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:eec4f271a84a1f94'
 sourceBodyHash: 'sha256:8e1b986c4cf0a1f3'
-translatedAt: '2026-11-05T07:02:07.284443+00:00'
+translatedAt: '2026-12-09T03:24:08.586238+00:00'
 ---
 
 > **Resumo em 30 segundos:** O fenômeno de "empréstimos linguísticos" que os taiwaneses mais criticam, na verdade, faz do próprio Taiwan o laboratório de fusão de empréstimos linguísticos mais bem-sucedido do mundo.

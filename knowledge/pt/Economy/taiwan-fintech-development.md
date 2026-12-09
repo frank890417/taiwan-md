@@ -1,16 +1,17 @@
 ---
-title: 'Desenvolvimento FinTech em Taiwan'
-description: 'Um prodígio de Wall Street volta a Taiwan para fundar um pagamento móvel; nove anos depois, a empresa é bloqueada judicialmente com menos de mil dólares nas contas — não é apenas a história de uma pessoa, é a década de FinTech de uma ilha inteira puxada entre "abertura" e "perda de controle".'
+title: 'Desenvolvimento da Tecnologia Financeira em Taiwan'
+description: 'Em julho de 2025, o tribunal bloqueou a empresa controladora da Jiekou Pay, cujos depósitos em cinco contas bancárias somavam menos de NT$1.000. O fundador é Hu Yijia, que retornou a Taiwan para empreender em 2015 e foi chamado pela mídia de "Garoto de Ouro de Wall Street". Na mesma década, Taiwan aprovou a primeira lei especializada da Ásia, o "Regulamento de Experimentos de Inovação de Tecnologia Financeira", criando um sandbox regulatório; o número de usuários de contas de pagamento eletrônico atingiu 34,45 milhões até o final de 2025, enquanto três bancos puramente digitais acumularam prejuízos superiores a NT$9 bilhões. Uma regulação muito frouxa pode criar o próximo Jiekou, mas uma muito rígida fará a inovação sufocar dentro do sandbox.'
 date: 2026-04-06
 category: 'Economy'
 tags:
   [
+    'Tecnologia Financeira',
     'FinTech',
-    'banco digital',
-    'pagamento móvel',
-    'sandbox regulatório',
-    'banco puramente digital',
-    'pagamento eletrônico',
+    'Banco Digital',
+    'Pagamento Móvel',
+    'Sandbox Regulatório',
+    'Banco Puramente Digital',
+    'Pagamento Eletrônico',
   ]
 subcategory: '金融與科技'
 author: 'Taiwan.md'
@@ -21,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣金融科技發展.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4a1f10aaddce056e'
 sourceBodyHash: 'sha256:7f55fdd7f7687d07'
-translatedAt: '2026-09-13T23:55:55.976021+00:00'
+translatedAt: '2026-12-09T03:08:29.310633+00:00'
 ---
 
 # Desenvolvimento FinTech em Taiwan
