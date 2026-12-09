@@ -1,15 +1,15 @@
 ---
-title: "Le peuple Hla'alua : des « Tsou du Sud » à leur propre nom, que préserve le Miatungusu ?"
-description: "Le 26 juin 2014, le peuple Hla'alua est devenu le 15e peuple autochtone officiellement reconnu à Taiwan. Ce n'est pas une rupture avec les Tsou, mais au sein des quatre communautés de Taoyuan, du Miatungusu et de la langue menacée, qu'un nom autrefois fusionné a été restitué à ceux qui l'utilisent."
+title: 'Peuple Hla’alua : de « Tsou du Sud » à leur propre nom, ce que préserve le festival des coquillages sacrés'
+description: "Le 26 juin 2014, le Conseil exécutif a approuvé la reconnaissance officielle de leur identité. Le peuple Hla’alua, autrefois classé sous l'ethnie Tsou et appelé « Tsou du Sud », est devenu le 15e peuple autochtone de Taïwan. Les membres de la communauté voient cela comme le signe que « les frères sont devenus adultes et ont besoin de fonder leurs propres foyers ». Ils résident principalement dans les districts de Taoyuan et de Namas à Kaohingshi, répartis entre les quatre villages de Pai-chien, Mei-lu, Ta-lo et Yan-er. Lors du festival des coquillages sacrés, le prêtre principal plonge les coquillages dans le vin ; la couleur rouge que prend la coquille symbolise le fait que la divinité s'est bien régalée. Entre la langue Bunun et le mandarin, la langue maternelle perd progressivement son espace d'usage quotidien."
 date: 2026-08-18
 category: 'Culture'
 tags:
   [
+    'Peuple Hla’alua',
     "Hla'alua",
-    "Hla'alua",
-    'Miatungusu',
+    'Festival des coquillages sacrés',
     'Peuples autochtones',
-    'Revitalisation de la langue autochtone',
+    'Revitalisation linguistique',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/拉阿魯哇族.md'
-sourceCommitSha: '0692df4d6'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:2b7f1bca46070aff'
 sourceBodyHash: 'sha256:136fcbce54ee6de7'
-translatedAt: '2026-10-21T02:05:59.918058+00:00'
+translatedAt: '2026-12-09T03:45:24.807368+00:00'
 ---
 
 > **En 30 secondes :** Le 26 juin 2014, les Hla'alua et les Kanakanavu ont été officiellement reconnus, devenant les 15e et 16e groupes ethniques autochtones de Taïwan. L'histoire des Hla'alua dépasse la simple « séparation ethnique » administrative : elle implique les Quatre Communautés de Taoyuan, le rituel du Saint Coquillage centré sur les coquillages, et une langue qui perd progressivement son espace d'usage quotidien, prise en étau entre le babuza, le mandarin et le système éducatif. La véritable quête de reconnaissance est de permettre aux membres de raconter leur propre histoire avec leur propre nom.

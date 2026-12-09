@@ -1,6 +1,6 @@
 ---
-title: 'Les emprunts linguistiques à Taïwan et le contact des langues'
-description: 'Du bento au "shipin" : l''histoire du contact linguistique d''une île, et comment Taïwan est devenu le laboratoire le plus réussi au monde pour l''intégration des mots empruntés'
+title: 'Emprunts linguistiques et phénomènes de contact linguistique à Taïwan'
+description: "Lorsqu'un Taïwanais achète un bento dans une supérette et paie avec sa carte EasyCard, personne ne remet en question son identité locale ; mais si cette même personne dit « cette vidéo est très sincère » (en utilisant un terme spécifique), les « policiers de la langue » apparaissent sur Internet. Cette île porte cinq couches d'histoire de contact linguistique : les langues autochtones, le japonais de l'époque coloniale, l'anglais de l'après-guerre, les termes chinois actuellement les plus controversés, et les langues des nouveaux résidents d'Asie du Sud-Est. Si la loi Toubon en France et les politiques de protection linguistique en Islande ont souvent des effets limités, la linguistique nous rappelle que chaque emprunt est la trace d'une relation."
 date: 2026-03-23
 category: 'Culture'
 tags:
@@ -8,7 +8,7 @@ tags:
     'linguistique',
     'sociolinguistique',
     'culture taïwanaise',
-    'contact des langues',
+    'contact linguistique',
     'emprunts linguistiques',
   ]
 subcategory: '語言與文字'
@@ -20,10 +20,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣外來語與語言接觸.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:eec4f271a84a1f94'
 sourceBodyHash: 'sha256:8e1b986c4cf0a1f3'
-translatedAt: '2026-11-05T07:30:39.265744+00:00'
+translatedAt: '2026-12-09T03:21:27.798841+00:00'
 ---
 
 > **En 30 secondes :** Le phénomène des « mots étrangers » que les Taïwanais reprochent souvent à leur langue ? Taïwan est en réalité le laboratoire d'intégration linguistique le plus fructueux du monde. Du « bento » de l'ère japonaise au « OK » de la mondialisation, en passant par le controversé « shipin » (视频) du mandarin continental, cette île porte en elle cinq couches d'histoire du contact linguistique. TikTok a déclenché les « polices du chinois continental », mais la linguistique nous rappelle ceci : chaque emprunt est la trace d'une relation.

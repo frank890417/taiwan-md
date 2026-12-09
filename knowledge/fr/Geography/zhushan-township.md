@@ -1,20 +1,20 @@
 ---
-title: 'Zhushan : la première ville du « avant-montagne », puis un nom donné au bambou'
-description: "Dans le sud-ouest du comté de Nantou, le bourg de Zhushan s'appelait Linpupu à l'époque Qing, y accueillant le chef-lieu du comté de Yunlin, surnommé « première ville du avant-montagne » ; ce n'est qu'en 1920 qu'il fut renommé Zhushan en raison de ses denses bambouseraies. Cette petite ville d'environ 50 000 habitants superpose sur une même ligne temporelle la colonisation militaire des Ming-Zheng, le bac charitable de la rivière Zhuoshui, les rafts de bambou et leurs bateliers, l'école de transmission de l'art du tressage, le séisme du 21 septembre 1999 et la reconversion d'une ancienne gare routière."
+title: "Zhushan : la première ville de l'avant-montagne, dont le nom fut finalement cédé au bambou"
+description: "En 1886, lors de la création du comté de Yunlin, le chef-lieu fut établi à Linyipù, sur la rive sud de la rivière Zhuoshui, ce qui lui valut le titre de « première ville de l'avant-montagne ». Après les inondations dévastatrices de la rivière Zhuoshui en 1893, le centre administratif fut transféré à Douliu, et ce n'est qu'en 1920 que le lieu fut renommé Zhushan en raison de ses denses forêts de bambous. Pourtant, le bambou faisait déjà partie du quotidien de cette petite ville de Nantou bien avant son changement de nom ; dès la dynastie Qing, des transporteurs utilisaient des radeaux de bambou pour acheminer le matériau. À l'époque coloniale japonaise, un centre d'apprentissage de l'artisanat du bambou fut établi, et en 2015, le plafond du deuxième étage de l'ancienne gare routière a été confectionné avec 5 500 lamelles de bambou. Cette même ville abrite également l'histoire des conflits entre les colons de Ming Zheng et les populations Tsou de Lufudu, ainsi que les sites de Yongji Yidu, du temple Lianxing, du temple Zinan et les traces du séisme de 921."
 date: 2026-11-01
 category: 'Geography'
 tags:
   [
     'Zhushan',
-    'comté de Nantou',
-    'Linpupu',
-    'chef-lieu du comté de Yunlin',
-    'tressage de bambou',
-    'temple Zinan',
-    'temple Lianxing',
-    'bac charitable Yongji',
-    'séisme du 21 septembre 1999',
-    'revitalisation locale',
+    'Comté de Nantou',
+    'Linyipù',
+    'Ancien chef-lieu de Yunlin',
+    'Tissage de bambou',
+    'Temple Zinan',
+    'Temple Lianxing',
+    'Yongji Yidu',
+    'Séisme de 921',
+    'Revitalisation locale',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
@@ -29,10 +29,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Geography/竹山鎮.md'
-sourceCommitSha: '036975f23'
-sourceContentHash: 'sha256:0d139b37b2b76ae2'
+sourceCommitSha: '7ee64d7512'
+sourceContentHash: 'sha256:c7fb3b17bd5abd56'
 sourceBodyHash: 'sha256:9c545fc3c704ac06'
-translatedAt: '2026-11-03T20:22:03+08:00'
+translatedAt: '2026-12-09T03:08:06.104979+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Zhushan se trouve dans le sud-ouest du comté de Nantou, sur la rive sud de la rivière Zhuoshui et la rive est de la rivière Qingshui, d'une superficie d'environ 247 km², ce qui en fait le deuxième plus grand bourg de Taïwan par la superficie, avec une population de 49 392 habitants en septembre 2026.[^1] [^2] À l'époque Qing, il portait le nom de Linpupu ; en 1886, lors de la création du comté de Yunlin, le chef-lieu y fut établi, d'où le surnom de « première ville du avant-montagne » ; ce n'est qu'en 1920 qu'il fut renommé « Zhushan » en raison des bambouseraies environnantes.[^1] Cet article, parti du nom, replace la colonisation militaire, le bac, Mazu et le Dieu de la Terre, le tressage de bambou, le séisme et une ancienne gare routière dans la même petite ville.
@@ -97,22 +97,22 @@ Le chef-lieu de « première ville du avant-montagne » n'est resté que sept an
 
 ## Références
 
-[^1]: [Wikipédia : Zhushan (Taïwan)](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%8E%AE_(%E5%8F%B0%E7%81%A3) — Superficie d'environ 247 km², deuxième plus grand bourg de Taïwan ; 1665 : Lin Pi mène 200 colons, 1668 octobre : tué en embuscade et origine de « Linpupu » ; multiples graphies du nom de Lin Pi ; 1886 : chef-lieu du comté de Yunlin à Yunlin village, 1889 : déplacement vers Douliu ; 1920 : renommé Zhushan pour ses bambouseraies ; 1950 : rattaché au comté de Nantou ; temple Lianxing daté de 1742 ; tubes de bambou enflammés de la Fête des lanternes de Zhushan.
+[^1]: [Wikipédia : Zhushan (Taïwan)](<https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%8E%AE_(%E5%8F%B0%E7%81%A3)>) — Superficie d'environ 247 km², la deuxième plus grande ville de Taïwan ; en 1665, Lin Yi a mené 200 colons pour l'exploitation des terres, et il est mort attaqué en octobre 1668, ce qui a donné son nom à « Linyipu » ; diverses orthographes du nom de Lin Yi ; en 1886, le chef-lieu du comté de Yunlin était situé à Yunlin Li, puis déplacé à Douliu en 1893 ; renommée Zhushan en 1920 en raison de la densité des bambous ; rattachée au comté de Nantou en 1950 ; le temple Lianxing est répertorié comme datant de 1742 ; les torches de bambou lors du festival de la fête des lanternes à Zhushan.
 
-[^2]: [Bureau des affaires civiles de Zhushan, comté de Nantou](https://jshr.nantou.gov.tw/) — Statistiques de population de la page d'accueil : septembre 2026 (année 115 de la République), 28 villages, 476 quartiers, 21 087 foyers, population totale 49 392 personnes.
+[^2]: [Bureau de l'état civil de la ville de Zhushan, comté de Nantou](https://jshr.nantou.gov.tw/) — Statistiques démographiques de la page d'accueil : en septembre de l'année 115 de la République (2026), 28 quartiers, 476 voisinages, 21 087 ménages, pour une population totale de 49 392 personnes.
 
-[^3]: [Wikipédia : Stèle du bac charitable Yongji](https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E6%BF%9F%E7%BE%A9%E6%B8%A1%E7%A2%91) — 1879 (5e année de Guangxu), stèle érigée au temple Zinan de Sheliao et au temple Fuxing de la Zhuoshui ; l'inscription compare la Zhuoshui au « Fleuve Jaune » ; le dernier bateau doit traverser même pour un seul passager ; pont de bambou provisoire en étiage ; 1911 : repris par le gouvernement japonais, 1934 : fin avec l'achèvement du pont suspendu de Jiji.
+[^3]: [Wikipédia : Stèle de l'aide caritative de Yongji](https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E6%BF%9F%E7%BE%A9%E6%B8%A1%E7%A2%91) — Érigée en 1879 au temple Zinan à Sheliao et au temple Fuxing à Zhuoshui ; l'inscription décrit la rivière Zhuoshui comme ayant une « force semblable à celle du fleuve Jaune » ; le dernier bateau devait traverser même s'il n'y avait qu'une seule personne ; des ponts de bambou temporaires étaient installés pendant la saison sèche ; repris par le gouvernement japonais en 1911, l'activité a cessé après l'achèvement du pont suspendu de Jiji en 1934.
 
-[^4]: [Wikipédia : Temple Lianxing de Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%80%A3%E8%88%88%E5%AE%AE) — 1756 (21e année de Qianlong) : division d'esprit depuis le temple Chaotian de Beigang, nom initial Tianshanggong ; 1824 (4e année de Daoguang) : stèle interdisant l'extorsion des bateliers de rafts de bambou ; Mazu à visage noir installée définitivement à Lianxing depuis 1912 ; 9 août 2000 : classé monument historique du comté.
+[^4]: [Wikipédia : Temple Lianxing de Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E9%80%A3%E8%88%88%E5%AE%AE) — Division spirituelle du temple Chaotian de Beigang en 1756 (21e année de Qianlong), anciennement nommé temple Tianshang ; stèle interdisant l'extorsion des bateliers de radeaux de bambou en 1824 (4e année de Daoguang) ; la Mazu au visage noir réside de façon permanente au temple Lianxing depuis 1912 ; classé monument historique du comté le 9 août 2000.
 
-[^5]: [Wikipédia : Temple Zinan de Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE) — 1745 (10e année de Qianlong) : fondé par collecte des habitants de Sheliao et Houtouzi, vénère le Dieu de la Terre ; prêt d'argent par blocs divinatoires, maximum 600 NT$ ; avec le temple Nanshan Fude de Houlong et le temple Fuan de Checheng, forme les trois grands temples du Dieu de la Terre à Taïwan ; « vin de l'âge adulte du temple Zinan de Sheliao à Zhushan » et « prêt d'argent » inscrits comme biens culturels folkloriques.
+[^5]: [Wikipédia : Temple Zinan de Zhushan](https://zh.wikipedia.org/zh-tw/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE) — Construit en 1745 (10e année de Qianlong) grâce aux dons des résidents de Sheliao et Houpu-zai, dédié à Tudigong (Dieu de la Terre) ; le montant maximal de l'argent de la fortune emprunté par tirage de jetons est de NT$600 ; considéré avec le temple Nanshan Fude et le temple Fu'an Checheng comme l'un des trois grands temples dédiés à Tudigong ; les traditions du « Vin de célébration de Zhushan Sheliao Zinan » et de « l'emprunt d'argent » sont répertoriées comme patrimoine culturel folklorique.
 
-[^6]: [Taiwan Panorama : Voir Zhushan — l'école de revitalisation de petite ville de He Peijun (Tseng Lan-shu, mai 2019)](https://www.taiwan-panorama.com/Articles/Details?CatId=10&Guid=f9d2d545-4a2d-4811-a4f7-3e0e7216f511) — Cinq à six mille _jia_ de bambouseraies et centre de négoce des années 1970–1980 ; He Peijun : population passée de 80 000 à 50 000, exode post-921 et échangeur contournant le centre ; 2010 : fondation de Petite Ville Création, location 7 000 NT$/mois pour échange compétence/gîte ; 2015 : 5 500 lames de bambou pour rénover le 2e étage de la gare Taixi en Zhuqingting ; 2019 : bus de retour, salon de glaces au rez-de-chaussée ; grappe de jeunes entrepreneurs.
+[^6]: [Magazine Taiwan Guanghua : Voir Zhushan, la théorie de la renaissance des petites villes de He Pei-chun (Tseng Lan-shu, mai 2019)](https://www.taiwan-panorama.com/Articles/Details?CatId=10&Guid=f9d2d545-4a2d-4811-a4f7-3e0e7216f511) — Zhushan possédait cinq à six mille hectares de forêts de bambous et était un centre de distribution de bambou dans les années 1970-80 ; selon He Pei-chun, la population est passée de 80 000 à 50 000 habitants, avec une migration après le séisme de 921 et l'autoroute contournant le centre-ville ; création d'un pôle créatif en ville en 2010, avec un système de logement contre travail (workaway) à NT$7 000 par mois ; en 2015, rénovation du deuxième étage de la gare de Taixi en jardin de bambou avec 5 500 lattes de bambou ; en 2019, rétablissement des lignes de bus et ouverture de la boutique de glaces Taixi ; pôle d'entrepreneuriat pour les jeunes.
 
-[^7]: [Wikipédia : Huang Tushan](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — 1926 : né dans le Nantou, 1939 : intègre l'école de transmission de l'artisanat du bambou du district de Zhushan, disciples d'Ikeda et Futagami ; 1964 : entre au centre d'artisanat du Nantou (aujourd'hui Centre national de recherche et de développement de l'artisanat de Taïwan) ; 2008 : Prix national de l'artisanat, 2010 : détenteur de l'art traditionnel important « tressage de bambou » ; 23 décembre 2020 : décédé à 94 ans.
+[^7]: [Wikipédia : Huang Tu-shan](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — Né à Nantou en 1926, admis à l'école d'artisanat du bambou de la préfecture de Zhushan en 1939, apprenti auprès d'Ikeda et Ershen ; a travaillé à l'Institut de recherche artisanale de Nantou (actuel Centre national de recherche et de développement de l'artisanat de Taïwan) à partir de 1964 ; Prix national de l'artisanat en 2008, conservateur des arts traditionnels importants de la vannerie de bambou en 2010 ; décédé le 23 décembre 2020 à l'âge de 94 ans.
 
-[^8]: [Wikipédia : Séisme du 21 septembre 1999](https://zh.wikipedia.org/zh-tw/921%E5%A4%A7%E5%9C%B0%E9%9C%87) — Faille de Chelungpu s'étendant du secteur de Tongtou dans le Nantou vers le nord en passant par Zhushan ; cite le _Mémorial du séisme du 21 septembre à Zhushan_ du bureau du bourg : 118 morts, 49 blessés graves, 2 711 maisons entièrement effondrées, 2 973 partiellement, maisons de la route Jishan toutes détruites, ~30 foyers de la Nouvelle ville de Yushan entièrement effondrés ; parc de préservation de la faille ouvert le 30 janvier 2013.
+[^8]: [Wikipédia : Séisme de 921](https://zh.wikipedia.org/zh-tw/921%E5%A4%A7%E5%9C%B0%E9%9C%87) — La faille de Chelongpu s'étend du nord de Tongtou (Nantou) vers le nord en passant par Zhushan ; citation du document officiel de la mairie de Zhushan « Chronique du séisme de 921 à Zhushan » : 118 décès dans la ville, 49 blessés graves, 2 711 maisons totalement détruites et 2 973 partiellement détruites ; toutes les maisons des routes de montagne de Jishan ont été anéanties, environ trente foyers à Yushan Xincheng ont été totalement détruits ; le parc de préservation de la faille de Chelongpu a été inauguré le 30 janvier 2013.
 
-[^9]: [Global Views Monthly : La plus belle maison d'hôtes de Taïwan — « La Cour du ciel » entre montagne et forêt (22-03-2014)](https://www.gvm.com.tw/article/25835) — La Cour du ciel à Dashan, Zhushan, fondée en 2005, ancienne _sanheyuan_ centenaire à l'abandon, restaurée par He Peijun et son cousin Gu Mengwei (古孟偉).
+[^9]: [Magazine View : La plus belle maison d'hôtes de Taïwan, « Le jardin du ciel » entre montagne et forêt (22-03-2014)](https://www.gvm.com.tw/article/25835) — Le Jardin du Ciel est situé dans la zone de Da'an à Zhushan ; fondé en 2005, il s'agissait auparavant d'une vieille demeure centenaire abandonnée, restaurée à la main par He Pei-chun et son cousin Gu Meng-wei.
 
-[^10]: [Future City @ Commonwealth : L'ancienne gare transformée en salon de glaces, attirant 600 personnes en échange compétence/gîte en montagne (08-10-2019)](https://futurecity.cw.com.tw/article/1002) — Partage de He Peijun au Salon de l'innovation en gouvernance urbaine : première année 600+ participants, 12 micro-films, 4 produits culturels créatifs, 2 sites web ; plus de 5 500 lames de bambou pour rénover le restaurant du 2e étage, salon de glaces au 1er ; les bus reviennent à la gare.
+[^10]: [Future City @天下 : Une ancienne gare transformée en boutique de glaces, attirant 600 personnes pour un séjour en village (08-10-2019)](https://futurecity.cw.com.tw/article/1002) — Partage de He Pei-chun lors d'un salon sur l'innovation de la gouvernance urbaine : spécialisé dans le système de logement contre travail avec plus de 600 participants la première année, réalisation de 12 micro-films, 4 produits créatifs et 2 sites web ; rénovation du restaurant au deuxième étage et de la boutique de glaces au premier étage de la gare avec plus de 5 500 lattes de bambou ; retour des bus à la gare.

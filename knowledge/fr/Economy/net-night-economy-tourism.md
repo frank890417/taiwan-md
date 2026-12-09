@@ -1,22 +1,30 @@
 ---
-title: "NET : De l'inventaire d'exportation à la garde-robe nationale, le mystère de cette marque de vêtements locale"
-description: "Fondé en 1991, NET a commencé par les stocks d'exportation du 'Shopping Center de Keelung', et il a résisté pendant trente ans face à la concurrence de la fast fashion. Il n'est pas seulement l'une des marques de vêtements locales avec le plus grand nombre de magasins sur toute Taïwan ; grâce à ses 15 années de « dons en magasin » et au récent litige de propriété concernant le Plaza Est de Keelung, il est devenu un mythe commercial chargé d'émotion pour les Taïwanais."
+title: "NET : de l'inventaire d'exportation au garde-robe nationale, la marque de vêtements locale la plus mystérieuse"
+description: "À la fin des années 1960, Huang Teng-long, issu d'une famille d'agriculteurs de Dongshi dans le comté de Yunlin, a fondé le « Marché des Ménagères » à Keelung pour vendre les stocks d'exportation restants. En 1991, il a créé sa propre marque, NET, avec son premier magasin situé sur Nanjing East Road à Taipei, avant de renommer intégralement le Marché des Ménagères en 1993. Après l'arrivée des marques internationales de fast-fashion à Taïwan, l'entreprise a repris en 2019 l'ancien restaurant emblématique de l'East District, Yongfu Lou, pour un loyer mensuel de NT$3,2 millions ; en 2024, son chiffre d'affaires a dépassé les NT$8 milliards. Depuis 2009, chaque année avant le Nouvel An lunaire, l'enseigne ferme ses portes pendant une heure pour servir spécifiquement les enfants issus de familles défavorisées. Début 2024, elle s'est retrouvée engagée dans une bataille juridique avec la municipalité de Keelung concernant les droits de propriété du Keelung East Coast Plaza."
 date: 2026-07-22
-author: 'Taiwan.md Contributors'
 category: 'Economy'
+tags:
+  [
+    'NET',
+    'Marque taïwanaise',
+    "Industrie de l'habillement",
+    'Entreprise sociale',
+    'Keelung East Coast Plaza',
+  ]
 subcategory: '企業列傳'
-tags: ['NET', '台灣品牌', '服飾產業', '社會企業', '基隆東岸廣場']
-readingTime: 28
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-07-22
 lastHumanReview: false
-featured: false
+readingTime: 28
+relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/NET.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:34ffbb88716e1c90'
 sourceBodyHash: 'sha256:401833a7ed0b48dd'
-translatedAt: '2026-07-23T23:06:51+08:00'
+translatedAt: '2026-12-09T03:14:20.741472+00:00'
 ---
 
 > **Aperçu de 30 secondes :** La marque de vêtements locale taïwanaise NET (Zhu Fu Clothing) est née du « Shopping Center » des années 1960. Sous la direction de son fondateur, Huang Teng-lung, elle a réussi à survivre après l'arrivée des géants internationaux tels qu'Uniqlo et Zara. Ce qui rend NET le plus célèbre n'est pas tant son design, mais sa responsabilité sociale discrète mais profonde : 15 années consécutives consacrées à « acheter des vêtements pour les nécessiteux ». Cependant, cette entreprise habituellement discrète est récemment entrée en conflit juridique avec le gouvernement concernant la propriété du Plaza Est de Keelung, révélant une essence de marque « douce mais résiliente ».

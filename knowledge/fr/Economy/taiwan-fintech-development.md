@@ -1,15 +1,16 @@
 ---
-title: "L'évolution de la FinTech à Taïwan"
-description: "Un prodige de Wall Street revient à Taïwan pour fonder un service de paiement mobile ; neuf ans plus tard, l'entreprise est saisie et les comptes ne contiennent pas même mille dollars — ce n'est pas seulement l'histoire d'un homme, mais celle d'une décennie technologique entre « ouverture » et « perte de contrôle »."
+title: 'Développement de la technologie financière à Taïwan'
+description: "En juillet 2025, les tribunaux ont saisi la société mère de Jiekou Pay, dont le solde cumulé sur cinq comptes bancaires était inférieur à NT$1 000. Le fondateur est Hu Yijia, surnommé par les médias le « prodige de Wall Street », qui est revenu s'installer à Taïwan pour entreprendre en 2015. Au cours de cette même décennie, Taïwan a adopté la première loi spécialisée d'Asie, le « Règlement sur l'expérimentation de l'innovation technologique financière », instaurant un bac à sable réglementaire. D'ici fin 2025, le nombre d'utilisateurs de comptes de paiement électronique atteindra 34,45 millions, tandis que les pertes cumulées des trois banques exclusivement numériques dépasseront NT$9 milliards. Une réglementation trop souple pourrait engendrer un nouveau Jiekou, tandis qu'une réglementation trop stricte étoufferait l'innovation dans le bac à sable."
 date: 2026-04-06
 category: 'Economy'
 tags:
   [
+    'Technologie financière',
     'FinTech',
     'Banque numérique',
     'Paiement mobile',
     'Bac à sable réglementaire',
-    'Banque purement en ligne',
+    'Banque exclusivement numérique',
     'Paiement électronique',
   ]
 subcategory: '金融與科技'
@@ -21,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣金融科技發展.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4a1f10aaddce056e'
 sourceBodyHash: 'sha256:7f55fdd7f7687d07'
-translatedAt: '2026-09-17T22:53:23.092353+00:00'
+translatedAt: '2026-12-09T02:59:23.572718+00:00'
 ---
 
 # L'évolution de la FinTech à Taïwan
