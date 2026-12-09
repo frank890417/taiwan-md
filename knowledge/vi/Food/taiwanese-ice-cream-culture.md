@@ -1,26 +1,26 @@
 ---
-title: 'Văn hóa đồ lạnh tại Đài Loan'
-description: 'Sự yêu thích của người Đài Loan đối với các món đồ lạnh là hiếm thấy trên thế giới, ngay cả vào mùa đông các cửa hàng vẫn luôn tấp nập khách ra vào. Nền văn hóa này có thể bắt nguồn từ việc du nhập kỹ thuật làm đá trong thời kỳ Nhật thuộc, trải qua quá trình phổ biến của đá bào sau chiến tranh và sự xuất hiện của tuyết hoa băng (snow ice) theo thời đại. Tại Đài Trung, Trần Khê đã tham khảo món bốn loại trái cây của Nhật Bản để phát triển nên món đá đậu ngọt (honey bean ice), trong khi đá xoài Ngọc Tỉnh đã vang danh khắp thế giới, thậm chí còn thúc đẩy ngành ngư nghiệp làm lạnh và bảo quản đá; đây là một lịch sử tiến hóa với những cột mốc thời gian cụ thể có thể truy nguyên.'
+title: 'Văn hóa món lạnh Đài Loan'
+description: 'Mặc dù nhiệt độ chỉ 10 độ C trong mùa đông, các tiệm bán món lạnh tại Đài Loan vẫn đông khách. Kỹ thuật chế biến đá lạnh được du nhập bởi người Nhật trong thời kỳ Nhật trị, loại đá bào sớm nhất là đá bào trơn; năm 1938, Trần Khê bán kem đậu ngọt trên xe đẩy quanh ga tàu Đài Trung, năm 1946, Trần Đức Vượng bán đá lạnh trên xe đẩy, sau này thành tiệm Nhất Trung Phong Nhân. Thập niên 1980, đá tuyết thay đổi cách bào bằng khối đá, kết cấu mịn màng như bông tuyết; năm 1997, tiệm đá lạnh trên phố Vĩnh Khánh làm món đá xay xoài tươi thành món đặc sản, sau khi khởi động lại năm 2012, chuỗi tiệm mở rộng đến Trung Quốc, Nhật Bản và Mỹ. Hình thức thay đổi, nhưng niềm say mê ăn đá lạnh đến cùng không hề thay đổi.'
 date: 2026-03-19
 category: 'Food'
-tags: ['đồ lạnh', 'đá xoài', 'tuyết hoa băng', 'đá bào', 'ICE MONSTER']
+tags: ['Món lạnh', 'Đá xay xoài', 'Đá tuyết', 'Đá bào', 'ICE MONSTER']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/taipei-mango-shaved-ice.webp'
-imageAlt: 'Đá xoài tại Đài Bắc'
+imageAlt: 'Đá xay xoài tại Đài Bắc'
 imageCredit: 'SuperMidget（English Wikivoyage） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_mangguobing.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣冰品文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:27df03c894312c34'
 sourceBodyHash: 'sha256:4ecce4b2cd02de2a'
-translatedAt: '2026-10-15T23:42:03.539638+00:00'
+translatedAt: '2026-12-09T05:48:39.332313+00:00'
 ---
 
 # Văn hóa đồ lạnh của Đài Loan
