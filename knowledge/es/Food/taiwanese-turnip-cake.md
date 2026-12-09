@@ -1,16 +1,16 @@
 ---
-title: 'Baklava de rábano: De los rituales de la dinastía Ming a los desayunos bajo los árboles'
-description: 'Cómo un baklava de rábano pasó de ser ofrenda festiva a desayuno cotidiano: el sabor de Taiwán donde convergen el arroz inlai, las tiendas de kua locales y tres siglos de tradición.'
+title: 'Pastel de rábano: desde los rituales de Koxinga hasta la memoria del arroz en el desayuno bajo los árboles'
+description: 'Rábano blanco, arroz local y agua son los ingredientes básicos del tradicional pastel de rábano taiwanés. En taiwanés, al rábano se le llama «caitou», por lo que al pastel también se le conoce como «caitou guo». El rábano blanco simboliza la buena suerte, mientras que el término «pastel» (gao) se utiliza por su homofonía para desear un progreso constante. Según las tradiciones locales, los descendientes utilizaban estos pasteles en los rituales de adoración a Zhu Shugui durante el final del periodo de Koxinga, y la técnica se introdujo más abiertamente en el mercado durante la ocupación japonesa. Desde la tienda Lin Zhen, establecida en Dadaocheng (Taipéi) en 1964, pasando por las planchas de fritura bajo los árboles en Douliu (Yunlin), hasta los pasteles de rábano que aún se cocinan al vapor con leña en Emei (Hsinchu), este alimento a base de arroz ha pasado de ser una ofrenda festiva a un producto de mercado y un clásico del desayuno.'
 date: 2026-08-20
 category: 'Food'
 tags:
   [
-    'baklava de rábano',
-    'kuei de rábano',
-    'alimentos de arroz',
+    'pastel de rábano',
+    'caitou guo',
+    'alimentos a base de arroz',
     'gastronomía festiva',
-    'desayunos en Taiwán',
-    'cultura kuei',
+    'desayuno taiwanés',
+    'cultura de los pasteles de arroz',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
 image: '/article-images/food/luobogao-turnip-cake-2020.webp'
-imageAlt: 'Pastel de nabo (蘿蔔糕)'
+imageAlt: 'Pastel de rábano'
 imageCredit: 'Rick888chen / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%98%BF%E8%94%94%E7%B3%95.jpg'
@@ -27,10 +27,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蘿蔔糕.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:bfc99220dad6565a'
 sourceBodyHash: 'sha256:a28947ebbfc382fe'
-translatedAt: '2026-11-07T00:24:01.654619+00:00'
+translatedAt: '2026-12-09T05:41:30.355270+00:00'
 ---
 
 # Baklava de rábano: De los rituales de la dinastía Ming a los desayunos bajo los árboles
