@@ -1,6 +1,6 @@
 ---
-title: 'Đài Loan tản văn: Cảnh quan văn học bị đảo ngược bởi các nhà văn nữ'
-description: 'Từ quê hương nước ngoài đến nhận diện bản địa, từ trí tuệ nam giới đến bối cảnh văn học do phụ nữ lãnh đạo. Trong nửa thế kỷ, dạng thức văn học gần gũi nhất với cuộc sống nhưng khó định nghĩa nhất, làm sao trở thành người mang ký ức cảm xúc của người Đài Loan?'
+title: 'Tản văn Đài Loan'
+description: 'Năm 1954, Kỳ Quân đã xuất bản tập tản văn đầu tiên mang tên «Cầm Tâm», chuyên viết về những món ăn mẹ nấu, những câu chuyện phiếm của hàng xóm và những thức quà vặt thời thơ ấu, chứng minh rằng những điều nhỏ nhặt cũng có thể chứa đựng tình cảm sâu sắc và ký ức văn hóa. Kể từ đó, từ Lâm Hải Âm, Lâm Văn Nguyệt, Trương Hiểu Phong cho đến Giản Tranh, các nữ tác giả đã dẫn dắt hình thức văn học gần gũi với đời thường nhất này. Bên cạnh những ghi chép về cuộc sống, còn có lối viết về thiên nhiên của Lưu Khắc Tương, Ngô Minh Ích cùng văn học ẩm thực của Tiêu Đồng, Thái Châu Nhi; tính thân mật như thư từ nhật ký cùng sự nâng đỡ của văn hóa phụ bản chính là nguyên nhân sâu xa dẫn đến sự chuyển dịch giới tính này.'
 date: 2026-03-24
 category: 'Art'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Tản văn',
     'Văn học',
     'Lịch sử văn học Đài Loan',
-    'Nhà văn nữ',
-    'Văn viết đời sống',
-    'Văn viết tự nhiên',
+    'Nữ tác giả',
+    'Ghi chép đời thường',
+    'Viết về thiên nhiên',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣散文.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:9f56c23ee6489760'
 sourceBodyHash: 'sha256:2c9c292fec3fdb34'
-translatedAt: '2026-11-17T22:16:37.164449+00:00'
+translatedAt: '2026-12-09T09:55:12.272446+00:00'
 ---
 
 # Đài Loan tản văn: Cảnh quan văn học bị đảo ngược bởi các nhà văn nữ
