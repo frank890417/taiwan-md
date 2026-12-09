@@ -1,16 +1,16 @@
 ---
-title: "Le gâteau de radis : de l'offrande sous les Ming-Zheng au petit-déjeuner sous le grand arbre, mémoire d'un mets de riz"
-description: "Comment un gâteau de radis est passé d'offrande du Nouvel An à petit-déjeuner quotidien : la saveur de Taïwan née de la rencontre du riz indigène, des boutiques de gâteaux de riz locales et de trois cents ans de transmission"
+title: 'Gâteau de radis : des sacrifices à Koxinga aux souvenirs de petit-déjeuner sous les grands arbres'
+description: "Le radis blanc, le riz local et l'eau sont les ingrédients de base du gâteau de radis traditionnel taïwanais. En taïwanais, le radis est appelé « caitou », et le gâteau est souvent nommé « caitou kue ». Le radis blanc symbolise la chance, tandis que le mot « gâteau » est utilisé pour son homophonie évoquant une ascension constante. Selon les traditions locales, les descendants utilisaient ces gâteaux pour honorer Zhu Shugui à la fin de l'ère de Koxinga, et ce savoir-faire n'est devenu plus largement commercial qu'à l'époque coloniale japonaise. Des boutiques comme Lin Zhen Kue Hsing établie en 1964 à Dadaocheng (Taipei), aux poêles sous les grands arbres de Douliu (Yunlin), jusqu'aux gâteaux de radis encore cuits à la vapeur au bois à Emei (Hsinchu), cet aliment à base de riz est passé des tables d'offrandes des fêtes traditionnelles aux marchés et aux stands de petit-déjeuner."
 date: 2026-08-20
 category: 'Food'
 tags:
   [
     'gâteau de radis',
-    'chhài-thâu-kóe',
-    'mets de riz',
-    'cuisine du Nouvel An',
+    'caitou kue',
+    'aliments à base de riz',
+    'alimentation festive',
     'petit-déjeuner taïwanais',
-    'culture du gâteau de riz',
+    'culture du kue',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -27,10 +27,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蘿蔔糕.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:bfc99220dad6565a'
 sourceBodyHash: 'sha256:a28947ebbfc382fe'
-translatedAt: '2026-11-07T04:18:24.459037+00:00'
+translatedAt: '2026-12-09T05:41:44.470904+00:00'
 ---
 
 # Le gâteau de radis : de l'offrande sous les Ming-Zheng au petit-déjeuner sous le grand arbre, mémoire d'un mets de riz

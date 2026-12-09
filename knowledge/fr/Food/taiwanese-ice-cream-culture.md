@@ -1,13 +1,13 @@
 ---
-title: 'Culture des desserts glacés à Taïwan'
-description: "La passion des Taïwanais pour les produits glacés est rare dans le monde, les établissements restant bondés même en hiver. Cette culture remonte à l'introduction des techniques de fabrication de glace pendant la période coloniale japonaise, passant par la popularisation de la glace pilée après la guerre et l'apparition de la glace floconneuse (snow ice). De Taichung, Chen Xi s'est inspiré du dessert japonais aux quatre fruits pour développer le « Mame Ice » (glace aux haricots sucrés), tandis que la glace à la mangue d'Yujing a acquis une renommée internationale, influençant même l'industrie de la pêche et de la réfrigération. C'est une histoire d'évolution avec des étapes chronologiques bien définies."
+title: 'La culture des desserts glacés de Taiwan'
+description: 'Même par des hivers à 10 °C, les glaciers de Taiwan restent pleins à craquer. La technique de fabrication de glace a été introduite par les Japonais durant l’époque coloniale japonaise ; le premier « bao bing » (glace pilée) était de la glace nature. En 1938, Chen Xi vendait de la glace aux haricots sucrés en poussant son chariot près de la gare de Taichung ; en 1946, Chen De-wang vendait de la glace en chariot, ce qui devint plus tard le célèbre « Yizhong Fengren Ice ». Dans les années 1980, la « neige glacée » a remplacé la glace pilée par des blocs de glace, offrant une texture fine et dense comme des flocons de neige ; en 1997, le glacier de la rue Yongkang a fait de la glace à la mangue fraîche sa spécialité, et après un nouveau départ en 2012, il s’est étendu en Chine, au Japon et aux États-Unis. Les formes évoluent, mais l’obsession de savourer la glace jusqu’à la dernière cuillère n’a pas changé.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
     'desserts glacés',
     'glace à la mangue',
-    'glace floconneuse',
+    'neige glacée',
     'glace pilée',
     'ICE MONSTER',
   ]
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_mangguobing.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣冰品文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:27df03c894312c34'
 sourceBodyHash: 'sha256:4ecce4b2cd02de2a'
-translatedAt: '2026-10-15T20:15:10.523433+00:00'
+translatedAt: '2026-12-09T05:47:58.180545+00:00'
 ---
 
 # La culture des desserts glacés à Taïwan

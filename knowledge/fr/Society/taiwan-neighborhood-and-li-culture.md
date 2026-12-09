@@ -1,15 +1,15 @@
 ---
-title: 'Communautés et culture des quartiers à Taïwan'
-description: "Le quartier (li) est la plus petite cellule de la société démocratique taïwanaise : le chef de quartier convoque les résidents pour des réunions, les chefs de voisinage informent les habitants de porte en porte, et l'université communautaire propose des cours dans la salle de classe voisine. Cet article part du système de base des quartiers et voisinages, retrace le mouvement de création communautaire et les expérimentations des universités communautaires, pour observer comment la participation citoyenne est passée d'une réception passive à une transformation active, et comment ce réseau local soutient la résilience sociale de Taïwan."
+title: 'Culture communautaire et de quartier à Taiwan'
+description: "Un village compte quelques centaines à quelques milliers d'habitants. Le chef de village est élu directement par les résidents pour un mandat de quatre ans, renouvelable sans limite de mandats. Le chef de quartier est un poste non rémunéré ; lors des typhons, il fait du porte-à-porte pour s'inquiéter des personnes âgées vivant seules. Depuis 1994, la politique de construction communautaire encourage les résidents à proposer leurs propres initiatives. En 1998, la première université communautaire de Taiwan a été créée dans le district de Wenshan à Taipei. Certains gouvernements locaux ouvrent ensuite une partie de leur budget aux propositions et aux votes des résidents. Le vieillissement de la population, le manque de ressources et la politisation sont les défis auxquels le développement communautaire est confronté."
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'système de quartiers et voisinages',
-    'création communautaire',
-    'université communautaire',
-    'participation citoyenne',
-    'autonomie locale',
+    'Système des villages et des quartiers',
+    'Construction communautaire',
+    'Université communautaire',
+    'Participation citoyenne',
+    'Autonomie locale',
   ]
 subcategory: '社會運動'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣社區與里文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:d3e50c45b46c2a95'
 sourceBodyHash: 'sha256:7ec3aa6a3ad15e3e'
-translatedAt: '2026-10-15T19:12:40.722590+00:00'
+translatedAt: '2026-12-09T05:18:03.905744+00:00'
 ---
 
 # La culture des quartiers (Li) à Taïwan
