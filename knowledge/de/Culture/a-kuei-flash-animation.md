@@ -1,16 +1,16 @@
 ---
-title: 'Aguai-Animation: Wie eine Flash-Figur in Computersachen, Plattenläden und Epidemiebotschaften Taiwans landete'
-description: '1999 erstellte Zhang Ronggui mit Chun Shui Tang die Flash-Animation Aguai. Von Weiterleitungsvideos über Musik, Film und japanische Websites bis hin zu SARS-Präventionskampagnen. Die Frage, die Aguai hinterlässt: Wenn eine Website nicht mehr aktualisiert wird, wie bleibt eine Internetfigur im taiwanesischen Gedächtnis lebendig?'
+title: 'Ah-Gui Animation: Wie eine Flash-Figur in Taiwans Informatikunterricht, Musikindustrie und Pandemie-Prävention Einzug hielt'
+description: 'Im Jahr 1999 gründete Chang Jung-gui Chun Shui Tang Technology & Entertainment und erschuf mit Flash den Charakter Ah-Gui – ein rundes Gesicht mit einer markanten Stimme. Die kurzen Animationen, die man in wenigen Minuten ansehen konnte, ließen sich leicht unter Mitschülern teilen. Im Jahr 2001 wurde die CD „Ah-Guis Paradies“ veröffentlicht; bei der Kampagne „Eine Stimme pro Person zur Rettung der Geisel“ wurde über das Schicksal des Charakters per Online-Voting entschieden, was den Server mehrfach an seine Belastungsgrenzen brachte. Ah-Gui trat zudem im Film „Ah-Gui schlägt dich“ auf, lancierte Websites in Japan und China und lehrte Kinder 2003 mit dem „Ah-Gui SARS-Überlebenshandbuch“ das Tragen von Masken, Händewaschen und das Messen der Ohrtemperatur. Obwohl die offizielle Website heute nicht mehr aktualisiert wird, erkennen viele Menschen den Charakter noch an seiner Stimme und einigen kurzen Clips wieder.'
 date: 2026-09-02
 category: 'Culture'
 tags:
   [
-    'Aguai-Animation',
+    'Ah-Gui Animation',
     'Flash',
     'Chun Shui Tang',
-    'Zhang Ronggui',
+    'Chang Jung-gui',
     'Internetkultur',
-    'taiwanesische Animation',
+    'Taiwanische Animation',
   ]
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '「全球首部全 Flash 電影」與「亞洲十大傑出人物」均以資料來源的記錄方式保守轉述，避免把跨來源的宣稱寫成無爭議定論。'
   whos_pushing_back: '熟悉 Flash 歷史的人可能認為阿貴的技術創新被高估。保存研究者也會提醒，官方網站停止更新後，社群記憶不能代替原始檔案。'
 translatedFrom: 'Culture/阿貴動畫.md'
-sourceCommitSha: '8730173b1'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:e24d7260c5b6a2bc'
 sourceBodyHash: 'sha256:00444a759deb7a89'
-translatedAt: '2026-09-13T00:44:08+08:00'
+translatedAt: '2026-12-09T01:34:21.300476+00:00'
 ---
 
 > **30-Sekunden-Überblick:** 1999 erstellte Zhang Ronggui mit Chun Shui Tang die Flash-Animation Aguai. Diese Figur mit rundem Gesicht und unverwechselbarer Stimme zog zunächst durch Internet-Clips, später in Online-Spiele, Musik, Film und japanische Websites ein – und 2003 wurde sie sogar zur Hauptfigur in SARS-Präventionskampagnen. Das Bleibende an Aguai ist nicht, dass sie überall präsent war, sondern dass sie Taiwankind das erste Mal sehen ließ: eine Internetfigur kann vom Publikum gemeinsam großgezogen werden – und kann danach nur noch als Stimme und Fragmente existieren. [^1] [^2] [^3]

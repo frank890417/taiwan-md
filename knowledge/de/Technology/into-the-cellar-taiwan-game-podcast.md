@@ -1,18 +1,18 @@
 ---
-title: 'Nicht in den Keller, wie könnte man schlafen? – Dreißig Jahre der taiwanesischen Spiele-Community'
-description: 'Ende der 1990er war eine Website mit schwarz-weißem Text voller taiwanesischer Einzelspieler-Spiele-Tipps und Tricks – die Spieler nannten sie „Keller“. Dann kam Gamebase. Dann kam Bahamut. Drei Namen, drei Ära, ein Weg von der Modemverbindung zu 6 Millionen Mitgliedern.'
+title: 'Ohne das Dungeon kann man nicht schlafen: Dreißig Jahre der taiwanesischen Gaming-Community'
+description: 'Ende der 1990er Jahre, nachdem das 56K-Modem aufgehört hatte zu piepen, erschien das „Dungeon“ mit weißem Text auf schwarzem Grund auf dem Bildschirm. Laut Schätzungen von PTT-Nutzern enthielt es Walkthroughs für 90 % der Spiele auf dem taiwanesischen PC-Markt. Um das Jahr 2005 war das Dungeon ohne Vorankündigung nicht mehr erreichbar; die im Jahr 2000 gestartete Gaming Base hielt etwa fünf Jahre lang den Thron, bevor sie durch Website-Umgestaltungen und Hackerangriffe scheiterte; Bahamut, das 1996 als BBS der Central University begann und am ersten Tag 247 Nutzer verzeichnete, überschritt im Jahr 2025 die Marke von 6 Millionen Mitgliedern. Das Überleben einer Community hängt davon ab, wer bereit ist, dauerhaft zu bleiben, und hat wenig damit zu tun, wer zuerst da war.'
 date: 2026-04-23
 category: 'Technology'
 tags:
   [
-    'Keller',
-    'Gamebase',
+    'Dungeon',
+    'Gaming Base',
     'Bahamut',
-    'Spiele-Community',
+    'Gaming-Community',
     'BBS',
-    'Chen Chien-hung',
+    'Chen Jian-hong',
     'GNN',
-    'Taiwan-Spiele',
+    'Taiwanische Spiele',
   ]
 subcategory: '社群與數位文化'
 author: 'zaious'
@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/不入地窖焉能睡覺.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d882a7c06037e89c'
 sourceBodyHash: 'sha256:abaef255e91e930b'
-translatedAt: '2026-09-11T12:47:23+08:00'
+translatedAt: '2026-12-09T01:51:14.235077+00:00'
 ---
 
 > Die Online-Siedle des taiwanesischen Spiele-Players wechselten in dreißig Jahren drei Mal den Standort. Der „Keller" der späten 1990er war ein schwarzer Schatz voller Geheimnisse; das „Gamebase" von 2000 war der erste chinesische Spiele-Einstiegspunkt; der 1996 von der Nationalen Zentralen Universität heraufgezüchtete „Bahamut" erreichte 2025 die 6-Millionen-Marke und wurde zu einer der fünf meistbesuchten Websites Taiwans. Diese drei Namen markieren die migrationsroute der taiwanesischen Spiele-Community vom Modem-Zeitalter ins mobile Zeitalter und bezeugen eine Wahrheit: Die Gemeinschaft lebt oder stirbt nicht nach dem, wer zuerst kommt, sondern nach dem, wer bleibt.

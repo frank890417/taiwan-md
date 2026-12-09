@@ -1,14 +1,14 @@
 ---
 title: 'Taiwanische Stadtviertel- und Nachbarschaftskultur'
-description: 'Das Viertel (Li) ist die kleinste Zelle der demokratischen Gesellschaft Taiwans: Der Viertelvorsteher beruft Bewohnerversammlungen ein, Nachbarschaftsleiter informieren von Tür zu Tür, und in den Gemeinschaftsuniversitäten im Nachbarhaus findet Unterricht statt. Dieser Artikel beginnt beim kleinsten System aus Vierteln und Nachbarschaften, betrachtet die Bewegung des Community Building sowie die Experimente der Gemeinschaftsuniversitäten und zeigt auf, wie sich bürgerschaftliches Engagement von passiver Annahme zu aktiver Gestaltung wandelt und wie dieses Basisnetzwerk die gesellschaftliche Resilienz Taiwans stützt.'
+description: 'Ein Viertel (Li) beherbergt hunderte bis tausende Einwohner. Der Viertelvorsteher wird direkt von den Bewohnern gewählt, hat eine Amtszeit von vier Jahren und kann ohne Begrenzung der Amtszeiten wiedergewählt werden. Die Nachbarschaftsleiter sind ehrenamtlich tätig und kümmern sich bei Taifunen von Haus zu Haus um alleinlebende Senioren. Seit der Einführung der Politik zur Gemeinschaftsbildung im Jahr 1994 werden die Bewohner ermutigt, eigene Vorschläge einzureichen. 1998 wurde Taiwans erste Community College in der Wenshan-Distrikt von Taipeh gegründet; einige Lokalregierungen stellen zudem Teile ihres Budgets für von Bewohnern vorgeschlagene und per Abstimmung beschlossene Projekte zur Verfügung. Die Überalterung der Bevölkerung, Ressourcenmangel und die Politisierung sind die Herausforderungen, mit denen sich die Gemeinschaftsentwicklung derzeit konfrontiert sieht.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'Viertel- und Nachbarschaftssystem',
-    'Community Building',
-    'Gemeinschaftsuniversität',
-    'Bürgerschaftliches Engagement',
+    'Li-und-Lin-System',
+    'Gemeinschaftsbildung',
+    'Community College',
+    'Bürgerbeteiligung',
     'Lokale Selbstverwaltung',
   ]
 subcategory: '社會運動'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣社區與里文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:d3e50c45b46c2a95'
 sourceBodyHash: 'sha256:7ec3aa6a3ad15e3e'
-translatedAt: '2026-10-15T19:27:21.296315+00:00'
+translatedAt: '2026-12-09T01:47:11.902198+00:00'
 ---
 
 # Taiwanische Gemeinschaft und Dorf-/Nachbarschaftskultur

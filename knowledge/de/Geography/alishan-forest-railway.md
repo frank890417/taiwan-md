@@ -1,12 +1,12 @@
 ---
-title: 'Die Alishan-Waldbahn: Eine 71,6 Kilometer lange Strecke, gebaut für Holz, bewahrt für die Kultur'
-description: 'Die 1906 begonnene und 1912 eröffnete Alishan-Waldbahn transportierte einst Zypressenholz nach Chiayi und stand nach den Taifunen Morakot und Dujuan 15 Jahre still. 2024 nahm sie den Vollbetrieb wieder auf und wandelte sich von einer Holztransportstrecke zu einer Kulturlandschaft. Die eigentliche Frage seit der Wiederaufnahme ist nicht, wie man den Wald bezwingt, sondern wie der Betrieb zwischen Katastrophen, Tourismus und Erhalt fortbestehen kann.'
+title: 'Alishan-Waldbahn: Eine 71,6 Kilometer lange Strecke, die für den Holztransport den Berg hinaufführte und für die Kultur blieb'
+description: 'Von Chiayi auf etwa 30 Metern Höhe steigt die Strecke zum Bahnhof Alishan auf 2216 Meter an. Diese 762-Millimeter-Schmalspurbahn gewinnt Höhe durch Spiralen und Z-förmige Kehren. Sie wurde 1906 gebaut, um Hochgebirgsholz talwärts zu transportieren; Chiayi wurde durch die Holzindustrie als „Holz-Hauptstadt“ bekannt. Der Taifun Morakot 2009 hinterließ 421 Schadensstellen und legte den Betrieb für 15 Jahre still. 2019 wurde die „Alishan-Waldbahn“ als erstes nationales wichtiges Kulturlandschaft Taiwans eingetragen, am 6. Juli 2024 wurde die gesamte Strecke wieder in Betrieb genommen. Eine Bahn, die für die Erschließung des Waldes gebaut wurde, muss heute lernen, das Tempo, die Steigung und die Ungewissheit des Waldes zu respektieren.'
 date: 2026-08-20
 category: 'Geography'
 tags:
   [
     'Alishan',
-    'Waldbahn',
+    'Waldeisenbahn',
     'Kulturlandschaft',
     'Eisenbahn',
     'Chiayi',
@@ -21,17 +21,17 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/阿里山林業鐵路.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:d2f1e34fdbd007bc'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:c3c53ea59f494ff0'
 sourceBodyHash: 'sha256:c28d645ae239af32'
-translatedAt: '2026-11-05T07:46:37+08:00'
+translatedAt: '2026-12-09T01:15:47.804280+00:00'
 ---
 
-> **30-Sekunden-Überblick:** Die Alishan-Waldbahn ist nicht einfach ein Touristenzug, der Passagiere zum Sonnenaufgang bringt. Sie wurde 1906 gebaut, um Hochgebirgsholz talwärts zu transportieren, erreichte 1912 Erwanping und wandte sich erst später dem Personenverkehr und Tourismus zu. Der Taifun Morakot 2009 legte sie für 15 Jahre lahm. Heute verbindet diese 71,6 Kilometer lange Strecke wieder die Chiayi-Ebene, forstwirtschaftliche Siedlungen und den Hochgebirgswald. Wenn eine für die Walderschließung gebaute Bahn zum Kulturgut wird – was bewahren wir dann wirklich: die Schienen oder die gesamte Geschichte des Zusammenlebens von Mensch und Berg?[^1] [^2] [^3]
+> **30-Sekunden-Überblick:** Die Alishan-Waldbahn ist nicht einfach ein kleiner Touristenzug, der Passagiere zum Sonnenaufgang bringt. Sie wurde 1906 begonnen, um Holz aus den Hochgebirgswäldern abzutransportieren, erreichte 1912 zunächst Erwanping und wandte sich erst später allmählich dem Personenverkehr und Tourismus zu. Der Taifun Morakot 2009 legte sie dann für 15 Jahre still. Heute verbindet diese 71,6 Kilometer lange Strecke wieder die Chiayi-Ebene, forstwirtschaftliche Siedlungen und die Hochgebirgswälder. Wenn eine für die Forstwirtschaft gebaute Eisenbahn zum Kulturgut wird, stellt sich die Frage: Was bewahren wir letztlich – die Schienen oder die gesamte Geschichte des Zusammenlebens von Mensch und Berg?[^1] [^2] [^3]
 
-![Alishan-Waldbahnzug](https://upload.wikimedia.org/wikipedia/commons/9/9a/Alishan_Forest_Railway.jpg)
+![Zug der Alishan-Waldbahn](https://upload.wikimedia.org/wikipedia/commons/9/9a/Alishan_Forest_Railway.jpg)
 
-_Abb.: Alishan-Waldbahnzug. Autor Naplee12. CC BY-SA 3.0. Bildseite und Lizenzinformationen siehe [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg).[^9]_
+_Abb.: Zug der Alishan-Waldbahn. Foto: Naplee12. CC BY-SA 3.0. Bildseite und Lizenzinformationen auf [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg).[^9]_
 
 ## Was der Zug zuerst durchquert, ist keine Landschaft, sondern ein Höhenunterschied
 

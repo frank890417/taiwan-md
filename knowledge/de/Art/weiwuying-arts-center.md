@@ -1,15 +1,15 @@
 ---
-title: 'Nationales Kulturzentrum der Künste Wei-Wu-Ying: Wie ein Militärstützpunkt zur Bühne ohne Mauer wurde'
-description: '1992 zogen zivile Initiativen das ehemalige Militärgelände Wei-Wu-Ying in Kaohsiung zurück in die öffentliche Debatte; am 13. Oktober 2018 eröffnete das nach 15 Jahren und 10,75 Milliarden New Taiwan Dollar errichtete Projekt. Vier Hallen liegen unter einem Dach, das wie ein Banyanenbaum aussieht – doch die wahre Frage des Gebäudes ist, ob Kunst vor dem Kauf eines Tickets schon Teil des städtischen Alltags sein kann.'
+title: 'Nationales Kunst- und Kulturzentrum Weiwuying: Wie ein Militärlager zu einem Theater ohne Mauern wurde'
+description: '1992 war das Weiwuying in Fengshan, Kaohsiung, noch ein militärisches Areal, das durch hohe Mauern von der Stadt getrennt war. Die Zivilgesellschaft initiierte die „Südliche Grüne Revolution“, um einen städtischen Park und ein internationales Aufführungszentrum im Süden zu fordern. Am 13. Oktober 2018 wurde nach 15 Jahren Bauzeit und Kosten von etwa NT$10,75 Milliarden das Nationale Kunst- und Kulturzentrum eröffnet. Die niederländische Architektin Francine Houben ließ sich von einem alten Banyanbaum inspirieren und schuf ein Dach aus 4.560 Metallplatten, das Opernhaus, Konzerthaus, Schauspielhaus und Aufführungssaal vereint; die vier Säle bieten insgesamt 5.984 Plätze. Der Banyanplatz unter dem Dach ist rund um die Uhr geöffnet, und die Menschen kommen schon vor dem Ticketkauf zum Spazieren und Tai-Chi-Training.'
 date: 2026-08-14
 category: 'Art'
 tags:
   [
-    'Wei-Wu-Ying',
+    'Weiwuying',
     'Kaohsiung',
     'Architektur',
-    'Darstellende Künste',
-    'Kulturrecht',
+    'Darstellende Kunst',
+    'Kulturelle Teilhabe',
   ]
 subcategory: '表演藝術'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'Art/衛武營.md'
-sourceCommitSha: '7fddc5077'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:839c2636244d1802'
 sourceBodyHash: 'sha256:55b6ef5e6d0d8a5c'
-translatedAt: '2026-09-14T00:53:36+08:00'
+translatedAt: '2026-12-09T01:25:38.658861+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Das Nationales Kulturzentrum der Künste Wei-Wu-Ying befindet sich in Kaohsiungs Stadtbezirk Fengshan; sein Vorläufer war ein streng bewachtes Militärgelände, das am 13. Oktober 2018 offiziell eröffnet wurde. Es verfügt über eine Oper, ein Konzertsaal, ein Theater und einen Veranstaltungssaal, doch es hat sich nicht als Käseckel verwandelt, das nur mit einem Ticket betreten werden kann: Der Banyanenplatz unter dem Dach teilt sich Spazierengehen, Taiji, Yoga, ein öffentliches Klavier und Auftritte. Die wahre Herausforderung dieses Gebäudes war nie, wie viele Zuschauer es fassen kann, sondern wie ein staatliches Kulturzentrum wirklich von der Stadt genutzt wird.

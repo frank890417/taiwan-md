@@ -1,15 +1,15 @@
 ---
-title: 'Taiwans Trinkwasser: Das hundertjährige Ingenieurswerk hinter dem Wasserhahn und die Sorge vor Dürre'
-description: '1885 bohrten Menschen in Taipeh Brunnen, filterten und desinfizierten Wasser; 2026 nehmen wir den Wasserhahn noch immer als Hintergrundgeräusch hin. Von den Wasserleitungen der japanischen Kolonialzeit über die Gründung der Taiwan Water Corporation 1974 bis zu Dürre, Wasserverlusten und Verschmutzung der Rohwasserquellen fragt dieser Artikel nach einer alltäglichen, doch nicht selbstverständlichen Sache: Wie viel öffentliche Ingenieursleistung muss ein Wassertropfen durchlaufen, damit er pünktlich erscheint, wenn man den Hahn aufdreht.'
+title: 'Taiwans Trinkwasserversorgung: Das hundertjährige Ingenieurwerk hinter dem Wasserhahn und die Dürreangst'
+description: 'In der frühen Nachkriegszeit lag die landesweite Versorgungsrate mit Leitungswasser bei etwa 10 % und erreichte 2013 93,1 %. Taipeis öffentliche Wasserversorgung begann in der Ära Liu Mingchuan (1885–1890) mit dem Bohren von Brunnen, Filtration und Desinfektion innerhalb der Stadtmauern. Darauf folgte 1907 das Wasserversorgungsprojekt am Xindian-Fluss, bis 1974 die 128 Wasserwerke der Provinz zusammengelegt wurden und die Taiwan Water Corporation gegründet wurde. Hinter dem Wasserhahn verbergen sich auch Leitungen mit einer Leckrate von 13,10 % (2022), die Zuteilungsentscheidungen in Dürrezeiten sowie die Tatsache, dass fast ein Viertel der Entnahmestellen im Oberlauf nicht in Schutzgebiete für Wasserqualität und -menge der Trinkwasserversorgung ausgewiesen sind. Das Aufdrehen des Wasserhahns ist ein öffentlicher Vertrag, der jeden Tag neu unterzeichnet wird.'
 date: 2026-08-17
 category: 'Geography'
 tags:
   [
-    'Trinkwasser',
-    'Wasserressourcen',
-    'öffentliche Ingenieurswerke',
-    'Dürre',
     'Leitungswasser',
+    'Wasserressourcen',
+    'Öffentliche Bauvorhaben',
+    'Dürre',
+    'Trinkwasser',
   ]
 subcategory: '水文與水資源'
 author: 'Taiwan.md Contributors'
@@ -20,13 +20,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/自來水.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:864c8353d91be2c4'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:e131a5138ee829f9'
 sourceBodyHash: 'sha256:300f2a84fb69ef78'
-translatedAt: '2026-11-05T00:17:01.746431+00:00'
+translatedAt: '2026-12-09T01:18:36.238208+00:00'
 ---
 
-> **30-Sekunden-Überblick:** Zwischen 1885 und 1890 gab es in Taipeh bereits Versuche einer öffentlichen Wasserversorgung mit Brunnenbohrung, Filtration und Desinfektion. Das 1907 begonnene Wasserquellenprojekt am Xindian-Fluss brachte modernes Leitungswasser in die Stadt. Nach dem Krieg stieg die landesweite Versorgungsrate von etwa 10 % auf 93,1 % im Jahr 2013, doch Wasser wurde dadurch nicht zu etwas, das „von selbst da ist“. Hinter dem heutigen Wasserhahn stehen weiterhin Wasserentnahmestellen, Wasseraufbereitungsanlagen, Zehntausende Kilometer Leitungen, überregionale Steuerung und jedes Mal bei Dürre schwierige Abwägungen.
+> **30-Sekunden-Überblick:** 1885 bis 1890 gab es in Taipeh bereits Versuche einer öffentlichen Wasserversorgung mit Brunnenbohrungen, Filtration und Desinfektion. Das Wasserquellenprojekt am Xindian-Fluss von 1907 brachte modernes Leitungswasser in die Stadt. Nach dem Krieg stieg die landesweite Wasserversorgungsrate von etwa 10 % auf 93,1 % im Jahr 2013, doch Wasser wurde dadurch nicht zu etwas, das „von selbst erscheint“. Hinter dem heutigen Wasserhahn stehen weiterhin Wasserentnahmestellen, Wasserwerke, Zehntausende Kilometer Leitungen, überregionale Steuerung sowie die Abwägungen bei jeder Dürre.
 
 ## Bevor man den Wasserhahn aufdreht
 

@@ -1,14 +1,14 @@
 ---
-title: 'Die „Lanbai“-Pantoffeln: Wie ein Paar Militärgummi-Hausschuhe in den Alltag der Menschen in Taiwan gelangte'
-description: 'In den 1950er Jahren wurden militärische Gummianlagen zu Hausschuhen für zivile Zwecke umfunktioniert; später verbreiteten sie sich durch billige Rohstoffe und mechanische Produktion. Die Lanbai-Pantoffeln sind nicht nur ein Symbol der taiwanesischen Kultur, sondern tragen auch die Geschichte des Nachkriegsmangels, der industriellen Transformation und kulturellen Neuinterpretation in sich.'
+title: 'Blau-Weiße Flip-Flops: Wie ein Paar militärische Gummisandalen zum Teil des taiwanischen Alltags wurde'
+description: 'In den 1950er Jahren bemerkte die US-Militärberatung, dass viele Menschen es gewohnt waren, barfuß zu gehen. Das Verteidigungsministerium wies die Tainan Joint Logistics Rubber Factory, die eigentlich Militärstiefel herstellte, an, leichte Sandalen zu entwickeln; die blau-weiße Farbgebung orientierte sich am damaligen Staatswappen der Republik China. Später verbesserten private Akteure die Massenproduktion durch günstigere Rohstoffe und mechanisierte Verfahren. So hielten die blau-weißen Flip-Flops Einzug in Badezimmer, Wohnheime und Haushalte, bevor sie vom Designer Yang Zi-xing mit Mustern veredelt wurden. Die im Internet kursierenden „fünf Weltrekorde“ sind nicht unabhängig zertifiziert, zudem ist ein Teil der Gummiindustrie nach 1988 ins Ausland abgewandert. Ein Schuhpaar kann bleiben, doch die Industrie, die es herstellt, kann den ursprünglichen Ort verlassen.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Lanbai-Pantoffeln',
-    'taiwanische Kultur',
+    'Blau-Weiße Flip-Flops',
+    'Taiwanische Kultur',
     'Gummiindustrie',
-    'Alltagsleben',
+    'Alltagskultur',
     'Design',
   ]
 subcategory: '工藝與美學'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/藍白拖.md'
-sourceCommitSha: '3361e3c7b'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:675177be724b899f'
 sourceBodyHash: 'sha256:b49d2c25bf9e1e8b'
-translatedAt: '2026-09-14T00:53:36+08:00'
+translatedAt: '2026-12-09T01:19:51.122571+00:00'
 ---
 
 ![Bildseite der Lanbai-Pantoffeln.](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%E8%97%8D%E7%99%BD%E6%8B%96.jpg/500px-%E8%97%8D%E7%99%BD%E6%8B%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)

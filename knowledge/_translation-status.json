@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-09T09:53:49+08:00",
-    "zhCommitHead": "b40140fa1e",
+    "lastUpdated": "2026-12-09T09:56:07+08:00",
+    "zhCommitHead": "21f0aa91b6",
     "totalZh": 1214,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1214,
-        "fresh": 1177,
+        "fresh": 1178,
         "stale": 4,
         "metadata_stale": 31,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "ko": {
@@ -44,17 +44,17 @@
       },
       "es": {
         "total_zh": 1214,
-        "fresh": 1172,
+        "fresh": 1173,
         "stale": 10,
         "metadata_stale": 30,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1214,
-        "fresh": 1176,
+        "fresh": 1177,
         "stale": 5,
-        "metadata_stale": 32,
+        "metadata_stale": 31,
         "missing": 1,
         "orphan": 0
       },
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1214,
-        "fresh": 1179,
+        "fresh": 1180,
         "stale": 5,
         "metadata_stale": 28,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "hi": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1214,
-        "fresh": 1126,
+        "fresh": 1127,
         "stale": 27,
         "metadata_stale": 59,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       }
     },
@@ -15908,8 +15908,8 @@
           "sourceContentHash": "sha256:4a1f10aaddce056e",
           "sourceBodyHash": "sha256:7f55fdd7f7687d07",
           "translatedAt": "2026-12-09T08:55:10+08:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "21f0aa91",
+          "translationLastModified": "2026-12-09T09:53:49+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 18937,
@@ -21274,20 +21274,18 @@
         "fr": {
           "path": "fr/Economy/taiwan-agriculture-and-rural-revitalization.md",
           "translatedFrom": "Economy/台灣農業與農村再生.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "7ee64d7512",
           "sourceContentHash": "sha256:bea7a776566a0bbd",
           "sourceBodyHash": "sha256:760025faea8ce9a0",
-          "translatedAt": "2026-10-15T20:17:58+08:00",
+          "translatedAt": "2026-12-09T01:55:02.105580+00:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 22346,
+          "bytes": 22647,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Economy/taiwan-agriculture-and-rural-revitalization.md",
@@ -39692,8 +39690,8 @@
           "sourceContentHash": "sha256:d882a7c06037e89c",
           "sourceBodyHash": "sha256:abaef255e91e930b",
           "translatedAt": "2026-12-09T01:47:47.523783+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "21f0aa91",
+          "translationLastModified": "2026-12-09T09:53:49+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 17470,
@@ -46236,8 +46234,8 @@
           "sourceContentHash": "sha256:839c2636244d1802",
           "sourceBodyHash": "sha256:55b6ef5e6d0d8a5c",
           "translatedAt": "2026-12-09T01:18:11.153454+00:00",
-          "translationLastCommit": "f52c0ecd",
-          "translationLastModified": "2026-09-11T17:18:25+08:00",
+          "translationLastCommit": "21f0aa91",
+          "translationLastModified": "2026-12-09T09:53:49+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 22059,
@@ -84100,8 +84098,8 @@
           "sourceContentHash": "sha256:0f023e33872fbd7d",
           "sourceBodyHash": "sha256:feac8eaeb6d3ca9d",
           "translatedAt": "2026-12-09T01:49:21.494018+00:00",
-          "translationLastCommit": "27383145",
-          "translationLastModified": "2026-11-03T01:19:21+08:00",
+          "translationLastCommit": "21f0aa91",
+          "translationLastModified": "2026-12-09T09:53:49+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 19468,
@@ -88981,8 +88979,8 @@
           "sourceContentHash": "sha256:d3e50c45b46c2a95",
           "sourceBodyHash": "sha256:7ec3aa6a3ad15e3e",
           "translatedAt": "2026-12-09T01:34:31.895604+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "21f0aa91",
+          "translationLastModified": "2026-12-09T09:53:49+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 21305,
@@ -98895,8 +98893,8 @@
           "sourceContentHash": "sha256:d162c579da0f2b9c",
           "sourceBodyHash": "sha256:e7b3f8c1b339cc47",
           "translatedAt": "2026-12-09T01:25:04.409418+00:00",
-          "translationLastCommit": "86e68935",
-          "translationLastModified": "2026-11-05T04:36:42+08:00",
+          "translationLastCommit": "21f0aa91",
+          "translationLastModified": "2026-12-09T09:53:49+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 20416,
@@ -101729,8 +101727,8 @@
           "sourceContentHash": "sha256:4963c1d92fad5520",
           "sourceBodyHash": "sha256:7286e57028da8d03",
           "translatedAt": "2026-12-09T01:42:52.268712+00:00",
-          "translationLastCommit": "6afc1707",
-          "translationLastModified": "2026-10-24T02:39:39+08:00",
+          "translationLastCommit": "21f0aa91",
+          "translationLastModified": "2026-12-09T09:53:49+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 20078,
@@ -176709,8 +176707,8 @@
           "sourceContentHash": "sha256:3f97cae5733af4e2",
           "sourceBodyHash": "sha256:3e8a8c6a8e1706a0",
           "translatedAt": "2026-12-09T01:21:21.397431+00:00",
-          "translationLastCommit": "fca4bfda",
-          "translationLastModified": "2026-09-11T14:05:49+08:00",
+          "translationLastCommit": "21f0aa91",
+          "translationLastModified": "2026-12-09T09:53:49+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 21890,
@@ -178333,8 +178331,8 @@
           "sourceContentHash": "sha256:3edb606fbd21fa43",
           "sourceBodyHash": "sha256:dbc0cc59c1ad4b71",
           "translatedAt": "2026-12-09T08:55:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "21f0aa91",
+          "translationLastModified": "2026-12-09T09:53:49+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 17633,
@@ -178343,7 +178341,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Food/prison-visit-meals.md",
+          "translatedFrom": "Food/會客菜.md",
+          "sourceCommitSha": "7291a85e68",
+          "sourceContentHash": "sha256:3edb606fbd21fa43",
+          "sourceBodyHash": "sha256:dbc0cc59c1ad4b71",
+          "translatedAt": "2026-12-09T08:55:14+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 20253,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Food/prison-visit-meals.md",
@@ -178362,7 +178373,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Food/prison-visit-meals.md",
+          "translatedFrom": "Food/會客菜.md",
+          "sourceCommitSha": "7291a85e68",
+          "sourceContentHash": "sha256:3edb606fbd21fa43",
+          "sourceBodyHash": "sha256:dbc0cc59c1ad4b71",
+          "translatedAt": "2026-12-09T08:55:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 19068,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Food/prison-visit-meals.md",
@@ -178387,7 +178411,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Food/prison-visit-meals.md",
+          "translatedFrom": "Food/會客菜.md",
+          "sourceCommitSha": "7291a85e68",
+          "sourceContentHash": "sha256:3edb606fbd21fa43",
+          "sourceBodyHash": "sha256:dbc0cc59c1ad4b71",
+          "translatedAt": "2026-12-09T08:55:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 18256,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -178399,7 +178436,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Food/prison-visit-meals.md",
+          "translatedFrom": "Food/會客菜.md",
+          "sourceCommitSha": "7291a85e68",
+          "sourceContentHash": "sha256:3edb606fbd21fa43",
+          "sourceBodyHash": "sha256:dbc0cc59c1ad4b71",
+          "translatedAt": "2026-12-09T08:55:56+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 19685,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -245938,8 +245988,8 @@
           "sourceContentHash": "sha256:62f6fd495af53008",
           "sourceBodyHash": "sha256:c1b9c7e5ddcd77c5",
           "translatedAt": "2026-12-09T08:55:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "21f0aa91",
+          "translationLastModified": "2026-12-09T09:53:49+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 33976,
