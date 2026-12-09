@@ -1,16 +1,10 @@
 ---
-title: 'Taiwan’s Tap Water: A Century of Engineering and the Anxiety of Drought'
-description: 'In 1885, Taipei residents were already digging wells, filtering, and disinfecting water; by 2026, we still treat the tap as background noise. From the Japanese colonial-era waterways to the establishment of Taiwan Water Corporation in 1974, and through droughts, leaks, and raw water pollution, this article asks a routine yet extraordinary question: how much public engineering must a single drop of water undergo before it appears on schedule when you turn on the tap?'
+title: "Taiwan's Tap Water: A Century of Engineering and Drought Anxiety Behind the Faucet"
+description: "In the early post-war period, the coverage rate of tap water in Taiwan was approximately 10%, reaching 93.1% by 2013. Taipei's public water supply began during Liu Ming-chuan's era from 1885 to 1890 with well drilling, filtration, and disinfection within the city, followed by the Xindian River water source project in 1907, and leading up to the 1974 merger of 128 water plants across the province to establish the Taiwan Provincial Waterworks Administration. Behind every faucet lies a network of pipelines with a leakage rate of 13.10% in 2022, difficult decisions regarding water allocation during droughts, and intake points where nearly one-quarter of upstream areas lack designated water quality and quantity protection zones. Turning on a tap is an act that renews a public contract every single day."
 date: 2026-08-17
 category: 'Geography'
 tags:
-  [
-    'Tap Water',
-    'Water Resources',
-    'Public Infrastructure',
-    'Drought',
-    'Drinking Water',
-  ]
+  ['tap water', 'water resources', 'public works', 'drought', 'drinking water']
 subcategory: '水文與水資源'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -20,13 +14,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/自來水.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:864c8353d91be2c4'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:e131a5138ee829f9'
 sourceBodyHash: 'sha256:300f2a84fb69ef78'
-translatedAt: '2026-11-05T22:21:06.403783+00:00'
+translatedAt: '2026-12-09T07:57:41.634930+00:00'
 ---
 
-> **30-Second Overview:** Between 1885 and 1890, Taipei already saw attempts at public water supply involving well-digging, filtration, and disinfection. The 1907 Shuanghsi River source project brought modern tap water into the city. Since the post-war era, Taiwan’s nationwide water supply coverage rate has risen from approximately 10% to 93.1% in 2013, but water has not thereby become something that "naturally appears." Today’s tap is still connected to intake points, water treatment plants, tens of thousands of kilometers of pipelines, cross-regional transfers, and the trade-offs made during every drought.
+> **30-Second Overview:** Between 1885 and 1890, Taipei saw its first public water supply attempts involving well drilling, filtration, and disinfection. The Xindian River water source project in 1907 brought modern tap water to the city. Since the post-war era, Taiwan's water supply coverage has expanded from approximately 10% to 93.1% in 2013, but this does not mean water is a "given." Today's faucets remain connected to intake points, water treatment plants, tens of thousands of kilometers of pipelines, inter-regional dispatch systems, and the difficult trade-offs made during every drought.
 
 ## Before Turning on the Tap
 
