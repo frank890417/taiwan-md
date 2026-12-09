@@ -1,16 +1,16 @@
 ---
-title: 'Typhoon Holidays: Whose Day Off, Whose Work?'
-description: 'The system of typhoon holidays in Taiwan was born from the martyrdom of a teacher in Changhua in 2001. Over two decades later, 81% of workers still show up to work during typhoons, and 37.7% receive no pay. Every summer, a cancellation notice precisely slices across the class lines of Taiwanese society—white-collar workers scroll on their phones at home while blue-collar workers in wholesale, retail, agriculture, fishing, and livestock continue to go out in the storm.'
+title: 'Typhoon Days: Whose Holiday, Whose Workday?'
+description: 'In late July 2001, Typhoon Tao-chi struck, and Hsu Pi-lan, a teacher at Qingshan Elementary School in Changhua County, died in the line of duty after falling into a drainage ditch while protecting her students. This tragedy prompted the government to establish a clearer typhoon day system. While decisions on work suspensions are made by local mayors, one study found that each additional correctly implemented typhoon day increases the average reelection vote rate by 2%. However, a yes123 survey of 1,330 workers revealed that 81% have worked as usual during typhoons; meanwhile, a survey by 1111 Job Bank showed that 37.7% of those who went to work were not paid at all. Nearly 800,000 migrant workers sometimes do not even receive notification. This holiday has never been a holiday for everyone.'
 date: 2026-05-09
 category: 'Society'
 tags:
   [
-    'Typhoon Holiday',
+    'Typhoon Day',
     'Labor Rights',
     'Disaster Prevention',
     'Taiwan Climate',
     'Social Issues',
-    'Foreign Migrant Workers',
+    'Migrant Workers',
     'Typhoon',
   ]
 subcategory: '社會制度'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/颱風假.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:a1f455d597d80f3d'
 sourceBodyHash: 'sha256:8d3f66b5c4593a14'
-translatedAt: '2026-10-10T16:54:46+08:00'
+translatedAt: '2026-12-09T03:46:49.551018+00:00'
 ---
 
 # Typhoon Holidays: Whose Day Off, Whose Work?

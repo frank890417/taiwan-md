@@ -1,6 +1,6 @@
 ---
-title: 'Alishan Forest Railway: 71.6 Kilometers Built for Timber, Preserved for Culture'
-description: 'Construction began in 1906 and the line opened in 1912; the Alishan Forest Railway once shipped cypress down to Chiayi and was halted for 15 years after Typhoons Morakot and Dujuan. Full-line service resumed in 2024, transforming it from a logging line into a cultural landscape. Now that the trains climb the mountain again, the real question is not how to conquer the forest, but how to keep running amid disaster, tourism, and preservation.'
+title: 'Alishan Forest Railway: A 71.6-Kilometer Legacy of Timber Transport and Culture'
+description: 'Climbing from Chiayi at approximately 30 meters above sea level to Alishan Station at 2,216 meters, this 762 mm narrow-gauge railway gains altitude through spiral loops and Z-shaped switchbacks. Construction began in 1906 to transport high-mountain timber downhill, earning Chiayi the nickname "Timber Capital." The 2009 Morakot typhoon left 421 disaster sites, causing a 15-year suspension of service. In 2019, the "Alishan Forestry and Railway" was registered as Taiwan''s first national-level important cultural landscape, and full line operations resumed on July 6, 2024. A railway born to develop forests must now learn to respect the speed, slope, and uncertainty of the forest.'
 date: 2026-08-20
 category: 'Geography'
 tags:
@@ -21,17 +21,17 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/阿里山林業鐵路.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:d2f1e34fdbd007bc'
+sourceCommitSha: '33cbec658d'
+sourceContentHash: 'sha256:c3c53ea59f494ff0'
 sourceBodyHash: 'sha256:c28d645ae239af32'
-translatedAt: '2026-11-06T02:40:08+08:00'
+translatedAt: '2026-12-09T02:51:41.168531+00:00'
 ---
 
-> **30-second overview:** The Alishan Forest Railway is not merely a tourist train carrying passengers to watch the sunrise. It was built in 1906 to haul high-mountain timber down the slopes, reached Erwanping in 1912, and only later shifted toward passenger service and tourism. Typhoon Morakot in 2009 brought it to a standstill for 15 years. Today this 71.6-kilometer route reconnects the Chiayi plain, forestry settlements, and high-mountain forests. When a railway born to develop the forest becomes a cultural asset, what are we really preserving — the tracks, or the entire history of how people and the mountain have coexisted?[^1] [^2] [^3]
+> **30-Second Overview:** The Alishan Forest Railway is not merely a sightseeing miniature train for passengers to watch the sunrise. Construction began in 1906 to transport high-mountain timber downhill, reaching Erwanping in 1912 before gradually transitioning toward passenger and tourism services. Following the Morakot typhoon in 2009, operations were suspended for 15 years. Today, this 71.6-kilometer route reconnects the Chiayi plains, forestry settlements, and high-mountain forests. When a railway born from forest development becomes a cultural asset, what exactly are we preserving: the tracks themselves, or the entire history of how humans interact with the mountains? [^1] [^2] [^3]
 
 ![Alishan Forest Railway train](https://upload.wikimedia.org/wikipedia/commons/9/9a/Alishan_Forest_Railway.jpg)
 
-_Figure: Alishan Forest Railway train. Photographer Naplee12. CC BY-SA 3.0. Image page and license information at [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg).[^9]_
+_Photo: An Alishan Forest Railway train. Author Naplee12. CC BY-SA 3.0. For the image page and licensing information, see [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alishan_Forest_Railway.jpg). [^9]_
 
 ## What the Train Crosses First Is Not Scenery, but an Elevation Gap
 

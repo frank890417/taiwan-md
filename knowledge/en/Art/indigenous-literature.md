@@ -1,6 +1,6 @@
 ---
 title: 'Indigenous Literature'
-description: 'Since 1932, indigenous intellectuals'' works have been published in "Riban no Tomo," marking the transition from oral traditions to written creation; today, 16 tribes and 42 dialects face a critical linguistic turning point.'
+description: 'In 1932, during the Japanese colonial period, a magazine published works by Indigenous intellectuals for the first time, bringing myths, legends, ritual songs, and prayers that had been orally transmitted for thousands of years from sound onto paper. After martial law was lifted in 1987, The Indigenous News and Hunter Culture were founded in succession; in 1993, Sun Ta-chuan established the Mountain Sea Culture Magazine Company, and writers mostly chose to write in Chinese. Today, the languages of all 16 tribes and 42 dialects are listed as endangered; those who can speak their tribal languages fluently are mostly tribal members aged 70 to 80 or older. This oldest literary lineage in Taiwan is racing against the speed of language disappearance.'
 date: 2026-03-24
 category: 'Art'
 tags:
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/原住民文學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:c3ce92b18e6d1aeb'
 sourceBodyHash: 'sha256:621573191262d79d'
-translatedAt: '2026-10-15T20:18:28+08:00'
+translatedAt: '2026-12-09T03:40:31.650335+00:00'
 ---
 
 # Indigenous Literature

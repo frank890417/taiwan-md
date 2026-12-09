@@ -1,15 +1,15 @@
 ---
-title: 'Loanwords and Language Contact in Taiwan'
-description: "From Bento to Video: The island's linguistic contact history reveals how Taiwan became the world's most successful experiment in foreign language integration"
+title: 'Loanwords and Language Contact Phenomena in Taiwan'
+description: 'When a Taiwanese person buys a bento at a convenience store and pays with an EasyCard, no one questions their local authenticity; but when that same person says "this video is really touching", the "Mainland Chinese language police" appear online. This island carries five layers of language contact history: Indigenous languages, Japanese from the colonial period, post-war English, the currently most controversial Mainland Chinese terminology, and the languages of Southeast Asian new immigrants. France''s Toubon Law and Iceland''s language protection policies often have limited effect; linguistics reminds us that every loanword is a trace of a relationship.'
 date: 2026-03-23
 category: 'Culture'
 tags:
   [
-    'linguistics',
-    'sociolinguistics',
-    'taiwanese-culture',
-    'language-contact',
-    'loanwords',
+    'Linguistics',
+    'Sociolinguistics',
+    'Taiwanese Culture',
+    'Language Contact',
+    'Loanwords',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣外來語與語言接觸.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:eec4f271a84a1f94'
 sourceBodyHash: 'sha256:8e1b986c4cf0a1f3'
-translatedAt: '2026-11-05T07:29:29.749479+00:00'
+translatedAt: '2026-12-09T03:21:13.279897+00:00'
 ---
 
 > **30-second overview:** Taiwan's most criticized phenomenon of "foreign language invasion" reveals an ironic truth: Taiwan itself is the world's most successful laboratory for integrating foreign languages.

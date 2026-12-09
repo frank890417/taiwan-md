@@ -1,13 +1,13 @@
 ---
-title: 'Hla''alua: From "Southern Tsou" to Their Own Name — What Does the Holy Shell Festival Preserve?'
-description: "On June 26, 2014, the Hla'alua became Taiwan's 15th officially recognized indigenous people. This was not a severing of ties with the Tsou, but rather, amid the four communities of Taoyuan, the Holy Shell Festival, and an endangered language, returning a once-merged name to the people who use it."
+title: 'Hla’alua: From "South Tsou" to Their Own Name, What the Sacred Shell Festival Preserves'
+description: 'On June 26, 2014, the Executive Yuan approved a name change, making the Hla’alua—previously categorized under the Tsou people as "South Tsou"—Taiwan''s 15th recognized indigenous group. The tribe hopes this is understood as "brothers growing up and needing to start their own families." They primarily reside in the Taoyuan and Namasia districts of Kaohsiung, consisting of the Paijian, Meilu, Taza, and Yan''er communities. During the Sacred Shell Festival, the chief priest immerses a sacred shell into wine; when the shell turns red, it symbolizes that the shell deity has enjoyed its drink. Amidst the gap between Bunun and Mandarin, the native language is gradually losing its space in daily use.'
 date: 2026-08-18
 category: 'Culture'
 tags:
   [
     "Hla'alua",
     "Hla'alua",
-    'Holy Shell Festival',
+    'Sacred Shell Festival',
     'Indigenous Peoples',
     'Language Revitalization',
   ]
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/拉阿魯哇族.md'
-sourceCommitSha: '0692df4d6'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:2b7f1bca46070aff'
 sourceBodyHash: 'sha256:136fcbce54ee6de7'
-translatedAt: '2026-10-21T02:04:50.903772+00:00'
+translatedAt: '2026-12-09T03:44:35.503748+00:00'
 ---
 
 > **30-Second Overview:** On June 26, 2014, the Hla'alua and Kanakanavu were officially recognized, becoming the 15th and 16th indigenous groups in Taiwan. The story of the Hla'alua is more than an administrative "division of groups"; it involves the Four Villages of Taoyuan, the Sacred Shell Festival centered on shells, and a language gradually losing its space in daily life amidst the gaps between Bunun, Mandarin, and the educational system. What the name change truly seeks to reclaim is the ability for tribe members to tell their own stories in their own names.
