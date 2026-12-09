@@ -1,16 +1,16 @@
 ---
-title: 'Rübenkuchen (Lo Bak Gao): Kulinarisches Gedächtnis von den Ming-Cheng-Festen bis zum Frühstück unter dem großen Baum'
-description: 'Wie ein Stück Rübenkuchen vom Festtagsgebäck zum Alltagsfrühstück wurde: Ein taiwanischer Geschmack, der die Reis-, lokale Kuchenhersteller und 300 Jahre Tradition miteinander verbindet.'
+title: 'Radieschenkuchen: Von den Opfergaben Zheng Chengs bis hin zu Frühstückserinnerungen unter großen Bäumen'
+description: 'Weißer Rettich, inländiger Reis und Wasser sind die Grundzutaten des traditionellen taiwanesischen Radieschenkuchens. Im Taiwanesischen wird der Rettich „Caitou“ genannt, weshalb der Kuchen auch oft als „Caitou-Guo“ bezeichnet wird. Der weiße Rettich symbolisiert Glück, während der Klang des Wortes für „Kuchen“ als Wunsch auf stetigen Aufstieg dient. Lokale Überlieferungen besagen, dass Nachfahren den Kuchen verwendeten, um Zhu Shugui aus der späten Ära Zheng Chengs zu ehren; die entsprechenden Handwerkstechniken gelangten erst während der japanischen Kolonialzeit verstärkt auf den Markt. Von der seit 1964 bestehenden Lin Zhen Guohang in Taipeis Dadaocheng über die Pfannen unter großen Bäumen in Douliu, Yunlin, bis hin zu den mit Holzfeuer gedämpften Radieschenkuchen in Emei, Hsinchu – dieses Reiserzeugnis hat den Weg vom Festtagstisch zum Markt und zum Frühstücksstand gefunden.'
 date: 2026-08-20
 category: 'Food'
 tags:
   [
-    'Rübenkuchen',
-    'Cai Tou Guo',
-    'Reisküche',
-    'Festtagskost',
-    'Taiwanisches Frühstück',
-    'Kuchenkultur',
+    'Radieschenkuchen',
+    'Caitou-Guo',
+    'Reisgerichte',
+    'Festtagsessen',
+    'Taiwanesisches Frühstück',
+    'Guo-Kultur',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
 image: '/article-images/food/luobogao-turnip-cake-2020.webp'
-imageAlt: 'Rübenkuchen (Lo Bak Gao)'
+imageAlt: 'Radieschenkuchen'
 imageCredit: 'Rick888chen / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%98%BF%E8%94%94%E7%B3%95.jpg'
@@ -27,10 +27,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蘿蔔糕.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:bfc99220dad6565a'
 sourceBodyHash: 'sha256:a28947ebbfc382fe'
-translatedAt: '2026-11-06T04:41:15.078839+00:00'
+translatedAt: '2026-12-09T05:38:40.149774+00:00'
 ---
 
 # Rübenkuchen (Lo Bak Gao): Kulinarisches Gedächtnis von den Ming-Cheng-Festen bis zum Frühstück unter dem großen Baum
