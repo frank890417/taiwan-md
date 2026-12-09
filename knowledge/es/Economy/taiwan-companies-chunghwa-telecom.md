@@ -1,6 +1,6 @@
 ---
-title: 'Empresa de Taiwán: Chunghwa Telecom'
-description: 'Originada de la reestructuración de la Dirección General de Telecomunicaciones del Ministerio de Transporte y Comunicaciones, fundada en 1996 y privatizada completamente en 2005, es el mayor operador de telecomunicaciones de Taiwán. En 2024, sus ingresos alcanzaron NT$230,030 millones, su valor de mercado se acerca a NT$1 billón, y cuenta con unos 30,000 empleados. Su cuota de mercado en telefonía fija supera el 90%, y sus aproximadamente 12 millones de usuarios móviles la sitúan en el primer lugar en Taiwán. El líder del sector ha virado activamente en los últimos años hacia tres negocios emergentes: nube, IDC y ciberseguridad, cada uno creciendo más de un 50% anual, constituyendo una infraestructura clave que sustenta la resiliencia digital de Taiwán.'
+title: 'Empresa taiwanesa: Chunghwa Telecom'
+description: 'El 1 de julio de 1996, la Dirección General de Telecomunicaciones del Ministerio de Transporte y Comunicaciones se reorganizó como Chunghwa Telecom. Esta empresa estatal que monopolizaba la red fija completó su privatización en agosto de 2005, cuando la participación pública cayó por debajo del 50 %. En 2024, los ingresos alcanzaron NT$230,030 millones, con una cuota de mercado de telefonía local superior al 90 %, aunque los ingresos de voz de red fija han caído a un dígito como proporción de los ingresos totales. La brecha se cubre con el crecimiento interanual del 46 % en la nube, el 62 % en centros de datos (IDC) y el 56 % en ciberseguridad. De proveer «tuberías» a integrar «soluciones», esta transformación de identidad tomó unos diez años, y los competidores se han extendido desde otras telecos a gigantes tecnológicos internacionales como Google y Amazon.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：中華電信.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:dd196b4a3bebe6fe'
 sourceBodyHash: 'sha256:85923df8ecf92741'
-translatedAt: '2026-10-15T21:34:20.370312+00:00'
+translatedAt: '2026-12-09T10:27:50.575222+00:00'
 ---
 
 > **Panorama en 30 segundos**
