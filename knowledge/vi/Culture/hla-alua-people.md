@@ -1,13 +1,13 @@
 ---
-title: 'Tộc người Hla''alua: Từ "Nam Zou" đến tên gọi riêng, Lễ hội Thánh Bối đã gìn giữ được điều gì'
-description: "Ngày 26 tháng 6 năm 2014, tộc người Hla'alua đã trở thành dân tộc thiểu số thứ 15 của Đài Loan được chính thức công nhận. Đây không phải là việc cắt đứt mối quan hệ với tộc người Zou, mà là sự trao trả lại một cái tên từng bị sáp nhập cho những người đang sử dụng nó, giữa bốn xã Đào Nguyên, Lễ hội Thánh Bối và ngôn ngữ dân tộc đang đứng trước nguy cơ mai một."
+title: 'Tộc người La-a-lú-wa: Từ danh xưng "Nam Zou" đến tên gọi riêng, Lễ hội Vỏ ốc thiêng đã gìn giữ được những gì'
+description: 'Ngày 26 tháng 6 năm 2014, Hành chính Viện đã phê duyệt việc đổi tên chính thức, tộc người La-a-lú-wa (Hla’alua) - vốn trước đây được xếp vào nhóm tộc Zou và gọi là "Nam Zou" - đã trở thành dân tộc thiểu số thứ 15 của Đài Loan. Người dân trong tộc hy vọng điều này được hiểu theo nghĩa "những người anh em đã trưởng thành và cần tách ra lập nghiệp riêng". Họ cư trú chủ yếu tại các khu vực Đào Nguyên và Na Mã Hạ thuộc thành phố Cao Hùng, bao gồm bốn xã: Phái Tiễn, Mỹ Lễ, Tháp Lạp và Nhạn Nhĩ. Trong Lễ hội Vỏ ốc thiêng, người chủ tế sẽ ngâm vỏ ốc vào rượu, khi vỏ ốc chuyển sang màu đỏ tượng trưng cho việc thần vỏ ốc đã uống say. Giữa sự giao thoa giữa tiếng Bunun và tiếng Quan Thoại, ngôn ngữ của tộc người đang dần mất đi không gian sử dụng trong đời sống hàng ngày.'
 date: 2026-08-18
 category: 'Culture'
 tags:
   [
-    "Tộc người Hla'alua",
+    'Tộc người La-a-lú-wa',
     "Hla'alua",
-    'Lễ hội Thánh Bối',
+    'Lễ hội Vỏ ốc thiêng',
     'Dân tộc thiểu số',
     'Phục hồi ngôn ngữ dân tộc',
   ]
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/拉阿魯哇族.md'
-sourceCommitSha: '0692df4d6'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:2b7f1bca46070aff'
 sourceBodyHash: 'sha256:136fcbce54ee6de7'
-translatedAt: '2026-10-21T02:06:31.680795+00:00'
+translatedAt: '2026-12-09T03:45:39.172095+00:00'
 ---
 
 > **Tổng quan 30 giây:** Ngày 26 tháng 6 năm 2014, tộc Lạp A Luoa và tộc Ca Na Ca Na Phú được công nhận chính thức, trở thành dân tộc bản địa thứ 15 và thứ 16 của Đài Loan. Câu chuyện của tộc Lạp A Luoa không chỉ là một sự "phân tách" hành chính: nó liên quan đến bốn xã Đào Nguyên, Lễ hội Thánh Bối lấy vỏ sò làm trung tâm, và một ngôn ngữ đang dần mất đi không gian sử dụng hàng ngày trong kẽ hở giữa tiếng Bunun, tiếng Quốc ngữ và hệ thống giáo dục. Điều thực sự được đòi lại qua việc đặt tên chính là để người dân có thể kể câu chuyện của mình bằng cái tên của chính họ.

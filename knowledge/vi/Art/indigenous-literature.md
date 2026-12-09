@@ -1,14 +1,14 @@
 ---
-title: 'Văn học Thổ dân'
-description: 'Năm 1932, tạp chí "Người bạn của các tộc người" (Ri-ban no Tomo) bắt đầu đăng tải tác phẩm của các trí thức Thổ dân, đánh dấu bước chuyển mình từ truyền khẩu sang sáng tác văn bản; với 16 tộc người, 42 phương ngôn và gần 590.000 dân, đây không chỉ là sự thay đổi về phương thức lưu giữ mà còn là một cuộc cách mạng tư duy trong lịch sử văn học Đài Loan.'
+title: 'Văn học nguyên dân'
+description: 'Năm 1932, trong thời kỳ Nhật trị, tạp chí lần đầu tiên đăng tải tác phẩm của các trí thức nguyên dân; thần thoại, truyền thuyết, ca lễ và lời nguyện được truyền miệng hàng nghìn năm từ thanh âm bước lên giấy in. Năm 1987, sau khi bỏ lệnh quân pháp, 《Báo Nguyên》 và 《Văn hóa Thợ săn》 lần lượt sáng lập; năm 1993, Tôn Đại Xuyên thành lập Công ty Tạp chí Văn hóa Sơn Hải, các nhà văn đa số chọn viết bằng tiếng Hán. Ngày nay, ngôn ngữ bộ tộc của 16 bộ tộc, 42 phương ngôn đều được liệt kê là ngôn ngữ nguy biến; những người nói thành thạo ngôn ngữ bộ tộc đa số là người cao tuổi từ 70 đến 80 tuổi trở lên, dòng máu văn học cổ xưa nhất của Taiwan này đang đua tranh với tốc độ biến mất của ngôn ngữ.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'Văn học',
-    'Thổ dân',
-    'Văn học truyền khẩu',
-    'Ngữ hệ Nam Đảo',
+    'Nguyên dân',
+    'Văn học truyền miệng',
+    'Hệ ngôn ngữ Nam Đảo',
     'Phục hưng văn hóa',
   ]
 subcategory: '文學'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/原住民文學.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3b1a0da451'
 sourceContentHash: 'sha256:c3ce92b18e6d1aeb'
 sourceBodyHash: 'sha256:621573191262d79d'
-translatedAt: '2026-10-15T20:18:36+08:00'
+translatedAt: '2026-12-09T03:42:07.321683+00:00'
 ---
 
 # Văn học Thổ dân

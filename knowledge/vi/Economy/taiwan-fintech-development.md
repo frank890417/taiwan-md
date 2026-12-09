@@ -1,16 +1,16 @@
 ---
-title: 'Phát triển công nghệ tài chính Đài Loan'
-description: 'Một tài năng tài chính từ Wall Street trở về Đài Loan thành lập thanh toán di động, năm năm sau công ty bị bắt giữ, số dư tài khoản dưới 1.000 USD — câu chuyện này không chỉ là một con người, mà là thập kỷ công nghệ tài chính của cả hòn đảo trong khoảnh khắc "mở rộng" và "mất kiểm soát".'
+title: 'Phát triển Công nghệ tài chính tại Đài Loan'
+description: 'Tháng 7 năm 2025, tòa án truy tịch công ty mẹ của Jiekou Payment, tổng tiền gửi của năm tài khoản ngân hàng không đầy 1.000 NTĐ. Người sáng lập là Hồ Dụ Gia, người năm 2015 quay về Đài Loan khởi nghiệp, được truyền thông gọi là "Chàng trai vàng Wall Street". Cùng một thập kỷ, Đài Loan thông qua luật chuyên đầu tiên tại Châu Á "Luật Thử nghiệm Đổi mới Công nghệ Tài chính" triển khai hộp cát giám sát, người dùng tài khoản thanh toán điện tử đến cuối năm 2025 đạt 34,45 triệu lượt, ba ngân hàng số thuần túy tích lũy lỗ vượt quá NT$90 tỷ. Quản lý quá lỏng sẽ nuôi ra một Jiekou Payment tiếp theo, quá chặt thì đổi mới sẽ bị bóp nghẹt trong hộp cát.'
 date: 2026-04-06
 category: 'Economy'
 tags:
   [
     'Công nghệ tài chính',
-    'FinTech',
+    'Công nghệ tài chính',
     'Ngân hàng số',
     'Thanh toán di động',
-    'Lâu đài quản lý',
-    'Ngân hàng số thuần mạng',
+    'Hộp cát giám sát',
+    'Ngân hàng số thuần túy',
     'Thanh toán điện tử',
   ]
 subcategory: '金融與科技'
@@ -22,148 +22,148 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣金融科技發展.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4a1f10aaddce056e'
 sourceBodyHash: 'sha256:7f55fdd7f7687d07'
-translatedAt: '2026-09-17T22:39:05.336373+00:00'
+translatedAt: '2026-12-09T03:13:03.371506+00:00'
 ---
 
-# Phát triển công nghệ tài chính Đài Loan
+# Phát triển Công nghệ tài chính Đài Loan
 
-> **30 giây tóm tắt:** Ngày 10 tháng 7 năm 2025, công ty mẹ của ứng dụng thanh toán di động lớn nhất Đài Loan, "Chiẹúc Thanh toán", đã bị tòa án khung bẫy. Năm năm trước, người sáng lập Hồ Nhị Giá (Howard Yu-chia Hsu, 胡亦嘉) từng tuyên bố muốn mang đến trải nghiệm thanh toán như Trung Quốc về Đài Loan. Giữa hai con đường "khuyến khích đổi mới" và "tránh tai nạn" của Đài Loan, thập kỷ công nghệ tài chính đã trải qua những gì? Từ bản đề án chiến lược 2015, qua lâu đài quản lý, chiến tranh thanh toán di động, ba ngân hàng số thuần mạng thâm hụt 90 tỷ USD đến thí nghiệm tiền tệ số của nhà trung tâm — mỗi bước đều là chuỗi kim loan kéo dài giữa "để sáng tạo chạy" và "không để nó sập".
+> **Tổng quan 30 giây:** Ngày 10 tháng 7 năm 2025, công ty mẹ của "JKO Pay" — ứng dụng thanh toán di động lớn nhất bản địa Đài Loan — bị tòa án truy tịch, năm tài khoản ngân hàng chỉ còn chưa đến một nghìn nguyên. Chín năm trước, người sáng lập Hồ Dị Gia từ Wall Street trở về Đài Loan, nói muốn để thanh toán tại Đài Loan tiện lợi như Trung Quốc. Giữa chừng đó đã xảy ra gì? Công nghệ tài chính Đài Loan bắt đầu từ Sách trắng chính sách năm 2015, trải qua "hộp cát quản lý", cuộc chiến thanh toán di động, ba ngân hàng thuần trực tuyến tích lũy lỗ 90 tỷ NT$, đến khi Ngân hàng Trung ương thử nghiệm "Đồng New Taiwan số" — mỗi bước đều là đi dây giữa "để đổi mới chạy" và "đừng để nó lật đật".
 
-## Các tài năng tài chính Wall Street trở về
+## Thần đồng Wall Street trở về
 
-Năm 2015, một người trẻ dưới 30 tuổi từ Trung Quốc trở về Đài Loan và thành lập Chiẹúc Thanh toán.
+Năm 2015, một người trẻ tuổi khoảng 30 tuổi từ Trung Quốc trở về Đài Loan, thành lập JKO Pay.
 
-Anh cầu Hồ Nhị Giá (Howard Yu-chia Hsu, 胡亦嘉), tốt nghiệp đại học Toán ứng dụng của Đại học Đài Loan, có bằng tiến sĩ tại Đại học Columbia, từng làm nhà phân tích quỹ hỗn hợp tại Wall Street với mức lương hơn 10 triệu USD. Báo chí gọi anh là "tài năng tài chính Wall Street". Nhưng không phải niềm xuất hành hay gần gũi đưa anh về Đài Loan: trong khi làm việc tại Sư Phố, Trung Quốc, anh tựng nghe trải nghiệm Alipay và WeChat Pay thay đổi thói quen tiêu dùng của hơn chục triệu người, và muốn mang điều đó về Đài Loan.[^1]
+Ông tên là Hồ Dị Gia (胡亦嘉), tốt nghiệp ngành Toán ứng dụng Đại học Giao thông Quốc lập (Chiao Tung), thạc sĩ Đại học Columbia, từng làm phân tích gia quỹ đối flảng (hedge fund) tại Wall Street với thu nhập năm vượt quá NT$10 triệu. Truyền thông gọi ông là "Thần đồng Wall Street". Nhưng điều đưa ông trở về Đài Loan không phải nỗi nhớ quê hương: ông đã ở tại Tô Châu, Trung Quốc vài năm, chứng kiến trực tiếp Alipay (支付寶) và WeChat Pay (微信支付) thay đổi thói quen tiêu dùng của hơn 1 tỷ người, và ông muốn mang mô hình tương tự về Đài Loan.[^1]
 
-gia đình anh không đơn giản: ông nội Hồ Tấn (胡炘) là người cận lực của Chiang Ching-kuo (Chiang Ching-kuo, 蔣中正), bố anh Hồ Định Vă (胡定吾) từng là Chủ tịch Hồng Kông Công ty Tài sản (Cathay United Financial Holdings) và Chủ tịch Tòa nhà 101 thành phố Hồ Chí Minh. Mạng lưới quan hệ trong ngành tài chính, Hồ Nhị Giá từ khi sinh ra đã có.[^2]
+Gia thế của ông cũng không đơn giản: tổ phụ Hồ Hân (胡炘) là Trưởng ban vệ sĩ của Chiang Kai-shek (蔣中正), phụ thân Hồ Định Ngữ (胡定吾) từng làm Chủ tịch Tập đoàn Phát triển Kim融 (Development Financial Holding) và Chủ tịch Taipei 101. Mối quan hệ trong giới kim融, Hồ Dị Gia đã có từ khi mới sinh.[^2]
 
-Chiẹúc Thanh toán được cấp phép thanh toán điện tử vào năm 2018, ra mắt với chiến lược khuyến khích sử dụng. Đến năm 2020, Chiẹúc Thanh toán đã trở thành thương hiệu thanh toán di động nội địo lớn nhất Đài Loan, có hơn 6 triệu người dùng. Hồ Nhị Giá công khai thách thức LINE Pay, và tuyên bố sẽ mở rộng quầy lưu niệm vào năm 2024, niêm yết vào năm 2025.[^3]
+JKO Pay năm 2018 lấy được giấy phép thanh toán điện tử, chính thức vận hành, dùng chính sách hoàn tiền (cashback) cao để chiếm thị phần. Đến năm 2020, JKO Pay đã là thương hiệu thanh toán di động bản địa lớn nhất Đài Loan, với hơn 6 triệu người dùng. Hồ Dị Gia công khai tuyên bố thách thức LINE Pay, và nói sẽ đưa JKO Pay niêm yết trên sàn giao dịch chứng khoán mới nổi (OTC) năm 2024, niêm yết chính thức năm 2025.[^3]
 
-Sau đó, chuyện bỗng dịch bắt đầu xảy ra.
+Rồi sự việc bắt đầu chuyển biến.
 
-## Ngày năm 36 tỷ USD biến mất
+## Ngày 36 tỷ NT$ biến mất
 
-Năm 2023, Chủ tịch Tài Sơn doanh nghiệp Nhãn Khảnh Trường (Jiang Qieshu, 詹景超) đầu tư 36 tỷ USD mua 40% cổ phần Chiẹúc Thanh toán. Nhưng sau khi vào vai, đối nội bộ Tài Sơn bùng nổ, và sau khi nhóm mới chiếm quyền quản lý hội đồng quản trị, họ đã kiện khoát giao dịch.
+Năm 2023, Chủ tịch Tập đoàn Thái Sơn Trịnh Cảnh Siêu dùng 36 tỷ NT$ mua lại 40% cổ phần Công nghệ Tài chính StreetPay (JKO). Nhưng bên trong Thái Sơn sau đó bùng nổ tranh chấp quyền điều hành, đội ngũ mới nắm giữ Hội đồng quản trị và khởi kiện giao dịch này.
 
-Vào ngày 10 tháng 7 năm 2025, tòa án quyết định giao dịch bị hủy bỏ, Chiẹúc Thanh toán phải trả lại 36 tỷ USD. Khi thực thi khung bẫy, nhân viên tòa án phát hiện một điều bất ngờ: tài khoản ngân hàng của Chiẹúc Thanh toán, tổng cộng năm ngân hàng chỉ còn dưới 1.000 USD.[^4]
+Tháng 7 năm 2025, Tòa án phán quyết giao dịch vô hiệu, JKO Financial Technology (街口金科) phải hoàn trả 36 tỷ NT$. Khi thực hiện truy tịch, nhân viên tòa án phát hiện một sự việc: năm tài khoản ngân hàng của JKO Financial Technology, tổng số tiền gửi không đầy một ngàn NT$. [^4]
 
-Ngày khung bẫy, gần 300 nhân viên được tạm thời gọi về làm việc tại nhà, biển hiệu văn phòng bị gỡ bỏ. Hồ Nhị Giá sau đó bị công an hình sự khởi tố vì tội phản bội trung thành đặc biệt, hạn chế ra ngoài, thậm chí từng đối mặt với án kiện giám sát bằng đồng hồ điện tử.[^5]
+Ngày truy tịch, gần 300 nhân viên bị thông báo lúc bát buộc phải làm việc từ nhà, biển hiệu văn phòng bị tháo dỡ. Hồ Dị Gia sau đó bị Viện kiểm sát truy tố theo tội "Đặc biệt vi phạm nghĩa vụ tín nhiệm" (特別背信罪), bị cấm xuất cảnh, thậm chí một thời phải đối mặt với việc bị giám sát bằng vòng tay điện tử. [^5]
 
-> **📝 Ghi chú của người dẫn chương**
-> Tài khoản người dùng của Chiẹúc Thanh toán đều được bảo vệ an toàn — theo quy định quản lý cơ cấu thanh toán điện tử, toàn bộ tiền gửi được nhà ngân hàng thế chấp bảo vệ bằng tài khoản riêng biệt, hoàn toàn tách rời với tài chính của công ty mẹ. Cơ quan quản lý tài chính Đài Loan (FSC) luôn nhấn mạĐiều này. Nhưng hình ảnh "số dư còn dưới 1.000 USD" đã làm tổn hại nghiêm trọng niềm tin cơ bản của các công ty khởi nghiệp tài chính Đài Loan.
+> **📝 Ghi chú của người biên soạn**
+> Quỹ người dùng của StreetPay (街口支付) bản thân là an toàn — theo 《Điều lệ Quản lý Tổ chức Thanh toán Điện tử》 (《電子支付機構管理條例》), toàn bộ tiền lưu giá do ngân hàng nhận ủy thác quản lý trong tài khoản chuyên dụng tín thác, tách biệt hoàn toàn với tài chính công ty mẹ. Hội đồng Quản lý Tài chính (金管會) nhấn mạnh đi nhấn mạnh lại điểm này. Nhưng hình ảnh "tài khoản còn không đầy một ngàn NT$" đã đập mạnh vào nền tảng niềm tin của khởi nghiệp tài chính (新創金融) tại Đài Loan.
 
-Đây không phải lần đầu tiên Hồ Nhị Giá xung đột với cơ quan quản lý. Từ năm 2020, FSC đã xử phạt 3 triệu USD vì sản phẩm "Xu hướng" vi phạm bảy quy định: dẫn dắt người dùng, phá vỡ quản trị công ty: xử phạt 3 triệu USD, và chấm dứt chức vụ Hồ Nhị Giá trên Chiẹúc Thanh toán. Khi đó, phản hồi của anh là công khai khiêu khức FSC.[^6]
+Đây không phải lần đầu Hồ Dị Gia đối đầu với cơ quan quản lý. Sớm năm 2020, Hội đồng Quản lý Tài chính đã vì sản phẩm "Tuo Fu Bao" (託付寶) vi phạm bảy điều khoản: gây hiểu lầm cho nhà đầu tư, phá hoại quản trị công ty: phạt 300 vạn NT$, và miễn nhiệm chức vụ giám đốc của Hồ Dị Gia tại StreetPay Securities (街口投信). Lúc đó ông phản ứng bằng cách công khai đăng bài phản bác Hội đồng Quản lý Tài chính. [^6]
 
-Câu chuyện Chiẹúc Thanh toán là phản ánh thập kỷ công nghệ tài chính Đài Loan: chính sách mở cửa, nhưng người vội vàng không nhất thiết có thể an toàn đến nơi này.
+Câu chuyện của StreetPay (街口) là hình thu nhỏ mười năm Fintech tại Đài Loan: chính sách đã mở cửa, nhưng người chạy quá nhanh không nhất thiết an toàn đến đích.
 
-## Trò chơi của một quy luật thay đổi
+## Một bộ luật thay đổi quy tắc trò chơi
 
-Quay lại năm 2015. Năm đó, FSC công bố "Bản đề án chiến lược phát triển công nghệ tài chính", tuyên bố Đài Loan sẵn sàng đón nhận FinTech. Hai năm sau, "Luật thí nghiệm đổi mới công nghệ tài chính" được Thủ hiệp hội thông qua: đây là luật chuyên dụng đầu tiên ở châu Á, khiến Đài Loan trở thành một trong số ít quốc gia có khung pháp lý "lâu đài quản lý".[^7]
+Quay lại năm 2015. Năm đó, Hội đồng Quản lý Tài chính (FSC) ban hành "Sách trắng Chiến lược phát triển Công nghệ tài chính", tuyên bố Đài Loan sẽ đón nhận FinTech. Hai năm sau, "Điều lệ Thử nghiệm đổi mới Công nghệ tài chính" được Quốc hội thông qua: đây là đạo luật chuyên biệt đầu tiên tại châu Á, khiến Đài Loan trở thành một trong số ít quốc gia trên thế giới có khung pháp lý "hộp cát giám sát" (regulatory sandbox). [^7]
 
-Logic của lâu đài rất đơn giản: bạn có ý tưởng đổi mới tài chính, nhưng quy định hiện hành không cho phép? Nộp đơn vào lâu đài, thử nghiệm trong phạm vi giới hạn, thành công thì sửa luật để hợp pháp hóa, thất bại thì không bị phạt.
+Logic của hộp cát rất đơn giản: bạn có một ý tưởng đổi mới tài chính, nhưng quy định hiện hành không cho phép? Hãy nộp đơn vào hộp cát, thử nghiệm trong phạm vi hạn hẹp, nếu thành công thì sửa luật để hợp pháp hóa, thất bại thì cũng không bị phạt.
 
-Nghe có vẻ đẹp, nhưng thực thi lại hơn kỳ vọng.
+Nghe có vẻ đẹp, nhưng thực thi lại bảo thủ hơn tưởng tượng.
 
-Joinvest là một trong số ít trường hợp thành công ra đi từ lâu đài — công ty này cung cấp nền tảng mua góp trái phiếu, cho phép người tiêu dùng cùng nhau mua trái phiếu mà trước đây chỉ dành cho công ty. Năm 2021, họ vào lâu đài thử nghiệm, kết quả được FSC chấp nhận, xác định "có tính sáng tạo và hữu ích cho tài chính phổ cập", trực tiếp thúc đẩy sửa đổi "Tiêu chuẩn thiết lập ngân hàng chứng khoán".[^8]
+Joinvest là một trong những ít trường hợp thành công "tốt nghiệp" từ hộp cát — công ty này vận hành nền tảng mua chung trái phiếu, cho phép nhà đầu tư lẻ gom vốn mua những trái phiếu vốn chỉ dành cho tổ chức. Năm 2021 gia nhập hộp cát thử nghiệm, kết quả được Hội đồng Quản lý Tài chính công nhận là "có tính đổi mới và góp phần vào sự hòa nhập tài chính", trực tiếp thúc đẩy sửa đổi "Tiêu chuẩn thành lập Công ty chứng khoán". [^8]
 
-Nhưng mặt khác, số liệu không tốt đẹp. Sau bảy năm vận hành lâu đài, tổng số trường hợp được phép thử nghiệm không nhiều, còn ít trường hợp thực sự "ra đi" và thúc đẩy sửa đổi luật. Các nhà phê biện cho rằng, lâu đài của Đài Loan có ngưỡng cửa quá cao, xét xử chậm chạp, thời gian thử nghiệm ngắn, trở thành một hệ thống "trông có vẻ mở rộng, nhưng thực tế rất thận trọng".[^9]
+Nhưng con số mặt khác không đẹp mắt chút nào. Bảy năm kể từ khi hộp cát triển khai, số lượng案 thử nghiệm được phê duyệt tích lũy không nhiều, những案 thực sự "tốt nghiệp" và thúc đẩy sửa đổi quy định thì càng ít hơn. Người phê bình cho rằng, hộp cát của Đài Loan ngưỡng cửa quá cao, thẩm định quá chậm, thời gian thử nghiệm quá ngắn, biến thành một chế độ "trông có vẻ mở放, thực tế lại bảo thủ". [^9]
 
-> 「Lâu đài quản lý của Đài Loan là một trong các khung pháp lý đầy đủ nhất thế giới, nhưng vấn đề không nằm ở khung pháp lý, mà là tốc độ thực thi.」
-> ——Chambers and Partners, _Fintech 2025: Taiwan_[^9]
+> "Hộp cát giám sát của Đài Loan là một trong những khung pháp lý hoàn chỉnh nhất thế giới, nhưng vấn đề không nằm ở khung pháp lý, mà ở tốc độ thi hành."
+> ——Chambers and Partners, _Fintech 2025: Taiwan_ [^9]
 
 ## Chiến tranh thanh toán trong điện thoại
 
-Năm 2026, trên bất kỳ cửa hàng tiện lợng nào của Đài Loan, việc rút ra điện thoại để thanh toán đã trở nên phổ biến hơn việc rút tiền từ ví.
+Năm 2026 tại Đài Loan, đi vào bất kỳ cửa hàng tiện lợi nào, khi thanh toán lấy ra điện thoại đã phổ biến hơn lấy ra ví.
 
-Theo thống kê của FSC, đến cuối năm 2025, tổng số người dùng tài khoản thanh toán điện tử trên toàn đảo đạt 34,45 triệu người — trong một hòn đảo có 23 triệu người, con số này đồng nghĩa với hầu hết người trưởng thành ít nhất có một tài khoản thanh toán điện tử. Mục tiêu chính phủ "đạt 90% tỷ lệ phổ biến thanh toán di động vào năm 2025" đã được đạt.
+Theo thống kê của Hội đồng Quản lý Tài chính (FSC), tính đến cuối năm 2025, tổng số người dùng tài khoản thanh toán điện tử toàn Đài Loan đạt 34,45 triệu lượt người — trên một hòn đảo 23 triệu người, con số này cho thấy đa số người trưởng thành ít nhất có một tài khoản thanh toán điện tử. Mục tiêu "tỷ lệ phổ biến thanh toán di động 90% năm 2025" do chính phủ đặt ra, về cơ bản đã đạt được.[^10]
 
-Nhưng "phổ biến" không đồng nghĩa với "thống nhất". Thị trường thanh toán di động của Đài Loan là một trận đấu hỗn loạn:
+Nhưng "phổ biến" không có nghĩa là "thống nhất". Thị trường thanh toán di động của Đài Loan là một cuộc hỗn chiến:
 
-LINE Pay dựa vào nền tảng xã hội LINE để vững mạnh số 1, có hơn 8 triệu người dùng. Thẻ vé điện tử (iPASS MONEY) nhờ nền tảng thẻ vé điện tử vươn lên số 1 về số người dùng. Chiẹúc Thanh toán trước khi bị tiêu diệt vẫn có hơn 6 triệu người dùng. Thêm vào đó, các thương hiệu khác như Full Pay, PayEasy, EasyCard, Taiwan Pay, Apple Pay, Google Pay — người dùng trung bình trên điện thoại đã cài đặt ba, bốn ứng dụng thanh toán. Mặt hàng của các cửa hàng bỏ vẽ đầy các nhãi hiệu khác nhau.\*[^11]
+LINE Pay nhờ nền tảng xã hội của LINE giữ vững vị trí dẫn đầu, với hơn 8 triệu người dùng. iPASS MONEY (Một Thông Thông Chứng) nhờ đà của vé điện tử leo lên vị trí số một về số lượng người dùng. Trước khi bùng nổ tranh cãi, JKO Pay (街口支付) vẫn có hơn 6 triệu người dùng. Thêm vào đó là All Pay (全支付), FamilyMart Pay (全盈支付), EasyCard Pay (悠遊付), Taiwan Pay (台灣 Pay), Apple Pay, Google Pay — trung bình điện thoại người tiêu dùng cài ba đến bốn ứng dụng thanh toán, quầy thanh toán các cửa hàng dán đầy mã QR Code của các thương hiệu khác nhau.[^11]
 
-> **💡 Biết tính gì không**
-> Tại sao thanh toán di động của Đài Loan lại hỗn loạn như vậy? Một phần nguyên nhân là các hệ thống cửa hàng tiện lợng tự chọn phe: 7-ELEVEN thúc đẩy OPEN ví và icash Pay, Full House thúc đẩy Full Pay. Bản đồ thanh toán của hai chuỗi siêu thị lớn, đóng vai trò quyết định ứng dụng nào người tiêu dùng Đài Loan sẽ cài trên điện thoại.
+> **💡 Bạn có biết không**
+> Thanh toán di động tại Đài Loan bị phân mảnh như vậy, một phần do hệ thống cửa hàng tiện lợi các tự đứng một phe: 7-ELEVEN tung ra OPEN Wallet và icash Pay, FamilyMart tung ra FamilyMart Pay. Bản đồ thanh toán của hai hãng siêu thị lớn, ở mức độ nào đó quyết định người Đài Loan để ứng dụng nào trong túi.
 
-Điều này hoàn toàn khác với "đôi đầu trùng" của Trung Quốc (Alipay + WeChat Pay). Đài Loan không có một ứng dụng siêu phong kiến, ngược lại là nhiều công ty đua nhau chia sẻ thị phần — hoặc, để thành phật lý hơn, là nhiều công ty cạnh tranh nhau. Người dùng dễ dàng hơn (mọi nơi đều có thể dùng điện thoại), nhưng hiệu quả tích hợp không cao, mỗi công ty đều đang tiêu tốn tiền chinh phục thị phần.
+Điều này hoàn toàn khác với cấu trúc "song hùng" "Alipay + WeChat Pay" của Trung Quốc. Đài Loan không có một siêu ứng dụng nào độc lớn, ngược lại là "bách hoa tranh phấn" — hoặc nói thẳng hơn, là "bách gia cục diện". Người tiêu dùng tiện lợi (đâu cũng có thể quét điện thoại), nhưng hiệu quả tích hợp không cao, mỗi nhà đều đốt tiền để tranh đoạt thị phần.
 
-## Ba ngân hàng, 90 tỷ USD chi phí học tập
+## Ba ngân hàng, chín tỷ đồng học phí
 
-Năm 2021, Đài Loan đón nhận "năm ngân hàng số".
+Năm 2021, Đài Loan chào đón năm nguyên của ngân hàng thuần trực tuyến.
 
-LINE Bank (Ngân hàng LINE), Lotte Bank, và Tomorrow Bank (Ngân hàng Tương lai) lần lượt ra đời. Điểm bán hàng của họ là "không cần đến ngân hàng" — mở tài khoản trực tuyến, tiết kiệm nợ lãi cao, dịch vụ 24 giờ, sử dụng công nghệ để thiết kế lại trải nghiệm ngân hàng truyền thống.
+LINE Bank (Ngân hàng Liên tuyến), Rakuten Bank (Ngân hàng Lạc Thiên) và Next Bank (Ngân hàng Tương lai) ba nhà lần lượt khai trương. Điểm bán của chúng là «không cần đến ngân hàng» — mở tài khoản trực tuyến, tiết kiệm lãi suất cao, dịch vụ 24 giờ, dùng công nghệ thiết kế lại trải nghiệm ngân hàng truyền thống.
 
-Bốn năm sau, con số trên bề mặt là hầm nhớ: ba ngân hàng cùng tổng hệ thống hụt hơn 90 tỷ USD.
+Bốn năm sau, con số trên sổ sách là tàn khốc: ba ngân hàng tích lũy lỗ vượt quá 90 tỷ NT$. [^12]
 
-Nhưng câu chuyện hụt hại có cách đọc khác nhau. Số lượng khách hàng của LINE Bank đạt 2,29 triệu, tỷ lệ gửi tiền cao hơn 85,93%, và vào tháng 12 năm 2025 đạt lợi nhuận trước thuế hàng đầu của ngân hàng số thuần mạng Đài Loan trong một tháng — con số không lớn, nhưng có ý nghĩa biểu tượng lớn. LINE Bank tự hứa sẽ trong năm 2026 thu lợi nhuận hơn 1 tỷ USD, hoàn thụt hết tổng hệ thống trong vòng ba trăm năm.[^13]
+Nhưng câu chuyện lỗ vốn có cách đọc khác. LINE Bank đạt 2,29 triệu khách hàng, tỷ lệ cho vay/tiền gửi 85,93%, tháng 12 năm 2025 đạt mốc lần đầu tiên trong lịch sử ngân hàng thuần trực tuyến Đài Loan chuyển lãi trước thuế trong một tháng — số tiền là 11 triệu NT$, không nhiều, nhưng ý nghĩa biểu tượng khổng lồ. LINE Bank tuyên bố năm 2026 toàn năm lợi nhuận sẽ vượt 100 triệu NT$, ba năm rưỡi sẽ bù đắp lỗ tích lũy. [^13]
 
-Lotte Bank và Ngân hàng Tương lai có lần lượt 55 triệu và 32 triệu khách hàng, khoảng cách quy mô rõ rệt, nhưng cũng đang thu hẹp chi phí hụt. Lotte đã gần tới đường cắt giảm vốn, đang lên kế hoạch vòng góp vốn mới.
+Next Bank 550 nghìn khách hàng, Rakuten Bank 320 nghìn khách hàng, chênh lệch quy mô rõ rệt, nhưng cũng đang thu hẹp lỗ vốn. Rakuten đã gần chạm đường đỏ tăng vốn, đang lên kế hoạch đợt tăng vốn mới. [^14]
 
-> **📝 Ghi chú của người dẫn chương**
-> Khó khăn của ngân hàng số không thuộc về Đài Loan duy nhất. Mọi ngân hàng đối thủ trên thế giới — Monzo của Anh, Nubank của Brazil — đều từng trải qua giai đoạn tiêu tốn tiền để xin quy mô. Vấn đề thực sự là: thị trường Đài Loan chỉ có 23 triệu người, mật độ ngân hàng truyền thống thế giới là số lượng cao nhất (mỗi km vuông trên 1 chi nhánh), ngân hàng số thuần mạng phải cạnh tranh với 38 ngân hàng thương mại. 90 tỷ USD chi phí học tập, mua là cơ hội sống sót trong thị trường đông đúc này.
+> **📝 Ghi chú người bảo tàng**
+> Khó khăn của ngân hàng thuần trực tuyến không phải chỉ có tại Đài Loan. Trên toàn thế giới, các ngân hàng thách thức — Monzo của Anh, Nubank của Brazil — giai đoạn đầu đều đốt tiền để đổi lấy quy mô. Vấn đề thực sự là: thị trường Đài Loan chỉ có 23 triệu người, mật độ ngân hàng truyền thống hàng đầu thế giới (trên một km vuông hơn một chi nhánh), ngân hàng thuần trực tuyến phải tranh giành cùng một nhóm khách hàng với 38 ngân hàng thương mại. 90 tỷ NT$ học phí, mua cơ hội sống sót trong thị trường chật chội này.
 
-## Tiền mã hóa dân tộc Kinh: Thận trọng của nhà trung tâm
+## Đồng Khách gia số: Sự thận trọng của Ngân hàng Trung ương
 
-Khi các nhà trung tâm trên thế giới đều nghiên cứu tiền tệ số (CBDC), nhà trung tâm Đài Loan đã chọn một con đường rất Đài Loan.
+Khi các ngân hàng trung ương trên toàn thế giới đều đang nghiên cứu tiền tệ số (CBDC), Ngân hàng Trung ương Đài Loan đã đi một con đường rất "Đài Loan".
 
-Năm 2025, nhà trung tâm và Bộ phát triển số, Hội đồng người dùng hỗ trợ cộng đồng hợp tác ra mắt thí nghiệm "Tiền mã hóa dân tộc Kinh" — không phát hành toàn bộ tiền tệ số mới tại một thời điểm, mà trước tiên thử nghiệm quy mô nhỏ trong 11 tỉnh thành và 70 khu vực phát triển văn hóa dân tộc Kinh trọng điểm trên toàn đảo. Người dùng có thể dùng ví không ghi danh để tiêu dùng, thời hạn đến ngày 30 tháng 6 năm 2026.
+Năm 2025, Ngân hàng Trung ương phối hợp với Bộ Phát triển Số và Ủy ban Khách gia triển khai thí điểm "Đồng Khách gia số" — không phải phát hành đồng New Taiwan số một lần cho tất cả, mà trước tiên thử nghiệm quy mô nhỏ tại 11 tỉnh/thành phố trên toàn Đài Loan, 70 khu vực phát triển trọng điểm văn hóa Khách gia. Người dùng có thể tiêu dùng bằng ví ẩn danh đã được khử nhận diện, có hiệu lực đến ngày 30 tháng 6 năm 2026. [^15]
 
-Tổng thống nhà trung tâm Lương Kim Long (Yang Jinlong, 楊金龍) luôn thận trọng. Anh nói nhà trung tâm sẽ tổ chức nhiều buổi hội thảo công khai và hội nghị rộng rãi thu thập ý kiến từ các bên liên quan, nhưng không có lịch trình cụ thể cho việc phát hành chính thức tiền tệ số mới.
+Thái độ của Tổng재 Ngân hàng Trung ương Dương Kim Long luôn thận trọng. Ông nói Ngân hàng Trung ương sẽ tổ chức nhiều buổi công nghe và diễn đàn năm 2025, thu thập rộng rãi ý kiến từ các phía, nhưng đối với việc chính thức phát hành đồng New Taiwan số thì "không có lịch trình cụ thể". [^16]
 
-Nhịp điệu này "thử nghiệm từng phần nhỏ, thu thập ý kiến rồi mới quyết định" tương phản rõ rệt với việc đẩy mạnh toàn quốc của tiền tệ số nhân dân Trung Quốc. Nhà trung tâm Đài Loan không muốn là người dẫn đầu, mà muốn là người theo kịp thời điểm một cách an toàn.
+Nhịp độ "thử một chút trước, nghe ý kiến rồi mới quyết" này hình thành sự đối比 rõ rệt với việc Trung Quốc đẩy mạnh nhân dân tệ số quy mô lớn. Ngân hàng Trung ương Đài Loan không muốn làm người tiên phong, nó muốn làm người theo sau không mắc lỗi.
 
-## Thí nghiệm tài chính của một hòn đảo
+## Một thử nghiệm tài chính trên đảo
 
 Mười năm đã trôi qua.
 
-Tầm nhìn được mô tả trong sách trắng năm 2015—Đài Loan trở thành trung tâm công nghệ tài chính châu Á – Thái Bình Dương—đã thực hiện được bao nhiêu? Câu trả lời là: thực hiện một phần, nhưng cách thức lại khác so với dự kiến ban đầu.
+V願 cảnh mà bản trắng 2015 vẽ ra — Đài Loan trở thành trung tâm fintech châu Á - Thái Bình Dương — đã thực hiện được bao nhiêu? Câu trả lời là: một phần, nhưng cách thức khác với những gì ban đầu tưởng tượng.
 
-Thanh toán di động đã phổ biến, nhưng không phải nhờ một siêu ứng dụng (Super App), mà là do sự cạnh tranh hỗn loạn của hàng chục thương hiệu. Ngân hàng thuần trực tuyến (pure online banking) đã xuất hiện, nhưng tổng cộng ba ngân hàng này vẫn chưa đạt đến 3,2 triệu tài khoản, chiếm tỷ lệ rất nhỏ trong tổng số tài khoản ngân hàng toàn đảo. Vườn ươm quy định (regulatory sandbox) đã hoạt động, nhưng tỷ lệ tốt nghiệp thấp đến mức khiến người ta nghi ngờ liệu nó là bệ phóng hay chỉ là tủ trưng bày.
+Thanh toán di động quả thực đã phổ biến, nhưng không nhờ một siêu ứng dụng duy nhất, mà nhờ cuộc hỗn chiến của chục hãng thương hiệu. Các ngân hàng thuần trực tuyến quả thực đã xuất hiện, nhưng ba nhà cộng lại chưa đầy 3,2 triệu hộ, chiếm tỷ trọng rất nhỏ so với tổng số tài khoản ngân hàng toàn Đài Loan. Hộp cát quản lý (regulatory sandbox) quả thực đã vận hành, nhưng tỷ lệ «tốt nghiệp» thấp đến mức khiến người ta hoài nghi nó到底 là bàn đạp hay chỉ là tủ trưng bày.
 
-Cơn bão "36 ức" ở các góc phố đã làm sáng tỏ một điều: sự căng thẳng lớn nhất của công nghệ tài chính Đài Loan chưa bao giờ là vấn đề kỹ thuật, mà là vấn đề lòng tin. Quy định quá lỏng lẻo sẽ nuôi dưỡng ra những vụ bê bối tiếp theo; quy định quá chặt chẽ thì sự đổi mới sẽ bị nghẹt thở trong vườn ươm.
+Bão 36 tỷ của JKO Pay làm rõ một việc: căng thẳng lớn nhất của fintech Đài Loan từ trước đến nay không phải là vấn đề công nghệ, mà là vấn đề niềm tin. Quản lý quá lỏng sẽ nuôi ra một JKO Pay tiếp theo; quản lý quá chặt, đổi mới sẽ bị ngạt thở trong hộp cát.
 
-Vào tháng 12 năm 2025, LINE Bank báo cáo lợi nhuận của tháng đầu tiên, con số nhỏ đến mức có thể bỏ qua, nhưng toàn bộ ngành công nghiệp đều đang dõi theo. Hồ Nhị Giá (Hu Yi-jia) đeo còng điện tử, trong khi LINE Bank đếm từng đồng lợi nhuận đầu tiên. Trên cùng một hòn đảo, trong cùng một ngành công nghiệp, hai kết cục hoàn toàn khác biệt đang diễn ra đồng thời.
+Tháng 12 năm 2025, LINE Bank báo lợi nhuận tháng đầu tiên, số tiền nhỏ đến mức có thể bỏ qua, nhưng cả ngành đều đang theo dõi. Hồ Dị Gia đeo vòng tay điện tử, LINE Bank đếm đồng tiền lợi nhuận đầu tiên. Cùng một hòn đảo, cùng một ngành, hai kết cục hoàn toàn khác biệt đang diễn ra đồng thời.
 
-**Đọc thêm**:
+**Đọc thêm**：
 
-- [Ngành công nghiệp bán dẫn](/vi/technology/taiwan-semiconductor-industry) — Một ngành khác của Đài Loan khởi đầu nhờ sự hỗ trợ chính sách và cuối cùng đã thay đổi cục diện toàn cầu
-- [Hệ sinh thái khởi nghiệp](/vi/economy/taiwan-startup-ecosystem-overview) — Bức tranh tổng thể về giới khởi nghiệp tại Đài Loan nơi có thanh toán góc phố
-- [Hệ sinh thái thương mại điện tử và thanh toán kỹ thuật số](/vi/technology/e-commerce-and-digital-payment-ecosystem) — Cơ sở hạ tầng thương mại điện tử đằng sau thanh toán di động
-- [Thanh toán di động Đài Loan](/vi/technology/taiwan-mobile-payment) — Ba rào cản giữa ví điện thoại, chấp nhận của người bán, QR chung và dự phòng tiền mặt
-- [Thị trường chứng khoán và vốn Đài Loan](/vi/economy/taiwan-stock-market) — Từ gọi điện thoại đến mua định kỳ bằng điện thoại thông minh, sự tiến hóa của cơ sở hạ tầng tài chính và thị trường vốn
+- [Ngành bán dẫn](/vi/technology/taiwan-semiconductor-industry) — Một ngành khác của Đài Loan khởi đầu nhờ chính sách hỗ trợ, cuối cùng thay đổi cục diện toàn cầu
+- [Hệ sinh thái khởi nghiệp](/vi/economy/taiwan-startup-ecosystem-overview) — Toàn cảnh vòng xoáy khởi nghiệp Đài Loan nơi JKO Pay thuộc về
+- [Hệ sinh thái thương mại điện tử và thanh toán số](/vi/technology/e-commerce-and-digital-payment-ecosystem) — Cơ sở hạ tầng thương mại điện tử đằng sau thanh toán di động
+- [Thanh toán di động Đài Loan](/vi/technology/taiwan-mobile-payment) — Bóc tách ví điện thoại, chấp nhận thương gia, mã QR chung và dự phòng tiền mặt ba ngưỡng cửa
+- [Chứng khoán và thị trường vốn Đài Loan](/vi/economy/taiwan-stock-market) — Từ điện thoại đặt lệnh đến định kỳ định額 vuốt màn hình, diển biến cơ sở hạ tầng tài chính và thị trường vốn
 
 ## Tài liệu tham khảo
 
-[^1]: [Ba Lện Tinh tế́c〈Không dựa vào cha mẹ! Tài năng tài chính Wall Street bỏ 10 triệu USD lương, trở về Đài Loan thành lập ứng dụng thanh toán〉](https://www.setn.com/News.aspx?NewsID=102101) — Báo cáo nền tảng nghề nghiệp của Hồ Nhị Giá từ Wall Street về Đài Loan, bao gồm bằng học vị và kinh nghiệm làm việc tại quỹ hỗn hợp.
+[^1]: [SETN News: «Không nhờ cha! 'Thần đồng Wall Street' chuyển sang ngành công nghệ, Hồ Dị Gia sáng lập ứng dụng thanh toán di động»](https://www.setn.com/News.aspx?NewsID=102101) — Báo cáo nền tảng về Hồ Dị Gia quay về Đài Loan khởi nghiệp từ Wall Street, bao gồm học vấn Đại học Columbia và kinh nghiệm quỹ đối flàng.
 
-[^2]: [ETtoday〈Nền gia đình nổi tiếng! "Học giả ba tầng" Hồ Nhị Giá bỏ 2 triệu USD lương, thành lập Chiẹúc Thanh toán〉](https://www.ettoday.net/news/20180326/1138208.htm) — Nền tảng gia đình của Hồ Nhị Giá: ông nội Hồ Tấn (nguội chính của Chiang Ching-kuo), bố Hồ Định V (Chủ tịch Hồng Kông Công ty Tài sản, Chủ tịch Tòa nhà 101 thành phố Hồ Chí Minh).
+[^2]: [ETtoday: «Huyết thống rạng rỡ! 'Học bá' thế hệ ba giàu có Hồ Dị Gia từ chối lương năm 20 triệu, sáng lập JKO Pay»](https://www.ettoday.net/news/20180326/1138208.htm) — Bối cảnh gia đình Hồ Dị Gia: ông cố Hồ Tâm (Trưởng vệ sĩ), cha Hồ Định Ngữ (Chủ tịch Kiểm soát Phát triển, Chủ tịch Taipei 101).
 
-[^3]: [Tạp chí Kiểm toán〈Chiẹúc Thanh toán thách thức LINE Pay, Hồ Nhị Giá kết hợp với ngân hàng Taiwan Shin Kong〉](https://www.mirrormedia.mg/story/20190402fin007/) — Chiến lược thị trường của Chiẹúc Thanh toán chạm vào LINE Pay và kế hoạch niêm yết.
+[^3]: [Mirror Weekly: «JKO Pay tuyên chiến, Hồ Dị Gia liên minh với Taishin đối đầu với LINE»](https://www.mirrormedia.mg/story/20190402fin007/) — Chiến lược thị trường và kế hoạch IPO của JKO Pay khi thách thức LINE Pay.
 
-[^4]: [Tạp chí Kinh doanh〈36 tỷ USD biến mất — Gần như "mất hết" chuỗi sản phẩm〉](https://www.ctee.com.tw/news/20250720700014-430301) — Tòa án quyết định giao dịch mua bán 36 tỷ USD giữa Tài Sơn và Chiẹúc Thanh toán bị hủy bỏ, khi khung bẫy tài khoản chỉ còn dưới 1.000 USD.
+[^4]: [Commercial Times: «36 tỷ nguyên biến mất — Gần như gây ra hiệu ứng dây chuyền 'một mất tất mất'»](https://www.ctee.com.tw/news/20250720700014-430301) — Năm 2025, giao dịch cổ phần 36 tỷ giữa Taishan và JKO Financial Technology bị tuyên bố vô hiệu, tại thời điểm truy tịch, năm tài khoản có tiền gửi dưới 1.000 nguyên.
 
-[^5]: [ETtoday〈"Tài năng tài chính Wall Street" Chiẹúc Thanh toán bị khởi tố, bị hạn chế ra ngoài, thậm chí bị giám sát bằng đồng hồ điện tử, 36 tỷ USD tranh chấp bị khung bẫy〉](https://www.ettoday.net/news/20250712/2994873.htm) — Chi tiết về việc khởi tố Hồ Nhị Giá vì tội phản bội trung thành đặc biệt, hạn chế ra ngoài và giám sát bằng đồng hồ điện tử.
+[^5]: [ETtoday: «'Thần đồng Wall Street' của JKO Pay rơi vào giám sát bằng vòng tay điện tử, tranh chấp 36 tỷ bị truy tịch»](https://www.ettoday.net/news/20250712/2994873.htm) — Hồ Dị Gia bị truy tố theo tội Vi phạm đặc biệt nghĩa vụ tín nhiệm, bị cấm xuất cảnh và chi tiết giám sát bằng vòng tay điện tử.
 
-[^6]: [Tình yếu sĩ trường〈36 tỷ USD biến mất của Chiẹúc Thanh toán: Từ trải nghiệm Trung Quốc đến "chính sách ngoại lệ" khởi nghiệp〉](https://voicettank.org/20250714-1/) — Phối hợp lịch sử vi phạm "Xu hướng" của Chiẹúc Thanh toán và quản lý tài chính Đài Loan.
+[^6]: [Think Tank: «36 tỷ biến mất của JKO Pay: Từ kinh nghiệm thanh toán Trung Quốc đến 'Chủ nghĩa ngoại lệ khởi nghiệp'»](https://voicettank.org/20250714-1/) — Quay lại lịch sử vi phạm bị xử phạt của 'Tuo Fu Bao' của JKO Pay và thách thức giám sát của Hội đồng Quản lý Tài chính (FSC).
 
-[^7]: [ICLG, _Báo cáo Luật và Quản lý Công nghệ tài chính 2025: Đài Loan_](https://iclg.com/practice-areas/fintech-laws-and-regulations/taiwan) — Luật "Thí nghiệm đổi mới công nghệ tài chính" 2018 tháng 4 được thông qua, trở thành luật chuyên dụng đầu tiên ở châu Á.
+[^7]: [ICLG, _Báo cáo Luật pháp và Quy định Fintech 2025: Đài Loan_](https://iclg.com/practice-areas/fintech-laws-and-regulations/taiwan) — 《Điều lệ Thử nghiệm Đổi mới Công nghệ Tài chính》 của Đài Loan có hiệu lực từ tháng 4 năm 2018, là luật chuyên biệt đầu tiên về fintech tại Châu Á.
 
-[^8]: [Global Legal Insights, _Báo cáo Luật và Quản lý Công nghệ tài chính 2025: Đài Loan_](https://www.globallegalinsights.com/practice-areas/fintech-laws-and-regulations/taiwan/) — Joinvest nền tảng mua góp trái phiếu ra đi từ lâu đài và thúc đẩy sửa đổi "Tiêu chuẩn thiết lập ngân hàng chứng khoán".
+[^8]: [Global Legal Insights, _Luật pháp và Quy định Fintech 2025: Đài Loan_](https://www.globallegalinsights.com/practice-areas/fintech-laws-and-regulations/taiwan/) — Nền tảng mua chung trái phiếu Joinvest tốt nghiệp từ sandbox và thúc đẩy sửa đổi 《Tiêu chuẩn Thiết lập Công ty Chứng khoán》.
 
-[^9]: [Chambers and Partners, _Fintech 2025: Đài Loan — Xu hướng và Phát triển_](https://practiceguides.chambers.com/practice-guides/fintech-2025/taiwan/trends-and-developments) — Đánh giá của các nhà luật sư quốc tế về lâu đài quản lý của Đài Loan "khung pháp lý đầy đủ nhưng tốc độ thực thi không đủ".
+[^9]: [Chambers and Partners, _Fintech 2025: Đài Loan — Xu hướng và Phát triển_](https://practiceguides.chambers.com/practice-guides/fintech-2025/taiwan/trends-and-developments) — Đánh giá của giới pháp lý quốc tế về sandbox quản lý của Đài Loan: 'Khung pháp lý hoàn chỉnh nhưng tốc độ thực thi chưa đủ'.
 
-[^10]: [Viện Nghiên cứu Kinh tế Quốc gia〈Tỷ lệ phổ biến thanh toán di động đạt đỉnh, hướng đến cuộc sống kỹ thuật số mới〉](https://www.ndc.gov.tw/nc_27_33762) — Mục tiêu chính phủ đạt 90% tỷ lệ phổ biến thanh toán di động vào năm 2025; tổng số người dùng tài khoản thanh toán điện tử đạt 34,45 triệu người.
+[^10]: [Hội đồng Phát triển Quốc gia: «Tỷ lệ phổ biến thanh toán di động đạt mức kỷ lục, tiến về cuộc sống mới của quốc gia số»](https://www.ndc.gov.tw/nc_27_33762) — Chính phủ đặt mục tiêu tỷ lệ phổ biến thanh toán di động 90% vào năm 2025; tổng người dùng tài khoản thanh toán điện tử đạt 34,45 triệu lượt.
 
-[^11]: [Wind News〈Chiẹúc Thanh toán thua cuộc! Người dùng điện tử yêu thích nhất là "7 triệu người dùng 7-ELEVEN, Chiẹúc Thanh toán"〉](https://www.storm.mg/lifestyle/11083093) — Xếp hạng số người dùng các dịch vụ thanh toán điện tử, giao dịch tháng nhất 3,9 tỷ USD.
+[^11]: [Storm Media: «JKO Pay thua! Thanh toán điện tử được người Đài Loan yêu thích nhất là nó '7,08 triệu người đang dùng'»](https://www.storm.mg/lifestyle/11083093) — Xếp hạng người dùng: vé/ticket iPASS, JKO Pay, PXPay, giao dịch đơn tháng 39 tỷ nguyên.
 
-[^12]: [Wind News〈3 ngân hàng số thuần mạng Đài Loan "tổng hệ thụi hơn 90 tỷ USD"! Lý do chính của chi phí hụt được Bộ tài chính hé lộ〉](https://www.storm.mg/lifestyle/11106859) — Đến cuối năm 2025, tổng hệ thụi của 3 ngân hàng số thuần mạng đạt 90,72 tỷ USD, bao gồm số lượng khách hàng và tỷ lệ gửi tiền.
+[^12]: [Storm Media: «Ba ngân hàng thuần trực tuyến tại Đài Loan 'tích lũy lỗ vượt 90 tỷ nguyên'! FSC tiết lộ nguyên nhân then chốt của lỗ hụt»](https://www.storm.mg/lifestyle/11106859) — Tính đến cuối năm 2025, ba ngân hàng thuần trực tuyến tích lũy lỗ 90,72 tỷ nguyên, bao gồm dữ liệu khách hàng và tỷ lệ cho vay/tiết kiệm của từng ngân hàng.
 
-[^13]: [PChome Tin tức〈Ngân hàng số thuần mạng có vẻ sẽ thoát khỏi giai đoạn tiêu tốn tiền, LINE Bank tháng 12 đạt lợi nhuận 0,11 tỷ USD〉](https://news.pchome.com.tw/finance/cardu/20260304/index-17725686541784241003.html) — LINE Bank đạt lợi nhuận trước thuế trong tháng 12 năm 2025 lần đầu tiên 1,1 triệu USD, mục tiêu trong năm 2026 thu lợi nhuận hơn 1 tỷ USD.
+[^13]: [PChome News: «Ngân hàng thuần trực tuyến có望 chào tạm biệt giai đoạn đốt tiền, LINE Bank đơn tháng chuyển lãi 0,11 tỷ»](https://news.pchome.com.tw/finance/cardu/20260304/index-17725686541784241003.html) — LINE Bank tháng 12 năm 2025 lần đầu chuyển lãi trước thuế đơn tháng 11 triệu nguyên, mục tiêu năm 2026 toàn năm lợi nhuận vượt 100 triệu.
 
-[^14]: [Tạp chí Kinh doanh〈300 triệu khách hàng vẫn tổng hệ thụi 87 tỷ USD... Ngân hàng số thuần mạng cạnh tranh lợi nhuận, ngân hàng nào nhanh nhất sẽ thoát khỏi〉](https://www.ctee.com.tw/news/20260102700085-439901) — Quy mô khách hàng và kế hoạch góp vốn của 3 ngân hàng số thuần mạng, LINE Bank được đánh dấu là ngân hàng nhanh nhất để thoát khỏi.
+[^14]: [Commercial Times: «Số mở tài khoản vượt 3 triệu vẫn tích lũy lỗ 87 tỷ... Ngân hàng thuần trực tuyến đua chuyển lãi, ngân hàng này được điểm tên sẽ nhanh nhất quay lại»](https://www.ctee.com.tw/news/20260102700085-439901) — Tình trạng hiện tại số khách hàng và kế hoạch tăng vốn của ba ngân hàng thuần trực tuyến, LINE Bank được điểm tên sẽ nhanh nhất thực hiện việc quay lại.
 
-[^15]: [Di chuyển không gian〈Báo cáo ngành điện toán Đài Loan năm 2025〉](https://www.blocktempo.com/2025-taiwan-cryptocurrency-industry-report/) — Nhà trung tâm và Hội đồng người dùng hỗ trợ cộng đồng hợp tác ra mắt thí nghiệm "Tiền mã hóa dân tộc Kinh", bao gồm 11 tỉnh thành và 70 khu vực phát triển văn hóa dân tộc Kinh trọng điểm, thời hạn đến ngày 30 tháng 6 năm 2026.
+[^15]: [BlockTempo: «Báo cáo Ngành Tiền mã hóa Đài Loan 2025»](https://www.blocktempo.com/2025-taiwan-cryptocurrency-industry-report/) — Ngân hàng Trung ương và Hội đồng Khách gia hợp tác triển khai thử nghiệm 'Tiền tệ số Khách gia', bao phủ 70 điểm trọng điểm văn hóa Khách gia tại 11 tỉnh/thành, có hiệu lực đến tháng 6 năm 2026.
 
-[^16]: [XREX〈"Tiền tệ số mới" đã đến! Nhà trung tâm phát triển nền tảng mẫu CBDC〉](https://xrex.io/taiwan-cbdc-zh/) — Tổng thống nhà trung tâm Lương Kim Long cho biết sẽ tổ chức hội thảo công khai rộng rãi thu thập ý kiến, nhưng không có lịch trình cụ thể cho việc phát hành chính thức tiền tệ số mới.
+[^16]: [XREX: 「Đồng New Taiwan số」đã ra mắt! Ngân hàng Trung ương triển khai nền tảng nguyên mẫu CBDC](https://xrex.io/taiwan-cbdc-zh/) — Thống đốc Ngân hàng Trung ương Dương Kim Long cho biết sẽ tổ chức hội thảo công khai để thu thập ý kiến rộng rãi, nhưng phát hành chính thức「không có lịch trình cụ thể」。

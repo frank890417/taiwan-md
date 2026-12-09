@@ -1,29 +1,30 @@
 ---
-title: 'NET: Từ hàng tồn kho xuất khẩu đến tủ quần áo quốc dân, thương hiệu thời trang nội địa bí ẩn nhất'
-description: "NET, được thành lập năm 1991, bắt đầu từ hàng tồn kho xuất khẩu tại 'Chợ của các bà nội trợ' ở Keelung, đứng vững sau 30 năm dưới sự tấn công của thời trang nhanh. Không chỉ là thương hiệu thời trang nội địa có nhiều cửa hàng nhất toàn đảo, NET còn trở thành huyền thoại kinh doanh đầy cảm xúc trong lòng người dân Đài Loan nhờ chiến dịch 'đóng cửa làm thiện' liên tục 15 năm và tranh chấp quyền sở hữu gần đây tại Quảng trường Đông Ngạn Keelung."
+title: 'NET: Từ kho hàng xuất khẩu đến tủ đồ quốc dân, thương hiệu thời trang nội địa bí ẩn nhất'
+description: 'Vào cuối thập niên 1960, Hoàng Đằng Long (Huang Teng-long), một người xuất thân từ gia đình nông dân tại Đông Thế, Vân Lâm, đã thành lập "Chợ Nội Trợ" tại Cơ Long để bán các mặt hàng tồn kho từ xuất khẩu. Năm 1991, ông sáng lập thương hiệu riêng mang tên NET, với cửa hàng đầu tiên mở tại đường Nam Kinh Đông, Đài Bắc, và đến năm 1993 đã chính thức đổi tên toàn bộ Chợ Nội Trợ thành NET. Sau khi các thương hiệu thời trang nhanh quốc tế tiến quân vào Đài Loan, vào năm 2019, thương hiệu này đã tiếp quản nhà hàng lâu đời Vĩnh Phúc Lâu (Yongfu Lou) tại khu Đông đã đóng cửa với mức thuê NT$3.2 triệu mỗi tháng; đến năm 2024, doanh thu đã vượt mốc NT$8 tỷ. Từ năm 2009, cứ trước mỗi dịp Tết Nguyên Đán, thương hiệu này lại đóng cửa cửa hàng trong một giờ để phục vụ riêng cho trẻ em có hoàn cảnh khó khăn. Đầu năm 2024, doanh nghiệp này đã vướng vào cuộc chiến pháp lý với chính quyền thành phố Cơ Long liên quan đến quyền sở hữu tại Quảng trường Đông Ngạn Cơ Long.'
 date: 2026-07-22
-author: 'Taiwan.md Contributors'
 category: 'Economy'
-subcategory: '企業列傳'
 tags:
   [
     'NET',
     'Thương hiệu Đài Loan',
-    'Ngành công nghiệp thời trang',
+    'Ngành may mặc',
     'Doanh nghiệp xã hội',
-    'Quảng trường Đông Ngạn Keelung',
+    'Quảng trường Đông Ngạn Cơ Long',
   ]
-readingTime: 28
+subcategory: '企業列傳'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-07-22
 lastHumanReview: false
-featured: false
+readingTime: 28
+relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/NET.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:34ffbb88716e1c90'
 sourceBodyHash: 'sha256:401833a7ed0b48dd'
-translatedAt: '2026-07-25T21:33:45+08:00'
+translatedAt: '2026-12-09T03:21:42.314036+00:00'
 ---
 
 > **Tổng quan 30 giây:** Thương hiệu thời trang nội địa Đài Loan NET (Chủ Phú Trang Phục) bắt nguồn từ "Chợ của các bà nội trợ" (Zhǔfù Shāngchǎng) vào những năm 1960, do người sáng lập Hoàng Đằng Long dẫn dắt chuyển đổi, và đã tồn tại thành công cho đến ngày nay sau khi các gã khổng lồ quốc tế như Uniqlo và Zara xâm nhập thị trường. Điều đáng được ca ngợi nhất của NET không phải là cảm giác thiết kế, mà là trách nhiệm xã hội thầm lặng nhưng sâu sắc của nó — liên tục 15 năm "đóng cửa mua quần áo" cho trẻ em yếu thế. Tuy nhiên, doanh nghiệp luôn低调 này gần đây đã hiếm khi đưa chính phủ ra tòa về tranh chấp quyền sở hữu tại Quảng trường Đông Ngạn Keelung, thể hiện nền tảng thương hiệu "nhẹ nhàng nhưng kiên cường" của mình.
