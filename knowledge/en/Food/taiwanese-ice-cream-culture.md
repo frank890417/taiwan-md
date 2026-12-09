@@ -1,9 +1,10 @@
 ---
-title: 'Taiwanese Shaved Ice Culture'
-description: "The Taiwanese passion for frozen treats is rare in the world, with shops remaining crowded even in winter. This culture can be traced back to the introduction of ice-making technology during the Japanese colonial period, evolving through the post-war popularity of shaved ice and the emergence of snow ice. From Chen Xi in Taichung developing Honey Bean Ice inspired by Japanese fruit ice, to Yujing's mango ice gaining international fame—even driving the development of ice-making for the fishing industry—it is an evolutionary history with distinct chronological milestones."
+title: 'Taiwanese Frozen Dessert Culture'
+description: "Even in winter when temperatures drop to 10°C, Taiwan's ice shops remain packed with customers. Ice-making technology was introduced by the Japanese during the colonial period; the earliest form of shaved ice was clear ice. In 1938, Chen Xi sold red bean ice from a pushcart near Taichung Railway Station, and in 1946, Chen Dewang began selling ice from a cart, which later evolved into the famous Yi Zhong Feng Ren Ice. In the 1980s, snowflake ice replaced traditional shaved ice blocks, offering a texture as fine as snow. In 1997, an ice parlor on Yongkang Street made fresh mango ice their signature dish, eventually expanding to China, Japan, and the United States after rebranding in 2012. While formats change, the obsession with eating ice remains unchanged."
 date: 2026-03-19
 category: 'Food'
-tags: ['frozen treats', 'mango ice', 'snow ice', 'shaved ice', 'ICE MONSTER']
+tags:
+  ['frozen desserts', 'mango ice', 'snowflake ice', 'shaved ice', 'ICE MONSTER']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +18,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_mangguobing.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣冰品文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:27df03c894312c34'
 sourceBodyHash: 'sha256:4ecce4b2cd02de2a'
-translatedAt: '2026-10-15T20:25:17.114015+00:00'
+translatedAt: '2026-12-09T05:38:50.857093+00:00'
 ---
 
 # Taiwanese Dessert Culture

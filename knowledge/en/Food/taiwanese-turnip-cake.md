@@ -1,16 +1,16 @@
 ---
-title: 'Radish Cake: From Ming Zheng Rituals to Breakfast Memories Under the Big Tree'
-description: 'How a radish cake evolved from a New Year offering to a daily breakfast: the taste of Taiwan where paddy rice, local cake shops, and three centuries of heritage intersect.'
+title: 'Turnip Cake: From Ming-Zheng Sacrifices to Breakfast Under the Big Tree, a Rice Dish Memory'
+description: "White radish, native rice, and water are the basic ingredients of traditional Taiwanese turnip cake. In Taiwanese, radish is called 'càitóu', and turnip cake is often called 'càitóu guǒ'. White radish symbolizes 'good luck', while 'cake' puns on 'high' to wish for steady advancement. Local tradition holds that later generations used rice cakes to worship Zhu Shugui of the late Ming-Zheng period, and the related techniques only entered the market more openly during the Japanese colonial period. From Lin Zhen Cake Shop, founded in 1964 in Taipei's Dadaocheng, to the frying stalls under the big tree in Douliu, Yunlin, to the turnip cakes still steamed over firewood in Emei, Hsinchu, this rice dish has moved from the festival offering table into markets and breakfast stalls."
 date: 2026-08-20
 category: 'Food'
 tags:
   [
-    'Radish cake',
-    'Cai Tou Guo',
-    'rice-based food',
-    'New Year cuisine',
+    'Turnip cake',
+    'Turnip cake (Taiwanese)',
+    'Rice dish',
+    'Festival food',
     'Taiwanese breakfast',
-    'cake culture',
+    'Kueh culture',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
 image: '/article-images/food/luobogao-turnip-cake-2020.webp'
-imageAlt: 'Turnip cake (蘿蔔糕)'
+imageAlt: 'Turnip cake'
 imageCredit: 'Rick888chen / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%98%BF%E8%94%94%E7%B3%95.jpg'
@@ -27,10 +27,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蘿蔔糕.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c860b3c684'
 sourceContentHash: 'sha256:bfc99220dad6565a'
 sourceBodyHash: 'sha256:a28947ebbfc382fe'
-translatedAt: '2026-11-07T00:50:25.953317+00:00'
+translatedAt: '2026-12-09T05:29:33.978114+00:00'
 ---
 
 # Radish Cake: From Ming Zheng Rituals to Breakfast Memories Under the Big Tree
