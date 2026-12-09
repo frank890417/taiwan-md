@@ -1,6 +1,6 @@
 ---
-title: 'Deputados de Lista de Partido no Legislativo: 1,1 milhão de votos garantiram 3 assentos; 350 mil votos não garantiram nenhum'
-description: 'Na apuração de 13 de janeiro de 2024, o New Power Party obteve 353.412 votos de partido e não conquistou nenhum assento de lista, após ter obtido 3 assentos com 1.098.100 votos quatro anos atrás. A Constituição estabelece um limiar de 5% para os 34 assentos de lista; proporcionalmente, bastariam cerca de 2,94% para um assento, mas os votos entre esses dois valores não são convertidos em assentos, aumentando a proporção dos partidos que superam o limiar. A Interpretação nº 721 declarou o limiar constitucional em 2014, mas os pareceres dos juízes do Tribunal Constitucional divergem sobre quem ele efetivamente excluiu.'
+title: 'Deputados Legislativos de Lista de Partidos: 1,1 milhão de votos garantiram 3 assentos, enquanto 350 mil votos não garantiram nenhum'
+description: 'Na apuração de 13 de janeiro de 2024, o New Power Party obteve 353.412 votos para partidos e não conseguiu nenhum assento de deputado de lista. Quatro anos antes, com 1.098.100 votos, o partido conquistou 3 assentos. A Constituição estabelece um limiar de 5% para os 34 assentos de lista; proporcionalmente, cerca de 2,94% seriam suficientes para um assento, mas os votos que ficam entre esses dois valores não são convertidos em mandatos, servindo para aumentar a proporção dos partidos que ultrapassam o limiar. Em 2020, os 13,69% de votos de partidos que não atingiram o limite não foram convertidos em assentos. A Interpretação nº 721 do Tribunal Constitucional declarou o limiar constitucional em 2014, mas os pareceres dos juízes divergiam nos números, debatendo quantos eleitores seriam efetivamente excluídos por essa regra.'
 date: 2026-10-23
 category: 'Politics'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Deputados de lista',
     'Votos de partido',
     'Limiar de 5%',
-    'Sistema de dois votos por distrito',
+    'Sistema de voto duplo em distrito único',
     'Interpretação nº 721',
     'New Power Party',
   ]
@@ -32,10 +32,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Politics/立法院不分區立委.md'
-sourceCommitSha: '32789bc38'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:4963c1d92fad5520'
 sourceBodyHash: 'sha256:7286e57028da8d03'
-translatedAt: '2026-10-24T01:32:42+08:00'
+translatedAt: '2026-12-09T01:48:28.299171+00:00'
 ---
 
 > **Resumo em 30 segundos:** Dos 113 assentos do Legislativo, 34 são deputados de lista, determinados pelos votos de partido; um partido deve obter mais de 5% dos votos para ter direito a assentos[^1]. Proporcionalmente aos 34 assentos, cerca de 2,94% dos votos seriam suficientes para um assento, mas os votos entre esses dois valores são excluídos, e os assentos restantes são redistribuídos proporcionalmente entre os partidos que superaram o limiar. Em 2020, 13,69% dos votos de partido não resultaram em assentos; em 2024, esse valor foi de 7,18%[^3][^5]. Em 2014, através da Interpretação nº 721, os juízes do Tribunal Constitucional declararam este limiar constitucional, mas os pareceres contidos na mesma decisão divergem sobre quantas pessoas ele efetivamente barrou[^2].

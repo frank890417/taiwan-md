@@ -1,6 +1,6 @@
 ---
 title: 'Sabedoria Ecológica dos Povos Indígenas de Taiwan e Conservação Ambiental'
-description: 'Explora o conhecimento ecológico tradicional acumulado pelos povos indígenas de Taiwan ao longo de milhares de anos, bem como o seu valor importante e formas de prática na conservação ambiental moderna'
+description: 'O Conhecimento Ecológico Tradicional (TEK) compreende a observação do ambiente natural, regras de gestão de recursos e modos de vida simbióticos, constituindo um sistema de conhecimento desenvolvido pelos povos indígenas de Taiwan ao longo de milhares de anos. O povo Tao organiza a pesca e os períodos de defeso com base na temporada das barracudas; o povo Bunun possui uma ética de caça que proíbe a captura de fêmeas gestantes; e o povo Atayal gere as florestas dividindo-as em quatro níveis de gestão. A tribo de Simakus desenvolve o ecoturismo através da gestão comunitária; enquanto a caça tradicional encontra-se entre as restrições da Lei de Conservação de Animais Selvagens e as proteções da Lei Fundamental dos Povos Indígenas, levando o governo a explorar mecanismos de cogestão.'
 date: 2026-03-20
 category: 'Nature'
 tags:
@@ -22,10 +22,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣原住民生態智慧與環境保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:d162c579da0f2b9c'
 sourceBodyHash: 'sha256:e7b3f8c1b339cc47'
-translatedAt: '2026-11-04T19:25:52.349949+00:00'
+translatedAt: '2026-12-09T01:40:01.474178+00:00'
 ---
 
 # Sabedoria Ecológica dos Povos Indígenas de Taiwan e Conservação Ambiental

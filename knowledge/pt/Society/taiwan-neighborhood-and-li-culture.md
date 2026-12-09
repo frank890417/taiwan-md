@@ -1,15 +1,15 @@
 ---
-title: 'Cultura de Comunidades e Bairros em Taiwan'
-description: 'O bairro (li) é a menor célula da sociedade democrática de Taiwan: o chefe do bairro convoca reuniões de residentes, os líderes de vizinhança reportam porta a porta, e as universidades comunitárias oferecem aulas na sala ao lado. Este artigo parte do sistema de base dos bairros e vilas, percorre o movimento de revitalização comunitária e os experimentos das universidades comunitárias, observando como a participação cidadã passou da aceitação passiva para a transformação ativa, e como esta rede de base sustenta a resiliência social de Taiwan.'
+title: 'Cultura comunitária e de bairros em Taiwan'
+description: 'Um bairro abriga de centenas a milhares de residentes; o chefe de bairro é eleito diretamente pelos moradores, com mandato de quatro anos, podendo ser reeleito indefinidamente. O chefe de quarteirão é um cargo não remunerado, que visita cada casa para cuidar de idosos que vivem sozinhos quando chega um tufão. A política de construção comunitária iniciada em 1994 incentiva os moradores a proporem projetos por conta própria; em 1998, a primeira universidade comunitária de Taiwan foi criada no distrito de Wenshan, em Taipé, e alguns governos locais passaram a abrir parte do orçamento para propostas e votação dos moradores. O envelhecimento populacional, a falta de recursos e a politização são os desafios que o desenvolvimento comunitário enfrenta atualmente.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'Sistema de bairros e vilas',
-    'Revitalização comunitária',
+    'Sistema de bairros e quarteirões',
+    'Construção comunitária',
     'Universidade comunitária',
-    'Participação cidadã',
-    'Autogoverno local',
+    'Participação cívica',
+    'Autonomia local',
   ]
 subcategory: '社會運動'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣社區與里文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '33cbec658d'
 sourceContentHash: 'sha256:d3e50c45b46c2a95'
 sourceBodyHash: 'sha256:7ec3aa6a3ad15e3e'
-translatedAt: '2026-10-15T19:21:53.072732+00:00'
+translatedAt: '2026-12-09T01:44:11.658341+00:00'
 ---
 
 # Cultura de Comunidade e o Sistema de Li em Taiwan
