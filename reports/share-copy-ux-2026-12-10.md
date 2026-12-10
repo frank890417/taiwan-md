@@ -2,7 +2,7 @@
 
 ## 一句話結論
 
-我們自己的 X／FB／LINE 分享鈕，一直把**沒編碼的中文網址**交給平台，X 拿到後在第一個中文字就斷掉。現在文章的分享鈕與複製鈕一律送出 ASCII 網址：中文文章用已經存在的英文別名（`taiwan.md/culture/taiwan-indigenous-mythology/`），別名頁補上卡片欄位，並把社群來源交還給 GA。另外補了一顆 Threads 分享鈕。
+站上自己的出口修好了，截圖那條路還開著。文章的 X／FB／LINE 分享鈕原本把**沒編碼的中文網址**交給平台，照 X 開源的連結辨識規則會在第一個中文字斷掉（由原始碼與第三方實測推得，沒在 X 上實際發文看過）；現在分享鈕、複製鈕、RSS 一律送出 ASCII 網址，中文文章用已經存在的英文別名（`taiwan.md/culture/taiwan-indigenous-mythology/`），別名頁補上卡片欄位並把社群來源交還 GA，另外補了一顆 Threads 分享鈕。但截圖那條字串（有結尾斜線、沒附標題的原始中文網址）不是舊分享鈕產的格式，比較可能來自瀏覽器網址列或手打；只要中文網址還是正本，這種斷鏈就會繼續在站外發生（§六、§七）。
 
 ## 起因
 
@@ -32,11 +32,22 @@
     平台解碼後 → https://taiwan.md/culture/taiwan-indigenous-mythology/
 ```
 
-`location.href` 那幾個入口沒有斷鏈問題：瀏覽器依 [WHATWG URL 標準](https://url.spec.whatwg.org/)把路徑裡的中文 percent-encode。截圖裡那條原始中文網址，比較可能來自網址列複製（各瀏覽器行為不同）、手打，或我們的分享鈕。網址列那條路站上管不到，分享鈕這條是我們自己的。
+`location.href` 那幾個入口沒有斷鏈問題：瀏覽器依 [WHATWG URL 標準](https://url.spec.whatwg.org/)把路徑裡的中文 percent-encode。
+
+**截圖那條字串從哪來，沒有查到。** 舊分享鈕送出的是「標題＋`https://taiwan.md/culture/原住民神話`」（沒有結尾斜線），截圖是有結尾斜線、沒有標題的純網址，形狀對不上。站上會吐出網址文字的出口逐一查過（build 產物）：
+
+| 出口                                               | 輸出的網址                                                                 |
+| -------------------------------------------------- | -------------------------------------------------------------------------- |
+| `rss.xml`、`/api/articles.json`、`llms.txt`        | 已編碼                                                                     |
+| **`feed.xml`**（另一份 RSS）                       | **原始中文、沒有結尾斜線**（96 條）。接 RSS 自動轉貼到社群的服務會原樣貼出 |
+| CLI／MCP（`cli/src/commands/read.js`、`spore.js`） | 用 `URL`／`encodeURIComponent`，已編碼                                     |
+| 嵌入碼（`src/utils/embed/runtime.ts`）             | 用 `URL` 組，已編碼                                                        |
+
+這些都對不上截圖的形狀。剩下的候選是瀏覽器網址列複製（Safari、手機各家行為不同，沒有實測）、從 Google 搜尋結果的麵包屑抄、或手打。這條路站上管不到。
 
 ### 2. 全站哪些網址帶中文
 
-抓正式站 sitemap（19,421 條），含 `%` 的 3,312 條，全部在沒有語言前綴的路徑：文章約 1,170 條、用語頁 2,033 條、`/semiont/` 84 條、`/lifetree/` 8 條。十二個外語版的網址本來就是英文 slug，沒有這個問題。
+抓正式站 sitemap（19,421 條），含 `%` 的 3,312 條，全部在沒有語言前綴的路徑：文章 1,187 條、用語頁 2,033 條、`/semiont/` 84 條、`/lifetree/` 8 條。十二個外語版的網址本來就是英文 slug，沒有這個問題。
 
 ### 3. 正式站實測（curl 換爬蟲 UA）
 
@@ -83,7 +94,7 @@
 - **端傳媒**：同樣是 ASCII slug；分享鈕 X／FB／Telegram／LINE，沒有複製連結。
 - **GitHub、Notion**：複製出去的都是純網址；GitHub 另有「永久連結」的概念（[GitHub 文件](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)）。
 - **NYT**：一般分享就是網址；付費牆另有「送禮連結」。
-- **知乎、掘金**：攔截複製事件，在選取的文字後面附作者、連結與版權聲明（[掘金實作說明](https://juejin.cn/post/6844903653795446792)）。這種做法長期被批評，最常被引用的是 Daring Fireball〈Tynt, the Copy/Paste Jerks〉：網站是你的，剪貼簿是讀者的。
+- **知乎、掘金**：攔截複製事件，在選取的文字後面附作者、連結與版權聲明（[掘金實作說明](https://juejin.cn/post/6844903653795446792)）。這種做法長期被批評，最常被引用的是 Daring Fireball〈[Tynt, the Copy/Paste Jerks](https://daringfireball.net/2010/05/tynt_copy_paste_jerks)〉：網站是你的，剪貼簿是讀者的。
 - **Medium、關鍵評論網、天下**：頁面擋自動抓取，沒查到。
 
 台灣兩家中文媒體都用 ASCII slug 解掉這題。Taiwan.md 的中文網址是刻意的（用台灣人的字命名），所以我們走另一條：網址維持中文，分享出去時換成同一篇的英文別名。
@@ -101,11 +112,13 @@
 - 側欄與文末的 X／FB／LINE 改用上面的網址，再整段 `encodeURIComponent`；平台解碼一次拿到的是 ASCII 網址。
 - **新增 Threads 分享鈕**（側欄與文末），用 Meta 官方的 [Threads Web Intent](https://developers.facebook.com/docs/threads/threads-web-intents)（`threads.com/intent/post?text=&url=`）。Threads 是 Taiwan.md 孢子的主場，原本卻沒有這顆鈕。13 語字串一起補（「分享到 Threads」「Share on Threads」⋯）。
 - 三個複製／原生分享入口（側欄複製、文末複製、文末簽名分享）改讀按鈕上的 `data-share-url`，不再用 `location.href`，`?utm_`、`?fbclid=` 不會一路被轉傳下去。讀不到時退回 `<link rel=canonical>`，再退回 `origin + pathname`。
+- **`feed.xml` 的 `<link>`** 改成跟 canonical 同形（編碼、有結尾斜線）；`<guid>` 刻意不動，改了訂閱器會把 96 篇全當新文章重推一次。
 - `src/utils/clipboard.ts` 的 `copyText()` 沒傳備援欄位時改成自己借一個臨時 textarea，原本三份各寫一次的 execCommand 退路收成一份。
 
 ### 3. 別名頁補卡片欄位，並把社群來源交還 GA
 
 - 別名殼（`src/pages/[category]/[slug].astro`）加上目標文章的 `og:title`、`og:description`、`og:image`（逐篇分享圖，沒有就用中文花磚預設圖）、`twitter:card` 等欄位；`og:url` 指回中文 canonical，Facebook 會把分享數併回正本。X、iMessage 不跟 meta-refresh，就讀殼上這組欄位。
+- 跳轉時帶上原網址的 `?query` 與 `#段落`：別名網址上若帶 `utm_` 參數，不會在這一跳消失。
 - 歸因：殼用 `location.replace` 跳轉，落地頁的 `document.referrer` 會變成別名頁自己，GA4 會把從 X／Threads 點進來的人記成直接流量。殼在跳轉前把外站來源存進 sessionStorage，`Layout.astro` 的 gtag 設定只在「這一頁的來源正是那個別名頁」時用 `page_referrer` 補回去，讀完即刪。
 
 ### 4. 刻意沒做的
@@ -117,18 +130,20 @@
 
 ## 五、驗證
 
-本機完整 `npm run build`（含 prebuild 與 postbuild 的 `check-url-contract --strict`）通過：「1212 篇文章＋1210 條英文別名」、別名對外公告洩漏 0。以下都是對 build 產物或本機預覽量的，**還沒上正式站**。
+本機完整 `npm run build` 兩次（含 prebuild 與 postbuild 的 `check-url-contract --strict`）都通過：「1212 篇文章＋1210 條英文別名」、別名對外公告洩漏 0。以下都是對 build 產物或本機預覽量的，**還沒上正式站**。
 
-| 檢查               | 怎麼量                                                                                | 結果                                                                                                                                      |
-| ------------------ | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| 別名頁卡片欄位     | `dist/` 1,210 個別名頁逐一 grep `og:title`                                            | 1,210／1,210；〈原住民神話〉別名頁的 og:image 是該文逐篇分享圖，og:url 是中文 canonical                                                   |
-| 分享鈕 `url=` 參數 | 13 語〈原住民神話〉逐頁抓 intent 連結                                                 | 全部是 ASCII 網址（zh 是別名，外語是各自的 slug）；全站 `%25E`（雙重編碼）0 頁                                                            |
-| 三個複製／分享入口 | 預覽頁把網址改成 `?utm_source=threads&fbclid=abc#section`，攔下 `clipboard.writeText` | 側欄、文末、簽名三顆都寫入 `https://taiwan.md/culture/taiwan-indigenous-mythology/`，query 與 # 都沒帶走                                  |
-| 手機原生分享表     | 攔下 `navigator.share`                                                                | 收到 `{ title: 文章標題, url: 別名網址 }`                                                                                                 |
-| 別名跳轉與 GA 來源 | 從 `localhost:4391` 的頁面點 `localhost:4390` 的別名（模擬從外站點進來）              | 落地頁 `document.referrer` 是別名頁自己（不補就會掉成直接流量）；gtag config 帶到 `page_referrer: http://localhost:4391/`，暫存值讀完已刪 |
-| 13 語 Threads 鈕   | 13 語各一頁                                                                           | 每頁兩顆（側欄＋文末），字串各自是該語言                                                                                                  |
-| UI 語言閘門        | `node scripts/tools/check-ui-language.mjs`                                            | exit 0，新 key `article.sidebar.shareThreads` 13 語齊全                                                                                   |
-| 格式               | prettier                                                                              | 改過的檔已整理                                                                                                                            |
+| 檢查               | 怎麼量                                                                                                              | 結果                                                                                                                                      |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| 別名頁卡片欄位     | `dist/` 1,210 個別名頁，逐頁拿 og:title／og:description／og:image／og:url 跟它指向的中文文章頁比對                  | 1,210／1,210 逐字相同，0 不符                                                                                                             |
+| 分享鈕 `url=` 參數 | 13 語〈原住民神話〉逐頁抓 intent 連結                                                                               | 全部是 ASCII 網址（zh 是別名，外語是各自的 slug）；全站 `%25E`（雙重編碼）0 頁                                                            |
+| 三個複製／分享入口 | 預覽頁把網址改成 `?utm_source=threads&fbclid=abc#section`，攔下 `clipboard.writeText`                               | 側欄、文末、簽名三顆都寫入 `https://taiwan.md/culture/taiwan-indigenous-mythology/`，query 與 # 都沒帶走                                  |
+| 手機原生分享表     | 攔下 `navigator.share`                                                                                              | 收到 `{ title: 文章標題, url: 別名網址 }`                                                                                                 |
+| 別名跳轉與 GA 來源 | 從 `localhost:4391` 的頁面點 `localhost:4390` 的別名（模擬從外站點進來）                                            | 落地頁 `document.referrer` 是別名頁自己（不補就會掉成直接流量）；gtag config 帶到 `page_referrer: http://localhost:4391/`，暫存值讀完已刪 |
+| 13 語 Threads 鈕   | 13 語各一頁                                                                                                         | 每頁兩顆（側欄＋文末），字串各自是該語言                                                                                                  |
+| UI 語言閘門        | `node scripts/tools/check-ui-language.mjs`                                                                          | exit 0，新 key `article.sidebar.shareThreads` 13 語齊全                                                                                   |
+| CI 會跑的檢查      | `npm run test:contracts`、`npm test`、`check-template-language`、`instrumentation-audit.py --static`、`check:types` | contracts 413 過 0 失敗；其餘 exit 0（型別檢查結果見下）                                                                                  |
+| RSS                | `dist/feed.xml` 的 `<link>`                                                                                         | 原始中文網址 0 條（改前 96 條）；guid 照舊                                                                                                |
+| 別名跳轉保留參數   | 別名殼的跳轉腳本                                                                                                    | `location.replace(目標 + location.search + location.hash)`                                                                                |
 
 截圖（本機預覽）：
 
@@ -136,10 +151,11 @@
 - 桌機文末分享列：[desktop-bottom-share-row.png](share-copy-ux-2026-12-10/desktop-bottom-share-row.png)
 - 手機文末（中文／英文／阿拉伯文由右到左）：[mobile-zh-bottom-share.png](share-copy-ux-2026-12-10/mobile-zh-bottom-share.png)、[mobile-en-bottom-share.png](share-copy-ux-2026-12-10/mobile-en-bottom-share.png)、[mobile-ar-bottom-share.png](share-copy-ux-2026-12-10/mobile-ar-bottom-share.png)
 
-沒驗到的：GA4 報表裡 `page_referrer` 實際有沒有把來源記成 X／Threads（要上線後看真資料）；各平台實際貼文的卡片長相（§二「未驗」）；型別檢查只靠 Astro build，沒另跑 `astro check`。
+沒驗到的：GA4 報表裡 `page_referrer` 實際有沒有把來源記成 X／Threads（要上線後看真資料）；各平台實際貼文的卡片長相（§二「未驗」）。
 
 ## 六、要哲宇決定的事
 
+0. **先講白：這次修的是站上的出口，站外那條路不會因此消失。** 只要正本網址帶中文，讀者從網址列複製、從搜尋結果抄、手打，貼到 X／Threads 還是會在中文處斷。根治只有兩條：正本改成 ASCII slug（報導者、端傳媒的做法；會動到 1,212 篇的網址、SEO 與 hreflang，屬 §自主權邊界的大規模重構），或接受它、靠分享鈕把「正確的那條」交到讀者手上。這次走的是後者。
 1. **預設送英文別名，還是送編碼網址？** 目前是別名（`PREFER_ALIAS = true`）。
    - 別名：短、看得懂、每個平台都完整變連結；代價是多一次轉址（殼 1 KB，在 head 裡立刻 `location.replace`），以及 GA 來源要靠 sessionStorage 補（補法上線後才量得到效果）。
    - 編碼網址：零轉址、零新機制，就是 canonical 本身；代價是長而難看（`taiwan.md/culture/%E5%8E%9F%E4%BD%8F%E6%B0%91%E7%A5%9E%E8%A9%B1/`），在 Threads 這種照字面顯示的平台尤其明顯。
@@ -149,6 +165,7 @@
 
 ## 七、還沒做的
 
+- **截圖那條原始中文網址的來源沒查到**（見 §一之1）。最可能是瀏覽器網址列複製，沒有實測各家瀏覽器（Safari、iOS、Android Chrome、各 App 內建瀏覽器）複製出來的是哪種寫法。
 - 各平台實際發文驗證（§二「未驗」那幾格）。
 - GA4 上線後看社群來源有沒有因為別名轉址掉成 direct（看 `page_referrer` 補法是否生效）。
 - 首頁、分類頁、專題頁沒有分享列；這次沒加，等哲宇覺得需要再說。
