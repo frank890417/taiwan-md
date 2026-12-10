@@ -64,6 +64,7 @@ import ReaderDoors from '../components/home/ReaderDoors.astro';
 import ToolsBand from '../components/home/ToolsBand.astro';
 import TopicIndex from '../components/home/TopicIndex.astro';
 import HallBook from '../components/home/HallBook.astro';
+import TimelineContents from '../components/home/TimelineContents.astro';
 import ReadingPath from '../components/ReadingPath.astro';
 import RandomDiscovery from '../components/home/RandomDiscovery.astro';
 import PeopleSection from '../components/home/PeopleSection.astro';
@@ -184,6 +185,8 @@ const totalTime = readingPathSteps.reduce((sum, s) => sum + s.minutes, 0);
         </div>
       </section>
     </div>
+
+    <div data-ga-view="home_timeline"><TimelineContents /></div>
 
     <div id="start-here" data-ga-view="reading_path">
       <ReadingPath

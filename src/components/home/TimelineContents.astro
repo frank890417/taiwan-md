@@ -1,0 +1,420 @@
+---
+/**
+ * TimelineContents — 首頁的「時間台灣」一區（2026-12-10）。
+ *
+ * /timeline 在 2026-12 改成一本八回的書（每章有章回體導言與回目），首頁卻沒有
+ * 一區介紹它。這一區把八回沿一條時間線排開：每一回是線上一個點，點下面是編號與
+ * 年代、一張 3:2 的大圖、章名、回目兩行，點下去直接跳到那一章。桌機四回一排共
+ * 兩排（每排的上緣線連成一條時間線）；手機改成橫向滑動的一列。
+ *
+ * 跟上下兩區刻意不同：上面「認識台灣」開頭是一張帶陰影的紙卡，下面「不知道從哪
+ * 開始？」是大襯線數字加右側小縮圖，所以這裡讓圖當主角、編號降成小標。
+ *
+ * 資料全部來自 src/data/timeline-eras.json（跟 /timeline 同一份），字串沿用
+ * timeline.* 的 13 語鍵，只新增按鈕文字 timeline.homeCta。
+ * 圖：每一回的 anchors 依序找第一篇有本機封面的文章，用
+ * scripts/tools/timeline-home-covers.mjs 裁好的 600×400 版
+ * （/article-images/_cards/…）；那份還沒裁就退回 160px 縮圖，再沒有就用歷史花磚。
+ */
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
+import erasData from '../../data/timeline-eras.json';
+import { getArticlesIndex } from '../../utils/articles-index';
+import { rowThumbOf, coverOrTile } from '../../utils/article-thumb';
+import { resolveStaticHref } from '../../utils/staticRoutes';
+import { useTranslations, getLangFromUrl } from '../../i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const L = (v: unknown): string => {
+  if (typeof v === 'string') return v;
+  if (v && typeof v === 'object') {
+    const o = v as Record<string, string>;
+    return o[lang] ?? o['zh-TW'] ?? '';
+  }
+  return '';
+};
+
+const RASTER = /\.(webp|jpe?g|png|avif|gif)$/i;
+const publicHas = (p: string) =>
+  existsSync(resolve(process.cwd(), 'public', p.replace(/^\//, '')));
+
+const zhIndex = await getArticlesIndex('zh-TW');
+function coverOf(anchors: string[] | undefined): string | null {
+  const refs = anchors ?? [];
+  for (const ref of refs) {
+    const slash = ref.indexOf('/');
+    const cat = ref.slice(0, slash);
+    const slug = ref.slice(slash + 1);
+    const image =
+      (zhIndex.get(cat.toLowerCase()) || []).find((a) => a.slug === slug)
+        ?.image || '';
+    if (!image.startsWith('/article-images/') || !RASTER.test(image)) continue;
+    const card = image
+      .replace(/^\/article-images\//, '/article-images/_cards/')
+      .replace(RASTER, '.webp');
+    if (publicHas(card)) return card;
+    const thumb = rowThumbOf(image, cat);
+    if (thumb.src && !thumb.isTile) return thumb.src;
+  }
+  const firstCat = refs[0]?.split('/')[0] ?? 'History';
+  return coverOrTile(undefined, firstCat).src ?? null;
+}
+
+const timelineHref = resolveStaticHref(lang, '/timeline');
+const chapters = (erasData.eras as any[]).map((era, i) => ({
+  id: String(era.id),
+  num: String(i + 1).padStart(2, '0'),
+  years: L(era.yearsLabel),
+  title: L(era.title),
+  huimu: L(era.huimu)
+    .split('\n')
+    .map((s) => s.trim())
+    .filter(Boolean),
+  cover: coverOf(era.anchors as string[] | undefined),
+  href: `${timelineHref}#${era.id}`,
+}));
+---
+
+<section
+  id="timeline-contents"
+  class="home-section tlh"
+  aria-labelledby="timeline-contents-heading"
+>
+  <div class="home-wrap">
+    <div class="tlh-head">
+      <header class="home-head">
+        <p class="home-eyebrow">{t('timeline.eyebrow')}</p>
+        <h2 id="timeline-contents-heading" class="home-title">
+          {t('timeline.title')}
+        </h2>
+        <p class="home-lead">{t('timeline.subtitle')}</p>
+      </header>
+      <a
+        class="home-link tlh-open"
+        href={timelineHref}
+        data-ga-section="home_timeline"
+        data-ga-label="open_timeline"
+        ><span class="tlh-open-label">{t('timeline.homeCta')}</span><span
+          class="tlh-arrow"
+          aria-hidden="true">→</span
+        ></a
+      >
+    </div>
+
+    <ol class="tlh-rail">
+      {
+        chapters.map((c) => (
+          <li class="tlh-stop">
+            <a
+              class="tlh-entry"
+              href={c.href}
+              data-ga-section="home_timeline"
+              data-ga-label={c.id}
+            >
+              <span class="tlh-mark">
+                <span class="tlh-num">{c.num}</span>
+                <span class="tlh-years">{c.years}</span>
+              </span>
+              <span class="tlh-frame">
+                {c.cover && (
+                  <img
+                    class="tlh-img"
+                    src={c.cover}
+                    alt=""
+                    width="600"
+                    height="400"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                )}
+              </span>
+              <span class="tlh-title">{c.title}</span>
+              {c.huimu.length > 0 && (
+                <span class="tlh-huimu">
+                  {c.huimu.map((line) => (
+                    <span>{line}</span>
+                  ))}
+                </span>
+              )}
+            </a>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
+
+<style>
+  /* ── 標頭：左邊是標題與說明，右邊下緣對齊一個文字連結 ───────────── */
+  .tlh-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 1rem 3rem;
+    border-block-start: 1px solid var(--home-rule);
+    padding-block-start: var(--home-gap-sm);
+    margin-block-end: var(--home-gap-md);
+  }
+  .tlh-head .home-head {
+    border: 0;
+    padding: 0;
+    margin: 0;
+  }
+  :global(.home-page) a.tlh-open {
+    gap: 0.5em;
+    font-family: var(--font-title);
+    font-size: 1rem;
+    color: var(--color-ink);
+    white-space: nowrap;
+    text-decoration: none;
+  }
+  /* 底線只畫在字上，箭頭不畫（inline-flex 的子項會各自帶一段底線） */
+  .tlh-open-label {
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+    text-underline-offset: 0.3em;
+    transition: text-decoration-color 0.2s ease;
+  }
+  :global(.home-page) a.tlh-open:hover .tlh-open-label {
+    text-decoration-color: currentColor;
+  }
+  :global(.home-page) a.tlh-open:hover {
+    color: var(--color-accent);
+  }
+  .tlh-arrow {
+    display: inline-block;
+    transition: transform 0.25s ease;
+  }
+  :global(.home-page) a.tlh-open:hover .tlh-arrow {
+    transform: translateX(0.25em);
+  }
+  :global([dir='rtl']) .tlh-arrow {
+    transform: scaleX(-1);
+  }
+  :global([dir='rtl'] .home-page) a.tlh-open:hover .tlh-arrow {
+    transform: scaleX(-1) translateX(0.25em);
+  }
+
+  /* ── 時間線：四回一排，每回上緣一條墨線，欄與欄之間不留縫，連成一條線 ── */
+  .tlh-rail {
+    --tlh-dot: 9px;
+    --tlh-gap: clamp(1rem, 2.2vw, 2rem);
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: var(--tlh-gap);
+    row-gap: clamp(2.5rem, 4vw, 3.5rem);
+    align-items: start;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  /* 每一回佔四列（編號年代／圖／章名／回目），用 subgrid 跟同一排的其他回共用列高：
+     德文年代換成兩行、章名換成兩行時，同一排的圖與章名仍然對齊 */
+  .tlh-stop {
+    position: relative;
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    min-width: 0;
+  }
+  /* 線：每格上緣一條，伸進右邊的欄距，接上下一格；每排最後一格不伸 */
+  .tlh-stop::after {
+    content: '';
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline: 0 calc(var(--tlh-gap) * -1);
+    border-block-start: 1px solid var(--color-ink);
+  }
+  .tlh-stop:nth-child(4n)::after,
+  .tlh-stop:last-child::after {
+    inset-inline-end: 0;
+  }
+  /* 線上的點 */
+  .tlh-stop::before {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    inset-block-start: calc(var(--tlh-dot) / -2 + 0.5px);
+    inset-inline-start: 0;
+    inline-size: var(--tlh-dot);
+    block-size: var(--tlh-dot);
+    border-radius: 50%;
+    background: var(--color-ink);
+    transition:
+      background-color 0.25s ease,
+      transform 0.25s ease;
+  }
+  .tlh-stop:has(a.tlh-entry:is(:hover, :focus-visible))::before {
+    background: var(--color-accent);
+    transform: scale(1.35);
+  }
+
+  /* 類別名不要含「card」：dark-polish.css 會替所有 [class*="card"] 加一層底色 */
+  :global(.home-page) a.tlh-entry {
+    display: grid;
+    grid-row: 1 / -1;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    align-items: start;
+    padding-block: 1.1rem 0.25rem;
+    border-block-end: 0;
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  :global(.home-page) a.tlh-entry:focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 4px;
+  }
+
+  .tlh-mark {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.75rem;
+  }
+  .tlh-num {
+    font-family: 'Newsreader', 'Noto Serif TC', serif;
+    font-size: 1.05rem;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    color: var(--color-ink);
+  }
+  .tlh-years {
+    font-family: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    font-size: 0.76rem;
+    letter-spacing: 0.04em;
+    font-variant-numeric: tabular-nums;
+    color: var(--color-ink-soft);
+  }
+
+  /* 圖：同一個 3:2 框、一條細框線，照片、版畫、古地圖放在一起才整齊 */
+  .tlh-frame {
+    position: relative;
+    display: block;
+    margin-block-start: 0.85rem;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    background: var(--home-faint);
+  }
+  .tlh-frame::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1px solid var(--home-rule);
+    pointer-events: none;
+  }
+  :global(.home-page) img.tlh-img {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    max-height: none;
+    margin: 0;
+    border-radius: 0;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  :global(.home-page) a.tlh-entry:is(:hover, :focus-visible) img.tlh-img {
+    transform: scale(1.04);
+  }
+
+  .tlh-title {
+    margin-block-start: 1rem;
+    font-family: var(--font-title);
+    font-size: 1.28rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--color-ink);
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+    transition: color 0.25s ease;
+  }
+  :global(.home-page) a.tlh-entry:is(:hover, :focus-visible) .tlh-title {
+    color: var(--color-accent);
+  }
+  .tlh-huimu {
+    display: grid;
+    gap: 0.1rem;
+    margin-block-start: 0.45rem;
+    font-family: var(--font-title);
+    font-size: 0.92rem;
+    line-height: 1.65;
+    letter-spacing: 0.03em;
+    color: var(--color-ink-soft);
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+
+  /* 阿拉伯文：等寬字會讓字母斷開，年代改用介面字型 */
+  :global(:lang(ar)) .tlh-years {
+    font-family: var(--font-interface);
+    letter-spacing: 0;
+  }
+
+  /* 平板：兩回一排 */
+  @media (max-width: 1023.98px) {
+    .tlh-rail {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .tlh-stop:nth-child(4n)::after {
+      inset-inline-end: calc(var(--tlh-gap) * -1);
+    }
+    .tlh-stop:nth-child(2n)::after,
+    .tlh-stop:last-child::after {
+      inset-inline-end: 0;
+    }
+  }
+
+  /* 手機：標頭單欄；時間線改成橫向滑動的一列，貼齊螢幕兩邊，露出下一回的邊 */
+  @media (max-width: 719.98px) {
+    .tlh-head {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.5rem;
+    }
+    .tlh-rail {
+      grid-template-columns: none;
+      grid-template-rows: repeat(4, auto);
+      grid-auto-flow: column;
+      grid-auto-columns: min(76%, 17.5rem);
+      row-gap: 0;
+      margin-inline: calc(var(--home-gutter) * -1);
+      padding-inline: var(--home-gutter);
+      padding-block: 6px 0.75rem;
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: var(--home-gutter);
+      scrollbar-width: thin;
+    }
+    .tlh-rail {
+      --tlh-gap: 1.25rem;
+    }
+    .tlh-stop {
+      scroll-snap-align: start;
+    }
+    .tlh-stop:nth-child(2n)::after,
+    .tlh-stop:nth-child(4n)::after {
+      inset-inline-end: calc(var(--tlh-gap) * -1);
+    }
+    .tlh-stop:last-child::after {
+      inset-inline-end: 0;
+    }
+    .tlh-title {
+      font-size: 1.15rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tlh-stop::before,
+    .tlh-arrow,
+    .tlh-title,
+    :global(.home-page) img.tlh-img {
+      transition: none;
+    }
+    :global(.home-page) a.tlh-entry:is(:hover, :focus-visible) img.tlh-img {
+      transform: none;
+    }
+  }
+</style>

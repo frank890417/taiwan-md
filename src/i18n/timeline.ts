@@ -48,6 +48,7 @@ export const timelineUI = {
       'Bar length follows the number of years. Prehistory is not to scale.',
     'timeline.durationYears': '{n} years',
     'timeline.tocLabel': 'Eras',
+    'timeline.homeCta': 'Begin with Chapter One',
   },
   ja: {
     'timeline.figures': 'この時代の顔',
@@ -88,6 +89,7 @@ export const timelineUI = {
       '横棒の長さは年数に比例する。先史には起点がないため、比例していない。',
     'timeline.durationYears': '{n}年',
     'timeline.tocLabel': '時代',
+    'timeline.homeCta': '第一回から読む',
   },
   ko: {
     'timeline.figures': '이 시대의 얼굴',
@@ -128,6 +130,7 @@ export const timelineUI = {
       '막대 길이는 햇수에 비례한다. 선사시대는 시작점이 없어 비례에 맞추지 않았다.',
     'timeline.durationYears': '{n}년',
     'timeline.tocLabel': '시대',
+    'timeline.homeCta': '제1회부터 읽기',
   },
   es: {
     'timeline.figures': 'Rostros de esta era',
@@ -168,6 +171,7 @@ export const timelineUI = {
       'La longitud de cada barra sigue el número de años. La prehistoria no tiene punto de partida y no está a escala.',
     'timeline.durationYears': '{n} años',
     'timeline.tocLabel': 'Eras',
+    'timeline.homeCta': 'Empezar por el primer capítulo',
   },
   fr: {
     'timeline.figures': 'Visages de cette ère',
@@ -209,6 +213,7 @@ export const timelineUI = {
       "La longueur des barres suit le nombre d'années. La préhistoire, sans point de départ, n'est pas à l'échelle.",
     'timeline.durationYears': '{n} ans',
     'timeline.tocLabel': 'Ères',
+    'timeline.homeCta': 'Commencer au premier chapitre',
   },
   vi: {
     'timeline.figures': 'Những gương mặt của thời đại',
@@ -250,6 +255,7 @@ export const timelineUI = {
       'Độ dài mỗi thanh tương ứng với số năm. Thời tiền sử không có điểm khởi đầu nên không vẽ theo tỷ lệ.',
     'timeline.durationYears': '{n} năm',
     'timeline.tocLabel': 'Các thời đại',
+    'timeline.homeCta': 'Đọc từ hồi thứ nhất',
   },
   id: {
     'timeline.figures': 'Wajah zaman ini',
@@ -291,6 +297,7 @@ export const timelineUI = {
       'Panjang batang mengikuti jumlah tahun. Prasejarah tidak memiliki titik awal sehingga tidak digambar sesuai skala.',
     'timeline.durationYears': '{n} tahun',
     'timeline.tocLabel': 'Era',
+    'timeline.homeCta': 'Mulai dari bab pertama',
   },
   pt: {
     'timeline.figures': 'Os rostos desta era',
@@ -332,6 +339,7 @@ export const timelineUI = {
       'O comprimento de cada barra segue o número de anos. A pré-história não tem ponto de partida e não está em escala.',
     'timeline.durationYears': '{n} anos',
     'timeline.tocLabel': 'Eras',
+    'timeline.homeCta': 'Começar pelo primeiro capítulo',
   },
   hi: {
     'timeline.figures': 'इस युग के चेहरे',
@@ -373,6 +381,7 @@ export const timelineUI = {
       'पट्टियों की लंबाई वर्षों की संख्या के अनुपात में है। प्रागैतिहासिक काल का कोई आरंभ-बिंदु नहीं है, इसलिए उसे अनुपात में नहीं दिखाया गया है।',
     'timeline.durationYears': '{n} वर्ष',
     'timeline.tocLabel': 'युग',
+    'timeline.homeCta': 'पहले अध्याय से शुरू करें',
   },
   ar: {
     'timeline.figures': 'وجوه هذه الحقبة',
@@ -414,6 +423,7 @@ export const timelineUI = {
       'طول كل شريط يتبع عدد السنوات. ما قبل التاريخ ليس له نقطة بداية، فلم يُرسم وفق المقياس.',
     'timeline.durationYears': 'عدد السنوات: {n}',
     'timeline.tocLabel': 'الحقب',
+    'timeline.homeCta': 'ابدأ من الفصل الأول',
   },
   ru: {
     'timeline.figures': 'Лица этой эпохи',
@@ -455,6 +465,7 @@ export const timelineUI = {
       'Длина полосы соответствует числу лет. У доисторического периода нет начальной точки, поэтому он показан не в масштабе.',
     'timeline.durationYears': 'Лет: {n}',
     'timeline.tocLabel': 'Эпохи',
+    'timeline.homeCta': 'Начать с первой главы',
   },
   de: {
     'timeline.figures': 'Gesichter dieser Epoche',
@@ -497,6 +508,7 @@ export const timelineUI = {
       'Die Balkenlänge entspricht der Zahl der Jahre. Die Vorgeschichte hat keinen Anfangspunkt und ist nicht maßstabsgetreu.',
     'timeline.durationYears': '{n} Jahre',
     'timeline.tocLabel': 'Epochen',
+    'timeline.homeCta': 'Mit dem ersten Kapitel beginnen',
   },
   'zh-TW': {
     'timeline.figures': '這個時代的臉',
@@ -536,5 +548,6 @@ export const timelineUI = {
     'timeline.overviewNote': '橫條長度照年數畫。史前沒有起點，不照比例。',
     'timeline.durationYears': '{n} 年',
     'timeline.tocLabel': '時代',
+    'timeline.homeCta': '翻開第一回',
   },
 };
