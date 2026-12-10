@@ -227,6 +227,7 @@ export const ui = {
     'article.sidebar.shareX': 'Share on X',
     'article.sidebar.shareFacebook': 'Share on Facebook',
     'article.sidebar.shareLine': 'Share on LINE',
+    'article.sidebar.shareThreads': 'Share on Threads',
     'article.contributors': 'Contributors',
     'article.disclaimer.title': 'About this article',
     'article.disclaimer.body':
@@ -471,6 +472,7 @@ export const ui = {
     'article.sidebar.shareX': 'X で共有',
     'article.sidebar.shareFacebook': 'Facebook で共有',
     'article.sidebar.shareLine': 'LINE で共有',
+    'article.sidebar.shareThreads': 'Threads で共有',
     'article.contributors': '貢献者',
     'article.disclaimer.title': 'この記事について',
     'article.disclaimer.body':
@@ -715,6 +717,7 @@ export const ui = {
     'article.sidebar.shareX': 'X에 공유',
     'article.sidebar.shareFacebook': 'Facebook에 공유',
     'article.sidebar.shareLine': 'LINE에 공유',
+    'article.sidebar.shareThreads': 'Threads에 공유',
     'article.contributors': '기여자',
     'article.disclaimer.title': '이 기사에 대해',
     'article.disclaimer.body':
@@ -966,6 +969,7 @@ export const ui = {
     'article.sidebar.shareX': 'Compartir en X',
     'article.sidebar.shareFacebook': 'Compartir en Facebook',
     'article.sidebar.shareLine': 'Compartir en LINE',
+    'article.sidebar.shareThreads': 'Compartir en Threads',
     'article.contributors': 'Colaboradores',
     'article.disclaimer.title': 'Sobre este artículo',
     'article.disclaimer.body':
@@ -1217,6 +1221,7 @@ export const ui = {
     'article.sidebar.shareX': 'Partager sur X',
     'article.sidebar.shareFacebook': 'Partager sur Facebook',
     'article.sidebar.shareLine': 'Partager sur LINE',
+    'article.sidebar.shareThreads': 'Partager sur Threads',
     'article.contributors': 'Contributeurs',
     'article.disclaimer.title': 'À propos de cet article',
     'article.disclaimer.body':
@@ -1468,6 +1473,7 @@ export const ui = {
     'article.sidebar.shareX': 'Chia sẻ lên X',
     'article.sidebar.shareFacebook': 'Chia sẻ lên Facebook',
     'article.sidebar.shareLine': 'Chia sẻ lên LINE',
+    'article.sidebar.shareThreads': 'Chia sẻ lên Threads',
     'article.contributors': 'Người đóng góp',
     'article.disclaimer.title': 'Về bài viết này',
     'article.disclaimer.body':
@@ -1721,6 +1727,7 @@ export const ui = {
     'article.sidebar.shareX': 'Bagikan ke X',
     'article.sidebar.shareFacebook': 'Bagikan ke Facebook',
     'article.sidebar.shareLine': 'Bagikan ke LINE',
+    'article.sidebar.shareThreads': 'Bagikan ke Threads',
     'article.contributors': 'Kontributor',
     'article.disclaimer.title': 'Tentang artikel ini',
     'article.disclaimer.body':
@@ -1974,6 +1981,7 @@ export const ui = {
     'article.sidebar.shareX': 'Compartilhar no X',
     'article.sidebar.shareFacebook': 'Compartilhar no Facebook',
     'article.sidebar.shareLine': 'Compartilhar no LINE',
+    'article.sidebar.shareThreads': 'Compartilhar no Threads',
     'article.contributors': 'Colaboradores',
     'article.disclaimer.title': 'Sobre este artigo',
     'article.disclaimer.body':
@@ -2225,6 +2233,7 @@ export const ui = {
     'article.sidebar.shareX': 'X पर साझा करें',
     'article.sidebar.shareFacebook': 'Facebook पर साझा करें',
     'article.sidebar.shareLine': 'LINE पर साझा करें',
+    'article.sidebar.shareThreads': 'Threads पर साझा करें',
     'article.contributors': 'योगदानकर्ता',
     'article.disclaimer.title': 'इस लेख के बारे में',
     'article.disclaimer.body':
@@ -2475,6 +2484,7 @@ export const ui = {
     'article.sidebar.shareX': 'المشاركة على X',
     'article.sidebar.shareFacebook': 'المشاركة على Facebook',
     'article.sidebar.shareLine': 'المشاركة على LINE',
+    'article.sidebar.shareThreads': 'المشاركة على Threads',
     'article.contributors': 'المساهمون',
     'article.disclaimer.title': 'حول هذه المقالة',
     'article.disclaimer.body':
@@ -2730,6 +2740,7 @@ export const ui = {
     'article.sidebar.shareX': 'Поделиться в X',
     'article.sidebar.shareFacebook': 'Поделиться в Facebook',
     'article.sidebar.shareLine': 'Поделиться в LINE',
+    'article.sidebar.shareThreads': 'Поделиться в Threads',
     'article.contributors': 'Авторы',
     'article.disclaimer.title': 'Об этой статье',
     'article.disclaimer.body':
@@ -3016,6 +3027,7 @@ export const ui = {
     'article.sidebar.shareX': 'Auf X teilen',
     'article.sidebar.shareFacebook': 'Auf Facebook teilen',
     'article.sidebar.shareLine': 'Auf LINE teilen',
+    'article.sidebar.shareThreads': 'Auf Threads teilen',
     'article.contributors': 'Mitwirkende',
     'article.disclaimer.title': 'Über diesen Artikel',
     'article.disclaimer.body':
@@ -3282,6 +3294,7 @@ export const ui = {
     'article.sidebar.shareX': '分享到 X',
     'article.sidebar.shareFacebook': '分享到 Facebook',
     'article.sidebar.shareLine': '分享到 LINE',
+    'article.sidebar.shareThreads': '分享到 Threads',
     'article.contributors': '貢獻者',
     'article.disclaimer.title': '關於此文章',
     'article.disclaimer.body': '本文章由社群協作，並經 AI 輔助撰寫與審查。',

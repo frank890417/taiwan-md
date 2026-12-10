@@ -26,11 +26,13 @@
  * 15% 404 率的根因就是站體公告了 13,014 條自己沒有的 URL。
  */
 import { readdir, readFile } from 'fs/promises';
+import { existsSync } from 'fs';
 import { resolve, join, basename } from 'path';
 import matter from 'gray-matter';
 import ArticleTemplate from '../../templates/article.template.astro';
 import { CATEGORY_FOLDERS } from '../../config/categories.mjs';
 import { recordDep, recordJsonKey } from '../../utils/build-deps';
+import { withBrand } from '../../utils/pageTitle';
 import {
   buildGitInfoCache,
   emptyGitInfo,
@@ -115,6 +117,14 @@ export async function getStaticPaths() {
       return `${folder}/${p.params.slug}`;
     }),
   );
+  // 2026-12-10 share-copy-ux：別名是分享按鈕送出去的網址，殼要自帶目標文章的卡片欄位
+  // （標題、摘要、分享圖）。X 的爬蟲不跟 meta-refresh，殼裡沒有 OG 就只剩空白卡。
+  const zhArticleMeta = new Map<string, { title: string; description: string }>(
+    paths.map((p) => [
+      `${CATEGORY_MAPPING[p.params.category]}/${p.params.slug}`,
+      { title: p.props.title, description: p.props.description },
+    ]),
+  );
 
   let aliases: Record<string, string> = {};
   try {
@@ -151,9 +161,24 @@ export async function getStaticPaths() {
 
     realPathKeys.add(aliasKey);
     aliasCount++;
+    const ogDisk = resolve(
+      process.cwd(),
+      'public/og-images',
+      targetCategorySlug,
+      `${targetSlug}.jpg`,
+    );
     paths.push({
       params: { category: categorySlug, slug: aliasSlug },
-      props: { aliasTo: `/${targetCategorySlug}/${targetSlug}/` },
+      props: {
+        aliasTo: `/${targetCategorySlug}/${targetSlug}/`,
+        aliasMeta: {
+          ...zhArticleMeta.get(target),
+          // 跟 SEO.astro 同一套：逐篇分享圖存在就用，否則中文花磚預設圖。
+          image: existsSync(ogDisk)
+            ? `/og-images/${targetCategorySlug}/${encodeURIComponent(targetSlug)}.jpg`
+            : '/images/og/zh-TW.jpg',
+        },
+      },
     });
   }
   console.log(
@@ -166,7 +191,10 @@ export async function getStaticPaths() {
 type Props = Omit<
   import('astro/types').ComponentProps<typeof ArticleTemplate>,
   'category' | 'slug'
-> & { aliasTo?: string };
+> & {
+  aliasTo?: string;
+  aliasMeta?: { title?: string; description?: string; image: string };
+};
 const props = Astro.props;
 const { category, slug } = Astro.params;
 
@@ -174,6 +202,8 @@ const { category, slug } = Astro.params;
 // `content="2;url=..."`，白畫面停兩秒。一個我們主動請人拿去分享的網址，
 // 不該讓人先看兩秒的「Redirecting to」。
 const aliasTo: string | undefined = props.aliasTo;
+const aliasMeta = props.aliasMeta;
+const aliasOgTitle = aliasMeta?.title ? withBrand(aliasMeta.title) : '';
 // SEO.astro 的 canonical 對 CJK slug 也是 encodeURI + trailing slash，這裡跟它
 // 對齊；兩邊算出不同形式的話，Google 眼中就是兩個 URL。
 const aliasTarget = aliasTo ? encodeURI(aliasTo) : '';
@@ -196,9 +226,45 @@ if (aliasTo) {
         <meta http-equiv="refresh" content={`0;url=${aliasTarget}`} />
         <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href={`https://taiwan.md${aliasTarget}`} />
+        {/* 分享卡片：og:url 指回中文 canonical，Facebook 會把分享數併到正本。 */}
+        {aliasOgTitle && (
+          <>
+            <meta property="og:type" content="article" />
+            <meta property="og:site_name" content="Taiwan.md" />
+            <meta property="og:locale" content="zh_TW" />
+            <meta
+              property="og:url"
+              content={`https://taiwan.md${aliasTarget}`}
+            />
+            <meta property="og:title" content={aliasOgTitle} />
+            <meta
+              property="og:description"
+              content={aliasMeta?.description ?? ''}
+            />
+            <meta
+              property="og:image"
+              content={`https://taiwan.md${aliasMeta!.image}`}
+            />
+            <meta property="og:image:width" content="1200" />
+            <meta property="og:image:height" content="630" />
+            <meta name="twitter:card" content="summary_large_image" />
+            <meta name="twitter:title" content={aliasOgTitle} />
+            <meta
+              name="twitter:description"
+              content={aliasMeta?.description ?? ''}
+            />
+            <meta
+              name="twitter:image"
+              content={`https://taiwan.md${aliasMeta!.image}`}
+            />
+          </>
+        )}
+        {/* 跳轉前把外站來源交給落地頁（Layout.astro 的 gtag config 讀走）。
+            location.replace 之後落地頁的 document.referrer 會變成這個別名頁，
+            GA4 把自家網域當成非來源，從 X／Threads 點進來的人會被記成直接流量。 */}
         <script
           is:inline
-          set:html={`location.replace(${JSON.stringify(aliasTarget)})`}
+          set:html={`try{var r=document.referrer;if(r&&r.indexOf(location.origin)!==0)sessionStorage.setItem('twmd:alias-ref',JSON.stringify({ref:r,from:location.pathname}))}catch(e){}location.replace(${JSON.stringify(aliasTarget)})`}
         />
       </head>
       <body>
