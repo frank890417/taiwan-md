@@ -24,12 +24,15 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { CATEGORY_FOLDERS } from '../config/categories.mjs';
-import { recordDep, recordJsonKey, untracked } from './build-deps';
+import { recordDep, recordJsonKey, untracked } from './build-deps.ts';
 
 export const SITE_URL = 'https://taiwan.md';
 export const PREFER_ALIAS = true;
 
 const ASCII_ONLY = /^[\x20-\x7E]*$/;
+// 別名要能原樣貼進貼文：只收網址安全字元。登記檔裡有兩條帶空白的舊別名
+// （music/Taiwan Folk Music and Songs 等），貼出去會在空白處斷，遇到就退回編碼網址。
+const URL_SAFE_SLUG = /^[A-Za-z0-9._~-]+$/;
 
 /**
  * 路徑或絕對網址 → 跟 canonical 同一種寫法的絕對網址。
@@ -77,7 +80,7 @@ function buildAliasMap(): Map<string, string> {
       const aliasSlug = key.slice(slashAt + 1);
       const folder = folders[catSlug];
       // 跟 [slug].astro 發別名頁的條件對齊：分類要認得、別名不能撞到另一篇真實文章。
-      if (!folder || !ASCII_ONLY.test(aliasSlug)) continue;
+      if (!folder || !URL_SAFE_SLUG.test(aliasSlug)) continue;
       const collidesWith = `${folder}/${aliasSlug}`;
       if (
         collidesWith !== target &&
