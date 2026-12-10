@@ -14,6 +14,8 @@ export const homeUI = {
     'home.hero.highlight':
       'Built from diverse perspectives, for the world to discover Taiwan',
     'home.hero.cta.explore': 'Start Exploring',
+    'home.hero.cta.contribute': 'Get Involved',
+    'home.hero.cta.support': 'Support Us',
     'home.hero.transparency':
       '⚠️ Some articles on this site are AI-assisted drafts. All content is continuously reviewed and improved by the community. Found an error?',
     'home.hero.transparency.link': 'Let us know',
@@ -326,6 +328,8 @@ export const homeUI = {
     'home.hero.description': 'オープンソース、AI対応の台湾総合ナレッジベース',
     'home.hero.highlight': '多元的な視点から構築し、世界に台湾をキュレーション',
     'home.hero.cta.explore': '探索を始める',
+    'home.hero.cta.contribute': 'プロジェクトに参加',
+    'home.hero.cta.support': '寄付で支援',
     'home.hero.transparency':
       '⚠️ 本サイトの一部の記事はAIが下書きを作成しています。すべてのコンテンツはコミュニティが継続的に審査・改善しています。間違いを見つけましたか？',
     'home.hero.transparency.link': 'ご指摘ください',
@@ -630,6 +634,8 @@ export const homeUI = {
     'home.hero.highlight':
       '다양한 관점에서 구축하여, 전 세계에 대만을 큐레이션',
     'home.hero.cta.explore': '탐색 시작',
+    'home.hero.cta.contribute': '프로젝트 참여',
+    'home.hero.cta.support': '후원하기',
     'home.hero.transparency':
       '⚠️ 이 사이트의 일부 기사는 AI가 초안을 작성했습니다. 모든 콘텐츠는 커뮤니티가 지속적으로 검토·개선하고 있습니다. 오류를 발견하셨나요?',
     'home.hero.transparency.link': '알려주세요',
@@ -937,6 +943,8 @@ export const homeUI = {
     'home.hero.highlight':
       'Kiến tạo từ góc nhìn đa chiều, tuyển chọn câu chuyện Đài Loan cho toàn thế giới',
     'home.hero.cta.explore': 'Bắt đầu khám phá',
+    'home.hero.cta.contribute': 'Tham gia dự án',
+    'home.hero.cta.support': 'Ủng hộ',
     'home.hero.transparency':
       '⚠️ Một số bài viết trên trang được AI hỗ trợ xây dựng bản thảo ban đầu; toàn bộ nội dung đang liên tục được cộng đồng kiểm duyệt và hoàn thiện. Phát hiện sai sót?',
     'home.hero.transparency.link': 'Hoan nghênh góp ý',
@@ -1251,6 +1259,8 @@ export const homeUI = {
     'home.hero.highlight':
       'Dibangun dari beragam sudut pandang, mengkurasi Taiwan untuk seluruh dunia',
     'home.hero.cta.explore': 'Mulai menjelajah',
+    'home.hero.cta.contribute': 'Ikut Berkontribusi',
+    'home.hero.cta.support': 'Dukung Kami',
     'home.hero.transparency':
       '⚠️ Draf awal sebagian artikel di situs ini dibuat dengan bantuan AI, dan seluruh konten terus ditinjau serta disempurnakan oleh komunitas. Menemukan kesalahan?',
     'home.hero.transparency.link': 'Silakan beri koreksi',
@@ -1564,6 +1574,8 @@ export const homeUI = {
     'home.hero.highlight':
       'Construída a partir de múltiplas perspectivas, apresentando Taiwan ao mundo',
     'home.hero.cta.explore': 'Começar a explorar',
+    'home.hero.cta.contribute': 'Participe do projeto',
+    'home.hero.cta.support': 'Apoie',
     'home.hero.transparency':
       '⚠️ Os rascunhos iniciais de alguns artigos deste site foram produzidos com o auxílio de AI, e todo o conteúdo é continuamente revisado e aprimorado pela comunidade. Encontrou um erro?',
     'home.hero.transparency.link': 'Envie uma correção',
@@ -1877,6 +1889,8 @@ export const homeUI = {
     'home.hero.highlight':
       'विविध दृष्टिकोणों से निर्मित, दुनिया के लिए ताइवान का संयोजन',
     'home.hero.cta.explore': 'खोजना शुरू करें',
+    'home.hero.cta.contribute': 'परियोजना में भाग लें',
+    'home.hero.cta.support': 'सहयोग करें',
     'home.hero.transparency':
       '⚠️ इस साइट के कुछ लेखों के शुरुआती मसौदे AI की सहायता से तैयार किए गए हैं। समुदाय सभी सामग्री की निरंतर समीक्षा और सुधार कर रहा है। कोई त्रुटि मिली?',
     'home.hero.transparency.link': 'हमें सुधार बताएँ',
@@ -2189,6 +2203,8 @@ export const homeUI = {
     'home.hero.highlight':
       'مُؤرشفة لتايوان للعالم بأسره، مُبنية من وجهات نظر متعددة',
     'home.hero.cta.explore': 'ابدأ الاستكشاف',
+    'home.hero.cta.contribute': 'شارك في المشروع',
+    'home.hero.cta.support': 'ادعمنا',
     'home.hero.transparency':
       '⚠️ تم إنشاء مسودات أولية لبعض مقالات هذا الموقع بمساعدة الذكاء الاصطناعي، والمحتوى قيد التحسين المستمر من قبل المجتمع. وجدت خطأ؟',
     'home.hero.transparency.link': 'نرحب بالتصحيحات',
@@ -2496,6 +2512,8 @@ export const homeUI = {
     'home.hero.highlight':
       'Создано с множественных точек зрения, кураторский Тайвань для всего мира',
     'home.hero.cta.explore': 'Начать исследование',
+    'home.hero.cta.contribute': 'Участвовать в проекте',
+    'home.hero.cta.support': 'Поддержать',
     'home.hero.transparency':
       '⚠️ Черновики некоторых статей на этом сайте созданы с помощью ИИ, всё содержимое постоянно дорабатывается сообществом. Нашли ошибку?',
     'home.hero.transparency.link': 'Сообщите нам',
@@ -2806,6 +2824,8 @@ export const homeUI = {
     'home.hero.highlight':
       'Aus vielfältigen Perspektiven aufgebaut, um Taiwan für die Welt zu kuratieren',
     'home.hero.cta.explore': 'Jetzt entdecken',
+    'home.hero.cta.contribute': 'Mitmachen',
+    'home.hero.cta.support': 'Unterstützen',
     'home.hero.transparency':
       '⚠️ Die ersten Entwürfe einiger Artikel auf dieser Website wurden mithilfe von AI erstellt. Alle Inhalte werden fortlaufend von der Community geprüft und verbessert. Einen Fehler entdeckt?',
     'home.hero.transparency.link': 'Hinweise sind willkommen',
@@ -3118,6 +3138,8 @@ export const homeUI = {
     'home.hero.description': '開源、AI-friendly 的台灣完整知識庫',
     'home.hero.highlight': '從多元觀點建構，為全世界策展台灣',
     'home.hero.cta.explore': '開始探索',
+    'home.hero.cta.contribute': '參與專案',
+    'home.hero.cta.support': '贊助支持',
     'home.hero.transparency':
       '⚠️ 本站部分文章由 AI 輔助產生初稿，所有內容持續由社群審核改善中。發現錯誤？',
     'home.hero.transparency.link': '歡迎指正',
@@ -3400,6 +3422,8 @@ export const homeUI = {
     'home.hero.highlight':
       'Construit à partir de perspectives diverses, pour que le monde découvre Taïwan',
     'home.hero.cta.explore': "Commencer l'exploration",
+    'home.hero.cta.contribute': 'Participer au projet',
+    'home.hero.cta.support': 'Nous soutenir',
     'home.hero.transparency':
       '⚠️ Certains articles sur ce site sont des brouillons assistés par IA. Tout le contenu est continuellement relu et amélioré par la communauté. Vous avez trouvé une erreur ?',
     'home.hero.transparency.link': 'Faites-le nous savoir',
@@ -3718,6 +3742,8 @@ export const homeUI = {
     'home.hero.highlight':
       'Construida desde diversas perspectivas, para que el mundo descubra Taiwán',
     'home.hero.cta.explore': 'Comenzar a explorar',
+    'home.hero.cta.contribute': 'Participa en el proyecto',
+    'home.hero.cta.support': 'Apóyanos',
     'home.hero.transparency':
       '⚠️ Algunos artículos de este sitio son borradores asistidos por IA. Todo el contenido es revisado y mejorado continuamente por la comunidad. ¿Encontraste un error?',
     'home.hero.transparency.link': 'Háznoslo saber',
