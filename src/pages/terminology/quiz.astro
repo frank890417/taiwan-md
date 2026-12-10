@@ -373,21 +373,28 @@ const pageDesc = `${questions.length} 題日常用語，兩分鐘做完：滷肉
         return { south, north, counted };
       }
 
+      // 標題門檻：至少 3 題計入、南北差 2 題以上才說「偏南／偏北」。
+      // 島內題只有 5 題（滷肉飯兩題問的是同一碗），樣本太少時不下結論。
       function headline(s) {
         const total = QUESTIONS.filter((q) => q.kind === 'island').length;
+        const rest = total - s.counted;
+        const restNote =
+          rest > 0 ? `，其餘 ${rest} 題選了兩種都會說或別的說法` : '';
         if (s.counted === 0) {
           return {
             title: '南北說法你都通',
             sub: `島內說法 ${total} 題你都選了「兩種都會說」或別的說法。`,
+            share: `島內說法 ${total} 題我都選了「兩種都會說」或別的說法。`,
           };
         }
-        let title;
-        if (s.south > s.north) title = '你的說法偏南部';
-        else if (s.north > s.south) title = '你的說法偏北部';
-        else title = '你的說法南北各半';
+        const diff = s.south - s.north;
+        let title = '你的說法南北都有';
+        if (s.counted >= 3 && diff >= 2) title = '你的說法偏南部';
+        else if (s.counted >= 3 && diff <= -2) title = '你的說法偏北部';
         return {
           title,
-          sub: `島內說法 ${total} 題裡，你有 ${s.south} 題用的是文獻上南部常見的說法、${s.north} 題是北部常見的說法。`,
+          sub: `島內說法 ${total} 題裡，你有 ${s.south} 題用的是文獻上南部常見的說法、${s.north} 題是北部常見的說法${restNote}。`,
+          share: `島內說法 ${total} 題裡，我有 ${s.south} 題用南部常見的說法、${s.north} 題用北部常見的說法。`,
         };
       }
 
@@ -443,7 +450,10 @@ const pageDesc = `${questions.length} 題日常用語，兩分鐘做完：滷肉
         const s = summarize();
         const h = headline(s);
         const url = 'https://taiwan.md/terminology/quiz/';
-        const text = `我做了 Taiwan.md 的日常用語測驗：${h.title}。${h.sub} 你呢？`;
+        const mine = h.title
+          .replace('你的', '我的')
+          .replace('你都通', '我都通');
+        const text = `我做了 Taiwan.md 的日常用語測驗：${mine}。${h.share}你呢？`;
         try {
           if (navigator.share) {
             await navigator.share({
