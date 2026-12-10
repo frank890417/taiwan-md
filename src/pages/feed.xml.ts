@@ -2,6 +2,7 @@ import { readdir, readFile } from 'fs/promises';
 import { resolve, join, basename } from 'path';
 import matter from 'gray-matter';
 import { CONTENT_CATEGORY_FOLDERS } from '../config/categories.mjs';
+import { canonicalUrl } from '../utils/share-url';
 
 // RSS Feed generation for Taiwan.md
 export async function GET() {
@@ -36,7 +37,12 @@ export async function GET() {
           const pubDate = frontmatter.date
             ? new Date(frontmatter.date)
             : new Date();
-          const link = `${siteUrl}/${categorySlug}/${slug}`;
+          // guid 維持原本的原始中文寫法：改了它，訂閱器會把每一篇都當新文章再推一次。
+          const guid = `${siteUrl}/${categorySlug}/${slug}`;
+          // link 是讀者（與接 RSS 自動轉貼的服務）真的會拿去用的網址，要跟 canonical
+          // 同形：percent-encoded、有結尾斜線。原始中文網址貼到 X、Threads 會斷在
+          // 第一個中文字（reports/share-copy-ux-2026-12-10.md）。
+          const link = canonicalUrl(`/${categorySlug}/${slug}/`);
 
           allArticles.push({
             title,
@@ -44,7 +50,7 @@ export async function GET() {
             link,
             pubDate: pubDate.toUTCString(),
             category: categorySlug,
-            guid: link,
+            guid,
           });
         } catch (err) {
           console.log(`Error processing file ${file}:`, String(err));

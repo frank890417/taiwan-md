@@ -207,13 +207,15 @@ const aliasOgTitle = aliasMeta?.title ? withBrand(aliasMeta.title) : '';
 // SEO.astro 的 canonical 對 CJK slug 也是 encodeURI + trailing slash，這裡跟它
 // 對齊；兩邊算出不同形式的話，Google 眼中就是兩個 URL。
 const aliasTarget = aliasTo ? encodeURI(aliasTo) : '';
-// 頁面輸入帳：別名頁只依賴別名登記檔裡自己那一筆，以及它指向的中文文章檔還在不在。
+// 頁面輸入帳：別名頁依賴別名登記檔裡自己那一筆、它指向的中文文章檔（存在與否，
+// 以及 frontmatter 的標題與摘要，卡片欄位用），還有那篇的逐篇分享圖（有就用）。
 if (aliasTo) {
   recordJsonKey('config/article-aliases.json', `${category}/${slug}`);
   const [, tCat, tSlug] = decodeURIComponent(aliasTo).split('/');
   recordDep(
     `knowledge/${tCat.charAt(0).toUpperCase()}${tCat.slice(1)}/${tSlug}.md`,
   );
+  recordDep(`public/og-images/${tCat}/${tSlug}.jpg`);
 }
 ---
 
@@ -261,10 +263,11 @@ if (aliasTo) {
         )}
         {/* 跳轉前把外站來源交給落地頁（Layout.astro 的 gtag config 讀走）。
             location.replace 之後落地頁的 document.referrer 會變成這個別名頁，
-            GA4 把自家網域當成非來源，從 X／Threads 點進來的人會被記成直接流量。 */}
+            GA4 把自家網域當成非來源，從 X／Threads 點進來的人會被記成直接流量。
+            跳轉時帶上 ?query 與 #段落，別名網址上的 utm_ 參數才不會在這一跳消失。 */}
         <script
           is:inline
-          set:html={`try{var r=document.referrer;if(r&&r.indexOf(location.origin)!==0)sessionStorage.setItem('twmd:alias-ref',JSON.stringify({ref:r,from:location.pathname}))}catch(e){}location.replace(${JSON.stringify(aliasTarget)})`}
+          set:html={`try{var r=document.referrer;if(r&&r.indexOf(location.origin)!==0)sessionStorage.setItem('twmd:alias-ref',JSON.stringify({ref:r,from:location.pathname}))}catch(e){}location.replace(${JSON.stringify(aliasTarget)}+location.search+location.hash)`}
         />
       </head>
       <body>

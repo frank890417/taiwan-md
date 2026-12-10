@@ -24,6 +24,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { CATEGORY_FOLDERS } from '../config/categories.mjs';
+import { recordDep, recordJsonKey, untracked } from './build-deps';
 
 export const SITE_URL = 'https://taiwan.md';
 export const PREFER_ALIAS = true;
@@ -54,6 +55,12 @@ let _aliasByTarget: Map<string, string> | null = null;
 
 function aliasByTarget(): Map<string, string> {
   if (_aliasByTarget) return _aliasByTarget;
+  // 建快取時讀到的檔記到群組，不記在第一個觸發的那一頁（src/utils/build-deps.ts）。
+  _aliasByTarget = untracked('share-url:article-aliases', buildAliasMap);
+  return _aliasByTarget;
+}
+
+function buildAliasMap(): Map<string, string> {
   const map = new Map<string, string>();
   try {
     const registry: Record<string, string> = JSON.parse(
@@ -83,7 +90,6 @@ function aliasByTarget(): Map<string, string> {
   } catch {
     // 登記檔讀不到就全部退回 canonical，不擋 build（fork 剛 clone 時常見）。
   }
-  _aliasByTarget = map;
   return map;
 }
 
@@ -106,5 +112,8 @@ export function articleShareUrl(
   const folder = (CATEGORY_FOLDERS as Record<string, string>)[category];
   if (!folder) return canonical;
   const alias = aliasByTarget().get(`${folder}/${slug.normalize('NFC')}`);
+  // 頁面輸入帳：查到就記那一筆；沒查到，整份登記檔有變（補了別名）都可能改答案。
+  if (alias) recordJsonKey('config/article-aliases.json', alias);
+  else recordDep('config/article-aliases.json');
   return alias ? `${SITE_URL}/${alias}/` : canonical;
 }
