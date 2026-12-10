@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-10T13:23:08+08:00",
-    "zhCommitHead": "cc4d51db4e",
+    "lastUpdated": "2026-12-10T13:32:18+08:00",
+    "zhCommitHead": "1343b2d777",
     "totalZh": 1214,
     "activeLanguages": [
       "en",
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1214,
-        "fresh": 1207,
+        "fresh": 1208,
         "stale": 3,
         "metadata_stale": 3,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "de": {
@@ -110115,12 +110115,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-10T04:56:32+08:00",
+          "translatedAt": "2026-12-10T11:10:58+08:00",
           "translationLastCommit": "857d9df6",
           "translationLastModified": "2026-12-10T05:47:17+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 22816,
+          "bytes": 21902,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -110277,12 +110277,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-10T04:56:43+08:00",
+          "translatedAt": "2026-12-10T11:11:07+08:00",
           "translationLastCommit": "eb02bc99",
           "translationLastModified": "2026-12-10T10:36:31+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 31224,
+          "bytes": 31689,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -136328,8 +136328,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-10T11:11:01+08:00",
-          "translationLastCommit": "7508c4bb",
-          "translationLastModified": "2026-12-10T11:50:18+08:00",
+          "translationLastCommit": "1343b2d7",
+          "translationLastModified": "2026-12-10T13:23:09+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 15052,
@@ -245570,7 +245570,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Culture/openchan.md",
+          "translatedFrom": "Culture/openchan.md",
+          "sourceCommitSha": "b2dd345088",
+          "sourceContentHash": "sha256:62f6fd495af53008",
+          "sourceBodyHash": "sha256:c1b9c7e5ddcd77c5",
+          "translatedAt": "2026-12-10T11:11:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 57533,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Culture/openchan.md",
