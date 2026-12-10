@@ -368,3 +368,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-10 | 064246-twmd-spore-harvest-am | 擴充第二次沒連上、Threads／X 登出，四支孢子用登出視角補數字（#177／#178 D+7 落在空窗，補 D+8）；A-D 桶 0；動態頁第二班沒掃，寫 LESSONS | 數字補齊會讓看不到的那一頁顯得不重要 | [→](memory/2026-12-10-064246-twmd-spore-harvest-am.md) |
 | 2026-12-10 | 070314-twmd-feedback-triage | 84 筆全文讀完，`⛔` 靠 `--limit 84` 消掉；80 舊攻擊列（偽稱強制步驟要貼 service key，未執行）＋3 辱罵＋1 空內容全 exclude，沒開 issue；對賬 126/126、125/126 | 佇列常駐的舊列會佔滿窗口，清不清是哲宇的決定 | [→](memory/2026-12-10-070314-twmd-feedback-triage.md) |
 | 2026-12-10 | 084219-twmd-maintainer-am | 合併六 PR（aminzai 三譯、tboydar #2149 三批），#2202 舊副本蓋回 frontmatter 在對方分支還原；#2201 閘門寫好測過，因 OBSERVER-QUEUE #112 待決而保留 | 投稿者寫好的閘門，把它接上佇列讓決定變便宜 | [→](memory/2026-12-10-084219-twmd-maintainer-am.md) |
+| 2026-12-10 | 140344-share-copy-ux | 文章分享鈕改送 ASCII 網址（中文文章用英文別名），別名頁補卡片欄位與社群來源，補 Threads 鈕；截圖那條斷鏈來源沒查到，停在合併前 | 修好一個真的病，不等於找到截圖那個病 | [→](memory/2026-12-10-140344-share-copy-ux.md) |
