@@ -1,7 +1,7 @@
 {
-  "totalArticles": 15776,
+  "totalArticles": 15781,
   "totalCategories": 15,
-  "estimatedContributors": 82,
+  "estimatedContributors": 83,
   "totalTags": 9268,
   "categories": [
     {
@@ -10,11 +10,11 @@
     },
     {
       "name": "society",
-      "count": 1741
+      "count": 1742
     },
     {
       "name": "culture",
-      "count": 1555
+      "count": 1559
     },
     {
       "name": "history",
@@ -148,38 +148,38 @@
     }
   ],
   "languageDistribution": {
-    "es": 1213,
-    "hi": 1213,
+    "es": 1214,
+    "hi": 1214,
     "ko": 1214,
     "en": 1214,
     "pt": 1214,
     "ja": 1214,
     "vi": 1214,
-    "de": 1213,
+    "de": 1214,
     "fr": 1214,
-    "ru": 1213,
+    "ru": 1214,
     "zh-TW": 1214,
-    "id": 1213,
+    "id": 1214,
     "ar": 1213
   },
-  "lastUpdated": "2026-12-09T22:05:39.326Z",
+  "lastUpdated": "2026-12-10T22:05:50.478Z",
   "stars": 1296,
-  "forks": 195,
+  "forks": 196,
   "zhPages": 1212,
   "languagePages": {
     "zh-TW": 1212,
     "en": 1214,
     "ja": 1214,
     "ko": 1214,
-    "es": 1213,
+    "es": 1214,
     "fr": 1214,
     "vi": 1214,
-    "id": 1213,
+    "id": 1214,
     "pt": 1214,
-    "hi": 1213,
+    "hi": 1214,
     "ar": 1213,
-    "ru": 1213,
-    "de": 1213
+    "ru": 1214,
+    "de": 1214
   },
   "enPages": 1214,
   "totalPages": 1212

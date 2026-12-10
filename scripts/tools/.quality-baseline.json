@@ -1,6 +1,6 @@
 {
   "version": "ssot-1.0",
-  "timestamp": "2026-12-09T22:05:54Z",
+  "timestamp": "2026-12-10T22:06:04Z",
   "total": 1214,
   "flagged": 755,
   "files": [
@@ -1492,7 +1492,7 @@
     {
       "file": "about/為什麼台灣需要自己的知識庫.md",
       "score": 5,
-      "reasons": "未人工審核; 破折號11個; 分號7個; 英式短句開場4處"
+      "reasons": "未人工審核; 破折號11個; 分號7個; 英式短句開場3處"
     },
     {
       "file": "about/taiwan-md.md",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T22:06:05.205Z",
+  "lastUpdated": "2026-12-10T22:06:15.050Z",
   "organs": [
     {
       "id": "heart",
@@ -10,16 +10,16 @@
       "score": 90,
       "trend": "up",
       "metrics": {
-        "articlesLast7Days": 144,
+        "articlesLast7Days": 123,
         "articlesLast30Days": 291,
         "totalArticles": 1212,
         "selfProducedLast7Days": 0,
         "selfProducedLast30Days": 1,
-        "contributedLast7Days": 144,
-        "newArticlesLast7Days": 15,
-        "newArticlesLast30Days": 46,
-        "contributedNewLast7Days": 15,
-        "updatedNotNewLast7Days": 129,
+        "contributedLast7Days": 123,
+        "newArticlesLast7Days": 12,
+        "newArticlesLast30Days": 42,
+        "contributedNewLast7Days": 12,
+        "updatedNotNewLast7Days": 111,
         "shadowScoreNewOnly": 90
       }
     },
@@ -131,23 +131,23 @@
           "en": 1212,
           "ja": 1212,
           "ko": 1212,
-          "es": 1211,
+          "es": 1212,
           "fr": 1212,
           "vi": 1212,
-          "id": 1211,
+          "id": 1212,
           "pt": 1212,
-          "hi": 1211,
+          "hi": 1212,
           "ar": 1211,
-          "ru": 1211,
-          "de": 1211
+          "ru": 1212,
+          "de": 1212
         },
         "translationPct": 92,
         "langHealthDetails": {
           "en": {
             "ui": {
-              "filled": 207,
-              "total": 234,
-              "pct": 88,
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
               "kind": "explicit-key-presence",
               "qualityVerified": false
             },
@@ -237,9 +237,9 @@
           },
           "ja": {
             "ui": {
-              "filled": 207,
-              "total": 234,
-              "pct": 88,
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
               "kind": "explicit-key-presence",
               "qualityVerified": false
             },
@@ -329,9 +329,9 @@
           },
           "ko": {
             "ui": {
-              "filled": 207,
-              "total": 234,
-              "pct": 88,
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
               "kind": "explicit-key-presence",
               "qualityVerified": false
             },
@@ -421,9 +421,9 @@
           },
           "es": {
             "ui": {
-              "filled": 207,
-              "total": 234,
-              "pct": 88,
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
               "kind": "explicit-key-presence",
               "qualityVerified": false
             },
@@ -506,16 +506,16 @@
               "pct": 92
             },
             "articles": {
-              "count": 1211,
+              "count": 1212,
               "pct": 100
             },
             "score": 96
           },
           "fr": {
             "ui": {
-              "filled": 207,
-              "total": 234,
-              "pct": 88,
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
               "kind": "explicit-key-presence",
               "qualityVerified": false
             },
@@ -605,9 +605,9 @@
           },
           "vi": {
             "ui": {
-              "filled": 207,
-              "total": 234,
-              "pct": 88,
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
               "kind": "explicit-key-presence",
               "qualityVerified": false
             },
@@ -697,8 +697,8 @@
           },
           "id": {
             "ui": {
-              "filled": 206,
-              "total": 234,
+              "filled": 207,
+              "total": 235,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -782,15 +782,15 @@
               "pct": 100
             },
             "articles": {
-              "count": 1211,
+              "count": 1212,
               "pct": 100
             },
             "score": 97
           },
           "pt": {
             "ui": {
-              "filled": 206,
-              "total": 234,
+              "filled": 207,
+              "total": 235,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -881,9 +881,9 @@
           },
           "hi": {
             "ui": {
-              "filled": 207,
-              "total": 234,
-              "pct": 88,
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
               "kind": "explicit-key-presence",
               "qualityVerified": false
             },
@@ -966,16 +966,16 @@
               "pct": 100
             },
             "articles": {
-              "count": 1211,
+              "count": 1212,
               "pct": 100
             },
             "score": 97
           },
           "ar": {
             "ui": {
-              "filled": 207,
-              "total": 234,
-              "pct": 88,
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
               "kind": "explicit-key-presence",
               "qualityVerified": false
             },
@@ -1065,8 +1065,8 @@
           },
           "ru": {
             "ui": {
-              "filled": 206,
-              "total": 234,
+              "filled": 207,
+              "total": 235,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -1150,15 +1150,15 @@
               "pct": 8
             },
             "articles": {
-              "count": 1211,
+              "count": 1212,
               "pct": 100
             },
             "score": 79
           },
           "de": {
             "ui": {
-              "filled": 232,
-              "total": 234,
+              "filled": 233,
+              "total": 235,
               "pct": 99,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -1242,7 +1242,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1211,
+              "count": 1212,
               "pct": 100
             },
             "score": 99

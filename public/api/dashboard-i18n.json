@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-09T22:05:36Z",
-  "max_total": 2523,
+  "generated": "2026-12-10T22:05:48Z",
+  "max_total": 2525,
   "modules": [
     {
       "name": "home",
       "langs": {
-        "zh-TW": 228,
-        "en": 228,
-        "ja": 228,
-        "ko": 228,
-        "es": 228,
-        "fr": 228,
-        "vi": 228,
-        "id": 228,
-        "pt": 228,
-        "hi": 228,
-        "ar": 228,
-        "ru": 228,
-        "de": 228
+        "zh-TW": 230,
+        "en": 230,
+        "ja": 230,
+        "ko": 230,
+        "es": 230,
+        "fr": 230,
+        "vi": 230,
+        "id": 230,
+        "pt": 230,
+        "hi": 230,
+        "ar": 230,
+        "ru": 230,
+        "de": 230
       }
     },
     {
@@ -220,18 +220,18 @@
     }
   ],
   "lang_totals": {
-    "zh-TW": { "keys": 2523, "coverage_pct": 100.0 },
-    "en": { "keys": 2523, "coverage_pct": 100.0 },
-    "ja": { "keys": 2455, "coverage_pct": 97.3 },
-    "ko": { "keys": 2455, "coverage_pct": 97.3 },
-    "es": { "keys": 2449, "coverage_pct": 97.07 },
-    "fr": { "keys": 2448, "coverage_pct": 97.03 },
-    "vi": { "keys": 2448, "coverage_pct": 97.03 },
-    "id": { "keys": 2448, "coverage_pct": 97.03 },
-    "pt": { "keys": 2448, "coverage_pct": 97.03 },
-    "hi": { "keys": 2448, "coverage_pct": 97.03 },
-    "ar": { "keys": 2448, "coverage_pct": 97.03 },
-    "ru": { "keys": 2448, "coverage_pct": 97.03 },
-    "de": { "keys": 2464, "coverage_pct": 97.66 }
+    "zh-TW": { "keys": 2525, "coverage_pct": 100.0 },
+    "en": { "keys": 2525, "coverage_pct": 100.0 },
+    "ja": { "keys": 2457, "coverage_pct": 97.31 },
+    "ko": { "keys": 2457, "coverage_pct": 97.31 },
+    "es": { "keys": 2451, "coverage_pct": 97.07 },
+    "fr": { "keys": 2450, "coverage_pct": 97.03 },
+    "vi": { "keys": 2450, "coverage_pct": 97.03 },
+    "id": { "keys": 2450, "coverage_pct": 97.03 },
+    "pt": { "keys": 2450, "coverage_pct": 97.03 },
+    "hi": { "keys": 2450, "coverage_pct": 97.03 },
+    "ar": { "keys": 2450, "coverage_pct": 97.03 },
+    "ru": { "keys": 2450, "coverage_pct": 97.03 },
+    "de": { "keys": 2466, "coverage_pct": 97.66 }
   }
 }

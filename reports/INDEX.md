@@ -1,7 +1,7 @@
 ---
 title: 'reports/ INDEX — auto-generated'
 description: '頂層 *.md 按 9 type bucket × 月份 雙軸索引 + 子目錄 status summary'
-last_generated: 2026-12-10 06:06
+last_generated: 2026-12-11 06:06
 generator: scripts/tools/generate-reports-index.py
 ssot: reports/reports-archival-audit-2026-05-27.md §4 Layer 3
 type: auto-index
@@ -12,19 +12,19 @@ type: auto-index
 > **本 file 由 `scripts/tools/generate-reports-index.py` 完全 overwrite**。
 > 不要人工編輯（會被下一次 cron 覆蓋）。
 >
-> Last generated: **2026-12-10 06:06** · 頂層 \*.md 共 **349** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
+> Last generated: **2026-12-11 06:06** · 頂層 \*.md 共 **352** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
 
 ## 📦 子目錄 status
 
 | Subdir                           | Files | Size     | 用途                                                 |
 | -------------------------------- | ----: | -------- | ---------------------------------------------------- |
-| `research/`                      |   859 | 46.2 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
+| `research/`                      |   861 | 46.2 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
 | `staging/`                       |   283 | 4.6 MB   | —                                                    |
+| `assets/`                        |   187 | 16.0 MB  | —                                                    |
 | `evaluation/`                    |   173 | 4.9 MB   | —                                                    |
-| `assets/`                        |   168 | 15.6 MB  | —                                                    |
-| `editorial-room/`                |   116 | 1.0 MB   | —                                                    |
+| `editorial-room/`                |   118 | 1.1 MB   | —                                                    |
 | `weekly/`                        |    50 | 10.7 MB  | Self-evolve weekly digest                            |
-| `article-projection/`            |    47 | 839.7 KB | —                                                    |
+| `article-projection/`            |    48 | 846.9 KB | —                                                    |
 | `article-evolve/`                |    43 | 1.7 MB   | —                                                    |
 | `routine-prompt-drift/`          |    40 | 129.7 KB | —                                                    |
 | `rewrite-guide/`                 |    32 | 408.8 KB | —                                                    |
@@ -41,6 +41,7 @@ type: auto-index
 | `ab-tests/`                      |     8 | 182.9 KB | Editorial v6 A/B test                                |
 | `babel-tier4/`                   |     8 | 5.5 KB   | —                                                    |
 | `babel-quarantine/`              |     7 | 268.0 KB | —                                                    |
+| `share-copy-ux-2026-12-10/`      |     7 | 268.9 KB | —                                                    |
 | `babel-jobs/`                    |     5 | 246.4 KB | —                                                    |
 | `babel-patches/`                 |     5 | 3.4 MB   | —                                                    |
 | `terminology-review/`            |     5 | 1.8 MB   | —                                                    |
@@ -49,12 +50,12 @@ type: auto-index
 | `og-tile-share-2026-12-06/`      |     4 | 431.1 KB | —                                                    |
 | `terminology-trends/`            |     4 | 45.0 KB  | —                                                    |
 | `x-mentions/`                    |     3 | 21.3 KB  | —                                                    |
-| `404-monitor/`                   |     2 | 191.8 KB | —                                                    |
+| `404-monitor/`                   |     2 | 197.5 KB | —                                                    |
 | `article-staging/`               |     2 | 104.9 KB | —                                                    |
 | `audit/`                         |     2 | 50.6 KB  | —                                                    |
 | `fork-census/`                   |     2 | 40.1 KB  | —                                                    |
 | `harvest/`                       |     2 | 14.3 KB  | Harvest engine 紀錄                                  |
-| `newsroom/`                      |     2 | 142.2 KB | —                                                    |
+| `newsroom/`                      |     2 | 143.0 KB | —                                                    |
 | `orphan-rescue/`                 |     1 | 52.5 KB  | —                                                    |
 | `visual/`                        |     1 | 5.7 KB   | Visual smoke test 基線 (partial gitignored)          |
 
@@ -274,9 +275,12 @@ type: auto-index
 - `2026-04-12` [NMTH-overseas-semiont-analysis-2026-04-12](NMTH-overseas-semiont-analysis-2026-04-12.md)
 - `2026-04-11` [TFT-semiont-analysis-2026-04-11](TFT-semiont-analysis-2026-04-11.md)
 
-### ops (164)
+### ops (167)
 
+- `2026-12-10` [share-copy-ux-2026-12-10](share-copy-ux-2026-12-10.md)
+- `2026-12-09` [terminology-saytw-gap-2026-12-09](terminology-saytw-gap-2026-12-09.md) — 細說台灣（saytw.rian.cc）分析與詞庫缺口增補
 - `2026-12-08` [design-timeline-redesign-2026-12-08](design-timeline-redesign-2026-12-08.md)
+- `2026-12-08` [ios-app-redesign-research-2026-12-08](ios-app-redesign-research-2026-12-08.md) — iOS App 改版研究：內容永遠最新、精選推播、登入
 - `2026-12-07` [routine-host-launchd-eval-2026-12-07](routine-host-launchd-eval-2026-12-07.md) — routine 宿主評估：mouhouse 從 Claude Desktop 排程改成 launchd＋claude -p
 - `2026-12-06` [design-taiwan-travel-handbook-2026-12-06](design-taiwan-travel-handbook-2026-12-06.md) — 台灣旅遊手冊：研究與撰寫計畫
 - `2026-12-06` [og-tile-share-2026-12-06](og-tile-share-2026-12-06.md)
@@ -449,10 +453,13 @@ type: auto-index
   - `????` [README](README.md)
   - `????` [punct-cleanup-dispatch-prompts](punct-cleanup-dispatch-prompts.md)
 
-### 2026-12 (14 files)
+### 2026-12 (17 files)
 
-- Type breakdown: ops: 12 / audit-routine: 1 / evolution: 1
+- Type breakdown: ops: 15 / audit-routine: 1 / evolution: 1
+  - `2026-12-10` [share-copy-ux-2026-12-10](share-copy-ux-2026-12-10.md)
+  - `2026-12-09` [terminology-saytw-gap-2026-12-09](terminology-saytw-gap-2026-12-09.md)
   - `2026-12-08` [design-timeline-redesign-2026-12-08](design-timeline-redesign-2026-12-08.md)
+  - `2026-12-08` [ios-app-redesign-research-2026-12-08](ios-app-redesign-research-2026-12-08.md)
   - `2026-12-07` [routine-host-launchd-eval-2026-12-07](routine-host-launchd-eval-2026-12-07.md)
   - `2026-12-06` [design-taiwan-travel-handbook-2026-12-06](design-taiwan-travel-handbook-2026-12-06.md)
   - `2026-12-06` [og-tile-share-2026-12-06](og-tile-share-2026-12-06.md)

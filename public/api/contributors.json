@@ -1,22 +1,22 @@
 {
-  "lastUpdated": "2026-12-09T22:05:40.109Z",
+  "lastUpdated": "2026-12-10T22:05:51.125Z",
   "totals": {
-    "contributors": 82,
+    "contributors": 83,
     "activeWindow": "last 30d"
   },
   "leaderboard": [
     {
       "login": "frank890417",
-      "commits": 11371,
+      "commits": 11413,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-12-08 22:23:17 +0800",
+      "lastCommitAt": "2026-12-11 02:43:12 +0800",
       "primaryArea": "system",
       "breakdown": {
-        "content": 1868,
-        "system": 5826,
-        "translation": 2559
+        "content": 1871,
+        "system": 5846,
+        "translation": 2564
       }
     },
     {
@@ -35,21 +35,21 @@
     },
     {
       "login": "tboydar",
-      "commits": 286,
+      "commits": 293,
       "avatarUrl": "https://avatars.githubusercontent.com/u/169805?v=4",
       "profileUrl": "https://github.com/tboydar",
       "firstCommitAt": "2026-03-23 22:51:19 +0800",
-      "lastCommitAt": "2026-12-08 20:42:29 +0800",
+      "lastCommitAt": "2026-12-10 12:20:52 +0800",
       "primaryArea": "content",
       "breakdown": {
         "content": 173,
         "system": 21,
-        "translation": 106
+        "translation": 113
       }
     },
     {
       "login": "aminzai",
-      "commits": 166,
+      "commits": 169,
       "avatarUrl": "https://avatars.githubusercontent.com/u/71848?v=4",
       "profileUrl": "https://github.com/aminzai",
       "firstCommitAt": null,
@@ -582,6 +582,13 @@
       "types": ["💻"]
     },
     {
+      "login": "ycku",
+      "name": "ycku",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20721473?v=4",
+      "profileUrl": "https://github.com/ycku",
+      "types": ["🖋️"]
+    },
+    {
       "login": "expectingshadowland-maker",
       "name": "expectingshadowland-maker",
       "avatarUrl": "https://avatars.githubusercontent.com/u/276374199?v=4",
@@ -680,13 +687,6 @@
       "types": ["💻", "🖋️"]
     },
     {
-      "login": "ycku",
-      "name": "ycku",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20721473?v=4",
-      "profileUrl": "https://github.com/ycku",
-      "types": ["🖋️"]
-    },
-    {
       "login": "bblawyer918",
       "name": "bblawyer918",
       "avatarUrl": "https://avatars.githubusercontent.com/u/178762789?v=4",
@@ -734,6 +734,13 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/12758654?v=4",
       "profileUrl": "https://github.com/XasonLai",
       "types": ["💻"]
+    },
+    {
+      "login": "finrodchen",
+      "name": "finrodchen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31266841?v=4",
+      "profileUrl": "https://github.com/finrodchen",
+      "types": ["🖋️"]
     },
     {
       "login": "chenyi-wu",
@@ -879,16 +886,16 @@
     },
     {
       "login": "tboydar",
-      "commits": 286,
+      "commits": 293,
       "avatarUrl": "https://avatars.githubusercontent.com/u/169805?v=4",
       "profileUrl": "https://github.com/tboydar",
       "firstCommitAt": "2026-03-23 22:51:19 +0800",
-      "lastCommitAt": "2026-12-08 20:42:29 +0800",
+      "lastCommitAt": "2026-12-10 12:20:52 +0800",
       "primaryArea": "content",
       "breakdown": {
         "content": 173,
         "system": 21,
-        "translation": 106
+        "translation": 113
       }
     },
     {
@@ -937,16 +944,16 @@
   "topSystem": [
     {
       "login": "frank890417",
-      "commits": 11371,
+      "commits": 11413,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-12-08 22:23:17 +0800",
+      "lastCommitAt": "2026-12-11 02:43:12 +0800",
       "primaryArea": "system",
       "breakdown": {
-        "content": 1868,
-        "system": 5826,
-        "translation": 2559
+        "content": 1871,
+        "system": 5846,
+        "translation": 2564
       }
     },
     {
@@ -1078,7 +1085,7 @@
       }
     }
   ],
-  "weeklyActive": 6,
+  "weeklyActive": 5,
   "monthlyActive": 7,
   "recentlyJoined": [
     {

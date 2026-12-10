@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T22:03:13Z",
+  "generatedAt": "2026-12-10T22:03:19Z",
   "ga": {
-    "startDate": "2025-12-10",
-    "endDate": "2026-12-09",
-    "totals": { "activeUsers": 825527, "screenPageViews": 1203676 },
+    "startDate": "2025-12-11",
+    "endDate": "2026-12-10",
+    "totals": { "activeUsers": 831710, "screenPageViews": 1211945 },
     "daily": [
       { "date": "2026-03-17", "activeUsers": 28, "screenPageViews": 847 },
       { "date": "2026-03-18", "activeUsers": 29133, "screenPageViews": 63463 },
@@ -272,13 +272,14 @@
       { "date": "2026-12-06", "activeUsers": 14197, "screenPageViews": 20407 },
       { "date": "2026-12-07", "activeUsers": 8430, "screenPageViews": 11845 },
       { "date": "2026-12-08", "activeUsers": 6988, "screenPageViews": 8879 },
-      { "date": "2026-12-09", "activeUsers": 7001, "screenPageViews": 8260 }
+      { "date": "2026-12-09", "activeUsers": 6889, "screenPageViews": 8260 },
+      { "date": "2026-12-10", "activeUsers": 6592, "screenPageViews": 8269 }
     ]
   },
   "searchConsole": {
     "startDate": "2026-03-16",
-    "endDate": "2026-12-09",
-    "totals": { "clicks": 211241, "impressions": 21703585 },
+    "endDate": "2026-12-10",
+    "totals": { "clicks": 212934, "impressions": 21922232 },
     "daily": [
       {
         "date": "2026-03-16",
@@ -2151,30 +2152,37 @@
       },
       {
         "date": "2026-12-08",
-        "clicks": 1754,
-        "impressions": 231376,
+        "clicks": 1762,
+        "impressions": 231472,
         "ctr": 0.76,
         "position": 6.85
       },
       {
         "date": "2026-12-09",
-        "clicks": 730,
-        "impressions": 93553,
+        "clicks": 1778,
+        "impressions": 228930,
         "ctr": 0.78,
-        "position": 7.13
+        "position": 7.14
+      },
+      {
+        "date": "2026-12-10",
+        "clicks": 637,
+        "impressions": 83174,
+        "ctr": 0.77,
+        "position": 6.9
       }
     ]
   },
   "sourceFreshness": {
     "ga": {
-      "fetchedAt": "2026-12-09T22:03:13Z",
-      "dataThrough": "2026-12-09",
+      "fetchedAt": "2026-12-10T22:03:19Z",
+      "dataThrough": "2026-12-10",
       "status": "fresh",
       "error": null
     },
     "searchConsole": {
-      "fetchedAt": "2026-12-09T22:03:13Z",
-      "dataThrough": "2026-12-09",
+      "fetchedAt": "2026-12-10T22:03:19Z",
+      "dataThrough": "2026-12-10",
       "status": "fresh",
       "error": null
     }

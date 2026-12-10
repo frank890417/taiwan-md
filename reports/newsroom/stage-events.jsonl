@@ -1069,3 +1069,8 @@
 {"ts": "2026-12-05T22:05:56Z", "slug": "inbox:副署與覆議 NEW — 行政院第 11 度不副署（需哲宇裁定）", "stage": "inbox", "status": "pending", "source": "observed"}
 {"ts": "2026-12-05T22:05:56Z", "slug": "台灣花磚", "stage": "inbox", "status": "pending", "source": "observed"}
 {"ts": "2026-12-06T22:06:49Z", "slug": "這群人", "stage": "ship", "status": "done", "source": "observed", "sha": "323383f27d62"}
+{"ts": "2026-12-10T22:06:23Z", "slug": "臺鵠-台灣人文知識探勘系統", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-10T22:06:23Z", "slug": "臺鵠-台灣人文知識探勘系統", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-10T22:06:23Z", "slug": "臺鵠-台灣人文知識探勘系統", "stage": "projection", "status": "in-progress", "source": "observed"}
+{"ts": "2026-12-10T22:06:23Z", "slug": "臺鵠-台灣人文知識探勘系統", "stage": "room_prose", "status": "pass", "source": "observed"}
+{"ts": "2026-12-10T22:06:23Z", "slug": "臺鵠-台灣人文知識探勘系統", "stage": "room_projection", "status": "revise", "source": "observed"}

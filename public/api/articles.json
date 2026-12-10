@@ -21836,19 +21836,6 @@
     "categorySlug": "music"
   },
   {
-    "title": "呱吉：「里長選擧」企畫から「上班不要看」終了まで、政治実験が残したもの",
-    "description": "呱吉は、本来リアリティ番組として撮る予定だった里長選擧企畫を、ネットから議会へと踏み込む「民主主義の開箱（アンボクシング）」へと推し進めた。彼の物語はネット紅人の参政だけでなく、個人の魅力がいかに公共的コミュニケーションへと変わるか、そして一つのコンテンツチームが流量、政治的表明、組織コストの間でいかに消耗していくかについても語っている。",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/ja/people/froggy-chiu",
-    "readingTime": 12,
-    "featured": false,
-    "date": "2026-08-17",
-    "path": "ja/People/froggy-chiu.md",
-    "lang": "ja",
-    "categorySlug": "people"
-  },
-  {
     "title": "呱吉：從「選里長」企劃到「上班不要看」熄燈，政治實驗留下了什麼",
     "description": "呱吉把原本打算拍成實境秀的選里長企劃，推進成一場從網路走進議會的民主開箱。他的故事不只關於網紅參政，也關於個人魅力如何變成公共溝通，以及一個內容團隊如何在流量、政治表態與組織成本之間耗盡。",
     "category": "People",
@@ -23788,8 +23775,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "邵友濂（しょう・ゆうれん）：劉銘傳の光芒に隠れた守成者、そして台北省都の真の定着",
-    "description": "彼は「新政を終わらせた」罪人なのか、それとも清代台湾における最も現実的な財政の番人だったのか。劉銘傳による大規模な建設事業の後、極度の財政難の中で邵友濂は台北から新竹に至る鉄道を完成させ、台湾の省都を正式に台北へと定着させた。そして後世に「守成とは退歩なのか、それとも現実的な統治の形なのか」という難解な議論を残した。",
+    "title": "邵友濂（しょう・ゆうれん）：劉銘傳の光芒に隠れた守成者、そして台北省都の真の定着者",
+    "description": "彼は「新政を終わらせた」罪人なのか、それとも清代台湾で最も現実的な財政の番人だったのか？劉銘傳による大規模な建設事業の後、極度の財政難の中で邵友濂は台北から新竹に至る鉄道を完成させ、台湾の省都を正式に台北へと定着させた。彼は後世に「守成とは退歩なのか、それとも現実的な統治の別形態なのか」という難解な議論を残している。",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ja/people/shao-you-lian",
@@ -76546,21 +76533,8 @@
     "categorySlug": "food"
   },
   {
-    "title": "Gua Ji : du projet « élection de chef de village » à l'extinction de « Ne regardez pas au travail », que laisse l'expérience politique ?",
-    "description": "Gua Ji a transformé un projet d'élection de chef de village initialement prévu comme une télé-réalité en une expérience démocratique passant d'Internet au conseil municipal. Son histoire ne concerne pas seulement l'entrée en politique d'un influenceur, mais aussi la manière dont le charisme personnel devient communication publique, et comment une équipe de contenu s'épuise entre audience, positionnements politiques et coûts organisationnels.",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/fr/people/froggy-chiu",
-    "readingTime": 12,
-    "featured": false,
-    "date": "2026-08-17",
-    "path": "fr/People/froggy-chiu.md",
-    "lang": "fr",
-    "categorySlug": "people"
-  },
-  {
     "title": "Gua Ji: From \"Running for Village Chief\" to the Lights Going Out on \"Don''t Watch at Work\"—What Remains of a Political Experiment?",
-    "description": "Gua Ji turned a reality show concept about running for village chief into a \"democratic unboxing\" that moved from the internet to the city council. His story is not just about influencers entering politics, but how personal charisma becomes public communication and how a content team can be exhausted by the tension between traffic, political stances, and organizational costs.",
+    "description": "Gua Ji turned a reality show concept about running for village chief into a \"democratic unboxing\" that moved from the internet to the city council. His story is not just about influencers entering politics, but how personal charisma transforms into public communication and how a content team can be exhausted by the tension between traffic, political stances, and organizational costs.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/en/people/froggy-chiu",
@@ -76572,8 +76546,21 @@
     "categorySlug": "people"
   },
   {
+    "title": "Guaji : de l'idée d'une émission sur les chefs de quartier à la fin de « Don't Watch at Work », qu'a laissé l'expérience politique ?",
+    "description": "Guaji a transformé un projet de télé-réalité en une véritable \"déballage démocratique\" du web vers le conseil municipal. Son histoire traite de l''engagement des influenceurs, de la communication publique et des coûts organisationnels de la politique.",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/fr/people/froggy-chiu",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-08-17",
+    "path": "fr/People/froggy-chiu.md",
+    "lang": "fr",
+    "categorySlug": "people"
+  },
+  {
     "title": "Guaji: Dari Proyek \"Pemilihan Ketua Lingkungan\" hingga Berakhirnya \"Jangan Menonton Saat Bekerja\", Apa yang Ditinggalkan oleh Eksperimen Politik Ini?",
-    "description": "Guaji mengubah proyek pemilihan ketua lingkungan yang awalnya direncanakan sebagai reality show menjadi sebuah \"unboxing demokrasi\" dari internet ke parlemen. Kisahnya bukan hanya tentang keterlibatan YouTuber dalam politik, tetapi juga tentang bagaimana pesona pribadi berubah menjadi komunikasi publik, dan bagaimana sebuah tim konten bisa terkuras di antara trafik, pernyataan politik, dan biaya organisasi.",
+    "description": "Guaji mengubah proyek pemilihan ketua lingkungan yang awalnya direncanakan sebagai reality show menjadi sebuah \"unboxing demokrasi\" dari internet ke parlemen. Kisahnya bukan hanya tentang keterlibatan YouTuber dalam politik, tetapi juga tentang bagaimana pesona pribadi berubah menjadi komunikasi publik, dan bagaimana sebuah tim konten bisa habis karena trafik, pernyataan politik, serta biaya organisasi.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/id/people/froggy-chiu",
@@ -76585,21 +76572,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Guaji: del proyecto «elección de jefe de barrio» al apagón de «No miren en el trabajo», ¿qué dejó el experimento político?",
-    "description": "Guaji convirtió el proyecto de elección de jefe de barrio, planeado originalmente como un reality show, en una apertura democrática que pasó de internet al consejo municipal. Su historia no solo trata sobre un influencer entrando en política, sino sobre cómo el carisma personal se transforma en comunicación pública y cómo un equipo de contenido se agota entre el tráfico, las posturas políticas y los costos organizativos.",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/es/people/froggy-chiu",
-    "readingTime": 12,
-    "featured": false,
-    "date": "2026-08-17",
-    "path": "es/People/froggy-chiu.md",
-    "lang": "es",
-    "categorySlug": "people"
-  },
-  {
     "title": "Guaji: do plano de \"eleição para chefe de bairro\" ao fim de \"Não Olhe no Trabalho\", o que o experimento político deixou",
-    "description": "Guaji transformou o plano de eleição para chefe de bairro, originalmente pensado como um reality show, numa abertura democrática que foi da internet para o parlamento. A sua história não trata apenas de um influenciador a entrar na política, mas também de como o carisma pessoal se torna comunicação pública e de como uma equipa de conteúdos se esgota entre tráfego, posicionamento político e custos organizacionais.",
+    "description": "Guaji transformou o plano de eleição para chefe de bairro, originalmente pensado como um reality show, num experimento democrático que foi da internet para o parlamento. A sua história não trata apenas de um influenciador a entrar na política, mas também de como o carisma pessoal se torna comunicação pública e de como uma equipa de conteúdo se esgota entre tráfego, posicionamento político e custos organizacionais.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/pt/people/froggy-chiu",
@@ -76612,7 +76586,7 @@
   },
   {
     "title": "Guaji: Từ dự án \"Ứng cử Trưởng thôn\" đến việc ngừng hoạt động của \"Đi làm đừng xem\", cuộc thử nghiệm chính trị đã để lại gì?",
-    "description": "Guaji đã biến dự án \"Ứng cử Trưởng thôn\" vốn định quay thành show thực tế trở thành một cuộc \"đập hộp dân chủ\" đi từ internet vào nghị viện. Câu chuyện của anh không chỉ về việc YouTuber tham chính, mà còn về cách sức hút cá nhân chuyển hóa thành truyền thông công cộng, và cách một đội ngũ nội dung kiệt quệ giữa lưu lượng truy cập, lập trường chính trị và chi phí tổ chức.",
+    "description": "Guaji đã biến dự án ứng cử Trưởng thôn vốn định quay thành show thực tế thành một cuộc \"đập hộp dân chủ\" từ internet tiến vào nghị viện. Câu chuyện của anh không chỉ về việc YouTuber tham chính, mà còn về cách sức hút cá nhân trở thành truyền thông công cộng, và cách một đội ngũ nội dung kiệt sức giữa lưu lượng truy cập, lập trường chính trị và chi phí tổ chức.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/vi/people/froggy-chiu",
@@ -76621,6 +76595,32 @@
     "date": "2026-08-17",
     "path": "vi/People/froggy-chiu.md",
     "lang": "vi",
+    "categorySlug": "people"
+  },
+  {
+    "title": "Guaji: Vom „Dorfvorsteher-Wahl“-Projekt bis zum Ende von „Schau nicht bei der Arbeit“, was das politische Experiment hinterlässt",
+    "description": "Guaji verwandelte ein ursprünglich als Reality-Show geplantes Dorfvorsteher-Wahl-Projekt in ein demokratisches „Unboxing“, das vom Netz in den Gemeinderat führte. Seine Geschichte handelt nicht nur von einem Influencer, der in die Politik geht, sondern auch davon, wie persönliche Ausstrahlung zu öffentlicher Kommunikation wird und wie ein Content-Team zwischen Reichweite, politischen Positionierungen und Organisationskosten aufzehrt.",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/de/people/froggy-chiu",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-08-17",
+    "path": "de/People/froggy-chiu.md",
+    "lang": "de",
+    "categorySlug": "people"
+  },
+  {
+    "title": "Guajie: Del proyecto «Elegir al jefe de barrio» al cierre de «No mires en el trabajo», ¿qué dejó la experimentación política?",
+    "description": "Guajie transformó un reality show sobre jefes de barrio en una «unboxing de la democracia» que llegó al consejo municipal. Su historia trata sobre cómo el carisma digital se convierte en comunicación pública y cómo un equipo de contenido puede agotarse entre tráfico, postura política y costes organizativos.",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/es/people/froggy-chiu",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-08-17",
+    "path": "es/People/froggy-chiu.md",
+    "lang": "es",
     "categorySlug": "people"
   },
   {
@@ -89668,19 +89668,6 @@
     "date": "2026-08-16",
     "path": "vi/People/kuedumeng.md",
     "lang": "vi",
-    "categorySlug": "people"
-  },
-  {
-    "title": "Kuajie: Vom „Vorsteher-Wahl“-Projekt bis zum Ende von „Don't Watch at Work“ – Was bleibt von einem politischen Experiment?",
-    "description": "Kuajie verwandelte ein geplantes Reality-TV-Format über Dorfvorsteher in eine demokratische „Unboxing“-Erfahrung, die vom Internet in das Parlament führte. Seine Geschichte handelt nicht nur vom politischen Engagement von Influencern, sondern auch davon, wie persönlicher Charisma zu öffentlicher Kommunikation wird und wie ein Content-Team zwischen Reichweite, politischer Stellungnahme und Organisationskosten erschöpft werden kann.",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/de/people/froggy-chiu",
-    "readingTime": 12,
-    "featured": false,
-    "date": "2026-08-17",
-    "path": "de/People/froggy-chiu.md",
-    "lang": "de",
     "categorySlug": "people"
   },
   {
@@ -112573,6 +112560,32 @@
     "categorySlug": "technology"
   },
   {
+    "title": "OPEN Junior: Anjing Luar Angkasa yang Mengubah Minimarket Menjadi Panggung Karakter",
+    "description": "Debut pada 2005, OPEN Junior berkembang dari hadiah poin dan kemasan popcorn 7-ELEVEN menjadi toko bertema, lomba lari jalanan, pawai balon raksasa, kerja sama amal, dan lisensi lintas-merek. Ketika hubungan antara Xiaotao dan kelinci Lonceng Salju Bobo berubah, hal ini juga memicu perdebatan di kalangan penggemar soal gaya gambar, proporsi, dan ingatan terhadap merek. Artikel ini menelusuri pengaturan resmi, acara publik, dan pemberitaan yang dapat diverifikasi untuk memisahkan fakta dari pengamatan penggemar.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/id/culture/openchan",
+    "readingTime": 9,
+    "featured": false,
+    "date": "2026-12-08",
+    "path": "id/Culture/openchan.md",
+    "lang": "id",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "OPEN Junior: Der Weltraumhund, der den Convenience Store zur Bühne für Figuren machte",
+    "description": "OPEN Junior debütierte 2005 und entwickelte sich von 7-ELEVEN-Sammelprämien und Popcorn-Verpackungen zu Themenfilialen, Straßenläufen, großen Ballonparaden, gemeinnützigen Kooperationen und markenübergreifenden Lizenzen. Als sich die Beziehung zwischen Xiaotao und dem Schneeglöckchen-Häschen Bobo veränderte, löste das bei Fans auch Kontroversen über Zeichenstil, Proportionen und Markenerinnerung aus. Dieser Artikel untersucht offizielle Angaben, öffentliche Veranstaltungen und überprüfbare Berichte, um Fakten von Fan-Beobachtungen zu trennen.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/de/culture/openchan",
+    "readingTime": 9,
+    "featured": false,
+    "date": "2026-12-08",
+    "path": "de/Culture/openchan.md",
+    "lang": "de",
+    "categorySlug": "culture"
+  },
+  {
     "title": "OPEN Junior: The Cosmic Dog That Turned Convenience Stores into a Character Stage",
     "description": "Debuting in 2005, OPEN Junior evolved from 7-ELEVEN premiums and popcorn packaging into themed stores, road races, parades, and brand licensing. This article investigates official settings and public events to separate fact from fan observation regarding character changes.",
     "category": "Culture",
@@ -112648,6 +112661,19 @@
     "categorySlug": "culture"
   },
   {
+    "title": "OPEN Xiao Jiang: un perro cósmico que convierte la tienda de conveniencia en un escenario de personajes",
+    "description": "OPEN Xiao Jiang, que debutó en 2005, pasó de ser un regalo por puntos de 7-ELEVEN y un envase de palomitas a aparecer en tiendas temáticas, carreras, desfiles de globos gigantes, colaboraciones benéficas y licencias cruzadas de marcas. Cuando la relación entre los personajes Xiao Tao y el conejo Xueling Bobo cambió, también generó controversia entre los fans sobre el estilo artístico, las proporciones y la memoria de la marca. Este artículo investiga la configuración oficial, los eventos públicos y los informes verificables, separando los hechos de las observaciones de los fans.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/es/culture/openchan",
+    "readingTime": 9,
+    "featured": false,
+    "date": "2026-12-08",
+    "path": "es/Culture/openchan.md",
+    "lang": "es",
+    "categorySlug": "culture"
+  },
+  {
     "title": "OPEN शाओ-ज्यांग (OPEN小將): एक ब्रह्मांडीय कुत्ता जिसने सुविधा स्टोर को चरित्र मंच में बदल दिया",
     "description": "2005 में पदार्पण करने वाले OPEN शाओ-ज्यांग (OPEN小將), 7-इलेवन के पॉइंट उपहारों और पॉपकॉर्न पैकेजिंग से थीम स्टोर, रोड रन, विशाल गुब्बारा परेड, चैरिटी सहयोग और क्रॉस-ब्रांड लाइसेंसिंग तक पहुंचे। जब श्याओ ताओ (小桃) और श्युए-लिंग तु बो-बो (雪鈴兔波波) के चरित्र संबंध बदले, तो इसने प्रशंसकों के बीच कला शैली, अनुपात और ब्रांड स्मृति को लेकर विवाद छेड़ दिया। यह लेख आधिकारिक सेटिंग्स, सार्वजनिक गतिविधियों और सत्यापन योग्य रिपोर्टों की जांच करता है, तथ्यों को प्रशंसक अवलोकनों से अलग करता है।",
     "category": "Culture",
@@ -112710,6 +112736,19 @@
     "path": "de/Technology/open-source-and-g0v.md",
     "lang": "de",
     "categorySlug": "technology"
+  },
+  {
+    "title": "OPEN-сяоцзян: космическая собака, превратившая магазин удобств в сцену для персонажей",
+    "description": "OPEN-сяоцзян, дебютировавший в 2005 году, прошёл путь от подарков за баллы 7-ELEVEN и упаковки попкорна до тематических магазинов, беговых мероприятий, парадов больших воздушных шаров, благотворительных проектов и кросс-брендовых лицензий. Когда изменились отношения между персонажами Сяотао и Сюэлинь ту Бобо, это вызвало споры фанатов об арт-стиле, пропорциях и брендовой памяти. Статья проверяет официальные настройки, публичные мероприятия и верифицируемые отчёты, разделяя факты и наблюдения фанатов.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/ru/culture/openchan",
+    "readingTime": 9,
+    "featured": false,
+    "date": "2026-12-08",
+    "path": "ru/Culture/openchan.md",
+    "lang": "ru",
+    "categorySlug": "culture"
   },
   {
     "title": "OPEN小将：便利店をキャラクターの舞台に変えた宇宙犬",
@@ -118121,8 +118160,8 @@
     "categorySlug": "music"
   },
   {
-    "title": "Por qué Taiwán necesita su propia base de conocimiento: lo más peligroso de la IA para Taiwán no es decir mal, es no decir nada",
-    "description": "En mayo de 2026, un proyecto de código abierto taiwanés usó una IA gratuita para traducir la introducción de una cantante al japonés y recibió solo «Hola, no puedo proporcionar contenido relacionado». La IA no produce conocimiento, repite la versión más abundante de internet; incluso el modelo del Instituto de Academia Sinica respondió «nuestro líder nacional es Xi Jinping». Lo verdaderamente peligroso no es que los datos de Taiwán sean robados o alterados, sino que sean silenciados—ese vacío que nunca descubrirás. Por qué Taiwán necesita una versión pública, auditable, multilingüe e inmortal, aunque la apertura misma tiene un costo.",
+    "title": "Por qué Taiwán necesita su propia base de conocimientos: lo más peligroso de la IA para Taiwán no es equivocarse, sino callar",
+    "description": "En mayo de 2026, un proyecto de código abierto taiwanés usó una IA gratuita para traducir la biografía de Deserts Chang al japonés y solo obtuvo un «Hola, no puedo proporcionar contenido relacionado». La IA no produce conocimiento; repite la versión más abundante en la red. Incluso modelos del Academia Sinica respondieron que el líder de nuestro país es Xi Jinping. El verdadero peligro no es el robo o la alteración de datos, sino el silencio: ese vacío que no notarás. Taiwán necesita una versión pública, auditable y multilingüe, aunque la apertura tenga un coste.",
     "category": "About",
     "tags": [],
     "url": "https://taiwan.md/es/about/why-taiwan-needs-its-own-knowledge-base",
@@ -123975,7 +124014,7 @@
   },
   {
     "title": "Shao You-lian : le conservateur après l'éclat de Liu Ming-chuan, et l'ancrage véritable de la capitale de la province de Taïwan",
-    "description": "Était-il le coupable ayant mis fin aux réformes ou le gestionnaire financier le plus pragmatique de Taïwan sous la dynastie Qing ? Après les grands travaux de Liu Ming-chuan, Shao You-lian a achevé la ligne de chemin de fer entre Taipei et Hsinchu malgré des finances exsangues, ancrant officiellement la capitale à Taipei.",
+    "description": "Était-il le coupable ayant mis fin aux réformes ou le gestionnaire financier le plus pragmatique de Taïwan sous la dynastie Qing ? Après les grands travaux de Liu Ming-chuan, Shao You-lian a achevé le chemin de fer entre Taipei et Hsinchu malgré des finances précaires, ancrant officiellement la capitale à Taipei.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/fr/people/shao-you-lian",
@@ -123987,21 +124026,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Shao You-lian: Der Bewahrer nach dem Glanz von Liu Ming-chuan und der wahre Anker der Provinzhauptstadt Taipeh",
-    "description": "War er der Sündenbock, der die „Neuen Reformen“ beendete, oder der pragmatischste Finanzwächter des Qing-Taiwans? Nach den massiven Bauprojekten Liu Ming-chuans vollendete Shao You-lian unter extremem finanziellem Druck den Eisenbahnabschnitt von Taipeh nach Hsinchu und verankerte die Provinzhauptstadt dauerhaft in Taipeh.",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/de/people/shao-you-lian",
-    "readingTime": 15,
-    "featured": false,
-    "date": "2026-06-16",
-    "path": "de/People/shao-you-lian.md",
-    "lang": "de",
-    "categorySlug": "people"
-  },
-  {
     "title": "Shao You-lian: El conservador tras el esplendor de Liu Ming-chuan y el verdadero anclaje de la capital de Taiwán",
-    "description": "¿Fue el responsable de \"poner fin a las nuevas políticas\" o el fiscal más pragmático de la administración financiera en la Taiwán de la dinastía Qing? Tras las grandes obras de Liu Ming-chuan, Shao You-lian completó el ferrocarril de Taipéi a Hsinchu bajo una extrema escasez económica, anclando oficialmente la capital en Taipéi y dejando un debate abierto: si la preservación fue un retroceso o una forma de gobernanza más realista.",
+    "description": "¿Fue el responsable del \"fin de las nuevas políticas\" o el fiscal más pragmático de la Taiwán de la dinastía Qing? Tras las grandes obras de Liu Ming-chuan, Shao You-lian completó el ferrocarril de Taipéi a Hsinchu en medio de una crisis financiera extrema, consolidando oficialmente a Taipéi como capital y dejando un debate abierto: si la preservación es retroceso o una forma de gobernanza más realista.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/es/people/shao-you-lian",
@@ -124013,8 +124039,34 @@
     "categorySlug": "people"
   },
   {
-    "title": "Shao You-lian: O guardião após o brilho de Liu Ming-chuan e a verdadeira ancoragem da capital de Taiwan",
-    "description": "Ele foi marcado pela história como o culpado pelo \"fim das reformas\", ou foi o gestor financeiro mais pragmático da Taiwan da dinastia Qing? Após as grandes obras de Liu Ming-chuan, Shao You-lian concluiu a ferrovia de Taipei a Hsinchu sob extrema escassez financeira, ancorando oficialmente a capital em Taipei e deixando um debate para a posteridade: a preservação é retrocesso ou uma forma mais realista de governança?",
+    "title": "Shao You-lian: The Preserver in the Shadow of Liu Ming-chuan and the True Anchor of the Provincial Capital",
+    "description": "Was he the villain who \"ended the New Policies,\" or the most pragmatic fiscal gatekeeper of Qing-era Taiwan? Following Liu Ming-chuan''s massive construction projects, Shao You-lian completed the railway from Taipei to Hsinchu under extreme austerity and officially anchored the provincial capital in Taipei, leaving behind a difficult debate: was preservation a regression, or a more realistic form of governance?",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/en/people/shao-you-lian",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-06-16",
+    "path": "en/People/shao-you-lian.md",
+    "lang": "en",
+    "categorySlug": "people"
+  },
+  {
+    "title": "Shao Youlian: Der Konsolidator im Schatten von Liu Mingchuan und die eigentliche Verankerung der Provinzhauptstadt Taipeh",
+    "description": "War er der von der Geschichte als „Beender der Neupolitik“ gebrandmarkte Sünder oder der pragmatischste Finanzhüter Taiwans in der Qing-Zeit? Nach Liu Mingchuans großangelegten Bauprojekten vollendete Shao Youlian unter extrem knapper Finanzlage die Eisenbahn von Taipeh nach Xinzhu (Hsinchu) und verankerte die Provinzhauptstadt offiziell in Taipeh. Er hinterließ eine bis heute ungelöste Debatte: Ist Konsolidierung Rückschritt oder eine realitätsnähere Form der Regierungsführung?",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/de/people/shao-you-lian",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-06-16",
+    "path": "de/People/shao-you-lian.md",
+    "lang": "de",
+    "categorySlug": "people"
+  },
+  {
+    "title": "Shao Youlian: o sucessor na sombra de Liu Mingchuan e a verdadeira ancoragem da capital provincial em Taipé",
+    "description": "Ele é marcado pela história como o \"culpado por encerrar as novas políticas\" ou o mais pragmático guardião fiscal de Taiwan na era Qing? Sucedendo a Liu Mingchuan e suas grandes obras, Shao Youlian completou a ferrovia de Taipé a Hsinchu sob finanças extremamente apertadas, ancorou oficialmente a capital provincial em Taipé e deixou aos posteriors um debate insolúvel: a consolidação é retrocesso ou outra forma de governança mais próxima da realidade?",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/pt/people/shao-you-lian",
@@ -124026,8 +124078,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Shao You-lian: Penjaga Warisan Pasca-Liu Ming-chuan dan Penentu Sejati Ibu Kota Provinsi Taipei",
-    "description": "Apakah ia adalah sosok yang dicap sejarah sebagai \"pengakhir kebijakan baru\", atau penjaga fiskal paling pragmatis di Taiwan era Dinasti Qing? Setelah pembangunan besar-besaran Liu Ming-chuan, Shao You-lian menyelesaikan jalur kereta api dari Taipei ke Hsinchu di tengah kondisi keuangan yang sangat sulit, secara resmi menetapkan ibu kota provinsi di Taipei, dan meninggalkan perdebatan bagi generasi mendatang: apakah menjaga warisan adalah sebuah kemunduran, atau bentuk tata kelola lain yang lebih realistis.",
+    "title": "Shao Youlian: Pewaris di Balik Sinar Liu Mingchuan, dan Penetapan Ibukota Provinsi Taipei yang Sebenarnya",
+    "description": "Ia ditandai oleh sejarah sebagai \"pelaku yang mengakhiri kebijakan baru\", atau justru penjaga keuangan paling pragmatis di Taiwan era Qing? Mengikuti proyek pembangunan masif Liu Mingchuan, Shao Youlian menyelesaikan kereta api Taipei ke Hsinchu di tengah keterbatasan keuangan yang parah, menegaskan secara resmi ibukota provinsi Taiwan di Taipei, serta meninggalkan perdebatan yang sulit dipecahkan bagi generasi mendatang: apakah mempertahankan status quo berarti mundur, atau justru bentuk pemerintahan lain yang lebih dekat dengan realitas.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/id/people/shao-you-lian",
@@ -124036,19 +124088,6 @@
     "date": "2026-06-16",
     "path": "id/People/shao-you-lian.md",
     "lang": "id",
-    "categorySlug": "people"
-  },
-  {
-    "title": "Shao You-lian: The Preserver in the Shadow of Liu Ming-chuan and the True Anchor of Taipei",
-    "description": "Was he the villain who \"ended the New Policies,\" or the most pragmatic fiscal gatekeeper of Qing-era Taiwan? Following Liu Ming-chuan''s massive construction projects, Shao You-lian completed the railway from Taipei to Hsinchu under extreme austerity, officially anchored the provincial capital in Taipei, and left behind a difficult debate: is preservation a regression, or a more realistic form of governance?",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/en/people/shao-you-lian",
-    "readingTime": 15,
-    "featured": false,
-    "date": "2026-06-16",
-    "path": "en/People/shao-you-lian.md",
-    "lang": "en",
     "categorySlug": "people"
   },
   {
@@ -141961,7 +142000,7 @@
   },
   {
     "title": "Thiệu Hữu Liêm: Người kế thừa sau hào quang của Lưu Minh Truyền và sự định vị thực sự cho thủ phủ Đài Bắc",
-    "description": "Ông là tội nhân bị lịch sử gắn mác \"chấm dứt tân chính\", hay là người gác cổng tài chính thực dụng nhất thời Thanh tại Đài Loan? Tiếp nối những công trình xây dựng quy mô lớn của Lưu Minh Truyền, Thiệu Hữu Liêm đã hoàn thành tuyến đường sắt từ Đài Bắc đến Tân Trúc trong bối cảnh tài chính cực kỳ kiệt quệ, chính thức định vị thủ phủ tỉnh tại Đài Bắc và để lại một cuộc tranh luận khó giải cho hậu thế: Bảo thủ là sự thụt lùi, hay là một phương thức quản trị thực tế hơn.",
+    "description": "Ông là người bị lịch sử ghi dấu là \"kẻ chấm dứt tân chính\", hay là người gác cổng tài chính thực tiễn nhất của Đài Loan thời nhà Thanh? Tiếp nối những công trình xây dựng quy mô lớn của Lưu Minh Truyền, Thiệu Hữu Liêm đã hoàn thành tuyến đường sắt từ Đài Bắc đến Tân Trúc trong bối cảnh tài chính cực kỳ kiệt quệ, chính thức định vị thủ phủ tỉnh tại Đài Bắc và để lại một cuộc tranh luận khó giải cho hậu thế: Bảo thủ là sự thụt lùi, hay là một phương thức quản trị thực tế hơn.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/vi/people/shao-you-lian",
@@ -157424,8 +157463,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Гуацзи: от проекта «выборы старосты» до закрытия «Не смотри на работе» — что оставил политический эксперимент",
-    "description": "Гуацзи превратил изначально задуманный как реалити-шоу проект по выборам старосты в демократическое «распаковывание», переросшее из интернета в парламент. История касается не только участия блогера в политике, но и того, как личный харизма превращается в публичную коммуникацию, и как контент-команда истощается между трафиком, политическими заявлениями и организационными издержками.",
+    "title": "Гуацзи: от проекта «Выборы главы района» до закрытия канала «Не смотри на работу» — что оставил после себя этот политический эксперимент",
+    "description": "Гуацзи превратил проект о выборах в реалити-шоу в «демократический анбоксинг», перейдя из интернета в парламент. Его история — не только об участии блогеров в политике, но и о том, как личное обаяние становится инструментом публичной коммуникации и как контент-команда истощается между трафиком, политической позицией и организационными расходами.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ru/people/froggy-chiu",
@@ -169919,8 +169958,8 @@
     "categorySlug": "nature"
   },
   {
-    "title": "Шао Юйлянь: преемник в тени ЛЮ Миньчуана и истинное закрепление провинциальной столицы в Тайбэе",
-    "description": "Грешник, которого история отметила как «покончившего с новой политикой», или самый прагматичный хранитель казначейства Тайваня в эпоху Цин? Приняв бремя после масштабного строительства ЛЮ Миньчуана, Шао Юйлянь в условиях крайней финансовой нехватки завершил железную дорогу от Тайбэя до Синьчжу, официально закрепив провинциальную столицу в Тайбэе, и оставил потомкам неразрешимый спор: является ли сохранение достижений регрессом или иной, более реалистичной формой управления.",
+    "title": "Шао Юйлянь: хранитель наследия после эпохи Лю Миньчуань и истинное закрепление провинциальной столицы в Тайбэе",
+    "description": "Грешник, которого история запятала как «поставившего конец новой политике», или самый прагматичный финансовый страж Тайваня в эпоху Цин? Приняв бразды правления после грандиозных строительств Лю Миньчуань, Шао Юйлянь в условиях крайней финансовой нехватки завершил железнодорожный участок Тайбэй — Синьчжу, официально закрепил за Тайбэем статус провинциальной столицы и оставил потомкам неразрешимый спор: является ли сохранение достигнутого отступлением назад или иной, более реалистичной формой управления.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ru/people/shao-you-lian",
@@ -180247,8 +180286,8 @@
     "categorySlug": "nature"
   },
   {
-    "title": "شاو يو ليان: الحافظ للإرث بعد بريق ليو مينغ تشوان، والراسخ الحقيقي لعاصمة تايوان",
-    "description": "هل كان المذنب الذي وُصِم بـ \"إنهاء الإصلاحات الجديدة\"، أم كان الحارس المالي الأكثر واقعية في تايوان خلال عهد أسرة تشينغ؟ بعد طفرة المشاريع الكبرى التي قادها ليو مينغ تشوان، أتمّ شاو يو ليان تشغيل السكة الحديدية من تايبيه إلى هسينتشو وسط ضائقة مالية شديدة، وثبّت عاصمة المقاطعة رسميًا في تايبيه، تاركًا للأجيال القادمة جدلًا محيرًا: هل كان الحفاظ على المكتسبات تراجعًا، أم نوعًا آخر من الحكم الأكثر التصاقًا بالواقع؟",
+    "title": "شاو يولياني: الوارث في ظل هالة ليو مينغ-تشوان، والتثبيت الحقيقي لعاصمة تايبيه",
+    "description": "هل هو مجرم وُصم من قبل التاريخ بأنه \"من أنهى السياسات الجديدة\"، أم حارس المالية الأكثر براغماتية في تايوان في عهد تشينغ؟ بعد مشاريع ليو مينغ-تشوان الإنشائية الواسعة، أكمل شاو يولياني سكة الحديد من تايبيه إلى سينتشو في ظل ضائقة مالية شديدة، ورسّخ رسميًا عاصمة المقاطعة في تايبيه، تاركًا للأجيال جدلًا عصيًّا على الحل: هل المحافظة على الموجود تراجع، أم نمط آخر من الحكم أقرب إلى الواقع؟",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ar/people/shao-you-lian",
@@ -181709,8 +181748,8 @@
     "categorySlug": "lifestyle"
   },
   {
-    "title": "غو جي (Guaji): من مشروع \"انتخاب رئيس الحي\" إلى إغلاق قناة \"لا تشاهد أثناء العمل\"، ماذا تركت التجربة السياسية خلفها؟",
-    "description": "حول مشروع غو جي الذي بدأ كبرنامج واقع عن انتخاب رؤساء الأحياء وتحول إلى تجربة ديمقراطية اقتحمت البرلمان؛ قصة تتجاوز مشاركة المؤثرين في السياسة، لتكشف كيف تتحول الكاريزما الشخصية إلى تواصل عام، وكيف يستنزف فريق المحتوى نفسه بين تدفق المشاهدات والمواقف السياسية وتكاليف التنظيم.",
+    "title": "غو جي: من مشروع \"انتخاب رئيس الحي\" إلى إغلاق قناة \"لا تشاهد أثناء العمل\"، ماذا تركت التجربة السياسية؟",
+    "description": "حوّل غو جي (Guaji) مشروع \"انتخاب رئيس الحي\" الذي كان يُفترض أن يكون برنامج واقع، إلى تجربة ديمقراطية بدأت من الإنترنت وصولاً إلى البرلمان. قصته لا تتعلق فقط بمشاركة المؤثرين في السياسة، بل بكيفية تحول الكاريزما الشخصية إلى تواصل عام، وكيف يمكن لفريق محتوى أن يستنزف بين حركة المرور الرقمية (Traffic)، والمواقف السياسية، وتكاليف التنظيم.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ar/people/froggy-chiu",
@@ -188547,8 +188586,8 @@
     "categorySlug": "politics"
   },
   {
-    "title": "गुआजी: \"चुनाव गांव प्रमुख\" योजना से \"शांगबान बु याओ कान\" के बंद होने तक, राजनीतिक प्रयोग ने क्या छोड़ा",
-    "description": "गुआजी ने मूल रूप से रियलिटी शो के रूप में बनाई जाने वाली \"गांव प्रमुख चुनाव\" योजना को एक ऐसे लोकतांत्रिक अनबॉक्सिंग में बदल दिया जो इंटरनेट से संसद तक गई। उनकी कहानी केवल इन्फ्लुएंसर के राजनीति में आने के बारे में नहीं, बल्कि यह भी है कि व्यक्तिगत करिश्मा कैसे सार्वजनिक संचार बनता है, और एक कंटेंट टीम कैसे ट्रैफिक, राजनीतिक रुख और संगठनात्मक लागत के बीच खप जाती है।",
+    "title": "गुआजी: \"री लॉन्ग चुनाव\" योजना से \"शांगबान बु याओ कैन\" बंद होने तक, राजनीतिक प्रयोग ने क्या छोड़ा",
+    "description": "गुआजी ने मूल रूप से रियलिटी शो के रूप में बनाई गई \"री लॉन्ग चुनाव\" योजना को एक ऐसे लोकतांत्रिक अनबॉक्सिंग में बदल दिया जो इंटरनेट से संसद तक पहुंची। उनकी कहानी केवल इन्फ्लुएंसर के राजनीति में प्रवेश के बारे में नहीं, बल्कि व्यक्तिगत करिश्मा कैसे सार्वजनिक संचार बनता है, और एक कंटेंट टीम कैसे ट्रैफिक, राजनीतिक रुख और संगठनात्मक लागत के बीच खप जाती है, के बारे में भी है।",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/hi/people/froggy-chiu",
@@ -193757,6 +193796,19 @@
     "categorySlug": "lifestyle"
   },
   {
+    "title": "ताइवान के पेंगुइन: पिंगतुंग का वह शून्य-डिग्री भवन जहाँ कुचली बर्फ़ बिछाई जाती है, समुद्री जीव विज्ञान संग्रहालय की पेंगुइन नीलामी, और जापान से उधार लिए किंग पेंगुइन",
+    "description": "2023 की एक रिपोर्ट में दर्ज, पिंगतुंग स्थित राष्ट्रीय समुद्री जीव विज्ञान संग्रहालय (NMMBA) में, देखभालकर्ता हर सुबह 8 बजे पेंगुइन के चलने के रास्ते पर कुचली हुई बर्फ़ की एक परत बिछाते हैं, भवन के भीतर साल भर शून्य डिग्री बना रहता है, जबकि बाहर मौसम विभाग के वर्गीकरण में साल भर गर्म रहने वाला दक्षिण-पश्चिम क्षेत्र है। ताइपे नगरपालिका चिड़ियाघर ने 2020 में जापान से एक किंग पेंगुइन जोड़ा उधार लिया; 2023 में पूरे ताइवान में किंग पेंगुइन सिर्फ़ 15 बचे थे, जबकि संग्रहालय के पेंगुइन 2022 तक बढ़कर क़रीब 140 हो गए और तीसरी बार सार्वजनिक नीलामी करनी पड़ी। एयर कंडीशनिंग शून्य डिग्री बना सकती है, पेंगुइन की सही संख्या नहीं।",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/hi/society/penguins-in-taiwan",
+    "readingTime": 13,
+    "featured": false,
+    "date": "2026-12-02",
+    "path": "hi/Society/penguins-in-taiwan.md",
+    "lang": "hi",
+    "categorySlug": "society"
+  },
+  {
     "title": "ताइवान के पैंगोलिन (Pangolins)",
     "description": "दुनिया में सबसे अधिक तस्करी किए जाने वाले स्तनधारी, पैंगोलिन की ताइवान उपप्रजाति ने ताइवान में एक सुरक्षित घर पाया है: जबकि एशिया के अन्य हिस्सों में उनके रिश्तेदार तस्करी के कारण विलुप्ति की कगार पर हैं, ताइवान ने सख्त कानूनों, आवास संरक्षण, वैज्ञानिक अनुसंधान और कृत्रिम प्रजनन के माध्यम से अपनी आबादी को स्थिर कर लिया है, जो संरक्षण का एक दुर्लभ उदाहरण है।",
     "category": "Nature",
@@ -198318,8 +198370,8 @@
     "categorySlug": "history"
   },
   {
-    "title": "मियाओलि काउंटी: हक़्क़ा जनजाति की कठोर मनोवृत्ति वाली काउंटी, जहाँ आठ साल में एक काउंटी प्रशासक चुना गया जिसने काउंटी कोष का कर्ज दोगुना कर दिया",
-    "description": "जापानी शासनकाल में मियाओलि का कपूर उत्पादन ताइवान का 95% था, सान्यी ने कपूर के तने से लकड़ी की नक्काशी का काम शुरू किया। 2002 में गोंगुआन के बेइहे गाँव ने पहला तुंग फूल महोत्सव आयोजित किया। 2008 में लिऊ झेंगहोंग ने 20.2 अरब का कर्ज लेकर काउंटी संभाली, 2014 में पद छोड़ते समय खाता 67.6 अरब हो गया। इसी बीच झू फेंग मिन ने कीटनाशक पिया, झांग दवा की दुकान को जबरन तोड़ा गया, हक़्क़ा गोल मकान 1.2 अरब में बनाया गया जो खाली पड़ा है। आज 53 लाख लोग इस काउंटी में रहते हैं जहाँ हक़्क़ा जनसंख्या 62.5% है, जो ताइवान में दूसरी सबसे अधिक है।",
+    "title": "मियाओली काउंटी: एक हक्का दृढ़ता वाला काउंटी, जिसने आठ वर्षों में खजाने पर कर्ज दोगुना करने वाला मजिस्ट्रेट चुना",
+    "description": "जापानी शासन के दौरान मियाओली का कपूर उत्पादन पूरे ताइवान का 95% था; सांयी ने कपूर निकालने के बाद बचे पेड़ों से लकड़ी की नक्काशी का व्यवसाय शुरू किया; 1958 में दाहु गाँव के तीन निवासियों ने लूज़ो से स्ट्रॉबेरी के पौधे ढोकर लाए थे; और 2002 में गुआनजियान के बेइहे गाँव में पहली बार टोंगहुआ महोत्सव मनाया गया था। 2008 में लियू झेंगहोंग ने लगभग NT$20.2 बिलियन के कर्ज वाले काउंटी की कमान संभाली, और 2014 में पद छोड़ते समय यह राशि बढ़कर NT$67.6 बिलियन हो गई थी। इस बीच 73 वर्षीय झू फेंगमिन ने कीटनाशक पी लिया था, झांग फार्मेसी को बुलडोजर से ढहा दिया गया था, और NT$120 मिलियन का हक्का गोल भवन 'मच्छर संग्रहालय' में बदल गया था। आज 5.3 लाख लोग इस काउंटी में रहते हैं जहाँ हक्का आबादी का अनुपात 62.5% है जो पूरे ताइवान में दूसरा सबसे अधिक है, यहाँ दो विरोधाभासी वास्तविकताएँ एक साथ जीवित हैं।",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/hi/geography/miaoli-county",
@@ -200980,7 +201032,7 @@
   },
   {
     "title": "शाओ यू-लियन: लियू मिंग-चुआन के गौरवशाली युग के बाद व्यवस्था को संभालने वाले और ताइपे को वास्तविक राजधानी बनाने वाले प्रशासक",
-    "description": "क्या उन्हें इतिहास में \"नए सुधारों को समाप्त करने वाले\" अपराधी के रूप में देखा जाना चाहिए, या वे किंग राजवंश के दौरान ताइवान के सबसे व्यावहारिक राजकोषीय संरक्षक थे? लियू मिंग-चुआन के बड़े निर्माण कार्यों के बाद, शाओ यू-लियन ने अत्यधिक वित्तीय संकट के बीच ताइपे से ह्सिंचू तक रेलवे का संचालन पूरा किया और ताइवान की राजधानी को आधिकारिक रूप से ताइपे में स्थापित किया।",
+    "description": "क्या उन्हें इतिहास में \"नए सुधारों को समाप्त करने वाले\" अपराधी के रूप में देखा जाना चाहिए, या वे किंग राजवंश के दौरान ताइवान के सबसे व्यावहारिक राजकोषीय संरक्षक थे? लियू मिंग-चुआन के बड़े निर्माण कार्यों के बाद, शाओ यू-लियन ने अत्यधिक वित्तीय संकट के बीच ताइपे से ह्सिनचू तक रेलवे का संचालन पूरा किया और ताइवान की राजधानी को आधिकारिक रूप से ताइपे में स्थापित किया।",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/hi/people/shao-you-lian",
@@ -203385,7 +203437,7 @@
   },
   {
     "title": "구아지(呱吉): '이장 선거' 기획에서 '출근할 땐 보지 마'의 종료까지, 정치 실험이 남긴 것",
-    "description": "구아지가 리얼리티 쇼로 기획했던 이장 선거 프로젝트를 인터넷에서 의회로 이어지는 '민주주의 언박싱'으로 발전시켰다. 그의 이야기는 유튜버의 정치 참여뿐만 아니라 개인의 매력이 어떻게 공적 소통이 되는지, 그리고 콘텐츠 팀이 트래픽과 정치적 입장 표명, 조직 비용 사이에서 어떻게 소진되는지를 보여준다.",
+    "description": "구아지는 리얼리티 쇼로 기획했던 이장 선거 프로젝트를 인터넷에서 의회로 이어지는 '민주주의 언박싱'으로 발전시켰다. 그의 이야기는 유튜버의 정치 참여뿐만 아니라 개인적 매력이 어떻게 공공 소통으로 변모하는지, 그리고 콘텐츠 팀이 트래픽, 정치적 입장 표명, 조직 비용 사이에서 어떻게 소진되는지를 보여준다.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ko/people/froggy-chiu",
@@ -209979,7 +210031,7 @@
   },
   {
     "title": "샤오유롄(邵友濂): 류밍촨의 광채 뒤에 가려진 수성자, 그리고 타이베이 성도의 진정한 정착",
-    "description": "역사에는 '신정(新政)을 종결시킨 죄인'으로 기록되었으나, 그는 청대 타이완에서 가장 실무적이었던 재정 파수꾼이었는가? 류밍촨의 대규모 토목 공사 이후, 샤오유롄은 극도로 궁핍한 재정 상황 속에서도 타이베이-신주 구간 철도 운행을 완수하고 타이완 성도를 타이베이에 공식적으로 정착시켰다. 그는 후대에 '수성(守成)이란 퇴보인가, 아니면 현실에 더 가까운 통치 방식인가'라는 난해한 논쟁을 남겼다.",
+    "description": "역사적으로 '신정(新政)을 종결시킨 죄인'으로 기록된 인물인가, 아니면 청대 타이완에서 가장 실무적이었던 재정 파수꾼인가? 류밍촨의 대규모 토목 공사 이후, 샤오유롄은 극도로 궁핍한 재정 상황 속에서도 타이베이에서 신주를 잇는 철도를 완공하고 타이완 성도를 타이베이에 공식적으로 정착시켰다. 그는 후대에 '수성(守成)이란 퇴보인가, 아니면 현실에 더 가까운 통치 방식인가'라는 난해한 논쟁을 남겼다.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ko/people/shao-you-lian",
@@ -221068,6 +221120,19 @@
     "path": "ja/Culture/christianity-in-taiwan.md",
     "lang": "ja",
     "categorySlug": "culture"
+  },
+  {
+    "title": "グアジ： 「里長選挙」企画から「上班不要看」の終焉まで、政治実験が残したもの",
+    "description": "リアリティショーとして企画された「里長選挙」を、ネットから議会へと繋がる民主主義の「開封動画（Unboxing）」へと進化させたグアジ。彼の物語は、インフルエンサーの政界進出だけでなく、個人の魅力がいかに公共コミュニケーションへと変容し、コンテンツチームがトラフィック、政治的表明、組織コストの間でいかに消耗していくかを描き出す。",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/ja/people/froggy-chiu",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-08-17",
+    "path": "ja/People/froggy-chiu.md",
+    "lang": "ja",
+    "categorySlug": "people"
   },
   {
     "title": "グアバオ：福州の虎咬豬からBAO Londonのミシュランのシンボルへ",
