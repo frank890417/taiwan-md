@@ -178,3 +178,48 @@
 - 各平台實際發文驗證（§二「未驗」那幾格）。
 - GA4 上線後看社群來源有沒有因為別名轉址掉成 direct（看 `page_referrer` 補法是否生效）。
 - 首頁、分類頁、專題頁沒有分享列；這次沒加，等哲宇覺得需要再說。
+
+## 八、第二輪：用語頁的英文別名與分享列（12-10 下午）
+
+哲宇看完第一輪後回「用語頁也做別名＋進化分享功能」。§六第 3 條就此定案。
+
+### 別名怎麼來
+
+用語詞條頁的網址是中文 id（`/terminology/128位元/`），全站 2,308 頁（sitemap 裡帶中文的 2,033 條是其中一部分）。詞條 yaml 有人寫的 `english` 欄（231 條），其餘有翻譯產線產的英文釋義（`data/terminology/_i18n/en.json`），兩者都能轉成英文 slug：`/terminology/128-bits/`。新產生器 `scripts/core/generate-terminology-aliases.mjs` 照文章別名同一套紀律：
+
+- 登記檔 `config/terminology-aliases.json` 只增不改，釋義之後改了別名也不動，分享出去的網址不會死。
+- 詞條 id 本來就是 ASCII 的（`awsl`、`Android` 等 226 條）不發別名，網址本身就貼得出去。
+- 別名不准跟真實詞條 id 或保留路徑（`converter`、`index`）相同，大小寫不分；同一個英文撞名就加 `-2`、`-3`（83 組、174 條）。
+- 接進 `npm run prebuild:aliases`，新詞條每次 build 自動補；`--check` 模式可以在 CI 用。
+- 首跑產生 2,082 條。
+
+別名同樣不進 sitemap、不進 canonical／hreflang（`astro.config.mjs` 的 sitemap 過濾與 `check-url-contract.mjs` 的洩漏檢查都改成兩份登記檔一起讀），`_redirects` 產生器也對用語別名讓路。
+
+### 別名頁跟文章共用一個元件
+
+第一輪寫在文章路由裡的跳轉殼抽成 `src/components/AliasRedirect.astro`，文章與用語共用：卡片欄位跟正本逐字相同、og:url 指回正本、跳轉前保存外站來源、跳轉帶上 query 與 #。用語路由的寫法是 `src/components/AliasGate.astro` 包住整頁：有別名就只輸出跳轉殼，否則輸出原本的頁面（Astro 運算式裡不准有 `<!-- -->` 註解，用語頁通篇都是，包一層元件才不用改頁面本體）。
+
+### 用語頁的分享列
+
+原本只有一顆「🔗 複製連結」。換成新元件 `src/components/share/ShareLinks.astro`：Threads、X、Facebook、LINE 四顆平台鈕，一顆複製連結，以及只在手機（瀏覽器有 `navigator.share`）才出現的「分享」鈕叫系統分享表。送出的網址是英文別名，分享文字是該詞條的頁面標題。圖示抽成 `src/components/share/share-icons.ts`，往後其他頁要加分享列直接用這個元件。
+
+### 防退化
+
+`tests/share-url.test.mjs` 加兩項：2,308 個詞條頁的分享網址都必須是 ASCII、有結尾斜線、沒有雙重編碼；用語別名登記檔格式合法、不撞真實詞條、指向的詞條都存在。
+
+### 第二輪驗證
+
+本機完整 build 通過：「2308 個詞條＋2082 條英文別名」「1212 篇文章＋1210 條英文別名」，網址規則檢查追蹤別名 3,292 條、對外公告洩漏 0，sitemap 裡沒有任何別名。
+
+| 檢查           | 結果                                                                                                                           |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| 別名頁卡片欄位 | 用語 2,082／2,082、文章 1,210／1,210，og:title／description／image／url 跟正本頁逐字相同（第一輪的文章別名改用共用元件後重驗） |
+| 用語頁分享參數 | 全部 2,308 頁的 `url=` 都是 ASCII，雙重編碼 0 頁；ASCII id 的頁（`/terminology/Android/`）送自己                               |
+| 複製鈕         | 在帶 `?utm_source=x#a` 的頁面按複製，寫入 `https://taiwan.md/terminology/internet/`，狀態列顯示「已複製！」                    |
+| 別名跳轉       | `/terminology/internet/` 落地在 `/terminology/網際網路/`                                                                       |
+| 原生分享鈕     | 瀏覽器有 `navigator.share` 才出現；Chrome 桌機版（macOS／Windows）也支援，所以桌機 Chrome 也看得到，按下去叫系統分享表         |
+| 測試與閘門     | `test:contracts`（含新增兩項）、`npm test`、UI／模板語言閘門、埋點稽核、別名登記檔 `--check` 皆通過                            |
+
+截圖：[desktop-term-share.png](share-copy-ux-2026-12-10/desktop-term-share.png)、[mobile-term-share.png](share-copy-ux-2026-12-10/mobile-term-share.png)（〈網際網路〉詞條頁）。
+
+用語別名的英文來自翻譯產線的釋義，品質跟釋義一樣：大多貼切，少數偏直譯（例：〈儲存格〉→ `storage-slot`）。別名凍住之後不會跟著釋義修正而變；覺得哪一條難看，手改登記檔、舊的那條留著不刪就好。
