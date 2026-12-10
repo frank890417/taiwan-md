@@ -50,6 +50,9 @@ const en = {
   'tools.site.converter.title': 'Taiwan Mandarin term converter',
   'tools.site.converter.desc':
     'Paste Chinese text and convert mainland China wording to the terms used in Taiwan.',
+  'tools.site.quiz.title': 'Everyday words quiz',
+  'tools.site.quiz.desc':
+    'Rice-blood cake or pig-blood cake? Everyday words that show where your Mandarin sits in Taiwan, with sources for every answer.',
   'tools.site.data.title': 'Data Taiwan',
   'tools.site.data.desc':
     'Taiwan from 1950 to today in numbers, each one linked to its official source and download.',
@@ -132,16 +135,23 @@ const zhTW: Record<Key, string> = {
   'tools.site.title': '站上其他工具',
   'tools.site.converter.title': '台灣用語轉換器',
   'tools.site.converter.desc': '貼上一段文字，把中國用語換成台灣的說法。',
+  'tools.site.quiz.title': '日常用語測驗',
+  'tools.site.quiz.desc':
+    '米血還是豬血糕？一組日常用語，看你的說法在台灣南北哪邊常見，每題附出處。',
   'tools.site.data.title': '資料台灣',
-  'tools.site.data.desc': '從 1950 年到今天，用數字讀台灣，每個數字都附官方出處與下載。',
+  'tools.site.data.desc':
+    '從 1950 年到今天，用數字讀台灣，每個數字都附官方出處與下載。',
   'tools.site.map.title': '互動地圖',
   'tools.site.map.desc': '在地圖上點一個縣市或地點，讀跟那裡有關的文章。',
   'tools.site.timeline.title': '台灣時間軸',
-  'tools.site.timeline.desc': '從史前到今天，一路捲過台灣的每個時代，每一段都連到深度文章。',
+  'tools.site.timeline.desc':
+    '從史前到今天，一路捲過台灣的每個時代，每一段都連到深度文章。',
   'tools.site.elections.title': '2026 選舉專區',
-  'tools.site.elections.desc': '2026 年 11 月 28 日九合一選舉的候選人、時程與政治獻金。',
+  'tools.site.elections.desc':
+    '2026 年 11 月 28 日九合一選舉的候選人、時程與政治獻金。',
   'tools.site.budget.title': '總預算十年',
-  'tools.site.budget.desc': '中央政府總預算十年：錢怎麼分、哪裡在長、砍在哪、有沒有花掉。',
+  'tools.site.budget.desc':
+    '中央政府總預算十年：錢怎麼分、哪裡在長、砍在哪、有沒有花掉。',
   'tool.openStandalone': '單獨開啟',
   'tool.embed': '嵌入',
   'tool.sources': '資料來源',
@@ -204,17 +214,26 @@ const ja: Record<Key, string> = {
   // 站上既有、不屬於任何專題的工具（/tools/ 的 site 群組，2026-11-10）
   'tools.site.title': 'サイト内のその他のツール',
   'tools.site.converter.title': '台湾用語コンバーター',
-  'tools.site.converter.desc': '文章を貼り付けると、中国の用語を台湾の言い方に置き換えます。',
+  'tools.site.converter.desc':
+    '文章を貼り付けると、中国の用語を台湾の言い方に置き換えます。',
+  'tools.site.quiz.title': '日常用語クイズ',
+  'tools.site.quiz.desc':
+    '「米血」か「豬血糕」か。日常語のクイズで、あなたの言い方が台湾の南北どちらに近いかを出典つきで示します。',
   'tools.site.data.title': 'データで見る台湾',
-  'tools.site.data.desc': '1950 年から現在までの台湾を数字で読む。すべての数字に公式の出典とダウンロード先を付けています。',
+  'tools.site.data.desc':
+    '1950 年から現在までの台湾を数字で読む。すべての数字に公式の出典とダウンロード先を付けています。',
   'tools.site.map.title': 'インタラクティブマップ',
-  'tools.site.map.desc': '地図上の県・市や場所をクリックすると、その土地に関する記事が読めます。',
+  'tools.site.map.desc':
+    '地図上の県・市や場所をクリックすると、その土地に関する記事が読めます。',
   'tools.site.timeline.title': '台湾の歩み',
-  'tools.site.timeline.desc': '先史から現在まで、台湾の各時代をスクロールでたどり、それぞれの記事へ進めます。',
+  'tools.site.timeline.desc':
+    '先史から現在まで、台湾の各時代をスクロールでたどり、それぞれの記事へ進めます。',
   'tools.site.elections.title': '2026 統一地方選',
-  'tools.site.elections.desc': '2026 年 11 月 28 日の統一地方選挙の候補者、日程、政治献金。',
+  'tools.site.elections.desc':
+    '2026 年 11 月 28 日の統一地方選挙の候補者、日程、政治献金。',
   'tools.site.budget.title': '予算の10年',
-  'tools.site.budget.desc': '中央政府総予算の 10 年：配分、増えた分野、削減、執行状況。',
+  'tools.site.budget.desc':
+    '中央政府総予算の 10 年：配分、増えた分野、削減、執行状況。',
   'tool.openStandalone': '単独ページで開く',
   'tool.embed': '埋め込む',
   'tool.sources': '出典',

@@ -58,7 +58,10 @@ const topicGroups: ToolGroup[] = getTopics()
 // 就退回中文路徑，不產生死鏈。文案在 src/i18n/topics.ts 的 tools.site.*。
 const siteToolDefs = [
   ...(lang === 'zh-TW'
-    ? [{ id: 'converter', path: '/terminology/converter/' } as const]
+    ? ([
+        { id: 'converter', path: '/terminology/converter/' },
+        { id: 'quiz', path: '/terminology/quiz/' },
+      ] as const)
     : []),
   { id: 'data', path: '/data/' },
   { id: 'map', path: '/map/' },

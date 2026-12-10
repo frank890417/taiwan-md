@@ -19,7 +19,7 @@ import { join } from 'node:path';
 import { parse as parseYaml } from 'yaml';
 
 /** /terminology/ 底下的保留路徑，詞條 id 不能蓋掉它們。 */
-export const RESERVED_TERM_IDS = new Set(['converter', 'index']);
+export const RESERVED_TERM_IDS = new Set(['converter', 'index', 'quiz']);
 
 /** 中國說法清洗：去全形／半形括號註解，有 / 取第一個。 */
 export function cleanChina(raw) {

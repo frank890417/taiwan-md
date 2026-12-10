@@ -1,0 +1,184 @@
+# 日常用語測驗（/terminology/quiz/）第一輪題庫
+#
+# 設計：reports/word-map-quiz-spec-2026-12-10.md（v0.2，2026-12-10 哲宇定調：
+# 以詞庫為主、日常用語、先做第一版、跟清大「台灣用詞地圖」問卷重疊沒關係）。
+#
+# 兩類題目：
+#   cross  — 兩岸說法。`term` 指 data/terminology/ 的檔名（不含 .yaml），
+#            頁面建站時讀該詞條，連結與台灣／中國說法都從詞條來，這裡不重寫。
+#            `options` 的 side：tw＝詞條的台灣說法、cn＝詞條的中國說法。
+#   island — 島內說法。每個選項標文獻上的地區（north／south），`sources` 必填，
+#            只收讀過原文核對的出處（2026-12-10 核對）。
+#
+# 第一版不收答案：作答結果只在讀者的瀏覽器算，不送出、不進 GA。
+# 改題、換題就開新一輪（round-2.yaml），不要改這份已上線的題目意思。
+#
+# 第一版刻意沒收的題：
+#   白糖粿／糯米炸、地瓜球／QQ蛋 — 只有自由時報 2019 一個出處說「北部叫糯米炸」
+#   「南部叫 QQ 蛋」，跟清大問卷 2026-12 公開的縣市統計對不上（台北多數也說白糖粿、
+#   台南多數也說地瓜球），出處補到站得住再進下一輪。
+#   出處只有一筆或語意分歧型（三文魚、土豆）的詞條，等詞條補強再進。
+
+round: 1
+version: '2026-12-10'
+
+questions:
+  # ── 島內說法 ─────────────────────────────────────────────
+  - id: rice-blood-cake
+    kind: island
+    prompt: 糯米和豬血做成、蒸熟後切塊或插竹籤，常沾醬油膏、花生粉和香菜的小吃，你叫它？
+    options:
+      - { text: 米血, region: south }
+      - { text: 豬血糕, region: north }
+    explain: 台北多叫「豬血糕」，南台灣較常說「米血」；兩地的做法與沾料也不太一樣。
+    sources:
+      - title: 三立新聞網〈北「豬血糕」南「米血」！傳統小吃名稱大不同〉，2024-07-12
+        url: https://travel.setn.com/News/1497941
+      - title: 自由時報美食〈南北食物大不同！這８種經典美食竟然不一樣？〉，2019-05-18
+        url: https://food.ltn.com.tw/article/9063
+
+  - id: lurou-name
+    kind: island
+    prompt: 白飯淋上滷得軟爛的碎豬肉和滷汁，你叫它？
+    options:
+      - { text: 滷肉飯, region: north }
+      - { text: 肉燥飯, region: south }
+    explain: 教育部《臺灣台語常用詞辭典》：這道碎肉淋飯，臺灣中北部叫「滷肉飯」，南部慣稱「肉燥飯」。
+    sources:
+      - title: 教育部《臺灣台語常用詞辭典》「滷肉飯」
+        url: https://sutian.moe.edu.tw/zh-hant/su/10581/
+      - title: 教育部《臺灣台語常用詞辭典》「肉燥飯」
+        url: https://sutian.moe.edu.tw/zh-hant/su/28609/
+      - title: 遠見《城市學》轉載網路溫度計〈南北食物大戰TOP10〉，2026-06-11
+        url: https://city.gvm.com.tw/article/130766
+
+  - id: lurou-meaning
+    kind: island
+    prompt: 走進一家小吃店點「滷肉飯」，你預期端上來的是？
+    options:
+      - { text: 碎肉和滷汁淋在白飯上, region: north }
+      - { text: 一整塊滷五花肉配白飯, region: south }
+    explain: 同一個名字，南北指的菜不一樣。教育部辭典記錄：一整塊五花肉配飯，南部多稱「滷肉飯」，中北部叫「炕肉飯」（常寫作焢肉飯、爌肉飯）。
+    sources:
+      - title: 教育部《臺灣台語常用詞辭典》「滷肉飯」第二義
+        url: https://sutian.moe.edu.tw/zh-hant/su/10581/
+      - title: 遠見《城市學》轉載網路溫度計〈南北食物大戰TOP10〉，2026-06-11
+        url: https://city.gvm.com.tw/article/130766
+
+  - id: spring-roll
+    kind: island
+    prompt: 薄餅皮包高麗菜、豆芽、肉和花生粉，捲起來不油炸、直接吃的那一捲，你叫它？
+    options:
+      - { text: 潤餅, region: north }
+      - { text: 春捲, region: south }
+    explain: 北部多叫「潤餅」，炸過的才叫「春捲」；南部常把沒炸的也叫「春捲」，餡料也偏甜、花生粉多。台語則多數地方說「潤餅𩛩」。
+    sources:
+      - title: 自由時報美食〈南北食物大不同！這８種經典美食竟然不一樣？〉，2019-05-18
+        url: https://food.ltn.com.tw/article/9063
+      - title: 遠見《城市學》轉載網路溫度計〈南北食物大戰TOP10〉，2026-06-11
+        url: https://city.gvm.com.tw/article/130766
+      - title: 教育部《臺灣台語常用詞辭典》「潤餅𩛩」詞彙比較
+        url: https://sutian.moe.edu.tw/zh-hant/su/11201/
+
+  - id: zongzi
+    kind: island
+    prompt: 端午節拿到一顆粽子，你心中最「正宗」的是哪一種？
+    options:
+      - { text: 糯米先炒過再蒸，米粒分明像油飯, region: north }
+      - { text: 生糯米包好下鍋水煮，口感軟黏, region: south }
+    explain: 這題問的是同一個名字底下的兩種做法：北部粽多先炒後蒸，南部粽多用生米水煮，中部則有人融合兩種做法。
+    sources:
+      - title: 自由時報美食〈南北食物大不同！這８種經典美食竟然不一樣？〉，2019-05-18
+        url: https://food.ltn.com.tw/article/9063
+      - title: 遠見《城市學》轉載網路溫度計〈南北食物大戰TOP10〉，2026-06-11
+        url: https://city.gvm.com.tw/article/130766
+
+  # ── 兩岸說法（從詞庫出題）────────────────────────────────
+  - id: taxi
+    kind: cross
+    term: 計程車
+    prompt: 趕時間，在路邊招一台黃色的車，你會說：「我搭＿＿過去。」
+    options:
+      - { text: 計程車, side: tw }
+      - { text: 出租車, side: cn }
+
+  - id: bus
+    kind: cross
+    term: 公車
+    prompt: 在站牌等、一路停靠很多站的大型車，你會說：「我每天搭＿＿上學。」
+    options:
+      - { text: 公車, side: tw }
+      - { text: 公交車, side: cn }
+
+  - id: metro
+    kind: cross
+    term: 捷運
+    prompt: 城市裡在地底下跑、幾分鐘就來一班的列車，你平常叫它？
+    options:
+      - { text: 捷運, side: tw }
+      - { text: 地鐵, side: cn }
+
+  - id: lunchbox
+    kind: cross
+    term: 便當
+    prompt: 一個盒子裝白飯、三樣菜和一塊排骨，外帶回辦公室吃的那種，你叫它？
+    options:
+      - { text: 便當, side: tw }
+      - { text: 盒飯, side: cn }
+
+  - id: gas
+    kind: cross
+    term: 瓦斯
+    prompt: 爐子點不著火，你會說：「家裡的＿＿用完了。」
+    options:
+      - { text: 瓦斯, side: tw }
+      - { text: 煤氣, side: cn }
+
+  - id: video
+    kind: cross
+    term: 影片
+    prompt: 「我昨天在 YouTube 看了一部很好笑的＿＿。」
+    options:
+      - { text: 影片, side: tw }
+      - { text: 視頻, side: cn }
+
+  - id: like
+    kind: cross
+    term: 按讚
+    prompt: 看到朋友的貼文，你會順手幫他＿＿。
+    options:
+      - { text: 按讚, side: tw }
+      - { text: 點贊, side: cn }
+
+  - id: quality
+    kind: cross
+    term: 品質
+    prompt: 「這家店的鍋子用了十年都沒壞，＿＿真的很好。」
+    options:
+      - { text: 品質, side: tw }
+      - { text: 質量, side: cn }
+    note: 物理學上的 mass，台灣也叫「質量」；這題問的是東西好不好的那個意思。
+
+  - id: instant-noodles
+    kind: cross
+    term: 泡麵
+    prompt: 熱水一沖、等三分鐘就能吃的麵，你叫它？
+    options:
+      - { text: 泡麵, side: tw }
+      - { text: 方便麵, side: cn }
+
+  - id: tomato
+    kind: cross
+    term: 番茄
+    prompt: 紅紅的、可以拿來炒蛋的那種果實，你叫它？
+    options:
+      - { text: 番茄, side: tw }
+      - { text: 西紅柿, side: cn }
+
+  - id: pineapple
+    kind: cross
+    term: 鳳梨
+    prompt: 外皮一格一格有刺、頭頂長一叢葉子的黃色水果，你叫它？
+    options:
+      - { text: 鳳梨, side: tw }
+      - { text: 菠蘿, side: cn }
