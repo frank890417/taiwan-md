@@ -1,0 +1,27 @@
+---
+/**
+ * AliasGate — 同一個動態路由同時發正本頁與英文別名頁時用：
+ * 傳了 alias 就只輸出別名跳轉殼（AliasRedirect），否則輸出 slot 裡的正本頁。
+ *
+ * 為什麼不直接在頁面寫 `{alias ? <AliasRedirect/> : <Layout>…</Layout>}`：
+ * Astro 的運算式裡不准有 `<!-- -->` 註解，用語詞條頁通篇都是這種註解。包一層
+ * 元件，slot 沒被輸出時裡面的內容也不會渲染，頁面本體一行都不用改。
+ * 使用者：src/pages/terminology/[id].astro。
+ */
+import AliasRedirect from './AliasRedirect.astro';
+
+interface Props {
+  alias?: {
+    to: string;
+    from: string;
+    title?: string;
+    description?: string;
+    image: string;
+    ogType?: 'article' | 'website';
+  };
+}
+
+const { alias } = Astro.props;
+---
+
+{alias ? <AliasRedirect {...alias} /> : <slot />}

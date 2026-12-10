@@ -120,3 +120,44 @@ export function articleShareUrl(
   else recordDep('config/article-aliases.json');
   return alias ? `${SITE_URL}/${alias}/` : canonical;
 }
+
+// ── 用語頁 ──────────────────────────────────────────────────────────────────
+// 詞條 id → 別名 key「terminology/<alias-slug>」。登記檔 config/terminology-aliases.json，
+// 產生器 scripts/core/generate-terminology-aliases.mjs（同樣只增不改）。
+let _termAliasById: Map<string, string> | null = null;
+
+function termAliasById(): Map<string, string> {
+  if (_termAliasById) return _termAliasById;
+  _termAliasById = untracked('share-url:terminology-aliases', () => {
+    const map = new Map<string, string>();
+    try {
+      const registry: Record<string, string> = JSON.parse(
+        readFileSync(
+          resolve(process.cwd(), 'config/terminology-aliases.json'),
+          'utf-8',
+        ),
+      );
+      for (const [key, id] of Object.entries(registry)) {
+        const slug = key.slice('terminology/'.length);
+        if (!key.startsWith('terminology/') || !URL_SAFE_SLUG.test(slug)) {
+          continue;
+        }
+        if (!map.has(id)) map.set(id, key);
+      }
+    } catch {
+      // 登記檔讀不到就退回 canonical，不擋 build。
+    }
+    return map;
+  });
+  return _termAliasById;
+}
+
+/** 用語頁的分享網址：中文詞條有英文別名就送別名，其餘送編碼後的 canonical。 */
+export function termShareUrl(id: string): string {
+  const canonical = canonicalUrl(`/terminology/${id}/`);
+  if (!PREFER_ALIAS || ASCII_ONLY.test(id)) return canonical;
+  const alias = termAliasById().get(id);
+  if (alias) recordJsonKey('config/terminology-aliases.json', alias);
+  else recordDep('config/terminology-aliases.json');
+  return alias ? `${SITE_URL}/${alias}/` : canonical;
+}

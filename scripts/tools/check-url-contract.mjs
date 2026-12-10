@@ -452,17 +452,20 @@ function main() {
   // 存在），要防的是反向風險：把側門公告成正門，讓 Google 把同一篇文章當兩個
   // URL 收。「永不公告」寫在產生器註解裡是自律，寫在這裡才是閘門
   // （REFLEXES #15：memory 是自律，canonical gate 才是閘門）。
+  // 2026-12-10 share-copy-ux：用語頁英文別名（config/terminology-aliases.json）一起管。
   const aliasSet = new Set();
-  try {
-    const raw = readFileSync(
-      join(process.cwd(), 'config/article-aliases.json'),
-      'utf-8',
-    );
-    for (const key of Object.keys(JSON.parse(raw))) {
-      aliasSet.add(normalizeForLookup(`/${key}/`));
+  for (const registry of [
+    'config/article-aliases.json',
+    'config/terminology-aliases.json',
+  ]) {
+    try {
+      const raw = readFileSync(join(process.cwd(), registry), 'utf-8');
+      for (const key of Object.keys(JSON.parse(raw))) {
+        aliasSet.add(normalizeForLookup(`/${key}/`));
+      }
+    } catch {
+      /* registry 不存在（fork / 還沒跑產生器）→ 這份無事可做 */
     }
-  } catch {
-    /* registry 不存在（fork / 還沒跑產生器）→ 這節無事可做 */
   }
   const aliasLeaks = [];
   if (aliasSet.size) {

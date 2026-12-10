@@ -32,7 +32,7 @@ import matter from 'gray-matter';
 import ArticleTemplate from '../../templates/article.template.astro';
 import { CATEGORY_FOLDERS } from '../../config/categories.mjs';
 import { recordDep, recordJsonKey } from '../../utils/build-deps';
-import { withBrand } from '../../utils/pageTitle';
+import AliasRedirect from '../../components/AliasRedirect.astro';
 import {
   buildGitInfoCache,
   emptyGitInfo,
@@ -198,15 +198,9 @@ type Props = Omit<
 const props = Astro.props;
 const { category, slug } = Astro.params;
 
-// 別名頁：0 秒轉址殼。刻意不用 Astro 內建的 `redirects` 設定——它產出的是
-// `content="2;url=..."`，白畫面停兩秒。一個我們主動請人拿去分享的網址，
-// 不該讓人先看兩秒的「Redirecting to」。
+// 別名頁：0 秒轉址殼，自帶分享卡片欄位。做法與理由在 src/components/AliasRedirect.astro。
 const aliasTo: string | undefined = props.aliasTo;
 const aliasMeta = props.aliasMeta;
-const aliasOgTitle = aliasMeta?.title ? withBrand(aliasMeta.title) : '';
-// SEO.astro 的 canonical 對 CJK slug 也是 encodeURI + trailing slash，這裡跟它
-// 對齊；兩邊算出不同形式的話，Google 眼中就是兩個 URL。
-const aliasTarget = aliasTo ? encodeURI(aliasTo) : '';
 // 頁面輸入帳：別名頁依賴別名登記檔裡自己那一筆、它指向的中文文章檔（存在與否，
 // 以及 frontmatter 的標題與摘要，卡片欄位用），還有那篇的逐篇分享圖（有就用）。
 if (aliasTo) {
@@ -221,62 +215,13 @@ if (aliasTo) {
 
 {
   aliasTo ? (
-    <html lang="zh-Hant-TW">
-      <head>
-        <meta charset="utf-8" />
-        <title>{`Redirecting to: ${aliasTo}`}</title>
-        <meta http-equiv="refresh" content={`0;url=${aliasTarget}`} />
-        <meta name="robots" content="noindex, follow" />
-        <link rel="canonical" href={`https://taiwan.md${aliasTarget}`} />
-        {/* 分享卡片：og:url 指回中文 canonical，Facebook 會把分享數併到正本。 */}
-        {aliasOgTitle && (
-          <>
-            <meta property="og:type" content="article" />
-            <meta property="og:site_name" content="Taiwan.md" />
-            <meta property="og:locale" content="zh_TW" />
-            <meta
-              property="og:url"
-              content={`https://taiwan.md${aliasTarget}`}
-            />
-            <meta property="og:title" content={aliasOgTitle} />
-            <meta
-              property="og:description"
-              content={aliasMeta?.description ?? ''}
-            />
-            <meta
-              property="og:image"
-              content={`https://taiwan.md${aliasMeta!.image}`}
-            />
-            <meta property="og:image:width" content="1200" />
-            <meta property="og:image:height" content="630" />
-            <meta name="twitter:card" content="summary_large_image" />
-            <meta name="twitter:title" content={aliasOgTitle} />
-            <meta
-              name="twitter:description"
-              content={aliasMeta?.description ?? ''}
-            />
-            <meta
-              name="twitter:image"
-              content={`https://taiwan.md${aliasMeta!.image}`}
-            />
-          </>
-        )}
-        {/* 跳轉前把外站來源交給落地頁（Layout.astro 的 gtag config 讀走）。
-            location.replace 之後落地頁的 document.referrer 會變成這個別名頁，
-            GA4 把自家網域當成非來源，從 X／Threads 點進來的人會被記成直接流量。
-            跳轉時帶上 ?query 與 #段落，別名網址上的 utm_ 參數才不會在這一跳消失。 */}
-        <script
-          is:inline
-          set:html={`try{var r=document.referrer;if(r&&r.indexOf(location.origin)!==0)sessionStorage.setItem('twmd:alias-ref',JSON.stringify({ref:r,from:location.pathname}))}catch(e){}location.replace(${JSON.stringify(aliasTarget)}+location.search+location.hash)`}
-        />
-      </head>
-      <body>
-        <a href={aliasTarget}>
-          Redirecting from <code>{`/${category}/${slug}/`}</code> to{' '}
-          <code>{aliasTo}</code>
-        </a>
-      </body>
-    </html>
+    <AliasRedirect
+      to={aliasTo}
+      from={`/${category}/${slug}/`}
+      title={aliasMeta?.title}
+      description={aliasMeta?.description}
+      image={aliasMeta?.image ?? '/images/og/zh-TW.jpg'}
+    />
   ) : (
     <ArticleTemplate {...props} category={category!} slug={slug!} />
   )

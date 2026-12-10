@@ -7,13 +7,23 @@
  *   1. canonicalUrl 對原始中文與已編碼的寫法給同一個結果，不會雙重編碼
  *   2. 每一篇中文文章的分享網址都是 ASCII（有別名用別名，否則用編碼網址）
  *   3. 外語文章送自己語言的網址，不被換成中文別名
+ *   4. 每一個用語詞條頁的分享網址都是 ASCII（2026-12-10 用語頁英文別名）
+ *   5. 用語別名登記檔：格式合法、不撞真實詞條 id 或保留路徑、指向的詞條都存在
  */
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { readdirSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { canonicalUrl, articleShareUrl } from '../src/utils/share-url.ts';
+import {
+  canonicalUrl,
+  articleShareUrl,
+  termShareUrl,
+} from '../src/utils/share-url.ts';
+import {
+  loadTerminology,
+  RESERVED_TERM_IDS,
+} from '../src/utils/terminology-load.mjs';
 import { CATEGORY_FOLDERS } from '../src/config/categories.mjs';
 
 const ASCII = /^[\x21-\x7E]+$/;
@@ -62,5 +72,44 @@ test('中文文章有別名就送別名，外語文章送自己語言的網址',
   assert.equal(
     articleShareUrl('ja', 'culture', 'taiwan-indigenous-mythology'),
     'https://taiwan.md/ja/culture/taiwan-indigenous-mythology/',
+  );
+});
+
+test('每一個用語詞條頁的分享網址都是 ASCII、有結尾斜線', async () => {
+  const entries = await loadTerminology('data/terminology');
+  assert.ok(entries.length > 2000, `只讀到 ${entries.length} 個詞條`);
+  const bad = entries
+    .map((e) => [e.id, termShareUrl(e.id)])
+    .filter(
+      ([, url]) =>
+        !ASCII.test(url) ||
+        !url.startsWith('https://taiwan.md/terminology/') ||
+        !url.endsWith('/') ||
+        url.includes('%25'),
+    )
+    .map(([id, url]) => `${id} → ${url}`);
+  assert.deepEqual(bad, []);
+});
+
+test('用語別名登記檔：格式合法、不撞真實詞條、指向的詞條都存在', async () => {
+  const registry = JSON.parse(
+    readFileSync('config/terminology-aliases.json', 'utf-8'),
+  );
+  const entries = await loadTerminology('data/terminology');
+  const ids = new Set(entries.map((e) => e.id));
+  const idLower = new Set(entries.map((e) => e.id.toLowerCase()));
+  const problems = [];
+  for (const [key, id] of Object.entries(registry)) {
+    const slug = key.replace(/^terminology\//, '');
+    if (!key.startsWith('terminology/') || !/^[a-z0-9-]+$/.test(slug))
+      problems.push(`格式：${key}`);
+    if (idLower.has(slug) || RESERVED_TERM_IDS.has(slug))
+      problems.push(`撞真實詞條：${key}`);
+    if (!ids.has(id)) problems.push(`指向不存在的詞條：${key} → ${id}`);
+  }
+  assert.deepEqual(problems, []);
+  assert.equal(
+    termShareUrl('128位元'),
+    'https://taiwan.md/terminology/128-bits/',
   );
 });

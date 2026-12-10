@@ -1,0 +1,85 @@
+---
+/**
+ * AliasRedirect — 英文別名頁：0 秒跳回中文正本的殼，自帶分享卡片欄位。
+ *
+ * 使用者：文章別名（src/pages/[category]/[slug].astro，登記檔 config/article-aliases.json）、
+ * 用語別名（src/pages/terminology/[id].astro，登記檔 config/terminology-aliases.json）。
+ * 分享鈕與複製鈕送出的就是這些別名網址（src/utils/share-url.ts），所以這個殼是
+ * 讀者在 X／Threads／LINE 上第一眼看到的卡片來源。
+ *
+ * 三件事（reports/share-copy-ux-2026-12-10.md）：
+ * 1. 卡片欄位跟正本頁逐字相同，og:url 指回正本。X 與 iMessage 不跟 meta-refresh，
+ *    殼上沒有這組欄位就是空白卡；Facebook 依 og:url 把分享數併回正本。
+ * 2. 跳轉前把外站來源存進 sessionStorage，Layout.astro 的 gtag 用 page_referrer 補回；
+ *    location.replace 之後落地頁的 referrer 會變成這個殼，GA4 會把社群流量記成直接流量。
+ * 3. 跳轉時帶上 ?query 與 #段落，別名網址上的 utm_ 參數不會在這一跳消失。
+ *
+ * 刻意不用 Astro 內建的 `redirects`：它產出 `content="2;url=..."`，白畫面停兩秒。
+ */
+import { withBrand } from '../utils/pageTitle';
+
+interface Props {
+  /** 正本路徑（未編碼，例：/culture/原住民神話/） */
+  to: string;
+  /** 這個別名自己的路徑，只用在殼的連結文字 */
+  from: string;
+  /** 正本的頁面標題（不含品牌後綴） */
+  title?: string;
+  description?: string;
+  /** 分享圖路徑（站內絕對路徑，已編碼） */
+  image: string;
+  ogType?: 'article' | 'website';
+}
+
+const {
+  to,
+  from,
+  title,
+  description = '',
+  image,
+  ogType = 'article',
+} = Astro.props;
+// 跟 SEO.astro 的 canonical 同形：encodeURI + 結尾斜線。兩邊不同形，Google 會當兩個網址。
+const target = encodeURI(to.endsWith('/') ? to : `${to}/`);
+const canonical = `https://taiwan.md${target}`;
+const ogTitle = title ? withBrand(title) : '';
+const imageUrl = `https://taiwan.md${image}`;
+---
+
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <title>{ogTitle || `Redirecting to: ${to}`}</title>
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href={canonical} />
+    {
+      ogTitle && (
+        <>
+          <meta property="og:type" content={ogType} />
+          <meta property="og:site_name" content="Taiwan.md" />
+          <meta property="og:locale" content="zh_TW" />
+          <meta property="og:url" content={canonical} />
+          <meta property="og:title" content={ogTitle} />
+          <meta property="og:description" content={description} />
+          <meta property="og:image" content={imageUrl} />
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
+          <meta name="twitter:card" content="summary_large_image" />
+          <meta name="twitter:title" content={ogTitle} />
+          <meta name="twitter:description" content={description} />
+          <meta name="twitter:image" content={imageUrl} />
+        </>
+      )
+    }
+    <script
+      is:inline
+      set:html={`try{var r=document.referrer;if(r&&r.indexOf(location.origin)!==0)sessionStorage.setItem('twmd:alias-ref',JSON.stringify({ref:r,from:location.pathname}))}catch(e){}location.replace(${JSON.stringify(target)}+location.search+location.hash)`}
+    />
+  </head>
+  <body>
+    <a href={target}>
+      Redirecting from <code>{from}</code> to <code>{to}</code>
+    </a>
+  </body>
+</html>

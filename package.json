@@ -24,7 +24,7 @@
     "prebuild:fork-graph": "python3 scripts/core/generate-fork-graph-data.py",
     "prebuild:spores": "python3 scripts/tools/generate-spore-records.py && python3 scripts/tools/generate-dashboard-spores.py",
     "prebuild:buildperf": "node scripts/core/extract-build-perf.mjs --runs 30 || true",
-    "prebuild:aliases": "node scripts/core/generate-article-aliases.mjs",
+    "prebuild:aliases": "node scripts/core/generate-article-aliases.mjs && node scripts/core/generate-terminology-aliases.mjs",
     "prebuild:langswitch": "node scripts/core/generate-lang-switch-map.mjs",
     "prebuild:og": "node scripts/core/generate-og-images.mjs",
     "prebuild:i18n": "bash scripts/tools/i18n-coverage-audit.sh --json-out public/api/dashboard-i18n.json",
