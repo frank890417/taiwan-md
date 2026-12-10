@@ -1,0 +1,20 @@
+id: '腦力激盪'
+category: business
+subcategory: 職場與商業
+fork_type: B
+display:
+  taiwan: '腦力激盪'
+  china: '頭腦風暴'
+english: 'brainstorming'
+etymology:
+  origin: '群體透過互相討論，激出大量想法與對策的思考方式。《兩岸常用詞典》把「頭腦風暴」標為大陸用語，釋義註明臺灣即「腦力激盪」。教育部國語辭典收「腦力激盪」，例句為「以腦力激盪來解決問題，常可以獲得更多新穎、有創意性的意見」。'
+status: stable
+notes: |
+  教育部國語辭典簡編本收「腦力激盪」，例句是「以腦力激盪來解決問題，常可以獲得更多新穎、有創意性的意見」。
+sources:
+  - 'https://www.moedict.tw/~%E9%A0%AD%E8%85%A6%E9%A2%A8%E6%9A%B4.json'
+  - 'https://www.moedict.tw/~%E8%85%A6%E5%8A%9B%E6%BF%80%E7%9B%AA.json'
+  - 'https://pedia.cloud.edu.tw/Entry/Detail/?title=%E8%85%A6%E5%8A%9B%E6%BF%80%E7%9B%AA'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

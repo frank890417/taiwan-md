@@ -70,17 +70,20 @@ const ALLOWED_FAMILIES = new Set([
 // 所以判準不是家族，是所有權：source 出現在別名 registry = 別名頁會服務它，
 // 這裡就不要再發一份 Astro redirect。兩邊都發的話 Astro `redirects` 會贏，
 // 而它的內建殼目標少了尾斜線，讀者多吃一跳。REFLEXES #38 混維度。
+// 2026-12-10：用語頁英文別名（config/terminology-aliases.json）同樣讓路。
 function loadAliasOwnedPaths() {
-  const p = join(REPO, 'config/article-aliases.json');
-  if (!existsSync(p)) return new Set();
-  try {
-    return new Set(
-      Object.keys(JSON.parse(readFileSync(p, 'utf-8'))).map((k) => `/${k}`),
-    );
-  } catch (err) {
-    console.warn('   ⚠️  article-aliases.json 讀取失敗，本次不排除別名：', err);
-    return new Set();
+  const owned = new Set();
+  for (const name of ['article-aliases.json', 'terminology-aliases.json']) {
+    const p = join(REPO, 'config', name);
+    if (!existsSync(p)) continue;
+    try {
+      for (const k of Object.keys(JSON.parse(readFileSync(p, 'utf-8'))))
+        owned.add(`/${k}`);
+    } catch (err) {
+      console.warn(`   ⚠️  ${name} 讀取失敗，本次不排除這份別名：`, err);
+    }
   }
+  return owned;
 }
 const ALIAS_OWNED = loadAliasOwnedPaths();
 const isAliasOwned = (source) =>

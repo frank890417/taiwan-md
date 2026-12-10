@@ -1,0 +1,20 @@
+id: '扮家家酒'
+category: daily
+subcategory: 日常生活
+fork_type: B
+display:
+  taiwan: '扮家家酒 / 家家酒'
+  china: '過家家'
+english: 'playing house'
+etymology:
+  origin: '小孩各自扮演家中成員、用簡單道具模擬日常生活的遊戲。《兩岸常用詞典》標「過家家」為大陸用語，臺灣說「扮家家酒」或「家家酒」。教育部國語辭典的例句是「小華、小明正在院子裡扮家家酒哩！」。兩邊的說法在構詞上完全不同，臺灣版保留了「酒」字。'
+status: stable
+notes: |
+  教育部國語辭典的重編本與簡編本都收「扮家家酒」，例句「小華、小明正在院子裡扮家家酒哩！」。
+sources:
+  - 'https://www.moedict.tw/~%E9%81%8E%E5%AE%B6%E5%AE%B6.json'
+  - 'https://www.moedict.tw/~%E6%89%AE%E5%AE%B6%E5%AE%B6%E9%85%92.json'
+  - 'https://pedia.cloud.edu.tw/Entry/Detail/?title=%E6%89%AE%E5%AE%B6%E5%AE%B6%E9%85%92'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

@@ -1,0 +1,24 @@
+id: '辦公大樓'
+category: business
+subcategory: 職場與商業
+fork_type: B
+display:
+  taiwan: '辦公大樓'
+  china: '寫字樓'
+english: 'office building'
+etymology:
+  origin: '《兩岸常用詞典》把「寫字樓」標為大陸用語，釋義是提供機關、企業單位辦理行政事務的建築物，並註明臺灣即「辦公大樓」。台灣的政府與一般文字直接以「辦公大樓」稱呼這類建築，行政院官網介紹中興新村舊省府建築時，就寫它成為「行政院辦公大樓」。兩邊指的是同一種建物，差在一邊用「寫字」這個動作命名，一邊用「辦公」加「大樓」的組合。'
+status: stable
+notes: |
+  「寫字樓」在香港粵語也通行，有可能是從港澳進入中國普通話，這點還沒查到文獻，列為待查。
+pending_verification:
+  question: '「寫字樓」是不是從香港粵語進入中國普通話（港澳源）？'
+  needs: '粵語辭典或語言學論文對「寫字樓」詞源的記載。'
+  opened: '2026-12-10'
+sources:
+  - 'https://www.moedict.tw/~%E5%AF%AB%E5%AD%97%E6%A8%93.json'
+  - 'https://www.moedict.tw/~%E8%BE%A6%E5%85%AC%E5%A4%A7%E6%A8%93.json'
+  - 'https://www.ey.gov.tw/Eyvisit/43BB616A2E73BAA8'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

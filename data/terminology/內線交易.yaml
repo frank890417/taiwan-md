@@ -1,0 +1,20 @@
+id: '內線交易'
+category: business
+subcategory: 金融
+fork_type: B
+display:
+  taiwan: '內線交易'
+  china: '內幕交易'
+english: 'insider trading'
+etymology:
+  origin: '利用未公開的重大消息買賣股票牟利的違法行為。《兩岸常用詞典》把「內幕交易」標為大陸用語，釋義註明臺灣即「內線交易」。台灣檢調新聞與起訴書稿沿用「內線交易」，並連到證券交易法的禁止規定。'
+status: stable
+notes: |
+  台灣《證券交易法》禁止的行為，新聞與起訴書都稱「內線交易」；口語的「內幕消息」是另一個詞，不在這組對照裡。
+sources:
+  - 'https://www.moedict.tw/~%E5%85%A7%E5%B9%95%E4%BA%A4%E6%98%93.json'
+  - 'https://www.moedict.tw/~%E5%85%A7%E7%B7%9A%E4%BA%A4%E6%98%93.json'
+  - 'https://www.cna.com.tw/news/asoc/202503120107.aspx'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

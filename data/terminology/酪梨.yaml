@@ -1,0 +1,20 @@
+id: '酪梨'
+category: food
+subcategory: 飲食
+fork_type: B
+display:
+  taiwan: '酪梨'
+  china: '鱷梨'
+english: 'avocado'
+etymology:
+  origin: '果皮粗厚、果肉綿密的熱帶水果。《兩岸常用詞典》把「鱷梨」標為大陸用語，釋義註明臺灣即「酪梨」。台灣農糧署的新聞稿稱國產酪梨，並談在地鮮採的優勢。'
+status: stable
+notes: |
+  台灣農業部農糧署的新聞稿稱「國產酪梨」。
+sources:
+  - 'https://www.moedict.tw/~%E9%B1%B7%E6%A2%A8.json'
+  - 'https://www.moedict.tw/~%E9%85%AA%E6%A2%A8.json'
+  - 'https://crb.afa.gov.tw/index.php?article_id=30638&code=list&flag=detail&ids=16'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

@@ -26,13 +26,28 @@ interface Props {
   yearsLabel: string;
   title: string;
   subtitle: string;
+  /** 回目：兩行對句，資料裡用換行分開；沒有就不畫 */
+  huimu?: string;
   intro: string;
   eventsLabel: string;
   events: { year: string; title: string; desc: string; href?: string }[];
 }
 
-const { id, num, yearsLabel, title, subtitle, intro, eventsLabel, events } =
-  Astro.props;
+const {
+  id,
+  num,
+  yearsLabel,
+  title,
+  subtitle,
+  huimu,
+  intro,
+  eventsLabel,
+  events,
+} = Astro.props;
+const huimuLines = (huimu || '')
+  .split('\n')
+  .map((t) => t.trim())
+  .filter(Boolean);
 
 // ── 年份欄寬 ───────────────────────────────────────────────────────────
 // 模組預設 3.6em，放不下「約 3 萬年前」「c. 30,000 BP」「Edad del Hierro」。
@@ -89,6 +104,11 @@ const renderSlot = async (name: string) =>
 const sideHtml = await renderSlot('side');
 const bodyHtml = await renderSlot('default');
 const hasSide = sideHtml.length > 0;
+// 導言可以分段：資料裡用一個空行（\n\n）隔開，每段一個 <p>
+const introParas = (intro || '')
+  .split(/\n\s*\n/)
+  .map((t) => t.trim())
+  .filter(Boolean);
 const hasLead = Boolean(intro) || hasEvents || hasSide;
 const hasBody = bodyHtml.length > 0;
 ---
@@ -100,6 +120,15 @@ const hasBody = bodyHtml.length > 0;
       {yearsLabel && <p class="tl-chapter-years">{yearsLabel}</p>}
       <h2 class="tl-chapter-title">{title}</h2>
       {subtitle && <p class="tl-chapter-subtitle">{subtitle}</p>}
+      {
+        huimuLines.length > 0 && (
+          <p class="tl-chapter-huimu">
+            {huimuLines.map((line) => (
+              <span>{line}</span>
+            ))}
+          </p>
+        )
+      }
     </hgroup>
   </header>
 
@@ -113,7 +142,13 @@ const hasBody = bodyHtml.length > 0;
           },
         ]}
       >
-        {intro && <p class="tl-chapter-intro">{intro}</p>}
+        {introParas.length > 0 && (
+          <div class="tl-chapter-intro">
+            {introParas.map((para) => (
+              <p>{para}</p>
+            ))}
+          </div>
+        )}
         {hasEvents && (
           <div class="tl-chapter-events">
             <h3 class="tl-label">{eventsLabel}</h3>
@@ -229,6 +264,21 @@ const hasBody = bodyHtml.length > 0;
     color: var(--id-ink-1);
     text-wrap: balance;
   }
+  .tl-chapter-huimu {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1.25em;
+    row-gap: 0.15em;
+    margin: 0.6rem 0 0;
+    font-family: var(--font-title);
+    font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+    line-height: 1.6;
+    letter-spacing: 0.04em;
+    color: var(--id-ink-2);
+  }
+  .tl-chapter-huimu > span {
+    display: block;
+  }
   .tl-chapter-subtitle {
     margin: 0.4rem 0 0;
     font-family: var(--font-title);
@@ -256,6 +306,14 @@ const hasBody = bodyHtml.length > 0;
     font-size: 1.05rem;
     line-height: 1.85;
     color: var(--id-ink-1);
+  }
+  .tl-chapter-intro > p {
+    margin: 0;
+    font: inherit;
+    color: inherit;
+  }
+  .tl-chapter-intro > p + p {
+    margin-block-start: 1em;
   }
   .tl-chapter-events {
     min-width: 0;

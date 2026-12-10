@@ -342,7 +342,24 @@ const cfBeaconToken = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
         dataLayer.push(arguments);
       }
       gtag('js', new Date());
-      gtag('config', 'G-JGC5W00N7T');
+      // 從英文別名（/culture/taiwan-indigenous-mythology/）跳進來時，別名頁把
+      // 外站來源存進 sessionStorage（src/pages/[category]/[slug].astro）。只在
+      // 這一頁的 referrer 正是那個別名頁時採用，避免舊值汙染之後的瀏覽。
+      (function () {
+        var cfg = {};
+        try {
+          var raw = sessionStorage.getItem('twmd:alias-ref');
+          if (raw) {
+            sessionStorage.removeItem('twmd:alias-ref');
+            var saved = JSON.parse(raw);
+            var via = location.origin + saved.from;
+            if (saved.ref && document.referrer.indexOf(via) === 0) {
+              cfg.page_referrer = saved.ref;
+            }
+          }
+        } catch (e) {}
+        gtag('config', 'G-JGC5W00N7T', cfg);
+      })();
     </script>
     {/* FOUC fallback (#401): if justfont takes > 800ms, reveal body anyway */}
     <script is:inline>

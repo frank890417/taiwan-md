@@ -1,0 +1,20 @@
+id: '噴射機'
+category: daily
+subcategory: 交通
+fork_type: B
+display:
+  taiwan: '噴射機'
+  china: '噴氣式飛機'
+english: 'jet aircraft'
+etymology:
+  origin: '利用噴射引擎向後噴出高速氣流產生推進力的飛機。《兩岸常用詞典》標「噴氣式飛機」為大陸用語，臺灣稱「噴射機」。兩邊釋義相同，差在「噴氣式」與「噴射」。'
+status: stable
+notes: |
+  引用的中央社句子是外電稿，「噴射機」是台灣編譯的用字。
+sources:
+  - 'https://www.moedict.tw/~%E5%99%B4%E6%B0%A3%E5%BC%8F%E9%A3%9B%E6%A9%9F.json'
+  - 'https://www.moedict.tw/~%E5%99%B4%E5%B0%84%E6%A9%9F.json'
+  - 'https://www.cna.com.tw/news/aopl/202605180009.aspx'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

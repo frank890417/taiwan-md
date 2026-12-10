@@ -1,0 +1,20 @@
+id: '外匯存底'
+category: business
+subcategory: 金融
+fork_type: B
+display:
+  taiwan: '外匯存底'
+  china: '外匯儲備'
+english: 'foreign exchange reserves'
+etymology:
+  origin: '一國中央銀行持有、可隨時兌換外幣的資產總額，通常以美元表示。《兩岸常用詞典》把「外匯儲備」標為大陸用語，臺灣即「外匯存底」，釋義相同，差在「儲備」與「存底」的構詞。中央社報導寫「中央銀行今天公布1月外匯存底為6044.57億美元」。'
+status: stable
+notes: |
+  台灣中央銀行每月公布的數字稱「外匯存底」。
+sources:
+  - 'https://www.moedict.tw/~%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99.json'
+  - 'https://www.moedict.tw/~%E5%A4%96%E5%8C%AF%E5%AD%98%E5%BA%95.json'
+  - 'https://www.cna.com.tw/news/afe/202602050313.aspx'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

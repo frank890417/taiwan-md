@@ -1,0 +1,21 @@
+id: '震央'
+category: daily
+subcategory: 日常生活
+fork_type: B
+auto_convert: false # 中國側字串會出現在台灣正常用詞裡，見 notes
+display:
+  taiwan: '震央'
+  china: '震中'
+english: 'epicenter'
+etymology:
+  origin: '指地震時距離震源最近的地表，即 epicenter。《兩岸常用詞典》把「震中」標為大陸用語，臺灣即「震央」，兩邊釋義相同，差在「中」與「央」的選字。中央氣象署地震報告的參數說明寫「地震震央緯度，以度為單位」。'
+status: stable
+notes: |
+  「震中」也會出現在「地震中」「餘震中」這類台灣正常說法裡，所以不交給轉換器自動取代。
+sources:
+  - 'https://www.moedict.tw/~%E9%9C%87%E4%B8%AD.json'
+  - 'https://www.moedict.tw/~%E9%9C%87%E5%A4%AE.json'
+  - 'https://www.cwa.gov.tw/V8/C/E/EQ/EQ115066-0929-022045.html'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

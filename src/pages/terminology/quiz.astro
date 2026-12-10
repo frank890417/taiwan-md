@@ -1,0 +1,674 @@
+---
+/**
+ * /terminology/quiz/ — 日常用語測驗（用語保存計畫的功能之一，跟 /terminology/converter 並列）
+ *
+ * 設計：reports/word-map-quiz-spec-2026-12-10.md（v0.2）。題庫：data/terminology/_quiz/round-1.yaml。
+ *
+ *   - 兩岸說法題（cross）從詞庫出：台灣／中國說法與詞條連結建站時讀詞條，不在題庫重寫。
+ *   - 島內說法題（island）每個選項標文獻上的南北，附讀過原文的出處。
+ *   - 第一版不收答案：計分全在讀者瀏覽器裡算，不送出、不寫 localStorage、不進 GA。
+ *   - 只有中文頁（跟轉換器一樣），量的是台灣華語的日常說法，翻譯沒有意義。
+ *
+ * 靈感來源：國立清華大學社會語言學課程學生的「台灣用詞地圖」問卷（2026-12），頁面內文致謝。
+ */
+import Layout from '../../layouts/Layout.astro';
+import PageHero from '../../components/PageHero.astro';
+import { readFile } from 'fs/promises';
+import { resolve } from 'path';
+import { parse as parseYaml } from 'yaml';
+import { loadTerminology } from '../../utils/terminology-load.mjs';
+
+interface QuizOption {
+  text: string;
+  region?: 'north' | 'south';
+  side?: 'tw' | 'cn';
+}
+interface QuizSource {
+  title: string;
+  url: string;
+}
+interface QuizQuestion {
+  id: string;
+  kind: 'island' | 'cross';
+  term?: string;
+  prompt: string;
+  options: QuizOption[];
+  explain?: string;
+  note?: string;
+  sources?: QuizSource[];
+}
+
+const termDir = resolve(process.cwd(), 'data/terminology');
+const quizRaw = await readFile(resolve(termDir, '_quiz/round-1.yaml'), 'utf-8');
+const quiz = parseYaml(quizRaw) as { round: number; questions: QuizQuestion[] };
+
+// 兩岸說法題的台灣／中國說法與詞條網址，一律從詞條來（題庫只寫檔名）。
+// 詞條讀不到就讓 build 失敗：題目跟詞庫脫鉤比少一題更糟。
+const entries = await loadTerminology(termDir);
+const byFile = new Map(entries.map((e) => [e.file.replace(/\.yaml$/, ''), e]));
+
+const questions = quiz.questions.map((q) => {
+  if (q.kind !== 'cross') return { ...q, termHref: '', taiwan: '', china: '' };
+  const e = byFile.get(q.term ?? '');
+  if (!e) throw new Error(`[quiz] 題目 ${q.id} 指向的詞條 ${q.term} 不存在`);
+  const tw = q.options.find((o) => o.side === 'tw')?.text;
+  const cn = q.options.find((o) => o.side === 'cn')?.text;
+  if (tw !== e.taiwan || cn !== e.chinaClean) {
+    throw new Error(
+      `[quiz] 題目 ${q.id} 的選項（${tw}／${cn}）跟詞條（${e.taiwan}／${e.chinaClean}）不一致`,
+    );
+  }
+  return {
+    ...q,
+    termHref: `/terminology/${encodeURIComponent(e.id)}`,
+    taiwan: e.taiwan,
+    china: e.chinaClean,
+  };
+});
+
+const islandCount = questions.filter((q) => q.kind === 'island').length;
+const crossCount = questions.length - islandCount;
+const quizJSON = JSON.stringify(questions);
+
+const INSPIRATION_URL =
+  'https://script.google.com/macros/s/AKfycbzPO4AZS8PR4Y0PXPvHv3F6bO2Nd4diBIBoQn1y-_b-Czul3uDpa5R8B2KuwNmQ-QTYEg/exec';
+
+const pageTitle = '日常用語測驗：這個你叫什麼？';
+const pageDesc = `${questions.length} 題日常用語，兩分鐘做完：滷肉飯還是肉燥飯、米血還是豬血糕、影片還是視頻。看你的說法在台灣南北哪邊常見，每題附詞條與出處。台灣用語保存計畫的一部分，答案不會送出。`;
+---
+
+<Layout title={pageTitle} description={pageDesc} readerSettings={true}>
+  <div class="quiz-page flex flex-col">
+    <PageHero
+      bgVariant="solid"
+      bgColor="#13222a"
+      bgTone="dark"
+      titleVariant="inherit"
+      titleSize="md"
+      containerWidth="wide"
+      padding="default"
+    >
+      <Fragment slot="title">
+        這個你叫什麼？
+        <span
+          class="mt-[0.2em] block font-[var(--font-ui,system-ui,sans-serif)] text-[0.45em] font-normal tracking-[0.04em] opacity-[0.65]"
+          >日常用語測驗 · Everyday Words Quiz</span
+        >
+      </Fragment>
+      <Fragment slot="subtitle">
+        {questions.length} 題日常用語，兩分鐘做完。看你的說法在台灣南北哪邊常見，也看看哪些詞兩岸說法不一樣。
+      </Fragment>
+      <div class="mt-6 flex flex-wrap justify-center gap-2">
+        <a
+          href="/terminology"
+          class="inline-flex items-center gap-[0.4rem] whitespace-nowrap rounded-lg border border-white/25 bg-white/10 px-4 py-[0.45rem] text-[0.88rem] font-semibold text-white no-underline hover:border-white/40 hover:bg-white/20 hover:no-underline"
+          >📖 用語保存計畫</a
+        >
+        <a
+          href="/terminology/converter"
+          class="inline-flex items-center gap-[0.4rem] whitespace-nowrap rounded-lg border border-white/25 bg-white/10 px-4 py-[0.45rem] text-[0.88rem] font-semibold text-white no-underline hover:border-white/40 hover:bg-white/20 hover:no-underline"
+          >🔄 用語轉換器</a
+        >
+      </div>
+    </PageHero>
+
+    <div class="quiz-main mx-auto w-full max-w-[720px] px-4 pb-16 pt-8">
+      <!-- 開場 -->
+      <section id="quiz-intro" class="quiz-card">
+        <h2 class="quiz-h2">怎麼玩</h2>
+        <ul class="quiz-list">
+          <li>
+            一共 {questions.length} 題：{islandCount} 題問台灣南北的不同說法，{
+              crossCount
+            }
+            題問兩岸說法不同的日常用語。
+          </li>
+          <li>
+            選你平常最直覺的說法，沒有對錯。兩種都會說就選「兩種都會說」。
+          </li>
+          <li>做完會看到每一題的說明、出處和詞條連結。</li>
+          <li>
+            <strong>答案不會送出。</strong
+            >這是第一版，計分只在你的瀏覽器裡算，關掉頁面就消失。
+          </li>
+        </ul>
+        <button id="quiz-start" type="button" class="quiz-btn-primary"
+          >開始測驗 →</button
+        >
+      </section>
+
+      <!-- 作答 -->
+      <section id="quiz-play" class="quiz-card" hidden>
+        <div class="quiz-progress-row">
+          <span id="quiz-step" class="quiz-step"></span>
+          <span id="quiz-kind" class="quiz-kind"></span>
+        </div>
+        <div class="quiz-progress" aria-hidden="true">
+          <div id="quiz-bar" class="quiz-bar"></div>
+        </div>
+        <h2 id="quiz-prompt" class="quiz-prompt" tabindex="-1"></h2>
+        <div
+          id="quiz-options"
+          class="quiz-options"
+          role="group"
+          aria-labelledby="quiz-prompt"
+        >
+        </div>
+        <button id="quiz-back" type="button" class="quiz-btn-ghost"
+          >← 上一題</button
+        >
+      </section>
+
+      <!-- 結果 -->
+      <section id="quiz-result" hidden>
+        <div class="quiz-card">
+          <p class="quiz-eyebrow">你的結果</p>
+          <h2 id="result-headline" class="quiz-result-title" tabindex="-1"></h2>
+          <p id="result-sub" class="quiz-muted"></p>
+          <div class="quiz-actions">
+            <button id="quiz-share" type="button" class="quiz-btn-primary"
+              >分享結果</button
+            >
+            <button id="quiz-restart" type="button" class="quiz-btn-ghost"
+              >重新作答</button
+            >
+          </div>
+          <p id="share-status" class="quiz-muted" role="status"></p>
+        </div>
+
+        <div class="quiz-card">
+          <h2 class="quiz-h2">島內說法：你跟文獻上的南北說法</h2>
+          <p class="quiz-muted">
+            地區說法來自辭典與媒體整理，不是調查數字；同一個縣市裡本來就各種說法都有，這不是籍貫判定。
+          </p>
+          <ol id="result-island" class="quiz-result-list"></ol>
+        </div>
+
+        <div class="quiz-card">
+          <h2 class="quiz-h2">兩岸說法：這些詞兩邊怎麼說</h2>
+          <p class="quiz-muted">
+            語言彼此滲透是常態。這裡只說明兩邊各自的說法和來歷，點詞條可以看完整的詞源與出處。
+          </p>
+          <ol id="result-cross" class="quiz-result-list"></ol>
+        </div>
+      </section>
+
+      <!-- 說明與致謝（靜態，搜尋引擎與 AI 也讀得到） -->
+      <section class="quiz-card quiz-about">
+        <h2 class="quiz-h2">關於這份測驗</h2>
+        <p>
+          這是 Taiwan.md 用語保存計畫的一部分。兩岸說法的題目從
+          <a href="/terminology">用語詞庫</a>
+          挑日常會遇到的詞，每題連回詞條；島內說法的題目，每個南北說法都附上讀過原文的出處。
+        </p>
+        <p>
+          靈感來自國立清華大學社會語言學課程學生製作的
+          <a href={INSPIRATION_URL} rel="noopener" target="_blank"
+            >「台灣用詞地圖」問卷</a
+          >。那份問卷在 2026 年 12
+          月引起很多人討論南北用語，我們從中得到啟發，題目、說明與頁面都是
+          Taiwan.md 自己做的。
+        </p>
+        <p>
+          第一版不收集任何答案。之後的版本打算加上「跟你同縣市的人怎麼說」，資料會以開放授權公開，屆時會先更新<a
+            href="/privacy">隱私權政策</a
+          >。
+        </p>
+        <details class="quiz-details">
+          <summary>全部題目與出處</summary>
+          <ol class="quiz-all">
+            {
+              questions.map((q) => (
+                <li>
+                  <p class="quiz-all-prompt">{q.prompt}</p>
+                  <p class="quiz-all-options">
+                    選項：{q.options.map((o) => o.text).join('／')}
+                  </p>
+                  {q.kind === 'island' ? (
+                    <Fragment>
+                      <p>{q.explain}</p>
+                      <ul>
+                        {(q.sources ?? []).map((s) => (
+                          <li>
+                            <a href={s.url} rel="noopener" target="_blank">
+                              {s.title}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </Fragment>
+                  ) : (
+                    <p>
+                      台灣多說「{q.taiwan}」，中國多說「{q.china}」。
+                      {q.note}
+                      <a href={q.termHref}>看詞條</a>
+                    </p>
+                  )}
+                </li>
+              ))
+            }
+          </ol>
+        </details>
+      </section>
+    </div>
+  </div>
+
+  <script is:inline define:vars={{ quizJSON }}>
+    (() => {
+      const QUESTIONS = JSON.parse(quizJSON);
+      const BOTH = '__both';
+      const OTHER = '__other';
+      const $ = (id) => document.getElementById(id);
+      const esc = (s) =>
+        String(s ?? '').replace(
+          /[&<>"']/g,
+          (c) =>
+            ({
+              '&': '&amp;',
+              '<': '&lt;',
+              '>': '&gt;',
+              '"': '&quot;',
+              "'": '&#39;',
+            })[c],
+        );
+
+      let idx = 0;
+      let answers = [];
+      // 每題兩個主要選項的順序隨機（避免台灣說法永遠排第一），作答期間固定。
+      let orders = [];
+
+      function shuffle(arr) {
+        const a = arr.slice();
+        for (let i = a.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [a[i], a[j]] = [a[j], a[i]];
+        }
+        return a;
+      }
+
+      function show(id) {
+        ['quiz-intro', 'quiz-play', 'quiz-result'].forEach((s) => {
+          $(s).hidden = s !== id;
+        });
+      }
+
+      function start() {
+        idx = 0;
+        answers = new Array(QUESTIONS.length).fill(null);
+        orders = QUESTIONS.map((q) => shuffle(q.options.map((_, i) => i)));
+        show('quiz-play');
+        render();
+      }
+
+      function render() {
+        const q = QUESTIONS[idx];
+        $('quiz-step').textContent =
+          `第 ${idx + 1} 題／共 ${QUESTIONS.length} 題`;
+        $('quiz-kind').textContent =
+          q.kind === 'island' ? '島內說法' : '兩岸說法';
+        $('quiz-bar').style.width = `${(idx / QUESTIONS.length) * 100}%`;
+        $('quiz-prompt').textContent = q.prompt;
+        const box = $('quiz-options');
+        box.replaceChildren();
+        const choices = orders[idx].map((i) => ({
+          key: String(i),
+          label: q.options[i].text,
+        }));
+        choices.push({ key: BOTH, label: '兩種都會說' });
+        choices.push({ key: OTHER, label: '我用別的說法' });
+        for (const c of choices) {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'quiz-option';
+          if (c.key === BOTH || c.key === OTHER)
+            b.classList.add('quiz-option-minor');
+          if (answers[idx] === c.key) b.classList.add('is-picked');
+          b.textContent = c.label;
+          b.addEventListener('click', () => pick(c.key));
+          box.append(b);
+        }
+        $('quiz-back').hidden = idx === 0;
+        const card = $('quiz-play');
+        if (card.getBoundingClientRect().top < 64)
+          card.scrollIntoView({ block: 'start' });
+        $('quiz-prompt').focus({ preventScroll: true });
+      }
+
+      function pick(key) {
+        answers[idx] = key;
+        if (idx < QUESTIONS.length - 1) {
+          idx += 1;
+          render();
+        } else {
+          finish();
+        }
+      }
+
+      function back() {
+        if (idx > 0) {
+          idx -= 1;
+          render();
+        }
+      }
+
+      function chosenText(q, key) {
+        if (key === BOTH) return '兩種都會說';
+        if (key === OTHER) return '別的說法';
+        return q.options[Number(key)].text;
+      }
+
+      function summarize() {
+        let south = 0;
+        let north = 0;
+        let counted = 0;
+        QUESTIONS.forEach((q, i) => {
+          if (q.kind !== 'island') return;
+          const k = answers[i];
+          if (k === BOTH || k === OTHER || k == null) return;
+          const r = q.options[Number(k)].region;
+          if (r === 'south') south += 1;
+          if (r === 'north') north += 1;
+          counted += 1;
+        });
+        return { south, north, counted };
+      }
+
+      // 標題門檻：至少 3 題計入、南北差 2 題以上才說「偏南／偏北」。
+      // 島內題只有 5 題（滷肉飯兩題問的是同一碗），樣本太少時不下結論。
+      function headline(s) {
+        const total = QUESTIONS.filter((q) => q.kind === 'island').length;
+        const rest = total - s.counted;
+        const restNote =
+          rest > 0 ? `，其餘 ${rest} 題選了兩種都會說或別的說法` : '';
+        if (s.counted === 0) {
+          return {
+            title: '南北說法你都通',
+            sub: `島內說法 ${total} 題你都選了「兩種都會說」或別的說法。`,
+            share: `島內說法 ${total} 題我都選了「兩種都會說」或別的說法。`,
+          };
+        }
+        const diff = s.south - s.north;
+        let title = '你的說法南北都有';
+        if (s.counted >= 3 && diff >= 2) title = '你的說法偏南部';
+        else if (s.counted >= 3 && diff <= -2) title = '你的說法偏北部';
+        return {
+          title,
+          sub: `島內說法 ${total} 題裡，你有 ${s.south} 題用的是文獻上南部常見的說法、${s.north} 題是北部常見的說法${restNote}。`,
+          share: `島內說法 ${total} 題裡，我有 ${s.south} 題用南部常見的說法、${s.north} 題用北部常見的說法。`,
+        };
+      }
+
+      function finish() {
+        $('quiz-bar').style.width = '100%';
+        const s = summarize();
+        const h = headline(s);
+        $('result-headline').textContent = h.title;
+        $('result-sub').textContent = h.sub;
+        $('share-status').textContent = '';
+
+        const island = $('result-island');
+        const cross = $('result-cross');
+        island.replaceChildren();
+        cross.replaceChildren();
+        QUESTIONS.forEach((q, i) => {
+          const li = document.createElement('li');
+          const k = answers[i];
+          const yours = esc(chosenText(q, k));
+          if (q.kind === 'island') {
+            let tag = '';
+            if (k !== BOTH && k !== OTHER && k != null) {
+              const r = q.options[Number(k)].region;
+              tag = r === 'south' ? '文獻上的南部說法' : '文獻上的北部說法';
+            }
+            const srcs = (q.sources || [])
+              .map(
+                (x) =>
+                  `<a href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.title)}</a>`,
+              )
+              .join('；');
+            li.innerHTML =
+              `<p class="quiz-r-q">${esc(q.prompt)}</p>` +
+              `<p class="quiz-r-a">你選：<strong>${yours}</strong>${tag ? `<span class="quiz-tag">${tag}</span>` : ''}</p>` +
+              `<p>${esc(q.explain)}</p>` +
+              `<p class="quiz-r-src">出處：${srcs}</p>`;
+            island.append(li);
+          } else {
+            const note = q.note ? ` ${esc(q.note)}` : '';
+            li.innerHTML =
+              `<p class="quiz-r-q">${esc(q.prompt)}</p>` +
+              `<p class="quiz-r-a">你選：<strong>${yours}</strong></p>` +
+              `<p>台灣多說「${esc(q.taiwan)}」，中國多說「${esc(q.china)}」。${note} ` +
+              `<a href="${esc(q.termHref)}">看「${esc(q.taiwan)}」詞條 →</a></p>`;
+            cross.append(li);
+          }
+        });
+        show('quiz-result');
+        $('result-headline').focus({ preventScroll: false });
+      }
+
+      async function share() {
+        const s = summarize();
+        const h = headline(s);
+        const url = 'https://taiwan.md/terminology/quiz/';
+        const mine = h.title
+          .replace('你的', '我的')
+          .replace('你都通', '我都通');
+        const text = `我做了 Taiwan.md 的日常用語測驗：${mine}。${h.share}你呢？`;
+        try {
+          if (navigator.share) {
+            await navigator.share({
+              title: '這個你叫什麼？日常用語測驗',
+              text,
+              url,
+            });
+            return;
+          }
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+        try {
+          await navigator.clipboard.writeText(`${text} ${url}`);
+          $('share-status').textContent = '已複製分享文字和連結。';
+        } catch {
+          $('share-status').textContent = `請複製這段文字分享：${text} ${url}`;
+        }
+      }
+
+      $('quiz-start').addEventListener('click', start);
+      $('quiz-back').addEventListener('click', back);
+      $('quiz-restart').addEventListener('click', start);
+      $('quiz-share').addEventListener('click', share);
+    })();
+  </script>
+</Layout>
+
+<style>
+  .quiz-page {
+    background: var(--color-bg);
+    color: var(--color-ink);
+  }
+  .quiz-card {
+    scroll-margin-top: 72px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    padding: clamp(1.1rem, 4vw, 1.75rem);
+    margin-bottom: 1.25rem;
+  }
+  .quiz-h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 0 0 0.75rem;
+  }
+  .quiz-list {
+    margin: 0 0 1.25rem;
+    padding-left: 1.2rem;
+    line-height: 1.75;
+  }
+  .quiz-muted {
+    color: var(--color-ink-soft);
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+  .quiz-btn-primary {
+    background: var(--color-accent);
+    color: #fff;
+    border: 0;
+    border-radius: 10px;
+    padding: 0.75rem 1.4rem;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  .quiz-btn-ghost {
+    background: transparent;
+    color: var(--color-ink-soft);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 0.6rem 1.1rem;
+    font-size: 0.92rem;
+    cursor: pointer;
+    margin-top: 1rem;
+  }
+  .quiz-progress-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: var(--color-ink-soft);
+  }
+  .quiz-kind {
+    font-weight: 600;
+    color: var(--color-accent);
+  }
+  .quiz-progress {
+    height: 6px;
+    background: var(--color-border);
+    border-radius: 99px;
+    margin: 0.5rem 0 1.25rem;
+    overflow: hidden;
+  }
+  .quiz-bar {
+    height: 100%;
+    width: 0;
+    background: var(--color-accent);
+    transition: width 0.25s ease;
+  }
+  .quiz-prompt {
+    font-size: clamp(1.15rem, 3.6vw, 1.4rem);
+    line-height: 1.6;
+    font-weight: 700;
+    margin: 0 0 1.25rem;
+    outline: none;
+  }
+  .quiz-options {
+    display: grid;
+    gap: 0.6rem;
+  }
+  .quiz-options :global(.quiz-option) {
+    text-align: left;
+    width: 100%;
+    background: var(--color-bg);
+    color: var(--color-ink);
+    border: 1.5px solid var(--color-border);
+    border-radius: 12px;
+    padding: 0.9rem 1rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      border-color 0.15s,
+      background 0.15s;
+  }
+  .quiz-options :global(.quiz-option:hover),
+  .quiz-options :global(.quiz-option:focus-visible) {
+    border-color: var(--color-accent);
+  }
+  .quiz-options :global(.quiz-option.is-picked) {
+    border-color: var(--color-accent);
+    background: color-mix(in srgb, var(--color-accent) 10%, transparent);
+  }
+  .quiz-options :global(.quiz-option-minor) {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--color-ink-soft);
+  }
+  .quiz-eyebrow {
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    color: var(--color-ink-soft);
+    margin: 0;
+  }
+  .quiz-result-title {
+    font-size: clamp(1.6rem, 6vw, 2.2rem);
+    font-weight: 800;
+    margin: 0.3rem 0 0.5rem;
+    outline: none;
+  }
+  .quiz-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    align-items: center;
+    margin-top: 1rem;
+  }
+  .quiz-actions .quiz-btn-ghost {
+    margin-top: 0;
+  }
+  .quiz-result-list {
+    padding-left: 1.2rem;
+    margin: 0;
+  }
+  .quiz-result-list :global(li) {
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--color-border);
+    line-height: 1.7;
+  }
+  .quiz-result-list :global(li:last-child) {
+    border-bottom: 0;
+  }
+  .quiz-result-list :global(p) {
+    margin: 0.2rem 0;
+  }
+  .quiz-result-list :global(.quiz-r-q) {
+    color: var(--color-ink-soft);
+    font-size: 0.92rem;
+  }
+  .quiz-result-list :global(.quiz-r-src) {
+    font-size: 0.85rem;
+    color: var(--color-ink-soft);
+  }
+  .quiz-result-list :global(.quiz-tag) {
+    display: inline-block;
+    margin-left: 0.5rem;
+    font-size: 0.8rem;
+    padding: 0.05rem 0.5rem;
+    border-radius: 99px;
+    border: 1px solid var(--color-accent);
+    color: var(--color-accent);
+  }
+  .quiz-about p {
+    line-height: 1.8;
+    margin: 0 0 0.8rem;
+  }
+  .quiz-details summary {
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 0.5rem;
+  }
+  .quiz-all {
+    padding-left: 1.2rem;
+    line-height: 1.7;
+  }
+  .quiz-all > li {
+    margin: 0.9rem 0;
+  }
+  .quiz-all p {
+    margin: 0.15rem 0;
+  }
+  .quiz-all-prompt {
+    font-weight: 600;
+  }
+  .quiz-all-options {
+    color: var(--color-ink-soft);
+  }
+</style>

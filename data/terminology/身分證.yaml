@@ -1,0 +1,20 @@
+id: '身分證'
+category: education
+subcategory: 政治與行政
+fork_type: orthographic
+display:
+  taiwan: '身分證'
+  china: '身份證'
+english: 'ID card'
+etymology:
+  origin: '《兩岸常用詞典》把「身份證」標為大陸用語，臺灣條目寫「身分證」，釋義是國民身分證的簡稱，證明國民身分的證件。差別在「分」與「份」的用字，台灣戶政機關的辦理頁面一律寫「國民身分證」。'
+status: stable
+notes: |
+  台灣民間書寫也常見「身份證」，內政部戶政司的用字是「國民身分證」。只差一個字形，判讀時嚴格程度可以放低。
+sources:
+  - 'https://www.moedict.tw/~%E8%BA%AB%E4%BB%BD%E8%AD%89.json'
+  - 'https://www.moedict.tw/~%E8%BA%AB%E5%88%86%E8%AD%89.json'
+  - 'https://www.ris.gov.tw/documents/html/2/3/5/388.html'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

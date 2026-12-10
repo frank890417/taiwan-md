@@ -1,0 +1,20 @@
+id: '投影機'
+category: tech
+subcategory: 硬體與裝置
+fork_type: B
+display:
+  taiwan: '投影機'
+  china: '投影儀'
+english: 'projector'
+etymology:
+  origin: '《兩岸常用詞典》把「投影儀」標為大陸用語，釋義是利用強光及透鏡，將原圖或物體形狀投射到顯示面上的儀器，並註明臺灣即「投影機」或「投影器」。台灣詞典的「投影機」條反過來註明大陸也作「投影儀」。兩邊差在詞尾，大陸用「儀」，台灣用「機」。新竹縣國中小投影機汰換的報導，通篇用「投影機」。'
+status: stable
+notes: |
+  《兩岸常用詞典》也記台灣有「投影器」的說法。
+sources:
+  - 'https://www.moedict.tw/~%E6%8A%95%E5%BD%B1%E5%84%80.json'
+  - 'https://www.moedict.tw/~%E6%8A%95%E5%BD%B1%E6%A9%9F.json'
+  - 'https://news.ltn.com.tw/news/local/paper/918401'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

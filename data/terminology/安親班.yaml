@@ -1,0 +1,20 @@
+id: '安親班'
+category: education
+subcategory: 教育
+fork_type: B
+display:
+  taiwan: '安親班'
+  china: '托管班'
+english: 'after-school care center'
+etymology:
+  origin: '放學後至父母下班前代為照顧並輔導課業的機構。《兩岸常用詞典》把「托管班」標為大陸用語，也作「托班」，臺灣即「安親班」，兩邊釋義相同，兩邊的構詞不同。中央社報導監察院糾正時寫「短期補習班違法經營安親班、幼兒園嚴重」。'
+status: stable
+notes: |
+  兩邊指同一種放學後的照顧服務；中央社報導監察院糾正補習班違法經營安親班時，就用這個詞。
+sources:
+  - 'https://www.moedict.tw/~%E6%89%98%E7%AE%A1%E7%8F%AD.json'
+  - 'https://www.moedict.tw/~%E5%AE%89%E8%A6%AA%E7%8F%AD.json'
+  - 'https://www.cna.com.tw/news/aipl/202208160338.aspx'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

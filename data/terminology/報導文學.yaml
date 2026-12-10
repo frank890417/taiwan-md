@@ -1,0 +1,20 @@
+id: '報導文學'
+category: media
+subcategory: 媒體
+fork_type: B
+display:
+  taiwan: '報導文學'
+  china: '報告文學'
+english: 'reportage literature'
+etymology:
+  origin: '具新聞特點、以真人真事為題材並用文學技巧書寫的文體。《兩岸常用詞典》把「報告文學」標為大陸用語，臺灣說「報導文學」，兩邊釋義相同，差在前兩字取「報告」或「報導」。時報文學獎設有「報導文學組」，2024 年首獎頒給張蘊之書寫父親越戰青春的作品。'
+status: stable
+notes: |
+  兩邊指同一種文體，台灣文學獎的組別名稱一律是「報導文學」。
+sources:
+  - 'https://www.moedict.tw/~%E5%A0%B1%E5%91%8A%E6%96%87%E5%AD%B8.json'
+  - 'https://www.moedict.tw/~%E5%A0%B1%E5%B0%8E%E6%96%87%E5%AD%B8.json'
+  - 'https://www.cna.com.tw/news/acul/202412070228.aspx'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

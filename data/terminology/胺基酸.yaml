@@ -1,0 +1,20 @@
+id: '胺基酸'
+category: tech
+subcategory: 科技通用
+fork_type: orthographic
+display:
+  taiwan: '胺基酸'
+  china: '氨基酸'
+english: 'amino acid'
+etymology:
+  origin: '指分子中同時含有胺基及羧基、組成蛋白質的有機化合物。《兩岸常用詞典》把「氨基酸」標為大陸用語，臺灣即「胺基酸」，兩邊釋義文字完全相同，差別在含氮基團「-NH2」的用字與讀音：大陸用「氨」，臺灣用「胺」，詞典標示臺灣讀 ān，大陸讀 àn。臺大醫院衛教文章寫「構成人體蛋白質的胺基酸有20多種」。'
+status: stable
+notes: |
+  差別來自化學命名用字：台灣用「胺」（讀 ān）表示含氮的胺基，中國用「氨」（讀 àn）。
+sources:
+  - 'https://www.moedict.tw/~%E6%B0%A8%E5%9F%BA%E9%85%B8.json'
+  - 'https://www.moedict.tw/~%E8%83%BA%E5%9F%BA%E9%85%B8.json'
+  - 'https://epaper.ntuh.gov.tw/health/201911/PDF/該如何為自己攝入適當的蛋白質量.pdf'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

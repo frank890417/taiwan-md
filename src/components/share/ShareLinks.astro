@@ -1,0 +1,141 @@
+---
+/**
+ * ShareLinks — 一排圓形分享鈕：Threads、X、Facebook、LINE，加「複製連結」與手機原生分享。
+ *
+ * url 必須是 ASCII 網址（src/utils/share-url.ts 算好的：中文頁送英文別名）。
+ * 這裡再整段 encodeURIComponent 塞進各平台參數，平台解碼一次拿到的仍是 ASCII，
+ * X、Threads 的連結辨識不會在中文字處斷（reports/share-copy-ux-2026-12-10.md）。
+ *
+ * 「分享…」鈕只在瀏覽器有 navigator.share（多半是手機）時出現，叫出系統分享表；
+ * 桌機看不到它，用平台鈕或複製連結。
+ *
+ * 使用者：用語詞條頁（src/pages/terminology/[id].astro）。
+ */
+import { useTranslations } from '../../i18n/utils';
+import type { Locale } from '../../i18n/ui';
+import { iconSvg } from '../../icons/taiwan-icons.mjs';
+import { SHARE_ICON_PATHS, type SharePlatform } from './share-icons';
+
+interface Props {
+  url: string;
+  title: string;
+  lang?: Locale;
+}
+
+const { url, title, lang = 'zh-TW' } = Astro.props;
+const t = useTranslations(lang);
+const u = encodeURIComponent(url);
+const tt = encodeURIComponent(title);
+
+const platforms: { key: SharePlatform; href: string; label: string }[] = [
+  {
+    key: 'threads',
+    href: `https://www.threads.com/intent/post?text=${tt}&url=${u}`,
+    label: t('article.sidebar.shareThreads'),
+  },
+  {
+    key: 'x',
+    href: `https://twitter.com/intent/tweet?text=${tt}&url=${u}`,
+    label: t('article.sidebar.shareX'),
+  },
+  {
+    key: 'facebook',
+    href: `https://www.facebook.com/sharer/sharer.php?u=${u}`,
+    label: t('article.sidebar.shareFacebook'),
+  },
+  {
+    key: 'line',
+    href: `https://social-plugins.line.me/lineit/share?url=${u}`,
+    label: t('article.sidebar.shareLine'),
+  },
+];
+const btn =
+  'no-external-icon inline-flex h-[34px] w-[34px] cursor-pointer items-center justify-center rounded-full border border-[#d4d4d8] bg-white text-[#1a1a2e] no-underline transition-colors duration-150 hover:border-[#1a1a2e] hover:bg-[#1a1a2e] hover:text-white';
+---
+
+<div
+  class="share-links flex flex-wrap items-center gap-2"
+  data-share-url={url}
+  data-share-title={title}
+>
+  {
+    platforms.map((p) => (
+      <a
+        href={p.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        class={btn}
+        aria-label={p.label}
+        title={p.label}
+        data-ga-section="share_links"
+        data-ga-label={p.key}
+      >
+        <svg
+          width="15"
+          height="15"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          aria-hidden="true"
+        >
+          <path d={SHARE_ICON_PATHS[p.key]} />
+        </svg>
+      </a>
+    ))
+  }
+  <button
+    type="button"
+    class={`share-links-copy ${btn}`}
+    aria-label={t('article.copyLink')}
+    title={t('article.copyLink')}
+    data-copied={t('article.copied')}
+    data-ga-section="share_links"
+    data-ga-label="copy"
+  >
+    <Fragment set:html={iconSvg('link')} />
+  </button>
+  <button
+    type="button"
+    class={`share-links-native hidden ${btn}`}
+    aria-label={t('article.share')}
+    title={t('article.share')}
+    data-ga-section="share_links"
+    data-ga-label="native"
+  >
+    <Fragment set:html={iconSvg('share')} />
+  </button>
+  <span
+    class="share-links-status text-[0.78rem] text-[#006D77]"
+    aria-live="polite"></span>
+</div>
+
+<script>
+  import { copyText } from '../../utils/clipboard';
+
+  document.querySelectorAll<HTMLElement>('.share-links').forEach((root) => {
+    const url = root.dataset.shareUrl || location.origin + location.pathname;
+    const title = root.dataset.shareTitle || document.title;
+    const status = root.querySelector<HTMLElement>('.share-links-status');
+    const copyBtn = root.querySelector<HTMLButtonElement>('.share-links-copy');
+    const nativeBtn = root.querySelector<HTMLButtonElement>(
+      '.share-links-native',
+    );
+
+    copyBtn?.addEventListener('click', async () => {
+      const ok = await copyText(url);
+      if (!ok || !status) return;
+      status.textContent = copyBtn.dataset.copied || '';
+      setTimeout(() => (status.textContent = ''), 2200);
+    });
+
+    if (nativeBtn && typeof navigator.share === 'function') {
+      nativeBtn.classList.remove('hidden');
+      nativeBtn.addEventListener('click', async () => {
+        try {
+          await navigator.share({ title, url });
+        } catch {
+          /* 使用者取消，什麼都不做 */
+        }
+      });
+    }
+  });
+</script>

@@ -1,0 +1,20 @@
+id: '去光水'
+category: daily
+subcategory: 日常生活
+fork_type: B
+display:
+  taiwan: '去光水'
+  china: '洗甲水'
+english: 'nail polish remover'
+etymology:
+  origin: '《兩岸常用詞典》把「洗甲水」標為大陸用語，釋義是以丙酮、醋酸鹽、甲醇為主的指甲油清除液，並註明臺灣即「去光水」。消基會曾抽查市售去光水，結果由媒體報導。'
+status: stable
+notes: |
+  台灣消費新聞說「去光水」；消基會曾抽查市售去光水。
+sources:
+  - 'https://www.moedict.tw/~%E6%B4%97%E7%94%B2%E6%B0%B4.json'
+  - 'https://www.moedict.tw/~%E5%8E%BB%E5%85%89%E6%B0%B4.json'
+  - 'https://www.cardu.com.tw/news/detail.php?ns_pk=7833&nt_pk=6'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

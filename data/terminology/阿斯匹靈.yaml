@@ -1,0 +1,20 @@
+id: '阿斯匹靈'
+category: daily
+subcategory: 醫療
+fork_type: B
+display:
+  taiwan: '阿斯匹靈 / 阿司匹靈'
+  china: '阿司匹林'
+english: 'aspirin'
+etymology:
+  origin: '同一種常用西藥，英文 aspirin 的音譯，兩岸選了不同的字。《兩岸常用詞典》把「阿司匹林」標為大陸用語，釋義為有鎮痛、抗炎、解熱等作用的常用西藥，並註明臺灣即「阿斯匹靈」、「阿司匹靈」。臺大醫院神經部的衛教文字寫「阿斯匹靈在國內使用的方式，多半採用每日100毫克的劑量」。'
+status: stable
+notes: |
+  台灣也見「阿司匹靈」的寫法，《兩岸常用詞典》兩種都列為台灣用法。
+sources:
+  - 'https://www.moedict.tw/~%E9%98%BF%E5%8F%B8%E5%8C%B9%E6%9E%97.json'
+  - 'https://www.moedict.tw/~%E9%98%BF%E6%96%AF%E5%8C%B9%E9%9D%88.json'
+  - 'https://www.ntuh.gov.tw/neur/Fpage.action?fid=4322'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

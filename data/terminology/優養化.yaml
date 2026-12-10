@@ -1,0 +1,20 @@
+id: '優養化'
+category: daily
+subcategory: 日常生活
+fork_type: B
+display:
+  taiwan: '優養化'
+  china: '富營養化'
+english: 'eutrophication'
+etymology:
+  origin: '指水體中氮、磷含量過高，引起藻類大量繁殖、水質惡化的現象，即 eutrophication。《兩岸常用詞典》把「富營養化」標為大陸用語，臺灣即「優養化」，兩邊釋義文字相同。臺灣水利署統計簡訊引環保署資料，以卡爾森優養指數區分貧養、普養、優養水庫。'
+status: stable
+notes: |
+  台灣水利署與環保署用「卡爾森優養指數」把水庫分成貧養、普養、優養。
+sources:
+  - 'https://www.moedict.tw/~%E5%AF%8C%E7%87%9F%E9%A4%8A%E5%8C%96.json'
+  - 'https://www.moedict.tw/~%E5%84%AA%E9%A4%8A%E5%8C%96.json'
+  - 'https://www-ws.wra.gov.tw/001/Upload/oldFile/media/16108/f-temp-attachment-651010523171.pdf'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

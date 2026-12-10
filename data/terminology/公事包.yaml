@@ -1,0 +1,21 @@
+id: '公事包'
+category: business
+subcategory: 職場與商業
+fork_type: F
+auto_convert: false # 台灣也有人用中國側說法，不自動取代，見 notes
+display:
+  taiwan: '公事包'
+  china: '公文包'
+english: 'briefcase'
+etymology:
+  origin: '用來裝公文、文具等物件的手提包。《兩岸常用詞典》把「公文包」標為大陸用語，臺灣即「公事包」，兩邊釋義相同，差在「公文」與「公事」。自由時報《中英對照讀新聞》以「核子公事包」翻譯 nuclear briefcase，並註明 briefcase 即「公事包」。'
+status: stable
+notes: |
+  台灣口語也常說「公文包」，正式用字以「公事包」為多。兩種都有人用，所以不交給轉換器自動取代。
+sources:
+  - 'https://www.moedict.tw/~%E5%85%AC%E6%96%87%E5%8C%85.json'
+  - 'https://www.moedict.tw/~%E5%85%AC%E4%BA%8B%E5%8C%85.json'
+  - 'https://news.ltn.com.tw/news/world/paper/1339605'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

@@ -1,0 +1,20 @@
+id: '龐克'
+category: culture
+subcategory: 文化
+fork_type: B
+display:
+  taiwan: '龐克'
+  china: '朋克'
+english: 'punk'
+etymology:
+  origin: 'punk 的音譯，指 1970 年代中期出現在紐約與倫敦的搖滾風格與叛逆文化。《兩岸常用詞典》標「朋克」為大陸用語，臺灣譯作「龐克」。兩邊都是音譯，選字不同。中央社新聞世界介紹這個詞時直接寫「風靡全球的「龐克」音樂與流行文化」。'
+status: stable
+notes: |
+  兩邊都是 punk 的音譯，只差在選字。
+sources:
+  - 'https://www.moedict.tw/~%E6%9C%8B%E5%85%8B.json'
+  - 'https://www.moedict.tw/~%E9%BE%90%E5%85%8B.json'
+  - 'https://newsworld.com.tw/article/20151030n006/'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

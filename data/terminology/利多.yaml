@@ -1,0 +1,25 @@
+id: '利多'
+category: business
+subcategory: 金融
+fork_type: B
+auto_convert: false # 中國側字串會出現在台灣正常用詞裡，見 notes
+display:
+  taiwan: '利多'
+  china: '利好'
+english: 'bullish factor'
+etymology:
+  origin: '《兩岸常用詞典》把「利好」標為大陸用語，釋義是股票術語，指刺激股價上漲的有利原因，也泛指有利於市場的行情，並註明臺灣即「利多」，與「利空」相對。大陸詞典把「利好」與「利淡」相對，台灣詞典則把「利多」與「利空」相對。台灣財經報導談股市題材，一貫說「利多」。'
+status: stable
+notes: |
+  與「利多」相對的，台灣說「利空」，中國除了「利空」也說「利淡」。「便利好用」會含這個字串，所以不交給轉換器自動取代；是否從港澳進入中國普通話，列為待查。
+pending_verification:
+  question: '「利好／利淡」是否經香港股市用語進入中國普通話？'
+  needs: '找到香港與中國財經語料中「利好」最早的用例或語言學論文。'
+  opened: '2026-12-10'
+sources:
+  - 'https://www.moedict.tw/~%E5%88%A9%E5%A5%BD.json'
+  - 'https://www.moedict.tw/~%E5%88%A9%E5%A4%9A.json'
+  - 'https://www.cna.com.tw/news/afe/202311280263.aspx'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
+added: '2026-12-10'
+updated: '2026-12-10'

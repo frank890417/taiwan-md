@@ -26,11 +26,13 @@
  * 15% 404 率的根因就是站體公告了 13,014 條自己沒有的 URL。
  */
 import { readdir, readFile } from 'fs/promises';
+import { existsSync } from 'fs';
 import { resolve, join, basename } from 'path';
 import matter from 'gray-matter';
 import ArticleTemplate from '../../templates/article.template.astro';
 import { CATEGORY_FOLDERS } from '../../config/categories.mjs';
 import { recordDep, recordJsonKey } from '../../utils/build-deps';
+import AliasRedirect from '../../components/AliasRedirect.astro';
 import {
   buildGitInfoCache,
   emptyGitInfo,
@@ -115,6 +117,14 @@ export async function getStaticPaths() {
       return `${folder}/${p.params.slug}`;
     }),
   );
+  // 2026-12-10 share-copy-ux：別名是分享按鈕送出去的網址，殼要自帶目標文章的卡片欄位
+  // （標題、摘要、分享圖）。X 的爬蟲不跟 meta-refresh，殼裡沒有 OG 就只剩空白卡。
+  const zhArticleMeta = new Map<string, { title: string; description: string }>(
+    paths.map((p) => [
+      `${CATEGORY_MAPPING[p.params.category]}/${p.params.slug}`,
+      { title: p.props.title, description: p.props.description },
+    ]),
+  );
 
   let aliases: Record<string, string> = {};
   try {
@@ -151,9 +161,24 @@ export async function getStaticPaths() {
 
     realPathKeys.add(aliasKey);
     aliasCount++;
+    const ogDisk = resolve(
+      process.cwd(),
+      'public/og-images',
+      targetCategorySlug,
+      `${targetSlug}.jpg`,
+    );
     paths.push({
       params: { category: categorySlug, slug: aliasSlug },
-      props: { aliasTo: `/${targetCategorySlug}/${targetSlug}/` },
+      props: {
+        aliasTo: `/${targetCategorySlug}/${targetSlug}/`,
+        aliasMeta: {
+          ...zhArticleMeta.get(target),
+          // 跟 SEO.astro 同一套：逐篇分享圖存在就用，否則中文花磚預設圖。
+          image: existsSync(ogDisk)
+            ? `/og-images/${targetCategorySlug}/${encodeURIComponent(targetSlug)}.jpg`
+            : '/images/og/zh-TW.jpg',
+        },
+      },
     });
   }
   console.log(
@@ -166,48 +191,37 @@ export async function getStaticPaths() {
 type Props = Omit<
   import('astro/types').ComponentProps<typeof ArticleTemplate>,
   'category' | 'slug'
-> & { aliasTo?: string };
+> & {
+  aliasTo?: string;
+  aliasMeta?: { title?: string; description?: string; image: string };
+};
 const props = Astro.props;
 const { category, slug } = Astro.params;
 
-// 別名頁：0 秒轉址殼。刻意不用 Astro 內建的 `redirects` 設定——它產出的是
-// `content="2;url=..."`，白畫面停兩秒。一個我們主動請人拿去分享的網址，
-// 不該讓人先看兩秒的「Redirecting to」。
+// 別名頁：0 秒轉址殼，自帶分享卡片欄位。做法與理由在 src/components/AliasRedirect.astro。
 const aliasTo: string | undefined = props.aliasTo;
-// SEO.astro 的 canonical 對 CJK slug 也是 encodeURI + trailing slash，這裡跟它
-// 對齊；兩邊算出不同形式的話，Google 眼中就是兩個 URL。
-const aliasTarget = aliasTo ? encodeURI(aliasTo) : '';
-// 頁面輸入帳：別名頁只依賴別名登記檔裡自己那一筆，以及它指向的中文文章檔還在不在。
+const aliasMeta = props.aliasMeta;
+// 頁面輸入帳：別名頁依賴別名登記檔裡自己那一筆、它指向的中文文章檔（存在與否，
+// 以及 frontmatter 的標題與摘要，卡片欄位用），還有那篇的逐篇分享圖（有就用）。
 if (aliasTo) {
   recordJsonKey('config/article-aliases.json', `${category}/${slug}`);
   const [, tCat, tSlug] = decodeURIComponent(aliasTo).split('/');
   recordDep(
     `knowledge/${tCat.charAt(0).toUpperCase()}${tCat.slice(1)}/${tSlug}.md`,
   );
+  recordDep(`public/og-images/${tCat}/${tSlug}.jpg`);
 }
 ---
 
 {
   aliasTo ? (
-    <html lang="zh-Hant-TW">
-      <head>
-        <meta charset="utf-8" />
-        <title>{`Redirecting to: ${aliasTo}`}</title>
-        <meta http-equiv="refresh" content={`0;url=${aliasTarget}`} />
-        <meta name="robots" content="noindex, follow" />
-        <link rel="canonical" href={`https://taiwan.md${aliasTarget}`} />
-        <script
-          is:inline
-          set:html={`location.replace(${JSON.stringify(aliasTarget)})`}
-        />
-      </head>
-      <body>
-        <a href={aliasTarget}>
-          Redirecting from <code>{`/${category}/${slug}/`}</code> to{' '}
-          <code>{aliasTo}</code>
-        </a>
-      </body>
-    </html>
+    <AliasRedirect
+      to={aliasTo}
+      from={`/${category}/${slug}/`}
+      title={aliasMeta?.title}
+      description={aliasMeta?.description}
+      image={aliasMeta?.image ?? '/images/og/zh-TW.jpg'}
+    />
   ) : (
     <ArticleTemplate {...props} category={category!} slug={slug!} />
   )

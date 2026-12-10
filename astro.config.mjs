@@ -80,17 +80,23 @@ console.log(
 // 2026-07-25 article-alias：英文別名網址集合，給 sitemap serialize() 排除用。
 // 別名本身是真實存在的頁面（0 秒轉址殼），所以它不會變成死連結；要防的是
 // 反向風險——把側門公告成正門。詳見 scripts/core/generate-article-aliases.mjs。
+// 2026-12-10 share-copy-ux：用語頁的英文別名（config/terminology-aliases.json，
+// key 已含 terminology/ 前綴）同一套紀律，一起排除。
 function buildAliasUrlSet() {
   const set = new Set();
-  const p = './config/article-aliases.json';
-  if (!existsSync(p)) return set;
-  try {
-    for (const key of Object.keys(JSON.parse(readFileSync(p, 'utf-8')))) {
-      set.add(`/${key}/`);
+  for (const p of [
+    './config/article-aliases.json',
+    './config/terminology-aliases.json',
+  ]) {
+    if (!existsSync(p)) continue;
+    try {
+      for (const key of Object.keys(JSON.parse(readFileSync(p, 'utf-8')))) {
+        set.add(`/${key}/`);
+      }
+    } catch (err) {
+      // 讀壞了要出聲，不要靜默讓別名漏進 sitemap。
+      console.warn(`[sitemap-alias-filter] ${p} 讀取失敗：`, err);
     }
-  } catch (err) {
-    // 讀壞了要出聲，不要靜默讓別名漏進 sitemap。
-    console.warn('[sitemap-alias-filter] article-aliases.json 讀取失敗：', err);
   }
   return set;
 }

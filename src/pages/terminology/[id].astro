@@ -25,11 +25,19 @@
  *   - the body does only cheap string work on a single already-parsed entry.
  *   Keep it that way — do not add per-page fs reads or O(N) scans here.
  */
-import { defineGroup, depsProp, recordPropDeps } from '../../utils/build-deps';
+import {
+  defineGroup,
+  depsProp,
+  recordJsonKey,
+  recordPropDeps,
+} from '../../utils/build-deps';
 import Layout from '../../layouts/Layout.astro';
 import PageHero from '../../components/PageHero.astro';
 import EmbedPopover from '../../components/embed/EmbedPopover.astro';
 import { termEmbedTrigger } from '../../utils/embed/triggers';
+import AliasGate from '../../components/AliasGate.astro';
+import { termShareUrl } from '../../utils/share-url';
+import ShareLinks from '../../components/share/ShareLinks.astro';
 // 「算不算中國用語」四層說法 + 佐證判定住在 src/utils/terminology-wording.ts，
 // 讓 tests/terminology-wording.test.mjs 不用整站 build 就能驗字（OBSERVER-QUEUE #76 C）。
 import {
@@ -101,6 +109,8 @@ interface TermProps {
   sources: string[];
   updated: string;
   related: { id: string; taiwan: string; china: string }[];
+  /** 有值＝這一頁是英文別名（值是別名 slug），渲染跳轉殼，p 是正本詞條的 props */
+  aliasOf?: string;
 }
 
 export async function getStaticPaths() {
@@ -128,7 +138,7 @@ export async function getStaticPaths() {
     list.sort((a, b) => a.taiwan.localeCompare(b.taiwan, 'zh-TW'));
   }
 
-  return entries.map((e) => {
+  const paths: any[] = entries.map((e) => {
     // Related: same category, window of neighbours around this entry, 4–8 items.
     const sibs = byCategory.get(e.category || '_uncategorized') || [];
     const idx = sibs.findIndex((s) => s.id === e.id);
@@ -189,11 +199,56 @@ export async function getStaticPaths() {
       },
     };
   });
+
+  // ── 英文別名側門（2026-12-10 share-copy-ux）──────────────────────────────
+  // 登記檔 config/terminology-aliases.json（只增不改，產生器
+  // scripts/core/generate-terminology-aliases.mjs）。別名頁沿用正本詞條的 props，
+  // 讓卡片標題與摘要跟正本逐字相同；只發「目標詞條這次真的有頁」且不撞真實 id 的別名。
+  const { readFile } = await import('fs/promises');
+  let aliases: Record<string, string> = {};
+  try {
+    aliases = JSON.parse(
+      await readFile(
+        resolve(process.cwd(), 'config/terminology-aliases.json'),
+        'utf-8',
+      ),
+    );
+  } catch (err) {
+    console.warn(
+      '[terminology getStaticPaths] terminology-aliases.json 讀不到，本次不發別名：',
+      (err as Error).message,
+    );
+  }
+  const byId = new Map(paths.map((pp) => [pp.params.id, pp]));
+  const realLower = new Set(paths.map((pp) => pp.params.id.toLowerCase()));
+  let aliasCount = 0;
+  for (const [key, targetId] of Object.entries(aliases)) {
+    const aliasId = key.slice('terminology/'.length);
+    const target = byId.get(targetId);
+    if (!key.startsWith('terminology/') || !target) continue;
+    if (realLower.has(aliasId.toLowerCase())) continue; // 撞真實詞條 → 真的贏
+    aliasCount++;
+    paths.push({
+      params: { id: aliasId },
+      props: { ...target.props, aliasOf: aliasId },
+    });
+  }
+  console.log(
+    `[terminology getStaticPaths] ${paths.length - aliasCount} 個詞條 + ${aliasCount} 條英文別名`,
+  );
+  return paths;
 }
 
 // ── Body: single entry, cheap string work only ───────────────────────────────
 const p = Astro.props as TermProps;
 recordPropDeps(Astro.props);
+if (p.aliasOf) {
+  recordJsonKey('config/terminology-aliases.json', `terminology/${p.aliasOf}`);
+}
+// 分享列：送 ASCII 網址（有英文別名送別名），平台解碼一次拿到的仍是 ASCII。
+// 規則與理由：src/utils/share-url.ts、reports/share-copy-ux-2026-12-10.md。
+const shareUrl = termShareUrl(p.id);
+const encodedShareUrl = encodeURIComponent(shareUrl);
 
 // taiwan may carry " / " alternatives (e.g. "影片 / 影音"); primary = first.
 const taiwanPrimary = p.taiwan.split(/\s*\/\s*/)[0];
@@ -291,6 +346,17 @@ const seo = termSeo({
 });
 const seoTitle = seo.title;
 const seoDesc = seo.description;
+// 英文別名頁：只輸出跳轉殼，卡片標題與摘要跟正本逐字相同（src/components/AliasRedirect.astro）。
+const aliasStub = p.aliasOf
+  ? {
+      to: `/terminology/${p.id}/`,
+      from: `/terminology/${p.aliasOf}/`,
+      title: seoTitle,
+      description: seoDesc,
+      image: '/images/og/zh-TW.jpg',
+      ogType: 'website' as const,
+    }
+  : undefined;
 
 // Has any etymology sub-part to show? (uses scrubbed values — placeholders gone)
 const hasEtymology = hasRealEtymology;
@@ -361,380 +427,364 @@ const faqLD = {
 };
 ---
 
-<Layout title={seoTitle} description={seoDesc} readerSettings={true}>
-  <main class="term-detail-page flex min-h-screen flex-col bg-[#f8f8f8]">
-    <!-- ── Hero: the {china} → {taiwan} answer, stated plainly ─────────────── -->
-    <PageHero
-      bgVariant="solid"
-      bgColor="#1a1a2e"
-      bgTone="dark"
-      titleVariant="inherit"
-      titleSize="md"
-      containerWidth="narrow"
-      padding="compact"
-    >
-      <Fragment slot="eyebrow">用語保存計畫 ・ 兩岸用語對照</Fragment>
-      <Fragment slot="title">
-        <span class="block text-[0.6em] font-normal opacity-70">
-          中國說「{p.chinaRaw}」，台灣說
-        </span>
-        {taiwanPrimary}
-      </Fragment>
-      <Fragment slot="subtitle">
-        {
-          p.taiwan !== taiwanPrimary
-            ? `台灣完整說法：${p.taiwan}`
-            : wording.heroSubtitle
-        }
-      </Fragment>
-
-      <div class="mt-6 flex flex-wrap justify-center gap-2">
-        {
-          showFork && forkLabel && (
-            <span
-              class="inline-flex items-center rounded-full border px-3 py-[0.3rem] text-[0.8rem] font-semibold"
-              style={`background:${forkColor}22;color:#fff;border-color:${forkColor}88`}
-            >
-              {forkLabel}
-            </span>
-          )
-        }
-        {
-          p.hongkong && (
-            <span class="inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3 py-[0.3rem] text-[0.8rem] text-white/85">
-              香港：{p.hongkong}
-            </span>
-          )
-        }
-        {
-          p.english && (
-            <span class="inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3 py-[0.3rem] text-[0.8rem] italic text-white/85">
-              {p.english}
-            </span>
-          )
-        }
-      </div>
-    </PageHero>
-
-    <!-- ── Body column ───────────────────────────────────────────────────── -->
-    <div
-      class="mx-auto box-border w-full max-w-[760px] flex-1 px-[var(--space-page-x,2rem)] py-10 max-[640px]:px-4 max-[640px]:py-6"
-    >
-      <!-- The mapping card: the literal answer, big and scannable -->
-      <div
-        class="mb-8 flex items-stretch gap-3 rounded-2xl border-[1.5px] border-[#e5e5e5] bg-white p-6 max-[520px]:flex-col"
+<AliasGate alias={aliasStub}>
+  <Layout title={seoTitle} description={seoDesc} readerSettings={true}>
+    <main class="term-detail-page flex min-h-screen flex-col bg-[#f8f8f8]">
+      <!-- ── Hero: the {china} → {taiwan} answer, stated plainly ─────────────── -->
+      <PageHero
+        bgVariant="solid"
+        bgColor="#1a1a2e"
+        bgTone="dark"
+        titleVariant="inherit"
+        titleSize="md"
+        containerWidth="narrow"
+        padding="compact"
       >
-        <div
-          class="flex flex-1 flex-col items-center justify-center gap-1 text-center"
-        >
-          <span
-            class="text-[0.75rem] font-semibold uppercase tracking-[0.1em] text-[#94a3b8]"
-            >中國用語</span
-          >
-          <span
-            class="font-[var(--font-editorial,Georgia,serif)] text-[1.6rem] font-bold leading-tight text-[#64748b]"
-            >{p.chinaRaw}</span
-          >
-        </div>
-        <div
-          class="flex items-center justify-center text-[1.5rem] text-[#cbd5e1] max-[520px]:rotate-90"
-        >
-          →
-        </div>
-        <div
-          class="flex flex-1 flex-col items-center justify-center gap-1 text-center"
-        >
-          <span
-            class="text-[0.75rem] font-semibold uppercase tracking-[0.1em] text-[#27ae60]"
-            >台灣用語</span
-          >
-          <span
-            class="font-[var(--font-editorial,Georgia,serif)] text-[1.6rem] font-bold leading-tight text-[#1a1a2e]"
-            >{p.taiwan}</span
-          >
-        </div>
-      </div>
+        <Fragment slot="eyebrow">用語保存計畫 ・ 兩岸用語對照</Fragment>
+        <Fragment slot="title">
+          <span class="block text-[0.6em] font-normal opacity-70">
+            中國說「{p.chinaRaw}」，台灣說
+          </span>
+          {taiwanPrimary}
+        </Fragment>
+        <Fragment slot="subtitle">
+          {
+            p.taiwan !== taiwanPrimary
+              ? `台灣完整說法：${p.taiwan}`
+              : wording.heroSubtitle
+          }
+        </Fragment>
 
-      <!-- Direct answer — prose lead: SERP snippet + 台灣用語/算中國用語嗎 intent -->
-      <p class="mb-8 text-[1.05rem] leading-[1.9] text-[#333]">
-        <span class="font-semibold text-[#1a1a2e]">{leadAnswer}</span>
-        {leadExtra && <span class="text-[#555]">{leadExtra}</span>}
-      </p>
+        <div class="mt-6 flex flex-wrap justify-center gap-2">
+          {
+            showFork && forkLabel && (
+              <span
+                class="inline-flex items-center rounded-full border px-3 py-[0.3rem] text-[0.8rem] font-semibold"
+                style={`background:${forkColor}22;color:#fff;border-color:${forkColor}88`}
+              >
+                {forkLabel}
+              </span>
+            )
+          }
+          {
+            p.hongkong && (
+              <span class="inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3 py-[0.3rem] text-[0.8rem] text-white/85">
+                香港：{p.hongkong}
+              </span>
+            )
+          }
+          {
+            p.english && (
+              <span class="inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3 py-[0.3rem] text-[0.8rem] italic text-white/85">
+                {p.english}
+              </span>
+            )
+          }
+        </div>
+      </PageHero>
 
-      <!-- 分享與嵌入：複製連結、在原地開嵌入面板（reports/design-embed-modules-2026-12-02.md §十一） -->
-      <div class="-mt-4 mb-8 flex flex-wrap items-center gap-2">
-        <button
-          type="button"
-          class="term-copy-link inline-flex items-center gap-1.5 rounded-full border border-[#d4d4d8] bg-white px-3.5 py-1.5 text-[0.82rem] font-medium text-[#1a1a2e] hover:bg-[#f4f4f5]"
-          data-copied="已複製連結"
+      <!-- ── Body column ───────────────────────────────────────────────────── -->
+      <div
+        class="mx-auto box-border w-full max-w-[760px] flex-1 px-[var(--space-page-x,2rem)] py-10 max-[640px]:px-4 max-[640px]:py-6"
+      >
+        <!-- The mapping card: the literal answer, big and scannable -->
+        <div
+          class="mb-8 flex items-stretch gap-3 rounded-2xl border-[1.5px] border-[#e5e5e5] bg-white p-6 max-[520px]:flex-col"
         >
-          🔗 <span>複製連結</span>
-        </button>
-        <a
-          {...termTrigger}
-          class="inline-flex items-center gap-1.5 rounded-full border border-[#1a1a2e] bg-[#1a1a2e] px-3.5 py-1.5 text-[0.82rem] font-medium text-white no-underline hover:bg-[#2d2d50] hover:no-underline"
-        >
-          ⧉ <span>把這張台灣說法小卡放進你的網站</span>
-        </a>
-      </div>
+          <div
+            class="flex flex-1 flex-col items-center justify-center gap-1 text-center"
+          >
+            <span
+              class="text-[0.75rem] font-semibold uppercase tracking-[0.1em] text-[#94a3b8]"
+              >中國用語</span
+            >
+            <span
+              class="font-[var(--font-editorial,Georgia,serif)] text-[1.6rem] font-bold leading-tight text-[#64748b]"
+              >{p.chinaRaw}</span
+            >
+          </div>
+          <div
+            class="flex items-center justify-center text-[1.5rem] text-[#cbd5e1] max-[520px]:rotate-90"
+          >
+            →
+          </div>
+          <div
+            class="flex flex-1 flex-col items-center justify-center gap-1 text-center"
+          >
+            <span
+              class="text-[0.75rem] font-semibold uppercase tracking-[0.1em] text-[#27ae60]"
+              >台灣用語</span
+            >
+            <span
+              class="font-[var(--font-editorial,Georgia,serif)] text-[1.6rem] font-bold leading-tight text-[#1a1a2e]"
+              >{p.taiwan}</span
+            >
+          </div>
+        </div>
 
-      <!-- Scope / exception callout (issue #1286) — rendered high and loud so a
+        <!-- Direct answer — prose lead: SERP snippet + 台灣用語/算中國用語嗎 intent -->
+        <p class="mb-8 text-[1.05rem] leading-[1.9] text-[#333]">
+          <span class="font-semibold text-[#1a1a2e]">{leadAnswer}</span>
+          {leadExtra && <span class="text-[#555]">{leadExtra}</span>}
+        </p>
+
+        <!-- 分享與嵌入：平台分享鈕、複製連結、手機原生分享（reports/share-copy-ux-2026-12-10.md）；
+           在原地開嵌入面板（reports/design-embed-modules-2026-12-02.md §十一） -->
+        <div class="-mt-4 mb-8 flex flex-wrap items-center gap-x-3 gap-y-2">
+          <ShareLinks url={shareUrl} title={seoTitle} />
+          <a
+            {...termTrigger}
+            class="inline-flex items-center gap-1.5 rounded-full border border-[#1a1a2e] bg-[#1a1a2e] px-3.5 py-1.5 text-[0.82rem] font-medium text-white no-underline hover:bg-[#2d2d50] hover:no-underline"
+          >
+            ⧉ <span>把這張台灣說法小卡放進你的網站</span>
+          </a>
+        </div>
+
+        <!-- Scope / exception callout (issue #1286) — rendered high and loud so a
            reader never walks away thinking the WHOLE word is a China-usage when
            only part of it is (e.g. 陰陽怪氣: verb usage = China-internet, but the
            adjective is MoE-dictionary standard Mandarin; 質量: physics "mass" is
            legit everywhere). Source: usage.note / usage.exceptions in the YAML.
            Placeholder values（「無」etc.）are scrubbed above. -->
-      {
-        usageNote && (
-          <aside class="mb-8 rounded-xl border-[1.5px] border-[#f0c36d] bg-[#fffaf0] p-4">
-            <h2 class="mb-1 text-[0.95rem] font-bold text-[#8a6d1a]">
-              ⚠️ 例外與適用範圍
-            </h2>
-            <p class="m-0 text-[0.92rem] leading-[1.8] text-[#5c4d1f]">
-              {usageNote}
-            </p>
-          </aside>
-        )
-      }
+        {
+          usageNote && (
+            <aside class="mb-8 rounded-xl border-[1.5px] border-[#f0c36d] bg-[#fffaf0] p-4">
+              <h2 class="mb-1 text-[0.95rem] font-bold text-[#8a6d1a]">
+                ⚠️ 例外與適用範圍
+              </h2>
+              <p class="m-0 text-[0.92rem] leading-[1.8] text-[#5c4d1f]">
+                {usageNote}
+              </p>
+            </aside>
+          )
+        }
 
-      <!-- fork_type explanation (gated: no unsupported historical claims) -->
-      {
-        showFork && forkLabel && forkBlurb && (
-          <section class="mb-8">
-            <h2 class="mb-2 flex items-center gap-2 text-[1.05rem] font-bold text-[#1a1a2e]">
-              <span
-                class="inline-flex items-center rounded-md px-2 py-[0.15rem] text-[0.8rem] font-bold"
-                style={`background:${forkColor}1f;color:${forkColor}`}
-              >
-                {forkLabel}
-              </span>
-              這是哪一種分歧？
-            </h2>
-            <p class="m-0 text-[0.95rem] leading-[1.8] text-[#444]">
-              {forkBlurb}
-            </p>
-          </section>
-        )
-      }
+        <!-- fork_type explanation (gated: no unsupported historical claims) -->
+        {
+          showFork && forkLabel && forkBlurb && (
+            <section class="mb-8">
+              <h2 class="mb-2 flex items-center gap-2 text-[1.05rem] font-bold text-[#1a1a2e]">
+                <span
+                  class="inline-flex items-center rounded-md px-2 py-[0.15rem] text-[0.8rem] font-bold"
+                  style={`background:${forkColor}1f;color:${forkColor}`}
+                >
+                  {forkLabel}
+                </span>
+                這是哪一種分歧？
+              </h2>
+              <p class="m-0 text-[0.95rem] leading-[1.8] text-[#444]">
+                {forkBlurb}
+              </p>
+            </section>
+          )
+        }
 
-      <!-- etymology — only non-empty parts -->
-      {
-        hasEtymology && (
-          <section class="mb-8">
-            <h2 class="mb-3 text-[1.05rem] font-bold text-[#1a1a2e]">
-              詞源與來龍去脈
-            </h2>
-            <dl class="m-0 flex flex-col gap-3">
-              {etymologyRows.map((row) => (
-                <div class="rounded-xl border border-[#eee] bg-white p-4">
-                  <dt class="mb-1 text-[0.75rem] font-bold uppercase tracking-[0.08em] text-[#94a3b8]">
-                    {row.label}
-                  </dt>
-                  <dd class="m-0 text-[0.92rem] leading-[1.75] text-[#444]">
-                    {row.value}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          </section>
-        )
-      }
+        <!-- etymology — only non-empty parts -->
+        {
+          hasEtymology && (
+            <section class="mb-8">
+              <h2 class="mb-3 text-[1.05rem] font-bold text-[#1a1a2e]">
+                詞源與來龍去脈
+              </h2>
+              <dl class="m-0 flex flex-col gap-3">
+                {etymologyRows.map((row) => (
+                  <div class="rounded-xl border border-[#eee] bg-white p-4">
+                    <dt class="mb-1 text-[0.75rem] font-bold uppercase tracking-[0.08em] text-[#94a3b8]">
+                      {row.label}
+                    </dt>
+                    <dd class="m-0 text-[0.92rem] leading-[1.75] text-[#444]">
+                      {row.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )
+        }
 
-      <!-- usage example — how a Taiwanese actually says it -->
-      {
-        usageExample && (
-          <section class="mb-8">
-            <h2 class="mb-2 text-[1.05rem] font-bold text-[#1a1a2e]">
-              台灣人會這樣說
-            </h2>
-            <blockquote class="m-0 rounded-xl border-l-[3px] border-[#27ae60] bg-white px-5 py-4 text-[0.98rem] leading-[1.85] text-[#333]">
-              {usageExample}
-            </blockquote>
-            {/* usageNote moved to the ⚠️ 例外與適用範圍 callout above (issue
+        <!-- usage example — how a Taiwanese actually says it -->
+        {
+          usageExample && (
+            <section class="mb-8">
+              <h2 class="mb-2 text-[1.05rem] font-bold text-[#1a1a2e]">
+                台灣人會這樣說
+              </h2>
+              <blockquote class="m-0 rounded-xl border-l-[3px] border-[#27ae60] bg-white px-5 py-4 text-[0.98rem] leading-[1.85] text-[#333]">
+                {usageExample}
+              </blockquote>
+              {/* usageNote moved to the ⚠️ 例外與適用範圍 callout above (issue
                 #1286) — it used to render here in small gray text, gated on
                 usageExample existing, which made it invisible on ~95% of the
                 entries that carry a real usage.exceptions value. */}
-          </section>
-        )
-      }
-
-      <!-- notes (only if real content — attribution-only notes scrubbed) -->
-      {
-        notesClean && (
-          <section class="mb-8">
-            <h2 class="mb-2 text-[1.05rem] font-bold text-[#1a1a2e]">補充</h2>
-            <p class="m-0 text-[0.92rem] leading-[1.8] text-[#444]">
-              {notesClean}
-            </p>
-          </section>
-        )
-      }
-
-      <!-- category / subcategory chips → /terminology (no URL-param filter exists) -->
-      <section class="mb-8 flex flex-wrap items-center gap-2">
-        <span class="text-[0.8rem] text-[#94a3b8]">分類：</span>
-        {
-          p.category && (
-            <a
-              href="/terminology"
-              class="rounded-full border border-[#ddd] bg-white px-3 py-[0.25rem] text-[0.8rem] font-semibold text-[#555] no-underline transition-colors hover:border-[#1a1a2e] hover:text-[#1a1a2e]"
-            >
-              {p.category}
-            </a>
+            </section>
           )
         }
+
+        <!-- notes (only if real content — attribution-only notes scrubbed) -->
         {
-          p.subcategory && (
-            <a
-              href="/terminology"
-              class="rounded-full border border-[#ddd] bg-white px-3 py-[0.25rem] text-[0.8rem] text-[#666] no-underline transition-colors hover:border-[#1a1a2e] hover:text-[#1a1a2e]"
-            >
-              {p.subcategory}
-            </a>
+          notesClean && (
+            <section class="mb-8">
+              <h2 class="mb-2 text-[1.05rem] font-bold text-[#1a1a2e]">補充</h2>
+              <p class="m-0 text-[0.92rem] leading-[1.8] text-[#444]">
+                {notesClean}
+              </p>
+            </section>
           )
         }
-      </section>
 
-      <!-- FAQ — visible Q&A mirroring the FAQPage JSON-LD -->
-      <section class="mb-8">
-        <h2 class="mb-3 text-[1.05rem] font-bold text-[#1a1a2e]">常見問題</h2>
-        <dl class="m-0 flex flex-col gap-3">
+        <!-- category / subcategory chips → /terminology (no URL-param filter exists) -->
+        <section class="mb-8 flex flex-wrap items-center gap-2">
+          <span class="text-[0.8rem] text-[#94a3b8]">分類：</span>
           {
-            faqEntries.map((f) => (
-              <div class="rounded-xl border border-[#eee] bg-white p-4">
-                <dt class="mb-1 text-[0.92rem] font-bold text-[#1a1a2e]">
-                  {f.q}
-                </dt>
-                <dd class="m-0 text-[0.92rem] leading-[1.75] text-[#444]">
-                  {f.a}
-                </dd>
-              </div>
-            ))
+            p.category && (
+              <a
+                href="/terminology"
+                class="rounded-full border border-[#ddd] bg-white px-3 py-[0.25rem] text-[0.8rem] font-semibold text-[#555] no-underline transition-colors hover:border-[#1a1a2e] hover:text-[#1a1a2e]"
+              >
+                {p.category}
+              </a>
+            )
           }
-        </dl>
-      </section>
+          {
+            p.subcategory && (
+              <a
+                href="/terminology"
+                class="rounded-full border border-[#ddd] bg-white px-3 py-[0.25rem] text-[0.8rem] text-[#666] no-underline transition-colors hover:border-[#1a1a2e] hover:text-[#1a1a2e]"
+              >
+                {p.subcategory}
+              </a>
+            )
+          }
+        </section>
 
-      <!-- CTA: whole-paragraph converter -->
-      <a
-        href="/terminology/converter"
-        class="mb-10 flex items-center justify-between gap-4 rounded-2xl border-[1.5px] border-[#1a1a2e] bg-[#1a1a2e] p-5 text-white no-underline transition-colors hover:bg-[#2d2d50] hover:no-underline"
-      >
-        <div class="flex flex-col gap-1">
-          <span class="text-[1rem] font-bold">想轉換整段文字？</span>
-          <span class="text-[0.85rem] opacity-80"
-            >用台灣用語轉換器，一鍵把整篇中國用語換成台灣說法</span
+        <!-- FAQ — visible Q&A mirroring the FAQPage JSON-LD -->
+        <section class="mb-8">
+          <h2 class="mb-3 text-[1.05rem] font-bold text-[#1a1a2e]">常見問題</h2>
+          <dl class="m-0 flex flex-col gap-3">
+            {
+              faqEntries.map((f) => (
+                <div class="rounded-xl border border-[#eee] bg-white p-4">
+                  <dt class="mb-1 text-[0.92rem] font-bold text-[#1a1a2e]">
+                    {f.q}
+                  </dt>
+                  <dd class="m-0 text-[0.92rem] leading-[1.75] text-[#444]">
+                    {f.a}
+                  </dd>
+                </div>
+              ))
+            }
+          </dl>
+        </section>
+
+        <!-- CTA: whole-paragraph converter -->
+        <a
+          href="/terminology/converter"
+          class="mb-10 flex items-center justify-between gap-4 rounded-2xl border-[1.5px] border-[#1a1a2e] bg-[#1a1a2e] p-5 text-white no-underline transition-colors hover:bg-[#2d2d50] hover:no-underline"
+        >
+          <div class="flex flex-col gap-1">
+            <span class="text-[1rem] font-bold">想轉換整段文字？</span>
+            <span class="text-[0.85rem] opacity-80"
+              >用台灣用語轉換器，一鍵把整篇中國用語換成台灣說法</span
+            >
+          </div>
+          <span class="whitespace-nowrap text-[1.4rem]">🔄</span>
+        </a>
+
+        <!-- 嵌入中心入口（reports/design-embed-modules-2026-12-02.md §5.4） -->
+        <p class="-mt-6 mb-10 text-[0.85rem] text-[#666]">
+          想把「{taiwanPrimary}」這張台灣說法小卡放進你的網站？
+          <a {...termTrigger} class="font-bold text-[#1a1a2e] underline"
+            >嵌入這個詞條 →</a
           >
+        </p>
+
+        <!-- related terms (internal linking) -->
+        {
+          p.related.length > 0 && (
+            <section class="mb-6">
+              <h2 class="mb-3 text-[1.05rem] font-bold text-[#1a1a2e]">
+                相關用語
+              </h2>
+              <div class="grid grid-cols-2 gap-3 max-[480px]:grid-cols-1">
+                {p.related.map((r) => (
+                  <a
+                    href={`/terminology/${encodeURIComponent(r.id)}`}
+                    class="flex flex-col gap-[0.15rem] rounded-xl border border-[#eee] bg-white p-3 no-underline transition-all hover:border-[#ccc] hover:shadow-[0_2px_10px_rgba(0,0,0,0.06)] hover:no-underline"
+                  >
+                    <span class="font-[var(--font-editorial,Georgia,serif)] text-[1.05rem] font-bold text-[#1a1a2e]">
+                      {r.taiwan.split(/\s*\/\s*/)[0]}
+                    </span>
+                    <span class="text-[0.78rem] text-[#94a3b8]">
+                      中國：{r.china}
+                    </span>
+                  </a>
+                ))}
+              </div>
+            </section>
+          )
+        }
+
+        <!-- sources -->
+        {
+          p.sources.length > 0 && (
+            <section class="mb-6 border-t border-[#eee] pt-5">
+              <h2 class="mb-2 text-[0.85rem] font-bold uppercase tracking-[0.08em] text-[#94a3b8]">
+                來源
+              </h2>
+              <ul class="m-0 flex list-disc flex-col gap-1 pl-5">
+                {p.sources.map((s) =>
+                  isUrl(s) ? (
+                    <li class="text-[0.82rem] text-[#666]">
+                      <a
+                        href={s.trim()}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-[#00695c] underline"
+                      >
+                        {s.trim()}
+                      </a>
+                    </li>
+                  ) : (
+                    <li class="text-[0.82rem] text-[#666]">{s}</li>
+                  ),
+                )}
+              </ul>
+            </section>
+          )
+        }
+
+        <!-- back link + GitHub source -->
+        <div
+          class="flex flex-wrap items-center gap-4 border-t border-[#eee] pt-5 text-[0.85rem]"
+        >
+          <a
+            href="/terminology"
+            class="text-[#555] no-underline transition-colors hover:text-[#1a1a2e] hover:underline"
+          >
+            ← 回到用語詞庫
+          </a>
+          <a
+            href={`https://github.com/frank890417/taiwan-md/blob/main/data/terminology/${encodeURIComponent(p.id)}.yaml`}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-[#555] no-underline transition-colors hover:text-[#1a1a2e] hover:underline"
+          >
+            📂 在 GitHub 看這個詞條
+          </a>
         </div>
-        <span class="whitespace-nowrap text-[1.4rem]">🔄</span>
-      </a>
-
-      <!-- 嵌入中心入口（reports/design-embed-modules-2026-12-02.md §5.4） -->
-      <p class="-mt-6 mb-10 text-[0.85rem] text-[#666]">
-        想把「{taiwanPrimary}」這張台灣說法小卡放進你的網站？
-        <a {...termTrigger} class="font-bold text-[#1a1a2e] underline"
-          >嵌入這個詞條 →</a
-        >
-      </p>
-
-      <!-- related terms (internal linking) -->
-      {
-        p.related.length > 0 && (
-          <section class="mb-6">
-            <h2 class="mb-3 text-[1.05rem] font-bold text-[#1a1a2e]">
-              相關用語
-            </h2>
-            <div class="grid grid-cols-2 gap-3 max-[480px]:grid-cols-1">
-              {p.related.map((r) => (
-                <a
-                  href={`/terminology/${encodeURIComponent(r.id)}`}
-                  class="flex flex-col gap-[0.15rem] rounded-xl border border-[#eee] bg-white p-3 no-underline transition-all hover:border-[#ccc] hover:shadow-[0_2px_10px_rgba(0,0,0,0.06)] hover:no-underline"
-                >
-                  <span class="font-[var(--font-editorial,Georgia,serif)] text-[1.05rem] font-bold text-[#1a1a2e]">
-                    {r.taiwan.split(/\s*\/\s*/)[0]}
-                  </span>
-                  <span class="text-[0.78rem] text-[#94a3b8]">
-                    中國：{r.china}
-                  </span>
-                </a>
-              ))}
-            </div>
-          </section>
-        )
-      }
-
-      <!-- sources -->
-      {
-        p.sources.length > 0 && (
-          <section class="mb-6 border-t border-[#eee] pt-5">
-            <h2 class="mb-2 text-[0.85rem] font-bold uppercase tracking-[0.08em] text-[#94a3b8]">
-              來源
-            </h2>
-            <ul class="m-0 flex list-disc flex-col gap-1 pl-5">
-              {p.sources.map((s) =>
-                isUrl(s) ? (
-                  <li class="text-[0.82rem] text-[#666]">
-                    <a
-                      href={s.trim()}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="text-[#00695c] underline"
-                    >
-                      {s.trim()}
-                    </a>
-                  </li>
-                ) : (
-                  <li class="text-[0.82rem] text-[#666]">{s}</li>
-                ),
-              )}
-            </ul>
-          </section>
-        )
-      }
-
-      <!-- back link + GitHub source -->
-      <div
-        class="flex flex-wrap items-center gap-4 border-t border-[#eee] pt-5 text-[0.85rem]"
-      >
-        <a
-          href="/terminology"
-          class="text-[#555] no-underline transition-colors hover:text-[#1a1a2e] hover:underline"
-        >
-          ← 回到用語詞庫
-        </a>
-        <a
-          href={`https://github.com/frank890417/taiwan-md/blob/main/data/terminology/${encodeURIComponent(p.id)}.yaml`}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="text-[#555] no-underline transition-colors hover:text-[#1a1a2e] hover:underline"
-        >
-          📂 在 GitHub 看這個詞條
-        </a>
       </div>
-    </div>
-  </main>
+    </main>
 
-  <!-- DefinedTerm JSON-LD — single-term definitional intent -->
-  <script
-    type="application/ld+json"
-    set:html={JSON.stringify(definedTermLD, null, 2)}
-  />
-  <!-- FAQPage JSON-LD — 台灣怎麼說 / 算中國用語嗎 question intent -->
-  <script
-    type="application/ld+json"
-    set:html={JSON.stringify(faqLD, null, 2)}
-  />
-  <EmbedPopover lang="zh-TW" />
-</Layout>
-
-<script>
-  import { copyText } from '../../utils/clipboard';
-  document
-    .querySelectorAll<HTMLButtonElement>('.term-copy-link')
-    .forEach((btn) => {
-      btn.addEventListener('click', async () => {
-        const label = btn.querySelector('span');
-        const ok = await copyText(location.origin + location.pathname);
-        if (ok && label) label.textContent = btn.dataset.copied || '';
-      });
-    });
-</script>
+    <!-- DefinedTerm JSON-LD — single-term definitional intent -->
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(definedTermLD, null, 2)}
+    />
+    <!-- FAQPage JSON-LD — 台灣怎麼說 / 算中國用語嗎 question intent -->
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(faqLD, null, 2)}
+    />
+    <EmbedPopover lang="zh-TW" />
+  </Layout>
+</AliasGate>
