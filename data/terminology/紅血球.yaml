@@ -1,0 +1,23 @@
+id: '紅血球'
+category: daily
+subcategory: 醫療
+fork_type: B
+display:
+  taiwan: '紅血球'
+  china: '紅細胞'
+english: 'red blood cell'
+etymology:
+  origin: '《兩岸常用詞典》把「紅細胞」標為大陸用語，釋義是無核、雙凹圓盤形、含血紅素、負責運送氧氣的血球，並註明臺灣即「紅血球」。台灣詞條的讀音是 hóngxiěqiú，詞典還註明大陸讀 hóngxuèqiú。大陸以「細胞」總稱，台灣沿用「血球」稱呼血液中的細胞。台灣衛福部的營養衛教頁面寫「紅血球細胞」，可見台灣文字也會接著寫細胞二字。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣讀音是 hóngxiěqiú，中國讀 hóngxuèqiú；台灣衛教文字也會寫「紅血球細胞」。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E7%B4%85%E7%B4%B0%E8%83%9E.json'
+  - 'https://www.moedict.tw/~%E7%B4%85%E8%A1%80%E7%90%83.json'
+  - 'https://www.mohw.gov.tw/fp-5270-70534-1.html'
+added: '2026-12-10'
+updated: '2026-12-10'

@@ -1,0 +1,23 @@
+id: '薩克斯風'
+category: culture
+subcategory: 文化
+fork_type: B
+display:
+  taiwan: '薩克斯風'
+  china: '薩克斯管'
+english: 'saxophone'
+etymology:
+  origin: '薩克斯風是比利時人阿道夫·薩克斯（Adolphe Sax）發明的木管樂器，英文 saxophone。《兩岸常用詞典》把「薩克斯管」標為大陸用語，台灣則稱「薩克斯風」，也可簡稱「薩克斯」或「薩克管」。兩邊都取薩克斯的音譯，差在後一字：大陸用「管」，台灣用「風」。國家兩廳院的表演藝術平台介紹四重奏時，通篇用「薩克斯風」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣也說「薩克斯」或「薩克管」。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E8%96%A9%E5%85%8B%E6%96%AF%E7%AE%A1.json'
+  - 'https://www.moedict.tw/~%E8%96%A9%E5%85%8B%E6%96%AF%E9%A2%A8.json'
+  - 'https://par.npac-ntch.org/article/tag/1667352437282000'
+added: '2026-12-10'
+updated: '2026-12-10'

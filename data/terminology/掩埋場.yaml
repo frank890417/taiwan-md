@@ -1,0 +1,23 @@
+id: '掩埋場'
+category: daily
+subcategory: 居住
+fork_type: B
+display:
+  taiwan: '掩埋場'
+  china: '填埋場'
+english: 'landfill'
+etymology:
+  origin: '集中放置垃圾、廢棄物的場所。《兩岸常用詞典》把「填埋場」標為大陸用語，也作「填埋區」、「堆填場」，臺灣即「掩埋場」，兩邊釋義相同，差在動詞選字：大陸用「填」，臺灣用「掩」。環保署新聞稿寫「158場已封閉之掩埋場」復育成公園與運動場。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  《兩岸常用詞典》另列「堆填場」，那是香港的說法；台灣常見的是「衛生掩埋場」「垃圾掩埋場」。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E5%A1%AB%E5%9F%8B%E5%A0%B4.json'
+  - 'https://www.moedict.tw/~%E6%8E%A9%E5%9F%8B%E5%A0%B4.json'
+  - 'https://enews.moenv.gov.tw/page/3b3c62c78849f32f/f4cdf36a-2533-44e9-9624-816592a6c47f'
+added: '2026-12-10'
+updated: '2026-12-10'

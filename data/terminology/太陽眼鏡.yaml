@@ -1,0 +1,23 @@
+id: '太陽眼鏡'
+category: daily
+subcategory: 日常生活
+fork_type: B
+display:
+  taiwan: '太陽眼鏡 / 墨鏡'
+  china: '太陽鏡'
+english: 'sunglasses'
+etymology:
+  origin: '用深色鏡片製作、防止紫外線或強光傷眼的眼鏡。《兩岸常用詞典》標「太陽鏡」為大陸用語，臺灣說「太陽眼鏡」或「墨鏡」，且詞典指出兩岸都有「墨鏡」。衛福部國民健康署的防曬提醒寫「寬邊帽、太陽眼鏡、涼爽透氣之衣物」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  《兩岸常用詞典》註明「墨鏡」兩岸都說，所以這條的對照重點是「太陽鏡」與「太陽眼鏡」。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E5%A4%AA%E9%99%BD%E9%8F%A1.json'
+  - 'https://www.moedict.tw/~%E5%A4%AA%E9%99%BD%E7%9C%BC%E9%8F%A1.json'
+  - 'https://mohw.gov.tw/cp-2704-37222-1.html'
+added: '2026-12-10'
+updated: '2026-12-10'

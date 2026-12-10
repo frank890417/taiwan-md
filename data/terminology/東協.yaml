@@ -1,0 +1,23 @@
+id: '東協'
+category: education
+subcategory: 政治與行政
+fork_type: B
+display:
+  taiwan: '東協'
+  china: '東盟'
+english: 'ASEAN'
+etymology:
+  origin: '東南亞國家聯盟（臺灣稱東南亞國家協會）的簡稱，1967 年 8 月 8 日成立。《兩岸常用詞典》標「東盟」為大陸用語，臺灣說「東協」。兩邊的全稱一個用「聯盟」、一個用「協會」，簡稱各取一字。外交部新聞稿提到「東協十國」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣外交部、經濟部的文件都稱「東協」，例如「東協十國」。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E6%9D%B1%E7%9B%9F.json'
+  - 'https://www.moedict.tw/~%E6%9D%B1%E5%8D%94.json'
+  - 'https://www.mofa.gov.tw/News_Content.aspx?n=95&sms=73&s=118247'
+added: '2026-12-10'
+updated: '2026-12-10'

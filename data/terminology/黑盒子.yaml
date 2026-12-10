@@ -1,0 +1,23 @@
+id: '黑盒子'
+category: daily
+subcategory: 交通
+fork_type: B
+display:
+  taiwan: '黑盒子'
+  china: '黑匣子'
+english: 'flight recorder (black box)'
+etymology:
+  origin: '飛航資料紀錄器的俗稱，用來鑑定航空器事故。《兩岸常用詞典》把「黑匣子」標為大陸用語，釋義註明臺灣即「黑盒子」，臺側詞條另有比喻隱密難知之事的義項。中央社報導飛安會取得失事班機的紀錄器，寫作「黑盒子」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣偶爾也見「黑匣子」的寫法，屬少數；國家運輸安全調查委員會與主要媒體報導都用「黑盒子」。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E9%BB%91%E5%8C%A3%E5%AD%90.json'
+  - 'https://www.moedict.tw/~%E9%BB%91%E7%9B%92%E5%AD%90.json'
+  - 'https://www.cna.com.tw/news/firstnews/201502045011.aspx'
+added: '2026-12-10'
+updated: '2026-12-10'

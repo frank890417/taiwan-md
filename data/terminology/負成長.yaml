@@ -1,0 +1,23 @@
+id: '負成長'
+category: business
+subcategory: 金融
+fork_type: B
+display:
+  taiwan: '負成長'
+  china: '負增長'
+english: 'negative growth'
+etymology:
+  origin: '指數、指標下降、比上一期低。《兩岸常用詞典》標「負增長」為大陸用語，臺灣說「負成長」，例句有「人口負成長」「產值負成長」。公視報導主計總處公布第二季經濟成長率時，寫「是2016年第2季以來首度負成長」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  同一組對照還有「增長／成長」，例如中國說「經濟增長」，台灣說「經濟成長」。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E8%B2%A0%E5%A2%9E%E9%95%B7.json'
+  - 'https://www.moedict.tw/~%E8%B2%A0%E6%88%90%E9%95%B7.json'
+  - 'https://news.pts.org.tw/article/489171'
+added: '2026-12-10'
+updated: '2026-12-10'

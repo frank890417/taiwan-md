@@ -1,0 +1,24 @@
+id: '基因體'
+category: tech
+subcategory: 科技通用
+fork_type: B
+auto_convert: false # 中國側字串會出現在台灣正常用詞裡，見 notes
+display:
+  taiwan: '基因體'
+  china: '基因組'
+english: 'genome'
+etymology:
+  origin: '《兩岸常用詞典》把「基因組」標為大陸用語，釋義是某一生物體或病毒的遺傳物質，包括全部基因及非編碼性核酸序列，並註明臺灣即「基因體」。兩邊都是 genome 的意譯，差在後綴取「組」或取「體」。台灣國衛院宣布成立的聯盟就叫「台灣全基因體定序聯盟」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣學界與國家衛生研究院用「基因體」，例如「台灣全基因體定序聯盟」。「基因組合」是另一個詞，所以不交給轉換器自動取代。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E5%9F%BA%E5%9B%A0%E7%B5%84.json'
+  - 'https://www.moedict.tw/~%E5%9F%BA%E5%9B%A0%E9%AB%94.json'
+  - 'https://health.tvbs.com.tw/medical/354518'
+added: '2026-12-10'
+updated: '2026-12-10'

@@ -1,0 +1,23 @@
+id: '人造皮'
+category: daily
+subcategory: 日常生活
+fork_type: B
+display:
+  taiwan: '人造皮 / 合成皮'
+  china: '人造革'
+english: 'synthetic leather'
+etymology:
+  origin: '《兩岸常用詞典》把「人造革」標為大陸用語，釋義是外表很像皮革的塑膠製品，並註明臺灣即「人造皮」。台大學術資料庫收錄的論文題名就寫「人造皮(與合成皮)製造工人二甲基甲醯胺之暴露」，台灣業界另有「合成皮」的說法。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣業界也說「人造皮革」；引用的台大論文題名並列「人造皮」與「合成皮」。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E4%BA%BA%E9%80%A0%E9%9D%A9.json'
+  - 'https://www.moedict.tw/~%E4%BA%BA%E9%80%A0%E7%9A%AE.json'
+  - 'https://scholars.lib.ntu.edu.tw/handle/123456789/111385?&locale=en'
+added: '2026-12-10'
+updated: '2026-12-10'

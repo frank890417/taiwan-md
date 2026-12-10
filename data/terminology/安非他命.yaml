@@ -1,0 +1,23 @@
+id: '安非他命'
+category: daily
+subcategory: 醫療
+fork_type: B
+display:
+  taiwan: '安非他命'
+  china: '安非他明'
+english: 'amphetamine'
+etymology:
+  origin: '英文 amphetamine 的音譯，末字大陸用「明」，臺灣用「命」。《兩岸常用詞典》把「安非他明」標為大陸用語，釋義為會使中樞神經系統興奮、今已列為禁藥的藥物，並註明臺灣即「安非他命」、「安公子」。衛福部食藥署公告的標題與條文使用「安非他命類」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣俗稱「安公子」；台灣常見的「甲基安非他命」用的是同一個音譯。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E5%AE%89%E9%9D%9E%E4%BB%96%E6%98%8E.json'
+  - 'https://www.moedict.tw/~%E5%AE%89%E9%9D%9E%E4%BB%96%E5%91%BD.json'
+  - 'https://www.fda.gov.tw/Tc/newsContent.aspx?cid=3&id=31191'
+added: '2026-12-10'
+updated: '2026-12-10'

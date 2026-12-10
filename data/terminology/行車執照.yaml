@@ -1,0 +1,23 @@
+id: '行車執照'
+category: daily
+subcategory: 交通
+fork_type: B
+display:
+  taiwan: '行車執照 / 行照'
+  china: '行駛證'
+english: 'vehicle license'
+etymology:
+  origin: '《兩岸常用詞典》把「行駛證」標為大陸用語，釋義是交通管理機關核發、檢驗合格車輛行駛的憑證，並註明臺灣即「行車執照」，簡稱「行照」。台灣由交通部公路總局公路監理機關核發，駕駛人須隨車攜帶。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣由交通部公路局的監理機關核發，口語簡稱「行照」，與「駕照」是兩張不同的證件。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E8%A1%8C%E9%A7%9B%E8%AD%89.json'
+  - 'https://www.moedict.tw/~%E8%A1%8C%E8%BB%8A%E5%9F%B7%E7%85%A7.json'
+  - 'https://news.tvbs.com.tw/life/2892284'
+added: '2026-12-10'
+updated: '2026-12-10'

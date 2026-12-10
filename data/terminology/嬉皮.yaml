@@ -1,0 +1,23 @@
+id: '嬉皮'
+category: culture
+subcategory: 文化
+fork_type: F
+display:
+  taiwan: '嬉皮'
+  china: '嬉皮士'
+english: 'hippie'
+etymology:
+  origin: '「嬉皮」是 hippie 的音譯。《兩岸常用詞典》把「嬉皮士」標為大陸用語，並註明臺灣即「嬉皮」，兩邊釋義相同，差在後面加不加「士」。台灣報導談 1969 年的音樂節與反戰風潮時，直接說「嬉皮文化」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  兩邊都是 hippie 的音譯，台灣文字偶爾也見「嬉皮士」，常用說法是「嬉皮」。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E5%AC%89%E7%9A%AE%E5%A3%AB.json'
+  - 'https://www.moedict.tw/~%E5%AC%89%E7%9A%AE.json'
+  - 'https://news.pts.org.tw/article/442009'
+added: '2026-12-10'
+updated: '2026-12-10'

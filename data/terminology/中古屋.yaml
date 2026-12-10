@@ -1,0 +1,24 @@
+id: '中古屋'
+category: daily
+subcategory: 居住
+fork_type: B
+auto_convert: false # 中國側字串會出現在台灣正常用詞裡，見 notes
+display:
+  taiwan: '中古屋 / 二手屋'
+  china: '二手房'
+english: 'second-hand house'
+etymology:
+  origin: '《兩岸常用詞典》釋義是經過一次以上轉手交易的房屋，大陸說「二手房」或「二手樓」，台灣說「二手屋」或「中古屋」。台灣詞典另有「中古屋」的專門義項：興建完工已領取使用執照超過三年的房屋。台灣的房市文章把預售屋與中古屋並列討論。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  《兩岸常用詞典》也記台灣有「二手屋」的說法；「中古屋」在台灣另有「完工領照超過三年的房屋」的專門用法。「二手房屋」「二手房東」會含這個字串，所以不交給轉換器自動取代。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E4%BA%8C%E6%89%8B%E6%88%BF.json'
+  - 'https://www.moedict.tw/~%E4%B8%AD%E5%8F%A4%E5%B1%8B.json'
+  - 'https://money.udn.com/money/story/5621/9047645'
+added: '2026-12-10'
+updated: '2026-12-10'

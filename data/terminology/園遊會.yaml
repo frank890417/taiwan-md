@@ -1,0 +1,23 @@
+id: '園遊會'
+category: education
+subcategory: 教育
+fork_type: orthographic
+display:
+  taiwan: '園遊會'
+  china: '遊園會'
+english: 'fair / garden party'
+etymology:
+  origin: '機關、學校或企業團體為某種目的或節慶舉辦的遊園活動。《兩岸常用詞典》把「遊園會」標為大陸用語，臺灣即「園遊會」，釋義相同，兩詞只是「遊」「園」二字次序顛倒。詞典臺灣例句為「慶祝校慶，學校決定舉辦園遊會」；聯合新聞網報導新北市南山中學「小王子星願園遊會」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  兩個詞只差字序；台灣學校校慶常辦園遊會。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E9%81%8A%E5%9C%92%E6%9C%83.json'
+  - 'https://www.moedict.tw/~%E5%9C%92%E9%81%8A%E6%9C%83.json'
+  - 'https://udn.com/news/story/6898/9410294'
+added: '2026-12-10'
+updated: '2026-12-10'

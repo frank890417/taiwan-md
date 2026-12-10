@@ -1,0 +1,23 @@
+id: '戴奧辛'
+category: daily
+subcategory: 自然與環境
+fork_type: B
+display:
+  taiwan: '戴奧辛'
+  china: '二噁英'
+english: 'dioxin'
+etymology:
+  origin: '燃燒廢五金或聚氯乙烯時產生的劇毒有機化合物，英文名 dioxin。《兩岸常用詞典》標「二噁英」為大陸用語，臺灣說「戴奧辛」。前者按化學結構意譯，後者按英文發音音譯。衛福部食藥署的說明寫「戴奧辛是持久性有機污染物的一員」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣官方文件偶爾會在「戴奧辛」後面括號並列「二噁英」，方便對照中國文獻。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E4%BA%8C%E5%99%81%E8%8B%B1.json'
+  - 'https://www.moedict.tw/~%E6%88%B4%E5%A5%A7%E8%BE%9B.json'
+  - 'https://www.fda.gov.tw/TC/faqContent.aspx?cid=129&id=156'
+added: '2026-12-10'
+updated: '2026-12-10'

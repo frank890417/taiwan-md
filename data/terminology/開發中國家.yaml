@@ -1,0 +1,24 @@
+id: '開發中國家'
+category: education
+subcategory: 政治與行政
+fork_type: B
+auto_convert: false # 台灣也有人用中國側說法，不自動取代，見 notes
+display:
+  taiwan: '開發中國家'
+  china: '發展中國家'
+english: 'developing country'
+etymology:
+  origin: '指國民所得與工業化程度較低的國家。《兩岸常用詞典》把「發展中國家」標為大陸用語，釋義註明臺灣即「開發中國家」。台灣行政院國情簡介與經濟部國貿署在談國際貿易與援助時，用的都是「開發中國家」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣文字偶爾也寫「發展中國家」，官方與正式報導較常用「開發中國家」。兩種都有人用，所以不交給轉換器自動取代。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E7%99%BC%E5%B1%95%E4%B8%AD%E5%9C%8B%E5%AE%B6.json'
+  - 'https://www.moedict.tw/~%E9%96%8B%E7%99%BC%E4%B8%AD%E5%9C%8B%E5%AE%B6.json'
+  - 'https://www.ey.gov.tw/state/B099023D3EE2B593/e529d6b0-e467-45fc-9a5a-4facb49a8243'
+added: '2026-12-10'
+updated: '2026-12-10'

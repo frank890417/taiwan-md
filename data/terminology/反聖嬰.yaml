@@ -1,0 +1,23 @@
+id: '反聖嬰'
+category: daily
+subcategory: 自然與環境
+fork_type: B
+display:
+  taiwan: '反聖嬰'
+  china: '拉尼娜'
+english: 'La Niña'
+etymology:
+  origin: '東太平洋表面海水水溫較平均值下降的大氣海洋現象。《兩岸常用詞典》說明「拉尼娜」是西班牙文 La Niña 的音譯，相對於「厄爾尼諾」而命名，標為大陸用語。臺灣把相對的「聖嬰」現象反過來叫「反聖嬰」，用意譯對應。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣新聞報導常把「反聖嬰」與音譯「拉尼娜」並列，音譯本身不算錯，但敘述時台灣慣用「反聖嬰」。引用的聯合報專欄作者是民間氣象人士，句子引述中央氣象署的說法。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E6%8B%89%E5%B0%BC%E5%A8%9C.json'
+  - 'https://www.moedict.tw/~%E5%8F%8D%E8%81%96%E5%AC%B0.json'
+  - 'https://udn.com/news/story/7266/9233679'
+added: '2026-12-10'
+updated: '2026-12-10'

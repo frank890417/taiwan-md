@@ -1,0 +1,23 @@
+id: '過動症'
+category: daily
+subcategory: 醫療
+fork_type: B
+display:
+  taiwan: '過動症 / 注意力不足過動症'
+  china: '多動症'
+english: 'ADHD'
+etymology:
+  origin: '以注意力不集中、活動量過多、自制力弱為特徵的精神失調症狀。《兩岸常用詞典》把「多動症」標為大陸用語，釋義註明臺灣即「過動症」或「注意力缺陷過動症」。台灣衛福部衛教與中央社報導多用「注意力不足過動症」及簡稱「過動症」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣醫界的正式名稱是「注意力不足過動症」（ADHD），日常簡稱「過動症」。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E5%A4%9A%E5%8B%95%E7%97%87.json'
+  - 'https://www.moedict.tw/~%E9%81%8E%E5%8B%95%E7%97%87.json'
+  - 'https://www.cna.com.tw/news/ahel/202209130207.aspx'
+added: '2026-12-10'
+updated: '2026-12-10'

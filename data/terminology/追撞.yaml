@@ -1,0 +1,23 @@
+id: '追撞'
+category: daily
+subcategory: 交通
+fork_type: B
+display:
+  taiwan: '追撞'
+  china: '追尾'
+english: 'rear-end collision'
+etymology:
+  origin: '《兩岸常用詞典》把「追尾」標為大陸用語，釋義是行駛中後車撞到前車車尾，並註明臺灣即「追撞」，臺灣詞條還舉例「保持車距，嚴防追撞」。中央社報導宜蘭事故時寫拖板車「追撞前方10台車輛」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  台灣口語偶爾也說「追尾」，新聞與交通法規用語是「追撞」。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E8%BF%BD%E5%B0%BE.json'
+  - 'https://www.moedict.tw/~%E8%BF%BD%E6%92%9E.json'
+  - 'https://www.cna.com.tw/news/asoc/202402210388.aspx'
+added: '2026-12-10'
+updated: '2026-12-10'

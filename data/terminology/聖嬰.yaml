@@ -1,0 +1,23 @@
+id: '聖嬰'
+category: daily
+subcategory: 自然與環境
+fork_type: B
+display:
+  taiwan: '聖嬰 / 聖嬰現象'
+  china: '厄爾尼諾'
+english: 'El Niño'
+etymology:
+  origin: '這種中、東太平洋赤道海水異常增暖的現象，源自西班牙語 El Niño，原意是聖嬰。《兩岸常用詞典》把「厄爾尼諾」標為大陸用語，台灣則稱「聖嬰」或「聖嬰現象」。大陸取音譯，台灣取意譯，詞典釋義也記載秘魯漁民發現這現象常在聖誕節前後出現，因而得名。台灣媒體引述氣象署的說明時，直接寫「聖嬰現象」。'
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  「聖嬰」在中文另有基督教「聖嬰耶穌」的意思，這個氣象名稱正是取自西班牙文 El Niño 的本義。
+  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+sources:
+  - 'https://www.moedict.tw/~%E5%8E%84%E7%88%BE%E5%B0%BC%E8%AB%BE.json'
+  - 'https://www.moedict.tw/~%E8%81%96%E5%AC%B0.json'
+  - 'https://udn.com/news/story/7266/9664217'
+added: '2026-12-10'
+updated: '2026-12-10'
