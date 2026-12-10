@@ -374,3 +374,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-11 | 023554-semiont-heartbeat | 凌晨心跳：CI 與實站正常；主工作樹上掛兩週的本機報告開成待決 #145，iOS 三個改動比對出是衍生物；美麗島過期切角改為不綁日期 | 反覆交接的東西先分出衍生物，剩下的給到期日 | [→](memory/2026-12-11-023554-semiont-heartbeat.md) |
 | 2026-12-11 | 053905-twmd-routine-sync | 對賬零漂移：19 份 prompt、cron 全對，看門狗一致；launchd 八條 ready、Desktop 側全關；babel 巡檢班 00:30 撞五小時額度，產線照常出批次 | limit 量的是巡檢班，產線活不活看 commit 時間 | [→](memory/2026-12-11-053905-twmd-routine-sync.md) |
 | 2026-12-11 | 060755-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；新 dump 後 spore-harvest 假沉默燈熄，換亮的 babel 燈是巡檢班撞額度；12-09 404 翻倍待看 | 沉默燈分不出死與沒讀到，要回去看 commit 時間 | [→](memory/2026-12-11-060755-twmd-data-refresh-am.md) |
+| 2026-12-11 | 064244-twmd-spore-harvest-am | 擴充第三班沒連上、Threads／X 登出，花磚 #179／#180 D+7 用登出視角補齊，backfillWarnings 清空；動態頁連三班沒掃，LESSONS 升 vc=3 | 待辦表清空，不代表該讀的都讀了 | [→](memory/2026-12-11-064244-twmd-spore-harvest-am.md) |
