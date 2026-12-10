@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-10T16:12:14+08:00",
-    "zhCommitHead": "4f756c72b8",
+    "lastUpdated": "2026-12-10T16:26:16+08:00",
+    "zhCommitHead": "bfc40c5718",
     "totalZh": 1214,
     "activeLanguages": [
       "en",
@@ -20,21 +20,37 @@
     "summary": {
       "en": {
         "total_zh": 1214,
-        "fresh": 1205,
-        "stale": 3,
+        "fresh": 1204,
+        "stale": 4,
         "metadata_stale": 6,
         "missing": 0,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1214,
-        "fresh": 1204,
-        "stale": 2,
+        "fresh": 1203,
+        "stale": 3,
         "metadata_stale": 8,
         "missing": 0,
         "orphan": 0
       },
       "ko": {
+        "total_zh": 1214,
+        "fresh": 1203,
+        "stale": 6,
+        "metadata_stale": 5,
+        "missing": 0,
+        "orphan": 0
+      },
+      "es": {
+        "total_zh": 1214,
+        "fresh": 1200,
+        "stale": 10,
+        "metadata_stale": 4,
+        "missing": 0,
+        "orphan": 0
+      },
+      "fr": {
         "total_zh": 1214,
         "fresh": 1204,
         "stale": 5,
@@ -42,74 +58,58 @@
         "missing": 0,
         "orphan": 0
       },
-      "es": {
-        "total_zh": 1214,
-        "fresh": 1201,
-        "stale": 9,
-        "metadata_stale": 4,
-        "missing": 0,
-        "orphan": 0
-      },
-      "fr": {
-        "total_zh": 1214,
-        "fresh": 1205,
-        "stale": 4,
-        "metadata_stale": 5,
-        "missing": 0,
-        "orphan": 0
-      },
       "vi": {
         "total_zh": 1214,
-        "fresh": 1204,
-        "stale": 8,
+        "fresh": 1203,
+        "stale": 9,
         "metadata_stale": 2,
         "missing": 0,
         "orphan": 0
       },
       "id": {
         "total_zh": 1214,
-        "fresh": 1199,
-        "stale": 7,
+        "fresh": 1198,
+        "stale": 8,
         "metadata_stale": 8,
         "missing": 0,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1214,
-        "fresh": 1208,
-        "stale": 3,
+        "fresh": 1207,
+        "stale": 4,
         "metadata_stale": 3,
         "missing": 0,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1214,
-        "fresh": 1193,
-        "stale": 15,
+        "fresh": 1192,
+        "stale": 16,
         "metadata_stale": 6,
         "missing": 0,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1214,
-        "fresh": 1206,
-        "stale": 4,
+        "fresh": 1205,
+        "stale": 5,
         "metadata_stale": 3,
         "missing": 1,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1214,
-        "fresh": 1208,
-        "stale": 3,
+        "fresh": 1207,
+        "stale": 4,
         "metadata_stale": 3,
         "missing": 0,
         "orphan": 0
       },
       "de": {
         "total_zh": 1214,
-        "fresh": 1152,
-        "stale": 26,
+        "fresh": 1151,
+        "stale": 27,
         "metadata_stale": 36,
         "missing": 0,
         "orphan": 0
@@ -24426,8 +24426,8 @@
           "sourceContentHash": "sha256:0052f66a7d8738c5",
           "sourceBodyHash": "sha256:6bdb1c40d1477a30",
           "translatedAt": "2026-11-19T13:16:33.006402+00:00",
-          "translationLastCommit": "2599c7b1",
-          "translationLastModified": "2026-11-19T22:49:16+08:00",
+          "translationLastCommit": "6befa1b7",
+          "translationLastModified": "2026-12-10T12:04:39+08:00",
           "inferred": false,
           "footnoteDefs": 33,
           "bytes": 45902,
@@ -37976,8 +37976,8 @@
           "sourceContentHash": "sha256:c4ab423af923a984",
           "sourceBodyHash": "sha256:429230fac9b89ba1",
           "translatedAt": "2026-06-16T17:04:12Z",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "e646175d",
+          "translationLastModified": "2026-12-10T14:10:30+08:00",
           "inferred": false,
           "footnoteDefs": 36,
           "bytes": 52762,
@@ -48698,8 +48698,8 @@
           "sourceContentHash": "sha256:799ca5362c21601f",
           "sourceBodyHash": "sha256:55c20a0d0cb340b3",
           "translatedAt": "2026-09-13T09:47:07.598571+00:00",
-          "translationLastCommit": "2cce03d5",
-          "translationLastModified": "2026-10-10T23:40:51+08:00",
+          "translationLastCommit": "6004d0b3",
+          "translationLastModified": "2026-12-10T11:51:37+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 72360,
@@ -51728,8 +51728,8 @@
           "sourceContentHash": "sha256:112b7f69f9a52776",
           "sourceBodyHash": "sha256:ee5f05761a053be1",
           "translatedAt": "2026-09-12T15:46:45+08:00",
-          "translationLastCommit": "1dd00333",
-          "translationLastModified": "2026-10-31T08:37:26+08:00",
+          "translationLastCommit": "6004d0b3",
+          "translationLastModified": "2026-12-10T11:51:37+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 33642,
@@ -82232,8 +82232,8 @@
           "sourceContentHash": "sha256:7e65f8502d11caf3",
           "sourceBodyHash": "sha256:a65ee738971af088",
           "translatedAt": "2026-12-06T03:08:26.334092+00:00",
-          "translationLastCommit": "be6cbfad",
-          "translationLastModified": "2026-12-06T12:48:16+08:00",
+          "translationLastCommit": "e646175d",
+          "translationLastModified": "2026-12-10T14:10:30+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 52198,
@@ -90893,10 +90893,10 @@
     },
     "About/為什麼台灣需要自己的知識庫.md": {
       "zh": {
-        "lastCommit": "b7dd7863",
-        "lastModified": "2026-07-19T09:53:08+08:00",
-        "contentHash": "sha256:20046b0bdaf571de",
-        "bodyHash": "sha256:43aaf2c0f446a093"
+        "lastCommit": "5c040e29",
+        "lastModified": "2026-12-10T14:36:12+08:00",
+        "contentHash": "sha256:aa821192f9d3bf1c",
+        "bodyHash": "sha256:bae3a77ff244cbeb"
       },
       "translations": {
         "en": {
@@ -90912,8 +90912,8 @@
           "footnoteDefs": 25,
           "bytes": 46678,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (29→25)"
         },
         "ja": {
           "path": "ja/About/why-taiwan-needs-its-own-knowledge-base.md",
@@ -90928,8 +90928,8 @@
           "footnoteDefs": 25,
           "bytes": 63792,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (29→25)"
         },
         "ko": {
           "path": "ko/About/why-taiwan-needs-its-own-knowledge-base.md",
@@ -90944,8 +90944,8 @@
           "footnoteDefs": 25,
           "bytes": 51120,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (29→25)"
         },
         "es": {
           "path": "es/About/why-taiwan-needs-its-own-knowledge-base.md",
@@ -90960,8 +90960,8 @@
           "footnoteDefs": 25,
           "bytes": 52753,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (29→25)"
         },
         "fr": {
           "path": "fr/About/why-taiwan-needs-its-own-knowledge-base.md",
@@ -90976,8 +90976,8 @@
           "footnoteDefs": 25,
           "bytes": 48709,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (29→25)"
         },
         "vi": {
           "path": "vi/About/why-taiwan-needs-its-own-knowledge-base.md",
@@ -90992,8 +90992,8 @@
           "footnoteDefs": 25,
           "bytes": 60906,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (29→25)"
         },
         "id": {
           "path": "id/About/why-taiwan-needs-its-own-knowledge-base.md",
@@ -91008,8 +91008,8 @@
           "footnoteDefs": 25,
           "bytes": 50906,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (29→25)"
         },
         "pt": {
           "path": "pt/About/why-taiwan-needs-its-own-knowledge-base.md",
@@ -91024,8 +91024,8 @@
           "footnoteDefs": 25,
           "bytes": 51206,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (29→25)"
         },
         "hi": {
           "path": "hi/About/why-taiwan-needs-its-own-knowledge-base.md",
@@ -91040,8 +91040,8 @@
           "footnoteDefs": 25,
           "bytes": 99858,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (29→25)"
         },
         "ar": {
           "path": "ar/About/why-taiwan-needs-its-own-knowledge-base.md",
@@ -91056,8 +91056,8 @@
           "footnoteDefs": 25,
           "bytes": 69817,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (29→25)"
         },
         "ru": {
           "path": "ru/About/why-taiwan-needs-its-own-knowledge-base.md",
@@ -91072,8 +91072,8 @@
           "footnoteDefs": 25,
           "bytes": 86668,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (29→25)"
         },
         "de": {
           "path": "de/About/why-taiwan-needs-its-own-knowledge-base.md",
@@ -91088,8 +91088,8 @@
           "footnoteDefs": 25,
           "bytes": 56899,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (29→25)"
         }
       }
     },
@@ -106288,8 +106288,8 @@
           "sourceContentHash": "sha256:86136985cda69b56",
           "sourceBodyHash": "sha256:481eaba369f94755",
           "translatedAt": "2026-11-04T20:04:36.960090+00:00",
-          "translationLastCommit": "3b644f18",
-          "translationLastModified": "2026-11-05T04:20:16+08:00",
+          "translationLastCommit": "e646175d",
+          "translationLastModified": "2026-12-10T14:10:30+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 10540,
@@ -114814,8 +114814,8 @@
           "sourceContentHash": "sha256:97d6b82d28404593",
           "sourceBodyHash": "sha256:0c3024d2af149e55",
           "translatedAt": "2026-11-04T21:12:05.675060+00:00",
-          "translationLastCommit": "6ae9588c",
-          "translationLastModified": "2026-11-05T05:32:08+08:00",
+          "translationLastCommit": "35eeb5a4",
+          "translationLastModified": "2026-12-10T12:20:52+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 7664,
@@ -121714,8 +121714,8 @@
           "sourceContentHash": "sha256:e43b16ae63cbdb17",
           "sourceBodyHash": "sha256:1cde30bd00a46d49",
           "translatedAt": "2026-12-05T03:55:55.867278+00:00",
-          "translationLastCommit": "deba799a",
-          "translationLastModified": "2026-12-05T12:18:50+08:00",
+          "translationLastCommit": "2bfbbe1c",
+          "translationLastModified": "2026-12-10T11:05:06+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 39762,
@@ -122118,8 +122118,8 @@
           "sourceContentHash": "sha256:1c035df4dee1c3d3",
           "sourceBodyHash": "sha256:e6fee31313863c50",
           "translatedAt": "2026-10-02T18:36:11.405799+00:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translationLastCommit": "6befa1b7",
+          "translationLastModified": "2026-12-10T12:04:39+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 41733,
@@ -124750,8 +124750,8 @@
           "sourceContentHash": "sha256:11fc2d2ddbeac051",
           "sourceBodyHash": "sha256:ecc6d9a502536bda",
           "translatedAt": "2026-12-02T14:45:06.140495+00:00",
-          "translationLastCommit": "f025ebe6",
-          "translationLastModified": "2026-12-03T00:03:20+08:00",
+          "translationLastCommit": "35eeb5a4",
+          "translationLastModified": "2026-12-10T12:20:52+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 27603,
@@ -158174,8 +158174,8 @@
           "sourceContentHash": "sha256:2f3feb8df34cdc45",
           "sourceBodyHash": "sha256:3e236311319150f0",
           "translatedAt": "2026-09-13T05:38:34+08:00",
-          "translationLastCommit": "1dd00333",
-          "translationLastModified": "2026-10-31T08:37:26+08:00",
+          "translationLastCommit": "6004d0b3",
+          "translationLastModified": "2026-12-10T11:51:37+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 30733,
@@ -167886,8 +167886,8 @@
           "sourceContentHash": "sha256:90efb96feb86e99d",
           "sourceBodyHash": "sha256:dff447eeed675def",
           "translatedAt": "2026-09-14T22:35:22+08:00",
-          "translationLastCommit": "317a9094",
-          "translationLastModified": "2026-10-31T09:39:52+09:00",
+          "translationLastCommit": "6befa1b7",
+          "translationLastModified": "2026-12-10T12:04:39+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 26964,
@@ -175552,8 +175552,8 @@
           "sourceContentHash": "sha256:e1b77b1bcfa11b48",
           "sourceBodyHash": "sha256:8824b980fb94339c",
           "translatedAt": "2026-08-09T15:02:41+08:00",
-          "translationLastCommit": "25ec53e7",
-          "translationLastModified": "2026-10-10T23:45:03+08:00",
+          "translationLastCommit": "e646175d",
+          "translationLastModified": "2026-12-10T14:10:30+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 22633,
@@ -188300,8 +188300,8 @@
           "sourceContentHash": "sha256:d72e5afc75c149c9",
           "sourceBodyHash": "sha256:5057c04dea867ce3",
           "translatedAt": "2026-09-14T22:35:22+08:00",
-          "translationLastCommit": "7e8097e5",
-          "translationLastModified": "2026-09-15T06:59:24+08:00",
+          "translationLastCommit": "35eeb5a4",
+          "translationLastModified": "2026-12-10T12:20:52+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 25460,
@@ -195962,8 +195962,8 @@
           "sourceContentHash": "sha256:c532a9d95ccbcaaf",
           "sourceBodyHash": "sha256:530ea0ffb4d07e77",
           "translatedAt": "2026-07-26T08:13:09+08:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "e646175d",
+          "translationLastModified": "2026-12-10T14:10:30+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 23838,
@@ -202646,8 +202646,8 @@
           "sourceContentHash": "sha256:0efe004ac219c7e1",
           "sourceBodyHash": "sha256:60dbc011718fc443",
           "translatedAt": "2026-09-12T22:04:14+08:00",
-          "translationLastCommit": "1dd00333",
-          "translationLastModified": "2026-10-31T08:37:26+08:00",
+          "translationLastCommit": "6004d0b3",
+          "translationLastModified": "2026-12-10T11:51:37+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 30305,
@@ -215560,8 +215560,8 @@
           "sourceContentHash": "sha256:2b8d67aa5824f2f2",
           "sourceBodyHash": "sha256:cf2c3e11ea1bbb06",
           "translatedAt": "2026-11-28T23:13:31.191050+00:00",
-          "translationLastCommit": "55991c95",
-          "translationLastModified": "2026-11-29T08:45:08+08:00",
+          "translationLastCommit": "6befa1b7",
+          "translationLastModified": "2026-12-10T12:04:39+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 54800,
@@ -225878,8 +225878,8 @@
           "sourceContentHash": "sha256:e56ce4cd86cc45fe",
           "sourceBodyHash": "sha256:0221e0902ecca787",
           "translatedAt": "2026-12-05T04:53:08.535874+00:00",
-          "translationLastCommit": "ad86171b",
-          "translationLastModified": "2026-12-05T14:04:25+08:00",
+          "translationLastCommit": "6befa1b7",
+          "translationLastModified": "2026-12-10T12:04:39+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 30895,
@@ -228690,11 +228690,11 @@
           "sourceContentHash": "sha256:ad45b627d00f528f",
           "sourceBodyHash": "sha256:da4269ea46f7ec77",
           "translatedAt": "2026-07-15T00:51:51+08:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "e646175d",
+          "translationLastModified": "2026-12-10T14:10:30+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 42330,
+          "bytes": 42327,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -230508,8 +230508,8 @@
           "sourceContentHash": "sha256:158a36dc208ac1d9",
           "sourceBodyHash": "sha256:7e1fc8eb24498ac3",
           "translatedAt": "2026-07-26T08:13:09+08:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "6004d0b3",
+          "translationLastModified": "2026-12-10T11:51:37+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 29962,
@@ -245490,8 +245490,8 @@
           "sourceContentHash": "sha256:62f6fd495af53008",
           "sourceBodyHash": "sha256:c1b9c7e5ddcd77c5",
           "translatedAt": "2026-12-10T06:17:21.539301+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e8d97a31",
+          "translationLastModified": "2026-12-10T16:12:14+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 40396,
