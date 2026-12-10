@@ -1,25 +1,18 @@
 ---
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Technology/不入地窖焉能睡覺.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d882a7c06037e89c'
-sourceBodyHash: 'sha256:abaef255e91e930b'
-translatedAt: '2026-08-09T11:16:34+08:00'
-title: 'Không bước vào hầm ngục, làm sao ngủ được: ba mươi năm cộng đồng game Đài Loan'
-description: 'Cuối những năm 1990, một trang web chữ trắng trên nền đen chứa toàn bộ cách chơi và bí kíp của hơn 90% trò chơi máy tính ở Đài Loan, cộng đồng game gọi nó là "hầm ngục". Rồi Gamebase đến, Bahamut đến. Ba cái tên, ba thời kỳ, một con đường từ modem quay số tới cộng đồng 6 triệu thành viên.'
+title: 'Không vào "Hầm", sao có thể ngủ yên: Ba mươi năm của cộng đồng trò chơi Đài Loan'
+description: 'Cuối thập niên 1990, sau tiếng rít của modem 56K, trang web "Hầm" (Cellar) với nền đen chữ trắng hiện lên, chứa đựng tới 90% bí kíp game PC tại Đài Loan. Sau đó là Gamebase và sự trỗi dậy mạnh mẽ của Bahamut.'
 date: 2026-04-23
 category: 'Technology'
 tags:
   [
-    'hầm ngục',
+    'Hầm (Cellar)',
     'Gamebase',
     'Bahamut',
-    'cộng đồng game',
+    'cộng đồng trò chơi',
     'BBS',
-    'Trần Kiến Hoằng',
+    'Trần Kiến Hoành (Chen Jian-hong)',
     'GNN',
-    'game Đài Loan',
+    'trò chơi Đài Loan',
   ]
 subcategory: '社群與數位文化'
 author: 'zaious'
@@ -27,176 +20,181 @@ featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
 readingTime: 10
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Technology/不入地窖焉能睡覺.md'
+sourceCommitSha: '7ee64d7512'
+sourceContentHash: 'sha256:d882a7c06037e89c'
+sourceBodyHash: 'sha256:abaef255e91e930b'
+translatedAt: '2026-12-10T01:38:17+08:00'
 ---
 
-> Những điểm tụ tập trực tuyến của game thủ Đài Loan đã thay ba lần chỗ ở trong ba mươi năm. "Hầm ngục" cuối những năm 1990 là một kho tàng đen ngòm tràn bí kíp; "Gamebase" năm 2000 là cổng thông tin game tiếng Trung đầu tiên; "Bahamut" mọc ra từ BBS Đại học Trung ương năm 1996, đến năm 2025 vượt quá 6 triệu thành viên, trở thành một trong năm trang web có lưu lượng hàng đầu ở Đài Loan. Ba cái tên này đánh dấu hành trình di cư của cộng đồng game Đài Loan từ thời kỳ điều chế quay số tới thời kỳ di động, cũng ghi lại một sự thật: sống chết của cộng đồng phụ thuộc vào ai sẵn sàng ở lại, chứ không phải về ai tới trước tiên.
-
----
-
-## Kho tàng đen ngòm phía sau modem 56K
-
-Cuối những năm 1990. Modem 56K ở nhà bạn kêu cót cót ba mươi giây, một trang web chữ trắng trên nền đen từ từ hiện lên. Ở trên cùng của trang là một hàng bộ đếm bằng số Trung Quốc, dưới đó là một đám mênh mông các đường dẫn tên trò chơi.
-
-Đây là "hầm ngục" (cellar.com.tw).[^1]
-
-Không ai nhớ chính xác hầm ngục được ai làm, được lên mạng năm nào. Nó không có trang "Về chúng tôi", không có đăng ký công ty, không có bài phỏng vấn người sáng lập. Nó chỉ ở đó, như một thư viện không tên địa chỉ, bên trong chứa đầy những cuốn hướng dẫn bạn cần.
-
-Hầu hết nội dung của hầm ngục đến từ những người chơi tải lên. Sơ đồ luồng game hoàn chỉnh của "Tiên kiếm kỳ hiệp truyện", danh sách mật mã của "Age of Empires" (how do you turn this on, xe hơi cobra), cấu hình nhân vật "Diablo", bảng tổng hợp luyện yêu tinh của "Xuân nguyên kiếm". Một game thủ nhớ lại: "Những hướng dẫn và bí kíp phong phú bên trong gần như được tìm thấy ở tất cả các trò chơi tôi đã chơi hoặc đang chơi." [^2] Theo ước tính của dân PTT, hầm ngục đã lưu trữ hướng dẫn cho gần như 90% trò chơi máy tính ở thị trường Đài Loan.[^3]
-
-Các game thủ lưu truyền một câu khẩu hiệu lẫn nhau: **"Không bước vào hầm ngục, làm sao ngủ được; một khi ra khỏi hầm ngục, kinh động muôn giáo."**
-
-Đối với nhiều người, hầm ngục là trang web đầu tiên họ truy cập trong cuộc đời — sớm hơn Yahoo, sớm hơn Yam, một hang sâu đen ngòm tràn bí kíp trò chơi.[^4]
-
-> **📝 Ghi chú của người quản lý**
-> Cách tồn tại của hầm ngục rất đặc biệt: nó không có tính năng cộng đồng, không có diễn đàn, không có hệ thống thành viên. Nó thuần túy là một "kho lưu trữ", những game thủ bỏ hướng dẫn vào đó, các game thủ khác tới lấy. Trước kỷ nguyên Web 2.0, đây chính là hình thức hợp tác trên mạng nguyên sơ: thiện ý vô danh, chia sẻ kiến thức mà không kỳ vọng đáp lại.
-
-Vào khoảng năm 2005, hầm ngục bất ngờ không thể truy cập được nữa. Không có thông báo, không có lời tạm biệt, nó biến mất một cách yên tĩnh như lúc nó xuất hiện. Các game thủ đấm bàn chân nhảy, nhưng trò chơi trực tuyến đã lên ngôi, nhu cầu về hướng dẫn trò chơi máy tính đơn lẻ đang giảm đi. Cuối năm 2008, hầm ngục ngắn gọn tái sinh, những game thủ cũ một lần náo động, nhưng thời đại đã thay đổi rồi.[^5]
-
-Hầm ngục chết vì một lý do đơn giản: thế giới mà nó phục vụ đã biến mất. Khi những game thủ chuyển từ trò chơi máy tính đơn lẻ sang trò chơi trực tuyến, cách thức sản xuất hướng dẫn đã thay đổi từ "một người viết xong toàn bộ" thành "bàn luận tức thời trong diễn đàn", kho lưu trữ hướng dẫn tĩnh đó đã mất đi ý nghĩa của nó.
+> Các tụ điểm trực tuyến của game thủ Đài Loan đã trải qua ba "ngôi nhà" trong suốt ba mươi năm. "Hầm" (Cellar) cuối thập niên 1990 là một kho báu đen chứa đầy các mẹo chơi game; "Gamebase" vào năm 2000 là cổng thông tin trò chơi bằng tiếng Trung đầu tiên; và "Bahamut", khởi nguồn từ BBS của Đại học Trung ương vào năm 1996, đã trở thành trang web có lưu lượng truy cập thuộc top 5 Đài Loan với hơn 6 triệu thành viên vào năm 2025. Ba cái tên này đánh dấu lộ trình di cư của cộng đồng trò chơi Đài Loan từ thời đại kết nối quay số đến thời đại di động, đồng thời ghi lại một sự thật: Sự sống còn của một cộng đồng phụ thuộc vào việc ai sẵn lòng ở lại, chứ không quan trọng là ai đến trước.
 
 ---
 
-## Gamebase: Năm năm trên ngôi vua
+## Kho báu đen sau tiếng modem 56K
 
-Ngày 16 tháng 11 năm 2000, "Gamebase" (Gamebase) lên mạng. Đằng sau là công ty sự kiện văn hóa máy tính của công ty mẹ tạp chí "Tính Toán Máy Tính".[^6]
+Cuối thập niên 1990. Modem 56K nhà bạn rít lên trong ba mươi giây, rồi một trang web nền đen chữ trắng chậm rãi hiện ra. Phía trên cùng là một hàng bộ đếm số bằng chữ Hán, phía dưới là dày đặc các liên kết tên trò chơi.
 
-Hoàn toàn khác với phong cách cơ sở cộng đồng của hầm ngục, Gamebase từ ngày đầu tiên đã là hoạt động thương mại. Mở cửa vào lúc sóng nóng của "Anh hùng: Đất tối tìm kiếm Online" được đại lý Đại Vũ đưa ra, nó dựa vào lưu lượng diễn đàn bàn luận trò chơi mà lao tới. Năm 2002 được vinh danh là "trang web trò chơi số một thế giới nói tiếng Trung", thành viên tăng vụt từ 30.000 người lúc mở cửa lên hơn 14 triệu.[^7]
+Đó chính là "Hầm" (cellar.com.tw). [^1]
 
-Gamebase đã làm đúng một điều: nó đã chuyển "tạp chí trò chơi" thành nội dung chuyên nghiệp lên mạng, đồng thời thêm tính năng diễn đàn. Vào thời đó khi kết nối rộng vừa phổ biến, trò chơi trực tuyến vừa bắt đầu, những game thủ cần một địa điểm để tìm tin tức trò chơi mới, tìm bang, lăng mắng nhà vận hành. Gamebase đã cung cấp nơi đó.
+Không ai nhớ chính xác ai đã tạo ra "Hầm" hay nó lên sóng vào năm nào. Nó không có trang "Về chúng tôi", không đăng ký công ty, cũng không có phỏng vấn người sáng lập. Nó cứ thế tồn tại, như một thư viện không số nhà, lưu trữ mọi bản hướng dẫn mà bạn cần.
 
-Nhưng ngôi vua của nó chỉ ngồi được khoảng năm năm.
+Nội dung của "Hầm" hầu hết đến từ sự đóng góp của cư dân mạng. Từ sơ đồ hướng dẫn chi tiết của _Tiên Kiếm Kỳ Hiệp Truyện_, sách mã bí mật của _Age of Empires_ (how do you turn this on, cobra sports car), cách phân bổ điểm nhân vật trong _Diablo_, cho đến bảng công thức hợp thành trong _Hiên Viên Kiếm_. Một game thủ hồi tưởng: "Những hướng dẫn và mẹo chơi phong phú bên trong gần như bao quát toàn bộ các trò chơi mà tôi đã hoặc đang chơi vào thời điểm đó." [^2] Theo ước tính của cư dân mạng trên PTT, "Hầm" đã lưu trữ hướng dẫn cho tới 90% các trò chơi trên thị trường PC Đài Loan. [^3]
 
-Vào khoảng năm 2004, Gamebase thực hiện một lần cải tổ. Giao diện mới có trải nghiệm người dùng rất tệ, lỗi thường xuyên xuất hiện, toàn bộ thiết kế trang web màu đen được những game thủ chê bai. Tệ hơn cả là, Gamebase bị tấn công bởi những kẻ tấn công, dữ liệu người dùng bị rò rỉ, nền tảng lòng tin bị lay chuyển.[^8] Năm 2007, Gamebase bị công ty mẹ Culture City Holdings mua lại, sau đó từ từ thay đổi từ "cộng đồng game thủ" thành "trạm chuyển hướng tin tức trò chơi", hoạt động của diễn đàn tiếp tục suy giảm.
+Giữa các game thủ có lưu truyền một câu khẩu hiệu: **"Không vào Hầm, sao có thể ngủ yên; vừa rời khỏi Hầm, kinh động vạn giáo."**
 
-Những game thủ chạy trốn, họ chạy tới đâu? Họ chạy tới một nơi mọc ra từ BBS Đại học Trung ương.
+Với nhiều người, "Hầm" là trang web đầu tiên họ ghé thăm trong đời — sớm hơn cả Yahoo, sớm hơn cả Bamboo (蕃薯藤), một hang động đen ngòm chứa đầy bí kíp trò chơi. [^4]
 
----
+> **📝 Ghi chú của biên tập viên**
+> Cách thức tồn tại của "Hầm" rất đặc biệt: Nó không có chức năng cộng đồng, không có diễn đàn, không có hệ thống thành viên. Nó thuần túy là một "kho chứa", game thủ ném hướng dẫn vào đó, và những người khác đến để lấy. Trước kỷ nguyên Web 2.0, đây chính là hình thái sơ khai của sự hợp tác trên mạng: lòng tốt ẩn danh và sự chia sẻ tri thức không mưu cầu báo đáp.
 
-## Quà sinh nhật của Trần Kiến Hoằng
+Khoảng năm 2005, "Hầm" đột ngột không thể truy cập được nữa. Không có thông báo, không có lời từ biệt, nó biến mất lặng lẽ như khi nó xuất hiện. Các game thủ vô cùng tiếc nuối, nhưng trò chơi trực tuyến đã lên ngôi, nhu cầu về hướng dẫn chơi game offline đang dần thu hẹp. Cuối năm 2008, "Hầm" hồi sinh ngắn ngủi, gây ra một phen xôn xao cho các game thủ cũ, nhưng thời đại đã khác rồi. [^5]
 
-Ngày 28 tháng 10 năm 1996, thạc sĩ Đại học Trung ương Trần Kiến Hoằng đã hoàn thành một việc: một trạm BBS chuyên thảo luận về trò chơi điện tử, tất cả công tác chuẩn bị đã hoàn tất. Ông quyết định chờ đến ngày 10 tháng 11 (sinh nhật của mình) mới tuyên bố chính thức với công chúng.[^9]
-
-Tên trạm là "Bahamut", lấy từ những sinh vật truyền thuyết hình rồng trong loạt "Final Fantasy". Biệt danh của Trần Kiến Hoằng là sega.
-
-Ngày đầu tiên mở cửa, có 247 người lên mạng.[^10]
-
-Lý do Trần Kiến Hoằng xây dựng trạm này rất đơn giản: ông là một game thủ nặng, phát hiện ra rằng các diễn đàn thảo luận trò chơi tán lạc khắp các BBS của các trường đại học, muốn tìm hướng dẫn chơi một trò chơi phải lục qua vài trạm. Ông muốn một nơi tập hợp tất cả các thảo luận về trò chơi điện tử lại với nhau. Vì vậy, ông đã tự tay viết thư mời các quản trị viên phòng trò chơi từ các trạm khác chuyển sang.[^11]
-
-Tháng 3 năm 1997, Trần Kiến Hoằng được mời lên chương trình truyền hình "Thiên Đường Trò Chơi Điện Tử" do Bô Hạc Lương dẫn dắt. Ngày phát sóng chương trình, số người lên Bahamut tăng vọt lên hơn 3.000. Đối với một BBS trong ký túc xá đại học, đây là lưu lượng ở mức độ động đất.[^12]
-
-Nhưng Trần Kiến Hoằng vẫn phải học tập. Trong thời gian học thạc sĩ, ông thậm chí còn khóa tài khoản của chính mình, buộc bản thân tập trung viết luận văn. Sau khi tốt nghiệp, anh đi làm việc tại Yahoo, ban ngày là nhân viên văn phòng, tối về nhà tiếp tục quản lý Bahamut. Ông sau đó mô tả những ngày đó là "ban ngày luyện tập, tối thực chiến".[^13]
+"Hầm" lụi tàn vì một lý do đơn giản: Thế giới mà nó phục vụ đã biến mất. Khi người chơi chuyển từ trò chơi offline sang trực tuyến, phương thức sản xuất hướng dẫn chuyển từ "một người viết toàn bộ bài" thành "thảo luận tức thời trên diễn đàn", kho lưu trữ hướng dẫn tĩnh không còn ý nghĩa tồn tại.
 
 ---
 
-## Từ BBS tới công ty: Động đất hàng triệu
+## Gamebase: Ngôi vương năm năm
 
-Tháng 3 năm 2000, Trần Kiến Hoằng tìm được anh em họ và hai quản trị viên phòng, bốn người chính thức thành lập công ty. Vốn là 10 triệu đồng Đài Loan, được đầu tư từ một ông chủ kinh doanh vận chuyển hàng không, một phó giám đốc trước đây của Công ty Delta Electronics, và các thành viên trong gia đình.[^14]
+Ngày 16 tháng 11 năm 2000, "Gamebase" chính thức lên sóng. Đứng sau nó là Công ty Văn hóa Computer Player, công ty mẹ của tạp chí _Computer Player_. [^6]
 
-Ông cố tình giữ bí mật về việc thành lập công ty cho đến ngày 21 tháng 9 mới công bố. Ông biết rằng phản ứng của cộng đồng sẽ rất lớn: "Chắc chắn sẽ gây ra động đất."[^15] Một BBS miễn phí biến thành một công ty, tức là nói với tất cả những quản trị viên phòng tình nguyện giúp đỡ "từ nay có người kiếm tiền ở đây". Quả đúng, công bố một ra, tiếng phản đối ầm ầm.
+Khác hoàn toàn với phong cách bình dân của "Hầm", Gamebase vận hành theo mô hình thương mại ngay từ ngày đầu tiên. Khi ra mắt, nó tận dụng làn sóng của tựa game _Heroes: Shadow of the Dark Online_ do đại lý Daewoo phân phối, giúp lưu lượng truy cập từ các diễn đàn thảo luận trò chơi tăng vọt. Năm 2002, nó được bình chọn là "Trang web trò chơi số một thế giới tiếng Trung", với số lượng thành viên tăng chóng mặt từ 30.000 lúc mới lập lên hơn 14 triệu người. [^7]
 
-Còn tệ hơn nữa là thời điểm. Khi công ty được thành lập thì NASDAQ ở Hoa Kỳ vừa sụp đổ, bong bóng internet vỡ tung. 5 triệu đồng ban đầu mau chóng được tiêu xong, đến cuối năm thứ hai mới cân bằng chi phí.[^16]
+Gamebase đã làm đúng một việc: Đưa nội dung chuyên nghiệp của "tạp chí trò chơi" lên mạng, đồng thời tích hợp thêm chức năng diễn đàn. Trong thời đại băng thông rộng vừa phổ biến và game trực tuyến vừa khởi sắc, người chơi cần một nơi để tra cứu thông tin game mới, tìm bang hội và phàn nàn về nhà phát hành. Gamebase đã cung cấp không gian đó.
 
-Bước ngoặt của Bahamut đến từ một sai lầm của đối thủ.
+Nhưng ngôi vương của nó chỉ tồn tại được khoảng năm năm.
 
-Tháng 11 năm 2003, Bahamut tung ra phiên bản diễn đàn web gốc có tên "Khu trò chuyện", hủy bỏ ngưỡng quyền để mở phòng và viết bài, bất cứ ai cũng có thể tham gia trực tiếp. Phong cách được định hướng là "nhẹ nhàng nhưng không phóng túng".[^17] Năm tới, thảm họa cải tổ của Gamebase cộng với vụ tấn công hacker, một lượng lớn game thủ chạy trốn. Năm 2004, lưu lượng của Bahamut lần đầu tiên vượt quá Gamebase, thành viên đạt 750.000. Từ lúc đó trở đi, Bahamut không bao giờ lại nhường vị trí số một cho ai.[^18]
+Khoảng năm 2004, Gamebase thực hiện một đợt cải tiến giao diện. Trải nghiệm người dùng rất kém, lỗi (bug) xuất hiện liên tục, và thiết kế tối tăm của toàn bộ trang web bị game thủ chê bai. Nghiêm trọng hơn, Gamebase bị hacker tấn công, làm rò rỉ dữ liệu người dùng, khiến nền tảng lòng tin bị lung lay. [^8] Năm 2007, Gamebase được công ty mẹ là Cityscape Culture (Thành Bang Văn Hóa) mua lại, kể từ đó nó dần chuyển từ một "cộng đồng game thủ" thành một "trạm chuyển tiếp tin tức trò chơi", và mức độ hoạt động của diễn đàn liên tục sụt giảm.
 
-> **✦** Hầm ngục chết vì sự thay đổi thời đại, Gamebase chết vì sai lầm của chính nó, Bahamut sống sót qua tất cả các khủng hoảng. Sự khác biệt trong ba kết quả này dẫn về một điều: ai coi cộng đồng như con cái của mình để nuôi dạy, chứ không phải như một cách kiếm tiền để quản lý.
+Các game thủ đã rời đi đâu? Họ đến một nơi được nuôi dưỡng từ BBS của Đại học Trung ương.
 
 ---
 
-## Con rồng khổng lồ ba mươi năm sau
+## Món quà sinh nhật của Trần Kiến Hoành
 
-Tháng 3 năm 2025, số thành viên của Bahamut vượt quá 6 triệu.[^19]
+Ngày 28 tháng 10 năm 1996, nghiên cứu sinh Trần Kiến Hoành (Chen Jian-hong) đã hoàn tất một việc: Một trạm BBS chuyên thảo luận về trò chơi điện tử, mọi công tác chuẩn bị đã xong xuôi. Anh quyết định đợi đến ngày 10 tháng 11 (sinh nhật của chính mình) mới chính thức công bố ra bên ngoài. [^9]
 
-Theo dữ liệu của SimilarWeb tháng 12 năm 2024, Bahamut là trang web có lưu lượng lớn nhất thứ 5 ở Đài Loan, xếp hạng số 1 trong loại trò chơi. Mỗi ngày khoảng 1,5 triệu người dùng hoạt động, 25 triệu lần xem mỗi ngày. Doanh thu năm 2022 khoảng 300 triệu đồng Đài Loan.[^20]
+Tên trạm là "Bahamut", lấy cảm hứng từ sinh vật huyền thoại hình rồng trong dòng game _Final Fantasy_. Biệt danh của Trần Kiến Hoành là sega.
 
-GNN của Bahamut đã tích lũy được một lượng lớn tin tức trò chơi, đóng góp của game thủ chiếm một tỷ lệ đáng kể. Cấu trúc này giải thích rõ logic cốt lõi của Bahamut: nội dung chủ yếu được sinh ra bởi cộng đồng, công ty chỉ chịu trách nhiệm duy trì cơ sở hạ tầng cơ bản.[^21]
+Ngày đầu tiên mở trạm, số người truy cập là 247 người. [^10]
 
-Bảng trò chuyện (khu thảo luận) vẫn là trái tim của Bahamut. Hầu như mọi trò chơi có người chơi ở Đài Loan đều có bảng trò chuyện riêng của mình. Quản trị viên phòng được chọn bằng cách bầu cử tự quản của các game thủ, đội ngũ quản lý của Bahamut cố gắng không can thiệp vào công việc quản lý phòng. Sự kiên trì của Trần Kiến Hoằng về "uy tín công khai" rất đơn giản: luôn từ chối yêu cầu xóa bài của nhà sản xuất trò chơi, cấm mua hạng bảng.[^22]
+Lý do Trần Kiến Hoành lập trạm này rất đơn giản: Anh là một game thủ nặng, và nhận thấy các diễn đàn thảo luận trò chơi bị phân tán ở các BBS của nhiều trường đại học khác nhau; muốn tìm hướng dẫn cho một trò chơi, anh phải lật tung nhiều trạm. Anh muốn có một nơi tập trung tất cả các cuộc thảo luận về trò chơi điện tử lại một chỗ. Vì vậy, anh đã đích thân viết thư mời các quản trị viên (mod) của các diễn đàn trò chơi ở các trạm khác chuyển sang đây. [^11]
 
-Bahamut sau đó còn phát triển thêm Anime Frenzy (phát trực tuyến anime), Bahamut Shopping Mall, Cơ sở dữ liệu ACG. Nó từ một BBS trò chơi điện tử đã trở thành nền tảng tổng hợp ACG (anime, truyện tranh, trò chơi) lớn nhất ở Đài Loan. Nhưng cốt lõi của nó vẫn là phần mở rộng của máy chủ trong ký túc xá Đại học Trung ương năm 1996: một nơi để cho những game thủ tìm thấy lẫn nhau.
+Tháng 3 năm 1997, Trần Kiến Hoành được mời tham gia chương trình truyền hình _Điện Vạn Đại Quan Viên_ do Bặc Học Lượng (Pu Xue-liang) dẫn chương trình. Vào ngày chương trình phát sóng, số người truy cập Bahamut đã vọt lên hơn 3.000 người. Đối với một trạm BBS đặt trong ký túc xá đại học, đây là một sự bùng nổ lưu lượng ở mức "động đất". [^12]
 
-> **💡 Bạn có biết không**
-> Trần Kiến Hoằng khởi nghiệp sớm hơn Zuckerberg của Facebook tám năm. Bahamut được thành lập năm 1996, Facebook mới lên mạng năm 2004. Một BBS trò chơi được một thạc sĩ Đài Loan xây dựng, đã hiểu rõ "cho phép người dùng tự tạo nội dung" sớm hơn nền tảng cộng đồng lớn nhất thế giới.
+Nhưng Trần Kiến Hoành vẫn phải học. Trong thời gian cao học, anh thậm chí đã từng khóa tài khoản của chính mình để ép bản thân tập trung viết luận văn. Sau khi tốt nghiệp, anh đến làm việc tại Yahoo Kỳ Mạt (Yahoo Kimo), ban ngày là nhân viên văn phòng, tối về nhà tiếp tục quản lý Bahamut. Anh sau này mô tả quãng thời gian đó là "ban ngày luyện công, ban đêm thực chiến". [^13]
+
+---
+
+## Từ BBS đến Công ty: Cơn địa chấn mười triệu
+
+Tháng 3 năm 2000, Trần Kiến Hoành tìm đến em họ và hai quản trị viên để chính thức thành lập công ty. Nguồn vốn 10 triệu Đài tệ đến từ một ông chủ ngành vận tải hàng không, một cựu phó chủ tịch của Delta Electronics (Đài Lợi Điện), và các bậc trưởng bối trong gia đình. [^14]
+
+Anh cố tình giữ kín tin tức thành lập công ty cho đến ngày 21 tháng 9 mới công bố. Anh biết phản ứng của cộng đồng sẽ rất lớn: "Chắc chắn sẽ gây ra một trận động đất lớn." [^15] Một trạm BBS miễn phí trở thành một công ty, tương đương với việc nói với tất cả các quản trị viên đang làm việc tình nguyện rằng "từ nay nơi này có người đang kiếm tiền". Quả nhiên, ngay khi thông báo vừa đưa ra, làn sóng phản đối đã dâng cao như triều cường.
+
+Tệ hơn nữa là thời điểm. Khi công ty thành lập, thị trường Nasdaq của Mỹ vừa sụp đổ, bong bóng internet tan vỡ. 5 triệu vốn ban đầu nhanh chóng bị đốt hết, phải đến cuối năm thứ hai mới bắt đầu hòa vốn. [^16]
+
+Bước ngoặt của Bahamut đến từ sai lầm của một đối thủ.
+
+Tháng 11 năm 2003, Bahamut ra mắt diễn đàn phiên bản Web gốc mang tên "Khu Hala" (Hala Area), xóa bỏ rào cản quyền hạn để mở chuyên mục và đăng bài, cho phép bất kỳ ai cũng có thể tham gia trực tiếp. Phong cách được định hình là "thoải mái nhưng không buông thả". [^17] Năm sau đó, thảm họa cải tiến giao diện cộng với sự cố hacker của Gamebase đã khiến một lượng lớn game thủ rời bỏ. Năm 2004, lưu lượng truy cập của Bahamut lần đầu tiên vượt qua Gamebase, đạt 750.000 thành viên. Từ khoảnh khắc đó, Bahamut không bao giờ để mất vị trí số một nữa. [^18]
+
+> **✦** "Hầm" chết vì sự thay đổi thời đại, Gamebase chết vì sai lầm của chính mình, còn Bahamut đã vượt qua mọi cuộc khủng hoảng. Sự khác biệt giữa ba kết cục này quy về một điều: Ai coi cộng đồng như đứa con của mình để nuôi dưỡng, chứ không phải coi đó là một công việc kinh doanh để quản lý.
+
+---
+
+## Con rồng sau ba mươi năm
+
+Tháng 3 năm 2025, số lượng thành viên của Bahamut đã vượt qua mốc 6 triệu người. [^19]
+
+Theo dữ liệu từ SimilarWeb vào tháng 12 năm 2024, Bahamut là trang web có lưu lượng truy cập lớn thứ 5 tại Đài Loan và đứng thứ nhất trong danh mục trò chơi. Số người dùng hoạt động hàng ngày khoảng 1,5 triệu, với 25 triệu lượt xem mỗi ngày. Doanh thu năm 2022 đạt khoảng 300 triệu New Taiwan dollar. [^20]
+
+GNN của Bahamut tích lũy một lượng lớn tin tức trò chơi, trong đó tỷ lệ bài viết do người chơi đóng góp chiếm một phần đáng kể. [^21] Cấu trúc này giải thích logic cốt lõi của Bahamut: Nội dung chính do cộng đồng sản xuất, công ty chỉ chịu trách nhiệm duy trì cơ sở hạ tầng.
+
+Khu Hala (diễn đàn thảo luận) vẫn là trái tim của Bahamut. Hầu như mọi trò chơi có người chơi tại Đài Loan đều có khu Hala riêng. Các quản trị viên được bầu chọn thông qua cơ chế tự quản của người chơi, và đội ngũ quản lý của Bahamut cố gắng không can thiệp vào việc điều hành diễn đàn. Sự kiên định của Trần Kiến Hoành đối với "uy tín" rất đơn giản: Từ chối mọi yêu cầu xóa bài từ các nhà phát hành game và nghiêm cấm mua bán thứ hạng trên bảng xếp hạng. [^22]
+
+Sau này, Bahamut còn phát triển thêm Anime Feng (dịch vụ streaming anime), cửa hàng Bahamut, và cơ sở dữ liệu ACG. Từ một BBS trò chơi điện tử, nó đã trở thành nền tảng tổng hợp ACG (Anime, Manga, Game) lớn nhất Đài Loan. Nhưng về bản chất, nó vẫn là sự mở rộng của chiếc máy chủ trong ký túc xá Đại học Trung ương năm 1996: Một nơi để các game thủ tìm thấy nhau.
+
+> **💡 Bạn có biết**
+> Trần Kiến Hoành đã khởi nghiệp sớm hơn Mark Zuckerberg của Facebook tám năm. Bahamut thành lập năm 1996, trong khi Facebook đến năm 2004 mới lên sóng. Một trạm BBS trò chơi do một nghiên cứu sinh Đài Loan tạo ra đã hiểu về việc "để người dùng tự sản xuất nội dung" sớm hơn cả nền tảng mạng xã hội lớn nhất thế giới.
 
 ---
 
 ## Ba tấm bia mộ và một con rồng
 
-Hầm ngục, Gamebase, Bahamut. Ba cái tên chiếm vị trí khác nhau trong ký ức của các game thủ Đài Loan.
+Hầm, Gamebase, Bahamut. Ba cái tên chiếm giữ những vị trí khác nhau trong ký ức của game thủ Đài Loan.
 
-Hầm ngục là tuổi thơ. Trang web có màu nền đen đó, hàng bộ đếm bằng số Trung Quốc kia, những bài hướng dẫn được dàn bố bằng Word rồi dán lên. Nó thuộc về một thời đại đơn giản hơn: không có tài khoản, không có bình luận, không có cộng đồng, chỉ có "tôi biết câu trả lời, để ở đây, lấy đi".
+"Hầm" là tuổi thơ. Là trang web nền đen đó, hàng bộ đếm số chữ Hán đó, và những bài hướng dẫn được trình bày bằng Word rồi dán lên. Nó thuộc về một thời đại thuần khiết hơn: không tài khoản, không bình luận, không cộng đồng, chỉ có "tôi biết câu trả lời, tôi để ở đây, hãy lấy đi".
 
-Gamebase là tuổi thanh thiếu niên. Lần đầu tiên cãi nhau với một người lạ trong diễn đàn, lần đầu tiên tham gia bang, lần đầu tiên bị quản trị viên phòng cảnh báo. Nó từng là lớn nhất, nhưng lớn không có nghĩa là sẽ sống lâu nhất.
+Gamebase là tuổi dậy thì. Là lần đầu tiên tranh cãi với người lạ trên diễn đàn, lần đầu gia nhập bang hội, và lần đầu bị quản trị viên cảnh cáo. Nó đã từng là lớn nhất, nhưng lớn không có nghĩa là sẽ sống lâu nhất.
 
-Bahamut là tuổi trưởng thành. Nó không hoàn hảo, thiết kế giao diện cho đến nay vẫn bị chê là lỗi thời, đôi khi có tranh cãi về quản trị viên phòng, đôi khi có nghi ngờ về đối tác kinh doanh. Nhưng nó đã làm được một điều mà trong ba mươi năm không có trang web trò chơi nói tiếng Trung nào khác làm được: nó vẫn ở đây.
+Bahamut là sự trưởng thành. Nó không hoàn hảo, thiết kế giao diện cho đến nay vẫn bị chê là lỗi thời, đôi khi có tranh cãi về quản trị viên, đôi khi bị nghi ngờ về quảng cáo trá hình. Nhưng nó đã làm được một việc mà trong ba mươi năm qua không có trang web trò chơi tiếng Trung nào thứ hai làm được: Nó vẫn còn ở đây.
 
-Trần Kiến Hoằng trong một cuộc phỏng vấn năm 2013 được hỏi cách ông nhìn nhận tác động của Facebook đến cộng đồng. Câu trả lời của ông rất thẳng thắn: "Phản ứng của chúng tôi thực sự rất chậm." (Từ phỏng vấn INSIDE)[^23] Nhưng chậm không có nghĩa là thua. Chiến lược của Bahamut là không đuổi theo những phong trào, giữ lấy người dùng cốt lõi của mình. Khi những nhóm trò chơi trên Facebook đến rồi đi, các kênh Discord được xây dựng rồi tan rã, bảng trò chuyện vẫn là bảng trò chuyện đó.
+Trong một cuộc phỏng vấn năm 2013, Trần Kiến Hoành được hỏi về cách nhìn nhận tác động của Facebook đối với cộng đồng. Câu trả lời của anh rất thẳng thắn: "Phản ứng của chúng tôi thực sự rất chậm." (Trích phỏng vấn INSIDE) [^23] Nhưng chậm không có nghĩa là thua. Chiến lược của Bahamut là không chạy theo xu hướng, mà giữ vững người dùng cốt lõi của mình. Khi các hội nhóm trò chơi trên Facebook đến rồi đi, khi các kênh Discord lập lên rồi tan rã, thì khu Hala vẫn mãi là khu Hala đó.
 
-Vào một đêm nào đó năm 2026, một game thủ bị kẹt ở một cấp trong trò chơi. Anh mở Bahamut, tìm kiếm trên bảng trò chuyện một bài hướng dẫn từ ba năm trước, dưới đó có bảy người đã bổ sung các cách giải khác nhau. Anh chọn cách thứ ba, vượt qua được.
+Vào một đêm muộn năm 2026, một game thủ bị kẹt ở một màn chơi khó. Anh mở Bahamut, tìm thấy một bài hướng dẫn từ ba năm trước trong khu Hala, bên dưới có bảy người đã bổ sung các cách giải khác nhau. Anh chọn cách thứ ba và vượt qua màn chơi.
 
-Ba mươi năm trước, anh sẽ mở một trang web chữ trắng trên nền đen, tìm một bài hướng dẫn không tên tuổi, rồi tắt máy modem kêu cót cót đó.
+Ba mươi năm trước, anh sẽ mở một trang web nền đen chữ trắng, tìm thấy một bài hướng dẫn không tên tác giả, rồi tắt chiếc modem đang rít lên kia.
 
-Phương pháp đã thay đổi. Tinh thần "có ai đó đặt câu trả lời ở đây cho bạn" không thay đổi.
+Phương thức đã thay đổi. Nhưng tinh thần "có người để câu trả lời ở đây cho bạn" thì vẫn không hề thay đổi.
 
 ---
 
-## Phần đọc thêm
+## Đọc thêm
 
-- [Lịch sử di cư cộng đồng internet Đài Loan](/vi/technology/taiwan-online-community-migration) — Từ BBS đến Threads, lịch sử chuyển nhà nền tảng cộng đồng của người Đài Loan
-- [Tinh thần nguồn mở Đài Loan](/vi/technology/taiwan-open-source-spirit) — Một nhóm "phát điện bằng tình yêu" khác của Đài Loan
-- [PTT批踢踢](/vi/technology/ptt-bulletin-board-system) — BBS lâu đời nhất ở Đài Loan, sản phẩm đương thời với Bahamut
-- [Kỳ kiếm kép của Đại Vũ](/vi/technology/softstar-twin-classics) — Nguồn khởi hành cảm xúc trò chơi máy tính đơn lẻ Đài Loan cùng thời đại
-- [Những khoảnh khắc điên cuồng của game thủ Đài Loan](/vi/technology/taiwan-gamers-wildest-moments) — Sự cuồng nhiệt tập thể của thế hệ game thủ hầm ngục/Gamebase/Bahamut
+- [Lịch sử di cư của cộng đồng mạng Đài Loan](/vi/technology/taiwan-online-community-migration) — Từ BBS đến Threads, lịch sử chuyển nhà của các nền tảng mạng xã hội tại Đài Loan
+- [Tinh thần mã nguồn mở Đài Loan](/vi/technology/taiwan-open-source-spirit) — Một nhóm người Đài Loan khác "dùng tình yêu để phát điện"
+- [PTT PTT](/vi/technology/ptt-bulletin-board-system) — BBS thọ nhất Đài Loan, sản phẩm cùng thời với Bahamut
+- [Đại Vũ Song Kiếm (Daewoo Double Swords)](/vi/technology/softstar-twin-classics) — Nguồn cảm hứng cảm xúc cho trò chơi offline Đài Loan cùng thời đại
+- [Những khoảnh khắc cuồng nhiệt của game thủ Đài Loan](/vi/technology/taiwan-gamers-wildest-moments) — Sự cuồng nhiệt tập thể của thế hệ người chơi Hầm/Gamebase/Bahamut
 
 ---
 
 ## Tài liệu tham khảo
 
----
+[^1]: [Trang web chính thức của Hầm](http://www.cellar.com.tw/) — cellar.com.tw, nơi tập hợp các hướng dẫn trò chơi thời kỳ đầu tại Đài Loan
 
-[^1]: [地窖官方網站](http://www.cellar.com.tw/) — cellar.com.tw, trạm tập hợp hướng dẫn trò chơi Đài Loan thời kỳ sớm
+[^2]: [Sáng tác trên Bahamut: Không vào Hầm sao có thể ngủ yên, vừa rời khỏi Hầm kinh động vạn giáo](https://home.gamer.com.tw/creationDetail.php?sn=606968) — Người chơi hồi tưởng về chức năng và nội dung của trang web Hầm
 
-[^2]: [巴哈姆特創作：不入地窖焉能睡覺一出地窖驚動萬教](https://home.gamer.com.tw/creationDetail.php?sn=606968) — Nhớ lại của game thủ về chức năng và nội dung của trang web hầm ngục
+[^3]: [Diễn đàn PTT C_Chat: Trang web hướng dẫn "Hầm" năm xưa nổi tiếng thế nào](https://myptt.cc/article/C_Chat/M.1516208002.A.C01) — Cư dân mạng ước tính lưu trữ 90% hướng dẫn game PC Đài Loan
 
-[^3]: [PTT C_Chat 板：攻略網站《地窖》當年有多紅](https://myptt.cc/article/C_Chat/M.1516208002.A.C01) — Ước tính của dân PTT lưu trữ 90% hướng dẫn trò chơi máy tính Đài Loan
+[^4]: [Sáng tác trên Bahamut: Không vào Hầm sao có thể ngủ yên](https://home.gamer.com.tw/creationDetail.php?sn=606968) — "Hầm là trang web đầu tiên tôi tiếp xúc"
 
-[^4]: [巴哈姆特創作：不入地窖焉能睡覺](https://home.gamer.com.tw/creationDetail.php?sn=606968) — "Hầm ngục là trang web đầu tiên tôi truy cập"
+[^5]: [Sáng tác trên Bahamut: Hầm đã mở cửa trở lại!](https://home.gamer.com.tw/creationDetail.php?sn=540350) — Sự hồi sinh của Hầm vào tháng 12 năm 2008 và phản ứng của người chơi
 
-[^5]: [巴哈姆特創作：地窖重新開張了！](https://home.gamer.com.tw/creationDetail.php?sn=540350) — Tháng 12 năm 2008 hầm ngục tái sinh, phản ứng của game thủ
+[^6]: [Wikipedia: Gamebase](https://zh.wikipedia.org/zh-tw/%E9%81%8A%E6%88%B2%E5%9F%BA%E5%9C%B0) — Lên sóng ngày 16 tháng 11 năm 2000, do Công ty Văn hóa Computer Player thành lập
 
-[^6]: [維基百科：遊戲基地](https://zh.wikipedia.org/zh-tw/%E9%81%8A%E6%88%B2%E5%9F%BA%E5%9C%B0) — Lên mạng ngày 16 tháng 11 năm 2000, được công ty sự kiện văn hóa máy tính tạo lập
+[^7]: [Wikipedia: Gamebase](https://zh.wikipedia.org/zh-tw/%E9%81%8A%E6%88%B2%E5%9F%BA%E5%9C%B0) — Trang web trò chơi số một thế giới tiếng Trung năm 2002, thành viên tăng từ vài vạn lên hàng chục triệu
 
-[^7]: [維基百科：遊戲基地](https://zh.wikipedia.org/zh-tw/%E9%81%8A%E6%88%B2%E5%9F%BA%E5%9C%B0) — Năm 2002 được công nhận là trang web trò chơi số một thế giới nói tiếng Trung, thành viên tăng từ hàng vạn ban đầu lên mức triệu
+[^8]: [Diễn đàn PTT C_Chat: Gamebase đã suy tàn như thế nào?](https://disp.cc/ptt/C_Chat/1Ro7mdgl) — Thất bại khi cải tiến giao diện, bị tấn công hacker và người dùng rời bỏ
 
-[^8]: [PTT C_Chat 板：遊戲基地是怎麼沒落的？](https://disp.cc/ptt/C_Chat/1Ro7mdgl) — Thất bại cải tổ, tấn công hacker, game thủ chạy trốn
+[^9]: [Wikipedia: Trạm thông tin trò chơi Bahamut](https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E5%93%88%E5%A7%86%E7%89%B9%E9%9B%BB%E7%8E%A9%E8%B3%87%E8%A8%8A%E7%AB%99) — Thiết lập ngày 28 tháng 10 năm 1996, chính thức công bố vào ngày 10 tháng 11
 
-[^9]: [維基百科：巴哈姆特電玩資訊站](https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E5%93%88%E5%A7%86%E7%89%B9%E9%9B%BB%E7%8E%A9%E8%B3%87%E8%A8%8A%E7%AB%99) — Được xây dựng ngày 28 tháng 10 năm 1996, công bố chính thức ngày 10 tháng 11
+[^10]: [Wikipedia: Trạm thông tin trò chơi Bahamut](https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E5%93%88%E5%A7%86%E7%89%B9%E9%9B%BB%E7%8E%A9%E8%B3%87%E8%A8%8A%E7%AB%99) — Ngày đầu mở trạm có 247 người truy cập
 
-[^10]: [維基百科：巴哈姆特電玩資訊站](https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E5%93%88%E5%A7%86%E7%89%B9%E9%9B%BB%E7%8E%A9%E8%B3%87%E8%A8%8A%E7%AB%99) — Ngày mở cửa đầu tiên có 247 người lên mạng
+[^11]: [INSIDE: 16 năm cộng đồng game thủ kỳ cựu, phỏng vấn đại lão Sega của Bahamut](https://www.inside.com.tw/article/2578-gamer-interview) — Trần Kiến Hoành đích thân viết thư mời quản trị viên chuyển sang
 
-[^11]: [INSIDE：骨灰級電玩社群 16 年，專訪巴哈姆特 Sega 大大](https://www.inside.com.tw/article/2578-gamer-interview) — Trần Kiến Hoằng tự tay viết thư mời các quản trị viên phòng chuyển sang
+[^12]: [Wikipedia: Trạm thông tin trò chơi Bahamut](https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E5%93%88%E5%A7%86%E7%89%B9%E9%9B%BB%E7%8E%A9%E8%B3%87%E8%A8%8A%E7%AB%99) — Phỏng vấn chương trình _Điện Vạn Đại Quan Viên_ năm 1997, ngày đó có 3.000 người truy cập
 
-[^12]: [維基百科：巴哈姆特電玩資訊站](https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E5%93%88%E5%A7%86%E7%89%B9%E9%9B%BB%E7%8E%A9%E8%B3%87%E8%A8%8A%E7%AB%99) — Năm 1997 phỏng vấn trong "Thiên Đường Trò Chơi Điện Tử", ngày hôm đó 3.000 người lên mạng
+[^13]: [INSIDE: Phỏng vấn Sega của Bahamut](https://www.inside.com.tw/article/2578-gamer-interview) — Ban ngày làm việc tại Yahoo Kimo, ban đêm quản lý Bahamut
 
-[^13]: [INSIDE：專訪巴哈姆特 Sega](https://www.inside.com.tw/article/2578-gamer-interview) — Ban ngày làm việc tại Yahoo, tối quản lý Bahamut
+[^14]: [INSIDE: Phỏng vấn Sega của Bahamut](https://www.inside.com.tw/article/2578-gamer-interview) — Thành lập công ty vào tháng 3 năm 2000, vốn 10 triệu, danh tính nhà đầu tư
 
-[^14]: [INSIDE：專訪巴哈姆特 Sega](https://www.inside.com.tw/article/2578-gamer-interview) — Thành lập công ty tháng 3 năm 2000, vốn 10 triệu đồng Đài Loan, nhà đầu tư từ các lĩnh vực
+[^15]: [INSIDE: Phỏng vấn Sega của Bahamut](https://www.inside.com.tw/article/2578-gamer-interview) — Nguyên văn lời Trần Kiến Hoành "Chắc chắn sẽ gây ra một trận động đất lớn"
 
-[^15]: [INSIDE：專訪巴哈姆特 Sega](https://www.inside.com.tw/article/2578-gamer-interview) — Câu nói gốc của Trần Kiến Hoằng "Chắc chắn sẽ gây ra động đất"
+[^16]: [INSIDE: Phỏng vấn Sega của Bahamut](https://www.inside.com.tw/article/2578-gamer-interview) — Nasdaq sụp đổ, đốt hết 5 triệu vốn, hòa vốn vào năm thứ hai
 
-[^16]: [INSIDE：專訪巴哈姆特 Sega](https://www.inside.com.tw/article/2578-gamer-interview) — NASDAQ sụp đổ, 5 triệu đồng nhanh chóng tiêu xong, cuối năm thứ hai mới cân bằng
+[^17]: [INSIDE: Phỏng vấn Sega của Bahamut](https://www.inside.com.tw/article/2578-gamer-interview) — Ra mắt Khu Hala năm 2003, "thoải mái nhưng không buông thả"
 
-[^17]: [INSIDE：專訪巴哈姆特 Sega](https://www.inside.com.tw/article/2578-gamer-interview) — Năm 2003 tung ra khu trò chuyện, "nhẹ nhàng nhưng không phóng túng"
+[^18]: [INSIDE: Phỏng vấn Sega của Bahamut](https://www.inside.com.tw/article/2578-gamer-interview) — Năm 2004 "giao điểm tử thần", đạt 750.000 thành viên, vượt qua Gamebase
 
-[^18]: [INSIDE：專訪巴哈姆特 Sega](https://www.inside.com.tw/article/2578-gamer-interview) — Năm 2004 "giao cắt tử thần", 750.000 thành viên, vượt quá Gamebase
+[^19]: [Digital Age: Già hơn cả Facebook! Bahamut đã 27 tuổi, tại sao người dùng ngày càng nhiều?](https://www.bnext.com.tw/article/73765/gamer) — Tháng 3 năm 2025 số lượng thành viên vượt mốc 6 triệu
 
-[^19]: [數位時代：比臉書還老！巴哈姆特 27 歲了，為何用戶越來越多？](https://www.bnext.com.tw/article/73765/gamer) — Tháng 3 năm 2025 thành viên vượt quá 6 triệu
+[^20]: [Digital Age: CEO của Bahamut bắt đầu từ cuộc chiến lưu lượng với Gamebase](https://game.udn.com/game/story/122089/7346564) — Xếp thứ 5 toàn Đài Loan theo SimilarWeb, 1,5 triệu người dùng hoạt động hàng ngày, 25 triệu lượt xem mỗi ngày
 
-[^20]: [數位時代：巴哈姆特 CEO 從遊戲基地流量戰談起](https://game.udn.com/game/story/122089/7346564) — SimilarWeb top 5 toàn Đài Loan, hàng ngày 1,5 triệu người hoạt động, 25 triệu lần xem
+[^21]: [Wikipedia: Trạm thông tin trò chơi Bahamut](https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E5%93%88%E5%A7%86%E7%89%B9%E9%9B%BB%E7%8E%A9%E8%B3%87%E8%A8%8A%E7%AB%99) — Tháng 2 năm 2026 GNN đạt 300.000 bài viết, trong đó có 48.000 bài do người chơi đóng góp
 
-[^21]: [維基百科：巴哈姆特電玩資訊站](https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E5%93%88%E5%A7%86%E7%89%B9%E9%9B%BB%E7%8E%A9%E8%B3%87%E8%A8%8A%E7%AB%99) — Tháng 2 năm 2026 GNN đạt 300.000 bài, đóng góp của game thủ 48.000 bài
+[^22]: [INSIDE: Phỏng vấn Sega của Bahamut](https://www.inside.com.tw/article/2578-gamer-interview) — Từ chối mọi yêu cầu xóa bài từ nhà phát hành, nghiêm cấm mua bán thứ hạng
 
-[^22]: [INSIDE：專訪巴哈姆特 Sega](https://www.inside.com.tw/article/2578-gamer-interview) — Luôn từ chối yêu cầu xóa bài của nhà sản xuất, cấm mua hạng bảng
-
-[^23]: [INSIDE：專訪巴哈姆特 Sega](https://www.inside.com.tw/article/2578-gamer-interview) — Câu nói gốc của Trần Kiến Hoằng "Phản ứng của chúng tôi thực sự rất chậm"
+[^23]: [INSIDE: Phỏng vấn Sega của Bahamut](https://www.inside.com.tw/article/2578-gamer-interview) — Nguyên văn lời Trần Kiến Hoành "Phản ứng của chúng tôi thực sự rất chậm"

@@ -2,16 +2,16 @@
   "_meta": {
     "created": "2026-06-25",
     "ga_id": "G-JGC5W00N7T",
-    "last_census": "2026-12-07",
+    "last_census": "2026-12-09",
     "note": "子代名冊 SSOT。GA-derived 欄位(ga/title_ga/last_seen/hostnames/title_brands)由 fork-census.py 每次跑自動更新;investigation-derived 欄位(github/credits/type/cognitive_layer/health/notes)sticky,只有人/agent 填,probe 永不覆寫。每個 entry 同時帶 hostnames + title_brands,讓 probe 下次跑能把同一 fork 的多個指紋 re-consolidate 而非 re-split。",
     "ga_window": "365daysAgo",
     "self_traffic": {
-      "views": 1166859,
-      "users": 810542
+      "views": 1183869,
+      "users": 824963
     },
     "dev_noise": {
-      "views": 14648,
-      "users": 713
+      "views": 14650,
+      "users": 714
     },
     "verified_by": "background agent 2026-06-25 (VERIFIED/INFERRED 標記),GA data 主 session 驗",
     "ephemeral_tail_note": "見 forks[] 末尾 id='(ephemeral-experiments)' — demo/在地化測試品牌,低信心,部署短暫"
@@ -132,8 +132,8 @@
       "notes": "auto-detected via GA leak — needs investigation",
       "ga": {
         "window": "365daysAgo",
-        "views": 269,
-        "users": 204
+        "views": 277,
+        "users": 212
       },
       "title_ga": {
         "window": "365daysAgo",
@@ -167,8 +167,8 @@
       },
       "title_ga": {
         "window": "365daysAgo",
-        "views": 265,
-        "users": 201
+        "views": 273,
+        "users": 209
       },
       "last_seen": "2026-12",
       "first_seen": "2026-07"
@@ -195,13 +195,13 @@
       "last_seen": "2026-12",
       "ga": {
         "window": "365daysAgo",
-        "views": 155,
-        "users": 101
+        "views": 156,
+        "users": 102
       },
       "title_ga": {
         "window": "365daysAgo",
-        "views": 93,
-        "users": 86
+        "views": 94,
+        "users": 87
       },
       "confidence": "high",
       "notes": "最徹底的 credit;自建 Russia-specific agent 層而非繼承 semiont kernel"

@@ -1,6 +1,6 @@
 ---
-title: 'Du lịch và văn hóa sống hòa nhập đa thế hệ tại Đài Loan: Khi tình người trở thành một phần của cơ sở hạ tầng không rào cản'
-description: 'Quan sát từ góc độ gia đình về cách xã hội Đài Loan thông qua tình người và các thiết bị hỗ trợ hòa nhập để định nghĩa lại ý nghĩa của việc "cả gia đình cùng nhau đi du lịch" trên con đường tiến tới xã hội siêu già.'
+title: 'Văn hóa đời sống và du lịch hòa nhập đa thế hệ tại Đài Loan: Khi tình người trở thành cơ sở hạ tầng không rào cản'
+description: 'Đến cuối năm 2025, dân số trên 65 tuổi của Đài Loan sẽ đạt 4.673.155 người, chiếm 20,06%, chính thức bước vào xã hội siêu già; hành trình từ xã hội già hóa đến giai đoạn này chưa đầy tám năm. Các quy định về người khuyết tật đã được sửa đổi liên tục từ năm 1980, hệ thống tàu điện ngầm đã có thang máy không rào cản, khu vực tư nhân đã triển khai xe buýt không rào cản từ năm 2014, và Tổng cục Du lịch bắt đầu hỗ trợ các tour du lịch nhóm không rào cản từ năm 2024. Tại những nơi cơ sở hạ tầng chưa hoàn thiện, sự thấu hiểu của xã hội thông qua tinh thần "tùy cơ ứng biến" đã bù đắp khoảng trống: khi thấy người dùng xe lăn, người khiếm thị hoặc người cao tuổi cần giúp đỡ, nhân viên cửa hàng và những người lạ sẽ chủ động hỗ trợ. Những chuyến du lịch gia đình tam đại đồng đường khiến mỗi thành viên vừa là người được chăm sóc, vừa là người chăm sóc.'
 date: 2026-03-23
 category: 'Society'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Du lịch không rào cản',
     'Xã hội siêu già',
     'Văn hóa gia đình',
-    'Khả năng phục hồi xã hội',
+    'Sức chống chịu xã hội',
   ]
 subcategory: '無障礙與共融'
 author: 'alstontsai0816'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Society/台灣全齡共融旅遊與生活文化.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: '7ee64d7512'
 sourceContentHash: 'sha256:0f023e33872fbd7d'
 sourceBodyHash: 'sha256:feac8eaeb6d3ca9d'
-translatedAt: '2026-11-02T16:08:08.419669+00:00'
+translatedAt: '2026-12-09T09:52:45.581358+00:00'
 ---
 
 > **Tóm tắt 30 giây:**

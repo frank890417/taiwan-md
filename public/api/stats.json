@@ -1,20 +1,20 @@
 {
-  "totalArticles": 15734,
+  "totalArticles": 15776,
   "totalCategories": 15,
   "estimatedContributors": 82,
-  "totalTags": 9257,
+  "totalTags": 9268,
   "categories": [
     {
       "name": "people",
-      "count": 3940
+      "count": 3952
     },
     {
       "name": "society",
-      "count": 1736
+      "count": 1741
     },
     {
       "name": "culture",
-      "count": 1546
+      "count": 1555
     },
     {
       "name": "history",
@@ -22,11 +22,11 @@
     },
     {
       "name": "food",
-      "count": 1183
+      "count": 1196
     },
     {
       "name": "economy",
-      "count": 1180
+      "count": 1183
     },
     {
       "name": "geography",
@@ -96,7 +96,7 @@
     },
     {
       "name": "原住民族",
-      "count": 27
+      "count": 28
     },
     {
       "name": "AI",
@@ -124,7 +124,7 @@
     },
     {
       "name": "飲食文化",
-      "count": 23
+      "count": 24
     },
     {
       "name": "台灣文化",
@@ -148,39 +148,39 @@
     }
   ],
   "languageDistribution": {
-    "es": 1211,
-    "hi": 1207,
-    "ko": 1211,
-    "en": 1211,
-    "ja": 1210,
-    "vi": 1210,
-    "de": 1211,
-    "fr": 1211,
-    "ru": 1211,
-    "zh-TW": 1212,
-    "id": 1211,
-    "ar": 1207,
-    "pt": 1211
+    "es": 1213,
+    "hi": 1213,
+    "ko": 1214,
+    "en": 1214,
+    "pt": 1214,
+    "ja": 1214,
+    "vi": 1214,
+    "de": 1213,
+    "fr": 1214,
+    "ru": 1213,
+    "zh-TW": 1214,
+    "id": 1213,
+    "ar": 1213
   },
-  "lastUpdated": "2026-12-07T22:05:19.117Z",
-  "stars": 1293,
+  "lastUpdated": "2026-12-09T22:05:39.326Z",
+  "stars": 1296,
   "forks": 195,
-  "zhPages": 1210,
+  "zhPages": 1212,
   "languagePages": {
-    "zh-TW": 1210,
-    "en": 1211,
-    "ja": 1210,
-    "ko": 1211,
-    "es": 1211,
-    "fr": 1211,
-    "vi": 1210,
-    "id": 1211,
-    "pt": 1211,
-    "hi": 1207,
-    "ar": 1207,
-    "ru": 1211,
-    "de": 1211
+    "zh-TW": 1212,
+    "en": 1214,
+    "ja": 1214,
+    "ko": 1214,
+    "es": 1213,
+    "fr": 1214,
+    "vi": 1214,
+    "id": 1213,
+    "pt": 1214,
+    "hi": 1213,
+    "ar": 1213,
+    "ru": 1213,
+    "de": 1213
   },
-  "enPages": 1211,
-  "totalPages": 1210
+  "enPages": 1214,
+  "totalPages": 1212
 }

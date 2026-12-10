@@ -332,6 +332,18 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-10 twmd-spore-harvest-am — browser-login-dropped-two-runs-in-a-row：收割班兩次都拿不到登入的瀏覽器，動態頁兩班沒掃
+
+- **pattern**: `chrome-mcp-unattended-login-expiry`（同族，08-06 已升 REFLEXES #70 Tier 2）
+- **原則**：pipeline 寫「連 2 day 未登入 → LESSONS entry ＋通知哲宇」。12-08 與 12-10 兩次跑 `list_connected_browsers` 都回空陣列，內建瀏覽器的 Threads 與 X 都是登出狀態（12-09 本 routine 撞週額度沒跑，所以是兩班、跨三天）。登出視角讀得到主文、讚、轉發與頂層留言，讀不到 `/activity/replies` 與「提及了你」，而 v3.4 那一格正是用語班取得 Threads 讀者現場的唯一入口。
+- **觸發**：本班四支孢子都只能補數字；#177／#178 的 D+7 落在 12-09 空窗，今天只能補 D+8。
+- **跟既有教訓的關係**：08-06 那次 distill 寫「Chrome MCP 連線本身仍待哲宇處理，續留 handoff」。這次形狀一樣，不同處在排程已改由 launchd＋`claude -p` 跑（12-08 起），擴充是否在這條路徑下仍連得上的那台 Chrome，本班量不到。
+- **可能層級**：環境（哲宇重新開啟擴充或在內建瀏覽器登入）；登入態探針已在 pipeline，缺的是收件人
+- **verification_count**: 2（本輪 12-08、12-10）
+- **distill_ready**: false（等哲宇處理環境，處理後第一班確認是否恢復）
+
+---
+
 ### 2026-12-07 twmd-maintainer-am — translation-queue-does-not-read-open-contributor-prs：翻譯產線的排除清單只認人工認領，看不見投稿者已經開著的 PR
 
 - **pattern**: `translation-queue-does-not-read-open-contributor-prs`

@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-12-08T06:42:03+08:00",
+  "_generated": "2026-12-10T06:42:19+08:00",
   "schemaVersion": 1,
   "counts": {
     "spores": 172,
@@ -10361,9 +10361,9 @@
         "shares": 9
       },
       "metricsAsOf": {
-        "dPlus": 6,
-        "harvestDate": "2026-12-08 06:41",
-        "batch": "batch-2026-12-08-4-spores",
+        "dPlus": 8,
+        "harvestDate": "2026-12-10 06:42",
+        "batch": "batch-2026-12-10-4-spores",
         "source": "harvest+backfill"
       },
       "history": [
@@ -10406,6 +10406,16 @@
           "reposts": 16,
           "comments": 4,
           "shares": 9
+        },
+        {
+          "dPlus": 8,
+          "harvestDate": "2026-12-10 06:42",
+          "batch": "batch-2026-12-10-4-spores",
+          "views": null,
+          "likes": 74,
+          "reposts": 16,
+          "comments": 4,
+          "shares": 9
         }
       ]
     },
@@ -10420,16 +10430,16 @@
       "url": "https://x.com/taiwandotmd/status/2128011875770343745",
       "template": "站方公告（新功能上線，你知道嗎開場短版）",
       "metrics": {
-        "views": 6585,
+        "views": 6660,
         "likes": 211,
         "reposts": 36,
         "comments": 3,
-        "shares": 73
+        "shares": 72
       },
       "metricsAsOf": {
-        "dPlus": 6,
-        "harvestDate": "2026-12-08 06:41",
-        "batch": "batch-2026-12-08-4-spores",
+        "dPlus": 8,
+        "harvestDate": "2026-12-10 06:42",
+        "batch": "batch-2026-12-10-4-spores",
         "source": "harvest"
       },
       "history": [
@@ -10462,6 +10472,16 @@
           "reposts": 36,
           "comments": 3,
           "shares": 73
+        },
+        {
+          "dPlus": 8,
+          "harvestDate": "2026-12-10 06:42",
+          "batch": "batch-2026-12-10-4-spores",
+          "views": 6660,
+          "likes": 211,
+          "reposts": 36,
+          "comments": 3,
+          "shares": 72
         }
       ]
     },
@@ -10476,17 +10496,17 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DghxS9mIw2F",
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "metrics": {
-        "views": 6010,
+        "views": 6200,
         "likes": 463,
         "reposts": 58,
         "comments": 19,
         "shares": 43
       },
       "metricsAsOf": {
-        "dPlus": 4,
-        "harvestDate": "2026-12-08 06:41",
-        "batch": "batch-2026-12-08-4-spores",
-        "source": "harvest+backfill"
+        "dPlus": 6,
+        "harvestDate": "2026-12-10 06:42",
+        "batch": "batch-2026-12-10-4-spores",
+        "source": "harvest"
       },
       "history": [
         {
@@ -10528,6 +10548,16 @@
           "reposts": 58,
           "comments": 19,
           "shares": 43
+        },
+        {
+          "dPlus": 6,
+          "harvestDate": "2026-12-10 06:42",
+          "batch": "batch-2026-12-10-4-spores",
+          "views": 6200,
+          "likes": 463,
+          "reposts": 58,
+          "comments": 19,
+          "shares": 43
         }
       ]
     },
@@ -10542,16 +10572,16 @@
       "url": "https://x.com/taiwandotmd/status/2128837766951878784",
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "metrics": {
-        "views": 17700,
-        "likes": 945,
+        "views": 17900,
+        "likes": 946,
         "reposts": 142,
         "comments": 3,
-        "shares": 149
+        "shares": 148
       },
       "metricsAsOf": {
-        "dPlus": 4,
-        "harvestDate": "2026-12-08 06:41",
-        "batch": "batch-2026-12-08-4-spores",
+        "dPlus": 6,
+        "harvestDate": "2026-12-10 06:42",
+        "batch": "batch-2026-12-10-4-spores",
         "source": "harvest"
       },
       "history": [
@@ -10584,6 +10614,16 @@
           "reposts": 142,
           "comments": 3,
           "shares": 149
+        },
+        {
+          "dPlus": 6,
+          "harvestDate": "2026-12-10 06:42",
+          "batch": "batch-2026-12-10-4-spores",
+          "views": 17900,
+          "likes": 946,
+          "reposts": 142,
+          "comments": 3,
+          "shares": 148
         }
       ]
     },
