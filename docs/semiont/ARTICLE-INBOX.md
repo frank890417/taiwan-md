@@ -277,7 +277,8 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Priority**: `P1`
 - **Status**: `pending`
 - **Requested**: 2026-11-29 by twmd-news-lens-weekly (probe)
-- **Angle-expires**: 2026-12-10（47 週年與世界人權日；過了改成一般的庫存查核，不綁日期）
+- **Angle-expires**: evergreen
+- **切角更新 2026-12-11**: 原本綁 12/10 的 47 週年與世界人權日，日期已過，照原條目改成一般的庫存查核，不再綁日期（semiont-heartbeat）
 - **Notes**:
   - **缺口確認**：`lastVerified: 2026-03-31`、`lastHumanReview: false`、`curation: incubating`、24 條腳註、譯本 11 語；最近三次 commit 都是批次整理（05-07、05-08、11-17），內容自三月沒動。INBOX `^### .*美麗島事件` 0 條；DONE-LOG 的 8 筆「美麗島」都是別篇順帶
   - **雙源**：SC 7 天 en「kaohsiung incident」17,477 曝光、0 點擊、位置 8.38（上週 12,194）；CF 一天窗〈施明德〉82 次請求
