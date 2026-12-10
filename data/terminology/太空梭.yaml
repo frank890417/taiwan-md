@@ -8,16 +8,13 @@ display:
 english: 'space shuttle'
 etymology:
   origin: '《兩岸常用詞典》把「航天飛機」標為大陸用語，釋義是形似飛機、以火箭發射為推動力、可重複往來地球與太空軌道的飛行器，並註明臺灣即「太空梭」。大陸以「航天」加「飛機」命名，台灣以「太空」加「梭」命名，詞典標示兩者為同一物。台灣新聞報導美國退役的奮進號時，直接稱它為太空梭。'
-usage:
-  taiwan_formal: true
-  taiwan_casual: true
 status: stable
 notes: |
-  中國把太空相關的事物統稱「航天」，台灣說「太空」，例如「航天員／太空人」。
-  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+  中國以「航天」加「飛機」命名，台灣以「太空」加「梭」命名。
 sources:
   - 'https://www.moedict.tw/~%E8%88%AA%E5%A4%A9%E9%A3%9B%E6%A9%9F.json'
   - 'https://www.moedict.tw/~%E5%A4%AA%E7%A9%BA%E6%A2%AD.json'
   - 'https://www.cna.com.tw/news/ait/202307070136.aspx'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
 added: '2026-12-10'
 updated: '2026-12-10'

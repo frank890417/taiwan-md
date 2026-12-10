@@ -8,16 +8,13 @@ display:
 english: 'airport terminal'
 etymology:
   origin: '機場內供旅客登機、托運行李的主要建築。《兩岸常用詞典》把「航站樓」標為大陸用語，釋義註明臺灣即「航廈」。台灣行政院對桃園機場工程的新聞稿稱「第三航廈」。'
-usage:
-  taiwan_formal: true
-  taiwan_casual: true
 status: stable
 notes: |
   桃園國際機場的第一、二、三航廈，是台灣最常見的用法。
-  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
 sources:
   - 'https://www.moedict.tw/~%E8%88%AA%E7%AB%99%E6%A8%93.json'
   - 'https://www.moedict.tw/~%E8%88%AA%E5%BB%88.json'
   - 'https://www.ey.gov.tw/Page/9277F759E41CCD91/149293e4-89d4-4204-b3c0-4a63bec0d2ad'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
 added: '2026-12-10'
 updated: '2026-12-10'

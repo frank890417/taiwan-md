@@ -1,6 +1,6 @@
 id: '土石流'
 category: daily
-subcategory: 自然與環境
+subcategory: 日常生活
 fork_type: B
 display:
   taiwan: '土石流'
@@ -8,16 +8,13 @@ display:
 english: 'debris flow'
 etymology:
   origin: '山坡上鬆動的土石遇豪雨，混著水往下奔流的災害。《兩岸常用詞典》把「泥石流」標為大陸用語，釋義註明臺灣即「土石流」。台灣的教育部國語辭典與農業部水保署的防災網站都用土石流，水保署並以「土石流潛勢溪流」作為劃設防災對象的名稱。'
-usage:
-  taiwan_formal: true
-  taiwan_casual: true
 status: stable
 notes: |
   農業部農村發展及水土保持署以「土石流潛勢溪流」劃定防災對象，是台灣的正式用語。
-  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
 sources:
   - 'https://www.moedict.tw/~%E6%B3%A5%E7%9F%B3%E6%B5%81.json'
   - 'https://www.moedict.tw/~%E5%9C%9F%E7%9F%B3%E6%B5%81.json'
   - 'https://246.ardswc.gov.tw/'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
 added: '2026-12-10'
 updated: '2026-12-10'

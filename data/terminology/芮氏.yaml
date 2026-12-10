@@ -1,6 +1,6 @@
 id: '芮氏'
 category: daily
-subcategory: 自然與環境
+subcategory: 日常生活
 fork_type: B
 display:
   taiwan: '芮氏'
@@ -8,16 +8,13 @@ display:
 english: 'Richter'
 etymology:
   origin: '兩個詞都是 Richter 這個姓氏的音譯，台灣譯成「芮氏」，大陸譯成「里氏」。《兩岸常用詞典》把「里氏」標為大陸用語，釋義是里氏震級的簡稱，並註明臺灣即「芮氏」「芮氏地震規模」。中央氣象署的地震報告寫「芮氏規模」。'
-usage:
-  taiwan_formal: true
-  taiwan_casual: true
 status: stable
 notes: |
   兩個詞都是地震學家 Richter 的姓氏音譯。中央氣象署地震報告寫「芮氏規模」。
-  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
 sources:
   - 'https://www.moedict.tw/~%E9%87%8C%E6%B0%8F.json'
   - 'https://www.moedict.tw/~%E8%8A%AE%E6%B0%8F.json'
   - 'https://www.cwa.gov.tw/V8/C/E/EQ/EQ115070-1024-044817.html'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
 added: '2026-12-10'
 updated: '2026-12-10'

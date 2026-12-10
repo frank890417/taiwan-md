@@ -8,13 +8,9 @@ display:
 english: 'home run'
 etymology:
   origin: '《兩岸常用詞典》把「本壘打」標為大陸用語，釋義是棒、壘球比賽中，打擊手擊出越過全壘打線、可環繞所有壘包一周得分的安打，並註明臺灣即「紅不讓」與「全壘打」。台灣詞條另載「紅不讓」也是臺灣用語。中華職棒的新聞報導一貫稱「全壘打」。'
-usage:
-  taiwan_formal: true
-  taiwan_casual: true
 status: stable
 notes: |
   日語的棒球用語寫「本塁打」，跟中國的「本壘打」字形相同，兩者的關係還沒查到文獻，列為待查。「紅不讓」是台灣早年對 home run 的音譯。
-  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
 pending_verification:
   question: '中國「本壘打」是不是借自日語棒球用語「本塁打」？'
   needs: '中國棒球用語史或日語借詞研究的出處。'
@@ -23,5 +19,6 @@ sources:
   - 'https://www.moedict.tw/~%E6%9C%AC%E5%A3%98%E6%89%93.json'
   - 'https://www.moedict.tw/~%E5%85%A8%E5%A3%98%E6%89%93.json'
   - 'https://www.cna.com.tw/news/aspt/202209220325.aspx'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
 added: '2026-12-10'
 updated: '2026-12-10'

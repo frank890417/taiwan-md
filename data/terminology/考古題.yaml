@@ -7,17 +7,14 @@ display:
   china: '真題'
 english: 'past exam questions'
 etymology:
-  origin: '歷年考試曾出現過的試題。《兩岸常用詞典》把「真題」標為大陸用語，釋義註明臺灣即「考古題」。台灣大學圖書館的考古題網站把歷年試題整理上線，並定期更新。'
-usage:
-  taiwan_formal: true
-  taiwan_casual: true
+  origin: '歷年考試曾出現過的試題。《兩岸常用詞典》把「真題」標為大陸用語，釋義註明臺灣即「考古題」。臺大圖書館的考古題網站把歷年試題整理上線。'
 status: stable
 notes: |
-  台灣也說「歷屆試題」，各校圖書館的考古題系統就是整理歷屆試題。
-  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
+  兩邊指的都是歷年考試出過的題目。
 sources:
   - 'https://www.moedict.tw/~%E7%9C%9F%E9%A1%8C.json'
   - 'https://www.moedict.tw/~%E8%80%83%E5%8F%A4%E9%A1%8C.json'
   - 'https://exam.lib.ntu.edu.tw/'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
 added: '2026-12-10'
 updated: '2026-12-10'

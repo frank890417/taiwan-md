@@ -8,16 +8,13 @@ display:
 english: 'vending machine'
 etymology:
   origin: '不須人員販售、投幣選擇即可取得物品的機器。《兩岸常用詞典》標「自動售貨機」為大陸用語，臺灣說「自動販賣機」。衛福部在 2017 年公告「自動販賣機販售食品之標示規定」，兩邊差在「售貨」與「販賣」。'
-usage:
-  taiwan_formal: true
-  taiwan_casual: true
 status: stable
 notes: |
   衛福部食藥署有「自動販賣機販售食品之標示規定」，業者在台灣稱「販賣機業者」。
-  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
 sources:
   - 'https://www.moedict.tw/~%E8%87%AA%E5%8B%95%E5%94%AE%E8%B2%A8%E6%A9%9F.json'
   - 'https://www.moedict.tw/~%E8%87%AA%E5%8B%95%E8%B2%A9%E8%B3%A3%E6%A9%9F.json'
   - 'https://mohw.gov.tw/cp-16-29043-1.html'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
 added: '2026-12-10'
 updated: '2026-12-10'

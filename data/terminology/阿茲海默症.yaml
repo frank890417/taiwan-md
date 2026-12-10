@@ -7,17 +7,14 @@ display:
   china: '阿爾茨海默病'
 english: "Alzheimer's disease"
 etymology:
-  origin: '這是依德國醫師 Alzheimer 命名的疾病，兩岸各自音譯。《兩岸常用詞典》把「阿爾茨海默病」標為大陸用語，釋義是年老導致腦組織退化的病變，台灣則稱「阿茲海默症」，另有「阿滋海默症」「阿茨海默症」等寫法。差別除了音譯用字，還有詞尾：大陸稱「病」，台灣稱「症」。台灣官方活動名稱也直接叫「阿茲海默症論壇」。'
-usage:
-  taiwan_formal: true
-  taiwan_casual: true
+  origin: '這是以醫師 Alzheimer 命名的疾病，兩岸各自音譯。《兩岸常用詞典》把「阿爾茨海默病」標為大陸用語，釋義是年老導致腦組織退化的病變，台灣則稱「阿茲海默症」，另有「阿滋海默症」「阿茨海默症」等寫法。差別除了音譯用字，還有詞尾：大陸稱「病」，台灣稱「症」。台灣官方活動名稱也直接叫「阿茲海默症論壇」。'
 status: stable
 notes: |
   「阿茲海默症」是一種疾病；「失智症」是更大的範疇，兩者不能當同義詞換。
-  2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選，內容依《兩岸常用詞典》與上列出處另行查證撰寫。
 sources:
   - 'https://www.moedict.tw/~%E9%98%BF%E7%88%BE%E8%8C%A8%E6%B5%B7%E9%BB%98%E7%97%85.json'
   - 'https://www.moedict.tw/~%E9%98%BF%E8%8C%B2%E6%B5%B7%E9%BB%98%E7%97%87.json'
   - 'https://www.cna.com.tw/news/ahel/202507250203.aspx'
+# 2026-12-10 對照細說台灣（saytw.rian.cc）詞庫時列入候選；內容依《兩岸常用詞典》與 sources 另行查證撰寫，未引用對方文字。
 added: '2026-12-10'
 updated: '2026-12-10'
