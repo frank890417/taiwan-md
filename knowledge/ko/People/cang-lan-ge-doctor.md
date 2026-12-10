@@ -1,9 +1,9 @@
 ---
-title: '창란거: 백의의 거리를 카메라 앞에 옮기다'
-description: '2017년 의료 유튜브 채널에서 시작해 팬데믹 기간 중 백신 해설에 이르기까지, 우치잉은 의사의 전문성, 공연 예술적 요소, 그리고 공공 소통을 같은 테이블 위에 놓았다.'
+title: '창람구: 흰 가운의 거리를 카메라 앞으로'
+description: "타이완대학 의학과 졸업 소아과 의사, 현재 애플트리 북대 분원 주치의, 2017년부터 '창람구의 의학 세계' 운영. 그는 딱딱한 지식 영상에서 의학 드라마 분석과 시사 평론으로 전환했고, 팬데믹 기간 백신 설명으로 공론장에 진입했다. '시청자가 알아듣기 쉽게 의학을 설명한다'는 원칙을 지키며: 유튜브에서 영상 분석, 팟캐스트에서 의료 뉴스 논의, 방거쯔에 장문 게재, 책 출간과 강연 진행, 오랫동안 전문성·연출·상업 협업 사이에서 공정한 선을 지켜왔다."
 date: 2026-08-16
 category: 'People'
-tags: ['창란거', '우치잉', '의료 과학 대중화', '유튜브', '공중보건']
+tags: ['창람구', '오기영', '의학 대중화', '유튜브', '공중보건']
 subcategory: '醫療與公共溝通'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蒼藍鴿.md'
-sourceCommitSha: 'a7bf511aa'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:1a1a9598d9221fe9'
 sourceBodyHash: 'sha256:74a863b5d0baa755'
-translatedAt: '2026-09-13T04:15:17+08:00'
+translatedAt: '2026-12-05T04:17:33.805377+00:00'
 ---
 
 > **30초 요약:**
