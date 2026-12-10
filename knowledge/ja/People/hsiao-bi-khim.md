@@ -130,7 +130,7 @@ translatedAt: '2026-11-18T13:41:26.403870+00:00'
 
 **延伸閱讀**：
 
-- [2026 鄭習會：國共領導人十年再會的十分鐘](/ja/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — 当郑丽文在北京讲话时，蕭美琴在国际舞台的低调回应背后，是另一个「谁代表台湾」的问题
+- [2026 鄭習會：國共領導人十年再會的十分鐘](/ja/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — 當鄭麗文在北京講話時，蕭美琴在國際舞台的低調回應背後，是另一個「誰代表台灣」的問題
 - [賴清德](/ja/people/lai-ching-te) — このコンビのもう一方：内政技術官僚と外交戦猫
 - [鄭麗文](/ja/people/cheng-li-wun) — 比較閱讀：2026 年にメディア露出率が最も高い二人の女性政治人物、全く異なる道筋
 - [台海危機與兩岸關係發展](/ja/history/taiwan-strait-crises-and-cross-strait-relations) — 蕭美琴駐美の三年間は、米国の対中政策全面転換の重要期
