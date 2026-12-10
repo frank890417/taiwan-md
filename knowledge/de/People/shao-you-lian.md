@@ -1,13 +1,13 @@
 ---
-title: 'Shao Youlian: Der Konsolidierer im Schatten von Liu Mingchuan und der wahre Anker der Provinzhauptstadt Taipeh'
-description: 'War er der von der Geschichte als „Beender der Neuerungen“ gebrandmarkte Sünder oder der pragmatischste Finanzwächter Taiwans in der Qing-Zeit? Als Nachfolger von Liu Mingchuans grossangelegten Bauprojekten vollendete Shao Youlian unter extrem knapper Finanzlage die Eisenbahn von Taipeh nach Hsinchu, verlegte die Provinzhauptstadt offiziell nach Taipeh und hinterließ der Nachwelt eine schwer lösbare Debatte: Ist Konsolidierung Rückschritt oder eine realitätsnähere Form der Regierungsführung?'
+title: 'Shao Youlian: Der Bewahrer nach dem Glanz von Liu Ming-chuan und der wahre Anker der Provinzhauptstadt Taipeh'
+description: 'War er der Sündenbock, der das Ende der Reformen markierte, oder der pragmatischste Finanzwächter des Qing-Taiwans? Nach den massiven Bauprojekten Liu Ming-chuans vollendete Shao Youlian unter extremem finanziellem Druck die Eisenbahn von Taipeh nach Hsinchu und verankerte die Provinzhauptstadt dauerhaft in Taipeh.'
 date: 2026-06-16
 category: 'People'
 tags:
   [
-    'Qing-Zeit',
-    'Taiwan-Perfektur',
-    'Taipeh-Stadtbau',
+    'Qing-Dynastie',
+    'Gouverneur von Taiwan',
+    'Gründung von Taipeh',
     'Eisenbahngeschichte',
     'Finanzreform',
     'Zeng Jize',
@@ -26,99 +26,99 @@ translatedFrom: 'People/邵友濂.md'
 sourceCommitSha: '22286539e8'
 sourceContentHash: 'sha256:4246082bf9759556'
 sourceBodyHash: 'sha256:92194eb97c902d4f'
-translatedAt: '2026-12-10T04:56:45+08:00'
+translatedAt: '2026-12-10T11:11:08+08:00'
 ---
 
-> **30-Sekunden-Überblick:** 1891 verliess der erste Taiwan-Perfektur Liu Mingchuan krankheitsbedingt sein Amt und hinterliess ein Taiwan voller Modernisierungsträume, aber mit Finanzdefiziten. Sein Nachfolger Shao Youlian wird oft als konservativer „Beender aller Neuerungen“ beschrieben, doch in Wirklichkeit vollendete er unter dem völligen Ausbleiben der Fujian-Subventionen den Betrieb der Eisenbahnstrecke Taipeh–Hsinchu und verlegte 1894 die Provinzhauptstadt offiziell nach Taipeh. Dieser Diplomat, der an den Verhandlungen zum Ili-Vertrag beteiligt war und durch Heirat mit der Familie Li Hongzhang verbunden war, setzte mit seinem pragmatischen Beamtengeschick den politisch-ökonomischen Schwerpunkt Taiwans für die nächsten hundert Jahre.
+> **30-Sekunden-Überblick:** 1891 trat der erste Gouverneur Taiwans, Liu Ming-chuan, krankheitsbedingt zurück und hinterließ ein Taiwan voller moderner Träume, aber mit einem massiven Haushaltsdefizit. Sein Nachfolger Shao Youlian (邵友濂) wird oft als Konservativer beschrieben, der die „neuen Reformen“ beendete. Tatsächlich vollendete er jedoch unter den extrem schwierigen Bedingungen des Ausbleibens der Finanzhilfen aus Fujian den Eisenbahnabschnitt von Taipeh nach Hsinchu und verlegte 1894 offiziell die Provinzhauptstadt nach Taipeh. Als Diplomat, der an den Verhandlungen zum Ili-Vertrag beteiligt war und durch seine Schwiegerfamilie mit Li Hongzhang verbunden war, setzte er mit pragmatischem bürokratischem Geschick den Ton für die politische und wirtschaftliche Entwicklung Taiwans in den folgenden hundert Jahren.
 
-1891, im Juni, als Liu Mingchuan mit seinem unerfüllten Traum einer „Inselumspannenden Eisenbahn“ den Hafen von Keelung verliess, übernahm die Insel der damalige Hunan-Perfektur und frühere Taiwan-Bürokrat Shao Youlian. [^1] Er stand nicht vor einem blühenden Experimentierfeld, sondern vor einem finanziellen Sumpf mit einem jährlichen Defizit von bis zu 400.000 Tael und dem drohenden Wegfall der Fujian-Zuschüsse. [^2]
+Als Liu Ming-chuan im Juni 1891 den Hafen von Keelung verließ und seinen unvollendeten Traum einer „ganztaiwanischen Eisenbahn“ hinter sich ließ, übernahm Shao Youlian (邵友濂), der zuvor als Provinzbeamter in Taiwan und zuletzt als Gouverneur von Hunan tätig gewesen war, die Leitung der Insel. [^1] Er fand kein florierendes Experimentierfeld vor, sondern ein finanzielles Sumpfgebiet mit einem jährlichen Defizit von 400.000 Taels und dem drohenden Wegfall der Unterstützung durch die Fujian-Zusammenarbeit. [^2]
 
-### Hochadelige Herkunft und diplomatische Schärfe
+### Vornehme Herkunft und diplomatisches Geschick
 
-Shao Youlian entsprach keineswegs dem traditionellen Bild eines trockenen, konservativen Beamten. Er stammte aus einer Beamtenfamilie in Yuyao, Zhejiang; sein Vater Shao Can war Getreidetransport-Gouverneur, sein älterer Bruder Shao Yuelian ein hoher Beamter der späten Qing-Zeit. [^13] Die Familie Shao unterhielt engste Beziehungen zur damals mächtigsten Familie Li Hongzhang: Shao Youlians ältester Sohn Shao Yi heiratete die Tochter von Li Zhaoxing, dem jüngeren Bruder Li Hongzhangs, wodurch die beiden Familien verschwägert wurden. [^14] Dieser tiefe politische Hintergrund liess ihn Li Hongzhangs „pragmatischer Diplomatie“ und „finanzieller Solidität“ zuneigen. Diese Familienbasis brachte in späteren Generationen auch eine glänzende literarische Blüte hervor – der berühmte Dichter und Schriftsteller Shao Xunmei war Shao Youlians Enkel. [^15]
+Shao Youlian war kein trockener, rückwärtsgewandter Bürokrat, wie es das traditionelle Bild vermuten lässt. Er entstammte einer Beamtenfamilie aus Yuyao, Zhejiang; sein Vater Shao Can (邵燦) war Generalgouverneur des Kanalsystems, und sein Bruder Shao Yue-lian (邵曰濂) war ein hochrangiger Beamter der späten Qing-Dynastie. [^13] Die Familie Shao stand in enger Verbindung zur mächtigen Familie von Li Hongzhang: Shaos ältester Sohn, Shao Yi, heiratete die Tochter von Li Zhaoquing, dem jüngeren Bruder von Li Hongzhang, wodurch die Familien verschwägert waren. [^14] Dieser tiefgreifende politische Hintergrund prägte seine Neigung zu einer „pragmatischen Diplomatie“ und „finanziellen Stabilität“ im Stile Li Hongzhangs. Dieses familiäre Erbe fand später auch in der Literatur Ausdruck – der berühmte Dichter und Schriftsteller Shao Xunmei (邵洵美) war ein direkter Enkel von Shao Youlian. [^15]
 
-Vor seiner Ankunft in Taiwan lag sein Ruhm vor allem auf dem diplomatischen Parkett. 1880 begleitete er Zeng Jize nach Russland zur Revision des „Vertrags von Livadia“. In jenen schwierigen „Beute-aus-dem-Rachen-des-Tigers“-Verhandlungen half er als Stellvertreter Zeng Jize, den „Revidierten Sino-Russischen Vertrag“ (den Ili-Vertrag) zu unterzeichnen und Ili zurückzugewinnen. [^16] Diese Erfahrung lehrte ihn den Zusammenhang zwischen nationaler Stärke und finanzieller Solidität unter Umzingelung durch Großmächte. Zeng Jize hatte vor seiner Abreise sogar ein Gedicht an Shao Youlian geschrieben, das ihren gemeinsamen Willen zur Verteidigung des Territoriums ausdrückte. [^17]
+Vor seiner Zeit in Taiwan war Shao Youlian vor allem auf dem diplomatischen Parkett bekannt. 1880 begleitete er Zeng Jize (曾紀澤) nach Russland, um den Vertrag von Rivlia zu revidieren. In diesen schwierigen Verhandlungen half Shao Youlian als Stellvertreter Zeng Jize dabei, den „Chinesisch-Russischen Vertrag“ (den Ili-Vertrag) zu unterzeichnen, wodurch Ili erfolgreich zurückgewonnen wurde. [^16] Diese Erfahrung lehrte ihn die untrennbare Verbindung zwischen nationaler Stärke und finanzieller Solidität in einer Welt der Großmächte. Zeng Jize hatte Shao Youlian vor der Mission sogar ein Gedicht geschenkt, um ihre gemeinsame Entschlossenheit zur Verteidigung des Territoriums auszudrücken. [^17]
 
-### Der „Beschneider“ im Finanzwinter
+### Ein „Beschneider“ im finanziellen Winter
 
-Nach Amtsantritt sah sich Shao Youlian sofort der Hungerkrise ausgesetzt, die durch das Auslaufen der fünfjährigen Fujian-Zuschüsse entstand. Damals musste Taiwan autark sein, doch die Steuereinnahmen der Liu-Mingchuan-Ära reichten noch nicht, die enormen Bauausgaben zu tragen. [^3] Um „dem Volk Erholung zu gönnen“ und den Regierungsbetrieb aufrechtzuerhalten, ergriff Shao Youlian höchst umstrittene Sparmaßnahmen.
+Nach seinem Amtsantritt sah sich Shao Youlian sofort mit der Krise konfrontiert, dass die fünfjährige Finanzhilfe aus der Provinz Fujian ausgelaufen war. Taiwan musste nun autark werden, doch die Steuereinnahmen aus der Ära Liu Ming-chuan reichten nicht aus, um die enormen Baukosten zu decken. [^3] Um das Volk zu entlasten und den Staatsbetrieb aufrechtzuerhalten, ergriff Shao Youlian eine höchst umstrittene Sparpolitik.
 
-Er strich nacheinander die Westliche Schule, die Telegraphenschule und die Ureinwohnerschule. [^4] Diese als Pioniere der modernen Bildung Taiwans geltenden Einrichtungen waren in Shao Youlians Augen „kostspielig und ohne sichtbare Wirkung“ belastend. Gleichzeitig verkleinerte er das Landgewinnungs- und Ureinwohnerberuhigungs-Büro und wandelte die ursprünglich aktive „Bergöffnung und Ureinwohnerberuhigung“ in eine passive militärische Einkreisung um. [^5] Lian Heng zeigte sich in seiner „Generellen Geschichte Taiwans“ darüber höchst unzufrieden und urteilte: „Alle Neuerungen wurden eingestellt, und Taiwans Lebenskraft erlitt einen Rückschlag.“ [^1]
+Er schaffte nacheinander die westliche Schule (Xixuetang), die Telegrafenschule und die Schule für indigene Völker ab. [^4] Diese Institutionen, die als Pioniere der modernen Bildung in Taiwan galten, betrachtete Shao Youlian als eine Last, die „zu teuer war und noch keine Ergebnisse lieferte“. Gleichzeitig reduzierte er den Umfang des Büros zur Verwaltung der Grenzgebiete (Fukenju) und wandelte die ehemals aktive Politik der Erschließung und Integration indigener Gebiete in eine passive militärische Eindämmung um. [^5] Lian Heng (連橫) äußerte sich in der „Allgemeinen Geschichte Taiwans“ (_Taiwan Tongshi_) äußerst unzufrieden darüber: „Die neuen Reformen wurden eingestellt, und die Lebenskraft Taiwans wurde dadurch gebremst.“ [^1]
 
-> 📝 **Kuratorennotiz:** Wir gewöhnt, das Heldentum der Gründer zu loben, übersehen aber oft den Schmerz der Konsolidierer, die in Dürrezeiten Zweige abschneiden müssen. Shao Youlian war nicht gegen Neuerungen, er wusste nur zu genau: Eine bankrotte Regierung kann keinen Traum tragen.
+> 📝 **Anmerkung der Kuratoren:** Wir neigen dazu, den Heroismus der Pioniere zu feiern, übersehen aber oft den Schmerz derer, die in Zeiten der Dürre die Zweige beschneiden müssen. Shao Youlian lehnte die Reformen nicht ab; er wusste lediglich besser als andere: Eine bankrotte Regierung kann keine Träume unterstützen.
 
-### Die offizielle Verankerung der Provinzhauptstadt Taipeh und ihr Aufbau
+### Die formelle Verankerung von Taipeh als Provinzhauptstadt
 
-Trotz starker Rückzüge in Bildung und Militär traf Shao Youlian die wichtigste Verwaltungsentscheidung für Taiwans nächstes Jahrhundert: die offizielle Verlegung der Provinzhauptstadt nach Taipeh.
+Trotz des massiven Rückzugs in Bildung und Militär traf Shao Youlian eine administrative Entscheidung, die Taiwan für das nächste Jahrhundert prägen sollte: die offizielle Festlegung von Taipeh als Hauptstadt.
 
-In der Liu-Mingchuan-Ära war zwar der Bau einer Provinzhauptstadt in Taichung (Qizhitu) geplant, doch wegen des enormen Umfangs, mangelnder Mittel und weil Taipeh durch den Teehandel bereits zum faktischen politisch-ökonomischen Zentrum geworden war, memorialisierte Shao Youlian 1894 offiziell die Verlegung der Provinzhauptstadt nach Taipeh. [^6] Um die Funktionen der Provinzhauptstadt zu vervollständigen, betrieb er aktiv den Bau in der Stadt Taipeh, darunter die Fertigstellung wichtiger Amtsgebäude, die Erweiterung von Prüfungshallen und Tributeakademien und legte damit die räumliche Basis für Taipeh als künftiges administratives und bildungsmässiges Zentrum der ganzen Insel. [^18] Diese Entscheidung beendete den peinlichen Zustand „Namen in Taichung, Wirklichkeit in Taipeh“ und etablierte Taipehs Status als Inselhauptstadt. [^7]
+Obwohl Liu Ming-chuan geplant hatte, die Provinzhauptstadt in Taichung (Qiaozitu) zu errichten, war dies aufgrund der enormen Kosten und des Mangels an Mitteln nicht realisierbar. Da Taipeh durch den Teehandel bereits das faktische politische und wirtschaftliche Zentrum war, beantragte Shao Youlian 1894 offiziell die Verlegung der Provinzhauptstadt in die Präfektur Taipeh. [^6] Um die Funktionen der Hauptstadt zu stärken, trieb er den Bau innerhalb der Stadt Taipeh voran, einschließlich wichtiger Regierungsgebäude sowie der Erweiterung von Prüfungsstätten (Kaopeng) und Examenshallen (Gongyuan), was die räumliche Grundlage für Taipehs spätere Rolle als administratives und bildungspolitisches Zentrum legte. [^18] Diese Entscheidung beendete das ungeschickte Szenario, in dem die Hauptstadt „dem Namen nach in Taichung, faktisch aber in Taipeh“ lag, und festigte Taipehs Status als Regierungssitz der Insel. [^7]
 
-### Beamtenführung, Justiz und die realistische Betrachtung des Taipeh-Maschinenbüros
+### Verwaltung, Justiz und die Realität der Maschinenfabrik
 
-Unter dem Etikett „Einstellung der Neuerungen“ werden Shao Youlians Bemühungen um Verwaltungswirksamkeit oft übersehen. Während seiner Amtszeit bemühte er sich aktiv um Klärung der Beamtenführung, ordnete den Beamtenstil und führte erste Justizreformen durch. [^3]
+Unter dem Etikett des „Stoppens der Reformen“ werden Shaos Bemühungen um administrative Effizienz oft übersehen. Während seiner Amtszeit arbeitete er aktiv an der Bereinigung der Verwaltung, der Disziplinierung des Beamtentums und trieb erste Justizreformen voran. [^3]
 
-Erwähnenswert ist seine Haltung zum „Taipeh-Maschinenbüro“. Obwohl ihm vorgeworfen wird, die Rüstungsindustrie verkleinert zu haben, beschaffte er 1892 tatsächlich Münzprägemaschinen, um über finanzielle Mittel die Finanzprobleme zu lösen. [^19] Doch das Maschinenbüro erlitt bei der Produktion wegen Managementmängeln drei schwere Explosionsunfälle mit schweren Personenschäden und Sachverlusten. [^3] Diese Unfälle wurden zu den entscheidenden Auslösern für seine spätere Entscheidung zur Sparpolitik und zur Vermeidung übermässiger industrieller Expansion.
+Bemerkenswert ist seine Haltung zur „Maschinenfabrik in Taipeh“ (_Taipeh Jiqiju_). Obwohl ihm vorgeworfen wurde, die militärische Industrie zu kürzen, installierte er 1892 zusätzliche Münzmaschinen, um durch finanzielle Mittel die Staatsschulden zu lösen. [^19] Allerdings kam es bei der Produktion aufgrund mangelhafter Verwaltung zu drei schweren Explosionen, die schwere Verluste an Menschenleben und Sachwerten forderten. [^3] Diese Unfälle waren ein entscheidender Auslöser für seine spätere Entscheidung zur Sparpolitik, um eine übermäßige industrielle Expansion zu vermeiden.
 
-### Eisenbahn bis Hsinchu: Der pragmatische Endpunkt
+### Die Eisenbahn nach Hsinchu: Ein pragmatisches Ende
 
-Was Taiwans erste Eisenbahn betrifft, bleibt das öffentliche Gedächtnis oft bei Liu Mingchuan haften. Tatsächlich war es aber Shao Youlian, der die Strecke Taipeh–Hsinchu wirklich fertigstellte und in Betrieb nahm.
+In der öffentlichen Erinnerung bleibt die erste Eisenbahn Taiwans meist mit Liu Ming-chuan verknüpft. Doch es war Shao Youlian, der den Betrieb des Abschnitts von Taipeh nach Hsinchu tatsächlich ermöglichte.
 
-Im Februar 1892 wurde die Eisenbahnstrecke Taipeh–Hsinchu offiziell vollendet, mit insgesamt 16 Fahrkartenbüros (Bahnhöfen) entlang der Gesamtstrecke. [^8] Nach einer Besichtigung befand Shao Youlian, dass die Eisenbahn zwar bequem sei, die südliche Weiterführung nach Changhua jedoch den tiefen Dajia-Fluss überqueren müsse, wobei technische Schwierigkeit und Kosten das damalige Taiwan nicht tragen könne. [^2] Er entschied daher entschlossen, die Eisenbahn „vorläufig ruhen zu lassen“ und zunächst die bestehende Strecke zu betreiben, um Erträge zu erzielen. [^9] Zeitgenössischen Aufzeichnungen zufolge wurden auf dieser Strecke täglich durchschnittlich über 50.000 Fahrkarten verkauft, was beweist, dass seine pragmatische Entscheidung tatsächlich Verkehrswirksamkeit entfaltete. [^10]
+Im Februar 1892 wurde der Eisenbahnabschnitt von Taipeh nach Hsinchu offiziell fertiggestellt; die Strecke verfügte über insgesamt 16 Bahnhöfe. [^8] Nach einer Inspektion kam Shao Youlian zu dem Schluss, dass die Bahn zwar praktisch war, die Fortsetzung des Baus nach Süden in Richtung Changhua jedoch die Überquerung des tiefen Dajia-Flusses erforderte – eine technische und finanzielle Herausforderung, der Taiwan damals nicht gewachsen war. [^2] Daher entschied er entschlossen, den Eisenbahnbau „vorläufig zu pausieren“, um mit dem bestehenden Abschnitt Gewinne zu erwirtschaften. [^9] Zeitgenössischen Berichten zufolge wurden auf diesem Abschnitt täglich durchschnittlich über 50.000 Fahrkarten verkauft, was beweist, dass seine pragmatische Entscheidung die Verkehrseffizienz tatsächlich steigerte. [^10]
 
 ### Der Sino-Japanische Krieg und die Demütigung in Hiroshima
 
-1894 brach der Sino-Japanische Krieg aus. Shao Youlian rekrutierte in kürzester Zeit über neunzig Bataillone und verteilte sie auf alle wichtigen Passagen Taiwans. [^11] Er engagierte sogar gegen hohe Bezahlung Liu Yongfu mit der Schwarzen-Flaggen-Armee zur Verstärkung der Verteidigung Taiwans. [^2]
+Mitte 1894 brach der Sino-Japanische Krieg (Erster Japanisch-Chinesischer Krieg) aus. Shao Youlian mobilisierte in kürzester Zeit über neunzig Bataillone an Soldaten und sicherte die strategischen Punkte der Insel ab. [^11] Er engagierte sogar mit hohen Summen Liu Yongfu (劉永福), um die Black Flag Army zur Verteidigung nach Taiwan zu führen. [^2]
 
-Doch Ende 1894 wurde er nach Hunan zurückberufen und sogleich vom Qing-Hof mit einer schweren Aufgabe betraut: Als Vollmachtbotschafter zusammen mit Zhang Yinhuan nach Japan zu Friedensverhandlungen zu reisen. Im Februar 1895 traf Shao Youlian in Hiroshima ein, wurde aber von Itō Hirobumi und Mutsu Munemitsu kalt abgewiesen. Die japanische Seite lehnte mit dem Vorwand, Zhang und Shao verfügten nicht über „vollständige Vollmachten“, substantielle Verhandlungen ab; in Wahrheit wartete man auf die Einnahme von Weihaiwei durch japanische Truppen, um mehr Verhandlungsmasse zu gewinnen. [^20] Diese „Abweisung der Gesandten in Hiroshima“ wurde zum letzten und schwersten Makel seiner politischen Laufbahn. [^21]
+Ende 1894 wurde er jedoch zurück nach Hunan versetzt und vom Kaiserhof mit einer wichtigen Aufgabe betraut: Gemeinsam mit Zhang Yinhuan (張蔭桓) als bevollmächtigter Gesandter nach Japan zu Friedensverhandlungen zu reisen. Im Februar 1895 erreichte Shao Youlian Hiroshima, wurde jedoch von Ito Hirobumi und Mutsu Munemitsu kalt abgewiesen. Die japanische Seite lehnte substantielle Verhandlungen mit der Begründung ab, dass Zhang und Shao „nicht über ausreichende Vollmachten“ verfügten; in Wahrheit wartete man darauf, dass die japanische Armee Weihaiwei einnahm, um eine stärkere Verhandlungsposition zu erlangen. [^20] Diese Demütigung der „Gesandtschaft in Hiroshima“ wurde zum letzten und schwersten Kapitel seiner politischen Karriere. [^21]
 
-> 📝 **Kuratorennotiz:** Shao Youlians aktive Verteidigungsvorbereitungen vor dem Krieg und die anschliessende Demütigung in Hiroshima beweisen, dass er keineswegs nur passiv war. Er war ein typischer spät-qing-diplomatischer Beamter: In Friedenszeiten strebte er Stabilität an, in Krisenzeiten Vollständigkeit, doch letztlich konnte er dem Strom der Zeit nicht widerstehen.
+> 📝 **Anmerkung der Kuratoren:** Shaos aktive Verteidigungsmaßnahmen vor dem Krieg und die darauffolgende Demütigung in Hiroshima zeigen, dass er nicht rein passiv agierte. Er war ein typischer Diplomat der Qing-Zeit: In Friedenszeiten suchte er Stabilität, in Krisenzeiten das Überleben des Ganzen – doch letztlich konnte er den Strömungen der Zeit nicht widerstehen.
 
-### Die Kehrtwende der historischen Bewertung: Konservativ oder pragmatisch?
+### Die Umkehr der historischen Bewertung: Konservativ oder pragmatisch?
 
-Lange Zeit spielte Shao Youlian in der Taiwan-Geschichtsschreibung die Rolle des Kontrastes zu Liu Mingchuan. Betrachtet man ihn aber aus finanzpolitischer und geopolitischer Perspektive, wirkt er eher wie jener „Beschneider“, der in der Dürrezeit, um die Wurzeln zu retten, notgedrungen Teile der Zweige abschneiden musste. Die von ihm festgelegte Provinzhauptstadt Taipeh und der Eisenbahnbetrieb bilden bis heute das Rückgrat des Funktionierens dieser Insel.
+Lange Zeit fungierte Shao Youlian in der Geschichte Taiwans lediglich als Gegenpol zu Liu Ming-chuan. Betrachtet man ihn jedoch aus der Perspektive der Finanzen und Geopolitik, gleicht er eher einem „Beschneider“, der in einer Dürreperiode Teile des Laubes entfernen musste, um das Überleben der Wurzeln zu sichern. Die von ihm etablierte Provinzhauptstadt Taipeh und der Eisenbahnbetrieb bilden bis heute das Rückgrat der Infrastruktur dieser Insel.
 
 ---
 
 ### Referenzen
 
-[^1]: Lian Heng, _Generelle Geschichte Taiwans – Finanzkapitel_, hrsg. von der Wirtschaftsabteilung der Bank von Taiwan [https://zh.wikisource.org/zh-hant/%E8%87%BA%E7%81%A3%E9%80%9A%E5%8F%B2/%E5%8D%B711].
+[^1]: [Wirtschaftsforschungsabteilung der Bank of Taiwan](https://zh.wikisource.org/zh-hant/%E8%87%BA%E7%81%A3%E9%80%9A%E5%8F%B2/%E5%8D%B711) — Lian Heng, _Allgemeine Geschichte Taiwans: Verzeichnis der Ausgaben_, herausgegeben von der.
 
-[^2]: Xie Jikang, „Untersuchung zu Shao Youlians Taiwan-Verteidigung (1891–1894) – am Beispiel der洋務建設“, _Nankai Journal_, [8. Jahrgang, 2. Heft, 2011] [https://libap.nhu.edu.tw:8081/Ejournal/AO01080206.pdf].
+[^2]: [Band 8, Nr. 2, 2011](https://libap.nhu.edu.tw:8081/Ejournal/AO01080206.pdf) — Xie Jikang, „Untersuchung zu Shaos Youlians Verteidigungsstrategie in Taiwan (1891–1894) – am Beispiel der Modernisierungsbemühungen“, _Nankai Journal_.
 
-[^3]: Xu Xueji, „Shao Youlian und die Selbststärkungs-Neuerungen“, in _Tagungsband zum Selbststärkungsbewegung der späten Qing-Zeit_, [Institut für Neuere Geschichte der Academia Sinica] [https://www.mh.sinica.edu.tw/Default.aspx].
+[^3]: [Institut für moderne Geschichte der Academia Sinica](https://www.mh.sinica.edu.tw/Default.aspx) — Xu Xueji, „Shao Youlian und die Selbststärkungsreformen“, in _Konferenzbeiträge zur Selbststärkungsbewegung der späten Qing-Zeit_.
 
-[^4]: Nationale Bibliothek, System „Taiwan Memory“, [Eintrag „Shao Youlian“] [https://tm.ncl.edu.tw/].
+[^4]: [Eintrag zu „Shao Youlian“](https://tm.ncl.edu.tw/) — Nationalbibliothek, System „Erinnerungen an Taiwan“.
 
-[^5]: Guo Tingyi, _Kurze Darstellung der Taiwan-Geschichte_, [Zhongzheng-Buchhandlung, 1984] [https://books.google.com.tw/books?id=0XQ-AAAAMAAJ].
+[^5]: [Zhengzhong Buchhandlung, 1984](https://books.google.com.tw/books?id=0XQ-AAAAMAAJ) — Guo Tingyi, _Überblick über die Ereignisse in der Geschichte Taiwans_.
 
-[^6]: Allwissen, „Taipeh-Fu“, [zitiert nach historischen Dokumenten] [https://m2.allhistory.com/detail/591ac28f55b5427dfa017735].
+[^6]: [zitiert aus historischen Dokumenten](https://m2.allhistory.com/detail/591ac28f55b5427dfa017735) — Quan Zhishi, „Präfektur Taipeh“.
 
-[^7]: Hanlin-Cloud-Akademie, „Mittelschul-Geschichte: Shao Youlian“, [Schlüsselwort-Lernen] [https://www.ehanlin.com.tw/app/keyword/%E5%9C%8B%E4%B8%AD/%E6%AD%B7%E5%8F%B2/%E9%82%B5%E5%8F%8B%E6%BF%82.html].
+[^7]: [Schlüsselwort-Lernen](https://www.ehanlin.com.tw/app/keyword/%E5%9C%8B%E4%B8%AD/%E6%AD%B7%E5%8F%B2/%E9%82%B5%E5%8F%8B%E6%BF%82.html) — Hanlin Cloud Academy, „Geschichte für die Mittelschule: Shao Youlian“.
 
-[^8]: Yang Pengfei, „Über die Bahnhöfe im Qing-Taiwan“, _Beobachtungs-Magazin_, [22. Ausgabe, Juni 2015] [http://www.observer-taipei.com/article.php?id=712].
+[^8]: [Nr. 22, Juni 2015](http://www.observer-taipei.com/article.php?id=712) — Yang Pengfei, „Über die Bahnhöfe der Qing-Dynastie in Taiwan“, _Guancha Magazine_.
 
-[^9]: Qing-Taiwan-Yangwu-Quellen, „Memorial des Taiwan-Perfektur Shao Youlian über die Eisenbahn bis Hsinchu vorläufig ruhen zu lassen“, [Guangxu 18. Jahr] [https://zh.wikisource.org/zh-hant/%E6%B8%85%E5%AD%A3%E8%87%BA%E7%81%A3%E6%B4%8B%E5%8B%99%E5%8F%B2%E6%96%99].
+[^9]: [18. Jahr des Guangxu-Kaisers](https://zh.wikisource.org/zh-hant/%E6%B8%85%E5%AD%A3%E8%87%BA%E7%81%A3%E6%B4%8B%E5%8B%99%E5%8F%B2%E6%96%99) — Quellen zur Modernisierung Taiwans in der späten Qing-Zeit, „Bericht des Gouverneurs von Taiwan Shao Youlian über die vorläufige Einstellung des Eisenbahnbaus bis Hsinchu“.
 
-[^10]: Watanabe Keishin, _Taiwan-Eisenbahn-Lesebuch_, übersetzt von Huang Defeng, [Nationales Historisches Archiv Taiwan] [https://www.th.gov.tw/].
+[^10]: [Taiwan Archives, Academia Historica](https://www.th.gov.tw/) — Watanabe Keijin, _Taiwan Eisenbahn-Reader_, übersetzt von Huang Defeng.
 
-[^11]: Wang Yifu, „Der letzte Taiwan-Perfektur“, _China Daily_, [2. Februar 2023] [https://column.chinadaily.com.cn/a/202302/02/WS63db6355a3102ada8b22d75e.html].
+[^11]: [2. Februar 2023](https://column.chinadaily.com.cn/a/202302/02/WS63db6355a3102ada8b22d75e.html) — Wang Yifu, „Der letzte Gouverneur Taiwans“, _China Daily_.
 
-[^12]: Wikipedia, [Eintrag „Shao Youlian“] [https://zh.wikipedia.org/zh-hant/%E9%82%B5%E5%8F%8B%E6%BF%82].
+[^12]: [Eintrag zu „Shao Youlian“](https://zh.wikipedia.org/zh-hant/%E9%82%B5%E5%8F%8B%E6%BF%82) — Wikipedia.
 
-[^13]: Wikipedia, [Eintrag „Shao Can“] [https://zh.wikipedia.org/zh-tw/%E9%82%B5%E7%81%BF].
+[^13]: [Eintrag zu „Shao Can“](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E7%81%BF) — Wikipedia.
 
-[^14]: Meixiges Glückliches Leben, [„Traumbruch an der Schrägbrücke – Fünf Generationen der Schrägbrücken-Shao-Familie“] [https://www.yuleshow.com/?p=448].
+[^14]: [„Träume am schrägen Fluss – Die Legende der fünf Generationen der Familie Shao aus Xieqiao“](https://www.yuleshow.com/?p=448) — Mei Xige de Xingfu Shenghuo.
 
-[^15]: Palastmuseum, [Personenvorstellung „Shao Xunmei“] [https://www.dpm.org.cn/lemmas/241167.html].
+[^15]: [Personenvorstellung „Shao Xunmei“](https://www.dpm.org.cn/lemmas/241167.html) — Palastmuseum.
 
-[^16]: Wikipedia, [Eintrag „Ili-Vertrag“] [https://zh.wikipedia.org/zh-hant/%E4%BC%8A%E7%8A%81%E6%A2%9D%E7%B4%84].
+[^16]: [Eintrag zum „Ili-Vertrag“](https://zh.wikipedia.org/zh-hant/%E4%BC%8A%E7%8A%81%E6%A2%9D%E7%B4%84) — Wikipedia.
 
-[^17]: Li Yangfan, „Zeng Jize: Erst jetzt glaube ich, dass der Kunlun noch andere Berge hat“, in _Weltwissen_, [2006] [https://www.sis.pku.edu.cn/teachers/docs/20190904102529178998.pdf].
+[^17]: [2006](https://www.sis.pku.edu.cn/teachers/docs/20190904102529178998.pdf) — Li Yangfan, „Zeng Jize: Glauben Sie, dass die Kunlun-Berge andere Berge haben“, in _Weltwissen_.
 
-[^18]: Kulturamt der Stadt Taipeh, [„Taipeh-Stadt und Shao Youlian“] [https://culture.gov.taipei/].
+[^18]: [„Die Stadt Taipeh und Shao Youlian“](https://culture.gov.taipei/) — Kulturamt der Stadt Taipeh.
 
-[^19]: Wikipedia, [Eintrag „Taipeh-Maschinenbüro“] [https://zh.wikipedia.org/zh-hant/%E5%8F%B0%E5%8C%97%E6%A9%9F%E5%99%A8%E5%B1%80].
+[^19]: [Eintrag zur „Maschinenfabrik in Taipeh“](https://zh.wikipedia.org/zh-hant/%E5%8F%B0%E5%8C%97%E6%A9%9F%E5%99%A8%E5%B1%80) — Wikipedia.
 
-[^20]: China-Merchants-Archiv, [„Hiroshima-Verhandlungen und unvollständige Vollmachten“] [http://1872.cmhk.com/ziliaoku/5110.html].
+[^20]: [„Die Verhandlungen in Hiroshima und die unzureichenden Vollmachten“](http://1872.cmhk.com/ziliaoku/5110.html) — Datenbank der Handelsbehörde.
 
-[^21]: Tencent News, [„Abweisung der Gesandten in Hiroshima – Der wahre Zusammenbruch des Himmelsreich-Traums unter den Kriegswolken des Sino-Japanischen Krieges“] [https://view.inews.qq.com/k/20260508A01P7U00].
+[^21]: Tencent News, „Die Ablehnung der Gesandtschaft in Hiroshima – Das wahre Zerbrechen des kaiserlichen Traums unter den Wolken des Sino-Japanischen Krieges“](https://view.inews.qq.com/k/20260508A01P7U00).
