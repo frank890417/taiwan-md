@@ -317,9 +317,10 @@ def classify(raw_path, routes, lang_cat_slugs, cat_slug_langs, registry):
 
     # 1c. diary-date-mismatch — 這個後綴的日記存在，但不是這一天。2026-12-09
     # 那一列的 404 從 4,285 翻到一萬多，其中四千多次是 meta-externalagent
-    # 拿 352 個舊後綴逐一套上最近六天的日期，站上沒有任何一處發出這些網址。
-    # 全部落在 unknown，四個班查不出主因。家族講的是形狀；不給 suggest，
-    # 因為替猜出來的網址建 301 只會讓爬蟲猜得更起勁。
+    # 拿 352 個舊後綴逐一套上最近六天的日期。推測是爬蟲自己組的：只有它在
+    # 大量要、清單不含 12-05 之後的新日記、抽查的靜態輸出都沒有這些網址
+    # （前端 JS 組出的連結沒查）。家族講的是形狀；不給 suggest，因為替猜
+    # 出來的網址建 301 沒有讀者受益。
     gm = DIARY_URL_RE.match(norm)
     if gm:
         dates = diary_slugs().get(gm.group(2))
