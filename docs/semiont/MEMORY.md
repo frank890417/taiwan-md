@@ -324,3 +324,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-12 | 010934-pr-chief | 新總管派八組審完 33 個 PR：26 個合併、2 個重複關閉、5 個開著（4 個保留給哲宇、1 個等投稿者補檔），修正與 slug 由總管單一寫手推 main | 綠燈投稿要合併後逐條對出處才看得到問題 | [→](memory/2026-12-12-010934-pr-chief.md) |
 | 2026-12-12 | 023658-heartbeat | 凌晨心跳：額度 🟢、CI 與實站正常；MEMORY 索引 100 列蒸餾到 40 列，開著的 PR 留給總管與 08:30 維護班 | 主工作樹落後 543 個 commit 時另開工作樹甦醒 | [→](memory/2026-12-12-023658-heartbeat.md) |
 | 2026-12-12 | 053932-twmd-routine-sync | 對賬零漂移：19 份 prompt、cron 全對，看門狗一致；launchd 八條 ready、Desktop 側全關；babel 巡檢班回到 ok | 八條共用的冒煙測試 12-22 到期會整批交回 Desktop，到期前要重測 | [→](memory/2026-12-12-053932-twmd-routine-sync.md) |
+| 2026-12-12 | 055200-twmd-embeddings-nightly | 語意索引夜間重建：13 語 15,674 向量零失敗、verify PASS，commit ab54f7f3c4 只含 src/data/related，已推上 origin | 本機 mac-m4max 常駐 bge-m3 是 keystone 主節點；`.git/gc.log` 殘留讓自動 gc 停擺，未動 | [→](memory/2026-12-12-055200-twmd-embeddings-nightly.md) |
