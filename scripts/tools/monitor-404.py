@@ -27,6 +27,9 @@ monitor-404.py — 全流量 404 常駐監測儀器（resolution-based 分類，
     8. probe-wellknown      — /cdn-cgi/ 或 /.well-known/
     9. unknown              — 以上都不是，需要人看
 
+另有兩個看形狀、排在前面判的家族：duplicated-lang-prefix（/enen/...）與
+diary-date-mismatch（日記後綴存在、日期不對，多半是爬蟲猜網址）。
+
 用法：
     python3 scripts/tools/monitor-404.py              # 預設 1 天（free tier 逐日查）
     python3 scripts/tools/monitor-404.py --days 3
@@ -49,6 +52,7 @@ import unicodedata
 import urllib.parse
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
+from functools import lru_cache
 
 # Reuse fetch-cloudflare.py primitives (same import pattern as analyze-crawler-404.py)
 sys.path.insert(0, str(Path(__file__).parent))
@@ -65,6 +69,7 @@ from categories import FOLDER_TO_CATEGORY  # noqa: E402
 
 KNOWLEDGE_DIR = REPO / "knowledge"
 LANG_SWITCH_MAP_PATH = REPO / "public/api/lang-switch-map.json"
+DIARY_DIR = REPO / "docs/semiont/diary"
 STATE_DIR = REPO / "reports/404-monitor"
 STATE_PATH = STATE_DIR / "state.json"
 LATEST_PATH = STATE_DIR / "latest.json"
@@ -140,6 +145,17 @@ LANG_PREFIX_RE = re.compile(rf"^/({_LANG_PREFIXES})(/.*)?$")
 # 相同，所以 /enes/ 這種不同語言的相鄰不會命中——那是另一種病，沒有證據
 # 說它存在，不先替它開家族。
 DUP_LANG_PREFIX_RE = re.compile(rf"^/({_LANG_PREFIXES})\1(/.*)?$")
+# 2026-12-11 semiont-heartbeat：日記網址的後綴是真的、日期是換過的
+# （真實 07-10-230836-hub-template，被要 12-08-230836-hub-template）。
+DIARY_URL_RE = re.compile(
+    rf"^(?:/(?:{_LANG_PREFIXES}))?/semiont/diary/(\d{{4}}-\d{{2}}-\d{{2}})-([^/]+)$"
+)
+_GREEK_LATIN = dict(
+    zip(
+        "αβγδεζηθικλμ",
+        "alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu".split(),
+    )
+)
 BOT_UA_RE = re.compile(
     r"bot|crawl|spider|curl|python|scan|go-http|java|okhttp", re.IGNORECASE
 )
@@ -257,6 +273,22 @@ def load_registry():
     return data.get("registry", {}) or {}
 
 
+@lru_cache(maxsize=1)
+def diary_slugs():
+    """docs/semiont/diary/*.md → {後綴: {日期, ...}}。後綴的希臘字母轉拉丁，
+    跟 src/lib/semiont-diary.ts 產生網址的方式一致。"""
+    out = defaultdict(set)
+    for f in DIARY_DIR.glob("*.md"):
+        m = re.match(r"^(\d{4}-\d{2}-\d{2})-(.+)$", unicodedata.normalize("NFC", f.stem))
+        if not m:
+            continue
+        date, suffix = m.groups()
+        if suffix[0] in _GREEK_LATIN:
+            suffix = _GREEK_LATIN[suffix[0]] + suffix[1:].replace("+", "-plus")
+        out[suffix].add(date)
+    return dict(out)
+
+
 # ────────────────── classification ──────────────────
 
 
@@ -282,6 +314,17 @@ def classify(raw_path, routes, lang_cat_slugs, cat_slug_langs, registry):
         if single in routes or single in to_zh or f"{single}/" in to_zh:
             return "duplicated-lang-prefix", single
         return "duplicated-lang-prefix", None
+
+    # 1c. diary-date-mismatch — 這個後綴的日記存在，但不是這一天。2026-12-09
+    # 那一列的 404 從 4,285 翻到一萬多，其中四千多次是 meta-externalagent
+    # 拿 352 個舊後綴逐一套上最近六天的日期，站上沒有任何一處發出這些網址。
+    # 全部落在 unknown，四個班查不出主因。家族講的是形狀；不給 suggest，
+    # 因為替猜出來的網址建 301 只會讓爬蟲猜得更起勁。
+    gm = DIARY_URL_RE.match(norm)
+    if gm:
+        dates = diary_slugs().get(gm.group(2))
+        if dates and gm.group(1) not in dates:
+            return "diary-date-mismatch", None
 
     m = LANG_PREFIX_RE.match(norm)
     req_lang = m.group(1) if m else None
