@@ -1,8 +1,8 @@
 {
   "version": "ssot-1.0",
-  "timestamp": "2026-12-10T22:06:04Z",
-  "total": 1214,
-  "flagged": 755,
+  "timestamp": "2026-12-11T22:06:44Z",
+  "total": 1237,
+  "flagged": 769,
   "files": [
     {
       "file": "music/台灣KTV文化.md",
@@ -98,6 +98,11 @@
       "file": "music/金曲獎.md",
       "score": 6,
       "reasons": "未人工審核; 破折號10個; 分號7個; 英式短句開場8處"
+    },
+    {
+      "file": "music/告五人.md",
+      "score": 4,
+      "reasons": "未人工審核; 分號7個; 英式短句開場6處"
     },
     {
       "file": "music/大象體操.md",
@@ -310,6 +315,11 @@
       "reasons": "未人工審核; 塑膠句2個; 稀薄段落×4"
     },
     {
+      "file": "economy/八方雲集.md",
+      "score": 9,
+      "reasons": "年份僅1個; 空洞詞10個; 未人工審核; 塑膠句2個; 英式短句開場9處"
+    },
+    {
       "file": "economy/台灣企業：長榮海運.md",
       "score": 7,
       "reasons": "未人工審核; 破折號11個; 後段清單堆砌50%; 無腳註"
@@ -330,6 +340,11 @@
       "reasons": "年份僅1個; 空洞詞7個; 未人工審核; 塑膠句4個; 英式短句開場3處; 稀薄段落×5"
     },
     {
+      "file": "economy/三花棉業.md",
+      "score": 7,
+      "reasons": "年份僅0個; 空洞詞6個; 未人工審核; 塑膠句1個; 英式短句開場3處"
+    },
+    {
       "file": "economy/台灣企業：統一企業.md",
       "score": 4,
       "reasons": "未人工審核; 分號10個; 英式短句開場4處"
@@ -343,6 +358,11 @@
       "file": "economy/農業科技與精緻農業.md",
       "score": 5,
       "reasons": "未人工審核; 分號9個; 稀薄段落×4"
+    },
+    {
+      "file": "economy/85度C.md",
+      "score": 4,
+      "reasons": "未人工審核; 塑膠句2個; 英式短句開場7處"
     },
     {
       "file": "economy/紡織業.md",
@@ -403,6 +423,11 @@
       "file": "technology/Threads在台灣.md",
       "score": 11,
       "reasons": "空洞詞15個; 未人工審核; 塑膠句13個; 分號12個; 稀薄段落×5"
+    },
+    {
+      "file": "technology/AI隱私與個資.md",
+      "score": 6,
+      "reasons": "空洞詞7個; 未人工審核; 塑膠句3個; 英式短句開場6處"
     },
     {
       "file": "technology/AI供應鏈海外設廠.md",
@@ -540,6 +565,11 @@
       "reasons": "未人工審核; 破折號6個; 分號12個"
     },
     {
+      "file": "technology/TAIDE.md",
+      "score": 4,
+      "reasons": "空洞詞5個; 未人工審核; 塑膠句1個; 英式短句開場5處"
+    },
+    {
       "file": "technology/PTT批踢踢.md",
       "score": 4,
       "reasons": "破折號13個; 稀薄段落×3"
@@ -628,6 +658,11 @@
       "file": "art/台灣現代詩.md",
       "score": 7,
       "reasons": "年份僅0個; 未人工審核; 塑膠句2個; 稀薄段落×3"
+    },
+    {
+      "file": "art/公共藝術.md",
+      "score": 7,
+      "reasons": "未人工審核; 塑膠句1個; 分號4個; 英式短句開場9處; 稀薄段落×2"
     },
     {
       "file": "art/戰後台灣現代主義建築群像.md",
@@ -2950,6 +2985,11 @@
       "reasons": "空洞詞7個; 塑膠句1個; 英式短句開場3處; 稀薄段落×1"
     },
     {
+      "file": "history/圓山動物園.md",
+      "score": 4,
+      "reasons": "年份4個; 空洞詞9個; 未人工審核"
+    },
+    {
       "file": "history/19世紀的樟腦戰爭.md",
       "score": 5,
       "reasons": "未人工審核; 破折號12個; 分號6個; 英式短句開場4處"
@@ -3170,6 +3210,11 @@
       "reasons": "空洞詞8個; 未人工審核; 塑膠句9個"
     },
     {
+      "file": "geography/淡水信義線.md",
+      "score": 7,
+      "reasons": "年份僅1個; 空洞詞8個; 未人工審核; 塑膠句1個; 英式短句開場5處"
+    },
+    {
       "file": "geography/公館.md",
       "score": 4,
       "reasons": "空洞詞7個; 未人工審核; 英式短句開場6處"
@@ -3228,6 +3273,11 @@
       "file": "geography/台灣國家風景區系統.md",
       "score": 5,
       "reasons": "未人工審核; 連續bullet9行; 塑膠句1個; 無腳註"
+    },
+    {
+      "file": "geography/中和新蘆線.md",
+      "score": 7,
+      "reasons": "年份僅0個; 空洞詞5個; 未人工審核; 分號4個; 英式短句開場5處"
     },
     {
       "file": "geography/離島與海洋文化.md",
@@ -3325,9 +3375,19 @@
       "reasons": "空洞詞6個; 未人工審核; 塑膠句7個"
     },
     {
+      "file": "geography/大里杙老街.md",
+      "score": 6,
+      "reasons": "年份3個; 空洞詞9個; 未人工審核; 稀薄段落×2"
+    },
+    {
       "file": "geography/台北101.md",
       "score": 7,
       "reasons": "空洞詞9個; 未人工審核; 連續bullet4行; 塑膠句1個; 稀薄段落×7"
+    },
+    {
+      "file": "geography/北捷環狀線.md",
+      "score": 6,
+      "reasons": "未人工審核; 塑膠句1個; 分號12個; 英式短句開場7處"
     },
     {
       "file": "geography/地形與地質.md",
@@ -3375,6 +3435,11 @@
       "reasons": "空洞詞10個; 未人工審核; 破折號10個; 套路結尾; 稀薄段落×3; 無腳註"
     },
     {
+      "file": "geography/松山新店線.md",
+      "score": 5,
+      "reasons": "年份僅0個; 未人工審核; 英式短句開場5處"
+    },
+    {
       "file": "culture/台灣宗教與寺廟文化.md",
       "score": 4,
       "reasons": "連續bullet4行; 破折號9個; 分號8個"
@@ -3413,6 +3478,11 @@
       "file": "culture/皮影戲.md",
       "score": 6,
       "reasons": "年份僅0個; 未人工審核; 稀薄段落×2"
+    },
+    {
+      "file": "culture/Yoyotv.md",
+      "score": 6,
+      "reasons": "年份僅0個; 未人工審核; 英式短句開場3處; 稀薄段落×1"
     },
     {
       "file": "culture/巴哈姆特.md",

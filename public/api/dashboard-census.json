@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "generator": "scripts/tools/article-census.py",
-  "head": "c4bf96ff4",
+  "head": "bde623136",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1212,
+  "n": 1235,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-13",
-      "end": "2026-12-11",
+      "start": "2026-11-14",
+      "end": "2026-12-12",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,24 +38,24 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 4, "C": 833, "D": 218 },
-  "curation_counts": { "none": 141, "incubating": 1068, "verified": 3 },
-  "curation_reason_counts": { "none": 382, "unverified": 574, "thin": 112 },
-  "cover_counts": { "local": 379, "none": 833 },
-  "c_subtypes": { "C3": 726, "C2": 101, "C1": 6 },
+  "tier_counts": { "A": 5, "B": 4, "C": 855, "D": 218 },
+  "curation_counts": { "none": 141, "incubating": 1091, "verified": 3 },
+  "curation_reason_counts": { "none": 394, "unverified": 585, "thin": 112 },
+  "cover_counts": { "local": 380, "none": 855 },
+  "c_subtypes": { "C3": 746, "C2": 101, "C1": 8 },
   "distribution": {
     "all": {
-      "n": 1203,
+      "n": 1226,
       "cjk": {
-        "p5": 1258,
-        "p10": 1496,
-        "p25": 2030,
-        "p33": 2411,
-        "p50": 3134,
+        "p5": 1261,
+        "p10": 1500,
+        "p25": 2041,
+        "p33": 2426,
+        "p50": 3148,
         "p75": 4626,
-        "p90": 6043,
-        "n": 1203,
-        "mean": 3551.8
+        "p90": 6018,
+        "n": 1226,
+        "mean": 3562.5
       },
       "fn_defs": {
         "p5": 0,
@@ -63,24 +63,24 @@
         "p25": 7,
         "p33": 9,
         "p50": 12,
-        "p75": 21,
-        "p90": 37,
-        "n": 1203,
+        "p75": 20,
+        "p90": 36,
+        "n": 1226,
         "mean": 16.1
       }
     },
     "walked_rewrite": {
-      "n": 409,
+      "n": 410,
       "cjk": {
         "p5": 1672,
         "p10": 2020,
         "p25": 3110,
         "p33": 3692,
-        "p50": 4663,
+        "p50": 4649,
         "p75": 6082,
         "p90": 7386,
-        "n": 409,
-        "mean": 4791.7
+        "n": 410,
+        "mean": 4789.4
       },
       "fn_defs": {
         "p5": 5,
@@ -90,83 +90,83 @@
         "p50": 22,
         "p75": 36,
         "p90": 54,
-        "n": 409,
+        "n": 410,
         "mean": 26.6
       }
     },
     "no_evidence": {
-      "n": 625,
+      "n": 647,
       "cjk": {
-        "p5": 1214,
-        "p10": 1364,
-        "p25": 1806,
-        "p33": 2009,
-        "p50": 2672,
-        "p75": 3810,
-        "p90": 4736,
-        "n": 625,
-        "mean": 2927.3
-      },
-      "fn_defs": {
-        "p5": 0,
-        "p10": 1,
-        "p25": 6,
-        "p33": 8,
-        "p50": 10,
-        "p75": 14,
-        "p90": 21,
-        "n": 625,
-        "mean": 11.4
-      }
-    },
-    "incubating": {
-      "n": 1068,
-      "cjk": {
-        "p5": 1245,
-        "p10": 1459,
-        "p25": 1963,
-        "p33": 2323,
-        "p50": 3131,
-        "p75": 4626,
-        "p90": 6043,
-        "n": 1068,
-        "mean": 3542.2
+        "p5": 1216,
+        "p10": 1381,
+        "p25": 1825,
+        "p33": 2035,
+        "p50": 2745,
+        "p75": 3842,
+        "p90": 4790,
+        "n": 647,
+        "mean": 2968.3
       },
       "fn_defs": {
         "p5": 0,
         "p10": 1,
         "p25": 7,
+        "p33": 8,
+        "p50": 10,
+        "p75": 14,
+        "p90": 21,
+        "n": 647,
+        "mean": 11.6
+      }
+    },
+    "incubating": {
+      "n": 1091,
+      "cjk": {
+        "p5": 1247,
+        "p10": 1462,
+        "p25": 1972,
+        "p33": 2367,
+        "p50": 3164,
+        "p75": 4632,
+        "p90": 6026,
+        "n": 1091,
+        "mean": 3554.4
+      },
+      "fn_defs": {
+        "p5": 0,
+        "p10": 1,
+        "p25": 8,
         "p33": 9,
         "p50": 12,
-        "p75": 21,
+        "p75": 20,
         "p90": 36,
-        "n": 1068,
+        "n": 1091,
         "mean": 16.3
       }
     },
     "recent_45d": {
-      "n": 59,
+      "n": 82,
       "cjk": {
-        "p5": 999,
-        "p10": 1091,
-        "p25": 1280,
-        "p33": 1459,
-        "p50": 2145,
-        "p75": 3301,
-        "p90": 4830,
-        "n": 59,
-        "mean": 2523.9
+        "p5": 1059,
+        "p10": 1141,
+        "p25": 1556,
+        "p33": 2000,
+        "p50": 2559,
+        "p75": 3955,
+        "p90": 5109,
+        "n": 82,
+        "mean": 2971.4
       },
       "fn_defs": {
         "p5": 1,
         "p10": 1,
-        "p25": 2,
-        "p33": 3,
-        "p50": 7,
+        "p25": 3,
+        "p33": 5,
+        "p50": 11,
         "p75": 17,
-        "p90": 37,
-        "n": 59,
-        "mean": 14.0
+        "p90": 32,
+        "n": 82,
+        "mean": 14.8
       }
     }
   },
@@ -2591,9 +2591,9 @@
         "category": "Technology",
         "curation": null,
         "curationReason": null,
-        "reason": "3 軸弱：字數 1049、腳註 5、零媒體",
+        "reason": "3 軸弱：字數 1112、腳註 5、零媒體",
         "cover": "none",
-        "cjk": 1049,
+        "cjk": 1112,
         "fn": 5
       },
       {
@@ -2679,9 +2679,11 @@
     "knowledge/People/張峻.md",
     "knowledge/Geography/彰化縣.md",
     "knowledge/History/1935新竹臺中地震.md",
+    "knowledge/People/何欣純.md",
     "knowledge/People/李宗盛.md",
     "knowledge/Politics/歡樂無法黨.md",
     "knowledge/Society/電網韌性.md",
+    "knowledge/Technology/超級電腦.md",
     "knowledge/People/Ceylan.md",
     "knowledge/Art/歌仔戲.md",
     "knowledge/Art/總統府.md",
@@ -2783,10 +2785,9 @@
     "knowledge/Technology/台灣顯示器產業.md",
     "knowledge/Technology/地震預警系統.md",
     "knowledge/Technology/報禁解除.md",
-    "knowledge/Politics/議員制度.md",
     "knowledge/People/魏哲家.md",
     "knowledge/People/陳樹菊.md",
-    "knowledge/People/凹與山.md",
+    "knowledge/Politics/議員制度.md",
     "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/People/徐巧芯.md",
     "knowledge/People/唐新民.md",
@@ -2800,6 +2801,7 @@
     "knowledge/About/緣起故事.md",
     "knowledge/Art/EEWH綠建築標章.md",
     "knowledge/Art/FAB DAO與百岳計畫.md",
+    "knowledge/Art/公共藝術.md",
     "knowledge/Art/原住民文學.md",
     "knowledge/Art/台灣傳統藝術.md",
     "knowledge/Art/台灣劇場與表演藝術.md",
@@ -2835,6 +2837,7 @@
     "knowledge/Art/首映創意.md",
     "knowledge/Art/鶯歌陶瓷博物館.md",
     "knowledge/Culture/Dcard.md",
+    "knowledge/Culture/Yoyotv.md",
     "knowledge/Culture/openchan.md",
     "knowledge/Culture/中元節.md",
     "knowledge/Culture/中秋.md",
@@ -2914,14 +2917,18 @@
     "knowledge/Culture/香蕉白話.md",
     "knowledge/Culture/鹽水蜂炮.md",
     "knowledge/Culture/黑白大廚在台灣.md",
+    "knowledge/Economy/85度C.md",
     "knowledge/Economy/NET.md",
     "knowledge/Economy/Pinkoi.md",
     "knowledge/Economy/Shopee.md",
     "knowledge/Economy/三商.md",
+    "knowledge/Economy/三商炸雞.md",
+    "knowledge/Economy/三花棉業.md",
     "knowledge/Economy/中華菱利.md",
     "knowledge/Economy/健保支出結構.md",
     "knowledge/Economy/健保財務.md",
     "knowledge/Economy/全聯福利中心.md",
+    "knowledge/Economy/八方雲集.md",
     "knowledge/Economy/勇鷹高教機.md",
     "knowledge/Economy/博客來.md",
     "knowledge/Economy/台灣中小企業與隱形冠軍.md",
@@ -2970,6 +2977,7 @@
     "knowledge/Economy/台灣離岸風電.md",
     "knowledge/Economy/台灣電價機制與台電.md",
     "knowledge/Economy/台糖.md",
+    "knowledge/Economy/四海遊龍.md",
     "knowledge/Economy/國債鐘.md",
     "knowledge/Economy/夜市經濟學.md",
     "knowledge/Economy/天然氣.md",
@@ -3030,7 +3038,9 @@
     "knowledge/Food/麻芛湯.md",
     "knowledge/Food/黑松.md",
     "knowledge/Food/鼎泰豐.md",
+    "knowledge/Geography/中和新蘆線.md",
     "knowledge/Geography/北大特區.md",
+    "knowledge/Geography/北捷環狀線.md",
     "knowledge/Geography/台北101.md",
     "knowledge/Geography/台灣國家風景區系統.md",
     "knowledge/Geography/台灣地圖怎麼讀.md",
@@ -3046,16 +3056,21 @@
     "knowledge/Geography/台灣都市發展與城鄉差距.md",
     "knowledge/Geography/地形與地質.md",
     "knowledge/Geography/城市特色與區域文化.md",
+    "knowledge/Geography/大里杙老街.md",
     "knowledge/Geography/安坑輕軌.md",
     "knowledge/Geography/擎天崗.md",
     "knowledge/Geography/日月潭.md",
+    "knowledge/Geography/松山新店線.md",
     "knowledge/Geography/林口新市鎮.md",
     "knowledge/Geography/氣候.md",
     "knowledge/Geography/水往上流.md",
+    "knowledge/Geography/淡水信義線.md",
     "knowledge/Geography/清水斷崖.md",
     "knowledge/Geography/湖口老街.md",
+    "knowledge/Geography/烏日.md",
     "knowledge/Geography/玉山.md",
     "knowledge/Geography/竹山鎮.md",
+    "knowledge/Geography/豐原.md",
     "knowledge/Geography/野柳.md",
     "knowledge/Geography/離島與海洋文化.md",
     "knowledge/History/87水災.md",
@@ -3074,6 +3089,7 @@
     "knowledge/History/台灣與北朝鮮關係.md",
     "knowledge/History/台灣鹽業.md",
     "knowledge/History/嘉南大圳.md",
+    "knowledge/History/圓山動物園.md",
     "knowledge/History/圓山大飯店.md",
     "knowledge/History/平埔族.md",
     "knowledge/History/森山松之助與日治州廳建築.md",
@@ -3146,6 +3162,7 @@
     "knowledge/Music/台灣音樂產業與串流時代.md",
     "knowledge/Music/台灣音樂祭文化.md",
     "knowledge/Music/合唱團.md",
+    "knowledge/Music/告五人.md",
     "knowledge/Music/張懸與安溥.md",
     "knowledge/Music/拍謝少年.md",
     "knowledge/Music/濁水溪公社.md",
@@ -3193,6 +3210,7 @@
     "knowledge/People/侯孝賢.md",
     "knowledge/People/傅兆玄.md",
     "knowledge/People/傅崐萁.md",
+    "knowledge/People/凹與山.md",
     "knowledge/People/劉安婷.md",
     "knowledge/People/劉德音.md",
     "knowledge/People/卓榮泰.md",
@@ -3470,9 +3488,12 @@
     "knowledge/Society/馬英九迷因.md",
     "knowledge/Technology/AI人工智慧產業.md",
     "knowledge/Technology/AI發展.md",
+    "knowledge/Technology/AI隱私與個資.md",
     "knowledge/Technology/Facebook.md",
     "knowledge/Technology/IG.md",
     "knowledge/Technology/PTT批踢踢.md",
+    "knowledge/Technology/TAIDE.md",
+    "knowledge/Technology/TAIHU.md",
     "knowledge/Technology/Threads在台灣.md",
     "knowledge/Technology/不入地窖焉能睡覺.md",
     "knowledge/Technology/傳奇網路與台灣線上遊戲出海.md",
@@ -3502,6 +3523,7 @@
     "knowledge/Technology/東亞文字輸入法.md",
     "knowledge/Technology/活俠傳.md",
     "knowledge/Technology/海底電纜.md",
+    "knowledge/Technology/海溝遊戲.md",
     "knowledge/Technology/淡江大橋.md",
     "knowledge/Technology/維基百科.md",
     "knowledge/Technology/蕃薯藤.md",
@@ -3612,6 +3634,16 @@
       "f": 0
     },
     "knowledge/Art/FAB DAO與百岳計畫.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Art/公共藝術.md": {
       "c": "none",
       "cr": false,
       "i": 0,
@@ -4139,6 +4171,16 @@
       "ir": 0,
       "m": 5,
       "d": 3,
+      "f": 0
+    },
+    "knowledge/Culture/Yoyotv.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
       "f": 0
     },
     "knowledge/Culture/openchan.md": {
@@ -5321,6 +5363,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Economy/85度C.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Economy/AAMA台北搖籃計畫.md": {
       "c": "local",
       "cr": true,
@@ -5391,6 +5443,26 @@
       "d": 4,
       "f": 0
     },
+    "knowledge/Economy/三商炸雞.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Economy/三花棉業.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Economy/中壢.md": {
       "c": "local",
       "cr": true,
@@ -5432,6 +5504,16 @@
       "f": 0
     },
     "knowledge/Economy/全聯福利中心.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Economy/八方雲集.md": {
       "c": "none",
       "cr": false,
       "i": 0,
@@ -6012,6 +6094,16 @@
       "f": 0
     },
     "knowledge/Economy/台糖.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Economy/四海遊龍.md": {
       "c": "none",
       "cr": false,
       "i": 0,
@@ -7161,6 +7253,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Geography/中和新蘆線.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Geography/中山北路條通.md": {
       "c": "local",
       "cr": true,
@@ -7219,6 +7321,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Geography/北捷環狀線.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
       "f": 0
     },
     "knowledge/Geography/南投縣.md": {
@@ -7511,6 +7623,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Geography/大里杙老街.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Geography/大龍峒.md": {
       "c": "local",
       "cr": true,
@@ -7631,6 +7753,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Geography/松山新店線.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Geography/板南線.md": {
       "c": "local",
       "cr": true,
@@ -7721,6 +7853,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Geography/淡水信義線.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Geography/清水斷崖.md": {
       "c": "none",
       "cr": false,
@@ -7767,6 +7909,16 @@
       "i": 1,
       "il": 0,
       "ir": 1,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Geography/烏日.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
       "m": 0,
       "d": 0,
       "f": 0
@@ -7906,6 +8058,16 @@
       "cr": true,
       "i": 4,
       "il": 4,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Geography/豐原.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -8474,6 +8636,16 @@
     "knowledge/History/國民政府遷台與戰後重建.md": {
       "c": "local",
       "cr": true,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/History/圓山動物園.md": {
+      "c": "none",
+      "cr": false,
       "i": 0,
       "il": 0,
       "ir": 0,
@@ -9761,6 +9933,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Music/告五人.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Music/周蕙.md": {
       "c": "local",
       "cr": true,
@@ -10466,6 +10648,16 @@
       "cr": false,
       "i": 0,
       "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/People/何欣純.md": {
+      "c": "none",
+      "cr": false,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -13601,6 +13793,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Society/2014台北捷運隨機殺人事件.md": {
+      "c": "local",
+      "cr": false,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Society/2026年分科爭議.md": {
       "c": "none",
       "cr": false,
@@ -14981,6 +15183,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Technology/AI隱私與個資.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Technology/Computex.md": {
       "c": "local",
       "cr": true,
@@ -15022,6 +15234,26 @@
       "f": 1
     },
     "knowledge/Technology/PTT批踢踢.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Technology/TAIDE.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Technology/TAIHU.md": {
       "c": "none",
       "cr": false,
       "i": 0,
@@ -15511,6 +15743,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Technology/海溝遊戲.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Technology/淡江大橋.md": {
       "c": "none",
       "cr": false,
@@ -15556,6 +15798,16 @@
       "cr": false,
       "i": 0,
       "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Technology/超級電腦.md": {
+      "c": "none",
+      "cr": false,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 0,
       "d": 0,

@@ -1,37 +1,21 @@
 {
-  "lastUpdated": "2026-12-10T22:07:34.378Z",
+  "lastUpdated": "2026-12-11T22:08:13.106Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
-  "count": 5,
+  "count": 3,
   "alerts": [
     {
       "id": "immune-status",
       "severity": "yellow",
-      "message": "免疫 v3=59：漂移 — 多維度退化中，最大缺口 review_coverage=17.1（少 20.73 分）",
+      "message": "免疫 v3=59：漂移 — 多維度退化中，最大缺口 review_coverage=16.8（少 20.8 分）",
       "source": "dashboard-immune.json",
       "owner": "twmd-self-evolve-weekly",
       "firstSeen": "2026-07-05"
     },
     {
-      "id": "memory-index-rows",
-      "severity": "yellow",
-      "message": "MEMORY.md 索引 inline 96 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
-      "source": "MEMORY.md",
-      "owner": "twmd-distill-weekly",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "routine-silent-twmd-babel-nightly",
-      "severity": "yellow",
-      "message": "routine twmd-babel-nightly 沉默死亡：2026-12-10T16:30 fire 後 5.6h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-12 00:30（台北），還有 18 小時",
-      "source": "routine-live-state.json × git log",
-      "owner": "twmd-babel-nightly",
-      "firstSeen": "2026-12-10"
-    },
-    {
       "id": "data-hub-stale",
       "severity": "yellow",
-      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 710 天）、rd-gdp（年資料，期間到 2024-12-31，已 710 天）、ghg-emissions（年資料，期間到 2024-12-31，已 710 天）、museums（年資料，期間到 2024-12-31，已 710 天）、isbn-titles（年資料，期間到 2024-12-31，已 710 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 711 天）、rd-gdp（年資料，期間到 2024-12-31，已 711 天）、ghg-emissions（年資料，期間到 2024-12-31，已 711 天）、museums（年資料，期間到 2024-12-31，已 711 天）、isbn-titles（年資料，期間到 2024-12-31，已 711 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json",
       "owner": "twmd-data-refresh",
       "firstSeen": "2026-10-23"
@@ -39,7 +23,7 @@
     {
       "id": "changelog-truncated",
       "severity": "yellow",
-      "message": "/changelog 只渲染最近 9,999 筆，main 上有 19,683 筆，9,684 筆最舊的更新讀者看不到，而頁面把上限當總數印出來（issue #2174）— 一頁已經 17MB × 13 語，要分頁還是改成讀 JSON feed 是設計決定，見 OBSERVER-QUEUE",
+      "message": "/changelog 只渲染最近 9,999 筆，main 上有 19,868 筆，9,869 筆最舊的更新讀者看不到，而頁面把上限當總數印出來（issue #2174）— 一頁已經 17MB × 13 語，要分頁還是改成讀 JSON feed 是設計決定，見 OBSERVER-QUEUE",
       "source": "git rev-list --count HEAD × changelog 兩處上限",
       "owner": "twmd-maintainer",
       "firstSeen": "2026-12-06"

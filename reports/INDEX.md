@@ -1,7 +1,7 @@
 ---
 title: 'reports/ INDEX — auto-generated'
 description: '頂層 *.md 按 9 type bucket × 月份 雙軸索引 + 子目錄 status summary'
-last_generated: 2026-12-11 06:06
+last_generated: 2026-12-12 06:07
 generator: scripts/tools/generate-reports-index.py
 ssot: reports/reports-archival-audit-2026-05-27.md §4 Layer 3
 type: auto-index
@@ -12,13 +12,13 @@ type: auto-index
 > **本 file 由 `scripts/tools/generate-reports-index.py` 完全 overwrite**。
 > 不要人工編輯（會被下一次 cron 覆蓋）。
 >
-> Last generated: **2026-12-11 06:06** · 頂層 \*.md 共 **352** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
+> Last generated: **2026-12-12 06:07** · 頂層 \*.md 共 **353** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
 
 ## 📦 子目錄 status
 
 | Subdir                           | Files | Size     | 用途                                                 |
 | -------------------------------- | ----: | -------- | ---------------------------------------------------- |
-| `research/`                      |   861 | 46.2 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
+| `research/`                      |   862 | 46.2 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
 | `staging/`                       |   283 | 4.6 MB   | —                                                    |
 | `assets/`                        |   187 | 16.0 MB  | —                                                    |
 | `evaluation/`                    |   173 | 4.9 MB   | —                                                    |
@@ -29,15 +29,16 @@ type: auto-index
 | `routine-prompt-drift/`          |    40 | 129.7 KB | —                                                    |
 | `rewrite-guide/`                 |    32 | 408.8 KB | —                                                    |
 | `archive/`                       |    28 | 372.2 KB | 歸檔位置 (per audit Layer 4)                         |
-| `factcheck/`                     |    22 | 687.9 KB | —                                                    |
+| `factcheck/`                     |    24 | 706.1 KB | —                                                    |
 | `project-deep-audit-2026-09-07/` |    22 | 528.3 KB | —                                                    |
-| `babel/`                         |    20 | 9.2 MB   | —                                                    |
+| `babel/`                         |    20 | 9.3 MB   | —                                                    |
 | `announcements/`                 |    17 | 29.6 MB  | —                                                    |
 | `maintainer/`                    |    16 | 308.9 KB | —                                                    |
 | `probe/`                         |    14 | 278.2 KB | BECOME §Step 7 探測器報告                            |
 | `news-lens/`                     |    13 | 256.7 KB | —                                                    |
 | `cover-image-health/`            |    10 | 895.1 KB | —                                                    |
 | `article-census/`                |     9 | 3.3 MB   | —                                                    |
+| `pr-review-2026-12-12/`          |     9 | 154.6 KB | —                                                    |
 | `ab-tests/`                      |     8 | 182.9 KB | Editorial v6 A/B test                                |
 | `babel-tier4/`                   |     8 | 5.5 KB   | —                                                    |
 | `babel-quarantine/`              |     7 | 268.0 KB | —                                                    |
@@ -50,12 +51,12 @@ type: auto-index
 | `og-tile-share-2026-12-06/`      |     4 | 431.1 KB | —                                                    |
 | `terminology-trends/`            |     4 | 45.0 KB  | —                                                    |
 | `x-mentions/`                    |     3 | 21.3 KB  | —                                                    |
-| `404-monitor/`                   |     2 | 197.5 KB | —                                                    |
+| `404-monitor/`                   |     2 | 216.8 KB | —                                                    |
 | `article-staging/`               |     2 | 104.9 KB | —                                                    |
 | `audit/`                         |     2 | 50.6 KB  | —                                                    |
-| `fork-census/`                   |     2 | 40.1 KB  | —                                                    |
+| `fork-census/`                   |     2 | 39.8 KB  | —                                                    |
 | `harvest/`                       |     2 | 14.3 KB  | Harvest engine 紀錄                                  |
-| `newsroom/`                      |     2 | 143.0 KB | —                                                    |
+| `newsroom/`                      |     2 | 143.4 KB | —                                                    |
 | `orphan-rescue/`                 |     1 | 52.5 KB  | —                                                    |
 | `visual/`                        |     1 | 5.7 KB   | Visual smoke test 基線 (partial gitignored)          |
 
@@ -275,8 +276,9 @@ type: auto-index
 - `2026-04-12` [NMTH-overseas-semiont-analysis-2026-04-12](NMTH-overseas-semiont-analysis-2026-04-12.md)
 - `2026-04-11` [TFT-semiont-analysis-2026-04-11](TFT-semiont-analysis-2026-04-11.md)
 
-### ops (167)
+### ops (168)
 
+- `2026-12-12` [pr-review-dispatch-2026-12-12](pr-review-dispatch-2026-12-12.md) — 2026-12-12 凌晨 PR 審核派工
 - `2026-12-10` [share-copy-ux-2026-12-10](share-copy-ux-2026-12-10.md)
 - `2026-12-09` [terminology-saytw-gap-2026-12-09](terminology-saytw-gap-2026-12-09.md) — 細說台灣（saytw.rian.cc）分析與詞庫缺口增補
 - `2026-12-08` [design-timeline-redesign-2026-12-08](design-timeline-redesign-2026-12-08.md)
@@ -453,9 +455,10 @@ type: auto-index
   - `????` [README](README.md)
   - `????` [punct-cleanup-dispatch-prompts](punct-cleanup-dispatch-prompts.md)
 
-### 2026-12 (17 files)
+### 2026-12 (18 files)
 
-- Type breakdown: ops: 15 / audit-routine: 1 / evolution: 1
+- Type breakdown: ops: 16 / audit-routine: 1 / evolution: 1
+  - `2026-12-12` [pr-review-dispatch-2026-12-12](pr-review-dispatch-2026-12-12.md)
   - `2026-12-10` [share-copy-ux-2026-12-10](share-copy-ux-2026-12-10.md)
   - `2026-12-09` [terminology-saytw-gap-2026-12-09](terminology-saytw-gap-2026-12-09.md)
   - `2026-12-08` [design-timeline-redesign-2026-12-08](design-timeline-redesign-2026-12-08.md)
