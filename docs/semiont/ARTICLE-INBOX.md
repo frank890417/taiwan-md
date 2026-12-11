@@ -177,6 +177,36 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
+### 何欣純 EVOLVE — 12-25 就職當天改時態，拿掉選舉年說明
+
+- **Type**: `EVOLVE`
+- **Category**: People
+- **Path**: `knowledge/People/何欣純.md`
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-12-12 by pr-chief（Source PR #2215）
+- **Angle-expires**: 2026-12-25（就職日；OBSERVER-QUEUE #104 的選舉年寫法到就職日為止）
+- **Notes**:
+  - 改正文「她將在 12 月 25 日就任」、延伸閱讀「即將接手的城市」、30 秒概覽「12 月 25 日就任」，並拿掉「選舉年說明」段；`featured` 是否恢復照 #104
+  - 查核檔 `reports/factcheck/2026-12/pr2215-何欣純.md` §四寫的是冷讀前的版本（「改寫成直述」實際是刪掉），動這篇時順手更正
+  - 丈夫涉伸港鄉納骨塔案（TVBS 同篇、中文維基有刑度）投稿者原本沒寫，要不要寫屬選舉年人物頁的取捨，EVOLVE 時判斷
+  - 立委出缺的補選可另寫，見〈2027 立委補選 NEW〉
+- **Reference**: [PR #2215](https://github.com/frank890417/taiwan-md/pull/2215) / [reports/pr-review-2026-12-12/political.md](../../reports/pr-review-2026-12-12/political.md)
+
+### 2014 台北捷運隨機殺人事件 EVOLVE — 補 2025-12-19 北車、中山站事件與深度
+
+- **Type**: `EVOLVE`
+- **Category**: Society
+- **Path**: `knowledge/Society/2014台北捷運隨機殺人事件.md`
+- **Priority**: `P2`
+- **Status**: `pending`
+- **Requested**: 2026-12-12 by pr-chief（Source PR #2181）
+- **Notes**:
+  - 敏感度：真實重大刑案，被害人不具名、加害人只在判決段出現的寫法要保留（紀實而不煽情）
+  - 文末談安全改善，沒提 2025-12-19 北車、中山站另一起隨機攻擊（中央社 202512190328 已確認）
+  - 全文約 2,790 字，低於深度門檻
+- **Reference**: [PR #2181](https://github.com/frank890417/taiwan-md/pull/2181) / `reports/factcheck/2026-12/pr2181-2014台北捷運隨機殺人事件.md`
+
 ### 臺鵠 EVOLVE — 後半六節重講一次前文
 
 - **Type**: `EVOLVE`
