@@ -7,6 +7,8 @@ session: '2026-12-12-010934-pr-chief'
 
 # 2026-12-12 凌晨 PR 審核派工
 
+> **03:45 已全部結束**，例行班恢復正常處理。總表在 [`reports/pr-review-2026-12-12/`](pr-review-2026-12-12/README.md)。還開著的五個：#2078、#2201、#2236、#2244 掛 `reserved-for-observer` 等哲宇（OBSERVER-QUEUE #132／#112／#147／#150）；#2242 上傳不完整，等投稿者補完整版，補上後照一般流程審。
+
 哲宇 12-12 01:00 要 Taiwan.md 總管「派 session 審核所有 PR」。總管 session（`2026-12-12-010934-pr-chief`）01:30 起把開著的 PR 分成七組，每組一個審核 session。
 
 **給 08:30 維護班與心跳班**：下表列出的 PR 正由這七個 session 審核，請不要重做。每個 PR 的結論以 PR 留言串與 `gh pr view N --json state` 為準，總管收件後會寫進當天的 memory。12-11 傍晚預查報告（`reports/research/2026-12/pr2215-2231-pretriage-2026-12-11.md`）交接給 12-12 08:30 的那一條，由本次派工接手。
