@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T06:26:56+08:00",
-    "zhCommitHead": "c719df834e",
+    "lastUpdated": "2026-12-12T06:41:58+08:00",
+    "zhCommitHead": "f7608a03a7",
     "totalZh": 1237,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1237,
-        "fresh": 1203,
+        "fresh": 1204,
         "stale": 4,
         "metadata_stale": 8,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "ko": {
@@ -44336,7 +44336,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Art/taiwan-public-art.md",
+          "translatedFrom": "Art/公共藝術.md",
+          "sourceCommitSha": "d9ccab00a3",
+          "sourceContentHash": "sha256:ca7d305b697e0208",
+          "sourceBodyHash": "sha256:cf34e01498525cb4",
+          "translatedAt": "2026-12-11T22:27:13.146869+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 55,
+          "bytes": 84647,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -137179,8 +137192,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-12T02:14:35+08:00",
-          "translationLastCommit": "68d31c34",
-          "translationLastModified": "2026-12-11T23:01:19+08:00",
+          "translationLastCommit": "f7608a03",
+          "translationLastModified": "2026-12-12T06:26:58+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 13366,
@@ -137269,8 +137282,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-12T02:14:41+08:00",
-          "translationLastCommit": "10554e90",
-          "translationLastModified": "2026-12-11T23:01:05+08:00",
+          "translationLastCommit": "1e774868",
+          "translationLastModified": "2026-12-12T06:26:53+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 14341,
