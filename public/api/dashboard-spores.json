@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T22:06:25.113808Z",
+  "lastUpdated": "2026-12-11T22:43:44.260014Z",
   "schemaVersion": "1.1",
   "totals": {
     "count": 172,
@@ -82,10 +82,10 @@
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "url": "https://www.threads.com/@taiwandotmd/post/DghxS9mIw2F",
       "highlight": "識別手冊整本改版公告：新標誌是一片花磚，演算法《萬花磚》「燒」出第一面牆《島嶼釉記》160 片；引吳哲宇 12-04 口述（阿嬤家的花磚、不同立場拼成牆、第一個概念型的版本）；配圖八張 2160×2880，最後一行 /brand UTM s179。草稿與圖在 reports/announcements/brand-v3-2026-12-04/",
-      "views_7d": 6300,
-      "views_latest": 6300,
-      "engagements_7d": 583,
-      "rate_7d": 9.25,
+      "views_7d": 6328,
+      "views_latest": 6328,
+      "engagements_7d": 584,
+      "rate_7d": 9.23,
       "backfilled": true
     },
     {
@@ -290,7 +290,7 @@
     {
       "week": "2026-W49",
       "published": 6,
-      "avgViews": 10312
+      "avgViews": 10321
     }
   ],
   "harvestStatus": [
@@ -1981,8 +1981,8 @@
       "publishDate": "2026-12-04",
       "daysSincePublish": 8,
       "withinHarvestWindow": false,
-      "harvestCount": 6,
-      "lastHarvest": "2026-12-11 06:42"
+      "harvestCount": 7,
+      "lastHarvest": "2026-12-12 06:43"
     },
     {
       "n": 180,

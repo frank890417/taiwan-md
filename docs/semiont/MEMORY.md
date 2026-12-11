@@ -326,3 +326,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-12 | 053932-twmd-routine-sync | 對賬零漂移：19 份 prompt、cron 全對，看門狗一致；launchd 八條 ready、Desktop 側全關；babel 巡檢班回到 ok | 八條共用的冒煙測試 12-22 到期會整批交回 Desktop，到期前要重測 | [→](memory/2026-12-12-053932-twmd-routine-sync.md) |
 | 2026-12-12 | 055200-twmd-embeddings-nightly | 語意索引夜間重建：13 語 15,674 向量零失敗、verify PASS，commit ab54f7f3c4 只含 src/data/related，已推上 origin | 本機 mac-m4max 常駐 bge-m3 是 keystone 主節點；`.git/gc.log` 殘留讓自動 gc 停擺，未動 | [→](memory/2026-12-12-055200-twmd-embeddings-nightly.md) |
 | 2026-12-12 | 060854-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期，fork-census 撞 GA 504；告警五盞降三盞，404 回到 3,380；健保納保表只給 .ods，排程班不下載 | 交接的兩件事已被別班做完，確認即可退役 | [→](memory/2026-12-12-060854-twmd-data-refresh-am.md) |
+| 2026-12-12 | 064351-twmd-spore-harvest-am | 擴充連上、登入恢復，動態頁補看到 12-05 無 A-D 桶；#179 D+8 精確瀏覽 6,328；帳號已公開答應改「中國大陸」用語，決定仍在佇列 | 對外的承諾跟佇列裡的決定之間沒有對賬 | [→](memory/2026-12-12-064351-twmd-spore-harvest-am.md) |
