@@ -38,7 +38,7 @@ Nếu bạn đứng ở cổng số 111 đường Jhushan, thấy một tòa nh�
 
 Một năm sau trận pháo chiến 823 năm 1958, chính quyền thành phố Kaohsiung quyết định xây một khu nghỉ dương chuyên dụng để đón tiếp quân lính tới các phòng trận biên giới. Nhưng mảnh đất là đất đã được lấp đầy, cần chờ đất ổn định, và chờ đợi kéo dài tới tám năm.
 
-Ngày 26 tháng 9 năm 1967, Khu nghỉ dương Kim Mã được khánh thành với ngân sách 12 triệu đồng mới. Cùng thời gian, tại Hải Phong cũng có một tòa nhà — một ở phía nam, một ở phía bắc — phục vụ cùng một mục đích: cung cấp nơi nghỉ ngơi cho những người được chọn "giải thưởng Kim Mã" — những người lính năm nay đều hiểu ba từ này mang lại trọng lượng lớn.
+Ngày 26 tháng 9 năm 1967, Khu nghỉ dương Kim Mã được khánh thành với ngân sách 12 triệu Đài tệ. Cùng thời gian, tại Hải Phong cũng có một tòa nhà — một ở phía nam, một ở phía bắc — phục vụ cùng một mục đích: cung cấp nơi nghỉ ngơi cho những người được chọn "giải thưởng Kim Mã" — những người lính năm nay đều hiểu ba từ này mang lại trọng lượng lớn.
 
 "Kim" là Kim Mã, "Mã" là Mã Tố. Trên bản đồ thời chiến tranh lạnh, chúng nằm cùng thời đại với bức tường Berlin và vĩ tuyến 38 độ Bắc.
 
@@ -94,7 +94,7 @@ Chưa đầy hai năm kể từ khi mở cửa, Khu nghỉ dương Kim Mã giàn
 
 Các triển lãm quan trọng qua các năm bao gồm: "Aman: Những vật thể suy nghĩ" (2022-2023) do hợp tác với nhà giới thiệu Pháp Jérôme Neutres, tập hợp toàn bộ triển lãm của nghệ sĩ trẻ Aman tại Đông Á; "Cảm ứng tương lai: Giochirio Aviani" (2023-2024), triển lãm đầu tiên tại Đài Loan của các nghệ sĩ Ý phong cách Oppy; và "Vô biên - Vô tận: Thạo Vĩnh Toàn", kết hợp hình ảnh AI sinh ra và âm nhạc tương tác, do Thạo Diễm Mỹ và La Hồ Lan cùng trưng biểu.
 
-Nhưng thách thức cũng là thực tại. Một nhà hát tư nhân để duy trì hoạt động tại Kaohsiung — không phải Đông Đăng — với mức vé vào cửa 250 đồng không phải là rẻ ở miền Nam, và số lượng khách tham quan cũng nhỏ hơn nhiều so với thủ đô. Câu trả lời của Thạo Diễm Mỹ là mở rộng ra bên ngoài: hợp tác sôi động với các tổ chức ở Hồng Kông, Thượng Hải, Amsterdam, London, New York, để xuất khẩu năng lượng trưng biểu của Đài Loan ra thế giới.
+Nhưng thách thức cũng là thực tại. Một nhà hát tư nhân để duy trì hoạt động tại Kaohsiung — không phải Đông Đăng — với mức vé vào cửa 250 Đài tệ không phải là rẻ ở miền Nam, và số lượng khách tham quan cũng nhỏ hơn nhiều so với thủ đô. Câu trả lời của Thạo Diễm Mỹ là mở rộng ra bên ngoài: hợp tác sôi động với các tổ chức ở Hồng Kông, Thượng Hải, Amsterdam, London, New York, để xuất khẩu năng lượng trưng biểu của Đài Loan ra thế giới.
 
 ## Chính tòa nhà cũng là một tác phẩm trưng bày
 

@@ -177,6 +177,22 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
+### 臺鵠 EVOLVE — 後半六節重講一次前文
+
+- **Type**: `EVOLVE`
+- **Category**: Technology
+- **Path**: `knowledge/Technology/TAIHU.md`
+- **Priority**: `P2`
+- **Status**: `pending`
+- **Requested**: 2026-12-11 by twmd-maintainer-am（Source PR #2212）
+- **Notes**:
+  - **結構**：「答案的終點，仍然是那份史料」之後的六節，把查核流程、資料庫脈絡、Benchmark、跨語言各講了第二次，Benchmark 段幾乎逐句重複前文。要整篇重排，不是逐句勘誤
+  - **未驗**：[^12] 未來城市 2026-12-11 回 403，沒驗到內容
+  - **引文**：第二次出現的葉素玲說法應改掛公視 [^13]
+  - **圖片**：0 張
+  - 前半的引文與腳註已在 `287b9b28ff` 對齊原文，重寫時以那一版為準
+- **Reference**: [PR #2212](https://github.com/frank890417/taiwan-md/pull/2212) / [reports/research/2026-12/pr2212-taihu-review-2026-12-10.md](../../reports/research/2026-12/pr2212-taihu-review-2026-12-10.md)
+
 ### 2027 立委補選 NEW — 八個選區，三個月內再投一次
 
 - **Type**: `NEW`

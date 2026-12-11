@@ -145,7 +145,7 @@ Thách thức rất thực tế: để đạt quy mô thương mại, Nguyên H�
 
 Song song, chính sách nuôi bò của Đài Loan lâu nay tập trung vào bò sữa, bò sữa bị bán ra thị trường, thiếu các chính sách hỗ trợ rõ ràng về giống, bảo hiểm và chuỗi cung ứng xử lý. Dù Bộ Nông nghiệp đã dành ngân sách hỗ trợ các gia đình chuyển đổi từ chăn nuôi bò sữa sang chăn nuôi thịt bò, ngành nghề cho rằng tốc độ và quy mô vẫn không đủ.
 
-Vấn đề loãng chất bằng nhựa (LEV) khiến một số người tiêu dùng ưu tiên chọn thịt bò nội địa, nhưng thịt bò nhập khẩu vẫn giảm thuế xuất nhập khẩu (từ 10 đồng/kg xuống còn 5 đồng/kg), áp lực thị trường vẫn chưa giảm.
+Vấn đề loãng chất bằng nhựa (LEV) khiến một số người tiêu dùng ưu tiên chọn thịt bò nội địa, nhưng thịt bò nhập khẩu vẫn giảm thuế xuất nhập khẩu (từ 10 Đài tệ/kg xuống còn 5 Đài tệ/kg), áp lực thị trường vẫn chưa giảm.
 
 Sau khi ký hiệp địu ANZTEC của New Zealand vào năm 2025, thịt bò nhập khẩu không có thuế xuất nhập khẩu, giảm thiểu sản phẩm nội địa, từ đó giảm số lượng con bò trẻ sinh ra trong nước. Bắt đầu từ năm 2025, xuất hiện tình trạng thiếu hụt nguyên liệu thịt nội địa. Ngành nghề khẩn cấp đề xuất trong tháng 4 năm 2025 đưa vào danh sách 1.000 con Angus để bổ sung lỗ hổng thịết.
 

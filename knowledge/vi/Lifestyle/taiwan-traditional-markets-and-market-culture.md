@@ -67,7 +67,7 @@ Tuy nhiên, cải tạo không phải lúc nào cũng hiệu quả. Năm 2012, k
 
 ## Chợ bán nguyên liệu ẩm thực, cũng bán "cách sống"
 
-Bộ Kinh tế cho rằng chợ truyền thống là trung tâm hoạt động thương mại địa phương ban đầu và trung tâm cung cấp sinh hoạt cho người dân. Kế hoạch nâng cấp được phê duyệt năm 2020 của họ ghi nhận, toàn quốc có 577 chợ công cộng và khu vực gom góp gian hàng hợp pháp, với tổng cộng 81,819 gian hàng, khoảng 190,000 người làm việc, doanh thu hàng năm khoảng 57.6 tỷ đồng. [^6]
+Bộ Kinh tế cho rằng chợ truyền thống là trung tâm hoạt động thương mại địa phương ban đầu và trung tâm cung cấp sinh hoạt cho người dân. Kế hoạch nâng cấp được phê duyệt năm 2020 của họ ghi nhận, toàn quốc có 577 chợ công cộng và khu vực gom góp gian hàng hợp pháp, với tổng cộng 81,819 gian hàng, khoảng 190,000 người làm việc, doanh thu hàng năm khoảng 57.6 tỷ Đài tệ. [^6]
 
 Những con số này không thể chứng minh trực tiếp rằng mỗi chợ đều thịnh vượng, nhưng chúng nhắc nhở chúng ta: chợ không phải là sở thích nostalgia của một số người, mà là một hệ thống sinh hoạt có quy mô việc làm, cung cấp và nền kinh tế địa phương.
 
@@ -75,7 +75,7 @@ Những con số này không thể chứng minh trực tiếp rằng mỗi chợ
 577 nơi | Chợ công cộng và khu vực gom gian hàng hợp pháp | Kế hoạch 2020 của Bộ Kinh tế
 81,819 gian hàng | Số lượng gian hàng trong chợ và khu vực gom | Kế hoạch 2020 của Bộ Kinh tế
 Khoảng 190,000 người | Người làm việc | Kế hoạch 2020 của Bộ Kinh tế
-57.6 tỷ đồng | Doanh thu hàng năm | Kế hoạch 2020 của Bộ Kinh tế
+57.6 tỷ Đài tệ | Doanh thu hàng năm | Kế hoạch 2020 của Bộ Kinh tế
 Nguồn: Văn phòng Bộ Kinh tế miền Trung, 2020
 ```
 

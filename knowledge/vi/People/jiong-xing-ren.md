@@ -67,7 +67,7 @@ Cô cũng không định vị mình là người dạy bảo. Cuộc phỏng v�
 
 ## Từ đánh giá phim đến kể chuyện, thay đổi là phương tiện, không phải sự tò mò
 
-Báo cáo của Weekly Queen mô tả cô từ nhân viên quản lý xuất bản, nhân viên văn phòng, trở thành người tự truyền thông full-time. Nguồn thu nhập quảng cáo sớm của cô trên YouTube chỉ khoảng 3.000 đồng mỗi tháng, sau đó tăng tần suất cập nhật, tổng thu nhập từ chia sẻ quảng cáo, hợp tác thương hiệu và cột bài viết mới chỉ dần tiến gần đến mức trung bình của người làm việc thông thường. Những dữ liệu này nhắc nhở chúng ta rằng kênh được nhìn thấy và kênh có thể nuôi sống con người, chưa bao giờ phải là một sự kiện. [^1]
+Báo cáo của Weekly Queen mô tả cô từ nhân viên quản lý xuất bản, nhân viên văn phòng, trở thành người tự truyền thông full-time. Nguồn thu nhập quảng cáo sớm của cô trên YouTube chỉ khoảng 3.000 Đài tệ mỗi tháng, sau đó tăng tần suất cập nhật, tổng thu nhập từ chia sẻ quảng cáo, hợp tác thương hiệu và cột bài viết mới chỉ dần tiến gần đến mức trung bình của người làm việc thông thường. Những dữ liệu này nhắc nhở chúng ta rằng kênh được nhìn thấy và kênh có thể nuôi sống con người, chưa bao giờ phải là một sự kiện. [^1]
 
 Cô không chuyển từ đánh giá phim sang đánh giá sách vì đánh giá phim không còn hiệu quả. Giữa đánh giá phim, đánh giá sách và video về vấn đề xã hội, luôn có một phương pháp chung: sắp xếp lại những thông tin rải rác trong tác phẩm, tin tức hoặc sách thành một con đường mà khán giả có thể theo kịp. Công việc của cô không phải là tiêu hao mọi sự phức tạp cho khán giả, mà là trước tiên cho thấy cách tiếp cận với sự phức tạp.
 
@@ -77,9 +77,9 @@ Câu nói này mang một sự kiên định không phù hợp với logic nền
 
 ## Tri thức bắt đầu được định giá
 
-Từ năm 2016, "Joking Story" trở thành một ví dụ công khai về gây quỹ đăng ký. Weekly Queen ghi nhận, dự án trên PressPlay sau bốn giờ đã huy động được 200.000 đồng mỗi tháng, sau đó vượt qua 400.000 đồng mỗi tháng. Bài viết từ Department of Labor, TP. Đài Bắc, ghi nhận số tiền đăng ký sau đó vượt qua 430.000 đồng mỗi tháng, với hơn 1.600 người đăng ký. [^1] [^3]
+Từ năm 2016, "Joking Story" trở thành một ví dụ công khai về gây quỹ đăng ký. Weekly Queen ghi nhận, dự án trên PressPlay sau bốn giờ đã huy động được 200.000 Đài tệ mỗi tháng, sau đó vượt qua 400.000 Đài tệ mỗi tháng. Bài viết từ Department of Labor, TP. Đài Bắc, ghi nhận số tiền đăng ký sau đó vượt qua 430.000 Đài tệ mỗi tháng, với hơn 1.600 người đăng ký. [^1] [^3]
 
-Những con số này không phải là mức lương hàng tháng của cô, cũng không đồng nghĩa với mỗi đồng tiền đều có thể dùng cho sinh hoạt trực tiếp. Kế hoạch đăng ký còn có phần trăm nền tảng, quà tặng hồi âm, chi phí sản xuất và thời gian thực hiện. Báo cáo của Weekly Queen cũng chỉ ra rằng nhà xuất bản cung cấp danh sách sách và tài trợ hàng ngàn đồng mỗi tập, vì vậy có người hoài nghi đây có phải là hợp tác thương hiệu. Joking Star cho rằng mục tiêu của chương trình là thúc đẩy đọc sách, lựa chọn sách vẫn dựa trên sở thích thực sự của cô. [^1]
+Những con số này không phải là mức lương hàng tháng của cô, cũng không đồng nghĩa với mỗi đồng tiền đều có thể dùng cho sinh hoạt trực tiếp. Kế hoạch đăng ký còn có phần trăm nền tảng, quà tặng hồi âm, chi phí sản xuất và thời gian thực hiện. Báo cáo của Weekly Queen cũng chỉ ra rằng nhà xuất bản cung cấp danh sách sách và tài trợ vài nghìn Đài tệ mỗi tập, vì vậy có người hoài nghi đây có phải là hợp tác thương hiệu. Joking Star cho rằng mục tiêu của chương trình là thúc đẩy đọc sách, lựa chọn sách vẫn dựa trên sở thích thực sự của cô. [^1]
 
 Đây là một thay đổi quan trọng trong nền kinh tế sáng tạo sớm của Đài Loan. Khán giả không chỉ hỗ trợ nội dung bằng cách xem nữa, mà còn bắt đầu dùng số tiền đăng ký để bày tỏ "tôi hy vọng chương trình này tiếp tục tồn tại". Khoản tiền này mua được không phải một cuốn sách, mà là thời gian của sáng tạo tiếp tục đọc sách, sắp xếp và giải thích.
 
@@ -136,7 +136,7 @@ Chiếc sóng chân giả của cô cuối cùng không chỉ là một phụ ki
 
 ## Tài liệu tham khảo
 
-[^1]: [Weekly Queen: 35K nhân viên văn phòng kiếm 400.000 đồng mỗi tháng nhờ kể chuyện trên mạng — Tại sao Joking Star nổi tiếng?](https://www.businesstoday.com.tw/article/category/154769/post/201703160020/) — Báo cáo nhân vật năm 2017, kiểm chứng điểm khởi đầu đánh giá phim, nguồn gốc sóng chân giả, thu nhập YouTube, số tiền đăng ký PressPlay và cách sản xuất "Joking Story".
+[^1]: [Weekly Queen: 35K nhân viên văn phòng kiếm 400.000 Đài tệ mỗi tháng nhờ kể chuyện trên mạng — Tại sao Joking Star nổi tiếng?](https://www.businesstoday.com.tw/article/category/154769/post/201703160020/) — Báo cáo nhân vật năm 2017, kiểm chứng điểm khởi đầu đánh giá phim, nguồn gốc sóng chân giả, thu nhập YouTube, số tiền đăng ký PressPlay và cách sản xuất "Joking Story".
 
 [^2]: [Womanuy: Tôi là một Youtuber lớn tuổi! Phỏng vấn Joking Star: "Ý nghĩa cuộc đời là theo đuổi niềm vui"](https://womany.net/read/article/14429) — Cuộc phỏng vấn nhân vật năm 2017, kiểm chứng cách cô định vị việc đọc sách, các đơn vị kênh, kinh nghiệm gia đình và tính cách giới tính, cũng như cách cô hiểu về thành công.
 

@@ -28,7 +28,7 @@ translatedAt: '2026-08-09T08:07:25+08:00'
 ---
 
 > **Tổng quan 30 giây:**
-> Nền tảng Tham gia Chính sách Công cộng (Nền tảng JOIN) không chỉ là một "cái giếng ước" để thu thập dư luận, mà còn là một "phòng tập luyện" để công dân rèn luyện độ bền của dân chủ. Kể từ khi được thành lập năm 2015, nó đã phá vỡ bế tắc của chính trị đại diện truyền thống, cho phép hơn 1/4 thanh thiếu niên dưới 18 tuổi cũng có thể định hướng cho quốc gia. Từ đề xuất khai thác đồng xu "bà cụ bán cơm 10 đồng" đến tranh cãi về quyền lao động "ba ngày nghỉ một tuần", nơi đây đã chứng kiến hơn 200 ý tưởng thành công như thế nào thông qua 5.000 chữ ký ủng hộ, đẩy những bánh răng cứng nhắc của hệ thống công vụ bắt đầu xoay.
+> Nền tảng Tham gia Chính sách Công cộng (Nền tảng JOIN) không chỉ là một "cái giếng ước" để thu thập dư luận, mà còn là một "phòng tập luyện" để công dân rèn luyện độ bền của dân chủ. Kể từ khi được thành lập năm 2015, nó đã phá vỡ bế tắc của chính trị đại diện truyền thống, cho phép hơn 1/4 thanh thiếu niên dưới 18 tuổi cũng có thể định hướng cho quốc gia. Từ đề xuất khai thác đồng xu "bà cụ bán cơm 10 Đài tệ" đến tranh cãi về quyền lao động "ba ngày nghỉ một tuần", nơi đây đã chứng kiến hơn 200 ý tưởng thành công như thế nào thông qua 5.000 chữ ký ủng hộ, đẩy những bánh răng cứng nhắc của hệ thống công vụ bắt đầu xoay.
 
 ---
 
@@ -85,7 +85,7 @@ Nền tảng JOIN đã tích lũy được hơn 200 đề xuất thành công. S
 
 ### Năm 2017: Nhận dạng định danh và xã hội ấm áp
 
-- **Đúc lại đồng xu 10 đồng với hình Bà Cụ Tiện Cơm (Trang Chu Ngọc Nữ)**: Ngày 29 tháng 7 năm 2017 trở thành vụ việc. Người đề xuất hy vọng tôn vinh hành động từ thiện lâu năm của bà cụ bán cơm 10 đồng. Ngân hàng Trung ương cuối cùng từ chối do "quy trình thay đổi phức tạp và chi phí cao" [^6][^7].
+- **Đúc lại đồng xu 10 Đài tệ với hình Bà Cụ Tiện Cơm (Trang Chu Ngọc Nữ)**: Ngày 29 tháng 7 năm 2017 trở thành vụ việc. Người đề xuất hy vọng tôn vinh hành động từ thiện lâu năm của bà cụ bán cơm 10 Đài tệ. Ngân hàng Trung ương cuối cùng từ chối do "quy trình thay đổi phức tạp và chi phí cao" [^6][^7].
 - **Khởi động lò phản ứng hạt nhân một và bốn cũng phát triển năng lượng xanh**: Ngày 11 tháng 8 năm 2017 trở thành vụ việc. Bị ảnh hưởng bởi cuộc khủng hoảng mất điện 729, đề xuất yêu cầu cung cấp điện ổn định. Bộ Kinh tế phản hồi sẽ duy trì mục tiêu "gia đình không hạt nhân" nhưng sẽ tăng tốc độ chuyển đổi năng lượng [^23].
 - **Điều chỉnh múi giờ sang GMT+9**: Ngày 19 tháng 10 năm 2017 trở thành vụ việc. Người đề xuất hy vọng thoát khỏi múi giờ Trung Quốc (GMT+8). Bộ Nội vụ tổ chức cuộc họp hợp tác và kết luận rằng thay đổi múi giờ không thể giải quyết vấn đề công nhận đất nước, cuối cùng không được chấp nhận [^11][^12].
 - **Cấm toàn quốc từng bước sử dụng đồ dùng ăn uống dùng một lần**: Ngày 13 tháng 6 năm 2017 trở thành vụ việc. Do học sinh trung học Vương Tuyên Nhữ đề xuất, thúc đẩy Cơ quan Bảo vệ Môi trường mở rộng phạm vi hạn chế nhựa từ năm 2018 [^3][^10].
@@ -150,9 +150,9 @@ Mô hình tham gia kỹ thuật số của Đài Loan đã được đánh giá 
 
 [^5]: [Blog PDIS: Bắt đầu từ đầu: Đổi mới dân chủ của Đài Loan](https://pdis.nat.gov.tw/zh-TW/blog/%E5%BE%9E%E9%9B%B6%E9%96%8B%E5%A7%8B-%E8%87%BA%E7%81%A3%E7%9A%84%E6%B0%91%E4%B8%BB%E5%89%B5%E6%96%B0/) — Đường Phượng tự thuật cách Đài Loan chuyển đổi tinh thần cộng đồng g0v thành cơ chế hợp tác của chính phủ.
 
-[^6]: [Yêu cầu chính phủ đúc Bà Cụ Chương Chu Ngọc Nữ trên đồng xu 10 đồng - Đề xuất ý tưởng](https://join.gov.tw/idea/detail/0987256b-7c33-4352-9393-d6c9476b55ee) — Hồ sơ chi tiết về đề xuất tiền xu bà cụ bán cơm.
+[^6]: [Yêu cầu chính phủ đúc Bà Cụ Chương Chu Ngọc Nữ trên đồng xu 10 Đài tệ - Đề xuất ý tưởng](https://join.gov.tw/idea/detail/0987256b-7c33-4352-9393-d6c9476b55ee) — Hồ sơ chi tiết về đề xuất tiền xu bà cụ bán cơm.
 
-[^7]: [BBC News Tiếng Trung: Cư dân mạng đề xuất thay đổi hình ảnh trên đồng xu 10 đồng của Đài Loan thành của cô ấy Ai là "Bà cụ bán cơm 10 đồng"?](https://www.bbc.com/zhongwen/trad/chinese-news-41457875) — Báo cáo của phương tiện truyền thông quốc tế về đề xuất công dân Đài Loan.
+[^7]: [BBC News Tiếng Trung: Cư dân mạng đề xuất thay đổi hình ảnh trên đồng xu 10 Đài tệ của Đài Loan thành của cô ấy Ai là "Bà cụ bán cơm 10 Đài tệ"?](https://www.bbc.com/zhongwen/trad/chinese-news-41457875) — Báo cáo của phương tiện truyền thông quốc tế về đề xuất công dân Đài Loan.
 
 [^8]: [Báo cáo khảo sát tình hình tham gia công dân Nền tảng Tham gia Chính sách Công cộng năm 109](https://www-api.moda.gov.tw/File/Get/moda/zh-tw/jTMFMVOi2vF5Vj0) — Dữ liệu tham gia công dân chính thức và báo cáo khảo sát mức độ hài lòng của thành viên.
 
