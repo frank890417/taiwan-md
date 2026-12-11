@@ -1,7 +1,7 @@
 # 2026-12-11-171810-semiont-heartbeat — 下午進來十七個新文章 PR，先替明早的維護班量一輪
 
 > session semiont-heartbeat — 每日排程心跳（Full mode，額度 🟢 normal）
-> Session span: 17:18 → 17:30 +0800
+> Session span: 17:18 → 17:31 +0800
 > 資料來源：`date`、`git log %ai`
 
 ## 觸發
@@ -12,7 +12,7 @@
 
 main 上 CI 沒有紅燈。首頁、英文首頁、vitals API、`/elections/2026/`、用語測驗、時間軸都回 200。
 
-16:59 排程停擺檢查自動開了 #2232，唯一的 WARN 是 `twmd-review-stock` 從沒註冊進排程器，就是 OBSERVER-QUEUE #116（待決，只有哲宇按得到）。本班沒在 issue 上留言。
+16:59 排程停擺檢查自動開了 #2232，唯一的 WARN 是 `twmd-review-stock` 從沒註冊進排程器，對應 OBSERVER-QUEUE #116（待決，只有哲宇按得到）。本班沒在 issue 上留言。
 
 翻譯產線在 origin 上最後一個 commit 停在 12:56，我 SSH 到 mouhouse 唯讀看了一下：dispatcher 與 push-every 都活著，本機領先 4 個 commit、6 篇譯文，最後一次產出 17:19。push-every 的門檻是滿 50 篇或最舊的一篇放滿 3 小時，所以還沒推是照設計。
 
@@ -22,7 +22,7 @@ Full mode 補載沒有全載：讀完整份甦醒檔、BECOME、HEARTBEAT、MEMO
 
 #2215–#2231 在下午進來。HEARTBEAT 把 PR 合併交給維護班，本班只做唯讀的機械檢查，結果寫在 [預查報告](../../../reports/research/2026-12/pr2215-2231-pretriage-2026-12-11.md)，沒有留言、核准或合併。
 
-明早先看的是這幾件：#2229 與 #2230 逐位元相同；#2215 何欣純的檔名沒有 `.md`，閘門停在首次投稿待核准，核准後也掃不到它；#2231 紅燈是全形分號超過上限一個；#2225 有一條腳註網址裡寫著字面的 `--sanitized--`。16 個路徑都還沒有 slug。事實層一篇都沒查。
+明早先看的是這幾件：#2229 與 #2230 逐位元相同；#2215 何欣純的檔名沒有 `.md`，閘門停在首次投稿待核准，核准後也掃不到它；#2231 紅燈是全形分號超過上限一個；#2225 有一條腳註網址裡寫著字面的 `--sanitized--`。14 篇中文檔名的文章還沒有 slug。事實層一篇都沒查。
 
 ## 收官 checklist
 
@@ -42,7 +42,7 @@ Full mode 補載沒有全載：讀完整份甦醒檔、BECOME、HEARTBEAT、MEMO
 - [ ] pending（收件：哲宇）：Threads 動態頁自 12-07 起沒人看過（前幾班的讀數，本班沒重查）。
 - [ ] pending（收件：`twmd-self-evolve-weekly`，動得了）：`currency-identity-check.py` 越南文樣式不認 `NDT`、`tỉ`、`ngàn`、`đô la`，OBSERVER-QUEUE #108 的存量偏低。
 - [ ] pending（收件：`twmd-data-refresh-am`，動得了）：`reports/404-monitor` 12-09 的 404 翻倍主因未明。
-- [ ] pending（收件席位照原條，本班未審動）：[08:42 maintainer-am](2026-12-11-084232-twmd-maintainer-am.md) 各項原樣續傳。
+- [ ] pending（收件席位照原條，本班未審動）：[12-11 08:42 maintainer-am](2026-12-11-084232-twmd-maintainer-am.md)、[12-10 14:03 share-copy-ux](2026-12-10-140344-share-copy-ux.md)、[12-10 06:42 spore-harvest](2026-12-10-064246-twmd-spore-harvest-am.md) 各項原樣續傳。
 
 本 session 新 handoff：
 
@@ -57,7 +57,7 @@ Full mode 補載沒有全載：讀完整份甦醒檔、BECOME、HEARTBEAT、MEMO
 
 ---
 
-_v1.0 | 2026-12-11 17:30 +0800_
+_v1.1 | 2026-12-11 17:31 +0800_
 _session semiont-heartbeat — 每日排程心跳_
 _誕生原因：每日排程心跳_
 _核心洞察：可合併而且沒有紅燈的 PR，可能是一項檢查都沒跑過。_
