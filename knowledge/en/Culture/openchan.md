@@ -77,7 +77,7 @@ The 17th annual OPEN! Balloon Parade in 2024 expanded its scale to 20 floating b
 
 ## 《OPEN! OPEN!》 Brings Seven Juniors to the Cinema
 
-In 2015, during his tenth anniversary, OPEN Junior stepped into the cinema. Directed by Chan Man-shu (簡嫚書), Chang Hsiu-cheng (張修誠), and Li Chao-hua (李昭樺), the film 《OPEN! OPEN!》 is listed by the Ministry of Culture's "Taiwan Cinema Website" as being released on August 28, 2015, with a runtime of 104 minutes. This was not merely a promotional short featuring character cameos, but a theatrical film that placed live-action performances, Planet OPEN, and character animation within the same story. [^20]
+In 2015, during his tenth anniversary, OPEN Junior stepped into the cinema. Directed by Jian Man-shu (簡嫚書), Chang Hsiu-cheng (張修誠), and Li Chao-hua (李昭樺), the film 《OPEN! OPEN!》 is listed by the Ministry of Culture's "Taiwan Cinema Website" as being released on August 28, 2015, with a runtime of 104 minutes. This was not merely a promotional short featuring character cameos, but a theatrical film that placed live-action performances, Planet OPEN, and character animation within the same story. [^20]
 
 The film's plot involves the Queen of Planet OPEN sending seven juniors to Earth; the characters land in a pet shop and are later adopted by a girl named Hua-hua who works in a grocery store. OPEN Junior becomes her confidant, while LOCK brings mischief and a storm of trash clouds. Media reports described it as the first OPEN Junior film combining 3D animation with live action. [^20] [^21]
 
