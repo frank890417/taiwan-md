@@ -6,7 +6,7 @@ status: 'canonical'
 apoptosis: 'never'
 current_version: 'v5.51'
 last_updated: 2026-12-12
-last_session: '2026-12-12-010934-pr-chief：零新編號，#98 補投稿批次再驗證（來源的現在式、腳註錯位）、#102 補網址可達卻是別篇'
+last_session: '2026-12-12-010934-pr-chief：零新編號，#98 補投稿批次再驗證（來源的現在式、腳註錯位）、#102 補網址可達卻是別篇、#100 補主樹量投稿檔少一格歷史'
 sister_docs:
   - 'DNA.md'
   - 'LESSONS-INBOX.md'
@@ -1268,6 +1268,7 @@ codex → openrouter:owl-alpha → openrouter:openai/gpt-oss-120b:free → gemin
 - **載體：排程器設定檔（2026-10-25 twmd-distill-weekly fold，源 LESSONS `config-declared-in-ssot-absent-from-the-file-the-runner-reads`，vc=3 distill_ready）**：ROUTINE.md 註 ²⁸（10-10）寫營運機 18 條排程已逐條釘好模型，附了備份檔名；排程器實際讀的是 Claude Desktop 的 `scheduled-tasks.json`，它不在任何對賬工具的讀取路徑上。`routine-sync-check.py` 解析了 Model 欄卻沒拿去比，`routine-live-state.json` 沒有 model 欄，scheduled-tasks MCP 不回傳 model，三層對賬每天報一致。10-12、10-13 embeddings 兩班都記「本班仍跑 Opus」；10-18 routine-audit 拿現行檔跟 `.bak-20261010-muse-models` 逐行比，model 欄完全相同（3 條舊 `claude-opus-5`、15 條沒有），設定從未落地或被 app 蓋回（`reports/routine-audit-2026-10-18.md` §3B，OBSERVER-QUEUE #110）。附帶形狀：10-12 那條交接寫給兩個不跑 routine 的席位，兩班後就不再被帶。規則：宣稱「設定已落地」時，量的要是執行者讀的那份檔；候選機械化是 `routine-sync-check.py` 直接讀宿主機 `scheduled-tasks.json` 的 `model` 欄。
 - **載體：Markdown 表格列（2026-11-22 twmd-distill-weekly fold，源 LESSONS `lint-before-the-formatter-certifies-a-row-the-formatter-will-delete`，vc=1 structural）**：往 OBSERVER-QUEUE §待決 表尾插入 #129，列後面直接接 `---` 分隔線；當場跑 `observer-queue-lint.py` 回 29 列全過，commit 後檔案只有 28 列。一行文字緊接 `---` 是 setext 標題，pre-commit 的 prettier 把整列正規化成 `## | 129 | …`，表格少一列，commit 訊息講的正是那一列（修復 `1710a81fb`）。神經迴路「格式化器與檢查器判斷相反」記的是真封鎖面（閘門擋下、推不進去、很吵），這是反面：閘門放行、推得進去、內容中途被改寫，很安靜。pre-commit 的 lint 當場印了「28 列」，被讀成背景雜訊。規則：commit 路徑上有會改寫檔案的元件時，「我驗過了」要帶時刻；最便宜的做法是收官讀一次 `git show HEAD:<file>`。表格列插入後留一個空行。
 - **載體：自己產線的接線（2026-11-22 twmd-distill-weekly fold，源 LESSONS `dry-run-gate-catches-the-pipelines-own-edit`，vc=1 structural）**：feedback-triage v1.16 改觸發條件時，連帶刪掉 `main()` 裡一行 `rows = part.kept;`。單元測試 89/89 全綠，因為純函式測得到判準、測不到判準有沒有被接上。接住它的是 pipeline 寫明的「確認 OK 才 `--commit`」：dry-run 同時印出 `exclude=81` 與 `file=81`。跳過那一步的代價是用機器身份對公開庫開 81 筆 issue，其中 80 筆帶索取金鑰的 payload。驗的是兩顆零件，落地的是整條線。附帶一課：印兩個彼此能對賬的數字，比印一個結論耐用。候選（純對賬面，未落地）：報表自己斷言 `file + reject + skip + hold + exclude == fetched`。
+- **再驗證：在主樹量投稿檔，閘門少一格歷史（2026-12-12 pr-chief，兩組各自碰到）**：把 PR 的內容檔當未追蹤檔放進 main 樹量，pre-commit 過；同一份檔 commit 在投稿者分支上，「新投稿要標 `curation: incubating`」那道檢查才因為讀得到 git 歷史而擋下（metro 組 #2231、new 組 #2244）。另一面：未定義腳註這類內容失敗會讓 pre-commit 擋掉整個 commit，只推格式修補的 P1 路線因此走不通（#2242）。量測要在會 commit 的那棵樹上、以 commit 的形式量。→ [memory](memory/2026-12-12-010934-pr-chief.md)
 - **相關**：#82／#92／#24 形式 10／#99／#83（profile 變體屬本條 (c)）／MEMORY §神經迴路「格式化器與檢查器對同一份檔案的判斷相反」（2026-09-07，本條在 Taiwan.md 的現場）
 
 **#101 修補範圍照根因的類別畫，不照症狀現形的位置畫（fix-scope-follows-symptom-not-root-class）**（2026-09-27 twmd-distill-weekly 升 canonical，同型五次＋一次同檔版，severity=structural；源 LESSONS `fix-scope-follows-symptom-not-root-class`（底層鏈 08-08／08-13／08-14／08-16／09-05），subsume `silent-abort-in-the-path-that-only-runs-when-it-matters`（08-27，家族第 5 次））— 追到真根因、也真的修好了，隔幾天同一道閘門又擋下同一批人，因為修補的範圍照著那天症狀現形的位置長，沒有照著根因所屬的類別長。根因是「某一類規則沒有對應的文件或閘門」時，只修現形的那一條，其餘同類留在原地等下一次現形。每次都是真修，每次都不夠寬；而真修會帶來「這件事處理過了」的感覺，讓人不再往旁邊看。
