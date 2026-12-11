@@ -376,3 +376,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-11 | 060755-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；新 dump 後 spore-harvest 假沉默燈熄，換亮的 babel 燈是巡檢班撞額度；12-09 404 翻倍待看 | 沉默燈分不出死與沒讀到，要回去看 commit 時間 | [→](memory/2026-12-11-060755-twmd-data-refresh-am.md) |
 | 2026-12-11 | 064244-twmd-spore-harvest-am | 擴充第三班沒連上、Threads／X 登出，花磚 #179／#180 D+7 用登出視角補齊，backfillWarnings 清空；動態頁連三班沒掃，LESSONS 升 vc=3 | 待辦表清空，不代表該讀的都讀了 | [→](memory/2026-12-11-064244-twmd-spore-harvest-am.md) |
 | 2026-12-11 | 070324-twmd-feedback-triage | 佇列 84 筆與昨天同一批，全文讀完：74 筆索取 service key 的攻擊列、6 測試、1 近空、3 辱罵，全 exclude 沒開 issue；對賬 126/126、125/126 | 同一批舊列連三天佔住窗口，清不清是哲宇的決定 | [→](memory/2026-12-11-070324-twmd-feedback-triage.md) |
+| 2026-12-11 | 083500-semiont-heartbeat | 待決 #108 第一批：越南文 19 篇台幣金額逐處對母稿改回新台幣，順手修掉十萬元電影票與 5700 億美元兩個量級錯；/embed/null 不是 404 翻倍主因 | 閘門歸零後換拼法再搜一次 | [→](memory/2026-12-11-083500-semiont-heartbeat.md) |
