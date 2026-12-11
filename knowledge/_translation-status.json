@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T04:44:52+08:00",
-    "zhCommitHead": "c2de982420",
-    "totalZh": 1215,
+    "lastUpdated": "2026-12-12T05:29:55+08:00",
+    "zhCommitHead": "cebf328efa",
+    "totalZh": 1237,
     "activeLanguages": [
       "en",
       "ja",
@@ -19,99 +19,99 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1215,
-        "fresh": 1206,
-        "stale": 3,
+        "total_zh": 1237,
+        "fresh": 1204,
+        "stale": 5,
         "metadata_stale": 6,
-        "missing": 0,
+        "missing": 22,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1215,
-        "fresh": 1205,
-        "stale": 2,
+        "total_zh": 1237,
+        "fresh": 1203,
+        "stale": 4,
         "metadata_stale": 8,
-        "missing": 0,
+        "missing": 22,
         "orphan": 0
       },
       "ko": {
-        "total_zh": 1215,
-        "fresh": 1205,
-        "stale": 5,
+        "total_zh": 1237,
+        "fresh": 1203,
+        "stale": 7,
         "metadata_stale": 5,
-        "missing": 0,
+        "missing": 22,
         "orphan": 0
       },
       "es": {
-        "total_zh": 1215,
-        "fresh": 1202,
-        "stale": 9,
+        "total_zh": 1237,
+        "fresh": 1200,
+        "stale": 11,
         "metadata_stale": 4,
-        "missing": 0,
+        "missing": 22,
         "orphan": 0
       },
       "fr": {
-        "total_zh": 1215,
-        "fresh": 1206,
-        "stale": 4,
+        "total_zh": 1237,
+        "fresh": 1204,
+        "stale": 6,
         "metadata_stale": 5,
-        "missing": 0,
+        "missing": 22,
         "orphan": 0
       },
       "vi": {
-        "total_zh": 1215,
-        "fresh": 1205,
-        "stale": 8,
+        "total_zh": 1237,
+        "fresh": 1203,
+        "stale": 10,
         "metadata_stale": 2,
-        "missing": 0,
+        "missing": 22,
         "orphan": 0
       },
       "id": {
-        "total_zh": 1215,
-        "fresh": 1200,
-        "stale": 7,
+        "total_zh": 1237,
+        "fresh": 1198,
+        "stale": 9,
         "metadata_stale": 8,
-        "missing": 0,
+        "missing": 22,
         "orphan": 0
       },
       "pt": {
-        "total_zh": 1215,
-        "fresh": 1209,
-        "stale": 3,
+        "total_zh": 1237,
+        "fresh": 1207,
+        "stale": 5,
         "metadata_stale": 3,
-        "missing": 0,
+        "missing": 22,
         "orphan": 0
       },
       "hi": {
-        "total_zh": 1215,
-        "fresh": 1194,
-        "stale": 15,
+        "total_zh": 1237,
+        "fresh": 1192,
+        "stale": 17,
         "metadata_stale": 6,
-        "missing": 0,
+        "missing": 22,
         "orphan": 0
       },
       "ar": {
-        "total_zh": 1215,
-        "fresh": 1208,
-        "stale": 4,
+        "total_zh": 1237,
+        "fresh": 1206,
+        "stale": 6,
         "metadata_stale": 3,
-        "missing": 0,
+        "missing": 22,
         "orphan": 0
       },
       "ru": {
-        "total_zh": 1215,
-        "fresh": 1209,
-        "stale": 3,
+        "total_zh": 1237,
+        "fresh": 1207,
+        "stale": 5,
         "metadata_stale": 3,
-        "missing": 0,
+        "missing": 22,
         "orphan": 0
       },
       "de": {
-        "total_zh": 1215,
-        "fresh": 1153,
-        "stale": 26,
+        "total_zh": 1237,
+        "fresh": 1151,
+        "stale": 28,
         "metadata_stale": 36,
-        "missing": 0,
+        "missing": 22,
         "orphan": 0
       }
     },
@@ -7000,6 +7000,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Music/告五人.md": {
+      "zh": {
+        "lastCommit": "3817e688",
+        "lastModified": "2026-12-12T03:29:28+08:00",
+        "contentHash": "sha256:36d4c7fa9627c9d9",
+        "bodyHash": "sha256:a5a74f34ed409b98"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -19531,6 +19577,52 @@
         }
       }
     },
+    "Economy/八方雲集.md": {
+      "zh": {
+        "lastCommit": "bc631cc9",
+        "lastModified": "2026-12-12T01:52:37+08:00",
+        "contentHash": "sha256:6146fbbdaf4d5e40",
+        "bodyHash": "sha256:4bdc5957a6d9e68b"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Economy/台糖.md": {
       "zh": {
         "lastCommit": "22286539",
@@ -22157,6 +22249,52 @@
         }
       }
     },
+    "Economy/三花棉業.md": {
+      "zh": {
+        "lastCommit": "5007e86b",
+        "lastModified": "2026-12-12T02:24:01+08:00",
+        "contentHash": "sha256:0ec65a464dbd930b",
+        "bodyHash": "sha256:aa6d2c32d37b3b26"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Economy/台灣企業：統一企業.md": {
       "zh": {
         "lastCommit": "be13f045",
@@ -22760,6 +22898,98 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Economy/四海遊龍.md": {
+      "zh": {
+        "lastCommit": "bba74573",
+        "lastModified": "2026-12-12T01:52:38+08:00",
+        "contentHash": "sha256:ba8d41a209e9576c",
+        "bodyHash": "sha256:aad61c3c43db393f"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
+    "Economy/85度C.md": {
+      "zh": {
+        "lastCommit": "7a77f7eb",
+        "lastModified": "2026-12-12T01:52:35+08:00",
+        "contentHash": "sha256:e902587a65db0131",
+        "bodyHash": "sha256:fcdcfc7bd0d92635"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -25389,6 +25619,52 @@
         }
       }
     },
+    "Economy/三商炸雞.md": {
+      "zh": {
+        "lastCommit": "b1cc16eb",
+        "lastModified": "2026-12-12T01:52:40+08:00",
+        "contentHash": "sha256:aea1a21e6056ca8a",
+        "bodyHash": "sha256:2281cf4e1a282c74"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Economy/台灣企業：宏碁.md": {
       "zh": {
         "lastCommit": "be13f045",
@@ -27206,6 +27482,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Technology/AI隱私與個資.md": {
+      "zh": {
+        "lastCommit": "b976322a",
+        "lastModified": "2026-12-12T03:29:30+08:00",
+        "contentHash": "sha256:958855c23981637a",
+        "bodyHash": "sha256:f258299135c7883b"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -29441,10 +29763,10 @@
     },
     "Technology/台灣人工智慧發展與未來策略.md": {
       "zh": {
-        "lastCommit": "b70d6d8c",
-        "lastModified": "2026-10-03T09:02:57+08:00",
-        "contentHash": "sha256:36a555145d356c00",
-        "bodyHash": "sha256:9929570d1f524d80"
+        "lastCommit": "b800c106",
+        "lastModified": "2026-12-12T01:38:06+08:00",
+        "contentHash": "sha256:43497299fbe9b2aa",
+        "bodyHash": "sha256:94d7583a3d7b3f22"
       },
       "translations": {
         "en": {
@@ -29460,8 +29782,10 @@
           "footnoteDefs": 41,
           "bytes": 47604,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Technology/artificial-intelligence-development-strategy.md",
@@ -29476,8 +29800,10 @@
           "footnoteDefs": 41,
           "bytes": 56961,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Technology/artificial-intelligence-development-strategy.md",
@@ -29492,8 +29818,10 @@
           "footnoteDefs": 41,
           "bytes": 49112,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Technology/artificial-intelligence-development-strategy.md",
@@ -29508,8 +29836,10 @@
           "footnoteDefs": 41,
           "bytes": 52566,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Technology/artificial-intelligence-development-strategy.md",
@@ -29524,8 +29854,10 @@
           "footnoteDefs": 41,
           "bytes": 55553,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Technology/artificial-intelligence-development-strategy.md",
@@ -29540,8 +29872,10 @@
           "footnoteDefs": 41,
           "bytes": 56132,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Technology/artificial-intelligence-development-strategy.md",
@@ -29556,8 +29890,10 @@
           "footnoteDefs": 41,
           "bytes": 48041,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Technology/artificial-intelligence-development-strategy.md",
@@ -29572,8 +29908,10 @@
           "footnoteDefs": 41,
           "bytes": 51614,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Technology/artificial-intelligence-development-strategy.md",
@@ -29588,8 +29926,10 @@
           "footnoteDefs": 41,
           "bytes": 104380,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Technology/artificial-intelligence-development-strategy.md",
@@ -29604,8 +29944,10 @@
           "footnoteDefs": 41,
           "bytes": 72317,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Technology/artificial-intelligence-development-strategy.md",
@@ -29620,8 +29962,10 @@
           "footnoteDefs": 41,
           "bytes": 82976,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Technology/artificial-intelligence-development-strategy.md",
@@ -29636,8 +29980,10 @@
           "footnoteDefs": 41,
           "bytes": 51765,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -30451,10 +30797,10 @@
     },
     "Technology/台灣人工智慧實驗室.md": {
       "zh": {
-        "lastCommit": "c8e5ac9e",
-        "lastModified": "2026-07-17T15:40:32+08:00",
-        "contentHash": "sha256:905a736099878754",
-        "bodyHash": "sha256:f134440a7453a1a5"
+        "lastCommit": "e3d1865a",
+        "lastModified": "2026-12-12T01:36:11+08:00",
+        "contentHash": "sha256:040f2785a0ba186c",
+        "bodyHash": "sha256:e277ffd533540e06"
       },
       "translations": {
         "en": {
@@ -30470,8 +30816,10 @@
           "footnoteDefs": 5,
           "bytes": 7292,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -7"
         },
         "ja": {
           "path": "ja/Technology/taiwan-ai-labs.md",
@@ -30486,8 +30834,10 @@
           "footnoteDefs": 5,
           "bytes": 8457,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -7"
         },
         "ko": {
           "path": "ko/Technology/taiwan-ai-labs.md",
@@ -30502,8 +30852,10 @@
           "footnoteDefs": 5,
           "bytes": 7742,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -7"
         },
         "es": {
           "path": "es/Technology/taiwan-ai-labs.md",
@@ -30518,8 +30870,10 @@
           "footnoteDefs": 5,
           "bytes": 8993,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -7"
         },
         "fr": {
           "path": "fr/Technology/taiwan-ai-labs.md",
@@ -30534,8 +30888,10 @@
           "footnoteDefs": 5,
           "bytes": 8538,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -7"
         },
         "vi": {
           "path": "vi/Technology/taiwan-ai-labs.md",
@@ -30550,8 +30906,10 @@
           "footnoteDefs": 5,
           "bytes": 10430,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -7"
         },
         "id": {
           "path": "id/Technology/taiwan-ai-labs.md",
@@ -30566,8 +30924,10 @@
           "footnoteDefs": 5,
           "bytes": 8624,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -7"
         },
         "pt": {
           "path": "pt/Technology/taiwan-ai-labs.md",
@@ -30582,8 +30942,10 @@
           "footnoteDefs": 5,
           "bytes": 9126,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -7"
         },
         "hi": {
           "path": "hi/Technology/taiwan-ai-labs.md",
@@ -30598,8 +30960,10 @@
           "footnoteDefs": 5,
           "bytes": 17187,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -7"
         },
         "ar": {
           "path": "ar/Technology/taiwan-ai-labs.md",
@@ -30614,8 +30978,10 @@
           "footnoteDefs": 5,
           "bytes": 11934,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -7"
         },
         "ru": {
           "path": "ru/Technology/taiwan-ai-labs.md",
@@ -30630,8 +30996,10 @@
           "footnoteDefs": 5,
           "bytes": 14248,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -7"
         },
         "de": {
           "path": "de/Technology/taiwan-ai-labs.md",
@@ -30646,8 +31014,10 @@
           "footnoteDefs": 5,
           "bytes": 8650,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -7"
         }
       }
     },
@@ -36521,6 +36891,52 @@
         }
       }
     },
+    "Technology/海溝遊戲.md": {
+      "zh": {
+        "lastCommit": "53252665",
+        "lastModified": "2026-12-12T01:34:29+08:00",
+        "contentHash": "sha256:d2a0612cec9f0de6",
+        "bodyHash": "sha256:c8dc31624107b8e6"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Technology/台灣軟體產業發展.md": {
       "zh": {
         "lastCommit": "be13f045",
@@ -37329,6 +37745,52 @@
         }
       }
     },
+    "Technology/超級電腦.md": {
+      "zh": {
+        "lastCommit": "0a19bca3",
+        "lastModified": "2026-12-12T01:37:29+08:00",
+        "contentHash": "sha256:445b1ff61706494e",
+        "bodyHash": "sha256:41958164070dc6fd"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Technology/半導體用水與台灣水資源.md": {
       "zh": {
         "lastCommit": "be13f045",
@@ -37536,6 +37998,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Technology/TAIDE.md": {
+      "zh": {
+        "lastCommit": "335e1f28",
+        "lastModified": "2026-12-12T01:35:07+08:00",
+        "contentHash": "sha256:68ab6c709395c55e",
+        "bodyHash": "sha256:04e1789e671b6987"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -43803,6 +44311,52 @@
         }
       }
     },
+    "Art/公共藝術.md": {
+      "zh": {
+        "lastCommit": "d9ccab00",
+        "lastModified": "2026-12-12T02:31:23+08:00",
+        "contentHash": "sha256:ca7d305b697e0208",
+        "bodyHash": "sha256:cf34e01498525cb4"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Art/戰後台灣現代主義建築群像.md": {
       "zh": {
         "lastCommit": "844c3c7e",
@@ -45450,8 +46004,8 @@
           "sourceContentHash": "sha256:3041eabbe02feebf",
           "sourceBodyHash": "sha256:71f7a0b38a49387b",
           "translatedAt": "2026-09-21T00:58:24+08:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "81050a54",
+          "translationLastModified": "2026-12-12T01:22:02+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 12868,
@@ -47470,11 +48024,11 @@
           "sourceContentHash": "sha256:c0db8ad58cb81cc3",
           "sourceBodyHash": "sha256:8474e7f850a1b02b",
           "translatedAt": "2026-11-19T13:55:48.741127+00:00",
-          "translationLastCommit": "51a257e3",
-          "translationLastModified": "2026-11-19T22:10:35+08:00",
+          "translationLastCommit": "81b02787",
+          "translationLastModified": "2026-12-12T01:22:15+08:00",
           "inferred": false,
           "footnoteDefs": 62,
-          "bytes": 51189,
+          "bytes": 51225,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "hash-match-sha-lost"
@@ -55778,8 +56332,8 @@
           "sourceContentHash": "sha256:ef6fab2f2ae48840",
           "sourceBodyHash": "sha256:6af77751f6cfb762",
           "translatedAt": "2026-07-25T15:19:31+08:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translationLastCommit": "2e2493ca",
+          "translationLastModified": "2026-12-12T01:22:40+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 41627,
@@ -65429,6 +65983,52 @@
         }
       }
     },
+    "Society/2014台北捷運隨機殺人事件.md": {
+      "zh": {
+        "lastCommit": "68b48580",
+        "lastModified": "2026-12-12T02:31:07+08:00",
+        "contentHash": "sha256:eb7930535986608d",
+        "bodyHash": "sha256:530bd79f76319e78"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Society/社區大學黃武雄.md": {
       "zh": {
         "lastCommit": "520de49a",
@@ -66284,8 +66884,8 @@
           "sourceContentHash": "sha256:c31283732f5c82a4",
           "sourceBodyHash": "sha256:95652e4e6a2b2202",
           "translatedAt": "2026-09-13T01:36:38+08:00",
-          "translationLastCommit": "92e61f0a",
-          "translationLastModified": "2026-11-03T21:37:04+09:00",
+          "translationLastCommit": "d5303ea0",
+          "translationLastModified": "2026-12-11T11:48:23+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 19541,
@@ -106084,8 +106684,8 @@
           "sourceContentHash": "sha256:1b5d90dfca7bb147",
           "sourceBodyHash": "sha256:e380720def0effee",
           "translatedAt": "2026-11-25T03:07:51.229211+00:00",
-          "translationLastCommit": "452b4470",
-          "translationLastModified": "2026-11-25T11:35:26+08:00",
+          "translationLastCommit": "34f3f360",
+          "translationLastModified": "2026-12-12T01:22:45+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 19352,
@@ -110353,12 +110953,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-11T19:43:47+08:00",
+          "translatedAt": "2026-12-12T02:14:31+08:00",
           "translationLastCommit": "2e0db30b",
           "translationLastModified": "2026-12-11T21:31:37+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 25179,
+          "bytes": 22728,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -110462,8 +111062,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-12T02:14:37+08:00",
-          "translationLastCommit": "5a52d561",
-          "translationLastModified": "2026-12-11T11:39:16+08:00",
+          "translationLastCommit": "382e5550",
+          "translationLastModified": "2026-12-12T04:44:52+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 51967,
@@ -121294,8 +121894,8 @@
           "sourceContentHash": "sha256:c47b590333d1a690",
           "sourceBodyHash": "sha256:eb36a190f4b7ada8",
           "translatedAt": "2026-11-18T23:53:04.693582+00:00",
-          "translationLastCommit": "bfc0a629",
-          "translationLastModified": "2026-11-19T09:15:06+08:00",
+          "translationLastCommit": "fc677d12",
+          "translationLastModified": "2026-12-11T23:16:43+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 13393,
@@ -136619,12 +137219,12 @@
           "sourceCommitSha": "22286539e8",
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
-          "translatedAt": "2026-12-11T19:43:55+08:00",
+          "translatedAt": "2026-12-12T02:14:39+08:00",
           "translationLastCommit": "4a5d455a",
           "translationLastModified": "2026-12-11T23:00:51+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 19389,
+          "bytes": 19901,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -140152,8 +140752,8 @@
           "sourceContentHash": "sha256:6178ccc8d8afac3a",
           "sourceBodyHash": "sha256:d66f8844359d3f83",
           "translatedAt": "2026-11-06T21:22:32.293950+00:00",
-          "translationLastCommit": "8a0080ff",
-          "translationLastModified": "2026-11-07T06:10:56+08:00",
+          "translationLastCommit": "d5303ea0",
+          "translationLastModified": "2026-12-11T11:48:23+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 21156,
@@ -144559,6 +145159,52 @@
         }
       }
     },
+    "People/何欣純.md": {
+      "zh": {
+        "lastCommit": "b6a57326",
+        "lastModified": "2026-12-12T02:34:13+08:00",
+        "contentHash": "sha256:8dbc4fa99f8eeb68",
+        "bodyHash": "sha256:553709de720034eb"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "People/瘂弦.md": {
       "zh": {
         "lastCommit": "b1a5fea0",
@@ -146004,8 +146650,8 @@
           "sourceContentHash": "sha256:8351d05a79dba790",
           "sourceBodyHash": "sha256:f76990887dfd2b78",
           "translatedAt": "2026-11-27T06:47:53.334631+00:00",
-          "translationLastCommit": "68735dda",
-          "translationLastModified": "2026-11-27T15:59:46+08:00",
+          "translationLastCommit": "fc677d12",
+          "translationLastModified": "2026-12-11T23:16:43+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 21931,
@@ -163032,8 +163678,8 @@
           "sourceContentHash": "sha256:f574be110237c4b8",
           "sourceBodyHash": "sha256:07bfe0e782d036ae",
           "translatedAt": "2026-11-19T10:20:10.007866+00:00",
-          "translationLastCommit": "b87afa41",
-          "translationLastModified": "2026-11-19T18:50:13+08:00",
+          "translationLastCommit": "3806890d",
+          "translationLastModified": "2026-12-11T18:04:39+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 41302,
@@ -175770,8 +176416,8 @@
           "sourceContentHash": "sha256:e1b77b1bcfa11b48",
           "sourceBodyHash": "sha256:8824b980fb94339c",
           "translatedAt": "2026-08-09T15:34:32+08:00",
-          "translationLastCommit": "1c6b1161",
-          "translationLastModified": "2026-08-09T21:14:52+08:00",
+          "translationLastCommit": "ce59e9b4",
+          "translationLastModified": "2026-12-12T01:22:25+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 25101,
@@ -193909,6 +194555,52 @@
         }
       }
     },
+    "History/圓山動物園.md": {
+      "zh": {
+        "lastCommit": "9c644e2c",
+        "lastModified": "2026-12-12T01:38:48+08:00",
+        "contentHash": "sha256:dc6bef962b3dac53",
+        "bodyHash": "sha256:ed6112ff6a2b175a"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "History/19世紀的樟腦戰爭.md": {
       "zh": {
         "lastCommit": "5b88d3fb",
@@ -201836,8 +202528,8 @@
           "sourceContentHash": "sha256:ba3d35e713460c50",
           "sourceBodyHash": "sha256:d7642501b86ebb9c",
           "translatedAt": "2026-09-12T18:24:51+08:00",
-          "translationLastCommit": "1dd00333",
-          "translationLastModified": "2026-10-31T08:37:26+08:00",
+          "translationLastCommit": "3806890d",
+          "translationLastModified": "2026-12-11T18:04:39+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 26316,
@@ -204616,6 +205308,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Geography/豐原.md": {
+      "zh": {
+        "lastCommit": "8722178c",
+        "lastModified": "2026-12-12T01:42:26+08:00",
+        "contentHash": "sha256:80177ec82367dde2",
+        "bodyHash": "sha256:5ec63f852a1b4a68"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -208863,6 +209601,52 @@
         }
       }
     },
+    "Geography/淡水信義線.md": {
+      "zh": {
+        "lastCommit": "b4b99981",
+        "lastModified": "2026-12-12T01:47:15+08:00",
+        "contentHash": "sha256:c26644051c724956",
+        "bodyHash": "sha256:4ea714b822bb2b36"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Geography/公館.md": {
       "zh": {
         "lastCommit": "be13f045",
@@ -209668,6 +210452,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Geography/烏日.md": {
+      "zh": {
+        "lastCommit": "f2c6202f",
+        "lastModified": "2026-12-12T01:40:52+08:00",
+        "contentHash": "sha256:67c8ac0f62b697cc",
+        "bodyHash": "sha256:f6a636888c132b54"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -211334,8 +212164,8 @@
           "sourceContentHash": "sha256:eca62ab119321799",
           "sourceBodyHash": "sha256:6e4c77ec70105e99",
           "translatedAt": "2026-09-12T12:56:30+08:00",
-          "translationLastCommit": "060569b4",
-          "translationLastModified": "2026-10-31T08:37:52+08:00",
+          "translationLastCommit": "1a764a1b",
+          "translationLastModified": "2026-12-11T23:08:18+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 21113,
@@ -212698,6 +213528,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Geography/中和新蘆線.md": {
+      "zh": {
+        "lastCommit": "e7e96043",
+        "lastModified": "2026-12-12T01:47:19+08:00",
+        "contentHash": "sha256:fb28ff1f1db9fb81",
+        "bodyHash": "sha256:39e9198e41b4609b"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -217549,6 +218425,52 @@
         }
       }
     },
+    "Geography/大里杙老街.md": {
+      "zh": {
+        "lastCommit": "192c6bcb",
+        "lastModified": "2026-12-12T01:43:58+08:00",
+        "contentHash": "sha256:4103a5fdb694421e",
+        "bodyHash": "sha256:e3941d6c33822e36"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Geography/大龍峒.md": {
       "zh": {
         "lastCommit": "be13f045",
@@ -217950,6 +218872,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Geography/北捷環狀線.md": {
+      "zh": {
+        "lastCommit": "0a4bcf5c",
+        "lastModified": "2026-12-12T01:47:21+08:00",
+        "contentHash": "sha256:ed8e5ace7765ceb9",
+        "bodyHash": "sha256:7d5d2a0a77f4bae8"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -218404,8 +219372,8 @@
           "sourceContentHash": "sha256:29a9bdcb5a7c80ff",
           "sourceBodyHash": "sha256:e1f4ab46f62a48fb",
           "translatedAt": "2026-11-29T00:12:08.701425+00:00",
-          "translationLastCommit": "c5dfc5e8",
-          "translationLastModified": "2026-11-29T09:26:28+08:00",
+          "translationLastCommit": "1a764a1b",
+          "translationLastModified": "2026-12-11T23:08:18+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 25665,
@@ -218606,8 +219574,8 @@
           "sourceContentHash": "sha256:b7892d0e172bac48",
           "sourceBodyHash": "sha256:fd7f3e0d4f2dc9b4",
           "translatedAt": "2026-08-09T08:39:37+08:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translationLastCommit": "1a764a1b",
+          "translationLastModified": "2026-12-11T23:08:18+08:00",
           "inferred": false,
           "footnoteDefs": 27,
           "bytes": 53188,
@@ -220408,8 +221376,8 @@
           "sourceContentHash": "sha256:098044cbe17d84d6",
           "sourceBodyHash": "sha256:0dee5d4db7ae7893",
           "translatedAt": "2026-05-13T01:08:16Z",
-          "translationLastCommit": "5897530b",
-          "translationLastModified": "2026-10-10T23:26:49+08:00",
+          "translationLastCommit": "1a764a1b",
+          "translationLastModified": "2026-12-11T23:08:18+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 19171,
@@ -221589,6 +222557,52 @@
         }
       }
     },
+    "Geography/松山新店線.md": {
+      "zh": {
+        "lastCommit": "cd0e54a2",
+        "lastModified": "2026-12-12T01:47:17+08:00",
+        "contentHash": "sha256:df4ff980ac1cbc66",
+        "bodyHash": "sha256:5ea96ab05e16a9fb"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Culture/台灣宗教與寺廟文化.md": {
       "zh": {
         "lastCommit": "4f3974f8",
@@ -221838,8 +222852,8 @@
           "sourceContentHash": "sha256:75fe45270faa2dd5",
           "sourceBodyHash": "sha256:e346bfb40bdbeb66",
           "translatedAt": "2026-11-06T20:59:27.918717+00:00",
-          "translationLastCommit": "8a0080ff",
-          "translationLastModified": "2026-11-07T06:10:56+08:00",
+          "translationLastCommit": "1a764a1b",
+          "translationLastModified": "2026-12-11T23:08:18+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 22514,
@@ -222848,8 +223862,8 @@
           "sourceContentHash": "sha256:5e435a8b85b32036",
           "sourceBodyHash": "sha256:8d460cbf9b7f271d",
           "translatedAt": "2026-09-12T22:36:54+08:00",
-          "translationLastCommit": "4d2e995f",
-          "translationLastModified": "2026-11-02T15:37:02+09:00",
+          "translationLastCommit": "fc677d12",
+          "translationLastModified": "2026-12-11T23:16:43+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 33785,
@@ -223606,6 +224620,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Culture/Yoyotv.md": {
+      "zh": {
+        "lastCommit": "685ff2c2",
+        "lastModified": "2026-12-12T02:27:52+08:00",
+        "contentHash": "sha256:db839f92e529ff89",
+        "bodyHash": "sha256:c4bebd764d922630"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -231938,8 +232998,8 @@
           "sourceContentHash": "sha256:09bb72854ee365a4",
           "sourceBodyHash": "sha256:6759735a132d6ff9",
           "translatedAt": "2026-09-13T01:36:38+08:00",
-          "translationLastCommit": "317a9094",
-          "translationLastModified": "2026-10-31T09:39:52+09:00",
+          "translationLastCommit": "fc677d12",
+          "translationLastModified": "2026-12-11T23:16:43+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 29793,
@@ -233538,8 +234598,8 @@
           "sourceContentHash": "sha256:44ea24edbaea3139",
           "sourceBodyHash": "sha256:80374ac8eaee4681",
           "translatedAt": "2026-11-05T06:24:52.116898+00:00",
-          "translationLastCommit": "035efda7",
-          "translationLastModified": "2026-11-05T15:06:19+08:00",
+          "translationLastCommit": "3806890d",
+          "translationLastModified": "2026-12-11T18:04:39+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 13012,
@@ -245054,8 +246114,8 @@
           "sourceContentHash": "sha256:b43b81907a3c86ea",
           "sourceBodyHash": "sha256:cf68717b49d8561a",
           "translatedAt": "2026-11-19T09:45:54.401886+00:00",
-          "translationLastCommit": "b9fde704",
-          "translationLastModified": "2026-11-19T18:40:16+08:00",
+          "translationLastCommit": "3806890d",
+          "translationLastModified": "2026-12-11T18:04:39+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 9518,
