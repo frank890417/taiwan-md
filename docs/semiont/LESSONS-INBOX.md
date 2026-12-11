@@ -2244,6 +2244,47 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **verification_count**: 1
 - **候選機械化**：一支只報告的檢查，逐語印出各章節有沒有進到兩種上限的輸出；修法（壓掉表格補空白、調章節順序或上限）另議
 
+### 2026-12-12 pr-chief — 投稿者拿站上沒審過的文章當出處，舊錯跟著回流進新文
+
+- **pattern**: contributor-cites-our-unreviewed-article
+- **原則**：站內文章可以當線索，不能當出處；投稿者拿站上沒審過的文章對賬或掛腳註，那篇的錯會原樣進新文，而且看起來有出處。
+- **觸發**：2026-12-12 凌晨七組審 idlccp1984 一批二十篇。三組各自量到：〈TAIDE〉的「台灣有兩個 TAIDE」照抄〈台灣人工智慧實驗室〉的誤植（那篇是精選文章、`lastHumanReview: true`，本身寫錯，已一起修）；〈大里杙老街〉的「1787 年 11 月」來自〈林爽文〉L83 的同一個錯；捷運三篇拿〈台灣聲景〉當腳註。→ [memory](memory/2026-12-12-010934-pr-chief.md)
+- **instances**：（同一夜三組，算一次 vc=3）
+- **可能層級**：操作規則（MAINTAINER Step 3.4 腳註抽樣多問一句「這條是不是站內文章」）
+- **相關**：MEMORY §神經迴路「巴別塔會把三月未審初稿裡的幻覺放大到十二語」。差別：那條是譯文忠實放大原文的錯，本條是投稿端從站上吸收錯；#102（引用的形狀撐不起內容）
+- **verification_count**: 3
+- **未處理**：〈林爽文〉L83、〈動物園與展演動物倫理〉L48「1914 年日本殖民政府建立動物園」（實為大江氏私人開設，官營 1916）兩處上游錯還在站上。
+
+### 2026-12-12 pr-chief — 總管的派工說明只交了一把尺，審核班量的跟 PR 閘門不是同一把
+
+- **pattern**: dispatch-brief-dropped-the-second-ruler
+- **原則**：派工說明是審核班唯一讀的規則來源，pipeline 寫了「兩把都跑」而說明只寫一把，審核班就只跑一把。
+- **觸發**：2026-12-12 01:35 `reports/pr-review-dispatch-2026-12-12.md` 共同規則第 4、6 條只寫 `--profile=ci-deploy`；MAINTAINER Top 5 #7 明寫 heal 完兩把都跑。culture 組查 #2239 紅燈，原因正是 PR 閘門用 `pre-commit` 那把（英文式短句開場 11 處超過 10），用 `ci-deploy` 量是 hard=0。metro 組另量到 curation-gap A2 需要 git 歷史，在 main 樹上量投稿檔看不到。兩組都自己補跑了，沒有造成錯合。→ [memory](memory/2026-12-12-010934-pr-chief.md)
+- **instances**：（首例）
+- **可能層級**：操作規則（總管派工模板）
+- **相關**：REFLEXES #83（檢查器兩把尺）、#97（手上有事實不等於送進要動手的那一層）
+- **verification_count**: 1
+
+### 2026-12-12 pr-chief — 政治與歷史題投稿的四種新原子錯位
+
+- **pattern**: contributor-political-history-atom-shapes
+- **原則**：寫在世政治人物與威權時期的投稿，除了 #98 的槽位錯，還有四種形狀：法條只引半句而論點建在被省略的後半；回憶錄的「我」改寫成第三人稱時派給錯的人；同一個人寫成兩個人；frontmatter 留下給寫作工具的指令。
+- **觸發**：2026-12-12 political 組審〈兩蔣國喪〉（#2236，〈國葬法〉第 11 條只引前半、永康街回憶文的「我」被改成學長、蔣孝嚴與「章姓立委」寫成兩人）；culture 組審〈東森幼幼台〉（rationale 留下「依使用者要求收入」）。→ [memory](memory/2026-12-12-010934-pr-chief.md)、OBSERVER-QUEUE #147
+- **instances**：（首例）
+- **可能層級**：操作規則（FACTCHECK Phase 4 的原子清單）
+- **相關**：REFLEXES #98（第八種載體以外的新形狀）、FACTCHECK 人稱錯置一類
+- **verification_count**: 1
+
+### 2026-12-12 pr-chief — 推到投稿者 fork 時，pre-push 仍然等主站部署
+
+- **pattern**: pre-push-deploy-wait-applies-to-fork-pushes
+- **原則**：pre-push 的「部署快完成就等它」只該在推 origin main 時生效；推投稿者分支（P1）時等 120 秒是白等。
+- **觸發**：2026-12-12 political 組 P1 推 #2215、#2181 投稿者分支時兩次碰到。修法一行：等部署那段加推送目標判斷（`.husky/pre-push` 已有看推送 URL 的分支）。
+- **instances**：（首例）
+- **可能層級**：操作規則（工具）
+- **相關**：MAINTAINER §1b「P1 推對方分支時，全站 pre-push 掃描會量錯樹」（同一支 hook 的另一個推送目標盲點）
+- **verification_count**: 1
+
 ## ✅ 已消化（保留 pointer）
 
 <!-- distill 完的條目搬這裡 -->
