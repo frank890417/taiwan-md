@@ -29,7 +29,7 @@ translatedAt: '2026-08-09T12:06:28+08:00'
 # Lễ hội miếu đường và văn hóa đội hình Đài Loan
 
 > **Tóm tắt 30 giây:** Đài Loan có hơn 12.000 miếu đường, mỗi năm tổ chức hàng chục ngàn lễ hội.
-> Ngoạn hành Ma Tổ tại Đại Giáp thu hút 2 triệu người tham gia, tạo ra giá trị kinh tế vượt quá 4 tỉ NDT.
+> Ngoạn hành Ma Tổ tại Đại Giáp thu hút 2 triệu người tham gia, tạo ra giá trị kinh tế vượt quá 4 tỉ Đài tệ.
 > Từ Tám gia tướng truyền từ Phúc kiến, đến Điện âm tam thái tử được sáng tạo từ những năm 1990,
 > lễ hội miếu đường tại Đài Loan kết hợp tín ngưỡng truyền thống với sáng tạo địa phương,
 > tạo thành một hình thái văn hoá dân tục có cả chức năng tôn giáo và đặc điểm kích động tập thể.
@@ -68,7 +68,7 @@ Quần áo là sự kết hợp của truyền thống và hiện đại: kiểu
 
 ## Ngoạn hành Ma Tổ: Ký ức tập thể của đảo quốc
 
-Ngoạn hành Ma Tổ tại Đại Giáp là hoạt động tôn giáo quy mô lớn nhất tại Đài Loan, được Tổ chức UNESCO liệt vào di sản văn hoá phi vật thể của thế giới. Năm 2012, số lượng người tham gia vượt quá 1,2 triệu, nếu tính trung bình mỗi người chi tiêu 2.000 đồng, thì quy mô kinh tế đạt 2,4 tỉ đồng, cộng thêm tiền đầu thánh, phím vàng hiến tặng, chi tiêu dọc đường, tổng giá trị sản xuất vượt quá 4 tỉ đồng.
+Ngoạn hành Ma Tổ tại Đại Giáp là hoạt động tôn giáo quy mô lớn nhất tại Đài Loan, được Tổ chức UNESCO liệt vào di sản văn hoá phi vật thể của thế giới. Năm 2012, số lượng người tham gia vượt quá 1,2 triệu, nếu tính trung bình mỗi người chi tiêu 2.000 Đài tệ, thì quy mô kinh tế đạt 2,4 tỉ Đài tệ, cộng thêm tiền đầu thánh, phím vàng hiến tặng, chi tiêu dọc đường, tổng giá trị sản xuất vượt quá 4 tỉ Đài tệ.
 
 Tín ngưỡng Ma Tổ đối với Đài Loan có ý nghĩa đặc biệt. Từ thế kỷ 17 trở đi, Ma Tổ cùng với di dân Mân Nam phân linh vào Đài Loan, trở thành tín ngưỡng phổ biến. Hiện nay Đài Loan có hơn 870 miếu Ma Tổ, số tín đồ vượt quá 10 triệu người, chiếm gần nửa dân số.
 

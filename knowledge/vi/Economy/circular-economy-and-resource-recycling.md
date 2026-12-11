@@ -136,7 +136,7 @@ Eco-hóa khu công nghiệp thông qua trao đổi chất thải, sử dụng n�
 2. Rà soát tài nguyên chiến lược và then chốt của Đài Loan, thúc đẩy sử dụng nội địa tuần hoàn
 3. Xây dựng thương hiệu xanh cho Đài Loan: thiết lập cơ chế quản lý nguyên liệu tái chế, áp dụng truy xuất số cho sản phẩm
 
-**Kết quả có thể kiểm chứng**: Năm 2024, lượng rác thải được thu hồi và quy đổi thành nguyên liệu đạt 154 triệu kg, tỷ lệ thu hồi chất thải thường ngày đạt 58,55%, tổng giá trị mua sắm xanh của chính phủ vượt 89,1 tỷ đồng[^4][^11]。
+**Kết quả có thể kiểm chứng**: Năm 2024, lượng rác thải được thu hồi và quy đổi thành nguyên liệu đạt 154 triệu kg, tỷ lệ thu hồi chất thải thường ngày đạt 58,55%, tổng giá trị mua sắm xanh của chính phủ vượt 89,1 tỷ Đài tệ[^4][^11]。
 
 ### Đổi mới pháp lý
 
@@ -178,13 +178,13 @@ Thách thức về công nghệ tập trung vào việc tách các vật liệu 
 
 ### Tầm nhìn mục tiêu năm 2030
 
-Bộ Môi trường coi kinh tế tuần hoàn như một ngành công nghiệp để phát triển: theo báo cáo rà soát năm 2026, doanh thu công nghiệp kinh tế tuần hoàn của Đài Loan đạt khoảng 168,8 tỷ đồng, với hơn 100.000 người lao động, và chính phủ thông qua mua sắm xanh ưu tiên sử dụng sản phẩm đáp ứng nguyên tắc kinh tế tuần hoàn[^12]。 Mục tiêu chất lượng là xây dựng một xã hội tuần hoàn hoàn chỉnh, đào tạo nhân lực kinh tế tuần hoàn và trở thành trung tâm kinh tế tuần hoàn khu vực Thái Bình Dương.
+Bộ Môi trường coi kinh tế tuần hoàn như một ngành công nghiệp để phát triển: theo báo cáo rà soát năm 2026, doanh thu công nghiệp kinh tế tuần hoàn của Đài Loan đạt khoảng 168,8 tỷ Đài tệ, với hơn 100.000 người lao động, và chính phủ thông qua mua sắm xanh ưu tiên sử dụng sản phẩm đáp ứng nguyên tắc kinh tế tuần hoàn[^12]。 Mục tiêu chất lượng là xây dựng một xã hội tuần hoàn hoàn chỉnh, đào tạo nhân lực kinh tế tuần hoàn và trở thành trung tâm kinh tế tuần hoàn khu vực Thái Bình Dương.
 
 ## Kết luận
 
 Hành trình phát triển của nền kinh tế tuần hoàn tại Đài Loan là một câu chuyện biến đổi từ "cuộc chiến chất thải" sang "mẫu tuần hoàn". Trong hơn 30 năm, thông qua sự dẫn dắt của chính sách, đổi mới công nghệ của doanh nghiệp và sự tham gia rộng rãi của người dân, Đài Loan đã xây dựng hệ thống tuần hoàn tài nguyên hàng đầu thế giới, không chỉ giải quyết vấn đề chất thải mà còn tạo ra giá trị kinh tế mới.
 
-Đài Loan đi từ "cuộc chiến chất thải" đến thành lập Cơ quan Tài nguyên Tuần hoàn, sau hơn 30 năm tích lũy chính sách, tỷ lệ thu hồi chất thải thường ngày tăng từ con số hàng chục phần trăm lên gần sáu phần mười. Bài học cốt lõi trong quá trình này là: cơ chế khuyến khích (hệ thống "bốn trong một") hiệu quả hơn là truyền thông; trách nhiệm sản xuất kéo dài giúp doanh nghiệp đưa chi phí thu hồi vào giai đoạn thiết kế; và công nghệ đốt chất thải phát điện biến "khoảng cách cuối cùng" thành tài sản năng lượng. Từ mức doanh thu 168,8 tỷ đồng đến mục tiêu "nghìn tỷ đồng" theo lời Bộ trưởng Bộ Môi trường[^12], thử thách là liệu Đài Loan có thể biến tích lũy công nghệ 30 năm thành một mô hình công nghiệp có thể xuất khẩu.
+Đài Loan đi từ "cuộc chiến chất thải" đến thành lập Cơ quan Tài nguyên Tuần hoàn, sau hơn 30 năm tích lũy chính sách, tỷ lệ thu hồi chất thải thường ngày tăng từ con số hàng chục phần trăm lên gần sáu phần mười. Bài học cốt lõi trong quá trình này là: cơ chế khuyến khích (hệ thống "bốn trong một") hiệu quả hơn là truyền thông; trách nhiệm sản xuất kéo dài giúp doanh nghiệp đưa chi phí thu hồi vào giai đoạn thiết kế; và công nghệ đốt chất thải phát điện biến "khoảng cách cuối cùng" thành tài sản năng lượng. Từ mức doanh thu 168,8 tỷ Đài tệ đến mục tiêu "nghìn tỷ Đài tệ" theo lời Bộ trưởng Bộ Môi trường[^12], thử thách là liệu Đài Loan có thể biến tích lũy công nghệ 30 năm thành một mô hình công nghiệp có thể xuất khẩu.
 
 ## Tài liệu tham khảo
 
@@ -210,4 +210,4 @@ Hành trình phát triển của nền kinh tế tuần hoàn tại Đài Loan l
 
 [^11]: [Chính phủ nhà nước — Thúc đẩy Kinh tế Tuần hoàn — Tạo ra lợi ích kinh tế và môi trường đôi bên thắng lợi](https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/12c0a2b8-485d-49d7-ba9e-a9a10b82828e) — Kế hoạch Thúc đẩy Tái chế và Tái sử dụng Tài nguyên (2008–2010) tập trung vào bốn chiến lược: sản xuất, tiêu dùng, thu hồi, tuần hoàn. "Tỷ lệ thu hồi rác của Đài Loan hiện là 58%, xếp hạng thứ ba thế giới" (tháng 3 năm 2008).
 
-[^12]: [Báo cáo Kinh tế — Doanh thu kinh tế tuần hoàn của Đài Loan đạt 168,8 tỷ đồng, Phạm Kỵ Minh: Tăng khuyến khích mới là chìa khóa thúc đẩy phát triển ngành công nghiệp](https://money.udn.com/money/story/7307/9431219) — Ngày 9 tháng 4 năm 2026: "Doanh thu công nghiệp kinh tế tuần hoàn của Đài Loan đạt khoảng 168,8 tỷ đồng", với hơn 100.000 người lao động. Chính phủ thông qua mua sắm xanh ưu tiên sử dụng sản phẩm đáp ứng nguyên tắc kinh tế tuần hoàn.
+[^12]: [Báo cáo Kinh tế — Doanh thu kinh tế tuần hoàn của Đài Loan đạt 168,8 tỷ Đài tệ, Phạm Kỵ Minh: Tăng khuyến khích mới là chìa khóa thúc đẩy phát triển ngành công nghiệp](https://money.udn.com/money/story/7307/9431219) — Ngày 9 tháng 4 năm 2026: "Doanh thu công nghiệp kinh tế tuần hoàn của Đài Loan đạt khoảng 168,8 tỷ Đài tệ", với hơn 100.000 người lao động. Chính phủ thông qua mua sắm xanh ưu tiên sử dụng sản phẩm đáp ứng nguyên tắc kinh tế tuần hoàn.

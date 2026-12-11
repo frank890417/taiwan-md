@@ -1,6 +1,6 @@
 ---
 title: 'Bảng bài: Từ câu lạc bộ quân đội Mỹ đến sáu huy chương vàng tại Asiad Bắc Bang: Sự lên và xuống cũng như di sản của bóng bảy trượt trên Đài Loan'
-description: 'Vào những năm 1990, bóng bảy trượt là môn thể thao nghiện ngút nhất trên Đài Loan. Nhờ phát minh riêng "kỹ thuật bóng trượt phi thuyền" (UFO Ball), Đài Loan đạt được sáu huy chương vàng tại Asiad Bắng 1998, với hơn 600 cửa hàng bóng trượt trên toàn đảo, và doanh thu hàng ngày lên tới 300.000 đồng.'
+description: 'Vào những năm 1990, bóng bảy trượt là môn thể thao nghiện ngút nhất trên Đài Loan. Nhờ phát minh riêng "kỹ thuật bóng trượt phi thuyền" (UFO Ball), Đài Loan đạt được sáu huy chương vàng tại Asiad Bắng 1998, với hơn 600 cửa hàng bóng trượt trên toàn đảo, và doanh thu hàng ngày lên tới 300.000 Đài tệ.'
 date: 2026-06-27
 category: 'Lifestyle'
 tags:
@@ -34,7 +34,7 @@ translatedAt: '2026-09-19T01:37:22+08:00'
 
 Năm 1946, sau khi chiến tranh thế giới thứ hai kết thúc, quân đội Mỹ đóng ở Đài Loan đã mang bóng bảy trượt đến khu vực quân sự Bắc Tp. và câu lạc bộ "Bạn bè Trung Hoa" ở Đài Bắc. [^13] Lúc đó, đây là môn thể thao chỉ dành cho các quan lãnh đạo và nhân vật nổi tiếng. Năm 1963, cửa hàng bóng bảy trượt đầu tiên tư nhân ở Đài Bắng — "Cửa hàng Bóng bảy trượt Vinh Dự" — khai mạc trên phố Tây Đông, Đài Bắc (hiện nay là cửa hàng Đời sống Đức Tâm ở phía nam), đánh dấu sự bước vào không gian công cộng của bóng bảy trượt. [^13]
 
-Trong thời đó, sự "quý" của bóng bảy trượt là rất cụ thể: một trận bóng tốn 20 đồng, trong khi một bát mì bò chỉ cần 3 đồng, và lương tháng của những người mới ra trường chỉ khoảng 1.200 đồng. [^13] Nói cách khác, chơi hai trận bóng đã tốn hết một ngày lương. Đến năm 1966, khi cửa hàng bóng bảy trượt Trường Thượng khai mạc với 70 triệu đồng, sở hữu 36 đường trượt tự động, thì thực sự mở ra một chương lịch sử lớn lao cho bóng bảy trượt trên Đài Loan. [^12][^13]
+Trong thời đó, sự "quý" của bóng bảy trượt là rất cụ thể: một trận bóng tốn 20 Đài tệ, trong khi một bát mì bò chỉ cần 3 Đài tệ, và lương tháng của những người mới ra trường chỉ khoảng 1.200 Đài tệ. [^13] Nói cách khác, chơi hai trận bóng đã tốn hết một ngày lương. Đến năm 1966, khi cửa hàng bóng bảy trượt Trường Thượng khai mạc với 70 triệu Đài tệ, sở hữu 36 đường trượt tự động, thì thực sự mở ra một chương lịch sử lớn lao cho bóng bảy trượt trên Đài Loan. [^12][^13]
 
 ## Sự xuất hiện của bóng trượt phi thuyền: Cách sống trên "con đường hỏng hóc"
 
@@ -44,11 +44,11 @@ Bóng trượt phi thuyền (UFO Ball) yêu cầu cầu thủ hướng bàn tay 
 
 📝 Ghi chú của người biên tập: Bóng trượt phi thuyền là con đường sống do người Đài Loan tự tay tạo ra trong hoàn cảnh thiếu hụt nguồn lực, bằng sự sáng tạo và kiên cường.
 
-## Asiad Bắng 1998: Thời kỳ hoàng kim với doanh thu 300.000 đồng/ngày
+## Asiad Bắng 1998: Thời kỳ hoàng kim với doanh thu 300.000 Đài tệ/ngày
 
 Năm 1998, Asiad Bắng trở thành khoảnh khắc rực rỡ nhất trong lịch sử bóng bảy trượt Đài Loan. Đoàn Đài Bắng đoạt được 19 huy chương vàng, trong đó bóng bảy trượt đóng góp 6 huy chương, bao gồm cả các trận đấu đơn nam, đôi, ba người và năm người. [^5] Giải nhất môn bóng bảy trượt đơn nam tại lúc ấy, Ngô Phú Long, còn nhận được thư chúc mừng từ Phó Tổng thống. [^6]
 
-Mức độ sôi động này được phản ánh rõ rệt trong số liệu kinh tế: Đầu tư vào một cửa hàng với 30 đường trượt tốn khoảng 30 triệu đồng, nhưng trong những năm 1990, doanh thu hàng ngày có thể lên tới 200.000–300.000 đồng, và thời gian hoàn vốn chỉ mất một năm. [^13] Trong cửa hàng, thường thấy trò chơi "bình đỏ" — nếu bình đỏ xuất hiện ở vị trí số 1 và đạt được tất cả, trận đấu sẽ miễn phí hoặc tặng quà. [^13] Những cửa hàng bóng bảy trượt không chỉ là nơi thi đấu, mà còn là trung tâm xã hội hoạt động 24 giờ không ngừng. [^8]
+Mức độ sôi động này được phản ánh rõ rệt trong số liệu kinh tế: Đầu tư vào một cửa hàng với 30 đường trượt tốn khoảng 30 triệu Đài tệ, nhưng trong những năm 1990, doanh thu hàng ngày có thể lên tới 200.000–300.000 Đài tệ, và thời gian hoàn vốn chỉ mất một năm. [^13] Trong cửa hàng, thường thấy trò chơi "bình đỏ" — nếu bình đỏ xuất hiện ở vị trí số 1 và đạt được tất cả, trận đấu sẽ miễn phí hoặc tặng quà. [^13] Những cửa hàng bóng bảy trượt không chỉ là nơi thi đấu, mà còn là trung tâm xã hội hoạt động 24 giờ không ngừng. [^8]
 
 ## Công chúa bóng trượt phi thuyền: Từng Tốt Nhiên và sự kết thúc của thời đại
 

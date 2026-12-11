@@ -57,17 +57,17 @@ Viện Hành pháp, Cục Tin Tức Tin Tức năm Dân Quốc 77 sửa đổi "
 
 ## Một vé một trăm ngàn: Sự sang trọng mà học sinh có thể trả được
 
-Ảnh từ năm 1988 do hệ thống báo Liên Hợp Quốc khám phá, một cặp tình nhân trẻ co ro trong ghế dài của phòng vệ sinh MTV, trên bàn có hai cốc nước uống và một cái ti vi ống cathode [^11]. Bản tổng hợp của báo thời gian giải thích rõ giá cả thời ấy: "Một vé 100 ngàn đồng để tận hưởng không gian riêng tư", đây gần như là lần duy nhất mà sinh viên có thể trả được vì "không gian cá nhân" tiêu dùng [^11].
+Ảnh từ năm 1988 do hệ thống báo Liên Hợp Quốc khám phá, một cặp tình nhân trẻ co ro trong ghế dài của phòng vệ sinh MTV, trên bàn có hai cốc nước uống và một cái ti vi ống cathode [^11]. Bản tổng hợp của báo thời gian giải thích rõ giá cả thời ấy: "Một vé 100 Đài tệ để tận hưởng không gian riêng tư", đây gần như là lần duy nhất mà sinh viên có thể trả được vì "không gian cá nhân" tiêu dùng [^11].
 
 Tấm ảnh được chụp bởi ký giả báo Liên Hợp Quốc Trần Bình Côn tháng 9 năm 1988, sau này trở thành hình ảnh đại diện cho từ khóa "Trung Tâm Xem Phim MTV" trong cơ sở dữ liệu báo thời gian [^12]. Nó giải thích một điều thường bị bỏ qua—MTV không bao giờ chỉ bán phim, nó bán "quyền riêng tư rẻ". Rạp chiếu phim vé 150 ngàn, khách sạn tối chừng vài trăm ngàn, MTV dùng tấm ván ba lớp để đẩy chi phí xuống dưới cùng, chính xác là vừa vặn với tiền túi của học sinh trung học và đại học sinh.
 
-📝 **Ghi chú của nhà tuyển dụng**: Những người viết lịch sử ngành công nghiệp thích nói về Điều 301 năm 1992, nhưng đối với những học sinh trung học thời ấy, cuộc cách mạng thực sự của MTV không nằm ở bản quyền, mà ở giá cả. Trong những năm 1980 ở Đài Loan, được bố mẹ quản lý, tiền tiêu vặt có hạn, ký túc xá canh phòng nghiêm ngặt, "100 ngàn đồng để mở hai tiếng cửa" là một giao dịch khó lặp lại. Sự nổi lên sau này của KTV, quán net, khách sạn ôtô, những rạp chiếu phim nhỏ riêng tư, về cơ bản, tất cả đều lặp lại giao dịch này.
+📝 **Ghi chú của nhà tuyển dụng**: Những người viết lịch sử ngành công nghiệp thích nói về Điều 301 năm 1992, nhưng đối với những học sinh trung học thời ấy, cuộc cách mạng thực sự của MTV không nằm ở bản quyền, mà ở giá cả. Trong những năm 1980 ở Đài Loan, được bố mẹ quản lý, tiền tiêu vặt có hạn, ký túc xá canh phòng nghiêm ngặt, "100 Đài tệ để mở hai tiếng cửa" là một giao dịch khó lặp lại. Sự nổi lên sau này của KTV, quán net, khách sạn ôtô, những rạp chiếu phim nhỏ riêng tư, về cơ bản, tất cả đều lặp lại giao dịch này.
 
 ## Hệ Mặt Trời hạ cửa kính: "Mùa xuân lạnh nhất" năm 1992
 
 Ngày 30 tháng 4 năm 1992, chính phủ Mỹ đặt Đài Loan vào "danh sách ưu tiên trả đũa Điều 301 đặc biệt" [^2]. Đối với những chủ cửa hàng MTV, đây là một nhát chém chết người—những bộ phim không được phép của tám hãng phim lớn Mỹ mà họ sống dựa trên đó, tất cả phải gỡ bỏ; những bộ phim không được phép bên ngoài tám hãng lớn, cũng bị chính phủ quét sạch "gần như sạch bóp" [^2].
 
-Ký giả tạp chí Quang Hoa mô tả Trung Tâm Xem Phim Kim Tia của tháng 5: những kệ phim có hơn một nghìn cuộn phim giờ chỉ còn lại khoảng một trăm, vài nam nữ mô tả là học sinh khám phá, "vai vai, quay người bỏ đi" [^2]. Chủ cửa hàng "Ảnh Lư" Liu Qiongsen cầu cứu: "Chúng tôi gần như không thể sống được nữa", thu nhập hàng tháng giảm 600.000 NDT mới [^2].
+Ký giả tạp chí Quang Hoa mô tả Trung Tâm Xem Phim Kim Tia của tháng 5: những kệ phim có hơn một nghìn cuộn phim giờ chỉ còn lại khoảng một trăm, vài nam nữ mô tả là học sinh khám phá, "vai vai, quay người bỏ đi" [^2]. Chủ cửa hàng "Ảnh Lư" Liu Qiongsen cầu cứu: "Chúng tôi gần như không thể sống được nữa", thu nhập hàng tháng giảm 600.000 Đài tệ [^2].
 
 Và phản ứng của "Trung Tâm Xem Phim Hệ Mặt Trời", thủ lĩnh ngành MTV, còn mạnh mẽ hơn—trực tiếp hạ cửa kính, dán thông báo "Thanh lý chuyển nhượng". Tổng giám đốc Vũ Văn Trung nổi cơn thịnh nộ nói, muốn "kiện tám hãng phim vì xâm phạm quyền tồn tại" [^2]. Luật sư Trương Tĩnh cảnh báo thời ấy: "Những chủ cửa hàng MTV một tâm muốn hợp pháp hóa, nếu tình huống khách quan không cho phép, tôi nghĩ rất nhiều chủ cửa hàng có thể sẽ đi vào lối tối" [^2].
 
@@ -125,7 +125,7 @@ Câu cuối cùng của bài "Buồn Bã MTV" của tạp chí Quang Hoa năm 19
 
 [^10]: [Hệ Mặt Trời MTV, Và Tạp Chí Phim "Tác Động" (Hoàng Triết Bân)](https://disp.cc/b/163-9Q9E) — Disp BBS Gossiping Tấm Bìa Tái Đăng, 2017. Tái Đăng Bài Viết Khúc Dearciao Blog 2013, Hồi Ức Lại Vai Trò Kép Mà Hệ Mặt Trời MTV Và Tạp Chí Phim "Tác Động" Đóng Vai Trò Trong Vòng Tròn Yêu Phim Đài Loan Thập Niên 1980-90.
 
-[^11]: [80 Năm La Mãn! Sinh Viên Tộc Yêu Thích Hẹn Hò MTV 100 Đồng Tận Hưởng Không Gian Riêng Tư!](https://time.udn.com/udntime/story/122390/6450528) — Hệ Thống Báo Liên Hợp Quốc Báo Thời Gian, 2025-09-08. Tổng Hợp Cảnh Hình Âm Thanh Hình Ảnh MTV Năm 1988 Và Giá Tiêu Dùng "100 Đồng Tận Hưởng Không Gian Riêng Tư" Của Sinh Viên Tộc.
+[^11]: [80 Năm La Mãn! Sinh Viên Tộc Yêu Thích Hẹn Hò MTV 100 Đài tệ Tận Hưởng Không Gian Riêng Tư!](https://time.udn.com/udntime/story/122390/6450528) — Hệ Thống Báo Liên Hợp Quốc Báo Thời Gian, 2025-09-08. Tổng Hợp Cảnh Hình Âm Thanh Hình Ảnh MTV Năm 1988 Và Giá Tiêu Dùng "100 Đài tệ Tận Hưởng Không Gian Riêng Tư" Của Sinh Viên Tộc.
 
 [^12]: [【Ảnh Cổ Điển Báo Thời Gian】Trung Tâm Xem Phim MTV](https://time.udn.com/udntime/story/122835/7651167) — Hệ Thống Báo Liên Hợp Quốc Cơ Sở Dữ Liệu Ảnh Cổ Điển Báo Thời Gian. Lưu Trữ Hình Ảnh Tiêu Biểu Được Chụp Lúc 1988 Bởi Ký Giả Báo Liên Hợp Quốc Tại Trung Tâm Xem Phim MTV, Đóng Vai Trò Là Lưu Trữ Hình Ảnh Của Văn Hoá Phòng Vệ Sinh Thập Niên 1980.
 
