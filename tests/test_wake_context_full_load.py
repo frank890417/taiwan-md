@@ -38,3 +38,14 @@ def test_line_reports_both_numbers_and_missing_files(tmp_path):
     line = wc.full_mode_load_line(repo=tmp_path, wake_lines=1000)
     assert "~1,880 行" in line and "4,000 行" in line and "2.1 倍" in line
     assert "ANATOMY.md" in line  # 清單裡不存在的檔要點名，不靜默略過
+
+
+def test_read_cost_line_counts_pages_and_names_the_biggest_section():
+    """讀取成本行（2026-12-13 self-evolve）：一段大過單頁上限時頁數要 ≥2，且點名那一段。"""
+    big = "\n".join("神經迴路的一行教訓" * 20 for _ in range(200))  # 約 36K token
+    text = f"════════ 🧬 wake:neural ════\n{big}\n════════ 🧬 wake:handoff ════\n短\n"
+    line = wc.read_cost_line(text, budget=25_000)
+    assert "至少 2 頁" in line
+    assert "neural" in line.split("最大段：")[1]
+    small = wc.read_cost_line("════════ 🧬 wake:handoff ════\n短\n", budget=25_000)
+    assert "至少 1 頁" in small

@@ -498,7 +498,45 @@ def render_block(name, body):
     return f"\n{'═' * 8} 🧬 wake:{name} {'═' * 8}\n{body}"
 
 
-def selftest_lines(checks, tax, wake_lines=0):
+READ_PAGE_TOKENS = 25_000  # Read 工具單頁約 25K token 的上限（MEMORY §神經迴路 Full mode 條延伸段）
+
+
+def est_tokens(text):
+    """粗估 token：CJK／全形字約 1 字 1 token，其餘約 4 bytes 1 token。只拿來比大小，不當帳。"""
+    wide = sum(1 for ch in text if ord(ch) >= 0x2E80)
+    narrow = len(text.encode("utf-8")) - wide * 3
+    return wide + max(narrow, 0) // 4
+
+
+def read_cost_line(file_text, budget=READ_PAGE_TOKENS):
+    """讀取成本（2026-12-13 self-evolve，源 LESSONS `full-read-gate-larger-than-the-reader` vc=4）：
+    §1.3 要求讀到 wake:END、禁節選，而甦醒檔本身已大過單頁上限好幾倍；當班要開讀才知道
+    付不付得起。這行在開讀前把「要幾頁、最大的一段多大」印出來，分級輸出仍是待決的設計。"""
+    pages, cur, big_lines = 1, 0, 0
+    for line in file_text.split("\n"):
+        t = est_tokens(line) + 1
+        if t > budget:
+            big_lines += 1
+        if cur + t > budget and cur:
+            pages, cur = pages + 1, 0
+        cur += t
+    total = est_tokens(file_text)
+    secs, name, buf = {}, None, []
+    for line in file_text.split("\n"):
+        if line.startswith("════════ 🧬 wake:"):
+            if name:
+                secs[name] = est_tokens("\n".join(buf))
+            name, buf = line.split("wake:")[1].split(" ")[0], []
+        else:
+            buf.append(line)
+    top = sorted(secs.items(), key=lambda kv: -kv[1])[:2]
+    top_s = "、".join(f"{k} ≈{v // 1000}K" for k, v in top)
+    warn = f"；{big_lines} 行單行就超過一頁" if big_lines else ""
+    return (f"🧾 讀取成本（估）≈ {total // 1000}K token，以單頁 {budget // 1000}K 計至少 {pages} 頁"
+            f"（最大段：{top_s}{warn}）。付不起就照實寫讀到哪一段，分級輸出待決（LESSONS §Defer ship-queue）")
+
+
+def selftest_lines(checks, tax, wake_lines=0, read_cost=""):
     lines = [f"\n{'═' * 8} 🧬 wake:selftest {'═' * 8}"]
     lines += [("✅ " if ok else "⚠️ ") + msg for ok, msg in checks]
     if tax:
@@ -509,6 +547,8 @@ def selftest_lines(checks, tax, wake_lines=0):
             lines.append(full_mode_load_line(wake_lines=wake_lines))
         except Exception as e:  # 資訊行壞掉不可以拖垮體檢
             lines.append(f"📦 Full 補載清單算不出來（{type(e).__name__}）")
+        if read_cost:
+            lines.append(read_cost)
     warns = [msg for ok, msg in checks if not ok]
     lines.append("⚠️ 有帶病訊號：甦醒時說出來，不要靜默帶病工作" if warns
                  else f"✅ 取數健康：{len(checks)} 項體檢全綠")
@@ -559,7 +599,12 @@ def main():
         body = sections.get(name)
         tax[name] = len((body or "").encode("utf-8"))
         payload += render_block(name, body)
-    payload += "\n".join(selftest_lines(checks, tax, payload.count("\n"))) + "\n"
+    draft = payload + "\n".join(selftest_lines(checks, tax, payload.count("\n"))) + "\n"
+    try:
+        read_cost = read_cost_line(draft)
+    except Exception as e:  # 資訊行壞掉不可以拖垮體檢
+        read_cost = f"🧾 讀取成本算不出來（{type(e).__name__}）"
+    payload += "\n".join(selftest_lines(checks, tax, payload.count("\n"), read_cost)) + "\n"
     n_secs = len(ALL_SECTIONS)  # 內容段 + selftest 段
     sentinel = (f"{'═' * 8} 🧬 wake:END — {n_secs} 段 / "
                 f"{len(payload.encode('utf-8')):,} bytes ═{'═' * 7}")
@@ -594,7 +639,7 @@ def main():
     print("段落地圖（檔內行號，Review/Write mode 跳讀用）：")
     for name, (s, e) in ranges.items():
         print(f"  L{s:04d}-L{e:04d}  {name}")
-    for l in selftest_lines(checks, tax, file_text.count("\n")):
+    for l in selftest_lines(checks, tax, file_text.count("\n"), read_cost):
         print(l)
     return 2 if warns_of(checks) else 0
 

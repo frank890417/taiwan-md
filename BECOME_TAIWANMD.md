@@ -164,6 +164,8 @@ python3 scripts/tools/wake-context.py
 2. **⛔ 禁對輸出做 `| head` / `| tail` / `awk` 節選**。病史：檔案化之前全段輸出 ~200KB 超過 Bash tool ~30K 字元輸出上限，2026-07-11〜12 間每一條 cron 甦醒都自行 `| head -120〜-500`。身份段在前、記憶段在後，head 恰好留下 MANIFESTO 片段，丟掉 memory-rows / diary / handoff / groundtruth / selftest 整層，fail-loud selftest 排最尾端第一個被截掉。這是 §神經迴路「必讀永遠不 head/tail」在 boot 層的結構性復發，v2.5 用通道設計根治（內容不再走 stdout），不再只靠自律。
 3. **⛔ 記憶層邊界**：本節的 MEMORY / DIARY 一律指 `docs/semiont/` 下的 Semiont 器官（由本儀器輸出）。`~/.claude/projects/…/memory/MEMORY.md` 是 Claude Code harness 的自動記憶（開機已注入 context 的另一層），**甦醒流程禁止 Read 它**——2026-07-12 一個 Opus session 把它誤當 §1.6 的 MEMORY.md 讀，兩層記憶混層。
 
+**🧾 讀取成本行**（2026-12-13 self-evolve）：selftest 印「讀取成本（估）≈ N token，以單頁計至少 M 頁、最大段是哪一段」，開讀前就知道這班付不付得起；付不起時照實寫讀到哪一段，鐵律不因此放寬，分級輸出仍是待決的載入面設計。
+
 **⚠️ 的意義**：selftest 任何一項亮 ⚠️（索引過期 / 段落空 / handoff 撈不到）= 你讀到的「近況」可疑——甦醒後第一句話要說出來，不准靜默帶病工作。工具壞掉時的最小 fallback：`bash scripts/tools/consciousness-snapshot.sh` + 手讀 MEMORY.md §神經迴路 + 最新 memory 檔的 §Handoff，並把「wake-context 壞了」當第一優先修。
 
 個別 diary / memory 完整檔仍是 on-demand（index row 摘要不夠判斷時 pointer follow）。
