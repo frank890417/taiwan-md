@@ -83,13 +83,17 @@ interface Props {
   /**
    * Query keys whose values get written into the page_title GA4 receives
    * (the visible <title> is untouched). For shell pages where one URL path
-   * serves many different contents chosen by a query parameter — /embed/?p=…,
-   * /map/?route=…, /companies/?industry=… — so GA reports stop lumping them
-   * under one title. Values present in the URL are appended in this order as
-   * " · key=value" before the " | Taiwan.md" brand suffix
-   * (scripts/tools/fetch-ga4.py strips them back when it needs the page's own
-   * title). Only list keys that pick content; never keys that carry what a
-   * reader typed (search ?q=, calculator inputs).
+   * serves many different contents chosen by a query parameter (/embed/?p=…)
+   * so GA reports stop lumping them under one title. Values present in the URL
+   * are appended in this order as " · key=value" before the " | Taiwan.md"
+   * brand suffix (scripts/tools/fetch-ga4.py strips them back when it needs the
+   * page's own title). Only list keys that pick content; never keys that carry
+   * what a reader typed (search ?q=, calculator inputs).
+   *
+   * The title is fixed once, at load. Don't use this on a page that rewrites its
+   * own URL with history.replaceState/pushState (/map/, /companies/): GA then
+   * sends a second page_view with the new URL but still the landing title
+   * (measured 2026-12-13 on /companies/?industry=24 → 25).
    */
   gaTitleQueryKeys?: string[];
 }
@@ -362,7 +366,7 @@ const cfBeaconToken = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
       gtag('js', new Date());
       (function () {
         var cfg = {};
-        // 靠查詢參數換內容的殼頁（/embed/?p=…、/map/?route=…）：頁面用
+        // 靠查詢參數換內容的殼頁（/embed/?p=…）：頁面用
         // gaTitleQueryKeys 宣告哪些參數決定內容，網址上有的值依序接成
         // 「 · key=value」放在品牌後綴前。只改 GA 收到的標題，分頁上的 <title> 不動。
         // 要在 config 之前定好：config 送出的 page_view 與之後的事件都用這個標題
