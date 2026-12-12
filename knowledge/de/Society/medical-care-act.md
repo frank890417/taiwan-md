@@ -43,10 +43,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/醫療法.md'
-sourceCommitSha: 'f968b88fb5'
-sourceContentHash: 'sha256:65167019e1cc608b'
-sourceBodyHash: 'sha256:3559546ba11e55b0'
-translatedAt: '2026-12-07T02:54:16.053095+00:00'
+sourceCommitSha: '4d313dbbaa'
+sourceContentHash: 'sha256:1baad3152ab15d23'
+sourceBodyHash: 'sha256:a23b59edb8a28a66'
+translatedAt: '2026-12-12T19:43:56.573332+00:00'
 ---
 
 > **30-Sekunden-Überblick**: Das Medizinische Gesetz regelt nicht den einzelnen Arzt (das tut das Ärztegesetz von 1943) und auch nicht die Krankenversicherungsleistungen (dafür ist das Krankenversicherungsgesetz von 1994 zuständig), sondern wie Institutionen wie **Krankenhäuser, Kliniken und medizinische juristische Personen** existieren, werben, organisieren und Streitigkeiten beilegen. Der vollständige Text mit 91 Artikeln wurde 1986 veröffentlicht; 2004 erfolgte eine umfassende Überarbeitung auf 123 Artikel, um das System der „medizinischen juristischen Personen“ einzuführen. 2017 wurde Artikel 82 geändert, um die strafrechtliche Haftung von Ärzten an „doppelte Voraussetzungen“ zu knüpfen, und im Mai 2026 wurde das Pflege-Patienten-Verhältnis gesetzlich verankert. Doch in den vier Jahrzehnten sah die Realität der in Artikel 1 formulierten Zielsetzung „Förderung einer gesunden Entwicklung des Gesundheitswesens“ anders aus: 83 % der Krankenhäuser und 74 % der Betten befinden sich in privater Hand, die Fluktuation bei Notärzten ist zwei- bis dreimal höher als in den USA, und Pflegekräfte kündigen in Scharen – erst kurz vor dem Zusammenbruch des Systems hat das Parlament das Pflege-Patienten-Verhältnis gesetzlich festgeschrieben.
@@ -332,17 +332,17 @@ Im Jahr 2019 veröffentlichte die Influencerin „Li Ke Tai Tai“ auf YouTube e
 
 Doch die Ressourcen der Strafverfolgungsbehörden können mit der Anzahl der Verstöße niemals Schritt halten. In einer Reportage über die Verteilung des ärztlichen Personals wurde darauf hingewiesen, dass in ganz Taiwan innerhalb von drei Jahren etwa 300 neue Selbstzahler-Kliniken hinzugekommen sind[^58]. Die Expansionsgeschwindigkeit des Schönheitsmedizin-Marktes übersteigt die Kapazitätsgrenzen der Inspektionskräfte bei weitem. Online-Plattformen wie Instagram, Threads, Douyin und Xiaohongshu bringen mit jedem neuen Medium neue Werbevarianten hervor. Das Ministerium für Gesundheit und Soziales hat die Verwaltungsvorschriften zur „Bereitstellung medizinischer Informationen über das Internet“ in den Jahren 2017 und 2021 mehrfach aktualisiert, doch in diesem Wettlauf zwischen Recht und Markt hinkt das Gesetz ständig hinterher.
 
-## Die medizinische Zweiteilung in ländlichen Gebieten: 508 Patienten pro Arzt vs. 10.000 Menschen
+## Doppelte medizinische Versorgung in ländlichen Gebieten: 508 Einwohner pro Arzt vs. 10.000
 
-Artikel 1, Absatz 2 des Medizinischen Gesetzes schreibt eine „angemessene Verteilung der medizinischen Ressourcen“ vor. Die tatsächliche Verteilung lässt sich durch folgende Zahlen verdeutlichen:
+Artikel 1 des Medizinischen Gesetzes schreibt die „angemessene Verteilung medizinischer Ressourcen“ als legislativen Zweck fest. Die tatsächliche Verteilungssituation wird durch eine Reihe von Zahlen verdeutlicht:
 
-Im landesweiten Durchschnitt versorgt ein Arzt 508 Personen. In einigen ländlichen Gemeinden (wie Fuxing in Changhua, Jinsha und Jinning in Kinmen) versorgt jedoch ein einzelner Arzt über 10.000 Menschen[^59]. Dies entspricht einer Differenz von **etwa dem 20-fachen**.
+Im landesweiten Durchschnitt versorgt ein Arzt 508 Einwohner. In einigen ländlichen Gemeinden (Fuxing in Changhua, Jinsha und Jinning in Kinmen) hingegen versorgt ein Arzt über 10.000 Einwohner[^59]. Die Diskrepanz beträgt **etwa das 20-Fache**.
 
-Noch extremere Zahlen zeigen sich in der Gemeinde Shitan im Landkreis Miaoli, der Gemeinde Dapu im Landkreis Chiayi und auf der Insel Wuqiu in Kinmen – in diesen drei Gemeinden gibt es **überhaupt keine ansässigen Ärzte**[^59]. In weiteren neun Gemeinden ist jeweils nur ein einziger Arzt tätig.
+Noch extremere Zahlen: Die Gemeinden Shitan im Landkreis Miaoli, Dapu im Landkreis Chiayi und Wuchiu im Landkreis Kinmen — drei Gemeinden — haben **gar keine ansässigen Ärzte**[^59]. Weitere neun Gemeinden verfügen nur über einen einzigen Arzt.
 
-Wie wird die medizinische Versorgung in ländlichen Gebieten ergänzt? Das Ministerium für Gesundheit und Soziales treibt das „Programm zur Steigerung der Effizienz der medizinischen Vergütung in Bergregionen und auf abgelegenen Inseln“ (IDS) voran: Dies umfasst mobile medizinische Dienste, stationäre Sprechstunden an festen Standorten, Facharztsprechstunden, ein Modell für die Stationierung von Flugzeugen auf abgelegenen Inseln sowie ein Prüfzentrum für Lufttransfers. Hinzu kommt das Programm für staatlich finanzierte Ärzte – zwischen 2016 und 2025 wurden insgesamt 1.250 staatliche Ärzte rekrutiert; bis zum Jahr 2022 waren es bereits 758[^59].
+Wie wird die medizinische Versorgung in ländlichen Gebieten ergänzt? Das Ministerium für Gesundheit und Soziales fördert das „Programm zur Steigerung der medizinischen Versorgungsleistung in Berg- und Inselgebieten“ (IDS): mobile medizinische Versorgung, feste Sprechstunden, Facharztsprechstunden, stationäres Flugzeugmodell für Außeninseln, Prüfungszentrum für Luftverlegungen. Hinzu kommt das Programm für öffentlich finanzierte Ärzte — von 2016 bis 2025 sollen insgesamt 1.250 öffentlich finanzierte Ärzte rekrutiert werden, bis 2022 waren bereits 758 rekrutiert[^59].
 
-Die Lücken in der Versorgung spiegeln sich jedoch in der Kindersterblichkeit wider. Eine Untersuchung von _The Reporter_ aus dem Jahr 2018 ergab, dass Taitung, Pingtung und der südliche Teil von Hualien die drei Gebiete mit der höchsten Kindersterblichkeitsrate in Taiwan sind[^60]. Der Mangel an medizinischen Ressourcen wirkt sich somit unmittelbar auf die vulnerabelsten Bevölkerungsgruppen aus.
+Doch die nicht ausgleichbaren Lücken zeigen sich in der Säuglings- und Kleinkindsterblichkeit. Eine Untersuchung von The Reporter aus dem Jahr 2018 ergab, dass Taitung, Pingtung und der Süden von Hualien die drei Gebiete mit der höchsten Kindersterblichkeit in Taiwan sind[^60]; der Mangel an medizinischen Ressourcen spiegelt sich direkt in der verwundbarsten Bevölkerung wider.
 
 ## Spannungen, die auch nach vierzig Jahren ungelöst bleiben
 
