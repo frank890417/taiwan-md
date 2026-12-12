@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T15:49:07+08:00",
-    "zhCommitHead": "06baa8a1a3",
+    "lastUpdated": "2026-12-12T16:11:11+08:00",
+    "zhCommitHead": "f9fc2cabcd",
     "totalZh": 1240,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1240,
-        "fresh": 1209,
+        "fresh": 1210,
         "stale": 9,
         "metadata_stale": 7,
-        "missing": 15,
+        "missing": 14,
         "orphan": 0
       },
       "ja": {
@@ -60,26 +60,26 @@
       },
       "vi": {
         "total_zh": 1240,
-        "fresh": 1205,
+        "fresh": 1206,
         "stale": 15,
         "metadata_stale": 3,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       },
       "id": {
         "total_zh": 1240,
-        "fresh": 1203,
+        "fresh": 1204,
         "stale": 14,
         "metadata_stale": 9,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1240,
-        "fresh": 1211,
+        "fresh": 1212,
         "stale": 10,
         "metadata_stale": 4,
-        "missing": 15,
+        "missing": 14,
         "orphan": 0
       },
       "hi": {
@@ -92,26 +92,26 @@
       },
       "ar": {
         "total_zh": 1240,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 11,
         "metadata_stale": 4,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1240,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 10,
         "metadata_stale": 4,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       },
       "de": {
         "total_zh": 1240,
-        "fresh": 1158,
+        "fresh": 1159,
         "stale": 33,
         "metadata_stale": 37,
-        "missing": 12,
+        "missing": 11,
         "orphan": 0
       }
     },
@@ -23359,7 +23359,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Economy/85c-bakery-cafe.md",
+          "translatedFrom": "Economy/85度C.md",
+          "sourceCommitSha": "7a77f7ebe4",
+          "sourceContentHash": "sha256:e902587a65db0131",
+          "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
+          "translatedAt": "2026-12-12T05:00:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 28398,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Economy/85c-bakery-cafe.md",
@@ -23384,8 +23397,8 @@
           "sourceContentHash": "sha256:e902587a65db0131",
           "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
           "translatedAt": "2026-12-12T05:00:43+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f9fc2cab",
+          "translationLastModified": "2026-12-12T15:49:07+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 26408,
@@ -23426,13 +23439,52 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Economy/85c-bakery-cafe.md",
+          "translatedFrom": "Economy/85度C.md",
+          "sourceCommitSha": "7a77f7ebe4",
+          "sourceContentHash": "sha256:e902587a65db0131",
+          "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
+          "translatedAt": "2026-12-12T07:50:27.156524+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 31968,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Economy/85c-bakery-cafe.md",
+          "translatedFrom": "Economy/85度C.md",
+          "sourceCommitSha": "7a77f7ebe4",
+          "sourceContentHash": "sha256:e902587a65db0131",
+          "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
+          "translatedAt": "2026-12-12T05:00:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 29986,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Economy/85c-bakery-cafe.md",
+          "translatedFrom": "Economy/85度C.md",
+          "sourceCommitSha": "7a77f7ebe4",
+          "sourceContentHash": "sha256:e902587a65db0131",
+          "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
+          "translatedAt": "2026-12-12T05:00:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 28716,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -23441,10 +23493,36 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/85c-bakery-cafe.md",
+          "translatedFrom": "Economy/85度C.md",
+          "sourceCommitSha": "7a77f7ebe4",
+          "sourceContentHash": "sha256:e902587a65db0131",
+          "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
+          "translatedAt": "2026-12-12T05:00:52+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 39803,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Economy/85c-bakery-cafe.md",
+          "translatedFrom": "Economy/85度C.md",
+          "sourceCommitSha": "7a77f7ebe4",
+          "sourceContentHash": "sha256:e902587a65db0131",
+          "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
+          "translatedAt": "2026-12-12T05:00:53+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 29326,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -215062,7 +215140,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Geography/zhonghe-xinlu-line.md",
+          "translatedFrom": "Geography/中和新蘆線.md",
+          "sourceCommitSha": "e7e96043d1",
+          "sourceContentHash": "sha256:fb28ff1f1db9fb81",
+          "sourceBodyHash": "sha256:39e9198e41b4609b",
+          "translatedAt": "2026-12-12T05:00:51+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 46182,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Geography/zhonghe-xinlu-line.md",
@@ -224125,8 +224216,8 @@
           "sourceContentHash": "sha256:df4ff980ac1cbc66",
           "sourceBodyHash": "sha256:5ea96ab05e16a9fb",
           "translatedAt": "2026-12-12T05:00:43+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f9fc2cab",
+          "translationLastModified": "2026-12-12T15:49:07+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 31447,
