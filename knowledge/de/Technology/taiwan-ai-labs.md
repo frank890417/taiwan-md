@@ -1,16 +1,16 @@
 ---
-title: 'Taiwan AI Labs: Ein nichtkommerzielles KI-Forschungsinstitut mit Fokus auf Gesundheitswesen und Informationskriegsführung'
-description: 'Das von „PTT-Vater“ Du Yijin im März 2017 gegründete, gemeinnützige KI-Forschungszentrum entwickelt Open-Source-Modelle wie TAIDE (Mandarin-LLM) und setzt sich für intelligente Medizin sowie die Abwehr kognitiver Kriegsführung ein.'
+title: 'Taiwan AI Labs'
+description: 'Eine 2017 von „PTT-Vater“ Du Yi-chin gegründete gemeinnützige KI-Forschungseinrichtung. Gemeinsam mit dem strategischen Partner Yating Smart wurde das unternehmensweite Sprachmodell FedGPT entwickelt, das mit über 60 Milliarden Token an traditionellem Chinesisch trainiert wurde. Der Fokus liegt auf intelligenter Medizin und der Abwehr kognitiver Kriegsführung sowie der COVID-Social-Distancing-App (dezentrales Bluetooth).'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
     'Künstliche Intelligenz',
-    'Smart Healthcare',
-    'Du Yijin',
-    'Technologieinnovation',
-    'Informationskriegsabwehr',
-    'TAIDE',
+    'Intelligente Medizin',
+    'Du Yi-chin',
+    'Technologische Innovation',
+    'Abwehr von Informationskriegsführung',
+    'FedGPT',
     'PTT',
   ]
 subcategory: '人工智慧'
@@ -20,17 +20,15 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/台灣人工智慧實驗室.md'
-sourceCommitSha: 'c8e5ac9ea'
-sourceContentHash: 'sha256:905a736099878754'
-sourceBodyHash: 'sha256:f134440a7453a1a5'
-translatedAt: '2026-09-12T04:55:06+08:00'
+sourceCommitSha: 'e3d1865a43'
+sourceContentHash: 'sha256:040f2785a0ba186c'
+sourceBodyHash: 'sha256:e277ffd533540e06'
+translatedAt: '2026-12-12T12:18:54.085911+00:00'
 ---
 
 # Taiwan AI Labs
 
-> **30-Sekunden-Überblick:** Taiwan AI Labs wurde von „PTT-Vater“ Du Yijin im März 2017 gegründet und ist das erste gemeinnützige KI-Forschungsinstitut in Asien.[^1] Hintergrund Du Yijins: Er gründete PTT als Student mit einem 486er Computer im Wohnheim im Jahr 1995, arbeitete ab 2006 bei Microsoft und trat 2012 der KI-Abteilung von Microsoft (siehe Stellenbeschreibung APAC in P0⚠️) bei.[^2] Open-Source-Sprachmodelle: **TAIDE** (Großes Sprachmodell für traditionelles Chinesisch), **TAME**, das auf Allianzebene entwickelte **FedGPT**, mit einem Korpus von über 60 Milliarden traditionellen chinesischen Token.[^3] Kernbereiche: Smart Healthcare, Abwehr kognitiver Kriegsführung und die COVID-19 Social-Distancing App (dezentrales Bluetooth).[^4]
-
----
+> **30-Sekunden-Überblick:** Die Taiwan AI Labs wurde im März 2017 von Du Yijin, dem „Vater von PTT“, gegründet und ist das erste nicht gewinnorientierte KI-Forschungsinstitut in Asien.[^1] Hintergrund zu Du Yijin: Er gründete 1995 als Student im zweiten Jahr PTT auf einem 486er-Computer in seinem Wohnheim, trat 2006 Microsoft bei und wechselte 2012 in die KI-Abteilung von Microsoft (Details zur Position in der APAC-Region siehe P0⚠️).[^2] Sprachmodelle: In Zusammenarbeit mit dem strategischen Partner Yating Smart wurde das unternehmensweite **FedGPT** entwickelt, das mit über 60 Milliarden Token an traditionellem chinesischem Korpus trainiert wurde.[^3] Kernbereiche: Intelligente Medizin, Abwehr kognitiver Kriegsführung und die COVID-19 Social Distancing App (dezentrales Bluetooth).[^4]
 
 ## Gründungshintergrund und Kernphilosophie
 
@@ -60,11 +58,9 @@ Taiwan gilt als eine der Regionen weltweit, die am stärksten von Desinformation
 
 ---
 
-## Open-Source-Sprachmodelle: TAIDE, TAME, FedGPT
+## Traditionelles Chinesisch Sprachmodell: FedGPT
 
-Taiwan AI Labs hat drei Open-Source-Modelle im Zusammenhang mit traditionellem Chinesisch vorgestellt[^3]: **TAIDE** (Trustworthy AI Dialogue Engine) ist ein Großes Sprachmodell für traditionelles Chinesisch, das mit über 60 Milliarden traditionellen chinesischen Token trainiert wurde; **TAME** ist ein weiteres Open-Source-Modell (Details siehe offizielle Dokumentation); **FedGPT** ist ein auf föderaler Lernarchitektur basierendes Sprachmodell. Die drei Modelle adressieren gemeinsam die strukturelle Herausforderung, dass der Anteil traditioneller chinesischer Daten in globalen KI-Trainingsdatensätzen extrem gering ist und man nicht vermeiden kann, vorgefasste Ansichten aus vereinfachtem Chinesisch zu übernehmen.
-
----
+Taiwan AI Labs hat in Zusammenarbeit mit dem Strategiepartner Yating Smart Enterprise das Sprachmodell **FedGPT** entwickelt. Laut der offiziellen Website basiert es auf in Taiwan entwickelten LLM-Technologien und wurde mit über 60 Milliarden Token an traditionellem Chinesisch trainiert. Die Antworten basieren auf internen Wissensdatenbanken der Organisation, wobei durch Federated Learning Geschäftsgeheimnisse und die Privatsphäre von Kunden innerhalb der jeweiligen Organisation verbleiben. [^3] Du Yijin stellte zudem auf der ersten US-amerikanischen „AI Expo for National Competitiveness“ die in Taiwan entwickelten Open-Source-Sprachmodelle TAIDE und TAME der Weltöffentlichkeit vor, wobei TAIDE ein Projekt des National Science and Technology Council ist (siehe [TAIDE](/technology/TAIDE)). Diese Modelle adressieren gemeinsam das strukturelle Problem, dass traditionelles Chinesisch im globalen KI-Trainingsdatensatz einen extrem geringen Anteil ausmacht, was es schwierig macht, den durch vereinfachtes Chinesisch geprägten Perspektivvorgaben zu entgehen.
 
 ## COVID-19 Präventionspraktiken
 
@@ -86,16 +82,16 @@ Während der Pandemie ab 2020 entwickelte Taiwan AI Labs in Zusammenarbeit mit d
 
 ## Referenzen
 
-[^1]: [Taiwan AI Labs: Über uns](https://ailabs.tw/zh/關於我們/) — Bestätigt die Gründung durch Du Yijin im März 2017 als das erste gemeinnützige KI-Forschungsinstitut in Asien.
-
-[^2]: [Wikipedia: Du Yijin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Bestätigt die Gründung von PTT im Wohnheim mit einem 486er Computer im Jahr 1995; den Eintritt bei Microsoft im Jahr 2006 und der Zugehörigkeit zur KI-Abteilung von Microsoft im Jahr 2012 (die genaue Stellenbeschreibung „APAC Research Director“ weist Unterschiede auf).
-
-[^3]: [Verse: Interview mit Du Yijin (TAIDE/TAME/FedGPT)](https://www.verse.com.tw/article/my-way-ethan-tu) — Bestätigt die Namen der Open-Source-Modelle TAIDE/TAME/FedGPT; bestätigt den Korpus von über 60 Milliarden traditionellen chinesischen Token für TAIDE.
-
-[^4]: [CDC des Gesundheitsministeriums: Erklärung zur Taiwan Social Distancing App](https://www.cdc.gov.tw/) — Bestätigt, dass die COVID-19 Social Distancing App dezentrales Bluetooth verwendet und keine GPS-Standorte sammelt.
-
-[^5]: [BNext: Du Yijin gründet KI-Lab in Taiwan](https://www.bnext.com.tw/article/44267/founder-of-ptt-ethan-tu-back-to-taiwan-to-establish-an-ai-lab) — Berichtet über den Hintergrund und die Motivation von Du Yijins Gründung von Taiwan AI Labs in Taiwan.
-
 ---
 
-_Dieser Text wurde von Community-Beitragender @idlccp02 verfasst, aktualisiert am 07.05.2026 mit Faktenprüfungsergebnissen (TAIDE/TAME/FedGPT/60 Milliarden Token; Hedge bezüglich der Microsoft-Stelle von Du Yijin)._
+_Dieser Artikel wurde von der Community-Mitglied @idlccp02 verfasst und am 07.05.2026 um die Ergebnisse des Faktenchecks zu P0 (Hedge bezüglich des Microsoft-Titels von Du Yi-chin) ergänzt._
+
+[^1]: [Taiwan AI Labs: Über uns](https://ailabs.tw/zh/關於我們/) — Bestätigung der Positionierung als erste gemeinnützige KI-Forschungseinrichtung Asiens, gegründet im März 2017 von Du Yi-chin.
+
+[^2]: [Wikipedia: Du Yi-chin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Bestätigung der Gründung von PTT im Jahr 1995 im zweiten Studienjahr im Wohnheim mit einem 486-Computer; Eintritt bei Microsoft im Jahr 2006; Eintritt in die KI-Abteilung von Microsoft im Jahr 2012 (der genaue Titel „Research Director Asia Pacific“ weicht von der Beschreibung in P0⚠️ ab).
+
+[^3]: [Taiwan AI Labs: Über uns](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — Die Meilensteine auf der offiziellen Website dokumentieren, dass FedGPT mit über 60 Milliarden Token an traditionellem chinesischem Korpus trainiert wurde, entwickelt von dem strategischen Partner Yating Intelligence, sowie Du Yi-chins Präsentation der in Taiwan entwickelten Open-Source-Sprachmodelle TAIDE und TAME auf der AI Expo in den USA.
+
+[^4]: [CDC (Ministerium für Gesundheit und Soziales): Erläuterung zur taiwanesischen Social Distancing App](https://www.cdc.gov.tw/) — Bestätigung, dass die COVID-19 Social Distancing App dezentrale Bluetooth-Technologie nutzt und keine GPS-Standortdaten sammelt.
+
+[^5]: [BNext: Du Yi-chin kehrt nach Taiwan zurück, um das AI Lab zu gründen](https://www.bnext.com.tw/article/44267/founder-of-ptt-ethan-tu-back-to-taiwan-to-establish-an-ai-lab) — Bericht über den Hintergrund und die Motivation von Du Yi-chin bei der Rückkehr nach Taiwan zur Gründung der Taiwan AI Labs.
