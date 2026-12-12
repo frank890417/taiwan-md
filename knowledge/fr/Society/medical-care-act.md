@@ -43,10 +43,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/醫療法.md'
-sourceCommitSha: 'f968b88fb5'
-sourceContentHash: 'sha256:65167019e1cc608b'
-sourceBodyHash: 'sha256:3559546ba11e55b0'
-translatedAt: '2026-12-04T18:07:06.887274+00:00'
+sourceCommitSha: '4d313dbbaa'
+sourceContentHash: 'sha256:1baad3152ab15d23'
+sourceBodyHash: 'sha256:a23b59edb8a28a66'
+translatedAt: '2026-12-12T12:37:53.732194+00:00'
 ---
 
 **Aperçu en 30 secondes** : La Loi médicale ne régit pas les médecins individuellement (c'est la Loi sur les médecins de 1943), ni les prestations de l'assurance maladie (c'est la Loi sur l'assurance maladie nationale de 1994), mais **la manière dont les hôpitaux, cliniques et fondations médicales existent, font de la publicité et gèrent les litiges**. Promulguée en 1986 avec 91 articles, profondément révisée en 2004 pour atteindre 123 articles et introduire le régime des « fondations médicales », modifiée à l'article 82 en 2017 pour transformer la responsabilité pénale des médecins en « double condition », et en mai 2026 pour inscrire les ratios infirmiers-patients dans la loi. Pourtant, quarante ans plus tard, la réalité qui se dresse face à l'objectif inaugural de l'article 1 — « promouvoir le développement sain des activités médicales » — est la suivante : 83 % des hôpitaux et 74 % des lits sont privés, le taux de départ des médecins urgentistes est deux à trois fois supérieur à celui des États-Unis, et les infirmiers démissionnent en vague jusqu'au bord de l'effondrement avant que le Parlement n'inscrive enfin les ratios dans la loi.
@@ -333,17 +333,17 @@ En 2019, l'influenceuse Li Ke Tai Tai a mis en ligne sur YouTube une vidéo de d
 
 Mais les ressources d'application de la loi ne rattrapent jamais le volume des infractions. The Reporter a souligné dans son dossier sur la répartition des effectifs médicaux qu'environ 300 cliniques à paiement direct ont vu le jour à Taïwan en trois ans[^58], l'expansion du marché de la médecine esthétique dépassant de loin la capacité maximale des effectifs d'inspection. Plateformes en ligne, Instagram, Threads, Douyin, Xiaohongshu : chaque nouveau média engendre de nouvelles variantes publicitaires. Le MOHW a mis à jour à plusieurs reprises en 2017 et 2021 le « Règlement sur la fourniture d'informations médicales sur Internet », mais dans cette course entre le droit et le marché, la loi court toujours après.
 
-## La double trajectoire médicale des zones reculées : 508 personnes par médecin contre 10 000
+## La double réalité médicale des zones rurales : un médecin pour 508 personnes vs 10 000 personnes
 
-L'article 1, paragraphe 2 de la Loi médicale stipule « une répartition raisonnable des ressources médicales ». La situation réelle de la répartition se présente par un ensemble de chiffres :
+L'article 1 de la Loi médicale inscrit la « distribution raisonnable des ressources médicales » parmi ses objectifs législatifs. La situation réelle de cette répartition se traduit par les chiffres suivants :
 
-En moyenne nationale, chaque médecin dessert 508 personnes. Mais dans certaines communes reculées (Fuxing de Changhua, Jinsha et Jinning de Kinmen, etc.), chaque médecin dessert plus de 10 000 personnes[^59]. L'écart est d'**environ 20 fois**.
+En moyenne, chaque médecin dessert 508 personnes à l'échelle nationale. Cependant, dans certaines communes rurales (telles que Fuxing dans le comté de Changhua, Jinsha ou Jinning à Kinmen), un seul médecin dessert plus de 10 000 habitants[^59]. L'écart est d'**environ 20 fois**.
 
-Des chiffres encore plus extrêmes : les communes de Shitan dans le comté de Miaoli, Dapu dans le comté de Chiayi et Wuchiu dans le comté de Kinmen — trois communes **n'ont aucun médecin** en poste[^59]. Neuf autres communes n'ont qu'un seul médecin.
+Des chiffres encore plus extrêmes : les communes de Shitan dans le comté de Miaoli, de Dapu dans le comté de Chiayi et l'île de Wuqiu à Kinmen — ces trois localités ne comptent **aucun médecin** résident[^59]. Par ailleurs, 9 autres communes ne disposent que d'un seul médecin.
 
-Comment combler les lacunes médicales des zones reculées ? Le ministère de la Santé et du Bien-être (MOHW) promeut le « Plan d'amélioration de l'efficacité des prestations médicales pour les régions montagneuses et insulaires » (IDS) : soins médicaux itinérants, consultations sur sites fixes, consultations spécialisées, modèle de déploiement d'aéronefs sur les îles, centre d'examen des transferts aériens. S'y ajoute le programme des médecins boursiers — de 2016 à 2025, 1 250 médecins boursiers au total ont été recrutés, et 758 l'avaient été fin 2022[^59].
+Comment pallier les carences médicales en zone rurale ? Le ministère de la Santé et du Bien-être (MOHW) promeut le « Programme d'amélioration de l'efficacité des prestations médicales dans les zones montagneuses et insulaires » (_IDS_) : soins itinérants, consultations fixes, cliniques spécialisées, modèle de présence d'aéronefs sur les îles, et centre d'examen pour le transfert aérien. À cela s'ajoute le programme des médecins financés par l'État — 1 250 médecins ont été recrutés entre 2016 et 2025, dont 758 au terme de l'année 2022[^59].
 
-Mais les lacunes non comblées se reflètent dans le taux de mortalité infantile. L'enquête de The Reporter en 2018 a révélé que Taitung, Pingtung et le sud de Hualien sont les trois zones de forte mortalité infantile de Taïwan[^60], l'insuffisance des ressources médicales se répercutant directement sur la population la plus vulnérable.
+Toutefois, les lacunes persistantes se reflètent dans le taux de mortalité infantile. Une enquête menée par _The Reporter_ en 2018 a révélé que Taitung, Pingtung et le sud de Hualien constituent les trois principales zones de forte mortalité infantile à Taïwan[^60] ; l'insuffisance des ressources médicales impacte directement la population la plus vulnérable.
 
 ## Une tension persistante après quarante ans
 
