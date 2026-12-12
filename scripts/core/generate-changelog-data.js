@@ -7,6 +7,10 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const PROJECT_ROOT = path.resolve(__dirname, '../..');
 const OUTPUT_PATH = path.join(PROJECT_ROOT, 'src/data/changelog-feed.json');
+// 這份追蹤進 git 的快取只在建置環境沒有 git 時才被讀（src/lib/commits.ts 的 cache
+// 退路），所以維持 9,999 筆的上限，不讓每天的資料刷新 commit 一份越長越大的檔。
+// /changelog 頁面與按月載入的月檔（/api/changelog/{YYYY-MM}.json）直接讀全部
+// git 歷史，不受這個數字限制（issue #2174、OBSERVER-QUEUE #142 A）。
 const LIMIT = 9999;
 
 function parseCommitMessage(message) {
