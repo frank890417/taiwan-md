@@ -427,7 +427,7 @@
   "hi:Geography/氣候.md": 2,
   "ru:Geography/台灣海岸地形與海洋地景.md": 1,
   "hi:Geography/台灣海岸地形與海洋地景.md": 2,
-  "hi:Music/蘇打綠.md": 21,
+  "hi:Music/蘇打綠.md": 22,
   "ar:Music/蘇打綠.md": 5,
   "id:Geography/西門町.md": 2,
   "id:People/施振榮.md": 14,
@@ -4683,7 +4683,7 @@
   "vi:Culture/校園順口溜.md": 1,
   "hi:Geography/台灣五大地形與地理結構.md": 1,
   "vi:People/呱吉.md": 3,
-  "es:People/呱吉.md": 6,
+  "es:People/呱吉.md": 7,
   "ko:Culture/openchan.md": 1,
   "es:Culture/openchan.md": 4,
   "fr:Culture/openchan.md": 1,
@@ -4724,7 +4724,7 @@
   "ru:Economy/八方雲集.md": 1,
   "es:Music/告五人.md": 2,
   "fr:Music/告五人.md": 2,
-  "id:Music/告五人.md": 1,
+  "id:Music/告五人.md": 2,
   "pt:Music/告五人.md": 2,
   "ru:Music/告五人.md": 1,
   "en:Technology/AI隱私與個資.md": 1,
@@ -4761,7 +4761,7 @@
   "de:Geography/烏日.md": 1,
   "hi:Technology/超級電腦.md": 1,
   "vi:Society/換中國身分證.md": 1,
-  "vi:History/兩蔣國喪.md": 1,
+  "vi:History/兩蔣國喪.md": 2,
   "hi:Society/換中國身分證.md": 1,
   "de:History/兩蔣國喪.md": 1,
   "vi:Technology/台灣機器人產業.md": 1,
@@ -4769,5 +4769,6 @@
   "ar:Technology/ai-generated-video.md": 1,
   "pt:Technology/ai-generated-video.md": 1,
   "es:Technology/ai-generated-video.md": 1,
-  "de:Technology/TAIDE.md": 1
+  "de:Technology/TAIDE.md": 1,
+  "pt:Technology/TAIDE.md": 1
 }
