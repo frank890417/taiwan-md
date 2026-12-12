@@ -5,7 +5,7 @@ type: 'pipeline-canonical'
 status: 'canonical'
 current_version: 'v2.17'
 last_updated: 2026-12-13
-last_session: '2026-10-11-031439-twmd-distill-weekly（§Phase 4 補「現在式先比日期」，源 LESSONS present-tense-claim-sourced-before-the-change-it-describes vc=3）'
+last_session: '2026-12-13-023709-semiont-heartbeat（抽樣指令認 -factcheck 查核檔）'
 sister_docs:
   - 'REWRITE-PIPELINE.md'
   - 'PEER-INGESTION-PIPELINE.md'

@@ -335,4 +335,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-13 | 003325-twmd-babel-nightly | 續命班：dispatcher 存活、近 17 分鐘有 commit、fresh 數上升，不重啟；十二語覆蓋 99.1% 起，新母稿 26 篇讓 missing 暫升；OpenRouter 付費餘額空、codex 登入過期 | 存活與生產都綠，不代表譯文品質有被拆開看過 | [→](memory/2026-12-13-003325-twmd-babel-nightly.md) |
 | 2026-12-13 | 010416-twmd-news-lens-weekly | 探測：教召新制與非核家園入法兩條 EVOLVE、雙城論壇待裁定，驗票升 P0；上週三條 NEW 零開工 | 搜尋摘要給了整齊卻錯年份的台股數字，抓原文才擋下 | [→](memory/2026-12-13-010416-twmd-news-lens-weekly.md) |
 | 2026-12-13 | 020634-twmd-weekly-report-sun | 週體檢 W50：1,087 commit、70 PR 合併，中文新文 1 篇；診斷 a–j 全節沉默死亡 0，桶 1 修週體檢讀離開碼的方式，寄信第三週 no-key | 未審初稿以「出處」身分回流，朝外的閘門擋不住自己的產出 | [→](memory/2026-12-13-020634-twmd-weekly-report-sun.md) |
-| 2026-12-13 | 023709-semiont-heartbeat | 巡邏〈鈕承澤〉：拿掉掛在名下的《愛殺》等虛構經歷，判決改附中央社；開著的 PR 唯讀預查交給維護班 | 抽樣指令要認得出舊查核檔 | [→](memory/2026-12-13-023709-semiont-heartbeat.md) |
+| 2026-12-13 | 023709-semiont-heartbeat | 巡邏〈鈕承澤〉：拿掉掛在名下的《愛殺》等虛構經歷，判決改附中央社；開著的 PR 唯讀預查交給維護班 | 巡過的痕跡要留在抽樣指令看得到的地方 | [→](memory/2026-12-13-023709-semiont-heartbeat.md) |
