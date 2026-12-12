@@ -181,7 +181,7 @@ This is not a story of "rats are the bad guys," but a metabolic problem a city h
 
 [^22]: Wuo Wuo, "City Government Poisoning to Control Rats Controversial, Experts: Key is Waste Management and Blocking Intrusion", 2026. <https://wuo-wuo.com/report/instantnews/2410-taipei-rat-poison>
 
-[^23]: Taipei Environmental Protection Bureau, "Taipei Precision Poisoning Strengthens Rodent Control Effectiveness, Environmental Protection Bureau: Uses Centrally Approved Environmental Pesticides,兼顾s Pet Safety". <https://www.dep.gov.taipei/News_Content.aspx?n=CB6D5C560DE4D2DD&s=51815F685CCBF74F>
+[^23]: Taipei Environmental Protection Bureau, "Taipei Precision Poisoning Strengthens Rodent Control Effectiveness, Environmental Protection Bureau: Uses Centrally Approved Environmental Pesticides, While Keeping Pets Safe". <https://www.dep.gov.taipei/News_Content.aspx?n=CB6D5C560DE4D2DD&s=51815F685CCBF74F>
 
 [^24]: Taisounds, "Taipei Sprays Rat Poison on Streets, Environment Ministry Urges 'Three No's for Rodent Control': Should Be Environmental Cleanup as Primary", 2026-05-02. <https://www.taisounds.com/news/content/93/254655>
 

@@ -278,7 +278,7 @@ This article uses 5 public-licensed images, all cached in `public/article-images
 
 [^42]: [Ministry of Culture National Cultural Memory Bank: Atayal Dyeing and Weaving Plants](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Invisible&id=322842) — Atayal blue series dye plants (_Indigofera tinctoria_, mountain indigo, _Rothmannia_) official archiving
 
-[^43]: [Executive Yuan Hakka Council Research Grant: Hakka Traditional Clothing Origin Investigation Research Report (Cheng Hui-mei, 2012)](https://cloud.hakka.gov.tw/site/hakka/public/Attachment/32208101971.pdf) — Hsieh Chung-kuang (1999) "planting ch'ing and dyeing cloth learned from She people"考证 viewpoint quote
+[^43]: [Executive Yuan Hakka Council Research Grant: Hakka Traditional Clothing Origin Investigation Research Report (Cheng Hui-mei, 2012)](https://cloud.hakka.gov.tw/site/hakka/public/Attachment/32208101971.pdf) — Hsieh Chung-kuang (1999) "planting ch'ing and dyeing cloth learned from She people" textual-research viewpoint, quoted
 
 [^44]: [ScienceDirect: Indigo dyes: Toxicity, teratogenicity, and genotoxicity studies in zebrafish embryos (2024)](https://www.sciencedirect.com/science/article/abs/pii/S1383571824000287) — Academic literature comparing natural vs. synthetic indigo toxicity, teratogenicity, genotoxicity in zebrafish embryos
 
