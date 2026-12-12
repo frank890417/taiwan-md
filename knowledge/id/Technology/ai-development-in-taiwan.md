@@ -1,13 +1,13 @@
 ---
-title: 'Kebangkitan Negara Pulau AI: Pengembangan Kecerdasan Buatan Taiwan dan Strategi Masa Depan'
-description: 'Dari keterkejutan AlphaGo hingga gelombang AI generatif, bagaimana Taiwan dengan "strategi besar negara kecil" menemukan posisi unik di bidang kecerdasan buatan'
+title: 'Kebangkitan Negara AI: Kerangka Kebijakan Kecerdasan Buatan Taiwan'
+description: 'Dari kejutan AlphaGo hingga gelombang AI generatif, bagaimana Taiwan menemukan posisi uniknya di bidang kecerdasan buatan melalui "Strategi Negara Kecil"'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
     'Kecerdasan Buatan',
     'Kebijakan AI',
-    'Semi-konduktor',
+    'Semikonduktor',
     'Kebijakan Teknologi',
     'Transformasi Digital',
     'Inovasi',
@@ -21,219 +21,219 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:96cb23499982b31c'
-sourceBodyHash: 'sha256:b8e8c634da9c1fac'
-translatedAt: '2026-10-03T22:35:13.939447+00:00'
+sourceCommitSha: 'cb9b9dacff'
+sourceContentHash: 'sha256:a7c10594c7b6fcd2'
+sourceBodyHash: 'sha256:9bf66f1bef15c614'
+translatedAt: '2026-12-13T01:01:44+08:00'
 ---
 
-# Kebangkitan Negara Kepulauan AI: Pengembangan Kecerdasan Buatan Taiwan dan Strategi Masa Depan
+# Kebangkitan Negara AI: Kerangka Kebijakan Kecerdasan Buatan Taiwan
 
 ## Ringkasan 30 Detik
 
-Taiwan di bidang kecerdasan buatan mengadopsi "strategi AI negara kecil", memanfaatkan keunggulan manufaktur semikonduktor dan rantai industri ICT yang lengkap, setelah guncangan AlphaGo pada 2016 dengan cepat meluncurkan program AI tingkat nasional. Mendirikan Sekolah Kecerdasan Buatan Taiwan, menetapkan Pusat Penelitian Inovasi AI, mendorong "Rencana Aksi AI 2.0", bertujuan menjadi pusat aplikasi AI dan pengembangan bakat di wilayah Asia-Pasifik. Menghadapi persaingan AI global, Taiwan dengan teknologi semikonduktor "gunung pelindung negara" sebagai basis, mengembangkan keunggulan cip AI dan komputasi tepi.
+Taiwan menerapkan "Strategi Negara Kecil AI" di bidang kecerdasan buatan, memanfaatkan keunggulan manufaktur semikonduktor dan rantai industri ICT yang lengkap. Setelah kejutan AlphaGo pada tahun 2016, Taiwan dengan cepat meluncurkan rencana dorongan AI tingkat nasional. Dengan mendirikan Sekolah Kecerdasan Buatan Taiwan, pusat penelitian inovasi AI, serta mendorong "Rencana Aksi AI 2.0", targetnya adalah menjadi pusat aplikasi AI dan pengembangan talenta di kawasan Asia-Pasifik. Menghadapi kompetisi AI global, Taiwan menggunakan teknologi semikonduktor sebagai "Gunung Pelindung Negara" (護國神山) untuk mengembangkan keunggulan chip AI dan komputasi tepi (_edge computing_).
 
-**Kata Kunci**: strategi AI negara kecil, keunggulan semikonduktor, pengembangan bakat, AI-isasi industri, komputasi tepi
+**Kata Kunci**: Strategi negara kecil AI, keunggulan semikonduktor, pengembangan talenta, AI industri, komputasi tepi
 
-## Pelajaran AlphaGo: Momen Kunci Kebangkitan AI Taiwan
+## Inspirasi AlphaGo: Momen Kunci Kebangkitan AI Taiwan
 
-### Titik Balik Sejarah 2016
+### Titik Balik Sejarah Tahun 2016
 
-Pada Maret 2016, AlphaGo milik Google DeepMind mengalahkan pemain profesional teratas Lee Sedol dengan skor 4-1, "perang manusia vs mesin" ini tidak hanya menggemparkan dunia, tetapi juga menjadi momen pembukaan mata yang krusial bagi perkembangan AI Taiwan. Ketika dunia menyaksikan AI pertama kali menang sempurna atas pemain manusia terbaik dalam permainan strategi kompleks, komunitas teknologi Taiwan mulai menyadari: ini bukan sekadar evolusi teknologi, melainkan "Revolusi Industri Keempat" yang cukup mengubah lanskap persaingan industri global.
+Pada Maret 2016, AlphaGo dari Google DeepMind mengalahkan pemain profesional papan atas Lee Sedol dengan skor empat banding satu. Pertarungan "manusia vs mesin" ini tidak hanya mengejutkan dunia, tetapi juga menjadi pencerahan kunci bagi pengembangan AI di Taiwan. Saat dunia menyaksikan AI pertama kalinya menang telak atas ahli manusia dalam permainan strategi yang kompleks, komunitas teknologi Taiwan mulai menyadari: ini bukan sekadar evolusi teknis, melainkan "Revolusi Industri Keempat" yang cukup untuk mengubah lanskap kompetisi industri global.
 
-Arti ganda AlphaGo在于: ia membuktikan potensi pembelajaran mendalam dan data besar jauh melampaui ekspektasi, menunjukkan AI sudah mampu menangani keputusan kompleks, mengisyaratkan teknologi laboratorium akan menuju aplikasi industri, dan membunyikan lonceng peringatan bagi Taiwan: "tidak bertransformasi berarti tertinggal".
+Makna ganda AlphaGo terletak pada: ia membuktikan bahwa potensi _deep learning_ dan data besar jauh melampaui ekspektasi, menunjukkan bahwa AI telah mampu menangani pengambilan keputusan yang kompleks, memprediksi transisi teknologi laboratorium menuju aplikasi industri, serta membunyikan alarm bagi Taiwan bahwa "jika tidak bertransformasi, maka akan tertinggal".
 
 ### Momen Kebangkitan AI Taiwan
 
-Pasca peristiwa AlphaGo, pemerintah dan industri Taiwan dengan cepat mencapai konsensus: **Taiwan tidak boleh melewatkan gelombang AI ini**. Agustus 2017, Menteri Sains dan Teknologi Chen Liang-ji mengusung "Strategi Besar Negara Kecil AI", berencana menanamkan sekitar NT$16 miliar dalam empat hingga lima tahun. Januari 2018, Yuan Eksekutif meluncurkan "Rencana Aksi AI Taiwan".[^2][^3] Keputusan ini didasari pemahaman yang jelas: meski Taiwan negara kecil, ia memiliki keunggulan teknologi unik dan posisi strategis.
+Setelah peristiwa AlphaGo, pemerintah dan industri Taiwan segera membentuk konsensus: **Taiwan tidak boleh melewatkan gelombang AI ini**. Pada Agustus 2017, Menteri Teknologi Chen Liang-chi (陳良基) mengusulkan "Strategi Negara Kecil AI", dengan rencana investasi sekitar NT$16 miliar dalam empat hingga lima tahun. Pada Januari 2018, Eksekutif Yuan meluncurkan "Rencana Aksi AI Taiwan".[^2][^3] Keputusan ini didasarkan pada kesadaran yang jelas: meskipun Taiwan adalah negara kecil, ia memiliki keunggulan teknologi dan posisi strategis yang unik.
 
 ## Keunggulan Unik AI Taiwan: Fondasi Strategis Ekosistem Semikonduktor
 
 ### Keunggulan Alami Ekosistem Semikonduktor
 
-Keunggulan kompetitif terbesar dalam pengembangan AI Taiwan berasal dari kemampuan manufaktur semikonduktor terdepan dunia. **TSMC** tidak hanya merupakan pabrik foundry wafer terbesar global, tetapi juga mitra kunci dalam manufaktur chip AI:
+Keunggulan kompetitif terbesar dalam pengembangan AI Taiwan berasal dari kemampuan manufaktur semikonduktor yang terdepan di dunia. **TSMC (台積電)** bukan hanya produsen _foundry_ wafer terbesar di dunia, tetapi juga mitra kunci dalam pembuatan chip AI:
 
-TSMC menangani foundry chip tingkat tinggi untuk raksasa AI seperti NVIDIA, Google, Apple, dan keunggulan semikonduktor ini langsung berubah menjadi ketidakgantian rantai pasokan AI. Di atas fondasi ini, vendor Taiwan memperluas ke tiga arah: chip AI edge hemat daya, aplikasi AIoT cerdas, dan infrastruktur komputasi real-time 5G+AI, menciptakan "efek perkalian semikonduktor×AI".
+TSMC menangani fabrikasi chip tingkat tinggi untuk raksasa AI seperti NVIDIA, Google, dan Apple, sehingga keunggulan semikonduktor secara langsung bertransformasi menjadi posisi yang tak tergantikan dalam rantai pasok AI. Atas dasar ini, perusahaan-perusahaan Taiwan memperluas jangkauan ke tiga arah: chip AI tepi berdaya rendah, aplikasi IoT cerdas (AIoT), dan infrastruktur komputasi waktu nyata 5G+AI, membentuk "efek pengganda semikonduktor × AI".
 
 ### Rantai Ekosistem Industri ICT yang Lengkap
 
-Taiwan memiliki rantai industri ICT (Teknologi Informasi dan Komunikasi) yang lengkap dari desain chip hingga integrasi sistem, yang memberikan kondisi yang sangat menguntungkan untuk industrialisasi AI:
+Taiwan memiliki rantai industri ICT (Teknologi Informasi dan Komunikasi) yang lengkap mulai dari desain chip hingga integrasi sistem, yang menyediakan kondisi ideal bagi industrialisasi AI:
 
-| Segmen Industri              | Perusahaan Perwakilan                                 | Aplikasi AI                        |
-| ---------------------------- | ----------------------------------------------------- | ---------------------------------- |
-| **Desain Chip**              | MediaTek, Realtek                                     | Chip AI Khusus, NPU                |
-| **Manufaktur Wafer**         | TSMC, UMC                                             | Chip AI Proses Lanjutan            |
-| **Pengemasan & Pengujian**   | ASE, Powertech                                        | Pengemasan & Pengujian Chip AI     |
-| **Perakitan Sistem**         | Foxconn, Quanta, Inventec                             | Server AI, Perangkat Edge          |
-| **Aplikasi Perangkat Lunak** | Trend Micro, Institute for Information Industry (III) | Keamanan Siber AI, Aplikasi Cerdas |
+| Sektor Industri              | Perusahaan Representatif  | Aplikasi AI                        |
+| :--------------------------- | :------------------------ | :--------------------------------- |
+| **Desain Chip**              | MediaTek, Realtek         | Chip khusus AI, NPU                |
+| **Manufaktur Wafer**         | TSMC, UMC                 | Chip AI proses maju                |
+| **Pengemasan & Pengujian**   | ASE, Powertech            | Pengemasan & pengujian chip AI     |
+| **Perakitan Sistem**         | Foxconn, Quanta, Inventec | Server AI, perangkat tepi          |
+| **Aplikasi Perangkat Lunak** | Trend Micro, ITRI         | Keamanan siber AI, aplikasi cerdas |
 
-## Strategi Nasional: Kerangka Kebijakan "Strategi Besar AI Negara Kecil"
+## Strategi Nasional: Kerangka Kebijakan "Strategi Negara Kecil AI"
 
-### Tahap Pertama: Masa Fondasi (2017-2020)
+### Tahap Pertama: Periode Fondasi (2017-2020)
 
 **Rencana Aksi AI Taiwan (2018-2021)**[^1]
 
 - **Anggaran**: Direncanakan investasi tahunan sebesar NT$9 miliar hingga NT$10 miliar[^3]
-- **Lima Strategi Utama**: Talenta AI, Teknologi, Domain, Industri, Regulasi
+- **Lima Strategi Utama**: Talenta AI, Teknologi, Bidang Aplikasi, Industri, dan Institusi
 
 **Hasil Pembangunan Inti:**
 
-1. **Sekolah Kecerdasan Buatan Taiwan** (didirikan 2018)
-   - Didorong oleh Ketua Akademia Sinica Liao Chun-chih, Akademikus Akademia Sinica sekaligus Profesor Bill Gates di Harvard Kung Hsiang-chung, Peneliti Akademia Sinica Chen Sheng-wei, dibuka Januari 2018[^4]
-   - Membangun model pengembangan talenta AI kolaborasi industri-akademisi
+1. **Sekolah Kecerdasan Buatan Taiwan** (Didirikan 2018)
+   - Didorong oleh tokoh seperti Direktur Academia Sinica Liao Chun-chih (廖俊智), Akademisi Academia Sinica sekaligus Profesor Bill Gates di Harvard Kong Hsiang-chung (孔祥重), dan peneliti Academia Sinica Chen Sheng-wei (陳昇瑋); mulai beroperasi Januari 2018[^4]
+   - Membangun model pengembangan talenta AI melalui kerja sama industri-akademisi
 
 2. **Pusat Penelitian Inovasi AI**
-   - Kemenriset mulai 2018 mendirikan empat Pusat Penelitian Inovasi AI di NTU, NTHU, NCTU, NCKU[^5]
-   - Program penelitian kolaborasi industri-akademisi
+   - Kementerian Teknologi mendirikan empat pusat penelitian inovasi AI di NTU, NTHU, NYCU, dan NCKU sejak 2018[^5]
+   - Proyek penelitian kolaborasi industri-akademisi
 
-3. **Program Rumah Sakit Pengajaran AI**
-   - Rumah Sakit NTU, Rumah Sakit Chang Gung, dll. berpartisipasi
-   - Mengembangkan aplikasi AI medis dan tata kelola data
+3. **Proyek Rumah Sakit Pengajaran AI**
+   - Melibatkan RS NTU, RS Chang Gung, dan lainnya
+   - Mengembangkan aplikasi medis AI dan tata kelola data
 
 ### Tahap Kedua: Rencana Aksi AI 2.0 (2023-2026)
 
 **Rencana Aksi AI 2.0**[^1]
 
-- **Tujuan Umum**: Manfaat adopsi AI industri dan peningkatan nilai produksi perangkat lunak/keras AI melebihi NT$250 miliar[^1]
-- **Bidang Fokus**: Kesehatan Presisi, Manufaktur Cerdas, Kota Cerdas, Tata Kelola Digital
+- **Tujuan Umum**: Meningkatkan manfaat adopsi AI di industri serta meningkatkan nilai produksi perangkat keras dan lunak AI lebih dari NT$250 miliar[^1]
+- **Bidang Fokus**: Kesehatan presisi, manufaktur cerdas, kota cerdas, tata kelola digital
 
 **Perkembangan Terobosan:**
 
 1. **Kerja Sama Internasional AI**
-   - Membangun kemitraan AI dengan Amerika Serikat, Jepang, Uni Eropa
+   - Membangun kemitraan AI dengan Amerika Serikat, Jepang, dan Uni Eropa
    - Berpartisipasi dalam penetapan standar AI internasional
 
-2. **Percepatan AI-isasi Industri**
-   - Industri manufaktur tradisional mengadopsi transformasi AI
-   - Aplikasi AI di industri jasa keuangan, ritel, logistik, dll.
+2. **Akselerasi AI Industri**
+   - Transformasi digital industri manufaktur tradisional melalui AI
+   - Aplikasi AI di sektor jasa seperti keuangan, ritel, dan logistik
 
 3. **Penyempurnaan Lingkungan Regulasi**
-   - Revisi UU Perlindungan Data Pribadi
-   - Penerbitan pedoman etika AI
-   - Pembentukan mekanisme sandbox
+   - Revisi undang-undang perlindungan data pribadi
+   - Penerbitan panduan etika AI
+   - Pembentukan mekanisme _regulatory sandbox_
 
 ## Lima Bidang Strategis AI Taiwan
 
-### 1. Kesehatan Presisi: Pelopor Global AI Medis
+### 1. Kesehatan Presisi: Pionir Global dalam AI Medis
 
-Taiwan menggabungkan data besar Jaminan Kesehatan dan sistem medis berkualitas tinggi, memiliki keunggulan unik di bidang AI medis:
+Taiwan menggabungkan data besar asuransi kesehatan nasional dengan sistem medis berkualitas tinggi, memberikan keunggulan unik di bidang AI medis:
 
 **Hasil Representatif:**
 
-- **Rumah Sakit NTU**: Bekerja sama dengan perusahaan teknologi dan farmasi mengembangkan perangkat lunak diagnosis bantu AI retinopati diabetes, akurasi mencapai 95%+[^6]
-- **Yunxiang Technology**: AI patologi digital dan pencitraan medis, sistem manajemen citra patologi digital telah memperoleh sertifikasi FDA AS[^7]
+- **RS NTU (台大醫院)**: Bekerja sama dengan perusahaan teknologi dan farmasi untuk mengembangkan perangkat lunak diagnosis bantu AI untuk retinopati diabetik, dengan akurasi mencapai lebih dari 95%[^6]
+- **CloudMile (雲象科技)**: AI patologi digital dan pencitraan medis; sistem manajemen citra patologi digital telah memperoleh sertifikasi FDA Amerika Serikat[^7]
 
 **Keunggulan Kompetitif:**
 
-- Database Jaminan Kesehatan yang mencakup seluruh warga negara
+- Basis data asuransi kesehatan yang mencakup seluruh warga
 - Sistem medis berkualitas tinggi
 - Lingkungan regulasi yang relatif terbuka
 
-### 2. Manufaktur Cerdas: Praktik Industri 4.0 Taiwan
+### 2. Manufaktur Cerdas: Implementasi Industri 4.0 di Taiwan
 
-Industri manufaktur Taiwan memiliki keunggulan pemrosesan presisi dan kontrol kualitas, adopsi AI telah membawa peningkatan daya saing yang terukur:
+Industri manufaktur Taiwan memiliki keunggulan dalam pemrosesan presisi dan kontrol kualitas; adopsi AI telah membawa peningkatan daya saing yang terukur:
 
-**Studi Kasus Aplikasi:**
+**Kasus Aplikasi:**
 
-- **TSMC**: AI mengoptimalkan proses wafer, meningkatkan yield
-- **Foxconn**: Pemeriksaan kualitas AI pabrik cerdas
-- **Delta Electronics**: Solusi kontrol industri AI
+- **TSMC**: Mengoptimalkan proses wafer dengan AI untuk meningkatkan tingkat hasil (_yield rate_)
+- **Foxconn**: Deteksi kualitas berbasis AI di pabrik cerdas
+- **Delta Electronics**: Solusi kontrol industri berbasis AI
 
-**Ciri Teknis:**
+**Karakteristik Teknis:**
 
-- Komputasi edge dikombinasikan dengan kontrol proses
-- Pemeriksaan kualitas visi mesin
-- Sistem pemeliharaan prediktif
+- Komputasi tepi yang dipadukan dengan kontrol proses
+- Deteksi kualitas melalui _machine vision_
+- Sistem pemeliharaan prediktif (_predictive maintenance_)
 
-### 3. Kota Cerdas: Eksperimen Inovasi Tata Kelola Digital
+### 3. Kota Cerdas: Eksperimen Inovatif Tata Kelola Digital
 
-Kota-kota Taiwan memiliki kepadatan tinggi dan infrastruktur digital lengkap, menjadikannya tempat uji coba terbaik untuk aplikasi AI kota cerdas:
+Kepadatan penduduk Taiwan yang tinggi dan infrastruktur digital yang lengkap menjadikannya tempat uji coba terbaik bagi aplikasi AI kota cerdas:
 
-Misalnya pada 2015, Pemerintah Kota Tainan dan Far EasTone meluncurkan "Proyek Kota Cerdas 4G Tainan", bertarget dua puluh aplikasi dalam tiga tahun.[^8]
+Misalnya, pada tahun 2015, Pemerintah Kota Tainan bersama Far EasTone meluncurkan "Proyek Flagship Kota Cerdas 4G Tainan", dengan target dua puluh aplikasi dalam tiga tahun.[^8]
 
-### 4. Teknologi Keuangan: Terobosan Inovasi Kotak Pasir Pengawasan
+### 4. Teknologi Finansial (FinTech): Terobosan Inovatif melalui _Regulatory Sandbox_
 
-Otoritas Jasa Keuangan Taiwan menetapkan sistem "kotak pasir pengawasan", menyediakan lingkungan pengujian untuk inovasi FinTech dan AI keuangan:
+Financial Supervisory Commission (FSC) Taiwan telah membangun sistem "sandbox regulasi" untuk menyediakan lingkungan pengujian bagi inovasi FinTech dan keuangan berbasis AI:
 
 **Aplikasi Inovatif:**
 
-- **Kontrol Risiko AI**: Penilaian kredit, deteksi pencucian uang
-- **Robo-Advisor**: Saran investasi personalisasi
-- **Insurtech**: Otomatisasi klaim, rekomendasi polis
+- **Kontrol Risiko AI**: Penilaian kredit, deteksi anti-pencucian uang
+- **Penasihat Investasi Cerdas**: Saran investasi yang dipersonalisasi
+- **Teknologi Asuransi (InsurTech)**: Otomatisasi klaim, rekomendasi polis
 
 ### 5. Teknologi Pertanian: Model Pertanian Presisi Taiwan
 
-Menggabungkan sensor IoT dan analisis AI, Taiwan mengembangkan solusi cerdas yang cocok untuk pertanian presisi skala kecil:
+Dengan menggabungkan sensor IoT dan analisis AI, Taiwan mengembangkan solusi cerdas yang cocok untuk pertanian presisi skala kecil:
 
 **Sorotan Teknis:**
 
-- **Diagnosis Hama Penyakit AI**: Pengenalan citra tanaman
-- **Greenhouse Cerdas**: Pengaturan otomatis parameter lingkungan
-- **Prediksi Penjualan Hasil Pertanian**: Prediksi permintaan dan analisis harga
+- **Diagnosis Hama dan Penyakit AI**: Identifikasi citra tanaman
+- **Rumah Kaca Cerdas**: Pengaturan parameter lingkungan secara otomatis
+- **Prediksi Penjualan Hasil Tani**: Prediksi permintaan dan analisis harga
 
-## Pengembangan Talenta: Proyek Fundamental Pengembangan AI Taiwan
+## Pengembangan Talenta: Proyek Fundamental Pembangunan AI Taiwan
 
 ### Sekolah Kecerdasan Buatan Taiwan: Pengembangan Talenta Berorientasi Industri
 
-Dipimpin oleh Sekolah Kecerdasan Buatan Taiwan, program pengembangan talenta ini menciptakan model pelatihan unik "Insinyur+AI":
+Program pengembangan talenta yang dipimpin oleh Sekolah Kecerdasan Buatan Taiwan menciptakan model pelatihan unik "Insinyur + AI":
 
-**Ciri Pelatihan:**
+**Karakteristik Pelatihan:**
 
-- **Berorientasi Industri**: Kurikulum langsung menjawab kebutuhan perusahaan
-- **Berbasis Praktik**: Karya lulusan terikat dengan permasalahan nyata perusahaan
-- **Saluran Beragam**: Kelas Pemimpin Teknis, Kelas Manajer
+- **Berorientasi Industri**: Kurikulum langsung terhubung dengan kebutuhan perusahaan
+- **Berbasis Praktik**: Proyek akhir diselaraskan dengan tantangan nyata dari perusahaan
+- **Saluran Beragam**: Kelas pemimpin teknis, kelas manajer
 
 ### Pusat Penelitian Inovasi AI di Universitas
 
-Kemenriset sejak 2018 mendirikan Pusat Penelitian Inovasi AI di empat universitas, masing-masing dengan tugas berbeda: [^5]
+Sejak 2018, Kementerian Teknologi telah mendirikan pusat penelitian inovasi AI di empat universitas dengan pembagian tugas sebagai berikut:[^5]
 
-| Universitas                | Pusat Penelitian            | Bidang Tanggung Jawab           |
-| -------------------------- | --------------------------- | ------------------------------- |
-| **Universitas Taiwan**     | Pusat Penelitian Inovasi AI | Teknologi Inti AI, Biotek Medis |
-| **Universitas Tsinghua**   | Pusat Penelitian Inovasi AI | Manufaktur Cerdas               |
-| **Universitas Chiao Tung** | Pusat Penelitian Inovasi AI | Layanan Cerdas                  |
-| **Universitas Cheng Kung** | Pusat Penelitian Inovasi AI | Biotek Medis                    |
+| Universitas                               | Pusat Penelitian            | Bidang Tanggung Jawab                   |
+| :---------------------------------------- | :-------------------------- | :-------------------------------------- |
+| **National Taiwan University (NTU)**      | Pusat Penelitian Inovasi AI | Teknologi inti AI, bioteknologi & medis |
+| **National Tsing Hua University (NTHU)**  | Pusat Penelitian Inovasi AI | Manufaktur cerdas                       |
+| **National Chiao Tung University (NYCU)** | Pusat Penelitian Inovasi AI | Layanan cerdas                          |
+| **National Cheng Kung University (NCKU)** | Pusat Penelitian Inovasi AI | Bioteknologi & medis                    |
 
 ### Penarikan Talenta Internasional
 
-Taiwan melalui berbagai mekanisme menarik talenta AI internasional:
+Taiwan menarik talenta AI internasional melalui berbagai mekanisme:
 
-- **Program Yushan Scholar**: Menarik para sarjana AI terkemuka ke Taiwan
-- **UU Perekrutan dan Pengerahan Tenaga Ahli Asing**: Melonggarkan izin kerja talenta AI
-- **Visa Startup**: Mendorong tim AI internasional datang ke Taiwan berwirausaha
+- **Program Akademisi Yushan**: Menarik akademisi AI papan atas ke Taiwan
+- **Undang-Undang Penarikan dan Perekrutan Tenaga Profesional Asing**: Melonggarkan izin kerja bagi talenta AI
+- **Visa Startup**: Mendorong tim AI internasional untuk berwirausaha di Taiwan
 
-## Aplikasi Industri: Praktik Penerapan AI di Taiwan
+## Aplikasi Industri: Implementasi Nyata AI di Taiwan
 
 ### Ekosistem Startup AI
 
-Jumlah startup AI di Taiwan tumbuh pesat sejak 2016:
+Jumlah perusahaan startup AI di Taiwan telah tumbuh pesat sejak tahun 2016:
 
 **Startup AI Representatif:**
 
 1. **Appier**
-   - Sering dijuluki "unicorn pertama Taiwan"[^9]
-   - Terdaftar di Bursa Efek Tokyo pada Maret 2021[^10]
-   - Bidang usaha mencakup kecerdasan buatan dan analisis data
+   - Sering dijuluki sebagai "Unicorn Pertama Taiwan"[^9]
+   - Melantai di Bursa Efek Tokyo pada Maret 2021[^10]
+   - Cakupan bisnis meliputi kecerdasan buatan dan analisis data
 
-2. **Yunxiang Technology (雲象科技)**
+2. **CloudMile (雲象科技)**
    - AI patologi digital dan pencitraan medis
-   - Sistem manajemen citra patologi digital memperoleh sertifikasi FDA AS dan IVDR Uni Eropa[^7]
+   - Sistem manajemen citra patologi digital telah memperoleh sertifikasi FDA AS dan IVDR Uni Eropa[^7]
 
 ### Transformasi AI Perusahaan Besar
 
-Perusahaan besar tradisional Taiwan telah menerapkan teknologi AI secara masif:
+Perusahaan besar tradisional di Taiwan telah mengadopsi teknologi AI dalam skala besar:
 
-**Contoh Industri Manufaktur:**
+**Teladan Manufaktur:**
 
-- **TSMC (台積電)**: AI optimasi proses
-- **Delta Electronics (台達電)**: Solusi hemat energi AI
-- **AUO (友達光電)**: Pemeriksaan kualitas AI
+- **TSMC**: Optimasi proses dengan AI
+- **Delta Electronics**: Solusi penghematan energi berbasis AI
+- **AUO (友達光電)**: Deteksi kualitas berbasis AI
 
-**Inovasi Industri Jasa:**
+**Inovasi Sektor Jasa:**
 
-- **Chunghwa Telecom (中華電信)**: Layanan pelanggan AI, optimasi jaringan
-- **Cathay Financial Holdings (國泰金控)**: Manajemen keuangan AI, pengendalian risiko
-- **7-Eleven (統一超商)**: Pengisian ulang stok AI, analisis perilaku konsumen
+- **Chunghwa Telecom**: Layanan pelanggan AI, optimasi jaringan
+- **Cathay Financial Holding**: Manajemen kekayaan AI, kontrol risiko
+- **7-Eleven Taiwan (統一超商)**: Pengisian stok otomatis AI, analisis perilaku konsumen
 
 ## Kerja Sama Internasional: Koneksi Global AI Taiwan
 
@@ -242,94 +242,97 @@ Perusahaan besar tradisional Taiwan telah menerapkan teknologi AI secara masif:
 **Proyek Kerja Sama Utama:**
 
 - **Chip AI Semikonduktor**: Kerja sama mendalam dengan raksasa teknologi AS
-- **Keamanan Siber AI**: Bersama melawan ancaman siber
-- **Kesehatan AI**: Sertifikasi FDA dan pertukaran teknologi
+- **Keamanan Siber AI**: Bersama-sama melawan ancaman siber
+- **AI Medis**: Pertukaran teknologi dan sertifikasi FDA
 
 ### Kemitraan AI Taiwan-Jepang
 
 **Bidang Kerja Sama:**
 
-- **Manufaktur Cerdas**: Penelitian dan pengembangan AI Toyota, Panasonic di Taiwan
-- **Teknologi Perawatan Jangka Panjang**: Menjawab tantangan masyarakat penuaan
-- **AI Mitigasi Bencana**: Sistem peringatan dini gempa bumi, taufan
+- **Manufaktur Cerdas**: R&D AI oleh Toyota dan Panasonic di Taiwan
+- **Teknologi Perawatan Jangka Panjang**: Menanggapi tantangan masyarakat menua
+- **AI Mitigasi Bencana**: Sistem peringatan dini gempa bumi dan topan
 
 ### Kerja Sama Etika AI dengan Uni Eropa
 
-Taiwan telah mengirim perwakilan berpartisipasi dalam diskusi terkait standar etika AI Uni Eropa, dan menerbitkan pedoman etika AI di dalam negeri, memasukkan hak asasi manusia dan transparansi ke dalam norma pengembangan AI.
+Taiwan telah mengirimkan perwakilan untuk berpartisipasi dalam diskusi terkait standar etika AI Uni Eropa, serta menerbitkan panduan etika AI secara domestik, memasukkan hak asasi manusia dan transparansi ke dalam norma pengembangan AI.
 
-## Tantangan dan Peluang: Pandangan Strategis 2024-2030
+## Tantangan dan Peluang: Prospek Strategis 2024-2030
 
 ### Tantangan Utama yang Dihadapi
 
-Pengembangan AI Taiwan menghadapi empat tantangan inti: kelangkaan talenta peneliti AI tingkat tinggi serta persaingan merebut talenta dari Singapura dan Tiongkok daratan; adanya ketegangan antara regulasi perlindungan data pribadi dan kebutuhan pembukaan data, membuat integrasi data lintas bidang sulit; perang teknologi AS-Tiongkok membuat pilihan rantai pasokan Taiwan lebih kompleks; kecepatan adopsi AI pada industri tradisional dan UMKM bervariasi, menciptakan kesenjangan digital.
+Pengembangan AI Taiwan menghadapi empat tantangan inti: kekurangan talenta penelitian AI tingkat tinggi yang bersaing dengan Singapura dan Tiongkok daratan; ketegangan antara regulasi perlindungan data pribadi dan kebutuhan keterbukaan data, serta kesulitan integrasi data lintas domain; perang teknologi AS-Tiongkok yang memperumit pilihan rantai pasok Taiwan; serta kecepatan adopsi AI yang tidak merata di industri tradisional dan UKM, sehingga menciptakan kesenjangan digital.
 
 ### Peluang Pengembangan Masa Depan
 
-Gelombang AI generatif membuka ruang aplikasi baru di bidang vertikal, industri yang sudah memiliki data dan domain di bidang kesehatan, manufaktur, pertanian, dll. paling memiliki kondisi untuk masuk. Di sisi edge computing, penyebaran 5G dan kecerdasan perangkat IoT melepaskan permintaan chip dalam jumlah besar, yang tepat sesuai dengan keunggulan teknologi TSMC dan MediaTek. Tren reorganisasi rantai pasokan internasional (Friend-shoring) membuat posisi Taiwan sebagai "mitra terpercaya" lebih bernilai; target net-zero emisi karbon kemudian melahirkan pasar baru optimalisasi efisiensi energi dengan AI.
+Gelombang AI generatif membuka ruang baru bagi aplikasi vertikal; Taiwan memiliki kondisi terbaik untuk masuk ke industri yang sudah memiliki data dan bidang seperti medis, manufaktur, dan pertanian. Dalam hal komputasi tepi, penetrasi 5G dan kecerdasan perangkat IoT akan melepaskan permintaan chip dalam jumlah besar, yang sangat sesuai dengan keunggulan teknologi TSMC dan MediaTek. Tren restrukturisasi rantai pasok internasional (_friend-shoring_) membuat posisi Taiwan sebagai "mitra tepercaya" menjadi lebih berharga; target emisi nol bersih juga melahirkan pasar baru untuk efisiensi energi berbasis AI.
 
 ## Visi 2030: Cetak Biru Masa Depan AI Taiwan
 
 ### Target Strategis "AI Taiwan"
 
-Target kuantitatif resmi memiliki dua lapisan: Rencana Aksi AI 2.0 bertujuan sebelum 2026 memungkinkan industri mengadopsi AI serta meningkatkan nilai produksi perangkat lunak dan keras lebih dari NT$250 miliar[^1]; pada 2025 Yuan Eksekutif mengajukan "AI Sepuluh Pembangunan Baru", bertarget menciptakan nilai produksi NT$15 triliun pada 2040[^11]. Arah kualitatif berfokus pada menjadi pusat aplikasi AI Asia-Pasifik, menetapkan standar kualitas global untuk AI+manufaktur, serta memperkuat kemampuan pembangunan berkelanjutan melalui tujuan masyarakat tangguh AI.
+Target kuantitatif resmi memiliki dua lapisan: Rencana Aksi AI 2.0 menargetkan peningkatan manfaat adopsi AI industri serta nilai produksi perangkat keras dan lunak AI lebih dari NT$250 miliar sebelum tahun 2026[^1]; pada tahun 2025, Eksekutif Yuan mengajukan "Sepuluh Pembangunan Baru AI", dengan target menciptakan nilai produksi sebesar NT$15 triliun pada tahun 2040[^11]. Secara kualitatif, fokusnya adalah menjadi pusat aplikasi AI Asia-Pasifik, membangun standar kualitas global untuk AI+Manufaktur, serta memperkuat kemampuan pembangunan berkelanjutan melalui target masyarakat tangguh berbasis AI.
 
-### Aksi Strategis Kunci
+### Tindakan Strategis Kunci
 
-1. **Pembangunan Awan Kedaulatan AI**
+1. **Pembangunan Cloud Kedaulatan AI**
    - Membangun sumber daya komputasi AI tingkat nasional
-   - Memastikan otonomi layanan AI kritis
+   - Menjamin otonomi layanan AI yang krusial
 
-2. **Penyempurnaan Hukum AI**
-   - 《Undang-Undang Dasar Kecerdasan Buatan》dibaca ketiganya pada 23 Desember 2025, Kemenriset menjadi otoritas utama[^12]
+2. **Penyempurnaan Legislasi AI**
+   - _Undang-Undang Dasar Kecerdasan Buatan_ akan melewati pembacaan ketiga pada 23 Desember 2025, dengan NSTC sebagai otoritas pengawas[^12]
    - Mekanisme tata kelola AI lintas kementerian
 
 3. **Aliansi AI Internasional**
-   - Mendalami kemitraan AI demokratis
+   - Memperdalam kemitraan AI demokratis
    - Mendorong kerja sama internasional standar AI
 
-4. **Literasi AI untuk Semua Warga**
-   - Penyebarluasan pendidikan umum AI
-   - Penutupan kesenjangan digital
+4. **Literasi AI Masyarakat**
+   - Memasyarakatkan pendidikan umum AI
+   - Menutup kesenjangan digital
 
-## Signifikansi Global Model AI Taiwan
+## Signifikansi Model AI Taiwan bagi Dunia
 
-Jalur AI Taiwan menyediakan contoh rujukan "strategi besar negara kecil": dengan fokus pada keunggulan semi-konduktor, penguatan kerja sama internasional, dan pembentukan pelatihan bakat berorientasi industri, ekonomi menengah-kecil juga dapat menegaskan posisi tak tergantikan di bidang AI.
+Jalur AI Taiwan memberikan studi kasus "Strategi Negara Kecil": melalui fokus pada keunggulan semikonduktor, penguatan kerja sama internasional, dan pengembangan talenta yang berorientasi industri, ekonomi skala menengah dapat menetapkan posisi yang tak tergantikan di bidang AI.
 
-Trayektori perkembangan Taiwan juga menampilkan dimensi lain: dalam pedoman etika AI, kerangka perlindungan data pribadi, dan sistem kotak pasir pengawasan, Taiwan berusaha menetapkan norma bagi pengembangan AI berdasarkan prinsip demokrasi dan transparansi, membentuk kontras dengan model pengembangan AI beberapa negara otoriter. Posisi ini memiliki arti rujukan tertentu dalam diskusi tata kelola AI global, namun pembangunan sistem belum selesai, efektivitasnya masih menunggu pengamatan jangka panjang.
+Lintasan pengembangan Taiwan juga menunjukkan dimensi lain: dalam hal panduan etika AI, kerangka perlindungan data pribadi, dan sistem _regulatory sandbox_, Taiwan mencoba menetapkan norma pengembangan AI dengan prinsip demokrasi dan transparansi, menciptakan kontras dengan model pengembangan AI di beberapa negara otoriter. Posisi ini memiliki nilai referensi dalam diskusi tata kelola AI global, meskipun pembangunan institusionalnya belum selesai dan efektivitasnya memerlukan observasi jangka panjang.
 
 ## Kesimpulan
 
-Dari kejutannya AlphaGo pada 2016 hingga penyebaran AI generatif pada 2024, Taiwan dalam waktu kurang dari sepuluh tahun telah membangun ekosistem AI yang mencakup manufaktur chip, pengembangan bakat, dan aplikasi industri. TSMC adalah foundry utama untuk chip AI NVIDIA dan lainnya, Sekolah Kecerdasan Buatan Taiwan sejak 2018 telah melatih ribuan insinyur dan manajer profesional, dan bidang vertikal seperti AI medis, manufaktur cerdas, serta teknologi keuangan semuanya memiliki kasus implementasi nyata.
+Dari kejutan AlphaGo tahun 2016 hingga popularitas AI generatif tahun 2024, Taiwan telah membangun ekosistem AI yang mencakup manufaktur chip, pengembangan talenta, hingga aplikasi industri dalam waktu kurang dari satu dekade. TSMC adalah produsen utama untuk chip AI seperti NVIDIA, Sekolah Kecerdasan Buatan Taiwan telah melatih ribuan insinyur dan manajer sejak 2018, dan bidang vertikal seperti AI medis, manufaktur cerdas, serta teknologi finansial telah memiliki kasus implementasi nyata.
 
-Jalur ini belum sempurna: peneliti AI tingkat tinggi tetap langka, ketegangan antara perlindungan data pribadi dan pembukaan data belum terpecahkan, dan kecepatan adopsi AI di UMKM bervariasi. Namun Taiwan telah menetapkan ketidakgantikan rantai pasokan AI di atas fondasi semikonduktornya, dan dengan posisi sebagai "mitra demokrasi" menemukan tempat di sela-sela persaingan teknologi AS-Tiongkok.
+Jalur ini belum sempurna: talenta penelitian AI tingkat tinggi masih langka, ketegangan antara perlindungan data pribadi dan keterbukaan data belum terselesaikan, dan kecepatan digitalisasi UKM juga tidak merata. Namun, Taiwan telah menetapkan posisi yang tak tergantikan dalam rantai pasok AI di atas fondasi semikonduktor, serta menemukan pijakan di tengah kompetisi teknologi AS-Tiongkok dengan posisi sebagai "mitra demokratis".
 
 **Bacaan Lanjutan**:
 
-- [Wu Che-yu](/id/people/che-yu-wu) — Bagaimana seniman media baru bertahan sebagai "ahli jam" di "era banjir AI generatif", perspektif kreator lain di luar industri AI
-- [Sekolah Kecerdasan Buatan Taiwan](/id/technology/taiwan-ai-academy) — Dari "turun ke bumi" Chen Sheng-wei dan dana swasta 1,8 miliar, melihat bagaimana lini produksi bakat di luar strategi AI pemerintah mengisi kekosongan
+- [Pengembangan dan Strategi Masa Depan AI Taiwan: Tiket Perangkat Keras Sudah Didapat, Di Mana Pertempuran Berikutnya?](/id/technology/artificial-intelligence-development-strategy) — Artikel ini membahas kebijakan, sementara yang lain membahas cerita: tentang dua peraih Nobel AI tahun 2024, makan malam di Pasar Malam Ningxia, dan celah Taiwan di lapisan perangkat lunak.
+- [Industri Kecerdasan Buatan](/id/technology/artificial-intelligence-industry) — Sisi perusahaan: bagaimana industri medis, manufaktur, keuangan, dll., menerapkan AI di lapangan.
+- [TAIDE: 7 Miliar Parameter vs 175 Miliar, Mengapa Taiwan Tetap Membuat Model Bahasa Sendiri?](/technology/TAIDE) — Model bahasa Mandarin Tradisional yang dipertaruhkan oleh NSTC, mulai dari peluncuran rencana tahun 2023 hingga aplikasi seperti Shennong dan robot bahasa Taiwan.
+- [Wu Che-yu (吳哲宇)](/id/people/che-yu-wu) — Bagaimana seniman media baru tetap menjadi pengrajin jam di "era banjir AI generatif", perspektif kreator lain di luar industri AI.
+- [Sekolah Kecerdasan Buatan Taiwan](/id/technology/taiwan-ai-academy) — Dari "turun ke bumi" Chen Sheng-wei dan penggalangan dana masyarakat sebesar NT$180 juta, melihat bagaimana lini produksi talenta di luar strategi AI pemerintah mengisi celah.
 
 ## Referensi
 
-[^1]: [Halaman Resmi "AI Taiwan Action Plan" Yuan Eksekutif](https://english.ey.gov.tw/News3/9E5540D592A5FECD/1dec0902-e02a-49c6-870d-e77208481667) — Penjelasan resmi Rencana Aksi AI Taiwan (2018-2021); lihat juga [Rencana Aksi AI Taiwan 2.0 (2023-2026) Versi Disetujui](https://digi.nstc.gov.tw/File/7C71629D702E2D89) (Kemenriset, Februari 2023), tujuan umum "manfaat adopsi AI industri dan peningkatan nilai produk AI perangkat lunak/keras melebihi 2.500 miliar dolar Taiwan"
+[^1]: [Halaman Resmi Eksekutif Yuan "AI Taiwan Action Plan"](https://english.ey.gov.tw/News3/9E5540D592A5FECD/1dec0902-e02a-49c6-870d-e77208481667) — Penjelasan resmi Rencana Aksi AI Taiwan (2018-2021); lihat juga [Versi Disetujui Rencana Aksi AI Taiwan 2.0 (2023-2026)](https://digi.nstc.gov.tw/File/7C71629D702E2D89) (NSTC, Februari 2023), target umum "meningkatkan manfaat adopsi AI industri serta nilai produksi perangkat keras/lunak AI lebih dari NT$250 miliar"
 
-[^2]: [Semi Konduktor Menembak Bulan, Arena Teknologi Besar Chen Liang-ji: 160 Miliar untuk AI Taiwan — Majalah Global Views, 2017](https://www.gvm.com.tw/article/39819) — Menteri Sains dan Teknologi Chen Liang-ji mengajukan "Strategi Besar Negara Kecil AI" pertengahan Agustus 2017, diperkirakan investasi ~160 miliar dalam 4-5 tahun
+[^2]: [Semikonduktor dan Arena Teknologi: Chen Liang-chi - Investasi NT$16 Miliar untuk AI Taiwan — Majalah View, 2017](https://www.gvm.com.tw/article/39819) — Menteri Teknologi Chen Liang-chi mengusulkan "Strategi Negara Kecil AI" pada pertengahan Agustus 2017, dengan rencana investasi sekitar NT$16 miliar dalam empat hingga lima tahun
 
-[^3]: [Yuan Eksekutif Dorong Rencana Aksi AI, Investasi Hampir 100 Miliar per Tahun — TechNews, 2018-01-18](https://technews.tw/2018/01/18/taiwan-ai-operation-project-2018-2021/) — Rencana Aksi AI Taiwan direncanakan investasi 90-100 miliar per tahun
+[^3]: [Eksekutif Yuan Luncurkan Rencana Aksi AI, Investasi Tahunan Hampir NT$10 Miliar — TechNews, 2018-01-18](https://technews.tw/2018/01/18/taiwan-ai-operation-project-2018-2021/) — Rencana Aksi AI Taiwan merencanakan investasi tahunan sebesar NT$9 miliar hingga NT$10 miliar
 
-[^4]: [Visi dan Misi Sekolah Kecerdasan Buatan Taiwan](https://aiacademy.tw/vision/) — Tim pendiri dan pembukaan Januari 2018
+[^4]: [Visi dan Misi Sekolah Kecerdasan Buatan Taiwan](https://aiacademy.tw/vision/) — Tim pendiri dan dimulainya perkuliahan pada Januari 2018
 
-[^5]: [NTU, NTHU, NCTU, NCKU Mendirikan Pusat Inovasi AI, Kemenriset Belanjakan 160 Miliar dalam 5 Tahun — TechNews, 2017-12-22](https://technews.tw/2017/12/22/taiwan-ai-research-center/) — Pembagian tugas 4 pusat penelitian inovasi AI: NTU teknologi inti AI & biotek medis, NCKU biotek medis, NTHU manufaktur cerdas, NCTU layanan cerdas
+[^5]: [NTU, NTHU, NYCU, NCKU Dirikan Pusat Riset AI, Kementerian Teknologi Alokasikan NT$16 Miliar dalam 5 Tahun — TechNews, 2017-12-22](https://technews.tw/2017/12/22/taiwan-ai-research-center/) — Pembagian tugas empat pusat penelitian inovasi AI: NTU (teknologi inti & bioteknologi/medis), NCKU (bioteknologi/medis), NTHU (manufaktur cerdas), NYCU (layanan cerdas)
 
-[^6]: [Risiko Kebutaan Diabetes 25x Lebih Tinggi! NTU Kembangkan Perangkat Lunak Diagnosis Bantuan AI — TVBS Kesehatan 2.0, 2020](https://health.tvbs.com.tw/medical/325359) — Rumah Sakit NTU mengembangkan perangkat lunak diagnosis bantuan AI untuk retinopati diabetes, akurasi ≥95%
+[^6]: [Tingkat Kebutaan Diabetes 25 Kali Lebih Tinggi! NTU Kembangkan Perangkat Lunak Diagnosis Bantu AI — TVBS Health 2.0, 2020](https://health.tvbs.com.tw/medical/325359) — RS NTU mengembangkan perangkat lunak diagnosis bantu AI untuk retinopati diabetik dengan akurasi di atas 95%
 
-[^7]: [Mengincar Peluang Miliaran AI Patologi Digital Global! Yunxiang Listing di Bursa Inovasi — TechNews, 2026-04-22](https://technews.tw/2026/04/22/aetherslide/) — Sistem manajemen citra patologi digital Yunxiang Tech memperoleh sertifikasi IVDR Uni Eropa dan FDA AS
+[^7]: [Menyerbu Peluang Bisnis Patologi Digital AI Global Senilai Miliaran! CloudMile Melantai di Bursa — TechNews, 2026-04-22](https://technews.tw/2026/04/22/aetherslide/) — Sistem manajemen citra patologi digital CloudMile memperoleh sertifikasi IVDR Uni Eropa dan FDA AS
 
-[^8]: [Pemerintah Kota Tainan & Far EasTone Luncurkan Proyek Kota Cerdas, 20 Aplikasi Hadir Bertahap dalam 3 Tahun — Digital Era, 2015-08-12](https://www.bnext.com.tw/article/37018/BN-2015-08-12-132525-117) — Proyek Utama Kota Cerdas 4G Tainan
+[^8]: [Pemerintah Kota Tainan dan Far EasTone Luncurkan Proyek Kota Cerdas, 20 Aplikasi Diluncurkan dalam 3 Tahun — Digital Age, 2015-08-12](https://www.bnext.com.tw/article/37018/BN-2015-08-12-132525-117) — Proyek Flagship Kota Cerdas 4G Tainan
 
-[^9]: [Muncul Unicorn di Taiwan? CEO Appier Menjawab Tegas: Tidak Peduli Apakah Punya Tanduk — Digital Era, 2019-11](https://www.bnext.com.tw/article/55645/about-appier-d-round) — Appier dijuluki "Unicorn Pertama Taiwan"
+[^9]: [Unicorn Muncul di Taiwan? CEO Appier Menjawab dengan Berani: Tidak Peduli Punya Tanduk atau Tidak — Digital Age, 2019-11](https://www.bnext.com.tw/article/55645/about-appier-d-round) — Appier dijuluki sebagai "Unicorn Pertama Taiwan"
 
-[^10]: [Pegatron Interactive Technology — Wikipedia](https://zh.wikipedia.org/wiki/Appier) — Listing di Bursa Tokyo Mothers pada 30 Maret 2021
+[^10]: [Appier —— Wikipedia](https://zh.wikipedia.org/wiki/Appier) — Melantai di papan Mothers Bursa Efek Tokyo pada 30 Maret 2021
 
-[^11]: [Cho Jung-tai: Dorong 10 Proyek Baru AI, Target 2040 Menghasilkan Nilai Produk 15 Triliun — CNA, 2025-06-20](https://www.cna.com.tw/news/aipl/202506200074.aspx) — Target nilai produk 10 Proyek Baru AI
+[^11]: [Cho Jung-tai: Mendorong Sepuluh Pembangunan Baru AI, Target Nilai Produksi NT$15 Triliun pada 2040 — CNA, 2025-06-20](https://www.cna.com.tw/news/aipl/202506200074.aspx) — Target nilai produksi sepuluh pembangunan baru AI
 
-[^12]: [Legislatif Bacaan Ketiga UU Dasar Kecerdasan Buatan, Kemenriset Jadi Otoritas Utama — TechNews, 2025-12-23](https://technews.tw/2025/12/23/artificial-intelligence-basic-law/) — "UU Dasar Kecerdasan Buatan" bacaan ketiga
+[^12]: [Legislatif Menyelesaikan Pembacaan Ketiga Undang-Undang Dasar Kecerdasan Buatan, NSTC Sebagai Otoritas Pengawas — TechNews, 2025-12-23](https://technews.tw/2025/12/23/artificial-intelligence-basic-law/) — Pembacaan ketiga _Undang-Undang Dasar Kecerdasan Buatan_

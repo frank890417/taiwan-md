@@ -30,10 +30,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣邦交國與國際外交.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:94f577de93fb7be3'
-sourceBodyHash: 'sha256:355c426f46da113d'
-translatedAt: '2026-11-18T10:45:29.422617+00:00'
+sourceCommitSha: 'f7bc35f00d'
+sourceContentHash: 'sha256:257c7023229083a9'
+sourceBodyHash: 'sha256:c35f962a7ddb1dec'
+translatedAt: '2026-12-12T20:38:07.703295+00:00'
 ---
 
 # Sekutu Diplomatik dan Diplomasi Internasional Taiwan: 12 Sekutu, 113 Kantor Perwakilan, Akses Bebas Visa ke 177 Negara
@@ -270,28 +270,28 @@ Selama 12 sekutu diplomatik tetap dipertahankan, narasi tersebut tidak dapat ber
 
 ```
 12             113            177
-negara sekutu diplomatik    kantor perwakilan di luar negeri    paspor bebas masuk
+negara sekutu diplomatik    kantor perwakilan di luar negeri    paspor bisa ke
 ```
 
-12 negara mengakui pemerintah Republik Tiongkok (Taiwan) di Taiwan sebagai "pemerintah sah Tiongkok"[^16].
+12 negara mengakui Pemerintah Republik Tiongkok (Taiwan) sebagai "pemerintah sah Tiongkok"[^16].
 113 kantor perwakilan di seluruh dunia mewakili Taiwan menangani urusan praktis[^34].
-177 negara dan wilayah tidak mengakui Republik Tiongkok, tetapi mengizinkan warga negara Taiwan masuk bebas visa, visa saat kedatangan, atau e-visa[^37].
+177 negara dan wilayah mengizinkan warga Taiwan masuk bebas visa, visa saat kedatangan, atau e-visa, di mana sebagian besar tidak memiliki hubungan diplomatik dengan Republik Tiongkok[^37].
 
-Parlemen Eropa 432 suara setuju melewati resolusi menentang 2758[^3]. Saat Tsai Ing-wen meninggalkan jabatan pada Mei 2024, negara sekutu diplomatik 12; setelah pensiun pada Oktober diundang mengunjungi Parlemen Eropa. Bonnie Glaser pernah mengatakan ketergantungan TSMC pernah memiliki satu momen. Mark Lambert pernah mengatakan 2758 tidak menuliskan tentang Taiwan.
+Parlemen Eropa 432 suara setuju untuk resolusi menentang 2758[^3]. Saat Tsai Ing-wen mengakhiri jabatannya pada Mei 2024, negara sekutu diplomatik berjumlah 12; bulan Oktober pasca-jabatan dia mengunjungi Parlemen Eropa atas undangan. Bonnie Glaser pernah mengatakan ketergantungan pada TSMC pernah ada pada satu momen. Mark Lambert pernah mengatakan 2758 tidak menyebut Taiwan.
 
-Hal-hal ini terjadi bersamaan. Tidak ada satu garis pun yang disebut "status internasional Taiwan".
+Hal-hal ini terjadi bersamaan. Tidak ada satu pun yang disebut "status internasional Taiwan".
 
 Jika ada, hal itu bukan 12, bukan 113, bukan 177, bukan 90% atau 30%.
 
-Itu adalah jarak di antara angka-angka ini.
+Itu adalah jarak antara angka-angka ini.
 
 **Bacaan Lanjutan**:
 
-- [Pertahanan dan Modernisasi Militer Taiwan](/id/society/taiwan-defense-modernization) — Saat negara sekutu diplomatik tersisa 12, pertahanan militer mandiri adalah pilar lain mempertahankan "bukan 0"
-- [Krisis Selat Taiwan dan Perkembangan Hubungan Lintas Selat](/id/history/taiwan-strait-crises-and-cross-strait-relations) — Tiga krisis bagaimana membentuk isolasi diplomatik dan kecemasan keamanan Taiwan
-- [TSMC](/id/economy/tsmc) — Fondasi material perisai silikon dan kerapuhan strukturalnya
-- [Cho Jung-tai](/id/people/cho-jung-tai) — Jalur tarif AS-Taiwan 2026 32→20→15% + Koordinator kabinet kunjungan Lai Ching-te ke Eswatini
-- [Taiwan dan Eswatini](/id/society/taiwan-eswatini-relations) — Satu-satunya negara sekutu diplomatik Taiwan di Afrika di antara 12, dari pembukaan hubungan diplomatik pada hari yang sama 1968 hingga kunjungan Lai Ching-te 2026 cerita lengkap 58 tahun
+- [Pertahanan dan Modernisasi Militer Taiwan](/id/society/taiwan-defense-modernization) — Saat negara sekutu diplomatik tersisa 12, pertahanan militer mandiri adalah pilar lain menjaga "bukan 0"
+- [Krisis Selat Taiwan dan Perkembangan Hubungan Lintas Selat](/id/history/taiwan-strait-crises-and-cross-strait-relations) — Bagaimana tiga krisis membentuk isolasi diplomatik dan kecemasan keamanan Taiwan
+- [TSMC](/id/economy/tsmc) — Dasar material Silicon Shield dan kerapuhan strukturalnya
+- [Cho Jung-tai](/id/people/cho-jung-tai) — Jejak tarif AS-Taiwan 2026 32→20→15% + Koordinator Kabinet kunjungan Lai Ching-te ke Eswatini
+- [Taiwan dan Eswatini](/id/society/taiwan-eswatini-relations) — Satu-satunya negara sekutu diplomatik di Afrika dari 12, cerita lengkap 58 tahun sejak pembukaan hubungan diplomatik pada hari yang sama 1968 hingga kunjungan Lai Ching-te 2026
 
 ## Referensi
 

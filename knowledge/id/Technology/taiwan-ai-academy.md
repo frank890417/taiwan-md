@@ -24,10 +24,10 @@ imageCredit: '台灣人工智慧學校官方'
 imageLicense: 'Fair use editorial commentary on AIA founder portrait'
 imageSource: 'https://aiacademy.tw/swc/'
 translatedFrom: 'Technology/台灣人工智慧學校.md'
-sourceCommitSha: 'e291b98c6'
-sourceContentHash: 'sha256:f80d5de0dc1467d4'
-sourceBodyHash: 'sha256:5ac3c1dc79dee79a'
-translatedAt: '2026-10-03T22:28:51.391805+00:00'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:1921113ac2ad17ec'
+sourceBodyHash: 'sha256:bdeff04caa42531e'
+translatedAt: '2026-12-12T20:13:24.184449+00:00'
 ---
 
 # Akademi Kecerdasan Buatan Taiwan: Telepon Tak Selesai Itu, dan Sepuluh Ribu Insinyur AI
@@ -281,28 +281,28 @@ Pada 2025, Tsai Ming-shun menerima penghargaan “100MVP Managers” edisi ke-18
 
 Dari 2018 hingga 2026, AIA telah berjalan selama delapan tahun. Chen Sheng-wei hanya hadir dalam tiga tahun pertamanya.
 
-## Pelajaran yang tidak pernah terwujud
+## Kelas yang Tidak Sempat Terwujud
 
-Tidak seorang pun mendengar gagasan lengkap dalam percakapan telepon pada 27 Maret 2020.
+Pada panggilan telepon tanggal 27 Maret 2020, tidak ada seorang pun yang mendengarkan seluruh konsep tersebut hingga selesai.
 
-Dua hari kemudian Chen Sheng-wei terjatuh. Tiga belas hari kemudian ia meninggal. Kursus pemrograman gratis untuk seluruh masyarakat yang ingin dibukanya tidak pernah terwujud.
+Dua hari kemudian, Chen Sheng-wei terjatuh. 13 hari kemudian, ia meninggal dunia. Kelas pemrograman gratis untuk seluruh rakyat yang ingin ia buka tidak pernah terwujud.
 
-Namun, pada Mei 2024, jumlah alumni AIA melampaui sepuluh ribu orang. Dalam konferensi pers, Tsai Ming-shun tidak lagi harus mengutip kalimat yang selalu diucapkan Chen Sheng-wei, “Kita harus membuat dunia memikirkan AI ketika melihat Taiwan.” Selama enam tahun sebelumnya, kalimat itu telah dituliskan ke dalam riwayat pekerjaan industri teknologi Taiwan melalui lebih dari sepuluh ribu insinyur.
+Namun pada Mei 2024, jumlah alumni AIA telah melampaui 10.000 orang. Dalam konferensi pers Tsai Ming-shun, tidak perlu lagi menyebutkan kalimat yang selalu diucapkan Chen Sheng-wei: "Jika ingin dunia melihat Taiwan, pikirkanlah AI". Selama enam tahun terakhir, kalimat ini telah tertulis dalam resume industri teknologi Taiwan melalui belasan ribu insinyur.
 
-AIA beralih dari program intensif penuh waktu selama 12 minggu dengan biaya NT$48.000 menjadi program singkat LLM selama tiga hari atau 21 jam dengan biaya NT$17.000. Dari pemimpin teknis menuju pemasyarakatan di industri. Dari sebuah akademi menjadi lini produksi talenta.
+AIA berkembang dari kamp intensif penuh waktu selama 12 minggu seharga NT$48.000, menjadi kelas singkat LLM selama 3 hari 21 jam seharga NT$17.000. Dari pemimpin teknis menuju popularisasi industri. Dari sebuah sekolah menjadi sebuah lini produksi talenta.
 
-“Kursus pemrograman gratis untuk seluruh masyarakat” yang diinginkan Chen Sheng-wei tidak pernah terwujud. Namun, hal lain yang diinginkannya—“jangan sampai ada lagi pihak yang tertinggal karena tidak dapat menemukan talenta AI”—telah separuh terwujud.
+"Kelas pemrograman gratis untuk seluruh rakyat" yang diinginkan Chen Sheng-wei tidak pernah terwujud. Namun, hal lain yang ia inginkan, yaitu "agar tidak ada lagi orang yang tertinggal karena tidak dapat menemukan talenta AI", telah terlaksana setengah jalan.
 
-Percakapan telepon yang tak sempat dituntaskan itu meninggalkan cita-cita yang belum selesai dan sepuluh ribu orang yang pernah duduk di ruang kelas AIA.
+Panggilan telepon yang tak terselesaikan itu meninggalkan sebuah cita-cita yang belum tuntas, bersama sepuluh ribu orang yang pernah duduk di ruang kelas AIA.
 
 ---
 
-**Bacaan lanjutan**:
+**Bacaan Lanjutan**:
 
-- [Kebangkitan Negara Kepulauan AI: Perkembangan Kecerdasan Buatan Taiwan dan Strategi Masa Depan](/id/technology/ai-development-in-taiwan) — gambaran menyeluruh tentang kerangka kebijakan AI Taiwan, tata letak industri, lima bidang strategis utama, dan kerja sama internasional
-- [AI dalam Keseharian Taiwan](/id/technology/taiwan-ai-in-daily-life) — penerapan nyata AI dalam kehidupan sehari-hari di Taiwan, termasuk di toko serbaada, rumah sakit, lahan pertanian, dan ruang kelas
-- [Industri Semikonduktor](/id/technology/taiwan-semiconductor-industry) — bagaimana para insinyur AI yang dibina AIA selama delapan tahun terhubung kembali dengan ekosistem teknologi informasi dan komunikasi yang telah dimiliki negara adidaya semikonduktor ini
-- [Mengapa Taiwan Membutuhkan Basis Pengetahuannya Sendiri](/id/about/why-taiwan-needs-its-own-knowledge-base) — Rektor Tsai Ming-shun mengatakan bahwa proporsi data lokal Taiwan di dunia internet kurang dari 0,1%; artikel ini mengukur kesenjangan tersebut dan membahas siapa yang seharusnya mencatat versinya
+- [Kebangkitan Negara Kepulauan AI: Kerangka Kebijakan Kecerdasan Buatan Taiwan](/id/technology/ai-development-in-taiwan) — Narasi menyeluruh tentang kerangka kebijakan AI Taiwan, tata letak industri, lima bidang strategis utama, dan kerja sama internasional
+- [Keseharian AI di Taiwan](/id/technology/taiwan-ai-in-daily-life) — Implementasi praktis AI dalam skenario sehari-hari seperti minimarket, rumah sakit, lahan pertanian, dan ruang kelas di Taiwan
+- [Industri Semikonduktor](/id/technology/taiwan-semiconductor-industry) — Bagaimana para insinyur AI yang dibina selama delapan tahun oleh AIA terhubung kembali ke ekosistem ICT yang sudah ada di negara kuat semikonduktor ini
+- [Mengapa Taiwan Membutuhkan Basis Pengetahuan Sendiri](/id/about/why-taiwan-needs-its-own-knowledge-base) — Kepala Urusan Akademik Tsai Ming-shun menyatakan bahwa proporsi data lokal Taiwan di dunia internet kurang dari 0,1%; artikel ini mengukur celah tersebut dan membahas siapa yang seharusnya mendokumentasikan versinya
 
 ## Sumber gambar
 
