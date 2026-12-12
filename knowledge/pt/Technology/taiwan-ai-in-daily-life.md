@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-sourceCommitSha: 'f6d049f619'
-sourceContentHash: 'sha256:53da925e7fa0c8af'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:0afec5a8b27c65c2'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-12-04T20:50:12.420393+00:00'
+translatedAt: '2026-12-12T20:38:13.195766+00:00'
 ---
 
 > Naquela clínica de medicina interna na esquina da sua rua, o médico leva 25 segundos para completar uma avaliação de risco de diabetes que antes levava 20 minutos. O atendente da FamilyMart resolve em três minutos o pedido de alimentos frescos que antes levava quinze. A pergunta que você faz ao atendimento no LINE não é respondida por uma pessoa. Os taiwaneses interagem com IA mais de dez vezes por dia, mas quase ninguém percebe isso.
@@ -153,9 +153,9 @@ A IA em Taiwan já não é assunto de notícia de tecnologia. Ela faz parte da l
 
 ---
 
-## Leitura complementar
+## Leitura Complementar
 
-- [Desenvolvimento e estratégia futura da inteligência artificial em Taiwan: dos dois Nobel de 2024 ao mercado noturno de Ningxia](/pt/technology/artificial-intelligence-development-strategy) — Traz a observação em nível de cenário do cotidiano da IA de volta ao tabuleiro geral: hardware 90%, mas na camada de software nenhum nome de Taiwan entra no Nobel de 2024 — a tensão estrutural.
-- [Indústria de IA inteligência artificial](/pt/technology/artificial-intelligence-industry)
-- [Desenvolvimento de IA](/pt/technology/ai-development-in-taiwan)
-- [Escola de Inteligência Artificial de Taiwan](/pt/technology/taiwan-ai-academy) — Como mais de oito mil engenheiros entraram no cotidiano da IA: da fundação em 2018 aos mais de dez mil alumni em 2024, a história de formação.
+- [O desenvolvimento da inteligência artificial em Taiwan e estratégias futuras: dos dois Prêmios Nobel de 2024 ao Mercado Noturno de Ningxia](/pt/technology/artificial-intelligence-development-strategy) — Trazendo as observações cotidianas sobre IA para o tabuleiro geral: a tensão estrutural onde o hardware representa 90%, mas a camada de software não possui nenhum nome taiwanês entre os laureados do Nobel de 2024.
+- [Indústria de Inteligência Artificial](/pt/technology/artificial-intelligence-industry) — O lado corporativo: como setores como saúde, manufatura e finanças estão aplicando a IA em campo.
+- [A ascensão da nação insular da IA: o quadro de políticas da inteligência artificial em Taiwan](/pt/technology/ai-development-in-taiwan) — O lado governamental: desde a "Estratégia de Pequena Nação para Grande IA" de 2017 e as duas fases do Plano de Ação de IA até a Lei Básica de Inteligência Artificial.
+- [Escola de Inteligência Artificial de Taiwan](/pt/technology/taiwan-ai-academy) — Como mais de oito mil engenheiros passaram a integrar o cotidiano da IA: a história de formação desde o início das aulas em 2018 até ultrapassar os 10 mil ex-alunos em 2024.

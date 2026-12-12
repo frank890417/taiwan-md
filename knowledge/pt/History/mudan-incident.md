@@ -1,13 +1,13 @@
 ---
-title: 'Incidente de Mudan: Colisão de Civilizações e Despertar da Soberania no Vale de Shimen'
-description: 'Em 1874, uma ação militar desencadeada por um naufrágio transformou o Vale de Shimen, no sul de Taiwan, no epicentro da configuração moderna do Leste Asiático. Isso não foi apenas a pedra de toque da expansão do Império Japonês, mas também o ponto de virada em que a corte Qing passou da defesa de fronteira para a governança ativa.'
+title: 'Incidente de Mudan: O Choque de Civilizações e o Despertar da Soberania no Desfiladeiro de Shimen'
+description: 'Em 1874, uma ação militar desencadeada por um naufrágio transformou o desfiladeiro de Shimen, no sul de Taiwan, no epicentro da geopolítica do Leste Asiático moderno.'
 date: 2026-07-17
 category: 'History'
 tags:
   [
     'Incidente de Mudan',
     'História de Taiwan',
-    'Relações Qing-Japão',
+    'Relações China-Japão',
     'Direito Internacional',
     'Povos Indígenas',
   ]
@@ -21,107 +21,104 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: '8bbc79579'
-sourceContentHash: 'sha256:e3a69cb47c1a8036'
-sourceBodyHash: 'sha256:9bc4997f79b02b1f'
-translatedAt: '2026-11-05T12:30:35+08:00'
+sourceCommitSha: 'f2e8825356'
+sourceContentHash: 'sha256:977021b4202a6bc2'
+sourceBodyHash: 'sha256:1e71abc48690e198'
+translatedAt: '2026-12-13T01:01:45+08:00'
 ---
 
-> **Visão geral em 30 segundos:** Em 1874, o Japão, alegando a morte de náufragos de Ryukyu, despachou tropas sob o comando de Saigō Tsugumichi para desembarcar em Taiwan. O conflito atingiu o auge no antigo campo de batalha de Shimen, terminando com o pagamento de 500.000 taéis de prata pela corte Qing e o reconhecimento da "obrigação civilizatória de proteger o povo" pelo Japão. Este evento pôs fim à dupla lealdade de Ryukyu e levou a corte Qing a iniciar a política de "abrir as montanhas e pacificar os aborígenes", colocando Taiwan formalmente no palco da governança moderna.
+> **Resumo em 30 segundos:** Em 1874, sob o pretexto de que tripulantes de Ryukyu foram mortos, o Japão enviou Saigo Tsugumichi para liderar uma incursão militar em Taiwan. O conflito atingiu seu ápice no antigo campo de batalha de Shimen e terminou com a Dinastia Qing pagando 500.000 taéis de prata e reconhecendo o "ato de proteção aos cidadãos" do Japão. Este evento encerrou a lealdade dupla de Ryukyu e impulsionou a política de "abertura das montanhas e pacificação dos indígenas" (kaishan fufan) da Dinastia Qing, lançando Taiwan formalmente no cenário da governança moderna.
 
-Em novembro de 1871, um navio tributário proveniente de Miyakojima naufragou na baía de Bayao, em Pingtung. Após os 66 tripulantes desembarcarem, 54 foram mortos por indígenas das comunidades de Kuskus e Mudan devido a barreiras linguísticas e mal-entendidos culturais[^1]. Essa tragédia, conhecida como "Incidente da Baía de Bayao", tornou-se, três anos depois, o pretexto perfeito para o governo Meiji expandir-se para o exterior. Em maio de 1874, ignorando a oposição de países como Reino Unido e Estados Unidos, o Japão enviou o tenente-general Saigō Tsugumichi à frente de mais de três mil soldados para desembarcar em Langqiao (atual Hengchun). Esta não foi apenas a primeira expedição militar ultramarina do Japão após a Restauração Meiji, mas uma operação meticulosamente planejada sob a bandeira da "civilização" com o objetivo real de aquisição territorial[^2].
+Em novembro de 1871, um navio tributário vindo da Ilha Miyako naufragou na Baía de Bayao, em Pingtung. Após desembarcarem, 54 dos 66 tripulantes foram mortos por indígenas das tribos Gaoshibu (高士佛社) e Mudan (牡丹社) devido a barreiras linguísticas e mal-entendidos culturais[^1]. Esta tragédia, conhecida como o "Incidente da Baía de Bayao", serviu três anos depois como o pretexto ideal para a expansão externa do governo Meiji. Em maio de 1874, ignorando a oposição de países como Reino Unido e Estados Unidos, o Japão enviou o vice-almirante Saigo Tsugumichi com mais de três mil soldados para desembarcar em Langqiao (atual Hengchun). Este não foi apenas o primeiro uso de força militar externa do Japão após a Restauração Meiji, mas um plano meticuloso que utilizava o pretexto da "civilização" para alcançar objetivos de "território"[^2].
 
-## Núcleo da tensão: De quem são os súditos? De quem é a terra fora da civilização?
+## Tensão Central: De quem são os súditos? É uma terra sem lei?
 
-A contradição central do Incidente de Mudan reside na fratura cognitiva entre os dois países sobre "soberania" e "jurisdição". A corte Qing há muito seguia a política do "Sulco do Boi de Barro" (土牛溝), considerando as áreas habitadas por indígenas como "terra fora da civilização" (化外之地); nas negociações iniciais, chegou a alegar que "os aborígenes crus são meus súditos fora da civilização" para se eximir de responsabilidade[^3]. Contudo, o Japão, aconselhado por Charles Le Gendre, utilizou de forma astuta o conceito de "terra sem dono" (terra nullius) do direito internacional moderno, argumentando que, já que a corte Qing não administrava a região, o Japão tinha o direito de intervir. Le Gendre afirmou explicitamente que, ao chamar o território aborígene de "fora da civilização", a corte Qing admitia não ter soberania efetiva sobre ele, podendo o Japão ocupá-lo com base no direito internacional[^4].
+O conflito central do Incidente de Mudan residia na lacuna de percepção entre as duas nações sobre os conceitos de "soberania" e "autoridade administrativa". A Dinastia Qing adotava há muito tempo a política de considerar as áreas habitadas por indígenas como "terras fora da civilização" (_huawai zhi di_), chegando a eximir-se de responsabilidades no início das negociações alegando que "os povos nativos são súditos fora da nossa jurisdição"[^3]. No entanto, sob o conselho de Charles Le Gendre (李仙得), o Japão utilizou de forma astuta o conceito de _terra nullius_ (terra de ninguém) do direito internacional moderno, argumentando que, como a Dinastia Qing não exercia governança sobre a área, o Japão tinha o direito de intervir. Le Gendre afirmou categoricamente que, ao classificar as terras indígenas como "fora da civilização", a Dinastia Qing admitia não possuir soberania substantiva sobre elas, permitindo que o Japão realizasse a ocupação conforme o direito internacional[^4].
 
-📝 Nota do curador: A alegação Qing de "fora da civilização" visava originalmente evitar responsabilidade diplomática, mas foi revertida pelo Japão como fundamento jurídico para a invasão. Esse debate forçou a corte Qing a aprender noções modernas de soberania, pondo fim à gestão fronteiriça ambígua.
+📝 Nota do Curador: A retórica de "fora da civilização" da Dinastia Qing foi inicialmente uma tentativa diplomática de evitar responsabilidades, mas acabou sendo usada pelo Japão como base jurídica para a agressão. Este debate forçou a Dinastia Qing a aprender os conceitos modernos de soberania, encerrando a era de governança de fronteiras ambíguas.
 
 ```tw-versus
-Posição Qing                        | Posição Japonesa
-Toda a ilha de Taiwan pertence ao mapa, mas o território aborígene não é administrado | Território aborígene é "terra sem dono"; não administrar é não ter dono
-Ryukyu é Estado tributário da Qing; Japão não tem direito de intervir | Povo de Ryukyu são "súditos japoneses"; expedição é para proteger o povo
-Vê o incidente como conflito local, busca acalmar as coisas | Vê o incidente como oportunidade de expansão imperial e consolidação territorial
+Posição da Dinastia Qing | Posição do Japão
+Todo o território de Taiwan faz parte do mapa, mas as terras indígenas não estão sob jurisdição administrativa | As terras indígenas são "terra de ninguém"; sem governo, não há soberania
+Ryukyu é um estado vassalo da China; o Japão não tem direito de intervir | Os habitantes de Ryukyu são "súditos do Japão"; a expedição visa protegê-los
+Vê o evento como um conflito local e deseja apaziguar a situação | Vê o evento como uma oportunidade para expansão imperial e estabelecimento territorial
 ```
 
-## A Batalha de Shimen: A Última Resistência de Aluku e Filho
+## A Batalha de Shimen: A última resistência dos pai e filho Aluku
 
-Em 22 de maio de 1874, a guerra eclodiu no Vale de Shimen (macacukes). O local é de terreno acidentado, com penhascos de ambos os lados formando um portal natural. O chefe de Mudan, Aluku (阿祿古), e seu filho A-luk (阿碌) lideraram seu povo, valendo-se da vantagem do terreno e de mosquetes de mecha, em uma batalha sangrenta contra o exército japonês equipado com armamento moderno[^6]. Apesar da bravura dos indígenas, o vale acabou caindo diante dos canhões de montanha e da superioridade numérica japonesas; Aluku e o filho tombaram em combate[^6].
+Em 22 de maio de 1874, os fogos da guerra foram acesos no desfiladeiro de Shimen (_macacukes_). O terreno era extremamente acidentado, com penhascos íngremes em ambos os lados formando um portal natural. O chefe Mudan, Aluku (阿祿古), e seu filho A-luk (阿碌), lideraram seu povo utilizando a vantagem do terreno e mosquetes de mecha para travar uma batalha sangrenta contra as forças japonesas equipadas com armamento moderno[^6]. Apesar da bravura dos indígenas, o desfiladeiro de Shimen acabou caindo diante dos canhões de montanha e da superioridade numérica do exército japonês; Aluku e seu filho morreram em combate[^6].
 
-Embora vitorioso militarmente, o exército japonês enfrentou no calor escaldante e nas selvas do sul de Taiwan um inimigo mais terrível: a malária. Dados mostram que o número de soldados japoneses mortos por doença superou em muito as baixas em combate.
+Embora o Japão tenha vencido militarmente, encontrou um inimigo ainda mais terrível no calor escaldante e nas selvas do sul de Taiwan: a malária. Dados indicam que o número de mortes japonesas por doença durante a estadia em Taiwan superou em muito as baixas em combate[^1][^10].
 
 ```tw-stat
-12       | Soldados japoneses mortos em combate | Apenas uma minoria ínfima
-561      | Soldados japoneses mortos por doença | Febres tornaram-se a maior ameaça
-~20.000  | Ocorrências de doença (pessoas-vezes) | Média de 2-3 episódios por soldado
+12 pessoas | Mortos em combate (Japão) | Representam uma minoria ínfima
+561 pessoas | Mortos por doença (Japão) | Febres tornaram-se a maior ameaça japonesa
+Aprox. 20.000 casos | Total de casos de doença | Média de 2 a 3 infecções por pessoa
+Fonte: Números de mortes em combate e por doença baseados nas estatísticas do Departamento de História da Academia de História do Japão (citado via Wikipédia, "Incidente de Mudan"); dados de infecção via Biblioteca da Universidade Feng Chia, 2024.
 ```
 
-Fonte: Arquivos do Ministério do Exército Japonês, Biblioteca da Universidade Feng Chia [^10]
+## Negociações Diplomáticas: 500.000 taéis de prata pelo "ato de proteção"
 
-## Negociações Diplomáticas: 500.000 Taéis de Prata pela "Obrigação Civilizatória de Proteger o Povo"
-
-À medida que o conflito entrava em impasse, a corte Qing enviou o ministro imperial Shen Baozhen a Taiwan para organizar a defesa. Em seus memoriais, Shen enfatizou: "Taiwan é a porta de entrada de toda a província; deve ser governada ativamente."[^11] Ele reforçou a defesa costeira enquanto travava um cabo de guerra diplomático com o lado japonês. Finalmente, sob mediação do ministro britânico Thomas Wade, as duas partes assinaram a "Convenção de Pequim" (北京專約). A corte Qing concordou em pagar 500.000 taéis de prata, dos quais 100.000 eram indenização e 400.000 destinavam-se às instalações deixadas pelo exército japonês em Taiwan[^9].
+Com a guerra em um impasse, a Dinastia Qing enviou o enviado imperial Shen Baozhen (沈葆楨) para Taiwan para organizar a defesa. Em seus relatórios imperiais, Shen enfatizou: "Taiwan é a porta de entrada da província; devemos governá-la ativamente"[^11]. Enquanto reforçava a defesa costeira, ele travava um cabo de guerra diplomático com o Japão. Finalmente, sob a mediação do ministro britânico Thomas Wade (威妥瑪), as partes assinaram o _Tratado de Pequim_. A Dinastia Qing concordou em pagar 500.000 taéis de prata, sendo 100.000 taéis destinados à compensação por perdas e 400.000 taéis para cobrir as despesas das instalações militares japonesas em Taiwan[^9].
 
 ```tw-figure
-500.000 taéis de prata
-Total pago pela corte Qing ao Japão, denominado no tratado como "indenização" e "aquisição de instalações"
-Convenção de Pequim, 1874
+NT$ 500.000 taéis de prata (em valor da época)
+Total pago pela Dinastia Qing ao Japão; o tratado refere-se como "compensação" e "aquisição de instalações"
+Tratado de Pequim, 1874
 ```
 
-O ponto mais controverso é que o tratado qualificou a ação japonesa como "obrigação civilizatória de proteger o povo" (保民義舉). Esses quatro caracteres equivaleram ao reconhecimento indireto, pela corte Qing, de que o povo de Ryukyu era nacional japonês, pavimentando diretamente a anexação formal de Ryukyu pelo Japão em 1879 (Disposição de Ryukyu)[^10]. Antes de retirar as tropas, Saigō Tsugumichi ainda proclamou arrogantemente: "Vós já conheceis vossa culpa; arrependei-vos e regenerai-vos, que meu exército se retirará."[^5]
+O ponto mais controverso foi que o tratado descreveu as ações japonesas como um "ato de proteção aos cidadãos". Essas palavras equivaleram ao reconhecimento indireto pela Dinastia Qing de que os habitantes de Ryukyu eram súditos japoneses, o que levou diretamente à anexação formal de Ryukyu pelo Japão em 1879 (o Descarte de Ryukyu)^[^10]. Em sua mensagem antes da retirada das tropas, Saigo Tsugumichi declarou com arrogância: "Visto que reconheceram seus erros e se arrependeram, nós nos retiraremos"[^5].
 
-## Impacto: Da Defesa de Fronteira à "Abertura das Montanhas e Pacificação dos Aborígenes"
+## Impacto: Da defesa de fronteira à "abertura das montanhas e pacificação dos indígenas"
 
-O Incidente de Mudan abalou profundamente a corte Qing. Shen Baozhen permaneceu em Taiwan após o evento, lançando a política em grande escala de "abrir as montanhas e pacificar os aborígenes". Ele aboliu a proibição de travessia para Taiwan, construiu três estradas transversais norte, centro e sul — sendo a central a famosa "Trilha Antiga de Batongguan" (八通關古道) hoje[^7].
+O Incidente de Mudan despertou um profundo senso de crise na Dinastia Qing. Após o incidente, Shen Baozhen permaneceu em Taiwan para implementar a política de larga escala de "abertura das montanhas e pacificação dos indígenas" (_kaishan fufan_). Ele revogou a proibição de viajar para Taiwan e construiu três grandes estradas transversais (Norte, Central e Sul), sendo a rota central a hoje famosa "Antiga Estrada Batongguan"[^7].
 
-### As Três Rotas de Abertura das Montanhas de Shen Baozhen
+### As Três Rotas de Shen Baozhen
 
-| Rota   | Responsável   | Terminais                           |
-| ------ | ------------- | ----------------------------------- |
-| Norte  | Luo Dachun    | Su'ao a Hualien                     |
-| Centro | Wu Guangliang | Linzipu (Nantou) a Puxige (Hualien) |
-| Sul    | Zhang Qiguang | Fengshan a Beinan                   |
+| Rota         | Responsável            | Origem e Destino                     |
+| ------------ | ---------------------- | ------------------------------------ |
+| Rota Norte   | Luo Dachun (羅大春)    | De Suao a Hualien                    |
+| Rota Central | Wu Guangliang (吳光亮) | De Linpupu (Nantou) a Puli (Hualien) |
+| Rota Sul     | Zhang Qiguang (張其光) | De Fengshan a Beinan                 |
 
-Além disso, Shen criou o condado de Hengchun e elevou a prefeitura de Taiwan, adicionando a prefeitura de Taipei, incorporando formalmente o sul e o leste de Taiwan ao mapa administrativo. Taiwan passou de ilha marginalizada a porta estratégica na primeira linha de defesa marítima do Império Qing[^11].
+Além disso, Shen Baozhen estabeleceu o condado de Hengchun e elevou o status administrativo da província de Taiwan, criando o subprefeito de Taipé, integrando formalmente o sul e o leste de Taiwan ao mapa administrativo. Taiwan deixou de ser uma ilha marginalizada para se tornar a porta estratégica de primeira linha na defesa costeira do Império Qing[^11].
 
 ```tw-timeline
-1871   | Incidente da Baía de Bayao | 54 náufragos de Miyakojima mortos
-1874.05 | Desembarque japonês | Saigō Tsugumichi lidera tropas a Langqiao
-1874.10 | Convenção de Pequim | Qing paga indenização, Japão retira tropas de Taiwan
-1875   | Criação do condado de Hengchun | Shen Baozhen impulsiona abertura das montanhas, fortalece governança
-1879   | Disposição de Ryukyu | Japão anexa formalmente Ryukyu, cria prefeitura de Okinawa
+1871 | Incidente da Baía de Bayao | 54 tripulantes de Miyako são mortos
+1874.05 | Incursão Japonesa | Saigo Tsugumichi lidera tropas para Langqiao
+1874.10 | Tratado de Pequim | Dinastia Qing paga indenização; tropas japonesas saem de Taiwan
+1875 | Criação do Condado de Hengchun | Shen Baozhen promove a política de abertura e governança das montanhas
+1879 | Descarte de Ryukyu | Japão anexa formalmente Ryukyu, estabelecendo a província de Okinawa
 ```
 
-## Conclusão: Os Ecos Históricos no Vale
+## Conclusão: O eco da história no desfiladeiro
 
-Hoje, ao entrar no antigo campo de batalha de Shimen, o vale continua escarpado, mas o cheiro de pólvora já se dissipou ao vento. O Incidente de Mudan deixou não apenas o monumento no topo do Monte Shimen, mas as pegadas profundas de Taiwan rumo à governança estatal moderna. Ele nos lembra que o destino de Taiwan sempre esteve intimamente ligado à geopolítica do Leste Asiático e do mundo. De "terra fora da civilização" a "porta estratégica", Taiwan completou, nessa colisão de civilizações, um despertar de soberania doloroso porém necessário.
+Ao visitar o antigo campo de batalha de Shimen hoje, o desfiladeiro permanece íngreme, mas o cheiro de pólvora daquela época dissipou-se com o vento. O que o Incidente de Mudan deixou não são apenas monumentos no topo da montanha de Shimen, mas as pegadas profundas de Taiwan em direção à governança estatal moderna. Ele nos lembra que o destino de Taiwan está permanentemente ligado à geopolítica do Leste Asiático e do mundo. De "terra fora da civilização" a "porta estratégica", Taiwan completou, neste choque de civilizações, um despertar de soberania doloroso, porém necessário.
 
-## Leitura Complementar
+## Leitura Adicional
 
-- [Incidente da Rover e Coqidacu (/pt/history/rover-incident-and-tauketok) — Outro choque entre naufrágio e soberania
-- [Período Qing (/pt/history/qing-dynasty-rule) — Virada na governança antes e depois da abertura das montanhas
-- [Charles Le Gendre (/pt/people/charles-le-gendre) — O conselheiro americano nos bastidores do evento
-
-## Referências
+- [O Incidente do Navio Luofa e Zhuo Qidou](/pt/history/rover-incident-and-tauketok) — Outro naufrágio e choque de soberania
+- [Período de Domínio Qing](/pt/history/qing-dynasty-rule) — A transição de governança antes e depois da política de abertura das montanhas
+- [Charles Le Gendre](/pt/people/charles-le-gendre) — O consultor americano por trás do incidente
 
 ## Referências
 
-[^1]: [Wikipédia. (s.d.). Incidente de Mudan. Recuperado de](https://zh.wikipedia.org/zh-hant/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6) — Entrada da Wikipédia: Entrada da Wikipédia
+[^1]: [Wikipédia. (s.d.). Incidente de Mudan. Recuperado de](https://zh.wikipedia.org/zh-hant/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6) — Artigo da Wikipédia: Artigo da Wikipédia
 
-[^2]: [Lin Cheng-rong. (2001, 11 junho). Discutindo o "Incidente de Mudan" na perspectiva da situação internacional no Leste Asiático. Sociedade Histórica de Taiwan. Recuperado de](https://www.twcenter.org.tw/thematic_series/history_class/tw_window/e02_20010611) — Ver texto original para suplemento de dados
+[^2]: [Lin Cheng-rong. (2001, 11 de junho). Uma perspectiva da situação internacional do Leste Asiático sobre o "Incidente de Mudan". Sociedade de História de Taiwan. Recuperado de](https://www.twcenter.org.tw/thematic_series/history_class/tw_window/e02_20010611) — Ver detalhes nos dados suplementares no link original
 
-[^3]: [Lin Wen-kai. (s.d.). Taiwan e a transformação imperial no Leste Asiático: O Incidente de Mudan. Comitê de Promoção de Estudos Ming-Qing, Academia Sinica. Recuperado de](https://mingqing.sinica.edu.tw/mingchingadminweb/SysModule/mvc/friendly_print.aspx?id=1320) — Academia Sinica: Academia Sinica
+[^3]: [Lin Wen-kai. (s.d.). Transformação Imperial de Taiwan e do Leste Asiático: O Incidente de Mudan. Comitê de Promoção de Estudos Ming e Qing da Academia Sinica. Recuperado de](https://mingqing.sinica.edu.tw/mingchingadminweb/SysModule/mvc/friendly_print.aspx?id=1320) — Academia Sinica: Academia Sinica
 
-[^4]: [The Reporter. (2021, 16 set.). Um manuscrito que abre uma história emaranhada: Por quem lutou Charles Le Gendre? Recuperado de](https://www.twreporter.org/a/taiwan-19-century-history-charles-le-gendre-manuscript) — Ver texto original para suplemento de dados
+[^4]: [The Reporter. (2021, 16 de setembro). Um manuscrito que revela uma história complexa: Por quem Charles Le Gendre lutou? Recuperado de](https://www.twreporter.org/a/taiwan-19-century-history-charles-le-gendre-manuscript) — Ver detalhes nos dados suplementares no link original
 
-[^6]: [Enciclopédia dos Povos Indígenas. (s.d.). Incidente de Mudan. Recuperado de](https://aborgpedia.alcd.center/detail?id=11741) — Ver texto original para suplemento de dados
+[^6]: [Enciclopédia dos Povos Indígenas. (s.d.). Incidente de Mudan. Recuperado de](https://aborgpedia.alcd.center/detail?id=11741) — Ver detalhes nos dados suplementares no link original
 
-[^10]: [Biblioteca da Universidade Feng Chia. (2024, 15 mar.). Matadores de mosquito: Do "Incidente de Mudan" à "Febre de Taiwan". Recuperado de](https://blogcastle.lib.fcu.edu.tw/archives/8496) — Ver texto original para suplemento de dados
+[^10]: [Biblioteca da Universidade Feng Chia. (2024, 15 de março). O assassino de mosquitos: Do "Incidente de Mudan" à "Febre de Taiwan". Recuperado de](https://blogcastle.lib.fcu.edu.tw/archives/8496) — Ver detalhes nos dados suplementares no link original
 
-[^11]: [StoryStudio. (2024, 7 jul.). Abolição da proibição de travessia, abertura da governança de fronteira de Taiwan: Shen Baozhen após o Incidente de Mudan. Recuperado de](https://storystudio.tw/article/gushi/shen-bao-zhen) — Ver texto original para suplemento de dados
+[^11]: [StoryStudio. (2024, 7 de julho). Revogando a proibição de viagem para Taiwan e iniciando a governança das áreas fronteiriças: Shen Baozhen após o Incidente de Mudan. Recuperado de](https://storystudio.tw/article/gushi/shen-bao-zhen) — Ver detalhes nos dados suplementares no link original
 
-[^9]: [Documentos dos Povos Indígenas. (s.d.). Mapas históricos e exploração espacial do Incidente de Mudan. Recuperado de](https://ihc.cip.gov.tw/EJournal/EJournalCat/99) — Ver texto original para suplemento de dados
+[^9]: [Documentação Indígena. (s.d.). História cartográfica e exploração espacial do Incidente de Mudan. Recuperado de](https://ihc.cip.gov.tw/EJournal/EJournalCat/99) — Ver detalhes nos dados suplementares no link original
 
-[^5]: [Museu Nacional de Taiwan. (s.d.). Pesquisa de artefatos relacionados ao "Incidente de Mudan". Recuperado de](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTIwL3JlbGZpbGUvMTQyODQvMTQ4NjY2L2IyNTU1MDMyLTEwZDgtNGEyYS04OGZiLTA1MDMxNjZlYzU2Mi5wZGY%3D&n=MTA05ZyL56uL6Ie654Gj5Y2a54mp6aSo44CM54mh5Li556S%2B5LqL5Lu244CN55u46Zec5paH54mp56CU56m2LnBkZg%3D%3D) — Ver texto original para suplemento de dados
+[^5]: [Museu Nacional de Taiwan. (s.d.). Pesquisa sobre artefatos relacionados ao "Incidente de Mudan". Recuperado de](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTIwL3JlbGZpbGUvMTQyODQvMTQ4NjY2L2IyNTU1MDMyLTEwZDgtNGEyYS04OGZiLTA1MDMxNjZlYzU2Mi5wZGY%3D&n=MTA05ZyL56uL6Ie654Gj5Y2a54mp6aSo44CM54mh5Li556S%2B5LqL5Lu244CN55u46Zec5paH54mp56CU56m2LnBkZg%3D%3D) — Ver detalhes nos dados suplementares no link original
 
-[^7]: [Museu Nacional do Palácio. (s.d.). "Abertura das Montanhas e Pacificação dos Aborígenes" — O Império Qing e os Povos Indígenas de Taiwan. Recuperado de](https://theme.npm.edu.tw/exh111/TaiwaneseIndigenous_O/ch/page-4.html) — Ver texto original para suplemento de dados
+[^7]: [Museu Nacional do Palácio. (s.d.). "Abertura das montanhas e pacificação dos indígenas" — O Império Qing e os povos indígenas de Taiwan. Recuperado de](https://theme.npm.edu.tw/exh111/TaiwaneseIndigenous_O/ch/page-4.html) — Ver detalhes nos dados suplementares no link original
