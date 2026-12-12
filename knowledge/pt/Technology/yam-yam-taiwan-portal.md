@@ -21,9 +21,9 @@ readingTime: 10
 relatedDiary: ['2026-07-05-175844-pr-sweep']
 curation: 'incubating'
 translatedFrom: 'Technology/蕃薯藤.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:a165c276f6d4407a'
-sourceBodyHash: 'sha256:8a57bfe7379ce603'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:bf0733f8a9b9e04f'
+sourceBodyHash: 'sha256:61a7ee5afe99cbe0'
 translatedAt: '2026-08-04T20:19:12+08:00'
 ---
 
@@ -39,7 +39,7 @@ Em 1993, quando o amigo Xiao Jing-deng (蕭景燈) lhe mostrou uma página web e
 
 No final de 1994, o "Yam" (蕃薯藤) entrou oficialmente em linha. O seu nome está carregado de significado local: a batata-doce (蕃薯) simboliza esta terra, e a trepadeira (藤) alude à expansão e ao crescimento vigoroso, fazendo eco ao espírito de "a batata-doce não teme a podridão da terra, só busca que ramos e folhas se transmitam geração após geração"[^3]. Inicialmente, o Yam tinha uma forte natureza "missionária" e de utilidade pública, visando promover o conhecimento da internet e ajudar ativamente organizações de movimentos sociais a difundir informação, como o lançamento do "Especial 228", "Especial do Dia do Trabalhador", etc., procurando apresentar aos internautas taiwaneses movimentos de reforma social nacionais e internacionais[^1][^3].
 
-```
+```tw-timeline
 1991 | Caso da Associação para a Independência de Taiwan: Chen Cheng-jan detido por visitar Shi Ming, disco rígido com materiais históricos danificado
 1993 | Iluminação sobre a internet: Xiao Jing-deng mostra página web, Chen Cheng-jan vislumbra potencial da rede
 1994 | Yam entra em linha: Rede de Informação Sociocultural de Taiwan estabelecida, Yam lançado oficialmente
@@ -74,7 +74,7 @@ Sob o impacto do rebentamento da bolha da internet, o Yam enfrentou desafios sev
 
 Esta transação chocou a indústria da internet na altura. O Yam, que já teve um valor de mercado de 81,2 mil milhões de NTD, viu o seu valor evaporar em quase 78 mil milhões em apenas seis anos[^1].
 
-```
+```tw-stat
 Variação do valor de mercado do Yam: a enorme queda entre ideal e realidade
 81,2 mil milhões | Valor de mercado máximo do Yam (2000)
 2,9 mil milhões  | Preço de venda do Yam (2006)

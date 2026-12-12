@@ -20,9 +20,9 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/陳思宏.md'
-sourceCommitSha: 'eaf22e5cf8'
-sourceContentHash: 'sha256:614611394f0bdd05'
-sourceBodyHash: 'sha256:aa5e5b4b6a3ee873'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:2489cd86a39224ac'
+sourceBodyHash: 'sha256:d3988a6aba796c8a'
 translatedAt: '2026-11-25T02:55:47.440103+00:00'
 ---
 
@@ -44,7 +44,7 @@ Trần Tư Hùng tốt nghiệp từ Khoa Tiếng Anh, Đại học Phụ Huyên
 
 Chặng đời này có vẻ như một lần rời bỏ thành công: từ nông thôn Chương Hóa lên Đài Bắc, rồi từ Đài Bắc tới Châu Âu. Nhưng tiểu thuyết và bài viết của Trần Tư Hùng liên tục chứng minh rằng rời khỏi quê hương không bằng loại bỏ quê hương. Anh vừa muốn trốn, vừa viết Vĩnh Tịnh thành "Cái Địa Phương Ma Quái"; vừa nhận được khoảng cách ở Berlin, vừa qua khoảng cách đó để nhìn lại gia đình, quyền lực cha quyền, và cơ thể của chính anh.
 
-```
+```tw-stat
 1976 | Năm sinh | Vĩnh Tịnh, Chương Hóa, đường Bát Đức
 9 | Thứ tự trong gia đình | Trên anh có bảy chị gái và một anh trai
 2004 | Chuyển tới Berlin | Bắt đầu từ công việc phóng viên đặc vụ

@@ -20,9 +20,9 @@ readingTime: 10
 relatedDiary: ['2026-07-05-175844-pr-sweep']
 curation: 'incubating'
 translatedFrom: 'Technology/蕃薯藤.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:a165c276f6d4407a'
-sourceBodyHash: 'sha256:8a57bfe7379ce603'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:bf0733f8a9b9e04f'
+sourceBodyHash: 'sha256:61a7ee5afe99cbe0'
 translatedAt: '2026-09-22T17:40:43+08:00'
 ---
 
@@ -64,7 +64,7 @@ Dưới tác động của bong bóng internet, Yam phải đối mặt với nh
 
 Giao dịch này đã gây chấn động ngành công nghiệp mạng lúc bấy giờ. Yam, từng có giá trị thị trường lên tới 8,12 tỷ Đài tệ, đã mất gần 7,8 tỷ Đài tệ trong vòng sáu năm [^1].
 
-```
+```tw-stat
 Biến động giá trị thị trường của Yam: Khoảng cách lớn giữa lý tưởng và thực tế
 8,12 tỷ | Giá trị thị trường cao nhất của Yam (năm 2000)
 290 triệu | Giá bán của Yam (năm 2006)

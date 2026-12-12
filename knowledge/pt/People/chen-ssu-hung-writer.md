@@ -20,9 +20,9 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/陳思宏.md'
-sourceCommitSha: 'eaf22e5cf8'
-sourceContentHash: 'sha256:614611394f0bdd05'
-sourceBodyHash: 'sha256:aa5e5b4b6a3ee873'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:2489cd86a39224ac'
+sourceBodyHash: 'sha256:d3988a6aba796c8a'
 translatedAt: '2026-11-25T03:53:16.896795+00:00'
 ---
 
@@ -44,7 +44,7 @@ Chen Sihong formou-se no Departamento de Inglês da Universidade Fu Jen e no Ins
 
 Essa trajetória parece uma fuga bem-sucedida: do interior de Changhua a Taipé, e de Taipé à Europa. Mas os romances e ensaios de Chen Sihong provam incessantemente que deixar a terra natal não equivale a se livrar dela. De um lado, quer fugir; de outro, transforma Yongjing em "Cidade Fantasma"; de um lado, ganha distância em Berlim; de outro, através dessa distância, reenxerga a família, o patriarcado e o próprio corpo.
 
-```
+```tw-stat
 1976 | Ano de nascimento | Beco Bade, Yongjing, Changhua
 9 | Posição na família | Sete irmãs e um irmão mais velhos
 2004 | Mudança para Berlim | Iniciou como trabalho de correspondente
@@ -134,7 +134,7 @@ Essa controvérsia merece ser preservada, não simplificada em «gente conservad
 
 Mais importante, "Sunga" prolonga a direção constante da escrita de Chen Sihong: primeiro pôr o corpo diante do leitor, depois perguntar por que só vemos aquela palavra, mas não vemos do que a personagem tem medo. Isso não significa que todos devam gostar do ensaio, nem que a seleção didática esteja imune a críticas; só lembra que, antes de criticar uma obra, pelo menos deixemos seu contexto completo entrar em cena.
 
-```
+```tw-timeline
 1976 | Nasce em Yongjing | Família agricultora, nono filho, família vira fonte inicial das histórias
 1994 aprox. | Vai para o norte na universidade | De filho cuidado, começa a aprender vida independente
 2004 | Muda-se para Berlim | Distância vira método de reolhar Taiwan e a si mesmo

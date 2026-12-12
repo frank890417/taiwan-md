@@ -21,9 +21,9 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:91f467d8cc029b74'
-sourceBodyHash: 'sha256:1f92c860af97938e'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:e3a69cb47c1a8036'
+sourceBodyHash: 'sha256:9bc4997f79b02b1f'
 translatedAt: '2026-11-05T13:12:21+08:00'
 ---
 
@@ -37,7 +37,7 @@ Le cœur de l'incident de Mudan réside dans le fossé qui sépare les deux Éta
 
 📝 Note du commissaire : L'argument « hors civilisation » de la cour Qing, conçu à l'origine pour se soustraire à ses obligations diplomatiques, fut retourné par le Japon en fondement juridique de son agression. Cette controverse força la cour Qing à s'approprier les concepts modernes de souveraineté, mettant un terme à la gestion floue des frontières.
 
-```
+```tw-versus
 Position de la cour Qing          | Position du Japon
 Taïwan tout entier fait partie du territoire, mais les territoires indigènes ne sont pas administrés | Les territoires indigènes sont des « terres sans maître » ; non-administration = absence de maître
 Ryūkyū est un État tributaire des Qing, le Japon n'a pas qualité pour intervenir | Les Ryūkyūens sont des « sujets japonais » ; l'expédition vise à protéger les nationaux
@@ -50,7 +50,7 @@ Le 22 mai 1874, les combats s'embrasèrent dans les gorges de Shimen (macacukes)
 
 Si l'armée japonaise l'emporta militairement, elle affronta dans la canicule et la jungle du sud de Taïwan un ennemi bien plus redoutable : le paludisme. Les archives indiquent que les décès par maladie dépassèrent de loin les pertes au combat.
 
-```
+```tw-stat
 12 hommes | Soldats japonais tués au combat | Proportion infime
 561 hommes | Soldats japonais morts de maladie | La fièvre, menace majeure
 Environ 20 000 épisodes | Nombre total de cas morbides | Moyenne de 2 à 3 épisodes par soldat
@@ -62,7 +62,7 @@ Source : Archives du ministère japonais de l'Armée, Bibliothèque de l'univers
 
 Alors que le conflit s'enlisait, la cour Qing dépêcha l'envoyé impérial Shen Baozhen pour organiser la défense de l'île. Dans ses mémoriaux, Shen insistait : « Taïwan est la porte de la province tout entière, il faut l'administrer activement. »[^11] Tout en renforçant la défense côtière, il engagea un bras de fer diplomatique avec le Japon. Sous la médiation du ministre britannique Wade, les deux parties signèrent la « Convention de Pékin ». La cour Qing accepta de verser 500 000 taels d'argent, dont 100 000 pour l'indemnisation des familles et 400 000 pour le rachat des installations laissées par l'armée japonaise[^9].
 
-```
+```tw-figure
 500 000 taels d'argent
 Indemnité totale versée par la cour Qing au Japon, qualifiée dans le traité d'« indemnisation » et de « rachat d'installations »
 Convention de Pékin, 1874
@@ -84,7 +84,7 @@ L'incident de Mudan sonna le réveil brutal de la cour Qing. Shen Baozhen resta 
 
 Par ailleurs, Shen Baozhen créa le district de Hengchun, éleva la préfecture de Taïwan au rang de préfecture supérieure et établit la préfecture de Taipei, intégrant officiellement le sud et l'est de Taïwan dans la carte administrative. D'île marginalisée, Taïwan devint la porte stratégique de première ligne de l'empire Qing en matière de défense côtière[^11].
 
-```
+```tw-timeline
 1871 | Incident de la baie de Bayao | 54 naufragés de Miyako tués
 1874.05 | Débarquement japonais | Saigō Tsugumichi débarque à Langqiao
 1874.10 | Convention de Pékin | Indemnité Qing, retrait japonais de Taïwan

@@ -21,9 +21,9 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:91f467d8cc029b74'
-sourceBodyHash: 'sha256:1f92c860af97938e'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:e3a69cb47c1a8036'
+sourceBodyHash: 'sha256:9bc4997f79b02b1f'
 translatedAt: '2026-11-05T12:30:35+08:00'
 ---
 
@@ -37,7 +37,7 @@ A contradição central do Incidente de Mudan reside na fratura cognitiva entre 
 
 📝 Nota do curador: A alegação Qing de "fora da civilização" visava originalmente evitar responsabilidade diplomática, mas foi revertida pelo Japão como fundamento jurídico para a invasão. Esse debate forçou a corte Qing a aprender noções modernas de soberania, pondo fim à gestão fronteiriça ambígua.
 
-```
+```tw-versus
 Posição Qing                        | Posição Japonesa
 Toda a ilha de Taiwan pertence ao mapa, mas o território aborígene não é administrado | Território aborígene é "terra sem dono"; não administrar é não ter dono
 Ryukyu é Estado tributário da Qing; Japão não tem direito de intervir | Povo de Ryukyu são "súditos japoneses"; expedição é para proteger o povo
@@ -50,7 +50,7 @@ Em 22 de maio de 1874, a guerra eclodiu no Vale de Shimen (macacukes). O local �
 
 Embora vitorioso militarmente, o exército japonês enfrentou no calor escaldante e nas selvas do sul de Taiwan um inimigo mais terrível: a malária. Dados mostram que o número de soldados japoneses mortos por doença superou em muito as baixas em combate.
 
-```
+```tw-stat
 12       | Soldados japoneses mortos em combate | Apenas uma minoria ínfima
 561      | Soldados japoneses mortos por doença | Febres tornaram-se a maior ameaça
 ~20.000  | Ocorrências de doença (pessoas-vezes) | Média de 2-3 episódios por soldado
@@ -62,7 +62,7 @@ Fonte: Arquivos do Ministério do Exército Japonês, Biblioteca da Universidade
 
 À medida que o conflito entrava em impasse, a corte Qing enviou o ministro imperial Shen Baozhen a Taiwan para organizar a defesa. Em seus memoriais, Shen enfatizou: "Taiwan é a porta de entrada de toda a província; deve ser governada ativamente."[^11] Ele reforçou a defesa costeira enquanto travava um cabo de guerra diplomático com o lado japonês. Finalmente, sob mediação do ministro britânico Thomas Wade, as duas partes assinaram a "Convenção de Pequim" (北京專約). A corte Qing concordou em pagar 500.000 taéis de prata, dos quais 100.000 eram indenização e 400.000 destinavam-se às instalações deixadas pelo exército japonês em Taiwan[^9].
 
-```
+```tw-figure
 500.000 taéis de prata
 Total pago pela corte Qing ao Japão, denominado no tratado como "indenização" e "aquisição de instalações"
 Convenção de Pequim, 1874
@@ -84,7 +84,7 @@ O Incidente de Mudan abalou profundamente a corte Qing. Shen Baozhen permaneceu 
 
 Além disso, Shen criou o condado de Hengchun e elevou a prefeitura de Taiwan, adicionando a prefeitura de Taipei, incorporando formalmente o sul e o leste de Taiwan ao mapa administrativo. Taiwan passou de ilha marginalizada a porta estratégica na primeira linha de defesa marítima do Império Qing[^11].
 
-```
+```tw-timeline
 1871   | Incidente da Baía de Bayao | 54 náufragos de Miyakojima mortos
 1874.05 | Desembarque japonês | Saigō Tsugumichi lidera tropas a Langqiao
 1874.10 | Convenção de Pequim | Qing paga indenização, Japão retira tropas de Taiwan
