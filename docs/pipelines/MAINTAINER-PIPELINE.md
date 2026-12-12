@@ -1134,6 +1134,8 @@ WebFetch URL → 驗證該 URL 是否真的提到 footnote 旁邊的 claim。若
 
 **腳註指回本站時要先問那篇審過沒**（2026-12-13 distill，[REFLEXES #16](../semiont/REFLEXES.md) 從內側被踩）：footnote 或對賬依據是 `taiwan.md` 站內文章時，先看那篇的 frontmatter `lastHumanReview`。站內文章可以當線索，不能當出處；指向 `lastHumanReview: false` 的那篇，它的錯會原樣進新文並且看起來有出處（12-12 一批二十篇裡三組各自量到：〈TAIDE〉抄〈台灣人工智慧實驗室〉的誤植、〈大里杙老街〉抄〈林爽文〉的年份錯、捷運三篇拿〈台灣聲景〉當腳註）。處置：請投稿者換成那篇背後的外部原始出處，或由本班換；站內文章留在延伸閱讀。上游那篇的錯同一班順手登記或修掉。
 
+量法（2026-12-13 self-evolve）：`python3 scripts/tools/self-citation-check.py --pr <N>` 只看 PR 新增的腳註行，判準是腳註第一個連結解析到 `lastHumanReview: false` 的站內文章（描述裡順帶的站內連結不算出處，解析不到的另列 ❓）。週讀數在週體檢 dossier §八之三。
+
 #### 4. 直接引語 source 含逐字原文
 
 任何「」直接引號 → URL 必須含原文逐字。若 URL 內容是記者敘事 paraphrase 而非當事人 quote → **強制改為敘事式**。
