@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T03:43:06+08:00",
-    "zhCommitHead": "0295c74536",
+    "lastUpdated": "2026-12-13T03:57:06+08:00",
+    "zhCommitHead": "c41e31391a",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1241,
-        "fresh": 1221,
-        "stale": 9,
+        "fresh": 1222,
+        "stale": 8,
         "metadata_stale": 6,
         "missing": 5,
         "orphan": 0
@@ -92,8 +92,8 @@
       },
       "ar": {
         "total_zh": 1241,
-        "fresh": 1218,
-        "stale": 11,
+        "fresh": 1219,
+        "stale": 10,
         "metadata_stale": 3,
         "missing": 9,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1241,
-        "fresh": 1168,
-        "stale": 32,
+        "fresh": 1169,
+        "stale": 31,
         "metadata_stale": 36,
         "missing": 5,
         "orphan": 0
@@ -40951,20 +40951,18 @@
         "en": {
           "path": "en/Technology/taiwan-robotics-industry.md",
           "translatedFrom": "Technology/台灣機器人產業.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:4702dd502f640592",
-          "sourceBodyHash": "sha256:2025d0771f75493c",
-          "translatedAt": "2026-11-17T17:46:47.060282+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:7d9e3ed7bc5b3423",
+          "sourceBodyHash": "sha256:6adfd64fad6e1f30",
+          "translatedAt": "2026-12-12T19:44:34.398999+00:00",
           "translationLastCommit": "bc2d83a7",
           "translationLastModified": "2026-11-18T01:58:45+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 20905,
+          "bytes": 20808,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/taiwan-robotics-industry.md",
@@ -75294,11 +75292,11 @@
           "sourceContentHash": "sha256:1baad3152ab15d23",
           "sourceBodyHash": "sha256:a23b59edb8a28a66",
           "translatedAt": "2026-12-12T18:11:53.131092+00:00",
-          "translationLastCommit": "f8ec6f57",
-          "translationLastModified": "2026-12-05T03:56:33+08:00",
+          "translationLastCommit": "c41e3139",
+          "translationLastModified": "2026-12-13T03:43:07+08:00",
           "inferred": false,
           "footnoteDefs": 62,
-          "bytes": 98769,
+          "bytes": 98773,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -75372,20 +75370,18 @@
         "de": {
           "path": "de/Society/medical-care-act.md",
           "translatedFrom": "Society/醫療法.md",
-          "sourceCommitSha": "f968b88fb5",
-          "sourceContentHash": "sha256:65167019e1cc608b",
-          "sourceBodyHash": "sha256:3559546ba11e55b0",
-          "translatedAt": "2026-12-07T02:54:16.053095+00:00",
+          "sourceCommitSha": "4d313dbbaa",
+          "sourceContentHash": "sha256:1baad3152ab15d23",
+          "sourceBodyHash": "sha256:a23b59edb8a28a66",
+          "translatedAt": "2026-12-12T19:43:56.573332+00:00",
           "translationLastCommit": "c17466ab",
           "translationLastModified": "2026-12-07T12:42:06+08:00",
           "inferred": false,
           "footnoteDefs": 62,
-          "bytes": 104748,
+          "bytes": 104591,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -225776,8 +225772,8 @@
           "sourceContentHash": "sha256:c32769188e20a14b",
           "sourceBodyHash": "sha256:a513b963227b885c",
           "translatedAt": "2026-12-12T19:28:08.676377+00:00",
-          "translationLastCommit": "d4b1ceab",
-          "translationLastModified": "2026-10-10T22:59:12+08:00",
+          "translationLastCommit": "c41e3139",
+          "translationLastModified": "2026-12-13T03:43:07+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 48963,
@@ -225820,18 +225816,18 @@
         "ar": {
           "path": "ar/Culture/taiwan-religion-and-temple-culture.md",
           "translatedFrom": "Culture/台灣宗教與寺廟文化.md",
-          "sourceCommitSha": "4f3974f86",
-          "sourceContentHash": "sha256:6711565bb7bee038",
-          "sourceBodyHash": "sha256:686b83435fcce4c2",
-          "translatedAt": "2026-09-26T20:52:49.281506+00:00",
+          "sourceCommitSha": "a427382725",
+          "sourceContentHash": "sha256:c32769188e20a14b",
+          "sourceBodyHash": "sha256:a513b963227b885c",
+          "translatedAt": "2026-12-12T19:38:19.968276+00:00",
           "translationLastCommit": "a37cd932",
           "translationLastModified": "2026-09-27T12:03:25+08:00",
           "inferred": false,
-          "footnoteDefs": 45,
-          "bytes": 54565,
+          "footnoteDefs": 46,
+          "bytes": 70262,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (46→45)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/taiwan-religion-and-temple-culture.md",
