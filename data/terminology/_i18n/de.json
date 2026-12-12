@@ -244,8 +244,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "Daumen hoch oder toll",
-    "glossHash": "e2dc6ff2b5a5",
+    "gloss": "Beeindruckend oder großartig",
+    "glossHash": "4a1fd9c58997",
     "model": "gemma4:12b",
     "notes": "China 「贊」= Taiwan 「讚」 (bedeutet Lobpreisung/großartig). Taiwan verwendet das Schriftzeichen 「讚」, während China es zu 「赞」 vereinfacht hat; in der traditionellen Schrift wird es wieder zu 「贊」.",
     "textHash": "156fc8ba9723"
@@ -2229,6 +2229,11 @@
     "glossHash": "8b4ee844569b",
     "model": "gemma4:12b"
   },
+  "wax-apple": {
+    "gloss": "Wachsapfel",
+    "glossHash": "09b76825791c",
+    "model": "gemma4:12b"
+  },
   "wei-bo-lu": {
     "gloss": "Mikrowellenherd",
     "glossHash": "354258b6ed9c",
@@ -2454,7 +2459,9 @@
     "china_path": "Nach dem Export der taiwanesischen Kultur entstanden in China zahlreiche nachfolgende Marken (wie HeyTea). „奶茶“ (Milchtee) hat in China eine andere Tradition im Hongkong-Stil, die einen anderen Ursprung als der taiwanesische 珍珠奶茶 hat.",
     "fork_cause": "Ursprünglich in Taiwan erfunden, wurde es später weltweit exportiert und wurde zu einem der größten diplomatischen Erfolge der taiwanesischen Esskultur.",
     "textHash": "2f4f81a25ac7",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "Bubble Tea",
+    "glossHash": "5f36263ce275"
   },
   "zhi-hui-xing-shou-ji": {
     "gloss": "Smartphone",
@@ -2714,6 +2721,11 @@
   "中原標準時間": {
     "gloss": "Central China Standard Time (Taiwan) vs. Beijing Time (China)",
     "glossHash": "8557acbdea63",
+    "model": "gemma4:12b"
+  },
+  "中古屋": {
+    "gloss": "Wohnung oder Haus aus zweiter Hand",
+    "glossHash": "64d0298e9ad2",
     "model": "gemma4:12b"
   },
   "中國台灣": {
@@ -3035,6 +3047,11 @@
   "人機介面": {
     "gloss": "Mensch-Maschine-Schnittstelle",
     "glossHash": "bc856bca8236",
+    "model": "gemma4:12b"
+  },
+  "人造皮": {
+    "gloss": "Künstliches Leder",
+    "glossHash": "19a78fa731b3",
     "model": "gemma4:12b"
   },
   "付款": {
@@ -3539,6 +3556,11 @@
     "china_path": "In China wird fermentierte Milch als „酸奶“ bezeichnet, was „Milch mit saurem Geschmack“ bedeutet.",
     "textHash": "980428383bb4"
   },
+  "優養化": {
+    "gloss": "Eutrophierung von Gewässern",
+    "glossHash": "ad02f69e3f44",
+    "model": "gemma4:12b"
+  },
   "儲存": {
     "gloss": "Speichern",
     "glossHash": "d6cff9913b43",
@@ -3689,6 +3711,11 @@
     "glossHash": "6d607ad4042f",
     "model": "gemma4:12b"
   },
+  "內線交易": {
+    "gloss": "Insiderhandel",
+    "glossHash": "2088bc11caec",
+    "model": "gemma4:12b"
+  },
   "內耗": {
     "gloss": "Selbstzerstörung durch zu viel Grübeln",
     "glossHash": "bc82587dbc59",
@@ -3715,6 +3742,11 @@
   "全域": {
     "gloss": "Der gesamte Bereich oder Umfang",
     "glossHash": "79947a8f29e4",
+    "model": "gemma4:12b"
+  },
+  "全壘打": {
+    "gloss": "Home Run beim Baseball",
+    "glossHash": "f45402a6da12",
     "model": "gemma4:12b"
   },
   "全家桶": {
@@ -3763,6 +3795,11 @@
   "八元樹": {
     "gloss": "Achtbaum in der Informatik",
     "glossHash": "dc816e6e1a34",
+    "model": "gemma4:12b"
+  },
+  "公事包": {
+    "gloss": "Aktentasche",
+    "glossHash": "868e143374f9",
     "model": "gemma4:12b"
   },
   "公交": {
@@ -3949,6 +3986,11 @@
   "列舉元": {
     "gloss": "Aufzählungswert",
     "glossHash": "e71a2be68971",
+    "model": "gemma4:12b"
+  },
+  "利多": {
+    "gloss": "Positive Marktentwicklung",
+    "glossHash": "911afc64e3bc",
     "model": "gemma4:12b"
   },
   "利比裡亞": {
@@ -4319,6 +4361,11 @@
     "glossHash": "92dc4135477a",
     "model": "gemma4:12b"
   },
+  "去光水": {
+    "gloss": "Nagellackentferner",
+    "glossHash": "78ca88c555f0",
+    "model": "gemma4:12b"
+  },
   "參數列": {
     "gloss": "Parameterliste",
     "glossHash": "bf30ce330de0",
@@ -4346,6 +4393,11 @@
     "notes": "Gehört zu den Trendwörtern auf Xiaohongshu im ersten Halbjahr 2026. Es ist ein Gegenterm zum Ästhetik-Trend 「精緻窮」(finanzielle Not beiem Streben nach Perfektion) und wurde zur Beobachtung aufgenommen.",
     "origin": "Ein Trendwort auf Xiaohongshu in China für das Jahr 2026. Es ist eine Gegenbewegung zur Ästhetik des „perfekten Lebens“ 「精緻生活」 (übermäßig inszeniert, künstlich präsentiert) der vorangegangenen Jahre und plädiert für einen authentischen, natürlichen Lebensstil ohne bewusste Inszenierung. Das Konzept in Taiwan kommt 「反矯情」 (gegen Künstlichkeit) nahe, wird aber als fester Begriff noch nicht allgemein im taiwanesischen Internet verwendet.",
     "textHash": "dd29cdfc6899"
+  },
+  "反聖嬰": {
+    "gloss": "La Niña Wetterphänomen",
+    "glossHash": "df6832481590",
+    "model": "gemma4:12b"
   },
   "反鏈結": {
     "gloss": "Entfernen von Verlinkungen",
@@ -4859,6 +4911,11 @@
     "origin": "Bezeichnet Personen im Internet, die gerne kontroverse oder herabwürdigende Äußerungen verbreiten. 「噴」(pēn) beschreibt eine ununterbrochene Flut an Worten oder das Äußern von harten Anschuldigungen.",
     "textHash": "ea66f2c2ca9b"
   },
+  "噴射機": {
+    "gloss": "Düsenflugzeug",
+    "glossHash": "61c39a6d6645",
+    "model": "gemma4:12b"
+  },
   "四元樹": {
     "gloss": "Ein Quadtree (in Taiwan: 四元樹, in China: 四叉樹).",
     "glossHash": "c3b6651a814b",
@@ -4987,6 +5044,11 @@
     "glossHash": "3d095929dbf7",
     "model": "gemma4:12b"
   },
+  "園遊會": {
+    "gloss": "Jahrmarkt oder Gartenfest",
+    "glossHash": "c5d3799797ac",
+    "model": "gemma4:12b"
+  },
   "圓珠筆": {
     "gloss": "Kugelschreiber.",
     "glossHash": "e0c727b0c92c",
@@ -5043,6 +5105,11 @@
     "glossHash": "ae1e5deaffdb",
     "model": "gemma4:12b"
   },
+  "土石流": {
+    "gloss": "Schlammlawine oder Geröllfluss",
+    "glossHash": "bcf0c6a6fa00",
+    "model": "gemma4:12b"
+  },
   "在地化": {
     "gloss": "Lokalisierung.",
     "glossHash": "ffcea3e8dc16",
@@ -5092,6 +5159,11 @@
     "glossHash": "1f511de378f5",
     "model": "gemma4:12b"
   },
+  "基因體": {
+    "gloss": "Genom",
+    "glossHash": "092eff0337d2",
+    "model": "gemma4:12b"
+  },
   "基本類型": {
     "gloss": "Basistyp",
     "glossHash": "18b7379c4979",
@@ -5130,6 +5202,11 @@
   "報導": {
     "gloss": "Bericht",
     "glossHash": "9a2b573f0663",
+    "model": "gemma4:12b"
+  },
+  "報導文學": {
+    "gloss": "Reportage-Literatur",
+    "glossHash": "a2b7f193b7b5",
     "model": "gemma4:12b"
   },
   "報酬率": {
@@ -5200,6 +5277,11 @@
   "外來鍵": {
     "gloss": "externe Taste",
     "glossHash": "12713bdab7fa",
+    "model": "gemma4:12b"
+  },
+  "外匯存底": {
+    "gloss": "Devisenreserven",
+    "glossHash": "303cfdba446b",
     "model": "gemma4:12b"
   },
   "外帶": {
@@ -5369,6 +5451,16 @@
     "china_path": "Verwendung in Hongkong",
     "textHash": "e8fe7118d612"
   },
+  "太空梭": {
+    "gloss": "Weltraumshuttle",
+    "glossHash": "54ea675a0ef5",
+    "model": "gemma4:12b"
+  },
+  "太陽眼鏡": {
+    "gloss": "Sonnenbrille",
+    "glossHash": "436a6e8e141b",
+    "model": "gemma4:12b"
+  },
   "失智症": {
     "gloss": "Dementia",
     "glossHash": "81506c21389d",
@@ -5477,6 +5569,11 @@
     "notes": "Quelle: caris-events/invade (CC0)",
     "origin": "Beschreibt eine strahlende Haut, als wäre sie gerade von der Mutter geboren worden. Manchmal kann es als „mit angeborenen Talenten“ oder „von Natur aus“ bezeichnet werden.",
     "textHash": "e5f5f0764631"
+  },
+  "嬉皮": {
+    "gloss": "Hippie",
+    "glossHash": "6714e7f88459",
+    "model": "gemma4:12b"
   },
   "子句": {
     "gloss": "Nebensatz",
@@ -5619,6 +5716,16 @@
     "glossHash": "b2681c686bca",
     "model": "gemma4:12b"
   },
+  "安親班": {
+    "gloss": "Betreutes Nachmittagsangebot für Kinder",
+    "glossHash": "12d7d9195a60",
+    "model": "gemma4:12b"
+  },
+  "安非他命": {
+    "gloss": "Amphetamin",
+    "glossHash": "2f777d5ad047",
+    "model": "gemma4:12b"
+  },
   "宏": {
     "gloss": "Makro",
     "glossHash": "b52fd0c9385c",
@@ -5666,7 +5773,9 @@
     "notes": "Der gesamte Satz 「家人們誰懂啊」 ist bereits zu einem Meme geworden und wird in Taiwan häufig ironisch verwendet.",
     "origin": "Eine Anrede für das Publikum in der Livestream-Verkaufs-Kultur in China. Streamer nutzen 「家人們」 (Familienmitglieder), um ein Gefühl von Nähe zu erzeugen und Bestellungen zu fördern; daraus entwickelte sich die Satzstruktur 「家人們誰懂啊」, um Unverständnis auszudrücken und Resonanz zu suchen. Streamer in Taiwan verwenden stattdessen üblicherweise 「大家」, 「各位觀眾」 oder 「寶寶們」. Nutzer auf PTT und Threads reagieren empfindlich auf diesen Begriff („Es nervt mich mehr als das Wort ‚Qīn‘“), da die kommerzielle Aneignung von Verwandtschaftsbezeichnungen im taiwanesischen Sprachgefühl als übertrieben empfunden wird.",
     "textHash": "1e30d5ea3288",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "Anrede für die Community",
+    "glossHash": "d1418d4f1e78"
   },
   "寄": {
     "gloss": "In Taiwan: 完蛋了 / GG; in China: 寄",
@@ -5693,6 +5802,13 @@
     "notes": "Quelle: caris-events/invade (CC0)",
     "origin": "Betont, dass etwas sehr solide und schwer zu erschüttern ist.",
     "textHash": "a9c25e8f774a",
+    "model": "gemma4:12b",
+    "gloss": "Solide und verlässlich",
+    "glossHash": "3028e916da9f"
+  },
+  "實收資本": {
+    "gloss": "Eingezahltes Kapital",
+    "glossHash": "e017790ce181",
     "model": "gemma4:12b"
   },
   "實時": {
@@ -5708,6 +5824,11 @@
     "glossHash": "35daab03ae6d",
     "model": "gemma4:12b"
   },
+  "實習醫師": {
+    "gloss": "Assistenzarzt",
+    "glossHash": "fe510f4ded13",
+    "model": "gemma4:12b"
+  },
   "實錘": {
     "gloss": "In Taiwan: 證實 / 證明; in China: 實錘",
     "glossHash": "880d6073b4fb",
@@ -5715,6 +5836,11 @@
     "notes": "Quelle: caris-events/invade (CC0)",
     "origin": "Etwas wird durch starke Beweise bestätigt, ein endgültiges Urteil wird gefällt.",
     "textHash": "bb5bf4656f9e"
+  },
+  "實體位址": {
+    "gloss": "Physische Adresse",
+    "glossHash": "7aa460422c5f",
+    "model": "gemma4:12b"
   },
   "實體化": {
     "gloss": "In Taiwan: 實體化; in China: 實例化",
@@ -5724,6 +5850,11 @@
   "實體層": {
     "gloss": "In Taiwan: 實體層; in China: 物理層",
     "glossHash": "de3a1b83b28b",
+    "model": "gemma4:12b"
+  },
+  "實體記憶體": {
+    "gloss": "Physischer Arbeitsspeicher",
+    "glossHash": "9d00dec29854",
     "model": "gemma4:12b"
   },
   "寫死": {
@@ -5751,6 +5882,11 @@
   "寶僑": {
     "gloss": "In Taiwan: 寶僑; in China: 宝洁",
     "glossHash": "90c12d849d16",
+    "model": "gemma4:12b"
+  },
+  "封包交換": {
+    "gloss": "Paketvermittlung",
+    "glossHash": "a25d438e808d",
     "model": "gemma4:12b"
   },
   "封禁": {
@@ -6073,6 +6209,11 @@
   "已停用": {
     "gloss": "Deaktiviert",
     "glossHash": "4a028b7bed2f",
+    "model": "gemma4:12b"
+  },
+  "已開發國家": {
+    "gloss": "Industrieland oder fortgeschrittener Staat",
+    "glossHash": "c7396398741b",
     "model": "gemma4:12b"
   },
   "巴塞隆納": {
@@ -6890,6 +7031,11 @@
     "glossHash": "3da684791a15",
     "model": "gemma4:12b"
   },
+  "戴奧辛": {
+    "gloss": "Dioxin",
+    "glossHash": "c9513d85b281",
+    "model": "gemma4:12b"
+  },
   "房貸": {
     "gloss": "Hypothek oderer Wohnungsbaudarlehen",
     "glossHash": "8e0323f41866",
@@ -7058,6 +7204,11 @@
     "origin": "Die Aktion, das Bild eines Handys oder Computers auf einen Fernseher zu übertragen. Auf der Google Taiwan (Traditionelles Chinesisch) Hilfeseite „從 Chrome 投放到電視“ (Von Chrome auf den Fernseher übertragen) steht: „你投放的影片或圖片會顯示在電腦和電視上“ (Die von Ihnen übertragenen Videos oder Bilder werden auf dem Computer und dem Fernseher angezeigt). Die Anleitung von BenQ Taiwan aus dem Jahr 2021 hat den Titel „手機畫面投影／鏡射到電視“ (Handybild auf Fernseher projizieren/spiegeln), und im Fließtext heißt es: „把手機、平板甚至電腦的畫面或影片投放到電視上“ (Übertragen Sie Bilder oder Videos von Handys, Tablets oder sogar Computern auf den Fernseher). Im Fließtext derselben Seite erscheint „投屏“ nicht, aber im Tag steht „手機投屏“ (Handy-Bildschirmspiegelung). In China wird „投屏“ verwendet; sowohl die Huawei China Support-Seite als auch Nachrichten in chinesischen sozialen Medien (zum Beispiel Netzer, die in einem Einkaufszentrum „投屏“ nutzten, um zu trauern) verwenden diesen Begriff.",
     "fork_cause": "„屏“ gehört zur Wortfamilie (Lockscreen, Schwarzbildschirm, Screenshot, großer Bildschirm) und wird in Taiwan in der Lokalisierung von Benutzeroberflächen durch „畫面／螢幕／投放“ (Bild/Bildschirm/Übertragung) ersetzt, während in China „屏“ verwendet wird.",
     "textHash": "7c07c40f8b21"
+  },
+  "投影機": {
+    "gloss": "Projektor",
+    "glossHash": "63fd486ee639",
+    "model": "gemma4:12b"
   },
   "投訴電話": {
     "gloss": "Beschwerdehotline.",
@@ -7310,6 +7461,11 @@
     "notes": "Lokalisierte Begriff für Benutzeroberflächen. Der Begriff 「推播」 ist in Taiwan fest etabliert, während 「推送」 in Benutzeroberflächen von Apps in China verwendet wird.",
     "origin": "Übersetzungsunterscheidung für „push notification“: Taiwan übersetzt es als 「推播通知」（推播）, China übersetzt es als 「推送」（消息推送）. Die Lokalisierung der Benutzeroberflächen von Mobiltelefonen in Taiwan (traditionelle chinesische Versionen von Apple und Google) hat sich auf 「推播\" festgelegt, während Apps in China und Benutzeroberflächen in vereinfachtem Chinesisch 「推送\" verwenden. Nutzer in Taiwan, die chinesische Apps (wie Xiaohongshu oder Douyin) verwenden, sehen in den Einstellungsseiten 「推送\".",
     "textHash": "06e39d9ebef2"
+  },
+  "掩埋場": {
+    "gloss": "Deponie",
+    "glossHash": "ab3bcafdf999",
+    "model": "gemma4:12b"
   },
   "措施": {
     "gloss": "Maßnahme",
@@ -8027,6 +8183,11 @@
   "東加": {
     "gloss": "Dominika",
     "glossHash": "cc7cc7d8e0af",
+    "model": "gemma4:12b"
+  },
+  "東協": {
+    "gloss": "ASEAN (Verband Südostasiatischer Nationen)",
+    "glossHash": "eec48a1e9114",
     "model": "gemma4:12b"
   },
   "果凍": {
@@ -9236,6 +9397,16 @@
     "glossHash": "2f21b9c3edf0",
     "model": "gemma4:12b"
   },
+  "益智玩具": {
+    "gloss": "Lernspielzeug zur Förderung der Intelligenz",
+    "glossHash": "2455a3ff9ac7",
+    "model": "gemma4:12b"
+  },
+  "監督式學習": {
+    "gloss": "Überwachtes Lernen",
+    "glossHash": "acee04b90e40",
+    "model": "gemma4:12b"
+  },
   "監視": {
     "gloss": "In Taiwan: 監視, in China: 監控",
     "glossHash": "8db0c42b2ae0",
@@ -9247,6 +9418,21 @@
   "盧安達": {
     "gloss": "In Taiwan: 盧旺達, in China: 盧安達",
     "glossHash": "4c8f588e64cf",
+    "model": "gemma4:12b"
+  },
+  "目前版本": {
+    "gloss": "Aktuelle Version",
+    "glossHash": "a1ac13631a3f",
+    "model": "gemma4:12b"
+  },
+  "目標使用者": {
+    "gloss": "Zielanwender",
+    "glossHash": "a152ae0a72d2",
+    "model": "gemma4:12b"
+  },
+  "目標軟體": {
+    "gloss": "Zielsoftware",
+    "glossHash": "35ffbc94a002",
     "model": "gemma4:12b"
   },
   "目的檔": {
@@ -9288,6 +9474,11 @@
   "直譯器": {
     "gloss": "In Taiwan: 直譯器, in China: 解釋器",
     "glossHash": "2e79168e01b1",
+    "model": "gemma4:12b"
+  },
+  "直譯語言": {
+    "gloss": "Direkt übersetzte Sprache",
+    "glossHash": "d9bd11c35128",
     "model": "gemma4:12b"
   },
   "相互資訊": {
@@ -9967,6 +10158,11 @@
     "glossHash": "783e168f25f6",
     "model": "gemma4:12b"
   },
+  "紅血球": {
+    "gloss": "Rote Blutkörperchen",
+    "glossHash": "67f8ca7f4c78",
+    "model": "gemma4:12b"
+  },
   "紋理": {
     "gloss": "Textur, Muster oder Materialoberfläche",
     "glossHash": "10946eba81d0",
@@ -10436,6 +10632,11 @@
     "origin": "Der Begriff 「鐵哥們」 (Tiegemen), der aus Nordost-China stammt, ist eine Anrede für einen guten Freund.",
     "textHash": "b764438e7fbb"
   },
+  "考古題": {
+    "gloss": "Fragen aus vergangenen Prüfungen",
+    "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
   "聖克里斯多福及尼維斯": {
     "gloss": "St. Kitts und Nevis",
     "glossHash": "b29366e06fc4",
@@ -10444,6 +10645,11 @@
   "聖地牙哥": {
     "gloss": "Santiago",
     "glossHash": "eea5110d6cc1",
+    "model": "gemma4:12b"
+  },
+  "聖嬰": {
+    "gloss": "El Niño",
+    "glossHash": "365f552f4e15",
     "model": "gemma4:12b"
   },
   "聖文森乖格瑞那丁": {
@@ -10569,6 +10775,11 @@
     "glossHash": "e1d1ca78a364",
     "model": "gemma4:12b"
   },
+  "胺基酸": {
+    "gloss": "Aminosäure",
+    "glossHash": "b17ae4417de2",
+    "model": "gemma4:12b"
+  },
   "脫單": {
     "gloss": "Einen Partner finden / nicht mehr Single",
     "glossHash": "2be52f85c3b3",
@@ -10585,6 +10796,11 @@
   "腦中風": {
     "gloss": "Schlaganfall",
     "glossHash": "ec4091739c7f",
+    "model": "gemma4:12b"
+  },
+  "腦力激盪": {
+    "gloss": "Brainstorming",
+    "glossHash": "d0521bd1a540",
     "model": "gemma4:12b"
   },
   "腦子": {
@@ -10639,6 +10855,11 @@
     "glossHash": "f3159ae8304e",
     "model": "gemma4:12b"
   },
+  "自動販賣機": {
+    "gloss": "Verkaufsautomat",
+    "glossHash": "50012b2c8a8b",
+    "model": "gemma4:12b"
+  },
   "自取": {
     "gloss": "Selbstabholung (Taiwan: 自取)",
     "glossHash": "45c30cb48f7d",
@@ -10682,6 +10903,11 @@
     "glossHash": "a2791926dd5a",
     "model": "gemma4:12b"
   },
+  "航廈": {
+    "gloss": "Flughafenterminal",
+    "glossHash": "9152cfff2deb",
+    "model": "gemma4:12b"
+  },
   "艾特": {
     "gloss": "Erwähnung oder Markierung (Taiwan: 標註 / 提醒)",
     "glossHash": "8507fff95729",
@@ -10698,6 +10924,11 @@
   "芝士": {
     "gloss": "Käse (Taiwan: 起司)",
     "glossHash": "c34dad02c938",
+    "model": "gemma4:12b"
+  },
+  "芮氏": {
+    "gloss": "Richterskala",
+    "glossHash": "cd47741ed72d",
     "model": "gemma4:12b"
   },
   "花生": {
@@ -10856,6 +11087,11 @@
     "glossHash": "9ea0629569f0",
     "model": "gemma4:12b"
   },
+  "薩克斯風": {
+    "gloss": "Saxophon",
+    "glossHash": "603d4c967860",
+    "model": "gemma4:12b"
+  },
   "薯條": {
     "gloss": "Kartoffelsticks (薯條).",
     "glossHash": "d33a3ea05bed",
@@ -10913,6 +11149,11 @@
     "glossHash": "4ae960059504",
     "model": "gemma4:12b"
   },
+  "虛擬私人網路": {
+    "gloss": "Virtuelles privates Netzwerk (VPN)",
+    "glossHash": "21c5342a6840",
+    "model": "gemma4:12b"
+  },
   "虛擬記憶體": {
     "gloss": "Virtual memory; Taiwan: 虛擬記憶體, China: 虛擬內存",
     "glossHash": "d21163071e00",
@@ -10951,6 +11192,11 @@
   "螢光幕": {
     "gloss": "Fluorescent screen; Taiwan: 螢光幕, China: 熒光屏",
     "glossHash": "f84fd50f341a",
+    "model": "gemma4:12b"
+  },
+  "螢幕保護裝置": {
+    "gloss": "Bildschirmschoner",
+    "glossHash": "2f8ae4b2b5c0",
     "model": "gemma4:12b"
   },
   "螢幕擷取": {
@@ -11159,7 +11405,9 @@
     "fork_cause": "Eindringen von Partikeln auf der Nuancenebene, das mit dem Rhythmus von Dialogen in chinesischen Kurzvideos und In-Game-Sprachausgaben einhergeht.",
     "exceptions": "「行不行」, 「還行」 und 「不行」 sind gängige taiwanesische Alltagssprüche und haben nichts mit diesem Eintrag zu tun.",
     "textHash": "0cb4e097821b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "Einverständnis oder Akzeptanz",
+    "glossHash": "10a2bee214d0"
   },
   "行政處分": {
     "gloss": "Verwaltungsmaßnahme",
@@ -11185,6 +11433,11 @@
     "gloss": "Interprozesskommunikation",
     "glossHash": "ca53b2c5a2e6",
     "model": "gemma4:12b"
+  },
+  "行車執照": {
+    "gloss": "Fahrzeugschein (Zulassungsbescheinigung)",
+    "glossHash": "8bc95f9ccda5",
+    "model": "manual"
   },
   "行銷策略": {
     "gloss": "Marketingstrategie",
@@ -11262,6 +11515,11 @@
   "複雜性類別": {
     "gloss": "Komplexitätskategorie",
     "glossHash": "21a266e7bec6",
+    "model": "gemma4:12b"
+  },
+  "西洋棋": {
+    "gloss": "Schach",
+    "glossHash": "27b24d8ad0ea",
     "model": "gemma4:12b"
   },
   "西蘭花": {
@@ -11717,6 +11975,11 @@
     "origin": "Bezieht sich auf die Informationsseite, die man auf einigen Mobiltelefonen erreicht, indem man vom Desktop nach links wischt; diese Seite enthält normalerweise Widgets oder Wettervorhersagen. Da das Wischen nach rechts zur zweiten Seite führt, wird das Wischen nach links von Menschen in China als 「負一」 (Minus eins) bezeichnet.",
     "textHash": "04acfe7853e4"
   },
+  "負成長": {
+    "gloss": "Negatives Wachstum",
+    "glossHash": "8445aaf86e8a",
+    "model": "gemma4:12b"
+  },
   "負載平衡": {
     "gloss": "Ausgleich der Systemlast (Load Balancing).",
     "glossHash": "94fba352d283",
@@ -12127,6 +12390,11 @@
     "glossHash": "50bf28043381",
     "model": "gemma4:12b"
   },
+  "身分證": {
+    "gloss": "Personalausweis",
+    "glossHash": "03ca04a92eea",
+    "model": "gemma4:12b"
+  },
   "躺平": {
     "gloss": "Passivität: Taiwan 「擺爛 / 我就爛」, China 「躺平」",
     "glossHash": "b439b2bd3ee0",
@@ -12257,6 +12525,11 @@
     "origin": "Etwas ist so tragisch oder erbärmlich, dass es den Augen weh tut.",
     "textHash": "c2f88758a5cf"
   },
+  "辦公大樓": {
+    "gloss": "Bürogebäude",
+    "glossHash": "b8d615dc3baa",
+    "model": "gemma4:12b"
+  },
   "辨識": {
     "gloss": "Identifizieren",
     "glossHash": "8f81d0b3f7a2",
@@ -12284,6 +12557,11 @@
   "追加評價": {
     "gloss": "Zusätzliche Bewertung",
     "glossHash": "045c0ad029ae",
+    "model": "gemma4:12b"
+  },
+  "追撞": {
+    "gloss": "Auffahrunfall",
+    "glossHash": "adc059084fee",
     "model": "gemma4:12b"
   },
   "追高": {
@@ -12474,6 +12752,11 @@
   "運送中": {
     "gloss": "wird versandt",
     "glossHash": "43610284b8c9",
+    "model": "gemma4:12b"
+  },
+  "過動症": {
+    "gloss": "ADHS",
+    "glossHash": "5258932c5dde",
     "model": "gemma4:12b"
   },
   "過度擬合": {
@@ -12686,6 +12969,11 @@
     "glossHash": "486298fe7d02",
     "model": "gemma4:12b"
   },
+  "酪梨": {
+    "gloss": "Avocado",
+    "glossHash": "d056d80c1ea0",
+    "model": "gemma4:12b"
+  },
   "酸牛奶": {
     "gloss": "Buttermilk / Yogurt drink",
     "glossHash": "39430abc04f4",
@@ -12843,6 +13131,11 @@
     "glossHash": "410c7f1d0de0",
     "model": "gemma4:12b"
   },
+  "鏈結搜尋": {
+    "gloss": "Linksuche",
+    "glossHash": "044b6bb6951c",
+    "model": "gemma4:12b"
+  },
   "鏈結正向": {
     "gloss": "Vorwärtsverweis",
     "glossHash": "710a9cba3b51",
@@ -12895,6 +13188,11 @@
     "model": "gemma4:12b",
     "notes": "Die Open-Source-Community in Taiwan verwendet auch häufig den Begriff 「開源」 (Open Source) (wie die Open Culture Foundation OCF). Beide Begriffe werden auf beiden Seiten verwendet und stellen keine einseitige Abweichung dar.",
     "textHash": "c0339eb9f2ef"
+  },
+  "開發中國家": {
+    "gloss": "Entwicklungsland",
+    "glossHash": "23324bbc7769",
+    "model": "gemma4:12b"
   },
   "開盒": {
     "gloss": "Doxing",
@@ -12982,6 +13280,16 @@
   "阿拉伯聯合大公國": {
     "gloss": "Vereinigte Arabische Emirate",
     "glossHash": "843ce61f3cc6",
+    "model": "gemma4:12b"
+  },
+  "阿斯匹靈": {
+    "gloss": "Aspirin",
+    "glossHash": "426476a20e64",
+    "model": "gemma4:12b"
+  },
+  "阿茲海默症": {
+    "gloss": "Alzheimer-Krankheit",
+    "glossHash": "5c59f008e01e",
     "model": "gemma4:12b"
   },
   "附加元件": {
@@ -13311,6 +13619,11 @@
   "電鍋": {
     "gloss": "Reiskocher",
     "glossHash": "ce9940c00342",
+    "model": "gemma4:12b"
+  },
+  "震央": {
+    "gloss": "Epizentrum",
+    "glossHash": "62d24420addf",
     "model": "gemma4:12b"
   },
   "青年活動中心": {
@@ -13917,6 +14230,11 @@
     "origin": "Die Divergenz der Begriffe für einen schwarzen Bildschirm bei einem Bildschirmfehler zwischen Taiwan und China: Taiwan sagt 「黑畫面」(schwarzer Bildschirm) oder 「螢幕變黑」(der Bildschirm wird schwarz), während China 「黑屏」 sagt. Die Wortfamilie des 「屏焑」-Systems (屏幕, 黑屏, 藍屏, 鎖屏, 投屏, 截屏) ist ein vollständiges Spektrum an durch die Technologie verbreiteter Begriffe; das entsprechende System in Taiwan ist das 「幕焑」-System (螢幕, 黑畫面, 藍白畫面, 鎖定畫面, 投影, 截圖). Videos zur Reparatur von 3C-Geräten und Fragen und Antworten in Foren sind die Hauptkanäle für diesen Einfluss.",
     "textHash": "a4ba827afde9"
   },
+  "黑盒子": {
+    "gloss": "Flugschreiber (Black Box)",
+    "glossHash": "defb0a2902c1",
+    "model": "gemma4:12b"
+  },
   "黑箱測試": {
     "gloss": "Black-Box-Test",
     "glossHash": "36cdd6174a3b",
@@ -13969,6 +14287,11 @@
     "notes": "Quelle: caris-events/invade (CC0)",
     "origin": "Beschreibt einen Protagonisten in einer Geschichte, der von Natur aus bevorzugt wird oder über außergewöhnliche Fähigkeiten verfügt, um die Welt zu dominieren.",
     "textHash": "b173abbaf706"
+  },
+  "龐克": {
+    "gloss": "Punk",
+    "glossHash": "30840c8b097b",
+    "model": "gemma4:12b"
   },
   "龐克族": {
     "gloss": "Punk-Bewegung oder Punk-Subkultur",

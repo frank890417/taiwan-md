@@ -244,8 +244,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "대단하다 / 멋지다",
-    "glossHash": "4a1fd9c58997",
+    "gloss": "최고, 멋지다",
+    "glossHash": "e2dc6ff2b5a5",
     "model": "gemma4:12b",
     "notes": "중국 「贊」= 대만 「讚」(칭찬/훌륭하다는 의미). 대만은 「讚」이라는 글자를 사용하며, 중국은 이를 간체자로 「赞」이라 쓰고 번체로 돌아오면 「贊」이 됩니다.",
     "textHash": "156fc8ba9723"
@@ -2765,6 +2765,11 @@
     "glossHash": "8557acbdea63",
     "model": "gemma4:12b"
   },
+  "中古屋": {
+    "gloss": "중고 주택",
+    "glossHash": "64d0298e9ad2",
+    "model": "gemma4:12b"
+  },
   "中國台灣": {
     "gloss": "대만",
     "glossHash": "1534e0aa5d74",
@@ -3084,6 +3089,11 @@
   "人機介面": {
     "gloss": "HMI (인간-기계 인터페이스)",
     "glossHash": "bc856bca8236",
+    "model": "gemma4:12b"
+  },
+  "人造皮": {
+    "gloss": "인조 가죽",
+    "glossHash": "19a78fa731b3",
     "model": "gemma4:12b"
   },
   "付款": {
@@ -3588,6 +3598,11 @@
     "china_path": "중국은 발효유를 「酸奶」라고 부르며, 이는 신맛이 나는 우유라는 의미입니다.",
     "textHash": "980428383bb4"
   },
+  "優養化": {
+    "gloss": "부영양화",
+    "glossHash": "ad02f69e3f44",
+    "model": "gemma4:12b"
+  },
   "儲存": {
     "gloss": "저장",
     "glossHash": "d6cff9913b43",
@@ -3741,6 +3756,11 @@
     "glossHash": "6d607ad4042f",
     "model": "gemma4:12b"
   },
+  "內線交易": {
+    "gloss": "내부자 거래",
+    "glossHash": "2088bc11caec",
+    "model": "gemma4:12b"
+  },
   "內耗": {
     "gloss": "정신적 소모 또는 과도한 생각",
     "glossHash": "bc82587dbc59",
@@ -3767,6 +3787,11 @@
   "全域": {
     "gloss": "전체 영역",
     "glossHash": "79947a8f29e4",
+    "model": "gemma4:12b"
+  },
+  "全壘打": {
+    "gloss": "홈런",
+    "glossHash": "f45402a6da12",
     "model": "gemma4:12b"
   },
   "全家桶": {
@@ -3815,6 +3840,11 @@
   "八元樹": {
     "gloss": "8원 트리",
     "glossHash": "dc816e6e1a34",
+    "model": "gemma4:12b"
+  },
+  "公事包": {
+    "gloss": "서류 가방",
+    "glossHash": "868e143374f9",
     "model": "gemma4:12b"
   },
   "公交": {
@@ -4001,6 +4031,11 @@
   "列舉元": {
     "gloss": "열거형 상수",
     "glossHash": "e71a2be68971",
+    "model": "gemma4:12b"
+  },
+  "利多": {
+    "gloss": "호재",
+    "glossHash": "911afc64e3bc",
     "model": "gemma4:12b"
   },
   "利比裡亞": {
@@ -4368,6 +4403,11 @@
     "glossHash": "92dc4135477a",
     "model": "gemma4:12b"
   },
+  "去光水": {
+    "gloss": "매니큐어 리무버",
+    "glossHash": "78ca88c555f0",
+    "model": "gemma4:12b"
+  },
   "參數列": {
     "gloss": "매개변수 목록",
     "glossHash": "bf30ce330de0",
@@ -4395,6 +4435,11 @@
     "notes": "2026년 상반기 샤오홍슈(小紅書) 핫 트렌드 키워드에 속하며, 「精緻窮」(정제된 가난) 미학 트렌드에 대한 반대되는 수정어로서 관찰 목록에 포함됨.",
     "origin": "중국 샤오홍슈 2026년도 핫 트렌드 키워드로, 지난 몇 년간의 「精緻生活」(정제된 생활) 미학(과도한 꾸밈, 연출된 연출)에 대한 반발이며, 진실되고 자연스러우며 의도적으로 가꾸지 않는 생활 방식을 추구함을 주장함. 대만 개념상으로는 「反矯情」(가식에 반대함)에 가깝지만, 고정된 구문으로서 아직 대만 인터넷에서 널리 사용되지는 않음.",
     "textHash": "dd29cdfc6899"
+  },
+  "反聖嬰": {
+    "gloss": "라니냐",
+    "glossHash": "df6832481590",
+    "model": "gemma4:12b"
   },
   "反鏈結": {
     "gloss": "언링크",
@@ -4908,6 +4953,11 @@
     "origin": "인터넷상에서 논란을 일으키거나 타인을 비하하는 발언을 즐겨 하는 사람을 가리킵니다. 「噴」(비난하다/퍼붓다)은 말이 끊임없이 이어지거나, 남을 헐뜯는 말을 쏟아내는 것을 묘사합니다.",
     "textHash": "ea66f2c2ca9b"
   },
+  "噴射機": {
+    "gloss": "제트기",
+    "glossHash": "61c39a6d6645",
+    "model": "gemma4:12b"
+  },
   "四元樹": {
     "gloss": "쿼트리 트리",
     "glossHash": "c3b6651a814b",
@@ -5036,6 +5086,11 @@
     "glossHash": "3d095929dbf7",
     "model": "gemma4:12b"
   },
+  "園遊會": {
+    "gloss": "야외 축제",
+    "glossHash": "c5d3799797ac",
+    "model": "gemma4:12b"
+  },
   "圓珠筆": {
     "gloss": "볼펜",
     "glossHash": "e0c727b0c92c",
@@ -5092,6 +5147,11 @@
     "glossHash": "ae1e5deaffdb",
     "model": "gemma4:12b"
   },
+  "土石流": {
+    "gloss": "토석류",
+    "glossHash": "bcf0c6a6fa00",
+    "model": "gemma4:12b"
+  },
   "在地化": {
     "gloss": "현지화",
     "glossHash": "ffcea3e8dc16",
@@ -5141,6 +5201,11 @@
     "glossHash": "1f511de378f5",
     "model": "gemma4:12b"
   },
+  "基因體": {
+    "gloss": "게놈",
+    "glossHash": "092eff0337d2",
+    "model": "gemma4:12b"
+  },
   "基本類型": {
     "gloss": "기본 타입",
     "glossHash": "18b7379c4979",
@@ -5179,6 +5244,11 @@
   "報導": {
     "gloss": "보도",
     "glossHash": "9a2b573f0663",
+    "model": "gemma4:12b"
+  },
+  "報導文學": {
+    "gloss": "르포르타주 문학",
+    "glossHash": "a2b7f193b7b5",
     "model": "gemma4:12b"
   },
   "報酬率": {
@@ -5252,6 +5322,11 @@
   "外來鍵": {
     "gloss": "외부 키",
     "glossHash": "12713bdab7fa",
+    "model": "gemma4:12b"
+  },
+  "外匯存底": {
+    "gloss": "외환 보유고",
+    "glossHash": "303cfdba446b",
     "model": "gemma4:12b"
   },
   "外帶": {
@@ -5421,6 +5496,16 @@
     "china_path": "중국 용어",
     "textHash": "e8fe7118d612"
   },
+  "太空梭": {
+    "gloss": "우주 왕복선",
+    "glossHash": "54ea675a0ef5",
+    "model": "gemma4:12b"
+  },
+  "太陽眼鏡": {
+    "gloss": "선글라스",
+    "glossHash": "436a6e8e141b",
+    "model": "gemma4:12b"
+  },
   "失智症": {
     "gloss": "치매",
     "glossHash": "81506c21389d",
@@ -5529,6 +5614,11 @@
     "notes": "출처: caris-events/invade (CC0)",
     "origin": "피부가 매우 매끄럽고 아름다워 마치 어머니가 막 낳은 것과 같은 상태를 묘사합니다. 때로는 「與生俱來」(타고난) 또는 「天生的」(천성적인)이라고 표현할 수 있습니다.",
     "textHash": "e5f5f0764631"
+  },
+  "嬉皮": {
+    "gloss": "히피",
+    "glossHash": "6714e7f88459",
+    "model": "gemma4:12b"
   },
   "子句": {
     "gloss": "종속절",
@@ -5669,6 +5759,16 @@
   "安裝檔": {
     "gloss": "설치 파일",
     "glossHash": "b2681c686bca",
+    "model": "gemma4:12b"
+  },
+  "安親班": {
+    "gloss": "방과 후 돌봄 교실",
+    "glossHash": "12d7d9195a60",
+    "model": "gemma4:12b"
+  },
+  "安非他命": {
+    "gloss": "암페타민",
+    "glossHash": "2f777d5ad047",
     "model": "gemma4:12b"
   },
   "宏": {
@@ -6153,6 +6253,11 @@
   "已停用": {
     "gloss": "사용 중지됨",
     "glossHash": "4a028b7bed2f",
+    "model": "gemma4:12b"
+  },
+  "已開發國家": {
+    "gloss": "선진국",
+    "glossHash": "c7396398741b",
     "model": "gemma4:12b"
   },
   "巴塞隆納": {
@@ -6964,6 +7069,11 @@
     "glossHash": "3da684791a15",
     "model": "gemma4:12b"
   },
+  "戴奧辛": {
+    "gloss": "다이옥신",
+    "glossHash": "c9513d85b281",
+    "model": "gemma4:12b"
+  },
   "房貸": {
     "gloss": "주택 담보 대출",
     "glossHash": "8e0323f41866",
@@ -7072,6 +7182,11 @@
     "notes": "양안 공통 용어이며, 기록상 차이를 구분하지 않음 (철우 2026-09-05 판정): 「托幼」(託幼)은 대만에서도 흔히 사용됨 (託育機構, 托幼中心), 전용 차이가 없음",
     "textHash": "9ef3db129785"
   },
+  "扮家家酒": {
+    "gloss": "소꿉놀이",
+    "glossHash": "d7b61f4ffc99",
+    "model": "gemma4:12b"
+  },
   "扯淡": {
     "gloss": "터무니없는 소리나 헛소리",
     "glossHash": "c06520c61b3f",
@@ -7128,6 +7243,11 @@
     "origin": "휴대폰이나 컴퓨터 화면을 TV로 전송하는 동작입니다. Google 대만 번체 설명 페이지 「從 Chrome 投放到電視」(Chrome에서 TV로 투사하기)에는 「你投放的影片或圖片會顯示在電腦和電視上」(당신이 투사한 비디오나 이미지가 컴퓨터와 TV에 표시됩니다)라고 적혀 있으며, BenQ 대만 2021년 튜토리얼 제목은 「手機畫面投影／鏡射到電視」(휴대폰 화면 투영/미러링으로 TV에)이며 본문에는 「把手機、平板甚至電腦的畫面或影片投放到電視上」(휴대폰, 태블릿, 심지어 컴퓨터의 화면이나 비디오를 TV에 투사하십시오)라고 되어 있습니다. 동일한 페이지 본문에는 「投屏」이 등장하지 않지만, 태그에는 「手機投屏」이 걸려 있습니다. 중국에서는 「投屏」이라고 말하며, 화웨이 중국 지원 페이지 및 중국 커뮤니티 뉴스(예: 네티즌이 쇼핑몰에서 「投屏」하며 추모) 등에서 모두 이렇게 사용합니다.",
     "fork_cause": "「屏」은 단어군(잠금 화면, 블랙 스크린, 스크린샷, 대형 화면)의 일원입니다. 대만 인터페이스 현지화에서는 「畫面／螢幕／投放」(화면/스크린/투사)을 사용하고, 중국에서는 「屏」을 사용합니다.",
     "textHash": "7c07c40f8b21"
+  },
+  "投影機": {
+    "gloss": "프로젝터",
+    "glossHash": "63fd486ee639",
+    "model": "gemma4:12b"
   },
   "投訴電話": {
     "gloss": "민원 전화",
@@ -7380,6 +7500,11 @@
     "notes": "인터페이스 현지화 용어. 대만에서는 「推播」(Push)이 확고하게 정착되어 있으며, 「推送」은 중국 앱 인터페이스에서 주로 사용됩니다.",
     "origin": "push notification 번역의 분화: 대만은 「推播通知」(Push Notification)로 번역하고(「推播」), 중국은 「推送」(Push)로 번역합니다(「推送」). 대만 휴대폰 인터페이스(Apple, Google 번체 버전)는 「推播」로 고정되어 있으며, 중국 앱 및 간체 인터페이스에서는 「推送」을 사용합니다. 중국 앱(샤오홍슈, 틱톡)을 사용하는 대만 사용자는 설정 페이지에서 「推送」을 볼 수 있습니다.",
     "textHash": "06e39d9ebef2"
+  },
+  "掩埋場": {
+    "gloss": "매립지",
+    "glossHash": "ab3bcafdf999",
+    "model": "gemma4:12b"
   },
   "措施": {
     "gloss": "대책 또는 조치",
@@ -8103,6 +8228,11 @@
   "東加": {
     "gloss": "동가리비스",
     "glossHash": "cc7cc7d8e0af",
+    "model": "gemma4:12b"
+  },
+  "東協": {
+    "gloss": "ASEAN",
+    "glossHash": "eec48a1e9114",
     "model": "gemma4:12b"
   },
   "果凍": {
@@ -10082,6 +10212,11 @@
     "glossHash": "783e168f25f6",
     "model": "gemma4:12b"
   },
+  "紅血球": {
+    "gloss": "적혈구",
+    "glossHash": "67f8ca7f4c78",
+    "model": "gemma4:12b"
+  },
   "紋理": {
     "gloss": "표면의 무늬나 질감",
     "glossHash": "10946eba81d0",
@@ -10551,6 +10686,11 @@
     "origin": "중국 동북 지역에서 유래한 「鐵哥們」(철코먼)은 친한 친구를 부르는 호칭입니다.",
     "textHash": "b764438e7fbb"
   },
+  "考古題": {
+    "gloss": "과거 시험 문제",
+    "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
   "聖克里斯多福及尼維斯": {
     "gloss": "세인트키츠 네비스",
     "glossHash": "b29366e06fc4",
@@ -10559,6 +10699,11 @@
   "聖地牙哥": {
     "gloss": "산티아고",
     "glossHash": "eea5110d6cc1",
+    "model": "gemma4:12b"
+  },
+  "聖嬰": {
+    "gloss": "엘니뇨",
+    "glossHash": "365f552f4e15",
     "model": "gemma4:12b"
   },
   "聖文森乖格瑞那丁": {
@@ -10684,6 +10829,11 @@
     "glossHash": "e1d1ca78a364",
     "model": "gemma4:12b"
   },
+  "胺基酸": {
+    "gloss": "아미노산",
+    "glossHash": "b17ae4417de2",
+    "model": "gemma4:12b"
+  },
   "脫單": {
     "gloss": "연인 만들기 / 솔로 탈출",
     "glossHash": "2be52f85c3b3",
@@ -10700,6 +10850,11 @@
   "腦中風": {
     "gloss": "뇌졸중",
     "glossHash": "ec4091739c7f",
+    "model": "gemma4:12b"
+  },
+  "腦力激盪": {
+    "gloss": "브레인스토밍",
+    "glossHash": "d0521bd1a540",
     "model": "gemma4:12b"
   },
   "腦子": {
@@ -10754,6 +10909,11 @@
     "glossHash": "f3159ae8304e",
     "model": "gemma4:12b"
   },
+  "自動販賣機": {
+    "gloss": "자동판매기",
+    "glossHash": "50012b2c8a8b",
+    "model": "gemma4:12b"
+  },
   "自取": {
     "gloss": "직접 수령",
     "glossHash": "45c30cb48f7d",
@@ -10800,6 +10960,11 @@
     "glossHash": "a2791926dd5a",
     "model": "gemma4:12b"
   },
+  "航廈": {
+    "gloss": "공항 터미널",
+    "glossHash": "9152cfff2deb",
+    "model": "gemma4:12b"
+  },
   "艾特": {
     "gloss": "멘션 또는 태그",
     "glossHash": "8507fff95729",
@@ -10816,6 +10981,11 @@
   "芝士": {
     "gloss": "치즈",
     "glossHash": "c34dad02c938",
+    "model": "gemma4:12b"
+  },
+  "芮氏": {
+    "gloss": "리히터 규모",
+    "glossHash": "cd47741ed72d",
     "model": "gemma4:12b"
   },
   "花生": {
@@ -10975,6 +11145,11 @@
   "薌劇": {
     "gloss": "거자희 (민속극)",
     "glossHash": "9ea0629569f0",
+    "model": "gemma4:12b"
+  },
+  "薩克斯風": {
+    "gloss": "색소폰",
+    "glossHash": "603d4c967860",
     "model": "gemma4:12b"
   },
   "薯條": {
@@ -11319,6 +11494,11 @@
     "glossHash": "ca53b2c5a2e6",
     "model": "gemma4:12b"
   },
+  "行車執照": {
+    "gloss": "자동차 등록증",
+    "glossHash": "8bc95f9ccda5",
+    "model": "manual"
+  },
   "行銷策略": {
     "gloss": "마케팅 전략",
     "glossHash": "8502533f2f62",
@@ -11395,6 +11575,11 @@
   "複雜性類別": {
     "gloss": "복잡성 범주",
     "glossHash": "21a266e7bec6",
+    "model": "gemma4:12b"
+  },
+  "西洋棋": {
+    "gloss": "체스",
+    "glossHash": "27b24d8ad0ea",
     "model": "gemma4:12b"
   },
   "西蘭花": {
@@ -11853,6 +12038,11 @@
     "origin": "일부 휴대전화에서 홈 화면을 왼쪽으로 밀었을 때 나타나는 정보 페이지를 의미하며, 이 페이지에는 보통 위젯이나 일기예보가 포함됩니다. 오른쪽으로 밀면 두 번째 페이지가 나오기 때문에, 왼쪽으로 밀어 나오는 페이지를 중국인들은 「負一」(부의 1)이라고 부릅니다.",
     "textHash": "04acfe7853e4"
   },
+  "負成長": {
+    "gloss": "마이너스 성장",
+    "glossHash": "8445aaf86e8a",
+    "model": "gemma4:12b"
+  },
   "負載平衡": {
     "gloss": "서버 부하 분산 기술",
     "glossHash": "94fba352d283",
@@ -12263,6 +12453,11 @@
     "glossHash": "50bf28043381",
     "model": "gemma4:12b"
   },
+  "身分證": {
+    "gloss": "신분증",
+    "glossHash": "03ca04a92eea",
+    "model": "gemma4:12b"
+  },
   "躺平": {
     "gloss": "노력하지 않고 안주하는 태도",
     "glossHash": "b439b2bd3ee0",
@@ -12393,6 +12588,11 @@
     "origin": "상황이 너무 비참하고 처참하여 눈으로 보기 괴로울 정도임.",
     "textHash": "c2f88758a5cf"
   },
+  "辦公大樓": {
+    "gloss": "사무용 빌딩",
+    "glossHash": "b8d615dc3baa",
+    "model": "gemma4:12b"
+  },
   "辨識": {
     "gloss": "식별",
     "glossHash": "8f81d0b3f7a2",
@@ -12420,6 +12620,11 @@
   "追加評價": {
     "gloss": "추가 후기",
     "glossHash": "045c0ad029ae",
+    "model": "gemma4:12b"
+  },
+  "追撞": {
+    "gloss": "추돌 사고",
+    "glossHash": "adc059084fee",
     "model": "gemma4:12b"
   },
   "追高": {
@@ -12613,6 +12818,11 @@
   "運送中": {
     "gloss": "배송 중",
     "glossHash": "43610284b8c9",
+    "model": "gemma4:12b"
+  },
+  "過動症": {
+    "gloss": "ADHD",
+    "glossHash": "5258932c5dde",
     "model": "gemma4:12b"
   },
   "過度擬合": {
@@ -12823,6 +13033,11 @@
   "配送中": {
     "gloss": "배송 중",
     "glossHash": "486298fe7d02",
+    "model": "gemma4:12b"
+  },
+  "酪梨": {
+    "gloss": "아보카도",
+    "glossHash": "d056d80c1ea0",
     "model": "gemma4:12b"
   },
   "酸牛奶": {
@@ -13040,6 +13255,11 @@
     "notes": "대만의 오픈 소스 커뮤니티에서도 「開源」(오픈 소스)이라는 용어를 널리 사용하고 있습니다 (예: 오픈 컬처 재단 OCF). 양측 모두에서 통용되는 용어이며, 일방적인 차이가 아닙니다.",
     "textHash": "c0339eb9f2ef"
   },
+  "開發中國家": {
+    "gloss": "개발도상국",
+    "glossHash": "23324bbc7769",
+    "model": "gemma4:12b"
+  },
   "開盒": {
     "gloss": "인적 수색",
     "glossHash": "ba70b13b70f9",
@@ -13121,6 +13341,16 @@
   "阿拉伯聯合大公國": {
     "gloss": "아랍에미리트",
     "glossHash": "843ce61f3cc6",
+    "model": "gemma4:12b"
+  },
+  "阿斯匹靈": {
+    "gloss": "아스피린",
+    "glossHash": "426476a20e64",
+    "model": "gemma4:12b"
+  },
+  "阿茲海默症": {
+    "gloss": "알츠하이머병",
+    "glossHash": "5c59f008e01e",
     "model": "gemma4:12b"
   },
   "附加元件": {
@@ -13450,6 +13680,11 @@
   "電鍋": {
     "gloss": "전기밥솥",
     "glossHash": "ce9940c00342",
+    "model": "gemma4:12b"
+  },
+  "震央": {
+    "gloss": "지진의 진앙",
+    "glossHash": "62d24420addf",
     "model": "gemma4:12b"
   },
   "青年活動中心": {
@@ -14062,6 +14297,11 @@
     "origin": "화면 고장으로 검게 변했을 때의 양안 표현 분화: 대만은 「黑畫面」(검은 화면), 「螢幕變黑」(화면이 검게 변함)이라고 하며, 중국은 「黑屏」(블랙스크린)이라고 합니다. 「屏」계 단어군(屏幕, 黑屏, 藍屏, 鎖屏, 投屏, 截屏)은 기술 용어 침투의 완전한 계보이며, 대만은 이에 대응하여 「幕」계(螢幕, 黑畫面, 藍白畫面, 鎖定畫面, 投影, 截圖)를 사용합니다. 중국의 3C 수리 영상과 포럼 질의응답이 주요 유입 경로입니다.",
     "textHash": "a4ba827afde9"
   },
+  "黑盒子": {
+    "gloss": "블랙박스",
+    "glossHash": "defb0a2902c1",
+    "model": "gemma4:12b"
+  },
   "黑箱測試": {
     "gloss": "블랙박스 테스트",
     "glossHash": "36cdd6174a3b",
@@ -14114,6 +14354,11 @@
     "notes": "출처: caris-events/invade (CC0)",
     "origin": "이야기 속의 주인공이 타고난 운으로 매우 좋은 대우를 받거나, 남다른 능력을 갖추어 세상을 제패하는 것을 묘사하는 말입니다.",
     "textHash": "b173abbaf706"
+  },
+  "龐克": {
+    "gloss": "펑크",
+    "glossHash": "30840c8b097b",
+    "model": "gemma4:12b"
   },
   "龐克族": {
     "gloss": "펑크 스타일의 하위문화 그룹",

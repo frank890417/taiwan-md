@@ -258,8 +258,8 @@
     "textHash": "c60e4dd2654d"
   },
   "awesome": {
-    "gloss": "keren atau luar biasa",
-    "glossHash": "e2dc6ff2b5a5",
+    "gloss": "hebat atau luar biasa",
+    "glossHash": "4a1fd9c58997",
     "model": "gemma4:12b",
     "notes": "Tiongkok 「贊」= Taiwan 「讚」(berarti pujian/luar biasa). Taiwan menggunakan karakter 「讚」, Tiongkok menyederhanakannya menjadi 「赞」 dan kembali ke karakter tradisional menjadi 「贊」",
     "textHash": "156fc8ba9723"
@@ -1017,7 +1017,9 @@
     "china_path": "Tiongkok juga menyebutnya 「紅綠燈」 dalam kehidupan sehari-hari, sedangkan istilah resmi yang digunakan adalah 「交通信號燈」。",
     "fork_cause": "Kata yang sama dengan tingkat formalitas yang berbeda; di Taiwan, istilah tersebut digunakan baik untuk sehari-hari maupun untuk situasi resmi.",
     "textHash": "343881b94f24",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "lampu lalu lintas",
+    "glossHash": "3cf767972d88"
   },
   "hotel": {
     "gloss": "hotel",
@@ -1518,7 +1520,9 @@
     "china_path": "Forum di Tiongkok menggunakan 「樓主」 (singkatan LZ), yang merujuk pada pengirim postingan. Balasan pertama disebut 「沙發」 (lantai satu) dan balasan kedua disebut 「板凳」 (lantai dua).",
     "fork_cause": "PTT Taiwan vs Baidu Tieba/Tianya Tiongkok, masing-masing mengembangkan istilah forum yang berbeda.",
     "textHash": "dea954e713fa",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "gloss": "pembuat konten asli atau moderator forum",
+    "glossHash": "9d4126f938c5"
   },
   "packet": {
     "gloss": "paket data",
@@ -2774,6 +2778,11 @@
     "glossHash": "8557acbdea63",
     "model": "gemma4:12b"
   },
+  "中古屋": {
+    "gloss": "rumah bekas pakai",
+    "glossHash": "64d0298e9ad2",
+    "model": "gemma4:12b"
+  },
   "中國台灣": {
     "gloss": "Taiwan",
     "glossHash": "1534e0aa5d74",
@@ -3096,6 +3105,11 @@
   "人機介面": {
     "gloss": "antarmuka manusia-mesin",
     "glossHash": "bc856bca8236",
+    "model": "gemma4:12b"
+  },
+  "人造皮": {
+    "gloss": "kulit sintetis",
+    "glossHash": "19a78fa731b3",
     "model": "gemma4:12b"
   },
   "付款": {
@@ -3600,6 +3614,11 @@
     "china_path": "Tiongkok menyebut susu fermentasi sebagai 「酸奶」, yang berarti susu dengan rasa asam.",
     "textHash": "980428383bb4"
   },
+  "優養化": {
+    "gloss": "eutrofikasi",
+    "glossHash": "ad02f69e3f44",
+    "model": "gemma4:12b"
+  },
   "儲存": {
     "gloss": "menyimpan data",
     "glossHash": "d6cff9913b43",
@@ -3753,6 +3772,11 @@
     "glossHash": "6d607ad4042f",
     "model": "gemma4:12b"
   },
+  "內線交易": {
+    "gloss": "perdagangan orang dalam",
+    "glossHash": "2088bc11caec",
+    "model": "gemma4:12b"
+  },
   "內耗": {
     "gloss": "internal friction / mental exhaustion",
     "glossHash": "bc82587dbc59",
@@ -3779,6 +3803,11 @@
   "全域": {
     "gloss": "global / full domain",
     "glossHash": "79947a8f29e4",
+    "model": "gemma4:12b"
+  },
+  "全壘打": {
+    "gloss": "home run",
+    "glossHash": "f45402a6da12",
     "model": "gemma4:12b"
   },
   "全家桶": {
@@ -3827,6 +3856,11 @@
   "八元樹": {
     "gloss": "octree",
     "glossHash": "dc816e6e1a34",
+    "model": "gemma4:12b"
+  },
+  "公事包": {
+    "gloss": "tas kerja",
+    "glossHash": "868e143374f9",
     "model": "gemma4:12b"
   },
   "公交": {
@@ -4013,6 +4047,11 @@
   "列舉元": {
     "gloss": "nilai enumerasi",
     "glossHash": "e71a2be68971",
+    "model": "gemma4:12b"
+  },
+  "利多": {
+    "gloss": "faktor yang menguntungkan",
+    "glossHash": "911afc64e3bc",
     "model": "gemma4:12b"
   },
   "利比裡亞": {
@@ -4383,6 +4422,11 @@
     "glossHash": "92dc4135477a",
     "model": "gemma4:12b"
   },
+  "去光水": {
+    "gloss": "pembersih cat kuku",
+    "glossHash": "78ca88c555f0",
+    "model": "gemma4:12b"
+  },
   "參數列": {
     "gloss": "baris parameter",
     "glossHash": "bf30ce330de0",
@@ -4410,6 +4454,11 @@
     "notes": "Termasuk dalam daftar kata populer Xiaohongshu paruh pertama 2026, merupakan istilah koreksi yang berlawanan dengan tren estetika 「精緻窮」(miskin yang bergaya/estetik), dimasukkan ke dalam pengamatan.",
     "origin": "Kata populer tahun 2026 di Xiaohongshu Tiongkok, merupakan reaksi balik terhadap estetika 「精緻生活」(kehidupan yang indah/rapi) beberapa tahun sebelumnya (presentasi yang terlalu banyak polesan, tampilan yang diatur/settingan), yang mengklaim mengejar gaya hidup yang nyata, alami, dan tidak sengaja dikelola. Konsep di Taiwan mendekati 「反矯情」, namun sebagai frasa tetap belum terlihat digunakan secara luas di internet Taiwan.",
     "textHash": "dd29cdfc6899"
+  },
+  "反聖嬰": {
+    "gloss": "La Niña",
+    "glossHash": "df6832481590",
+    "model": "gemma4:12b"
   },
   "反鏈結": {
     "gloss": "anti-tautan",
@@ -4923,6 +4972,11 @@
     "origin": "Merujuk pada orang di internet yang suka mengunggah pernyataan kontroversial dan merendahkan orang lain. 「噴」(pēn) menggambarkan kata-kata yang terus mengalir tanpa henti dan menyerang orang lain dengan kejam.",
     "textHash": "ea66f2c2ca9b"
   },
+  "噴射機": {
+    "gloss": "pesawat jet",
+    "glossHash": "61c39a6d6645",
+    "model": "gemma4:12b"
+  },
   "四元樹": {
     "gloss": "pohon kuarternari",
     "glossHash": "c3b6651a814b",
@@ -5048,6 +5102,11 @@
     "glossHash": "3d095929dbf7",
     "model": "gemma4:12b"
   },
+  "園遊會": {
+    "gloss": "pesta taman atau pasar malam",
+    "glossHash": "c5d3799797ac",
+    "model": "gemma4:12b"
+  },
   "圓珠筆": {
     "gloss": "Pulpen",
     "glossHash": "e0c727b0c92c",
@@ -5104,6 +5163,11 @@
     "glossHash": "ae1e5deaffdb",
     "model": "gemma4:12b"
   },
+  "土石流": {
+    "gloss": "aliran lumpur dan batu",
+    "glossHash": "bcf0c6a6fa00",
+    "model": "gemma4:12b"
+  },
   "在地化": {
     "gloss": "Lokalisasi",
     "glossHash": "ffcea3e8dc16",
@@ -5153,6 +5217,11 @@
     "glossHash": "1f511de378f5",
     "model": "gemma4:12b"
   },
+  "基因體": {
+    "gloss": "genom",
+    "glossHash": "092eff0337d2",
+    "model": "gemma4:12b"
+  },
   "基本類型": {
     "gloss": "tipe dasar",
     "glossHash": "18b7379c4979",
@@ -5191,6 +5260,11 @@
   "報導": {
     "gloss": "laporan",
     "glossHash": "9a2b573f0663",
+    "model": "gemma4:12b"
+  },
+  "報導文學": {
+    "gloss": "sastra laporan",
+    "glossHash": "a2b7f193b7b5",
     "model": "gemma4:12b"
   },
   "報酬率": {
@@ -5261,6 +5335,11 @@
   "外來鍵": {
     "gloss": "Tombol input eksternal",
     "glossHash": "12713bdab7fa",
+    "model": "gemma4:12b"
+  },
+  "外匯存底": {
+    "gloss": "cadangan devisa asing",
+    "glossHash": "303cfdba446b",
     "model": "gemma4:12b"
   },
   "外帶": {
@@ -5430,6 +5509,16 @@
     "china_path": "Penggunaan di Hong Kong",
     "textHash": "e8fe7118d612"
   },
+  "太空梭": {
+    "gloss": "pesawat ulang-alik",
+    "glossHash": "54ea675a0ef5",
+    "model": "gemma4:12b"
+  },
+  "太陽眼鏡": {
+    "gloss": "kacamata hitam",
+    "glossHash": "436a6e8e141b",
+    "model": "gemma4:12b"
+  },
   "失智症": {
     "gloss": "demensia atau kepikunan",
     "glossHash": "81506c21389d",
@@ -5538,6 +5627,11 @@
     "notes": "Sumber: caris-events/invade (CC0)",
     "origin": "Menggambarkan kulit yang tampak cerah dan indah, seolah-olah baru saja dilahirkan oleh ibu. Terkadang bisa dikatakan sebagai 「與生俱來」(bawaan lahir) atau 「天生的」(bawaan alam).",
     "textHash": "e5f5f0764631"
+  },
+  "嬉皮": {
+    "gloss": "hippie",
+    "glossHash": "6714e7f88459",
+    "model": "gemma4:12b"
   },
   "子句": {
     "gloss": "klausa",
@@ -5678,6 +5772,16 @@
   "安裝檔": {
     "gloss": "file instalasi",
     "glossHash": "b2681c686bca",
+    "model": "gemma4:12b"
+  },
+  "安親班": {
+    "gloss": "pusat pengasuhan setelah sekolah",
+    "glossHash": "12d7d9195a60",
+    "model": "gemma4:12b"
+  },
+  "安非他命": {
+    "gloss": "amfetamin",
+    "glossHash": "2f777d5ad047",
     "model": "gemma4:12b"
   },
   "宏": {
@@ -6163,6 +6267,11 @@
   "已停用": {
     "gloss": "sudah dinonaktifkan",
     "glossHash": "4a028b7bed2f",
+    "model": "gemma4:12b"
+  },
+  "已開發國家": {
+    "gloss": "negara maju",
+    "glossHash": "c7396398741b",
     "model": "gemma4:12b"
   },
   "巴塞隆納": {
@@ -6980,6 +7089,11 @@
     "glossHash": "3da684791a15",
     "model": "gemma4:12b"
   },
+  "戴奧辛": {
+    "gloss": "dioksin",
+    "glossHash": "c9513d85b281",
+    "model": "gemma4:12b"
+  },
   "房貸": {
     "gloss": "Pinjaman hipotek rumah",
     "glossHash": "8e0323f41866",
@@ -7085,6 +7199,11 @@
     "notes": "Digunakan di kedua sisi selat, tetap pertahankan sebagai catatan tanpa perbedaan khusus (Zheyu 2026-09-05 standar): 「托幼」 juga sering digunakan di Taiwan (lembaga pengasuhan, pusat pengasuhan), tidak ada perbedaan khusus.",
     "textHash": "9ef3db129785"
   },
+  "扮家家酒": {
+    "gloss": "bermain peran rumah tangga",
+    "glossHash": "d7b61f4ffc99",
+    "model": "gemma4:12b"
+  },
   "扯淡": {
     "gloss": "omong kosong atau bicara sembarangan",
     "glossHash": "c06520c61b3f",
@@ -7141,6 +7260,11 @@
     "origin": "Tindakan mengirimkan tampilan ponsel atau komputer ke televisi. Halaman penjelasan bahasa Mandarin Tradisional Google Taiwan 〈從 Chrome 投放到電視〉 menulis \"你投放的影片或圖片會顯示在電腦和電視上\" (video atau gambar yang Anda kirimkan akan ditampilkan di komputer dan televisi); judul tutorial BenQ Taiwan tahun 2021 adalah 「手機畫面投影／鏡射到電視」 (proyeksi/mirroring tampilan ponsel ke televisi), dan teks utamanya menyatakan \"把手機、平板甚至電腦的畫面或影片投放到電視上\" (mengirimkan tampilan atau video dari ponsel, tablet, bahkan komputer ke televisi). Di halaman yang sama, teks utama tidak memunculkan 「投屏」, namun label menggunakan 「手機投屏」. Tiongkok menggunakan 「投屏」; halaman dukungan Huawei Tiongkok dan berita komunitas Tiongkok (misalnya, netizen melakukan 「投屏」 untuk mengenang di pusat perbelanjaan) semuanya menggunakan istilah tersebut.",
     "fork_cause": "「屏」 adalah bagian dari keluarga kata (鎖屏, 黑屏, 截屏, 大屏) yang digunakan di Tiongkok, sementara antarmuka lokal di Taiwan menggunakan 「畫面／螢幕／投放」.",
     "textHash": "7c07c40f8b21"
+  },
+  "投影機": {
+    "gloss": "proyektor",
+    "glossHash": "63fd486ee639",
+    "model": "gemma4:12b"
   },
   "投訴電話": {
     "gloss": "nomor pengaduan",
@@ -7393,6 +7517,11 @@
     "notes": "Istilah lokalisasi antarmuka, istilah 「推播」 di Taiwan sudah mapan, sedangkan 「推送」 digunakan dalam antarmuka aplikasi di Tiongkok.",
     "origin": "Pembagian terjemahan untuk 'push notification': Taiwan menerjemahkannya sebagai 「推播通知」（推播）, Tiongkok menerjemahkannya sebagai 「推送」（消息推送）. Lokalisasi antarmuka ponsel di Taiwan (versi Bahasa Mandarin Tradisional Apple, Google) menetapkan 「推播」, sedangkan aplikasi Tiongkok dan antarmuka Bahasa Mandarin Sederhana menggunakan 「推送」. Pengguna di Taiwan yang menggunakan aplikasi Tiongkok (Xiaohongshu, Douyin) akan melihat 「推送」 di halaman pengaturan.",
     "textHash": "06e39d9ebef2"
+  },
+  "掩埋場": {
+    "gloss": "tempat pembuangan akhir",
+    "glossHash": "ab3bcafdf999",
+    "model": "gemma4:12b"
   },
   "措施": {
     "gloss": "tindakan atau langkah",
@@ -8116,6 +8245,11 @@
   "東加": {
     "gloss": "Tonga",
     "glossHash": "cc7cc7d8e0af",
+    "model": "gemma4:12b"
+  },
+  "東協": {
+    "gloss": "ASEAN",
+    "glossHash": "eec48a1e9114",
     "model": "gemma4:12b"
   },
   "果凍": {
@@ -10082,6 +10216,11 @@
     "glossHash": "783e168f25f6",
     "model": "gemma4:12b"
   },
+  "紅血球": {
+    "gloss": "sel darah merah",
+    "glossHash": "67f8ca7f4c78",
+    "model": "gemma4:12b"
+  },
   "紋理": {
     "gloss": "tekstur atau pola permukaan",
     "glossHash": "10946eba81d0",
@@ -10551,6 +10690,11 @@
     "origin": "Berasal dari Tiongkok Timur Laut, 「鐵哥們」(teman besi), adalah sebutan untuk teman baik.",
     "textHash": "b764438e7fbb"
   },
+  "考古題": {
+    "gloss": "soal ujian tahun-tahun sebelumnya",
+    "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
   "聖克里斯多福及尼維斯": {
     "gloss": "Saint Kitts and Nevis",
     "glossHash": "b29366e06fc4",
@@ -10559,6 +10703,11 @@
   "聖地牙哥": {
     "gloss": "Santiago",
     "glossHash": "eea5110d6cc1",
+    "model": "gemma4:12b"
+  },
+  "聖嬰": {
+    "gloss": "El Niño",
+    "glossHash": "365f552f4e15",
     "model": "gemma4:12b"
   },
   "聖文森乖格瑞那丁": {
@@ -10677,6 +10826,11 @@
     "glossHash": "e1d1ca78a364",
     "model": "gemma4:12b"
   },
+  "胺基酸": {
+    "gloss": "asam amino",
+    "glossHash": "b17ae4417de2",
+    "model": "gemma4:12b"
+  },
   "脫單": {
     "gloss": "mendapatkan pasangan / tidak lagi lajang",
     "glossHash": "2be52f85c3b3",
@@ -10693,6 +10847,11 @@
   "腦中風": {
     "gloss": "stroke",
     "glossHash": "ec4091739c7f",
+    "model": "gemma4:12b"
+  },
+  "腦力激盪": {
+    "gloss": "curah pendapat atau brainstorming",
+    "glossHash": "d0521bd1a540",
     "model": "gemma4:12b"
   },
   "腦子": {
@@ -10747,6 +10906,11 @@
     "glossHash": "f3159ae8304e",
     "model": "gemma4:12b"
   },
+  "自動販賣機": {
+    "gloss": "mesin penjual otomatis",
+    "glossHash": "50012b2c8a8b",
+    "model": "gemma4:12b"
+  },
   "自取": {
     "gloss": "Ambil sendiri",
     "glossHash": "45c30cb48f7d",
@@ -10790,6 +10954,11 @@
     "glossHash": "a2791926dd5a",
     "model": "gemma4:12b"
   },
+  "航廈": {
+    "gloss": "terminal bandara",
+    "glossHash": "9152cfff2deb",
+    "model": "gemma4:12b"
+  },
   "艾特": {
     "gloss": "Tag atau mention",
     "glossHash": "8507fff95729",
@@ -10806,6 +10975,11 @@
   "芝士": {
     "gloss": "Keju",
     "glossHash": "c34dad02c938",
+    "model": "gemma4:12b"
+  },
+  "芮氏": {
+    "gloss": "skala Richter",
+    "glossHash": "cd47741ed72d",
     "model": "gemma4:12b"
   },
   "花生": {
@@ -10962,6 +11136,11 @@
   "薌劇": {
     "gloss": "Opera tradisional Taiwan",
     "glossHash": "9ea0629569f0",
+    "model": "gemma4:12b"
+  },
+  "薩克斯風": {
+    "gloss": "saksofon",
+    "glossHash": "603d4c967860",
     "model": "gemma4:12b"
   },
   "薯條": {
@@ -11309,6 +11488,11 @@
     "glossHash": "ca53b2c5a2e6",
     "model": "gemma4:12b"
   },
+  "行車執照": {
+    "gloss": "STNK (surat tanda nomor kendaraan)",
+    "glossHash": "8bc95f9ccda5",
+    "model": "manual"
+  },
   "行銷策略": {
     "gloss": "Strategi pemasaran",
     "glossHash": "8502533f2f62",
@@ -11385,6 +11569,11 @@
   "複雜性類別": {
     "gloss": "kategori tingkat kompleksitas",
     "glossHash": "21a266e7bec6",
+    "model": "gemma4:12b"
+  },
+  "西洋棋": {
+    "gloss": "catur",
+    "glossHash": "27b24d8ad0ea",
     "model": "gemma4:12b"
   },
   "西蘭花": {
@@ -11839,6 +12028,11 @@
     "origin": "Merujuk pada halaman informasi yang muncul saat menggeser layar ke kiri dari layar utama pada beberapa ponsel, halaman ini biasanya berisi widget atau prakiraan cuaca. Karena menggeser ke kanan akan menuju ke halaman kedua, maka menggeser ke kiri disebut oleh orang Tiongkok sebagai 「負一」 (negatif satu).",
     "textHash": "04acfe7853e4"
   },
+  "負成長": {
+    "gloss": "pertumbuhan negatif",
+    "glossHash": "8445aaf86e8a",
+    "model": "gemma4:12b"
+  },
   "負載平衡": {
     "gloss": "penyeimbangan beban (load balancing)",
     "glossHash": "94fba352d283",
@@ -12249,6 +12443,11 @@
     "glossHash": "50bf28043381",
     "model": "gemma4:12b"
   },
+  "身分證": {
+    "gloss": "kartu identitas",
+    "glossHash": "03ca04a92eea",
+    "model": "gemma4:12b"
+  },
   "躺平": {
     "gloss": "Berhenti berusaha atau pasrah (擺爛 / 我就爛)",
     "glossHash": "b439b2bd3ee0",
@@ -12379,6 +12578,11 @@
     "origin": "Sesuatu yang sangat tragis atau menyedihkan sehingga membuat mata merasa tidak nyaman melihatnya.",
     "textHash": "c2f88758a5cf"
   },
+  "辦公大樓": {
+    "gloss": "gedung kantor",
+    "glossHash": "b8d615dc3baa",
+    "model": "gemma4:12b"
+  },
   "辨識": {
     "gloss": "identifikasi",
     "glossHash": "8f81d0b3f7a2",
@@ -12406,6 +12610,11 @@
   "追加評價": {
     "gloss": "menambahkan ulasan",
     "glossHash": "045c0ad029ae",
+    "model": "gemma4:12b"
+  },
+  "追撞": {
+    "gloss": "tabrakan dari belakang",
+    "glossHash": "adc059084fee",
     "model": "gemma4:12b"
   },
   "追高": {
@@ -12596,6 +12805,11 @@
   "運送中": {
     "gloss": "sedang dalam pengiriman",
     "glossHash": "43610284b8c9",
+    "model": "gemma4:12b"
+  },
+  "過動症": {
+    "gloss": "ADHD",
+    "glossHash": "5258932c5dde",
     "model": "gemma4:12b"
   },
   "過度擬合": {
@@ -12806,6 +13020,11 @@
   "配送中": {
     "gloss": "sedang dikirim",
     "glossHash": "486298fe7d02",
+    "model": "gemma4:12b"
+  },
+  "酪梨": {
+    "gloss": "alpukat",
+    "glossHash": "d056d80c1ea0",
     "model": "gemma4:12b"
   },
   "酸牛奶": {
@@ -13023,6 +13242,11 @@
     "notes": "Komunitas sumber terbuka di Taiwan juga menggunakan istilah 「開源」 (sumber terbuka) secara luas (seperti Open Culture Foundation OCF). Istilah ini digunakan di kedua sisi Taiwan dan Tiongkok, bukan perbedaan satu arah.",
     "textHash": "c0339eb9f2ef"
   },
+  "開發中國家": {
+    "gloss": "negara berkembang",
+    "glossHash": "23324bbc7769",
+    "model": "gemma4:12b"
+  },
   "開盒": {
     "gloss": "Pencarian informasi pribadi seseorang",
     "glossHash": "ba70b13b70f9",
@@ -13107,6 +13331,16 @@
   "阿拉伯聯合大公國": {
     "gloss": "Uni Emirat Arab",
     "glossHash": "843ce61f3cc6",
+    "model": "gemma4:12b"
+  },
+  "阿斯匹靈": {
+    "gloss": "aspirin",
+    "glossHash": "426476a20e64",
+    "model": "gemma4:12b"
+  },
+  "阿茲海默症": {
+    "gloss": "penyakit Alzheimer",
+    "glossHash": "5c59f008e01e",
     "model": "gemma4:12b"
   },
   "附加元件": {
@@ -13429,6 +13663,11 @@
   "電鍋": {
     "gloss": "electric rice cooker",
     "glossHash": "ce9940c00342",
+    "model": "gemma4:12b"
+  },
+  "震央": {
+    "gloss": "pusat gempa",
+    "glossHash": "62d24420addf",
     "model": "gemma4:12b"
   },
   "青年活動中心": {
@@ -14035,6 +14274,11 @@
     "origin": "Perbedaan istilah di kedua sisi selat untuk layar yang mati karena kerusakan: Taiwan menggunakan 「黑畫面」(layar hitam) atau 「螢幕變黑」(layar menjadi hitam), sedangkan Tiongkok menggunakan 「黑屏」. Kelompok kata sistem 「屏」 (屏幕、黑屏、藍屏、鎖屏、投屏、截屏) adalah spektrum lengkap dari istilah teknologi yang meresap, yang di Taiwan setara dengan sistem 「幕」 (螢幕、黑畫面、藍白畫面、鎖定畫面、投影、截圖). Video perbaikan 3C dan tanya jawab di forum adalah saluran input utama.",
     "textHash": "a4ba827afde9"
   },
+  "黑盒子": {
+    "gloss": "perekam data penerbangan (kotak hitam)",
+    "glossHash": "defb0a2902c1",
+    "model": "gemma4:12b"
+  },
   "黑箱測試": {
     "gloss": "pengujian kotak hitam",
     "glossHash": "36cdd6174a3b",
@@ -14087,6 +14331,11 @@
     "notes": "Sumber: caris-events/invade (CC0)",
     "origin": "Menggambarkan karakter utama dalam cerita yang sejak lahir menerima perlakuan yang sangat baik, atau memiliki keterampilan luar biasa sehingga mendominasi dunia.",
     "textHash": "b173abbaf706"
+  },
+  "龐克": {
+    "gloss": "gaya musik dan subkultur punk",
+    "glossHash": "30840c8b097b",
+    "model": "gemma4:12b"
   },
   "龐克族": {
     "gloss": "kelompok punk",

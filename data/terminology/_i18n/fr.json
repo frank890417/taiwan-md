@@ -251,8 +251,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "Génial (Taïwan : 「厲害 / 讚」)",
-    "glossHash": "4a1fd9c58997",
+    "gloss": "super / génial",
+    "glossHash": "e2dc6ff2b5a5",
     "model": "gemma4:12b",
     "notes": "Le terme chinois 「贊」 est équivalent au terme taïwanais 「讚」 (signifiant « bravo » ou « super »). Taïwan utilise le caractère 「讚」, tandis que la Chine l'a simplifié en 「赞」, qui redevient 「贊」 en caractères traditionnels.",
     "textHash": "156fc8ba9723"
@@ -2723,6 +2723,11 @@
     "glossHash": "8557acbdea63",
     "model": "gemma4:12b"
   },
+  "中古屋": {
+    "gloss": "maison d'occasion",
+    "glossHash": "64d0298e9ad2",
+    "model": "gemma4:12b"
+  },
   "中國台灣": {
     "model": "gemma4:12b",
     "notes": "Source : caris-events/invade (CC0)",
@@ -3041,6 +3046,11 @@
   "人機介面": {
     "gloss": "human-machine interface",
     "glossHash": "bc856bca8236",
+    "model": "gemma4:12b"
+  },
+  "人造皮": {
+    "gloss": "cuir synthétique",
+    "glossHash": "19a78fa731b3",
     "model": "gemma4:12b"
   },
   "付款": {
@@ -3545,6 +3555,11 @@
     "china_path": "En Chine, le produit laitier fermenté est appelé 「酸奶」, ce qui signifie littéralement « lait acide ».",
     "textHash": "980428383bb4"
   },
+  "優養化": {
+    "gloss": "eutrophisation",
+    "glossHash": "ad02f69e3f44",
+    "model": "gemma4:12b"
+  },
   "儲存": {
     "gloss": "stockage",
     "glossHash": "d6cff9913b43",
@@ -3698,6 +3713,11 @@
     "glossHash": "6d607ad4042f",
     "model": "gemma4:12b"
   },
+  "內線交易": {
+    "gloss": "initié de transaction",
+    "glossHash": "2088bc11caec",
+    "model": "gemma4:12b"
+  },
   "內耗": {
     "gloss": "Épuisement mental ou auto-consommation émotionnelle.",
     "glossHash": "bc82587dbc59",
@@ -3724,6 +3744,11 @@
   "全域": {
     "gloss": "Domaine complet ou global.",
     "glossHash": "79947a8f29e4",
+    "model": "gemma4:12b"
+  },
+  "全壘打": {
+    "gloss": "coup de circuit",
+    "glossHash": "f45402a6da12",
     "model": "gemma4:12b"
   },
   "全家桶": {
@@ -3772,6 +3797,11 @@
   "八元樹": {
     "gloss": "Arbre octaire.",
     "glossHash": "dc816e6e1a34",
+    "model": "gemma4:12b"
+  },
+  "公事包": {
+    "gloss": "mallette de travail",
+    "glossHash": "868e143374f9",
     "model": "gemma4:12b"
   },
   "公交": {
@@ -3958,6 +3988,11 @@
   "列舉元": {
     "gloss": "Valeur énumérée",
     "glossHash": "e71a2be68971",
+    "model": "gemma4:12b"
+  },
+  "利多": {
+    "gloss": "facteur haussier",
+    "glossHash": "911afc64e3bc",
     "model": "gemma4:12b"
   },
   "利比裡亞": {
@@ -4325,6 +4360,11 @@
     "glossHash": "92dc4135477a",
     "model": "gemma4:12b"
   },
+  "去光水": {
+    "gloss": "dissolvant pour vernis à ongles",
+    "glossHash": "78ca88c555f0",
+    "model": "gemma4:12b"
+  },
   "參數列": {
     "gloss": "liste de paramètres",
     "glossHash": "bf30ce330de0",
@@ -4352,6 +4392,11 @@
     "notes": "Appartient au classement des mots populaires du premier semestre 2026 sur Xiaohongshu. Il s'agit d'un terme de correction inverse face à la tendance esthétique du 「精緻窮」(pauvreté sophistiquée), et il est inclus dans la liste d'observation.",
     "origin": "Mot populaire de l'année 2026 sur Xiaohongshu en Chine. Il s'agit d'une réaction contre l'esthétique du 「精緻生活」(vie sophistiquée) des années précédentes (présentation excessivement retouchée et mise en scène), prônant un style de vie authentique, naturel et sans mise en scène intentionnelle. Le concept est proche de 「反矯情」 (anti-affectation) à Taïwan, mais en tant que locution fixe, il n'est pas encore largement utilisé sur le web à Taïwan.",
     "textHash": "dd29cdfc6899"
+  },
+  "反聖嬰": {
+    "gloss": "phénomène La Niña",
+    "glossHash": "df6832481590",
+    "model": "gemma4:12b"
   },
   "反鏈結": {
     "gloss": "anti-lien",
@@ -4865,6 +4910,11 @@
     "origin": "Désigne les personnes sur Internet qui aiment publier des propos polémiques ou dénigrants. 「噴」 (pēn) décrit des paroles incessantes et des attaques verbales virulentes.",
     "textHash": "ea66f2c2ca9b"
   },
+  "噴射機": {
+    "gloss": "avion à réaction",
+    "glossHash": "61c39a6d6645",
+    "model": "gemma4:12b"
+  },
   "四元樹": {
     "gloss": "arbre quaternaire",
     "glossHash": "c3b6651a814b",
@@ -4993,6 +5043,11 @@
     "glossHash": "3d095929dbf7",
     "model": "gemma4:12b"
   },
+  "園遊會": {
+    "gloss": "fête foraine ou garden party",
+    "glossHash": "c5d3799797ac",
+    "model": "gemma4:12b"
+  },
   "圓珠筆": {
     "gloss": "Stylo à bille",
     "glossHash": "e0c727b0c92c",
@@ -5049,6 +5104,11 @@
     "glossHash": "ae1e5deaffdb",
     "model": "gemma4:12b"
   },
+  "土石流": {
+    "gloss": "coulée de boue et de débris",
+    "glossHash": "bcf0c6a6fa00",
+    "model": "gemma4:12b"
+  },
   "在地化": {
     "gloss": "Localisation",
     "glossHash": "ffcea3e8dc16",
@@ -5098,6 +5158,11 @@
     "glossHash": "1f511de378f5",
     "model": "gemma4:12b"
   },
+  "基因體": {
+    "gloss": "génome",
+    "glossHash": "092eff0337d2",
+    "model": "gemma4:12b"
+  },
   "基本類型": {
     "gloss": "type de base",
     "glossHash": "18b7379c4979",
@@ -5136,6 +5201,11 @@
   "報導": {
     "gloss": "rapport",
     "glossHash": "9a2b573f0663",
+    "model": "gemma4:12b"
+  },
+  "報導文學": {
+    "gloss": "littérature de reportage",
+    "glossHash": "a2b7f193b7b5",
     "model": "gemma4:12b"
   },
   "報酬率": {
@@ -5209,6 +5279,11 @@
   "外來鍵": {
     "gloss": "touche externe",
     "glossHash": "12713bdab7fa",
+    "model": "gemma4:12b"
+  },
+  "外匯存底": {
+    "gloss": "réserves de change",
+    "glossHash": "303cfdba446b",
     "model": "gemma4:12b"
   },
   "外帶": {
@@ -5378,6 +5453,16 @@
     "china_path": "Usage à Hong Kong",
     "textHash": "e8fe7118d612"
   },
+  "太空梭": {
+    "gloss": "navette spatiale",
+    "glossHash": "54ea675a0ef5",
+    "model": "gemma4:12b"
+  },
+  "太陽眼鏡": {
+    "gloss": "lunettes de soleil",
+    "glossHash": "436a6e8e141b",
+    "model": "gemma4:12b"
+  },
   "失智症": {
     "gloss": "maladie d'Alzheimer",
     "glossHash": "81506c21389d",
@@ -5486,6 +5571,11 @@
     "notes": "Source : caris-events/invade (CC0)",
     "origin": "Décrit une peau éclatante et magnifique, comme si elle venait d'être accouchée par une mère. Parfois, cela peut être traduit par « avec lequel on est né » ou « naturel ».",
     "textHash": "e5f5f0764631"
+  },
+  "嬉皮": {
+    "gloss": "hippie",
+    "glossHash": "6714e7f88459",
+    "model": "gemma4:12b"
   },
   "子句": {
     "gloss": "proposition",
@@ -5626,6 +5716,16 @@
   "安裝檔": {
     "gloss": "fichier d'installation",
     "glossHash": "b2681c686bca",
+    "model": "gemma4:12b"
+  },
+  "安親班": {
+    "gloss": "centre de garde après l'école",
+    "glossHash": "12d7d9195a60",
+    "model": "gemma4:12b"
+  },
+  "安非他命": {
+    "gloss": "amphétamine",
+    "glossHash": "2f777d5ad047",
     "model": "gemma4:12b"
   },
   "宏": {
@@ -6108,6 +6208,11 @@
   "已停用": {
     "gloss": "désactivé",
     "glossHash": "4a028b7bed2f",
+    "model": "gemma4:12b"
+  },
+  "已開發國家": {
+    "gloss": "pays développé",
+    "glossHash": "c7396398741b",
     "model": "gemma4:12b"
   },
   "巴塞隆納": {
@@ -6925,6 +7030,11 @@
     "glossHash": "3da684791a15",
     "model": "gemma4:12b"
   },
+  "戴奧辛": {
+    "gloss": "dioxine",
+    "glossHash": "c9513d85b281",
+    "model": "gemma4:12b"
+  },
   "房貸": {
     "gloss": "Prêt immobilier (房貸)",
     "glossHash": "8e0323f41866",
@@ -7030,6 +7140,11 @@
     "notes": "Utilisé à la fois à Taïwan et en Chine, il est préférable de conserver l'enregistrement sans noter de divergence (Critère de Zheyu 2026-09-05) : 「托幼」 est également couramment utilisé à Taïwan (institutions de garde d'enfants, centres de garde d'enfants), il n'y a donc pas de divergence spécifique.",
     "textHash": "9ef3db129785"
   },
+  "扮家家酒": {
+    "gloss": "jouer à la maison",
+    "glossHash": "d7b61f4ffc99",
+    "model": "gemma4:12b"
+  },
   "扯淡": {
     "gloss": "dire des bêtises ou des absurdités",
     "glossHash": "c06520c61b3f",
@@ -7093,6 +7208,11 @@
     "origin": "L'action de transmettre l'écran d'un téléphone ou d'un ordinateur vers un téléviseur. La page d'explication en chinois traditionnel de Google Taïwan «從 Chrome 投放到電視» (Diffuser depuis Chrome vers le téléviseur) indique : «你投放的影片或圖片會顯示在電腦和電視上» (Les vidéos ou images que vous diffusez s'afficheront sur l'ordinateur et le téléviseur) ; le titre d'un tutoriel de BenQ Taïwan en 2021 est «手機畫面投影／鏡射到電視» (Projeter/Miroiter l'écran du téléphone sur le téléviseur), et le corps du texte indique : «把手機、平板甚至電腦的畫面或影片投放到電視上» (Diffuser l'écran ou les vidéos d'un téléphone, d'une tablette ou même d'un ordinateur sur le téléviseur). Le terme 投屏 n'apparaît pas dans le corps du texte de la même page, mais le tag affiche «手機投屏» (Projection de l'écran du téléphone). En Chine, on utilise le terme 投屏 ; la page de support de Huawei en Chine et les actualités des réseaux sociaux en Chine (par exemple, des internautes qui «投屏」 pour commémorer dans un centre commercial) utilisent tous ce terme.",
     "fork_cause": "Le caractère 「屏」 fait partie d'une famille de mots (鎖屏, 黑屏, 截屏, 大屏). Pour la localisation des interfaces à Taïwan, on utilise 「畫面／螢幕／投放」, tandis qu'en Chine, on utilise 「屏」.",
     "textHash": "7c07c40f8b21"
+  },
+  "投影機": {
+    "gloss": "projecteur",
+    "glossHash": "63fd486ee639",
+    "model": "gemma4:12b"
   },
   "投訴電話": {
     "gloss": "numéro de plainte",
@@ -7345,6 +7465,11 @@
     "notes": "Terme de localisation d'interface. Le terme 台灣「推播」 est solidement établi à Taïwan, tandis que 「推送」 est utilisé dans les interfaces des applications en Chine.",
     "origin": "Différenciation de la traduction de « push notification » : Taïwan utilise 「推播通知」（推播）, tandis que la Chine utilise 「推送」（消息推送）. La localisation des interfaces mobiles à Taïwan (versions chinoises traditionnelles d'Apple et Google) a fixé le terme sur 「推播」, alors que les applications chinoises et les interfaces en chinois simplifié utilisent 「推送」. Les utilisateurs taïwanais utilisant des applications chinoises (Xiaohongshu, Douyin) verront 「推送」 dans les pages de paramètres.",
     "textHash": "06e39d9ebef2"
+  },
+  "掩埋場": {
+    "gloss": "décharge publique",
+    "glossHash": "ab3bcafdf999",
+    "model": "gemma4:12b"
   },
   "措施": {
     "gloss": "Mesure",
@@ -8068,6 +8193,11 @@
   "東加": {
     "gloss": "Tonga",
     "glossHash": "cc7cc7d8e0af",
+    "model": "gemma4:12b"
+  },
+  "東協": {
+    "gloss": "ASEAN",
+    "glossHash": "eec48a1e9114",
     "model": "gemma4:12b"
   },
   "果凍": {
@@ -10037,6 +10167,11 @@
     "glossHash": "783e168f25f6",
     "model": "gemma4:12b"
   },
+  "紅血球": {
+    "gloss": "globule rouge",
+    "glossHash": "67f8ca7f4c78",
+    "model": "gemma4:12b"
+  },
   "紋理": {
     "gloss": "texture ou motif",
     "glossHash": "10946eba81d0",
@@ -10502,6 +10637,11 @@
     "origin": "Le terme 「鐵哥們」(un ami proche comme du fer) provient du nord-est de la Chine et est une manière d'appeler un bon ami.",
     "textHash": "b764438e7fbb"
   },
+  "考古題": {
+    "gloss": "questions d'examens précédents",
+    "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
   "聖克里斯多福及尼維斯": {
     "gloss": "Saint-Christophe-et-Niévèche",
     "glossHash": "b29366e06fc4",
@@ -10510,6 +10650,11 @@
   "聖地牙哥": {
     "gloss": "Santiago",
     "glossHash": "eea5110d6cc1",
+    "model": "gemma4:12b"
+  },
+  "聖嬰": {
+    "gloss": "El Niño",
+    "glossHash": "365f552f4e15",
     "model": "gemma4:12b"
   },
   "聖文森乖格瑞那丁": {
@@ -10628,6 +10773,11 @@
     "glossHash": "e1d1ca78a364",
     "model": "gemma4:12b"
   },
+  "胺基酸": {
+    "gloss": "acide aminé",
+    "glossHash": "b17ae4417de2",
+    "model": "gemma4:12b"
+  },
   "脫單": {
     "gloss": "trouver un partenaire / quitter le célibat",
     "glossHash": "2be52f85c3b3",
@@ -10644,6 +10794,11 @@
   "腦中風": {
     "gloss": "accident vasculaire cérébral",
     "glossHash": "ec4091739c7f",
+    "model": "gemma4:12b"
+  },
+  "腦力激盪": {
+    "gloss": "brainstorming",
+    "glossHash": "d0521bd1a540",
     "model": "gemma4:12b"
   },
   "腦子": {
@@ -10698,6 +10853,11 @@
     "glossHash": "f3159ae8304e",
     "model": "gemma4:12b"
   },
+  "自動販賣機": {
+    "gloss": "distributeur automatique",
+    "glossHash": "50012b2c8a8b",
+    "model": "gemma4:12b"
+  },
   "自取": {
     "gloss": "retrait en personne",
     "glossHash": "45c30cb48f7d",
@@ -10741,6 +10901,11 @@
     "glossHash": "a2791926dd5a",
     "model": "gemma4:12b"
   },
+  "航廈": {
+    "gloss": "terminal d'aéroport",
+    "glossHash": "9152cfff2deb",
+    "model": "gemma4:12b"
+  },
   "艾特": {
     "gloss": "mention ou notification",
     "glossHash": "8507fff95729",
@@ -10754,6 +10919,11 @@
   "芝士": {
     "gloss": "fromage",
     "glossHash": "c34dad02c938",
+    "model": "gemma4:12b"
+  },
+  "芮氏": {
+    "gloss": "échelle de Richter",
+    "glossHash": "cd47741ed72d",
     "model": "gemma4:12b"
   },
   "花生": {
@@ -10910,6 +11080,11 @@
   "薌劇": {
     "gloss": "Opéra traditionnel de la province de Fujian",
     "glossHash": "9ea0629569f0",
+    "model": "gemma4:12b"
+  },
+  "薩克斯風": {
+    "gloss": "saxophone",
+    "glossHash": "603d4c967860",
     "model": "gemma4:12b"
   },
   "薯條": {
@@ -11254,6 +11429,11 @@
     "glossHash": "ca53b2c5a2e6",
     "model": "gemma4:12b"
   },
+  "行車執照": {
+    "gloss": "certificat d'immatriculation (carte grise)",
+    "glossHash": "8bc95f9ccda5",
+    "model": "manual"
+  },
   "行銷策略": {
     "gloss": "Stratégie de marketing",
     "glossHash": "8502533f2f62",
@@ -11330,6 +11510,11 @@
   "複雜性類別": {
     "gloss": "catégorie de complexité",
     "glossHash": "21a266e7bec6",
+    "model": "gemma4:12b"
+  },
+  "西洋棋": {
+    "gloss": "échecs",
+    "glossHash": "27b24d8ad0ea",
     "model": "gemma4:12b"
   },
   "西蘭花": {
@@ -11788,6 +11973,11 @@
     "origin": "Désigne la page d'information que l'on obtient en faisant glisser vers la gauche depuis l'écran d'accueil sur certains téléphones, cette page contient généralement des widgets ou des prévisions météorologiques. Comme glisser vers la droite mène à la deuxième page, le fait de glisser vers la gauche est appelé 「負一」 (moins un) par les Chinois.",
     "textHash": "04acfe7853e4"
   },
+  "負成長": {
+    "gloss": "croissance négative",
+    "glossHash": "8445aaf86e8a",
+    "model": "gemma4:12b"
+  },
   "負載平衡": {
     "gloss": "équilibrage de charge",
     "glossHash": "94fba352d283",
@@ -12198,6 +12388,11 @@
     "glossHash": "50bf28043381",
     "model": "gemma4:12b"
   },
+  "身分證": {
+    "gloss": "carte d'identité",
+    "glossHash": "03ca04a92eea",
+    "model": "gemma4:12b"
+  },
   "躺平": {
     "gloss": "adopter une attitude passive ou de résignation",
     "glossHash": "b439b2bd3ee0",
@@ -12328,6 +12523,11 @@
     "origin": "La situation est si tragique et misérable qu'elle est difficile à regarder.",
     "textHash": "c2f88758a5cf"
   },
+  "辦公大樓": {
+    "gloss": "immeuble de bureaux",
+    "glossHash": "b8d615dc3baa",
+    "model": "gemma4:12b"
+  },
   "辨識": {
     "gloss": "Identify or recognize",
     "glossHash": "8f81d0b3f7a2",
@@ -12355,6 +12555,11 @@
   "追加評價": {
     "gloss": "Add a review",
     "glossHash": "045c0ad029ae",
+    "model": "gemma4:12b"
+  },
+  "追撞": {
+    "gloss": "collision arrière",
+    "glossHash": "adc059084fee",
     "model": "gemma4:12b"
   },
   "追高": {
@@ -12545,6 +12750,11 @@
   "運送中": {
     "gloss": "en cours d'expédition",
     "glossHash": "43610284b8c9",
+    "model": "gemma4:12b"
+  },
+  "過動症": {
+    "gloss": "TDAH",
+    "glossHash": "5258932c5dde",
     "model": "gemma4:12b"
   },
   "過度擬合": {
@@ -12755,6 +12965,11 @@
   "配送中": {
     "gloss": "en cours de livraison",
     "glossHash": "486298fe7d02",
+    "model": "gemma4:12b"
+  },
+  "酪梨": {
+    "gloss": "avocat",
+    "glossHash": "d056d80c1ea0",
     "model": "gemma4:12b"
   },
   "酸牛奶": {
@@ -12972,6 +13187,11 @@
     "notes": "La communauté du logiciel libre à Taïwan utilise également largement le terme 「開源」 (open source) (par exemple, la Fondation pour la culture ouverte OCF). Les deux termes sont couramment utilisés des deux côtés du détroit, il ne s'agit pas d'une différence unilatérale.",
     "textHash": "c0339eb9f2ef"
   },
+  "開發中國家": {
+    "gloss": "pays en développement",
+    "glossHash": "23324bbc7769",
+    "model": "gemma4:12b"
+  },
   "開盒": {
     "gloss": "Recherche d'informations personnelles",
     "glossHash": "ba70b13b70f9",
@@ -13058,6 +13278,16 @@
   "阿拉伯聯合大公國": {
     "gloss": "Émirats arabes unis",
     "glossHash": "843ce61f3cc6",
+    "model": "gemma4:12b"
+  },
+  "阿斯匹靈": {
+    "gloss": "aspirine",
+    "glossHash": "426476a20e64",
+    "model": "gemma4:12b"
+  },
+  "阿茲海默症": {
+    "gloss": "maladie d'Alzheimer",
+    "glossHash": "5c59f008e01e",
     "model": "gemma4:12b"
   },
   "附加元件": {
@@ -13380,6 +13610,11 @@
   "電鍋": {
     "gloss": "cuiseur à riz électrique",
     "glossHash": "ce9940c00342",
+    "model": "gemma4:12b"
+  },
+  "震央": {
+    "gloss": "épicentre",
+    "glossHash": "62d24420addf",
     "model": "gemma4:12b"
   },
   "青年活動中心": {
@@ -13989,6 +14224,11 @@
     "origin": "Divergence des expressions entre Taïwan et la Chine pour un écran qui devient noir suite à une panne : Taïwan utilise 「黑畫面」(écran noir) ou 「螢幕變黑」(l'écran devient noir), tandis que la Chine utilise 「黑屏」. La famille de termes en 「屏」 (屏幕, 黑屏, 藍屏, 鎖屏, 投屏, 截屏) constitue un système complet de termes technologiques, auquel Taïwan oppose la famille en 「幕」 (螢幕, 黑畫面, 藍白畫面, 鎖定畫面, 投影, 截圖). Les vidéos de réparation d'appareils 3C et les questions-réponses sur les forums en Chine constituent les principaux canaux d'importation.",
     "textHash": "a4ba827afde9"
   },
+  "黑盒子": {
+    "gloss": "boîte noire",
+    "glossHash": "defb0a2902c1",
+    "model": "gemma4:12b"
+  },
   "黑箱測試": {
     "gloss": "test boîte noire",
     "glossHash": "36cdd6174a3b",
@@ -14041,6 +14281,11 @@
     "notes": "Source : caris-events/invade (CC0)",
     "origin": "Décrit un protagoniste dans une histoire qui bénéficie naturellement d'un traitement exceptionnel ou qui possède des capacités hors du commun pour dominer le monde.",
     "textHash": "b173abbaf706"
+  },
+  "龐克": {
+    "gloss": "punk",
+    "glossHash": "30840c8b097b",
+    "model": "gemma4:12b"
   },
   "龐克族": {
     "gloss": "Personnes appartenant au mouvement punk.",
