@@ -13,6 +13,11 @@ any sections we don't own (cloudflare24h breakdowns, hand-written highlights, et
 What we write:
   - ga.topPages (20 items, with path + title + views + users)
   - ga.totals (active users / page views / bounce rate / engagement)
+  - ga.totalsExcludingSuspectedAutomation / ga.topPagesExcludingSuspectedAutomation /
+    ga.suspectedAutomation (2026-12-13) — the same numbers with suspected automated
+    traffic taken out, plus how big that slice is. ga.totals and ga.topPages stay raw.
+    Definition: scripts/tools/lib/suspected_automation.py (copied into
+    ga.suspectedAutomation.definition). Old caches without the split leave these out.
   - ga.startDate / endDate / label
   - searchConsole7d (new section — 20 queries + totals + opportunities)
 
@@ -257,18 +262,9 @@ def build_ga_section(ga_raw):
     by_lang_source_kind = "by_lang_pages" if ga_raw.get("by_lang_pages") else "top_pages_fallback"
     by_lang = aggregate_by_lang(by_lang_source)
 
-    overall = ga_raw.get("overall", {})
-    totals = {
-        "activeUsers": int(overall.get("activeUsers", 0)),
-        "newUsers": int(overall.get("newUsers", 0)),
-        "avgEngagementSeconds": round(overall.get("averageSessionDuration", 0), 1),
-        "events": int(overall.get("eventCount", 0)),
-        "screenPageViews": int(overall.get("screenPageViews", 0)),
-        "engagementRate": round(overall.get("engagementRate", 0), 4),
-        "bounceRate": round(overall.get("bounceRate", 0), 4),
-    }
+    totals = ga_totals(ga_raw.get("overall", {}))
 
-    return {
+    section = {
         "label": f"{period.get('start', '?')} to {period.get('end', '?')}",
         "startDate": period.get("start"),
         "endDate": period.get("end"),
@@ -278,6 +274,53 @@ def build_ga_section(ga_raw):
         "topArticles7d": top_articles_7d,
         "byLang": by_lang,
         "byLangSource": by_lang_source_kind,
+    }
+    section.update(build_suspected_automation_fields(ga_raw, totals))
+    return section
+
+
+def ga_totals(overall):
+    """GA cache `overall` block → dashboard totals shape (raw or any filtered slice)."""
+    return {
+        "activeUsers": int(overall.get("activeUsers", 0)),
+        "newUsers": int(overall.get("newUsers", 0)),
+        "avgEngagementSeconds": round(overall.get("averageSessionDuration", 0), 1),
+        "events": int(overall.get("eventCount", 0)),
+        "screenPageViews": int(overall.get("screenPageViews", 0)),
+        "engagementRate": round(overall.get("engagementRate", 0), 4),
+        "bounceRate": round(overall.get("bounceRate", 0), 4),
+    }
+
+
+def _share(part, whole):
+    return round(part / whole, 4) if whole else None
+
+
+def build_suspected_automation_fields(ga_raw, raw_totals):
+    """Fields that sit next to the raw GA numbers, never replacing them (2026-12-13).
+
+    Needs the cache written by fetch-ga4.py since 2026-12-13; an older cache
+    returns {} so the dashboard keeps showing raw numbers only.
+    """
+    suspected = ga_raw.get("overall_suspected_automation")
+    excluding = ga_raw.get("overall_excluding_suspected_automation")
+    if suspected is None or excluding is None:
+        return {}
+    sus = ga_totals(suspected)
+    return {
+        "totalsExcludingSuspectedAutomation": ga_totals(excluding),
+        "topPagesExcludingSuspectedAutomation": dedup_pages(
+            ga_raw.get("top_pages_excluding_suspected_automation", [])
+        )[:20],
+        "suspectedAutomation": {
+            "definition": ga_raw.get("suspected_automation_definition"),
+            "screenPageViews": sus["screenPageViews"],
+            "activeUsers": sus["activeUsers"],
+            "events": sus["events"],
+            "shareOfPageViews": _share(sus["screenPageViews"], raw_totals["screenPageViews"]),
+            "shareOfActiveUsers": _share(sus["activeUsers"], raw_totals["activeUsers"]),
+            "shareOfEvents": _share(sus["events"], raw_totals["events"]),
+        },
     }
 
 
@@ -677,6 +720,15 @@ def main():
               f"({ga_section.get('days', '?')}d window, deduped)")
         print(f"✅ ga.topArticles7d: {len(ga_section['topArticles7d'])} items "
               f"(articles only, 7d window)")
+        sa = ga_section.get("suspectedAutomation")
+        if sa:
+            print(f"✅ ga.suspectedAutomation: {sa['shareOfPageViews'] or 0:.1%} of page views, "
+                  f"{sa['shareOfActiveUsers'] or 0:.1%} of active users "
+                  f"({(sa.get('definition') or {}).get('id', '?')}); "
+                  f"totalsExcludingSuspectedAutomation written next to raw totals")
+        else:
+            print("⚠️  ga.suspectedAutomation skipped — GA cache predates the split "
+                  "(re-run fetch-ga4.py)", file=sys.stderr)
     else:
         print("⚠️  Skipping ga — no cache data", file=sys.stderr)
 

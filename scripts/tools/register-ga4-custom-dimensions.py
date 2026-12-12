@@ -100,7 +100,7 @@ SOUNDSCAPE_DIMENSIONS = [
 # ── traffic-quality params（2026-12-13 上線，Layout.astro gtag('config') 的 cfg）──
 # config 參數 GA4 會帶到 page_view 與之後每個事件，所以這一維可以切任何報表。
 # 值是固定順序的旗標組合（webdriver / headless_ua / screen_1280x1200，以 + 串起）或 none；
-# 上線前的事件是 (not set)。
+# 上線前的事件是 (not set)。儀表板的「疑似自動化」定義在 scripts/tools/lib/suspected_automation.py。
 TRAFFIC_QUALITY_DIMENSIONS = [
     ("client_signals", "Client Automation Signals", "瀏覽器端可機械判定的自動化訊號組合：webdriver / headless_ua / screen_1280x1200，沒有就是 none"),
 ]

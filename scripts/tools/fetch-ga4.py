@@ -37,6 +37,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
 from categories import CONTENT_CATEGORY_SLUGS  # noqa: E402
+from suspected_automation import (  # noqa: E402
+    definition as automation_definition,
+    excluding_filter,
+    share,
+    suspected_filter,
+)
 
 CONFIG_DIR = Path.home() / ".config" / "taiwan-md"
 CREDENTIALS_DIR = CONFIG_DIR / "credentials"
@@ -213,19 +219,24 @@ def main():
     date_range = DateRange(start_date=start_date, end_date=end_date)
 
     # Report 1: Overall metrics
-    overall_req = RunReportRequest(
-        property=f"properties/{property_id}",
-        date_ranges=[date_range],
-        metrics=[
-            Metric(name="activeUsers"),
-            Metric(name="newUsers"),
-            Metric(name="screenPageViews"),
-            Metric(name="eventCount"),
-            Metric(name="averageSessionDuration"),
-            Metric(name="engagementRate"),
-            Metric(name="bounceRate"),
-        ],
-    )
+    # overall_request(filter) is reused for the suspected-automation split below.
+    def overall_request(dimension_filter=None):
+        return RunReportRequest(
+            property=f"properties/{property_id}",
+            date_ranges=[date_range],
+            metrics=[
+                Metric(name="activeUsers"),
+                Metric(name="newUsers"),
+                Metric(name="screenPageViews"),
+                Metric(name="eventCount"),
+                Metric(name="averageSessionDuration"),
+                Metric(name="engagementRate"),
+                Metric(name="bounceRate"),
+            ],
+            dimension_filter=dimension_filter,
+        )
+
+    overall_req = overall_request()
 
     # Report 2: Top pages (include pagePath so dashboard rows can be clickable)
     # Ranked by pagePath alone; titles come from a second lookup (page_titles_for).
@@ -233,24 +244,28 @@ def main():
     # title per target (/embed/?p=… → "… · p=people/… | Taiwan.md"). Ranking on
     # pagePath+pageTitle would split /embed/ into thousands of one-view rows that
     # all fall out of the top 50, and the dashboard would silently lose it.
-    pages_req = RunReportRequest(
-        property=f"properties/{property_id}",
-        date_ranges=[date_range],
-        dimensions=[Dimension(name="pagePath")],
-        metrics=[
-            Metric(name="screenPageViews"),
-            Metric(name="activeUsers"),
-            Metric(name="eventCount"),
-            # Per-page stickiness — EVOLVE-PIPELINE Phase 1A documents needing
-            # "per-page bounce rate (哪些文章讀者看了就跑)" + dwell, but only the
-            # site-wide `overall` block had bounceRate, so EVOLVE was blind to it
-            # per article. 2026-06-14 data-state-analysis B10: surface it per page.
-            Metric(name="bounceRate"),
-            Metric(name="averageSessionDuration"),
-        ],
-        order_bys=[OrderBy(metric=OrderBy.MetricOrderBy(metric_name="screenPageViews"), desc=True)],
-        limit=50,
-    )
+    def pages_request(dimension_filter=None):
+        return RunReportRequest(
+            property=f"properties/{property_id}",
+            date_ranges=[date_range],
+            dimensions=[Dimension(name="pagePath")],
+            metrics=[
+                Metric(name="screenPageViews"),
+                Metric(name="activeUsers"),
+                Metric(name="eventCount"),
+                # Per-page stickiness — EVOLVE-PIPELINE Phase 1A documents needing
+                # "per-page bounce rate (哪些文章讀者看了就跑)" + dwell, but only the
+                # site-wide `overall` block had bounceRate, so EVOLVE was blind to it
+                # per article. 2026-06-14 data-state-analysis B10: surface it per page.
+                Metric(name="bounceRate"),
+                Metric(name="averageSessionDuration"),
+            ],
+            order_bys=[OrderBy(metric=OrderBy.MetricOrderBy(metric_name="screenPageViews"), desc=True)],
+            limit=50,
+            dimension_filter=dimension_filter,
+        )
+
+    pages_req = pages_request()
 
     # Report 2b: Top *articles* in last 7 days (dimension-filtered to
     # content-article paths only — excludes /, /about, /graph, /map, /dashboard,
@@ -344,6 +359,22 @@ def main():
         geo = client.run_report(geo_req)
     except Exception as e:
         fail(f"GA4 API error: {type(e).__name__}: {e}")
+
+    # Suspected automation split (2026-12-13, scripts/tools/lib/suspected_automation.py).
+    # The raw `overall` / `top_pages` above are left exactly as they were; these
+    # sit next to them. Rates (engagementRate, bounceRate, averageSessionDuration)
+    # can't be subtracted, so "excluding" is its own query, not raw − suspected.
+    # Isolated try: if it fails the cache simply has no split and the dashboard
+    # shows raw numbers only.
+    try:
+        overall_suspected = client.run_report(overall_request(suspected_filter()))
+        overall_excluding = client.run_report(overall_request(excluding_filter()))
+        pages_excluding = client.run_report(pages_request(excluding_filter()))
+        automation_ok = True
+    except Exception as e:  # noqa: BLE001
+        print(f"⚠️  suspected-automation split failed: {type(e).__name__}: {e}", file=sys.stderr)
+        overall_suspected = overall_excluding = pages_excluding = None
+        automation_ok = False
 
     # Try articles 7d — isolated try so a regex/filter issue doesn't kill the
     # whole fetch. Leaves empty list if filter isn't supported or returns nothing.
@@ -448,9 +479,20 @@ def main():
             for r in path_rows
         ]
 
+    def parse_overall(report):
+        if not report.rows:
+            return {}
+        return {
+            m.name: float(report.rows[0].metric_values[i].value)
+            for i, m in enumerate(report.metric_headers)
+        }
+
     top_page_rows = parse_rows(pages, 1)
+    top_page_rows_excluding = parse_rows(pages_excluding, 1) if automation_ok else []
     try:
-        page_titles = page_titles_for({r["dim_0"] for r in top_page_rows})
+        page_titles = page_titles_for(
+            {r["dim_0"] for r in top_page_rows + top_page_rows_excluding}
+        )
     except Exception as e:  # noqa: BLE001 — titles are cosmetic; the generator falls back to the path
         print(f"⚠️  page title lookup failed: {type(e).__name__}: {e}", file=sys.stderr)
         page_titles = {}
@@ -459,10 +501,7 @@ def main():
         "fetched_at": datetime.now(timezone.utc).isoformat(),
         "property_id": property_id,
         "period": {"start": start_date, "end": end_date, "days": args.days},
-        "overall": {
-            m.name: float(overall.rows[0].metric_values[i].value) if overall.rows else 0
-            for i, m in enumerate(overall.metric_headers)
-        } if overall.rows else {},
+        "overall": parse_overall(overall),
         "top_pages": with_titles(top_page_rows, page_titles),
         "top_articles_7d": parse_rows(articles_7d, 2) if articles_7d_ok else [],
         "by_lang_pages": parse_rows(by_lang, 1) if by_lang_ok else [],
@@ -471,6 +510,13 @@ def main():
         "geo": parse_rows(geo, 2),
         "events_404": events_404,
     }
+    if automation_ok:
+        output["suspected_automation_definition"] = automation_definition()
+        output["overall_suspected_automation"] = parse_overall(overall_suspected)
+        output["overall_excluding_suspected_automation"] = parse_overall(overall_excluding)
+        output["top_pages_excluding_suspected_automation"] = with_titles(
+            top_page_rows_excluding, page_titles
+        )
 
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     latest_path = CACHE_DIR / "ga4-latest.json"
@@ -481,6 +527,22 @@ def main():
     users = output["overall"].get("activeUsers", 0)
     views = output["overall"].get("screenPageViews", 0)
     print(f"✅ GA4: {users:.0f} active users / {views:.0f} views", file=sys.stderr)
+    if automation_ok:
+        sus = output["overall_suspected_automation"]
+        exc = output["overall_excluding_suspected_automation"]
+        sus_views, exc_views = sus.get("screenPageViews", 0), exc.get("screenPageViews", 0)
+        print(
+            f"   suspected automation: {sus_views:.0f} views "
+            f"({(share(sus_views, views) or 0) * 100:.1f}% of raw), "
+            f"{sus.get('activeUsers', 0):.0f} users "
+            f"({(share(sus.get('activeUsers', 0), users) or 0) * 100:.1f}%); "
+            f"excluding: {exc_views:.0f} views / {exc.get('activeUsers', 0):.0f} users",
+            file=sys.stderr,
+        )
+        # Page views are event counts, so suspected + excluding must add back up to raw.
+        gap = views - sus_views - exc_views
+        if abs(gap) > max(1, views * 0.001):
+            print(f"⚠️  suspected + excluding views differ from raw by {gap:.0f}", file=sys.stderr)
     print(f"   → {latest_path}", file=sys.stderr)
 
     print(json.dumps({

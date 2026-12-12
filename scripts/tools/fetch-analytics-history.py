@@ -19,6 +19,10 @@ fetch-analytics-history.py — 抓 GA4 + Search Console 過去 365 天「逐日�
     - 單一來源失敗 → 保留舊檔該來源區段，sourceFreshness 標 status=error
     - 兩個來源都失敗 → exit 1
     - activeUsers 區間總量另跑一次「無日期維度」報告（去重），不是逐日加總
+    - 2026-12-13 起 GA 另附「扣掉疑似自動化」：每日與總量多兩個欄位
+      （screenPageViewsExcludingSuspectedAutomation / activeUsersExcludingSuspectedAutomation），
+      原本的 screenPageViews / activeUsers 不動。定義見 scripts/tools/lib/suspected_automation.py，
+      也寫進輸出的 ga.suspectedAutomationDefinition。這兩份報告失敗只少這兩個欄位。
 """
 import json
 import os
@@ -33,6 +37,9 @@ VENV_DIR = CONFIG_DIR / "venv"
 ENV_FILE = CREDENTIALS_DIR / ".env"
 SERVICE_ACCOUNT_FILE = CREDENTIALS_DIR / "google-service-account.json"
 OUT_FILE = Path(__file__).resolve().parents[2] / "public" / "api" / "dashboard-analytics-history.json"
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
+from suspected_automation import definition as automation_definition, excluding_filter  # noqa: E402
 
 
 def load_env():
@@ -106,7 +113,47 @@ def fetch_ga(env, start, end):
         "activeUsers": int(float(tr[0].value)) if tr else 0,
         "screenPageViews": int(float(tr[1].value)) if tr else 0,
     }
-    return {"startDate": start, "endDate": end, "totals": totals, "daily": daily}
+    section = {"startDate": start, "endDate": end, "totals": totals, "daily": daily}
+    try:
+        excl = excluding_filter()
+        excl_daily = client.run_report(RunReportRequest(
+            property=f"properties/{prop}", date_ranges=[dr],
+            dimensions=[Dimension(name="date")], metrics=metrics, limit=1000,
+            dimension_filter=excl,
+        ))
+        excl_tot = client.run_report(RunReportRequest(
+            property=f"properties/{prop}", date_ranges=[dr], metrics=metrics,
+            dimension_filter=excl,
+        ))
+    except Exception as e:  # noqa: BLE001 — the split is extra; raw history still ships
+        print(f"⚠️  ga suspected-automation split failed: {type(e).__name__}: {str(e)[:120]}",
+              file=sys.stderr)
+        return section
+    add_excluding_suspected_automation(
+        section,
+        {fmt_ga_date(r.dimension_values[0].value): (
+            int(float(r.metric_values[0].value)), int(float(r.metric_values[1].value)))
+         for r in excl_daily.rows},
+        (int(float(excl_tot.rows[0].metric_values[0].value)),
+         int(float(excl_tot.rows[0].metric_values[1].value))) if excl_tot.rows else (0, 0),
+    )
+    return section
+
+
+def add_excluding_suspected_automation(section, by_date, totals):
+    """Put the 'excluding suspected automation' numbers next to the raw ones.
+
+    by_date: {YYYY-MM-DD: (activeUsers, screenPageViews)}; totals: (activeUsers, screenPageViews).
+    A day with no rows left after the exclusion is 0, not missing.
+    """
+    for day in section["daily"]:
+        users, views = by_date.get(day["date"], (0, 0))
+        day["activeUsersExcludingSuspectedAutomation"] = users
+        day["screenPageViewsExcludingSuspectedAutomation"] = views
+    section["totals"]["activeUsersExcludingSuspectedAutomation"] = totals[0]
+    section["totals"]["screenPageViewsExcludingSuspectedAutomation"] = totals[1]
+    section["suspectedAutomationDefinition"] = automation_definition()
+    return section
 
 
 def fetch_sc(env, start, end):

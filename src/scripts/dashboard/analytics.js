@@ -261,6 +261,36 @@ function renderAnalytics(data) {
       )
       .join(' | ') || (isEn ? 'Source freshness unknown' : '來源新鮮度未知');
 
+  // Suspected automated traffic (2026-12-13): the GA cards above stay raw; this
+  // line says how much of them is suspected automation and what is left without
+  // it. Fields + definition: scripts/tools/generate-dashboard-analytics.py.
+  const sa = ga.suspectedAutomation;
+  const tx = ga.totalsExcludingSuspectedAutomation;
+  let automationEl = document.getElementById('analytics-suspected-automation');
+  if (sa && tx) {
+    if (!automationEl) {
+      automationEl = document.createElement('p');
+      automationEl.id = 'analytics-suspected-automation';
+      totalsEl.after(automationEl);
+    }
+    const pct = (n) =>
+      typeof n === 'number' && Number.isFinite(n) ? fmtPct(n * 100) : '—';
+    const fp = Object.entries(sa.definition?.ga4Fingerprint || {})
+      .map(([k, v]) => `${k}=${v}`)
+      .join(isEn ? ', ' : '、');
+    const flags = (sa.definition?.clientSignals || []).join(' / ');
+    const def = fp
+      ? isEn
+        ? `GA4 fingerprint ${fp}${flags ? `; or client_signals has ${flags}` : ''}`
+        : `GA4 指紋 ${fp}${flags ? `；或 client_signals 帶 ${flags}` : ''}`
+      : sa.definition?.id || '';
+    automationEl.textContent = isEn
+      ? `GA numbers above include suspected automated traffic: ${pct(sa.shareOfPageViews)} of page views, ${pct(sa.shareOfActiveUsers)} of active users. Without it: ${fmtNum(tx.activeUsers)} active users, ${fmtNum(tx.screenPageViews)} page views, engagement rate ${pct(tx.engagementRate)} (raw ${pct(t.engagementRate)}). Definition — ${def}`
+      : `上方 GA 數字含疑似自動化流量：占瀏覽 ${pct(sa.shareOfPageViews)}、活躍使用者 ${pct(sa.shareOfActiveUsers)}。扣掉後：活躍使用者 ${fmtNum(tx.activeUsers)}、瀏覽 ${fmtNum(tx.screenPageViews)}、互動率 ${pct(tx.engagementRate)}（原始 ${pct(t.engagementRate)}）。定義：${def}`;
+  } else if (automationEl) {
+    automationEl.remove();
+  }
+
   // Multi-source summary
   if (insightsEl) {
     const brandShare =

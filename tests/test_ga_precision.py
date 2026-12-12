@@ -5,13 +5,17 @@ test_ga_precision.py — GA 量測精確化（2026-12-13）
 （Layout.astro gaTitleQueryKeys）。這裡驗證儀表板那一側跟得上：
   - fetch-ga4.py 排行用 pagePath，標題另查，查詢後綴拿掉再挑（不讓 /embed/ 碎掉）
   - client_signals 走 gtag('config') 的 cfg，instrumentation-audit 看得到它、SSOT 有宣告
+  - 疑似自動化：定義只有一份；儀表板原始數字不動，旁邊多「扣掉後」與占比；舊快取照常產出
 
 全部用假資料，不連線、不碰 ~/.config/taiwan-md/cache。
 """
 import importlib.util
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts" / "tools" / "lib"))
+import suspected_automation as SA  # noqa: E402
 
 
 def _load(name, rel):
@@ -24,6 +28,8 @@ def _load(name, rel):
 
 GA = _load("fetch_ga4_precision", "scripts/tools/fetch-ga4.py")
 AUDIT = _load("instrumentation_audit_precision", "scripts/tools/instrumentation-audit.py")
+GEN = _load("generate_dashboard_analytics_precision", "scripts/tools/generate-dashboard-analytics.py")
+HIST = _load("fetch_analytics_history_precision", "scripts/tools/fetch-analytics-history.py")
 
 
 # ── 標題後綴：Layout.astro 的格式「<標題> · key=value | Taiwan.md」 ──────────
@@ -95,3 +101,82 @@ def test_repo_client_signals_is_fired_declared_and_audit_clean():
     assert "client_signals" in declared
     fired = set().union(*events.values())
     assert fired - declared - set(AUDIT.IGNORE_PARAMS) - deprecated == set()
+
+
+# ── 疑似自動化：定義與儀表板欄位 ───────────────────────────────────────────
+def test_definition_is_the_ga4_fingerprint_until_client_signals_switched_on():
+    d = SA.definition()
+    assert d["id"] == "ga4-fingerprint-v1" and d["clientSignals"] is None
+    assert d["ga4Fingerprint"] == {
+        "country": "China",
+        "deviceCategory": "desktop",
+        "operatingSystem": "Windows",
+        "browser": "Chrome",
+        "screenResolution": "1280x1200",
+        "sessionSource": "(direct)",
+    }
+    on = SA.definition(use_client_signals=True)
+    assert on["id"] != d["id"] and on["clientSignals"] == list(SA.CLIENT_SIGNALS_FLAGS)
+    # 旗標名要跟 Layout.astro 送的一致
+    layout = (ROOT / "src" / "layouts" / "Layout.astro").read_text(encoding="utf-8")
+    for flag in SA.CLIENT_SIGNALS_FLAGS:
+        assert f"sig.push('{flag}')" in layout
+
+
+def test_share_handles_zero_and_missing():
+    assert SA.share(77307, 253915) == 0.3045
+    assert SA.share(5, 0) is None and SA.share(5, None) is None
+
+
+def _overall(views, users, events, eng):
+    return {"screenPageViews": views, "activeUsers": users, "eventCount": events,
+            "newUsers": users, "averageSessionDuration": 10.0, "engagementRate": eng,
+            "bounceRate": 1 - eng}
+
+
+def _page(path, title, views):
+    return {"dim_0": path, "dim_1": title, "metrics": [
+        {"name": "screenPageViews", "value": str(views)},
+        {"name": "activeUsers", "value": str(views)},
+        {"name": "eventCount", "value": str(views)}]}
+
+
+def test_generator_keeps_raw_totals_and_adds_excluding_and_share():
+    ga_raw = {
+        "period": {"start": "2026-11-15", "end": "2026-12-13", "days": 28},
+        "overall": _overall(1000, 800, 5000, 0.4),
+        "top_pages": [_page("/embed/", "嵌入中心 | Taiwan.md", 600), _page("/", "首頁 | Taiwan.md", 400)],
+        "overall_suspected_automation": _overall(300, 320, 2000, 0.04),
+        "overall_excluding_suspected_automation": _overall(700, 480, 3000, 0.59),
+        "top_pages_excluding_suspected_automation": [_page("/", "首頁 | Taiwan.md", 390)],
+        "suspected_automation_definition": SA.definition(),
+    }
+    ga = GEN.build_ga_section(ga_raw)
+    assert ga["totals"]["screenPageViews"] == 1000  # 原始數字不動
+    assert ga["topPages"][0]["path"] == "/embed/"
+    assert ga["totalsExcludingSuspectedAutomation"]["screenPageViews"] == 700
+    assert ga["totalsExcludingSuspectedAutomation"]["engagementRate"] == 0.59  # 率另查，不是相減
+    assert [p["path"] for p in ga["topPagesExcludingSuspectedAutomation"]] == ["/"]
+    sa = ga["suspectedAutomation"]
+    assert sa["shareOfPageViews"] == 0.3 and sa["shareOfActiveUsers"] == 0.4
+    assert sa["shareOfEvents"] == 0.4 and sa["definition"]["id"] == "ga4-fingerprint-v1"
+
+
+def test_generator_reads_old_cache_without_the_split():
+    ga = GEN.build_ga_section({"period": {}, "overall": _overall(10, 8, 50, 0.5), "top_pages": []})
+    assert ga["totals"]["screenPageViews"] == 10
+    for key in ("totalsExcludingSuspectedAutomation", "topPagesExcludingSuspectedAutomation",
+                "suspectedAutomation"):
+        assert key not in ga
+
+
+def test_history_adds_excluding_fields_next_to_raw():
+    section = {"totals": {"activeUsers": 9, "screenPageViews": 12},
+               "daily": [{"date": "2026-12-11", "activeUsers": 5, "screenPageViews": 7},
+                         {"date": "2026-12-12", "activeUsers": 4, "screenPageViews": 5}]}
+    HIST.add_excluding_suspected_automation(section, {"2026-12-11": (3, 4)}, (3, 4))
+    d11, d12 = section["daily"]
+    assert d11["screenPageViews"] == 7 and d11["screenPageViewsExcludingSuspectedAutomation"] == 4
+    assert d12["activeUsersExcludingSuspectedAutomation"] == 0  # 扣完沒有列 = 0，不是缺
+    assert section["totals"]["screenPageViewsExcludingSuspectedAutomation"] == 4
+    assert section["suspectedAutomationDefinition"]["id"] == "ga4-fingerprint-v1"
