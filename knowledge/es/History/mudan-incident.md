@@ -21,9 +21,9 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:91f467d8cc029b74'
-sourceBodyHash: 'sha256:1f92c860af97938e'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:e3a69cb47c1a8036'
+sourceBodyHash: 'sha256:9bc4997f79b02b1f'
 translatedAt: '2026-11-05T13:12:18+08:00'
 ---
 
@@ -37,7 +37,7 @@ La contradicción central del incidente de Mudan radica en la brecha cognitiva e
 
 📝 Nota del curador: La argumentación Qing de «fuera de la civilización» nació como excusa diplomática, pero fue vuelta en su contra por Japón como fundamento jurídico para la agresión. Esta disputa forzó a la corte Qing a asimilar la noción moderna de soberanía, poniendo fin a la ambigua administración fronteriza.
 
-```
+```tw-versus
 Postura Qing                          | Postura japonesa
 Toda la isla de Taiwán pertenece al mapa, pero no se ejerce jurisdicción en las tierras aborígenes | Las tierras aborígenes son «terra nullius»; no gobernar equivale a no tener dueño
 Ryūkyū es Estado tributario de Qing; Japón no tiene derecho a inmiscuirse | Los ryūkyuanos son «súbditos japoneses»; la expedición es para proteger a los nacionales
@@ -50,7 +50,7 @@ El 22 de mayo de 1874, la guerra estalló en el desfiladero de Shimen (macacukes
 
 Aunque el ejército japonés venció militarmente, se topó en el sur de Taiwán con un enemigo más letal: la malaria. Los datos muestran que las muertes por enfermedad superaron con creces a las bajas en combate.
 
-```
+```tw-stat
 12 personas  | Muertos en combate (ejército japonés) | Proporción ínfima
 561 personas | Muertos por enfermedad (ejército japonés) | La fiebre, mayor amenaza
 ≈ 20 000 episodios | Total de episodios de enfermedad | Promedio 2-3 por soldado
@@ -62,7 +62,7 @@ Fuente: Archivos del Ministerio del Ejército japonés, Biblioteca de la Univers
 
 Al estancarse la contienda, la corte Qing envió al comisionado imperial Shen Baozhen (沈葆楨) a Taiwán para organizar la defensa. Shen subrayó en sus memoriales: «Taiwán es la puerta de toda la provincia; debe ser gobernado activamente»[^11]. Mientras reforzaba la defensa costera, entabló un tira y afloja diplomático con la parte japonesa. Finalmente, bajo la mediación del ministro británico Thomas Wade (威妥瑪), ambas partes firmaron el «Convenio de Pekín» (《北京專約》). La corte Qing aceptó pagar 500 000 taels de plata, de los cuales 100 000 eran para indemnizaciones y 400 000 para la compra de las instalaciones construidas por el ejército japonés en Taiwán[^9].
 
-```
+```tw-figure
 500 000 taels de plata
 Indemnización total pagada por la corte Qing a Japón; el convenio la denomina «indemnización» y «compra de instalaciones»
 Convenio de Pekín, 1874
@@ -84,7 +84,7 @@ El incidente de Mudan sacudió por completo a la corte Qing. Shen Baozhen perman
 
 Además, Shen creó el condado de Hengchun (恆春縣) y elevó la prefectura de Taiwán (台灣府), añadiendo la prefectura de Taipéi (台北府), incorporando formalmente el sur y el este de Taiwán a la estructura administrativa. Taiwán pasó de ser una isla marginada a convertirse en la puerta estratégica de primera línea de la defensa marítima del imperio Qing[^11].
 
-```
+```tw-timeline
 1871 | Incidente de la bahía de Bayao | 54 náufragos de Miyako asesinados
 1874.05 | Desembarco japonés | Saigō Tsugumichi desembarca en Langqiao
 1874.10 | Convenio de Pekín | La corte Qing indemniza; Japón retira sus tropas

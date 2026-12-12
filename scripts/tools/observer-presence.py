@@ -64,7 +64,9 @@ DEFAULT_SINCE_DAYS = 60
 # 心跳），不在 ROUTINE.md 的 twmd- 排程表裡，也沒有 twmd- 前綴。2026-09-17 三輪
 # 心跳各留一個 memory 檔，本工具把它讀成「哲宇在場（0 天前）」——一條排程器起的
 # session 被當成真人，缺席協議的七天時鐘就永遠歸零（REFLEXES #82 proxy signal）。
-EXPLICIT_ALIASES = {"twmd-maintainer-am", "semiont-heartbeat"}
+# heartbeat：同一條排程在 2026-12-12 的兩班把代號簽成 `heartbeat`（排程 prompt
+# 沒指定代號），又被讀成哲宇在場。兩個拼法都算排程。
+EXPLICIT_ALIASES = {"twmd-maintainer-am", "semiont-heartbeat", "heartbeat"}
 
 FILE_HANDLE_RE = re.compile(r"^(20\d\d-\d\d-\d\d)-\d{6}-(.+)\.md$")
 TABLE_TASKID_RE = re.compile(r"^\|\s*`(twmd-[A-Za-z0-9-]+)`")

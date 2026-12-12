@@ -21,9 +21,9 @@ readingTime: 10
 relatedDiary: ['2026-07-05-175844-pr-sweep']
 curation: 'incubating'
 translatedFrom: 'Technology/蕃薯藤.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:a165c276f6d4407a'
-sourceBodyHash: 'sha256:8a57bfe7379ce603'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:bf0733f8a9b9e04f'
+sourceBodyHash: 'sha256:61a7ee5afe99cbe0'
 translatedAt: '2026-08-10T01:58:13+08:00'
 ---
 
@@ -39,7 +39,7 @@ En 1993, lorsque son ami Xiao Jing-deng lui a montré des pages web et lui a exp
 
 À la fin de l'année 1994, « Yam » (Fanchuteng) est officiellement lancé. Son nom est chargé de significations locales taïwanaises : la patate douce symbolise la terre de Taïwan, tandis que la vigne (teng) implique l'expansion et la croissance, faisant écho à l'esprit de « La patate douce n'a pas peur de pourrir dans la terre, elle ne cherche qu'à transmettre ses branches et ses feuilles de génération en génération »[^3]. Au départ, Yam avait une forte vocation « missionnaire » et publique, visant à promouvoir la connaissance d'Internet et à aider activement les organisations de mouvements sociaux à diffuser des informations, par exemple en lançant des dossiers spéciaux sur « le 28 février » ou sur « la Fête du Travail », tentant de présenter aux internautes taïwanais les mouvements de réforme sociale nationaux et internationaux[^1][^3].
 
-```
+```tw-timeline
 1991 | Affaire « Taïwan indépendant » : Chen Cheng-jen arrêté après avoir rencontré Shi Ming, disque dur des matériaux historiques endommagé
 1993 | Éveil numérique : Xiao Jing-deng présente des pages web, Chen Cheng-jen voit le potentiel d'Internet
 1994 | Lancement de Yam : Création du Réseau d'information socioculturelle de Taïwan, Yam est officiellement en ligne
@@ -74,7 +74,7 @@ Sous l'impact de la bulle internet, Yam a fait face à des défis sévères. En 
 
 Cette transaction a stupéfié l'industrie Internet de l'époque. Yam, dont la capitalisation boursière avait atteint 812 millions de dollars neufs taïwanais, a vu sa valeur s'évaporer de près de 780 millions de dollars neufs taïwanais en seulement six ans[^1].
 
-```
+```tw-stat
 Évolution de la capitalisation boursière de Yam : L'écart immense entre idéal et réalité
 812 millions | Capitalisation boursière maximale de Yam (2000)
 29 millions | Prix de vente de Yam (2006)

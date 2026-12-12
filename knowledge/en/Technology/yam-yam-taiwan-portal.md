@@ -20,9 +20,9 @@ readingTime: 10
 relatedDiary: ['2026-07-05-175844-pr-sweep']
 curation: 'incubating'
 translatedFrom: 'Technology/蕃薯藤.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:a165c276f6d4407a'
-sourceBodyHash: 'sha256:8a57bfe7379ce603'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:bf0733f8a9b9e04f'
+sourceBodyHash: 'sha256:61a7ee5afe99cbe0'
 translatedAt: '2026-08-04T12:03:20+08:00'
 ---
 
@@ -38,7 +38,7 @@ In 1993, when his friend Hsiao Ching-teng showed him a webpage and explained the
 
 In late 1994, "Yam" (蕃薯藤) officially went online. Its name was rich with local Taiwanese meaning: _fan-shu_ (sweet potato) symbolized the land of Taiwan, while "vine" (藤) implied spreading and thriving, echoing the spirit that "the sweet potato does not fear rotting in the earth; it only seeks to pass its vines and leaves through generations"[^3]. In its early stages, Yam had a strong "missionary" and public welfare character, aiming to promote internet knowledge and actively assisting social movement organizations in disseminating information—for example, by launching "228 Special Features" and "Labor Day Special Features"—attempting to introduce domestic and international social reform movements to Taiwanese netizens[^1][^3].
 
-```tw-bars
+```tw-timeline
 1991 | Dutaihui Case: Chen Cheng-ran arrested for visiting Shi Ming; historical archives destroyed.
 1993 | Internet Enlightenment: Hsiao Ching-teng demonstrates webpages; Chen sees internet potential.
 1994 | Yam goes online: Taiwan Social and Cultural Information Network established; Yam officially launches.
@@ -73,7 +73,7 @@ Under the impact of the dot-on bubble, Yam faced severe challenges. In 2001, Yam
 
 This transaction shocked the internet industry at the time. Yam, which once had a market capitalization as high as 8.12 billion TWD, saw nearly 7.8 billion TWD of its value evaporate in just six years[^1].
 
-```tw-bars
+```tw-stat
 Yam Market Value Change: The Huge Gap Between Idealism and Reality
 8.12 billion | Yam's peak market value (2000)
 290 million | Yam's sale price (2006)

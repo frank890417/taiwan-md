@@ -20,9 +20,9 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/陳思宏.md'
-sourceCommitSha: 'eaf22e5cf8'
-sourceContentHash: 'sha256:614611394f0bdd05'
-sourceBodyHash: 'sha256:aa5e5b4b6a3ee873'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:2489cd86a39224ac'
+sourceBodyHash: 'sha256:d3988a6aba796c8a'
 translatedAt: '2026-11-25T03:51:53.562750+00:00'
 ---
 
@@ -44,7 +44,7 @@ Chen Si-hong se graduó en el Departamento de Inglés de la Universidad Fu Jen y
 
 Esta trayectoria vital parece una huida exitosa: del campo en Changhua a Taipéi, y de Taipéi a Europa. Sin embargo, las novelas y ensayos de Chen Si-hong demuestran constantemente que alejarse de la tierra natal no equivale a librarse de ella. Por un lado, intenta huir y escribe Yongjing como "Ghost Town" (鬼地方); por otro, obtiene distancia en Berlín y, a través de esa distancia, vuelve a ver a su familia, al patriarcado y a su propio cuerpo.
 
-```
+```tw-stat
 1976 | Año de nacimiento | Callejón Bade, Yongjing, Changhua
 9 | Orden en la familia | Siete hermanas mayores, un hermano mayor
 2004 | Mudanza a Berlín | Comenzó con el trabajo de corresponsal
@@ -134,7 +134,7 @@ Esta controversia merece ser preservada, no simplificada a "las personas conserv
 
 Más importante aún, "Los Bañadores" continúa la dirección de escritura consistente de Chen Si-hong: poner el cuerpo frente a los lectores primero, y luego preguntar por qué solo vemos esa palabra, pero no vemos qué teme el personaje. Esto no significa que todos deban gustar este artículo, ni que la selección de libros de texto no deba ser criticada; solo nos recuerda que, antes de criticar una obra, al menos hagamos que su contexto completo aparezca.
 
-```
+```tw-timeline
 1976 | Nacimiento en Yongjing | Noveno hijo de una familia agrícola, la familia se convierte en la primera fuente de historias
 1994 aprox. | Ir al norte para la universidad | De hijo cuidado, comienza a aprender vida independiente
 2004 | Mudanza a Berlín | La distancia se convierte en un método para volver a observar Taiwán y a sí mismo

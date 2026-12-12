@@ -269,13 +269,16 @@ def load_health_sweep(path: str) -> dict | None:
 
 
 def run_article_health_sweep() -> dict | None:
-    """Run article-health.py --all and capture per-file results.
+    """Run article-health.py --all --profile=dashboard and capture per-file results.
 
     Returns the parsed JSON dict, or None on error.
     """
     try:
+        # 跟 prebuild:dashboard 同一個 profile（2026-12-12）：原本不帶 profile 走 release-pr，
+        # 全跑；law-citation 這種需要本機快取的檢查在沒快取的機器上會多出「沒量到」的 warn，
+        # refresh-data 這條路與 CI prebuild 那條路就會對同一篇算出不同的免疫分數。
         result = subprocess.run(
-            ["python3", str(ARTICLE_HEALTH), "--all", "--output=json"],
+            ["python3", str(ARTICLE_HEALTH), "--all", "--profile=dashboard", "--output=json"],
             capture_output=True, text=True, cwd=REPO_ROOT,
             timeout=300,
         )

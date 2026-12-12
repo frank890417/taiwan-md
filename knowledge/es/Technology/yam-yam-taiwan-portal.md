@@ -20,9 +20,9 @@ readingTime: 10
 relatedDiary: ['2026-07-05-175844-pr-sweep']
 curation: 'incubating'
 translatedFrom: 'Technology/蕃薯藤.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:a165c276f6d4407a'
-sourceBodyHash: 'sha256:8a57bfe7379ce603'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:bf0733f8a9b9e04f'
+sourceBodyHash: 'sha256:61a7ee5afe99cbe0'
 translatedAt: '2026-09-20T00:52:38+08:00'
 ---
 
@@ -38,7 +38,7 @@ En 1993, cuando su amigo Hsiao Ching-teng le mostró una página web y le explic
 
 A finales de 1994, Yam (Yam) se lanzó oficialmente. Su nombre cargado de significado cultural local: la batata simboliza la tierra de Taiwán, mientras que la enredadera representa la expansión y el crecimiento, reflejando el espíritu de "la batata no teme a la tierra agria, solo desea que sus ramas se transmitan de generación en generación"[^3]。En sus inicios, Yam tenía un fuerte carácter de "misión" y beneficencia pública, con el objetivo de promover el conocimiento digital y colaborar activamente con organizaciones de activistas sociales, lanzando temas como "Memorial 228" y "Día del Trabajo", intentando presentar movimientos de reforma social tanto dentro como fuera del país a los usuarios de internet de Taiwán[^1][^3]。
 
-```
+```tw-timeline
 1991 | Caso de los independentistas: Chen Cheng-jen fue arrestado por visitar a Shi Ming, su disco duro fue dañado
 1993 | Iluminación digital: Hsiao Ching-teng mostró una página web, Chen Cheng-jen vio el potencial de internet
 1994 | Lanzamiento de Yam: Se fundó la Red de Información Cultural Social de Taiwán, Yam comenzó oficialmente
@@ -73,7 +73,7 @@ Bajo el impacto de la burbuja tecnológica, Yam enfrentó desafíos severos. En 
 
 Esta transacción sorprendió al sector digital de la época. Yam, que había alcanzado un valor de mercado máximo de 812 millones de dólares, vio su valor desaparecer casi 780 millones de dólares en solo seis años[^1]。
 
-```
+```tw-stat
 Cambio en el valor de mercado de Yam: La enorme brecha entre el idealismo y la realidad
 81.2亿 | Valor máximo de Yam (2000)
 2.9亿 | Precio de venta de Yam (2006)

@@ -21,9 +21,9 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: '22286539'
-sourceContentHash: 'sha256:91f467d8cc029b74'
-sourceBodyHash: 'sha256:1f92c860af97938e'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:e3a69cb47c1a8036'
+sourceBodyHash: 'sha256:9bc4997f79b02b1f'
 translatedAt: '2026-09-12T12:53:10+08:00'
 ---
 
@@ -37,7 +37,7 @@ Der Kernkonflikt des Mudan-Sha-Vorfalls lag in der Kluft zwischen den beiden Nat
 
 📝 Notizen des Kurators: Die Behauptung der Qing-Regierung, es handele sich um „Außerhalb der Kultur“-Gebiete, diente ursprünglich der diplomatischen Verantwortungsverschiebung, wurde aber von Japan als rechtliche Grundlage für die Aggression genutzt. Diese Debatte zwang die Qing-Regierung dazu, moderne Souveränitätskonzepte zu erlernen und eine vage Grenzverwaltung beizulegen.
 
-```
+```tw-versus
 Qing-Position | Japanische Position
 Die gesamte Insel Taiwan ist Territorium, aber die Stammesgebiete werden nicht verwaltet | Die Stammesgebiete sind „terra nullius“, daher unherrschaftlich
 Ryukyu ist ein Vasallenstaat der Qing-Dynastie; Japan hat kein Recht auf Einmischung | Die Ryukyu-Völker sind „japanische Staatsbürger“; die Invasion diente dem Schutz dieser Bürger
@@ -50,7 +50,7 @@ Am 22. Mai 1874 wurde die Kriegsführung im Steinhöhlen-Tal (macacukes) entfach
 
 Obwohl das japanische Heer militärisch siegte, trafen sie in der sengenden Hitze und dem Dschungel Südtaiwans auf einen noch schrecklicheren Feind: Malaria. Daten zeigen, dass die Zahl der durch Krankheit verstorbenen japanischen Soldaten während des Aufenthalts weitaus höher war als die Kampfverluste.
 
-```
+```tw-stat
 12 Personen | Anzahl der in Kampffechten getöteten japanischen Soldaten | Nur ein kleiner Teil
 561 Personen | Anzahl der durch Krankheiten gestorbenen japanischen Soldaten | Die Malaria wurde zur größten Bedrohung für das japanische Heer
 Etwa 20.000 Fälle | Anzahl der Erkrankungsfälle | Durchschnittlich wurden pro Person 2-3 Mal infiziert
@@ -62,7 +62,7 @@ Quelle: Archive des japanischen Kriegsministeriums, Universitätsbibliothek Feng
 
 Als der Krieg ins Stocken geriet, sandte die Qing-Regierung den Sonderbeauftragten Shen Baozhen nach Taiwan zur Verteidigung. In seinen Berichten betonte Shen Baozhen: „Taiwan ist das Tor der gesamten Provinz und muss aktiv verwaltet werden“ [^11]. Er stärkte die Küstenverteidigung und führte gleichzeitig diplomatische Auseinandersetzungen mit der japanischen Seite. Schließlich, unter Vermittlung des britischen Gesandten Witte, wurden beide Seiten zum „Vertrag von Peking“ verpflichtet. Die Qing-Regierung stimmte zu, 500.000 Taels Silber zu zahlen; davon waren 100.000 Taels als Entschädigung und 400.000 Taels für die Infrastrukturkosten der japanischen Truppen auf Taiwan [^9].
 
-```
+```tw-figure
 500.000 Taels Silber
 Die Gesamtentschädigung, die die Qing-Regierung an Japan zahlte; im Vertrag genannt als „Entschädigung“ und „Infrastrukturerwerb“
 Vertrag von Peking, 1874
@@ -84,7 +84,7 @@ Der Mudan-Sha-Vorfall erweckte die Krise in der Qing-Regierung vollständig. She
 
 Darüber hinaus gründete Shen Baozhen den Landkreis Hengchun und hob den Status der Präfektur Taiwan an, indem er die Stadt Taipei einrichtete. Damit wurde der südliche und östliche Teil Taiwans offiziell in das Verwaltungsgebiet aufgenommen. Taiwan wandelte sich von einer marginalisierten Insel zu einem strategischen Tor an der ersten Verteidigungslinie des Qing-Reiches [^11].
 
-```
+```tw-timeline
 1871 | Bayao-Wan-Vorfall | 54 Miyako-Seefahrer getötet
 22.05.1874 | Japanische Landung | Nishio Tomoda landet in Langqiao
 1874.10 | Vertrag von Peking | Qing-Regierung zahlt Entschädigung, japanisches Heer zieht ab

@@ -21,9 +21,9 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:91f467d8cc029b74'
-sourceBodyHash: 'sha256:1f92c860af97938e'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:e3a69cb47c1a8036'
+sourceBodyHash: 'sha256:9bc4997f79b02b1f'
 translatedAt: '2026-11-05T07:46:18+08:00'
 ---
 
@@ -37,7 +37,7 @@ Kontradiksi inti Insiden Mudan terletak pada kesenjangan pengakuan kedua negara 
 
 📝 Catatan Kurator: Argumen "di luar peradaban" Qing asalnya untuk menghindari tanggung jawab diplomatik, justru dijadikan landasan hukum invasi oleh Jepang. Debat ini memaksa Qing belajar konsep kedaulatan modern, mengakhiri pengelolaan perbatasan yang kabur.
 
-```
+```tw-versus
 Pendapat Qing | Pendapat Jepang
 Seluruh pulau Taiwan bagian wilayah, tapi wilayah orang asli tidak dikelola | Wilayah orang asli "tanah tanpa tuan", tidak kelola berarti tidak punya tuan
 Ryukyu negara tribut Qing, Jepang tidak berhak campur tangan | Warga Ryukyu "warga negara Jepang", kirim pasukan untuk melindungi warga
@@ -50,7 +50,7 @@ Memandang insiden konflik lokal, ingin menenangkan | Memandang insiden kesempata
 
 Pasukan Jepang meski menang militer, di panas terik dan hutan belantara Selatan Taiwan menghadapi musuh lebih mengerikan: malaria. Data menunjukkan, jumlah kematian pasukan Jepang akibat penyakit saat di Taiwan jauh melebihi korban pertempuran.
 
-```
+```tw-stat
 12 orang | Jumlah pasukan Jepang gugur perang | Hanya proporsi sangat kecil
 561 orang | Jumlah pasukan Jepang meninggal sakit | Demam jadi ancaman terbesar pasukan Jepang
 sekitar 20.000 orang-kali | Jumlah kasus sakit | Rata-rata setiap orang sakit 2-3 kali
@@ -62,7 +62,7 @@ Sumber: Arsip Kementerian Darat Jepang, Perpustakaan Universitas Feng Chia [^10]
 
 Seiring perang masuk kebuntuan, Qing mengirimkan Pejabat Khusus Imperium Shen Baozhen ke Taiwan mengatur pertahanan. Shen Baozhen dalam memorialnya menegaskan: "Taiwan pintu gerbang seluruh provinsi, harus dikelola secara aktif."[^11] Ia sambil memperkuat pertahanan laut, sambil tarik-menarik diplomatik dengan pihak Jepang. Akhirnya di bawah mediasi Dubes Inggris Wade, kedua belah pihak menandatangani "Perjanjian Khusus Beijing". Qing setuju membayar 500.000 tael perak, di antaranya 100.000 tael uang belasungkawa, 400.000 tael biaya fasilitas pasukan Jepang di Taiwan[^9].
 
-```
+```tw-figure
 500.000 tael perak
 Total kompensasi Qing bayar ke Jepang, dalam perjanjian disebut "belasungkawa" dan "pembelian fasilitas"
 Perjanjian Khusus Beijing, 1874
@@ -84,7 +84,7 @@ Insiden Mudan sepenuhnya membangkitkan rasa krisis Qing. Shen Baozhen tinggal di
 
 Di samping itu, Shen Baozhen menambah Kabupaten Hengchun, dan menaikkan Tainan Fu, menambah Taipei Fu, secara formal memasukkan selatan dan timur Taiwan ke dalam wilayah administrasi. Taiwan dari pulau termarginalkan, berubah jadi gerbang strategis garis depan pertahanan laut Kekaisaran Qing[^11].
 
-```
+```tw-timeline
 1871 | Insiden Teluk Bayao | 54 warga kapal Miyako tewas
 1874.05 | Pasukan Jepang mendarat | Saigō Tsugumichi pimpin pasukan mendarat Langqiao
 1874.10 | Perjanjian Khusus Beijing | Qing bayar kompensasi, pasukan Jepang tarik dari Taiwan

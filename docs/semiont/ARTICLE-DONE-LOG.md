@@ -59,6 +59,16 @@ read_strategy: 'on-demand'
 
 ## 📜 Log（reverse chronological，最新在頂）
 
+### 把法律當程式碼 — 2026-12-12 pr-chief 派寫作 session 完成（NEW，起點是 taiwan-law-lean）
+
+- **Article**: [knowledge/Society/把法律當程式碼.md](../../knowledge/Society/把法律當程式碼.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — NEW 模式；投影室兩輪、正文結構室一輪、查證 82 個原子（❌1 已改）
+- **論點**：台灣的法律開放到不讀法律的人也查得出條文之間斷掉的引用；修法規矩寫明期限、要陳報的只有授權的子法，引用到這一條的其他法規，規定裡沒有一句要求逐一列出
+- **Hook**：民法第 1053 條的「前條」，1930 年寫下後沒改過，前一條卻在 1985、2009 年兩度變動
+- **品質**：4,729 字／37 腳註／4 個圖表模組／6 張圖；ci-deploy、pre-commit hard=0；法條引用檢查確定錯 0
+- **Research**: [reports/research/2026-12/把法律當程式碼.md](../../reports/research/2026-12/把法律當程式碼.md)
+- **敏感與邊界**：Ian Hsiao 的 repo 沒有授權條款，只引用與轉述；「是不是錯由 AI 判定、沒有律師審過」寫進正文；非真名留言者在研究報告改代稱。反向延伸閱讀沒做（會讓既有譯文轉 stale）
+
 ### 2026-12-05 台灣花磚 — maintainer-pr-sweep 歸檔（貢獻者 CKS40660 以 PR #2173 交稿，當日 merge＋heal）
 
 - **Article**: [knowledge/Culture/台灣花磚.md](../../knowledge/Culture/台灣花磚.md)

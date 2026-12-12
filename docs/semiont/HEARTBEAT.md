@@ -91,6 +91,8 @@ Beat 5: 反芻（半拍）— 超越行動的 diary 思考層（不一定每次�
 
 兩台機器共用一個帳號的週額度（每週三 20:00 重置）。2026-10-04 凌晨額度在重置後第 3.2 天用完，十四條 routine、本機心跳、週末反思鏈六條一起停了 87 小時。心跳每 6 小時一拍，每拍帶三個子代扇出巡邏，是可選的重活裡最大宗的一項，而它跟讀者回報、孢子 D+0、PR 這些必要的入口班吃同一個池。
 
+**代號**：排程心跳一律 `bash scripts/tools/session-id.sh semiont-heartbeat`。寫成別的代號，`observer-presence.py` 會把這一班算成哲宇在場。
+
 **Beat 1 開頭**：用 `mcp__ccd_session_mgmt__get_usage` 讀「Weekly · all models」的 percentUsed 與 resetsAt，交給儀器判讀並記帳：
 
 ```bash

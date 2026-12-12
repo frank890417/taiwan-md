@@ -20,9 +20,9 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/陳思宏.md'
-sourceCommitSha: 'eaf22e5cf8'
-sourceContentHash: 'sha256:614611394f0bdd05'
-sourceBodyHash: 'sha256:aa5e5b4b6a3ee873'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:2489cd86a39224ac'
+sourceBodyHash: 'sha256:d3988a6aba796c8a'
 translatedAt: '2026-11-25T09:15:51.586005+00:00'
 ---
 
@@ -44,7 +44,7 @@ Diplômé du département d'anglais de l'Université Fu Jen et de l'Institut de 
 
 Cette trajectoire ressemble à une fuite réussie : des campagnes de Changhua à Taipei, puis de Taipei vers l'Europe. Pourtant, les romans et essais de Chen Sî-hông démontrent constamment que quitter son pays natal ne signifie pas s'en affranchir. S'il cherche à s'échapper, il écrit Yongjing dans _Ville fantôme_ ; tout en acquérant une distance à Berlin, il redécouvre sa famille, le patriarcat et son propre corps à travers cette distance.
 
-```
+```tw-stat
 1976 | Année de naissance | Ruelle Bade, Yongjing, Changhua
 9 | Rang dans la fratrie | Sept sœurs aînées, un frère aîné
 2004 | Installation à Berlin | Début de la mission de correspondant
@@ -134,7 +134,7 @@ Cette controverse mérite d'être préservée plutôt que simplifiée en « les 
 
 Plus important encore, _Le Maillot de bain_ poursuit la direction d'écriture constante de Chen Sî-hông : placer d'abord le corps devant les yeux du lecteur, puis demander pourquoi nous ne voyons que ce mot, mais pas ce que le personnage a peur. Cela ne signifie pas que tout le monde doit aimer cet article, ni que la sélection des manuels ne devrait pas être critiquée ; cela nous rappelle simplement que, avant de critiquer une œuvre, il faut au moins laisser son contexte complet prendre la parole.
 
-```
+```tw-timeline
 1976 | Naissance à Yongjing | Neuvième enfant d'une famille agricole, la famille devient la première source d'histoire
 1994 environ | Études supérieures à Taipei | Du fils pris en charge, il commence à apprendre la vie indépendante
 2004 | Installation à Berlin | La distance devient une méthode pour revoir Taïwan et soi-même

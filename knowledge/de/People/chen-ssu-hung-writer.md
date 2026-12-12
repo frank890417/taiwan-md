@@ -20,9 +20,9 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/陳思宏.md'
-sourceCommitSha: 'eaf22e5cf8'
-sourceContentHash: 'sha256:614611394f0bdd05'
-sourceBodyHash: 'sha256:aa5e5b4b6a3ee873'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:2489cd86a39224ac'
+sourceBodyHash: 'sha256:d3988a6aba796c8a'
 translatedAt: '2026-11-25T09:14:51.595217+00:00'
 ---
 
@@ -44,7 +44,7 @@ Chen Si-hong absolvierte das Englischstudium an der Fu-Jen-Katholischen-Universi
 
 Dieser Lebenslauf sieht aus wie eine gelungene Flucht: vom changhuaer Land nach Taipeh, von Taipeh nach Europa. Doch Chen Si-hongs Romane und Essays beweisen unaufhörlich, dass Verlassen der Heimat nicht gleich Loslösung von der Heimat bedeutet. Einerseits will er fliehen, andererseits schreibt er Yongjing als „Geisterort“ (鬼地方); einerseits gewinnt er in Berlin Distanz, andererseits nutzt er diese Distanz, um Familie, Patriarchat und den eigenen Körper neu zu sehen.
 
-```
+```tw-stat
 1976 | Geburtsjahr | Yongjing, Changhua, Bade-Gasse
 9 | Familienrang | Oben sieben Schwestern, ein Bruder
 2004 | Umzug nach Berlin | Beginn als Sonderkorrespondent
@@ -134,7 +134,7 @@ Diese Kontroverse verdient Bewahrung, statt auf „Konservative verstehen Litera
 
 Wichtiger noch: „Badehose“ setzt Chen Si-hongs konsequente Schreibrichtung fort: Zuerst den Körper dem Leser vor die Nase setzen, dann fragen, warum wir nur jenes Wort sehen, nicht aber die Angst der Figur. Das heißt nicht, dass alle den Essay mögen müssen, noch dass Lehrbuchauswahl kritikfrei wäre; es mahnt nur, ein Werk zu kritisieren, nachdem sein vollständiger Kontext aufgetreten ist.
 
-```
+```tw-timeline
 1976 | Geburt in Yongjing | Bauernfamilie, neuntes Kind, Familie als erste Geschichtenquelle
 ca. 1994 | Nordwärts zum Studium | Vom versorgten Sohn zum selbstständigen Leben
 2004 | Übersiedlung nach Berlin | Distanz als Methode, Taiwan und sich neu zu sehen

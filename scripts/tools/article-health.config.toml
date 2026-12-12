@@ -268,6 +268,18 @@ enabled = false
 [profiles.dashboard.options_overrides.prettier-url-stability]
 enabled = false
 
+# ── law-citation（2026-12-12，法條引用對全國法規資料庫，只報告）──
+# 判準 scripts/tools/lib/law_citation.py；CLI scripts/tools/law-citation-check.py。
+# 需要本機法規快取（law-citation-check.py --fetch，放主工作樹 .cache/law-db/，不進 git）。
+# CI 沒有快取：全站掃的 ci-deploy／dashboard 顯性關掉，否則每篇有法條的文章多一條「沒量到」。
+# pre-commit（觸檔）與 release-pr（單檔不帶 profile）照跑；確定錯是 WARN，不擋 commit。
+# 要不要升閘門是待決題，見 reports/law-citation-check-2026-12-12.md。
+[profiles.ci-deploy.options_overrides.law-citation]
+enabled = false
+
+[profiles.dashboard.options_overrides.law-citation]
+enabled = false
+
 [profiles."memory-diary"]
 # memory/diary 專用 profile — 2026-07-16 新增，2026-09-05 哲宇拍板
 # OBSERVER-QUEUE #24 選 B 改版。

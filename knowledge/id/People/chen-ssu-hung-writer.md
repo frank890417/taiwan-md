@@ -20,9 +20,9 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/陳思宏.md'
-sourceCommitSha: 'eaf22e5cf8'
-sourceContentHash: 'sha256:614611394f0bdd05'
-sourceBodyHash: 'sha256:aa5e5b4b6a3ee873'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:2489cd86a39224ac'
+sourceBodyHash: 'sha256:d3988a6aba796c8a'
 translatedAt: '2026-11-25T05:44:43.631476+00:00'
 ---
 
@@ -44,7 +44,7 @@ Chen Sihong lulus dari Jurusan Bahasa Inggris Universitas Fu Jen dan Institut Se
 
 Jalani hidup ini kelihatannya seperti sekali pelarian sukses: dari pedalaman Changhua ke Taipei, lalu dari Taipei ke Eropa. Tapi novel dan esai Chen Sihong terus membuktikan, meninggalkan kampung halaman tidak berarti melepaskan kampung halaman. Di satu sisi ia ingin lari, di sisi lain ia menuliskan Yongjing menjadi "Ghost Town"; di satu sisi ia memperoleh jarak di Berlin, di sisi lain ia lewat jarak ini kembali melihat keluarga, kekuasaan bapak, dan tubuhnya sendiri.
 
-```
+```tw-stat
 1976 | Tahun lahir | Gang Bede, Yongjing, Changhua
 9 | Urutan anak | Di atas tujuh kakak perempuan satu kakak laki-laki
 2004 | Pindah ke Berlin | Mulai dari pekerjaan wartawan khusus
@@ -134,7 +134,7 @@ Kontroversi ini layak disimpan, bukan disederhanakan jadi "orang konservatif ngg
 
 Lebih penting, "Celana Renang" melanjutkan arah tulis konstan Chen Sihong: dulu taruh tubuh di depan mata pembaca, baru tanya kenapa kita cuma lihat kata itu, tapi nggak lihat tokoh takut apa. Ini tidak berarti semua orang harus suka artikel ini, juga tidak berarti pemilihan teks buku pelajaran tak boleh dikritik; ia cuma mengingatkan, sebelum kritik satu karya, paling tidak biarkan konteks utuh karya itu keluar dulu.
 
-```
+```tw-timeline
 1976 | Lahir di Yongjing | Anak kesembilan keluarga petani, jadi sumber cerita pertama
 1994 sekitar | Kuliah ke utara | Dari anak yang diurus, mulai belajar hidup mandiri
 2004 | Hijrah ke Berlin | Jarak jadi cara menengok balik Taiwan dan diri sendiri

@@ -177,6 +177,32 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
+### 直轄市山地原住民區長 EVOLVE — 引的《地方制度法》條文幾乎每條內容都放錯
+
+- **Type**: `EVOLVE`
+- **Category**: Politics
+- **Path**: `knowledge/Politics/直轄市山地原住民區長.md`
+- **Priority**: `P0`
+- **Status**: `pending`
+- **Requested**: 2026-12-12 by pr-chief（法條引用檢查器首跑）
+- **Notes**:
+  - 文中寫「第 83-1 至 83-12 條共 12 條」，實際是第 83-2 到 83-8 條共 7 條；每一條講什麼大多寫錯（83-4 寫成區長任期、83-7 寫成公法人），第 83-9 條不存在
+  - 只改條號會讓全文前後矛盾，要對著條文逐條重寫，走 FACTCHECK Full
+  - 改完跑 `python3 scripts/tools/law-citation-check.py` 確認歸零
+- **Reference**: [reports/law-citation-check-2026-12-12.md](../../reports/law-citation-check-2026-12-12.md)
+
+### 國定假日 待查 — 2016 年砍假的法源寫成施行細則
+
+- **Type**: `EVOLVE`
+- **Category**: Society
+- **Path**: `knowledge/Society/國定假日.md`
+- **Priority**: `P2`
+- **Status**: `pending`
+- **Requested**: 2026-12-12 by pr-chief（法條引用檢查器首跑）
+- **Notes**:
+  - 文章說 2016 年靠《勞基法施行細則》第 23 條把國定假日砍到 12 天；法規沿革顯示真正動到的是《勞基法》第 37 條。要有新聞或官方來源佐證才改
+- **Reference**: [reports/law-citation-check-2026-12-12.md](../../reports/law-citation-check-2026-12-12.md)
+
 ### 何欣純 EVOLVE — 12-25 就職當天改時態，拿掉選舉年說明
 
 - **Type**: `EVOLVE`

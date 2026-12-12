@@ -39,7 +39,7 @@ Penahanan ini berlangsung hanya sembilan hari, namun hard drive berisi arsip sej
 
 Akhir 1994, Yam (「蕃薯藤」) resmi diluncurkan. Penamaannya sarat makna lokal Taiwan: ubi jalar melambangkan tanah air ini, sedangkan rambat melambangkan penyebaran dan pertumbuhan subur, menggemakan semangat «Ubi jalar tidak takut tanam di tanah busuk, hanya berharap cabang daun turun-temurun»[^3]. Awalnya, Yam bermuatan tebal nuansa "misi" dan kepentingan umum, bertujuan mempromosikan pengetahuan internet, serta aktif membantu organisasi gerakan sosial menyebarkan informasi, misalnya meluncurkan "Khusus 228" (「二二八專題」), "Khusus Hari Buruh" (「勞動節專題」) dan sebagainya, berusaha memperkenalkan gerakan reformasi sosial dalam dan luar negeri kepada netizen Taiwan[^1][^3].
 
-```
+```tw-timeline
 1991 | Kasus Asosiasi Taiwan Merdeka: Chen Cheng-jan ditangkap karena mengunjungi Shih Ming, hard drive arsip sejarah rusak
 1993 | Pencerahan Internet: Hsiao Ching-teng demonstrasikan halaman web, Chen Cheng-jan melihat potensi internet
 1994 | Yam Online: Jaringan Informasi Sosial Budaya Taiwan didirikan, Yam resmi online
@@ -74,7 +74,7 @@ Di bawah guncangan gelembung internet, Yam.com menghadapi tantangan yang serius.
 
 Transaksi ini mengejutkan industri internet saat itu. Yam.com yang pernah bernilai pasar 8,12 miliar yuan, dalam waktu hanya enam tahun nilai pasarnya menguap hampir 7,8 miliar yuan[^1].
 
-```
+```tw-stat
 Perubahan Nilai Pasar Yam.com: Kesenjangan Besar Ideal dan Realita
 81.2億 | Nilai pasar tertinggi Yam.com (2000)
 2.9億 | Harga jual Yam.com (2006)

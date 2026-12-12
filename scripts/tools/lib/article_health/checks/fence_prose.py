@@ -36,6 +36,12 @@ fence 的 info string 是空的或 `markdown`／`md`，且 fence 內容含引言
 誤報的內容改掉——判準不準會誘導寫手把好東西改壞（LESSONS
 `gate-triggers-content-degradation-incentive`，2026-08-09）。
 
+## 第五條（2026-12-12，WARN）
+
+反方向的病：模組的資料列還在，開場的 `tw-*` 掉了。三篇中文文章八個區塊這樣上線，
+連同譯文在網站上印成原始碼，而上面四條全部回報 0。判準是空 info 的 fence 裡有兩列
+以上 `欄位 | 欄位`、且沒有畫框字元。三列式的 `tw-figure`（沒有 `|`）這條抓不到。
+
 ## 另外兩條（2026-10-28，對應 issue #1904）
 
 同一個家族還有兩種形狀，判準不同但病灶一樣：fence 自己壞了。
@@ -78,6 +84,9 @@ _LOST_OPENING = re.compile(
 # 只有這兩型算「正文被包進去」的證據。
 _BLOCKQUOTE = re.compile(r"^ {0,3}>\s")
 _FOOTNOTE_DEF = re.compile(r"^ {0,3}\[\^[^\]]+\]:")
+# `欄位 | 欄位`：tw-* 模組的資料列長相。box-drawing 字元代表刻意手畫的示意圖。
+_ROW = re.compile(r"\S\s*\|\s*\S")
+_BOX = re.compile(r"[─│┌┐└┘├┤╭╮╰╯━┃═║]|\+--")
 # 空 info 或宣稱自己是 markdown 的 fence 才看；tw-* 等視覺模組一律略過。
 _PROSE_INFO = {"", "markdown", "md"}
 
@@ -165,6 +174,25 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
     for open_line, info, body, _closed in _blocks(target.text):
         if info.lower() not in _PROSE_INFO:
             continue
+        # ── 規則 5：模組名稱掉了（2026-12-12）──────────────────────────
+        if (
+            not info
+            and sum(1 for l in body if _ROW.search(l)) >= 2
+            and not any(_BOX.search(l) for l in body)
+        ):
+            first_row = next(l for l in body if _ROW.search(l)).strip()
+            yield Violation(
+                check=CHECK_NAME,
+                severity=Severity.WARN,
+                message=(
+                    f"第 {open_line} 行的 fence 沒有模組名稱，裡面卻是 `欄位 | 欄位` 資料列——"
+                    "讀者會看到一整塊原始碼"
+                ),
+                line=open_line,
+                snippet=first_row[:80],
+                fix_suggestion="在開場三個反引號後補上模組名（tw-stat／tw-timeline／tw-versus…，見 graph.md §四）",
+                editorial_ref=EDITORIAL_REF,
+            )
         quoted = [i for i, l in enumerate(body) if _BLOCKQUOTE.match(l)]
         notes = [i for i, l in enumerate(body) if _FOOTNOTE_DEF.match(l)]
         if not quoted and not notes:

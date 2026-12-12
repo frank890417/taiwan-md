@@ -21,9 +21,9 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:91f467d8cc029b74'
-sourceBodyHash: 'sha256:1f92c860af97938e'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:e3a69cb47c1a8036'
+sourceBodyHash: 'sha256:9bc4997f79b02b1f'
 translatedAt: '2026-11-05T13:13:37+08:00'
 ---
 
@@ -37,7 +37,7 @@ The core contradiction of the Mudan Incident lay in the cognitive rupture betwee
 
 📝 Curator's Note: The Qing's "beyond civilization" rhetoric was originally intended to evade diplomatic responsibility, but was instead seized upon by Japan as legal justification for aggression. This debate forced the Qing to learn modern concepts of sovereignty, ending ambiguous frontier governance.
 
-```
+```tw-versus
 Qing Position | Japanese Position
 Taiwan in its entirety is Qing territory, but Indigenous areas are not administered | Indigenous areas are "terra nullius"; non-governance means no sovereignty
 Ryukyu is a Qing vassal state; Japan has no right to interfere | Ryukyuans are "Japanese nationals"; troop deployment is to protect subjects
@@ -50,7 +50,7 @@ On May 22, 1874, battle erupted in Shimen Gorge (macacukes). The terrain was tre
 
 Although the Japanese army prevailed militarily, it encountered a more terrifying enemy in the scorching heat and jungles of southern Taiwan: malaria. Data show that Japanese disease deaths during their stay in Taiwan far exceeded combat casualties.
 
-```
+```tw-stat
 12 | Japanese combat deaths | Only a tiny fraction
 561 | Japanese disease deaths | Fever became the Japanese army's greatest threat
 ~20,000 person-times | Sick cases | Average 2-3 illnesses per person
@@ -62,7 +62,7 @@ Source: Japanese Army Ministry Archives, Feng Chia University Library [^10]
 
 As the conflict reached a stalemate, the Qing court dispatched Imperial Commissioner Shen Baozhen to Taiwan to organize defenses. In a memorial, Shen emphasized: "Taiwan is the gateway of the entire province; it must be actively governed."[^11] While strengthening coastal defenses, he engaged in diplomatic tug-of-war with the Japanese. Finally, mediated by British Minister Thomas Wade, both sides signed the _Beijing Convention_. The Qing agreed to pay 500,000 taels of silver, of which 100,000 taels were condolence money and 400,000 taels were for the purchase of Japanese facilities in Taiwan[^9].
 
-```
+```tw-figure
 500,000 taels of silver
 Total indemnity paid by the Qing to Japan, termed "condolence" and "facility purchase" in the treaty
 *Beijing Convention*, 1874
@@ -84,7 +84,7 @@ The Mudan Incident thoroughly awakened the Qing's sense of crisis. Shen Baozhen 
 
 Additionally, Shen Baozhen established Hengchun County, upgraded Taiwan Prefecture, and added Taipei Prefecture, formally incorporating southern and eastern Taiwan into the administrative map. Taiwan transformed from a marginalized island into the Qing Empire's strategic gateway on the front line of coastal defense[^11].
 
-```
+```tw-timeline
 1871 | Bayao Bay Incident | 54 Miyako Islanders killed
 1874.05 | Japanese Landing | Saigō Tsugumichi leads troops ashore at Langqiao
 1874.10 | Beijing Convention | Qing pays indemnity, Japanese withdraw from Taiwan

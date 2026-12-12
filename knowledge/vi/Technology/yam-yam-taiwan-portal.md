@@ -64,7 +64,7 @@ Dưới tác động của bong bóng internet, Yam phải đối mặt với nh
 
 Giao dịch này đã gây chấn động ngành công nghiệp mạng lúc bấy giờ. Yam, từng có giá trị thị trường lên tới 8,12 tỷ Đài tệ, đã mất gần 7,8 tỷ Đài tệ trong vòng sáu năm [^1].
 
-```
+```tw-stat
 Biến động giá trị thị trường của Yam: Khoảng cách lớn giữa lý tưởng và thực tế
 8,12 tỷ | Giá trị thị trường cao nhất của Yam (năm 2000)
 290 triệu | Giá bán của Yam (năm 2006)

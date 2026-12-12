@@ -21,9 +21,9 @@ readingTime: 10
 relatedDiary: ['2026-07-05-175844-pr-sweep']
 curation: 'incubating'
 translatedFrom: 'Technology/蕃薯藤.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:a165c276f6d4407a'
-sourceBodyHash: 'sha256:8a57bfe7379ce603'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:bf0733f8a9b9e04f'
+sourceBodyHash: 'sha256:61a7ee5afe99cbe0'
 translatedAt: '2026-09-12T19:24:15+08:00'
 ---
 
@@ -39,7 +39,7 @@ Die Verhaftung dauerte zwar nur neun Tage, doch die Festplatte mit Chen Cheng-ja
 
 Ende 1994 ging „Yam“ offiziell online. Sein Name ist voller einheimischer Bedeutung Taiwans: Die Süßkartoffel (Yam) symbolisiert diese Land, der Ranken (Teng) steht für Ausbreitung und Gedeihen und ruft den Geist wach: „Die Süßkartoffel fürchtet nicht, im Boden zu verrotten, sie strebt nur danach, dass Zweige und Blätter Generation für Generation weitergegeben werden.“[^3] In der Anfangsphase trug Yam stark „missionarischen“ und gemeinnützigen Charakter, zielte darauf ab, Internetwissen zu verbreiten, und unterstützte aktiv soziale Bewegungsorganisationen bei der Informationsverbreitung – etwa durch das „228-Spezial“, das „Maifeiertag-Spezial“ usw., um in- und ausländische soziale Reformbewegungen taiwanesischen Netznutzern vorzustellen[^1][^3].
 
-```
+```tw-timeline
 1991 | Fall der Unabhängigen Taiwan-Vereinigung: Chen Cheng-jan wegen Besuch bei Shi Ming verhaftet, Festplatte mit historischen Materialien beschädigt
 1993 | Internet-Erweckung: Hsiao Ching-teng zeigt Webseite, Chen Cheng-jan erkennt Internet-Potenzial
 1994 | Yam geht online: Taiwan Social Culture Information Network gegründet, Yam offiziell online
@@ -74,7 +74,7 @@ Unter dem Schlag der Dotcom-Blase stand Yam vor ernsten Herausforderungen. 2001 
 
 Dieser Deal erschütterte die damalige Internetbranche. Das einst 81,2 Milliarden wert gewesene Yam sah seinen Börsenwert in nur sechs Jahren um fast 78 Milliarden schmelzen[^1].
 
-```
+```tw-stat
 Yams Börsenwertveränderung: Die riesige Kluft zwischen Ideal und Realität
 81,2 Mrd. | Yams höchster Börsenwert (2000)
 2,9 Mrd.  | Yams Verkaufspreis (2006)
