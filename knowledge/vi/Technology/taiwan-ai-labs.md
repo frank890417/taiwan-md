@@ -1,34 +1,34 @@
 ---
-title: 'Phòng thí nghiệm Trí tuệ Nhân tạo Đài Loan (Taiwan AI Labs)'
-description: 'Tổ chức nghiên cứu AI phi lợi nhuận do "cha đẻ PTT" Đốc Dĩnh Cầm (Ethan Tu) sáng lập vào tháng 3 năm 2017. Các mô hình mã nguồn mở: TAIDE (mô hình ngôn ngữ lớn tiếng Trung phồn thể), TAME, FedGPT, với hơn 60 tỷ token ngữ liệu tiếng Trung phồn thể. Chuyên về y tế thông minh và phòng chống chiến tranh nhận thức. Ứng dụng khoảng cách xã hội COVID (công nghệ Bluetooth phi tập trung).'
+title: 'Phòng thí nghiệm Trí tuệ nhân tạo Đài Loan (Taiwan AI Labs)'
+description: 'Một tổ chức nghiên cứu AI phi lợi nhuận được thành lập vào tháng 3 năm 2017 bởi "Cha đẻ của PTT" Đỗ Dịch Cẩn (Du Yijin). Phối hợp cùng đối tác chiến lược là Arting Smart để phát triển mô hình ngôn ngữ cấp doanh nghiệp FedGPT, được huấn luyện với hơn 60 tỷ token dữ liệu tiếng Trung phồn thể. Tập trung vào y tế thông minh và phòng chống chiến tranh nhận thức. Phát triển ứng dụng giãn cách xã hội COVID (Bluetooth phi tập trung).'
 date: 2026-03-19
-author: 'idlccp02'
 category: 'Technology'
-subcategory: '人工智慧'
 tags:
   [
     'Trí tuệ nhân tạo',
     'Y tế thông minh',
-    'Đốc Dĩnh Cầm',
+    'Đỗ Dịch Cẩn',
     'Đổi mới công nghệ',
     'Phòng chống chiến tranh thông tin',
-    'TAIDE',
+    'FedGPT',
     'PTT',
   ]
-readingTime: 8
+subcategory: '人工智慧'
+author: 'idlccp02'
+featured: true
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: true
+readingTime: 8
 translatedFrom: 'Technology/台灣人工智慧實驗室.md'
-sourceCommitSha: 'c8e5ac9ea'
-sourceContentHash: 'sha256:905a736099878754'
-sourceBodyHash: 'sha256:f134440a7453a1a5'
-translatedAt: '2026-07-18T18:59:52+08:00'
+sourceCommitSha: 'e3d1865a43'
+sourceContentHash: 'sha256:040f2785a0ba186c'
+sourceBodyHash: 'sha256:e277ffd533540e06'
+translatedAt: '2026-12-12T12:13:45.502014+00:00'
 ---
 
-# Phòng thí nghiệm Trí tuệ Nhân tạo Đài Loan (Taiwan AI Labs)
+# Taiwan AI Labs
 
-> **Tổng quan 30 giây:** Phòng thí nghiệm Trí tuệ Nhân tạo Đài Loan do "cha đẻ PTT" Đốc Dĩnh Cầm (Ethan Tu) sáng lập vào tháng 3 năm 2017, là tổ chức nghiên cứu AI phi lợi nhuận đầu tiên ở châu Á. [^1] Tiểu sử Đốc Dĩnh Cầm: Năm 1995, khi đang là sinh viên năm thứ hai đại học, ông đã tạo ra PTT trong ký túc xá bằng máy tính 486; năm 2006 gia nhập Microsoft; năm 2012 gia nhập bộ phận AI của Microsoft (xem P0⚠️ về sự khác biệt trong mô tả chức danh khu vực châu Á-Thái Bình Dương). [^2] Các mô hình ngôn ngữ mã nguồn mở: **TAIDE** (mô hình ngôn ngữ lớn tiếng Trung phồn thể), **TAME**, **FedGPT** cấp độ liên minh, với kho ngữ liệu vượt quá 60 tỷ token tiếng Trung phồn thể. [^3] Các lĩnh vực cốt lõi: Y tế thông minh, phòng chống chiến tranh nhận thức, Ứng dụng khoảng cách xã hội COVID-19 (Bluetooth phi tập trung). [^4]
+> **Tóm tắt trong 30 giây:** Taiwan AI Labs được thành lập vào tháng 3 năm 2017 bởi "cha đẻ của PTT" Đỗ Dịch Cẩn (Tu Yi-chin) [^1], là tổ chức nghiên cứu AI hướng phi lợi nhuận đầu tiên tại châu Á. [^1] Về Đỗ Dịch Cẩn: Năm 1995, khi đang là sinh viên năm hai, ông đã sáng lập PTT trên máy tính 486 tại ký túc xá; năm 2006 gia nhập Microsoft và đến năm 2012 chuyển sang bộ phận trí tuệ nhân tạo của Microsoft (xem mô tả chức danh khu vực Châu Á - Thái Bình Dương tại P0⚠️). [^2] Mô hình ngôn ngữ: Hợp tác với đối tác chiến lược Arting Intelligence để phát triển **FedGPT** cấp doanh nghiệp, được huấn luyện trên hơn 60 tỷ token dữ liệu tiếng Trung phồn thể. [^3] Các lĩnh vực cốt lõi: Y tế thông minh, phòng chống chiến tranh nhận thức, và ứng dụng khoảng cách xã hội COVID-19 (sử dụng Bluetooth phi tập trung). [^4]
 
 ---
 
@@ -60,9 +60,9 @@ Bao gồm hệ thống kiểm tra bằng drone, phân tích giao thông thông m
 
 ---
 
-## Các mô hình ngôn ngữ mã nguồn mở: TAIDE, TAME, FedGPT
+## Mô hình ngôn ngữ tiếng Trung phồn thể: FedGPT
 
-Taiwan AI Labs đã tung ra ba mô hình mã nguồn mở liên quan đến tiếng Trung phồn thể [^3]: **TAIDE** (Trustworthy AI Dialogue Engine) là mô hình ngôn ngữ lớn tiếng Trung phồn thể, với kho ngữ liệu huấn luyện vượt quá 60 tỷ token tiếng Trung phồn thể; **TAME** là một mô hình mã nguồn mở khác, mục đích sử dụng chi tiết xem tài liệu chính thức; **FedGPT** là mô hình ngôn ngữ cấp độ học liên bang, nhấn mạnh vào kiến trúc quyền riêng tư dữ liệu. Ba mô hình này cùng giải quyết vấn đề: tỷ lệ ngữ liệu tiếng Trung phồn thể trong dữ liệu huấn luyện AI toàn cầu rất thấp, khó tránh khỏi thế giới quan mặc định của tiếng Trung giản thể — một tình thế cố kết cấu.
+Taiwan AI Labs cùng đối tác chiến lược là doanh nghiệp phát triển trí tuệ nhân tạo Arting (雅婷智慧) đã hợp tác xây dựng mô hình ngôn ngữ cấp doanh nghiệp **FedGPT**. Theo thông tin trên trang web chính thức, mô hình này được huấn luyện bằng công nghệ LLM tự xây dựng tại Đài Loan với hơn 60 tỷ token dữ liệu tiếng Trung phồn thể. Các câu trả lời của mô hình sẽ dựa trên cơ sở kho tri thức nội bộ của tổ chức, đồng thời thông qua phương pháp học liên kết (federated learning) để giữ kín các bí mật kinh doanh và quyền riêng tư của khách hàng trong phạm vi nội bộ tổ chức. [^3] Du Dịch Cẩn (Du Yi-chin) cũng từng giới thiệu với quốc tế về các mô hình ngôn ngữ mã nguồn mở tự xây dựng của Đài Loan là TAIDE và TAME tại Triển lãm Năng lực Cạnh tranh Quốc gia về Trí tuệ nhân tạo (AI Expo for National Competitiveness) đầu tiên tại Hoa Kỳ; trong đó TAIDE là một dự án thuộc Ủy ban Khoa học và Công nghệ Quốc gia (NSTC) (xem [TAIDE](/technology/TAIDE)). Những mô hình này cùng hướng tới việc giải quyết khó khăn mang tính cấu trúc khi tỷ trọng dữ liệu tiếng Trung phồn thể trong các tập dữ liệu huấn luyện AI toàn cầu là cực kỳ thấp, khiến việc tránh khỏi các định kiến cấu trúc từ quan điểm của tiếng Trung giản thể trở nên vô cùng khó khăn.
 
 ---
 
@@ -86,16 +86,16 @@ Trong giai đoạn dịch bệnh bắt đầu từ năm 2020, Taiwan AI Labs h�
 
 ## Tài liệu tham khảo
 
-[^1]: [Taiwan AI Labs: Về chúng tôi](https://ailabs.tw/zh/關於我們/) — Xác nhận Đốc Dĩnh Cầm sáng lập vào tháng 3 năm 2017, định vị là tổ chức nghiên cứu AI phi lợi nhuận đầu tiên ở châu Á.
-
-[^2]: [Wikipedia: Đốc Dĩnh Cầm](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Xác nhận năm 1995, sinh viên năm thứ hai đại học trong ký túc xá tạo ra PTT bằng máy tính 486; năm 2006 gia nhập Microsoft; năm 2012 gia nhập bộ phận AI của Microsoft (chức danh chính xác "Giám đốc Nghiên cứu Khu vực châu Á-Thái Bình Dương" có sự khác biệt, xem P0⚠️).
-
-[^3]: [Verse: Phỏng vấn Đốc Dĩnh Cầm (TAIDE/TAME/FedGPT)](https://www.verse.com.tw/article/my-way-ethan-tu) — Xác nhận tên các mô hình mã nguồn mở TAIDE/TAME/FedGPT; kho ngữ liệu TAIDE vượt quá 60 tỷ token tiếng Trung phồn thể.
-
-[^4]: [Cục Quản lý Dịch bệnh, Bộ Y tế và Phúc lợi: Giải thích Ứng dụng Khoảng cách Xã hội Đài Loan](https://www.cdc.gov.tw/) — Xác nhận Ứng dụng Khoảng cách Xã hội COVID-19 sử dụng công nghệ Bluetooth phi tập trung, không thu thập vị trí GPS.
-
-[^5]: [BNext: Đốc Dĩnh Cầm trở về Đài Loan sáng lập AI Lab](https://www.bnext.com.tw/article/44267/founder-of-ptt-ethan-tu-back-to-taiwan-to-establish-an-ai-lab) — Bài báo về bối cảnh và động lực Đốc Dĩnh Cầm trở về Đài Loan sáng lập Taiwan AI Labs.
-
 ---
 
-_Bài viết này do cộng tác viên cộng đồng @idlccp02 biên soạn, cập nhật bổ sung kết quả kiểm chứng sự kiện P0 vào ngày 2026-05-07 (TAIDE/TAME/FedGPT/60 tỷ token; hedge về chức danh Microsoft của Đốc Dĩnh Cầm)._
+_Bài viết này được thực hiện bởi người đóng góp cộng đồng @idlccp02, cập nhật ngày 07-05-2026 với kết quả kiểm chứng sự thật P0 (kiểm tra chức danh tại Microsoft của Đỗ Dịch Cẩn)._
+
+[^1]: [Taiwan AI Labs: Về chúng tôi](https://ailabs.tw/zh/關於我們/) — Xác nhận vị thế là tổ chức nghiên cứu AI phi lợi nhuận đầu tiên tại châu Á, được Đỗ Dịch Cẩn thành lập vào tháng 3 năm 2017.
+
+[^2]: [Wikipedia: Đỗ Dịch Cẩn](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Xác nhận việc thành lập PTT bằng máy tính 486 tại ký túc xá vào năm thứ hai đại học năm 1995; gia nhập Microsoft vào năm 2006; gia nhập bộ phận trí tuệ nhân tạo của Microsoft vào năm 2012 (có sự khác biệt so với mô tả P0⚠️ về chức danh chính xác là "Giám đốc Nghiên cứu khu vực Châu Á - Thái Bình Dương").
+
+[^3]: [Taiwan AI Labs: Về chúng tôi](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — Các cột mốc trên trang web chính thức ghi nhận FedGPT được huấn luyện với hơn 60 tỷ token dữ liệu tiếng Trung phồn thể, do đối tác chiến lược Arty Smart phát triển, cũng như việc Đỗ Dịch Cẩn chia sẻ về các mô hình ngôn ngữ nguồn mở tự xây dựng tại Đài Loan là TAIDE và TAME tại AI Expo Hoa Kỳ.
+
+[^4]: [Cục Kiểm soát Dịch bệnh thuộc Bộ Y tế và Phúc lợi: Giải thích về ứng dụng Khoảng cách xã hội Đài Loan](https://www.cdc.gov.tw/) — Xác nhận ứng dụng khoảng cách xã hội COVID-19 sử dụng công nghệ Bluetooth phi tập trung và không thu thập định vị GPS.
+
+[^5]: [BNext: Đỗ Dịch Cẩn trở về Đài Loan thành lập AI Lab](https://www.bnext.com.tw/article/44267/founder-of-ptt-ethan-tu-back-to-taiwan-to-establish-an-ai-lab) — Báo cáo về bối cảnh và động lực của Đỗ Dịch Cẩn khi trở về Đài Loan để thành lập Taiwan AI Labs.
