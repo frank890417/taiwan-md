@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T23:47:02+08:00",
-    "zhCommitHead": "92d81f47b1",
+    "lastUpdated": "2026-12-12T23:55:42+08:00",
+    "zhCommitHead": "bf911e7491",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -20,96 +20,96 @@
     "summary": {
       "en": {
         "total_zh": 1241,
-        "fresh": 1217,
-        "stale": 8,
+        "fresh": 1216,
+        "stale": 10,
         "metadata_stale": 8,
-        "missing": 8,
+        "missing": 7,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1241,
-        "fresh": 1216,
-        "stale": 9,
+        "fresh": 1215,
+        "stale": 10,
         "metadata_stale": 10,
         "missing": 6,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1241,
-        "fresh": 1217,
-        "stale": 11,
+        "fresh": 1216,
+        "stale": 12,
         "metadata_stale": 7,
         "missing": 6,
         "orphan": 0
       },
       "es": {
         "total_zh": 1241,
-        "fresh": 1215,
-        "stale": 14,
+        "fresh": 1213,
+        "stale": 16,
         "metadata_stale": 6,
         "missing": 6,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1241,
-        "fresh": 1215,
-        "stale": 10,
+        "fresh": 1214,
+        "stale": 12,
         "metadata_stale": 7,
-        "missing": 9,
+        "missing": 8,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1241,
-        "fresh": 1208,
-        "stale": 17,
+        "fresh": 1207,
+        "stale": 18,
         "metadata_stale": 4,
         "missing": 12,
         "orphan": 0
       },
       "id": {
         "total_zh": 1241,
-        "fresh": 1212,
-        "stale": 15,
+        "fresh": 1210,
+        "stale": 17,
         "metadata_stale": 9,
         "missing": 5,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1241,
-        "fresh": 1217,
-        "stale": 8,
-        "metadata_stale": 6,
+        "fresh": 1216,
+        "stale": 10,
+        "metadata_stale": 5,
         "missing": 10,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1241,
-        "fresh": 1201,
-        "stale": 20,
+        "fresh": 1199,
+        "stale": 22,
         "metadata_stale": 9,
         "missing": 11,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1241,
-        "fresh": 1217,
-        "stale": 11,
+        "fresh": 1215,
+        "stale": 13,
         "metadata_stale": 4,
         "missing": 9,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1241,
-        "fresh": 1215,
-        "stale": 10,
+        "fresh": 1214,
+        "stale": 11,
         "metadata_stale": 6,
         "missing": 10,
         "orphan": 0
       },
       "de": {
         "total_zh": 1241,
-        "fresh": 1165,
-        "stale": 32,
+        "fresh": 1163,
+        "stale": 34,
         "metadata_stale": 38,
         "missing": 6,
         "orphan": 0
@@ -31359,8 +31359,8 @@
           "sourceContentHash": "sha256:1921113ac2ad17ec",
           "sourceBodyHash": "sha256:bdeff04caa42531e",
           "translatedAt": "2026-12-12T14:16:39.976671+00:00",
-          "translationLastCommit": "daed62e4",
-          "translationLastModified": "2026-10-04T06:16:03+08:00",
+          "translationLastCommit": "971c3507",
+          "translationLastModified": "2026-12-12T23:47:03+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 45795,
@@ -35469,20 +35469,18 @@
         "ja": {
           "path": "ja/Technology/ai-development-in-taiwan.md",
           "translatedFrom": "Technology/AI發展.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:96cb23499982b31c",
-          "sourceBodyHash": "sha256:b8e8c634da9c1fac",
-          "translatedAt": "2026-11-17T18:23:49.643614+00:00",
+          "sourceCommitSha": "cb9b9dacff",
+          "sourceContentHash": "sha256:a7c10594c7b6fcd2",
+          "sourceBodyHash": "sha256:9bf66f1bef15c614",
+          "translatedAt": "2026-12-12T15:52:45.509763+00:00",
           "translationLastCommit": "e9242f62",
           "translationLastModified": "2026-11-18T03:43:01+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 24312,
+          "bytes": 25160,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+5 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Technology/ai-development-in-taiwan.md",
@@ -40904,20 +40902,18 @@
         "ko": {
           "path": "ko/Technology/taiwan-robotics-industry.md",
           "translatedFrom": "Technology/台灣機器人產業.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:4702dd502f640592",
-          "sourceBodyHash": "sha256:2025d0771f75493c",
-          "translatedAt": "2026-11-17T17:15:44.847519+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:7d9e3ed7bc5b3423",
+          "sourceBodyHash": "sha256:6adfd64fad6e1f30",
+          "translatedAt": "2026-12-12T15:52:21.162563+00:00",
           "translationLastCommit": "1e82da5d",
           "translationLastModified": "2026-11-18T02:11:45+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 21083,
+          "bytes": 21389,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Technology/taiwan-robotics-industry.md",
@@ -67471,7 +67467,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/taiwanese-chinese-id-cards.md",
+          "translatedFrom": "Society/換中國身分證.md",
+          "sourceCommitSha": "b2cad92df8",
+          "sourceContentHash": "sha256:40d974c188a6880a",
+          "sourceBodyHash": "sha256:36398cdf8bf0434e",
+          "translatedAt": "2026-12-12T20:19:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 27462,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/taiwanese-chinese-id-cards.md",
@@ -67601,8 +67610,8 @@
           "sourceContentHash": "sha256:40d974c188a6880a",
           "sourceBodyHash": "sha256:36398cdf8bf0434e",
           "translatedAt": "2026-12-12T20:19:36+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "971c3507",
+          "translationLastModified": "2026-12-12T23:47:03+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 31288,
@@ -76235,20 +76244,18 @@
         "pt": {
           "path": "pt/Society/taiwan-indigenous-education-and-language-revival.md",
           "translatedFrom": "Society/台灣原住民族教育與語言復振的交界.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:976815861db5ed08",
+          "sourceCommitSha": "e33ce8f244",
+          "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
-          "translatedAt": "2026-11-18T10:45:33.047898+00:00",
+          "translatedAt": "2026-12-12T20:19:30+08:00",
           "translationLastCommit": "ab229510",
           "translationLastModified": "2026-11-18T19:33:23+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 45065,
+          "bytes": 45717,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Society/taiwan-indigenous-education-and-language-revival.md",
@@ -76309,8 +76316,8 @@
           "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
           "translatedAt": "2026-12-12T14:57:10.614131+00:00",
-          "translationLastCommit": "2718ffe7",
-          "translationLastModified": "2026-11-18T14:33:03+08:00",
+          "translationLastCommit": "971c3507",
+          "translationLastModified": "2026-12-12T23:47:03+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 45947,
@@ -88872,10 +88879,10 @@
     },
     "Society/台灣邦交國與國際外交.md": {
       "zh": {
-        "lastCommit": "b1a5fea0",
-        "lastModified": "2026-11-17T08:06:27+08:00",
-        "contentHash": "sha256:94f577de93fb7be3",
-        "bodyHash": "sha256:355c426f46da113d"
+        "lastCommit": "f7bc35f0",
+        "lastModified": "2026-12-12T20:45:04+08:00",
+        "contentHash": "sha256:257c7023229083a9",
+        "bodyHash": "sha256:c35f962a7ddb1dec"
       },
       "translations": {
         "en": {
@@ -88891,8 +88898,10 @@
           "footnoteDefs": 42,
           "bytes": 40584,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Society/taiwan-diplomatic-allies-and-international-relations.md",
@@ -88907,8 +88916,10 @@
           "footnoteDefs": 42,
           "bytes": 42752,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Society/taiwan-diplomatic-allies-and-international-relations.md",
@@ -88923,8 +88934,10 @@
           "footnoteDefs": 42,
           "bytes": 39835,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Society/taiwan-diplomatic-allies-and-international-relations.md",
@@ -88939,8 +88952,10 @@
           "footnoteDefs": 42,
           "bytes": 43456,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Society/taiwan-diplomatic-allies-and-international-relations.md",
@@ -88955,8 +88970,10 @@
           "footnoteDefs": 42,
           "bytes": 46733,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Society/taiwan-diplomatic-allies-and-international-relations.md",
@@ -88971,8 +88988,10 @@
           "footnoteDefs": 42,
           "bytes": 51972,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Society/taiwan-diplomatic-allies-and-international-relations.md",
@@ -88987,8 +89006,10 @@
           "footnoteDefs": 42,
           "bytes": 43782,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Society/taiwan-diplomatic-allies-and-international-relations.md",
@@ -89003,8 +89024,10 @@
           "footnoteDefs": 42,
           "bytes": 43422,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Society/taiwan-diplomatic-allies-and-international-relations.md",
@@ -89019,8 +89042,10 @@
           "footnoteDefs": 42,
           "bytes": 78032,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Society/taiwan-diplomatic-allies-and-international-relations.md",
@@ -89035,8 +89060,10 @@
           "footnoteDefs": 42,
           "bytes": 52138,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Society/taiwan-diplomatic-allies-and-international-relations.md",
@@ -89051,8 +89078,10 @@
           "footnoteDefs": 42,
           "bytes": 63164,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Society/taiwan-diplomatic-allies-and-international-relations.md",
@@ -89067,8 +89096,10 @@
           "footnoteDefs": 42,
           "bytes": 43789,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -194101,10 +194132,10 @@
     },
     "History/牡丹社事件.md": {
       "zh": {
-        "lastCommit": "8bbc7957",
-        "lastModified": "2026-12-12T14:43:41+08:00",
-        "contentHash": "sha256:e3a69cb47c1a8036",
-        "bodyHash": "sha256:9bc4997f79b02b1f"
+        "lastCommit": "f2e88253",
+        "lastModified": "2026-12-12T20:45:06+08:00",
+        "contentHash": "sha256:977021b4202a6bc2",
+        "bodyHash": "sha256:1e71abc48690e198"
       },
       "translations": {
         "en": {
@@ -194120,8 +194151,10 @@
           "footnoteDefs": 10,
           "bytes": 12103,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -5"
         },
         "ja": {
           "path": "ja/History/mudan-incident.md",
@@ -194136,8 +194169,10 @@
           "footnoteDefs": 10,
           "bytes": 12355,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -5"
         },
         "ko": {
           "path": "ko/History/mudan-incident.md",
@@ -194152,8 +194187,10 @@
           "footnoteDefs": 10,
           "bytes": 11485,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -5"
         },
         "es": {
           "path": "es/History/mudan-incident.md",
@@ -194168,8 +194205,10 @@
           "footnoteDefs": 10,
           "bytes": 13607,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -5"
         },
         "fr": {
           "path": "fr/History/mudan-incident.md",
@@ -194184,8 +194223,10 @@
           "footnoteDefs": 10,
           "bytes": 13625,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -5"
         },
         "vi": {
           "path": "vi/History/mudan-incident.md",
@@ -194202,8 +194243,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -4"
+          "commitsBehind": 2,
+          "diffSummary": "+6 -9"
         },
         "id": {
           "path": "id/History/mudan-incident.md",
@@ -194218,8 +194259,10 @@
           "footnoteDefs": 10,
           "bytes": 11619,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -5"
         },
         "pt": {
           "path": "pt/History/mudan-incident.md",
@@ -194234,8 +194277,10 @@
           "footnoteDefs": 10,
           "bytes": 12702,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -5"
         },
         "hi": {
           "path": "hi/History/mudan-incident.md",
@@ -194250,8 +194295,10 @@
           "footnoteDefs": 10,
           "bytes": 26906,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -5"
         },
         "ar": {
           "path": "ar/History/mudan-incident.md",
@@ -194266,8 +194313,10 @@
           "footnoteDefs": 10,
           "bytes": 16737,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -5"
         },
         "ru": {
           "path": "ru/History/mudan-incident.md",
@@ -194284,8 +194333,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -4"
+          "commitsBehind": 2,
+          "diffSummary": "+6 -9"
         },
         "de": {
           "path": "de/History/mudan-incident.md",
@@ -194300,8 +194349,10 @@
           "footnoteDefs": 10,
           "bytes": 13296,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -5"
         }
       }
     },
@@ -204454,7 +204505,20 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/chiang-state-funerals.md",
+          "translatedFrom": "History/兩蔣國喪.md",
+          "sourceCommitSha": "92acc338c8",
+          "sourceContentHash": "sha256:b3e2934d836c7b37",
+          "sourceBodyHash": "sha256:be944967b954e5d1",
+          "translatedAt": "2026-12-12T20:19:25+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 29660,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"

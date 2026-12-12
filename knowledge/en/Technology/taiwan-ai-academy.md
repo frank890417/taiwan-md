@@ -24,10 +24,10 @@ imageCredit: '台灣人工智慧學校官方'
 imageLicense: 'Fair use editorial commentary on AIA founder portrait'
 imageSource: 'https://aiacademy.tw/swc/'
 translatedFrom: 'Technology/台灣人工智慧學校.md'
-sourceCommitSha: 'e291b98c6'
-sourceContentHash: 'sha256:f80d5de0dc1467d4'
-sourceBodyHash: 'sha256:5ac3c1dc79dee79a'
-translatedAt: '2026-10-03T20:31:35.976866+00:00'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:1921113ac2ad17ec'
+sourceBodyHash: 'sha256:bdeff04caa42531e'
+translatedAt: '2026-12-12T14:55:45.100898+00:00'
 ---
 
 # Taiwan AI School: The Unfinished Call to Ten Thousand AI Engineers
@@ -279,28 +279,28 @@ Cai Ming-shun was awarded the 18th "100 MVP Executive" by _Manager Magazine_ in 
 
 From 2018 to 2026, AIA spanned eight years. Chen Sheng-wei was only present for the first three.
 
-## The Course That Was Never Made
+## The Class That Never Came to Be
 
-The call on March 27, 2020, was never fully understood by anyone.
+No one heard the full vision in that phone call on March 27, 2020.
 
-Two days later, Chen Sheng-wei fell. Thirteen days after that, he passed away. The free universal programming course he wanted to launch was never made.
+Two days later, Chen Sheng-wei fell. Thirteen days later, he passed away. The free universal programming course he wanted to create never materialized.
 
-But in May 2024, the number of AIA alumni surpassed ten thousand. At a press conference with reporter Cai Ming-shun, there was no need to mention Chen Sheng-wei's recurring phrase, "To show the world Taiwan, think AI." Over the past six years, this sentiment has been written into the resumes of tens of thousands of engineers in Taiwan's tech industry.
+But by May 2024, AIA alumni had surpassed ten thousand. At Cai Ming-shun's press conference, there was no need to repeat the phrase Chen Sheng-wei always kept on his lips: "When the world sees Taiwan, let them think AI." Over the past six years, that sentence had already been written into the résumés of tens of thousands of engineers across Taiwan's tech industry.
 
-AIA evolved from a 12-week, NT$48,000 full-day intensive camp to a 3-day, 21-hour LLM short course. It moved from being a technology leader to industrial popularization; from one school to an entire talent pipeline.
+AIA evolved from a 12-week, NT$48,000 full-time intensive bootcamp into a 3-day, 21-hour NT$17,000 LLM short course. From technology leaders to industry-wide adoption. From a single school to a talent pipeline.
 
-The "free universal programming course" Chen Sheng-wei wanted was never made. But the other thing he wanted—that "no one would fall behind because they couldn't find AI talent"—was partially achieved.
+The "free universal programming course" Chen Sheng-wei wanted never came to be. But the other thing he wanted — "no one falls behind because they can't find AI talent" — was half achieved.
 
-That unfinished call left an unfulfilled ambition, and a community of ten thousand people who once sat in AIA classrooms.
+That unfinished call left behind an unfulfilled aspiration, and ten thousand people who once sat in AIA classrooms.
 
 ---
 
 **Further Reading**:
 
-- [The Rise of the AI Nation: Taiwan's Artificial Intelligence Development and Future Strategy](/en/technology/ai-development-in-taiwan) — A panoramic narrative of Taiwan's AI policy framework, industrial layout, five major strategic areas, and international cooperation
-- [AI in Daily Life in Taiwan](/en/technology/taiwan-ai-in-daily-life) — Practical applications of AI in daily scenes such as convenience stores, hospitals, farmlands, and classrooms in Taiwan
-- [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry) — How the AI engineers nurtured by AIA over eight years are rejoining the existing ICT ecosystem of semiconductor powerhouse nations
-- [Why Taiwan Needs Its Own Knowledge Base](/en/about/why-taiwan-needs-its-own-knowledge-base) — The school's vice president, Cai Ming-shun, stated that local Taiwanese data accounts for less than 0.1% of the global web; this article quantifies that gap and discusses who should write the version
+- [The Rise of the AI Island Nation: Taiwan's Artificial Intelligence Policy Framework](/en/technology/ai-development-in-taiwan) — A panoramic narrative of Taiwan's AI policy architecture, industrial layout, five strategic domains, and international cooperation
+- [Taiwan's Everyday AI](/en/technology/taiwan-ai-in-daily-life) — On-the-ground implementations of AI in Taiwan's convenience stores, hospitals, farms, classrooms, and other daily scenarios
+- [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry) — How the AI engineers cultivated by AIA over eight years are reconnecting with the existing ICT ecosystem of the semiconductor powerhouse
+- [Why Taiwan Needs Its Own Knowledge Base](/en/about/why-taiwan-needs-its-own-knowledge-base) — Dean Cai Ming-shun notes that Taiwan's local data accounts for less than 0.1% of the internet; this piece quantifies that gap and discusses who should write the record
 
 ## Image Sources
 
