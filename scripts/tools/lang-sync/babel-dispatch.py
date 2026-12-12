@@ -545,8 +545,12 @@ def verify_one(zh_path: str, trans_path: str, log: Logger) -> tuple[bool, Option
              "--files", trans_path, "--lang-of-files", lang, "--strict"],
             cwd=REPO, capture_output=True, text=True,
         )
-        # 只認 --strict 的 exit 1（有命中）；exit 2 是工具自己壞了，不擋。
+        # 只認 --strict 的 exit 1（有命中）；exit 2 是工具自己壞了或檔案沒量到，不擋，
+        # 但要印出來——不擋的那條路如果也不出聲，閘門在路徑錯時就是默默放行。
         simplified_fail = r2b.returncode == 1
+        if r2b.returncode not in (0, 1):
+            log(f"⚠️ cjk-body-simplified-check exit={r2b.returncode}（工具異常或沒量到，不擋）"
+                f" {trans_path}\n{(r2b.stdout + r2b.stderr)[-400:]}")
     r3 = subprocess.run(
         ["python3", "scripts/tools/article-health.py", trans_path, "--profile=pre-commit", "--quiet"],
         cwd=REPO, capture_output=True, text=True,
@@ -1557,9 +1561,9 @@ def inherited_gate_defects(zh_path: str, trans_path: str) -> list[str]:
     繼承、必然被擋，而 fail_count 把它記成模型失敗、沉到佇列尾。〈國家太空中心〉fr
     的漏譯、ar/de 的人民幣、vi 的億→tỷ 差十倍是同一個形狀。
 
-    只量跟這次 zh 改動無關的檢查：漏譯、幣別、站上格式（pre-commit health），以及
-    「對著譯文當初的來源版本」量級——拿新 zh 量會把被改章節的合法數字差異誤判成
-    舊債。verify-translation 不在這裡：stale 檔對新 zh 本來就對不上（腳註網址、章數）。
+    只量跟這次 zh 改動無關的檢查：漏譯、幣別、站上格式（pre-commit health）、ja／ko
+    正文簡體字形，以及「對著譯文當初的來源版本」量級——拿新 zh 量會把被改章節的
+    合法數字差異誤判成舊債。verify-translation 不在這裡：stale 檔對新 zh 本來就對不上（腳註網址、章數）。
     任何一支工具自己壞掉（非約定的 exit）不算缺陷，不擋 patch。
     """
     target = REPO / trans_path
@@ -1588,6 +1592,17 @@ def inherited_gate_defects(zh_path: str, trans_path: str) -> list[str]:
                        cwd=REPO, capture_output=True, text=True)
     if r.returncode == 1:
         found.append("footnote")
+    # OBSERVER-QUEUE #112 A（2026-12-12 已決）：verify_one() 對 ja／ko 多了正文簡體
+    # 字形閘門。舊譯文的存量簡體多半在這次 zh 沒改的章節裡，補丁原樣保留，verify 就
+    # 必敗在 simplified-body，fail_count 又記成模型失敗——跟上面幣別是同一個形狀。
+    # exit 1 才算缺陷；exit 2（工具壞了或檔案沒量到）照本函式慣例不擋 patch。
+    lang = _translation_lang(trans_path)
+    if lang in ("ja", "ko"):
+        r = subprocess.run(["python3", "scripts/tools/lang-sync/cjk-body-simplified-check.py",
+                            "--files", trans_path, "--lang-of-files", lang, "--strict"],
+                           cwd=REPO, capture_output=True, text=True)
+        if r.returncode == 1:
+            found.append("simplified")
     m = re.search(r"^sourceCommitSha:\s*['\"]?([0-9a-f]{6,40})",
                   target.read_text(encoding="utf-8"), re.M)
     if m:

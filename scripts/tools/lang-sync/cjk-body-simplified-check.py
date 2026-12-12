@@ -64,18 +64,29 @@ ja 另外扣掉 `JA_SHINJITAI_OVERLAP`（国／学／尽／画／誉 是日文�
 **所以「ko/ja 到底有多少」這個問題，現在的誠實答案是「至少這麼多，上限沒量到」**
 （REFLEXES #85：「不知道」要有自己的符號，不能借用「沒事」那個）。
 
-## 它不是閘門
+## 它在哪裡當閘門（2026-12-12 起）
 
-**報告用，預設 exit 0。** 新增品質閘門屬 BECOME 鐵律 10（閾值／gate 調整需觀察者
-拍板），所以這一支不接任何 hook、不進 `article-health` plugin、不被 dispatcher
-呼叫；要不要升閘門與存量要不要清，登記在 OBSERVER-QUEUE #112 等哲宇。
-`--strict` 旗標留給拍板之後的接線者用。
+**預設是報告模式，exit 0。** OBSERVER-QUEUE #112 在 2026-12-12 選了 A：只擋 babel
+產線的**新譯文**，存量不擋（存量清理與日文新字體白名單不在那次範圍）。接線只有
+兩處，都在 `babel-dispatch.py`、都只在 ja／ko、都帶 `--strict --lang-of-files`：
+
+- `verify_one()`：新譯文命中就判 `simplified-body[n]` 不收（PR #2201，tboydar）。
+- `inherited_gate_defects()`：派補丁前量舊譯文，命中就改走整篇重翻，不讓補丁把
+  未改章節的存量簡體原樣繼承、再被上一道擋下。
+
+它不接 git hook、不進 `article-health` plugin，投稿 PR 的 CI 也不跑它。因為字集
+是下限（見上一節），這道閘門擋得到的只是這份字集認得的字。
+
+`--strict` 的 exit 約定：有命中 → 1；沒命中但有檔案被跳過（不存在、語言不在範圍）
+→ 2；全部量到且乾淨 → 0。被跳過的檔沒有被量，不能回 0 冒充「乾淨」
+（REFLEXES #85）；呼叫端把 2 當「工具沒量到」處理，不擋但要印出來。
 
 用法：
     python3 cjk-body-simplified-check.py --lang ko          # 掃 knowledge/ko/
     python3 cjk-body-simplified-check.py --lang ko --lang ja --summary
     python3 cjk-body-simplified-check.py --files a.md b.md
     python3 cjk-body-simplified-check.py --lang ko --strict  # 有命中回 exit 1
+    python3 cjk-body-simplified-check.py --files knowledge/ko/x.md --lang-of-files ko --strict
 """
 
 from __future__ import annotations
@@ -178,15 +189,18 @@ def main() -> None:
     chars = collections.Counter()
     scanned = collections.Counter()
     flagged_files = []
+    skipped = 0
 
     for p in targets:
         if not p.exists():
             print(f"⏭️  跳過 {p}：檔案不存在", file=sys.stderr)
+            skipped += 1
             continue
         lang = args.lang_of_files or detect_lang(p)
         if lang not in TARGET_LANGS:
             # 明確說出「沒量」，不要靜默當通過（REFLEXES #85）
             print(f"⏭️  跳過 {p.name}：語言 {lang or '?'} 不在本檔範圍", file=sys.stderr)
+            skipped += 1
             continue
         scanned[lang] += 1
         hits = scan_file(p, lang)
@@ -219,10 +233,17 @@ def main() -> None:
         top = "  ".join(f"{c}×{n}" for c, n in chars.most_common(20))
         print(f"  最常見：{top}")
     print(f"  合計 {total} 處")
-    print("  ⓘ 報告用，非閘門（升閘門與存量清理＝OBSERVER-QUEUE #112，待哲宇拍板）")
+    if skipped:
+        print(f"  ⏭️  另有 {skipped} 檔被跳過、沒有量（不存在或語言不在範圍）")
+    print("  ⓘ 這是下限（字集不完整）；babel 產線對 ja／ko 新譯文以 --strict 擋，"
+          "存量不擋（OBSERVER-QUEUE #112 A）")
 
-    if total and args.strict:
-        sys.exit(1)
+    if args.strict:
+        if total:
+            sys.exit(1)
+        if skipped:
+            # 沒命中但有檔沒量到：不能回 0 冒充乾淨（PR #2201 審查）
+            sys.exit(2)
 
 
 if __name__ == "__main__":

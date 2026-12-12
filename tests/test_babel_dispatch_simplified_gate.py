@@ -77,3 +77,16 @@ def test_en_does_not_run_simplified_checker(monkeypatch):
         "Culture/x.md", "knowledge/en/Culture/x.md", lambda *_: None,
     ) == (True, None)
     assert not any(Path(c[1]).name == "cjk-body-simplified-check.py" for c in seen)
+
+
+def test_tool_exit_2_does_not_block_but_is_logged(monkeypatch):
+    # exit 2 = 檢查器沒量到（路徑錯、工具壞了）。不擋，但要印出來，
+    # 否則閘門在路徑錯的時候就是默默放行（PR #2201 審查第 2 點）。
+    logged = []
+    monkeypatch.setattr(MODULE.subprocess, "run", _fake_run(_clean_results(**{
+        "cjk-body-simplified-check.py": (2, "⏭️  另有 1 檔被跳過、沒有量"),
+    }), []))
+    assert MODULE.verify_one(
+        "Culture/x.md", "knowledge/ja/Culture/x.md", lambda *a: logged.append(a[0]),
+    ) == (True, None)
+    assert any("cjk-body-simplified-check exit=2" in m for m in logged)
