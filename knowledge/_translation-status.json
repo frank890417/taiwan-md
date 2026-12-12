@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T13:00:48+08:00",
-    "zhCommitHead": "a03ad8e466",
+    "lastUpdated": "2026-12-12T13:06:08+08:00",
+    "zhCommitHead": "08595afd63",
     "totalZh": 1240,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1240,
-        "fresh": 1205,
+        "fresh": 1206,
         "stale": 9,
         "metadata_stale": 9,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       },
       "ko": {
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1240,
-        "fresh": 1201,
+        "fresh": 1202,
         "stale": 16,
         "metadata_stale": 5,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       },
       "fr": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1240,
-        "fresh": 1153,
+        "fresh": 1154,
         "stale": 33,
         "metadata_stale": 37,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       }
     },
@@ -26088,8 +26088,8 @@
           "sourceContentHash": "sha256:aea1a21e6056ca8a",
           "sourceBodyHash": "sha256:2281cf4e1a282c74",
           "translatedAt": "2026-12-12T05:00:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "08595afd",
+          "translationLastModified": "2026-12-12T13:00:48+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 19758,
@@ -66880,13 +66880,39 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Society/2014-taipei-metro-stabbing.md",
+          "translatedFrom": "Society/2014台北捷運隨機殺人事件.md",
+          "sourceCommitSha": "68b4858027",
+          "sourceContentHash": "sha256:eb7930535986608d",
+          "sourceBodyHash": "sha256:530bd79f76319e78",
+          "translatedAt": "2026-12-12T05:00:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 21534,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Society/2014-taipei-metro-stabbing.md",
+          "translatedFrom": "Society/2014台北捷運隨機殺人事件.md",
+          "sourceCommitSha": "68b4858027",
+          "sourceContentHash": "sha256:eb7930535986608d",
+          "sourceBodyHash": "sha256:530bd79f76319e78",
+          "translatedAt": "2026-12-12T05:00:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 21370,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -146193,8 +146219,8 @@
           "sourceContentHash": "sha256:8dbc4fa99f8eeb68",
           "sourceBodyHash": "sha256:553709de720034eb",
           "translatedAt": "2026-12-12T05:00:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "08595afd",
+          "translationLastModified": "2026-12-12T13:00:48+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 21073,
@@ -146260,7 +146286,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/ho-hsin-chun.md",
+          "translatedFrom": "People/何欣純.md",
+          "sourceCommitSha": "b6a5732629",
+          "sourceContentHash": "sha256:8dbc4fa99f8eeb68",
+          "sourceBodyHash": "sha256:553709de720034eb",
+          "translatedAt": "2026-12-12T04:56:08.313481+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 25408,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -225807,8 +225846,8 @@
           "sourceContentHash": "sha256:db839f92e529ff89",
           "sourceBodyHash": "sha256:c4bebd764d922630",
           "translatedAt": "2026-12-12T05:00:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "08595afd",
+          "translationLastModified": "2026-12-12T13:00:48+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 25818,
