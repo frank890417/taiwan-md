@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T15:44:30+08:00",
-    "zhCommitHead": "4586b95ca8",
+    "lastUpdated": "2026-12-12T15:49:07+08:00",
+    "zhCommitHead": "06baa8a1a3",
     "totalZh": 1240,
     "activeLanguages": [
       "en",
@@ -44,18 +44,18 @@
       },
       "es": {
         "total_zh": 1240,
-        "fresh": 1205,
+        "fresh": 1206,
         "stale": 16,
         "metadata_stale": 5,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1240,
-        "fresh": 1207,
+        "fresh": 1208,
         "stale": 11,
         "metadata_stale": 6,
-        "missing": 16,
+        "missing": 15,
         "orphan": 0
       },
       "vi": {
@@ -23368,8 +23368,8 @@
           "sourceContentHash": "sha256:e902587a65db0131",
           "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
           "translatedAt": "2026-12-12T05:00:42+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "06baa8a1",
+          "translationLastModified": "2026-12-12T15:44:31+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 32101,
@@ -23394,10 +23394,36 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/85c-bakery-cafe.md",
+          "translatedFrom": "Economy/85度C.md",
+          "sourceCommitSha": "7a77f7ebe4",
+          "sourceContentHash": "sha256:e902587a65db0131",
+          "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
+          "translatedAt": "2026-12-12T05:00:44+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 27093,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Economy/85c-bakery-cafe.md",
+          "translatedFrom": "Economy/85度C.md",
+          "sourceCommitSha": "7a77f7ebe4",
+          "sourceContentHash": "sha256:e902587a65db0131",
+          "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
+          "translatedAt": "2026-12-12T05:00:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 30032,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -214940,8 +214966,8 @@
           "sourceContentHash": "sha256:fb28ff1f1db9fb81",
           "sourceBodyHash": "sha256:39e9198e41b4609b",
           "translatedAt": "2026-12-12T05:00:42+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "06baa8a1",
+          "translationLastModified": "2026-12-12T15:44:31+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 27169,
@@ -224083,8 +224109,8 @@
           "sourceContentHash": "sha256:df4ff980ac1cbc66",
           "sourceBodyHash": "sha256:5ea96ab05e16a9fb",
           "translatedAt": "2026-12-12T05:00:42+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "06baa8a1",
+          "translationLastModified": "2026-12-12T15:44:31+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 30985,
