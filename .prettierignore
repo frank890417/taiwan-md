@@ -21,3 +21,7 @@ reports/article-census/
 # 格式化會把它展開；deck/slides/ 的 index.tsx 是從 Design 原稿轉出來的單檔（一萬多行），保持原樣方便比對。
 public/deck/
 deck/slides/
+
+# SC 逐頁月彙總（2026-12-13 fetch-sc-pages.py）：一篇一行，每天刷新只在行尾多一個數字；
+# prettier 會把逐日陣列一個數字一行展開，一個月從 1 MB 變十幾 MB、每天整檔重寫。
+data/search-console/
