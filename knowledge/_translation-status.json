@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T21:37:50+08:00",
-    "zhCommitHead": "5d6cb69ead",
+    "lastUpdated": "2026-12-12T21:39:54+08:00",
+    "zhCommitHead": "97c9dd9309",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1241,
-        "fresh": 1213,
+        "fresh": 1214,
         "stale": 10,
         "metadata_stale": 9,
-        "missing": 9,
+        "missing": 8,
         "orphan": 0
       },
       "ja": {
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1241,
-        "fresh": 1213,
-        "stale": 12,
+        "fresh": 1214,
+        "stale": 11,
         "metadata_stale": 8,
         "missing": 8,
         "orphan": 0
@@ -30745,8 +30745,8 @@
           "sourceContentHash": "sha256:712349c439e19c5e",
           "sourceBodyHash": "sha256:c9bd2279625f6cd9",
           "translatedAt": "2026-12-12T11:55:09.404684+00:00",
-          "translationLastCommit": "daed62e4",
-          "translationLastModified": "2026-10-04T06:16:03+08:00",
+          "translationLastCommit": "97c9dd93",
+          "translationLastModified": "2026-12-12T21:37:50+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 57576,
@@ -31207,20 +31207,18 @@
         "ko": {
           "path": "ko/Technology/taiwan-ai-academy.md",
           "translatedFrom": "Technology/台灣人工智慧學校.md",
-          "sourceCommitSha": "e291b98c6",
-          "sourceContentHash": "sha256:f80d5de0dc1467d4",
-          "sourceBodyHash": "sha256:5ac3c1dc79dee79a",
-          "translatedAt": "2026-10-03T20:37:52.797351+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:1921113ac2ad17ec",
+          "sourceBodyHash": "sha256:bdeff04caa42531e",
+          "translatedAt": "2026-12-12T13:38:29.954267+00:00",
           "translationLastCommit": "0ed5a40d",
           "translationLastModified": "2026-10-04T06:24:44+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 44007,
+          "bytes": 44230,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Technology/taiwan-ai-academy.md",
@@ -31779,8 +31777,8 @@
           "sourceContentHash": "sha256:040f2785a0ba186c",
           "sourceBodyHash": "sha256:e277ffd533540e06",
           "translatedAt": "2026-12-12T12:18:54.085911+00:00",
-          "translationLastCommit": "77172bdf",
-          "translationLastModified": "2026-10-10T23:15:27+08:00",
+          "translationLastCommit": "97c9dd93",
+          "translationLastModified": "2026-12-12T21:37:50+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 9432,
@@ -85177,7 +85175,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/law-as-code.md",
+          "translatedFrom": "Society/把法律當程式碼.md",
+          "sourceCommitSha": "8c0cb60094",
+          "sourceContentHash": "sha256:ea7d1f5793d38859",
+          "sourceBodyHash": "sha256:1f5fa946c0f4b87f",
+          "translatedAt": "2026-12-12T13:29:10.605169+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 51378,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/law-as-code.md",
@@ -85307,8 +85318,8 @@
           "sourceContentHash": "sha256:ea7d1f5793d38859",
           "sourceBodyHash": "sha256:1f5fa946c0f4b87f",
           "translatedAt": "2026-12-12T13:26:16.074637+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "97c9dd93",
+          "translationLastModified": "2026-12-12T21:37:50+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 59498,
