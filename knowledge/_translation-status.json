@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T19:49:57+08:00",
-    "zhCommitHead": "e4eda9616d",
+    "lastUpdated": "2026-12-12T20:07:23+08:00",
+    "zhCommitHead": "ddb1e8af0c",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -84,8 +84,8 @@
       },
       "hi": {
         "total_zh": 1241,
-        "fresh": 1196,
-        "stale": 23,
+        "fresh": 1197,
+        "stale": 22,
         "metadata_stale": 9,
         "missing": 13,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1241,
-        "fresh": 1159,
-        "stale": 35,
+        "fresh": 1160,
+        "stale": 34,
         "metadata_stale": 39,
         "missing": 8,
         "orphan": 0
@@ -30693,18 +30693,18 @@
         "hi": {
           "path": "hi/Technology/artificial-intelligence-development-strategy.md",
           "translatedFrom": "Technology/台灣人工智慧發展與未來策略.md",
-          "sourceCommitSha": "b70d6d8c4",
-          "sourceContentHash": "sha256:36a555145d356c00",
-          "sourceBodyHash": "sha256:9929570d1f524d80",
-          "translatedAt": "2026-10-03T22:31:04.183818+00:00",
+          "sourceCommitSha": "b22767fc05",
+          "sourceContentHash": "sha256:712349c439e19c5e",
+          "sourceBodyHash": "sha256:c9bd2279625f6cd9",
+          "translatedAt": "2026-12-12T11:43:50.049580+00:00",
           "translationLastCommit": "3f52b38a",
           "translationLastModified": "2026-10-04T06:39:50+08:00",
           "inferred": false,
-          "footnoteDefs": 41,
-          "bytes": 104380,
+          "footnoteDefs": 42,
+          "bytes": 107807,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (42→41)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Technology/artificial-intelligence-development-strategy.md",
@@ -30741,18 +30741,18 @@
         "de": {
           "path": "de/Technology/artificial-intelligence-development-strategy.md",
           "translatedFrom": "Technology/台灣人工智慧發展與未來策略.md",
-          "sourceCommitSha": "b70d6d8c4",
-          "sourceContentHash": "sha256:36a555145d356c00",
-          "sourceBodyHash": "sha256:9929570d1f524d80",
-          "translatedAt": "2026-10-03T20:27:52.132557+00:00",
+          "sourceCommitSha": "b22767fc05",
+          "sourceContentHash": "sha256:712349c439e19c5e",
+          "sourceBodyHash": "sha256:c9bd2279625f6cd9",
+          "translatedAt": "2026-12-12T11:55:09.404684+00:00",
           "translationLastCommit": "daed62e4",
           "translationLastModified": "2026-10-04T06:16:03+08:00",
           "inferred": false,
-          "footnoteDefs": 41,
-          "bytes": 51765,
+          "footnoteDefs": 42,
+          "bytes": 57576,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (42→41)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -38747,8 +38747,8 @@
           "sourceContentHash": "sha256:445b1ff61706494e",
           "sourceBodyHash": "sha256:41958164070dc6fd",
           "translatedAt": "2026-12-12T10:43:41.152870+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ddb1e8af",
+          "translationLastModified": "2026-12-12T19:49:57+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 17156,
@@ -212549,8 +212549,8 @@
           "sourceContentHash": "sha256:67c8ac0f62b697cc",
           "sourceBodyHash": "sha256:f6a636888c132b54",
           "translatedAt": "2026-12-12T05:00:47+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ddb1e8af",
+          "translationLastModified": "2026-12-12T19:49:57+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 23496,
