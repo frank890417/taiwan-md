@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣機器人產業.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:4702dd502f640592'
-sourceBodyHash: 'sha256:2025d0771f75493c'
-translatedAt: '2026-11-18T12:53:15.946674+00:00'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:7d9e3ed7bc5b3423'
+sourceBodyHash: 'sha256:6adfd64fad6e1f30'
+translatedAt: '2026-12-12T16:04:43.415386+00:00'
 ---
 
 # L'industrie robotique à Taïwan
@@ -114,41 +114,41 @@ Ce calcul semble simple, mais trois problèmes structurels surgissent à l'exéc
 
 Le choix du NCAIR de commencer par l'assistance à domicile pour les personnes âgées est à la fois pragmatique et risqué. Pragmatique, parce que la démographie taïwanaise en a réellement besoin. Risqué, parce qu'il s'agit du défi le plus difficile de l'industrie robotique mondiale — et même le Japon, l'Allemagne et les États-Unis n'ont pas encore de vrai gagnant dans ce domaine.
 
-## Conclusion : Vingt ans pour rattraper une leçon
+## Conclusion : une leçon pour les vingt prochaines années
 
-En 2030, l'objectif du « Plan de promotion de l'industrie des robots intelligents IA » du Yuan exécutif est de faire dépasser à la production nationale **1 000 milliards de dollars taïwanais**.[^10]
+En 2030, l'objectif du « Plan de promotion de l'industrie des robots intelligents par l'IA » du Conseil exécutif est que la **valeur de la production nationale dépasse le billion de NT$**.[^10]
 
-Ce chiffre est ambitieux. Partir du point de départ de 2026 pour atteindre 1 000 milliards en 2030 implique une croissance annuelle de plus de **40 %**. En comparaison, Morgan Stanley prévoit un chiffre d'affaires annuel du marché mondial des robots humanoïdes proche de **5 000 milliards de dollars** d'ici 2050, avec un parc cumulé dépassant **1 milliard d'unités** ; Goldman Sachs, quant à elle, anticipe une taille de marché de **30 à 38 milliards de dollars** pour 2035. Pour Taïwan, décrocher 1 000 milliards de dollars taïwanais sur ce créneau n'est pas impossible, mais cela ne se fera pas tout seul.
+Ce chiffre témoigne d'une grande ambition. Passer du point de départ de 2026 à un billion de NT$ en 2030 implique une **croissance annuelle supérieure à 40 %**. Si l'on compare cela aux prévisions de Morgan Stanley, qui estime le revenu annuel du marché mondial des robots humanoïdes à près de **5 billions de dollars US** d'ici 2050 avec un parc installé dépassant les **1 milliard d'unités**, ou aux prévisions de Goldman Sachs prévoyant un marché de 30 à 38 milliards de dollars US en 2035, il n'est pas impossible pour Taïwan de s'approprier une part de NT$1 billion sur cette piste, mais cela ne se produira pas automatiquement.
 
 Le véritable défi ne réside pas dans le volume total, mais dans la structure.
 
-**Si les 1 000 milliards de l'industrie taïwanaise de la robotique en 2030 proviennent :**
+**Si, en 2030, le billion de NT$ de l'industrie taïwanaise de la robotique provient de :**
 
-- **De la vente de composants à des marques étrangères** → c'est la prolongation de l'ancienne voie ; Taïwan ne fait que transposer le modèle de sous-traitance des semi-conducteurs à la sous-traitance de composants robotiques
-- **De la vente de machines complètes aux marchés étrangers** → c'est la réussite de la nouvelle voie ; Taïwan dispose de ses propres marques et de capacités d'intégration de systèmes
-- **De l'approvisionnement principal de la demande intérieure (médical, soins de longue durée, usines)** → c'est la réussite de la substitution aux importations ; Taïwan transforme sa dépendance externe en autonomie interne
+- La vente de composants à des marques étrangères → Il s'agit d'une extension de l'ancien modèle, où Taïwan ne fait que transposer son mode de fabrication par contrat (EMS) des semi-conducteurs vers les composants robotiques.
+- La vente de machines complètes sur les marchés étrangers → Il s'agit du succès d'une nouvelle voie, où Taïwan possède ses propres marques et sa capacité d'intégration de systèmes.
+- L'approvisionnement principalement destiné à la demande intérieure (santé, soins de longue durée, usines) → Il s'agit du succès d'une substitution aux importations, où Taïwan transforme sa dépendance extérieure en autonomie interne.
 
-Ces trois voies ont des implications politiques radicalement différentes. La première est la plus facile mais offre le plafond le plus bas ; la deuxième est la plus difficile mais promet le rendement potentiel le plus élevé ; la troisième est la plus pragmatique mais ne permet pas d'exporter.
+La signification politique de ces trois voies est totalement différente. La première est la plus facile mais présente le plafond le plus bas ; la deuxième est la plus difficile mais offre les rendements potentiels les plus élevés ; la troisième est la plus pragmatique mais ne permet pas l'exportation.
 
-Les 20 milliards du NCAIR et la vision d'« île technologique » de Lai Ching-te reposent sur un pari : **Taïwan parviendra-t-il, dans les vingt prochaines années, à passer du « milieu et de l'amont de la chaîne d'approvisionnement » au statut d'« intégrateur de systèmes » ?**
+Les NT$20 milliards alloués au NCAIR et la vision de Lai Ching-te sur « l'île technologique » cachent un pari : **Taïwan pourra-t-elle, au cours des vingt prochaines années, passer du statut de « fournisseur en amont ou milieu de chaîne » à celui d'« intégrateur de systèmes »** ?
 
-Cette montée en gamme n'est pas un problème technique, c'est un problème d'organisation, de culture, d'éducation, d'allocation du capital. Ce que Taïwan sait le mieux faire, c'est « mener une chose à la perfection » ; ce qu'il maîtrise le moins, c'est « décider quelle chose entreprendre ». L'industrie de la robotique exige précisément ce second savoir-faire.
+Cette montée en gamme n'est pas un problème technique ; c'est un problème d'organisation, de culture, d'éducation et d'allocation de capital. Ce que Taïwan fait le mieux, c'est « faire une chose de manière excellente » ; ce que Taïwan maîtrise le moins, c'est « décider quelle chose faire ». Or, l'industrie de la robotique exige précisément la seconde compétence.
 
-Y aura-t-il 1 000 milliards en 2030 ? Peut-être. Mais la question plus importante est : dans ces 1 000 milliards, quelle part viendra de « nous avons enfin décidé ce que nous voulons faire », et quelle part viendra de « nous avons mieux exécuté les commandes d'un autre pays » ?
+Y aura-t-il un billion de NT$ en 2030 ? Peut-être. Mais la question la plus importante est la suivante : dans ce billion de NT$, quelle part proviendra du fait que « nous avons enfin décidé ce que nous voulions faire nous-mêmes », et quelle part proviendra du fait que « nous avons mieux exécuté les commandes d'un autre pays » ?
 
-La différence entre ces deux réponses constitue le véritable bulletin de notes de l'industrie taïwanaise de la robotique.
+La différence entre ces deux réponses constituera le véritable bilan de l'industrie taïwanaise de la robotique.
 
 ---
 
 **Lectures complémentaires** :
 
-- [Industrie de l'intelligence artificielle](/fr/technology/artificial-intelligence-industry) — Vue d'ensemble des cinq piliers de l'IA à Taïwan ; la robotique est l'incarnation physique de l'IA, mais « l'intelligence » et « le corps » y restent deux lignes parallèles dans l'industrie
-- [Industrie des semi-conducteurs à Taïwan](/fr/technology/taiwan-semiconductor-industry) — La base de toutes les puces pour la robotique, et pourquoi « puces fortes ≠ robotique forte » dans la logique industrielle
-- [Industrie taïwanaise des drones](/fr/technology/taiwan-drone-industry) — Un autre cas « composants forts, machines complètes faibles », à mettre en parallèle avec la robotique
-- [Crise de la natalité à Taïwan](/fr/society/taiwan-low-birth-rate-crisis) — Pourquoi le NCAIR place les « soins familiaux de longue durée » en priorité ? La réponse est dans la structure démographique
-- [Transformation et montée en gamme de l'industrie taïwanaise](/fr/economy/industrial-transformation-from-manufacturing-to-innovation) — De la sous-traitance à la marque, des composants à l'intégration système, le défi structurel débattu depuis vingt ans
-- [Industrie taïwanaise des machines-outils](/fr/economy/taiwan-machine-tool-industry) — Les 1 500 fabricants de machines de précision de la vallée dorée de Dadu Mountain, racine amont du matériel robotique
-- [Computex : deux des trois grands salons informatiques internationaux ont fermé, il ne reste que celui de Taipei](/fr/technology/computex) — Computex 2026 mise sur l'« IA physique » et l'intelligence incarnée, vitrine annuelle où la chaîne d'approvisionnement taïwanaise passe de l'assemblage de serveurs IA à l'assemblage de robots
+- [Industrie de l'intelligence artificielle](/fr/technology/artificial-intelligence-industry) — Comment les entreprises taïwanaises utilisent l'IA dans la santé, la fabrication et la finance ; le robot est l'IA incarnée, mais l'« intelligence » et le « corps » sont deux lignes parallèles dans l'industrie taïwanaise.
+- [Industrie des semi-conducteurs](/fr/technology/taiwan-semiconductor-industry) — La base de toutes les puces pour les robots, et la logique industrielle selon laquelle « une puce puissante ne signifie pas un robot puissant ».
+- [Industrie taïwanaise des drones](/fr/technology/taiwan-drone-industry) — Un autre exemple de « composants forts, machines complètes faibles », qui peut être comparé à l'industrie de la robotique.
+- [Crise de la dénatalité à Taïwan](/fr/society/taiwan-low-birth-rate-crisis) — Pourquoi le NCAIR place-t-il les « soins de longue durée à domicile » en priorité ? La réponse réside dans la structure démographique.
+- [Transformation et montée en gamme de l'industrie taïwanaise](/fr/economy/industrial-transformation-from-manufacturing-to-innovation) — Passer de la sous-traitance aux marques, des composants à l'intégration de systèmes : un défi structurel évoqué à maintes reprises ces vingt dernières années.
+- [Industrie taïwanaise des machines-outils](/fr/economy/taiwan-machine-tool-industry) — Les 1 500 fabricants de machines de précision de la vallée dorée de Taichung constituent le socle en amont du matériel robotique.
+- [Computex : sur les trois grands salons informatiques internationaux, deux sont passés, le dernier est à Taipei](/fr/technology/computex) — En 2026, Computex met l'accent sur l'« IA physique » et l'intelligence incarnée ; la chaîne d'approvisionnement robotique taïwanaise passe de l'assemblage de serveurs IA à celui de robots.
 
 ## Références
 

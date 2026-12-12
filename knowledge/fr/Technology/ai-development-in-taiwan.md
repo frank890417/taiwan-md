@@ -1,16 +1,16 @@
 ---
-title: "L'ascension de l'État insulaire IA : développement et stratégies futures de l'intelligence artificielle à Taïwan"
-description: "De la révolution AlphaGo à la vague de l'IA générative, comment Taïwan trouve une niche unique dans le domaine de l'intelligence artificielle grâce à sa « stratégie nationale en petite taille »"
+title: "L'essor de l'île de l'IA : Le cadre politique de l'intelligence artificielle à Taïwan"
+description: "De la stupéfaction causée par AlphaGo à la vague de l'IA générative, comment Taïwan utilise sa « petite nation, grande stratégie » pour trouver une position unique dans le domaine de l'intelligence artificielle"
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'Intelligence Artificielle',
-    'politique IA',
-    'semi-conducteurs',
-    'politique technologique',
-    'transformation numérique',
-    'innovation',
+    'Intelligence artificielle',
+    "Politique de l'IA",
+    'Semi-conducteurs',
+    'Politique technologique',
+    'Transformation numérique',
+    'Innovation',
   ]
 subcategory: '人工智慧'
 author: 'Taiwan.md'
@@ -21,13 +21,13 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:96cb23499982b31c'
-sourceBodyHash: 'sha256:b8e8c634da9c1fac'
-translatedAt: '2026-11-17T18:05:22.683751+00:00'
+sourceCommitSha: 'cb9b9dacff'
+sourceContentHash: 'sha256:a7c10594c7b6fcd2'
+sourceBodyHash: 'sha256:9bf66f1bef15c614'
+translatedAt: '2026-12-12T16:14:50.262802+00:00'
 ---
 
-# L'ascension de l'État insulaire IA : développement et stratégies futures de l'intelligence artificielle à Taïwan
+# L'ascension d'une nation de l'IA : le cadre politique de l'intelligence artificielle à Taïwan
 
 ## Aperçu en 30 secondes
 
@@ -299,14 +299,17 @@ La trajectoire de Taïwan montre également une autre dimension : elle tente d'�
 
 ## Conclusion
 
-Du choc d'AlphaGo en 2016 à la généralisation de l'IA générative en 2024, Taïwan a mis moins de dix ans pour construire un écosystème IA couvrant la fabrication de puces, la formation des talents et les applications industrielles. TSMC est le principal fondeur de puces IA pour NVIDIA et d'autres ; l'École d'intelligence artificielle à Taïwan forme des milliers d'ingénieurs et de cadres en exercice depuis 2018. Il existe des cas concrets dans des domaines verticaux tels que l'IA médicale, la fabrication intelligente et la technologie financière.
+De l'impact de la défaite d'AlphaGo en 2016 à la démocratisation de l'IA générative en 2024, Taïwan a réussi, en moins de dix ans, à bâtir un écosystème d'IA couvrant la fabrication de puces, la formation des talents et les applications industrielles. TSMC est le principal fabricant pour les puces d'IA de sociétés telles que NVIDIA ; l'École taïwanaise d'intelligence artificielle forme, depuis 2018, des milliers d'ingénieurs et de managers en activité, tandis que des cas concrets d'application se concrétisent dans des domaines verticaux tels que l'IA médicale, la fabrication intelligente et la fintech.
 
-Cette voie n'est pas parfaite : le manque de talents en recherche IA avancée persiste, les tensions entre la protection des données personnelles et l'ouverture des données ne sont pas résolues, et la vitesse d'industrialisation par l'IA est inégale pour les PME. Cependant, Taïwan a établi une irremplaçabilité dans la chaîne d'approvisionnement grâce à sa base de semi-conducteurs, et elle a trouvé un point d'appui dans la brèche de la compétition technologique sino-américaine en tant que « partenaire démocratique ».
+Ce parcours n'est toutefois pas achevé : la pénurie de chercheurs de haut niveau en IA persiste, la tension entre la protection des données personnelles et l'ouverture des données reste à résoudre, et le rythme d'adoption de l'IA par les PME est inégal. Néanmoins, Taïwan a déjà établi son caractère indispensable dans la chaîne d'approvisionnement de l'IA grâce à ses fondations dans les semi-conducteurs, et parvient à trouver sa place dans les interstices de la compétition technologique entre les États-Unis et la Chine en se positionnant comme un « partenaire démocratique ».
 
 **Lectures complémentaires** :
 
-- [Wu Zheyu (吳哲宇)](/fr/people/che-yu-wu) — Comment les artistes des nouveaux médias maintiennent leur rôle de maître horloger à l'« ère du déluge IA », une perspective créative en dehors de l'industrie de l'IA.
-- [École d'intelligence artificielle à Taïwan](/fr/technology/taiwan-ai-academy) — En regardant la « descente » de Chen Sheng-wei et le financement participatif privé de 180 millions, on voit comment la ligne de production des talents en dehors de la stratégie IA gouvernementale se complète.
+- [Développement de l'IA à Taïwan et stratégies futures : le ticket d'entrée matériel est acquis, où sera la prochaine bataille ?](/fr/technology/artificial-intelligence-development-strategy) — Un article sur les politiques publiques, tandis que l'autre raconte une histoire : entre deux prix Nobel de l'IA en 2024, un repas au marché de nuit de Ningxia et le déficit de Taïwan au niveau logiciel.
+- [L'industrie de l'intelligence artificielle](/fr/technology/artificial-intelligence-industry) — Le point de vue des entreprises : comment les secteurs de la santé, de la fabrication ou de la finance intègrent concrètement l'IA sur le terrain.
+- [TAIDE : 7 milliards de paramètres contre 175 milliards, pourquoi Taïwan doit-elle créer son propre modèle linguistique ?](/technology/TAIDE) — Le modèle linguistique en chinois traditionnel sur lequel mise le NSTC, du lancement du projet en 2023 aux applications telles que Shennong ou les robots parlant le taïwanais.
+- [Wu Che-yu](/fr/people/che-yu-wu) — Comment un artiste de nouveaux médias s'efforce de rester un horloger à l'« ère de l'abondance de l'IA générative », un autre regard de créateur en dehors de l'industrie de l'IA.
+- [École taïwanaise d'intelligence artificielle](/fr/technology/taiwan-ai-academy) — À travers le projet « Descendre du ciel » de Chen Sheng-wei et la levée de fonds de NT$180 millions auprès du public, découvrez comment les lignes de production de talents en dehors de la stratégie IA gouvernementale tentent de combler les lacunes.
 
 ## Références
 
