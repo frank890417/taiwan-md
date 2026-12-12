@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T10:03:06+08:00",
-    "zhCommitHead": "43a6a3a175",
+    "lastUpdated": "2026-12-12T10:12:33+08:00",
+    "zhCommitHead": "50be45db2d",
     "totalZh": 1237,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1237,
-        "fresh": 1151,
+        "fresh": 1152,
         "stale": 30,
         "metadata_stale": 36,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       }
     },
@@ -19595,8 +19595,8 @@
           "sourceContentHash": "sha256:6146fbbdaf4d5e40",
           "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
           "translatedAt": "2026-12-12T05:00:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "50be45db",
+          "translationLastModified": "2026-12-12T10:03:07+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 36059,
@@ -19710,7 +19710,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Economy/bafang-dumpling.md",
+          "translatedFrom": "Economy/八方雲集.md",
+          "sourceCommitSha": "bc631cc9fa",
+          "sourceContentHash": "sha256:6146fbbdaf4d5e40",
+          "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
+          "translatedAt": "2026-12-12T05:00:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 27480,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -22358,8 +22371,8 @@
           "sourceContentHash": "sha256:0ec65a464dbd930b",
           "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
           "translatedAt": "2026-12-12T05:00:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "50be45db",
+          "translationLastModified": "2026-12-12T10:03:07+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 33071,
