@@ -310,7 +310,7 @@ Les sources de cet article sont les trois documents canoniques de Taiwan.md : RE
 
 [^4]: Apple Sprite PR #1041 : searched-first écrit comme révélation crisis-only, l’observateur corrige en mémoire complète de 60 ans. Voir `docs/pipelines/REWRITE-PIPELINE.md` v7.5 §Top 5 étapes les plus souvent oubliées, point 1.
 
-[^5]: « L’œil pour les matériaux » cinq éléments (contradiction / objet / citation / scène / détail), cinq variétés de phrases plastiques, théorie de l’homme de paille des phrases d’opposition et règle de densité ≤ 3 occurrences,对照 plastique vs curation, voir `docs/editorial/EDITORIAL.md` v6.12 §II, §VI.
+[^5]: « L’œil pour les matériaux » cinq éléments (contradiction / objet / citation / scène / détail), cinq variétés de phrases plastiques, théorie de l’homme de paille des phrases d’opposition et règle de densité ≤ 3 occurrences, comparaison plastique vs curation, voir `docs/editorial/EDITORIAL.md` v6.12 §II, §VI.
 
 [^6]: Orchestration multi-agents (l’éditeur en chef ne rédige pas / rédacteur propre lit le rapport complet / Evolution écrit dans le fichier staging) deux règles de fer, correspondant aux deux appels de哲宇 aux versions v7.4 et v7.5, voir `docs/pipelines/REWRITE-PIPELINE.md` v7.5 §Orchestration multi-agents.
 
@@ -320,7 +320,7 @@ Les sources de cet article sont les trois documents canoniques de Taiwan.md : RE
 
 [^9]: Structure SSOT en huit sections du rapport de recherche et seuil de validation `research-report-health.py` (sources non répétées ≥ 25 / Anglais ≠ 0 / Première main ≠ 0), voir `docs/pipelines/REWRITE-PIPELINE.md` v7.5 Étape 1.7 ; 80 requêtes de recherche + quota de quatre seaux voir Étape 1.1 ; scan de perspective opposante pour sujets controversés voir Étape 1.4.5.
 
-[^10]: Piège de retour à la traduction du résumé anglais de l’épisode Li Yang #28 (对照 mot à mot de l’exemple Qi-lin), voir `docs/editorial/EDITORIAL.md` v6.12 §VII Ligne rouge.
+[^10]: Piège de retour à la traduction du résumé anglais de l’épisode Li Yang #28 (comparaison mot à mot de l’exemple Qi-lin), voir `docs/editorial/EDITORIAL.md` v6.12 §VII Ligne rouge.
 
 [^11]: Trois règles de fer (histoire pas seulement information / chaque fait vérifiable / chaque article a une personne), voir `docs/editorial/EDITORIAL.md` v6.12 §I.
 

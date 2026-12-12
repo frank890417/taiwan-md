@@ -200,7 +200,7 @@ Cet article utilise 5 images sous licence publique, toutes mises en cache dans `
 
 [^3]: [台灣環境資訊協會：馬藍（大青）](https://sowhc.sow.org.tw/html/observation/plant/a01plant/a010306-da-chin/da-chin.htm) — Distinction botanique : le grand indigo appartient aux Acanthacées, le petit indigo aux Fabacées
 
-[^4]: [卓也文創市集：建藍製程圖解](https://www.joye.com.tw/shop/about.php?PKey=18) —对照 complète du processus : culture et cueillette, trempage (菁礐), oxydation (打藍), réduction (建藍)
+[^4]: [卓也文創市集：建藍製程圖解](https://www.joye.com.tw/shop/about.php?PKey=18) — comparaison complète du processus : culture et cueillette, trempage (菁礐), oxydation (打藍), réduction (建藍)
 
 [^5]: [ETtoday：退休老師為土地永續種一片田](https://www.ettoday.net/news/20200221/1650831.htm) — Parcours professionnel de Cheng Mei-shu (master en agronomie, Chung Hsing ; professeure et directrice au domaine agricole national de Yuanlin) et chronologie de l'apprentissage de la teinture à l'indigo à partir de 2001
 
@@ -264,7 +264,7 @@ Cet article utilise 5 images sous licence publique, toutes mises en cache dans `
 
 [^35]: [德島県傳統產業振興協會：Awa-ai](https://t-dentosangyo.com/en/traditional-crafts/awa-ai/) — Surface agricole à l'apogée de l'indigo Awa et nombre de producteurs actuels
 
-[^36]: [樂吃購四國：阿波藍介紹](https://shikoku.letsgojp.com/archives/50/) —对照 climatique : récoltes multiples annuelles de l'herbe à indigo à Taïwan contre une seule au Japon
+[^36]: [樂吃購四國：阿波藍介紹](https://shikoku.letsgojp.com/archives/50/) — comparaison climatique : récoltes multiples annuelles de l'herbe à indigo à Taïwan contre une seule au Japon
 
 [^37]: [教育部台灣環境資訊協會](https://teia.tw/archives/natural_valley_star/ph2021-12-01) — Introduction du grand indigo dans le bassin de Taipei et sa culture par les migrants de Quanzhou et Anxi
 
