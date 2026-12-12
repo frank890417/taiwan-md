@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T23:22:37+08:00",
-    "zhCommitHead": "2ea7888352",
+    "lastUpdated": "2026-12-12T23:27:23+08:00",
+    "zhCommitHead": "225fe4b935",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1241,
-        "fresh": 1216,
+        "fresh": 1217,
         "stale": 11,
         "metadata_stale": 7,
-        "missing": 7,
+        "missing": 6,
         "orphan": 0
       },
       "es": {
@@ -76187,8 +76187,8 @@
           "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
           "translatedAt": "2026-12-12T13:51:38.554760+00:00",
-          "translationLastCommit": "35c2cc7e",
-          "translationLastModified": "2026-11-18T19:50:38+08:00",
+          "translationLastCommit": "225fe4b9",
+          "translationLastModified": "2026-12-12T23:22:37+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 57528,
@@ -204417,7 +204417,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/chiang-state-funerals.md",
+          "translatedFrom": "History/兩蔣國喪.md",
+          "sourceCommitSha": "92acc338c8",
+          "sourceContentHash": "sha256:b3e2934d836c7b37",
+          "sourceBodyHash": "sha256:be944967b954e5d1",
+          "translatedAt": "2026-12-12T20:19:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 27642,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
