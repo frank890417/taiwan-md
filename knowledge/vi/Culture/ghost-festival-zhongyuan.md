@@ -92,7 +92,7 @@ Tiết Trung Nguyên nhắc nhở chúng ta rằng hòa bình trên hòn đảo 
 
 [^4]: [Cuộc thi cướp cô trong lễ hội Trung Nguyên Tou-Cheng, Yilan - Chuyn Truyền Nghệ Online](https://magazine.ncfta.gov.tw/News_Content2.aspx?n=1954&s=82476) — Trung tâm Nghệ thống Truyền thống Quốc lập, phân tích ý nghĩa thể thao dân gian và tôn giáo của cướp cô.
 
-[^5]: [Cướp cô Heng-Chun và leo bồng cô - Bản đồ văn hóa tôn giáo Đài Loan](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=91) — Giới thiệu hoạt động cướp cô có số lượng người tham gia nhiều nhất toàn đảo và sự演变 (biến đổi) lịch sử của nó.
+[^5]: [Cướp cô Heng-Chun và leo bồng cô - Bản đồ văn hóa tôn giáo Đài Loan](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=91) — Giới thiệu hoạt động cướp cô có số lượng người tham gia nhiều nhất toàn đảo và sự biến đổi lịch sử của nó.
 
 [^6]: [Lịch sử Tiết Trung Nguyên - Kho lưu trữ ký ức văn hóa quốc gia](https://curation.culture.tw/curation/public?id=1773) — Nền tảng trưng bày trực tuyến của Bộ Văn hóa, khái quát bối cảnh lịch sử của Tiết Trung Nguyên tại Đài Loan.
 

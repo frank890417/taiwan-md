@@ -128,7 +128,7 @@ NET không chỉ là một công ty bán quần áo, mà còn là phương tiệ
 
 [^11]: [Bella: Kinh thời trang: Doanh thu năm của Net đạt 8 tỷ, ổn định vị trí số một Đài Loan](https://www.bella.tw/articles/news/52847/net-sales-growth-8-billion) — Trích dẫn dữ liệu từ Business Weekly, tiết lộ doanh thu NET vượt mốc 8 tỷ vào năm 2024.
 
-[^12]: [LINE Shopping: Doanh thu Net đứng vững ở 5 tỷ, tăng稳步 lên 8 tỷ trong bốn năm](https://buy.line.me/u/article/609832) — Theo dõi đường cong tăng trưởng tài chính gần đây của NET.
+[^12]: [LINE Shopping: Doanh thu Net đứng vững ở 5 tỷ, tăng đều đặn lên 8 tỷ trong bốn năm](https://buy.line.me/u/article/609832) — Theo dõi đường cong tăng trưởng tài chính gần đây của NET.
 
 [^21]: [ETtoday House Cloud: Bá khí Nam Đài! Phân tích chiến lược triển khai cửa hàng mặt phố của thương hiệu thời trang bình dân](https://house.ettoday.net/news/1498536) — Phân tích logic triển khai cửa hàng biểu tượng mặt phố lớn mà NET ưa thích.
 
