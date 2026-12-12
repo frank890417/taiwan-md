@@ -43,10 +43,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/醫療法.md'
-sourceCommitSha: 'f968b88fb5'
-sourceContentHash: 'sha256:65167019e1cc608b'
-sourceBodyHash: 'sha256:3559546ba11e55b0'
-translatedAt: '2026-12-04T23:14:48.014145+00:00'
+sourceCommitSha: '4d313dbbaa'
+sourceContentHash: 'sha256:1baad3152ab15d23'
+sourceBodyHash: 'sha256:a23b59edb8a28a66'
+translatedAt: '2026-12-12T19:27:44.925851+00:00'
 ---
 
 > **Tóm tắt trong 30 giây**: Luật Y tế không quản lý cá nhân bác sĩ (đó là Luật Bác sĩ năm 1943), cũng không quản lý chi trả bảo hiểm y tế (đó là Luật Bảo hiểm Y tế năm 1994), mà quản lý cách thức vận hành của các **bệnh viện, phòng khám và pháp nhân y tế**, bao gồm việc đăng quảng cáo và giải quyết tranh chấp. Văn bản này được công bố toàn văn với 91 điều vào năm 1986; đến năm 2004 đã sửa đổi lớn thành 123 điều để đưa chế độ "pháp nhân y tế" vào áp dụng; năm 2017 sửa Điều 82 nhằm thay đổi trách nhiệm hình sự của bác sĩ thành "điều kiện kép"; và vào tháng 5 năm 2026, tỷ lệ điều dưỡng/bệnh nhân sẽ chính thức được đưa vào luật. Tuy nhiên, sau bốn thập kỷ, thực tế đối mặt với mục tiêu tại Điều 1 là "thúc đẩy sự phát triển lành mạnh của các sự nghiệp y tế" lại rất khắc nghiệt: 83% bệnh viện và 74% giường bệnh thuộc sở hữu tư nhân; tỷ lệ bác sĩ cấp cứu rời bỏ ngành cao gấp hai đến ba lần so với Hoa Kỳ; và làn sóng điều dưỡng nghỉ việc hàng loạt đã đẩy hệ thống đến bờ vực sụp đổ trước khi Quốc hội đưa tỷ lệ điều dưỡng/bệnh nhân vào luật.
@@ -332,17 +332,17 @@ Năm 2019, KOL Lý Khoa Thái Thái (理科太太) đã đăng tải video đậ
 
 Tuy nhiên, nguồn lực thực thi pháp luật luôn không theo kịp số lượng vi phạm. Trong chuyên đề về sự phân bổ nhân lực bác sĩ, tờ _The Reporter_ đã chỉ ra rằng trong vòng ba năm, toàn Đài Loan có thêm khoảng 300 phòng khám tự chi trả mới[^58], tốc độ mở rộng của thị trường thẩm mỹ y khoa vượt xa giới hạn chịu đựng của nhân lực thanh tra. Các nền tảng mạng xã hội như Instagram, Threads, Douyin, Xiaohongshu, mỗi một phương tiện truyền thông mới nổi đều sản sinh ra những biến thể quảng cáo mới. Bộ Y tế và Phúc lợi đã nhiều lần cập nhật "Quy định quản lý việc cung cấp thông tin y tế trên Internet" vào các năm 2017 và 2021, nhưng trong cuộc đua giữa pháp luật và thị trường này, luật pháp vẫn luôn phải chạy đuổi theo sau.
 
-## Hai mặt của y tế vùng sâu vùng xa: Mỗi bác sĩ phục vụ 508 người so với 10.000 người
+## Hai thái cực y tế tại vùng sâu vùng xa: Mỗi bác sĩ phục vụ 508 người so với 10.000 người
 
-Khoản 2 Điều 1 Luật Y tế quy định về việc "phân bổ hợp lý các nguồn lực y tế". Tuy nhiên, tình trạng phân bổ thực tế được thể hiện qua một con số cụ thể:
+Điều 1 của Luật Y tế đã đưa mục tiêu "phân bổ hợp lý các nguồn lực y tế" vào mục đích lập pháp. Tình trạng phân bổ thực tế được thể hiện qua một bộ số liệu:
 
-Trung bình toàn quốc, mỗi bác sĩ phục vụ 508 người. Thế nhưng tại một số thị trấn vùng sâu vùng xa (như Phúc Hưng ở Chương Hóa, Kim Sa hay Kim Ninh ở Kim Môn), dân số mà mỗi bác sĩ phải phục vụ lên tới hơn 10.000 người[^59]. Sự chênh lệch này là **khoảng 20 lần**.
+Trung bình cả nước, mỗi bác sĩ phục vụ 508 người. Tuy nhiên, tại một số thị trấn vùng sâu vùng xa (như Phúc Hưng ở Chương Hóa, Kim Sa và Kim Ninh ở Kim Môn), mỗi bác sĩ phải phục vụ hơn 10.000 dân[^59]. Sự chênh lệch lên tới **khoảng 20 lần**.
 
-Thậm chí còn có những con số cực đoan hơn: xã Sư Đàm thuộc huyện Miêu Lật, xã Đại Phố thuộc huyện Gia Nghĩa, và đảo Ô Khâu thuộc huyện Kim Môn — ba đơn vị hành chính này **hoàn toàn không có bác sĩ** thường trực[^59]. Ngoài ra, còn có 9 thị trấn khác chỉ có duy nhất 1 bác sĩ.
+Những con số còn cực đoan hơn: xã Sư Đàm thuộc huyện Miêu Lật, xã Đại Phố thuộc huyện Gia Nghĩa và đảo Ô Khâu thuộc huyện Kim Môn — ba đơn vị hành chính này **hoàn toàn không có bác sĩ** thường trực[^59]. Ngoài ra, còn có 9 thị trấn chỉ có duy nhất 1 bác sĩ.
 
-Làm thế nào để bù đắp cho y tế vùng sâu vùng xa? Bộ Y tế và Phúc lợi đang thúc đẩy "Kế hoạch nâng cao hiệu quả chi trả y tế tại các khu vực miền núi và hải đảo" (IDS): bao gồm y tế lưu động, phòng khám cố định, phòng khám chuyên khoa, mô hình đặt máy bay tại các đảo, và trung tâm thẩm định chuyển viện đường hàng không. Thêm vào đó là Dự án Bác sĩ công phí — trong giai đoạn từ năm 2016 đến 2025, tổng cộng sẽ tuyển dụng 1.250 bác sĩ công phí, tính đến năm 2022 đã tuyển được 758 người[^59].
+Làm thế nào để bù đắp cho y tế vùng sâu vùng xa? Bộ Y tế và Phúc lợi đã thúc đẩy "Kế hoạch nâng cao hiệu quả chi trả y tế tại các khu vực miền núi và hải đảo" (IDS): bao gồm khám chữa bệnh lưu động, phòng khám cố định, phòng khám chuyên khoa, mô hình đặt máy bay trực thăng tại các đảo, và trung tâm thẩm định chuyển viện đường hàng không. Thêm vào đó là chương trình bác sĩ công phí — trong giai đoạn từ năm 2016 đến 2025, tổng cộng sẽ tuyển dụng 1.250 bác sĩ công phí, tính đến năm 2022 đã tuyển được 758 người[^59].
 
-Tuy nhiên, những phần chưa thể bù đắp hết đang hiển hiện qua tỷ lệ tử vong ở trẻ sơ sinh và trẻ nhỏ. Một cuộc điều tra của tờ The Reporter vào năm 2018 đã phát hiện ra rằng, Đài Đông, Bình Đông và phía nam Hoa Liên là ba khu vực có tỷ lệ tử vong ở trẻ em cao nhất Đài Loan[^60]. Sự thiếu hụt nguồn lực y tế đang tác động trực tiếp lên nhóm dân cư dễ bị tổn thương nhất.
+Tuy nhiên, những phần chưa thể bù đắp hết được phản ánh qua tỷ lệ tử vong ở trẻ sơ sinh và trẻ nhỏ. Một cuộc điều tra của The Reporter vào năm 2018 đã phát hiện ra rằng Đài Đông, Bình Đông và phía nam Hoa Liên là ba khu vực có tỷ lệ tử vong ở trẻ em cao nhất Đài Loan[^60], cho thấy sự thiếu hụt nguồn lực y tế đang tác động trực tiếp lên nhóm dân cư dễ bị tổn thương nhất.
 
 ## Những căng thẳng chưa được tháo gỡ sau bốn thập kỷ
 
