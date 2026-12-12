@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T23:56:03+08:00",
-    "zhCommitHead": "6f31d4d959",
+    "lastUpdated": "2026-12-12T23:56:33+08:00",
+    "zhCommitHead": "9f66123e5a",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1241,
-        "fresh": 1213,
+        "fresh": 1214,
         "stale": 16,
         "metadata_stale": 6,
-        "missing": 6,
+        "missing": 5,
         "orphan": 0
       },
       "fr": {
@@ -40906,8 +40906,8 @@
           "sourceContentHash": "sha256:7d9e3ed7bc5b3423",
           "sourceBodyHash": "sha256:6adfd64fad6e1f30",
           "translatedAt": "2026-12-12T15:52:21.162563+00:00",
-          "translationLastCommit": "1e82da5d",
-          "translationLastModified": "2026-11-18T02:11:45+08:00",
+          "translationLastCommit": "9f66123e",
+          "translationLastModified": "2026-12-12T23:56:03+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 21389,
@@ -67505,8 +67505,8 @@
           "sourceContentHash": "sha256:40d974c188a6880a",
           "sourceBodyHash": "sha256:36398cdf8bf0434e",
           "translatedAt": "2026-12-12T20:19:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9f66123e",
+          "translationLastModified": "2026-12-12T23:56:03+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 28307,
@@ -76168,8 +76168,8 @@
           "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
           "translatedAt": "2026-12-12T14:25:06.220928+00:00",
-          "translationLastCommit": "e69af44d",
-          "translationLastModified": "2026-11-18T21:16:55+08:00",
+          "translationLastCommit": "9f66123e",
+          "translationLastModified": "2026-12-12T23:56:03+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 40028,
@@ -204492,8 +204492,8 @@
           "sourceContentHash": "sha256:b3e2934d836c7b37",
           "sourceBodyHash": "sha256:be944967b954e5d1",
           "translatedAt": "2026-12-12T20:19:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9f66123e",
+          "translationLastModified": "2026-12-12T23:56:03+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 27642,
@@ -204502,7 +204502,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/chiang-state-funerals.md",
+          "translatedFrom": "History/兩蔣國喪.md",
+          "sourceCommitSha": "92acc338c8",
+          "sourceContentHash": "sha256:b3e2934d836c7b37",
+          "sourceBodyHash": "sha256:be944967b954e5d1",
+          "translatedAt": "2026-12-12T20:19:24+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 30953,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/History/chiang-state-funerals.md",

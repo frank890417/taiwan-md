@@ -24,10 +24,10 @@ imageCredit: '台灣人工智慧學校官方'
 imageLicense: 'Fair use editorial commentary on AIA founder portrait'
 imageSource: 'https://aiacademy.tw/swc/'
 translatedFrom: 'Technology/台灣人工智慧學校.md'
-sourceCommitSha: 'e291b98c6'
-sourceContentHash: 'sha256:f80d5de0dc1467d4'
-sourceBodyHash: 'sha256:5ac3c1dc79dee79a'
-translatedAt: '2026-10-03T20:44:06.827025+00:00'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:1921113ac2ad17ec'
+sourceBodyHash: 'sha256:bdeff04caa42531e'
+translatedAt: '2026-12-12T14:25:42.224447+00:00'
 ---
 
 # Escuela de Inteligencia Artificial de Taiwán: La llamada que quedó sin terminar y diez mil ingenieros de IA
@@ -276,28 +276,28 @@ Cai Ming-shun recibió el premio "Gerente 100MVP" en la 18ª edición de _Manage
 
 De 2018 a 2026, AIA tuvo ocho años. Chen Sheng-wei solo estuvo durante los tres primeros.
 
-## La clase que no se hizo
+## La clase que no llegó a impartirse
 
-La llamada del 27 de marzo de 2020 no logró transmitir la idea completa.
+Nadie escuchó la idea completa durante aquella llamada del 27 de marzo de 2020.
 
-Dos días después, Chen Sheng-wei sufrió una caída. Quince días después, falleció. La clase gratuita de programación para todos que quería impartir nunca se realizó.
+Dos días después, Chen Sheng-wei sufrió una caída. Trece días después, falleció. La clase gratuita de programación para todo el mundo que quería impartir nunca llegó a realizarse.
 
-Pero en mayo de 2024, el número de exalumnos de AIA superó los diez mil. En la conferencia de prensa de Cai Ming-shun ya no era necesario mencionar la frase que Chen Sheng-wei repetía: "Para que el mundo vea a Taiwán, hay que pensar en la IA". Durante los últimos seis años, esta frase se ha inscrito en currículums de miles de ingenieros del sector tecnológico taiwanés.
+Sin embargo, en mayo de 2024, el número de alumnos de AIA superó las diez mil personas. En la rueda de prensa, Cai Ming-shun ya no tuvo necesidad de mencionar esa frase que Chen Sheng-wei siempre repetía: «Si quieres que el mundo vea a Taiwán, piensa en la IA». En los últimos seis años, esa frase ha quedado grabada en los currículos de miles de ingenieros dentro del sector tecnológico de Taiwán.
 
-AIA pasó de un campamento intensivo diario de 12 semanas por NT$48,000 a un curso corto de LLM de 3 días y 21 horas por NT$17,000. De ser un líder tecnológico a una difusión industrial. De ser una escuela a una línea de producción de talento.
+AIA ha evolucionado desde un campamento intensivo de tiempo completo de 12 semanas por NT$48,000, hasta cursos cortos de LLM de 3 días y 21 horas por NT$17,000. Desde la formación de líderes técnicos hasta la democratización industrial; de ser una escuela a convertirse en una línea de producción de talento.
 
-La "clase gratuita de programación para todos" que deseaba Chen Sheng-wei no se hizo. Pero otra cosa que quería —que nadie se quedara atrás por no encontrar talento en IA—, eso sí se logró, al menos parcialmente.
+La «clase gratuita de programación para todo el mundo» que Chen Sheng-wei deseaba no se llegó a hacer. Pero la otra cosa que buscaba —«que nadie se quede atrás por no encontrar talento en IA»— está ya a medio camino.
 
-Esa llamada inconclusa dejó una ambición sin terminar y a diez mil personas que alguna vez estuvieron en las aulas de AIA.
+Aquella llamada interrumpida dejó tras de sí un propósito inconcluso y a diez mil personas que alguna vez ocuparon un aula de AIA.
 
 ---
 
-**Lecturas relacionadas**:
+**Lecturas adicionales**:
 
-- [El auge del país insular de la IA: desarrollo de inteligencia artificial y estrategia futura de Taiwán](/es/technology/ai-development-in-taiwan) — Narrativa panorámica de la estructura de política de IA de Taiwán, la disposición industrial, los cinco grandes dominios estratégicos y la cooperación internacional
-- [La vida cotidiana con IA en Taiwán](/es/technology/taiwan-ai-in-daily-life) — Implementación de la IA en escenarios cotidianos como tiendas de conveniencia, hospitales, campos agrícolas y aulas en Taiwán
-- [La industria de semiconductores](/es/technology/taiwan-semiconductor-industry) — Cómo los ingenieros de IA criados por AIA durante ocho años se reincorporan al ecosistema ICT existente de las potencias de semiconductores
-- [Por qué Taiwán necesita su propio repositorio de conocimientos](/es/about/why-taiwan-needs-its-own-knowledge-base) — El director académico Cai Ming-shun dice que la proporción de datos locales en Internet es inferior al 0.1%; este artículo cuantifica esa brecha y discute quién debería escribir la versión
+- [El auge de la nación isla de la IA: el marco de políticas de la inteligencia artificial en Taiwán](/es/technology/ai-development-in-taiwan) — Una visión panorámica del marco de políticas de IA en Taiwán, su despliegue industrial, los cinco campos estratégicos y la cooperación internacional.
+- [El día a día de la IA en Taiwán](/es/technology/taiwan-ai-in-daily-life) — La implementación práctica de la IA en escenarios cotidianos como tiendas de conveniencia, hospitales, campos agrícolas y aulas en Taiwán.
+- [La industria de los semiconductores](/es/technology/taiwan-semiconductor-industry) — Cómo los ingenieros de IA formados por AIA durante ocho años se integran en la cadena de valor de las TIC de esta potencia de los semiconductores.
+- [Por qué Taiwán necesita su propia base de conocimientos](/es/about/why-taiwan-needs-its-own-knowledge-base) — El director administrativo Cai Ming-shun afirma que la proporción de datos locales de Taiwán en el mundo digital es inferior al 0,1%; este artículo cuantifica esa brecha y analiza quién debería documentar estas versiones.
 
 ## Fuente de las imágenes
 
