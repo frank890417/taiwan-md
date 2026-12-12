@@ -30,10 +30,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣邦交國與國際外交.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:94f577de93fb7be3'
-sourceBodyHash: 'sha256:355c426f46da113d'
-translatedAt: '2026-11-07T02:57:24.927170+00:00'
+sourceCommitSha: 'f7bc35f00d'
+sourceContentHash: 'sha256:257c7023229083a9'
+sourceBodyHash: 'sha256:c35f962a7ddb1dec'
+translatedAt: '2026-12-12T20:42:14.930543+00:00'
 ---
 
 # Taiwanische Staatenbeziehungen und internationale Diplomatie: 12 Staaten, 113 Vertretungen, 177 visumfreie Länder
@@ -270,28 +270,29 @@ Selama 12 negara pengakuan tersebut ada, argumen ini tidak dapat bertahan. Oleh 
 
 ```
 12             113            177
-diplomatische Partner    Auslandsvertretungen    visafreie Reiseziele
+Diplomatische    Vertretungen   Länder/Regionen,
+Partner         im Ausland    die visumfrei sind
 ```
 
-12 Länder erkennen die Regierung der Republik China (Taiwan) als „legitime Regierung Chinas“ an[^16].
-113 Auslandsvertretungen vertreten Taiwan weltweit bei praktischen Angelegenheiten[^34].
-177 Länder und Gebiete erkennen die Republik China nicht an, erlauben aber taiwanesischen Staatsbürgern visafreie Einreise, Visa bei Ankunft oder E-Visa[^37].
+12 Staaten erkennen die Regierung der Republik China (Taiwan) als die „legale Regierung Chinas“ an[^16].
+113 Vertretungen weltweit führen praktische Geschäfte im Namen Taiwans aus[^34].
+177 Länder und Regionen ermöglichen taiwanischen Staatsbürgern die Einreise per Visumfreiheit, Visa bei Ankunft oder elektronischem Visum, wobei die große Mehrheit keine diplomatischen Beziehungen zur Republik China unterhält[^37].
 
-Das Europäische Parlament stimmte mit 432 Stimmen für eine Resolution gegen die Resolution 2758[^3]. Als Tsai Ing-wen im Mai 2024 aus dem Amt schied, gab es 12 diplomatische Partner; nach ihrem Amtsende besuchte sie im Oktober auf Einladung das Europäische Parlament. Bonnie Glaser sprach einmal von einem Moment der TSMC-Abhängigkeit. Mark Lambert sagte, die Resolution 2758 habe Taiwan nicht erwähnt.
+Das Europäische Parlament verabschiedete die Resolution 2758 mit 432 Ja-Stimmen gegen 275-Stimmen[^3]. Als Tsai Ing-wen im Mai 2024 ihr Amt niederlegte, gab es noch 12 diplomatische Partner; im Oktober nach ihrem Ausscheiden wurde sie eingeladen, das Europäische Parlament zu besuchen. Bonnie Glaser sagte einmal, dass die Abhängigkeit von TSMC einen Moment lang existierte. Mark Lambert sagte, dass die Resolution 2758 Taiwan nicht erwähnt.
 
-Diese Dinge geschehen gleichzeitig. Es gibt keine einzige Linie namens „Taiwans internationaler Status“.
+All diese Dinge geschehen gleichzeitig. Es gibt keinen einzelnen Begriff namens „der internationale Status Taiwans“.
 
-Wenn es eine gäbe, wäre sie nicht 12, nicht 113, nicht 177, nicht 90 % oder 30 %.
+Falls es ihn gäbe, wäre dieser Status weder die 12, noch die 113, noch die 177, noch 90 % oder 30 %.
 
-Es ist die Distanz zwischen diesen Zahlen.
+Er liegt in der Distanz zwischen diesen Zahlen.
 
 **Weiterführende Literatur**:
 
-- [Taiwans Verteidigung und militärische Modernisierung](/de/society/taiwan-defense-modernization) — Wenn nur noch 12 diplomatische Partner übrig sind, ist militärische Selbstverteidigung der andere Pfeiler, der „nicht 0“ aufrechterhält
-- [Krisen in der Taiwanstraße und Entwicklung der Beziehungen zwischen beiden Seiten der Taiwanstraße](/de/history/taiwan-strait-crises-and-cross-strait-relations) — Wie drei Krisen Taiwans diplomatische Isolation und Sicherheitsängste formten
-- [TSMC](/de/economy/tsmc) — Die materielle Basis des Silberschilds und seine strukturelle Fragilität
-- [Cho Jung-tai](/de/people/cho-jung-tai) — 2026 US-Taiwan-Zölle 32→20→15 % Verlauf + Lai Ching-tes Besuch in Eswatini als Kabinettskoordinator
-- [Taiwan und Eswatini](/de/society/taiwan-eswatini-relations) — Der einzige afrikanische Verbündete unter den 12 diplomatischen Partnern, von der gleichzeitigen Aufnahme diplomatischer Beziehungen 1968 bis zu Lai Ching-tes Besuch 2026: die vollständige 58-Jahres-Geschichte
+- [Taiwans Verteidigung und militärische Modernisierung](/de/society/taiwan-defense-modernization) — Wenn nur noch 12 diplomatische Partner übrig sind, ist die militärische Selbstverteidigung eine weitere Säule, um sicherzustellen, dass man „nicht bei Null“ steht
+- [Die Taiwanstraße-Krise und die Entwicklung der Beziehungen auf beiden Seiten der Taiwanstraße](/de/history/taiwan-strait-crises-and-cross-strait-relations) — Wie drei Krisen die diplomatische Isolation und die Sicherheitsängste Taiwans geformt haben
+- [TSMC](/de/economy/tsmc) — Die materielle Basis des „Silicon Shield“ und seine strukturelle Fragilität
+- [Zhuo Rongtai](/de/people/cho-jung-tai) — Der Verlauf der US-Taiwan-Zölle von 32 % → 20 % → 15 % im Jahr 2026 + Kabinettskoordinator für Lai Ching-tes Besuch in Swastini
+- [Taiwan und Swastini](/de/society/taiwan-eswatini-relations) — Die vollständige Geschichte von 58 Jahren, von der Aufnahme diplomatischer Beziehungen am selben Tag im Jahr 1968 bis hin zu Lai Ching-tes Besuch im Jahr 2026 – der einzige verbleibende afrikanische Staat unter den 12 diplomatischen Partnern
 
 ## Quellenangaben
 

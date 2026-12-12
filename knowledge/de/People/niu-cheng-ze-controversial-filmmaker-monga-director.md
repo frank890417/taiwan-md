@@ -1,6 +1,6 @@
 ---
 title: 'Niu Cheng-ze'
-description: 'Ein 1966 geborener Kinderstar aus einem Militärdorf, der mit „Der Clown“ im Alter von 11 Jahren in die Branche einstieg und später an Werken wie „A Time to Live“ von Hou Hsiao-hsien mitwirkte. Nach seinem Wechsel vom Schauspieler zum Regisseur bewies er sein Talent 2010 mit dem Erfolg von „Monga“. Doch während er auf dem Höhepunkt seines Ruhms stand, stürzte ihn ein Sexualdelikt im Jahr 2018 in jahrelange Rechtsstreitigkeiten und überschattete seine Karriere.'
+description: 'Der 1966 in Taipeh geborene Niu Cheng-ze begann im Alter von 9 Jahren seine Karriere als Kinderstar, spielte in Filmen wie „The Story of Ah-Bi“ mit und wurde später Regisseur. Sein Film „A Brighter Summer Day“ (Monga) war ein großer Erfolg. Nach einer Verurteilung wegen sexueller Nötigung gegenüber einer Mitarbeiterin im Jahr 2018 trat er 2021 seinen Strafvollzug an und wurde im Januar 2025 auf Bewährung entlassen.'
 date: 2026-03-19
 category: 'People'
 tags: ['Niu Cheng-ze', 'Regisseur', 'Schauspieler', 'Monga', 'Kontroverse']
@@ -12,148 +12,102 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/鈕承澤.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:12d3122bbe1c03b4'
-sourceBodyHash: 'sha256:decf157a216cec86'
-translatedAt: '2026-10-15T20:18:07+08:00'
+sourceCommitSha: 'bf144af686'
+sourceContentHash: 'sha256:ed2e7615adf7bcad'
+sourceBodyHash: 'sha256:5f58e2f339079c25'
+translatedAt: '2026-12-13T05:11:43+08:00'
 ---
 
 # Niu Cheng-ze: Ein Filmemacher zwischen Talent und Kontroversen
 
-Von „Monga“ bis „Military Strike“ hat Niu Cheng-ze durch seinen starken persönlichen Stil eine Position in der Filmwelt erlangt; seine Werke behandeln oft sensible Themen der taiwanischen Gesellschaft. Im Jahr 2018 verknüpften die Vorwürfe eines Sexualdelikts und das anschließende Urteil seinen Namen mit der #MeToo-Welle in Taiwan, was sein Ende als Entertainer bedeutete.
+Von „Monga“ bis „Military Strike“ hat Niu Cheng-ze durch seinen starken persönlichen Stil eine Position in der Filmwelt erlangt; seine Werke behandeln häufig sensible Themen der taiwanesischen Gesellschaft. Im Jahr 2018 wurde er wegen sexueller Belästigung einer weiblichen Crewmitarbeiterin angeklagt, und nach einem rechtskräftigen Schuldspruch im Jahr 2021 wurde seine Karriere unterbrochen.
 
-## Ein Karrierestart als Kinderstar
+## Karrierestart als Kinderstar
 
-Niu Cheng-ze wurde am 22. Mai 1966 in Taipeh geboren. Sein Vater, Niu Yong-ye, war ein Veteran, seine Mutter eine Hausfrau. Er wuchs in einem Militärdorf (Jun Cun) auf und zeigte schon früh sein schauspielerisches Talent.
-
-Im Alter von 11 Jahren nahm Niu 1977 am Film „Der Clown“ (Xiao Chou) teil und trat damit offiziell in die Unterhaltungsbranche ein. Sein Image als Kinderstar war bei den Zuschauern sehr beliebt, was zu weiteren Filmrollen führte und ihn zu einem der bekannten Kinderstars der 1970er Jahre machte.
-
-Die Erfahrungen aus seiner Zeit als Kinderstar boten ihm eine wertvolle Grundlage für seine spätere Karriere als Regisseur; er lernte bereits in jungen Jahren die verschiedenen Aspekte der Filmproduktion im Studio kennen und entwickelte ein feines Gespür für die Kamera.
+Niu Cheng-ze wurde 1966 in Taipeh geboren und wuchs in den Wohnanlagen der Jiahe-Neudorf-Militärfamilien in der Yongchun Street in Taipeh auf. Bereits im Alter von 9 Jahren trat er in die Unterhaltungsbranche ein und trat in jungen Jahren als Kinderstar in Fernsehproduktionen und Filmen auf. [^1][^2]
 
 ## Die 1980er Jahre als Schauspieler
 
-Nach seinem Eintritt ins Erwachsenenalter setzte Niu seine Arbeit als Schauspieler fort und wirkte in Werken von Regisseuren wie [Hou Hsiao-hsien](/de/people/hou-hsiao-hsien/) mit, darunter „Lian Lian Feng Chen“ (A Time to Live). Er war ein wichtiger Akteur der taiwanesischen New-Cinema-Bewegung.
+Das Jahr 1983 markierte seinen Wendepunkt: Er spielte den jungen Bi Chu-jia in dem von Chen Kun-hou inszenierten Film „The Story of Ah-Bi“ (小畢的故事) und wurde für die 20. Golden Horse Awards als bester Nebendarsteller nominiert. Im selben Jahr spielte er den jungen A-Ching in [Hou Hsiao-hsien](/de/people/hou-hsiao-hsien/)'s „The Terrorizers“ (風櫃來的人). „The Story of Ah-Bi“ wird oft als eines der Pionierwerke des taiwanesischen New Cinema betrachtet. [^1][^3]
 
-Unter der Anleitung von [Hou Hsiao-hsien](/de/people/hou-hsiao-hsien/) lernte er die Essenz der Filmkunst kennen, was seinen späteren kreativen Stil tiefgreifend beeinflusste. Er begann, über die tiefere Bedeutung des Films nachzudenken, der weit über reine kommerzielle Unterhaltung hinausging.
+1989 wurde er für seine Rolle in „Banana Island“ (香蕉天堂) als bester Hauptdarsteller bei den 26. Golden Horse Awards nominiert. [^1]
 
-Die schauspielerische Erfahrung der 1980er Jahre ermöglichte es Niu, solide Techniken zu erwerben und – was noch wichtiger war – ein erstklassiges Verständnis für den gesamten Produktionsprozess eines Films zu entwickeln.
+## Engagement im Fernsehen
 
-## Erfolgreicher Wandel zum Fernsehen
+In den 1990er Jahren trat Niu Cheng-ze in zahlreichen Fernsehserien auf, darunter „Justice Pao“ (包青天) und „Taiwanese Paranormal Events“ (台灣靈異事件). Ab dem Jahr 2000 begann er mit der eigenen Regiearbeit und produzierte die Miniserie „Xiao Guang“ (曉光), bei der er gleichzeitig Regie führte und mitspielte. Später wurde seine Idol-Serie „I am in Kenting* Sunny Weather“ (我在墾丁*天氣晴) für die 43. Golden Bell Awards in der Kategorie Regie für Drama-Programme nominiert. [^1]
 
-In den 1990er Jahren verlagerte Niu seinen Fokus auf das Fernsehen und inszenierte Werke wie „Taiwan Supernatural Events“, die bei den Zuschauern auf positive Resonanz stießen. Diese Arbeiten zeigten sein tiefes Verständnis der lokalen taiwanischen Kultur.
+## Wechsel zum Großfilm
 
-Er war besonders geschickt darin, Suspense- und Thriller-Genres zu behandeln und einen einzigartigen visuellen Stil zu kreieren. Diese Fernsehproduktionen halfen ihm, ein stabiles Publikum aufzubauen und Regieerfahrung zu sammeln.
-
-Der Erfolg im Fernsehen festigte Nius Ruf in der Medienbranche und verschaffte ihm die Ressourcen und Kontakte, die er für seinen späteren Vorstoß in die Kinowelt benötigte.
-
-## Beginn der Regiekarriere
-
-Im Jahr 2000 markierte sein Regiedebüt mit dem Film „Ai Sha“ (The Love of Death) den offiziellen Beginn seiner Karriere als Regisseur. Obwohl das Werk kommerziell eher verhalten abschnitt, bewies es sein Potenzial als Filmemacher.
-
-„Ai Sha“ behandelte komplexe Fragen der menschlichen Natur und zeigte Nius Interesse an den dunklen Seiten des Menschseins – ein Stilmerkmal, das sich in seinen späteren Arbeiten weiterentwickelte.
-
-Die Erfahrung seines ersten Regieprojekts lehrte ihn die Komplexität der Filmproduktion und bestärkte ihn in seinem Entschluss, als Regisseur zu arbeiten.
+Niu Cheng-zes erster Spielfilm war „Survival of the Fittest“ (情非得已之生存之道). Dieser Film gewann den FIPRESCI-Preis der internationalen Filmkritiker bei den Golden Horse Awards sowie den Nempac Asian Film Award des Rotterdam International Film Festival. Für diesen Film wurde er zudem als bester Hauptdarsteller beim Taipeh Film Award ausgezeichnet. [^1]
 
 ## Der große Erfolg von „Monga“
 
-Im Jahr 2010 wurde Nius Film „Monga“ zu seinem Meisterwerk. Dieser Jugend-Gangsterfilm, der im Wanhua-Viertel der 1980er Jahre spielt, feierte einen riesigen Erfolg.
+Im Jahr 2010 wurde Niu Cheng-zes Film „Monga“ (艋舺) zu seinem repräsentativen Werk als Regisseur. Dieser Jugend-Gangsterfilm, der im Wanhua der 1980er Jahre spielt, feierte einen enormen Erfolg.
 
-Der Film besetzte junge Talente wie Mark Chao (Zhao You-ting), Ethan Juan (Ruan Jing-tian) und Feng Xiao-yue und erzählte die Geschichte des Aufwachsens von Jugendlichen in einem kriminellen Umfeld. Der visuelle Stil war intensiv und die emotionale Wirkung stark.
+Der Film vereinte junge Schauspieler wie Mark Chao (Zhao Youting), Ethan Juan (Ruan Jing-tian) und Feng Xiao-yue und beschrieb das Aufwachsen von Jugendlichen in einem kriminellen Milieu. Der visuelle Stil des Films ist intensiv und emotional sehr mitreißend.
 
-„Monga“ spielte über 200 Millionen NT$ ein und war der erfolgreichste lokale Film des Jahres. Mit diesem Werk etablierte Niu seine bedeutende Position in der taiwanischen Filmindustrie.
+„Monga“ spielte an den taiwanesischen Kinokassen über 200 Millionen NT$ ein. [^4] Dieses Werk festigte Niu Cheng-zes bedeutende Stellung in der taiwanesischen Filmindustrie.
 
-## Die tiefgründige Erkundung in „Military Strike“
+## Die tiefgründige Auseinandersetzung in „Military Strike“
 
-Der Film „Military Strike“ (Jun Zhong Le Yuan) aus dem Jahr 2014 ist ein weiteres wichtiges Werk von Niu, das das sensible Thema der Militär-Komfortstationen behandelt und sein Interesse an historischen Fragen zeigt.
+Der 2014 erschienene Film „Military Strike“ (軍中樂園) ist ein weiteres wichtiges Werk von Niu Cheng-ze. Der Film behandelt das sensible Thema der Militärbordelle und zeigt sein Interesse an historischen Fragestellungen.
 
-Das Werk wagte es, Tabuthemen der taiwanischen Geschichte anzusprechen, was gesellschaftliche Diskussionen auslöste. Niu behandelte komplexe moralische Fragen mit einer feinsinnigen Methodik, was seine Reife als Regisseur unterstrich.
+Das Werk greift mutig Tabuthemen der taiwanesischen Geschichte auf und löste gesellschaftliche Diskussionen aus. Niu Cheng-ze behandelte komplexe moralische Fragen mit einer feinsinnigen Methodik, was seine Reife als Regisseur unterstrich.
 
-„Military Strike“ erhielt mehrere Nominierungen beim Golden Horse Award und bewies, dass Niu nicht nur kommerzielle Filme drehen konnte, sondern auch die Fähigkeit besaß, künstlerisch anspruchsvolle Themen zu bearbeiten.
+„Military Strike“ erhielt mehrere Nominierungen bei den Golden Horse Awards, was bewies, dass Niu Cheng-ze nicht nur kommerzielle Filme drehen kann, sondern auch die Fähigkeit besitzt, künstlerisch anspruchsvolle Themen zu bearbeiten.
 
 ## Filmstil und Themen
 
-Nius Filme zeichnen sich durch einen starken persönlichen Stil aus und befassen sich oft mit den dunklen Seiten und Tabus der taiwanischen Gesellschaft. Er scheut keine Kontroversen und zeigt mutig die Komplexität des Sozialgefüges.
+Die Filme von Niu Cheng-ze zeichnen sich durch einen starken persönlichen Stil aus und untersuchen häufig die Schattenseiten sowie Tabuthemen der taiwanesischen Gesellschaft. Er scheut Kontroversen nicht und zeigt mutig die Komplexität des Sozialgefüges.
 
-Seine Werke tragen oft eine starke nostalgische Note, insbesondere ein Rückblick auf die taiwanische Gesellschaft der 1980er Jahre. Diese Nostalgie spiegelt seine eigene Biografie wider.
+Seine Werke tragen oft eine starke nostalgische Note, insbesondere beim Rückblick auf die taiwanesische Gesellschaft der 1980er Jahre. Diese Nostalgie spiegelt seine persönlichen prägenden Erfahrungen wider.
 
-Niu versteht es, eine dichte emotionale Atmosphäre zu schaffen; seine Filme sind stets von Spannung und Konflikten geprägt, was seinen Werken eine starke visuelle Wucht verleiht.
+Niu Cheng-ze versteht es, eine intensive emotionale Atmosphäre zu schaffen; seine Filme sind stets voller Spannung und Konflikten. Dieser Stil verleiht seinen Werken eine starke visuelle Wucht.
 
-## Beobachtungen der taiwanischen Gesellschaft
+## Beobachtungen der taiwanesischen Gesellschaft
 
-Nius Arbeiten reflektieren oft den Wandel und die Probleme der taiwanischen Gesellschaft; er nutzt das Kino, um gesellschaftliche Veränderungen zu dokumentieren. Von der Kultur der Militärdörfer bis hin zur Urbanisierung sind dies zentrale Themen seines Interesses.
+Die Arbeiten von Niu Cheng-ze spiegeln oft den Wandel und die Probleme der taiwanesischen Gesellschaft wider; er nutzt das Kino, um den Wandel der Ära zu dokumentieren. Von der Kultur der Militärwohnanlagen bis hin zur Stadtentwicklung sind dies Themen, denen er sich widmet.
 
-Ein besonderes Augenmerk legt er auf die Lebensbedingungen marginalisierter Gruppen, darunter Gangmitglieder, Soldaten und Sexarbeiter. Diese Charaktere erhalten unter seiner Kamera eine menschliche Würde.
+Besonders interessiert er sich für die Lebensbedingungen marginalisierter Gruppen, darunter Gangmitglieder, Soldaten und Sexarbeiter. Diese Charaktere erhalten unter seiner Kamera eine menschliche Würde.
 
-Niu vertritt die Ansicht, dass Filme die gesellschaftliche Realität widerspiegeln sollten, anstatt schwierige Fragen zu vermeiden. Diese kreative Philosophie verleiht seinen Werken eine soziologische Bedeutung.
+Niu Cheng-ze vertritt die Ansicht, dass Filme die gesellschaftliche Realität widerspiegeln sollten und schwierige Fragen nicht vermeiden dürfen. Diese kreative Philosophie verleiht seinen Werken eine soziologische Bedeutung.
 
 ## Zusammenarbeit mit Schauspielern
 
-Niu besitzt ein Talent dafür, neue Schauspieler zu entdecken und zu fördern; Stars wie Mark Chao und Ethan Juan in „Monga“ erlebten unter seiner Regie ihren Durchbruch. Er verfügt über einen scharfen Blick für das Casting.
+Niu Cheng-ze besitzt das Talent, neue Schauspieler zu entdecken und zu fördern; Darsteller wie Mark Chao und Ethan Juan in „Monga“ erlebten unter seiner Anleitung ihren Durchbruch. Er verfügt über einen scharfen Blick für das Casting.
 
-Er verlangt von seinen Schauspielern eine vollständige Hingabe an die Rolle und lässt sie oft tiefgehende Charakterstudien durchführen. Diese strengen Anforderungen führen dazu, dass die Darstellungen in seinen Filmen sehr überzeugend wirken.
+Er verlangt von seinen Schauspielern ein vollständiges Eintauchen in die Rolle und lässt sie oft eine tiefgehende Charaktervorbereitung durchlaufen. Diese strengen Anforderungen führen dazu, dass die schauspielerischen Leistungen in seinen Werken sehr überzeugend sind.
 
-Die Zusammenarbeit zwischen Niu und seinen Schauspielern ist meist eng; er betrachtet Regisseure und Schauspieler als kreative Partner, die gegenseitiges Vertrauen und Kooperation benötigen.
+Die Zusammenarbeit zwischen Niu Cheng-ze und seinen Schauspielern ist meist sehr eng; er betrachtet Regisseure und Schauspieler als kreative Partner, die gegenseitiges Vertrauen und Kooperation benötigen.
 
 ## Der Sexualdelikt-Fall 2018
 
-Im Jahr 2018 wurde Niu beschuldigt, eine Mitarbeiterin sexuell belästigt zu haben, was großes öffentliches Aufsehen erregte. Dieses Ereignis veränderte seinen Lebensweg und sein gesellschaftliches Ansehen grundlegend.
+Am 23. November 2018 lud Niu Cheng-ze, der als Regisseur des Films „Running Horse“ (跑馬) tätig war, Crewmitglieder zu einer Versammlung in seine Wohnung ein. Nachdem die anderen Gäste gegangen waren, verging er sich an einer weiblichen Mitarbeiterin. Das Opfer erstattete Anzeige, woraufhin die Staatsanwaltschaft Taipeh ihn 2019 wegen des Vergehens der erzwungenen sexuellen Handlung anklagte. Während des Verfahrens bestritt er die Tat und behauptete, fälschlicherweise angenommen zu haben, das Gegenüber habe Interesse an ihm; das Gericht wies dies jedoch zurück. [^5][^6]
 
-Während des Verfahrens traten weitere Opfer hervor, was die Schwere der Problematik verdeutlichte. Diese Anschuldigungen fügten seinem Ruf und seiner Karriere einen verheerenden Schlag zu.
-
-Das Bezirksgericht Taipeh sprach Niu im ersten Instanz im April 2020 schuldig und verhängte eine Freiheitsstrafe von vier Jahren; das Hohe Gericht in Taiwan bestätigte das Urteil im Dezember 2020 in der zweiten Instanz; der Oberste Gerichtshof wies die Berufung im September 2021 zurück, womit das Urteil rechtskräftig wurde[^1]. Dieses rechtskräftige Urteil bestätigte seine Straftaten und beendete seine Karriere als Entertainer.
-
-## Auswirkungen auf die taiwanische Medienbranche
-
-Der Fall Niu löste in der taiwanischen Film- und Fernsehbranche eine Reflexion über Geschlechtergerechtigkeit und sexuelle Belästigung am Arbeitsplatz aus, was zur Einrichtung und Verbesserung entsprechender Systeme beitrug.
-
-Das Ereignis veranlasste die Gesellschaft auch dazu, das Problem der Machtungleichheit in der Unterhaltungsindustrie neu zu bewerten, was die Entwicklung der #MeToo-Bewegung in Taiwan vorantrieb.
-
-Die Branche begann, bessere Beschwerdemechanismen und Schutzmaßnahmen zu etablieren, um ähnliche Vorfälle in Zukunft zu verhindern.
+Das Bezirksgericht Taipeh verurteilte ihn am 14. April 2020 zu einer Freiheitsstrafe von vier Jahren. Das Hohe Gericht in Taipeh wies die Berufung am 2. Dezember desselben Jahres ab, und der Oberste Gerichtshof wies die Revision am 29. September 2021 zurück, womit das Urteil rechtskräftig wurde. [^5][^6][^8] Er trat am 30. November 2021 seinen Strafvollzug im Gefängnis von Hualien an und wurde im Januar 2025 auf Bewährung entlassen, wobei er während der Bewährungszeit der Aufsicht unterliegt. [^7]
 
 ## Neubewertung der Werke
 
-Nach dem Fall Niu wurden auch seine früheren Werke neu bewertet. Zuschauer und Kritiker begannen, diese Filme aus einer anderen Perspektive zu betrachten.
+Nach dem Vorfall um Niu Cheng-ze stehen auch seine früheren Werke vor einer Neubewertung. Zuschauer und Kritiker beginnen, diese Filme aus verschiedenen Perspektiven zu betrachten.
 
-Einige argumentieren, dass künstlerische Werke getrennt vom persönlichen Verhalten des Schöpfers bewertet werden sollten, während andere meinen, dass der Charakter des Urhebers den Wert des Werkes beeinflusst.
+Einige sind der Meinung, dass künstlerische Werke getrennt vom persönlichen Verhalten des Schöpfers zu bewerten seien, während andere argumentieren, dass der Charakter des Urhebers den Wert des Werkes beeinflusst.
 
-Diese Diskussion spiegelt die gesellschaftliche Auseinandersetzung mit dem Verhältnis von Kunst und Moral wider – ein zentrales Thema der zeitgenössischen Kultur.
-
-## Auswirkungen auf die Opfer
-
-Die Straftaten von Niu verursachten den Opfern schwere psychische und physische Traumata, was der Aspekt ist, der im gesamten Vorfall die meiste Aufmerksamkeit verdient.
-
-Die Gesellschaft begann, den Rechten der Opfer mehr Bedeutung beizumessen, einschließlich Unterstützung in Form von rechtlicher Hilfe und psychologischer Beratung.
-
-Dieser Fall mahnt die Gesellschaft auch dazu, bessere Mechanismen zur Prävention und Bewältigung von sexualisierter Gewalt zu schaffen.
-
-## Rechtsweg und soziale Gerechtigkeit
-
-Das Gerichtsverfahren im Fall Niu zeigte die Art und Weise auf, wie das taiwanische Justizsystem mit Fällen von sexualisierter Gewalt umgeht, und spiegelte das Streben der Gesellschaft nach Gerechtigkeit wider.
-
-Obwohl das Urteil den Opfern ein gewisses Maß an Gerechtigkeit verschaffte, löste es auch Diskussionen darüber aus, ob die Straflänge angemessen sei.
-
-Der Fall hat in der taiwanischen Gesellschaft eine tiefgreifende Debatte über die Beziehung zwischen „Talent“ und „Charakter“ angestoßen und dient seither als Referenzfall für die Ausbildung zur sexuellen Sicherheit am Arbeitsplatz in der Medienbranche.
-
-## Lehren für die taiwanische Filmwelt
-
-Der Fall Niu bot der taiwanischen Filmwelt wichtige Lehren und veranlasste die Branche, das Arbeitsumfeld und die Unternehmenskultur zu überprüfen.
-
-Die Filmwelt begann, strengere Verhaltenskodizes und Aufsichtsmechanismen einzuführen, um die Sicherheit und Würde aller Mitarbeiter zu gewährleisten.
-
-Das Ereignis erinnerte die Branche auch daran, dass sie eine größere soziale Verantwortung tragen muss und nicht nur kommerziellen Interessen nachgehen darf, während moralische Grundwerte vernachlässigt werden.
-
-Der Fall Niu markiert einen wichtigen Wendepunkt in der taiwanischen Medienlandschaft. Sein Talent brachte einst herausragende Werke hervor, doch seine Straftaten mahnen die Gesellschaft an die Bedeutung von Macht und Verantwortung. Dieser Fall wird die Entwicklung der taiwanischen Medienbranche weiterhin beeinflussen und die gesamte Industrie dazu bewegen, ein gesünderes und sichereres Arbeitsumfeld zu schaffen.
+Diese Diskussion spiegelt die gesellschaftliche Reflexion über das Verhältnis von Kunst und Moral wider und ist ein wichtiges Thema der zeitgenössischen Kultur.
 
 ## Referenzen
 
-[^1]: Yutuan Media: 〈Urteil des Obersten Gerichtshofs im Sexualdelikt-Fall Niu Cheng-ze rechtskräftig: Vier Jahre Freiheitsstrafe〉, https://taronews.tw/, September 2021
+[^1]: [Niu Cheng-ze — Chinesische Wikipedia](https://zh.wikipedia.org/wiki/%E9%88%95%E6%89%BF%E6%BE%A4) — Biografie, Liste der Theater- und Filmwerke, Auszeichnungen und Nominierungen
 
-[^2]: Rechtliches Informationssystem des Justizministeriums: Urteil im Sexualdelikt-Fall Niu Cheng-ze, https://judgment.judicial.gov.tw/
+[^2]: [【Wenn der Applaus ertönt】Aufbruch des neuen Kinos: Regisseur Dou bezeugt die Wiederbelebung des nationalen Films — TVBS News](https://news.tvbs.com.tw/entertainment/66324) — Interview aus dem Jahr 2011, erwähnt seinen Debüt als 9-Jähriger
 
-[^3]: Central News Agency (CNA): 〈Niu Cheng-ze wegen Verdachts auf Sexualdelikt vom Bezirksgericht Taipeh in erster Instanz zu vier Jahren verurteilt〉, https://www.cna.com.tw/, April 2020
+[^3]: [The Story of Ah-Bi — Chinesische Wikipedia](https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%95%A2%E7%9A%84%E6%95%85%E4%BA%8B_%28%E9%9B%BB%E5%BD%B1%29) — Besetzung, Nominierungen und Einordnung in den New Taiwan Cinema
 
-[^4]: Gender Equality Policy der Film- und Fernsehindustrie des Kulturministeriums, https://www.moc.gov.tw/
+[^4]: [Monga (Film) — Chinesische Wikipedia](https://zh.wikipedia.org/wiki/%E8%89%8B%E8%88%BA_%28%E9%9B%BB%E5%BD%B1%29) — Einspielergebnis mit NT$260 Millionen angegeben
 
-[^5]: Women's New Knowledge Foundation: Advocacy-Material zur #MeToo-Bewegung in der taiwanischen Gesellschaft, https://www.awakening.org.tw/
+[^5]: [Niu Cheng-ze wegen Sexualdelikts angeklagt, erstinstanzlich 4 Jahre Haft — Central News Agency](https://www.cna.com.tw/news/firstnews/202004145004.aspx) — Urteil des Bezirksgerichts Taipeh vom 14. April 2020 und Feststellung der Tatsachen
 
-[^6]: Wikipedia-Eintrag „Niu Cheng-ze“, https://zh.wikipedia.org/zh-tw/%E9%88%95%E6%89%BF%E6%BE%A4
+[^6]: [Niu Cheng-ze verging sich an Crewmitarbeiterin, 4 Jahre Haft rechtskräftig — Central News Agency](https://www.cna.com.tw/news/firstnews/202109290187.aspx) — Der Oberste Gerichtshof wies die Berufung am 29. September 2021 ab; Rückblick auf die Gründe der zweiten Instanz
+
+[^7]: [Niu Cheng-ze auf Bewährung entlassen! Nach 1149 Tagen Gefängnis verlässt er das Gefängnis Hualien — ETtoday](https://www.ettoday.net/news/20250121/2896826.htm) — Haftbeginn, Bewährungsentscheidung und Aufsichtspflicht
+
+[^8]: [Niu Cheng-ze wegen Sexualdelikts gegen Assistentin angeklagt, zweite Instanz bestätigt 4 Jahre Haft — PTS News](https://news.pts.org.tw/article/502579) — Das Hohe Gericht wies die Berufung am 2. Dezember 2020 ab

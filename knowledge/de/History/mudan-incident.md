@@ -21,10 +21,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: '8bbc79579'
-sourceContentHash: 'sha256:e3a69cb47c1a8036'
-sourceBodyHash: 'sha256:9bc4997f79b02b1f'
-translatedAt: '2026-09-12T12:53:10+08:00'
+sourceCommitSha: 'f2e8825356'
+sourceContentHash: 'sha256:977021b4202a6bc2'
+sourceBodyHash: 'sha256:1e71abc48690e198'
+translatedAt: '2026-12-12T21:07:17.125725+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Im Jahr 1874 landete Japan unter dem Vorwand der Ermordung von Ryukyu-Seefahrern auf Taiwan. Der Konflikt erreichte seinen Höhepunkt im alten Schlachtfeld von Steinhöhlen und endete mit der Zahlung von 500.000 Taels Silber durch die Qing-Regierung, welche Japans „humanitäres Eingreifen“ anerkannte. Dieses Ereignis beendete die doppelte Loyalität Ryukyus und zwang die Qing-Regierung zur Eröffnung der „Bergwanderung und Beruhigung der Stämme“, wodurch Taiwan offiziell auf die Bühne einer modernen Verwaltung gestellt wurde.
@@ -44,19 +44,18 @@ Ryukyu ist ein Vasallenstaat der Qing-Dynastie; Japan hat kein Recht auf Einmisc
 Der Vorfall wird als lokaler Konflikt betrachtet, der eine friedliche Beilegung erfordert | Der Vorfall wird als Gelegenheit zur imperialen Expansion und territorialen Festigung gesehen
 ```
 
-## Die Schlacht von Steinhöhlen: Der letzte Widerstand der Söhne Aluku
+## Die Schlacht von Shimen: Der letzte Widerstand von Aluku und seinem Sohn
 
-Am 22. Mai 1874 wurde die Kriegsführung im Steinhöhlen-Tal (macacukes) entfacht. Die Topographie war gefährlich, mit steilen Klippen auf beiden Seiten, die einen natürlichen Durchgang bildeten. Der Stammesführer Aluku und sein Sohn A-luk führten ihre Leute in einem blutigen Kampf gegen das japanische Heer, das moderne Waffen besaß, unter Bevorzugung des Geländevorteils und von Feuerwaffen [^6]. Obwohl die indigenen Völker tapfer kämpften, wurden sie letztendlich durch die Artillerie und die zahlenmäßige Überlegenheit der japanischen Truppen in Steinhöhlen besiegt. Aluku und sein Sohn fielen beide im Kampf [^6].
+Am 22. Mai 1874 entbrannten die Kampfhandlungen in der Shimen-Schlucht (macacukes). Das Gelände ist hier äußerst unwegsam, da steile Klippen auf beiden Seiten eine natürliche Pforte bilden. Der Anführer der Mudan-Gesellschaft, Aluku, führte seinen Sohn A-luk und seine Stammesmitglieder an, um unter Ausnutzung des Geländes und mit Hilfe von Luntenschlossgewehren einen erbitterten Kampf gegen das modern bewaffnete japanische Heer zu führen[^6]. Trotz der Tapferkeit und Kampfkraft der Ureinwohner fiel die Shimen-Schlucht letztlich unter dem Beschuss der japanischen Gebirgsartillerie und der zahlenmäßigen Überlegenheit des Gegners; Aluku und sein Sohn fielen beide im Kampf[^6].
 
-Obwohl das japanische Heer militärisch siegte, trafen sie in der sengenden Hitze und dem Dschungel Südtaiwans auf einen noch schrecklicheren Feind: Malaria. Daten zeigen, dass die Zahl der durch Krankheit verstorbenen japanischen Soldaten während des Aufenthalts weitaus höher war als die Kampfverluste.
+Obwohl das japanische Militär einen Sieg errang, sah es sich in der Hitze und im dichten Dschungel Südtaiwans einem weitaan mehr gefürchteten Feind gegenüber: der Malaria. Daten belegen, dass die Zahl der japanischen Soldaten, die während ihres Aufenthalts in Taiwan an Krankheiten starben, die der Gefallenen im Kampf bei Weitem überstieg[^1][^10].
 
 ```tw-stat
-12 Personen | Anzahl der in Kampffechten getöteten japanischen Soldaten | Nur ein kleiner Teil
-561 Personen | Anzahl der durch Krankheiten gestorbenen japanischen Soldaten | Die Malaria wurde zur größten Bedrohung für das japanische Heer
-Etwa 20.000 Fälle | Anzahl der Erkrankungsfälle | Durchschnittlich wurden pro Person 2-3 Mal infiziert
+12 Personen | Japanische Gefallene | Nur eine kleine Minderheit
+561 Personen | Japanische an Krankheit Verstorbene | Tropenkrankheiten waren die größte Bedrohung für das japanische Heer
+ca. 20.000 Fälle | Anzahl der Krankheitsfälle | Durchschnittlich 2–3 Infektionen pro Person
+Quelle: Zahlen zu Gefallenen und an Krankheit Verstorbenen basieren auf Statistiken des Geschichtsbüros des japanischen Reichs (zitiert aus Wikipedia „Mudan-Zwischenfall“); Fallzahlen laut Bibliothek der Feng Chia Universität, 2024
 ```
-
-Quelle: Archive des japanischen Kriegsministeriums, Universitätsbibliothek Feng Chia [^10]
 
 ## Diplomatische Verhandlungen: „Humanitäres Eingreifen“ für 500.000 Taels Silber
 
@@ -104,22 +103,22 @@ Wenn man heute durch das alte Schlachtfeld von Steinhöhlen geht, ist das Tal zw
 
 ## Referenzen
 
-[^1]: Wikipedia. (Kein Datum). Mudan-Sha-Vorfall. Abgerufen von https://zh.wikipedia.org/zh-hant/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6 — Wikipedia-Eintrag: Wikipedia-Eintrag
+[^1]: [Wikipedia. (o. D.). Der Mudan-Zwischenfall. Abgerufen von](https://zh.wikipedia.org/zh-hant/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6) — Wikipedia-Eintrag: Wikipedia-Eintrag
 
-[^2]: Lin Chenrong. (11. Juni 2001). „Mudan-Sha-Vorfall“ aus der Perspektive der ostasiatischen internationalen Lage. Taiwan Historical Society. Abgerufen von https://www.twcenter.org.tw/thematic_series/history_class/tw_window/e02_20010611 — Details siehe ergänzende Materialien im Originallink
+[^2]: [Lin, Cheng-jung. (11. Juni 2001). Der „Mudan-Zwischenfall“ aus der Perspektive der internationalen Lage in Ostasien. Taiwan Historical Association. Abgerufen von](https://www.twcenter.org.tw/thematic_series/history_class/tw_window/e02_20010611) — Siehe ergänzende Informationen im Original-Link
 
-[^3]: Lin Wenkai. (Kein Datum). Die imperiale Transformation Taiwans und Ostasiens: Der Mudan-Sha-Vorfall. Central研究院 Kommission für Ming-Qing Studien. Abgerufen von https://mingqing.sinica.edu.tw/mingchingadminweb/SysModule/mvc/friendly_print.aspx?id=1320 — Taiwan Akademische Forschung: Taiwan Akademische Forschung
+[^3]: [Lin, Wen-kai. (o. D.). Taiwan und der imperiale Wandel in Ostasien: Der Mudan-Zwischenfall. Komitee zur Förderung der Ming- und Qing-Forschung der Academia Sinica. Abgerufen von](https://mingqing.sinica.edu.tw/mingchingadminweb/SysModule/mvc/friendly_print.aspx?id=1320) — Academia Sinica: Academia Sinica
 
-[^4]: Reporter. (16. September 2021). Eine durch ein Manuskript enthüllte verworrene Geschichte: Für wen kämpfte Charles Le Gendre? Abgerufen von https://www.twreporter.org/a/taiwan-19-century-history-charles-le-gendre-manuscript — Details siehe ergänzende Materialien im Originallink
+[^4]: [The Reporter. (16. September 2021). Eine komplexe Geschichte, die durch ein Manuskript eröffnet wird: Für wen kämpfte Schlegel? Abgerufen von](https://www.twreporter.org/a/taiwan-19-century-history-charles-le-gendre-manuscript) — Siehe ergänzende Informationen im Original-Link
 
-[^6]: Enzyklopädie der indigenen Völker. (Kein Datum). Mudan-Sha-Vorfall. Abgerufen von https://aborgpedia.alcd.center/detail?id=11741 — Details siehe ergänzende Materialien im Originallink
+[^6]: [Enzyklopädie der indigenen Völker. (o. D.). Der Mudan-Zwischenfall. Abgerufen von](https://aborgpedia.alcd.center/detail?id=11741) — Siehe ergänzende Informationen im Original-Link
 
-[^10]: Universitätsbibliothek Feng Chia. (15. März 2024). „Mückenkiller: Vom Mudan-Sha-Vorfall zur ‚Taiwan Fever‘“. Abgerufen von https://blogcastle.lib.fcu.edu.tw/archives/8496 — Details siehe ergänzende Materialien im Originallink
+[^10]: [Bibliothek der Feng Chia Universität. (15. März 2024). Mückentöter: Vom „Mudan-Zwischenfall“ zum „Taiwan-Fieber“. Abgerufen von](https://blogcastle.lib.fcu.edu.tw/archives/8496) — Siehe ergänzende Informationen im Original-Link
 
-[^11]: Story Studio. (7. Juli 2024). Aufhebung des Überquerungsverbots, Beginn der peripheren Verwaltung Taiwans: Shen Baozhen nach dem Mudan-Sha-Vorfall. Abgerufen von https://storystudio.tw/article/gushi/shen-bao-zhen — Details siehe ergänzende Materialien im Originallink
+[^11]: [StoryStudio. (7. Juli 2024). Das Verbot der Überfahrt nach Taiwan und die Eröffnung der Verwaltung der Grenzgebiete: Shen Baozhen nach dem Mudan-Zwischenfall. Abgerufen von](https://storystudio.tw/article/gushi/shen-bao-zhen) — Siehe ergänzende Informationen im Original-Link
 
-[^9]: Indigene Dokumente. (Kein Datum). Kartenmaterial und räumliche Erforschung des Mudan-Sha-Vorfalls. Abgerufen von https://ihc.cip.gov.tw/EJournal/EJournalCat/99 — Details siehe ergänzende Materialien im Originallink
+[^9]: [Literatur der indigenen Völker. (o. D.). Kartografische Quellen und räumliche Erkundung des Mudan-Zwischenfalls. Abgerufen von](https://ihc.cip.gov.tw/EJournal/EJournalCat/99) — Siehe ergänzende Informationen im Original-Link
 
-[^5]: Nationalmuseum Taiwans. (Kein Datum). Forschung zu Artefakten im Zusammenhang mit dem „Mudan-Sha-Vorfall“. Abgerufen von https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTIwL3JlbGZpbGUvMTQyODQvMTQ4NjY2L2IyNTU1MDMyLTEwZDgtNGEyYS04OGZiLTA1MDMxNjZlYzU2Mi5wZGY%3D&n=MTA05ZyL56uL6Ie654Gj5Y2a54mp6aSo44CM54mh5Li556S%2B5LqL5Lu244CN55u46Zec5paH54mp56CU56m2LnBkZg%3D%3D — Details siehe ergänzende Materialien im Originallink
+[^5]: [Nationalmuseum Taiwan. (o. D.). Forschung zu Artefakten im Zusammenhang mit dem „Mudan-Zwischenfall“. Abgerufen von](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTIwL3JlbGZpbGUvMTQyODQvMTQ4NjY2L2IyNTU1MDMyLTEwZDgtNGEyYS04OGZiLTA1MDMxNjZlYzU2Mi5wZGY%3D&n=MTA05ZyL56uL6Ie654Gj5Y2a54mp6aSo44CM54mh5Li556S%2B5LqL5Lu244CN55u46Zec5paH54mp56CU56m2LnBkZg%3D%3D) — Siehe ergänzende Informationen im Original-Link
 
-[^7]: Nationalpalastmuseum Taiwan. (Kein Datum). „Bergwanderung und Beruhigung der Stämme“ – Das Qing-Reich und die indigenen Völker Taiwans. Abgerufen von https://theme.npm.edu.tw/exh111/TaiwaneseIndigenous_O/ch/page-4.html — Details siehe ergänzende Materialien im Originallink
+[^7]: [Nationales Palastmuseum. (o. D.). „Kaishan Fuban“ – Das Qing-Reich und die indigenen Völker Taiwans. Abgerufen von](https://theme.npm.edu.tw/exh111/TaiwaneseIndigenous_O/ch/page-4.html) — Siehe ergänzende Informationen im Original-Link
