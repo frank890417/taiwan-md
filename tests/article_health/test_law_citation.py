@@ -161,3 +161,11 @@ def test_cli_no_data_exit_code(tmp_path):
     )
     assert r.returncode == 3
     assert "沒有法規資料，沒有檢查" in r.stderr
+
+
+def test_chain_skips_intervening_paragraphs(idx):
+    """「第 173 條第 1 項與第 3 項、第 174 條第 1 項」：中間的「與第 3 項」不能讓後一條失去法名。"""
+    fs = lc.scan_text("刑法第 173 條第 1 項與第 3 項、第 174 條第 1 項", idx)
+    assert len(fs) == 2
+    assert all(f.law and f.law.name == "中華民國刑法" for f in fs)
+    assert [f.bucket for f in fs] == [lc.OK, lc.OK]
