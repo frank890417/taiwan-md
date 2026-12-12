@@ -1,16 +1,16 @@
 ---
-title: 'El auge de la nación isleña de la IA: desarrollo de la inteligencia artificial en Taiwán y estrategia futura'
-description: 'Desde el impacto de AlphaGo hasta la ola de IA generativa, cómo Taiwán ha encontrado su posicionamiento único en inteligencia artificial mediante una «estrategia de gran país para una nación pequeña»'
+title: 'El ascenso de la nación insular de IA: el marco de política de inteligencia artificial de Taiwán'
+description: 'Desde el impacto de AlphaGo hasta la ola de IA generativa, cómo Taiwán, con su «pequeño país, gran estrategia», encuentra un posicionamiento único en el campo de la inteligencia artificial'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'inteligencia artificial',
-    'política de IA',
-    'semiconductores',
-    'política tecnológica',
-    'transformación digital',
-    'innovación',
+    'Inteligencia artificial',
+    'Política de IA',
+    'Semiconductores',
+    'Política tecnológica',
+    'Transformación digital',
+    'Innovación',
   ]
 subcategory: '人工智慧'
 author: 'Taiwan.md'
@@ -21,13 +21,13 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:96cb23499982b31c'
-sourceBodyHash: 'sha256:b8e8c634da9c1fac'
-translatedAt: '2026-11-17T18:30:49.068268+00:00'
+sourceCommitSha: 'cb9b9dacff'
+sourceContentHash: 'sha256:a7c10594c7b6fcd2'
+sourceBodyHash: 'sha256:9bf66f1bef15c614'
+translatedAt: '2026-12-12T16:15:58.707524+00:00'
 ---
 
-# El auge de la nación isleña de la IA: desarrollo de la inteligencia artificial en Taiwán y estrategia futura
+# El ascenso de la nación insular de IA: el marco de políticas de inteligencia artificial de Taiwán
 
 ## Resumen en 30 segundos
 
@@ -299,14 +299,17 @@ La trayectoria de desarrollo de Taiwán muestra simultáneamente otra dimensión
 
 ## Conclusión
 
-Desde el impacto de AlphaGo en 2016 hasta la popularización de la IA generativa en 2024, Taiwán ha construido en menos de diez años un ecosistema de IA que abarca fabricación de chips, formación de talento y aplicaciones industriales. TSMC es el principal fabricante por encargo de chips de IA como los de NVIDIA; la Escuela de Inteligencia Artificial de Taiwán ha formado desde 2018 a miles de ingenieros y directivos en activo; la IA médica, la manufactura inteligente, la tecnología financiera y otros ámbitos verticales cuentan con casos concretos de implementación.
+Desde el impacto de AlphaGo en 2016 hasta la popularización de la IA generativa en 2024, Taiwán construyó en menos de diez años un ecosistema de IA que abarca la fabricación de chips, la formación de talento y las aplicaciones industriales. TSMC es la principal fundición de chips de IA para NVIDIA y otras empresas; la Escuela de Inteligencia Artificial de Taiwán ha formado a miles de ingenieros y directivos en activo desde 2018; y en ámbitos verticales como la IA médica, la manufactura inteligente y la tecnología financiera ya existen casos concretos de implementación.
 
-Este camino no está completo: sigue habiendo escasez de talento investigador de alto nivel en IA, la tensión entre protección de datos personales y apertura de datos no se ha resuelto, y la velocidad de adopción de IA en PYMES es desigual. Pero Taiwán ya ha consolidado, sobre la base de los semiconductores, la insustituibilidad de su cadena de suministro de IA, y con el posicionamiento de «socio democrático» ha encontrado un punto de apoyo en los intersticios de la competencia tecnológica EE. UU.-China.
+Este camino no está exento de carencias: sigue habiendo escasez de investigadores de alto nivel en IA, la tensión entre la protección de datos personales y la apertura de datos permanece sin resolver, y la velocidad de adopción de la IA entre las pymes es desigual. No obstante, Taiwán ha consolidado su carácter irremplazable en la cadena de suministro de IA sobre la base de los semiconductores y, posicionándose como «socio democrático», ha encontrado su sitio en los intersticios de la competencia tecnológica entre EE. UU. y China.
 
 **Lecturas complementarias**:
 
-- [Wu Che-yu (吳哲宇)](/es/people/che-yu-wu) — Cómo un artista de nuevos medios insiste en ser relojero en la «era de la inundación generativa por IA», una perspectiva de creador fuera de la industria de la IA
-- [Escuela de Inteligencia Artificial de Taiwán](/es/technology/taiwan-ai-academy) — Desde el «bajar al mundo» de Chen Sheng-wei y la captación civil de 180 millones, ver cómo la línea de producción de talento fuera de la estrategia gubernamental de IA viene a completar el hueco
+- [Desarrollo y estrategia futura de la IA en Taiwán: ya tenemos el pase de entrada en hardware, ¿dónde se libra la próxima batalla?](/es/technology/artificial-intelligence-development-strategy) — Aquella escribía sobre política, esta cuenta la historia: los dos Nobel de IA de 2024, aquella cena en el mercado nocturno de Ningxia y las carencias de Taiwán en la capa de software.
+- [Industria de la IA](/es/technology/artificial-intelligence-industry) — El lado empresarial: cómo los sectores médico, manufacturero, financiero y otros llevan la IA al terreno.
+- [TAIDE: 70 000 millones de parámetros frente a 175 000 millones, ¿por qué Taiwán insiste en crear su propio modelo de lenguaje?](/technology/TAIDE) — El modelo de lenguaje en chino tradicional en el que apuesta el Consejo Nacional de Ciencia y Tecnología, desde el lanzamiento del proyecto en 2023 hasta aplicaciones como Shennong y robots en taiwanés.
+- [Wu Che-yu](/es/people/che-yu-wu) — Cómo un artista de nuevos medios insiste en ser relojero en la «era de la inundación de IA generativa», una perspectiva creadora al margen de la industria de la IA.
+- [Escuela de Inteligencia Artificial de Taiwán](/es/technology/taiwan-ai-academy) — Desde el «bajar al mundo» de Chen Sheng-wei y la recaudación civil de NT$180 millones, cómo la línea de producción de talento al margen de la estrategia gubernamental de IA cubre el hueco.
 
 ## Referencias
 

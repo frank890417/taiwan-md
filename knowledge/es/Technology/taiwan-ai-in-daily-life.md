@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-sourceCommitSha: 'f6d049f619'
-sourceContentHash: 'sha256:53da925e7fa0c8af'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:0afec5a8b27c65c2'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-12-04T20:45:30.857019+00:00'
+translatedAt: '2026-12-12T16:26:37.762961+00:00'
 ---
 
 > En la clínica de medicina interna de la esquina de tu barrio, el médico completa en 25 segundos una evaluación de riesgo de diabetes que antes tomaba 20 minutos. El empleado de FamilyMart confirma en tres minutos un pedido de comida fresca que antes requería quince. La consulta de servicio al cliente que envías por LINE no la responde una persona. Los taiwaneses interactúan con la IA más de diez veces al día, pero casi nadie se da cuenta.
@@ -153,7 +153,9 @@ La IA en Taiwán ya no es un tema de noticias tecnológicas. Es parte del lengua
 
 ---
 
-## Lecturas complementarias
+## Lectura adicional
 
-- [Industria de inteligencia artificial](/es/technology/artificial-intelligence-industry)
-- [Desarrollo de la IA](/es/technology/ai-development-in-taiwan)
+- [El desarrollo de la inteligencia artificial en Taiwán y su estrategia futura: desde los dos premios Nobel de 2024 hasta el mercado nocturno de Ningxia](/es/technology/artificial-intelligence-development-strategy) — Trae las observaciones cotidianas sobre la IA al tablero general: la tensión estructural entre un hardware que representa el 90 % y una capa de software en la que no hay ningún nombre taiwanés presente en los Nobel de 2024.
+- [Industria de la inteligencia artificial](/es/technology/artificial-intelligence-industry) — Desde la perspectiva empresarial: cómo sectores como la medicina, la fabricación y las finanzas están implementando la IA en el terreno.
+- [El ascenso de una nación isla de la IA: el marco de políticas de la inteligencia artificial en Taiwán](/es/technology/ai-development-in-taiwan) — Desde la perspectiva gubernamental: desde la «Estrategia de pequeña nación para la gran IA» de 2017 y las dos fases del Plan de Acción de IA hasta la Ley Básica de Inteligencia Artificial.
+- [Escuelas de inteligencia artificial de Taiwán](/es/technology/taiwan-ai-academy) — Cómo más de ocho mil ingenieros se han integrado en el día a día de la IA: la historia de formación desde el inicio de clases en 2018 hasta superar los diez mil alumnos en 2024.
