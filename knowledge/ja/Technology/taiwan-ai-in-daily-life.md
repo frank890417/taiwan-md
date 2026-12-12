@@ -14,10 +14,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-sourceCommitSha: 'f6d049f619'
-sourceContentHash: 'sha256:53da925e7fa0c8af'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:0afec5a8b27c65c2'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-12-04T20:49:24.314419+00:00'
+translatedAt: '2026-12-12T16:02:00.636480+00:00'
 ---
 
 > 家の近所の内科クリニックでは、医師がわずか25秒で、以前は20分かかっていた糖尿病リスク評価を完了します。ファミリーマートの店員は3分で、以前15分かかっていたチルド食品の発注を終えます。LINEで問い合わせたカスタマーサービスに返答するのは、もう人間ではありません。台湾人は毎日十数回AIとやり取りしていますが、そのことに気づいている人はほとんどいません。
@@ -146,7 +146,9 @@ LINEの台湾における月間アクティブユーザーは2,200万人に達�
 
 ---
 
-## 関連記事
+## 延伸閱讀
 
-- [AI人工智慧產業](/ja/technology/artificial-intelligence-industry)
-- [AI發展](/ja/technology/ai-development-in-taiwan)
+- [台湾の人工知能（AI）の発展と未来戦略：2024年のダブルノーベル賞から寧夏夜市まで](/ja/technology/artificial-intelligence-development-strategy) — AIが日常に浸透する現場レベルの観察を、全体的な構造へと引き戻す。ハードウェアが90%を占める一方で、ソフトウェア層には2024年のノーベル賞に名を連ねる台湾の名前が一つもないという構造的な緊張感について。
+- [AI人工知能産業](/ja/technology/artificial-intelligence-industry) — 企業側の視点：医療、製造、金融などの各産業において、どのようにAIを現場へ導入しているか。
+- [AI島国の台頭：台湾の人工知能政策フレームワーク](/ja/technology/ai-development-in-taiwan) — 政府側の視点：2017年の「AI小国大戦略」から、二期にわたるAI行動計画、そして人工知能基本法まで。
+- [台湾人工知能学校](/ja/technology/taiwan-ai-academy) — 8,000人を超えるエンジニアがいかにしてAIの日常へと入り込んでいったのか：2018年の開校から、2024年に卒業生が1万人を突破するまでの育成史。
