@@ -65,7 +65,7 @@ Os anos 2000 foram a década chave para a "institucionalização" da arte nova-m
 
 **Lin Jun-ting** (nascido em 1978) traz a estética da tinta oriental para instalações interativas. Suas obras combinam projeção com textura de papel de arroz e detecção de sensores corporais, fazendo com que o espectador entre em uma paisagem digital de tinta que responde aos movimentos do corpo. A série _Small Universe_ (Xiao Yu Zhou) amplifica fenômenos naturais microscópicos para uma experiência imersiva.
 
-Em 2010, o **LuxuryLogico** (豪华朗机工) foi formado por quatro pessoas: Zhang Geng-hao (escultura), Zhang Geng-hua (máquinas de potência), Lin Kun-ying (música) e Chen Zhi-jian (arquitetura). Esta combinação interdisciplinar era rara no círculo artístico de Taiwan na época, marcando a virada da arte nova-mídia do estúdio individual para a colaboração em equipe.
+Em 2010, o **LuxuryLogico** (豪華朗機工) foi formado por quatro pessoas: Zhang Geng-hao (escultura), Zhang Geng-hua (máquinas de potência), Lin Kun-ying (música) e Chen Zhi-jian (arquitetura). Esta combinação interdisciplinar era rara no círculo artístico de Taiwan na época, marcando a virada da arte nova-mídia do estúdio individual para a colaboração em equipe.
 
 ## Explosão Internacional (2010-2020)
 
@@ -93,7 +93,7 @@ As obras VR de Hsin-Chien Huang não seguem a linha de entretenimento, mas trata
 
 ### LuxuryLogico: A Filosofia do Jardim Mecânico
 
-Na Expo Mundial de Flores de Taichung de 2018, a obra _Listening to the Sound of Flowers Blooming_ (Ling Ting Hua Kai De Sheng Yin) do LuxuryLogico tornou-se a instalação artística com maior discussão em toda Taiwan. 697 pétalas mecânicas abrem e fecham a respiração de acordo com a mudança do som ambiente e da luz — esta instalação esférica gigante de 15 metros de diâmetro não é uma demonstração de tecnologia, mas um命题 filosófico: as máquinas podem sentir a natureza[^8]? Antes e depois disso, o LuxuryLogico lançou várias obras de grande escala no campo da arte pública, montando sensores, motores e LEDs em organismos que respiram.
+Na Expo Mundial de Flores de Taichung de 2018, a obra _Listening to the Sound of Flowers Blooming_ (Ling Ting Hua Kai De Sheng Yin) do LuxuryLogico tornou-se a instalação artística com maior discussão em toda Taiwan. 697 pétalas mecânicas abrem e fecham a respiração de acordo com a mudança do som ambiente e da luz — esta instalação esférica gigante de 15 metros de diâmetro não é uma demonstração de tecnologia, mas uma proposição filosófica: as máquinas podem sentir a natureza[^8]? Antes e depois disso, o LuxuryLogico lançou várias obras de grande escala no campo da arte pública, montando sensores, motores e LEDs em organismos que respiram.
 
 ## Nova Onda (2020-atual)
 

@@ -196,7 +196,7 @@ _三峡区歴史文物館内の藍染め装置藝術「藍色Party」。一桶�
 
 [^1]: [臺灣工藝季刊：三峡藍染業の発展と蛻変（林炯任）](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22094NTPU0548006%22.&searchmode=basic) — 1998.5 馬芬妹募集猫空へ藍草採集、1999.8 陳景林指導により70年以上ぶりの青い布を染め上げた第一手時系列
 
-[^2]: [社團法人臺灣藍染学会官网](https://www.taiwan-indigo.com/) — 検証後、近期活動は生態教育に偏っており、四地コミュニティと無関係であることが確認
+[^2]: [社團法人臺灣藍染學會官網](https://www.taiwan-indigo.com/) — 検証後、近期活動は生態教育に偏っており、四地コミュニティと無関係であることが確認
 
 [^3]: [台湾環境情報協会：馬藍（大青）](https://sowhc.sow.org.tw/html/observation/plant/a01plant/a010306-da-chin/da-chin.htm) — 馬藍は爵床科、木藍はマメ科。異なる科の植物の区別
 
@@ -206,11 +206,11 @@ _三峡区歴史文物館内の藍染め装置藝術「藍色Party」。一桶�
 
 [^6]: [上下游新聞：生命ある藍染め、気まぐれな染め桶](https://www.newsmarket.com.tw/blog/87501/) — 鄭美淑の逐字引用出典
 
-[^7]: [卓也文創市集官网 about 頁](https://www.joye.com.tw/shop/about.php?PKey=18) — 藍草復育面積、藍靛年間生産量と台湾全体比率データ
+[^7]: [卓也文創市集官網 about 頁](https://www.joye.com.tw/shop/about.php?PKey=18) — 藍草復育面積、藍靛年間生産量と台湾全体比率データ
 
 [^8]: [Howdy.tw：三峡古宅の模糊石刻、驚くべき上世紀藍染め伝奇を隠す](https://howdy.tw/2018/08/21/%E4%B8%89%E5%B3%BD%E5%8F%A4%E5%AE%85%E7%9A%84%E6%A8%A1%E7%B3%8A%E7%9F%B3%E5%88%BB-%E9%A9%9A%E8%97%8F%E4%B8%8A%E4%B8%96%E7%B4%80%E7%9A%84%E8%97%8D%E6%9F%93%E5%82%B3%E5%A5%87/) — 1990-1999 三峡復興時系列、馬芬妹募集と陳景林紹介指導の逐字報道
 
-[^9]: [文化部国家文化記憶庫：三峡工芸藍染め](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Invisible&id=218457) — 「失われた三峡藍を探す」1990年发起と新北市2010年昇格の行政区沿革
+[^9]: [文化部国家文化記憶庫：三峡工芸藍染め](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Invisible&id=218457) — 「失われた三峡藍を探す」1990年発起と新北市2010年昇格の行政区沿革
 
 [^10]: [康健雜誌：古今を穿越する藍染め情](https://www.cosmiccare.org/magazine/Detail/2ecff5a1-8b0b-4a8b-9f6e-1317bf8b08ec) — 「劉美玲」姓名バージョン出典の一つ
 
@@ -220,7 +220,7 @@ _三峡区歴史文物館内の藍染め装置藝術「藍色Party」。一桶�
 
 [^13]: [BeautiMode：洪麗芬インタビュー](https://www.beautimode.com/article/content/84305/) — 洪麗芬が工芸職人に師事し、自ら藍染めストールを制作した具体シーン
 
-[^14]: [卓也小屋官网](https://www.joye.com.tw/index/) — 「台湾最大植物染基地、アジア最大藍染基地」自己定位
+[^14]: [卓也小屋官網](https://www.joye.com.tw/index/) — 「台湾最大植物染基地、アジア最大藍染基地」自己定位
 
 [^15]: [udn 橘世代：921後20年堅持、客家藍染め普及で「太平藍」ブランド創造](https://orange.udn.com/orange/story/121419/5835453) — 葉晉玉背景と921地震コミュニティ復興起源の逐字報道
 
@@ -234,9 +234,9 @@ _三峡区歴史文物館内の藍染め装置藝術「藍色Party」。一桶�
 
 [^20]: [台南旅遊網：墨林農村文物展示館](https://www.twtainan.net/zh-tw/attractions/detail/954/) — 藍染め熊手工坊毎日開放体験の現況描述
 
-[^21]: [社團法人臺灣藍染学会官网](https://www.taiwan-indigo.com/) — 近期活動内容検証
+[^21]: [社團法人臺灣藍染學會官網](https://www.taiwan-indigo.com/) — 近期活動内容検証
 
-[^22]: [臺灣博碩士論文知識加値系統：染料から染坊へ：十七至十九世紀台湾藍靛業（蔡承豪、2002）](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22090NCNU0493002%22.&searchmode=basic) — 蔡承豪另於『故宮文物月刊』444期（2020）発表『福爾摩沙尋藍記』専文詳細に荷治時期（1624-1662）VOC三段階経営藍靛産業を詳述。本論文も同一時期考證を涵盖
+[^22]: [臺灣博碩士論文知識加値系統：染料から染坊へ：十七至十九世紀台湾藍靛業（蔡承豪、2002）](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22090NCNU0493002%22.&searchmode=basic) — 蔡承豪另於『故宮文物月刊』444期（2020）発表『福爾摩沙尋藍記』専文詳細に荷治時期（1624-1662）VOC三段階経営藍靛産業を詳述。本論文も同一時期考證を網羅
 
 [^23]: [臺灣博碩士論文知識加値系統：染料から染坊へ：十七至十九世紀台湾藍靛業（蔡承豪）](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22090NCNU0493002%22.&searchmode=basic) — 蔣毓英『台湾府志』「産於臺者尤佳」原文引用
 
@@ -262,7 +262,7 @@ _三峡区歴史文物館内の藍染め装置藝術「藍色Party」。一桶�
 
 [^34]: [江美玲、『藍染め伝統工芸の創新経営：台湾三義・日本徳島二地を例として』（国立屏東科技大学客家文化産業研究所碩士論文、2018）](https://www.hakka.gov.tw/File/Attach/40937/File_77642.pdf) — BUAISOUブランド保険粉・水酸化ナトリウム不使用堅持対照段落
 
-[^35]: [徳島県伝統産業振興協会：Awa-ai](https://t-dentosangyo.com/en/traditional-crafts/awa-ai/) — 阿波藍全盛期農地規模と现存生産者数量
+[^35]: [徳島県伝統産業振興協会：Awa-ai](https://t-dentosangyo.com/en/traditional-crafts/awa-ai/) — 阿波藍全盛期農地規模と現存生産者数量
 
 [^36]: [樂吃購四国：阿波藍紹介](https://shikoku.letsgojp.com/archives/50/) — 台湾藍草全年多穫・日本一年一穫気候対照
 

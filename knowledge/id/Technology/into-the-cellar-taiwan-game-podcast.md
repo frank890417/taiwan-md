@@ -108,7 +108,7 @@ Pada November 2003, Bahamut meluncurkan forum Web asli "Hala District", menghapu
 
 Pada Maret 2025, jumlah anggota Bahamut melampaui 6 juta. [^19]
 
-Data Desember 2024 dari SimilarWeb menunjukkan bahwa Bahamut adalah situs web dengan lalu lintas kelima terbesar di seluruh Taiwan, dan peringkat pertama untuk kategori permainan. Pengguna aktif harian sekitar 1,5 juta, dengan浏览量 harian 25 juta. Pendapatan tahun 2022 sekitar 300 juta NTD. [^20]
+Data Desember 2024 dari SimilarWeb menunjukkan bahwa Bahamut adalah situs web dengan lalu lintas kelima terbesar di seluruh Taiwan, dan peringkat pertama untuk kategori permainan. Pengguna aktif harian sekitar 1,5 juta, dengan tayangan halaman harian 25 juta. Pendapatan tahun 2022 sekitar 300 juta NTD. [^20]
 
 GNN Bahamut telah mengumpulkan banyak berita permainan, dengan kontribusi pemain yang signifikan. [^21] Struktur ini menjelaskan logika inti Bahamut: konten utama diproduksi oleh komunitas, perusahaan hanya bertanggung jawab untuk mempertahankan infrastruktur dasar.
 
@@ -146,7 +146,7 @@ Metode berubah. Semangat "ada seseorang yang meletakkan jawaban di sini untuk An
 - [Sejarah Migrasi Komunitas Daring Taiwan](/id/technology/taiwan-online-community-migration) — Dari BBS ke Threads, sejarah perpindahan platform komunitas orang Taiwan
 - [Semangat Sumber Terbuka Taiwan](/id/technology/taiwan-open-source-spirit) — Sekelompok orang Taiwan lainnya "menggunakan cinta untuk menghasilkan listrik"
 - [PTT PiTiTi](/id/technology/ptt-bulletin-board-system) — BBS tertua di Taiwan, produk sezaman dengan Bahamut
-- [Pedang Kembar Da Yu](/id/technology/softstar-twin-classics) — Sumber启蒙 emosional permainan PC Taiwan sezaman
+- [Pedang Kembar Da Yu](/id/technology/softstar-twin-classics) — Sumber pencerahan emosional permainan PC Taiwan sezaman
 - [Momen Gila Pemain Taiwan](/id/technology/taiwan-gamers-wildest-moments) — Histeria kolektif pemain generasi Cellar/Gamebase/Bahamut
 
 ---
@@ -191,7 +191,7 @@ Metode berubah. Semangat "ada seseorang yang meletakkan jawaban di sini untuk An
 
 [^19]: [Digital Times: Lebih Tua dari Facebook! Bahamut Berusia 27 Tahun, Mengapa Pengguna Semakin Banyak?](https://www.bnext.com.tw/article/73765/gamer) — Anggota melampaui 6 juta pada Maret 2025
 
-[^20]: [Digital Times: CEO Bahamut Mulai dari Perang Lalu lintas Gamebase](https://game.udn.com/game/story/122089/7346564) — SimilarWeb peringkat kelima di Taiwan, 1,5 juta pengguna aktif harian, 25 juta浏览量 harian
+[^20]: [Digital Times: CEO Bahamut Mulai dari Perang Lalu lintas Gamebase](https://game.udn.com/game/story/122089/7346564) — SimilarWeb peringkat kelima di Taiwan, 1,5 juta pengguna aktif harian, 25 juta tayangan halaman harian
 
 [^21]: [Wikipedia: Bahamut Video Game Information Station](https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E5%93%88%E5%A7%86%E7%89%B9%E9%9B%BB%E7%8E%A9%E8%B3%87%E8%A8%8A%E7%AB%99) — GNN mencapai 300.000 artikel pada Februari 2026, 48.000 artikel kontribusi pemain
 

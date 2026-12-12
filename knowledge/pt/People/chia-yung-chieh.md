@@ -117,7 +117,7 @@ Estas controvérsias ainda estão em sua cronologia e não devem ser ignoradas.
 
 ## 25 de janeiro de 2026, nove horas da manhã
 
-O escalador livre americano Alex Honnold (protagonista do documentário _Free Solo_, a pessoa que escalou o El Capitan ao ar livre) começou a escalar a fachada do Taipei 101 sem luvas às nove horas da manhã de 25 de janeiro de 2026. Este foi o现场 da transmissão ao vivo da Netflix _[Free Solo Taipei 101: Live Broadcast](https://www.netflix.com/title/skyscraper-live)_, transmitido ao vivo em 190 países simultaneamente. [^15][^15a]
+O escalador livre americano Alex Honnold (protagonista do documentário _Free Solo_, a pessoa que escalou o El Capitan ao ar livre) começou a escalar a fachada do Taipei 101 sem luvas às nove horas da manhã de 25 de janeiro de 2026. Este foi o local da transmissão ao vivo da Netflix _[Free Solo Taipei 101: Live Broadcast](https://www.netflix.com/title/skyscraper-live)_, transmitido ao vivo em 190 países simultaneamente. [^15][^15a]
 
 Este projeto foi decidido por Jenny Jia. Originalmente agendado para 24 de janeiro, foi adiado um dia devido à chuva. Ela avisou a equipe de produção antes: 26 de janeiro (segunda-feira) era o último prazo final, se chovesse novamente, tudo seria cancelado. [^16a]
 
@@ -192,7 +192,7 @@ O que realmente vale a pena lembrar pode ser aquela hora na manhã daquele dia, 
 
 [^15b]: [Jenny Jia revela superastúcia! 5 hastes do 101 "substituídas todas por bandeiras nacionais" ao lado de Honnold — Liberty Entertainment](https://ent.ltn.com.tw/news/breakingnews/5321564) — 2026-01-25, stories do IG de Jenny Jia verbatim "Eu substituí tudo aqui por bandeiras nacionais, de qualquer ângulo você pode filmar, de qualquer ângulo o mundo inteiro pode ver!" e detalhes de curadoria da substituição das 5 hastes por bandeiras nacionais.
 
-[^15c]: [Quero agradecer Taipei 101 e Janet (Jenny Jia) — Conferência de imprensa de escalada de Alex Honnold](https://www.facebook.com/scottpai87/posts/908731501533797/) — Registro现场 da coletiva de imprensa após Honnold conquistar o topo, agradecendo pessoalmente a Jenny Jia e ao Taipei 101.
+[^15c]: [Quero agradecer Taipei 101 e Janet (Jenny Jia) — Conferência de imprensa de escalada de Alex Honnold](https://www.facebook.com/scottpai87/posts/908731501533797/) — Registro ao vivo da coletiva de imprensa após Honnold conquistar o topo, agradecendo pessoalmente a Jenny Jia e ao Taipei 101.
 
 [^15d]: [Quantas pessoas assistiram globalmente a Alex Honnold escalando Taipei 101? — GQ Magazine](https://www.gvm.com.tw/article/127368) — 2026-01-26, Netflix divulga 6,2M de visualizações globais, 12M de horas de visualização, atinge terceiro lugar na lista semanal de programas em inglês da Netflix global, primeiro lugar na lista de Taiwan.
 

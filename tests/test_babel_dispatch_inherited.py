@@ -105,3 +105,61 @@ def test_no_source_sha_skips_magnitude(tmp_path, monkeypatch):
 
 def test_missing_file_returns_empty(tmp_path):
     assert MODULE.inherited_gate_defects("Food/x.md", str(tmp_path / "nope.md")) == []
+
+
+# ── ja／ko 正文簡體字形（OBSERVER-QUEUE #112 A，PR #2201）──────────────────────────
+# verify_one() 對 ja／ko 多了 simplified-body 閘門；舊譯文的存量簡體在補丁保留的章節裡，
+# 預檢要先量到，改走整篇重翻。語言從 trans_path 解析（en_path 一律是
+# knowledge/<lang>/...），所以這幾條要把 REPO 換成 tmp_path、傳相對路徑——
+# 照上面的 _translation() 傳絕對路徑，語言解不出 ko，檢查器根本不會被呼叫，測試會假綠。
+
+def _repo_translation(tmp_path: Path, monkeypatch, lang: str) -> str:
+    rel = f"knowledge/{lang}/Food/x.md"
+    p = tmp_path / rel
+    p.parent.mkdir(parents=True)
+    p.write_text("---\ntitle: 'x'\n---\n\nbody\n", encoding="utf-8")
+    monkeypatch.setattr(MODULE, "REPO", tmp_path)
+    return rel
+
+
+def _simplified_calls(seen: list) -> list:
+    return [c for c in seen
+            if c[0] == "python3" and Path(c[1]).name == "cjk-body-simplified-check.py"]
+
+
+def test_simplified_body_in_old_translation_is_flagged(tmp_path, monkeypatch):
+    for lang in ("ko", "ja"):
+        seen = []
+        rel = _repo_translation(tmp_path / lang, monkeypatch, lang)
+        monkeypatch.setattr(MODULE.subprocess, "run", _fake_run({
+            "article-health.py": (0, "Summary: hard=0 passed=True"),
+            "cjk-body-simplified-check.py": (1, f"⚠️  [{lang}] {rel} — 3 處\n  合計 3 處"),
+        }, seen))
+        assert MODULE.inherited_gate_defects("Food/x.md", rel) == ["simplified"]
+        calls = _simplified_calls(seen)
+        assert len(calls) == 1, f"{lang} 舊譯文必須量簡體字形"
+        cmd = calls[0]
+        assert "--strict" in cmd
+        assert cmd[cmd.index("--lang-of-files") + 1] == lang
+        assert cmd[cmd.index("--files") + 1] == rel
+
+
+def test_simplified_checker_not_run_for_other_languages(tmp_path, monkeypatch):
+    seen = []
+    rel = _repo_translation(tmp_path, monkeypatch, "en")
+    monkeypatch.setattr(MODULE.subprocess, "run", _fake_run({
+        "article-health.py": (0, "Summary: hard=0 passed=True"),
+        "cjk-body-simplified-check.py": (1, "不該被呼叫"),
+    }, seen))
+    assert MODULE.inherited_gate_defects("Food/x.md", rel) == []
+    assert not _simplified_calls(seen)
+
+
+def test_simplified_checker_exit_2_does_not_block_patch(tmp_path, monkeypatch):
+    # exit 2 = 沒量到（檔案不存在或工具自己壞了），照本函式慣例不算缺陷
+    rel = _repo_translation(tmp_path, monkeypatch, "ko")
+    monkeypatch.setattr(MODULE.subprocess, "run", _fake_run({
+        "article-health.py": (0, "Summary: hard=0 passed=True"),
+        "cjk-body-simplified-check.py": (2, "⏭️  另有 1 檔被跳過"),
+    }, []))
+    assert MODULE.inherited_gate_defects("Food/x.md", rel) == []

@@ -18,6 +18,7 @@ import {
   hasTermEvidence,
   termWordingBucket,
   termWording,
+  termSourceLink,
 } from '../src/utils/terminology-wording.ts';
 
 const empty = {
@@ -346,4 +347,28 @@ test('termSeo：有字義＝標題先問意思、描述第一句是字義，不�
   assert.ok(
     z.description.startsWith('「咋的」是中國方言。注音可作「ㄓㄚˋ」。'),
   );
+});
+
+test('來源欄：網址後接全形括號說明時，連結只取網址（2026-12-12，三個既有詞條頁的連結壞掉）', () => {
+  const r = termSourceLink(
+    'https://github.com/frank890417/taiwan-md/issues/1902（讀者以閩南語語源提出的反證）',
+  );
+  assert.equal(r.href, 'https://github.com/frank890417/taiwan-md/issues/1902');
+  assert.equal(r.label.slice(r.href.length), '（讀者以閩南語語源提出的反證）');
+  // 半形括號是網址的一部分（維基條目名），不能切
+  assert.equal(
+    termSourceLink('https://zh.wikipedia.org/zh-tw/彈幕_(網路用語)').href,
+    'https://zh.wikipedia.org/zh-tw/彈幕_(網路用語)',
+  );
+  // 空白後的說明也不進網址
+  assert.equal(
+    termSourceLink('  https://example.com/a?b=1 某報導 ').href,
+    'https://example.com/a?b=1',
+  );
+  // 純文字引用不是連結
+  assert.equal(
+    termSourceLink('ThunderKO C2T / 《大陸用語檢索手冊》1997'),
+    null,
+  );
+  assert.equal(termSourceLink('google-sheets-crowdsource'), null);
 });

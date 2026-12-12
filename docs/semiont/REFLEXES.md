@@ -6,7 +6,7 @@ status: 'canonical'
 apoptosis: 'never'
 current_version: 'v5.51'
 last_updated: 2026-12-12
-last_session: '2026-12-12-010934-pr-chief：零新編號，#98 補投稿批次再驗證（來源的現在式、腳註錯位）、#102 補網址可達卻是別篇、#100 補主樹量投稿檔少一格歷史'
+last_session: '2026-12-12-010934-pr-chief：零新編號，#98 補投稿批次再驗證（來源的現在式、腳註錯位）、#102 補網址可達卻是別篇、#100 補主樹量投稿檔少一格歷史、#16 補最早刊出源與佇列選項前提兩例'
 sister_docs:
   - 'DNA.md'
   - 'LESSONS-INBOX.md'
@@ -206,6 +206,7 @@ Taiwan.md 實戰累積的反射——**跟模型無關**，任何 AI agent 做�
 - **延伸（否定式結論，2026-10-11 twmd-distill-weekly fold，源 LESSONS `i-concluded-not-found-from-one-failed-search`，vc=3，`negative-claim` 家族第 4 次）**：「查不到」「沒有來源」是對別人作品的指控，而且它無法被自己的失敗證偽。三例：08-27 審 PR #1453 搜一輪沒中，就把曾博恩那句引語判成無來源，來源其實在 TVBS／今周刊（已公開更正）；10-02 查核子代對四個原子判「不在此頁」，四處全在文章自己掛的腳註頁裡，下判斷的是 WebFetch 的摘要模型；10-09「2024 年教檢 10,377 人報名」差點被刪，出處在兄弟篇的腳註裡。共同形狀：肯定式斷言讀了原文，否定式斷言只用了一輪搜尋或別人的轉述。規則：否定式結論的舉證要比肯定式高，做不到就降級成「我沒找到，麻煩補出處」，舉證責任回到它本來該在的地方。落點：[FACTCHECK v2.7 §Phase 4「查無也要用原文證明」](../pipelines/FACTCHECK-PIPELINE.md)；第三例指出的順序問題（兄弟篇 grep 排在止血之後，只能事後救回）仍待挪到判定之前。
 - **延伸（交接選項層，2026-10-25 twmd-distill-weekly fold，源 LESSONS `handoff-offers-two-options-and-both-are-wrong`，vc=1 structural）**：寫得好的交接會附選項與成本，下一班就會把選項讀成題目範圍，只在兩條路之間挑，沒有人回頭驗兩條路共用的前提。10-13 maintainer 照交接在「補 301 名單」與「改規則式導向」之間選了後者，做完 12 條 splat 並證明 120 條逐條等價，才去查 `_redirects` 在 GitHub Pages 上根本不被讀（`astro.config.mjs` 早有一行註解寫明），整版還原，真正的修法在第三處（404 頁認形狀，`77a04707c`）。規則：交接附選項時加一欄「這幾條路共用的前提」；接手的人先驗前提，再在選項之間選。動部署層設定前，先確認這一層在這個 host 上會不會被讀。
 - **延伸（拼法集合層，2026-11-29 twmd-distill-weekly fold，源 LESSONS `the-string-i-searched-for-has-two-spellings-in-one-repo`，vc=1 structural）**：否定式結論更前面的一格，連要搜哪一種拼法都還沒確定。學測頁四條 `/people/黃少雸` 死連結，11-19 那班搜全名、搜單字、搜產生頁面的 astro 檔，三輪零命中並照實記下死路；11-27 從 `dist/` 反查到 `gsat.template.astro`，那個檔把 href 存成 percent-encode 的字串，整串沒有一個 CJK 字元，搜任何中文都不可能命中。同一個字串在一個 repo 裡有多種合法寫法（原字／percent-encode／`\uXXXX`／HTML entity／NFC 與 NFD），`knowledge/` 用原字、`src/` 的連結欄位用編碼，搜尋的人只帶了一種慣例。規則：grep 零命中的結論是「這種寫法沒有命中」；同一種拼法多搜十輪仍是零，要加大的是拼法集合。正面教訓：前一班把死路照實寫下來，下一班才能一次落地。候選（未落地）：`verify_internal_links.py` 對每個壞連結同時印 decoded 與 encoded 兩種寫法。
+- **再驗證兩例（2026-12-12 pr-chief）**：(1) 指稱類新聞的細節，凌晨審核班在五個來源裡判「查不到」，上午接手班在最早刊出的那一家（鏡週刊 12-08 臥底系列，比紀錄片早一天）全部找到，否定式結論前先找最早刊出的源頭；(2) 交接選項層：派工說明照 OBSERVER-QUEUE #142 寫「讀既有的 `changelog-feed.json`」，實作時才發現它在 `src/data/`、瀏覽器讀不到、也只有 9,999 筆，選項附的「個位數 MB」也是沒量過的估計，選項的前提與數字要標明是量的還是估的。→ [memory](memory/2026-12-12-010934-pr-chief.md)
 
 **#23 毒樹果實鏈：英文 summary → 具體細節腦補** — 錯誤四階段：source 中毒 → inference 中毒 → propagation → human cost。阻擋三層：Stage 1 中文 prompt + verbatim / Stage 2 具體細節逐字對照中文原文 / Stage 3 SPORE blocking gate。**memory 是自律，pipeline 才是閘門**。
 

@@ -79,7 +79,7 @@ Joye Hut walks a completely different path, while Taichung's Taiping Blue walks 
 
 If Sanxia is a community collective action, Joye Hut is a couple's corporate investment: Cheng Mei-shu and Cho Ming-bang turned indigo dyeing into a business starting in 2004. Today, Joye Hut calls itself Taiwan's largest plant-dye base and Asia's largest indigo dye base[^14]. This path pursues scale: two hectares of indigo grass, a thousand-kilogram annual indigo yield, supplying seventy to eighty percent of the island's output. This is a self-sufficient industrial chain, even supplying peers, not a museum displaying craft.
 
-Taiping Blue follows a "crisis births new industry" path. The September 21, 1999, earthquake's epicenter passed through the Chelungpu Fault in Taiping, Taichung, devastating the area. Yeh Chin-yu, then a professor at Taichung University of Science and Technology and chairman of the Water Source Cultural Foundation, called on youth volunteers to settle in Tou-fien-keng to assist community reconstruction[^15]. The foundation initially tried promoting Hakka cuisine and floral fabric, both hitting同质 competition, until discovering local Hakka already had an indigo tradition: "Early Hakka lacked money for beautiful clothing, using local materials to extract dye from plant leaves to add color to garments"[^16], shifting focus to indigo. In 2008, the Hakka indigo route was officially set; in 2012, after project manager Chan Ya-wen joined, the craft was formally branded as "Taiping Blue"[^17].
+Taiping Blue follows a "crisis births new industry" path. The September 21, 1999, earthquake's epicenter passed through the Chelungpu Fault in Taiping, Taichung, devastating the area. Yeh Chin-yu, then a professor at Taichung University of Science and Technology and chairman of the Water Source Cultural Foundation, called on youth volunteers to settle in Tou-fien-keng to assist community reconstruction[^15]. The foundation initially tried promoting Hakka cuisine and floral fabric, both running into homogeneous competition, until discovering local Hakka already had an indigo tradition: "Early Hakka lacked money for beautiful clothing, using local materials to extract dye from plant leaves to add color to garments"[^16], shifting focus to indigo. In 2008, the Hakka indigo route was officially set; in 2012, after project manager Chan Ya-wen joined, the craft was formally branded as "Taiping Blue"[^17].
 
 > 📊 **Taiping Blue Specifications**
 >
@@ -108,7 +108,7 @@ Four places, four completely different starting points: a historical studio, a f
    ></iframe>
 </div>
 
-_Public Television Taiwanese Channel's "Taiwan Event Log" Episode 323 official video: Walking through prosperity and decline, the revival path of Taiwan's indigo craft,实地 filming the dyeing process at revival workshops across regions._
+_Public Television Taiwanese Channel's "Taiwan Event Log" Episode 323 official video: Walking through prosperity and decline, the revival path of Taiwan's indigo craft, with on-site filming the dyeing process at revival workshops across regions._
 
 ## "Major Export" in Qing Documents Is Not a Precise Ranking
 
@@ -154,7 +154,7 @@ Meinong's "Chin Hsing Hsing" Hsieh Ching-lai, apprenticed in Fuzhou at sixteen, 
 As for whether indigenous peoples also have indigo traditions, this requires honest stratified viewing, not a single sentence dismissal. Atayal evidence is relatively solid: the Ministry of Culture's National Cultural Memory Bank explicitly records that Atayal traditional dyeing and weaving plants include blue series such as _Indigofera tinctoria_, mountain indigo, and _Rothmannia_[^42]. This is official cultural asset archiving, medium-to-strong evidence strength, but currently no specific dyeing process or academic paper verification found. Bunu evidence is much weaker: traditional clothing color schemes indeed contain blue-black, but no clear data points to specific dye plants. Pingpu (plains indigenous) situation is even thinner: most records mentioning "blue" refer to embroidery thread colors on clothing, not independent dyeing craft. These groups' evidence strengths differ and cannot be written as equally strong parallel narratives.
 
 > 📝 **Curator's Note**
-> A preface in a Hakka Council research report quotes mainland scholar Hsieh Chung-kuang (1999): Hakka women's "planting ch'ing and dyeing cloth" may have been a skill learned from the She people in their Huazhou homeland, not a Han native skill brought to Taiwan[^43]. This claim belongs to an internal academic考证 viewpoint, not a settled conclusion, but placed alongside the earlier fact of Quanzhou Anxi people introducing _Strobilanthes cusia_ and Minnan-Hakka sharing the craft, it points to the same thing: the answer to "whose craft is this?" has never been limited to one ethnic group.
+> A preface in a Hakka Council research report quotes mainland scholar Hsieh Chung-kuang (1999): Hakka women's "planting ch'ing and dyeing cloth" may have been a skill learned from the She people in their Huazhou homeland, not a Han native skill brought to Taiwan[^43]. This claim belongs to an internal academic textual-research viewpoint, not a settled conclusion, but placed alongside the earlier fact of Quanzhou Anxi people introducing _Strobilanthes cusia_ and Minnan-Hakka sharing the craft, it points to the same thing: the answer to "whose craft is this?" has never been limited to one ethnic group.
 
 ## Can Dye Sludge Return to the Fields? Is "Natural" Always Eco-friendly?
 
@@ -278,7 +278,7 @@ This article uses 5 public-licensed images, all cached in `public/article-images
 
 [^42]: [Ministry of Culture National Cultural Memory Bank: Atayal Dyeing and Weaving Plants](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Invisible&id=322842) — Atayal blue series dye plants (_Indigofera tinctoria_, mountain indigo, _Rothmannia_) official archiving
 
-[^43]: [Executive Yuan Hakka Council Research Grant: Hakka Traditional Clothing Origin Investigation Research Report (Cheng Hui-mei, 2012)](https://cloud.hakka.gov.tw/site/hakka/public/Attachment/32208101971.pdf) — Hsieh Chung-kuang (1999) "planting ch'ing and dyeing cloth learned from She people"考证 viewpoint quote
+[^43]: [Executive Yuan Hakka Council Research Grant: Hakka Traditional Clothing Origin Investigation Research Report (Cheng Hui-mei, 2012)](https://cloud.hakka.gov.tw/site/hakka/public/Attachment/32208101971.pdf) — Hsieh Chung-kuang (1999) "planting ch'ing and dyeing cloth learned from She people" textual-research viewpoint, quoted
 
 [^44]: [ScienceDirect: Indigo dyes: Toxicity, teratogenicity, and genotoxicity studies in zebrafish embryos (2024)](https://www.sciencedirect.com/science/article/abs/pii/S1383571824000287) — Academic literature comparing natural vs. synthetic indigo toxicity, teratogenicity, genotoxicity in zebrafish embryos
 

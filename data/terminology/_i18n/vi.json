@@ -251,8 +251,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "Tuyệt vời hoặc rất giỏi",
-    "glossHash": "4a1fd9c58997",
+    "gloss": "tuyệt vời",
+    "glossHash": "e2dc6ff2b5a5",
     "model": "gemma4:12b",
     "notes": "「贊」(Trung Quốc) = 「讚」(Đài Loan) (nghĩa là khen ngợi/rất tuyệt). Đài Loan dùng chữ 「讚」, Trung Quốc giản lược thành 「赞」, khi chuyển về phồn thể sẽ trở lại thành 「贊」",
     "textHash": "156fc8ba9723"
@@ -274,12 +274,12 @@
     "gloss": "bãi miễn (công chức được bầu)",
     "glossHash": "85cc02ce52e9",
     "model": "gemma4:12b",
-    "notes": "Việc xảy ra thường xuyên các vụ 「罷免」(bãi miễn) tại Đài Loan là biểu hiện của sự trưởng thành trong dân chủ trực tiếp tại Đài Loan, đồng thời cũng là hình ảnh thu nhỏ của sự phân cực chính trị tại Đài Loan, từ 「罷免」(bãi miễn) tại Đài Loan đã mang hàm ý huy động chính trị ở mức độ cao.",
-    "origin": "「罷免」(bãi miễn) chỉ việc thông qua bỏ phiếu của cử tri để bãi bỏ chức vụ của quan chức do dân bầu, từ vựng ở hai bờ eo biển là giống nhau (chỉ khác biệt giữa chữ Phồn và Giản), nhưng chế độ 「罷免」(bãi miễn) tại Đài Loan có vận hành thực tế trong chính trị dân chủ.",
-    "taiwan_path": "Chế độ 「罷免」(bãi miễn) tại Đài Loan đã giảm đáng kể ngưỡng cửa sau năm 2016, vào năm 2021, việc 「罷免」(bãi miễn) Thị trưởng thành phố Cao Hùng Hàn Quốc Du (thành công) cùng với nhiều vị lập viên, nghị sĩ, 「罷免投票」(bỏ phiếu bãi miễn) đã trở thành trạng thái bình thường mới của chính trị dân chủ tại Đài Loan.",
-    "china_path": "Trung Quốc có quy trình 「罷免」(bãi miễn) trên danh nghĩa, nhưng trên thực tế các trường hợp 「罷免」(bãi nhiệm) quan chức do dân bầu là cực kỳ hiếm thấy, không mang ý nghĩa dân chủ trực tiếp kiểu Đài Loan.",
-    "fork_cause": "Chế độ 「罷免」(bãi miễn) tại Đài Loan có chức năng dân chủ thực chất, là thành phần quan trọng của cơ chế dân chủ trực tiếp tại Đài Loan.",
-    "textHash": "bdd211491bd3"
+    "textHash": "f6d9f9441dcb",
+    "notes": "Việc xảy ra thường xuyên các vụ 「罷免」(bãi miễn) tại Đài Loan là biểu hiện của sự trưởng thành trong dân chủ trực tiếp tại Đài Loan, đồng thời cũng là hình ảnh thu nhỏ của sự phân cực chính trị tại Đài Loan, thuật ngữ 「罷免」 (bãi miễn) tại Đài Loan đã mang ý nghĩa huy động chính trị ở mức độ cao.",
+    "origin": "「罷免」 (bãi miễn) chỉ việc thông qua bỏ phiếu của cử tri để bãi bỏ chức vụ của quan chức do dân bầu, cách dùng từ ở hai bờ eo biển là giống nhau (chỉ khác biệt giữa chữ Phồn và Giản), nhưng chế độ 「罷免」 (bãi miễn) tại Đài Loan có sự vận hành thực chất trong chính trị dân chủ.",
+    "taiwan_path": "Sau khi sửa luật vào năm 2016, ngưỡng cửa của chế độ 「罷免」 (bãi miễn) tại Đài Loan đã giảm xuống đáng kể. Năm 2020, Thị trưởng thành phố Cao Hùng Hàn Quốc Du bị 「罷免」 (bãi miễn), năm 2021, Nghị sĩ thành phố Đào Viên Vương Hạo Vũ và Nghị sĩ lập pháp Trần Bách Duy lần lượt bị 「罷免」 (bãi miễn) (vụ của Trần Bách Duy là trường hợp duy nhất của việc bãi miễn nghị sĩ lập pháp được thông qua cho đến nay), 「罷免投票」 (bỏ phiếu bãi miễn) đã trở thành trạng thái bình thường mới của chính trị dân chủ tại Đài Loan.",
+    "china_path": "Trung Quốc có quy trình 「罷免」 (bãi miễn) trên danh nghĩa, nhưng trên thực tế, các trường hợp bãi miễn quan chức do dân bầu là cực kỳ hiếm thấy, không mang ý nghĩa dân chủ trực tiếp kiểu Đài Loan.",
+    "fork_cause": "Chế độ 「罷免」 (bãi miễn) tại Đài Loan có chức năng dân chủ thực chất, là thành phần quan trọng của cơ chế dân chủ trực tiếp tại Đài Loan."
   },
   "ban-ma-xian": {
     "gloss": "vạch kẻ đường cho người đi bộ",
@@ -2730,11 +2730,18 @@
     "glossHash": "8557acbdea63",
     "model": "gemma4:12b"
   },
+  "中古屋": {
+    "gloss": "nhà cũ đã qua sử dụng",
+    "glossHash": "64d0298e9ad2",
+    "model": "gemma4:12b"
+  },
   "中國台灣": {
     "model": "gemma4:12b",
     "notes": "Nguồn: caris-events/invade (CC0)",
     "origin": "Thuật ngữ mà Trung Quốc thường sử dụng khi tuyên bố về mặt chính trị rằng 台灣 (Đài Loan) không phải là một quốc gia.",
-    "textHash": "515d4d6fa4fb"
+    "textHash": "515d4d6fa4fb",
+    "gloss": "Đài Loan",
+    "glossHash": "1534e0aa5d74"
   },
   "中巴士": {
     "gloss": "xe buýt trung chuyển",
@@ -3050,6 +3057,11 @@
   "人機介面": {
     "gloss": "giao diện người-máy",
     "glossHash": "bc856bca8236",
+    "model": "gemma4:12b"
+  },
+  "人造皮": {
+    "gloss": "da nhân tạo",
+    "glossHash": "19a78fa731b3",
     "model": "gemma4:12b"
   },
   "付款": {
@@ -3554,6 +3566,11 @@
     "china_path": "Trung Quốc gọi sữa lên men là 「酸奶」, nghĩa là sữa có vị chua.",
     "textHash": "980428383bb4"
   },
+  "優養化": {
+    "gloss": "hiện tượng phú dưỡng",
+    "glossHash": "ad02f69e3f44",
+    "model": "gemma4:12b"
+  },
   "儲存": {
     "gloss": "lưu trữ",
     "glossHash": "d6cff9913b43",
@@ -3707,6 +3724,11 @@
     "glossHash": "6d607ad4042f",
     "model": "gemma4:12b"
   },
+  "內線交易": {
+    "gloss": "giao dịch nội gián",
+    "glossHash": "2088bc11caec",
+    "model": "gemma4:12b"
+  },
   "內耗": {
     "gloss": "tự bào mòn tinh thần",
     "glossHash": "bc82587dbc59",
@@ -3733,6 +3755,11 @@
   "全域": {
     "gloss": "toàn bộ phạm vi",
     "glossHash": "79947a8f29e4",
+    "model": "gemma4:12b"
+  },
+  "全壘打": {
+    "gloss": "cú đánh bóng vượt qua cả 4 căn cứ",
+    "glossHash": "f45402a6da12",
     "model": "gemma4:12b"
   },
   "全家桶": {
@@ -3781,6 +3808,11 @@
   "八元樹": {
     "gloss": "cây tám nhánh",
     "glossHash": "dc816e6e1a34",
+    "model": "gemma4:12b"
+  },
+  "公事包": {
+    "gloss": "cặp tài liệu",
+    "glossHash": "868e143374f9",
     "model": "gemma4:12b"
   },
   "公交": {
@@ -3967,6 +3999,11 @@
   "列舉元": {
     "gloss": "giá trị liệt kê",
     "glossHash": "e71a2be68971",
+    "model": "gemma4:12b"
+  },
+  "利多": {
+    "gloss": "yếu tố tích cực cho thị trường",
+    "glossHash": "911afc64e3bc",
     "model": "gemma4:12b"
   },
   "利比裡亞": {
@@ -4334,6 +4371,11 @@
     "glossHash": "92dc4135477a",
     "model": "gemma4:12b"
   },
+  "去光水": {
+    "gloss": "nước tẩy sơn móng tay",
+    "glossHash": "78ca88c555f0",
+    "model": "gemma4:12b"
+  },
   "參數列": {
     "gloss": "danh sách tham số",
     "glossHash": "bf30ce330de0",
@@ -4361,6 +4403,11 @@
     "notes": "Thuộc danh sách từ khóa hot trên Xiaohongshu nửa đầu năm 2026, là từ hiệu chỉnh ngược lại đối với trào lưu thẩm mỹ 「精緻窮」(nghèo sang chảnh), được đưa vào danh mục theo dõi.",
     "origin": "Từ khóa hot năm 2026 trên Xiaohongshu của Trung Quốc, là sự phản ứng lại với thẩm mỹ 「精緻生活」(cuộc sống tinh tế) của những năm trước (trình bày quá mức, dàn dựng), ủng hộ việc theo đuổi phong cách sống chân thực, tự nhiên, không cố ý xây dựng. Khái niệm tại Đài Loan gần giống với 「反矯情」, nhưng với tư cách là một cụm từ cố định thì vẫn chưa thấy sử dụng phổ biến trên mạng tại Đài Loan.",
     "textHash": "dd29cdfc6899"
+  },
+  "反聖嬰": {
+    "gloss": "hiện tượng La Niña",
+    "glossHash": "df6832481590",
+    "model": "gemma4:12b"
   },
   "反鏈結": {
     "gloss": "gỡ bỏ liên kết",
@@ -4874,6 +4921,11 @@
     "origin": "Chỉ những người trên mạng thích đưa ra các ý kiến gây tranh cãi hoặc hạ thấp người khác. 「噴」(phun) mô tả việc lời nói tuôn ra không dứt, hoặc dùng những lời lẽ cay độc để công kích người khác.",
     "textHash": "ea66f2c2ca9b"
   },
+  "噴射機": {
+    "gloss": "máy bay phản lực",
+    "glossHash": "61c39a6d6645",
+    "model": "gemma4:12b"
+  },
   "四元樹": {
     "gloss": "cây bốn (quadtree)",
     "glossHash": "c3b6651a814b",
@@ -4999,6 +5051,11 @@
     "glossHash": "3d095929dbf7",
     "model": "gemma4:12b"
   },
+  "園遊會": {
+    "gloss": "hội chợ hoặc tiệc vườn",
+    "glossHash": "c5d3799797ac",
+    "model": "gemma4:12b"
+  },
   "圓珠筆": {
     "gloss": "bút bi",
     "glossHash": "e0c727b0c92c",
@@ -5055,6 +5112,11 @@
     "glossHash": "ae1e5deaffdb",
     "model": "gemma4:12b"
   },
+  "土石流": {
+    "gloss": "lưu đất đá",
+    "glossHash": "bcf0c6a6fa00",
+    "model": "gemma4:12b"
+  },
   "在地化": {
     "gloss": "địa phương hóa",
     "glossHash": "ffcea3e8dc16",
@@ -5104,6 +5166,11 @@
     "glossHash": "1f511de378f5",
     "model": "gemma4:12b"
   },
+  "基因體": {
+    "gloss": "bộ gen",
+    "glossHash": "092eff0337d2",
+    "model": "gemma4:12b"
+  },
   "基本類型": {
     "gloss": "kiểu cơ bản",
     "glossHash": "18b7379c4979",
@@ -5142,6 +5209,11 @@
   "報導": {
     "gloss": "báo cáo hoặc đưa tin",
     "glossHash": "9a2b573f0663",
+    "model": "gemma4:12b"
+  },
+  "報導文學": {
+    "gloss": "văn học báo chí",
+    "glossHash": "a2b7f193b7b5",
     "model": "gemma4:12b"
   },
   "報酬率": {
@@ -5215,6 +5287,11 @@
   "外來鍵": {
     "gloss": "Phím ngoại nhập",
     "glossHash": "12713bdab7fa",
+    "model": "gemma4:12b"
+  },
+  "外匯存底": {
+    "gloss": "dự trữ ngoại hối",
+    "glossHash": "303cfdba446b",
     "model": "gemma4:12b"
   },
   "外帶": {
@@ -5387,6 +5464,16 @@
     "china_path": "Cách dùng tại Hồng Kông",
     "textHash": "e8fe7118d612"
   },
+  "太空梭": {
+    "gloss": "con tàu vũ trụ",
+    "glossHash": "54ea675a0ef5",
+    "model": "gemma4:12b"
+  },
+  "太陽眼鏡": {
+    "gloss": "kính râm",
+    "glossHash": "436a6e8e141b",
+    "model": "gemma4:12b"
+  },
   "失智症": {
     "gloss": "bệnh mất trí nhớ",
     "glossHash": "81506c21389d",
@@ -5495,6 +5582,11 @@
     "notes": "Nguồn: caris-events/invade (CC0)",
     "origin": "Mô tả làn da đẹp rạng rỡ, giống như vừa mới được mẹ sinh ra vậy. Đôi khi có thể nói là 「與生俱來」(tự nhiên có sẵn) hoặc 「天生的」(bẩm sinh).",
     "textHash": "e5f5f0764631"
+  },
+  "嬉皮": {
+    "gloss": "người theo phong cách hippie",
+    "glossHash": "6714e7f88459",
+    "model": "gemma4:12b"
   },
   "子句": {
     "gloss": "mệnh đề phụ",
@@ -5635,6 +5727,16 @@
   "安裝檔": {
     "gloss": "tệp cài đặt",
     "glossHash": "b2681c686bca",
+    "model": "gemma4:12b"
+  },
+  "安親班": {
+    "gloss": "trung tâm chăm sóc sau giờ học",
+    "glossHash": "12d7d9195a60",
+    "model": "gemma4:12b"
+  },
+  "安非他命": {
+    "gloss": "amphetamine",
+    "glossHash": "2f777d5ad047",
     "model": "gemma4:12b"
   },
   "宏": {
@@ -6120,6 +6222,11 @@
   "已停用": {
     "gloss": "đã bị vô hiệu hóa",
     "glossHash": "4a028b7bed2f",
+    "model": "gemma4:12b"
+  },
+  "已開發國家": {
+    "gloss": "quốc gia đã phát triển",
+    "glossHash": "c7396398741b",
     "model": "gemma4:12b"
   },
   "巴塞隆納": {
@@ -6930,6 +7037,11 @@
     "glossHash": "3da684791a15",
     "model": "gemma4:12b"
   },
+  "戴奧辛": {
+    "gloss": "dioxin",
+    "glossHash": "c9513d85b281",
+    "model": "gemma4:12b"
+  },
   "房貸": {
     "gloss": "Khoản vay mua nhà",
     "glossHash": "8e0323f41866",
@@ -7035,6 +7147,11 @@
     "notes": "Dùng chung ở cả hai bên, giữ nguyên bản ghi để không tạo ra sự khác biệt không đáng có (Tiêu chuẩn của Triết Vũ 2026-09-05): 「托幼」 cũng được sử dụng phổ biến tại Đài Loan (cơ sở trông giữ trẻ, trung tâm 「托幼」), không có sự khác biệt riêng biệt.",
     "textHash": "9ef3db129785"
   },
+  "扮家家酒": {
+    "gloss": "trò chơi đóng vai gia đình",
+    "glossHash": "d7b61f4ffc99",
+    "model": "gemma4:12b"
+  },
   "扯淡": {
     "gloss": "nói nhảm / vô lý",
     "glossHash": "c06520c61b3f",
@@ -7098,6 +7215,11 @@
     "origin": "Hành động đưa hình ảnh từ điện thoại hoặc máy tính lên TV. Trang hướng dẫn tiếng Trung giản thể của Google Đài Loan 〈從 Chrome 投放到電視〉 (Truyền từ Chrome đến TV) viết là 「你投放的影片或圖片會顯示在電腦和電視上」 (Video hoặc hình ảnh bạn gửi sẽ hiển thị trên máy tính và TV); tiêu đề hướng dẫn của BenQ Đài Loan năm 2021 là 「手機畫面投影／鏡射到電視」 (Chiếu/Phản chiếu màn hình điện thoại lên TV), nội dung chính nói 「把手機、平板甚至電腦的畫面或影片投放到電視上」 (Đưa hình ảnh hoặc video của điện thoại, máy tính bảng thậm chí là máy tính lên TV). Trên cùng một trang, nội dung chính không xuất hiện 「投屏」, nhưng nhãn lại treo 「手機投屏」 (Truyền màn hình điện thoại). Trung Quốc nói 「投屏」, trang hỗ trợ của Huawei tại Trung Quốc, tin tức cộng đồng tại Trung Quốc (ví dụ như cư dân mạng 「投屏」 để tưởng niệm tại trung tâm thương mại) đều sử dụng như vậy.",
     "fork_cause": "「屏」 là một thành viên trong nhóm từ vựng (như 鎖屏 - khóa màn hình, 黑屏 - màn hình đen, 截屏 - chụp màn hình, 大屏 - màn hình lớn); giao diện bản địa hóa tại Đài Loan đi theo hướng 「畫面／螢幕／投放」 (hình ảnh/màn hình/gửi), còn Trung Quốc đi theo hướng 「屏」.",
     "textHash": "7c07c40f8b21"
+  },
+  "投影機": {
+    "gloss": "máy chiếu",
+    "glossHash": "63fd486ee639",
+    "model": "gemma4:12b"
   },
   "投訴電話": {
     "gloss": "số điện thoại khiếu nại",
@@ -7350,6 +7472,11 @@
     "notes": "Thuật ngữ bản địa hóa giao diện, từ 「推播」 (Đài Loan) đã được cố định vững chắc, còn 「推送」 (Trung Quốc) được sử dụng trong giao diện của các ứng dụng tại Trung Quốc.",
     "origin": "Phân tách dịch thuật cho 'push notification': Đài Loan dịch là 「推播通知」 (推播), Trung Quốc dịch là 「推送」 (消息推送). Giao diện điện thoại tại Đài Loan (phiên bản tiếng Hoa giản thể của Apple, Google) đã cố định là 「推播」, các ứng dụng và giao diện tiếng Hoa giản thể tại Trung Quốc sử dụng 「推送」. Người dùng tại Đài Loan khi sử dụng các ứng dụng của Trung Quốc (như 小紅書, 抖音) sẽ nhìn thấy 「推送」 trong trang cài đặt.",
     "textHash": "06e39d9ebef2"
+  },
+  "掩埋場": {
+    "gloss": "bãi rác",
+    "glossHash": "ab3bcafdf999",
+    "model": "gemma4:12b"
   },
   "措施": {
     "gloss": "Biện pháp",
@@ -8067,6 +8194,11 @@
   "東加": {
     "gloss": "Dominica",
     "glossHash": "cc7cc7d8e0af",
+    "model": "gemma4:12b"
+  },
+  "東協": {
+    "gloss": "ASEAN",
+    "glossHash": "eec48a1e9114",
     "model": "gemma4:12b"
   },
   "果凍": {
@@ -10043,6 +10175,11 @@
     "glossHash": "783e168f25f6",
     "model": "gemma4:12b"
   },
+  "紅血球": {
+    "gloss": "hồng cầu",
+    "glossHash": "67f8ca7f4c78",
+    "model": "gemma4:12b"
+  },
   "紋理": {
     "gloss": "vân bề mặt hoặc hoa văn",
     "glossHash": "10946eba81d0",
@@ -10512,6 +10649,11 @@
     "origin": "Thuật ngữ 「鐵哥們」(Thiết ca muội) bắt nguồn từ vùng Đông Bắc Trung Quốc, là cách gọi dành cho những người bạn thân thiết.",
     "textHash": "b764438e7fbb"
   },
+  "考古題": {
+    "gloss": "đề thi cũ",
+    "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
   "聖克里斯多福及尼維斯": {
     "gloss": "Saint Kitts and Nevis",
     "glossHash": "b29366e06fc4",
@@ -10520,6 +10662,11 @@
   "聖地牙哥": {
     "gloss": "Santiago",
     "glossHash": "eea5110d6cc1",
+    "model": "gemma4:12b"
+  },
+  "聖嬰": {
+    "gloss": "hiện tượng El Niño",
+    "glossHash": "365f552f4e15",
     "model": "gemma4:12b"
   },
   "聖文森乖格瑞那丁": {
@@ -10645,6 +10792,11 @@
     "glossHash": "e1d1ca78a364",
     "model": "gemma4:12b"
   },
+  "胺基酸": {
+    "gloss": "axit amin",
+    "glossHash": "b17ae4417de2",
+    "model": "gemma4:12b"
+  },
   "脫單": {
     "gloss": "tìm được đối tượng / thoát đời độc thân",
     "glossHash": "2be52f85c3b3",
@@ -10661,6 +10813,11 @@
   "腦中風": {
     "gloss": "đột quỵ não",
     "glossHash": "ec4091739c7f",
+    "model": "gemma4:12b"
+  },
+  "腦力激盪": {
+    "gloss": "động não",
+    "glossHash": "d0521bd1a540",
     "model": "gemma4:12b"
   },
   "腦子": {
@@ -10715,6 +10872,11 @@
     "glossHash": "f3159ae8304e",
     "model": "gemma4:12b"
   },
+  "自動販賣機": {
+    "gloss": "máy bán hàng tự động",
+    "glossHash": "50012b2c8a8b",
+    "model": "gemma4:12b"
+  },
   "自取": {
     "gloss": "tự đến lấy",
     "glossHash": "45c30cb48f7d",
@@ -10758,6 +10920,11 @@
     "glossHash": "a2791926dd5a",
     "model": "gemma4:12b"
   },
+  "航廈": {
+    "gloss": "nhà ga sân bay",
+    "glossHash": "9152cfff2deb",
+    "model": "gemma4:12b"
+  },
   "艾特": {
     "gloss": "gắn thẻ hoặc nhắc tên",
     "glossHash": "8507fff95729",
@@ -10774,6 +10941,11 @@
   "芝士": {
     "gloss": "phô mai",
     "glossHash": "c34dad02c938",
+    "model": "gemma4:12b"
+  },
+  "芮氏": {
+    "gloss": "thang đo Richter",
+    "glossHash": "cd47741ed72d",
     "model": "gemma4:12b"
   },
   "花生": {
@@ -10930,6 +11102,11 @@
   "薌劇": {
     "gloss": "hát kịch",
     "glossHash": "9ea0629569f0",
+    "model": "gemma4:12b"
+  },
+  "薩克斯風": {
+    "gloss": "kèn saxophone",
+    "glossHash": "603d4c967860",
     "model": "gemma4:12b"
   },
   "薯條": {
@@ -11274,6 +11451,11 @@
     "glossHash": "ca53b2c5a2e6",
     "model": "gemma4:12b"
   },
+  "行車執照": {
+    "gloss": "giấy đăng ký xe",
+    "glossHash": "8bc95f9ccda5",
+    "model": "manual"
+  },
   "行銷策略": {
     "gloss": "Chiến lược tiếp thị",
     "glossHash": "8502533f2f62",
@@ -11350,6 +11532,11 @@
   "複雜性類別": {
     "gloss": "complexity category",
     "glossHash": "21a266e7bec6",
+    "model": "gemma4:12b"
+  },
+  "西洋棋": {
+    "gloss": "cờ vua",
+    "glossHash": "27b24d8ad0ea",
     "model": "gemma4:12b"
   },
   "西蘭花": {
@@ -11808,6 +11995,11 @@
     "origin": "Chỉ một số trang thông tin trên điện thoại khi vuốt sang trái từ màn hình chính, trang này thường có các tiện ích hoặc dự báo thời tiết. Vì vuốt sang phải sẽ là trang thứ hai, nên việc vuốt sang trái được người Trung Quốc gọi là 「負一」 (phụ nhất).",
     "textHash": "04acfe7853e4"
   },
+  "負成長": {
+    "gloss": "tăng trưởng âm",
+    "glossHash": "8445aaf86e8a",
+    "model": "gemma4:12b"
+  },
   "負載平衡": {
     "gloss": "cân bằng tải",
     "glossHash": "94fba352d283",
@@ -12218,6 +12410,11 @@
     "glossHash": "50bf28043381",
     "model": "gemma4:12b"
   },
+  "身分證": {
+    "gloss": "thẻ căn cước",
+    "glossHash": "03ca04a92eea",
+    "model": "gemma4:12b"
+  },
   "躺平": {
     "gloss": "Từ bỏ nỗ lực, sống thụ động",
     "glossHash": "b439b2bd3ee0",
@@ -12348,6 +12545,11 @@
     "origin": "Sự việc bi thảm, tiêu điều đến mức khiến mắt người nhìn vào cảm thấy khó chịu.",
     "textHash": "c2f88758a5cf"
   },
+  "辦公大樓": {
+    "gloss": "tòa nhà văn phòng",
+    "glossHash": "b8d615dc3baa",
+    "model": "gemma4:12b"
+  },
   "辨識": {
     "gloss": "Nhận diện",
     "glossHash": "8f81d0b3f7a2",
@@ -12375,6 +12577,11 @@
   "追加評價": {
     "gloss": "Thêm đánh giá",
     "glossHash": "045c0ad029ae",
+    "model": "gemma4:12b"
+  },
+  "追撞": {
+    "gloss": "đâm đuôi xe",
+    "glossHash": "adc059084fee",
     "model": "gemma4:12b"
   },
   "追高": {
@@ -12565,6 +12772,11 @@
   "運送中": {
     "gloss": "đang vận chuyển",
     "glossHash": "43610284b8c9",
+    "model": "gemma4:12b"
+  },
+  "過動症": {
+    "gloss": "hội chứng tăng động giảm chú ý",
+    "glossHash": "5258932c5dde",
     "model": "gemma4:12b"
   },
   "過度擬合": {
@@ -12775,6 +12987,11 @@
   "配送中": {
     "gloss": "đang giao hàng",
     "glossHash": "486298fe7d02",
+    "model": "gemma4:12b"
+  },
+  "酪梨": {
+    "gloss": "quả bơ",
+    "glossHash": "d056d80c1ea0",
     "model": "gemma4:12b"
   },
   "酸牛奶": {
@@ -12992,6 +13209,11 @@
     "notes": "Cộng đồng mã nguồn mở tại Đài Loan cũng sử dụng rộng rãi thuật ngữ 「開源」 (mã nguồn mở) (ví dụ như Quỹ Văn hóa Mở OCF). Cả hai bên đều sử dụng chung, không phải là sự khác biệt một chiều.",
     "textHash": "c0339eb9f2ef"
   },
+  "開發中國家": {
+    "gloss": "các quốc gia đang phát triển",
+    "glossHash": "23324bbc7769",
+    "model": "gemma4:12b"
+  },
   "開盒": {
     "gloss": "tìm kiếm thông tin cá nhân",
     "glossHash": "ba70b13b70f9",
@@ -13078,6 +13300,16 @@
   "阿拉伯聯合大公國": {
     "gloss": "Các Tiểu vương quốc Ả Rập Thống nhất",
     "glossHash": "843ce61f3cc6",
+    "model": "gemma4:12b"
+  },
+  "阿斯匹靈": {
+    "gloss": "aspirin",
+    "glossHash": "426476a20e64",
+    "model": "gemma4:12b"
+  },
+  "阿茲海默症": {
+    "gloss": "bệnh Alzheimer",
+    "glossHash": "5c59f008e01e",
     "model": "gemma4:12b"
   },
   "附加元件": {
@@ -13403,6 +13635,11 @@
   "電鍋": {
     "gloss": "nồi cơm điện",
     "glossHash": "ce9940c00342",
+    "model": "gemma4:12b"
+  },
+  "震央": {
+    "gloss": "tâm chấn",
+    "glossHash": "62d24420addf",
     "model": "gemma4:12b"
   },
   "青年活動中心": {
@@ -14009,6 +14246,11 @@
     "origin": "Sự phân tách cách nói của hai bờ eo biển khi màn hình bị lỗi và tối đen: Đài Loan nói 「黑畫面」(hình ảnh đen), 「螢幕變黑」(màn hình biến đen), Trung Quốc nói 「黑屏」(màn hình đen). Nhóm từ hệ 「屏」 (屏幕、黑屏、藍屏、鎖屏、投屏、截屏) là một hệ thống đầy đủ của các thuật ngữ công nghệ xâm nhập, tương ứng tại Đài Loan là hệ 「幕」 (螢幕、黑畫面、藍白畫面、鎖定畫面、投影、截圖). Các video sửa chữa đồ điện tử 3C và hỏi đáp trên diễn đàn của Trung Quốc là các kênh nhập chính.",
     "textHash": "a4ba827afde9"
   },
+  "黑盒子": {
+    "gloss": "hộp đen",
+    "glossHash": "defb0a2902c1",
+    "model": "gemma4:12b"
+  },
   "黑箱測試": {
     "gloss": "Kiểm thử hộp đen",
     "glossHash": "36cdd6174a3b",
@@ -14061,6 +14303,11 @@
     "notes": "Nguồn: caris-events/invade (CC0)",
     "origin": "Dùng để mô tả nhân vật chính trong câu chuyện vốn dĩ đã nhận được sự đối xử cực kỳ tốt, hoặc sở hữu kỹ năng vượt trội để thống trị thế giới.",
     "textHash": "b173abbaf706"
+  },
+  "龐克": {
+    "gloss": "phong cách punk",
+    "glossHash": "30840c8b097b",
+    "model": "gemma4:12b"
   },
   "龐克族": {
     "gloss": "người thuộc phong cách punk",

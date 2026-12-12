@@ -29,7 +29,7 @@ translatedAt: '2026-11-05T05:04:23.656535+00:00'
 
 > **Tổng quan 30 giây:** Năm 1874, Nhật Bản lấy cớ dân chài Lưu Cầu bị hại, đã phái Tây Hương Tòng Đạo (Nishimura Takashi) dẫn quân đổ bộ lên Đài Loan. Xung đột này đạt đỉnh điểm tại chiến trường cổ Thạch Môn, cuối cùng kết thúc bằng việc triều đình nhà Thanh trả 500.000 lượng bạch ngân, thừa nhận hành động "bảo dân nghĩa cử" (sứ mệnh bảo vệ dân chúng) của Nhật Bản. Sự kiện này chấm dứt sự song phương trung thành của Lưu Cầu, thúc đẩy triều đình nhà Thanh mở ra chính sách "Khai sơn phủ phiên" (mở núi, an撫 người phiên), đưa Đài Loan chính thức bước vào sân khấu quản trị hiện đại hóa.
 
-Tháng 11 năm 1871, một chiếc thuyền triều cống từ đảo Miyako gặp nạn tại Bát Dao Loan (Badaowan),屏东. Sau khi lên bờ, 66 thủy thủ do bất đồng ngôn ngữ và hiểu lầm văn hóa, đã bị người bản địa tại Cao Sĩ Phật xã (Gaoshifu) và Mãn Đan xã (Mudan) giết hại 54 người[^1]. Bi kịch được gọi là "Sự kiện Bát Dao Loan" này, ba năm sau đã trở thành cái cớ hoàn hảo cho chính phủ Minh Trị tiến hành mở rộng ra bên ngoài. Tháng 5 năm 1874, bất chấp sự phản đối của các nước như Anh và Mỹ, Nhật Bản đã phái lục quân trung tướng Tây Hương Tòng Đạo dẫn dắt hơn 3.000 binh sĩ đổ bộ lên Lang Kiều (nay là Hengchun). Đây không chỉ là cuộc chiến tranh hải ngoại đầu tiên của Nhật Bản sau Duy Tân Minh Trị, mà còn là một kế hoạch tinh vi mang danh nghĩa "văn minh" để thực hiện mục tiêu "lãnh thổ" của mình[^2].
+Tháng 11 năm 1871, một chiếc thuyền triều cống từ đảo Miyako gặp nạn tại Bát Dao Loan (Badaowan), Bình Đông. Sau khi lên bờ, 66 thủy thủ do bất đồng ngôn ngữ và hiểu lầm văn hóa, đã bị người bản địa tại Cao Sĩ Phật xã (Gaoshifu) và Mãn Đan xã (Mudan) giết hại 54 người[^1]. Bi kịch được gọi là "Sự kiện Bát Dao Loan" này, ba năm sau đã trở thành cái cớ hoàn hảo cho chính phủ Minh Trị tiến hành mở rộng ra bên ngoài. Tháng 5 năm 1874, bất chấp sự phản đối của các nước như Anh và Mỹ, Nhật Bản đã phái lục quân trung tướng Tây Hương Tòng Đạo dẫn dắt hơn 3.000 binh sĩ đổ bộ lên Lang Kiều (nay là Hengchun). Đây không chỉ là cuộc chiến tranh hải ngoại đầu tiên của Nhật Bản sau Duy Tân Minh Trị, mà còn là một kế hoạch tinh vi mang danh nghĩa "văn minh" để thực hiện mục tiêu "lãnh thổ" của mình[^2].
 
 ## Căng thẳng cốt lõi: Thuộc dân của ai? Vùng đất hóa ngoại của ai?
 
@@ -37,11 +37,11 @@ Mâu thuẫn cốt lõi của Sự kiện Mãn Đan Xã nằm ở khoảng cách
 
 📝 Ghi chú của người bảo tàng: Cách nói "hóa ngoại" của triều đình nhà Thanh ban đầu là để tránh trách nhiệm ngoại giao, nhưng lại bị Nhật Bản lợi dụng làm cơ sở pháp lý cho sự xâm lược. Cuộc tranh luận này buộc triều đình nhà Thanh phải học hỏi khái niệm chủ quyền hiện đại, chấm dứt việc quản trị biên giới mơ hồ.
 
-| Lập trường triều đình nhà Thanh                                                      | Lập trường Nhật Bản                                                         |
-| :----------------------------------------------------------------------------------- | :-------------------------------------------------------------------------- |
-| Toàn đảo Đài Loan đều là版图 (lãnh thổ), nhưng vùng phiên không áp dụng quyền trị lý | Vùng phiên là "đất vô chủ", không trị lý tức là vô chủ                      |
-| Lưu Cầu là nước phiên thuộc của nhà Thanh, Nhật Bản không có quyền can thiệp         | Dân Lưu Cầu là "thuộc dân của Đế quốc Nhật Bản", xuất binh là để bảo vệ dân |
-| Xem sự kiện là xung đột địa phương, muốn yên ổn sự việc                              | Xem sự kiện là cơ hội để bành trướng đế quốc và xác lập lãnh thổ            |
+| Lập trường triều đình nhà Thanh                                                   | Lập trường Nhật Bản                                                         |
+| :-------------------------------------------------------------------------------- | :-------------------------------------------------------------------------- |
+| Toàn đảo Đài Loan đều thuộc lãnh thổ, nhưng vùng phiên không áp dụng quyền trị lý | Vùng phiên là "đất vô chủ", không trị lý tức là vô chủ                      |
+| Lưu Cầu là nước phiên thuộc của nhà Thanh, Nhật Bản không có quyền can thiệp      | Dân Lưu Cầu là "thuộc dân của Đế quốc Nhật Bản", xuất binh là để bảo vệ dân |
+| Xem sự kiện là xung đột địa phương, muốn yên ổn sự việc                           | Xem sự kiện là cơ hội để bành trướng đế quốc và xác lập lãnh thổ            |
 
 ## Chiến dịch Thạch Môn: Sự kháng cự cuối cùng của cha con A Lặc Cổ
 
@@ -74,7 +74,7 @@ Sự kiện Mãn Đan Xã đã đánh thức hoàn toàn cảm giác khủng ho�
 | Tuyến Trung | Ngô Quang Đạt   | Từ Lâm Phiếm (Nam Đầu) đến Phổ Thạch Các (Hoa Liên) |
 | Tuyến Nam   | Trương Kỳ Quang | Từ Phượng Sơn đến Bi Nam                            |
 
-Ngoài ra, Thẩm Bảo Trinh còn增设 (thêm) huyện Hengchun, nâng cấp phủ Đài Loan,增设 (thêm) phủ Đài Bắc, chính thức đưa cực nam và cực đông của Đài Loan vào版图 (lãnh thổ) hành chính. Đài Loan từ một hòn đảo bị lề hóa, đã转身 (quay người) trở thành cửa ngõ chiến lược trên tuyến đầu phòng thủ biển của Đế quốc nhà Thanh[^11].
+Ngoài ra, Thẩm Bảo Trinh còn lập thêm huyện Hengchun, nâng cấp phủ Đài Loan, lập thêm phủ Đài Bắc, chính thức đưa cực nam và cực đông của Đài Loan vào lãnh thổ hành chính. Đài Loan từ một hòn đảo bị lề hóa, đã chuyển mình trở thành cửa ngõ chiến lược trên tuyến đầu phòng thủ biển của Đế quốc nhà Thanh[^11].
 
 | 1871    | Sự kiện Bát Dao Loan    | 54 dân chài Miyako bị hại                                       |
 | :------ | :---------------------- | :-------------------------------------------------------------- |
@@ -85,7 +85,7 @@ Ngoài ra, Thẩm Bảo Trinh còn增设 (thêm) huyện Hengchun, nâng cấp p
 
 ## Lời kết: Dư âm lịch sử trong thung lũng
 
-Ngày nay bước vào chiến trường cổ Thạch Môn, thung lũng vẫn hiểm峻 (hiểm trở), nhưng mùi thuốc súng năm xưa đã随风 (theo gió) bay đi. Sự kiện Mãn Đan Xã để lại không chỉ là đài kỷ niệm trên đỉnh núi Thạch Môn, mà còn là dấu chân sâu sắc của Đài Loan tiến tới quản trị nhà nước hiện đại. Nó nhắc nhở chúng ta, số phận của Đài Loan luôn gắn liền chặt chẽ với địa chính trị của Đông Á乃至 (và cả) thế giới. Từ "vùng đất hóa ngoại" đến "cửa ngõ chiến lược", Đài Loan trong cuộc va chạm văn minh này đã hoàn thành sự thức tỉnh chủ quyền đau đớn nhưng cần thiết.
+Ngày nay bước vào chiến trường cổ Thạch Môn, thung lũng vẫn hiểm trở, nhưng mùi thuốc súng năm xưa đã theo gió bay đi. Sự kiện Mãn Đan Xã để lại không chỉ là đài kỷ niệm trên đỉnh núi Thạch Môn, mà còn là dấu chân sâu sắc của Đài Loan tiến tới quản trị nhà nước hiện đại. Nó nhắc nhở chúng ta, số phận của Đài Loan luôn gắn liền chặt chẽ với địa chính trị của Đông Á và cả thế giới. Từ "vùng đất hóa ngoại" đến "cửa ngõ chiến lược", Đài Loan trong cuộc va chạm văn minh này đã hoàn thành sự thức tỉnh chủ quyền đau đớn nhưng cần thiết.
 
 ## Đọc thêm
 

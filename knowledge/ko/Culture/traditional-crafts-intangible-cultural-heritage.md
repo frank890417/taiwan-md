@@ -266,33 +266,33 @@ _산샤 구 역사 문화관 전시 '남과 백 시리즈' 남염 의복, 산샤
 
 [^7]: [National Intangible Cultural Heritage (South Korea)](<https://en.wikipedia.org/wiki/National_Intangible_Cultural_Heritage_(South_Korea)>) — 영어 위키백사 한국 중요 무형문화재 제도 항목, 1962년 입법, 일본 모방하지만 범위가 더 넓음.
 
-[^8]: [잉거의 발전](https://www.yingge.ntpc.gov.tw/home.jsp?id=6fed0da13b535525) — 신베이시 잉거 구 공서官网 '잉거의 발전' 연혁, 1804년 우안 바다 건너 가마 열기, 1853년 징산푸로 이전의 완전한 시계와 지리 맥락.
+[^8]: [잉거의 발전](https://www.yingge.ntpc.gov.tw/home.jsp?id=6fed0da13b535525) — 신베이시 잉거 구 공서 공식 웹사이트 '잉거의 발전' 연혁, 1804년 우안 바다 건너 가마 열기, 1853년 징산푸로 이전의 완전한 시계와 지리 맥락.
 
 [^9]: [마차진—잉거 도자기 역사](https://openmuseum.tw/muse/exhibition/2ef9b3d6c88b6ccff5bc017db7bdf83e) — 개방 박물관 '마차진' 온라인 전시, 잉거 도자기 기원과 자차오 우씨 가문 타이완 도착 경로의 전시적 서사.
 
-[^10]: [Kiln It! Yingge's 200 Years of Ceramics History](https://www.taiwan-panorama.com/en/Articles/Details?Guid=36e1a9b6-3996-47b4-a750-20d984fe8844) — 타이완 광화 잡지 영어판 잉거 200년 도자기사专题, 1895년 일제 식산흥업 + 1931년 산업화 운동의 상세 시계와 영어 일수 자료 대비.
+[^10]: [Kiln It! Yingge's 200 Years of Ceramics History](https://www.taiwan-panorama.com/en/Articles/Details?Guid=36e1a9b6-3996-47b4-a750-20d984fe8844) — 타이완 광화 잡지 영어판 잉거 200년 도자기사 특집, 1895년 일제 식산흥업 + 1931년 산업화 운동의 상세 시계와 영어 일수 자료 대비.
 
 [^11]: [잉거 신왕집자](https://dailyfocus.news/porcelain/) — 잉거 노포 도자기 브랜드 '신왕집자' 공식 자료, 1990년대 정점 1,300 공장 데이터와 '타이완 징전' 국제 호칭 출처.
 
-[^12]: [T22 Magazine 생산지誌 01 토토, 가마 불과 기억, 잉거의不平凡之路](https://www.tdri.org.tw/zh-TW/news/431) — 타이완 디자인 연구원 TDRI 잉거 생산지誌专题, 비금속류 제품 공장 수 연간 데이터(701→662→554→289)와 쇠퇴 3因 포함.
+[^12]: [T22 Magazine 產地誌 01 陶土、窯燒與記憶，鶯歌的不平凡之路](https://www.tdri.org.tw/zh-TW/news/431) — 타이완 디자인 연구원 TDRI 잉거 산지지 특집, 비금속류 제품 공장 수 연간 데이터(701→662→554→289)와 쇠퇴 3대 원인 포함.
 
-[^13]: [산이 목조각 스타일, 기원 및演变-02-기목교조의兴起와 동달물산 설립](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Event&id=259834) — 국가문화기억고, 산이 목조각 1918년 우진바오 + 오카자키 합자 '동달물산 주식회사'의 상세 기원 고증.
+[^13]: [산이 목조각 스타일, 기원 및 변천-02-기목교조의 흥기와 동달물산 설립](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Event&id=259834) — 국가문화기억고, 산이 목조각 1918년 우진바오 + 오카자키 합자 '동달물산 주식회사'의 상세 기원 고증.
 
-[^14]: [Meinong oil-paper umbrellas](https://english.hakka.gov.tw/Content/Content?NodeID=684&PageID=42444&LanguageType=ENG) — 하카위원회 영어판 메이농 종이 우산专题, 일제 다이쇼 도입, 린아귀 + 우전싱 광둥 장인 초청 전수, 1960년대 연간 2만 개와 4,000만 생산가치 데이터 포함.
+[^14]: [Meinong oil-paper umbrellas](https://english.hakka.gov.tw/Content/Content?NodeID=684&PageID=42444&LanguageType=ENG) — 하카위원회 영어판 메이농 종이 우산 특집, 일제 다이쇼 도입, 린아귀 + 우전싱 광둥 장인 초청 전수, 1960년대 연간 2만 개와 4,000만 생산가치 데이터 포함.
 
-[^15]: [용구에서 예술품으로——메이농 종이 우산](https://www.taiwan-panorama.com/Articles/Details?Guid=bee14bb4-c7a7-44e1-8fc7-abeea46586c7&CatId=9) — 타이완 광화 잡지 1981년 현장 조사专题, 린샹훙 광룽싱 공장 인용문 '후계자 없는 국면에 직면'과当年 생산 규격, 판매가, 공정의 일수 기록.
+[^15]: [용구에서 예술품으로——메이농 종이 우산](https://www.taiwan-panorama.com/Articles/Details?Guid=bee14bb4-c7a7-44e1-8fc7-abeea46586c7&CatId=9) — 타이완 광화 잡지 1981년 현장 조사 특집, 린샹훙 광룽싱 공장 인용문 '후계자 없는 국면에 직면'과 그해 생산 규격, 판매가, 공정의 일수 기록.
 
 [^16]: [황투산](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%A1%97%E5%B1%B1) — 위키백사 황투산 항목(1926–2020), 그의 1939년 주산 군 대공 예전습소 입학, 전후 타이완 대공 공예 중추 지위, 2010년 '대공' 보존자로 인정받은 완전한 경력 기록.
 
-[^17]: [삼각용 문화 협진회 소개](http://www.sanchiaoyung.org.tw/front/bin/home.phtml) — 삼각용 문화 협진회官网 연혁, 1990년 산샤 남염 부흥 기원, 1994년 문사 스튜디오, 1996년 협회 설립, 1999년 남염 추진 및 기술 복원 계획의 완전한 시계.
+[^17]: [삼각용 문화 협진회 소개](http://www.sanchiaoyung.org.tw/front/bin/home.phtml) — 삼각용 문화 협진회 공식 웹사이트 연혁, 1990년 산샤 남염 부흥 기원, 1994년 문사 스튜디오, 1996년 협회 설립, 1999년 남염 추진 및 기술 복원 계획의 완전한 시계.
 
 [^18]: [전 사찰에서 인간에 이르기, 교지도 대가 린궈이](https://www.rhythmsmonthly.com/?p=35716) — 경전 잡지 인물 인터뷰, 린궈이의 1981년 학자 자천궁 예왕 교지도 수리, 10여 년 유약 비율 더듬기, 최종 예왕 교지도 제3대 전인으로 인정받은 완전한 이야기와 인용문.
 
 [^19]: [Yuma Taru](https://en.wikipedia.org/wiki/Yuma_Taru) — 영어 위키백사 유마달루 항목, 1992년田野調查 100+ 부락 돌기, 8개 타이아 아군, 한명 황야리, 1963년 묘리 타이안 출생 배경.
 
-[^20]: [Atayal Historian | Buanay Watan](https://www.moc.gov.tw/en/information_235_77197.html) — 문화부 MOC 영어판专题, 남편 바우나이 와탄 1996-1999년 《K'gi na yaki(할머니의 부자)》 다큐멘터리 촬영 작업 과정.
+[^20]: [Atayal Historian | Buanay Watan](https://www.moc.gov.tw/en/information_235_77197.html) — 문화부 MOC 영어판 특집, 남편 바우나이 와탄 1996-1999년 《K'gi na yaki(할머니의 부자)》 다큐멘터리 촬영 작업 과정.
 
-[^21]: [Indigenous artist preserves traditional Atayal weaving](https://taiwanreview.nat.gov.tw/AMP/Culture/Top-News/24402/Indigenous-artist-preserves-traditional-Atayal-weaving) — Taiwan Today 영어판专题, 야동 공방 상비 부락 운영, 누적 성공 복원 400-500건 타이아 전통 의복 작업 규모 통계.
+[^21]: [Indigenous artist preserves traditional Atayal weaving](https://taiwanreview.nat.gov.tw/AMP/Culture/Top-News/24402/Indigenous-artist-preserves-traditional-Atayal-weaving) — Taiwan Today 영어판 특집, 야동 공방 상비 부락 운영, 누적 성공 복원 400-500건 타이아 전통 의복 작업 규모 통계.
 
 [^22]: [유마·달루](https://zh.wikipedia.org/zh-tw/%E5%B0%A4%E7%91%AA%C2%B7%E9%81%94%E9%99%B8) — 위키백사 유마달루 항목, 2016년(민국 105년) 문화부로부터 '타이아 염직—夾織과 挑織 기법 및 타이아 직문' 중요 전통 공예 보존자로 인정받음, 당시 가장 젊은 인간국보(53세)의 공식 기록.
 
@@ -300,12 +300,12 @@ _산샤 구 역사 문화관 전시 '남과 백 시리즈' 남염 의복, 산샤
 
 [^24]: [국가문화유산망 중요 전통 공예 보존자](https://nchdb.boch.gov.tw/announcement/310) — 문화부 국가문화유산망 공식 공고, 2021년 말 기준 누적 21개 항목 29명 '중요 전통 공예 보존자'의 공식 명단과 인정 연도.
 
-[^25]: [Bureau of Cultural Heritage](https://www.moc.gov.tw/en/News_Content2.aspx?n=389&s=14012) — 문화부 영어판 문자국官网, 2023년 5월 기준 타이완 무형문화유산 6대류 615개 항목 통계, 전통 공예 분류 182개 항목 세목 포함.
+[^25]: [Bureau of Cultural Heritage](https://www.moc.gov.tw/en/News_Content2.aspx?n=389&s=14012) — 문화부 영어판 문자국 공식 웹사이트, 2023년 5월 기준 타이완 무형문화유산 6대류 615개 항목 통계, 전통 공예 분류 182개 항목 세목 포함.
 
 [^26]: [전통 장사 인재 단층, 문자국 양성 과정 북남 모두 참여](https://news.ltn.com.tw/news/life/breakingnews/2383523) — 자유시보 보도, 문자국이 전국 600여 명 '전통 장사' 자격 중 50세 미만 '소수'에 불과함을 인정, 문자국 위촉 국립타이난예술대학이 토수 니작류 양성 과정 주관하는 공식 설명 포함.
 
-[^27]: [부자 3인 진호박으로 예창—호박 공예 인간국보 천완능 가문](https://art.ltn.com.tw/article/paper/1556119) — 자유시보 예주말 천완능 가문专题, '어제 혁신, 오늘 전통; 오늘 혁신, 내일 전통'逐字 인용문과 루강 호박 공예 3대 가업의 상세 기록.
+[^27]: [부자 3인 진호박으로 예창—호박 공예 인간국보 천완능 가문](https://art.ltn.com.tw/article/paper/1556119) — 자유시보 예주말 천완능 가문 특집, '어제 혁신, 오늘 전통; 오늘 혁신, 내일 전통'逐字 인용문과 루강 호박 공예 3대 가업의 상세 기록.
 
 [^28]: [디자이너 샤오칭양: 좋은 문화가 있어야, 좋은 문창이 가능하다](https://www.thenewslens.com/article/65127) — The News Lens 샤오칭양 인터뷰, '좋은 문화가 있어야, 좋은 문창이 가능하다' 핵심 관점과 타이완 문창과 공예 관계의 상세 논의.
 
-[^29]: [평생 칠 공예에 헌신한 타이완 국보 칠공예 대가! 난터우 '메이연칠예' 왕칭솽 노선생의 장인 시간을 보다](https://www.wowlavie.com/article/ae1601482) — La Vie 잡지 왕칭솽 가문专题, 아들 왕셴민이 아버지의 '칠 공예를 잘하려면, 오래 살아야 합니다' 전述과 3대接班의 가업 공예 기록.
+[^29]: [평생 칠 공예에 헌신한 타이완 국보 칠공예 대가! 난터우 '메이연칠예' 왕칭솽 노선생의 장인 시간을 보다](https://www.wowlavie.com/article/ae1601482) — La Vie 잡지 왕칭솽 가문 특집, 아들 왕셴민이 아버지의 '칠 공예를 잘하려면, 오래 살아야 합니다' 전述과 3대接班의 가업 공예 기록.

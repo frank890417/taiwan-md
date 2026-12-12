@@ -200,7 +200,7 @@ _산샤 구 역사 문화관 내 전시된 인디고 설치 예술 작품 '블�
 
 [^3]: [台灣環境資訊協會：馬藍（大青）](https://sowhc.sow.org.tw/html/observation/plant/a01plant/a010306-da-chin/da-chin.htm) — 마란은爵床科, 목란은 콩과, 서로 다른 과 식물의 구별
 
-[^4]: [卓也文創市集：建藍製程圖解](https://www.joye.com.tw/shop/about.php?PKey=18) — 재배 채취, 칭커 침漬, 다란 산화, 건란 환원의完整 공정对照
+[^4]: [卓也文創市集：建藍製程圖解](https://www.joye.com.tw/shop/about.php?PKey=18) — 재배 채취, 칭커 침지, 다란 산화, 건란 환원의 완전한 공정 대조
 
 [^5]: [ETtoday：退休老師為土地永續種一片田](https://www.ettoday.net/news/20200221/1650831.htm) — 정메이슈 직업 배경 (중싱대학 농학 석사, 국립 위린 농공 교사 겸 과장)과 2001년 인디고 염색 학습 타임라인
 
@@ -260,11 +260,11 @@ _산샤 구 역사 문화관 내 전시된 인디고 설치 예술 작품 '블�
 
 [^33]: [荒野保護協會：藍染，這條路……（陳儷予）](https://www.sow.org.tw/blog/20191111/7032) — 빠른 건란법과 관광 체험 장면 수요 설명
 
-[^34]: [江美玲，《藍染傳統工藝的創新經營：以臺灣三義、日本德島兩地為例》，國立屏東科技大學客家文化產業研究所碩士論文（2018）](https://www.hakka.gov.tw/File/Attach/40937/File_77642.pdf) — BUAISOU 브랜드 아이드로설파이트, 수산화나트륨 사용 고집하지 않는对照段落
+[^34]: [江美玲，《藍染傳統工藝的創新經營：以臺灣三義、日本德島兩地為例》，國立屏東科技大學客家文化產業研究所碩士論文（2018）](https://www.hakka.gov.tw/File/Attach/40937/File_77642.pdf) — BUAISOU 브랜드 아이드로설파이트, 수산화나트륨 사용 고집하지 않는 대조 단락
 
-[^35]: [德島県傳統產業振興協會：Awa-ai](https://t-dentosangyo.com/en/traditional-crafts/awa-ai/) — 아와아이 전성기 농지 규모와现存 생산자 수
+[^35]: [德島県傳統產業振興協會：Awa-ai](https://t-dentosangyo.com/en/traditional-crafts/awa-ai/) — 아와아이 전성기 농지 규모와 현존 생산자 수
 
-[^36]: [樂吃購四國：阿波藍介紹](https://shikoku.letsgojp.com/archives/50/) — 타이완 푸른 풀 연중 다수, 일본 연 1회 기후对照
+[^36]: [樂吃購四國：阿波藍介紹](https://shikoku.letsgojp.com/archives/50/) — 타이완 푸른 풀 연중 다수, 일본 연 1회 기후 대조
 
 [^37]: [教育部台灣環境資訊協會](https://teia.tw/archives/natural_valley_star/ph2021-12-01) — 마란을 쑤저우 안시인이 타이베이 분지 주변 개척 재배한 역사
 
@@ -272,7 +272,7 @@ _산샤 구 역사 문화관 내 전시된 인디고 설치 예술 작품 '블�
 
 [^39]: [文化銀行：剪出一片湛藍——錦興行捍衛客家藍衫的堅毅精神](https://bankofculture.com/archives/4085) — 인디고 저고리 입체 7층 천 순수 수공 봉제와 '경경' 상징 의미 직설 인용
 
-[^40]: [自由時報：客家藍衫大師 101 歲國寶謝景來睡夢中辭世](https://news.ltn.com.tw/news/local/paper/478337) — 셰징라이 생평과 진싱항现存 전통 인디고 저고리 점포 확인
+[^40]: [自由時報：客家藍衫大師 101 歲國寶謝景來睡夢中辭世](https://news.ltn.com.tw/news/local/paper/478337) — 셰징라이 생평과 진싱항 현존 전통 인디고 저고리 점포 확인
 
 [^41]: [大紀元：客家心藍衫情——王惠玲文化尋根之路](http://www.epochtimes.com.tw/9/11/4/125438.htm) — 왕후이링 노장인 인터뷰, 전문서 출간 경험
 

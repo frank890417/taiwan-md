@@ -230,7 +230,7 @@ npm run build
 
 ## 📞 聯絡與貢獻
 
-- **專案**: [Taiwan.md GitHub Repository](https://github.com/taiwan-md/taiwan-md)
+- **專案**: [Taiwan.md GitHub Repository](https://github.com/frank890417/taiwan-md)
 - **問題回報**: 透過 GitHub Issues
 - **內容貢獻**: 歡迎提交 Pull Request
 

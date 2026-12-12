@@ -138,7 +138,7 @@ miin.cc 公式サイトを開くと、最上部の行には「日常随享、自
 
 [^1]: [Threads 上の miin 迷音に関する公開討論](https://www.threads.com/search?q=miin) — 2026 年 6 月 15 日取得；Meta 離脱と迷音移行を呼びかける（約 3,200 「いいね！」）、「7 年級生の再びのデジタル移住、去る去る私たちは miin へ」、Facebook→Threads→迷音の移住チェーン論述、および「掲示板式 vs バブル式」「コメントに「いいね！」や返信ができない」などのユーザー体験に関する批評を含む。引用された「いいね！」数は取得時の概数であり、変動中である。
 
-[^2]: [杜奕瑾——ウィキペディア](https://zh.wikipedia.org/zh-tw/杜奕瑾) — 1976 年高雄生まれ；1995 年 9 月、台湾大学情報工学系二年生として寮で 486 搭載コンピュータ、Linux、オープンソースソフトウェアを用いて PTT を構築、代号「ptt」、創設站长。英文逐字は [PTT Bulletin Board System — Wikipedia](https://en.wikipedia.org/wiki/PTT_Bulletin_Board_System) 参照：「The main site was founded on 9 September 1995 by Yi-Chin Tu（杜奕瑾）... then a sophomore in the Department of Computer Science and Information Engineering at National Taiwan University.」
+[^2]: [杜奕瑾——ウィキペディア](https://zh.wikipedia.org/zh-tw/杜奕瑾) — 1976 年高雄生まれ；1995 年 9 月、台湾大学情報工学系二年生として寮で 486 搭載コンピュータ、Linux、オープンソースソフトウェアを用いて PTT を構築、コード名「ptt」、創設時の初代管理者（站長）。英文逐字は [PTT Bulletin Board System — Wikipedia](https://en.wikipedia.org/wiki/PTT_Bulletin_Board_System) 参照：「The main site was founded on 9 September 1995 by Yi-Chin Tu（杜奕瑾）... then a sophomore in the Department of Computer Science and Information Engineering at National Taiwan University.」
 
 [^3]: [杜奕瑾——ウィキペディア](https://zh.wikipedia.org/zh-tw/杜奕瑾) — 2003 年米国 NIH へ渡り遺伝子配列研究；2006 年マイクロソフト入社；2012 年マイクロソフト AI 部門で開発マネージャー（Principal Development Manager）として着任、Cortana 開発に参加。注：Cortana 世界責任者は別の人物 Mike Calcagno であり、杜奕瑾はこの職ではない。文脈で混同しないこと。
 
@@ -156,7 +156,7 @@ miin.cc 公式サイトを開くと、最上部の行には「日常随享、自
 
 [^10]: [ペロシ訪台期間中、アカウント 4 件中 1 件が認知操作関与——中央社](https://www.cna.com.tw/news/ait/202301200012.aspx) — 「台湾人工智慧実験室の観察によれば、去年ロシア・ウクライナ戦争勃発後、ツイッターで関連発言をしたアカウント 10 件中 1 件が認知操作に関与；去年 8 月、当時米国連邦下院議長ペロシ（Nancy Pelosi）訪台期間中、アカウント 4 件中 1 件が認知操作に関連。」これは 2023 年 1 月のインタビュー報道であり、ピアレビュー技術報告書ではない；分母、判定閾値、サンプル範囲は非公開（2023）。
 
-[^11]: [Taiwan AI Labs Founder Ethan Tu at NATO Summit — Taiwan AI Labs](https://ailabs.tw/news-room/taiwan-ai-labs-founder-ethan-tu-at-nato-summit/) — 2024 欧州議会選挙で行動異常の協調アカウント 2 万 41 件を検出し、関連討論の 12.58% の声量を占据；一次データ、手法論は公開ピアレビュー未通過（2024）。
+[^11]: [Taiwan AI Labs Founder Ethan Tu at NATO Summit — Taiwan AI Labs](https://ailabs.tw/news-room/taiwan-ai-labs-founder-ethan-tu-at-nato-summit/) — 2024 欧州議会選挙で行動異常の協調アカウント 2 万 41 件を検出し、関連討論の 12.58% の声量を占める；一次データ、手法論は公開ピアレビュー未通過（2024）。
 
 [^12]: [2024 Taiwan Presidential Election Information Manipulation AI Observation Report — Taiwan AI Labs](https://ailabs.tw/uncategorized/2024-taiwan-presidential-election-information-manipulation-ai-observation-report/) — 2024 台湾総統選挙で 3 万組超の協調アカウントグループ、Facebook を主導する二つのグループ（#61009／#61019）が操作量の 45.71% を支配；一次データ、手法論は公開ピアレビュー未通過（2024）。
 

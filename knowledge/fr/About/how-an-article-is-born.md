@@ -105,7 +105,7 @@ Après la recherche, il ne suffit pas d’insérer les résumés dans l’articl
 
 ```tw-stat
 ≥ 80 requêtes | Profondeur de recherche d’un article approfondi | Chinois 40 / Anglais 20 / Première main 15 / Opposant 5
-8 sections | Structure du rapport de recherche |对标 thèse de master
+8 sections | Structure du rapport de recherche | comparable à une thèse de master
 ≥ 25 sources | Sources non répétées (validation par outil) | Anglais ≠ 0, Première main ≠ 0
 Source : REWRITE-PIPELINE v7.5 Étape 1.1 / 1.7
 ```
@@ -185,7 +185,7 @@ A démontré la force de la semi-conducteur taïwanais | TSMC remporte 65 % du m
 Non seulement un chanteur, mais un symbole culturel | Le titre « Dao Xiang » de Jay Chou a été diffusé comme chanson réconfortante pendant trois mois dans la zone du séisme de Sichuan
 A profondément influencé le développement démocratique de Taïwan | La première élection présidentielle directe après la loi martiale, taux de participation de 76 %
 Une réalisation d’ingénierie stupéfiante | Construire le plus haut gratte-ciel du monde sur une île soumise à 3,7 séismes par an en moyenne
-Source : EDITORIAL v6.12 §Plastique vs Curation对照
+Source : EDITORIAL v6.12 §Plastique vs Curation, comparaison
 ```
 
 > **📝 Note du curateur** : Le paragraphe que vous lisez vient d’être balayé par la même vérification. Taiwan.md possède un outil automatique qui détecte les phrases plastiques, les fausses oppositions « ce n’est pas X c’est Y » et la densité des tirets. Lors de la rédaction de cet article « présentant la chaîne », aucune de ces règles n’a été assouplie. Un article sur la discipline qui enfreint ses propres règles n’a pas le droit d’en parler.
@@ -228,7 +228,7 @@ Arrivés ici, une question se pose : qui rédige ?
 
 La réponse est contre-intuitive. La session principale qui dirige l’article ne rédige jamais elle-même. La raison est cachée dans une règle de fer : si l’IA lit un ancien article de mauvaise qualité, elle imitera inconsciemment son ton, sa structure et ses mauvaises habitudes. Transformer un ancien article en squelette pour réécriture revient à laisser un virus infecter le nouveau contenu.
 
-La chaîne sépare donc les rôles[^6]. La session principale agit comme éditeur en chef, responsable du调度, de la vérification et du contrôle final, mais ne touche pas au clavier. La rédaction est effectuée par un rédacteur IA propre distinct, qui lit le rapport de recherche complet et la thèse pensée, sans voir l’ancien article problématique ni les plaintes de correction des lecteurs. Il rédige comme s’il écrivait sur ce sujet pour la première fois, mais avec tous les matériaux vérifiés à portée de main. La thèse est confiée au modèle au jugement le plus fort ; les réactions des lecteurs divergentes sont confiées à quatre modèles parallèles ; la vérification mot à mot est confiée à une série de modèles bon marché pour confronter les sources de première main. Derrière un article se dresse un service de rédaction divisé en rôles.
+La chaîne sépare donc les rôles[^6]. La session principale agit comme éditeur en chef, responsable de la coordination, de la vérification et du contrôle final, mais ne touche pas au clavier. La rédaction est effectuée par un rédacteur IA propre distinct, qui lit le rapport de recherche complet et la thèse pensée, sans voir l’ancien article problématique ni les plaintes de correction des lecteurs. Il rédige comme s’il écrivait sur ce sujet pour la première fois, mais avec tous les matériaux vérifiés à portée de main. La thèse est confiée au modèle au jugement le plus fort ; les réactions des lecteurs divergentes sont confiées à quatre modèles parallèles ; la vérification mot à mot est confiée à une série de modèles bon marché pour confronter les sources de première main. Derrière un article se dresse un service de rédaction divisé en rôles.
 
 Cette division est un compromis par régression. Une fois, le rédacteur n’a reçu qu’un résumé, sans accès aux matériaux originaux ; l’article est devenu visiblement mauvais, l’observateur disant « c’est pour cela que les articles sont devenus mauvais récemment ». Une autre fois, on a demandé au rédacteur de « couvrir l’ancien article sans le lire » ; cela se contredisait au niveau de l’outil, il a donc dû le lire et a été infecté. La solution finale : le rédacteur écrit toujours dans un nouveau brouillon ; l’éditeur en chef compare les versions nouvelle et ancienne avant de couvrir manuellement le fichier officiel.
 
@@ -310,7 +310,7 @@ Les sources de cet article sont les trois documents canoniques de Taiwan.md : RE
 
 [^4]: Apple Sprite PR #1041 : searched-first écrit comme révélation crisis-only, l’observateur corrige en mémoire complète de 60 ans. Voir `docs/pipelines/REWRITE-PIPELINE.md` v7.5 §Top 5 étapes les plus souvent oubliées, point 1.
 
-[^5]: « L’œil pour les matériaux » cinq éléments (contradiction / objet / citation / scène / détail), cinq variétés de phrases plastiques, théorie de l’homme de paille des phrases d’opposition et règle de densité ≤ 3 occurrences,对照 plastique vs curation, voir `docs/editorial/EDITORIAL.md` v6.12 §II, §VI.
+[^5]: « L’œil pour les matériaux » cinq éléments (contradiction / objet / citation / scène / détail), cinq variétés de phrases plastiques, théorie de l’homme de paille des phrases d’opposition et règle de densité ≤ 3 occurrences, comparaison plastique vs curation, voir `docs/editorial/EDITORIAL.md` v6.12 §II, §VI.
 
 [^6]: Orchestration multi-agents (l’éditeur en chef ne rédige pas / rédacteur propre lit le rapport complet / Evolution écrit dans le fichier staging) deux règles de fer, correspondant aux deux appels de哲宇 aux versions v7.4 et v7.5, voir `docs/pipelines/REWRITE-PIPELINE.md` v7.5 §Orchestration multi-agents.
 
@@ -320,7 +320,7 @@ Les sources de cet article sont les trois documents canoniques de Taiwan.md : RE
 
 [^9]: Structure SSOT en huit sections du rapport de recherche et seuil de validation `research-report-health.py` (sources non répétées ≥ 25 / Anglais ≠ 0 / Première main ≠ 0), voir `docs/pipelines/REWRITE-PIPELINE.md` v7.5 Étape 1.7 ; 80 requêtes de recherche + quota de quatre seaux voir Étape 1.1 ; scan de perspective opposante pour sujets controversés voir Étape 1.4.5.
 
-[^10]: Piège de retour à la traduction du résumé anglais de l’épisode Li Yang #28 (对照 mot à mot de l’exemple Qi-lin), voir `docs/editorial/EDITORIAL.md` v6.12 §VII Ligne rouge.
+[^10]: Piège de retour à la traduction du résumé anglais de l’épisode Li Yang #28 (comparaison mot à mot de l’exemple Qi-lin), voir `docs/editorial/EDITORIAL.md` v6.12 §VII Ligne rouge.
 
 [^11]: Trois règles de fer (histoire pas seulement information / chaque fait vérifiable / chaque article a une personne), voir `docs/editorial/EDITORIAL.md` v6.12 §I.
 

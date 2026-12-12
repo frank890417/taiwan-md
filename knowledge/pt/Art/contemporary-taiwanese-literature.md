@@ -50,7 +50,7 @@ Shi Shu-ching levou sete anos para concluir _A Trilogia de Taiwan_: _Atravessand
 
 _Atravessando Luojin_ tem como cenário a região atual de Kouhu, Yunlin (Luojin), escrevendo sobre a música e o erotismo de Taiwan na era Qing, e as tensões entre os imigrantes han e os grupos locais; _Poeira ao Vento_ entra na era colonial japonesa, tendo como pano de fundo Taiwan durante o mandato de Sakuma Samata, colocando lado a lado o trauma do colonizador e do colonizado; _Três Gerações_ questiona, nas mudanças políticas pós-guerra, como a definição de "taiwanês" é novamente negociada. A trilogia pousa nos detalhes das pessoas: como uma mulher vive sob diferentes bandeiras, vivendo com ou sem dignidade.
 
-Quase ao mesmo tempo, Lo Hsia-chun terminou _O Hotel Xixia_ (publicado em 2008). É um romance que usa a queda da Dinastia Xixia como metáfora para o destino da diáspora da segunda geração de exilados continentais — Xixia é uma dinastia apagada pela história; a segunda geração de exilados é aquela que não encontra lugar no vão da era. _O Hotel Xixia_ ganhou o Grande Prêmio de Romance do Taiwan Literature Golden Award em 2009 e o 33º Prêmio Golden Tripod; em 2010, também ganhou o Grande Prêmio da 3ª Edição do Prêmio Hongloumeng, organizado pela Universidade de浸会 (Hong Kong Baptist University).[^6]
+Quase ao mesmo tempo, Lo Hsia-chun terminou _O Hotel Xixia_ (publicado em 2008). É um romance que usa a queda da Dinastia Xixia como metáfora para o destino da diáspora da segunda geração de exilados continentais — Xixia é uma dinastia apagada pela história; a segunda geração de exilados é aquela que não encontra lugar no vão da era. _O Hotel Xixia_ ganhou o Grande Prêmio de Romance do Taiwan Literature Golden Award em 2009 e o 33º Prêmio Golden Tripod; em 2010, também ganhou o Grande Prêmio da 3ª Edição do Prêmio Hongloumeng, organizado pela Universidade Batista de Hong Kong (Hong Kong Baptist University).[^6]
 
 Ambos os livros têm peso e exigem que o leitor se sente, gaste tempo e se depar com uma história complexa de Taiwan.
 
@@ -140,7 +140,7 @@ Chen Sihu escreve em chinês sobre Yongjing, Changhua a partir de Berlim; Wu Min
 
 [^7]: Emenda à _Lei de Gestão de Cursinhos_ ("cláusula do professor predador") aprovada em terceira leitura pelo Legislativo Yuan em 26 de maio de 2017
 
-[^8]: [给这个世界上的房思琪们](https://www.biosmonthly.com/article/11494) — _O Jardim do Primeiro Amor de Fang Siqi_ de Lin Yi-han, publicado em 7 de fevereiro de 2017 por Youji Culture, vendas superiores a 300.000 cópias. Veja também:
+[^8]: [給這個世界上的房思琪們](https://www.biosmonthly.com/article/11494) — _O Jardim do Primeiro Amor de Fang Siqi_ de Lin Yi-han, publicado em 7 de fevereiro de 2017 por Youji Culture, vendas superiores a 300.000 cópias. Veja também:
 
 [^9]: Huang Li-chün _Quartos à Beira-Mar_ publicado em 16 de janeiro de 2012 (coletânea de 13 contos), conquistando em cinco anos o Prêmio Literário do China Times, Prêmio Literário do United Daily News (Prêmio de Julgamento + Grande Prêmio) e Prêmio Literário Lin Rung-san
 

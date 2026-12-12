@@ -156,7 +156,7 @@ Sistem dukungan kebijakan beroperasi dalam tiga lapisan.端注入 dana memiliki 
 
 ### Kolaborasi Industri-Akademik-Riset
 
-Pada lapisan riset teknologi, ITRI, Institute for Information Industry (III), dan lembaga penelitian lain berkolaborasi dengan pusat riset universitas, aliansi riset perusahaan, dan kolaborasi teknologi internasional membentuk jaringan riset multi-lapis. Pembidanan talenta melengkapi kesenjangan melalui kelas khusus kolaborasi industri-akademik, rencana penyaluran magang, pelatihan lanjutan在职, dan perebutan talenta luar negeri.
+Pada lapisan riset teknologi, ITRI, Institute for Information Industry (III), dan lembaga penelitian lain berkolaborasi dengan pusat riset universitas, aliansi riset perusahaan, dan kolaborasi teknologi internasional membentuk jaringan riset multi-lapis. Pembidanan talenta melengkapi kesenjangan melalui kelas khusus kolaborasi industri-akademik, rencana penyaluran magang, pelatihan lanjutan bagi pekerja aktif, dan perebutan talenta luar negeri.
 
 ### Kemampuan Inovasi Perusahaan
 
@@ -180,7 +180,7 @@ Membangun rantai pasok yang transparan dan tahan banting membutuhkan kombinasi t
 
 ### Tantangan Berkelanjutan
 
-Di tingkat kompetisi internasional, Taiwan menghadapi tekanan tiga arah: kompetisi manufaktur China daratan, keunggulan biaya rendah Asia Tenggara, dan keunggulan teknologi AS-Eropa. Hambatan internal termasuk kenaikan biaya tanah, tenaga kerja, energi; regulasi lingkungan semakin ketat; kesulitan UMKM mendapatkan dana. Di tingkat kesenjangan teknologi, teknologi kunci masih bergantung pada impor; investasi riset dasar tidak memadai; beberapa环节 rantai industri masih lemah.
+Di tingkat kompetisi internasional, Taiwan menghadapi tekanan tiga arah: kompetisi manufaktur China daratan, keunggulan biaya rendah Asia Tenggara, dan keunggulan teknologi AS-Eropa. Hambatan internal termasuk kenaikan biaya tanah, tenaga kerja, energi; regulasi lingkungan semakin ketat; kesulitan UMKM mendapatkan dana. Di tingkat kesenjangan teknologi, teknologi kunci masih bergantung pada impor; investasi riset dasar tidak memadai; beberapa mata rantai industri masih lemah.
 
 ### Peluang Baru
 
@@ -204,7 +204,7 @@ Tiga poros utama untuk mencapai visi tersebut: memperkuat ekosistem inovasi (mem
 
 ### Posisi Gunung Dewa Pelindung TSMC
 
-Dari pabrik wafer kontrak menjadi pemimpin semikonduktor global, TSMC memiliki teknologi proses manufaktur paling canggih di dunia, basis pelanggan kelas atas seperti Apple dan NVIDIA, dan mendorong efek kluster seluruh rantai industri semikonduktor Taiwan. Sejak Morris Chang mendirikan TSMC pada 1987 dengan model "pure-play foundry", TSMC telah menjadi环节 yang tidak dapat diganti dalam manufaktur semikonduktor global.
+Dari pabrik wafer kontrak menjadi pemimpin semikonduktor global, TSMC memiliki teknologi proses manufaktur paling canggih di dunia, basis pelanggan kelas atas seperti Apple dan NVIDIA, dan mendorong efek kluster seluruh rantai industri semikonduktor Taiwan. Sejak Morris Chang mendirikan TSMC pada 1987 dengan model "pure-play foundry", TSMC telah menjadi mata rantai yang tidak dapat diganti dalam manufaktur semikonduktor global.
 
 ### Jalur Merek Giant
 

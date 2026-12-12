@@ -251,8 +251,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "great / awesome (厲害 / 讚) vs. powerful (給力)",
-    "glossHash": "4a1fd9c58997",
+    "gloss": "awesome / great",
+    "glossHash": "e2dc6ff2b5a5",
     "model": "gemma4:12b",
     "notes": "China's 「贊」 = Taiwan's 「讚」 (meaning to praise/great). Taiwan uses the character 「讚」, while China simplified it to 「赞」; it reverts to 「贊」 in Traditional Chinese.",
     "textHash": "156fc8ba9723"
@@ -819,7 +819,13 @@
   "gao-jia-qiao": {
     "gloss": "overpass / elevated road",
     "glossHash": "07f3155b0b7e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Taiwan's 高架橋 (elevated bridges) are important components of the urban landscape, and 「橋下文化」(bridge-under culture, such as markets or parking lots beneath the bridge piers) is a smart manifestation of multi-layered utilization of urban space in Taiwan.",
+    "origin": "「高架橋」 (elevated bridge) describes a bridge-style road constructed at a high level; the terms used on both sides are basically similar (differing only in Traditional and Simplified characters), while the term 「立交橋」 (interchange) in China specifically refers to multi-level intersecting bridges.",
+    "taiwan_path": "Taiwan's urban 高架橋 (elevated bridges) (such as the Zhongzheng Elevated Bridge) are important transportation facilities; 「高架道路」 (elevated roads) are important infrastructure in Taiwan's urban planning, and the space under the bridge piers is often used as parking lots or markets.",
+    "china_path": "In China, 「立交橋」 (interchange) specifically refers to multi-level intersecting bridges, while 「高架路」 (elevated road) refers to elevated expressways; the classifications are more detailed.",
+    "fork_cause": "Differences in Traditional and Simplified characters combined with different scopes of usage; 「高架橋」 (elevated bridge) is commonly used in Taiwan, while China has more detailed classifications.",
+    "textHash": "bb95d99f094e"
   },
   "gong-che-zhan": {
     "gloss": "bus stop",
@@ -1468,7 +1474,14 @@
   "packet": {
     "gloss": "packet",
     "glossHash": "f1bbfab32a4c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Packet capture (Taiwan) 「封包擷取」 vs. Packet capture (China colloquialism) 「抓包」 vs. Data packet capture. Packet filtering (Taiwan) 「封包過濾」 vs. Data packet filtering (China) 「數據包過濾」。",
+    "origin": "A transmission unit in network communications where data is segmented and a header is added.",
+    "taiwan_path": "Taiwan uses 「封包」; 「封」 implies sealing or packing, providing a vivid description of data being \"encapsulated\" into a package for sending.",
+    "china_path": "China uses 「數據包」, which directly describes a \"package of data\"; the meaning is clear but the phrasing is longer.",
+    "fork_cause": "Different translation strategies; 「封包」 is more concise and semantically precise, while 「數據包」 is more straightforward.",
+    "exceptions": "None",
+    "textHash": "f251efb83440"
   },
   "pain-word": {
     "gloss": "pain",
@@ -2284,7 +2297,14 @@
   "yansuan-fa": {
     "gloss": "algorithm",
     "glossHash": "8b66a26c878b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「演算法 vs 算法」 (Algorithm) is the most direct indicator for identifying Taiwan/China sources in AI and computer science reporting. All related reports in Taiwan technology media (such as TechOrange and Digital Age) use 「演算法」. 「推薦演算法」 (Recommendation algorithm) and 「機器學習演算法」 (Machine learning algorithm) are the standard terms in Taiwan's AI discussions.",
+    "origin": "Both Taiwan and China derived the Chinese translation for 'Algorithm' from the core concept of 「算」 (calculation). However, Taiwan adds 「演」 (deduction/derivation) to emphasize the process, forming 「演算法」 (the method of deductive calculation), while China uses the two characters 「算法」 (the method of calculation) to express it concisely. Both are free translations; the difference lies in whether the dynamic concept of the \"calculation process\" is emphasized.",
+    "taiwan_path": "Taiwan's information science education has established terminology standards since the 1980s, and 「演算法」 is included in the standard textbook terminology for university computer science courses. Algorithm courses, textbooks, and technical documents at various Taiwanese universities (such as NTU, NCTU, and NSCTU) all use 「演算法」. Taiwanese AI/machine learning-related media and reports continue to follow this standard.",
+    "china_path": "China's computer science education uses 「算法」, which is more concise. During the boom of deep learning and AI research (starting in the 2010s), 「算法」 is used with very high frequency in China's internet context (e.g., 「推薦算法」, 「算法黑箱」, and 「算法歧視」).",
+    "fork_cause": "Taiwan tends to fully retain the process-oriented aspect (the 「演」 of calculation), while China tends toward conciseness (「算法」), reflecting the different stylistic preferences in terminology establishment between the two sides.",
+    "exceptions": "When reading AI research papers in Taiwan or reading Chinese-language works by scholars from China, 「算法」 may appear, but Taiwan.md articles will consistently use 「演算法」.",
+    "textHash": "0dc06dd05db9"
   },
   "yao-kong-qi": {
     "gloss": "remote control",
@@ -2459,7 +2479,13 @@
   "zhuo-ji": {
     "gloss": "desktop computer",
     "glossHash": "9e439d31720e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Taiwan's Guanghua Market is a stronghold of 「組桌機」(building a desktop PC) culture; 「桌機」 (desktop PC) symbolizes the manufacturing foundation of Taiwan's technology industry and serves as the core hardware support for Taiwan's esports culture.",
+    "origin": "Taiwan colloquially refers to desktop computers as 「桌機」, while China calls them 「台式機」 (台式電腦); both terms refer to the same equipment.",
+    "taiwan_path": "In Taiwan, 「桌機」 is mostly used in high-performance scenarios such as esports and creative design; 「組桌機」 (self-assembling a desktop PC) is an important culture for Taiwan's tech enthusiasts, and 「光華商場」 (Guanghua Market) is the holy land of Taiwan's 「桌機」 culture.",
+    "china_path": "In China, 「台式机」 is also widely used, and the 「組裝機」 (assembled PC) market is vast, with various computer cities (such as Beijing's Zhongguancun) serving as gathering places for 「桌機」 culture.",
+    "fork_cause": "Taiwan uses the colloquial abbreviation 「桌機」, while China uses 「台式機」 as the standard term.",
+    "textHash": "3471f1137c76"
   },
   "一元函式": {
     "gloss": "unary function",
@@ -2597,7 +2623,9 @@
   "不客氣": {
     "gloss": "you're welcome",
     "glossHash": "0fb86b23b7d9",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "⚠️ This entry is pending re-evaluation (2026-12-05 Terminology Trend Round): The entry for 「不客氣」 (bù kèqì) in the \"Cross-Strait Common Dictionary\" regarding the meaning of responding to a thank you does not have a \"China\" mark; the difference between Taiwan and China is only in the pronunciation notation. Taiwanese people often say 「不會」 (bù huì) (the equivalent of the Taiwanese Hokkien 「免客氣」) when responding to thanks, but 「不客氣」 is also used in Taiwan. A comment on a 2024 report by United Daily News stated: \"Yes, we all say 「不會」 or 「不用謝」, 「不客器」, etc.\" The current page states \"「不客氣」 is a common way of speaking in China,\" which is not valid; the entire entry must be re-evaluated or removed, pending a decision by the observer (OBSERVER-QUEUE). This round, the converter is turned off to prevent \"他不客氣地吃起來\" from being changed to \"他不會地吃起來\".",
+    "textHash": "7036f699f3c7"
   },
   "不斷電系統": {
     "gloss": "uninterruptible power supply",
@@ -2670,6 +2698,11 @@
   "中原標準時間": {
     "gloss": "Central China Standard Time",
     "glossHash": "8557acbdea63",
+    "model": "gemma4:12b"
+  },
+  "中古屋": {
+    "gloss": "pre-owned house",
+    "glossHash": "64d0298e9ad2",
     "model": "gemma4:12b"
   },
   "中國台灣": {
@@ -2991,6 +3024,11 @@
   "人機介面": {
     "gloss": "human-machine interface (HMI)",
     "glossHash": "bc856bca8236",
+    "model": "gemma4:12b"
+  },
+  "人造皮": {
+    "gloss": "synthetic leather",
+    "glossHash": "19a78fa731b3",
     "model": "gemma4:12b"
   },
   "付款": {
@@ -3493,6 +3531,11 @@
     "china_path": "China refers to fermented milk as 「酸奶」, which means sour-flavored milk.",
     "textHash": "980428383bb4"
   },
+  "優養化": {
+    "gloss": "eutrophication",
+    "glossHash": "ad02f69e3f44",
+    "model": "gemma4:12b"
+  },
   "儲存": {
     "gloss": "to store or save",
     "glossHash": "d6cff9913b43",
@@ -3646,6 +3689,11 @@
     "glossHash": "6d607ad4042f",
     "model": "gemma4:12b"
   },
+  "內線交易": {
+    "gloss": "insider trading",
+    "glossHash": "2088bc11caec",
+    "model": "gemma4:12b"
+  },
   "內耗": {
     "gloss": "internal friction / mental exhaustion",
     "glossHash": "bc82587dbc59",
@@ -3672,6 +3720,11 @@
   "全域": {
     "gloss": "global / full domain",
     "glossHash": "79947a8f29e4",
+    "model": "gemma4:12b"
+  },
+  "全壘打": {
+    "gloss": "home run",
+    "glossHash": "f45402a6da12",
     "model": "gemma4:12b"
   },
   "全家桶": {
@@ -3720,6 +3773,11 @@
   "八元樹": {
     "gloss": "octree",
     "glossHash": "dc816e6e1a34",
+    "model": "gemma4:12b"
+  },
+  "公事包": {
+    "gloss": "briefcase",
+    "glossHash": "868e143374f9",
     "model": "gemma4:12b"
   },
   "公交": {
@@ -3903,6 +3961,11 @@
   "列舉元": {
     "gloss": "enum value",
     "glossHash": "e71a2be68971",
+    "model": "gemma4:12b"
+  },
+  "利多": {
+    "gloss": "bullish factor",
+    "glossHash": "911afc64e3bc",
     "model": "gemma4:12b"
   },
   "利比裡亞": {
@@ -4270,6 +4333,11 @@
     "glossHash": "92dc4135477a",
     "model": "gemma4:12b"
   },
+  "去光水": {
+    "gloss": "nail polish remover",
+    "glossHash": "78ca88c555f0",
+    "model": "gemma4:12b"
+  },
   "參數列": {
     "gloss": "parameter list",
     "glossHash": "bf30ce330de0",
@@ -4297,6 +4365,11 @@
     "notes": "This belongs to the first half of 2026 Xiaohongshu hot words list; it is a counter-correction to the 「精緻窮」(precisely poor) aesthetic trend and has been added to the observation list.",
     "origin": "A 2026 annual hot word on Xiaohongshu in China, it is a backlash against the 「精緻生活」(exquisite life) aesthetic of previous years (over-editing, staged presentation), advocating for a lifestyle that pursues authenticity and naturalness without intentional cultivation. The concept is similar to 「反矯情」 (anti-pretentiousness) in Taiwan, but as a fixed phrase, it is not yet commonly used on Taiwanese social media.",
     "textHash": "dd29cdfc6899"
+  },
+  "反聖嬰": {
+    "gloss": "La Niña",
+    "glossHash": "df6832481590",
+    "model": "gemma4:12b"
   },
   "反鏈結": {
     "gloss": "no-follow link",
@@ -4810,6 +4883,11 @@
     "origin": "Refers to people online who enjoy posting controversial or disparaging remarks. 「噴」(pēn) describes a continuous stream of words or slandering others.",
     "textHash": "ea66f2c2ca9b"
   },
+  "噴射機": {
+    "gloss": "jet aircraft",
+    "glossHash": "61c39a6d6645",
+    "model": "gemma4:12b"
+  },
   "四元樹": {
     "gloss": "quadtree",
     "glossHash": "c3b6651a814b",
@@ -4935,6 +5013,11 @@
     "glossHash": "3d095929dbf7",
     "model": "gemma4:12b"
   },
+  "園遊會": {
+    "gloss": "fair or garden party",
+    "glossHash": "c5d3799797ac",
+    "model": "gemma4:12b"
+  },
   "圓珠筆": {
     "gloss": "ballpoint pen",
     "glossHash": "e0c727b0c92c",
@@ -4991,6 +5074,11 @@
     "glossHash": "ae1e5deaffdb",
     "model": "gemma4:12b"
   },
+  "土石流": {
+    "gloss": "debris flow",
+    "glossHash": "bcf0c6a6fa00",
+    "model": "gemma4:12b"
+  },
   "在地化": {
     "gloss": "localization",
     "glossHash": "ffcea3e8dc16",
@@ -5040,6 +5128,11 @@
     "glossHash": "1f511de378f5",
     "model": "gemma4:12b"
   },
+  "基因體": {
+    "gloss": "genome",
+    "glossHash": "092eff0337d2",
+    "model": "gemma4:12b"
+  },
   "基本類型": {
     "gloss": "basic type",
     "glossHash": "18b7379c4979",
@@ -5078,6 +5171,11 @@
   "報導": {
     "gloss": "report",
     "glossHash": "9a2b573f0663",
+    "model": "gemma4:12b"
+  },
+  "報導文學": {
+    "gloss": "reportage literature",
+    "glossHash": "a2b7f193b7b5",
     "model": "gemma4:12b"
   },
   "報酬率": {
@@ -5148,6 +5246,11 @@
   "外來鍵": {
     "gloss": "foreign key",
     "glossHash": "12713bdab7fa",
+    "model": "gemma4:12b"
+  },
+  "外匯存底": {
+    "gloss": "foreign exchange reserves",
+    "glossHash": "303cfdba446b",
     "model": "gemma4:12b"
   },
   "外帶": {
@@ -5317,6 +5420,16 @@
     "china_path": "Hong Kong usage",
     "textHash": "e8fe7118d612"
   },
+  "太空梭": {
+    "gloss": "space shuttle",
+    "glossHash": "54ea675a0ef5",
+    "model": "gemma4:12b"
+  },
+  "太陽眼鏡": {
+    "gloss": "sunglasses",
+    "glossHash": "436a6e8e141b",
+    "model": "gemma4:12b"
+  },
   "失智症": {
     "gloss": "dementia",
     "glossHash": "81506c21389d",
@@ -5425,6 +5538,11 @@
     "notes": "Source: caris-events/invade (CC0)",
     "origin": "Describes skin that is radiant and beautiful, as if it were just born by one's mother. Sometimes it can be described as 「與生俱來」(born with it) or 「天生的」(natural/innate).",
     "textHash": "e5f5f0764631"
+  },
+  "嬉皮": {
+    "gloss": "hippie",
+    "glossHash": "6714e7f88459",
+    "model": "gemma4:12b"
   },
   "子句": {
     "gloss": "subordinate clause",
@@ -5565,6 +5683,16 @@
   "安裝檔": {
     "gloss": "installer file",
     "glossHash": "b2681c686bca",
+    "model": "gemma4:12b"
+  },
+  "安親班": {
+    "gloss": "after-school care center",
+    "glossHash": "12d7d9195a60",
+    "model": "gemma4:12b"
+  },
+  "安非他命": {
+    "gloss": "amphetamine",
+    "glossHash": "2f777d5ad047",
     "model": "gemma4:12b"
   },
   "宏": {
@@ -6040,6 +6168,11 @@
   "已停用": {
     "gloss": "disabled",
     "glossHash": "4a028b7bed2f",
+    "model": "gemma4:12b"
+  },
+  "已開發國家": {
+    "gloss": "developed country",
+    "glossHash": "c7396398741b",
     "model": "gemma4:12b"
   },
   "巴塞隆納": {
@@ -6851,6 +6984,11 @@
     "glossHash": "3da684791a15",
     "model": "gemma4:12b"
   },
+  "戴奧辛": {
+    "gloss": "dioxin",
+    "glossHash": "c9513d85b281",
+    "model": "gemma4:12b"
+  },
   "房貸": {
     "gloss": "mortgage",
     "glossHash": "8e0323f41866",
@@ -6959,6 +7097,11 @@
     "notes": "Commonly used in both Taiwan and China; keep as is to avoid recording unnecessary differences (Zheyu 2026-09-05 standard): 「托幼」 (childcare) is also commonly used in Taiwan (e.g., 托育機構, 托幼中心), and there is no specific divergence.",
     "textHash": "9ef3db129785"
   },
+  "扮家家酒": {
+    "gloss": "playing house",
+    "glossHash": "d7b61f4ffc99",
+    "model": "gemma4:12b"
+  },
   "扯淡": {
     "gloss": "nonsense / rubbish",
     "glossHash": "c06520c61b3f",
@@ -7015,6 +7158,11 @@
     "origin": "The action of sending a mobile phone or computer screen to a television. The Google Taiwan Traditional Chinese description page \"從 Chrome 投放到電視\" (Casting from Chrome to TV) says \"你投放的影片或圖片會顯示在電腦和電視上\" (The videos or images you cast will be displayed on your computer and TV); a 2021 tutorial title from BenQ Taiwan is \"手機畫面投影／鏡射到電視\" (Projecting/Mirroring mobile screen to TV), and the body text says \"把手機、平板甚至電腦的畫面或影片投放到電視上\" (Cast the screen or video of your mobile phone, tablet, or even computer to the TV). The term 「投屏」 does not appear in the body of that same page, yet the tag uses 「手機投屏」 (Mobile screen casting). China uses 「投屏」; the Huawei China support page and Chinese community news (e.g., netizens \"投屏\" (casting) to mourn in a shopping mall) all use this term.",
     "fork_cause": "The character 「屏」 is part of a word family (including 鎖屏 (lock screen), 黑屏 (black screen), 截屏 (screenshot), 大屏 (large screen)). Taiwan interfaces use localized terms like 「畫面／螢幕／投放」 (screen/display/cast), while China uses 「屏」.",
     "textHash": "7c07c40f8b21"
+  },
+  "投影機": {
+    "gloss": "projector",
+    "glossHash": "63fd486ee639",
+    "model": "gemma4:12b"
   },
   "投訴電話": {
     "gloss": "complaint hotline",
@@ -7264,6 +7412,11 @@
     "notes": "This is a localized interface term. The term 「推播」 (push notification) is firmly established in Taiwan, while 「推送」 (push) is used in Chinese app interfaces.",
     "origin": "Translation divergence for 'push notification': Taiwan translates it as 「推播通知」 (push notification), while China translates it as 「推送」 (push message). Taiwan mobile interfaces (Traditional Chinese versions of Apple and Google) have standardized on 「推播」, while Chinese apps and Simplified Chinese interfaces use 「推送」. Taiwanese users who use Chinese apps (such as Xiaohongshu or Douyin) will see 「推送」 in the settings pages.",
     "textHash": "06e39d9ebef2"
+  },
+  "掩埋場": {
+    "gloss": "landfill",
+    "glossHash": "ab3bcafdf999",
+    "model": "gemma4:12b"
   },
   "措施": {
     "gloss": "measures",
@@ -7899,7 +8052,10 @@
   "最頂": {
     "gloss": "the best / top / peak",
     "glossHash": "a482ffcea56b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Source: caris-events/invade (CC0)",
+    "origin": "Refers to 「最好」(best), 「最高級」(highest level), 「最棒」(best), or 「最厲害」(most powerful/awesome).",
+    "textHash": "588967a40672"
   },
   "月付": {
     "gloss": "monthly payment",
@@ -7987,6 +8143,11 @@
   "東加": {
     "gloss": "Dominica",
     "glossHash": "cc7cc7d8e0af",
+    "model": "gemma4:12b"
+  },
+  "東協": {
+    "gloss": "ASEAN",
+    "glossHash": "eec48a1e9114",
     "model": "gemma4:12b"
   },
   "果凍": {
@@ -9957,6 +10118,11 @@
     "glossHash": "783e168f25f6",
     "model": "gemma4:12b"
   },
+  "紅血球": {
+    "gloss": "red blood cell",
+    "glossHash": "67f8ca7f4c78",
+    "model": "gemma4:12b"
+  },
   "紋理": {
     "gloss": "texture / pattern / material",
     "glossHash": "10946eba81d0",
@@ -10426,6 +10592,11 @@
     "origin": "Derived from the term 「鐵哥們」(iron bros) from Northeast China, it is a way to address a close friend.",
     "textHash": "b764438e7fbb"
   },
+  "考古題": {
+    "gloss": "past exam questions",
+    "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
   "聖克里斯多福及尼維斯": {
     "gloss": "Saint Kitts and Nevis",
     "glossHash": "b29366e06fc4",
@@ -10434,6 +10605,11 @@
   "聖地牙哥": {
     "gloss": "Santiago",
     "glossHash": "eea5110d6cc1",
+    "model": "gemma4:12b"
+  },
+  "聖嬰": {
+    "gloss": "El Niño",
+    "glossHash": "365f552f4e15",
     "model": "gemma4:12b"
   },
   "聖文森乖格瑞那丁": {
@@ -10559,6 +10735,11 @@
     "glossHash": "e1d1ca78a364",
     "model": "gemma4:12b"
   },
+  "胺基酸": {
+    "gloss": "amino acid",
+    "glossHash": "b17ae4417de2",
+    "model": "gemma4:12b"
+  },
   "脫單": {
     "notes": "Netizens on Threads observed that this term 「在台灣也略有使用」(is also used slightly in Taiwan), which belongs to the middle section of the compilation.",
     "origin": "A contraction of 「脫離單身」 (leaving the single life), it is a derivative term from the Bachelor's Day (Double 11) culture in China, and it forms the phrase 「脫貧脫單」 (escaping poverty and escaping singleness) in opposition to 「脫貧」 (escaping poverty). In Taiwan, people describe it descriptively as 「交到男／女朋友」 (getting a boyfriend/girlfriend) or 「終於有對象了」 (finally having a partner); there is no corresponding contracted term, but the economical 「脫單」 (escaping singleness) has already become common among the younger generation in Taiwan and in dating app copy.",
@@ -10575,6 +10756,11 @@
   "腦中風": {
     "gloss": "stroke",
     "glossHash": "ec4091739c7f",
+    "model": "gemma4:12b"
+  },
+  "腦力激盪": {
+    "gloss": "brainstorming",
+    "glossHash": "d0521bd1a540",
     "model": "gemma4:12b"
   },
   "腦子": {
@@ -10629,6 +10815,11 @@
     "glossHash": "f3159ae8304e",
     "model": "gemma4:12b"
   },
+  "自動販賣機": {
+    "gloss": "vending machine",
+    "glossHash": "50012b2c8a8b",
+    "model": "gemma4:12b"
+  },
   "自取": {
     "gloss": "self-pickup",
     "glossHash": "45c30cb48f7d",
@@ -10672,10 +10863,18 @@
     "glossHash": "a2791926dd5a",
     "model": "gemma4:12b"
   },
+  "航廈": {
+    "gloss": "airport terminal",
+    "glossHash": "9152cfff2deb",
+    "model": "gemma4:12b"
+  },
   "艾特": {
     "gloss": "mention or tag",
     "glossHash": "8507fff95729",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Source: caris-events/invade (CC0)",
+    "origin": "Tagging (標註) or notifying (提醒) others online using the \"@\" symbol to let the other person know about a specific message.",
+    "textHash": "94b69b4363fe"
   },
   "艾菲爾鐵塔": {
     "gloss": "Eiffel Tower",
@@ -10685,6 +10884,11 @@
   "芝士": {
     "gloss": "cheese",
     "glossHash": "c34dad02c938",
+    "model": "gemma4:12b"
+  },
+  "芮氏": {
+    "gloss": "Richter scale",
+    "glossHash": "cd47741ed72d",
     "model": "gemma4:12b"
   },
   "花生": {
@@ -10841,6 +11045,11 @@
   "薌劇": {
     "gloss": "Gezai opera",
     "glossHash": "9ea0629569f0",
+    "model": "gemma4:12b"
+  },
+  "薩克斯風": {
+    "gloss": "saxophone",
+    "glossHash": "603d4c967860",
     "model": "gemma4:12b"
   },
   "薯條": {
@@ -11185,6 +11394,11 @@
     "glossHash": "ca53b2c5a2e6",
     "model": "gemma4:12b"
   },
+  "行車執照": {
+    "gloss": "vehicle license (registration certificate, not a driving licence)",
+    "glossHash": "8bc95f9ccda5",
+    "model": "manual"
+  },
   "行銷策略": {
     "gloss": "marketing strategy",
     "glossHash": "8502533f2f62",
@@ -11261,6 +11475,11 @@
   "複雜性類別": {
     "gloss": "complexity category",
     "glossHash": "21a266e7bec6",
+    "model": "gemma4:12b"
+  },
+  "西洋棋": {
+    "gloss": "chess",
+    "glossHash": "27b24d8ad0ea",
     "model": "gemma4:12b"
   },
   "西蘭花": {
@@ -11716,6 +11935,11 @@
     "origin": "Refers to the information page that appears when swiping left from the home screen on some mobile phones; this page usually contains widgets or weather forecasts. Because swiping right leads to the second page, swiping left is referred to by people in China as 「負一」 (negative one).",
     "textHash": "04acfe7853e4"
   },
+  "負成長": {
+    "gloss": "negative growth",
+    "glossHash": "8445aaf86e8a",
+    "model": "gemma4:12b"
+  },
   "負載平衡": {
     "gloss": "load balancing",
     "glossHash": "94fba352d283",
@@ -12126,6 +12350,11 @@
     "glossHash": "50bf28043381",
     "model": "gemma4:12b"
   },
+  "身分證": {
+    "gloss": "ID card",
+    "glossHash": "03ca04a92eea",
+    "model": "gemma4:12b"
+  },
   "躺平": {
     "gloss": "lie flat",
     "glossHash": "b439b2bd3ee0",
@@ -12256,6 +12485,11 @@
     "origin": "Something is so tragic or desolate that it makes one's eyes feel uncomfortable.",
     "textHash": "c2f88758a5cf"
   },
+  "辦公大樓": {
+    "gloss": "office building",
+    "glossHash": "b8d615dc3baa",
+    "model": "gemma4:12b"
+  },
   "辨識": {
     "gloss": "identify or recognize",
     "glossHash": "8f81d0b3f7a2",
@@ -12283,6 +12517,11 @@
   "追加評價": {
     "gloss": "add a review",
     "glossHash": "045c0ad029ae",
+    "model": "gemma4:12b"
+  },
+  "追撞": {
+    "gloss": "rear-end collision",
+    "glossHash": "adc059084fee",
     "model": "gemma4:12b"
   },
   "追高": {
@@ -12473,6 +12712,11 @@
   "運送中": {
     "gloss": "in transit",
     "glossHash": "43610284b8c9",
+    "model": "gemma4:12b"
+  },
+  "過動症": {
+    "gloss": "ADHD",
+    "glossHash": "5258932c5dde",
     "model": "gemma4:12b"
   },
   "過度擬合": {
@@ -12683,6 +12927,11 @@
   "配送中": {
     "gloss": "in delivery",
     "glossHash": "486298fe7d02",
+    "model": "gemma4:12b"
+  },
+  "酪梨": {
+    "gloss": "avocado",
+    "glossHash": "d056d80c1ea0",
     "model": "gemma4:12b"
   },
   "酸牛奶": {
@@ -12900,6 +13149,11 @@
     "notes": "The Taiwan open-source community also widely uses the term 「開源」 (open source) (such as the Open Culture Foundation OCF). Both Taiwan and China use both terms; it is not a one-way difference.",
     "textHash": "c0339eb9f2ef"
   },
+  "開發中國家": {
+    "gloss": "developing country",
+    "glossHash": "23324bbc7769",
+    "model": "gemma4:12b"
+  },
   "開盒": {
     "gloss": "doxing (searching for personal information)",
     "glossHash": "ba70b13b70f9",
@@ -12983,6 +13237,16 @@
   "阿拉伯聯合大公國": {
     "gloss": "United Arab Emirates",
     "glossHash": "843ce61f3cc6",
+    "model": "gemma4:12b"
+  },
+  "阿斯匹靈": {
+    "gloss": "aspirin",
+    "glossHash": "426476a20e64",
+    "model": "gemma4:12b"
+  },
+  "阿茲海默症": {
+    "gloss": "Alzheimer's disease",
+    "glossHash": "5c59f008e01e",
     "model": "gemma4:12b"
   },
   "附加元件": {
@@ -13312,6 +13576,11 @@
   "電鍋": {
     "gloss": "electric rice cooker",
     "glossHash": "ce9940c00342",
+    "model": "gemma4:12b"
+  },
+  "震央": {
+    "gloss": "epicenter",
+    "glossHash": "62d24420addf",
     "model": "gemma4:12b"
   },
   "青年活動中心": {
@@ -13918,6 +14187,11 @@
     "origin": "Divergent terms used in Taiwan and China for a screen going black due to a malfunction: Taiwan uses 「黑畫面」(black screen) and 「螢幕變黑」(screen turns black), while China uses 「黑屏」(black screen). The 「屏」 system of terms (屏幕, 黑屏, 藍屏, 鎖屏, 投屏, 截屏) is a complete lineage of permeated technology terms; the Taiwanese equivalents are the 「幕」 system (螢幕, 黑畫面, 藍白畫面, 鎖定畫面, 投影, 截圖). 3C repair videos and forum Q&As in China are the primary channels of input.",
     "textHash": "a4ba827afde9"
   },
+  "黑盒子": {
+    "gloss": "flight recorder (black box)",
+    "glossHash": "defb0a2902c1",
+    "model": "gemma4:12b"
+  },
   "黑箱測試": {
     "gloss": "black-box testing",
     "glossHash": "36cdd6174a3b",
@@ -13970,6 +14244,11 @@
     "notes": "Source: caris-events/invade (CC0)",
     "origin": "Describes a protagonist in a story who is born with exceptional treatment or possesses extraordinary skills to dominate the world.",
     "textHash": "b173abbaf706"
+  },
+  "龐克": {
+    "gloss": "punk",
+    "glossHash": "30840c8b097b",
+    "model": "gemma4:12b"
   },
   "龐克族": {
     "gloss": "punk subculture",

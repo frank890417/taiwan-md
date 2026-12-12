@@ -14,6 +14,7 @@ export const changelogUI = {
 
     // Timeline
     'changelog.day.updates': 'updates',
+    'changelog.load-earlier': 'Load earlier updates',
 
     // Locale for date formatting
     'changelog.locale': 'en-US',
@@ -39,6 +40,7 @@ export const changelogUI = {
 
     // Timeline
     'changelog.day.updates': '件の更新',
+    'changelog.load-earlier': 'さらに前の更新を読み込む',
 
     // Locale for date formatting
     'changelog.locale': 'ja-JP',
@@ -64,6 +66,7 @@ export const changelogUI = {
 
     // Timeline
     'changelog.day.updates': '건 업데이트',
+    'changelog.load-earlier': '이전 업데이트 불러오기',
 
     // Locale for date formatting
     'changelog.locale': 'ko-KR',
@@ -89,6 +92,7 @@ export const changelogUI = {
 
     // Timeline
     'changelog.day.updates': 'bản cập nhật',
+    'changelog.load-earlier': 'Tải các cập nhật cũ hơn',
 
     // Locale for date formatting
     'changelog.locale': 'vi-VN',
@@ -114,6 +118,7 @@ export const changelogUI = {
 
     // Timeline
     'changelog.day.updates': ' pembaruan',
+    'changelog.load-earlier': 'Muat pembaruan sebelumnya',
 
     // Locale for date formatting
     'changelog.locale': 'id-ID',
@@ -139,6 +144,7 @@ export const changelogUI = {
 
     // Timeline
     'changelog.day.updates': 'atualizações',
+    'changelog.load-earlier': 'Carregar atualizações anteriores',
 
     // Locale for date formatting
     'changelog.locale': 'pt-BR',
@@ -164,6 +170,7 @@ export const changelogUI = {
 
     // Timeline
     'changelog.day.updates': ' अपडेट',
+    'changelog.load-earlier': 'पुराने अपडेट लोड करें',
 
     // Locale for date formatting
     'changelog.locale': 'hi-IN',
@@ -189,6 +196,7 @@ export const changelogUI = {
 
     // Timeline
     'changelog.day.updates': 'تحديثات',
+    'changelog.load-earlier': 'تحميل التحديثات الأقدم',
 
     // Locale for date formatting
     'changelog.locale': 'zh-TW',
@@ -214,6 +222,7 @@ export const changelogUI = {
 
     // Timeline
     'changelog.day.updates': 'обновлений',
+    'changelog.load-earlier': 'Загрузить более ранние обновления',
 
     // Locale for date formatting
     'changelog.locale': 'zh-TW',
@@ -232,12 +241,14 @@ export const changelogUI = {
 
     // Header
     'changelog.header.title': 'Website-Änderungsprotokoll',
-    'changelog.header.subtitle': 'Verfolgen Sie alle neuen Inhalte und Verbesserungen an Taiwan.md',
+    'changelog.header.subtitle':
+      'Verfolgen Sie alle neuen Inhalte und Verbesserungen an Taiwan.md',
     'changelog.header.meta.updates': 'Aktualisierungen',
     'changelog.header.meta.synced': 'Automatisch synchronisiert von',
 
     // Timeline
     'changelog.day.updates': 'Aktualisierungen',
+    'changelog.load-earlier': 'Ältere Aktualisierungen laden',
 
     // Locale for date formatting
     'changelog.locale': 'de-DE',
@@ -262,6 +273,7 @@ export const changelogUI = {
 
     // Timeline
     'changelog.day.updates': '筆更新',
+    'changelog.load-earlier': '載入更早的更新',
 
     // Locale for date formatting
     'changelog.locale': 'zh-TW',
@@ -282,6 +294,7 @@ export const changelogUI = {
     'changelog.header.meta.updates': 'actualizaciones',
     'changelog.header.meta.synced': 'Sincronizado automáticamente desde',
     'changelog.day.updates': 'actualizaciones',
+    'changelog.load-earlier': 'Cargar actualizaciones anteriores',
     'changelog.locale': 'es',
     'changelog.time.just-now': 'justo ahora',
     'changelog.time.minutes-ago': 'hace minutos',
@@ -298,6 +311,7 @@ export const changelogUI = {
     'changelog.header.meta.updates': 'mises à jour',
     'changelog.header.meta.synced': 'Synchronisé automatiquement depuis',
     'changelog.day.updates': 'mises à jour',
+    'changelog.load-earlier': 'Charger les mises à jour précédentes',
     'changelog.locale': 'fr-FR',
     'changelog.time.just-now': "à l'instant",
     'changelog.time.minutes-ago': 'il y a quelques minutes',

@@ -283,4 +283,6 @@ function formatDate(dateStr: string) {
 
   updateRelativeTimes();
   setInterval(updateRelativeTimes, 60000);
+  // /changelog 載入更早的月份後要立刻換成相對時間，不等下一個 60 秒
+  window.taiwanmdCommitTimes = updateRelativeTimes;
 </script>

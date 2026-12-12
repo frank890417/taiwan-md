@@ -195,126 +195,126 @@ _TEDxTaipei 공식 채널, 2012년: 스진융 〈왕도와 공동창조 및 공�
 - [Computex: 3대 국제 컴퓨터 전시회 중 둘은 사라지고, 남은 하나는 타이베이에서 자랐다](/ko/technology/computex) — 아세르 30년 부침의 같은 무대이자 대만 제조업의 연례 홈그라운드
 - [대만 산업 전환과 고도화](/ko/economy/industrial-transformation-from-manufacturing-to-innovation) — 하청 중간 구간에서 양 끝으로 오르는 것만이 유일한 길일까? 미소 곡선 이후의 큰 명제 전체
 
-## 图片来源
+## 이미지 출처
 
-本文使用 5 张 CC / 公有领域授权图片,均 cache 于 `public/article-images/economy/` 避免热链接来源服务器:
+본문에는 CC / 퍼블릭 도메인 라이선스 이미지 5장을 사용했으며, 원본 서버에 대한 핫링크를 피하기 위해 모두 `public/article-images/economy/`에 캐시해 두었다.
 
-- [施振荣 2014年台北资讯月人像](https://commons.wikimedia.org/wiki/File:Stan_Shih_at_Taipei_IT_Month_20141205a.jpg) — Photo: Tony Tseng, 2014-12-05, CC BY 2.0
-- [小教授一号 MPF-I 电脑](https://commons.wikimedia.org/wiki/File:Mpf-I.jpg) — Photo: Toytoy, 摄于国立交通大学, CC BY-SA 2.0
-- [小教授二号 MPF-II 电脑](<https://commons.wikimedia.org/wiki/File:Multitech_Microprofessor_II_Tietokonemuseo_(cropped).JPG>) — Photo: MKFI／Ubcule, 摄于赫尔辛基电脑博物馆, Public domain
-- [Predator Helios 300 电竞笔记本](https://commons.wikimedia.org/wiki/File:Acer_Predator_Helios_300_back_panel_open.jpg) — Photo: Vjdeep, CC BY 3.0
+- [스진융 2014년 타이베이 IT먼스 인물 사진](https://commons.wikimedia.org/wiki/File:Stan_Shih_at_Taipei_IT_Month_20141205a.jpg) — Photo: Tony Tseng, 2014-12-05, CC BY 2.0
+- [마이크로 프로페서 1호 MPF-I 컴퓨터](https://commons.wikimedia.org/wiki/File:Mpf-I.jpg) — Photo: Toytoy, 국립자오퉁대학교에서 촬영, CC BY-SA 2.0
+- [마이크로 프로페서 2호 MPF-II 컴퓨터](<https://commons.wikimedia.org/wiki/File:Multitech_Microprofessor_II_Tietokonemuseo_(cropped).JPG>) — Photo: MKFI／Ubcule, 헬싱키 컴퓨터 박물관에서 촬영, Public domain
+- [Predator Helios 300 게이밍 노트북](https://commons.wikimedia.org/wiki/File:Acer_Predator_Helios_300_back_panel_open.jpg) — Photo: Vjdeep, CC BY 3.0
 - [Acer Chromebook CB3-111](https://commons.wikimedia.org/wiki/File:Acer_Chromebook_CB3_111_B%26H_jeh.JPG) — Photo: Jim.henderson, CC0
 
-## 参考资料
+## 참고 자료
 
-[^1]: [智荣基金会〈1992 微笑曲线〉](https://stansfoundation.org/articles/bdfb93) — 施振荣本人基金会,收录微笑曲线原始定义与施振荣逐字说法,含'组装已经成为电脑业附加价值最低的部分'.
+[^1]: [智榮基金會〈1992 微笑曲線〉](https://stansfoundation.org/articles/bdfb93) — 스진융 본인의 재단으로, 미소 곡선의 원래 정의와 스진융의 발언 원문을 수록했다. 여기에는 “조립은 이미 컴퓨터 산업에서 부가가치가 가장 낮은 부분이 되었다”는 말이 포함되어 있다.
 
-[^2]: [维基百科:施振荣](https://zh.wikipedia.org/zh-tw/施振榮) — 记载1976年施振荣与夫人叶紫华及邰中和、林家和、黄少华共同创办宏碁(时名多技国际 Multitech),成立初期登记资本额新台币一百万元.
+[^2]: [維基百科：施振榮](https://zh.wikipedia.org/zh-tw/施振榮) — 1976년 스진융이 부인 예쯔화, 태중허, 림지아저, 황샤오화와 함께 아세르(당시 이름 다지궈지(多技國際) Multitech)를 공동 창업했고, 창업 초기 등록 자본금은 100만 대만 달러였다고 기록했다.
 
-[^3]: [国立阳明交通大学 杰出校友 施振荣](https://sec.nycu.edu.tw/sec/ch/app/data/view?module=nycu0044&id=85&serno=29043e87-35f7-4d90-a7f5-102a276e31ce) — 交大官方一手资料,记载施振荣任荣泰电子协理(1972年9月至1976年9月)、宏碁集团董事长(1976年9月起);他在荣泰主导研发、建立微处理器团队,并非荣泰创办人.
+[^3]: [國立陽明交通大學 傑出校友 施振榮](https://sec.nycu.edu.tw/sec/ch/app/data/view?module=nycu0044&id=85&serno=29043e87-35f7-4d90-a7f5-102a276e31ce) — 양밍자오퉁대학교의 공식 1차 자료로, 스진융이 룽타이전자(榮泰電子) 부경리(1972년 9월~1976년 9월), 아세르 그룹 회장(1976년 9월부터)을 지냈다고 기록했다. 그는 룽타이에서 연구개발을 주도하며 마이크로프로세서 팀을 꾸렸으나 룽타이의 창업자는 아니다.
 
-[^4]: [维基百科:宏碁](https://zh.wikipedia.org/zh-tw/宏碁) — 记载'1980年,宏碁推出台湾与全球第一个自行设计天龙中文终端机',该产品获产品设计竞赛最高荣誉行政院院长奖.
+[^4]: [維基百科：宏碁](https://zh.wikipedia.org/zh-tw/宏碁) — “1980년 아세르는 대만과 세계 최초로 자체 설계한 천룽(天龍) 중국어 터미널을 출시했다”고 기록했으며, 이 제품은 제품 디자인 경진대회 최고 영예인 행정원장상을 받았다.
 
-[^5]: [维基百科:小教授一号](https://zh.wikipedia.org/zh-tw/小教授一號)／[报时光:1981年施振荣打造第一台自制电脑'小教授一号'](https://time.udn.com/udntime/story/122390/9424956) — 维基记载小教授一号(MPF I)于1981年上市发表,是宏碁(时名 Multitech)第一种品牌电脑产品,采Z80处理器;报时光(联合报系)记载其以七十美元低价推出、为国人第一个以自有品牌外销的微电脑.
+[^5]: [維基百科：小教授一號](https://zh.wikipedia.org/zh-tw/小教授一號)／[報時光：1981 年施振榮打造第一台自製電腦「小教授一號」](https://time.udn.com/udntime/story/122390/9424956) — 위키백과는 마이크로 프로페서 1호(MPF I)가 1981년에 출시·발표된 아세르(당시 이름 Multitech)의 첫 자체 브랜드 컴퓨터 제품이며 Z80 프로세서를 사용했다고 기록했다. 보스광(報時光, 롄허바오 계열)은 70달러의 낮은 가격으로 출시되었으며 국내 최초로 자체 브랜드로 수출한 마이크로컴퓨터라고 기록했다.
 
-[^6]: [维基百科:小教授二号](https://zh.wikipedia.org/zh-tw/小教授二號) — 记载小教授二号(MPF-II)于1982年上市发表,是宏碁第二种品牌电脑产品、台湾与全球第一部中文家用电脑,也是最早的Apple II相容机之一(采MOS 6502处理器,并不完全与Apple II兼容).
+[^6]: [維基百科：小教授二號](https://zh.wikipedia.org/zh-tw/小教授二號) — 마이크로 프로페서 2호(MPF-II)가 1982년에 출시·발표된 아세르의 두 번째 자체 브랜드 컴퓨터 제품이자 대만과 세계 최초의 중국어 가정용 컴퓨터이며, 가장 초기의 Apple II 호환기 가운데 하나(MOS 6502 프로세서를 사용했고 Apple II와 완전히 호환되지는 않음)라고 기록했다.
 
-[^7]: [维基百科:宏碁](https://zh.wikipedia.org/zh-tw/宏碁) — 记载1987年因'Multitech'名字太长、易与他厂产生商标重复(与美国数据机厂 Multi-Tech Systems 商标冲突)而改名 Acer; acer源于拉丁字,代表'鲜明的、活泼的、有洞察力的、敏锐的与有活力的'. 施振荣放弃当时估值约两千万美元的 Multitech 品牌,系独排众议之举.
+[^7]: [維基百科：宏碁](https://zh.wikipedia.org/zh-tw/宏碁) — 1987년 ‘Multitech’라는 이름이 너무 길고 다른 업체와 상표가 겹치기 쉬워(미국 모뎀 업체 Multi-Tech Systems와 상표 충돌) Acer로 개명했다고 기록했다. acer는 라틴어에서 온 말로 “선명한, 활발한, 통찰력 있는, 예민한, 활력 있는”을 뜻한다. 스진융이 당시 가치 약 2천만 달러의 Multitech 브랜드를 포기한 것은 중론을 물리치고 내린 결단이었다.
 
-[^8]: [维基百科:宏碁](https://zh.wikipedia.org/zh-tw/宏碁) — 记载'1988年,宏碁电脑在台湾证券交易所上市,股票代码 2306';另记'1996年⋯⋯旗下宏碁科技 9月台湾证券交易所上市,股票代码 2353',两者为不同时间点、不同公司的上市.
+[^8]: [維基百科：宏碁](https://zh.wikipedia.org/zh-tw/宏碁) — “1988년 아세르 컴퓨터는 타이완 증권거래소에 상장했으며 종목 코드는 2306”이라고 기록했고, 아울러 “1996년 ⋯⋯ 산하 아세르 커지(宏碁科技)가 9월 타이완 증권거래소에 상장했으며 종목 코드는 2353”이라고도 기록했다. 두 건은 시점도 회사도 다른 상장이다.
 
-[^9]: [MBA智库百科:微笑曲线理论](https://wiki.mbalib.com/wiki/微笑曲線理論) — 记载施振荣1992年为'再造宏碁'提出微笑曲线;速食店模式(中央厨房集中生产标准零件、海外就地组装)与主从架构(各地区事业群 RBU为主、总部为辅)为第一次再造的核心商业模式变革.
+[^9]: [MBA 智庫百科：微笑曲線理論](https://wiki.mbalib.com/wiki/微笑曲線理論) — 스진융이 1992년 ‘아세르 재창조’를 위해 미소 곡선을 제시했다고 기록했다. 패스트푸드점 모델(중앙 주방에서 표준 부품을 집중 생산하고 해외에서 현지 조립)과 주종 구조(각 지역 사업군 RBU가 중심, 본사가 보조)가 첫 번째 재창조의 핵심 비즈니스 모델 변혁이었다.
 
-[^10]: [智荣基金会〈1992 微笑曲线〉](https://stansfoundation.org/articles/bdfb93) — 收录施振荣逐字:'曲线左边的研展是全球性的竞争,右边的营销是地区性的竞争.'
+[^10]: [智榮基金會〈1992 微笑曲線〉](https://stansfoundation.org/articles/bdfb93) — 스진융의 발언 원문을 수록했다. “곡선 왼쪽의 연구개발은 글로벌 경쟁이고, 오른쪽의 마케팅은 지역적 경쟁이다.”
 
-[^11]: [智荣基金会〈1992 微笑曲线〉](https://stansfoundation.org/articles/bdfb93) — 收录施振荣逐字'不要误解微笑曲线是要放弃制造',并说明制造附加价值虽相对较低,但规模大、累积起来仍具效益.
+[^11]: [智榮基金會〈1992 微笑曲線〉](https://stansfoundation.org/articles/bdfb93) — 스진융의 발언 원문 “미소 곡선이 제조를 포기하자는 것이라고 오해하지 말라”를 수록했고, 제조의 부가가치는 상대적으로 낮지만 규모가 크고 쌓이면 여전히 효과가 있다고 설명했다.
 
-[^12]: [维基百科:施振荣](https://zh.wikipedia.org/zh-tw/施振榮) — 记载施振荣1989年投资成立德碁半导体,跨足记忆体制造(后于1999年整合,退出 DRAM 事业). 时序上为提出微笑曲线的前奏期.
+[^12]: [維基百科：施振榮](https://zh.wikipedia.org/zh-tw/施振榮) — 스진융이 1989년 데기 반도체를 설립해 메모리 제조에 진출했다고 기록했다(이후 1999년 통합하며 DRAM 사업에서 철수). 시기상 미소 곡선을 제시하기 전의 전주기에 해당한다.
 
-[^13]: [维基百科:Acer Inc.](https://en.wikipedia.org/wiki/Acer_Inc.) — 记载宏碁1995年约制造四百万台个人电脑、销售额达五十亿美元,成为全球第七大个人电脑公司.
+[^13]: [維基百科：Acer Inc.](https://en.wikipedia.org/wiki/Acer_Inc.) — 아세르가 1995년에 개인용 컴퓨터 약 400만 대를 제조하고 매출 50억 달러를 달성해 세계 7위 개인용 컴퓨터 기업이 되었다고 기록했다.
 
-[^14]: [维基百科:Acer Inc.](https://en.wikipedia.org/wiki/Acer_Inc.) — 记载 Aspire(渴望)家用电脑于1995年9月推出,由 Frog Design 设计,主打炭灰与深绿双色、多媒体家电化定位.
+[^14]: [維基百科：Acer Inc.](https://en.wikipedia.org/wiki/Acer_Inc.) — Aspire(갈망) 가정용 컴퓨터가 1995년 9월에 출시되었고 Frog Design이 디자인했으며, 차콜 그레이와 짙은 녹색의 투톤 색상과 멀티미디어 가전화 포지셔닝을 내세웠다고 기록했다.
 
-[^15]: [i创科技/工研院:林宪铭 化危机为转机](https://itritech.itri.org.tw/blog/wistron-simon-lin/) — 工研院一手记载'2000年,宏碁面临品牌与代工业务相互冲突的困境,新客户越来越少,公司陷入危机',说明品牌与代工并存导致代工客户不愿下单的结构矛盾.
+[^15]: [i創科技／工研院：林憲銘 化危機為轉機](https://itritech.itri.org.tw/blog/wistron-simon-lin/) — 공업기술연구원의 1차 기록으로, “2000년 아세르는 브랜드와 하청 사업이 서로 충돌하는 곤경에 직면해 신규 고객이 갈수록 줄고 회사는 위기에 빠졌다”고 적었다. 브랜드와 하청이 공존해 하청 고객이 주문을 꺼리게 된 구조적 모순을 설명한다.
 
-[^16]: [104职场力:施振荣与宏碁的三次改革](https://blog.104.com.tw/stan-shih-and-acer/) — 记载林宪铭向施振荣提议分家时'突然开口用台语说道':'不然,我们拆好了.'
+[^16]: [104 職場力：施振榮與宏碁的三次改革](https://blog.104.com.tw/stan-shih-and-acer/) — 린셴밍이 스진융에게 분가를 제안할 때 “갑자기 대만어로 입을 열어” “그럼, 우리가 갈라놓자”고 말했다고 기록했다.
 
-[^17]: [i创科技/工研院:林宪铭 化危机为转机](https://itritech.itri.org.tw/blog/wistron-simon-lin/) — 记载林宪铭提出分家这一'闻所未闻'的想法时,施振荣直呼'原来你也这样想!'.
+[^17]: [i創科技／工研院：林憲銘 化危機為轉機](https://itritech.itri.org.tw/blog/wistron-simon-lin/) — 린셴밍이 분가라는 ‘전대미문’의 생각을 꺼냈을 때 스진융이 “원래 당신도 그렇게 생각했군요!”라고 외쳤다고 기록했다.
 
-[^18]: [维基百科:宏碁](https://zh.wikipedia.org/zh-tw/宏碁) — 记载2000年12月26日宏碁宣布品牌与制造分家、2001年5月30日代工业务分割成立纬创资通;工研院另载林宪铭带走约八千四百名员工.
+[^18]: [維基百科：宏碁](https://zh.wikipedia.org/zh-tw/宏碁) — 2000년 12월 26일 아세르가 브랜드와 제조의 분가를 발표했고, 2001년 5월 30일 하청 사업을 분할해 위스트론(緯創資通)을 설립했다고 기록했다. 공업기술연구원은 린셴밍이 직원 약 8,400명을 데리고 갔다고 덧붙였다.
 
-[^19]: [数位时代:李焜耀向宏碁说再见](https://www.bnext.com.tw/article/7481/BN-ARTICLE-7481) — 记载2001年11月5日明基在苏州记者会'脱去绿色的 acer 制服,换穿紫色的 BenQ 新装'正式亮出品牌,并收录李焜耀逐字'我正在做一生中最大的冒险'.
+[^19]: [數位時代：李焜耀向宏碁說再見](https://www.bnext.com.tw/article/7481/BN-ARTICLE-7481) — 2001년 11월 5일 벤큐가 쑤저우 기자회견에서 “녹색 acer 유니폼을 벗고 보라색 BenQ 새 옷으로 갈아입으며” 공식적으로 브랜드를 선보였다고 기록했고, 리쿤야오의 발언 원문 “나는 평생 가장 큰 모험을 하고 있다”를 수록했다.
 
-[^20]: [今周刊:明基西门子的购并教训](https://ccindustry.pixnet.net/blog/post/2506509) — 记载明基电通2005年10月接手西门子手机部门、一度成全球第四大手机厂,2006年9月28日弃守,过去一年亏损约八亿欧元、约合三百五十亿台币、平均每天亏一亿;此为分家后独立的明基电通(后母公司改名佳世达)之事件,掌舵人为李焜耀,与宏碁本体无关.
+[^20]: [今周刊：明基西門子的購併教訓](https://ccindustry.pixnet.net/blog/post/2506509) — 벤큐 뎬퉁(明基電通)이 2005년 10월 지멘스 휴대폰 부문을 인수해 한때 세계 4위 휴대폰 제조사가 되었으나, 2006년 9월 28일 손을 뗐으며 지난 1년간 손실이 약 8억 유로, 대만 달러로 약 350억, 하루 평균 1억 대만 달러에 달했다고 기록했다. 이는 분가 후 독립한 벤큐 전통(이후 모회사는 자스다(佳世達)로 개명)의 사건으로 총수는 리쿤야오이며 아세르 본체와는 무관하다.
 
-[^21]: [104职场力:施振荣与宏碁的三次改革](https://blog.104.com.tw/stan-shih-and-acer/) — 记载纬创资通创下台湾代工与品牌分割的先例,友讯及华硕后来也跟随此模式;纬创后来又因与客户利益冲突切割出纬颖,专门服务云端客户.
+[^21]: [104 職場力：施振榮與宏碁的三次改革](https://blog.104.com.tw/stan-shih-and-acer/) — 위스트론이 대만에서 하청과 브랜드를 분할한 선례를 만들었고, 유신(友訊)과 에이수스도 이후 이 모델을 따랐다고 기록했다. 위스트론은 이후 고객과의 이해 충돌로 클라우드 고객 전담의 위잉(緯穎)을 분리했다.
 
-[^22]: [工商时报:联想杀手兰奇](https://www.chinatimes.com/newspapers/20170618000125-260202) — 记载兰奇'联想杀手'外号由来:任欧洲区负责人时抢先让 Gateway 收下 Packard Bell,封堵联想进入欧洲的关口;兰奇离开宏碁前一直怀有超越惠普的想法,后赴联想实现.
+[^22]: [工商時報：聯想殺手蘭奇](https://www.chinatimes.com/newspapers/20170618000125-260202) — 란치의 ‘레노버 킬러’라는 별명의 유래를 기록했다. 유럽 지역 책임자였을 때 Gateway가 Packard Bell을 먼저 인수하게 해 레노버의 유럽 진출 관문을 막았다. 란치는 아세르를 떠나기 전까지 HP를 넘어서겠다는 생각을 품었고, 이후 레노버로 가서 이를 실현했다.
 
-[^23]: [InfoWorld: Acer to acquire Gateway for $710 million](https://www.infoworld.com/article/2648729/acer-to-acquire-gateway-for-710-million.html) — 英文一手,记载宏碁2007年8月以七亿一千万美元(每股1.90美元)收购 Gateway,王振堂称 "This is the biggest acquisition in Acer's 30 year history."、"After this acquisition, we are solidly number three in the global PC market."(并购后 PC 全球第三、笔电第二).
+[^23]: [InfoWorld: Acer to acquire Gateway for $710 million](https://www.infoworld.com/article/2648729/acer-to-acquire-gateway-for-710-million.html) — 영어 1차 자료로, 아세르가 2007년 8월 7억 1천만 달러(주당 1.90달러)로 Gateway를 인수했다고 기록했다. 왕전탕은 “이는 아세르 30년 역사상 최대 인수”(This is the biggest acquisition in Acer's 30 year history.), “이번 인수 후 우리는 세계 PC 시장에서 확고한 3위가 된다”(After this acquisition, we are solidly number three in the global PC market.)라고 말했다(인수 후 PC 세계 3위, 노트북 2위).
 
-[^24]: [天下杂志:CEO 兰奇闪电辞职](https://www.cw.com.tw/article/5011630) — 一位宏碁退休高阶主管形容兰奇作风'你不要跟他谈长期、愿景,他要现在、马上、获利'(据天下杂志报道).
+[^24]: [天下雜誌：CEO 蘭奇閃電辭職](https://www.cw.com.tw/article/5011630) — 퇴직한 아세르의 한 고위 임원이 란치의 스타일을 “그에게 장기 비전을 말해서는 안 된다. 그는 지금, 당장, 이익을 원한다”고 묘사했다(천하잡지 보도에 따름).
 
-[^25]: [大纪元:冲量策略失灵 宏碁盛极而衰](https://www.epochtimes.com/b5/12/7/14/n3635181.htm) — 记载兰奇时代营收轨迹:2005年三千一百八十亿(年增百分之四十一点三六)、2010年冲上六千二百九十亿(五年翻倍);冲量、杀价、塞货的模式在 iPad 与行动装置崛起后失效.
+[^25]: [大紀元：衝量策略失靈 宏碁盛極而衰](https://www.epochtimes.com/b5/12/7/14/n3635181.htm) — 란치 시대의 매출 궤적을 기록했다. 2005년 3,180억 대만 달러(전년 대비 41.36% 증가), 2010년 6,290억 대만 달러로 급등(5년간 두 배). 물량 위주, 가격 인하, 재고 떠넘기기 모델은 iPad와 모바일 기기가 부상한 뒤 통하지 않게 되었다.
 
-[^26]: [今周刊:兰奇病逝与天价离职金](https://www.businesstoday.com.tw/article/category/183015/post/202302020035/) — 记载兰奇于2010年2月6日宏碁尾牙的逐字宣言:'第四名之后是第三名,第三名之后是第二名,但宏碁拿下第二名之后,你也只剩一种可能性,就是成为世界第一.'
+[^26]: [今周刊：蘭奇病逝與天價離職金](https://www.businesstoday.com.tw/article/category/183015/post/202302020035/) — 란치가 2010년 2월 6일 아세르 송년회(尾牙)에서 한 선언 원문을 기록했다. “4위 다음은 3위, 3위 다음은 2위입니다. 하지만 아세르가 2위를 차지한 뒤에는 남은 가능성이 하나뿐입니다. 바로 세계 1위가 되는 것입니다.”
 
-[^27]: [PCWorld: Acer's Aspire One leads netbook market](https://www.pcworld.com/article/531832/article-6952.html) — 英文一手,记载 Aspire One 在2009年小笔电市场的领先地位(单季市佔逾三成、全年一度约四成五),宏碁为小笔电品类最大赢家.
+[^27]: [PCWorld: Acer's Aspire One leads netbook market](https://www.pcworld.com/article/531832/article-6952.html) — 영어 1차 자료로, 넷북 시장에서 Aspire One이 2009년에 보인 선두 지위(분기 시장 점유율 30% 이상, 연간 한때 약 45%)를 기록했으며, 아세르는 넷북 부문 최대 승자였다.
 
-[^28]: [The Register: Acer stock woes](https://www.theregister.com/2011/06/13/acer_stock_woes/) — 英文一手,记载 IDC 分析师 Eszter Morvay 语 "Acer requires volume growth of at least 20 per cent each quarter to make a profit."; 并记载打消约三百万台流入欧洲的老旧笔电成本一亿五千万美元.
+[^28]: [The Register: Acer stock woes](https://www.theregister.com/2011/06/13/acer_stock_woes/) — 영어 1차 자료로, IDC 분석가 에스테르 모르바이(Eszter Morvay)의 말 “Acer requires volume growth of at least 20 per cent each quarter to make a profit.”(아세르가 이익을 내려면 매 분기 최소 20%의 물량 성장이 필요하다)를 기록했다. 또한 유럽으로 흘러든 오래된 노트북 약 300만 대를 상각하는 데 든 비용 1억 5천만 달러도 기록했다.
 
-[^29]: [公司治理部落格《公司的品格》:以宏碁为例](https://onway2017.wordpress.com/2019/03/24/) — 记载宏碁为冲出货量把库存塞给通路商(channel stuffing)、出口即认列营收,全年销货'超过 8 成以上为关系人交易',最后认列一亿五千万美元损失协助通路商解决库存.
+[^29]: [公司治理部落格《公司的品格》：以宏碁為例](https://onway2017.wordpress.com/2019/03/24/) — 아세르가 출하량을 끌어올리려고 재고를 유통업체에 떠넘겼고(channel stuffing), 출고 즉시 매출로 인식했으며, 연간 판매의 “80% 이상이 특수관계자 거래”였다고 기록했다. 결국 유통업체의 재고 문제를 해결하도록 돕기 위해 1억 5천만 달러의 손실을 인식했다.
 
-[^30]: [苦劳网:施振荣撤换兰奇内幕](https://www.coolloud.org.tw/node/76420) — 记载2011年3月31日董事会以五比二否决兰奇留任、解除其首席执行官职务;3月28日饭店谈判两小时破裂;撤换时宏碁毛利率剩约百分之十、输华硕百分之十五.
+[^30]: [苦勞網：施振榮撤換蘭奇內幕](https://www.coolloud.org.tw/node/76420) — 2011년 3월 31일 이사회가 5대 2로 란치의 유임을 부결하고 그의 CEO 직무를 해제했으며, 3월 28일 호텔 협상은 두 시간 만에 결렬되었다고 기록했다. 교체 당시 아세르의 매출총이익률은 약 10%로, 에이수스의 15%에 못 미쳤다.
 
-[^31]: [今周刊:兰奇病逝与天价离职金](https://www.businesstoday.com.tw/article/category/183015/post/202302020035/) — 记载兰奇离职金为新台币十二亿八千四百万元,创个人电脑业界高阶主管离职金纪录.
+[^31]: [今周刊：蘭奇病逝與天價離職金](https://www.businesstoday.com.tw/article/category/183015/post/202302020035/) — 란치의 퇴직금이 12억 8천 4백만 대만 달러로 개인용 컴퓨터 업계 고위 임원 퇴직금 기록을 세웠다고 기록했다.
 
-[^32]: [The Register: Acer stock woes](https://www.theregister.com/2011/06/13/acer_stock_woes/) — 英文一手,记载一次认列一亿五千万美元(清约三百万台欧洲老旧笔电);另据多家中文报道,宏碁同期以不同会计切法打消应收帐款与库存跌价损失共约四十三亿台币.
+[^32]: [The Register: Acer stock woes](https://www.theregister.com/2011/06/13/acer_stock_woes/) — 한 차례에 1억 5천만 달러를 인식(유럽의 오래된 노트북 약 300만 대 정리)했다고 기록했다. 아울러 여러 중국어 보도에 따르면 아세르는 같은 시기에 다른 회계 방식으로 매출채권과 재고 평가손실을 상각해 총 약 43억 대만 달러를 처리했다.
 
-[^33]: [ETtoday(转载天下杂志):致命的一千天](https://finance.ettoday.net/news/295930) — 记载从2011年3月31日拔除兰奇到2013年11月王振堂下台共九百四十四天,期间营收几乎腰斩、连续亏损三年、市佔从全球第二掉到第四.
+[^33]: [ETtoday（轉載天下雜誌）：致命的一千天](https://finance.ettoday.net/news/295930) — 2011년 3월 31일 란치를 퇴출한 때부터 2013년 11월 왕전탕이 물러날 때까지 모두 944일 동안 매출이 거의 반토막 나고 3년 연속 적자를 기록했으며 시장 점유율이 세계 2위에서 4위로 떨어졌다고 기록했다.
 
-[^34]: [远见杂志:205 亿黑洞](https://www.gvm.com.tw/article/41701) — 记载宏碁2013年全年亏损约两百零五亿台币(每股亏七块五毛六),为1976年创立以来三十八年最大亏损.
+[^34]: [遠見雜誌：205 億黑洞](https://www.gvm.com.tw/article/41701) — 아세르가 2013년 한 해 동안 약 205억 대만 달러의 적자를 냈고(주당 손실 7.56 대만 달러), 1976년 창립 이래 38년 만에 최대 적자라고 기록했다.
 
-[^35]: [TechNews:宏碁第三季巨额亏损](https://technews.tw/2013/11/05/acer_loss_13b/) — 记载宏碁2013年第三季提列无形资产减损九十九点四三亿(商标权与商誉,主要为 Gateway,次为 Packard Bell 等),单季净亏一百三十一亿.
+[^35]: [TechNews：宏碁第三季鉅額虧損](https://technews.tw/2013/11/05/acer_loss_13b/) — 아세르가 2013년 3분기에 무형자산 손상 99.43억 대만 달러(상표권과 영업권으로, 주로 Gateway이고 그다음은 Packard Bell 등)을 계상했고 분기 순손실이 131.2억 대만 달러였다고 기록했다.
 
-[^36]: [ETtoday(转载天下杂志):致命的一千天](https://finance.ettoday.net/news/295930) — 记载施振荣回锅时自嘲'我退休快 10 年啦,现在只专心做社会公益';他于2004年底退休、2013年11月21日重任董事长并任变革委员会召集人.
+[^36]: [ETtoday（轉載天下雜誌）：致命的一千天](https://finance.ettoday.net/news/295930) — 스진융이 복귀하며 “나는 은퇴한 지 거의 10년이 됐고, 지금은 사회 공익에만 전념하고 있다”고 자조했다고 기록했다. 그는 2004년 말 은퇴했으며 2013년 11월 21일 회장으로 복귀해 변혁위원회 소집인을 맡았다.
 
-[^37]: [台湾光华杂志:传贤不传子](https://www.taiwan-panorama.com/Articles/Details?Guid=bddfd6d9-4f63-46ae-8f39-b5e0626ef896) — 记载施振荣四十多岁即宣示'传贤不传子'、主张把交棒变成制度;2013年回锅救火后数月即再卸董座交黄少华过渡,由陈俊圣任执行长.
+[^37]: [台灣光華雜誌：傳賢不傳子](https://www.taiwan-panorama.com/Articles/Details?Guid=bddfd6d9-4f63-46ae-8f39-b5e0626ef896) — 스진융이 마흔 살 남짓에 ‘자식이 아니라 현명한 사람에게 물려준다’고 선언하고 승계를 제도화해야 한다고 주장했다고 기록했다. 2013년 소방수로 복귀한 지 몇 달 만에 다시 회장직에서 물러나 황샤오화에게 과도기 역할을 넘겼고, 천쥔셩이 CEO를 맡았다.
 
-[^38]: [天下杂志:施振荣甘愿等十年 陈俊圣粉墨登场](https://www.cw.com.tw/article/5055333) — 记载宏碁2013年12月23日董事会公布由台积电全球业务暨行销资深副总陈俊圣接任执行长、2014年1月1日上任,当年即转亏为盈;施振荣以'跳火坑'电邀陈俊圣.
+[^38]: [天下雜誌：施振榮甘願等十年 陳俊聖粉墨登場](https://www.cw.com.tw/article/5055333) — 아세르가 2013년 12월 23일 이사회에서 TSMC 글로벌 영업·마케팅 수석부사장 천쥔셩을 CEO로 발표했고 그가 2014년 1월 1일 취임해 그해 곧 흑자로 돌아섰다고 기록했다. 스진융은 ‘불구덩이에 뛰어들라’며 천쥔셩에게 연락해 청했다.
 
-[^39]: [经理人:Acer 不只是 PC](https://www.managertoday.com.tw/articles/view/60001) — 记载陈俊圣2014年到任时,宏碁给市场的第一印象是'acer? 全店最低价',高知名度却缺高价值,扭转此形象是他最难的任務(此为经理人描述市场印象的转述).
+[^39]: [經理人：Acer 不只是 PC](https://www.managertoday.com.tw/articles/view/60001) — 천쥔셩이 2014년 부임했을 때 아세르가 시장에 준 첫인상은 ‘acer? 전 매장 최저가’였다고 기록했다. 높은 인지도에 높은 가치가 없는 이 이미지를 되돌리는 일이 그의 가장 어려운 과제였다(이는 경리인이 시장 인상을 묘사한 것을 옮긴 것이다).
 
-[^40]: [数位时代:宏碁 10 年猛虎计划 12 家 IPO](https://www.bnext.com.tw/article/78748/acer-company-strategy) — 记载宏碁电竞品牌 Predator 于2015年(现代电竞品牌)诞生、2017年起投入电竞教育、2018年发展电竞大赛;陈俊圣第一阶段策略即以电竞拉高品牌价值、摆脱最低价印象.
+[^40]: [數位時代：宏碁 10 年猛虎計畫 12 家 IPO](https://www.bnext.com.tw/article/78748/acer-company-strategy) — 아세르의 e-스포츠 브랜드 Predator가 2015년(현대 e-스포츠 브랜드)에 탄생했고, 2017년부터 e-스포츠 교육에 투자했으며, 2018년에 e-스포츠 대회를 발전시켰다고 기록했다. 천쥔셩의 1단계 전략은 e-스포츠로 브랜드 가치를 끌어올려 최저가 이미지에서 벗어나는 것이었다.
 
-[^41]: [天下杂志:陈俊圣的小虎队策略](https://www.cw.com.tw/article/5121738) — 收录陈俊圣逐字:'笔电毛利了不起十幾個百分比,相比之下軟體、资安业务多有高毛利. 在硬体品牌公司内做軟體,很容易被視為 side business(附加业务),分不到资源.'
+[^41]: [天下雜誌：陳俊聖的小虎隊策略](https://www.cw.com.tw/article/5121738) — 천쥔셩의 발언 원문을 수록했다. “노트북의 매출총이익률은 기껏해야 십몇 퍼센트인 데 비해 소프트웨어와 정보보안 사업은 대부분 마진이 높습니다. 하드웨어 브랜드 회사 안에서 소프트웨어를 하면 쉽게 side business(부가 사업)로 여겨져 자원을 배분받지 못합니다.”
 
-[^42]: [Acer 官方新闻稿: FY2023 财报](https://news.acer.com/acer-reports-fy2023-net-income-of-nt493-billion-and-announces-nt16-cash-dividend-per-share) — 官方一手,记载2023年三家子公司挂牌、年底合计十二家上市子公司: "Three subsidiaries went public during 2023 to reach a total of 12 public subsidiaries by year end."
+[^42]: [Acer 官方新聞稿：FY2023 財報](https://news.acer.com/acer-reports-fy2023-net-income-of-nt493-billion-and-announces-nt16-cash-dividend-per-share) — 공식 1차 자료로, 2023년 세 자회사가 상장해 연말 기준 상장 자회사가 모두 12곳이 되었다고 기록했다. “Three subsidiaries went public during 2023 to reach a total of 12 public subsidiaries by year end.”
 
-[^43]: [天下杂志:陈俊圣的小虎队策略](https://www.cw.com.tw/article/5121738) — 记载宏碁本体 PER 约八倍,而子公司安碁资讯约二十三倍、宏碁资讯约二十六倍,说明分拆上市的 PER 套利逻辑.
+[^43]: [天下雜誌：陳俊聖的小虎隊策略](https://www.cw.com.tw/article/5121738) — 아세르 본체의 PER은 약 8배이고 자회사 안치 정보(安碁資訊)는 약 23배, 아세르 정보(宏碁資訊)는 약 26배라고 기록했으며, 분할 상장이 PER 차익을 노린 논리임을 설명한다.
 
-[^44]: [TechNews:宏碁子公司分拆挂牌,为何毛利率不振、成交量低迷?](https://cdnfinance.technews.tw/2024/12/21/acer-subsidiarys-share-price-slumps/) — 记载这已是宏碁集团在台湾第十一家挂牌子公司、2020年后不到五年就有九家上市;子公司中仅安碁资讯、宏碁智医毛利突出,其余与母公司相近;平均单日成交量九家不到一百张、六家不到二十张;并质疑'母公司分拆游戏,对股东未必有利'.
+[^44]: [TechNews：宏碁子公司分拆掛牌，為何毛利率不振、成交量低迷？](https://cdnfinance.technews.tw/2024/12/21/acer-subsidiarys-share-price-slumps/) — 이번이 아세르 그룹의 대만 내 11번째 상장 자회사이며 2020년 이후 5년이 채 안 되어 9곳이 상장했다고 기록했다. 자회사 중 안치 정보와 아세르 메디컬(宏碁智醫)만 매출총이익률이 뛰어나고 나머지는 모회사와 비슷하다. 평균 일일 거래량은 9곳이 100장 미만, 6곳이 20장 미만이며, “모회사의 분할 게임이 주주에게 반드시 이로운 것은 아니다”라고 의문을 제기했다.
 
-[^45]: [旺得富:宏碁简化投资架构、合并云端子公司](https://wantrich.chinatimes.com/news/20250807900689-420101) — 记载宏碁于2025年8月反向简化投资架构、合并旗下云端技术子公司以优化营运效率,为分拆狂潮后的收敛讯号.
+[^45]: [旺得富：宏碁簡化投資架構、合併雲端子公司](https://wantrich.chinatimes.com/news/20250807900689-420101) — 아세르가 2025년 8월 투자 구조를 거꾸로 단순화하고 산하 클라우드 기술 자회사를 합병해 운영 효율을 높였다고 기록했으며, 이는 분할 열풍 이후 수렴을 알리는 신호다.
 
-[^46]: [TechNews:宏碁 2024 年营收增 10%、每股赚 1.84 元](https://finance.technews.tw/2025/03/14/acer-2024-q4-earnings) — 记载宏碁2024全年合并营收两千六百四十六点八二亿(年增百分之九点七)、毛利率百分之十点六、税后净利五十五点三九亿、每股盈余一块八毛四(2023年为一块六毛四).
+[^46]: [TechNews：宏碁 2024 年營收增 10%、每股賺 1.84 元](https://finance.technews.tw/2025/03/14/acer-2024-q4-earnings) — 아세르의 2024년 연간 연결 매출이 2,646.82억 대만 달러(전년 대비 9.7% 증가), 매출총이익률 10.6%, 세후 순이익 55.39억 대만 달러, 주당순이익 1.84 대만 달러(2023년은 1.64 대만 달러)였다고 기록했다.
 
-[^47]: [Acer 官方新闻稿: FY2023 财报](https://news.acer.com/acer-reports-fy2023-net-income-of-nt493-billion-and-announces-nt16-cash-dividend-per-share) — 官方一手,记载 "Businesses other than computers and displays contributed 42.8% of the operating income in 2023."(贡献百分之四十二点八的营业利益,非营收); TechNews 另载2024年非电脑及显示器业务贡献百分之三十七点四营业净利、百分之二十八点三营收,两者为不同口径.
+[^47]: [Acer 官方新聞稿：FY2023 財報](https://news.acer.com/acer-reports-fy2023-net-income-of-nt493-billion-and-announces-nt16-cash-dividend-per-share) — 공식 1차 자료로, “Businesses other than computers and displays contributed 42.8% of the operating income in 2023.”(컴퓨터와 디스플레이 이외의 사업이 2023년 영업이익의 42.8%를 기여했다)를 기록했다(영업이익 기여도이며 매출이 아니다). TechNews는 2024년 컴퓨터 및 디스플레이 이외 사업이 영업순이익의 37.4%, 매출의 28.3%를 기여했다고 따로 기록했으며, 두 수치는 기준이 다르다.
 
-[^48]: [TechNews:宏碁发表 AI 电动辅助自行车 ebii](https://technews.tw/2023/03/20/acer-ebike-ebii/) — 记载宏碁2023年3月20日发表 AI 电动辅助自行车 ebii(极速二十五公里、续航一百一十公里),为 e-mobility 微移动新事业,非电动汽车;另据 IDC/CNA,宏碁 Chromebook 2022年以全球市佔百分之二十二跃居教育市场第一.
+[^48]: [TechNews：宏碁發表 AI 電動輔助自行車 ebii](https://technews.tw/2023/03/20/acer-ebike-ebii/) — 아세르가 2023년 3월 20일 AI 전기 보조 자전거 ebii(최고 속도 시속 25km, 주행 거리 110km)를 발표했다고 기록했으며, 이는 e-mobility 마이크로 모빌리티 신사업이지 전기 자동차가 아니다. 또한 IDC/CNA에 따르면 아세르 Chromebook은 2022년 세계 시장 점유율 22%로 교육 시장 1위에 올랐다.
 
-[^49]: [Gartner: Worldwide PC shipments Q1 2026](https://www.gartner.com/en/newsroom) — 官方一手,记载2026年第一季全球 PC 排名华硕超车宏碁升第五、宏碁退第六;2024年宏碁在第五、第六名之间浮沉(IDC 与 Canalys 口径互有出入,与华硕贴身互换).
+[^49]: [Gartner: Worldwide PC shipments Q1 2026](https://www.gartner.com/en/newsroom) — 공식 1차 자료로, 2026년 1분기 세계 PC 순위에서 에이수스가 아세르를 추월해 5위로 올라가고 아세르는 6위로 내려갔다고 기록했다. 2024년 아세르는 5위와 6위 사이를 오르내렸으며(IDC와 Canalys의 기준에 서로 차이가 있고, 에이수스와 바짝 붙어 자리를 맞바꿈).
 
-[^50]: [Goodinfo 台湾股市资讯网:宏碁(2353)/华硕(2357)市值](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2353) — 记载截至2026年6月,华硕市值约五千二百二十一点六亿(6/30)、宏碁市值约一千一百八十五点六亿(6/17),约四点四倍(不同资料来源市值时点略有出入,倍数约四至五倍).
+[^50]: [Goodinfo 台灣股市資訊網：宏碁（2353）／華碩（2357）市值](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2353) — 2026년 6월 기준 에이수스의 시가총액은 약 5,221.6억 대만 달러(6/30), 아세르의 시가총액은 약 1,185.6억 대만 달러(6/17)으로 약 4.4배라고 기록했다(자료원에 따라 시가총액 시점에 약간 차이가 있으며 배율은 약 4~5배).
 
-[^51]: [今周刊:施崇棠惊爆华硕分家内幕](https://www.businesstoday.com.tw/article-content-92751-115512) — 记载施崇棠2015年首度公开华硕2008年分家内幕,称交给童子贤的和硕'不是破船'(营业额约四千七百亿、税前纯益四五十亿),华硕把约四千名研发工程师中的两千两百名分给和硕、净值从一千四百亿掉到五百八十亿.
+[^51]: [今周刊：施崇棠驚爆華碩分家內幕](https://www.businesstoday.com.tw/article-content-92751-115512) — 스충탕이 2015년 처음으로 에이수스의 2008년 분가 내막을 공개했다고 기록했다. 그는 퉁쯔셴에게 넘긴 페가트론(和碩)이 ‘부서진 배’가 아니었다고 말했다(매출 약 4,700억 대만 달러, 세전 순이익 40~50억 대만 달러). 에이수스는 연구개발 엔지니어 약 4,000명 가운데 2,200명을 페가트론에 나눠 주었고, 순자산은 1,400억 대만 달러에서 580억 대만 달러로 떨어졌다.
 
-[^52]: [自由财经:宏碁分家 20 年 小弟纬创出头天](https://ec.ltn.com.tw/article/breakingnews/4400116) — 记载2004年底分家时纬创市值不到一百五十亿(宏碁本体超过一千亿、明基八百四十四亿);施振荣2004年语'明碁是稳当的,宏碁也稳当了,纬创虽然比较辛苦,但至少初步已经很辛苦地转型过来'.
+[^52]: [自由財經：宏碁分家 20 年 小弟緯創出頭天](https://ec.ltn.com.tw/article/breakingnews/4400116) — 2004년 말 분가 당시 위스트론의 시가총액은 150억 대만 달러에 못 미쳤다고 기록했다(아세르 본체는 1,000억 대만 달러 이상, 벤큐는 844억 대만 달러). 스진융은 2004년에 “벤큐는 안정적이고 아세르도 안정되었으며, 위스트론은 비교적 힘들지만 적어도 초기에는 아주 힘들게 전환해 냈다”고 말했다.
 
-[^53]: [今周刊(转载谢金河):纬创纬颖市值破兆](https://www.businesstoday.com.tw/article/category/183008/post/202512200009/) — 记载截至2025年12月,纬创与纬颖市值合计约一兆两千五百四十三亿台币,纬颖单一公司已进全台市值前十一大.
+[^53]: [今周刊（轉載謝金河）：緯創緯穎市值破兆](https://www.businesstoday.com.tw/article/category/183008/post/202512200009/) — 2025년 12월 기준 위스트론과 위잉의 시가총액 합계가 약 1조 2,543억 대만 달러이며, 위잉 한 회사만으로 대만 시가총액 상위 11위에 들었다고 기록했다.
 
-[^54]: [今周刊(转载谢金河):纬创纬颖市值破兆](https://www.businesstoday.com.tw/article/category/183008/post/202512200009/) — 收录谢金河2025年12月具名贴文:宏碁前十一个月营收约两千四百七十一亿、佳世达约一千八百九十二亿,而纬创光十一月单月营收就达两千八百零六亿;并评论'这恐怕是施振荣当年没有想到的事'(此为谢金河评论,非施振荣自述).
+[^54]: [今周刊（轉載謝金河）：緯創緯穎市值破兆](https://www.businesstoday.com.tw/article/category/183008/post/202512200009/) — 셰진허가 2025년 12월 실명으로 올린 글을 수록했다. 아세르의 처음 11개월 매출은 약 2,471억 대만 달러, 자스다는 약 1,892억 대만 달러인 데 비해 위스트론은 11월 한 달 매출만 2,806억 대만 달러였다. 그리고 “이는 아마 스진융이 당시 생각하지 못한 일일 것”이라고 평했다(이는 셰진허의 논평이며 스진융 본인의 말이 아니다).
 
-[^55]: [自由财经:宏碁分家 20 年 小弟纬创出头天](https://ec.ltn.com.tw/article/breakingnews/4400116) — 据自由财经2023年8月报道转述,施振荣曾表示'宏碁的 DNA,在纬创是最深厚的'(无原始演讲逐字与确切场合,故加保留语).
+[^55]: [自由財經：宏碁分家 20 年 小弟緯創出頭天](https://ec.ltn.com.tw/article/breakingnews/4400116) — 자유재경의 2023년 8월 보도에 따르면, 스진융이 “아세르의 DNA는 위스트론에 가장 깊이 남아 있다”고 말한 적이 있다고 전했다(원래 연설의 원문과 정확한 장소가 없으므로 유보 표현을 덧붙임).
 
-[^56]: [数位时代:微笑曲线理论 26 年了,施振荣为何说改](https://www.bnext.com.tw/article/51988/acer-lora-super-taira) — 记载施振荣2017至2018年间提出'新微笑曲线',加入领域别等维度,承认1992年原版因简化而不足以探讨最新的产业附加价值结构.
+[^56]: [數位時代：微笑曲線理論 26 年了，施振榮為何說要改](https://www.bnext.com.tw/article/51988/acer-lora-super-taira) — 스진융이 2017~2018년 사이에 ‘새로운 미소 곡선’을 제시해 분야별 등의 차원을 더했다고 기록했다. 그는 1992년 원본이 단순화된 탓에 최신 산업의 부가가치 구조를 논하기에는 부족하다고 인정했다.

@@ -108,7 +108,7 @@ En 1973, la crise pétrorière éclata, frappant durement l'économie taïwanais
 
 Mais Chiang Ching-kuo prit une décision audacieuse : lancer les « Dix Grands Projets », utilisant la force du gouvernement pour investir dans les infrastructures, préparant les conditions pour la prochaine vague de croissance économique.
 
-![Portrait officiel de Chiang Ching-kuo, en costume, l'air solennel, photo standard收录ée dans la base de données des archives officielles](/article-images/economy/chiang-ching-kuo-portrait.webp)
+![Portrait officiel de Chiang Ching-kuo, en costume, l'air solennel, photo standard répertoriée dans la base de données des archives officielles](/article-images/economy/chiang-ching-kuo-portrait.webp)
 _Le président du Yuan exécutif, Chiang Ching-kuo, dirigea le pari audacieux des Dix Grands Projets lorsque la crise pétrorière de 1973 frappa l'économie taïwanaise. Photo : Archives précieuses du Yuan exécutif. [Source des archives](https://history.ey.gov.tw/en/Items/%E8%94%A3%E7%B6%93%E5%9C%8B/)._
 
 **Investissement total des Dix Grands Projets : environ 2 000 milliards de dollars taïwanais** (une échelle plusieurs fois supérieure aux réserves de change de l'époque)
@@ -177,7 +177,7 @@ Dans les années 1970, la zone de traitement à l'exportation de Kaohsiung fut q
 Mais ces ouvrières n'avaient pas le choix. Pour une fille de campagne, entrer dans la zone de traitement à l'exportation était la meilleure issue. Dans leur village, elles ne pouvaient que cultiver la terre ou faire du travail à domicile, avec des revenus encore plus faibles et un avenir plus sombre.
 
 > **💡 Le saviez-vous ?**
-> Dans les années 1970, une chanson populaire s'appelait _Le Pays natal au crépuscule_, les paroles disant « pour ceux qui vivent,过客 temporaires dans une terre étrangère », décrivant ces jeunes partant de leur village pour travailler en usine. Cette chanson connut un succès phénoménal car elle chantait la voix d'une génération entière de Taïwanais.
+> Dans les années 1970, une chanson populaire s'appelait _Le Pays natal au crépuscule_, les paroles disant « pour ceux qui vivent, passants temporaires dans une terre étrangère », décrivant ces jeunes partant de leur village pour travailler en usine. Cette chanson connut un succès phénoménal car elle chantait la voix d'une génération entière de Taïwanais.
 
 ### Sortir de l'usine : La transformation de l'éducation, de l'urbanisation et du statut des femmes
 
@@ -339,7 +339,7 @@ L'auteur de cette histoire reste chaque citoyen taïwanais.
 **Lectures complémentaires :**
 
 - [Dossier spécial sur les industries de Taïwan](/industry/) — Une analyse de la structure industrielle via les statistiques officielles : soixante ans d'exportations et de PIB, les parcs scientifiques, les usines par comté et ville, le top 10 des capitalisations boursières historiques, ainsi que les différents points de vue sur six débats publics.
-- [La facture : ce papier de 1951 qui a transformé chaque citoyen en inspecteur fiscal](/fr/economy/taiwan-uniform-invoice) — La facture unique (_统一发票_) a été une infrastructure fiscale clé durant la période du miracle économique ; lors de sa première année de mise en œuvre en 1951, elle a permis une augmentation fulgurante de 75 % des recettes de la taxe sur le chiffre d'affaires.
+- [La facture : ce papier de 1951 qui a transformé chaque citoyen en inspecteur fiscal](/fr/economy/taiwan-uniform-invoice) — La facture unique (_統一發票_) a été une infrastructure fiscale clé durant la période du miracle économique ; lors de sa première année de mise en œuvre en 1951, elle a permis une augmentation fulgurante de 75 % des recettes de la taxe sur le chiffre d'affaires.
 - [Les dix grands projets de construction : un pari à 200 milliards sur un milliard de dollars de réserves de change](/fr/history/ten-major-construction-projects) — Le contexte complet, les controverses et le récit politique de ce pari colossal des années 1970.
 - [Des politiques de bon sens par-delà les partis](/fr/history/bipartisan-good-policy) — L'idée largement répandue selon laquelle la réforme agraire aurait « propulsé le miracle économique taïwanais » ne résiste en réalité pas à l'analyse.
 

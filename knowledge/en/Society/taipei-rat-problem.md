@@ -51,7 +51,7 @@ When Japan took over Taiwan in 1895, Taiwan was viewed as a "land of miasma," wi
 
 Also in July 1896, Taiwan Governor-General's Office Health Advisor **Nobuomi Gotō** invited Scottish engineer **William K. Burton** to Taiwan to conduct an investigation, proposing the _Taipei Sanitary Works Plan_ that would influence future generations. Burton argued that Taipei must have independent water supply and sewerage systems, that illegal street houses must be demolished, and that alleyways must be widened—this plan directly gave rise to the subsequent Taipei Urban Plan[^9][^11]. After Gotō became Civil Affairs Commissioner in 1898, he officially promoted the _House Building Regulations_, mandatory cleaning, rat inspection and buying (citizens could exchange rats for money), and cremation of rat corpses under the name of "plague countermeasures," reducing Taiwan's death rate from approximately 4.0% in 1895 to 2.46% in 1912[^12][^13].
 
-In other words, **Taipei's sewerage, street blocks,骑楼 (covered walkways), and waste management systems were originally born to "deal with rats."** When 2026 Taipei residents saw a plump brown rat flash by on Yongkang Street, they were actually looking at a problem defined 130 years ago—the opponent had simply changed generations.
+In other words, **Taipei's sewerage, street blocks, covered walkways, and waste management systems were originally born to "deal with rats."** When 2026 Taipei residents saw a plump brown rat flash by on Yongkang Street, they were actually looking at a problem defined 130 years ago—the opponent had simply changed generations.
 
 ## 3. Who Lives on Taipei Streets? Three Types of Rats, Three Maps
 
@@ -97,13 +97,13 @@ On May 4, Environmental Protection Bureau Director Hsu Shih-shun was forced to c
 
 📝 **Curator's Note:** "Poisoning is visible; cleaning crevices is not"—this is the fundamental political economy of Taipei's rodent management. Under electoral pressure, being visible is more important than being effective.
 
-## 6. Invisible Infrastructure: Combined Sewers,骑楼, Night Markets
+## 6. Invisible Infrastructure: Combined Sewers, Covered Walkways, Night Markets
 
 Taipei's rat problem is essentially **an infrastructure rat problem**.
 
 - **Combined Sewers**: The old city districts of Taipei share culverts for rainwater and sewage, providing brown rats with perfect habitat corridors—water year-round, food, no natural predators.
-- **骑楼 (Covered Walkways) and Fire Alleys**: Kitchen waste bins behind merchant back doors, night market sewage ditches, and cardboard garbage piled in fire alleys constitute a stable food supply. Legislator Shen Po-yang pointed out three major loopholes—food sources, pipeline intrusion, and piled materials—all concentrated in this invisible back alley^[35]. EBC News directly filmed in February the fire alleys behind the "Restaurant Street" of citizens on Dunhua South Road in Dax'an District, where rats scurried day and night^[36].
-- **Old Apartments**: In old districts like Dax'an, Zhongzheng, and Wanhua,骑楼 flower beds, outward-extending illegal structures, and pipeline gaps are all paradises for roof rats.
+- **Covered Walkways and Fire Alleys**: Kitchen waste bins behind merchant back doors, night market sewage ditches, and cardboard garbage piled in fire alleys constitute a stable food supply. Legislator Shen Po-yang pointed out three major loopholes—food sources, pipeline intrusion, and piled materials—all concentrated in this invisible back alley^[35]. EBC News directly filmed in February the fire alleys behind the "Restaurant Street" of citizens on Dunhua South Road in Dax'an District, where rats scurried day and night^[36].
+- **Old Apartments**: In old districts like Dax'an, Zhongzheng, and Wanhua, covered-walkway flower beds, outward-extending illegal structures, and pipeline gaps are all paradises for roof rats.
 
 The Environmental Protection Bureau's own rodent control FAQ order is written very clearly: **"Do not let rats come → Do not let rats stay → Do not let rats eat"**—environmental cleanup and blocking pores come first, poisoning comes last^[26]. The same "Three No's" principle is also written into the Taipei Metro's control SOP^[8]. But under public panic, councilor inquiries, and media lenses, this order is often executed in reverse.
 
@@ -181,7 +181,7 @@ This is not a story of "rats are the bad guys," but a metabolic problem a city h
 
 [^22]: Wuo Wuo, "City Government Poisoning to Control Rats Controversial, Experts: Key is Waste Management and Blocking Intrusion", 2026. <https://wuo-wuo.com/report/instantnews/2410-taipei-rat-poison>
 
-[^23]: Taipei Environmental Protection Bureau, "Taipei Precision Poisoning Strengthens Rodent Control Effectiveness, Environmental Protection Bureau: Uses Centrally Approved Environmental Pesticides,兼顾s Pet Safety". <https://www.dep.gov.taipei/News_Content.aspx?n=CB6D5C560DE4D2DD&s=51815F685CCBF74F>
+[^23]: Taipei Environmental Protection Bureau, "Taipei Precision Poisoning Strengthens Rodent Control Effectiveness, Environmental Protection Bureau: Uses Centrally Approved Environmental Pesticides, While Keeping Pets Safe". <https://www.dep.gov.taipei/News_Content.aspx?n=CB6D5C560DE4D2DD&s=51815F685CCBF74F>
 
 [^24]: Taisounds, "Taipei Sprays Rat Poison on Streets, Environment Ministry Urges 'Three No's for Rodent Control': Should Be Environmental Cleanup as Primary", 2026-05-02. <https://www.taisounds.com/news/content/93/254655>
 
