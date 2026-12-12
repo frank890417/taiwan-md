@@ -20,44 +20,43 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/陳思宏.md'
-sourceCommitSha: 'eaf22e5cf8'
-sourceContentHash: 'sha256:614611394f0bdd05'
-sourceBodyHash: 'sha256:aa5e5b4b6a3ee873'
-translatedAt: '2026-11-25T03:54:18.020525+00:00'
+sourceCommitSha: '8bbc795791'
+sourceContentHash: 'sha256:2489cd86a39224ac'
+sourceBodyHash: 'sha256:d3988a6aba796c8a'
+translatedAt: '2026-12-12T16:13:03.285606+00:00'
 ---
 
-![Map showing the location of Yǒngjìng Township, Changhua County, Wikimedia Commons, author Essolo, CC BY-SA 3.0](https://upload.wikimedia.org/wikipedia/commons/d/d9/Tw_yj_map.png)
+![Map showing the location of Yǒngjīng Township, Changhua County, Wikimedia Commons, author Essolo, CC BY-SA 3.0](https://upload.wikimedia.org/wikipedia/commons/d/d9/Tw_yj_map.png)
 
-_Caption: Map showing the location of Yǒngjìng Township, Changhua County. The image is embedded via external link and not downloaded._ [^1]
+_Fig.: Map of Yǒngjīng Township, Changhua County. This article embeds via external link; image not downloaded._[^1]
 
 ![Chen Sī-hóng at the 2023 Texas Book Festival, photo by Dada1960, Wikimedia Commons, CC0](https://upload.wikimedia.org/wikipedia/commons/7/70/Kevin_Chen_11_Nov_23_Austin_TX.jpg)
 
-_Caption: Chen Sī-hóng discussing "Ghost Town" at the 2023 Texas Book Festival. Photo by Dada1960, Wikimedia Commons. The author released the image into the public domain under CC0. The image is embedded via external link and not downloaded._ [^14]
+_Fig.: Chen Sī-hóng at the 2023 Texas Book Festival discussing \_Ghost Town_. Photo by Dada1960, Wikimedia Commons. Author released image to CC0 public domain. This article embeds via external link; image not downloaded.\_[^14]
 
-# Chen Sī-hóng: The Writer Who Fled from Yǒngjìng to Berlin, Yet Is Always Caught Up by His Hometown
+# Chen Sī-hóng: From Yǒngjīng to Berlin, a Writer Forever Chased by His Hometown
 
-In 1976, Chen Sī-hóng was born in Bādé Xiàng (Virtue Lane), Yǒngjìng Township, Changhua County. He grew up in a farming family, the ninth child, with seven older sisters and one older brother. [^2]
+In 1976, Chen Sī-hóng was born in Bade Lane, Yǒngjīng Township, Changhua County. It was a farming family, and he was the ninth child, with seven older sisters and one older brother.[^2]
 
-For the first eighteen years of his life, he was cared for by his family. It was only after moving north to Taipei for university at eighteen that he first realized daily life required his own management. In 2004, he went to Berlin as a special correspondent for Macro TV, eventually making the city his second home. [^3]
+Before the age of eighteen, he was cared for by his family. Only after moving north to attend university at eighteen did he first discover that daily life also required handling things himself. In 2004, he went to Berlin as a special correspondent for Macroview Television, and later made that city his second home.[^3]
 
-Chen Sī-hóng graduated from the Department of English at Fu Jen Catholic University and the Institute of Drama at National Taiwan University. In addition to writing, he works as a translator, actor, and festival interpreter. These interdisciplinary experiences give his novels a precision akin to linguistic work, the rhythm of dramatic scenes, and a performer’s sensitivity to the body. [^15]
+Chen Sī-hóng graduated from the Department of English at Fu Jen Catholic University and the Graduate Institute of Drama and Theatre at National Taiwan University. Besides writing, he also works in translation, acting, and festival interpretation. These cross-disciplinary experiences give his novels the precision of language work, the rhythm of the theatrical stage, and a performer's sensitivity to the body.[^15]
 
-This life story might look like a successful escape: from the Changhua countryside to Taipei, and then from Taipei to Europe. But Chen Sī-hóng’s novels and essays constantly prove that leaving one’s hometown does not mean shedding it. While he wanted to flee, he simultaneously wrote Yǒngjìng into _Ghost Town_; while gaining distance in Berlin, he used that distance to resee his family, patriarchy, and his own body.
+This life trajectory looks like a successful escape: from the Changhua countryside to Taipei, then from Taipei to Europe. But Chen Sī-hóng's novels and essays constantly prove that leaving one's hometown does not mean shaking it off. On one hand he wants to flee; on the other he writes Yǒngjīng into _Ghost Town_; on one hand he gains distance in Berlin, on the other he uses that distance to newly see his family, patriarchy, and his own body.
 
-| Year | Event                            | Significance                                 |
-| :--- | :------------------------------- | :------------------------------------------- |
-| 1976 | Birth                            | Born in Bādé Xiàng, Yǒngjìng, Changhua       |
-| 9    | Birth Order                      | Seventh of eight sisters, one older brother  |
-| 2004 | Move to Berlin                   | Began as a special correspondent             |
-| 12   | _Ghost Town_ Copyright Languages | National Taiwan Literature Museum data, 2023 |
+```tw-stat
+1976 | Year of birth | Bade Lane, Yǒngjīng, Changhua
+9 | Birth order | Seven older sisters, one older brother
+2004 | Moved to Berlin | Began as special correspondent
+12 | _Ghost Town_ translation languages | NTLM 2023 data
+Sources: Readmoo, La Vie, National Taiwan Literature Museum
+```
 
-Source: Readmoo, La Vie, National Taiwan Literature Museum
+These four numbers compress his creative path into a readable line: birthplace provides the native soil, birth order provides family structure, Berlin provides distance, and translation rights send the local story to even more distant readers.[^2] [^3] [^4] [^10]
 
-These four numbers compress his creative path into a readable line: the birthplace provides the homeland, the birth order provides the family structure, Berlin provides the distance, and translation copyrights send local stories to readers further away. [^2] [^3] [^4] [^10]
+> "I've always wanted to escape Yǒngjīng, yet I keep writing Yǒngjīng."[^3]
 
-> "I have always wanted to flee from Yǒngjìng, yet I constantly write about Yǒngjìng." [^3]
-
-📝 Curator’s Note: Chen Sī-hóng’s contrast is not "country bumpkin becomes international writer," but rather that the further he goes, the more clearly Yǒngjìng follows behind him.
+📝 Curator's Note: The contrast in Chen Sī-hóng's case is not "country person becomes international writer," but rather that the farther he goes, the more clearly Yǒngjīng follows behind him.
 
 ## A Family: How It Became the Initial Motive for Writing
 
@@ -123,30 +122,29 @@ There is a contrast worth remembering here: Chen Sī-hóng’s novel writes abou
 
 This sentence points not only to writer income, but also to whether Taiwanese literature can be treated as a cultural asset worth translating, investing in, and managing long-term. Starting from the local does not mean being trapped in the local; but going global should not come at the cost of erasing the local.
 
-## When "Swim Trunks" Entered High School Textbooks
+## When "Swim Trunks" Enters High School Textbooks
 
-In August 2026, Chen Sī-hóng’s essay "Swim Trunks" sparked discussion after being selected for the翰林版 (Hánlín Edition) Grade 12 Chinese textbook. The first thing amplified online was the article’s description of mistakenly grabbing a lifeguard’s genitals while drowning; support and criticism quickly split into two sides. [^11]
+In August 2026, Chen Sī-hóng's essay "Swim Trunks" sparked discussion after being selected for the Hanlin edition 12th-grade Chinese textbook. The first thing amplified online was the passage describing accidentally grabbing a lifeguard's genitals while drowning; support and criticism quickly split into two camps.[^11]
 
-There is a basic fact in this event that cannot be omitted: this article is an old work, originally published in _Liberty Review_ early on, later included in the essay collection _The Ninth Body_. Chen Sī-hóng also stated that the work was authorized by himself. [^11] Therefore, the controversy is not just "why does the textbook contain a certain word," but also includes how the publisher selected the text, how reviewers read it, and whether an essay dealing with body anxiety can be fully discussed in the classroom.
+One basic fact cannot be omitted from this incident: this essay is an older work, originally published in the _Liberty Times Supplement_, later collected in the essay collection _The Ninth Body_, and Chen Sī-hóng also stated the work was authorized by him personally.[^11] Therefore, the controversy is not just "why does a certain word appear in the textbook," but also includes how the publisher selects texts, how reviewers read them, and whether an essay dealing with body anxiety can be fully discussed in the classroom.
 
-When responding to the outside world, Chen Sī-hóng asked readers to read the full text first. He said he hopes the next generation can have less anxiety about their own bodies and grow up happily. [^11] On the other hand, some reviewers examined the article’s grammar and textbook appropriateness sentence by sentence, questioning whether it was worth students imitating, and demanding that the text selection and review process be inspected. [^12]
+When responding to the public, Chen Sī-hóng asked readers to finish reading the full text first. He said he hopes the next generation can have less anxiety about their bodies and grow up happily.[^11] On the other hand, some commentators examined the essay's grammar and teaching material appropriateness sentence by sentence, questioning whether it is worth students emulating, and demanding the selection and review process be examined.[^12]
 
-This controversy is worth preserving, rather than being simplified into "conservative people don’t understand literature" or "textbooks shouldn’t contain vulgar words." Textbooks are a public choice. Once a work enters a textbook, it no longer belongs only to the author and original readers, but must face how teachers guide, how students understand, and how textbooks handle body, sex, shame, and humor.
+This controversy deserves to be preserved, rather than simplified into "conservative people don't understand literature" or "textbooks shouldn't contain vulgar language." Textbooks are a kind of public choice. Once a work enters a textbook, it no longer belongs only to the author and original readers, but must face how teachers guide, how students understand, and how teaching materials handle body, sex, shame, and humor.
 
-More importantly, "Swim Trunks" continues Chen Sī-hóng’s consistent writing direction: first putting the body in front of the reader, then asking why we only see that word, but cannot see what the character is afraid of. This does not mean everyone must like this article, nor does it mean textbook selection shouldn’t be criticized; it only reminds us that before criticizing a work, we should at least let the work’s complete context appear.
+More importantly, "Swim Trunks" continues Chen Sī-hóng's consistent writing direction: first put the body before the reader's eyes, then ask why we only see that word, but cannot see what the character is afraid of. This does not mean everyone must like this essay, nor does it mean textbook selection shouldn't be criticized; it only reminds us that before criticizing a work, at least let the work's complete context appear.
 
-| Year  | Event                                                            | Significance                                                                  |
-| :---- | :--------------------------------------------------------------- | :---------------------------------------------------------------------------- |
-| 1976  | Born in Yǒngjìng                                                 | Ninth child in a farming family; family becomes the initial source of stories |
-| ~1994 | Moved North for University                                       | From a cared-for son, began learning independent life                         |
-| 2004  | Moved to Berlin                                                  | Distance became a method to re-see Taiwan and oneself                         |
-| 2019  | _Ghost Town_ Published                                           | Yǒngjìng entered the core landscape of the long novel                         |
-| 2022  | English Translation Entered NYT Fall List                        | Local story crossed language boundaries                                       |
-| 2026  | "Swim Trunks" Entered High School Textbooks, Sparking Discussion | Literature moved from private reading to public classroom issue               |
+```tw-timeline
+1976 | Born in Yǒngjìng | Ninth child in a farming family, family becomes the initial source of stories
+1994 approx. | Went north for university | From a cared-for son, began learning independent life
+2004 | Moved to Berlin | Distance becomes a method to re-view Taiwan and oneself
+2019 | *Ghost Town* published | Yǒngjìng enters the core landscape of the novel
+2022 | English translation enters *New York Times* Fall Book List | Local story crosses language boundaries
+2026 | "Swim Trunks" enters high school teaching materials and sparks discussion | Literature transforms from private reading into public classroom issue
+Sources: Readmoo, Mirror Literature, CNA, National Taiwan Literature Museum, Yahoo News, ETtoday
+```
 
-Source: Readmoo, Mirror Literature, CNA, National Taiwan Literature Museum, Yahoo News, ETtoday
-
-This timeline does not reduce the writer to a resume. It shows how the same action repeats: leaving, gaining distance, looking back to write, and handing private experience over to public reading. [^2] [^3] [^5] [^6] [^11] [^12]
+This timeline does not reduce the writer to a résumé. It shows how the same action repeats: leaving, gaining distance, turning back to write, then handing private experience to public reading.[^2] [^3] [^5] [^6] [^11] [^12]
 
 ## What Does the Hometown Leave Behind?
 
