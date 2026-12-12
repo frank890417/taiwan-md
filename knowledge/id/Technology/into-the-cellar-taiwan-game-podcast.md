@@ -191,7 +191,7 @@ Metode berubah. Semangat "ada seseorang yang meletakkan jawaban di sini untuk An
 
 [^19]: [Digital Times: Lebih Tua dari Facebook! Bahamut Berusia 27 Tahun, Mengapa Pengguna Semakin Banyak?](https://www.bnext.com.tw/article/73765/gamer) — Anggota melampaui 6 juta pada Maret 2025
 
-[^20]: [Digital Times: CEO Bahamut Mulai dari Perang Lalu lintas Gamebase](https://game.udn.com/game/story/122089/7346564) — SimilarWeb peringkat kelima di Taiwan, 1,5 juta pengguna aktif harian, 25 juta浏览量 harian
+[^20]: [Digital Times: CEO Bahamut Mulai dari Perang Lalu lintas Gamebase](https://game.udn.com/game/story/122089/7346564) — SimilarWeb peringkat kelima di Taiwan, 1,5 juta pengguna aktif harian, 25 juta tayangan halaman harian
 
 [^21]: [Wikipedia: Bahamut Video Game Information Station](https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E5%93%88%E5%A7%86%E7%89%B9%E9%9B%BB%E7%8E%A9%E8%B3%87%E8%A8%8A%E7%AB%99) — GNN mencapai 300.000 artikel pada Februari 2026, 48.000 artikel kontribusi pemain
 
