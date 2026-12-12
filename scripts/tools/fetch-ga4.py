@@ -30,6 +30,7 @@ fetch-ga4.py — 抓 Google Analytics 4 (taiwan.md) 的關鍵指標
 """
 import json
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -118,6 +119,37 @@ def collect_report_rows(run_page, max_rows=0, page_size=GA4_PAGE_SIZE):
             return rows, headers, True
 
 
+# GA 收到的標題可能帶查詢後綴：靠查詢參數換內容的殼頁（Layout.astro 的
+# gaTitleQueryKeys）把「 · key=value」接在品牌後綴前，例如
+# 「嵌入中心：把台灣放進你的網站 · p=people/草東沒有派對 | Taiwan.md」。
+# 排行要的是那一頁自己的標題，所以比對前把後綴拿掉。
+_TITLE_QUERY_SUFFIX = re.compile(r" · [A-Za-z_]+=.*?(?=(?: \| Taiwan\.md)?$)")
+
+
+def page_own_title(title):
+    """Drop the ' · key=value' part Layout.astro adds for query-driven pages."""
+    return _TITLE_QUERY_SUFFIX.sub("", title or "", count=1)
+
+
+def pick_page_titles(title_rows):
+    """{path: title} from (path, title, views) rows, one title per path.
+
+    Titles are first reduced to the page's own title (page_own_title), views
+    summed per reduced title, and the title with the most views wins. Without
+    the reduction a query-driven page (/embed/) has thousands of one-view
+    titles and whichever one GA lists first would be shown.
+    """
+    sums = {}
+    for path, title, views in title_rows:
+        own = page_own_title(title)
+        per_path = sums.setdefault(path, {})
+        per_path[own] = per_path.get(own, 0) + views
+    return {
+        path: max(per_title.items(), key=lambda kv: (kv[1], kv[0]))[0]
+        for path, per_title in sums.items()
+    }
+
+
 def main():
     import argparse
 
@@ -196,10 +228,15 @@ def main():
     )
 
     # Report 2: Top pages (include pagePath so dashboard rows can be clickable)
+    # Ranked by pagePath alone; titles come from a second lookup (page_titles_for).
+    # 2026-12-13: pages that serve many contents under one path now send one GA
+    # title per target (/embed/?p=… → "… · p=people/… | Taiwan.md"). Ranking on
+    # pagePath+pageTitle would split /embed/ into thousands of one-view rows that
+    # all fall out of the top 50, and the dashboard would silently lose it.
     pages_req = RunReportRequest(
         property=f"properties/{property_id}",
         date_ranges=[date_range],
-        dimensions=[Dimension(name="pagePath"), Dimension(name="pageTitle")],
+        dimensions=[Dimension(name="pagePath")],
         metrics=[
             Metric(name="screenPageViews"),
             Metric(name="activeUsers"),
@@ -371,6 +408,53 @@ def main():
             for row in report.rows
         ]
 
+    def page_titles_for(paths):
+        """{path: the page's own title} for these paths, from one paged report."""
+        if not paths:
+            return {}
+        titles_req = RunReportRequest(
+            property=f"properties/{property_id}",
+            date_ranges=[date_range],
+            dimensions=[Dimension(name="pagePath"), Dimension(name="pageTitle")],
+            metrics=[Metric(name="screenPageViews")],
+            dimension_filter=FilterExpression(
+                filter=Filter(
+                    field_name="pagePath",
+                    in_list_filter=Filter.InListFilter(values=sorted(paths)),
+                )
+            ),
+        )
+
+        def run_titles_page(offset, limit):
+            titles_req.offset = offset
+            titles_req.limit = limit
+            resp = client.run_report(titles_req)
+            return resp.rows, resp.row_count, resp.metric_headers
+
+        rows, _, _ = collect_report_rows(run_titles_page)
+        return pick_page_titles(
+            (
+                r.dimension_values[0].value,
+                r.dimension_values[1].value,
+                int(float(r.metric_values[0].value or 0)),
+            )
+            for r in rows
+        )
+
+    def with_titles(path_rows, titles):
+        """Path-ranked rows (dim_0 = path) → same shape as before, plus dim_1 = title."""
+        return [
+            {"dim_0": r["dim_0"], "dim_1": titles.get(r["dim_0"], ""), "metrics": r["metrics"]}
+            for r in path_rows
+        ]
+
+    top_page_rows = parse_rows(pages, 1)
+    try:
+        page_titles = page_titles_for({r["dim_0"] for r in top_page_rows})
+    except Exception as e:  # noqa: BLE001 — titles are cosmetic; the generator falls back to the path
+        print(f"⚠️  page title lookup failed: {type(e).__name__}: {e}", file=sys.stderr)
+        page_titles = {}
+
     output = {
         "fetched_at": datetime.now(timezone.utc).isoformat(),
         "property_id": property_id,
@@ -379,7 +463,7 @@ def main():
             m.name: float(overall.rows[0].metric_values[i].value) if overall.rows else 0
             for i, m in enumerate(overall.metric_headers)
         } if overall.rows else {},
-        "top_pages": parse_rows(pages, 2),
+        "top_pages": with_titles(top_page_rows, page_titles),
         "top_articles_7d": parse_rows(articles_7d, 2) if articles_7d_ok else [],
         "by_lang_pages": parse_rows(by_lang, 1) if by_lang_ok else [],
         "by_lang_pages_truncated": by_lang_truncated,
