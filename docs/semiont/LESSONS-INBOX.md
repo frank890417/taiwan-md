@@ -332,6 +332,42 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-13 twmd-weekly-report-sun — exit-code-two-means-it-shouted-not-that-it-broke：儀器的離開碼承載「它叫了」與「它壞了」兩種相反的意思
+
+- **pattern**: `status-value-carries-two-opposite-causes`（REFLEXES #38 混維度，本例長在看守甦醒儀器的那支儀器上；兼 #85 不知道需要自己的符號）
+- **原則**：`wake-context.py` 的 `main()` 三個 return 點全是 `return 2 if warns_of(checks) else 0`，也就是它只回 0（全綠）或 2（自檢有項目亮 ⚠️、儀器正常運作並照實叫了）；真的壞掉才是其他碼（Python traceback = 1）。`weekly-checkup.sh` h 節把所有非 0 走同一個 `else`，於是儀器每一次正確地叫，報告都同時印出 ⚠️ 明細與「wake-context 工具失敗——甦醒取數裸奔中，第一優先修」。
+- **觸發**：本班開工時工作樹落後 origin/main 一個 commit，selftest 照設計回 2。報告一邊指著落後、一邊叫下一班去修沒壞的那支儀器——兩個指示指向不同的修復對象，而後者排在「第一優先」。
+- **跟既有教訓的關係**：跟 `empty-intake-cannot-distinguish-quiet-from-broken`（#38 零維度變體）同形，差別在那次是「0」這個值雙義，這次是離開碼雙義，而且它長在 fail-loud 鏈的最後一環——儀器誠實地叫了，讀它的那一層把叫聲翻譯成「叫的人自己有病」。
+- **已落地**：`00f3a62386` 照離開碼分流（0 靜默／2 印一行說明要修的是明細指的東西／其他才是工具本身失敗），兩種狀態各實測一次。
+- **verification_count**: 1（structural）
+- **distill_ready**: false（單一 instance，等同族第二次）
+
+---
+
+### 2026-12-13 twmd-weekly-report-sun — expiry-guard-cites-the-first-number-it-finds：到期守衛抓的是條目散文裡第一個編號，不是它自己的追蹤號
+
+- **pattern**: `real-atom-in-the-wrong-slot`（REFLEXES #98；守衛本意防 #82 proxy signal，實作本身成了新的替身）
+- **原則**：週體檢 e1 對佇列到期項印「執行前跑 `gh issue view N --json state` 確認未 closed」，而那個 N 是從條目散文裡抓的第一個 `#NNNN`。長條目裡第一個編號通常是引用，不是這條佇列自己的追蹤號。
+- **觸發**：本班照守衛查 `#119` → issue 1949 **CLOSED**、`#128` → issue 1831 **CLOSED**。逐條讀過佇列條目後，兩件其實都還真的開著：1949 是一個用語條目（#119 講的是讀者回報 injection 偵測器與 74 筆積壓），1831 只是 #128 那 233 篇 subcategory 裡 Politics 一張表。照守衛的字面走，會把兩條還開著的條目移進 §已決。
+- **跟既有教訓的關係**：守衛確實救了本班一次，救法是叫我去看，不是叫我相信它給的號碼——這正是「提醒是給知道的人看的，閘門是給忘記的人設的」的反面案例：這道提醒對知道要去讀全文的人有效，對照字面執行的班有害。
+- **可能修法（未落地，進 roadmap P1-9）**：守衛改抓條目自己的追蹤欄位；抓不到時印「本條無追蹤 issue」而不是給一個引用號。
+- **verification_count**: 1（structural）
+- **distill_ready**: false
+
+---
+
+### 2026-12-13 twmd-weekly-report-sun — my-own-unreviewed-drafts-come-back-as-sources：未審初稿以「出處」的身分回流，而所有閘門都朝外
+
+- **pattern**: `peer-is-a-lead-not-a-source`（REFLEXES #16，首次從內側被踩）
+- **原則**：免疫系統的設計假設是一道朝外的牆：投稿進來、檢查、放行或退回。`review_coverage` 16.8 一直被讀成待辦（不確定的東西留在站上，等某一班回去讀）。本週它變成迴路：站上 84% 未經人工審閱的文章成為外部引用的來源池，引用讓它看起來被驗證過，然後它以投稿的身分回到收件櫃，而沒有一道閘門在問「進來的東西是從哪裡學的」。
+- **觸發**：12-12 `pr-chief` 審 33 個 PR 時發現投稿者拿站上未審文章當出處，舊錯隨新文回流（同日 LESSONS 已記 `投稿者拿站上沒審過的文章當出處`）。本週同時量到：全庫人工審閱率 15.9%、`review_coverage` 16.8、`external_rulers` 8.9，後兩格合計佔免疫權重 0.35，量的是同一個洞。
+- **跟既有教訓的關係**：09-20 那條「巴別塔會把三月未審初稿裡的幻覺放大到十二語」講的是同一批庫存往外放大；這條講的是它繞一圈回來，而回來那一趟比放大那一趟更難擋——放大有十四道譯文閘門看著，回流只有「這篇投稿格式對不對」。
+- **可能修法（未落地，進 roadmap P0-3）**：量「本週有幾件投稿的出處指向 `lastHumanReview: false` 的站內文章」。本班只有一個個案，沒有數字。
+- **verification_count**: 1（structural，但與 09-20 同族可視為第二次）
+- **distill_ready**: false（等數字）
+
+---
+
 ### 2026-12-10 twmd-spore-harvest-am — browser-login-dropped-two-runs-in-a-row：收割班兩次都拿不到登入的瀏覽器，動態頁兩班沒掃
 
 - **pattern**: `chrome-mcp-unattended-login-expiry`（同族，08-06 已升 REFLEXES #70 Tier 2）
