@@ -24,10 +24,10 @@ imageCredit: '台灣人工智慧學校官方'
 imageLicense: 'Fair use editorial commentary on AIA founder portrait'
 imageSource: 'https://aiacademy.tw/swc/'
 translatedFrom: 'Technology/台灣人工智慧學校.md'
-sourceCommitSha: 'e291b98c6'
-sourceContentHash: 'sha256:f80d5de0dc1467d4'
-sourceBodyHash: 'sha256:5ac3c1dc79dee79a'
-translatedAt: '2026-10-03T21:03:38.213210+00:00'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:1921113ac2ad17ec'
+sourceBodyHash: 'sha256:bdeff04caa42531e'
+translatedAt: '2026-12-12T14:16:39.976671+00:00'
 ---
 
 # Taiwan Artificial Intelligence School: Der Anruf, der nie beendet wurde, und zehntausend KI-Ingenieure
@@ -277,28 +277,28 @@ Tsai Ming-chun wurde im Jahr 2025 in der 18. Ausgabe des „100 MVP Manager“-P
 
 Von 2018 bis 2026 war AIA acht Jahre aktiv. Chen Sheng-wei war nur in den ersten drei Jahren dabei.
 
-## Der Kurs, der nie stattfand
+## Die Lektion, die nicht vollendet wurde
 
-Der Anruf vom 27. März 2020 wurde von niemandem vollständig gehört.
+Bei dem Telefonat am 27. März 2020 hörte niemand das gesamte Konzept zu Ende.
 
-Zwei Tage später stürzte Chen Sheng-wei; dreizehn Tage später starb er. Der kostenlose Programmierkurs für alle, den er plante, wurde nicht realisiert.
+Zwei Tage später stürzte Chen Sheng-wei. 13 Tage später verstarb er. Der kostenlose Programmierkurs für die breite Bevölkerung, den er ins Leben rufen wollte, wurde nie realisiert.
 
-Doch im Mai 2024 überschritt die AIA die Marke von zehntausenden Alumni. Bei der Pressekonferenz mit Cai Ming-shun musste Chen Sheng-weis Satz „Wir müssen KI denken, um Taiwan der Welt zu zeigen“ nicht mehr wiederholt werden. In den letzten sechs Jahren hatte dieser Satz durch Zehntausende von Ingenieuren in Lebensläufen der taiwanesischen Technologiebranche verankert worden.
+Doch im Mai 2024 überschritt die Zahl der AIA-Alumni die Zehntausendmarke. Bei der Pressekonferenz von Cai Ming-shun musste der Satz „Wenn man die Welt dazu bringen will, Taiwan zu sehen, muss man an KI denken“ – ein Ausspruch, den Chen Sheng-wei ständig pflegte – nicht mehr erwähnt werden. In den vergangenen sechs Jahren wurde dieser Satz durch zehntausende Ingenieure in die Lebensläufe der taiwanischen Technologiebranche eingeschrieben.
 
-Die AIA entwickelte sich von einem Vollzeit-Intensivcamp über 12 Wochen für NT$48.000 zu einem LLM-Kurzseminar von 3 Tagen und 21 Stunden für NT$17.000. Von einer technologischen Führungspersönlichkeit zur industriellen Verbreitung. Von einer Schule zu einer Talentpipeline.
+Die AIA entwickelte sich von einem 12-wöchigen Intensivcamp für NT$48.000 zu einem dreitägigen, 21-stündigen LLM-Kurzseminar für NT$17.000. Von der Ausbildung technologischer Führungskräfte hin zur Verbreitung in der gesamten Industrie. Von einer einzelnen Schule hin zu einer Talent-Produktionslinie.
 
-Der „kostenlose Programmierkurs für alle“, den Chen Sheng-wei wollte, wurde nicht realisiert. Aber das andere, was er wollte – „dass niemand mehr zurückbleibt, weil ihm KI-Talente fehlen“ – wurde teilweise erreicht.
+Der „kostenlose Programmierkurs für die breite Bevölkerung“, den Chen Sheng-wei wollte, wurde nicht umgesetzt. Doch ein anderes Ziel, das er verfolgte – „dass niemand mehr aufgrund des Mangels an KI-Talenten den Anschluss verliert“ –, ist zur Hälfte erreicht.
 
-Dieser unvollendete Anruf hinterließ einen unerfüllten Wunsch bei zehntausenden Menschen, die einst in den AIA-Klassenzimmern gesessen hatten.
+Dieses unvollendete Telefonat hinterließ eine unerfüllte Vision und zehntausend Menschen, die einst in den Klassenzimmern der AIA saßen.
 
 ---
 
-**Weiterführende Lektüre**:
+**Weiterführende Literatur**:
 
-- [Der Aufstieg der KI-Nation: Taiwans Entwicklungsstrategie und Zukunftsperspektiven](/de/technology/ai-development-in-taiwan) — Eine Gesamtbeschreibung der taiwanesischen KI-Politik, der industriellen Anordnung, der fünf strategischen Bereiche und der internationalen Zusammenarbeit
-- [Alltag der KI in Taiwan](/de/technology/taiwan-ai-in-daily-life) — Praktische Anwendung von KI in alltäglichen Szenarien wie Convenience Stores, Krankenhäusern, landwirtschaftlichen Betrieben und Klassenzimmern in Taiwan
-- [Die Halbleiterindustrie](/de/technology/taiwan-semiconductor-industry) — Wie die von AIA in acht Jahren ausgebildeten KI-Ingenieure in das bestehende ICT-Ökosystem der halbleiterführenden Nation zurückkehren können
-- [Warum Taiwan seine eigenen Wissensdatenbanken braucht](/de/about/why-taiwan-needs-its-own-knowledge-base) — Der Schulleiter Cai Ming-shun sagte, dass der Anteil lokaler Daten im weltweiten Netz unter 0,1% liegt; dieser Artikel quantifiziert diese Lücke und diskutiert, wer die Version schreiben sollte
+- [Der Aufstieg der KI-Insel: Der politische Rahmen für Künstliche Intelligenz in Taiwan](/de/technology/ai-development-in-taiwan) — Eine umfassende Darstellung des taiwanischen KI-Politikrahmens, der industriellen Aufstellung, der fünf strategischen Bereiche und der internationalen Zusammenarbeit
+- [KI im Alltag in Taiwan](/de/technology/taiwan-ai-in-daily-life) — Die praktische Anwendung von KI in alltäglichen Szenarien wie Convenience Stores, Krankenhäusern, auf Feldern und in Klassenzimmern in Taiwan
+- [Halbleiterindustrie](/de/technology/taiwan-semiconductor-industry) — Wie die in acht Jahren von der AIA ausgebildeten KI-Ingenieure an die bestehende ICT-Ökosystemkette des Halbleiter-Powerhouses anknüpfen
+- [Warum Taiwan seine eigene Wissensdatenbank braucht](/de/about/why-taiwan-needs-its-own-knowledge-base) — Der akademische Leiter Cai Ming-shun sagt, dass der Anteil lokaler taiwanischer Daten in der Online-Welt weniger als 0,1 % beträgt; dieser Artikel quantifiziert diese Lücke und erörtert, wer die Versionen dokumentieren sollte
 
 ## Bildquellen
 
