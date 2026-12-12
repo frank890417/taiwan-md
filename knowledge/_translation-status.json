@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T18:11:17+08:00",
-    "zhCommitHead": "ae900166d1",
+    "lastUpdated": "2026-12-12T18:18:04+08:00",
+    "zhCommitHead": "68780a9b69",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1241,
-        "fresh": 1204,
+        "fresh": 1205,
         "stale": 17,
         "metadata_stale": 10,
-        "missing": 10,
+        "missing": 9,
         "orphan": 0
       },
       "pt": {
@@ -196109,8 +196109,8 @@
           "sourceContentHash": "sha256:dc6bef962b3dac53",
           "sourceBodyHash": "sha256:ed6112ff6a2b175a",
           "translatedAt": "2026-12-12T05:00:47+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "68780a9b",
+          "translationLastModified": "2026-12-12T18:11:17+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 24822,
@@ -207028,8 +207028,8 @@
           "sourceContentHash": "sha256:80177ec82367dde2",
           "sourceBodyHash": "sha256:5ec63f852a1b4a68",
           "translatedAt": "2026-12-12T05:00:47+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "68780a9b",
+          "translationLastModified": "2026-12-12T18:11:17+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 26982,
@@ -212374,7 +212374,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Geography/wuri.md",
+          "translatedFrom": "Geography/烏日.md",
+          "sourceCommitSha": "f2c6202f1b",
+          "sourceContentHash": "sha256:67c8ac0f62b697cc",
+          "sourceBodyHash": "sha256:f6a636888c132b54",
+          "translatedAt": "2026-12-12T05:00:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 23496,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -220545,8 +220558,8 @@
           "sourceContentHash": "sha256:4103a5fdb694421e",
           "sourceBodyHash": "sha256:e3941d6c33822e36",
           "translatedAt": "2026-12-12T08:23:43.017444+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "68780a9b",
+          "translationLastModified": "2026-12-12T18:11:17+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 26433,
@@ -221151,8 +221164,8 @@
           "sourceContentHash": "sha256:ed8e5ace7765ceb9",
           "sourceBodyHash": "sha256:7d5d2a0a77f4bae8",
           "translatedAt": "2026-12-12T05:00:47+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "68780a9b",
+          "translationLastModified": "2026-12-12T18:11:17+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 27552,
