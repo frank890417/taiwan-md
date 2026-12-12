@@ -61,6 +61,7 @@ OPERATOR_IDENTITIES = tuple(
     ).split(",") if s.strip()
 )
 
+TRANSLATED_FROM_RE = re.compile(r"^translatedFrom:\s*['\"]?(.+?)['\"]?\s*$", re.M)
 TRANSLATED_AT_RE = re.compile(r"^translatedAt:\s*['\"]?([^'\"\n]+?)['\"]?\s*$", re.M)
 PROPOSAL_COLUMNS = ("recorded_at", "lang", "path", "zh_path", "zh_sha", "author", "reason")
 
@@ -145,42 +146,98 @@ class OpenPRIndex:
     """開著的 PR 碰到哪些檔。`gh` 失敗 → available=False、空索引、一行警告，不丟例外。"""
 
     def __init__(self, repo_slug: str = REPO_SLUG, log: Optional[Callable[[str], None]] = None,
-                 runner: Optional[Callable[[], str]] = None):
+                 runner: Optional[Callable[[], str]] = None,
+                 source_resolver: Optional[Callable[[dict, str], Optional[str]]] = None):
         self.repo_slug = repo_slug
         self.log = log or (lambda s: None)
         self._runner = runner
+        self._resolve_source = source_resolver or self._default_source_resolver
         self.files: dict[str, list[int]] = {}
+        # (lang, zh 母稿) → PR 號。缺頁用 slug 比對會漏掉「投稿者取了不同 slug」那一型
+        # （12-09 vi〈黃喉貂〉：機器版與投稿者版檔名不同，git 沒衝突，合併後同一篇兩個網址），
+        # 所以另外用譯文自己的 translatedFrom 對回母稿（2026-12-13 self-evolve）。
+        self.sources: dict[tuple, list[int]] = {}
         self.available: Optional[bool] = None
         self.loaded_at: Optional[float] = None
 
     def _default_runner(self) -> str:
         r = subprocess.run(
             ["gh", "pr", "list", "--repo", self.repo_slug, "--state", "open",
-             "--json", "number,files", "--limit", "200"],
+             "--json", "number,files,headRefOid,headRepository,headRepositoryOwner", "--limit", "200"],
             capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=GH_TIMEOUT_S,
         )
         if r.returncode != 0:
             raise RuntimeError((r.stderr or r.stdout).strip()[-300:] or f"exit={r.returncode}")
         return r.stdout
 
+    @staticmethod
+    def _default_source_resolver(pr: dict, path: str) -> Optional[str]:
+        """譯文路徑 → zh 母稿。順序：本機同路徑的 translatedFrom → `_slug-map.json` 反查 →
+        PR head 的檔頭（gh api，一檔一次）。都拿不到回 None，該檔只靠路徑與 slug 比對。"""
+        parts = path.split("/")
+        if len(parts) != 4 or not path.endswith(".md"):
+            return None
+        local = REPO / path
+        if local.is_file():
+            m = TRANSLATED_FROM_RE.search(local.read_text(encoding="utf-8", errors="replace")[:4000])
+            if m:
+                return m.group(1).strip()
+        try:
+            smap = json.loads((REPO / "knowledge" / "_slug-map.json").read_text(encoding="utf-8"))
+            cat, slug = parts[2], parts[3][:-3]
+            for zh, sl in smap.items():
+                if sl == slug and zh.split("/")[0] == cat:
+                    return zh
+        except (OSError, ValueError):
+            pass
+        owner = (pr.get("headRepositoryOwner") or {}).get("login")
+        name = (pr.get("headRepository") or {}).get("name")
+        sha = pr.get("headRefOid")
+        if not (owner and name and sha):
+            return None
+        try:
+            r = subprocess.run(["gh", "api", f"repos/{owner}/{name}/contents/{path}?ref={sha}", "-q", ".content"],
+                               capture_output=True, text=True, timeout=GH_TIMEOUT_S)
+            if r.returncode != 0:
+                return None
+            import base64
+            m = TRANSLATED_FROM_RE.search(base64.b64decode(r.stdout).decode("utf-8", "replace")[:4000])
+            return m.group(1).strip() if m else None
+        except Exception:  # noqa: BLE001 — 反查失敗只是少一層比對，不能弄垮產線
+            return None
+
     def load(self, force: bool = False) -> "OpenPRIndex":
         if self.loaded_at is not None and not force:
             if (time.time() - self.loaded_at) / 60 < OPEN_PR_REFRESH_MIN:
                 return self
         files: dict[str, list[int]] = {}
+        sources: dict[tuple, list[int]] = {}
+        unresolved = 0
         try:
             raw = (self._runner or self._default_runner)()
             for pr in json.loads(raw or "[]"):
                 num = int(pr.get("number", 0))
                 for f in pr.get("files", []) or []:
                     p = f.get("path") if isinstance(f, dict) else f
-                    if p:
-                        files.setdefault(p, []).append(num)
+                    if not p:
+                        continue
+                    files.setdefault(p, []).append(num)
+                    parts = p.split("/")
+                    if len(parts) == 4 and parts[0] == "knowledge" and re.fullmatch(r"[a-z]{2}", parts[1]):
+                        zh = self._resolve_source(pr, p)
+                        if zh:
+                            sources.setdefault((parts[1], zh), []).append(num)
+                        else:
+                            unresolved += 1
             self.files = files
+            self.sources = sources
             self.available = True
-            self.log(f"  open-PR 過濾：{len(files)} 個檔被 {len({n for v in files.values() for n in v})} 個開著的 PR 碰到（OBSERVER-QUEUE #67）")
+            tail = f"；{unresolved} 個譯文檔反推不到母稿，只靠路徑比對" if unresolved else ""
+            self.log(f"  open-PR 過濾：{len(files)} 個檔被 {len({n for v in files.values() for n in v})} 個開著的 PR 碰到，"
+                     f"其中 {len(sources)} 組語言×母稿可用來源比對（OBSERVER-QUEUE #67）{tail}")
         except Exception as e:  # noqa: BLE001 — gh 不在／沒登入／逾時都不能弄垮產線
             self.files = {}
+            self.sources = {}
             self.available = False
             self.log(f"  ⚠️ open-PR 過濾關閉：gh pr list 失敗（{str(e)[:200]}）— 本 run 看不見投稿 PR，照常翻譯")
         self.loaded_at = time.time()
@@ -188,6 +245,10 @@ class OpenPRIndex:
 
     def prs_touching(self, rel_path: str) -> list[int]:
         return self.files.get(rel_path, [])
+
+    def prs_touching_source(self, lang: str, zh_path: str) -> list[int]:
+        """開著的 PR 裡，有沒有一份這個語言、translatedFrom 指向這篇母稿的譯文（不管它取什麼檔名）。"""
+        return sorted(set(self.sources.get((lang, zh_path), [])))
 
     def prs_touching_slug(self, lang: str, slug: str) -> list[int]:
         """缺頁（missing）還沒有目標路徑，用 knowledge/<lang>/*/<slug>.md 比對。"""
@@ -230,6 +291,8 @@ class ContributorGuard:
         nums = self.open_prs.prs_touching(trans_rel) if trans_rel else []
         if not nums and slug:
             nums = self.open_prs.prs_touching_slug(lang, slug)
+        if not nums:
+            nums = self.open_prs.prs_touching_source(lang, zh_path)
         if nums:
             d = Decision(False, "open-pr", "PR #" + ", #".join(str(n) for n in sorted(set(nums))))
             self._log_skip(lang, zh_path, d)

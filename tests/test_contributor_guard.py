@@ -199,3 +199,30 @@ def test_build_worklist_drops_guarded_targets(repo):
     assert ar == ["People/X.md"]                 # X：機器翻的 stale 照排；Y 缺頁被開著的 PR 擋
     # 沒 guard 時行為不變（舊路徑）
     assert bd.build_worklist(status_data, "de", "all", "forward") == ["People/Y.md", "People/X.md"]
+
+
+# ───────────────── 來源比對（2026-12-13 self-evolve）─────────────────
+
+def test_missing_page_with_different_slug_is_caught_by_source(repo):
+    """12-09 vi〈黃喉貂〉那型：投稿者 PR 的譯文檔名跟產線算出來的 slug 不同，
+    路徑與 slug 比對都漏掉；用譯文的 translatedFrom 對回母稿才擋得住。"""
+    import json as _json
+    prs = [{"number": 2201, "files": [{"path": "knowledge/vi/Nature/yellow-throated-marten.md"}]}]
+    idx = cg.OpenPRIndex(runner=lambda: _json.dumps(prs),
+                         source_resolver=lambda pr, p: "Nature/黃喉貂.md" if "marten" in p else None)
+    g = cg.ContributorGuard(repo=repo, open_prs=idx, enabled=True,
+                            proposals_tsv=repo / "reports" / "babel" / "human-translation-stale.tsv")
+    d = g.check("vi", "Nature/黃喉貂.md", "missing", None, slug="huang-hou-diao")
+    assert not d.ok and d.reason == "open-pr" and "2201" in d.detail
+    # 別的語言、別篇母稿不受影響
+    assert g.check("ja", "Nature/黃喉貂.md", "missing", None, slug="huang-hou-diao").ok
+    assert g.check("vi", "Nature/台灣黑熊.md", "missing", None, slug="formosan-black-bear").ok
+
+
+def test_unresolvable_source_falls_back_to_path_matching_only(repo):
+    import json as _json
+    prs = [{"number": 7, "files": [{"path": "knowledge/vi/Nature/x.md"}]}]
+    msgs = []
+    idx = cg.OpenPRIndex(log=msgs.append, runner=lambda: _json.dumps(prs), source_resolver=lambda pr, p: None)
+    idx.load()
+    assert idx.sources == {} and any("反推不到母稿" in m for m in msgs)

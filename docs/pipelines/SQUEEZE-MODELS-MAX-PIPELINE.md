@@ -1143,6 +1143,10 @@ patch）共用同一個判斷：
    被 `gh pr list --state open` 任何一個開著的 PR 碰到，就跳過、log 一行。每個 run 打一次 gh
    快取（長 run 過 `BABEL_OPEN_PR_REFRESH_MIN` 分鐘再打）；gh 不在或失敗只留警告、過濾關掉，
    產線照跑。擋的是 #1697／#1775／#1776 那型：投稿者 PR 開著，babel 同篇翻完推上 main。
+   **第三種比對：母稿**（2026-12-13 self-evolve）。路徑與 slug 都對不上時，再用 PR 裡那份譯文
+   的 `translatedFrom` 對回 zh 母稿（本機同路徑 → `_slug-map.json` 反查 → PR head 檔頭，
+   gh api 一檔一次）。擋的是投稿者取了不同 slug 那型：12-09 vi〈黃喉貂〉機器版與投稿者版
+   檔名不同，git 沒衝突，合併後同一篇兩個網址。反推不到母稿的檔在 log 那行另計數。
 2. **人翻的譯文不直接覆蓋**：既有譯文判 stale 時，查它現在的 `translatedAt` 是哪個 commit
    寫進去的（`git log -1 -S<translatedAt> -- <file>`，一檔一次、快取）。作者不是機器
    （bot 身份、`🧬 [semiont] babel`／`🧬 [routine]` 標題、或操作者推的 🧬 簽名才算機器；
