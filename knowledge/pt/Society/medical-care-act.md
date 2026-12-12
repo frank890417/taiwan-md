@@ -43,10 +43,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/醫療法.md'
-sourceCommitSha: 'f968b88fb5'
-sourceContentHash: 'sha256:65167019e1cc608b'
-sourceBodyHash: 'sha256:3559546ba11e55b0'
-translatedAt: '2026-12-04T18:22:59.073402+00:00'
+sourceCommitSha: '4d313dbbaa'
+sourceContentHash: 'sha256:1baad3152ab15d23'
+sourceBodyHash: 'sha256:a23b59edb8a28a66'
+translatedAt: '2026-12-12T12:55:54.056907+00:00'
 ---
 
 > **Resumo em 30 segundos**: A Lei Médica não regula o médico individualmente (isso é responsabilidade da Lei dos Médicos de 1943), nem os pagamentos do seguro de saúde (que pertencem à Lei do Seguro de Saúde de 1994); ela regula como as instituições — **hospitais, clínicas e pessoas jurídicas médicas** — existem, anunciam publicidade e resolvem disputas. Publicada em 1986 com 91 artigos, a lei passou por uma grande reforma em 2004 para 123 artigos, introduzindo o sistema de "pessoas jurídicas médicas"; em 2017, o Artigo 82 foi alterado para transformar a responsabilidade criminal médica em um "critério duplo"; e em maio de 2026, a proporção enfermeiro-paciente foi incluída na lei. No entanto, ao longo de quarenta anos, a realidade enfrentada pelo objetivo declarado no Artigo 1º de "promover o desenvolvimento saudável da indústria médica" é: 83% dos hospitais e 74% dos leitos pertencem ao setor privado, a taxa de saída de médicos de emergência é duas a três vezes maior que a dos EUA, e os enfermeiros estão pedindo demissão em massa; o Legislativo só incluiu a proporção enfermeiro-paciente na lei quando o sistema estava à beira do colapso.
@@ -332,17 +332,17 @@ Em 2019, a influenciadora Li Ke Tai Tai publicou no YouTube um vídeo de "unboxi
 
 No entanto, os recursos de fiscalização nunca conseguem acompanhar o volume de infrações. Em uma reportagem especial sobre a distribuição de profissionais médicos, _The Reporter_ apontou que cerca de 300 novas clínicas particulares surgiram em todo Taiwan nos últimos três anos[^58], indicando que a velocidade de expansão do mercado de estética médica supera em muito a capacidade de fiscalização. Plataformas digitais como Instagram, Threads, Douyin e Xiaohongshu fazem com que cada novo meio gere variantes publicitárias inéditas. O Ministério da Saúde e Bem-Estar atualizou diversas vezes as regulamentações sobre "fornecimento de informações médicas via internet" em 2017 e 2021, mas nesta corrida entre a lei e o mercado, a legislação está sempre tentando alcançar o ritmo das mudanças.
 
-## A dualidade da saúde nas áreas remotas: cada médico atende 508 pessoas vs. 10.000 pessoas
+## A dualidade médica nas áreas remotas: um médico para cada 508 pessoas vs. 10.000 pessoas
 
-O Artigo 1º, item 2 da Lei Médica estabelece a "distribuição razoável de recursos médicos". A situação real da distribuição é apresentada por um conjunto de números:
+O Artigo 1º da Lei Médica estabelece como objetivo legislativo a "distribuição razoável dos recursos médicos". A situação real dessa distribuição pode ser apresentada por meio de um conjunto de números:
 
-A média nacional é de 508 pessoas atendidas por cada médico. No entanto, em certas vilas e cidades remotas (como Fuxing em Changhua, Jinsha e Jinning em Kinmen), cada médico atende mais de 10.000 pessoas[^59]. A diferença é de **cerca de 20 vezes**.
+A média nacional é de 508 pessoas atendidas por médico. No entanto, em certas vilas e cidades de áreas remotas (como Fuxing em Changhua, Jinsha e Jinning em Kinmen), cada médico atende mais de 10.000 pessoas[^59]. A disparidade é de **cerca de 20 vezes**.
 
-Números ainda mais extremos: as vilas de Shitan em Miaoli, Dapu em Chiayi e Wuqiu em Kinmen — estas três localidades **não possuem nenhum médico** residente[^59]. Além disso, outras 9 vilas contam com apenas um médico.
+Números ainda mais extremos: as vilas de Shitan em Miaoli, Dapu em Chiayi e Wuqiu em Kinmen — esses três municípios **não possuem nenhum médico** residente[^59]. Além disso, outras 9 vilas contam com apenas um médico.
 
-Como compensar a carência médica nas áreas remotas? O Ministério da Saúde e Bem-Estar promove o "Projeto de Melhoria da Eficácia dos Pagamentos Médicos em Áreas Montanhosas e Ilhas Remotas" (IDS): cuidados médicos itinerantes, consultas em pontos fixos, consultas especializadas, o modelo de aeronaves estacionadas em ilhas remotas e o centro de auditoria de transferência aérea. Somado a isso, há o programa de médicos financiados pelo governo — entre 2016 e 2025, um total de 1.250 médicos financiados pelo Estado serão recrutados; até 2022, 758 já haviam sido recrutados[^59].
+Como compensar a carência médica nessas áreas? O Ministério da Saúde e Bem-Estar promove o "Plano de Melhoria dos Benefícios de Atendimento Médico em Áreas Montanhosas e Ilhas Remotas" (IDS): cuidados médicos itinerantes, clínicas em pontos fixos, consultas especializadas, o modelo de aeronaves estacionadas em ilhas remotas e um centro de auditoria para transferência aérea. Somado a isso, há o Programa de Médicos Financiados pelo Estado — que recrutou um total de 1.250 médicos entre 2016 e 2025, tendo recrutado 758 até 2022[^59].
 
-Contudo, a parte que não consegue ser suprida reflete-se na taxa de mortalidade infantil. Uma investigação da _The Reporter_ em 2018 descobriu que Taitung, Pingtung e o sul de Hualien são as três principais zonas de alta mortalidade infantil em Taiwan[^60], mostrando que a insuficiência de recursos médicos impacta diretamente a população mais vulnerável.
+Contudo, as lacunas não preenchidas refletem-se na taxa de mortalidade infantil. Uma investigação da _The Reporter_ em 2018 descobriu que Taitung, Pingtung e o sul de Hualien são as três principais áreas de alta mortalidade infantil em Taiwan[^60], evidenciando que a insuficiência de recursos médicos impacta diretamente a população mais vulnerável.
 
 ## Uma tensão não resolvida após quarenta anos
 

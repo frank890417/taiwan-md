@@ -1,16 +1,16 @@
 ---
-title: 'Laboratório de IA de Taiwan (Taiwan AI Labs)'
-description: "Instituição de pesquisa em IA sem fins lucrativos fundada por Ethan Tu, o 'pai do PTT', em março de 2017. Modelos de código aberto: TAIDE (modelo de linguagem grande em chinês tradicional), TAME, FedGPT, com mais de 60 bilhões de tokens de corpus em chinês tradicional. Foco em saúde inteligente e prevenção de guerra cognitiva. Aplicativo de distância social COVID (Bluetooth descentralizado)."
+title: 'Taiwan AI Labs (Laboratório de IA de Taiwan)'
+description: 'Instituição de pesquisa de IA sem fins lucrativos fundada em março de 2017 por Tu Yi-chin, o "pai do PTT". Em parceria estratégica com a Yating Smart, desenvolveu o modelo de linguagem de nível empresarial FedGPT, treinado com mais de 60 bilhões de tokens de dados em chinês tradicional. Foca em medicina inteligente e defesa contra guerra cognitiva. Desenvolveu o aplicativo de distanciamento social para COVID (Bluetooth descentralizado).'
 date: 2026-03-19
-category: 'pt'
+category: 'Technology'
 tags:
   [
-    'IA',
-    'Saúde Inteligente',
-    'Ethan Tu',
+    'Inteligência Artificial',
+    'Medicina Inteligente',
+    'Tu Yi-chin',
     'Inovação Tecnológica',
-    'Prevenção de Guerra de Informação',
-    'TAIDE',
+    'Defesa contra Guerra de Informação',
+    'FedGPT',
     'PTT',
   ]
 subcategory: '人工智慧'
@@ -20,15 +20,15 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/台灣人工智慧實驗室.md'
-sourceCommitSha: 'c8e5ac9ea'
-sourceContentHash: 'sha256:905a736099878754'
-sourceBodyHash: 'sha256:f134440a7453a1a5'
-translatedAt: '2026-07-18T18:57:48+08:00'
+sourceCommitSha: 'e3d1865a43'
+sourceContentHash: 'sha256:040f2785a0ba186c'
+sourceBodyHash: 'sha256:e277ffd533540e06'
+translatedAt: '2026-12-12T12:15:00.038106+00:00'
 ---
 
-# Laboratório de IA de Taiwan (Taiwan AI Labs)
+# Taiwan AI Labs
 
-> **Resumo em 30 segundos:** O Laboratório de IA de Taiwan foi fundado por Ethan Tu, o "pai do PTT", em março de 2017, sendo a primeira instituição de pesquisa em IA sem fins lucrativos da Ásia. [^1] Perfil de Ethan Tu: em 1995, no segundo ano da faculdade, criou o PTT em seu dormitório usando um computador 486; em 2006, ingressou na Microsoft; em 2012, entrou no departamento de IA da Microsoft (a descrição exata do cargo na região da Ásia-Pacífico apresenta divergências, ver P0⚠️). [^2] Modelos de linguagem de código aberto: **TAIDE** (modelo de linguagem grande em chinês tradicional), **TAME**, e o **FedGPT** de nível federado, com um corpus de mais de 60 bilhões de tokens em chinês tradicional. [^3] Áreas centrais: saúde inteligente, prevenção de guerra cognitiva, aplicativo de distância social COVID (Bluetooth descentralizado). [^4]
+> **Resumo de 30 segundos:** O Taiwan AI Labs foi fundado em março de 2017 por Ethan Tu, o "pai do PTT", sendo a primeira instituição de pesquisa de IA com orientação não lucrativa na Ásia. [^1] Histórico de Ethan Tu: criou o PTT em seu dormitório universitário usando um computador 486 durante o segundo ano da faculdade em 1995; ingressou na Microsoft em 2006 e, em 2012, passou a integrar o departamento de inteligência artificial da Microsoft (ver descrição do cargo para a região Ásia-Pacífico em P0⚠️). [^2] Modelos de linguagem: desenvolveu o **FedGPT** de nível empresarial em parceria estratégica com a Yating Intelligence, treinado com um corpus de mais de 60 bilhões de tokens em chinês tradicional. [^3] Áreas principais: saúde inteligente, defesa contra guerra cognitiva e o aplicativo de distanciamento social para COVID-19 (via Bluetooth descentralizado). [^4]
 
 ---
 
@@ -60,11 +60,9 @@ O Taiwan é considerado uma das regiões mais afetadas por ataques de desinforma
 
 ---
 
-## Modelos de linguagem de código aberto: TAIDE, TAME, FedGPT
+## Modelo de linguagem em chinês tradicional: FedGPT
 
-O Taiwan AI Labs lançou três modelos relacionados ao chinês tradicional de código aberto [^3]: **TAIDE** (Trustworthy AI Dialogue Engine) é um modelo de linguagem grande em chinês tradicional, com mais de 60 bilhões de tokens de corpus em chinês tradicional treinados; **TAME** é outro modelo de código aberto, cujos usos detalhados podem ser vistos na documentação oficial; **FedGPT** é um modelo de linguagem de nível de aprendizado federado, enfatizando a arquitetura de privacidade de dados. As três modelos respondem conjuntamente à questão estrutural de que o corpus em chinês tradicional representa uma proporção extremamente baixa nos dados de treinamento de IA global, dificultando a evitação da premissa de visão de chinês simplificado.
-
----
+O Taiwan AI Labs e o seu parceiro estratégico, a Yating Smart Development, colaboram no modelo de linguagem empresarial **FedGPT**. O site oficial afirma que ele foi treinado com tecnologia LLM desenvolvida em Taiwan e um corpus de mais de 60 mil milhões de tokens em chinês tradicional; as suas respostas baseiam-se no conhecimento interno da organização e utilizam aprendizagem federada (_federated learning_) para garantir que segredos comerciais e a privacidade dos clientes permaneçam dentro da instituição. [^3] Ethan Tu também apresentou internacionalmente, na primeira AI Expo for National Competitiveness nos Estados Unidos, os modelos de linguagem de código aberto desenvolvidos em Taiwan, o TAIDE e o TAME, sendo o TAIDE um projeto do National Science and Technology Council (veja 「[TAIDE](/technology/TAIDE)」). Estes modelos respondem conjuntamente ao dilema estrutural de que o corpus de chinês tradicional representa uma percentagem extremamente baixa nos dados de treino globais de IA, tornando difícil evitar os preconceitos estruturais impostos pelas perspectivas do chinês simplificado.
 
 ## Prática de prevenção de pandemias COVID-19
 
@@ -86,16 +84,16 @@ Durante a pandemia a partir de 2020, o Taiwan AI Labs colaborou com o governo pa
 
 ## Referências
 
-[^1]: [Taiwan AI Labs: Sobre nós](https://ailabs.tw/zh/關於我們/) — Confirma a fundação por Ethan Tu em março de 2017 e a posição de primeira instituição de pesquisa em IA sem fins lucrativos da Ásia.
-
-[^2]: [Wikipedia: Ethan Tu](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirma que em 1995, no segundo ano da faculdade, criou o PTT em seu dormitório usando um computador 486; ingressou na Microsoft em 2006; entrou no departamento de IA da Microsoft em 2012 (a descrição exata do cargo "diretor de pesquisa da região Ásia-Pacífico" apresenta divergências P0⚠️).
-
-[^3]: [Verse: Entrevista com Ethan Tu (TAIDE/TAME/FedGPT)](https://www.verse.com.tw/article/my-way-ethan-tu) — Confirma os nomes dos modelos de código aberto TAIDE/TAME/FedGPT; o corpus do TAIDE tem mais de 60 bilhões de tokens em chinês tradicional.
-
-[^4]: [Ministério da Saúde e Bem-Estar, CDC: Descrição do Aplicativo de Distância Social de Taiwan](https://www.cdc.gov.tw/) — Confirma que o aplicativo de distância social COVID utiliza tecnologia Bluetooth descentralizada e não coleta localização GPS.
-
-[^5]: [BNext: Ethan Tu retorna ao Taiwan para fundar o Laboratório de IA](https://www.bnext.com.tw/article/44267/founder-of-ptt-ethan-tu-back-to-taiwan-to-establish-an-ai-lab) — Reportagem sobre o contexto e motivação de Ethan Tu retornar ao Taiwan para fundar o Taiwan AI Labs.
-
 ---
 
-_Este artigo foi escrito pelo contribuidor da comunidade @idlccp02, atualizado em 2026-05-07 para incluir os resultados da verificação de fatos P0 (TAIDE/TAME/FedGPT/60 bilhões de tokens; hedge sobre o cargo de Ethan Tu na Microsoft)._
+_Este artigo foi escrito pelo colaborador da comunidade @idlccp02 e atualizado em 07/05/2026 com os resultados da verificação de fatos P0 (ajuste do cargo de Du Yi-chin na Microsoft)._
+
+[^1]: [Taiwan AI Labs: Sobre nós](https://ailabs.tw/zh/關於我們/) — Confirma o posicionamento como a primeira instituição de pesquisa de IA sem fins lucrativos da Ásia, fundada em março de 2017 por Du Yi-chin.
+
+[^2]: [Wikipedia: Du Yi-chin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirma que ele fundou o PTT no dormitório da universidade em 1995 usando um computador 486; ingressou na Microsoft em 2006; e entrou no departamento de inteligência artificial da Microsoft em 2012 (há uma divergência na descrição exata do cargo de "Diretor de Pesquisa da Ásia-Pacífico" no P0⚠️).
+
+[^3]: [Taiwan AI Labs: Sobre nós](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — O registro de marcos no site oficial descreve o FedGPT, treinado com mais de 60 bilhões de tokens de corpus em chinês tradicional e desenvolvido pelo parceiro estratégico Yating Intelligence, bem como a apresentação de Du Yi-chin na AI Expo nos EUA sobre os modelos de linguagem de código aberto desenvolvidos em Taiwan, TAIDE e TAME.
+
+[^4]: [CDC do Ministério da Saúde e Bem-Estar: Explicação sobre o App de Distanciamento Social de Taiwan](https://www.cdc.gov.tw/) — Confirma que o aplicativo de distanciamento social para COVID-19 utiliza tecnologia Bluetooth descentralizada e não coleta localização por GPS.
+
+[^5]: [BNext: Du Yi-chin retorna a Taiwan para fundar o AI Lab](https://www.bnext.com.tw/article/44267/founder-of-ptt-ethan-tu-back-to-taiwan-to-establish-an-ai-lab) — Reportagem sobre o contexto e as motivações de Du Yi-chin ao retornar a Taiwan para fundar o Taiwan AI Labs.
