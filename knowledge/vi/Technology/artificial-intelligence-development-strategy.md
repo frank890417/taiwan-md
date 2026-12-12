@@ -1,15 +1,15 @@
 ---
-title: 'Phát triển trí tuệ nhân tạo của Đài Loan và chiến lược tương lai: Tấm vé phần cứng đã lấy, trận chiến kế tiếp sẽ ở đâu'
-description: 'Tháng 10 năm 2024, Giải Nobel Vật lý tuần tự được trao cho Hopfield và Hinton, ngày hôm sau Giải Nobel Hóa học được trao cho ba nhà khoa học AlphaFold. Tháng 5 năm 2024, Jensen Huang tại chợ đêm Ninh Hạ Đài Bắc ăn sò nướng với Morris Chang. Đài Loan sản xuất 90% máy chủ AI toàn cầu và 72% wafer tiên tiến, nhưng vắng mặt trong câu trả lời cho bài toán mạng nơ-ron 42 năm và gấp đôi 50 năm. Từ Đài Loan AI Labs của Chu Dịch Cận (PTT) đến mô hình ngôn ngữ lớn TAIDE do Viện Khoa học Quốc gia ủy thác, liệu một hòn đảo chỉ làm nhà máy gia công có đủ không?'
+title: 'Sự phát triển và chiến lược tương lai của trí tuệ nhân tạo Đài Loan: Đã nắm giữ tấm vé phần cứng, trận chiến tiếp theo nằm ở đâu?'
+description: 'Ngày 8 tháng 10 năm 2024, giải Nobel Vật lý được trao cho Hopfield và Hinton, ngay sau đó là giải Hóa học dành cho ba thành viên của AlphaFold. Vào ngày 29 tháng 5 cùng năm, Jensen Huang đã cùng Morris Chang ăn hàu chiên tại chợ đêm Ninh Hạ ở Đài Bắc. Đài Loan sản xuất 90% máy chủ AI và 72% tấm wafer tiên tiến trên toàn cầu, nhưng lại vắng bóng trong việc giải quyết các bài toán về mạng thần kinh suốt 42 năm qua và vấn đề gấp khúc protein suốt 50 năm qua. Từ Taiwan AI Labs của người sáng lập PTT Du Dịch Cẩn (Du Yi-chin) đến mô hình LLM tiếng Trung phồn thể TAIDE do Ủy ban Khoa học và Công nghệ Quốc gia đặt cược, liệu hòn đảo này chỉ làm nhà máy gia công thôi có đủ không?'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'trí tuệ nhân tạo',
+    'Trí tuệ nhân tạo',
     'AI',
-    'bán dẫn',
-    'chính sách công nghệ',
-    'chuyển đổi số hóa',
+    'Bán dẫn',
+    'Chính sách công nghệ',
+    'Chuyển đổi số',
     'Giải Nobel',
     'AlphaFold',
   ]
@@ -25,289 +25,291 @@ imageCredit: 'BQUB25-UPoch (own work, AlphaFold + PyMOL)'
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Estructura_tridimensional_de_la_prote%C3%AFna_CBLN1_per_AlphaFold_amb_codificaci%C3%B3_rainbow.png'
 translatedFrom: 'Technology/台灣人工智慧發展與未來策略.md'
-sourceCommitSha: 'b70d6d8c4'
-sourceContentHash: 'sha256:36a555145d356c00'
-sourceBodyHash: 'sha256:9929570d1f524d80'
-translatedAt: '2026-10-03T22:29:04.256677+00:00'
+sourceCommitSha: 'b22767fc05'
+sourceContentHash: 'sha256:712349c439e19c5e'
+sourceBodyHash: 'sha256:c9bd2279625f6cd9'
+translatedAt: '2026-12-12T11:17:12.769140+00:00'
 ---
 
-# Phát triển trí tuệ nhân tạo của Đài Loan và chiến lược tương lai: Tấm vé phần cứng đã lấy, trận chiến kế tiếp sẽ ở đâu
+# Phát triển Trí tuệ nhân tạo Đài Loan và chiến lược tương lai: Đã nắm trong tay tấm vé phần cứng, trận chiến tiếp theo nằm ở đâu?
 
-> **Toàn cảnh 30 giây:** Ngày 8 tháng 10 năm 2024, Giải Nobel Vật lý được trao cho nhà vật lý viết ra Hopfield Network và nhà khoa học nhận thức viết ra backpropagation[^1]. Ngày 9 tháng 10, Giải Nobel Hóa học được trao cho ba nhà nghiên cứu sử dụng AI để giải quyết bài toán gấp protein đã kéo dài năm mươi năm[^2]. Cùng năm đó, ngày 29 tháng 5, Giám đốc điều hành NVIDIA Hoàng Nhân Huân xuất hiện tại chợ đêm Ninh Hạ ở Đài Bắc ăn sò nướng với Morris Chang, Lâm Bá Lý, Thái Lực Hành. TSMC nắm 72% doanh thu thị trường gia công wafer toàn cầu, Foxconn, Quanta, Wistron hợp lực sản xuất chín mươi phần trăm máy chủ AI toàn cầu. Nhưng trong buổi lễ khoa học kéo dài hai ngày này - buổi lễ công khai lịch sử mạng nơ-ron bốn mươi hai năm - không có bất kỳ tên nào đến từ Đài Loan. Từ Đài Loan AI Labs được thành lập bởi Chu Dịch Cận, tác giả PTT, đến mô hình ngôn ngữ lớn TAIDE về tiếng Trung phức tạp mà chính phủ ủy thác, một cuộc đặt cược từ "sản xuất AI" sang "trở thành AI" đang diễn ra.
-
----
-
-## 42 năm khẳng định: Hai giải Nobel năm 2024 liên tiếp trao
-
-Sáng ngày 8 tháng 10 năm 2024, tại Stockholm. Viện Hàn lâm Khoa học Hoàng gia Thụy Điển đã công bố trao Giải Nobel Vật lý cho hai nhà khoa học AI: Giáo sư danh dự John J. Hopfield (91 tuổi) của Đại học Princeton, và Geoffrey Hinton (76 tuổi), người vừa rời Google cách đây năm tháng[^N1]. Với số tiền thưởng 11 triệu Krona Thụy Điển, cả hai được chia đều[^N1].
-
-Ủy ban xét duyệt lý giải rằng: "Vì những khám phá và phát minh nền tảng thúc đẩy học máy bằng mạng nơ-ron nhân tạo" (for foundational discoveries and inventions that enable machine learning with artificial neural networks)[^N1]. Đây là lần đầu tiên trong lịch sử Giải Nobel Vật lý trực tiếp trao giải cho lĩnh vực mạng thần kinh.
-
-Ngày hôm sau, ngày 9 tháng 10, là Giải Hóa học. Ba người đoạt giải: David Baker từ Đại học Washington, cùng với hai thành viên của DeepMind là Demis Hassabis và John Jumper. Ông Baker nhận một nửa số tiền thưởng, còn Hassabis và Jumper chia sẻ phần còn lại[^N2]. Lý do trao giải được chia làm hai phần: phần đầu dành cho ông Baker về "thiết kế protein bằng máy tính", và phần sau dành cho Hassabis và Jumper về "dự đoán cấu trúc protein".
-
-Hai ngày, hai giải Nobel, đều liên quan đến AI. Điều này chưa từng có tiền lệ trong lịch sử Giải Nobel.
-
-Hãy đối chiếu dòng thời gian: Khi Hopfield công bố bài báo mang tên _Neural networks and physical systems with emergent collective computational abilities_ trên Tạp chí Khoa học Quốc gia Hoa Kỳ (PNAS) vào năm 1982, ông vừa chuyển từ vật lý trạng thái rắn sang khoa học thần kinh[^N3]. Từ năm 1982 đến 2024 là trọn vẹn 42 năm. Bài báo năm 1986 của Hinton và Rumelhart về thuật toán lan truyền ngược (backpropagation)[^N4], từ khi công bố đến khi được trao giải cũng mất 38 năm. Còn AlphaFold, chỉ mất 6 năm để từ lần ra mắt đầu tiên tại CASP13 vào năm 2018 cho đến khi nhận Nobel vào năm 2024.
-
-Rốt cuộc, những người đoạt giải trong hai ngày này không phải là ChatGPT, mà là những bài báo khó hiểu cách đây ba bốn mươi năm. Sự chênh lệch thời gian giữa nghiên cứu cơ bản và ứng dụng công nghiệp vẫn luôn tồn tại như vậy.
-
-![Ảnh chân dung chính thức của Geoffrey E. Hinton tại tuần lễ Nobel ở Stockholm vào ngày 8 tháng 12 năm 2024, mặc vest tối màu, tóc bạc, nhìn thẳng vào máy ảnh với vẻ mặt điềm tĩnh](/article-images/technology/hinton-nobel-2024.webp)
-_Geoffrey Hinton, người đoạt Giải Nobel Vật lý năm 2024, tại tuần lễ Nobel ở Stockholm. Ảnh: Arthur Petron, 2024-12-08. [CC BY-SA 4.0 via Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Geoffrey%5FE.%5FHinton,%5F2024%5FNobel%5FPrize%5FLaureate%5Fin%5FPhysics%5F(3x4%5Fcropped).jpg>)._
-
-## Bữa ăn triệu đô tại chợ đêm Ninh Hạ
-
-Tối ngày 29 tháng 5 năm 2024, trước sự kiện Computex, tại chợ đêm Ninh Hạ Đài Bắc xuất hiện một nhóm thực khách khác thường. Giám đốc điều hành NVIDIA Hoàng Nhân Huân đã đưa người sáng lập TSMC Morris Chang, Chủ tịch Quanta Lâm Bá Lý, CEO MediaTek Thái Lực Hành, xếp hàng trước quầy để ăn sò nướng[^3]. Những người bộ hành nhận ra Hoàng Nhân Huân, ngay lập tức bị vây quanh bởi fan hâm mộ và phóng viên, cảnh tượng cạnh tranh với việc đuổi sao.
-
-Giá trị thị trường của bữa ăn này cộng lại hơn hàng ngàn tỷ đô la Mỹ. Nhưng câu chuyện thực sự không nằm ở bàn ăn, mà nằm ở phía sau bàn ăn trên chuỗi cung ứng: những người này đại diện cho những công ty hỗ trợ nền tảng vật lý của toàn bộ tính toán AI toàn cầu. Hoàng Nhân Huân công khai nói trong chuyến thăm Đài Loan đó: "Đài Loan là một trong những quốc gia quan trọng nhất trên thế giới."[^4] Đây không phải lời nói sáo rỗng. Không có Đài Loan, nền tảng phần cứng của cuộc cách mạng AI không tồn tại.
-
-Hoàng Nhân Huân sinh năm 1963 tại Đài Bắc, trải qua thời thơ ấu ở Đài Nam, chín tuổi di cư sang Mỹ[^5]. Năm 1993, công ty NVIDIA do ông đồng sáng lập hiện là từ đồng nghĩa của chip AI. Mỗi chiếc GPU tiên tiến được thiết kế bởi NVIDIA, từ A100, H100 được sử dụng để huấn luyện ChatGPT, cho tới series Blackwell mới nhất, đều được giao cho TSMC sản xuất[^6].
-
-Bốn tháng sau tại Stockholm công bố danh sách người đoạt Giải Nobel, không có bất kỳ tên nào trong nhóm này. Sự khác biệt này không phải là trùng hợp, mà là một sự thật có cấu trúc.
+> **Tóm tắt trong 30 giây:** Ngày 8 tháng 10 năm 2024, giải Nobel Vật lý đã được trao cho nhà vật lý học người viết nên mạng Hopfield (Hopfield Network) và nhà khoa học nhận thức người viết nên thuật toán lan truyền ngược (backpropagation)[^N1]. Ngay ngày hôm sau, 9 tháng 10, giải Nobel Hóa học đã được trao cho ba nhà nghiên cứu đã sử dụng AI để giải quyết bài toán gấp cuộn protein vốn là thách thức suốt 50 năm qua[^N2]. Vào ngày 29 tháng 5 cùng năm, CEO NVIDIA Jensen Huang đã xuất hiện tại chợ đêm Ninh Hạ ở Đài Bắc để cùng ăn hàu chiên (oyster omelet) với Morris Chang (Trương Trung Mưu), Andrew Lo (Lâm Bách Lý) và Tsai Li-hsing (Thái Lực Hành). TSMC hiện chiếm lĩnh 72% doanh thu thị trường đúc chip toàn cầu, trong khi Foxconn, Quanta và Wistron cùng nhau sản xuất tới 90% máy chủ AI trên thế giới. Tuy nhiên, trong chuỗi nghi thức khoa học kéo dài hai ngày liên tiếp nhằm khẳng định tính chính danh cho lịch sử 42 năm của mạng thần kinh này, không có một cái tên nào đến từ Đài Loan. Từ Taiwan AI Labs do người sáng lập PTT Du Yì-jǐn (Đỗ Dịch Cẩn) thành lập, cho đến mô hình ngôn ngữ lớn tiếng Trung phồn thể TAIDE mà chính phủ đang đặt cược, một cuộc đánh cược nhằm chuyển mình từ "chế tạo AI" sang "trở thành AI" đang diễn ra.
 
 ---
 
-## Phần cứng: Một hòn đảo hỗ trợ toàn bộ cuộc cách mạng AI
+## Sự công nhận sau 42 năm: Hai giải Nobel liên tiếp trong hai ngày của năm 2024
 
-Vị trí của Đài Loan trong chuỗi cung ứng phần cứng AI, sử dụng từ "then chốt" để mô tả thậm chí còn quá nhẹ nhàng.
+Sáng ngày 8 tháng 10 năm 2024, tại Stockholm. Viện Hàn lâm Khoa học Hoàng gia Thụy Điển đã công bố giải Nobel Vật lý năm nay thuộc về hai nhà khoa học AI: Giáo sư danh dự John J. Hopfield (91 tuổi) từ Đại học Princeton, và Geoffrey Hinton (76 tuổi), người vừa rời Google cách đây năm tháng. Giải thưởng trị giá 11 triệu Krona Thụy Điển được chia đều cho hai ông[^N1].
 
-Ở khía cạnh sản xuất chip, năm 2025 TSMC nắm 72% thị phần doanh thu thị trường gia công wafer toàn cầu[^7]. Trong quy trình tiên tiến dưới 7 nanomet, thị phần của TSMC vượt quá chín mươi phần trăm. Thị phần GPU AI của NVIDIA là khoảng 86%, và hầu hết các GPU này được gia công bởi TSMC[^8]. Phần lớn sức mạnh tính toán được sử dụng để huấn luyện và chạy các mô hình AI trên thế giới được sinh ra trong phòng sạch của Đài Loan.
+Lý do được Ủy ban xét duyệt đưa ra là "vì những khám phá và phát minh nền tảng giúp cho việc học máy với các mạng thần kinh nhân tạo có thể thực hiện được" (for foundational discoveries and inventions that enable machine learning with artificial neural networks) [^N1]. Đây là lần đầu tiên trong lịch sử giải Nobel Vật lý, giải thưởng được trao trực tiếp cho lĩnh vực mạng thần kinh.
 
-Sau khi chip được tạo ra, chúng phải được lắp ráp thành máy chủ để vào trung tâm dữ liệu. Khía cạnh này cũng được Đài Loan dẫn đầu. Ba nhà sản xuất ODM lớn Foxconn, Quanta, Wistron hợp lực sản xuất khoảng chín mươi phần trăm máy chủ AI toàn cầu[^9]. Năm 2025, doanh thu hàng năm của ba công ty này mỗi công ty vượt qua một nghìn tỷ đô la Đài Loan (khoảng 32 tỷ đô la Mỹ), trong đó doanh thu máy chủ AI lần đầu tiên vượt quá sản phẩm điện tử tiêu dùng trong quý thứ hai[^10].
+Ngày hôm sau, 9 tháng 10, đến giải Nobel Hóa học. Ba người đoạt giải gồm: David Baker từ Đại học Washington, cùng với hai thành viên của DeepMind là Demis Hassabis và John Jumper. Baker nhận một nửa số tiền thưởng, trong khi Hassabis và Jumper chia nhau nửa còn lại[^N2]. Lý do trao giải được chia làm hai phần: phần đầu dành cho Baker vì "thiết kế protein bằng tính toán", phần sau dành cho Hassabis và Jumper vì "dự đoán cấu trúc protein".
 
-Hiệu suất của chip AI không chỉ phụ thuộc vào thu gọn quy trình, mà còn phụ thuộc vào công nghệ đóng gói. Công nghệ đóng gói tiên tiến CoWoS (Chip on Wafer on Substrate) của TSMC là chìa khóa để GPU cấp cao của NVIDIA đạt được mục tiêu hiệu suất. Năm 2026, yêu cầu từ chính NVIDIA đối với wafer CoWoS dự kiến sẽ đạt 595.000 cái, chiếm 60% tổng nhu cầu toàn cầu[^11].
+Trong hai ngày, hai giải Nobel, tất cả đều liên quan đến AI. Điều này chưa từng có tiền lệ trong lịch sử giải thưởng Nobel.
 
-Foxconn còn hợp tác với NVIDIA và chính phủ Đài Loan để xây dựng một siêu máy tính nhà máy AI cấp 100 megawatt (MW) ở Cao Hùng, sử dụng kiến trúc NVIDIA Blackwell mới nhất[^12]. Đài Loan đang nâng cấp từ "nơi sản xuất chip AI" lên "nơi chạy AI".
+Hãy đối chiếu dòng thời gian: Khi Hopfield công bố bài báo mang tên 《Neural networks and physical systems with emergent collective computational abilities》 trên tạp chí _Proceedings of the National Academy of Sciences_ (PNAS) vào năm 1982, ông vừa mới chuyển hướng từ vật lý trạng thái ngưng tụ sang khoa học thần kinh[^N3]. Từ năm 1982 đến năm 2024 là tròn 42 năm. Bài báo năm 1986 của Hinton và Rumelhart, trong đó họ đã viết thuật toán lan truyền ngược (backpropagation) thành một công cụ có thể sử dụng được[^N4], cũng mất 38 năm từ khi công bố đến khi nhận giải. Trong khi đó, AlphaFold chỉ mất 6 năm kể từ lần đầu ra mắt tại CASP13 vào năm 2018 cho đến khi giành giải Nobel vào năm 2024.
 
-![Cảnh ngoài Fab 5 của Công viên Khoa học Tân Trúc của TSMC, cảnh của những năm 2010, bối cảnh vật lý của sản xuất wafer bán dẫn gia công](/article-images/technology/tsmc-fab5-hsinchu-2010.webp)
-_Nhà máy Fab 5 của TSMC ở Tân Trúc, bối cảnh vật lý của gia công chip AI. Photo: Wikimedia Commons via [TSMC Fab 5 file](https://commons.wikimedia.org/wiki/File:TSMC_Fab_5.jpg)._
+Suy cho cùng, đối tượng được vinh danh bởi hai giải Nobel trong hai ngày này không phải là ChatGPT, mà là những bài báo không mấy ai hiểu nổi từ ba, bốn mươi năm trước. Khoảng cách thời gian giữa nghiên cứu cơ bản và ứng dụng công nghiệp luôn luôn là như vậy.
 
-Vấn đề là: sau khi phần cứng lấy được tấm vé, trận chiến kế tiếp sẽ ở đâu?
+![Chân dung chính thức của Geoffrey E. Hinton khi được phỏng vấn tại Tuần lễ Nobel ở Stockholm vào ngày 8 tháng 12 năm 2024, mặc vest tối màu, tóc bạc, gương mặt bình thản trước ống kính](/article-images/technology/hinton-nobel-2024.webp)
+_Geoffrey Hinton, người đoạt giải Nobel Vật lý 2024, tại Tuần lễ Nobel ở Stockholm. Ảnh: Arthur Petron, 2024-12-08. [CC BY-SA 4.0 via Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Geoffrey%5FE.%5FHinton,%5F2024%5FNobel%5FPrize%5FLaureate%5Fin%5FPhysics%5F(3x4%5Fcropped).jpg>)._
 
-> 📝 **Ghi chú của người sưu tầm**
+## Bữa tiệc nghìn tỷ đô tại chợ đêm Ninh Hạ
+
+Vào chiều tối ngày 29 tháng 5 năm 2024, ngay trước thềm Computex, một nhóm thực khách bất thường đã xuất hiện tại chợ đêm Ninh Hạ (Ningxia), Đài Bắc. CEO NVIDIA Jensen Huang đã cùng người sáng lập TSMC Morris Chang (Trương Trung Mưu), Chủ tịch Quanta Computer Barry Lam (Lâm Bách Lý) và CEO MediaTek C.C.蔡力行 (Thái Lực Hành) chen chúc trước một gian hàng để ăn hàu chiên trứng[^1]. Khi người qua đường nhận ra Jensen Huang, ông ngay lập tức bị bao vây bởi người hâm mộ và phóng viên, tạo nên một khung cảnh không khác gì các ngôi sao đang được săn đón.
+
+Tổng giá trị thị trường của những nhân vật trong bữa ăn này lên tới hơn vài nghìn tỷ đô la Mỹ. Tuy nhiên, câu chuyện thực sự không nằm ở bàn ăn, mà nằm ở chuỗi cung ứng đứng sau đó: các công ty mà những cá nhân này đại diện chính là trụ cột nâng đỡ nền tảng vật lý cho tính toán AI toàn cầu. Trong chuyến đi Đài Loan lần đó, Jensen Huang đã công khai tuyên bố: "Đài Loan là một trong những quốc gia quan trọng nhất thế giới."[^2] Đây không phải là lời khách sáo. Nếu không có Đài Loan, nền tảng phần cứng của cuộc cách mạng AI sẽ không tồn tại.
+
+Jensen Huang sinh năm 1963 tại Đài Bắc, trải qua thời thơ ấu tại Đài Nam và di cư sang Mỹ vào năm chín tuổi[^3]. NVIDIA do ông đồng sáng lập vào năm 1993, giờ đây đã trở thành cái tên đại diện cho chip AI. Mọi dòng GPU tiên tiến do NVIDIA thiết kế, từ A100, H100 dùng để huấn luyện ChatGPT cho đến dòng Blackwell mới nhất, tất cả đều được giao cho TSMC sản xuất[^4].
+
+Trong hai danh sách giải Nobel được công bố tại Stockholm bốn tháng sau đó, không có bất kỳ cái tên nào liên quan đến bữa ăn này. Sự khác biệt này không phải là ngẫu nhiên, mà là một sự thật mang tính cấu trúc.
+
+## Phần cứng: Một hòn đảo nâng đỡ cả cuộc cách mạng AI
+
+Dùng từ "then chốt" để mô tả vị thế của Đài Loan trong chuỗi cung ứng phần cứng AI vẫn còn là một sự nói giảm nói tránh.
+
+Trong khâu sản xuất chip, vào năm 2025, TSMC đã chiếm lĩnh 72% doanh thu thị trường đúc chip (wafer foundry) toàn cầu[^5]. Ở các tiến trình tiên tiến nhất dưới 7nm, thị phần của TSMC đạt trên 90%. NVIDIA nắm giữ khoảng 86% thị phần GPU AI, và hầu hết các GPU này đều do TSMC gia công[^6]. Phần lớn năng lực tính toán được sử dụng để huấn luyện và vận hành các mô hình AI trên toàn thế giới đều được tạo ra từ các phòng sạch tại Đài Loan.
+
+Sau khi chip được sản xuất xong, chúng cần phải được lắp ráp thành máy chủ mới có thể đưa vào các trung tâm dữ liệu. Khâu này cũng do Đài Loan dẫn dắt. Ba nhà sản xuất thiết kế gốc (ODM) lớn gồm Hon Hai (Foxconn), Quanta và Wistron cùng nhau sản xuất khoảng 90% máy chủ AI trên toàn cầu[^7]. Năm 2025, doanh thu hàng năm của ba công ty này đều vượt mốc NT$1 nghìn tỷ (khoảng 32 tỷ USD), trong đó doanh thu từ máy chủ AI lần đầu tiên vượt qua các sản phẩm điện tử tiêu dùng vào quý II[^8].
+
+Hiệu suất của chip AI không chỉ phụ thuộc vào việc thu nhỏ tiến trình mà còn phụ thuộc vào công nghệ đóng gói. Công nghệ đóng gói tiên tiến CoWoS (Chip on Wafer on Substrate) của TSMC là chìa khóa để các dòng GPU cao cấp của NVIDIA đạt được mục tiêu hiệu năng. Vào năm 2026, chỉ riêng nhu cầu về tấm wafer CoWoS từ phía NVIDIA dự kiến sẽ đạt 595.000 tấm, chiếm 60% tổng nhu cầu toàn cầu[^9].
+
+Hon Hai thậm chí còn hợp tác với NVIDIA và chính phủ Đài Loan để xây dựng một siêu máy tính tại nhà máy AI cấp độ 100 megawatt (MW) ở Cao Hùng, sử dụng kiến trúc NVIDIA Blackwell mới nhất[^10]. Đài Loan đang nâng cấp từ "nơi sản xuất chip AI" thành "nơi vận hành AI".
+
+![Ngoại quan nhà máy Fab 5 của TSMC tại Khu khoa học Tân Trúc, khung cảnh những năm 2010, hiện trường vật lý của việc sản xuất đúc chip bán dẫn](/article-images/technology/tsmc-fab5-hsinchu-2010.webp)
+_Nhà máy Fab 5 của TSMC tại Tân Trúc, hiện trường vật lý của gia công chip AI. Ảnh: Wikimedia Commons qua [TSMC Fab 5 file](https://commons.wikimedia.org/wiki/File:TSMC_Fab_5.jpg)._
+
+Vấn đề nằm ở chỗ: Khi phần cứng đã nắm trong tay tấm vé thông hành, trận chiến tiếp theo sẽ diễn ra ở đâu?
+
+> 📝 **Ghi chú của biên tập viên**
 >
-> Cách nói phổ biến là "Đài Loan là 'núi bảo vệ đất nước' hỗ trợ cuộc cách mạng AI". Cách nói này rất tiện lợi trong tường thuật, nhưng nó đảo ngược một nửa quan hệ nhân quả. Đó là cuộc cách mạng AI cần GPU nên mới chọn TSMC, không phải TSMC lớn lên từ cuộc cách mạng AI. Căng thẳng thực sự nằm ở đâu: khi GPU trở thành hàng hóa, giá trị giai đoạn tiếp theo sẽ trượt tới đâu? Câu trả lời mà hai giải Nobel năm 2024 đưa ra là bản thân mô hình — 12 trang giấy của Hopfield, đêm OP 2012 khi Hinton và sinh viên Alex Krizhevsky sử dụng AlexNet được huấn luyện bằng GPU để nâng độ chính xác nhận dạng hình ảnh ImageNet từ 26,2% xuống 15,3%[^N5], và chiều chiều khi nhóm của Hassabis khiến AlphaFold đạt trung vị GDT 92,4 ở CASP14.
+> Cách nói phổ biến là "Ngọn núi hộ quốc của Đài Loan nâng đỡ cuộc cách mạng AI". Cách nói này nghe có vẻ thuận tai về mặt tự sự, nhưng nó đã đảo ngược một nửa quan hệ nhân quả. Chính cuộc cách mạng AI cần GPU nên mới chọn TSMC, chứ không phải TSMC lớn lên nhờ cuộc cách mạng AI. Sự căng thẳng thực sự nằm ở chỗ: Khi GPU trở thành một loại hàng hóa, giá trị ở giai đoạn tiếp theo sẽ trôi về đâu? Câu trả lời từ hai giải Nobel năm 2024 chính là bản thân các mô hình — đó là 12 trang giấy mà Hopfield đã viết, là đêm năm 2012 khi Hinton cùng học trò Krizhevsky khiến AlexNet kéo tỷ lệ lỗi nhận diện hình ảnh của ImageNet từ 26,2% xuống còn 15,3%[^N5], và là buổi chiều mà nhóm của Hassabis giúp AlphaFold đạt chỉ số trung vị GDT là 92,4 tại CASP14.
 
----
+## Hopfield 1982: Mô hình trí nhớ được viết bởi một nhà vật lý
 
-## Hopfield năm 1982: Mô hình trí nhớ do nhà vật lý viết
+Năm 1982, John Hopfield, một nhà vật lý vật chất ngưng tụ tại Princeton, đã viết một bài báo chỉ dài 12 trang với tiêu đề rất dài: 《Neural networks and physical systems with emergent collective computational abilities》 (Mạng thần kinh và các hệ thống vật lý với khả năng tính toán tập thể mới nổi), được đăng trên tạp chí _Proceedings of the National Academy of Sciences_ [^N3].
 
-Năm 1982, John Hopfield, một nhà vật lý chất rắn tại Princeton, đã viết một bài báo chỉ dày 12 trang với tựa đề dài: 《Neural networks and physical systems with emergent collective computational abilities》[^N3], được công bố trên _Proceedings of the National Academy of Sciences_ (Tạp chí Khoa học Quốc gia Hoa Kỳ) [^N3].
+Bản chất việc ông làm chính là "dịch" khái niệm "trí nhớ" sang ngôn ngữ vật lý.
 
-Điều ông làm về cơ bản là "dịch" khái niệm "trí nhớ" thành vật lý.
+Trong vật lý có một khái niệm gọi là spin glass (thủy tinh spin): một nhóm các nguyên tử từ tính với các hướng spin riêng biệt, giữa chúng có sự tương tác lẫn nhau, và toàn bộ hệ thống sẽ tự phát tìm đến một điểm có mức năng lượng thấp nhất. Hopfield đã áp dụng khái niệm này vào các neuron: ông hình dung mỗi neuron là một spin, cường độ kết nối là sự tương tác, và toàn bộ mạng lưới sẽ tự phát hội tụ về một trạng thái ổn định gọi là "giá trị năng lượng tối thiểu" (energy minimum) [^N3]. Mỗi giá trị năng lượng tối thiểu này chính là một ký ức được lưu trữ.
 
-Trong vật lý có một thứ gọi là spin glass (thủy tinh spin): một tập hợp các nguyên tử từ tính, mỗi nguyên tử có hướng spin riêng và tương tác với nhau, khiến toàn bộ hệ thống tự phát tìm ra điểm năng lượng thấp nhất. Hopfield đã áp dụng khái niệm này vào tế bào thần kinh: coi các tế bào thần kinh như các spin, coi cường độ kết nối như sự tương tác, và toàn bộ mạng lưới sẽ tự thu hội về một trạng thái ổn định tại "giá trị năng lượng cực tiểu" (energy minimum) [^N3]. Mỗi giá trị năng lượng cực tiểu chính là một ký ức được lưu trữ.
+Sự tinh tế của mô hình này nằm ở chỗ nó biến trí nhớ thành một thứ có thể mô tả bằng ngôn ngữ vật lý. Khi được cung cấp những manh mối không hoàn chỉnh, mạng lưới sẽ tự tìm đến điểm năng lượng thấp nhất gần nhất để khôi phục lại toàn bộ ký ức đó. Đây chính là "tổ tiên toán học" của những gì mà AI tạo sinh (generative AI) đang thực hiện ngày nay.
 
-Sự tinh tế của mô hình này nằm ở chỗ nó biến trí nhớ thành thứ có thể được mô tả bằng ngôn ngữ vật lý. Khi được cung cấp các manh mối chưa hoàn chỉnh, mạng lưới sẽ tự tìm ra điểm năng lượng thấp nhất gần nhất để bổ sung lại toàn bộ ký ức đó. Đây chính là tổ tiên toán học của những gì Trí tuệ nhân tạo sinh thành (Generative AI) đang làm ngày nay.
+Vào năm 1982 đó, tình hình tại Đài Loan là ngành công nghiệp điện tử vừa mới bắt đầu và TSMC vẫn chưa được thành lập. Morris Chang (Trương Trung Mưu) phải đợi đến năm 1987 mới sáng lập nên công ty mà 42 năm sau đó sẽ trở thành "ngọn núi hộ quốc" (vị thế bảo vệ nền kinh tế). Tính đến năm 2026, số lượng trích dẫn bài báo của Hopfield trên Google Scholar đã tích lũy lên tới hơn 27.000 lần [^N6].
 
-Vào năm 1982, Đài Loan vẫn còn ở giai đoạn sơ khai của ngành điện tử và TSMC chưa được thành lập. Ông Trương Trung Mô phải đợi đến năm 1987 mới sáng lập công ty sẽ trở thành "ngọn núi hộ quốc" sau 42 năm. Số lần trích dẫn bài báo của Hopfield trên Google Scholar đã tích lũy hơn hai mươi bảy nghìn lần tính đến năm 2026 [^N6].
+Điều thú vị hơn nằm ở một câu nói sau này của Hopfield. Ông đã dành cả đời làm vật lý vật chất ngưng tụ tại Princeton, và việc ông bước chân vào lĩnh vực khoa học thần kinh từng bị các đồng nghiệp thời bấy giờ coi là "làm cho vui". Cho đến khi danh sách giải Nobel năm 2024 được công bố, ở tuổi 91, trong một cuộc phỏng vấn qua điện thoại với Viện Hàn lâm Khoa học Hoàng gia Thụy Điển về cảm nghĩ khi đoạt giải, ông nói rằng mình cảm thấy bất an về việc "không có ai hiểu hoặc kiểm soát được hướng đi của AI" [^N7].
 
-Điều thú vị hơn là lời ông nói sau này. Ông dành cả đời nghiên cứu vật lý chất rắn tại Princeton, và việc chuyển sang khoa học thần kinh bị các đồng nghiệp thời đó coi là "trò giải trí". Cho đến khi danh sách Nobel năm 2024 được công bố, ở tuổi 91, trong một cuộc phỏng vấn qua điện thoại với Viện Hàn lâm Khoa học Hoàng gia Thụy Điển, ông bày tỏ sự lo lắng về "hướng đi của AI mà không ai hiểu hoặc kiểm soát được" [^N7].
+Người đã viết nên nền tảng toán học cho toàn bộ kỷ nguyên AI hiện đại, vào ngày nhận giải thưởng, đã nhắc nhở mọi người hãy cẩn trọng một chút.
 
-Người đã viết nên nền tảng toán học cho toàn bộ Trí tuệ nhân tạo hiện đại lại nhắc nhở mọi người cẩn thận vào ngày nhận giải.
+![Chân dung John J. Hopfield khi trả lời phỏng vấn tại Tuần lễ Nobel ở Stockholm vào ngày 8 tháng 12 năm 2024, mặc vest tối màu, tóc bạc, thần thái điềm tĩnh](/article-images/technology/hopfield-nobel-2024.webp)
+_John J. Hopfield, người đoạt giải Nobel Vật lý năm 2024, tại Tuần lễ Nobel, Stockholm. Photo: Arthur Petron, 2024-12-08. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_J._Hopfield,_2024_Nobel_Prize_Laureate_in_Physics_1_(cropped).jpg\_
 
-![John J. Hopfield 2024 年 12 月 8 日於斯德哥爾摩諾貝爾週受訪人像，深色西裝、白髮、神情沉穩](/article-images/technology/hopfield-nobel-2024.webp)
-_John J. Hopfield, người đoạt giải Nobel Vật lý năm 2024, Tuần lễ Nobel ở Stockholm. Ảnh: Arthur Petron, ngày 08/12/2024. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_J._Hopfield,_2024_Nobel_Prize_Laureate_in_Physics_1_(cropped).jpg).\_
+## Hinton: Từ bài báo năm 1986 đến lời cảnh báo khi rời bỏ Google vào năm 2023
 
-## Hinton: Bài báo 1986 năm đó, và cảnh báo khi rời Google năm 2023
+Geoffrey Hinton, sinh năm 1947 tại Wimbledon, London, là một người khác mà lịch sử đã phải đợi tới 38 năm sau mới chịu công nhận[^N8].
 
-Geoffrey Hinton, sinh năm 1947 ở Wimbledon, London, là một người khác bị lịch sử chậm công nhận 38 năm[^N8].
+Năm 1986, Hinton cùng với David Rumelhart và Ronald Williams đã công bố một bài báo về thuật toán lan truyền ngược (backpropagation) trên tạp chí 《Nature》[^N4]. Ý nghĩa của thuật toán này là: khi mạng thần kinh phạm lỗi, tín hiệu lỗi có thể được truyền ngược lại từng lớp để điều chỉnh trọng số kết nối theo từng bước. Đây chính là cách mà tất cả các mô hình học sâu (deep learning) ngày nay tự huấn luyện chính mình.
 
-Năm 1986, Hinton cùng David Rumelhart và Ronald Williams xuất bản một bài báo về backpropagation trên tạp chí Nature[^N4]. Ý nghĩa của thuật toán này là: khi một mạng nơ-ron mắc lỗi, có thể truyền ngược tín hiệu lỗi qua từng lớp, từng bước điều chỉnh trọng lượng kết nối. Đây là cách tất cả các mô hình học sâu hiện nay huấn luyện chính mình.
+Thuật toán này được viết ra từ năm 1986, nhưng phải đợi đến khi hội tụ đủ ba yếu tố mới có thể bùng nổ: năng lực tính toán đủ rẻ, dữ liệu đủ lớn và những người sẵn sàng tin tưởng vào con đường này. Hai yếu tố đầu tiên đã sẵn sàng vào đầu thập niên 2010, và nhân vật đại diện cho yếu tố thứ ba chính là Hinton cùng hai học trò của ông là Alex Krizhevsky và Ilya Sutskever. Năm 2012, mạng thần kinh tích chập AlexNet do họ huấn luyện bằng GPU đã đạt tỷ lệ lỗi top-5 là 15,3% trong cuộc thi nhận dạng hình ảnh ImageNet, bỏ xa con số 26,2% của người đứng thứ hai[^N5]. Khoảnh khắc đó, toàn bộ ngành công nghiệp mới tin rằng backpropagation thực sự có hiệu quả.
 
-Thuật toán này được viết năm 1986, nhưng phải chờ ba điều hòa trộn thì mới gây nổ: sức mạnh tính toán đủ rẻ, dữ liệu đủ lớn, và người sẵn sàng tin tưởng con đường này. Hai điều đầu tiên đã sẵn sàng vào đầu những năm 2010, cá nhân đại diện cho điều thứ ba là Hinton cùng hai sinh viên của ông là Alex Krizhevsky và Ilya Sutskever. Năm 2012, họ sử dụng mạng nơ-ron tích chập được huấn luyện bằng GPU là AlexNet để đoạt được tỷ lệ lỗi top-5 là 15,3% trong cuộc thi nhận dạng hình ảnh ImageNet, vượt xa vị trí thứ hai là 26,2%[^N5]. Vào thời điểm đó toàn bộ ngành công nghiệp mới tin rằng backpropagation thực sự có thể hoạt động.
+Tháng 3 năm 2013, Google đã chi 44 triệu đô la Mỹ để mua lại DNNresearch, công ty nhỏ của Hinton, đưa ông ở tuổi 65 về dưới trướng mình[^N8]. Trong mười năm tiếp theo, ông là học giả AI có uy tín nhất tại Thung lũng Silicon.
 
-Tháng 3 năm 2013, Google đã mua công ty nhỏ DNNresearch của Hinton với giá 44 triệu đô la Mỹ, đưa vào biên chế người 65 tuổi[^N8]. Trong mười năm tiếp theo, ông là nhà khoa học AI có uy tín nhất ở Thung lũng Silicon.
+Sau đó, vào ngày 1 tháng 5 năm 2023, tờ 《The New York Times》 đã đăng một bài phỏng vấn: Hinton đã rời bỏ Google.
 
-Sau đó ngày 1 tháng 5 năm 2023, New York Times đăng một bài phỏng vấn: Hinton đã rời khỏi Google.
+Lý do thôi việc của ông không phải là nghỉ hưu. Trong cuộc phỏng vấn, ông nói rằng mình muốn "có thể tự do thảo luận về các rủi ro của AI mà không cần phải cân nhắc đến những ảnh hưởng đối với Google"[^N9]. Những điều ông cảnh báo bao gồm: hệ thống AI có thể sớm trở nên thông minh hơn con người, có thể bị kẻ xấu lợi dụng để làm việc ác, và để ngăn chặn điều này thì "rất khó để thấy được phương pháp nào khả thi"[^N9]. Ông thậm chí còn nói rằng mình cảm thấy "có một phần hối tiếc" về công việc cả đời của chính mình[^N9].
 
-Lý do ông từ chức không phải là nghỉ hưu. Ông nói trong bài phỏng vấn, ông muốn "có khả năng tự do nói về rủi ro AI mà không cần phải cân nhắc tác động của nó đối với Google"[^N9]. Những điều ông cảnh báo bao gồm: các hệ thống AI có thể sớm thông minh hơn con người, có thể bị người xấu lợi dụng để làm chuyện xấu, và "rất khó thấy có cách nào" để ngăn chặn điều này[^N9]. Ông thậm chí còn nói mình "trách phần nào công việc cả đời của mình"[^N9].
+Khi giải Nobel Vật lý năm 2024 được trao cho ông, trong một cuộc phỏng vấn qua điện thoại, ông đã lặp lại lời cảnh báo một lần nữa: phải cẩn trọng với khả năng AI mất kiểm soát[^N10].
 
-Năm 2024, khi Giải Nobel Vật lý được trao cho ông, ông đã lặp lại cảnh báo một lần nữa trong cuộc phỏng vấn qua điện thoại: hãy cẩn thận với khả năng AI mất kiểm soát[^N10].
+Người viết ra thuật toán huấn luyện học sâu và người viết ra mô hình trí nhớ, vào ngày tháng 10 năm 2024, đã cùng lúc đứng trên bục giảng của Viện Hàn lâm Khoa học Hoàng gia Thụy Điển, đồng thời nhắc nhở mọi người hãy cẩn thận vì thứ này có thể nguy hiểm hơn tưởng tượng. Hình ảnh này mang một sắc thái tương đồng với biểu cảm của Oppenheimer khi nhìn đám mây hình nấm bốc lên tại sa mạc New Mexico năm 1945.
 
-Người đã viết ra thuật toán huấn luyện học sâu, và người đã viết ra mô hình bộ nhớ, cùng nhau đứng trên bục địa Sweden Viện Hàn lâm Khoa học Hoàng gia vào những ngày tháng 10 năm 2024, cùng nhắc nhở mọi người hãy cẩn thận cái thứ này có thể nguy hiểm hơn người ta tưởng. Bức ảnh này có vị trí đối lập với cảnh J. Robert Oppenheimer nhìn cái nấm mây bốc lên từ sa mạc New Mexico năm 1945.
-
-Hai tháng sau, ngày 8 tháng 12 năm 2024, Hinton đã phát biểu bài giảng Giải Nobel tại Aula Magna của Đại học Stockholm. Đề tài là "Boltzmann Machines" — đó là công việc sơ khai thừa kế từ Hopfield, sử dụng phân bố xác suất nhiệt động lực để viết vào mạng nơ-ron. Cho tới sau khi nghe xong mới biết rằng, bài báo backpropagation năm 1986 không phải là một hiểu biết cô lập, mà là toàn bộ bộ suy nghĩ nảy sinh từ sự giao thoa giữa vật lý và khoa học nhận thức những năm 80:
+Hai tháng sau, vào ngày 8 tháng 12 năm 2024, Hinton đã trình bày bài diễn văn nhận giải Nobel tại giảng đường Aula Magna thuộc Đại học Stockholm. Chủ đề là 〈Boltzmann Machines〉 — đó là công trình nghiên cứu sớm của ông cùng với Hopfield, liên quan đến việc đưa phân phối xác suất nhiệt động lực học vào mạng thần kinh. Sau khi nghe xong mới biết rằng, bài báo về backpropagation năm 1986 không phải là một phát kiến cô lập, mà là một hệ thống tư duy được hình thành tại điểm giao thoa giữa vật lý và khoa học nhận thức trong thập niên 80:
 
 <div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
   <iframe src="https://www.youtube.com/embed/iCS1ds0UDP8" title="Boltzmann Machines — Nobel Prize lecture by Geoffrey Hinton, Nobel Prize in Physics 2024" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-_Kênh chính thức Viện Hàn lâm Khoa học Hoàng gia Thụy Điển: Bài giảng Giải Nobel Vật lý "Boltzmann Machines" của Geoffrey Hinton vào ngày 8 tháng 12 năm 2024. Từ những năm 1980 khi ông cùng Sejnowski viết Boltzmann machine, tới backpropagation, tới LLM ngày hôm nay — chính xác bốn mươi năm. Năm phút cuối cùng ông đã nói lại một lần nữa lo lắng về rủi ro AI, lần này đứng trên bục giảng Nobel._
+_Kênh chính thức của Viện Hàn lâm Khoa học Hoàng gia Thụy Điển: Bài diễn văn nhận giải Nobel Vật lý ngày 8 tháng 12 năm 2024 của Geoffrey Hinton với chủ đề "Boltzmann Machines". Từ thập niên 1980 khi ông cùng Sejnowski viết về Boltzmann machine, đến backpropagation, rồi đến LLM ngày nay — trọn vẹn bốn mươi năm. Trong 5 phút cuối cùng, ông đã trình bày lại những lo ngại của mình về rủi ro AI, lần này là trên bục giảng Nobel._
 
----
+## Từ PTT đến phòng thí nghiệm AI: Hai lần khởi nghiệp của Du Dịch Cẩn (Du Yì-jǐn)
 
-## Từ PTT đến Đài Loan AI Labs: Hai lần khởi nghiệp của Chu Dịch Cận
+Trở lại với hòn đảo Đài Loan. Cùng thời điểm Hopfield viết nên mô hình trí nhớ, các khoa máy tính tại Đài Loan mới chỉ vừa bắt đầu hình thành.
 
-Quay trở lại hòn đảo Đài Loan. Cùng thời gian Hopfield viết mô hình bộ nhớ, Đài Loan mới bắt đầu có khoa Khoa học Máy tính.
+Năm 1995, Du Dịch Cẩn (Du Yì-jǐn), khi đó là sinh viên năm hai khoa Khoa học Máy tính tại Đại học Quốc gia Đài Loan, đã sử dụng một chiếc máy tính 486 và phần mềm mã nguồn mở để thiết lập nên [PTT](/vi/technology/ptt-bulletin-board-system/) ngay trong ký túc xá. Sau này, PTT đã trở thành bảng tin điện tử lớn nhất Đài Loan. Ba mươi năm sau, PTT vẫn duy trì hàng trăm nghìn người truy cập mỗi ngày, đóng vai trò như một "hóa thạch sống" của văn hóa mạng Đài Loan.
 
-Năm 1995, sinh viên năm thứ hai Khoa học máy tính Đại học Quốc gia Đài Loan Chu Dịch Cận sử dụng một máy tính 486 và phần mềm nguồn mở, tại ký túc xá đã thiết lập [Hệ thống BBS điện tử lớn nhất Đài Loan](/vi/technology/ptt-bulletin-board-system/), sau này trở thành tấm bảng thông báo điện tử lớn nhất Đài Loan. Ba mươi năm sau, PTT vẫn có hàng chục vạn người trực tuyến mỗi ngày, là hóa thạch sống của nền văn hóa internet Đài Loan.
+Sau đó, Du Dịch Cẩn gia nhập Microsoft và tham gia phát triển trợ lý giọng nói Cortana. Vào tháng 4 năm 2017, ông từ bỏ mức lương cao tại Thung lũng Silicon để trở về Đài Loan, thành lập "Taiwan AI Labs" (Phòng thí nghiệm Trí tuệ Nhân tạo Đài Loan) — đây là tổ chức nghiên cứu AI phi lợi nhuận và mở đầu tiên tại châu Á[^11].
 
-Chu Dịch Cận sau đó đã đến Microsoft, tham gia vào phát triển trợ lý giọng nói Cortana. Tháng 4 năm 2017, ông từ bỏ lương cao ở Thung lũng Silicon trở về Đài Loan, thành lập "Đài Loan AI Labs" (Đài Loan Artificial Intelligence Labs), đây là tổ chức nghiên cứu AI không lợi nhuận, mở cửa đầu tiên ở Châu Á[^13].
+Động lực của ông rất thẳng thắn: Đài Loan có những tài năng phần mềm đẳng cấp thế giới, nhưng những tài năng này đều đã chuyển sang Thung lũng Silicon. Ông muốn xây dựng một nền tảng để những người muốn trở về hoặc muốn ở lại có nơi để thực hiện các nghiên cứu về AI.
 
-Động lực của ông rất thẳng thắn: Đài Loan có những tài năng phần mềm cấp thế giới, nhưng những người tài này đã chạy tới Thung lũng Silicon. Ông muốn xây dựng một nền tảng, để cho những người muốn quay trở lại hoặc muốn ở lại có nơi thực hiện nghiên cứu AI.
+Sản phẩm nổi tiếng nhất của Taiwan AI Labs là "Yating Transcription" (雅婷逐字稿), một hệ thống nhận dạng giọng nói được tối ưu hóa cho tiếng Trung phồn thể và giọng địa phương Đài Loan. Trong giai đoạn đại dịch COVID-19, phòng thí nghiệm còn phát triển các công cụ phát hiện tin giả và AI y tế học liên kết (federated learning) [^12]. Điểm chung của các dự án này là: chúng đều giải quyết các vấn đề tại địa phương của Đài Loan, sử dụng dữ liệu bản địa, thay vì chỉ đơn thuần dịch các mô hình từ Mỹ sang để sử dụng.
 
-Sản phẩm nổi tiếng nhất của Đài Loan AI Labs là "Yating Verbatim", một hệ thống nhận dạng giọng nói được tối ưu hóa cho tiếng Trung phức tạp và giọng Đài Loan. Trong giai đoạn đại dịch COVID-19, phòng thí nghiệm còn phát triển công cụ phát hiện thông tin sai lệch và AI y tế học tập liên kết[^14]. Điểm chung của những dự án này là: chúng giải quyết những vấn đề ở địa phương Đài Loan, sử dụng dữ liệu địa phương Đài Loan, thay vì dịch lại mô hình Mỹ để sử dụng.
+Câu chuyện của Du Dịch Cẩn, từ PTT đến AI Labs, ở một góc độ nào đó chính là hình ảnh thu nhỏ của sự phát triển phần mềm tại Đài Loan: không thiếu năng lực kỹ thuật, cái thiếu là một hệ sinh thái để giữ chân nhân tài.
 
-Câu chuyện của Chu Dịch Cận, từ PTT đến Đài Loan AI Labs, ở một mức độ nào đó chính là thước phim về phát triển phần mềm Đài Loan: không thiếu khả năng kỹ thuật, thiếu của là hệ sinh thái để giữ lại tài năng.
-
-> 💡 **Bạn có biết không**
+> 💡 **Bạn có biết**
 >
-> Năm 1986 khi Hinton xuất bản backpropagation, GDP của Đài Loan khoảng 77,9 tỷ đô la Mỹ, GDP bình quân đầu người khoảng 4.007 đô la Mỹ, Công viên Khoa học Tân Trúc mới chạy được sáu năm[^N11]. Ba điều trên cùng một hành tinh xảy ra cùng lúc, nhưng phải chờ 26 năm sau trên bộ dữ liệu ImageNet, dòng lịch sử này mới giao nhau. Thang thời gian của nghiên cứu cơ bản, luôn dài hơn bất kỳ câu chuyện ngành công nghiệp nào cảm nhận được.
+> Vào năm 1986 khi Hinton công bố về thuật toán lan truyền ngược (backpropagation), GDP của Đài Loan đạt khoảng 77,9 tỷ USD, GDP bình quân đầu người khoảng 4.007 USD, và Khu khoa học Tân Trúc (Hsinchu Science Park) vừa mới đi vào hoạt động được sáu năm[^N11]. Ba sự kiện này cùng diễn ra trên một hành tinh, nhưng phải đến 26 năm sau, trên tập dữ liệu ImageNet, đường kẻ lịch sử này mới giao nhau. Quy mô thời gian của nghiên cứu cơ bản luôn mang lại cảm giác dài hơn so với những câu chuyện về ngành công nghiệp.
 
----
+## AlphaFold: Nửa kia của giải Nobel cho bài toán gấp cuộn protein suốt 50 năm
 
-## AlphaFold: Nửa còn lại của giải Nobel cho bài toán gấp protein 50 năm
+Câu chuyện về giải Nobel Hóa học năm 2024 phải bắt đầu từ một vấn đề nảy sinh vào năm 1972.
 
-Câu chuyện Giải Nobel Hóa học năm 2024, phải bắt đầu từ một câu hỏi năm 1972.
+Năm đó, trong bài diễn văn nhận giải Nobel Hóa học, nhà hóa sinh người Mỹ Christian Anfinsen đã đưa ra một giả thuyết: cấu trúc gấp cuộn ba chiều của protein được quyết định hoàn toàn bởi trình tự axit amin của nó[^N12]. Nếu giả thuyết này đúng, về lý thuyết, chúng ta chỉ cần nhìn vào một trình tự axit amin là có thể tính toán được cấu trúc 3D tương ứng. Thế nhưng, cái "có thể" này đã kéo dài suốt nửa thế kỷ mà vẫn không thực hiện được. Việc gấp cuộn protein được coi là một "thử thách lớn" (grand challenge). Giới học thuật cứ hai năm lại tổ chức cuộc thi CASP một lần, nơi các kết quả dự đoán của mọi người được so sánh với cấu trúc thực nghiệm; kể từ khi bắt đầu vào năm 1994 đến nay đã trải qua 13 kỳ thi nhưng vẫn chưa có ai có thể đột phá[^N13].
 
-Năm đó, nhà sinh hóa học Mỹ Christian Anfinsen khi phát biểu Giải Nobel Hóa học đã đề xuất một giả thuyết: cấu trúc ba chiều gấp của protein, hoàn toàn do trình tự axit amin của nó quyết định[^N12]. Nếu giả thuyết này đúng, thì về mặt lý thuyết chúng ta chỉ cần nhìn thấy một dòng trình tự axit amin, thì có thể tính toán được cấu trúc 3D tương ứng. Nhưng cái "có thể" này đã duy trì nửa thế kỷ mà không làm được. Gấp protein được gọi là một thách thức lớn. Giới khoa học mỗi hai năm tổ chức một cuộc thi CASP, mọi người nộp kết quả dự đoán của mình so sánh với cấu trúc thực nghiệm, từ năm 1994 tổ chức 13 lần, không ai vượt qua được[^N13].
+Mãi cho đến kỳ CASP13 năm 2018, DeepMind đã cử thế hệ AlphaFold đầu tiên tham gia và giành chiến thắng, nhưng độ chính xác vẫn chưa đạt mức thực dụng. Bước ngoặt thực sự là vào ngày 30 tháng 11 năm 2020 tại CASP14: AlphaFold 2 đã đưa ra kết quả với chỉ số GDT trung vị đạt 92.4[^N13]. Chỉ số GDT 92.4 có nghĩa là hơn một nửa các kết quả dự đoán có sai lệch về vị trí nguyên tử so với giá trị thực nghiệm nhỏ hơn một Angstrom, đạt đến cấp độ phân giải thực nghiệm. John Moult, người tổ chức CASP, đã phát biểu vào ngày hôm đó rằng: "Ở một mức độ lớn, vấn đề này đã được giải quyết"[^N13].
 
-Cho đến năm 2018 CASP13, DeepMind gửi AlphaFold thế hệ đầu tiên đoạt giải, nhưng độ chính xác chưa đủ thực dụng. Bước ngoặt thực sự là ngày 30 tháng 11 năm 2020 CASP14: AlphaFold 2 đạt được điểm trung vị GDT 92,4[^N13]. Ý nghĩa của GDT 92,4 là, hơn một nửa kết quả dự đoán, độ lệch vị trí nguyên tử so với giá trị thực nghiệm nhỏ hơn một ångström, đạt tới mức độ phân giải thực nghiệm. Chủ tọa CASP John Moult hôm đó nói rằng "ở một mức độ nào đó, bài toán này đã được giải quyết"[^N13].
+Một vấn đề không thể giải đáp trong 50 năm đã bị một nhóm nghiên cứu tại London giải quyết chỉ trong vòng sáu năm.
 
-Một bài toán không ai giải được trong 50 năm, bị giải quyết trong sáu năm bởi một nhóm nghiên cứu tại London.
+Sau đó, mọi thứ diễn ra nhanh hơn nữa. Vào tháng 7 năm 2021, mã nguồn của AlphaFold 2 được mở công khai; cũng trong năm đó, DeepMind đã hợp tác với Phòng thí nghiệm Sinh học Phân tử Châu Âu (EMBL-EBI) để xây dựng một cơ sở dữ liệu công khai về các cấu trúc protein do AlphaFold dự đoán. Đến tháng 7 năm 2022, cơ sở dữ liệu này đã bao phủ 1 triệu loài với khoảng 200 triệu cấu trúc protein, tương đương với việc phát hành miễn phí mô hình 3D của hầu hết các protein đã biết trên Trái Đất[^N14].
 
-Tiếp theo sự việc đi nhanh hơn. Tháng 7 năm 2021, mã nguồn AlphaFold 2 được mở; cùng năm đó DeepMind cùng với Phòng thí nghiệm Sinh học Phân tử Châu Âu (EMBL-EBI) hợp tác đưa cấu trúc protein được AlphaFold dự đoán thành cơ sở dữ liệu công khai. Tháng 7 năm 2022, cơ sở dữ liệu này bao gồm 100 triệu loài sinh vật, khoảng 200 triệu cấu trúc protein, tương đương phát hành miễn phí mô hình 3D của hầu như tất cả những loài protein đã biết trên Trái Đất[^N14].
+Ngày 8 tháng 5 năm 2024, DeepMind đã công bố AlphaFold 3 trên tạp chí 《Nature》, mở rộng khả năng dự đoán từ một protein đơn lẻ sang sự tương tác giữa protein với DNA, RNA, phối tử (ligand) và các ion[^N15]. Từ phát triển thuốc mới, thiết kế vắc-xin cho đến kỹ thuật enzyme, tất cả các lĩnh vực cần biết cách thức các phân tử liên kết với nhau đều đã được bộ công cụ này tái định nghĩa nền tảng.
 
-Ngày 8 tháng 5 năm 2024, DeepMind xuất bản AlphaFold 3 trên tạp chí Nature, mở rộng khả năng dự đoán từ protein đơn lẻ sang tương tác giữa protein và DNA, RNA, ligand (chất liên kết) và ion[^N15]. Từ phát triển thuốc mới, thiết kế vắc xin cho tới kỹ thuật enzim, tất cả những lĩnh vực cần biết các phân tử kết lại như thế nào, đều bị công cụ này viết lại đáy.
+Demis Hassabis, người tạo ra AlphaFold, không phải là một nhà hóa sinh truyền thống. Ông bắt đầu chơi cờ vua từ năm 4 tuổi và đạt danh hiệu đại sư khi mới 13 tuổi; năm 17 tuổi, ông đã cùng Peter Molyneux phát triển trò chơi mô phỏng 《Theme Park》 và bán được hàng triệu bản[^N16]. Năm 2010, ông cùng Shane Legg và Mustafa Suleyman thành lập DeepMind tại London, và đến năm 2014, công ty đã được Google mua lại với giá 400 triệu bảng Anh[^N16]. Năm 2016 là AlphaGo đánh bại Lee Sedol, năm 2020 là AlphaFold 2, và năm 2024 là giải Nobel; ba sự kiện này chỉ cách nhau chưa đầy một thập kỷ.
 
-Demis Hassabis, người viết AlphaFold, không phải là nhà sinh hóa học truyền thống. Ông bắt đầu chơi cờ vua khi bốn tuổi, mười ba tuổi đã đạt chuẩn vua; năm 17 tuổi cùng Peter Molyneux đồng phát triển trò chơi mô phỏng "Theme Park", bán được hàng triệu bản[^N16]. Năm 2010 ông cùng Shane Legg, Mustafa Suleyman thành lập DeepMind tại London, năm 2014 bị Google mua lại với giá 400 triệu bảng Anh[^N16]. Năm 2016 AlphaGo của DeepMind đánh bại Lee Sedol, năm 2020 là AlphaFold 2, năm 2024 là Nobel, ba sự kiện cách nhau chưa đến mười năm.
+Sợi dây liên kết giữa chúng chính là cùng một ván cược: dùng mạng thần kinh nhân tạo để giải quyết những vấn đề mà bộ não con người trước đây không thể giải được. Cờ vây có quy tắc khép kín, còn sự gấp cuộn protein có quy tắc mở nhưng chịu ràng buộc vật lý mạnh mẽ. Với cả hai việc này, Hassabis đều đã chọn đúng chiến trường.
 
-Dòng giữa là cùng một cuộc đặt cược: sử dụng mạng nơ-ron để giải quyết những bài toán mà con người không thể giải bằng bộ não. Cờ vua là quy tắc đóng kín, gấp protein là quy tắc mở nhưng ràng buộc vật lý mạnh mẽ. Hai điều này Hassabis đều chọn đúng chiến trường.
+Tại Đài Loan, nghiên cứu về protein phân tử đường được thiết lập trong nhiệm kỳ của Viện trưởng Viện Nghiên cứu Trung ương (Academia Sinica) Weng Ch'i-hui (翁啟惠) (2006-2016) là khoản đầu tư học thuật gần nhất với tiền tuyến này[^N17]. Các nhóm nghiên cứu tại Viện Nghiên cứu Y sinh và Viện Hóa sinh thuộc Viện Nghiên cứu Trung ương cũng đang sử dụng các trọng số mã nguồn mở của AlphaFold để thực hiện các nghiên cứu hạ nguồn. Tuy nhiên, đối với việc phát triển các mô hình cốt lõi ở cấp độ AlphaFold, Đài Loan hiện vẫn chưa có một thiết chế tương ứng.
 
-Phía Đài Loan, nghiên cứu thủy cách protein phân tử đường được thành lập dưới nhiệm kỳ của Viện trưởng Viện Hàn lâm Sinica Ông Khả Huệ (2006-2016), là khoảng đầu tư học thuật gần nhất Đài Loan với phía trước tuyến này[^N17]. Viện Hàn lâm Sinica - Viện Nghiên cứu Y sinh, Viện Sinh hóa cũng có những nhóm đang sử dụng trọng số nguồn mở của AlphaFold để làm nghiên cứu hạ lưu. Nhưng phát triển mô hình cốt lõi ở cấp độ AlphaFold, Đài Loan hiện tại không có cơ cấu tương ứng.
-
-> ⚠️ **Quan điểm gây tranh cãi**
+> ⚠️ **Quan điểm tranh luận**
 >
-> Việc AlphaFold đoạt Giải Nobel Hóa học có tranh cãi trong giới học thuật: một phần các nhà sinh vật học cấu trúc tin rằng giải thưởng này nên được trao cho những nhà khoa học thực hiện các thí nghiệm then chốt sớm nhất, tay giữ tia X quanh xoay tinh thể hoặc cộng hưởng từ hạt nhân, thay vì nâng công cụ tính toán lên điện hall hóa học[^N18]. Phần khác cho rằng tranh luận này đã quá cũ — khi thuật toán có thể giúp con người bổ sung hoàn chỉnh cấu trúc 3D của hầu như tất cả protein đã biết trên Trái Đất trong năm năm, đó là hóa học. Tranh luận giữa hai quan điểm đã dần quay hướng tới quan điểm sau đó sau tháng 10 năm 2024, nhưng căng thẳng mà nó đại diện không biến mất: khi AI có khả năng mở rộng, ranh giới của các học thuyết truyền thống có nên vẽ lại không?
+> Việc AlphaFold giành giải Nobel Hóa học đã từng gây tranh cãi trong giới học thuật: một bộ phận các nhà sinh học cấu trúc cho rằng giải thưởng này nên được trao cho những học giả thực hiện các thí nghiệm then chốt sớm nhất bằng phương pháp nhiễu xạ tia X hoặc cộng hưởng từ hạt nhân, thay vì đưa một công cụ tính toán lên đền thờ hóa học[^N18]. Một bộ phận khác lại cho rằng bản thân cuộc tranh luận này đã lỗi thời — khi thuật toán có thể giúp con người hoàn thiện cấu trúc 3D của hầu hết các protein trên Trái Đất trong vòng năm năm, thì đó chính là hóa học. Những tranh luận giữa hai lập trường này dần chuyển hướng sang vế sau sau tháng 10 năm 2024, nhưng sự căng thẳng mà nó đại diện vẫn không biến mất: khi những gì AI có thể làm ngày càng mở rộng, liệu ranh giới của các ngành khoa học truyền thống có cần phải được vẽ lại hay không?
 
----
+## TAIDE: Tại sao Đài Loan cần mô hình ngôn ngữ của riêng mình
 
-## TAIDE: Tại sao Đài Loan lại cần một mô hình ngôn ngữ của riêng mình
+Vào tháng 4 năm 2023, sau nửa năm ChatGPT càn quét toàn cầu, Ủy ban Khoa học và Công nghệ Quốc gia (NSTC) Đài Loan đã khởi động dự án "TAIDE", tên đầy đủ là Trustworthy AI Dialogue Engine (Công cụ đối thoại AI tạo sinh đáng tin cậy) [^13].
 
-Tháng 4 năm 2023, sáu tháng sau ChatGPT quét qua toàn cầu, Ủy ban Khoa học và Công nghệ Quốc gia Đài Loan (NSTC) khởi động kế hoạch "TAIDE", tên đầy đủ là Trustworthy AI Dialogue Engine (Máy tạo đối thoại AI đáng tin cậy)[^15].
+Tại sao một đảo quốc với 23 triệu dân lại phải tự phát triển mô hình ngôn ngữ lớn?
 
-Tại sao một hòn đảo với hai trăm ba mươi triệu dân lại phải tự mình xây dựng mô hình ngôn ngữ lớn?
+Nguyên nhân không chỉ nằm ở sự tự chủ về công nghệ. Tỷ lệ tiếng Trung phồn thể trong dữ liệu huấn luyện AI toàn cầu là cực kỳ thấp, phần lớn dữ liệu tiếng Trung đến từ các trang web tiếng Trung giản thể. Khi người Đài Loan sử dụng ChatGPT hoặc các mô hình khác, câu trả lời nhận được thường mang thói quen dùng từ và các quan điểm mặc định của Trung Quốc đại lục. Ví dụ như dùng "thị tần" (视频) thay vì "ảnh kiện" (影片), hay "chất lượng" (质量) thay vì "phẩm chất" (品質); những khác biệt tưởng chừng nhỏ nhặt này thực chất là vấn đề về tính chủ thể văn hóa. Tạp chí Thế giới (天下雜誌) đã trực tiếp dùng tiêu đề "Ngăn chặn sự xâm lăng văn hóa AI của Trung Quốc" để đưa tin về TAIDE [^14].
 
-Lý do không chỉ là tự chủ về mặt kỹ thuật. Tiếng Trung phức tạp chiếm tỷ lệ cực kỳ thấp trong dữ liệu huấn luyện AI toàn cầu, phần lớn dữ liệu tiếng Trung đến từ các trang web tiếng Trung đơn giản. Khi người Đài Loan sử dụng ChatGPT hoặc các mô hình khác, câu trả lời mà họ nhận được thường mang theo thói quen sử dụng ngôn ngữ và đặt định trước quan điểm từ đại lục Trung Quốc. "Video" thay vì "phim", "chất lượng" thay vì "chất lượng", những khác biệt tưởng chừng nhỏ này, phía sau là những vấn đề về chủ thể văn hóa. Tạp chí Thiên Hạ trực tiếp dùng "Ngăn chặn cuộc xâm lăng văn hóa AI của Trung Quốc" làm tiêu đề để báo cáo TAIDE[^16].
+Vào tháng 4 năm 2024, đội ngũ TAIDE đã phát hành phiên bản thương mại TAIDE-LX-7B và phiên bản học thuật TAIDE-LX-13B, cho thấy hiệu suất tốt trong các tác vụ như viết lách, dịch thuật và tóm tắt văn bản[^15]. Cùng tháng đó, vào ngày 19, Meta đã công khai phát hành Llama 3; đội ngũ TAIDE chỉ mất vỏn vẹn bốn ngày để tạo ra phiên bản Llama 3-TAIDE-LX-8B-Chat-Alpha1 và chính thức công bố vào ngày 29 tháng 4[^16].
 
-Tháng 4 năm 2024, nhóm TAIDE phát hành phiên bản thương mại TAIDE-LX-7B và phiên bản nghiên cứu TAIDE-LX-13B, thể hiện hiệu suất tốt trên các nhiệm vụ viết, dịch thuật, tóm tắt[^17]. Cho đến năm 2026, TAIDE 2.0 được phát hành, cộng với mô hình Breeze-8B được hỗ trợ bởi MediaTek, hệ sinh thái LLM của Đài Loan đã chuyển từ giai đoạn "đuổi theo" sang giai đoạn "có thể sử dụng được"[^18].
+Điều thú vị hơn cả là sự nở rộ ở các mảng ứng dụng. Đại học Trung Hưng (Chung Hsing University) đã sử dụng TAIDE để xây dựng hệ thống truy xuất kiến thức nông nghiệp mang tên 「Thần Nông TAIDE」; Đại học Đài Nam phát triển robot đối thoại song ngữ Đài - Anh phục vụ giảng dạy tiếng Đài Loan; trong khi Đại học Dương Minh Giao Thông (NYCU) đã huấn luyện thành công các mô hình TAIDE phiên bản tiếng Đài Loan và tiếng Khách Gia[^17]. Những ứng dụng này minh chứng cho một điều: mô hình ngôn ngữ vừa là sản phẩm công nghệ, vừa là vật mang văn hóa. Một trí tuệ nhân tạo (AI) không hiểu được các khái niệm như 「Thiên xuyên nhật」 (hiện tượng mặt trời xuyên qua lỗ hổng trên bầu trời) hay 「Mẫu Tổ duyệt cảnh」 (lễ rước Mẫu Tổ) thì không thể thực sự phục vụ người dân Đài Loan.
 
-Điều thú vị hơn là sự nở rộ ở đầu ứng dụng. Đại học Trung Hoa sử dụng TAIDE để xây dựng hệ thống truy xuất kiến thức nông nghiệp "Thần nông TAIDE"; Đại học Đài Nam phát triển robot đối thoại tiếng Đài-Anh được sử dụng để dạy tiếng Đài; Yang Ming Chiao Tung then luyện các phiên bản TAIDE của tiếng Đài và tiếng Khách Gia[^19]. Những ứng dụng này chứng minh một sự thật: mô hình ngôn ngữ đồng thời là sản phẩm công nghệ và vật chuyên chở văn hóa. Một AI không hiểu "Ngày Thiên Xuyên" và "Ma Tổ Vinh Ngoạn", không thể thực sự phục vụ được người Đài Loan.
+Tuy nhiên, quy mô của TAIDE vẫn còn nhỏ: với số lượng tham số của phiên bản thương mại 8B và học thuật 13B, nó vẫn kém hơn hai bậc so với cấp độ GPT-4 của OpenAI (được dự đoán có hơn 1 nghìn tỷ tham số). Đứng sau khoảng cách này là vấn đề về ngân sách GPU chứ không phải năng lực công nghệ. Để huấn luyện một mô hình ngôn ngữ lớn (LLM) ở cấp độ tiên phong, chi phí tính toán cần thiết lên tới hàng trăm triệu đô la Mỹ, tương đương với ngân sách hàng năm của một cơ quan nghiên cứu khoa học cấp quốc gia.
 
-Tuy nhiên, quy mô TAIDE vẫn còn nhỏ: tham số thương mại 8B và học tập 13B, với mô hình GPT-4 của OpenAI cấp độ (suy đoán hơn một nghìn tỷ tham số) khác nhau hơn hai cấp độ. Khoảng cách này phía sau là vấn đề ngân sách GPU chứ không phải vấn đề khả năng. Huấn luyện một mô hình LLM cấp tiên phong, cần sức mạnh tính toán tính bằng trăm triệu đô la Mỹ, ngang với ngân sách hàng năm của một tổ chức nghiên cứu cấp quốc gia.
+## An ninh mạng AI được trui rèn từ những cuộc tấn công
 
----
+Đài Loan là một trong những quốc gia chịu các cuộc tấn công mạng thường xuyên nhất trên thế giới. Thực tế không may này đã vô tình thúc đẩy sự ra đời của một ngành công nghiệp an ninh mạng AI đầy mạnh mẽ.
 
-## AI An ninh bị hack
+Được thành lập vào cuối năm 2017, CyCraft (Áo Nghĩa Trí Tuệ) là công ty an ninh mạng đầu tiên tại Đài Loan kết hợp giữa AI và giám sát điểm cuối (endpoint monitoring). Công nghệ của công ty đã bảy lần được tổ chức nghiên cứu toàn cầu Gartner đưa vào các báo cáo, và là nhà cung cấp duy nhất tại Đài Loan ba lần vượt qua đánh giá uy tín từ MITRE ATT&CK của Hoa Kỳ[^18]. Vào tháng 2 năm 2026, CyCraft đã niêm yết trên sàn giao dịch Innovation Board của Sở Giao dịch Chứng khoán Đài Loan, trở thành công ty phần mềm an ninh mạng AI đầu tiên tại thị trường vốn Đài Loan sở hữu năng lực nghiên cứu và phát triển độc lập đạt đẳng cấp quốc tế[^19].
 
-Đài Loan là một trong những quốc gia chịu tấn công mạng thường xuyên nhất thế giới. Thực tế không may mắn này, tình cờ đã xúc tác ra một ngành công nghiệp an ninh AI mạnh mẽ.
+Khách hàng của CyCraft bao gồm các cơ quan chính phủ, đơn vị quốc phòng, ngân hàng và các công ty bán dẫn tại Đài Loan — vốn là những mục tiêu thường xuyên bị các hacker cấp quốc gia nhắm tới. Công ty đã thiết lập các công ty con tại Nhật Bản và Singapore, đang xuất khẩu "kinh nghiệm thực chiến từ những cuộc tấn công" ra toàn khu vực châu Á - Thái Bình Dương.
 
-CyCraft (Tư Tưởng Trí Tuệ Thần Thông - bộ máy định danh an ninh giả định trong tiếng Việt) được thành lập vào cuối năm 2017, là công ty an ninh lần đầu tiên ở Đài Loan kết hợp AI và giám sát điểm cuối. Công nghệ của nó bảy lần được tổ chức nghiên cứu toàn cầu Gartner bao gồm trong báo cáo, là nhà cung cấp đơn độc Đài Loan ba lần vượt qua bài kiểm tra quyền lực MITRE ATT&CK của Mỹ[^20]. Tháng 2 năm 2026, CyCraft niêm yết trên bảng đổi công nghệ Đài Loan, trở thành nhà sản xuất phần mềm an ninh AI tự chủ lần đầu tiên ở Đài Loan trong thị trường vốn[^21].
+Trường hợp này minh chứng cho một điều: Lợi thế AI của Đài Loan không chỉ đến từ ngành bán dẫn, mà còn đến từ năng lực thực chiến được trui rèn qua bối cảnh địa chính trị đặc thù.
 
-Khách hàng của CyCraft bao quát các cơ quan chính phủ Đài Loan, các đơn vị quốc phòng, các ngân hàng và các công ty bán dẫn, đây là những mục tiêu bị các hacker cấp quốc gia nhắm tới nhiều nhất. Công ty thiết lập các chi nhánh ở Nhật Bản và Singapore, đang đẩy "kinh nghiệm thực chiến được hack ra" sang khắp khu vực Châu Á-Thái Bình Dương.
+## Chính sách: Từ "Năm đầu kỷ nguyên AI" đến Bộ Phát triển Kỹ thuật số
 
-Ví dụ này cho thấy một sự thật: lợi thế AI của Đài Loan không chỉ đến từ bán dẫn, mà còn đến từ khả năng thực chiến được mài giũa bởi tình huống địa chính trị đặc biệt.
+Sự phát triển chính sách AI của Đài Loan có thể được hiểu qua ba cột mốc quan trọng (các kế hoạch theo từng năm, ngân sách và năm lĩnh vực trọng điểm đã được tổng hợp trong bài [〈Sự trỗi dậy của đảo quốc AI: Khung chính sách trí tuệ nhân tạo của Đài Loan〉](/vi/technology/ai-development-in-taiwan)).
 
----
+Giai đoạn 2017 đến 2018 là bước khởi đầu. Bộ trưởng Bộ Khoa học và Công nghệ Trần Lương Cơ (Chen Liang-chi) đã tuyên bố năm 2017 là "Năm đầu kỷ nguyên AI", đồng thời đề xuất "Chiến lược quốc gia nhỏ cho cuộc chiến AI lớn"[^21]. Ông thừa nhận thị trường Đài Loan quy mô nhỏ, nhưng nhấn mạnh vào ba quân bài chủ lực: sản xuất bán dẫn, chuỗi cung ứng ICT và nhân tài khoa học kỹ thuật. Năm 2018, giai đoạn một của "Kế hoạch hành động AI Đài Loan" đã được khởi động, với mức đầu tư hơn NT$40 tỷ trong vòng bốn năm, tập trung vào việc xây dựng cơ sở hạ tầng tính toán AI mang tên "Đám mây AI Đài Loan" (TWCC)[^20].
 
-## Chính sách: Từ "Năm AI" đến Bộ Phát triển Số
+Năm 2022 đánh dấu bước tiến tới thể chế hóa. Bộ Phát triển Kỹ thuật số (moda) được thành lập, nhằm tích hợp các nghiệp vụ kỹ thuật số vốn trước đây nằm rải rác tại Bộ Khoa học và Công nghệ, Bộ Kinh tế và Bộ Giao thông. Ý nghĩa của bước đi này là: chính sách AI đã nâng cấp từ "dự án của Bộ Khoa học và Công nghệ" thành "chiến lược quốc gia liên bộ". Cùng năm đó, chính phủ đã ban hành "Hướng dẫn phát triển nghiên cứu khoa học trí tuệ nhân tạo", nhấn mạnh các nguyên tắc lấy con người làm trung tâm, minh bạch, có thể giải thích được, công bằng và không phân biệt đối xử.
 
-Sự phát triển chính sách AI của Đài Loan có thể được hiểu qua ba giai đoạn.
+Từ năm 2023 đến nay là sự chuyển hướng sang AI tạo sinh. Sự tác động từ ChatGPT đã khiến các chính sách phải thay đổi lộ trình nhanh chóng. Dự án TAIDE được khởi động, việc ứng dụng AI trong khu vực công được đẩy mạnh, và 《Luật Cơ bản về Trí tuệ Nhân tạo》 cũng đã được thông qua tại lần đọc thứ ba vào ngày 23 tháng 12 năm 2025, với Ủy ban Khoa học và Công nghệ Quốc gia (NSTC) đảm nhận vai trò cơ quan chủ quản[^22]. Chiến lược của Đài Loan rất thực tế: không chạy đua với Mỹ hay Trung Quốc về số lượng bài báo nghiên cứu cơ bản, mà thay vào đó là kết hợp AI với những lợi thế sẵn có trong ngành sản xuất. Sản xuất thông minh, hình ảnh y tế, dự đoán tỷ lệ thành phẩm bán dẫn — đây đều là những lĩnh vực mà Đài Loan có dữ liệu, có kịch bản ứng dụng và có năng lực cạnh tranh.
 
-Giai đoạn 2017 đến 2018 là giai đoạn khởi đầu. Bộ trưởng Khoa học và Công nghệ Trần Lương Cơ đã tuyên bố năm 2017 là "Năm AI", đưa ra "Chiến lược lớn của quốc gia nhỏ về AI" [^21], thừa nhận thị trường Đài Loan còn nhỏ nhưng nhấn mạnh ba thế mạnh: sản xuất chất bán dẫn, chuỗi cung ứng ICT và nhân tài kỹ thuật. Năm 2018, "Kế hoạch hành động AI Đài Loan" giai đoạn đầu được khởi động, đầu tư hơn NT$40 tỷ trong bốn năm, tập trung xây dựng cơ sở hạ tầng tính toán AI là "Đám mây AI Đài Loan" (TWCC) [^20].
+Vấn đề nằm ở chỗ, trong danh sách những người nhận giải Nobel vào hai ngày tháng 10 năm 2024, không có một ai đến từ lộ trình "sản xuất thông minh" này.
 
-Năm 2022 đánh dấu sự thể chế hóa. Bộ Phát triển Số (moda) được thành lập, hợp nhất các nhiệm vụ số vốn phân tán trước đây thuộc Bộ Khoa học và Công nghệ, Bộ Kinh tế và Bộ Giao thông. Ý nghĩa của bước này là: chính sách AI đã được nâng cấp từ "dự án của Bộ Khoa học và Công nghệ" thành "chiến lược quốc gia liên ngành". Cùng năm đó, chính phủ ban hành "Hướng dẫn phát triển nghiên cứu trí tuệ nhân tạo", nhấn mạnh các nguyên tắc lấy con người làm trung tâm, minh bạch, có thể giải thích được và không phân biệt đối xử.
+## Lo ngại: Lỗ hổng phần mềm của đế chế phần cứng
 
-Giai đoạn từ 2023 đến nay là sự chuyển hướng sang AI tạo sinh (Generative AI). Sự chấn động của ChatGPT đã khiến chính sách thay đổi nhanh chóng. Kế hoạch TAIDE được khởi động, dự thảo Luật cơ bản về AI được thúc đẩy và việc áp dụng AI trong khu vực công được tăng tốc. Chiến lược của Đài Loan rất thực tế: không cạnh tranh với Trung Quốc và Mỹ bằng số lượng bài báo nghiên cứu cơ bản, mà là gắn kết AI với lợi thế sản xuất sẵn có. Sản xuất thông minh, hình ảnh y tế, dự đoán năng suất chất bán dẫn, đây đều là những lĩnh vực mà Đài Loan có dữ liệu, bối cảnh và khả năng cạnh tranh.
+Đằng sau những con số hào nhoáng, sự phát triển AI của Đài Loan đang đối mặt với một vấn đề mang tính cấu trúc: sự mất cân bằng nghiêm trọng giữa phần cứng và phần mềm.
 
-Vấn đề là, trong danh sách người đoạt giải Nobel hai ngày tháng 10 năm 2024, không có ai đến từ con đường "sản xuất thông minh".
+Đài Loan sản xuất 90% máy chủ AI toàn cầu và phần lớn các chip AI, nhưng trong các mắt xích "mềm" như phát triển mô hình AI, hệ sinh thái dữ liệu hay phần mềm nền tảng, sự hiện diện của quốc gia này lại rất thấp. Trong số 20 mô hình AI hàng đầu thế giới, bao gồm GPT, Claude, Gemini và LLaMA, không có cái tên nào đến từ Đài Loan. Khi đối chiếu với các công trình đạt giải Nobel kép năm 2024, từ mạng Hopfield (Hopfield Network), lan truyền ngược (backpropagation) cho đến AlphaFold, cả ba hướng nghiên cứu này đều có khoảng cách rất xa so với ngành công nghiệp của Đài Loan.
 
-## Lo lắng: Khoảng trống phần mềm của đế chế phần cứng
+Nguyên nhân là một phiên bản mới của vấn đề cũ. Khi mức lương hàng năm của các kỹ sư TSMC có thể vượt quá NT$2 triệu, các startup phần mềm rất khó để cạnh tranh giành lấy nhân tài hàng đầu. Việc Google, Microsoft và NVIDIA thiết lập các trung tâm nghiên cứu tại Đài Loan đã tạo ra hiệu ứng "hút máu" mạnh mẽ về cả mức lương lẫn phúc lợi. Lựa chọn ưu tiên của một sinh viên tốt nghiệp khoa Khoa học máy tính tại Đại học Quốc gia Đài Loan (NTU) thường là các tập đoàn nước ngoài hoặc bộ phận IT của TSMC, thay vì gia nhập một startup AI nội địa.
 
-Phía sau những con số lấp lánh, phát triển AI của Đài Loan có một vấn đề cơ cấu: sự mất cân bằng nghiêm trọng giữa phần cứng và phần mềm.
+Thách thức căn bản hơn nằm ở dữ liệu. Giá trị của mô hình AI đến từ dữ liệu huấn luyện, trong khi lượng dữ liệu chất lượng cao bằng tiếng Trung phồn thể là cực kỳ nhỏ bé so với tiếng Anh hoặc tiếng Trung giản thể. Lượng văn bản được tạo ra từ 23 triệu dân của Đài Loan tự nhiên không thể sánh bằng thế giới nói tiếng Anh hay Trung Quốc đại lục. Dự án TAIDE đang nỗ lực giải quyết vấn đề này, nhưng sự yếu thế về quy mô dữ liệu mang tính chất cấu trúc.
 
-Đài Loan sản xuất chín mươi phần trăm máy chủ AI toàn cầu và hầu hết chip AI, nhưng ở những khía cạnh "mềm" như phát triển mô hình AI, hệ sinh thái dữ liệu, phần mềm nền tảng, có mặt rất yếu. Hai mươi mô hình AI hàng đầu toàn cầu, bao gồm GPT, Claude, Gemini, LLaMA, không có cái nào đến từ Đài Loan. So sánh lại công việc được trao giải Nobel kép năm 2024, từ Hopfield Network, backpropagation tới AlphaFold, ba đường này đều cách xa ngành công nghiệp Đài Loan.
-
-Lý do là phiên bản mới của vấn đề cũ. Khi kỹ sư TSMC lương năm có thể vượt qua hai triệu đô la Đài Loan, startup phần mềm rất khó tranh giành được tài năng hàng đầu. Google, Microsoft, NVIDIA thiết lập trung tâm R&D tại Đài Loan, hình thành hiệu ứng hút mạnh trong lương bổng và phúc lợi. Học sinh tốt nghiệp Đài Loan về Khoa học máy tính lựa chọn đầu tiên, thường là công ty nước ngoài hoặc TSMC IT, chứ không phải gia nhập một startup AI bản địa.
-
-Thách thức thêm sâu xa hơn nữa là dữ liệu. Giá trị của mô hình AI đến từ dữ liệu huấn luyện, và lượng dữ liệu tiếng Trung phức tạp chất lượng cao, so với tiếng Anh hoặc tiếng Trung đơn giản, thì lượng nhỏ hạt. Hai trăm ba mươi triệu dân của Đài Loan, khối lượng văn bản được tạo ra, thầm sẵn kém hơn thế giới tiếng Anh hoặc Trung Quốc đại lục. Kế hoạch TAIDE cố gắng giải quyết vấn đề này, nhưng nhược điểm quy mô dữ liệu là cấu trúc được xác định.
-
-Cược chân thực của Đài Loan về AI, rơi vào ứng dụng chuyên áp chứ không phải mô hình cơ sở: thay vì trực diện so tài với OpenAI hoặc Google trên mô hình phổ quát, Đài Loan lựa chọn tìm vị trí không thể thay thế được ở AI quy trình bán dẫn, AI ảnh y tế, AI an ninh mạng, NLP tiếng Trung phức tạp. Những lĩnh vực này Đài Loan có dữ liệu độc quyền và kịch bản ưu thế, người khác rất khó nhân bản.
-
----
+Canh bạc thực sự của AI Đài Loan nằm ở các ứng dụng chuyên biệt (vertical applications) thay vì các mô hình nền tảng (foundation models): Thay vì đối đầu trực diện với OpenAI hay Google trên các mô hình tổng quát, Đài Loan chọn tìm kiếm vị thế không thể thay thế trong các lĩnh vực như AI cho quy trình bán dẫn, AI trong chẩn đoán hình ảnh y tế, AI về an ninh mạng và xử lý ngôn ngữ tự nhiên (NLP) tiếng Trung phồn thể. Tại những lĩnh vực này, Đài Loan sở hữu lợi thế độc đáo về dữ liệu và kịch bản ứng dụng thực tế mà đối thủ rất khó sao chép.
 
 ## Lựa chọn AI của một hòn đảo
 
-Năm 2026, Đài Loan đứng ở vị trí độc nhất vô nhị: nó chưa bao giờ như vậy không thể thiếu trong chuỗi cung ứng phần cứng AI, nhưng vẫn còn chu vi trong hệ sinh thái phần mềm AI.
+Đài Loan vào năm 2026 đang đứng ở một vị thế độc nhất: quốc gia này chưa bao giờ trở nên không thể thiếu như hiện nay trong chuỗi cung ứng phần cứng AI, nhưng lại vẫn đang ở bên lề trong hệ sinh thái phần mềm AI.
 
-Điều này không hoàn toàn là xấu. Lịch sử cho thấy, mô hình thành công của Đài Loan luôn là "không làm thương hiệu, mà làm thương hiệu phía sau thương hiệu". Mô hình gia công thuần túy được phát minh bởi Morris Chang năm 1987, khiến TSMC trở thành doanh nghiệp top mười giá trị thị trường toàn cầu. Hôm nay, logic tương tự lại diễn ra trong ngành công nghiệp máy chủ AI: Foxconn không làm mô hình AI, nhưng toàn bộ mô hình AI toàn cầu chạy trên máy chủ Foxconn lắp ráp.
+Đây không hoàn toàn là một điều xấu. Trong lịch sử, mô hình thành công của Đài Loan luôn là "không làm thương hiệu, mà làm thương hiệu đứng sau các thương hiệu". Mô hình thuần gia công do Morris Chang (Trương Trung Mưu) phát minh vào năm 1987 đã đưa TSMC trở thành một trong mười doanh nghiệp có giá trị vốn hóa lớn nhất thế giới. Ngày nay, logic tương tự đang lặp lại trong ngành công nghiệp máy chủ AI: Foxconn không làm mô hình AI, nhưng mọi mô hình AI trên thế giới đều chạy trên các máy chủ do Foxconn lắp ráp.
 
-Nhưng quy tắc trò chơi thời AI có thể khác. Khi trọng tâm giá trị trượt từ phần cứng sang phần mềm và dữ liệu, khoảng lợi nhuận chỉ làm gia công sẽ bị nén. Hai ngày Nobel năm 2024 trao giải cho những người là phần mềm. Hopfield viết của là mô hình toán học, Hinton viết của là thuật toán huấn luyện, Hassabis viết của là phương pháp giải quyết sinh vật học. Công việc này tất cả chạy trên phần cứng Đài Loan sản xuất, nhưng cúp không được trao cho phần cứng.
+Tuy nhiên, quy tắc trò chơi trong kỷ nguyên AI có thể sẽ khác. Khi trọng tâm giá trị trượt từ phần cứng sang phần mềm và dữ liệu, biên lợi nhuận của việc chỉ làm gia công sẽ bị thu hẹp. Hai giải Nobel được trao vào năm 2024 đều dành cho những người ở tầng phần mềm. Hopfield viết về các mô hình toán học, Hinton viết về thuật toán huấn luyện, còn Hassabis viết về phương pháp giải quyết các bài toán sinh học. Tất cả những công trình này đều chạy trên nền tảng phần cứng do Đài Loan sản xuất, nhưng giải thưởng không được trao cho phần cứng.
 
-Đài Loan cần trên nền cơ sở chiều haut phần cứng nối dài ra khả năng phần mềm và dữ liệu: phần cứng vẫn là đáy, lớp giá trị mới xếp chồng lên trên. TAIDE là một cố gắng, CyCraft là một cố gắng, Taiwan AI Labs là một cố gắng. Điểm chung của chúng là: không đuổi theo "AI toàn cầu lớn nhất", mà là "AI hiểu rõ Đài Loan nhất".
+Đài Loan cần phải nuôi dưỡng năng lực về phần mềm và dữ liệu dựa trên nền tảng bá quyền phần cứng: phần cứng vẫn là khung gầm, còn các tầng giá trị mới sẽ được chồng lên trên đó. TAIDE là một sự thử nghiệm, CyCraft là một sự thử nghiệm, Taiwan AI Labs cũng là một sự thử nghiệm. Điểm chung của chúng là: không theo đuổi việc tạo ra "AI lớn nhất thế giới", mà là tạo ra "AI hiểu Đài Loan nhất".
 
-Bốn mươi hai năm trước, khi Hopfield viết 12 trang giấy đó ở Princeton, không ai biết điều này sẽ trở thành nền tảng toán học mô hình bộ nhớ con người ngày hôm nay. Năm mươi năm trước, khi Anfinsen nói trong bài diễn thuyết Nobel giả thuyết gấp protein, không ai dự tính phải chờ tới chiều chiều năm 2020 một nhóm người London mới mở nó. Thang thời gian của nghiên cứu cơ bản, dài hơn mỗi Computex.
+42 năm trước, khi Hopfield viết 12 trang giấy đó tại Princeton, không ai biết rằng nó sẽ trở thành nền tảng toán học cho mô hình trí nhớ của nhân loại ngày nay. 50 năm trước, khi Anfinsen đưa ra giả thuyết về sự gấp cuộn protein trong bài diễn văn Nobel, không ai dự đoán được rằng phải đợi đến một buổi chiều năm 2020, một nhóm người tại London mới giải mã được nó. Quy mô thời gian của nghiên cứu cơ bản còn dài hơn cả mỗi kỳ Computex.
 
-Bữa ăn chợ đêm Ninh Hạ, là vị trí Đài Loan tích lũy được sau 42 năm. Trận chiến kế tiếp ở đâu — không ở trước quầy sò nướng, mà ở liệu Đài Loan có dũng cảm để cho một sinh viên đang ngồi viết code trong ký túc xá Đại học Quốc gia Đài Loan hai ba mươi năm sau nhận được một Giải Nobel thuộc về hòn đảo này hay không.
+Bữa ăn tại chợ đêm Ninh Hạ chính là vị thế được tích lũy trong suốt 42 năm qua của Đài Loan. Trận chiến tiếp theo nằm ở đâu — không phải ở trước sạp bánh hàu (o-a-chien), mà là liệu Đài Loan có đủ dũng khí để một sinh viên đang viết mã trong ký túc xá Đại học Quốc gia Đài Loan (NTU) có thể giành được giải Nobel thuộc về hòn đảo này sau hai, ba mươi năm nữa hay không.
 
 ---
 
-## Nguồn hình ảnh
+**Đọc thêm**:
 
-Bài viết sử dụng 4 hình ảnh thuộc phạm vi công cộng / cấp phép CC, tất cả đều được lưu trữ trong `public/article-images/technology/` để tránh liên kết nóng đến máy chủ nguồn:
+- [Sự trỗi dậy của quốc đảo AI: Khung chính sách trí tuệ nhân tạo của Đài Loan](/vi/technology/ai-development-in-taiwan) — Tổng quan về khung chính sách: Kế hoạch hành động AI hai giai đoạn, năm lĩnh vực chiến lược, và Luật Trí tuệ nhân tạo dự kiến thông qua lần ba vào cuối năm 2025.
+- [Ngành công nghiệp trí tuệ nhân tạo](/vi/technology/artificial-intelligence-industry) — Về phía doanh nghiệp: Các ngành như y tế, sản xuất, tài chính... ứng dụng AI vào thực tế như thế nào.
+- [Taiwan AI Labs](/vi/technology/taiwan-ai-labs) — Hành trình trọn vẹn của Du Yì-jǐn (Đỗ Dịch Cẩn) từ PTT đến AI Labs, cùng với mô hình tiếng Trung phồn thể cấp doanh nghiệp FedGPT.
+- [TAIDE: 7 tỷ tham số đối đầu 175 tỷ tham số, tại sao Đài Loan vẫn phải tự làm mô hình ngôn ngữ](/technology/TAIDE) — Bản đầy đủ của phần nói về TAIDE trong bài viết này: Cách kế hoạch được khởi động, các phiên bản mô hình qua từng giai đoạn, cũng như hai rào cản về năng lực tính toán và dữ liệu.
+- [Trường học Trí tuệ nhân tạo Đài Loan](/vi/technology/taiwan-ai-academy) — Cuộc điện thoại chưa gọi xong, cùng với "trường quân sự AI" được thành lập từ nguồn vốn huy động dân sự 180 triệu Đài đô la của Trần Thăng Vĩ (Chen Sheng-wei): Lịch sử đào tạo tài năng với hơn mười nghìn cựu học viên sau tám năm.
+- [Đời sống AI tại Đài Loan](/vi/technology/taiwan-ai-in-daily-life) — Ghi chép thực tế về việc AI tạo sinh đi vào đời sống hàng ngày tại Đài Loan, từ quan sát các kịch bản như gọi món tại cửa hàng tiện lợi đến thẩm định theo lô của Cơ quan Bảo hiểm Y tế.
+- [Doanh nghiệp Đài Loan: TSMC](/vi/economy/tsmc) — Đứng đầu thế giới về gia công đúc chip, cốt lõi trong sản xuất chip AI, từ mô hình thuần gia công của Morris Chang đến câu chuyện về đóng gói tiên tiến.
+- [Ngành công nghiệp bán dẫn](/vi/technology/taiwan-semiconductor-industry) — Từ thiết kế IC đến đóng gói và kiểm thử, toàn cảnh hệ sinh thái bán dẫn Đài Loan.
+- [Phát triển ngành an ninh mạng Đài Loan](/vi/technology/taiwan-cybersecurity-industry-development) — Áp lực địa chính trị đã thúc đẩy sự hình thành của ngành an ninh mạng AI tầm cỡ châu Á - Thái Bình Dương như thế nào.
 
-- [Estructura tridimensional de la proteïna CBLN1 per AlphaFold amb codificació rainbow](https://commons.wikimedia.org/wiki/File:Estructura_tridimensional_de_la_prote%C3%AFna_CBLN1_per_AlphaFold_amb_codificaci%C3%B3_rainbow.png) — ảnh chính, cấu trúc dự đoán protein CBLN1 của AlphaFold, mã hóa màu rainbow từ đầu N đến C. Ảnh: BQUB25-UPoch (tác phẩm riêng, AlphaFold + PyMOL), 15/11/2025, CC BY 4.0.
-- [Geoffrey E. Hinton, 2024 Nobel Prize Laureate in Physics (3x4 cropped)](<https://commons.wikimedia.org/wiki/File:Geoffrey%5FE.%5FHinton,%5F2024%5FNobel%5FPrize%5FLaureate%5Fin%5FPhysics%5F(3x4%5Fcropped).jpg>) — ảnh nội dung, chân dung chính thức của Geoffrey E. Hinton trong tuần trao giải Nobel 2024. Ảnh: Arthur Petron, 08/12/2024, CC BY-SA 4.0.
-- [John J. Hopfield, 2024 Nobel Prize Laureate in Physics 1 (cropped)](<https://commons.wikimedia.org/wiki/File:John_J._Hopfield,_2024_Nobel_Prize_Laureate_in_Physics_1_(cropped).jpg>) — ảnh nội dung, chân dung chính thức của John J. Hopfield trong tuần trao giải Nobel 2024. Ảnh: Arthur Petron, 08/12/2024, CC BY-SA 4.0.
-- [TSMC Fab 5](https://commons.wikimedia.org/wiki/File:TSMC_Fab_5.jpg) — ảnh nội dung, nhà máy TSMC Fab 5 tại Tân Trúc, hiện trường sản xuất chip AI. Ảnh: Wikimedia Commons (bản sao lưu sẵn có).
+---
+
+## Nguồn ảnh
+
+Bài viết này sử dụng 4 hình ảnh thuộc phạm vi công cộng / được cấp phép CC, tất cả đã được lưu trữ tại `public/article-images/technology/` để tránh liên kết trực tiếp (hotlinking) tới máy chủ nguồn:
+
+- [Estructura tridimensional de la proteïna CBLN1 per AlphaFold amb codificació rainbow](https://commons.wikimedia.org/wiki/File:Estructura_tridimensional_de_la_prote%C3%AFna_CBLN1_per_AlphaFold_amb_codificaci%C3%B3_rainbow.png) — ảnh bìa, cấu trúc dự đoán của protein CBLN1 bởi AlphaFold, mã hóa màu cầu vồng từ đầu N đến đầu C. Ảnh: BQUB25-UPoch (tác phẩm tự thực hiện, AlphaFold + PyMOL), 15-11-2025, CC BY 4.0.
+- [Geoffrey E. Hinton, 2024 Nobel Prize Laureate in Physics (3x4 cropped)](<https://commons.wikimedia.org/wiki/File:Geoffrey%5FE.%5FHinton,%5F2024%5FNobel%5FPrize%5FLaureate%5Fin%5FPhysics%5F(3x4%5Fcropped).jpg>) — ảnh minh họa, chân dung chính thức của ông Hinton trong Tuần lễ Nobel 2024. Ảnh: Arthur Petron, 08-12-2024, CC BY-SA 4.0.
+- [John J. Hopfield, 2024 Nobel Prize Laureate in Physics 1 (cropped)](<https://commons.wikimedia.org/wiki/File:John_J._Hopfield,_2024_Nobel_Prize_Laureate_in_Physics_1_(cropped).jpg>) — ảnh minh họa, chân dung chính thức của ông Hopfield trong Tuần lễ Nobel 2024. Ảnh: Arthur Petron, 08-12-2024, CC BY-SA 4.0.
+- [TSMC Fab 5](https://commons.wikimedia.org/wiki/File:TSMC_Fab_5.jpg) — ảnh minh họa, nhà máy Fab 5 của TSMC tại Tân Trúc, hiện trường vật lý của việc gia công chip AI. Ảnh: Wikimedia Commons (đã có trong bộ nhớ đệm).
+
+---
 
 ## Tài liệu tham khảo
 
-[^1]: [Tom's Hardware: Semiconductor legends take a stroll in a Taiwanese night market](https://www.tomshardware.com/tech-industry/semiconductor-legends-take-a-stroll-in-a-taiwanese-night-market-nvidia-tsmc-mediatek-and-quanta-heads-seen-eating-dinner) — Báo cáo về Chợ đêm Ninh Hạ ngày 29 tháng 5 năm 2024, ghi lại cảnh Hoàng Nhân Tuân (Jensen Huang), Trương Trung Mưu (Morris Chang), Lâm Bách Lý (Peter Lin), và Thái Lực Hành (Cai Li-hing) dùng bữa cùng bàn.
+[^1]: [Tom's Hardware: Những huyền thoại bán dẫn dạo bước tại chợ đêm Đài Loan](https://www.tomshardware.com/tech-industry/semiconductor-legends-take-a-stroll-in-a-taiwanese-night-market-nvidia-tsmc-mediatek-and-quanta-heads-seen-eating-dinner) — Báo cáo phong cảnh chợ đêm Ninh Hạ ngày 29 tháng 5 năm 2024, ghi lại hình ảnh Jensen Huang, Morris Chang, Byron Lin và Li-Cheng Tsai cùng ngồi ăn chung bàn.
 
-[^2]: [Taiwan News: Nvidia CEO calls Taiwan 'one of the most important countries in the world'](https://www.taiwannews.com.tw/news/5880054) — Phát biểu công khai của Hoàng Nhân Tuân tại Đài Loan ngày 30/05/2024.
+[^2]: [Taiwan News: CEO Nvidia gọi Đài Loan là 'một trong những quốc gia quan trọng nhất thế giới'](https://www.taiwannews.com.tw/news/5880054) — Những phát ngôn công khai của Jensen Huang trong chuyến thăm Đài Loan vào ngày 30-05-2024.
 
-[^3]: [Wikipedia: Jensen Huang](https://en.wikipedia.org/wiki/Jensen_Huang) — Tài liệu tiểu sử về Hoàng Nhân Tuân, sinh năm 1963 tại Đài Bắc, lớn lên ở Đài Nam và di cư sang Mỹ năm 9 tuổi.
+[^3]: [Wikipedia: Jensen Huang](https://en.wikipedia.org/wiki/Jensen_Huang) — Thông tin tiểu sử về việc Jensen Huang sinh năm 1963 tại Đài Bắc, có tuổi thơ tại Đài Nam và di cư sang Hoa Kỳ năm 9 tuổi.
 
-[^4]: [Klover.ai: TSMC AI Fabricating Dominance](https://www.klover.ai/tsmc-ai-fabricating-dominance-chip-manufacturing-leadership-ai-era/) — Tất cả các GPU tiên tiến của NVIDIA (A100, H100, dòng Blackwell) đều được TSMC sản xuất theo hợp đồng. Xem
+[^4]: [Klover.ai: TSMC AI Fabricating Dominance](https://www.klover.ai/tsmc-ai-fabricating-dominance-chip-manufacturing-leadership-ai-era/) — Tất cả các dòng GPU tiên tiến của NVIDIA (A100, H100, dòng Blackwell) đều do TSMC gia công sản xuất. Tham khảo
 
-[^5]: [SQ Magazine: AI Chip Statistics 2025](https://sqmagazine.co.uk/ai-chip-statistics/) — Nguồn dữ liệu thị phần doanh thu wafer của TSMC năm 2025 là 72%; xem thêm báo cáo cùng kỳ của Motley Fool.
+[^5]: [SQ Magazine: Thống kê chip AI năm 2025](https://sqmagazine.co.uk/ai-chip-statistics/) — Nguồn dữ liệu về thị phần doanh thu đúc wafer của TSMC đạt 72% vào năm 2025; xem thêm báo cáo cùng kỳ từ Motley Fool.
 
-[^6]: [PatentPC: The AI Chip Market Explosion](https://patentpc.com/blog/the-ai-chip-market-explosion-key-stats-on-nvidia-amd-and-intels-ai-dominance) — Nguồn dữ liệu về thị phần GPU AI của NVIDIA là 86%.
+[^6]: [PatentPC: Sự bùng nổ của thị trường chip AI](https://patentpc.com/blog/the-ai-chip-market-explosion-key-stats-on-nvidia-amd-and-intels-ai-dominance) — Nguồn dữ liệu về thị phần GPU AI của NVIDIA đạt 86%.
 
-[^7]: [Tech-Now: Taiwan Leads Global AI Server Shift, Surpassing iPhones in 2025](https://tech-now.io/en/blogs/taiwans-ai-server-revolution-how-foxconn-and-odms-redefined-global-tech-leadership-in-2025) — Dữ liệu xuất hàng máy chủ AI toàn cầu của Foxconn, Wistron và Quanta đạt 90%.
+[^7]: [Tech-Now: Đài Loan dẫn đầu sự chuyển dịch máy chủ AI toàn cầu, vượt qua iPhone vào năm 2025](https://tech-now.io/en/blogs/taiwans-ai-server-revolution-how-foxconn-and-odms-redefined-global-tech-leadership-in-2025) — Dữ liệu về việc Foxconn, Quanta và Wistron chiếm 90% lượng xuất xưởng máy chủ AI toàn cầu.
 
-[^8]: [DigiTimes: Foxconn, Wistron, Quanta to sustain trillion-dollar revenue on AI server in 2026](https://www.digitimes.com/news/a20260109PD249/revenue-ai-server-foxconn-wistron-quanta.html) — Báo cáo về việc doanh thu hàng năm của ba công ty ODM vượt ngưỡng nghìn tỷ đô la và máy chủ AI vượt qua thiết bị tiêu dùng.
+[^8]: [DigiTimes: Foxconn, Wistron, Quanta sẽ duy trì doanh thu nghìn tỷ đô la nhờ máy chủ AI vào năm 2026](https://www.digitimes.com/news/a20260109PD249/revenue-ai-server-foxconn-wistron-quanta.html) — Báo cáo dữ liệu về việc ba nhà ODM có doanh thu hàng năm vượt ngưỡng nghìn tỷ, với mảng máy chủ AI vượt qua điện tử tiêu dùng.
 
-[^9]: [36Kr: Who Will Divide Up the CoWoS Production Capacity in 2026?](https://eu.36kr.com/en/p/3580962946874242) — Dữ liệu về nhu cầu wafer CoWoS của NVIDIA là 595 nghìn tấm, chiếm 60% toàn cầu.
+[^9]: [36Kr: Ai sẽ chia nhau năng lực sản xuất CoWoS vào năm 2026?](https://eu.36kr.com/en/p/3580962946874242) — Dữ liệu về nhu cầu tấm wafer CoWoS của NVIDIA là 595.000 tấm, chiếm 60% toàn cầu.
 
-[^10]: [NVIDIA Newsroom: Foxconn Builds AI Factory in Partnership With Taiwan and NVIDIA](https://nvidianews.nvidia.com/news/foxconn-builds-ai-factory-in-partnership-with-taiwan-and-nvidia) — Dự án nhà máy AI 100MW tại Cao Hùng; xem thêm báo cáo của CNBC về công suất điện 100MW.
+[^10]: [NVIDIA Newsroom: Foxconn xây dựng nhà máy AI thông qua hợp tác với Đài Loan và NVIDIA](https://nvidianews.nvidia.com/news/foxconn-builds-ai-factory-in-partnership-with-taiwan-and-nvidia) — Dự án hợp tác nhà máy AI công suất 100MW tại Cao Hùng; xem thêm báo cáo của CNBC về công suất điện 100MW.
 
-[^11]: [Trang web chính thức Phòng thí nghiệm Trí tuệ Nhân tạo Đài Loan Về chúng tôi](https://ailabs.tw/zh/關於我們/) — Giới thiệu chính thức về Đỗ Dịch Cẩn (Du Y-chin), người sáng lập PTT vào năm 1995 tại Đại học Quốc gia Đài Loan và thành lập Taiwan AI Labs vào tháng 4 năm 2017.
+[^11]: [Trang web chính thức của Taiwan AI Labs - Về chúng tôi](https://ailabs.tw/zh/關於我們/) — Giới thiệu chính thức về việc Du Yì-jǐn (Tu Yi-jin) thành lập PTT tại Đại học Quốc gia Đài Loan năm 1995 và trở về Đài Loan sáng lập Taiwan AI Labs vào tháng 4 năm 2017.
 
-[^12]: [TechNews Khoa học Kỹ thuật: Nhân tài AI ở Đài Loan, nên đi hay nên ở? Phỏng vấn người sáng lập Phòng thí nghiệm Trí tuệ Nhân tạo Đài Loan Đỗ Dịch Cẩn](https://finance.technews.tw/2025/08/18/taiwan-ai-labs-ethan/) — Giới thiệu các dự án cốt lõi như bản ghi của Nhã Đình và y tế AI học tập liên bang.
+[^12]: [TechNews: Nhân tài AI tại Đài Loan, nên đi hay ở lại? Phỏng vấn chuyên sâu người sáng lập Taiwan AI Labs Du Yì-jǐn](https://finance.technews.tw/2025/08/18/taiwan-ai-labs-ethan/) — Giới thiệu các dự án cốt lõi như bản ghi chép của Ya-ting và AI y tế học liên kết (Federated Learning).
 
-[^13]: [Chính phủ: Hoàn thiện cơ sở hạ tầng AI Đài Loan — Xây dựng công cụ đối thoại AI đáng tin cậy TAIDE](https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/582206fe-26fc-4184-b911-aa6e4569ff3e) — Giải thích chính thức về kế hoạch TAIDE khởi động vào tháng 4 năm 2023.
+[^13]: [Hành chính viện: Hoàn thiện cơ sở hạ tầng AI Đài Loan — Xây dựng công cụ đối thoại AI đáng tin cậy TAIDE](https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/582206fe-26fc-4184-b911-aa6e4569ff3e) — Thuyết minh chính thức về việc khởi động dự án TAIDE vào tháng 4 năm 2023.
 
-[^14]: [Tạp chí Tianxia: 'Ngăn chặn sự xâm lược văn hóa AI của Trung Quốc' Mô hình ngôn ngữ lớn tiếng Trung phồn thể đầu tiên của Đài Loan, TAIDE, có thể làm gì?](https://www.cw.com.tw/article/5129076) — Báo cáo chủ đề về TAIDE, luận điểm về tính chủ thể văn hóa LLM tiếng Trung phồn thể.
+[^14]: [Thế giới tạp chí: "Ngăn chặn sự xâm lăng văn hóa AI của Trung Quốc" - Mô hình ngôn ngữ lớn tiếng Trung phồn thể đầu tiên của Đài Loan, TAIDE, có thể làm được gì?](https://www.cw.com.tw/article/5129076) — Báo cáo chuyên đề về TAIDE, nguồn lập luận về tính chủ thể văn hóa của LLM tiếng Trung phồn thể.
 
-[^15]: [Thông cáo báo chí Viện Khoa học Quốc gia: TAIDE thành công sau một năm - Hợp tác công tư thúc đẩy mô hình ngôn ngữ lớn mang đặc trưng Đài Loan](https://www.nstc.gov.tw/folksonomy/detail/dd2d9d72-8f7b-44dd-976c-438d5ce683af?l=ch) — Phát hành phiên bản thương mại TAIDE-LX-7B và phiên bản nghiên cứu 13B vào tháng 4 năm 2024.
+[^15]: [Thông cáo báo chí của NSTC: TAIDE đạt thành tựu sau một năm, hợp tác công tư cùng thúc đẩy mô hình ngôn ngữ lớn mang đặc sắc Đài Loan](https://www.nstc.gov.tw/folksonomy/detail/dd2d9d72-8f7b-44dd-976c-438d5ce683af?l=ch) — Việc phát hành phiên bản thương mại TAIDE-LX-7B và phiên bản học thuật 13B vào tháng 4 năm 2024.
 
-[^16]: [CloudInsight: Tình trạng phát triển LLM của Đài Loan năm 2026](https://cloudinsight.cc/en/blog/taiwan-llm) — Tổng quan hệ sinh thái LLM Đài Loan như TAIDE 2.0, Breeze-8B.
+[^16]: [KSC: TAIDE đạt thành tựu sau một năm, hợp tác công tư cùng thúc đẩy mô hình ngôn ngữ lớn mang đặc sắc Đài Loan](https://www.nstc.gov.tw/folksonomy/detail/dd2d9d72-8f7b-44dd-976c-438d5ce683af?l=en) — Công bố thành quả vào ngày 3 tháng 5 năm 2024; hoàn thành Llama 3-TAIDE-LX-8B-Chat-Alpha1 bốn ngày sau khi Llama 3 được phát hành và công khai vào ngày 29 tháng 4.
 
-[^17]: Tương tự báo cáo CloudInsight. Các ứng dụng chi tiết như 'Thần Nông TAIDE' của Đại học Trung Khang, robot đối thoại tiếng Anh-Đài Loan của Đại học Đài Nam và mô hình TAIDE tiếng địa phương của Đại học Khoa giao Dương Minh.
+[^17]: [KSC: TAIDE đạt thành tựu sau một năm, hợp tác công tư cùng thúc đẩy mô hình ngôn ngữ lớn mang đặc sắc Đài Loan](https://www.nstc.gov.tw/folksonomy/detail/dd2d9d72-8f7b-44dd-976c-438d5ce683af?l=ch) — Các trường hợp ứng dụng được liệt kê trong buổi công bố thành quả ngày 3 tháng 5 năm 2024: Hệ thống truy xuất kiến thức nông nghiệp "Thần Nông TAIDE" của Đại học Trung Hưng, robot đối thoại "Tiếng Đài Loan" của Đại học Tainan hỗ trợ giảng dạy tiếng Đài cho học sinh tiểu học và trung học, cùng mô hình ngôn ngữ lớn TAIDE kết hợp giao diện AI giọng nói dành cho tiếng khách gia của Đại học Dương Minh Giao Thông.
 
-[^18]: [CIO Taiwan: Các công ty an ninh mạng Đài Loan ghé thăm — Aoyi Smart Technology](https://www.cio.com.tw/taiwanese-ahn-an-smart-technology/) — Chi tiết về việc Aoyi Smart liên tiếp lọt vào Gartner 7 lần và vượt qua đánh giá MITRE ATT&CK 3 lần.
+[^18]: [CIO Taiwan: Tham quan các doanh nghiệp an ninh mạng Đài Loan — AuYee Intelligence](https://www.cio.com.tw/taiwanese-ahn-an-smart-technology/) — Chi tiết về việc AuYee Intelligence bảy lần lọt vào danh sách của Gartner và ba lần vượt qua đánh giá MITRE ATT&CK.
 
-[^19]: [Trang web chính thức Aoyi Smart: Vua an ninh mạng AI ra mắt sáng tạo! Aoyi Cyber niêm yết ngày 05/02/2026](https://www.cycraft.com/news/taiwans-first-ai-cybersecurity-stock-20260205) — Thông cáo báo chí về việc niêm yết trên sàn đổi mới vào ngày 05 tháng 2 năm 2026.
+[^19]: [Website chính thức của AuYee Intelligence: Lần đầu ra mắt trên sàn Innovation! Vua an ninh mạng AI! AuYee Cyber chính thức niêm yết](https://www.cycraft.com/news/taiwans-first-ai-cybersecurity-stock-20260205) — Thông cáo báo chí về việc niêm yết trên sàn Innovation vào ngày 5 tháng 2 năm 2026.
 
-[^20]: [Viện Khoa học Quốc gia: Chiến lược nghiên cứu AI](https://www.nstc.gov.tw/folksonomy/detail/dbf8da09-22be-4ef1-8294-8832fc6e8a26?l=ch) — Khung chính sách như ngân sách 40 tỷ Đài tệ của Kế hoạch Hành động AI lần thứ nhất và xây dựng TWCC.
+[^20]: [KSC: Chiến lược nghiên cứu khoa học AI](https://www.nstc.gov.tw/folksonomy/detail/dbf8da09-22be-4ef1-8294-8832fc6e8a26?l=ch) — Khung chính sách bao gồm ngân sách 40 tỷ Đài Tân tệ cho giai đoạn một của Kế hoạch Hành động AI Đài Loan và việc xây dựng TWCC.
 
-[^21]: [Bán dẫn bay lên, Sân khấu công nghệ Trần Lương Cơ: 16 tỷ chạy AI cho Đài Loan — Tạp chí Viễn Kiến, 2017](https://www.gvm.com.tw/article/39819) — Bộ trưởng Khoa học và Công nghệ Trần Lương Cơ tuyên bố năm 2017 là năm bản lề của AI, đưa ra Chiến lược quốc gia nhỏ, chiến tranh lớn về AI vào giữa tháng 8.
+[^21]: [Bắn cung bán dẫn, đấu trường công nghệ: Trần Lương Cơ (Chen Liang-chi): Dùng 16 tỷ thúc đẩy AI Đài Loan — Tạp chí Viễn Kiến, 2017](https://www.gvm.com.tw/article/39819) — Bộ trưởng Công nghệ Trần Lương Cơ tuyên bố năm 2017 là năm khởi đầu của AI và đề xuất chiến lược "Cuộc chiến của quốc gia nhỏ trong kỷ nguyên AI" vào giữa tháng 8.
 
-[^N1]: [Thông cáo báo chí Giải Nobel Vật lý 2024](https://www.nobelprize.org/prizes/physics/2024/press-release/) — Công bố chính thức bởi Viện Khoa học Hoàng gia Thụy Điển ngày 08/10/2024. Nguyên văn: 'The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2024 to John J. Hopfield and Geoffrey Hinton 'for foundational discoveries and inventions that enable machine learning with artificial neural networks.''. Giải thưởng là 11 triệu Krone Thụy Điển, chia đều cho hai người.
+[^22]: [Luật Cơ bản về Trí tuệ Nhân tạo được Hạ viện thông qua lần ba, KSC là cơ quan quản lý chủ chốt — TechNews, 23-12-2025](https://technews.tw/2025/12/23/artificial-intelligence-basic-law/) — Luật Cơ bản về Trí tuệ Nhân tạo đã được Hạ viện thông qua ở lần đọc thứ ba vào ngày 23 tháng 12 năm 2025, với cơ quan quản lý trung ương là KSC.
 
-[^N2]: [Thông cáo báo chí Giải Nobel Hóa học 2024](https://www.nobelprize.org/prizes/chemistry/2024/press-release/) — Công bố ngày 09/10/2024. Giải thưởng là 11 triệu Krone Thụy Điển, David Baker nhận một nửa 'cho thiết kế protein bằng máy tính', Demis Hassabis và John Jumper chia sẻ phần còn lại 'cho dự đoán cấu trúc protein'.
+[^N1]: [Thông cáo báo chí giải Nobel Vật lý 2024](https://www.nobelprize.org/prizes/physics/2024/press-release/) — Công bố chính thức bởi Viện Hàn lâm Khoa học Hoàng gia Thụy Điển vào ngày 8 tháng 10 năm 2024. Nguyên văn: "The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2024 to John J. Hopfield and Geoffrey Hinton 'for foundational discoveries and inventions that enable machine learning with artificial neural networks.'" Giải thưởng trị giá 11 triệu Kroner Thụy Điển, chia đều cho hai người.
+
+[^N2]: [Thông cáo báo chí giải Nobel Hóa học 2024](https://www.nobelprize.org/prizes/chemistry/2024/press-release/) — Công bố vào ngày 9 tháng 10 năm 2024. Giải thưởng trị giá 11 triệu Kroner Thụy Điển, David Baker nhận một nửa "vì thiết kế protein bằng tính toán", Demis Hassabis và John Jumper chia sẻ nửa còn lại "vì dự đoán cấu trúc protein".
 
 [^N3]: [PNAS, 79(8), 2554-2558](https://www.pnas.org/doi/10.1073/pnas.79.8.2554) — Hopfield, J. J. (1982). "Neural networks and physical systems with emergent collective computational abilities."
 
@@ -315,32 +317,32 @@ Bài viết sử dụng 4 hình ảnh thuộc phạm vi công cộng / cấp ph�
 
 [^N5]: [NeurIPS 2012 / NIPS Proceedings](https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html) — Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). "ImageNet Classification with Deep Convolutional Neural Networks."
 
-[^N6]: [PanSci Khoa học Phổ quát: Giải Nobel Vật lý 2024 - Hopfield và Hinton mở ra kỷ nguyên máy học bằng mạng thần kinh nhân tạo](https://pansci.asia/archives/378242) — Đối tác tuyển chọn nội dung theo MOU ngày 05/05/2026. Bao gồm bối cảnh đề xuất Mạng lưới Hopfield, phép loại suy spin glass, số lần trích dẫn bài báo và mối liên hệ toán học với học sâu hiện đại.
+[^N6]: [PanSci: Giải Nobel Vật lý 2024 — Hopfield và Hinton đã mở ra kỷ nguyên học máy của mạng thần kinh nhân tạo](https://pansci.asia/archives/378242) — Đối tác biên tập nội dung theo MOU ngày 05-05-2026. Nội dung bao gồm bối cảnh đề xuất Mạng Hopfield, sự ví von với spin glass, số lượng trích dẫn luận văn tích lũy và mối liên hệ toán học với học sâu đương đại.
 
-[^N7]: [The Guardian: Nobel physics prize 2024 winner John Hopfield warns of AI dangers](https://www.theguardian.com/science/2024/oct/08/nobel-prize-physics-2024-john-hopfield-geoffrey-hinton-ai-machine-learning) — Báo cáo phỏng vấn điện thoại Giải Nobel Vật lý 2024 ngày 08/10/2024, nơi Hopfield và Hinton cùng đưa ra cảnh báo về rủi ro của AI.
+[^N7]: [The Guardian: Người đoạt giải Nobel Vật lý 2024 John Hopfield cảnh báo về những nguy hiểm của AI](https://www.theguardian.com/science/2024/oct/08/nobel-prize-physics-2024-john-hopfield-geoffrey-hinton-ai-machine-learning) — Báo cáo phỏng vấn qua điện thoại về giải Nobel Vật lý năm 2024, Hopfield và Hinton cùng đưa ra cảnh báo về rủi ro của AI vào cùng ngày.
 
-[^N8]: [Wikipedia: Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton) — Hinton sinh ngày 06/12/1947 tại Wombwellton, London, gia nhập Google vào tháng 3 năm 2013 sau khi DNNresearch được mua lại với giá 44 triệu USD.
+[^N8]: [Wikipedia: Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton) — Hinton sinh ngày 6 tháng 12 năm 1947 tại Wimbledon, London; sau khi Google mua lại DNNresearch với giá 44 triệu USD vào tháng 3 năm 2013, ông đã gia nhập Google.
 
-[^N9]: [BBC News: AI 'godfather' Geoffrey Hinton warns of dangers as he quits Google](https://www.bbc.com/news/world-us-canada-65452940) — Hinton bày tỏ lo ngại về rủi ro của AI với BBC sau khi rời Google ngày 01/05/2023. Nguyên văn: 'I left so that I could talk about the dangers of AI without considering how this impacts Google', 'a part of me now regrets my life's work'. Chi tiết phỏng vấn NYT cùng thời cũng được trích dẫn trong báo cáo này.
+[^N9]: [BBC News: 'Cha đẻ' AI Geoffrey Hinton cảnh báo về những nguy hiểm khi rời bỏ Google](https://www.bbc.com/news/world-us-canada-65452940) — Ngày 01/05/2023, sau khi rời Google, Hinton đã bày tỏ lo ngại với BBC về rủi ro của AI. Nguyên văn: "Tôi rời đi để có thể nói về những mối nguy hiểm của AI mà không phải cân nhắc việc điều này ảnh hưởng đến Google như thế nào", "một phần trong tôi hiện đang hối tiếc về công trình cả đời mình". Các chi tiết phỏng vấn từ NYT cùng thời điểm cũng được trích dẫn trong báo cáo này.
 
-[^N10]: [Nature: AI scientist Geoffrey Hinton wins Nobel prize for physics](https://www.nature.com/articles/d41586-024-03213-8) — Mô tả chi tiết của Nature về buổi trao giải và cuộc phỏng vấn điện thoại với Hinton.
+[^N10]: [Nature: Nhà khoa học AI Geoffrey Hinton giành giải Nobel Vật lý](https://www.nature.com/articles/d41586-024-03213-8) — Bài viết chi tiết của Nature về lễ trao giải Nobel Vật lý 2024 và cuộc phỏng vấn qua điện thoại với Hinton.
 
-[^N11]: [Wikipedia: Lịch sử kinh tế Đài Loan](https://en.wikipedia.org/wiki/Economic_history_of_Taiwan) — Dữ liệu GDP Đài Loan năm 1986; Khu công nghệ Hsinchu được thành lập vào tháng 12 năm 1980.
+[^N11]: [Wikipedia: Lịch sử kinh tế Đài Loan](https://en.wikipedia.org/wiki/Economic_history_of_Taiwan) — Dữ liệu GDP của Đài Loan năm 1986; Khu Khoa học Tân Trúc được thành lập vào tháng 12 năm 1980.
 
-[^N12]: [Science, 181(4096), 223-230](https://www.science.org/doi/10.1126/science.181.4096.223) — Anfinsen, C. B. (1973). "Principles that govern the folding of protein chains."
+[^N12]: [Science, 181(4096), 223-230](https://www.science.org/doi/10.1126/science.181.4096.223) — Anfinsen, C. B. (1973). "Các nguyên tắc chi phối sự gấp cuộn của chuỗi protein."
 
-[^N13]: [Nature: 'It will change everything': DeepMind's AI makes gigantic leap in solving protein structures](https://www.nature.com/articles/d41586-020-03348-4) — Báo cáo kết quả CASP14 ngày 30/11/2020, AlphaFold 2 có giá trị trung bình GDT là 92.4, John Moult, người điều hành CASP, nhận xét 'theo một nghĩa nào đó vấn đề đã được giải quyết'.
+[^N13]: [Nature: 'Nó sẽ thay đổi mọi thứ': AI của DeepMind có bước tiến khổng lồ trong việc giải quyết cấu trúc protein](https://www.nature.com/articles/d41586-020-03348-4) — Báo cáo kết quả công bố từ CASP14 vào ngày 30 tháng 11 năm 2020, với chỉ số trung vị GDT của AlphaFold 2 đạt 92.4; người tổ chức CASP John Moult nhận xét "theo một nghĩa nào đó, vấn đề đã được giải quyết".
 
-[^N14]: [DeepMind: AlphaFold reveals the structure of the protein universe](https://www.deepmind.com/blog/alphafold-reveals-the-structure-of-the-protein-universe) — Công bố ngày 28/07/2022 về Cơ sở dữ liệu Cấu trúc Protein AlphaFold bao gồm 1 triệu loài và khoảng 200 triệu cấu trúc protein.
+[^N14]: [DeepMind: AlphaFold hé lộ cấu trúc của vũ trụ protein](https://www.deepmind.com/blog/alphafold-reveals-the-structure-of-the-protein-universe) — Ngày 28 tháng 7 năm 2022, thông báo Cơ sở dữ liệu Cấu trúc Protein AlphaFold đã bao phủ 1 triệu loài và khoảng 200 triệu cấu trúc protein.
 
-[^N15]: [Abramson, J., Adler, J., Dunger, J. et al. (2024). Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature 630, 493-500](https://www.nature.com/articles/s41586-024-07487-w) — AlphaFold 3 được công bố ngày 08/05/2024, mở rộng dự đoán tương tác protein với DNA / RNA / ligand / phức hợp ion.
+[^N15]: [Abramson, J., Adler, J., Dunger, J. et al. (2024). Dự đoán chính xác cấu trúc của các tương tác phân tử sinh học với AlphaFold 3. Nature 630, 493-500](https://www.nature.com/articles/s41586-024-07487-w) — AlphaFold 3 được công bố vào ngày 8 tháng 5 năm 2024, mở rộng khả năng dự đoán sang các phức hợp protein với DNA / RNA / ligand / ion.
 
-[^N16]: [Wikipedia: Demis Hassabis](https://en.wikipedia.org/wiki/Demis_Hassabis) — Hassabis bắt đầu chơi cờ vua từ năm 4 tuổi, cùng Peter Molyneux phát triển 'Theme Park' vào năm 17 tuổi (1994), thành lập DeepMind tại London năm 2010 và được Google mua lại với giá khoảng 400 triệu bảng Anh vào năm 2014.
+[^N16]: [Wikipedia: Demis Hassabis](https://en.wikipedia.org/wiki/Demis_Hassabis) — Hassabis bắt đầu chơi cờ vua từ năm 4 tuổi; năm 17 tuổi (1994) cùng Peter Molyneux phát triển trò chơi "Theme Park"; thành lập DeepMind tại London vào năm 2010 và được Google mua lại với giá khoảng 400 triệu bảng Anh vào năm 2014.
 
-[^N17]: [Trung tâm Nghiên cứu Bộ gen Viện Hàn lâm Khoa học Trung Quốc](https://www.genomics.sinica.edu.tw/) — Trung tâm nghiên cứu cấu trúc phân tử đường do Viện trưởng Ông Khải Huệ (2006-2016) thành lập.
+[^N17]: [Trung tâm Nghiên cứu Hệ gen thuộc Viện Nghiên cứu Trung ương Đài Loan](https://www.genomics.sinica.edu.tw/) — Trung tâm nghiên cứu cấu trúc protein phân tử đường được thành lập trong nhiệm kỳ của Viện trưởng Ông Khải Huệ (2006-2016).
 
-[^N18]: [PanSci Khoa học Phổ quát: Giải Nobel Hóa học 2024 - David Baker, Demis Hassabis, John Jumper giải mã bài toán gấp cuộn protein](https://pansci.asia/archives/378388) — Đối tác tuyển chọn nội dung theo MOU ngày 05/05/2026. Bao gồm tranh cãi về AlphaFold trong Giải Nobel Hóa học và thảo luận ranh giới ngành giữa sinh học cấu trúc và hóa học tính toán.
+[^N18]: [PanSci: Giải Nobel Hóa học 2024 — David Baker, Demis Hassabis, John Jumper giải mã bài toán khó về sự gấp cuộn protein](https://pansci.asia/archives/378388) — Đối tác điều phối nội dung theo MOU 2026-05-05. Bao gồm các tranh luận về giải Nobel Hóa học liên quan đến AlphaFold và thảo luận về ranh giới học thuật giữa sinh học cấu trúc và hóa học tính toán.
 
-[^N19]: [PanSci Khoa học Phổ quát: AlphaFold 3 dự đoán tương tác protein với các phân tử khác, nâng cấp phát triển thuốc](https://pansci.asia/archives/377917) — Đối tác tuyển chọn nội dung theo MOU ngày 05/05/2026. Phân tích ảnh hưởng của AlphaFold 3 đối với phát triển thuốc và kỹ thuật enzyme.
+[^N19]: [PanSci: AlphaFold 3 dự đoán tương tác giữa protein và các phân tử khác, nâng cấp quy trình phát triển thuốc](https://pansci.asia/archives/377917) — Đối tác điều phối nội dung theo MOU 2026-05-05. Phân tích những ảnh hưởng hạ nguồn của AlphaFold 3 đối với việc phát triển thuốc và kỹ thuật enzyme.
 
-[^N20]: [PanSci Khoa học Phổ quát: 'Bộ não nhân tạo' OI thách thức AI - Liệu mô não trong đĩa petri có thể thay thế chip silicon không?](https://pansci.asia/archives/366027) — Đối tác tuyển chọn nội dung theo MOU ngày 05/05/2026. Nghiên cứu bộ não nhân tạo của nhóm Thomas Hartung tại Johns Hopkins, là hướng tính toán thay thế ngoài con đường AI.
+[^N20]: [PanSci Phi Khoa Học: "Não nhân tạo" OI thách thức AI — Liệu mô não trong đĩa nuôi cấy có thể thay thế chip silicon?](https://pansci.asia/archives/366027) — Đối tác biên tập nội dung theo MOU 2026-05-05. Nghiên cứu về não nhân tạo của nhóm Thomas Hartung tại Đại học Johns Hopkins, đóng vai trò là một hướng tính toán thay thế ngoài lộ trình AI.
