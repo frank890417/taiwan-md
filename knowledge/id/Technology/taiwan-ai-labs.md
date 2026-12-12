@@ -1,32 +1,34 @@
 ---
 title: 'Laboratorium Kecerdasan Buatan Taiwan (Taiwan AI Labs)'
-description: 'Lembaga penelitian AI nirlaba yang didirikan oleh "Bapak PTT", Tu I-Chin (Ethan Tu), pada Maret 2017. Model open-source: TAIDE (Model Bahasa Besar Bahasa Tionghoa Tradisional), TAME, FedGPT, dengan korpus lebih dari 60 miliar token bahasa Tionghoa tradisional. Fokus pada kesehatan pintar dan pencegahan perang kognitif. Aplikasi jarak sosial COVID (Bluetooth terdesentralisasi).'
+description: "Didirikan pada Maret 2017 oleh Du Yijin, 'Bapak PTT', sebagai lembaga penelitian AI nirlaba. Bersama mitra strategis Yating Intelligence, mengembangkan model bahasa tingkat perusahaan FedGPT, dilatih dengan korpus bahasa Mandarin tradisional lebih dari 60 miliar token. Berfokus pada kecerdasan medis dan pencegahan perang kognitif. Aplikasi jarak sosial COVID (Bluetooth terdesentralisasi)."
 date: 2026-03-19
-author: 'idlccp02'
 category: 'Technology'
-subcategory: '人工智慧'
 tags:
-  - 'Kecerdasan Buatan'
-  - 'Kesehatan Pintar'
-  - 'Tu I-Chin'
-  - 'Inovasi Teknologi'
-  - 'Pencegahan Perang Informasi'
-  - 'TAIDE'
-  - 'PTT'
-readingTime: 8
+  [
+    'Kecerdasan Buatan',
+    'Kecerdasan Medis',
+    'Du Yijin',
+    'Inovasi Teknologi',
+    'Pencegahan Perang Informasi',
+    'FedGPT',
+    'PTT',
+  ]
+subcategory: '人工智慧'
+author: 'idlccp02'
+featured: true
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: true
+readingTime: 8
 translatedFrom: 'Technology/台灣人工智慧實驗室.md'
-sourceCommitSha: 'c8e5ac9ea'
-sourceContentHash: 'sha256:905a736099878754'
-sourceBodyHash: 'sha256:f134440a7453a1a5'
-translatedAt: '2026-07-18T18:59:54+08:00'
+sourceCommitSha: 'e3d1865a43'
+sourceContentHash: 'sha256:040f2785a0ba186c'
+sourceBodyHash: 'sha256:e277ffd533540e06'
+translatedAt: '2026-12-12T12:15:08.349240+00:00'
 ---
 
-# Laboratorium Kecerdasan Buatan Taiwan (Taiwan AI Labs)
+# Taiwan AI Labs
 
-> **Ringkasan 30 detik:** Laboratorium Kecerdasan Buatan Taiwan (Taiwan AI Labs) didirikan oleh "Bapak PTT", Tu I-Chin (Ethan Tu), pada Maret 2017, menjadikannya lembaga penelitian AI nirlaba pertama di Asia. [^1] Latar belakang Tu I-Chin: Pada tahun 1995, saat masih mahasiswa semester dua, ia mendirikan PTT di asrama menggunakan komputer 486; pada tahun 2006 ia bergabung dengan Microsoft; pada tahun 2012 ia masuk ke departemen AI Microsoft (deskripsi jabatan wilayah Asia Pasifik memiliki perbedaan P0⚠️). [^2] Model open-source: **TAIDE** (Model Bahasa Besar Bahasa Tionghoa Tradisional), **TAME**, dan **FedGPT** tingkat aliansi, dengan korpus lebih dari 60 miliar token bahasa Tionghoa tradisional. [^3] Bidang inti: Kesehatan pintar, pencegahan perang kognitif, Aplikasi Jarak Sosial COVID (Bluetooth terdesentralisasi). [^4]
+> **Ringkasan 30 detik:** Taiwan AI Labs didirikan oleh "Bapak PTT" Tu I-Chin pada Maret 2017, sebagai lembaga penelitian AI non-profit pertama di Asia. [^1] Latar belakang Tu I-Chin: pada 1995 saat mahasiswa tahun kedua, ia mendirikan PTT menggunakan komputer 486 di asrama; 2006 bergabung dengan Microsoft; 2012 masuk divisi AI Microsoft (deskripsi jabatan Asia-Pasifik lihat P0⚠️). [^2] Model bahasa: bersama mitra strategis Yating Intelligence mengembangkan FedGPT kelas enterprise, dilatih dengan lebih dari 60 miliar token korpus bahasa Tionghoa tradisional. [^3] Bidang inti: kesehatan cerdas, pencegahan perang kognitif, aplikasi jarak sosial COVID-19 (Bluetooth terdesentralisasi). [^4]
 
 ---
 
@@ -58,11 +60,9 @@ Taiwan dianggap sebagai salah satu wilayah yang paling parah diserang oleh infor
 
 ---
 
-## Model Bahasa Open Source: TAIDE, TAME, FedGPT
+## Model Bahasa Mandarin Tradisional: FedGPT
 
-Taiwan AI Labs meluncurkan tiga model open source terkait bahasa Tionghoa Tradisional [^3]: **TAIDE** (Trustworthy AI Dialogue Engine) adalah Model Bahasa Besar Bahasa Tionghoa Tradisional, dengan korpus pelatihan lebih dari 60 miliar token bahasa Tionghoa tradisional; **TAME** adalah model open source lainnya, kegunaannya dapat dilihat pada dokumen resmi; **FedGPT** adalah model bahasa tingkat Federated Learning, yang menekankan arsitektur privasi data. Ketiga model ini bersama-sama menjawab masalah struktural di mana korpus bahasa Tionghoa Tradisional memiliki proporsi yang sangat rendah dalam data pelatihan AI global, sehingga sulit menghindari asumsi pandangan bahasa Tionghoa Simplifikasi.
-
----
+Taiwan AI Labs bersama mitra strategis Yating Intelligence mengembangkan model bahasa tingkat perusahaan **FedGPT**, situs web resmi mencatat bahwa model ini dilatih menggunakan teknologi LLM buatan Taiwan sendiri dan korpus Mandarin Tradisional lebih dari 60 miliar token, jawaban didasarkan pada basis pengetahuan internal organisasi, dan melalui pembelajaran terpadu (federated learning) menjaga rahasia bisnis dan privasi pelanggan tetap di dalam organisasi.[^3] Tu I-Chin juga pernah memperkenalkan model bahasa open-source buatan Taiwan sendiri, TAIDE dan TAME, di pameran Nasional AI Expo for National Competitiveness perdana di Amerika Serikat, di mana TAIDE adalah proyek Dewan Ilmu Pengetahuan Nasional (NSTC) (lihat 〈[TAIDE](/technology/TAIDE)〉). Model-model ini bersama-sama menjawab masalah proporsi korpus Mandarin Tradisional yang sangat rendah dalam data pelatihan AI global, serta kesulitan struktural untuk menghindari sudut pandang default Mandarin Disederhanakan.
 
 ## Praktik Pencegahan Pandemi COVID-19
 
@@ -84,16 +84,16 @@ Selama pandemi yang dimulai pada tahun 2020, Taiwan AI Labs bekerja sama dengan 
 
 ## Referensi
 
-[^1]: [Taiwan AI Labs: Tentang Kami](https://ailabs.tw/zh/關於我們/) — Mengonfirmasi pendirian oleh Tu I-Chin pada Maret 2017, posisi sebagai lembaga penelitian AI nirlaba pertama di Asia.
-
-[^2]: [Wikipedia: Tu I-Chin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Mengonfirmasi pendirian PTT di asrama saat semester dua universitas tahun 1995 menggunakan komputer 486; bergabung dengan Microsoft tahun 2006; masuk ke departemen AI Microsoft tahun 2012 (deskripsi jabatan "Direktur Riset Wilayah Asia Pasifik" P0⚠️ memiliki perbedaan).
-
-[^3]: [Verse: Wawancara Eksklusif Tu I-Chin (TAIDE/TAME/FedGPT)](https://www.verse.com.tw/article/my-way-ethan-tu) — Mengonfirmasi nama model open source TAIDE/TAME/FedGPT; korpus TAIDE lebih dari 60 miliar token bahasa Tionghoa tradisional.
-
-[^4]: [Kementerian Kesehatan dan Kesejahteraan, Pusat Pengendalian dan Pencegahan Penyakit: Penjelasan Aplikasi Jarak Sosial Taiwan](https://www.cdc.gov.tw/) — Mengonfirmasi Aplikasi Jarak Sosial COVID-19 menggunakan teknologi Bluetooth terdesentralisasi, tidak mengumpulkan lokasi GPS.
-
-[^5]: [BNext: Tu I-Chin Kembali ke Taiwan untuk Mendirikan Lab AI](https://www.bnext.com.tw/article/44267/founder-of-ptt-ethan-tu-back-to-taiwan-to-establish-an-ai-lab) — Laporan latar belakang dan motivasi Tu I-Chin kembali ke Taiwan untuk mendirikan Taiwan AI Labs.
-
 ---
 
-_Ditulis oleh kontributor komunitas @idlccp02, diperbarui pada 2026-05-07 dengan hasil verifikasi fakta P0 (TAIDE/TAME/FedGPT/60 miliar token; hedge jabatan Microsoft Tu I-Chin)._
+_Artikel ini ditulis oleh kontributor komunitas @idlccp02, diperbarui pada 2026-05-07 dengan tambahan hasil pemeriksaan fakta P0 (hedge jabatan Du Yijin di Microsoft)._
+
+[^1]: [Taiwan AI Labs: Tentang Kami](https://ailabs.tw/zh/關於我們/) — Mengonfirmasi Du Yijin mendirikan pada Maret 2017, posisi sebagai institusi penelitian AI nirlaba pertama di Asia.
+
+[^2]: [Wikipedia: Du Yijin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Mengonfirmasi mendirikan PTT dengan komputer 486 di asrama tahun kedua kuliah 1995; masuk Microsoft 2006; masuk divisi AI Microsoft 2012 (jabatan pasti 'Direktur Penelitian Asia-Pasifik' deskripsi P0⚠️ memiliki perbedaan).
+
+[^3]: [Laboratorium Kecerdasan Buatan Taiwan: Tentang Kami](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — Milestone situs web mencatat FedGPT dilatih dengan korpus bahasa Cina tradisional lebih dari 60 miliar token, dikembangkan oleh mitra strategis Yating Intelligence, serta Du Yijin berbagi model bahasa open-source buatan Taiwan sendiri TAIDE, TAME di AI Expo AS.
+
+[^4]: [CDC Taiwan: Penjelasan Aplikasi Jarak Sosial Taiwan](https://www.cdc.gov.tw/) — Mengonfirmasi aplikasi jarak sosial COVID-19 menggunakan teknologi Bluetooth terdesentralisasi, tidak mengumpulkan lokasi GPS.
+
+[^5]: [BNext: Du Yijin Kembali ke Taiwan Mendirikan AI Lab](https://www.bnext.com.tw/article/44267/founder-of-ptt-ethan-tu-back-to-taiwan-to-establish-an-ai-lab) — Laporan latar belakang dan motivasi Du Yijin kembali ke Taiwan mendirikan Taiwan AI Labs.
