@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T03:41:47+08:00",
-    "zhCommitHead": "5294441227",
+    "lastUpdated": "2026-12-13T03:43:06+08:00",
+    "zhCommitHead": "0295c74536",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1241,
-        "fresh": 1218,
-        "stale": 10,
+        "fresh": 1219,
+        "stale": 9,
         "metadata_stale": 4,
         "missing": 9,
         "orphan": 0
@@ -75278,11 +75278,11 @@
           "sourceContentHash": "sha256:1baad3152ab15d23",
           "sourceBodyHash": "sha256:a23b59edb8a28a66",
           "translatedAt": "2026-12-12T19:27:44.925851+00:00",
-          "translationLastCommit": "7b454b70",
-          "translationLastModified": "2026-12-05T09:01:51+08:00",
+          "translationLastCommit": "0295c745",
+          "translationLastModified": "2026-12-13T03:41:48+08:00",
           "inferred": false,
           "footnoteDefs": 62,
-          "bytes": 118991,
+          "bytes": 118995,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -75356,20 +75356,18 @@
         "ru": {
           "path": "ru/Society/medical-care-act.md",
           "translatedFrom": "Society/醫療法.md",
-          "sourceCommitSha": "f968b88fb5",
-          "sourceContentHash": "sha256:65167019e1cc608b",
-          "sourceBodyHash": "sha256:3559546ba11e55b0",
-          "translatedAt": "2026-12-07T05:14:19.051138+00:00",
+          "sourceCommitSha": "4d313dbbaa",
+          "sourceContentHash": "sha256:1baad3152ab15d23",
+          "sourceBodyHash": "sha256:a23b59edb8a28a66",
+          "translatedAt": "2026-12-12T19:42:52.576708+00:00",
           "translationLastCommit": "23bfdb89",
           "translationLastModified": "2026-12-07T13:30:43+08:00",
           "inferred": false,
           "footnoteDefs": 62,
-          "bytes": 164980,
+          "bytes": 164774,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Society/medical-care-act.md",
@@ -80338,8 +80336,8 @@
           "sourceContentHash": "sha256:1b9ecbb2a3878a36",
           "sourceBodyHash": "sha256:03c7ddf0f1c105ec",
           "translatedAt": "2026-12-12T17:52:59.885238+00:00",
-          "translationLastCommit": "3f1fb157",
-          "translationLastModified": "2026-12-06T14:23:13+08:00",
+          "translationLastCommit": "0295c745",
+          "translationLastModified": "2026-12-13T03:41:48+08:00",
           "inferred": false,
           "footnoteDefs": 74,
           "bytes": 131598,

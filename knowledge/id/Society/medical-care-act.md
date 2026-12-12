@@ -43,10 +43,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/醫療法.md'
-sourceCommitSha: 'f968b88fb5'
-sourceContentHash: 'sha256:65167019e1cc608b'
-sourceBodyHash: 'sha256:3559546ba11e55b0'
-translatedAt: '2026-12-04T18:07:38.841684+00:00'
+sourceCommitSha: '4d313dbbaa'
+sourceContentHash: 'sha256:1baad3152ab15d23'
+sourceBodyHash: 'sha256:a23b59edb8a28a66'
+translatedAt: '2026-12-12T18:11:53.131092+00:00'
 ---
 
 > **Ringkasan 30 Detik**: Undang-Undang Perubatan tidak mengatur individu dokter (itu diatur dalam Undang-Undang Dokter tahun 1943), tidak mengatur pembayaran asuransi kesehatan (itu diatur dalam Undang-Undang Jaminan Kesehatan tahun 1994), melainkan mengatur bagaimana institusi seperti **rumah sakit, klinik, dan badan hukum medis** eksis, memasang iklan, serta menangani perselisihan. Teks lengkap yang terdiri dari 91 pasal diumumkan pada tahun 1986; dilakukan revisi besar pada tahun 2004 menjadi 123 pasal dengan memperkenalkan sistem "badan hukum medis"; pada tahun 2017 Pasal 82 direvisi untuk mengubah tanggung jawab pidana dokter menjadi "syarat ganda"; dan pada Mei 2026, rasio perawat-pasien dimasukkan ke dalam undang-undang. Namun, selama empat puluh tahun terakhir, realitas yang dihadapi oleh Pasal 1 yang menyatakan secara eksplisit tentang "mempromosikan pengembangan industri medis yang sehat" adalah: 83% rumah sakit dan 74% tempat tidur berasal dari sektor swasta, tingkat pengunduran diri dokter IGD dua hingga tiga kali lebih tinggi daripada di Amerika Serikat, serta gelombang pengunduran diri perawat yang masif—hingga akhirnya parlemen memasukkan rasio perawat-pasien ke dalam undang-undang saat sistem berada di ambang kehancuran.
@@ -332,17 +332,17 @@ Pada tahun 2019, pembuat konten (influencer) bernama Li Ke Tai Tai mengunggah vi
 
 Namun, sumber daya penegakan hukum tidak akan pernah bisa mengejar jumlah pelanggaran yang ada. Dalam laporan khusus mengenai distribusi tenaga medis, _The Reporter_ menunjukkan bahwa dalam tiga tahun, terdapat sekitar 300 klinik berbayar mandiri baru di seluruh Taiwan[^58], di mana kecepatan ekspansi pasar estetika medis jauh melampaui batas kemampuan tenaga inspeksi. Platform internet, Instagram, Threads, Douyin, dan Xiaohongshu—setiap media baru melahirkan variasi iklan yang baru pula. Meskipun MOHW telah beberapa kali memperbarui peraturan manajemen "Penyediaan Informasi Medis melalui Internet" pada tahun 2017 dan 2021, dalam kompetisi antara hukum dan pasar ini, hukum selalu tertinggal di belakang.
 
-## Dua Jalur Layanan Medis di Daerah Terpencil: Setiap Dokter Melayani 508 Orang vs. 10.000 Orang
+## Dualisme Layanan Medis di Daerah Terpencil: 1 Dokter Melayani 508 Orang vs. 10.000 Orang
 
-Pasal 1 ayat 2 Undang-Undang Perubatan menyatakan tentang "distribusi sumber daya medis yang wajar". Kondisi distribusi aktual dapat dilihat dari angka berikut:
+Pasal 1 Undang-Undang Perubatan mencantumkan "distribusi sumber daya medis yang wajar" sebagai tujuan legislasi. Kondisi distribusi aktual dapat dilihat melalui rangkaian angka berikut:
 
-Rata-rata nasional menunjukkan setiap dokter melayani 508 orang. Namun, di beberapa kota dan kecamatan terpencil (seperti Fuxing di Changhua, Jinsha dan Jinning di Kinmen), satu dokter harus melayani lebih dari 10.000 penduduk[^59]. Kesenjangannya mencapai **sekitar 20 kali lipat**.
+Rata-rata nasional menunjukkan satu dokter melayani 508 orang. Namun, di beberapa kota dan kecamatan terpencil (seperti Fuxing di Changhua, Jinsha dan Jinning di Kinmen), satu dokter harus melayani lebih dari 10.000 penduduk[^59]. Kesenjangan ini mencapai **sekitar 20 kali lipat**.
 
-Angka yang lebih ekstrem: Kecamatan Shitan di Kabupaten Miaoli, Kecamatan Dapu di Kabupaten Chiayi, dan Wuqiu di Kabupaten Kinmen—ketiga wilayah ini **sama sekali tidak memiliki dokter** yang bertugas[^59]. Selain itu, terdapat 9 kecamatan lainnya yang hanya memiliki satu orang dokter.
+Angka yang lebih ekstrem: Kecamatan Shitan di Miaoli, Kecamatan Dapu di Chiayi, dan Wuchi di Kinmen—ketiga wilayah ini **sama sekali tidak memiliki dokter** yang bertugas[^59]. Selain itu, terdapat 9 kecamatan lainnya yang hanya memiliki satu orang dokter.
 
-Bagaimana cara menutupi kekurangan layanan medis di daerah terpencil? Kementerian Kesehatan dan Kesejahteraan mendorong "Program Peningkatan Efisiensi Pembayaran Medis untuk Wilayah Pegunungan dan Kepulauan" (IDS): melalui layanan medis keliling, klinik di titik tetap, klinik spesialis, model penempatan pesawat udara di pulau-pulau, serta pusat audit rujukan udara. Ditambah lagi dengan Program Dokter Berbayar Pemerintah—sebanyak 1.250 dokter berbayar pemerintah telah direkrut dari tahun 2016 hingga 2025, dan hingga tahun 2022, sebanyak 758 orang telah direkrut[^59].
+Bagaimana cara menutupi kekurangan layanan medis di daerah terpencil? Kementerian Kesehatan dan Kesejahteraan (MOHW) mendorong "Program Peningkatan Efisiensi Pembayaran Medis untuk Wilayah Pegunungan dan Kepulauan" (IDS): melalui layanan medis keliling, klinik tetap, klinik spesialis, model pangkalan pesawat udara kepulauan, serta pusat peninjauan rujukan udara. Selain itu, terdapat Program Dokter Berbayar Pemerintah—sebanyak 1.250 dokter berbayar pemerintah direkrut antara tahun 2016 hingga 2025, di mana hingga tahun 2022 telah merekrut sebanyak 758 orang[^59].
 
-Namun, bagian yang tidak dapat tertutupi ini terlihat pada angka kematian bayi dan anak. Investigasi oleh The Reporter pada tahun 2018 menemukan bahwa Taitung, Pingtung, dan bagian selatan Hualien adalah tiga wilayah dengan tingkat kematian anak tertinggi di Taiwan[^60]; kurangnya sumber daya medis berdampak langsung pada populasi yang paling rentan.
+Namun, bagian yang tidak teratasi ini tercermin pada angka kematian bayi dan anak. Investigasi oleh _The Reporter_ pada tahun 2018 menemukan bahwa Taitung, Pingtung, dan bagian selatan Hualien adalah tiga wilayah dengan tingkat kematian anak tertinggi di Taiwan[^60]; kurangnya sumber daya medis berdampak langsung pada populasi yang paling rentan.
 
 ## Ketegangan yang Belum Terpecahkan Setelah Empat Puluh Tahun
 
