@@ -117,7 +117,7 @@ Estas controvérsias ainda estão em sua cronologia e não devem ser ignoradas.
 
 ## 25 de janeiro de 2026, nove horas da manhã
 
-O escalador livre americano Alex Honnold (protagonista do documentário _Free Solo_, a pessoa que escalou o El Capitan ao ar livre) começou a escalar a fachada do Taipei 101 sem luvas às nove horas da manhã de 25 de janeiro de 2026. Este foi o现场 da transmissão ao vivo da Netflix _[Free Solo Taipei 101: Live Broadcast](https://www.netflix.com/title/skyscraper-live)_, transmitido ao vivo em 190 países simultaneamente. [^15][^15a]
+O escalador livre americano Alex Honnold (protagonista do documentário _Free Solo_, a pessoa que escalou o El Capitan ao ar livre) começou a escalar a fachada do Taipei 101 sem luvas às nove horas da manhã de 25 de janeiro de 2026. Este foi o local da transmissão ao vivo da Netflix _[Free Solo Taipei 101: Live Broadcast](https://www.netflix.com/title/skyscraper-live)_, transmitido ao vivo em 190 países simultaneamente. [^15][^15a]
 
 Este projeto foi decidido por Jenny Jia. Originalmente agendado para 24 de janeiro, foi adiado um dia devido à chuva. Ela avisou a equipe de produção antes: 26 de janeiro (segunda-feira) era o último prazo final, se chovesse novamente, tudo seria cancelado. [^16a]
 
