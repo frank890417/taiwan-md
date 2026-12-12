@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T05:29:47+08:00",
-    "zhCommitHead": "579015d1a1",
+    "lastUpdated": "2026-12-13T07:10:27+08:00",
+    "zhCommitHead": "b5f55b208e",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1241,
-        "fresh": 1227,
+        "fresh": 1230,
         "stale": 3,
         "metadata_stale": 6,
-        "missing": 5,
+        "missing": 2,
         "orphan": 0
       },
       "ja": {
@@ -36,34 +36,34 @@
       },
       "ko": {
         "total_zh": 1241,
+        "fresh": 1229,
+        "stale": 5,
+        "metadata_stale": 5,
+        "missing": 2,
+        "orphan": 0
+      },
+      "es": {
+        "total_zh": 1241,
+        "fresh": 1225,
+        "stale": 9,
+        "metadata_stale": 4,
+        "missing": 3,
+        "orphan": 0
+      },
+      "fr": {
+        "total_zh": 1241,
         "fresh": 1226,
         "stale": 5,
         "metadata_stale": 5,
         "missing": 5,
         "orphan": 0
       },
-      "es": {
-        "total_zh": 1241,
-        "fresh": 1223,
-        "stale": 9,
-        "metadata_stale": 4,
-        "missing": 5,
-        "orphan": 0
-      },
-      "fr": {
-        "total_zh": 1241,
-        "fresh": 1224,
-        "stale": 5,
-        "metadata_stale": 5,
-        "missing": 7,
-        "orphan": 0
-      },
       "vi": {
         "total_zh": 1241,
-        "fresh": 1217,
+        "fresh": 1221,
         "stale": 11,
         "metadata_stale": 2,
-        "missing": 11,
+        "missing": 7,
         "orphan": 0
       },
       "id": {
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1241,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 4,
         "metadata_stale": 3,
-        "missing": 8,
+        "missing": 7,
         "orphan": 0
       },
       "hi": {
@@ -92,26 +92,26 @@
       },
       "ar": {
         "total_zh": 1241,
-        "fresh": 1222,
+        "fresh": 1223,
         "stale": 7,
         "metadata_stale": 3,
-        "missing": 9,
+        "missing": 8,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1241,
-        "fresh": 1224,
+        "fresh": 1225,
         "stale": 5,
         "metadata_stale": 3,
-        "missing": 9,
+        "missing": 8,
         "orphan": 0
       },
       "de": {
         "total_zh": 1241,
-        "fresh": 1174,
+        "fresh": 1176,
         "stale": 26,
         "metadata_stale": 36,
-        "missing": 5,
+        "missing": 3,
         "orphan": 0
       }
     },
@@ -19677,7 +19677,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Economy/bafang-dumpling.md",
+          "translatedFrom": "Economy/八方雲集.md",
+          "sourceCommitSha": "bc631cc9fa",
+          "sourceContentHash": "sha256:6146fbbdaf4d5e40",
+          "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
+          "translatedAt": "2026-12-13T05:30:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 32380,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Economy/bafang-dumpling.md",
@@ -22501,13 +22514,52 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/sanhua-cotton.md",
+          "translatedFrom": "Economy/三花棉業.md",
+          "sourceCommitSha": "5007e86be1",
+          "sourceContentHash": "sha256:0ec65a464dbd930b",
+          "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
+          "translatedAt": "2026-12-13T05:30:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 32771,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Economy/sanhua-cotton.md",
+          "translatedFrom": "Economy/三花棉業.md",
+          "sourceCommitSha": "5007e86be1",
+          "sourceContentHash": "sha256:0ec65a464dbd930b",
+          "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
+          "translatedAt": "2026-12-13T05:30:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 25287,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Economy/sanhua-cotton.md",
+          "translatedFrom": "Economy/三花棉業.md",
+          "sourceCommitSha": "5007e86be1",
+          "sourceContentHash": "sha256:0ec65a464dbd930b",
+          "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
+          "translatedAt": "2026-12-13T05:30:44+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 34756,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Economy/sanhua-cotton.md",
@@ -22526,7 +22578,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Economy/sanhua-cotton.md",
+          "translatedFrom": "Economy/三花棉業.md",
+          "sourceCommitSha": "5007e86be1",
+          "sourceContentHash": "sha256:0ec65a464dbd930b",
+          "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
+          "translatedAt": "2026-12-13T05:30:51+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 29539,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Economy/sanhua-cotton.md",
@@ -22545,7 +22610,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/sanhua-cotton.md",
+          "translatedFrom": "Economy/三花棉業.md",
+          "sourceCommitSha": "5007e86be1",
+          "sourceContentHash": "sha256:0ec65a464dbd930b",
+          "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
+          "translatedAt": "2026-12-13T05:30:57+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 34872,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -26193,7 +26271,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Economy/mercuries-fried-chicken.md",
+          "translatedFrom": "Economy/三商炸雞.md",
+          "sourceCommitSha": "b1cc16eb87",
+          "sourceContentHash": "sha256:aea1a21e6056ca8a",
+          "sourceBodyHash": "sha256:2281cf4e1a282c74",
+          "translatedAt": "2026-12-13T05:30:34+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 22149,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/mercuries-fried-chicken.md",
@@ -28157,7 +28248,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Technology/ai-privacy-and-personal-data.md",
+          "translatedFrom": "Technology/AI隱私與個資.md",
+          "sourceCommitSha": "b976322a23",
+          "sourceContentHash": "sha256:958855c23981637a",
+          "sourceBodyHash": "sha256:f258299135c7883b",
+          "translatedAt": "2026-12-13T05:30:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 26003,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/ai-privacy-and-personal-data.md",
@@ -31271,8 +31375,8 @@
           "sourceContentHash": "sha256:1921113ac2ad17ec",
           "sourceBodyHash": "sha256:bdeff04caa42531e",
           "translatedAt": "2026-12-12T20:13:24.184449+00:00",
-          "translationLastCommit": "1ca7e953",
-          "translationLastModified": "2026-10-10T23:17:53+08:00",
+          "translationLastCommit": "0e4fb608",
+          "translationLastModified": "2026-12-13T05:29:47+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 46073,
@@ -35519,8 +35623,8 @@
           "sourceContentHash": "sha256:a7c10594c7b6fcd2",
           "sourceBodyHash": "sha256:9bf66f1bef15c614",
           "translatedAt": "2026-12-13T01:01:44+08:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "0e4fb608",
+          "translationLastModified": "2026-12-13T05:29:47+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 22641,
@@ -39063,16 +39167,55 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Technology/taide.md",
+          "translatedFrom": "Technology/TAIDE.md",
+          "sourceCommitSha": "335e1f28d6",
+          "sourceContentHash": "sha256:68ab6c709395c55e",
+          "sourceBodyHash": "sha256:04e1789e671b6987",
+          "translatedAt": "2026-12-13T05:30:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 23292,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Technology/taide.md",
+          "translatedFrom": "Technology/TAIDE.md",
+          "sourceCommitSha": "335e1f28d6",
+          "sourceContentHash": "sha256:68ab6c709395c55e",
+          "sourceBodyHash": "sha256:04e1789e671b6987",
+          "translatedAt": "2026-12-13T05:30:34+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 23396,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Technology/taide.md",
+          "translatedFrom": "Technology/TAIDE.md",
+          "sourceCommitSha": "335e1f28d6",
+          "sourceContentHash": "sha256:68ab6c709395c55e",
+          "sourceBodyHash": "sha256:04e1789e671b6987",
+          "translatedAt": "2026-12-13T05:30:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 26537,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -45428,7 +45571,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Art/taiwan-public-art.md",
+          "translatedFrom": "Art/公共藝術.md",
+          "sourceCommitSha": "d9ccab00a3",
+          "sourceContentHash": "sha256:ca7d305b697e0208",
+          "sourceBodyHash": "sha256:cf34e01498525cb4",
+          "translatedAt": "2026-12-12T21:34:12.750919+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 55,
+          "bytes": 82425,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Art/taiwan-public-art.md",
@@ -45485,7 +45641,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Art/taiwan-public-art.md",
+          "translatedFrom": "Art/公共藝術.md",
+          "sourceCommitSha": "d9ccab00a3",
+          "sourceContentHash": "sha256:ca7d305b697e0208",
+          "sourceBodyHash": "sha256:cf34e01498525cb4",
+          "translatedAt": "2026-12-12T21:42:29.944392+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 55,
+          "bytes": 128783,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Art/taiwan-public-art.md",
@@ -67598,7 +67767,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Society/taiwanese-chinese-id-cards.md",
+          "translatedFrom": "Society/換中國身分證.md",
+          "sourceCommitSha": "b2cad92df8",
+          "sourceContentHash": "sha256:40d974c188a6880a",
+          "sourceBodyHash": "sha256:36398cdf8bf0434e",
+          "translatedAt": "2026-12-13T05:30:44+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 34501,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Society/taiwanese-chinese-id-cards.md",
@@ -89018,8 +89200,8 @@
           "sourceContentHash": "sha256:257c7023229083a9",
           "sourceBodyHash": "sha256:c35f962a7ddb1dec",
           "translatedAt": "2026-12-12T20:38:07.703295+00:00",
-          "translationLastCommit": "5ce16d3b",
-          "translationLastModified": "2026-11-18T18:55:25+08:00",
+          "translationLastCommit": "0e4fb608",
+          "translationLastModified": "2026-12-13T05:29:47+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 43786,
@@ -164703,8 +164885,8 @@
           "sourceContentHash": "sha256:ed2e7615adf7bcad",
           "sourceBodyHash": "sha256:5f58e2f339079c25",
           "translatedAt": "2026-12-13T05:11:38+08:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "0e4fb608",
+          "translationLastModified": "2026-12-13T05:29:47+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 10108,
@@ -194223,8 +194405,8 @@
           "sourceContentHash": "sha256:977021b4202a6bc2",
           "sourceBodyHash": "sha256:1e71abc48690e198",
           "translatedAt": "2026-12-12T21:06:01.499880+00:00",
-          "translationLastCommit": "d6bc9a72",
-          "translationLastModified": "2026-12-12T14:44:21+08:00",
+          "translationLastCommit": "0e4fb608",
+          "translationLastModified": "2026-12-13T05:29:47+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 12315,
@@ -204590,7 +204772,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/chiang-state-funerals.md",
+          "translatedFrom": "History/兩蔣國喪.md",
+          "sourceCommitSha": "92acc338c8",
+          "sourceContentHash": "sha256:b3e2934d836c7b37",
+          "sourceBodyHash": "sha256:be944967b954e5d1",
+          "translatedAt": "2026-12-13T05:31:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 30150,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -211907,7 +212102,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Geography/tamsui-xinyi-line.md",
+          "translatedFrom": "Geography/淡水信義線.md",
+          "sourceCommitSha": "b4b9998149",
+          "sourceContentHash": "sha256:c26644051c724956",
+          "sourceBodyHash": "sha256:4ea714b822bb2b36",
+          "translatedAt": "2026-12-13T05:30:44+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 46961,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Geography/tamsui-xinyi-line.md",
@@ -216010,7 +216218,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Geography/zhonghe-xinlu-line.md",
+          "translatedFrom": "Geography/中和新蘆線.md",
+          "sourceCommitSha": "e7e96043d1",
+          "sourceContentHash": "sha256:fb28ff1f1db9fb81",
+          "sourceBodyHash": "sha256:39e9198e41b4609b",
+          "translatedAt": "2026-12-13T05:30:34+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 32436,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Geography/zhonghe-xinlu-line.md",
@@ -221758,7 +221979,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Geography/circular-line.md",
+          "translatedFrom": "Geography/北捷環狀線.md",
+          "sourceCommitSha": "0a4bcf5c78",
+          "sourceContentHash": "sha256:ed8e5ace7765ceb9",
+          "sourceBodyHash": "sha256:7d5d2a0a77f4bae8",
+          "translatedAt": "2026-12-13T05:31:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 27273,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -225487,7 +225721,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Geography/songshan-xindian-line.md",
+          "translatedFrom": "Geography/松山新店線.md",
+          "sourceCommitSha": "cd0e54a2f5",
+          "sourceContentHash": "sha256:df4ff980ac1cbc66",
+          "sourceBodyHash": "sha256:5ea96ab05e16a9fb",
+          "translatedAt": "2026-12-13T05:30:44+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 43465,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Geography/songshan-xindian-line.md",
