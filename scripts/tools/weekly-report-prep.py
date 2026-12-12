@@ -400,6 +400,38 @@ def gather_handoff_latency() -> str:
     return "\n".join(out)
 
 
+def gather_self_citation(days: int) -> str:
+    """投稿拿站上未審文章當出處（2026-12-13 self-evolve，週報 W50 roadmap P0-3）：
+    self-citation-check.py 量本週新進的中文母稿與開著的投稿 PR，腳註第一個連結指回
+    `lastHumanReview: false` 站內文章的件數。規則住 MAINTAINER Step 3.4，這裡是它的週讀數。"""
+    tool = REPO_ROOT / "scripts/tools/self-citation-check.py"
+    if not tool.exists():
+        return ""
+    rows = []
+    for label, args in ((f"近 {days} 天新進中文母稿", ["--since", str(days)]),
+                        ("開著的投稿 PR（只看新增行）", ["--open-prs"])):
+        try:
+            r = subprocess.run([sys.executable, str(tool), *args, "--json"],
+                               capture_output=True, text=True, timeout=300, cwd=REPO_ROOT)
+            if r.returncode != 0:
+                rows.append(f"- {label}：❓ 量不到（exit {r.returncode}）")
+                continue
+            d = json.loads(r.stdout)
+        except Exception as e:  # noqa: BLE001
+            rows.append(f"- {label}：❓ 量不到（{type(e).__name__}）")
+            continue
+        t = d["totals"]
+        rows.append(
+            f"- {label}：{t['units']} 件，含未審出處 {t['units_citing_unreviewed']} 件"
+            f"（未審 {t['unreviewed']} 條／已審 {t['reviewed']} 條／解析不到 {t['unresolved']} 條）"
+        )
+        for res in d["results"]:
+            bad = [h for h in res["hits"] if h["state"] == "unreviewed"]
+            if bad:
+                rows.append(f"  - ⚠️ {res['unit']}：" + "、".join(f"`{h['target']}`" for h in bad))
+    return "\n".join(rows)
+
+
 def gather_handoff() -> str:
     """Read latest session memory file's Handoff section."""
     memdir = REPO_ROOT / "docs/semiont/memory"
@@ -560,6 +592,7 @@ def render(
     diary_files: list[Path],
     commits_full: list[dict],
     census: dict | None = None,
+    self_citation: str = "",
 ) -> str:
     out = []
     A = out.append
@@ -814,6 +847,15 @@ def render(
         A(handoff_latency)
         A("")
 
+    if self_citation:
+        A("### 八之三、投稿拿站上未審文章當出處（self-citation-check.py）")
+        A("")
+        A("腳註第一個連結指回 `lastHumanReview: false` 的站內文章：舊錯會帶著出處回到收件櫃（MAINTAINER Step 3.4）。"
+          "新進母稿這格長期是 0 代表審查在合併前接住了；開著的 PR 那格是本週還沒接住的。")
+        A("")
+        A(self_citation)
+        A("")
+
     # ── 九、ARTICLE-INBOX 待開發 ──────────────────────
     if inbox.get("p0") or inbox.get("p1"):
         A("## 九、待開發主題（ARTICLE-INBOX）")
@@ -994,6 +1036,7 @@ def main():
     done_log = gather_done_log_recent(start)
     handoff = gather_handoff()
     handoff_latency = gather_handoff_latency()
+    self_citation = gather_self_citation(args.days)
     inbox = gather_inbox_priority()
     census = gather_census_delta(start)
 
@@ -1028,6 +1071,7 @@ def main():
         diary_files,
         commits_full,
         census,
+        self_citation=self_citation,
     )
 
     out_path = (
