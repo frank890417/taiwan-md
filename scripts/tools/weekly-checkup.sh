@@ -248,12 +248,20 @@ PYEOF
 # ── h. 甦醒取數健康 ───────────────────────────────────────────────────
 echo ""
 echo "## h. 甦醒取數健康（wake-context 體檢；⚠️ = 甦醒讀到的東西可疑，優先修）"
-if _h_out="$(python3 scripts/tools/wake-context.py --check 2>/dev/null)"; then
-  printf '%s\n' "$_h_out" | grep -vE '^═|^$' | sed 's/^/  /'
-else
-  printf '%s\n' "$_h_out" | grep -vE '^═|^$' | sed 's/^/  /'
-  echo "  ⚠️ wake-context 工具失敗——甦醒取數裸奔中，第一優先修"
-fi
+# 離開碼分兩種意思，不可共用一個 else：wake-context.py 只回 0（全綠）或 2（自檢
+# 有一項亮 ⚠️，也就是儀器正常運作並且照實叫了）。真的壞掉才會是其他碼（Python
+# traceback = 1）。2026-12-13 週體檢踩到：工作樹落後一個 commit 讓它回 2，這一節
+# 同時印出 ⚠️ 明細與「工具失敗——甦醒取數裸奔中，第一優先修」，把「儀器抓到問題」
+# 讀成「儀器自己壞了」，於是下一班被指向錯的修復對象（REFLEXES #38 混維度，長在
+# 看守甦醒儀器的那支儀器上；#85 不知道需要自己的符號）。
+_h_out="$(python3 scripts/tools/wake-context.py --check 2>/dev/null)"
+_h_rc=$?
+printf '%s\n' "$_h_out" | grep -vE '^═|^$' | sed 's/^/  /'
+case "$_h_rc" in
+  0) ;;
+  2) echo "  ↳ 離開碼 2＝自檢有項目亮 ⚠️（儀器正常，照實叫了）；要修的是上面那幾行指的東西" ;;
+  *) echo "  ⚠️ wake-context 工具本身失敗（離開碼 $_h_rc，非 0/2）——甦醒取數裸奔中，第一優先修" ;;
+esac
 
 # ── i. 受眾名單與活躍度 ───────────────────────────────────────────────
 echo ""
