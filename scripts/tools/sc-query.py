@@ -207,11 +207,12 @@ def collect_rollup(acc: Acc, key: str, rollup_dir=ROLLUP_DIR) -> int:
     return got
 
 
-def article_regex(resolver, key: str) -> str:
-    """這篇所有已知網址的 SC page 正規表達式（RE2），含沒尾斜線與 #錨點。"""
+def article_regex(resolver, key: str, anchors: bool = True) -> str:
+    """這篇所有已知網址的 SC page 正規表達式（RE2），含沒尾斜線；anchors=True 再含 #錨點。"""
     from sc_urls import encode_path
     pieces = sorted({re.escape(encode_path(p).rstrip("/")) for _l, p, _v in resolver.urls_for(key)})
-    return r"^https?://(www\.)?taiwan\.md(" + "|".join(pieces) + r")/?(#.*)?$"
+    tail = r"/?(#.*)?$" if anchors else r"/?$"
+    return r"^https?://(www\.)?taiwan\.md(" + "|".join(pieces) + ")" + tail
 
 
 def collect_api(acc: Acc, key: str, resolver, query_limit=200) -> int:
@@ -227,7 +228,7 @@ def collect_api(acc: Acc, key: str, resolver, query_limit=200) -> int:
             continue
         n, rr = resolver.resolve_url(url)
         acc.add_page(d, n, rr, int(r["clicks"]), int(r["impressions"]), float(r["position"]))
-    collect_api_queries(acc, flt, query_limit)
+    collect_api_queries(acc, resolver, key, query_limit)
     dstart = acc.dates[acc.detail_from]
     for r in sc_query(["page", "device"], dstart, end, dim_filters=flt, row_limit=0, data_state="final"):
         n, _ = resolver.resolve_url(r["keys"][0])
@@ -240,12 +241,19 @@ def collect_api(acc: Acc, key: str, resolver, query_limit=200) -> int:
     return len(acc.dates)
 
 
-def collect_api_queries(acc: Acc, flt, query_limit=200):
-    """當期窗口的查詢（SC 以 page 過濾後按查詢合計；同一個結果頁出現多個網址只算一次）。"""
+def collect_api_queries(acc: Acc, resolver, key, query_limit=200):
+    """當期窗口的查詢：只看正文網址（不含 #錨點）的 page×query 列，按查詢加總。
+
+    跟日帳同一個口徑。不用 [query]＋page 過濾：那樣錨點列也算進去，議員制度 14 天的
+    查詢曝光加起來是正文曝光的 2.8 倍。
+    """
     from lib.sense_client import sc_query
-    for r in sc_query(["query"], acc.dates[acc.detail_from], acc.dates[-1], dim_filters=flt,
-                      row_limit=query_limit, data_state="final"):
-        e = acc.queries[r["keys"][0]]
+    flt = [{"dimension": "page", "operator": "includingRegex",
+            "expression": article_regex(resolver, key, anchors=False)}]
+    rows = sc_query(["page", "query"], acc.dates[acc.detail_from], acc.dates[-1], dim_filters=flt,
+                    row_limit=0, data_state="final")
+    for r in rows:
+        e = acc.queries[r["keys"][1]]
         e[0] += int(r["clicks"])
         e[1] += int(r["impressions"])
         e[2] += float(r["position"]) * int(r["impressions"])
@@ -308,9 +316,7 @@ def build_report(key, resolver, days=30, end=None, source="auto", query_limit=20
     if source == "rollup" and query_limit:
         # 月彙總沒有查詢；有網路就即時補，沒有就只列數字
         try:
-            flt = [{"dimension": "page", "operator": "includingRegex",
-                    "expression": article_regex(resolver, key)}]
-            collect_api_queries(acc, flt, max(query_limit, 50))
+            collect_api_queries(acc, resolver, key, max(query_limit, 50))
         except (Exception, SystemExit) as e:  # noqa: BLE001  沒憑證時 sense_client.fail() 會 sys.exit
             print(f"⚠️  查詢明細抓不到（{type(e).__name__}），只列數字", file=sys.stderr)
 
@@ -344,7 +350,7 @@ def build_report(key, resolver, days=30, end=None, source="auto", query_limit=20
                      "ctr": round(c / i * 100, 1) if i else 0.0,
                      "position": round(pw / i, 1) if i else None}
                     for q, (c, i, pw) in queries[:query_limit]],
-        # 看得到查詢的曝光／正文曝光。api 來源是按查詢合計（同頁多網址只算一次），偏低一點
+        # 看得到查詢的曝光／正文曝光（同一口徑：正文網址的 page×query 列）
         "queryCoveragePct": round(acc.query_imp / cur_t["impressions"] * 100, 1) if cur_t["impressions"] else None,
     }
 

@@ -113,6 +113,8 @@ def test_article_regex_matches_all_variants_only(res):
         assert rx.match(u), u
     for u in (PIX, "https://taiwan.md/en/people/jay-chou-live/", "https://taiwan.md/people/"):
         assert not rx.match(u), u
+    body = re.compile(SQ.article_regex(res, "People/周杰倫.md", anchors=False))
+    assert body.match(ZH) and body.match(ZH[:-1]) and not body.match(ZH + "#a")
 
 
 def test_sparkline():
