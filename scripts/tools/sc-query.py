@@ -364,6 +364,19 @@ def _pct(a, b):
     return f"{(a - b) / b * 100:+.0f}%"
 
 
+def _cell(text, width):
+    """依終端機顯示寬度截斷＋補空白（中日韓字佔兩格），表格才對得齊。"""
+    import unicodedata
+    out, w = [], 0
+    for ch in str(text):
+        cw = 2 if unicodedata.east_asian_width(ch) in ("W", "F") else 1
+        if w + cw > width:
+            break
+        out.append(ch)
+        w += cw
+    return "".join(out) + " " * (width - w)
+
+
 def sparkline(vals):
     vals = [v or 0 for v in vals]
     if not vals or max(vals) == 0:
@@ -431,7 +444,7 @@ def render(rep) -> str:
         out.append("   查詢                              點擊      曝光    CTR   排名")
         for q in rep["queries"]:
             qp = f"{q['position']:.1f}" if q["position"] is not None else "—"
-            out.append(f"   {q['query'][:32]:<32}  {q['clicks']:>5,}  {q['impressions']:>8,}  "
+            out.append(f"   {_cell(q['query'], 32)}  {q['clicks']:>5,}  {q['impressions']:>8,}  "
                        f"{q['ctr']:>4}%  {qp:>5}")
     return "\n".join(out)
 

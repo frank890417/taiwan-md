@@ -133,3 +133,9 @@ def test_rollup_source_survives_missing_credentials(tmp_path, res, ledger, monke
     monkeypatch.setattr(SQ, "collect_api_queries", no_creds)
     rep = SQ.build_report("People/周杰倫.md", res, days=2, source="rollup", rollup_dir=out, query_limit=5)
     assert rep["totals"]["impressions"] == 70 and rep["queries"] == []
+
+
+def test_cell_pads_by_display_width():
+    assert SQ._cell("議員", 6) == "議員  "
+    assert SQ._cell("abc", 5) == "abc  "
+    assert SQ._cell("議員跟立委差別", 5) == "議員 "  # 第三個字放不下就停
