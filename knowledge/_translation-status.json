@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T17:59:06+08:00",
-    "zhCommitHead": "210f865ef3",
+    "lastUpdated": "2026-12-12T18:11:17+08:00",
+    "zhCommitHead": "ae900166d1",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -20,34 +20,34 @@
     "summary": {
       "en": {
         "total_zh": 1241,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 12,
         "metadata_stale": 9,
-        "missing": 12,
+        "missing": 11,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1241,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 11,
         "metadata_stale": 11,
-        "missing": 11,
+        "missing": 10,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1241,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 14,
         "metadata_stale": 8,
-        "missing": 11,
+        "missing": 10,
         "orphan": 0
       },
       "es": {
         "total_zh": 1241,
-        "fresh": 1206,
+        "fresh": 1207,
         "stale": 18,
         "metadata_stale": 7,
-        "missing": 10,
+        "missing": 9,
         "orphan": 0
       },
       "fr": {
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1241,
-        "fresh": 1201,
+        "fresh": 1202,
         "stale": 20,
         "metadata_stale": 5,
-        "missing": 15,
+        "missing": 14,
         "orphan": 0
       },
       "id": {
@@ -196007,7 +196007,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/yuanshan-zoo.md",
+          "translatedFrom": "History/圓山動物園.md",
+          "sourceCommitSha": "9c644e2c80",
+          "sourceContentHash": "sha256:dc6bef962b3dac53",
+          "sourceBodyHash": "sha256:ed6112ff6a2b175a",
+          "translatedAt": "2026-12-12T05:00:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 22340,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/yuanshan-zoo.md",
@@ -196074,7 +196087,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/yuanshan-zoo.md",
+          "translatedFrom": "History/圓山動物園.md",
+          "sourceCommitSha": "9c644e2c80",
+          "sourceContentHash": "sha256:dc6bef962b3dac53",
+          "sourceBodyHash": "sha256:ed6112ff6a2b175a",
+          "translatedAt": "2026-12-12T09:46:28.451741+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 27922,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/yuanshan-zoo.md",
@@ -196115,8 +196141,8 @@
           "sourceContentHash": "sha256:dc6bef962b3dac53",
           "sourceBodyHash": "sha256:ed6112ff6a2b175a",
           "translatedAt": "2026-12-12T05:00:49+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ae900166",
+          "translationLastModified": "2026-12-12T17:59:06+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 50397,
@@ -207021,8 +207047,8 @@
           "sourceContentHash": "sha256:80177ec82367dde2",
           "sourceBodyHash": "sha256:5ec63f852a1b4a68",
           "translatedAt": "2026-12-12T05:00:49+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ae900166",
+          "translationLastModified": "2026-12-12T17:59:06+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 40807,
@@ -212294,13 +212320,52 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Geography/wuri.md",
+          "translatedFrom": "Geography/烏日.md",
+          "sourceCommitSha": "f2c6202f1b",
+          "sourceContentHash": "sha256:67c8ac0f62b697cc",
+          "sourceBodyHash": "sha256:f6a636888c132b54",
+          "translatedAt": "2026-12-12T05:00:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 21130,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Geography/wuri.md",
+          "translatedFrom": "Geography/烏日.md",
+          "sourceCommitSha": "f2c6202f1b",
+          "sourceContentHash": "sha256:67c8ac0f62b697cc",
+          "sourceBodyHash": "sha256:f6a636888c132b54",
+          "translatedAt": "2026-12-12T05:00:43+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 22080,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Geography/wuri.md",
+          "translatedFrom": "Geography/烏日.md",
+          "sourceCommitSha": "f2c6202f1b",
+          "sourceContentHash": "sha256:67c8ac0f62b697cc",
+          "sourceBodyHash": "sha256:f6a636888c132b54",
+          "translatedAt": "2026-12-12T05:00:44+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 23012,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -220512,8 +220577,8 @@
           "sourceContentHash": "sha256:4103a5fdb694421e",
           "sourceBodyHash": "sha256:e3941d6c33822e36",
           "translatedAt": "2026-12-12T05:00:49+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ae900166",
+          "translationLastModified": "2026-12-12T17:59:06+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 41648,
@@ -221118,8 +221183,8 @@
           "sourceContentHash": "sha256:ed8e5ace7765ceb9",
           "sourceBodyHash": "sha256:7d5d2a0a77f4bae8",
           "translatedAt": "2026-12-12T05:00:49+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ae900166",
+          "translationLastModified": "2026-12-12T17:59:06+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 55991,
