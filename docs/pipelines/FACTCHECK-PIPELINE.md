@@ -3,8 +3,8 @@ title: 'FACTCHECK-PIPELINE'
 description: '事實查核方法論 SSOT — Phase 1-6 / 8 atom 類 / 4 維度 source authority / Quick + Full mode (v2.0)'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v2.16'
-last_updated: 2026-10-11
+current_version: 'v2.17'
+last_updated: 2026-12-13
 last_session: '2026-10-11-031439-twmd-distill-weekly（§Phase 4 補「現在式先比日期」，源 LESSONS present-tense-claim-sourced-before-the-change-it-describes vc=3）'
 sister_docs:
   - 'REWRITE-PIPELINE.md'
@@ -662,7 +662,8 @@ for f in glob.glob('knowledge/*/*.md'):
     if 'translatedFrom:' in s or 'lastHumanReview: false' not in s: continue
     slug=os.path.basename(f)[:-3]
     walked=(re.search(r'^rationale:',s,re.M) or f'/{slug}.md' in done
-            or glob.glob(f'reports/research/*/{slug}.md'))
+            or glob.glob(f'reports/research/*/{slug}.md')
+              or glob.glob(f'reports/research/*/{slug}-factcheck*.md'))
     if walked: continue                                # 條件 4：走過 REWRITE 的不抽
     d=re.search(r"^date:\s*'?([0-9-]{10})",s,re.M); d=d.group(1) if d else '9999'
     v=re.search(r"^lastVerified:\s*'?([0-9-]{10})",s,re.M); v=v.group(1) if v else d
@@ -758,3 +759,4 @@ _v2.14 | 2026-10-08 semiont-heartbeat 晚間 — §工具化路徑 footnote-url 
 _v2.15 | 2026-10-09 semiont-heartbeat — §工具化路徑 footnote-url 那列補一句：本檔三處寫 `--check=footnote-url --network`，CLI 原本不認這個旗標，照打只拿到 usage 錯誤，網路檢查只認環境變數；另外不開網路時這把尺一個網址都不打卻印 ✅ hard=0。兩件都在工具端修了（旗標＋單獨點名時 stderr 提醒）。上一班量到「62 份查核 51 份手打 curl」，照文件打指令就失敗可能是原因之一。_
 _v2.13 | 2026-10-08 semiont-heartbeat — §Drift Modes 第 6 條補「跨度讀成時長」實例與規則：〈台東縣〉把 1951–1987 兩個端點相減寫成標題「關了三十六年政治犯」，中間 1965–1972 政治犯移監泰源；同篇「四十二年核廢料」是沒回頭換算的凍結年數。標題、description、核心矛盾裡的 N 年要能在研究檔找到同一個時長，起算到今天的年數改成不會過期的說法。_
 _v2.16 | 2026-10-11 twmd-distill-weekly — §Phase 4 補「現在式先比日期」：描述店家、機構、職稱、營運狀態的現在式句子，來源比寫作早半年以上就重查現況才准判 PASS。源 LESSONS `present-tense-claim-sourced-before-the-change-it-describes`（vc=3：官方網站資源、米其林、四四南村與眷村菜），同步 REFLEXES #98 第八種載體。_
+_v2.17 | 2026-12-13 semiont-heartbeat — 抽樣指令補認 `{slug}-factcheck*.md`：前三名（席慕蓉、李國修、蕭青陽）十月下旬已查過，查核檔用了這個檔名，指令照樣排在最前面。_
