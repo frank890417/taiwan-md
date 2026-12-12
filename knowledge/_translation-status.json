@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T20:09:25+08:00",
-    "zhCommitHead": "6bb496ea58",
+    "lastUpdated": "2026-12-12T20:11:16+08:00",
+    "zhCommitHead": "ebc2fb91ee",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1241,
-        "fresh": 1211,
-        "stale": 12,
+        "fresh": 1212,
+        "stale": 11,
         "metadata_stale": 9,
         "missing": 9,
         "orphan": 0
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1241,
-        "fresh": 1211,
-        "stale": 13,
+        "fresh": 1212,
+        "stale": 12,
         "metadata_stale": 8,
         "missing": 9,
         "orphan": 0
@@ -30617,8 +30617,8 @@
           "sourceContentHash": "sha256:712349c439e19c5e",
           "sourceBodyHash": "sha256:c9bd2279625f6cd9",
           "translatedAt": "2026-12-12T11:06:20.360576+00:00",
-          "translationLastCommit": "e03b7efc",
-          "translationLastModified": "2026-10-04T06:26:20+08:00",
+          "translationLastCommit": "ebc2fb91",
+          "translationLastModified": "2026-12-12T20:09:25+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 58253,
@@ -31599,20 +31599,18 @@
         "en": {
           "path": "en/Technology/taiwan-ai-labs.md",
           "translatedFrom": "Technology/台灣人工智慧實驗室.md",
-          "sourceCommitSha": "c8e5ac9e",
-          "sourceContentHash": "sha256:905a736099878754",
-          "sourceBodyHash": "sha256:f134440a7453a1a5",
-          "translatedAt": "2026-05-20T05:08:27+08:00",
+          "sourceCommitSha": "e3d1865a43",
+          "sourceContentHash": "sha256:040f2785a0ba186c",
+          "sourceBodyHash": "sha256:e277ffd533540e06",
+          "translatedAt": "2026-12-12T12:09:37.729016+00:00",
           "translationLastCommit": "892cb4ef",
           "translationLastModified": "2026-07-27T18:53:04+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 7292,
+          "bytes": 7722,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -7"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/taiwan-ai-labs.md",
@@ -31633,20 +31631,18 @@
         "ko": {
           "path": "ko/Technology/taiwan-ai-labs.md",
           "translatedFrom": "Technology/台灣人工智慧實驗室.md",
-          "sourceCommitSha": "c8e5ac9e",
-          "sourceContentHash": "sha256:905a736099878754",
-          "sourceBodyHash": "sha256:f134440a7453a1a5",
-          "translatedAt": "2026-05-22T05:08:46+08:00",
+          "sourceCommitSha": "e3d1865a43",
+          "sourceContentHash": "sha256:040f2785a0ba186c",
+          "sourceBodyHash": "sha256:e277ffd533540e06",
+          "translatedAt": "2026-12-12T12:10:45.388474+00:00",
           "translationLastCommit": "f74fbaae",
           "translationLastModified": "2026-07-27T18:59:24+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 7742,
+          "bytes": 8634,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -7"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Technology/taiwan-ai-labs.md",
@@ -38697,8 +38693,8 @@
           "sourceContentHash": "sha256:445b1ff61706494e",
           "sourceBodyHash": "sha256:41958164070dc6fd",
           "translatedAt": "2026-12-12T05:00:44+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ebc2fb91",
+          "translationLastModified": "2026-12-12T20:09:25+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 18332,
