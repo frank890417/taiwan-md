@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T11:44:20+08:00",
-    "zhCommitHead": "9aff3e3e0c",
+    "lastUpdated": "2026-12-12T11:46:41+08:00",
+    "zhCommitHead": "a9d93955c0",
     "totalZh": 1237,
     "activeLanguages": [
       "en",
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1237,
-        "fresh": 1206,
+        "fresh": 1207,
         "stale": 7,
         "metadata_stale": 3,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "de": {
         "total_zh": 1237,
-        "fresh": 1154,
+        "fresh": 1155,
         "stale": 30,
         "metadata_stale": 36,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       }
     },
@@ -7129,8 +7129,8 @@
           "sourceContentHash": "sha256:36d4c7fa9627c9d9",
           "sourceBodyHash": "sha256:a5a74f34ed409b98",
           "translatedAt": "2026-12-12T05:00:31+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a9d93955",
+          "translationLastModified": "2026-12-12T11:44:20+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 26969,
@@ -19820,8 +19820,8 @@
           "sourceContentHash": "sha256:6146fbbdaf4d5e40",
           "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
           "translatedAt": "2026-12-12T05:00:31+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a9d93955",
+          "translationLastModified": "2026-12-12T11:44:20+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 27480,
@@ -27923,8 +27923,8 @@
           "sourceContentHash": "sha256:958855c23981637a",
           "sourceBodyHash": "sha256:f258299135c7883b",
           "translatedAt": "2026-12-12T05:00:31+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a9d93955",
+          "translationLastModified": "2026-12-12T11:44:20+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 26912,
@@ -225321,10 +225321,36 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Culture/yoyotv.md",
+          "translatedFrom": "Culture/Yoyotv.md",
+          "sourceCommitSha": "685ff2c2b0",
+          "sourceContentHash": "sha256:db839f92e529ff89",
+          "sourceBodyHash": "sha256:c4bebd764d922630",
+          "translatedAt": "2026-12-12T05:00:30+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 31155,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Culture/yoyotv.md",
+          "translatedFrom": "Culture/Yoyotv.md",
+          "sourceCommitSha": "685ff2c2b0",
+          "sourceContentHash": "sha256:db839f92e529ff89",
+          "sourceBodyHash": "sha256:c4bebd764d922630",
+          "translatedAt": "2026-12-12T05:00:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 25206,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
