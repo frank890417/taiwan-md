@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T08:18:48+08:00",
-    "zhCommitHead": "cea5a1d920",
+    "lastUpdated": "2026-12-12T08:30:37+08:00",
+    "zhCommitHead": "736f54a757",
     "totalZh": 1237,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1237,
-        "fresh": 1204,
+        "fresh": 1205,
         "stale": 4,
         "metadata_stale": 8,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "ko": {
@@ -22261,7 +22261,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Economy/sanhua-cotton.md",
+          "translatedFrom": "Economy/三花棉業.md",
+          "sourceCommitSha": "5007e86be1",
+          "sourceContentHash": "sha256:0ec65a464dbd930b",
+          "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
+          "translatedAt": "2026-12-12T05:00:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 33071,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -44342,8 +44355,8 @@
           "sourceContentHash": "sha256:ca7d305b697e0208",
           "sourceBodyHash": "sha256:cf34e01498525cb4",
           "translatedAt": "2026-12-11T22:27:13.146869+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "736f54a7",
+          "translationLastModified": "2026-12-12T08:18:49+08:00",
           "inferred": false,
           "footnoteDefs": 55,
           "bytes": 84647,
