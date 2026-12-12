@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T16:41:18+08:00",
-    "zhCommitHead": "691d2e0ec9",
+    "lastUpdated": "2026-12-12T16:43:55+08:00",
+    "zhCommitHead": "8914c826a8",
     "totalZh": 1240,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1240,
-        "fresh": 1210,
+        "fresh": 1211,
         "stale": 9,
         "metadata_stale": 7,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       },
       "ja": {
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1240,
-        "fresh": 1209,
+        "fresh": 1210,
         "stale": 10,
         "metadata_stale": 4,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       },
       "de": {
@@ -23413,8 +23413,8 @@
           "sourceContentHash": "sha256:e902587a65db0131",
           "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
           "translatedAt": "2026-12-12T05:00:44+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8914c826",
+          "translationLastModified": "2026-12-12T16:41:18+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 27093,
@@ -215063,8 +215063,8 @@
           "sourceContentHash": "sha256:fb28ff1f1db9fb81",
           "sourceBodyHash": "sha256:39e9198e41b4609b",
           "translatedAt": "2026-12-12T05:00:44+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8914c826",
+          "translationLastModified": "2026-12-12T16:41:18+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 34145,
@@ -220046,7 +220046,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Geography/dali-old-street.md",
+          "translatedFrom": "Geography/大里杙老街.md",
+          "sourceCommitSha": "192c6bcb06",
+          "sourceContentHash": "sha256:4103a5fdb694421e",
+          "sourceBodyHash": "sha256:e3941d6c33822e36",
+          "translatedAt": "2026-12-12T05:00:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 25517,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -220074,8 +220087,8 @@
           "sourceContentHash": "sha256:4103a5fdb694421e",
           "sourceBodyHash": "sha256:e3941d6c33822e36",
           "translatedAt": "2026-12-12T05:00:44+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8914c826",
+          "translationLastModified": "2026-12-12T16:41:18+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 28218,
@@ -220167,7 +220180,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Geography/dali-old-street.md",
+          "translatedFrom": "Geography/大里杙老街.md",
+          "sourceCommitSha": "192c6bcb06",
+          "sourceContentHash": "sha256:4103a5fdb694421e",
+          "sourceBodyHash": "sha256:e3941d6c33822e36",
+          "translatedAt": "2026-12-12T05:00:52+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 31734,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Geography/dali-old-street.md",
