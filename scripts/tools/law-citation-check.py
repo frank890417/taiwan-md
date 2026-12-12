@@ -176,8 +176,11 @@ def cmd_selftest(args) -> int:
 
 
 # ── 項款計數器校準 ─────────────────────────────────────────────────────────────
+# 「本法」前面不能是「基」「日」：原住民族基本法、日本法的「本法」不是自我引用
+# （2026-12-12 第一版沒擋，把「原住民族基本法第十九條」當成水利法自己的第十九條，讀數 48% 對不上）。
+# 只量法律層級：命令（施行細則等）裡的「本條例」指的是母法，不是自己。
 _SELFREF = re.compile(
-    rf"本(?:法|條例|通則|細則|辦法|規則|標準|準則|綱要|規程)第\s*({lc.NUM})\s*條(?:\s*之\s*({lc.NUM}))?"
+    rf"(?<![基日])本(?:法|條例|通則)第\s*({lc.NUM})\s*條(?:\s*之\s*({lc.NUM}))?"
     rf"\s*第\s*({lc.NUM})\s*項(?:\s*第\s*({lc.NUM})\s*款)?"
 )
 
@@ -195,7 +198,7 @@ def cmd_calibrate(args) -> int:
     by_name = {l.name: l for l in idx.laws}
     tot = ok = para_bad = kuan_bad = missing = unparsed = deleted = 0
     bad_examples = []
-    for kind in ("law", "order"):
+    for kind in ("law",):
         zp = cache / "raw" / f"{kind}.zip"
         if not zp.exists():
             print(f"⚠️  沒有 {zp}，略過 {kind}", file=sys.stderr)
@@ -235,6 +238,28 @@ def cmd_calibrate(args) -> int:
                         continue
                     ok += 1
         del data
+    # 第二份樣本：法律條文裡不帶法名的「第X條第Y項（第Z款）」，指的幾乎都是同一部法。
+    # 用工具自己的抽取器挑（左邊沒有法名、也不是接在別的法名後面的），再用同一套 judge 判。
+    big = Counter()
+    big_examples = []
+    zp = cache / "raw" / "law.zip"
+    if zp.exists():
+        data = lc._read_zip_json(zp)
+        for law in data["Laws"]:
+            L = by_name.get(law["LawName"])
+            if L is None or L.abolished:
+                continue
+            for a in law["LawArticles"]:
+                content = a.get("ArticleContent", "") or ""
+                for c in lc.extract(content, idx):
+                    if c.name_kind != "none" or (c.para is None and c.kuan is None):
+                        continue
+                    c.name, c.name_kind, c.name_pos, c.left_ctx = L.name, "bracket", 0, ""
+                    b = lc.judge(c, idx).bucket
+                    big[b] += 1
+                    if b not in (lc.OK, lc.UNRES_STRUCTURE, lc.ART_NOT_CURRENT, lc.ART_DELETED) and len(big_examples) < 8:
+                        big_examples.append((L.name, a["ArticleNo"], c.raw, b))
+        del data
     judged = ok + para_bad + kuan_bad
     print(f"法規自我引用（本法第X條第Y項…）共 {tot:,} 處")
     print(f"  條號不在現行 {missing:,}／指向（刪除） {deleted:,}／結構不可計數 {unparsed:,}（三者不進分母）")
@@ -244,6 +269,15 @@ def cmd_calibrate(args) -> int:
         print(f"  計數器對不上的比例 {rate:.2%}（含法規條文本身引用舊項次、修法沒同步的真實情況）")
     for e in bad_examples:
         print("   ", " ｜ ".join(e))
+    if big:
+        n_struct = sum(big[b] for b in (lc.OK, lc.PARA_NONEXISTENT, lc.PARA_BEYOND, lc.KUAN_NONEXISTENT, lc.KUAN_BEYOND))
+        n_bad = n_struct - big[lc.OK]
+        print(f"\n法律條文裡不帶法名的「第X條第Y項…」（多半指同一部法）共 {sum(big.values()):,} 處")
+        print("  " + "、".join(f"{lc.BUCKET_LABEL[b]} {n:,}" for b, n in big.most_common()))
+        if n_struct:
+            print(f"  項款可計數的 {n_struct:,} 處裡，對不上 {n_bad:,}（{n_bad / n_struct:.2%}；含條文本身的舊引用與跨法引用沒寫法名）")
+        for e in big_examples:
+            print("   ", " ｜ ".join(e))
     return 0
 
 
