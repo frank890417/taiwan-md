@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T13:09:19+08:00",
-    "zhCommitHead": "597f6e04eb",
+    "lastUpdated": "2026-12-12T13:17:25+08:00",
+    "zhCommitHead": "90fd3233a4",
     "totalZh": 1240,
     "activeLanguages": [
       "en",
@@ -68,18 +68,18 @@
       },
       "id": {
         "total_zh": 1240,
-        "fresh": 1199,
+        "fresh": 1200,
         "stale": 14,
         "metadata_stale": 9,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1240,
-        "fresh": 1207,
+        "fresh": 1208,
         "stale": 10,
         "metadata_stale": 4,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "hi": {
@@ -23291,8 +23291,8 @@
           "sourceContentHash": "sha256:ba8d41a209e9576c",
           "sourceBodyHash": "sha256:aad61c3c43db393f",
           "translatedAt": "2026-12-12T05:00:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "90fd3233",
+          "translationLastModified": "2026-12-12T13:09:19+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 49508,
@@ -66947,10 +66947,36 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Society/2014-taipei-metro-stabbing.md",
+          "translatedFrom": "Society/2014台北捷運隨機殺人事件.md",
+          "sourceCommitSha": "68b4858027",
+          "sourceContentHash": "sha256:eb7930535986608d",
+          "sourceBodyHash": "sha256:530bd79f76319e78",
+          "translatedAt": "2026-12-12T05:00:25+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 21081,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Society/2014-taipei-metro-stabbing.md",
+          "translatedFrom": "Society/2014台北捷運隨機殺人事件.md",
+          "sourceCommitSha": "68b4858027",
+          "sourceContentHash": "sha256:eb7930535986608d",
+          "sourceBodyHash": "sha256:530bd79f76319e78",
+          "translatedAt": "2026-12-12T05:00:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 21421,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -146296,8 +146322,8 @@
           "sourceContentHash": "sha256:8dbc4fa99f8eeb68",
           "sourceBodyHash": "sha256:553709de720034eb",
           "translatedAt": "2026-12-12T05:00:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "90fd3233",
+          "translationLastModified": "2026-12-12T13:09:19+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 45872,
@@ -225936,8 +225962,8 @@
           "sourceContentHash": "sha256:db839f92e529ff89",
           "sourceBodyHash": "sha256:c4bebd764d922630",
           "translatedAt": "2026-12-12T05:00:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "90fd3233",
+          "translationLastModified": "2026-12-12T13:09:19+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 44738,
