@@ -6999,7 +6999,10 @@
   "我對象": {
     "gloss": "meu parceiro ou namorado(a)",
     "glossHash": "b6a81727c335",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Notas de integridade (itens afetados pela seção 'Taiwan tem o seu próprio estilo'): O dicionário do Ministério da Educação (Edição Revisada do Dicionário de Mandarim) inclui o sentido de 'outra metade do relacionamento' para 「對象」, e a mídia de Taiwan também escreve 「尋找對象」 (TVBS 2026). A entrada para 「脫單」 no banco de dados também lista 「交到對象」 como uma forma de falar em Taiwan. Portanto, esta entrada apenas inclui o uso de 「拿對項當稱呼」 (usar 'duìxiàng' como título), não a palavra inteira. A observação de que as pessoas em Taiwan geralmente se referem a seus parceiros diretamente como 男朋友, 女朋友 ou 另一半 é baseada na observação de Zheyu em 04/12/2026; até o momento, não há textos originais ou discussões de usuários de Taiwan que comprovem isso, conforme indicado nas pendências abaixo. A expressão 「我對象」 em si não teve exemplos de uso originais encontrados nesta rodada; a marcação regional de 'usado principalmente na China' é da entrada 「處對象」 no Wikcionário. Não foram encontrados textos originais de primeira mão para as expressões dialetais do Norte ou Nordeste, portanto não foram incluídas. Em Cantonês, também existe a expressão 「你有對象未啊？」, que não é exclusiva da China.",
+    "origin": "Usar 「對象」 para se referir diretamente ao parceiro com quem se está namorando, por exemplo, 「我對象」; 「處對象」 refere-se ao ato de namorar. O Wikcionário marca 「處對象」 como uma expressão coloquial usada principalmente na China. O sentido de 「對象」 também é incluído no dicionário do Ministério da Educação (outra metade do relacionamento), e Taiwan também usa 「尋找對象」 e 「交到對象」; a diferença é que, ao falar de seu próprio parceiro, as pessoas em Taiwan geralmente dizem diretamente 男朋友, 女朋友 ou 另一半.",
+    "textHash": "40d04ff23e59"
   },
   "我的文件": {
     "gloss": "meus documentos",
@@ -8621,7 +8624,10 @@
   "河蟹": {
     "gloss": "censura / harmonia / inspeção",
     "glossHash": "223956ab5aa6",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Fonte: caris-events/invade (CC0)",
+    "origin": "Refere-se ao início dos anos 2000, quando a China começou a usar o homófono de 「和諧（清查）」 (harmonia/inspeção) para conteúdo de rede, pois o termo era considerado uma palavra sensível na época.",
+    "textHash": "ca18dde66055"
   },
   "油管": {
     "gloss": "YouTube",
@@ -13224,7 +13230,14 @@
   "陰陽怪氣": {
     "gloss": "sarcasmo ou fala irônica",
     "glossHash": "b5e6e574b18e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Fonte: caris-events/invade (CC0)",
+    "origin": "Refere-se a um tom ou atitude que parece pacífico na superfície, mas que na verdade contém sarcasmo e ironia. 「陰陽怪氣」 é um termo antigo compartilhado por Taiwan e China; a divergência reside na classe gramatical — o uso como adjetivo é um patrimônio comum, enquanto o uso como verbo é um desenvolvimento recente da era da internet na China.",
+    "taiwan_path": "O uso como adjetivo (「這個人陰陽怪氣的」) está incluído no \"Dicionário de Revisão do Mandarim Revisado\" do Ministério da Educação, definido como \"personalidade estranha, difícil de prever\", sendo o mandarim padrão.",
+    "china_path": "A internet na China transformou 「陰陽怪氣」 em um verbo — 「別陰陽怪氣我」, 「他又在陰陽怪氣」, referindo-se ao ato de usar palavras invertidas para zombar e ironizar, originando a abreviação \"yygq\".",
+    "fork_cause": "Divergência de classe gramatical — o uso como adjetivo é uma forma comum a Taiwan e China; usá-lo diretamente como verbo (「陰陽怪語」 ou 「陰陽怪氣某人」) é um uso novo nas comunidades online da China.",
+    "exceptions": "Apenas o uso como verbo (「別陰陽怪氣我」) pertence ao vocabulário da internet da China; o uso como adjetivo (「這個人陰陽怪氣的」) é o mandarim padrão registrado no \"Dicionário de Revisão do Mandarim Revisado\" do Ministério da Educação (definido como \"性情古怪，令人捉摸不定\"), e não está no escopo de marcação.",
+    "textHash": "12a172d8bdc3"
   },
   "階層式分群": {
     "gloss": "agrupamento hierárquico",

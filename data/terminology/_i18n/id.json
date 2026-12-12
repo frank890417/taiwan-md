@@ -212,22 +212,50 @@
   "analog": {
     "gloss": "analog",
     "glossHash": "65d2825f5ed3",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "類比訊號（Taiwan）vs 模擬信號（Tiongkok）。類比電路（Taiwan）vs 模擬電路（Tiongkok）。Taiwan sengaja membedakan antara 「類比（analog）」 dan 「模擬（simulation）」, sehingga maknanya lebih tepat.",
+    "origin": "Teknologi yang merepresentasikan informasi dengan besaran fisik kontinu, berlawanan dengan digital.",
+    "taiwan_path": "Taiwan menggunakan 「類比」, menekankan pada 「類似性」（analogous）, seperti tegangan yang analog dengan bentuk gelombang suara.",
+    "china_path": "Tiongkok menggunakan 「模擬」, di mana 「模擬」 juga digunakan untuk simulation（仿真）, menyebabkan tumpang tindih makna.",
+    "fork_cause": "Titik masuk makna terjemahan berbeda; 「類比」 mengambil makna \"perbandingan yang serupa\", sedangkan 「模擬」 mengambil makna \"meniru atau mensimulasikan\".",
+    "exceptions": "Di Taiwan, 「模擬」 digunakan untuk simulation, dan 「類比」 digunakan untuk analog; kedua kata tersebut sengaja dibedakan.",
+    "textHash": "3901384f6847"
   },
   "arcade-walkway": {
     "gloss": "koridor beratap / trotoar beratap",
     "glossHash": "d97653f583e3",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「亭仔腳」 adalah sebutan dalam bahasa Hokki Taiwan untuk 「騎樓」 (亭仔 = paviliun kecil, 腳 = bagian bawah). Hukum di Taiwan melarang penggunaan 「騎樓」 untuk kepentingan pribadi, namun parkir sepeda motor yang melanggar aturan di 「騎樓」 adalah fenomena perkotaan yang khas di Taiwan.",
+    "origin": "Lorong beratap yang terbentuk dari bagian luar lantai satu bangunan, di mana pejalan kaki dapat berjalan di bawah 「騎樓」 untuk berlindung dari angin dan hujan.",
+    "taiwan_path": "Taiwan mempertahankan istilah 「騎樓」, yang berasal dari dialek Kanton. Karena iklim Taiwan yang sering hujan, 「騎樓」 merupakan fasilitas kota yang penting, dan peraturan telah menetapkan bahwa 「騎樓」 harus digunakan untuk lalu lintas umum.",
+    "china_path": "Tiongkok menyebutnya 「廊道」 atau 「騎樓」 (di wilayah Guangdong/pesisir tenggara), jenis bangunan ini lebih jarang terlihat di kota-kota bagian utara.",
+    "fork_cause": "Selama masa pemerintahan Jepang di Taiwan, Kantor Gubernur mendorong pembangunan 「騎樓」 secara besar-besaran, sehingga menjadi elemen arsitektur ikonik di kota-kota Taiwan.",
+    "exceptions": "Di beberapa wilayah di Taiwan, istilah lisan 「亭仔腳」 (bahasa Hokki) digunakan, terutama oleh generasi tua.",
+    "textHash": "7e66c2994335"
   },
   "array": {
     "gloss": "array",
     "glossHash": "3ab573a5877f",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "陣列 (array 2D) di Taiwan disebut 「二維陣列」, di Tiongkok disebut 「二維數組」。",
+    "origin": "Struktur data yang menyimpan elemen dengan tipe yang sama secara berurutan dalam pemrograman.",
+    "taiwan_path": "Taiwan menggunakan 「陣列」, \"陣\" memiliki makna disusun dalam barisan, menggambarkan visual elemen yang disusun dalam satu baris.",
+    "china_path": "Tiongkok menggunakan 「數組」，\"數\" menekankan data, \"組\" menekankan kumpulan.",
+    "fork_cause": "Perbedaan strategi penerjemahan; 「陣列」 lebih dekat dengan makna bahasa Inggris array (susunan), sedangkan 「數組」 menekankan kumpulan data.",
+    "exceptions": "Beberapa materi pembelajaran JavaScript di Taiwan akan mencantumkan 「數組」 secara bersamaan sebagai referensi.",
+    "textHash": "00ac3627d7c3"
   },
   "ashari": {
     "gloss": "dermawan atau lugas",
     "glossHash": "7710e671bacb",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「阿莎力」 adalah salah satu contoh pergeseran makna yang paling menarik dalam kata pinjaman bahasa Jepang di Taiwan, dari kata sifat makanan dalam bahasa Jepang (ringan/tidak berlemak) → kata sifat kepribadian dalam bahasa Taiwan (爽快大方 - lugas dan murah hati). Pergeseran makna ini mencerminkan konteks budaya di mana orang Taiwan menganggap 「不拖泥帶水」(tidak bertele-tele) sebagai sifat positif. Frekuensi penggunaan di Taiwan bagian tengah dan selatan lebih tinggi daripada di bagian utara, menjadikannya salah satu kosakata khas untuk mengenali dialek lisan Taiwan.",
+    "origin": "「阿莎力」 berasal dari bahasa Jepang 「あっさり」(assari), yang berarti segar, tidak bertele-tele, dan tegas. Dalam bahasa Taiwan, kata ini dipinjam secara fonetik menjadi 「阿莎力」(a-sha-li), di mana nuansanya berkembang dari \"ringan, tidak rumit\" menjadi 「爽快、大方、不計較」(lugas, murah hati, tidak perhitungan), terutama merujuk pada karakter seseorang yang melakukan sesuatu dengan tegas dan tidak cerewet. Di Tiongkok tidak ada kata pinjaman yang setara, dan konsep serupa dideskripsikan dengan bahasa Mandarin lokal seperti 「爽快」, 「大方」, atau 「豪氣」.",
+    "taiwan_path": "Selama periode pemerintahan Jepang, istilah sehari-hari dalam bahasa Jepang masuk ke dalam dialek lisan Taiwan, di mana pelafalan 「あっさり」(assari) diadaptasi menjadi 「阿莎力」 dalam bahasa Taiwan. Setelah perang, istilah ini terus digunakan dalam percakapan sehari-hari di Taiwan, terutama sering muncul dalam konteks penilaian positif untuk menggambarkan seseorang yang melakukan sesuatu dengan tegas dan tidak mempermasalahkan hal kecil: 「他這個人很阿莎力，從來不斤斤計賴。」 (Dia orang yang sangat 阿莎力, tidak pernah perhitungan sedikit pun.) Istilah ini juga digunakan untuk menggambarkan tindakan mentraktir dengan murah hati atau melakukan sesuatu tanpa banyak bicara.",
+    "china_path": "Makna 「あっさり」 tidak memiliki jalur pinjaman di Tiongkok, dan konsep yang serupa dideskripsikan dengan kata-kata lokal seperti 「爽快」(menjawab dengan lugas), 「大方」(tidak pelit), dan 「豪氣」(berjiwa besar dan tidak perhitungan).",
+    "fork_cause": "Kasus tipikal dari sistem pinjaman kata lisan bahasa Jepang di Taiwan. Makna asli 「あっさり」 yang berarti \"ringan dan tidak kental\" mengalami pergeseran makna dalam konteks Taiwan, berkembang dari mendeskripsikan rasa makanan menjadi mendeskripsikan karakter dan gaya bertindak seseorang.",
+    "exceptions": "Bahasa tulisan formal tidak menggunakan 「阿莎力」, melainkan diganti dengan 「爽快」, 「大方」, atau 「直爽」. Istilah ini digunakan secara luas dalam bahasa lisan dan gaya tulisan santai, terutama dengan frekuensi penggunaan yang lebih tinggi di Taiwan bagian selatan.",
+    "textHash": "c60e4dd2654d"
   },
   "awesome": {
     "gloss": "keren atau luar biasa",
@@ -285,7 +313,14 @@
   "bandwidth": {
     "gloss": "lebar pita",
     "glossHash": "47a0f935d57b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「頻寬不夠」(lebar pita tidak cukup) adalah istilah lisan sehari-hari di Taiwan, yang juga digunakan sebagai metafora untuk \"kapasitas otak tidak mencukupi\". Di Tiongkok, mereka menggunakan 「帶寬不夠」.",
+    "origin": "Terjemahan bahasa Mandarin dari bandwidth, merujuk pada laju data maksimum dalam transmisi jaringan.",
+    "taiwan_path": "Taiwan menggunakan 「頻寬」, menekankan pada rentang frekuensi (frekuensi + lebar), sesuai dengan sistem terminologi teknik elektronika.",
+    "china_path": "Tiongkok menggunakan 「帶寬」, menekankan pada lebar pita (band), berasal dari konteks teknik komunikasi.",
+    "fork_cause": "Perbedaan jalur perkembangan industri informasi di kedua sisi selat; Taiwan dipengaruhi oleh materi teknik elektronika dari Jepang serta Inggris dan Amerika; terdapat perbedaan strategi pemilihan kata dalam penerjemahan.",
+    "exceptions": "Beberapa insinyur generasi tua di Taiwan masih mengucapkan 「帶寬」, karena pengaruh dari dokumen teknis Tiongkok.",
+    "textHash": "6913c9af2f11"
   },
   "bc正規形式": {
     "gloss": "bentuk normal BC",
@@ -306,7 +341,13 @@
   "bestie": {
     "gloss": "Sahabat dekat",
     "glossHash": "9a4adb3dba91",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「閨蜜」 (guīmì) dalam beberapa tahun terakhir mulai masuk ke Taiwan (terpengaruh oleh acara hiburan Tiongkok), namun sebagian besar orang Taiwan masih menggunakan 「姐妹淘」.",
+    "origin": "「閨蜜」 (guīmì) di Tiongkok merujuk pada teman perempuan, sedangkan di Taiwan menggunakan 「姐妹淘」 atau 「好姐妹」.",
+    "taiwan_path": "Di Taiwan, orang menggunakan 「姐妹淘」, 「好姐妹」, atau 「死黨」 (sǐdàng - tidak memandang gender), dan jarang menggunakan 「閨蜜」.",
+    "china_path": "Di Tiongkok, 「閨蜜」 (guīmì) sangat sering digunakan dan khusus merujuk pada teman perempuan, seperti dalam 「閨蜜團」 atau 「閨蜜旅行」.",
+    "fork_cause": "Istilah populer di Tiongkok (didorong oleh media sosial pada 2010-an), sementara Taiwan tetap mempertahankan 「姐妹淘」.",
+    "textHash": "2b40b3900cb9"
   },
   "bi-ye-dian-li": {
     "gloss": "upacara kelulusan",
@@ -442,7 +483,14 @@
   "cabbage": {
     "gloss": "kubis",
     "glossHash": "4cf0e5cd1289",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「高麗菜炒飯」(nasi goreng 高麗菜), 「高麗菜豬肉水餃」(pangsit air daging babi 高麗菜) adalah hidangan yang umum di Taiwan. Orang Taiwan menyebutnya 「高麗菜」, namun orang Tiongkok pada awalnya tidak tahu sayuran apa yang dimaksud.",
+    "origin": "Sayuran keluarga Brassicaceae, lembaran daun yang tergulung membentuk bola.",
+    "taiwan_path": "Taiwan menyebutnya 「高麗菜」, berasal dari Semenanjung Korea (Goryeo), di mana orang Taiwan menganggap sayuran ini masuk dari Goryeo; juga menyebutnya 「甘藍」 (nama botani resmi).",
+    "china_path": "Tiongkok menyebutnya 「圓白菜」 (putih bulat) atau 「包菜」 (sayuran yang tergulung), sebutan di berbagai tempat berbeda-beda.",
+    "fork_cause": "Perbedaan sumber penamaan; Taiwan menggunakan nama tempat (高麗), Tiongkok menggunakan deskripsi bentuk luar.",
+    "exceptions": "Secara botani resmi disebut 「甘藍」, di pasar dan percakapan sehari-hari disebut 「高麗菜」.",
+    "textHash": "16936f04926d"
   },
   "cache": {
     "gloss": "cache",
@@ -725,7 +773,13 @@
   "face-value": {
     "gloss": "wajah atau penampilan luar",
     "glossHash": "161f5002045f",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「顏值」 (nilai wajah) memiliki tren masuk ke dalam kalangan muda di Taiwan, tetapi tidak digunakan dalam situasi formal. Istilah yang setara di Taiwan adalah 「長得好看」 (wajah yang tampan/cantik) dan bukan 「顏值高」 (nilai wajah tinggi).",
+    "origin": "「顏值」 (nilai wajah) di Tiongkok merujuk pada penilaian skor penampilan fisik; Taiwan secara tradisional tidak menggunakannya, namun mulai merambah karena internet dalam beberapa tahun terakhir.",
+    "taiwan_path": "Taiwan menggunakan 「長相」 (penampilan), 「外表」 (penampilan luar), 「容貌」 (wajah), 「帥/美」 (tampan/cantik), dan tidak menguantifikasi penampilan menjadi 「值」 (nilai).",
+    "china_path": "「顏值」 (nilai wajah) di Tiongkok sangat sering digunakan: 「顏值高」 (nilai wajah tinggi), 「顏值擔當」 (penanggung jawab nilai wajah), 「顏值即正義」 (nilai wajah adalah keadilan), yang sudah sepenuhnya menjadi bahasa sehari-hari.",
+    "fork_cause": "Pembentukan kata di internet Tiongkok (2010-an), menggabungkan 「顔」 (wajah) dari bahasa Jepang + 「值」 (nilai) dari bahasa Mandarin; Taiwan tidak mengadopsinya.",
+    "textHash": "631702d17f33"
   },
   "facial_cleanser": {
     "gloss": "pembersih wajah",
@@ -808,7 +862,13 @@
   "gao-jia-qiao": {
     "gloss": "jalan layang",
     "glossHash": "07f3155b0b7e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「高架橋」 (jembatan layang) di Taiwan adalah komponen penting dari lanskap kota, dan \"橋下文化\" (budaya di bawah jembatan) (pasar atau tempat parkir di bawah pilar jembatan) juga merupakan cerminan kecerdasan dalam pemanfaatan ruang kota berlapis di Taiwan.",
+    "origin": "「高架橋」 (jembatan layang) mendeskripsikan jalan berbentuk jembatan yang dibangun di tempat tinggi, istilah yang digunakan di kedua sisi pada dasarnya serupa (perbedaan karakter Tradisional dan Sederhana), sementara 「立交橋」 (jembatan layang bertingkat) di Tiongkok secara khusus merujuk pada jembatan persimpangan bertingkat.",
+    "taiwan_path": "Jembatan layang kota di Taiwan (seperti 中正高架橋) adalah fasilitas transportasi perkotaan yang penting, \"高架道路\" (jalan layang) adalah infrastruktur dasar penting dalam perencanaan kota di Taiwan, dan ruang di bawah pilar jembatan juga sering digunakan sebagai tempat parkir atau pasar.",
+    "china_path": "「立交橋」 (jembatan layang bertingkat) di Tiongkok secara khusus merujuk pada jembatan persimpangan bertingkat, sedangkan 「高架路」 (jalan layang) merujuk pada jalan cepat layang, dengan pembedaan yang lebih mendetail.",
+    "fork_cause": "Perbedaan antara karakter Tradisional dan Sederhana serta perbedaan cakupan penggunaan istilah tertentu; 「高架橋」 umum digunakan di Taiwan, sementara di Tiongkok terdapat klasifikasi yang lebih rinci.",
+    "textHash": "bb95d99f094e"
   },
   "gong-che-zhan": {
     "gloss": "halte bus",
@@ -962,7 +1022,14 @@
   "hotel": {
     "gloss": "hotel",
     "glossHash": "857d7518d632",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Di Taiwan, istilah 「酒店」 memiliki makna khusus (tempat pendampingan minum di industri hiburan dewasa), sehingga konteks harus diperhatikan dengan saksama. Orang Tiongkok yang mengatakan 「我住酒店」 (Saya menginap di hotel) akan menimbulkan kesalahpahaman jika diucapkan di Taiwan.",
+    "origin": "Kedua kata tersebut merupakan terjemahan bebas dari 'hotel'. 「飯店」 menekankan pada penyajian makanan (飯), sedangkan 「酒店」 menekankan pada minuman dan perjamuan (酒).",
+    "taiwan_path": "Selama masa penjajahan Jepang, istilah 「飯店」 terus digunakan, dan setelah perang tetap menjadi penulisan serta ucapan utama di Taiwan.",
+    "china_path": "Setelah tahun 1949, 「酒店」 menjadi istilah standar; di Tiongkok, 「飯店」 hanya merujuk pada restoran atau akomodasi kelas bawah.",
+    "fork_cause": "Perbedaan kebijakan bahasa + warisan bahasa Jepang",
+    "exceptions": "Beberapa merek kelas atas di Taiwan menyebut diri mereka sebagai 『酒店』 (seperti Far Eastern International Hotel yang dalam bahasa Inggris adalah hotel, namun papan namanya tetap menggunakan 「飯店」).",
+    "textHash": "d412ac289571"
   },
   "hou-che-ting": {
     "gloss": "shelter bus",
@@ -1050,7 +1117,13 @@
   "ji-pai": {
     "gloss": "potongan ayam goreng khas Taiwan",
     "glossHash": "2f8123831758",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「雞排」 di Taiwan terkenal secara internasional karena ukurannya yang \"lebih besar dari wajah\", merupakan makanan khas yang wajib dicoba oleh wisatawan asing di pasar malam Taiwan, dan juga merupakan simbol inti dari kuliner khas Taiwan.",
+    "origin": "Potongan daging ayam goreng berukuran besar yang dilokalisasi di Taiwan, dilapisi dengan tepung ubi jalar sebelum digoreng, merupakan makanan khas di pasar malam Taiwan.",
+    "taiwan_path": "「雞排」 di Taiwan dikenal dengan ukuran yang sangat besar (biasanya lebih besar dari telapak tangan), disajikan dengan bumbu garam merica dan selasih (jiucengtai), serta merek seperti 「豪大雞排」 adalah simbol budaya Taiwan.",
+    "china_path": "Tiongkok juga memiliki 「炸雞排」, namun proses pembuatan, ukuran, dan bumbunya berbeda dengan versi Taiwan.",
+    "fork_cause": "Kreasi kuliner lokal Taiwan, yang membentuk gaya unik dengan bumbu khas Taiwan dan ukuran yang sangat besar, merupakan simbol kuliner budaya Taiwan.",
+    "textHash": "5a2db8cbba20"
   },
   "ji-qi-xue-xi": {
     "gloss": "pembelajaran mesin",
@@ -1161,7 +1234,13 @@
   "kua-nian": {
     "gloss": "perayaan malam tahun baru",
     "glossHash": "23ba451eb078",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Kembang api 跨年 (perayaan tahun baru) di Taipei 101 adalah perayaan tahunan yang paling memiliki visibilitas internasional di Taiwan, menarik ratusan ribu orang setiap tahunnya, disiarkan langsung di televisi ke seluruh dunia, dan merupakan salah satu simbol visual terpenting bagi citra merek kota di Taiwan.",
+    "origin": "「跨年」 (kuànián) merujuk pada aktivitas melintasi tahun, secara khusus merujuk pada kegiatan malam pergantian tahun dari 31 Desember hingga 1 Januari dalam kalender baru, yang merupakan budaya perayaan modern yang dikembangkan di Taiwan setelah tahun 1990-an, dengan kembang api 跨年 di Taipei 101 sebagai yang paling terkenal.",
+    "taiwan_path": "「跨年」 di Taiwan telah menjadi perayaan modern yang penting, kembang api 跨年 di Taipei 101 adalah perayaan tahunan yang paling dikenal secara internasional di Taiwan, 「跨年演唱會」 (konser pergantian tahun) adalah acara tahunan besar dalam industri hiburan Taiwan, dan 「去哪裡跨年」 (ke mana pergi untuk merayakan tahun baru) adalah topik paling hangat di akhir tahun.",
+    "china_path": "Istilah 「跨年」 di Tiongkok juga telah populer dalam beberapa tahun terakhir, namun bentuk perayaannya berbeda-beda di setiap tempat, 「元旦倒計時」 (hitung mundur Tahun Baru) dan 「跨年晚會」 (pesta pergantian tahun) adalah deskripsi yang umum digunakan, dengan skala keseluruhan dan kekayaan aktivitas kota yang berbeda dengan Taiwan.",
+    "fork_cause": "Budaya 「跨年」 di Taiwan adalah penemuan lokal dari perayaan perkotaan modern, di mana kembang api Taipei 101 menjadikan 跨年 di Taiwan sebagai peristiwa internasional yang disiarkan secara global.",
+    "textHash": "166214d69831"
   },
   "lan-ya": {
     "gloss": "Bluetooth",
@@ -1235,7 +1314,14 @@
   "lingdao": {
     "gloss": "pemimpin, atasan, atau kepala",
     "glossHash": "987316118130",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「領導」 adalah contoh paling tipikal dari kategori F (kata yang sama dengan nuansa berbeda). Ini bukan masalah benar atau salah dalam pemilihan kata, melainkan perbedaan bobot yang dibawa oleh kata yang sama dalam konteks sosial yang berbeda. Cara membedakannya: Jika kata 「領導」 muncul sering dalam teks yang menggambarkan interaksi tempat kerja sehari-hari orang Taiwan, kemungkinan besar itu adalah kebiasaan istilah dari Tiongkok yang meresap masuk, atau dihasilkan oleh sistem AI. Perhatikan secara khusus: \"台灣地區領導人\" adalah istilah kebijakan dari Tiongkok yang menggantikan \"台灣總統\", artikel Taiwan.md sama sekali tidak menggunakan ekspresi ini (lihat file utama TERMINOLOGY.md).",
+    "origin": "「領導」 sebagai kata benda dan kata kerja ada di kedua sisi Taiwan dan Tiongkok, namun frekuensi penggunaan dan nuansanya sangat berbeda. Ini adalah contoh tipikal dari kategori F (kata yang sama dengan nuansa berbeda): kata yang sama, di Taiwan dan Tiongkok, membawa bobot nuansa, bidang penggunaan, dan implikasi sosial yang berbeda.",
+    "taiwan_path": "Di Taiwan, menggunakan 「領導」 sebagai kata kerja (memimpin, memimpin tim) adalah hal yang sangat alami, namun sebagai kata benda untuk menyapa atasan atau pejabat (seperti \"Halo, 領導!\") sangat tidak alami; orang Taiwan tidak akan berbicara seperti itu dalam kehidupan sehari-hari. Sebutan untuk atasan di Taiwan dibedakan berdasarkan situasi: dalam konteks politik menggunakan gelar seperti 「總統」, 「院長」, 「部長」; dalam konteks perusahaan menggunakan 「董事長」, 「總經理」, 「主管」, 「老闆」; di militer dan kepolisian menggunakan 「長官」; dan dalam situasi tidak resmi menggunakan 「大哥」, 「老大」. Menyebut 「領導」 secara langsung di Taiwan akan dianggap sebagai penggunaan yang \"sedikit aneh\", dan biasanya muncul dalam laporan yang menggambarkan sistem politik Tiongkok.",
+    "china_path": "「領導」 adalah kata sehari-hari yang frekuensinya tinggi di Tiongkok dan dapat digunakan secara luas untuk merujuk pada atasan mana pun di tempat kerja. Ungkapan seperti 「你好，領導！」「請領導指示」「感謝領導關心」 adalah ekspresi yang sepenuhnya alami. Dalam sistem partai dan pemerintahan, 「各級領導幹部」 dan 「領導班子」 adalah istilah resmi yang membawa nuansa kesadaran hierarki dan formalitas yang jelas. Dalam konteks tidak resmi, 「領導」 juga dapat digunakan untuk menyebut atasan dengan nada sindiran atau ejekan.",
+    "fork_cause": "Sistem partai dan pemerintahan di Tiongkok sangat sering menggunakan kata 「領導」, yang telah meresap ke dalam bahasa sehari-hari dalam jangka waktu lama, sehingga 「領導」 menjadi panggilan yang paling alami untuk atasan di Tiongkok. Sebaliknya, Taiwan mempertahankan diferensiasi gelar yang lebih banyak, dan fungsi panggilan sehari-hari untuk 「領導」 tidak pernah berkembang menjadi seperti itu.",
+    "exceptions": "Aturan artikel Taiwan.md: - Saat mendeskripsikan perusahaan/politik Taiwan $ ightarrow$ jangan gunakan 「領導」 untuk menyebut tokoh spesifik, gunakan gelar jabatan atau 「領袖\" - Saat mendeskripsikan sistem partai dan pemerintahan Tiongkok $ ightarrow$ 「領導」 adalah kata yang paling akurat dan harus dipertahankan - Diskusi abstrak (seperti 「領導力」, 「領導風格」) $ ightarrow$ alami di kedua sisi dan dapat digunakan.",
+    "textHash": "b7986964431f"
   },
   "loading": {
     "gloss": "Memuat (載入)",
@@ -1262,7 +1348,13 @@
   "ma-la-guo": {
     "gloss": "hot pot mala",
     "glossHash": "05ead6497870",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "麻辣鍋 di Taiwan terkenal dengan gaya hotpot kembar (鴛鴦鍋), yang memungkinkan mereka yang tidak bisa makan pedas untuk tetap menikmatinya di meja yang sama, menjadikannya pilihan utama untuk berkumpul saat musim dingin di Taiwan, mencerminkan inklusivitas dalam desain kuliner Taiwan.",
+    "origin": "「麻辣」 merujuk pada rangsangan ganda dari bunga merica (麻) dan cabai (辣), berasal dari budaya kuliner Sichuan; nama di kedua sisi selat serupa, namun setelah mengalami lokalisasi, terbentuk budaya konsumsi yang berbeda.",
+    "taiwan_path": "麻辣鍋 di Taiwan memiliki ciri khas鴛鴦鍋 (setengah pedas dan setengah kuah bening), di mana kuah dasarnya memadukan teknik rasa bumbu khas Taiwan (台式滷味), dengan merek seperti 鼎王 sebagai perwakilan.",
+    "china_path": "Sichuan dan Chongqing adalah tempat asalnya, dengan rempah-rempah yang lebih kuat dan bumbu dasar yang lebih kompleks, menjadikannya salah satu budaya kuliner paling representatif di Tiongkok.",
+    "fork_cause": "Makanan dengan sumber yang sama mengalami lokalisasi masing-masing di kedua sisi selat, di mana versi Taiwan mengintegrasikan teknik kuah dasar bumbu khas Taiwan.",
+    "textHash": "7d86a73e1dbe"
   },
   "ma-zu": {
     "gloss": "Mazu (dewi laut)",
@@ -1289,12 +1381,25 @@
   "men-zhen": {
     "gloss": "Kunjungan rawat jalan",
     "glossHash": "5283ba03d773",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Kemacetan pada 門診 (poli rawat jalan) di rumah sakit besar di Taiwan adalah masalah jangka panjang, ketidakseimbangan layanan medis bertingkat di mana 「做大醫院的事，基層診所沒事做」(melakukan pekerjaan rumah sakit besar, klinik dasar tidak ada pekerjaan) adalah isu penting dalam kebijakan medis Taiwan.",
+    "origin": "Istilah asli bahasa Mandarin, 「門診」 merujuk pada layanan pemeriksaan medis non-rawat inap di rumah sakit atau klinik, istilah yang digunakan di Taiwan dan Tiongkok benar-benar sama (tidak ada perbedaan antara karakter Tradisional dan Sederhana).",
+    "taiwan_path": "Sistem 門診 di Taiwan sudah lengkap, di bawah sistem asuransi kesehatan nasional, sebagian besar biaya 門診 ditanggung oleh asuransi kesehatan, 「看門診」 adalah cara mencari pengobatan yang paling umum bagi orang Taiwan, dan kemacetan pada 門診 di rumah sakit besar adalah hal yang lumrah.",
+    "china_path": "Sistem 門診 di Tiongkok serupa, masalah kemacetan 門診 di rumah sakit tingkat tiga sangat serius, nomor antrean sangat terbatas, dan fenomena 「搶號」 (berebut nomor) sangat umum.",
+    "fork_cause": "Perbedaan karakter Tradisional dan Sederhana, sistem asuransi kesehatan nasional di Taiwan membuat akses 門診 menjadi lebih merata.",
+    "textHash": "1cf4630c43b6"
   },
   "metal-shed": {
     "gloss": "Rumah seng atau struktur seng",
     "glossHash": "f3e0c35abc40",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「鐵皮屋」(rumah seng besi) di Taiwan hampir menjadi sinonim untuk bangunan ilegal, terutama merujuk pada tambahan bangunan di atap. Dalam isu renovasi perkotaan di Taiwan, 「拆除鐵皮屋」(pembongkaran rumah seng) adalah tuntutan kebijakan yang umum. Rumah seng terasa panas dan pengap di musim panas, menjadi mimpi buruk bagi penyewa rumah di Taiwan.",
+    "origin": "Bangunan sederhana yang dibangun dengan 鐵皮 (pelat baja bergelombang)",
+    "taiwan_path": "Taiwan menyebutnya 「鐵皮屋」, yang merupakan salah satu ciri khas pemandangan kota di Taiwan, umum ditemukan pada tambahan bangunan di atap, pabrik, dan bangunan sementara",
+    "china_path": "Tiongkok menyebutnya 「活動板房」 (bangunan sementara di lokasi konstruksi) atau 「彩鋼房」 (bangunan pelat baja berwarna)",
+    "fork_cause": "Digunakan secara luas selama periode pembangunan ekonomi pasca-perang di Taiwan, membentuk istilah pemandangan kota yang khas",
+    "exceptions": "Dokumen bangunan resmi menyebutnya 「違章建築」 (bangunan ilegal), sedangkan 「鐵皮屋」 adalah sebutan lisan sehari-hari",
+    "textHash": "f78e46c70101"
   },
   "middle_school": {
     "gloss": "sekolah menengah pertama",
@@ -1358,7 +1463,14 @@
   "netizen_ptt": {
     "gloss": "warga net (khusus Taiwan)",
     "glossHash": "da3d1d431dba",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「鄉民」 (shāngmín) membawa identitas budaya PTT yang kuat, merupakan istilah budaya internet yang unik di Taiwan. Istilah turunan seperti 「鄉民力量」(kekuatan warga) dan 「鄉民公審」(pengadilan publik oleh warga) merupakan ciri khas Taiwan.",
+    "origin": "「鄉民」 (shāngmín) awalnya merujuk pada penduduk desa, namun digunakan sebagai sebutan diri oleh PTT (BBS terbesar di Taiwan), sehingga menjadi istilah umum untuk pengguna internet di Taiwan.",
+    "taiwan_path": "PTT menyebut diri mereka sebagai 「八卦鄉民」 (warga gosip), dan 「鄉民」 (shāngmín) menjadi identitas inti dalam budaya internet Taiwan.",
+    "china_path": "Tiongkok menggunakan 「網民」 (wǎngmín) (warga internet), yang merupakan istilah deskriptif netral tanpa keterkaitan budaya platform tertentu.",
+    "fork_cause": "Ekspor budaya PTT + Konstruksi identitas komunitas daring Taiwan.",
+    "exceptions": "Media resmi di Taiwan menggunakan 「網友」 (wǎngyǒu) atau 「網路使用者」 (pengguna internet).",
+    "textHash": "d944d5e60f62"
   },
   "new_zealand": {
     "gloss": "Selandia Baru",
@@ -1434,7 +1546,13 @@
   "pei-shen-tuan": {
     "gloss": "juri",
     "glossHash": "3b4256937011",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Implementasi sistem 「國民法官」(hakim rakyat) di Taiwan merupakan terobosan besar dalam reformasi peradilan Taiwan, dan juga memicu diskusi luas mengenai kualitas kewarganegaraan, efisiensi peradilan, dan keadilan kasus individu, yang merupakan perbedaan sistem yang sedang berlangsung di Taiwan.",
+    "origin": "Diskusi panjang mengenai sistem 「陪審團」(juri) di Taiwan, dan uji coba sistem 「國民法官」(hakim rakyat) pada tahun 2023, merupakan salah satu perbedaan kontemporer terpenting dalam sistem hukum antara Taiwan dan Tiongkok; Tiongkok tidak memiliki sistem 「陪審團」(juri), tetapi memiliki sistem 「人民陪審員」(juri rakyat).",
+    "taiwan_path": "Taiwan mulai menerapkan sistem 「國民法官」(hakim rakyat) pada tahun 2023 (mengadopsi sebagian semangat 「陪審團」(juri)), yang memungkinkan warga sipil umum berpartisipasi dalam pengadilan kasus pidana besar, yang merupakan tonggak sejarah penting dalam reformasi peradilan Taiwan, sementara perdebatan sistem antara 「陪審團」(juri) dan 「國民法官」(hakim rakyat) terus berlangsung.",
+    "china_path": "Tiongkok tidak memiliki sistem 「陪審團」(juri) gaya Barat, sistem 「人民陪審員」(juri rakyat) memungkinkan warga sipil biasa berpartisipasi dalam beberapa kasus dengan status sebagai juri, namun hak keputusan tetap berada di tangan hakim profesional.",
+    "fork_cause": "Penerapan sistem 「國民法官」(hakim rakyat) oleh Taiwan adalah perbedaan peradilan yang sedang berlangsung, di mana Taiwan bergerak ke arah keterlibatan sebagian warga sipil dalam pengadilan.",
+    "textHash": "101a763d1ecf"
   },
   "performance_kpi": {
     "gloss": "kinerja",
@@ -1474,7 +1592,14 @@
   "pineapple": {
     "gloss": "nanas",
     "glossHash": "49986794b067",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Pineapple pastry (鳳梨酥) adalah oleh-oleh yang terkenal. Salah satu perbedaan istilah antara Taiwan dan Tiongkok yang paling sering disebutkan adalah penggunaan 「鳳梨」 oleh orang Taiwan dan 「菠蘿」 oleh orang Hong Kong. \"旺來\" dalam bahasa Minnan memiliki arti mengundang kekayaan dan keberuntungan, oleh karena itu toko-toko di Taiwan sering menggunakan istilah 鳳梨.",
+    "origin": "Buah tropis, kulit luar berduri, daging buah manis dan asam",
+    "taiwan_path": "Taiwan menggunakan 「鳳梨」, yang berasal dari transliterasi karakter dari istilah bahasa Minnan 「旺來（ông-lâi）」, yang memiliki makna keberuntungan \"旺旺來\"",
+    "china_path": "Tiongkok dan Hong Kong menggunakan 「菠蘿」, yang diambil dari kemiripan bentuknya dengan \"波羅蜜\"; pengucapannya dalam bahasa Kanton adalah 「菠蘿」",
+    "fork_cause": "Penamaan sistem bahasa Minyan di Taiwan (旺來→鳳梨), Tiongkok menggunakan penamaan berdasarkan bentuk/bahasa Kanton (菠蘿)",
+    "exceptions": "Tidak ada",
+    "textHash": "22082179ff3f"
   },
   "ping-ban": {
     "gloss": "Tablet",
@@ -1501,7 +1626,14 @@
   "port": {
     "gloss": "port komunikasi",
     "glossHash": "25fe069ad05c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "80 通訊埠 (Taiwan) vs 80 端口 (Tiongkok). USB 通訊埠 (Taiwan) vs USB 端口 (Tiongkok). Karakter 「埠」 adalah penggunaan khusus dalam istilah teknologi informasi di Taiwan.",
+    "origin": "Nomor saluran logis untuk komunikasi jaringan, atau soket fisik untuk koneksi perangkat keras",
+    "taiwan_path": "Taiwan menggunakan 「通訊埠」, 「埠」 berarti pelabuhan/dermaga, 「通訊埠」 berarti pelabuhan komunikasi (tempat masuk dan keluarnya data), maknanya lebih kaya",
+    "china_path": "Tiongkok menggunakan 「端口」, 「端」 merujuk pada ujung, 「口」 merujuk pada bukaan, menggambarkan titik akhir yang terhubung",
+    "fork_cause": "Taiwan tetap menggunakan karakter 「埠」 (citra pelabuhan), Tiongkok memilih 「端口」 yang lebih modern",
+    "exceptions": "Dalam percakapan sehari-hari di Taiwan, sering langsung menyebut port (terutama oleh pengembang program)",
+    "textHash": "a5769adf6a7f"
   },
   "post": {
     "gloss": "unggahan di media sosial",
@@ -1518,7 +1650,14 @@
   "potato": {
     "gloss": "kentang",
     "glossHash": "85c45d23b589",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「土豆」dalam konteks Taiwan merujuk pada 「花生」(kacang tanah), bukan 馬鈴薯! Ini adalah contoh kekeliruan yang paling tipikal dalam komunikasi sehari-hari antara Taiwan dan Tiongkok. Di Taiwan 「土豆=花生」, di Tiongkok 「土豆=馬鈴薯」.",
+    "origin": "Umbi dari tanaman keluarga terong-terangan, berasal dari pegunungan Andes di Amerika Selatan",
+    "taiwan_path": "Taiwan menggunakan 「馬鈴薯」, dinamai demikian karena bentuknya yang mirip dengan lonceng yang dirangkai, nama ini sudah ada dalam literatur Dinasti Qing",
+    "china_path": "Tiongkok menyebut 「土豆」, 「土」 menekankan tumbuh di dalam tanah, 「豆」 menggambarkan bentuknya, istilah ini umum digunakan di wilayah Utara",
+    "fork_cause": "Taiwan dan Tiongkok masing-masing terus menggunakan kebiasaan penamaan yang berbeda saat istilah tersebut masuk pada masa Dinasti Qing",
+    "exceptions": "Dalam percakapan lisan di Taiwan, terkadang disebut 「洋芋」, terutama untuk 洋芋片 (洋芋片=keripik kentang)",
+    "textHash": "c35da2295021"
   },
   "president": {
     "gloss": "Presiden",
@@ -1633,12 +1772,25 @@
   "recursion": {
     "gloss": "rekursi",
     "glossHash": "13f18873f777",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Algoritma 遞迴 (Taiwan) vs 遞歸 (Tiongkok). Dalam pendidikan pemrograman, perbedaan istilah ini sangat membingungkan siswa Taiwan saat membaca materi dari Tiongkok.",
+    "origin": "Teknik pemrograman di mana fungsi memanggil dirinya sendiri",
+    "taiwan_path": "Taiwan menggunakan 「遞迴」, \"遞\" berarti meneruskan, \"迴\" berarti kembali, menggambarkan proses fungsi yang diteruskan lalu kembali",
+    "china_path": "Tiongkok menggunakan 「遞歸」, \"歸\" memiliki makna kembali, \"遞歸\" berarti diteruskan berlapis-lapis lalu kembali",
+    "fork_cause": "Perbedaan pemilihan kata terjemahan; \"迴\" dan \"歸\" keduanya memiliki konsep kembali, tetapi pemilihan karakternya berbeda",
+    "exceptions": "Tidak ada",
+    "textHash": "ed30a75e98af"
   },
   "reliable": {
     "gloss": "reliable",
     "glossHash": "14d702e85988",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「不靠譜」(tidak dapat diandalkan) akan dimengerti di Taiwan tetapi terasa sangat khas Tiongkok. Orang Taiwan akan mengatakan 「這個人很不可靠」(orang ini tidak dapat diandalkan) atau langsung mengatakan 「很雷」(sangat tidak bisa diandalkan/berisiko).",
+    "origin": "Di Tiongkok, 「靠譜」(dapat diandalkan) dan 「不靠譜」(tidak dapat diandalkan) adalah bahasa lisan sehari-hari, sedangkan di Taiwan, 「可靠」(dapat diandalkan), 「靠得住」(bisa diandalkan), dan 「不靠譜」 tidak umum digunakan.",
+    "taiwan_path": "Di Taiwan, orang akan mengatakan 「可靠」(dapat diandalkan), 「靠得住」(bisa diandalkan), 「穩」(stabil), atau 「放心」(tenang/yakin), dan jarang mengatakan 「靠譜」。",
+    "china_path": "Di Tiongkok, 「靠譜」(dapat diandalkan) dan 「不靠譜」(tidak dapat diandalkan) adalah bahasa lisan dengan frekuensi sangat tinggi yang digunakan hampir setiap hari.",
+    "fork_cause": "Kata bahasa lisan dialek Utara, tidak populer di Taiwan.",
+    "textHash": "9d6e7be9fc4e"
   },
   "ren-gong-zhi-hui": {
     "gloss": "kecerdasan buatan (AI)",
@@ -1659,7 +1811,14 @@
   "repost": {
     "gloss": "kirim ulang atau bagikan",
     "glossHash": "6ce6202b669b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Dalam budaya PTT Taiwan, istilah 「轉錄」(transkripsi/kutipan resmi dengan mencantumkan sumber) digunakan, dan dalam percakapan sehari-hari menggunakan 「轉貼」. \"「未經授權轉貼」\" adalah istilah yang umum dalam diskusi hak cipta internet di Taiwan.",
+    "origin": "Menyalin atau membagikan konten internet milik orang lain ke halaman milik sendiri",
+    "taiwan_path": "Taiwan menggunakan 「轉貼」, melanjutkan penggunaan 「貼文」 (postingan), di mana 「轉」 berarti meneruskan dan 「貼」 berarti menerbitkan",
+    "china_path": "Tiongkok menggunakan 「轉發」, di mana 「轉」 berarti meneruskan dan 「發」 berarti menerbitkan, konsisten dengan fitur 「轉發」 di Weibo",
+    "fork_cause": "Budaya karakter 「貼」 di Taiwan (貼文→轉貼), budaya karakter 「發」 di Tiongkok (發帖→轉發)",
+    "exceptions": "Tombol \"Bagikan\" di Facebook Taiwan juga disebut 「分享」, namun dalam percakapan sehari-hari disebut 「轉貼」",
+    "textHash": "f9a82fc6c457"
   },
   "resolution": {
     "gloss": "resolusi gambar atau tampilan",
@@ -1759,12 +1918,24 @@
   "software": {
     "gloss": "Perangkat lunak (軟體)",
     "glossHash": "73429f4ec99f",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Taiwan menggunakan 「體」, Tiongkok menggunakan 「件」, ini adalah salah satu perbedaan paling sistematis dalam istilah komputer antara Taiwan dan Tiongkok. Perluasan: 硬體/硬件, 韌體/固件, 程式/程序, 檔案/文件.",
+    "origin": "Terjemahan bahasa Mandarin dari bahasa Inggris software",
+    "taiwan_path": "Seri 「體」: 軟體、硬體、韌體 (diseragamkan dengan karakter 「體」)",
+    "china_path": "Seri 「件」: 軟件、硬件 (diseragamkan dengan karakter 「件」)",
+    "fork_cause": "Taiwan dan Tiongkok membangun sistem istilah komputer masing-masing dengan strategi penerjemahan yang berbeda",
+    "textHash": "71510b1e606e"
   },
   "song-bing": {
     "gloss": "wafel atau pancake",
     "glossHash": "5045d0ec4557",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Budaya 「鬆餅店」(toko waffle/pancake) di Taiwan meledak pada tahun 2010-an dan menjadi inti dari budaya swafoto di kafe, \"minum teh sore dengan 鬆餅\" adalah skenario penting dalam budaya konsumsi perkotaan di Taiwan.",
+    "origin": "「鬆餅」 dinamai berdasarkan teksturnya, di mana 「鬆餅」 di Taiwan mencakup waffle dan pancake sekaligus; 「華夫餅」 di Tiongkok adalah transliterasi bunyi untuk waffle, sehingga pembedanya lebih detail.",
+    "taiwan_path": "Budaya kafe 鬆餅 di Taiwan meledak pada tahun 2010-an, 「厚鬆餅」 (waffle tebal) menjadi titik swafoto populer di IG, mewakili estetika kuliner dari budaya kafe di Taiwan.",
+    "china_path": "Di Tiongkok, biasanya membedakan antara 「華夫餅」 (waffle) dan 「鬆餅」 (pancake), pembedanya lebih detail dibandingkan di Taiwan.",
+    "fork_cause": "「鬆餅」 di Taiwan digunakan sebagai nama umum untuk hidangan penutup, sementara di Tiongkok cenderung membedakan jenis yang berbeda.",
+    "textHash": "42b8b7c2a81d"
   },
   "source_code": {
     "gloss": "kode sumber",
@@ -1832,7 +2003,14 @@
   "submit": {
     "gloss": "kirim atau kumpulkan",
     "glossHash": "864b79219b94",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Tombol di situs web Taiwan sangat umum menggunakan 「送出」; kemunculan tombol 「提交」 atau 「提交申請」 dalam teks utama di Taiwan sebagian besar merupakan jejak dari layanan Tiongkok atau terjemahan.",
+    "origin": "Menyerahkan dokumen, data, atau hasil karya kepada instansi, sistem, atau atasan.",
+    "taiwan_path": "Konteks sehari-hari di Taiwan dibagi berdasarkan target: tombol web menggunakan 「送出」 (untuk pengiriman pesan menggunakan 「傳送」), tugas sekolah menggunakan 「繳交」, dokumen pemerintah menggunakan 「陳報／呈交／提出」; untuk commit dalam kontrol versi, pengembang di Taiwan lebih sering menggunakan bahasa Inggris \"commit\", atau jika menggunakan bahasa Mandarin disebut 「送交」. 「提交」 dipertahankan untuk urusan formal dan dokumen perusahaan (seperti 「提交審議」, 「提交董事會」).",
+    "china_path": "Di Tiongkok, 「提交」 digunakan secara menyeluruh dalam kehidupan sehari-hari: 「提交申請」, 「提交作業」, tombol pun menggunakan 「提交」, di lingkaran pengembangan juga menyebut 「提交代碼」, 「提交 commit」 — makna kata diperluas ke semua tindakan penyerahan.",
+    "fork_cause": "Lokalisasi UI situs web Taiwan secara tradisional menggunakan 「送出」, sementara korpus daring Tiongkok menjadikan 「提交」 sebagai istilah sehari-hari; kebiasaan antarmuka masing-masing di kedua sisi Taiwan dan Tiongkok memperkuat perbedaan ini.",
+    "exceptions": "「提交審議」 dan 「提交董事會」 dalam urusan formal dan dokumen perusahaan di Taiwan adalah penggunaan yang sah.",
+    "textHash": "54b75bf3f690"
   },
   "sushi": {
     "gloss": "Sushi",
@@ -1849,7 +2027,14 @@
   "taiwanese_banquet": {
     "gloss": "perjamuan makan bersama tradisional di Taiwan",
     "glossHash": "52d82f88b907",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「辦桌」 adalah kosakata penting dalam budaya Taiwan, dan 「總鋪師」(ahli katering) adalah peran penting dalam budaya kuliner rakyat. Film 「總鋪師」(2013) mencerminkan pentingnya budaya ini.",
+    "origin": "「辦桌」 adalah istilah dalam bahasa Minnan, yang arti aslinya adalah \"menyiapkan meja dan mengadakan perjamuan\", merupakan bentuk perjamuan luar ruangan untuk pernikahan, pemakaman, dan perayaan lainnya dalam tradisi Taiwan.",
+    "taiwan_path": "「辦桌」 di Taiwan memiliki model bisnis yang lengkap (ahli katering, truk dapur, koki sementara) dan budaya ritual, yang melambangkan kehangatan hubungan antarmanusia setempat.",
+    "china_path": "「流水席」 di Tiongkok merujuk pada perjamuan yang hidangannya disajikan terus-menerus, bentuknya berbeda; tidak ada padanan langsung untuk budaya 「辦桌」 di Taiwan.",
+    "fork_cause": "Tradisi perjamuan yang dibawa oleh imigran Minnan berkembang secara mandiri di Taiwan menjadi model bisnis yang lengkap.",
+    "exceptions": "Dalam penulisan formal terkadang menggunakan 「戶外宴席」.",
+    "textHash": "708bc148c7dd"
   },
   "taiwanese_opera": {
     "gloss": "opera tradisional Taiwan",
@@ -1888,7 +2073,14 @@
   "taxi-driver": {
     "gloss": "pengemudi kendaraan",
     "glossHash": "cc5abb45151e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「運將」 adalah sebutan akrab yang khas di Taiwan, yang mengandung rasa hormat terhadap pengemudi profesional. Saat memanggil taksi, mengucapkan 「運將！」 adalah cara penggunaan yang ramah dan bergaya lama di Taiwan.",
+    "origin": "Bahasa Minnan 「運將（ūn-tsiàng）」, awalnya merujuk pada pengemudi yang mengendarai truk atau taksi.",
+    "taiwan_path": "Taiwan mengembangkan 「運將」 dari bahasa lisan Minnan, sebagai panggilan akrab untuk pengemudi taksi atau pengemudi profesional, yang mengandung makna hormat.",
+    "china_path": "Tiongkok menggunakan 「師傅」 (akrab) atau 「司機」 (formal), tidak ada penggunaan 「運將」.",
+    "fork_cause": "Dasar budaya bahasa Minnan; Taiwan menggunakan bahasa Minnan untuk menyebut pekerja profesional, di mana 「將」 memiliki arti teknisi atau ahli.",
+    "exceptions": "Dalam situasi formal di Taiwan, 「司機」 atau 「駕駛員」 digunakan, sedangkan 「運將」 adalah sebutan akrab.",
+    "textHash": "8982229a6612"
   },
   "thread": {
     "gloss": "thread",
@@ -1999,7 +2191,14 @@
   "usb_drive": {
     "gloss": "USB flash drive",
     "glossHash": "246a3a6e7bab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Istilah di tiga wilayah berbeda: 「隨身碟」(Taiwan), 「U盤」(Tiongkok), dan 「USB手指」(Hong Kong), adalah contoh terbaik dari perbedaan penamaan kosakata teknologi modern di antara Taiwan, Tiongkok, dan Hong Kong.",
+    "origin": "Cara penamaan di setiap tempat sangat berbeda. Taiwan menekankan karakteristik 'mudah dibawa bersama'; Tiongkok menamainya dengan huruf pertama 'U' dari USB; Hong Kong menyebutnya 「手指」 (jari) untuk menggambarkan bentuknya.",
+    "taiwan_path": "Pada awal 2000-an saat USB 隨身碟 mulai populer, penamaan di Taiwan menekankan pada 「隨身攜帶的磁碟」(cakram yang dibawa bersama).",
+    "china_path": "Tiongkok menamainya 「U盤」(U disk), singkat dan langsung, dan telah menjadi standar di Tiongkok.",
+    "fork_cause": "Setiap tempat menamai sendiri, kurangnya mekanisme penamaan yang seragam antara Taiwan dan Tiongkok.",
+    "exceptions": "Di Taiwan, ada juga orang yang menyebutnya 『USB』 tetapi tidak menyebutnya 『U盤』.",
+    "textHash": "503ec8d1198d"
   },
   "useful-content": {
     "gloss": "konten yang berguna",
@@ -2184,12 +2383,24 @@
   "yao-kong-qi": {
     "gloss": "remote kontrol",
     "glossHash": "689b80974a44",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「遙控器在哪」 adalah dialog klasik di ruang tamu rumah tangga di Taiwan, dan 「搶遙控器」 juga menjadi metafora budaya dalam hubungan keluarga, yang melambangkan hubungan kekuasaan dalam keluarga dalam memilih saluran televisi.",
+    "origin": "「遙控」 adalah terjemahan bebas dari remote control, istilah yang digunakan di Taiwan dan Tiongkok benar-benar sama (hanya perbedaan karakter tradisional dan sederhana).",
+    "taiwan_path": "「遙控器」 di Taiwan telah menjadi istilah standar, 「電視遙控器」 dan 「冷氣遙控器」 adalah kosakata sehari-hari di rumah tangga.",
+    "china_path": "Tiongkok juga menggunakan 「遥控器」, dan 「遙控器」 adalah penulisan standar.",
+    "fork_cause": "Perbedaan karakter tradisional dan sederhana, konsepnya benar-benar sama.",
+    "textHash": "1100f980ddb2"
   },
   "yao-shi-quan": {
     "gloss": "Gantungan kunci",
     "glossHash": "48be20e82791",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Berbagai tempat wisata di Taiwan menjual suvenir 「鑰匙圈」 (gantungan kunci), yang merupakan kategori produk penting dalam budaya pariwisata Taiwan, dengan bentuk yang mencakup artefak kuil hingga makanan khas Taiwan.",
+    "origin": "Taiwan menggunakan 「圈」 (lingkaran) untuk mendeskripsikannya, sedangkan Tiongkok menggunakan 「扣」 (pengait) atau 「鏈」 (rantai) untuk benda yang sama, di mana penamaan tersebut menekankan pada karakteristik fisik yang berbeda.",
+    "taiwan_path": "Istilah 「鑰匙圈」 di Taiwan sudah sangat baku, dan 「鑰匙圈」 sebagai suvenir di tempat wisata adalah buah tangan yang penting.",
+    "china_path": "Istilah 「鑰匙扣」 lebih umum digunakan di Tiongkok, dan 「鑰匙鏈」 juga terkadang digunakan.",
+    "fork_cause": "Penamaan bagian yang berbeda dari benda yang sama (圈/扣), mencerminkan perbedaan kebiasaan bahasa.",
+    "textHash": "142ece792d66"
   },
   "year_end_party": {
     "gloss": "jamuan makan malam akhir tahun",
@@ -2325,7 +2536,13 @@
   "zhuan-yun-zhan": {
     "gloss": "pusat transit transportasi",
     "glossHash": "18dc618fd230",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「台北轉運站」(Stasiun Transit Taipei) adalah pusat transportasi perjalanan jauh yang paling penting di Taipei, dan 「搭車去轉運站」(naik kendaraan ke stasiun transit) adalah kenangan bersama bagi orang Taiwan saat pulang kampung atau melakukan perjalanan jauh.",
+    "origin": "Taiwan menggunakan istilah 「轉運站」 (stasiun transit) untuk pusat pertukaran transportasi multi-moda, sementara Tiongkok lebih sering menggunakan 「交通樞紐」 (pusat transportasi) atau 「換乘中心」 (pusat transit).",
+    "taiwan_path": "「台北轉運站」 (Stasiun Transit Taipei) dan 「台中轉運站」 (Stasiun Transit Taichung) adalah pusat pertukaran transportasi kota dan bus jarak jauh yang penting, dan istilah 「轉運站」 telah menjadi istilah yang baku.",
+    "china_path": "Fasilitas serupa di Tiongkok lebih banyak disebut 「交通樞紐」 (pusat transportasi) atau 「客運樞紐」 (pusat transportasi penumpang), yang menekankan sifat titik strategis.",
+    "fork_cause": "Taiwan menggunakan 「轉運」 (transit) untuk menekankan fungsi pertukaran, sementara kosakata resmi Tiongkok menggunakan 「樞紐」 (pusat/hub) untuk menekankan sifat titik strategis.",
+    "textHash": "a11ad6aa38bf"
   },
   "zhuo-ji": {
     "gloss": "komputer desktop",
@@ -11892,7 +12109,10 @@
   "贏麻": {
     "gloss": "pasti menang atau kemenangan yang pasti",
     "glossHash": "3a50fe8fdb4c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Kemenangan yang bertubi-tubi sudah tidak bisa dihitung lagi dan membuat orang merasa mati rasa. Terkadang hal ini juga menjadi ejekan bahwa pemerintah Tiongkok akan selalu menang melawan orang lain dan tidak mungkin kalah. Istilah di Taiwan adalah 「穩贏」(menang pasti) / 「贏定」(pasti menang), sedangkan istilah di Tiongkok adalah 「贏麻」(menang sampai mati rasa).",
+    "textHash": "054d0c6ed832"
   },
   "走起": {
     "gloss": "mulai, berangkat, atau ayo jalan",
@@ -11927,7 +12147,9 @@
   "超級市場": {
     "gloss": "pasar swalayan atau supermarket",
     "glossHash": "0f8e6378f904",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Digunakan di kedua sisi selat, tetap simpan sebagai catatan untuk menghindari perbedaan yang tidak tepat (Zheyu 2026-09-05 standar): Istilah standar yang berlaku di Tiongkok saat ini sama-sama 「超市／超級市場」 (supermarket), 「自選市場」 adalah istilah yang sudah usang atau jarang digunakan, tidak ada perbedaan saat ini.",
+    "textHash": "4f75b9669e77"
   },
   "超額": {
     "gloss": "melebihi batas atau jumlah berlebih",
@@ -11937,7 +12159,9 @@
   "跟隨": {
     "gloss": "mengikuti atau pelacakan",
     "glossHash": "fbfe6df0288b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Digunakan di kedua sisi (Taiwan dan Tiongkok), tetap pertahankan sebagai catatan tanpa perbedaan yang jelas (Zheyu 2026-09-05 standar): Kedua kata adalah kata kerja umum yang digunakan di kedua sisi; untuk fitur 「關注」(mengikuti) di platform komunitas, terdapat istilah lain yang biasa digunakan di kedua sisi, sehingga kelompok ini tidak memiliki perbedaan yang jelas.",
+    "textHash": "971c4cc3a3ff"
   },
   "跨國公司": {
     "gloss": "perusahaan multinasional",
@@ -11952,7 +12176,10 @@
   "跳樓機": {
     "gloss": "Wahana jatuh bebas (大怒神 / 自由落體)",
     "glossHash": "d7ff513a0856",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Fasilitas 自由落體 (jatuh bebas) yang muncul di taman hiburan, akan membawa penumpang ke ketinggian terlebih dahulu sebelum dilepaskan dan jatuh secara tiba-tiba.",
+    "textHash": "4ea64f2cdec5"
   },
   "跳脫": {
     "gloss": "Melarikan diri (跳脫)",
@@ -11962,12 +12189,18 @@
   "跳閘": {
     "gloss": "Pemutus arus (跳電)",
     "glossHash": "1c62dae0e462",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Dalam pasokan listrik, pemutusan sirkuit listrik karena kelebihan beban atau hubungan arus pendek.",
+    "textHash": "615021c0e4c4"
   },
   "踩一捧一": {
     "gloss": "Merendahkan orang lain demi keuntungan diri (自抬身價)",
     "glossHash": "8a159acf4d07",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Merendahkan hal lain demi menonjolkan kelebihan dari suatu hal tertentu. Terkadang dilakukan untuk menunjukkan rasa superioritas.",
+    "textHash": "6f02c072521e"
   },
   "踩地雷": {
     "gloss": "Melakukan kesalahan fatal (踩地雷)",
@@ -11977,22 +12210,39 @@
   "踩坑": {
     "gloss": "Terjebak dalam masalah (踩雷 / 中招 / 走冤枉路)",
     "glossHash": "e10d2140c427",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「坑」 dan 「雷」 berkembang secara paralel di kedua sisi Taiwan dan Tiongkok (lihat entri 「踩雷」): Taiwan menggunakan metafora \"雷\" (ranjau) yang merujuk pada *Minesweeper*, sementara budaya ulasan di Tiongkok menggunakan \"坑\" (lubang jebakan). Pembaca di Taiwan belakangan ini sering melihat istilah 「踩坑」 dalam konten yang dibagikan ulang dari Tiongkok, sehingga nuansa bahasanya mulai meresap masuk.",
+    "origin": "Dalam nuansa internet di Tiongkok, 「坑」 berarti \"jebakan yang digali untuk orang lain\", dan kosakata seperti 坑, 填坑, serta 坑人 semuanya berasal dari sini.",
+    "taiwan_path": "Ekspresi sinonim di internet Taiwan mengikuti sistem 「雷」: 踩雷、踩到地雷、地雷店 (toko yang tidak sesuai dengan namanya), serta ada juga 「中招」 dan 「走冤枉路」. Di Taiwan, 「坑」 dalam percakapan lisan lebih sering berfungsi sebagai kata kerja (坑人) daripada kata benda (sebuah 坑).",
+    "china_path": "Internet di Tiongkok (budaya ulasan di Zhihu, Xiaohongshu, Bilibili) mengembangkan sistem 「坑」: 踩坑、避坑、避坑指南、填坑, dan 神坑. Dalam sepuluh tahun terakhir, istilah ini sangat terproduk, dan 「避坑」 hampir menjadi judul standar untuk konten ulasan.",
+    "fork_cause": "Platform konten ulasan/panduan di Tiongkok menstandarisasi istilah sistem 「坑」; sementara penggunaan sistem 「雷」 di komunitas Taiwan pada periode yang sama (地雷片、地雷店) membentuk alurannya sendiri.",
+    "exceptions": "Dalam percakapan lisan di Taiwan, 「坑人」 dan 「被坑錢」 adalah penggunaan yang sah dan bukan merupakan bahasa dialek.",
+    "textHash": "e8c403b96db7"
   },
   "踩雷": {
     "gloss": "Melakukan kesalahan atau hal tabu (踩雷 / 踩到地雷)",
     "glossHash": "76391db008ae",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sinonim dengan nuansa yang sama: Penggunaan di Taiwan adalah penggunaan asli, bukan dialek khas Tiongkok. Alasan pencatatan adalah karena pembaca sering mencari apakah 「踩雷」 adalah dialek Tiongkok, jawabannya adalah: Taiwan pun menggunakannya.",
+    "origin": "Sumber yang lebih awal untuk metafora 「地雷」 mungkin adalah \"Minesweeper\" dari Microsoft — dirilis pada tahun 1990 bersama dengan \"Microsoft Entertainment Pack 1\" dan menjadi game bawaan Windows 3.1 pada tahun 1992, sebuah kenangan masa kecil yang sama bagi pengguna komputer berbahasa Mandarin di kedua sisi selat, yang muncul lebih awal daripada budaya forum internet di lokasi mana pun. Budaya netizen Taiwan mengadopsi metafora umum ini dan mengembangkan penggunaan 「地雷店」(toko yang tidak sesuai dengan namanya), 「地雷片」(film yang buruk), dan 「踩到地雷」 (mengalami kekecewaan karena sesuatu yang tidak sesuai ekspektasi) (sudah umum di forum PTT Gourmet pada tahun 2000-an). Di internet Tiongkok, berkembang pula satu set istilah lengkap seperti 「踩雷」, 「避雷」, dan 「排雷」, yang kemudian diperkuat oleh budaya ulasan kecantikan di Xiaohongshu. Penggunaan di kedua sisi sangat mirip, merupakan contoh perkembangan paralel yang saling memperkuat, sehingga sulit untuk menentukan adanya pengaruh satu arah.",
+    "textHash": "2f1bc2516525"
   },
   "蹦迪": {
     "gloss": "Pergi ke kelab malam (去夜店)",
     "glossHash": "348506440422",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "SC dalam 28 hari terakhir (2026-10-06→11-03) memiliki 13 kali paparan, merupakan kata yang ditemukan pembaca di sini. Catatan integritas: Kamus Wiki mencantumkan pelafalan Kanton bang1 dik6, ini hanyalah pelafalan dan tidak cukup untuk membuktikan bahwa wilayah berbahasa Kanton menggunakan istilah ini, entri ini tidak membuat penilaian mengenai asal-usul Hong Kong dan Makau. Tidak ditemukan waktu kemunculan bentuk kata pertama kali dalam pemeriksaan putaran ini. Bukti utama dari sisi Taiwan adalah satu utas PTT tunggal.",
+    "origin": "Secara harfiah adalah 「蹦」(bang) ditambah 「迪」(di) dari 「迪斯可」(disco). Definisi dalam 《兩岸常用詞典》 adalah menari disko, juga merujuk pada pergi ke aula dansa disko untuk menari. Di Tiongkok modern, istilah ini tidak lagi terbatas pada disko, artikel HuXiu tahun 2021 menggunakannya untuk membahas budaya klub malam. Di Taiwan, untuk hal yang sama, istilah yang digunakan adalah 「去夜店」, kata pinjaman bahasa Inggris clubbing juga umum digunakan, pada tahun 2020 di forum PTT Girl, masih ada orang yang bertanya \"apa itu 蹦迪?\", dan balasan menjelaskan \"istilah Tiongkok, artinya adalah clubbing\".",
+    "fork_cause": "Bahasa lisan di Tiongkok pada era aula dansa disko terus digunakan hingga era klub malam, sementara Taiwan menggunakan istilah 「夜店」, kedua belah pihak menetapkan istilah masing-masing.",
+    "textHash": "48b5c30fcadd"
   },
   "蹭熱度": {
     "gloss": "Mengikuti tren yang sedang populer (跟風 / 跟隨潮流)",
     "glossHash": "12a3c321da1d",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Mempromosikan topik dengan mengikuti tren internet untuk mendapatkan perhatian.",
+    "textHash": "e3a1a01f7c68"
   },
   "身分": {
     "gloss": "Identitas (身分)",
@@ -12002,7 +12252,10 @@
   "躺平": {
     "gloss": "Berhenti berusaha atau pasrah (擺爛 / 我就爛)",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Istilah populer di Tiongkok tahun 2021, yang menunjukkan sikap melepaskan persaingan dan tidak lagi berusaha mengejar ekspektasi masyarakat. Merupakan antonim dari 「內卷」 (nèijuǎn). Di Taiwan, istilah yang setara adalah 「擺爛」 atau 「我就爛」. Istilah ini mencerminkan perlawanan pasif generasi muda di Tiongkok terhadap budaya kerja 996.",
+    "textHash": "81fea4aa22a5"
   },
   "車掌": {
     "gloss": "Petugas kereta (車掌)",
@@ -12032,7 +12285,9 @@
   "軟體套件": {
     "gloss": "Paket perangkat lunak (軟體套件 / 套裝軟體)",
     "glossHash": "e1f0ebd41cf5",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「軟體套件」 lebih condong ke konteks teknis (npm package), 「套裝軟體」 lebih condong ke konteks konsumen (Microsoft Office), digabungkan menjadi entri yang sama.",
+    "textHash": "f90ba8fa3c62"
   },
   "軟體套件管理系統": {
     "gloss": "Sistem manajemen paket perangkat lunak (軟體套件管理系統)",
@@ -12072,7 +12327,9 @@
   "輕軌": {
     "gloss": "kereta ringan (light rail)",
     "glossHash": "7b388a4a2e8c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "china_path": "Penggunaan di Hong Kong",
+    "textHash": "e8fe7118d612"
   },
   "輝達": {
     "gloss": "NVIDIA",
@@ -12117,7 +12374,10 @@
   "辣眼睛": {
     "gloss": "sangat buruk untuk dilihat",
     "glossHash": "4188157caaf9",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Sesuatu yang sangat tragis atau menyedihkan sehingga membuat mata merasa tidak nyaman melihatnya.",
+    "textHash": "c2f88758a5cf"
   },
   "辨識": {
     "gloss": "identifikasi",
@@ -12127,7 +12387,11 @@
   "返工": {
     "gloss": "mengerjakan ulang",
     "glossHash": "21b51e46895a",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Hanya menerima makna \"重做\" (pengerjaan ulang). \"返工\" memiliki dua penggunaan lain yang harus dipisahkan: Makna \"bekerja\" adalah bahasa Kanton (Guangzhou dan Hong Kong menggunakan \"返工\" = pergi bekerja), berasal dari wilayah Hong Kong dan Makau, sehingga tidak boleh ditulis sebagai istilah bahasa Mandarin standar; Makna \"kembali bekerja di pabrik\" ditemukan dalam berita mengenai pembukaan kembali pabrik di Tiongkok setelah pandemi. Catatan kejujuran: Bagaimana orang Taiwan pada umumnya (bukan di industri manufaktur) mengatakan \"kualitas tidak sesuai dan harus dilakukan 重做\", tidak ditemukan teks aslinya dalam pencarian ini; Kamus bahasa Taiwan juga tidak memiliki entri untuk \"返工\".",
+    "origin": "Kualitas tidak memenuhi syarat, ditarik kembali untuk diproses ulang. 《兩岸常用詞典》 (Kamus Istilah Umum Dua Sisi Selat) menandai makna ini sebagai istilah Tiongkok, contoh kalimat \"工程沒通過驗收，須返工\" (proyek ini tidak lulus inspeksi, perlu 返工). Industri manufaktur di Taiwan menggunakan istilah \"重工\": Sebuah postingan di forum PTT (Teknologi) tahun 2018 menulis \"重工(rework)這項工作佔系統廠的工作百分比中，很大的一個比重\" (pekerjaan 重工 menempati persentase yang sangat besar dalam pekerjaan pabrik sistem), di utas yang sama ada yang mengira judulnya membahas industri berat, dan ada juga yang menjelaskan \"barang ditarik keluar untuk diganti suku cadangnya\". Terlihat bahwa \"重工\" adalah istilah teknis pabrik, bukan istilah yang digunakan oleh semua orang.",
+    "fork_cause": "Konsep proses manufaktur yang sama, namun pabrik di kedua belah pihak menetapkan nama yang berbeda.",
+    "textHash": "a010f85cd197"
   },
   "迦納": {
     "gloss": "Ghana",
@@ -12187,7 +12451,9 @@
   "通宵電影": {
     "gloss": "film tengah malam",
     "glossHash": "3d32ad2d1e87",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Digunakan di kedua sisi selat, tetap pertahankan sebagai catatan tanpa perbedaan yang signifikan (Zheyu 2026-09-05 standar): 「午夜場」 digunakan di kedua sisi, 「通宵電影」 bukan istilah standar, tidak ada perbedaan substansial.",
+    "textHash": "cbfdf898d9c5"
   },
   "通用序列匯流排": {
     "gloss": "Universal Serial Bus (USB)",
@@ -12292,7 +12558,10 @@
   "逼格": {
     "gloss": "gaya, nuansa, atau karakter",
     "glossHash": "a20e7701b214",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Salah satu kosakata vulgar yang diakui oleh pemerintah Komunis Tiongkok, merujuk pada tingkat 「裝逼」(berlagak). Menunjukkan penampilan yang ditampilkan seseorang dalam hal 「氣質」(karisma/aura).",
+    "textHash": "c9a860957b93"
   },
   "逾時": {
     "gloss": "melebihi batas waktu",
@@ -12377,12 +12646,17 @@
   "適配": {
     "gloss": "kompatibel atau sesuai",
     "glossHash": "5a44fad0ef0e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0); 2026-08 Tambahan data pendukung dari kamus silang invade.tw dan data kebutuhan SC.",
+    "origin": "Dalam konteks IT/elektronik konsumen di Tiongkok, 「適配」(adaptasi) dan 「適配度」(tingkat adaptasi) sering digunakan untuk menggambarkan tingkat kecocokan atau kompatibilitas antara perangkat lunak, perangkat keras, atau solusi. Istilah tradisional yang digunakan di Taiwan adalah 「相容」(kompatibel), 「相符」(sesuai), dan 「符合」(sesuai). Data pencarian pembaca Search Console menunjukkan bahwa 「適配度」 memiliki eksposur nyata, namun entri yang ada di basis data hanya memiliki definisi yang sangat singkat, sehingga sumber dan dukungan kebutuhan SC ditambahkan dalam pembaruan ini.",
+    "textHash": "b369007c67d2"
   },
   "選中": {
     "gloss": "dipilih",
     "glossHash": "4973a8e225a0",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "memilih",
+    "textHash": "54f900fc73c6"
   },
   "選單": {
     "gloss": "menu",
@@ -12412,7 +12686,13 @@
   "避雷": {
     "gloss": "menghindari masalah atau jebakan",
     "glossHash": "aecc58f1a7a6",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Berpasangan dengan 「踩坑」. Pembaca di Taiwan kemungkinan besar dapat menebak maknanya dari konteks saat melihat 「避坑」, namun 「避雷／避地雷」 adalah istilah asli yang digunakan di Taiwan.",
+    "origin": "Berpasangan dengan 「踩坑」: Menghindari produk, toko, atau konten yang tidak sesuai dengan apa yang diiklankan sebelumnya.",
+    "taiwan_path": "Taiwan menggunakan istilah sistem 「雷」: 「避雷」, 「避地雷」—merupakan perluasan dari istilah 「地雷片」 (film buruk) dan 「地雷店」 (toko buruk) di forum PTT (papan makanan, papan film), dan sudah digunakan sejak tahun 2000-an.",
+    "china_path": "Kata yang sering muncul dalam budaya ulasan di Tiongkok, 「避坑指南」 (panduan menghindari jebakan) hampir menjadi judul standar untuk konten panduan, dan sering digunakan bersamaan dengan 「排雷」 dan 「拔草」.",
+    "fork_cause": "Platform konten ulasan di Tiongkok menstandarisasi istilah sistem 「坑」; sementara sistem 「雷」 di Taiwan membentuk alurannya sendiri.",
+    "textHash": "26143b376fb0"
   },
   "還原": {
     "gloss": "mengembalikan ke kondisi awal",
@@ -12427,7 +12707,10 @@
   "邊界感": {
     "gloss": "batasan pribadi atau kesopanan",
     "glossHash": "8be198f11eaf",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Perluasan dari rumus pembentukan kata 「N＋感」 (tipe yang sama: 鬆弛感, 活人感), termasuk dalam daftar kata populer Xiaohongshu paruh pertama 2026, dan dimasukkan ke dalam pengamatan.",
+    "origin": "Salah satu kata populer tahun 2026 di Xiaohongshu Tiongkok, merujuk pada sikap sosial untuk menolak campur tangan orang lain (terutama orang tua di keluarga) yang melampaui batas dalam kehidupan pribadi, sering dibahas bersamaan dengan topik konflik antar generasi dalam keluarga (seperti dipaksa ditanya tentang rencana masa depan saat Tahun Baru). Konsep di Taiwan mendekati 「界線」(batas) dan 「分寸」(batasan/ukuran), namun sebagai frasa tetap, istilah tersebut belum umum digunakan di internet Taiwan.",
+    "textHash": "09d461a5f749"
   },
   "邊際統計量": {
     "gloss": "statistik marjinal",
@@ -12452,7 +12735,13 @@
   "邪修": {
     "gloss": "cara yang salah atau tidak standar",
     "glossHash": "69341760c35b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Kata yang diamati: 2026-08 telah muncul di Threads Taiwan (satu postingan dengan 3.495 suka, penulis menyatakan \"sangat sulit menemukan kata pengganti dalam bahasa Taiwan\"), selain itu ada netizen Taiwan yang bertanya \"mengapa banyak video kecantikan sekarang membicarakan 邪修\", yang berarti ini adalah tahap yang sedang masuk ke Taiwan tetapi belum sepenuhnya membumi. Perlu dicatat bahwa nuansa bahasa Taiwan asli 「偷吃步」 sebenarnya sangat dekat, dan merupakan cara bicara Taiwan yang sudah ada dan dapat digunakan.",
+    "origin": "Awalnya merupakan istilah pengaturan dalam novel kultivasi/kultivasi sejati Tiongkok, merujuk pada kultivator yang tidak mengikuti metode resmi dan menggunakan cara terlarang untuk meningkatkan kultivasi dengan cepat. Pada tahun 2025, istilah ini dialihfungsikan oleh netizen untuk merujuk pada metode kehidupan yang \"tidak masuk akal tapi efisien, langkah yang tidak standar tapi berhasil\"—seperti 邪修做飯 (membuat char siu dengan Yakult, membuat kue dengan es krim dan tepung), 邪修健身, 邪修學習. Di Xiaohongshu, istilah ini telah mengumpulkan lebih dari 450 juta tayangan, dan pada September 2025, media resmi Tiongkok \"People's Forum\" bahkan mengeluarkan komentar untuk menganalisis mengapa hal ini menjadi populer.",
+    "taiwan_path": "Taiwan tidak memiliki kata tunggal yang sesuai. Yang nuansanya paling dekat adalah 「偷吃步」 (mengambil jalan pintas, mencari cara mudah) dari dasar bahasa Taiwan, sedangkan cara penyampaian deskriptifnya adalah 「歪招」, 「野路子」, 「亂做但有用」.",
+    "china_path": "Istilah novel kultivasi sejati → Label tips kehidupan di Xiaohongshu → Menyebar ke berbagai lapisan seperti kebugaran, pembelajaran, kecantikan, dan anime.",
+    "fork_cause": "Kosakata dunia novel web Tiongkok dimodifikasi menjadi penggunaan sehari-hari dan menyebar melalui pelabelan di Xiaohongshu; saluran yang diakses oleh Taiwan adalah video pendek kecantikan dan memasak.",
+    "textHash": "0ec592b5fe9c"
   },
   "部落格": {
     "gloss": "blog",
@@ -12492,7 +12781,10 @@
   "配得感": {
     "gloss": "perasaan layak (deservingness)",
     "glossHash": "3e2b8c9eca35",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Representasi terbaru dari istilah kondisi psikologis antara tahun 2024-2026, yang baru mulai merambah dan belum memiliki padanan tetap di Taiwan.",
+    "origin": "Istilah baru yang diciptakan di media mandiri psikologi Tiongkok sekitar tahun 2024, yang merujuk pada kondisi psikologis 「覺得自己配得上美好事物」(merasa diri layak mendapatkan hal-hal indah), sering digunakan dalam frasa 「配得感低」(perasaan layak yang rendah) untuk menggambarkan orang yang tidak berani menerima pujian atau keberuntungan. Ini setara dengan konsep psikologi deservingness (diterjemahkan dalam akademis Taiwan sebagai 「應得感」 atau 「值得感」). Pengguna Taiwan di Threads telah mengunggah postingan yang bertanya, \"Baru-baru ini secara kebetulan melihat beberapa kali 『配得感』, apakah ini istilah khusus Tiongkok?\" — saat ini sedang dalam tahap awal identifikasi.",
+    "textHash": "5b8a3778f8d1"
   },
   "配接器": {
     "gloss": "adaptor",
@@ -12507,7 +12799,9 @@
   "配角": {
     "gloss": "peran pendukung",
     "glossHash": "3ceb982b8d22",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Digunakan di kedua sisi selat, tetap simpan sebagai catatan tanpa membedakan perbedaan (Zheyu 2026-09-05 standar): Tiongkok juga menggunakan 「配角」, 「配演」 bukan istilah standar, tidak ada perbedaan substansial",
+    "textHash": "d1fe821c5759"
   },
   "配送中": {
     "gloss": "sedang dikirim",
@@ -12597,7 +12891,13 @@
   "金色飛賊": {
     "gloss": "Golden Snitch",
     "glossHash": "c4e3b8803b49",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Permainan dan produk sampingan adalah saluran di mana istilah ini paling mudah tercampur di Taiwan—saat game seluler yang dikembangkan di Tiongkok seperti 「哈利波特：魔法覺醒」 (Harry Potter: Awakening) diluncurkan di Taiwan, sering terjadi penyederhanaan karakter yang tetap menggunakan terjemahan Tiongkok, sehingga komunitas pemain di Taiwan terus melakukan koreksi nama terjemahan. Masih ada postingan yang membahas hal ini di Threads pada 2026-08 (3.624 tayangan). Perbedaan jenis ini termasuk dalam sejarah penerjemahan, bukan infiltrasi bahasa, namun bagi pembaca, ini tetap merupakan pencarian praktis untuk \"bagaimana istilah ini diucapkan di Taiwan\".",
+    "origin": "Bola emas kecil yang bisa terbang dalam pertandingan Quidditch di 「哈利波特」 (Harry Potter). Versi penerbit Huanguan di Taiwan diterjemahkan sebagai 「金探子」 (Jīn Tànzi), sedangkan versi penerbit People's Literature di Tiongkok diterjemahkan sebagai 「金色飛賊」 (Jīnsè Fēizéi) (beberapa bagian menggunakan 「金飛賊」 (Jīn Fēizài)). Karena kedua pihak menerjemahkan novel yang sama secara independen, nama orang, mantra, dan nama benda menghasilkan banyak perbedaan, dan bola emas ini adalah salah satu yang paling sering dijadikan perbandingan.",
+    "taiwan_path": "Penerjemah versi Huanguan mengambil karakter 「探」 (Tàn) untuk menekankan fungsinya—bergerak ke sana kemari di lapangan sebagai target yang harus dicari, sehingga terdengar seperti nama panggilan untuk makhluk kecil.",
+    "china_path": "Versi penerbit People's Literature mengambil makna \"pencuri\" dari snitch, dan menerjemahkannya secara langsung menjadi \"pencuri terbang yang berwarna emas\".",
+    "fork_cause": "Setelah tahun 1949, sistem penerbitan di kedua sisi Taiwan dan Tiongkok terpisah, karya bahasa asing yang sama dikontrak untuk diterjemahkan masing-masing, sehingga tidak ada cara untuk menyatukan nama terjemahannya.",
+    "textHash": "e3a8f6d54e62"
   },
   "金融卡": {
     "gloss": "kartu keuangan",
@@ -12617,7 +12917,10 @@
   "銳評": {
     "gloss": "kritik tajam",
     "glossHash": "bf11087be85c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Komentar yang diterbitkan mengenai suatu peristiwa, berita, atau isu terkini, yang isinya tajam namun terasa sangat akurat.",
+    "textHash": "ee7e130629ec"
   },
   "鋁箔包": {
     "gloss": "kemasan aluminium foil",
@@ -12647,7 +12950,10 @@
   "鎖屏": {
     "gloss": "Mengunci layar",
     "glossHash": "c33870f1ee56",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Lokalisasi resmi Taiwan jelas (「鎖定畫面」), namun istilah yang mengandung 「屏」 terus masuk melalui merek perangkat keras dan video ulasan.",
+    "origin": "Pembagian istilah antarmuka ponsel pintar antara Taiwan dan Tiongkok: Antarmuka bahasa Mandarin Tradisional Taiwan (lokalisasi resmi Apple, Google) menggunakan 「鎖定畫面」(layar kunci) dan 「螢幕鎖定」, sedangkan antarmuka bahasa Mandarin Sederhana Tiongkok menggunakan 「鎖屏」 dan 「鎖屏壁紙」. Pengguna di Taiwan yang menggunakan ponsel merek Tiongkok (Xiaomi, OPPO) atau menonton ulasan 3C Tiongkok akan secara alami terpapar dengan istilah 「鎖屏」. Keluarga istilah 「屏」 (layar) (屏幕、黑屏、投屏、截屏) adalah spektrum lengkap dari penetrasi istilah teknologi.",
+    "textHash": "7b37dcace2a7"
   },
   "鏈結": {
     "gloss": "Tautan",
@@ -12677,12 +12983,18 @@
   "長知識": {
     "gloss": "Mendapatkan pengetahuan baru",
     "glossHash": "68621e4d9390",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Menunjukkan bahwa telah mempelajari pengetahuan baru. Tiongkok menggunakan 「長知識」 (「長」= bertambah), Taiwan menggunakan 「學到了」 atau 「受教了」 (lebih rendah hati).",
+    "textHash": "3f9777190700"
   },
   "長臉": {
     "gloss": "Merasa bangga atau terhormat",
     "glossHash": "f3002a765d8f",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Memberikan kehormatan atau muka kepada seseorang. Tiongkok mengatakan 「長臉」 atau 「給某人長臉」, Taiwan mengatakan 「給面子」 atau 「出風頭」 (konteks sedikit berbeda).",
+    "textHash": "30fcbe7798d9"
   },
   "門市取貨": {
     "gloss": "Pengambilan di toko",
@@ -12707,12 +13019,17 @@
   "開放原始碼": {
     "gloss": "Sumber terbuka",
     "glossHash": "02f49de843ef",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Komunitas sumber terbuka di Taiwan juga menggunakan istilah 「開源」 (sumber terbuka) secara luas (seperti Open Culture Foundation OCF). Istilah ini digunakan di kedua sisi Taiwan dan Tiongkok, bukan perbedaan satu arah.",
+    "textHash": "c0339eb9f2ef"
   },
   "開盒": {
     "gloss": "Pencarian informasi pribadi seseorang",
     "glossHash": "ba70b13b70f9",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Mengungkap informasi pribadi orang lain, seperti alamat, informasi kontak, dan lainnya.",
+    "textHash": "4a1ef27eacfd"
   },
   "開立發票": {
     "gloss": "Menerbitkan faktur",
@@ -12737,7 +13054,10 @@
   "閱聽人": {
     "gloss": "Pendengar atau audiens",
     "glossHash": "bbf48dcf9a42",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Catatan Koreksi (04-12-2026): Entri ini diimpor pada 30-03-2026 dari ThunderKO C2T/《大陸用語檢索手冊》(1997), awalnya ditandai sebagai pembagian 1949, di mana kolom Taiwan juga menulis 「目標受眾」, namun halaman tersebut menyatakan bahwa 「受眾」 adalah istilah yang umum digunakan di Tiongkok, yang menimbulkan kontradiksi. Pada 04-12-2026, pembaca mengoreksi bahwa 「受眾」 dan 「閱聽人」 memiliki makna yang berbeda, dan Taiwan sebenarnya menggunakan 「受眾」. Setelah diverifikasi, diubah menjadi \"kata yang sama dengan nuansa berbeda\", penghapusan istilah 1949, kolom Taiwan ditambahkan 「受眾」, dan 「目標受眾」 dipindahkan ke penjelasan penggunaan. Belum ada verifikasi sistematis mengenai istilah mana yang lebih disukai oleh kalangan akademisi komunikasi di kedua sisi selat, serta pembagian penggunaan kedua istilah tersebut dalam kehidupan sehari-hari di Taiwan, lihat catatan di bawah.",
+    "origin": "「閱聽人」 adalah istilah yang tercantum dalam 《重編國語辭典修訂本》 dari Kementerian Pendidikan, yang merujuk secara umum pada orang yang membaca, mendengar, dan menonton, mencakup media cetak, elektronik, dan internet; makalah dari kalangan akademisi komunikasi di Taiwan juga menggunakan istilah ini, misalnya dalam 〈建構「倫理閱聽人」〉 di jurnal 《新聞學研究》 dari Universitas Politik Nasional. 「受譲」 tidak dimasukkan ke dalam edisi revisi maupun edisi ringkas oleh Kementerian Pendidikan, namun sering diucapkan dalam kehidupan sehari-hari dan pemasaran di Taiwan, misalnya 「目標受眾」, dan teks utama Taiwan.md sendiri menggunakan istilah ini lebih dari empat puluh kali.",
+    "textHash": "3f73efa9204c"
   },
   "關係": {
     "gloss": "hubungan",
@@ -12877,12 +13197,18 @@
   "集成": {
     "gloss": "integrasi atau penggabungan",
     "glossHash": "61ad0231c5d3",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Kelompok yang terdiri dari berbagai hal yang dicampur menjadi satu.",
+    "textHash": "29d21fc7a9b2"
   },
   "集成圖形": {
     "gloss": "grafik terintegrasi",
     "glossHash": "544c8142b7b1",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Merujuk pada kartu grafis 整合圖形 (grafik terintegrasi) bawaan CPU.",
+    "textHash": "413d8ec9f6f5"
   },
   "雇主": {
     "gloss": "majikan",
@@ -12902,7 +13228,10 @@
   "雙標": {
     "gloss": "standar ganda",
     "glossHash": "f59b9e0af063",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Kedua istilah asli ada di kedua sisi selat, yang meresap adalah \"bentuk singkat\" — jenis kasus seperti ini paling mudah menimbulkan perdebatan dalam penentuan bahasa Tiongkok.",
+    "origin": "Penyingkatan dari dua karakter 「雙重標準」(standar ganda) telah menjadi baku setelah sering digunakan dalam budaya debat di Weibo Tiongkok, dan melahirkan ejekan seperti 「雙標狗」 (anjing standar ganda). Taiwan memang memiliki istilah lengkap 「雙重標準」, dan bentuk singkat 「雙標」 telah diadopsi secara luas oleh komunitas di Taiwan karena lebih praktis, sehingga termasuk dalam kategori penetrasi bentuk singkat (contoh serupa: 網暴, 內卷).",
+    "textHash": "552865b237de"
   },
   "雙連結": {
     "gloss": "dua koneksi",
@@ -12922,7 +13251,10 @@
   "雞肋": {
     "gloss": "sesuatu yang tidak berguna atau tidak berarti",
     "glossHash": "35735cbc8398",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Menggambarkan suatu desain yang seperti 「雞肋」(tulang rusuk ayam) yang tidak enak dimakan, sehingga membuat orang merasa tidak ada gunanya.",
+    "textHash": "e2e1b350a38f"
   },
   "離子夾": {
     "gloss": "penjepit ion",
@@ -12992,7 +13324,10 @@
   "雷管": {
     "gloss": "Pemuat bahan peledak",
     "glossHash": "ace6547d02ed",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Salah satu jenis bom yang menggunakan tabung silinder sebagai selubung luar, yang memerlukan penyambungan sumbu saat digunakan.",
+    "textHash": "c682f6abe48f"
   },
   "電動機車": {
     "gloss": "Sepeda motor listrik",
@@ -13027,7 +13362,10 @@
   "電機": {
     "gloss": "Motor listrik",
     "glossHash": "f39713c25a21",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Sebuah perangkat keras yang mengubah energi listrik menjadi tenaga penggerak, merujuk pada: 馬達 (motor).",
+    "textHash": "5830f8127241"
   },
   "電毯": {
     "gloss": "Selimut listrik",
@@ -13072,7 +13410,9 @@
   "電視廣告": {
     "gloss": "Iklan televisi",
     "glossHash": "154f4a672f7c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Digunakan di kedua sisi selat, tetap pertahankan sebagai catatan tanpa membedakan perbedaan (Zheyu 2026-09-05 standar): Tiongkok juga menggunakan 「電視廣告」 (iklan televisi), 「螢幕廣告」 (iklan layar) biasanya merujuk pada iklan layar digital, bukan padanan kata untuk iklan televisi, tidak ada perbedaan substansial.",
+    "textHash": "12069d603640"
   },
   "電視影集": {
     "gloss": "serial TV show",
@@ -13082,7 +13422,9 @@
   "電視牆": {
     "gloss": "TV wall",
     "glossHash": "2d8573bf6622",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Digunakan di kedua sisi selat, tetap simpan sebagai catatan tanpa membedakan perbedaan (Zheyu 2026-09-05 standar): Tiongkok juga menggunakan 「電視牆／背景牆」 (dinding TV/dinding latar), 「彩電牆」 bukan istilah standar, tidak ada perbedaan substansial.",
+    "textHash": "42f04de42fe4"
   },
   "電鍋": {
     "gloss": "electric rice cooker",
@@ -13097,7 +13439,10 @@
   "青提": {
     "gloss": "green grapes",
     "glossHash": "e1aa55ffd4cd",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "⚠️ Kasus salah identifikasi: Sering disalahpahami sebagai 'bahasa pro-Tiongkok', padahal sebenarnya merupakan kosakata khas wilayah Hong Kong dan Makau. Tujuan pencatatannya adalah untuk menjaga catatan verifikasi dan mencegah kamus menjadi daftar hitam yang bisa diserang secara sembarangan.",
+    "origin": "「青提」 adalah sebutan varietas anggur yang biasa digunakan sehari-hari di lingkaran bahasa Kanton Hong Kong dan Makau (merujuk pada anggur hijau), dan bukan istilah baru yang dibuat di internet di Tiongkok. Pada tahun 2026, sebuah toko kue di Taiwan mencantumkan 「青提」 (angur hijau) pada menu mereka, yang kemudian dianggap oleh netizen sebagai \"invasi istilah Tiongkok\". Setelah diverifikasi, ternyata ini adalah istilah tetap yang telah lama digunakan di wilayah berbahasa Kanton dan tidak ada hubungannya dengan \"bahasa pro-Tiongkok\".",
+    "textHash": "113a2d2f431b"
   },
   "靜態型別": {
     "gloss": "static type",
@@ -13142,7 +13487,10 @@
   "面料": {
     "gloss": "fabric",
     "glossHash": "11846bf8ec27",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Merujuk pada bahan permukaan pakaian, biasanya adalah 布料 (kain) atau kain tenun.",
+    "textHash": "7af0fcd713e8"
   },
   "韌體": {
     "gloss": "firmware",
@@ -13222,7 +13570,10 @@
   "預制感": {
     "gloss": "kesan produk massal atau standar",
     "glossHash": "1a58eab79bce",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Kedua bentuk lengkap 「預制人」 dan 「預制感」 sering digunakan bersamaan, entri ini menggunakan 「預制感」 sebagai istilah utama, dan notes mencakup variasi 「預制人」.",
+    "origin": "Meminjam istilah 「預製菜」 (hidangan setengah jadi yang diolah dan dikemas secara seragam di dapur pusat) untuk mengibaratkan orang yang terstandardisasi, di mana dialog dan reaksinya seperti naskah yang telah ditulis sebelumnya dan kurang memiliki kesan nyata. Pada akhir 2024, internet di Tiongkok mulai membahas fenomena 「預制人」, dan pada tahun 2025, 「預制 XX」 terpilih sebagai salah satu dari sepuluh kata populer tahunan dalam buku \"咬文嚼字\" versi resmi Tiongkok. Taiwan belum memiliki istilah tunggal yang setara, namun konsepnya mendekati 「罐頭式回應」 (respons kaleng) atau 「制式感」 (kesan standar).",
+    "textHash": "4803e858b5b1"
   },
   "預售屋": {
     "gloss": "rumah yang dijual sebelum dibangun",
@@ -13242,7 +13593,10 @@
   "預製菜": {
     "gloss": "makanan siap saji atau makanan olahan",
     "glossHash": "da6807b0f669",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Hidangan yang sudah disiapkan sebelumnya, hanya perlu dipanaskan untuk dikonsumsi. Di Taiwan, terdapat beberapa istilah berbeda untuk menyebutnya.",
+    "textHash": "34016eb8da6b"
   },
   "預覽列印": {
     "gloss": "pratinjau cetak",
@@ -13267,7 +13621,9 @@
   "頭貼": {
     "gloss": "foto profil",
     "glossHash": "c4914e133e63",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Ikon profil akun media sosial (avatar / profile picture). Di Taiwan, istilah lisan yang digunakan adalah 「大頭貼／頭貼」, sedangkan di Tiongkok menggunakan 「頭像」.",
+    "textHash": "21e76f2ce397"
   },
   "頻率": {
     "gloss": "frekuensi",
@@ -13362,7 +13718,10 @@
   "顯眼包": {
     "gloss": "orang yang suka mencari perhatian",
     "glossHash": "59137fa307ad",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Istilah bahasa Taiwan 「愛現」 memiliki nuansa yang paling dekat tetapi tidak memiliki bentuk kata benda. \"包\" adalah pembentuk kata (seperti 淘氣包/anak nakal, 顯眼包/orang yang suka cari perhatian) yang jarang ditemukan dalam struktur pembentukan kata di Taiwan.",
+    "origin": "Dialek Tiongkok 「顯眼」(mencari perhatian) ditambah akhiran 「包」(seperti 淘氣包), menjadi sangat populer pada tahun 2023 dan terpilih sebagai kata populer tahunan resmi, merujuk pada orang yang perilakunya berlebihan, membawa unsur humor, dan menarik perhatian di mana pun mereka berada, biasanya sebagai ejekan yang berniat baik. Istilah yang serupa di Taiwan adalah 「活寶」, 「戲精」(yang mana istilah ini sendiri adalah kata yang diimpor dari Tiongkok), dan dalam bahasa Taiwan adalah 「愛現」. Media di Taiwan lebih sering menggunakan istilah asli saat melaporkan.",
+    "textHash": "6ac9975e4826"
   },
   "風投": {
     "gloss": "modal ventura",
@@ -13392,7 +13751,9 @@
   "餅乾": {
     "gloss": "biskuit",
     "glossHash": "926280daa25d",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "china_path": "Penggunaan di Hong Kong",
+    "textHash": "e8fe7118d612"
   },
   "餘弦": {
     "gloss": "cosinus",
@@ -13437,7 +13798,10 @@
   "駕駛執照": {
     "gloss": "SIM (Surat Izin Mengemudi)",
     "glossHash": "308e142d87d7",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「行車執照」（行照）di Taiwan merujuk pada dokumen registrasi kendaraan, berbeda dengan 「駕駛執照」. Entri ini hanya merujuk pada lisensi mengemudi.",
+    "origin": "Dokumen yang mengizinkan seseorang untuk mengemudikan kendaraan. Nama resmi di Taiwan adalah 「駕駛執照」, dan dalam percakapan sehari-hari disebut 「駕照」. Di Tiongkok, istilah yang digunakan adalah 「駕照」 atau 「車照」. Perhatian: 「行車執照」（行照） di Taiwan adalah sertifikat registrasi kendaraan, bukan lisensi mengemudi.",
+    "textHash": "04e03c430439"
   },
   "駭客": {
     "gloss": "peretas",
@@ -13452,7 +13816,9 @@
   "驗證": {
     "gloss": "verifikasi",
     "glossHash": "be94c6af8a2c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Digunakan di kedua sisi Taiwan dan Tiongkok, tetap simpan sebagai catatan tanpa perbedaan yang jelas (Zheyu 2026-09-05 Standar): 「認證」 dan 「驗證」 keduanya digunakan di Taiwan dan Tiongkok serta memiliki makna yang tumpang tindih, bukan perbedaan regional.",
+    "textHash": "b9fc06238eff"
   },
   "骨架畫面": {
     "gloss": "tampilan kerangka",
@@ -13467,17 +13833,26 @@
   "高亮": {
     "gloss": "sorotan / bercahaya",
     "glossHash": "3833c5ec416a",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Membuat sesuatu menjadi sangat mencolok, dalam bahasa Inggris adalah Highlight.",
+    "textHash": "dc465b523465"
   },
   "高光": {
     "gloss": "momen penting / sorotan",
     "glossHash": "3c9e977db423",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Merujuk pada bagian yang menonjol dari suatu benda, atau potongan momen yang luar biasa dari suatu hal, dalam bahasa Inggris secara umum merujuk pada Highlight.",
+    "textHash": "15cebb349140"
   },
   "高光時刻": {
     "gloss": "momen puncak / momen terbaik",
     "glossHash": "34f57a4faebe",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Memiliki akar yang sama dengan istilah kosmetik 「高光／打亮」 (highlight) namun berbeda domain, sehingga dapat saling dirujuk.",
+    "origin": "Berasal dari terjemahan Tiongkok untuk kata bahasa Inggris highlight, yang awalnya populer di lingkaran e-sports dan siaran olahraga (cuplikan pertandingan = 高光集錦), kemudian menyebar ke konteks sehari-hari untuk merujuk pada momen paling luar biasa dalam hidup. Di lingkaran siaran Taiwan, istilah yang biasa digunakan adalah 「精彩畫面」(cuplikan menarik) atau 「精華片段」(potongan inti), dan untuk mendeskripsikan seseorang menggunakan 「最風光的時刻」 (momen paling gemilang). Untuk istilah kosmetik highlight, di Taiwan diterjemahkan sebagai 「打亮」, sedangkan di Tiongkok diterjemahkan sebagai 「高光」; satu kata bahasa Inggris yang sama menghasilkan dua jalur terjemahan yang berbeda di Taiwan dan Tiongkok.",
+    "textHash": "76265060e127"
   },
   "高可用性": {
     "gloss": "ketersediaan tinggi",
@@ -13487,22 +13862,32 @@
   "高壓鍋": {
     "gloss": "panci presto",
     "glossHash": "5284c1a20b9e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Digunakan di kedua sisi, tetap pertahankan sebagai catatan tanpa perbedaan yang jelas (Zheyu 2026-09-05 standar): 「壓力鍋」 dan 「高壓鍋」 keduanya digunakan di Taiwan dan Tiongkok, tidak ada perbedaan eksklusif yang jelas.",
+    "textHash": "ccef14203d58"
   },
   "高大上": {
     "gloss": "mewah / elegan",
     "glossHash": "12e561882b11",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Menggambarkan sesuatu atau seseorang yang memiliki kesan 高貴 (mulia), 高雅 (elegan), atau 有氣質 (berkarisma).",
+    "textHash": "9446f707dcf2"
   },
   "高玩": {
     "gloss": "pemain ahli",
     "glossHash": "cd1a28eadaa5",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Merujuk kepada \"pemain tingkat tinggi\" yang sangat mahir dalam permainan atau teknologi, diambil dari homofon kasar dari \"睪丸\".",
+    "textHash": "53f98aa99ca1"
   },
   "高畫質": {
     "gloss": "kualitas gambar tinggi",
     "glossHash": "e27d66519fa1",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "High-definition (HD) untuk gambar atau video. Taiwan menggunakan 「高畫質」(menekankan pada \"kualitas gambar\"), sedangkan Tiongkok menggunakan 「高清」（singkatan dari \"kejernihan tinggi\").",
+    "textHash": "9070246dfe77"
   },
   "高畫質多媒體介面": {
     "gloss": "antarmuka multimedia kualitas tinggi",
@@ -13517,7 +13902,10 @@
   "高端": {
     "gloss": "kelas atas / tingkat tinggi",
     "glossHash": "fb09746b6406",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Merujuk pada sesuatu yang kelas atas atau berkualitas tinggi.",
+    "textHash": "994b61b31a50"
   },
   "高級住宅": {
     "gloss": "hunian mewah",
@@ -13527,12 +13915,17 @@
   "高級感": {
     "gloss": "kesan mewah / berkualitas",
     "glossHash": "06a0a6b95f5f",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Istilah 「質感」 di Taiwan adalah padanan lokal yang kuat dengan tingkat substitusi yang tinggi.",
+    "origin": "Istilah estetika di Xiaohongshu yang menggambarkan aura atau desain yang rendah hati namun terlihat mewah. Di Taiwan, terdapat istilah 「質感」 yang membawa makna yang hampir sama (「很有質感」), dan setelah 「高級感」 masuk, kedua kata tersebut bersaing dalam teks pemasaran kosmetik dan desain di Taiwan. Sebuah unggahan Threads dengan jumlah suka tinggi (11 ribu suka) menempatkannya sebagai urutan pertama dalam \"Bahasa Tiongkok Xiaohongshu\", dan menyarankan untuk menggantinya dengan 「奢華」 atau 「有氣質」.",
+    "textHash": "511156f4c1d5"
   },
   "高級（主管）": {
     "gloss": "pejabat senior atau tingkat tinggi",
     "glossHash": "529e335f0778",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "senior",
+    "textHash": "963fe6dd0bf3"
   },
   "高解析": {
     "gloss": "resolusi tinggi",
@@ -13557,7 +13950,10 @@
   "鬆弛感": {
     "gloss": "perasaan santai atau rileks",
     "glossHash": "93d9c8cb2d24",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Kata perwakilan dari rumus pembentukan kata 「N＋感」. Sertifikasi kata populer tahunan resmi dari Tiongkok membuat penilaian bahwa ini adalah \"bahasa internet\" (支語) tidak dapat diperdebatkan.",
+    "origin": "Istilah ini diciptakan pada tahun 2022 oleh seorang blogger Weibo di Tiongkok yang mengamati \"keluarga yang tidak panik saat menghadapi situasi darurat\", dan menyebar luas melalui konten gaya hidup dan pakaian di Xiaohongshu, hingga terpilih sebagai kata populer tahunan dalam \"Biaowenzhuozi\" resmi Tiongkok. Istilah ini merujuk pada kondisi atau gaya berpakaian yang tidak tegang dan tidak berlebihan. Istilah yang setara yang ditunjuk oleh netizen Taiwan adalah 「從容」(tenang), 「自在」(bebas), 「慵懶」(santai), dan 「隨性」(spontan)—semuanya ada, tetapi tidak ada satu pun kata yang mencakup penggunaan ganda \"sikap hidup + gaya estetika\" secara bersamaan. Diskusi mengenai istilah ini sangat hangat di komunitas \"支語退散\" di Threads (unggahan \"鬆個屁的弛\" mendapat 1.386 suka).",
+    "textHash": "b96de5376ce8"
   },
   "魔力": {
     "gloss": "nilai sihir",
@@ -13567,12 +13963,18 @@
   "魔怔": {
     "gloss": "terobsesi atau kehilangan kendali",
     "glossHash": "f0c84b127b2c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Merujuk pada seseorang yang menjadi terobsesi atau 走火入魔 (terpedaya oleh kesesatan).",
+    "textHash": "26c2ec505adb"
   },
   "魔芋": {
     "gloss": "konnyaku",
     "glossHash": "72cc9e7ebd60",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Juga disebut sebagai 蒟蒻, merupakan makanan rendah kalori dan tinggi serat, yang umum ditemukan dalam diet sehat dan masakan untuk menurunkan berat badan.",
+    "textHash": "c9c839f0e2ea"
   },
   "魔術方塊": {
     "gloss": "kubus ajaib",
@@ -13582,7 +13984,10 @@
   "魚塘局": {
     "gloss": "pertandingan untuk pemula",
     "glossHash": "a18030960777",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Merujuk pada permainan yang dipenuhi oleh pemula, menunggu pemain yang memiliki pengalaman penuh untuk datang dan mengalahkan mereka.",
+    "textHash": "ea915e4bcd27"
   },
   "鴨子型別": {
     "gloss": "tipe bebek",
@@ -13602,7 +14007,10 @@
   "黃油": {
     "gloss": "mentega",
     "glossHash": "9e8b30eeb6c6",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Merujuk pada 奶油 (mentega) berbentuk blok berwarna kuning dalam bahan makanan dan masakan.",
+    "textHash": "1b9e7e12b842"
   },
   "黃牛": {
     "gloss": "calo tiket",
@@ -13622,7 +14030,10 @@
   "黑畫面": {
     "gloss": "layar hitam",
     "glossHash": "e558ab0660a6",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Perbedaan antara sistem 「屏」 (ping) dan 「幕」 (mù) adalah pembagian sistematis dari istilah teknologi di kedua sisi selat; perbandingan kelompok kata memiliki nilai edukasi yang lebih tinggi daripada sekadar perbandingan kata tunggal.",
+    "origin": "Perbedaan istilah di kedua sisi selat untuk layar yang mati karena kerusakan: Taiwan menggunakan 「黑畫面」(layar hitam) atau 「螢幕變黑」(layar menjadi hitam), sedangkan Tiongkok menggunakan 「黑屏」. Kelompok kata sistem 「屏」 (屏幕、黑屏、藍屏、鎖屏、投屏、截屏) adalah spektrum lengkap dari istilah teknologi yang meresap, yang di Taiwan setara dengan sistem 「幕」 (螢幕、黑畫面、藍白畫面、鎖定畫面、投影、截圖). Video perbaikan 3C dan tanya jawab di forum adalah saluran input utama.",
+    "textHash": "a4ba827afde9"
   },
   "黑箱測試": {
     "gloss": "pengujian kotak hitam",
@@ -13632,17 +14043,24 @@
   "默認": {
     "gloss": "bawaan atau default",
     "glossHash": "1702d7571f55",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Bentuk awal dari sesuatu.",
+    "textHash": "2e7b7332fd28"
   },
   "點心": {
     "gloss": "makanan ringan",
     "glossHash": "d6746a795ba4",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Digunakan di kedua sisi selat, tetap simpan sebagai catatan tanpa membedakan perbedaan (Zheyu 2026-09-05 standar): 「點心」 adalah kosakata yang digunakan bersama oleh Taiwan dan Tiongkok, sedangkan 「茶點」 memiliki cakupan yang berbeda (camilan saat minum teh) dan bukan perbedaan wilayah.",
+    "textHash": "5966012b585f"
   },
   "點數": {
     "gloss": "poin atau kredit",
     "glossHash": "6f75e7580b5d",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Digunakan di kedua sisi Taiwan dan Tiongkok, tetap dipertahankan sebagai catatan untuk menghindari perbedaan yang tidak tepat (Zheyu 2026-09-05 Standar): 「點數」 dan 「積分」 keduanya digunakan di Taiwan dan Tiongkok serta memiliki tumpang tindih konteks, bukan perbedaan wilayah yang jelas.",
+    "textHash": "3891cb6f21d7"
   },
   "點滴": {
     "gloss": "infus",
@@ -13652,7 +14070,10 @@
   "點讚": {
     "gloss": "menekan tombol suka",
     "glossHash": "69bfc8f76306",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Istilah 「按讚」 di Taiwan telah ditetapkan lebih awal daripada 「點贊」 yang populer di Tiongkok, dan merupakan kata yang mewakili kedaulatan istilah internet Taiwan.",
+    "origin": "Fitur Like di Facebook dilokalisasi menjadi 「按讚」 di Taiwan (ditetapkan sekitar tahun 2010), sedangkan platform di Tiongkok (Weibo, WeChat) menerjemahkannya sebagai 「點贊」. Perbedaan satu karakter ini menjadi penanda identitas budaya komunitas di kedua sisi selat. Netizen Taiwan menyatakan bahwa mereka merasa sangat sensitif ketika melihat 「點贊」 muncul di judul media Taiwan, karena 「按讚」 adalah aset kosakata internet yang tumbuh di Taiwan sendiri.",
+    "textHash": "2d40c810fe59"
   },
   "點陣圖": {
     "gloss": "gambar bitmap",
@@ -13662,11 +14083,16 @@
   "龍傲天": {
     "gloss": "karakter yang terlalu kuat",
     "glossHash": "a8adc67f4bc3",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Sumber: caris-events/invade (CC0)",
+    "origin": "Menggambarkan karakter utama dalam cerita yang sejak lahir menerima perlakuan yang sangat baik, atau memiliki keterampilan luar biasa sehingga mendominasi dunia.",
+    "textHash": "b173abbaf706"
   },
   "龐克族": {
     "gloss": "kelompok punk",
     "glossHash": "7c6a23d0f8b9",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Digunakan di kedua sisi selat, tetap simpan catatan tanpa membedakan perbedaan (Zheyu 2026-09-05 standar): Terjemahan fonetik standar Tiongkok untuk Punk adalah 「龐克／朋克」, yang hampir sama dengan penggunaan di Taiwan; 「朋客」 bukan istilah standar, tidak ada perbedaan substansial.",
+    "textHash": "d04e3b897d8d"
   }
 }

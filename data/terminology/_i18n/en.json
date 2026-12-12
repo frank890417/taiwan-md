@@ -819,7 +819,13 @@
   "gao-jia-qiao": {
     "gloss": "overpass / elevated road",
     "glossHash": "07f3155b0b7e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Taiwan's 高架橋 (elevated bridges) are important components of the urban landscape, and 「橋下文化」(bridge-under culture, such as markets or parking lots beneath the bridge piers) is a smart manifestation of multi-layered utilization of urban space in Taiwan.",
+    "origin": "「高架橋」 (elevated bridge) describes a bridge-style road constructed at a high level; the terms used on both sides are basically similar (differing only in Traditional and Simplified characters), while the term 「立交橋」 (interchange) in China specifically refers to multi-level intersecting bridges.",
+    "taiwan_path": "Taiwan's urban 高架橋 (elevated bridges) (such as the Zhongzheng Elevated Bridge) are important transportation facilities; 「高架道路」 (elevated roads) are important infrastructure in Taiwan's urban planning, and the space under the bridge piers is often used as parking lots or markets.",
+    "china_path": "In China, 「立交橋」 (interchange) specifically refers to multi-level intersecting bridges, while 「高架路」 (elevated road) refers to elevated expressways; the classifications are more detailed.",
+    "fork_cause": "Differences in Traditional and Simplified characters combined with different scopes of usage; 「高架橋」 (elevated bridge) is commonly used in Taiwan, while China has more detailed classifications.",
+    "textHash": "bb95d99f094e"
   },
   "gong-che-zhan": {
     "gloss": "bus stop",
@@ -1468,7 +1474,14 @@
   "packet": {
     "gloss": "packet",
     "glossHash": "f1bbfab32a4c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Packet capture (Taiwan) 「封包擷取」 vs. Packet capture (China colloquialism) 「抓包」 vs. Data packet capture. Packet filtering (Taiwan) 「封包過濾」 vs. Data packet filtering (China) 「數據包過濾」。",
+    "origin": "A transmission unit in network communications where data is segmented and a header is added.",
+    "taiwan_path": "Taiwan uses 「封包」; 「封」 implies sealing or packing, providing a vivid description of data being \"encapsulated\" into a package for sending.",
+    "china_path": "China uses 「數據包」, which directly describes a \"package of data\"; the meaning is clear but the phrasing is longer.",
+    "fork_cause": "Different translation strategies; 「封包」 is more concise and semantically precise, while 「數據包」 is more straightforward.",
+    "exceptions": "None",
+    "textHash": "f251efb83440"
   },
   "pain-word": {
     "gloss": "pain",
@@ -2284,7 +2297,14 @@
   "yansuan-fa": {
     "gloss": "algorithm",
     "glossHash": "8b66a26c878b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「演算法 vs 算法」 (Algorithm) is the most direct indicator for identifying Taiwan/China sources in AI and computer science reporting. All related reports in Taiwan technology media (such as TechOrange and Digital Age) use 「演算法」. 「推薦演算法」 (Recommendation algorithm) and 「機器學習演算法」 (Machine learning algorithm) are the standard terms in Taiwan's AI discussions.",
+    "origin": "Both Taiwan and China derived the Chinese translation for 'Algorithm' from the core concept of 「算」 (calculation). However, Taiwan adds 「演」 (deduction/derivation) to emphasize the process, forming 「演算法」 (the method of deductive calculation), while China uses the two characters 「算法」 (the method of calculation) to express it concisely. Both are free translations; the difference lies in whether the dynamic concept of the \"calculation process\" is emphasized.",
+    "taiwan_path": "Taiwan's information science education has established terminology standards since the 1980s, and 「演算法」 is included in the standard textbook terminology for university computer science courses. Algorithm courses, textbooks, and technical documents at various Taiwanese universities (such as NTU, NCTU, and NSCTU) all use 「演算法」. Taiwanese AI/machine learning-related media and reports continue to follow this standard.",
+    "china_path": "China's computer science education uses 「算法」, which is more concise. During the boom of deep learning and AI research (starting in the 2010s), 「算法」 is used with very high frequency in China's internet context (e.g., 「推薦算法」, 「算法黑箱」, and 「算法歧視」).",
+    "fork_cause": "Taiwan tends to fully retain the process-oriented aspect (the 「演」 of calculation), while China tends toward conciseness (「算法」), reflecting the different stylistic preferences in terminology establishment between the two sides.",
+    "exceptions": "When reading AI research papers in Taiwan or reading Chinese-language works by scholars from China, 「算法」 may appear, but Taiwan.md articles will consistently use 「演算法」.",
+    "textHash": "0dc06dd05db9"
   },
   "yao-kong-qi": {
     "gloss": "remote control",
@@ -2459,7 +2479,13 @@
   "zhuo-ji": {
     "gloss": "desktop computer",
     "glossHash": "9e439d31720e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Taiwan's Guanghua Market is a stronghold of 「組桌機」(building a desktop PC) culture; 「桌機」 (desktop PC) symbolizes the manufacturing foundation of Taiwan's technology industry and serves as the core hardware support for Taiwan's esports culture.",
+    "origin": "Taiwan colloquially refers to desktop computers as 「桌機」, while China calls them 「台式機」 (台式電腦); both terms refer to the same equipment.",
+    "taiwan_path": "In Taiwan, 「桌機」 is mostly used in high-performance scenarios such as esports and creative design; 「組桌機」 (self-assembling a desktop PC) is an important culture for Taiwan's tech enthusiasts, and 「光華商場」 (Guanghua Market) is the holy land of Taiwan's 「桌機」 culture.",
+    "china_path": "In China, 「台式机」 is also widely used, and the 「組裝機」 (assembled PC) market is vast, with various computer cities (such as Beijing's Zhongguancun) serving as gathering places for 「桌機」 culture.",
+    "fork_cause": "Taiwan uses the colloquial abbreviation 「桌機」, while China uses 「台式機」 as the standard term.",
+    "textHash": "3471f1137c76"
   },
   "一元函式": {
     "gloss": "unary function",
@@ -2597,7 +2623,9 @@
   "不客氣": {
     "gloss": "you're welcome",
     "glossHash": "0fb86b23b7d9",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "⚠️ This entry is pending re-evaluation (2026-12-05 Terminology Trend Round): The entry for 「不客氣」 (bù kèqì) in the \"Cross-Strait Common Dictionary\" regarding the meaning of responding to a thank you does not have a \"China\" mark; the difference between Taiwan and China is only in the pronunciation notation. Taiwanese people often say 「不會」 (bù huì) (the equivalent of the Taiwanese Hokkien 「免客氣」) when responding to thanks, but 「不客氣」 is also used in Taiwan. A comment on a 2024 report by United Daily News stated: \"Yes, we all say 「不會」 or 「不用謝」, 「不客器」, etc.\" The current page states \"「不客氣」 is a common way of speaking in China,\" which is not valid; the entire entry must be re-evaluated or removed, pending a decision by the observer (OBSERVER-QUEUE). This round, the converter is turned off to prevent \"他不客氣地吃起來\" from being changed to \"他不會地吃起來\".",
+    "textHash": "7036f699f3c7"
   },
   "不斷電系統": {
     "gloss": "uninterruptible power supply",
@@ -7899,7 +7927,10 @@
   "最頂": {
     "gloss": "the best / top / peak",
     "glossHash": "a482ffcea56b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Source: caris-events/invade (CC0)",
+    "origin": "Refers to 「最好」(best), 「最高級」(highest level), 「最棒」(best), or 「最厲害」(most powerful/awesome).",
+    "textHash": "588967a40672"
   },
   "月付": {
     "gloss": "monthly payment",
@@ -10675,7 +10706,10 @@
   "艾特": {
     "gloss": "mention or tag",
     "glossHash": "8507fff95729",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Source: caris-events/invade (CC0)",
+    "origin": "Tagging (標註) or notifying (提醒) others online using the \"@\" symbol to let the other person know about a specific message.",
+    "textHash": "94b69b4363fe"
   },
   "艾菲爾鐵塔": {
     "gloss": "Eiffel Tower",

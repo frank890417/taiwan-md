@@ -212,7 +212,14 @@
   "analog": {
     "gloss": "analog",
     "glossHash": "65d2825f5ed3",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "類比訊號（Taiwan） vs 模擬信號（China）。類比電路（Taiwan） vs 模擬電路（China）。Taiwan unterscheidet bewusst zwischen 「類比（analog）」 und 「模擬（simulation)」, was semantisch präziser ist.",
+    "origin": "Eine Technologie zur Darstellung von Informationen durch kontinuierliche physikalische Größen, im Gegensatz zu digital (digital).",
+    "taiwan_path": "Taiwan verwendet 「類比」, was die „Ähnlichkeit“ (analogous) betont, wie zum Beispiel die Analogie von Spannung zu einer Schallwelle.",
+    "china_path": "China verwendet 「模擬」; „模擬“ wird auch für simulation (simulation) verwendet, was zu einer semantischen Überschneidung führt.",
+    "fork_cause": "Unterschiedliche semantische Schwerpunkte in der Übersetzung; 「類比」 bezieht sich auf „ähnliche Vergleiche“, während 「模擬」 auf „Nachahmung und Simulation“ abzielt.",
+    "exceptions": "In Taiwan wird 「模擬」 für simulation verwendet, während 「類比」 für analog verwendet wird; die beiden Begriffe werden bewusst unterschieden.",
+    "textHash": "3901384f6847"
   },
   "arcade-walkway": {
     "gloss": "Überdachter Gang",
@@ -292,7 +299,14 @@
   "bandwidth": {
     "gloss": "Bandbreite",
     "glossHash": "47a0f935d57b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "「頻寬不夠」 ist in Taiwan eine alltägliche Redewendung, die auch metaphorisch für „mangelnde Kapazität des Gehirns“ verwendet wird. In China sagt man 「帶寬不夠」.",
+    "origin": "Die chinesische Übersetzung von „bandwidth“, die die maximale Datenübertragungsrate eines Netzwerks bezeichnet.",
+    "taiwan_path": "Taiwan verwendet 「頻寬“, wobei der Fokus auf dem Frequenzbereich (Frequenz + Breite) liegt, was dem System der Begriffe der Elektroniktechnik entspricht.",
+    "china_path": "China verwendet 「帶寬“, wobei die Bandbreite des Kanals betont wird, was aus dem Kontext der Kommunikationstechnik stammt.",
+    "fork_cause": "Unterschiedliche Entwicklungswege der IT-Industrie in Taiwan und China; Taiwan wurde durch elektroniktechnische Lehrmaterialien aus Japan sowie aus den USA und Großbritannien beeinflusst; Divergenzen in der Strategie der Wortwahl bei Übersetzungen.",
+    "exceptions": "Einige ältere Ingenieure in Taiwan verwenden immer noch 「帶寬“, beeinflusst durch technische Dokumente aus China.",
+    "textHash": "6913c9af2f11"
   },
   "bc正規形式": {
     "gloss": "BC Normalform",
@@ -449,7 +463,14 @@
   "cabbage": {
     "gloss": "Kohlkopf",
     "glossHash": "4cf0e5cd1289",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "„高麗菜炒飯“ (Ge-li-cai-chao-fan) und „高麗菜豬肉水餃“ (Ge-li-cai-zhu-rou-shui-jiao) sind in Taiwan verbreitete Gerichte. Wenn Taiwan-Leute „高麗菜“ sagen, wissen Menschen in China anfangs nicht, um welches Gemüse es sich handelt.",
+    "origin": "Gemüse aus der Familie der Kreuzblütler, die Blätter sind zu einer Kugel gerollt",
+    "taiwan_path": "Taiwan nennt es „高麗菜“, was vom koreanischen Kernland (Goryeo) stammt; Taiwan geht davon aus, dass dieses Gemüse aus Goryeo eingeführt wurde; es wird auch als „甘藍“ (der offizielle botanische Name) bezeichnet.",
+    "china_path": "China sagt „圓白菜“ (runde weiße Kohl) oder „包菜“ (gerollte Blätter), die Bezeichnungen variieren je nach Region.",
+    "fork_cause": "Unterschiedliche Namensursprünge; Taiwan nutzt eine Benennung nach dem Herkunftsort (Goryeo), China nutzt eine Benennung nach der äußeren Form.",
+    "exceptions": "Der offizielle botanische Name ist „甘藍“, auf Märkten und im Alltag wird „高麗菜“ gesagt.",
+    "textHash": "16936f04926d"
   },
   "cache": {
     "gloss": "Cache",
@@ -719,7 +740,13 @@
   "face-value": {
     "gloss": "Aussehen oder äußeres Erscheinungsbild",
     "glossHash": "161f5002045f",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "„顏值“ (Yánzhí) ist unter der jüngeren Generation in Taiwan verbreitet, wird aber in formellen Situationen nicht verwendet. Die entsprechende Ausdrucksweise in Taiwan ist „長得好看“ (cháng dé hǎokàn) anstatt „顏值高“ (Yánzhī gāo).",
+    "origin": "Das chinesische „顏值“ (Yánzhī) bezieht sich auf die Quantifizierung des Aussehens. In Taiwan wurde dies traditionell nicht verwendet, hat aber in den letzten Jahren durch das Internet Einzug gehalten.",
+    "taiwan_path": "In Taiwan werden die Begriffe „長相“ (chángxiàng), „外表“ (wàibiǎo), „容貌“ (róngmào) sowie „帥/美“ (shuài/měi) verwendet; das Aussehen wird nicht als „值“ (Wert) quantifiziert.",
+    "china_path": "In China wird „顏值“ (Yánzhī) sehr häufig verwendet: „顏值高“ (Yánzhī gāo), „顏值擔當“ (Yánzhī dāndāng), „顏值即正義“ (Yánzhī jí zhèngyì) sind bereits vollständig in den Alltag integriert.",
+    "fork_cause": "Ein Internet-Neologismus aus China (2010er Jahre), der das japanische „顔“ (Kao) mit dem chinesischen „值“ (Zhí) kombiniert; in Taiwan wurde dieser Begriff nicht übernommen.",
+    "textHash": "631702d17f33"
   },
   "facial_cleanser": {
     "gloss": "Gesichtsreiniger.",
@@ -802,7 +829,13 @@
   "gao-jia-qiao": {
     "gloss": "Hochstraße",
     "glossHash": "07f3155b0b7e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Die taiwanischen 高架橋 sind ein wichtiger Bestandteil der Stadtlandschaft. Die „橋下文化“ (Märkte und Parkplätze unter den Brückenpfeilern) ist ein Ausdruck der klugen mehrschichtigen Nutzung des städtischen Raums in Taiwan.",
+    "origin": "「高架橋」 beschreibt eine Brückenstraße, die in der Höhe errichtet ist. Die Begriffe auf beiden Seiten sind weitgehend ähnlich (Unterschiede in den traditionellen und vereinfachten Schriftzeichen), wobei das chinesische 「立交橋」 speziell eine mehrspurige Überführung (Überführungskreuzung) bezeichnet.",
+    "taiwan_path": "Die städtischen 高架橋 in Taiwan (wie die 中正高架橋) sind wichtige Einrichtungen für den Stadtverkehr. „高架道路“ sind wichtige Basisinfrastrukturen der Stadtplanung in Taiwan, und der Raum unter den Brückenpfeilern wird oft als Parkplatz oder Markt genutzt.",
+    "china_path": "Das chinesische 「立交橋」 bezeichnet speziell eine mehrschichtige Überführung, während 「高架路」 eine Hochstraße bezeichnet; die Unterscheidung ist dort detaillierter.",
+    "fork_cause": "Unterschiede in den traditionellen und vereinfachten Schriftzeichen sowie unterschiedliche Anwendungsbereiche der Begriffe; während 「高架橋」 in Taiwan allgemein verwendet wird, gibt es in China eine detailliertere Klassifizierung.",
+    "textHash": "bb95d99f094e"
   },
   "gong-che-zhan": {
     "gloss": "Bushaltestelle",
@@ -959,7 +992,14 @@
   "hotel": {
     "gloss": "Hotel",
     "glossHash": "857d7518d632",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "In Taiwan hat 「酒店」 eine spezielle Bedeutung (ein Ort für Begleitdienste in der Sexindustrie) und erfordert besondere Aufmerksamkeit im Kontext. Wenn Chinesen sagen „我住酒店“ (Ich übernachte in einem Hotel), kann dies in Taiwan zu Missverständnissen führen.",
+    "origin": "Beide Begriffe sind freie Übersetzungen für „hotel“. 「飯店」 betont das Essen (飯), während 「酒店」 den Alkoholkonsum und Bankette (酒) betont.",
+    "taiwan_path": "Während der japanischen Kolonialzeit wurde 「飯店」 beibehalten und blieb nach dem Krieg die vorherrschende Form in der Schriftsprache und im gesprochenen Wort.",
+    "china_path": "Nach 1949 wurde 「酒店」 zum Standardbegriff; in China bezeichnet 「飯店」 lediglich Restaurants oder einfache Unterkünfte.",
+    "fork_cause": "Unterschiede in der Sprachpolitik + japanisches Erbe",
+    "exceptions": "Einige High-End-Marken in Taiwan bezeichnen sich selbst als 『酒店』 (zum Beispiel das „Far Eastern International Hotel“, dessen englischer Name „hotel“ lautet, dessen Schild jedoch weiterhin 「飯店」 verwendet).",
+    "textHash": "d412ac289571"
   },
   "hou-che-ting": {
     "gloss": "Bushaltestelle",
@@ -1265,7 +1305,13 @@
   "ma-la-guo": {
     "gloss": "Mala-Hot-Pot",
     "glossHash": "05ead6497870",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Das taiwanische 麻辣鍋 ist bekannt für den „Yuan-Yang-Topf“ (鴛鴦鍋), der es Personen, die keine Schärfe mögen, ermöglicht, am selben Tisch mitzuspeisen. Es ist die erste Wahl für Zusammenkünfte im Winter in Taiwan und spiegelt die Inklusivität des taiwanesischen Essensdesigns wider.",
+    "origin": "「麻辣」 bezieht sich auf die doppelte Reizung durch Sichuanpfeffer (Ma) und Chilischoten (La) und stammt aus der Essenskultur von Sichuan. Die Namen auf beiden Seiten sind ähnlich, haben sich jedoch nach der Lokalisierung in unterschiedliche Esskulturen entwickelt.",
+    "taiwan_path": "Das taiwanische 麻辣鍋 zeichnet sich durch den 鴛鴦鍋 (eine Hälfte scharf, die andere Hälfte klare Suppe) aus. Die Basisbrühe integriert die Technik der taiwanesischen Brühwürze (滷味), und Marken wie Ding Wang sind repräsentative Marken.",
+    "china_path": "Sichuan und Chongqing sind die Ursprungsorte; die Gewürze sind intensiver und die Basisbrühe komplexer. Es ist eine der repräsentativsten Esskulturen in China.",
+    "fork_cause": "Die gleichnamige Speise wurde auf beiden Seiten lokalisiert, wobei die taiwanesische Version die Technik der taiwanesischen Brühwürze (滷味) in die Basisbrühe integriert.",
+    "textHash": "7d86a73e1dbe"
   },
   "ma-zu": {
     "gloss": "Mazu (Meeresgöttin)",
@@ -1512,7 +1558,14 @@
   "pineapple": {
     "gloss": "Ananas",
     "glossHash": "49986794b067",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Taiwanisches 鳳梨酥 (Ananas-Gebäck) ist ein bekanntes Souvenir. Eines der am häufigsten genannten Unterschiede in der Terminologie zwischen Taiwan und China ist, dass Taiwan-Bewohner 「鳳梨」 (Ananas) sagen, während Hongkonger 「菠蘿」 sagen. 「旺來」 bedeutet im Minnan-Dialekt Glück anzuziehen und Wohlstand zu bringen, weshalb in Taiwan oft 鳳梨 (Ananas) in Geschäften platziert wird.",
+    "origin": "Tropische Frucht, mit stacheliger Schale und süß-säuerlichem Fruchtfleisch",
+    "taiwan_path": "Taiwan verwendet 「鳳梨」, was eine lautliche Übersetzung des Minnan-Begriffs 「旺來（ông-lâi）」 ist und die glückbringende Bedeutung von „Wohlstand kommt“ trägt.",
+    "china_path": "China und Hongkong verwenden 「菠蘿\", da die Form der Frucht der Frucht 「波羅蜜」 (Jackfrucht) ähnelt; die Aussprache im Kantonesischen ist 「菠蘿」.",
+    "fork_cause": "Benennung basierend auf dem Minnan-Dialekt in Taiwan (旺來→鳳梨), während China die Benennung nach Aussehen/Kantonesisch verwendet (菠蘿).",
+    "exceptions": "Keine",
+    "textHash": "22082179ff3f"
   },
   "ping-ban": {
     "gloss": "Tablet",
@@ -1835,7 +1888,13 @@
   "song-bing": {
     "gloss": "Waffeln oder Pfannkuchen",
     "glossHash": "5045d0ec4557",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Die Kultur der 「鬆餅店」(Waffel- und Pfannkuchen-Cafés) in Taiwan boomte in den 2010er Jahren und wurde zu einem Kernbestandteil der Café-Kultur für soziale Medien. „Nachmittagstee mit 「鬆餅」“ ist ein wichtiges Szenario der städtischen Konsumkultur in Taiwan.",
+    "origin": "「鬆餅」 wird nach der Textur benannt; in Taiwan umfasst 「鬆餅」 sowohl Waffeln als auch Pfannkuchen. In China ist 「華夫餅」 eine lautliche Übersetzung für Waffeln, wodurch die Unterscheidung präziser ist.",
+    "taiwan_path": "In den 2010er Jahren boomte in Taiwan die Kultur der 「鬆餅」-Cafés, wobei „dicke 「鬆餅」“ zu einem beliebten Hotspot für Instagram-Fotos wurde und die kulinarische Ästhetik der Café-Kultur in Taiwan repräsentiert.",
+    "china_path": "In China werden 「華夫餅」 (Waffeln) und 「鬆餅」 (Pfannkuchen) normalerweise unterschieden, was eine detailliertere Unterscheidung als in Taiwan darstellt.",
+    "fork_cause": "In Taiwan wird 「鬆餅」 als allgemeiner Name für Süßspeisen verwendet, während China dazu neigt, verschiedene Arten zu unterscheiden.",
+    "textHash": "42b8b7c2a81d"
   },
   "source_code": {
     "gloss": "Quellcode",
@@ -13444,7 +13503,9 @@
   "頭貼": {
     "gloss": "Profilbild",
     "glossHash": "c4914e133e63",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Das Profilbild (Avatar / Profilbild) eines Social-Media-Kontos. In Taiwan wird umgangssprachlich 「大頭貼／頭貼」 gesagt, während in China 「頭像」 verwendet wird.",
+    "textHash": "21e76f2ce397"
   },
   "頻率": {
     "gloss": "Häufigkeit",
@@ -13539,7 +13600,10 @@
   "顯眼包": {
     "gloss": "jemand, der Aufmerksamkeit sucht",
     "glossHash": "59137fa307ad",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Der Begriff „愛現“ (Liebe es, sich in Szene zu setzen) in Taiwan kommt der Nuance am nächsten, fehlt jedoch als nominalisierte Form. Die Endung „包“ (als Teil von Konstruktionen wie 淘氣包/Ungezogenes Kind oder 顯眼包/Aufmerksamkeitssuchender) ist in der taiwanischen Wortbildung eher selten.",
+    "origin": "Der Begriff setzt das chinesische Dialektwort „顯眼“ (auffällig/jemandem die Schau stehlen) mit dem Suffix „包“ (wie in 淘氣包) zusammen. Er wurde 2023 populär und wurde in die offiziellen Trendwörter des Jahres aufgenommen. Er beschreibt Personen, die sich durch übertriebenes Verhalten, eine gewisse Komik und die Fähigkeit, überall Aufmerksamkeit zu erregen, auszeichnen, und wird meist als gutmütiger Scherz verwendet. In Taiwan sind ähnliche Ausdrücke „活寶“ (lustiger Charakter), „戲精“ (Schauspieler/Drama-Queen, wobei dieser Begriff ursprünglich aus China stammt) oder im taiwanischen Dialekt „愛現“. Die taiwanesischen Medien verwenden in Berichten meist direkt den Originalbegriff.",
+    "textHash": "6ac9975e4826"
   },
   "風投": {
     "gloss": "Risikokapital",
@@ -13569,7 +13633,9 @@
   "餅乾": {
     "gloss": "Keks",
     "glossHash": "926280daa25d",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "china_path": "Verwendung in Hongkong",
+    "textHash": "e8fe7118d612"
   },
   "餘弦": {
     "gloss": "Cosinus",
@@ -13629,7 +13695,9 @@
   "驗證": {
     "gloss": "Zertifizierung",
     "glossHash": "be94c6af8a2c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Beide Begriffe werden in Taiwan und China verwendet und überschneiden sich in ihrer Bedeutung; es handelt sich nicht um einen regionalen Unterschied (Zheyu 2026-09-05 Standard): „認證“ und „驗證“ werden sowohl in Taiwan als auch in China verwendet und haben überlappende Bedeutungen, was keinen regionalen Unterschied darstellt.",
+    "textHash": "b9fc06238eff"
   },
   "骨架畫面": {
     "gloss": "Wireframe",
@@ -13639,22 +13707,37 @@
   "體現": {
     "gloss": "Ausdruck oder Darstellung",
     "glossHash": "028b4cf684c3",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "⚠️ Fall von Fehlinterpretation: Ein am 08.2026 auf Threads weit verbreiteter Kommentar (@nataliegreenday) listete die Begriffe 「體現、具體、關注、舉報」 als eine Gruppe von „zweifelsfrei chinesischen Begriffen“ auf und stellte sie den Begriffen 「呈現、明確、焦點、檢舉」 gegenüber. Die Überprüfung ergab: „體現“ ist im Wörterbuch des Bildungsministeriums mit vollständigen Definitionen und Beispielsätzen enthalten; die Behauptung, es sei kein chinesisches Wort oder kein Begriff aus Taiwan, ist nicht haltbar. Der gültige Teil ist die Beobachtung des Sprachgefühls – es ist in der täglichen Konversation in Taiwan tatsächlich selten, „體現“ zu verwenden, da es meist ein Schriftsprachbegriff ist, und Phrasen wie „充分體現“ in offiziellen Dokumenten haben tatsächlich den Stil chinesischer Dokumente. Die Zugehörigkeit eines Wortes und die Nuancen seiner Kombination sind zwei verschiedene Dinge. Beachten Sie zudem, dass die in derselben Gruppe genannten Begriffe „關注“ und „舉報“ bereits separate Einträge in der Datenbank haben (關注 $ ightarrow$ 追蹤 / 舉報 $ ightarrow$ 檢舉); dies sind Unterschiede auf der Ebene der funktionalen Begriffe in der Community.",
+    "origin": "„體現“ bezieht sich auf das konkrete Ausdrücken einer Theorie oder eines Wesens. Das Wörterbuch des Bildungsministeriums (重編國語辭典修訂本) führt es mit dem Beispiel „Diese Buch verkörpert tief die konfuzianische Philosophie“ (這本書深切體現了儒家思想) auf – es ist ein in taiwanischen Wörterbüchern belegter Begriff und keine Neuschöpfung aus China. Der Unterschied liegt in der Häufigkeit und den Kombinationen: In der Schriftsprache und in offiziellen Dokumenten in China werden feste Kombinationen wie „充分體現“ oder „集中體ern“ häufig verwendet, während in Taiwan an derselben Stelle meist „展現“, „呈現“ oder „反映“ verwendet werden.",
+    "taiwan_path": "In der taiwanesischen Schriftsprache werden bevorzugt „展現“, „呈現“ oder „反映出“ verwendet. „體現“ erscheint in akademischen Texten und Kommentaren, ist aber in der täglichen Konversation selten.",
+    "china_path": "„體現“ ist ein häufig verwendetes Verb in chinesischen offiziellen Dokumenten und Medien und wird oft in Kombinationen mit „充分“, „集中“ oder „深刻“ als feststehende Phrasen verwendet.",
+    "fork_cause": "Die Verteilung desselben Wortes in den beiden Regionen unterscheidet sich im Stil: In Taiwan gehört es zu den akademischen Schriftsprachbegriffen, während es in China zu den allgemein verwendeten Begriffen in offiziellen Dokumenten gehört.",
+    "textHash": "950abab05ed2"
   },
   "高亮": {
     "gloss": "Hervorhebung",
     "glossHash": "3833c5ec416a",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Quelle: caris-events/invade (CC0)",
+    "origin": "Etwas besonders hervorzuheben; das englische Wort ist Highlight.",
+    "textHash": "dc465b523465"
   },
   "高光": {
     "gloss": "Highlight",
     "glossHash": "3c9e977db423",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Quelle: caris-events/invade (CC0)",
+    "origin": "Bezieht sich auf die hervorgehobene Seite eines Objekts oder auf einen herausragenden Moment einer Sache, im Englischen allgemein als Highlight bezeichnet.",
+    "textHash": "15cebb349140"
   },
   "高光時刻": {
     "gloss": "Höhepunkt",
     "glossHash": "34f57a4faebe",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Hervorgerufen aus demselben Ursprung wie die Kosmetikbegriffe „高光／打亮“ (Highlight), jedoch in unterschiedlichen Bereichen; sie können einander als Referenz dienen.",
+    "origin": "Abgeleitet von der chinesischen Übersetzung des englischen Wortes „highlight“. Es wurde zuerst in den Bereichen E-Sport und Sportübertragungen populär (Highlights einer Veranstaltung = 高光集錦), bevor es sich in den Alltag ausbreitete, um die glanzvollsten Momente im Leben zu beschreiben. In der Übertragungsszene in Taiwan werden üblicherweise „精彩畫面“ (herausragende Bilder) oder „精華片段“ (Highlights) verwendet, während man bei Personen „最風光的時刻“ (der glanzvollste Moment) sagt. Der Begriff „highlight“ in der Kosmetik wird in Taiwan als „打亮“ übersetzt, während er in China als „高光“ übersetzt wird; dasselbe englische Wort hat somit in Taiwan und China zu zwei unterschiedlichen Übersetzungspfaden geführt.",
+    "textHash": "76265060e127"
   },
   "高可用性": {
     "gloss": "Hochverfügbarkeit",
@@ -13664,22 +13747,32 @@
   "高壓鍋": {
     "gloss": "Schnellkochtopf",
     "glossHash": "5284c1a20b9e",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Beide Begriffe werden in Taiwan und China verwendet, daher gibt es keinen klaren Ausschlusskonflikt (Zheyu 2026-09-05 Standard): Sowohl 「壓力鍋」 als auch 「高壓鍋」 werden in Taiwan und China verwendet, ohne dass ein deutlicher Ausschlusskonflikt besteht.",
+    "textHash": "ccef14203d58"
   },
   "高大上": {
     "gloss": "Elegant oder edel",
     "glossHash": "12e561882b11",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Quelle: caris-events/invade (CC0)",
+    "origin": "Beschreibt, dass eine Sache oder Person ein Gefühl von 高貴 (edel), 高雅 (elegant) oder 有氣質 (mit Ausstrahlung) vermittelt.",
+    "textHash": "9446f707dcf2"
   },
   "高玩": {
     "gloss": "Experte oder Profi",
     "glossHash": "cd1a28eadaa5",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Quelle: caris-events/invade (CC0)",
+    "origin": "Bezieht sich auf „High-End-Spieler“ (高端玩家), die in Spielen oder Technologien sehr versiert sind; abgeleitet von einem vulgären Homophon von „睪丸“.",
+    "textHash": "53f98aa99ca1"
   },
   "高畫質": {
     "gloss": "Hohe Bildqualität",
     "glossHash": "e27d66519fa1",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Die High-Definition (HD) von Bildern oder Videos. Taiwan sagt 「高畫質」 (betont die „Bildqualität“), China sagt 「高清」 (eine Abkürzung für hohe Klarheit).",
+    "textHash": "9070246dfe77"
   },
   "高畫質多媒體介面": {
     "gloss": "High-Definition Multimedia Interface",
@@ -13694,7 +13787,10 @@
   "高端": {
     "gloss": "High-End",
     "glossHash": "fb09746b6406",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Quelle: caris-events/invade (CC0)",
+    "origin": "Bezieht sich auf Dinge, die hochwertig oder von hoher Qualität sind.",
+    "textHash": "994b61b31a50"
   },
   "高級住宅": {
     "gloss": "Luxuswohnung",
@@ -13704,12 +13800,17 @@
   "高級感": {
     "gloss": "Hochwertiges Gefühl",
     "glossHash": "06a0a6b95f5f",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Der Begriff 「質感」 (Qualität/Ästhetik) ist die starke lokale Entsprechung in Taiwan und hat eine hohe Austauschrate.",
+    "origin": "Ein Ästhetik-Begriff aus Xiaohongshu, der eine dezente, aber luxuriöse Ausstrahlung oder Design beschreibt. Der bereits in Taiwan existierende Begriff 「質感」 trägt fast die gleiche Bedeutung (wie in „很有質感“). Nach der Einführung von 「高級感」 konkurrieren beide Begriffe in taiwanesischen Werbetexten für Kosmetik und Design. Ein hochgeliktes Posting auf Threads (11.000 Likes) listete den Begriff als ersten „Xiaohongshu-Begriff aus China“ und empfahl stattdessen die Verwendung von 「奢華」 (luxuriös) oder 「有氣質」 (elegant/stilvoll).",
+    "textHash": "511156f4c1d5"
   },
   "高級（主管）": {
     "gloss": "hochrangige Positionen oder erfahrene Fachkräfte",
     "glossHash": "529e335f0778",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "senior",
+    "textHash": "963fe6dd0bf3"
   },
   "高解析": {
     "gloss": "hohe Auflösung",
@@ -13734,7 +13835,10 @@
   "鬆弛感": {
     "gloss": "Gefühl der Gelassenheit oder Entspannung",
     "glossHash": "93d9c8cb2d24",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Ein repräsentatives Wort für die Wortbildungsvorschrift „N＋感“. Die Zertifizierung als offizielles Trendwort des Jahres durch die Behörden in China lässt keinen Zweifel an der Einstufung als „Internet-Slang“ (支語).",
+    "origin": "Der Begriff wurde im Jahr 2022 von einem Blogger auf Weibo in China geprägt, nachdem dieser eine „Familie, die auch in Notfällen nicht in Panik gerät“ beobachtete. Durch eine Flut von Inhalten zu Outfits und Lebensstil auf Xiaohongshu verbreitete sich das Wort massiv und wurde in das offizielle Wörterbuch für Trendwörter des Jahres „咬文嚼字“ aufgenommen. Es beschreibt einen Zustand oder einen Kleidungsstil, der nicht angespannt ist und nicht zu sehr „übertrieben“ wirkt. Die von taiwanesischen Nutzern genannten entsprechenden Begriffe sind „從容“ (gelassen), „自在“ (frei/unbeschwert), „慵懶“ (träge/entspannt) und „隨性“ (spontan) – diese existieren alle, aber keines dieser Wörter deckt gleichzeitig die doppelte Verwendung von „Lebenseinstellung + ästhetischer Stil“ ab. In der Community „支語退散“ auf Threads wird dieser Begriff hitzig diskutiert (der Post „鬆個屁的弛“ erhielt 1.386 Likes).",
+    "textHash": "b96de5376ce8"
   },
   "魔力": {
     "gloss": "Mana-Wert in Spielen",
@@ -13744,12 +13848,18 @@
   "魔怔": {
     "gloss": "besessen oder außer Kontrolle geraten",
     "glossHash": "f0c84b127b2c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Quelle: caris-events/invade (CC0)",
+    "origin": "Bezieht sich auf eine Person, die besessen oder in einen Zustand des „走火入魔“ (Besessenheit/Abweichen vom richtigen Weg) geraten ist.",
+    "textHash": "26c2ec505adb"
   },
   "魔芋": {
     "gloss": "Konjac-Wurzel",
     "glossHash": "72cc9e7ebd60",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Quelle: caris-events/invade (CC0)",
+    "origin": "Wird auch als 蒟蒻 bezeichnet; es ist ein Lebensmittel mit niedrigem Kaloriengehalt und hohem Ballaststoffgehalt, das häufig in der gesunden Ernährung und in Rezepten zur Gewichtsreduktion vorkommt.",
+    "textHash": "c9c839f0e2ea"
   },
   "魔術方塊": {
     "gloss": "Zauberkwürfel",
@@ -13759,7 +13869,10 @@
   "魚塘局": {
     "gloss": "Spiel gegen Anfänger",
     "glossHash": "a18030960777",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Quelle: caris-events/invade (CC0)",
+    "origin": "Bezieht sich auf Spiele, die mit Anfängern überschwemmt sind und darauf warten, von Spielern mit viel Erfahrung besiegt zu werden.",
+    "textHash": "ea915e4bcd27"
   },
   "鴨子型別": {
     "gloss": "Duck-Typ (Programmierbegriff)",
@@ -13799,7 +13912,10 @@
   "黑畫面": {
     "gloss": "schwarzer Bildschirm",
     "glossHash": "e558ab0660a6",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Die Unterscheidung zwischen dem 「屏」-System und dem 「幕」-System ist eine systematische Divergenz der Technologietermini zwischen Taiwan und China; ein Vergleich in Gruppen ist lehrreicher als ein bloßer Einzelwortvergleich.",
+    "origin": "Die Divergenz der Begriffe für einen schwarzen Bildschirm bei einem Bildschirmfehler zwischen Taiwan und China: Taiwan sagt 「黑畫面」(schwarzer Bildschirm) oder 「螢幕變黑」(der Bildschirm wird schwarz), während China 「黑屏」 sagt. Die Wortfamilie des 「屏焑」-Systems (屏幕, 黑屏, 藍屏, 鎖屏, 投屏, 截屏) ist ein vollständiges Spektrum an durch die Technologie verbreiteter Begriffe; das entsprechende System in Taiwan ist das 「幕焑」-System (螢幕, 黑畫面, 藍白畫面, 鎖定畫面, 投影, 截圖). Videos zur Reparatur von 3C-Geräten und Fragen und Antworten in Foren sind die Hauptkanäle für diesen Einfluss.",
+    "textHash": "a4ba827afde9"
   },
   "黑箱測試": {
     "gloss": "Black-Box-Test",
@@ -13809,17 +13925,24 @@
   "默認": {
     "gloss": "Standardeinstellung",
     "glossHash": "1702d7571f55",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Quelle: caris-events/invade (CC0)",
+    "origin": "Der ursprüngliche Zustand einer Sache.",
+    "textHash": "2e7b7332fd28"
   },
   "點心": {
     "gloss": "Snacks oder kleine Speisen",
     "glossHash": "d6746a795ba4",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Beide Seiten verwenden beide Begriffe; die Dokumentation sollte keine Unterschiede aufweisen (Zhiyu 2026-09-05 Standard): 「點心」 ist ein von beiden Seiten gemeinsam verwendeter Begriff, während 「茶點」 einen anderen Bereich abdeckt (Snacks bei Teezeremonien) und kein regionaler Unterschied ist.",
+    "textHash": "5966012b585f"
   },
   "點數": {
     "gloss": "Punkte oder Guthaben",
     "glossHash": "6f75e7580b5d",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Beide Begriffe werden in Taiwan und China verwendet und haben überlappende Kontexte; es handelt sich nicht um einen klaren regionalen Unterschied (Zheyu 2026-09-05 Standard): 「點數」 und 「積分」 werden sowohl in Taiwan als auch in China verwendet und weisen Überschneidungen in ihren jeweiligen Kontexten auf.",
+    "textHash": "3891cb6f21d7"
   },
   "點滴": {
     "gloss": "Infusion oder Tropfbehandlung",
@@ -13829,7 +13952,10 @@
   "點讚": {
     "gloss": "Ein Like auf einen Beitrag",
     "glossHash": "69bfc8f76306",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Der Begriff 「按讚」 in Taiwan wurde früher etabliert als 「點贊」 in China und ist ein repräsentatives Wort für die Souveränität der Online-Terminologie in Taiwan.",
+    "origin": "Das „Like“ von Facebook wurde in Taiwan lokalisiert als 「按讚」 (etwa um das Jahr 2010 festgelegt), während es auf chinesischen Plattformen (Weibo, WeChat) als 「點贊」 übersetzt wurde. Dieser einstellige Unterschied wurde zu einem Identifikationsmerkmal der Community-Kultur zwischen Taiwan und China. Taiwaner Nutzer geben an, dass sie besonders sensibel reagieren, wenn 「點贊」 in Titeln von taiwanesischen Medien erscheint, da 「按讚」 ein von Taiwan selbst entwickeltes digitales Vokabulargut ist.",
+    "textHash": "2d40c810fe59"
   },
   "點陣圖": {
     "gloss": "Bitmap-Grafik",
@@ -13839,11 +13965,16 @@
   "龍傲天": {
     "gloss": "Ein übermächtiger Charakter in Geschichten",
     "glossHash": "a8adc67f4bc3",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Quelle: caris-events/invade (CC0)",
+    "origin": "Beschreibt einen Protagonisten in einer Geschichte, der von Natur aus bevorzugt wird oder über außergewöhnliche Fähigkeiten verfügt, um die Welt zu dominieren.",
+    "textHash": "b173abbaf706"
   },
   "龐克族": {
     "gloss": "Punk-Bewegung oder Punk-Subkultur",
     "glossHash": "7c6a23d0f8b9",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "In Taiwan und China gebräuchlich; die Beibehaltung der Aufzeichnung verhindert eine unnötige Differenzierung (Zheyu 2026-09-05 Standard): Die Standardtransliteration für Punk in China ist „龐克／朋克“, was fast identisch mit der Verwendung in Taiwan ist; „朋客“ ist keine Standardbezeichnung und stellt keine wesentliche Abweichung dar.",
+    "textHash": "d04e3b897d8d"
   }
 }

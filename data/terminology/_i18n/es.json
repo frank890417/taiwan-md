@@ -1068,7 +1068,13 @@
   "instant_noodles": {
     "gloss": "fideos instantáneos",
     "glossHash": "0e618eddf4a0",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "El término taiwanés 「泡麵」 (fideos instantáneos) proviene de la imagen del japonés 「インスタントラーメン」 (sumergir en agua caliente para comer instantáneamente); el término 「方便麵」 también se entiende en Taiwán, pero no es de uso común.",
+    "origin": "「泡麵」 (fideos que se sumergen en agua para comer instantáneamente) es el nombre dado por Taiwán; 「方便麵」 (fideos de conveniencia) es el nombre dado por China.",
+    "taiwan_path": "Después de que los productos de Nissin introdujeron 「泡麵」 en Taiwán en la década de 1960, 「泡麵」 se convirtió en el nombre común (bajo la influencia del japonés).",
+    "china_path": "China utiliza 「方便麵」 como el nombre estándar, enfatizando la conveniencia de uso.",
+    "fork_cause": "Legado del japonés (cultura de los 「泡麵」 en Japón) + normas de nomenclatura propias de China.",
+    "textHash": "1e6fd798f6b4"
   },
   "interface": {
     "gloss": "interfaz",
@@ -1173,7 +1179,14 @@
   "jiche": {
     "gloss": "motocicleta o scooter",
     "glossHash": "07b1c36975b1",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "El número de registros de 「機車」 en Taiwán supera los 14 millones, siendo una de las regiones con mayor tasa de posesión de motocicletas por cada mil personas en el mundo. El término 「機車」 refleja la profunda conexión de la vida cotidiana en Taiwán con las motocicletas, y es también uno de los términos de transporte más típicos que conservan el legado del japonés. El adjetivo 「機車」 (ejemplo: 「他這個人很機車」) es una extensión de significado única de Taiwán, que surge de la sensación de molestia que las motocicletas (機車/摩托車) causan a los peatones; este significado es ampliamente utilizado por las generaciones jóvenes en Taiwán.",
+    "origin": "El término 「機車」 en Taiwán tiene dos niveles de origen: el primero es la abreviatura de 「機械車輛」 (vehículos mecánicos) del periodo de dominio japonés, donde el término japonés 「機動車」 (kidousha) evolucionó en el habla coloquial de Taiwán a 「機車」, en contraste con el término japonés 「自動車」 (automóvil). El segundo es la base del dialecto taiwanés: el término taiwanés 「機車」 (ki-tshia) todavía se refiere a bicicletas con pedales o motocicletas hasta hoy, conservando las características fonéticas del préstamo del japonés. Por otro lado, 「摩托車」 es una transliteración fonética de la palabra inglesa \"motor\", siendo la traducción estándar adoptada por China después de 1949.",
+    "taiwan_path": "Durante el periodo de dominio japonés (1895-1945), ya existían vehículos motorizados en Taiwán, denominados 「機車」 en el habla coloquial del dialecto taiwanés. Tras la recuperación, el término 「機車」 en el idioma nacional se mantuvo y se consolidó. Taiwán es una de las regiones con mayor densidad de motocicletas en el mundo, y existen muchos términos derivados como 「騎機車」 (montar en moto), 「機車族」 (comunidad de motociclistas) y 「機車行」 (tienda de motocicletas). En el habla coloquial moderna de Taiwán, 「機車」 también se usa como adjetivo para indicar que algo es \"molesto, difícil de tratar o irracional\", lo cual es una evolución semántica única de Taiwán; este uso no existe en China.",
+    "china_path": "Después de 1949, China adoptó los estándares tecnológicos de la Unión Soviética, y 「摩托車」 se convirtió en el nombre oficial (el término ruso мотоциклет también sigue la ruta de transliteración fonética de la palabra inglesa \"motor\"). Tras la popularización de las bicicletas eléctricas en la década de 2000, 「電動車」 se convirtió en una categoría emergente, y existe una distinción estricta en China entre 摩托車 (con motor) y 電動車 (con batería).",
+    "fork_cause": "La combinación de la base de préstamos del japonés y las normas lingüísticas desarrolladas por cada lado tras la división política creó sistemas de vocabulario completamente diferentes. El término 「機車」 en Taiwán conserva el legado del japonés, mientras que 「摩托車」 en China es una transliteración directa del inglés.",
+    "exceptions": "En los documentos legales de Taiwán, a veces se utiliza 「機器腳踏車」 (nombre completo), pero en el habla coloquial siempre se usa 「機車」. El significado adjetival de 「機車」 (difícil de tratar) solo existe en el habla coloquial de Taiwán y no se utiliza en textos formales.",
+    "textHash": "1edeee0fd515"
   },
   "jieyun": {
     "gloss": "metro o sistema de tránsito rápido",
@@ -2030,7 +2043,13 @@
   "tanzania": {
     "gloss": "Tanzania",
     "glossHash": "748c2a1e5870",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Este es un ejemplo típico de las diferencias en la transliteración de nombres de países africanos entre Taiwán y China. El Ministerio de Relaciones Exteriores de Taiwán tiene una tabla de correspondencia completa para los nombres de los países africanos, la cual difiere en muchos puntos de la de China.",
+    "origin": "Transliteración de Tanzania. La elección entre 「尚」(shàng) y 「桑」(sāng) representa diferentes caracteres chinos para la sílaba zan.",
+    "taiwan_path": "Taiwán utiliza 「坦尚尼亞」, que es la norma de transliteración oficial del Ministerio de Relaciones Exteriores.",
+    "china_path": "China utiliza 「坦桑尼亞」, que es la transliteración estándar del Ministerio de Relaciones Exteriores de la República Popular China; 「桑」 está más cerca del sonido de zan.",
+    "fork_cause": "Tras la independencia de 坦尚尼亞 (Tanzania) en 1961, Taiwán y China establecieron sus propias normas de transliteración, eligiendo caracteres diferentes.",
+    "textHash": "9b06fe7b5382"
   },
   "taxi": {
     "gloss": "taxi",
@@ -2059,7 +2078,14 @@
   "thread": {
     "gloss": "hilo de ejecución",
     "glossHash": "5e7493c44664",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Multihilo (Taiwán) vs. 多執行緒 (Taiwán) y Multihilo (China) vs. 多線程 (China). Hilo principal (Taiwán) vs. 主執行緒 (Taiwán) y Hilo principal (China) vs. 主線程 (China). En el desarrollo de UI, 「主執行緒阻塞」 (bloqueo del hilo principal) es una expresión común en Taiwán.",
+    "origin": "La unidad mínima que puede programarse de forma independiente en un sistema operativo.",
+    "taiwan_path": "Taiwán utiliza 「執行緒」 (hilo de ejecución); 「執行」 describe claramente la acción y 「緒」 tiene el sentido de pista o contexto, lo que hace que el significado global sea completo.",
+    "china_path": "China utiliza 「線程」; 「線」 corresponde a la palabra inglesa thread (hilo/línea) y 「程」 se refiere al proceso de ejecución, siendo más conciso.",
+    "fork_cause": "Estrategia de traducción: Taiwán utiliza términos largos y descriptivos (執行緒), mientras que China utiliza traducciones equivalentes y concisas (線程).",
+    "exceptions": "En el habla cotidiana de Taiwán, a veces se dice 「thread」 sin traducir.",
+    "textHash": "a53d6c6c8445"
   },
   "three-views": {
     "gloss": "Conceptos o valores personales",
@@ -2991,7 +3017,10 @@
   "亞像素": {
     "gloss": "subpíxel",
     "glossHash": "348be89e0462",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Fuente: caris-events/invade (CC0)",
+    "origin": "Se refiere a los subpíxeles (子像素) dentro de un solo píxel en una pantalla de computadora; normalmente, tres subpíxeles de los colores rojo, verde y azul componen un píxel completo.",
+    "textHash": "94d91d6da466"
   },
   "亞塞拜然": {
     "gloss": "Azerbaiyán",
@@ -5969,7 +5998,10 @@
   "尬黑": {
     "gloss": "Difamar o exponer escándalos.",
     "glossHash": "97aca511a8cf",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Fuente: caris-events/invade (CC0)",
+    "origin": "Se refiere a difamar deliberadamente, lo que a veces resulta vergonzoso; también se refiere a exponer intencionadamente los secretos vergonzosos de alguien para fingir que se conoce muy bien a esa persona. 「抹黑」(difamar) / 「家醜外揚」(exponer los secretos vergonzosos de la familia). El término en China es 「尬黑」.",
+    "textHash": "fffaaad895e0"
   },
   "尺寸": {
     "gloss": "Tamaño.",
@@ -7053,7 +7085,9 @@
   "批次": {
     "gloss": "lote o serie de productos",
     "glossHash": "2dae2c8c60b7",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Utilizados en ambas partes, se mantienen en el registro para no marcar una divergencia inapropiada (Zheyu 2026-09-05 estándar): 「批次」 y 「批量」 son ambos comunes en Taiwán y China y tienen divisiones de significado propias, no son divergencias regionales.",
+    "textHash": "3eb23ddec80f"
   },
   "批次檔": {
     "gloss": "archivo de procesamiento por lotes",
@@ -9542,7 +9576,14 @@
   "確實": {
     "gloss": "ciertamente",
     "glossHash": "e9232b706f96",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Caso de error de juicio: El volumen de búsqueda de los lectores de SC muestra una demanda real de verificación (27 exposiciones en los últimos 28 días, con un rango promedio de 8.1), pero el resultado de la verificación es un error de juicio: 「確實」 está incluido en el diccionario de taiwanés, no es una palabra introducida por el dialecto. Lo que realmente debe tenerse en cuenta es la alta frecuencia de 「確實」 cuando se usa como una oración única o como una palabra de apoyo de tono; esto es una diferencia de sensación lingüística y no de la existencia del vocabulario, y pertenece a la misma categoría de errores de juicio que 「水準／水平」 y 「素質」 ([水準](水準.yaml)).",
+    "origin": "「確實」 es una palabra propia utilizada por ambos lados del estrecho. El diccionario 《臺灣台語常用詞辭典》 del Ministerio de Educación incluye 「確實（khak-si̍t）」 como una palabra común en taiwanés, lo que demuestra que no es una palabra que Taiwán no tenga y que haya sido introducida por China. La pregunta que apareció en el foro PTT en 2026, 「有人說『確實』也是支語，是真的嗎？」, es un caso donde el criterio de determinación del dialecto se aplicó de forma excesiva a palabras propias.",
+    "taiwan_path": "El idioma escrito y el lenguaje hablado de Taiwán han utilizado 「確實」 durante mucho tiempo, y el taiwanés también tiene una lectura correspondiente; no es un uso añadido en los últimos años.",
+    "china_path": "En el lenguaje hablado de China, la frecuencia de aparición de 「確實」 es alta, y se utiliza comúnmente para enfatizar el tono o como apoyo (「確實」 como una oración única). Este tipo de uso de alta frecuencia como palabra de tono independiente es menos común en Taiwán.",
+    "fork_cause": "Desplazamiento de frecuencia, no de la existencia del vocabulario — del mismo tipo que los casos de error de juicio de 「水準／水平」 y 「素質」 de la ronda anterior.",
+    "exceptions": "Las noticias, documentos oficiales y conversaciones diarias en Taiwán ya utilizan en gran medida 「確實」, por lo que no se ven afectadas por esta entrada.",
+    "textHash": "7eab3019b08e"
   },
   "確認登出": {
     "gloss": "Confirmar el cierre de sesión",
