@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T06:41:58+08:00",
-    "zhCommitHead": "f7608a03a7",
+    "lastUpdated": "2026-12-12T08:01:58+08:00",
+    "zhCommitHead": "a819a462e8",
     "totalZh": 1237,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1237,
-        "fresh": 1200,
+        "fresh": 1201,
         "stale": 11,
         "metadata_stale": 4,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "fr": {
@@ -60,18 +60,18 @@
       },
       "vi": {
         "total_zh": 1237,
-        "fresh": 1203,
+        "fresh": 1204,
         "stale": 10,
         "metadata_stale": 2,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "id": {
         "total_zh": 1237,
-        "fresh": 1198,
+        "fresh": 1199,
         "stale": 9,
         "metadata_stale": 8,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "pt": {
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1237,
-        "fresh": 1206,
+        "fresh": 1207,
         "stale": 6,
         "metadata_stale": 3,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "ru": {
@@ -44355,16 +44355,55 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Art/taiwan-public-art.md",
+          "translatedFrom": "Art/公共藝術.md",
+          "sourceCommitSha": "d9ccab00a3",
+          "sourceContentHash": "sha256:ca7d305b697e0208",
+          "sourceBodyHash": "sha256:cf34e01498525cb4",
+          "translatedAt": "2026-12-11T22:42:22.220510+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 55,
+          "bytes": 86723,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Art/taiwan-public-art.md",
+          "translatedFrom": "Art/公共藝術.md",
+          "sourceCommitSha": "d9ccab00a3",
+          "sourceContentHash": "sha256:ca7d305b697e0208",
+          "sourceBodyHash": "sha256:cf34e01498525cb4",
+          "translatedAt": "2026-12-11T22:57:31.850789+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 55,
+          "bytes": 102710,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Art/taiwan-public-art.md",
+          "translatedFrom": "Art/公共藝術.md",
+          "sourceCommitSha": "d9ccab00a3",
+          "sourceContentHash": "sha256:ca7d305b697e0208",
+          "sourceBodyHash": "sha256:cf34e01498525cb4",
+          "translatedAt": "2026-12-11T23:14:02.471977+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 55,
+          "bytes": 80075,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -44373,7 +44412,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Art/taiwan-public-art.md",
+          "translatedFrom": "Art/公共藝術.md",
+          "sourceCommitSha": "d9ccab00a3",
+          "sourceContentHash": "sha256:ca7d305b697e0208",
+          "sourceBodyHash": "sha256:cf34e01498525cb4",
+          "translatedAt": "2026-12-11T23:44:34.599085+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 55,
+          "bytes": 114976,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -110980,8 +111032,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-12T02:14:31+08:00",
-          "translationLastCommit": "2e0db30b",
-          "translationLastModified": "2026-12-11T21:31:37+08:00",
+          "translationLastCommit": "ed608cc9",
+          "translationLastModified": "2026-12-12T06:41:58+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 22728,
