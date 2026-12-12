@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T21:51:57+08:00",
-    "zhCommitHead": "57fcc332d1",
+    "lastUpdated": "2026-12-12T23:22:37+08:00",
+    "zhCommitHead": "2ea7888352",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -20,42 +20,42 @@
     "summary": {
       "en": {
         "total_zh": 1241,
-        "fresh": 1214,
-        "stale": 10,
+        "fresh": 1216,
+        "stale": 8,
         "metadata_stale": 9,
         "missing": 8,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1241,
-        "fresh": 1213,
-        "stale": 10,
+        "fresh": 1216,
+        "stale": 9,
         "metadata_stale": 10,
-        "missing": 8,
+        "missing": 6,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1241,
-        "fresh": 1214,
+        "fresh": 1216,
         "stale": 11,
-        "metadata_stale": 8,
-        "missing": 8,
+        "metadata_stale": 7,
+        "missing": 7,
         "orphan": 0
       },
       "es": {
         "total_zh": 1241,
-        "fresh": 1212,
-        "stale": 15,
-        "metadata_stale": 7,
+        "fresh": 1214,
+        "stale": 14,
+        "metadata_stale": 6,
         "missing": 7,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1241,
-        "fresh": 1211,
-        "stale": 11,
-        "metadata_stale": 8,
-        "missing": 11,
+        "fresh": 1214,
+        "stale": 10,
+        "metadata_stale": 7,
+        "missing": 10,
         "orphan": 0
       },
       "vi": {
@@ -68,50 +68,50 @@
       },
       "id": {
         "total_zh": 1241,
-        "fresh": 1208,
+        "fresh": 1211,
         "stale": 16,
-        "metadata_stale": 10,
-        "missing": 7,
+        "metadata_stale": 9,
+        "missing": 5,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1241,
-        "fresh": 1214,
-        "stale": 10,
+        "fresh": 1217,
+        "stale": 8,
         "metadata_stale": 6,
-        "missing": 11,
+        "missing": 10,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1241,
-        "fresh": 1199,
-        "stale": 21,
+        "fresh": 1200,
+        "stale": 20,
         "metadata_stale": 9,
         "missing": 12,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1241,
-        "fresh": 1213,
-        "stale": 12,
-        "metadata_stale": 5,
-        "missing": 11,
+        "fresh": 1216,
+        "stale": 11,
+        "metadata_stale": 4,
+        "missing": 10,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1241,
-        "fresh": 1211,
-        "stale": 12,
+        "fresh": 1214,
+        "stale": 11,
         "metadata_stale": 6,
-        "missing": 12,
+        "missing": 10,
         "orphan": 0
       },
       "de": {
         "total_zh": 1241,
-        "fresh": 1162,
-        "stale": 33,
-        "metadata_stale": 39,
-        "missing": 7,
+        "fresh": 1165,
+        "stale": 32,
+        "metadata_stale": 38,
+        "missing": 6,
         "orphan": 0
       }
     },
@@ -31171,20 +31171,18 @@
         "en": {
           "path": "en/Technology/taiwan-ai-academy.md",
           "translatedFrom": "Technology/台灣人工智慧學校.md",
-          "sourceCommitSha": "e291b98c6",
-          "sourceContentHash": "sha256:f80d5de0dc1467d4",
-          "sourceBodyHash": "sha256:5ac3c1dc79dee79a",
-          "translatedAt": "2026-10-03T20:31:35.976866+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:1921113ac2ad17ec",
+          "sourceBodyHash": "sha256:bdeff04caa42531e",
+          "translatedAt": "2026-12-12T14:55:45.100898+00:00",
           "translationLastCommit": "b69f269a",
           "translationLastModified": "2026-10-04T06:15:46+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 42032,
+          "bytes": 41989,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/taiwan-ai-academy.md",
@@ -31223,38 +31221,34 @@
         "es": {
           "path": "es/Technology/taiwan-ai-academy.md",
           "translatedFrom": "Technology/台灣人工智慧學校.md",
-          "sourceCommitSha": "e291b98c6",
-          "sourceContentHash": "sha256:f80d5de0dc1467d4",
-          "sourceBodyHash": "sha256:5ac3c1dc79dee79a",
-          "translatedAt": "2026-10-03T20:44:06.827025+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:1921113ac2ad17ec",
+          "sourceBodyHash": "sha256:bdeff04caa42531e",
+          "translatedAt": "2026-12-12T14:25:42.224447+00:00",
           "translationLastCommit": "e03b7efc",
           "translationLastModified": "2026-10-04T06:26:20+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 46775,
+          "bytes": 46950,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Technology/taiwan-ai-academy.md",
           "translatedFrom": "Technology/台灣人工智慧學校.md",
-          "sourceCommitSha": "e291b98c6",
-          "sourceContentHash": "sha256:f80d5de0dc1467d4",
-          "sourceBodyHash": "sha256:5ac3c1dc79dee79a",
-          "translatedAt": "2026-10-03T20:44:08.714718+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:1921113ac2ad17ec",
+          "sourceBodyHash": "sha256:bdeff04caa42531e",
+          "translatedAt": "2026-12-12T14:26:03.782158+00:00",
           "translationLastCommit": "e1b68aee",
           "translationLastModified": "2026-10-04T05:58:26+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 48405,
+          "bytes": 51052,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Technology/taiwan-ai-academy.md",
@@ -31295,56 +31289,50 @@
         "pt": {
           "path": "pt/Technology/taiwan-ai-academy.md",
           "translatedFrom": "Technology/台灣人工智慧學校.md",
-          "sourceCommitSha": "e291b98c6",
-          "sourceContentHash": "sha256:f80d5de0dc1467d4",
-          "sourceBodyHash": "sha256:5ac3c1dc79dee79a",
-          "translatedAt": "2026-10-03T20:53:00.684513+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:1921113ac2ad17ec",
+          "sourceBodyHash": "sha256:bdeff04caa42531e",
+          "translatedAt": "2026-12-12T15:12:03.601617+00:00",
           "translationLastCommit": "081cfc2b",
           "translationLastModified": "2026-10-04T06:02:33+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 44734,
+          "bytes": 44798,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/taiwan-ai-academy.md",
           "translatedFrom": "Technology/台灣人工智慧學校.md",
-          "sourceCommitSha": "e291b98c6",
-          "sourceContentHash": "sha256:f80d5de0dc1467d4",
-          "sourceBodyHash": "sha256:5ac3c1dc79dee79a",
-          "translatedAt": "2026-10-03T20:56:18.640051+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:1921113ac2ad17ec",
+          "sourceBodyHash": "sha256:bdeff04caa42531e",
+          "translatedAt": "2026-12-12T14:45:51.288137+00:00",
           "translationLastCommit": "3f52b38a",
           "translationLastModified": "2026-10-04T06:39:50+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 94110,
+          "bytes": 94563,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Technology/taiwan-ai-academy.md",
           "translatedFrom": "Technology/台灣人工智慧學校.md",
-          "sourceCommitSha": "e291b98c6",
-          "sourceContentHash": "sha256:f80d5de0dc1467d4",
-          "sourceBodyHash": "sha256:5ac3c1dc79dee79a",
-          "translatedAt": "2026-10-03T20:57:17.020017+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:1921113ac2ad17ec",
+          "sourceBodyHash": "sha256:bdeff04caa42531e",
+          "translatedAt": "2026-12-12T14:02:57.888741+00:00",
           "translationLastCommit": "61999e6d",
           "translationLastModified": "2026-10-04T05:17:37+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 62991,
+          "bytes": 65870,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Technology/taiwan-ai-academy.md",
@@ -31367,20 +31355,18 @@
         "de": {
           "path": "de/Technology/taiwan-ai-academy.md",
           "translatedFrom": "Technology/台灣人工智慧學校.md",
-          "sourceCommitSha": "e291b98c6",
-          "sourceContentHash": "sha256:f80d5de0dc1467d4",
-          "sourceBodyHash": "sha256:5ac3c1dc79dee79a",
-          "translatedAt": "2026-10-03T21:03:38.213210+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:1921113ac2ad17ec",
+          "sourceBodyHash": "sha256:bdeff04caa42531e",
+          "translatedAt": "2026-12-12T14:16:39.976671+00:00",
           "translationLastCommit": "daed62e4",
           "translationLastModified": "2026-10-04T06:16:03+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 45582,
+          "bytes": 45795,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -31761,8 +31747,8 @@
           "sourceContentHash": "sha256:040f2785a0ba186c",
           "sourceBodyHash": "sha256:e277ffd533540e06",
           "translatedAt": "2026-12-12T12:17:33.339673+00:00",
-          "translationLastCommit": "2a4bc62f",
-          "translationLastModified": "2026-10-10T23:34:23+08:00",
+          "translationLastCommit": "2ea78883",
+          "translationLastModified": "2026-12-12T21:51:57+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 15882,
@@ -40904,20 +40890,18 @@
         "ja": {
           "path": "ja/Technology/taiwan-robotics-industry.md",
           "translatedFrom": "Technology/台灣機器人產業.md",
-          "sourceCommitSha": "b1a5fea0",
-          "sourceContentHash": "sha256:4702dd502f640592",
-          "sourceBodyHash": "sha256:2025d0771f75493c",
-          "translatedAt": "2026-09-25T00:55:15.241733+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:7d9e3ed7bc5b3423",
+          "sourceBodyHash": "sha256:6adfd64fad6e1f30",
+          "translatedAt": "2026-12-12T15:22:18.937706+00:00",
           "translationLastCommit": "2101a31b",
           "translationLastModified": "2026-11-19T01:20:34+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 23307,
+          "bytes": 23944,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Technology/taiwan-robotics-industry.md",
@@ -41066,20 +41050,18 @@
         "ru": {
           "path": "ru/Technology/taiwan-robotics-industry.md",
           "translatedFrom": "Technology/台灣機器人產業.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:4702dd502f640592",
-          "sourceBodyHash": "sha256:2025d0771f75493c",
-          "translatedAt": "2026-11-17T17:02:25.038014+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:7d9e3ed7bc5b3423",
+          "sourceBodyHash": "sha256:6adfd64fad6e1f30",
+          "translatedAt": "2026-12-12T15:17:08.748287+00:00",
           "translationLastCommit": "cda597e6",
           "translationLastModified": "2026-11-18T02:09:52+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 33574,
+          "bytes": 34657,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Technology/taiwan-robotics-industry.md",
@@ -67496,10 +67478,36 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Society/taiwanese-chinese-id-cards.md",
+          "translatedFrom": "Society/換中國身分證.md",
+          "sourceCommitSha": "b2cad92df8",
+          "sourceContentHash": "sha256:40d974c188a6880a",
+          "sourceBodyHash": "sha256:36398cdf8bf0434e",
+          "translatedAt": "2026-12-12T20:19:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 29185,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Society/taiwanese-chinese-id-cards.md",
+          "translatedFrom": "Society/換中國身分證.md",
+          "sourceCommitSha": "b2cad92df8",
+          "sourceContentHash": "sha256:40d974c188a6880a",
+          "sourceBodyHash": "sha256:36398cdf8bf0434e",
+          "translatedAt": "2026-12-12T20:19:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 28307,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -67511,7 +67519,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Society/taiwanese-chinese-id-cards.md",
+          "translatedFrom": "Society/換中國身分證.md",
+          "sourceCommitSha": "b2cad92df8",
+          "sourceContentHash": "sha256:40d974c188a6880a",
+          "sourceBodyHash": "sha256:36398cdf8bf0434e",
+          "translatedAt": "2026-12-12T20:19:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 29272,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -67520,13 +67541,52 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Society/taiwanese-chinese-id-cards.md",
+          "translatedFrom": "Society/換中國身分證.md",
+          "sourceCommitSha": "b2cad92df8",
+          "sourceContentHash": "sha256:40d974c188a6880a",
+          "sourceBodyHash": "sha256:36398cdf8bf0434e",
+          "translatedAt": "2026-12-12T20:19:33+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 37902,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Society/taiwanese-chinese-id-cards.md",
+          "translatedFrom": "Society/換中國身分證.md",
+          "sourceCommitSha": "b2cad92df8",
+          "sourceContentHash": "sha256:40d974c188a6880a",
+          "sourceBodyHash": "sha256:36398cdf8bf0434e",
+          "translatedAt": "2026-12-12T20:19:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 44783,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Society/taiwanese-chinese-id-cards.md",
+          "translatedFrom": "Society/換中國身分證.md",
+          "sourceCommitSha": "b2cad92df8",
+          "sourceContentHash": "sha256:40d974c188a6880a",
+          "sourceBodyHash": "sha256:36398cdf8bf0434e",
+          "translatedAt": "2026-12-12T20:19:36+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 31288,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -76075,56 +76135,50 @@
         "ko": {
           "path": "ko/Society/taiwan-indigenous-education-and-language-revival.md",
           "translatedFrom": "Society/台灣原住民族教育與語言復振的交界.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:976815861db5ed08",
+          "sourceCommitSha": "e33ce8f244",
+          "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
-          "translatedAt": "2026-11-18T13:01:01.103601+00:00",
+          "translatedAt": "2026-12-12T14:25:06.220928+00:00",
           "translationLastCommit": "e69af44d",
           "translationLastModified": "2026-11-18T21:16:55+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 38702,
+          "bytes": 40028,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Society/taiwan-indigenous-education-and-language-revival.md",
           "translatedFrom": "Society/台灣原住民族教育與語言復振的交界.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:976815861db5ed08",
+          "sourceCommitSha": "e33ce8f244",
+          "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
-          "translatedAt": "2026-11-18T10:30:12.267452+00:00",
+          "translatedAt": "2026-12-12T20:19:24+08:00",
           "translationLastCommit": "8be291e8",
           "translationLastModified": "2026-11-18T18:43:55+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 47922,
+          "bytes": 43959,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Society/taiwan-indigenous-education-and-language-revival.md",
           "translatedFrom": "Society/台灣原住民族教育與語言復振的交界.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:976815861db5ed08",
+          "sourceCommitSha": "e33ce8f244",
+          "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
-          "translatedAt": "2026-11-18T09:44:18.362215+00:00",
+          "translatedAt": "2026-12-12T15:03:16.838693+00:00",
           "translationLastCommit": "0b74b7ba",
           "translationLastModified": "2026-11-18T18:45:24+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 47820,
+          "bytes": 49924,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Society/taiwan-indigenous-education-and-language-revival.md",
@@ -76145,20 +76199,18 @@
         "id": {
           "path": "id/Society/taiwan-indigenous-education-and-language-revival.md",
           "translatedFrom": "Society/台灣原住民族教育與語言復振的交界.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:976815861db5ed08",
+          "sourceCommitSha": "e33ce8f244",
+          "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
-          "translatedAt": "2026-11-18T10:01:31.366846+00:00",
+          "translatedAt": "2026-12-12T13:54:02.445045+00:00",
           "translationLastCommit": "5ce16d3b",
           "translationLastModified": "2026-11-18T18:55:25+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 43335,
+          "bytes": 43503,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Society/taiwan-indigenous-education-and-language-revival.md",
@@ -76199,20 +76251,18 @@
         "ar": {
           "path": "ar/Society/taiwan-indigenous-education-and-language-revival.md",
           "translatedFrom": "Society/台灣原住民族教育與語言復振的交界.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:976815861db5ed08",
+          "sourceCommitSha": "e33ce8f244",
+          "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
-          "translatedAt": "2026-11-18T00:52:09+08:00",
+          "translatedAt": "2026-12-12T14:50:27.863398+00:00",
           "translationLastCommit": "f2dbe436",
           "translationLastModified": "2026-11-18T17:21:30+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 55955,
+          "bytes": 64986,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Society/taiwan-indigenous-education-and-language-revival.md",
@@ -76235,20 +76285,18 @@
         "de": {
           "path": "de/Society/taiwan-indigenous-education-and-language-revival.md",
           "translatedFrom": "Society/台灣原住民族教育與語言復振的交界.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:976815861db5ed08",
+          "sourceCommitSha": "e33ce8f244",
+          "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
-          "translatedAt": "2026-11-18T00:52:56+08:00",
+          "translatedAt": "2026-12-12T14:57:10.614131+00:00",
           "translationLastCommit": "2718ffe7",
           "translationLastModified": "2026-11-18T14:33:03+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 37317,
+          "bytes": 45947,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -85237,7 +85285,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Society/law-as-code.md",
+          "translatedFrom": "Society/把法律當程式碼.md",
+          "sourceCommitSha": "8c0cb60094",
+          "sourceContentHash": "sha256:ea7d1f5793d38859",
+          "sourceBodyHash": "sha256:1f5fa946c0f4b87f",
+          "translatedAt": "2026-12-12T13:40:42.954022+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 59115,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Society/law-as-code.md",
@@ -85272,7 +85333,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Society/law-as-code.md",
+          "translatedFrom": "Society/把法律當程式碼.md",
+          "sourceCommitSha": "8c0cb60094",
+          "sourceContentHash": "sha256:ea7d1f5793d38859",
+          "sourceBodyHash": "sha256:1f5fa946c0f4b87f",
+          "translatedAt": "2026-12-12T13:54:25.766666+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 57037,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Society/law-as-code.md",
@@ -85313,8 +85387,8 @@
           "sourceContentHash": "sha256:ea7d1f5793d38859",
           "sourceBodyHash": "sha256:1f5fa946c0f4b87f",
           "translatedAt": "2026-12-12T13:16:34.921334+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2ea78883",
+          "translationLastModified": "2026-12-12T21:51:57+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 92558,
@@ -204327,7 +204401,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/chiang-state-funerals.md",
+          "translatedFrom": "History/兩蔣國喪.md",
+          "sourceCommitSha": "92acc338c8",
+          "sourceContentHash": "sha256:b3e2934d836c7b37",
+          "sourceBodyHash": "sha256:be944967b954e5d1",
+          "translatedAt": "2026-12-12T20:19:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 24839,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -204342,7 +204429,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/chiang-state-funerals.md",
+          "translatedFrom": "History/兩蔣國喪.md",
+          "sourceCommitSha": "92acc338c8",
+          "sourceContentHash": "sha256:b3e2934d836c7b37",
+          "sourceBodyHash": "sha256:be944967b954e5d1",
+          "translatedAt": "2026-12-12T20:19:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 29284,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -204354,7 +204454,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/chiang-state-funerals.md",
+          "translatedFrom": "History/兩蔣國喪.md",
+          "sourceCommitSha": "92acc338c8",
+          "sourceContentHash": "sha256:b3e2934d836c7b37",
+          "sourceBodyHash": "sha256:be944967b954e5d1",
+          "translatedAt": "2026-12-12T20:19:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 44439,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -225365,18 +225478,18 @@
         "en": {
           "path": "en/Culture/taiwan-religion-and-temple-culture.md",
           "translatedFrom": "Culture/台灣宗教與寺廟文化.md",
-          "sourceCommitSha": "4f3974f86",
-          "sourceContentHash": "sha256:e70a2042c1d5dde1",
-          "sourceBodyHash": "sha256:686b83435fcce4c2",
-          "translatedAt": "2026-09-21T15:49:27.165334+00:00",
+          "sourceCommitSha": "a427382725",
+          "sourceContentHash": "sha256:c32769188e20a14b",
+          "sourceBodyHash": "sha256:a513b963227b885c",
+          "translatedAt": "2026-12-12T14:17:00.995692+00:00",
           "translationLastCommit": "a5f8c5d0",
           "translationLastModified": "2026-10-10T22:57:56+08:00",
           "inferred": false,
-          "footnoteDefs": 45,
-          "bytes": 36899,
+          "footnoteDefs": 46,
+          "bytes": 47330,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (46→45)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/taiwan-religion-and-temple-culture.md",
@@ -225477,18 +225590,18 @@
         "pt": {
           "path": "pt/Culture/taiwan-religion-and-temple-culture.md",
           "translatedFrom": "Culture/台灣宗教與寺廟文化.md",
-          "sourceCommitSha": "4f3974f86",
-          "sourceContentHash": "sha256:e70a2042c1d5dde1",
-          "sourceBodyHash": "sha256:686b83435fcce4c2",
-          "translatedAt": "2026-09-21T14:17:34.346678+00:00",
+          "sourceCommitSha": "a427382725",
+          "sourceContentHash": "sha256:c32769188e20a14b",
+          "sourceBodyHash": "sha256:a513b963227b885c",
+          "translatedAt": "2026-12-12T14:38:14.384930+00:00",
           "translationLastCommit": "82c070d3",
           "translationLastModified": "2026-10-10T23:00:06+08:00",
           "inferred": false,
-          "footnoteDefs": 45,
-          "bytes": 39948,
+          "footnoteDefs": 46,
+          "bytes": 49915,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (46→45)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Culture/taiwan-religion-and-temple-culture.md",
