@@ -332,6 +332,19 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-13 twmd-self-evolve-weekly — weekly-review-step-has-no-data-and-no-trace：週班的必做審視三個月沒跑，跑了也量不出它要量的東西
+
+- **pattern**: `weekly-review-step-has-no-data-and-no-trace`
+- **原則**：`twmd-self-evolve` skill 寫「產線成本審視 v9.5 起每週跑」，取數源是 `reports/newsroom/stage-events.jsonl` 的「真實時間戳」。本班照做才發現兩件事：(1) 這一節最後一次留下紀錄是 2026-08-30，之後十四個週班的 memory 沒有一個提到它，沒有任何一處會因為它沒跑而變色；(2) 帳本的 observed 時間戳是 `generate-newsroom-data.py` 隨 data-refresh 每天一次寫入（本週 9 筆全在 22:06–22:07 UTC），同一天內走完研究到上線的文章所有站同一個時間，「每站 wall-clock」在這個解析度下量不到；本週只有 1 篇上線。審視的前提跟資料源的實際形狀對不上，而沒人跑所以沒人發現。
+- **觸發**：本班 04:13 跑取數，見 memory/2026-12-13-040119-twmd-self-evolve-weekly.md §產線成本審視。
+- **instances**：
+- **可能層級**：操作規則（EVOLVE Mode 3 §產線成本審視 的資料前提）＋ REFLEXES #15 的再驗證（每週必做沒有對應燈）
+- **相關**：REFLEXES #15（承諾沒有欄位會忘）、#82（stage-events 的 ts 是「被觀察到的時刻」，是「站完成時刻」的替身）、#99（尺先驗再用）。差異：#15 管「沒做」，本條另有「做了也量不到」這一半
+- **verification_count**: 1（structural）
+- **distill_ready**: false（等第二班照做；修法候選是讓 newsroom 帳本在 commit 層記站點，或把審視改用 git log 的研究／投影／編輯室 commit 時間，屬設計，留 Full 席位）
+
+---
+
 ### 2026-12-13 twmd-weekly-report-sun — exit-code-two-means-it-shouted-not-that-it-broke：儀器的離開碼承載「它叫了」與「它壞了」兩種相反的意思
 
 - **pattern**: `status-value-carries-two-opposite-causes`（REFLEXES #38 混維度，本例長在看守甦醒儀器的那支儀器上；兼 #85 不知道需要自己的符號）
