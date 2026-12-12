@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T21:48:58+08:00",
-    "zhCommitHead": "014af99795",
+    "lastUpdated": "2026-12-12T21:51:57+08:00",
+    "zhCommitHead": "57fcc332d1",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -60,9 +60,9 @@
       },
       "vi": {
         "total_zh": 1241,
-        "fresh": 1206,
+        "fresh": 1207,
         "stale": 18,
-        "metadata_stale": 5,
+        "metadata_stale": 4,
         "missing": 12,
         "orphan": 0
       },
@@ -31729,8 +31729,8 @@
           "sourceContentHash": "sha256:040f2785a0ba186c",
           "sourceBodyHash": "sha256:e277ffd533540e06",
           "translatedAt": "2026-12-12T05:01:11+08:00",
-          "translationLastCommit": "0e249950",
-          "translationLastModified": "2026-10-10T23:16:36+08:00",
+          "translationLastCommit": "57fcc332",
+          "translationLastModified": "2026-12-12T21:48:58+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 18936,
@@ -76129,20 +76129,18 @@
         "vi": {
           "path": "vi/Society/taiwan-indigenous-education-and-language-revival.md",
           "translatedFrom": "Society/台灣原住民族教育與語言復振的交界.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:976815861db5ed08",
+          "sourceCommitSha": "e33ce8f244",
+          "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
-          "translatedAt": "2026-11-18T00:50:30+08:00",
+          "translatedAt": "2026-12-12T13:51:38.554760+00:00",
           "translationLastCommit": "35c2cc7e",
           "translationLastModified": "2026-11-18T19:50:38+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 56413,
+          "bytes": 57528,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Society/taiwan-indigenous-education-and-language-revival.md",
@@ -85283,8 +85281,8 @@
           "sourceContentHash": "sha256:ea7d1f5793d38859",
           "sourceBodyHash": "sha256:1f5fa946c0f4b87f",
           "translatedAt": "2026-12-12T12:56:16.126326+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "57fcc332",
+          "translationLastModified": "2026-12-12T21:48:58+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 106966,
