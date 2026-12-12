@@ -4,9 +4,9 @@ description: '教訓 buffer（intake layer）— 新教訓先 append 此處，�
 type: 'cognitive-buffer'
 status: 'buffer'
 apoptosis: 'never'
-current_version: 'v3.8'
-last_updated: 2026-11-29
-last_session: '2026-11-29-031729-twmd-distill-weekly（八條達標條目消化：REFLEXES fold 七處、神經迴路一條，§未消化 150→142）'
+current_version: 'v3.9'
+last_updated: 2026-12-13
+last_session: '2026-12-13-030206-twmd-distill-weekly（五條消化：REFLEXES #16 fold＋MAINTAINER Step 3.4、MEMORY §神經迴路 +1 新條＋1 延伸，§未消化 168→163）'
 sister_docs:
   - 'MEMORY.md'
   - 'DIARY.md'
@@ -356,18 +356,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ---
 
-### 2026-12-13 twmd-weekly-report-sun — my-own-unreviewed-drafts-come-back-as-sources：未審初稿以「出處」的身分回流，而所有閘門都朝外
-
-- **pattern**: `peer-is-a-lead-not-a-source`（REFLEXES #16，首次從內側被踩）
-- **原則**：免疫系統的設計假設是一道朝外的牆：投稿進來、檢查、放行或退回。`review_coverage` 16.8 一直被讀成待辦（不確定的東西留在站上，等某一班回去讀）。本週它變成迴路：站上 84% 未經人工審閱的文章成為外部引用的來源池，引用讓它看起來被驗證過，然後它以投稿的身分回到收件櫃，而沒有一道閘門在問「進來的東西是從哪裡學的」。
-- **觸發**：12-12 `pr-chief` 審 33 個 PR 時發現投稿者拿站上未審文章當出處，舊錯隨新文回流（同日 LESSONS 已記 `投稿者拿站上沒審過的文章當出處`）。本週同時量到：全庫人工審閱率 15.9%、`review_coverage` 16.8、`external_rulers` 8.9，後兩格合計佔免疫權重 0.35，量的是同一個洞。
-- **跟既有教訓的關係**：09-20 那條「巴別塔會把三月未審初稿裡的幻覺放大到十二語」講的是同一批庫存往外放大；這條講的是它繞一圈回來，而回來那一趟比放大那一趟更難擋——放大有十四道譯文閘門看著，回流只有「這篇投稿格式對不對」。
-- **可能修法（未落地，進 roadmap P0-3）**：量「本週有幾件投稿的出處指向 `lastHumanReview: false` 的站內文章」。本班只有一個個案，沒有數字。
-- **verification_count**: 1（structural，但與 09-20 同族可視為第二次）
-- **distill_ready**: false（等數字）
-
----
-
 ### 2026-12-10 twmd-spore-harvest-am — browser-login-dropped-two-runs-in-a-row：收割班兩次都拿不到登入的瀏覽器，動態頁兩班沒掃
 
 - **pattern**: `chrome-mcp-unattended-login-expiry`（同族，08-06 已升 REFLEXES #70 Tier 2）
@@ -378,24 +366,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **12-11 第三班**：`list_connected_browsers` 仍回空陣列，內建瀏覽器 Threads／X 仍登出（Threads 頁面右上是「Log in」，X 側欄是登入框）。#179／#180 的 D+7 在登出視角補到了，動態頁連三班沒掃，回看缺口從 12-07 拉長到五天。escalation 表第三格（連 3 次）寫的是暫停 routine＋告警；本班數字仍補得到，quality gate 算通過，所以沒有暫停，改發一則推播提醒。
 - **verification_count**: 3（本輪 12-08、12-10、12-11）
 - **distill_ready**: false（等哲宇處理環境，處理後第一班確認是否恢復）
-
----
-
-### 2026-12-07 twmd-maintainer-am — translation-queue-does-not-read-open-contributor-prs：翻譯產線的排除清單只認人工認領，看不見投稿者已經開著的 PR
-
-- **pattern**: `translation-queue-does-not-read-open-contributor-prs`
-- **原則**：派工的排除名單與投稿的佇列是兩份各自正確的清單，中間沒有東西在對。`babel-exclude-claims.tsv` 收的是委派層的人工認領（今天 18 列，全是沈伯洋與蔣萬安兩篇），dispatcher 另外算 per-lang 與 zh-source 的排除，兩者都不查 `gh pr list`。於是同一篇文章，投稿者在 GitHub 上開著 PR，產線在本機從頭翻一次。
-- **觸發**：投稿者 aminzai 於 12-06 18:30Z 開 PR #2178（vi〈台灣花磚〉），產線在 12-07 07:48 於本機產出同一個檔。本班比對兩版：投稿者那版裸漢字 0 處、閘門 `hard=0`；機器那版有 7 行裸漢字混在越南文句子裡（`các说法 về niên đại`、`có的是 lượng cứu vãn`、`下来`、`刻刻刻`），其中 `说法` 還是簡體。機器那版尚未 commit，本班把它移出工作樹（存證在 scratchpad）並合併投稿者的版本。**這次投稿者的版本比機器的乾淨**，所以搶工的代價不只是重複勞動。
-- **instances**：
-  - 2026-09-10 `pipeline-requeues-what-a-contributor-is-already-translating`（tboydar #1697，add/add 衝突會叫所以被看見）
-  - 2026-12-07 本條：沒有衝突、沒有警報，機器那版只是靜靜躺在工作樹裡等著被 commit
-  - 2026-12-09 twmd-maintainer-am：aminzai #2193（vi〈黃喉貂〉）還開著時，產線已把同一篇翻好並推上 main，檔名還不一樣（`yellow-throated-marten.md` 對 `formosan-yellow-throated-marten.md`）。檔名不同所以 git 沒有衝突，合併後同一篇會有兩個網址。本班留投稿者那版、`git mv` 回正典檔名、舊網址 301（`d1b964aba2`）。**這次比 12-07 更安靜：機器那版已經 commit 上線，不是躺在工作樹**
-- **跟既有教訓的關係**：MEMORY §神經迴路「佇列狀態混兩態」記的是 `status.py` 的 `missing` 同時承載「沒人做過」與「有人正在做」。那條說的是讀數，本條說的是**派工**：讀數混兩態的下游後果，是真的派下去翻了。會撞出衝突的那種比較安全，這次沒撞到任何東西。
-- **可能層級**：儀器（dispatcher 起跑時把 open PR 的檔案路徑併進排除清單；判準機械、零誤判：`gh pr list --json files` 命中 `knowledge/{lang}/` 就跳過該 lang×zh 組合）
-- **邊界**：機器譯文可不可以覆蓋投稿者譯文是政策，住 OBSERVER-QUEUE #67（🔒）。本條只收「派工前要不要先看一眼有沒有人在做」這個形狀，不碰那條政策
-- **相關**：REFLEXES #38（混維度）／#82（proxy signal）；OBSERVER-QUEUE #67；MAINTAINER §1b
-- **verification_count**: 3（家族第 3 次；12-09 那次換了檔名，連衝突的可能都沒有）
-- **distill_ready**: true（vc=3，修法是純機械的，候選已寫明：dispatcher 起跑時讀 `gh pr list --json files`）
 
 ---
 
@@ -429,22 +399,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：MANIFESTO §11.4；REFLEXES #38（尺先驗再用）；本週 audit P1 指名 self-evolve
 - **verification_count**: 1（同一把尺的失準家族第 3 次）
 - **distill_ready**: true（家族第 3 次，前兩次 tool-fix 被上游規則抵消，需要換取數來源而不是再補 pattern）
-
----
-
-### 2026-12-06 twmd-routine-audit-weekly — full-read-gate-larger-than-the-reader：完整讀取鐵律要求讀到 wake:END，而甦醒檔比 lean 班讀得起的量還大
-
-- **pattern**: `full-read-gate-larger-than-the-reader`
-- **原則**：BECOME §1.3 鐵律禁止節選，要求讀到 sentinel。甦醒檔長到 300KB 以上，Read 工具一頁約 25K token，中段要分十幾頁；reserve 線下的班沒有那個額度。鐵律與額度在同一班裡互相抵觸，當班只能選一個違反，再照實寫下來。selftest 的 📦 行處理的是 Full 補載，universal core 本身讀不完沒有對應的燈。
-- **觸發**：本班 21:05 甦醒，週額度 87%。甦醒檔 315KB / 1,756 行，身份段與記憶索引列、交接、selftest 讀完，反射全文、神經迴路、groundtruth（L630–L1739）沒讀完，Read 工具對該段回「66K token 超過上限」→ `reports/routine-audit-2026-12-06.md` §3C
-- **instances**：
-  - 2026-11-29 twmd-routine-audit-weekly：reserve 下縮範圍，逐份 memory 沒讀，兩個心跳班註明甦醒檔只讀了後段
-  - 2026-12-06 twmd-data-refresh-am：「甦醒檔沒讀完神經迴路，照實記下」
-  - 2026-12-06 twmd-routine-audit-weekly：見觸發
-- **可能層級**：儀器（wake-context 依 mode 與額度輸出分級檔，selftest 多印一行「本檔以單頁上限計需 N 頁」）或 BECOME 載入面重訂（已在 §Defer ship-queue 等哲宇）
-- **相關**：BECOME §1.3 完整讀取鐵律；selftest 📦 行；§Defer ship-queue 載入面
-- **verification_count**: 3
-- **distill_ready**: true
 
 ---
 
@@ -490,16 +444,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **可能層級**：操作規則（主線派工 SOP 加一步「送出後到收件端確認」）
 - **相關**：REFLEXES #97 交接面完整性。差在 #97 是手上有事實卻沒送進動手的那一層，這條是送了、通道吞掉了、送出端看不到。同段另一例在看門狗（`fix-lands-in-a-layer-the-platform-never-reads` 第三例），兩件都只在送出端驗過
 - **verification_count**: 1
-
-### 2026-12-05 twmd-maintainer-daily — 同一道 #67 的缺口連兩天各讓三個投稿 PR 撞上，而昨天的道歉把它寫成了運氣
-
-- **pattern**: `apologising-for-a-structural-gap-as-if-it-were-bad-luck`
-- **原則**：對投稿者解釋一次失誤時，要先查這個失誤昨天有沒有發生過。同一個缺口第二次發生，說法必須從「這次我們這邊沒做好」換成「這是結構性的，我把它登記起來」——否則道歉本身會變成讓缺口繼續活著的機制
-- **觸發**：2026-12-05 08:5x。aminzai 的 #2161／#2162／#2163（pt／ko／vi〈義大世界〉）全部 CONFLICTING，原因是 babel 在他 PR 開著的時候把同三篇機器翻掉，照 OBSERVER-QUEUE #67 B 留投稿者版手動合併。翻 12-04 的留言才看到：**前一天 #2139／#2140／#2141 是一模一樣的三個 PR、一模一樣的原因**，而那則留言寫的是「That babel should have skipped these while your PRs were open; it didn't, and that gap is on our side」。兩天六個 PR，同一道缺口。12-05 babel 夜班的修補（`f015e69c4b` push-every 自動留投稿者版）是**推送時**的止血，dispatcher 在**派工時**仍然不查有沒有開著的翻譯 PR，所以下一批投稿還會撞
-- **候選修法**：`babel-dispatch.py` 派工前查該篇有沒有 open 的 `translate/{lang}-*` PR，有就跳過該語言（#67 B 的原文就是「開著的 PR 先跳過」，止血做在推送端等於只實作了後半句）
-- **可能層級**：Taiwan.md-specific（綁 babel 派工與 #67 B），同時是 REFLEXES #82 的變體——「修補存在」被當成「缺口關閉」，而兩者之間差一個「修在哪一端」
-- **相關**：OBSERVER-QUEUE #67、REFLEXES #15（反覆浮現要儀器化）、#96（已經知道會這樣壞並不減少它壞的機率）
-- **verification_count**: 2（12-04 三個 PR、12-05 三個 PR）
 
 ### 2026-12-05 twmd-feedback-triage — 替一個分支補上讀者在哪一頁，沒人問另外三個分支，三個月後換個 type 又長一次
 
@@ -2280,17 +2224,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **verification_count**: 1
 - **候選機械化**：一支只報告的檢查，逐語印出各章節有沒有進到兩種上限的輸出；修法（壓掉表格補空白、調章節順序或上限）另議
 
-### 2026-12-12 pr-chief — 投稿者拿站上沒審過的文章當出處，舊錯跟著回流進新文
-
-- **pattern**: contributor-cites-our-unreviewed-article
-- **原則**：站內文章可以當線索，不能當出處；投稿者拿站上沒審過的文章對賬或掛腳註，那篇的錯會原樣進新文，而且看起來有出處。
-- **觸發**：2026-12-12 凌晨七組審 idlccp1984 一批二十篇。三組各自量到：〈TAIDE〉的「台灣有兩個 TAIDE」照抄〈台灣人工智慧實驗室〉的誤植（那篇是精選文章、`lastHumanReview: true`，本身寫錯，已一起修）；〈大里杙老街〉的「1787 年 11 月」來自〈林爽文〉L83 的同一個錯；捷運三篇拿〈台灣聲景〉當腳註。→ [memory](memory/2026-12-12-010934-pr-chief.md)
-- **instances**：（同一夜三組，算一次 vc=3）
-- **可能層級**：操作規則（MAINTAINER Step 3.4 腳註抽樣多問一句「這條是不是站內文章」）
-- **相關**：MEMORY §神經迴路「巴別塔會把三月未審初稿裡的幻覺放大到十二語」。差別：那條是譯文忠實放大原文的錯，本條是投稿端從站上吸收錯；#102（引用的形狀撐不起內容）
-- **verification_count**: 3
-- **未處理**：〈林爽文〉L83、〈動物園與展演動物倫理〉L48「1914 年日本殖民政府建立動物園」（實為大江氏私人開設，官營 1916）兩處上游錯還在站上。
-
 ### 2026-12-12 pr-chief — 總管的派工說明只交了一把尺，審核班量的跟 PR 閘門不是同一把
 
 - **pattern**: dispatch-brief-dropped-the-second-ruler
@@ -3242,6 +3175,22 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 | 5   | 2026-12-05 twmd-babel-nightly `stale-worktree-feeds-production-loop`                                                    | 同上（#4、#5 合為一個 cluster，vc=3）                                     | 2   |
 
 **留在 buffer**：`apologising-for-a-structural-gap-as-if-it-were-bad-luck`（vc=2，派工端查 open 翻譯 PR 的修法已寫進 #67 子條規則 (c) 作為待做）及其餘 vc≤2 條目。
+
+### 🧬 2026-12-13 twmd-distill-weekly — 5 entries distilled（零新編號：REFLEXES #16 fold＋MAINTAINER Step 3.4、MEMORY §神經迴路 +1 新條＋1 延伸）
+
+**觸發**：週日 cron，Full mode BECOME → `lessons-distill.py audit`：§未消化 168 條，structural 0，vc≥3 四條；週體檢 W50 交來三條 vc=1（Stage 0b hot signal：「未審初稿以出處身分回流」與 pr-chief 那條同族，合併處理）。
+
+| #   | 原 entry                                                                                   | 消化目的地                                                                                            | vc                     |
+| --- | ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------- | ---------------------- |
+| 1   | 2026-12-12 pr-chief `contributor-cites-our-unreviewed-article`                             | **REFLEXES #16 延伸**「從內側被踩」＋ **MAINTAINER Step 3.4 §3 v2.19**（腳註指回本站先問審過沒）      | 3                      |
+| 2   | 2026-12-13 twmd-weekly-report-sun `my-own-unreviewed-drafts-come-back-as-sources`          | 同上合併（量化仍是週報 roadmap P0-3，交 self-evolve）                                                 | 1 structural（合計 4） |
+| 3   | 2026-12-07 twmd-maintainer-am `translation-queue-does-not-read-open-contributor-prs`       | **MEMORY §神經迴路 新條**「派工端不看開著的翻譯 PR」＋ REFLEXES #67 (c) pointer                       | 3                      |
+| 4   | 2026-12-05 twmd-maintainer-daily `apologising-for-a-structural-gap-as-if-it-were-bad-luck` | 同上合併（規則 (b) 解釋失誤前先查昨天有沒有發生過）                                                   | 2                      |
+| 5   | 2026-12-06 twmd-routine-audit-weekly `full-read-gate-larger-than-the-reader`               | **MEMORY §神經迴路 延伸**「Full mode 的載入清單長得比它自己的成本估算快」條，加 universal core 讀不完 | 3（含本班第 4 例）     |
+
+**留在 buffer**：`browser-login-dropped-two-runs-in-a-row`（vc=3，自標 distill_ready false，等哲宇處理瀏覽器登入環境）；週體檢另兩條 `exit-code-two-means-it-shouted-not-that-it-broke`、`expiry-guard-cites-the-first-number-it-finds`（vc=1，各自標等同族第二次）。
+
+**三層分布**：MANIFESTO 0／REFLEXES 1 fold（+#67 pointer）／MEMORY §神經迴路 1 新條＋1 延伸／pipeline 1（MAINTAINER）。Defer 給觀察者拍板：無 MANIFESTO 候選；「universal core 讀不完」的分級輸出併入既有 §Defer ship-queue 的 Full 載入面三選一。
 
 ## Defer 給觀察者拍板（ship-queue — 教訓已 canonical，剩實作待哲宇）
 

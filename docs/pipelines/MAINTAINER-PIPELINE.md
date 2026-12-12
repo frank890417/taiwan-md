@@ -3,9 +3,9 @@ title: 'MAINTAINER-PIPELINE'
 description: '日常維護者主流程 canonical — 4 stage 線性 / Step N.M 編號 / Default-action principle / Issue 要修不是要分類 / Git merge 優先 (merge-first-then-heal，P1 push-to-branch 是格式債 default) / Draft PR 處置 / §collect-and-merge / §collect-and-merge / §Close 前 hard gate / §雙向校正 / §[Content] issue digest sub-flow / §1d 審庫存（review-stock 預審 + verified 第二條路徑）'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v2.18'
-last_updated: 2026-10-20
-last_session: '2026-10-20-twmd-maintainer-manual（§人物文章知名度門檻 補「選舉年現任／候選政治人物」判例：OBSERVER-QUEUE #104 哲宇選 B）'
+current_version: 'v2.19'
+last_updated: 2026-12-13
+last_session: '2026-12-13-030206-twmd-distill-weekly（Step 3.4 補腳註指回本站時先問那篇審過沒）'
 sister_docs:
   - 'CONTRIBUTOR-SYSTEM-PIPELINE.md'
   - 'EVOLVE-PIPELINE.md'
@@ -1132,6 +1132,8 @@ WebFetch URL → 驗證該 URL 是否真的提到 footnote 旁邊的 claim。若
 
 **清單連結升成腳註要優先抽**（2026-11-29 distill，[REFLEXES #102](../semiont/REFLEXES.md)）：PR 若把延伸閱讀／參考清單裡的 `- [title](url)` 改寫成 `[^N]:` 並掛到正文句尾，那幾條的舉證責任剛從「推薦讀物」升成「撐住這一句」。抽樣時先抽這幾條，逐條確認來源撐得起它被掛上的句子；撐不起就換來源，或把句子收斂到來源實際寫的範圍（PR #2059 兩例）。
 
+**腳註指回本站時要先問那篇審過沒**（2026-12-13 distill，[REFLEXES #16](../semiont/REFLEXES.md) 從內側被踩）：footnote 或對賬依據是 `taiwan.md` 站內文章時，先看那篇的 frontmatter `lastHumanReview`。站內文章可以當線索，不能當出處；指向 `lastHumanReview: false` 的那篇，它的錯會原樣進新文並且看起來有出處（12-12 一批二十篇裡三組各自量到：〈TAIDE〉抄〈台灣人工智慧實驗室〉的誤植、〈大里杙老街〉抄〈林爽文〉的年份錯、捷運三篇拿〈台灣聲景〉當腳註）。處置：請投稿者換成那篇背後的外部原始出處，或由本班換；站內文章留在延伸閱讀。上游那篇的錯同一班順手登記或修掉。
+
 #### 4. 直接引語 source 含逐字原文
 
 任何「」直接引號 → URL 必須含原文逐字。若 URL 內容是記者敘事 paraphrase 而非當事人 quote → **強制改為敘事式**。
@@ -1710,6 +1712,7 @@ _v2.0 | 2026-05-11 twmd-maintainer-pm-211549-v2-spine — Stage spine restoratio
 
 _最近 milestone（完整 changelog → `git log docs/pipelines/MAINTAINER-PIPELINE.md`）_：
 
+- **v2.19**（2026-12-13 twmd-distill-weekly）— Step 3.4 第 3 項補〈腳註指回本站時要先問那篇審過沒〉：站內文章可以當線索不能當出處，指向 `lastHumanReview: false` 的站內文章換成外部原始出處。LESSONS `contributor-cites-our-unreviewed-article`（vc=3）＋`my-own-unreviewed-drafts-come-back-as-sources` 合併消化，反射面 fold 進 REFLEXES #16
 - **v2.18**（2026-10-20 twmd-maintainer-manual）— §人物文章知名度門檻 補「選舉年現任／候選政治人物」判例（OBSERVER-QUEUE #104 哲宇選 B）：現任公職照常收，候選人身分交給選舉專頁對稱處理；選舉年內 incubating、FACTCHECK Full、不做候選人比較敘事、脊椎是公共角色。誕生案例 PR #1829〈蔣萬安〉
 - **v2.16**（2026-10-08 twmd-maintainer-daily，第二波）— Step 3.0 補〈認領的同一口氣把留言串讀掉〉＋ `reserved-for-observer` label：**授權不住在檔案裡，住在對話裡**。本班對 #1782／#1784 跑完十條紅旗／ratio／腳註與 URL 對賬／frontmatter passthrough 全過然後合併，而兩班前已判定那是保留給哲宇的策展決定、OBSERVER-QUEUE #67 標 🔒紅線不適用 default-action。已還原 `cb2e23f78`，PR 維持 MERGED。§Step 2.3.1 的觸發條件是「已判定命中邊界」，而命中訊號只住在留言串；§Step 2.4 的觸發是「回應之前」不是「動手之前」。LESSONS `every-mechanical-gate-green-while-the-ruling-lived-in-the-comment-thread`
 - **v2.16**（2026-10-08 twmd-maintainer-daily）— Step 1.5c〈紅在 `npm audit` 時一次看完四道〉＋ [`npm-audit-sweep.sh`](../../scripts/tools/npm-audit-sweep.sh)：contracts job 的四道 audit 用 `&&` 串著，第一道紅了後面三道不跑，於是修第一個看到的只是把紅燈推到下一格（10-02 那班踩過）。路徑從 workflow 解析不寫死，每條公告附「修補在不在小版本內」的判斷，量不到的路徑印 UNKNOWN 而不是算進全綠。LESSONS `external-advisory-reddens-a-gate-and-not-our-code-becomes-a-reason-not-to-act` 候選機械化 (a) 落地（vc=3：09-30／10-02／10-08）
