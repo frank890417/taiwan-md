@@ -1,5 +1,5 @@
 ---
-title: 'AI島國的崛起：台灣人工智慧發展與未來策略'
+title: 'AI島國的崛起：台灣人工智慧的政策架構'
 description: '從AlphaGo震撼到生成式AI浪潮，台灣如何以「小國大戰略」在人工智慧領域找到獨特定位'
 date: 2026-03-19
 category: 'Technology'
@@ -14,7 +14,7 @@ curation: incubating
 curationReason: unverified
 ---
 
-# AI島國的崛起：台灣人工智慧發展與未來策略
+# AI島國的崛起：台灣人工智慧的政策架構
 
 ## 30秒概覽
 
