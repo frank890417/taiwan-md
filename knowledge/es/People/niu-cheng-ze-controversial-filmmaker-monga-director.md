@@ -1,10 +1,9 @@
 ---
 title: 'Niu Cheng-ze'
-description: 'Niño actor de los antiguos asentamientos militares nacido en 1966, debutó a los 11 años con "El Payaso" y participó en obras de Hou Hsiao-hsien como "Vive, vive, muere". Tras su transición de actor a director, demostró su talento con "A Brighter Summer Day" en 2010; sin embargo, un caso de agresión sexual en 2018 sumió al prometedor cineasta en años de litigio, empañando su carrera profesional.'
+description: 'Niu Cheng-ze, nacido en Taipéi en 1966, debutó como actor infantil a los 9 años y protagonizó películas como "La historia de Xiao-bi". Tras convertirse en director, su filme "A Brighter Summer Day" (Monga) superó los NT$200 millones en taquilla. En 2018 fue acusado de agresión sexual contra una trabajadora del equipo; tras una sentencia firme de 4 años en 2021, salió en libertad condicional en enero de 2025.'
 date: 2026-03-19
 category: 'People'
-tags:
-  ['Niu Cheng-ze', 'director', 'actor', 'A Brighter Summer Day', 'controversia']
+tags: ['Niu Cheng-ze', 'director', 'actor', 'Monga', 'controversia']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
 featured: false
@@ -13,148 +12,102 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/鈕承澤.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:12d3122bbe1c03b4'
-sourceBodyHash: 'sha256:decf157a216cec86'
-translatedAt: '2026-10-16T00:52:53+08:00'
+sourceCommitSha: 'bf144af686'
+sourceContentHash: 'sha256:ed2e7615adf7bcad'
+sourceBodyHash: 'sha256:5f58e2f339079c25'
+translatedAt: '2026-12-13T05:11:35+08:00'
 ---
 
 # Niu Cheng-ze: un cineasta entre el talento y la controversia
 
-Desde _A Brighter Summer Day_ (艋舺) hasta _Paradise in Us_ (軍中樂園), Niu Cheng-ze se ha ganado un lugar en la escena cinematográfica gracias a su fuerte estilo personal, con obras que suelen abordar temas sensibles de la sociedad de Taiwán. En 2018, las acusaciones de agresión sexual y su posterior condena vincularon su nombre a la ola #MeToo en Taiwán, poniendo un fin abrupto a su carrera artística.
+Desde _Monga_ hasta _Military Strike Force_, Niu Cheng-ze ha consolidado su posición en la industria cinematográfica gracias a un estilo personal intenso, con obras que frecuentemente abordan temas sensibles de la sociedad taiwanesa. En 2018, fue acusado de agredir sexualmente a una trabajadora de su equipo; tras una sentencia condenatoria firme en 2021, su carrera artística se vio interrumpida.
 
-## Un comienzo como niño actor
+## Un inicio como actor infantil
 
-Niu Cheng-ze nació el 22 de mayo de 1966 en Taipéi. Su padre, Niu Yung-yeh (鈕永曄), era un militar retirado y su madre era ama de casa. Creció en el entorno de los asentamientos militares (_juancun_), donde mostró su talento para la actuación desde temprana edad.
+Niu Cheng-ze nació en 1966 en Taipéi y creció en las viviendas militares de la calle Yongchun, en la ciudad de Taipéi. Debutó en el mundo del espectáculo a los 9 años, actuando en televisión y cine durante su infancia. [^1][^2]
 
-En 1977, a los 11 años, Niu Cheng-ze participó en la película _El Payaso_ (小丑), entrando oficialmente en el mundo del espectáculo. Su imagen como niño actor fue muy apreciada por el público, participando sucesivamente en múltiples películas y convirtiéndose en uno de los niños actores más conocidos de la década de 1970.
+## Los años como actor en la década de 1980
 
-Su experiencia actuando durante su infancia le proporcionó una valiosa base para su futura carrera como director; desde pequeño aprendió los diversos procesos de producción cinematográfica en los estudios, desarrollando un sentido agudo frente a la cámara.
+1983 fue su año de inflexión: interpretó al joven Bi Chu-chia en _La historia de Xiao-bi_, dirigida por Chen Kun-hou, por la cual fue nominado al 20.º Premio Golden Horse como Mejor Actor de Reparto. Ese mismo año, interpretó al joven A-ching en _The Time to Live, and the Time to Die_ (風櫃來的人) de [Hou Hsiao-hsien](/es/people/hou-hsiao-hsien/). _La historia de Xiao-bi_ es considerada a menudo como una de las obras fundacionales del Nuevo Cine de Taiwán. [^1][^3]
 
-## Los años de actor en la década de 1980
+En 1989, fue nominado al 26.º Premio Golden Horse como Mejor Actor Principal por su papel en _Banana Paradise_. [^1]
 
-Al llegar a la edad adulta, Niu Cheng-ze continuó su trabajo como actor, participando en obras de directores como [Hou Hsiao-hsien](/es/people/hou-hsiao-hsien/), entre ellas _La segunda primavera de Lao Mo_ (老莫的第二個春天) y _Vive, vive, muere_ (戀戀風塵), siendo un participante importante del Nuevo Cine de Taiwán.
+## Labor en la televisión
 
-Bajo la dirección de [Hou Hsiao-hsien](/es/people/hou-hsiao-hsien/), aprendió la esencia del arte cinematográfico, una experiencia que ejerció una profunda influencia en su estilo creativo posterior. Comenzó a reflexionar sobre el significado profundo del cine, más allá del mero entretenimiento comercial.
+Durante la década de 1990, Niu Cheng-ze participó extensamente en series de televisión, incluyendo _Justice Pao_ y _Taiwanese Paranormal_. A partir del año 2000, comenzó a dirigir sus propios proyectos, creando la serie de episodios _Xiao Guang_, escrita, dirigida y protagonizada por él mismo. Posteriormente, su serie de drama romántico _I'm in Kenting_ fue nominada al 43.º Premio Golden Bell en la categoría de Mejor Director de Programas Dramáticos. [^1]
 
-Su experiencia actoral en los años 80 le permitió acumular técnicas sólidas y, lo que es más importante, obtener un conocimiento de primera mano sobre todo el proceso de producción cinematográfica.
+## Transición a la gran pantalla
 
-## Transición exitosa a la televisión
+Su primer largometraje de ficción fue _Survival Way_. Esta película obtuvo el premio FIPRESCI de la crítica internacional en los Premios Golden Horse y el premio Niffbpac de Asia en el Festival Internacional de Cine de Róterdam; por este trabajo, el propio director recibió el premio al Mejor Actor de Largometraje en los Premios de Cine de Taipéi. [^1]
 
-En la década de 1990, Niu Cheng-ze se orientó hacia las series de televisión, dirigiendo obras como _Eventos Paranormales en Taiwán_ (台灣靈異事件), que recibieron críticas positivas del público. Estas producciones demostraron su profunda comprensión de la cultura local de Taiwán.
+## El gran éxito de _Monga_
 
-Destacó especialmente en el manejo de géneros de suspenso y terror, creando un estilo visual único. Estas obras televisivas le permitieron cultivar una audiencia estable y acumular experiencia como director.
+En 2010, la película dirigida por Niu Cheng-ze, _Monga_, se convirtió en la obra representativa de su carrera como director. Este filme de gánsteres juveniles, ambientado en el distrito de Wanhua durante la década de 1980, alcanzó un éxito masivo.
 
-El éxito en las series de televisión le otorgó reputación en el sector audiovisual y le proporcionó los recursos y contactos necesarios para incursionar posteriormente en el cine.
+La película reunió a jóvenes actores como Mark Chao, Ethan Juan y Paul Chin, narrando la historia del crecimiento de adolescentes en un entorno de pandillas. El estilo visual es intenso y posee una gran carga emocional.
 
-## El inicio de su carrera como director
+En Taiwán, la taquilla de _Monga_ superó los NT$200 millones. [^4] Esta obra consolidó la importante posición de Niu Cheng-ze en el cine taiwanés.
 
-En el año 2000, Niu Cheng-ze inició oficialmente su carrera como director con su ópera prima, _Love Kill_ (愛殺). Aunque la película tuvo un desempeño mediocre en taquilla, demostró su potencial como director.
+## La exploración profunda de _Military Strike Force_
 
-_Love Kill_ aborda temas complejos de la naturaleza humana, mostrando el interés de Niu por la oscuridad del ser humano, una característica que se desarrollaría más tarde en sus obras posteriores.
+_Military Strike Force_ (2014) es otra obra fundamental de Niu Cheng-ze. El filme aborda el sensible tema de los burdeles militares, demostrando su interés por las cuestiones históricas.
 
-La experiencia de su primer largometraje le permitió comprender la complejidad de la producción cinematográfica y reafirmar su vocación de director.
+La película toca valientemente temas tabú de la historia de Taiwán, provocando debate social. Niu Cheng-ze utilizó un enfoque delicado para tratar complejos dilemas morales, mostrando su madurez como director.
 
-## El gran éxito de _A Brighter Summer Day_
-
-En 2010, la película dirigida por Niu Cheng-ze, _A Brighter Summer Day_ (艋舺), se convirtió en la obra representativa de su carrera. Este drama de gánsteres juveniles ambientado en el distrito de Wanhua durante la década de 1980 alcanzó un éxito masivo.
-
-La película reunió a jóvenes actores como Mark Chao (趙又廷), Mark Renjun (阮經天) y Feng Hsiao-yueh (鳳小岳), narrando la historia del crecimiento de adolescentes en un entorno de bandas criminales. El estilo visual es intenso y posee una gran carga emocional.
-
-_A Brighter Summer Day_ recaudó más de NT$200 millones, siendo la película local más taquillera de ese año en Taiwán. Esta obra consolidó la posición importante de Niu Cheng-ze en la industria cinematográfica taiwanesa.
-
-## La exploración profunda de _Paradise in Us_
-
-En 2014, _Paradise in Us_ (軍中樂園) fue otra de las obras importantes de Niu Cheng-ze. La película trata el tema sensible de los burdeles militares, mostrando su interés por cuestiones históricas.
-
-La cinta abordó valientemente temas tabú de la historia de Taiwán, provocando debates sociales. Niu Cheng-ze utilizó un enfoque delicado para tratar complejos dilemas morales, demostrando su madurez como director.
-
-_Paradise in Us_ recibió múltiples nominaciones en los Golden Horse Awards, demostrando que Niu no solo podía realizar cine comercial, sino que también poseía la capacidad de abordar temas artísticos.
+_Military Strike Force_ recibió múltiples nominaciones en los Premios Golden Horse, demostrando que Niu no solo es capaz de realizar cine comercial, sino también de tratar temas artísticos.
 
 ## Estilo y temáticas cinematográficas
 
-El cine de Niu Cheng-ze posee un estilo personal marcado, explorando frecuentemente el lado oscuro y los temas tabú de la sociedad taiwanesa. No evita la controversia y se atreve a presentar la complejidad social.
+El cine de Niu Cheng-ze posee un estilo personal marcado, explorando frecuentemente el lado oscuro y los temas prohibidos de la sociedad taiwanesa. No evita la controversia y se atreve a presentar la complejidad social.
 
-Sus obras suelen tener un fuerte matiz nostálgico, especialmente en su mirada retrospectiva hacia la sociedad de Taiwán en los años 80. Este sentimiento de nostalgia refleja su propia experiencia de crecimiento personal.
+Sus obras suelen tener un fuerte matiz de nostalgia, especialmente al mirar hacia la sociedad taiwanesa de la década de 1980. Este sentimiento nostálgico refleja su propia experiencia de crecimiento.
 
 Niu es hábil creando atmósferas emocionales intensas; sus películas siempre están llenas de tensión y conflicto. Este estilo otorga a sus obras un fuerte impacto visual.
 
 ## Observación de la sociedad taiwanesa
 
-Las obras de Niu Cheng-ze suelen reflejar los cambios y problemas de la sociedad de Taiwán, utilizando el cine para registrar las transformaciones de la época. Desde la cultura de los asentamientos militares hasta el desarrollo urbano, todos son temas de su interés.
+Las obras de Niu Cheng-ze reflejan a menudo las transformaciones y problemas de la sociedad de Taiwán, utilizando el cine para registrar los cambios de una época. Desde la cultura de las aldeas militares (_juancun_) hasta el desarrollo urbano, estos son temas que le interesan.
 
-Se centra especialmente en la condición de vida de los grupos marginados, incluyendo miembros de bandas, militares y trabajadores sexuales. Bajo su lente, estos personajes adquieren una dignidad humana.
+Se enfoca especialmente en la condición de vida de los grupos marginados, incluyendo pandilleros, militares y trabajadores sexuales. Bajo su lente, estos personajes adquieren dignidad humana.
 
 Niu sostiene que el cine debe reflejar la realidad social y no debe evadir los problemas difíciles. Esta filosofía creativa otorga a sus obras un significado sociológico.
 
-## Relación con los actores
+## Relación de colaboración con los actores
 
-Niu Cheng-ze es hábil descubriendo y formando nuevos talentos; actores como Mark Chao y Mark Renjun en _A Brighter Summer Day_ lograron avances significativos bajo su dirección. Posee una aguda visión para la selección de reparto (_casting_).
+Niu Cheng-ze tiene talento para descubrir y formar nuevos actores; figuras como Mark Chao y Ethan Juan en _Monga_ lograron avances significativos bajo su dirección. Posee una aguda visión para el casting.
 
-Exige a sus actores una entrega total al personaje, realizando a menudo preparaciones profundas. Esta exigencia hace que las actuaciones en sus obras sean muy convincentes.
+Exige que los actores se entreguen por completo al personaje, a menudo requiriendo una preparación profunda. Esta exigencia hace que las actuaciones en sus obras sean muy convincentes.
 
-La relación de colaboración que establece con los actores suele ser estrecha; él considera que el director y el actor son socios creativos que requieren confianza y cooperación mutua.
+La relación de colaboración que establece con sus actores suele ser estrecha; él considera que el director y el actor son socios creativos que requieren confianza y cooperación mutua.
 
 ## El caso de agresión sexual de 2018
 
-En 2018, Niu Cheng-ze fue acusado de agredir sexualmente a una trabajadora, un caso que atrajo la atención general de la sociedad. Este evento cambió radicalmente el curso de su vida y su imagen pública.
+El 23 de noviembre de 2018, Niu Cheng-ze, quien se desempeñaba como director de la película _Running Horse_, invitó al equipo de producción a una reunión en su residencia. Tras la salida de otros invitados, agredió sexualmente a una trabajadora del equipo. La víctima presentó una denuncia y la Fiscalía de Distrito de Taipéi lo acusó de coacción sexual en 2019. Durante el proceso, él negó el delito, alegando que creía erróneamente que la otra persona sentía atracción por él, argumento que el tribunal no aceptó. [^5][^6]
 
-Durante el proceso judicial, más víctimas salieron a presentar acusaciones, evidenciando la gravedad del problema. Estas denuncias causaron un golpe devastador para su reputación y carrera.
-
-En la primera instancia, el Tribunal de Distrito de Taipéi declaró a Niu Cheng-ze culpable en abril de 2020, condenándolo a 4 años de prisión; en la segunda instancia, el Tribunal Superior de Taiwán mantuvo la sentencia en diciembre de 2020; y en septiembre de 2021, el Tribunal Supremo desestimó el recurso, confirmando la sentencia[^1]. Esta sentencia firme confirmó su conducta criminal y puso fin a su carrera en el espectáculo.
-
-## Impacto del incidente en la industria audiovisual de Taiwán
-
-El caso de Niu Cheng-ze provocó una reflexión en la industria audiovisual de Taiwán sobre la igualdad de género y el acoso sexual en el lugar de trabajo, promoviendo la creación y mejora de sistemas relacionados.
-
-Este evento también llevó a la sociedad a reexaminar el problema de la desigualdad de poder en la industria del entretenimiento, impulsando el desarrollo del movimiento MeToo en Taiwán.
-
-La industria audiovisual comenzó a establecer mecanismos de denuncia y medidas de protección más completos para evitar que incidentes similares vuelvan a ocurrir.
+El Tribunal de Distrito de Taipéi lo condenó a 4 años de prisión el 14 de abril de 2020. El Tribunal Superior de Taiwán desestimó su apelación el 2 de diciembre del mismo año, y el Tribunal Supremo rechazó finalmente la apelación el 29 de septiembre de 2021, quedando la sentencia firme. [^5][^6][^8] Ingresó en la prisión de Hualien el 30 de noviembre de 2021 y salió en libertad condicional en enero de 2025, bajo supervisión de libertad condicional. [^7]
 
 ## Reevaluación de su obra
 
-Tras el incidente de Niu Cheng-ze, sus obras anteriores también se enfrentaron a una reevaluación. El público y la crítica comenzaron a examinar estas películas desde diferentes perspectivas.
+Tras el incidente de Niu Cheng-ze, sus obras anteriores han sido objeto de reevaluación. El público y la crítica han comenzado a examinar estas películas desde diferentes perspectivas.
 
-Algunos consideran que las obras artísticas deben evaluarse de forma separada del comportamiento personal del creador, mientras que otros opinan que el carácter del autor influye en el valor de la obra.
+Algunos consideran que las obras artísticas deben evaluarse de forma separada del comportamiento personal del creador, mientras que otros sostienen que el carácter del autor influye en el valor de la obra.
 
-Este debate refleja la reflexión social sobre la relación entre el arte y la moral, siendo un tema importante en la cultura contemporánea.
-
-## Impacto en las víctimas
-
-La conducta criminal de Niu Cheng-ze causó graves traumas físicos y psicológicos a las víctimas, siendo este el aspecto que requiere mayor atención en todo el incidente.
-
-La sociedad ha comenzado a dar mayor importancia a la protección de los derechos de las víctimas, incluyendo ayuda en aspectos como apoyo legal y asesoramiento psicológico.
-
-Este caso también sirve como recordatorio para la sociedad de la necesidad de establecer mejores mecanismos para prevenir y abordar la violencia sexual.
-
-## Procedimiento legal y justicia social
-
-El procedimiento legal del caso Niu Cheng-ze mostró la forma en que el sistema judicial de Taiwán maneja los casos de violencia sexual, reflejando también la búsqueda de justicia de la sociedad.
-
-Aunque el resultado de la sentencia otorgó cierto grado de justicia a las víctimas, también generó debates sobre si la duración de la condena era adecuada.
-
-Este caso provocó en la sociedad taiwanesa un debate profundo sobre la relación entre "talento" y "carácter", convirtiéndose además en un caso de referencia para la educación sobre seguridad de género en el entorno laboral de los profesionales audiovisuales en el futuro.
-
-## Lecciones para la industria cinematográfica de Taiwán
-
-El incidente de Niu Cheng-ze proporcionó lecciones importantes para la industria del cine en Taiwán, impulsando al sector a revisar sus entornos y cultura laboral.
-
-La industria comenzó a establecer normas de conducta y mecanismos de supervisión más estrictos para garantizar la seguridad y dignidad de todo el personal.
-
-Este evento también recordó a la industria cinematográfica que debe asumir una mayor responsabilidad social y no puede limitarse a buscar beneficios comerciales ignorando los límites morales.
-
-El caso de Niu Cheng-ze representa un punto de inflexión importante para el sector audiovisual de Taiwán. Su talento alguna vez aportó obras magníficas al cine taiwanés, pero su conducta criminal también recuerda a la sociedad la importancia del poder y la responsabilidad. Este caso seguirá influyendo en el desarrollo de la industria audiovisual de Taiwán, impulsando a todo el sector hacia la creación de un entorno de trabajo más saludable y seguro.
+Este debate refleja la reflexión social sobre la relación entre el arte y la moral, siendo uno de los temas importantes que enfrenta la cultura contemporánea.
 
 ## Referencias
 
-[^1]: Yu Media (芋傳媒), 〈Sentencia firme del Tribunal Supremo sobre el caso de agresión sexual de Niu Cheng-ze: 4 años de prisión〉, https://taronews.tw/, septiembre de 2021
+[^1]: [Niu Cheng-ze — Wikipedia en chino](https://zh.wikipedia.org/wiki/%E9%88%95%E6%89%BF%E6%BE%A4) — Biografía, tabla de obras dramáticas y cinematográficas, registros de premios y nominaciones.
 
-[^2]: Sistema de Búsqueda de Datos Jurídicos del Poder Judicial, Sentencia del caso de agresión sexual de Niu Cheng-ze, https://judgment.judicial.gov.tw/
+[^2]: [【Cuando suenan los aplausos】El despegue del nuevo cine: el director Dou como testigo de la revitalización del cine nacional — TVBS News](https://news.tvbs.com.tw/entertainment/66324) — Entrevista de 2011, menciona su debut a los 9 años.
 
-[^3]: Central News Agency (CNA) (中央社), 〈Niu Cheng-ze implicado en agresión sexual: Tribunal de Distrito de Taipéi lo declara culpable en primera instancia con 4 años de prisión〉, https://www.cna.com.tw/, abril de 2020
+[^3]: [La historia de Xiao-bi — Wikipedia en chino](https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%95%A2%E7%9A%84%E6%95%85%E4%BA%8B_%28%E9%9B%BB%E5%BD%B1%29) — Reparto, registros de nominaciones y posicionamiento en el Nuevo Cine de Taiwán.
 
-[^4]: Política de Igualdad de Género de la Industria Audiovisual de Taiwán del Ministerio de Cultura, https://www.moc.gov.tw/
+[^4]: [Monga (película) — Wikipedia en chino](https://zh.wikipedia.org/wiki/%E8%89%8B%E8%88%BA_%28%E9%9B%BB%E5%BD%B1%29) — Taquilla registrada en NT$260 millones.
 
-[^5]: Fundación Women's New Knowledge (婦女新知基金會), Materiales de incidencia del movimiento MeToo en la sociedad de Taiwán, https://www.awakening.org.tw/
+[^5]: [Niu Cheng-ze implicado en caso de agresión sexual, primera instancia condena a 4 años — CNA](https://www.cna.com.tw/news/firstnews/202004145004.aspx) — Sentencia del Tribunal de Distrito de Taipéi el 14 de abril de 2020 y hechos determinados.
 
-[^6]: Entrada de Wikipedia "Niu Cheng-ze", https://zh.wikipedia.org/zh-tw/%E9%88%95%E6%89%BF%E6%BE%A4
+[^6]: [Niu Cheng-ze agredió sexualmente a trabajadora del equipo; sentencia de 4 años queda firme — CNA](https://www.cna.com.tw/news/firstnews/202109290187.aspx) — El Tribunal Supremo rechazó la apelación el 29 de septiembre de 2021, revisando los motivos de la segunda instancia.
+
+[^7]: [¡Niu Cheng-ze obtiene libertad condicional! Tras 1149 días en prisión, saldrá de la cárcel de Hualien — ETtoday](https://www.ettoday.net/news/20250121/2896826.htm) — Fecha de ingreso, resolución de libertad condicional y supervisión.
+
+[^8]: [Niu Cheng-ze implicado en caso de agresión sexual a asistente; segunda instancia mantiene condena de 4 años — PTS News](https://news.pts.org.tw/article/502579) — El Tribunal Superior desestimó la apelación el 2 de diciembre de 2020.

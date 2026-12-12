@@ -30,10 +30,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣邦交國與國際外交.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:94f577de93fb7be3'
-sourceBodyHash: 'sha256:355c426f46da113d'
-translatedAt: '2026-11-18T12:59:02.398934+00:00'
+sourceCommitSha: 'f7bc35f00d'
+sourceContentHash: 'sha256:257c7023229083a9'
+sourceBodyHash: 'sha256:c35f962a7ddb1dec'
+translatedAt: '2026-12-12T20:03:02.415082+00:00'
 ---
 
 # Aliados diplomáticos y relaciones internacionales de Taiwán: 12 aliados, 113 oficinas, 177 países con exención de visado
@@ -270,24 +270,24 @@ Mantener 12 aliados diplomáticos hace que ese argumento no se sostenga. Por lo 
 
 ```
 12             113            177
-Aliados diplomáticos   Misiones en el exterior   Destinos accesibles con pasaporte
+Países con relaciones diplomáticas   Misiones en el exterior   Entrada con pasaporte
 ```
 
 12 países reconocen al gobierno de la República de China (Taiwán) como el «gobierno legítimo de China»[^16].
-113 misiones en el exterior representan a Taiwán gestionando asuntos prácticos[^34].
-177 países y territorios no reconocen a la República de China, pero permiten a la ciudadanía taiwanesa entrar sin visado, con visado a la llegada o con visado electrónico[^37].
+113 misiones en el exterior representan a Taiwán en el mundo gestionando asuntos prácticos[^34].
+177 países y territorios permiten a los ciudadanos taiwaneses entrar sin visado, con visado a la llegada o con visado electrónico, y la inmensa mayoría no mantiene relaciones diplomáticas con la República de China[^37].
 
-El Parlamento Europeo aprobó con 432 votos a favor una resolución contra la 2758[^3]. Cuando Tsai Ing-wen dejó el cargo en mayo de 2024, los aliados diplomáticos eran 12; en octubre, tras dejar el cargo, fue invitada a visitar el Parlamento Europeo. Bonnie Glaser ha dicho que la dependencia de TSMC tuvo un momento crítico. Mark Lambert ha dicho que la 2758 no menciona a Taiwán.
+El Parlamento Europeo aprobó con 432 votos a favor una resolución contra la 2758[^3]. Cuando Tsai Ing-wen dejó el cargo en mayo de 2024, los países con relaciones diplomáticas eran 12; en octubre, tras su salida, fue invitada a visitar el Parlamento Europeo. Bonnie Glaser ha dicho que la dependencia de TSMC tuvo un momento crítico. Mark Lambert ha dicho que la 2758 no menciona a Taiwán.
 
-Estas cosas ocurren simultáneamente. No existe una sola línea llamada «estatus internacional de Taiwán».
+Estas cosas ocurren al mismo tiempo. No existe una sola línea llamada «estatus internacional de Taiwán».
 
-Si existiera, esa cosa no sería 12, ni 113, ni 177, ni 90 % ni 30 %.
+Si existiera, esa cosa no es 12, ni 113, ni 177, ni 90 % ni 30 %.
 
 Es la distancia entre estos números.
 
 **Lecturas complementarias**:
 
-- [Defensa y modernización militar de Taiwán](/es/society/taiwan-defense-modernization) — Cuando los aliados diplomáticos se reducen a 12, la autodefensa militar es el otro pilar para mantener el «no ser 0»
+- [Defensa y modernización militar de Taiwán](/es/society/taiwan-defense-modernization) — Cuando los aliados diplomáticos se reducen a 12, la autodefensa militar es el otro pilar para mantener el «no es 0»
 - [Crisis del estrecho de Taiwán y desarrollo de las relaciones a ambos lados del estrecho](/es/history/taiwan-strait-crises-and-cross-strait-relations) — Cómo tres crisis moldearon el aislamiento diplomático y la ansiedad de seguridad de Taiwán
 - [TSMC](/es/economy/tsmc) — La base material del escudo de silicio y su fragilidad estructural
 - [Cho Jung-tai](/es/people/cho-jung-tai) — Trayectoria 2026 aranceles EE. UU.-Taiwán 32→20→15 % + coordinador del gabinete para la visita de Lai Ching-te a Esuatini
