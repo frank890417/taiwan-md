@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T23:33:02+08:00",
-    "zhCommitHead": "29dd59cb78",
+    "lastUpdated": "2026-12-12T23:45:13+08:00",
+    "zhCommitHead": "c74740bd82",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1241,
-        "fresh": 1214,
+        "fresh": 1215,
         "stale": 10,
         "metadata_stale": 7,
-        "missing": 10,
+        "missing": 9,
         "orphan": 0
       },
       "vi": {
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1241,
-        "fresh": 1211,
-        "stale": 16,
+        "fresh": 1212,
+        "stale": 15,
         "metadata_stale": 9,
         "missing": 5,
         "orphan": 0
@@ -84,18 +84,18 @@
       },
       "hi": {
         "total_zh": 1241,
-        "fresh": 1200,
+        "fresh": 1201,
         "stale": 20,
         "metadata_stale": 9,
-        "missing": 12,
+        "missing": 11,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1241,
-        "fresh": 1216,
+        "fresh": 1217,
         "stale": 11,
         "metadata_stale": 4,
-        "missing": 10,
+        "missing": 9,
         "orphan": 0
       },
       "ru": {
@@ -31293,8 +31293,8 @@
           "sourceContentHash": "sha256:1921113ac2ad17ec",
           "sourceBodyHash": "sha256:bdeff04caa42531e",
           "translatedAt": "2026-12-12T15:12:03.601617+00:00",
-          "translationLastCommit": "081cfc2b",
-          "translationLastModified": "2026-10-04T06:02:33+08:00",
+          "translationLastCommit": "c74740bd",
+          "translationLastModified": "2026-12-12T23:33:03+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 44798,
@@ -40978,20 +40978,18 @@
         "id": {
           "path": "id/Technology/taiwan-robotics-industry.md",
           "translatedFrom": "Technology/台灣機器人產業.md",
-          "sourceCommitSha": "b1a5fea0",
-          "sourceContentHash": "sha256:4702dd502f640592",
-          "sourceBodyHash": "sha256:2025d0771f75493c",
-          "translatedAt": "2026-09-22T19:48:55.166948+00:00",
+          "sourceCommitSha": "072283df36",
+          "sourceContentHash": "sha256:7d9e3ed7bc5b3423",
+          "sourceBodyHash": "sha256:6adfd64fad6e1f30",
+          "translatedAt": "2026-12-12T20:19:29+08:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 19809,
+          "bytes": 22257,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Technology/taiwan-robotics-industry.md",
@@ -67526,7 +67524,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Society/taiwanese-chinese-id-cards.md",
+          "translatedFrom": "Society/換中國身分證.md",
+          "sourceCommitSha": "b2cad92df8",
+          "sourceContentHash": "sha256:40d974c188a6880a",
+          "sourceBodyHash": "sha256:36398cdf8bf0434e",
+          "translatedAt": "2026-12-12T20:19:25+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 32887,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -85350,8 +85361,8 @@
           "sourceContentHash": "sha256:ea7d1f5793d38859",
           "sourceBodyHash": "sha256:1f5fa946c0f4b87f",
           "translatedAt": "2026-12-12T13:54:25.766666+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c74740bd",
+          "translationLastModified": "2026-12-12T23:33:03+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 57037,
@@ -204470,10 +204481,36 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/chiang-state-funerals.md",
+          "translatedFrom": "History/兩蔣國喪.md",
+          "sourceCommitSha": "92acc338c8",
+          "sourceContentHash": "sha256:b3e2934d836c7b37",
+          "sourceBodyHash": "sha256:be944967b954e5d1",
+          "translatedAt": "2026-12-12T20:19:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 59722,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/chiang-state-funerals.md",
+          "translatedFrom": "History/兩蔣國喪.md",
+          "sourceCommitSha": "92acc338c8",
+          "sourceContentHash": "sha256:b3e2934d836c7b37",
+          "sourceBodyHash": "sha256:be944967b954e5d1",
+          "translatedAt": "2026-12-12T20:19:33+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 38633,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/History/chiang-state-funerals.md",
@@ -225616,8 +225653,8 @@
           "sourceContentHash": "sha256:c32769188e20a14b",
           "sourceBodyHash": "sha256:a513b963227b885c",
           "translatedAt": "2026-12-12T14:38:14.384930+00:00",
-          "translationLastCommit": "82c070d3",
-          "translationLastModified": "2026-10-10T23:00:06+08:00",
+          "translationLastCommit": "c74740bd",
+          "translationLastModified": "2026-12-12T23:33:03+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 49915,
