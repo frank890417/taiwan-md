@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-11T22:08:13.106Z",
+  "lastUpdated": "2026-12-12T18:08:13.045Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
-  "count": 3,
+  "count": 2,
   "alerts": [
     {
       "id": "immune-status",
@@ -15,18 +15,10 @@
     {
       "id": "data-hub-stale",
       "severity": "yellow",
-      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 711 天）、rd-gdp（年資料，期間到 2024-12-31，已 711 天）、ghg-emissions（年資料，期間到 2024-12-31，已 711 天）、museums（年資料，期間到 2024-12-31，已 711 天）、isbn-titles（年資料，期間到 2024-12-31，已 711 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 712 天）、rd-gdp（年資料，期間到 2024-12-31，已 712 天）、ghg-emissions（年資料，期間到 2024-12-31，已 712 天）、museums（年資料，期間到 2024-12-31，已 712 天）、isbn-titles（年資料，期間到 2024-12-31，已 712 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json",
       "owner": "twmd-data-refresh",
       "firstSeen": "2026-10-23"
-    },
-    {
-      "id": "changelog-truncated",
-      "severity": "yellow",
-      "message": "/changelog 只渲染最近 9,999 筆，main 上有 19,868 筆，9,869 筆最舊的更新讀者看不到，而頁面把上限當總數印出來（issue #2174）— 一頁已經 17MB × 13 語，要分頁還是改成讀 JSON feed 是設計決定，見 OBSERVER-QUEUE",
-      "source": "git rev-list --count HEAD × changelog 兩處上限",
-      "owner": "twmd-maintainer",
-      "firstSeen": "2026-12-06"
     }
   ]
 }
