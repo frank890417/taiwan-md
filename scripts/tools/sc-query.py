@@ -267,13 +267,18 @@ def rollup_last_date(rollup_dir=ROLLUP_DIR):
     return None
 
 
-def flags_for(acc: Acc, min_imp=1000, share=0.95):
+def flags_for(acc: Acc):
+    """跟 fetch-sc-pages.py 月彙總同一條規則（is_flagged），只是窗口換成這次查的天數。"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("fetch_sc_pages", TOOLS / "fetch-sc-pages.py")
+    fp = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(fp)
     out = []
     for path, dv in acc.url_device.items():
         imp = sum(v for k, v in dv.items() if not k.startswith("_"))
-        if imp >= min_imp and dv.get("_clicks", 0) == 0 and dv.get("DESKTOP", 0) / imp >= share:
-            out.append({"path": path, "deviceSampleImpressions": imp,
-                        "desktopShare": round(dv["DESKTOP"] / imp, 3), "rule": "desktopZeroClick"})
+        if fp.is_flagged(imp, dv.get("DESKTOP", 0), dv.get("_clicks", 0)):
+            out.append({"path": path, "deviceSampleImpressions": imp, "clicks": dv.get("_clicks", 0),
+                        "desktopShare": round(dv["DESKTOP"] / imp, 3), "rule": "desktopNoClick"})
     return sorted(out, key=lambda f: -f["deviceSampleImpressions"])
 
 
@@ -411,7 +416,7 @@ def render(rep) -> str:
         out.append("")
         out.append(f"   裝置：{dv}（只算看得到查詢的那部分，{rep['deviceSampleImpressions']:,} 曝光）")
     for f in rep["flags"]:
-        out.append(f"   ⚠️ 可疑：{f['path']} 桌機 {f['desktopShare'] * 100:.1f}%、0 點擊、"
+        out.append(f"   ⚠️ 可疑：{f['path']} 桌機 {f['desktopShare'] * 100:.1f}%、{f['clicks']} 點擊／"
                    f"樣本 {f['deviceSampleImpressions']:,} 曝光（{f['rule']}；只標記，數字未剔除）")
     if rep["queries"]:
         cov = rep["queryCoveragePct"]

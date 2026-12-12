@@ -76,13 +76,26 @@ def test_flag_is_per_url_and_not_removed(res):
     assert sum(m["pages"]["Culture/痞客邦.md"]["i"]) == 5500  # 只標記，不剔除
 
 
-def test_flag_needs_zero_clicks_and_volume(res):
-    dev = [(PIX, "DESKTOP", 1, 2990, 6.0)]  # 有一個點擊
+def test_flag_needs_near_zero_ctr_and_volume(res):
+    dev = [(PIX, "DESKTOP", 2, 2990, 6.0)]  # 點擊率 0.067%，不算
     m = FP.build_month("2026-12", [_day("2026-12-01", DAY1, dev)], res)
     assert m["flags"] == []
+    dev = [(PIX, "DESKTOP", 1, 2990, 6.0)]  # 0.033%：一個點擊不該洗掉旗標（pixnet 十一月 127 萬曝光 3 點擊）
+    m = FP.build_month("2026-12", [_day("2026-12-01", DAY1, dev)], res)
+    assert [f["clicks"] for f in m["flags"]] == [1]
     dev = [(PIX, "DESKTOP", 0, 900, 6.0)]  # 樣本不到 1000
     m = FP.build_month("2026-12", [_day("2026-12-01", DAY1, dev)], res)
     assert m["flags"] == []
+
+
+@pytest.mark.parametrize("sample,desktop,clicks,expect", [
+    (1_000_000, 999_000, 3, True),
+    (1_000_000, 940_000, 0, False),  # 桌機不到 95%
+    (2000, 2000, 1, False),  # 0.05% 整：不算
+    (999, 999, 0, False),
+])
+def test_is_flagged(sample, desktop, clicks, expect):
+    assert FP.is_flagged(sample, desktop, clicks) is expect
 
 
 def test_rewrite_same_day_replaces_not_adds(tmp_path, res):

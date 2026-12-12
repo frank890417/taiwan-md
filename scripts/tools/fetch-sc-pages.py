@@ -52,11 +52,22 @@ ROLLUP_DIR = REPO / "data" / "search-console"
 SCHEMA = 1
 SC_RETENTION_DAYS = 486  # SC 保留約 16 個月
 
-# 可疑流量旗標：桌機佔比極高、零點擊、曝光夠大。2026-12-04～10 量到 13 頁、約 27 萬曝光
+# 可疑流量旗標：桌機佔比極高、幾乎沒人點、曝光夠大。2026-12-04～10 量到 13 頁、約 27 萬曝光
 # （全站 1,676,511 的 16%），/en/culture/pixnet/ 單頁 188,085、99.9% 桌機、查詢裡有字面上的「*」。
 # 原因未證實（可能是自動化排名查詢）；這裡只標記，數字照收不剔除，讓報表能同時給含／不含兩個版本。
+# 點擊用比率不用「等於 0」：pixnet 十一月 127 萬曝光有 3 個點擊，零點擊規則會整個月漏掉它。
+# 0.05% 約是全站點擊率（0.71%）的十四分之一。
 FLAG_MIN_IMPRESSIONS = 1000
 FLAG_DESKTOP_SHARE = 0.95
+FLAG_MAX_CTR = 0.0005
+
+
+def is_flagged(sample_impressions, desktop_impressions, clicks):
+    """desktopNoClick：裝置樣本夠大、桌機 ≥95%、點擊率 <0.05%。sc-query 同一條規則。"""
+    if sample_impressions < FLAG_MIN_IMPRESSIONS:
+        return False
+    return (desktop_impressions / sample_impressions >= FLAG_DESKTOP_SHARE
+            and clicks < sample_impressions * FLAG_MAX_CTR)
 
 
 # ── 日帳 ─────────────────────────────────────────────────────────────────────
@@ -218,11 +229,9 @@ def build_month(month: str, days: list[dict], resolver) -> dict:
     flags = []
     for url, dv in dev_by_url.items():
         imp = dv["impressions"]
-        if imp < FLAG_MIN_IMPRESSIONS or dv["clicks"] > 0 or url not in url_daily:
+        if url not in url_daily or not is_flagged(imp, dv["DESKTOP"], dv["clicks"]):
             continue
         share = dv["DESKTOP"] / imp
-        if share < FLAG_DESKTOP_SHARE:
-            continue
         nrm, res = resolver.resolve_url(url)
         if nrm.anchor:
             continue
@@ -230,8 +239,9 @@ def build_month(month: str, days: list[dict], resolver) -> dict:
             "key": res.key,
             "path": nrm.path,
             "lang": res.lang,
-            "rule": "desktopZeroClick",
+            "rule": "desktopNoClick",
             "impressions": sum(url_daily[url]),
+            "clicks": dv["clicks"],
             "deviceSampleImpressions": imp,
             "desktopShare": round(share, 3),
             "_url": url,
@@ -253,7 +263,7 @@ def build_month(month: str, days: list[dict], resolver) -> dict:
             "ac/ai": "逐日：#錨點（搜尋結果下的跳轉連結）點擊／曝光。曝光跟正文同框，不要加進 i；點擊不重複，文章點擊＝c＋ac",
             "split": "本月合計按網址種類拆：[點擊, 曝光, 平均排名]；標籤＝語言[/alias|/redirect][/noslash]，'#'＝錨點",
             "site.clicks/impressions": "全站無維度數字（SC 介面頂端那個）；page 列加總另記 pageRow*，兩者不必相等",
-            "flags": "desktopZeroClick：單一網址本月裝置樣本 ≥1000 曝光、桌機 ≥95%、0 點擊。只標記不剔除；siteDaily.flaggedImpressions＝這些網址的逐日曝光",
+            "flags": "desktopNoClick：單一網址本月裝置樣本 ≥1000 曝光、桌機 ≥95%、點擊率 <0.05%。只標記不剔除；siteDaily.flaggedImpressions＝這些網址的逐日曝光",
         },
         "siteDaily": site,
         "flags": flags,
