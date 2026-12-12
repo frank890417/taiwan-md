@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T14:53:33+08:00",
-    "zhCommitHead": "a0f78d500e",
+    "lastUpdated": "2026-12-12T14:59:36+08:00",
+    "zhCommitHead": "56b80c09ae",
     "totalZh": 1240,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1240,
-        "fresh": 1156,
+        "fresh": 1157,
         "stale": 33,
         "metadata_stale": 37,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       }
     },
@@ -67004,8 +67004,8 @@
           "sourceContentHash": "sha256:eb7930535986608d",
           "sourceBodyHash": "sha256:530bd79f76319e78",
           "translatedAt": "2026-12-12T05:00:30+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "56b80c09",
+          "translationLastModified": "2026-12-12T14:53:33+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 32529,
@@ -224042,7 +224042,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Geography/songshan-xindian-line.md",
+          "translatedFrom": "Geography/松山新店線.md",
+          "sourceCommitSha": "cd0e54a2f5",
+          "sourceContentHash": "sha256:df4ff980ac1cbc66",
+          "sourceBodyHash": "sha256:5ea96ab05e16a9fb",
+          "translatedAt": "2026-12-12T05:00:53+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 35869,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
