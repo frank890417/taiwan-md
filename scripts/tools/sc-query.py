@@ -311,7 +311,7 @@ def build_report(key, resolver, days=30, end=None, source="auto", query_limit=20
             flt = [{"dimension": "page", "operator": "includingRegex",
                     "expression": article_regex(resolver, key)}]
             collect_api_queries(acc, flt, max(query_limit, 50))
-        except Exception as e:  # noqa: BLE001
+        except (Exception, SystemExit) as e:  # noqa: BLE001  沒憑證時 sense_client.fail() 會 sys.exit
             print(f"⚠️  查詢明細抓不到（{type(e).__name__}），只列數字", file=sys.stderr)
 
     cur = range(span - days, span)

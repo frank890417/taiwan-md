@@ -119,3 +119,15 @@ def test_sparkline():
     assert SQ.sparkline([0, 0]) == "▁▁"
     assert SQ.sparkline([1, 8]) == "▁█"
     assert len(SQ.sparkline([3, 1, 4, 1, 5])) == 5
+
+
+def test_rollup_source_survives_missing_credentials(tmp_path, res, ledger, monkeypatch):
+    out = tmp_path / "rollup"
+    FP.write_month(out, "2026-12", ledger, res)
+
+    def no_creds(*_a, **_k):
+        raise SystemExit(1)  # sense_client.fail() 沒憑證時就是這樣
+
+    monkeypatch.setattr(SQ, "collect_api_queries", no_creds)
+    rep = SQ.build_report("People/周杰倫.md", res, days=2, source="rollup", rollup_dir=out, query_limit=5)
+    assert rep["totals"]["impressions"] == 70 and rep["queries"] == []
