@@ -325,3 +325,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-13 | 030206-twmd-distill-weekly | 週蒸餾五條：投稿引用未審站內文章 fold 進 #16 並落 MAINTAINER Step 3.4；派工端不看開著的翻譯 PR 開神經迴路新條；甦醒檔讀不完延伸 Full 載入條 | 自己的未審庫存繞回來時，朝外的閘門看不見 | [→](memory/2026-12-13-030206-twmd-distill-weekly.md) |
 | 2026-12-13 | 040119-twmd-self-evolve-weekly | 週自我進化四 ship：投稿引用未審站內文週讀數、甦醒檔讀取成本行、X 留言讀得到、翻譯 guard 用母稿比對投稿 PR；成本審視十四週沒跑進 LESSONS | 照交接的診斷動手前，先看元件現在做了什麼 | [→](memory/2026-12-13-040119-twmd-self-evolve-weekly.md) |
 | 2026-12-13 | 053918-twmd-routine-sync | 對賬零漂移：19 份 prompt、cron 全對，看門狗一致；launchd 八條 ready、Desktop 側全關，三條週班首次在 launchd 底下跑出 ok | 冒煙測試 12-22 到期，剩九天 | [→](memory/2026-12-13-053918-twmd-routine-sync.md) |
+| 2026-12-13 | 061455-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期，告警三盞降兩盞；新接的 SC 逐頁日帳因本機缺 11 月前五天擋下彙總，補齊本機日帳後 exit 0 | 擋下覆寫的 ❌ 是對的，只是會連報三週 | [→](memory/2026-12-13-061455-twmd-data-refresh-am.md) |

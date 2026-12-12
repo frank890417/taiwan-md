@@ -1,195 +1,195 @@
 {
-  "generated_at": "2026-12-11T22:07:28.982Z",
+  "generated_at": "2026-12-12T22:09:23.168Z",
   "status": "ok",
   "summary": {
-    "latest_build_seconds": 157,
+    "latest_build_seconds": 176,
     "avg_build_seconds_7d": 215,
     "avg_build_seconds_30d": 215,
     "current_page_count": 10000,
-    "coverage_days": 1.4,
-    "ms_per_page_latest": 16,
+    "coverage_days": 0.9,
+    "ms_per_page_latest": 18,
     "flag_slow": false
   },
   "trend": [
     {
-      "run_id": 48881577647,
-      "started_at": "2026-12-11T21:40:39Z",
-      "build_seconds": 157,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48881577647/job/150324251615"
+      "run_id": 49029695039,
+      "started_at": "2026-12-12T21:40:21Z",
+      "build_seconds": 176,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/49029695039/job/150810479709"
     },
     {
-      "run_id": 48874392831,
-      "started_at": "2026-12-11T20:58:51Z",
-      "build_seconds": 221,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48874392831/job/150299132388"
+      "run_id": 49028706928,
+      "started_at": "2026-12-12T21:30:35Z",
+      "build_seconds": 252,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/49028706928/job/150807312280"
     },
     {
-      "run_id": 48860517252,
-      "started_at": "2026-12-11T19:40:51Z",
-      "build_seconds": 223,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48860517252/job/150250664831"
-    },
-    {
-      "run_id": 48857177935,
-      "started_at": "2026-12-11T19:20:53Z",
+      "run_id": 49021498410,
+      "started_at": "2026-12-12T20:19:19Z",
       "build_seconds": 225,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48857177935/job/150238016664"
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/49021498410/job/150783969158"
     },
     {
-      "run_id": 48852387087,
-      "started_at": "2026-12-11T18:54:36Z",
-      "build_seconds": 192,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48852387087/job/150221189092"
-    },
-    {
-      "run_id": 48844687394,
-      "started_at": "2026-12-11T18:12:23Z",
+      "run_id": 49014443460,
+      "started_at": "2026-12-12T19:10:39Z",
       "build_seconds": 230,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48844687394/job/150193770313"
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/49014443460/job/150761214775"
     },
     {
-      "run_id": 48842161672,
-      "started_at": "2026-12-11T17:58:50Z",
-      "build_seconds": 231,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48842161672/job/150184898376"
+      "run_id": 49013021863,
+      "started_at": "2026-12-12T18:56:44Z",
+      "build_seconds": 238,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/49013021863/job/150756655720"
     },
     {
-      "run_id": 48838912426,
-      "started_at": "2026-12-11T17:40:45Z",
-      "build_seconds": 217,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48838912426/job/150173165695"
+      "run_id": 49011557915,
+      "started_at": "2026-12-12T18:42:05Z",
+      "build_seconds": 174,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/49011557915/job/150751827320"
     },
     {
-      "run_id": 48835379974,
-      "started_at": "2026-12-11T17:21:52Z",
-      "build_seconds": 226,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48835379974/job/150160603442"
+      "run_id": 49009483481,
+      "started_at": "2026-12-12T18:22:16Z",
+      "build_seconds": 253,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/49009483481/job/150744910470"
     },
     {
-      "run_id": 48833603634,
-      "started_at": "2026-12-11T17:12:25Z",
-      "build_seconds": 219,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48833603634/job/150154281430"
+      "run_id": 49007907191,
+      "started_at": "2026-12-12T18:07:01Z",
+      "build_seconds": 240,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/49007907191/job/150739766871"
     },
     {
-      "run_id": 48831621513,
-      "started_at": "2026-12-11T17:02:08Z",
-      "build_seconds": 231,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48831621513/job/150147422800"
+      "run_id": 49006529866,
+      "started_at": "2026-12-12T17:53:53Z",
+      "build_seconds": 238,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/49006529866/job/150735414132"
     },
     {
-      "run_id": 48828654500,
-      "started_at": "2026-12-11T16:46:04Z",
-      "build_seconds": 224,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48828654500/job/150136718507"
+      "run_id": 49002008146,
+      "started_at": "2026-12-12T17:10:02Z",
+      "build_seconds": 228,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/49002008146/job/150720738161"
     },
     {
-      "run_id": 48826294697,
-      "started_at": "2026-12-11T16:33:34Z",
-      "build_seconds": 232,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48826294697/job/150128302478"
+      "run_id": 48998800026,
+      "started_at": "2026-12-12T16:38:49Z",
+      "build_seconds": 175,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48998800026/job/150710290429"
     },
     {
-      "run_id": 48786637113,
-      "started_at": "2026-12-11T12:53:35Z",
-      "build_seconds": 166,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48786637113/job/149988595494"
+      "run_id": 48998062573,
+      "started_at": "2026-12-12T16:31:36Z",
+      "build_seconds": 163,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48998062573/job/150707891102"
     },
     {
-      "run_id": 48755531746,
-      "started_at": "2026-12-11T09:35:55Z",
-      "build_seconds": 230,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48755531746/job/149882023063"
-    },
-    {
-      "run_id": 48726104258,
-      "started_at": "2026-12-11T06:09:42Z",
-      "build_seconds": 232,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48726104258/job/149783877910"
-    },
-    {
-      "run_id": 48702180532,
-      "started_at": "2026-12-11T02:57:48Z",
-      "build_seconds": 230,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48702180532/job/149704252367"
-    },
-    {
-      "run_id": 48687159655,
-      "started_at": "2026-12-11T01:05:04Z",
-      "build_seconds": 217,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48687159655/job/149652816840"
-    },
-    {
-      "run_id": 48684855273,
-      "started_at": "2026-12-11T00:49:14Z",
+      "run_id": 48993648269,
+      "started_at": "2026-12-12T15:48:35Z",
       "build_seconds": 229,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48684855273/job/149644968063"
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48993648269/job/150693680946"
     },
     {
-      "run_id": 48669037140,
-      "started_at": "2026-12-10T23:06:05Z",
+      "run_id": 48976800479,
+      "started_at": "2026-12-12T12:55:57Z",
+      "build_seconds": 167,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48976800479/job/150640030797"
+    },
+    {
+      "run_id": 48976034647,
+      "started_at": "2026-12-12T12:47:58Z",
       "build_seconds": 221,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48669037140/job/149589802559"
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48976034647/job/150637666434"
     },
     {
-      "run_id": 48665488959,
-      "started_at": "2026-12-10T22:44:56Z",
-      "build_seconds": 225,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48665488959/job/149577372294"
+      "run_id": 48972912965,
+      "started_at": "2026-12-12T12:14:17Z",
+      "build_seconds": 235,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48972912965/job/150627624463"
     },
     {
-      "run_id": 48659564653,
-      "started_at": "2026-12-10T22:10:55Z",
-      "build_seconds": 160,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48659564653/job/149556506420"
+      "run_id": 48959865283,
+      "started_at": "2026-12-12T09:50:30Z",
+      "build_seconds": 236,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48959865283/job/150586329394"
     },
     {
-      "run_id": 48653953870,
-      "started_at": "2026-12-10T21:40:23Z",
-      "build_seconds": 161,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48653953870/job/149536565663"
+      "run_id": 48953327205,
+      "started_at": "2026-12-12T08:38:51Z",
+      "build_seconds": 228,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48953327205/job/150565525486"
     },
     {
-      "run_id": 48620441797,
-      "started_at": "2026-12-10T18:47:55Z",
-      "build_seconds": 226,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48620441797/job/149416914582"
+      "run_id": 48952010854,
+      "started_at": "2026-12-12T08:24:21Z",
+      "build_seconds": 242,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48952010854/job/150561304029"
     },
     {
-      "run_id": 48614050597,
-      "started_at": "2026-12-10T18:15:40Z",
-      "build_seconds": 237,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48614050597/job/149393900373"
+      "run_id": 48950567443,
+      "started_at": "2026-12-12T08:07:59Z",
+      "build_seconds": 236,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48950567443/job/150556552539"
     },
     {
-      "run_id": 48579188616,
-      "started_at": "2026-12-10T15:21:14Z",
-      "build_seconds": 251,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48579188616/job/149267888180"
+      "run_id": 48944998548,
+      "started_at": "2026-12-12T07:04:54Z",
+      "build_seconds": 171,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48944998548/job/150538598322"
     },
     {
-      "run_id": 48577546974,
-      "started_at": "2026-12-10T15:13:35Z",
-      "build_seconds": 226,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48577546974/job/149262044607"
+      "run_id": 48944218945,
+      "started_at": "2026-12-12T06:56:24Z",
+      "build_seconds": 227,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48944218945/job/150536132975"
     },
     {
-      "run_id": 48575682919,
-      "started_at": "2026-12-10T15:05:04Z",
-      "build_seconds": 170,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48575682919/job/149255636127"
+      "run_id": 48942991149,
+      "started_at": "2026-12-12T06:42:31Z",
+      "build_seconds": 235,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48942991149/job/150532154688"
     },
     {
-      "run_id": 48570471949,
-      "started_at": "2026-12-10T14:39:38Z",
-      "build_seconds": 231,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48570471949/job/149236804756"
+      "run_id": 48931599432,
+      "started_at": "2026-12-12T04:36:03Z",
+      "build_seconds": 240,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48931599432/job/150494964984"
     },
     {
-      "run_id": 48539778492,
-      "started_at": "2026-12-10T11:52:37Z",
-      "build_seconds": 212,
-      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48539778492/job/149128551928"
+      "run_id": 48930029133,
+      "started_at": "2026-12-12T04:19:17Z",
+      "build_seconds": 159,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48930029133/job/150489826757"
+    },
+    {
+      "run_id": 48925945647,
+      "started_at": "2026-12-12T03:35:25Z",
+      "build_seconds": 222,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48925945647/job/150476351960"
+    },
+    {
+      "run_id": 48924643169,
+      "started_at": "2026-12-12T03:21:46Z",
+      "build_seconds": 164,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48924643169/job/150472021025"
+    },
+    {
+      "run_id": 48923543077,
+      "started_at": "2026-12-12T03:10:35Z",
+      "build_seconds": 245,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48923543077/job/150468325594"
+    },
+    {
+      "run_id": 48922303380,
+      "started_at": "2026-12-12T02:58:00Z",
+      "build_seconds": 228,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48922303380/job/150464225940"
+    },
+    {
+      "run_id": 48913260116,
+      "started_at": "2026-12-12T01:30:37Z",
+      "build_seconds": 168,
+      "url": "https://github.com/frank890417/taiwan-md/actions/runs/48913260116/job/150433746244"
     }
   ]
 }

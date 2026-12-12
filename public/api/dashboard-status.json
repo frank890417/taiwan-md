@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T18:08:14.067Z",
+  "generated_at": "2026-12-12T22:14:37.626Z",
   "routines": {
-    "fetched_at": "2026-12-13T02:08:11+08:00",
+    "fetched_at": "2026-12-13T06:14:35+08:00",
     "stale_hours": 0,
     "items": [
       {
@@ -208,7 +208,7 @@
         "cadence_human": "每週日 03:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-06T03:15:53+08:00",
+        "last_fire": "2026-12-13T03:02:06+08:00",
         "grid14": [
           {
             "date": "2026-11-30",
@@ -264,7 +264,7 @@
           },
           {
             "date": "2026-12-13",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -670,7 +670,7 @@
         "cadence_human": "每天 05:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-12T05:39:32+08:00",
+        "last_fire": "2026-12-13T05:39:18+08:00",
         "grid14": [
           {
             "date": "2026-11-30",
@@ -726,7 +726,7 @@
           },
           {
             "date": "2026-12-13",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -736,7 +736,7 @@
         "cadence_human": "每週日 04:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-06T04:14:01+08:00",
+        "last_fire": "2026-12-13T04:01:19+08:00",
         "grid14": [
           {
             "date": "2026-11-30",
@@ -792,7 +792,7 @@
           },
           {
             "date": "2026-12-13",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -1132,7 +1132,7 @@
         "cadence_human": "每週日 02:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-06T02:10:02+08:00",
+        "last_fire": "2026-12-13T02:06:34+08:00",
         "grid14": [
           {
             "date": "2026-11-30",
@@ -1188,7 +1188,7 @@
           },
           {
             "date": "2026-12-13",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       }
@@ -1355,35 +1355,35 @@
     {
       "ts": "2026-07-05",
       "level": "yellow",
-      "text": "免疫 v3=59：漂移 — 多維度退化中，最大缺口 review_coverage=16.8（少 20.8 分）",
+      "text": "免疫 v3=59：漂移 — 多維度退化中，最大缺口 review_coverage=16.7（少 20.82 分）",
       "source": "dashboard-immune.json"
     }
   ],
   "deploys": [
     {
-      "ts": "2026-12-12T18:06:55Z",
-      "conclusion": "in_progress",
-      "title": "Deploy to Cloudflare: 🧬 [semiont] memory: GA4 標題與自動化訊號、Search Console 逐頁紀錄上線"
+      "ts": "2026-12-12T21:43:38Z",
+      "conclusion": "success",
+      "title": "Routine stall alert: Routine stall alert"
     },
     {
-      "ts": "2026-12-12T17:53:31Z",
+      "ts": "2026-12-12T21:40:16Z",
       "conclusion": "success",
-      "title": "Sticky viewport gate: 🧬 [semiont] GA 標題：/map/ 與 /companies/ 退出，只留嵌入中心"
+      "title": "Deploy to Cloudflare: 🧬 [semiont] memory: routine 對賬零漂移，launchd 冒煙測試 12-22 到期還剩九天"
     },
     {
-      "ts": "2026-12-12T17:53:31Z",
+      "ts": "2026-12-12T21:30:29Z",
       "conclusion": "success",
-      "title": "Python tests: 🧬 [semiont] GA 標題：/map/ 與 /companies/ 退出，只留嵌入中心"
+      "title": "Deploy to Cloudflare: 🧬 [semiont] babel: id 批次 7 篇（unified dispatcher, worker=macm4max+nemo）"
     },
     {
-      "ts": "2026-12-12T17:53:31Z",
+      "ts": "2026-12-12T20:19:14Z",
       "conclusion": "success",
-      "title": "Deploy to Cloudflare: 🧬 [semiont] GA 標題：/map/ 與 /companies/ 退出，只留嵌入中心"
+      "title": "Engineering contracts: 🧬 [semiont] memory: 週自我進化收官，四個 ship 的紀錄、成本審視十四週沒跑進 LESSONS、交接診斷沒查就動手補…"
     },
     {
-      "ts": "2026-12-12T17:53:31Z",
+      "ts": "2026-12-12T20:19:14Z",
       "conclusion": "success",
-      "title": "UI language gate: 🧬 [semiont] GA 標題：/map/ 與 /companies/ 退出，只留嵌入中心"
+      "title": "Python tests: 🧬 [semiont] memory: 週自我進化收官，四個 ship 的紀錄、成本審視十四週沒跑進 LESSONS、交接診斷沒查就動手補…"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T22:06:54.107Z",
+  "lastUpdated": "2026-12-12T22:08:50.887Z",
   "organs": [
     {
       "id": "heart",
@@ -10,16 +10,16 @@
       "score": 90,
       "trend": "up",
       "metrics": {
-        "articlesLast7Days": 79,
-        "articlesLast30Days": 314,
-        "totalArticles": 1235,
-        "selfProducedLast7Days": 0,
-        "selfProducedLast30Days": 0,
-        "contributedLast7Days": 79,
-        "newArticlesLast7Days": 33,
-        "newArticlesLast30Days": 59,
-        "contributedNewLast7Days": 33,
-        "updatedNotNewLast7Days": 46,
+        "articlesLast7Days": 74,
+        "articlesLast30Days": 330,
+        "totalArticles": 1239,
+        "selfProducedLast7Days": 1,
+        "selfProducedLast30Days": 1,
+        "contributedLast7Days": 73,
+        "newArticlesLast7Days": 37,
+        "newArticlesLast30Days": 62,
+        "contributedNewLast7Days": 36,
+        "updatedNotNewLast7Days": 37,
         "shadowScoreNewOnly": 90
       }
     },
@@ -34,17 +34,17 @@
       "version": "v2-2026-05-16",
       "metrics": {
         "humanReviewedCount": 196,
-        "totalArticles": 1235,
-        "humanReviewedPercent": 15.9,
+        "totalArticles": 1239,
+        "humanReviewedPercent": 15.8,
         "v2Status": "漂移 — 多維度退化中",
         "v2Components": {
-          "review_coverage": 16.8,
+          "review_coverage": 16.7,
           "plugin_pass_rate": 70.3,
-          "plugin_health": 100,
+          "plugin_health": 97.5,
           "citation_density": 95.1,
           "tool_freshness": 60,
           "drift_velocity": 90,
-          "external_rulers": 8.9
+          "external_rulers": 9
         }
       }
     },
@@ -123,25 +123,25 @@
       "nameZh": "語言器官",
       "metaphor": "多語言複製",
       "emoji": "🌐",
-      "score": 91,
+      "score": 92,
       "trend": "up",
       "metrics": {
         "languageCoverage": {
-          "zh-TW": 1235,
-          "en": 1213,
-          "ja": 1213,
-          "ko": 1213,
-          "es": 1213,
-          "fr": 1213,
-          "vi": 1213,
-          "id": 1213,
-          "pt": 1213,
-          "hi": 1213,
-          "ar": 1213,
-          "ru": 1213,
-          "de": 1213
+          "zh-TW": 1239,
+          "en": 1236,
+          "ja": 1234,
+          "ko": 1236,
+          "es": 1235,
+          "fr": 1234,
+          "vi": 1230,
+          "id": 1235,
+          "pt": 1231,
+          "hi": 1229,
+          "ar": 1230,
+          "ru": 1231,
+          "de": 1235
         },
-        "translationPct": 91,
+        "translationPct": 92,
         "langHealthDetails": {
           "en": {
             "ui": {
@@ -152,8 +152,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2080,
-              "total": 2080,
+              "filled": 2081,
+              "total": 2081,
               "pct": 100,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -208,8 +208,8 @@
                 },
                 {
                   "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
+                  "filled": 13,
+                  "total": 13,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -230,10 +230,10 @@
               "pct": 92
             },
             "articles": {
-              "count": 1213,
-              "pct": 98
+              "count": 1236,
+              "pct": 100
             },
-            "score": 96
+            "score": 97
           },
           "ja": {
             "ui": {
@@ -244,8 +244,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2011,
-              "total": 2080,
+              "filled": 2012,
+              "total": 2081,
               "pct": 97,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -300,8 +300,8 @@
                 },
                 {
                   "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
+                  "filled": 13,
+                  "total": 13,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -322,10 +322,10 @@
               "pct": 23
             },
             "articles": {
-              "count": 1213,
-              "pct": 98
+              "count": 1234,
+              "pct": 100
             },
-            "score": 81
+            "score": 82
           },
           "ko": {
             "ui": {
@@ -336,8 +336,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2011,
-              "total": 2080,
+              "filled": 2012,
+              "total": 2081,
               "pct": 97,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -392,8 +392,8 @@
                 },
                 {
                   "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
+                  "filled": 13,
+                  "total": 13,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -414,10 +414,10 @@
               "pct": 92
             },
             "articles": {
-              "count": 1213,
-              "pct": 98
+              "count": 1236,
+              "pct": 100
             },
-            "score": 95
+            "score": 96
           },
           "es": {
             "ui": {
@@ -428,8 +428,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2005,
-              "total": 2080,
+              "filled": 2006,
+              "total": 2081,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -484,8 +484,8 @@
                 },
                 {
                   "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
+                  "filled": 13,
+                  "total": 13,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -506,10 +506,10 @@
               "pct": 92
             },
             "articles": {
-              "count": 1213,
-              "pct": 98
+              "count": 1235,
+              "pct": 100
             },
-            "score": 95
+            "score": 96
           },
           "fr": {
             "ui": {
@@ -520,8 +520,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2005,
-              "total": 2080,
+              "filled": 2006,
+              "total": 2081,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -576,8 +576,8 @@
                 },
                 {
                   "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
+                  "filled": 13,
+                  "total": 13,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -598,10 +598,10 @@
               "pct": 38
             },
             "articles": {
-              "count": 1213,
-              "pct": 98
+              "count": 1234,
+              "pct": 100
             },
-            "score": 84
+            "score": 85
           },
           "vi": {
             "ui": {
@@ -612,8 +612,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2005,
-              "total": 2080,
+              "filled": 2006,
+              "total": 2081,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -668,8 +668,8 @@
                 },
                 {
                   "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
+                  "filled": 13,
+                  "total": 13,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -690,8 +690,8 @@
               "pct": 100
             },
             "articles": {
-              "count": 1213,
-              "pct": 98
+              "count": 1230,
+              "pct": 99
             },
             "score": 97
           },
@@ -704,8 +704,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2005,
-              "total": 2080,
+              "filled": 2006,
+              "total": 2081,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -760,8 +760,8 @@
                 },
                 {
                   "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
+                  "filled": 13,
+                  "total": 13,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -782,10 +782,10 @@
               "pct": 100
             },
             "articles": {
-              "count": 1213,
-              "pct": 98
+              "count": 1235,
+              "pct": 100
             },
-            "score": 96
+            "score": 97
           },
           "pt": {
             "ui": {
@@ -796,8 +796,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2005,
-              "total": 2080,
+              "filled": 2006,
+              "total": 2081,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -852,8 +852,8 @@
                 },
                 {
                   "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
+                  "filled": 13,
+                  "total": 13,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -874,10 +874,10 @@
               "pct": 100
             },
             "articles": {
-              "count": 1213,
-              "pct": 98
+              "count": 1231,
+              "pct": 99
             },
-            "score": 96
+            "score": 97
           },
           "hi": {
             "ui": {
@@ -888,8 +888,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2005,
-              "total": 2080,
+              "filled": 2006,
+              "total": 2081,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -944,8 +944,8 @@
                 },
                 {
                   "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
+                  "filled": 13,
+                  "total": 13,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -966,8 +966,8 @@
               "pct": 100
             },
             "articles": {
-              "count": 1213,
-              "pct": 98
+              "count": 1229,
+              "pct": 99
             },
             "score": 97
           },
@@ -980,8 +980,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2005,
-              "total": 2080,
+              "filled": 2006,
+              "total": 2081,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -1036,8 +1036,8 @@
                 },
                 {
                   "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
+                  "filled": 13,
+                  "total": 13,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -1058,8 +1058,8 @@
               "pct": 15
             },
             "articles": {
-              "count": 1213,
-              "pct": 98
+              "count": 1230,
+              "pct": 99
             },
             "score": 80
           },
@@ -1072,8 +1072,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2005,
-              "total": 2080,
+              "filled": 2006,
+              "total": 2081,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -1128,8 +1128,8 @@
                 },
                 {
                   "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
+                  "filled": 13,
+                  "total": 13,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -1150,8 +1150,8 @@
               "pct": 8
             },
             "articles": {
-              "count": 1213,
-              "pct": 98
+              "count": 1231,
+              "pct": 99
             },
             "score": 78
           },
@@ -1164,8 +1164,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2021,
-              "total": 2080,
+              "filled": 2022,
+              "total": 2081,
               "pct": 97,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -1220,8 +1220,8 @@
                 },
                 {
                   "page": "changelog",
-                  "filled": 12,
-                  "total": 12,
+                  "filled": 13,
+                  "total": 13,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -1242,10 +1242,10 @@
               "pct": 100
             },
             "articles": {
-              "count": 1213,
-              "pct": 98
+              "count": 1235,
+              "pct": 100
             },
-            "score": 98
+            "score": 99
           }
         }
       }

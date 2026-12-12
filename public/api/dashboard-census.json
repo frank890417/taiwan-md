@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "generator": "scripts/tools/article-census.py",
-  "head": "bde623136",
+  "head": "c0efd546d",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1235,
+  "n": 1239,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-14",
-      "end": "2026-12-12",
+      "start": "2026-11-15",
+      "end": "2026-12-13",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,24 +38,24 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 4, "C": 855, "D": 218 },
-  "curation_counts": { "none": 141, "incubating": 1091, "verified": 3 },
-  "curation_reason_counts": { "none": 394, "unverified": 585, "thin": 112 },
-  "cover_counts": { "local": 380, "none": 855 },
-  "c_subtypes": { "C3": 746, "C2": 101, "C1": 8 },
+  "tier_counts": { "A": 5, "B": 4, "C": 857, "D": 218 },
+  "curation_counts": { "none": 141, "incubating": 1095, "verified": 3 },
+  "curation_reason_counts": { "none": 396, "unverified": 587, "thin": 112 },
+  "cover_counts": { "local": 382, "none": 857 },
+  "c_subtypes": { "C3": 748, "C2": 101, "C1": 8 },
   "distribution": {
     "all": {
-      "n": 1226,
+      "n": 1230,
       "cjk": {
         "p5": 1261,
         "p10": 1500,
-        "p25": 2041,
-        "p33": 2426,
+        "p25": 2035,
+        "p33": 2427,
         "p50": 3148,
         "p75": 4626,
         "p90": 6018,
-        "n": 1226,
-        "mean": 3562.5
+        "n": 1230,
+        "mean": 3561.3
       },
       "fn_defs": {
         "p5": 0,
@@ -63,24 +63,24 @@
         "p25": 7,
         "p33": 9,
         "p50": 12,
-        "p75": 20,
+        "p75": 21,
         "p90": 36,
-        "n": 1226,
-        "mean": 16.1
+        "n": 1230,
+        "mean": 16.2
       }
     },
     "walked_rewrite": {
-      "n": 410,
+      "n": 414,
       "cjk": {
         "p5": 1672,
-        "p10": 2020,
-        "p25": 3110,
-        "p33": 3692,
+        "p10": 2019,
+        "p25": 3097,
+        "p33": 3684,
         "p50": 4649,
-        "p75": 6082,
+        "p75": 6046,
         "p90": 7386,
-        "n": 410,
-        "mean": 4789.4
+        "n": 414,
+        "mean": 4777.3
       },
       "fn_defs": {
         "p5": 5,
@@ -90,21 +90,21 @@
         "p50": 22,
         "p75": 36,
         "p90": 54,
-        "n": 410,
+        "n": 414,
         "mean": 26.6
       }
     },
     "no_evidence": {
-      "n": 647,
+      "n": 649,
       "cjk": {
         "p5": 1216,
         "p10": 1381,
-        "p25": 1825,
+        "p25": 1820,
         "p33": 2035,
-        "p50": 2745,
+        "p50": 2752,
         "p75": 3842,
         "p90": 4790,
-        "n": 647,
+        "n": 649,
         "mean": 2968.3
       },
       "fn_defs": {
@@ -113,24 +113,24 @@
         "p25": 7,
         "p33": 8,
         "p50": 10,
-        "p75": 14,
+        "p75": 15,
         "p90": 21,
-        "n": 647,
+        "n": 649,
         "mean": 11.6
       }
     },
     "incubating": {
-      "n": 1091,
+      "n": 1095,
       "cjk": {
-        "p5": 1247,
-        "p10": 1462,
+        "p5": 1248,
+        "p10": 1460,
         "p25": 1972,
         "p33": 2367,
         "p50": 3164,
-        "p75": 4632,
+        "p75": 4626,
         "p90": 6026,
-        "n": 1091,
-        "mean": 3554.4
+        "n": 1095,
+        "mean": 3552.7
       },
       "fn_defs": {
         "p5": 0,
@@ -138,35 +138,35 @@
         "p25": 8,
         "p33": 9,
         "p50": 12,
-        "p75": 20,
+        "p75": 21,
         "p90": 36,
-        "n": 1091,
+        "n": 1095,
         "mean": 16.3
       }
     },
     "recent_45d": {
-      "n": 82,
+      "n": 86,
       "cjk": {
         "p5": 1059,
         "p10": 1141,
-        "p25": 1556,
+        "p25": 1635,
         "p33": 2000,
-        "p50": 2559,
+        "p50": 2630,
         "p75": 3955,
-        "p90": 5109,
-        "n": 82,
-        "mean": 2971.4
+        "p90": 4997,
+        "n": 86,
+        "mean": 2982.3
       },
       "fn_defs": {
         "p5": 1,
         "p10": 1,
         "p25": 3,
-        "p33": 5,
+        "p33": 6,
         "p50": 11,
-        "p75": 17,
+        "p75": 19,
         "p90": 32,
-        "n": 82,
-        "mean": 14.8
+        "n": 86,
+        "mean": 15.3
       }
     }
   },
@@ -276,17 +276,6 @@
     ],
     "D": [
       {
-        "path": "knowledge/People/魏哲家.md",
-        "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1322、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 1322,
-        "fn": 5
-      },
-      {
         "path": "knowledge/People/陳樹菊.md",
         "title": "陳樹菊：一個台東菜販，用五十年菜錢捐出數千萬的慈善人生",
         "category": "People",
@@ -296,6 +285,17 @@
         "cover": "none",
         "cjk": 1504,
         "fn": 13
+      },
+      {
+        "path": "knowledge/People/魏哲家.md",
+        "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": "thin",
+        "reason": "3 軸弱：字數 1322、腳註 5、零媒體",
+        "cover": "none",
+        "cjk": 1322,
+        "fn": 5
       },
       {
         "path": "knowledge/Art/EEWH綠建築標章.md",
@@ -2140,10 +2140,10 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "4 軸弱：字數 2269、腳註 6、零媒體、段落 47 段／中位 44 字",
+        "reason": "3 軸弱：字數 1404、零媒體、段落 26 段／中位 46 字",
         "cover": "none",
-        "cjk": 2269,
-        "fn": 6
+        "cjk": 1404,
+        "fn": 8
       },
       {
         "path": "knowledge/People/鍾理和.md",
@@ -2569,10 +2569,10 @@
         "category": "Technology",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "4 軸弱：字數 2145、腳註 0、零媒體、段落 45 段／中位 47 字",
+        "reason": "4 軸弱：字數 2340、腳註 1、零媒體、段落 44 段／中位 46 字",
         "cover": "none",
-        "cjk": 2145,
-        "fn": 0
+        "cjk": 2340,
+        "fn": 1
       },
       {
         "path": "knowledge/Technology/台灣Game-Jam社群.md",
@@ -2684,7 +2684,6 @@
     "knowledge/Politics/歡樂無法黨.md",
     "knowledge/Society/電網韌性.md",
     "knowledge/Technology/超級電腦.md",
-    "knowledge/People/Ceylan.md",
     "knowledge/Art/歌仔戲.md",
     "knowledge/Art/總統府.md",
     "knowledge/Culture/原住民織布.md",
@@ -2747,6 +2746,7 @@
     "knowledge/Lifestyle/電線桿與變電箱.md",
     "knowledge/Nature/台灣白海豚.md",
     "knowledge/People/3度C.md",
+    "knowledge/People/Ceylan.md",
     "knowledge/People/Cheap.md",
     "knowledge/People/丁日昌.md",
     "knowledge/People/八炯.md",
@@ -2785,14 +2785,15 @@
     "knowledge/Technology/台灣顯示器產業.md",
     "knowledge/Technology/地震預警系統.md",
     "knowledge/Technology/報禁解除.md",
-    "knowledge/People/魏哲家.md",
     "knowledge/People/陳樹菊.md",
-    "knowledge/Politics/議員制度.md",
-    "knowledge/Society/台灣的道德課去哪了.md",
-    "knowledge/People/徐巧芯.md",
-    "knowledge/People/唐新民.md",
-    "knowledge/Technology/雪山隧道.md",
     "knowledge/Geography/台灣五大地形與地理結構.md",
+    "knowledge/Politics/議員制度.md",
+    "knowledge/People/魏哲家.md",
+    "knowledge/People/田馥甄.md",
+    "knowledge/Society/台灣邦交國與國際外交.md",
+    "knowledge/Society/台灣的道德課去哪了.md",
+    "knowledge/Technology/雪山隧道.md",
+    "knowledge/People/徐巧芯.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/台灣官方網站資源重寫.md",
@@ -2859,7 +2860,6 @@
     "knowledge/Culture/台灣吧.md",
     "knowledge/Culture/台灣外來語與語言接觸.md",
     "knowledge/Culture/台灣婚喪喜慶與人生禮俗.md",
-    "knowledge/Culture/台灣宗教與寺廟文化.md",
     "knowledge/Culture/台灣廟會與陣頭文化.md",
     "knowledge/Culture/台灣教會公報.md",
     "knowledge/Culture/台灣文化創意園區發展.md",
@@ -3078,6 +3078,7 @@
     "knowledge/History/三峽老街.md",
     "knowledge/History/中正紀念堂.md",
     "knowledge/History/九二一集集地震.md",
+    "knowledge/History/兩蔣國喪.md",
     "knowledge/History/八仙塵爆.md",
     "knowledge/History/動保.md",
     "knowledge/History/台灣出國史.md",
@@ -3222,6 +3223,7 @@
     "knowledge/People/呂捷.md",
     "knowledge/People/周子瑜.md",
     "knowledge/People/周杰倫.md",
+    "knowledge/People/唐新民.md",
     "knowledge/People/嚴長壽.md",
     "knowledge/People/壞特.md",
     "knowledge/People/多米多羅.md",
@@ -3301,7 +3303,6 @@
     "knowledge/People/王小棣.md",
     "knowledge/People/王建民.md",
     "knowledge/People/王永慶.md",
-    "knowledge/People/田馥甄.md",
     "knowledge/People/白先勇.md",
     "knowledge/People/盧廣仲.md",
     "knowledge/People/盧彥勳.md",
@@ -3449,7 +3450,6 @@
     "knowledge/Society/台灣與亞運.md",
     "knowledge/Society/台灣與立陶宛.md",
     "knowledge/Society/台灣補習班文化.md",
-    "knowledge/Society/台灣邦交國與國際外交.md",
     "knowledge/Society/台灣長期照顧制度發展.md",
     "knowledge/Society/台灣電視分級制度.md",
     "knowledge/Society/台灣青年的生涯迷航.md",
@@ -3462,6 +3462,7 @@
     "knowledge/Society/心理健康與自殺防治.md",
     "knowledge/Society/想想論壇.md",
     "knowledge/Society/技職教育.md",
+    "knowledge/Society/換中國身分證.md",
     "knowledge/Society/教育制度與升學文化.md",
     "knowledge/Society/早餐店阿姨與社區情報網.md",
     "knowledge/Society/檳榔.md",
@@ -3495,6 +3496,7 @@
     "knowledge/Technology/TAIDE.md",
     "knowledge/Technology/TAIHU.md",
     "knowledge/Technology/Threads在台灣.md",
+    "knowledge/Technology/ai-generated-video.md",
     "knowledge/Technology/不入地窖焉能睡覺.md",
     "knowledge/Technology/傳奇網路與台灣線上遊戲出海.md",
     "knowledge/Technology/台灣5G網路建設與數位轉型.md",
@@ -4454,13 +4456,13 @@
       "f": 0
     },
     "knowledge/Culture/台灣宗教與寺廟文化.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 6,
+      "il": 6,
       "ir": 0,
-      "m": 0,
-      "d": 0,
+      "m": 3,
+      "d": 2,
       "f": 0
     },
     "knowledge/Culture/台灣廟會與陣頭文化.md": {
@@ -8283,6 +8285,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/兩蔣國喪.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/History/八仙塵爆.md": {
       "c": "none",
       "cr": false,
@@ -8859,8 +8871,8 @@
       "i": 0,
       "il": 0,
       "ir": 0,
-      "m": 0,
-      "d": 0,
+      "m": 4,
+      "d": 4,
       "f": 0
     },
     "knowledge/History/瘧疾根除.md": {
@@ -13179,8 +13191,8 @@
       "i": 2,
       "il": 0,
       "ir": 2,
-      "m": 0,
-      "d": 0,
+      "m": 2,
+      "d": 2,
       "f": 0
     },
     "knowledge/People/陳文郁.md": {
@@ -14733,6 +14745,26 @@
       "d": 2,
       "f": 0
     },
+    "knowledge/Society/把法律當程式碼.md": {
+      "c": "local",
+      "cr": true,
+      "i": 5,
+      "il": 5,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/Society/換中國身分證.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Society/教育制度與升學文化.md": {
       "c": "none",
       "cr": false,
@@ -15273,6 +15305,16 @@
       "d": 2,
       "f": 0
     },
+    "knowledge/Technology/ai-generated-video.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Technology/justfont與台灣字體發展.md": {
       "c": "local",
       "cr": true,
@@ -15789,8 +15831,8 @@
       "i": 0,
       "il": 0,
       "ir": 0,
-      "m": 0,
-      "d": 0,
+      "m": 2,
+      "d": 2,
       "f": 0
     },
     "knowledge/Technology/赤燭遊戲.md": {

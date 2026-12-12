@@ -1,8 +1,8 @@
 {
   "version": "ssot-1.0",
-  "timestamp": "2026-12-11T22:06:44Z",
-  "total": 1237,
-  "flagged": 769,
+  "timestamp": "2026-12-12T22:08:40Z",
+  "total": 1241,
+  "flagged": 772,
   "files": [
     {
       "file": "music/台灣KTV文化.md",
@@ -436,8 +436,8 @@
     },
     {
       "file": "technology/AI人工智慧產業.md",
-      "score": 6,
-      "reasons": "年份僅0個; 塑膠句1個; 英式短句開場4處; 首先其次三件套"
+      "score": 4,
+      "reasons": "年份3個; 塑膠句1個; 英式短句開場4處; 首先其次三件套"
     },
     {
       "file": "technology/均一教育平台.md",
@@ -592,7 +592,7 @@
     {
       "file": "technology/台灣機器人產業.md",
       "score": 6,
-      "reasons": "未人工審核; 連續bullet5行; 塑膠句1個; 分號5個; 英式短句開場6處"
+      "reasons": "未人工審核; 連續bullet5行; 塑膠句1個; 分號6個; 英式短句開場6處"
     },
     {
       "file": "technology/雷亞遊戲.md",
@@ -1071,8 +1071,8 @@
     },
     {
       "file": "society/電網韌性.md",
-      "score": 6,
-      "reasons": "空洞詞11個; 未人工審核; 塑膠句2個; 分號12個"
+      "score": 7,
+      "reasons": "空洞詞11個; 未人工審核; 塑膠句2個; 分號12個; 稀薄段落×1"
     },
     {
       "file": "society/台灣人工生殖.md",
@@ -1093,6 +1093,11 @@
       "file": "society/社區大學黃武雄.md",
       "score": 4,
       "reasons": "未人工審核; 塑膠句3個; 英式短句開場3處"
+    },
+    {
+      "file": "society/換中國身分證.md",
+      "score": 6,
+      "reasons": "未人工審核; 分號11個; 英式短句開場3處; 稀薄段落×3"
     },
     {
       "file": "society/台灣少子化危機.md",
@@ -1521,8 +1526,8 @@
     },
     {
       "file": "about/緣起故事.md",
-      "score": 7,
-      "reasons": "僅1個URL; 未人工審核; 套路結尾; 稀薄段落×2; 無腳註"
+      "score": 12,
+      "reasons": "bullet密度24%; 僅1個URL; 未人工審核; 連續bullet26行; 套路結尾; 後段清單堆砌68%; 稀薄段落×3; 無腳註"
     },
     {
       "file": "about/為什麼台灣需要自己的知識庫.md",
@@ -2510,6 +2515,11 @@
       "reasons": "年份3個; 未人工審核; 塑膠句4個; 英式短句開場3處; 稀薄段落×1"
     },
     {
+      "file": "people/鈕承澤.md",
+      "score": 6,
+      "reasons": "年份僅0個; 未人工審核; 稀薄段落×5"
+    },
+    {
       "file": "people/廖鴻基.md",
       "score": 4,
       "reasons": "未人工審核; 塑膠句1個; 稀薄段落×4"
@@ -3093,6 +3103,11 @@
       "file": "history/台灣白色恐怖.md",
       "score": 5,
       "reasons": "未人工審核; 塑膠句1個; 英式短句開場3處; 套路結尾"
+    },
+    {
+      "file": "history/兩蔣國喪.md",
+      "score": 4,
+      "reasons": "未人工審核; 分號5個; 稀薄段落×6"
     },
     {
       "file": "history/嘉義農林.md",

@@ -1,8 +1,188 @@
 {
-  "_generated": "2026-12-11T22:06:37.938Z",
+  "_generated": "2026-12-12T22:08:35.294Z",
   "perLang": 30,
   "byLang": {
     "zh-TW": [
+      {
+        "title": "鈕承澤",
+        "desc": "1966 年生於台北的鈕承澤，9 歲踏進演藝圈，少年時主演《小畢的故事》《風櫃來的人》，後來轉任導演，2010 年的《艋舺》票房破 2 億元。2018 年他因性侵劇組女性工作人員遭提告，2021 年判刑 4 年定讞入監，2025 年 1 月假釋出獄。",
+        "category": "people",
+        "href": "/people/%E9%88%95%E6%89%BF%E6%BE%A4",
+        "date": "2026-12-13T02:55:35+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "牡丹社事件：石門峽谷下的文明碰撞與主權覺醒",
+        "desc": "1874年，一場由海難引發的軍事行動，讓台灣南端的石門峽谷成為近代東亞格局的震央。這不僅是日本帝國擴張的試金石，更是清廷從邊陲防禦轉向積極治理的命運轉捩點。",
+        "category": "history",
+        "href": "/history/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6",
+        "date": "2026-12-12T20:45:06+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "台灣邦交國與國際外交：12 個邦交、113 個館處、177 國免簽（2026）",
+        "desc": "2024 年 1 月 15 日，賴清德當選總統後 48 小時，諾魯宣布斷交，邦交國從 13 變 12。但同一年台灣有 113 個駐外館處、護照可去 177 個國家、台積電生產全球 90% 先進晶片、歐洲議會以 432:60:71 通過反對中國扭曲聯大第 2758 號決議。紙上承認在收縮，影子網路在擴張，國際法詮釋戰正在翻轉。",
+        "category": "society",
+        "href": "/society/%E5%8F%B0%E7%81%A3%E9%82%A6%E4%BA%A4%E5%9C%8B%E8%88%87%E5%9C%8B%E9%9A%9B%E5%A4%96%E4%BA%A4",
+        "date": "2026-12-12T20:45:04+08:00",
+        "readingTime": 16,
+        "image": ""
+      },
+      {
+        "title": "台灣宗教信仰：在恐懼裡長出的信仰帝國",
+        "desc": "全世界廟宇密度最高、宗教自由排名亞洲第二的島嶼，民間並稱的兩大信仰——王爺與媽祖——歷史起源都跟瘟疫和死亡有關。從 17 世紀軍事移民帶神像渡黑水溝，到 2025 年自由度報告的 94 分；從 1953 一貫道被查禁、1987 解嚴第一個合法化，到四大佛教山頭跟長老教會在政教關係上各走各的路——台灣的信仰不在經文裡，在轉角的香火中。",
+        "category": "culture",
+        "href": "/culture/%E5%8F%B0%E7%81%A3%E5%AE%97%E6%95%99%E8%88%87%E5%AF%BA%E5%BB%9F%E6%96%87%E5%8C%96",
+        "date": "2026-12-12T16:37:31+08:00",
+        "readingTime": 22,
+        "image": "/article-images/culture/dalongdong-baoan-temple-sanchuan-hall-2017.webp"
+      },
+      {
+        "title": "把法律當程式碼：民法第 1053 條的「前條」，和八千部法規裡幾百處指錯地方的引用",
+        "desc": "2026 年 12 月 12 日凌晨，Ian Hsiao 公開一份用 Lean 與 AI 掃過全國法規的清單：民法第 1053 條寫的「前條」，現在指到 2009 年才插進來、沒有分款的第 1052-1 條。修法的規矩替授權的子法寫明了原則上六個月的期限，引用到被改條文的其他法規，規定裡沒有要求逐一列出來。條文開放到局外人也查得出這些引用，清單公開不到半天，就有人對這個專案的程式送來一份修正。",
+        "category": "society",
+        "href": "/society/%E6%8A%8A%E6%B3%95%E5%BE%8B%E7%95%B6%E7%A8%8B%E5%BC%8F%E7%A2%BC",
+        "date": "2026-12-12T16:18:12+08:00",
+        "readingTime": 15,
+        "image": "/article-images/society/law-legislative-yuan-hall-2024.jpg"
+      },
+      {
+        "title": "蕃薯藤：從獨台會案到小蕃薯寶寶，一個本土搜尋引擎的理想與幻滅",
+        "desc": "1994年，陳正然與一群社運青年創立蕃薯藤，打造台灣首個全球資訊網與華文搜尋引擎，並以「小蕃薯寶寶」深植世代記憶。然而，面對網路泡沫與國際巨頭競爭，這份源於社會關懷的理想，最終仍難敵商業現實，於2006年黯然退場。這不僅是台灣網路發展的縮影，更是一場理想與商業現實的深刻對話。",
+        "category": "technology",
+        "href": "/technology/%E8%95%83%E8%96%AF%E8%97%A4",
+        "date": "2026-12-12T14:43:41+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "陳思宏：從永靖逃到柏林，卻一直被故鄉追上的作家",
+        "desc": "一九七六年生於彰化永靖的農家，家中排行第九，上有七個姊姊與一個哥哥。輔仁大學英文系與台大戲劇學研究所畢業，二○○四年以電視台特派員身分前往柏林，把寫作、翻譯與表演帶進歐洲歲月。二○一九年出版的《鬼地方》以永靖為核心地景，獲台灣文學金典獎與金鼎獎，英譯本入選《紐約時報》秋季書單，售出十二種語言版權。他一面逃離故鄉，一面把永靖、家庭、性別與身體寫進小說。",
+        "category": "people",
+        "href": "/people/%E9%99%B3%E6%80%9D%E5%AE%8F",
+        "date": "2026-12-12T14:43:41+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "電網韌性：停電之後，誰能先恢復城市",
+        "desc": "2017 年 815 與 2022 年 303 大停電，讓台灣看見電網真正脆弱的地方不只在發電量，而在集中化的節點、操作程序、輸配電設備與地方復原能力。當電力成為醫療、交通、通訊與產業的共同底座，韌性就不只是台電的工程問題，而是整座城市如何在失去電力後重新開始。",
+        "category": "society",
+        "href": "/society/%E9%9B%BB%E7%B6%B2%E9%9F%8C%E6%80%A7",
+        "date": "2026-12-12T14:43:41+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "苯駢芘食安事件：知情19天才通報，1,322家店最後才被算進帳",
+        "desc": "法定上限 2.0 微克，中聯油脂那批大豆沙拉油驗出 8.1 微克，超標約四倍。2026 年 7 月，苯駢芘這個念不出來的化學名詞變成全民翻發票的動作，1,322 家下游店家被要求先下架。食安法要求業者發現危害「應即」通報，卻沒定義什麼叫發現：中聯 6 月 11 日知情、6 月 30 日才通報，那 19 天法律上很難判它逾期。一個月後，修法草案把 24 小時寫了進去。",
+        "category": "society",
+        "href": "/society/%E8%8B%AF%E9%A7%A2%E8%8A%98%E9%A3%9F%E5%AE%89%E4%BA%8B%E4%BB%B6",
+        "date": "2026-12-12T14:34:28+08:00",
+        "readingTime": 15,
+        "image": "/article-images/society/soybean-oil-meal-beans-2013.webp"
+      },
+      {
+        "title": "醫療法：機構規範與市場拉扯的四十年",
+        "desc": "1986 年 11 月公布的這部法律，管的不是醫師個人、不是健保給付，是醫院與醫療法人怎麼存在。四十年三次關鍵修法：2004 年引入醫療法人制度，2017 年第 82 條以雙重要件縮限醫師刑責，2026 年 5 月 8 日三讀把三班護病比寫進法、違者最高停業一年。但 83% 醫院與 74% 病床屬私立，領照 31.5 萬人臨床只剩 19.9 萬雙手；法律寫得出「一個護理師最多顧幾床」，寫不出有沒有那個護理師。",
+        "category": "society",
+        "href": "/society/%E9%86%AB%E7%99%82%E6%B3%95",
+        "date": "2026-12-12T14:34:26+08:00",
+        "readingTime": 18,
+        "image": "/article-images/society/ntu-hospital-pond-2011.webp"
+      },
+      {
+        "title": "台灣原住民族教育與語言復振的交界：小學護得住，中學接不住",
+        "desc": "2012 年屏東泰武國小的排灣族老師查馬克·法拉屋樂用錄音筆從耆老口中採集古謠，率領孩子唱進金曲獎。2017 年《原住民族語言發展法》把族語升格為國家語言。2019 年《原住民族教育法》寫入「十年達標」的教師比例條文。國小階段的原住民族實驗學校從 25 所增加到 38 所。但上了國中之後，整個系統塌陷：全台灣原住民族實驗中學只有 6 所，大專原住民學生粗在學率 56.3%，比一般生少了 35.3 個百分點。查馬克 2021 年病逝，享年 42 歲。小學護得住，中學接不住。斷層還在那裡。",
+        "category": "society",
+        "href": "/society/%E5%8F%B0%E7%81%A3%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E6%95%99%E8%82%B2%E8%88%87%E8%AA%9E%E8%A8%80%E5%BE%A9%E6%8C%AF%E7%9A%84%E4%BA%A4%E7%95%8C",
+        "date": "2026-12-12T14:34:24+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "換中國身分證：福建落戶招攬、兩岸條例與被註銷的 132 人",
+        "desc": "2024 年 12 月，八炯與陳柏源的紀錄片拍到招攬者說，台灣人辦中國身分證還能保留台灣證件、向銀行貸款。2026 年 12 月，自述臥底代辦集團約兩年的化妝師施芊妘指稱，申辦人要簽本票、貸款被抽走七成，案情仍在查辦。陸委會公布，2025 年以來已有 132 人因持有中國身分證、定居證或一次性中國護照被註銷台灣身分。",
+        "category": "society",
+        "href": "/society/%E6%8F%9B%E4%B8%AD%E5%9C%8B%E8%BA%AB%E5%88%86%E8%AD%89",
+        "date": "2026-12-12T11:40:31+08:00",
+        "readingTime": 14,
+        "image": ""
+      },
+      {
+        "title": "蔣介石與蔣經國的國喪：治喪大員、黑白電視，與暫厝至今的兩具靈柩",
+        "desc": "1975 年 4 月 5 日蔣介石病逝，嚴家淦繼任後特派 21 名大員治喪，軍公教綴配喪章一個月，娛樂場所停業，電視改播黑白。1988 年 1 月蔣經國病逝，行政院宣布國喪 30 日，電視再度轉為黑白。兩場國喪裡，有被要求在路旁跪迎的學生，也有自發跪拜慟哭的民眾。兩具靈柩都暫厝桃園大溪，五指山蓋好的墓園至今沒有用上。",
+        "category": "history",
+        "href": "/history/%E5%85%A9%E8%94%A3%E5%9C%8B%E5%96%AA",
+        "date": "2026-12-12T11:40:29+08:00",
+        "readingTime": 11,
+        "image": ""
+      },
+      {
+        "title": "台灣的 AI 深偽影片：假音檔求刑 1 年，換臉色情片促成修法",
+        "desc": "2026 年 10 月 30 日凌晨，一支用 AI 仿造沈伯洋聲音、指他收軍購回扣的影片在臉書流傳，把它轉貼到 Threads 的男子三週後被依選罷法起訴、求刑 1 年。往前追，YouTuber 小玉的換臉色情片讓刑法在 2023 年增訂不實性影像罪，2024 年大選也出現賴清德、習近平與郭台銘的假影音。法律接住了轉貼的人，最早做出影片的帳號卻常查不到。",
+        "category": "technology",
+        "href": "/technology/ai-generated-video",
+        "date": "2026-12-12T11:15:27+08:00",
+        "readingTime": 7,
+        "image": ""
+      },
+      {
+        "title": "台灣的 AI 日常——當人工智慧走進街頭巷尾",
+        "desc": "社區診所裡，醫師 25 秒完成過去要 20 分鐘的糖尿病風險評估；超商店長 3 分鐘搞定昔日 15 分鐘的鮮食訂購；LINE 上回覆客服問題的，往往不是人。台灣人每天與 AI 互動十幾次，卻很少意識到這件事。從部署到約兩萬間基層診所的 AI-on-DM、月活躍 2,200 萬的 LINE，到無人機農噴與因材網，AI 沿著既有的生活基礎設施，由下而上長成一座 AI 島。",
+        "category": "technology",
+        "href": "/technology/%E5%8F%B0%E7%81%A3AI%E6%97%A5%E5%B8%B8",
+        "date": "2026-12-12T11:10:24+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "台灣人工智慧學校：那通沒打完的電話，跟一萬名 AI 工程師",
+        "desc": "2020 年 3 月 27 日，陳昇瑋慎重打電話給天下雜誌主編：他想開一種免費的全民程式課。兩天後他直排輪跌倒，13 天後不治，44 歲。他過世時，自己 2018 年創辦的台灣人工智慧學校（AIA）已訓練超過 6,000 人。同期科技部「AI 小國大戰略」喊 5 年 160 億，他靠台塑、奇美、英業達等六家企業 1.8 億民間募資自己開了學校。八年後校友破萬。AIA 是台灣產業升級裡，最不像台灣的一塊拼圖。",
+        "category": "technology",
+        "href": "/technology/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%AD%B8%E6%A0%A1",
+        "date": "2026-12-12T11:10:24+08:00",
+        "readingTime": 18,
+        "image": "/article-images/technology/taiwan-ai-academy-chen-shengwei-portrait-2018.webp"
+      },
+      {
+        "title": "台灣機器人產業",
+        "desc": "半導體世界第一的島嶼，為什麼在機器人時代要「補課」？從 2026 年 NCAIR 揭幕，回看台灣精密機械的奇蹟與盲點。",
+        "category": "technology",
+        "href": "/technology/%E5%8F%B0%E7%81%A3%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%94%A2%E6%A5%AD",
+        "date": "2026-12-12T11:10:24+08:00",
+        "readingTime": 13,
+        "image": ""
+      },
+      {
+        "title": "台灣人工智慧發展與未來策略：硬體入場券拿到了，下一場仗在哪",
+        "desc": "2024 年 10 月 8 日諾貝爾物理頒給 Hopfield 與 Hinton，隔天化學頒給 AlphaFold 三人。同年 5 月 29 日，黃仁勳在台北寧夏夜市跟張忠謀吃蚵仔煎。台灣製造了全球 90% 的 AI 伺服器、72% 的先進晶圓，卻在 42 年神經網路與 50 年蛋白質摺疊難題的解答裡缺席。從 PTT 創辦人杜奕瑾的 Taiwan AI Labs 到國科會押注的繁中 LLM 模型 TAIDE，這座島只當代工廠還夠嗎？",
+        "category": "technology",
+        "href": "/technology/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E7%99%BC%E5%B1%95%E8%88%87%E6%9C%AA%E4%BE%86%E7%AD%96%E7%95%A5",
+        "date": "2026-12-12T11:10:02+08:00",
+        "readingTime": 18,
+        "image": "/article-images/technology/alphafold-cbln1-structure-2025.webp"
+      },
+      {
+        "title": "AI島國的崛起：台灣人工智慧的政策架構",
+        "desc": "從AlphaGo震撼到生成式AI浪潮，台灣如何以「小國大戰略」在人工智慧領域找到獨特定位",
+        "category": "technology",
+        "href": "/technology/AI%E7%99%BC%E5%B1%95",
+        "date": "2026-12-12T11:09:10+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "AI人工智慧產業",
+        "desc": "2024 年 AI 加速器已占台積電營收接近 15%，NVIDIA、AMD 的 AI 晶片多由台積電代工。但從「幫別人做晶片」到「自己用 AI」，路並不好走：行政院推出擴算力、鏈場域、引人才、展應用四大策略，仍有七成企業未真正導入 AI。從雲象的病理影像判讀到台達電的 AI 品質檢測，台灣正憑硬軟整合與垂直應用尋找定位，同時面對人才爭奪與中美科技戰的考驗。",
+        "category": "technology",
+        "href": "/technology/AI%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E7%94%A2%E6%A5%AD",
+        "date": "2026-12-12T11:08:59+08:00",
+        "readingTime": null,
+        "image": ""
+      },
       {
         "title": "AI隱私與個資：資料離開本人之後，權力去了哪裡",
         "desc": "從 2005 年大法官擋下身分證強制按指紋，到 2018 年 8,700 萬人的 Facebook 資料被拿去推算人格，再到 AI 代理握著信箱與付款權限替人辦事，個人資料的歷史是一條控制權不斷外移的曲線。國家、平台、模型與代理輪流接手，台灣夾在歐盟的權利、美國的市場與中國的國家治理之間，問題始終相同，資料離開本人之後，誰還能替本人說不。",
@@ -92,189 +272,54 @@
         "date": "2026-12-12T01:52:37+08:00",
         "readingTime": 13,
         "image": ""
-      },
-      {
-        "title": "85度C：從永和夜市三角窗，到一杯咖啡引發的兩岸風暴",
-        "desc": "2004年7月，永和樂華夜市的三角窗開出一家咖啡蛋糕店，35元的咖啡配上五星級飯店的蛋糕，六年開出479家門市，2010年掛牌上市。2018年它因為一杯咖啡被夾在兩岸之間，中國門市當時約589家；到2025年底，中國剩311家，美國則成了它最大的營收來源。",
-        "category": "economy",
-        "href": "/economy/85%E5%BA%A6C",
-        "date": "2026-12-12T01:52:35+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "環狀線：名叫環狀，至今還是一條弧線",
-        "desc": "2020 年 1 月 31 日，黃色列車從大坪林出發，跨過新店溪，沿著中和、板橋與新莊的高架橋一路向北，15.4 公里、14 座車站全在新北市境內，營運權後來從台北捷運公司移交新北捷運公司。2024 年地震曾把這條弧線從板橋與中和之間折斷，逾 250 天後才接回來。南環、北環與東環仍在地下施工，這條以環為名的路線，至今仍是一條沒有閉合的弧線。",
-        "category": "geography",
-        "href": "/geography/%E5%8C%97%E6%8D%B7%E7%92%B0%E7%8B%80%E7%B7%9A",
-        "date": "2026-12-12T01:47:21+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
-        "title": "中和新蘆線：三條線拼成一條線，機廠啟用那年，線已經通車23年",
-        "desc": "1998年12月24日，中和線從古亭通到南勢角，橘線只有5站。2012年9月30日東門站通車，中和、新莊、蘆洲三條線接成一條線。2013年6月29日迴龍段通車，26站、31.5公里全線貫通。新莊機廠因為樂生療養院的保存爭議，直到2021年才啟用，一條線蓋了23年才算蓋完。",
-        "category": "geography",
-        "href": "/geography/%E4%B8%AD%E5%92%8C%E6%96%B0%E8%98%86%E7%B7%9A",
-        "date": "2026-12-12T01:47:19+08:00",
-        "readingTime": 14,
-        "image": ""
-      },
-      {
-        "title": "松山新店線：借住紅線15年，才等到自己的名字",
-        "desc": "1999年11月11日，新店線通車，但它沒有自己的北端，列車借淡水線的軌道跑淡水到新店，一借就是15年。2014年11月15日，松山線通車，綠線才有了自己的兩端。從饒河夜市到碧潭吊橋，從台大到小巨蛋，這條線等了15年，才等到自己的名字。",
-        "category": "geography",
-        "href": "/geography/%E6%9D%BE%E5%B1%B1%E6%96%B0%E5%BA%97%E7%B7%9A",
-        "date": "2026-12-12T01:47:17+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
-        "title": "淡水信義線：一條線換過三次名字，最後才變成紅線",
-        "desc": "1901年，台鐵淡水線通車，蒸汽火車從台北開到淡水。1988年，鐵路停駛，改建捷運。1997年淡水線通車，先後跟中和線、新店線直通，台北人坐了15年的淡水到新店。2014年松山線通車那天，淡水到新店的列車開出最後一班，紅線才正式變成淡水到象山。2026年8月30日，東延段通車，終點再往東推到廣慈／奉天宮。",
-        "category": "geography",
-        "href": "/geography/%E6%B7%A1%E6%B0%B4%E4%BF%A1%E7%BE%A9%E7%B7%9A",
-        "date": "2026-12-12T01:47:15+08:00",
-        "readingTime": 16,
-        "image": ""
-      },
-      {
-        "title": "大里杙老街：一根繫船的木樁，繫住台灣第六大街市",
-        "desc": "清代，大里溪河面寬一公里，竹筏到碼頭必須繫在岸邊的小木樁上，那根木樁叫杙，大里杙因此得名。一府二鹿三艋舺四竹塹五諸羅六大里杙，這條老街曾是全台灣第六繁華的市街。1786年林爽文在這裡起事，市街在戰火中幾乎全毀；地方相傳，清廷後來還遷了福興宮、造了九隻土牛來破風水。",
-        "category": "geography",
-        "href": "/geography/%E5%A4%A7%E9%87%8C%E6%9D%99%E8%80%81%E8%A1%97",
-        "date": "2026-12-12T01:43:58+08:00",
-        "readingTime": 13,
-        "image": ""
-      },
-      {
-        "title": "豐原：葫蘆墩的水圳養出糕餅之鄉，漆器曾經一年外銷七億",
-        "desc": "1732年，張達京與岸裡社訂下割地換水的墾約，開鑿葫蘆墩圳，大甲溪的水灌出中部最富庶的平原。1920年，這裡以豐葦之原為名改叫豐原，1950年成為台中縣縣治。八仙山的木材養出漆器，1970年代一年外銷七八億，九成產自豐原；陳允寶泉第三代陳增雄把狀元餅縮小，研發出蛋黃酥。",
-        "category": "geography",
-        "href": "/geography/%E8%B1%90%E5%8E%9F",
-        "date": "2026-12-12T01:42:26+08:00",
-        "readingTime": 13,
-        "image": ""
-      },
-      {
-        "title": "烏日：從湖日港的半路店，到高鐵站旁的成功嶺",
-        "desc": "清代，塗葛崛港進來的米糧在湖日港集貨，轉陸路運往台中、大里，商人在卸貨與上貨之間歇腳，湖日港叫半路店。1908年鐵路通車，港口沒落，烏日變成鐵路邊的庄。高鐵通車之後，烏日又一次變成旅人經過的地方，只是這次經過的是全台灣。",
-        "category": "geography",
-        "href": "/geography/%E7%83%8F%E6%97%A5",
-        "date": "2026-12-12T01:40:52+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "圓山動物園：72年的動物園，搬家那天全台北都出來送行",
-        "desc": "1914年，日本人大江氏在圓山公園開了一座私人動物園，兩年後變成官營，是台灣第一座大型動物園，也是戰前日本五大官營動物園之一。戰爭末期，猛獸被處死，動物園休園。戰後，林旺從緬甸戰場來到圓山，成了全台灣最有名的大象。1986年9月14日，20輛動物專車從圓山出發，數十萬人夾道歡送，動物園搬到木柵，圓山時代結束。",
-        "category": "history",
-        "href": "/history/%E5%9C%93%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
-        "date": "2026-12-12T01:38:48+08:00",
-        "readingTime": 13,
-        "image": ""
-      },
-      {
-        "title": "台灣人工智慧發展與未來策略：硬體入場券拿到了，下一場仗在哪",
-        "desc": "2024 年 10 月 8 日諾貝爾物理頒給 Hopfield 與 Hinton，隔天化學頒給 AlphaFold 三人。同年 5 月 29 日，黃仁勳在台北寧夏夜市跟張忠謀吃蚵仔煎。台灣製造了全球 90% 的 AI 伺服器、72% 的先進晶圓，卻在 42 年神經網路與 50 年蛋白質摺疊難題的解答裡缺席。從 PTT 創辦人杜奕瑾的 Taiwan AI Labs 到國科會押注的繁中 LLM 模型 TAIDE，這座島只當代工廠還夠嗎？",
-        "category": "technology",
-        "href": "/technology/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E7%99%BC%E5%B1%95%E8%88%87%E6%9C%AA%E4%BE%86%E7%AD%96%E7%95%A5",
-        "date": "2026-12-12T01:38:06+08:00",
-        "readingTime": 18,
-        "image": "/article-images/technology/alphafold-cbln1-structure-2025.webp"
-      },
-      {
-        "title": "台灣超級電腦：會造全世界最快的晶片，卻差點沒有自己的算力",
-        "desc": "2018年5月，台灣杉一號在10坪大的機房裡啟用，算力1.33 PFLOPS，擠進全球前百大。七個月後，台灣杉二號以9 PFLOPS衝到第20名。七年後晶創26的Nano 4走到81.5 PFLOPS，台灣終於有了能練大型模型的算力，但電、人才與用途，才是下一關。",
-        "category": "technology",
-        "href": "/technology/%E8%B6%85%E7%B4%9A%E9%9B%BB%E8%85%A6",
-        "date": "2026-12-12T01:37:29+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
-        "title": "台灣人工智慧實驗室 (Taiwan AI Labs)",
-        "desc": "由「PTT之父」杜奕瑾2017年3月創立的非營利AI研究機構。與策略夥伴雅婷智慧發展企業級語言模型FedGPT，以超過600億token繁體中文語料訓練。專注智慧醫療、認知戰防制。COVID社交距離App（去中心化藍牙）。",
-        "category": "technology",
-        "href": "/technology/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%AF%A6%E9%A9%97%E5%AE%A4",
-        "date": "2026-12-12T01:36:11+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "TAIDE：70 億參數對上 1750 億，台灣為什麼還要自己做語言模型",
-        "desc": "2023 年 6 月 14 日，國科會展示台灣第一個繁體中文大型語言模型 TAIDE，只有 70 億參數，對手 ChatGPT 是 1750 億。三年過去，TAIDE 從一個 7B 模型長成神農、台語機器人、作文評閱與公文助手。它用台灣合法授權的在地資料訓練，寫台灣人習慣的中文，卻撞上算力與資料兩道牆，賭的是台灣能不能擁有自己的選擇。",
-        "category": "technology",
-        "href": "/technology/TAIDE",
-        "date": "2026-12-12T01:35:07+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "海溝遊戲：三個人做了六年的遊戲，沈伯洋玩了一晚就爆紅",
-        "desc": "2026 年 12 月 8 日晚上，沈伯洋在直播裡試玩一款台灣獨立遊戲，最高 14 萬人同時在線，隔天試玩人數翻倍。這款叫《阿雷塔》的遊戲沒有戰鬥，只有繩索、解謎與一座古老的大地，背後是三個人從 2020 年發想、做了六年的海溝遊戲，六年裡兼職、外包、一年去日本三次。",
-        "category": "technology",
-        "href": "/technology/%E6%B5%B7%E6%BA%9D%E9%81%8A%E6%88%B2",
-        "date": "2026-12-12T01:34:29+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
-        "title": "臺鵠：先找史料，再回答台灣的人文問題",
-        "desc": "2026 年 12 月，臺大跨校團隊公開臺鵠 TAIHU，讓使用者用日常語言追問台灣歷史與文化。它串接 16 個取得授權的人文資料庫，先檢索原始文獻，再生成附逐段引用的回答，讓每個答案都能回到一份史料。台灣的史料分散在不同典藏機構、各有檢索門檻，臺鵠替它們開了一個可以直接提問的入口。",
-        "category": "technology",
-        "href": "/technology/TAIHU",
-        "date": "2026-12-10T13:55:01+08:00",
-        "readingTime": 6,
-        "image": ""
-      },
-      {
-        "title": "OPEN小將：一隻把便利商店變成角色舞台的宇宙犬",
-        "desc": "2005年亮相的OPEN小將，從7-ELEVEN集點贈品與爆米花包裝走進主題門市、路跑、大氣球遊行、公益合作與跨品牌授權。當小桃與雪鈴兔波波的角色關係改變，也引發粉絲對畫風、比例與品牌記憶的爭議。本文追查官方設定、公開活動與可查證報導，分開事實與粉絲觀察。",
-        "category": "culture",
-        "href": "/culture/openchan",
-        "date": "2026-12-09T08:43:21+08:00",
-        "readingTime": 9,
-        "image": ""
-      },
-      {
-        "title": "台灣選舉與政黨政治",
-        "desc": "從中壢事件的火光到817萬張選票，台灣如何用半個世紀把投票從戒嚴工具變成全民信仰",
-        "category": "history",
-        "href": "/history/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89%E8%88%87%E6%94%BF%E9%BB%A8%E6%94%BF%E6%B2%BB",
-        "date": "2026-12-08T21:49:43+08:00",
-        "readingTime": 18,
-        "image": "/article-images/history/presidential-election-bulletin-2000.webp"
-      },
-      {
-        "title": "會客菜：一袋不能帶骨、不能帶生蔥的台灣味",
-        "desc": "接見日，家屬隔著玻璃遞進一袋菜，監所人員先秤重、再剪開、翻攪，確認沒有骨頭、沒有生蔥、沒有粉狀調味料。會客菜是台灣監所特有的飲食文化：二公斤上限、葷素禁忌、香腸雞鴨的諧音，以及 2025 年新制把米飯放回來、把糕點刪掉。這篇從土城女子看守所的規定，看一袋台灣味的重量如何同時裝著思念與風險。",
-        "category": "food",
-        "href": "/food/%E6%9C%83%E5%AE%A2%E8%8F%9C",
-        "date": "2026-12-07T20:17:07+08:00",
-        "readingTime": 9,
-        "image": ""
-      },
-      {
-        "title": "平埔族群：從「行政格式化」到西拉雅正名第 17 族的百年重生",
-        "desc": "2026 年 7 月 30 日，行政院長卓榮泰敲下議事槌，核定西拉雅族為第 17 個法定原住民族，打破長達 30 年的正名僵局。1905 年戶口調查裡登記為「熟番」的平埔族群還有 4 萬 6432 人，1950 年代卻因行政公文傳達疏漏與社會歧視，大批族人沒能在期限內完成登記，在官方文件上集體隱形，被行政系統「格式化」。另有 8 個族群仍在排隊申請核定，參政席次與教育加分的爭論才要開始。",
-        "category": "history",
-        "href": "/history/%E5%B9%B3%E5%9F%94%E6%97%8F",
-        "date": "2026-12-07T18:02:32+08:00",
-        "readingTime": 15,
-        "image": ""
-      },
-      {
-        "title": "台灣動漫文化",
-        "desc": "1979 年 10 月，華視首播國語配音版《無敵鐵金剛》，日本動畫從此成為幾個世代的成長背景，《灌籃高手》《美少女戰士》是放學後的共同記憶。1999 年一群同好在台大辦起開拓動漫祭，至今超過 40 屆、每場吸引十多萬人次。「宅」從帶貶意的詞變成中性甚至正面的文化身份，同人誌則是風險最低的練習舞台：《返校》《還願》的創作團隊不少成員有同人創作背景，看似非主流的宅文化養出了創意產業的下一代人才。",
-        "category": "culture",
-        "href": "/culture/%E5%8F%B0%E7%81%A3%E5%8B%95%E6%BC%AB%E6%96%87%E5%8C%96",
-        "date": "2026-12-07T18:02:32+08:00",
-        "readingTime": 9,
-        "image": ""
       }
     ],
     "en": [
+      {
+        "title": "Grid Resilience: After a Blackout, Who Can Restore the City First?",
+        "desc": "The 2017 \"815\" and 2022 \"303\" blackouts revealed that Taiwan's grid vulnerability lies not just in generation capacity, but in centralized nodes, operating procedures, transmission equipment, and local recovery capabilities.",
+        "category": "society",
+        "href": "/en/society/taiwan-grid-resilience",
+        "date": "2026-12-12T14:49:27+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "The Mudan Incident: Civilizational Collision and Sovereign Awakening beneath Shimen Gorge",
+        "desc": "In 1874, a military action triggered by a shipwreck made Shimen Gorge at Taiwan's southern tip the epicenter of the modern East Asian order. This was not only a touchstone for Japanese imperial expansion, but also the pivotal turning point when the Qing court shifted from frontier defense to active governance.",
+        "category": "history",
+        "href": "/en/history/mudan-incident",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "Yam: From the \"Dutaihui Case\" to Little Yam Babies—The Ideals and Disillusionment of a Local Search Engine",
+        "desc": "In 1994, Chen Cheng-ran and a group of social activists founded Yam, creating Taiwan's first World Wide Web presence and Chinese-language search engine, embedding \"Little Yam Babies\" into the memories of a generation. However, facing the dot-com bubble and competition from global giants, this vision born of social care ultimately succumbed to commercial reality, exiting the stage in 2006.",
+        "category": "technology",
+        "href": "/en/technology/yam-yam-taiwan-portal",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Indigo Dyeing: Two Centuries Later, Cultivating the Same Strobilanthes cusia",
+        "desc": "In August 1999, Chen Ching-lin guided the Sanxia Dye Workshop in producing the first blue scarf in over seventy years. From a major Qing-era export to just ten remaining households by 1940, this craft requiring patience for living bacteria now yields distinct answers in Sanxia, Miaoli, Taiping, and Chingliao: Is the goal of revival to restore a living vat of color, or to build a sellable brand?",
+        "category": "culture",
+        "href": "/en/culture/taiwan-indigo-dyeing",
+        "date": "2026-12-12T11:25:38+08:00",
+        "readingTime": null,
+        "image": "/article-images/culture/sanxia-indigo-tiedye-2020.webp"
+      },
+      {
+        "title": "Taipei's Rat Problem: From the 1896 Governor-General's Plague Order to the 2026 Dax'an Hantavirus Case",
+        "desc": "In January 2026, a septuagenarian man in Dax'an District died of hantavirus, marking Taiwan's first fatality in 25 years. But the story's true turning point was the 'ban on household kitchen waste for pig feeding' implemented that same month—when pigs stopped eating kitchen waste, rats began eating Taipei.",
+        "category": "society",
+        "href": "/en/society/taipei-rat-problem",
+        "date": "2026-12-12T11:25:38+08:00",
+        "readingTime": 11,
+        "image": ""
+      },
       {
         "title": "Fort Zeelandia: A Castle with Four Names",
         "desc": "In 1624, the Dutch rebuilt a fort at Dayuan in Tainan, first naming it Fort Oranje, then renaming it Fort Zeelandia two years later. In 1662, after a nine-month siege by Koxinga, Dutch Governor Coyett handed over the keys, and it became the Ming-Zheng royal capital. During the Qing era, walls were dismantled to build Eternal Golden Castle; in the Japanese era, the inner fortress was leveled; in 2022, the Ministry of Culture merged the remnants and renamed them the \"Fort Zeelandia Remains.\" Four names, four regimes.",
@@ -499,54 +544,144 @@
         "date": "2026-12-04T08:50:01+08:00",
         "readingTime": 30,
         "image": "/article-images/people/puma-shen-election-2024.webp"
-      },
+      }
+    ],
+    "ja": [
       {
-        "title": "2026 Nine-in-One Elections: A Stress Test for Democratic Infrastructure in the Era of AI Cognitive Warfare",
-        "desc": "On November 28, 2026, nine different positions were elected across 22 counties and cities in Taiwan. The Democratic Progressive Party (DPP) won 10 counties/cities, an increase of 5 seats compared to 2022, flipping Yilan, Hsinchu County, Taichung, Yunlin, Changhua, and Chiayi City. The Kuomintang (KMT) held onto Taipei, New Taipei, Keelung, and Taoyuan, while also gaining Penghu and Kinmen, totaling 11 counties/cities; independent candidate Kao Hung-an was re-elected as Hsinchu City Mayor. Voter turnout for special municipality mayors was 65.04%, with Taipei City reaching a national high of 72.14%, and the six special municipalities split evenly with 3 seats each for the Blue and Green camps. This article records the pre-election institutional stress test and provides the vote counting results, party votes, post-election political landscape, and councilor seat distributions.",
-        "category": "politics",
-        "href": "/en/politics/2026-local-elections-taiwan",
-        "date": "2026-12-03T14:44:35+08:00",
+        "title": "電網レジリエンス：停電の後、誰が都市をいち早く復旧できるか",
+        "desc": "2017年の815大停電と2022年の303大停電は、台湾の電力網の真の脆弱性が発電量だけでなく、集中化されたノード、操作手順、送配電設備、地方の復旧能力にあることを明らかにしました。電力が医療、交通、通信、産業の共通基盤となっている今、レジリエンスは台電だけの工学問題ではなく、都市全体が電力を失った後いかに再出発するかという問題です。",
+        "category": "society",
+        "href": "/ja/society/taiwan-grid-resilience",
+        "date": "2026-12-12T14:49:27+08:00",
         "readingTime": 18,
         "image": ""
       },
       {
-        "title": "E-Da World: A City on a Kaohsiung Hilltop, Where the Theme Park Is Only the Gate",
-        "desc": "E-Da World opened on Guanyin Mountain in Dashu, Kaohsiung, in the winter of 2010. Across about 90 hectares, one hilltop holds a Greek-themed theme park, Taiwan's first outlet mall, two hotels, and a university town. Steel magnate Lin I-shou spent 30 years and NT$50 billion building a city to close the gap between northern and southern Taiwan. Fifteen years after opening, the New Year fireworks still go off, but the second phase is stalled and revenue fell short of the plan — a city does not grow on its own just because it was built.",
-        "category": "lifestyle",
-        "href": "/en/lifestyle/e-da-world",
-        "date": "2026-12-03T11:54:24+08:00",
-        "readingTime": 9,
-        "image": ""
-      },
-      {
-        "title": "Formosa Fun Coast: From Northern Taiwan’s Water Park to a Summer That Is Disappearing",
-        "desc": "Formosa Fun Coast opened on the coast of Bali, New Taipei, in the summer of 1989, giving northern Taiwan its first large water park, with five waterslides, a 730-meter lazy river, and a seawater pool for 5,000 people. It later added an adventure park, an ecology park, and a folk culture museum, then grew hot springs and a hotel, becoming a resort where visitors could swim in summer, soak in winter, and stay overnight. After a rented color party ended in disaster in 2015, the park closed indefinitely. A decade later, its slides are mostly gone, its shops have closed, and what remains is a summer that is still disappearing from the coast it once defined for a generation of Taipei families.",
-        "category": "lifestyle",
-        "href": "/en/lifestyle/formosa-fun-coast",
-        "date": "2026-12-02T14:52:34+08:00",
-        "readingTime": 9,
-        "image": ""
-      },
-      {
-        "title": "Taipei Children's Amusement Park: From Yuanshan to Shilin, Childhood Moved to a New Address",
-        "desc": "Taipei Children's Amusement Park opened in Shilin in 2014, heir to a 1934 Yuanshan playground. The address changed; its low fares and public spirit did not.",
-        "category": "lifestyle",
-        "href": "/en/lifestyle/taipei-childrens-amusement-park",
-        "date": "2026-12-02T14:45:16+08:00",
-        "readingTime": 9,
-        "image": ""
-      },
-      {
-        "title": "Qing Rule Period",
-        "desc": "From 1683 to 1895, the Qing Dynasty ruled Taiwan for about 212 years, transitioning from passive governance to active development, laying the foundation for modern Taiwan's administrative divisions and Han Chinese society.",
+        "title": "牡丹社事件：石門峡谷における文明の衝突と主権の覚醒",
+        "desc": "1874年、海難をきっかけとした軍事行動により、台湾南端の石門峡谷は近代東アジア情勢の震央となった。これは日本帝国の拡張を示す試金石であると同時に、清朝が辺境防衛から積極的な統治へと転換する運命の分岐点でもあった。",
         "category": "history",
-        "href": "/en/history/qing-dynasty-rule",
-        "date": "2026-11-28T15:11:49+08:00",
+        "href": "/ja/history/mudan-incident",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "蕃薯藤（ヤム）：「独台会事件」から「小蕃薯ベイビー」へ——ある国産検索エンジンの理想と幻滅",
+        "desc": "1994年、陳正然（ちん・せいぜん／チェン・ジョンラン）ら社会運動家の青年たちが「蕃薯藤（ヤム）」を創設し、台湾初のワールドワイドウェブおよび華文検索エンジンを構築、「小蕃薯ベイビー」で世代の記憶に深く刻まれた。しかし、ドットコムバブルと国際的巨頭との競争の前では、社会的関心から生まれたこの理想も、ついに商業的現実に敗れ、2006年に静かに幕を閉じた。これは台湾インターネット発展の縮図であると同時に、理想と商業現実の深い対話の記録でもある。",
+        "category": "technology",
+        "href": "/ja/technology/yam-yam-taiwan-portal",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "陳思宏：永靖からベルリンへ逃げ出した、故郷に追いかけられ続ける作家",
+        "desc": "1976年、彰化県永靖の農家に9番目の子供として生まれる。7人の姉と1人の兄がいる。輔仁大学英文学科と台湾大学演劇学研究所を卒業。2004年にテレビ局の特派員としてベルリンへ渡り、執筆、翻訳、パフォーマンスを通じてヨーロッパでの生活を送る。2019年に出版された『鬼地方』は永靖を物語の中心的な風景とし、台湾文学金典賞と金鼎賞を受賞。英訳版は『ニューヨーク・タイムズ』の秋の読書リストに選出され、12言語で版権が販売された。彼は故郷から逃れようとしながらも、永靖、家族、ジェンダー、そして身体を小説の中に描き続けている。",
+        "category": "people",
+        "href": "/ja/people/chen-ssu-hung-writer",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "花火、醤油と満月：台湾中秋バーベキュー民俗の変遷と集団記憶",
+        "desc": "台湾の中秋節ではバーベキューをするが、多くの人は「一家焼肉万家香」という醤油のCMがきっかけだと思っている。しかし1980年代の新聞を遡ると、バーベキューはCMより早く登場していた——1982年、新竹のバーベキュー炉メーカーが輸出不振で内需に転換したことこそ、その年中秋に街中が炭火で満ちた直接のきっかけだった。本稿では、あるキャッチコピーがいかに後から主導権を握り、島全体の共通の祝祭記憶へと書き換わったかを検証する。",
+        "category": "culture",
+        "href": "/ja/culture/mid-autumn-festival",
+        "date": "2026-12-12T12:33:35+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "台湾のパブリックアート：1パーセントの法条がもたらした5537件の作品",
+        "desc": "1992年、公共建築の建設費の1パーセントを芸術に充てるという法律が制定されました。30年以上が経過し、台湾全土で5537件のパブリックアートが完成しました。台北、高雄、台中のMRT駅から桃園空港まで、奇美博物館のアポロ噴水から宜蘭のジミー公園まで、芸術は駅や空港、公園へと浸透しました。しかし、その一方で、理解が難しかったり風水を乱すと判断されたりして撤去された作品も存在します。",
+        "category": "art",
+        "href": "/ja/art/taiwan-public-art",
+        "date": "2026-12-12T11:40:31+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "魏徳聖：永康1969、『海角七號』が興行収入1億を突破し、ヴェネツィア国際映画祭コンペティション部門へ進出した台湾の叙事詩的監督",
+        "desc": "台湾の映画監督。1969年台南市永康区生まれ。遠東工専門学校の電気科を卒業後、映画界に入り助監督を務める。2008年に自ら監督・製作した『海角七號』が約NT$5.3億の興行収入を記録し、台湾の物語に対する観客の自信を呼び起こした。2011年には霧社事件を題材とした『セデック・バレ』で第68回ヴェネツィア国際映画祭のコンペティション部門にノミネートされ、第48回ゴールデンホース映画賞で最優秀物語映画賞を受賞。現在は総予算がNT$45億を超えると推定される叙事詩的プロジェクト『台湾三部作』を準備中。",
+        "category": "people",
+        "href": "/ja/people/wei-te-sheng-taiwanese-epic-filmmaker",
+        "date": "2026-12-12T11:40:31+08:00",
+        "readingTime": 7,
+        "image": ""
+      },
+      {
+        "title": "台湾と北朝鮮：第四の輸出先からシャドーフリートまでのグレーな対峙",
+        "desc": "台湾はかつて北朝鮮の第四の輸出先であり、平壌のオフィスにはAcerのコンピュータや和成衛浴（HCG）が溢れていた。この活発な貿易から全面禁輸への歴史は、秘密農業援助、海上密輸、そして国家安全情報における深層の力関係を織り交ぜている。",
+        "category": "history",
+        "href": "/ja/history/taiwan-north-korea-relations",
+        "date": "2026-12-12T11:34:01+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "王連晟（蝦爸）：23台の機械が同時に『論語』を翻す台湾のサウンド・インスタレーション・アーティスト",
+        "desc": "1985年台北生まれ。東華大学情報工学科、台北芸術大学テクノロジー芸術研究所出身。2017年、作品『Reading Plan』（23台の自動ページめくり機械が『論語』を同時に朗読する）でロンドン・ルメン賞（Lumen Prize）彫刻部門大賞を受賞。翌2018年には台北美術賞大賞も受賞。台湾のサウンドアート集団i/O Labのメンバー、2009-2010年「失声祭」主宰、FAB DAO「百岳計画」の6人のアーティストの一人。現在、台北芸術大学新媒體芸術系助理教授。2022年北美館（台北市立美術館）『混沌の境界』での自動動作する5組のインスタレーションから、2025年関渡美術館『機械のその後』における仏像・キリスト像・道教神祇の自動化プラットフォームによるAI倫理の審問まで、王連晟はアルゴリズム・機械・音響の3つの糸を同じ現代サウンドアート史に書き込んだ台湾のクリエイターである。",
+        "category": "art",
+        "href": "/ja/art/wang-lien-cheng-artist",
+        "date": "2026-12-12T11:34:01+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "宜蘭県：二度と自らの運命を選択し、蘭陽平原はもはや振り返らない",
+        "desc": "1987年12月13日夜、陳定南は華視スタジオで王永慶と対峙し、六軽（第六軽油熱裂工場）を蘭陽平原から追い出した。199年後の2006年6月16日、雪山トンネルが開通し、台北から宜蘭までの所要時間は2時間から40分に短縮された。開通から10年の間にこの米倉には6,137棟の農舎が建ち、坪単価は4,000元から20,000元へと跳ね上がった。2023年、宜蘭県は全台の農舎建築許可の35%を発行した。ある土地が歴史の岐路で二度と選択を行い、蘭陽平原は代償と贈り物の両方を受け取った。",
+        "category": "geography",
+        "href": "/ja/geography/yilan-county",
+        "date": "2026-12-12T11:25:35+08:00",
+        "readingTime": 15,
+        "image": "/article-images/geography/yilan-hero.webp"
+      },
+      {
+        "title": "藍染：二百年後、同じ一株の馬藍を再び植える",
+        "desc": "1999年8月、陳景林の指導により三峡染工坊で70年以上ぶりの青い布が染め上げられた。清代の主要輸出品から1940年には10戸にまで減少したこの、生きた菌を待つ手工芸は、現在、三峡・苗栗・太平・菁寮でそれぞれ異なる答えを生み出している。復興の目的は、生きた色を取り戻すことか、それとも販売できるブランドを見つけることか。",
+        "category": "culture",
+        "href": "/ja/culture/taiwan-indigo-dyeing",
+        "date": "2026-12-12T11:25:35+08:00",
         "readingTime": null,
-        "image": "/article-images/history/taiwan-dili-tu-kangxi-map-section.webp"
-      }
-    ],
-    "ja": [
+        "image": "/article-images/culture/sanxia-indigo-tiedye-2020.webp"
+      },
+      {
+        "title": "迷音 Miin：「資訊を自由に」の同一信念が PTT を封じ込め、著作権訴訟へも導いた理由",
+        "desc": "1995 年、彼は「情報を自由に」の言葉で台湾大学の寮に PTT を構築し、2017 年には認知戦の協調アカウントを捉える AI を台湾で開発した。さらに偽情報対策として他社のニュースを収集したことで告訴された。同一の信念が彼の武器となり、同時に訴訟の原因となった。台湾はまさに、この世界中がまだ解いていない課題の最前線に立っている。",
+        "category": "technology",
+        "href": "/ja/technology/miin-music-app",
+        "date": "2026-12-12T11:25:35+08:00",
+        "readingTime": null,
+        "image": "/article-images/technology/miin-homepage-2026.webp"
+      },
+      {
+        "title": "台湾企業：宏碁（エイサー）― 微笑曲線を描いた人物が、両端に立つのは最も困難である",
+        "desc": "1992年、施振栄は宏碁（エイサー）内部に上向きのカーブを描き、台湾の製造業全体に告げた。付加価値が最も低い組立の中段に留まるな、研究開発とブランドの両端へ進めと。この言葉は台湾に30年間の影響を与えた。しかし、カーブを描いた人物自身がブランドの端へ突き進む道で3度の大転倒を喫する――2000年には強制的な大分社、2011年には世界第2位を達成した後に在庫が爆発、2013年には1年間で205億の赤字を計上し、68歳の創業者の復帰を余儀なくされた。そして、当年切り離され最も期待されていなかった代工業体の小規模企業・緯創（ウィストロン）は、AI時代において微笑カーブの頂点に到達した。",
+        "category": "economy",
+        "href": "/ja/economy/acer-pc-industry-pioneer",
+        "date": "2026-12-12T11:25:35+08:00",
+        "readingTime": 13,
+        "image": "/article-images/economy/stan-shih-2014.webp"
+      },
+      {
+        "title": "料金所：高速道路から消えた3秒間の停止",
+        "desc": "1974年、泰山料金所の開所当日、回数券を渡すのに要したのは3秒未満だった。その動作は後に国家によって精密に測定され、3.7秒に圧縮された。2013年にはシステム全体がゼロに圧縮され、その代償として947人の料金徴収員が11年にわたる訴訟を戦った。現在も高速道路沿いには3つの券売亭が残されており、見学は可能だが、停車は禁止されている。",
+        "category": "lifestyle",
+        "href": "/ja/lifestyle/toll-station",
+        "date": "2026-12-12T11:25:35+08:00",
+        "readingTime": 15,
+        "image": "/article-images/lifestyle/taishan-toll-station-2008.webp"
+      },
+      {
+        "title": "台湾の観光バス：60年にわたり台湾人を山へ海へ運んだ鉄の箱は、なぜいつも事故を起こすのか",
+        "desc": "日治時代の14歳で車掌に合格した余劉菊蘭、1959年の金馬号の中横公路進出、1980年代の国道を闊歩した野雞車（無許可バス）から、2017年の蝶恋花南港転覆事故（死者33名）、2025年の国道一号火災車と杉林渓の谷底転落まで、観光バスは戦後台湾の観光夢、進香ツアー、校外学習をすべて背負ってきた。しかし、靠行（委託）制度、低額ツアー費競争、長時間労働がこの鉄の箱を島内で最も危険な交通手段の一つにしてしまった。2026年元旦に施行される運転手の身分識別新制度は、この循環を終わらせることができるのか。",
+        "category": "lifestyle",
+        "href": "/ja/lifestyle/tour-bus",
+        "date": "2026-12-12T11:25:35+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
       {
         "title": "許美華：反紫光から大規模罷免へ、ある匿名の市民コードネームの10年",
         "desc": "意図的に匿名化された市民としてのコードネームであり、本名ではありません。2015年、彼女は「四騎士」の一人として、また自らを「掃地僧」と称して、中国紫光による台湾半導体封測大手3社への合計NT$9,000億規模の買収案を阻止する手助けをしました。2025年の大規模罷免においては「課金センター」へと変貌し、ファンから直接送金を受けてLED宣伝車を製作するなど、自身は一銭も手にすることなく2,000万台湾ドル以上を動かしました。31対0という全敗の結果に対し、彼女はこれを「最も成功した失敗の行動」と呼びます。その10年の軌跡には、テクノロジーの防衛線から民主主義の動員へと向かう台湾市民社会のスペクトラムが凝縮されています。",
@@ -681,144 +816,180 @@
         "date": "2026-12-10T12:20:52+08:00",
         "readingTime": null,
         "image": ""
+      }
+    ],
+    "ko": [
+      {
+        "title": "전력망韌性: 정전 이후, 누가 도시를 먼저 회복시키는가",
+        "desc": "2017년 815 정전과 2022년 303 대정전은 타이완의 전력망이 취약한 진짜 이유가 발전량뿐 아니라 집중화된 노드, 운영 절차, 송배전 설비, 지역 복원력에 있음을 드러냈다. 전력이 의료·교통·통신·산업의 공통 기반이 된 지금, 韌性은 단순히 타이완전력의 공학 문제가 아니라 도시 전체가 전력을 잃은 후 어떻게 다시 시작할 것인가의 문제다.",
+        "category": "society",
+        "href": "/ko/society/taiwan-grid-resilience",
+        "date": "2026-12-12T14:49:27+08:00",
+        "readingTime": 18,
+        "image": ""
       },
       {
-        "title": "澎湖県：二度のカジノ拒否、菊島が選んだのは貧しさではありません",
-        "desc": "2009年9月26日、馬公での投票では反対が17,359票、カジノ推進派は3,962票で敗れました。その7年後の2016年には再び投票が行われ、反対率は81.07%に達しました。年間降水量がわずか1,000ミリ、戸籍人口は10.8万人に対し常住人口は8万人ほどという離島が、全国初の地方博弈（ギャンブル）公投を実現させ、さらにもう一度その意思を示したのです。同じ海域では、1604年に沈有容がオランダ人を撤退させ、1622年にはオランダ人が風櫃尾から台南へと拠点を移し、1885年にはフランス軍司令官のガブが媽宮港で病死しました。1,740万年前の玄武岩柱は今も残り、89の島々は黒い火山岩で構成され、1つの島はより古い安山岩でできています。冬の間、菜宅の石垣の中では、作物が風を避けるようにして育っています。",
-        "category": "geography",
-        "href": "/ja/geography/penghu-county",
-        "date": "2026-12-10T12:04:39+08:00",
-        "readingTime": 15,
-        "image": "/article-images/geography/qimei-twin-hearts-stone-weir.webp"
+        "title": "모단사 사건: 석문 협곡 아래의 문명 충돌과 주권 각성",
+        "desc": "1874년, 해난 사고로 촉발된 군사 행동은 타이완 남단의 석문 협곡을 근대 동아시아 정세의 진앙지로 만들었다. 이는 일본 제국의 확장을 가늠하는 시험대였을 뿐만 아니라, 청나라가 변방 방어에서 적극적 통치로 전환하게 된 운명적 전환점이기도 했다.",
+        "category": "history",
+        "href": "/ko/history/mudan-incident",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 12,
+        "image": ""
       },
       {
-        "title": "台湾の無人機産業：台中の玩具飛行機からブルーリストへ、一枚の参入券が雷虎に与えたもの",
-        "desc": "2024年9月、Netflix『黑白大廚：料理階級大戰』の初回放送週に台湾で視聴率首位を獲得。その後の16ヶ月間で、番組出演の韓国料理人9名が、コラボレーション、ゲスト、広告の形で台湾のコンビニ鮮食、手飲み飲料、ファストフードチェーン、5つ星ホテルのビュッフェ、配達プラットフォーム、韓国料理チェーン、さらにはGalaxy Z折りたたみ機という、ほぼ無関係な7つの消費産業に触角を伸ばした。其中、金太星がバックアップする手飲みブランド「十盛」は20ヶ月後に2025年12月26日に閉店し、台湾における「韓流料理人バックアップ」に対する初の逆検証となった。",
+        "title": "고구마덩굴(蕃薯藤): 독대회 사건에서 소고구마 아가씨까지, 한 대만 로컬 검색엔진의 이상과 환멸",
+        "desc": "1994년, 천정란(陳正然)과 사회운동 청년들이 대만 최초의 월드와이드웹과 중국어 검색엔진 '고구마덩굴'을 설립해 '소고구마 아가씨'로 세대의 기억을 깊이 새겼다. 그러나 인터넷 거품과 국제 거대 기업의 경쟁 속에서 이 사회연대성에서 비롯된 이상은 결국 2006년 상업적 현실에 밀려 은퇴했다. 이는 대만 인터넷 발전의 축소판일 뿐만 아니라, 이상과 상업적 현실 사이의 심오한 대화이기도 하다.",
+        "category": "technology",
+        "href": "/ko/technology/yam-yam-taiwan-portal",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "천쓰훙: 융징에서 베를린으로 도망쳤으나, 여전히 고향에 쫓기는 작가",
+        "desc": "1976년 장화 융징의 농가에서 태어나, 집안에서 아홉째로 위에 일곱 누나와 한 오빠가 있다. 푸런대학교 영문과와 타이완대학교 드라마학 연구소를 졸업하고, 2004년 텔레비전 특파원 신분으로 베를린으로 가서 글쓰기, 번역, 연극을 유럽 세월에 가져왔다. 2019년 출간된 《귀장소》는 융징을 핵심 풍경으로 하여 타이완 문학 금전상과 금정상을 수상했으며, 영문판이 《뉴욕타임스》 가을 추천 도서에 선정되고 12개 언어 판권이 팔렸다. 그는 고향을 떠나면서도 융징, 가족, 성별, 몸을 소설에 써넣었다.",
+        "category": "people",
+        "href": "/ko/people/chen-ssu-hung-writer",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "타이완 맥주: 국가专卖 제도가 어떻게 일상적인 한 병을 빚어냈는가",
+        "desc": "한 병의 타이완 맥주는 한때 평범한 상품이 아니었다. 1919년 가오샤 맥주에서 시작해 전후 담배술专卖국, 지엔궈 맥주공장의 효모 보존, 그리고 2002년 시장 자유화를 거쳐 왔다. 오늘날 편의점 냉장고 속의 금메달 병은 여전히 국가 재정, 도시 노동, 물류 기술, 소비 기억을 담고 있다. 병의 몸체, 발효조, 회수된 유리병, 배송 차량, 그리고 열차오(熱炒) 식당 식탁을 따라 거슬러 올라가야만 한 브랜드가 어떻게 제도적 특권에서 경쟁 시장의 일상적 신뢰로 전환되었는지 이해할 수 있다.",
+        "category": "economy",
+        "href": "/ko/economy/taiwan-beer",
+        "date": "2026-12-12T12:33:36+08:00",
+        "readingTime": 12,
+        "image": "/article-images/economy/taiwan-beer-bottles.webp"
+      },
+      {
+        "title": "차이루이웨: 뤼다오 감옥에서 불멸의 무용단까지",
+        "desc": "타이난 출신의 현대 무용가로, 16세에 일본으로 건너가 무용을 배웠으며 1946년 대만으로 돌아오는 배 위에서 《인도의 노래》를 안무했다. 1949년 남편 레이스위가 정치적 박해를 받으면서 연루되어 뤼다오 감옥에서 3년간 복역했다. 1953년 출소 후 다시 무용을 가르치기 시작했으며, 무용단은 중산북로 2단에 위치한 일본식 관사에 자리를 잡았고 전성기에는 학생이 300~400명에 달했다. 1994년 MRT 공사로 인해 철거 위기에 처했으나 문화계의 노력으로 보존되었고, 1999년 시 지정 고적으로 지정된 직후 화재로 소실되었다. 그녀는 검게 그을린 건물 앞에 서서 \"마치 딸 하나를 잃은 것 같다\"라고 말했다.",
+        "category": "people",
+        "href": "/ko/people/tsai-jui-yueh",
+        "date": "2026-12-12T12:30:50+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "청백 슬리퍼: 한 켤레의 군용 고무 슬리퍼가 어떻게 대만 사람들의 일상에 스며들었나",
+        "desc": "1950년대, 미군 고문단이 많은 주민들이 맨발로 다니는 습관을 알아차리고, 국방부가 군화를 생산하던 타이난 연합군수 고무공장에 경량 슬리퍼 개발을 지시했다. 청백 색상은 당시 중화민국 국장에서 따왔다. 이후 민간에서 더 저렴한 원료와 기계화 생산으로 개량·대량생산하여 청백 슬리퍼가 욕실, 기숙사, 현관으로 들어갔고, 디자이너 양쯔싱(楊子興)이 패턴으로 재해석했다. 인터넷에 떠도는 '다섯 가지 세계 기록'은 독립 인증이 부족하며, 1988년 이후 일부 고무 신발 산업도 해외로 이전했다. 한 켤레의 신발은 남을 수 있지만, 그것을 만든 산업은 원래의 장소를 떠날 수 있다.",
         "category": "culture",
-        "href": "/ja/culture/culinary-class-wars-in-taiwan",
-        "date": "2026-12-10T11:51:37+08:00",
+        "href": "/ko/culture/blue-white-slippers",
+        "date": "2026-12-12T12:26:00+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "연배 인사 이미지: 연꽃과 부처님 뒤에 숨겨진 디지털 다정함과 정보 전장",
+        "desc": "연배 인사 이미지는 대만 노년층이 디지털 격차를 넘어선 증거이자 소셜 플랫폼에서 정서를 교류하는 매개체이지만, 그 독특한 형식은 허위 정보 확산의 온상이 되기도 하며, 젊은 세대 사이에서는 고유한 밈(meme) 문화로 변모하기도 한다.",
+        "category": "culture",
+        "href": "/ko/culture/elder-greeting-images",
+        "date": "2026-12-12T12:26:00+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "단단 버거: 미엔시엔겅 한 그릇, 그리고 북상하지 않는 패스트푸드 브랜드",
+        "desc": "1984년 단단 버거가 가오슝 전진구 치셴 2로에 첫 매장을 열었을 때, 같은 해 맥도날드가 대만에 진출했다. 40년 동안 이곳의 메뉴판에는 햄버거, 치킨, 감자튀김과 함께 미엔시엔겅(면선갱), 고기죽, 미고가 공존해 왔으며, 매장은 가오슝, 타이난, 핑둥 지역에 집중되어 있다. 2008년 38개, 2019년 초 43개라는 매장 수는 각각의 시점이 존재하지만, '왜 북상하지 않는가'에 대해서는 여전히 공식적인 답변이 없다. 여기에는 확인 가능한 주소, 메뉴, 연도를 명확히 기록하였으며, 찾을 수 없는 답은 그 자리에 남겨두었다.",
+        "category": "food",
+        "href": "/ko/food/dandan-hamburger",
+        "date": "2026-12-12T12:26:00+08:00",
+        "readingTime": 9,
+        "image": "/article-images/food/kaohsiung-city-sunset.webp"
+      },
+      {
+        "title": "바나나 왕국: 한 개의 과일이 기산(旗山)을 도쿄로 보내고, 글로벌화를 농장으로 되돌려 보낸 이야기",
+        "desc": "1967년 대만 바나나는 일본 수입 시장의 82%를 차지했으나, 반세기 후 수출은 정점의 일부에 불과해졌다. 기산 바나나 과수원, 바나나 부두에서 오늘날의 생산 이력 추적 시스템에 이르기까지, 이는 사라진 농업의 영광이 아니라 소농이 승리하기도 했고 해체되기도 했던 시장 제도의 이야기이다.",
+        "category": "food",
+        "href": "/ko/food/taiwan-banana-kingdom",
+        "date": "2026-12-12T11:40:31+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "우어자(烏魚子): 동지 전 해상의 편지, 어떻게 소금에 눌려 노란 명절 음식이 되었는가",
+        "desc": "우어(烏魚)는 서부 연안 어부들이 '신어(信魚)'라 부르는 어종으로, 동지 전후 짧은 수확기를 가져온다. 우어자는 한 쌍의 난소를 방혈, 염장, 압착, 건조의 과정을 거쳐 만들어지며, 쿠후(口湖) 양식, 연근해 어획 시기, 원산지 표기 간의 긴장감은 이 노란빛이 단순한 명절 요리가 아니라 타이완 서해안이 해황과 시간에 대응한 공예임을 보여준다.",
+        "category": "food",
+        "href": "/ko/food/taiwan-mullet-roe-bottarga",
+        "date": "2026-12-12T11:40:31+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "대만 기업: 아세르 — 미소 곡선을 그린 사람, 스스로 양단에 서기 가장 어려웠던 이",
+        "desc": "1992년, 스진융은 아세르 내부에 위로 열린 곡선을 그으며 대만 제조업 전체에 경고했다. \"부가가치 최저의 조립 중간단계에 갇히지 말고, 연구개발과 브랜드 양단으로 가라.\" 이 문장은 대만을 30년 동안 영향력 있게 해왔다. 그러나 선을 그린 사람 스스로 브랜드 단으로 돌진하는 길에서 세 번이나 쓰러졌다—2000년 대분가를 강요당했고, 2011년 세계 2위로 치솟은 후 재고가 폭주했으며, 2013년 1년 만에 205억 위안 손실을 내며 68세의 창립자를 복귀시켰다. 당시 그가 잘라낸 가장 비관시되던 하청 파트너 위스트론은 AI 시대에 미소 곡선의 정점에 올랐다.",
+        "category": "economy",
+        "href": "/ko/economy/acer-pc-industry-pioneer",
+        "date": "2026-12-12T11:33:11+08:00",
+        "readingTime": 13,
+        "image": "/article-images/economy/stan-shih-2014.webp"
+      },
+      {
+        "title": "이란현: 두 번의 선택으로 운명을 결정짓고, 란양평원은 다시 돌아오지 않았다",
+        "desc": "1987년 12월 13일, 천딩난이 화시 스튜디오에서 왕융칭을 상대하며 육경(六輕)을 란양평원 밖으로 막아냈다. 19년 후인 2006년 6월 16일, 설산터널이 개통되면서 타이베이에서 이란까지의 이동 시간이 2시간에서 40분으로 단축되었다. 이후 10년 동안 이 곡창지대에 6,137동의 농가가 건설되었고, 평방미터당 토지 가격은 4,000위안에서 20,000위안으로 뛰었다. 2023년 이란현은 전 타이완 농가 건축 허가 중 35%를 차지하는 건수를 기록했다. 한 지역이 역사적 분기점에서 두 번의 선택을 했고, 란양평원은 대가와 선물을 함께 받아들였다.",
+        "category": "geography",
+        "href": "/ko/geography/yilan-county",
+        "date": "2026-12-12T11:25:33+08:00",
+        "readingTime": 15,
+        "image": "/article-images/geography/yilan-hero.webp"
+      },
+      {
+        "title": "흑백요리사, 타이완에서: 넷플릭스 한국 예능이 16개월 만에 7개 소비 산업의 미각 스트레스 테스트를 받다",
+        "desc": "2024년 9월, 넷플릭스 <흑백요리사: 요리 계급 대전>은 첫 방송 주간 타이완에서 시청률 1위를 차지했다. 이어진 16개월 동안 프로그램에 출연한 9명의 한국 셰프들은 콜라보레이션, 게스트, 광고 모델 등을 통해 타이완의 편의점 신선식품, 손차(타이완식 밀크티), 패스트푸드 체인, 5성급 호텔 뷔페, 배달 플랫폼, 체인 한식당, 심지어 갤럭시 Z 폴드 폰에 이르기까지 7개의 거의 무관해 보이는 소비 산업에触角을 뻗었다. 이 중 김태성이背书한 손차 브랜드 \"십성(十盛)\"은 20개월을 버티다가 2025년 12월 26일 폐업했다. 이는 타이완에서 \"한국 예능 셰프의背书(후원/인증)\"에 대한 역방향 검증이 이루어진 첫 사례이다.",
+        "category": "culture",
+        "href": "/ko/culture/culinary-class-wars-in-taiwan",
+        "date": "2026-12-12T11:25:33+08:00",
         "readingTime": 14,
         "image": ""
       },
       {
-        "title": "台湾のヒップホップとラップの発展：「中国語はラップに適さない」「台湾語は表舞台に立てない」「スラム街でもない」——3つの不利を「主権の音声紋」へと歌い上げた",
-        "desc": "2004年、宋岳庭は亡くなって2年が経っていた。母親と弟がステージに上がり、金曲奨の最優秀作詞賞を受賞した。〈Life's a Struggle〉の二重韻は、「中国語はラップに適さない」という偏見を一段階押し進めた。地下時代、輸入されたアルバムを1枚ずつ自学していた時代から、Leo王やMC HotDogが相次いでラップ歌手之王の栄誉を獲得するまで、台湾は20年かけてその道程を歩んだ。しかし、この島が最も感動的な点は、アメリカにどれほど似ているかではなく、中国語の声調、台湾語の訛り、スラム街の弱者ではないという3つの先天的な不利を、ここでのみ歌える多様な主権の音声紋へと転換した点にある。",
+        "title": "인디고 염색: 200년 후, 같은 마란을 다시 심다",
+        "desc": "1999년 8월, 천징린이 산샤 염색 공방을 지도하여 70여 년 만에 첫 번째 인디고 천을 염색했다. 청대 주요 수출 품목에서 1940년 10호로 줄어든 이 공예는 살아있는 균의 발효를 기다리는 기술이다. 현재 산샤, 먀오리, 타이핑, 칭라오에서 각기 다른 답을 찾고 있다: 부흥의 목적은 살아있는 색을 되찾는 것인가, 아니면 판매 가능한 브랜드를 만드는 것인가?",
+        "category": "culture",
+        "href": "/ko/culture/taiwan-indigo-dyeing",
+        "date": "2026-12-12T11:25:33+08:00",
+        "readingTime": null,
+        "image": "/article-images/culture/sanxia-indigo-tiedye-2020.webp"
+      },
+      {
+        "title": "타이완 전통 공예와 무형문화유산: 제도적 인정은 왔으나 제자(徒弟)는 사라졌다",
+        "desc": "2022년 12월, 문화부는 고령 87세 토수사부(土水司阜) 소청량(蘇清良)을 '인간국보'로 지정했으나, 반년 후 그는 사망했다. 타이완은 2005년 와서 '중요 전통 공예 보존자'를 문자법(文資法)에 명시했으며, 일본보다 50년, 한국보다 43년 늦었다. 제도가 자리 잡았을 때, 제자 제도는 이미 1970-80년대 산업화 과정에서 붕괴되었다. 600여 명 전통 장사 중 50세 미만은 '소수'에 불과하다. 명단은 길어지지만, 가르칠 수 있는 사람은 줄어든다.",
+        "category": "culture",
+        "href": "/ko/culture/traditional-crafts-intangible-cultural-heritage",
+        "date": "2026-12-12T11:25:33+08:00",
+        "readingTime": 14,
+        "image": "/article-images/culture/meinong-paper-umbrella-2013.webp"
+      },
+      {
+        "title": "타이완 힙합과 래핑의 발전: 중국어는 랩에 적합하지 않다, 대만어는 주류 무대에 오를 수 없다, 빈민굴도 아니다 — 그들은 세 가지 불리한 조건을 주권성 보이스프린트로 노래했다",
+        "desc": "2004년, 송월정은 이미 사망한 지 2년째였다. 어머니와 동생이 그를 대신해 금곡상 최우수 가사상을 수상했다. 그 곡 〈Life's a Struggle〉의 더블 라이밍은 '중국어는 랩에 적합하지 않다'는 편견을 한 걸음 앞서 밀어냈다. 지하 시대부터 수입 음반을 하나씩 독학하며 시작해, 레오왕과 핫도그가 차례로 래핑 그랑프리(가왕)를 차지하기까지, 타이완은 20년 만에 그 길을 걸었다. 하지만 이 섬에서 가장 감동적인 점은 미국과 얼마나 닮았는지가 아니라, 중국어의 성조, 대만어 사투리, 빈민굴 출신이 아닌 약자라는 세 가지 선천적 불리함을 오직 이곳에서만 부를 수 있는 다원적 주권성 보이스프린트로 풀어냈다는 사실이다.",
         "category": "music",
-        "href": "/ja/music/taiwan-hip-hop-and-rap",
-        "date": "2026-12-09T16:44:49+08:00",
+        "href": "/ko/music/taiwan-hip-hop-and-rap",
+        "date": "2026-12-12T11:25:33+08:00",
         "readingTime": 24,
         "image": "/article-images/music/nine-one-one-2016.webp"
       },
       {
-        "title": "蕭美琴",
-        "desc": "日本で生まれ、台南の小学校に通い、ニュージャージーで育ち、オーバリン大学を卒業した「戦猫」が、どのように台湾史上最も成功した対米代表となり、副大統領の座に就いたのか？",
-        "category": "people",
-        "href": "/ja/people/hsiao-bi-khim",
-        "date": "2026-12-09T16:44:49+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "台湾企業：長春石化",
-        "desc": "1949年、廖銘昆、林書鴻、鄭信義が50ドルで台南に工場を設立し、工業用樹脂から事業を開始しました。75年後には、従業員数1.2万人を超え、年間売上高はNT$4,300億を突破、拠点を世界18カ国に展開する化学グループへと成長しました。「非上場・無借金」と高い比率の自主研究開発を堅持し、長春はVAMからPVAまで垂直統合的なレイアウトを実現。光学グレードのPVAは世界トップクラスであり、半導体用電子化学品のサプライチェーンにも参入しています。スマートフォンの筐体から自動車部品、スニーカーのソールに至るまで、長春の材料はあらゆる場所に存在しており、この控えめな企業こそが台湾製造業の「隠れたチャンピオン」です。",
+        "title": "대만 증시와 자본시장: 1990년 만점 붕괴에서 2026년 세계 6위, 44%의 재산을 한 종목에 집중하는 섬",
+        "desc": "2026년 4월 28일, 블룸버그가 '대만이 캐나다를 추월했다'는 제목을 띄웠다. 1990년 만점 붕괴로 16만 명의 퇴직금을 앗아간 섬이 36년 만에 세계 6대 증시에 올랐지만, 시가총액 4.47조 달러 중 절반에 가까운 금액이 한 반도체 기업에 쏠려 있다.",
         "category": "economy",
-        "href": "/ja/economy/taiwan-enterprise-chang-chun-petrochemical",
-        "date": "2026-12-09T16:44:49+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "台中市：1887年に首都の座を逃し、2010年に台湾第二の直轄市へ",
-        "desc": "1887年、劉銘伝が台湾建省を奏請し、省城を彰化県橋仔頭（現在の台中市区）に選定。八卦形の城池を計画したが、1894年に邵友濂が省会を台北へ北遷させたため建設は中止された。1920年10月1日、日本統治下で台中州が設置された。1955年、東海大学が大度山にキャンパスを構え、1963年には路思義教堂が落成した。1999年9月21日の921大地震では、車籠埔断層が南投集集から台中東勢まで断裂し、東勢鎮で358人が犠牲となった。2010年12月25日、県と市が合併して直轄市へ昇格し、29区となった。2016年、伊東豊雄設計の臺中國家歌劇院が西屯区で開館した。286万人が暮らすこの街は、123年の時を経て「第二の直轄市」の地位を獲得した。",
-        "category": "geography",
-        "href": "/ja/geography/taichung-city",
-        "date": "2026-12-09T15:51:20+08:00",
+        "href": "/ko/economy/taiwan-stock-market",
+        "date": "2026-12-12T11:25:33+08:00",
         "readingTime": 16,
-        "image": "/article-images/art/national-taichung-theater-2017.webp"
-      },
-      {
-        "title": "注音符号：台湾独自の文字のパスワード",
-        "desc": "世界で唯一、台湾が日常的に使い続けている拼音システム——注音符号は、百年前の古文字の簡略化案からどのようにして2300万人の共通のパスワードとなったのか",
-        "category": "culture",
-        "href": "/ja/culture/zhuyin-phonetic-symbols",
-        "date": "2026-12-09T15:51:20+08:00",
-        "readingTime": 12,
         "image": ""
       },
       {
-        "title": "乙未戦争：台湾民主国の148日間",
-        "desc": "1895年、清朝が台湾を日本に割譲した。島の官員たちはアジア初の共和国の樹立を宣言したが、大統領はわずか10日で逃亡し、詩人も4日後に去った。本当に残って戦ったのは、19歳の客家人の少年と、家産を散じて集めた民兵たちだった。148日後、民主国は消え、日本統治が始まった。",
-        "category": "history",
-        "href": "/ja/history/1895-taiwan-resistance-war",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp"
+        "title": "메워진 항구 위를 걷다: 타이난 중서구의 다섯 가지 간식",
+        "desc": "궈화제와 하이안로 아래에는 청나라 시대 오초항(五條港)의 수로 유적이 남아 있다. 소고기탕, 시무어(虱目魚) 죽, 장어면(鱔魚意麵), 돼지심 동펀 등 모든 간식의 시간과 위치, 재료는 400년 전 항구 노동자들의 생존 논리가 남긴 화석이다.",
+        "category": "food",
+        "href": "/ko/food/tainan-central-west-district-street-food-culture",
+        "date": "2026-12-12T11:14:41+08:00",
+        "readingTime": 8,
+        "image": ""
       },
-      {
-        "title": "フォルモサ：西洋人はいかにして、すでに人が住んでいた島を「発見」したのか",
-        "desc": "1704年、アジアに一度も行ったことのないフランス人がロンドン王立協会に立ち、自ら創作した文字と宗教を用いて、満場の学者に自分は「フォルモサ人」だと信じ込ませました。この詐欺は十年続きました。しかし、より大きな問題は、ヨーロッパ人が「フォルモサを発見した」と語るとき、その島にはすでにオーストロネシア語族の人々が六千年にわたって暮らしていたということです。「発見」とは、誰の叙事なのでしょうか。",
-        "category": "history",
-        "href": "/ja/history/formosa-historical-name",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/formosans-dapper-1670.webp"
-      },
-      {
-        "title": "ゼーランディア城：一つの城が持つ四つの名前",
-        "desc": "1624年、オランダ人が台南の大員に要塞を再建し、当初はオルラニエ城と名付けられたが、2年後にゼーランディア城へと改名された。1662年には鄭成功による9ヶ月間の包囲戦を経て、オランダ総督が鍵を引き渡し、明鄭の王城となった。清代には城壁が取り壊され億載金城の建設に用いられ、日本統治時代には内城が平らにならされた。2022年、文化部はこれらの遺構を統合し「ゼーランディア堡遺構」と改称した。四つの名前は、四つの統治時代を象徴している。",
-        "category": "history",
-        "href": "/ja/history/fort-zeelandia",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 9,
-        "image": "/article-images/history/fort-zeelandia-vingboons-1635.webp"
-      },
-      {
-        "title": "台湾先住民族の歴史と名称是正運動",
-        "desc": "1987年、19歳の鄒族青年であった湯英伸が台北の刑場で銃殺されました。彼の死は、台湾先住民族の名称是正運動に最初の火を灯しました。1984年の原住民権利会の設立、1988年の呉鳳像の引き倒しと「土地を返せ」デモから、1994年に憲法上の「山胞」が「原住民」へと改められ、2005年に原住民族基本法に「族」の文字が加えられるまで、この道のりは21年間に及びました。オランダ統治時代の帰化番と野番、清朝時代の熟番と生番、日本統治時代の蕃人理蕃政策、戦後の山胞といった、それぞれの名称は一種の枷でした。最初の3回は他人に名付けられたものであり、後の2回こそが自分たちで勝ち取ったものなのです。",
-        "category": "history",
-        "href": "/ja/history/indigenous-peoples-history-and-naming-movement",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/indigenous-16-peoples-representatives-2014.webp"
-      },
-      {
-        "title": "美麗島事件",
-        "desc": "反対運動を徹底的に崩壊させるはずだった軍事裁判が、公開審理と新聞への全文掲載によって、台湾民主化の最も有力なプロパガンダとなった。",
-        "category": "history",
-        "href": "/ja/history/kaohsiung-incident-formosa-incident",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/jingmei-first-court-bench-2023.webp"
-      },
-      {
-        "title": "国民政府の台湾移転と戦後復興",
-        "desc": "厳家淦は福建から歩み、1949年の国民政府が台湾に移転する歴史を目撃した。120万人の軍民、38年間の戒厳令、土地改革——この歴史は台湾をいかに再形成したのか。",
-        "category": "history",
-        "href": "/ja/history/kmt-government-relocation-and-postwar-reconstruction",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 18,
-        "image": "/article-images/history/land-reform-acts-display-2021.webp"
-      },
-      {
-        "title": "清治時代",
-        "desc": "1683年から1895年にかけて清朝が台湾を統治した約212年間、消極的な統治から積極的な建設へと移り、現代台湾の行政区画と漢人社会の基礎が築かれました。",
-        "category": "history",
-        "href": "/ja/history/qing-dynasty-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/taiwan-dili-tu-kangxi-map-section.webp"
-      },
-      {
-        "title": "清仏戦争：基隆と淡水の8ヶ月間",
-        "desc": "1884年の秋、フランス艦隊が基隆港を砲撃し、2,000人の海軍陸戦隊が上陸して港を占領しました。しかし、彼らは7ヶ月間、基隆の山嶺から抜け出すことができませんでした。同じ週、600人のフランス水兵が淡水に上陸しましたが、わずか2時間で海へと押し戻されました。戦争が終わったとき、フランスはベトナムを手に入れ、台湾を放棄しました。清朝は危うく敗北するところでしたが、この経験によって台湾は附属地から一つの省へと昇格することになりました。",
-        "category": "history",
-        "href": "/ja/history/sino-french-war-in-taiwan",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/la-galissonniere-bombards-keelung-1887.webp"
-      }
-    ],
-    "ko": [
       {
         "title": "요금소: 고속도로에서 사라진 3초의 정지",
         "desc": "1974년 타이산 요금소 개소 당일, 회수권 한 장을 건네는 데 3초도 채 걸리지 않았다. 그 동작은 이후 국가에 의해 정밀하게 측정되어 3.7초로 압축되었고, 2013년에는 전체 시스템이 0초로 압축되었다. 그 대가로 요금원 947명이 11년간 소송을 벌였다. 오늘날 고속도로 변에는 여전히 3개의 요금亭이 남아있지만, 볼 수는 있어도 정차할 수는 없다.",
@@ -917,180 +1088,90 @@
         "date": "2026-12-11T11:48:23+08:00",
         "readingTime": 8,
         "image": "/article-images/people/bailingguo-news-podcast-headphones.webp"
-      },
+      }
+    ],
+    "es": [
       {
-        "title": "慈濟: 화론후의 50페엔에서 글로벌 재난 현장까지",
-        "desc": "매일 50페엔을 저축한 주부들이 화론후에서 의료, 교육, 국제 구호 네트워크로 성장한 과정. 종교적 신념을 공공 행동으로 전환한 대만의 이야기.",
+        "title": "Resiliencia de la red eléctrica: tras un apagón, ¿quién puede restablecer la ciudad primero?",
+        "desc": "Los apagones de 2017 y 2022 revelaron que la vulnerabilidad de Taiwán no es solo la generación, sino la centralización y la capacidad de recuperación local.",
         "category": "society",
-        "href": "/ko/society/tzu-chi-foundation",
-        "date": "2026-12-11T11:48:23+08:00",
-        "readingTime": 8,
+        "href": "/es/society/taiwan-grid-resilience",
+        "date": "2026-12-12T14:49:27+08:00",
+        "readingTime": 18,
         "image": ""
       },
       {
-        "title": "921 지진: 교정을 가로지른 단층, 대만이 폐허를 제자리에 남겨둔 이유",
-        "desc": "1999년 9월 21일 새벽, 차룽푸 단층이 타이중 우펑 광푸국중을 가로지르며 운동장을 2.6m 상승시켰고 2,415명의 생명을 그 밤에 멈추게 했다. 스구댐의 급수 중단부터 원址 보존된 교육공원까지, 921이 남긴 것은 단순한 피해 통계가 아니라 지진과 공존하는 법을 다시 배운 대만의 방법론이다.",
+        "title": "El Incidente de Mudan: Choque de civilizaciones y despertar de la soberanía bajo el cañón de Shimen",
+        "desc": "En 1874, una acción militar desencadenada por un naufragio convirtió al cañón de Shimen, en el sur de Taiwán, en el epicentro del panorama de Asia Oriental. No fue solo una prueba para la expansión imperial japonesa, sino también el punto de inflexión que llevó a la dinastía Qing de una defensa periférica a una gobernanza activa.",
         "category": "history",
-        "href": "/ko/history/921-jiji-earthquake",
-        "date": "2026-12-10T12:20:52+08:00",
+        "href": "/es/history/mudan-incident",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "Yam: del caso de los independentistas a los \"bebés boniatos\", el ideal y el desengaño de un motor de búsqueda local",
+        "desc": "En 1994, Chen Cheng-jen y un grupo de activistas sociales fundaron Yam, creando el primer motor de búsqueda de la web y de lengua china en Taiwán, y arraigando con éxito el \"bebé boniato\" en la memoria colectiva de varias generaciones. Sin embargo, frente a la burbuja tecnológica y la competencia de gigantes internacionales, este ideal nacido del compromiso social terminó venciendo la realidad comercial y dejó de operar en 2006. Este no solo es un reflejo del desarrollo digital de Taiwán, sino también un profundo diálogo entre el idealismo y la realidad empresarial.",
+        "category": "technology",
+        "href": "/es/technology/yam-yam-taiwan-portal",
+        "date": "2026-12-12T14:44:21+08:00",
         "readingTime": 10,
         "image": ""
       },
       {
-        "title": "임가진: 지구팀 작사에서 아침식당 밈 댄스로, 아이돌의 정돈을 자신의 여유로 노래하다",
-        "desc": "대만 보이그룹 Ozone 멤버이자 개인 창작자 임가진은 2022년 《원자소년》 지구팀을 통해 대중의 시선에 들어왔으며, 결승곡 작사에 참여하고 Ozone 멤버로 정식 데뷔했다. 2026년 그는 방에서 〈Love Me Again〉 데모를 완성했고, 록의 외침에서 타이베이 밤골목과 아침식당 춤사위로 나아갔다. 같은 해 8월 하루에 첫 개인 팬콘서트 두 회를 마쳤으며, 티켓 오픈과 동시에 매진됐다. 그는 아이돌의 정돈을 버리지 않고, 오히려 그룹 경험과 생활감을 무대에 녹여내 자신의 여유로 노래했다.",
+        "title": "Chen Sihong: El escritor que huyó de Yongjing a Berlín, pero que siempre fue alcanzado por su hogar",
+        "desc": "Nacido en 1976 en una familia agrícola de Yongjing, Changhua, es el noveno hijo de siete hermanas y un hermano. Graduado en la Facultad de Letras Inglesas de la Universidad Fu Jen y con un posgrado en Estudios Teatrales de la Universidad Nacional de Taiwán, viajó a Berlín en 2004 como corresponsal de televisión, integrando la escritura, la traducción y la actuación en sus años europeos. Su obra \"Ghost Station\", publicada en 2019, utiliza Yongjing como paisaje central y ha sido galardonada con el Premio de Literatura de Taiwán y el Premio Jin Ding; su versión en inglés fue seleccionada para la lista de libros de otoño del New York Times, vendiendo derechos en doce idiomas. Mientras intenta escapar de su tierra natal, escribe sobre Yongjing, la familia, el género y el cuerpo en sus novelas.",
         "category": "people",
-        "href": "/ko/people/lin-chia-chen-singer",
-        "date": "2026-12-10T12:20:52+08:00",
-        "readingTime": 6,
-        "image": "/article-images/people/ozone-taoyuan-youth-month-2024.webp"
-      },
-      {
-        "title": "대만 원주민 직조 문화: 가족의 기억을 몸에 엮다",
-        "desc": "타이얄족의 모시는 재배, 섬유 채취, 실 꼬기, 염색에 이르기까지 모든 과정이 시간과 기억을 필요로 한다. 먀오리 세샤족 직조 여성들은 파스타아이 10년 대제를 위해 박물관에 소장된 약 100년 전의 긴 옷을 참고하여, 3년 동안 이미 단절된 기술을 다시 배우고 열 벌의 의상을 재현했다. 피난족은 겹직조와 마름모 무늬로 신분 질서를 표현하며, 2024년 타이둥 현 전통 공예로 등록되었다. 여성의 삶, 가가 규범에서 박물관 소장과 부족 전승에 이르기까지, 이 직물들이 어떻게 보존되고 누가 그 전승 방식을 결정할 것인가는 지속적으로 제기되는 문제이다.",
-        "category": "culture",
-        "href": "/ko/culture/indigenous-weaving-taiwan",
-        "date": "2026-12-10T12:04:39+08:00",
-        "readingTime": 16,
-        "image": ""
-      },
-      {
-        "title": "대만 루웨이(滷味) 문화: 한 냄비의 짙은 육수는 어떻게 보존 기술에서 골목의 선택지로 변했는가",
-        "desc": "1980년대 가열 루웨이의 등장, 1990년대 체인 브랜드가 노점상을 재현 가능한 경험으로 전환한 과정, 차오산(潮汕) 육수에서 간장과 카라멜 반응, 냉루와 열루, 그리고 콜드체인에 이르기까지 대만 루웨이가 남긴 것은 고정된 레시피가 아니라 재료를 고르고, 맛을 선택하며, 생활 방식을 결정하는 자유이다.",
-        "category": "food",
-        "href": "/ko/food/taiwan-lu-wei-braised-snacks",
-        "date": "2026-12-10T12:04:39+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "리쭝성: 평이한 말로 타인의 마음을 다 써내려가고, 《산언덕》에서야 비로소 자신을 말하다",
-        "desc": "1958년 베이터우의 가스 판매점에서 태어난 리쭝성은 다시 돌아가 가스를 배달하는 것이 두려워 평생 노래를 썼다. 그는 서민적이고 평이한 말로 천수화, 신샤오치, 린이롄 세대의 여성 가수들을 위해 사랑과 인생의 고비를 다 써냈고, 사람의 마음을 엿본다는 백거이에 비유되었다. 그러나 타인의 속내를 가장 잘 이해하던 이 사람은 자신의 중년과 아버지에 대해서는 55세의 《산언덕》, 60세의 《새로 쓴 옛 노래》에 이르러서야 정면으로 입을 열었다. 또한 그는 여성의 노래로 먹고산다고 자조하는 동시에, 실제 삶의 감정적 선택 때문에 나쁜 남자라는 이름도 짊어지게 되었다.",
-        "category": "people",
-        "href": "/ko/people/li-zongsheng",
-        "date": "2026-12-10T12:04:39+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "대만 기업: TSMC",
-        "desc": "54세에 텍사스 인스트루먼트를 떠나 56세에 TSMC를 설립한 장중머우는 초기 18년 동안 세 번의 위기를 넘기고 여섯 개의 도시를 거쳤다. 38년 후인 2025년 3월 3일, 미국 대통령 트럼프는 백악관에서 장중머우의 후계자인 웨이저자(魏哲家)를 가리키며 \"그가 이 방에서 가장 중요한 사람입니다\"라고 말했다. 2026년 1분기 TSMC의 분기 매출은 359억 달러에 달한다. 태풍이 빈번하고 물과 전기가 부족한 섬에서 인류 디지털 문명의 심장을 만들어냈지만, 이 심장이 커질수록 이 섬이 그 대가를 감당할 수 있을지는 오히려 더욱 불투명해지고 있다.",
-        "category": "economy",
-        "href": "/ko/economy/tsmc",
-        "date": "2026-12-10T12:04:39+08:00",
-        "readingTime": 14,
-        "image": "/article-images/economy/tsmc-fabs-hsinchu-2020.webp"
-      },
-      {
-        "title": "중리 사건: 수정된 투표용지 하나, 어떻게 지방 민주주의의 출구를 타올랐는가",
-        "desc": "1977년 11월 19일, 허신량(許信良)이 타오위안 현장 선거에서 국민당 후보와 맞서면서 중리 국민소학교의 한 논쟁적 투표용지부터 시작되어 군중이 경찰서를 포위했다. 이 통제 불능의 밤은 투표가 어떻게 인식되는지를 바꾸었고, 여전히 보정해야 할 문서와 희생자를 남겼다. 본고는 선거운동 노래, 지방 파벌, 투표소 공간에서 출발하여 권위주의 시대의 질서가 어떻게 한 장의 투표 앞에서 설득력을 잃었는지 묻는다.",
-        "category": "history",
-        "href": "/ko/history/zhongli-incident",
-        "date": "2026-12-10T11:51:37+08:00",
-        "readingTime": 15,
-        "image": ""
-      },
-      {
-        "title": "마추 국제 예술 섬: 전시관이 없는 미술관, 열도 전체를 전시 공간으로 빌리다",
-        "desc": "작품들은 계란 공장, 잡화점, 예약이 필수인 레스토랑, 그리고 난간행 배 위에 놓여 있다. 연강현 정부와 중화문화총회가 공동 주최한 마추 국제 예술 섬은 10년 동안 5회 개최되어 네 고을 다섯 섬에 산재해 있으며, 자체 전시관을 건립하지 않았다. 전투용 동굴, 군부 영화관, 상점과 배편까지 모두 전시 공간으로 빌려 사용하며, 개장 시간은 상점 운영 시간에 맞춰진다. 이는 현장이 말한 '섬 박물관'의 가장 구체적인 모습이며, 빌려온 공간들 안에는 이미 누군가가 말을 건네고 있다.",
-        "category": "art",
-        "href": "/ko/art/matsu-biennial",
-        "date": "2026-12-10T11:51:37+08:00",
-        "readingTime": 17,
-        "image": "/article-images/art/matsu-biennial-qinbi-village-2025.webp"
-      },
-      {
-        "title": "위종성: 삼하의 요괴를 시먼딩에 그리다, 마조만화에서 벗어나게 하다",
-        "desc": "2009년 《마황강림》으로 동인サー클에서 전문 만화가로 데뷔한 위종성은, 2010년 연재 시작한 《명전록》을 통해 삼하, 시먼딩, 도교와 마조를 소년 모험 이야기로 끌어들였다. 직관과 달리 그는 '대만의 맛'을 먼저 설계하고 이야기를 채우는 것이 아니라, 시장, 버스, 주변 전설을 먼저 그림으로써 지역이 일상적인 디테일 속에서 꽃피어나게 하여 화등과 가자희 무대에 오르는 세계를 만들었으며, 만화 캐릭터가 종이 밖으로 생명력을 얻게 하여 대만 만화 산업과 신앙 재현을 이해하는 진입점이 되었다.",
-        "category": "people",
-        "href": "/ko/people/wei-tsung-cheng-comic-artist",
-        "date": "2026-12-10T11:51:37+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "타이완 여권: 국가와 식별성을 지니고 다니는 파란색 소책자",
-        "desc": "타이완 여권은 단순한 출국 통행증이 아니다. 2021년 확대된 'TAIWAN' 표기, 국휘를 둘러싼 정식 국명에서부터 칩 검증, 신청 법규, 면세 혜택 및 2025년 재고 논란까지, 이 여권은 국적, 행정 제도, 국제적 인정, 국경 기술 및 일상적인 여행을 하나의 표지에 압축하여, 작은 소책자가 세계가 타이완을 읽어내는 인터페이스가 되게 하고, 신원 정치가 매번 출발 전의 확인과 대기 속에 자리하도록 한다.",
-        "category": "lifestyle",
-        "href": "/ko/lifestyle/taiwan-passport",
-        "date": "2026-12-10T11:51:37+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "차이헤이피: MRT 역 이름을 등에 업고 자란 소년, 대만을 26만 명의 구독자 속에 담아내다",
-        "desc": "2002년에 태어난 차이룽안은 고등학생 시절 교통 주제를 다루는 콘텐츠가 없다는 생각에 영상 제작을 시작했으며, 첫 작품은 타이베이 MRT 상식 시리즈였습니다. 그는 자료 조사, 지도 제작, 시나리오 작성 및 편집을 혼자서 도맡으며 '철도바(鐵道吧)' 시리즈를 통해 100여 편의 교통 건설 영상을 축적했습니다. 2025년 초 9개월간의 휴재 끝에 채널 개설 12주년을 맞아 이름을 바꾸고 복귀하였으며, '대만 360' 향토 시리즈를 선보이며 우치우(烏坵)와 같이 잊혀진 구석구석을 카메라에 담았습니다. 같은 해 제26회 금로상(金路獎) 특별공로상을 수상했으며, 그의 영상은 고등학교 지리 교과서에도 수록되었습니다.",
-        "category": "people",
-        "href": "/ko/people/tsai-heipi",
-        "date": "2026-12-10T11:05:06+08:00",
-        "readingTime": 13,
-        "image": "/article-images/people/mrt-tamsui-line-train-2017.webp"
-      },
-      {
-        "title": "창람구: 흰 가운의 거리를 카메라 앞으로",
-        "desc": "타이완대학 의학과 졸업 소아과 의사, 현재 애플트리 북대 분원 주치의, 2017년부터 '창람구의 의학 세계' 운영. 그는 딱딱한 지식 영상에서 의학 드라마 분석과 시사 평론으로 전환했고, 팬데믹 기간 백신 설명으로 공론장에 진입했다. '시청자가 알아듣기 쉽게 의학을 설명한다'는 원칙을 지키며: 유튜브에서 영상 분석, 팟캐스트에서 의료 뉴스 논의, 방거쯔에 장문 게재, 책 출간과 강연 진행, 오랫동안 전문성·연출·상업 협업 사이에서 공정한 선을 지켜왔다.",
-        "category": "people",
-        "href": "/ko/people/cang-lan-ge-doctor",
-        "date": "2026-12-10T08:37:22+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "관광버스: 대만인을 태우고 60년간 산과 바다를 오간 철제 상자의 왜 반복되는 사고",
-        "desc": "일제강점기 14세 차장 여승이었던 위리우쥤란, 1959년 금마호의 중허관 도로 개통, 1980년대 국도를纵横했던 야계차(무면허 차량), 2017년 나항 시스템 교차로 전복 참사(33명 사망)에 이르기까지, 관광버스는 전후 대만의 모든 관광 꿈, 성지순례단, 그리고 현장 학습을 견인했다. 그러나 의탁 운영 제도, 저가 경쟁, 장시간 노동은 이 철제 상자를 섬에서 가장 위험한 교통수단 중 하나로 만들었다. 2026년 새해 첫날 시행되는 운전사 신분 식별 제도가 이 악순환을 끝낼 수 있을까?",
-        "category": "lifestyle",
-        "href": "/ko/lifestyle/tour-bus",
-        "date": "2026-12-10T08:37:22+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "석문수쿠: 가뭄 해결을 위한 댐이 이주민과 수문화를 어떻게 저장했는가",
-        "desc": "1954년 천청더가 석문수쿠 설계위원회를 주재하며, 타오위안의 물 부족, 전후 재정 상황과 미국 원조 기술이 함께 국가 의제에 대댐을 올렸다. 1964년 준공 후 관개, 발전, 홍수 통제 및 공공 용수를 공급했으며, 침수 지역 주민들의 이주도 유발했다. 석문수쿠의 역사는 단순한 공학적 승리가 아니라, 누가 물을 얻고 누가 대가를 치르며, 국가가 어떻게 공학적 편익과 지역 생활을 같은 지도 위에 배치했는지에 대한 장기적인 협상이다.",
-        "category": "history",
-        "href": "/ko/history/shihmen-reservoir",
-        "date": "2026-12-09T16:44:49+08:00",
+        "href": "/es/people/chen-ssu-hung-writer",
+        "date": "2026-12-12T14:44:21+08:00",
         "readingTime": 9,
-        "image": "/article-images/history/shimen-dam-overlook.webp"
-      },
-      {
-        "title": "타이완주청: 한 행정청사가 도시의 질서를 어떻게 배열하고 시민에 의해 재사용되었는가",
-        "desc": "타이완주청은 1913년分期 건설을 시작해 1934년 현재 규모를 완성했다. 식민 행정의 영구 청사로 기능한 후, 전후에도 도시 정부의 업무 현장으로 계속 사용되었다. 거리 모퉁이, 아치 통로, 부속 건물 및 복원 공사 현장을 통해 볼 때, 이는 단순한 신고전주의 양식의 유적이 아니라 권력, 공학, 노동 및 시민의 기억이 한 주소에 중첩된 공공 건축물이다.",
-        "category": "history",
-        "href": "/ko/history/taichung-prefectural-hall",
-        "date": "2026-12-09T16:44:49+08:00",
-        "readingTime": 17,
-        "image": "/article-images/history/taichung-prefectural-hall-exterior.webp"
-      },
-      {
-        "title": "고슝항: 한 항구가 다구(打狗), 하마성(哈瑪星)과 공업 도시를 어떻게 연결했는가",
-        "desc": "1908년 시작된 다구(打狗) 항구 건설은 배를 들여오는 직선 공사가 아니었다. 그것은 종관철도, 설탕과 바나나 수출, 세관과 항무 관서, 하마성의 매립 지구, 그리고 전후 컨테이너와 중공업으로 고슝의 도시 규모를 다시 쓴 계획을 동시에 움직였다. 오늘날 옛 항구의 바나나 창고와 항사관이 다시 주목받을 때, 고슝항이 남긴 문제도 선명해진다. 세계로 화물을 보내기 위해 확장된 항구가, 강가에서 사는 사람들이 자신의 도시를 진정으로 보게 하려면 어떻게 해야 하는가?",
-        "category": "culture",
-        "href": "/ko/culture/port-of-kaohsiung",
-        "date": "2026-12-09T15:51:20+08:00",
-        "readingTime": null,
         "image": ""
       },
       {
-        "title": "샤오상농: 게임 PM에서 INSIDE 창업자까지, 대만 인터넷 업계의 이장님",
-        "desc": "송강과기(松崗科技)의 게임 제품 매니저에서 인터넷 관찰가로 거듭난 샤오상농은 2009년 다섯 명의 친구와 함께 공동 필기 블로그로 INSIDE을 창업하여 날카로운 인터넷 트렌드 분석을 선보였으며, 2011년에는 대만 최대 레시피 플랫폼인 아이쿠킹(iCook)을 공동 출시했습니다. 두 회사는 4년 간격으로 미디어 그룹인 키앤(關鍵評論網)에 매각되었는데, 그중 INSIDE은 대만 최초의 인터넷 미디어 공식 인수합병 사례로 기록되었습니다. 인터넷 업계에서 '이장님'이라 불리는 그는 현재 팟캐스트 '세차(塞掐)'를 진행하며 기술 업계의 트렌드를 지속적으로 전달하고 있습니다.",
+        "title": "Hualien: 129 años de invisibilidad del pueblo Sakizaya, el Taroko recuperado por el reconocimiento oficial, y el 0403 que lo volvió a alejar",
+        "desc": "En 1878, el ejército Qing ató al jefe del clan Dagohuwan, Komod Pazik, a un árbol de banyan para ejecutarlo en pedazos; el pueblo Sakizaya se escondió entre los Amis durante 129 años. En 2004, el pueblo Taroko emergió de los Atayal para convertirse en la duodécima etnia; en 2007, el gobierno de Chen Shui-bian reconoció a los Sakizaya como la decimotercera etnia. El 3 de abril de 2024, a las 7:58 a. m., el terremoto de magnitud 7.1 destruyó de golpe la Boca de las Golondrinas, la Gruta de los Nueve Recodos y el sendero Sakadang del Parque Nacional Taroko. En 2024, los turistas fueron solo 210.000, frente a los 6,6 millones de un año normal. En una tierra de apenas 5 kilómetros de ancho entre mar y montaña, el destino de las seis etnias indígenas siempre ha temblado junto con las placas tectónicas.",
+        "category": "geography",
+        "href": "/es/geography/hualien-county",
+        "date": "2026-12-12T11:34:01+08:00",
+        "readingTime": 18,
+        "image": "/article-images/geography/cingshui-cliffs-suhua-highway-2009.webp"
+      },
+      {
+        "title": "Kowen Ko: Creciendo al otro lado del mar, cantando solo para quienes se sientan a escuchar",
+        "desc": "En 2013, un estudiante universitario fue inscrito burlonamente por sus compañeros en un concurso de canto y ganó con dos canciones de Coldplay autointerpretadas. Se llama Kowen Ko; su voz grave, descrita como de «tío mayor», y su ritmo pausado, sin prisas, le han abierto un lugar pequeño pero profundo en la música independiente de Taiwán. Creció al otro lado del mar, compuso con una guitarra rota en Bombay y cantó a los residentes de la acera opuesta frente a una tienda de antigüedades centenaria en Taichung. Chen Chien-chih lo produjo durante nueve años para tres álbumes sin presionarlo ni una sola vez; en 2025, su versión reescrita y cantada de «La respuesta de Dios» para una serie de televisión en hakka se llevó el Premio Golden Bell.",
         "category": "people",
-        "href": "/ko/people/tony-hsiao-inside-founder",
-        "date": "2026-12-09T15:51:20+08:00",
-        "readingTime": null,
-        "image": ""
+        "href": "/es/people/ke-zhi-tang-musician",
+        "date": "2026-12-12T11:25:39+08:00",
+        "readingTime": 18,
+        "image": "/article-images/people/kowen-ko-portrait.webp"
       },
       {
-        "title": "19세기 장뇌 전쟁: 세계가 원한 향기, 원주민의 산에 숨겨지다",
-        "desc": "1864년 스윈후(史溫侯)는 단수이에서 세 가지 숫자를 기록했다: 6, 16, 28. 장뇌 한 짐이 원산지에서 홍콩까지 이동하며 가격은 다섯 배 가까이 뛰었다. 그 차액은 도태(道台)의 주머니, 즉 원주민의 산으로 흘러 들어갔다.",
-        "category": "history",
-        "href": "/ko/history/19th-century-camphor-wars",
-        "date": "2026-12-08T22:06:35+08:00",
+        "title": "La caseta de peaje: los tres segundos desaparecidos en la autopista",
+        "desc": "El día que se inauguró la caseta de peaje de Taishan en 1974, entregar un vale de diez viajes tardaba menos de tres segundos. Ese gesto fue luego medido con precisión por el Estado y comprimido a 3,7 segundos; en 2013 se comprimió todo a cero, lo que provocó una batalla judicial de once años para 947 cobradores. Hoy quedan tres casetas en la autopista: se pueden ver, pero no se puede detenerse.",
+        "category": "lifestyle",
+        "href": "/es/lifestyle/toll-station",
+        "date": "2026-12-12T11:25:39+08:00",
+        "readingTime": 15,
+        "image": "/article-images/lifestyle/taishan-toll-station-2008.webp"
+      },
+      {
+        "title": "Tintura con Índigo: Dos siglos después, volviendo a cultivar la misma planta",
+        "desc": "En agosto de 1999, Chen Ching-lin guió al taller de tintura de Sanxia para teñir la primera bufanda azul en más de setenta años. Desde ser un producto principal de exportación durante el periodo Qing hasta quedar solo con diez familias en 1940, esta artesanía que requiere esperar a bacterias vivas ha encontrado ahora respuestas diferentes en Sanxia, Miaoli, Taiping y Jingliao: ¿el propósito del resurgimiento es recuperar un color vivo o encontrar una marca vendible?",
+        "category": "culture",
+        "href": "/es/culture/taiwan-indigo-dyeing",
+        "date": "2026-12-12T11:21:12+08:00",
         "readingTime": null,
-        "image": "/article-images/history/great-camphor-tree-stopel-1898.webp"
-      }
-    ],
-    "es": [
+        "image": "/article-images/culture/sanxia-indigo-tiedye-2020.webp"
+      },
+      {
+        "title": "Sodagreen: Les tomó veinte años descubrir que incluso su nombre sería objeto de un litigio",
+        "desc": "En 2001, en el escenario de los Premios Golden Spin de la Universidad Nacional de Chengchi, cuatro estudiantes ganaron el premio a la banda más popular con su canción Mirar; en 2003, durante el Festival de la Playa de Gongliao, el productor Lin We-che escuchó su actuación en el pequeño escenario de rock bajo una ola de calor y solo dijo: \"Es este grupo\". Desde entonces, la cuarta serie de Wawa recorrió Taitung, Londres, Pekín y Berlín, y con el álbum Invierno Inacabado se llevó de golpe cinco premios Golden Melody; sin embargo, a partir de 2019, debido a una disputa legal por la marca registrada del nombre de la banda, los seis integrantes dividieron sus caracteres para convertirse en Wu Ding Yi y continuar haciendo música. No fue hasta 2022 que Lin We-che anunció que \"era hora de dejarlo ir\", y en 2023, ante veinte mil espectadores en el Taipei Arena, Wu Qing-feng volvió a proclamar: \"Nosotros somos Sodagreen\".",
+        "category": "music",
+        "href": "/es/music/sodagreen",
+        "date": "2026-12-12T11:21:12+08:00",
+        "readingTime": 28,
+        "image": "/article-images/music/sodagreen-six-members-2014.webp"
+      },
       {
         "title": "La guerra de Yiwei: los 148 días de la República de Formosa",
         "desc": "En 1895, la corte Qing cedió Taiwán a Japón. Funcionarios de la isla proclamaron la primera república de Asia, pero el presidente huyó a los diez días y el poeta a los cuatro. Quienes realmente quedaron a combatir fueron un joven hakka de 19 años y la milicia que reclutó gastando su fortuna. 148 días después, la república desapareció y comenzó el dominio japonés.",
@@ -1279,90 +1360,99 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 12,
         "image": "/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp"
-      },
-      {
-        "title": "Naturalismo de las islas de Taiwán: un diálogo de vida entre las islas y el mundo",
-        "desc": "Desde la migración por puentes terrestres en la Era de Hielo hasta los genes del papel de morera de los pueblos austronesios, Taiwán no es solo un refugio biológico, sino una encrucijada evolutiva.",
-        "category": "nature",
-        "href": "/es/nature/taiwan-island-natural-history",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 8,
-        "image": "/article-images/nature/formosan-landlocked-salmon-cijiawan-2018.webp"
-      },
-      {
-        "title": "Lu Hsiu-lien (呂秀蓮)",
-        "desc": "De rebel con sentencia de prisión a vicepresidenta: la vida legendaria de la primera mujer vicepresidenta del mundo chino.",
-        "category": "people",
-        "href": "/es/people/annette-lu",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/annette-lu-maritime-forum-legislative-yuan-2013.webp"
-      },
-      {
-        "title": "Chen Chu",
-        "desc": "De condenada a muerte en el Incidente de Formosa a la \"Mamá Flor\" del sur, ella es el testigo más emblemático de la transición democrática de Taiwán.",
-        "category": "people",
-        "href": "/es/people/chen-chu-democracy-activist",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/chen-chu-national-human-rights-commission-opening-2020.webp"
-      },
-      {
-        "title": "Chiang Kai-shek",
-        "desc": "Su estatua de bronce está siendo retirada, pero los cimientos que dejó—ya sea que los llames construcción o cadena—todavía sostienen cada carretera, cada escuela y cada elección de esta isla.",
-        "category": "people",
-        "href": "/es/people/chiang-kai-shek",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/chiang-kai-shek-official-portrait.webp"
-      },
-      {
-        "title": "Chiang Wei-shiu: El médico que diagnosticó las patologías coloniales con sus \"Conferencias Clínicas\"",
-        "desc": "En 1921, el médico Chiang Wei-shiu publicó las \"Conferencias Clínicas\", personificando a Taiwán como un \"niño con discapacidad cultural mundial\" y diagnosticando la causa como desnutrición intelectual. Fundó la Asociación Cultural de Taiwán y el primer partido político legal, el Partido Popular de Taiwán; pasó más de diez veces por prisión, tejiendo una red de despertar entre el Hospital Dà'ān y el restaurante Chūn Fēng Déyì Lóu, dejando como legado \"los compatriotas deben unirse, la unidad es verdaderamente poderosa\".",
-        "category": "people",
-        "href": "/es/people/chiang-wei-shui",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 15,
-        "image": "/article-images/people/chiang-wei-shui-portrait-1922.webp"
-      },
-      {
-        "title": "El Rey Pato, Zhu Yigui: el primer líder insurgente que se proclamó rey en Taiwán",
-        "desc": "Explora los pormenores del incidente de Zhu Yigui en 1721, desde la trayectoria legendaria de un criador de patos hasta su coronación, y su profundo impacto en las políticas de gobierno de la dinastía Qing en Taiwán.",
-        "category": "people",
-        "href": "/es/people/chu-yi-kuei-qing-rebel",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 6,
-        "image": "/article-images/people/yamuliao-xingan-temple-neimen-2022.webp"
-      },
-      {
-        "title": "Deng Yuxian: Hakka 1906, lluvia de abril — Los treinta y nueve años del padre de las canciones taiwanesas",
-        "desc": "Compositor que sentó las bases de la canción popular en taiwanés mediante el uso de armonías occidentales. Proveniente de una familia intelectual hakka en Longtan, Taoyuan, su nombre real era Deng Bingyan; tras graduarse en la escuela normal, trabajó como maestro de primaria. En 1933, fue contratado por Columbia Records como compositor exclusivo y, en menos de dos años, compuso sus cuatro obras maestras: \"Sijihong\", \"Yeyechou\", \"Wangchunfeng\" y \"Yuye Hua\", conocidas colectivamente como \"Lluvia de abril\". Bajo el control de la guerra, regresó para enseñar en la Escuela Primaria de Qionglin, Hsinchu, y falleció en 1944 en el Hospital de Zhudong a los 39 años. Sus cuatro melodías han sido versionadas por múltiples generaciones de cantantes y siguen siendo populares hasta hoy.",
-        "category": "people",
-        "href": "/es/people/deng-yu-xian-taiwanese-song-composer",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 7,
-        "image": "/article-images/people/teng-yu-hsien-bust-longtan-lake-2016.webp"
-      },
-      {
-        "title": "Tu Tsung-ming",
-        "desc": "Primer doctor en medicina de la historia de Taiwán, nacido en 1893 en Sanzhi, obtuvo su doctorado en la Universidad Imperial de Kyoto en 1922, noticia de portada en los periódicos taiwaneses. Inventó el «método de desintoxicación gradual», ayudando a más de 11.498 adictos al opio a rehabilitarse en 17 años, resolviendo el problema del opio que aquejaba a Taiwán desde hacía trescientos años; el principio de detección de morfina en orina que inventó sigue siendo el método fundamental para el control de drogas a nivel mundial, y fue también el fundador de la Facultad de Medicina de Kaohsiung, la primera universidad privada de Taiwán.",
-        "category": "people",
-        "href": "/es/people/du-congming-founder-of-modern-medicine-in-taiwan",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/tu-tsung-ming-chiang-wei-shui-medical-students.webp"
-      },
-      {
-        "title": "Preferir quemarse antes que oxidarse: MacKay y su amada Formosa",
-        "desc": "El misionero de la Iglesia Presbiteriana de Canadá desembarcó en Tamsui en 1872 a los 28 años. Aprendió taiwanés con pastores de ganado y, con una Biblia en una mano y un fórceps en la otra, se adentró en los templos y campos del norte de Taiwán; extrajo más de 20,000 dientes durante su vida y fundó el Hospital de Tamsui. Recolectó especímenes de serpientes y helechos, registró las costumbres de los pueblos indígenas y estableció la Escuela Oxford junto con la primera escuela para mujeres en Taiwán. Tras dedicarse a su labor durante 30 años, falleció debido a un cáncer de garganta y fue sepultado en el campus de una escuela en Tamsui, dejando como lema: \"Preferir quemarse antes que oxidarse\".",
-        "category": "people",
-        "href": "/es/people/george-leslie-mackay",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 8,
-        "image": "/article-images/people/george-leslie-mackay-portrait.webp"
       }
     ],
     "fr": [
+      {
+        "title": "Résilience du réseau électrique : après la panne, qui peut redémarrer la ville en premier ?",
+        "desc": "Les grandes pannes du 15 août 2017 et du 3 mars 2022 ont révélé que la vulnérabilité du réseau taïwanais ne réside pas seulement dans la capacité de production, mais dans les nœuds centralisés, les procédures d'exploitation, les équipements de transport-distribution et la capacité de reprise locale. Lorsque l'électricité devient le socle commun de la santé, des transports, des communications et de l'industrie, la résilience n'est plus un simple problème d'ingénierie pour Taipower, mais la question de savoir comment une ville entière redémarre après avoir perdu le courant.",
+        "category": "society",
+        "href": "/fr/society/taiwan-grid-resilience",
+        "date": "2026-12-12T14:49:27+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "L'incident de Mudan : collision de civilisations et éveil de la souveraineté sous le canyon de Shimen",
+        "desc": "En 1874, une opération militaire déclenchée par un naufrage a fait du canyon de Shimen, au sud de Taïwan, l'épicentre de la géopolitique est-asiatique moderne.",
+        "category": "history",
+        "href": "/fr/history/mudan-incident",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "Yam : De l'affaire « Taïwan indépendant » à l'enfant « Petit Patate Douce », l'idéal et la déception d'un moteur de recherche local",
+        "desc": "En 1994, Chen Cheng-jen et un groupe de jeunes militants créent Yam, le premier moteur de recherche en chinois et le premier portail web de Taïwan, ancrant la mémoire collective à travers « Petit Patate Douce ». Face à la bulle internet et à la concurrence des géants internationaux, cet idéal né d'une préoccupation sociale cède finalement devant la réalité commerciale, disparaissant en 2006. Plus qu'un reflet du développement internet taïwanais, c'est un dialogue profond entre idéalisme et réalisme économique.",
+        "category": "technology",
+        "href": "/fr/technology/yam-yam-taiwan-portal",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Chen Si-hong : de Yongjing à Berlin, un écrivain sans cesse rattrapé par sa terre natale",
+        "desc": "Né en 1976 dans une famille paysanne de Yongjing, dans le comté de Changhua, il est le neuvième enfant, avec sept sœurs et un frère aînés. Diplômé du département d'anglais de l'Université Fu Jen et de l'Institut d'art dramatique de l'Université nationale de Taïwan, il part pour Berlin en 2004 en tant que correspondant spécial d'une chaîne de télévision, y emmenant son écriture, sa traduction et sa performance au fil des années européennes. Son roman « Lieu hanté » (Ghost Place), publié en 2019 et ancré dans le paysage de Yongjing, a reçu le Taiwan Literature Golden Classic Award et le Golden Tripod Award ; sa traduction anglaise a été sélectionnée dans la liste automnale du New York Times et ses droits ont été vendus en douze langues. Tout en fuyant sa terre natale, il y inscrit Yongjing, la famille, le genre et le corps dans ses romans.",
+        "category": "people",
+        "href": "/fr/people/chen-ssu-hung-writer",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "La teinture à l'indigo : deux cents ans plus tard, cultiver à nouveau la même plante de *Strobilanthes cusia*",
+        "desc": "En août 1999, Chen Ching-lin a guidé l'atelier de teinture de Sanxia pour produire le premier foulard indigo en plus de soixante-dix ans. De marchandise d'exportation majeure sous la dynastie Qing à seulement dix familles survivantes en 1940, cet art qui exige d'attendre l'action de micro-organismes vivants trouve aujourd'hui à Sanxia, au Zhuoye Cabin de Miaoli, au Bleu de Taiping de Taichung et à Jingliao de Tainan des réponses distinctes. L'objectif de la revitalisation est-il de retrouver une couleur vivante dans une cuve, ou de construire une marque commercialisable ?",
+        "category": "culture",
+        "href": "/fr/culture/taiwan-indigo-dyeing",
+        "date": "2026-12-12T11:25:37+08:00",
+        "readingTime": null,
+        "image": "/article-images/culture/sanxia-indigo-tiedye-2020.webp"
+      },
+      {
+        "title": "Lien-Cheng Wang (Xia Ba) : L'artiste taïwanais d'installations sonores qui fait tourner 23 machines pour lire simultanément les _Analectes_",
+        "desc": "Né à Taipei en 1985, diplômé de l'Université nationale Donghua (génie informatique) et de l'Université nationale des arts de Taipei (arts technologiques). En 2017, il remporte le premier prix de sculpture du Lumen Prize à Londres avec _Reading Plan_ (23 machines à tourner les pages lisant simultanément les _Analectes_), suivi l'année suivante par le premier prix du Taipei Fine Arts Prize. Membre du groupe d'art sonore taïwanais i/O Lab, curateur de _Lacking Sound Festival_ (2009-2010), l'un des six artistes du projet _Project %_ de FAB DAO, il est actuellement professeur adjoint au département des arts des nouveaux médias de l'Université nationale des arts de Taipei. De l'exposition personnelle _Beyond Consciousness_ (2022) au Musée des Beaux-Arts de Taïpei avec cinq installations automatiques, à _Beyond the Machine_ (2025) au Musée d'art Guandu qui interroge l'éthique de l'IA via des plateformes automatisées de statues bouddhistes, chrétiennes et divinités taoïstes, Lien-Cheng Wang est un créateur taïwanais qui inscrit les trois fils de l'algorithme, de la mécanique et du son dans une même histoire de l'art sonore contemporain.",
+        "category": "art",
+        "href": "/fr/art/wang-lien-cheng-artist",
+        "date": "2026-12-12T11:25:37+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "Taïwan : les générations de la cinquième à la neuvième année de la République de Chine : pendant trente ans, l'insulte de « fraise » a visé trois cohortes ; ce qui a basculé, c'est l'escalator sous leurs pieds",
+        "desc": "Lorsque le terme de « génération fraise » a été imprimé pour la première fois en 1993, il visait les membres de la cinquième génération, aujourd'hui quinquagénaires et nostalgiques de Yakult. En trente ans, les cibles de cette insulte ont changé, mais l'étiquette est restée inchangée. Ce qui a véritablement bougé entre ces cinq cohortes, c'est l'escalator de la méritocratie : il a ralenti vers 2002, son entrée a été surélevée par les prix immobiliers, puis il s'est scindé en deux : celui qui ne dépend que des salaires est pratiquement à l'arrêt, tandis que celui soutenu par le capital familial continue de fonctionner.",
+        "category": "society",
+        "href": "/fr/society/taiwan-generations",
+        "date": "2026-12-12T11:25:37+08:00",
+        "readingTime": 18,
+        "image": "/article-images/society/budaixi-puppets-2023.webp"
+      },
+      {
+        "title": "Industrie des semi-conducteurs : du transfert de technologie RCA au nitrure de gallium et à l'encapsulation quantique, 50 ans de révolution des matériaux",
+        "desc": "En 1973, l'ITRI a dépensé 4,5 millions de dollars américains pour acquérir la technologie des circuits intégrés auprès de l'américain RCA, envoyant 19 ingénieurs se former aux États-Unis ; ce coût de formation est devenu la première pierre du royaume taïwanais des semi-conducteurs. En 1987, Morris Chang a fondé TSMC, inaugurant un modèle de fonderie pure inédit ; quarante ans plus tard, le nœud 2 nm entre en production de masse à Kaohsiung, en tête mondialement, le nitrure de gallium réduit la taille de vos chargeurs rapides, l'encapsulation CoWoS soutient les puces IA de NVIDIA, le prochain champ de bataille s'étend déjà aux puces quantiques et à la science des matériaux, mais Taïwan n'a pas encore assuré sa place de fonderie dans l'ère quantique.",
+        "category": "technology",
+        "href": "/fr/technology/taiwan-semiconductor-industry",
+        "date": "2026-12-12T11:18:21+08:00",
+        "readingTime": 22,
+        "image": "/article-images/technology/silicon-vs-gan-charger-2025.webp"
+      },
+      {
+        "title": "Super-héros de la pelle et synchronicité insulaire : Comment la culture du bénévolat en cas de catastrophe à Taïwan façonne l'identité nationale",
+        "desc": "En partant des « super-héros de la pelle » lors des inondations de Mataian en 2025, nous revisitons la culture du bénévolat accumulée depuis le séisme de 921 en 1999, le mythe de la création et la résilience communautaire du village de Mataian, le modèle de Tzu Chi et la multipolarité des trois postes de commandement sur 500 mètres autour du site de Guangfu, tout en explorant les moments où la chanson de Chen Chien-nian, « Nous sommes des frères », est devenue un acte concret dans cette inondation.",
+        "category": "society",
+        "href": "/fr/society/taiwan-disaster-volunteer-culture",
+        "date": "2026-12-12T11:18:21+08:00",
+        "readingTime": 14,
+        "image": "/article-images/society/guangfu-921-memorial-2003.webp"
+      },
+      {
+        "title": "Miracle économique : De la tige de patate douce à TSMC, l'histoire de la résilience forgée par vingt millions de personnes",
+        "desc": "Au début des années 1950, le revenu par habitant à Taïwan n'excédait pas 100 dollars ; la « bonne vie » d'une fille d'agriculteur consistait en des tiges de patate douce accompagnées de 30 % de riz blanc. Quarante ans plus tard, le revenu par habitant à Taïwan franchit la barre des 10 000 dollars, hissant la région parmi les « Quatre dragons asiatiques ». Pourtant, le point de départ de cette résilience ne fut pas la zone de traitement à l'exportation, mais une réforme agraire qui échangea les titres de propriété contre des opportunités — avec, en chemin, des ouvrières travaillant 12 heures par jour, des patrons de PME engageant les économies familiales dans de petites usines, et un pari audacieux d'une valeur de 200 milliards de dollars taïwanais sur une réserve de change de seulement 1 milliard de dollars.",
+        "category": "economy",
+        "href": "/fr/economy/economic-miracle",
+        "date": "2026-12-12T11:18:21+08:00",
+        "readingTime": 15,
+        "image": "/article-images/economy/kaohsiung-epz-inauguration-1966.webp"
+      },
       {
         "title": "La guerre d'Iwei : les 148 jours de la République démocratique de Taïwan",
         "desc": "En 1895, la cour Qing cède Taïwan au Japon. Les officiels proclament la première république d'Asie, mais le président s'enfuit en dix jours et le poète part après quatre. Seuls un jeune Hakka de 19 ans et ses milices restent pour combattre.",
@@ -1542,99 +1632,63 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 12,
         "image": "/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp"
-      },
-      {
-        "title": "Naturalisme de l'archipel taïwanais : un dialogue entre les îles et le monde",
-        "desc": "Des migrations par ponts terrestres de l'ère glaciaire à l'ADN du mûrier papier des Austronésiens, Taïwan est non seulement un refuge biologique, mais aussi un carrefour de l'évolution.",
-        "category": "nature",
-        "href": "/fr/nature/taiwan-island-natural-history",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 8,
-        "image": "/article-images/nature/formosan-landlocked-salmon-cijiawan-2018.webp"
-      },
-      {
-        "title": "Lu Hsiu-lien (呂秀蓮)",
-        "desc": "De rebelle à vice-présidente : la vie légendaire de la première femme vice-présidente du monde chinois",
-        "category": "people",
-        "href": "/fr/people/annette-lu",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/annette-lu-maritime-forum-legislative-yuan-2013.webp"
-      },
-      {
-        "title": "Chen Ju",
-        "desc": "De condamnée à mort de l'incident de Kaohsiung à la « Maman Fleur » qui dominait le sud, elle est le témoin le plus marquant de la transition démocratique de Taïwan.",
-        "category": "people",
-        "href": "/fr/people/chen-chu-democracy-activist",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/chen-chu-national-human-rights-commission-opening-2020.webp"
-      },
-      {
-        "title": "Chiang Wei-shui: diagnostiquer la maladie coloniale avec leçon de clinique",
-        "desc": "En 1921, le médecin Chiang Wei-shui publie le manifeste \"Leçons de clinique\", diagnostiquant Taïwan comme un \"enfant malade de la civilisation mondiale\", dont la maladie est causée par une carence en nutrition intellectuelle. Fondateur de l'Association culturelle de Taïwan et du premier parti politique légal, le Parti du peuple de Taïwan, il est emprisonné plus de dix fois, tissant un réseau de réveil entre l'hôpital de Da'an et le restaurant printanier, laissant l'héritage \"Les compatriotes doivent s'unir, l'union est puissante\".",
-        "category": "people",
-        "href": "/fr/people/chiang-wei-shui",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 15,
-        "image": "/article-images/people/chiang-wei-shui-portrait-1922.webp"
-      },
-      {
-        "title": "Le Roi Canard, Zhu Yigui : le premier chef de rébellion à s'être proclamé roi à Taïwan",
-        "desc": "Exploration des origines et des conséquences de l'insurrection de Zhu Yigui en 1721, du parcours légendaire d'un éleveur de canards devenu roi à l'impact profond de cet événement sur la politique de gouvernance de Taïwan sous la dynastie Qing.",
-        "category": "people",
-        "href": "/fr/people/chu-yi-kuei-qing-rebel",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 6,
-        "image": "/article-images/people/yamuliao-xingan-temple-neimen-2022.webp"
-      },
-      {
-        "title": "Deng Yuxian : Hakka 1906, avril l'attente de la pluie — Le père de la chanson taïwanaise, trente-neuf ans",
-        "desc": "Compositeur qui a fondé la chanson populaire taïwanaise sur l'harmonie occidentale, né dans une famille lettrée hakka de Longtan, Taoyuan, sous le nom de Deng Bingyan, il a été instituteur après son diplôme de l'école normale. En 1933, il est engagé comme compositeur exclusif par Columbia Records et compose en moins de deux ans ses quatre chefs-d'œuvre : « Les Quatre Saisons rouges », « Chagrin d'une nuit de lune », « Attendant le vent du printemps », « Fleur de la nuit de pluie », connus collectivement sous le nom « Avril, l'attente de la pluie ». Sous le joug de la guerre, il retourne enseigner à l'école publique de Qionglin à Hsinchu, et meurt en 1944 à l'hôpital de Zhudong à l'âge de 39 ans, mais ses quatre mélodies continuent d'être reprises et transmises par des générations de chanteurs jusqu'à aujourd'hui.",
-        "category": "people",
-        "href": "/fr/people/deng-yu-xian-taiwanese-song-composer",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 7,
-        "image": "/article-images/people/teng-yu-hsien-bust-longtan-lake-2016.webp"
-      },
-      {
-        "title": "Tu Tsung-ming",
-        "desc": "Premier docteur en médecine de l'histoire de Taïwan, né en 1893 à Sanzhi, il obtient son doctorat en médecine de l'Université impériale de Kyoto en 1922, les journaux taïwanais en font la une. Il invente la « méthode de sevrage progressif », aidant plus de 11 498 toxicomanes à l'opium à se désintoxiquer en 17 ans, résolvant le problème de l'opium à Taïwan qui durait depuis trois cents ans ; le principe de détection de la morphine dans l'urine qu'il a inventé reste encore aujourd'hui la méthode de base pour les tests de dépistage de drogues dans le monde, et il est également le fondateur de la première université privée de Taïwan, le Collège médical de Kaohsiung.",
-        "category": "people",
-        "href": "/fr/people/du-congming-founder-of-modern-medicine-in-taiwan",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/tu-tsung-ming-chiang-wei-shui-medical-students.webp"
-      },
-      {
-        "title": "Mieux vaut brûler que rouiller : George Leslie Mackay et la Formose qu'il aimait profondément",
-        "desc": "Missionnaire de l'Église presbytérienne du Canada, il débarque à Tamsui en 1872 à l'âge de 28 ans, apprend le taïwanais auprès de jeunes bergers, et parcourt les temples et les champs du nord de Taïwan avec une Bible dans une main et une pince dentaire dans l'autre. Il extrait plus de 20 000 dents au cours de sa vie et fonde l'hôpital de Hobe. Il collecte des spécimens de serpents et de fougères, documente les coutumes autochtones, et établit l'Oxford College ainsi que la première école pour filles de Taïwan. Après 30 ans de dévouement, il meurt d'un cancer de la gorge et est enterré sur le campus du lycée de Tamsui, laissant pour devise : « Mieux vaut brûler que rouiller ».",
-        "category": "people",
-        "href": "/fr/people/george-leslie-mackay",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 8,
-        "image": "/article-images/people/george-leslie-mackay-portrait.webp"
-      },
-      {
-        "title": "Yoichi Hatta : de l'ingénierie hydraulique au « Canal mordant », l'empreinte coloniale d'un technocrate",
-        "desc": "Dans les années 1920, l'ingénieur japonais Yoichi Hatta a construit le réservoir de Wushantou et le canal Chianan dans la plaine de Chianan à Taiwan. Cette œuvre d'envergure mondiale a apporté des récoltes agricoles abondantes, mais en raison de sa nature d'exploitation coloniale et du fardeau pesant sur les paysans, elle a été surnommée « Canal mordant » par certains d'entre eux. Cet article examine en profondeur les mérites et les fautes de Yoichi Hatta, la dualité de sa philosophie de gestion, ainsi que l'empreinte complexe que cette histoire a laissée dans la société taïwanaise.",
-        "category": "people",
-        "href": "/fr/people/hatta-yoichi",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 15,
-        "image": "/article-images/people/hatta-yoichi-briefing-ishizuka-wushantou-1929.webp"
-      },
-      {
-        "title": "Lai He : le « Mazu de Changhua » vêtu de vêtements locaux, et sa balance qui ne fait jamais de compromis",
-        "desc": "Père de la nouvelle littérature taïwanaise, il sauvait des vies avec son scalpel et dénonçait les injustices avec sa plume. Durant l'époque coloniale japonaise, il portait fidèlement les vêtements traditionnels de l'île et se tenait aux côtés du peuple, ce qui lui valut d'être vénéré par les habitants de Changhua comme le « Mazu de Changhua ». Chaque année, à la veille du Nouvel An lunaire, il brûlait les factures de dettes des patients démunis. Il a écrit le premier poème moderne suite à l'incident des planteurs de canne à sucre de Erlin, a utilisé « Une balance » pour critiquer la violence des lois coloniales et « Élégie du pays du Sud » pour pleurer l'incident de Wushe. Témoin d'un demi-siècle de souffrances coloniales, ses œuvres demeurent aujourd'hui des symboles culturels de la résistance taïwanaise contre la violence du pouvoir.",
-        "category": "people",
-        "href": "/fr/people/lai-ho-father-of-taiwanese-literature",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 12,
-        "image": "/article-images/people/lai-ho-public-order-police-law-incident-release.webp"
       }
     ],
     "vi": [
+      {
+        "title": "Yam: Từ vụ án Hội độc lập Đài Loan đến Tiểu Phiên Thư Bảo Bảo, lý tưởng và sự tan vỡ của một công cụ tìm kiếm bản địa",
+        "desc": "Năm 1994, Trần Chính Nhiên cùng một nhóm thanh niên hoạt động xã hội đã thành lập Yam, xây dựng mạng World Wide Web đầu tiên tại Đài Loan cùng công cụ tìm kiếm tiếng Hoa, đồng thời khắc sâu vào ký ức của các thế hệ thông qua hình ảnh \"Tiểu Phiên Thư Bảo Bảo\". Tuy nhiên, trước sự bùng nổ của bong bóng internet và sự cạnh tranh từ các gã khổng lồ quốc tế, lý tưởng bắt nguồn từ sự quan tâm xã hội này cuối cùng vẫn không thể chống lại thực tế thương mại và phải rời khỏi thị trường vào năm 2006. Đây không chỉ là hình ảnh thu nhỏ của sự phát triển Internet tại Đài Loan, mà còn là một cuộc đối thoại sâu sắc giữa lý tưởng và thực tế kinh doanh.",
+        "category": "technology",
+        "href": "/vi/technology/yam-yam-taiwan-portal",
+        "date": "2026-12-12T14:49:27+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Trần Tư Hoành: Nhà văn trốn chạy từ Vĩnh Tĩnh đến Berlin, nhưng luôn bị quê hương đuổi kịp",
+        "desc": "Sinh năm 1976 tại một gia đình nông dân ở Vĩnh Tĩnh, Chương Hóa, là con thứ chín trong nhà với bảy chị gái và một anh trai. Sau khi tốt nghiệp khoa Tiếng Anh Đại học Phụ Nhân và cao học ngành Kịch nghệ Đại học Quốc lập Đài Loan, ông đến Berlin vào năm 2004 với tư cách phóng viên thường trú của đài truyền hình, mang theo việc viết lách, dịch thuật và biểu diễn vào những năm tháng tại châu Âu. Tác phẩm \"Nơi quỷ dữ\" xuất bản năm 2019 lấy Vĩnh Tĩnh làm bối cảnh trung tâm, đã giành Giải Văn học Đài Loan Kim Điển và Giải Kim Đỉnh; bản dịch tiếng Anh cũng được lọt vào danh sách sách mùa thu của tờ New York Times, với bản quyền được bán ra bằng 12 ngôn ngữ. Một mặt ông trốn chạy khỏi quê hương, mặt khác lại đưa Vĩnh Tĩnh, gia đình, giới tính và thân thể vào trong tiểu thuyết.",
+        "category": "people",
+        "href": "/vi/people/chen-ssu-hung-writer",
+        "date": "2026-12-12T14:49:27+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "Khả năng phục hồi lưới điện: Sau khi mất điện, ai sẽ là người khôi phục thành phố trước tiên?",
+        "desc": "Các sự cố mất điện lớn năm 2017 và 2022 cho thấy điểm yếu của lưới điện Đài Loan không chỉ nằm ở sản lượng mà còn ở các nút thắt tập trung, quy trình vận hành và năng lực phục hồi địa phương.",
+        "category": "society",
+        "href": "/vi/society/taiwan-grid-resilience",
+        "date": "2026-12-12T14:49:27+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "Tiết Trung Nguyên: Từ nỗi sợ an ủi cô hồn đến sự hòa giải tập thể của một hòn đảo",
+        "desc": "Tiết Trung Nguyên tại Đài Loan không chỉ là sự kính trọng đối với ma quỷ, mà còn là một bản ghi chép sinh tồn về quá trình khai phá, xung đột và hòa hợp sắc tộc. Từ sự hòa giải đầy nước mắt ở Keelung đến cuộc đua cướp cô cực hạn chế ở Tou-Cheng, lễ hội này tiết lộ cách người Đài Loan chuyển hóa nỗi sợ hãi thành điều ước hòa bình xã hội.",
+        "category": "culture",
+        "href": "/vi/culture/ghost-festival-zhongyuan",
+        "date": "2026-12-12T11:25:45+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "NET: Từ kho hàng xuất khẩu đến tủ đồ quốc dân, thương hiệu thời trang nội địa bí ẩn nhất",
+        "desc": "Vào cuối thập niên 1960, Hoàng Đằng Long (Huang Teng-long), một người xuất thân từ gia đình nông dân tại Đông Thế, Vân Lâm, đã thành lập \"Chợ Nội Trợ\" tại Cơ Long để bán các mặt hàng tồn kho từ xuất khẩu. Năm 1991, ông sáng lập thương hiệu riêng mang tên NET, với cửa hàng đầu tiên mở tại đường Nam Kinh Đông, Đài Bắc, và đến năm 1993 đã chính thức đổi tên toàn bộ Chợ Nội Trợ thành NET. Sau khi các thương hiệu thời trang nhanh quốc tế tiến quân vào Đài Loan, vào năm 2019, thương hiệu này đã tiếp quản nhà hàng lâu đời Vĩnh Phúc Lâu (Yongfu Lou) tại khu Đông đã đóng cửa với mức thuê NT$3.2 triệu mỗi tháng; đến năm 2024, doanh thu đã vượt mốc NT$8 tỷ. Từ năm 2009, cứ trước mỗi dịp Tết Nguyên Đán, thương hiệu này lại đóng cửa cửa hàng trong một giờ để phục vụ riêng cho trẻ em có hoàn cảnh khó khăn. Đầu năm 2024, doanh nghiệp này đã vướng vào cuộc chiến pháp lý với chính quyền thành phố Cơ Long liên quan đến quyền sở hữu tại Quảng trường Đông Ngạn Cơ Long.",
+        "category": "economy",
+        "href": "/vi/economy/net-night-economy-tourism",
+        "date": "2026-12-12T11:25:45+08:00",
+        "readingTime": 28,
+        "image": ""
+      },
+      {
+        "title": "Sự kiện Mudan: Sự va chạm văn minh và thức tỉnh chủ quyền dưới hẻm núi Shimen",
+        "desc": "Năm 1874, một chiến dịch quân sự bắt nguồn từ tai nạn hàng hải đã biến hẻm núi Shimen ở cực nam Đài Loan trở thành tâm điểm của cục diện Đông Á cận đại. Đây không chỉ là phép thử cho sự bành trướng của Đế quốc Nhật Bản, mà còn là bước ngoặt định mệnh khiến triều đình nhà Thanh chuyển từ phòng ngự biên thùy sang quản lý tích cực.",
+        "category": "history",
+        "href": "/vi/history/mudan-incident",
+        "date": "2026-12-12T11:18:55+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
       {
         "title": "MTV: Trong phòng vệ sinh, xem phim không bao giờ là trọng tâm",
         "desc": "Năm 1985, \"MTV Siêu Cảm Tính Trung Tâm Xem Phim\" Đài Bắc tạo ra những vách ngăn gỗ đầu tiên, mang rạp chiếu phim vào một phòng chỉ bé bằng một chiếc ghế dài. Đến 1988 toàn Đài Loan có hơn 600 cửa hàng, nhưng năm 1992 \"Điều 301 đặc biệt\" của Mỹ quét sạch mọi thứ, MTV Hệ Mặt Trời đóng cửa lại. Những phòng vệ sinh không để lại bộ phim, mà để lại thế hệ Đài Loan đầu tiên tưởng tượng về \"không gian riêng tư\".",
@@ -1850,63 +1904,99 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": null,
         "image": "/article-images/history/government-general-building-taihoku.webp"
-      },
-      {
-        "title": "Sự kiện Kaohsiung",
-        "desc": "Một phiên tòa quân sự vốn được cho sẽ khiến phong trào đối lập sụp đổ hoàn toàn, nhưng nhờ xét xử công khai và báo chí đăng tải toàn văn mà bất ngờ trở thành bài tuyên truyền mạnh mẽ nhất cho dân chủ tại Taiwan.",
-        "category": "history",
-        "href": "/vi/history/kaohsiung-incident-formosa-incident",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/jingmei-first-court-bench-2023.webp"
-      },
-      {
-        "title": "Chính phủ Trung Hoa Dân Quốc di cư tới Đài Loan và tái thiết sau chiến tranh",
-        "desc": "Nghiêm Gia Cầm từ Phúc Kiến bước tới, chứng kiến lịch sử di cư Chính phủ năm 1949 tới Đài Loan. 1,2 triệu binh dân, 38 năm thiết quân luật, cải cách đất đai — lịch sử này đã tái thiết Đài Loan như thế nào?",
-        "category": "history",
-        "href": "/vi/history/kmt-government-relocation-and-postwar-reconstruction",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 18,
-        "image": "/article-images/history/land-reform-acts-display-2021.webp"
-      },
-      {
-        "title": "Thời kỳ tiền sử và người bản địa: Từ văn hóa Trường Bình 2-3 vạn năm đến điểm khởi phát của ngữ tộc Nam Đảo",
-        "desc": "Hoạt động của con người sớm nhất tại Đài Loan là văn hóa Trường Bình (thời kỳ đồ đá cũ, di tích Bát Tiên Động) cách đây khoảng 2-3 vạn năm; chính thức công nhận 16 dân tộc bản địa. Trong 10 nhánh lớn của ngữ hệ Nam Đảo hiện tồn tại, Đài Loan sở hữu 9 nhánh, khiến nơi đây được xem là một trong những nguồn phát triển có thể có của ngữ tộc Nam Đảo; nghiên cứu mới nhất năm 2024 chỉ ra rằng dòng di cư từ Đài Loan chiếm khoảng 20%, cùng với đường lan tỏa từ Indonesia, cho thấy sự đồng thuận học thuật vẫn đang hình thành. Đến thế kỷ 17, đã tồn tại liên minh bộ lạc xuyên vùng của Đại Đổ Vương quốc, trong khi văn hóa Thập Tam Hành mở ra thời đại đồ sắt.",
-        "category": "history",
-        "href": "/vi/history/prehistoric-era-and-indigenous-peoples",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 7,
-        "image": "/article-images/history/baxian-caves-changbin-2011.webp"
-      },
-      {
-        "title": "Chiến tranh tâm lý: Từ tường phát thanh Kim Môn đến chuyển dịch mô hình chiến tranh nhận thức AI",
-        "desc": "Từ những lời kêu gọi của Đặng Lệ Quân tại tường phát thanh Kim Môn những năm 1960, những 'thực phẩm đầu hàng' được thả từ trên cao, đến kỷ nguyên số năm 2026 với sự thâm nhập thông tin và thao túng nhận thức bằng AI, chiến tranh tâm lý hai bờ đã từ việc cám dỗ bằng vật chất vật lý chuyển biến thành công phòng ngữ nghĩa số. Bài viết chi tiết hệ thống hóa bối cảnh lịch sử chiến tranh tâm lý Đài Loan đối với Trung Quốc, danh sách vật tư cụ thể, và so sánh thách thức giai đoạn công nghiệp hóa AI hiện tại.",
-        "category": "history",
-        "href": "/vi/history/psychological-warfare",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 8,
-        "image": "/article-images/history/kinmen-beishan-broadcasting-wall-2013.webp"
-      },
-      {
-        "title": "Thời kỳ Thanh trị",
-        "desc": "Giai đoạn 1683–1895 khi nhà Thanh cai trị Đài Loan khoảng 212 năm, từ chính sách tiêu cực sang xây dựng tích cực, đặt nền tảng cho hiện đại hành chính Đài Loan và xã hội người Hán",
-        "category": "history",
-        "href": "/vi/history/qing-dynasty-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/taiwan-dili-tu-kangxi-map-section.webp"
-      },
-      {
-        "title": "Sự kiện tàu Formosa: 181 người lính không thể đánh bại bằng lực, Trường Kiết Đức dùng 45 phút để thương lượng xong",
-        "desc": "Năm 1867, 181 quan chứng quân Mỹ trên bán đảo Hạ Long bị bộ đội Atayal đánh bại trong rừng rậm. Chỉ huy bị thương. Ba tháng sau, người lãnh sự Mỹ Li Xian de ngồi xuống và thương lượng trong 45 phút để ký thỏa thuận Bán Đất Nam. Thỏa thuận này giúp bảo vệ bộ đội, nhưng bên kia là Li Xian de, sau bảy năm mang cùng bản đồ đó đến với Đế quốc Nhật Bản, hỗ trợ lên kế hoạch xuất quân năm 1874.",
-        "category": "history",
-        "href": "/vi/history/rover-incident-and-tauketok",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/rover-case-south-formosa-map-legendre-1869.webp"
       }
     ],
     "id": [
+      {
+        "title": "Resiliensi Jaringan Listrik: Setelah Pemadaman, Siapa yang Bisa Memulihkan Kota Terlebih Dahulu?",
+        "desc": "Pemadaman besar 815 tahun 2017 dan 303 tahun 2022 menunjukkan bahwa kerentanan jaringan listrik Taiwan bukan hanya pada kapasitas pembangkitan, melainkan pada titik pusat yang terpusat, prosedur operasi, peralatan transmisi-distribusi, dan kemampuan pemulihan lokal.",
+        "category": "society",
+        "href": "/id/society/taiwan-grid-resilience",
+        "date": "2026-12-12T14:49:27+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "Peristiwa Mudan: Benturan Peradaban dan Kebangkitan Kedaulatan di Bawah Lembah Shimen",
+        "desc": "Pada tahun 1874, sebuah aksi militer yang dipicu oleh bencana laut menjadikan Lembah Shimen di ujung selatan Taiwan sebagai epicentrum tata ruang Asia Timur modern. Ini bukan hanya batu uji ekspansi Kekaisaran Jepang, melainkan juga titik balik nasib bagi Dinasti Qing dari pertahanan perbatasan menuju pengelolaan aktif.",
+        "category": "history",
+        "href": "/id/history/mudan-incident",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "Yam: Dari Kasus Duk Taiwan Hui ke Baby Yam, Idealisme dan Keputusasaan Mesin Pencari Lokal",
+        "desc": "Pada 1994, Chen Cheng-jan beserta sekelompok aktivis muda mendirikan Yam, membangun World Wide Web dan mesin pencari bahasa Tionghoa pertama Taiwan, serta menanamkan \"Baby Yam\" ke dalam kenangan generasi. Namun, di tengah gelembung dot-com dan persaingan raksasa internasional, idealisme yang berakar pada kepedulian sosial itu akhirnya tak mampu menahan realitas bisnis, dan mundur dengan sunyi pada 2006. Ini bukan hanya cerminan perkembangan internet Taiwan, melainkan dialog mendalam antara idealisme dan realitas komersial.",
+        "category": "technology",
+        "href": "/id/technology/yam-yam-taiwan-portal",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Chen Sihong: Penulis yang Melarikan Diri dari Yongjing ke Berlin, Namun Selalu Terkejar oleh Kampung Halamannya",
+        "desc": "Lahir pada tahun 1976 di keluarga petani di Yongjing, Changhua, ia adalah anak kesembilan dengan tujuh kakak perempuan dan satu kakak laki-laki. Lulus dari Departemen Bahasa Inggris Universitas Fu Jen dan Program Pascasarjana Studi Teater Universitas Nasional Taiwan, ia berangkat ke Berlin pada tahun 2004 sebagai koresponden televisi, membawa aktivitas menulis, menerjemahkan, dan pertunjukan ke dalam tahun-tahunnya di Eropa. Novelnya yang berjudul \"Ghost Place\" (Gui Di Fang) yang diterbitkan pada tahun 2019 menjadikan Yongjing sebagai lanskap inti, memenangkan Penghargaan Sastra Klasik Taiwan dan Penghargaan Jin Ding, serta versi terjemahan bahasa Inggrisnya terpilih dalam daftar buku musim gugur New York Times dengan hak cipta yang terjual dalam dua belas bahasa. Di satu sisi ia melarikan diri dari kampung halamannya, di sisi lain ia menuliskan tentang Yongjing, keluarga, gender, dan tubuh ke dalam novel-novelnya.",
+        "category": "people",
+        "href": "/id/people/chen-ssu-hung-writer",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "Yilan: Dua Kali Memilih Nasib Sendiri, Dataran Lanyang Tak Pernah Berbalik Arah",
+        "desc": "Pada malam 13 Desember 1987, Chen Ding-nan duduk berhadapan dengan Wang Yung-ching di studio Huashi TV dan menghalang pabrik Liuzhong dari masuk ke Dataran Lanyang. Sembilan belas tahun kemudian, pada 16 Juni 2006, Terowungan Xueshan dibuka, memangkas waktu tempuh dari Taipei ke Yilan dari dua jam menjadi 40 menit. Dalam sepuluh tahun setelah pembukaan, lumbung padi ini melahirkan 6.137 rumah pertanian; harga tanah per ping meningkat dari 4.000 yuan menjadi 20.000 yuan. Pada tahun 2023, satu kabupaten Yilan menerbitkan 35% dari seluruh izin bangunan rumah pertanian di Taiwan. Sebuah tempat yang membuat dua pilihan pada momen kritis sejarah, Dataran Lanyang menerima imbalan dan harganya sekaligus.",
+        "category": "geography",
+        "href": "/id/geography/yilan-county",
+        "date": "2026-12-12T11:25:43+08:00",
+        "readingTime": 15,
+        "image": "/article-images/geography/yilan-hero.webp"
+      },
+      {
+        "title": "Tanpa Dungeon, Tak Bisa Tidur: Tiga Dekade Komunitas Game Taiwan",
+        "desc": "Pada akhir 1990-an, setelah suara bising modem 56K berakhir, layar hitam dengan teks putih \"Dungeon\" muncul di monitor. Menurut perkiraan pengguna PTT, situs ini menyimpan panduan untuk sembilan puluh persen game di pasar PC Taiwan. Sekitar tahun 2005, Dungeon tiba-tiba tidak dapat diakses tanpa pengumuman; Game Base yang diluncurkan pada tahun 2000 menduduki takhta selama sekitar lima tahun sebelum akhirnya tumbang akibat pembaruan situs dan insiden peretasan; Bahamut, yang bermula dari BBS Universitas Nasional Chung Hsing pada tahun 1996 dengan 247 pengguna pada hari pertama, telah melampaui 6 juta anggota pada tahun 2025. Hidup mati sebuah komunitas bergantung pada siapa yang bersedia untuk terus bertahan, bukan tentang siapa yang datang lebih dulu.",
+        "category": "technology",
+        "href": "/id/technology/into-the-cellar-taiwan-game-podcast",
+        "date": "2026-12-12T11:25:43+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Program Kepemimpinan Kewirausahaan SLP Taipei: Kelas yang Dimulai dengan Enjut Yuan, Naik ke 58 Ribu Yuan dan Tetap Sulit Didapat",
+        "desc": "Pada tahun 2012, sekelompok orang yang sedang berwirausaha menyelenggarakan kelas dengan dana sendiri di Taipei; biaya satu kali untuk angkatan pertama hanya 6.000 yuan, atau kurang dari 100 yuan per jam. Empat belas tahun kemudian, hal yang sama menjadi komunitas terlembagakan di mana lebih dari seratus orang memperebutkan tiga puluh kursi dengan biaya mendekati 60.000 yuan, namun situs webnya tetap menyatakan \"semuanya digunakan untuk peserta\". Ini adalah sejarah saling bantu dalam ekosistem startup Taiwan yang ditopang oleh hubungan interpersonal dan pragmatisme.",
+        "category": "economy",
+        "href": "/id/economy/slp-taipei-startup-leadership-program",
+        "date": "2026-12-12T11:25:43+08:00",
+        "readingTime": null,
+        "image": "/article-images/economy/slp-taipei-annual-party-2023.webp"
+      },
+      {
+        "title": "Yoichi Hatta: Dari Rekayasa Irigasi hingga \"Saluran Besar Pemangsa Rakyat\", Jejak Kolonialisme Sang Teknokrat",
+        "desc": "Pada tahun 1920-an, insinyur Jepang Yoichi Hatta membangun Waduk Wusantou dan Saluran Besar Jianan di Dataran Jiā-Nán, Taiwan. Proyek kelas dunia ini, selain membawa panen pertanian yang melimpah, juga dijuluki oleh sebagian petani sebagai \"Saluran Besar Pemangsa Rakyat\" karena sifat eksploitasi kolonialnya dan beban berat yang ditanggung para petani. Artikel ini akan membahas secara mendalam kontribusi dan kesalahan Yoichi Hatta, dualitas filosofi manajemennya, serta jejak sejarah kompleks yang ditinggalkan dalam masyarakat Taiwan.",
+        "category": "people",
+        "href": "/id/people/hatta-yoichi",
+        "date": "2026-12-12T11:18:46+08:00",
+        "readingTime": 15,
+        "image": "/article-images/people/hatta-yoichi-briefing-ishizuka-wushantou-1929.webp"
+      },
+      {
+        "title": "Transformasi Industri Taiwan: Dari Negara Manufaktur Menjadi Kekuatan Inovasi",
+        "desc": "Struktur industri Taiwan beralih dari padat karya ke padat pengetahuan, mendorong peningkatan manufaktur tradisional dan pengembangan industri baru melalui kebijakan seperti Inovasi 5+2 dan 6 Industri Strategis Inti.",
+        "category": "economy",
+        "href": "/id/economy/industrial-transformation-from-manufacturing-to-innovation",
+        "date": "2026-12-12T11:18:46+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "Far Eastern Group: Dari Pabrik Tekstil Shanghai Menjadi Kekaisaran Bisnis Terdiversifikasi di Taiwan",
+        "desc": "Bagaimana sebuah pabrik tekstil kecil di Shanghai 87 tahun lalu berevolusi menjadi kekaisaran bisnis Taiwan yang melintasi sepuluh industri dengan aset lebih dari 3 triliun? Sejarah perkembangan Far Eastern Group menjadi saksi jejak lengkap pengusaha Taiwan dari kejayaan hingga risiko politik.",
+        "category": "economy",
+        "href": "/id/economy/taiwanese-companies-far-eastern-group",
+        "date": "2026-12-12T11:18:46+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
       {
         "title": "Perang Tahun Acar: 148 Hari Republik Demokratik Taiwan",
         "desc": "Pada tahun 1895, Dinasti Qing menyerahkan Taiwan ke Jepang. Pejabat di pulau itu mengumumkan pendirian republik pertama di Asia, tetapi presiden lari setelah sepuluh hari, dan penyair pergi setelah empat hari. Yang benar-benar tinggal berperang adalah seorang remaja Hakka berusia 19 tahun dan milisi yang dia kumpulkan dengan mengorbankan seluruh hartanya. 148 hari kemudian, Republik Demokratik hilang, dan pemerintahan Jepang dimulai.",
@@ -2086,99 +2176,72 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 9,
         "image": "/article-images/history/taijiang-dutch-port-de-vera.webp"
-      },
-      {
-        "title": "Sejarah Desa Militer (Juancun) di Taiwan",
-        "desc": "Sejak akhir 1940-an, Pemerintah Nasional membangun desa militer untuk menempatkan keluarga tentara; dari pagar bambu hingga rumah negara, Juancun telah berevolusi menjadi gen penting dalam keragaman budaya Taiwan.",
-        "category": "history",
-        "href": "/id/history/taiwan-military-dependents-villages-history",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 12,
-        "image": "/article-images/history/xianguang-second-village-guishan-2008.webp"
-      },
-      {
-        "title": "Keadilan Transisi Taiwan",
-        "desc": "Taiwan telah membatalkan hampir enam ribu keputusan bersalah dari era otoriter, namun hampir tidak ada pelaku yang dimintai pertanggungjawaban—kesenjangan ini lebih sulit dijelaskan daripada Teror Putih itu sendiri.",
-        "category": "history",
-        "href": "/id/history/taiwan-transitional-justice",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/tsai-kun-lin-press-conference-2014.webp"
-      },
-      {
-        "title": "Teror Putih Taiwan",
-        "desc": "Darurat militer selama 38 tahun tidak dipertahankan oleh ribuan agen, melainkan melalui sistem \"jaminan tanggung renteng\" yang memaksa dua juta keluarga di Taiwan untuk saling menjamin demi bisa bekerja, sekolah, atau menikah. Chen Chih-hsiung, Shih Shui-huan, Kao I-sheng, Pai Yang—empat nama, empat alasan penangkapan, satu mesin yang sama.",
-        "category": "history",
-        "href": "/id/history/taiwan-white-terror",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 11,
-        "image": "/article-images/history/white-terror-judgment-document-1953.webp"
-      },
-      {
-        "title": "Sepuluh Proyek Besar: Taruhan 2.000 Miliar Atas Cadangan Devisa 1 Miliar Dolar AS",
-        "desc": "Pada 1973, cadangan devisa Taiwan hanya 1 miliar dolar AS, namun Chiang Ching-kuo mengumumkan investasi sekitar 300 miliar dolar Taiwan untuk mendorong Sepuluh Proyek Besar. Ini bukan sekadar respons ekonomi terhadap krisis minyak dan isolasi diplomatik, melainkan juga sebuah narasi politik yang mengemas kembali rencana warisan era kolonial Jepang menjadi identitas nasional.",
-        "category": "history",
-        "href": "/id/history/ten-major-construction-projects",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 12,
-        "image": "/article-images/history/north-link-railway-opening-train-1980.webp"
-      },
-      {
-        "title": "Kerajaan Tungning: Dua Puluh Satu Tahun, Sebuah Dinasti yang Memasukkan Taiwan ke dalam Nama Negaranya",
-        "desc": "Pada Februari 1662, Gubernur Belanda Coyett menyerahkan kunci Kastil Zeelandia, dan Koxinga mengubah pulau ini menjadi \"Tungning\". Selama dua puluh satu tahun setelahnya, keluarga Zheng mendirikan satu prefectur, dua prefectur (zhou), dan tiga departemen, menyebarkan pasukan ke berbagai wilayah untuk menggarap tanah (tuntian), menunjuk Chen Yonghua untuk mengelola pemerintahan negara, dan juga berdagang dengan Jepang serta Kompani Hindia Timur Inggris. Pada Juli 1683, dalam Perang Laut Penghu, Shi Lang menghancurkan angkatan laut Liu Guoxuan; pada Oktober, Zheng Keshuang menyerah kepada Dinasti Qing, dan Kerajaan Tungning berakhir menjadi sejarah.",
-        "category": "history",
-        "href": "/id/history/tungning-kingdom",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 11,
-        "image": "/article-images/history/tainan-confucius-temple-dacheng-hall-2017.webp"
-      },
-      {
-        "title": "Taiwan Keluar dari PBB: 17 Menit Itu pada 1971, Bagaimana Negara Pendiri Menjadi Orang Luar",
-        "desc": "Pada 25 Oktober 1971, Chow Shu-kai turun dari podium di ruang sidang Majelis Umum, dan Republik China berubah dari negara pendiri PBB menjadi orang luar yang dihalangi di luar pintu. Di permukaan itu adalah penarikan diri tragis dengan slogan \"Han zei bu liang li\" (Han dan bandit tidak bisa berdua), tetapi Chiang Kai-shek sebenarnya sudah menerima kompromi \"Dua Cina\" sejak awal 1971, kunci sebenarnya adalah kunjungan rahasia Kissinger ke Beijing pada Juli tahun yang sama. Setengah abad kemudian, Dewan Perwakilan Rakyat AS pada 2025 menyetujui undang-undang yang menegaskan: Resolusi Nomor 2758 tidak pernah menangani hak representasi Taiwan.",
-        "category": "history",
-        "href": "/id/history/withdrawal-from-united-nations",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/un-general-assembly-hall-2011.webp"
-      },
-      {
-        "title": "Bukan Dibawa oleh Zheng Chenggong: Sejarah 400 Tahun Budidaya Ikan Bandeng",
-        "desc": "Orang Tainan menyebut ikan bandeng \"ikan rumah\", tetapi asal-usulnya adalah teknologi budidaya yang dibawa oleh VOC dari Indonesia, tiga puluh tujuh tahun sebelum Zheng Chenggong datang ke Taiwan. 4.500 hektar tambak ikan di Qigu dan lebih dari tujuh cara memasak seluruh ikan, adalah fosil hidup dari sejarah budidaya empat ratus tahun ini.",
-        "category": "food",
-        "href": "/id/food/milkfish-congee",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 7,
-        "image": "/article-images/food/taiwan-breakfast-tainan-milkfish-congee.webp"
-      },
-      {
-        "title": "Oyster Omelette: Sejarah Perubahan Rasa dari Makanan Ringan yang Kaya Pemakan hingga Makanan Khas Nasional",
-        "desc": "Sebuah makanan ringan Taiwan yang berasal dari kelaparan, bagaimana mengubahnya dari 'Makanan yang Dipadukan' pada masa Zheng Kexuan menjadi makanan khas nasional yang populer di luar negeri, dengan rahasia rasa yang tersembunyi dalam bubur ketan dan saus.",
-        "category": "food",
-        "href": "/id/food/oyster-omelet",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 12,
-        "image": "/article-images/food/oyster-omelette-liuhe-night-market-2015.webp"
-      },
-      {
-        "title": "Sastra Taiwan pada Masa Pemerintahan Jepang",
-        "desc": "Perjalanan perkembangan sastra Taiwan pada masa pemerintahan Jepang (1895–1945), dari sastra klasik berbahasa Han hingga Gerakan Sastra Baru, serta identitas budaya dan kebangkitan nasional dalam konteks kolonial.",
-        "category": "art",
-        "href": "/id/art/taiwanese-literature-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp"
-      },
-      {
-        "title": "Fire EX.——Nama yang Ditemukan di Sisi Kolam Renang, Dinanyikan Selama Dua Puluh Lima Tahun",
-        "desc": "Pada 2000, tiga pelajar SMA Kaohsiung menemukan alat pemadam api di sisi kolam renang dan menjadikannya nama grup. Dua puluh lima tahun kemudian, mereka menyanyikan punk berbahasa Taiwan yang menjadi suara era Gerakan Bunga Matahari, memindahkan label rekaman mereka kembali ke selatan, dan di panggung Da Gang Festival menghabiskan tujuh menit memberitahu penonton: kekecewaan boleh, tapi jangan jadi orang yang kamu benci.",
-        "category": "music",
-        "href": "/id/music/fire-ex",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": "14min",
-        "image": "/article-images/music/fire-ex-sam-yang-new-year-concert-2017.webp"
       }
     ],
     "pt": [
+      {
+        "title": "Resiliência da rede elétrica: após o apagão, quem consegue restaurar a cidade primeiro",
+        "desc": "Os grandes apagões de 815 em 2017 e 303 em 2022 revelaram que a verdadeira fragilidade da rede elétrica de Taiwan não está apenas na geração de energia, mas em nós centralizados, procedimentos operacionais, equipamentos de transmissão e distribuição e na capacidade de recuperação local. Quando a eletricidade se torna a base comum para saúde, transporte, comunicações e indústria, a resiliência deixa de ser apenas um problema de engenharia da Taipower e passa a ser como uma cidade inteira recomeça após perder a energia.",
+        "category": "society",
+        "href": "/pt/society/taiwan-grid-resilience",
+        "date": "2026-12-12T14:49:27+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "Incidente de Mudan: O Choque de Civilizações e o Despertar da Soberania no Desfiladeiro de Shimen",
+        "desc": "Em 1874, uma ação militar desencadeada por um naufrágio transformou o desfiladeiro de Shimen, no sul de Taiwan, no epicentro da geopolítica do Leste Asiático moderno.",
+        "category": "history",
+        "href": "/pt/history/mudan-incident",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "Yam: do caso da Associação para a Independência de Taiwan ao Pequeno Yam Bebé, o ideal e a desilusão de um motor de busca local",
+        "desc": "Em 1994, Chen Cheng-jan e um grupo de jovens ativistas fundaram o Yam, criando a primeira World Wide Web e motor de busca em chinês de Taiwan, e com o \"Pequeno Yam Bebé\" marcaram profundamente a memória de uma geração. No entanto, face à bolha da internet e à concorrência de gigantes internacionais, esse ideal nascido da preocupação social acabou por não resistir à realidade comercial, encerrando atividades em 2006. Isto não é apenas um microcosmo do desenvolvimento da internet em Taiwan, mas um profundo diálogo entre ideal e realidade comercial.",
+        "category": "technology",
+        "href": "/pt/technology/yam-yam-taiwan-portal",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Chen Sihong: O escritor que fugiu de Yongjing para Berlim, mas foi constantemente alcançado por sua terra natal",
+        "desc": "Nascido em 1976 em uma família de agricultores em Yongjing, Changhua, é o nono filho, com sete irmãs e um irmão mais velho. Graduou-se em Inglês pela Universidade Fu Jen e em Estudos Teatrais pela Universidade Nacional Taiwan, indo para Berlim em 2004 como correspondente de uma emissora de televisão, integrando escrita, tradução e performance em seus anos na Europa. Sua obra \"Ghost Station\", publicada em 2019, utiliza Yongjing como cenário central e foi premiada com o Prêmio de Literatura de Taiwan e o Prêmio Jin Ding; sua versão em inglês foi selecionada para a lista de livros de outono do The New York Times, com direitos de publicação vendidos para doze idiomas. Enquanto tenta escapar de sua terra natal, ele escreve sobre Yongjing, família, gênero e corpo em seus romances.",
+        "category": "people",
+        "href": "/pt/people/chen-ssu-hung-writer",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "Literatura contemporânea de Taiwan: Wu Ming-yi, Lin Yi-han e uma crise silenciosa da leitura",
+        "desc": "Em 2018, Wu Ming-yi foi finalista do Man Booker International Prize com \"O Bicicleta Roubada\", com a nacionalidade claramente indicada como \"Taiwan\". No mesmo período, as tiragens iniciais de livros de literatura pura em Taiwan caíram para menos de 3.000 cópias. De trilogias épicas que atravessam a história colonial a obras que impulsionaram legislação contra abusos, a literatura taiwanesa contemporânea aborda questões universais com vozes locais, embora haja cada vez menos quem as ouça.",
+        "category": "art",
+        "href": "/pt/art/contemporary-taiwanese-literature",
+        "date": "2026-12-12T11:25:41+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Chia Yung-chieh: O experimento taiwanês de converter capital social de celebridade em poder de mobilização pública",
+        "desc": "De apresentadora de programas de variedades que estreou na CTS em 2000, ela trilhou um caminho sem precedentes em Taiwan: converter repetidamente seu capital social de celebridade em capacidade de mobilização pública. Em 2021, arrecadou NT$ 68,04 milhões em dois dias, garantindo 252 aparelhos de HFNC para hospitais na linha de frente; em 2024, assumiu o cargo de sexta presidente do Taipei 101; e em 25 de janeiro de 2026, transmitirá globalmente a escalada livre de Alex Honnold nos 508 metros do Taipei 101. Cada passo é acompanhado por questionamentos proporcionais, mas sua resposta é sempre uma mobilização ainda maior — um ciclo que já dura vinte e seis anos.",
+        "category": "people",
+        "href": "/pt/people/chia-yung-chieh",
+        "date": "2026-12-12T11:25:41+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "Arte Nova-Mídia de Taiwan",
+        "desc": "Das pioneiras do vídeo nos anos 1980 ao prêmio VR de Veneza: o contexto completo de 16 artistas-chave e 40 anos de revolução da arte digital. Como Taiwan escreve poesia em código e inscreve seu nome no mapa artístico internacional.",
+        "category": "art",
+        "href": "/pt/art/taiwan-new-media-art",
+        "date": "2026-12-12T11:21:16+08:00",
+        "readingTime": null,
+        "image": ""
+      },
       {
         "title": "A Guerra de Yìwèi: Os 148 dias da República Democrática de Taiwan",
         "desc": "Em 1895, a dinastia Qing cedeu Taiwan ao Japão. Oficiais na ilha anunciaram a criação da primeira república da Ásia, mas o presidente fugiu em dez dias e o poeta partiu em quatro. Quem realmente ficou para lutar foi um jovem hakka de 19 anos e sua milícia financiada com o patrimônio da família. Após 148 dias, a República Democrática desapareceu e começou o domínio japonês.",
@@ -2385,72 +2448,54 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 12,
         "image": "/article-images/history/xianguang-second-village-guishan-2008.webp"
-      },
-      {
-        "title": "A Crise do Estreito de Taiwan e o Desenvolvimento das Relações entre os Dois Lados do Estreito",
-        "desc": "Da memória dos projéteis da avó de Kinmen ao cotidiano \"zen\" dos jovens de Taipé, como a crise do Estreito de Taiwan por setenta anos moldou a psicologia coletiva taiwanesa.",
-        "category": "history",
-        "href": "/pt/history/taiwan-strait-crises-and-cross-strait-relations",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 15,
-        "image": "/article-images/history/uss-independence-taiwan-strait-crisis-1996.webp"
-      },
-      {
-        "title": "A Justiça de Transição de Taiwan",
-        "desc": "Taiwan revogou quase seis mil condenações da era autoritária, mas quase nenhum perpetrador foi responsabilizado — essa lacuna é mais difícil de explicar do que o próprio Terror Branco.",
-        "category": "history",
-        "href": "/pt/history/taiwan-transitional-justice",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/tsai-kun-lin-press-conference-2014.webp"
-      },
-      {
-        "title": "Terror Branco em Taiwan",
-        "desc": "Os 38 anos de lei marcial não foram sustentados por alguns milhares de agentes secretos, mas por um sistema de “garantia por responsabilidade solidária”, no qual dois milhões de famílias em Taiwan precisavam garantir umas às outras para poder trabalhar, estudar e se casar. Chen Chih-hsiung, Shih Shui-huan, Uyongu Yatauyungana e Bo Yang — quatro nomes, quatro motivos para serem presos, uma mesma máquina.",
-        "category": "history",
-        "href": "/pt/history/taiwan-white-terror",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 11,
-        "image": "/article-images/history/white-terror-judgment-document-1953.webp"
-      },
-      {
-        "title": "As Dez Grandes Construções: uma aposta de dois mil milhões em dez mil milhões de reservas cambiais",
-        "desc": "Em 1973, as reservas cambiais de Taiwan eram de apenas 10 mil milhões de dólares, mas Chiang Ching-kuo anunciou um investimento de cerca de 300 mil milhões de novos dólares taiwaneses nas Dez Grandes Construções. Isto não foi apenas uma viragem económica em resposta à crise do petróleo e ao isolamento diplomático, mas também uma narrativa política que reembalou os planos herdados da era japonesa como identidade nacional.",
-        "category": "history",
-        "href": "/pt/history/ten-major-construction-projects",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 12,
-        "image": "/article-images/history/north-link-railway-opening-train-1980.webp"
-      },
-      {
-        "title": "Reino de Dongning: Vinte e um anos de uma dinastia que incluiu Taiwan em seu nome oficial",
-        "desc": "Em fevereiro de 1662, o governador holandês Maetsuycker entregou as chaves de Zeelandia, e Zheng Chenggong transformou a ilha em \"Dongning\". Nos 21 anos seguintes, o clã Zheng estabeleceu uma estrutura administrativa, colonizou terras com militares, nomeou Chen Yonghua para governar e comercializou com o Japão e a Companhia Britânica das Índias Orientais. Em julho de 1683, na Batalha de Penghu, Shi Lang derrotou a marinha de Liu Guo-xuan; em outubro, Zheng Ke-chang rendeu-se à dinastia Qing, pondo fim a Dongning.",
-        "category": "history",
-        "href": "/pt/history/tungning-kingdom",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 11,
-        "image": "/article-images/history/tainan-confucius-temple-dacheng-hall-2017.webp"
-      },
-      {
-        "title": "A saída de Taiwan da ONU: os 17 minutos de 1971 em que um membro fundador se tornou um outsider",
-        "desc": "Em 25 de outubro de 1971, Chow Shu-kai desceu do pódio na Assembleia Geral, e a República da China passou de membro fundador da ONU a um outsider barrado do lado de fora. Em aparência, foi uma saída trágica sob o lema \"os Han e os bandidos não podem coexistir\", mas Chiang Kai-shek já havia aceitado, no início de 1971, o compromisso de \"duas Chinas\"; a verdadeira chave foi a visita secreta de Kissinger a Pequim em julho do mesmo ano. Meio século depois, a Câmara dos Representantes dos EUA aprovou, em 2025, uma lei reafirmando que a Resolução 2758 nunca tratou da representação de Taiwan.",
-        "category": "history",
-        "href": "/pt/history/withdrawal-from-united-nations",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/un-general-assembly-hall-2011.webp"
-      },
-      {
-        "title": "Não foi Koxinga quem trouxe: os quatrocentos anos de história da aquicultura do peixe-leite",
-        "desc": "Os tainanenses chamam o peixe-leite de \"peixe de casa\", mas a sua origem está na tecnologia de aquicultura que a Companhia Holandesa das Índias Orientais trouxe da Indonésia, trinta e sete anos antes da chegada de Koxinga a Taiwan. Os mais de 4.500 hectares de viveiros de Qigu e as mais de sete formas de preparar o peixe inteiro são fósseis vivos dessa história de quatrocentos anos.",
-        "category": "food",
-        "href": "/pt/food/milkfish-congee",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 7,
-        "image": "/article-images/food/taiwan-breakfast-tainan-milkfish-congee.webp"
       }
     ],
     "hi": [
+      {
+        "title": "ग्रिड लचीलापन: बिजली कटौती के बाद, शहर को कौन पहले बहाल कर सकता है",
+        "desc": "2017 के 815 और 2022 के 303 बड़े ब्लैकआउट ने ताइवान को दिखाया कि ग्रिड की असली कमजोरी न केवल उत्पादन क्षमता में है, बल्कि केंद्रीकृत नोड्स, संचालन प्रक्रियाओं, पारेषण-वितरण उपकरण और स्थानीय पुनर्प्राप्ति क्षमता में है। जब बिजली चिकित्सा, परिवहन, संचार और उद्योग का साझा आधार बन जाती है, तो लचीलापन केवल ताइपावर का इंजीनियरिंग मुद्दा नहीं रह जाता, बल्कि यह सवाल बन जाता है कि पूरा शहर बिजली खोने के बाद कैसे फिर से शुरू होता है।",
+        "category": "society",
+        "href": "/hi/society/taiwan-grid-resilience",
+        "date": "2026-12-12T14:49:27+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "मुदानशा घटना: शिमेन घाटी में सभ्यताओं का टकराव और संप्रभुता का जागरण",
+        "desc": "1874 में, एक समुद्री दुर्घटना से प्रेरित सैन्य कार्रवाई ने ताइवान के दक्षिणी छोर पर स्थित शिमेन घाटी को आधुनिक पूर्वी एशिया के भू-राजनीतिक केंद्र में बदल दिया। यह न केवल जापानी साम्राज्य के विस्तार की कसौटी थी, बल्कि किंग राजवंश के लिए सीमावर्ती रक्षा से सक्रिय शासन की ओर बढ़ने का एक निर्णायक मोड़ भी था।",
+        "category": "history",
+        "href": "/hi/history/mudan-incident",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "याम (Yam): \"दू-ताइवान मीटिंग\" केस से \"छोटे याम बेबी\" तक, एक स्थानीय खोज इंजन का आदर्श और मोहभंग",
+        "desc": "1994 में, चेन चेंग-रान और सामाजिक कार्यकर्ता युवाओं के एक समूह ने याम (Yam) की स्थापना की, ताइवान का पहला वर्ल्ड वाइड वेब और चीनी खोज इंजन बनाया, और \"छोटे याम बेबी\" के साथ पीढ़ीगत यादों में गहरी पैठ बनाई। हालांकि, डॉट-कॉम बुलबुले और अंतरराष्ट्रीय दिग्गजों की प्रतिस्पर्धा का सामना करते हुए, सामाजिक सरोकार से उपजा यह आदर्श अंततः व्यावसायिक वास्तविकता का सामना नहीं कर सका और 2006 में गुमनामी में चला गया। यह न केवल ताइवान के इंटरनेट विकास का सूक्ष्म रूप है, बल्कि आदर्श और व्यावसायिक वास्तविकता के बीच एक गहरा संवाद भी है।",
+        "category": "technology",
+        "href": "/hi/technology/yam-yam-taiwan-portal",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "चेन सिहोंग: योंगजिंग से बर्लिन तक भागे, लेकिन जिनका पीछा उनका गृहनगर करता रहा",
+        "desc": "1976 में चांगहुआ के योंगजिंग के एक किसान परिवार में जन्मे, वह अपने परिवार के नौवें बच्चे हैं, जिनकी सात बड़ी बहनें और एक बड़ा भाई है। उन्होंने फुरेन विश्वविद्यालय से अंग्रेजी में स्नातक और नेशनल ताइवान विश्वविद्यालय से नाट्य अध्ययन में स्नातकोत्तर की उपाधि प्राप्त की। 2004 में, वह एक टेलीविजन संवाददाता के रूप में बर्लिन गए, जहाँ उन्होंने लेखन, अनुवाद और प्रदर्शन को अपने यूरोपीय जीवन का हिस्सा बनाया। 2019 में प्रकाशित उनकी पुस्तक 'घोस्ट प्लेस' (Ghost Place) योंगजिंग को केंद्र में रखकर लिखी गई है, जिसे ताइवान लिटरेरी क्लासिक अवार्ड और गोल्डन पिन अवार्ड से सम्मानित किया गया है। इसके अंग्रेजी अनुवाद को 'द न्यूयॉर्क टाइम्स' की शरदकालीन पुस्तक सूची में शामिल किया गया है और इसके अधिकार 12 भाषाओं में बेचे जा चुके हैं। वह एक ओर अपने गृहनगर से दूर भाग रहे हैं, तो दूसरी ओर योंगजिंग, परिवार, लिंग और शरीर को अपने उपन्यासों में पिरो रहे हैं।",
+        "category": "people",
+        "href": "/hi/people/chen-ssu-hung-writer",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "मानव पत्रिका",
+        "desc": "47 अंक, चार वर्ष, एक शांत क्रांति जो फोटोग्राफी और लेखन द्वारा संचालित थी — ताइवान की रिपोर्टिंग साहित्य की शुरुआत",
+        "category": "culture",
+        "href": "/hi/culture/renjian-magazine",
+        "date": "2026-12-12T11:18:40+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
       {
         "title": "अक़्सू-वी युद्ध: ताइवान गणराज्य के 148 दिन",
         "desc": "1895 में, चिंग राजवंश ने ताइवान को जापान को सौंप दिया। द्वीप के अधिकारियों ने एशिया के पहले गणराज्य की स्थापना की घोषणा की, लेकिन राष्ट्रपति दस दिनों में भाग गए, कवि चार दिनों में चले गए। वास्तव में लड़ने के लिए रुके थे एक 19 वर्षीय हक्का लड़का और उसके द्वारा अपनी सारी संपत्ति खर्च करके बुलाए गए मिलिशिया। 148 दिनों के बाद, गणराज्य गायब हो गया, और जापानी शासन शुरू हुआ।",
@@ -2675,54 +2720,63 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": null,
         "image": "/article-images/people/annette-lu-maritime-forum-legislative-yuan-2013.webp"
-      },
-      {
-        "title": "चेन चेंग-पो (Chen Cheng-po)",
-        "desc": "जियायी से निकले एक तेल चित्रकार, जो जापान के इंपीरियल आर्ट एग्जीबिशन में शामिल होने वाले पहले ताइवानी कलाकार थे। उन्होंने शंघाई में चार साल पढ़ाया और झांग दाचियान तथा पान युलियांग जैसे कलाकारों के साथ काम किया। /228-incident/ के दौरान वे एक वार्ताकार के रूप में शुआंगशेंग हवाई अड्डे गए, जहाँ उन्हें जियायी स्टेशन के सामने गोली मार दी गई। उनकी पत्नी झांग जी ने उनकी सैकड़ों पेंटिंग्स को अटारी में छिपा दिया और फ्रेम जला दिए ताकि वे सुरक्षित रहें। उनकी कृति \"तंसुई सनसेट\" (Tamsui Sunset) बाद में NT$220 मिलियन में बिकी, जो आज भी ताइवानी कलाकारों की तेल चित्रों की नीलामी का उच्चतम रिकॉर्ड है।",
-        "category": "people",
-        "href": "/hi/people/chen-cheng-po",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/chen-cheng-po-sunset-in-tamsui.webp"
-      },
-      {
-        "title": "चेन चू",
-        "desc": "मेइलिदाओ के मौत की सज़ा पाए क़ैदी से \"दक्षिण की बेताज बादशाह फूल माँ\" तक, वह ताइवान के लोकतांत्रिक परिवर्तन की सबसे स्पष्ट गवाह हैं।",
-        "category": "people",
-        "href": "/hi/people/chen-chu-democracy-activist",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/chen-chu-national-human-rights-commission-opening-2020.webp"
-      },
-      {
-        "title": "चियांग वे-शुई: 〈लिंग चिनारी〉 से कolonial रोग का निदान करने वाले डॉक्टर",
-        "desc": "1921 में डॉक्टर चियांग वे-शुई ने 〈लिंग चिनारी〉 प्रकाशित किया, जिसमें उन्होंने ताइवान को 〈विश्व संस्कृति का अवज्ञान बच्चा〉 कहकर उसका निदान किया और रोग कारण बताया — ज्ञान की कमी। उन्होंने ताइवान संस्कृति संघ और पहला वैध दल ताइवान जनता पक्ष की स्थापना की। जीवन के दौरान उन्होंने दस बार से अधिक जेल में भरोसा किया, और बड़े आन में दवा खाने और स्प्रिंगविंग डेमैचर लाउंज के बीच जागरूकता का जाल बुना। उनका अवशेष आशय है — 〈समान नागरिकों को एक साथ मिलना चाहिए, एकता से ही शक्ति है।",
-        "category": "people",
-        "href": "/hi/people/chiang-wei-shui",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 15,
-        "image": "/article-images/people/chiang-wei-shui-portrait-1922.webp"
-      },
-      {
-        "title": "बतख-माँ राजा झू यीगुई (朱一貴): ताइवान के पहले विद्रोही नेता जिन्होंने खुद को राजा घोषित किया",
-        "desc": "1721 की झू यीगुई (朱一貴) घटना की शुरुआत से अंत तक चर्चा, एक बतख पालने वाले से खुद को राजा घोषित करने की पौराणिक यात्रा, और इस घटना का चिंग राज में ताइवान की शासन नीतियों पर गहरा प्रभाव।",
-        "category": "people",
-        "href": "/hi/people/chu-yi-kuei-qing-rebel",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 6,
-        "image": "/article-images/people/yamuliao-xingan-temple-neimen-2022.webp"
-      },
-      {
-        "title": "डेंग युशियान: हक्का 1906, अप्रैल में बारिश की आस — ताइवानी गीतों के पिता के ३९ वर्ष",
-        "desc": "पश्चिमी हार्मनी के साथ ताइवानी लोकप्रिय गीतों की नींव रखने वाले संगीतकार, ताओयुआन के लोंगतान में एक हक्का विद्वान परिवार में जन्मे, मूल नाम डेंग बिंगयान, सामान्य स्कूल से स्नातक होने के बाद प्राथमिक विद्यालय के शिक्षक रहे। 1933 में कोलंबिया रिकॉर्ड्स द्वारा विशेष संगीतकार के रूप में नियुक्त किए गए, दो साल से भी कम समय में चार प्रमुख रचनाएँ रचीं: 'सिजी होंग', 'युए ये चोउ', 'वांग चुन फेंग', 'यु ये हुआ', जिन्हें सामूहिक रूप से 'अप्रैल में बारिश की आस' कहा जाता है। युद्धकालीन नियंत्रण के दौरान वे सिंचु के किओंगलिन पब्लिक स्कूल में पढ़ाने लौट आए, 1944 में झुडोंग अस्पताल में 39 वर्ष की आयु में निधन हो गया, फिर भी उन चार धुनों को कई पीढ़ियों के गायकों ने गाया और वे आज तक प्रचलित हैं।",
-        "category": "people",
-        "href": "/hi/people/deng-yu-xian-taiwanese-song-composer",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 7,
-        "image": "/article-images/people/teng-yu-hsien-bust-longtan-lake-2016.webp"
       }
     ],
     "ar": [
+      {
+        "title": "مرونة الشبكة الكهربائية: بعد انقطاع التيار، من يستطيع استعادة الحياة في المدينة أولاً؟",
+        "desc": "كشفت انقطاعات التيار الكبرى في 15 أغسطس 2017 و3 مارس 2022 أن ضعف الشبكة في تايوان لا يكمن فقط في كمية التوليد، بل في العقد المركزية، وإجراءات التشغيل، ومعدات النقل والتوزيع، وقدرة المناطق المحلية على التعافي.",
+        "category": "society",
+        "href": "/ar/society/taiwan-grid-resilience",
+        "date": "2026-12-12T14:49:27+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "حادثة مجتمع مودان: اصطدام الحضارات في وادي شيمن وصحوة السيادة",
+        "desc": "في عام 1874، حولت عملية عسكرية أثارها حادث بحري وادي شيمن في جنوب تايوان إلى مركز زلزال الوضع الجيوسياسي في شرق آسيا الحديثة، فلم تكن مجرد اختبار لتوسع الإمبراطورية اليابانية، بل نقطة التحول المصيرية التي انتقلت فيها سلالة تشينغ من الدفاع الحدودي إلى الحكم النشط.",
+        "category": "history",
+        "href": "/ar/history/mudan-incident",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "يام (蕃薯藤): من قضية «جمعية تايوان المستقلة» إلى «طفل يام الصغير»، مثالية محرك بحث محلي و خيبة أمله",
+        "desc": "في عام 1994، أسس تشين تشنغ-ران ومجموعة من نشطاء المجتمع «يام»، حيث بنوا أول شبكة معلومات عالمية في تايوان ومحرك بحث صيني، وزرعوا «طفل يام الصغير» بعمق في الذاكرة الجيلية. ومع ذلك، في مواجهة فقاعة الإنترنت ومنافسة العمالقة الدوليين، لم تتمكن هذه المثالية المنبثقة عن الاهتمام الاجتماعي من الصمود أمام الواقع التجاري، وانسحبت بهدوء في عام 2006. هذا ليس مجرد تصوير مصغر لتطور الإنترنت في تايوان، بل هو حوار عميق بين المثالية والواقع التجاري.",
+        "category": "technology",
+        "href": "/ar/technology/yam-yam-taiwan-portal",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "تشين سزي هونغ: من يونغجينغ إلى برلين، الكاتب الذي لا يزال يطاردته مسقط رأسه",
+        "desc": "وُلد عام 1976 في عائلة مزارعة في يونغجينغ، تشانغوا، وكان ترتيبه التاسع بين إخوته، وله سبع أخوات وأخ واحد. تخرج من قسم اللغة الإنجليزية في جامعة فو جين الكاثوليكية ومن معهد الدراسات العليا للدراما في جامعة تايوان الوطنية. في عام 2004، ذهب إلى برلين كمراسل خاص لمحطة تلفزيونية، حاملاً معه الكتابة والترجمة والأداء إلى سنواته الأوروبية. روايته «مكان الأشباح» التي نُشرت عام 2019، والتي تتخذ من يونغجينغ منظراً محورياً، فازت بجائزة كلاسيكيات الأدب التايواني وجائزة الغولدن تريبود، ودخلت ترجمتها الإنجليزية قائمة كتب الخريف في «نيويورك تايمز»، وبيعت حقوقها إلى اثنتي عشرة لغة. فهو يهرب من مسقط رأسه من جهة، ويكتب يونغجينغ والعائلة والجندر والجسد في رواياته من جهة أخرى.",
+        "category": "people",
+        "href": "/ar/people/chen-ssu-hung-writer",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "شيه مينغ ديه: خمسة وعشرون عاماً خلف القضبان، ورفع العلم أخيراً ضد حزبه",
+        "desc": "بعد أحداث جزيرة الجمال عام 1979، ألقى شيه مينغ ديه خطاباً حماسياً في المحكمة العسكرية باسم المتآمر الرئيسي، رافضاً الاعتراف بالذنب ومطلباً الرحمة، وحُكم عليه في النهاية بالسجن المؤبد. قضى ما مجموعه خمسة وعشرين عاماً في السجن، وهو أحد أهم ضحايا حركة الديمقراطية في تايوان. لكن في عام 2006، تحول هذا الرجل الذي ساعد في تأسيس الحزب الديمقراطي التقدمي ليحكم البلاد، ليقود حركة \"القمصان الحمراء\" للإطاحة بتشيان فليان. في 15 يناير 2024، في يوم عيد ميلاده الثمان والثمانين، غادر الحياة حاملاً هذا التناقض الذي لا حل له.",
+        "category": "people",
+        "href": "/ar/people/shih-ming-te",
+        "date": "2026-12-12T11:34:01+08:00",
+        "readingTime": 9,
+        "image": "/article-images/people/shih-ming-teh-election-review-forum-2014.webp"
+      },
+      {
+        "title": "الطهاة البيض والبيض في تايوان: برنامج كوري على نتفليكس يخضع سبع صناعات استهلاكية لاختبار ضغط \"نكهة\" خلال 16 شهراً",
+        "desc": "في سبتمبر 2024، حقق برنامج \"الطهاة البيض والبيض: حرب طبقات الطهي\" على نتفليكس المركز الأول في التقييمات في تايوان أسبوعه الأول. خلال الـ 16 شهراً التالية، مد الطهاة الكوريون التسعة من البرنامج أذرعهم إلى صناعات استهلاكية متباينة عبر التعاونات والظهور كضيوف والتمثيل الإعلاني، شاملةً الأطعمة الطازجة في المتاجر convenience، والمشروبات اليدوية، وسلاسل الوجبات السريعة، ووجبات البوفيه في الفنادق الخمس نجوم، ومنصات التوصيل، وسلاسل المأكولات الكورية، وحتى هاتف Galaxy Z القابل للطي. كان لـ \"شيبانغ\" (Shibasheng)، العلامة التجارية للمشروبات اليدوية التي يدعمها جيم تاي سونغ، عمر 20 شهراً قبل إغلاقه في 26 ديسمبر 2025، مما يمثل أول اختبار عكسي لتايوان لـ \"دعم طهاة البرامج الكورية\".",
+        "category": "culture",
+        "href": "/ar/culture/culinary-class-wars-in-taiwan",
+        "date": "2026-12-12T11:25:46+08:00",
+        "readingTime": 14,
+        "image": ""
+      },
       {
         "title": "حرب ييوي: جمهورية تايوان الديمقراطية ومئة وثمانية وأربعون يوماً",
         "desc": "في عام 1895، سلّمت سلالة تشينغ تايوان لليابان. أعلن المسؤولون في الجزيرة تأسيس أول جمهورية في آسيا، لكن الرئيس هرب بعد عشرة أيام، والشاعر بعد أربعة أيام. من بقي ليحارب حقاً كان فتى هاكا في التاسعة عشرة من عمره والميليشيا التي استدعاها بإنفاق كل ثروته. بعد مئة وثمانية وأربعين يوماً، زالت الجمهورية الديمقراطية، وبدأ الحكم الياباني.",
@@ -2938,63 +2992,72 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": null,
         "image": "/article-images/history/un-general-assembly-hall-2011.webp"
-      },
+      }
+    ],
+    "ru": [
       {
-        "title": "تاينان: عاصمة لـ 261 عاماً، وأثر تاريخي من 400 عام، وشرائح القرن الحادي والعشرين، متراكمة على أرض واحدة",
-        "desc": "بدأت هولندا ببناء قلعة زيلانديا في كثبان دايوان عام 1624؛ وفي 9 فبراير 1662 غادر 2000 هولندي الشاطئ. تأسست أول مدرسة في تايوان عام 1665. أصبحت العاصمة الإدارية لتايوان لمدة 261 عاماً حتى 1885. يوم 13 مارس 1947، تم إعدام المحامي تونغ دزشان في حلقة مينسينغ الخضراء. في 2023، تجاوزت إيرادات منطقة نانكاو تايوان سيكو بمليار ونصف التريليون دولار.",
-        "category": "geography",
-        "href": "/ar/geography/tainan-city",
-        "date": "2026-12-08T22:06:35+08:00",
+        "title": "Устойчивость электросети: после отключения электричества — кто первым восстановит город",
+        "desc": "Крупномасштабные отключения 15 августа 2017 года и 3 марта 2022 года показали Тайваню, что настоящая уязвимость электросети кроется не только в объёме генерации, а в централизованных узлах, операционных процедурах, оборудовании передачи и распределения, а также в способности местностей к восстановлению. Когда электричество становится общей базой для медицины, транспорта, связи и промышленности, устойчивость перестаёт быть просто инженерной проблемой «Тайваньэля» и превращается в вопрос о том, как целый город начинает жить заново после потери питания.",
+        "category": "society",
+        "href": "/ru/society/taiwan-grid-resilience",
+        "date": "2026-12-12T14:49:27+08:00",
         "readingTime": 18,
-        "image": "/article-images/geography/chihkan-tower-tainan-dusk-2018.webp"
+        "image": ""
       },
       {
-        "title": "ليست من إحضار كوكسينغا: تاريخ أربعمئة عام من تربية القاروص",
-        "desc": "يسمّي أهل تاينان القاروص «سمك المنزل»، لكن أصله يعود إلى تقنية تربية جلبتها شركة الهند الشرقية الهولندية من إندونيسيا، أي قبل سبعة وثلاثين عاماً من مجيء كوكسينغا إلى تايوان. برك الأسماك البالغة 4,500 هكتار في تشيغو، وأكثر من سبع طرق طهي للسمكة الكاملة، هي أحفوريات حية تركها هذا التاريخ الزراعي الممتد لأربعمئة عام.",
-        "category": "food",
-        "href": "/ar/food/milkfish-congee",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 7,
-        "image": "/article-images/food/taiwan-breakfast-tainan-milkfish-congee.webp"
+        "title": "Ям: от дела «Дутайхуй» до «Маленького ям-бэби» — идеалы и разочарование отечественной поисковой системы",
+        "desc": "В 1994 году Чэнь Чжэньжань вместе с группой молодых общественных деятелей основал «Ям», создав первый в Тайване глобальный информационный веб-сайт и китайскоязычную поисковую систему, а с помощью «Маленького ям-бэби» глубоко вписался в поколенческую память. Однако, столкнувшись с пузырём доткомов и конкуренцией международных гигантов, этот идеал, родившийся из социальной заботы, в конечном счёте не выдержал коммерческой реальности и в 2006 году ушёл со сцены. Это не просто отражение развития тайваньского интернета, но и глубокий диалог между идеалами и коммерческой реальностью.",
+        "category": "technology",
+        "href": "/ru/technology/yam-yam-taiwan-portal",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 10,
+        "image": ""
       },
       {
-        "title": "أوميليت المحار: تاريخ تطور براعم التذوق من الفقر إلى الطعام الوطني",
-        "desc": "كيف تحولت وجبة خفيفة تايوانية نشأت من شح الغذاء، من «الزلابية المقلية» في عصر تشنغ تشنغ قونغ إلى طعام وطني يجتاح الداخل والخارج اليوم، ويخفي وراءه أسرار براعم التذوق في خليط الدقيق والصلصة.",
-        "category": "food",
-        "href": "/ar/food/oyster-omelet",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 12,
-        "image": "/article-images/food/oyster-omelette-liuhe-night-market-2015.webp"
+        "title": "Чэнь Сы-хун: сбежавший из Юнцзина в Берлин, которого всё равно преследует родной край",
+        "desc": "Родился в 1976 году в крестьянской семье в Юнцзине (хянь Чанхуа). Девятый ребёнок в семье, у него семь старших сестёр и один старший брат. Окончил кафедру английского языка университета Фujenь и магистратуру театрального института Национального тайваньского университета. В 2004 году поехал в Берлин в качестве специального корреспондента телевидения, принеся в европейскую жизнь литературу, переводы и актёрскую игру. Его роман 2019 года «Гуйдифан» имеет в центре пейзаж Юнцзина, получил премию «Золотой классика тайваньской литературы» и премию «Золотой трипод», английский перевод вошёл в осенний книжный список «Нью-Йорк Таймс», права на перевод проданы на двенадцать языков. Он одновременно бежал от родного края и вписывал в свои романы Юнцзин, семью, гендер и тело.",
+        "category": "people",
+        "href": "/ru/people/chen-ssu-hung-writer",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 9,
+        "image": ""
       },
       {
-        "title": "الأدب التايواني في الفترة اليابانية",
-        "desc": "مسار تطور الأدب التايواني خلال الفترة اليابانية (1895-1945)، من الصينية الكلاسيكية إلى حركة الأدب الجديد، مستكشفاً الهوية الثقافية واليقظة الوطنية في السياق الاستعماري.",
+        "title": "Цзюаньюй: От страха умиротворения духов без могил до коллективного примирения острова",
+        "desc": "Цзюаньюй на Тайване — это не просто благоговение перед духами, а запись выживания, связанная с освоением земель, конфликтами и этнической интеграцией. От примирения через кровь и слёзы в Цзилу до экстремального «захвата одиночества» в Тоучэн, этот фестиваль показывает, как тайваньцы превращают страх в мирный договор общества.",
+        "category": "culture",
+        "href": "/ru/culture/ghost-festival-zhongyuan",
+        "date": "2026-12-12T11:18:29+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "Литература Тайваня после снятия военного положения",
+        "desc": "Тридцативосьмилетняя блокада была снята в одночасье, литературное творчество пережило взрывной рост — но свобода не означает отсутствия ограничений; на сцену вышли новые вызовы",
         "category": "art",
-        "href": "/ar/art/taiwanese-literature-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
+        "href": "/ru/art/post-martial-law-taiwanese-literature",
+        "date": "2026-12-12T11:18:29+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "Литература Тайваня в период японского правления",
+        "desc": "История развития литературы Тайваня с 1895 по 1945 год: от классического ханьского языка к движению «новой литературы», исследование культурной идентичности и национального пробуждения в колониальном контексте.",
+        "category": "art",
+        "href": "/ru/art/taiwanese-literature-during-japanese-rule",
+        "date": "2026-12-12T11:18:29+08:00",
         "readingTime": null,
         "image": "/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp"
       },
       {
-        "title": "Fire EX. — الاسم الذي التُقط بجانب المسبح، يغنون منذ خمسة وعشرين عاماً",
-        "desc": "في عام 2000، التقط ثلاثة طلاب ثانويين من كاوهسيونغ طفاية حريق بجانب المسبح لتكون اسم فرقهم. وبعد خمسة وعشرين عاماً، غنوا بلهجة التايوانية البانك صوت عصر حركة عباد الشمس الطلابية، ونقلوا شركتهم الموسيقية جنوباً، وعلى مسرح مهرجان تاكاو، أمضوا سبع دقائق يخبرون الجمهور: خيبة الأمل مسموحة، لكن لا تتحولوا إلى نوع الأشخاص الذين تكرهونهم.",
-        "category": "music",
-        "href": "/ar/music/fire-ex",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": "14min",
-        "image": "/article-images/music/fire-ex-sam-yang-new-year-concert-2017.webp"
-      },
-      {
-        "title": "تاريخ الحركة البيئية في تايوان",
-        "desc": "مسار تطور الحركة البيئية في تايوان من احتجاجات مكافحة التلوث في الثمانينيات إلى حركة تقليل البلاستيك في السنوات الأخيرة، شاهدًا على تقاطع despertar الوعي البيئي في المجتمع التايواني مع عملية التحول الديمقراطي",
+        "title": "Борьба с загрязнением морей Тайваня и проблемы сохранения морской среды",
+        "desc": "Анализ текущего состояния, вызовов и инновационных решений в сфере охраны морской среды Тайваня перед лицом пластикового мусора, чрезмерного вылова рыбы и изменения климата",
         "category": "nature",
-        "href": "/ar/nature/taiwan-environmental-movement-history",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 12,
-        "image": "/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp"
-      }
-    ],
-    "ru": [
+        "href": "/ru/nature/marine-pollution-governance-and-conservation",
+        "date": "2026-12-12T11:18:29+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
       {
         "title": "Бой ы-вэй: 148 дней Тайваньской демократической республики",
         "desc": "1895 год: Цинская династия отдаёт Японии Тайвань. Островные чиновники провозглашают первую в Азии республику, но президент убегает через десять дней, поэт — через четыре. Настоящую войну ведут 19-летний хакка-йунок и его ополчение, собранное на последние деньги. Через 148 дней республика перестаёт существовать, начинается японское правление.",
@@ -3201,72 +3264,45 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 11,
         "image": "/article-images/history/white-terror-judgment-document-1953.webp"
-      },
-      {
-        "title": "Десять крупных строительств: ставка в 200 миллиардов при валютных резервах в 1 миллиард долларов",
-        "desc": "В 1973 году валютные резервы Тайваня составляли всего 1 миллиард долларов, однако Цзян Цзинго объявил о вложении около 300 миллиардов тайваньских долларов в десять крупных строительств. Это стало не только экономическим поворотом в ответ на нефтяной кризис и дипломатическую изоляцию, но и политическим нарративом, переупаковавшим унаследованные от японского периода черновики в национальную идентичность.",
-        "category": "history",
-        "href": "/ru/history/ten-major-construction-projects",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 12,
-        "image": "/article-images/history/north-link-railway-opening-train-1980.webp"
-      },
-      {
-        "title": "Королевство Дуннин: двадцать один год династии, включившей название Тайваня в имя государства",
-        "desc": "В феврале 1662 года голландский губернатор Кой в Зейлан (Формозе) передал ключи от крепости, и Чжэн Сэнгун превратил остров в «Дуннин». В течение последующих двадцати одного года клан Чжэн создал административную систему из одной префектуры, двух округов и трех управлений, расселил войска для ведения сельского хозяйства, назначил Чэнь Юнхуа управлять государством и вел торговлю с Японией и Британской Ост-Индской компанией. После битвы при Пэнху в июле 1683 года флот Ши Лана разгромил силы Лю Госюаня, а в октябре Чжэн Кэцзюна сдался империи Цин, положив конец эпохе Дуннин.",
-        "category": "history",
-        "href": "/ru/history/tungning-kingdom",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 11,
-        "image": "/article-images/history/tainan-confucius-temple-dacheng-hall-2017.webp"
-      },
-      {
-        "title": "Выход Тайвани из ООН: те 17 минут 1971 года, как учредитель-член стал изгоем",
-        "desc": "25 октября 1971 года Чжоу Шукай сошел с трибуны зала Генеральной Ассамблеи, и Китайская Республика из учредителя-члена ООН превратилась в изгоя, которого не пустили за дверь. Внешне это был трагический уход под лозунгом «Хань и бандиты не могут сосуществовать», но на самом деле Чан Кайши уже в начале 1971 года принял компромисс «две Китая», а решающим фактором стал тайный визит Киссинджера в Пекин в июле того же года. Полвека спустя Палата представителей США в 2025 году приняла законопроект, подтверждающий: резолюция № 2758 никогда не решала вопрос представительства Тайваня.",
-        "category": "history",
-        "href": "/ru/history/withdrawal-from-united-nations",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/un-general-assembly-hall-2011.webp"
-      },
-      {
-        "title": "Тайнань: столица 261 года, древний памятник 400 лет и чипы XXI века на одной земле",
-        "desc": "В 1624 году голландцы начали строить Форт Зеландия на дюнах Даъиня; в 1662 году Кви И подписал капитуляцию, а через 38 лет голландское правление закончилось. В 2023 году выручка Наукопарка превзошла Чжусюке. Три слоя истории давят на центральную равнину Цзянань.",
-        "category": "geography",
-        "href": "/ru/geography/tainan-city",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 18,
-        "image": "/article-images/geography/chihkan-tower-tainan-dusk-2018.webp"
-      },
-      {
-        "title": "Не Чжэнь Чжэньгун привёз её: четырёхсотлетняя история разведения сиаиры",
-        "desc": "Жители Тяньняня называют сиаиру «домашней рыбой», но её происхождение — в технологии разведения, привнесённой Голландской Восточно-Индской компанией из Индонезии, за тридцать семь лет до прихода Чжэнь Чжэньгуна на Тайвань. 4500 гектаров рыбных прудов в Цзигу и более семи способов приготовления всей рыбы — живые следы этой четырёхсотлетней истории аквакультуры.",
-        "category": "food",
-        "href": "/ru/food/milkfish-congee",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 7,
-        "image": "/article-images/food/taiwan-breakfast-tainan-milkfish-congee.webp"
-      },
-      {
-        "title": "Омлет с устрицами: история вкусовой эволюции от бедности до национального блюда",
-        "desc": "Как тайваньский закусочный, возникший из-за нехватки продуктов, из «чжэньчуй» эпохи Чэнь Чэньгуна превратился в современное национальное блюдо, покорившее мир, и какие тайны вкуса скрывают его тесто и соус.",
-        "category": "food",
-        "href": "/ru/food/oyster-omelet",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 12,
-        "image": "/article-images/food/oyster-omelette-liuhe-night-market-2015.webp"
-      },
-      {
-        "title": "Литература Тайваня в период японского правления",
-        "desc": "История развития литературы Тайваня с 1895 по 1945 год: от классического ханьского языка к движению «новой литературы», исследование культурной идентичности и национального пробуждения в колониальном контексте.",
-        "category": "art",
-        "href": "/ru/art/taiwanese-literature-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp"
       }
     ],
     "de": [
+      {
+        "title": "Netzresilienz: Wer kann die Stadt nach einem Stromausfall zuerst wieder zum Leben erwecken?",
+        "desc": "Die Großstromausfälle vom 15. August 2017 und 3. März 2022 zeigten, dass die Schwachstellen des taiwanesischen Netzes nicht nur in der Erzeugung liegen, sondern in zentralisierten Knotenpunkten, Betriebsabläufen und der lokalen Wiederherstellungskapazität.",
+        "category": "society",
+        "href": "/de/society/taiwan-grid-resilience",
+        "date": "2026-12-12T14:49:27+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "Der Mudan-Sha-Vorfall: Zivilisatorischer Zusammenprall und Souveränitätsbewusstsein im Steinhöhlen-Tal",
+        "desc": "Im Jahr 1874 wurde ein militärisches Ereignis, ausgelöst durch eine Seemannskatastrophe, zum Brennpunkt der modernen ostasiatischen Gegebenheiten an der südlichen Spitze Taiwans. Dies war nicht nur ein Prüfstein für die Expansion des japanischen Kaiserreichs, sondern auch ein Wendepunkt in der Qing-Regierung von einer peripheren Verteidigung hin zu aktiver Verwaltung.",
+        "category": "history",
+        "href": "/de/history/mudan-incident",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "Yam: Vom „Unabhängiges-Taiwan-Treffen“-Fall zum „Kleinen-Yam-Baby“ – Ideal und Ernüchterung einer einheimischen Suchmaschine",
+        "desc": "1994 gründeten Chen Cheng-jan und eine Gruppe aktivistischer Jugendlicher Yam, bauten Taiwans erstes World Wide Web und die erste chinesischsprachige Suchmaschine auf und verankerten mit dem „Kleinen-Yam-Baby“ ein generationenübergreifendes Gedächtnis. Doch angesichts der Dotcom-Blase und des Wettbewerbs internationaler Giganten konnte dieses aus sozialer Verantwortung geborene Ideal der kommerziellen Realität letztlich nicht standhalten und zog sich 2006 still zurück. Dies ist nicht nur ein Abbild der Entwicklung des taiwanesischen Internets, sondern auch ein tiefgründiger Dialog zwischen Ideal und kommerzieller Realität.",
+        "category": "technology",
+        "href": "/de/technology/yam-yam-taiwan-portal",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Chen Sihong: Der Schriftsteller, der von Yongjing nach Berlin floh, doch immer wieder von seiner Heimat eingeholt wird",
+        "desc": "Geboren 1976 in einer Bauernfamilie in Yongjing, Changhua, als neuntes Kind mit sieben älteren Schwestern und einem älteren Bruder. Absolvent der Englischabteilung der Fu-Jen-Universität und des Graduierteninstituts für Theaterwissenschaft der Nationalen Taiwan-Universität. 2004 ging er als TV-Korrespondent nach Berlin und brachte Schreiben, Übersetzen und Darstellen in seine europäischen Jahre. Sein 2019 veröffentlichter Roman „Ghost Place“ mit Yongjing als zentraler Schauplatz erhielt den Taiwan Literature Classic Award und den Golden Tripod Award; die englische Übersetzung stand auf der Herbst-Bestenliste der New York Times, und die Rechte wurden in zwölf Sprachen verkauft. Er flieht einerseits vor seiner Heimat, schreibt andererseits Yongjing, Familie, Geschlecht und Körper in seine Romane hinein.",
+        "category": "people",
+        "href": "/de/people/chen-ssu-hung-writer",
+        "date": "2026-12-12T14:44:21+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
       {
         "title": "Der Krieg um das Kauri-Holz: 19. Jahrhundert — Der Duft, den die Welt wollte, verbarg sich in den Bergen der indigenen Völker",
         "desc": "1864 schrieb der britische Konsul Spencer Lindo Davidson in Tamsui drei Zahlen: 6, 16, 28. Ein Kauri-Block, der von seinem Ursprung in den Bergen bis nach Hongkong seinerzeit fast das Fünffache seines Werts erreichte. Der Unterschied — der Gewinn der Kolonialverwaltung und der indigenen Völker.",
@@ -3500,42 +3536,6 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 12,
         "image": "/article-images/food/oyster-omelette-liuhe-night-market-2015.webp"
-      },
-      {
-        "title": "Literatur in Taiwan während der japanischen Kolonialzeit",
-        "desc": "Die Entwicklung der Literatur in Taiwan von 1895 bis 1945, vom klassischen Chinesisch zur modernen literarischen Bewegung; eine Untersuchung kultureller Identität und nationales Erwachen im kolonialen Kontext.",
-        "category": "art",
-        "href": "/de/art/taiwanese-literature-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp"
-      },
-      {
-        "title": "Fire EX. — Ein Name, gefunden am Schwimmbadrand, gesungen seit fünfundzwanzig Jahren",
-        "desc": "2000 fanden drei Oberschüler aus Kaohsiung einen Feuerlöscher am Schwimmbadrand und machten ihn zu ihrem Bandnamen. Fünfundzwanzig Jahre später wurde Fire EX. mit taiwanesischem Punk zur Stimme der Sunflower-Bewegung, verlegte ihr Label in den Süden und sagte beim Takao-Festival in sieben Minuten dem Publikum: Enttäuschung ist erlaubt, aber werdet nicht zu den Menschen, die ihr verabscheut.",
-        "category": "music",
-        "href": "/de/music/fire-ex",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": "14min",
-        "image": "/article-images/music/fire-ex-sam-yang-new-year-concert-2017.webp"
-      },
-      {
-        "title": "Taiwan: Insel als Lebenslabor – Wo Biogeografie auf Menschengeschichte trifft",
-        "desc": "Von der Eiszeit-Röhre über die Austronesische Wurzel bis zur Genetik des Papierbirnbaums: Taiwan ist kein bloßer Schutzraum, sondern das Herzstück der evolutionären und kulturellen Kreise im Pazifik.",
-        "category": "nature",
-        "href": "/de/nature/taiwan-island-natural-history",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 8,
-        "image": "/article-images/nature/formosan-landlocked-salmon-cijiawan-2018.webp"
-      },
-      {
-        "title": "Annette Lu",
-        "desc": "Von der „Aufrührerin“ zur Vizepräsidentin: Das legendäre Leben der ersten Vizepräsidentin der chinesischsprachigen Welt",
-        "category": "people",
-        "href": "/de/people/annette-lu",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/annette-lu-maritime-forum-legislative-yuan-2013.webp"
       }
     ]
   }

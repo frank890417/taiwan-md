@@ -1,112 +1,112 @@
 {
-  "total_zh": 14602,
-  "total_en": 1215,
-  "coverage_en": 8.3,
+  "total_zh": 14822,
+  "total_en": 1238,
+  "coverage_en": 8.4,
   "categories": {
-    "fr": {
-      "zh": 1215,
-      "en": 0
+    "Technology": {
+      "zh": 75,
+      "en": 73
     },
-    "pt": {
-      "zh": 1215,
-      "en": 0
-    },
-    "de": {
-      "zh": 1215,
-      "en": 0
-    },
-    "es": {
-      "zh": 1215,
-      "en": 0
-    },
-    "ar": {
-      "zh": 1215,
-      "en": 0
-    },
-    "ja": {
-      "zh": 1215,
+    "vi": {
+      "zh": 1232,
       "en": 0
     },
     "ko": {
-      "zh": 1215,
-      "en": 0
-    },
-    "hi": {
-      "zh": 1215,
+      "zh": 1238,
       "en": 0
     },
     "ru": {
-      "zh": 1215,
+      "zh": 1233,
+      "en": 0
+    },
+    "ja": {
+      "zh": 1236,
+      "en": 0
+    },
+    "ar": {
+      "zh": 1232,
+      "en": 0
+    },
+    "History": {
+      "zh": 96,
+      "en": 96
+    },
+    "hi": {
+      "zh": 1231,
       "en": 0
     },
     "Culture": {
       "zh": 121,
-      "en": 120
-    },
-    "id": {
-      "zh": 1215,
-      "en": 0
-    },
-    "Lifestyle": {
-      "zh": 61,
-      "en": 61
-    },
-    "Music": {
-      "zh": 38,
-      "en": 37
-    },
-    "People": {
-      "zh": 305,
-      "en": 304
-    },
-    "Technology": {
-      "zh": 74,
-      "en": 70
-    },
-    "vi": {
-      "zh": 1215,
-      "en": 0
-    },
-    "History": {
-      "zh": 95,
-      "en": 94
-    },
-    "Art": {
-      "zh": 53,
-      "en": 52
-    },
-    "Geography": {
-      "zh": 92,
-      "en": 85
-    },
-    "About": {
-      "zh": 9,
-      "en": 9
-    },
-    "Society": {
-      "zh": 135,
-      "en": 134
-    },
-    "Economy": {
-      "zh": 96,
-      "en": 91
+      "en": 121
     },
     "Food": {
       "zh": 92,
       "en": 92
     },
-    "Nature": {
-      "zh": 42,
-      "en": 42
+    "es": {
+      "zh": 1237,
+      "en": 0
+    },
+    "Geography": {
+      "zh": 92,
+      "en": 92
+    },
+    "id": {
+      "zh": 1237,
+      "en": 0
+    },
+    "de": {
+      "zh": 1237,
+      "en": 0
+    },
+    "fr": {
+      "zh": 1235,
+      "en": 0
+    },
+    "Society": {
+      "zh": 137,
+      "en": 137
+    },
+    "pt": {
+      "zh": 1233,
+      "en": 0
+    },
+    "Art": {
+      "zh": 53,
+      "en": 53
+    },
+    "People": {
+      "zh": 305,
+      "en": 305
     },
     "Politics": {
       "zh": 22,
       "en": 22
+    },
+    "Nature": {
+      "zh": 42,
+      "en": 42
+    },
+    "Lifestyle": {
+      "zh": 61,
+      "en": 61
+    },
+    "Economy": {
+      "zh": 96,
+      "en": 95
+    },
+    "Music": {
+      "zh": 38,
+      "en": 38
+    },
+    "About": {
+      "zh": 9,
+      "en": 9
     },
     "resources": {
       "zh": 2,
       "en": 2
     }
   },
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }

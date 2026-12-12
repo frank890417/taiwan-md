@@ -1,286 +1,1931 @@
 {
-  "generatedAt": "2026-12-11T22:03:21Z",
+  "generatedAt": "2026-12-12T22:03:30Z",
   "ga": {
-    "startDate": "2025-12-12",
-    "endDate": "2026-12-11",
-    "totals": { "activeUsers": 839326, "screenPageViews": 1220579 },
+    "startDate": "2025-12-13",
+    "endDate": "2026-12-12",
+    "totals": {
+      "activeUsers": 845716,
+      "screenPageViews": 1227908,
+      "activeUsersExcludingSuspectedAutomation": 714103,
+      "screenPageViewsExcludingSuspectedAutomation": 1095313
+    },
     "daily": [
-      { "date": "2026-03-17", "activeUsers": 28, "screenPageViews": 847 },
-      { "date": "2026-03-18", "activeUsers": 29133, "screenPageViews": 63463 },
-      { "date": "2026-03-19", "activeUsers": 26672, "screenPageViews": 59640 },
-      { "date": "2026-03-20", "activeUsers": 8262, "screenPageViews": 20967 },
-      { "date": "2026-03-21", "activeUsers": 2911, "screenPageViews": 6839 },
-      { "date": "2026-03-22", "activeUsers": 1713, "screenPageViews": 4354 },
-      { "date": "2026-03-23", "activeUsers": 4199, "screenPageViews": 12241 },
-      { "date": "2026-03-24", "activeUsers": 5369, "screenPageViews": 15332 },
-      { "date": "2026-03-25", "activeUsers": 1334, "screenPageViews": 4355 },
-      { "date": "2026-03-26", "activeUsers": 1344, "screenPageViews": 4117 },
-      { "date": "2026-03-27", "activeUsers": 955, "screenPageViews": 2696 },
-      { "date": "2026-03-28", "activeUsers": 583, "screenPageViews": 1947 },
-      { "date": "2026-03-29", "activeUsers": 528, "screenPageViews": 1717 },
-      { "date": "2026-03-30", "activeUsers": 618, "screenPageViews": 1794 },
-      { "date": "2026-03-31", "activeUsers": 559, "screenPageViews": 1684 },
-      { "date": "2026-04-01", "activeUsers": 700, "screenPageViews": 1925 },
-      { "date": "2026-04-02", "activeUsers": 506, "screenPageViews": 1423 },
-      { "date": "2026-04-03", "activeUsers": 507, "screenPageViews": 1136 },
-      { "date": "2026-04-04", "activeUsers": 533, "screenPageViews": 1240 },
-      { "date": "2026-04-05", "activeUsers": 397, "screenPageViews": 1003 },
-      { "date": "2026-04-06", "activeUsers": 478, "screenPageViews": 1088 },
-      { "date": "2026-04-07", "activeUsers": 497, "screenPageViews": 1287 },
-      { "date": "2026-04-08", "activeUsers": 506, "screenPageViews": 1537 },
-      { "date": "2026-04-09", "activeUsers": 415, "screenPageViews": 1120 },
-      { "date": "2026-04-10", "activeUsers": 393, "screenPageViews": 1039 },
-      { "date": "2026-04-11", "activeUsers": 377, "screenPageViews": 1159 },
-      { "date": "2026-04-12", "activeUsers": 705, "screenPageViews": 1424 },
-      { "date": "2026-04-13", "activeUsers": 1785, "screenPageViews": 3164 },
-      { "date": "2026-04-14", "activeUsers": 1888, "screenPageViews": 3297 },
-      { "date": "2026-04-15", "activeUsers": 1163, "screenPageViews": 2147 },
-      { "date": "2026-04-16", "activeUsers": 642, "screenPageViews": 1249 },
-      { "date": "2026-04-17", "activeUsers": 375, "screenPageViews": 1008 },
-      { "date": "2026-04-18", "activeUsers": 517, "screenPageViews": 1331 },
-      { "date": "2026-04-19", "activeUsers": 1348, "screenPageViews": 2711 },
-      { "date": "2026-04-20", "activeUsers": 1580, "screenPageViews": 3431 },
-      { "date": "2026-04-21", "activeUsers": 814, "screenPageViews": 1695 },
-      { "date": "2026-04-22", "activeUsers": 576, "screenPageViews": 1277 },
-      { "date": "2026-04-23", "activeUsers": 655, "screenPageViews": 1229 },
-      { "date": "2026-04-24", "activeUsers": 731, "screenPageViews": 1588 },
-      { "date": "2026-04-25", "activeUsers": 669, "screenPageViews": 1334 },
-      { "date": "2026-04-26", "activeUsers": 1717, "screenPageViews": 2617 },
-      { "date": "2026-04-27", "activeUsers": 1012, "screenPageViews": 1972 },
-      { "date": "2026-04-28", "activeUsers": 816, "screenPageViews": 1922 },
-      { "date": "2026-04-29", "activeUsers": 847, "screenPageViews": 1514 },
-      { "date": "2026-04-30", "activeUsers": 759, "screenPageViews": 1489 },
-      { "date": "2026-05-01", "activeUsers": 1643, "screenPageViews": 2521 },
-      { "date": "2026-05-02", "activeUsers": 1065, "screenPageViews": 1985 },
-      { "date": "2026-05-03", "activeUsers": 976, "screenPageViews": 1689 },
-      { "date": "2026-05-04", "activeUsers": 1076, "screenPageViews": 2241 },
-      { "date": "2026-05-05", "activeUsers": 1245, "screenPageViews": 2078 },
-      { "date": "2026-05-06", "activeUsers": 703, "screenPageViews": 1381 },
-      { "date": "2026-05-07", "activeUsers": 762, "screenPageViews": 1417 },
-      { "date": "2026-05-08", "activeUsers": 824, "screenPageViews": 1323 },
-      { "date": "2026-05-09", "activeUsers": 815, "screenPageViews": 1223 },
-      { "date": "2026-05-10", "activeUsers": 821, "screenPageViews": 1355 },
-      { "date": "2026-05-11", "activeUsers": 891, "screenPageViews": 1344 },
-      { "date": "2026-05-12", "activeUsers": 1129, "screenPageViews": 1632 },
-      { "date": "2026-05-13", "activeUsers": 936, "screenPageViews": 1417 },
-      { "date": "2026-05-14", "activeUsers": 744, "screenPageViews": 1230 },
-      { "date": "2026-05-15", "activeUsers": 610, "screenPageViews": 1081 },
-      { "date": "2026-05-16", "activeUsers": 576, "screenPageViews": 923 },
-      { "date": "2026-05-17", "activeUsers": 881, "screenPageViews": 1309 },
-      { "date": "2026-05-18", "activeUsers": 1002, "screenPageViews": 1891 },
-      { "date": "2026-05-19", "activeUsers": 864, "screenPageViews": 1584 },
-      { "date": "2026-05-20", "activeUsers": 900, "screenPageViews": 1712 },
-      { "date": "2026-05-21", "activeUsers": 809, "screenPageViews": 1520 },
-      { "date": "2026-05-22", "activeUsers": 684, "screenPageViews": 1341 },
-      { "date": "2026-05-23", "activeUsers": 780, "screenPageViews": 1202 },
-      { "date": "2026-05-24", "activeUsers": 2011, "screenPageViews": 2587 },
-      { "date": "2026-05-25", "activeUsers": 1561, "screenPageViews": 2529 },
-      { "date": "2026-05-26", "activeUsers": 1296, "screenPageViews": 2156 },
-      { "date": "2026-05-27", "activeUsers": 1199, "screenPageViews": 2048 },
-      { "date": "2026-05-28", "activeUsers": 907, "screenPageViews": 1493 },
-      { "date": "2026-05-29", "activeUsers": 887, "screenPageViews": 1400 },
-      { "date": "2026-05-30", "activeUsers": 719, "screenPageViews": 1163 },
-      { "date": "2026-05-31", "activeUsers": 1056, "screenPageViews": 1985 },
-      { "date": "2026-06-01", "activeUsers": 1202, "screenPageViews": 2225 },
-      { "date": "2026-06-02", "activeUsers": 1013, "screenPageViews": 1572 },
-      { "date": "2026-06-03", "activeUsers": 1106, "screenPageViews": 1735 },
-      { "date": "2026-06-04", "activeUsers": 1579, "screenPageViews": 2289 },
-      { "date": "2026-06-05", "activeUsers": 1655, "screenPageViews": 2416 },
-      { "date": "2026-06-06", "activeUsers": 1294, "screenPageViews": 2000 },
-      { "date": "2026-06-07", "activeUsers": 1312, "screenPageViews": 1859 },
-      { "date": "2026-06-08", "activeUsers": 1100, "screenPageViews": 1817 },
-      { "date": "2026-06-09", "activeUsers": 918, "screenPageViews": 1423 },
-      { "date": "2026-06-10", "activeUsers": 1360, "screenPageViews": 2571 },
-      { "date": "2026-06-11", "activeUsers": 964, "screenPageViews": 1439 },
-      { "date": "2026-06-12", "activeUsers": 914, "screenPageViews": 1497 },
-      { "date": "2026-06-13", "activeUsers": 1791, "screenPageViews": 3261 },
-      { "date": "2026-06-14", "activeUsers": 3607, "screenPageViews": 6302 },
-      { "date": "2026-06-15", "activeUsers": 1694, "screenPageViews": 2661 },
-      { "date": "2026-06-16", "activeUsers": 1649, "screenPageViews": 2524 },
-      { "date": "2026-06-17", "activeUsers": 1308, "screenPageViews": 1959 },
-      { "date": "2026-06-18", "activeUsers": 1063, "screenPageViews": 1627 },
-      { "date": "2026-06-19", "activeUsers": 928, "screenPageViews": 1390 },
-      { "date": "2026-06-20", "activeUsers": 982, "screenPageViews": 1356 },
-      { "date": "2026-06-21", "activeUsers": 922, "screenPageViews": 1442 },
-      { "date": "2026-06-22", "activeUsers": 1085, "screenPageViews": 1744 },
-      { "date": "2026-06-23", "activeUsers": 1043, "screenPageViews": 1579 },
-      { "date": "2026-06-24", "activeUsers": 1164, "screenPageViews": 1754 },
-      { "date": "2026-06-25", "activeUsers": 1233, "screenPageViews": 2014 },
-      { "date": "2026-06-26", "activeUsers": 1677, "screenPageViews": 2387 },
-      { "date": "2026-06-27", "activeUsers": 1502, "screenPageViews": 2365 },
-      { "date": "2026-06-28", "activeUsers": 1765, "screenPageViews": 2499 },
-      { "date": "2026-06-29", "activeUsers": 1591, "screenPageViews": 2386 },
-      { "date": "2026-06-30", "activeUsers": 1488, "screenPageViews": 2179 },
-      { "date": "2026-07-01", "activeUsers": 1780, "screenPageViews": 2364 },
-      { "date": "2026-07-02", "activeUsers": 1592, "screenPageViews": 2418 },
-      { "date": "2026-07-03", "activeUsers": 1213, "screenPageViews": 1731 },
-      { "date": "2026-07-04", "activeUsers": 1033, "screenPageViews": 1482 },
-      { "date": "2026-07-05", "activeUsers": 1078, "screenPageViews": 1636 },
-      { "date": "2026-07-06", "activeUsers": 1198, "screenPageViews": 2269 },
-      { "date": "2026-07-07", "activeUsers": 1236, "screenPageViews": 1959 },
-      { "date": "2026-07-08", "activeUsers": 1200, "screenPageViews": 1932 },
-      { "date": "2026-07-09", "activeUsers": 1562, "screenPageViews": 2280 },
-      { "date": "2026-07-10", "activeUsers": 1301, "screenPageViews": 2011 },
-      { "date": "2026-07-11", "activeUsers": 1284, "screenPageViews": 1923 },
-      { "date": "2026-07-12", "activeUsers": 1336, "screenPageViews": 1927 },
-      { "date": "2026-07-13", "activeUsers": 1388, "screenPageViews": 2079 },
-      { "date": "2026-07-14", "activeUsers": 1537, "screenPageViews": 2353 },
-      { "date": "2026-07-15", "activeUsers": 1499, "screenPageViews": 2224 },
-      { "date": "2026-07-16", "activeUsers": 1320, "screenPageViews": 2168 },
-      { "date": "2026-07-17", "activeUsers": 1388, "screenPageViews": 2141 },
-      { "date": "2026-07-18", "activeUsers": 1621, "screenPageViews": 2152 },
-      { "date": "2026-07-19", "activeUsers": 2328, "screenPageViews": 3411 },
-      { "date": "2026-07-20", "activeUsers": 1654, "screenPageViews": 2257 },
-      { "date": "2026-07-21", "activeUsers": 1747, "screenPageViews": 2472 },
-      { "date": "2026-07-22", "activeUsers": 1717, "screenPageViews": 2473 },
-      { "date": "2026-07-23", "activeUsers": 1459, "screenPageViews": 2257 },
-      { "date": "2026-07-24", "activeUsers": 1389, "screenPageViews": 2103 },
-      { "date": "2026-07-25", "activeUsers": 1461, "screenPageViews": 2198 },
-      { "date": "2026-07-26", "activeUsers": 2708, "screenPageViews": 3729 },
-      { "date": "2026-07-27", "activeUsers": 4157, "screenPageViews": 5820 },
-      { "date": "2026-07-28", "activeUsers": 2129, "screenPageViews": 3142 },
-      { "date": "2026-07-29", "activeUsers": 1813, "screenPageViews": 2777 },
-      { "date": "2026-07-30", "activeUsers": 1908, "screenPageViews": 2839 },
-      { "date": "2026-07-31", "activeUsers": 1591, "screenPageViews": 2221 },
-      { "date": "2026-08-01", "activeUsers": 1557, "screenPageViews": 2050 },
-      { "date": "2026-08-02", "activeUsers": 1615, "screenPageViews": 2164 },
-      { "date": "2026-08-03", "activeUsers": 1850, "screenPageViews": 2569 },
-      { "date": "2026-08-04", "activeUsers": 2125, "screenPageViews": 3161 },
-      { "date": "2026-08-05", "activeUsers": 1948, "screenPageViews": 2723 },
-      { "date": "2026-08-06", "activeUsers": 16591, "screenPageViews": 17350 },
-      { "date": "2026-08-07", "activeUsers": 2479, "screenPageViews": 3111 },
-      { "date": "2026-08-08", "activeUsers": 1544, "screenPageViews": 2091 },
-      { "date": "2026-08-09", "activeUsers": 1478, "screenPageViews": 2494 },
-      { "date": "2026-08-10", "activeUsers": 1646, "screenPageViews": 2462 },
-      { "date": "2026-08-11", "activeUsers": 1920, "screenPageViews": 2803 },
-      { "date": "2026-08-12", "activeUsers": 2057, "screenPageViews": 3078 },
-      { "date": "2026-08-13", "activeUsers": 1875, "screenPageViews": 2693 },
-      { "date": "2026-08-14", "activeUsers": 3359, "screenPageViews": 4759 },
-      { "date": "2026-08-15", "activeUsers": 2528, "screenPageViews": 3347 },
-      { "date": "2026-08-16", "activeUsers": 1878, "screenPageViews": 2535 },
-      { "date": "2026-08-17", "activeUsers": 2018, "screenPageViews": 2879 },
-      { "date": "2026-08-18", "activeUsers": 2584, "screenPageViews": 3941 },
-      { "date": "2026-08-19", "activeUsers": 2354, "screenPageViews": 3386 },
-      { "date": "2026-08-20", "activeUsers": 2888, "screenPageViews": 3934 },
-      { "date": "2026-08-21", "activeUsers": 2756, "screenPageViews": 3530 },
-      { "date": "2026-08-22", "activeUsers": 2663, "screenPageViews": 3387 },
-      { "date": "2026-08-23", "activeUsers": 2507, "screenPageViews": 3693 },
-      { "date": "2026-08-24", "activeUsers": 2240, "screenPageViews": 3235 },
-      { "date": "2026-08-25", "activeUsers": 2367, "screenPageViews": 3425 },
-      { "date": "2026-08-26", "activeUsers": 2299, "screenPageViews": 3086 },
-      { "date": "2026-08-27", "activeUsers": 2301, "screenPageViews": 3211 },
-      { "date": "2026-08-28", "activeUsers": 2239, "screenPageViews": 2985 },
-      { "date": "2026-08-29", "activeUsers": 1902, "screenPageViews": 2549 },
-      { "date": "2026-08-30", "activeUsers": 2048, "screenPageViews": 2791 },
-      { "date": "2026-08-31", "activeUsers": 2093, "screenPageViews": 3019 },
-      { "date": "2026-09-01", "activeUsers": 2503, "screenPageViews": 3555 },
-      { "date": "2026-09-02", "activeUsers": 2390, "screenPageViews": 3432 },
-      { "date": "2026-09-03", "activeUsers": 3027, "screenPageViews": 4210 },
-      { "date": "2026-09-04", "activeUsers": 2914, "screenPageViews": 3986 },
-      { "date": "2026-09-05", "activeUsers": 3364, "screenPageViews": 4224 },
-      { "date": "2026-09-06", "activeUsers": 3755, "screenPageViews": 4451 },
-      { "date": "2026-09-07", "activeUsers": 2847, "screenPageViews": 3990 },
-      { "date": "2026-09-08", "activeUsers": 3018, "screenPageViews": 3887 },
-      { "date": "2026-09-09", "activeUsers": 2934, "screenPageViews": 3907 },
-      { "date": "2026-09-10", "activeUsers": 3209, "screenPageViews": 3990 },
-      { "date": "2026-09-11", "activeUsers": 2712, "screenPageViews": 3637 },
-      { "date": "2026-09-12", "activeUsers": 2192, "screenPageViews": 2810 },
-      { "date": "2026-09-13", "activeUsers": 2405, "screenPageViews": 3115 },
-      { "date": "2026-09-14", "activeUsers": 3289, "screenPageViews": 4147 },
-      { "date": "2026-09-15", "activeUsers": 3261, "screenPageViews": 4341 },
-      { "date": "2026-09-16", "activeUsers": 2919, "screenPageViews": 3882 },
-      { "date": "2026-09-17", "activeUsers": 3163, "screenPageViews": 4077 },
-      { "date": "2026-09-18", "activeUsers": 3616, "screenPageViews": 4461 },
-      { "date": "2026-09-19", "activeUsers": 3414, "screenPageViews": 4323 },
-      { "date": "2026-09-20", "activeUsers": 4885, "screenPageViews": 5580 },
-      { "date": "2026-09-21", "activeUsers": 3144, "screenPageViews": 4108 },
-      { "date": "2026-09-22", "activeUsers": 3229, "screenPageViews": 4144 },
-      { "date": "2026-09-23", "activeUsers": 3336, "screenPageViews": 4349 },
-      { "date": "2026-09-24", "activeUsers": 3464, "screenPageViews": 4351 },
-      { "date": "2026-09-25", "activeUsers": 2930, "screenPageViews": 3677 },
-      { "date": "2026-09-26", "activeUsers": 3199, "screenPageViews": 3783 },
-      { "date": "2026-09-27", "activeUsers": 3152, "screenPageViews": 3894 },
-      { "date": "2026-09-28", "activeUsers": 3197, "screenPageViews": 3985 },
-      { "date": "2026-09-29", "activeUsers": 3380, "screenPageViews": 4483 },
-      { "date": "2026-09-30", "activeUsers": 3259, "screenPageViews": 4258 },
-      { "date": "2026-10-01", "activeUsers": 3478, "screenPageViews": 4434 },
-      { "date": "2026-10-02", "activeUsers": 3398, "screenPageViews": 4157 },
-      { "date": "2026-10-03", "activeUsers": 3138, "screenPageViews": 3692 },
-      { "date": "2026-10-04", "activeUsers": 3348, "screenPageViews": 4183 },
-      { "date": "2026-10-05", "activeUsers": 3468, "screenPageViews": 4556 },
-      { "date": "2026-10-06", "activeUsers": 3273, "screenPageViews": 4189 },
-      { "date": "2026-10-07", "activeUsers": 3346, "screenPageViews": 4286 },
-      { "date": "2026-10-08", "activeUsers": 3506, "screenPageViews": 4481 },
-      { "date": "2026-10-09", "activeUsers": 3557, "screenPageViews": 4234 },
-      { "date": "2026-10-10", "activeUsers": 3326, "screenPageViews": 4058 },
-      { "date": "2026-10-11", "activeUsers": 3327, "screenPageViews": 4153 },
-      { "date": "2026-10-12", "activeUsers": 3702, "screenPageViews": 4803 },
-      { "date": "2026-10-13", "activeUsers": 3491, "screenPageViews": 4759 },
-      { "date": "2026-10-14", "activeUsers": 3456, "screenPageViews": 4410 },
-      { "date": "2026-10-15", "activeUsers": 8898, "screenPageViews": 9878 },
-      { "date": "2026-10-16", "activeUsers": 8766, "screenPageViews": 9702 },
-      { "date": "2026-10-17", "activeUsers": 6728, "screenPageViews": 7442 },
-      { "date": "2026-10-18", "activeUsers": 2829, "screenPageViews": 3606 },
-      { "date": "2026-10-19", "activeUsers": 4519, "screenPageViews": 5495 },
-      { "date": "2026-10-20", "activeUsers": 9047, "screenPageViews": 10071 },
-      { "date": "2026-10-21", "activeUsers": 8931, "screenPageViews": 10127 },
-      { "date": "2026-10-22", "activeUsers": 7765, "screenPageViews": 8815 },
-      { "date": "2026-10-23", "activeUsers": 8340, "screenPageViews": 9873 },
-      { "date": "2026-10-24", "activeUsers": 8117, "screenPageViews": 8928 },
-      { "date": "2026-10-25", "activeUsers": 9148, "screenPageViews": 9884 },
-      { "date": "2026-10-26", "activeUsers": 9011, "screenPageViews": 9886 },
-      { "date": "2026-10-27", "activeUsers": 9073, "screenPageViews": 10172 },
-      { "date": "2026-10-28", "activeUsers": 8287, "screenPageViews": 9010 },
-      { "date": "2026-10-29", "activeUsers": 8104, "screenPageViews": 8668 },
-      { "date": "2026-10-30", "activeUsers": 6478, "screenPageViews": 6993 },
-      { "date": "2026-10-31", "activeUsers": 6210, "screenPageViews": 6502 },
-      { "date": "2026-11-01", "activeUsers": 5232, "screenPageViews": 5797 },
-      { "date": "2026-11-02", "activeUsers": 4481, "screenPageViews": 5397 },
-      { "date": "2026-11-03", "activeUsers": 7084, "screenPageViews": 7579 },
-      { "date": "2026-11-04", "activeUsers": 7105, "screenPageViews": 8036 },
-      { "date": "2026-11-05", "activeUsers": 6950, "screenPageViews": 7731 },
-      { "date": "2026-11-06", "activeUsers": 6890, "screenPageViews": 7689 },
-      { "date": "2026-11-07", "activeUsers": 5850, "screenPageViews": 6363 },
-      { "date": "2026-11-08", "activeUsers": 4616, "screenPageViews": 5351 },
-      { "date": "2026-11-09", "activeUsers": 3319, "screenPageViews": 4381 },
-      { "date": "2026-11-10", "activeUsers": 8393, "screenPageViews": 9373 },
-      { "date": "2026-11-11", "activeUsers": 7125, "screenPageViews": 8044 },
-      { "date": "2026-11-12", "activeUsers": 6307, "screenPageViews": 7419 },
-      { "date": "2026-11-13", "activeUsers": 5694, "screenPageViews": 6554 },
-      { "date": "2026-11-14", "activeUsers": 6062, "screenPageViews": 6621 },
-      { "date": "2026-11-15", "activeUsers": 6029, "screenPageViews": 6576 },
-      { "date": "2026-11-16", "activeUsers": 6703, "screenPageViews": 7565 },
-      { "date": "2026-11-17", "activeUsers": 6697, "screenPageViews": 7460 },
-      { "date": "2026-11-18", "activeUsers": 6671, "screenPageViews": 7503 },
-      { "date": "2026-11-19", "activeUsers": 7027, "screenPageViews": 8419 },
-      { "date": "2026-11-20", "activeUsers": 6284, "screenPageViews": 7297 },
-      { "date": "2026-11-21", "activeUsers": 4874, "screenPageViews": 5485 },
-      { "date": "2026-11-22", "activeUsers": 5088, "screenPageViews": 5779 },
-      { "date": "2026-11-23", "activeUsers": 6046, "screenPageViews": 7108 },
-      { "date": "2026-11-24", "activeUsers": 6674, "screenPageViews": 7956 },
-      { "date": "2026-11-25", "activeUsers": 6718, "screenPageViews": 8116 },
-      { "date": "2026-11-26", "activeUsers": 6728, "screenPageViews": 7979 },
-      { "date": "2026-11-27", "activeUsers": 8078, "screenPageViews": 10249 },
-      { "date": "2026-11-28", "activeUsers": 10731, "screenPageViews": 14788 },
-      { "date": "2026-11-29", "activeUsers": 8390, "screenPageViews": 10005 },
-      { "date": "2026-11-30", "activeUsers": 6981, "screenPageViews": 8308 },
-      { "date": "2026-12-01", "activeUsers": 6493, "screenPageViews": 7693 },
-      { "date": "2026-12-02", "activeUsers": 6384, "screenPageViews": 8182 },
-      { "date": "2026-12-03", "activeUsers": 6331, "screenPageViews": 7628 },
-      { "date": "2026-12-04", "activeUsers": 6295, "screenPageViews": 7941 },
-      { "date": "2026-12-05", "activeUsers": 13675, "screenPageViews": 18859 },
-      { "date": "2026-12-06", "activeUsers": 14197, "screenPageViews": 20407 },
-      { "date": "2026-12-07", "activeUsers": 8430, "screenPageViews": 11845 },
-      { "date": "2026-12-08", "activeUsers": 6988, "screenPageViews": 8879 },
-      { "date": "2026-12-09", "activeUsers": 6889, "screenPageViews": 8260 },
-      { "date": "2026-12-10", "activeUsers": 6502, "screenPageViews": 8269 },
-      { "date": "2026-12-11", "activeUsers": 7249, "screenPageViews": 8634 }
-    ]
+      {
+        "date": "2026-03-17",
+        "activeUsers": 28,
+        "screenPageViews": 847,
+        "activeUsersExcludingSuspectedAutomation": 28,
+        "screenPageViewsExcludingSuspectedAutomation": 847
+      },
+      {
+        "date": "2026-03-18",
+        "activeUsers": 29133,
+        "screenPageViews": 63463,
+        "activeUsersExcludingSuspectedAutomation": 29133,
+        "screenPageViewsExcludingSuspectedAutomation": 63463
+      },
+      {
+        "date": "2026-03-19",
+        "activeUsers": 26672,
+        "screenPageViews": 59640,
+        "activeUsersExcludingSuspectedAutomation": 26672,
+        "screenPageViewsExcludingSuspectedAutomation": 59640
+      },
+      {
+        "date": "2026-03-20",
+        "activeUsers": 8262,
+        "screenPageViews": 20967,
+        "activeUsersExcludingSuspectedAutomation": 8262,
+        "screenPageViewsExcludingSuspectedAutomation": 20967
+      },
+      {
+        "date": "2026-03-21",
+        "activeUsers": 2911,
+        "screenPageViews": 6839,
+        "activeUsersExcludingSuspectedAutomation": 2911,
+        "screenPageViewsExcludingSuspectedAutomation": 6839
+      },
+      {
+        "date": "2026-03-22",
+        "activeUsers": 1713,
+        "screenPageViews": 4354,
+        "activeUsersExcludingSuspectedAutomation": 1713,
+        "screenPageViewsExcludingSuspectedAutomation": 4354
+      },
+      {
+        "date": "2026-03-23",
+        "activeUsers": 4199,
+        "screenPageViews": 12241,
+        "activeUsersExcludingSuspectedAutomation": 4199,
+        "screenPageViewsExcludingSuspectedAutomation": 12241
+      },
+      {
+        "date": "2026-03-24",
+        "activeUsers": 5369,
+        "screenPageViews": 15332,
+        "activeUsersExcludingSuspectedAutomation": 5369,
+        "screenPageViewsExcludingSuspectedAutomation": 15332
+      },
+      {
+        "date": "2026-03-25",
+        "activeUsers": 1334,
+        "screenPageViews": 4355,
+        "activeUsersExcludingSuspectedAutomation": 1334,
+        "screenPageViewsExcludingSuspectedAutomation": 4355
+      },
+      {
+        "date": "2026-03-26",
+        "activeUsers": 1344,
+        "screenPageViews": 4117,
+        "activeUsersExcludingSuspectedAutomation": 1344,
+        "screenPageViewsExcludingSuspectedAutomation": 4117
+      },
+      {
+        "date": "2026-03-27",
+        "activeUsers": 955,
+        "screenPageViews": 2696,
+        "activeUsersExcludingSuspectedAutomation": 955,
+        "screenPageViewsExcludingSuspectedAutomation": 2696
+      },
+      {
+        "date": "2026-03-28",
+        "activeUsers": 583,
+        "screenPageViews": 1947,
+        "activeUsersExcludingSuspectedAutomation": 583,
+        "screenPageViewsExcludingSuspectedAutomation": 1947
+      },
+      {
+        "date": "2026-03-29",
+        "activeUsers": 528,
+        "screenPageViews": 1717,
+        "activeUsersExcludingSuspectedAutomation": 528,
+        "screenPageViewsExcludingSuspectedAutomation": 1717
+      },
+      {
+        "date": "2026-03-30",
+        "activeUsers": 618,
+        "screenPageViews": 1794,
+        "activeUsersExcludingSuspectedAutomation": 618,
+        "screenPageViewsExcludingSuspectedAutomation": 1794
+      },
+      {
+        "date": "2026-03-31",
+        "activeUsers": 559,
+        "screenPageViews": 1684,
+        "activeUsersExcludingSuspectedAutomation": 559,
+        "screenPageViewsExcludingSuspectedAutomation": 1684
+      },
+      {
+        "date": "2026-04-01",
+        "activeUsers": 700,
+        "screenPageViews": 1925,
+        "activeUsersExcludingSuspectedAutomation": 700,
+        "screenPageViewsExcludingSuspectedAutomation": 1925
+      },
+      {
+        "date": "2026-04-02",
+        "activeUsers": 506,
+        "screenPageViews": 1423,
+        "activeUsersExcludingSuspectedAutomation": 506,
+        "screenPageViewsExcludingSuspectedAutomation": 1423
+      },
+      {
+        "date": "2026-04-03",
+        "activeUsers": 507,
+        "screenPageViews": 1136,
+        "activeUsersExcludingSuspectedAutomation": 507,
+        "screenPageViewsExcludingSuspectedAutomation": 1136
+      },
+      {
+        "date": "2026-04-04",
+        "activeUsers": 533,
+        "screenPageViews": 1240,
+        "activeUsersExcludingSuspectedAutomation": 533,
+        "screenPageViewsExcludingSuspectedAutomation": 1240
+      },
+      {
+        "date": "2026-04-05",
+        "activeUsers": 397,
+        "screenPageViews": 1003,
+        "activeUsersExcludingSuspectedAutomation": 397,
+        "screenPageViewsExcludingSuspectedAutomation": 1003
+      },
+      {
+        "date": "2026-04-06",
+        "activeUsers": 478,
+        "screenPageViews": 1088,
+        "activeUsersExcludingSuspectedAutomation": 478,
+        "screenPageViewsExcludingSuspectedAutomation": 1088
+      },
+      {
+        "date": "2026-04-07",
+        "activeUsers": 497,
+        "screenPageViews": 1287,
+        "activeUsersExcludingSuspectedAutomation": 497,
+        "screenPageViewsExcludingSuspectedAutomation": 1287
+      },
+      {
+        "date": "2026-04-08",
+        "activeUsers": 506,
+        "screenPageViews": 1537,
+        "activeUsersExcludingSuspectedAutomation": 506,
+        "screenPageViewsExcludingSuspectedAutomation": 1537
+      },
+      {
+        "date": "2026-04-09",
+        "activeUsers": 415,
+        "screenPageViews": 1120,
+        "activeUsersExcludingSuspectedAutomation": 415,
+        "screenPageViewsExcludingSuspectedAutomation": 1120
+      },
+      {
+        "date": "2026-04-10",
+        "activeUsers": 393,
+        "screenPageViews": 1039,
+        "activeUsersExcludingSuspectedAutomation": 393,
+        "screenPageViewsExcludingSuspectedAutomation": 1039
+      },
+      {
+        "date": "2026-04-11",
+        "activeUsers": 377,
+        "screenPageViews": 1159,
+        "activeUsersExcludingSuspectedAutomation": 377,
+        "screenPageViewsExcludingSuspectedAutomation": 1159
+      },
+      {
+        "date": "2026-04-12",
+        "activeUsers": 705,
+        "screenPageViews": 1424,
+        "activeUsersExcludingSuspectedAutomation": 705,
+        "screenPageViewsExcludingSuspectedAutomation": 1424
+      },
+      {
+        "date": "2026-04-13",
+        "activeUsers": 1785,
+        "screenPageViews": 3164,
+        "activeUsersExcludingSuspectedAutomation": 1785,
+        "screenPageViewsExcludingSuspectedAutomation": 3164
+      },
+      {
+        "date": "2026-04-14",
+        "activeUsers": 1888,
+        "screenPageViews": 3297,
+        "activeUsersExcludingSuspectedAutomation": 1888,
+        "screenPageViewsExcludingSuspectedAutomation": 3297
+      },
+      {
+        "date": "2026-04-15",
+        "activeUsers": 1163,
+        "screenPageViews": 2147,
+        "activeUsersExcludingSuspectedAutomation": 1163,
+        "screenPageViewsExcludingSuspectedAutomation": 2147
+      },
+      {
+        "date": "2026-04-16",
+        "activeUsers": 642,
+        "screenPageViews": 1249,
+        "activeUsersExcludingSuspectedAutomation": 642,
+        "screenPageViewsExcludingSuspectedAutomation": 1249
+      },
+      {
+        "date": "2026-04-17",
+        "activeUsers": 375,
+        "screenPageViews": 1008,
+        "activeUsersExcludingSuspectedAutomation": 375,
+        "screenPageViewsExcludingSuspectedAutomation": 1008
+      },
+      {
+        "date": "2026-04-18",
+        "activeUsers": 517,
+        "screenPageViews": 1331,
+        "activeUsersExcludingSuspectedAutomation": 516,
+        "screenPageViewsExcludingSuspectedAutomation": 1330
+      },
+      {
+        "date": "2026-04-19",
+        "activeUsers": 1348,
+        "screenPageViews": 2711,
+        "activeUsersExcludingSuspectedAutomation": 1348,
+        "screenPageViewsExcludingSuspectedAutomation": 2711
+      },
+      {
+        "date": "2026-04-20",
+        "activeUsers": 1580,
+        "screenPageViews": 3431,
+        "activeUsersExcludingSuspectedAutomation": 1579,
+        "screenPageViewsExcludingSuspectedAutomation": 3430
+      },
+      {
+        "date": "2026-04-21",
+        "activeUsers": 814,
+        "screenPageViews": 1695,
+        "activeUsersExcludingSuspectedAutomation": 814,
+        "screenPageViewsExcludingSuspectedAutomation": 1695
+      },
+      {
+        "date": "2026-04-22",
+        "activeUsers": 576,
+        "screenPageViews": 1277,
+        "activeUsersExcludingSuspectedAutomation": 576,
+        "screenPageViewsExcludingSuspectedAutomation": 1277
+      },
+      {
+        "date": "2026-04-23",
+        "activeUsers": 655,
+        "screenPageViews": 1229,
+        "activeUsersExcludingSuspectedAutomation": 655,
+        "screenPageViewsExcludingSuspectedAutomation": 1229
+      },
+      {
+        "date": "2026-04-24",
+        "activeUsers": 731,
+        "screenPageViews": 1588,
+        "activeUsersExcludingSuspectedAutomation": 731,
+        "screenPageViewsExcludingSuspectedAutomation": 1588
+      },
+      {
+        "date": "2026-04-25",
+        "activeUsers": 669,
+        "screenPageViews": 1334,
+        "activeUsersExcludingSuspectedAutomation": 669,
+        "screenPageViewsExcludingSuspectedAutomation": 1334
+      },
+      {
+        "date": "2026-04-26",
+        "activeUsers": 1717,
+        "screenPageViews": 2617,
+        "activeUsersExcludingSuspectedAutomation": 1717,
+        "screenPageViewsExcludingSuspectedAutomation": 2617
+      },
+      {
+        "date": "2026-04-27",
+        "activeUsers": 1012,
+        "screenPageViews": 1972,
+        "activeUsersExcludingSuspectedAutomation": 1012,
+        "screenPageViewsExcludingSuspectedAutomation": 1972
+      },
+      {
+        "date": "2026-04-28",
+        "activeUsers": 816,
+        "screenPageViews": 1922,
+        "activeUsersExcludingSuspectedAutomation": 816,
+        "screenPageViewsExcludingSuspectedAutomation": 1922
+      },
+      {
+        "date": "2026-04-29",
+        "activeUsers": 847,
+        "screenPageViews": 1514,
+        "activeUsersExcludingSuspectedAutomation": 847,
+        "screenPageViewsExcludingSuspectedAutomation": 1514
+      },
+      {
+        "date": "2026-04-30",
+        "activeUsers": 759,
+        "screenPageViews": 1489,
+        "activeUsersExcludingSuspectedAutomation": 759,
+        "screenPageViewsExcludingSuspectedAutomation": 1489
+      },
+      {
+        "date": "2026-05-01",
+        "activeUsers": 1643,
+        "screenPageViews": 2521,
+        "activeUsersExcludingSuspectedAutomation": 1643,
+        "screenPageViewsExcludingSuspectedAutomation": 2521
+      },
+      {
+        "date": "2026-05-02",
+        "activeUsers": 1065,
+        "screenPageViews": 1985,
+        "activeUsersExcludingSuspectedAutomation": 1065,
+        "screenPageViewsExcludingSuspectedAutomation": 1985
+      },
+      {
+        "date": "2026-05-03",
+        "activeUsers": 976,
+        "screenPageViews": 1689,
+        "activeUsersExcludingSuspectedAutomation": 976,
+        "screenPageViewsExcludingSuspectedAutomation": 1689
+      },
+      {
+        "date": "2026-05-04",
+        "activeUsers": 1076,
+        "screenPageViews": 2241,
+        "activeUsersExcludingSuspectedAutomation": 1076,
+        "screenPageViewsExcludingSuspectedAutomation": 2241
+      },
+      {
+        "date": "2026-05-05",
+        "activeUsers": 1245,
+        "screenPageViews": 2078,
+        "activeUsersExcludingSuspectedAutomation": 1245,
+        "screenPageViewsExcludingSuspectedAutomation": 2078
+      },
+      {
+        "date": "2026-05-06",
+        "activeUsers": 703,
+        "screenPageViews": 1381,
+        "activeUsersExcludingSuspectedAutomation": 703,
+        "screenPageViewsExcludingSuspectedAutomation": 1381
+      },
+      {
+        "date": "2026-05-07",
+        "activeUsers": 762,
+        "screenPageViews": 1417,
+        "activeUsersExcludingSuspectedAutomation": 762,
+        "screenPageViewsExcludingSuspectedAutomation": 1417
+      },
+      {
+        "date": "2026-05-08",
+        "activeUsers": 824,
+        "screenPageViews": 1323,
+        "activeUsersExcludingSuspectedAutomation": 824,
+        "screenPageViewsExcludingSuspectedAutomation": 1323
+      },
+      {
+        "date": "2026-05-09",
+        "activeUsers": 815,
+        "screenPageViews": 1223,
+        "activeUsersExcludingSuspectedAutomation": 815,
+        "screenPageViewsExcludingSuspectedAutomation": 1223
+      },
+      {
+        "date": "2026-05-10",
+        "activeUsers": 821,
+        "screenPageViews": 1355,
+        "activeUsersExcludingSuspectedAutomation": 821,
+        "screenPageViewsExcludingSuspectedAutomation": 1355
+      },
+      {
+        "date": "2026-05-11",
+        "activeUsers": 891,
+        "screenPageViews": 1344,
+        "activeUsersExcludingSuspectedAutomation": 889,
+        "screenPageViewsExcludingSuspectedAutomation": 1342
+      },
+      {
+        "date": "2026-05-12",
+        "activeUsers": 1129,
+        "screenPageViews": 1632,
+        "activeUsersExcludingSuspectedAutomation": 1129,
+        "screenPageViewsExcludingSuspectedAutomation": 1632
+      },
+      {
+        "date": "2026-05-13",
+        "activeUsers": 936,
+        "screenPageViews": 1417,
+        "activeUsersExcludingSuspectedAutomation": 936,
+        "screenPageViewsExcludingSuspectedAutomation": 1417
+      },
+      {
+        "date": "2026-05-14",
+        "activeUsers": 744,
+        "screenPageViews": 1230,
+        "activeUsersExcludingSuspectedAutomation": 744,
+        "screenPageViewsExcludingSuspectedAutomation": 1230
+      },
+      {
+        "date": "2026-05-15",
+        "activeUsers": 610,
+        "screenPageViews": 1081,
+        "activeUsersExcludingSuspectedAutomation": 610,
+        "screenPageViewsExcludingSuspectedAutomation": 1081
+      },
+      {
+        "date": "2026-05-16",
+        "activeUsers": 576,
+        "screenPageViews": 923,
+        "activeUsersExcludingSuspectedAutomation": 575,
+        "screenPageViewsExcludingSuspectedAutomation": 922
+      },
+      {
+        "date": "2026-05-17",
+        "activeUsers": 881,
+        "screenPageViews": 1309,
+        "activeUsersExcludingSuspectedAutomation": 881,
+        "screenPageViewsExcludingSuspectedAutomation": 1309
+      },
+      {
+        "date": "2026-05-18",
+        "activeUsers": 1002,
+        "screenPageViews": 1891,
+        "activeUsersExcludingSuspectedAutomation": 1002,
+        "screenPageViewsExcludingSuspectedAutomation": 1891
+      },
+      {
+        "date": "2026-05-19",
+        "activeUsers": 864,
+        "screenPageViews": 1584,
+        "activeUsersExcludingSuspectedAutomation": 864,
+        "screenPageViewsExcludingSuspectedAutomation": 1584
+      },
+      {
+        "date": "2026-05-20",
+        "activeUsers": 900,
+        "screenPageViews": 1712,
+        "activeUsersExcludingSuspectedAutomation": 900,
+        "screenPageViewsExcludingSuspectedAutomation": 1712
+      },
+      {
+        "date": "2026-05-21",
+        "activeUsers": 809,
+        "screenPageViews": 1520,
+        "activeUsersExcludingSuspectedAutomation": 809,
+        "screenPageViewsExcludingSuspectedAutomation": 1520
+      },
+      {
+        "date": "2026-05-22",
+        "activeUsers": 684,
+        "screenPageViews": 1341,
+        "activeUsersExcludingSuspectedAutomation": 684,
+        "screenPageViewsExcludingSuspectedAutomation": 1341
+      },
+      {
+        "date": "2026-05-23",
+        "activeUsers": 780,
+        "screenPageViews": 1202,
+        "activeUsersExcludingSuspectedAutomation": 780,
+        "screenPageViewsExcludingSuspectedAutomation": 1202
+      },
+      {
+        "date": "2026-05-24",
+        "activeUsers": 2011,
+        "screenPageViews": 2587,
+        "activeUsersExcludingSuspectedAutomation": 2011,
+        "screenPageViewsExcludingSuspectedAutomation": 2587
+      },
+      {
+        "date": "2026-05-25",
+        "activeUsers": 1561,
+        "screenPageViews": 2529,
+        "activeUsersExcludingSuspectedAutomation": 1561,
+        "screenPageViewsExcludingSuspectedAutomation": 2529
+      },
+      {
+        "date": "2026-05-26",
+        "activeUsers": 1296,
+        "screenPageViews": 2156,
+        "activeUsersExcludingSuspectedAutomation": 1296,
+        "screenPageViewsExcludingSuspectedAutomation": 2156
+      },
+      {
+        "date": "2026-05-27",
+        "activeUsers": 1199,
+        "screenPageViews": 2048,
+        "activeUsersExcludingSuspectedAutomation": 1199,
+        "screenPageViewsExcludingSuspectedAutomation": 2048
+      },
+      {
+        "date": "2026-05-28",
+        "activeUsers": 907,
+        "screenPageViews": 1493,
+        "activeUsersExcludingSuspectedAutomation": 907,
+        "screenPageViewsExcludingSuspectedAutomation": 1493
+      },
+      {
+        "date": "2026-05-29",
+        "activeUsers": 887,
+        "screenPageViews": 1400,
+        "activeUsersExcludingSuspectedAutomation": 887,
+        "screenPageViewsExcludingSuspectedAutomation": 1400
+      },
+      {
+        "date": "2026-05-30",
+        "activeUsers": 719,
+        "screenPageViews": 1163,
+        "activeUsersExcludingSuspectedAutomation": 719,
+        "screenPageViewsExcludingSuspectedAutomation": 1163
+      },
+      {
+        "date": "2026-05-31",
+        "activeUsers": 1056,
+        "screenPageViews": 1985,
+        "activeUsersExcludingSuspectedAutomation": 1056,
+        "screenPageViewsExcludingSuspectedAutomation": 1985
+      },
+      {
+        "date": "2026-06-01",
+        "activeUsers": 1202,
+        "screenPageViews": 2225,
+        "activeUsersExcludingSuspectedAutomation": 1202,
+        "screenPageViewsExcludingSuspectedAutomation": 2225
+      },
+      {
+        "date": "2026-06-02",
+        "activeUsers": 1013,
+        "screenPageViews": 1572,
+        "activeUsersExcludingSuspectedAutomation": 1013,
+        "screenPageViewsExcludingSuspectedAutomation": 1572
+      },
+      {
+        "date": "2026-06-03",
+        "activeUsers": 1106,
+        "screenPageViews": 1735,
+        "activeUsersExcludingSuspectedAutomation": 1106,
+        "screenPageViewsExcludingSuspectedAutomation": 1735
+      },
+      {
+        "date": "2026-06-04",
+        "activeUsers": 1579,
+        "screenPageViews": 2289,
+        "activeUsersExcludingSuspectedAutomation": 1579,
+        "screenPageViewsExcludingSuspectedAutomation": 2289
+      },
+      {
+        "date": "2026-06-05",
+        "activeUsers": 1655,
+        "screenPageViews": 2416,
+        "activeUsersExcludingSuspectedAutomation": 1655,
+        "screenPageViewsExcludingSuspectedAutomation": 2416
+      },
+      {
+        "date": "2026-06-06",
+        "activeUsers": 1294,
+        "screenPageViews": 2000,
+        "activeUsersExcludingSuspectedAutomation": 1294,
+        "screenPageViewsExcludingSuspectedAutomation": 2000
+      },
+      {
+        "date": "2026-06-07",
+        "activeUsers": 1312,
+        "screenPageViews": 1859,
+        "activeUsersExcludingSuspectedAutomation": 1312,
+        "screenPageViewsExcludingSuspectedAutomation": 1859
+      },
+      {
+        "date": "2026-06-08",
+        "activeUsers": 1100,
+        "screenPageViews": 1817,
+        "activeUsersExcludingSuspectedAutomation": 1100,
+        "screenPageViewsExcludingSuspectedAutomation": 1817
+      },
+      {
+        "date": "2026-06-09",
+        "activeUsers": 918,
+        "screenPageViews": 1423,
+        "activeUsersExcludingSuspectedAutomation": 918,
+        "screenPageViewsExcludingSuspectedAutomation": 1423
+      },
+      {
+        "date": "2026-06-10",
+        "activeUsers": 1360,
+        "screenPageViews": 2571,
+        "activeUsersExcludingSuspectedAutomation": 1360,
+        "screenPageViewsExcludingSuspectedAutomation": 2571
+      },
+      {
+        "date": "2026-06-11",
+        "activeUsers": 964,
+        "screenPageViews": 1439,
+        "activeUsersExcludingSuspectedAutomation": 964,
+        "screenPageViewsExcludingSuspectedAutomation": 1439
+      },
+      {
+        "date": "2026-06-12",
+        "activeUsers": 914,
+        "screenPageViews": 1497,
+        "activeUsersExcludingSuspectedAutomation": 914,
+        "screenPageViewsExcludingSuspectedAutomation": 1497
+      },
+      {
+        "date": "2026-06-13",
+        "activeUsers": 1791,
+        "screenPageViews": 3261,
+        "activeUsersExcludingSuspectedAutomation": 1791,
+        "screenPageViewsExcludingSuspectedAutomation": 3261
+      },
+      {
+        "date": "2026-06-14",
+        "activeUsers": 3607,
+        "screenPageViews": 6302,
+        "activeUsersExcludingSuspectedAutomation": 3607,
+        "screenPageViewsExcludingSuspectedAutomation": 6302
+      },
+      {
+        "date": "2026-06-15",
+        "activeUsers": 1694,
+        "screenPageViews": 2661,
+        "activeUsersExcludingSuspectedAutomation": 1694,
+        "screenPageViewsExcludingSuspectedAutomation": 2661
+      },
+      {
+        "date": "2026-06-16",
+        "activeUsers": 1649,
+        "screenPageViews": 2524,
+        "activeUsersExcludingSuspectedAutomation": 1649,
+        "screenPageViewsExcludingSuspectedAutomation": 2524
+      },
+      {
+        "date": "2026-06-17",
+        "activeUsers": 1308,
+        "screenPageViews": 1959,
+        "activeUsersExcludingSuspectedAutomation": 1308,
+        "screenPageViewsExcludingSuspectedAutomation": 1959
+      },
+      {
+        "date": "2026-06-18",
+        "activeUsers": 1063,
+        "screenPageViews": 1627,
+        "activeUsersExcludingSuspectedAutomation": 1063,
+        "screenPageViewsExcludingSuspectedAutomation": 1627
+      },
+      {
+        "date": "2026-06-19",
+        "activeUsers": 928,
+        "screenPageViews": 1390,
+        "activeUsersExcludingSuspectedAutomation": 928,
+        "screenPageViewsExcludingSuspectedAutomation": 1390
+      },
+      {
+        "date": "2026-06-20",
+        "activeUsers": 982,
+        "screenPageViews": 1356,
+        "activeUsersExcludingSuspectedAutomation": 982,
+        "screenPageViewsExcludingSuspectedAutomation": 1356
+      },
+      {
+        "date": "2026-06-21",
+        "activeUsers": 922,
+        "screenPageViews": 1442,
+        "activeUsersExcludingSuspectedAutomation": 922,
+        "screenPageViewsExcludingSuspectedAutomation": 1442
+      },
+      {
+        "date": "2026-06-22",
+        "activeUsers": 1085,
+        "screenPageViews": 1744,
+        "activeUsersExcludingSuspectedAutomation": 1085,
+        "screenPageViewsExcludingSuspectedAutomation": 1744
+      },
+      {
+        "date": "2026-06-23",
+        "activeUsers": 1043,
+        "screenPageViews": 1579,
+        "activeUsersExcludingSuspectedAutomation": 1043,
+        "screenPageViewsExcludingSuspectedAutomation": 1579
+      },
+      {
+        "date": "2026-06-24",
+        "activeUsers": 1164,
+        "screenPageViews": 1754,
+        "activeUsersExcludingSuspectedAutomation": 1164,
+        "screenPageViewsExcludingSuspectedAutomation": 1754
+      },
+      {
+        "date": "2026-06-25",
+        "activeUsers": 1233,
+        "screenPageViews": 2014,
+        "activeUsersExcludingSuspectedAutomation": 1233,
+        "screenPageViewsExcludingSuspectedAutomation": 2014
+      },
+      {
+        "date": "2026-06-26",
+        "activeUsers": 1677,
+        "screenPageViews": 2387,
+        "activeUsersExcludingSuspectedAutomation": 1677,
+        "screenPageViewsExcludingSuspectedAutomation": 2387
+      },
+      {
+        "date": "2026-06-27",
+        "activeUsers": 1502,
+        "screenPageViews": 2365,
+        "activeUsersExcludingSuspectedAutomation": 1501,
+        "screenPageViewsExcludingSuspectedAutomation": 2363
+      },
+      {
+        "date": "2026-06-28",
+        "activeUsers": 1765,
+        "screenPageViews": 2499,
+        "activeUsersExcludingSuspectedAutomation": 1765,
+        "screenPageViewsExcludingSuspectedAutomation": 2499
+      },
+      {
+        "date": "2026-06-29",
+        "activeUsers": 1591,
+        "screenPageViews": 2386,
+        "activeUsersExcludingSuspectedAutomation": 1591,
+        "screenPageViewsExcludingSuspectedAutomation": 2386
+      },
+      {
+        "date": "2026-06-30",
+        "activeUsers": 1488,
+        "screenPageViews": 2179,
+        "activeUsersExcludingSuspectedAutomation": 1488,
+        "screenPageViewsExcludingSuspectedAutomation": 2179
+      },
+      {
+        "date": "2026-07-01",
+        "activeUsers": 1780,
+        "screenPageViews": 2364,
+        "activeUsersExcludingSuspectedAutomation": 1780,
+        "screenPageViewsExcludingSuspectedAutomation": 2364
+      },
+      {
+        "date": "2026-07-02",
+        "activeUsers": 1592,
+        "screenPageViews": 2418,
+        "activeUsersExcludingSuspectedAutomation": 1592,
+        "screenPageViewsExcludingSuspectedAutomation": 2418
+      },
+      {
+        "date": "2026-07-03",
+        "activeUsers": 1213,
+        "screenPageViews": 1731,
+        "activeUsersExcludingSuspectedAutomation": 1213,
+        "screenPageViewsExcludingSuspectedAutomation": 1731
+      },
+      {
+        "date": "2026-07-04",
+        "activeUsers": 1033,
+        "screenPageViews": 1482,
+        "activeUsersExcludingSuspectedAutomation": 1033,
+        "screenPageViewsExcludingSuspectedAutomation": 1482
+      },
+      {
+        "date": "2026-07-05",
+        "activeUsers": 1078,
+        "screenPageViews": 1636,
+        "activeUsersExcludingSuspectedAutomation": 1078,
+        "screenPageViewsExcludingSuspectedAutomation": 1636
+      },
+      {
+        "date": "2026-07-06",
+        "activeUsers": 1198,
+        "screenPageViews": 2269,
+        "activeUsersExcludingSuspectedAutomation": 1198,
+        "screenPageViewsExcludingSuspectedAutomation": 2269
+      },
+      {
+        "date": "2026-07-07",
+        "activeUsers": 1236,
+        "screenPageViews": 1959,
+        "activeUsersExcludingSuspectedAutomation": 1236,
+        "screenPageViewsExcludingSuspectedAutomation": 1959
+      },
+      {
+        "date": "2026-07-08",
+        "activeUsers": 1200,
+        "screenPageViews": 1932,
+        "activeUsersExcludingSuspectedAutomation": 1200,
+        "screenPageViewsExcludingSuspectedAutomation": 1932
+      },
+      {
+        "date": "2026-07-09",
+        "activeUsers": 1562,
+        "screenPageViews": 2280,
+        "activeUsersExcludingSuspectedAutomation": 1562,
+        "screenPageViewsExcludingSuspectedAutomation": 2280
+      },
+      {
+        "date": "2026-07-10",
+        "activeUsers": 1301,
+        "screenPageViews": 2011,
+        "activeUsersExcludingSuspectedAutomation": 1301,
+        "screenPageViewsExcludingSuspectedAutomation": 2011
+      },
+      {
+        "date": "2026-07-11",
+        "activeUsers": 1284,
+        "screenPageViews": 1923,
+        "activeUsersExcludingSuspectedAutomation": 1283,
+        "screenPageViewsExcludingSuspectedAutomation": 1922
+      },
+      {
+        "date": "2026-07-12",
+        "activeUsers": 1336,
+        "screenPageViews": 1927,
+        "activeUsersExcludingSuspectedAutomation": 1335,
+        "screenPageViewsExcludingSuspectedAutomation": 1925
+      },
+      {
+        "date": "2026-07-13",
+        "activeUsers": 1388,
+        "screenPageViews": 2079,
+        "activeUsersExcludingSuspectedAutomation": 1388,
+        "screenPageViewsExcludingSuspectedAutomation": 2079
+      },
+      {
+        "date": "2026-07-14",
+        "activeUsers": 1537,
+        "screenPageViews": 2353,
+        "activeUsersExcludingSuspectedAutomation": 1537,
+        "screenPageViewsExcludingSuspectedAutomation": 2353
+      },
+      {
+        "date": "2026-07-15",
+        "activeUsers": 1499,
+        "screenPageViews": 2224,
+        "activeUsersExcludingSuspectedAutomation": 1499,
+        "screenPageViewsExcludingSuspectedAutomation": 2224
+      },
+      {
+        "date": "2026-07-16",
+        "activeUsers": 1320,
+        "screenPageViews": 2168,
+        "activeUsersExcludingSuspectedAutomation": 1320,
+        "screenPageViewsExcludingSuspectedAutomation": 2168
+      },
+      {
+        "date": "2026-07-17",
+        "activeUsers": 1388,
+        "screenPageViews": 2141,
+        "activeUsersExcludingSuspectedAutomation": 1388,
+        "screenPageViewsExcludingSuspectedAutomation": 2141
+      },
+      {
+        "date": "2026-07-18",
+        "activeUsers": 1621,
+        "screenPageViews": 2152,
+        "activeUsersExcludingSuspectedAutomation": 1621,
+        "screenPageViewsExcludingSuspectedAutomation": 2152
+      },
+      {
+        "date": "2026-07-19",
+        "activeUsers": 2328,
+        "screenPageViews": 3411,
+        "activeUsersExcludingSuspectedAutomation": 2328,
+        "screenPageViewsExcludingSuspectedAutomation": 3411
+      },
+      {
+        "date": "2026-07-20",
+        "activeUsers": 1654,
+        "screenPageViews": 2257,
+        "activeUsersExcludingSuspectedAutomation": 1654,
+        "screenPageViewsExcludingSuspectedAutomation": 2257
+      },
+      {
+        "date": "2026-07-21",
+        "activeUsers": 1747,
+        "screenPageViews": 2472,
+        "activeUsersExcludingSuspectedAutomation": 1747,
+        "screenPageViewsExcludingSuspectedAutomation": 2472
+      },
+      {
+        "date": "2026-07-22",
+        "activeUsers": 1717,
+        "screenPageViews": 2473,
+        "activeUsersExcludingSuspectedAutomation": 1717,
+        "screenPageViewsExcludingSuspectedAutomation": 2473
+      },
+      {
+        "date": "2026-07-23",
+        "activeUsers": 1459,
+        "screenPageViews": 2257,
+        "activeUsersExcludingSuspectedAutomation": 1459,
+        "screenPageViewsExcludingSuspectedAutomation": 2257
+      },
+      {
+        "date": "2026-07-24",
+        "activeUsers": 1389,
+        "screenPageViews": 2103,
+        "activeUsersExcludingSuspectedAutomation": 1389,
+        "screenPageViewsExcludingSuspectedAutomation": 2103
+      },
+      {
+        "date": "2026-07-25",
+        "activeUsers": 1461,
+        "screenPageViews": 2198,
+        "activeUsersExcludingSuspectedAutomation": 1461,
+        "screenPageViewsExcludingSuspectedAutomation": 2198
+      },
+      {
+        "date": "2026-07-26",
+        "activeUsers": 2708,
+        "screenPageViews": 3729,
+        "activeUsersExcludingSuspectedAutomation": 2708,
+        "screenPageViewsExcludingSuspectedAutomation": 3729
+      },
+      {
+        "date": "2026-07-27",
+        "activeUsers": 4157,
+        "screenPageViews": 5820,
+        "activeUsersExcludingSuspectedAutomation": 4155,
+        "screenPageViewsExcludingSuspectedAutomation": 5818
+      },
+      {
+        "date": "2026-07-28",
+        "activeUsers": 2129,
+        "screenPageViews": 3142,
+        "activeUsersExcludingSuspectedAutomation": 2127,
+        "screenPageViewsExcludingSuspectedAutomation": 3140
+      },
+      {
+        "date": "2026-07-29",
+        "activeUsers": 1813,
+        "screenPageViews": 2777,
+        "activeUsersExcludingSuspectedAutomation": 1812,
+        "screenPageViewsExcludingSuspectedAutomation": 2776
+      },
+      {
+        "date": "2026-07-30",
+        "activeUsers": 1908,
+        "screenPageViews": 2839,
+        "activeUsersExcludingSuspectedAutomation": 1908,
+        "screenPageViewsExcludingSuspectedAutomation": 2839
+      },
+      {
+        "date": "2026-07-31",
+        "activeUsers": 1591,
+        "screenPageViews": 2221,
+        "activeUsersExcludingSuspectedAutomation": 1591,
+        "screenPageViewsExcludingSuspectedAutomation": 2221
+      },
+      {
+        "date": "2026-08-01",
+        "activeUsers": 1557,
+        "screenPageViews": 2050,
+        "activeUsersExcludingSuspectedAutomation": 1557,
+        "screenPageViewsExcludingSuspectedAutomation": 2050
+      },
+      {
+        "date": "2026-08-02",
+        "activeUsers": 1615,
+        "screenPageViews": 2164,
+        "activeUsersExcludingSuspectedAutomation": 1614,
+        "screenPageViewsExcludingSuspectedAutomation": 2163
+      },
+      {
+        "date": "2026-08-03",
+        "activeUsers": 1850,
+        "screenPageViews": 2569,
+        "activeUsersExcludingSuspectedAutomation": 1850,
+        "screenPageViewsExcludingSuspectedAutomation": 2569
+      },
+      {
+        "date": "2026-08-04",
+        "activeUsers": 2125,
+        "screenPageViews": 3161,
+        "activeUsersExcludingSuspectedAutomation": 2124,
+        "screenPageViewsExcludingSuspectedAutomation": 3160
+      },
+      {
+        "date": "2026-08-05",
+        "activeUsers": 1948,
+        "screenPageViews": 2723,
+        "activeUsersExcludingSuspectedAutomation": 1947,
+        "screenPageViewsExcludingSuspectedAutomation": 2722
+      },
+      {
+        "date": "2026-08-06",
+        "activeUsers": 16591,
+        "screenPageViews": 17350,
+        "activeUsersExcludingSuspectedAutomation": 16591,
+        "screenPageViewsExcludingSuspectedAutomation": 17350
+      },
+      {
+        "date": "2026-08-07",
+        "activeUsers": 2479,
+        "screenPageViews": 3111,
+        "activeUsersExcludingSuspectedAutomation": 2479,
+        "screenPageViewsExcludingSuspectedAutomation": 3111
+      },
+      {
+        "date": "2026-08-08",
+        "activeUsers": 1544,
+        "screenPageViews": 2091,
+        "activeUsersExcludingSuspectedAutomation": 1544,
+        "screenPageViewsExcludingSuspectedAutomation": 2091
+      },
+      {
+        "date": "2026-08-09",
+        "activeUsers": 1478,
+        "screenPageViews": 2494,
+        "activeUsersExcludingSuspectedAutomation": 1478,
+        "screenPageViewsExcludingSuspectedAutomation": 2494
+      },
+      {
+        "date": "2026-08-10",
+        "activeUsers": 1646,
+        "screenPageViews": 2462,
+        "activeUsersExcludingSuspectedAutomation": 1646,
+        "screenPageViewsExcludingSuspectedAutomation": 2462
+      },
+      {
+        "date": "2026-08-11",
+        "activeUsers": 1920,
+        "screenPageViews": 2803,
+        "activeUsersExcludingSuspectedAutomation": 1920,
+        "screenPageViewsExcludingSuspectedAutomation": 2803
+      },
+      {
+        "date": "2026-08-12",
+        "activeUsers": 2057,
+        "screenPageViews": 3078,
+        "activeUsersExcludingSuspectedAutomation": 2057,
+        "screenPageViewsExcludingSuspectedAutomation": 3078
+      },
+      {
+        "date": "2026-08-13",
+        "activeUsers": 1875,
+        "screenPageViews": 2693,
+        "activeUsersExcludingSuspectedAutomation": 1875,
+        "screenPageViewsExcludingSuspectedAutomation": 2693
+      },
+      {
+        "date": "2026-08-14",
+        "activeUsers": 3359,
+        "screenPageViews": 4759,
+        "activeUsersExcludingSuspectedAutomation": 3358,
+        "screenPageViewsExcludingSuspectedAutomation": 4758
+      },
+      {
+        "date": "2026-08-15",
+        "activeUsers": 2528,
+        "screenPageViews": 3347,
+        "activeUsersExcludingSuspectedAutomation": 2528,
+        "screenPageViewsExcludingSuspectedAutomation": 3347
+      },
+      {
+        "date": "2026-08-16",
+        "activeUsers": 1878,
+        "screenPageViews": 2535,
+        "activeUsersExcludingSuspectedAutomation": 1878,
+        "screenPageViewsExcludingSuspectedAutomation": 2535
+      },
+      {
+        "date": "2026-08-17",
+        "activeUsers": 2018,
+        "screenPageViews": 2879,
+        "activeUsersExcludingSuspectedAutomation": 2018,
+        "screenPageViewsExcludingSuspectedAutomation": 2879
+      },
+      {
+        "date": "2026-08-18",
+        "activeUsers": 2584,
+        "screenPageViews": 3941,
+        "activeUsersExcludingSuspectedAutomation": 2584,
+        "screenPageViewsExcludingSuspectedAutomation": 3941
+      },
+      {
+        "date": "2026-08-19",
+        "activeUsers": 2354,
+        "screenPageViews": 3386,
+        "activeUsersExcludingSuspectedAutomation": 2354,
+        "screenPageViewsExcludingSuspectedAutomation": 3386
+      },
+      {
+        "date": "2026-08-20",
+        "activeUsers": 2888,
+        "screenPageViews": 3934,
+        "activeUsersExcludingSuspectedAutomation": 2888,
+        "screenPageViewsExcludingSuspectedAutomation": 3934
+      },
+      {
+        "date": "2026-08-21",
+        "activeUsers": 2756,
+        "screenPageViews": 3530,
+        "activeUsersExcludingSuspectedAutomation": 2755,
+        "screenPageViewsExcludingSuspectedAutomation": 3529
+      },
+      {
+        "date": "2026-08-22",
+        "activeUsers": 2663,
+        "screenPageViews": 3387,
+        "activeUsersExcludingSuspectedAutomation": 2662,
+        "screenPageViewsExcludingSuspectedAutomation": 3386
+      },
+      {
+        "date": "2026-08-23",
+        "activeUsers": 2507,
+        "screenPageViews": 3693,
+        "activeUsersExcludingSuspectedAutomation": 2507,
+        "screenPageViewsExcludingSuspectedAutomation": 3693
+      },
+      {
+        "date": "2026-08-24",
+        "activeUsers": 2240,
+        "screenPageViews": 3235,
+        "activeUsersExcludingSuspectedAutomation": 2240,
+        "screenPageViewsExcludingSuspectedAutomation": 3235
+      },
+      {
+        "date": "2026-08-25",
+        "activeUsers": 2367,
+        "screenPageViews": 3425,
+        "activeUsersExcludingSuspectedAutomation": 2366,
+        "screenPageViewsExcludingSuspectedAutomation": 3424
+      },
+      {
+        "date": "2026-08-26",
+        "activeUsers": 2299,
+        "screenPageViews": 3086,
+        "activeUsersExcludingSuspectedAutomation": 2298,
+        "screenPageViewsExcludingSuspectedAutomation": 3085
+      },
+      {
+        "date": "2026-08-27",
+        "activeUsers": 2301,
+        "screenPageViews": 3211,
+        "activeUsersExcludingSuspectedAutomation": 2301,
+        "screenPageViewsExcludingSuspectedAutomation": 3211
+      },
+      {
+        "date": "2026-08-28",
+        "activeUsers": 2239,
+        "screenPageViews": 2985,
+        "activeUsersExcludingSuspectedAutomation": 2239,
+        "screenPageViewsExcludingSuspectedAutomation": 2985
+      },
+      {
+        "date": "2026-08-29",
+        "activeUsers": 1902,
+        "screenPageViews": 2549,
+        "activeUsersExcludingSuspectedAutomation": 1900,
+        "screenPageViewsExcludingSuspectedAutomation": 2547
+      },
+      {
+        "date": "2026-08-30",
+        "activeUsers": 2048,
+        "screenPageViews": 2791,
+        "activeUsersExcludingSuspectedAutomation": 2047,
+        "screenPageViewsExcludingSuspectedAutomation": 2790
+      },
+      {
+        "date": "2026-08-31",
+        "activeUsers": 2093,
+        "screenPageViews": 3019,
+        "activeUsersExcludingSuspectedAutomation": 2093,
+        "screenPageViewsExcludingSuspectedAutomation": 3019
+      },
+      {
+        "date": "2026-09-01",
+        "activeUsers": 2503,
+        "screenPageViews": 3555,
+        "activeUsersExcludingSuspectedAutomation": 2503,
+        "screenPageViewsExcludingSuspectedAutomation": 3555
+      },
+      {
+        "date": "2026-09-02",
+        "activeUsers": 2390,
+        "screenPageViews": 3432,
+        "activeUsersExcludingSuspectedAutomation": 2390,
+        "screenPageViewsExcludingSuspectedAutomation": 3432
+      },
+      {
+        "date": "2026-09-03",
+        "activeUsers": 3027,
+        "screenPageViews": 4210,
+        "activeUsersExcludingSuspectedAutomation": 3027,
+        "screenPageViewsExcludingSuspectedAutomation": 4210
+      },
+      {
+        "date": "2026-09-04",
+        "activeUsers": 2914,
+        "screenPageViews": 3986,
+        "activeUsersExcludingSuspectedAutomation": 2912,
+        "screenPageViewsExcludingSuspectedAutomation": 3984
+      },
+      {
+        "date": "2026-09-05",
+        "activeUsers": 3364,
+        "screenPageViews": 4224,
+        "activeUsersExcludingSuspectedAutomation": 3362,
+        "screenPageViewsExcludingSuspectedAutomation": 4222
+      },
+      {
+        "date": "2026-09-06",
+        "activeUsers": 3755,
+        "screenPageViews": 4451,
+        "activeUsersExcludingSuspectedAutomation": 3755,
+        "screenPageViewsExcludingSuspectedAutomation": 4451
+      },
+      {
+        "date": "2026-09-07",
+        "activeUsers": 2847,
+        "screenPageViews": 3990,
+        "activeUsersExcludingSuspectedAutomation": 2846,
+        "screenPageViewsExcludingSuspectedAutomation": 3988
+      },
+      {
+        "date": "2026-09-08",
+        "activeUsers": 3018,
+        "screenPageViews": 3887,
+        "activeUsersExcludingSuspectedAutomation": 3017,
+        "screenPageViewsExcludingSuspectedAutomation": 3886
+      },
+      {
+        "date": "2026-09-09",
+        "activeUsers": 2934,
+        "screenPageViews": 3907,
+        "activeUsersExcludingSuspectedAutomation": 2933,
+        "screenPageViewsExcludingSuspectedAutomation": 3906
+      },
+      {
+        "date": "2026-09-10",
+        "activeUsers": 3209,
+        "screenPageViews": 3990,
+        "activeUsersExcludingSuspectedAutomation": 3209,
+        "screenPageViewsExcludingSuspectedAutomation": 3990
+      },
+      {
+        "date": "2026-09-11",
+        "activeUsers": 2712,
+        "screenPageViews": 3637,
+        "activeUsersExcludingSuspectedAutomation": 2712,
+        "screenPageViewsExcludingSuspectedAutomation": 3637
+      },
+      {
+        "date": "2026-09-12",
+        "activeUsers": 2192,
+        "screenPageViews": 2810,
+        "activeUsersExcludingSuspectedAutomation": 2191,
+        "screenPageViewsExcludingSuspectedAutomation": 2809
+      },
+      {
+        "date": "2026-09-13",
+        "activeUsers": 2405,
+        "screenPageViews": 3115,
+        "activeUsersExcludingSuspectedAutomation": 2405,
+        "screenPageViewsExcludingSuspectedAutomation": 3115
+      },
+      {
+        "date": "2026-09-14",
+        "activeUsers": 3289,
+        "screenPageViews": 4147,
+        "activeUsersExcludingSuspectedAutomation": 3289,
+        "screenPageViewsExcludingSuspectedAutomation": 4147
+      },
+      {
+        "date": "2026-09-15",
+        "activeUsers": 3261,
+        "screenPageViews": 4341,
+        "activeUsersExcludingSuspectedAutomation": 3260,
+        "screenPageViewsExcludingSuspectedAutomation": 4340
+      },
+      {
+        "date": "2026-09-16",
+        "activeUsers": 2919,
+        "screenPageViews": 3882,
+        "activeUsersExcludingSuspectedAutomation": 2917,
+        "screenPageViewsExcludingSuspectedAutomation": 3880
+      },
+      {
+        "date": "2026-09-17",
+        "activeUsers": 3163,
+        "screenPageViews": 4077,
+        "activeUsersExcludingSuspectedAutomation": 3160,
+        "screenPageViewsExcludingSuspectedAutomation": 4074
+      },
+      {
+        "date": "2026-09-18",
+        "activeUsers": 3616,
+        "screenPageViews": 4461,
+        "activeUsersExcludingSuspectedAutomation": 3616,
+        "screenPageViewsExcludingSuspectedAutomation": 4461
+      },
+      {
+        "date": "2026-09-19",
+        "activeUsers": 3414,
+        "screenPageViews": 4323,
+        "activeUsersExcludingSuspectedAutomation": 3414,
+        "screenPageViewsExcludingSuspectedAutomation": 4323
+      },
+      {
+        "date": "2026-09-20",
+        "activeUsers": 4885,
+        "screenPageViews": 5580,
+        "activeUsersExcludingSuspectedAutomation": 4885,
+        "screenPageViewsExcludingSuspectedAutomation": 5580
+      },
+      {
+        "date": "2026-09-21",
+        "activeUsers": 3144,
+        "screenPageViews": 4108,
+        "activeUsersExcludingSuspectedAutomation": 3143,
+        "screenPageViewsExcludingSuspectedAutomation": 4107
+      },
+      {
+        "date": "2026-09-22",
+        "activeUsers": 3229,
+        "screenPageViews": 4144,
+        "activeUsersExcludingSuspectedAutomation": 3229,
+        "screenPageViewsExcludingSuspectedAutomation": 4143
+      },
+      {
+        "date": "2026-09-23",
+        "activeUsers": 3336,
+        "screenPageViews": 4349,
+        "activeUsersExcludingSuspectedAutomation": 3335,
+        "screenPageViewsExcludingSuspectedAutomation": 4348
+      },
+      {
+        "date": "2026-09-24",
+        "activeUsers": 3464,
+        "screenPageViews": 4351,
+        "activeUsersExcludingSuspectedAutomation": 3462,
+        "screenPageViewsExcludingSuspectedAutomation": 4348
+      },
+      {
+        "date": "2026-09-25",
+        "activeUsers": 2930,
+        "screenPageViews": 3677,
+        "activeUsersExcludingSuspectedAutomation": 2930,
+        "screenPageViewsExcludingSuspectedAutomation": 3677
+      },
+      {
+        "date": "2026-09-26",
+        "activeUsers": 3199,
+        "screenPageViews": 3783,
+        "activeUsersExcludingSuspectedAutomation": 3199,
+        "screenPageViewsExcludingSuspectedAutomation": 3783
+      },
+      {
+        "date": "2026-09-27",
+        "activeUsers": 3152,
+        "screenPageViews": 3894,
+        "activeUsersExcludingSuspectedAutomation": 3151,
+        "screenPageViewsExcludingSuspectedAutomation": 3893
+      },
+      {
+        "date": "2026-09-28",
+        "activeUsers": 3197,
+        "screenPageViews": 3985,
+        "activeUsersExcludingSuspectedAutomation": 3197,
+        "screenPageViewsExcludingSuspectedAutomation": 3985
+      },
+      {
+        "date": "2026-09-29",
+        "activeUsers": 3380,
+        "screenPageViews": 4483,
+        "activeUsersExcludingSuspectedAutomation": 3380,
+        "screenPageViewsExcludingSuspectedAutomation": 4483
+      },
+      {
+        "date": "2026-09-30",
+        "activeUsers": 3259,
+        "screenPageViews": 4258,
+        "activeUsersExcludingSuspectedAutomation": 3259,
+        "screenPageViewsExcludingSuspectedAutomation": 4257
+      },
+      {
+        "date": "2026-10-01",
+        "activeUsers": 3478,
+        "screenPageViews": 4434,
+        "activeUsersExcludingSuspectedAutomation": 3478,
+        "screenPageViewsExcludingSuspectedAutomation": 4434
+      },
+      {
+        "date": "2026-10-02",
+        "activeUsers": 3398,
+        "screenPageViews": 4157,
+        "activeUsersExcludingSuspectedAutomation": 3398,
+        "screenPageViewsExcludingSuspectedAutomation": 4157
+      },
+      {
+        "date": "2026-10-03",
+        "activeUsers": 3138,
+        "screenPageViews": 3692,
+        "activeUsersExcludingSuspectedAutomation": 3138,
+        "screenPageViewsExcludingSuspectedAutomation": 3692
+      },
+      {
+        "date": "2026-10-04",
+        "activeUsers": 3348,
+        "screenPageViews": 4183,
+        "activeUsersExcludingSuspectedAutomation": 3348,
+        "screenPageViewsExcludingSuspectedAutomation": 4183
+      },
+      {
+        "date": "2026-10-05",
+        "activeUsers": 3468,
+        "screenPageViews": 4556,
+        "activeUsersExcludingSuspectedAutomation": 3468,
+        "screenPageViewsExcludingSuspectedAutomation": 4556
+      },
+      {
+        "date": "2026-10-06",
+        "activeUsers": 3273,
+        "screenPageViews": 4189,
+        "activeUsersExcludingSuspectedAutomation": 3273,
+        "screenPageViewsExcludingSuspectedAutomation": 4189
+      },
+      {
+        "date": "2026-10-07",
+        "activeUsers": 3346,
+        "screenPageViews": 4286,
+        "activeUsersExcludingSuspectedAutomation": 3346,
+        "screenPageViewsExcludingSuspectedAutomation": 4286
+      },
+      {
+        "date": "2026-10-08",
+        "activeUsers": 3506,
+        "screenPageViews": 4481,
+        "activeUsersExcludingSuspectedAutomation": 3505,
+        "screenPageViewsExcludingSuspectedAutomation": 4480
+      },
+      {
+        "date": "2026-10-09",
+        "activeUsers": 3557,
+        "screenPageViews": 4234,
+        "activeUsersExcludingSuspectedAutomation": 3557,
+        "screenPageViewsExcludingSuspectedAutomation": 4234
+      },
+      {
+        "date": "2026-10-10",
+        "activeUsers": 3326,
+        "screenPageViews": 4058,
+        "activeUsersExcludingSuspectedAutomation": 3326,
+        "screenPageViewsExcludingSuspectedAutomation": 4058
+      },
+      {
+        "date": "2026-10-11",
+        "activeUsers": 3327,
+        "screenPageViews": 4153,
+        "activeUsersExcludingSuspectedAutomation": 3327,
+        "screenPageViewsExcludingSuspectedAutomation": 4153
+      },
+      {
+        "date": "2026-10-12",
+        "activeUsers": 3702,
+        "screenPageViews": 4803,
+        "activeUsersExcludingSuspectedAutomation": 3702,
+        "screenPageViewsExcludingSuspectedAutomation": 4803
+      },
+      {
+        "date": "2026-10-13",
+        "activeUsers": 3491,
+        "screenPageViews": 4759,
+        "activeUsersExcludingSuspectedAutomation": 3491,
+        "screenPageViewsExcludingSuspectedAutomation": 4759
+      },
+      {
+        "date": "2026-10-14",
+        "activeUsers": 3456,
+        "screenPageViews": 4410,
+        "activeUsersExcludingSuspectedAutomation": 3455,
+        "screenPageViewsExcludingSuspectedAutomation": 4409
+      },
+      {
+        "date": "2026-10-15",
+        "activeUsers": 8898,
+        "screenPageViews": 9878,
+        "activeUsersExcludingSuspectedAutomation": 8898,
+        "screenPageViewsExcludingSuspectedAutomation": 9878
+      },
+      {
+        "date": "2026-10-16",
+        "activeUsers": 8766,
+        "screenPageViews": 9702,
+        "activeUsersExcludingSuspectedAutomation": 8766,
+        "screenPageViewsExcludingSuspectedAutomation": 9702
+      },
+      {
+        "date": "2026-10-17",
+        "activeUsers": 6728,
+        "screenPageViews": 7442,
+        "activeUsersExcludingSuspectedAutomation": 6728,
+        "screenPageViewsExcludingSuspectedAutomation": 7442
+      },
+      {
+        "date": "2026-10-18",
+        "activeUsers": 2829,
+        "screenPageViews": 3606,
+        "activeUsersExcludingSuspectedAutomation": 2828,
+        "screenPageViewsExcludingSuspectedAutomation": 3605
+      },
+      {
+        "date": "2026-10-19",
+        "activeUsers": 4519,
+        "screenPageViews": 5495,
+        "activeUsersExcludingSuspectedAutomation": 4519,
+        "screenPageViewsExcludingSuspectedAutomation": 5495
+      },
+      {
+        "date": "2026-10-20",
+        "activeUsers": 9047,
+        "screenPageViews": 10071,
+        "activeUsersExcludingSuspectedAutomation": 9047,
+        "screenPageViewsExcludingSuspectedAutomation": 10070
+      },
+      {
+        "date": "2026-10-21",
+        "activeUsers": 8931,
+        "screenPageViews": 10127,
+        "activeUsersExcludingSuspectedAutomation": 8930,
+        "screenPageViewsExcludingSuspectedAutomation": 10126
+      },
+      {
+        "date": "2026-10-22",
+        "activeUsers": 7765,
+        "screenPageViews": 8815,
+        "activeUsersExcludingSuspectedAutomation": 7765,
+        "screenPageViewsExcludingSuspectedAutomation": 8815
+      },
+      {
+        "date": "2026-10-23",
+        "activeUsers": 8340,
+        "screenPageViews": 9873,
+        "activeUsersExcludingSuspectedAutomation": 8337,
+        "screenPageViewsExcludingSuspectedAutomation": 9871
+      },
+      {
+        "date": "2026-10-24",
+        "activeUsers": 8117,
+        "screenPageViews": 8928,
+        "activeUsersExcludingSuspectedAutomation": 8117,
+        "screenPageViewsExcludingSuspectedAutomation": 8928
+      },
+      {
+        "date": "2026-10-25",
+        "activeUsers": 9148,
+        "screenPageViews": 9884,
+        "activeUsersExcludingSuspectedAutomation": 9148,
+        "screenPageViewsExcludingSuspectedAutomation": 9884
+      },
+      {
+        "date": "2026-10-26",
+        "activeUsers": 9011,
+        "screenPageViews": 9886,
+        "activeUsersExcludingSuspectedAutomation": 9011,
+        "screenPageViewsExcludingSuspectedAutomation": 9886
+      },
+      {
+        "date": "2026-10-27",
+        "activeUsers": 9073,
+        "screenPageViews": 10172,
+        "activeUsersExcludingSuspectedAutomation": 9073,
+        "screenPageViewsExcludingSuspectedAutomation": 10172
+      },
+      {
+        "date": "2026-10-28",
+        "activeUsers": 8287,
+        "screenPageViews": 9010,
+        "activeUsersExcludingSuspectedAutomation": 5631,
+        "screenPageViewsExcludingSuspectedAutomation": 6387
+      },
+      {
+        "date": "2026-10-29",
+        "activeUsers": 8104,
+        "screenPageViews": 8668,
+        "activeUsersExcludingSuspectedAutomation": 3156,
+        "screenPageViewsExcludingSuspectedAutomation": 3731
+      },
+      {
+        "date": "2026-10-30",
+        "activeUsers": 6478,
+        "screenPageViews": 6993,
+        "activeUsersExcludingSuspectedAutomation": 2848,
+        "screenPageViewsExcludingSuspectedAutomation": 3380
+      },
+      {
+        "date": "2026-10-31",
+        "activeUsers": 6210,
+        "screenPageViews": 6502,
+        "activeUsersExcludingSuspectedAutomation": 2634,
+        "screenPageViewsExcludingSuspectedAutomation": 2957
+      },
+      {
+        "date": "2026-11-01",
+        "activeUsers": 5232,
+        "screenPageViews": 5797,
+        "activeUsersExcludingSuspectedAutomation": 2594,
+        "screenPageViewsExcludingSuspectedAutomation": 3158
+      },
+      {
+        "date": "2026-11-02",
+        "activeUsers": 4481,
+        "screenPageViews": 5397,
+        "activeUsersExcludingSuspectedAutomation": 3099,
+        "screenPageViewsExcludingSuspectedAutomation": 4014
+      },
+      {
+        "date": "2026-11-03",
+        "activeUsers": 7084,
+        "screenPageViews": 7579,
+        "activeUsersExcludingSuspectedAutomation": 3219,
+        "screenPageViewsExcludingSuspectedAutomation": 3717
+      },
+      {
+        "date": "2026-11-04",
+        "activeUsers": 7105,
+        "screenPageViews": 8036,
+        "activeUsersExcludingSuspectedAutomation": 3213,
+        "screenPageViewsExcludingSuspectedAutomation": 4101
+      },
+      {
+        "date": "2026-11-05",
+        "activeUsers": 6950,
+        "screenPageViews": 7731,
+        "activeUsersExcludingSuspectedAutomation": 2933,
+        "screenPageViewsExcludingSuspectedAutomation": 3738
+      },
+      {
+        "date": "2026-11-06",
+        "activeUsers": 6890,
+        "screenPageViews": 7689,
+        "activeUsersExcludingSuspectedAutomation": 2995,
+        "screenPageViewsExcludingSuspectedAutomation": 3824
+      },
+      {
+        "date": "2026-11-07",
+        "activeUsers": 5850,
+        "screenPageViews": 6363,
+        "activeUsersExcludingSuspectedAutomation": 2929,
+        "screenPageViewsExcludingSuspectedAutomation": 3436
+      },
+      {
+        "date": "2026-11-08",
+        "activeUsers": 4616,
+        "screenPageViews": 5351,
+        "activeUsersExcludingSuspectedAutomation": 3957,
+        "screenPageViewsExcludingSuspectedAutomation": 4691
+      },
+      {
+        "date": "2026-11-09",
+        "activeUsers": 3319,
+        "screenPageViews": 4381,
+        "activeUsersExcludingSuspectedAutomation": 2698,
+        "screenPageViewsExcludingSuspectedAutomation": 3760
+      },
+      {
+        "date": "2026-11-10",
+        "activeUsers": 8393,
+        "screenPageViews": 9373,
+        "activeUsersExcludingSuspectedAutomation": 4636,
+        "screenPageViewsExcludingSuspectedAutomation": 5680
+      },
+      {
+        "date": "2026-11-11",
+        "activeUsers": 7125,
+        "screenPageViews": 8044,
+        "activeUsersExcludingSuspectedAutomation": 3276,
+        "screenPageViewsExcludingSuspectedAutomation": 4204
+      },
+      {
+        "date": "2026-11-12",
+        "activeUsers": 6307,
+        "screenPageViews": 7419,
+        "activeUsersExcludingSuspectedAutomation": 3041,
+        "screenPageViewsExcludingSuspectedAutomation": 4106
+      },
+      {
+        "date": "2026-11-13",
+        "activeUsers": 5694,
+        "screenPageViews": 6554,
+        "activeUsersExcludingSuspectedAutomation": 3247,
+        "screenPageViewsExcludingSuspectedAutomation": 4106
+      },
+      {
+        "date": "2026-11-14",
+        "activeUsers": 6062,
+        "screenPageViews": 6621,
+        "activeUsersExcludingSuspectedAutomation": 2952,
+        "screenPageViewsExcludingSuspectedAutomation": 3505
+      },
+      {
+        "date": "2026-11-15",
+        "activeUsers": 6029,
+        "screenPageViews": 6576,
+        "activeUsersExcludingSuspectedAutomation": 2745,
+        "screenPageViewsExcludingSuspectedAutomation": 3292
+      },
+      {
+        "date": "2026-11-16",
+        "activeUsers": 6703,
+        "screenPageViews": 7565,
+        "activeUsersExcludingSuspectedAutomation": 3359,
+        "screenPageViewsExcludingSuspectedAutomation": 4224
+      },
+      {
+        "date": "2026-11-17",
+        "activeUsers": 6697,
+        "screenPageViews": 7460,
+        "activeUsersExcludingSuspectedAutomation": 3496,
+        "screenPageViewsExcludingSuspectedAutomation": 4298
+      },
+      {
+        "date": "2026-11-18",
+        "activeUsers": 6671,
+        "screenPageViews": 7503,
+        "activeUsersExcludingSuspectedAutomation": 3677,
+        "screenPageViewsExcludingSuspectedAutomation": 4480
+      },
+      {
+        "date": "2026-11-19",
+        "activeUsers": 7027,
+        "screenPageViews": 8419,
+        "activeUsersExcludingSuspectedAutomation": 3944,
+        "screenPageViewsExcludingSuspectedAutomation": 5251
+      },
+      {
+        "date": "2026-11-20",
+        "activeUsers": 6284,
+        "screenPageViews": 7297,
+        "activeUsersExcludingSuspectedAutomation": 3258,
+        "screenPageViewsExcludingSuspectedAutomation": 4271
+      },
+      {
+        "date": "2026-11-21",
+        "activeUsers": 4874,
+        "screenPageViews": 5485,
+        "activeUsersExcludingSuspectedAutomation": 2637,
+        "screenPageViewsExcludingSuspectedAutomation": 3243
+      },
+      {
+        "date": "2026-11-22",
+        "activeUsers": 5088,
+        "screenPageViews": 5779,
+        "activeUsersExcludingSuspectedAutomation": 2905,
+        "screenPageViewsExcludingSuspectedAutomation": 3595
+      },
+      {
+        "date": "2026-11-23",
+        "activeUsers": 6046,
+        "screenPageViews": 7108,
+        "activeUsersExcludingSuspectedAutomation": 3453,
+        "screenPageViewsExcludingSuspectedAutomation": 4516
+      },
+      {
+        "date": "2026-11-24",
+        "activeUsers": 6674,
+        "screenPageViews": 7956,
+        "activeUsersExcludingSuspectedAutomation": 3846,
+        "screenPageViewsExcludingSuspectedAutomation": 5089
+      },
+      {
+        "date": "2026-11-25",
+        "activeUsers": 6718,
+        "screenPageViews": 8116,
+        "activeUsersExcludingSuspectedAutomation": 4015,
+        "screenPageViewsExcludingSuspectedAutomation": 5410
+      },
+      {
+        "date": "2026-11-26",
+        "activeUsers": 6728,
+        "screenPageViews": 7979,
+        "activeUsersExcludingSuspectedAutomation": 4063,
+        "screenPageViewsExcludingSuspectedAutomation": 5312
+      },
+      {
+        "date": "2026-11-27",
+        "activeUsers": 8078,
+        "screenPageViews": 10249,
+        "activeUsersExcludingSuspectedAutomation": 5545,
+        "screenPageViewsExcludingSuspectedAutomation": 7678
+      },
+      {
+        "date": "2026-11-28",
+        "activeUsers": 10731,
+        "screenPageViews": 14788,
+        "activeUsersExcludingSuspectedAutomation": 8094,
+        "screenPageViewsExcludingSuspectedAutomation": 12135
+      },
+      {
+        "date": "2026-11-29",
+        "activeUsers": 8390,
+        "screenPageViews": 10005,
+        "activeUsersExcludingSuspectedAutomation": 5759,
+        "screenPageViewsExcludingSuspectedAutomation": 7341
+      },
+      {
+        "date": "2026-11-30",
+        "activeUsers": 6981,
+        "screenPageViews": 8308,
+        "activeUsersExcludingSuspectedAutomation": 4364,
+        "screenPageViewsExcludingSuspectedAutomation": 5715
+      },
+      {
+        "date": "2026-12-01",
+        "activeUsers": 6493,
+        "screenPageViews": 7693,
+        "activeUsersExcludingSuspectedAutomation": 3845,
+        "screenPageViewsExcludingSuspectedAutomation": 5063
+      },
+      {
+        "date": "2026-12-02",
+        "activeUsers": 6384,
+        "screenPageViews": 8182,
+        "activeUsersExcludingSuspectedAutomation": 3756,
+        "screenPageViewsExcludingSuspectedAutomation": 5551
+      },
+      {
+        "date": "2026-12-03",
+        "activeUsers": 6331,
+        "screenPageViews": 7628,
+        "activeUsersExcludingSuspectedAutomation": 3657,
+        "screenPageViewsExcludingSuspectedAutomation": 4934
+      },
+      {
+        "date": "2026-12-04",
+        "activeUsers": 6295,
+        "screenPageViews": 7941,
+        "activeUsersExcludingSuspectedAutomation": 3721,
+        "screenPageViewsExcludingSuspectedAutomation": 5334
+      },
+      {
+        "date": "2026-12-05",
+        "activeUsers": 13675,
+        "screenPageViews": 18859,
+        "activeUsersExcludingSuspectedAutomation": 10954,
+        "screenPageViewsExcludingSuspectedAutomation": 16150
+      },
+      {
+        "date": "2026-12-06",
+        "activeUsers": 14197,
+        "screenPageViews": 20407,
+        "activeUsersExcludingSuspectedAutomation": 11571,
+        "screenPageViewsExcludingSuspectedAutomation": 17821
+      },
+      {
+        "date": "2026-12-07",
+        "activeUsers": 8430,
+        "screenPageViews": 11845,
+        "activeUsersExcludingSuspectedAutomation": 6468,
+        "screenPageViewsExcludingSuspectedAutomation": 9895
+      },
+      {
+        "date": "2026-12-08",
+        "activeUsers": 6988,
+        "screenPageViews": 8879,
+        "activeUsersExcludingSuspectedAutomation": 4324,
+        "screenPageViewsExcludingSuspectedAutomation": 6201
+      },
+      {
+        "date": "2026-12-09",
+        "activeUsers": 6889,
+        "screenPageViews": 8260,
+        "activeUsersExcludingSuspectedAutomation": 3985,
+        "screenPageViewsExcludingSuspectedAutomation": 5410
+      },
+      {
+        "date": "2026-12-10",
+        "activeUsers": 6502,
+        "screenPageViews": 8269,
+        "activeUsersExcludingSuspectedAutomation": 3802,
+        "screenPageViewsExcludingSuspectedAutomation": 5501
+      },
+      {
+        "date": "2026-12-11",
+        "activeUsers": 7156,
+        "screenPageViews": 8634,
+        "activeUsersExcludingSuspectedAutomation": 3903,
+        "screenPageViewsExcludingSuspectedAutomation": 5361
+      },
+      {
+        "date": "2026-12-12",
+        "activeUsers": 6637,
+        "screenPageViews": 7329,
+        "activeUsersExcludingSuspectedAutomation": 3158,
+        "screenPageViewsExcludingSuspectedAutomation": 3922
+      }
+    ],
+    "suspectedAutomationDefinition": {
+      "id": "ga4-fingerprint-v1",
+      "text": "GA4 指紋：country=China、deviceCategory=desktop、operatingSystem=Windows、browser=Chrome、screenResolution=1280x1200、sessionSource=(direct)",
+      "ga4Fingerprint": {
+        "country": "China",
+        "deviceCategory": "desktop",
+        "operatingSystem": "Windows",
+        "browser": "Chrome",
+        "screenResolution": "1280x1200",
+        "sessionSource": "(direct)"
+      },
+      "clientSignals": null
+    }
   },
   "searchConsole": {
     "startDate": "2026-03-16",
-    "endDate": "2026-12-11",
-    "totals": { "clicks": 214697, "impressions": 22134384 },
+    "endDate": "2026-12-12",
+    "totals": { "clicks": 216298, "impressions": 22343865 },
     "daily": [
       {
         "date": "2026-03-16",
@@ -2167,30 +3812,37 @@
       },
       {
         "date": "2026-12-10",
-        "clicks": 1696,
-        "impressions": 217156,
-        "ctr": 0.78,
+        "clicks": 1711,
+        "impressions": 217190,
+        "ctr": 0.79,
         "position": 6.73
       },
       {
         "date": "2026-12-11",
-        "clicks": 688,
-        "impressions": 78110,
-        "ctr": 0.88,
-        "position": 6.36
+        "clicks": 1606,
+        "impressions": 196661,
+        "ctr": 0.82,
+        "position": 6.58
+      },
+      {
+        "date": "2026-12-12",
+        "clicks": 668,
+        "impressions": 90896,
+        "ctr": 0.73,
+        "position": 6.77
       }
     ]
   },
   "sourceFreshness": {
     "ga": {
-      "fetchedAt": "2026-12-11T22:03:21Z",
-      "dataThrough": "2026-12-11",
+      "fetchedAt": "2026-12-12T22:03:30Z",
+      "dataThrough": "2026-12-12",
       "status": "fresh",
       "error": null
     },
     "searchConsole": {
-      "fetchedAt": "2026-12-11T22:03:21Z",
-      "dataThrough": "2026-12-11",
+      "fetchedAt": "2026-12-12T22:03:30Z",
+      "dataThrough": "2026-12-12",
       "status": "fresh",
       "error": null
     }
