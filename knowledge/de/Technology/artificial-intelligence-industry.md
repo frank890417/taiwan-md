@@ -1,6 +1,6 @@
 ---
-title: 'KI-Industrie'
-description: "Im Jahr 2024 machte der KI-bezogene Umsatz von TSMC mehr als 50 % des Gesamtumsatzes aus; die Chips von NVIDIA und AMD stammen allesamt aus taiwanesischer Fertigung. Doch der Weg vom „Chips für andere herstellen“ hin zum „selbst KI nutzen“ ist nicht einfach: Die Regierung hat vier Strategien vorgestellt – Rechenleistung ausbauen, Anwendungsfelder vernetzen, Talente anziehen, Anwendungen demonstrieren –, dennoch haben rund 70 % der Unternehmen KI noch nicht wirklich eingeführt. Von Yunxiangs KI-gestützter pathologischer Bildanalyse bis hin zu Delta Electronics' KI-Qualitätsprüfung sucht Taiwan seine Positionierung durch Hard-Soft-Integration und vertikale Anwendungen, während es gleichzeitig dem Wettbewerb um Talente und dem technologischen Wettstreit zwischen China und den USA ausgesetzt ist."
+title: 'Die KI-Industrie in Taiwan'
+description: 'Im Jahr 2024 machten KI-Beschleuniger fast 15 % des Umsatzes von TSMC aus, wobei Chips von NVIDIA und AMD primär von TSMC gefertigt werden. Der Übergang vom reinen Chiphersteller zum Anwender der eigenen KI-Technologie ist jedoch schwierig: Trotz vier staatlicher Strategien zur Förderung von Rechenleistung, Branchennetzwerken, Talenten und Anwendungen haben sieben von zehn Unternehmen die KI-Integration noch nicht vollzogen. Von der pathologischen Bildanalyse bei Cloud-Imaging bis hin zur Qualitätskontrolle bei Delta Electronics sucht Taiwan seine Nische durch die Integration von Hardware und Software sowie vertikale Anwendungen, während es gleichzeitig mit dem Kampf um Talente und dem technologischen Krieg zwischen den USA und China konfrontiert ist.'
 date: 2026-03-20
 category: 'Technology'
 tags: ['Technologie', 'KI', 'Künstliche Intelligenz', 'Technologiebranche']
@@ -11,128 +11,133 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/AI人工智慧產業.md'
-sourceCommitSha: 'f6d049f619'
-sourceContentHash: 'sha256:bc36a1af91d28cb5'
-sourceBodyHash: 'sha256:9d1ac9fec38fa5d4'
-translatedAt: '2026-12-04T21:26:14.845375+00:00'
+sourceCommitSha: '92010cfd79'
+sourceContentHash: 'sha256:f7a2f7217bfca605'
+sourceBodyHash: 'sha256:466f998780687257'
+translatedAt: '2026-12-12T20:19:36+08:00'
 ---
 
-> **30-Sekunden-Überblick:** Taiwan nimmt dank der Fertigung von NVIDIA-KI-Chips durch TSMC eine Schlüsselposition in der globalen KI-Hardware-Lieferkette ein. Nach dem Ausbruch der generativen KI 2023 begann Taiwan, vom „Chips für andere herstellen“ zum „Wie wir KI nutzen“ zu denken. Die Regierung treibt vier KI-Strategien voran, doch sieben von zehn Unternehmen haben die Hürde zur KI-Einführung noch nicht genommen. Taiwan wandelt sich vom Hardware-Auftragsfertiger hin zur KI-Anwendungsinnovation.
+> **30-Sekunden-Überblick:** Taiwan nimmt durch die Fertigung von NVIDIA-KI-Chips eine Schlüsselrolle in der globalen Hardware-Lieferkette für KI ein. Nach dem Ausbruch der generativen KI im Jahr 2023 beginnt Taiwan, den Fokus von der reinen Chipproduktion auf die Frage „Wie nutzen wir KI?“ zu verlagern. Die Regierung verfolgt vier große KI-Strategien, doch sieben von zehn Unternehmen haben die Schwelle zur KI-Implementierung noch nicht überschritten. Taiwan wandelt sich von der Hardware-Auftragsfertigung hin zu KI-Anwendungsinnovationen.
 
-Als ChatGPT Ende 2022 aus dem Nichts auftauchte, ahnten viele Taiwaner wohl nicht, dass die diese KI-Revolution tragende Hardware-Basis weitgehend „Made in Taiwan“ ist.
+Als ChatGPT Ende 2022 auf den Markt kam, ahnten viele in Taiwan wohl kaum, dass ein Großteil der Hardware-Infrastruktur, die diese KI-Revolution stützt, „Made in Taiwan“ ist.
 
-## TSMCs KI-Chip-Imperium
+## Das KI-Chip-Imperium von TSMC
 
-Die Geschichte beginnt bei TSMC. Als NVIDIA 2020 die RTX-30-Serie-GPUs vorstellte, war TSMCs 7-Nanometer-Prozesstechnologie unverzichtbar. Als NVIDIA 2023 durch ChatGPT zum Star aufstieg und H100-KI-Chips knapp wurden, war TSMC erneut der stille Motor im Hintergrund.
+Die Geschichte beginnt bei TSMC (Taiwan Semiconductor Manufacturing Company). Mit dem rasanten Aufstieg von ChatGPT im Jahr 2023 war die Nachfrage nach den H100-KI-Chips von NVIDIA so groß, dass TSMC als deren Hauptfertiger eine zentrale Rolle einnahm.
 
-Das war kein Zufall. TSMC begann 2016 mit einer tiefgreifenden Kooperation mit NVIDIA und investierte in die fortschrittlichsten Prozesstechnologien. Damals hielten viele KI noch für weit entfernt, doch TSMC setzte auf das richtige Pferd.
+Wie C.C. Wei, der Vorstandsvorsitzende von TSMC, in einer Telefonkonferenz im Januar 2025 erklärte, verdoppelte sich der Umsatz mit KI-Beschleunigern im Jahr 2024 und machte fast 15 % des Gesamtumsatzes von TSMC aus[^1]. Nicht nur NVIDIA, auch Branchengrößen wie AMD, Broadcom und Marvell sind auf die Fertigungstechnologie von TSMC angewiesen. Von der Waferfertigung über das Advanced Packaging bis hin zur Servermontierung – wie Taiwan die Hardware für diese KI-Revolution bereitstellt, wird in [Taiwan人工智慧發展與未來策略](/de/technology/artificial-intelligence-development-strategy) detailliert erläutert; dieser Artikel betrachtet jedoch die andere Seite: Wie taiwanesische Unternehmen selbst KI nutzen.
 
-2024 machten KI-bezogene Umsätze über 50 % von TSMCs Gesamtumsatz aus. Nicht nur NVIDIA, auch AMD, Broadcom, Marvell und andere KI-Chip-Größen sind auf TSMCs Fertigungstechnologie angewiesen. Man kann sagen: Ohne TSMC gäbe es den heutigen KI-Boom nicht.
+Dies führt Taiwan zu einer grundlegenden Frage: Sind wir nur die Chiphersteller für andere oder entwickeln wir unsere eigene KI-Kompetenz?
 
-Doch das wirft für Taiwan die Frage auf: Bleiben wir bloß Auftragsfertiger für fremde Chips, oder entwickeln wir eigene KI-Fähigkeiten?
+## Vom Fertigungsdenken zur Anwendungsinnovation
 
-## Vom Auftragsfertiger-Denken zur Anwendungsinnovation
+Nach der weltweiten KI-Welle durch ChatGPT im Jahr 2023 begannen sowohl die Regierung als auch die Unternehmen in Taiwan, ernsthaft über KI-Strategien nachzudenken.
 
-Nach dem weltweiten KI-Hype durch ChatGPT 2023 begannen Regierung und Unternehmen in Taiwan, die KI-Strategie ernsthaft zu durchdenken.
+Die Exekutive (Yuan) stellte 2024 die „vier großen KI-Strategien“ vor: Ausbau der Rechenleistung, Vernetzung von Branchenfeldern, Gewinnung von Talenten und Förderung von Anwendungen. Vereinfacht gesagt bedeutet dies: Aufbau von KI-Rechenzentren, Identifizierung von Anwendungsbereichen, Ausbildung von Fachkräften und die Implementierung von KI in allen Wirtschaftszweigen.
 
-Das Exekutiv-Yuan legte 2024 die „Vier KI-Strategien“ vor: Rechenleistung ausbauen, Anwendungsfelder vernetzen, Talente anziehen, Anwendungen vorantreiben. In einfacher Sprache: KI-Rechenzentren bauen, KI-Anwendungsszenarien finden, KI-Talente fördern, KI-Einsatz in allen Branchen vorantreiben.
+Die praktische Umsetzung erweist sich jedoch als schwierig. Laut einer Unternehmensumfrage aus dem Jahr 2025 haben sieben von zehn taiwanesischen Unternehmen KI noch nicht wirklich implementiert. Die Gründe sind pragmatisch: Unkenntnis über die Anwendung, fehlende Daten, Mangel an Fachkräften und zu hohe Kosten.
 
-Doch bei der Umsetzung zeigten sich große Herausforderungen. Laut einer Unternehmensumfrage 2025 haben immer noch sieben von zehn taiwanesischen Unternehmen KI nicht wirklich eingeführt. Die Gründe sind handfest: Man weiß nicht, wie man KI einsetzt, hat keine Daten, keine Talente, die Kosten sind zu hoch.
+Dies spiegelt eine Charakteristik der taiwanischen Industrie wider: Eine sehr starke Hardware-Basis, aber vergleichsweise schwache Software-Kompetenz. Wir können die weltweit fortschrittlichsten Chips herstellen, wissen aber nicht zwangsläufig, wie wir KI zur Lösung geschäftlicher Probleme einsetzen.
 
-Das spiegelt ein Charakteristikum der taiwanesischen Industrie wider: Hardware stark, Software vergleichsweise schwach. Wir fertigen die fortschrittlichsten Chips der Welt, lösen damit aber nicht unbedingt geschäftliche Probleme mittels KI.
+## Taiwans Erfolgsgeschichten in der medizinischen KI
 
-## Taiwans Erfolgsgeschichte bei Medizin-KI
+Dennoch gibt es Erfolgsbeispiele. Der Bereich der medizinischen KI gilt in Taiwan als relativ gut entwickelt.
 
-Dennoch gibt es gelungene Beispiele. Taiwans Medizin-KI zählt zu den weiter entwickelten Bereichen.
+Das Unternehmen Cloud-Imaging (雲象科技) hat ein KI-System für die pathologische Bildanalyse entwickelt, das Krebsgewebeschnitte automatisch interpretieren kann – mit einer Genauigkeit, die mit der erfahrener Ärzte vergleichbar ist. Dieses System wird bereits in Spitzenmedizinzentren wie dem National Taiwan University Hospital eingesetzt und verfügt über eine FDA-Zertifizierung der USA.
 
-AetherAI (雲象科技) entwickelte ein KI-System für pathologische Bildanalyse, das Krebsgewebe-Schnitte automatisch auswertet – mit einer Genauigkeit, die erfahrenen Pathologen ebenbürtig ist. Das System wird bereits im Universitätskrankenhaus Taipeh (台大醫院) und anderen Spitzenkliniken eingesetzt und erhielt die FDA-Zulassung in den USA.
+Warum gelingt sich die medizinische KI in Taiwan? Mehrere Schlüsselfaktoren spielen hierbei eine Rolle:
 
-Warum gelingt Medizin-KI in Taiwan? Mehrere Schlüsselfaktoren:
+Erstens verfügt Taiwan über ein erstklassiges Gesundheitssystem. Das nationale Krankenversicherungssystem ermöglichte die Sammlung riesiger Mengen an hochqualitativen Patientendaten. Zweitens ist die Ausbildung der Ärzte in Taiwan streng, was die Verlässlichkeit der „Standardantworten“ der KI-Systeme erhöht. Drittens sind taiwanesische Ärzte vergleichsweise offen für neue Technologien.
 
-Erstens verfügt Taiwan über ein weltklasse Gesundheitssystem. Die Nationale Krankenversicherung (健保) hat riesige Mengen hochwertiger Patientendaten angehäuft. Zweitens ist die Ärzteausbildung in Taiwan streng, was verlässliche „Ground Truth“-Daten für KI-Systeme liefert. Drittens zeigen sich taiwanesische Ärzte vergleichsweise offen für neue Technologien.
-
-Auch Acer Medical (宏碁智醫) erzielte Durchbrüche bei der diabetischen Retinopathie-Erkennung. Ihr KI-System analysiert Netzhautbilder in 30 Sekunden mit über 90 % Genauigkeit. Das hilft besonders der Landmedizin – keine Fachärzte nötig, Allgemeinpraxen können professionelle Diagnosen stellen.
+Auch Acer (宏碁智醫) hat Durchbrüche bei der Erkennung von diabetischer Retinopathie erzielt. Ihr KI-System kann Netzhautfotos innerhalb von 30 Sekunden analysieren, mit einer Genauigkeit von über 90 %. Dies ist besonders hilfreich für die medizinische Versorgung in ländlichen Gebieten, da Allgemeinpraxen so professionelle Diagnosen ohne spezialisierte Augenärzte anbieten können.
 
 ## KI-Experimente in der Fertigungsindustrie
 
-Auch Taiwans Fertigungsindustrie probiert die KI-Transformation, mit durchwachsenem Fortschritt.
+Auch die taiwanische Fertigungsindustrie versucht den KI-Wandel, doch die Fortschritte sind ungleichmäßig verteilt.
 
-Delta Electronics (台達電) ist ein positives Beispiel. In ihren Taidacom-Fabriken (泰達電子) führten sie KI-Qualitätsprüfsysteme ein, die Leiterplatten per Machine Vision auf Fehler prüfen. Früher nötig: manuelle Sichtprüfung. Heute: KI arbeitet 24/7 ohne Pause und präziser als das menschliche Auge.
+Delta Electronics (台達電) gilt als ein positives Beispiel. Das Unternehmen hat ein KI-System zur Qualitätskontrolle eingeführt, das mittels Computer Vision Defekte auf Leiterplatten erkennt. Wo früher eine manuelle Sichtprüfung nötig war, kann die KI nun rund um die Uhr präziser arbeiten als das menschliche Auge.
 
-Foxconn (鴻海) treibt KI-Fabriken voran, nutzt KI zur Ausfallvorhersage und Produktionsoptimierung. Doch bei Foxconns schierer Größe verläuft die Einführung in den verschiedenen Werken uneinheitlich, die Wirkung wird noch evaluiert.
+Foxconn (鴻海) treibt ebenfalls „KI-Fabriken“ voran, um Geräteausfälle vorherzusagen und Produktionspläne zu optimieren. Aufgrund der enormen Größe von Foxconn variiert der Implementierungsgrad in den einzelnen Werken jedoch stark, und die Gesamteffizienz wird noch evaluiert.
 
-Bei KMUs gestaltet sich die KI-Einführung noch schwieriger. Fehlende Ressourcen, kein Fachpersonal, Unwissenheit über den Einstieg – allgegenwärtige Probleme. Zwar gibt es staatliche Förderprogramme, doch die Antragsverfahren sind komplex, viele KMUs schrecken davor zurück.
+Im Gegensatz dazu ist die KI-Einführung für kleine und mittlere Unternehmen (KMU) schwieriger. Ressourcenmangel, fehlendes Fachpersonal und Unklarheit über den Einstieg sind weit verbreitete Probleme. Obwohl die Regierung Förderprogramme anbietet, schrecken viele KMU vor dem komplexen Antragsverfahren zurück.
 
 ## Die konservative Finanzbranche
 
-Taiwans Finanzsektor nähert sich KI eher zurückhaltend, vor allem aus Risikokontroll-Gründen.
+Die taiwanische Finanzbranche begegnet KI eher vorsichtig, primär aufgrund von Bedenken hinsichtlich des Risikomanagements.
 
-Dennoch gibt es Versuche. E.SUN Bank (玉山銀行) entwickelte ein KI-Kundensystem für allgemeine Bankfragen. CTBC Bank (中信銀行) setzt KI zur Kreditrisikoanalyse ein, um Kreditentscheidungen zu verbessern.
+Es gibt jedoch erste Versuche. Die E.SUN Bank (玉山銀行) hat ein KI-Kundenservice-System entwickelt, das allgemeine Bankfragen beantworten kann. Die CTBC Bank (中信銀行) nutzt KI zur Analyse von Kreditrisiken, um die Genauigkeit von Kreditentscheidungen zu erhöhen.
 
-Insgesamt bleiben Taiwans Finanz-KI-Anwendungen jedoch oberflächlich, meist auf Chatbots im Kundenservice beschränkt. Echte Kernanwendungen wie algorithmischer Handel oder Risikomodellierung haben sich nicht breit durchgesetzt.
-
-Das liegt an der konservativen Branchenkultur wie an der strengen Regulierung. Erklärbarkeit und Fairness KI-basierter Entscheidungen sind im Finanzwesen besonders sensibel.
+Insgesamt bleibt die Anwendung von KI im Finanzsektor jedoch oberflächlich und beschränkt sich meist auf Chatbots. Kernanwendungen wie algorithmischer Handel oder Risikomodellierung sind noch nicht flächendeckend verbreitet. Dies könnte mit der konservativen Unternehmenskultur und den strengen regulatorischen Anforderungen zusammenhängen; Fragen zur Erklärbarkeit und Fairness von KI-Entscheidungen sind im Finanzwesen besonders sensibel.
 
 ## Der Kampf um Talente
 
-KI-Talente sind derzeit Taiwans größter Flaschenhals.
+KI-Fachkräfte sind derzeit der größte Engpass in Taiwan.
 
-Laut 104 Job Bank (人力銀行) stieg das Durchschnittsgehalt KI-bezogener Stellen 2024 von 41.000 auf 57.000 NT-Dollar – ein Plus von über 30 %. Erfahrene KI-Ingenieure können die Millionengrenze (NT-Dollar) knacken.
+Laut Statistiken von Jobbörsen stieg das Durchschnittsgehalt für KI-relevante Stellen im Jahr 2024 von NT$41.000 auf NT$57.000, was einem Zuwachs von über 30 % entspricht. Bei erfahrenen KI-Ingenieuren liegt das Gehalt oft weit über einer Million NT$.
 
-Doch selbst bei hohen Gehältern reicht der Nachwuchs nicht. Taiwans Universitäten bieten zwar viele KI-Kurse, die Absolventen sind jedoch eher theorielastig, Praxiserfahrung fehlt.
+Doch trotz der hohen Gehälter bleibt der Mangel an Talenten bestehen. Obwohl die National Taiwan University (NTU) viele KI-bezogene Kurse anbietet, sind die Absolventen oft zu theoretisch ausgebildet und verfügen nicht über genügend praktische Erfahrung.
 
-Die Wirtschaft bildet selbst aus. TSMC, Foxconn und andere Großkonzerne betreiben interne KI-Trainingsprogramme. KI-Startups kooperieren mit Hochschulen für Praktika.
+Die Wirtschaft beginnt daher, Talente selbst auszubilden. Große Konzerne wie TSMC und Foxconn haben interne KI-Trainingsprogramme. Einige KI-Startups kooperieren ebenfalls mit Universitäten, um Praktikumsplätze anzubieten.
 
-Der internationale Wettbewerb um Talente ist noch härter. NVIDIA, Google, Microsoft richten Forschungszentren in Taiwan ein und werben mit Top-Gehältern. Taiwanesische Firmen stehen unter enormem Druck, Talente zu halten.
+Der Wettbewerb um internationale Talente ist noch intensiver. Unternehmen wie NVIDIA, Google und Microsoft eröffnen Forschungszentren in Taiwan und versuchen, Fachkräfte mit hohen Gehältern abzuwerben. Dies setzt taiwanesische Unternehmen unter erheblichen Druck.
 
-## Das Ringen der Startup-Szene
+## Herausforderungen des Startup-Ökosystems
 
-Taiwans KI-Startup-Ökosystem steckt noch in den Kinderschuhen.
+Das KI-Startup-Umfeld in Taiwan befindet sich noch in der Anfangsphase.
 
-Verglichen mit dem Silicon Valley oder Shenzhen sind Taiwans KI-Startups weniger und kleiner. Hauptgründe: zu kleiner Markt, zu wenig Kapital, begrenztes Talent.
+Im Vergleich zum Silicon Valley in den USA oder Shenzhen in China gibt es in Taiwan weniger und kleinere KI-Startups. Die Hauptgründe sind der kleine Markt, mangelndes Kapital und begrenzte Talente.
 
-Doch es gibt Lichtblicke. Venture-Capital-Firmen wie AppWorks und Taiwania Capital (之初創投) fokussieren sich auf KI, stellen Kapital und Mentoring. Die staatlichen „KI-Innovationsforschungszentren“ (AI創新研究中心) bieten technische Unterstützung.
+Es gibt jedoch Lichtblicke. Venture-Capital-Firmen wie AppWorks oder Zhi Chu Ventures (之初創投) konzentrieren sich zunehmend auf den KI-Sektor und bieten Finanzierung sowie Mentoring an. Auch das staatliche „AI Innovation Research Center“ leistet technische Unterstützung.
 
-Interessant: Taiwans KI-Startups setzen oft auf vertikale Nischen statt Plattformprodukte – etwa Agrar-KI, Textil-KI oder spezifische Medizin-KI. Das passt möglicherweise besser zu Taiwans Industriestruktur.
+Interessanterweise spezialisieren sich taiwanesische KI-Startups oft auf vertikale Nischen statt auf Plattformprodukte – etwa in der Agrar-KI, Textil-KI oder spezifischen medizinischen Anwendungen. Dies entspricht eher den industriellen Stärken Taiwans.
 
-## Auswirkungen des US-China-Tech-Kriegs
+## Auswirkungen des Technologiekriegs zwischen den USA und China
 
-Der US-China-Technologiekonflikt wirkt stark auf Taiwans KI-Industrie.
+Der technologische Konflikt zwischen den USA und China hat große Auswirkungen auf die taiwanische KI-Industrie.
 
-Einerseits profitieren TSMC und andere taiwanesische Firmen von den US-Exportbeschränkungen für KI-Chips nach China. NVIDIA & Co. brauchen mehr in Taiwan gefertigte Chips, um die globale (außer China) KI-Nachfrage zu bedienen.
+Einerseits profitiert TSMC von den US-Exportbeschränkungen für KI-Chips nach China. US-Unternehmen wie NVIDIA benötigen mehr in Taiwan gefertigte Chips, um die weltweite (außerhalb Chinas) Nachfrage zu decken.
 
-Andererseits steht Taiwan unter Druck, sich einer Seite anzuschließen. Manche KI-Technologien stehen unter Exportkontrolle, taiwanesische Firmen müssen bei Technologiekooperationen vorsichtiger agieren.
+Andererseits gerät Taiwan unter Druck, Partei zu ergreifen. Da bestimmte KI-Technologien als kontrollierte Güter eingestuft werden, müssen taiwanesische Unternehmen bei technologischen Kooperationen vorsichtiger agieren.
 
-Komplizierter noch: Viele taiwanesische Unternehmen haben wichtige Geschäfte in China. Wie man US-Vorschriften einhält und zugleich chinesische Geschäftsbeziehungen pflegt, wird zum Dilemma.
+Komplexer ist die Situation für viele taiwanische Firmen, die bedeutende Geschäfte in China tätigen. Die Herausforderung besteht darin, die US-Vorschriften einzuhalten und gleichzeitig die Geschäftsbeziehungen zu China aufrechtzuerhalten.
 
-## Taiwans KI-Profil
+## Das Profil der taiwanischen KI
 
-Nach Jahren der Entwicklung formt sich ein eigenes Profil der taiwanesischen KI-Industrie.
+Durch die Entwicklungen der letzten Jahre hat die taiwanische KI-Industrie ein eigenes Profil entwickelt.
 
-Erstens „Hardware-Software-Integration“. Taiwan vereint starke Hardware-Fertigung mit Software-Anwendung und kann komplette KI-Lösungen anbieten – ein Vorteil gegenüber reinen Softwarefirmen.
+Erstens ist da die „Integration von Hardware und Software“. Taiwans starke Fertigungskapazitäten kombiniert mit Softwareanwendungen ermöglichen ganzheitliche KI-Lösungen – ein Vorteil gegenüber reinen Softwareunternehmen.
 
-Zweitens „Vertikale Anwendungen“. Taiwan verfügt in bestimmten Bereichen (Medizin, Fertigung) über tiefes Branchen-Know-how. KI plus Domänenexpertise könnte Taiwans einzigartiger Pfad sein.
+Zweitens die „vertikale Anwendung“. Taiwan verfügt über tiefes Branchenwissen in spezifischen Bereichen wie Medizin oder Fertigung. Die Kombination aus KI und Fachwissen könnte Taiwans Alleinstellungsmerkmal sein.
 
-Drittens „Kosten-Nutzen“. Taiwans KI-Lösungen sind meist günstiger als westliche, aber zuverlässiger als chinesische – auf dem Weltmarkt wettbewerbsfähig.
+Drittens die „Kosteneffizienz“. Taiwanische KI-Lösungen sind oft günstiger als US-amerikanische oder europäische, aber zuverlässiger als chinesische, was ihnen eine gewisse Wettbewerbsfähigkeit auf dem internationalen Markt verleiht.
 
 ## Zukünftige Chancen und Herausforderungen
 
-Taiwans KI-Zukunft hängt davon ab, die eigene Position zu finden.
+Die Zukunft der taiwanischen KI-Industrie hängt davon ab, die eigene Positionierung zu finden.
 
-Wir werden kaum mit den USA bei Basismodellen konkurrieren, kaum mit China bei Marktgröße. Aber in spezifischen Anwendungsfeldern, bei Hardware-Software-Integration oder kosteneffizienten Lösungen liegen Chancen.
+Es ist unwahrscheinlich, dass Taiwan mit den USA bei Basismodellen (Foundation Models) konkurriert oder mit China bei der Marktgröße. Die Chancen liegen eher in spezifischen Anwendungsfeldern, der Hardware-Software-Integration oder kosteneffizienten Lösungen.
 
-Edge AI könnte eine Richtung sein. Taiwan hat Stärken bei IoT und Embedded Systems, kombiniert mit KI-Chip-Fertigung – die komplette Edge-AI-Lieferkette könnte zum Trumpf werden.
+„Edge AI“ könnte ein wichtiger Weg sein. Taiwan hat Stärken in den Bereichen IoT und eingebettete Systeme; zusammen mit der Chipfertigung könnte die vollständige Lieferkette für Edge-AI-Geräte eine Kernkompetenz werden.
 
-Green AI ist eine weitere Chance. Taiwan treibt Netto-Null voran, KI-Anwendungen für Energieeffizienz und Optimierung sind stark nachgefragt.
+Auch „Green AI“ bietet Chancen. Da Taiwan die Netto-Null-Emissionen vorantreibt, besteht ein hoher Bedarf an KI zur Energieeinsparung und Prozessoptimierung.
 
-Doch die Herausforderungen sind real: Talentmangel, kleiner Markt, harter internationaler Wettbewerb. Damit Taiwans KI-Industrie gelingt, braucht es Zusammenarbeit von Regierung, Wirtschaft und Wissenschaft – und Geduld sowie langfristige Investitionen.
+Die Herausforderungen bleiben jedoch real: Fachkräftemangel, kleiner Markt und intensiver internationaler Wettbewerb. Für einen Erfolg müssen Regierung, Unternehmen und Wissenschaft eng zusammenarbeiten sowie Geduld und langfristige Investitionen aufbringen.
 
-Denn KI ist keine Technologie für schnelle Erfolge, sondern eine Fähigkeit, die langfristige Akkumulation erfordert. Taiwan hat die Chance, aber der Weg ist noch weit.
+KI ist keine Technologie, die über Nacht entsteht, sondern eine Fähigkeit, die über lange Zeit aufgebaut werden muss. Taiwan hat die Chance, aber der Weg ist noch weit.
+
+**Weiterführende Literatur:**
+
+- [Taiwan人工智慧發展與未來策略：硬體入場券拿到了，下一場仗在哪](/de/technology/artificial-intelligence-development-strategy) — Von den zwei Nobelpreisen für KI und einem Abendessen auf dem Ningxia Night Market im Jahr 2024: Wo Taiwan zwischen Hardware-Lieferkette und Software-Ebene steht.
+- [AI 島國的崛起：台灣人工智慧的政策架構](/de/technology/ai-development-in-taiwan) — Die staatliche Seite: Von der „Großen KI-Strategie eines kleinen Landes“ (2017) über zwei Phasen von KI-Aktionsplänen bis hin zum KI-Grundgesetz.
+- [台灣的 AI 日常](/de/technology/taiwan-ai-in-daily-life) — Dokumentarische Einblicke in den Alltag mit KI: In Convenience Stores, Krankenhäusern, auf Feldern und in Klassenzimmern.
+- [NVIDIA 在台灣](/de/technology/nvidia-in-taiwan) — Wie die wertvollste Firma der Welt, die keinen einzigen Chip selbst herstellt, von der taiwanischen Lieferkette unterstützt wird.
 
 ## Referenzen
 
-- [Nationaler Wissenschaftsrat: KI-Politik-Entwicklungsrichtung](https://www.nstc.gov.tw/)
-- [Wirtschaftsministerium: KI-Industrie-Förderungsbüro](https://www.moea.gov.tw/)
-- [Institute for Information Industry: Status quo der taiwanesischen KI-Industrie](https://www.iii.org.tw/)
-- [TSMC: 2024-Geschäftsbericht KI-Geschäftsanalyse](https://investor.tsmc.com/)
-- [Ministerium für digitale Entwicklung: Ergebnisse der vier KI-Strategien](https://www.moda.gov.tw/)
+[^1]: [TSMC Telefonkonferenz C.C. Wei: Investitionsausgaben auf Rekordniveau, starkes Wachstum für 2025 — CNA, 2025-01-16](https://www.cna.com.tw/news/afe/202501160351.aspx) — Original: „Der Umsatz mit KI-Beschleunigern verdoppelte sich im Jahr 2024, der Umsatzanteil liegt bei fast 15 %; für 2025 wird ein weiteres Wachstum des Umsatzes mit KI-Beschleunigern um das Doppelte erwartet.“
+
+- [AI-Politikentwicklungsrichtungen des NSTC (National Science and Technology Council)](https://www.nstc.gov.tw/)
+- [KI-Industrieförderungsbüro des Wirtschaftsministeriums](https://www.moea.gov.tw/)
+- [ITRI: Aktueller Stand der Entwicklung der taiwanischen KI-Industrie](https://www.iii.org.tw/)
+- [TSMC: Analyse des KI-Geschäfts im Jahresbericht 2024](https://investor.tsmc.com/)
+- [Ministerium für digitale Entwicklung: Ergebnisse der vier großen KI-Strategien](https://www.moda.gov.tw/)
