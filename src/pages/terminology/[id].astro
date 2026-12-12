@@ -47,6 +47,7 @@ import {
   termWording,
   termGloss,
   termSeo,
+  termSourceLink,
 } from '../../utils/terminology-wording';
 // NB: fs/path/yaml are imported *inside* getStaticPaths (Astro runs it in an
 // isolated context). The page body works purely off Astro.props, so it needs
@@ -369,8 +370,9 @@ if (chinaPath) etymologyRows.push({ label: '中國那邊', value: chinaPath });
 if (forkPoint) etymologyRows.push({ label: '分歧點', value: forkPoint });
 if (forkCause) etymologyRows.push({ label: '為什麼會分歧', value: forkCause });
 
-// URL helper for sources: treat http(s) as link, everything else as citation.
-const isUrl = (s: string) => /^https?:\/\//i.test(s.trim());
+// Sources: http(s) lines become links (href stops at the first space or 全形括號,
+// so「網址（說明）」keeps a working link), everything else renders as a citation.
+const sourceRows = p.sources.map((s) => ({ raw: s, link: termSourceLink(s) }));
 
 // Direct-answer lead: a prose answer high in the body gives Google a real snippet
 // (the thin pages had none) and answers both「{china}台灣用語」and the「是支語嗎」
@@ -732,20 +734,21 @@ const faqLD = {
                 來源
               </h2>
               <ul class="m-0 flex list-disc flex-col gap-1 pl-5">
-                {p.sources.map((s) =>
-                  isUrl(s) ? (
+                {sourceRows.map(({ raw, link }) =>
+                  link ? (
                     <li class="text-[0.82rem] text-[#666]">
                       <a
-                        href={s.trim()}
+                        href={link.href}
                         target="_blank"
                         rel="noopener noreferrer"
                         class="text-[#00695c] underline"
                       >
-                        {s.trim()}
+                        {link.href}
                       </a>
+                      {link.label.slice(link.href.length)}
                     </li>
                   ) : (
-                    <li class="text-[0.82rem] text-[#666]">{s}</li>
+                    <li class="text-[0.82rem] text-[#666]">{raw}</li>
                   ),
                 )}
               </ul>
