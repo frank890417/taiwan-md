@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T15:30:04+08:00",
-    "zhCommitHead": "6b9ed5e9cb",
+    "lastUpdated": "2026-12-12T15:44:30+08:00",
+    "zhCommitHead": "4586b95ca8",
     "totalZh": 1240,
     "activeLanguages": [
       "en",
@@ -20,26 +20,26 @@
     "summary": {
       "en": {
         "total_zh": 1240,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 9,
         "metadata_stale": 7,
-        "missing": 16,
+        "missing": 15,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1240,
-        "fresh": 1209,
+        "fresh": 1210,
         "stale": 9,
         "metadata_stale": 9,
-        "missing": 13,
+        "missing": 12,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1240,
-        "fresh": 1207,
+        "fresh": 1208,
         "stale": 12,
         "metadata_stale": 6,
-        "missing": 15,
+        "missing": 14,
         "orphan": 0
       },
       "es": {
@@ -92,26 +92,26 @@
       },
       "ar": {
         "total_zh": 1240,
-        "fresh": 1207,
+        "fresh": 1208,
         "stale": 11,
         "metadata_stale": 4,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1240,
-        "fresh": 1207,
+        "fresh": 1208,
         "stale": 10,
         "metadata_stale": 4,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "de": {
         "total_zh": 1240,
-        "fresh": 1157,
+        "fresh": 1158,
         "stale": 33,
         "metadata_stale": 37,
-        "missing": 13,
+        "missing": 12,
         "orphan": 0
       }
     },
@@ -23362,10 +23362,36 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Economy/85c-bakery-cafe.md",
+          "translatedFrom": "Economy/85度C.md",
+          "sourceCommitSha": "7a77f7ebe4",
+          "sourceContentHash": "sha256:e902587a65db0131",
+          "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
+          "translatedAt": "2026-12-12T05:00:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 32101,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Economy/85c-bakery-cafe.md",
+          "translatedFrom": "Economy/85度C.md",
+          "sourceCommitSha": "7a77f7ebe4",
+          "sourceContentHash": "sha256:e902587a65db0131",
+          "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
+          "translatedAt": "2026-12-12T05:00:43+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 26408,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -210966,8 +210992,8 @@
           "sourceContentHash": "sha256:c26644051c724956",
           "sourceBodyHash": "sha256:4ea714b822bb2b36",
           "translatedAt": "2026-12-12T05:00:49+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4586b95c",
+          "translationLastModified": "2026-12-12T15:30:05+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 74286,
@@ -214892,7 +214918,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Geography/zhonghe-xinlu-line.md",
+          "translatedFrom": "Geography/中和新蘆線.md",
+          "sourceCommitSha": "e7e96043d1",
+          "sourceContentHash": "sha256:fb28ff1f1db9fb81",
+          "sourceBodyHash": "sha256:39e9198e41b4609b",
+          "translatedAt": "2026-12-12T05:00:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 29711,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Geography/zhonghe-xinlu-line.md",
@@ -215000,10 +215039,36 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Geography/zhonghe-xinlu-line.md",
+          "translatedFrom": "Geography/中和新蘆線.md",
+          "sourceCommitSha": "e7e96043d1",
+          "sourceContentHash": "sha256:fb28ff1f1db9fb81",
+          "sourceBodyHash": "sha256:39e9198e41b4609b",
+          "translatedAt": "2026-12-12T05:00:52+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 49350,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Geography/zhonghe-xinlu-line.md",
+          "translatedFrom": "Geography/中和新蘆線.md",
+          "sourceCommitSha": "e7e96043d1",
+          "sourceContentHash": "sha256:fb28ff1f1db9fb81",
+          "sourceBodyHash": "sha256:39e9198e41b4609b",
+          "translatedAt": "2026-12-12T05:00:53+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 33433,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -224117,8 +224182,8 @@
           "sourceContentHash": "sha256:df4ff980ac1cbc66",
           "sourceBodyHash": "sha256:5ea96ab05e16a9fb",
           "translatedAt": "2026-12-12T05:00:49+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4586b95c",
+          "translationLastModified": "2026-12-12T15:30:05+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 69665,
@@ -224127,7 +224192,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Geography/songshan-xindian-line.md",
+          "translatedFrom": "Geography/松山新店線.md",
+          "sourceCommitSha": "cd0e54a2f5",
+          "sourceContentHash": "sha256:df4ff980ac1cbc66",
+          "sourceBodyHash": "sha256:5ea96ab05e16a9fb",
+          "translatedAt": "2026-12-12T05:00:51+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 48057,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Geography/songshan-xindian-line.md",
