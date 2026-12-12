@@ -199,7 +199,7 @@ Una voz «un poco desgastada», una lentitud sin prisas. Kowen Ko no se convirti
 
 [^3]: [dashi.streetvoice.cn: Entrevista a Kowen Ko](https://dashi.streetvoice.cn/article/%E6%9F%AF%E6%99%BA%E6%A3%A0/) — Entrevista profunda en la versión simplificada de StreetVoice, confirmando su estatus de campeón de la 25.ª edición del Concurso de Folk Songs Campus Hai Xian en 2013 y su contexto de formación musical.
 
-[^4]: [Blow吹音乐: Entrevista a Kowen Ko _No Really Want to Wander_](https://blow.streetvoice.com/30592/) — Entrevista de medio musical bajo StreetVoice, origen de la cita original de Kowen Ko corrigiendo el título «voz de tío mayor» a «solo un poco desgastada».
+[^4]: [Blow 吹音樂: Entrevista a Kowen Ko _No Really Want to Wander_](https://blow.streetvoice.com/30592/) — Entrevista de medio musical bajo StreetVoice, origen de la cita original de Kowen Ko corrigiendo el título «voz de tío mayor» a «solo un poco desgastada».
 
 [^5]: [Muchos Músicas forgood: Presentación de artista Kowen Ko](https://forgoodmusic.com.tw/music/artist_about/kowen) — Texto de presentación de artista oficial del sello, describiendo la textura de su voz como «una piedra en bruto en movimiento, envuelta en grava, pero sorprendentemente directa y pura» (texto promocional del sello).
 
@@ -209,7 +209,7 @@ Una voz «un poco desgastada», una lentitud sin prisas. Kowen Ko no se convirti
 
 [^8]: [dashi.streetvoice.cn: Entrevista a Kowen Ko](https://dashi.streetvoice.cn/article/%E6%9F%AF%E6%99%BA%E6%A3%A0/) — Entrevista profunda que registra que tuvo la televisión de casa rota desde niño, se desconectó de la cultura pop taiwanesa y su proceso de despertar musical al escuchar a Coldplay por recomendación de amigos en la secundaria.
 
-[^9]: [Blow吹音乐: Entrevista a Kowen Ko _No Really Want to Wander_](https://blow.streetvoice.com/30592/) — La entrevista menciona que su prima Wei Ya-hsuan y Wei Ya-yun formaron bandas desde pequeñas, y la conexión familiar de Wei Ya-hsuan recomendándolo para entrar en la industria musical.
+[^9]: [Blow 吹音樂: Entrevista a Kowen Ko _No Really Want to Wander_](https://blow.streetvoice.com/30592/) — La entrevista menciona que su prima Wei Ya-hsuan y Wei Ya-yun formaron bandas desde pequeñas, y la conexión familiar de Wei Ya-hsuan recomendándolo para entrar en la industria musical.
 
 [^10]: [Asian Pop Weekly: Cream of the C-pop #3 — Interview with Kowen Ko](https://asianpopweekly.com/features/interviews/cream-of-the-c-pop-3-interview-with-kowen-ko/) — Entrevista en inglés de primera mano, Kowen Ko relata las citas en inglés «el tipo de música que me influye es la música extranjera» y «no escuchaba música pop mandarina de Taiwán porque no había televisión en casa».
 
@@ -235,7 +235,7 @@ Una voz «un poco desgastada», una lentitud sin prisas. Kowen Ko no se convirti
 
 [^21]: [Wikipedia: Kowen Ko](https://zh.wikipedia.org/zh-hant/%E6%9F%AF%E6%99%BA%E6%A3%A0) — Registra que en 2022 Kowen Ko cantó la canción tema de la película animada _Hi! My Pet Monster_ «Count to One», estrenada el 1 de febrero de 2022, dirigida por Chi Chia-ching.
 
-[^22]: [Blow吹音乐: Entrevista a Kowen Ko _No Really Want to Wander_](https://blow.streetvoice.com/30592/) — Registra que el primer álbum completo _No Really Want to Wander_ se lanzó el 28 de agosto de 2015, con una proporción de creación en inglés y chino de aproximadamente 4:6.
+[^22]: [Blow 吹音樂: Entrevista a Kowen Ko _No Really Want to Wander_](https://blow.streetvoice.com/30592/) — Registra que el primer álbum completo _No Really Want to Wander_ se lanzó el 28 de agosto de 2015, con una proporción de creación en inglés y chino de aproximadamente 4:6.
 
 [^23]: [Wikipedia: Kowen Ko](https://zh.wikipedia.org/zh-hant/%E6%9F%AF%E6%99%BA%E6%A3%A0) — Registra que _No Really Want to Wander_ agotó las entradas del gran concierto de entradas vendidas en Legacy menos de cuatro meses después del lanzamiento, y realizó diez conciertos de entradas vendidas en todo Taiwán en 2015.
 
@@ -273,15 +273,15 @@ Una voz «un poco desgastada», una lentitud sin prisas. Kowen Ko no se convirti
 
 [^40]: [The Epoch Times: Inmersión durante casi siete años antes de nuevo álbum, Kowen Ko: Estaba siempre en mi habitación](https://www.epochtimes.com/b5/24/11/9/n14367489.htm) — Entrevista de noviembre de 2024 de _My Nova_, origen de la cita original de Kowen Ko resumiendo el estado de su período de inmersión «estaba siempre en mi habitación» («calma y sin preocupaciones» es un término del periodista).
 
-[^41]: [Blow吹音乐: Entrevista de producción de Kowen Ko _My Nova_](https://blow.streetvoice.com/77284/) — Cita original de Kowen Ko negando activamente el marco de punto bajo «así que en realidad tampoco es un punto bajo, sigue viviendo lo más felizmente posible. Pero ciertamente es un estado más frágil y sensible, así que solo quería permanecer en mi propio mundo».
+[^41]: [Blow 吹音樂: Entrevista de producción de Kowen Ko _My Nova_](https://blow.streetvoice.com/77284/) — Cita original de Kowen Ko negando activamente el marco de punto bajo «así que en realidad tampoco es un punto bajo, sigue viviendo lo más felizmente posible. Pero ciertamente es un estado más frágil y sensible, así que solo quería permanecer en mi propio mundo».
 
-[^42]: [Blow吹音乐: Entrevista de producción de Kowen Ko _My Nova_](https://blow.streetvoice.com/77284/) — Registra su感受 de primera mano al tocar el piano en el backstage del concierto de Chen Chien-chih y retomar la creación «realmente hacía mucho que no lo tocaba, era muy extraño, pero al tocarlo al azar descubrí que quería seguir tocando».
+[^42]: [Blow 吹音樂: Entrevista de producción de Kowen Ko _My Nova_](https://blow.streetvoice.com/77284/) — Registra su sensación de primera mano al tocar el piano en el backstage del concierto de Chen Chien-chih y retomar la creación «realmente hacía mucho que no lo tocaba, era muy extraño, pero al tocarlo al azar descubrí que quería seguir tocando».
 
-[^43]: [Blow吹音乐: Entrevista de producción de Kowen Ko _My Nova_](https://blow.streetvoice.com/77284/) — Cita original de Kowen Ko hablando de escribir canciones por primera vez con piano «desde que empecé a escribir canciones, nunca había escrito una canción completa tocando el piano, pero esa época, tocando algunas piezas de interpretación que me interesaban, ¡de repente volví a empezar a escribir algunas melodías!».
+[^43]: [Blow 吹音樂: Entrevista de producción de Kowen Ko _My Nova_](https://blow.streetvoice.com/77284/) — Cita original de Kowen Ko hablando de escribir canciones por primera vez con piano «desde que empecé a escribir canciones, nunca había escrito una canción completa tocando el piano, pero esa época, tocando algunas piezas de interpretación que me interesaban, ¡de repente volví a empezar a escribir algunas melodías!».
 
-[^44]: [Blow吹音乐: Entrevista de producción de Kowen Ko _My Nova_](https://blow.streetvoice.com/77284/) — Registra que _My Nova_ se lanzó el 8 de noviembre de 2024, diez nuevas creaciones, todas canciones en inglés, producidas mediante grabación y filmación en vivo simultánea.
+[^44]: [Blow 吹音樂: Entrevista de producción de Kowen Ko _My Nova_](https://blow.streetvoice.com/77284/) — Registra que _My Nova_ se lanzó el 8 de noviembre de 2024, diez nuevas creaciones, todas canciones en inglés, producidas mediante grabación y filmación en vivo simultánea.
 
-[^45]: [Blow吹音乐: Entrevista de producción de Kowen Ko _My Nova_](https://blow.streetvoice.com/77284/) — Registra que la canción de cierre del álbum «A Sigh» toma muestras de la pieza para piano de Liszt «Un Sospiro» (_Tan Xi_), con el tema «esta es la vida, pero todavía estoy vivo».
+[^45]: [Blow 吹音樂: Entrevista de producción de Kowen Ko _My Nova_](https://blow.streetvoice.com/77284/) — Registra que la canción de cierre del álbum «A Sigh» toma muestras de la pieza para piano de Liszt «Un Sospiro» (_Tan Xi_), con el tema «esta es la vida, pero todavía estoy vivo».
 
 [^46]: [ETtoday Star Cloud: Kowen Ko padre fallece, posposición del concierto de lanzamiento](https://star.ettoday.net/news/2932257) — Reporta que el concierto de lanzamiento de _My Nova_ de Kowen Ko se pospuso del 5 de enero de 2025 al 9 de marzo debido a un fallecimiento en la familia, se realizó en Legacy TERA.
 
@@ -289,9 +289,9 @@ Una voz «un poco desgastada», una lentitud sin prisas. Kowen Ko no se convirti
 
 [^48]: [Liberty Times: Chen Chien-chih gana el Premio al Mejor Productor de Álbum en la 32.ª edición de los Premios Golden Melody](https://ent.ltn.com.tw/news/breakingnews/3646238) — Reporta que Chen Chien-chih ganó el Premio al Mejor Productor de Álbum en la 32.ª edición de los Premios Golden Melody con Hebe Tien _Unknown_, demostrando que es un productor de peso en la industria musical de Taiwán.
 
-[^49]: [Taiwan Beats: Presentación del sello Many Músicas forgood](https://zh.taiwanbeats.tw/archives/11312) — Registra que Chen Chien-chih fundó «Muchos Músicas» en 2011, los artistas incluyen Wei Ya-hsuan, Hsu Han-kuang, Crispy脆乐队, el objetivo es promover músicos cuyos límites sonoros estén fuera del mercado mainstream.
+[^49]: [Taiwan Beats: Presentación del sello Many Músicas forgood](https://zh.taiwanbeats.tw/archives/11312) — Registra que Chen Chien-chih fundó «Muchos Músicas» en 2011, los artistas incluyen Wei Ya-hsuan, Hsu Han-kuang, Crispy 脆樂團, el objetivo es promover músicos cuyos límites sonoros estén fuera del mercado mainstream.
 
-[^50]: [Blow吹音乐: Entrevista a Kowen Ko _No Really Want to Wander_](https://blow.streetvoice.com/30592/) — Registra que la oportunidad de Chen Chien-chih para descubrir a Kowen Ko fue «primero electrocutado por la voz, y luego descubrió que también era muy bueno escribiendo canciones» (varias citas, no transcripción literal de audio).
+[^50]: [Blow 吹音樂: Entrevista a Kowen Ko _No Really Want to Wander_](https://blow.streetvoice.com/30592/) — Registra que la oportunidad de Chen Chien-chih para descubrir a Kowen Ko fue «primero electrocutado por la voz, y luego descubrió que también era muy bueno escribiendo canciones» (varias citas, no transcripción literal de audio).
 
 [^51]: [The Epoch Times: Inmersión durante casi siete años antes de nuevo álbum, Kowen Ko: Estaba siempre en mi habitación](https://www.epochtimes.com/b5/24/11/9/n14367489.htm) — Registra que hubo un intervalo de casi siete años entre _Canciones de los Bards_ y _My Nova_, Chen Chien-chih no presionó a Kowen Ko para sacar el siguiente álbum, dejándolo llegar por sí mismo a un estado en el que pudiera volver a crear.
 
