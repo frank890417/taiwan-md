@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T18:36:14+08:00",
-    "zhCommitHead": "c518aa27be",
+    "lastUpdated": "2026-12-12T19:05:33+08:00",
+    "zhCommitHead": "6b4778c6ee",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1241,
-        "fresh": 1210,
+        "fresh": 1211,
         "stale": 12,
         "metadata_stale": 9,
-        "missing": 10,
+        "missing": 9,
         "orphan": 0
       },
       "ja": {
@@ -36,50 +36,50 @@
       },
       "ko": {
         "total_zh": 1241,
-        "fresh": 1209,
-        "stale": 14,
+        "fresh": 1211,
+        "stale": 13,
         "metadata_stale": 8,
-        "missing": 10,
+        "missing": 9,
         "orphan": 0
       },
       "es": {
         "total_zh": 1241,
-        "fresh": 1207,
+        "fresh": 1208,
         "stale": 18,
         "metadata_stale": 7,
-        "missing": 9,
+        "missing": 8,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1241,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 13,
         "metadata_stale": 8,
-        "missing": 12,
+        "missing": 11,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1241,
-        "fresh": 1202,
+        "fresh": 1203,
         "stale": 20,
         "metadata_stale": 5,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       },
       "id": {
         "total_zh": 1241,
-        "fresh": 1205,
+        "fresh": 1206,
         "stale": 17,
         "metadata_stale": 10,
-        "missing": 9,
+        "missing": 8,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1241,
-        "fresh": 1211,
+        "fresh": 1212,
         "stale": 12,
         "metadata_stale": 6,
-        "missing": 12,
+        "missing": 11,
         "orphan": 0
       },
       "hi": {
@@ -92,26 +92,26 @@
       },
       "ar": {
         "total_zh": 1241,
-        "fresh": 1209,
+        "fresh": 1210,
         "stale": 13,
         "metadata_stale": 5,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1241,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 13,
         "metadata_stale": 6,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       },
       "de": {
         "total_zh": 1241,
-        "fresh": 1158,
+        "fresh": 1159,
         "stale": 35,
         "metadata_stale": 39,
-        "missing": 9,
+        "missing": 8,
         "orphan": 0
       }
     },
@@ -30597,18 +30597,18 @@
         "ko": {
           "path": "ko/Technology/artificial-intelligence-development-strategy.md",
           "translatedFrom": "Technology/台灣人工智慧發展與未來策略.md",
-          "sourceCommitSha": "b70d6d8c4",
-          "sourceContentHash": "sha256:36a555145d356c00",
-          "sourceBodyHash": "sha256:9929570d1f524d80",
-          "translatedAt": "2026-10-03T21:20:15.016438+00:00",
+          "sourceCommitSha": "b22767fc05",
+          "sourceContentHash": "sha256:712349c439e19c5e",
+          "sourceBodyHash": "sha256:c9bd2279625f6cd9",
+          "translatedAt": "2026-12-12T10:54:18.083272+00:00",
           "translationLastCommit": "0ed5a40d",
           "translationLastModified": "2026-10-04T06:24:44+08:00",
           "inferred": false,
-          "footnoteDefs": 41,
-          "bytes": 49112,
+          "footnoteDefs": 42,
+          "bytes": 54722,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (42→41)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Technology/artificial-intelligence-development-strategy.md",
@@ -38645,7 +38645,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Technology/taiwan-supercomputers.md",
+          "translatedFrom": "Technology/超級電腦.md",
+          "sourceCommitSha": "0a19bca323",
+          "sourceContentHash": "sha256:445b1ff61706494e",
+          "sourceBodyHash": "sha256:41958164070dc6fd",
+          "translatedAt": "2026-12-12T05:01:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 16938,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/taiwan-supercomputers.md",
@@ -38664,22 +38677,100 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Technology/taiwan-supercomputers.md",
+          "translatedFrom": "Technology/超級電腦.md",
+          "sourceCommitSha": "0a19bca323",
+          "sourceContentHash": "sha256:445b1ff61706494e",
+          "sourceBodyHash": "sha256:41958164070dc6fd",
+          "translatedAt": "2026-12-12T05:00:43+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 17588,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Technology/taiwan-supercomputers.md",
+          "translatedFrom": "Technology/超級電腦.md",
+          "sourceCommitSha": "0a19bca323",
+          "sourceContentHash": "sha256:445b1ff61706494e",
+          "sourceBodyHash": "sha256:41958164070dc6fd",
+          "translatedAt": "2026-12-12T05:00:44+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 18332,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Technology/taiwan-supercomputers.md",
+          "translatedFrom": "Technology/超級電腦.md",
+          "sourceCommitSha": "0a19bca323",
+          "sourceContentHash": "sha256:445b1ff61706494e",
+          "sourceBodyHash": "sha256:41958164070dc6fd",
+          "translatedAt": "2026-12-12T05:00:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 17127,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Technology/taiwan-supercomputers.md",
+          "translatedFrom": "Technology/超級電腦.md",
+          "sourceCommitSha": "0a19bca323",
+          "sourceContentHash": "sha256:445b1ff61706494e",
+          "sourceBodyHash": "sha256:41958164070dc6fd",
+          "translatedAt": "2026-12-12T05:00:46+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 21078,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Technology/taiwan-supercomputers.md",
+          "translatedFrom": "Technology/超級電腦.md",
+          "sourceCommitSha": "0a19bca323",
+          "sourceContentHash": "sha256:445b1ff61706494e",
+          "sourceBodyHash": "sha256:41958164070dc6fd",
+          "translatedAt": "2026-12-12T10:43:41.152870+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 17156,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Technology/taiwan-supercomputers.md",
+          "translatedFrom": "Technology/超級電腦.md",
+          "sourceCommitSha": "0a19bca323",
+          "sourceContentHash": "sha256:445b1ff61706494e",
+          "sourceBodyHash": "sha256:41958164070dc6fd",
+          "translatedAt": "2026-12-12T05:00:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 17941,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -38688,10 +38779,36 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Technology/taiwan-supercomputers.md",
+          "translatedFrom": "Technology/超級電腦.md",
+          "sourceCommitSha": "0a19bca323",
+          "sourceContentHash": "sha256:445b1ff61706494e",
+          "sourceBodyHash": "sha256:41958164070dc6fd",
+          "translatedAt": "2026-12-12T05:00:52+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 28136,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Technology/taiwan-supercomputers.md",
+          "translatedFrom": "Technology/超級電腦.md",
+          "sourceCommitSha": "0a19bca323",
+          "sourceContentHash": "sha256:445b1ff61706494e",
+          "sourceBodyHash": "sha256:41958164070dc6fd",
+          "translatedAt": "2026-12-12T05:00:53+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 15758,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -196106,8 +196223,8 @@
           "sourceContentHash": "sha256:dc6bef962b3dac53",
           "sourceBodyHash": "sha256:ed6112ff6a2b175a",
           "translatedAt": "2026-12-12T09:46:28.451741+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6b4778c6",
+          "translationLastModified": "2026-12-12T18:36:14+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 27922,
@@ -212448,7 +212565,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Geography/wuri.md",
+          "translatedFrom": "Geography/烏日.md",
+          "sourceCommitSha": "f2c6202f1b",
+          "sourceContentHash": "sha256:67c8ac0f62b697cc",
+          "sourceBodyHash": "sha256:f6a636888c132b54",
+          "translatedAt": "2026-12-12T05:00:51+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 31727,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Geography/wuri.md",
@@ -221213,8 +221343,8 @@
           "sourceContentHash": "sha256:ed8e5ace7765ceb9",
           "sourceBodyHash": "sha256:7d5d2a0a77f4bae8",
           "translatedAt": "2026-12-12T08:53:15.162705+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6b4778c6",
+          "translationLastModified": "2026-12-12T18:36:14+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 30854,
