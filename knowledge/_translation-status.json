@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T11:59:00+08:00",
-    "zhCommitHead": "b6203cb937",
-    "totalZh": 1237,
+    "lastUpdated": "2026-12-12T12:36:00+08:00",
+    "zhCommitHead": "b1586c8d84",
+    "totalZh": 1240,
     "activeLanguages": [
       "en",
       "ja",
@@ -19,99 +19,99 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1237,
-        "fresh": 1206,
-        "stale": 7,
-        "metadata_stale": 6,
-        "missing": 18,
-        "orphan": 0
-      },
-      "ja": {
-        "total_zh": 1237,
-        "fresh": 1207,
-        "stale": 6,
-        "metadata_stale": 8,
-        "missing": 16,
-        "orphan": 0
-      },
-      "ko": {
-        "total_zh": 1237,
-        "fresh": 1207,
-        "stale": 9,
-        "metadata_stale": 5,
-        "missing": 16,
-        "orphan": 0
-      },
-      "es": {
-        "total_zh": 1237,
-        "fresh": 1203,
-        "stale": 13,
-        "metadata_stale": 4,
-        "missing": 17,
-        "orphan": 0
-      },
-      "fr": {
-        "total_zh": 1237,
-        "fresh": 1205,
-        "stale": 8,
-        "metadata_stale": 5,
+        "total_zh": 1240,
+        "fresh": 1204,
+        "stale": 10,
+        "metadata_stale": 7,
         "missing": 19,
         "orphan": 0
       },
-      "vi": {
-        "total_zh": 1237,
-        "fresh": 1207,
+      "ja": {
+        "total_zh": 1240,
+        "fresh": 1205,
+        "stale": 9,
+        "metadata_stale": 9,
+        "missing": 17,
+        "orphan": 0
+      },
+      "ko": {
+        "total_zh": 1240,
+        "fresh": 1204,
         "stale": 12,
-        "metadata_stale": 2,
-        "missing": 16,
-        "orphan": 0
-      },
-      "id": {
-        "total_zh": 1237,
-        "fresh": 1200,
-        "stale": 11,
-        "metadata_stale": 8,
-        "missing": 18,
-        "orphan": 0
-      },
-      "pt": {
-        "total_zh": 1237,
-        "fresh": 1209,
-        "stale": 7,
-        "metadata_stale": 3,
-        "missing": 18,
-        "orphan": 0
-      },
-      "hi": {
-        "total_zh": 1237,
-        "fresh": 1194,
-        "stale": 19,
         "metadata_stale": 6,
         "missing": 18,
         "orphan": 0
       },
-      "ar": {
-        "total_zh": 1237,
-        "fresh": 1208,
-        "stale": 8,
+      "es": {
+        "total_zh": 1240,
+        "fresh": 1201,
+        "stale": 16,
+        "metadata_stale": 5,
+        "missing": 18,
+        "orphan": 0
+      },
+      "fr": {
+        "total_zh": 1240,
+        "fresh": 1203,
+        "stale": 11,
+        "metadata_stale": 6,
+        "missing": 20,
+        "orphan": 0
+      },
+      "vi": {
+        "total_zh": 1240,
+        "fresh": 1204,
+        "stale": 15,
         "metadata_stale": 3,
         "missing": 18,
         "orphan": 0
       },
-      "ru": {
-        "total_zh": 1237,
-        "fresh": 1207,
-        "stale": 7,
-        "metadata_stale": 3,
+      "id": {
+        "total_zh": 1240,
+        "fresh": 1198,
+        "stale": 14,
+        "metadata_stale": 9,
+        "missing": 19,
+        "orphan": 0
+      },
+      "pt": {
+        "total_zh": 1240,
+        "fresh": 1206,
+        "stale": 10,
+        "metadata_stale": 4,
         "missing": 20,
         "orphan": 0
       },
+      "hi": {
+        "total_zh": 1240,
+        "fresh": 1191,
+        "stale": 22,
+        "metadata_stale": 7,
+        "missing": 20,
+        "orphan": 0
+      },
+      "ar": {
+        "total_zh": 1240,
+        "fresh": 1206,
+        "stale": 11,
+        "metadata_stale": 4,
+        "missing": 19,
+        "orphan": 0
+      },
+      "ru": {
+        "total_zh": 1240,
+        "fresh": 1205,
+        "stale": 10,
+        "metadata_stale": 4,
+        "missing": 21,
+        "orphan": 0
+      },
       "de": {
-        "total_zh": 1237,
-        "fresh": 1155,
-        "stale": 30,
-        "metadata_stale": 36,
-        "missing": 16,
+        "total_zh": 1240,
+        "fresh": 1153,
+        "stale": 33,
+        "metadata_stale": 37,
+        "missing": 17,
         "orphan": 0
       }
     },
@@ -1406,11 +1406,11 @@
           "sourceContentHash": "sha256:0b7436a5f5ecebd9",
           "sourceBodyHash": "sha256:343b0b4aed90195f",
           "translatedAt": "2026-12-05T00:34:39.541081+00:00",
-          "translationLastCommit": "a462ca04",
-          "translationLastModified": "2026-12-05T09:11:08+08:00",
+          "translationLastCommit": "a36d009f",
+          "translationLastModified": "2026-12-12T11:21:12+08:00",
           "inferred": false,
           "footnoteDefs": 51,
-          "bytes": 80724,
+          "bytes": 80735,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -3008,11 +3008,11 @@
           "sourceContentHash": "sha256:6df07f794411626f",
           "sourceBodyHash": "sha256:49c1a63539596208",
           "translatedAt": "2026-07-26T13:23:36+08:00",
-          "translationLastCommit": "7d10aa2a",
-          "translationLastModified": "2026-12-07T20:33:08+08:00",
+          "translationLastCommit": "0971d1a7",
+          "translationLastModified": "2026-12-12T11:25:33+08:00",
           "inferred": false,
           "footnoteDefs": 55,
-          "bytes": 70055,
+          "bytes": 70060,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -7050,8 +7050,8 @@
           "sourceContentHash": "sha256:36d4c7fa9627c9d9",
           "sourceBodyHash": "sha256:a5a74f34ed409b98",
           "translatedAt": "2026-12-12T05:00:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "24fba621",
+          "translationLastModified": "2026-12-12T11:59:00+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 27308,
@@ -9879,11 +9879,11 @@
           "sourceContentHash": "sha256:d25d9026ab841b3f",
           "sourceBodyHash": "sha256:ebbc94611dc1b8f9",
           "translatedAt": "2026-11-19T08:06:37.592426+00:00",
-          "translationLastCommit": "e3405b97",
-          "translationLastModified": "2026-11-19T17:38:47+08:00",
+          "translationLastCommit": "030bf000",
+          "translationLastModified": "2026-12-12T11:18:46+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 31600,
+          "bytes": 31618,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -11867,11 +11867,11 @@
           "sourceContentHash": "sha256:a30286fdcb0b3c86",
           "sourceBodyHash": "sha256:d322b1b9c5e6743f",
           "translatedAt": "2026-11-19T06:38:50.409237+00:00",
-          "translationLastCommit": "a7ae3306",
-          "translationLastModified": "2026-11-19T15:18:17+08:00",
+          "translationLastCommit": "803f70de",
+          "translationLastModified": "2026-12-12T11:18:21+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 39563,
+          "bytes": 39571,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -20484,8 +20484,8 @@
           "sourceContentHash": "sha256:fbdac9dc4471a8c3",
           "sourceBodyHash": "sha256:9ec6e716477e4f06",
           "translatedAt": "2026-09-12T22:04:14+08:00",
-          "translationLastCommit": "3c20aad3",
-          "translationLastModified": "2026-09-22T00:49:37+08:00",
+          "translationLastCommit": "fbe7611a",
+          "translationLastModified": "2026-12-12T12:26:00+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 27584,
@@ -20750,11 +20750,11 @@
           "sourceContentHash": "sha256:7724220e60173fa7",
           "sourceBodyHash": "sha256:e213a0f35315b401",
           "translatedAt": "2026-09-23T03:05:22.713097+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "1f76bd4d",
+          "translationLastModified": "2026-12-12T11:25:43+08:00",
           "inferred": false,
           "footnoteDefs": 30,
-          "bytes": 43102,
+          "bytes": 43076,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -21292,11 +21292,11 @@
           "sourceContentHash": "sha256:05af3274e03b254d",
           "sourceBodyHash": "sha256:c641c2a8bf14fd32",
           "translatedAt": "2026-11-18T11:25:14.082012+00:00",
-          "translationLastCommit": "fdf07ba5",
-          "translationLastModified": "2026-12-08T20:42:29+08:00",
+          "translationLastCommit": "0971d1a7",
+          "translationLastModified": "2026-12-12T11:25:33+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 29488,
+          "bytes": 29490,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -22881,11 +22881,11 @@
           "sourceContentHash": "sha256:d6da6fce353b5bfa",
           "sourceBodyHash": "sha256:4d55bf95947dc191",
           "translatedAt": "2026-11-18T16:55:31.551042+00:00",
-          "translationLastCommit": "a3298d76",
-          "translationLastModified": "2026-11-19T01:56:16+08:00",
+          "translationLastCommit": "030bf000",
+          "translationLastModified": "2026-12-12T11:18:46+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 20592,
+          "bytes": 20583,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -23208,8 +23208,8 @@
           "sourceContentHash": "sha256:ba8d41a209e9576c",
           "sourceBodyHash": "sha256:aad61c3c43db393f",
           "translatedAt": "2026-12-12T05:00:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "24fba621",
+          "translationLastModified": "2026-12-12T11:59:00+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 25599,
@@ -23253,7 +23253,20 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Economy/sihai-youlong.md",
+          "translatedFrom": "Economy/四海遊龍.md",
+          "sourceCommitSha": "bba745733d",
+          "sourceContentHash": "sha256:ba8d41a209e9576c",
+          "sourceBodyHash": "sha256:aad61c3c43db393f",
+          "translatedAt": "2026-12-12T04:00:47.191000+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 24396,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Economy/sihai-youlong.md",
@@ -23272,16 +23285,68 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Economy/sihai-youlong.md",
+          "translatedFrom": "Economy/四海遊龍.md",
+          "sourceCommitSha": "bba745733d",
+          "sourceContentHash": "sha256:ba8d41a209e9576c",
+          "sourceBodyHash": "sha256:aad61c3c43db393f",
+          "translatedAt": "2026-12-12T05:00:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 49508,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/sihai-youlong.md",
+          "translatedFrom": "Economy/四海遊龍.md",
+          "sourceCommitSha": "bba745733d",
+          "sourceContentHash": "sha256:ba8d41a209e9576c",
+          "sourceBodyHash": "sha256:aad61c3c43db393f",
+          "translatedAt": "2026-12-12T05:00:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 33860,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/sihai-youlong.md",
+          "translatedFrom": "Economy/四海遊龍.md",
+          "sourceCommitSha": "bba745733d",
+          "sourceContentHash": "sha256:ba8d41a209e9576c",
+          "sourceBodyHash": "sha256:aad61c3c43db393f",
+          "translatedAt": "2026-12-12T05:00:30+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 32068,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Economy/sihai-youlong.md",
+          "translatedFrom": "Economy/四海遊龍.md",
+          "sourceCommitSha": "bba745733d",
+          "sourceContentHash": "sha256:ba8d41a209e9576c",
+          "sourceBodyHash": "sha256:aad61c3c43db393f",
+          "translatedAt": "2026-12-12T05:00:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 24459,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -25966,40 +26031,170 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Economy/mercuries-fried-chicken.md",
+          "translatedFrom": "Economy/三商炸雞.md",
+          "sourceCommitSha": "b1cc16eb87",
+          "sourceContentHash": "sha256:aea1a21e6056ca8a",
+          "sourceBodyHash": "sha256:2281cf4e1a282c74",
+          "translatedAt": "2026-12-12T05:00:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 22048,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Economy/mercuries-fried-chicken.md",
+          "translatedFrom": "Economy/三商炸雞.md",
+          "sourceCommitSha": "b1cc16eb87",
+          "sourceContentHash": "sha256:aea1a21e6056ca8a",
+          "sourceBodyHash": "sha256:2281cf4e1a282c74",
+          "translatedAt": "2026-12-12T05:00:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 22565,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/mercuries-fried-chicken.md",
+          "translatedFrom": "Economy/三商炸雞.md",
+          "sourceCommitSha": "b1cc16eb87",
+          "sourceContentHash": "sha256:aea1a21e6056ca8a",
+          "sourceBodyHash": "sha256:2281cf4e1a282c74",
+          "translatedAt": "2026-12-12T05:00:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 24313,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Economy/mercuries-fried-chicken.md",
+          "translatedFrom": "Economy/三商炸雞.md",
+          "sourceCommitSha": "b1cc16eb87",
+          "sourceContentHash": "sha256:aea1a21e6056ca8a",
+          "sourceBodyHash": "sha256:2281cf4e1a282c74",
+          "translatedAt": "2026-12-12T05:00:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 19758,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Economy/mercuries-fried-chicken.md",
+          "translatedFrom": "Economy/三商炸雞.md",
+          "sourceCommitSha": "b1cc16eb87",
+          "sourceContentHash": "sha256:aea1a21e6056ca8a",
+          "sourceBodyHash": "sha256:2281cf4e1a282c74",
+          "translatedAt": "2026-12-12T05:00:24+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 25943,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Economy/mercuries-fried-chicken.md",
+          "translatedFrom": "Economy/三商炸雞.md",
+          "sourceCommitSha": "b1cc16eb87",
+          "sourceContentHash": "sha256:aea1a21e6056ca8a",
+          "sourceBodyHash": "sha256:2281cf4e1a282c74",
+          "translatedAt": "2026-12-12T05:00:25+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 25299,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Economy/mercuries-fried-chicken.md",
+          "translatedFrom": "Economy/三商炸雞.md",
+          "sourceCommitSha": "b1cc16eb87",
+          "sourceContentHash": "sha256:aea1a21e6056ca8a",
+          "sourceBodyHash": "sha256:2281cf4e1a282c74",
+          "translatedAt": "2026-12-12T05:00:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 22266,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/mercuries-fried-chicken.md",
+          "translatedFrom": "Economy/三商炸雞.md",
+          "sourceCommitSha": "b1cc16eb87",
+          "sourceContentHash": "sha256:aea1a21e6056ca8a",
+          "sourceBodyHash": "sha256:2281cf4e1a282c74",
+          "translatedAt": "2026-12-12T05:00:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 35007,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/mercuries-fried-chicken.md",
+          "translatedFrom": "Economy/三商炸雞.md",
+          "sourceCommitSha": "b1cc16eb87",
+          "sourceContentHash": "sha256:aea1a21e6056ca8a",
+          "sourceBodyHash": "sha256:2281cf4e1a282c74",
+          "translatedAt": "2026-12-12T05:00:30+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 33118,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Economy/mercuries-fried-chicken.md",
+          "translatedFrom": "Economy/三商炸雞.md",
+          "sourceCommitSha": "b1cc16eb87",
+          "sourceContentHash": "sha256:aea1a21e6056ca8a",
+          "sourceBodyHash": "sha256:2281cf4e1a282c74",
+          "translatedAt": "2026-12-12T05:00:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 23625,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -26034,11 +26229,11 @@
           "sourceContentHash": "sha256:f4628301afebb26c",
           "sourceBodyHash": "sha256:51e7134a2abf4bcf",
           "translatedAt": "2026-07-16T00:45:14+08:00",
-          "translationLastCommit": "7de7df6c",
-          "translationLastModified": "2026-12-08T15:00:21+08:00",
+          "translationLastCommit": "d7d7ac3d",
+          "translationLastModified": "2026-12-12T11:25:35+08:00",
           "inferred": false,
           "footnoteDefs": 56,
-          "bytes": 57613,
+          "bytes": 57692,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -26050,11 +26245,11 @@
           "sourceContentHash": "sha256:f4628301afebb26c",
           "sourceBodyHash": "sha256:51e7134a2abf4bcf",
           "translatedAt": "2026-07-16T00:45:14+08:00",
-          "translationLastCommit": "fdf07ba5",
-          "translationLastModified": "2026-12-08T20:42:29+08:00",
+          "translationLastCommit": "adbe17d6",
+          "translationLastModified": "2026-12-12T11:33:11+08:00",
           "inferred": false,
           "footnoteDefs": 56,
-          "bytes": 52033,
+          "bytes": 58335,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -26300,11 +26495,11 @@
           "sourceContentHash": "sha256:34ffbb88716e1c90",
           "sourceBodyHash": "sha256:401833a7ed0b48dd",
           "translatedAt": "2026-12-09T03:21:42.314036+00:00",
-          "translationLastCommit": "9c1f943e",
-          "translationLastModified": "2026-12-09T12:53:38+08:00",
+          "translationLastCommit": "9c0fb10c",
+          "translationLastModified": "2026-12-12T11:25:45+08:00",
           "inferred": false,
           "footnoteDefs": 23,
-          "bytes": 22350,
+          "bytes": 22429,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -27044,11 +27239,11 @@
           "sourceContentHash": "sha256:e317c3018b82f2b6",
           "sourceBodyHash": "sha256:bbf79206e74e0a59",
           "translatedAt": "2026-07-26T05:17:36+08:00",
-          "translationLastCommit": "7de7df6c",
-          "translationLastModified": "2026-12-08T15:00:21+08:00",
+          "translationLastCommit": "d7d7ac3d",
+          "translationLastModified": "2026-12-12T11:25:35+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 39392,
+          "bytes": 39428,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -27857,8 +28052,8 @@
           "sourceContentHash": "sha256:958855c23981637a",
           "sourceBodyHash": "sha256:f258299135c7883b",
           "translatedAt": "2026-12-12T05:00:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "24fba621",
+          "translationLastModified": "2026-12-12T11:59:00+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 27345,
@@ -28211,10 +28406,10 @@
     },
     "Technology/AI人工智慧產業.md": {
       "zh": {
-        "lastCommit": "f6d049f6",
-        "lastModified": "2026-12-03T17:32:05+08:00",
-        "contentHash": "sha256:bc36a1af91d28cb5",
-        "bodyHash": "sha256:9d1ac9fec38fa5d4"
+        "lastCommit": "92010cfd",
+        "lastModified": "2026-12-12T11:08:59+08:00",
+        "contentHash": "sha256:f7a2f7217bfca605",
+        "bodyHash": "sha256:466f998780687257"
       },
       "translations": {
         "en": {
@@ -28230,8 +28425,8 @@
           "footnoteDefs": 0,
           "bytes": 12567,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (1→0)"
         },
         "ja": {
           "path": "ja/Technology/artificial-intelligence-industry.md",
@@ -28246,8 +28441,8 @@
           "footnoteDefs": 0,
           "bytes": 12865,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (1→0)"
         },
         "ko": {
           "path": "ko/Technology/artificial-intelligence-industry.md",
@@ -28262,8 +28457,8 @@
           "footnoteDefs": 0,
           "bytes": 13602,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (1→0)"
         },
         "es": {
           "path": "es/Technology/artificial-intelligence-industry.md",
@@ -28278,8 +28473,8 @@
           "footnoteDefs": 0,
           "bytes": 14342,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (1→0)"
         },
         "fr": {
           "path": "fr/Technology/artificial-intelligence-industry.md",
@@ -28294,8 +28489,8 @@
           "footnoteDefs": 0,
           "bytes": 15037,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (1→0)"
         },
         "vi": {
           "path": "vi/Technology/artificial-intelligence-industry.md",
@@ -28310,8 +28505,8 @@
           "footnoteDefs": 0,
           "bytes": 15693,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (1→0)"
         },
         "id": {
           "path": "id/Technology/artificial-intelligence-industry.md",
@@ -28326,8 +28521,8 @@
           "footnoteDefs": 0,
           "bytes": 10699,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (1→0)"
         },
         "pt": {
           "path": "pt/Technology/artificial-intelligence-industry.md",
@@ -28342,8 +28537,8 @@
           "footnoteDefs": 0,
           "bytes": 13202,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (1→0)"
         },
         "hi": {
           "path": "hi/Technology/artificial-intelligence-industry.md",
@@ -28358,8 +28553,8 @@
           "footnoteDefs": 0,
           "bytes": 27114,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (1→0)"
         },
         "ar": {
           "path": "ar/Technology/artificial-intelligence-industry.md",
@@ -28374,8 +28569,8 @@
           "footnoteDefs": 0,
           "bytes": 20117,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (1→0)"
         },
         "ru": {
           "path": "ru/Technology/artificial-intelligence-industry.md",
@@ -28390,8 +28585,8 @@
           "footnoteDefs": 0,
           "bytes": 21115,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (1→0)"
         },
         "de": {
           "path": "de/Technology/artificial-intelligence-industry.md",
@@ -28406,8 +28601,8 @@
           "footnoteDefs": 0,
           "bytes": 11630,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (1→0)"
         }
       }
     },
@@ -30231,10 +30426,10 @@
     },
     "Technology/台灣人工智慧發展與未來策略.md": {
       "zh": {
-        "lastCommit": "8122fcac",
-        "lastModified": "2026-12-12T08:38:31+08:00",
-        "contentHash": "sha256:e530f529c72a741d",
-        "bodyHash": "sha256:1aef239b019a268c"
+        "lastCommit": "b22767fc",
+        "lastModified": "2026-12-12T11:10:02+08:00",
+        "contentHash": "sha256:712349c439e19c5e",
+        "bodyHash": "sha256:c9bd2279625f6cd9"
       },
       "translations": {
         "en": {
@@ -30251,9 +30446,7 @@
           "bytes": 47604,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "reason": "footnote-loss (42→41)"
         },
         "ja": {
           "path": "ja/Technology/artificial-intelligence-development-strategy.md",
@@ -30269,9 +30462,7 @@
           "bytes": 56961,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "reason": "footnote-loss (42→41)"
         },
         "ko": {
           "path": "ko/Technology/artificial-intelligence-development-strategy.md",
@@ -30287,9 +30478,7 @@
           "bytes": 49112,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "reason": "footnote-loss (42→41)"
         },
         "es": {
           "path": "es/Technology/artificial-intelligence-development-strategy.md",
@@ -30305,9 +30494,7 @@
           "bytes": 52566,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "reason": "footnote-loss (42→41)"
         },
         "fr": {
           "path": "fr/Technology/artificial-intelligence-development-strategy.md",
@@ -30323,9 +30510,7 @@
           "bytes": 55553,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "reason": "footnote-loss (42→41)"
         },
         "vi": {
           "path": "vi/Technology/artificial-intelligence-development-strategy.md",
@@ -30341,9 +30526,7 @@
           "bytes": 56132,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "reason": "footnote-loss (42→41)"
         },
         "id": {
           "path": "id/Technology/artificial-intelligence-development-strategy.md",
@@ -30359,9 +30542,7 @@
           "bytes": 48041,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "reason": "footnote-loss (42→41)"
         },
         "pt": {
           "path": "pt/Technology/artificial-intelligence-development-strategy.md",
@@ -30377,9 +30558,7 @@
           "bytes": 51614,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "reason": "footnote-loss (42→41)"
         },
         "hi": {
           "path": "hi/Technology/artificial-intelligence-development-strategy.md",
@@ -30395,9 +30574,7 @@
           "bytes": 104380,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "reason": "footnote-loss (42→41)"
         },
         "ar": {
           "path": "ar/Technology/artificial-intelligence-development-strategy.md",
@@ -30413,9 +30590,7 @@
           "bytes": 72317,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "reason": "footnote-loss (42→41)"
         },
         "ru": {
           "path": "ru/Technology/artificial-intelligence-development-strategy.md",
@@ -30431,9 +30606,7 @@
           "bytes": 82976,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "reason": "footnote-loss (42→41)"
         },
         "de": {
           "path": "de/Technology/artificial-intelligence-development-strategy.md",
@@ -30449,9 +30622,7 @@
           "bytes": 51765,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "reason": "footnote-loss (42→41)"
         }
       }
     },
@@ -30861,10 +31032,10 @@
     },
     "Technology/台灣人工智慧學校.md": {
       "zh": {
-        "lastCommit": "e291b98c",
-        "lastModified": "2026-10-03T08:58:49+08:00",
-        "contentHash": "sha256:f80d5de0dc1467d4",
-        "bodyHash": "sha256:5ac3c1dc79dee79a"
+        "lastCommit": "072283df",
+        "lastModified": "2026-12-12T11:10:24+08:00",
+        "contentHash": "sha256:1921113ac2ad17ec",
+        "bodyHash": "sha256:bdeff04caa42531e"
       },
       "translations": {
         "en": {
@@ -30880,8 +31051,10 @@
           "footnoteDefs": 38,
           "bytes": 42032,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Technology/taiwan-ai-academy.md",
@@ -30896,8 +31069,10 @@
           "footnoteDefs": 38,
           "bytes": 45521,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Technology/taiwan-ai-academy.md",
@@ -30912,8 +31087,10 @@
           "footnoteDefs": 38,
           "bytes": 44007,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Technology/taiwan-ai-academy.md",
@@ -30928,8 +31105,10 @@
           "footnoteDefs": 38,
           "bytes": 46775,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Technology/taiwan-ai-academy.md",
@@ -30944,8 +31123,10 @@
           "footnoteDefs": 38,
           "bytes": 48405,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Technology/taiwan-ai-academy.md",
@@ -30960,8 +31141,10 @@
           "footnoteDefs": 38,
           "bytes": 55159,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Technology/taiwan-ai-academy.md",
@@ -30976,8 +31159,10 @@
           "footnoteDefs": 38,
           "bytes": 46153,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Technology/taiwan-ai-academy.md",
@@ -30992,8 +31177,10 @@
           "footnoteDefs": 38,
           "bytes": 44734,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Technology/taiwan-ai-academy.md",
@@ -31008,8 +31195,10 @@
           "footnoteDefs": 38,
           "bytes": 94110,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Technology/taiwan-ai-academy.md",
@@ -31024,8 +31213,10 @@
           "footnoteDefs": 38,
           "bytes": 62991,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Technology/taiwan-ai-academy.md",
@@ -31040,8 +31231,10 @@
           "footnoteDefs": 38,
           "bytes": 68796,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Technology/taiwan-ai-academy.md",
@@ -31056,8 +31249,10 @@
           "footnoteDefs": 38,
           "bytes": 45582,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -33309,9 +33504,9 @@
     },
     "Technology/台灣AI日常.md": {
       "zh": {
-        "lastCommit": "f6d049f6",
-        "lastModified": "2026-12-03T17:32:05+08:00",
-        "contentHash": "sha256:53da925e7fa0c8af",
+        "lastCommit": "072283df",
+        "lastModified": "2026-12-12T11:10:24+08:00",
+        "contentHash": "sha256:0afec5a8b27c65c2",
         "bodyHash": "sha256:4be23294d5e61459"
       },
       "translations": {
@@ -33328,8 +33523,10 @@
           "footnoteDefs": 0,
           "bytes": 18112,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ja": {
           "path": "ja/Technology/taiwan-ai-in-daily-life.md",
@@ -33344,8 +33541,10 @@
           "footnoteDefs": 0,
           "bytes": 20452,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ko": {
           "path": "ko/Technology/taiwan-ai-in-daily-life.md",
@@ -33360,8 +33559,10 @@
           "footnoteDefs": 0,
           "bytes": 18410,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "es": {
           "path": "es/Technology/taiwan-ai-in-daily-life.md",
@@ -33376,8 +33577,10 @@
           "footnoteDefs": 0,
           "bytes": 21232,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "fr": {
           "path": "fr/Technology/taiwan-ai-in-daily-life.md",
@@ -33392,8 +33595,10 @@
           "footnoteDefs": 0,
           "bytes": 20669,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "vi": {
           "path": "vi/Technology/taiwan-ai-in-daily-life.md",
@@ -33408,8 +33613,10 @@
           "footnoteDefs": 0,
           "bytes": 22021,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "id": {
           "path": "id/Technology/taiwan-ai-in-daily-life.md",
@@ -33424,8 +33631,10 @@
           "footnoteDefs": 0,
           "bytes": 18275,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "pt": {
           "path": "pt/Technology/taiwan-ai-in-daily-life.md",
@@ -33440,8 +33649,10 @@
           "footnoteDefs": 0,
           "bytes": 20928,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "hi": {
           "path": "hi/Technology/taiwan-ai-in-daily-life.md",
@@ -33456,8 +33667,10 @@
           "footnoteDefs": 0,
           "bytes": 42102,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ar": {
           "path": "ar/Technology/taiwan-ai-in-daily-life.md",
@@ -33472,8 +33685,10 @@
           "footnoteDefs": 0,
           "bytes": 30157,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ru": {
           "path": "ru/Technology/taiwan-ai-in-daily-life.md",
@@ -33488,8 +33703,10 @@
           "footnoteDefs": 0,
           "bytes": 31527,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "de": {
           "path": "de/Technology/taiwan-ai-in-daily-life.md",
@@ -33504,8 +33721,10 @@
           "footnoteDefs": 0,
           "bytes": 19081,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         }
       }
     },
@@ -35133,10 +35352,10 @@
     },
     "Technology/AI發展.md": {
       "zh": {
-        "lastCommit": "8122fcac",
-        "lastModified": "2026-12-12T08:38:31+08:00",
-        "contentHash": "sha256:49975882338ddbc9",
-        "bodyHash": "sha256:93de4443bab7e9e6"
+        "lastCommit": "cb9b9dac",
+        "lastModified": "2026-12-12T11:09:10+08:00",
+        "contentHash": "sha256:a7c10594c7b6fcd2",
+        "bodyHash": "sha256:9bf66f1bef15c614"
       },
       "translations": {
         "en": {
@@ -35154,8 +35373,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 2,
+          "diffSummary": "+5 -2"
         },
         "ja": {
           "path": "ja/Technology/ai-development-in-taiwan.md",
@@ -35172,8 +35391,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 2,
+          "diffSummary": "+5 -2"
         },
         "ko": {
           "path": "ko/Technology/ai-development-in-taiwan.md",
@@ -35190,8 +35409,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 2,
+          "diffSummary": "+5 -2"
         },
         "es": {
           "path": "es/Technology/ai-development-in-taiwan.md",
@@ -35208,8 +35427,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 2,
+          "diffSummary": "+5 -2"
         },
         "fr": {
           "path": "fr/Technology/ai-development-in-taiwan.md",
@@ -35226,8 +35445,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 2,
+          "diffSummary": "+5 -2"
         },
         "vi": {
           "path": "vi/Technology/ai-development-in-taiwan.md",
@@ -35244,8 +35463,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 2,
+          "diffSummary": "+5 -2"
         },
         "id": {
           "path": "id/Technology/ai-development-in-taiwan.md",
@@ -35262,8 +35481,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 2,
+          "diffSummary": "+5 -2"
         },
         "pt": {
           "path": "pt/Technology/ai-development-in-taiwan.md",
@@ -35280,8 +35499,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 2,
+          "diffSummary": "+5 -2"
         },
         "hi": {
           "path": "hi/Technology/ai-development-in-taiwan.md",
@@ -35298,8 +35517,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 2,
+          "diffSummary": "+5 -2"
         },
         "ar": {
           "path": "ar/Technology/ai-development-in-taiwan.md",
@@ -35316,8 +35535,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 2,
+          "diffSummary": "+5 -2"
         },
         "ru": {
           "path": "ru/Technology/ai-development-in-taiwan.md",
@@ -35334,8 +35553,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 2,
+          "diffSummary": "+5 -2"
         },
         "de": {
           "path": "de/Technology/ai-development-in-taiwan.md",
@@ -35352,8 +35571,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 2,
+          "diffSummary": "+5 -2"
         }
       }
     },
@@ -37429,6 +37648,52 @@
         }
       }
     },
+    "Technology/ai-generated-video.md": {
+      "zh": {
+        "lastCommit": "6aa6fea7",
+        "lastModified": "2026-12-12T11:15:27+08:00",
+        "contentHash": "sha256:810268e5ecdb794a",
+        "bodyHash": "sha256:eb82b0332d1f4033"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Technology/台灣軟體產業發展.md": {
       "zh": {
         "lastCommit": "be13f045",
@@ -39022,11 +39287,11 @@
           "sourceContentHash": "sha256:53204fc8cdcc05a0",
           "sourceBodyHash": "sha256:308aaeecf6d9f871",
           "translatedAt": "2026-12-06T09:56:57.306745+00:00",
-          "translationLastCommit": "50a3ff39",
-          "translationLastModified": "2026-12-06T19:42:20+08:00",
+          "translationLastCommit": "803f70de",
+          "translationLastModified": "2026-12-12T11:18:21+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 60849,
+          "bytes": 60868,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -40361,10 +40626,10 @@
     },
     "Technology/台灣機器人產業.md": {
       "zh": {
-        "lastCommit": "b1a5fea0",
-        "lastModified": "2026-11-17T08:06:27+08:00",
-        "contentHash": "sha256:4702dd502f640592",
-        "bodyHash": "sha256:2025d0771f75493c"
+        "lastCommit": "072283df",
+        "lastModified": "2026-12-12T11:10:24+08:00",
+        "contentHash": "sha256:7d9e3ed7bc5b3423",
+        "bodyHash": "sha256:6adfd64fad6e1f30"
       },
       "translations": {
         "en": {
@@ -40380,8 +40645,10 @@
           "footnoteDefs": 10,
           "bytes": 20905,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Technology/taiwan-robotics-industry.md",
@@ -40396,8 +40663,10 @@
           "footnoteDefs": 10,
           "bytes": 23307,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Technology/taiwan-robotics-industry.md",
@@ -40412,8 +40681,10 @@
           "footnoteDefs": 10,
           "bytes": 21083,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Technology/taiwan-robotics-industry.md",
@@ -40428,8 +40699,10 @@
           "footnoteDefs": 10,
           "bytes": 22860,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Technology/taiwan-robotics-industry.md",
@@ -40444,8 +40717,10 @@
           "footnoteDefs": 10,
           "bytes": 22886,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Technology/taiwan-robotics-industry.md",
@@ -40460,8 +40735,10 @@
           "footnoteDefs": 10,
           "bytes": 26836,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Technology/taiwan-robotics-industry.md",
@@ -40476,8 +40753,10 @@
           "footnoteDefs": 10,
           "bytes": 19809,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Technology/taiwan-robotics-industry.md",
@@ -40492,8 +40771,10 @@
           "footnoteDefs": 10,
           "bytes": 21320,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Technology/taiwan-robotics-industry.md",
@@ -40508,8 +40789,10 @@
           "footnoteDefs": 10,
           "bytes": 43951,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Technology/taiwan-robotics-industry.md",
@@ -40524,8 +40807,10 @@
           "footnoteDefs": 10,
           "bytes": 29787,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Technology/taiwan-robotics-industry.md",
@@ -40540,8 +40825,10 @@
           "footnoteDefs": 10,
           "bytes": 33574,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Technology/taiwan-robotics-industry.md",
@@ -40556,8 +40843,10 @@
           "footnoteDefs": 10,
           "bytes": 22915,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -40874,11 +41163,11 @@
           "sourceContentHash": "sha256:d882a7c06037e89c",
           "sourceBodyHash": "sha256:abaef255e91e930b",
           "translatedAt": "2026-12-09T01:50:25.261008+00:00",
-          "translationLastCommit": "3f5ae1a1",
-          "translationLastModified": "2026-12-09T10:17:24+08:00",
+          "translationLastCommit": "1f76bd4d",
+          "translationLastModified": "2026-12-12T11:25:43+08:00",
           "inferred": false,
           "footnoteDefs": 23,
-          "bytes": 19536,
+          "bytes": 19557,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -41746,11 +42035,11 @@
           "sourceContentHash": "sha256:ddd002a147d6d0f3",
           "sourceBodyHash": "sha256:e76df226350c4a5f",
           "translatedAt": "2026-07-26T23:43:26+08:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "cc083adf",
+          "translationLastModified": "2026-12-12T11:18:29+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 35837,
+          "bytes": 35801,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -41804,8 +42093,8 @@
           "sourceContentHash": "sha256:f395cb57343c4ecf",
           "sourceBodyHash": "sha256:3e275e3c41071f38",
           "translatedAt": "2026-07-25T21:33:42+08:00",
-          "translationLastCommit": "7de7df6c",
-          "translationLastModified": "2026-12-08T15:00:21+08:00",
+          "translationLastCommit": "99132c7f",
+          "translationLastModified": "2026-12-12T11:34:01+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 29588,
@@ -41852,8 +42141,8 @@
           "sourceContentHash": "sha256:f395cb57343c4ecf",
           "sourceBodyHash": "sha256:3e275e3c41071f38",
           "translatedAt": "2026-07-25T21:33:44+08:00",
-          "translationLastCommit": "ca2ceca5",
-          "translationLastModified": "2026-10-10T23:40:35+08:00",
+          "translationLastCommit": "0fc56fec",
+          "translationLastModified": "2026-12-12T11:25:37+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 31830,
@@ -42352,11 +42641,11 @@
           "sourceContentHash": "sha256:b88e9dbdbb8fa20c",
           "sourceBodyHash": "sha256:c355aaf2378be217",
           "translatedAt": "2026-07-26T23:43:26+08:00",
-          "translationLastCommit": "952e5719",
-          "translationLastModified": "2026-12-05T02:43:56+08:00",
+          "translationLastCommit": "cc083adf",
+          "translationLastModified": "2026-12-12T11:18:29+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 38263,
+          "bytes": 38315,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -44834,8 +45123,8 @@
           "sourceContentHash": "sha256:ca7d305b697e0208",
           "sourceBodyHash": "sha256:cf34e01498525cb4",
           "translatedAt": "2026-12-11T22:27:13.146869+00:00",
-          "translationLastCommit": "736f54a7",
-          "translationLastModified": "2026-12-12T08:18:49+08:00",
+          "translationLastCommit": "56a28eab",
+          "translationLastModified": "2026-12-12T11:40:31+08:00",
           "inferred": false,
           "footnoteDefs": 55,
           "bytes": 84647,
@@ -47087,11 +47376,11 @@
           "sourceContentHash": "sha256:322922074ebc6f22",
           "sourceBodyHash": "sha256:532e9b8210a860d0",
           "translatedAt": "2026-11-03T22:57:59.925183+00:00",
-          "translationLastCommit": "e850f5d6",
-          "translationLastModified": "2026-11-04T08:28:54+08:00",
+          "translationLastCommit": "1381fdca",
+          "translationLastModified": "2026-12-12T11:21:16+08:00",
           "inferred": false,
           "footnoteDefs": 14,
-          "bytes": 31641,
+          "bytes": 31649,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -50319,11 +50608,11 @@
           "sourceContentHash": "sha256:c4bd59992f27e4d2",
           "sourceBodyHash": "sha256:61a341569aa8edad",
           "translatedAt": "2026-07-26T21:33:24+08:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "5651c9f9",
+          "translationLastModified": "2026-12-12T11:25:41+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 18212,
+          "bytes": 18224,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56899,11 +57188,11 @@
           "sourceContentHash": "sha256:ef6fab2f2ae48840",
           "sourceBodyHash": "sha256:6af77751f6cfb762",
           "translatedAt": "2026-07-25T04:46:07+08:00",
-          "translationLastCommit": "4eec3676",
-          "translationLastModified": "2026-12-07T23:23:57+08:00",
+          "translationLastCommit": "d7d7ac3d",
+          "translationLastModified": "2026-12-12T11:25:35+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 42197,
+          "bytes": 42224,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56931,11 +57220,11 @@
           "sourceContentHash": "sha256:ef6fab2f2ae48840",
           "sourceBodyHash": "sha256:6af77751f6cfb762",
           "translatedAt": "2026-07-25T04:46:08+08:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "99d640f6",
+          "translationLastModified": "2026-12-12T11:25:39+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 49420,
+          "bytes": 49440,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -62961,11 +63250,11 @@
           "sourceContentHash": "sha256:f828da7d0eb39776",
           "sourceBodyHash": "sha256:c0de350ac39dbee0",
           "translatedAt": "2026-07-25T21:33:42+08:00",
-          "translationLastCommit": "4eec3676",
-          "translationLastModified": "2026-12-07T23:23:57+08:00",
+          "translationLastCommit": "d7d7ac3d",
+          "translationLastModified": "2026-12-12T11:25:35+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 35695,
+          "bytes": 35740,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -66811,6 +67100,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Society/換中國身分證.md": {
+      "zh": {
+        "lastCommit": "b2cad92d",
+        "lastModified": "2026-12-12T11:40:31+08:00",
+        "contentHash": "sha256:40d974c188a6880a",
+        "bodyHash": "sha256:36398cdf8bf0434e"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -74975,11 +75310,11 @@
           "sourceContentHash": "sha256:944961172baec589",
           "sourceBodyHash": "sha256:a58d373686bc006c",
           "translatedAt": "2026-11-18T22:21:20.664389+00:00",
-          "translationLastCommit": "208f5394",
-          "translationLastModified": "2026-11-19T06:54:15+08:00",
+          "translationLastCommit": "0fc56fec",
+          "translationLastModified": "2026-12-12T11:25:37+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 46055,
+          "bytes": 46073,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -76527,11 +76862,11 @@
           "sourceContentHash": "sha256:314ea9aeacf65f74",
           "sourceBodyHash": "sha256:388eb831d18aa5ba",
           "translatedAt": "2026-10-20T08:59:41.121664+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "083a3c9b",
+          "translationLastModified": "2026-12-12T11:25:38+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 25197,
+          "bytes": 25207,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -81241,11 +81576,11 @@
           "sourceContentHash": "sha256:c3e60eb6650d8dfb",
           "sourceBodyHash": "sha256:260082957a9cf952",
           "translatedAt": "2026-07-26T05:17:37+08:00",
-          "translationLastCommit": "08d09ae0",
-          "translationLastModified": "2026-07-27T19:02:16+08:00",
+          "translationLastCommit": "803f70de",
+          "translationLastModified": "2026-12-12T11:18:21+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 43454,
+          "bytes": 43462,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -91951,11 +92286,11 @@
           "sourceContentHash": "sha256:dd1364c385fa1ba7",
           "sourceBodyHash": "sha256:2c84f1a45b32ba43",
           "translatedAt": "2026-09-26T17:04:40.673378+00:00",
-          "translationLastCommit": "a37cd932",
-          "translationLastModified": "2026-09-27T12:03:25+08:00",
+          "translationLastCommit": "0fc56fec",
+          "translationLastModified": "2026-12-12T11:25:37+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 48181,
+          "bytes": 48221,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -96517,11 +96852,11 @@
           "sourceContentHash": "sha256:f5827a0544e3df55",
           "sourceBodyHash": "sha256:c208c01efc93c70e",
           "translatedAt": "2026-11-18T13:00:42.622485+00:00",
-          "translationLastCommit": "f816f094",
-          "translationLastModified": "2026-11-18T22:10:38+08:00",
+          "translationLastCommit": "cc083adf",
+          "translationLastModified": "2026-12-12T11:18:29+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 61499,
+          "bytes": 61452,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -130679,11 +131014,11 @@
           "sourceContentHash": "sha256:9f1665215c6b5da8",
           "sourceBodyHash": "sha256:2885ebb0691722a3",
           "translatedAt": "2026-11-02T16:08:56.025119+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "030bf000",
+          "translationLastModified": "2026-12-12T11:18:46+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 19270,
+          "bytes": 19310,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -136467,8 +136802,8 @@
           "sourceContentHash": "sha256:c53d9ecd803bd8cd",
           "sourceBodyHash": "sha256:9fd756dd61905363",
           "translatedAt": "2026-11-27T05:07:48.729802+00:00",
-          "translationLastCommit": "8d203a38",
-          "translationLastModified": "2026-11-27T13:12:10+08:00",
+          "translationLastCommit": "56a28eab",
+          "translationLastModified": "2026-12-12T11:40:31+08:00",
           "inferred": false,
           "footnoteDefs": 6,
           "bytes": 14216,
@@ -138035,11 +138370,11 @@
           "sourceContentHash": "sha256:c7a690e21bd72631",
           "sourceBodyHash": "sha256:f379180b5e8bcecc",
           "translatedAt": "2026-11-04T21:35:11.620893+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "99132c7f",
+          "translationLastModified": "2026-12-12T11:34:01+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 20621,
+          "bytes": 20657,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -141765,8 +142100,8 @@
           "sourceContentHash": "sha256:2a7899aa5fbe66f0",
           "sourceBodyHash": "sha256:7f9bd688d1a76989",
           "translatedAt": "2026-11-27T03:36:35.033345+00:00",
-          "translationLastCommit": "3522823a",
-          "translationLastModified": "2026-11-27T12:32:10+08:00",
+          "translationLastCommit": "3118ef1b",
+          "translationLastModified": "2026-12-12T12:30:50+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 27078,
@@ -145775,19 +146110,84 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/ho-hsin-chun.md",
+          "translatedFrom": "People/何欣純.md",
+          "sourceCommitSha": "b6a5732629",
+          "sourceContentHash": "sha256:8dbc4fa99f8eeb68",
+          "sourceBodyHash": "sha256:553709de720034eb",
+          "translatedAt": "2026-12-12T05:00:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 21758,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/ho-hsin-chun.md",
+          "translatedFrom": "People/何欣純.md",
+          "sourceCommitSha": "b6a5732629",
+          "sourceContentHash": "sha256:8dbc4fa99f8eeb68",
+          "sourceBodyHash": "sha256:553709de720034eb",
+          "translatedAt": "2026-12-12T05:00:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 19771,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/ho-hsin-chun.md",
+          "translatedFrom": "People/何欣純.md",
+          "sourceCommitSha": "b6a5732629",
+          "sourceContentHash": "sha256:8dbc4fa99f8eeb68",
+          "sourceBodyHash": "sha256:553709de720034eb",
+          "translatedAt": "2026-12-12T05:00:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 22556,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/ho-hsin-chun.md",
+          "translatedFrom": "People/何欣純.md",
+          "sourceCommitSha": "b6a5732629",
+          "sourceContentHash": "sha256:8dbc4fa99f8eeb68",
+          "sourceBodyHash": "sha256:553709de720034eb",
+          "translatedAt": "2026-12-12T05:00:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 23785,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/ho-hsin-chun.md",
+          "translatedFrom": "People/何欣純.md",
+          "sourceCommitSha": "b6a5732629",
+          "sourceContentHash": "sha256:8dbc4fa99f8eeb68",
+          "sourceBodyHash": "sha256:553709de720034eb",
+          "translatedAt": "2026-12-12T05:00:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 21073,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -149581,11 +149981,11 @@
           "sourceContentHash": "sha256:a92f6a6b22257ffa",
           "sourceBodyHash": "sha256:3a5ef98d636f1bfa",
           "translatedAt": "2026-12-02T12:35:59.265842+00:00",
-          "translationLastCommit": "dd6b58b2",
-          "translationLastModified": "2026-12-02T20:53:54+08:00",
+          "translationLastCommit": "5651c9f9",
+          "translationLastModified": "2026-12-12T11:25:41+08:00",
           "inferred": false,
           "footnoteDefs": 34,
-          "bytes": 32991,
+          "bytes": 32993,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -158227,11 +158627,11 @@
           "sourceContentHash": "sha256:e7632bbdde015839",
           "sourceBodyHash": "sha256:e1150c885b006baf",
           "translatedAt": "2026-07-31T02:01:51+08:00",
-          "translationLastCommit": "db8c390c",
-          "translationLastModified": "2026-09-22T00:50:12+08:00",
+          "translationLastCommit": "99d640f6",
+          "translationLastModified": "2026-12-12T11:25:39+08:00",
           "inferred": false,
           "footnoteDefs": 65,
-          "bytes": 54459,
+          "bytes": 54479,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -176215,8 +176615,8 @@
           "sourceContentHash": "sha256:a3b67c4182d26ac8",
           "sourceBodyHash": "sha256:2b263b9afd2d2815",
           "translatedAt": "2026-09-12T15:46:45+08:00",
-          "translationLastCommit": "27f68905",
-          "translationLastModified": "2026-09-12T19:38:27+08:00",
+          "translationLastCommit": "56a28eab",
+          "translationLastModified": "2026-12-12T11:40:31+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 18404,
@@ -177427,8 +177827,8 @@
           "sourceContentHash": "sha256:74f73b542d15e4ba",
           "sourceBodyHash": "sha256:c5e18daca97dc004",
           "translatedAt": "2026-12-05T16:30:20.563490+00:00",
-          "translationLastCommit": "03c1630e",
-          "translationLastModified": "2026-12-06T01:12:10+08:00",
+          "translationLastCommit": "fbe7611a",
+          "translationLastModified": "2026-12-12T12:26:00+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 33916,
@@ -179651,8 +180051,8 @@
           "sourceContentHash": "sha256:a3c0087d1948201f",
           "sourceBodyHash": "sha256:1295ceb08f1d0dd4",
           "translatedAt": "2026-11-04T13:23:54.865974+00:00",
-          "translationLastCommit": "032efd3e",
-          "translationLastModified": "2026-11-04T22:54:53+08:00",
+          "translationLastCommit": "2f16fd1b",
+          "translationLastModified": "2026-12-12T11:14:41+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 18147,
@@ -182887,8 +183287,8 @@
           "sourceContentHash": "sha256:3584d0ee1c271870",
           "sourceBodyHash": "sha256:fc73e90b8bb78029",
           "translatedAt": "2026-09-12T21:26:36+08:00",
-          "translationLastCommit": "9ada9d24",
-          "translationLastModified": "2026-09-12T22:49:07+08:00",
+          "translationLastCommit": "56a28eab",
+          "translationLastModified": "2026-12-12T11:40:31+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 21499,
@@ -193035,11 +193435,11 @@
           "sourceContentHash": "sha256:91f467d8cc029b74",
           "sourceBodyHash": "sha256:1f92c860af97938e",
           "translatedAt": "2026-11-05T05:04:23.656535+00:00",
-          "translationLastCommit": "cb054b32",
-          "translationLastModified": "2026-11-05T13:20:32+08:00",
+          "translationLastCommit": "2bffad61",
+          "translationLastModified": "2026-12-12T11:18:55+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 15845,
+          "bytes": 15789,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -203088,6 +203488,52 @@
         }
       }
     },
+    "History/兩蔣國喪.md": {
+      "zh": {
+        "lastCommit": "92acc338",
+        "lastModified": "2026-12-12T11:40:29+08:00",
+        "contentHash": "sha256:b3e2934d836c7b37",
+        "bodyHash": "sha256:be944967b954e5d1"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "History/87水災.md": {
       "zh": {
         "lastCommit": "a007d05a",
@@ -204737,8 +205183,8 @@
           "sourceContentHash": "sha256:710244ec0149acd2",
           "sourceBodyHash": "sha256:4dc13793ac08242f",
           "translatedAt": "2026-11-19T00:25:50.713348+00:00",
-          "translationLastCommit": "7de7df6c",
-          "translationLastModified": "2026-12-08T15:00:21+08:00",
+          "translationLastCommit": "99132c7f",
+          "translationLastModified": "2026-12-12T11:34:01+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 24174,
@@ -206027,11 +206473,11 @@
           "sourceContentHash": "sha256:2d40b234aa9d9849",
           "sourceBodyHash": "sha256:dfa0735c6c25d7c4",
           "translatedAt": "2026-09-08T01:32:37.807880+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "99132c7f",
+          "translationLastModified": "2026-12-12T11:34:01+08:00",
           "inferred": false,
           "footnoteDefs": 27,
-          "bytes": 73021,
+          "bytes": 73069,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -207813,11 +208259,11 @@
           "sourceContentHash": "sha256:339ea6f63f12308d",
           "sourceBodyHash": "sha256:13a49441594ebd54",
           "translatedAt": "2026-07-26T05:17:36+08:00",
-          "translationLastCommit": "7d10aa2a",
-          "translationLastModified": "2026-12-07T20:33:08+08:00",
+          "translationLastCommit": "d7d7ac3d",
+          "translationLastModified": "2026-12-12T11:25:35+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 62383,
+          "bytes": 62392,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -207829,11 +208275,11 @@
           "sourceContentHash": "sha256:339ea6f63f12308d",
           "sourceBodyHash": "sha256:13a49441594ebd54",
           "translatedAt": "2026-07-26T13:23:36+08:00",
-          "translationLastCommit": "fdf07ba5",
-          "translationLastModified": "2026-12-08T20:42:29+08:00",
+          "translationLastCommit": "0971d1a7",
+          "translationLastModified": "2026-12-12T11:25:33+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 63650,
+          "bytes": 63687,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -207893,11 +208339,11 @@
           "sourceContentHash": "sha256:339ea6f63f12308d",
           "sourceBodyHash": "sha256:13a49441594ebd54",
           "translatedAt": "2026-07-26T13:23:38+08:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "1f76bd4d",
+          "translationLastModified": "2026-12-12T11:25:43+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 62628,
+          "bytes": 62743,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -223863,8 +224309,8 @@
           "sourceContentHash": "sha256:a9ec01947f1e86fd",
           "sourceBodyHash": "sha256:5921893fd25166ac",
           "translatedAt": "2026-11-05T07:22:17.532972+00:00",
-          "translationLastCommit": "6867d431",
-          "translationLastModified": "2026-11-05T16:10:11+08:00",
+          "translationLastCommit": "fbe7611a",
+          "translationLastModified": "2026-12-12T12:26:00+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 12355,
@@ -225277,8 +225723,8 @@
           "sourceContentHash": "sha256:db839f92e529ff89",
           "sourceBodyHash": "sha256:c4bebd764d922630",
           "translatedAt": "2026-12-12T05:00:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "24fba621",
+          "translationLastModified": "2026-12-12T11:59:00+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 26467,
@@ -226864,8 +227310,8 @@
           "sourceContentHash": "sha256:7cd741adb82e8c2f",
           "sourceBodyHash": "sha256:2e97e9085815c5e8",
           "translatedAt": "2026-08-09T15:02:41+08:00",
-          "translationLastCommit": "25ec53e7",
-          "translationLastModified": "2026-10-10T23:45:03+08:00",
+          "translationLastCommit": "fbe7611a",
+          "translationLastModified": "2026-12-12T12:26:00+08:00",
           "inferred": false,
           "footnoteDefs": 4,
           "bytes": 11772,
@@ -227050,11 +227496,11 @@
           "sourceContentHash": "sha256:1670373f1f6c3b4a",
           "sourceBodyHash": "sha256:e04eb558f9b5295b",
           "translatedAt": "2026-07-07T00:38:21+08:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "083a3c9b",
+          "translationLastModified": "2026-12-12T11:25:38+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 42693,
+          "bytes": 42735,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -227066,8 +227512,8 @@
           "sourceContentHash": "sha256:1670373f1f6c3b4a",
           "sourceBodyHash": "sha256:e04eb558f9b5295b",
           "translatedAt": "2026-07-07T02:28:52+08:00",
-          "translationLastCommit": "fdf07ba5",
-          "translationLastModified": "2026-12-08T20:42:29+08:00",
+          "translationLastCommit": "d7d7ac3d",
+          "translationLastModified": "2026-12-12T11:25:35+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 42643,
@@ -227082,11 +227528,11 @@
           "sourceContentHash": "sha256:1670373f1f6c3b4a",
           "sourceBodyHash": "sha256:e04eb558f9b5295b",
           "translatedAt": "2026-07-07T00:38:22+08:00",
-          "translationLastCommit": "7de7df6c",
-          "translationLastModified": "2026-12-08T15:00:21+08:00",
+          "translationLastCommit": "0971d1a7",
+          "translationLastModified": "2026-12-12T11:25:33+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 44266,
+          "bytes": 44276,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -227098,11 +227544,11 @@
           "sourceContentHash": "sha256:1670373f1f6c3b4a",
           "sourceBodyHash": "sha256:e04eb558f9b5295b",
           "translatedAt": "2026-07-08T00:38:52+08:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "a36d009f",
+          "translationLastModified": "2026-12-12T11:21:12+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 45181,
+          "bytes": 45201,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -227114,11 +227560,11 @@
           "sourceContentHash": "sha256:1670373f1f6c3b4a",
           "sourceBodyHash": "sha256:e04eb558f9b5295b",
           "translatedAt": "2026-07-07T00:38:22+08:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "0fc56fec",
+          "translationLastModified": "2026-12-12T11:25:37+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 49573,
+          "bytes": 49598,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -229910,8 +230356,8 @@
           "sourceContentHash": "sha256:675177be724b899f",
           "sourceBodyHash": "sha256:b49d2c25bf9e1e8b",
           "translatedAt": "2026-12-09T01:19:05.557646+00:00",
-          "translationLastCommit": "30157fa5",
-          "translationLastModified": "2026-12-09T10:06:43+08:00",
+          "translationLastCommit": "fbe7611a",
+          "translationLastModified": "2026-12-12T12:26:00+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 24145,
@@ -231824,11 +232270,11 @@
           "sourceContentHash": "sha256:2ffcb35d7f3de902",
           "sourceBodyHash": "sha256:b931a657eacbce86",
           "translatedAt": "2026-07-26T21:33:26+08:00",
-          "translationLastCommit": "1862bcff",
-          "translationLastModified": "2026-10-10T23:28:54+08:00",
+          "translationLastCommit": "aa459e8e",
+          "translationLastModified": "2026-12-12T11:18:40+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 40165,
+          "bytes": 40260,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -232536,11 +232982,11 @@
           "sourceContentHash": "sha256:158a36dc208ac1d9",
           "sourceBodyHash": "sha256:7e1fc8eb24498ac3",
           "translatedAt": "2026-07-25T21:33:42+08:00",
-          "translationLastCommit": "4eec3676",
-          "translationLastModified": "2026-12-07T23:23:57+08:00",
+          "translationLastCommit": "0971d1a7",
+          "translationLastModified": "2026-12-12T11:25:33+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 30114,
+          "bytes": 30122,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -232648,11 +233094,11 @@
           "sourceContentHash": "sha256:158a36dc208ac1d9",
           "sourceBodyHash": "sha256:7e1fc8eb24498ac3",
           "translatedAt": "2026-07-26T13:23:39+08:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "4f39d3b0",
+          "translationLastModified": "2026-12-12T11:25:46+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 43360,
+          "bytes": 43380,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -234152,11 +234598,11 @@
           "sourceContentHash": "sha256:d8ceca8d969bbb7a",
           "sourceBodyHash": "sha256:8d311f99ab1ace9b",
           "translatedAt": "2026-07-26T08:13:10+08:00",
-          "translationLastCommit": "7d10aa2a",
-          "translationLastModified": "2026-12-07T20:33:08+08:00",
+          "translationLastCommit": "0971d1a7",
+          "translationLastModified": "2026-12-12T11:25:33+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 40324,
+          "bytes": 40375,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -245918,11 +246364,11 @@
           "sourceContentHash": "sha256:92d21a8f6666e1c2",
           "sourceBodyHash": "sha256:036fefb83f0557fd",
           "translatedAt": "2026-11-05T08:26:08.809974+00:00",
-          "translationLastCommit": "28ef5db8",
-          "translationLastModified": "2026-11-05T16:32:47+08:00",
+          "translationLastCommit": "9c0fb10c",
+          "translationLastModified": "2026-12-12T11:25:45+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 12217,
+          "bytes": 12193,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -245998,11 +246444,11 @@
           "sourceContentHash": "sha256:92d21a8f6666e1c2",
           "sourceBodyHash": "sha256:036fefb83f0557fd",
           "translatedAt": "2026-11-05T08:23:46.184521+00:00",
-          "translationLastCommit": "fde94e3b",
-          "translationLastModified": "2026-11-05T17:50:32+08:00",
+          "translationLastCommit": "cc083adf",
+          "translationLastModified": "2026-12-12T11:18:29+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 16362,
+          "bytes": 16385,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
