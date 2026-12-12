@@ -16,8 +16,10 @@
       約 0.3–0.5 MB／天（gzip）。SC 自己只留 16 個月，日帳是之後唯一的原始紀錄。
   月彙總（git）  data/search-console/pages-YYYY-MM.json
       按文章歸戶（scripts/tools/lib/sc_urls.py）後的逐日點擊／曝光／排名，加上本月的
-      網址拆分（語言、別名、redirect、沒尾斜線、#錨點）與可疑流量旗標。一篇一行，
-      每天刷新只在行尾多一個數字，git 差異小。
+      網址拆分（語言、別名、redirect、沒尾斜線、#錨點）與可疑流量旗標。一篇一行。
+      當月檔每天刷新幾乎每一行都會變（逐日陣列多一格、月合計跟著變），等於整檔重寫：
+      12 月第 9 天到第 10 天 2,202 行裡變了 2,171 行。滿月約 1 MB；每日資料刷新本來
+      就重寫約 34 MB（articles.json 17 MB 等），這份的量級可忽略。
 
 用法:
   python3 scripts/tools/fetch-sc-pages.py                # 增量：補齊近 35 天缺的日子，重抓最後 2 個結算日
@@ -277,7 +279,7 @@ def build_month(month: str, days: list[dict], resolver) -> dict:
 
 
 def dump_rollup(rollup: dict) -> str:
-    """一篇一行的 JSON：每天刷新只在行尾多一個數字，git 差異小。"""
+    """一篇一行的 JSON：diff 時看得出是哪幾篇變了；不交給 prettier 展開（見 .prettierignore）。"""
     head = {k: v for k, v in rollup.items() if k != "pages"}
     lines = ["{"]
     for k, v in head.items():
@@ -389,10 +391,12 @@ def main(argv=None):
             return 1
 
     resolver = Resolver()
+    skipped = []
     for month in sorted(touched):
         status, rollup = write_month(out_dir, month, ledger_dir, resolver, force=a.force)
         if rollup is None:
-            print(f"   ⚠️  {month}: {status}", file=sys.stderr)
+            skipped.append(month)
+            print(f"⚠️  {month}: {status}", file=sys.stderr)
             continue
         size = rollup_path(out_dir, month).stat().st_size
         kinds = defaultdict(int)
@@ -401,6 +405,10 @@ def main(argv=None):
         print(f"✅ {rollup_path(out_dir, month).relative_to(REPO) if rollup_path(out_dir, month).is_relative_to(REPO) else rollup_path(out_dir, month)}"
               f"：{len(rollup['dates'])} 天、{kinds['article']} 篇文章＋{kinds['page']} 頁"
               f"＋{kinds['unresolved']} 個疑似 404；旗標 {len(rollup['flags'])}；{size / 1024:.0f} KB")
+    if skipped:
+        # 非零才會讓 fetch-sense-data.sh 的 [3c] 印出警告，不然 grep '^✅' 會把它吞掉
+        print(f"❌ {len(skipped)} 個月彙總沒有更新：{', '.join(skipped)}", file=sys.stderr)
+        return 3
     return 0
 
 

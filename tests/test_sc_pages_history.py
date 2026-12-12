@@ -151,3 +151,14 @@ def test_plan_dates(final_end, days, have, refetch, expect):
     else:
         assert got == expect
 
+
+def test_main_returns_nonzero_when_a_month_is_skipped(tmp_path, res, monkeypatch, capsys):
+    import sc_urls
+    monkeypatch.setattr(sc_urls, "Resolver", lambda: res)
+    led, out = tmp_path / "led", tmp_path / "out"
+    FP.write_day(led, _day("2026-12-01", DAY1))
+    FP.write_day(led, _day("2026-12-02", DAY2))
+    assert FP.main(["--rollup-only", "--ledger-dir", str(led), "--out-dir", str(out)]) == 0
+    (led / "2026-12-01.json.gz").unlink()
+    assert FP.main(["--rollup-only", "--ledger-dir", str(led), "--out-dir", str(out)]) == 3
+    assert "沒有更新" in capsys.readouterr().err
