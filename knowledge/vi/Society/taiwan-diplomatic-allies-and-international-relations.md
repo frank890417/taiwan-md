@@ -30,10 +30,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣邦交國與國際外交.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:94f577de93fb7be3'
-sourceBodyHash: 'sha256:355c426f46da113d'
-translatedAt: '2026-11-18T11:39:10.069421+00:00'
+sourceCommitSha: 'f7bc35f00d'
+sourceContentHash: 'sha256:257c7023229083a9'
+sourceBodyHash: 'sha256:c35f962a7ddb1dec'
+translatedAt: '2026-12-12T20:50:14.431309+00:00'
 ---
 
 # Ngoại giao quốc tế và các nước bang giao của Đài Loan: 12 nước bang giao, 113 cơ quan đại diện, miễn thị thực tại 177 quốc gia
@@ -270,28 +270,29 @@ Chừng nào còn duy trì 12 nước bang giao, lập luận này không thể 
 
 ```
 12             113            177
-nước bang giao  cơ quan đại diện  nhập cảnh miễn thị thực
+Nước bang giao  Cơ quan đại diện  Số quốc gia/vùng lãnh thổ
+                                có thể nhập cảnh bằng hộ chiếu
 ```
 
 12 quốc gia công nhận chính phủ Trung Hoa Dân Quốc (Đài Loan) là "chính phủ hợp pháp của Trung Quốc"[^16].
-113 cơ quan đại diện trên thế giới đại diện cho Đài Loan xử lý nghiệp vụ thực tế[^34].
-177 quốc gia và vùng lãnh thổ không công nhận Trung Hoa Dân Quốc, nhưng cho phép công dân Đài Loan nhập cảnh miễn thị thực, thị thực tại cửa khẩu hoặc thị thực điện tử[^37].
+113 cơ quan đại diện đang thay mặt Đài Loan xử lý các nghiệp vụ thực tế trên thế giới[^34].
+177 quốc gia và vùng lãnh thổ cho phép công dân Đài Loan nhập cảnh miễn thị thực, cấp thị thực tại cửa khẩu hoặc thị thực điện tử, trong đó đại đa số không có quan hệ bang giao với Trung Hoa Dân Quốc[^37].
 
-Nghị viện châu Âu 432 phiếu thuận thông qua nghị quyết phản đối 2758[^3]. Khi Thái Anh Văn rời nhiệm tháng 5 năm 2024, nước bang giao 12; sau khi rời nhiệm tháng 10 được mời thăm Nghị viện châu Âu. Bonnie Glaser từng nói sự phụ thuộc vào TSMC đã có một khoảnh khắc. Mark Lambert từng nói 2758 không đề cập đến Đài Loan.
+Nghị quyết 2758 đã được Nghị viện châu Âu thông qua với 432 phiếu thuận và 275 phiếu chống[^3]. Khi bà Thái Anh Văn (Tsai Ing-wen) rời nhiệm sở vào tháng 5 năm 2024, số nước bang giao là 12; sau khi từ nhiệm, bà đã nhận lời mời thăm Nghị viện châu Âu vào tháng 10. Bonnie Glaser từng nói rằng sự phụ thuộc vào TSMC đã có một khoảnh khắc nhất định. Mark Lambert cũng từng khẳng định Nghị quyết 2758 không hề nhắc đến Đài Loan.
 
-Những việc này xảy ra cùng lúc. Không có một đường nào gọi là "vị thế quốc tế của Đài Loan".
+Những sự việc này đang diễn ra đồng thời. Không tồn tại một khái niệm nào gọi là "vị thế quốc tế của Đài Loan".
 
-Nếu có, thứ đó không phải là 12, cũng không phải 113, cũng không phải 177, cũng không phải 90% hay 30%.
+Nếu có, thì thứ đó không phải là con số 12, cũng không phải 113, không phải 177, cũng chẳng phải 90% hay 30%.
 
-Đó là khoảng cách giữa những con số này.
+Nó chính là khoảng cách giữa những con số này.
 
 **Đọc thêm**:
 
-- [Quốc phòng và hiện đại hóa quân sự Đài Loan](/vi/society/taiwan-defense-modernization) — Khi nước bang giao chỉ còn 12, tự vệ quân sự là trụ cột khác duy trì "không phải 0"
-- [Khủng hoảng Biển Đài và phát triển quan hệ hai bên bờ](/vi/history/taiwan-strait-crises-and-cross-strait-relations) — Ba lần khủng hoảng như thế nào định hình sự cô lập ngoại giao và lo ngại an ninh của Đài Loan
-- [TSMC](/vi/economy/tsmc) — Cơ sở vật chất của Khiên silic và sự mong manh cấu trúc của nó
-- [Trác Vinh Thái](/vi/people/cho-jung-tai) — Quỹ đạo thuế quan Mỹ-Đài 2026 32→20→15% + người điều phối nội các cho chuyến thăm Eswatini của Lại Thanh Đức
-- [Đài Loan và Eswatini](/vi/society/taiwan-eswatini-relations) — Mảnh đất duy nhất tại châu Phi trong 12 nước bang giao, từ ngày thiết lập quan hệ ngoại giao cùng nhau năm 1968 đến chuyến thăm 2026 của Lại Thanh Đức, câu chuyện trọn vẹn 58 năm
+- [Quốc phòng và hiện đại hóa quân sự Đài Loan](/vi/society/taiwan-defense-modernization) — Khi chỉ còn 12 nước bang giao, tự vệ quân sự là một trụ cột khác để duy trì trạng thái "không phải bằng 0"
+- [Khủng hoảng eo biển Đài Loan và sự phát triển quan hệ hai bờ](/vi/history/taiwan-strait-crises-and-cross-strait-relations) — Ba cuộc khủng hoảng đã định hình sự cô lập ngoại giao và nỗi lo ngại an ninh của Đài Loan như thế nào
+- [TSMC](/vi/economy/tsmc) — Cơ sở vật chất của "lá chắn silicon" và sự mong manh mang tính cấu trúc của nó
+- [Trác Vinh Thái (Zhuo Rongtai)](/vi/people/cho-jung-tai) — Lộ trình thuế quan Mỹ-Đài từ 32% $\rightarrow$ 20% $\rightarrow$ 15% năm 2026 + Điều phối viên nội các trong chuyến thăm của Lại Thanh Đức tới Swaziland
+- [Đài Loan và Swaziland](/vi/society/taiwan-eswatini-relations) — Câu chuyện trọn vẹn suốt 58 năm từ khi thiết lập quan hệ ngoại giao cùng ngày vào năm 1968 cho đến chuyến thăm của Lại Thanh Đức vào năm 2026, khi châu Phi chỉ còn lại một mảnh trong số 12 nước bang giao
 
 ## Tài liệu tham khảo
 

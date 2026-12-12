@@ -24,10 +24,10 @@ imageCredit: '台灣人工智慧學校官方'
 imageLicense: 'Fair use editorial commentary on AIA founder portrait'
 imageSource: 'https://aiacademy.tw/swc/'
 translatedFrom: 'Technology/台灣人工智慧學校.md'
-sourceCommitSha: 'e291b98c6'
-sourceContentHash: 'sha256:f80d5de0dc1467d4'
-sourceBodyHash: 'sha256:5ac3c1dc79dee79a'
-translatedAt: '2026-10-03T23:46:27.822924+00:00'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:1921113ac2ad17ec'
+sourceBodyHash: 'sha256:bdeff04caa42531e'
+translatedAt: '2026-12-12T20:37:22.005841+00:00'
 ---
 
 # Trường Trí tuệ Nhân tạo Đài Loan: Cuộc gọi chưa hoàn thành và mười nghìn kỹ sư AI
@@ -279,28 +279,28 @@ Thái Minh Thuận đã được tạp chí _Kinh tế Nhân sự_ trao giải "
 
 Từ năm 2018 đến 2026, AIA đã trải qua tám năm. Còn Trần Thăng Vĩ chỉ có ba năm.
 
-## Khóa học chưa được thực hiện
+## Bài học chưa kịp hoàn thành
 
-Cuộc điện thoại ngày 27 tháng 3 năm 2020 đã không có ai nghe trọn vẹn toàn bộ ý tưởng.
+Cuộc gọi điện ngày 27 tháng 3 năm 2020 không ai nghe trọn vẹn toàn bộ thiết tưởng.
 
-Hai ngày sau, Trần Thăng Vĩ ngã bệnh. Mười ba ngày sau ông qua đời. Khóa học lập trình miễn phí cho mọi người mà ông muốn mở đã không được thực hiện.
+Hai ngày sau Trần Thăng Vĩ ngã bệnh. 13 ngày sau qua đời. Khóa học lập trình miễn phí cho toàn dân mà ông muốn mở chưa kịp thành hiện thực.
 
-Nhưng vào tháng 5 năm 2024, số lượng cựu sinh viên AIA vượt mốc một vạn người. Trong buổi họp báo của phóng viên Thái Minh Thuận, người ta không cần phải nhắc lại câu nói mà Trần Thăng Vĩ thường nhắc đến: "Muốn thế giới nhìn thấy Đài Loan, hãy nghĩ đến AI". Trong sáu năm qua, câu nói này đã được hàng vạn kỹ sư ghi vào hồ sơ công ty công nghệ Đài Loan.
+Nhưng vào tháng 5 năm 2024, số lượng cựu sinh viên AIA đã vượt mốc một vạn người. Tại buổi họp báo, Thái Minh Thuận không cần phải nhắc lại câu nói "Muốn để thế giới nhìn thấy Đài Loan, hãy nghĩ đến AI" mà Trần Thăng Vĩ thường treo miệng. Sáu năm qua, câu nói đó đã được hơn vạn kỹ sư ghi vào hồ sơ năng lực của ngành công nghệ Đài Loan.
 
-AIA đã phát triển từ các khóa huấn luyện chuyên sâu toàn thời gian kéo dài 12 tuần với học phí NT$48,000, chuyển sang các khóa ngắn hạn LLM kéo dài 3 ngày 21 giờ với học phí NT$17,000. Từ một tập đoàn công nghệ hàng đầu đến sự phổ cập trong ngành. Từ một ngôi trường đến một dây chuyền sản xuất nhân tài.
+AIA đã đi từ khóa tập trung toàn ngày 12 tuần giá NT$48.000, đến khóa ngắn LLM 3 ngày 21 giờ giá NT$17.000. Từ đào tạo lãnh đạo kỹ thuật đến phổ cập cho ngành công nghiệp. Từ một trường học đến một dây chuyền nhân tài.
 
-"Khóa học lập trình miễn phí cho mọi người" mà Trần Thăng Vĩ mong muốn đã không được thực hiện. Nhưng điều khác mà ông khao khát – "không còn ai bị tụt lại phía sau vì thiếu nhân tài AI" – thì đã hoàn thành một nửa.
+"Khóa học lập trình miễn phí cho toàn dân" mà Trần Thăng Vĩ mong muốn chưa thành hiện thực. Nhưng điều khác ông khao khát — "không còn ai bị tụt hậu vì không tìm thấy nhân tài AI" — đã hoàn thành một nửa.
 
-Cuộc điện thoại chưa trọn vẹn đó đã để lại một hoài bão dang dở, cùng với mười nghìn người từng ngồi trong giảng đường của AIA.
+Cuộc gọi chưa dứt câu ấy để lại một志向 chưa trọn vẹn, và một vạn người từng ngồi trong lớp học AIA.
 
 ---
 
-**Đọc thêm**:
+**Đọc thêm**：
 
-- [Sự trỗi dậy của quốc gia AI: Phát triển và chiến lược tương lai của Trí tuệ nhân tạo Đài Loan](/vi/technology/ai-development-in-taiwan) — Bức tranh toàn cảnh về cơ cấu chính sách AI, bố cục ngành công nghiệp, năm lĩnh vực chiến lược và hợp tác quốc tế của Đài Loan.
-- [Cuộc sống AI tại Đài Loan](/vi/technology/taiwan-ai-in-daily-life) — Ứng dụng thực tiễn của AI trong các bối cảnh hàng ngày như cửa hàng tiện lợi, bệnh viện, nông trại, lớp học ở Đài Loan.
-- [Ngành công nghiệp bán dẫn](/vi/technology/taiwan-semiconductor-industry) — Các kỹ sư AI được AIA đào tạo trong tám năm đã quay trở lại hệ sinh thái ICT sẵn có của cường quốc bán dẫn.
-- [Tại sao Đài Loan cần kho tri thức của riêng mình](/vi/about/why-taiwan-needs-its-own-knowledge-base) — Hiệu trưởng Thái Minh Thuận cho biết tỷ lệ dữ liệu bản địa của Đài Loan trên thế giới chỉ dưới 0,1%, bài viết này định lượng khoảng trống đó và thảo luận ai nên ghi lại phiên bản.
+- [Sự trỗi dậy của quốc đảo AI: Kiến trúc chính sách trí tuệ nhân tạo Đài Loan](/vi/technology/ai-development-in-taiwan) — Kiến trúc chính sách AI Đài Loan, bố cục ngành, năm lĩnh vực chiến lược và sự hợp tác quốc tế trong một bản tường thuật toàn cảnh
+- [AI trong đời thường Đài Loan](/vi/technology/taiwan-ai-in-daily-life) — Thực tiễn triển khai AI tại các cảnh đời thường Đài Loan: cửa hàng tiện lợi, bệnh viện, ruộng lúa, phòng học
+- [Ngành bán dẫn](/vi/technology/taiwan-semiconductor-industry) — Kỹ sư AI do AIA đào tạo tám năm như thế nào nối lại chuỗi giá trị ICT sẵn có của cường quốc bán dẫn
+- [Tại sao Đài Loan cần kho tri thức riêng](/vi/about/why-taiwan-needs-its-own-knowledge-base) — Giám đốc điều hành Thái Minh Thuận cho biết dữ liệu bản địa Đài Loan chiếm dưới 0,1% trên mạng internet, bài viết định lượng khoảng trống đó và bàn ai nên viết nên phiên bản ấy
 
 ## Nguồn hình ảnh
 

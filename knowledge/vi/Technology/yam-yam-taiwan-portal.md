@@ -1,14 +1,15 @@
 ---
-title: 'Yam: Từ vụ án Độc Đài Hội đến "Tiểu Yam Bé Bỏng", lý tưởng và sự tan vỡ của một công cụ tìm kiếm bản địa'
-description: 'Năm 1994, Trần Chính Nhiên cùng nhóm thanh niên hoạt động xã hội thành lập Yam (蕃薯藤), tạo ra mạng thông tin toàn cầu và công cụ tìm kiếm tiếng Hoa đầu tiên tại Đài Loan, và khắc sâu vào ký ức thế hệ bằng "Tiểu Yam Bé Bỏng". Tuy nhiên, đối mặt với bong bóng internet và sự cạnh tranh của các gã khổng lồ quốc tế, lý tưởng bắt nguồn từ sự quan tâm xã hội này cuối cùng đã thất bại trước thực tế thương mại và rút lui lặng lẽ vào năm 2006. Đây không chỉ là một lát cắt về sự phát triển mạng tại Đài Loan mà còn là cuộc đối thoại sâu sắc giữa lý tưởng và thực tế kinh doanh.'
+title: 'Yam: Từ vụ án Hội độc lập Đài Loan đến Tiểu Phiên Thư Bảo Bảo, lý tưởng và sự tan vỡ của một công cụ tìm kiếm bản địa'
+description: 'Năm 1994, Trần Chính Nhiên cùng một nhóm thanh niên hoạt động xã hội đã thành lập Yam, xây dựng mạng World Wide Web đầu tiên tại Đài Loan cùng công cụ tìm kiếm tiếng Hoa, đồng thời khắc sâu vào ký ức của các thế hệ thông qua hình ảnh "Tiểu Phiên Thư Bảo Bảo". Tuy nhiên, trước sự bùng nổ của bong bóng internet và sự cạnh tranh từ các gã khổng lồ quốc tế, lý tưởng bắt nguồn từ sự quan tâm xã hội này cuối cùng vẫn không thể chống lại thực tế thương mại và phải rời khỏi thị trường vào năm 2006. Đây không chỉ là hình ảnh thu nhỏ của sự phát triển Internet tại Đài Loan, mà còn là một cuộc đối thoại sâu sắc giữa lý tưởng và thực tế kinh doanh.'
 date: 2026-07-02
 category: 'Technology'
 tags:
   [
     'Yam',
-    'công cụ tìm kiếm',
-    'Tiểu Yam Bé Bỏng',
-    'lịch sử mạng Đài Loan',
+    'Yam',
+    'Công cụ tìm kiếm',
+    'Tiểu Phiên Thư Bảo Bảo',
+    'Lịch sử Internet Đài Loan',
     'Trần Chính Nhiên',
   ]
 subcategory: '數位與網路'
@@ -20,23 +21,32 @@ readingTime: 10
 relatedDiary: ['2026-07-05-175844-pr-sweep']
 curation: 'incubating'
 translatedFrom: 'Technology/蕃薯藤.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:a165c276f6d4407a'
-sourceBodyHash: 'sha256:8a57bfe7379ce603'
-translatedAt: '2026-09-22T17:40:43+08:00'
+sourceCommitSha: '8bbc795791'
+sourceContentHash: 'sha256:bf0733f8a9b9e04f'
+sourceBodyHash: 'sha256:61a7ee5afe99cbe0'
+translatedAt: '2026-12-12T21:10:11.873409+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Năm 1994, Trần Chính Nhiên, một cựu sinh viên khoa Xã hội Đại học Đài Loan từng bị bắt vì "vụ án Độc Đài", đã cùng các cộng sự thành lập Yam (蕃薯藤), mạng thông tin toàn cầu và công cụ tìm kiếm tiếng Hoa đầu tiên tại Đài Loan. Lý tưởng này, bắt nguồn từ sự quan tâm xã hội, đã khắc sâu vào ký ức tuổi thơ của vô số học sinh lớp bảy và tám qua "Tiểu Yam Bé Bỏng". Tuy nhiên, đối mặt với bong bóng internet năm 2000 và sự cạnh tranh của các gã khổng lồ quốc tế, tham vọng tiên phong mạng bản địa này cuối cùng đã rút lui lặng lẽ vào năm 2006. Sự hưng suy của nó không chỉ là một lát cắt về sự phát triển mạng tại Đài Loan mà còn là cuộc đối thoại sâu sắc giữa lý tưởng và thực tế kinh doanh.
 
-## I. Năm 1991: Từ cơn bão chính trị "Vụ án Độc Đài" đến mầm mống lý tưởng mạng
+## I. Năm 1991: Từ cơn bão chính trị của "Vụ án Độc Đài Hội" đến mầm mống của lý tưởng mạng
 
-Ngày 9 tháng 5 năm 1991, xã hội Đài Loan đang trong giai đoạn nhạy cảm sau khi dỡ bỏ chế độ quân sự. Các nhân viên phòng chống của Cục Điều tra đã bám sát họ như hình với bóng. Sáng sớm, một đội người xông vào nơi ở của Trần Chính Nhiên và bắt giữ anh cùng ba thanh niên khác với danh nghĩa "phần tử phản loạn độc lập Đài Loan" [^1]. Nhóm thanh niên này, bao gồm cả Trần Chính Nhiên, đã bị cuốn vào cơn bão chính trị được gọi là "trào lưu Độc Đài Hội" [^2][^1] chỉ vì họ từng đến Nhật Bản thăm tác giả cuốn _Lịch sử bốn trăm năm của người Đài Loan_ (史明), và hỗ trợ "Hội độc lập Đài Loan" làm tài liệu tuyên truyền [^2]. Trần Chính Nhiên, tốt nghiệp khoa Xã hội Đại học Đài Loan vào năm 1981, vừa trở về từ Mỹ sau khi bỏ học tiến sĩ, tràn đầy nhiệt huyết cống hiến cho cuộc cải cách dân chủ Đài Loan [^3]. Anh tin sâu sắc rằng văn hóa là yếu tố quyết định cơ bản nhất của sự biến đổi xã hội. Sau khi trở về nước, anh thành lập trung tâm tài liệu văn hóa "Vô Hoa Quả", chuyên thu thập và sắp xếp tư liệu lịch sử Đài Loan, nhưng điều này cũng gieo mầm cho việc bị giám sát, khiến anh trở thành một "phần tử bất đồng" dưới chế độ độc tài [^1][^3].
+Ngày 9 tháng 5 năm 1991, xã hội Đài Loan đang trong giai đoạn nhạy cảm sau khi bãi bỏ thiết quân luật, các nhân viên điều tra và phòng chống của Cục Điều tra luôn theo sát mọi hoạt động. Vào một buổi sáng sớm, một nhóm người đã xông vào nơi ở của Trần Chính Nhiên (Chen Zheng-ran), bắt giữ ông cùng ba thanh niên khác với danh nghĩa "phần tử phản loạn độc lập Đài Loan"[^1]. Nhóm thanh niên này, bao gồm cả Trần Chính Nhiên, chỉ vì từng đến Nhật Bản thăm tác giả cuốn 《Lịch sử 400 năm của người Đài Loan》 Sử Minh (Shi Ming), và hỗ trợ "Hội Độc lập Đài Loan" sản xuất các tài liệu tuyên truyền, đã bị cuốn vào cơn bão chính trị mà lịch sử gọi là "Phong trào sinh viên Độc Đài Hội"[^2][^1]. Vào thời điểm đó, Trần Chính Nhiên, người tốt nghiệp khoa Xã hội học Đại học Quốc gia Đài Loan năm 1981, vừa từ Mỹ trở về sau khi từ bỏ bằng tiến sĩ, mang trong mình nhiệt huyết dấn thân vào công cuộc cải cách dân chủ tại Đài Loan[^3]. Ông tin tưởng sâu sắc rằng văn hóa là yếu tố quyết định căn bản nhất cho sự biến đổi xã hội, nên sau khi về nước đã thành lập Trung tâm Tư liệu Văn hóa "Vô Hoa Quả" (Fig), nỗ lực thu thập và chỉnh lý các tư liệu lịch sử Đài Loan, nhưng cũng chính vì vậy mà ông đã đặt nền móng cho việc bị đưa vào tầm ngắm của cơ quan điều tra, trở thành một "phần tử bất đồng chính kiến" dưới chế độ uy quyền[^1][^3].
 
-Mặc dù vụ bắt giữ chỉ kéo dài chín ngày, nó đã làm hỏng ổ cứng tư liệu lịch sử Đài Loan mà Trần Chính Nhiên dày công biên soạn trong quá trình thẩm vấn, để lại vết thương lòng sâu sắc [^1]. Nhớ lại trải nghiệm này, Trần Chính Nhiên từng nói: "Nhìn lại bây giờ thật nực cười, chỉ có thể nói đó là sản phẩm của một thời đại, đại diện cho sự không yên tâm của chế độ độc tài bảo thủ đối với tự do tư tưởng, còn chúng tôi chỉ là những diễn viên tạm thời bị đẩy lên sân khấu mà thậm chí chưa nhận được thù lao." [^3] Tuy nhiên, trải nghiệm này đã không dập tắt ngọn lửa nhiệt huyết cải cách xã hội của anh.
+Dù cuộc bắt giữ này chỉ kéo dài chín ngày, nhưng nó đã khiến ổ cứng chứa các tư liệu lịch sử Đài Loan mà Trần Chính Nhiên dày công xây dựng bị hư hỏng trong quá trình thẩm vấn, để lại một vết thương lòng sâu sắc[^1]. Hồi tưởng về trải nghiệm này, Trần Chính Nhiên từng chia sẻ: "Giờ nhìn lại thấy thật nực cười, chỉ có thể nói đó là sản phẩm của một thời đại, đại diện cho sự bất an của chế độ uy quyền bảo thủ đối với sự tự do và cởi mở về tư tưởng; còn chúng tôi chỉ là những diễn viên tạm thời bị đẩy lên sân khấu, thậm chí còn chẳng nhận được đồng cát-xê nào."[^3] Tuy nhiên, trải nghiệm này không hề dập tắt được nhiệt huyết cải cách xã hội trong ông.
 
-Năm 1993, khi người bạn thân Tiêu Cảnh Đăng (蕭景燈) cho anh xem trang web và giải thích khái niệm mạng, ánh mắt Trần Chính Nhiên lại tràn đầy hy vọng. Anh đã nhìn thấy mạng sẽ gây ra một cuộc cách mạng truyền thông và thông tin liên lạc. Dựa trên tầm nhìn và sự quan tâm xã hội này, anh cùng Tiêu Cảnh Đăng, Ngô Tuấn Hưng (吳俊興) và những người khác đã thuyết phục Quỹ Văn hóa Xã hội để đồng thành lập "Mạng thông tin văn hóa xã hội Đài Loan" vào năm 1994. Đây không chỉ là người đứng sau mạng thông tin toàn cầu (WWW) đầu tiên tại Đài Loan mà còn đặt nền móng cho Yam sau này [^1][^3].
+Năm 1993, khi người bạn thân Tiêu Cảnh Đăng (Xiao Jing-deng) cho ông xem một trang web và giải thích về khái niệm Internet, ánh mắt của Trần Chính Nhiên lại tràn đầy hy vọng. Ông dự đoán rằng mạng Internet sẽ kích nổ một cuộc cách mạng về truyền thông và viễn thông. Dựa trên tầm nhìn và sự quan tâm đến xã hội này, ông cùng với Tiêu Cảnh Đăng, Ngô Tuấn Hưng (Wu Jun-xing) và những người khác đã thuyết phục Quỹ Khai Phá Văn Giáo (Kavok Foundation), cùng thành lập "Mạng Thông tin Văn hóa Xã hội Đài Loan" vào năm 1994. Đây không chỉ là đơn vị đứng sau thúc đẩy mạng toàn cầu (WWW) đầu tiên tại Đài Loan, mà còn đặt nền móng cho sự ra đời của Yam (蕃薯藤) sau này[^1][^3].
 
-Cuối năm 1994, "Yam" (蕃薯藤) chính thức ra mắt. Cách đặt tên của nó chứa đựng ý nghĩa bản địa sâu sắc: _Bản_ (蕃薯 - củ sắn/khoai mì) tượng trưng cho vùng đất Đài Loan, còn _Đằng_ (藤) ngụ ý sự lan rộng và phát triển, phù hợp với tinh thần "củ sắn không sợ đất mục, chỉ mong cành lá truyền đời" [^3]. Ban đầu, Yam mang tính chất "truyền giáo" và công ích đậm nét, nhằm quảng bá kiến thức mạng và tích cực hỗ trợ các tổ chức hoạt động xã hội phổ biến thông tin, ví dụ như ra mắt chuyên đề "Hai Hai Tám", "Ngày Lao Động", v.v., cố gắng giới thiệu các phong trào cải cách xã hội trong và ngoài nước đến cư dân mạng Đài Loan [^1][^3].
+Cuối năm 1994, "Yam" (蕃薯藤 - Phiên âm: Phiên Thử Đằng) chính thức lên sóng. Cái tên này chứa đựng ý nghĩa bản địa sâu sắc của Đài Loan: "Phiên thử" (khoai lang) tượng trưng cho mảnh đất Đài Loan, còn "Đằng" (dây leo) ngụ ý sự lan tỏa và phát triển mạnh mẽ, ứng với tinh thần "Khoai lang chẳng sợ mục dưới lòng đất, chỉ cầu cành lá truyền đời sau"[^3]. Trong giai đoạn đầu, Yam mang đậm tính chất "truyền giáo" và công ích, nhằm mục đích phổ biến kiến thức về mạng, đồng thời tích cực hỗ trợ các tổ chức phong trào xã hội truyền bá thông tin, ví dụ như tung ra các chuyên đề về "Sự kiện 228", "Ngày Quốc tế Lao động", v.v., nhằm giới thiệu các phong trào cải cách xã hội trong và ngoài nước tới cộng đồng mạng Đài Loan[^1][^3].
+
+```tw-timeline
+1991 | Vụ án Độc Đài Hội: Trần Chính Nhiên bị bắt vì đến thăm Sử Minh, ổ cứng tư liệu lịch sử bị hư hỏng.
+1993 | Khởi nguồn Internet: Tiêu Cảnh Đăng trình diễn trang web, Trần Chính Nhiên nhìn thấy tiềm năng của mạng.
+1994 | Yam chính thức lên sóng: Mạng Thông tin Văn hóa Xã hội Đài Loan được thành lập, Yam chính thức hoạt động.
+Nguồn: Tạp chí Alumni Đại học Quốc gia Đài Loan, Báo Thương mại điện tử
+```
+
+📝 Ghi chú của người giám tuyển: Sự ra đời của Yam không chỉ là một bước đột phá về công nghệ, mà còn là điểm giao thoa giữa các phong trào xã hội và tư tưởng tự do hóa thông tin tại Đài Loan thời bấy giờ. Nguồn gốc của nó cắm rễ sâu hơn nhiều so với những gì mọi người tưởng tượng, gắn liền với sự quan tâm dành cho mảnh đất này, thậm chí liên kết chặt chẽ với trải nghiệm chính trị cá nhân của những người sáng lập.
 
 ## II. Thời hoàng kim của công cụ tìm kiếm và ký ức tuổi thơ với "Tiểu Yam Bé Bỏng"
 
@@ -58,23 +68,23 @@ Tuy nhiên, cảnh đẹp không kéo dài. Sau năm 2000, làn sóng bong bóng
 
 📝 Ghi chú biên tập viên: Sự chuyển đổi thương mại hóa của Yam là điều tất yếu trong lịch sử phát triển mạng tại Đài Loan, nhưng nó cũng làm nổi bật sự mong manh của chủ nghĩa lý tưởng trên thị trường vốn. Sự kiên trì "người Hoa tự khai phá thế hệ mạng" khi nhìn lại càng trở nên bi tráng. Sự kiên trì này, thoạt nhìn là lòng tự tôn dân tộc, nhưng cũng có thể là mấu chốt khiến họ bỏ lỡ sự chuyển đổi chiến lược.
 
-## IV. Rút lui lặng lẽ: Giao điểm của lý tưởng và thực tế
+## IV. Rời khỏi sân chơi trong lặng lẽ: Sự giao thoa giữa lý tưởng và thực tại
 
-Dưới tác động của bong bóng internet, Yam phải đối mặt với những thách thức nghiêm trọng. Năm 2001, Yam đã quyết định tách hoạt động thương mại điện tử dẫn đầu ra, nhưng PChome lại trở thành trang web thương mại điện tử lớn nhất Đài Loan hai năm sau, và Yam một lần nữa bỏ lỡ cơ hội quan trọng [^1]. Cuối cùng, dưới áp lực cạnh tranh thương mại, Yam tuyên bố vào tháng 8 năm 2006 sẽ bán hoạt động trang cổng thông tin của mình với giá 290 triệu Đài tệ cho Webs-TV [^4][^1][^6][^7][^8].
+Dưới tác động của bong bóng dot-com, Yam (蕃薯藤) đã phải đối mặt với những thách thức nghiêm trọng. Vào năm 2001, Yam từng quyết định tách mảng kinh doanh thương mại điện tử hàng đầu của mình ra, nhưng hai năm sau đó, PChome lại trở thành trang web thương mại điện tử lớn nhất Đài Loan, khiến Yam một lần nữa bỏ lỡ cơ hội then chốt[^1]. Cuối cùng, dưới áp lực cạnh tranh thương mại, vào tháng 8 năm 2006, Yam đã thông báo bán mảng kinh doanh cổng thông tin của mình cho Webs-TV với giá NT$290 triệu[^4][^1][^6][^7][^8].
 
-Giao dịch này đã gây chấn động ngành công nghiệp mạng lúc bấy giờ. Yam, từng có giá trị thị trường lên tới 8,12 tỷ Đài tệ, đã mất gần 7,8 tỷ Đài tệ trong vòng sáu năm [^1].
+Thương vụ này đã gây chấn động giới công nghệ mạng thời bấy giờ. Yam, đơn vị từng có giá trị vốn hóa lên tới NT$8,12 tỷ, đã bị bốc hơi gần NT$7,8 tỷ giá trị vốn hóa chỉ trong vòng vỏn vẹn sáu năm[^1].
 
 ```tw-stat
-Biến động giá trị thị trường của Yam: Khoảng cách lớn giữa lý tưởng và thực tế
-8,12 tỷ | Giá trị thị trường cao nhất của Yam (năm 2000)
+Biến động giá trị vốn hóa của Yam: Khoảng cách lớn giữa lý tưởng và thực tại
+8,12 tỷ | Giá trị vốn hóa cao nhất của Yam (năm 2000)
 290 triệu | Giá bán của Yam (năm 2006)
-7,83 tỷ | Số tiền giá trị bị hao hụt
-Nguồn: Tạp chí Thương mại điện tử
+7,83 tỷ | Số tiền vốn hóa bị bốc hơi
+Nguồn: Thương báo Thương mại điện tử
 ```
 
-Đối với Trần Chính Nhiên, đây chắc chắn là một quyết định khó khăn. Anh đã kiên trì ủng hộ sự phát triển mạng do người Hoa dẫn dắt và từ chối việc sáp nhập của Yahoo, nhưng cuối cùng vẫn không chống lại được thực tế thương mại. Một số nhà bình luận chỉ ra rằng, có lẽ chính tính cách quan tâm xã hội của Trần Chính Nhiên đã khiến anh bỏ qua logic kinh doanh rằng một doanh nghiệp phải mạnh lên trước thì mới có đủ sức quan tâm đến người yếu thế [^1].
+Đối với Trần Chính Nhiên (Chen Cheng-ran), đây chắc chắn là một quyết định khó khăn. Ông từng kiên trì với quan điểm để người Hoa dẫn dắt sự phát triển của mạng internet và từ chối các thương vụ thâu tóm từ Yahoo, nhưng cuối cùng vẫn không thể chiến thắng được thực tế thương mại. Có ý kiến nhận định rằng, có lẽ chính tính cách luôn quan tâm đến các vấn đề xã hội của Trần Chính Nhiên đã khiến ông bỏ qua logic kinh doanh rằng: doanh nghiệp phải lớn mạnh trước thì mới có đủ thực lực để quan tâm đến những nhóm yếu thế trong xã hội[^1].
 
-Sự rút lui lặng lẽ của Yam đánh dấu sự kết thúc của một kỷ nguyên mạng tại Đài Loan. Nó không chỉ là câu chuyện hưng suy của một công cụ tìm kiếm hay trang cổng thông tin, mà còn là lát cắt về quá trình chuyển đổi từ giai đoạn đầu đầy lý tưởng và tính công ích sang cạnh tranh thương mại của mạng tại Đài Loan. Mặc dù Yam không còn là xu hướng thị trường, nhưng vị thế tiên phong của nó trong lịch sử phát triển mạng Đài Loan, cùng với ký ức ấm áp về "Tiểu Yam Bé Bỏng" trong lòng nhiều người, sẽ mãi tồn tại.
+Sự rút lui đầy tiếc nuối của Yam đã đánh dấu sự kết thúc của một kỷ nguyên mạng tại Đài Loan. Đây không chỉ là câu chuyện về sự hưng thịnh và suy vong của một công cụ tìm kiếm hay một cổng thông tin, mà còn là hình ảnh thu nhỏ của quá trình chuyển đổi từ giai đoạn sơ khai đầy lý tưởng và mang tính công ích sang giai đoạn cạnh tranh thương mại hóa của mạng internet Đài Loan. Dù Yam không còn là cái tên chủ lưu trên thị trường, nhưng vị thế người tiên phong trong lịch sử phát triển mạng tại Đài Loan, cùng ký ức ấm áp về "Tiểu Phiên Thư Bảo Bảo" (Little Yam Baby) trong lòng nhiều người sẽ vẫn luôn tồn tại.
 
 ## V. Ý nghĩa lịch sử và di sản văn hóa của Yam
 
