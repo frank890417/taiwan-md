@@ -14,16 +14,20 @@ etymology:
 usage:
   example: 我追蹤了那個插畫家的 IG，他每次更新我都不想錯過。
 
-notes: '讀者 2026-12-11 回報（issue #2246、#2247）：「關注名人動態」「追蹤後續發展」在台灣一直並存。查證結果：《重編國語辭典修訂本》「關注」釋為「關心注意」，沒有地區標記；「追蹤」第三義是「探尋或關注人事物的蹤跡或訊息」，例句「在網路上追蹤藝人的動向」。社群平台 follow 的繁體中文譯法各家不一：噗浪現行介面把 Follow 譯成「關注」、Following 譯成「關注中」，但 2009 年存檔的介面以「朋友／粉絲」區分雙向與單向，「關注」哪一年進入噗浪介面還沒找到原始畫面；Facebook 的 follow 功能 2011 年 9 月以「訂閱」推出，2012 年 12 月英文改名 Follow，Meta 現行繁中說明寫「追蹤者」；X（原 Twitter）繁中說明寫「跟隨」「取消跟隨」。台灣科技媒體 2010 到 2012 年寫 Facebook 這個功能，先後用過「追蹤訂閱」「訂閱」「關注」。新浪微博 2009 年 8 月內測，介面用「關注」。這一條的歸類待重新判定。'
+notes: '讀者 2026-12-11 回報（issue #2246、#2247）：「關注名人動態」「追蹤後續發展」在台灣一直並存。查證結果：《重編國語辭典修訂本》「關注」釋為「關心注意」，沒有地區標記；「追蹤」第三義是「探尋或關注人事物的蹤跡或訊息」，例句「在網路上追蹤藝人的動向」。社群平台 follow 的繁體中文譯法各家不一：Meta 繁中說明頁寫 Facebook、Instagram 的「追蹤」「取消追蹤」，同一頁也把「關注」用在「關注您重視的公益理念」這個本義上；X（原 Twitter）繁中說明寫「跟隨中」「取消跟隨」；噗浪（Plurk）現行繁中介面把 Follow 譯成「關注」、Following 譯成「關注中」，但同一份介面字串裡還留著一句「取消追踨」，2009 年台灣的噗浪教學文也用「追蹤」「取消追蹤」描述朋友與粉絲，噗浪哪一年改用「關注」沒有查到。Facebook 的 follow 功能 2011 年 9 月以「訂閱」推出，2012 年 12 月英文改名 Follow。台灣科技媒體也不統一：數位時代 2010 年寫 Facebook 測試中的「追蹤訂閱機制」與 Twitter 的「跟隨(follow)」，2011 年寫「訂閱」按鍵，2012 年把 Facebook 讓用戶在 App 內追看朋友動態的 follow 動作寫成「關注(follow)」。新浪微博 2009 年 8 月內測，平台上 follow 叫「關注」、follower 叫「粉絲」。這一條的歸類待重新判定。'
 sources:
   - 'google-sheets-crowdsource'
   - 'https://dict.revised.moe.edu.tw/dictView.jsp?ID=73865（《重編國語辭典修訂本》關注）'
   - 'https://dict.revised.moe.edu.tw/dictView.jsp?ID=119107（《重編國語辭典修訂本》追蹤，第三義）'
-  - 'https://www.bnext.com.tw/article/15974/BN-ARTICLE-15974（數位時代 2010-09-03：Facebook「追蹤訂閱機制」、Twitter「跟隨」）'
-  - 'https://www.bnext.com.tw/article/20112/BN-ARTICLE-20112（數位時代 2011-09-15：Facebook「訂閱」按鍵）'
-  - 'https://www.bnext.com.tw/article/23752/BN-ARTICLE-23752（數位時代 2012-06-29：Facebook 的「關注(follow)」選項）'
-  - 'https://techcrunch.com/2012/12/05/facebook-changes-name-of-subscribe-feature-to-follow-so-people-understand-its-just-like-twitter/（Subscribe 改名 Follow）'
+  - 'https://www.meta.com/zh-tw/safety/topics/safety-basics/tools/stay-safe/（Meta 繁中說明：Facebook、Instagram 的追蹤與取消追蹤）'
   - 'https://help.x.com/zh-tw/using-x/blocking-and-unblocking-accounts（X 繁中說明：跟隨中、取消跟隨）'
+  - 'https://koc.com.tw/?p=458（電腦王阿達 2009-11-17〈噗浪十大專業術語〉：朋友與粉絲、取消追蹤）'
+  - 'https://blog.udn.com/rufu90229/3629838（2009 年噗浪入門文：朋友互相追蹤、粉絲單向追蹤）'
+  - 'https://www.bnext.com.tw/article/15974/BN-ARTICLE-15974（數位時代 2010-09-03：Facebook 追蹤訂閱機制測試、Twitter 的跟隨）'
+  - 'https://www.bnext.com.tw/article/20112/BN-ARTICLE-20112（數位時代 2011-09-15：Facebook 訂閱按鍵）'
+  - 'https://www.bnext.com.tw/article/23752/BN-ARTICLE-23752（數位時代 2012-06-29：Facebook App 內的關注(follow)動作）'
+  - 'https://techcrunch.com/2012/12/05/facebook-changes-name-of-subscribe-feature-to-follow-so-people-understand-its-just-like-twitter/（Subscribe 改名 Follow）'
+  - 'https://zh.wikipedia.org/zh-tw/新浪微博（2009 年 8 月內測；關注與粉絲）'
   - 'https://github.com/frank890417/taiwan-md/issues/2247（讀者整理的各平台譯法）'
 
 added: '2026-03-31'
