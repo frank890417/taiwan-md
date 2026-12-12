@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T10:12:33+08:00",
-    "zhCommitHead": "50be45db2d",
+    "lastUpdated": "2026-12-12T11:05:53+08:00",
+    "zhCommitHead": "67a5bf566f",
     "totalZh": 1237,
     "activeLanguages": [
       "en",
@@ -20,58 +20,58 @@
     "summary": {
       "en": {
         "total_zh": 1237,
-        "fresh": 1203,
+        "fresh": 1204,
         "stale": 7,
         "metadata_stale": 6,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1237,
-        "fresh": 1204,
+        "fresh": 1206,
         "stale": 6,
         "metadata_stale": 8,
-        "missing": 19,
+        "missing": 17,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1237,
-        "fresh": 1203,
+        "fresh": 1205,
         "stale": 9,
         "metadata_stale": 5,
-        "missing": 20,
+        "missing": 18,
         "orphan": 0
       },
       "es": {
         "total_zh": 1237,
-        "fresh": 1200,
+        "fresh": 1201,
         "stale": 13,
         "metadata_stale": 4,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1237,
-        "fresh": 1203,
+        "fresh": 1204,
         "stale": 8,
         "metadata_stale": 5,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1237,
-        "fresh": 1203,
+        "fresh": 1204,
         "stale": 12,
         "metadata_stale": 2,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       },
       "id": {
         "total_zh": 1237,
-        "fresh": 1198,
+        "fresh": 1199,
         "stale": 11,
         "metadata_stale": 8,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       },
       "pt": {
@@ -84,18 +84,18 @@
       },
       "hi": {
         "total_zh": 1237,
-        "fresh": 1191,
+        "fresh": 1193,
         "stale": 19,
         "metadata_stale": 6,
-        "missing": 21,
+        "missing": 19,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1237,
-        "fresh": 1206,
+        "fresh": 1207,
         "stale": 8,
         "metadata_stale": 3,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       },
       "ru": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1237,
-        "fresh": 1152,
+        "fresh": 1153,
         "stale": 30,
         "metadata_stale": 36,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       }
     },
@@ -7012,13 +7012,52 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Music/accusefive.md",
+          "translatedFrom": "Music/告五人.md",
+          "sourceCommitSha": "3817e688cc",
+          "sourceContentHash": "sha256:36d4c7fa9627c9d9",
+          "sourceBodyHash": "sha256:a5a74f34ed409b98",
+          "translatedAt": "2026-12-12T05:00:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 27208,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Music/accusefive.md",
+          "translatedFrom": "Music/告五人.md",
+          "sourceCommitSha": "3817e688cc",
+          "sourceContentHash": "sha256:36d4c7fa9627c9d9",
+          "sourceBodyHash": "sha256:a5a74f34ed409b98",
+          "translatedAt": "2026-12-12T05:00:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 31762,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Music/accusefive.md",
+          "translatedFrom": "Music/告五人.md",
+          "sourceCommitSha": "3817e688cc",
+          "sourceContentHash": "sha256:36d4c7fa9627c9d9",
+          "sourceBodyHash": "sha256:a5a74f34ed409b98",
+          "translatedAt": "2026-12-12T05:00:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 27308,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -7027,7 +7066,20 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Music/accusefive.md",
+          "translatedFrom": "Music/告五人.md",
+          "sourceCommitSha": "3817e688cc",
+          "sourceContentHash": "sha256:36d4c7fa9627c9d9",
+          "sourceBodyHash": "sha256:a5a74f34ed409b98",
+          "translatedAt": "2026-12-12T02:32:06.611768+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 33091,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -7036,16 +7088,55 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Music/accusefive.md",
+          "translatedFrom": "Music/告五人.md",
+          "sourceCommitSha": "3817e688cc",
+          "sourceContentHash": "sha256:36d4c7fa9627c9d9",
+          "sourceBodyHash": "sha256:a5a74f34ed409b98",
+          "translatedAt": "2026-12-12T05:00:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 54311,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Music/accusefive.md",
+          "translatedFrom": "Music/告五人.md",
+          "sourceCommitSha": "3817e688cc",
+          "sourceContentHash": "sha256:36d4c7fa9627c9d9",
+          "sourceBodyHash": "sha256:a5a74f34ed409b98",
+          "translatedAt": "2026-12-12T05:00:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 39386,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Music/accusefive.md",
+          "translatedFrom": "Music/告五人.md",
+          "sourceCommitSha": "3817e688cc",
+          "sourceContentHash": "sha256:36d4c7fa9627c9d9",
+          "sourceBodyHash": "sha256:a5a74f34ed409b98",
+          "translatedAt": "2026-12-12T05:00:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 26969,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -19611,8 +19702,8 @@
           "sourceContentHash": "sha256:6146fbbdaf4d5e40",
           "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
           "translatedAt": "2026-12-12T05:00:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "67a5bf56",
+          "translationLastModified": "2026-12-12T10:12:34+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 31924,
@@ -19688,7 +19779,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Economy/bafang-dumpling.md",
+          "translatedFrom": "Economy/八方雲集.md",
+          "sourceCommitSha": "bc631cc9fa",
+          "sourceContentHash": "sha256:6146fbbdaf4d5e40",
+          "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
+          "translatedAt": "2026-12-12T01:58:05.153693+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 70523,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Economy/bafang-dumpling.md",
@@ -22387,8 +22491,8 @@
           "sourceContentHash": "sha256:0ec65a464dbd930b",
           "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
           "translatedAt": "2026-12-12T05:00:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "67a5bf56",
+          "translationLastModified": "2026-12-12T10:12:34+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 29696,
@@ -27666,22 +27770,87 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Technology/ai-privacy-and-personal-data.md",
+          "translatedFrom": "Technology/AI隱私與個資.md",
+          "sourceCommitSha": "b976322a23",
+          "sourceContentHash": "sha256:958855c23981637a",
+          "sourceBodyHash": "sha256:f258299135c7883b",
+          "translatedAt": "2026-12-12T05:00:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 26568,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Technology/ai-privacy-and-personal-data.md",
+          "translatedFrom": "Technology/AI隱私與個資.md",
+          "sourceCommitSha": "b976322a23",
+          "sourceContentHash": "sha256:958855c23981637a",
+          "sourceBodyHash": "sha256:f258299135c7883b",
+          "translatedAt": "2026-12-12T05:00:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 27345,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Technology/ai-privacy-and-personal-data.md",
+          "translatedFrom": "Technology/AI隱私與個資.md",
+          "sourceCommitSha": "b976322a23",
+          "sourceContentHash": "sha256:958855c23981637a",
+          "sourceBodyHash": "sha256:f258299135c7883b",
+          "translatedAt": "2026-12-12T05:00:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 26405,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Technology/ai-privacy-and-personal-data.md",
+          "translatedFrom": "Technology/AI隱私與個資.md",
+          "sourceCommitSha": "b976322a23",
+          "sourceContentHash": "sha256:958855c23981637a",
+          "sourceBodyHash": "sha256:f258299135c7883b",
+          "translatedAt": "2026-12-12T05:00:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 29383,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Technology/ai-privacy-and-personal-data.md",
+          "translatedFrom": "Technology/AI隱私與個資.md",
+          "sourceCommitSha": "b976322a23",
+          "sourceContentHash": "sha256:958855c23981637a",
+          "sourceBodyHash": "sha256:f258299135c7883b",
+          "translatedAt": "2026-12-12T05:00:25+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 27178,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
