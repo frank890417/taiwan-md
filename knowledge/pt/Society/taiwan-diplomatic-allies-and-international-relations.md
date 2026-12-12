@@ -30,10 +30,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣邦交國與國際外交.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:94f577de93fb7be3'
-sourceBodyHash: 'sha256:355c426f46da113d'
-translatedAt: '2026-11-18T13:14:27.791865+00:00'
+sourceCommitSha: 'f7bc35f00d'
+sourceContentHash: 'sha256:257c7023229083a9'
+sourceBodyHash: 'sha256:c35f962a7ddb1dec'
+translatedAt: '2026-12-12T19:35:44.259599+00:00'
 ---
 
 # Aliados diplomáticos e diplomacia internacional de Taiwan: 12 aliados, 113 representações e acesso sem visto a 177 países
@@ -270,30 +270,29 @@ Enquanto Taiwan mantiver 12 aliados, esse argumento não se sustenta. O signific
 
 ```
 12             113            177
-Países com     Representações   Países onde
-relações       no exterior      o passaporte
-diplomáticas                       permite entrar
+Aliados        Missões no     Países/regiões
+diplomáticos   exterior       com isenção de visto
 ```
 
-12 países reconhecem o governo da República da China (Taiwan) como o "governo legítimo da China"[^16].
-113 representações no mundo representam Taiwan lidando com assuntos práticos[^34].
-177 países e territórios não reconhecem a República da China, mas permitem que cidadãos taiwaneses entrem sem visto, com visto na chegada ou com visto eletrônico[^37].
+12 países reconhecem o governo da República da China (Taiwan) como o "governo legítimo da China" [^16].
+113 missões representam Taiwan ao redor do mundo, lidando com assuntos práticos [^34].
+177 países e regiões permitem a entrada de cidadãos taiwaneses por meio de isenção de visto, visto na chegada ou visto eletrônico, sendo que a grande maioria não possui relações diplomáticas com a República da China (Taiwan) [^37].
 
-O Parlamento Europeu aprovou a resolução contra a 2758 com 432 votos a favor[^3]. Quando Tsai Ing-wen deixou o cargo em maio de 2024, os países com relações diplomáticas eram 12; após deixar o cargo, em outubro, foi convidada a visitar o Parlamento Europeu. Bonnie Glaser disse que a dependência da TSMC teve um momento. Mark Lambert disse que a 2758 não menciona Taiwan.
+O Parlamento Europeu aprovou a resolução contra a 2758 com 432 votos a favor e 275 contra [^3]. Quando Tsai Ing-wen deixou o cargo em maio de 2024, havia 12 aliados diplomáticos; em outubro, após deixar o mandato, ela foi convidada para visitar o Parlamento Europeu. Bonnie Glaser mencionou que houve um momento de dependência da TSMC. Mark Lambert afirmou que a Resolução 2758 não menciona Taiwan.
 
-Essas coisas acontecem simultaneamente. Não existe uma coisa chamada "status internacional de Taiwan".
+Essas coisas acontecem simultaneamente. Não existe uma única linha chamada "o status internacional de Taiwan".
 
-Se existisse, essa coisa não seria 12, nem 113, nem 177, nem 90% ou 30%.
+Se existisse, esse algo não seria o 12, nem o 113, nem o 177, nem 90% ou 30%.
 
 É a distância entre esses números.
 
-**Leitura complementar**:
+**Leitura adicional**:
 
-- [Defesa e modernização militar de Taiwan](/pt/society/taiwan-defense-modernization) — Quando os países com relações diplomáticas restam 12, a autodefesa militar é o outro pilar para manter "não é 0"
-- [Crises no Estreito de Taiwan e desenvolvimento das relações entre os dois lados do estreito](/pt/history/taiwan-strait-crises-and-cross-strait-relations) — Como três crises moldaram o isolamento diplomático e a ansiedade de segurança de Taiwan
-- [TSMC](/pt/economy/tsmc) — A base material do escudo de silício e sua fragilidade estrutural
-- [Cho Jung-tai](/pt/people/cho-jung-tai) — Trajetória da tarifa EUA-Taiwan 32→20→15% em 2026 + coordenador do gabinete para a visita de Lai Ching-te a Essuatíni
-- [Taiwan e Essuatíni](/pt/society/taiwan-eswatini-relations) — O único bloco africano remanescente entre os 12 países com relações diplomáticas, a história completa de 58 anos desde o estabelecimento de relações no mesmo dia em 1968 até a visita de Lai Ching-te em 2026
+- [Defesa de Taiwan e modernização militar](/pt/society/taiwan-defense-modernization) — Quando restam apenas 12 aliados diplomáticos, a autodefesa militar é outro pilar para manter o status de "não ser zero"
+- [Crise no Estreito de Taiwan e o desenvolvimento das relações entre os dois lados do estreito](/pt/history/taiwan-strait-crises-and-cross-strait-relations) — Como três crises moldaram o isolamento diplomático e a ansiedade de segurança de Taiwan
+- [TSMC](/pt/economy/tsmc) — A base material do "escudo de silício" e sua vulnerabilidade estrutural
+- [Zhuo Rongtai](/pt/people/cho-jung-tai) — A trajetória das tarifas EUA-Taiwan de 32% → 20% → 15% em 2026 + o coordenador de gabinete da visita de Lai Ching-te a Essuatíni
+- [Taiwan e Essuatíni](/pt/society/taiwan-eswatini-relations) — Dos 12 aliados diplomáticos, apenas um resta na África; a história completa de 58 anos, desde o estabelecimento de relações no mesmo dia em 1968 até a visita de Lai Ching-te em 2026
 
 ## Referências
 
