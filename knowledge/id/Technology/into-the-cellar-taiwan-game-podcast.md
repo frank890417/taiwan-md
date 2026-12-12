@@ -108,7 +108,7 @@ Pada November 2003, Bahamut meluncurkan forum Web asli "Hala District", menghapu
 
 Pada Maret 2025, jumlah anggota Bahamut melampaui 6 juta. [^19]
 
-Data Desember 2024 dari SimilarWeb menunjukkan bahwa Bahamut adalah situs web dengan lalu lintas kelima terbesar di seluruh Taiwan, dan peringkat pertama untuk kategori permainan. Pengguna aktif harian sekitar 1,5 juta, dengan浏览量 harian 25 juta. Pendapatan tahun 2022 sekitar 300 juta NTD. [^20]
+Data Desember 2024 dari SimilarWeb menunjukkan bahwa Bahamut adalah situs web dengan lalu lintas kelima terbesar di seluruh Taiwan, dan peringkat pertama untuk kategori permainan. Pengguna aktif harian sekitar 1,5 juta, dengan tayangan halaman harian 25 juta. Pendapatan tahun 2022 sekitar 300 juta NTD. [^20]
 
 GNN Bahamut telah mengumpulkan banyak berita permainan, dengan kontribusi pemain yang signifikan. [^21] Struktur ini menjelaskan logika inti Bahamut: konten utama diproduksi oleh komunitas, perusahaan hanya bertanggung jawab untuk mempertahankan infrastruktur dasar.
 
@@ -146,7 +146,7 @@ Metode berubah. Semangat "ada seseorang yang meletakkan jawaban di sini untuk An
 - [Sejarah Migrasi Komunitas Daring Taiwan](/id/technology/taiwan-online-community-migration) — Dari BBS ke Threads, sejarah perpindahan platform komunitas orang Taiwan
 - [Semangat Sumber Terbuka Taiwan](/id/technology/taiwan-open-source-spirit) — Sekelompok orang Taiwan lainnya "menggunakan cinta untuk menghasilkan listrik"
 - [PTT PiTiTi](/id/technology/ptt-bulletin-board-system) — BBS tertua di Taiwan, produk sezaman dengan Bahamut
-- [Pedang Kembar Da Yu](/id/technology/softstar-twin-classics) — Sumber启蒙 emosional permainan PC Taiwan sezaman
+- [Pedang Kembar Da Yu](/id/technology/softstar-twin-classics) — Sumber pencerahan emosional permainan PC Taiwan sezaman
 - [Momen Gila Pemain Taiwan](/id/technology/taiwan-gamers-wildest-moments) — Histeria kolektif pemain generasi Cellar/Gamebase/Bahamut
 
 ---

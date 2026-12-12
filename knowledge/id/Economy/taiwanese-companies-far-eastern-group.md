@@ -74,7 +74,7 @@ Setiap kali memasuki industri baru, Far Eastern Group dapat dengan cepat membang
 
 ### Filosofi Penamaan: Melihat Logika Operasional dari "Ya Tung"
 
-Pada tahun 1969, Far Eastern Textile dan Asia Cement berinvestasi bersama mendirikan "Far Eastern Chemical Fiber" (亞東化學纖維), mengambil satu karakter dari masing-masing untuk menamainya "Ya Tung" (亚东). Pada tahun yang sama, didirikan Far Eastern Institute of Technology (sekarang Far Eastern University of Science and Technology).
+Pada tahun 1969, Far Eastern Textile dan Asia Cement berinvestasi bersama mendirikan "Far Eastern Chemical Fiber" (亞東化學纖維), mengambil satu karakter dari masing-masing untuk menamainya "Ya Tung" (亞東). Pada tahun yang sama, didirikan Far Eastern Institute of Technology (sekarang Far Eastern University of Science and Technology).
 
 Aturan penamaan ini mencerminkan logika operasional unik Far Eastern Group: membangun efek sinergi antar industri melalui kepemilikan silang dan investasi bersama. "Ya Tung" bukan hanya nama, melainkan model bisnis integrasi vertikal.
 
@@ -108,7 +108,7 @@ Pada 30 November, Hsu Hsi-tung mengeluarkan pernyataan: menentang kemerdekaan Ta
 
 Menurut analisis BBC, di balik peristiwa ini ada logika ganda:
 
-**Logika Politik**: Menciptakan efek jera, memengaruhi donasi politik Taiwan dan arus dana DPP. Data Dewan Pengawas (监察院) menunjukkan bahwa Far Eastern Group berdonasi kepada kedua kubu biru dan hijau dalam pemilihan umum 2020, dengan sumbangan terbesar sebesar NT$10 juta kepada Han Kuo-yu (韓國瑜), serta berdonasi kepada sekitar 40 kandidat legislator biru dan hijau.
+**Logika Politik**: Menciptakan efek jera, memengaruhi donasi politik Taiwan dan arus dana DPP. Data Dewan Pengawas (監察院) menunjukkan bahwa Far Eastern Group berdonasi kepada kedua kubu biru dan hijau dalam pemilihan umum 2020, dengan sumbangan terbesar sebesar NT$10 juta kepada Han Kuo-yu (韓國瑜), serta berdonasi kepada sekitar 40 kandidat legislator biru dan hijau.
 
 **Logika Ekonomi**: Peningkatan industri Tiongkok Daratan, tidak lagi membutuhkan manufaktur tradisional yang tinggi polusi dan tinggi konsumsi energi. Pengusaha Taiwan berubah dari "mitra yang disambut" menjadi "objek yang perlu dieliminasi".
 
@@ -176,7 +176,7 @@ Semen, tekstil, petrokimia, ini semua adalah manufaktur tradisional yang didefin
 
 Ambil Asia Cement sebagai contoh, ia tidak lagi hanya menjual semen, tetapi menyediakan "solusi konstruksi". Melalui sensor IoT, pelanggan dapat memantau perubahan kekuatan beton secara real-time; melalui algoritma AI, dapat memprediksi campuran dan kondisi perawatan terbaik; melalui teknologi blockchain, dapat melacak sumber dan kualitas setiap batch semen.
 
-Transformasi ini bukan mengikuti tren, melainkan kebutuhan bertahan hidup. Saat kapasitas semen Tiongkok Daratan berlebih, pasar baru Asia Tenggara bangkit, industri tradisional Taiwan hanya memiliki dua jalan:要么 dieliminasi,要么 beralih ke layanan bernilai tambah tinggi. Far Eastern Group memilih yang kedua.
+Transformasi ini bukan mengikuti tren, melainkan kebutuhan bertahan hidup. Saat kapasitas semen Tiongkok Daratan berlebih, pasar baru Asia Tenggara bangkit, industri tradisional Taiwan hanya memiliki dua jalan: tersingkir atau beralih ke layanan bernilai tambah tinggi. Far Eastern Group memilih yang kedua.
 
 ### Modernisasi Tata Kelola Keluarga
 

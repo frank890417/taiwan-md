@@ -62,7 +62,7 @@ Artikel ini ingin memulai dari pematang sawah ini. Karena dalam pandangan ini, t
 
 Waktu eksploitasi Han di Dataran Lanyang adalah 16 tahun lebih awal daripada pengakuan resmi pemerintah Dinasti Qing.
 
-Pada tahun 1796 (Tahun Pertama Jiaqing), Wu Sha dari Zhangpu带领 sekitar seribu imigran dari Zhangzhou, Quanzhou, dan Guangdong mendarat di Pelabuhan Wushi, Toucheung, melangkah pertama kali untuk eksploitasi besar-besaran Han di Dataran Lanyang[^5]. ⚠️ Mengenai jalur masuk (darat vs laut Pelabuhan Wushi), sumber primer tidak secara langsung mengonfirmasi satu versi, sebagian besar literatur mengambil versi mendarat di Pelabuhan Wushi.
+Pada tahun 1796 (Tahun Pertama Jiaqing), Wu Sha dari Zhangpu memimpin sekitar seribu imigran dari Zhangzhou, Quanzhou, dan Guangdong mendarat di Pelabuhan Wushi, Toucheung, melangkah pertama kali untuk eksploitasi besar-besaran Han di Dataran Lanyang[^5]. ⚠️ Mengenai jalur masuk (darat vs laut Pelabuhan Wushi), sumber primer tidak secara langsung mengonfirmasi satu versi, sebagian besar literatur mengambil versi mendarat di Pelabuhan Wushi.
 
 Dataran Lanyang awalnya tidak kosong. Suku Kavalan (Kavalan) telah hidup di sini selama ribuan tahun. Kelompok Puyuma, bahasa Austronesia Kavalan, bergantung pada gunung dan laut, pemukiman melintasi seluruh dataran alluvial[^6].
 
@@ -143,13 +143,13 @@ Tahun Chen Ding-nan mengundurkan diri sebagai bupati (1989), Terowungan Xueshan 
 
 Terowungan Xueshan terletak antara Distrik Pinglin, Kota Baru Taipei dan Kota Toucheung, Kabupaten Yilan, panjang total 12,9 kilometer, terowongan jalan terpanjang di Taiwan, terpanjang kedua di Asia (kesembilan di dunia)[^19]. Juli 1991, terowongan buntu dimulai. Juli 1993, terowongan utama dimulai. **16 Juni 2006 dibuka**. 15 tahun total.
 
-Biaya total proyek Jalan Nasional Beiyi (Jalan Nasional No. 5, termasuk Terowungan Xueshan) adalah 59,815 miliar NTD (sekitar 60,1 miliar), bagian sipil Terowungan Xueshan lebih dari 26 miliar, biaya konstruksi Terowungan Xueshan sendiri 18,55 miliar NTD[^19]. ⚠️ "600 miliar" adalah ucapan populer, merujuk seluruh jalur Beiyi Gao. Terowungan Xueshan tunggal adalah 18,5 miliar, dua angka并存.
+Biaya total proyek Jalan Nasional Beiyi (Jalan Nasional No. 5, termasuk Terowungan Xueshan) adalah 59,815 miliar NTD (sekitar 60,1 miliar), bagian sipil Terowungan Xueshan lebih dari 26 miliar, biaya konstruksi Terowungan Xueshan sendiri 18,55 miliar NTD[^19]. ⚠️ "600 miliar" adalah ucapan populer, merujuk seluruh jalur Beiyi Gao. Terowungan Xueshan tunggal adalah 18,5 miliar, kedua angka itu sama-sama beredar.
 
 Data teknik Wikipedia verbatim menulis: "**Enam patahan sabuk gempa, 98 patahan geser dan 36 mata air tanah**" [^19]. Jalur barat memiliki lapisan pasir empat persegi 3.671 meter, kekuatan 1.200 hingga 2.785 kg/cm², kandungan kuarsa 82%, kekerasan Mohs 6 hingga 7 (**lebih keras dari besi beton 5,5**) [^19]. Rata-rata hanya bisa maju lebih dari 1 meter per hari, bagian pasir empat persegi membutuhkan total 3.027 hari.
 
 Perkiraan air memancar: "**Diperkirakan selama konstruksi total rembesan air tanah seluruh jalur akan mencapai 3.000 liter per detik, puncak air memancar sesaat mungkin mencapai lebih dari 1.000 liter per detik**" [^19]. Pekerja konstruksi bercanda "**terowongan yang tumbuh dalam air**".
 
-Total 25 pekerja konstruksi Jalan Nasional No. 5 gugur, bagian Terowungan Xueshan 13 staf gugur[^19]. Majalah Jingdian专题 Terowungan Xueshan engineer verbatim meninggalkan kalimat ini: "**Mengalami 64 kali runtuh berguncang langit bumi Terowungan Xueshan, 36 kali air tanah bertekanan tinggi memancar seperti banjir bandang, dan 13 staf terowongan gugur dengan ambisi belum terwujud.**" [^20] Engineer yang sama kalimat lain: "**Sebagai engineer desain dan pengawasan, jika tidak bisa memecahkan bottleneck teknik, alasan sebanyak apa pun, penjelasan sebanyak apa pun, tidak bisa mengubah nasib dimarahi.**" [^20]
+Total 25 pekerja konstruksi Jalan Nasional No. 5 gugur, bagian Terowungan Xueshan 13 staf gugur[^19]. Majalah Jingdian dalam laporan khusus tentang Terowungan Xueshan engineer verbatim meninggalkan kalimat ini: "**Mengalami 64 kali runtuh berguncang langit bumi Terowungan Xueshan, 36 kali air tanah bertekanan tinggi memancar seperti banjir bandang, dan 13 staf terowongan gugur dengan ambisi belum terwujud.**" [^20] Engineer yang sama kalimat lain: "**Sebagai engineer desain dan pengawasan, jika tidak bisa memecahkan bottleneck teknik, alasan sebanyak apa pun, penjelasan sebanyak apa pun, tidak bisa mengubah nasib dimarahi.**" [^20]
 
 Upacara pembukaan 16 Juni 2006, Ketua Dewan Eksekutik saat itu Su Tseng-chang hadir, berduka dan memberi bunga kepada 25 pekerja konstruksi gugur (13 Terowungan Xueshan) dan keluarga pekerja gugur berkebangsaan Thailand, dan "khusus menjadi pengemudi, mengemudi melalui terowungan untuk semua ketua sebelumnya" [^19]. ⚠️ Kutipan langsung Su Tseng-chang upacara pembukaan dalam penelitian ini tidak ditemukan verbatim, catatan adalah narasi tidak langsung multi-sumber.
 
@@ -170,7 +170,7 @@ Setelah revisi Peraturan Pengembangan Pertanian tahun 89 Republik (2000), Kabupa
 
 Kamera PTS "Pulau Kita" secara verbatim menggambarkan: "**Banyak orang Taipei datang ke Yilan membeli properti, membeli lahan pertanian membangun rumah pertanian, lahan pertanian luas hilang, di antara lahan pertanian berdiri rumah mewah jutaan yuan satu per satu.**" [^4]
 
-Garis homestay meledak secara simultan. Tahun 2024, industri akomodasi ilegal Kabupaten Yilan 205 rumah, terbanyak di seluruh Taiwan (seluruh Taiwan 1.596 rumah, Yilan约占 12,8%) [^22]. Homestay legal sekitar 2.390 rumah, ditambah ilegal diperkirakan lebih dari 2.595 rumah. Pelaku ilegal tidak membayar pajak bisnis, asuransi tenaga kerja, inspeksi keamanan kebakaran, membentuk persaingan tidak adil bagi pelaku legal.
+Garis homestay meledak secara simultan. Tahun 2024, industri akomodasi ilegal Kabupaten Yilan 205 rumah, terbanyak di seluruh Taiwan (seluruh Taiwan 1.596 rumah, Yilan sekitar 12,8%) [^22]. Homestay legal sekitar 2.390 rumah, ditambah ilegal diperkirakan lebih dari 2.595 rumah. Pelaku ilegal tidak membayar pajak bisnis, asuransi tenaga kerja, inspeksi keamanan kebakaran, membentuk persaingan tidak adil bagi pelaku legal.
 
 Yayasan Perdamaian Baru Taiwan verbatim mencatat: "**Belakangan ini lebih dari sepuluh tahun setelah pembukaan, tidak hanya membawa gelombang orang dan mobil ke Yilan, jumlah wisatawan Yilan tumbuh lebih dari 2,5 kali lipat, restoran dan homestay muncul bak jamur setelah hujan.**" [^21] Namun populasi terdaftar Yilan同期 menurun, dari 460.486 jiwa (puncak) tahun 2014 menjadi 448.763 jiwa pada April 2026[^10]. **Wisatawan datang, penduduk lokal pergi**.
 
@@ -210,7 +210,7 @@ _Taman Air Sungai Dongshan, 2015-11-14. Foto: Gpdprince, [CC BY-SA 4.0 via Wikim
 
 Yilan juga **tempat asal Opera Zaiyin Taiwan**: "**Opera Zaiyin adalah salah satu opera tradisional Han yang hanya berkembang di tanah Taiwan**", tempat asal di bawah pohon beringin (Da Shu Gong) Desa Jietoufen, Yuanshan, Kabupaten Yilan[^29]. Awal era Jepang (sekitar 1900-an), orang Jietoufen Yuanshan Ou Lai-zhu ("Zaiyin Zhu") mendirikan panggung di bawah pohon beringin mengajar nyanyian "Zaiyin Lokal", ini adalah bentuk pertunjukan paling asli Opera Zaiyin. Tahun 1992 Pemerintah Kabupaten Yilan membentuk "Teater Lanyang", teater Opera Zaiyin publik satu-satunya di seluruh Taiwan.
 
-Dan **Huang Chun-ming** membuat Dataran Lanyang masuk ke inti sastra tanah air Taiwan. Lahir 13 Februari 1935 di Kota Luodong, Kabupaten Yilan[^30]. Tahun 1969 kumpulan novel pertama "Bajuku Anak" diterbitkan, tahun 1983 disutradarai Hou Hsiao-hsien diadaptasi menjadi film同名. "Hari Melihat Laut", "Sayonara·Sampai Jumpa" juga diadaptasi menjadi film同名. Tahun 1999 "Gong" masuk "Tiga Puluh Klasik Sastra Taiwan" kategori novel. Tahun 1993 Huang Chun-ming kembali ke Yilan, membentuk "Studio Alley吉祥", menyelamatkan budaya lokal yang hilang,从事 materi bahasa tanah air编写, wawancara lapangan, menyutradarai inovasi Opera Zaiyin; tahun yang sama memulai "Teater Anak Huang Dayu" masuk sekolah tur.
+Dan **Huang Chun-ming** membuat Dataran Lanyang masuk ke inti sastra tanah air Taiwan. Lahir 13 Februari 1935 di Kota Luodong, Kabupaten Yilan[^30]. Tahun 1969 kumpulan novel pertama "Bajuku Anak" diterbitkan, tahun 1983 disutradarai Hou Hsiao-hsien diadaptasi menjadi film dengan judul yang sama. "Hari Melihat Laut", "Sayonara·Sampai Jumpa" juga diadaptasi menjadi film dengan judul yang sama. Tahun 1999 "Gong" masuk "Tiga Puluh Klasik Sastra Taiwan" kategori novel. Tahun 1993 Huang Chun-ming kembali ke Yilan, membentuk "Studio Alley Jixiang", menyelamatkan budaya lokal yang hilang, mengerjakan penyusunan materi bahasa tanah air, wawancara lapangan, menyutradarai inovasi Opera Zaiyin; tahun yang sama memulai "Teater Anak Huang Dayu" masuk sekolah tur.
 
 Huang Chun-ming dalam wawancara Reporters verbatim menjelaskan posisi sastra dirinya: "**Ini bukan paten sastra apa pun. Banyak orang menggunakan teori sebagai dasar untuk berkarya, saya menggunakan kehidupan sebagai dasar.**" [^31] Kalimat lain: "**Jangan dibunuh oleh teori! Kehidupan harus menggunakan tangan dan otak, tidak bisa hanya menggunakan otak.**" [^31] Ini adalah apa yang dia katakan saat wawancara tahun 2023 pada usia 88 tahun.
 
@@ -220,7 +220,7 @@ Konteks sejak Chen Ding-nan terpilih sebagai bupati tahun 1981: Chen Ding-nan (D
 
 Tahun 2018 Lin Zimiao dengan perolehan suara sekitar 50% terpilih, menjadi bupati perempuan pertama Yilan, memecah pemerintahan berkelanjutan DPP, juga "**perolehan suara tertinggi kandidat bupati KMT dalam 30 tahun lebih**" (123.767 suara) [^12].
 
-Brand "Suci Demokrasi" ini从来 bukan identitas legal Yilan. Ini adalah satu suara Chen Ding-nan tahun 1981, satu malam studio Huashi tahun 1987, demonstrasi 14.000 orang Luodong tahun 1990, pembukaan Cilin Baru tahun 1994, ditumpuk satu per satu. Namun suara tahun 2018 membuktikan: yang ditumpuk juga bisa terkikis.
+Brand "Suci Demokrasi" ini bukan identitas legal Yilan. Ini adalah satu suara Chen Ding-nan tahun 1981, satu malam studio Huashi tahun 1987, demonstrasi 14.000 orang Luodong tahun 1990, pembukaan Cilin Baru tahun 1994, ditumpuk satu per satu. Namun suara tahun 2018 membuktikan: yang ditumpuk juga bisa terkikis.
 
 > **✦** "Saat generasi kami sudah tua dan tidak bisa lagi bekerja, pertanian Taiwan akan hilang." (Petani tua Wang Deli, PTS "Pulau Kita" [^4])
 
@@ -228,7 +228,7 @@ Jauhkan lensa sedikit. **Pabrik Whisky Kavalan Jin-Cher** di No. 326, Jalan Yuan
 
 Whisky Kavalan adalah tahun Terowungan Xueshan dibuka (2006) mulai produksi minuman keras, hingga Desember 2008 botol pertama. Kondisi geografis yang sama Dataran Lanyang (**iklim subtropis mempercepat penuaan**) membuat Yilan memiliki koordinat di peta whisky dunia. Ini adalah kisah sisi lain Terowungan Xueshan: transportasi nyaman sekaligus membuat wisatawan internasional masuk, jumlah wisatawan Desa Yuanshan terangkat.
 
-Dan tahun 1996 Festival Mainan Anak-anak pertama masuk 200.000 orang, Yilan belum memiliki Terowungan Xueshan. Yu Shi-kun tahun itu mengandalkan rel kereta Jalur Yilan dan Jalan Beiyi mengangkut orang masuk. Setelah Terowungan Xueshan dibuka Festival Mainan Anak-anak 2007 rugi 67 juta, tidak ada kausal langsung dengan transportasi nyaman. Alasan lebih dalam adalah pilihan hiburan masa kecil Taiwan bertambah, namun investasi budaya Pemerintah Kabupaten Yilan sudah diselenggarakan连续 28 tahun.
+Dan tahun 1996 Festival Mainan Anak-anak pertama masuk 200.000 orang, Yilan belum memiliki Terowungan Xueshan. Yu Shi-kun tahun itu mengandalkan rel kereta Jalur Yilan dan Jalan Beiyi mengangkut orang masuk. Setelah Terowungan Xueshan dibuka Festival Mainan Anak-anak 2007 rugi 67 juta, tidak ada kausal langsung dengan transportasi nyaman. Alasan lebih dalam adalah pilihan hiburan masa kecil Taiwan bertambah, namun investasi budaya Pemerintah Kabupaten Yilan sudah diselenggarakan selama 28 tahun berturut-turut.
 
 ## Penutup: Pulau Guishan Masih Di Situ
 
