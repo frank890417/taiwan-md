@@ -20,9 +20,9 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/陳思宏.md'
-sourceCommitSha: '8bbc79579'
-sourceContentHash: 'sha256:2489cd86a39224ac'
-sourceBodyHash: 'sha256:d3988a6aba796c8a'
+sourceCommitSha: 'eaf22e5cf8'
+sourceContentHash: 'sha256:614611394f0bdd05'
+sourceBodyHash: 'sha256:aa5e5b4b6a3ee873'
 translatedAt: '2026-11-25T02:55:47.440103+00:00'
 ---
 

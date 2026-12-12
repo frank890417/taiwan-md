@@ -25,9 +25,9 @@ rationale:
   whos_pushing_back: '以 2017 年 815 與 2022 年 303 事故作為制度轉折，連結配電改善與能源轉型。'
 curation: 'incubating'
 translatedFrom: 'Society/電網韌性.md'
-sourceCommitSha: '795b09242'
-sourceContentHash: 'sha256:8afab7fd2baefe89'
-sourceBodyHash: 'sha256:6f5dfd62ce507bbd'
+sourceCommitSha: '8bbc79579'
+sourceContentHash: 'sha256:52b4e137a0d1dffc'
+sourceBodyHash: 'sha256:c1f8a1d7abba6456'
 translatedAt: '2026-11-03T04:50:51+08:00'
 ---
 

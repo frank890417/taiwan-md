@@ -20,9 +20,9 @@ readingTime: 10
 relatedDiary: ['2026-07-05-175844-pr-sweep']
 curation: 'incubating'
 translatedFrom: 'Technology/蕃薯藤.md'
-sourceCommitSha: '8bbc79579'
-sourceContentHash: 'sha256:bf0733f8a9b9e04f'
-sourceBodyHash: 'sha256:61a7ee5afe99cbe0'
+sourceCommitSha: '69b3afd91'
+sourceContentHash: 'sha256:a165c276f6d4407a'
+sourceBodyHash: 'sha256:8a57bfe7379ce603'
 translatedAt: '2026-09-22T17:40:43+08:00'
 ---
 
