@@ -173,23 +173,23 @@ bash scripts/tools/refresh-data.sh
 
 **Scheduler live-state dump（session 層 rider，2026-07-05 dna-audit §S1 根治第一塊磚）**：refresh session（skill 層）每日呼叫 `mcp__scheduled-tasks__list_scheduled_tasks` → `routine-live-normalize.py` 落 `docs/semiont/routine-live-state.json` 進 git。這步**不在 refresh-data.sh**（bash 進不了 MCP server store），是 twmd-refresh skill 的 session 步驟。下游：`routine-sync-check.py` v3 用它做 SSOT ↔ mirror ↔ live 三層比對（enabled / cron / description-時間字樣），dump 超過 48h 未更新自動標 stale——spore-pick/publish disabled 21 天而 SSOT 還列實驗中的 v2.9 重演，從此有每日黃燈。落檔後工具會順手重生 `dashboard-alerts.json`（2026-10-12 起）：prebuild 在 dump 之前跑，沉默死亡對賬讀的是前一天的 dump，前一晚才跑的 routine 會被印成零痕跡並跟著 refresh commit 掛一整天。
 
-| Step   | 內容                                                                                   | Output                                                       |
-| ------ | -------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| 1      | git sync (auto-stash + rebase pull)                                                    | (sync)                                                       |
-| 2      | fetch-sense-data.sh（含 [3b] fetch-analytics-history.py，2026-12-03 起）               | dashboard-analytics.json＋dashboard-analytics-history.json   |
-| 3      | sync-translations-json.py                                                              | knowledge/\_translations.json                                |
-| 4      | generate-spore-records.py + generate-dashboard-spores.py (SPORE-HARVESTS body primary) | spores.json + dashboard-spores.json                          |
-| 5      | i18n-coverage-audit.sh                                                                 | dashboard-i18n.json                                          |
-| 6      | generate-dashboard-immune.py (6-dim immune score v2)                                   | dashboard-immune.json                                        |
-| 6.5    | fork-census.py radar（子代普查，riding flywheel per FORK-CENSUS-PIPELINE）             | reports/fork-census/registry.json                            |
-| 7      | npm run prebuild                                                                       | dashboard-articles/translations/vitals/organism + supporters |
-| 8      | refresh-llms-txt.py                                                                    | public/llms.txt                                              |
-| 9      | update-stats.sh                                                                        | README + stats.json                                          |
-| 10     | extract-build-perf.mjs                                                                 | dashboard-build-perf.json                                    |
-| **11** | **verify dashboard freshness** (REFLEXES #43 gate)                                     | (mtime + analytics content gate)                             |
-| **12** | **validate-spore-data.py** (5 checks)                                                  | (SSOT consistency gate)                                      |
-| **13** | **sync-spore-links.py**                                                                | (regen knowledge/\*.md sporeLinks from SSOT)                 |
-| 14     | generate-reports-index.py                                                              | reports/INDEX.md                                             |
+| Step   | 內容                                                                                                            | Output                                                                                             |
+| ------ | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| 1      | git sync (auto-stash + rebase pull)                                                                             | (sync)                                                                                             |
+| 2      | fetch-sense-data.sh（含 [3b] fetch-analytics-history.py，2026-12-03 起；[3c] fetch-sc-pages.py，2026-12-13 起） | dashboard-analytics.json＋dashboard-analytics-history.json＋data/search-console/pages-YYYY-MM.json |
+| 3      | sync-translations-json.py                                                                                       | knowledge/\_translations.json                                                                      |
+| 4      | generate-spore-records.py + generate-dashboard-spores.py (SPORE-HARVESTS body primary)                          | spores.json + dashboard-spores.json                                                                |
+| 5      | i18n-coverage-audit.sh                                                                                          | dashboard-i18n.json                                                                                |
+| 6      | generate-dashboard-immune.py (6-dim immune score v2)                                                            | dashboard-immune.json                                                                              |
+| 6.5    | fork-census.py radar（子代普查，riding flywheel per FORK-CENSUS-PIPELINE）                                      | reports/fork-census/registry.json                                                                  |
+| 7      | npm run prebuild                                                                                                | dashboard-articles/translations/vitals/organism + supporters                                       |
+| 8      | refresh-llms-txt.py                                                                                             | public/llms.txt                                                                                    |
+| 9      | update-stats.sh                                                                                                 | README + stats.json                                                                                |
+| 10     | extract-build-perf.mjs                                                                                          | dashboard-build-perf.json                                                                          |
+| **11** | **verify dashboard freshness** (REFLEXES #43 gate)                                                              | (mtime + analytics content gate)                                                                   |
+| **12** | **validate-spore-data.py** (5 checks)                                                                           | (SSOT consistency gate)                                                                            |
+| **13** | **sync-spore-links.py**                                                                                         | (regen knowledge/\*.md sporeLinks from SSOT)                                                       |
+| 14     | generate-reports-index.py                                                                                       | reports/INDEX.md                                                                                   |
 
 **Removed in Phase 6 (2026-05-08)**: Old Step 4 `extract-spore-metrics.py` — narrative→struct workaround for SPORE-LOG 成效追蹤 (which itself is now demolished). 47 historical D+N data points migrated to `batch-historical-2026-05-08-migration.md` as canonical SSOT.
 
@@ -232,7 +232,7 @@ git stash pop  # if stashed
 bash scripts/tools/fetch-sense-data.sh
 ```
 
-這個 wrapper 本身會跑四件事（已經內建的 consolidation）：
+這個 wrapper 本身會跑五件事（已經內建的 consolidation；另有 [3b] 365 天全站逐日）：
 
 1. **`fetch-cloudflare.py --days $CF_DAYS`**（預設 7 天）
    - 拉 edge traffic：`httpRequests1dGroups`（requests, uniques, threats, countries, 404 rate）
@@ -246,7 +246,13 @@ bash scripts/tools/fetch-sense-data.sh
    - Search Console API：queries / pages / countries / devices（帶 CTR / avg position）
    - 同樣用 venv
    - 寫 `~/.config/taiwan-md/cache/search-console-latest.json`
-4. **`generate-dashboard-analytics.py`**
+4. **`fetch-sc-pages.py`**（wrapper 裡標 [3c]，2026-12-13 起，非致命）
+   - SC 逐頁日帳：每個結算完的日子一份 `~/.config/taiwan-md/cache/sc-pages/daily/YYYY-MM-DD.json.gz`（page／page×device／page×query 原始列＋全站數字；本地，不進 git）
+   - 月彙總：`data/search-console/pages-YYYY-MM.json`（按 `lib/sc_urls.py` 歸戶到文章，逐日點擊／曝光／排名＋網址拆分＋可疑流量旗標；進 git，收官 commit 要把 `data/search-console/` 一起帶上）
+   - 增量：補齊近 35 個結算日缺的、重抓最後 2 天；SC 只留 16 個月，日帳是之後唯一的原始紀錄
+   - 查一篇：`python3 scripts/tools/sc-query.py --article <標題／網址／knowledge 路徑>`
+   - 不在 Step 11 freshness gate 範圍（不是 `public/api/dashboard-*.json`）；漏跑的徵兆是月彙總的 `dates` 最後一天落後 SC 結算日超過一天
+5. **`generate-dashboard-analytics.py`**
    - Merge 三份 cache → `public/api/dashboard-analytics.json`
    - Dedup GA top pages by normalized path
    - Export SC word cloud 前 150 個 queries

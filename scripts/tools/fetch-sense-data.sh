@@ -8,6 +8,8 @@
 #   1. fetch-cloudflare.py   (crawler + request stats)
 #   2. fetch-ga4.py          (active users, pages, sources, geo, 404 events)
 #   3. fetch-search-console.py (queries, pages, countries, devices)
+#   3b. fetch-analytics-history.py (GA4 + SC 365 天全站逐日)
+#   3c. fetch-sc-pages.py (SC 逐頁日帳 + data/search-console/ 月彙總)
 #
 # 結果寫到:
 #   ~/.config/taiwan-md/cache/cloudflare-latest.json
@@ -107,6 +109,21 @@ else
   head -3 /tmp/analytics-history.log
 fi
 rm -f /tmp/analytics-history.log
+echo ""
+
+# 3c. SC 逐頁日帳 + 月彙總（非致命；2026-12-13 起）
+#     日帳 ~/.config/taiwan-md/cache/sc-pages/daily/（本地，只收結算完的日子）
+#     月彙總 data/search-console/pages-YYYY-MM.json（git，按文章歸戶）
+#     增量：補齊近 35 個結算日缺的、重抓最後 2 天。查一篇：sc-query.py --article <標題>
+echo -e "${BLU}[3c]${RST} SC per-page ledger + monthly rollup..."
+if python3 scripts/tools/fetch-sc-pages.py > /tmp/sc-pages.log 2>&1; then
+  echo -e "   ${GRN}✅ success${RST}"
+  grep -E '^✅' /tmp/sc-pages.log | sed 's/^/   /'
+else
+  echo -e "   ${YEL}⚠️  skipped${RST}"
+  tail -3 /tmp/sc-pages.log
+fi
+rm -f /tmp/sc-pages.log
 echo ""
 
 echo -e "${DIM}═══════════════════════════════════${RST}"

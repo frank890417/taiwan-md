@@ -120,19 +120,19 @@ related:
 
 Stage 2 ISOLATE 逐條過。對應 MANIFESTO §10 六種寫作幻覺，這是分析端的。
 
-| #       | 失敗模式       | 一句話                                                   | 守它的動作                                                                |
-| ------- | -------------- | -------------------------------------------------------- | ------------------------------------------------------------------------- |
-| **H1**  | 尺度混淆       | session/page/user 級當成一回事                           | 每個停留數字標 scope；`ga-window-compare` 同時報兩級                      |
-| **H2**  | 率量混淆       | 量漲就說好 / 率漲沒看量縮                                | user 量差 >15% → 一律看率                                                 |
-| **H3**  | 結算延遲膨脹   | GA4 近 72hr 未結算假值當真                               | engRate<2%+bounce>98% 日排除                                              |
-| **H4**  | 混淆波歸因     | 一個高峰其實多原因疊加                                   | 逐波拆（孢子/repost/同日改動）                                            |
-| **H5**  | 加權平均遮蔽   | 總體率被 brand/spike/power user 撐虛胖                   | 拆 brand vs 非 brand / spike vs baseline（REFLEXES #24）                  |
-| **H6**  | 新鮮感當常態   | D+0 launch spike 讀成穩態                                | 排除 launch 窗，取 D+N 穩態                                               |
-| **H7**  | 自我驗證偏誤   | 分析自己傾向找「成功」                                   | Stage 5 證偽 + 反方 sub-agent（REFLEXES #59）                             |
-| **H8**  | 爬蟲膨脹       | bot/GCP 流量灌大站體數字                                 | 看 page 級人類 event / 排除 crawler geo                                   |
-| **H9**  | 遮蔽渠道盲視   | noreferrer 渠道記成 direct，最在乎的讀者隱形             | `referral-attribution.py` 偵測指紋                                        |
-| **H10** | 大盤趨勢當功勞 | before/after 沒對照沒被改的表面，季節性/整體趨勢算成功勞 | 控制組 DiD：`ga-window-compare --control`（淨效果 = target Δ − 控制組 Δ） |
-| **H11** | 雜訊當訊號     | 小樣本的 rate 差其實在雜訊範圍                           | 顯著性檢定：`ga-window-compare` 自動算 engaged-rate z，<2 警告            |
+| #       | 失敗模式       | 一句話                                                   | 守它的動作                                                                                             |
+| ------- | -------------- | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| **H1**  | 尺度混淆       | session/page/user 級當成一回事                           | 每個停留數字標 scope；`ga-window-compare` 同時報兩級                                                   |
+| **H2**  | 率量混淆       | 量漲就說好 / 率漲沒看量縮                                | user 量差 >15% → 一律看率                                                                              |
+| **H3**  | 結算延遲膨脹   | GA4 近 72hr 未結算假值當真                               | engRate<2%+bounce>98% 日排除                                                                           |
+| **H4**  | 混淆波歸因     | 一個高峰其實多原因疊加                                   | 逐波拆（孢子/repost/同日改動）                                                                         |
+| **H5**  | 加權平均遮蔽   | 總體率被 brand/spike/power user 撐虛胖                   | 拆 brand vs 非 brand / spike vs baseline（REFLEXES #24）                                               |
+| **H6**  | 新鮮感當常態   | D+0 launch spike 讀成穩態                                | 排除 launch 窗，取 D+N 穩態                                                                            |
+| **H7**  | 自我驗證偏誤   | 分析自己傾向找「成功」                                   | Stage 5 證偽 + 反方 sub-agent（REFLEXES #59）                                                          |
+| **H8**  | 爬蟲膨脹       | bot/GCP 流量灌大站體數字                                 | 看 page 級人類 event / 排除 crawler geo；SC 看 `fetch-sc-pages` 的 desktopNoClick 旗標（含／不含兩版） |
+| **H9**  | 遮蔽渠道盲視   | noreferrer 渠道記成 direct，最在乎的讀者隱形             | `referral-attribution.py` 偵測指紋                                                                     |
+| **H10** | 大盤趨勢當功勞 | before/after 沒對照沒被改的表面，季節性/整體趨勢算成功勞 | 控制組 DiD：`ga-window-compare --control`（淨效果 = target Δ − 控制組 Δ）                              |
+| **H11** | 雜訊當訊號     | 小樣本的 rate 差其實在雜訊範圍                           | 顯著性檢定：`ga-window-compare` 自動算 engaged-rate z，<2 警告                                         |
 
 ---
 
@@ -155,15 +155,16 @@ Stage 2 ISOLATE 逐條過。對應 MANIFESTO §10 六種寫作幻覺，這是分
 
 ## 🧰 工具盤（scripts，全在 `scripts/tools/`）
 
-| Script                      | 做什麼                                                                                                          | Stage  |
-| --------------------------- | --------------------------------------------------------------------------------------------------------------- | ------ |
-| `lib/sense_client.py`       | 共用 GA/SC client（憑證 + venv re-exec + ga_run/ga_realtime/sc_query helper）                                   | 地基   |
-| `ga-query.py`               | GA4 查詢 CLI（dims/metrics/**filter 真的會作用**/date/realtime → JSON+表）                                      | 1      |
-| `sc-query.py`               | Search Console 查詢 CLI                                                                                         | 1      |
-| `ga-window-compare.py`      | before/after 比較器（率紀律 + scope 雙報 + lag 自偵測 + 新回訪 + `--control` DiD + 顯著性 z + confounder 旗標） | 2-4    |
-| `referral-attribution.py`   | referrer forensics + 遮蔽渠道偵測（PTT 指紋 + repost 簽名 4 訊號）                                              | 1-2    |
-| `cf-query.py`（v1.1）       | Cloudflare AI crawler 接收（mode F：哪些 AI 讀我 + 🌐 Western / 🚩 PRC 主權分桶）                               | 1（F） |
-| `analysis-report-health.py` | 誠實 gate linter（window/confounder/raw/falsify/scope/rate/verdict + v1.1 pre-reg/mission-alignment）           | 6      |
+| Script                      | 做什麼                                                                                                           | Stage  |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------- | ------ |
+| `lib/sense_client.py`       | 共用 GA/SC client（憑證 + venv re-exec + ga_run/ga_realtime/sc_query helper）                                    | 地基   |
+| `ga-query.py`               | GA4 查詢 CLI（dims/metrics/**filter 真的會作用**/date/realtime → JSON+表）                                       | 1      |
+| `sc-query.py`               | Search Console 查詢 CLI；`--article <標題／網址>` 查一篇（十三語＋別名＋舊網址合併、拆分、趨勢、查詢、可疑旗標） | 1      |
+| `fetch-sc-pages.py`         | SC 逐頁日帳（本地每日結算快照）＋ `data/search-console/` 月彙總；`lib/sc_urls.py` 是網址歸戶規則                 | 1      |
+| `ga-window-compare.py`      | before/after 比較器（率紀律 + scope 雙報 + lag 自偵測 + 新回訪 + `--control` DiD + 顯著性 z + confounder 旗標）  | 2-4    |
+| `referral-attribution.py`   | referrer forensics + 遮蔽渠道偵測（PTT 指紋 + repost 簽名 4 訊號）                                               | 1-2    |
+| `cf-query.py`（v1.1）       | Cloudflare AI crawler 接收（mode F：哪些 AI 讀我 + 🌐 Western / 🚩 PRC 主權分桶）                                | 1（F） |
+| `analysis-report-health.py` | 誠實 gate linter（window/confounder/raw/falsify/scope/rate/verdict + v1.1 pre-reg/mission-alignment）            | 6      |
 
 > ⚠️ 不要用 ga4-analytics skill 的 `runReport` 下 filter：它 destructure filter 參數但**從沒放進 request** → 拿到沒過濾的全站數字而不自知（REFLEXES #24 工具在說謊）。一律用 `ga-query.py`。
 
