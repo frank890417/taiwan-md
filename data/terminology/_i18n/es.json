@@ -280,12 +280,12 @@
     "gloss": "revocación de mandato",
     "glossHash": "85cc02ce52e9",
     "model": "gemma4:12b",
+    "textHash": "f6d9f9441dcb",
     "notes": "La frecuencia con la que ocurren los casos de 「罷免」 (destitución) en Taiwán es una manifestación de la madurez de la democracia directa en Taiwán, y también es un reflejo de la polarización política en Taiwán. El término 「罷免」 ya conlleva un fuerte significado de movilización política en Taiwán.",
-    "origin": "「罷免」 se refiere a la destitución de funcionarios electos mediante el voto de los electores. El término utilizado en ambas partes es el mismo (con diferencia de caracteres tradicionales y simplificados), pero el sistema de 「罷免」 en Taiwán tiene un funcionamiento real en la política democrática.",
-    "taiwan_path": "Tras 2016, el umbral para el sistema de 「罷免」 en Taiwán se redujo significativamente. En 2021, se llevó a cabo la 「罷免」 del alcalde de Kaohsiung, Han Kuo-yu (exitoso), así como de varios legisladores y concejales. La 「罷免投票」 (votación de destitución) se ha convertido en una nueva normalidad en la política democrática de Taiwán.",
+    "origin": "「罷免」 (destitución) se refiere a la revocación del cargo de un funcionario electo mediante el voto de los electores. El término utilizado en Taiwán y en China es el mismo (solo difiere en el uso de caracteres tradicionales y simplificados), pero el sistema de 「罷免」 en Taiwán tiene un funcionamiento real en la política democrática.",
+    "taiwan_path": "Tras la revisión de la ley en 2016, el umbral para el sistema de 「罷免」 en Taiwán se redujo significativamente. En 2020, el alcalde de Kaohsiung, Han Kuo-yu, fue destituido mediante 「罷免」; en 2021, el concejal de Taoyuan, Wang Hao-yu, y el legislador Chen Po-wei fueron destituidos sucesivamente (el caso de 陳柏惟 es el único caso de destitución de un legislador que ha sido aprobado hasta la fecha). La 「罷免投票」 (votación de destitución) se ha convertido en una nueva normalidad en la política democrática de Taiwán.",
     "china_path": "China tiene procedimientos de 「罷免」 en teoría, pero en la práctica, los casos de destitución de funcionarios electos son extremadamente raros y no poseen el significado de democracia directa al estilo de Taiwán.",
-    "fork_cause": "El sistema de 「罷免」 en Taiwán tiene una función democrática real y es un componente importante del mecanismo de democracia directa de Taiwán.",
-    "textHash": "bdd211491bd3"
+    "fork_cause": "El sistema de 「罷免」 en Taiwán tiene una función democrática real y es un componente importante del mecanismo de democracia directa en Taiwán."
   },
   "ban-ma-xian": {
     "gloss": "paso de cebra",

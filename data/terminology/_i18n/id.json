@@ -287,12 +287,12 @@
     "gloss": "pemberhentian pejabat (recall)",
     "glossHash": "85cc02ce52e9",
     "model": "gemma4:12b",
-    "notes": "Seringnya terjadinya kasus 「罷免」(pemecatan) di Taiwan adalah manifestasi dari kematangan demokrasi langsung di Taiwan, sekaligus cerminan dari polarisasi politik di Taiwan, di mana istilah 「罷免」 di Taiwan telah mengandung makna mobilisasi politik yang tinggi.",
-    "origin": "「罷免」 merujuk pada pencopotan jabatan pejabat yang dipilih melalui pemungutan suara pemilih, penggunaan istilah di Taiwan dan Tiongkok adalah sama (perbedaan hanya pada karakter Tradisional dan Sederhana), namun sistem 「罷免」 di Taiwan berfungsi secara nyata dalam politik demokrasi.",
-    "taiwan_path": "Ambang batas sistem 「罷免」 di Taiwan menurun drastis setelah tahun 2016, pada tahun 2021 terjadi 「罷免」 terhadap Wali Kota Kaohsiung Han Kuo-yu (berhasil) serta beberapa anggota legislatif dan anggota dewan, sehingga 「罷免投票」 menjadi norma baru dalam politik demokrasi Taiwan.",
-    "china_path": "Tiongkok secara nominal memiliki prosedur 「罷免」, namun pada praktiknya kasus 「罷免」 pejabat yang dipilih secara demokratis sangat jarang terjadi, dan tidak memiliki makna demokrasi langsung seperti di Taiwan.",
-    "fork_cause": "Sistem 「罷免」 di Taiwan memiliki fungsi demokrasi yang nyata dan merupakan komponen penting dari mekanisme demokrasi langsung di Taiwan.",
-    "textHash": "bdd211491bd3"
+    "textHash": "f6d9f9441dcb",
+    "notes": "Seringnya terjadinya kasus 「罷免」(pemecatan) di Taiwan adalah manifestasi dari kematangan demokrasi langsung di Taiwan, sekaligus cerminan dari polarisasi politik di Taiwan, di mana istilah 「罷免」 di Taiwan telah membawa makna mobilisasi politik yang tinggi.",
+    "origin": "「罷免」 merujuk pada pencopotan jabatan pejabat yang dipilih melalui pemungutan suara pemilih, istilah yang digunakan di Taiwan dan Tiongkok sama (hanya perbedaan karakter Tradisional dan Sederhana), namun sistem 「罷免」 di Taiwan beroperasi secara nyata dalam politik demokrasi.",
+    "taiwan_path": "Setelah revisi undang-undang pada tahun 2016, ambang batas sistem 「罷免」 di Taiwan menurun drastis. Pada tahun 2020, Wali Kota Kaohsiung Han Kuo-yu di-「罷免」, dan pada tahun 2021, anggota dewan kota Taoyuan Wang Hao-yu serta anggota legislatif Chen Po-wei berturut-turut di-「罷免」 (kasus Chen Po-wei adalah satu-satunya kasus pemecatan anggota legislatif yang berhasil hingga saat ini), \"罷免投票\" (pemungutan suara pemecatan) telah menjadi norma baru dalam politik demokrasi Taiwan.",
+    "china_path": "Tiongkok secara nominal memiliki prosedur 「罷免」, namun pada praktiknya kasus pemecatan pejabat yang dipilih melalui pemungutan suara sangat jarang terjadi, dan tidak memiliki makna demokrasi langsung seperti di Taiwan.",
+    "fork_cause": "Sistem 「罷免」 di Taiwan memiliki fungsi demokrasi yang nyata dan merupakan komponen penting dari mekanisme demokrasi langsung di Taiwan."
   },
   "ban-ma-xian": {
     "gloss": "penyeberangan zebra",

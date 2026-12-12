@@ -274,12 +274,12 @@
     "gloss": "bãi miễn (công chức được bầu)",
     "glossHash": "85cc02ce52e9",
     "model": "gemma4:12b",
-    "notes": "Việc xảy ra thường xuyên các vụ 「罷免」(bãi miễn) tại Đài Loan là biểu hiện của sự trưởng thành trong dân chủ trực tiếp tại Đài Loan, đồng thời cũng là hình ảnh thu nhỏ của sự phân cực chính trị tại Đài Loan, từ 「罷免」(bãi miễn) tại Đài Loan đã mang hàm ý huy động chính trị ở mức độ cao.",
-    "origin": "「罷免」(bãi miễn) chỉ việc thông qua bỏ phiếu của cử tri để bãi bỏ chức vụ của quan chức do dân bầu, từ vựng ở hai bờ eo biển là giống nhau (chỉ khác biệt giữa chữ Phồn và Giản), nhưng chế độ 「罷免」(bãi miễn) tại Đài Loan có vận hành thực tế trong chính trị dân chủ.",
-    "taiwan_path": "Chế độ 「罷免」(bãi miễn) tại Đài Loan đã giảm đáng kể ngưỡng cửa sau năm 2016, vào năm 2021, việc 「罷免」(bãi miễn) Thị trưởng thành phố Cao Hùng Hàn Quốc Du (thành công) cùng với nhiều vị lập viên, nghị sĩ, 「罷免投票」(bỏ phiếu bãi miễn) đã trở thành trạng thái bình thường mới của chính trị dân chủ tại Đài Loan.",
-    "china_path": "Trung Quốc có quy trình 「罷免」(bãi miễn) trên danh nghĩa, nhưng trên thực tế các trường hợp 「罷免」(bãi nhiệm) quan chức do dân bầu là cực kỳ hiếm thấy, không mang ý nghĩa dân chủ trực tiếp kiểu Đài Loan.",
-    "fork_cause": "Chế độ 「罷免」(bãi miễn) tại Đài Loan có chức năng dân chủ thực chất, là thành phần quan trọng của cơ chế dân chủ trực tiếp tại Đài Loan.",
-    "textHash": "bdd211491bd3"
+    "textHash": "f6d9f9441dcb",
+    "notes": "Việc xảy ra thường xuyên các vụ 「罷免」(bãi miễn) tại Đài Loan là biểu hiện của sự trưởng thành trong dân chủ trực tiếp tại Đài Loan, đồng thời cũng là hình ảnh thu nhỏ của sự phân cực chính trị tại Đài Loan, thuật ngữ 「罷免」 (bãi miễn) tại Đài Loan đã mang ý nghĩa huy động chính trị ở mức độ cao.",
+    "origin": "「罷免」 (bãi miễn) chỉ việc thông qua bỏ phiếu của cử tri để bãi bỏ chức vụ của quan chức do dân bầu, cách dùng từ ở hai bờ eo biển là giống nhau (chỉ khác biệt giữa chữ Phồn và Giản), nhưng chế độ 「罷免」 (bãi miễn) tại Đài Loan có sự vận hành thực chất trong chính trị dân chủ.",
+    "taiwan_path": "Sau khi sửa luật vào năm 2016, ngưỡng cửa của chế độ 「罷免」 (bãi miễn) tại Đài Loan đã giảm xuống đáng kể. Năm 2020, Thị trưởng thành phố Cao Hùng Hàn Quốc Du bị 「罷免」 (bãi miễn), năm 2021, Nghị sĩ thành phố Đào Viên Vương Hạo Vũ và Nghị sĩ lập pháp Trần Bách Duy lần lượt bị 「罷免」 (bãi miễn) (vụ của Trần Bách Duy là trường hợp duy nhất của việc bãi miễn nghị sĩ lập pháp được thông qua cho đến nay), 「罷免投票」 (bỏ phiếu bãi miễn) đã trở thành trạng thái bình thường mới của chính trị dân chủ tại Đài Loan.",
+    "china_path": "Trung Quốc có quy trình 「罷免」 (bãi miễn) trên danh nghĩa, nhưng trên thực tế, các trường hợp bãi miễn quan chức do dân bầu là cực kỳ hiếm thấy, không mang ý nghĩa dân chủ trực tiếp kiểu Đài Loan.",
+    "fork_cause": "Chế độ 「罷免」 (bãi miễn) tại Đài Loan có chức năng dân chủ thực chất, là thành phần quan trọng của cơ chế dân chủ trực tiếp tại Đài Loan."
   },
   "ban-ma-xian": {
     "gloss": "vạch kẻ đường cho người đi bộ",

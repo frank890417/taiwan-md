@@ -273,12 +273,12 @@
     "gloss": "Abberufung eines gewählten Amtsträgers",
     "glossHash": "85cc02ce52e9",
     "model": "gemma4:12b",
-    "notes": "Das häufige Auftreten von Fällen von 「罷免」 (Abberufung) in Taiwan ist ein Ausdruck der Reife der direkten Demokratie in Taiwan und spiegelt die politische Polarisierung in Taiwan wider. Der Begriff 「罷免」 trägt in Taiwan bereits eine hohe Bedeutung für die politische Mobilisierung.",
+    "textHash": "f6d9f9441dcb",
+    "notes": "Das häufige Auftreten von Fällen von 「罷免」 (Abberufung) in Taiwan ist ein Zeichen für die Reife der direkten Demokratie in Taiwan und spiegelt die politische Polarisierung in Taiwan wider. Der Begriff 「罷免」 trägt in Taiwan bereits eine starke Bedeutung in Bezug auf die politische Mobilisierung.",
     "origin": "「罷免」 (Abberufung) bezeichnet das Entfernen von gewählten Beamten durch eine Abstimmung der Wähler. Die Begriffe in Taiwan und China sind identisch (Unterschied nur in den traditionellen und vereinfachten Schriftzeichen), aber das System von 「罷免」 in Taiwan funktioniert in der demokratischen Politik tatsächlich.",
-    "taiwan_path": "Nach 2016 wurden die Hürden für das System von 「罷免」 in Taiwan erheblich gesenkt. Im Jahr 2021 wurde der Bürgermeister von Kaohsiung, Han Kuo-yu, sowie mehrere Abgeordnete und Ratsmitglieder durch 「罷免」 (Abberufung) abgesetzt. Die 「罷免投票」 (Abstimmung über die Abberufung) ist zu einer neuen Normalität in der demokratischen Politik Taiwans geworden.",
-    "china_path": "China hat nominell Verfahren zur 「罷免」 (Abberufung), aber in der Praxis sind Fälle der Abberufung von gewählten Beamten äußerst selten und besitzen keine Bedeutung für die direkte Demokratie im Sinne Taiwans.",
-    "fork_cause": "Das System von 「罷免」 in Taiwan erfüllt eine substantielle demokratische Funktion und ist ein wichtiger Bestandteil des Mechanismus der direkten Demokratie in Taiwan.",
-    "textHash": "bdd211491bd3"
+    "taiwan_path": "Nach der Gesetzesänderung im Jahr 2016 wurde die Hürde für das System von 「罷免」 in Taiwan deutlich gesenkt. Im Jahr 2020 wurde der Bürgermeister von Kaohsiung, Han Kuo-yu, durch 「罷免」 abberufen, und im Jahr 2021 wurden der Stadtrat von Taoyuan, Wang Hao-yu, und der Abgeordnete Chen Po-wei nacheinander durch 「罷免」 abberufen (der Fall von 陳柏惟 ist der einzige bisher erfolgreich durchgeführte Fall einer Abberufung eines Parlamentsmitglieds). Die 「罷免投票」 (Abstimmung über die Abberufung) ist zu einer neuen Normalität in der demokratischen Politik Taiwans geworden.",
+    "china_path": "China hat nominell Verfahren zur 「罷免」 (Abberufung), aber in der Praxis sind Fälle der Abberufung von gewählten Beamten äußerst selten und besitzen keine Bedeutung der direkten Demokratie im Sinne Taiwans.",
+    "fork_cause": "Das System von 「罷免」 in Taiwan erfüllt eine substantielle demokratische Funktion und ist ein wichtiger Bestandteil des Mechanismus der direkten Demokratie in Taiwan."
   },
   "ban-ma-xian": {
     "gloss": "Zebrastreifen",

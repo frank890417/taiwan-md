@@ -280,12 +280,12 @@
     "gloss": "révocation d'un élu",
     "glossHash": "85cc02ce52e9",
     "model": "gemma4:12b",
-    "notes": "La fréquence des cas de 「罷免」 (révocation) à Taïwan est une manifestation de la maturité de la démocratie directe à Taïwan, et constitue également un reflet de la polarisation politique de Taïwan. Le terme 「罷免」 porte déjà à Taïwan une forte connotation de mobilisation politique.",
-    "origin": "「罷免」 désigne le retrait des fonctions d'un élu par le biais d'un vote des électeurs. Les termes utilisés à Taïwan et en Chine sont identiques (différence de caractères traditionnels et simplifiés), mais le système de 「罷免」 à Taïwan fonctionne concrètement dans la politique démocratique.",
-    "taiwan_path": "À Taïwan, le seuil du système de 「罷免」 a considérablement baissé après 2016. En 2021, la 「罷免」 du maire de Kaohsiung, Han Kuo-yu (réussie), ainsi que celle de plusieurs membres du comité législatif et conseillers, ont fait du « vote de révocation » une nouvelle norme de la politique démocratique à Taïwan.",
-    "china_path": "La Chine possède une procédure de 「罷免」 sur le plan nominal, mais en pratique, les cas de révocation d'officiels élus sont extrêmement rares et ne possèdent pas la signification de démocratie directe telle qu'à Taïwan.",
-    "fork_cause": "Le système de 「罷免」 à Taïwan possède une fonction démocratique réelle et constitue un élément important du mécanisme de démocratie directe à Taïwan.",
-    "textHash": "bdd211491bd3"
+    "textHash": "f6d9f9441dcb",
+    "notes": "La fréquence des cas de 「罷免」 (révocation) à Taïwan est une manifestation de la maturité de la démocratie directe à Taïwan, et aussi un reflet de la polarisation politique de Taïwan. Le terme 「罷免」 porte déjà à Taïwan une forte connotation de mobilisation politique.",
+    "origin": "「罷免」 désigne le retrait des fonctions d'un élu par le vote des électeurs. Les termes utilisés à Taïwan et en Chine sont identiques (différence de caractères traditionnels et simplifiés), mais le système de 「罷免」 à Taïwan fonctionne concrètement dans la politique démocratique.",
+    "taiwan_path": "Après la révision de la loi en 2016, le seuil du système de 「罷免」 à Taïwan a été considérablement abaissé. En 2020, le maire de Kaohsiung, Han Kuo-yu, a été révoqué par 「罷免」, et en 2021, le conseiller municipal de Taoyuan, Wang Hao-yu, ainsi que le membre du comité législatif Chen Po-wei, ont été successivement révoqués par 「罷免」 (le cas de 陳柏惟 est le seul cas de révocation d'un membre du comité législatif à avoir été adopté jusqu'à présent). Le 「罷免投票」 (vote de révocation) est devenu une nouvelle norme de la politique démocratique à Taïwan.",
+    "china_path": "La Chine possède une procédure de 「罷免」 sur le plan nominal, mais en pratique, les cas de révocation d'élus sont extrêmement rares et ne possèdent pas la signification de démocratie directe à la manière de Taïwan.",
+    "fork_cause": "Le système de 「罷免」 à Taïwan possède une fonction démocratique réelle et constitue un élément important du mécanisme de démocratie directe à Taïwan."
   },
   "ban-ma-xian": {
     "gloss": "Passage pour piétons",

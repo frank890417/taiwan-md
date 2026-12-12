@@ -280,12 +280,12 @@
     "gloss": "revogação de mandato",
     "glossHash": "85cc02ce52e9",
     "model": "gemma4:12b",
-    "notes": "A ocorrência frequente de casos de 「罷免」 (revogação de mandato) em Taiwan é uma manifestação da maturidade da democracia direta em Taiwan, e também um reflexo da polarização política da ilha. O termo 「罷免」 já carrega um forte significado de mobilização política em Taiwan.",
-    "origin": "「罷免」 refere-se à remoção do cargo de um funcionário eleito por meio de votação dos eleitores. O termo usado em Taiwan e na China é o mesmo (apenas diferença entre caracteres tradicionais e simplificados), mas o sistema de 「罷免」 em Taiwan possui um funcionamento prático na política democrática.",
-    "taiwan_path": "O sistema de 「罷免」 em Taiwan teve seus requisitos reduzidos significativamente após 2016. Em 2021, ocorreu a 「罷免」 (revogação) da prefeita de Kaohsiung, Han Kuo-yu (bem-sucedida), além de vários membros do parlamento e legisladores. A 「罷免投票」 (votação de revogação) tornou-se uma nova normalidade na política democrática de Taiwan.",
-    "china_path": "A China possui procedimentos de 「罷免」 nominalmente, mas, na prática, casos de 「罷免」 de funcionários eleitos são extremamente raros e não possuem o significado de democracia direta como em Taiwan.",
-    "fork_cause": "O sistema de 「罷免」 em Taiwan possui funções democráticas substanciais e é uma composição importante do mecanismo de democracia direta de Taiwan.",
-    "textHash": "bdd211491bd3"
+    "textHash": "f6d9f9441dcb",
+    "notes": "A ocorrência frequente de casos de 「罷免」 (revogação de mandato) em Taiwan é uma manifestação da maturidade da democracia direta em Taiwan, sendo também um reflexo da polarização política em Taiwan. O termo 「罷免」 já carrega um forte significado de mobilização política em Taiwan.",
+    "origin": "「罷免」 refere-se à remoção do cargo de um funcionário eleito por meio de votação dos eleitores. O termo usado em Taiwan e China é o mesmo (apenas diferença entre caracteres tradicionais e simplificados), mas o sistema de 「罷免」 em Taiwan possui um funcionamento prático na política democrática.",
+    "taiwan_path": "Após a revisão da lei em 2016, o limiar para o sistema de 「罷免」 em Taiwan diminuiu significativamente. Em 2020, o prefeito de Kaohsiung, Han Kuo-yu, foi destituído por 「罷免」; em 2021, o vereador de Taoyuan, Wang Hao-yu, e o membro do parlamento, Chen Po-wei, foram sucessivamente destituídos por 「罷免」 (o caso de 陳柏惟 é o único caso de destituição de membro do parlamento aprovado até hoje). A 「罷免投票」 (votação de revogação) tornou-se uma nova normalidade na política democrática de Taiwan.",
+    "china_path": "A China possui procedimentos de 「罷免」 nominalmente, mas, na prática, casos de destituição de funcionários eleitos são extremamente raros e não possuem o significado de democracia direta do estilo de Taiwan.",
+    "fork_cause": "O sistema de 「罷免」 em Taiwan possui funções democráticas substanciais e é uma composição importante do mecanismo de democracia direta em Taiwan."
   },
   "ban-ma-xian": {
     "gloss": "faixa de pedestres",
