@@ -124,8 +124,14 @@ def ga_client():
     return BetaAnalyticsDataClient(credentials=_ga_credentials())
 
 
+_SC_SERVICE = None
+
+
 def sc_service():
-    """Return a Search Console API service (webmasters v1, readonly)."""
+    """Return a Search Console API service (webmasters v1, readonly). Built once per process."""
+    global _SC_SERVICE
+    if _SC_SERVICE is not None:
+        return _SC_SERVICE
     try:
         from google.oauth2 import service_account
         from googleapiclient.discovery import build
@@ -138,7 +144,8 @@ def sc_service():
         str(_cred_path()),
         scopes=["https://www.googleapis.com/auth/webmasters.readonly"],
     )
-    return build("searchconsole", "v1", credentials=creds)
+    _SC_SERVICE = build("searchconsole", "v1", credentials=creds, cache_discovery=False)
+    return _SC_SERVICE
 
 
 # ── GA4 query helpers (used by ga-query.py / ga-window-compare.py) ────────────
@@ -201,17 +208,70 @@ def ga_realtime(dimensions, metrics, limit=None):
              "mets": [m.value for m in r.metric_values]} for r in resp.rows]
 
 
-def sc_query(dimensions, start, end, dim_filters=None, row_limit=1000):
+SC_PAGE_SIZE = 25000  # Search Analytics API 單次上限
+
+
+def _sc_execute(body, retries=3):
+    """一次 API 呼叫；429／5xx 退避重試（日帳回填一次打幾百次，偶發限流不該整批失敗）。"""
+    import time
+    for attempt in range(retries + 1):
+        try:
+            return sc_service().searchanalytics().query(
+                siteUrl=sc_site_url(), body=body).execute()
+        except Exception as e:  # noqa: BLE001
+            status = getattr(getattr(e, "resp", None), "status", None)
+            if attempt < retries and status in (429, 500, 502, 503, 504):
+                time.sleep(2 ** attempt * 5)
+                continue
+            raise
+
+
+def sc_query(dimensions, start, end, dim_filters=None, row_limit=1000,
+             data_state=None, search_type=None):
     """Run a Search Console query. dim_filters: list of dicts
     {dimension, operator, expression}. Returns list of
-    {keys, clicks, impressions, ctr, position}."""
-    body = {"startDate": start, "endDate": end,
-            "dimensions": dimensions, "rowLimit": row_limit}
-    if dim_filters:
-        body["dimensionFilterGroups"] = [{"filters": dim_filters}]
-    rows = sc_service().searchanalytics().query(
-        siteUrl=sc_site_url(), body=body).execute().get("rows", [])
+    {keys, clicks, impressions, ctr, position}.
+
+    row_limit > 25,000 時用 startRow 往下翻到 row_limit 或 API 沒資料為止；
+    row_limit <= 0 = 抓到底。data_state: None/'final'（只要結算完的日子，API 預設）
+    或 'all'（含最近一兩天還在變的數字）。search_type: web（預設）/image/video/news/discover。
+    """
+    rows = []
+    start_row = 0
+    while True:
+        want = SC_PAGE_SIZE if row_limit <= 0 else min(SC_PAGE_SIZE, row_limit - len(rows))
+        if want <= 0:
+            break
+        body = {"startDate": start, "endDate": end,
+                "dimensions": dimensions, "rowLimit": want}
+        if start_row:
+            body["startRow"] = start_row
+        if dim_filters:
+            body["dimensionFilterGroups"] = [{"filters": dim_filters}]
+        if data_state:
+            body["dataState"] = data_state
+        if search_type:
+            body["type"] = search_type
+        batch = _sc_execute(body).get("rows", [])
+        rows.extend(batch)
+        if len(batch) < want:
+            break
+        start_row += len(batch)
     return rows
+
+
+def sc_last_final_date(lookback_days=10):
+    """SC 結算完（dataState=final）的最後一天，YYYY-MM-DD；查不到回 None。
+
+    SC 約落後兩到三天；dataState=all 會多給一兩天還在長的數字（2026-12-11 在
+    12-12 抓是 688 點擊，12-13 再抓是 1,606）。日帳只收 final 的日子。
+    """
+    from datetime import date, timedelta
+    end = date.today().isoformat()
+    start = (date.today() - timedelta(days=lookback_days)).isoformat()
+    rows = sc_query(["date"], start, end, row_limit=lookback_days + 2, data_state="final")
+    dates = sorted(r["keys"][0] for r in rows if r.get("keys"))
+    return dates[-1] if dates else None
 
 
 if __name__ == "__main__":
