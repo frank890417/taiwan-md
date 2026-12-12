@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-sourceCommitSha: 'f6d049f619'
-sourceContentHash: 'sha256:53da925e7fa0c8af'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:0afec5a8b27c65c2'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-12-05T01:50:39+08:00'
+translatedAt: '2026-12-12T15:57:02.156371+00:00'
 ---
 
 > Di klinik internal di ujung gang rumahmu, dokter hanya butuh 25 detik untuk menyelesaikan penilaian risiko diabetes yang dulu memakan 20 menit. Karyawan FamilyMart hanya butuh tiga menit untuk menyelesaikan pemesanan makanan segar yang dulu butuh lima belas menit. Pertanyaan layanan pelanggan yang kamu ajukan di LINE, yang menjawab bukan manusia. Orang Taiwan berinteraksi dengan AI selusin kali sehari, namun hampir tidak ada yang menyadari hal ini.
@@ -155,7 +155,7 @@ AI di Taiwan, sudah bukan topik berita teknologi. Ia jadi bagian bahasa sehari-h
 
 ## Bacaan Lanjutan
 
-- [Pengembangan Kecerdasan Artifisial Taiwan dan Strategi Masa Depan: Dari Nobel Ganda 2024 ke Pasar Malam Ningxia](/id/technology/artificial-intelligence-development-strategy) — Menarik pengamatan tingkat skenario AI sehari-hari ke papan catur keseluruhan: keras 90%, lapisan lunak tapi tidak ada nama Taiwan masuk Nobel 2024, ketegangan struktural.
-- [Industri AI Kecerdasan Artifisial](/id/technology/artificial-intelligence-industry)
-- [Pengembangan AI](/id/technology/ai-development-in-taiwan)
-- [Sekolah Kecerdasan Artifisial Taiwan](/id/technology/taiwan-ai-academy) — Delapan ribu lebih insinyur gimana masuk AI sehari-hari: dari buka 2018 sampai alumni tembus 10 ribu 2024, sejarah pembentukan.
+- [Perkembangan Kecerdasan Buatan Taiwan dan Strategi Masa Depan: Dari Dua Penghargaan Nobel 2024 hingga Pasar Malam Ningxia](/id/technology/artificial-intelligence-development-strategy) — Membawa observasi berbasis skenario harian AI kembali ke papan catur secara keseluruhan: ketegangan struktural di mana perangkat keras mencakup 90%, namun lapisan perangkat lunak tidak memiliki satu pun nama Taiwan yang masuk dalam Nobel 2024.
+- [Industri Kecerdasan Buatan (AI)](/id/technology/artificial-intelligence-industry) — Dari sisi korporasi: bagaimana industri seperti medis, manufaktur, dan keuangan menerapkan AI di lapangan.
+- [Kebangkitan Negara Kepulauan AI: Kerangka Kebijakan Kecerdasan Buatan Taiwan](/id/technology/ai-development-in-taiwan) — Dari sisi pemerintah: mulai dari "Strategi Besar Negara Kecil AI" tahun 2017, dua fase Rencana Aksi AI, hingga Undang-Undang Dasar Kecerdasan Buatan.
+- [Sekolah Kecerdasan Buatan Taiwan](/id/technology/taiwan-ai-academy) — Bagaimana lebih dari delapan ribu insinyur masuk ke dalam keseharian AI: sejarah pengembangan dari pembukaan sekolah pada 2018 hingga jumlah alumni yang menembus angka sepuluh ribu pada 2024.
