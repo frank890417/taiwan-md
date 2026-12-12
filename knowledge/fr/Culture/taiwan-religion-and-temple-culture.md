@@ -1,259 +1,331 @@
 ---
-title: 'La foi religieuse à Taïwan : un empire de croyances né de la peur'
-description: "Île avec la plus haute densité de temples au monde et le deuxième rang en liberté religieuse en Asie. Les deux principales croyances, les divinités royales (Wangye) et Mazu, ont toutes deux des origines liées aux épidémies et à la mort. De l'introduction des statues par les migrants militaires au XVIIe siècle via le détroit de Blackwater, à 94 points dans le rapport sur la liberté en 2025 ; du bannissement du Quanzhen Taoïsme en 1953 à sa première légalisation après la levée de la répression en 1987 ; et des chemins distincts empruntés par les quatre grandes écoles bouddhistes et l'Église Réformée dans leurs relations avec le pouvoir politique – la foi à Taïwan ne se trouve pas dans les textes sacrés, mais dans l'encens des coins de rue."
+title: 'Croyances religieuses à Taïwan : un empire de la foi né de la peur'
+description: "Cette île possède la plus forte densité de temples au monde et se classe deuxième en Asie pour la liberté religieuse. Les deux grandes croyances populaires — les Wangye et Mazu — ont des origines historiques liées aux épidémies et à la mort. Des migrants militaires du XVIIe siècle transportant des statues sacrées à travers le détroit de Taïwan, jusqu'au score de 94 lors du rapport sur la liberté de 2025 ; de l'interdiction de l'I-Kuan Tao en 1953 et sa première légalisation après la levée de l'état de siège en 1987, jusqu'aux quatre grandes branches du bouddhisme et à l'Église presbytérienne suivant des trajectoires distinctes dans leurs relations avec l'État — la foi à Taïwan ne se trouve pas dans les écritures, mais dans l'encens qui brûle au coin de la rue."
 date: 2026-04-28
 category: 'Culture'
 tags:
   [
     'religion',
     'temple',
-    'croyance populaire',
+    'croyances populaires',
     'Mazu',
-    'divinité royale',
+    'Wangye',
     'bouddhisme',
     'taoïsme',
-    'Quanzhen Taoïsme',
-    'Église Réformée',
-    'Sanmiu',
+    'I-Kuan Tao',
+    'Église presbytérienne',
+    'Temple Baoan',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
-readingTime: 22
 featured: true
 lastVerified: 2026-04-28
 lastHumanReview: true
+image: '/article-images/culture/dalongdong-baoan-temple-sanchuan-hall-2017.webp'
+imageAlt: 'La salle Sanchuan du temple Baoan de Dalongdong, avec des sculptures en céramique colorée et des mosaïques sur le faîtage du toit, et des colonnes de pierre sculptées de dragons sous les avant-toits.'
+imageCredit: '林高志 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%BE%8D%E5%B3%92%E4%BF%9D%E5%AE%89%E5%AE%AE20171210_1_(2).jpg'
+readingTime: 22
 sporeLinks:
-  [
-    "{'id': 6, 'platform': 'threads', 'date': '2026-04-06', 'url': 'https://www.threads.com/@taiwandotmd/post/DWx7dvkEcNA'}",
-    "{'id': 7, 'platform': 'x', 'date': '2026-04-06', 'url': 'https://x.com/taiwandotmd/status/2041042663613608298'}",
-  ]
+  - id: 6
+    platform: 'threads'
+    date: '2026-04-06'
+    url: 'https://www.threads.com/@taiwandotmd/post/DWx7dvkEcNA'
+  - id: 7
+    platform: 'x'
+    date: '2026-04-06'
+    url: 'https://x.com/taiwandotmd/status/2041042663613608298'
 translatedFrom: 'Culture/台灣宗教與寺廟文化.md'
-sourceCommitSha: '4f3974f86'
-sourceContentHash: 'sha256:e70a2042c1d5dde1'
-sourceBodyHash: 'sha256:686b83435fcce4c2'
-translatedAt: '2026-09-21T15:57:40.023941+00:00'
+sourceCommitSha: 'a427382725'
+sourceContentHash: 'sha256:c32769188e20a14b'
+sourceBodyHash: 'sha256:a513b963227b885c'
+translatedAt: '2026-12-12T19:13:04.189139+00:00'
 ---
 
-# L'empire de la foi taïwanaise : une religion née de la peur
+# La religion à Taïwan : un empire de foi né de la peur
 
-> **Aperçu en 30 secondes :** Il existe environ quinze mille édifices religieux enregistrés à Taïwan, plus que le nombre de supérettes sur l'île. Les plus nombreux ne sont pas les temples Mazu (environ 672), mais les temples des _Wangye_ (environ 1 330) — des dieux de la peur originaires du « navire d'exorcisme » (_sòngwēn wánchuán_). Dans un même temple, vous pourriez trouver Guanyin bouddhiste, le Grand Empereur Jade taoïste, et les esprits locaux vénérés par les communautés. Chaque année en mars lunaire, plus d'un million de personnes participe à la procession Mazu de Dajia pendant neuf jours et huit nuits, parcourant 340 kilomètres. En 2014, le Temple Xingtiang, qui accueillait six millions de visiteurs par an, a retiré toutes ses urnes à encens, devenant le premier grand temple « sans encens » de Taïwan. En 2025, Freedom House classera Taïwan comme l'un des pays les plus libres d'Asie. La foi sur cette île n'a jamais été une affaire abstraite ; elle est présente dans la ruelle où vous vivez, depuis le débarquement des migrants militaires au XVIIe siècle.
+> **Résumé en 30 secondes :** On dénombre environ 15 000 édifices religieux enregistrés à Taïwan, soit plus que le nombre de supérettes sur l'île. Parmi les temples enregistrés, la divinité principale la plus fréquente n'est pas Mazu (environ 1 030 temples), comme beaucoup l'imaginent, mais Wangye (environ 1 530 temples) — une divinité de la peur issue du rituel des « navires de l'瘟神 » (_wēnshen_), spécialisée dans la lutte contre les épidémies. Dans un même temple, vous pouvez voir cohabiter Guanyin (bouddhisme), l'Empereur de Jade (taoïsme) et le Dieu de la Terre (croyances populaires) partageant le même encens. Chaque année, au troisième mois lunaire, plus d'un million de personnes suivent la procession de Mazu de Dajia pendant neuf jours et huit nuits, parcourant 340 kilomètres. En 2014, le temple Xingtian, qui reçoit six millions de visiteurs par an, a retiré tous ses brûle-encens, devenant le premier grand temple « sans encens » de Taïwan. Dans son rapport sur la liberté mondiale de 2025, Freedom House a classé Taïwan comme le deuxième pays le plus libre d'Asie. À Taïwan, la foi n'est jamais une affaire abstraite — elle se trouve au coin de votre rue, et elle a commencé dès l'instant où les migrants militaires ont débarqué au XVIIe siècle.
 
-En 1995, un homme nommé Liao Wu-chih se tenait sur le toit du Temple Bao'an de Dalongdong à Taipei, regardant les maîtres mosaïstes réintégrer des pièces de verre coloré dans leur place d'il y a deux cents ans[^1]. Le Bao'an Gong a été construit en 1804 par une communauté immigrée de Tong’an qui vénérait le Grand Empereur Baosheng. Après avoir traversé les périodes du régime japonais, l'après-guerre et l'expansion urbaine, il était délabré dans les années 1990. Le gouvernement taïwanais l'a classé monument historique de deuxième catégorie en 1985, mais rien n'a été restauré après cette classification.
+En 1995, un homme nommé Liao Wu-chih se tenait sur le toit du temple Bao'an de Dalongdong à Taipei, observant des maîtres artisans en _jiànnián_ (art de la sculpture en céramique émaillée) replacer des morceaux de verre coloré à leur emplacement d'il y a deux cents ans[^1]. Construit en 1804 par des migrants de Tong'an ayant apporté le culte de Baosheng Dadi, le temple Bao'an a traversé l'occupation japonaise, l'après-guerre et l'expansion urbaine, pour finir dans un état de délabrement avancé dans les années 1990. Le gouvernement taïwanais l'a classé monument historique de second rang en 1985, mais personne ne l'a restauré depuis.
 
-Liao Wu-chih a décidé de financer la restauration lui-même. Pendant sept ans, sans prendre un centime du gouvernement, il a insisté pour utiliser les méthodes et matériaux d'origine[^2]. Il a recruté des maîtres artisans spécialisés en mosaïque, sculpture sur pierre, sculpture sur bois et peinture à partir de toute Taïwan ; certaines techniques étaient presque perdues. « C'est facile de restaurer un vieux temple avec de nouveaux matériaux », a-t-il déclaré lors d'un entretien, « mais ce n'est pas une restauration, c'est une rénovation. »
+Liao Wu-chih a décidé de lever des fonds pour le restaurer lui-même. Pendant sept ans, sans recevoir un centime du gouvernement, il a insisté pour utiliser les méthodes et les matériaux d'origine[^2]. Il a fait venir de toute l'île des maîtres de la sculpture en céramique, de la pierre, du bois et de la peinture, dont certaines techniques étaient sur le point de disparaître. « Il est facile de restaurer un vieux temple avec des matériaux neufs », a-t-il déclaré lors d'un entretien ultérieur, « mais alors ce n'est plus une restauration, c'est de la rénovation. »
 
-En 2003, le Bao'an Gong a reçu le Prix du patrimoine culturel pour l'Asie-Pacifique de l'UNESCO, faisant de Taïwan le premier récipiendaire[^3]. Le jury a écrit : « Un modèle de restauration basée sur la communauté. » (_A model for community-based restoration._).
+En 2003, le temple Bao'an a reçu le prix de l'UNESCO pour la préservation du patrimoine culturel en Asie-Pacifique, étant le premier de Taïwan à l'obtenir[^3]. Le jury a écrit : « Un modèle de restauration communautaire. » (_A model for community-based restoration._)
 
-Cette histoire est en réalité un microcosme de l'histoire religieuse de toute l'île : lorsque le gouvernement se retire, le peuple prend le relais ; les techniques sont menacées d'extinction, mais quelqu'un s'y tient ; le temple n'est pas juste un lieu de culte, c'est un réceptacle de la mémoire urbaine. Pour comprendre pourquoi cette île abrite la plus grande densité de temples au monde, il faut remonter à plus de trois cents ans : ceux qui ont lié les idoles à leur corps et traversé le détroit du Paix avec des paris risqués.
+Cette histoire est en réalité un microcosme de l'histoire religieuse de l'île : quand l'État se retire, le peuple prend le relais ; quand les savoir-faire disparaissent, certains s'obstinent à les transmettre ; et un temple n'est pas qu'un temple, c'est un réceptacle de la mémoire urbaine. Pour comprendre pourquoi Taïwan possède la plus forte densité de temples au monde, il faut remonter plus de trois cents ans : à ces hommes qui attachaient des statues de divinités sur leur corps et risquaient leur vie pour traverser le « Caniveau Noir » (_Heishuigou_, le détroit de Taïwan).
 
-### Pourquoi y a-t-il quinze mille temples sur cette île ?
+### Pourquoi Taïwan compte-t-elle 15 000 édifices religieux ?
 
-Selon les statistiques du Ministère de l'Intérieur, il y a environ 15 000 édifices religieux enregistrés à Taïwan en 2024[^4] : plus que les quelque 13 000 supérettes de toute l'île[^5]. Tainan est la ville avec la plus grande densité de temples, comptant 1 641 en 2015[^6].
+Selon les statistiques du ministère de l'Intérieur, à la fin de l'année 2025, Taïwan comptait 12 397 temples enregistrés et 2 855 églises (ou chapelles), soit un total d'environ 15 250 édifices religieux[^4][^46] : ce qui est supérieur aux environ 14 200 supérettes de l'île[^5]. Près des deux tiers sont des temples taoïstes. Tainan est la ville ayant la plus forte densité de temples, avec 1 641 recensés en 2015[^6].
 
-Mais sous ce chiffre se cache une contradiction ignorée par beaucoup : **le plus grand groupe n'est pas le culte Mazu, mais celui des _Wangye_**.
+```tw-bars
+À la fin de 2025, 15 252 édifices religieux sont enregistrés, dont près des deux tiers sont des temples taoïstes.
+*Temples taoïstes | 9 824
+Églises chrétiennes | 2 373
+Temples bouddhistes | 2 277
+Églises catholiques | 429
+Temples Yiguandao | 243
+Autres religions | 106
+Source : Bureau des statistiques du ministère de l'Intérieur, « Aperçu de l'enregistrement des temples » et « Aperçu de l'enregistrement des églises », fin 2025 (année de la République 114).
+```
 
-La « Base de données des temples taïwanais » du Yuan académique central a croisé les registres religieux du Ministère de l'Intérieur et révélé qu'il y avait environ 1 330 temples dédiés aux _Wangye_ contre environ 672 pour Mazu, soit près du double[^25]. « Le culte des _Wangye_ est particulièrement florissant dans le sud de Taïwan, au même titre que le culte Mazu dans le centre de Taïwan. On dit : 'les _Wangye_ du Sud et Mazu du Centre', ou on parle aussi de 'Mazu folle de mars et des _Wangye_ de avril' »[^26].
+Mais derrière ce chiffre se cache un contraste dont beaucoup n'ont pas conscience : **la catégorie la plus importante n'est pas celle des temples de Mazu, mais celle des temples de Wangye**.
 
-Qui sont les _Wangye_ ? Leur fonction initiale était celle de **dieux de la peste**. « Le culte des _Wangye_ provient initialement des navires d'exorcisme le long des côtes du sud-est de la Chine, dérivant depuis Xiamen et Quanzhou vers les côtes sud-ouest de Taïwan »[^27]. Les habitants côtiers personnifiaient la peste : un bateau en bois rempli d'offrandes était propulsé dans la mer, dans l'espoir que la maladie s'en aille avec le navire. Le navire dérivant jusqu'à Taïwan fut récupéré et vénéré par les locaux, transformant ainsi le dieu de la peste en un dieu protecteur.
+Le registre national des temples du ministère de l'Intérieur (version de décembre 2026) recense 12 433 temples enregistrés. En examinant la première divinité principale de chaque temple, on constate que les Wangye comptent pour 1 533 temples, tandis que Mazu en compte 1 031. Les temples de Wangye sont donc presque 50 % plus nombreux que ceux de Mazu. En deuxième position se trouve le Dieu de la Terre (_Tudigong_), avec 1 399 temples[^25].
 
-> **📝 Note du curateur :** Le dieu le plus populaire d'une île est né de la peur de la peste. Ce n'est pas un choix empreint de miséricorde, mais une réaction de survie dans une société immigrée et médicalement en retard — confier ce qui est incontrôlable à une personnalité imaginée. Lorsque les maladies sont devenues contrôlables, les _Wangye_ ne sont pas disparus ; leur fonction s'est transformée pour devenir celle des chasseurs de mauvais esprits, garants de la paix et protecteurs. Les dieux ne meurent pas, ils changent juste de métier.
+```tw-bars
+Divinités principales des temples enregistrés : les Wangye sont près de 50 % plus nombreux que Mazu.
+*Wangye | 1 533
+Tudigong | 1 399
+Shakyamuni (Bouddha) | 1 095
+*Mazu | 1 031
+Guanyin | 1 021
+Xuantian Shangdi | 770
+Guansheng Dijun | 536
+Baosheng Dadi | 271
+Source : Registre des temples du système national d'information religieuse du ministère de l'Intérieur, téléchargé en décembre 2026 (total de 12 433 temples).
+```
 
-Mazu suit une logique similaire. Mazu était à l'origine une déesse marine du Fujian Song, dont la fonction était d'assurer le voyage en mer des pêcheurs. Au XVIIe siècle, les migrants militaires ont transporté l'image de Mazu sur les mâts des bateaux traversant le détroit de Taïwan (le détroit de Taiwan). Lorsque le bateau arrivait, la déesse venait aussi. Mais la fonction de Mazu sur l'île s'est rapidement élargie : d'une déesse marine à une guérisseuse, une chasseuse de mauvais esprits, une aide à la conception, une protectrice des récoltes, une assistante aux examens et une promotrice du commerce : elle tout gère. Une déesse dont la fonction était unique est devenue une mère divine complète pour l'île.
+```tw-note
+Note explicative
+Le nombre de divinités principales est une somme calculée par l'auteur à partir du registre des temples du ministère de l'Intérieur : pour chaque temple, seule la première divinité mentionnée dans la colonne « Divinité principale » est prise en compte. Les noms contenant « Qiansui » ou « Wangye » sont comptabilisés comme Wangye (les divinités théâtrales comme Xiqin Wangye ou Tiandu Qiansui ne sont pas incluses). Les noms contenant « Fude » ou « Tudi » sont comptabilisés comme Tudigong. Les noms contenant « Tianshang Shengmu » ou « Mazu » sont comptabilisés comme Mazu. Guanyin Bosatsu, Guanyin Fozu, etc., sont regroupés sous Guanyin ; les autres sont classés selon leur nom. Le registre ne recense que les temples enregistrés auprès du gouvernement ; les autels privés et les petits temples non enregistrés ne sont pas inclus. Ce classement ne représente donc que les temples officiellement enregistrés.
+```
 
-Le Dieu Terrestre (_Tǔdì Gōng_) a suivi le même chemin. Il était à l'origine un dieu des champs dans une société agricole, responsable de la récolte d'un champ ; après l'urbanisation, sa fonction s'est déplacée vers le commerce. Certains temples du Dieu Terrestre dans le district Xinyi de Taipei sont considérés comme « particulièrement doués pour faire gagner de l'argent », avec un flux d'offrandes abondant[^28]. Les fonctions des divinités évoluent en fonction de la structure sociale.
+« La foi en Wangye est particulièrement forte dans le sud de Taïwan, rivalisant avec la foi en Mazu du centre de l'île ; on dit communément : "Wangye au sud, Mazu au centre", ou encore "En mars, on suit la folie de Mazu, en avril, on célèbre la naissance de Wangye". »[^26]
 
-### Trois cent quarante kilomètres, neuf jours et huit nuits
+Qui est le dieu Wangye ? Sa fonction originelle est celle d'un **dieu des épidémies**. « La foi en Wangye trouve ses origines dans les rituels de navires de l'瘟神 (_wēnshen_) sur les côtes du sud-est de la Chine, qui ont dérivé de la région de Xiamen et de Quanzhou vers les côtes du sud-ouest de Taïwan. »[^27] Les habitants des côtes fabriquaient une incarnation de l'épidémie : un bateau en bois chargé d'offrandes qu'ils poussaient en mer, espérant que la maladie partirait avec le navire. Les navires ayant dérivé jusqu'à Taïwan ont été récupérés par les locaux qui ont érigé des temples pour les vénérer ; ainsi, le dieu des épidémies est devenu une divinité protectrice.
 
-Chaque mars lunaire, toute l'île est prise en charge par une marche religieuse.
+![Lors de la cérémonie de l'envoi du roi à Donggang, le navire rituel brûle sur la plage au milieu de montagnes de papier de l'encens](/article-images/culture/donggang-wangye-boat-burning-2015.webp)
+_Cérémonie d'envoi du navire lors du festival de l'accueil du roi à Donggang, Pingtung, en 2015. Le navire rituel est brûlé sur la plage pour que le seigneur Qiansui emporte les maladies avec lui. Photo : Oliver515 / Wikimedia Commons, CC BY-SA 4.0_
 
-La procession Mazu du Temple Zhenlan à Dajia, qui a commencé le soir du 4 avril 2025, se termine le 13 avril, s'étalant sur neuf jours et huit nuits, traversant vingt-et-un municipalités des villes de Taichung, Changhua, Yunlin et Chiayi, en visitant près d'une centaine de temples, pour un total de 340 kilomètres[^8]. La chaîne Discovery l'a classée parmi les trois grands événements religieux mondiaux en 2004[^9]. En 2009, l'UNESCO a inscrit le culte Mazu au patrimoine culturel immatériel de l'humanité[^10].
+> **📝 Note du commissaire :** La divinité majoritaire d'une île est née de la peur des épidémies. Ce n'est pas un choix de compassion, mais un réflexe de survie d'une société de migrants aux moyens médicaux limités — confier ce qui est incontrôlable à une personnalité imaginable. Lorsque les maladies sont devenues contrôlables, Wangye n'a pas disparu ; sa fonction s'est transformée en protection contre le mal, en recherche de paix et en bénédiction.
 
-Un élément particulier lors du parcours : **les stations de ravitaillement** le long du chemin. Elles ne sont pas organisées par les temples, mais spontanément par les résidents locaux. Des nouilles gratuites, du poulet à l'huile de sésame, des massages, des analgésiques, des rasoirs, des serviettes hygiéniques, des boissons énergisantes. « Mazu marche, nous aidons »[^11]. Une vieille grand-mère peut économiser toute une année pour préparer un pot de soupe suffisant pour cent personnes pendant ces quelques jours. Elle ne connaît pas ces fidèles, et ils ne la connaissent pas, mais Mazu les connaît tous.
+La logique est la même pour Mazu. À l'origine, Mazu était une divinité marine de Meizhou, dans le Fujian de la dynastie Song, dont la fonction était de protéger les pêcheurs en mer. Au XVIIe siècle, les migrants militaires ont traversé le « Caniveau Noir » (le détroit de Taïwan) pour venir s'installer sur l'île, emportant avec eux des statues de Mazu fixées aux mâts des navires. Le bateau est arrivé, et la divinité aussi. Mais sur l'île, les fonctions de Mazu se sont rapidement élargies : de déesse de la mer à guérisseuse, protectrice contre le mal, dispensatrice de fertilité, protectrice des récoltes, aide aux examens et soutien au commerce : elle s'occupe de tout. Une divinité marine à fonction unique est devenue la mère protectrice polyvalente de l'île.
 
-Ce qui est encore plus étrange, c'est **la tradition des chariots divins qui changent de direction par eux-mêmes**. Le char n'est pas porté par des humains ; « les gens suivent Mazu » — lorsque le char tourne brusquement, fonce ou fait demi-tour, ceux qui portent le char ne peuvent que suivre, ils ne peuvent pas résister[^12]. C'est le moment le plus physique du culte populaire : le dieu n'est pas dans le ciel, il est dans le bois, et le bois bouge tout seul.
+Le Dieu de la Terre a suivi un chemin similaire. À l'origine dieu des champs dans une société agraire, il gérait les récoltes d'une parcelle ; après l'urbanisation, sa fonction s'est tournée vers le commerce. Certains temples de Tudigong dans le district de Xinyi à Taipei sont réputés pour « particulièrement aider à gagner de l'argent », attirant une foule de fidèles[^28]. Les fonctions des divinités évoluent avec la structure sociale.
 
-Ces dernières années, les processions sont devenues de plus en plus complexes. En 2016, la « culture Mazu » a été inscrite au « Plan Quinquennal XIII » et à l'initiative « Ceinture et Route » de la Chine ; en 2018, une délégation du Fujian a proposé la création d'un organisme de direction national géré par le Département de la Propagande, le Bureau Taïwan, le Ministère de la Culture et le Comité provincial du Fujian pour promouvoir la culture Mazu[^13]. Le PCC emballe Mazu en « déesse de paix inter-détroit » et finance des pèlerinages transfrontaliers. Le problème est que la plupart des fidèles Mazu à Taïwan veulent juste vénérer Mazu, ils ne veulent pas être représentés par qui que ce soit. Il n'y a pas de consensus dans le cortège sur la question : « Mazu est-elle une arme de propagande ? ».
+### 340 kilomètres, neuf jours et huit nuits
 
-> **📝 Note du curateur :** À Taïwan, Mazu est à la fois religion, culture, tourisme et politique. La Chine veut en faire un symbole d'« appartenance commune à la Chine » (_liǎng'àn tóngshǔ yīzhōng_), tandis que les fidèles taïwanais l'utilisent pour en faire « leur propre dieu insulaire » par une marche annuelle de millions de personnes. Un dieu peut être plusieurs choses à la fois ; ce n'est pas une contradiction, c'est un accord tacite à Taïwan.
+Chaque année, au troisième mois lunaire, l'île entière est prise en charge par une marche religieuse.
 
-### Les trois religions partagent le même toit
+La procession de Mazu de la pagode Zhenlan de Dajia commence le 4 avril à 22h45 et se termine le 13 avril. Pendant neuf jours et huit nuits, elle traverse vingt et un cantons dans les quatre comtés de Taichung, Changhua, Yunlin et Chiayi, passant par près de cent temples pour une distance totale de 340 kilomètres[^8]. La chaîne Discovery l'a classée en 2004 parmi les trois plus grands événements religieux au monde[^9]. En 2009, l'UNESCO a inscrit les coutumes de Mazu au patrimoine culturel immatériel de l'humanité[^10].
 
-En entrant dans le Temple Longshan de Wanhua à Taipei, on est confronté à une scène difficilement compréhensible pour un étranger : l'autel principal vénère Guanyin (bouddhisme), tandis qu'à l'arrière se trouvent la Mazu Céleste (taoïsme/religion populaire) et le Duc Wen Chang (taoïsme, qui régit les examens). Sur le côté, on trouve Yue Lao (religion populaire, qui gère le mariage) et Zhu Sheng Niangniang (celle qui donne des enfants), ainsi que Guan Gong (le dieu de la richesse militaire)[^21]. Un temple avec au moins sept divinités appartenant à trois systèmes religieux. Les Taïwanais ne trouvent pas cela en conflit.
+Un aspect est très particulier lors du parcours : **les stations de ravitaillement**. Elles ne sont pas organisées par le temple, mais spontanément par les résidents locaux. Nouilles de riz gratuites, poulet à l'huile de sésame, massages, analgésiques, rasoirs, serviettes hygiéniques, boissons énergisantes... « Mazu marche, tout le monde aide. »[^11] Une grand-mère peut économiser toute l'année juste pour pouvoir cuisiner une soupe suffisante pour cent personnes durant ces quelques jours. Elle ne connaît pas ces fidèles, et les fidèles ne la connaissent pas, mais Mazu, elle, les connaît tous.
 
-C'est là le caractère le plus particulier de la foi taïwanaise : **la synthèse des trois religions n'est pas une philosophie, c'est une disposition spatiale**. Des bouddhistes, taoïstes et pratiquants de croyances populaires fréquentent le même temple, vénérant chacun leur propre dieu sans se détester. Une enquête du Yuan académique en 2019 a également montré cette diversité : 49,3 % des citoyens adhèrent aux religions populaires traditionnelles, 14 % au bouddhisme, 12,4 % au taoïsme, 5,5 % au protestantisme, 2,1 % au Unifié Taoïsme (_Yīguāndào_), et 1,3 % au catholicisme[^29]. Mais en pratique, une personne peut vénérer Mazu, chercher Guanyin, aller au temple du Dieu Terrestre pour les fêtes, ce n'est pas de l'infidélité, c'est la routine.
+Plus incroyable encore est **la tradition du palanquin qui change de direction de lui-même**. Le palanquin n'est pas simplement porté par des hommes ; c'est « l'homme qui suit Mazu » — quand le palanquin tourne brusquement, accélère ou fait demi-tour, les porteurs ne peuvent que suivre sans s'opposer[^12]. C'est le moment le plus physique de la croyance populaire : Dieu n'est pas au ciel, Dieu est dans le bois, et le bois bouge de lui-même.
 
-Comment cette synthèse est-elle apparue ? Le contexte historique est celui des migrants traversant la mer après le XVIIe siècle, apportant leurs dieux d'origine. L'espace insulaire étant limité, les temples ne pouvaient pas être construits en nombre illimité ; donc, les dieux ont été placés ensemble. Avec le temps, c'est la répartition des fonctions plutôt que la distinction confessionnelle qui est devenue la logique dominante : pour les examens, on consulte Wen Chang ; pour le mariage, Yue Lao ; pour le commerce, Guan Gong ; pour la paix, Mazu ; pour avoir des enfants, Zhu Sheng Niangniang. Chaque dieu a sa spécialité, et les fidèles viennent en fonction de leurs besoins, sans se préoccuper de la confession.
+![La foule de la procession à Dajia entoure le palanquin de Mazu, les porteurs coiffés de rouge poussent le palanquin vers l'avant](/article-images/culture/dajia-mazu-pilgrimage-palanquin-2021.webp)
+_Procession de Mazu à Dajia en avril 2021, le palanquin est entouré par la foule dans le centre urbain de Dajia. Photo : Mazubobee / Wikimedia Commons, CC BY-SA 4.0_
 
-Un événement après-guerre a rendu cette synthèse encore plus claire. Le 31 mai 1945, l'armée américaine bombardait Taipei, et le Temple Longshan fut détruit dans son autel principal, mais l'image de Guanyin à l'intérieur était intacte au milieu des décombres[^30]. Les pratiquants de croyances populaires, bouddhistes et taoïstes qui avaient vénéré cette Guanyin ont considéré cela comme un miracle. L'image n'appartenait à aucune religion, ni le miracle.
+Ces dernières années, les processions sont devenues de plus en plus complexes. En 2016, la « culture de Mazu » a été intégrée au « 13e plan quinquennal » et à l'initiative « Belt and Road » de la Chine. En 2018, une délégation du Fujian a proposé la création d'un organisme de direction national composé du Département des affaires de l'Union, du Bureau des affaires taïwanais, du ministère de la Culture et du comité provincial du Fujian pour promouvoir le développement de la culture de Mazu[^13]. Le Parti communiste chinois présente Mazu comme une « déesse de la paix à travers le détroit » et finance des groupes de pèlerinage trans-détroit. Le problème est que la plupart des fidèles de Mazu à Taïwan veulent simplement vénérer Mazu, sans vouloir être représentés par qui que ce soit. La question de savoir si « Mazu est une arme d'unification » ne fait pas l'objet d'un consensus au sein des processions.
 
-> **📝 Note du curateur :** Les Occidentaux demandent souvent « quelle religion pratiquent les Taïwanais », et cette question est en soi erronée — elle suppose que « l'on ne peut adhérer qu'à une seule religion ». Mais pour les Taïwanais, « ce que l'on croit » et « ce que l'on vénère » sont deux choses différentes. On peut dire toute sa vie être bouddhiste, mais en même temps, lors du retour au village le 2e jour du premier mois lunaire, on vénère le Dieu Terrestre ; avant un examen, on va voir Wen Chang ; pour faire des affaires, on va prier Guan Gong. Ce n'est pas de l'infidélité, c'est une répartition des tâches.
+> **📝 Note du commissaire :** À Taïwan, Mazu est simultanément religion, culture, tourisme et politique. La Chine veut en faire un symbole de l'idée que « les deux rives appartiennent à une seule Chine », tandis que les fidèles taïwanais utilisent la marche de millions de personnes pour en faire « la déesse de notre propre île ». Une divinité peut être plusieurs choses à la fois ; à Taïwan, ce n'est pas une contradiction, c'est un accord tacite.
 
-### De l'interdiction à la légalité : 34 ans pour le Unifié Taoïsme
+### Trois religions sous un même toit
 
-En 1953, le gouvernement national a ordonné l'interdiction du Unifié Taoïsme (_Yīguāndào_) sous prétexte qu'il « impliquait des superstitions et perturbait l'ordre public local »[^31]. Cette religion, originaire de Shandong en Chine et combinant les trois systèmes confucéen, bouddhique et taoïste, est passée au clandestin à Taïwan. Elle a été maintenue par la tradition orale pendant trente-quatre ans, sans que le nombre de fidèles ne diminue.
+En entrant dans le temple Longshan de Bangka à Taipei, vous verrez une scène difficile à comprendre pour un étranger : la salle principale est dédiée à Guanyin Bosatsu (bouddhisme), l'une des salles arrière est consacrée à Mazu (taoïsme/croyances populaires), l'autre à Wenchang Dijun (taoïsme, dieu de la réussite aux examens), et les salles latérales accueillent Yuexia Laoren (croyances populaires, dieu du mariage), Zhusheng Niangniang (déesse de la fertilité) et Guansheng Dijun (dieu de la richesse et de la guerre)[^21]. Un seul temple, au moins sept divinités appartenant à trois systèmes religieux différents. Les Taïwanais n'y voient aucun conflit.
 
-En 1987 : l'année où Taïwan a levé l'état d'urgence, quarante législateurs ont signé une pétition pour demander au gouvernement de légaliser le Unifié Taoïsme. En mars 1988, la « Fédération du Unifié Taoïsme de la République de Chine » a été fondée[^32]. Le Unifié Taoïsme est devenu **la première religion taïwanaise à passer du statut illégal au légal** : il a commencé à faire pression quelques mois avant même le dégel (le 15 juillet 1987). En mars 2018, on comptait environ 800 000 fidèles enregistrés[^33].
+![Au crépuscule, la salle principale du temple Longshan de Bangka est éclairée, des fidèles prient près des brûle-encens](/article-images/culture/mengjia-longshan-temple-main-hall-2022.webp)
+_Salle principale du temple Longshan de Bangka au crépuscule en 2022, dédiée à Guanyin Bosatsu, avec Mazu et Wenchang Dijun dans les salles arrière. Photo : Yu tptw / Wikimedia Commons, CC BY-SA 4.0_
 
-La particularité du Unifié Taoïsme est son régime végétarien strict + la synthèse des trois religions + l'expansion mondiale. Il possède des centres dans plus de 80 pays[^34] et prône une vision eschatologique unique, telle que « le Grand Calamitas des Trois Périodes » (_Sān Qī Mò Jié_) ou « le destin des Trois Bouddhas ». Mais la caractéristique la plus facile à comprendre pour les étrangers est : la nourriture dans les centres du Unifié Taoïsme est délicieuse, entièrement végétarienne et gratuite, sans forcer l'adhésion.
+C'est là la particularité des croyances taïwanaises : **l'union des trois religions n'est pas une philosophie, c'est une configuration spatiale**. Bouddhistes, taoïstes et adeptes des croyances populaires entrent dans le même temple, prient leurs propres divinités sans se regarder de travers. Une enquête de l'Academia Sinica en 2019 confirme ce mélange : 49,3 % de la population pratique les religions folkloriques traditionnelles, 14 % le bouddhisme, 12,4 % le taoïsme, 5,5 % le protestantisme, 2,1 % l'Yiguandao et 1,3 % le catholicisme[^29]. Mais dans la pratique, une personne peut simultanément vénérer Mazu, demander l'aide de Guanyin et se rendre au temple du Dieu de la Terre pour les fêtes ; ce n'est pas de l'apostasie, c'est le quotidien.
 
-> **📝 Note du curateur :** L'histoire du Unifié Taoïsme est un microcosme de la libéralisation religieuse à Taïwan. Une religion interdite pendant trente-quatre ans par l'État n'a pas disparu ; elle a accumulé une énergie de mobilisation au niveau local durant cette période souterraine. Elle est devenue un baromètre du réformisme politique avant le dégel — « pouvoir légaliser cette religion clandestine » est devenu un indicateur du degré d'ouverture du gouvernement. Aujourd'hui, le Unifié Taoïsme est l'une des religions dominantes, mais il enseigne aux Taïwanais non seulement une religion, mais aussi que « la répression politique ne peut pas tuer la foi ».
+D'où vient ce mélange ? Historiquement, après le XVIIe siècle, les migrants ont apporté les dieux de leurs régions d'origine. L'espace sur l'île étant limité, on ne pouvait pas construire autant de temples indépendants, alors les divinités ont été regroupées. Avec le temps, la division des fonctions a pris le dessus sur la distinction des sectes : pour les examens, on cherche Wenchang ; pour le mariage, Yuelao ; pour le commerce, Guan Gong ; pour la paix, Mazu ; pour la fertilité, Zhusheng Niangniang. Chaque dieu a sa spécialité, et les fidèles prient selon leurs besoins, sans se soucier de l'appartenance religieuse.
 
-### L'émergence après-guerre : les quatre grandes montagnes du bouddhisme
+Un événement après-guerre a rendu ce mélange encore plus explicite. Le 31 mai 1945, l'armée américaine a bombardé Taipei ; la salle principale du temple Longshan fut détruite, mais la statue de Guanyin Bosatsu à l'intérieur est restée intacte sous les décombres[^30]. À l'époque, les adeptes des croyances populaires, les bouddhistes et les taoïstes qui avaient déjà prié cette Guanyin ont considéré cela comme un miracle. La statue ne distinguait pas les religions, et le miracle non plus.
 
-Si les _Wangye_ et Mazu représentent la peur des migrants traversant la mer, le nouveau bouddhisme représente **un autre besoin de la société taïwanaise après-guerre** : après l'urbanisation, la croissance économique et la diffusion de l'éducation, les gens ne cherchaient plus seulement la paix et la richesse ; ils recherchaient aussi un sens.
+> **📝 Note du commissaire :** Les Occidentaux demandent souvent « quelle religion pratiquent vraiment les Taïwanais », mais la question est mal posée car elle présuppose qu'une personne ne peut pratiquer qu'une seule religion. Pour un Taïwanais, « croire en quoi » et « prier qui » sont deux choses distinctes. Vous pouvez vous dire bouddhiste toute votre vie, tout en allant prier le Dieu de la Terre pour votre famille ou Guan Gong pour vos affaires. Ce n'est pas de l'infidélité, c'est de la spécialisation.
 
-Les quatre grandes montagnes sont apparues dans ce contexte :
+### De l'interdiction à la légalisation : le parcours de 34 ans de l'Yiguandao
 
-- **La Fondation Tzu Chi** (1966, Hualien) : Mère Suprême Cheng Yen a commencé avec trente ménagères qui « vivaient sur cinq mao par jour »[^7]. Aujourd'hui, Tzu Chi compte des bénévoles dans 68 pays et fournit de l'aide dans 136 pays[^35]. Le cœur spirituel de Tzu Chi est « pour le bouddhisme, pour les êtres ».
-- **Fo Guang Shan** (1967, Dahu, Kaohsiung) : Maître Hsing Yun a commencé à construire le temple à Mazhu Garden. Il prône le « Bouddhisme humain » — la loi du Dharma n'est pas dans les montagnes, elle est au milieu des gens. Ils ont fondé 300 temples et centres d'enseignement partout dans le monde, 16 écoles bouddhistes, et ont créé l'Université Nan Hua, l'Université Fo Guang et le Musée de la Statue du Bouddha[^36]. Maître Hsing Yun est décédé à Fo Guang Shan le 5 février 2023, à l'âge vénérable de 97 ans[^37].
-- **Fa Gu Shan** (1989, Jinshan) : Fondé par Maître Sheng Yen. En 1990, il a révélé « améliorer la qualité humaine et construire un paradis terrestre » ; en 1992, il a introduit le concept d'« écologie spirituelle »[^38] : étendre l'écologie du niveau matériel au niveau spirituel, ce qui est devenu un terme culturel important à Taïwan après-guerre.
-- **Zhongtai Zen Temple** (Puli) : Le moine Vui Jue a fondé le Lingquan Si sur la base du Zen Temple de Vui Jue en 1987[^39]. L'achèvement officiel du Zhongtai Zen Temple est le 1er septembre 2001 : « après trois ans de planification et sept ans de construction depuis 1992 »[^40]. Ce décalage générationnel a façonné une voie de méditation très différente des trois autres grandes montagnes. Le moine Vui Jue est décédé le 8 avril 2016, à l'âge vénérable de 90 ans.
+En 1953, le gouvernement nationaliste a ordonné l'interdiction de l'Yiguandao au motif qu'il « impliquait de la superstition et nuisait à l'ordre public »[^31]. Cette religion, originaire du Shandong en Chine et combinant les trois enseignements (confucianisme, bouddhisme, taoïsme), est passée dans la clandestinité à Taïwan, se maintenant par le bouche-à-oreille. En trente-quatre ans, le nombre de fidèles n'a cessé de croître.
 
-Les quatre grandes montagnes ont chacune leur propre stratégie en matière de relations entre religion et politique : Tzu Chi « ne parle pas de politique, fait seulement de la charité » ; l'Église des Anciens « participe activement à la transition démocratique » ; Fo Guang Shan « participe modérément, maintenant un dialogue avec les deux rives ». Même s'agissant d'organisations religieuses, le spectre peut être très large.
+En 1987, l'année de la levée du régime martial à Taïwan, quarante législateurs ont signé une pétition demandant au gouvernement de légaliser l'Yiguandao. En mars 1988, l'« Association Générale Yiguandao de la République de Chine » a été fondée[^32]. L'Yiguandao est devenue **la première religion de Taïwan à passer de l'illégalité à la légalité après la guerre** : le lobbying a même commencé quelques mois avant la levée du régime martial (15 juillet 1987). En mars 2018, on comptait environ 800 000 fidèles enregistrés à Taïwan[^33].
 
-### Le kit médical de Maya: 160 ans du christianisme à Taïwan
+Les caractéristiques de l'Yiguandao sont un végétarisme strict, l'union des trois enseignements et une expansion mondiale. Elle possède des centres dans plus de 80 pays[^34] et prône une vision eschatologique unique basée sur la « fin de la troisième période ». Pour un étranger, le trait le plus compréhensible est que la nourriture dans leurs centres est excellente, entièrement végétalienne, gratuite, et personne ne vous force à vous convertir.
 
-Le 28 mai 1865, le Dr James Laidlaw Maxwell, missionnaire écossais de l'Église des Anciens, a débarqué à Dagou (aujourd'hui Kaohsiung) dans le sud de Taïwan, et a commencé son ministère médical sur la rue Kansi en face du portail ouest de la ville de Taiwan le 16 juin[^41]. C'est le point de départ du christianisme protestant taïwanais.
+> **📝 Note du commissaire :** L'histoire de l'Yiguandao est un microcosme de la libéralisation religieuse à Taïwan. Une religion interdite par l'État pendant trente-quatre ans n'a pas disparu ; elle a au contraire accumulé une force de mobilisation communautaire durant sa période clandestine. À l'aube de la démocratisation, elle est devenue un test pour les réformes politiques — « la capacité à légaliser cette religion clandestine » était un indicateur du degré d'ouverture du gouvernement. Aujourd'hui, l'Yiguandao est l'une des religions dominantes, mais elle a enseigné à Taïwan que la répression politique ne peut pas tuer la foi.
 
-Sept ans plus tard, le 7 mars 1872, George Leslie Mackay de l'Église des Anciens canadienne est débarqué à Tamsui, inaugurant la mission au nord[^42]. L'Oxford School fondée par Mackay à Tamsui (en 1882) est l'un des prototypes de l'éducation moderne taïwanaise. Les hôpitaux et écoles comme ceux de l'Église des Anciens — le Trung Hua, le Changrong, le Danjiang, l'Université de Zhenli — ont toutes leurs racines dans les fondations posées par cette église à la fin du XIXe siècle.
+### L'émergence de l'après-guerre : les quatre piliers du bouddhisme
 
-Ce qui distingue l'Église des Anciens des autres religions, c'est : **son intervention directe en politique**. Le 16 août 1977, l'Église protestante taïwanaise a publié sa « Déclaration des droits de l'homme », appelant publiquement le gouvernement à « prendre des mesures efficaces pour faire de Taïwan un pays nouveau et indépendant »[^43]. À cette époque, Taïwan était sous état d'urgence, et revendiquer ouvertement l'indépendance risquait l'emprisonnement. L'Église des Anciens est devenue l'un des rares groupes civiques locaux à s'exprimer publiquement avant le dégel.
+Si Wangye et Mazu représentent la peur des migrants ayant traversé la mer, le bouddhisme émergent représente **une autre demande de la société taïwanaise d'après-guerre** : après l'urbanisation, la croissance économique et la généralisation de l'éducation, les gens ne cherchent plus seulement la sécurité ou la richesse, mais aussi du sens.
 
-Le catholicisme a aussi ses traces : l'Université de Fu Jen, l'hôpital de Mackay (collaboration précoce) et les missions étrangères de Bai Leng ont servi longtemps les tribus autochtones dans Taidong[^44]. Ces institutions sont moins grandes que les quatre grandes montagnes bouddhistes, mais leur contribution à la santé, à l'éducation et au bien-être social dans les régions rurales est profonde.
+Les quatre grands piliers bouddhistes ont émergé dans ce contexte :
 
-> **📝 Note du curateur :** Pendant 160 ans, le christianisme n'a jamais été une religion majoritaire (avec environ 5 à 6 % de la population), mais son influence dépasse largement le nombre de fidèles. Il a apporté l'éducation moderne, la médecine moderne, l'éducation des femmes, la transcription des langues autochtones, le mouvement du langage vernaculaire et les discours sur les droits de l'homme — ces choses ne proviennent pas de grands autels, mais constituent l'infrastructure sociale entière. L'influence d'une religion ne se mesure pas au nombre de personnes qui vénèrent son dieu, mais à ce qu'elle a fait que la société n'avait pas auparavant.
+- **Fondation Tzu Chi** (1966, Hualien) : La maîtresse Cheng Yen a commencé avec trente ménagères épargnant « cinquante cents par jour »[^7]. Aujourd'hui, Tzu Chi compte des bénévoles dans 68 pays et fournit une aide humanitaire dans 136 pays[^35]. « Pour le bouddhisme, pour tous les êtres vivants » est l'esprit central de Tzu Chi.
+- **Fo Guang Shan** (1967, Dashu, Kaohsiung) : Le maître Hsing Yun a commencé la construction du temple à Dashu en prônant le « bouddhisme humain » — le Dharma ne se trouve pas dans les montagnes, mais parmi les hommes. Il a fondé plus de 300 temples et centres de pratique, 16 académies bouddhistes à travers le monde, ainsi que l'Université Nan Hua, l'Université Fo Guang et le Musée Buddha. Le maître Hsing Yun est décédé le 5 février 2023 à l'âge de 97 ans[^37][^36].
+- **Dharma Drum Mountain** (1989, Jinshan) : Fondé par le maître Sheng Yen. En 1990, il a lancé l'idée d'« améliorer la qualité de vie humaine et construire une terre pure sur terre » ; en 1992, il a introduit le concept de « protection environnementale spirituelle »[^38] : étendre l'écologie du matériel au spirituel est devenu un terme culturel majeur à Taïwan.
+- **Chung Tai Chan Monastery** (Puli) : Le vénérable Wei Jue a fondé le temple Lingquan en 1987 sur la base du temple Wei Jue[^39]. L'achèvement officiel du Chung Tai Chan Monastery date du 1er septembre 2001, après « trois ans de planification et sept ans de construction depuis 1992 »[^40] : soit plus de trente ans après les trois autres piliers. Ce décalage générationnel a façonné une approche de la méditation différente des trois premiers. Le vénérable Wei Jue est décédé le 8 avril 2016 à l'âge de 90 ans.
 
-### Le Temple Xingtiang retire les urnes : quand la dévotion rencontre le PM2.5
+Chacun de ces quatre piliers adopte une stratégie différente vis-à-vis du politique et du religieux : Tzu Chi « ne parle pas de politique, fait seulement de la charité » ; l'Église Presbytérienne « participe activement à la transition démocratique » ; Fo Guang Shan « participe avec mesure et maintient le dialogue avec les deux rives ». Bien qu'étant des groupes religieux, leur spectre est très large.
 
-Le 26 août 2014, à trois heures du matin, le Temple Xingtiang a fait déplacer deux grandes urnes et quinze tables d'offrandes devant l'autel principal[^14]. Le premier grand temple de Taïwan accueillant six millions de visiteurs par an : il a annoncé l'interdiction des encens pour le Duc Guan Gong. C'est la réforme la plus importante du temple en demi-siècle[^15].
+### Le kit médical de Maxwell : 160 ans du christianisme à Taïwan
 
-Le contexte de cette décision : l'Agence de protection de l'environnement statistique 9 à 22 mille tonnes de papiers votifs brûlés chaque année (l'article B indique 24 mille tonnes) ; le PM2.5 autour des temples peut atteindre 45 microgrammes/mètre cube, soit trois fois la norme nationale[^17]. Fa Gu Shan a été encore plus radical : il utilise directement de grands écrans pour diffuser des vidéos de brûlage de papiers votifs au lieu de les brûler[^18].
+Le 28 mai 1865, le docteur écossais James Laidlaw Maxwell, missionnaire de l'Église presbytérienne d'Écosse, débarque à Takao (aujourd'hui Kaohsiung) dans le sud de Taïwan. Le 16 juin, il commence à prêcher et à soigner des patients dans la rue Kanxi, à l'ouest de la porte ouest de la ville de Taipei[^41]. C'est le point de départ du protestantisme à Taïwan.
 
-Mais les réactions ont été extrêmes[^16]. Les traditionalistes pensent que « sans encens, il n'y a pas de bénédiction », et « comment le dieu peut-il savoir que vous venez prier s'il ne sent pas l'encens ». Les jeunes fidèles et les écologistes, au contraire, trouvent que « quelqu'un change enfin ». Le chiffre un an plus tard est intéressant : **le nombre de visiteurs du Temple Xingtiang n'a pas diminué, il a augmenté** — avec plus de familles venant avec des enfants, plus de jeunes non-fumeurs, et plus de personnes d'âge moyen souffrant d'allergies.
+![Portrait en noir et blanc de James Laidlaw Maxwell, cheveux et barbe blancs, portant des lunettes rondes et un costume sombre avec un nœud papillon](/article-images/culture/james-laidlaw-maxwell-portrait-undated.webp)
+_Portrait de James Laidlaw Maxwell (1836–1921), année de prise de vue inconnue. Domaine public, Wikimedia Commons_
 
-Cet événement a révélé un problème fondamental : **la forme et le fond du rituel religieux peuvent être séparés**. L'encens n'est pas la religion elle-même ; c'est l'expression physique de la religion. La forme peut changer, mais le dieu reste. Une fois que tout le monde accepte cela, le temple a une place pour se réformer.
+Sept ans plus tard, le 7 mars 1872, George Leslie Mackay, de l'Église presbytérienne du Canada, débarque à Tamsui, marquant le début de l'évangélisation dans le nord[^42]. L'école Oxford (牛津學堂), fondée par Mackay à Tamsui en 1882, est l'un des embryons de l'éducation moderne à Taïwan. L'hôpital Mackay, les lycées Chang Jung et Tamkang, ainsi que l'université True Light : ces institutions, toujours en activité aujourd'hui, reposent sur les fondations posées par l'Église presbytérienne dès la fin du XIXe siècle.
 
-### Les poèmes divinatoires, les comités de gestion des temples et l'exercice démocratique d'une île
+Ce qui distingue l'Église presbytérienne des autres religions, c'est qu'**elle intervient directement en politique**. Le 16 août 1977, l'Église presbytérienne de Taïwan a publié une « Déclaration sur les droits de l'homme », appelant publiquement le gouvernement à « prendre des mesures efficaces pour faire de Taïwan un État nouveau et indépendant »[^43]. À l'époque, Taïwan était encore sous la loi martiale ; prôner ouvertement l'indépendance comportait le risque de la prison. L'Église presbytérienne est ainsi devenue l'un des rares groupes civils locaux capables de s'exprimer publiquement avant la levée de la loi martiale.
 
-Enfin, deux points moins remarqués.
+L'Église catholique a également laissé sa trace : l'université Fu Jen, l'hôpital Mackay (par une collaboration précoce) et les missionnaires de la Société des Missions Étrangères de Paris, qui se sont longuement investis auprès des tribus autochtones à Taitung[^44]. Bien que ces institutions ne soient pas aussi vastes que les quatre grands pôles bouddhistes, leur contribution dans les domaines de la santé en zone rurale, de l'éducation et du bien-être social est profonde.
 
-**Le premier est celui des poèmes divinatoires.** Le système de poèmes divinatoires des temples taïwanais est en fait l'un des premiers « systèmes de conseil psychologique gratuit » au monde. Un jeune en rupture sentimentale, un adulte sans emploi, une personne malade peuvent entrer dans un temple, faire tourner le cylindre à tirage, tirer un poème de quatre lignes et parler avec un bénévole qui interprète les poèmes. Le poème lui-même peut être ambigu, mais le processus d'interprétation est celui de l'écoute, d'être écouté, d'être conseillé. Il n'y a pas de frais d'inscription, ni de rendez-vous[^19].
+> **📝 Note du commissaire d'exposition :** En 160 ans de présence à Taïwan, le christianisme n'a jamais été majoritaire (environ 5 à 6 % de la population), mais son influence dépasse largement le nombre de ses fidèles. Il a introduit l'éducation moderne, la médecine moderne, l'instruction des femmes, la transcription des langues autochtones, le mouvement du chinois vernaculaire et le discours sur les droits de l'homme — autant d'éléments qui ne relèvent pas seulement de la pratique dans un temple, mais constituent les infrastructures mêmes de la société. L'influence d'une religion ne se mesure pas au nombre de personnes qui prient ses divinités, mais à ce qu'elle apporte de nouveau à cette société.
 
-**Le deuxième sujet est le comité de gestion des temples.** Le système de gouvernance des temples à Taïwan – où les responsables, vice-responsables et secrétaires général sont élus par un vote par personne – est en réalité une pratique démocratique populaire existant à Taïwan dès la dynastie Qing[^22]. Antérieure aux assemblées, antérieure aux partis politiques, antérieure au système d'enregistrement des ménages. Un petit temple pouvait gérer dix millions de pièces d'encens, un terrain, et un groupe de fidèles ; tout cela dépendait du mécanisme démocratique. Bien sûr, cela signifie aussi que la politique des temples peut être très sombre – luttes de factions, achat de votes, liens avec la politique locale[^23]. Mais au moins, cela révèle un fait : les Taïwanais n'ont pas commencé à voter en 1996 ; ils ont appris cette chose dans le petit temple du coin il y a des centaines d'années.
+### Le retrait de l'encens au temple Xingtian : quand la piété rencontre les PM2.5
+
+Le 26 août 2014, à trois heures du matin, le temple Xingtian a fait retirer par des ouvriers ses deux grands brûle-parfums devant la salle principale ainsi que quinze tables d'offrandes[^14]. Ce temple, qui accueille six millions de visiteurs par an — le premier de ce type à Taïwan — dédié au dieu Guan Sheng Di Jun, a annoncé l'interdiction de l'encens. Il s'agissait de la réforme la plus importante menée dans un temple depuis un demi-siècle[^15].
+
+![Vue de face du temple principal de Xingtian à Taipei, portes rouges et colonnes de pierre sculptées de dragons, les extrémités des toits s'élèvent haut vers le ciel](/article-images/culture/xingtian-temple-taipei-facade-2016.webp)
+_Le temple principal de Xingtian à Taipei en 2016, la deuxième année après l'interdiction de l'encens. Photo : Peter C in Toronto Canada / Wikimedia Commons, CC BY 2.0_
+
+Le contexte de cette décision : l'Agence de protection de l'environnement estimait que la combustion de papier-monnaie atteignait chaque année entre 90 000 et 220 000 tonnes (certaines sources mentionnent 240 000 tonnes) ; les niveaux de PM2.5 aux abords des temples pouvaient atteindre 45 µg/m³, soit le triple de la norme nationale[^17]. Le Dharma Drum Mountain a été plus radical en remplaçant la combustion par la projection de vidéos de papier-monnaie brûlant sur de grands écrans[^18].
+
+Les réactions ont toutefois été polarisées[^16]. Les traditionalistes estiment que « sans encens, il n'y a pas de miracle » et que « si les divinités ne sentent pas l'encens, comment sauront-elles que vous êtes venu prier ? ». Les fidèles plus jeunes et les écologistes, quant à eux, se réjouissent qu'« enfin, quelqu'un ait changé les choses ». Un an plus tard, les chiffres sont intéressants : **le nombre de visiteurs au temple Xingtian n'a pas diminué, il a même augmenté** — avec davantage de familles avec enfants, de jeunes non-fumeurs et de personnes d'âge mûr souffrant d'allergies.
+
+Cet événement révèle un problème fondamental : **la forme et le contenu des rituels religieux peuvent être dissociés**. L'encens n'est pas la religion elle</i> en soi, mais sa manifestation physique. La manifestation peut changer, la divinité demeure. Une fois ce constat accepté, l'espace pour la réforme des temples s'ouvre.
+
+### Oracles, comités de gestion et pratique démocratique sur une île
+
+Enfin, abordons deux sujets moins médiatisés.
+
+**Le premier concerne les oracles (_qiānsī_)**. Le système d'oracles des temples taïwanais est en réalité l'un des plus anciens « systèmes de conseil psychologique gratuit » au monde. Un jeune homme qui vient de rompre, un homme d'âge mûr au chômage ou une personne âgée malade peuvent entrer dans un temple, secouer le tube à bâtonnets et tirer un poème de quatre vers, puis en discuter avec un bénévole interprète. L'oracle lui-même peut être ambigu, mais le processus d'interprétation est un moment d'écoute, d'être écouté et de recevoir des conseils. Sans frais de consultation, sans rendez-vous[^19].
+
+![Lieu de tirage des oracles au temple Beigang Chaotian, une main tenant une paire de *jiaobei* vers un meuble à compartiments contenant les oracles, au premier plan le tube rempli de bâtonnets en bois](/article-images/culture/beigang-chaotian-temple-fortune-sticks-2016.webp)
+_Lieu de tirage des oracles au temple Beigang Chaotian en 2016, une main tient une paire de *jiaobei*, derrière, les compartiments rangent les oracles par numéro. Photo : Winston110063002 / Wikimedia Commons, CC BY-SA 4.0_
+
+**Le second concerne les comités de gestion des temples**. Le système des comités de gestion des temples taïwanais — où chaque membre vote pour élire un président, un vice-président et un secrétaire général — est en réalité une pratique démocratique locale qui existe à Taïwan depuis l'époque Qing[^22]. Elle est antérieure aux parlements, aux partis politiques et même au système d'état civil moderne. Un petit temple peut gérer des fonds de dévotion s'élevant à dix millions de NT$, un terrain ou une communauté de fidèles, le tout fonctionnant selon des mécanismes démocratiques. Bien entendu, cela signifie aussi que la politique des temples peut être opaque — luttes de factions, achat de voix et liens avec la politique locale[^23]. Mais cela laisse au moins un fait établi : les Taïwanais n'ont pas commencé à voter en 1996 ; ils ont appris ce processus il y a plusieurs siècles dans le petit temple au coin de leur rue.
 
 ### De la peur à la liberté
 
-Revenons à la contradiction initiale : l'île avec la plus grande densité de temples au monde et le deuxième rang mondial en matière de liberté religieuse, dont les deux principales croyances ont leurs origines liées aux épidémies et à la mort.
+Pour revenir au contraste initial : l'île qui possède la plus forte densité de temples au monde et qui occupe le deuxième rang en Asie pour la liberté religieuse est une île dont les deux grandes traditions religieuses populaires sont historiquement liées aux épidémies et à la mort.
 
-Le rapport sur la liberté mondiale de Freedom House pour 2025 classe Taïwan à la deuxième place en Asie avec 94 points[^45]. Ce classement prend en compte plusieurs dimensions, telles que la liberté religieuse, la liberté d'expression et la liberté d'association. En comparaison avec trois cents ans plus tôt – les migrants militaires qui attachaient des idoles sur des bateaux et traversaient la mer au péril de leur vie – ils ne pouvaient pas imaginer que leurs descendants vivraient sur une telle île : où ils peuvent croire librement à n'importe quelle religion, ne croire librement à aucune religion, pratiquer les trois religions ou ne pratiquer aucune.
+Dans le rapport mondial sur la liberté de Freedom House de 2025, Taïwan occupe le deuxième rang en Asie avec un score de 94 points (juste après le Japon)[^45]. Ce classement inclut plusieurs dimensions : liberté religieuse, liberté d'expression et liberté d'association. Comparons cela à il y a trois cents ans : ces migrants militaires qui attachaient des statues de divinités à leurs bateaux et risquaient leur vie pour traverser la mer n'auraient probablement jamais imaginé que leurs descendants vivraient sur une telle île : une île où l'on peut librement pratiquer n'importe quelle religion, ou ne pratiquer aucune, ou bien honorer les trois courants de la pensée chinoise ou n'en honorer aucun.
 
-Le Temple Bao'an restauré par Liao Wu-chih organise aujourd'hui le Festival culturel de Baosheng chaque année, combinant des expositions d'art, des concerts et des conférences académiques[^24]. Un temple fondé il y a deux cents ans par les migrants de Tong'an pour la foi du Grand Dieu Bao Sheng est devenu l'un des centres culturels de Taipei. Les idoles sont toujours là, mais un groupe de jazz se trouve à côté.
+Le temple Bao'an, restauré par Liao Wu-chih, organise aujourd'hui chaque année le Festival culturel de Baosheng, mêlant expositions artistiques, concerts et conférences académiques[^24]. Un temple fondé il y a deux cents ans par les migrants de Tong'an sur la foi en l'Empereur Baosheng est devenu l'un des centres culturels de Taipei. La divinité est toujours là, mais elle côtoie désormais des orchestres de jazz.
 
-L'histoire religieuse de cette île, depuis le moment où les migrants militaires débarquèrent au XVIIe siècle, jusqu'à la période actuelle avec ses temples interdits aux encens, son écologie spirituelle, le bouddhisme humain et le deuxième rang de Freedom House en 2025. Il n'y a eu aucune rupture ; chaque époque a ajouté quelque chose à la base existante. Les royaumes sont passés d'esprits pestilentiels à des esprits pacifiques, Mazu est passée de déesse marine à déesse omnipotente, et les divinités locales sont passées d'esprits agricoles à des esprits commerciaux. Le dieu n'est pas mort ; le dieu a changé de métier.
+L'histoire de la foi à Taïwan commence au moment où les migrants militaires ont débarqué au XVIIe siècle et s'est poursuivie jusqu'aux temples sans encens de 2025, à l'écologie spirituelle, au bouddhisme humaniste et à la deuxième place de Freedom House. Il n'y a jamais eu de rupture ; chaque époque a ajouté de nouveaux éléments sur les fondations existantes. Les _Wangye_ sont passés de divinités de la peste à divinités de la paix ; Mazu est passée de déesse de la mer à divinité omnipotente ; le _Tudigong_ est passé de divinité des champs à divinité du commerce. Les dieux ne meurent pas, ils changent de fonction.
 
-Les peurs du XVIIe siècle – la peur du détroit de Formose, la peur des épidémies, la peur des conflits armés, la peur des catastrophes naturelles – ne sont jamais vraiment disparues. Elles ont été transformées en quinze mille temples, en processions de neuf jours impliquant un million de personnes, en bénévoles des quatre grands courants à travers le monde, dans les déclarations de droits humains tenaces de l'Église réformée, et dans la légalisation de la circulation souterraine du Falun Gong pendant trente-quatre ans.
+Ces peurs du XVIIe siècle — la peur de l'« abîme noir » (_heishuigou_), la peur des épidémies, des affrontements claniques ou des catastrophes naturelles — n'ont pas vraiment disparu. Elles se sont transformées en plus de douze mille temples, en processions de neuf jours parcourues par un million de personnes, en bénévoles du Dharma Drum Mountain présents dans le monde entier, en la déclaration des droits de l'homme portée par l'Église presbytérienne, et en la légalisation d'Yiguandao après trente-quatre ans de pratique clandestine.
 
-La peur n'a jamais disparu ; elle a simplement pris une forme religieuse.
+La peur n'a jamais disparu ; elle a simplement pris la forme de la foi.
 
-Et cette religion a finalement rendu l'île libre.
+Et cette foi a fini par libérer l'île.
 
 **Lectures complémentaires**
 
-- [Les ressortissants taïwanais à l'étranger et les communautés diasporiques](/fr/society/taiwanese-overseas-and-diaspora) — Comment Mazu, les royaumes et les divinités locales ont recommencé à naviguer dans le monde avec les migrants
-- [La culture et la langue Hakka](/fr/culture/hakka-culture-and-language) — La foi en Yiminye est une pratique religieuse très particulière des communautés Hakka à Taïwan
-- [Les mouvements sociaux à Taïwan sous domination japonaise](/fr/history/social-movements-during-japanese-rule) — Comment le gouvernement colonial a réglementé la religion, et comment elle l'a contre-attaqué
-- [L'incident du 228](/fr/history/228-incident) — Le rôle de la communauté religieuse après la guerre (en particulier l'Église réformée) dans la transition politique
-- [Chiang Wei-shui](/fr/people/chiang-wei-shui) — Réformateur médecin, dialogue avec les leaders religieux de son époque
-- [La sensibilité taïwanaise : devons-nous attendre que les Coréens aiment avant d'oser dire que notre vieille maison est belle ?](/fr/culture/taiwanese-sensibility) — Les temples sont l'un des lieux où se conserve le plus souvent l'esthétique quotidienne de Taïwan, comme la pierre à moudre ou les fenêtres en fer
+- [La diaspora taïwanaise et les communautés dispersées](/fr/society/taiwanese-overseas-and-diaspora) — Comment Mazu, les _Wangye_ et le _Tudigong_ ont accompagné les migrants à travers le monde
+- [Culture et langue Hakka](/fr/culture/hakka-culture-and-language) — La foi en l'Empereur Yimin est la pratique religieuse la plus spécifique des Hakka à Taïwan
+- [Mouvements sociaux à Taïwan sous l'occupation japonaise](/fr/history/social-movements-during-japanese-rule) — Comment le gouvernement colonial contrôlait les religions, et comment celles-ci ont résisté
+- [L'incident du 28 février](/fr/history/228-incident) — Le rôle du milieu religieux (particulièrement l'Église presbytérienne) dans la transition politique après-guerre
+- [Chiang Wei-shui](/fr/people/chiang-wei-shui) — Médecin et révolutionnaire, en dialogue avec les chefs religieux de son époque
+- [Sensibilité taïwanaise : devons-nous attendre que les Coréens « likent » pour oser dire que nos vieilles maisons sont belles ?](/fr/culture/taiwanese-sensibility) — Le terrazzo (_moshizi_) ou les fenêtres en fer forgé (_tiechuanghua_), ces éléments de l'esthétique quotidienne taïwanaise se trouvent souvent préservés dans les temples.
+
+## Sources des images
+
+Les sept images de cet article proviennent de Wikimedia Commons et ont été enregistrées en tant que fichiers locaux sur le site afin d'éviter les liens directs vers les serveurs sources :
+
+- **Couverture｜Salle Sanchuan du temple Bao'an de Dalongdong (2017)** : Lin Gao-zhi, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%BE%8D%E5%B3%92%E4%BF%9D%E5%AE%89%E5%AE%AE20171210_1_(2).jpg>
+- **Brûlage du bateau de roi lors du festival d'accueil du roi de Donggang (2015)** : Oliver515, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Ong-tsun_Taiwan.jpg>
+- **Palanquin processionnel de Mazu de Dajia (2021)** : Mazubobee, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:2021%E5%A4%A7%E7%94%B2%E5%AA%BD%E7%A5%96%E9%81%B6%E5%A2%83_02.jpg>
+- **Salle principale du temple Longshan de Bangka (2022)** : Yu tptw, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Bangka_Lungshan_Temple_main_hall20220617.jpg>
+- **Portrait de Matteo Ricci** : Photographe inconnu, domaine public (Public domain), cadre et inscriptions originaux retirés, <https://commons.wikimedia.org/wiki/File:%E8%8B%B1%E5%9C%8B%E9%95%B7%E8%80%81%E6%95%99%E6%9C%83%E7%AC%AC%E4%B8%80%E4%BD%8D%E9%A7%90%E8%87%BA%E7%81%A3%E5%AE%A3%E6%95%99%E5%B8%AB%E9%A6%AC%E9%9B%85%E5%90%84%E7%89%A7%E5%B8%AB%EF%BC%88James_Laidlaw_Maxwell,_MD).jpg>
+- **Temple Xingtian, siège principal de Taipei (2016)** : Peter C in Toronto Canada, CC BY 2.0, <https://commons.wikimedia.org/wiki/File:2016-05-03_Xingtian_Temple,_Taipei_(cropped).jpg>
+- **Zone de tirage des oracle-divinations (_qiānshī_) du temple Chaotian de Beigang (2016)** : Winston110063002, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%B8%AF%E6%9C%9D%E5%A4%A9%E5%AE%AE%E9%9D%88%E7%B1%A4%E6%8A%BD%E7%B1%A4%E8%99%95.jpg>
 
 ## Références
 
-[^1]: [Archives complètes de la restauration du Bao'an Temple à Dalongdong par l'UNESCO](https://www.baoan.org.tw/unesco.php?lang=en) — Enregistrement officiel du processus de restauration mené par l'équipe de Liao Wu-chih entre 1995 et 2002
+[^1]: [Chronique complète de la restauration UNESCO du temple Bao'an de Dalongdong](https://www.baoan.org.tw/unesco.php?lang=en) — Registre officiel complet du processus de restauration mené par l'équipe de Liao Wu-chih entre 1995 et 2002
 
-[^2]: [Taipei Times : Liao Wu-chih, le sauveur du Temple Bao'an](https://www.taipeitimes.com/News/taiwan/archives/2009/10/06/2003455293) — Interview exclusive de Liao Wu-chih sur la décision de restaurer pendant sept ans avec des fonds auto-collectés sans utiliser de fonds gouvernementaux
+[^2]: [Taipei Times : Liao Wu-chih, le sauveur du temple Bao'an](https://www.taipeitimes.com/News/taiwan/archives/2009/10/06/2003455293) — Entretien avec Liao Wu-chih sur le processus décisionnel de sept années de collecte de fonds privés pour la restauration sans utiliser de fonds gouvernementaux
 
-[^3]: [Temple Bao'an de Dalongdong — Wikipédia](https://en.wikipedia.org/wiki/Dalongdong_Baoan_Temple) — Source originale du jury du Prix de préservation du patrimoine culturel Asie-Pacifique de l'UNESCO et du 'modèle de restauration basé sur la communauté'
+[^3]: [Temple Bao'an de Dalongdong — Wikipédia](https://en.wikipedia.org/wiki/Dalongdong_Baoan_Temple) — Source originale du rapport des juges du Prix de l'UNESCO pour la préservation du patrimoine culturel en Asie-Pacifique et du concept de « modèle de restauration communautaire »
 
-[^4]: [Statistiques nationales des temples et églises par le Ministère de l'Intérieur](https://religion.moi.gov.tw/ChartReport/Index?ci=1&cid=2) — Statistique officielle en 2024 : environ 15 000 bâtiments religieux (Taoïsme 9 794 / Bouddhisme 2 273 / Autres)
+[^4]: [Aperçu de l'enregistrement des temples (par région et par religion), site de statistiques du ministère de l'Intérieur](https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0210102&cycle=4&outmode=0&compmode=0&outkind=1&fldlst=111&codspc0=0,2,3,2,6,1,9,1,12,1,15,16,&codspc1=0,18,&ym=11400&ymt=11400) — À la fin de l'année 2025 (an 114 de la République), 12 397 temples étaient enregistrés : 9 824 taoïstes, 2 277 bouddhistes, 243 yiguandao et 53 d'autres religions ; contre 12 361 à la fin de l'année précédente (an 113)
 
-[^5]: [La densité des supérettes à Taïwan est la deuxième au monde - Ministère de l'Économie](https://www.moea.gov.tw/) — En 2023, il y avait environ 13 000 supérettes à Taïwan (7-Eleven + FamilyMart + OK Mart + Hi-Life)
+[^5]: [Le chiffre d'affaires des supérettes en Taïwan connaît une croissance stable et devrait atteindre un nouveau record en 2025, bulletin statistique de l'économie industrielle du ministère de l'Économie](https://www.moea.gov.tw/mns/dos/bulletin/Bulletin.aspx?kind=9&html=1&menu_id=18808&bull_id=16710) — Publié le 16 octobre 2025, bulletin statistique sur la circulation : en août 2025, il y avait 14 236 supérettes à Taïwan, soit une augmentation annuelle de 3,0 %
 
-[^6]: [Tainan est en tête de la densité des temples - Taipei Times](https://www.taipeitimes.com/News/taiwan/archives/2015/07/15/2003623092) — En 2015, Tainan comptait 1 641 temples, la ville avec la plus haute densité de temples dans tout Taïwan
+[^6]: [Tainan arrive en tête pour la densité de temples — Taipei Times](https://www.taipeitimes.com/News/taiwan/archives/2015/07/15/2003623092) — En 2015, Tainan comptait 1 641 temples, ce qui en faisait la ville avec la plus forte densité de temples à Taïwan
 
-[^7]: [Site officiel de la Fondation Tzu Chi](https://www.tzuchi.org/) — L'histoire de la fondation par le maître Zen Yan en 1966 à partir de 'cinq mao par jour' par 30 ménagères, et l'esprit 'pour le bouddhisme, pour les êtres sensibles'
+[^7]: [Site officiel de la Fondation Tzu Chi](https://www.tzuchi.org/) — L'histoire de la fondation par le maître Cheng Yen en 1966, débutant avec 30 femmes au foyer épargnant « cinquante cents par jour », et l'esprit « pour le bouddhisme, pour tous les êtres vivants »
 
-[^8]: [Les mille paysages religieux du Ministère de l'Intérieur : la procession Mazu de Dajia](https://taiwangods.moi.gov.tw/html/landscape_en/1_0011.aspx?i=39) — Données officielles sur 9 jours et 8 nuits, traversant 21 townships dans 4 counties, avec près d'une centaine de temples et 340 kilomètres
+[^8]: [Paysages religieux du ministère de l'Intérieur : la procession de Mazu de Dajia](https://taiwangods.moi.gov.tw/html/landscape_en/1_0011.aspx?i=39) — Données officielles sur un événement de 9 jours et 8 nuits, traversant 4 comtés/villes, 21 communes, près de cent temples et parcourant 340 km
 
-[^9]: [La pèlerinage Mazu de Dajia — Wikipédia](https://en.wikipedia.org/wiki/Dajia_Mazu_Pilgrimage) — Statistiques historiques sur la découverte en 2004 comme l'un des trois grands événements religieux mondiaux
+[^9]: [Pèlerinage de Mazu de Dajia — Wikipédia](https://en.wikipedia.org/wiki/Dajia_Mazu_Pilgrimage) — Statistiques historiques et sur l'ampleur de cet événement classé par Discovery en 2004 parmi les trois plus grands événements religieux mondiaux
 
-[^10]: [Croyances et coutumes de Mazu par l'UNESCO](https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227) — Inclusion officielle par l'Organisation des Nations Unies pour l'éducation, la science et la culture en 2009 dans le patrimoine culturel immatériel de l'humanité
+[^10]: [UNESCO : Croyances et coutumes de Mazu](https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227) — Page officielle de l'UNESCO listant la croyance en Mazu au patrimoine culturel immatériel de l'humanité en 2009
 
-[^11]: [Suivre Mazu à travers Taïwan - Taiwan Panorama](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=c895c6bd-8c94-4149-b640-90c28265ff62) — Récit sur place de la culture des points de ravitaillement : 'Mazu est en marche, tout le monde aide'
+[^11]: [Suivre Mazu à travers Taïwan — Taiwan Panorama](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=c895c6bd-8c94-4149-b640-90c28265ff62) — Reportage sur le terrain concernant la culture des stations de ravitaillement : « Mazu avance, tout le monde aide »
 
-[^12]: [Tradition du portage de Mazu - Taiwan Panorama](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=c895c6bd-8c94-4149-b640-90c28265ff62) — Enregistrement de la tradition où les palanquins bougent, tournent brusquement et s'élancent selon la volonté de Mazu lors des processions
+[^12]: [La tradition du palanquin de Mazu — Taiwan Panorama](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=c895c6bd-8c94-4149-b640-90c28265ff62) — Documentation de la tradition de procession où le palanquin divin oscille, tourne brusquement et fonce de lui-même selon les ordres de Mazu
 
-[^13]: [Au nom de Mazu - Oxford Foreign Policy Analysis](https://academic.oup.com/fpa/article/20/3/orae009/7663822) — Article académique documentant l'utilisation par le PCC de la culture Mazu dans le 'Plan XIIIe Cinqhas' et la 'Route de la soie' pour la lutte d'influence trans-guérriérés
+[^13]: [Au nom de Mazu — Oxford Foreign Policy Analysis](https://academic.oup.com/fpa/article/20/3/orae009/7663822) — Article académique documentant l'intégration de la culture de Mazu dans le « 13e plan quinquennal » et l'initiative « la Ceinture et la Route » par le PCC, ainsi que son utilisation dans les opérations d'unification transstrait
 
-[^14]: [Le Temple Xingtian interdit les encens - Taipei Times](https://www.taipeitimes.com/News/front/archives/2014/08/27/2003598362) — La décision du 26 août 2014 à trois heures du matin de retirer deux grands brûleurs d'encens et quinze tables d'offrandes
+[^14]: [Le temple Xingtian interdit l'encens — Taipei Times](https://www.taipeitimes.com/News/front/archives/2014/08/27/2003598362) — La décision d'interdire l'encens prise à 3 heures du matin le 26 août 2014, consistant à retirer deux grands brûle-parfums et quinze tables d'offrandes
 
-[^15]: [Temple Xingtian — Wikipédia](https://en.wikipedia.org/wiki/Xingtian_Temple) — Record de réforme du temple, le plus grand de Taïwan au cours des cinquante dernières années, avec environ 6 millions de visiteurs par an
+[^15]: [Temple Xingtian — Wikipédia](https://en.wikipedia.org/wiki/Xingtian_Temple) — Dédié au Seigneur Guan Sheng Di Jun, accueillant environ 6 millions de visiteurs par an, documentant la plus grande réforme de temple à Taïwan depuis un demi-siècle
 
-[^16]: [Autres temples réagissent à la décision de Xingtian - Taipei Times](https://www.taipeitimes.com/News/taiwan/archives/2014/08/26/2003598308) — Rapport général des réactions diverses des temples concernant l'interdiction d'encens par le Temple Xingtian
+[^16]: [Autres temples réagissent à la décision de Xingtian — Taipei Times](https://www.taipeitimes.com/News/taiwan/archives/2014/08/26/2003598308) — Rapport synthétique sur les réactions divergentes des temples face à l'interdiction de brûler de l'encens par le temple Xingtian.
 
-[^17]: [Temples et pollution PM2.5 - Taipei Times](https://www.taipeitimes.com/News/feat/archives/2022/01/12/2003771194) — L'Agence de protection de l'environnement statistique 90 à 220 tonnes de papiers votifs brûlés chaque année / PM2.5 atteignant 45 microgrammes/mètre cube autour des temples
+[^17]: [Temples et pollution PM2.5 — Taipei Times](https://www.taipeitimes.com/News/feat/archives/2022/01/12/2003771194) — L'Agence de protection de l'environnement estime que 90 000 à 220 000 tonnes de papier joss sont brûlées chaque année / Les niveaux de PM2.5 aux abords des temples atteignent 45 µg/m³.
 
-[^18]: [Culte à faible carbone chez Dharma Drum - Taiwan Panorama](https://www.taiwan-panorama.com/en/Articles/Details?Guid=cb3bb54b-9c08-47f7-beec-d93370649a79) — Pratique d'un culte à faible carbone où le Temple Dharma Drum utilise de grands écrans pour diffuser la vidéo de brûlage de papiers votifs au lieu de la combustion physique
+[^18]: [Culte bas carbone à Dharma Drum — Taiwan Panorama](https://www.taiwan-panorama.com/en/Articles/Details?Guid=cb3bb54b-9c08-47f7-beec-d93370649a79) — La pratique du culte bas carbone à Dharma Drum, utilisant des écrans géants pour diffuser des vidéos de combustion de papier joss en remplacement de la combustion physique.
 
-[^19]: [Le conseil psychologique des poèmes divinatoires à Taïwan - Revue d'ethnologie](https://www.taiwanfolklore.com/) — Analyse sociologique du système de poèmes divinatoires en tant que premier système de consultation psychologique gratuit à Taïwan
+[^19]: [L'aspect conseil psychologique des oracle-divinations (籤詩) des temples taïwanais — Revue de folklore](https://www.taiwanfolklore.com/) — Analyse sociologique du système d'oracle-divination comme l'un des premiers systèmes de conseil psychologique gratuit à Taïwan.
 
-[^20]: [Préservation de l'art des mosaïques dans les temples de Taïwan - Bureau des biens culturels](https://www.boch.gov.tw/) — Le seul enregistrement officiel le plus complet des techniques traditionnelles de sculpture en mosaïque, car la Révolution culturelle n'a pas affecté Taïwan
+[^20]: [Préservation de l'artisanat Jiannian dans les temples taïwanais — Bureau du patrimoine culturel](https://www.boch.gov.tw/) — La Révolution culturelle n'ayant pas atteint Taïwan, il s'agit des archives officielles documentant les techniques traditionnelles de sculpture en céramique et pierre les mieux préservées sur l'île.
 
-[^21]: [Site web officiel du Temple Longshan à Wanhua](https://www.lungshan.org.tw/) — Enregistrement historique de l'attaque aérienne américaine du 31 mai 1945, où la statue de Guanyin est restée intacte parmi les décombres
+[^21]: [Site officiel du temple Longshan de Bangka](https://www.lungshan.org.tw/) — Archives historiques relatant l'attaque aérienne des forces américaines le 31 mai 1945, où la statue de la déesse Guanyin est restée intacte parmi les décombres.
 
-[^22]: [Système du Comité de gestion des temples à Taïwan - Institut académique chinois](https://www.ioe.sinica.edu.tw/) — Recherche académique sur le système du comité de gestion des temples, une mise en œuvre de la démocratie 'un homme un vote', existant depuis la période Qing
+[^22]: [Système des comités de gestion des temples taïwanais — Institut Sinica d'Ethnologie](https://www.ioe.sinica.edu.tw/) — Étude académique sur le système des comités de gestion des temples pratiquant la démocratie « une personne, une voix », déjà existant à Taïwan sous la dynastie Qing.
 
-[^23]: [Politique religieuse et factions locales - Reportageur](https://www.twreporter.org/) — Recueil d'enquêtes sur les luttes de factions des temples, l'achat de votes et le lien avec la politique locale
+[^23]: [Politique des temples et factions locales — The Reporter](https://www.twreporter.org/) — Recueil de reportages d'investigation sur les luttes de factions au sein des temples, l'achat de voix et les liens avec la politique locale.
 
-[^24]: [Festival culturel Baosheng à Dalongdong](https://www.baoan.org.tw/) — Cas représentatif de transformation culturelle des temples combinant expositions artistiques, concerts et conférences académiques
+[^24]: [Festival culturel de Baosheng de Dalongdong](https://www.baoan.org.tw/) — Un cas représentatif de la transformation culturelle des temples, combinant expositions artistiques, concerts et conférences académiques.
 
-[^25]: [Base de données des temples de Taïwan du Académie chinoise : Culture du culte des Wangye](https://crgis.rchss.sinica.edu.tw/wangye) — Base de données des temples enregistrés par le Ministère de l'Intérieur croisée avec celle de l'Académie chinoise, classant les temples de Wangye parmi les premiers temples divins (environ 1330)
+[^25]: [Données du système national d'information religieuse : Temples, plateforme de données ouvertes du gouvernement](https://data.gov.tw/dataset/8203) — Registre national des temples enregistrés par le Département des affaires religieuses et des rites du Ministère de l'Intérieur (incluant les divinités principales et les dénominations religieuses), téléchargé le 12 décembre 2026 comprenant 12 433 temples ; ce texte regroupe les divinités selon la première mention dans la colonne de la divinité principale : Wangye 1 533, Tudigong 1 399, Shakyamuni 1 095, Mazu 1 031, Guanyin 1 021, Xuantian Shangdi 770, Guansheng Dijun 536, Baosheng Dadi 271.
 
-[^26]: [Les Mille Âges du Wangye - Wikipédia](https://zh.wikipedia.org/zh-tw/%E7%8E%8B%E7%88%BA%E5%8D%83%E6%AD%B2) — Origine des proverbes 'Nanwangye, Zhongmazu' et 'Folie de Mars pour Mazu, naissance du Wangye en avril'
+[^26]: [Wangye Qiansui — Wikipédia](https://zh.wikipedia.org/zh-tw/%E7%8E%8B%E7%88%BA%E5%8D%83%E6%AD%B2) — Origine des dictons populaires « Le Wangye du Sud, la Mazu du Centre » et « Mazu en folie en mars, naissance du Wangye en avril ».
 
-[^27]: [Base de données des temples de Taïwan du Institut académique chinois : Origines du culte des Wangye](https://crgis.rchss.sinica.edu.tw/wangye) — Enregistrement académique des bateaux processionnels transportant la peste depuis les côtes sud-est de la Chine jusqu'au sud-ouest de Taïwan, partant de Xiamen et Quanzhou
+[^27]: [Base de données des temples de Taïwan de l'Academia Sinica : Origine du culte de Wangye](https://crgis.rchss.sinica.edu.tw/wangye) — Registres académiques sur la dérive depuis les côtes du sud-est de la Chine des bateaux expiatoires contre la peste (送瘟王船) de Xiamen et Quanzhou vers les côtes du sud-ouest de Taïwan.
 
-[^28]: [Évolution du culte du Land God à Taïwan - Étude de terrain folklorique](https://www.folklore.tw/) — L'évolution des fonctions du Land God, d'une divinité agricole à une déesse commerciale, illustrée par les cas des temples dans le district Xinyi de Taipei
+[^28]: [Évolution du culte de Tudigong à Taïwana — Étude de terrain folklorique](https://www.folklore.tw/) — L'évolution des fonctions de Tudigong, passant de divinité agricole à divinité commerciale, illustrée par le cas des temples du district de Xinyi à Taipei.
 
-[^29]: [Religion à Taïwan - Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%AE%97%E6%95%99) — Enquête sur la proportion religieuse de 2019 par l'Institut de sociologie du Académie chinoise (Folklore 49,3% / Bouddhisme 14% / Taoïsme 12,4% / Protestantisme 5,5% / Unifié 2,1% / Catholicisme 1,3%)
+[^29]: [Religion à Taïwan — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%AE%97%E6%95%99) — Enquête de 2019 sur les proportions de croyances réalisée par l'Institut de sociologie de l'Academia Sinica (Folklore 49,3 % / Bouddhisme 14 % / Taoïsme 12,4 % / Protestantisme 5,5 % / Yiguandao 2,1 % / Catholicisme 1,3 %).
 
-[^30]: [Enregistrement des dommages de Longshan Temple pendant la guerre - Site web officiel du Temple Longshan à Wanhua](https://www.lungshan.org.tw/tw/05_2_history.php) — Enregistrement historique par le temple de l'attaque aérienne du 31 mai 1945, où le sanctuaire principal a été bombardé mais la statue de Guanyin est restée intacte parmi les décombres
+[^30]: [Registres des dommages de guerre du temple Longshan — Site officiel du temple Longshan de Bangka](https://www.lungshan.org.tw/tw/05_2_history.php) — Archives historiques du temple relatant l'attaque aérienne du 31 mai 1945, où la salle principale fut détruite mais la statue de Guanyin resta intacte parmi les décombres.
 
-[^31]: [Le processus politique de répression et d'autorisation du Tzu Chi à Taïwan - Institut des sciences sociales de la CYT](https://www.ios.sinica.edu.tw/people/personal/hyc/1996查禁與開禁一貫道的政治過程.pdf) — Texte complet d'une étude académique où le gouvernement national a interdit l'organisation en 1953 sous prétexte qu'elle 'impliquait la superstition et nuisait à l'ordre local'.
+[^31]: [Le processus politique d'interdiction et de légalisation de Yiguandao à Taïwan — Institut de Sociologie de l'Academia Sinica](https://www.ios.sinica.edu.tw/people/personal/hyc/1996查禁與開禁一貫道的政治過程.pdf) — Texte intégral d'une recherche académique sur l'interdiction par le gouvernement Kuomintang en 1953 pour « implication dans la superstition et trouble de l'ordre public local »
 
-[^32]: [Tzu Chi - Wikipédia](https://zh.wikipedia.org/zh-tw/%E4%B8%80%E8%B2%AB%E9%81%93) — La première religion non-étatique légalisée après la guerre, avec 40 députés signataires en 1987 et la fondation de l'Association Nationale Tzu Chi en mars 1988.
+[^32]: [Yiguandao — Wikipédia](https://zh.wikipedia.org/zh-tw/%E4%B8%80%E8%B2%AB%E9%81%93) — La signature de 40 députés en 1987 + la création de l'Association Générale Yiguandao de la République de Chine en mars 1988, la première religion illégale légalisée après la guerre
 
-[^33]: [Association Nationale Tzu Chi - Wikipédia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E4%B8%80%E8%B2%AB%E9%81%93%E7%B8%BD%E6%9C%83) — Statistiques officielles de l'association jusqu'en mars 2018, indiquant environ 800 000 fidèles du Tzu Chi à Taïwan.
+[^33]: [Association Générale Yiguandao de la République de Chine — Wiki](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E4%B8%80%E8%B2%AB%E9%81%93%E7%B8%BD%E6%9C%83) — Statistiques officielles de l'association indiquant environ 800 000 fidèles de Yiguandao à Taïwan en mars 2018
 
-[^34]: [Développement mondial du Tzu Chi - Site officiel de l'Association Tzu Chi](https://www.iktw.org.tw/) — Informations sur l'expansion internationale du Tzu Chi avec des centres dans plus de 80 pays.
+[^34]: [Développement mondial de Yiguandao — Site officiel de l'Association Générale Yiguandao](https://www.iktw.org.tw/) — Informations officielles sur l'expansion internationale de Yiguandao avec des lieux de culte dans plus de 80 pays
 
-[^35]: [Tzu Chi Foundation Global Reach](https://www.tzuchi.org/) — Données du site web en anglais : au 31 mai 2024, le Tzu Chi compte des bénévoles dans 68 pays et a fourni une aide dans 136 pays.
+[^35]: [Tzu Chi Foundation Global Reach](https://www.tzuchi.org/) — Données du site officiel en anglais : au 31 mai 2024, Tzu Chi compte des bénévoles dans 68 pays et a apporté des secours dans 136 pays
 
-[^36]: [Page de Grand Maître Ickon - Site officiel de Fo Guang Shan](https://www.fgs.org.tw/master/) — Fondation de Fo Guang Shan en 1967, avec plus de 300 temples établis dans le monde, 16 académies bouddhistes, et la fondation des universités Nan Hua / Fo Guang / Bouddha Memorial Hall.
+[^36]: [Page dédiée au Maître Hsing Yun — Site officiel de Fo Guang Shan](https://www.fgs.org.tw/master/) — Fondation de Fo Guang Shan en 1967, création de plus de 300 temples dans le monde, 16 instituts bouddhistes, et fondation de l'Université Nan Hua / Université Fo Guang / Musée de la Mémoire du Bouddha
 
-[^37]: [Révérend Ickon - Wikipédia](https://zh.wikipedia.org/zh-tw/%E9%87%8B%E6%98%9F%E9%9B%B2) — Il est décédé à l'âge de 97 ans le 5 mai 2023 à 17 heures au Dailang Lou, Fo Guang Shan.
+[^37]: [Hsing Yun — Wikipédia](https://zh.wikipedia.org/zh-tw/%E9%87%8B%E6%98%9F%E9%9B%B2) — Décès (Nirvana) le 5 février 2023 à 17h00 au bâtiment Chuandeng de Fo Guang Shan, à l'âge vénérable de 97 ans
 
-[^38]: [Père Saint Yan Ma, fondateur de Fa Gu Shan - Site officiel de Fa Gu Shan](https://www.shengyen.org/bio.php) — Histoire de la fondation de Fa Gu Shan en 1989, du concept 'Améliorer la qualité humaine et construire un paradis terrestre' en 1990, et de l'idée d''écologie spirituelle' en 1992.
+[^38]: [Maître Sheng Yen, fondateur de Dharma Drum Mountain — Site officiel de Dharma Drum Mountain](https://www.shengyen.org/bio.php) — Histoire de la fondation de Dharma Drum Mountain en 1989, du concept « améliorer la qualité de vie humaine et construire une terre pure sur terre » en 1990, et de l'idée de « protection environnementale spirituelle » en 1992
 
-[^39]: [Le Temple Zen Zhongtai : Le début du Temple Lingquan par le Révérend Vui Jue - Site officiel de Zhongtai](https://www.ctworld.org.tw/grandmaster/) — L'enregistrement de la construction du Temple Lingquan par le Révérend Vui Jue à l'âge de 60 ans en 1987 pour diffuser l'enseignement dans le monde.
+[^39]: [Chung Tai Chan Monastery : les débuts du temple Lingquan par le Vénérable Wei Jue — Site officiel de Chung Tai](https://www.ctworld.org.tw/grandmaster/) — Archives sur la construction locale du temple Lingquan par le Vénérable Wei Jue à l'âge de 60 ans en 1987 pour prêcher dans le monde
 
-[^40]: [Processus d'achèvement du Temple Zen Zhongtai - Guide des temples de la SON](https://www.taiwan.net.tw/) — 3 ans de planification + 7 ans de construction à partir de 1992, inauguration le 1er septembre 2001, et c'est le plus grand temple zen de Taïwan.
+[^40]: [Processus d'achèvement du Chung Tai Chan Monastery — Guide des temples de l'Administration du Tourisme](https://www.taiwan.net.tw/) — 3 ans de planification + 7 ans de construction à partir de 1992, inauguration le 1er septembre 2001, le plus grand monastère de la tradition Chan à Taïwan
 
-[^41]: [Dr. Maasgaard - Association Générale des Églises Presbytériennes de Taïwan](https://www.pct.org.tw/article_peop.aspx?strContentID=C2006041700011) — Le point de départ du ministère missionnaire de l'église presbytérienne, avec un débarquement à Dagou le 28 mai 1865 et une activité dans la rue Xici en face de la porte de la ville le 16 juin.
+[^41]: [Docteur James Laidlaw Maxwell — Assemblée Générale de l'Église Presbytérienne de Taïwan](https://www.pct.org.tw/article_peop.aspx?strContentID=C2006041700011) — Le point de départ du missionnisme presbytérien : débarquement à Takao le 28 mai 1865 + établissement d'une église et pratique médicale près de la rue Xishi, à l'extérieur de la porte ouest de la ville fortifiée, le 16 juin
 
-[^42]: [Dr. Mackay - Association Générale des Églises Presbytériennes de Taïwan](https://www.pct.org.tw/article_peop.aspx?strContentID=C2006041700011) — Le début du ministère missionnaire au nord à partir de Tamsui le 7 mars 1872, avec un enregistrement fondé par l'école d'Oxford en 1882.
+[^42]: [Docteur George Kerr Mackay — Assemblée Générale de l'Église Presbytérienne de Taïwan](https://www.pct.org.tw/article_peop.aspx?strContentID=C2006041700011) — Archives sur le début du missionnisme dans le nord à partir de Tamsui le 7 mars 1872 + la fondation de l'école Oxford en 1882
 
-[^43]: [Déclaration des droits de l'homme 1977 - Wikipédia](https://zh.wikipedia.org/zh-tw/%E4%BA%BA%E6%AC%8A%E5%AE%A3%E8%A8%80_%281977%E5%B9%B4%29) — Le texte complet de la 'Déclaration des droits de l'homme' publiée par l'Association Générale des Églises Presbytériennes de Taïwan le 16 août 1977, qui prônait que 'Taïwan devienne un pays nouveau et indépendant'.
+[^43]: [Déclaration des droits de l'homme 1977 — Wikipédia](https://zh.wikipedia.org/zh-tw/%E4%BA%BA%E6%AC%8A%E5%AE%A3%E8%A8%80_%281977%E5%B9%B4%29) — Texte intégral de la « Déclaration des droits de l'homme » publiée par l'Église Presbytérienne de Taïwan le 16 août 1977, préconisant de « faire de Taïwan un pays nouveau et indépendant »
 
-[^44]: [Le catholicisme à Taïwan - Commission Ecclésiastique Catholique](https://www.catholic.org.tw/) — L'histoire de la collaboration précoce entre l'Université Fu Jen / Hôpital Mackay, et le service des communautés autochtones par les missionnaires occidentaux à Taitung.
+[^44]: [Le catholicisme à Taïwan — Conseil de coordination des affaires catholiques](https://www.catholic.org.tw/) — Histoire de la collaboration précoce entre l'Université Fu Jen et l'Hôpital Mackay / l'engagement à long terme des Missions étrangères de l'Église catholique auprès des tribus autochtones à Taitung
 
-[^45]: [Freedom House 2025: Taiwan ranks 2nd in Asia](https://hakkanews.tw/2025/02/26/183472/) — Un reportage de presse citant que Taïwan a obtenu un score de 94 dans le rapport mondial de liberté en 2025, classé deuxième en Asie (après le Japon).
+[^45]: [Freedom House 2025: Taiwan ranks 2nd in Asia](https://hakkanews.tw/2025/02/26/183472/) — Reportage de Kaktus News indiquant que Taïwan a obtenu un score de 94 au rapport mondial sur la liberté en 2025, se classant 2e en Asie (juste après le Japon)
+
+[^46]: [Aperçu de l'enregistrement des églises (paroisses), Site de consultation statistique du Ministère de l'Intérieur](https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0210201&cycle=4&outmode=0&compmode=0&outkind=1&fldlst=111&codspc0=0,1,&codspc1=0,40,&ym=11400&ymt=11400) — À la fin de l'année 114 (2025), il y avait 2 855 églises (paroisses) : 2 373 chrétiennes, 429 catholiques, et un total de 53 pour d'autres religions telles que le Tiandao et l'Islam.
