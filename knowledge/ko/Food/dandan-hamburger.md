@@ -158,7 +158,7 @@ _타이베이의 대만 소고기 면 문맥도, 단단버거 메뉴가 아니�
 ## 더 읽을거리
 
 - [대만 아침 식사 문화](/ko/food/taiwan-breakfast-culture) — 대만식 아침 식사의 중서 혼합을 이해하여 단단이 속한 식문화 문맥을 파악한다.
-- [대만 면사 문화](/ko/food/taiwanese-noodle-culture) — 대만 면사, 면선 및 지역 식문화의 문화적 배경을延伸阅读한다.
+- [대만 면사 문화](/ko/food/taiwanese-noodle-culture) — 대만 면사, 면선 및 지역 식문화의 문화적 배경을延伸閱讀한다.
 - [대만 간식](/ko/food/taiwanese-street-food) — 단단 메뉴의 대만 간식 요소가 속한 더 큰 문맥을 이해한다.
 
 ## 참고 자료
