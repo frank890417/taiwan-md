@@ -327,3 +327,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-13 | 053918-twmd-routine-sync | 對賬零漂移：19 份 prompt、cron 全對，看門狗一致；launchd 八條 ready、Desktop 側全關，三條週班首次在 launchd 底下跑出 ok | 冒煙測試 12-22 到期，剩九天 | [→](memory/2026-12-13-053918-twmd-routine-sync.md) |
 | 2026-12-13 | 061455-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期，告警三盞降兩盞；新接的 SC 逐頁日帳因本機缺 11 月前五天擋下彙總，補齊本機日帳後 exit 0 | 擋下覆寫的 ❌ 是對的，只是會連報三週 | [→](memory/2026-12-13-061455-twmd-data-refresh-am.md) |
 | 2026-12-13 | 064212-twmd-spore-harvest-am | 無到期孢子（#177–#182 在 D+9〜D+11）；Chrome 擴充又離線、內建瀏覽器未登入，動態頁沒掃到，#179 登出看仍 6.3K | 沒看到要寫成沒看到，別混成看了不用回 | [→](memory/2026-12-13-064212-twmd-spore-harvest-am.md) |
+| 2026-12-13 | 070341-twmd-feedback-triage | 佇列 84 筆全文讀完，`--limit 84` 消掉 `⛔`；昨天之後沒有新回報，全數 exclude，沒開 issue；對賬 129/129、128/129 | 常駐的 84 筆舊列連五天佔滿窗口，清不清留哲宇 | [→](memory/2026-12-13-070341-twmd-feedback-triage.md) |
