@@ -1,16 +1,16 @@
 ---
-title: 'A ascensão da nação-ilha da IA: desenvolvimento de inteligência artificial de Taiwan e estratégia futura'
-description: 'Do choque do AlphaGo à onda de IA generativa, como Taiwan encontrou posicionamento único no campo da inteligência artificial com "estratégia de grande nação para pequeno país"'
+title: 'A Ascensão da Ilha de IA: A Estrutura de Políticas de Inteligência Artificial em Taiwan'
+description: "Do impacto do AlphaGo à onda da IA generativa, como Taiwan utiliza uma 'estratégia de pequena nação' para encontrar um posicionamento único no campo da inteligência artificial"
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'inteligência artificial',
-    'política de IA',
-    'semicondutores',
-    'política tecnológica',
-    'transformação digital',
-    'inovação',
+    'Inteligência Artificial',
+    'Políticas de IA',
+    'Semicondutores',
+    'Políticas Tecnológicas',
+    'Transformação Digital',
+    'Inovação',
   ]
 subcategory: '人工智慧'
 author: 'Taiwan.md'
@@ -21,13 +21,13 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:96cb23499982b31c'
-sourceBodyHash: 'sha256:b8e8c634da9c1fac'
-translatedAt: '2026-11-17T18:16:42.523959+00:00'
+sourceCommitSha: 'cb9b9dacff'
+sourceContentHash: 'sha256:a7c10594c7b6fcd2'
+sourceBodyHash: 'sha256:9bf66f1bef15c614'
+translatedAt: '2026-12-12T16:18:26.135867+00:00'
 ---
 
-# A ascensão da nação-ilha da IA: desenvolvimento de inteligência artificial de Taiwan e estratégia futura
+# A Ascensão da Ilha da IA: O Arcabouço de Políticas de Inteligência Artificial de Taiwan
 
 ## Visão geral em 30 segundos
 
@@ -299,14 +299,17 @@ A trajetória de desenvolvimento de Taiwan revela simultaneamente outra dimensã
 
 ## Conclusão
 
-Do choque do AlphaGo em 2016 à popularização da IA generativa em 2024, Taiwan usou menos de dez anos para construir ecossistema de IA abrangendo fabricação de chips, formação de talentos, aplicações industriais. A TSMC é principal fábrica de fundição de chips de IA da NVIDIA e outras; a Escola de Inteligência Artificial de Taiwan forma desde 2018 milhares de engenheiros e gestores em exercício; IA médica, manufatura inteligente, fintech e outras áreas verticais têm casos concretos de implementação.
+Do impacto causado pelo AlphaGo em 2016 à popularização da IA generativa em 2024, Taiwan levou menos de uma década para construir um ecossistema de IA que abrange desde a fabricação de chips até o cultivo de talentos e aplicações industriais. A TSMC é a principal fabricante por contrato para chips de IA como os da NVIDIA; a AI School de Taiwan tem treinado milhares de engenheiros e gestores desde 2018, e existem casos concretos de implementação em setores verticais como IA médica, manufatura inteligente e fintech.
 
-Este percurso não está completo: talentos de pesquisa de alto nível em IA ainda são escassos, a tensão entre proteção de dados pessoais e abertura de dados não está resolvida, a velocidade de adoção de IA nas PMEs também é desigual. Mas Taiwan já firmou, sobre a base de semicondutores, a indispensabilidade na cadeia de suprimentos de IA, e com o posicionamento de "parceiro democrático" encontrou ponto de apoio nas frestas da competição tecnológica EUA-China.
+Este caminho ainda não está completo: há uma escassez contínua de talentos para pesquisa de IA de alto nível, a tensão entre a proteção de dados pessoais e a abertura de dados ainda não foi resolvida, e o ritmo de digitalização por IA das pequenas e médias empresas é desigual. No entanto, Taiwan já estabeleceu sua indispensabilidade na cadeia de suprimentos de IA sobre a base dos semicondutores e encontrou seu lugar nas frestas da competição tecnológica entre os EUA e a China, posicionando-se como um "parceiro democrático".
 
-**Leitura complementar**:
+**Leituras complementares**:
 
-- [Wu Che-yu (吳哲宇)](/pt/people/che-yu-wu) — Como artista de nova mídia persiste como relojoeiro na "era da inundação de IA generativa", perspectiva de criador fora da indústria de IA
-- [Escola de Inteligência Artificial de Taiwan](/pt/technology/taiwan-ai-academy) — Da "descida ao mundo" de Chen Sheng-wei e captação civil de NT$1,8 bilhão, veja como linha de produção de talentos fora da estratégia governamental de IA faz a complementação
+- [Desenvolvimento da Inteligência Artificial em Taiwan e Estratégias Futuras: O ingresso no hardware foi garantido, onde será a próxima batalha?](/pt/technology/artificial-intelligence-development-strategy) — Um artigo sobre políticas e outro sobre histórias: os dois prêmios Nobel de IA em 2024, uma refeição no Mercado Noturno de Ningxia e as lacunas de Taiwan na camada de software.
+- [Indústria de Inteligência Artificial](/pt/technology/artificial-intelligence-industry) — O lado corporativo: como setores como medicina, manufatura e finanças estão aplicando a IA no campo de trabalho.
+- [TAIDE: 7 bilhões de parâmetros contra 175 bilhões, por que Taiwan ainda precisa criar seu próprio modelo de linguagem?](/technology/TAIDE) — O modelo de linguagem em chinês tradicional no qual o NSTC apostou, desde o início do projeto em 2023 até aplicações como Shennong e robôs de dialeto taiwanês.
+- [Wu Che-yu](/pt/people/che-yu-wu) — Como um artista de novas mídias insiste em ser um "relojoeiro" na "era da inundação de IA generativa"; uma perspectiva de criador além da indústria de IA.
+- [AI School de Taiwan](/pt/technology/taiwan-ai-academy) — Analisando a linha de produção de talentos fora da estratégia de IA do governo, através do projeto "Descida ao Mundo" de Chen Sheng-wei e da arrecadação de NT$180 milhões via financiamento coletivo.
 
 ## Referências
 

@@ -1,9 +1,9 @@
 ---
-title: 'Indústria de Inteligência Artificial'
-description: 'Em 2024, a receita relacionada a IA da TSMC representou mais de 50% da receita total; os chips da NVIDIA e da AMD são fabricados em Taiwan. No entanto, o caminho de "fabricar chips para outros" para "usar IA por conta própria" não é fácil: o Yuan Executivo lançou quatro estratégias — expandir capacidade de computação, conectar ecossistemas, atrair talentos e demonstrar aplicações — ainda assim, cerca de 70% das empresas não adotaram verdadeiramente a IA. Da interpretação de imagens patológicas pela Yunxiang à inspeção de qualidade por IA da Delta Electronics, Taiwan busca seu posicionamento através da integração de hardware e software e aplicações verticais, ao mesmo tempo em que enfrenta a disputa por talentos e os desafios da guerra tecnológica entre China e EUA.'
+title: 'Indústria de IA e Inteligência Artificial'
+description: 'Em 2024, aceleradores de IA já representavam quase 15% da receita da TSMC; chips de IA da NVIDIA e AMD são amplamente fabricados pela TSMC. Mas o caminho de "fabricar chips para outros" para "usar IA nós mesmos" não é fácil: o Yuan Executivo lançou quatro grandes estratégias — expandir capacidade de computação, conectar domínios de aplicação, atrair talentos e demonstrar aplicações — ainda assim, sete em cada dez empresas não adotaram verdadeiramente a IA. Da análise de imagens patológicas pela Yunxiang ao controle de qualidade por IA da Delta Electronics, Taiwan busca seu posicionamento através de integração hardware-software e aplicações verticais, enquanto enfrenta a disputa por talentos e a guerra tecnológica EUA-China.'
 date: 2026-03-20
 category: 'Technology'
-tags: ['Tecnologia', 'IA', 'Inteligência Artificial', 'Indústria tecnológica']
+tags: ['Tecnologia', 'IA', 'Inteligência Artificial', 'Indústria Tecnológica']
 subcategory: '人工智慧'
 author: 'Taiwan.md'
 featured: false
@@ -11,128 +11,135 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/AI人工智慧產業.md'
-sourceCommitSha: 'f6d049f619'
-sourceContentHash: 'sha256:bc36a1af91d28cb5'
-sourceBodyHash: 'sha256:9d1ac9fec38fa5d4'
-translatedAt: '2026-12-04T21:20:53.765425+00:00'
+sourceCommitSha: '92010cfd79'
+sourceContentHash: 'sha256:f7a2f7217bfca605'
+sourceBodyHash: 'sha256:466f998780687257'
+translatedAt: '2026-12-12T20:19:30+08:00'
 ---
 
-> **Resumo em 30 segundos:** Taiwan, graças à TSMC fabricar chips de IA da NVIDIA, ocupa uma posição chave na cadeia de fornecimento global de hardware de IA. Após a explosão da IA generativa em 2023, Taiwan começou a refletir, a partir de "fazer chips para outros", sobre "como usar a IA". O governo impulsionou quatro grandes estratégias de IA, mas ainda cerca de 70% das empresas não ultrapassaram o limiar da adoção de IA. Taiwan está a transitar da fabricação por encomenda de hardware para a inovação em aplicações de IA.
+> **Visão geral em 30 segundos:** Taiwan, graças à fabricação de chips de IA da NVIDIA pela TSMC, ocupa posição-chave na cadeia global de suprimentos de hardware de IA. Após a explosão da IA generativa em 2023, Taiwan começou a pensar em "como usar IA" partindo de "fabricar chips para outros"; o governo impulsionou quatro grandes estratégias de IA, mas sete em cada dez empresas ainda não cruzaram o limiar da adoção de IA. Taiwan está em transição da manufatura por encomenda para a inovação em aplicações de IA.
 
-Quando o ChatGPT surgiu no final de 2022, muitos taiwaneses talvez não imaginassem que a base de hardware que sustenta esta revolução de IA é, em grande parte, "made in Taiwan".
+Quando o ChatGPT surgiu no final de 2022, muitos taiwaneses talvez não imaginassem que a base de hardware que sustenta essa revolução de IA é, em grande parte, "feita em Taiwan".
 
 ## O império de chips de IA da TSMC
 
-A história começa com a TSMC. Quando a NVIDIA lançou a série RTX 30 de GPUs em 2020, a tecnologia de processo de 7 nanómetros da TSMC foi indispensável. Quando a NVIDIA se tornou um fenómeno em 2023 graças ao ChatGPT, e os chips de IA H100 estavam em falta no mercado, a TSMC voltou a ser a força motriz nos bastidores.
+A história começa com a TSMC. Com o estouro do ChatGPT em 2023, os chips de IA H100 da NVIDIA entraram em escassez, e quem os fabricava era justamente a TSMC.
 
-Isto não foi por acaso. A TSMC começou a colaborar profundamente com a NVIDIA em 2016, investindo nas tecnologias de processo mais avançadas. Na altura, muitos achavam que a IA ainda estava muito distante, mas a TSMC apostou certo.
+O presidente da TSMC, Wei Che-chia (魏哲家), disse na conferência de resultados de janeiro de 2025 que a receita de aceleradores de IA dobrou em 2024, representando quase 15% da receita da TSMC[^1]. Não só a NVIDIA, mas AMD, Broadcom, Marvell e outros grandes fabricantes de chips de IA dependem da tecnologia de manufatura da TSMC. Fundição de wafers, empacotamento avançado e montagem de servidores — como Taiwan sustenta o hardware dessa revolução de IA, o artigo [Desenvolvimento e Estratégias Futuras de Inteligência Artificial de Taiwan](/pt/technology/artificial-intelligence-development-strategy) tem o histórico completo; este artigo olha para a outra ponta: como as empresas taiwanesas usam a IA.
 
-Em 2024, a receita relacionada com IA da TSMC representou mais de 50% da receita total. Não só a NVIDIA, mas também AMD, Broadcom, Marvell e outros grandes fabricantes de chips de IA dependem da tecnologia de fabrico da TSMC. Pode dizer-se: sem a TSMC, não haveria o atual boom de IA.
+Mas isso também levou Taiwan a uma reflexão: somos apenas fabricantes de chips para outros, ou devemos desenvolver nossa própria capacidade de IA?
 
-Mas isto também levou Taiwan a uma reflexão: somos apenas fabricantes de chips para outros, ou devemos desenvolver as nossas próprias capacidades de IA?
+## Da mentalidade de fundição à inovação em aplicações
 
-## Da mentalidade de fabricação por encomenda à inovação em aplicações
+Após o ChatGPT desencadear a febre global de IA em 2023, governo e empresas de Taiwan começaram a levar a sério a estratégia de IA.
 
-Após o ChatGPT desencadear a febre global de IA em 2023, o governo e as empresas de Taiwan começaram a pensar seriamente na estratégia de IA.
+O Yuan Executivo lançou em 2024 as "Quatro Grandes Estratégias de IA": expandir capacidade de computação, conectar domínios de aplicação, atrair talentos e demonstrar aplicações. Em linguagem simples: construir centros de computação de IA, encontrar cenários de aplicação, cultivar talentos de IA e promover o uso de IA em todos os setores.
 
-O Yuan Executivo lançou em 2024 as "quatro grandes estratégias de IA": expandir capacidade de computação, conectar domínios de aplicação, atrair talentos, impulsionar aplicações. Em termos simples: construir centros de computação de IA, encontrar cenários de aplicação de IA, cultivar talentos de IA, promover o uso de IA em todos os setores.
+Mas a execução real revelou grandes desafios. Segundo pesquisa empresarial de 2025, ainda sete em cada dez empresas de Taiwan não adotaram verdadeiramente a IA. As razões são muito práticas: não sabem como usar, não têm dados, não têm talentos, custo muito alto.
 
-Mas a execução prática revelou grandes desafios. Segundo um inquérito empresarial de 2025, ainda cerca de 70% das empresas de Taiwan não adotaram verdadeiramente a IA. As razões são muito práticas: não sabem como usar, não têm dados, não têm talentos, custos demasiado altos.
-
-Isto reflete uma característica da indústria de Taiwan: hardware muito forte, software relativamente fraco. Sabemos fazer os chips mais avançados do mundo, mas não necessariamente sabemos usar IA para resolver problemas de negócio.
+Isso reflete uma característica da indústria de Taiwan: hardware forte, software relativamente fraco. Sabemos fazer os chips mais avançados do mundo, mas não necessariamente sabemos usar IA para resolver problemas de negócio.
 
 ## A história da IA médica em Taiwan
 
-No entanto, há casos de sucesso. A IA médica em Taiwan é uma das áreas com desenvolvimento mais avançado.
+No entanto, há casos de sucesso. A IA médica de Taiwan é um dos campos com desenvolvimento mais avançado.
 
-O sistema de IA de imagem patológica da aetherAI (雲象科技) consegue ler automaticamente lâminas patológicas de cancro, com precisão comparável a patologistas seniores. Este sistema já é usado em centros médicos de topo como o Hospital da Universidade Nacional de Taiwan (NTU), e obteve certificação da FDA nos EUA.
+O sistema de IA para imagens patológicas da Yunxiang Technology (雲象科技) consegue ler automaticamente lâminas patológicas de câncer, com precisão comparável a patologistas seniores. O sistema já é usado no Hospital da Universidade Nacional de Taiwan e outros centros médicos de ponta, e obteve certificação do FDA dos EUA.
 
-Por que a IA médica consegue prosperar em Taiwan? Vários fatores-chave:
+Por que a IA médica decolou em Taiwan? Alguns fatores-chave:
 
-Primeiro, Taiwan tem um sistema médico de nível mundial. O sistema de seguro de saúde nacional permitiu acumular uma enorme quantidade de dados clínicos de alta qualidade. Segundo, a formação médica em Taiwan é rigorosa, o que torna as respostas-padrão para treino de IA mais fiáveis. Terceiro, os médicos taiwaneses são relativamente abertos a experimentar novas tecnologias.
+Primeiro, Taiwan tem um sistema médico de nível mundial. O sistema de seguro saúde nacional permitiu acumular grande volume de prontuários de alta qualidade. Segundo, o treinamento médico em Taiwan é rigoroso, tornando as respostas-padrão para sistemas de IA mais confiáveis. Terceiro, médicos taiwaneses são relativamente abertos a experimentar novas tecnologias.
 
-A Acer Medical AI (宏碁智醫) também alcançou avanços na deteção de retinopatia diabética. O seu sistema de IA consegue ler fotografias do fundo do olho em 30 segundos, com precisão superior a 90%. Isto é especialmente útil para a medicina em áreas remotas — não é necessário um médico especialista, uma clínica geral pode fornecer diagnóstico de nível profissional.
+A Acer Medical (宏碁智醫) também teve avanços na detecção de retinopatia diabética. Seu sistema de IA lê fotos de fundo de olho em 30 segundos, com precisão acima de 90%. Isso ajuda especialmente a medicina em áreas remotas — sem necessidade de especialista, clínicas gerais podem oferecer diagnóstico de nível profissional.
 
-## As experiências de IA na indústria transformadora
+## Experimentos de IA na manufatura
 
-A indústria transformadora de Taiwan também está a tentar a transformação por IA, mas o progresso é desigual.
+A indústria manufatureira de Taiwan também tenta a transformação por IA, mas o progresso é desigual.
 
-A Delta Electronics (台達電) é um caso de sucesso. Introduziram um sistema de inspeção de qualidade por IA na fábrica da Delta Electronics (泰達電子廠), usando visão computacional para inspecionar defeitos em placas de circuito. Antes era necessária inspeção visual manual; agora a IA trabalha 24 horas sem parar, com mais precisão que o olho humano.
+A Delta Electronics (台達電) é um caso relativamente bem-sucedido. Implementaram sistema de controle de qualidade por IA na fábrica da Delta Electronics (泰達電子), usando visão computacional para inspecionar defeitos em placas de circuito. Antes exigia inspeção visual manual; agora a IA opera 24 horas sem pausa, com mais precisão que o olho humano.
 
-A Foxconn (Hon Hai / 鴻海) também está a impulsionar fábricas de IA, usando IA para prever falhas de equipamento e otimizar programação de produção. Mas a escala da Foxconn é enorme, o ritmo de adoção varia entre fábricas, e os efeitos ainda estão a ser avaliados.
+A Foxconn (鴻海) também impulsiona fábricas de IA, usando IA para prever falhas de equipamentos e otimizar programação de produção. Mas a escala da Foxconn é enorme, o ritmo de adoção varia entre fábricas, e os efeitos ainda estão em avaliação.
 
-Em comparação, a adoção de IA pelas PME é mais difícil. Falta de recursos, ausência de talentos profissionais, não saber por onde começar — são problemas generalizados. Embora o governo tenha programas de subsídio, os procedimentos de candidatura são complexos, e as PME muitas vezes desistem.
+Em comparação, a adoção de IA por PMEs é mais difícil. Falta de recursos, ausência de talentos especializados, não saber por onde começar — problemas universais. Embora o governo tenha programas de subsídio, a burocracia complexa faz muitas PMEs desistirem.
 
-## O setor financeiro: adotantes conservadores
+## O setor financeiro: conservador com IA
 
-O setor financeiro de Taiwan tem uma atitude relativamente conservadora face à IA, principalmente por preocupações com controlo de risco.
+O setor financeiro de Taiwan tem atitude conservadora frente à IA, principalmente por preocupação com controle de risco.
 
-Ainda assim, há algumas tentativas. O E.SUN Bank (玉山銀行) desenvolveu um sistema de atendimento ao cliente por IA, capaz de responder a questões bancárias gerais. O CTBC Bank (中信銀行) usa IA para analisar risco de crédito, melhorando a precisão das decisões de empréstimo.
+Ainda há algumas tentativas. O E.SUN Bank (玉山銀行) desenvolveu sistema de atendimento por IA para responder dúvidas bancárias gerais. O CTBC Bank (中信銀行) usa IA para analisar risco de crédito, melhorando a precisão de decisões de empréstimo.
 
-Mas, no geral, as aplicações de IA no setor financeiro taiwanês ainda são superficiais, maioritariamente limitadas a chatbots de atendimento. Aplicações nucleares de IA, como negociação algorítmica, modelação de risco, ainda não se generalizaram.
+Mas, no geral, as aplicações de IA no setor financeiro taiwanês ainda são superficiais, concentradas em chatbots de atendimento. Aplicações nucleares reais, como trading algorítmico e modelagem de risco, não se popularizaram.
 
-Isto pode estar relacionado com a cultura conservadora do setor financeiro, e também com um ambiente regulatório mais estrito. A explicabilidade e equidade das decisões de IA são questões especialmente sensíveis na banca.
+Isso pode estar ligado à cultura conservadora do setor financeiro e ao ambiente regulatório mais estrito. Questões de explicabilidade e equidade de decisões por IA são especialmente sensíveis no setor financeiro.
 
 ## A guerra por talentos
 
-Talento em IA é atualmente o maior gargalo de Taiwan.
+Talentos de IA são hoje o maior gargalo de Taiwan.
 
-Segundo estatísticas do portal de empregos 104 (104 Job Bank / 人力銀行), o salário médio de vagas relacionadas com IA subiu de 41.000 para 57.000 dólares taiwaneses em 2024, um aumento superior a 30%. O salário de engenheiros de IA seniores pode ultrapassar 1 milhão de dólares taiwaneses.
+Segundo estatísticas do 104 Job Bank (人力銀行), o salário médio de vagas relacionadas a IA subiu de NT$41.000 para NT$57.000 em 2024, alta superior a 30%. Engenheiros seniores de IA podem ultrapassar NT$1 milhão.
 
-Mas mesmo pagando bem, o talento continua escasso. Embora as universidades de Taiwan ofereçam muitos cursos relacionados com IA, os formandos tendem a ser mais teóricos, com pouca experiência prática.
+Mas mesmo pagando bem, talentos ainda faltam. Universidades como a Universidade Nacional de Taiwan oferecem muitos cursos de IA, mas os formandos tendem ao teórico, com pouca experiência prática.
 
-As empresas começaram a cultivar os seus próprios talentos. TSMC, Foxconn e outras grandes empresas têm programas internos de formação em IA. Algumas startups de IA também começaram a colaborar com escolas, oferecendo oportunidades de estágio.
+Empresas começaram a cultivar seus próprios talentos. TSMC, Foxconn e outras grandes corporações têm programas internos de treinamento em IA. Algumas startups de IA também passaram a colaborar com universidades, oferecendo estágios.
 
-A competição por talentos internacionais de IA é ainda mais intensa. NVIDIA, Google, Microsoft e outras instalaram centros de I&D em Taiwan, oferecendo salários altos para atrair talento. A pressão para as empresas taiwanesas reterem talento é enorme.
+A competição por talentos internacionais é ainda mais acirrada. NVIDIA, Google, Microsoft e outras instalaram centros de P&D em Taiwan, disputando talentos com salários altos. A pressão para reter talentos nas empresas taiwanesas é enorme.
 
-## Os desafios do ecossistema de startups
+## As lutas do ecossistema de startups
 
-O ecossistema de startups de IA em Taiwan ainda está numa fase inicial.
+O ecossistema de startups de IA de Taiwan ainda está no estágio inicial.
 
-Comparado com o Vale do Silício nos EUA ou Shenzhen na China, Taiwan tem menos startups de IA, e de menor escala. As razões principais: mercado demasiado pequeno, capital insuficiente, talento limitado.
+Comparado ao Vale do Silício nos EUA ou Shenzhen na China, Taiwan tem menos startups de IA, e de menor escala. Razões principais: mercado pequeno, capital insuficiente, talentos limitados.
 
-Mas há pontos positivos. A AppWorks e a ZhenFund (之初創投) e outras sociedades de capital de risco começaram a focar-se na área de IA, fornecendo capital e mentoria. O "Centro de Investigação em Inovação de IA" (AI創新研究中心) do governo também fornece apoio técnico.
+Mas há pontos positivos. AppWorks, ZhenFund (之初創投) e outros VCs começaram a focar em IA, oferecendo capital e mentoria. O "Centro de Pesquisa em Inovação de IA" do governo também dá suporte técnico.
 
-Curiosamente, as startups de IA de Taiwan costumam escolher aprofundar setores verticais, em vez de fazer produtos de plataforma. Por exemplo, especializam-se em IA para agricultura, IA para indústria têxtil, ou IA médica específica. Isto pode ser mais adequado às características da indústria de Taiwan.
+Curiosamente, startups de IA de Taiwan costumam escolher aprofundar setores verticais, em vez de fazer produtos de plataforma. Por exemplo, especializam-se em IA para agricultura, têxtil ou áreas médicas específicas. Isso talvez se alinhe melhor às características da indústria taiwanesa.
 
-## O impacto da guerra tecnológica EUA-China
+## Impacto da guerra tecnológica EUA-China
 
-A guerra tecnológica EUA-China tem grande impacto na indústria de IA de Taiwan.
+A guerra tecnológica EUA-China afeta profundamente a indústria de IA de Taiwan.
 
-Por um lado, a proibição dos EUA à exportação de chips de IA para a China beneficia empresas taiwanesas como a TSMC. A NVIDIA e outras empresas americanas precisam de mais chips fabricados em Taiwan para satisfazer a procura global (excluindo a China) de IA.
+De um lado, o embargo dos EUA a chips de IA para a China beneficiou TSMC e outras empresas taiwanesas. NVIDIA e outras empresas americanas precisam de mais chips fabricados em Taiwan para atender à demanda global (exceto China) por IA.
 
-Mas, por outro lado, Taiwan enfrenta pressão para escolher um lado. Algumas tecnologias de IA foram listadas como itens controlados, e as empresas taiwanesas precisam de ser mais cautelosas na cooperação tecnológica.
+De outro lado, Taiwan enfrenta pressão para escolher lado. Algumas tecnologias de IA foram listadas como itens controlados, exigindo mais cautela em cooperações técnicas.
 
-Mais complexo: muitas empresas taiwanesas têm negócios importantes na China. Como cumprir as leis americanas mantendo relações comerciais com a China tornou-se um dilema para as empresas.
+Mais complexo: muitas empresas taiwanesas têm negócios importantes na China. Como cumprir regulações dos EUA mantendo relações comerciais com a China tornou-se um dilema empresarial.
 
-## As características da IA em Taiwan
+## As características taiwanesas da IA
 
-Após alguns anos de desenvolvimento, a indústria de IA de Taiwan começa a ter as suas próprias características.
+Após alguns anos de desenvolvimento, a indústria de IA de Taiwan começa a ter suas marcas.
 
-Primeiro, "integração hardware-software". Taiwan tem forte capacidade de fabrico de hardware, aliada a aplicações de software, podendo fornecer soluções completas de IA. Esta é uma vantagem de Taiwan face a empresas puramente de software.
+Primeiro, "integração hardware-software". Taiwan tem forte capacidade de manufatura de hardware, somada a aplicações de software, podendo oferecer soluções completas de IA. É vantagem frente a empresas puramente de software.
 
-Segundo, "aplicações verticais". Taiwan tem know-how profundo em setores específicos (como médica, transformadora), e IA + especialização setorial pode ser o caminho único de Taiwan.
+Segundo, "aplicações verticais". Taiwan tem know-how profundo em setores específicos (médico, manufatura), e IA + expertise setorial pode ser a rota única de Taiwan.
 
-Terceiro, "custo-efetividade". As soluções de IA de Taiwan costumam ser mais baratas que as europeias/americanas, mas mais fiáveis que as chinesas, tendo certa competitividade no mercado internacional.
+Terceiro, "custo-benefício". Soluções de IA de Taiwan costumam ser mais baratas que as europeias/americanas, mas mais confiáveis que as chinesas, tendo certa competitividade no mercado internacional.
 
 ## Oportunidades e desafios futuros
 
-O futuro da indústria de IA de Taiwan depende de encontrar o seu próprio posicionamento.
+O futuro da indústria de IA de Taiwan depende de encontrar seu posicionamento.
 
-Dificilmente competiremos com os EUA em modelos fundamentais, nem com a China em escala de mercado. Mas podemos encontrar oportunidades em áreas de aplicação específicas, integração hardware-software, ou soluções de custo-efetividade.
+Dificilmente competiremos com EUA em modelos fundamentais, nem com a China em escala de mercado. Mas podemos encontrar oportunidades em áreas de aplicação específicas, integração hardware-software ou soluções de custo-benefício.
 
-A IA de borda (Edge AI) pode ser uma direção. Taiwan tem vantagens em IoT e sistemas embarcados, aliadas à capacidade de fabrico de chips de IA; a cadeia de fornecimento completa de dispositivos de IA de borda pode ser um ponto forte de Taiwan.
+IA de borda (edge AI) pode ser uma direção. Taiwan tem vantagens em IoT e sistemas embarcados, somada à capacidade de fabricar chips de IA; a cadeia completa de suprimentos de dispositivos de edge AI pode ser um forte de Taiwan.
 
-A IA verde também é uma oportunidade. Taiwan está a promover o zero líquido de carbono, e a procura de aplicações de IA em poupança de energia e otimização é grande.
+IA verde também é oportunidade. Taiwan impulsiona emissões zero, e a demanda por aplicações de IA em economia de energia e otimização é grande.
 
-Mas os desafios são reais: talento insuficiente, mercado demasiado pequeno, competição internacional feroz. Para a indústria de IA de Taiwan ter sucesso, é necessária a colaboração entre governo, empresas e academia, e também mais paciência e investimento a longo prazo.
+Mas os desafios são reais: escassez de talentos, mercado pequeno, competição internacional acirrada. Para a indústria de IA de Taiwan ter sucesso, servem cooperação entre governo, empresas e academia, além de mais paciência e investimento de longo prazo.
 
-Afinal, IA não é uma tecnologia que se alcance num passo; é uma capacidade que requer acumulação a longo prazo. Taiwan tem oportunidades, mas o caminho ainda é longo.
+Afinal, IA não é tecnologia de conquista rápida, mas capacidade que exige acumulação de longo prazo. Taiwan tem chances, mas o caminho ainda é longo.
+
+**Leitura complementar**:
+
+- [Desenvolvimento e Estratégias Futuras de Inteligência Artificial de Taiwan: o ingresso de hardware garantido, onde está a próxima batalha](/pt/technology/artificial-intelligence-development-strategy) — A partir dos dois prêmios Nobel de IA em dois dias de 2024 e daquele jantar no Mercado Noturno de Ningxia, veja a posição de Taiwan entre cadeia de suprimentos de hardware e camada de software.
+- [A ascensão da nação-ilha de IA: a estrutura de políticas de inteligência artificial de Taiwan](/pt/technology/ai-development-in-taiwan) — O lado do governo: da "Estratégia de Pequeno País, Grande Batalha de IA" de 2017, dois planos de ação de IA até a Lei Básica de Inteligência Artificial.
+- [O cotidiano de IA de Taiwan](/pt/technology/taiwan-ai-in-daily-life) — Reportagem de cenários: IA entrando em lojas de conveniência, hospitais, fazendas e salas de aula.
+- [NVIDIA em Taiwan](/pt/technology/nvidia-in-taiwan) — A empresa mais valiosa do mundo não fabrica um único chip; como a cadeia de suprimentos de Taiwan a acolhe.
 
 ## Referências
 
-- [Direções de desenvolvimento da política de IA do Conselho Nacional de Ciência e Tecnologia](https://www.nstc.gov.tw/)
-- [Gabinete de Promoção da Indústria de IA do Ministério da Economia](https://www.moea.gov.tw/)
-- [Instituto de Investigação da Indústria da Informação: Situação atual do desenvolvimento da indústria de IA em Taiwan](https://www.iii.org.tw/)
-- [TSMC: Análise do negócio de IA no relatório anual de 2024](https://investor.tsmc.com/)
+[^1]: [Conferência de resultados da TSMC: Wei Che-chia — Capex atinge nova alta, forte crescimento em 2025 — Agência Central de Notícias, 2025-01-16](https://www.cna.com.tw/news/afe/202501160351.aspx) — Original: "Receita de aceleradores de IA cresceu 2 vezes em 2024, participação na receita próxima de 15%, espera-se que receita de aceleradores de IA em 2025 possa crescer mais 1 vez."
+
+- [Direções de desenvolvimento de política de IA do Conselho Nacional de Ciência e Tecnologia](https://www.nstc.gov.tw/)
+- [Escritório de Promoção da Indústria de IA do Ministério de Assuntos Econômicos](https://www.moea.gov.tw/)
+- [Instituto de Pesquisa da Indústria da Informação: Situação atual do desenvolvimento da indústria de IA de Taiwan](https://www.iii.org.tw/)
+- [TSMC: Análise de negócios de IA do relatório anual de 2024](https://investor.tsmc.com/)
 - [Ministério do Desenvolvimento Digital: Resultados da promoção das quatro grandes estratégias de IA](https://www.moda.gov.tw/)
