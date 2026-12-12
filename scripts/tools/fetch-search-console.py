@@ -179,6 +179,39 @@ def split_anchor_pages(rows):
     return pages, rollup, stats
 
 
+def potential_404_from_pages(pages, resolver=None):
+    """SC page 列 → 疑似 404（文章形狀、但歸不到任何一篇）。形狀沿用舊欄位，另加 impressions／method。"""
+    try:
+        if resolver is None:
+            sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
+            from sc_urls import default_resolver
+            resolver = default_resolver()
+    except Exception as e:  # noqa: BLE001  歸戶表讀不到就不報，不要回一份假的清單
+        return {"total": 0, "by_lang": {}, "top_50": [], "impressions": 0,
+                "error": f"{type(e).__name__}: {e}"}
+    found, by_lang = [], {}
+    for p in pages:
+        url = p["keys"][0]
+        _n, r = resolver.resolve_url(url)
+        if r.kind != "unresolved":
+            continue
+        found.append({"url": url, "impressions": p["impressions"], "clicks": p["clicks"],
+                      "position": p["position"]})
+        by_lang[r.lang] = by_lang.get(r.lang, 0) + 1
+    found.sort(key=lambda x: -x["impressions"])
+    return {
+        "total": len(found),
+        "by_lang": by_lang,
+        "top_50": found[:50],
+        "impressions": sum(x["impressions"] for x in found),
+        "method": "lib/sc_urls 歸戶：knowledge/ 文章＋_translations.json＋article-aliases＋redirect",
+        "_note": (
+            "SC 有曝光、形狀是 /分類/slug/ 或 /語言/分類/slug/，但對不到任何文章或 redirect = "
+            "Google 還在找已不存在的頁面。修法：補 redirect（config/redirects-manual.txt）。"
+        ),
+    }
+
+
 def main():
     import argparse
 
@@ -348,75 +381,12 @@ def main():
     }
 
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    # 2026-04-24 β3: 404 偵測常態化
-    # 抽 SC pages 對照 dist/sitemap-0.xml URL set，找出可能是 404 的 URL
-    # （Google 嘗試 crawl 但 site 已不存在的頁面仍會在 SC pages dim 中出現）
-    site_url_set = set()
-    sitemap_path = Path.cwd() / "dist" / "sitemap-0.xml"
-    if sitemap_path.exists():
-        try:
-            sitemap_xml = sitemap_path.read_text()
-            # 抽所有 <loc>...</loc> 內的 URL
-            import re
-            loc_urls = re.findall(r"<loc>(https://taiwan\.md[^<]+)</loc>", sitemap_xml)
-            for u in loc_urls:
-                # Normalize: strip query string, trailing punctuation
-                clean = u.split("?")[0].rstrip("/")
-                site_url_set.add(clean)
-                site_url_set.add(clean + "/")
-            # 抽 hreflang alternate URLs（這些也是 site claims to have）
-            href_urls = re.findall(
-                r'<xhtml:link[^>]+href="(https://taiwan\.md[^"]+)"', sitemap_xml
-            )
-            for u in href_urls:
-                clean = u.split("?")[0].rstrip("/")
-                site_url_set.add(clean)
-                site_url_set.add(clean + "/")
-        except Exception as e:
-            print(f"⚠️  Sitemap 解析失敗: {e}", file=sys.stderr)
-
-    potential_404 = []
-    if site_url_set:
-        for p in output["pages"]:
-            page_url = p["keys"][0]
-            clean = page_url.split("?")[0].rstrip("/")
-            if clean not in site_url_set and clean + "/" not in site_url_set:
-                potential_404.append({
-                    "url": page_url,
-                    "impressions": p["impressions"],
-                    "clicks": p["clicks"],
-                    "position": p["position"],
-                })
-        # Sort by impressions desc — biggest 404 leak first
-        potential_404.sort(key=lambda x: -x["impressions"])
-
-    # 統計各語言 404 分佈（從 URL prefix 推 lang）
-    lang_404_count = {}
-    for p in potential_404:
-        url = p["url"]
-        if "/en/" in url:
-            lang = "en"
-        elif "/ja/" in url:
-            lang = "ja"
-        elif "/ko/" in url:
-            lang = "ko"
-        elif "/fr/" in url:
-            lang = "fr"
-        elif "/es/" in url:
-            lang = "es"
-        else:
-            lang = "zh-TW"
-        lang_404_count[lang] = lang_404_count.get(lang, 0) + 1
-
-    output["potential_404"] = {
-        "total": len(potential_404),
-        "by_lang": lang_404_count,
-        "top_50": potential_404[:50],
-        "_note": (
-            "URLs 出現在 SC impressions 但不在 sitemap 內 = "
-            "Google 仍嘗試 crawl 已不存在的頁面。修法：加 redirect 或讓 sitemap 重新 indexable。"
-        ),
-    }
+    # 404 偵測：SC 的 page 列裡，長得像文章網址、但 knowledge/＋別名＋redirect 都接不回的。
+    # 2026-12-13 改用 lib/sc_urls 歸戶，不再比對 cwd 下的 dist/sitemap-0.xml：主 repo 的
+    # dist 停在 9/5，之後新增的頁面全被當成 404（12-04～10 報 2,128 條，實際 3 條），
+    # 語言也只認五語，vi／id／pt／hi／ar／ru／de 全記成 zh-TW。
+    output["potential_404"] = potential_404_from_pages(output["pages"])
+    lang_404_count = output["potential_404"]["by_lang"]
 
     latest_path = CACHE_DIR / "search-console-latest.json"
     dated_path = CACHE_DIR / f"search-console-{datetime.now().strftime('%Y-%m-%d')}.json"
@@ -430,17 +400,17 @@ def main():
         f"({anchor_stats['anchor_share_pct']}% of page impressions, rolled up separately)",
         file=sys.stderr,
     )
-    if site_url_set:
+    p404 = output["potential_404"]
+    if "error" in p404:
+        print(f"⚠️  404 偵測跳過：{p404['error']}", file=sys.stderr)
+    else:
         print(
-            f"🔍 SC 404 偵測: {len(potential_404)} 個 SC URLs 不在 sitemap "
-            f"({sum(p['impressions'] for p in potential_404):,} impressions 流失)",
+            f"🔍 SC 404 偵測: {p404['total']} 個文章網址接不回任何一篇 "
+            f"({p404['impressions']:,} impressions)",
             file=sys.stderr,
         )
-        if lang_404_count:
-            for lang, cnt in sorted(lang_404_count.items(), key=lambda x: -x[1]):
-                print(f"   {lang}: {cnt}", file=sys.stderr)
-    else:
-        print(f"⚠️  Sitemap 不存在或解析失敗，跳過 404 偵測", file=sys.stderr)
+        for lang, cnt in sorted(lang_404_count.items(), key=lambda x: -x[1]):
+            print(f"   {lang}: {cnt}", file=sys.stderr)
     print(f"   → {latest_path}", file=sys.stderr)
 
     # Find high-impression, low-CTR opportunities (Bamboo Drum metric)
