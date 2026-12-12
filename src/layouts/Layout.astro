@@ -390,6 +390,26 @@ const cfBeaconToken = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
             }
           }
         } catch (e) {}
+        // client_signals：能機械判定的自動化訊號，固定順序以 + 串起，沒有就是 none。
+        // 只看三件事，不做指紋、不收個資：
+        //   webdriver         navigator.webdriver === true（WebDriver／Playwright 等在控制）
+        //   headless_ua       User-Agent 含 Headless（無頭瀏覽器）
+        //   screen_1280x1200  螢幕 1280×1200（2026-10 底起每天兩三千次瀏覽的爬蟲在 GA 的指紋）
+        // 放進 config 參數：GA4 會帶到 page_view 與之後每個事件。gtag('set') 設的
+        // 自訂參數反而不會帶上（2026-12-13 實測）。
+        var sig = [];
+        try {
+          if (navigator.webdriver === true) sig.push('webdriver');
+        } catch (e) {}
+        try {
+          if (/Headless/i.test(navigator.userAgent || ''))
+            sig.push('headless_ua');
+        } catch (e) {}
+        try {
+          if (screen.width === 1280 && screen.height === 1200)
+            sig.push('screen_1280x1200');
+        } catch (e) {}
+        cfg.client_signals = sig.length ? sig.join('+') : 'none';
         // 從英文別名（/culture/taiwan-indigenous-mythology/）跳進來時，別名頁把
         // 外站來源存進 sessionStorage（src/pages/[category]/[slug].astro）。只在
         // 這一頁的 referrer 正是那個別名頁時採用，避免舊值汙染之後的瀏覽。

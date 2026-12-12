@@ -57,8 +57,11 @@ TRACKER_FILES = [
 ]
 
 # 故意不註冊成 custom dimension 的 param（例：純 debug、或 GA 內建已涵蓋）。
-# 空 = 所有 fire 的 param 都該有 dim。加進來的每一項都要附理由。
-IGNORE_PARAMS = set()
+# 其餘所有 fire 的 param 都該有 dim。加進來的每一項都要附理由（dict value）。
+IGNORE_PARAMS = {
+    "page_title": "GA4 內建欄位，報表直接用 pageTitle 維度（Layout.astro 的 gaTitleQueryKeys 改寫它）",
+    "page_referrer": "GA4 內建欄位，報表直接用 pageReferrer 維度（Layout.astro 英文別名來源回填）",
+}
 
 
 # ── 1. 解析 code：抽出每個 event 實際 fire 的 param keys ────────────────────
@@ -122,13 +125,19 @@ def parse_fired_events(files):
     # wrapper-injected params：`params.X = ...`（如 EventTracker._fire 把 page_type
     # 注進每一個 event）— call-site object literal 看不到，但每個 event 都帶。
     inject_re = re.compile(r"params\.(\w+)\s*=(?!=)")
+    # config params：Layout.astro 在 gtag('config', ID, cfg) 之前寫 `cfg.X = ...`。
+    # GA4 把 config 參數帶到 page_view 與之後每個事件（2026-12-13 實測；gtag('set')
+    # 設的自訂參數反而不會帶，所以這裡不認 set）。
+    config_re = re.compile(r"\bcfg\.(\w+)\s*=(?!=)")
     injected = set()
+    config_params = set()
     for f in files:
         if not f.exists():
             print(f"⚠️  tracker not found: {f}", file=sys.stderr)
             continue
         text = f.read_text(encoding="utf-8")
         injected.update(inject_re.findall(text))
+        config_params.update(config_re.findall(text))
         for m in call_re.finditer(text):
             call_start = m.start()
             brace = text.find("{", m.end())
@@ -143,9 +152,12 @@ def parse_fired_events(files):
             keys = set(_top_level_keys(obj))
             for name in names:
                 events.setdefault(name, set()).update(keys)
-    # apply wrapper-injected params to every fired event
+    # config 送出的 page_view 也是一個 event
+    if config_params:
+        events.setdefault("page_view", set())
+    # apply wrapper-injected + config params to every fired event
     for name in events:
-        events[name].update(injected)
+        events[name].update(injected | config_params)
     return events
 
 
@@ -202,7 +214,7 @@ def main():
 
     if run_static:
         # code 送了但 SSOT 沒宣告（且不在 ignore/deprecated）→ query 端會瞎（link_url / failed_path class）
-        fired_undeclared = fired - declared - IGNORE_PARAMS - deprecated
+        fired_undeclared = fired - declared - set(IGNORE_PARAMS) - deprecated
         for p in sorted(fired_undeclared):
             evs = sorted(e for e, ps in events.items() if p in ps)
             errors.append(f"[code↔SSOT] param `{p}` 被 fire（{', '.join(evs)}）但 register script SSOT 沒宣告 → 加進對應 *_DIMENSIONS")
