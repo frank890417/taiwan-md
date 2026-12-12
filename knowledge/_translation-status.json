@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T14:40:13+08:00",
-    "zhCommitHead": "b910184ab5",
+    "lastUpdated": "2026-12-12T14:40:31+08:00",
+    "zhCommitHead": "fece82265d",
     "totalZh": 1240,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1240,
-        "fresh": 1193,
+        "fresh": 1194,
         "stale": 22,
         "metadata_stale": 7,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       },
       "ar": {
@@ -66918,8 +66918,8 @@
           "sourceContentHash": "sha256:eb7930535986608d",
           "sourceBodyHash": "sha256:530bd79f76319e78",
           "translatedAt": "2026-12-12T05:00:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fece8226",
+          "translationLastModified": "2026-12-12T14:40:13+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 21370,
@@ -210899,8 +210899,8 @@
           "sourceContentHash": "sha256:c26644051c724956",
           "sourceBodyHash": "sha256:4ea714b822bb2b36",
           "translatedAt": "2026-12-12T05:00:44+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fece8226",
+          "translationLastModified": "2026-12-12T14:40:13+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 34081,
@@ -223959,8 +223959,8 @@
           "sourceContentHash": "sha256:df4ff980ac1cbc66",
           "sourceBodyHash": "sha256:5ea96ab05e16a9fb",
           "translatedAt": "2026-12-12T05:00:44+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fece8226",
+          "translationLastModified": "2026-12-12T14:40:13+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 35358,
@@ -224020,7 +224020,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Geography/songshan-xindian-line.md",
+          "translatedFrom": "Geography/松山新店線.md",
+          "sourceCommitSha": "cd0e54a2f5",
+          "sourceContentHash": "sha256:df4ff980ac1cbc66",
+          "sourceBodyHash": "sha256:5ea96ab05e16a9fb",
+          "translatedAt": "2026-12-12T05:00:49+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 69665,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
