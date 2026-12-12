@@ -338,7 +338,7 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **原則**：`wake-context.py` 的 `main()` 三個 return 點全是 `return 2 if warns_of(checks) else 0`，也就是它只回 0（全綠）或 2（自檢有項目亮 ⚠️、儀器正常運作並照實叫了）；真的壞掉才是其他碼（Python traceback = 1）。`weekly-checkup.sh` h 節把所有非 0 走同一個 `else`，於是儀器每一次正確地叫，報告都同時印出 ⚠️ 明細與「wake-context 工具失敗——甦醒取數裸奔中，第一優先修」。
 - **觸發**：本班開工時工作樹落後 origin/main 一個 commit，selftest 照設計回 2。報告一邊指著落後、一邊叫下一班去修沒壞的那支儀器——兩個指示指向不同的修復對象，而後者排在「第一優先」。
 - **跟既有教訓的關係**：跟 `empty-intake-cannot-distinguish-quiet-from-broken`（#38 零維度變體）同形，差別在那次是「0」這個值雙義，這次是離開碼雙義，而且它長在 fail-loud 鏈的最後一環——儀器誠實地叫了，讀它的那一層把叫聲翻譯成「叫的人自己有病」。
-- **已落地**：`00f3a62386` 照離開碼分流（0 靜默／2 印一行說明要修的是明細指的東西／其他才是工具本身失敗），兩種狀態各實測一次。
+- **已落地**：`8b1d61c1ef` 照離開碼分流（0 靜默／2 印一行說明要修的是明細指的東西／其他才是工具本身失敗），兩種狀態各實測一次。
 - **verification_count**: 1（structural）
 - **distill_ready**: false（單一 instance，等同族第二次）
 
