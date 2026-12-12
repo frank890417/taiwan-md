@@ -2285,6 +2285,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：MAINTAINER §1b「P1 推對方分支時，全站 pre-push 掃描會量錯樹」（同一支 hook 的另一個推送目標盲點）
 - **verification_count**: 1
 
+### 2026-12-12 pr-chief — 「同上」腳註是看不見的依賴，前一條換來源它就懸空
+
+- **pattern**: ibid-footnote-dangles-after-source-swap
+- **原則**：寫「同上」「同前註」的腳註依賴上一條的來源；上一條被換掉，它就指向一個已經不在文裡的出處，兩把量尺都不會叫。
+- **觸發**：2026-12-12 content 組處理 issue #2241：〈台灣人工智慧發展與未來策略〉`[^17]` 寫「同上 CloudInsight 報告」，早上同一篇的上一條來源剛被換成國科會原文，`[^17]` 從此懸空。→ [memory](memory/2026-12-12-010934-pr-chief.md)
+- **instances**：（首例）
+- **可能層級**：操作規則（footnote 檢查器可報「同上」類腳註，換來源時一併看）
+- **相關**：REFLEXES #102（引用的形狀撐不起內容）
+- **verification_count**: 1
+
 ## ✅ 已消化（保留 pointer）
 
 <!-- distill 完的條目搬這裡 -->
