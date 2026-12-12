@@ -22,6 +22,6 @@ reports/article-census/
 public/deck/
 deck/slides/
 
-# SC 逐頁月彙總（2026-12-13 fetch-sc-pages.py）：一篇一行，每天刷新只在行尾多一個數字；
-# prettier 會把逐日陣列一個數字一行展開，一個月從 1 MB 變十幾 MB、每天整檔重寫。
+# SC 逐頁月彙總（2026-12-13 fetch-sc-pages.py）：刻意一篇一行；prettier 會把它展開成
+# 五萬多行（十月份 2,489 → 53,783 行、1.0 → 1.7 MB），diff 就看不出是哪幾篇變了。
 data/search-console/
