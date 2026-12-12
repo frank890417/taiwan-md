@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-sourceCommitSha: 'f6d049f619'
-sourceContentHash: 'sha256:53da925e7fa0c8af'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:0afec5a8b27c65c2'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-12-04T20:45:19.321991+00:00'
+translatedAt: '2026-12-12T16:13:39.830772+00:00'
 ---
 
 > 동네 내과 의원에서 의사가 25초 만에 과거엔 20분이 걸렸던 당뇨 위험 평가를 끝냈다. 편의점 직원은 3분 만에 예전엔 15분 걸리던 신선식품 발주를 마쳤다. LINE으로 문의한 고객 서비스에 답장을 보낸 건 사람이 아니었다. 대만 사람들은 매일 수십 번씩 AI와 상호작용하지만, 이 사실을 의식하는 사람은 거의 없다.
@@ -147,5 +147,7 @@ LINE의 대만 월간 활성 사용자는 2,200만 명으로 보급률이 90%를
 
 ## 더 읽어보기
 
-- [AI 인공지능 산업](/technology/AI인공智慧產業)
-- [AI 발전](/ko/technology/ai-development-in-taiwan)
+- [타이완 인공지능 발전과 미래 전략: 2024년 쌍노벨에서 닝샤 야시장까지](/ko/technology/artificial-intelligence-development-strategy) — AI 일상의 장면 단위 관찰을 전체 판세로 되돌린다: 하드웨어 90%, 소프트웨어 층에서는 어떤 타이완 이름도 2024년 노벨상에 들지 못한 구조적 긴장.
+- [AI 인공지능 산업](/ko/technology/artificial-intelligence-industry) — 기업 쪽: 의료, 제조, 금융 등 산업이 어떻게 AI를 현장에 도입하는가.
+- [AI 섬나라의 부상: 타이완 인공지능의 정책 체계](/ko/technology/ai-development-in-taiwan) — 정부 쪽: 2017년 'AI 소국 대전략', 두 차례 AI 행동계획에서 인공지능기본법까지.
+- [타이완 인공지능 학교](/ko/technology/taiwan-ai-academy) — 8천여 명의 엔지니어가 어떻게 AI 일상에 들어왔는가: 2018년 개교부터 2024년 동문 1만 명 돌파까지의 양성사.
