@@ -1,28 +1,34 @@
 ---
 title: 'Taiwan AI Labs'
-description: "A non-profit AI research organization founded in March 2017 by Ethan Tu, known as the 'Father of PTT.' Open-source models: TAIDE (Traditional Chinese large language model), TAME, and FedGPT, with a corpus of over 60 billion Traditional Chinese tokens. Focus areas: smart healthcare and cognitive warfare defense. COVID-19 social distancing app (decentralized Bluetooth)."
+description: 'A non-profit AI research institution founded in March 2017 by Ethan Tu, the "father of PTT". Together with strategic partner Yi-Ting Intelligence, it developed the enterprise-grade language model FedGPT, trained on over 60 billion tokens of Traditional Chinese corpus. Focuses on smart healthcare and cognitive warfare defense. COVID social distancing app (decentralized Bluetooth).'
 date: 2026-03-19
-author: 'idlccp02'
 category: 'Technology'
-subcategory: '人工智慧'
 tags:
-  ['人工智慧', '智慧醫療', '杜奕瑾', '科技創新', '資訊戰防制', 'TAIDE', 'PTT']
-readingTime: 8
+  [
+    'Artificial Intelligence',
+    'Smart Healthcare',
+    'Ethan Tu',
+    'Tech Innovation',
+    'Information Warfare Defense',
+    'FedGPT',
+    'PTT',
+  ]
+subcategory: '人工智慧'
+author: 'idlccp02'
+featured: true
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: true
+readingTime: 8
 translatedFrom: 'Technology/台灣人工智慧實驗室.md'
-sourceCommitSha: 'c8e5ac9e'
-sourceContentHash: 'sha256:905a736099878754'
-sourceBodyHash: 'sha256:f134440a7453a1a5'
-translatedAt: '2026-05-20T05:08:27+08:00'
+sourceCommitSha: 'e3d1865a43'
+sourceContentHash: 'sha256:040f2785a0ba186c'
+sourceBodyHash: 'sha256:e277ffd533540e06'
+translatedAt: '2026-12-12T12:09:37.729016+00:00'
 ---
 
 # Taiwan AI Labs
 
-> **30-second overview:** Taiwan AI Labs was founded in March 2017 by Ethan Tu, known as the "Father of PTT," and is Asia's first non-profit-oriented AI research organization.[^1] Ethan Tu's background: in 1995, as a sophomore in college, he created PTT from his dorm room using a 486 PC; he joined Microsoft in 2006 and entered Microsoft's AI division in 2012 (see P0⚠️ for discrepancies in Asia-Pacific title descriptions).[^2] Open-source language models: **TAIDE** (Traditional Chinese large language model), **TAME**, and consortium-grade **FedGPT**, with a corpus of over 60 billion Traditional Chinese tokens.[^3] Core domains: smart healthcare, cognitive warfare defense, and the COVID-19 social distancing app (decentralized Bluetooth).[^4]
-
----
+> **30-second overview:** Taiwan AI Labs was founded in March 2017 by Ethan Tu, the "father of PTT," as Asia's first non-profit-oriented AI research institution.[^1] Ethan Tu's background: in 1995, as a college sophomore, he created PTT on a 486 computer in his dormitory; he joined Microsoft in 2006 and entered Microsoft's AI division in 2012 (see P0⚠️ for Asia-Pacific title description).[^2] Language model: developed the enterprise-grade **FedGPT** with strategic partner Yating Intelligence, trained on over 60 billion tokens of Traditional Chinese corpus.[^3] Core domains: smart healthcare, cognitive warfare defense, COVID-19 social distancing app (decentralized Bluetooth).[^4]
 
 ## Founding Background and Core Philosophy
 
@@ -52,11 +58,9 @@ Taiwan is considered one of the regions most severely affected by disinformation
 
 ---
 
-## Open-Source Language Models: TAIDE, TAME, FedGPT
+## Traditional Chinese Language Model: FedGPT
 
-Taiwan AI Labs has released three Traditional Chinese-related open-source models[^3]: **TAIDE** (Trustworthy AI Dialogue Engine) is a Traditional Chinese large language model trained on a corpus of over 60 billion Traditional Chinese tokens; **TAME** is another open-source model — see official documentation for details; **FedGPT** is a federated learning-grade language model emphasizing data privacy architecture. Together, these three models address the structural challenge that Traditional Chinese corpus represents a very small proportion of global AI training data, making it difficult to avoid the Simplified Chinese perspective bias embedded in most models.
-
----
+Taiwan AI Labs and strategic partner Yating Intelligence developed the enterprise-grade language model **FedGPT**; according to its official website, it was trained using Taiwan's self-developed LLM technology and over 60 billion tokens of Traditional Chinese corpus, with answers grounded in an organization's internal knowledge base, and trade secrets and customer privacy kept within the organization through federated learning.[^3] Ethan Tu also introduced Taiwan's self-developed open-source language models TAIDE and TAME to the international community at the inaugural AI Expo for National Competitiveness in the United States, where TAIDE is an NSTC project (see 〈[TAIDE](/technology/TAIDE)〉). These models collectively address the structural dilemma that Traditional Chinese corpus accounts for an extremely low proportion of global AI training data, making it difficult to avoid the default assumptions of Simplified Chinese perspectives.
 
 ## COVID-19 Pandemic Response
 
@@ -76,16 +80,16 @@ During the pandemic beginning in 2020, Taiwan AI Labs collaborated with the gove
 
 ## References
 
-[^1]: [Taiwan AI Labs: About Us](https://ailabs.tw/zh/關於我們/) — Confirms Ethan Tu founded the organization in March 2017 and its positioning as Asia's first non-profit AI research institution.
-
-[^2]: [Wikipedia: Ethan Tu](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirms he created PTT in his dorm room using a 486 PC as a sophomore in 1995; joined Microsoft in 2006; entered Microsoft's AI division in 2012 (the exact title "Asia-Pacific Research Director" has P0⚠️ discrepancies).
-
-[^3]: [Verse: Ethan Tu Interview (TAIDE/TAME/FedGPT)](https://www.verse.com.tw/article/my-way-ethan-tu) — Confirms the open-source model names TAIDE/TAME/FedGPT; TAIDE's corpus exceeds 60 billion Traditional Chinese tokens.
-
-[^4]: [Taiwan CDC: Taiwan Social Distancing App Description](https://www.cdc.gov.tw/) — Confirms the COVID-19 social distancing app uses decentralized Bluetooth technology and does not collect GPS location data.
-
-[^5]: [BNext: Ethan Tu Returns to Taiwan to Establish AI Lab](https://www.bnext.com.tw/article/44267/founder-of-ptt-ethan-tu-back-to-taiwan-to-establish-an-ai-lab) — Report on the background and motivation behind Ethan Tu's return to Taiwan to found Taiwan AI Labs.
-
 ---
 
-_This article was written by community contributor @idlccp02, updated 2026-05-07 with P0 fact-check results (TAIDE/TAME/FedGPT/60 billion tokens; hedge on Ethan Tu's Microsoft title)._
+_This article was written by community contributor @idlccp02, updated on 2026-05-07 to supplement P0 fact-check results (hedge on Ethan Tu's Microsoft title)._
+
+[^1]: [Taiwan AI Labs: About Us](https://ailabs.tw/zh/關於我們/) — Confirmed that Ethan Tu founded it in March 2017, positioning it as Asia's first non-profit AI research institution.
+
+[^2]: [Wikipedia: Ethan Tu](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirmed that in 1995, as a sophomore in university, he founded PTT using a 486 computer in his dorm; joined Microsoft in 2006; entered Microsoft's AI division in 2012 (exact title 'Asia-Pacific Research Director' description P0⚠️ has discrepancies).
+
+[^3]: [Taiwan AI Labs: About Us](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — The official website milestones record that FedGPT was trained on over 60 billion tokens of Traditional Chinese corpus, developed by strategic partner Yi-Ting Intelligence, and that Ethan Tu shared Taiwan's self-built open-source language models TAIDE and TAME at the US AI Expo.
+
+[^4]: [MOHW CDC: Taiwan Social Distancing App Description](https://www.cdc.gov.tw/) — Confirmed that the COVID-19 social distancing app uses decentralized Bluetooth technology and does not collect GPS location data.
+
+[^5]: [BNext: Ethan Tu Returns to Taiwan to Found AI Lab](https://www.bnext.com.tw/article/44267/founder-of-ptt-ethan-tu-back-to-taiwan-to-establish-an-ai-lab) — Report on the background and motivation of Ethan Tu's return to Taiwan to found Taiwan AI Labs.

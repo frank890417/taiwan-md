@@ -43,10 +43,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/醫療法.md'
-sourceCommitSha: 'f968b88fb5'
-sourceContentHash: 'sha256:65167019e1cc608b'
-sourceBodyHash: 'sha256:3559546ba11e55b0'
-translatedAt: '2026-12-04T17:51:39.923955+00:00'
+sourceCommitSha: '4d313dbbaa'
+sourceContentHash: 'sha256:1baad3152ab15d23'
+sourceBodyHash: 'sha256:a23b59edb8a28a66'
+translatedAt: '2026-12-12T12:20:03.386899+00:00'
 ---
 
 > **30-Second Overview**: The _Medical Act_ does not govern individual physicians (that is the _Physicians Act_ of 1943), nor does it govern National Health Insurance reimbursements (that is the _National Health Insurance Act_ of 1994); rather, it governs how institutions—such as **hospitals, clinics, and medical foundations**—exist, advertise, and resolve disputes. The full text of 91 articles was promulgated in 1986; a major revision in 2004 expanded this to 123 articles and introduced the "medical foundation" system; in 2017, Article 82 was amended to change physician criminal liability to a "dual requirement"; and in May 2026, the nurse-to-patient ratio will be codified into law. However, over the past forty years, the reality facing the opening mandate of Article 1—"to promote the sound development of medical enterprises"—is stark: 83% of hospitals and 74% of hospital beds are private, the exit rate of emergency physicians is two to three times higher than in the United States, and nurses have been resigning in waves; it was only when the healthcare system reached the brink of collapse that the Legislative Yuan codified the nurse-to-patient ratio.
@@ -332,17 +332,17 @@ In 2019, the influencer Li Ke Tai Tai uploaded an unboxing video for a "cervical
 
 However, enforcement resources can never keep pace with the volume of violations. In a special report on the distribution of physician manpower, _The Reporter_ noted that approximately 300 new self-pay clinics were added across Taiwan within three years[^58], meaning the expansion of the aesthetic medicine market far exceeds the capacity of inspection personnel. Online platforms—Instagram, Threads, Douyin, and Xiaohongshu—each give rise to new variations of advertising. Although the MOHW has updated the "Regulations Governing the Provision of Medical Information via the Internet" multiple times in 2017 and 2021, in this race between law and the market, the law is constantly playing catch-up.
 
-## The Medical Dual-Track in Rural Areas: One Doctor Serving 508 People vs. 10,000
+## The Medical Dual-Track in Remote Areas: One Physician Serving 508 People vs. 10,000
 
-Article 1, Paragraph 2 of the Medical Act stipulates the "reasonable distribution of medical resources." The actual distribution is reflected in a stark set of figures:
+Article 1 of the Medical Act includes the "rational distribution of medical resources" as a legislative objective. The actual distribution is reflected in a stark set of figures:
 
-The national average is 508 people served per physician. However, in certain rural townships (such as Fuxing in Changhua, Jinsha and Jinning in Kinmen), each physician serves more than 10,000 people[^59]. This is a discrepancy of **approximately 20 times**.
+Nationwide, an average of one physician serves 508 people. However, in certain townships in remote areas (such as Fuxing in Changhua, Jinsha and Jinning in Kinmen), each physician serves more than 10,000 people[^59]. This is a discrepancy of **approximately 20 times**.
 
 Even more extreme figures: Shitan Township in Miaoli County, Dapu Township in Chiayi County, and Wuqiu in Kinmen—these three townships have **no physicians stationed** at all[^59]. Additionally, nine other townships have only one physician.
 
-How is rural healthcare being supplemented? The Ministry of Health and Welfare (MOHW) has promoted the "Improvement of Medical Benefit Efficiency in Mountainous and Offshore Areas" (IDS) program, which includes mobile medical services, fixed-point clinics, specialist clinics, offshore aircraft stationing models, and an aerial referral review center. This is supplemented by the Public Service Physician Program—a total of 1,250 public service physicians were recruited between 2016 and 2025; as of 2022, 758 had been recruited[^59].
+How is remote medical care being supplemented? The Ministry of Health and Welfare (MOHW) has promoted the "Improvement of Medical Benefit Efficiency in Mountainous and Offshore Areas" (IDS) program, which includes mobile medical services, fixed-point clinics, specialist clinics, offshore aircraft stationing models, and an aerial referral review center. This is coupled with the Publicly Funded Physician Program—which aims to recruit 1,250 publicly funded physicians between 2016 and 2025; as of 2022, 758 have been recruited[^59].
 
-However, the gaps that remain are reflected in infant and child mortality rates. A 2018 investigation by _The Reporter_ found that Taitung, Pingtung, and southern Hualien are the three highest child mortality areas in Taiwan[^60], showing that insufficient medical resources directly impact the most vulnerable populations.
+However, the gaps that remain unaddressed are reflected in infant and child mortality rates. A 2018 investigation by _The Reporter_ found that Taitung, Pingtung, and southern Hualien are the three highest child mortality areas in Taiwan[^60], showing that insufficient medical resources directly impact the most vulnerable populations.
 
 ## Tensions Unresolved After Forty Years
 
