@@ -1,15 +1,15 @@
 ---
-title: 'Sự kiện Mãn Đan Xã: Va chạm văn minh và thức tỉnh chủ quyền dưới thung lũng Thạch Môn'
-description: 'Năm 1874, một chiến dịch quân sự do tai nạn hàng hải khơi mào đã biến thung lũng Thạch Môn ở cực nam Đài Loan thành tâm chấn của cục diện Đông Á hiện đại. Đây không chỉ là hòn đá thử vàng cho sự bành trướng của Đế quốc Nhật Bản, mà còn là bước ngoặt số phận khiến triều đình nhà Thanh chuyển từ phòng thủ biên cương sang quản trị tích cực.'
+title: 'Sự kiện Mudan: Sự va chạm văn minh và thức tỉnh chủ quyền dưới hẻm núi Shimen'
+description: 'Năm 1874, một chiến dịch quân sự bắt nguồn từ tai nạn hàng hải đã biến hẻm núi Shimen ở cực nam Đài Loan trở thành tâm điểm của cục diện Đông Á cận đại. Đây không chỉ là phép thử cho sự bành trướng của Đế quốc Nhật Bản, mà còn là bước ngoặt định mệnh khiến triều đình nhà Thanh chuyển từ phòng ngự biên thùy sang quản lý tích cực.'
 date: 2026-07-17
 category: 'History'
 tags:
   [
-    'Sự kiện Mãn Đan Xã',
+    'Sự kiện Mudan',
     'Lịch sử Đài Loan',
     'Quan hệ Thanh-Nhật',
-    'Quốc tế pháp',
-    'Người bản địa',
+    'Luật pháp quốc tế',
+    'Thổ dân',
   ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
@@ -21,98 +21,104 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:91f467d8cc029b74'
-sourceBodyHash: 'sha256:1f92c860af97938e'
-translatedAt: '2026-11-05T05:04:23.656535+00:00'
+sourceCommitSha: '8bbc795791'
+sourceContentHash: 'sha256:e3a69cb47c1a8036'
+sourceBodyHash: 'sha256:9bc4997f79b02b1f'
+translatedAt: '2026-12-12T20:19:27+08:00'
 ---
 
-> **Tổng quan 30 giây:** Năm 1874, Nhật Bản lấy cớ dân chài Lưu Cầu bị hại, đã phái Tây Hương Tòng Đạo (Nishimura Takashi) dẫn quân đổ bộ lên Đài Loan. Xung đột này đạt đỉnh điểm tại chiến trường cổ Thạch Môn, cuối cùng kết thúc bằng việc triều đình nhà Thanh trả 500.000 lượng bạch ngân, thừa nhận hành động "bảo dân nghĩa cử" (sứ mệnh bảo vệ dân chúng) của Nhật Bản. Sự kiện này chấm dứt sự song phương trung thành của Lưu Cầu, thúc đẩy triều đình nhà Thanh mở ra chính sách "Khai sơn phủ phiên" (mở núi, an撫 người phiên), đưa Đài Loan chính thức bước vào sân khấu quản trị hiện đại hóa.
+> **Tóm tắt trong 30 giây:** Năm 1874, với lý do thuyền dân Ryukyu bị hại, Nhật Bản đã cử Saigo Tsugumichi (Tây Hương Tòng Đạo) dẫn quân đổ bộ vào Đài Loan. Cuộc xung đột đạt đến đỉnh điểm tại chiến trường cổ Shimen, cuối cùng kết thúc bằng việc triều đình nhà Thanh phải chi trả 50 vạn lạng bạc trắng và thừa nhận "nghĩa cử bảo vệ dân" của Nhật Bản. Sự kiện này đã chấm dứt tình trạng trung thành kép của Ryukyu, thúc đẩy nhà Thanh thực hiện chính sách "Khai sơn phủ phiên" (mở núi bình định thổ dân), đưa Đài Loan chính thức bước lên võ đài quản trị cận đại hóa.
 
-Tháng 11 năm 1871, một chiếc thuyền triều cống từ đảo Miyako gặp nạn tại Bát Dao Loan (Badaowan), Bình Đông. Sau khi lên bờ, 66 thủy thủ do bất đồng ngôn ngữ và hiểu lầm văn hóa, đã bị người bản địa tại Cao Sĩ Phật xã (Gaoshifu) và Mãn Đan xã (Mudan) giết hại 54 người[^1]. Bi kịch được gọi là "Sự kiện Bát Dao Loan" này, ba năm sau đã trở thành cái cớ hoàn hảo cho chính phủ Minh Trị tiến hành mở rộng ra bên ngoài. Tháng 5 năm 1874, bất chấp sự phản đối của các nước như Anh và Mỹ, Nhật Bản đã phái lục quân trung tướng Tây Hương Tòng Đạo dẫn dắt hơn 3.000 binh sĩ đổ bộ lên Lang Kiều (nay là Hengchun). Đây không chỉ là cuộc chiến tranh hải ngoại đầu tiên của Nhật Bản sau Duy Tân Minh Trị, mà còn là một kế hoạch tinh vi mang danh nghĩa "văn minh" để thực hiện mục tiêu "lãnh thổ" của mình[^2].
+Tháng 11 năm 1871, một con tàu triều cống từ đảo Miyako gặp nạn tại vịnh Bayao, Bình Đông. Sau khi 66 thuyền viên lên bờ, do bất đồng ngôn ngữ và hiểu lầm văn hóa, 54 người đã bị sát hại bởi thổ dân thuộc bộ lạc Gaoshi-fu (Cao Sĩ Phật Xã) và Mudan (Mẫu Đan Xã)[^1]. Bi kịch được gọi là "Sự kiện vịnh Bayao" này, ba năm sau đã trở thành cái cớ hoàn hảo để chính phủ Minh Trị bành trướng ra bên ngoài. Tháng 5 năm 1874, bất chấp sự phản đối của Anh và Mỹ, Nhật Bản đã cử Trung tướng Lục quân Saigo Tsugumichi (Tây Hương Tòng Đạo) dẫn đầu hơn 3.000 binh sĩ đổ bộ vào Langqiao (nay là Hengchun - Hằng Xuân). Đây không chỉ là lần đầu tiên Nhật Bản dùng binh tại hải ngoại sau cuộc Duy tân Minh Trị, mà còn là một kế hoạch tinh vi lấy danh nghĩa "văn minh" để thực hiện mục tiêu "lãnh thổ"[^2].
 
-## Căng thẳng cốt lõi: Thuộc dân của ai? Vùng đất hóa ngoại của ai?
+## Xung đột cốt lõi: Thuộc dân của ai? Vùng đất ngoài vòng kiểm soát của ai?
 
-Mâu thuẫn cốt lõi của Sự kiện Mãn Đan Xã nằm ở khoảng cách nhận thức giữa hai quốc gia đối với "chủ quyền" và "quyền trị lý". Triều đình nhà Thanh lâu nay thực thi chính sách "Thổ Ngưu Cống" (rãnh đất bò), coi khu vực cư trú của người bản địa là "vùng đất hóa ngoại" (vùng đất ngoài tầm kiểm soát văn hóa/chính trị), và trong giai đoạn đầu đàm phán thậm chí đã dùng lý do "người phiên là dân hóa ngoại của ta" để đẩy trách nhiệm[^3]. Tuy nhiên, Nhật Bản dưới lời khuyên của Lý Tiên Đức (Charles Le Gendre) đã linh hoạt vận dụng khái niệm "đất vô chủ" trong luật pháp quốc tế hiện đại, cho rằng triều đình nhà Thanh既然 không trị lý, Nhật Bản có quyền can thiệp. Lý Tiên Đức từng thẳng thắn nói, triều đình nhà Thanh gọi vùng đất phiên là hóa ngoại, tức là biểu thị họ không có chủ quyền thực chất đối với nơi đó, Nhật Bản có thể chiếm đóng theo luật pháp quốc tế[^4].
+Mâu thuẫn trung tâm của Sự kiện Mudan nằm ở sự đứt gãy trong nhận thức về "chủ quyền" và "quyền quản trị" giữa hai quốc gia. Triều đình nhà Thanh từ lâu đã thực hiện chính sách "Thổ Ngưu Câu", coi khu vực cư trú của thổ dân là "vùng đất ngoài vòng kiểm soát" (hóa ngoại chi địa), thậm chí trong giai đoạn đầu đàm phán còn dùng lý do "thổ dân là dân ngoài vòng kiểm soát của ta" để thoái thác trách nhiệm[^3]. Tuy nhiên, dưới sự gợi ý của Charles Le Gendre (Lý Tiên Đắc), Nhật Bản đã vận dụng linh hoạt khái niệm "vô chủ địa" trong luật pháp quốc tế cận đại, lập luận rằng vì nhà Thanh không quản lý nên Nhật Bản có quyền can thiệp. Le Gendre từng thẳng thắn cho rằng, việc nhà Thanh gọi đất thổ dân là vùng ngoài kiểm soát đồng nghĩa với việc họ không có chủ quyền thực chất đối với vùng đất đó, và Nhật Bản có thể chiếm đóng theo luật pháp quốc tế[^4].
 
-📝 Ghi chú của người bảo tàng: Cách nói "hóa ngoại" của triều đình nhà Thanh ban đầu là để tránh trách nhiệm ngoại giao, nhưng lại bị Nhật Bản lợi dụng làm cơ sở pháp lý cho sự xâm lược. Cuộc tranh luận này buộc triều đình nhà Thanh phải học hỏi khái niệm chủ quyền hiện đại, chấm dứt việc quản trị biên giới mơ hồ.
+📝 Ghi chú của người giám tuyển: Cách nói "ngoài vòng kiểm soát" của nhà Thanh vốn nhằm mục đích né tránh trách nhiệm ngoại giao, nhưng lại bị Nhật Bản lợi dụng làm căn cứ pháp lý cho sự xâm lược. Cuộc tranh luận này đã buộc nhà Thanh phải học cách tiếp cận khái niệm chủ quyền hiện đại, chấm dứt lối quản trị biên giới mơ hồ.
 
-| Lập trường triều đình nhà Thanh                                                   | Lập trường Nhật Bản                                                         |
-| :-------------------------------------------------------------------------------- | :-------------------------------------------------------------------------- |
-| Toàn đảo Đài Loan đều thuộc lãnh thổ, nhưng vùng phiên không áp dụng quyền trị lý | Vùng phiên là "đất vô chủ", không trị lý tức là vô chủ                      |
-| Lưu Cầu là nước phiên thuộc của nhà Thanh, Nhật Bản không có quyền can thiệp      | Dân Lưu Cầu là "thuộc dân của Đế quốc Nhật Bản", xuất binh là để bảo vệ dân |
-| Xem sự kiện là xung đột địa phương, muốn yên ổn sự việc                           | Xem sự kiện là cơ hội để bành trướng đế quốc và xác lập lãnh thổ            |
+```tw-versus
+Lập trường nhà Thanh | Lập trường Nhật Bản
+Toàn đảo Đài Loan đều thuộc bản đồ, nhưng vùng thổ dân không áp dụng quyền quản trị | Vùng thổ dân là "vô chủ địa", không quản lý tức là không có chủ
+Ryukyu là phiên thuộc của nhà Thanh, Nhật Bản không có quyền can thiệp | Người Ryukyu là "dân thuộc quốc Nhật Bản", xuất quân là để bảo vệ dân
+Coi sự kiện là xung đột địa phương, muốn dập tắt để yên ổn | Coi sự kiện là cơ hội bành trướng đế quốc và xác lập lãnh thổ
+```
 
-## Chiến dịch Thạch Môn: Sự kháng cự cuối cùng của cha con A Lặc Cổ
+## Trận Shimen: Sự kháng cự cuối cùng của cha con Aluku
 
-Ngày 22 tháng 5 năm 1874, chiến tranh bùng nổ tại thung lũng Thạch Môn (macacukes). Địa hình nơi đây hiểm trở, hai bên vách đá dựng đứng kẹp giữ, tạo thành cửa ngõ tự nhiên. Thủ lĩnh Mãn Đan xã A Lặc Cổ (Aluku) và con trai A Lặc (A-luk) dẫn dắt tộc nhân, dựa vào lợi thế địa hình và súng hỏa mai, chiến đấu đẫm máu với quân đội Nhật Bản được trang bị vũ khí hiện đại[^6]. Mặc dù người bản địa dũng mãnh thiện chiến, nhưng dưới pháo sơn và ưu thế số lượng của quân Nhật, thung lũng Thạch Môn cuối cùng đã thất thủ, cha con A Lặc Cổ đều hy sinh trong chiến trận[^6].
+Ngày 22 tháng 5 năm 1874, khói lửa bùng lên tại hẻm núi Shimen (macacukes). Địa hình nơi đây vô cùng hiểm trở với hai bên là vách đá dựng đứng, tạo thành một cửa ngõ tự nhiên. Thủ lĩnh bộ lạc Mudan là Aluku (A Lộc Cổ) cùng con trai là A-luk (A Lục) đã dẫn dắt tộc nhân, dựa vào ưu thế địa hình và súng hỏa mai để tiến hành cuộc huyết chiến với quân Nhật được trang bị vũ khí cận đại[^6]. Mặc dù thổ dân vô cùng dũng cảm và thiện chiến, nhưng trước pháo sơn của quân Nhật và ưu thế về số lượng, hẻm núi Shimen cuối cùng đã thất thủ, cha con Aluku đều tử trận[^6].
 
-Quân đội Nhật Bản tuy thắng lợi về mặt quân sự, nhưng đã gặp phải kẻ thù đáng sợ hơn ở vùng nhiệt đới và rừng rậm miền Nam Đài Loan: bệnh sốt rét. Dữ liệu cho thấy, số lượng binh sĩ Nhật Bản chết vì bệnh cao hơn nhiều so với thương vong trong chiến đấu.
+Dù giành chiến thắng về mặt quân sự, quân Nhật lại vấp phải một kẻ thù đáng sợ hơn trong cái nóng gay gắt và rừng rậm ở miền nam Đài Loan: bệnh sốt rét. Dữ liệu cho thấy, số binh sĩ Nhật Bản tử vong vì bệnh tật trong thời gian ở Đài Loan vượt xa thương vong do chiến đấu[^1][^10].
 
-| 12 người                 | Số binh sĩ Nhật Bản tử trận      | Chỉ chiếm tỷ lệ rất nhỏ                                    |
-| :----------------------- | :------------------------------- | :--------------------------------------------------------- |
-| 561 người                | Số binh sĩ Nhật Bản chết vì bệnh | Bệnh nhiệt trở thành mối đe dọa lớn nhất đối với quân Nhật |
-| Khoảng 20.000 lượt người | Số lượt người mắc bệnh           | Trung bình mỗi người mắc bệnh 2-3 lần                      |
+```tw-stat
+12 người | Số quân Nhật tử trận | Chỉ chiếm một số rất nhỏ
+561 người | Số quân Nhật chết vì bệnh | Nhiệt bệnh trở thành mối đe dọa lớn nhất đối với quân Nhật
+Khoảng 20.000 lượt | Số lượt mắc bệnh | Trung bình mỗi người mắc bệnh 2-3 lần
+Nguồn: Số lượng tử trận và chết vì bệnh dựa trên thống kê của Cục Tu Sử thuộc Viện Chính Ngạch Nhật Bản (trích dẫn từ Wikipedia "Sự kiện Mudan"); số lượt mắc bệnh theo Thư viện Đại học Feng Chia, 2024
+```
 
-Nguồn: Hồ sơ Lục quân tỉnh Nhật Bản, Thư viện Đại học Phong Giáp [^10]
+## Thương thuyết ngoại giao: "Nghĩa cử bảo vệ dân" đổi lấy 50 vạn lạng bạc trắng
 
-## Ngoại giao thương lượng: "Nghĩa cử bảo dân" đổi lấy 500.000 lượng bạch ngân
+Khi chiến sự rơi vào bế tắc, triều đình nhà Thanh đã cử Khâm sai đại thần Thẩm Bảo Trinh (Shen Baozhen) đến Đài Loan để bố phòng. Trong tấu chương, Thẩm Bảo Trinh nhấn mạnh: "Đài Loan là cửa ngõ của toàn tỉnh, phải tích cực quản lý."[^11] Ông vừa tăng cường phòng thủ biển, vừa tiến hành giằng co ngoại giao với phía Nhật Bản. Cuối cùng, dưới sự trung gian của Công sứ Anh Thomas Wade (Uy Thác Mã), hai bên đã ký kết 《Hiệp ước Bắc Kinh chuyên ước》. Nhà Thanh đồng ý chi trả 50 vạn lạng bạc trắng, trong đó 10 vạn lạng là tiền an táng/phụ cấp, và 40 vạn lạng là phí cơ sở vật chất của quân Nhật tại Đài Loan[^9].
 
-Khi chiến sự đi vào bế tắc, triều đình nhà Thanh phái Khâm sai đại thần Thẩm Bảo Trinh (Shen Baozhen) đến Đài Loan bố phòng. Thẩm Bảo Trinh trong tấu chương nhấn mạnh: "Đài Loan là cửa ngõ của toàn tỉnh, phải quản trị tích cực."[^11] Ông vừa tăng cường phòng thủ biển, vừa tiến hành đấu tranh ngoại giao với phía Nhật Bản. Cuối cùng, dưới sự trung gian của công sứ Anh là Wade (Thomas Wade), hai bên đã ký kết "Bắc Kinh Chuyên Ước" (Hiệp ước Bắc Kinh). Triều đình nhà Thanh đồng ý chi trả 500.000 lượng bạch ngân, trong đó 100.000 lượng là tiền bồi thường, 400.000 lượng là phí cơ sở vật chất của quân Nhật tại Đài Loan[^9].
+```tw-figure
+50 vạn lạng bạc trắng
+Tổng số tiền bồi thường nhà Thanh trả cho Nhật Bản, trong điều ước gọi là "phụ táng" và "thu mua cơ sở vật chất"
+《Hiệp ước Bắc Kinh chuyên ước》, 1874
+```
 
-Điều gây tranh cãi nhất là trong hiệp ước, hành động của Nhật Bản được gọi là "nghĩa cử bảo dân". Bốn chữ này tương đương với việc triều đình nhà Thanh gián tiếp thừa nhận dân Lưu Cầu là công dân Nhật Bản, trực tiếp dẫn đến việc Nhật Bản chính thức sáp nhập Lưu Cầu (Xử phân Lưu Cầu) vào năm 1879[^10]. Tây Hương Tòng Đạo trong tuyên ngôn trước khi rút quân còn kiêu ngạo tuyên bố: "Các ngươi đã biết tội, hối cải tự mới, quân đội ta sẽ trở về."[^5]
+Điều gây tranh cãi nhất là trong điều ước, hành động của Nhật Bản được gọi là "nghĩa cử bảo vệ dân". Bốn chữ này tương đương với việc nhà Thanh gián tiếp thừa nhận người Ryukyu là quốc dân Nhật Bản, dẫn trực tiếp đến việc Nhật Bản chính thức sáp nhập Ryukyu vào năm 1879 (Xử lý Ryukyu)[^10]. Trong lời răn đe trước khi rút quân, Saigo Tsugumichi còn ngạo mạn tuyên bố: "Các ngươi đã biết tội, hối cải làm lại từ đầu, ta sẽ rút quân ngay"[^5].
 
-## Ảnh hưởng: Từ phòng thủ biên cương đến "Khai sơn phủ phiên"
+## Ảnh hưởng: Từ phòng ngự biên thùy đến "Khai sơn phủ phiên"
 
-Sự kiện Mãn Đan Xã đã đánh thức hoàn toàn cảm giác khủng hoảng của triều đình nhà Thanh. Sau sự kiện, Thẩm Bảo Trinh ở lại Đài Loan, mở ra chính sách "Khai sơn phủ phiên" (mở núi, an撫 người phiên) quy mô lớn. Ông bãi bỏ lệnh cấm渡台 (qua biển đến Đài Loan), tu sửa ba tuyến đường ngang Bắc, Trung, Nam, trong đó tuyến Trung chính là "Bát Thông Quan Cổ Đạo" (Bát Thông Quan Cổ Đạo) nổi tiếng ngày nay[^7].
+Sự kiện Mudan đã đánh thức hoàn toàn ý thức về khủng hoảng của triều đình nhà Thanh. Sau sự kiện, Thẩm Bảo Trinh ở lại Đài Loan và khởi xướng chính sách "Khai sơn phủ phiên" (mở núi bình định thổ dân) với quy mô lớn. Ông bãi bỏ lệnh cấm vượt biển sang Đài Loan, xây dựng ba tuyến đường xuyên suốt Bắc, Trung, Nam; trong đó tuyến Trung lộ chính là con đường cổ Bát Thông Quan nổi tiếng ngày nay[^7].
 
-### Ba tuyến Khai Sơn của Thẩm Bảo Trinh
+### Ba tuyến đường khai sơn của Thẩm Bảo Trinh
 
-| Tuyến đường | Người phụ trách | Điểm bắt đầu - kết thúc                             |
-| :---------- | :-------------- | :-------------------------------------------------- |
-| Tuyến Bắc   | La Đại Xuân     | Từ Tô Áo đến Hoa Liên                               |
-| Tuyến Trung | Ngô Quang Đạt   | Từ Lâm Phiếm (Nam Đầu) đến Phổ Thạch Các (Hoa Liên) |
-| Tuyến Nam   | Trương Kỳ Quang | Từ Phượng Sơn đến Bi Nam                            |
+| Tuyến đường | Người phụ trách | Điểm đầu - Điểm cuối                                |
+| ----------- | --------------- | --------------------------------------------------- |
+| Bắc lộ      | La Đại Xuân     | Tô Áo đến Hoa Liên                                  |
+| Trung lộ    | Ngô Quang Lượng | Lâm Phỉ Phố (Nam Đầu) đến Phác Thạch Các (Hoa Liên) |
+| Nam lộ      | Trương Kỳ Quang | Phượng Sơn đến Bỉ Nam                               |
 
-Ngoài ra, Thẩm Bảo Trinh còn lập thêm huyện Hengchun, nâng cấp phủ Đài Loan, lập thêm phủ Đài Bắc, chính thức đưa cực nam và cực đông của Đài Loan vào lãnh thổ hành chính. Đài Loan từ một hòn đảo bị lề hóa, đã chuyển mình trở thành cửa ngõ chiến lược trên tuyến đầu phòng thủ biển của Đế quốc nhà Thanh[^11].
+Ngoài ra, Thẩm Bảo Trinh còn thiết lập huyện Hằng Xuân và nâng cấp phủ Đài Loan, thành lập thêm phủ Đài Bắc, chính thức đưa miền nam và miền đông Đài Loan vào bản đồ hành chính. Từ một hòn đảo bị gạt ra ngoài lề, Đài Loan đã chuyển mình trở thành cửa ngõ chiến lược trên tuyến phòng thủ biển đầu tiên của Đế quốc Thanh[^11].
 
-| 1871    | Sự kiện Bát Dao Loan    | 54 dân chài Miyako bị hại                                       |
-| :------ | :---------------------- | :-------------------------------------------------------------- |
-| 1874.05 | Quân Nhật đổ bộ         | Tây Hương Tòng Đạo dẫn quân đổ bộ lên Lang Kiều                 |
-| 1874.10 | Bắc Kinh Chuyên Ước     | Triều đình nhà Thanh bồi thường, quân Nhật rút khỏi Đài Loan    |
-| 1875    | Xây dựng huyện Hengchun | Thẩm Bảo Trinh thúc đẩy Khai sơn phủ phiên, tăng cường quản trị |
-| 1879    | Xử phân Lưu Cầu         | Nhật Bản chính thức sáp nhập Lưu Cầu, đổi thành huyện Okinawa   |
+```tw-timeline
+1871 | Sự kiện vịnh Bayao | 54 thuyền dân đảo Miyako bị hại
+1874.05 | Quân Nhật đổ bộ | Saigo Tsugumichi dẫn quân đổ bộ vào Langqiao
+1874.10 | Hiệp ước Bắc Kinh chuyên ước | Nhà Thanh bồi thường, quân Nhật rút khỏi Đài Loan
+1875 | Thành lập huyện Hằng Xuân | Thẩm Bảo Trinh thúc đẩy chính sách Khai sơn phủ phiên, tăng cường quản lý
+1879 | Xử lý Ryukyu | Nhật Bản chính thức sáp nhập Ryukyu, đổi thành tỉnh Okinawa
+```
 
-## Lời kết: Dư âm lịch sử trong thung lũng
+## Kết luận: Dư âm lịch sử trong hẻm núi
 
-Ngày nay bước vào chiến trường cổ Thạch Môn, thung lũng vẫn hiểm trở, nhưng mùi thuốc súng năm xưa đã theo gió bay đi. Sự kiện Mãn Đan Xã để lại không chỉ là đài kỷ niệm trên đỉnh núi Thạch Môn, mà còn là dấu chân sâu sắc của Đài Loan tiến tới quản trị nhà nước hiện đại. Nó nhắc nhở chúng ta, số phận của Đài Loan luôn gắn liền chặt chẽ với địa chính trị của Đông Á và cả thế giới. Từ "vùng đất hóa ngoại" đến "cửa ngõ chiến lược", Đài Loan trong cuộc va chạm văn minh này đã hoàn thành sự thức tỉnh chủ quyền đau đớn nhưng cần thiết.
+Ngày nay bước vào chiến trường cổ Shimen, hẻm núi vẫn hiểm trở như xưa, nhưng mùi thuốc súng năm nào đã tan theo gió. Thứ mà Sự kiện Mudan để lại không chỉ là đài tưởng niệm trên đỉnh núi Shimen, mà còn là những dấu chân sâu sắc của Đài Loan trên con đường tiến tới quản trị quốc gia hiện đại. Nó nhắc nhở chúng ta rằng, vận mệnh của Đài Loan luôn gắn kết chặt chẽ với địa chính trị Đông Á và cả thế giới. Từ một "vùng đất ngoài vòng kiểm soát" trở thành "cửa ngõ chiến lược", Đài Loan đã hoàn thành sự thức tỉnh chủ quyền đầy đau đớn nhưng tất yếu trong cuộc va chạm văn minh này.
 
 ## Đọc thêm
 
-- [Sự kiện tàu Rosita và Truqadi](/vi/history/rover-incident-and-tauketok) — Một tai nạn hàng hải khác và va chạm chủ quyền
-- [Thời kỳ Thanh trị](/vi/history/qing-dynasty-rule) — Bước ngoặt quản trị trước và sau Khai sơn phủ phiên
-- [Lý Tiên Đức](/vi/people/charles-le-gendre) — Cố vấn người Mỹ phía sau sự kiện
+- [Sự kiện tàu La Phát và Trác Kỳ Đốc](/vi/history/rover-incident-and-tauketok) — Một vụ tai nạn hàng hải và xung đột chủ quyền khác
+- [Thời kỳ Thanh trị](/vi/history/qing-dynasty-rule) — Bước ngoặt quản trị trước và sau chính sách Khai sơn phủ phiên
+- [Charles Le Gendre](/vi/people/charles-le-gendre) — Cố vấn người Mỹ đứng sau sự kiện
 
 ## Tài liệu tham khảo
 
-## Tài liệu tham khảo
+[^1]: [Wikipedia. (Không ngày). Sự kiện Mudan. Trích từ](https://zh.wikipedia.org/zh-hant/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6) — Mục Wikipedia: Sự kiện Mudan
 
-[^1]: [Wikipedia. (Không có ngày). Sự kiện Mãn Đan Xã. Truy cập từ](https://zh.wikipedia.org/zh-hant/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6) — Bài viết Wikipedia: Bài viết Wikipedia
+[^2]: [Lâm Trình Dung. (2001, 11 tháng 6). Thảo luận về "Sự kiện Mudan" từ góc độ tình hình quốc tế Đông Á. Hiệp hội Lịch sử Đài Loan. Trích từ](https://www.twcenter.org.tw/thematic_series/history_class/tw_window/e02_20010611) — Xem thêm tài liệu bổ sung trong liên kết gốc
 
-[^2]: [Lâm Thành Dung. (2001, ngày 11 tháng 6). Bàn về "Sự kiện Mãn Đan Xã" từ góc nhìn tình hình quốc tế Đông Á. Hội Lịch sử Đài Loan. Truy cập từ](https://www.twcenter.org.tw/thematic_series/history_class/tw_window/e02_20010611) — Xem chi tiết bổ sung dữ liệu trong liên kết gốc
+[^3]: [Lâm Văn Khải. (Không ngày). Sự chuyển đổi đế quốc của Đài Loan và Đông Á: Sự kiện Mudan. Ủy ban Thúc đẩy Nghiên cứu Minh-Thanh thuộc Viện Nghiên cứu Trung ương. Trích từ](https://mingqing.sinica.edu.tw/mingchingadminweb/SysModule/mvc/friendly_print.aspx?id=1320) — Viện Nghiên cứu Trung ương: Viện Nghiên cứu Trung ương
 
-[^3]: [Lâm Văn Khải. (Không có ngày). Chuyển đổi Đế quốc của Đài Loan và Đông Á: Sự kiện Mãn Đan Xã. Ủy ban Thúc đẩy Nghiên cứu Minh Thanh, Viện Hàn lâm Trung Quốc. Truy cập từ](https://mingqing.sinica.edu.tw/mingchingadminweb/SysModule/mvc/friendly_print.aspx?id=1320) — Viện Hàn lâm Trung Quốc: Viện Hàn lâm Trung Quốc
+[^4]: [The Reporter. (2021, 16 tháng 9). Một bản thảo mở ra lịch sử đầy trăn trở: Charles Le Gendre chiến đấu vì ai? Trích từ](https://www.twreporter.org/a/taiwan-19-century-history-charles-le-gendre-manuscript) — Xem thêm tài liệu bổ sung trong liên kết gốc
 
-[^4]: [The Reporter. (2021, ngày 16 tháng 9). Một bản thảo mở ra lịch sử phức tạp: Lý Tiên Đức chiến đấu vì ai? Truy cập từ](https://www.twreporter.org/a/taiwan-19-century-history-charles-le-gendre-manuscript) — Xem chi tiết bổ sung dữ liệu trong liên kết gốc
+[^6]: [Bách khoa toàn thư về Thổ dân. (Không ngày). Sự kiện Mudan. Trích từ](https://aborgpedia.alcd.center/detail?id=11741) — Xem thêm tài liệu bổ sung trong liên kết gốc
 
-[^6]: [Bách khoa toàn thư Dân tộc Bản địa. (Không có ngày). Sự kiện Mãn Đan Xã. Truy cập từ](https://aborgpedia.alcd.center/detail?id=11741) — Xem chi tiết bổ sung dữ liệu trong liên kết gốc
+[^10]: [Thư viện Đại học Feng Chia. (2024, 15 tháng 3). Sát thủ muỗi: Từ "Sự kiện Mudan" đến "Sốt Đài Loan". Trích từ](https://blogcastle.lib.fcu.edu.tw/archives/8496) — Xem thêm tài liệu bổ sung trong liên kết gốc
 
-[^10]: [Thư viện Đại học Phong Giáp. (2024, ngày 15 tháng 3). Kẻ giết muỗi: Từ "Sự kiện Mãn Đan Xã" đến "Nhiệt độ Đài Loan". Truy cập từ](https://blogcastle.lib.fcu.edu.tw/archives/8496) — Xem chi tiết bổ sung dữ liệu trong liên kết gốc
+[^11]: [StoryStudio. (2024, 7 tháng 7). Bãi bỏ lệnh cấm vượt biển, mở ra quản trị vùng biên Đài Loan: Thẩm Bảo Trinh sau Sự kiện Mudan. Trích từ](https://storystudio.tw/article/gushi/shen-bao-zhen) — Xem thêm tài liệu bổ sung trong liên kết gốc
 
-[^11]: [Story Studio. (2024, ngày 7 tháng 7). Bỏ lệnh cấm渡台, mở ra quản trị vùng biên Đài Loan: Thẩm Bảo Trinh sau sự kiện Mãn Đan Xã. Truy cập từ](https://storystudio.tw/article/gushi/shen-bao-zhen) — Xem chi tiết bổ sung dữ liệu trong liên kết gốc
+[^9]: [Tài liệu văn hiến về Thổ dân. (Không ngày). Lịch sử bản đồ và khám phá không gian của Sự kiện Mudan. Trích từ](https://ihc.cip.gov.tw/EJournal/EJournalCat/99) — Xem thêm tài liệu bổ sung trong liên kết gốc
 
-[^9]: [Tài liệu Dân tộc Bản địa. (Không có ngày). Tư liệu bản đồ và khám phá không gian của Sự kiện Mãn Đan Xã. Truy cập từ](https://ihc.cip.gov.tw/EJournal/EJournalCat/99) — Xem chi tiết bổ sung dữ liệu trong liên kết gốc
+[^5]: [Bảo tàng Quốc gia Đài Loan. (Không ngày). Nghiên cứu hiện vật liên quan đến "Sự kiện Mudan". Trích từ](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTIwL3JlbGZpbGUvMTQyODQvMTQ4NjY2L2IyNTU1MDMyLTEwZDgtNGEyYS04OGZiLTA1MDMxNjZlYzU2Mi5wZGY%3D&n=MTA05ZyL56uL6Ie654Gj5Y2a54mp6aSo44CM54mh5Li556S%2B5LqL5Lu244CN55u46Zec5paH54mp56CU56m2LnBkZg%3D%3D) — Xem thêm tài liệu bổ sung trong liên kết gốc
 
-[^5]: [Bảo tàng Quốc lập Đài Loan. (Không có ngày). Nghiên cứu văn vật liên quan đến "Sự kiện Mãn Đan Xã". Truy cập từ](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTIwL3JlbGZpbGUvMTQyODQvMTQ4NjY2L2IyNTU1MDMyLTEwZDgtNGEyYS04OGZiLTA1MDMxNjZlYzU2Mi5wZGY%3D&n=MTA05ZyL56uL6Ie654Gj5Y2a54mp6aSo44CM54mh5Li556S%2B5LqL5Lu244CN55u46Zec5paH54mp56CU56m2LnBkZg%3D%3D) — Xem chi tiết bổ sung dữ liệu trong liên kết gốc
-
-[^7]: [Viện Bảo tàng Cố cung Quốc lập. (Không có ngày). "Khai sơn phủ phiên" — Đế quốc nhà Thanh và Dân tộc Bản địa Đài Loan. Truy cập từ](https://theme.npm.edu.tw/exh111/TaiwaneseIndigenous_O/ch/page-4.html) — Xem chi tiết bổ sung dữ liệu trong liên kết gốc
+[^7]: [Bảo tàng Cố cung Quốc gia. (Không ngày). "Khai sơn phủ phiên" — Đế quốc Thanh và các dân tộc thổ dân Đài Loan. Trích từ](https://theme.npm.edu.tw/exh111/TaiwaneseIndigenous_O/ch/page-4.html) — Xem thêm tài liệu bổ sung trong liên kết gốc

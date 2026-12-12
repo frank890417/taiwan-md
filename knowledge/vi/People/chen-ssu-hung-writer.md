@@ -20,43 +20,43 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/陳思宏.md'
-sourceCommitSha: 'eaf22e5cf8'
-sourceContentHash: 'sha256:614611394f0bdd05'
-sourceBodyHash: 'sha256:aa5e5b4b6a3ee873'
-translatedAt: '2026-11-25T02:55:47.440103+00:00'
+sourceCommitSha: '8bbc795791'
+sourceContentHash: 'sha256:2489cd86a39224ac'
+sourceBodyHash: 'sha256:d3988a6aba796c8a'
+translatedAt: '2026-12-12T15:32:44.478493+00:00'
 ---
 
-![Sơ đồ vị trí huyện Vĩnh Tịnh, tỉnh Chương Hóa, Wikimedia Commons, tác giả Essolo, CC BY-SA 3.0](https://upload.wikimedia.org/wikipedia/commons/d/d9/Tw_yj_map.png)
+![Bản đồ vị trí xã Vĩnh Tĩnh, huyện Chương Hóa, Wikimedia Commons, tác giả Essolo, CC BY-SA 3.0](https://upload.wikimedia.org/wikipedia/commons/d/d9/Tw_yj_map.png)
 
-_Hình: Sơ đồ vị trí huyện Vĩnh Tịnh, tỉnh Chương Hóa. Bài viết nhúng liên kết ngoài, không tải xuống hình ảnh._[^1]
+_Hình: Bản đồ vị trí xã Vĩnh Tĩnh, huyện Chương Hóa. Bài viết này nhúng liên kết bên ngoài, không tải xuống hình ảnh._[^1]
 
-![Trần Tư Hùng tại Hội sách Đức tiểu bang năm 2023, ảnh do Dada1960 chụp, Wikimedia Commons, CC0](https://upload.wikimedia.org/wikipedia/commons/7/70/Kevin_Chen_11_Nov_23_Austin_TX.jpg)
+![Trần Tư Hùng tại Hội chợ Sách Texas năm 2023, nhiếp ảnh Dada1960, Wikimedia Commons, CC0](https://upload.wikimedia.org/wikipedia/commons/7/70/Kevin_Chen_11_Nov_23_Austin_TX.jpg)
 
-_Hình: Trần Tư Hùng tại Hội sách Đức tiểu bang năm 2023 thảo luận về "Ghost Town". Ảnh do Dada1960 chụp, Wikimedia Commons. Tác giả đã công khai phát hành hình ảnh dưới giấy phép CC0. Bài viết nhúng liên kết ngoài, không tải xuống hình ảnh._[^14]
+_Hình: Trần Tư Hùng (Kevin Chen) trò chuyện về cuốn 《Ghost Town》 tại Hội chợ Sách Texas năm 2023. Nhiếp ảnh Dada1960, Wikimedia Commons. Tác giả phát hành hình ảnh dưới dạng CC0 thuộc phạm vi công cộng. Bài viết này nhúng liên kết bên ngoài, không tải xuống hình ảnh._[^14]
 
-# Trần Tư Hùng: Từ Vĩnh Tịnh bỏ trốn sang Berlin, lại luôn bị quê hương đuổi theo — Nhà văn của khoảng cách
+# Trần Tư Hùng: Nhà văn trốn khỏi Vĩnh Tĩnh để đến Berlin, nhưng luôn bị quê hương đuổi kịp
 
-Năm 1976, Trần Tư Hùng được sinh ra ở huyện Vĩnh Tịnh, tỉnh Chương Hóa, trên đường Bát Đức. Đó là một gia đình nông dân, anh được sắp xếp thứ chín trong gia đình, trên anh có bảy chị gái và một anh trai.[^2]
+Năm 1976, Trần Tư Hùng (Kevin Chen) sinh ra tại ngõ Bát Đức, xã Vĩnh Tĩnh, huyện Chương Hóa. Đó là một gia đình nông dân, anh là con thứ chín trong nhà, trên có bảy chị gái và một anh trai. [^2]
 
-Trước tuổi mười tám, anh được gia đình chăm sóc. Sau tuổi mười tám, khi lên Đài Bắc học đại học, anh mới phát hiện ra rằng thực ra bản thân phải lo liệu việc sinh hoạt hàng ngày. Năm 2004, anh sang Berlin với tư cách là phóng viên đặc vụ của Công ty Truyền hình Định Hướng (Hồng Quán), rồi sau đó biến thành sống thường xuyên ở thành phố này như một ngôi nhà thứ hai.[^3]
+Trước năm mười tám tuổi, anh được gia đình chăm sóc. Sau khi lên phía Bắc học đại học vào năm mười tám tuổi, lần đầu tiên anh mới nhận ra rằng việc sinh hoạt hằng ngày cũng cần phải tự mình lo liệu. Năm 2004, với tư cách là phóng viên đặc phái của đài truyền hình Hongguan, anh đã đến Berlin, và sau đó coi thành phố này như ngôi nhà thứ hai của mình. [^3]
 
-Trần Tư Hùng tốt nghiệp từ Khoa Tiếng Anh, Đại học Phụ Huyên và Học viện Kịch, Đại học Quốc gia Đài Loan. Ngoài viết lách, anh cũng làm công việc dịch thuật, diễn viên và phiên dịch tại các liên hoan phim. Những kinh nghiệm đa lĩnh vực này khiến tiểu thuyết của anh vừa có độ chính xác từ công việc ngôn ngữ, vừa có nhịp điệu từ cảnh phim kịch, vừa có sự nhạy cảm với cơ thể từ một người biểu diễn.[^15]
+Trần Tư Hùng tốt nghiệp khoa tiếng Anh tại Đại học Phụ Nhân và viện nghiên cứu sau đại học chuyên ngành kịch nghệ tại Đại học Quốc lập Đài Loan. Ngoài viết lách, anh còn làm công việc biên dịch, diễn viên và thông dịch viên tại các liên hoan phim. Những kinh nghiệm đa lĩnh vực này đã giúp tiểu thuyết của anh vừa có sự chính xác của một người làm ngôn ngữ, vừa có nhịp điệu của sân khấu kịch, cũng như sự nhạy cảm về cơ thể của một người biểu diễn. [^15]
 
-Chặng đời này có vẻ như một lần rời bỏ thành công: từ nông thôn Chương Hóa lên Đài Bắc, rồi từ Đài Bắc tới Châu Âu. Nhưng tiểu thuyết và bài viết của Trần Tư Hùng liên tục chứng minh rằng rời khỏi quê hương không bằng loại bỏ quê hương. Anh vừa muốn trốn, vừa viết Vĩnh Tịnh thành "Cái Địa Phương Ma Quái"; vừa nhận được khoảng cách ở Berlin, vừa qua khoảng cách đó để nhìn lại gia đình, quyền lực cha quyền, và cơ thể của chính anh.
+Cuộc đời này trông giống như một cuộc đào thoát thành công: từ vùng nông thôn Chương Hóa đến Đài Bắc, rồi từ Đài Bắc đến châu Âu. Thế nhưng, các tác phẩm tiểu thuyết và tản văn của Trần Tư Hùng không ngừng chứng minh rằng, rời bỏ quê hương không đồng nghĩa với việc thoát khỏi quê hương. Một mặt anh muốn chạy trốn, một mặt lại viết về Vĩnh Tĩnh trong 《Ghost Town》; một mặt anh có được khoảng cách khi ở Berlin, một mặt lại thông qua khoảng cách đó để nhìn nhận lại gia đình, chế độ phụ quyền và chính cơ thể mình.
 
 ```tw-stat
-1976 | Năm sinh | Vĩnh Tịnh, Chương Hóa, đường Bát Đức
-9 | Thứ tự trong gia đình | Trên anh có bảy chị gái và một anh trai
-2004 | Chuyển tới Berlin | Bắt đầu từ công việc phóng viên đặc vụ
-12 | Số ngôn ngữ dịch của "Cái Địa Phương Ma Quái" | Dữ liệu năm 2023 từ Quốc lâu Văn học Đài Loan
-Nguồn: Readmoo, La Vie, Quốc lâu Văn học Đài Loan
+1976 | Năm sinh | Ngõ Bát Đức, Vĩnh Tĩnh, Chương Hóa
+9 | Thứ tự trong gia đình | Trên có bảy chị một anh
+2004 | Chuyển đến Berlin | Bắt đầu từ công việc phóng viên đặc phái
+12 | Ngôn ngữ bản quyền 《Ghost Town》 | Dữ liệu năm 2023 của Đài Văn Quán
+Nguồn: Readmoo, La Vie, Đài Văn Quán
 ```
 
-Bốn con số này nén đường lối sáng tạo của anh thành một dòng dễ đọc: nơi sinh cung cấp bản tính, thứ tự trong gia đình cung cấp cấu trúc gia đình, Berlin cung cấp khoảng cách, và quyền dịch thuật đem câu chuyện địa phương tới độc giả xa hơn.[^2] [^3] [^4] [^10]
+Bốn con số này nén lộ trình sáng tác của anh thành một đường thẳng có thể đọc hiểu: nơi sinh cung cấp nguồn cội, thứ tự trong gia đình cung cấp cấu trúc gia đình, Berlin cung cấp khoảng cách, và bản quyền dịch thuật đưa những câu chuyện địa phương đến với những độc giả ở xa hơn. [^2] [^3] [^4] [^10]
 
-> "Tôi lúc nào cũng muốn trốn khỏi Vĩnh Tịnh, nhưng lại không ngừng viết về Vĩnh Tịnh."[^3]
+> 「Tôi luôn muốn trốn chạy khỏi Vĩnh Tĩnh, nhưng lại không ngừng viết về Vĩnh Tĩnh.」[^3]
 
-📝 Ghi chú của người sắp xếp: Sự trái chiều của Trần Tư Hùng không phải là "người nông thôn trở thành nhà văn quốc tế", mà là anh đi càng xa, Vĩnh Tịnh càng đi theo rõ ràng phía sau.
+📝 Ghi chú của giám tuyển: Sự tương phản trong con người Trần Tư Hùng không phải là "một người nông thôn trở thành nhà văn quốc tế", mà là anh càng đi xa bao nhiêu, Vĩnh Tĩnh càng bám theo sau lưng rõ rệt bấy nhiêu.
 
 ## Một gia đình, làm sao trở thành động lực viết lách đầu tiên
 
@@ -122,17 +122,29 @@ Kinh nghiệm xuất bản quốc tế này không chỉ là "một cuốn sách
 
 Câu nói này chỉ tới không chỉ là thu nhập của nhà văn, mà còn hướng tới việc liệu văn học Đài Loan có thể được xem là một tài sản văn hóa đáng để dịch, đầu tư và quản lý dài hạn hay không. Khởi hành từ địa phương không phải bị mắc kẹt tại địa phương; nhưng tiến tới thế giới, không nên có giá là xoá bỏ địa phương.
 
-## Khi "Quần Đùi Bơi" bước vào sách giáo dục trung học
+## Khi 〈Quần bơi〉 đi vào sách giáo khoa trung học
 
-Tháng 8 năm 2026, bài viết "Quần Đùi Bơi" của Trần Tư Hùng vì được chọn để đưa vào sách giáo dục Ngữ Văn lớp ba của phiên bản Hàn Lâm mà gây ra cuộc tranh luận. Trên mạng, điều được nhấn mạnh đầu tiên là cách từ ngữ trong bài khi mô tả lúc bị chìm nước vô tình nắm lấy bộ phận sinh dục của người cứu hộ; sự hỗ trợ và phê phán cũng nhanh chóng chia thành hai phía.[^11]
+Vào tháng 8 năm 2026, bài tản văn 〈Quần bơi〉 (Yongku) của Trần Tư Hùng (Kevin Chen) đã gây ra nhiều tranh luận khi được chọn đưa vào sách giáo khoa Ngữ văn lớp 12 của nhà xuất bản Hanlin. Điều đầu tiên bị phóng đại trên mạng xã hội là những từ ngữ mô tả việc vô tình nắm phải bộ phận sinh dục của nhân viên cứu hộ khi đang đuối nước; các luồng ý kiến ủng hộ và chỉ trích cũng nhanh chóng chia thành hai phe đối lập. [^11]
 
-Trong sự kiện này có một sự thật cơ bản không thể bỏ qua: bài viết này là tác phẩm cũ, từng được công bố trên báo Tự Do Phụ Trương ở những năm trước, sau đó được thu thập trong bộ sưu tập tiểu luận "Cơ Thể Thứ Chín", Trần Tư Hùng cũng nói rằng tác phẩm được anh ủy quyền.[^11] Do đó, tranh chấp không chỉ là "tại sao sách giáo dục xuất hiện từ nào đó", mà còn bao gồm cách nhà xuất bản chọn lựa bài viết, cách những người xem xét đọc, và liệu một bài viết xử lý lo âu về cơ thể có thể được thảo luận hoàn toàn trong lớp học hay không.
+Trong sự việc này, có một sự thật cơ bản không thể bỏ qua: đây là một tác phẩm cũ, được đăng trên tờ 《Tự do Phụ san》 (Liberty Times Weekend) từ nhiều năm trước, sau đó được đưa vào tập tản văn 《Cơ thể thứ chín》. Trần Tư Hùng cũng xác nhận rằng tác phẩm đã được chính ông cho phép sử dụng. [^11] Do đó, tranh cãi không chỉ dừng lại ở việc "tại sao một từ ngữ nhất định lại xuất hiện trong sách giáo khoa", mà còn bao gồm cả cách nhà xuất bản lựa chọn văn bản, cách người thẩm định đọc hiểu, và liệu một bài tản văn xử lý nỗi lo âu về cơ thể có thể được thảo luận một cách trọn vẹn trong lớp học hay không.
 
-Khi phản hồi thế giới bên ngoài, Trần Tư Hùng yêu cầu độc giả đầu tiên đọc toàn bộ bài viết. Anh nói, anh hy vọng thế hệ tiếp theo có thể lo âu ít hơn về cơ thể của chính họ, lớn lên vui vẻ.[^11] Mặt khác, cũng có những nhà bình luận kiểm tra từng câu của bài viết, ngữ pháp và sự thích hợp của tài liệu giáo dục, hoài nghi liệu nó có đáng để học sinh mô phỏng không, và yêu cầu quá trình chọn lựa bài viết và xác minh chấp nhận sự kiểm tra.[^12]
+Khi phản hồi dư luận, Trần Tư Hùng yêu cầu độc giả hãy đọc hết toàn bộ tác phẩm trước. Ông nói rằng mình hy vọng thế hệ mai sau có thể bớt lo âu về cơ thể của chính mình và lớn lên một cách vui vẻ. [^11] Mặt khác, cũng có những nhà bình luận xem xét kỹ lưỡng từng câu chữ về mặt ngữ pháp và tính phù hợp của tài liệu giảng dạy, nghi ngờ liệu tác phẩm này có đáng để học sinh bắt chước hay không, đồng thời yêu cầu quy trình lựa chọn và thẩm định văn bản phải được kiểm chứng. [^12]
 
-Cuộc tranh luận này đáng được giữ lại, chứ không phải được đơn giản hóa thành "những người bảo thủ không hiểu văn học" hoặc "sách giáo dục không nên xuất hiện từ tục tĩu". Sách giáo dục là một lựa chọn công cộng. Khi tác phẩm bước vào sách giáo dục, nó không còn chỉ thuộc về tác giả và độc giả ban đầu, mà phải đối mặt với cách thầy cô hướng dẫn, học sinh hiểu như thế nào, và tài liệu giáo dục xử lý cơ thể, tính dục, xấu hổ và hài hước ra sao.
+Cuộc tranh luận này xứng đáng được giữ lại thay vì bị đơn giản hóa thành "những người bảo thủ không hiểu văn học" hay "sách giáo khoa không nên xuất hiện những từ ngữ thô tục". Sách giáo khoa là một sự lựa chọn mang tính công cộng. Khi một tác phẩm đi vào sách giáo khoa, nó không còn chỉ thuộc về tác giả và độc giả ban đầu nữa, mà phải đối mặt với cách giáo viên dẫn dắt, cách học sinh tiếp nhận, cũng như cách tài liệu giảng dạy xử lý các vấn đề về cơ thể, tình dục, sự xấu hổ và tính hài hước.
 
-Quan trọng hơn là, "Quần Đùi Bơi" tiếp tục hướng viết lách của Trần Tư Hùng: trước hết đặt cơ thể trước mắt độc giả, rồi hỏi tại sao chúng ta chỉ thấy từ đó, mà lại không thấy người vật đang sợ hãi điều gì. Điều này không có nghĩa là tất cả mọi người đều phải thích bài viết này, cũng không có nghĩa là chọn lựa bài viết giáo dục không nên bị phê phán; nó chỉ nhắc nhở chúng ta rằng, trước khi phê phán một tác phẩm, ít nhất hãy để tác phẩm của nó hiện toàn bộ bối cảnh.
+Quan trọng hơn, 〈Quần bơi〉 tiếp nối hướng viết nhất quán của Trần Tư Hùng: đặt cơ thể ra trước mắt độc giả, rồi mới hỏi tại sao chúng ta chỉ nhìn thấy từ ngữ đó mà không thấy được nhân vật đang sợ hãi điều gì. Điều này không có nghĩa là tất cả mọi người đều phải thích bài viết này, cũng không có nghĩa là việc lựa chọn văn bản cho sách giáo khoa không đáng bị phê bình; nó chỉ nhắc nhở chúng ta rằng trước khi phê bình một tác phẩm, ít nhất hãy để bối cảnh trọn vẹn của tác phẩm đó được lên tiếng.
+
+```tw-timeline
+1976 | Vĩnh Tịnh ra đời | Đứa con thứ chín trong một gia đình nông dân, gia đình trở thành nguồn gốc của những câu chuyện đầu tiên
+Khoảng 1994 | Lên phía Bắc học đại học | Từ một người con được chăm sóc, bắt đầu học cách sống độc lập
+2004 | Chuyển đến Berlin | Khoảng cách trở thành phương thức để nhìn nhận lại Đài Loan và chính bản thân mình
+2019 | Xuất bản 《Quỷ địa phương》 | Vĩnh Tịnh trở thành bối cảnh cốt lõi trong tiểu thuyết dài tập
+2022 | Bản dịch tiếng Anh lọt vào danh sách sách hay mùa thu của 《The New York Times》 | Câu chuyện địa phương vượt qua ranh giới ngôn ngữ
+2026 | 〈Quần bơi〉 đi vào giáo trình trung học và gây tranh luận | Văn học từ việc đọc cá nhân trở thành chủ đề thảo luận công cộng
+Nguồn: Readmoo, Mirror Literature, CNA, National Taiwan Literature Museum, Yahoo News, ETtoday
+```
+
+Dòng thời gian này không nhằm mục đích giản lược một nhà văn thành một bản sơ yếu lý lịch. Nó cho thấy cùng một hành động lặp đi lặp lại như thế nào: rời đi, tạo ra khoảng cách, quay lại viết lách, rồi trao gửi những trải nghiệm cá nhân cho sự đọc của công chúng. [^2] [^3] [^5] [^6] [^11] [^12]
 
 ## Quê hương cuối cùng để lại cái gì
 

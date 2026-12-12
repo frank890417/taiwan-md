@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-sourceCommitSha: 'f6d049f619'
-sourceContentHash: 'sha256:53da925e7fa0c8af'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:0afec5a8b27c65c2'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-12-05T01:50:32+08:00'
+translatedAt: '2026-12-12T16:05:07.648156+00:00'
 ---
 
 > Tại phòng khám nội khoa ngay ngõ nhà bạn, bác sĩ chỉ mất 25 giây để hoàn thành đánh giá nguy cơ tiểu đường mà trước đây cần 20 phút. Nhân viên FamilyMart chỉ cần 3 phút để xử lý đơn hàng thực phẩm tươi mà trước đây mất 15 phút. Câu hỏi dịch vụ khách hàng bạn đặt trên LINE, người trả lời không phải là con người. Người Đài Loan mỗi ngày tương tác với AI chục lần, nhưng hầu như không ai nhận ra điều đó.
@@ -155,7 +155,7 @@ AI tại Đài Loan, đã không còn là chủ đề tin tức công nghệ. N�
 
 ## Đọc thêm
 
-- [Phát triển và chiến lược tương lai AI của Đài Loan: Từ hai Nobel 2024 đến chợ đêm Ninh Hạ](/vi/technology/artificial-intelligence-development-strategy) — Kéo quan sát cấp độ tình huống AI ngày thường về bàn cờ tổng thể: phần cứng 90%, lớp phần mềm không có tên tuổi nào của Đài Loan vào Nobel 2024 — căng thẳng cấu trúc.
-- [Ngành công nghiệp AI trí tuệ nhân tạo](/vi/technology/artificial-intelligence-industry)
-- [Phát triển AI](/vi/technology/ai-development-in-taiwan)
-- [Trường Trí tuệ Nhân tạo Đài Loan](/vi/technology/taiwan-ai-academy) — Hơn 8.000 kỹ sư bước vào ngày thường AI như thế nào: từ khai giảng 2018 đến cựu sinh viên vượt 10.000 năm 2024, lịch sử đào tạo
+- [Phát triển trí tuệ nhân tạo tại Đài Loan và chiến lược tương lai: Từ hai giải Nobel năm 2024 đến chợ đêm Ninh Hạ](/vi/technology/artificial-intelligence-development-strategy) — Đưa những quan sát thực tế về AI hàng ngày trở lại bàn cờ tổng thể: Sự căng thẳng mang tính cấu trúc giữa thế mạnh phần cứng chiếm 90% và việc không có bất kỳ cái tên Đài Loan nào ở tầng phần mềm góp mặt trong giải Nobel năm 2024.
+- [Ngành công nghiệp trí tuệ nhân tạo (AI)](/vi/technology/artificial-intelligence-industry) — Góc độ doanh nghiệp: Các ngành như y tế, sản xuất, tài chính... ứng dụng AI vào thực tế như thế nào.
+- [Sự trỗi dậy của quốc đảo AI: Khung chính sách trí tuệ nhân tạo của Đài Loan](/vi/technology/ai-development-in-taiwan) — Góc độ chính phủ: Từ "Chiến lược quốc gia nhỏ cho cuộc chiến lớn về AI" năm 2017, hai giai đoạn Kế hoạch hành động AI cho đến Luật cơ bản về Trí tuệ nhân tạo.
+- [Trường học Trí tuệ nhân tạo Đài Loan](/vi/technology/taiwan-ai-academy) — Hành trình hơn 8.000 kỹ sư tiến vào đời sống AI thường nhật: Từ khi khai giảng năm 2018 đến cột mốc vượt mốc 10.000 cựu học viên vào năm 2024.

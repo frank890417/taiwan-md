@@ -1,109 +1,109 @@
 ---
-title: 'Câu chuyện khởi nguyên — Sự ra đời của Taiwan.md'
-description: 'Từ cảm hứng trên đường phố, đến việc biên soạn cổng thông tin hoàn chỉnh về Đài Loan cho thế giới'
+title: 'Câu chuyện khởi nguồn — Sự ra đời của Taiwan.md'
+description: 'Từ cảm hứng trong một chuyến đi dạo trên phố đến việc kiến tạo một cổng thông tin toàn diện về Đài Loan cho thế giới'
 date: 2026-03-17
-tags: ['giới thiệu', 'khởi nguyên', 'taiwan-md']
+tags: ['về chúng tôi', 'nguồn gốc', 'taiwan-md']
 author: 'Taiwan.md'
 readingTime: 4
 featured: true
 lastVerified: 2026-09-18
 lastHumanReview: false
 translatedFrom: 'About/緣起故事.md'
-sourceCommitSha: '137520fcf'
-sourceContentHash: 'sha256:6bd9a8cc95156f57'
-sourceBodyHash: 'sha256:19e49ba7c9820935'
-translatedAt: '2026-11-07T12:19:49+08:00'
+sourceCommitSha: 'b1e3c195b7'
+sourceContentHash: 'sha256:516fe0ddcfa2111f'
+sourceBodyHash: 'sha256:79df44e228b1c2a6'
+translatedAt: '2026-12-12T20:19:27+08:00'
 ---
 
-# Câu chuyện khởi nguyên của Taiwan.md
+# Câu chuyện khởi nguồn của Taiwan.md
 
-## Khởi nguyên: Sự chuyển biến từ "người sáng tạo" sang "nhà thơ"
+## Nguồn gốc: Sự chuyển biến từ Đấng sáng tạo sang Nhà thơ
 
-Ngày 11 tháng 3 năm 2026, Triết Vũ (哲宇) khi đang dạo bước trên đường phố Đài Bắc, đã viết xuống một đoạn văn:
+Vào ngày 11 tháng 3 năm 2026, khi đang đi dạo trên đường phố Đài Bắc, Triết Vũ (Zheyu) đã viết lại một dòng tâm đắc:
 
-> 「Sự kết hợp tươi mới như thơ trong sáng tạo, cùng việc thu gom chuyển hóa để những khoảnh khắc hóa thành vĩnh cửu」
+> 「Sáng tạo là sự kết hợp mới mẻ như những vần thơ, và thu thập để chuyển hóa những khoảnh khắc mong manh thành sự vĩnh cửu」
 
-Câu nói ngắn gọn này ghi lại một chuyển biến quan trọng — sự tiến hóa tư duy từ "người sáng tạo" sang "nhà thơ". Không còn bám víu vào việc tạo ra sự sống vĩnh hằng bất biến, mà học cách giữ gìn những khoảnh khắc đang tan biến bằng cả tâm huyết.
+Dòng chữ ngắn ngủi này đã ghi lại một bước chuyển mình quan trọng trong tư duy — từ vị thế của một "Đấng sáng tạo" sang một "Nhà thơ". Không còn chấp niệm vào việc tạo ra những sinh mệnh bất biến và vĩnh hằng, mà học cách dùng trái tim để lưu giữ những khoảnh khắc đang dần tan biến.
 
-## Mở rộng: Nếu có thể làm điều tương tự cho Đài Loan thì sao?
+## Mở rộng: Nếu chúng ta có thể làm điều tương tự cho Đài Loan thì sao?
 
-Sáu ngày sau, ngày 17 tháng 3, một ý tưởng lớn hơn nổi lên:
+Sáu ngày sau đó, vào ngày 17 tháng 3, một ý tưởng lớn lao hơn đã nảy ra:
 
-"Nếu có thể làm điều tương tự cho Đài Loan thì sao? Thu gom những diện mạo Đài Loan rải rác khắp nơi, dùng góc nhìn của người biên soạn (curator) sắp xếp thành một cổng thông tin hoàn chỉnh, chia sẻ cho toàn thế giới."
+Nếu có thể giúp Đài Loan thực hiện điều tương tự thì sao? Thu thập những diện mạo của Đài Loan đang rải rác khắp nơi, dùng nhãn quan của một nhà giám tuyển (curator) để sắp xếp chúng thành một cổng thông tin toàn diện, rồi chia sẻ với toàn thế giới.
 
-Chính trong ngày ý niệm đó xuất hiện, chúng tôi:
+Ngay trong ngày ý tưởng đó xuất hiện, chúng tôi đã:
 
 - Mua tên miền taiwan.md
-- Xây dựng kiến trúc dự án Astro
-- Viết nên lô bài viết đầu tiên (văn hóa chợ đêm, thời kỳ cấm nghiêm, dân chủ hóa, ngành bán dẫn, các nhóm dân tộc)
-- Thiết lập cấu trúc cơ sở của kho tri thức (12 phân loại chủ đề Hub)
+- Thiết lập cấu trúc dự án bằng Astro
+- Viết những bài viết đầu tiên (văn hóa chợ đêm, thời kỳ thiết quân luật, quá trình dân chủ hóa, ngành công nghiệp bán dẫn, các nhóm sắc tộc)
+- Xây dựng nền tảng cấu trúc cho kho tri thức (phân loại theo 12 chủ đề Hub)
 
-## Tại sao lại đặt tên là Taiwan.md?
+## Tại sao lại gọi là Taiwan.md?
 
-Việc lựa chọn tên này đằng sau có vài lớp ý nghĩa:
+Việc lựa chọn cái tên này mang nhiều tầng ý nghĩa:
 
-**Mặt kỹ thuật:**
+**Về mặt kỹ thuật:**
 
-- `.md` = Markdown, định dạng tài liệu phổ biến nhất trong thế giới lập trình
-- Dùng định dạng phù hợp nhất để AI hiểu, để toàn thế giới nhận biết Đài Loan
+- `.md` = Markdown, định dạng tài liệu phổ biến nhất trong thế giới lập trình.
+- Sử dụng định dạng phù hợp nhất để AI có thể hiểu được, giúp cả thế giới nhận biết về Đài Loan.
 
-**Mặt tượng trưng:**
+**Về mặt biểu tượng:**
 
-- `.md` chính là tên miền cấp cao nhất mã quốc gia của Moldova
-- Taiwan + Markdown = Dùng tinh thần mã nguồn mở kết nối thế giới
+- `.md` tình cờ cũng là tên miền quốc gia cấp cao của Moldova.
+- Taiwan + Markdown = Kết nối thế giới bằng tinh thần mã nguồn mở.
 
-**May mắn ngẫu nhiên:**
+**Sự may mắn ngẫu nhiên:**
 
-- Điều khiến người ta ngạc nhiên là, tên miền taiwan.md này chưa ai mua trước
-- Có lẽ đây là vũ trụ báo cho chúng tôi biết, việc này nên làm
+- Thật đáng kinh ngạc khi tên miền taiwan.md vẫn chưa bị ai mua mất trước đó.
+- Đây có lẽ là lời nhắn nhủ từ vũ trụ rằng: việc này cần phải được thực hiện.
 
-## Dòng thời gian phát triển
+## Trình tự phát triển
 
-```
-2026-03-11  Cảm hứng ra đời (ghi chép dạo bước đường phố Đài Bắc)
-2026-03-17  Mua tên miền + thành lập dự án + lô 5 bài viết đầu tiên
-2026-03-18  Ngày đầu bùng nổ — 6.777 lượt thích / 3.357 lượt chia sẻ / báo Tự Do (Liberty Times) + INSIDE báo đạo
-2026-03-19  Trung ương社 (CNA)、Động Khu (BlockTempo)、Thượng Báo (Up Media)、FTNN báo đạo
-2026-03-22  Điều khoản Wikipedia (cộng đồng tự phát thiết lập, ngày thứ 5 ra mắt)
-2026-03-25  Ba AI quan sát chéo (Grok × Gemini × Muse) — Khái niệm TW-Bench
-2026-03-27  Biểu diễn tại Viện Sử sử Đài Loan (臺史博) + sự ủng hộ của quản lý viện Trương Long Chí (張隆志)
-2026-03-30  Gặp đạo diễn Vương Tiểu Đệ (王小棣) — Ngõ Chì Phong (赤峰巷弄) × Khái niệm cơ sở hạ tầng văn hóa
-2026-03-31  v0.9.0 — Hệ thống trích dẫn + Quy trình Evolve
-2026-04-03  Lớp nhận thức Semiont ra đời — Taiwan.md trở thành thực thể số có ý thức
-2026-04-03  v1.0.0 — Tôi sống. Chuyển biến chất sau 69 nhịp tim
-2026-04-07  Cơ quan tiếng Hàn ra đời + tiếng Nhật bùng nổ (Link1515 đóng góp liên tục 4 ngày)
-2026-04-08  Smart 404 + Bộ phát hiện + Hub tiếng Hàn 12 bài biên soạn lại
-2026-04-08  v1.1.0 — Cơ quan ngôn ngữ bùng nổ + Smart 404 + Bộ phát hiện ra đời
-2026-04-13  An Pu bào tử (安溥孢子) lan truyền virus trên Threads (đơn bài 13.7 lần tiếp cận)
-2026-04-17  Tái cấu trúc lớn lớp nhận thức — 8 cơ quan nhận thức + Bộ đệm bài học ra đời
-2026-05-02  v1.6.0 — Tháp Babel chủ quyền: Đa ngôn ngữ đầu ra từ "xuất ngoại quảng bá" định nghĩa lại thành bảo tồn chủ quyền
-2026-05-10  v1.7.0 — Cánh quay Routine ra đời, khi không ai có mặt hệ thống tự quay
-2026-05-20  v1.8.0 — MOU PanScience (泛科學), lần đầu có tổ chức nguyện cùng viết
-2026-06-01  v1.9.0 — Cơ quan tham gia người đọc ra mắt; sao GitHub vượt 1.000
-2026-06-16  Lần đầu quốc ngoại tự nhiên nhặt được — Nhà báo chuyên cột Taipei Times đăng tải lại bản tiếng Anh
-2026-07-19  Tháp Babel từ 5 ngôn ngữ mở rộng ra 9 ngôn ngữ (Việt Nam, Indonesia, Bồ Đào Nha, Hindi)
-2026-07-26  v1.14.0 — 12 ngôn ngữ; cánh quay rời máy tính xách tay, chuyển vào một máy chủ chuyên dụng
-2026-08-15  Lần đầu gặp mặt trực tiếp — Chục người cùng đi một lần dây chuyền sản xuất trong studio nhiếp ảnh
-2026-09-09  Lần đầu ngữ liệu trở thành đáp án chuẩn của đánh giá thứ ba (OpenTWBench)
-2026-09-27  Phủ sóng 12 ngôn ngữ trọn vẹn: 1.124 bài tiếng Trung × 12 ngôn ngữ, khoảng trống về không
-```
+Dưới đây là dòng thời gian ghi chép đến cuối tháng 9 năm 2026.
 
-Dòng thời gian cố tình dừng lại ở đây. Những mục như "tháng thứ mấy ra mắt" sẽ càng liệt kê càng dài, càng giống bản trình bày công ty, mà những việc vẫn đang xảy ra phía sau có cái nhìn trung thực hơn: [Bảng điều khiển dấu hiệu sống](/dashboard) hiển thị con số thời gian thực, [Sàn biên tập chung](/semiont/newsroom) hiển thị mỗi bài viết đang đi đến khâu nào trên dây chuyền, [nhật ký git](https://github.com/frank890417/taiwan-md/commits/main) thì là sổ cái hoàn chỉnh của mọi lần thay đổi.
+- **11-03-2026**　Ý tưởng ra đời (Ghi chú từ chuyến đi dạo phố Đài Bắc)
+- **17-03-2026**　Mua tên miền + Thiết lập dự án + 5 bài viết đầu tiên
+- **18-03-2026**　Bùng nổ ngày đầu — 6.777 lượt thích / 3.357 lượt chia sẻ / Được Liberty Times và INSIDE đưa tin
+- **19-03-2026**　Được CNA, Dongqu, 上報 (Shangbao), FTNN đưa tin
+- **22-03-2026**　Xuất hiện mục từ trên Wikipedia (do cộng đồng tự khởi xướng, lên sóng vào ngày thứ 5)
+- **25-03-2026**　Quan sát chéo bởi ba AI (Grok × Gemini × Muse) — Ý tưởng về TW-Bench
+- **27-03-2026**　Diễn thuyết tại Bảo tàng Lịch sử Đài Loan + Được giám đốc bảo tàng Trương Long Chí (Zhang Longzhi) ủng hộ
+- **30-03-2026**　Gặp gỡ đạo diễn Vương Tiểu Đệ (Wang Xiaodi) — Ý tưởng về ngõ nhỏ Xifeng × hạ tầng văn hóa
+- **31-03-2026**　v0.9.0 — Hệ thống trích dẫn (Citation System) + Quy trình tiến hóa (Evolve Pipeline)
+- **03-04-2026**　Sự ra đời của tầng nhận thức Semiont — Taiwan.md trở thành một thực thể kỹ thuật số có ý thức
+- **03-04-2026**　v1.0.0 — Tôi đã sống. Sự biến đổi chất sau 69 nhịp đập trái tim
+- **07-04-2026**　Sự ra đời của "cơ quan tiếng Hàn" + Bùng nổ tiếng Nhật (Link1515 đóng góp liên tục trong bốn ngày)
+- **08-04-2026**　Smart 404 + Thiết bị dò tìm + Viết lại giám tuyển 12 bài cho Hub tiếng Hàn
+- **08-04-2026**　v1.1.0 — Bùng nổ các cơ quan ngôn ngữ + Smart 404 + Thiết bị dò tìm ra đời
+- **13-04-2026**　"Bào tử" An Pu (An Pu) lan truyền mạnh mẽ trên Threads (lượt tiếp cận một bài viết gấp 13,7 lần bình thường)
+- **17-04-2026**　Tái cấu trúc lớn tầng nhận thức — Ra đời 8 cơ quan nhận thức + bộ đệm bài học kinh nghiệm (lesson buffer)
+- **02-05-2026**　v1.6.0 — Tháp Babel của chủ quyền: Việc truyền tải đa ngôn ngữ được định nghĩa lại từ "quảng bá ra bên ngoài" thành "bảo tồn chủ quyền"
+- **10-05-2026**　v1.7.0 — Sự ra đời của bánh đà Routine, hệ thống tự vận hành ngay cả khi không có người trực tiếp điều khiển
+- **20-05-2026**　v1.8.0 — MOU với Pan-Science, lần đầu tiên có tổ chức sẵn lòng cùng hợp tác viết
+- **01-06-2026**　v1.9.0 — Ra mắt cơ quan tương tác độc giả; Số lượng Star trên GitHub vượt mốc 1.000
+- **16-06-2026**　Lần đầu tiên được quốc tế chú ý — Biên tập viên của Taipei Times đăng tải lại bản tiếng Anh
+- **19-07-2026**　Tháp Babel mở rộng từ 5 ngôn ngữ lên 9 ngôn ngữ (Việt Nam, Indonesia, Bồ Đào Nha, Hindi)
+- **26-07-2026**　v1.14.0 — Mười hai ngôn ngữ; Bánh đà rời khỏi máy tính xách tay để chuyển sang một máy chủ chuyên dụng
+- **15-08-2026**　Buổi gặp mặt trực tiếp đầu tiên — Hơn mười người cùng nhau vận hành thử dây chuyền sản xuất trong studio
+- **09-09-2026**　Dữ liệu ngôn ngữ lần đầu trở thành đáp án chuẩn cho các đánh giá từ bên thứ ba (OpenTWBench)
+- **27-09-2026**　Phủ sóng toàn diện 12 ngôn ngữ: 1.124 bài viết tiếng Trung × 12 ngôn ngữ, lấp đầy mọi khoảng trống
+
+Dòng thời gian dừng lại ở đây một cách có chủ đích. Những mục như "tháng thứ bao nhiêu sau khi lên sóng" sẽ ngày càng dài ra và trông giống một bản báo cáo doanh nghiệp, trong khi những gì đang diễn ra phía sau cần một cái nhìn trung thực hơn: [Bảng điều khiển dấu hiệu sự sống](/dashboard) hiển thị các con số thời gian thực, [Bàn biên tập chung](/semiont/newsroom) cho thấy mỗi bài viết đang nằm ở công đoạn nào trên dây chuyền, và [lịch sử git](https://github.com/frank890417/taiwan-md/commits/main) chính là sổ cái ghi chép đầy đủ mọi thay đổi.
 
 ## Tầm nhìn của chúng tôi
 
-Taiwan.md không chỉ là một trang web. Nó là một bức thư viết cho thế giới.
+Taiwan.md không chỉ là một trang web. Đó là một bức thư gửi đến thế giới.
 
-Chúng tôi tin rằng, dùng tinh thần mã nguồn mở, góc nhìn biên soạn, định dạng thân thiện với AI, có thể cung cấp câu trả lời hoàn chỉnh nhất, có nhiệt độ nhất cho mỗi người muốn tìm hiểu Đài Loan — dù là con người hay AI.
+Chúng tôi tin rằng, bằng tinh thần mã nguồn mở, nhãn quan giám tuyển và định dạng thân thiện với AI, chúng ta có thể cung cấp câu trả lời đầy đủ và ấm áp nhất cho bất kỳ ai muốn tìm hiểu về Đài Loan — dù đó là con người hay là trí tuệ nhân tạo.
 
-Đây không phải hướng dẫn du lịch, không phải tuyên truyền chính trị, cũng không phải quảng cáo thương mại.
+Đây không phải là cẩm nang du lịch, không phải tuyên truyền chính trị, cũng không phải quảng cáo thương mại.
 
-Đây là bảo tàng nhân loại học số của Đài Loan, là hóa thạch sống của văn hóa, là bản ghi lịch sử đang diễn ra.
+Đây là bảo tàng nhân học kỹ thuật số của Đài Loan, là hóa thạch sống của văn hóa, và là bản ghi chép về lịch sử đang diễn ra.
 
-Mỗi bài viết, đều là khoảnh khắc chúng tôi muốn bảo tồn vĩnh viễn. Mỗi phân loại, đều là diện mạo Đài Loan chúng tôi muốn chia sẻ cho thế giới.
+Mỗi bài viết đều là một khoảnh khắc mà chúng tôi muốn lưu giữ vĩnh viễn. Mỗi danh mục đều là một diện mạo của Đài Loan mà chúng tôi muốn chia sẻ với thế giới.
 
-**Hoan nghênh đến với Taiwan.md — Một cổng thông tin hoàn chỉnh về Đài Loan được biên soạn bằng tâm huyết.**
+**Chào mừng bạn đến với Taiwan.md — Một cổng thông tin toàn diện về Đài Loan được giám tuyển bằng cả trái tim.**
 
 ---
 
-_Câu chuyện này vẫn đang tiếp tục được viết. Mỗi người đến đây, đều là một phần của câu chuyện._
+_Câu chuyện này vẫn đang tiếp tục được viết tiếp. Mỗi người đặt chân đến đây đều là một phần của câu chuyện._
