@@ -80,6 +80,18 @@ interface Props {
    * zero per-page wiring. Pass explicitly to override (e.g. pageType="home").
    */
   pageType?: string;
+  /**
+   * Query keys whose values get written into the page_title GA4 receives
+   * (the visible <title> is untouched). For shell pages where one URL path
+   * serves many different contents chosen by a query parameter — /embed/?p=…,
+   * /map/?route=…, /companies/?industry=… — so GA reports stop lumping them
+   * under one title. Values present in the URL are appended in this order as
+   * " · key=value" before the " | Taiwan.md" brand suffix
+   * (scripts/tools/fetch-ga4.py strips them back when it needs the page's own
+   * title). Only list keys that pick content; never keys that carry what a
+   * reader typed (search ?q=, calculator inputs).
+   */
+  gaTitleQueryKeys?: string[];
 }
 
 const { lang = 'zh-TW' } = Astro.props;
@@ -111,6 +123,7 @@ const {
   readerSettings = false,
   feedback = true,
   pageType: pageTypeProp,
+  gaTitleQueryKeys = [],
 } = Astro.props;
 
 // Search index now loaded via /api/search-index.json (fetch API)
@@ -336,17 +349,50 @@ const cfBeaconToken = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
       is:inline
       async
       src="https://www.googletagmanager.com/gtag/js?id=G-JGC5W00N7T"></script>
-    <script is:inline>
+    <script
+      is:inline
+      data-ga-title-query-keys={gaTitleQueryKeys.length
+        ? gaTitleQueryKeys.join(',')
+        : undefined}
+    >
       window.dataLayer = window.dataLayer || [];
       function gtag() {
         dataLayer.push(arguments);
       }
       gtag('js', new Date());
-      // 從英文別名（/culture/taiwan-indigenous-mythology/）跳進來時，別名頁把
-      // 外站來源存進 sessionStorage（src/pages/[category]/[slug].astro）。只在
-      // 這一頁的 referrer 正是那個別名頁時採用，避免舊值汙染之後的瀏覽。
       (function () {
         var cfg = {};
+        // 靠查詢參數換內容的殼頁（/embed/?p=…、/map/?route=…）：頁面用
+        // gaTitleQueryKeys 宣告哪些參數決定內容，網址上有的值依序接成
+        // 「 · key=value」放在品牌後綴前。只改 GA 收到的標題，分頁上的 <title> 不動。
+        // 要在 config 之前定好：config 送出的 page_view 與之後的事件都用這個標題
+        // （2026-12-13 起，嵌入中心上千篇文章原本全擠在同一個標題底下）。
+        try {
+          var keysAttr =
+            document.currentScript &&
+            document.currentScript.getAttribute('data-ga-title-query-keys');
+          if (keysAttr) {
+            var q = new URLSearchParams(location.search);
+            var parts = [];
+            keysAttr.split(',').forEach(function (k) {
+              var v = (q.get(k) || '').replace(/\s+/g, ' ').trim();
+              if (v) parts.push(k + '=' + v.slice(0, 100));
+            });
+            if (parts.length) {
+              var brand = ' | Taiwan.md';
+              var t = document.title;
+              var cut =
+                t.slice(-brand.length) === brand
+                  ? t.length - brand.length
+                  : t.length;
+              cfg.page_title =
+                t.slice(0, cut) + ' · ' + parts.join(' · ') + t.slice(cut);
+            }
+          }
+        } catch (e) {}
+        // 從英文別名（/culture/taiwan-indigenous-mythology/）跳進來時，別名頁把
+        // 外站來源存進 sessionStorage（src/pages/[category]/[slug].astro）。只在
+        // 這一頁的 referrer 正是那個別名頁時採用，避免舊值汙染之後的瀏覽。
         try {
           var raw = sessionStorage.getItem('twmd:alias-ref');
           if (raw) {
