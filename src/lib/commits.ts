@@ -77,7 +77,8 @@ function filesToArticles(files: string[]): ChangelogArticle[] {
   return out;
 }
 
-function dedupeAndTrim(commits: Commit[], limit: number): Commit[] {
+/** limit 省略 = 不截斷（/changelog 的全部歷史，issue #2174）。 */
+function dedupeAndTrim(commits: Commit[], limit?: number): Commit[] {
   const seen = new Set<string>();
 
   return commits
@@ -91,10 +92,10 @@ function dedupeAndTrim(commits: Commit[], limit: number): Commit[] {
       seen.add(commit.hash);
       return true;
     })
-    .slice(0, limit);
+    .slice(0, limit ?? Infinity);
 }
 
-function getCommitsFromGit(limit = 100): Commit[] {
+function getCommitsFromGit(limit?: number): Commit[] {
   try {
     // %x1e (RS) starts each commit record; %x1f (US) separates meta fields;
     // --name-only appends changed files (one per line) after the meta line.
@@ -108,8 +109,7 @@ function getCommitsFromGit(limit = 100): Commit[] {
         '-c',
         'core.quotepath=false',
         'log',
-        '-n',
-        String(Math.max(limit, 1)),
+        ...(limit === undefined ? [] : ['-n', String(Math.max(limit, 1))]),
         '--date=iso-strict',
         '--name-only',
         '--pretty=format:%x1e%H%x1f%aI%x1f%an%x1f%s',
@@ -140,12 +140,17 @@ function getCommitsFromGit(limit = 100): Commit[] {
         };
       })
       .filter(Boolean) as Commit[];
-  } catch {
+  } catch (err) {
+    // 不靜默：全部歷史的 git log 一旦失敗（例如輸出超過 maxBuffer），頁面會退回
+    // 只有 9,999 筆的快取，build log 要看得到為什麼。
+    console.warn(
+      `[commits] git log failed, falling back: ${(err as Error)?.message ?? err}`,
+    );
     return [];
   }
 }
 
-function getCommitsFromCache(limit = 100): Commit[] {
+function getCommitsFromCache(limit?: number): Commit[] {
   try {
     const raw = readFileSync(CACHE_PATH, 'utf8');
     const parsed = JSON.parse(raw) as CommitCache;
@@ -163,16 +168,18 @@ function getCommitsFromCache(limit = 100): Commit[] {
         };
       })
       .filter(Boolean)
-      .slice(0, limit) as Commit[];
+      .slice(0, limit ?? Infinity) as Commit[];
   } catch {
     return [];
   }
 }
 
-async function getCommitsFromGitHub(limit = 100): Promise<Commit[]> {
+async function getCommitsFromGitHub(limit?: number): Promise<Commit[]> {
   try {
+    // GitHub 一頁最多 100 筆；這條只在沒有 git 也沒有快取時才走到
+    const perPage = Math.min(Math.max(limit ?? 100, 1), 100);
     const res = await fetch(
-      `https://api.github.com/repos/frank890417/taiwan-md/commits?per_page=${Math.max(limit, 1)}`,
+      `https://api.github.com/repos/frank890417/taiwan-md/commits?per_page=${perPage}`,
       {
         headers: {
           Accept: 'application/vnd.github+json',
@@ -205,19 +212,26 @@ async function getCommitsFromGitHub(limit = 100): Promise<Commit[]> {
 // synchronously on the render thread (~9% of a 2026-10-20 build profile, 13
 // identical runs). HEAD does not move during a build, so production builds share
 // the first result per limit; dev keeps reading fresh history on every request.
+// The full-history feed (no limit) is shared by the 13 /changelog pages and every
+// /api/changelog/{YYYY-MM}.json month file, so one build runs one git log.
 const feedCache = new Map<number, Promise<CommitFeed>>();
 
-export function fetchCommitFeed(limit = 100): Promise<CommitFeed> {
+/**
+ * limit 省略 = 全部歷史（/changelog 與它的月檔，issue #2174 起不再寫死上限）。
+ * 有 limit 時取最新的 limit 筆。
+ */
+export function fetchCommitFeed(limit?: number): Promise<CommitFeed> {
   if (!import.meta.env.PROD) return loadCommitFeed(limit);
-  let feed = feedCache.get(limit);
+  const key = limit ?? 0;
+  let feed = feedCache.get(key);
   if (!feed) {
     feed = loadCommitFeed(limit);
-    feedCache.set(limit, feed);
+    feedCache.set(key, feed);
   }
   return feed;
 }
 
-async function loadCommitFeed(limit: number): Promise<CommitFeed> {
+async function loadCommitFeed(limit?: number): Promise<CommitFeed> {
   const gitCommits = dedupeAndTrim(getCommitsFromGit(limit), limit);
   if (gitCommits.length) {
     return { commits: gitCommits, source: 'git' };

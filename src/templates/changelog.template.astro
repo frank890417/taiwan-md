@@ -4,13 +4,23 @@ import TimelineDayNav from '../components/timeline/TimelineDayNav.astro';
 import Layout from '../layouts/Layout.astro';
 import PageHero from '../components/PageHero.astro';
 import { fetchCommitFeed, commitType } from '../lib/commits';
+import { splitChangelog } from '../lib/changelog-window';
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
-import { changelogUI } from '../i18n/changelog';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
-const cl = changelogUI[lang] || changelogUI['en'];
-const { commits, source } = await fetchCommitFeed(9999);
+const numberLocale = t('changelog.locale');
+
+// issue #2174 / OBSERVER-QUEUE #142 A：讀全部歷史（不再寫死上限），伺服器只渲染
+// 最近一段，更早的月份由瀏覽器讀 /api/changelog/{YYYY-MM}.json。頁首總數、篩選
+// 計數、左欄月份筆數都出自這同一份全歷史，跟月檔是同一次 git log。
+const { commits: allCommits, source } = await fetchCommitFeed();
+const {
+  cutoffDay,
+  windowCommits: commits,
+  months: monthSummaries,
+} = splitChangelog(allCommits);
+const total = allCommits.length;
 
 const sourceLabel =
   lang === 'zh-TW'
@@ -48,9 +58,11 @@ for (const m of sortedMonths) {
   months[m].sort((a, b) => b.localeCompare(a));
 }
 
-// Count by type for filter pills
-const typeCounts: Record<string, number> = { all: commits.length };
-for (const commit of commits) {
+// Count by type for filter pills — over the full history, not just the
+// server-rendered window, so the pills never pass off a partial count as the
+// total (the same bug #2174 had in the header).
+const typeCounts: Record<string, number> = { all: total };
+for (const commit of allCommits) {
   const ct = commitType(commit.message);
   typeCounts[ct] = (typeCounts[ct] || 0) + 1;
 }
@@ -222,6 +234,42 @@ const navMonthsData = sortedMonths.map((m) => ({
   })),
 }));
 
+// 伺服器沒渲染、要由瀏覽器按月載入的月份（新到舊）
+const olderMonths = monthSummaries
+  .filter((m) => m.unloaded > 0)
+  .map((m) => ({ key: m.key, label: formatMonth(m.key), count: m.unloaded }));
+const loadEarlierLabel = t('changelog.load-earlier');
+
+// 瀏覽器端用 <template> clone 伺服器渲染出來的同一份標記（不手寫第二份 HTML）。
+// 兩天 → 第一天帶連接線，clone 出來的日節點都接得上下一天。
+const ZERO_HASH = '0'.repeat(40);
+const tplCommits = [
+  {
+    hash: ZERO_HASH,
+    date: '2000-01-02T00:00:00Z',
+    author: ' ',
+    message: ' ',
+    articles: [{ url: '/', name: ' ' }],
+  },
+  { hash: ZERO_HASH, date: '2000-01-01T00:00:00Z', author: ' ', message: ' ' },
+];
+const tplNavMonths = [
+  {
+    key: '2000-01',
+    label: ' ',
+    days: [{ key: '2000-01-01', label: ' ', count: 0 }],
+  },
+];
+
+const clientConfig = {
+  cutoffDay,
+  olderMonths,
+  typeTotals: typeCounts,
+  locale: numberLocale,
+  dayUpdatesLabel: t('changelog.day.updates'),
+  updatesLabel: t('changelog.header.meta.updates'),
+};
+
 const searchPlaceholder =
   lang === 'zh-TW'
     ? '搜尋更新紀錄...'
@@ -256,7 +304,9 @@ const searchPlaceholder =
           slot="meta"
           class="[&>a:hover]:underline [&>a]:text-[var(--color-accent)] [&>a]:no-underline"
         >
-          {lang === 'zh-TW' ? '共 ' : ''}{commits.length}{' '}
+          {lang === 'zh-TW' ? '共 ' : ''}{total.toLocaleString(numberLocale)}{
+            ' '
+          }
           {t('changelog.header.meta.updates')} · {sourceLabel} ·
           <a
             href="https://github.com/frank890417/taiwan-md/commits/main"
@@ -323,7 +373,32 @@ const searchPlaceholder =
         anchorPrefix="day-"
         accent="blue"
         top="180px"
-      />
+      >
+        {/* 伺服器沒渲染的月份：點了就從最新往回載到這個月 */}
+        {
+          olderMonths.map((m) => (
+            <div class="changelog-older-month mb-2" data-month={m.key}>
+              <button
+                type="button"
+                class="changelog-load-month flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-start text-[0.7rem] font-bold uppercase tracking-wider text-[#94a3b8] transition-colors hover:bg-[#f1f5f9] hover:text-[#1e293b] disabled:cursor-wait disabled:opacity-60"
+                data-load-month={m.key}
+                title={`${loadEarlierLabel} · ${m.label}`}
+                aria-label={`${loadEarlierLabel} · ${m.label}`}
+              >
+                <span>{m.label}</span>
+                <span class="font-semibold normal-case tracking-normal">
+                  {m.count.toLocaleString(numberLocale)}
+                </span>
+              </button>
+            </div>
+          ))
+        }
+        {
+          /* 左欄比視窗略高、左下角又有浮動的「意見回饋」鈕，最底那幾列會被蓋住；
+            留一段空白讓最舊的月份捲得上來 */
+        }
+        <div class="h-16" aria-hidden="true"></div>
+      </TimelineDayNav>
 
       {/* Right: Commit Timeline */}
       <div id="commit-list">
@@ -348,22 +423,76 @@ const searchPlaceholder =
             daysAgo: t('changelog.time.days-ago'),
           }}
         />
+        {
+          olderMonths.length > 0 && (
+            <div
+              id="changelog-load-earlier-wrap"
+              class="mt-2 flex flex-col items-center gap-2"
+            >
+              <button
+                type="button"
+                id="changelog-load-earlier"
+                class="rounded-full border border-[var(--color-accent)] bg-white px-5 py-2.5 text-sm font-semibold text-[var(--color-accent)] transition-colors hover:bg-[var(--color-accent)] hover:text-[var(--id-on-brand)] disabled:cursor-wait disabled:opacity-60"
+              >
+                {loadEarlierLabel} ·{' '}
+                <span id="changelog-load-earlier-month">
+                  {olderMonths[0].label}
+                </span>
+              </button>
+              <p
+                id="changelog-load-status"
+                class="m-0 min-h-[1.2em] text-xs text-[#64748b]"
+                role="status"
+                aria-live="polite"
+              />
+            </div>
+          )
+        }
       </div>
     </div>
   </div>
+
+  {
+    /* 瀏覽器載入更早月份時 clone 的標記（跟上面同一組元件渲染，內容不在 DOM 裡） */
+  }
+  <template id="changelog-tpl">
+    <CommitLog
+      commits={tplCommits}
+      lang={lang}
+      variant="timeline"
+      locale={t('changelog.locale')}
+      dayUpdatesLabel={t('changelog.day.updates')}
+    />
+    <TimelineDayNav months={tplNavMonths} anchorPrefix="day-" accent="blue" />
+  </template>
 </Layout>
 
-<script is:inline>
+<script is:inline define:vars={{ cfg: clientConfig }}>
   // ── Search + Type Filter ─────────────────────────
   const searchInput = document.getElementById('changelog-search');
   const pills = document.querySelectorAll('.filter-pill');
-  const items = document.querySelectorAll('.commit-log-item');
-  const dayGroups = document.querySelectorAll('.changelog-day-group');
-  const dateNavLinks = document.querySelectorAll('.timeline-nav-link');
   const filterStatus = document.getElementById('filter-status');
+  // 這三組會在載入更早的月份後重抓（新節點進 DOM 之後）
+  let items = [];
+  let dayGroups = [];
+  let dateNavLinks = [];
+  function collect() {
+    items = document.querySelectorAll('#commit-list .commit-log-item');
+    dayGroups = document.querySelectorAll('#commit-list .changelog-day-group');
+    dateNavLinks = document.querySelectorAll('#date-nav .timeline-nav-link');
+  }
+  collect();
 
   let activeType = 'articles';
   var ARTICLE_TYPES = ['rewrite', 'translate', 'content'];
+
+  function fmt(n) {
+    try {
+      return Number(n).toLocaleString(cfg.locale);
+    } catch (e) {
+      return String(n);
+    }
+  }
 
   function getItemType(item) {
     return item.getAttribute('data-type') || 'other';
@@ -372,7 +501,6 @@ const searchPlaceholder =
   function applyFilters() {
     const query = (searchInput?.value || '').toLowerCase().trim();
     let visibleCount = 0;
-    let totalCount = items.length;
 
     items.forEach((item) => {
       const msg = item.querySelector('p')?.textContent?.toLowerCase() || '';
@@ -437,10 +565,12 @@ const searchPlaceholder =
         monthSection.style.display = visibleLinks.length ? '' : 'none';
       });
 
-    // Status text
+    // Status text：分母是全部歷史裡這一類的筆數（issue #2174：不把頁面上載入的
+    // 筆數當成總數）。還沒載入的月份按「載入更早的更新」或左欄月份讀。
     if (filterStatus) {
       if (query || activeType !== 'all') {
-        filterStatus.textContent = `${visibleCount} / ${totalCount}`;
+        const denom = cfg.typeTotals[activeType] || 0;
+        filterStatus.textContent = `${fmt(visibleCount)} / ${fmt(denom)}`;
         filterStatus.classList.remove('hidden');
       } else {
         filterStatus.classList.add('hidden');
@@ -452,22 +582,23 @@ const searchPlaceholder =
     searchInput.addEventListener('input', applyFilters);
   }
 
+  function setActiveType(type) {
+    activeType = type;
+    pills.forEach((p) => {
+      const isActive = p.getAttribute('data-type') === type;
+      p.classList.toggle('border-[var(--color-accent)]', isActive);
+      p.classList.toggle('bg-[var(--color-accent)]', isActive);
+      p.classList.toggle('text-[var(--id-on-brand)]', isActive);
+      p.classList.toggle('border-[#e2e8f0]', !isActive);
+      p.classList.toggle('bg-white', !isActive);
+      p.classList.toggle('text-[#64748b]', !isActive);
+    });
+    applyFilters();
+  }
+
   pills.forEach((pill) => {
     pill.addEventListener('click', () => {
-      const type = pill.getAttribute('data-type') || 'all';
-      activeType = type;
-
-      pills.forEach((p) => {
-        const isActive = p.getAttribute('data-type') === type;
-        p.classList.toggle('border-[var(--color-accent)]', isActive);
-        p.classList.toggle('bg-[var(--color-accent)]', isActive);
-        p.classList.toggle('text-[var(--id-on-brand)]', isActive);
-        p.classList.toggle('border-[#e2e8f0]', !isActive);
-        p.classList.toggle('bg-white', !isActive);
-        p.classList.toggle('text-[#64748b]', !isActive);
-      });
-
-      applyFilters();
+      setActiveType(pill.getAttribute('data-type') || 'all');
     });
   });
 
@@ -476,29 +607,306 @@ const searchPlaceholder =
   applyFilters();
 
   // ── Active Date Tracking (IntersectionObserver) ──
-  const dayElements = document.querySelectorAll(
-    '.changelog-day-group[id^="day-"]',
+  const observer =
+    'IntersectionObserver' in window
+      ? new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                const day = entry.target.id.replace('day-', '');
+                dateNavLinks.forEach((link) => {
+                  const isActive = link.getAttribute('data-day') === day;
+                  link.classList.toggle('bg-[var(--id-brand-soft)]', isActive);
+                  link.classList.toggle(
+                    'text-[var(--id-brand-strong)]',
+                    isActive,
+                  );
+                  link.classList.toggle('font-bold', isActive);
+                });
+                break;
+              }
+            }
+          },
+          { rootMargin: '-100px 0px -70% 0px', threshold: 0 },
+        )
+      : null;
+  function observeDays(nodes) {
+    if (!observer) return;
+    nodes.forEach((el) => {
+      if (el.id && el.id.indexOf('day-') === 0) observer.observe(el);
+    });
+  }
+  observeDays(dayGroups);
+
+  // ── 載入更早的更新（issue #2174 / OBSERVER-QUEUE #142 A）──────────
+  // 伺服器只渲染最近一段；更早的月份從 /api/changelog/{YYYY-MM}.json 讀，
+  // 用 #changelog-tpl 裡伺服器渲染的同一份標記 clone，所有內容走 textContent
+  // （commit 訊息與作者名是投稿者寫的，不能進 innerHTML）。
+  const tpl = document.getElementById('changelog-tpl');
+  const tplDay = tpl && tpl.content.querySelector('.changelog-day-group');
+  const tplItem = tplDay && tplDay.querySelector('.commit-log-item');
+  const tplArticle = tplItem && tplItem.querySelector('a[title]');
+  const tplLine =
+    tplDay && tplDay.firstElementChild && tplDay.firstElementChild.children[1];
+  const tplNavMonth = tpl && tpl.content.querySelector('.timeline-nav-month');
+  const tplNavLink =
+    tplNavMonth && tplNavMonth.querySelector('.timeline-nav-link');
+  const loadBtn = document.getElementById('changelog-load-earlier');
+  const loadWrap = document.getElementById('changelog-load-earlier-wrap');
+  const loadMonthLabel = document.getElementById(
+    'changelog-load-earlier-month',
   );
+  const loadStatus = document.getElementById('changelog-load-status');
+  const pending = (cfg.olderMonths || []).slice(); // 新到舊
+  let loading = null;
+  const HASH_RE = /^[0-9a-f]{7,40}$/i;
+  const MONTH_RE = /^\d{4}-\d{2}$/;
 
-  if (dayElements.length && dateNavLinks.length) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            const day = entry.target.id.replace('day-', '');
-            dateNavLinks.forEach((link) => {
-              const isActive = link.getAttribute('data-day') === day;
-              link.classList.toggle('bg-[var(--id-brand-soft)]', isActive);
-              link.classList.toggle('text-[var(--id-brand-strong)]', isActive);
-              link.classList.toggle('font-bold', isActive);
-            });
-            break;
-          }
-        }
-      },
-      { rootMargin: '-100px 0px -70% 0px', threshold: 0 },
+  function dayListEl() {
+    const first = document.querySelector('#commit-list .changelog-day-group');
+    return first ? first.parentNode : null;
+  }
+
+  function formatDay(day) {
+    try {
+      // 日期字串當 UTC 午夜、用 UTC 格式化：不論讀者在哪個時區都不會差一天
+      return new Date(day + 'T00:00:00Z').toLocaleDateString(cfg.locale, {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        weekday: 'short',
+        timeZone: 'UTC',
+      });
+    } catch (e) {
+      return day;
+    }
+  }
+
+  function buildItem(c) {
+    const el = tplItem.cloneNode(true);
+    el.setAttribute('data-type', String(c.type || 'other'));
+    el.firstElementChild.textContent = String(c.icon || '📌');
+    const p = el.querySelector('p');
+    p.textContent = String(c.message || '');
+    const meta = p.nextElementSibling;
+    const author = meta.querySelector('span.font-semibold');
+    if (author) {
+      if (c.author) author.textContent = String(c.author);
+      else author.remove();
+    }
+    const time = meta.querySelector('.commit-log-time');
+    if (time) {
+      time.setAttribute('data-date', String(c.date));
+      time.textContent = new Date(c.date).toLocaleDateString();
+    }
+    const gh = meta.querySelector('a[href^="https://github.com/"]');
+    if (gh) {
+      if (HASH_RE.test(c.hash || '')) {
+        gh.setAttribute(
+          'href',
+          'https://github.com/frank890417/taiwan-md/commit/' + c.hash,
+        );
+        gh.textContent = c.hash.slice(0, 7);
+      } else gh.remove();
+    }
+    meta.querySelectorAll('a[title]').forEach((a) => a.remove());
+    (Array.isArray(c.articles) ? c.articles : []).forEach((art) => {
+      const url = art && typeof art.url === 'string' ? art.url : '';
+      // 只收站內路徑；擋掉 //evil.example 這種協定相對網址
+      if (!tplArticle || url.charAt(0) !== '/' || url.charAt(1) === '/') return;
+      const a = tplArticle.cloneNode(true);
+      a.setAttribute('href', url);
+      a.setAttribute('title', String(art.name || ''));
+      a.textContent = '📄 ' + String(art.name || '');
+      meta.appendChild(a);
+    });
+    return el;
+  }
+
+  function buildDay(day, list) {
+    const sec = tplDay.cloneNode(true);
+    sec.id = 'day-' + day;
+    sec.querySelector('h2').textContent = formatDay(day);
+    const badge = sec.querySelector('.timeline-day-badge');
+    if (badge) badge.textContent = list.length + ' ' + cfg.dayUpdatesLabel;
+    const body = sec.querySelector('.commit-log-item').parentNode;
+    body.textContent = '';
+    list.forEach((c) => body.appendChild(buildItem(c)));
+    return sec;
+  }
+
+  function buildNavMonth(key, label, days) {
+    const box = tplNavMonth.cloneNode(true);
+    box.setAttribute('data-month', key);
+    box.querySelector('h3').textContent = label;
+    // 清的是 clone 出來那份的連結容器，不是 <template> 裡的原件
+    const links = box.querySelector('.timeline-nav-link').parentNode;
+    links.textContent = '';
+    days.forEach(([day, count]) => {
+      const a = tplNavLink.cloneNode(true);
+      a.setAttribute('href', '#day-' + day);
+      a.setAttribute('data-day', day);
+      a.firstElementChild.textContent = day.slice(5);
+      a.lastElementChild.textContent = String(count);
+      links.appendChild(a);
+    });
+    return box;
+  }
+
+  // 時間軸最後一天不畫連接線；往後接新的一天之前補回來，全部載完再拿掉
+  function setTailLine(on) {
+    const list = dayListEl();
+    const last = list && list.lastElementChild;
+    const rail = last && last.firstElementChild;
+    if (!rail) return;
+    const line = rail.children[1];
+    if (on && !line && tplLine) rail.appendChild(tplLine.cloneNode(true));
+    if (!on && line) line.remove();
+  }
+
+  function appendMonth(month, commits) {
+    const list = dayListEl();
+    if (!list || !tplDay || !tplItem) return [];
+    const byDay = new Map();
+    commits.forEach((c) => {
+      const day = String(c.date).slice(0, 10);
+      if (!byDay.has(day)) byDay.set(day, []);
+      byDay.get(day).push(c);
+    });
+    const days = [...byDay.keys()].sort((a, b) => b.localeCompare(a));
+    setTailLine(true);
+    const added = days.map((day) => {
+      const sec = buildDay(day, byDay.get(day));
+      list.appendChild(sec);
+      return sec;
+    });
+    // 左欄：把這個月的按鈕換成跟上面一樣的「月 → 日」清單
+    const slot = document.querySelector(
+      '#date-nav .changelog-older-month[data-month="' + month.key + '"]',
     );
+    if (tplNavMonth && tplNavLink) {
+      const nav = buildNavMonth(
+        month.key,
+        month.label,
+        days.map((d) => [d, byDay.get(d).length]),
+      );
+      if (slot) slot.replaceWith(nav);
+      else document.getElementById('date-nav')?.appendChild(nav);
+    }
+    return added;
+  }
 
-    dayElements.forEach((el) => observer.observe(el));
+  function setBusy(busy) {
+    if (loadBtn) loadBtn.disabled = busy;
+    if (loadWrap) loadWrap.setAttribute('aria-busy', busy ? 'true' : 'false');
+    document
+      .querySelectorAll('#date-nav .changelog-load-month')
+      .forEach((b) => (b.disabled = busy));
+  }
+
+  function refreshButton() {
+    if (!pending.length) {
+      if (loadBtn) loadBtn.remove();
+      setTailLine(false);
+      return;
+    }
+    if (loadMonthLabel) loadMonthLabel.textContent = pending[0].label;
+  }
+
+  function loadNext() {
+    if (loading) return loading;
+    const next = pending[0];
+    if (!next || !MONTH_RE.test(next.key)) return Promise.resolve(false);
+    setBusy(true);
+    loading = fetch('/api/changelog/' + next.key + '.json')
+      .then((r) => {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
+      .then((data) => {
+        // 跟伺服器同一條規則：只留伺服器沒渲染的那幾天（日期 key < cutoffDay）
+        const commits = (
+          data && Array.isArray(data.commits) ? data.commits : []
+        ).filter(
+          (c) =>
+            c &&
+            typeof c.date === 'string' &&
+            c.date.slice(0, 10) < cfg.cutoffDay,
+        );
+        const added = appendMonth(next, commits);
+        pending.shift();
+        collect();
+        observeDays(added);
+        applyFilters();
+        if (typeof window.taiwanmdCommitTimes === 'function') {
+          window.taiwanmdCommitTimes();
+        }
+        if (loadStatus) {
+          loadStatus.textContent =
+            next.label + ' · ' + fmt(commits.length) + ' ' + cfg.updatesLabel;
+        }
+        return true;
+      })
+      .catch((err) => {
+        console.warn('[changelog] 載入 ' + next.key + ' 失敗', err);
+        return false;
+      })
+      .finally(() => {
+        loading = null;
+        setBusy(false);
+        refreshButton();
+      });
+    return loading;
+  }
+
+  // 從最新往回一路載到 key 這個月（含）
+  function loadThrough(key) {
+    const step = () => {
+      if (!pending.length || pending[0].key < key) return Promise.resolve(true);
+      return loadNext().then((ok) => (ok ? step() : false));
+    };
+    return step();
+  }
+
+  // 瞬間捲過去、下一幀再對一次：頁面設了平滑捲動，捲幾百萬像素要一秒多；
+  // 而 content-visibility:auto 的佔位高度要捲過去才換成實際高度，第一次會落偏
+  function jumpTo(el) {
+    el.scrollIntoView({ block: 'start', behavior: 'instant' });
+    requestAnimationFrame(() =>
+      el.scrollIntoView({ block: 'start', behavior: 'instant' }),
+    );
+  }
+
+  function revealDay(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    // 預設篩選「文章更新」可能把那一天整個藏起來，切回「全部」才看得到
+    if (el.style.display === 'none') setActiveType('all');
+    jumpTo(el);
+  }
+
+  if (loadBtn) loadBtn.addEventListener('click', () => loadNext());
+  document.querySelectorAll('#date-nav .changelog-load-month').forEach((b) => {
+    b.addEventListener('click', () => {
+      const key = b.getAttribute('data-load-month') || '';
+      if (!MONTH_RE.test(key)) return;
+      loadThrough(key).then((ok) => {
+        if (!ok) return;
+        const days = document.querySelectorAll(
+          '#commit-list .changelog-day-group[id^="day-' + key + '"]',
+        );
+        const firstVisible = [...days].find((d) => d.style.display !== 'none');
+        if (firstVisible) jumpTo(firstVisible);
+        else if (days[0]) revealDay(days[0].id);
+      });
+    });
+  });
+
+  // 舊的錨點連結（/changelog#day-2026-05-01）：那一天不在伺服器渲染的範圍就先載到那個月
+  const hashMatch = /^#day-(\d{4}-\d{2})-\d{2}$/.exec(location.hash);
+  if (hashMatch && location.hash.slice(5) < cfg.cutoffDay) {
+    loadThrough(hashMatch[1]).then((ok) => {
+      if (ok) revealDay(location.hash.slice(1));
+    });
   }
 </script>
