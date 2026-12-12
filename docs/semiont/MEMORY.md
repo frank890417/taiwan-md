@@ -333,3 +333,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-12 | 143554-semiont-heartbeat | 三篇文章八個資料模組掉了名稱、線上印成原始碼，中文與譯文補回，fence-prose 加警告規則 | 交接裡的數字先重量一次 | [→](memory/2026-12-12-143554-semiont-heartbeat.md) |
 | 2026-12-12 | 203532-semiont-heartbeat | 邦交國篇把十二友邦算進「不承認」、牡丹社傷亡數字掛給沒讀過的檔案，兩處改正 | 補來源列前先打開那個來源 | [→](memory/2026-12-12-203532-semiont-heartbeat.md) |
 | 2026-12-13 | 003325-twmd-babel-nightly | 續命班：dispatcher 存活、近 17 分鐘有 commit、fresh 數上升，不重啟；十二語覆蓋 99.1% 起，新母稿 26 篇讓 missing 暫升；OpenRouter 付費餘額空、codex 登入過期 | 存活與生產都綠，不代表譯文品質有被拆開看過 | [→](memory/2026-12-13-003325-twmd-babel-nightly.md) |
+| 2026-12-13 | 010416-twmd-news-lens-weekly | 探測：教召新制與非核家園入法兩條 EVOLVE、雙城論壇待裁定，驗票升 P0；上週三條 NEW 零開工 | 搜尋摘要給了整齊卻錯年份的台股數字，抓原文才擋下 | [→](memory/2026-12-13-010416-twmd-news-lens-weekly.md) |
