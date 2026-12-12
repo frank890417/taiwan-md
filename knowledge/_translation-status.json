@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T11:23:38+08:00",
-    "zhCommitHead": "aeca65ea3b",
+    "lastUpdated": "2026-12-12T11:44:20+08:00",
+    "zhCommitHead": "9aff3e3e0c",
     "totalZh": 1237,
     "activeLanguages": [
       "en",
@@ -28,66 +28,66 @@
       },
       "ja": {
         "total_zh": 1237,
-        "fresh": 1206,
+        "fresh": 1207,
         "stale": 6,
         "metadata_stale": 8,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1237,
-        "fresh": 1205,
+        "fresh": 1206,
         "stale": 9,
         "metadata_stale": 5,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       },
       "es": {
         "total_zh": 1237,
-        "fresh": 1201,
+        "fresh": 1202,
         "stale": 13,
         "metadata_stale": 4,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1237,
-        "fresh": 1204,
+        "fresh": 1205,
         "stale": 8,
         "metadata_stale": 5,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1237,
-        "fresh": 1205,
+        "fresh": 1206,
         "stale": 12,
         "metadata_stale": 2,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       },
       "id": {
         "total_zh": 1237,
-        "fresh": 1199,
+        "fresh": 1200,
         "stale": 11,
         "metadata_stale": 8,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1237,
-        "fresh": 1207,
+        "fresh": 1208,
         "stale": 7,
         "metadata_stale": 3,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1237,
-        "fresh": 1193,
+        "fresh": 1194,
         "stale": 19,
         "metadata_stale": 6,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "ar": {
@@ -7110,8 +7110,8 @@
           "sourceContentHash": "sha256:36d4c7fa9627c9d9",
           "sourceBodyHash": "sha256:a5a74f34ed409b98",
           "translatedAt": "2026-12-12T05:00:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9aff3e3e",
+          "translationLastModified": "2026-12-12T11:23:39+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 39386,
@@ -19801,8 +19801,8 @@
           "sourceContentHash": "sha256:6146fbbdaf4d5e40",
           "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
           "translatedAt": "2026-12-12T05:00:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9aff3e3e",
+          "translationLastModified": "2026-12-12T11:23:39+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 45418,
@@ -27891,8 +27891,8 @@
           "sourceContentHash": "sha256:958855c23981637a",
           "sourceBodyHash": "sha256:f258299135c7883b",
           "translatedAt": "2026-12-12T05:00:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9aff3e3e",
+          "translationLastModified": "2026-12-12T11:23:39+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 37340,
@@ -225190,28 +225190,132 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/yoyotv.md",
+          "translatedFrom": "Culture/Yoyotv.md",
+          "sourceCommitSha": "685ff2c2b0",
+          "sourceContentHash": "sha256:db839f92e529ff89",
+          "sourceBodyHash": "sha256:c4bebd764d922630",
+          "translatedAt": "2026-12-12T05:00:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 26510,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Culture/yoyotv.md",
+          "translatedFrom": "Culture/Yoyotv.md",
+          "sourceCommitSha": "685ff2c2b0",
+          "sourceContentHash": "sha256:db839f92e529ff89",
+          "sourceBodyHash": "sha256:c4bebd764d922630",
+          "translatedAt": "2026-12-12T05:00:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 26467,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Culture/yoyotv.md",
+          "translatedFrom": "Culture/Yoyotv.md",
+          "sourceCommitSha": "685ff2c2b0",
+          "sourceContentHash": "sha256:db839f92e529ff89",
+          "sourceBodyHash": "sha256:c4bebd764d922630",
+          "translatedAt": "2026-12-12T05:00:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 26868,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Culture/yoyotv.md",
+          "translatedFrom": "Culture/Yoyotv.md",
+          "sourceCommitSha": "685ff2c2b0",
+          "sourceContentHash": "sha256:db839f92e529ff89",
+          "sourceBodyHash": "sha256:c4bebd764d922630",
+          "translatedAt": "2026-12-12T05:00:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 25818,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Culture/yoyotv.md",
+          "translatedFrom": "Culture/Yoyotv.md",
+          "sourceCommitSha": "685ff2c2b0",
+          "sourceContentHash": "sha256:db839f92e529ff89",
+          "sourceBodyHash": "sha256:c4bebd764d922630",
+          "translatedAt": "2026-12-12T05:00:24+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 32123,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Culture/yoyotv.md",
+          "translatedFrom": "Culture/Yoyotv.md",
+          "sourceCommitSha": "685ff2c2b0",
+          "sourceContentHash": "sha256:db839f92e529ff89",
+          "sourceBodyHash": "sha256:c4bebd764d922630",
+          "translatedAt": "2026-12-12T03:33:42.176397+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 24065,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/yoyotv.md",
+          "translatedFrom": "Culture/Yoyotv.md",
+          "sourceCommitSha": "685ff2c2b0",
+          "sourceContentHash": "sha256:db839f92e529ff89",
+          "sourceBodyHash": "sha256:c4bebd764d922630",
+          "translatedAt": "2026-12-12T05:00:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 25081,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Culture/yoyotv.md",
+          "translatedFrom": "Culture/Yoyotv.md",
+          "sourceCommitSha": "685ff2c2b0",
+          "sourceContentHash": "sha256:db839f92e529ff89",
+          "sourceBodyHash": "sha256:c4bebd764d922630",
+          "translatedAt": "2026-12-12T05:00:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 44738,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
