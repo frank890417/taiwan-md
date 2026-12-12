@@ -30,10 +30,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣邦交國與國際外交.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:94f577de93fb7be3'
-sourceBodyHash: 'sha256:355c426f46da113d'
-translatedAt: '2026-11-19T04:32:20.967150+00:00'
+sourceCommitSha: 'f7bc35f00d'
+sourceContentHash: 'sha256:257c7023229083a9'
+sourceBodyHash: 'sha256:c35f962a7ddb1dec'
+translatedAt: '2026-12-12T19:04:07.785201+00:00'
 ---
 
 # Taiwan’s Diplomatic Allies and International Diplomacy: 12 Allies, 113 Overseas Offices, Visa-Free Access to 177 Countries
@@ -270,17 +270,17 @@ As long as Taiwan maintains 12 diplomatic allies, that discourse cannot stand. S
 
 ```
 12             113            177
-Diplomatic     Overseas       Visa-Free
-Allies         Missions       Access
+Diplomatic       Overseas       Passport-free
+Allies           Missions       Destinations
 ```
 
-12 countries recognize Taiwan's ROC government as "the legitimate government of China"[^16].
-113 missions around the world represent Taiwan handling practical affairs[^34].
-177 countries and territories do not recognize the ROC, but let Taiwanese citizens enter visa-free, visa-on-arrival, or via e-visa[^37].
+12 countries recognize the government of the Republic of China in Taiwan as "the legitimate government of China."[^16]
+113 missions around the world represent Taiwan and handle its practical affairs.[^34]
+177 countries and regions allow Taiwanese citizens entry via visa waiver, visa-on-arrival, or e-visa, the vast majority of which do not have diplomatic ties with the Republic of China.[^37]
 
-The European Parliament passed an anti-2758 resolution with 432 votes in favor[^3]. When Tsai Ing-wen left office in May 2024, there were 12 diplomatic allies; in October after stepping down she was invited to visit the European Parliament. Bonnie Glaser has spoken of a moment of TSMC dependency. Mark Lambert has said Resolution 2758 didn't write Taiwan into it.
+The European Parliament passed the resolution against Resolution 2758 with 432 votes in favor and 275 against.[^3] When Tsai Ing-wen left office in May 2024, there were 12 diplomatic allies; in October after her term ended, she was invited to visit the European Parliament. Bonnie Glaser once said there was a moment when the world's reliance on TSMC [shifted]. Mark Lambert has stated that Resolution 2758 does not mention Taiwan.
 
-These things are happening simultaneously. There is no single thing called "Taiwan's international status."
+These things are happening simultaneously. There is no single line item called "Taiwan's international status."
 
 If there were, that thing would not be 12, nor 113, nor 177, nor 90% or 30%.
 
@@ -288,11 +288,11 @@ It is the distance between these numbers.
 
 **Further Reading**:
 
-- [Taiwan's National Defense and Military Modernization](/en/society/taiwan-defense-modernization) — When only 12 diplomatic allies remain, military self-defense is the other pillar sustaining "not zero"
-- [Cross-Strait Crises and the Evolution of Cross-Strait Relations](/en/history/taiwan-strait-crises-and-cross-strait-relations) — How three crises shaped Taiwan's diplomatic isolation and security anxiety
-- [TSMC](/en/economy/tsmc) — The material basis of the silicon shield and its structural fragility
-- [Cho Jung-tai](/en/people/cho-jung-tai) — 2026 U.S.–Taiwan tariff trajectory 32→20→15% + Cabinet coordinator for Lai Ching-te's Eswatini visit
-- [Taiwan and Eswatini](/en/society/taiwan-eswatini-relations) — The sole African nation among the 12 diplomatic allies, 58 years from same-day recognition in 1968 to President Lai's 2026 visit
+- [Taiwan's Defense and Military Modernization](/en/society/taiwan-defense-modernization) — When only 12 diplomatic allies remain, military self-defense is another pillar for maintaining "not zero"
+- [The Taiwan Strait Crisis and Cross-Strait Relations](/en/history/taiwan-strait-crises-and-cross-strait-relations) — How three crises shaped Taiwan's diplomatic isolation and security anxiety
+- [TSMC](/en/economy/tsmc) — The material basis of the Silicon Shield and its structural vulnerabilities
+- [Zhuo Rongtai](/en/people/cho-jung-tai) — The trajectory of US-Taiwan tariffs from 32% → 20% → 15% in 2026 + the cabinet coordinator for Lai Ching-te's visit to Eswatini
+- [Taiwan and Eswatini](/en/society/taiwan-eswatini-relations) — The complete 58-year story of Africa's sole remaining diplomatic ally among the 12, from establishing ties on the same day in 1968 to Lai Ching-te's visit in 2026
 
 ## References
 

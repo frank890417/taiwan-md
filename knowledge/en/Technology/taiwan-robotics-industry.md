@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣機器人產業.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:4702dd502f640592'
-sourceBodyHash: 'sha256:2025d0771f75493c'
-translatedAt: '2026-11-17T17:46:47.060282+00:00'
+sourceCommitSha: '072283df36'
+sourceContentHash: 'sha256:7d9e3ed7bc5b3423'
+sourceBodyHash: 'sha256:6adfd64fad6e1f30'
+translatedAt: '2026-12-12T19:44:34.398999+00:00'
 ---
 
 # Taiwan's Robotics Industry
@@ -114,41 +114,41 @@ This calculation sounds straightforward, but in practice it encounters three str
 
 NCAIR's choice to begin with home eldercare is both pragmatic and risky. Pragmatic because Taiwan's demographic structure genuinely needs it; risky because this is the hardest piece to crack in the entire robotics industry globally — even Japan, Germany, and the United States have no clear winners yet.
 
-## Conclusion: Making Up Twenty Years in One Course
+## Conclusion: Twenty Years of Catching Up
 
-The Executive Yuan's "AI Smart Robotics Industry Promotion Program" for 2030 has a target of **domestic production value exceeding NT$1 trillion**.[^10]
+By 2030, the Executive Yuan's "AI Robotics Industry Promotion Program" targets **domestic output value exceeding NT$1 trillion**.[^10]
 
-This figure is ambitious. From the starting point of 2026 to NT$1 trillion in 2030, it means **annual growth exceeding 40%.** Compared to Morgan Stanley's prediction of near $5 trillion annual revenue for the global humanoid robot market by 2050, with cumulative installed units exceeding 1 billion; or Goldman Sachs' prediction of $30–38 billion in market scale by 2035 — Taiwan getting NT$1 trillion in share of this race is not impossible, but also not something that happens automatically.
+That number is ambitious. From a 2026 starting point to NT$1 trillion in 2030 implies **annual growth above 40%**. Against Morgan Stanley's forecast of nearly **US$5 trillion in annual revenue** for the global humanoid robot market by 2050, with a cumulative installed base of over **1 billion units**; or Goldman Sachs' projection of a **US$30–38 billion market by 2035**, Taiwan carving out NT$1 trillion in this race is not impossible — but it will not happen automatically.
 
-The real challenge is not in the total, but in structure.
+The real challenge is not volume; it is structure.
 
-**If Taiwan's robotics industry NT$1 trillion in 2030 comes from:**
+**If Taiwan's robotics industry reaches NT$1 trillion in 2030 through:**
 
-- Selling components to foreign brands → this is an extension of the old route; Taiwan is just moving the semiconductor OEM model to robotics component OEM
-- Selling complete machines to foreign markets → this is the success of the new route; Taiwan has its own brands and system integration capability
-- Primarily supplying domestic demand (medical, eldercare, factories) → this is the success of import substitution; Taiwan turns external dependence into internal autonomy
+- **Selling components to foreign brands** → This extends the old playbook: Taiwan simply transplants its semiconductor foundry model into robotics component contract manufacturing
+- **Selling complete systems to global markets** → This marks success on the new path: Taiwan possesses its own brands and system integration capability
+- **Primarily supplying domestic demand (healthcare, long-term care, factories)** → This is import substitution succeeding: Taiwan converts external dependence into internal autonomy
 
-The policy implications of the three paths are completely different. The first path is easiest but has the lowest ceiling; the second path is hardest but has the highest potential return; the third path is most pragmatic but cannot be exported.
+The policy implications of these three paths are entirely different. The first is easiest but has the lowest ceiling; the second is hardest but offers the highest potential reward; the third is most pragmatic but cannot be exported.
 
-NCAIR's NT$20 billion and Lai Ching-te's vision of a "technology island" are betting on: **can Taiwan, in the next twenty years, upgrade from "mid-to-upper supply chain" to "system integrator"?**
+Behind NCAIR's NT$20 billion budget and Lai Ching-te's "technology island" vision lies a wager: **Can Taiwan, over the next twenty years, upgrade from "mid-to-upstream supply chain" to "system integrator"?**
 
-This upgrade is not a technology problem — it is an organizational problem, a cultural problem, an education problem, a capital allocation problem. What Taiwan does best is "making one thing as good as it can be"; what Taiwan is least accustomed to is "deciding what thing to make." The robotics industry demands precisely the latter.
+This upgrade is not a technical problem — it is an organizational problem, a cultural problem, an education problem, a capital allocation problem. What Taiwan does best is "execute one thing to perfection"; what Taiwan is least practiced at is "deciding which thing to do." The robotics industry demands precisely the latter.
 
-Will there be NT$1 trillion in 2030? Perhaps. But the more important question is: of that NT$1 trillion, how much comes from "we finally decided what we want to make," and how much from "we did an even better job filling another country's orders"?
+Will NT$1 trillion materialize in 2030? Perhaps. But the more important question is: how much of that trillion comes from "we finally decided what we want to build," and how much from "we got better at filling another country's orders"?
 
-The difference between those two answers is Taiwan's robotics industry's real report card.
+The difference between those two answers is the robotics industry's true report card for Taiwan.
 
 ---
 
 **Further Reading**:
 
-- [AI Artificial Intelligence Industry](/en/technology/artificial-intelligence-industry) — An overview of Taiwan's five AI articles; robotics is physical AI, but "intelligence" and "body" remain two parallel tracks in Taiwan's industry
-- [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry) — The entire chip foundation for robotics, and why "strong chips does not equal strong robots"
-- [Taiwan's Drone Industry](/en/technology/taiwan-drone-industry) — Another case of "strong components, weak complete machines" that can be compared with the robotics industry
-- [Taiwan's Declining Birthrate Crisis](/en/society/taiwan-low-birth-rate-crisis) — Why NCAIR places "home eldercare" in the top priority? The answer is in demographic structure
-- [Taiwan's Industrial Transformation and Upgrading](/en/economy/industrial-transformation-from-manufacturing-to-innovation) — From OEM to brand, from components to system integration — a structural challenge that has been discussed for the past twenty years without resolution
-- [Taiwan's Machine Tool Industry](/en/economy/taiwan-machine-tool-industry) — The 1,500 precision machinery companies in the Taichung "Golden Valley" are the upstream foundation of robotics hardware
-- [Computex: Two of the Three International Computer Shows Are Gone, and the One That Remains Grew in Taipei](/en/technology/computex) — Computex 2026 spotlights "physical AI" and embodied intelligence, where Taiwan's robotics supply chain extends from assembling AI servers to assembling robots as the annual showcase
+- [AI Industry](/en/technology/artificial-intelligence-industry) — How Taiwanese enterprises put AI to work in healthcare, manufacturing, and finance; robotics is AI embodied, but "intelligence" and "body" run on parallel tracks in Taiwan's industry
+- [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry) — The chip foundation for all robotics, and why "strong chips ≠ strong robots" in industry logic
+- [Taiwan Drone Industry](/en/technology/taiwan-drone-industry) — Another case of "strong components, weak complete systems," useful for cross-reference with robotics
+- [Taiwan's Low Fertility Crisis](/en/society/taiwan-low-birth-rate-crisis) — Why NCAIR puts "home long-term care" first? The answer lies in demographic structure
+- [Taiwan Industrial Transformation](/en/economy/industrial-transformation-from-manufacturing-to-innovation) — From contract manufacturing to brands, from components to system integration: the structural puzzle debated for twenty years
+- [Taiwan Machine Tool Industry](/en/economy/taiwan-machine-tool-industry) — The 1,500 precision machinery firms in the Dadu Mountain Golden Valley are the upstream hardware bedrock for robotics
+- [COMPUTEX: Three Major International Computer Shows, Two Folded, One Remains in Taipei](/en/technology/computex) — COMPUTEX 2026 spotlights "Physical AI" and embodied intelligence, the annual stage where Taiwan's robotics supply chain extends from assembling AI servers to assembling robots
 
 ## References
 
