@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T08:01:58+08:00",
-    "zhCommitHead": "a819a462e8",
+    "lastUpdated": "2026-12-12T08:18:48+08:00",
+    "zhCommitHead": "cea5a1d920",
     "totalZh": 1237,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1237,
-        "fresh": 1151,
+        "fresh": 1152,
         "stale": 28,
         "metadata_stale": 36,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       }
     },
@@ -44326,8 +44326,8 @@
           "sourceContentHash": "sha256:ca7d305b697e0208",
           "sourceBodyHash": "sha256:cf34e01498525cb4",
           "translatedAt": "2026-12-11T22:12:30.563583+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cea5a1d9",
+          "translationLastModified": "2026-12-12T08:01:59+08:00",
           "inferred": false,
           "footnoteDefs": 55,
           "bytes": 75428,
@@ -44431,7 +44431,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Art/taiwan-public-art.md",
+          "translatedFrom": "Art/公共藝術.md",
+          "sourceCommitSha": "d9ccab00a3",
+          "sourceContentHash": "sha256:ca7d305b697e0208",
+          "sourceBodyHash": "sha256:cf34e01498525cb4",
+          "translatedAt": "2026-12-12T00:02:19.375785+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 55,
+          "bytes": 85439,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
