@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T11:05:53+08:00",
-    "zhCommitHead": "67a5bf566f",
+    "lastUpdated": "2026-12-12T11:09:32+08:00",
+    "zhCommitHead": "3e91e5448f",
     "totalZh": 1237,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1237,
-        "fresh": 1206,
+        "fresh": 1207,
         "stale": 7,
         "metadata_stale": 3,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "hi": {
@@ -7094,8 +7094,8 @@
           "sourceContentHash": "sha256:36d4c7fa9627c9d9",
           "sourceBodyHash": "sha256:a5a74f34ed409b98",
           "translatedAt": "2026-12-12T05:00:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3e91e544",
+          "translationLastModified": "2026-12-12T11:05:54+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 54311,
@@ -19785,8 +19785,8 @@
           "sourceContentHash": "sha256:6146fbbdaf4d5e40",
           "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
           "translatedAt": "2026-12-12T01:58:05.153693+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3e91e544",
+          "translationLastModified": "2026-12-12T11:05:54+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 70523,
@@ -22535,8 +22535,8 @@
           "sourceContentHash": "sha256:0ec65a464dbd930b",
           "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
           "translatedAt": "2026-12-12T01:17:52.110430+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3e91e544",
+          "translationLastModified": "2026-12-12T11:05:54+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 72500,
@@ -27853,7 +27853,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Technology/ai-privacy-and-personal-data.md",
+          "translatedFrom": "Technology/AI隱私與個資.md",
+          "sourceCommitSha": "b976322a23",
+          "sourceContentHash": "sha256:958855c23981637a",
+          "sourceBodyHash": "sha256:f258299135c7883b",
+          "translatedAt": "2026-12-12T05:00:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 26408,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
