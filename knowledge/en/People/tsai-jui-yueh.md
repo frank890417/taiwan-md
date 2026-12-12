@@ -14,7 +14,7 @@ tags:
 subcategory: '藝術與設計'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-08-28
+lastVerified: 2026-08-19
 lastHumanReview: false
 rationale:
   why_this_hook: 'Frames the artistic and political life of Tsai Jui-yueh through the contrast between the studio, the cell, and the fire.'
@@ -70,7 +70,7 @@ The value of this building does not come only from who once lived in it. Archive
 
 ![The building of the Tsai Jui-yueh Dance Institute](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)[^13]
 
-_Image 2: The building of the Tsai Jui-yueh Dance Institute. Photo: Lin Kao-chih, licensed CC BY-SA 4.0. License and file description: Wikimedia Commons file page. Unmodified._
+_Image 2: The building of the Tsai Jui-yueh Dance Institute. Photo: Lin Kao-chih, licensed CC BY-SA 4.0. Original image: [Wikimedia Commons original](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). License and file description: Wikimedia Commons file page. Unmodified._
 
 [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 
