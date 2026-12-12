@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T12:58:16+08:00",
-    "zhCommitHead": "8b94ffee48",
+    "lastUpdated": "2026-12-12T13:00:48+08:00",
+    "zhCommitHead": "a03ad8e466",
     "totalZh": 1240,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1240,
-        "fresh": 1204,
+        "fresh": 1205,
         "stale": 10,
         "metadata_stale": 7,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "ja": {
@@ -23224,8 +23224,8 @@
           "sourceContentHash": "sha256:ba8d41a209e9576c",
           "sourceBodyHash": "sha256:aad61c3c43db393f",
           "translatedAt": "2026-12-12T05:00:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a03ad8e4",
+          "translationLastModified": "2026-12-12T12:58:16+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 24276,
@@ -26072,8 +26072,8 @@
           "sourceContentHash": "sha256:aea1a21e6056ca8a",
           "sourceBodyHash": "sha256:2281cf4e1a282c74",
           "translatedAt": "2026-12-12T05:00:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a03ad8e4",
+          "translationLastModified": "2026-12-12T12:58:16+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 24313,
@@ -66864,7 +66864,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/2014-taipei-metro-stabbing.md",
+          "translatedFrom": "Society/2014台北捷運隨機殺人事件.md",
+          "sourceCommitSha": "68b4858027",
+          "sourceContentHash": "sha256:eb7930535986608d",
+          "sourceBodyHash": "sha256:530bd79f76319e78",
+          "translatedAt": "2026-12-12T05:00:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 19529,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -146164,8 +146177,8 @@
           "sourceContentHash": "sha256:8dbc4fa99f8eeb68",
           "sourceBodyHash": "sha256:553709de720034eb",
           "translatedAt": "2026-12-12T05:00:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a03ad8e4",
+          "translationLastModified": "2026-12-12T12:58:16+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 23785,
@@ -225778,8 +225791,8 @@
           "sourceContentHash": "sha256:db839f92e529ff89",
           "sourceBodyHash": "sha256:c4bebd764d922630",
           "translatedAt": "2026-12-12T05:00:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a03ad8e4",
+          "translationLastModified": "2026-12-12T12:58:16+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 26868,
