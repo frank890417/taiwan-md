@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T21:39:54+08:00",
-    "zhCommitHead": "97c9dd9309",
+    "lastUpdated": "2026-12-12T21:47:11+08:00",
+    "zhCommitHead": "3dfd1a529f",
     "totalZh": 1241,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1241,
-        "fresh": 1211,
+        "fresh": 1212,
         "stale": 15,
         "metadata_stale": 7,
-        "missing": 8,
+        "missing": 7,
         "orphan": 0
       },
       "fr": {
@@ -31617,8 +31617,8 @@
           "sourceContentHash": "sha256:040f2785a0ba186c",
           "sourceBodyHash": "sha256:e277ffd533540e06",
           "translatedAt": "2026-12-12T12:09:06.320701+00:00",
-          "translationLastCommit": "0934bb0a",
-          "translationLastModified": "2026-07-18T00:38:00+08:00",
+          "translationLastCommit": "3dfd1a52",
+          "translationLastModified": "2026-12-12T21:39:55+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 9494,
@@ -76063,8 +76063,8 @@
           "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
           "translatedAt": "2026-12-12T13:37:20.265811+00:00",
-          "translationLastCommit": "b67a8875",
-          "translationLastModified": "2026-11-18T19:08:00+08:00",
+          "translationLastCommit": "3dfd1a52",
+          "translationLastModified": "2026-12-12T21:39:55+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 41392,
@@ -85197,8 +85197,8 @@
           "sourceContentHash": "sha256:ea7d1f5793d38859",
           "sourceBodyHash": "sha256:1f5fa946c0f4b87f",
           "translatedAt": "2026-12-12T12:20:23.635178+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3dfd1a52",
+          "translationLastModified": "2026-12-12T21:39:55+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 56943,
@@ -85223,7 +85223,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Society/law-as-code.md",
+          "translatedFrom": "Society/把法律當程式碼.md",
+          "sourceCommitSha": "8c0cb60094",
+          "sourceContentHash": "sha256:ea7d1f5793d38859",
+          "sourceBodyHash": "sha256:1f5fa946c0f4b87f",
+          "translatedAt": "2026-12-12T13:38:51.247763+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 59352,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"

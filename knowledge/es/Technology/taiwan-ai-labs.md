@@ -1,36 +1,34 @@
 ---
 title: 'Laboratorio de Inteligencia Artificial de Taiwán (Taiwan AI Labs)'
-description: 'Organización de investigación en IA sin fines de lucro fundada en marzo de 2017 por Du Yijin, conocido como el "padre de PTT". Modelos de código abierto: TAIDE (modelo de lenguaje grande en chino tradicional), TAME, FedGPT, con un corpus de más de 60 mil millones de tokens en chino tradicional. Enfoque en medicina inteligente y defensa contra la guerra cognitiva. App de distanciamiento social para COVID (Bluetooth descentralizado).'
+description: 'Fundada en marzo de 2017 por Ethan Tu, «padre de PTT», como una institución de investigación de IA sin ánimo de lucro. Junto con su socio estratégico Yating Intelligence, desarrolló el modelo de lenguaje empresarial FedGPT, entrenado con un corpus de más de 60 mil millones de tokens en chino tradicional. Se centra en la medicina inteligente y la defensa contra la guerra cognitiva. Aplicación de distanciamiento social para COVID (Bluetooth descentralizado).'
 date: 2026-03-19
-author: 'idlccp02'
 category: 'Technology'
-subcategory: '人工智慧'
 tags:
   [
-    'inteligencia artificial',
-    'medicina inteligente',
-    'Du Yijin',
-    'innovación tecnológica',
-    'defensa contra la guerra de información',
-    'TAIDE',
+    'Inteligencia artificial',
+    'Medicina inteligente',
+    'Ethan Tu',
+    'Innovación tecnológica',
+    'Defensa contra la guerra de información',
+    'FedGPT',
     'PTT',
   ]
-readingTime: 8
+subcategory: '人工智慧'
+author: 'idlccp02'
+featured: true
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: true
+readingTime: 8
 translatedFrom: 'Technology/台灣人工智慧實驗室.md'
-sourceCommitSha: 'c8e5ac9e'
-sourceContentHash: 'sha256:905a736099878754'
-sourceBodyHash: 'sha256:f134440a7453a1a5'
-translatedAt: '2026-05-22T05:08:47+08:00'
+sourceCommitSha: 'e3d1865a43'
+sourceContentHash: 'sha256:040f2785a0ba186c'
+sourceBodyHash: 'sha256:e277ffd533540e06'
+translatedAt: '2026-12-12T12:12:20.083501+00:00'
 ---
 
 # Laboratorio de Inteligencia Artificial de Taiwán (Taiwan AI Labs)
 
-> **Resumen en 30 segundos:** El Laboratorio de Inteligencia Artificial de Taiwán fue fundado en marzo de 2017 por Du Yijin, conocido como el "padre de PTT", siendo la primera organización de investigación en IA sin fines de lucro de Asia.[^1] Antecedentes de Du Yijin: en 1995, durante su segundo año universitario, creó PTT desde su residencia estudiantil con una computadora 486; en 2006 se incorporó a Microsoft; en 2012 ingresó al departamento de inteligencia artificial de Microsoft (la descripción del cargo en la región Asia-Pacífico se indica como P0⚠️).[^2] Modelos de lenguaje de código abierto: **TAIDE** (modelo de lenguaje grande en chino tradicional), **TAME**, **FedGPT** a nivel de alianza, con un corpus de más de 60 mil millones de tokens en chino tradicional.[^3] Áreas principales: medicina inteligente, defensa contra la guerra cognitiva, App de distanciamiento social para COVID-19 (Bluetooth descentralizado).[^4]
-
----
+> **Resumen en 30 segundos:** Taiwan AI Labs fue fundado en marzo de 2017 por Du Yijin, «padre de PTT», convirtiéndose en la primera institución de investigación de IA sin fines de lucro de Asia.[^1] Trayectoria de Du Yijin: en 1995, durante su segundo año de universidad, creó PTT en una computadora 486 desde su dormitorio; se unió a Microsoft en 2006 e ingresó a la división de inteligencia artificial de Microsoft en 2012 (véase P0⚠️ para la descripción del cargo en Asia-Pacífico).[^2] Modelo de lenguaje: en colaboración con el socio estratégico Yating Intelligence, desarrolló el **FedGPT** de nivel empresarial, entrenado con un corpus de más de 60 000 millones de tokens en chino tradicional.[^3] Áreas principales: medicina inteligente, defensa contra la guerra cognitiva, aplicación de distanciamiento social para COVID-19 (Bluetooth descentralizado).[^4]
 
 ## Contexto de fundación y filosofía central
 
@@ -60,11 +58,9 @@ Taiwán es considerada una de las regiones más gravemente afectadas por ataques
 
 ---
 
-## Modelos de lenguaje de código abierto: TAIDE, TAME, FedGPT
+## Modelo de lenguaje en chino tradicional: FedGPT
 
-Taiwan AI Labs lanzó tres modelos de código abierto relacionados con el chino tradicional[^3]: **TAIDE** (Trustworthy AI Dialogue Engine) es un modelo de lenguaje grande en chino tradicional, con un corpus de entrenamiento de más de 60 mil millones de tokens en chino tradicional; **TAME** es otro modelo de código abierto, cuyos usos específicos se detallan en la documentación oficial; **FedGPT** es un modelo de lenguaje a nivel de aprendizaje federado, que enfatiza una arquitectura de privacidad de datos. Los tres modelos abordan conjuntamente el problema de la proporción extremadamente baja de corpus en chino tradicional dentro de los datos de entrenamiento de IA a nivel global, y la dificultad estructural de evitar las presuposiciones basadas en perspectivas del chino simplificado.
-
----
+Taiwan AI Labs, junto con su socio estratégico Yating Intelligence, desarrolló el modelo de lenguaje empresarial **FedGPT**; según su sitio web oficial, este se entrenó con tecnología LLM desarrollada localmente en Taiwán y un corpus de chino tradicional de más de 60 mil millones de tokens, de modo que las respuestas se basan en la base de conocimientos interna de la organización y, mediante el aprendizaje federado, los secretos comerciales y la privacidad de los clientes permanecen dentro de la organización.[^3] Du Yijin también presentó en la primera Exposición de Competitividad Nacional en Inteligencia Artificial de Estados Unidos (AI Expo for National Competitiveness) los modelos de lenguaje de código abierto desarrollados localmente en Taiwán, TAIDE y TAME, donde TAIDE es un proyecto del Consejo Nacional de Ciencia y Tecnología (véase 〈[TAIDE](/technology/TAIDE)〉). Estos modelos abordan conjuntamente el problema de la proporción extremadamente baja de corpus en chino tradicional en los datos de entrenamiento de IA a nivel mundial y la dificultad estructural de evitar los supuestos de perspectiva del chino simplificado.
 
 ## Práctica de prevención de epidemias COVID-19
 
@@ -84,16 +80,16 @@ Durante la pandemia a partir de 2020, Taiwan AI Labs colaboró con el gobierno p
 
 ## Referencias
 
-[^1]: [Taiwan AI Labs: Acerca de nosotros](https://ailabs.tw/zh/關於我們/) — Confirma la fundación por Du Yijin en marzo de 2017 y su posición como la primera organización de investigación en IA sin fines de lucro de Asia.
-
-[^2]: [Wikipedia: Du Yijin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirma la creación de PTT en 1995 desde su residencia estudiantil con una computadora 486 durante su segundo año universitario; ingreso a Microsoft en 2006; ingreso al departamento de inteligencia artificial de Microsoft en 2012 (la descripción exacta del cargo como "director de investigación para Asia-Pacífico" presenta discrepancias P0⚠️).
-
-[^3]: [Verse: Entrevista exclusiva con Du Yijin (TAIDE/TAME/FedGPT)](https://www.verse.com.tw/article/my-way-ethan-tu) — Confirma los nombres de los modelos de código abierto TAIDE/TAME/FedGPT; el corpus de TAIDE supera los 60 mil millones de tokens en chino tradicional.
-
-[^4]: [Centro de Control de Enfermedades del Ministerio de Salud y Bienestar: Descripción de la App de Distanciamiento Social de Taiwán](https://www.cdc.gov.tw/) — Confirma que la App de Distanciamiento Social para COVID-19 utiliza tecnología Bluetooth descentralizada y no recopila datos de ubicación GPS.
-
-[^5]: [BNext: Du Yijin regresa a Taiwán para fundar un laboratorio de IA](https://www.bnext.com.tw/article/44267/founder-of-ptt-ethan-tu-back-to-taiwan-to-establish-an-ai-lab) — Reportaje sobre el contexto y la motivación de Du Yijin para regresar a Taiwán y fundar Taiwan AI Labs.
-
 ---
 
-_Este artículo fue escrito por el colaborador de la comunidad @idlccp02, actualizado el 2026-05-07 con resultados de verificación de hechos P0 complementarios (TAIDE/TAME/FedGPT/60 mil millones de tokens; cargo de Du Yijin en Microsoft con matización)._
+_Este artículo fue escrito por el contribuidor de la comunidad @idlccp02, actualizado el 2026-05-07 para complementar los resultados de la verificación de hechos P0 (salvedad sobre el cargo de Du Yijin en Microsoft)._
+
+[^1]: [Taiwan AI Labs: Acerca de nosotros](https://ailabs.tw/zh/關於我們/) — Confirma que Du Yijin lo fundó en marzo de 2017, posicionándolo como la primera institución de investigación de IA sin fines de lucro en Asia.
+
+[^2]: [Wikipedia: Du Yijin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirma que en 1995, en su segundo año de universidad, creó PTT con una computadora 486 en el dormitorio; ingresó a Microsoft en 2006; ingresó al departamento de inteligencia artificial de Microsoft en 2012 (el título exacto 'Director de Investigación de Asia-Pacífico' tiene diferencias en la descripción P0⚠️).
+
+[^3]: [Laboratorio de Inteligencia Artificial de Taiwán: Acerca de nosotros](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — El hito del sitio web oficial registra que FedGPT fue entrenado con un corpus de chino tradicional de más de 60 mil millones de tokens, desarrollado por el socio estratégico Yating Intelligence, y que Du Yijin compartió en la AI Expo de EE. UU. los modelos de lenguaje de código abierto desarrollados por Taiwán, TAIDE y TAME.
+
+[^4]: [Ministerio de Salud y Bienestar, Centro de Control de Enfermedades: Explicación de la App de Distanciamiento Social de Taiwán](https://www.cdc.gov.tw/) — Confirma que la App de distanciamiento social para COVID-19 adopta tecnología Bluetooth descentralizada y no recopila ubicación GPS.
+
+[^5]: [BNext: Du Yijin regresa a Taiwán para fundar AI Lab](https://www.bnext.com.tw/article/44267/founder-of-ptt-ethan-tu-back-to-taiwan-to-establish-an-ai-lab) — Reportaje sobre el trasfondo y la motivación del regreso de Du Yijin a Taiwán para fundar Taiwan AI Labs.

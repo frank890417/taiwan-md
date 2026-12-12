@@ -43,10 +43,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/醫療法.md'
-sourceCommitSha: 'f968b88fb5'
-sourceContentHash: 'sha256:65167019e1cc608b'
-sourceBodyHash: 'sha256:3559546ba11e55b0'
-translatedAt: '2026-12-04T21:38:04.727025+00:00'
+sourceCommitSha: '4d313dbbaa'
+sourceContentHash: 'sha256:1baad3152ab15d23'
+sourceBodyHash: 'sha256:a23b59edb8a28a66'
+translatedAt: '2026-12-12T12:37:21.322772+00:00'
 ---
 
 > **Resumen en 30 segundos**: La Ley de Medicina no regula al médico como individuo (eso corresponde a la Ley de Médicos de 1943), ni las prestaciones del Seguro Nacional de Salud (que corresponden a la Ley del Seguro Nacional de Salud de 1994); regula cómo existen las **instituciones, clínicas y personas jurídicas médicas**, cómo publican anuncios y cómo gestionan disputas. El texto completo de 91 artículos se publicó en 1986; en 2004 se realizó una gran reforma a 123 artículos para introducir el sistema de «personas jurídicas médicas»; en 2017 se modificó el artículo 82 para cambiar la responsabilidad penal médica a un «doble requisito»; y en mayo de 2026, se incluirá la relación enfermero-paciente en la ley. Sin embargo, tras cuarenta años, la realidad que enfrenta el objetivo del Artículo 1 de «promover el desarrollo saludable de la industria médica» es que el 83 % de los hospitales y el 74 % de las camas pertenecen al sector privado; la tasa de abandono de médicos de urgencias es dos o tres veces superior a la de Estados Unidos, y tras una ola de renuncias masivas de enfermeros que llevó al sistema al borde del colapso, el Legislativo finalmente incluyó la relación enfermero-paciente en la ley.
@@ -332,17 +332,17 @@ En 2019, la influencer Li Ke Tai Tai subió a YouTube un vídeo de _unboxing_ de
 
 Sin embargo, los recursos de ejecución nunca logran alcanzar el volumen de infracciones. En un reportaje especial sobre la distribución del personal médico, _The Reporter_ señaló que en tres años se han creado aproximadamente 300 nuevas clínicas privadas en todo Taiwán[^58], lo que significa que la velocidad de expansión del mercado de la medicina estética supera con creces la capacidad de inspección disponible. Las plataformas digitales como Instagram, Threads, Douyin y Xiaohongshu generan constantemente nuevas variantes publicitarias. Aunque el Ministerio de Salud y Bienestar ha actualizado en varias ocasiones (en 2017 y 2021) las regulaciones sobre la «provisión de información médica a través de Internet», en esta carrera entre la ley y el mercado, la legislación siempre va a la zaga.
 
-## La doble vía de la atención médica en zonas rurales: un médico para 508 personas frente a uno para 10,000
+## La dualidad de la atención médica en las zonas rurales: un médico para 508 personas frente a uno para 10,000
 
-El artículo 1, inciso 2 de la Ley de Medicina establece la «distribución razonable de los recursos médicos». Sin embargo, la situación real de dicha distribución se refleja en las siguientes cifras:
+El Artículo 1 de la Ley de Medicina establece como objetivo legislativo la «distribución racional de los recursos médicos». La situación real de dicha distribución se refleja en las siguientes cifras:
 
-En promedio, a nivel nacional, cada médico atiende a 508 personas. No obstante, en algunos municipios rurales (como Fuxing en Changhua, Jinsha o Jinning en Kinmen), cada médico atiende a más de 10,000 personas[^59]. La brecha es de **aproximadamente 20 veces**.
+A nivel nacional, cada médico atiende a una media de 508 personas. Sin embargo, en algunos municipios rurales (como Fuxing en Changhua, o Jinsha y Jinning en Kinmen), cada médico atiende a más de 10,000 personas[^59]. La brecha es de **aproximadamente 20 veces**.
 
 Cifras aún más extremas: los municipios de Shitan en Miaoli, Dapu en Chiayi y Wuqiu en Kinmen son tres localidades que **no cuentan con ningún médico** residente[^59]. Además, otros 9 municipios disponen de un solo médico.
 
-¿Cómo se compensa la falta de atención médica en las zonas rurales? El Ministerio de Salud y Bienestar impulsa el «Plan para mejorar la eficiencia de los pagos médicos en regiones montañosas e islas remotas» (IDS): servicios médicos itinerantes, clínicas en puntos fijos, consultas especializadas, un modelo de bases para aeronaves en islas remotas y un centro de revisión para traslados aéreos. A esto se suma el Programa de Médicos con Financiamiento Público, que ha reclutado un total de 1,250 médicos entre 2016 y 2025; hasta 2022, ya se habían reclutado 758[^59].
+¿Cómo se compensa la falta de atención médica en las zonas rurales? El Ministerio de Salud y Bienestar impulsa el «Plan para mejorar la eficiencia de los pagos médicos en regiones montañosas e islas periféricas» (IDS): servicios médicos itinerantes, clínicas en puntos fijos, consultas especializadas, un modelo de base para aeronaves en islas periféricas y un centro de revisión para traslados aéreos. A esto se suma el programa de médicos financiados con fondos públicos, que ha reclutado a 1,250 médicos entre 2016 y 2025; hasta 2022, ya se habían reclutado 758[^59].
 
-Sin embargo, la insuficiencia de estos recursos se manifiesta en la tasa de mortalidad infantil. Una investigación de _The Reporter_ en 2018 reveló que Taitung, Pingtung y el sur de Hualien son las tres zonas con mayor mortalidad infantil en Taiwán[^60], lo que demuestra que la falta de recursos médicos impacta directamente en la población más vulnerable.
+No obstante, la insuficiencia de estos recursos se manifiesta en la tasa de mortalidad infantil. Una investigación de _The Reporter_ en 2018 reveló que Taitung, Pingtung y el sur de Hualien son las tres zonas con mayor mortalidad infantil en Taiwán[^60], lo que demuestra que la escasez de recursos médicos afecta directamente a la población más vulnerable.
 
 ## Una tensión que persiste tras cuarenta años sin resolverse
 
