@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T16:38:15+08:00",
-    "zhCommitHead": "b8e5af809f",
+    "lastUpdated": "2026-12-12T16:41:18+08:00",
+    "zhCommitHead": "691d2e0ec9",
     "totalZh": 1240,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1240,
-        "fresh": 1159,
+        "fresh": 1160,
         "stale": 33,
         "metadata_stale": 37,
-        "missing": 11,
+        "missing": 10,
         "orphan": 0
       }
     },
@@ -23499,8 +23499,8 @@
           "sourceContentHash": "sha256:e902587a65db0131",
           "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
           "translatedAt": "2026-12-12T05:00:52+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "691d2e0e",
+          "translationLastModified": "2026-12-12T16:38:16+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 39803,
@@ -215162,8 +215162,8 @@
           "sourceContentHash": "sha256:fb28ff1f1db9fb81",
           "sourceBodyHash": "sha256:39e9198e41b4609b",
           "translatedAt": "2026-12-12T05:00:52+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "691d2e0e",
+          "translationLastModified": "2026-12-12T16:38:16+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 49350,
@@ -220170,7 +220170,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Geography/dali-old-street.md",
+          "translatedFrom": "Geography/大里杙老街.md",
+          "sourceCommitSha": "192c6bcb06",
+          "sourceContentHash": "sha256:4103a5fdb694421e",
+          "sourceBodyHash": "sha256:e3941d6c33822e36",
+          "translatedAt": "2026-12-12T05:00:53+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 28628,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -224422,8 +224435,8 @@
           "sourceContentHash": "sha256:df4ff980ac1cbc66",
           "sourceBodyHash": "sha256:5ea96ab05e16a9fb",
           "translatedAt": "2026-12-12T06:48:49.037093+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "691d2e0e",
+          "translationLastModified": "2026-12-12T16:38:16+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 62606,
