@@ -3,9 +3,9 @@ title: 'SPORE-HARVEST-PIPELINE'
 description: '孢子回聲收割產線 v3.0 audience flywheel — metrics + reply content + 5-bucket factual challenge classifier + reader-driven EVOLVE trigger + reply draft + observer-gate ship + Chrome MCP execCommand pattern。核心哲學：人本 + 正確性 + 正直 + 透明度 + 誠懇'
 type: 'factory-canonical'
 status: 'canonical'
-current_version: 'v3.4'
-last_updated: 2026-12-04
-last_session: '2026-12-04 Threads 讀者貼文進化（讀者在自己帳號提到我們：不回但要讀，用語線索轉進用語班的 §讀者現場）'
+current_version: 'v3.5'
+last_updated: 2026-12-13
+last_session: '2026-12-13 self-evolve-weekly（Pitfall 2 拆成讀／發兩半：X 回覆讀得到已五班實測；Pitfall 6 補計數在讀者 permalink 失效時改驗回覆本身）'
 sister_docs:
   - 'SPORE-PIPELINE.md'
   - 'SPORE-WRITING.md'
@@ -439,11 +439,10 @@ javascript_tool: |
 - 5/27 @arvin723 reply 中「83 歲」「45 年」 被 computer.type 吞成「歲」「年」
 - **Fix**: Use `document.execCommand('insertText', false, text)` instead — Threads contenteditable 是 Lexical / Slate editor，computer.type 經由 IME 攔截被處理掉 ASCII 數字 + 空格
 
-**Pitfall 2: X 不支援 reply via Chrome MCP**
+**Pitfall 2: X 回覆「讀」得到、「發」沒驗過**（2026-12-13 self-evolve 拆成兩半）
 
-- X conversation lazy-load 不把 replies 推進 DOM，scroll 也不觸發
-- `[data-testid="cellInnerDiv"]` 只 query 到 main tweet 一條
-- **Fix**: X reply 必須手動 post（Threads OK，X skip）
+- **讀（已不成立）**：原文寫「X conversation lazy-load 不把 replies 推進 DOM，`[data-testid="cellInnerDiv"]` 只 query 到 main tweet 一條」。12-06、12-07、12-08、12-10、12-11 五班 spore-harvest-am 都讀到回覆全文：**捲動約 1500 像素、等 3 秒，`article` 第二則起就是回覆**；登出視角的 X 頁也直接列出回覆。讀取半邊照這個做，不要再寫「X 讀不到留言」
+- **發（仍未驗）**：用 Chrome MCP 在 X 送出回覆從沒成功試過。**Fix 不變**：X 回覆由人手動發，Threads 照常；要試自動送出，先在 LESSONS-INBOX 記一筆實驗再動手，並照 Pitfall 6 驗 canonical URL
 
 **Pitfall 3: 個別字元 typo（我端，不是 Chrome MCP）**
 
@@ -478,6 +477,7 @@ javascript_tool: |
   //   after == before → genuine fail, ONE retry max
   //   after >> before+1 → duplicate already shipped, navigate to /replies tab cleanup
   ```
+- **計數判準會在讀者 permalink 上失效**（2026-12-06 spore-harvest-am，vc=1）：在讀者留言自己的 permalink 回覆（原本沒有回覆）時，送出前後 `[data-pressable-container]` 都是 7，因為右側追蹤建議也掛同一個屬性，清單又會虛擬化。計數不動不代表沒送出。這時照上面那條鐵律，驗證對象改成**回覆本身**：截圖看到「已發佈」、該留言的回覆數從 0 變 1，再捲動讀到自己那則的 shortcode 與全文逐字相符，才算成功；不靠計數決定要不要重試
 - **Hard rule**: max **1 retry** per ship attempt。第二次失敗 → screenshot + LESSONS-INBOX append + escalate observer，不要 silent third retry
 - **Cleanup SOP（已 duplicate）**：navigate 到 `https://www.threads.com/@taiwandotmd/replies` → 找重複 reply → 點「⋯」overflow menu →「刪除」→ 確認 dialog 點「刪除」→ profile `/replies` tab 重新 sweep 驗證只剩一筆
 
@@ -1661,6 +1661,8 @@ _執行責任：AI 主責 Step 1-5 + 7-8；人類主責 Step 6（回覆留言）
 _每次執行留 log 到 `docs/factory/SPORE-HARVESTS/{N}-{slug}-{date}.md`_
 
 _v2.0 | 2026-05-11 cranky-newton — Spine restoration 對齊 REWRITE v5.0 + MAINTAINER v2.0：頂部加 ASCII spine（D+1 → D+7 cadence + 6h decision gate + Reach×Accuracy trigger + atomic batch log SSOT 顯化）+ Hard Gate Inventory 集中 table（9 gates）+ Top 5 最常忘 step + 跨檔案職責分工 standalone table（明確跟 SPORE-PIPELINE / VERIFY / FACTCHECK / DATA-REFRESH 分工 + atomic batch log 寫入路徑強化）。觸發：[reports/pipelines-audit-2026-05-11.md](../../reports/pipelines-audit-2026-05-11.md) Tier A.2 SPORE family audit。D+1-D+7 prose body 不動（已健康，5/8 Phase 6 SSOT cleanup 保留）。_
+
+_v3.5 | 2026-12-13 twmd-self-evolve-weekly — Pitfall 2 拆成讀／發兩半：「X 回覆不進 DOM」被 12-06〜12-11 五班 harvest 實測推翻（捲動約 1500 像素、等 3 秒，`article` 第二則起就是回覆；登出視角也列得出），讀取照新寫法做；自動送出 X 回覆仍沒驗過，維持人手發。Pitfall 6 補一條：在讀者留言自己的 permalink 回覆時計數不會動（側欄同屬性＋虛擬化，12-06 實例 vc=1），改驗回覆本身。交接從 12-06 起指名本席位，傳了七天。_
 
 _v3.4 | 2026-12-04 Threads 讀者貼文進化 — §動態頁加「提及了你」那一列的處置：不回，但要打開讀，照內容轉給用語班（`terminology-gap.md` §讀者現場）、A／C 桶或 B 桶。觸發是 @66.koreantranslator 11-03 介紹用語保存計畫的貼文：收成班 11-04 看到、用語班 11-05 回報 Threads 看不到，十九個詞在兩班之間掉了一個月。_
 
