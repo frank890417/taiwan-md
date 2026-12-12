@@ -45,7 +45,7 @@ Các di dân sớm phải đối mặt với rắn độc thú dữ, dịch bệ
 
 Là di sản văn hóa quốc gia đầu tiên tại Đài Loan được chỉ định là "Phong tục quan trọng", Lễ hội Trung Nguyên Kê Long bảo tồn nguyên vẹn toàn bộ nghi thức từ đêm "Mở đèn" (Khai Đăng Dạ) vào ngày 29 tháng 6 âm lịch đến "Đóng cửa hòm" (Quan Hầm Môn) vào ngày 1 tháng 8 âm lịch [^2].
 
-Điểm转折 (chuyển biến) quan trọng nhất của lễ hội nằm ở "Luân Lưu theo Họ". Trước đây tại Keelung, do ma sát về thương mại, đất đai và tín ngưỡng, xung đột漳-Quán diễn ra liên tục. Sau năm 1855, hai bên thỏa thuận thay thế khái niệm nguyên quán (như Trương, Liêu, Giản, v.v.) bằng việc luân phiên tổ chức Phổ Độ. Cơ chế cạnh tranh này biến bạo lực có thể bùng phát thành cuộc cạnh tranh về quy mô và biểu diễn đội ngũ (trấn đầu) trước "Chủ Phổ Đàn".
+Bước ngoặt quan trọng nhất của lễ hội nằm ở "Luân Lưu theo Họ". Trước đây tại Keelung, do ma sát về thương mại, đất đai và tín ngưỡng, xung đột Chương-Tuyền diễn ra liên tục. Sau năm 1855, hai bên thỏa thuận thay thế khái niệm nguyên quán (như Trương, Liêu, Giản, v.v.) bằng việc luân phiên tổ chức Phổ Độ. Cơ chế cạnh tranh này biến bạo lực có thể bùng phát thành cuộc cạnh tranh về quy mô và biểu diễn đội ngũ (trấn đầu) trước "Chủ Phổ Đàn".
 
 > "Thay thế việc đánh nhau đến vỡ đầu bằng việc thi đấu nghi lễ" — câu nói lưu truyền hàng trăm năm này, cho thấy trí tuệ của người dân Keelung trong việc dùng nghệ thuật văn hóa để hóa giải hận thù sắc tộc [^3].
 
@@ -53,7 +53,7 @@ Là di sản văn hóa quốc gia đầu tiên tại Đài Loan được chỉ �
 
 Nếu lễ hội tại Keelung là sự hòa giải sắc tộc theo chiều ngang, thì "Cướp Cô" (Qiang Gu) tại Tou-Cheng (Yilan) và Heng-Chun (Pingtung) là bản ghi chép sinh tồn theo chiều dọc.
 
-Cướp Cô bắt nguồn từ thời Thanh, khi người giàu sau khi Phổ Độ sẽ bố thí đồ tế cho dân nghèo. Để ngăn ngừa thương tích do tranh giành, nó đã演变 (biến thành) một cuộc thi leo "Cô Bồng" (Cô Peng). Tại Tou-Cheng, vận động viên phải leo lên cột Cô (Cô Trụ) bôi đầy bơ động vật dày, cao hơn mười mét, vượt qua đỉnh bồng Cô, rồi leo lên bồng Cô trên đỉnh để lấy "Phong Thuận Kỳ" (Cờ Thuận Gió) [^4].
+Cướp Cô bắt nguồn từ thời Thanh, khi người giàu sau khi Phổ Độ sẽ bố thí đồ tế cho dân nghèo. Để ngăn ngừa thương tích do tranh giành, nó đã biến thành một cuộc thi leo "Cô Bồng" (Cô Peng). Tại Tou-Cheng, vận động viên phải leo lên cột Cô (Cô Trụ) bôi đầy bơ động vật dày, cao hơn mười mét, vượt qua đỉnh bồng Cô, rồi leo lên bồng Cô trên đỉnh để lấy "Phong Thuận Kỳ" (Cờ Thuận Gió) [^4].
 
 Đây không chỉ là thử thách về thể lực, mà còn là sự tôn vinh đối với cuộc sống gian khổ của các tiền nhân. Bơ động vật tượng trưng cho sự khó khăn và trơn trượt của sinh tồn, trong khi Cờ Thuận Gió ở trên cao là thánh vật mà các thuyền chài thời kỳ đầu xem là vật bảo hộ cho hành trình bình an. Tại Heng-Chun, trong 36 cột Cô sẽ giữ lại 4 cột trống để dành cho "anh em tốt" leo, thể hiện vũ trụ quan người và ma cùng chia sẻ, không xâm phạm lẫn nhau [^5].
 

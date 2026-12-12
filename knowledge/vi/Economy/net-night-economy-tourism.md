@@ -27,7 +27,7 @@ sourceBodyHash: 'sha256:401833a7ed0b48dd'
 translatedAt: '2026-12-09T03:21:42.314036+00:00'
 ---
 
-> **Tổng quan 30 giây:** Thương hiệu thời trang nội địa Đài Loan NET (Chủ Phú Trang Phục) bắt nguồn từ "Chợ của các bà nội trợ" (Zhǔfù Shāngchǎng) vào những năm 1960, do người sáng lập Hoàng Đằng Long dẫn dắt chuyển đổi, và đã tồn tại thành công cho đến ngày nay sau khi các gã khổng lồ quốc tế như Uniqlo và Zara xâm nhập thị trường. Điều đáng được ca ngợi nhất của NET không phải là cảm giác thiết kế, mà là trách nhiệm xã hội thầm lặng nhưng sâu sắc của nó — liên tục 15 năm "đóng cửa mua quần áo" cho trẻ em yếu thế. Tuy nhiên, doanh nghiệp luôn低调 này gần đây đã hiếm khi đưa chính phủ ra tòa về tranh chấp quyền sở hữu tại Quảng trường Đông Ngạn Keelung, thể hiện nền tảng thương hiệu "nhẹ nhàng nhưng kiên cường" của mình.
+> **Tổng quan 30 giây:** Thương hiệu thời trang nội địa Đài Loan NET (Chủ Phú Trang Phục) bắt nguồn từ "Chợ của các bà nội trợ" (Zhǔfù Shāngchǎng) vào những năm 1960, do người sáng lập Hoàng Đằng Long dẫn dắt chuyển đổi, và đã tồn tại thành công cho đến ngày nay sau khi các gã khổng lồ quốc tế như Uniqlo và Zara xâm nhập thị trường. Điều đáng được ca ngợi nhất của NET không phải là cảm giác thiết kế, mà là trách nhiệm xã hội thầm lặng nhưng sâu sắc của nó — liên tục 15 năm "đóng cửa mua quần áo" cho trẻ em yếu thế. Tuy nhiên, doanh nghiệp luôn khiêm tốn, kín tiếng này gần đây đã hiếm khi đưa chính phủ ra tòa về tranh chấp quyền sở hữu tại Quảng trường Đông Ngạn Keelung, thể hiện nền tảng thương hiệu "nhẹ nhàng nhưng kiên cường" của mình.
 
 ## Từ nông gia Vân Lâm đến vương quốc may mặc: Sự dũng cảm chuyển mình của Hoàng Đằng Long
 
@@ -51,7 +51,7 @@ Trường hợp nổi tiếng nhất có lẽ là năm 2019. Khi nhà hàng lâu
 
 ### Cửa hàng Dân Sinh, Đài Nam: Sự tái sinh dịu dàng của kiến trúc cũ
 
-Ngoài cửa hàng biểu tượng khu Đông, cửa hàng NET tại đường Dân Sinh, Đài Nam cũng rất tiêu biểu. Nơi đây ban đầu là một kiến trúc cũ mang đậm底蕴 lịch sử. Khi NET入驻, họ đã giữ lại đường nét kiến trúc ban đầu, thông qua sự giao thoa giữa hiện đại và cổ điển, biến không gian thương mại thành một phần của phong cảnh đô thị. Sự kiên trì đối với "cửa hàng mặt phố" này không chỉ nhằm mục đích hiệu suất diện tích, mà còn để xây dựng kết nối hàng ngày với cư dân địa phương. [^21]
+Ngoài cửa hàng biểu tượng khu Đông, cửa hàng NET tại đường Dân Sinh, Đài Nam cũng rất tiêu biểu. Nơi đây ban đầu là một kiến trúc cũ mang đậm chiều sâu lịch sử. Khi NET vào hoạt động, họ đã giữ lại đường nét kiến trúc ban đầu, thông qua sự giao thoa giữa hiện đại và cổ điển, biến không gian thương mại thành một phần của phong cảnh đô thị. Sự kiên trì đối với "cửa hàng mặt phố" này không chỉ nhằm mục đích hiệu suất diện tích, mà còn để xây dựng kết nối hàng ngày với cư dân địa phương. [^21]
 
 ### Cửa hàng Bắc Cầu, Tam Trọng: Ambition của cửa hàng biểu tượng lớn nhất toàn đảo
 
@@ -79,11 +79,11 @@ Vị thế không thể thay thế khác của NET nằm ở chỗ nó là lựa
 
 Trong thị trường thời trang bình dân Đài Loan, NET thường được so sánh với Uniqlo và GU của Nhật Bản.
 
-| Thương hiệu | Sức mạnh cốt lõi                                            | Đặc điểm sản phẩm                                                                                                      |
-| ----------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| **NET**     | Giá trị hiệu năng/giá cả cực cao, kinh doanh địa phương hóa | Dải sản phẩm cực rộng (chính thức,休闲, đồ trẻ em, phụ kiện), kiểu dáng phù hợp với vóc dáng người Đài Loan. [^25]     |
-| **Uniqlo**  | Nghiên cứu vật liệu (Heattech, Airism)                      | Tập trung vào vải chức năng và đồ cơ bản, gần đây tăng cường hợp tác với nhà thiết kế (như dòng U, dòng C). [^31]      |
-| **GU**      | Cảm giác thời trang, trẻ hóa, giá thấp                      | Kiểu dáng táo bạo hơn, thời trang hơn, chất lượng tuy kém hơn Uniqlo một chút nhưng được giới trẻ ưa chuộng hơn. [^32] |
+| Thương hiệu | Sức mạnh cốt lõi                                            | Đặc điểm sản phẩm                                                                                                          |
+| ----------- | ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **NET**     | Giá trị hiệu năng/giá cả cực cao, kinh doanh địa phương hóa | Dải sản phẩm cực rộng (chính thức, thường ngày, đồ trẻ em, phụ kiện), kiểu dáng phù hợp với vóc dáng người Đài Loan. [^25] |
+| **Uniqlo**  | Nghiên cứu vật liệu (Heattech, Airism)                      | Tập trung vào vải chức năng và đồ cơ bản, gần đây tăng cường hợp tác với nhà thiết kế (như dòng U, dòng C). [^31]          |
+| **GU**      | Cảm giác thời trang, trẻ hóa, giá thấp                      | Kiểu dáng táo bạo hơn, thời trang hơn, chất lượng tuy kém hơn Uniqlo một chút nhưng được giới trẻ ưa chuộng hơn. [^32]     |
 
 Ưu thế của NET nằm ở sự linh hoạt của chuỗi cung ứng và sự hiểu biết sâu sắc về thị trường Đài Loan. Khi các thương hiệu quốc tế điều chỉnh giá cả hoặc kiểu dáng do chiến lược thống nhất toàn cầu, NET vẫn duy trì tư thế "thấu hiểu tủ quần áo người Đài Loan nhất". [^33]
 
@@ -97,7 +97,7 @@ Bắt đầu từ năm 2009, người sáng lập NET Hoàng Đằng Long mỗi 
 
 ## Quảng trường Đông Ngạn Keelung: Sự phản công của gã khổng lồ nhẹ nhàng
 
-NET, một doanh nghiệp luôn低调 làm việc thiện, vào đầu năm 2024 đã hiếm khi xuất hiện trên trang nhất báo chí, và theo một cách đầy kịch tính — đối đầu với chính quyền thành phố Keelung. Cốt lõi của tranh chấp nằm ở quyền sở hữu "Quảng trường Đông Ngạn Keelung". NET tuyên bố tầng 2 đến tầng 4 của trung tâm thương mại là do họ đầu tư gần **300 triệu Đài tệ** để xây dựng thêm, nên có quyền sở hữu. Tuy nhiên, chính quyền thành phố Keelung sau khi tái đấu thầu, đã cử người cưỡng chế tiếp quản, dẫn đến một cuộc chiến pháp lý về quyền sở hữu, hợp đồng và ranh giới của quyền lực công. [^3] [^14] Tranh chấp này khiến nhiều người Đài Loan nhìn thấy sự kiên cường của doanh nghiệp nội địa này khi đối mặt với bất công, và cũng khiến tên "Chủ Phú Trang Phục" lần đầu tiên xuất hiện trong tầm nhìn công chúng với tư thế cứng rắn như vậy. [^15] [^16]
+NET, một doanh nghiệp luôn kín tiếng làm việc thiện, vào đầu năm 2024 đã hiếm khi xuất hiện trên trang nhất báo chí, và theo một cách đầy kịch tính — đối đầu với chính quyền thành phố Keelung. Cốt lõi của tranh chấp nằm ở quyền sở hữu "Quảng trường Đông Ngạn Keelung". NET tuyên bố tầng 2 đến tầng 4 của trung tâm thương mại là do họ đầu tư gần **300 triệu Đài tệ** để xây dựng thêm, nên có quyền sở hữu. Tuy nhiên, chính quyền thành phố Keelung sau khi tái đấu thầu, đã cử người cưỡng chế tiếp quản, dẫn đến một cuộc chiến pháp lý về quyền sở hữu, hợp đồng và ranh giới của quyền lực công. [^3] [^14] Tranh chấp này khiến nhiều người Đài Loan nhìn thấy sự kiên cường của doanh nghiệp nội địa này khi đối mặt với bất công, và cũng khiến tên "Chủ Phú Trang Phục" lần đầu tiên xuất hiện trong tầm nhìn công chúng với tư thế cứng rắn như vậy. [^15] [^16]
 
 ---
 
