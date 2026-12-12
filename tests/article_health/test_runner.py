@@ -175,3 +175,27 @@ def test_health_report_as_dict_serializable(tmp_path):
     parsed = json.loads(s)
     assert parsed["summary"]["passed"] is True
     assert len(parsed["results"]) == 1
+
+
+def test_profile_level_enabled_false_is_not_selected(tmp_path):
+    """profile 的 options_overrides.<check>.enabled = false：runner 不選它，結果裡沒有它。
+
+    2026-12-12 之前只有 plugin 自己讀這個開關、讀到就不 yield，runner 照樣列進結果，
+    人看到的是「✅ <check> hard=0 warn=0」——沒量借用了量過沒事的符號（REFLEXES #85）。
+    """
+    from lib.article_health.runner import explain_empty_selection
+
+    registry.reset_registry()
+    _register_synthetic_plugin("test-off", n_violations=1)
+    target = _make_target(tmp_path)
+    cfg = Config(profiles={
+        "full": ProfileConfig(name="full", checks=None),
+        "off": ProfileConfig(name="off", checks=None,
+                             options_overrides={"test-off": {"enabled": False}}),
+    })
+    assert [r.check for r in run_checks(target, cfg, profile_name="full").results] == ["test-off"]
+    report = run_checks(target, cfg, profile_name="off")
+    assert report.results == []
+    msg = explain_empty_selection(target, cfg, cfg.get_profile("off"), "test-off")
+    assert "enabled=false" in msg and "不是量過沒事" in msg
+    registry.reset_registry()

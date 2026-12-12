@@ -58,6 +58,13 @@ def _select_checks(
         cfg = config.get_check_config(mod.CHECK_NAME)
         if not cfg.enabled:
             continue
+        # profile 層的 options_overrides.<check>.enabled = false 也要在這裡排除。
+        # 2026-12-12 前只有 plugin 自己在 check() 開頭讀這個開關、讀到就什麼都不 yield，
+        # 結果 runner 照樣把它列進結果，印出「✅ <check> hard=0 warn=0」——ci-deploy
+        # 全站掃的 log 讀起來像量過、沒事（REFLEXES #85：沒量借用了量過沒事的符號）。
+        # prettier-url-stability 與 law-citation 都走這條；plugin 端的讀取保留當第二道。
+        if _resolve_options(config, profile, mod.CHECK_NAME).get("enabled", True) is False:
+            continue
         selected.append(mod)
     return selected
 
@@ -133,6 +140,11 @@ def explain_empty_selection(
                 f"⊘ check「{check_name}」目前被 config 設成 enabled=false，"
                 "所以沒有跑（真的沒有 check 可跑：check 被 disable）。"
             )
+        if _resolve_options(config, profile, check_name).get("enabled", True) is False:
+            return (
+                f"⊘ check「{check_name}」在 profile「{profile_name}」被設成 enabled=false，"
+                "所以這次沒有跑（不是量過沒事）。要量請換 profile 或直接 --check 不帶 --profile。"
+            )
         return (
             f"⚠️  check「{check_name}」照理該被選中卻沒有出現在結果裡——"
             "不屬於上述任何已知成因，這是異常，麻煩回報。"
@@ -155,7 +167,7 @@ def explain_empty_selection(
             lang_excluded.append(name)
             continue
         cfg = config.get_check_config(name)
-        if not cfg.enabled:
+        if not cfg.enabled or _resolve_options(config, profile, name).get("enabled", True) is False:
             disabled.append(name)
     parts = []
     if lang_excluded:
