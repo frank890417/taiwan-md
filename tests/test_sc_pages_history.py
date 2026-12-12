@@ -76,26 +76,33 @@ def test_flag_is_per_url_and_not_removed(res):
     assert sum(m["pages"]["Culture/痞客邦.md"]["i"]) == 5500  # 只標記，不剔除
 
 
-def test_flag_needs_near_zero_ctr_and_volume(res):
-    dev = [(PIX, "DESKTOP", 2, 2990, 6.0)]  # 點擊率 0.067%，不算
-    m = FP.build_month("2026-12", [_day("2026-12-01", DAY1, dev)], res)
-    assert m["flags"] == []
-    dev = [(PIX, "DESKTOP", 1, 2990, 6.0)]  # 0.033%：一個點擊不該洗掉旗標（pixnet 十一月 127 萬曝光 3 點擊）
-    m = FP.build_month("2026-12", [_day("2026-12-01", DAY1, dev)], res)
-    assert [f["clicks"] for f in m["flags"]] == [1]
-    dev = [(PIX, "DESKTOP", 0, 900, 6.0)]  # 樣本不到 1000
-    m = FP.build_month("2026-12", [_day("2026-12-01", DAY1, dev)], res)
-    assert m["flags"] == []
+def _pix_month(res, page_clicks, page_imp, desktop, mobile=0, dev_clicks=0):
+    rows = [(ZH, 10, 100, 3.0), (PIX, page_clicks, page_imp, 6.0)]
+    dev = [(PIX, "DESKTOP", dev_clicks, desktop, 6.0)]
+    if mobile:
+        dev.append((PIX, "MOBILE", 0, mobile, 6.0))
+    return FP.build_month("2026-12", [_day("2026-12-01", rows, dev)], res)
 
 
-@pytest.mark.parametrize("sample,desktop,clicks,expect", [
-    (1_000_000, 999_000, 3, True),
-    (1_000_000, 940_000, 0, False),  # 桌機不到 95%
-    (2000, 2000, 1, False),  # 0.05% 整：不算
-    (999, 999, 0, False),
+def test_flag_uses_page_row_clicks_not_device_sample(res):
+    # 裝置樣本 0 點擊，但網址本身 3 點擊／3000 曝光（0.1%）：不算（樣本只含看得到查詢的點擊）
+    assert _pix_month(res, 3, 3000, 2990)["flags"] == []
+    # 1 點擊／3000（0.033%）：算——一個點擊不該洗掉旗標（pixnet 十一月 127 萬曝光、1 點擊）
+    assert [f["clicks"] for f in _pix_month(res, 1, 3000, 2990)["flags"]] == [1]
+    assert _pix_month(res, 0, 900, 900)["flags"] == []  # 網址曝光不到 1000
+    assert _pix_month(res, 0, 3000, 400)["flags"] == []  # 裝置樣本不到 500
+    assert _pix_month(res, 0, 3000, 900, mobile=100)["flags"] == []  # 桌機 90%
+
+
+@pytest.mark.parametrize("page_imp,page_clicks,sample,desktop,expect", [
+    (1_000_000, 3, 900_000, 899_000, True),
+    (1_000_000, 0, 900_000, 840_000, False),  # 桌機不到 95%
+    (2000, 1, 2000, 2000, False),  # 0.05% 整：不算
+    (999, 0, 999, 999, False),
+    (5000, 0, 499, 499, False),
 ])
-def test_is_flagged(sample, desktop, clicks, expect):
-    assert FP.is_flagged(sample, desktop, clicks) is expect
+def test_is_flagged(page_imp, page_clicks, sample, desktop, expect):
+    assert FP.is_flagged(page_imp, page_clicks, sample, desktop) is expect
 
 
 def test_rewrite_same_day_replaces_not_adds(tmp_path, res):
@@ -143,3 +150,4 @@ def test_plan_dates(final_end, days, have, refetch, expect):
         assert len(got) == FP.SC_RETENTION_DAYS and got[-1] == final_end
     else:
         assert got == expect
+

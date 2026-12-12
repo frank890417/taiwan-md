@@ -57,17 +57,20 @@ SC_RETENTION_DAYS = 486  # SC 保留約 16 個月
 # 原因未證實（可能是自動化排名查詢）；這裡只標記，數字照收不剔除，讓報表能同時給含／不含兩個版本。
 # 點擊用比率不用「等於 0」：pixnet 十一月 127 萬曝光有 3 個點擊，零點擊規則會整個月漏掉它。
 # 0.05% 約是全站點擊率（0.71%）的十四分之一。
-FLAG_MIN_IMPRESSIONS = 1000
+# 點擊與曝光用網址本身的 page 列（完整）；桌機比例只能用 page×device 列，那是「看得到查詢」
+# 的子集（12-10 只帶到 1,715 點擊裡的 689），拿它算點擊率會把有人點的頁誤標成沒人點。
+FLAG_MIN_IMPRESSIONS = 1000  # 網址本身的曝光
+FLAG_MIN_SAMPLE = 500  # 裝置樣本至少這麼多，桌機比例才可信
 FLAG_DESKTOP_SHARE = 0.95
 FLAG_MAX_CTR = 0.0005
 
 
-def is_flagged(sample_impressions, desktop_impressions, clicks):
-    """desktopNoClick：裝置樣本夠大、桌機 ≥95%、點擊率 <0.05%。sc-query 同一條規則。"""
-    if sample_impressions < FLAG_MIN_IMPRESSIONS:
+def is_flagged(page_impressions, page_clicks, sample_impressions, sample_desktop):
+    """desktopNoClick：網址曝光夠大、點擊率 <0.05%（page 列），桌機 ≥95%（裝置樣本）。sc-query 同一條規則。"""
+    if page_impressions < FLAG_MIN_IMPRESSIONS or sample_impressions < FLAG_MIN_SAMPLE:
         return False
-    return (desktop_impressions / sample_impressions >= FLAG_DESKTOP_SHARE
-            and clicks < sample_impressions * FLAG_MAX_CTR)
+    return (sample_desktop / sample_impressions >= FLAG_DESKTOP_SHARE
+            and page_clicks < page_impressions * FLAG_MAX_CTR)
 
 
 # ── 日帳 ─────────────────────────────────────────────────────────────────────
@@ -172,6 +175,7 @@ def build_month(month: str, days: list[dict], resolver) -> dict:
     dev_by_url: dict[str, dict] = defaultdict(lambda: {"DESKTOP": 0, "MOBILE": 0, "TABLET": 0,
                                                        "clicks": 0, "impressions": 0})
     url_daily: dict[str, list[int]] = {}
+    url_clicks: dict[str, int] = defaultdict(int)
     url_key: dict[str, str] = {}
 
     for di, rec in enumerate(days):
@@ -182,8 +186,9 @@ def build_month(month: str, days: list[dict], resolver) -> dict:
         rows = [tuple(r) for r in rec.get("pages", [])]
         site["pageRowClicks"][di] = sum(r[1] for r in rows)
         site["pageRowImpressions"][di] = sum(r[2] for r in rows)
-        for url, _c, i, _p in rows:
+        for url, c, i, _p in rows:
             url_daily.setdefault(url, [0] * n)[di] += i
+            url_clicks[url] += c
         buckets = rollup_rows(rows, resolver)
         for key, b in buckets.items():
             e = pages.get(key)
@@ -229,7 +234,7 @@ def build_month(month: str, days: list[dict], resolver) -> dict:
     flags = []
     for url, dv in dev_by_url.items():
         imp = dv["impressions"]
-        if url not in url_daily or not is_flagged(imp, dv["DESKTOP"], dv["clicks"]):
+        if url not in url_daily or not is_flagged(sum(url_daily[url]), url_clicks[url], imp, dv["DESKTOP"]):
             continue
         share = dv["DESKTOP"] / imp
         nrm, res = resolver.resolve_url(url)
@@ -241,7 +246,7 @@ def build_month(month: str, days: list[dict], resolver) -> dict:
             "lang": res.lang,
             "rule": "desktopNoClick",
             "impressions": sum(url_daily[url]),
-            "clicks": dv["clicks"],
+            "clicks": url_clicks[url],
             "deviceSampleImpressions": imp,
             "desktopShare": round(share, 3),
             "_url": url,
@@ -263,7 +268,7 @@ def build_month(month: str, days: list[dict], resolver) -> dict:
             "ac/ai": "逐日：#錨點（搜尋結果下的跳轉連結）點擊／曝光。曝光跟正文同框，不要加進 i；點擊不重複，文章點擊＝c＋ac",
             "split": "本月合計按網址種類拆：[點擊, 曝光, 平均排名]；標籤＝語言[/alias|/redirect][/noslash]，'#'＝錨點",
             "site.clicks/impressions": "全站無維度數字（SC 介面頂端那個）；page 列加總另記 pageRow*，兩者不必相等",
-            "flags": "desktopNoClick：單一網址本月裝置樣本 ≥1000 曝光、桌機 ≥95%、點擊率 <0.05%。只標記不剔除；siteDaily.flaggedImpressions＝這些網址的逐日曝光",
+            "flags": "desktopNoClick：單一網址本月 ≥1000 曝光、點擊率 <0.05%（page 列），裝置樣本 ≥500 且桌機 ≥95%。符合規則不等於證實是機器；只標記不剔除。siteDaily.flaggedImpressions＝這些網址的逐日曝光",
         },
         "siteDaily": site,
         "flags": flags,

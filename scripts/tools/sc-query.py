@@ -281,13 +281,23 @@ def flags_for(acc: Acc):
     spec = importlib.util.spec_from_file_location("fetch_sc_pages", TOOLS / "fetch-sc-pages.py")
     fp = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(fp)
+    # 網址本身的點擊／曝光（當期、正文列；有尾斜線與沒尾斜線的歸同一個 path）
+    page_tot = defaultdict(lambda: [0, 0])
+    for vkey, v in acc.variants.items():
+        if vkey == "#":
+            continue
+        t = page_tot[vkey.split("|", 1)[0]]
+        t[0] += v[1]
+        t[1] += v[2]
     out = []
     for path, dv in acc.url_device.items():
         imp = sum(v for k, v in dv.items() if not k.startswith("_"))
-        if fp.is_flagged(imp, dv.get("DESKTOP", 0), dv.get("_clicks", 0)):
-            out.append({"path": path, "deviceSampleImpressions": imp, "clicks": dv.get("_clicks", 0),
+        clicks, page_imp = page_tot.get(path, (0, 0))
+        if fp.is_flagged(page_imp, clicks, imp, dv.get("DESKTOP", 0)):
+            out.append({"path": path, "impressions": page_imp, "clicks": clicks,
+                        "deviceSampleImpressions": imp,
                         "desktopShare": round(dv["DESKTOP"] / imp, 3), "rule": "desktopNoClick"})
-    return sorted(out, key=lambda f: -f["deviceSampleImpressions"])
+    return sorted(out, key=lambda f: -f["impressions"])
 
 
 def build_report(key, resolver, days=30, end=None, source="auto", query_limit=20,
@@ -435,8 +445,8 @@ def render(rep) -> str:
         out.append("")
         out.append(f"   裝置：{dv}（只算看得到查詢的那部分，{rep['deviceSampleImpressions']:,} 曝光）")
     for f in rep["flags"]:
-        out.append(f"   ⚠️ 可疑：{f['path']} 桌機 {f['desktopShare'] * 100:.1f}%、{f['clicks']} 點擊／"
-                   f"樣本 {f['deviceSampleImpressions']:,} 曝光（{f['rule']}；只標記，數字未剔除）")
+        out.append(f"   ⚠️ 可疑：{f['path']} {f['clicks']} 點擊／{f['impressions']:,} 曝光、"
+                   f"桌機 {f['desktopShare'] * 100:.1f}%（{f['rule']}；符合規則不等於證實是機器，數字未剔除）")
     if rep["queries"]:
         cov = rep["queryCoveragePct"]
         out.append("")
