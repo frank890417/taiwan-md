@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T16:43:55+08:00",
-    "zhCommitHead": "8914c826a8",
+    "lastUpdated": "2026-12-12T16:55:41+08:00",
+    "zhCommitHead": "2bb35affde",
     "totalZh": 1240,
     "activeLanguages": [
       "en",
@@ -28,34 +28,34 @@
       },
       "ja": {
         "total_zh": 1240,
-        "fresh": 1210,
+        "fresh": 1211,
         "stale": 9,
         "metadata_stale": 9,
-        "missing": 12,
+        "missing": 11,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1240,
-        "fresh": 1209,
+        "fresh": 1210,
         "stale": 12,
         "metadata_stale": 6,
-        "missing": 13,
+        "missing": 12,
         "orphan": 0
       },
       "es": {
         "total_zh": 1240,
-        "fresh": 1207,
+        "fresh": 1208,
         "stale": 16,
         "metadata_stale": 5,
-        "missing": 12,
+        "missing": 11,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1240,
-        "fresh": 1209,
+        "fresh": 1210,
         "stale": 11,
         "metadata_stale": 6,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       },
       "vi": {
@@ -68,18 +68,18 @@
       },
       "id": {
         "total_zh": 1240,
-        "fresh": 1205,
+        "fresh": 1206,
         "stale": 14,
         "metadata_stale": 9,
-        "missing": 12,
+        "missing": 11,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1240,
-        "fresh": 1213,
+        "fresh": 1214,
         "stale": 10,
         "metadata_stale": 4,
-        "missing": 13,
+        "missing": 12,
         "orphan": 0
       },
       "hi": {
@@ -23429,8 +23429,8 @@
           "sourceContentHash": "sha256:e902587a65db0131",
           "sourceBodyHash": "sha256:fcdcfc7bd0d92635",
           "translatedAt": "2026-12-12T05:00:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2bb35aff",
+          "translationLastModified": "2026-12-12T16:43:55+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 30032,
@@ -215079,8 +215079,8 @@
           "sourceContentHash": "sha256:fb28ff1f1db9fb81",
           "sourceBodyHash": "sha256:39e9198e41b4609b",
           "translatedAt": "2026-12-12T05:00:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2bb35aff",
+          "translationLastModified": "2026-12-12T16:43:55+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 35779,
@@ -220103,8 +220103,8 @@
           "sourceContentHash": "sha256:4103a5fdb694421e",
           "sourceBodyHash": "sha256:e3941d6c33822e36",
           "translatedAt": "2026-12-12T05:00:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2bb35aff",
+          "translationLastModified": "2026-12-12T16:43:55+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 17921,
@@ -220629,25 +220629,103 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Geography/circular-line.md",
+          "translatedFrom": "Geography/北捷環狀線.md",
+          "sourceCommitSha": "0a4bcf5c78",
+          "sourceContentHash": "sha256:ed8e5ace7765ceb9",
+          "sourceBodyHash": "sha256:7d5d2a0a77f4bae8",
+          "translatedAt": "2026-12-12T05:00:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 25764,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Geography/circular-line.md",
+          "translatedFrom": "Geography/北捷環狀線.md",
+          "sourceCommitSha": "0a4bcf5c78",
+          "sourceContentHash": "sha256:ed8e5ace7765ceb9",
+          "sourceBodyHash": "sha256:7d5d2a0a77f4bae8",
+          "translatedAt": "2026-12-12T05:00:43+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 22988,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Geography/circular-line.md",
+          "translatedFrom": "Geography/北捷環狀線.md",
+          "sourceCommitSha": "0a4bcf5c78",
+          "sourceContentHash": "sha256:ed8e5ace7765ceb9",
+          "sourceBodyHash": "sha256:7d5d2a0a77f4bae8",
+          "translatedAt": "2026-12-12T05:00:44+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 26095,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Geography/circular-line.md",
+          "translatedFrom": "Geography/北捷環狀線.md",
+          "sourceCommitSha": "0a4bcf5c78",
+          "sourceContentHash": "sha256:ed8e5ace7765ceb9",
+          "sourceBodyHash": "sha256:7d5d2a0a77f4bae8",
+          "translatedAt": "2026-12-12T05:00:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 25285,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Geography/circular-line.md",
+          "translatedFrom": "Geography/北捷環狀線.md",
+          "sourceCommitSha": "0a4bcf5c78",
+          "sourceContentHash": "sha256:ed8e5ace7765ceb9",
+          "sourceBodyHash": "sha256:7d5d2a0a77f4bae8",
+          "translatedAt": "2026-12-12T05:00:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 27552,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Geography/circular-line.md",
+          "translatedFrom": "Geography/北捷環狀線.md",
+          "sourceCommitSha": "0a4bcf5c78",
+          "sourceContentHash": "sha256:ed8e5ace7765ceb9",
+          "sourceBodyHash": "sha256:7d5d2a0a77f4bae8",
+          "translatedAt": "2026-12-12T05:00:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 26188,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
