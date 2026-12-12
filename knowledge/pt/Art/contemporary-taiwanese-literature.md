@@ -140,7 +140,7 @@ Chen Sihu escreve em chinês sobre Yongjing, Changhua a partir de Berlim; Wu Min
 
 [^7]: Emenda à _Lei de Gestão de Cursinhos_ ("cláusula do professor predador") aprovada em terceira leitura pelo Legislativo Yuan em 26 de maio de 2017
 
-[^8]: [给这个世界上的房思琪们](https://www.biosmonthly.com/article/11494) — _O Jardim do Primeiro Amor de Fang Siqi_ de Lin Yi-han, publicado em 7 de fevereiro de 2017 por Youji Culture, vendas superiores a 300.000 cópias. Veja também:
+[^8]: [給這個世界上的房思琪們](https://www.biosmonthly.com/article/11494) — _O Jardim do Primeiro Amor de Fang Siqi_ de Lin Yi-han, publicado em 7 de fevereiro de 2017 por Youji Culture, vendas superiores a 300.000 cópias. Veja também:
 
 [^9]: Huang Li-chün _Quartos à Beira-Mar_ publicado em 16 de janeiro de 2012 (coletânea de 13 contos), conquistando em cinco anos o Prêmio Literário do China Times, Prêmio Literário do United Daily News (Prêmio de Julgamento + Grande Prêmio) e Prêmio Literário Lin Rung-san
 

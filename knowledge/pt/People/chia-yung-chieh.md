@@ -192,7 +192,7 @@ O que realmente vale a pena lembrar pode ser aquela hora na manhã daquele dia, 
 
 [^15b]: [Jenny Jia revela superastúcia! 5 hastes do 101 "substituídas todas por bandeiras nacionais" ao lado de Honnold — Liberty Entertainment](https://ent.ltn.com.tw/news/breakingnews/5321564) — 2026-01-25, stories do IG de Jenny Jia verbatim "Eu substituí tudo aqui por bandeiras nacionais, de qualquer ângulo você pode filmar, de qualquer ângulo o mundo inteiro pode ver!" e detalhes de curadoria da substituição das 5 hastes por bandeiras nacionais.
 
-[^15c]: [Quero agradecer Taipei 101 e Janet (Jenny Jia) — Conferência de imprensa de escalada de Alex Honnold](https://www.facebook.com/scottpai87/posts/908731501533797/) — Registro现场 da coletiva de imprensa após Honnold conquistar o topo, agradecendo pessoalmente a Jenny Jia e ao Taipei 101.
+[^15c]: [Quero agradecer Taipei 101 e Janet (Jenny Jia) — Conferência de imprensa de escalada de Alex Honnold](https://www.facebook.com/scottpai87/posts/908731501533797/) — Registro ao vivo da coletiva de imprensa após Honnold conquistar o topo, agradecendo pessoalmente a Jenny Jia e ao Taipei 101.
 
 [^15d]: [Quantas pessoas assistiram globalmente a Alex Honnold escalando Taipei 101? — GQ Magazine](https://www.gvm.com.tw/article/127368) — 2026-01-26, Netflix divulga 6,2M de visualizações globais, 12M de horas de visualização, atinge terceiro lugar na lista semanal de programas em inglês da Netflix global, primeiro lugar na lista de Taiwan.
 
