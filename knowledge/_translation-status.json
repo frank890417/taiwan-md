@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T09:33:17+08:00",
-    "zhCommitHead": "f2f804a1c4",
+    "lastUpdated": "2026-12-12T09:53:01+08:00",
+    "zhCommitHead": "f2c2b7e3e2",
     "totalZh": 1237,
     "activeLanguages": [
       "en",
@@ -44,26 +44,26 @@
       },
       "es": {
         "total_zh": 1237,
-        "fresh": 1199,
+        "fresh": 1200,
         "stale": 13,
         "metadata_stale": 4,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1237,
-        "fresh": 1202,
+        "fresh": 1203,
         "stale": 8,
         "metadata_stale": 5,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1237,
-        "fresh": 1202,
+        "fresh": 1203,
         "stale": 12,
         "metadata_stale": 2,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "id": {
@@ -76,26 +76,26 @@
       },
       "pt": {
         "total_zh": 1237,
-        "fresh": 1205,
+        "fresh": 1206,
         "stale": 7,
         "metadata_stale": 3,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1237,
-        "fresh": 1190,
+        "fresh": 1191,
         "stale": 19,
         "metadata_stale": 6,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1237,
-        "fresh": 1205,
+        "fresh": 1206,
         "stale": 8,
         "metadata_stale": 3,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "ru": {
@@ -19621,25 +19621,90 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/bafang-dumpling.md",
+          "translatedFrom": "Economy/八方雲集.md",
+          "sourceCommitSha": "bc631cc9fa",
+          "sourceContentHash": "sha256:6146fbbdaf4d5e40",
+          "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
+          "translatedAt": "2026-12-12T05:00:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 31991,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Economy/bafang-dumpling.md",
+          "translatedFrom": "Economy/八方雲集.md",
+          "sourceCommitSha": "bc631cc9fa",
+          "sourceContentHash": "sha256:6146fbbdaf4d5e40",
+          "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
+          "translatedAt": "2026-12-12T05:00:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 32564,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Economy/bafang-dumpling.md",
+          "translatedFrom": "Economy/八方雲集.md",
+          "sourceCommitSha": "bc631cc9fa",
+          "sourceContentHash": "sha256:6146fbbdaf4d5e40",
+          "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
+          "translatedAt": "2026-12-12T05:00:24+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 40389,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Economy/bafang-dumpling.md",
+          "translatedFrom": "Economy/八方雲集.md",
+          "sourceCommitSha": "bc631cc9fa",
+          "sourceContentHash": "sha256:6146fbbdaf4d5e40",
+          "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
+          "translatedAt": "2026-12-12T05:00:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 31072,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/bafang-dumpling.md",
+          "translatedFrom": "Economy/八方雲集.md",
+          "sourceCommitSha": "bc631cc9fa",
+          "sourceContentHash": "sha256:6146fbbdaf4d5e40",
+          "sourceBodyHash": "sha256:4bdc5957a6d9e68b",
+          "translatedAt": "2026-12-12T05:00:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 45418,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -22347,7 +22412,20 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Economy/sanhua-cotton.md",
+          "translatedFrom": "Economy/三花棉業.md",
+          "sourceCommitSha": "5007e86be1",
+          "sourceContentHash": "sha256:0ec65a464dbd930b",
+          "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
+          "translatedAt": "2026-12-12T01:17:52.110430+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 72500,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -44520,8 +44598,8 @@
           "sourceContentHash": "sha256:ca7d305b697e0208",
           "sourceBodyHash": "sha256:cf34e01498525cb4",
           "translatedAt": "2026-12-11T23:44:34.599085+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f2c2b7e3",
+          "translationLastModified": "2026-12-12T09:33:17+08:00",
           "inferred": false,
           "footnoteDefs": 55,
           "bytes": 114976,
