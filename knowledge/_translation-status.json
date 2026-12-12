@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T11:46:41+08:00",
-    "zhCommitHead": "a9d93955c0",
+    "lastUpdated": "2026-12-12T11:51:16+08:00",
+    "zhCommitHead": "b54e83820f",
     "totalZh": 1237,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1237,
-        "fresh": 1205,
+        "fresh": 1206,
         "stale": 7,
         "metadata_stale": 6,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "ja": {
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1237,
-        "fresh": 1202,
+        "fresh": 1203,
         "stale": 13,
         "metadata_stale": 4,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       },
       "fr": {
@@ -7018,8 +7018,8 @@
           "sourceContentHash": "sha256:36d4c7fa9627c9d9",
           "sourceBodyHash": "sha256:a5a74f34ed409b98",
           "translatedAt": "2026-12-12T05:00:18+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b54e8382",
+          "translationLastModified": "2026-12-12T11:46:41+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 27208,
@@ -23183,7 +23183,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Economy/sihai-youlong.md",
+          "translatedFrom": "Economy/四海遊龍.md",
+          "sourceCommitSha": "bba745733d",
+          "sourceContentHash": "sha256:ba8d41a209e9576c",
+          "sourceBodyHash": "sha256:aad61c3c43db393f",
+          "translatedAt": "2026-12-12T05:00:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 24096,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -23192,7 +23205,20 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/sihai-youlong.md",
+          "translatedFrom": "Economy/四海遊龍.md",
+          "sourceCommitSha": "bba745733d",
+          "sourceContentHash": "sha256:ba8d41a209e9576c",
+          "sourceBodyHash": "sha256:aad61c3c43db393f",
+          "translatedAt": "2026-12-12T05:00:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 24276,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -225180,8 +225206,8 @@
           "sourceContentHash": "sha256:db839f92e529ff89",
           "sourceBodyHash": "sha256:c4bebd764d922630",
           "translatedAt": "2026-12-12T05:00:18+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b54e8382",
+          "translationLastModified": "2026-12-12T11:46:41+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 22721,
