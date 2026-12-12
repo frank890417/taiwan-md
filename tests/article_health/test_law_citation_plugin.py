@@ -92,3 +92,13 @@ def test_runner_selects_for_zh_and_skips_disabled_profile(tmp_path, index_file, 
     rep2 = run_checks(t, config, profile_name="ci-deploy", check_name="law-citation")
     assert rep2.results == []
     registry.reset_registry()
+
+
+def test_plugin_line_number_survives_fenced_code(tmp_path, index_file, fixture_aliases):
+    """程式碼區塊被遮罩時換行也被蓋掉；回報的行號仍要對得上原檔。"""
+    body = "開頭。\n\n```\n第一行\n第二行\n第三行\n```\n\n依《國葬法》第 99 條。\n"
+    t = _target(tmp_path, body)
+    vs = [v for v in plugin.check(t, {"index_path": str(index_file)}) if v.severity.value == "warn"]
+    assert len(vs) == 1
+    lines = t.text.splitlines()
+    assert "第 99 條" in lines[vs[0].line - 1]

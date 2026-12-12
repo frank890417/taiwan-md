@@ -67,7 +67,8 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
     undetermined = []
     for f in lc.scan_text(text, idx):
         b = f.bucket
-        line = lc.line_of(text, f.citation.pos)
+        # 行號要數原文的換行：遮罩把跨行的程式碼區塊連換行一起蓋掉，位置不變、換行數會少
+        line = lc.line_of(target.body, f.citation.pos)
         label = lc.BUCKET_LABEL[b]
         if b in lc.DEFINITE:
             yield Violation(

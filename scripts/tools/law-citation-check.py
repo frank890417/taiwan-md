@@ -290,10 +290,12 @@ def scan(files: list[Path], idx: lc.Index) -> list[dict]:
         except Exception as e:  # noqa: BLE001
             print(f"⚠️  {f}: 讀不進來（{e}）", file=sys.stderr)
             continue
+        raw_lines = _raw.splitlines()
         for fd in lc.scan_text(masked, idx):
             c = fd.citation
-            line = lc.line_of(masked, c.pos)
-            src_line = masked.splitlines()[line - 1] if line - 1 < len(masked.splitlines()) else ""
+            # 行號與上下文都取原文：遮罩把跨行的程式碼區塊連換行一起換成空白，位置不變、行數會變
+            line = lc.line_of(_raw, c.pos)
+            src_line = raw_lines[line - 1] if line - 1 < len(raw_lines) else ""
             rows.append({
                 "file": str(f),
                 "line": line,
