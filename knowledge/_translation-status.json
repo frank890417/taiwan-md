@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T08:30:37+08:00",
-    "zhCommitHead": "736f54a757",
+    "lastUpdated": "2026-12-12T08:50:38+08:00",
+    "zhCommitHead": "77e6beb3b0",
     "totalZh": 1237,
     "activeLanguages": [
       "en",
@@ -20,96 +20,96 @@
     "summary": {
       "en": {
         "total_zh": 1237,
-        "fresh": 1205,
-        "stale": 5,
+        "fresh": 1203,
+        "stale": 7,
         "metadata_stale": 6,
         "missing": 21,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1237,
-        "fresh": 1205,
-        "stale": 4,
+        "fresh": 1203,
+        "stale": 6,
         "metadata_stale": 8,
         "missing": 20,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1237,
-        "fresh": 1203,
-        "stale": 7,
+        "fresh": 1202,
+        "stale": 9,
         "metadata_stale": 5,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "es": {
         "total_zh": 1237,
-        "fresh": 1201,
-        "stale": 11,
+        "fresh": 1199,
+        "stale": 13,
         "metadata_stale": 4,
         "missing": 21,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1237,
-        "fresh": 1204,
-        "stale": 6,
+        "fresh": 1202,
+        "stale": 8,
         "metadata_stale": 5,
         "missing": 22,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1237,
-        "fresh": 1204,
-        "stale": 10,
+        "fresh": 1202,
+        "stale": 12,
         "metadata_stale": 2,
         "missing": 21,
         "orphan": 0
       },
       "id": {
         "total_zh": 1237,
-        "fresh": 1199,
-        "stale": 9,
+        "fresh": 1197,
+        "stale": 11,
         "metadata_stale": 8,
         "missing": 21,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1237,
-        "fresh": 1207,
-        "stale": 5,
+        "fresh": 1205,
+        "stale": 7,
         "metadata_stale": 3,
         "missing": 22,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1237,
-        "fresh": 1192,
-        "stale": 17,
+        "fresh": 1190,
+        "stale": 19,
         "metadata_stale": 6,
         "missing": 22,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1237,
-        "fresh": 1207,
-        "stale": 6,
+        "fresh": 1205,
+        "stale": 8,
         "metadata_stale": 3,
         "missing": 21,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1237,
-        "fresh": 1207,
-        "stale": 5,
+        "fresh": 1205,
+        "stale": 7,
         "metadata_stale": 3,
         "missing": 22,
         "orphan": 0
       },
       "de": {
         "total_zh": 1237,
-        "fresh": 1152,
-        "stale": 28,
+        "fresh": 1150,
+        "stale": 30,
         "metadata_stale": 36,
         "missing": 21,
         "orphan": 0
@@ -22277,7 +22277,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Economy/sanhua-cotton.md",
+          "translatedFrom": "Economy/三花棉業.md",
+          "sourceCommitSha": "5007e86be1",
+          "sourceContentHash": "sha256:0ec65a464dbd930b",
+          "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
+          "translatedAt": "2026-12-12T05:00:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 29696,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -29776,10 +29789,10 @@
     },
     "Technology/台灣人工智慧發展與未來策略.md": {
       "zh": {
-        "lastCommit": "b800c106",
-        "lastModified": "2026-12-12T01:38:06+08:00",
-        "contentHash": "sha256:43497299fbe9b2aa",
-        "bodyHash": "sha256:94d7583a3d7b3f22"
+        "lastCommit": "8122fcac",
+        "lastModified": "2026-12-12T08:38:31+08:00",
+        "contentHash": "sha256:e530f529c72a741d",
+        "bodyHash": "sha256:1aef239b019a268c"
       },
       "translations": {
         "en": {
@@ -29797,8 +29810,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+4 -4"
         },
         "ja": {
           "path": "ja/Technology/artificial-intelligence-development-strategy.md",
@@ -29815,8 +29828,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+4 -4"
         },
         "ko": {
           "path": "ko/Technology/artificial-intelligence-development-strategy.md",
@@ -29833,8 +29846,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+4 -4"
         },
         "es": {
           "path": "es/Technology/artificial-intelligence-development-strategy.md",
@@ -29851,8 +29864,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+4 -4"
         },
         "fr": {
           "path": "fr/Technology/artificial-intelligence-development-strategy.md",
@@ -29869,8 +29882,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+4 -4"
         },
         "vi": {
           "path": "vi/Technology/artificial-intelligence-development-strategy.md",
@@ -29887,8 +29900,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+4 -4"
         },
         "id": {
           "path": "id/Technology/artificial-intelligence-development-strategy.md",
@@ -29905,8 +29918,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+4 -4"
         },
         "pt": {
           "path": "pt/Technology/artificial-intelligence-development-strategy.md",
@@ -29923,8 +29936,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+4 -4"
         },
         "hi": {
           "path": "hi/Technology/artificial-intelligence-development-strategy.md",
@@ -29941,8 +29954,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+4 -4"
         },
         "ar": {
           "path": "ar/Technology/artificial-intelligence-development-strategy.md",
@@ -29959,8 +29972,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+4 -4"
         },
         "ru": {
           "path": "ru/Technology/artificial-intelligence-development-strategy.md",
@@ -29977,8 +29990,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+4 -4"
         },
         "de": {
           "path": "de/Technology/artificial-intelligence-development-strategy.md",
@@ -29995,8 +30008,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+4 -4"
         }
       }
     },
@@ -34678,10 +34691,10 @@
     },
     "Technology/AI發展.md": {
       "zh": {
-        "lastCommit": "b1a5fea0",
-        "lastModified": "2026-11-17T08:06:27+08:00",
-        "contentHash": "sha256:96cb23499982b31c",
-        "bodyHash": "sha256:b8e8c634da9c1fac"
+        "lastCommit": "8122fcac",
+        "lastModified": "2026-12-12T08:38:31+08:00",
+        "contentHash": "sha256:49975882338ddbc9",
+        "bodyHash": "sha256:93de4443bab7e9e6"
       },
       "translations": {
         "en": {
@@ -34697,8 +34710,10 @@
           "footnoteDefs": 12,
           "bytes": 22285,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ja": {
           "path": "ja/Technology/ai-development-in-taiwan.md",
@@ -34713,8 +34728,10 @@
           "footnoteDefs": 12,
           "bytes": 24312,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ko": {
           "path": "ko/Technology/ai-development-in-taiwan.md",
@@ -34729,8 +34746,10 @@
           "footnoteDefs": 12,
           "bytes": 19913,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "es": {
           "path": "es/Technology/ai-development-in-taiwan.md",
@@ -34745,8 +34764,10 @@
           "footnoteDefs": 12,
           "bytes": 24790,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "fr": {
           "path": "fr/Technology/ai-development-in-taiwan.md",
@@ -34761,8 +34782,10 @@
           "footnoteDefs": 12,
           "bytes": 26144,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "vi": {
           "path": "vi/Technology/ai-development-in-taiwan.md",
@@ -34777,8 +34800,10 @@
           "footnoteDefs": 12,
           "bytes": 28239,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "id": {
           "path": "id/Technology/ai-development-in-taiwan.md",
@@ -34793,8 +34818,10 @@
           "footnoteDefs": 12,
           "bytes": 20953,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "pt": {
           "path": "pt/Technology/ai-development-in-taiwan.md",
@@ -34809,8 +34836,10 @@
           "footnoteDefs": 12,
           "bytes": 24576,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "hi": {
           "path": "hi/Technology/ai-development-in-taiwan.md",
@@ -34825,8 +34854,10 @@
           "footnoteDefs": 12,
           "bytes": 47816,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ar": {
           "path": "ar/Technology/ai-development-in-taiwan.md",
@@ -34841,8 +34872,10 @@
           "footnoteDefs": 12,
           "bytes": 36976,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ru": {
           "path": "ru/Technology/ai-development-in-taiwan.md",
@@ -34857,8 +34890,10 @@
           "footnoteDefs": 12,
           "bytes": 40031,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "de": {
           "path": "de/Technology/ai-development-in-taiwan.md",
@@ -34873,8 +34908,10 @@
           "footnoteDefs": 12,
           "bytes": 21924,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         }
       }
     },
@@ -44374,8 +44411,8 @@
           "sourceContentHash": "sha256:ca7d305b697e0208",
           "sourceBodyHash": "sha256:cf34e01498525cb4",
           "translatedAt": "2026-12-11T22:42:22.220510+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4079fc7d",
+          "translationLastModified": "2026-12-12T08:30:37+08:00",
           "inferred": false,
           "footnoteDefs": 55,
           "bytes": 86723,
@@ -91597,10 +91634,10 @@
     },
     "About/緣起故事.md": {
       "zh": {
-        "lastCommit": "137520fc",
-        "lastModified": "2026-11-07T09:07:52+08:00",
-        "contentHash": "sha256:6bd9a8cc95156f57",
-        "bodyHash": "sha256:19e49ba7c9820935"
+        "lastCommit": "b1e3c195",
+        "lastModified": "2026-12-12T08:38:22+08:00",
+        "contentHash": "sha256:516fe0ddcfa2111f",
+        "bodyHash": "sha256:79df44e228b1c2a6"
       },
       "translations": {
         "en": {
@@ -91616,8 +91653,10 @@
           "footnoteDefs": 0,
           "bytes": 5724,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+28 -28"
         },
         "ja": {
           "path": "ja/About/origin-story.md",
@@ -91632,8 +91671,10 @@
           "footnoteDefs": 0,
           "bytes": 6930,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+28 -28"
         },
         "ko": {
           "path": "ko/About/origin-story.md",
@@ -91648,8 +91689,10 @@
           "footnoteDefs": 0,
           "bytes": 6124,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+28 -28"
         },
         "es": {
           "path": "es/About/origin-story.md",
@@ -91664,8 +91707,10 @@
           "footnoteDefs": 0,
           "bytes": 6575,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+28 -28"
         },
         "fr": {
           "path": "fr/About/origin-story.md",
@@ -91680,8 +91725,10 @@
           "footnoteDefs": 0,
           "bytes": 6827,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+28 -28"
         },
         "vi": {
           "path": "vi/About/origin-story.md",
@@ -91696,8 +91743,10 @@
           "footnoteDefs": 0,
           "bytes": 7709,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+28 -28"
         },
         "id": {
           "path": "id/About/origin-story.md",
@@ -91712,8 +91761,10 @@
           "footnoteDefs": 0,
           "bytes": 6075,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+28 -28"
         },
         "pt": {
           "path": "pt/About/origin-story.md",
@@ -91728,8 +91779,10 @@
           "footnoteDefs": 0,
           "bytes": 6440,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+28 -28"
         },
         "hi": {
           "path": "hi/About/origin-story.md",
@@ -91744,8 +91797,10 @@
           "footnoteDefs": 0,
           "bytes": 12037,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+28 -28"
         },
         "ar": {
           "path": "ar/About/origin-story.md",
@@ -91760,8 +91815,10 @@
           "footnoteDefs": 0,
           "bytes": 7978,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+28 -28"
         },
         "ru": {
           "path": "ru/About/origin-story.md",
@@ -91776,8 +91833,10 @@
           "footnoteDefs": 0,
           "bytes": 9913,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+28 -28"
         },
         "de": {
           "path": "de/About/origin-story.md",
@@ -91792,8 +91851,10 @@
           "footnoteDefs": 0,
           "bytes": 6192,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+28 -28"
         }
       }
     },
