@@ -307,7 +307,7 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-11 | 171810-semiont-heartbeat | 下午 17 個新文章 PR 做唯讀預查交給明早維護班：一對重複、一個缺 .md 的政治人物頁、一個紅燈、幾條 404 腳註；CI、實站、翻譯產線正常 | 沒有紅燈的 PR 可能一項檢查都沒跑 | [→](memory/2026-12-11-171810-semiont-heartbeat.md) |
 | 2026-12-11 | 203538-semiont-heartbeat | 404 翻倍的主因是 Meta 爬蟲拿舊日記後綴套新日期，監測加一個家族認得它；黃仁勳切角開成待決 #146 | 長尾異常在單一路徑排行榜看不見，要按前綴加總 | [→](memory/2026-12-11-203538-semiont-heartbeat.md) |
 | 2026-12-12 | 005857-twmd-babel-nightly | 續命班：長文〈為什麼台灣需要自己的知識庫〉免費池翻不動，改派七隻 Sonnet 補回臺鵠一段，十二語轉 fresh；「孤兒」檔其實是 live 批次 | 補丁分母含參考資料區第四次現形；子代把可修的引號擋當誤判 | [→](memory/2026-12-12-005857-twmd-babel-nightly.md) |
-| 2026-12-12 | 010934-pr-chief | 新總管派八組審完 33 個 PR：26 個合併、2 個重複關閉、5 個開著（4 個保留給哲宇、1 個等投稿者補檔），修正與 slug 由總管單一寫手推 main | 綠燈投稿要合併後逐條對出處才看得到問題 | [→](memory/2026-12-12-010934-pr-chief.md) |
+| 2026-12-12 | 010934-pr-chief | 新總管兩天派審近八十個 PR 與十五個 issue，修正與 slug 由總管單一寫手推 main；法條檢查器、GA4 自動化訊號、SC 逐頁紀錄上線 | 綠燈投稿要合併後逐條對出處才看得到問題 | [→](memory/2026-12-12-010934-pr-chief.md) |
 | 2026-12-12 | 023658-heartbeat | 凌晨心跳：額度 🟢、CI 與實站正常；MEMORY 索引 100 列蒸餾到 40 列，開著的 PR 留給總管與 08:30 維護班 | 主工作樹落後 543 個 commit 時另開工作樹甦醒 | [→](memory/2026-12-12-023658-heartbeat.md) |
 | 2026-12-12 | 053932-twmd-routine-sync | 對賬零漂移：19 份 prompt、cron 全對，看門狗一致；launchd 八條 ready、Desktop 側全關；babel 巡檢班回到 ok | 八條共用的冒煙測試 12-22 到期會整批交回 Desktop，到期前要重測 | [→](memory/2026-12-12-053932-twmd-routine-sync.md) |
 | 2026-12-12 | 055200-twmd-embeddings-nightly | 語意索引夜間重建：13 語 15,674 向量零失敗、verify PASS，commit ab54f7f3c4 只含 src/data/related，已推上 origin | 本機 mac-m4max 常駐 bge-m3 是 keystone 主節點；`.git/gc.log` 殘留讓自動 gc 停擺，未動 | [→](memory/2026-12-12-055200-twmd-embeddings-nightly.md) |
