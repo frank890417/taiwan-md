@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T16:30:29+08:00",
-    "zhCommitHead": "7831f290c0",
+    "lastUpdated": "2026-12-13T17:09:12+08:00",
+    "zhCommitHead": "2b274d2d2e",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -20,98 +20,98 @@
     "summary": {
       "en": {
         "total_zh": 1279,
-        "fresh": 1219,
-        "stale": 16,
+        "fresh": 1217,
+        "stale": 18,
         "metadata_stale": 13,
         "missing": 31,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1279,
-        "fresh": 1211,
-        "stale": 16,
+        "fresh": 1210,
+        "stale": 18,
         "metadata_stale": 15,
-        "missing": 37,
+        "missing": 36,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1279,
-        "fresh": 1216,
-        "stale": 20,
+        "fresh": 1214,
+        "stale": 22,
         "metadata_stale": 12,
         "missing": 31,
         "orphan": 0
       },
       "es": {
         "total_zh": 1279,
-        "fresh": 1215,
-        "stale": 23,
+        "fresh": 1213,
+        "stale": 25,
         "metadata_stale": 11,
         "missing": 30,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1279,
-        "fresh": 1216,
-        "stale": 19,
-        "metadata_stale": 11,
-        "missing": 33,
+        "fresh": 1214,
+        "stale": 21,
+        "metadata_stale": 12,
+        "missing": 32,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1279,
-        "fresh": 1208,
-        "stale": 26,
+        "fresh": 1206,
+        "stale": 28,
         "metadata_stale": 7,
         "missing": 38,
         "orphan": 0
       },
       "id": {
         "total_zh": 1279,
-        "fresh": 1208,
-        "stale": 23,
+        "fresh": 1206,
+        "stale": 25,
         "metadata_stale": 14,
         "missing": 34,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1279,
-        "fresh": 1216,
-        "stale": 19,
+        "fresh": 1214,
+        "stale": 21,
         "metadata_stale": 9,
         "missing": 35,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1279,
-        "fresh": 1195,
-        "stale": 28,
+        "fresh": 1194,
+        "stale": 30,
         "metadata_stale": 13,
-        "missing": 43,
+        "missing": 42,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1279,
-        "fresh": 1212,
-        "stale": 20,
+        "fresh": 1211,
+        "stale": 22,
         "metadata_stale": 9,
-        "missing": 38,
+        "missing": 37,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1279,
-        "fresh": 1213,
-        "stale": 19,
+        "fresh": 1212,
+        "stale": 21,
         "metadata_stale": 8,
-        "missing": 39,
+        "missing": 38,
         "orphan": 0
       },
       "de": {
         "total_zh": 1279,
-        "fresh": 1168,
-        "stale": 38,
-        "metadata_stale": 41,
-        "missing": 32,
+        "fresh": 1166,
+        "stale": 40,
+        "metadata_stale": 42,
+        "missing": 31,
         "orphan": 0
       }
     },
@@ -106218,8 +106218,8 @@
           "sourceContentHash": "sha256:267489414d60086d",
           "sourceBodyHash": "sha256:47feed58c2dbb0a9",
           "translatedAt": "2026-12-13T09:10:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "87a2ab0d",
+          "translationLastModified": "2026-12-13T16:30:29+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 34334,
@@ -113696,12 +113696,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-13T05:30:26+08:00",
+          "translatedAt": "2026-12-13T09:10:01+08:00",
           "translationLastCommit": "5246c1c7",
           "translationLastModified": "2026-12-13T07:18:53+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 21461,
+          "bytes": 22719,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -113732,12 +113732,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-13T05:30:34+08:00",
+          "translatedAt": "2026-12-13T09:10:06+08:00",
           "translationLastCommit": "ed608cc9",
           "translationLastModified": "2026-12-12T06:41:58+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 25148,
+          "bytes": 25142,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -113750,12 +113750,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-11T02:18:35+08:00",
+          "translatedAt": "2026-12-13T09:10:08+08:00",
           "translationLastCommit": "a411ddfd",
           "translationLastModified": "2026-12-11T09:34:16+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 22710,
+          "bytes": 22517,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -177236,10 +177236,10 @@
     },
     "Food/台灣咖啡產業.md": {
       "zh": {
-        "lastCommit": "4b6d28c5",
-        "lastModified": "2026-05-08T16:59:31+08:00",
-        "contentHash": "sha256:bf3c7b57d2ee1eb5",
-        "bodyHash": "sha256:9eb2ce39000f61fe"
+        "lastCommit": "2ce8b5e2",
+        "lastModified": "2026-12-13T14:56:51+08:00",
+        "contentHash": "sha256:62e19be116816b0d",
+        "bodyHash": "sha256:4c6edcaca7eb6ea9"
       },
       "translations": {
         "en": {
@@ -177255,8 +177255,10 @@
           "footnoteDefs": 0,
           "bytes": 16583,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+22 -21"
         },
         "ja": {
           "path": "ja/Food/taiwan-coffee-industry.md",
@@ -177271,8 +177273,10 @@
           "footnoteDefs": 0,
           "bytes": 21062,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+22 -21"
         },
         "ko": {
           "path": "ko/Food/taiwan-coffee-industry.md",
@@ -177287,8 +177291,10 @@
           "footnoteDefs": 0,
           "bytes": 20101,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+22 -21"
         },
         "es": {
           "path": "es/Food/taiwan-coffee-industry.md",
@@ -177303,8 +177309,10 @@
           "footnoteDefs": 0,
           "bytes": 21583,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+22 -21"
         },
         "fr": {
           "path": "fr/Food/taiwan-coffee-industry.md",
@@ -177319,8 +177327,10 @@
           "footnoteDefs": 0,
           "bytes": 21213,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+22 -21"
         },
         "vi": {
           "path": "vi/Food/taiwan-coffee-industry.md",
@@ -177335,8 +177345,10 @@
           "footnoteDefs": 0,
           "bytes": 23288,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+22 -21"
         },
         "id": {
           "path": "id/Food/taiwan-coffee-industry.md",
@@ -177351,8 +177363,10 @@
           "footnoteDefs": 0,
           "bytes": 15772,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+22 -21"
         },
         "pt": {
           "path": "pt/Food/taiwan-coffee-industry.md",
@@ -177367,8 +177381,10 @@
           "footnoteDefs": 0,
           "bytes": 18010,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+22 -21"
         },
         "hi": {
           "path": "hi/Food/taiwan-coffee-industry.md",
@@ -177383,8 +177399,10 @@
           "footnoteDefs": 0,
           "bytes": 38187,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+22 -21"
         },
         "ar": {
           "path": "ar/Food/taiwan-coffee-industry.md",
@@ -177399,8 +177417,10 @@
           "footnoteDefs": 0,
           "bytes": 24843,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+22 -21"
         },
         "ru": {
           "path": "ru/Food/taiwan-coffee-industry.md",
@@ -177415,8 +177435,10 @@
           "footnoteDefs": 0,
           "bytes": 28041,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+22 -21"
         },
         "de": {
           "path": "de/Food/taiwan-coffee-industry.md",
@@ -177431,8 +177453,10 @@
           "footnoteDefs": 0,
           "bytes": 20323,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+22 -21"
         }
       }
     },
@@ -185730,10 +185754,10 @@
     },
     "Food/台灣咖啡文化.md": {
       "zh": {
-        "lastCommit": "4b6d28c5",
-        "lastModified": "2026-05-08T16:59:31+08:00",
-        "contentHash": "sha256:547ccdf1b16e61de",
-        "bodyHash": "sha256:a7a3d68abd8527fd"
+        "lastCommit": "2ce8b5e2",
+        "lastModified": "2026-12-13T14:56:51+08:00",
+        "contentHash": "sha256:c85026e28d80cf65",
+        "bodyHash": "sha256:03d08a9a7732fc3b"
       },
       "translations": {
         "en": {
@@ -185743,14 +185767,16 @@
           "sourceContentHash": "sha256:547ccdf1b16e61de",
           "sourceBodyHash": "sha256:a7a3d68abd8527fd",
           "translatedAt": "2026-04-30T22:50:13+08:00",
-          "translationLastCommit": "5e1dd19d",
-          "translationLastModified": "2026-10-10T23:40:25+08:00",
+          "translationLastCommit": "2ce8b5e2",
+          "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 15835,
+          "bytes": 15814,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+3 -3"
         },
         "ja": {
           "path": "ja/Food/taiwan-coffee-culture.md",
@@ -185759,14 +185785,16 @@
           "sourceContentHash": "sha256:547ccdf1b16e61de",
           "sourceBodyHash": "sha256:a7a3d68abd8527fd",
           "translatedAt": "2026-05-01T14:48:26+08:00",
-          "translationLastCommit": "5662fa47",
-          "translationLastModified": "2026-10-10T23:40:42+08:00",
+          "translationLastCommit": "2ce8b5e2",
+          "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 17890,
+          "bytes": 17896,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+3 -3"
         },
         "ko": {
           "path": "ko/Food/taiwan-coffee-culture.md",
@@ -185775,14 +185803,16 @@
           "sourceContentHash": "sha256:547ccdf1b16e61de",
           "sourceBodyHash": "sha256:a7a3d68abd8527fd",
           "translatedAt": "2026-05-01T22:19:01+08:00",
-          "translationLastCommit": "f74fbaae",
-          "translationLastModified": "2026-07-27T18:59:24+08:00",
+          "translationLastCommit": "2ce8b5e2",
+          "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 17084,
+          "bytes": 17088,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+3 -3"
         },
         "es": {
           "path": "es/Food/taiwan-coffee-culture.md",
@@ -185791,14 +185821,16 @@
           "sourceContentHash": "sha256:547ccdf1b16e61de",
           "sourceBodyHash": "sha256:a7a3d68abd8527fd",
           "translatedAt": "2026-05-01T22:19:10+08:00",
-          "translationLastCommit": "afdf727a",
-          "translationLastModified": "2026-07-27T19:00:44+08:00",
+          "translationLastCommit": "2ce8b5e2",
+          "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 18383,
+          "bytes": 18372,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+3 -3"
         },
         "fr": {
           "path": "fr/Food/taiwan-coffee-culture.md",
@@ -185807,14 +185839,16 @@
           "sourceContentHash": "sha256:547ccdf1b16e61de",
           "sourceBodyHash": "sha256:a7a3d68abd8527fd",
           "translatedAt": "2026-05-01T20:54:17+08:00",
-          "translationLastCommit": "08d09ae0",
-          "translationLastModified": "2026-07-27T19:02:16+08:00",
+          "translationLastCommit": "2ce8b5e2",
+          "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 18267,
+          "bytes": 18260,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+3 -3"
         },
         "vi": {
           "path": "vi/Food/taiwan-coffee-culture.md",
@@ -185823,14 +185857,16 @@
           "sourceContentHash": "sha256:547ccdf1b16e61de",
           "sourceBodyHash": "sha256:a7a3d68abd8527fd",
           "translatedAt": "2026-07-25T10:53:12+08:00",
-          "translationLastCommit": "12f09560",
-          "translationLastModified": "2026-10-10T23:20:50+08:00",
+          "translationLastCommit": "2ce8b5e2",
+          "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 18340,
+          "bytes": 18327,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+3 -3"
         },
         "id": {
           "path": "id/Food/taiwan-coffee-culture.md",
@@ -185839,14 +185875,16 @@
           "sourceContentHash": "sha256:547ccdf1b16e61de",
           "sourceBodyHash": "sha256:a7a3d68abd8527fd",
           "translatedAt": "2026-07-25T06:34:15+08:00",
-          "translationLastCommit": "1ca7e953",
-          "translationLastModified": "2026-10-10T23:17:53+08:00",
+          "translationLastCommit": "2ce8b5e2",
+          "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 14334,
+          "bytes": 14329,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+3 -3"
         },
         "pt": {
           "path": "pt/Food/taiwan-coffee-culture.md",
@@ -185855,14 +185893,16 @@
           "sourceContentHash": "sha256:547ccdf1b16e61de",
           "sourceBodyHash": "sha256:a7a3d68abd8527fd",
           "translatedAt": "2026-07-25T01:31:54+08:00",
-          "translationLastCommit": "c64976e8",
-          "translationLastModified": "2026-09-22T01:09:03+08:00",
+          "translationLastCommit": "2ce8b5e2",
+          "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 16312,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+3 -3"
         },
         "hi": {
           "path": "hi/Food/taiwan-coffee-culture.md",
@@ -185871,14 +185911,16 @@
           "sourceContentHash": "sha256:547ccdf1b16e61de",
           "sourceBodyHash": "sha256:a7a3d68abd8527fd",
           "translatedAt": "2026-07-25T02:52:58+08:00",
-          "translationLastCommit": "0e249950",
-          "translationLastModified": "2026-10-10T23:16:36+08:00",
+          "translationLastCommit": "2ce8b5e2",
+          "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 32120,
+          "bytes": 32156,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+3 -3"
         },
         "ar": {
           "path": "ar/Food/taiwan-coffee-culture.md",
@@ -185887,14 +185929,16 @@
           "sourceContentHash": "sha256:547ccdf1b16e61de",
           "sourceBodyHash": "sha256:a7a3d68abd8527fd",
           "translatedAt": "2026-07-25T09:23:16+08:00",
-          "translationLastCommit": "f1daf600",
-          "translationLastModified": "2026-10-10T23:14:31+08:00",
+          "translationLastCommit": "2ce8b5e2",
+          "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 22551,
+          "bytes": 22568,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+3 -3"
         },
         "ru": {
           "path": "ru/Food/taiwan-coffee-culture.md",
@@ -185903,14 +185947,16 @@
           "sourceContentHash": "sha256:547ccdf1b16e61de",
           "sourceBodyHash": "sha256:a7a3d68abd8527fd",
           "translatedAt": "2026-07-25T07:56:05+08:00",
-          "translationLastCommit": "7d2147b6",
-          "translationLastModified": "2026-10-10T23:19:55+08:00",
+          "translationLastCommit": "2ce8b5e2",
+          "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 24304,
+          "bytes": 24313,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+3 -3"
         },
         "de": {
           "path": "de/Food/taiwan-coffee-culture.md",
@@ -185925,8 +185971,10 @@
           "footnoteDefs": 17,
           "bytes": 16836,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+3 -3"
         }
       }
     },
@@ -202291,7 +202339,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/white-shirt-army.md",
+          "translatedFrom": "History/白衫軍.md",
+          "sourceCommitSha": "e5f896661c",
+          "sourceContentHash": "sha256:bf115673c16a48d7",
+          "sourceBodyHash": "sha256:bf822b082af3fdbb",
+          "translatedAt": "2026-12-13T09:10:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 70360,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -203342,8 +203403,8 @@
           "sourceContentHash": "sha256:0e3b7d81be6ff6b7",
           "sourceBodyHash": "sha256:fc81ea10752b3295",
           "translatedAt": "2026-12-13T09:10:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "87a2ab0d",
+          "translationLastModified": "2026-12-13T16:30:29+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 33204,
@@ -204402,7 +204463,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/lin-family-massacre.md",
+          "translatedFrom": "History/林宅血案.md",
+          "sourceCommitSha": "95ac5c66af",
+          "sourceContentHash": "sha256:4b3e1da344dfdd72",
+          "sourceBodyHash": "sha256:193d31038ef7e7bf",
+          "translatedAt": "2026-12-13T09:10:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 34768,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/History/lin-family-massacre.md",
@@ -204478,10 +204552,36 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/lin-family-massacre.md",
+          "translatedFrom": "History/林宅血案.md",
+          "sourceCommitSha": "95ac5c66af",
+          "sourceContentHash": "sha256:4b3e1da344dfdd72",
+          "sourceBodyHash": "sha256:193d31038ef7e7bf",
+          "translatedAt": "2026-12-13T09:10:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 45215,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/lin-family-massacre.md",
+          "translatedFrom": "History/林宅血案.md",
+          "sourceCommitSha": "95ac5c66af",
+          "sourceContentHash": "sha256:4b3e1da344dfdd72",
+          "sourceBodyHash": "sha256:193d31038ef7e7bf",
+          "translatedAt": "2026-12-13T09:10:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 51544,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/lin-family-massacre.md",
@@ -206051,7 +206151,22 @@
           "diffSummary": "+1 -0"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/sinckan-manuscripts.md",
+          "translatedFrom": "History/新港文書.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:ec357434d2ab4833",
+          "sourceBodyHash": "sha256:9729ff78cf054225",
+          "translatedAt": "2026-12-13T09:10:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 25848,
+          "armorResidue": 0,
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "vi": {
           "status": "missing"
@@ -206072,7 +206187,22 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/sinckan-manuscripts.md",
+          "translatedFrom": "History/新港文書.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:ec357434d2ab4833",
+          "sourceBodyHash": "sha256:9729ff78cf054225",
+          "translatedAt": "2026-12-13T09:10:28+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 25185,
+          "armorResidue": 0,
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         }
       }
     },
