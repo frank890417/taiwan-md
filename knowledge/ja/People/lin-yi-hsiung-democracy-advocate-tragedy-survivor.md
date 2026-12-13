@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/林義雄.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:41769610b3ca612a'
+sourceCommitSha: '44ca610c3e'
+sourceContentHash: 'sha256:e72c3fe832ee4079'
 sourceBodyHash: 'sha256:d277949bee5011bb'
-translatedAt: '2026-11-04T22:07:08.956837+00:00'
+translatedAt: '2026-12-13T15:41:17.187553+00:00'
 ---
 
 # 林義雄：台湾省議員から反核四への道徳的象徴へ
@@ -84,7 +84,8 @@ translatedAt: '2026-11-04T22:07:08.956837+00:00'
 
 [^7]: [反核運動史料 — グリーン市民行動連盟](https://gcaa.org.tw/) — 台湾反核運動の歴史的文脈と林義雄の役割記録。
 
-## 関連記事
+## 延伸閱讀
 
-- [慈林教育基金会](https://www.tzlin.org.tw/) — 林義雄が創設した市民教育組織の公式サイト
-- [施明德](/ja/people/shih-ming-te/) — 美麗島事件の被告人の一人であり、在野運動の重要人物
+- [慈林教育基金会（じりんきょういくきほんかい）](https://www.tzlin.org.tw/) — 林義雄（りん・ぎゆう／Lin Yi-hsiung）が創設した市民教育組織の公式サイト。
+- [施明徳（し・めいとく／Shi Ming-te）](/ja/people/shih-ming-te) — 同じく美麗島事件の被告であり、党外運動の重要人物。
+- [林宅血案（りんたくけつあん）](/ja/history/lin-family-massacre) — 1980年2月28日に家族が殺害された事件に関する調査とアーカイブ記事。
