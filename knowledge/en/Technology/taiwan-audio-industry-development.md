@@ -35,7 +35,7 @@ translatedAt: '2026-12-13T17:23:55+00:00'
 
 Foreign manufacturers moved speaker production to Taiwan early on. According to Pioneer's official timeline, the company set up Monetec Electronic, a speaker manufacturer in Taiwan, in 1970. Pioneer held a 50 percent stake, and the plant began operating in August that year[^2].
 
-In 2006, the government publication _Taiwan Today_ reported that most Taiwanese makers of speakers, amplifiers, and CD players started out as contract manufacturers. Years of making equipment for foreign brands gave them the expertise to build high-fidelity equipment[^1]. Their factories were large, but their own brands remained little known. Sun Liu, founder of the Tainan speaker maker Calix, told the magazine that Taiwan led the world in audio contract manufacturing yet was barely visible in the high-end market[^1].
+In 2006, the government publication _Taiwan Today_ reported that most Taiwanese makers of speakers, amplifiers, and CD players started out as contract manufacturers. Years of making equipment for foreign brands gave them the expertise to build high-fidelity equipment[^1]. They manufactured for other brands on a large scale, while their own brands remained little known. Sun Liu, founder of the Tainan speaker maker Calix, told the magazine that Taiwan's audio contract manufacturing was the largest in the world, yet Taiwan was barely visible in the high-end market[^1].
 
 ## Putting their own name on the speakers
 
@@ -47,7 +47,7 @@ USHER went on investing in manufacturing and testing equipment. It brought in US
 
 Much of what people hear every day comes from component suppliers whose names rarely appear on finished products. Merry Electronics' own timeline records that Liao Lu-li and Wei Wen-jie set up the company in 1976 with NT$1.5 million in capital. Its first product was a microphone for citizens band (CB) radio. In 1980, it became Taiwan's first manufacturer to mass-produce ultra-thin speakers[^3]. Its main businesses now include entertainment products, speakers, and batteries[^4]. In 2008, it donated equipment and helped Feng Chia University set up an electroacoustics laboratory[^3].
 
-Concraft, a listed company, describes its principal businesses as electronic connectors and acoustic components[^5].
+The company profile for the publicly listed Concraft lists electronic connectors and acoustic components as its principal businesses[^5].
 
 **Further Reading:**
 
