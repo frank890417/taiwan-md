@@ -29,7 +29,7 @@ translatedAt: '2026-11-27T06:27:38.562169+00:00'
 
 1946年、25歳の蔡瑞月は船で日本から台湾に戻り、船上で『インドの歌』を振り付けました。1949年、夫の雷石榆（らい・せきゆ／レイ・シーユー）が政府によって逮捕・国外追放され、数ヶ月後には彼女も政治犯としてグリーン島へ送られました。1953年に出獄後、彼女は再び舞踊学校を開き、最終的に教室を台北の中山北路にある一軒の日本式木造宿舎に構えました。[^1] [^2] [^3]
 
-![蔡瑞月舞踊研究社の門、2013年撮影](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)[^12]
+[![蔡瑞月舞踊研究社の門、2013年撮影](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
 _図1：蔡瑞月舞踊研究社の門。撮影：lienyuan lee、ライセンス：CC BY 3.0。元画像URL：[Wikimedia Commons 原始ファイル](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)。ライセンスとファイル説明：[Wikimedia Commons ファイルページ](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg)。今回は未修正。_
 
@@ -61,7 +61,7 @@ _図1：蔡瑞月舞踊研究社の門。撮影：lienyuan lee、ライセンス
 
 この建築の価値は、かつて誰が住んでいたかだけから来るものではありません。档案と敷地資料によれば、建物は元々日本統治時代の文官宿舎で、1925年前後建造され、後に舞踊指導の必要から増改築されました。これら完全には一致しない時代の痕跡こそが、舞踊研究社が封印された展示品ではなく、利用者とともに絶えず調整されてきた作業空間であることを物語っています。[^8] [^9]
 
-![蔡瑞月舞踊研究社建築外観](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)[^13]
+[![蔡瑞月舞踊研究社建築外観](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
 _図 2：蔡瑞月舞踊研究社建築外観。撮影：林高志、ライセンス：CC BY-SA 4.0。原画像直リンク：[Wikimedia Commons 原始檔](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)。ライセンスとファイル説明：Wikimedia Commons ファイルページ。今回は未修正。_
 

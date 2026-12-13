@@ -29,7 +29,7 @@ translatedAt: '2026-11-27T03:36:35.033345+00:00'
 
 1946년, 25세의 차이쥐에위이는 배를 타고 일본에서 타이완으로 돌아왔으며, 선상에서 《인도의 노래》를 안무했다. 1949년, 그녀의 남편 레이스위가 정부에 체포되어 추방당한 지 몇 달 후, 그녀 또한 정치범이 되어 리우다오로 보내졌다. 1953년 출옥한 뒤 그녀는 무용 학교를 다시 열었으며, 최종적으로 타이베이 중산베이루의 한 일본식 목조 숙소에 교실을 마련했다. [^1] [^2] [^3]
 
-![차이쥐에위이 무용 연구소 정문, 2013년 촬영](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)[^12]
+[![차이쥐에위이 무용 연구소 정문, 2013년 촬영](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
 _그림 1: 차이쥐에위이 무용 연구소 정문. 사진: lienyuan lee, CC BY 3.0 라이선스. 원본 이미지 URL: [Wikimedia Commons 원본 파일](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). 라이선스 및 파일 설명: [Wikimedia Commons 파일 페이지](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). 수정 없음._
 
@@ -61,7 +61,7 @@ _그림 1: 차이쥐에위이 무용 연구소 정문. 사진: lienyuan lee, CC 
 
 이 건축물의 가치는 단지 과거에 누가 살았는지에서만 오는 것이 아니다. 기록과 현장 자료에 따르면, 이 건물은 본래 일제강점기 시절 문관 숙소로 약 1925년 전후에 건립되었으며, 이후 무용 교육의 필요에 따라 증축 또는 개축되었다. 이렇게 완전히 일치하지 않는 시대적 흔적들은 오히려 무용 연구소가 박제된 전시물이 아니라, 사용자와 함께 끊임없이 조정되어 온 작업 공간이었음을 설명해 준다.[^8] [^9]
 
-![차이쥐에위이 무용 연구사 건축물 외관](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)[^13]
+[![차이쥐에위이 무용 연구사 건축물 외관](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
 _그림 2: 차이쥐에위이 무용 연구사 건축물 외관. 촬영: 임고지(林高志), CC BY-SA 4.0 라이선스. 원본 이미지 URL: [Wikimedia Commons 원본 파일](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). 라이선스 및 아카이브 설명: Wikimedia Commons 파일 페이지. 수정되지 않음._
 

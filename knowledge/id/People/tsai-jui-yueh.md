@@ -36,7 +36,7 @@ translatedAt: '2026-11-27T12:14:52+08:00'
 
 Pada tahun 1946, Tsai Jui-yueh (蔡瑞月) yang berusia 25 tahun kembali ke Taiwan dari Jepang menggunakan kapal, dan ia menciptakan "Lagu India" di atas kapal tersebut. Pada tahun 1949, suaminya, Lei Shih-yu (雷石榆), ditangkap oleh pemerintah dan dideportasi; beberapa bulan kemudian, Tsai juga menjadi tahanan politik dan dikirim ke Green Island (綠島). Setelah bebas pada tahun 1953, ia membuka kembali sekolah tari, yang akhirnya berlokasi di sebuah asrama kayu bergaya Jepang di Zhongshan North Road, Taipei. [^1] [^2] [^3]
 
-![Gerbang Sanggar Tari Tsai Jui-yueh, difoto pada tahun 2013](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)[^12]
+[![Gerbang Sanggar Tari Tsai Jui-yueh, difoto pada tahun 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
 _Gambar 1: Gerbang Sanggar Tari Tsai Jui-yueh. Fotografi: lienyuan lee, dilisensikan di bawah CC BY 3.0. Tautan gambar asli: [Wikimedia Commons original file](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Penjelasan lisensi dan arsip: [Halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Tidak ada modifikasi._
 
@@ -68,7 +68,7 @@ Tak lama setelah kembali ke Tainan pada tahun 1946, Tsai Jui-yueh menyelenggarak
 
 Nilai bangunan ini tidak hanya berasal dari siapa yang pernah tinggal di sana. Data arsip dan situs menunjukkan bahwa bangunan tersebut awalnya adalah asrama pegawai sipil pada masa penjajahan Jepang, dibangun sekitar tahun 1925, dan kemudian ditambah atau direnovasi karena kebutuhan pengajaran tari. Jejak periode yang tidak sepenuhnya seragam ini justru menunjukkan bahwa sanggar tari bukanlah barang pajangan yang disegel, melainkan ruang kerja yang terus disesuaikan seiring penggunaan. [^8] [^9]
 
-![Eksterior bangunan Sanggar Tari Tsai Jui-yueh](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)[^13]
+[![Eksterior bangunan Sanggar Tari Tsai Jui-yueh](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
 _Gambar 2: Eksterior bangunan Sanggar Tari Tsai Jui-yueh. Fotografi: Lin Kao-chih, dilisensikan di bawah CC BY-SA 4.0. Tautan gambar asli: [Wikimedia Commons original file](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Penjelasan lisensi dan arsip: Halaman berkas Wikimedia Commons. Tidak ada modifikasi._
 

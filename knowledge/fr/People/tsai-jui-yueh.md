@@ -36,7 +36,7 @@ translatedAt: '2026-11-27T06:27:44.256325+00:00'
 
 En 1946, Tsai Jui-yueh, âgée de 25 ans, rentre de voyage au Japon vers Taïwan par bateau, où elle chorégraphie 《Chanson de l'Inde》. En 1949, son mari Lei Shih-yu est arrêté et expulsé par le gouvernement ; quelques mois plus tard, elle devient elle aussi une prisonnière politique et est envoyée sur l'île de Green Island. Après sa libération en 1953, elle rouvre une école de danse, installant finalement ses salles de classe dans un dortoir en bois de style japonais situé sur la route Zhongshan North à Taipei. [^1] [^2] [^3]
 
-![Entrée du Tsai Jui-yueh Dance Research Institute, photographié en 2013](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)[^12]
+[![Entrée du Tsai Jui-yueh Dance Research Institute, photographié en 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
 _Fig. 1 : Entrée du Tsai Jui-yueh Dance Research Institute. Photographie : lienyuan lee, sous licence CC BY 3.0. Lien vers l'image originale : [Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Informations sur la licence et le fichier : [Page du fichier Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Non modifiée._
 
@@ -68,7 +68,7 @@ En 1946, peu après son retour à Tainan, Tsai Jui-yueh se produit lors d'une re
 
 La valeur de ce bâtiment ne réside pas seulement dans l'identité de ses anciens occupants. Les archives et les données relatives au site indiquent que le bâtiment était à l'origine un logement pour fonctionnaires de l'époque coloniale japonaise, construit vers 1925, puis agrandi ou remanié par la suite pour répondre aux besoins de l'enseignement de la danse. Ces traces de périodes chronologiquement imparfaites démontrent au contraire que le groupe de danse n'était pas une pièce d'exposition figée, mais un espace de travail en constante adaptation selon ses utilisateurs. [^8] [^9]
 
-![Extérieur du bâtiment du Tsai Jui-yueh Dance Research Institute](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)[^13]
+[![Extérieur du bâtiment du Tsai Jui-yueh Dance Research Institute](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
 _Figure 2 : Extérieur du bâtiment du Tsai Jui-yueh Dance Research Institute. Photographie : Lin Kao-chih, sous licence CC BY-SA 4.0. URL de l'image originale : [Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Licence et description des archives : page de fichier Wikimedia Commons. Non modifiée._
 

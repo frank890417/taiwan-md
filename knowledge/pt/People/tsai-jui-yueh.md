@@ -36,7 +36,7 @@ translatedAt: '2026-11-27T03:31:44.844218+00:00'
 
 Em 1946, aos 25 anos, Tsai Jui-yueh retornou ao Taiwan vindo do Japão por navio, compondo 《Canção da Índia》 durante a viagem. Em 1949, seu marido, Lei Shih-yu, foi preso e expulso pelo governo; poucos meses depois, ela também se tornou uma prisioneira política, sendo enviada para Green Island. Após ser libertada em 1953, ela reabriu sua escola de dança, estabelecendo finalmente suas salas de aula em um alojamento de madeira de estilo japonês na Zhongshan North Road, em Taipé. [^1] [^2] [^3]
 
-![Entrada do Tsai Jui-yueh Dance Research Institute, fotografada em 2013](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)[^12]
+[![Entrada do Tsai Jui-yueh Dance Research Institute, fotografada em 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
 _Figura 1: Entrada do Tsai Jui-yueh Dance Research Institute. Fotografia: lienyuan lee, licenciada sob CC BY 3.0. URL original da imagem: [Arquivo original no Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Licença e descrição do arquivo: [Página do arquivo no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Sem modificações._
 
@@ -68,7 +68,7 @@ Em 1946, pouco depois de retornar a Tainan, Tsai Jui-yueh apresentou suas dança
 
 O valor deste edifício não advém apenas de quem ali viveu. Arquivos e dados do local indicam que a estrutura era originalmente um dormitório para funcionários civis durante o período de ocupação japonesa, construído por volta de 1925, e que posteriormente sofreu ampliações ou reformas devido à necessidade do ensino da dança. Essas marcas de períodos não totalmente coincidentes explicam, na verdade, que o grupo de dança não era uma peça de exibição selada, mas um espaço de trabalho em constante ajuste conforme os seus utilizadores. [^8] [^9]
 
-![Exterior do edifício do Tsai Jui-yueh Dance Research Society](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)[^13]
+[![Exterior do edifício do Tsai Jui-yueh Dance Research Society](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
 _Figura 2: Exterior do edifício do Tsai Jui-yueh Dance Research Society. Fotografia: Lin Kao-chih, licenciada sob CC BY-SA 4.0. URL original da imagem: [Arquivo original no Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Licença e descrição de arquivo: Página de arquivo do Wikimedia Commons. Sem modificações nesta versão._
 

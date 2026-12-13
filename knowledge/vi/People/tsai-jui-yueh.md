@@ -36,7 +36,7 @@ translatedAt: '2026-11-27T03:38:46.928199+00:00'
 
 Năm 1946, Thái Thụy Nguyệt ở tuổi 25 đã đi tàu từ Nhật Bản trở về Đài Loan và biên đạo nên tác phẩm 《Khúc ca Ấn Độ》 ngay trên tàu. Năm 1949, chồng bà là Lôi Thạch Du (Lei Shi-yu) bị chính quyền bắt giữ và trục xuất; vài tháng sau, bà cũng trở thành tù nhân chính trị và bị đưa đến đảo Lục đảo (Green Island). Sau khi ra tù vào năm 1953, bà mở lại trường dạy múa, cuối cùng đặt lớp học tại một dãy nhà gỗ kiểu Nhật trên đường Trung Sơn Bắc, Đài Bắc. [^1] [^2] [^3]
 
-![Cổng chính của Đoàn nghiên cứu múa Thái Thụy Nguyệt, chụp năm 2013](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)[^12]
+[![Cổng chính của Đoàn nghiên cứu múa Thái Thụy Nguyệt, chụp năm 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
 _Hình 1: Cổng chính của Đoàn nghiên cứu múa Thái Thụy Nguyệt. Nhiếp ảnh: lienyuan lee, bản quyền CC BY 3.0. Liên kết gốc của ảnh: [Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Thông tin bản quyền và tệp: [Trang tệp Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Không có chỉnh sửa trong bài này._
 
@@ -68,7 +68,7 @@ Năm 1946, không lâu sau khi Thái Thụy Nguyệt (Tsai Jui-yueh) trở về 
 
 Giá trị của tòa nhà này không chỉ đến từ việc ai đã từng sống ở đó. Các tài liệu lưu trữ và dữ liệu về địa điểm cho thấy, công trình vốn là ký túc xá dành cho quan chức thời kỳ Nhật thuộc, được xây dựng vào khoảng năm 1925, sau đó được xây thêm hoặc cải tạo để đáp ứng nhu cầu giảng dạy múa. Những dấu vết không hoàn toàn đồng nhất về các thời kỳ này trái lại đã chứng minh rằng câu lạc bộ múa không phải là một hiện vật trưng bày bị đóng băng, mà là một không gian làm việc liên tục được điều chỉnh theo người sử dụng. [^8] [^9]
 
-![Ngoại thất tòa nhà Đoàn nghiên cứu múa Thái Thụy Nguyệt](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)[^13]
+[![Ngoại thất tòa nhà Đoàn nghiên cứu múa Thái Thụy Nguyệt](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
 _Hình 2: Ngoại thất tòa nhà Đoàn nghiên cứu múa Thái Thụy Nguyệt. Ảnh: Lâm Cao Chí (Lin Gao-zhi), được cấp phép theo CC BY-SA 4.0. Link ảnh gốc: [Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Chú thích bản quyền và tài liệu: Trang tệp Wikimedia Commons. Không có thay đổi trong lần này._
 
