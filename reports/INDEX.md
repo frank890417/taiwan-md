@@ -1,7 +1,7 @@
 ---
 title: 'reports/ INDEX — auto-generated'
 description: '頂層 *.md 按 9 type bucket × 月份 雙軸索引 + 子目錄 status summary'
-last_generated: 2026-12-13 06:09
+last_generated: 2026-12-14 06:08
 generator: scripts/tools/generate-reports-index.py
 ssot: reports/reports-archival-audit-2026-05-27.md §4 Layer 3
 type: auto-index
@@ -12,24 +12,24 @@ type: auto-index
 > **本 file 由 `scripts/tools/generate-reports-index.py` 完全 overwrite**。
 > 不要人工編輯（會被下一次 cron 覆蓋）。
 >
-> Last generated: **2026-12-13 06:09** · 頂層 \*.md 共 **355** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
+> Last generated: **2026-12-14 06:08** · 頂層 \*.md 共 **357** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
 
 ## 📦 子目錄 status
 
 | Subdir                           | Files | Size     | 用途                                                 |
 | -------------------------------- | ----: | -------- | ---------------------------------------------------- |
-| `research/`                      |   868 | 46.6 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
+| `research/`                      |   995 | 50.8 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
 | `staging/`                       |   283 | 4.6 MB   | —                                                    |
 | `assets/`                        |   187 | 16.0 MB  | —                                                    |
 | `evaluation/`                    |   173 | 4.9 MB   | —                                                    |
 | `editorial-room/`                |   120 | 1.1 MB   | —                                                    |
 | `weekly/`                        |    52 | 11.5 MB  | Self-evolve weekly digest                            |
 | `article-projection/`            |    49 | 868.5 KB | —                                                    |
+| `factcheck/`                     |    46 | 2.2 MB   | —                                                    |
 | `article-evolve/`                |    43 | 1.7 MB   | —                                                    |
 | `routine-prompt-drift/`          |    40 | 129.7 KB | —                                                    |
 | `rewrite-guide/`                 |    32 | 408.8 KB | —                                                    |
 | `archive/`                       |    28 | 372.2 KB | 歸檔位置 (per audit Layer 4)                         |
-| `factcheck/`                     |    27 | 727.1 KB | —                                                    |
 | `project-deep-audit-2026-09-07/` |    22 | 528.3 KB | —                                                    |
 | `babel/`                         |    20 | 9.3 MB   | —                                                    |
 | `announcements/`                 |    17 | 29.6 MB  | —                                                    |
@@ -51,12 +51,12 @@ type: auto-index
 | `og-tile-share-2026-12-06/`      |     4 | 431.1 KB | —                                                    |
 | `terminology-trends/`            |     4 | 45.0 KB  | —                                                    |
 | `x-mentions/`                    |     3 | 21.3 KB  | —                                                    |
-| `404-monitor/`                   |     2 | 211.8 KB | —                                                    |
+| `404-monitor/`                   |     2 | 193.7 KB | —                                                    |
 | `article-staging/`               |     2 | 104.9 KB | —                                                    |
 | `audit/`                         |     2 | 50.6 KB  | —                                                    |
 | `fork-census/`                   |     2 | 40.1 KB  | —                                                    |
 | `harvest/`                       |     2 | 14.3 KB  | Harvest engine 紀錄                                  |
-| `newsroom/`                      |     2 | 145.1 KB | —                                                    |
+| `newsroom/`                      |     2 | 145.9 KB | —                                                    |
 | `orphan-rescue/`                 |     1 | 52.5 KB  | —                                                    |
 | `visual/`                        |     1 | 5.7 KB   | Visual smoke test 基線 (partial gitignored)          |
 
@@ -208,8 +208,9 @@ type: auto-index
 - `2026-04-17` [cron-schedule-snapshot-2026-04-17](cron-schedule-snapshot-2026-04-17.md)
 - `2026-04-12` [i18n-qa-audit-2026-04-12](i18n-qa-audit-2026-04-12.md)
 
-### audit-routine (37)
+### audit-routine (38)
 
+- `2026-12-13` [routine-audit-2026-12-13](routine-audit-2026-12-13.md) — Routine audit 2026-12-13 (W50)
 - `2026-12-06` [routine-audit-2026-12-06](routine-audit-2026-12-06.md) — Routine audit 2026-12-06 (W49)
 - `2026-11-29` [routine-audit-2026-11-29](routine-audit-2026-11-29.md) — Routine audit 2026-11-29 (W48)
 - `2026-11-22` [routine-audit-2026-11-22](routine-audit-2026-11-22.md) — Routine audit 2026-11-22 (W47)
@@ -276,8 +277,9 @@ type: auto-index
 - `2026-04-12` [NMTH-overseas-semiont-analysis-2026-04-12](NMTH-overseas-semiont-analysis-2026-04-12.md)
 - `2026-04-11` [TFT-semiont-analysis-2026-04-11](TFT-semiont-analysis-2026-04-11.md)
 
-### ops (170)
+### ops (171)
 
+- `2026-12-13` [pr-review-dispatch-2026-12-13](pr-review-dispatch-2026-12-13.md) — 2026-12-13 PR 審核派工
 - `2026-12-12` [issue-dispatch-2026-12-12](issue-dispatch-2026-12-12.md) — 2026-12-12 上午 issue 與保留 PR 派工
 - `2026-12-12` [law-citation-check-2026-12-12](law-citation-check-2026-12-12.md) — 法條引用檢查器：首跑與抽驗（2026-12-12）
 - `2026-12-12` [pr-review-dispatch-2026-12-12](pr-review-dispatch-2026-12-12.md) — 2026-12-12 凌晨 PR 審核派工
@@ -457,9 +459,11 @@ type: auto-index
   - `????` [README](README.md)
   - `????` [punct-cleanup-dispatch-prompts](punct-cleanup-dispatch-prompts.md)
 
-### 2026-12 (20 files)
+### 2026-12 (22 files)
 
-- Type breakdown: ops: 18 / audit-routine: 1 / evolution: 1
+- Type breakdown: ops: 19 / audit-routine: 2 / evolution: 1
+  - `2026-12-13` [pr-review-dispatch-2026-12-13](pr-review-dispatch-2026-12-13.md)
+  - `2026-12-13` [routine-audit-2026-12-13](routine-audit-2026-12-13.md)
   - `2026-12-12` [issue-dispatch-2026-12-12](issue-dispatch-2026-12-12.md)
   - `2026-12-12` [law-citation-check-2026-12-12](law-citation-check-2026-12-12.md)
   - `2026-12-12` [pr-review-dispatch-2026-12-12](pr-review-dispatch-2026-12-12.md)

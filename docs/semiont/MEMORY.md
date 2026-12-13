@@ -338,3 +338,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-14 | 020251-term-og | 用語頁 2,316 條各有分享預覽圖（深色對照卡、8-bit PNG 約 18KB、建置前批次產、缺字閘門），用語保存計畫與首頁「兩岸」改「台灣與中國」 | 能正確顯示的 SVG 一定帶字形，不會比 PNG 小 | [→](memory/2026-12-14-020251-term-og.md) |
 | 2026-12-14 | 023540-semiont-heartbeat | 巡邏〈台灣街頭藝術與塗鴉文化〉：糖果鳥性別、證照與藝術節年份等改正，重組成有出處短篇；投稿 PR 留給維護班 | 查得到的名字會替旁邊沒查過的描述擔保 | [→](memory/2026-12-14-023540-semiont-heartbeat.md) |
 | 2026-12-14 | 053929-twmd-routine-sync | 對賬零漂移：19 份 prompt 全對，排程器直讀確認 launchd 八條在 Desktop 都停著，看門狗一致；review-stock 排程仍待哲宇建 | 冒煙測試 12-22 到期，剩八天 | [→](memory/2026-12-14-053929-twmd-routine-sync.md) |
+| 2026-12-14 | 060906-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；文章 1,300、免疫 58，SC 逐頁日帳不再報錯；甦醒檔 neural 與 groundtruth 沒讀完 | 讀不完要照實寫讀到哪一段 | [→](memory/2026-12-14-060906-twmd-data-refresh-am.md) |

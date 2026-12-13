@@ -1,14 +1,14 @@
 {
   "note": "全站預設分享圖。由 scripts/core/generate-default-og.mjs 產生，別手改；數字無條件捨去後沒變就不重畫。",
-  "generatedAt": "2026-12-06",
-  "signature": "80efa14c8a618f96",
+  "generatedAt": "2026-12-13",
+  "signature": "66b44d5b65d0aed9",
   "raw": {
-    "articles": 1209,
+    "articles": 1300,
     "languages": 13,
-    "writers": 82
+    "writers": 85
   },
   "shown": {
-    "articles": 1200,
+    "articles": 1300,
     "languages": 13,
     "writers": 80
   },
@@ -40,7 +40,7 @@
     },
     {
       "lang": "fr",
-      "kb": 104,
+      "kb": 103,
       "contrast": 7.79
     },
     {

@@ -2,7 +2,7 @@
 "schema":1,
 "month":"2026-12",
 "site":"https://taiwan.md/",
-"generatedAt":"2026-12-13T03:20:58Z",
+"generatedAt":"2026-12-13T22:03:51Z",
 "source":"fetch-sc-pages.py ← ~/.config/taiwan-md/cache/sc-pages/daily/ (dataState=final)",
 "dates":["2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11"],
 "fields":{"c/i/p":"逐日：點擊／曝光／平均排名（曝光加權，0＝當天沒曝光）；只算正文網址，不含 #錨點","ac/ai":"逐日：#錨點（搜尋結果下的跳轉連結）點擊／曝光。曝光跟正文同框，不要加進 i；點擊不重複，文章點擊＝c＋ac","split":"本月合計按網址種類拆：[點擊, 曝光, 平均排名]；標籤＝語言[/alias|/redirect][/noslash]，'#'＝錨點","site.clicks/impressions":"全站無維度數字（SC 介面頂端那個）；page 列加總另記 pageRow*，兩者不必相等","flags":"desktopNoClick：單一網址本月 ≥1000 曝光、點擊率 <0.05%（page 列），裝置樣本 ≥500 且桌機 ≥95%。符合規則不等於證實是機器；只標記不剔除。siteDaily.flaggedImpressions＝這些網址的逐日曝光"},
