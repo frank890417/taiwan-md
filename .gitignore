@@ -7,6 +7,8 @@ public/spore-images/
 # generated OG images (produced by scripts/core/generate-og-images.mjs)
 # CI 或本地按需產生，不入 repo — 避免 500+ 文章 × 4 語言 × binary 膨脹
 public/og-images/
+# 用語頁分享預覽圖（scripts/core/generate-term-og.mjs 產，CI 用 actions/cache 保存）
+public/og-term/
 
 # dependencies
 # 沒有結尾斜線是刻意的：semiont-worktree.sh 建 worktree 時把 node_modules 做成

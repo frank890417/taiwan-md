@@ -966,10 +966,10 @@ export const terminologyUI = {
     'popup.china': '🇨🇳 China',
   },
   'zh-TW': {
-    'meta.title': '用語保存計畫：兩岸用語對照與台灣說法',
+    'meta.title': '用語保存計畫：台灣與中國用語對照',
     // 2026-11-04 evolve：數字跟 hero 的「N 個詞條／N 個來源」同一個來源
     'meta.description':
-      '收錄 {terms} 組兩岸用語對照：中國說法、台灣說法、詞源與分歧原因，引用 {sources} 個來源。查一個詞算不算中國用語、台灣怎麼說，也能用轉換器整段改寫。',
+      '收錄 {terms} 組台灣與中國用語對照：中國說法、台灣說法、詞源與分歧原因，引用 {sources} 個來源。查一個詞算不算中國用語、台灣怎麼說，也能用轉換器整段改寫。',
     'hero.title': '📖 用語保存計畫',
     'hero.titleSub': 'Terminology Preservation',
     'hero.intro1':
@@ -997,8 +997,9 @@ export const terminologyUI = {
     'fork.E': 'E 正在分歧',
     'fork.F': 'F 同詞不同語感',
     // 說明句跟 src/pages/terminology/[id].astro 的 forkTypeBlurbs 同一套
-    'fork.A.desc': '兩岸完全不同的詞，多半是台灣留下的日語底層，中國另起爐灶。',
-    'fork.B.desc': '1949 年後兩岸分流，同一個概念各自演化出不同說法。',
+    'fork.A.desc':
+      '台灣與中國完全不同的詞，多半是台灣留下的日語底層，中國另起爐灶。',
+    'fork.B.desc': '1949 年後台灣與中國分流，同一個概念各自演化出不同說法。',
     'fork.C.desc': '網路時代才冒出來的新詞，兩邊各自長出自己的講法。',
     'fork.D.desc': '底層來自台語、客語或原住民語，中國沒有對應的在地詞。',
     'fork.E.desc': '還在分歧中的詞，兩邊講法都聽得懂，但各有偏好。',

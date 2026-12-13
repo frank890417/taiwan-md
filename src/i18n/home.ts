@@ -261,7 +261,7 @@ export const homeUI = {
       'From prehistory to today, each era linked to the articles about it.',
     'home.hall.res.terminology.name': 'Terminology',
     'home.hall.res.terminology.desc':
-      'Cross-strait vocabulary side by side: the PRC term, the Taiwanese term, and why they parted.',
+      'Taiwan and China vocabulary side by side: the PRC term, the Taiwanese term, and why they parted.',
     'home.hall.res.converter.name': 'Terminology converter',
     'home.hall.res.converter.desc':
       'Paste a passage and replace PRC usage with the words people use in Taiwan.',
@@ -566,7 +566,7 @@ export const homeUI = {
       '先史時代から今日まで、各時代にサイト上の記事がつながります。',
     'home.hall.res.terminology.name': '用語集',
     'home.hall.res.terminology.desc':
-      '両岸の用語対照。中国の言い方、台湾の言い方、語源と分かれた理由。',
+      '台湾と中国の用語対照。中国の言い方、台湾の言い方、語源と分かれた理由。',
     'home.hall.res.converter.name': '用語変換ツール',
     'home.hall.res.converter.desc':
       '文章を貼り付けると、中国の用語を台湾での言い方に置き換えます。',
@@ -873,7 +873,7 @@ export const homeUI = {
       '선사 시대부터 오늘까지, 각 시대마다 사이트의 글이 이어집니다.',
     'home.hall.res.terminology.name': '용어집',
     'home.hall.res.terminology.desc':
-      '양안 용어 대조: 중국식 표현, 대만식 표현, 어원과 갈라진 이유.',
+      '대만과 중국의 용어 대조: 중국식 표현, 대만식 표현, 어원과 갈라진 이유.',
     'home.hall.res.converter.name': '용어 변환기',
     'home.hall.res.converter.desc':
       '글을 붙여 넣으면 중국식 용어를 대만에서 쓰는 말로 바꿔 줍니다.',
@@ -1190,7 +1190,7 @@ export const homeUI = {
       'Từ thời tiền sử đến hôm nay, mỗi thời kỳ nối với các bài viết trên trang.',
     'home.hall.res.terminology.name': 'Kho thuật ngữ',
     'home.hall.res.terminology.desc':
-      'Đối chiếu từ ngữ hai bờ: cách nói của Trung Quốc đại lục, cách nói của Đài Loan, nguồn gốc từ và lý do hai bên phân hóa.',
+      'Đối chiếu từ ngữ Đài Loan và Trung Quốc: cách nói của Trung Quốc đại lục, cách nói của Đài Loan, nguồn gốc từ và lý do hai bên phân hóa.',
     'home.hall.res.converter.name': 'Công cụ chuyển đổi thuật ngữ',
     'home.hall.res.converter.desc':
       'Dán một đoạn văn, công cụ sẽ đổi cách dùng từ của Trung Quốc đại lục sang cách nói của người Đài Loan.',
@@ -1505,7 +1505,7 @@ export const homeUI = {
       'Dari prasejarah hingga hari ini, tiap masa terhubung ke artikel-artikel di situs.',
     'home.hall.res.terminology.name': 'Kamus Istilah',
     'home.hall.res.terminology.desc':
-      'Perbandingan kosakata dua sisi Selat: istilah Tiongkok daratan, istilah Taiwan, asal-usul kata, dan sebab keduanya berpisah.',
+      'Perbandingan kosakata Taiwan dan Tiongkok: istilah Tiongkok daratan, istilah Taiwan, asal-usul kata, dan sebab keduanya berpisah.',
     'home.hall.res.converter.name': 'Pengonversi Istilah',
     'home.hall.res.converter.desc':
       'Tempel sebuah teks, lalu ganti istilah gaya Tiongkok daratan dengan kata-kata yang dipakai di Taiwan.',
@@ -1820,7 +1820,7 @@ export const homeUI = {
       'Da pré-história até hoje, cada época ligada aos artigos do site.',
     'home.hall.res.terminology.name': 'Glossário',
     'home.hall.res.terminology.desc':
-      'Vocabulário comparado dos dois lados do Estreito: o termo da RPC, o termo taiwanês, a etimologia e o motivo da divergência.',
+      'Vocabulário comparado de Taiwan e da China: o termo da RPC, o termo taiwanês, a etimologia e o motivo da divergência.',
     'home.hall.res.converter.name': 'Conversor de terminologia',
     'home.hall.res.converter.desc':
       'Cole um texto e troque os termos da RPC pelas palavras usadas em Taiwan.',
@@ -2134,7 +2134,7 @@ export const homeUI = {
       'प्रागैतिहासिक काल से आज तक, हर कालखंड अपने लेखों से जुड़ा।',
     'home.hall.res.terminology.name': 'शब्दावली कोश',
     'home.hall.res.terminology.desc':
-      'जलडमरूमध्य के दोनों ओर की शब्दावली आमने-सामने: चीनी शब्द, ताइवानी शब्द, उनकी व्युत्पत्ति और अलग होने का कारण।',
+      'ताइवान और चीन की शब्दावली आमने-सामने: चीनी शब्द, ताइवानी शब्द, उनकी व्युत्पत्ति और अलग होने का कारण।',
     'home.hall.res.converter.name': 'शब्दावली परिवर्तक',
     'home.hall.res.converter.desc':
       'कोई अनुच्छेद चिपकाइए और चीनी शब्दों को वे शब्द बनाइए जो ताइवान के लोग बोलते हैं।',
@@ -2443,7 +2443,7 @@ export const homeUI = {
       'من ما قبل التاريخ إلى اليوم، وكل حقبة مرتبطة بمقالاتها.',
     'home.hall.res.terminology.name': 'قاموس المصطلحات',
     'home.hall.res.terminology.desc':
-      'مصطلحات ضفتي المضيق جنبًا إلى جنب: اللفظ الصيني واللفظ التايواني وأصله وسبب افتراقهما.',
+      'مصطلحات تايوان والصين جنبًا إلى جنب: اللفظ الصيني واللفظ التايواني وأصله وسبب افتراقهما.',
     'home.hall.res.converter.name': 'محوّل المصطلحات',
     'home.hall.res.converter.desc':
       'الصق نصًا واستبدل المصطلحات الصينية بالألفاظ التي يستخدمها أهل تايوان.',
@@ -2755,7 +2755,7 @@ export const homeUI = {
       'От доисторических времён до наших дней, каждая эпоха связана со статьями о ней.',
     'home.hall.res.terminology.name': 'Терминология',
     'home.hall.res.terminology.desc':
-      'Лексика двух берегов пролива бок о бок: материковый термин, тайваньский термин, их происхождение и причина расхождения.',
+      'Лексика Тайваня и Китая бок о бок: материковый термин, тайваньский термин, их происхождение и причина расхождения.',
     'home.hall.res.converter.name': 'Конвертер терминологии',
     'home.hall.res.converter.desc':
       'Вставьте текст и замените материковые китайские выражения словами, которыми пользуются на Тайване.',
@@ -3071,7 +3071,7 @@ export const homeUI = {
       'Von der Vorgeschichte bis heute, jede Epoche mit den Artikeln der Seite verknüpft.',
     'home.hall.res.terminology.name': 'Begriffsbuch',
     'home.hall.res.terminology.desc':
-      'Wortschatz beiderseits der Taiwanstraße im Vergleich: der Begriff in der VR China, der Begriff in Taiwan, Herkunft und Gründe der Abweichung.',
+      'Wortschatz aus Taiwan und China im Vergleich: der Begriff in der VR China, der Begriff in Taiwan, Herkunft und Gründe der Abweichung.',
     'home.hall.res.converter.name': 'Terminologie-Konverter',
     'home.hall.res.converter.desc':
       'Füge einen Text ein und ersetze Begriffe aus der VR China durch die Wörter, die man in Taiwan verwendet.',
@@ -3356,7 +3356,7 @@ export const homeUI = {
     'home.hall.res.timeline.desc': '從史前到今天，每個時期接著站上的文章。',
     'home.hall.res.terminology.name': '用語庫',
     'home.hall.res.terminology.desc':
-      '兩岸用語對照：中國說法、台灣說法、詞源與分歧的原因。',
+      '台灣與中國用語對照：中國說法、台灣說法、詞源與分歧的原因。',
     'home.hall.res.converter.name': '用語轉換器',
     'home.hall.res.converter.desc': '貼上一段文字，把中國用語換成台灣的說法。',
     'home.hall.res.lifetree.name': '生命樹',
@@ -3672,7 +3672,7 @@ export const homeUI = {
       "De la préhistoire à aujourd'hui, chaque époque reliée aux articles du site.",
     'home.hall.res.terminology.name': 'Lexique',
     'home.hall.res.terminology.desc':
-      "Vocabulaire comparé de part et d'autre du détroit : le terme de la RPC, le terme taïwanais, leur étymologie et la raison de leur divergence.",
+      'Vocabulaire comparé de Taïwan et de la Chine : le terme de la RPC, le terme taïwanais, leur étymologie et la raison de leur divergence.',
     'home.hall.res.converter.name': 'Convertisseur de terminologie',
     'home.hall.res.converter.desc':
       'Collez un texte et remplacez les usages de la RPC par les mots employés à Taïwan.',
@@ -3988,7 +3988,7 @@ export const homeUI = {
       'De la prehistoria a hoy, cada época enlazada con los artículos del sitio.',
     'home.hall.res.terminology.name': 'Glosario',
     'home.hall.res.terminology.desc':
-      'Vocabulario comparado entre ambos lados del Estrecho: el término de la RPC, el término taiwanés, su etimología y por qué divergen.',
+      'Vocabulario comparado de Taiwán y China: el término de la RPC, el término taiwanés, su etimología y por qué divergen.',
     'home.hall.res.converter.name': 'Conversor de terminología',
     'home.hall.res.converter.desc':
       'Pega un texto y cambia los términos de la RPC por los que se usan en Taiwán.',

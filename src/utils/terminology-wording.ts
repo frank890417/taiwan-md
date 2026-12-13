@@ -5,7 +5,7 @@
  * （tests/terminology-wording.test.mjs），不用整站 build 才看得到字。
  *
  * 四層說法（2026-10-10 哲宇拍板 OBSERVER-QUEUE #76 選項 C）：
- *   diverging   fork_type E：兩岸正在分歧，雙方都聽得懂
+ *   diverging   fork_type E：台灣與中國正在分歧，雙方都聽得懂
  *   same-word   fork_type F：同一個詞，語感與常用度不同
  *   evidenced   其餘分類、而且條目有佐證（詞源任一欄位，或 usage 範疇）
  *               → 保留原本的直述句「是中國大陸的用法／常見說法」
@@ -117,19 +117,20 @@ export function termWording(i: TermWordingInput): TermWording {
     case 'diverging':
       return {
         bucket,
-        lead: `「${c}」是兩岸正在分歧的詞，雙方大致都聽得懂；台灣這邊多半說「${t}」${alt}。`,
-        faqAnswer: `「${c}」兩岸都在用、正在分歧，台灣這邊習慣說「${t}」。`,
+        lead: `「${c}」是台灣與中國正在分歧的詞，雙方大致都聽得懂；台灣這邊多半說「${t}」${alt}。`,
+        faqAnswer: `「${c}」台灣與中國都在用、正在分歧，台灣這邊習慣說「${t}」。`,
         seoLead: `中國說「${c}」，台灣說「${t}」。`,
         heroSubtitle: `在台灣，「${c}」要說「${t}」。`,
       };
     case 'same-word':
       return {
         bucket,
-        lead: `「${c}」兩岸都在用，但語感與常用度不太一樣；台灣這邊比較常說「${t}」${alt}。`,
-        faqAnswer: `「${c}」兩岸都用，但語感不同；台灣這邊比較常說「${t}」。`,
-        // OBSERVER-QUEUE #156 A（2026-12-13）：F 類是兩岸都用的詞，頁首與 meta 不說「要說」。
-        seoLead: `「${c}」兩岸都用，台灣比較常說「${t}」。`,
-        heroSubtitle: `「${c}」兩岸都用，台灣比較常說「${t}」。`,
+        lead: `「${c}」台灣與中國都在用，但語感與常用度不太一樣；台灣這邊比較常說「${t}」${alt}。`,
+        faqAnswer: `「${c}」台灣與中國都用，但語感不同；台灣這邊比較常說「${t}」。`,
+        // OBSERVER-QUEUE #156 A（2026-12-13）：F 類是台灣與中國都用的詞，頁首與 meta 不說「要說」。
+        // 2026-12-14 哲宇：不用「兩岸」，用「台灣與中國」。
+        seoLead: `「${c}」台灣與中國都用，台灣比較常說「${t}」。`,
+        heroSubtitle: `「${c}」台灣與中國都用，台灣比較常說「${t}」。`,
       };
     case 'evidenced':
       return {
@@ -300,7 +301,7 @@ export function termSeo(i: TermSeoInput): TermSeo {
       kind: 'lookup',
       title:
         i.bucket === 'same-word'
-          ? `「${c}」台灣怎麼說？兩岸都用，台灣比較常說「${t}」`
+          ? `「${c}」台灣怎麼說？台灣與中國都用，台灣比較常說「${t}」`
           : `「${c}」台灣怎麼說？台灣用語是「${t}」`,
       description: i.seoLead + (i.forkBlurb || '') + tail,
     };
