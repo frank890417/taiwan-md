@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T12:32:12+08:00",
-    "zhCommitHead": "30403006d8",
+    "lastUpdated": "2026-12-13T13:02:02+08:00",
+    "zhCommitHead": "b521241254",
     "totalZh": 1254,
     "activeLanguages": [
       "en",
@@ -68,34 +68,34 @@
       },
       "id": {
         "total_zh": 1254,
-        "fresh": 1218,
+        "fresh": 1219,
         "stale": 13,
         "metadata_stale": 9,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1254,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 9,
         "metadata_stale": 4,
-        "missing": 15,
+        "missing": 14,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1254,
-        "fresh": 1205,
-        "stale": 20,
+        "fresh": 1206,
+        "stale": 19,
         "metadata_stale": 8,
         "missing": 21,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1254,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 11,
         "metadata_stale": 4,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       },
       "ru": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1254,
-        "fresh": 1176,
+        "fresh": 1177,
         "stale": 31,
         "metadata_stale": 37,
-        "missing": 10,
+        "missing": 9,
         "orphan": 0
       }
     },
@@ -106009,7 +106009,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Politics/recall-system.md",
+          "translatedFrom": "Politics/罷免制度.md",
+          "sourceCommitSha": "be1bd7bcc2",
+          "sourceContentHash": "sha256:267489414d60086d",
+          "sourceBodyHash": "sha256:47feed58c2dbb0a9",
+          "translatedAt": "2026-12-13T09:10:28+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 35227,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -106707,8 +106720,8 @@
           "sourceContentHash": "sha256:33da7345fe861dcc",
           "sourceBodyHash": "sha256:dfe49c6553080825",
           "translatedAt": "2026-12-13T02:50:26.123603+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b5212412",
+          "translationLastModified": "2026-12-13T12:32:13+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 46004,
@@ -156351,10 +156364,36 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/xie-xuehong.md",
+          "translatedFrom": "People/謝雪紅.md",
+          "sourceCommitSha": "0ae316cd5c",
+          "sourceContentHash": "sha256:cee2c42a4bd8f587",
+          "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
+          "translatedAt": "2026-12-13T09:10:14+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 36816,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/xie-xuehong.md",
+          "translatedFrom": "People/謝雪紅.md",
+          "sourceCommitSha": "0ae316cd5c",
+          "sourceContentHash": "sha256:cee2c42a4bd8f587",
+          "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
+          "translatedAt": "2026-12-13T09:10:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 35993,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -194493,8 +194532,8 @@
           "sourceContentHash": "sha256:ca581d97a73f60d8",
           "sourceBodyHash": "sha256:0664d221de689a30",
           "translatedAt": "2026-12-13T09:10:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b5212412",
+          "translationLastModified": "2026-12-13T12:32:13+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 38382,
@@ -194506,7 +194545,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/kingdom-of-middag.md",
+          "translatedFrom": "History/大肚王國.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:ca581d97a73f60d8",
+          "sourceBodyHash": "sha256:0664d221de689a30",
+          "translatedAt": "2026-12-13T09:10:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 47164,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/History/kingdom-of-middag.md",
@@ -227337,18 +227389,18 @@
         "hi": {
           "path": "hi/Culture/taiwan-religion-and-temple-culture.md",
           "translatedFrom": "Culture/台灣宗教與寺廟文化.md",
-          "sourceCommitSha": "4f3974f86",
-          "sourceContentHash": "sha256:e70a2042c1d5dde1",
-          "sourceBodyHash": "sha256:686b83435fcce4c2",
-          "translatedAt": "2026-09-23T15:16:35.917077+00:00",
+          "sourceCommitSha": "a427382725",
+          "sourceContentHash": "sha256:c32769188e20a14b",
+          "sourceBodyHash": "sha256:a513b963227b885c",
+          "translatedAt": "2026-12-13T04:41:40.417940+00:00",
           "translationLastCommit": "a3138766",
           "translationLastModified": "2026-10-21T09:01:57+08:00",
           "inferred": false,
-          "footnoteDefs": 45,
-          "bytes": 84045,
+          "footnoteDefs": 46,
+          "bytes": 101576,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (46→45)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Culture/taiwan-religion-and-temple-culture.md",
