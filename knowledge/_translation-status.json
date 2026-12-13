@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T06:04:53+08:00",
-    "zhCommitHead": "bc81340dc1",
+    "lastUpdated": "2026-12-14T06:17:16+08:00",
+    "zhCommitHead": "b675f37aa4",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -20,34 +20,34 @@
     "summary": {
       "en": {
         "total_zh": 1302,
-        "fresh": 1222,
+        "fresh": 1223,
         "stale": 22,
         "metadata_stale": 12,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1302,
-        "fresh": 1220,
+        "fresh": 1221,
         "stale": 21,
         "metadata_stale": 14,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1302,
-        "fresh": 1219,
+        "fresh": 1220,
         "stale": 25,
         "metadata_stale": 11,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "es": {
         "total_zh": 1302,
-        "fresh": 1217,
+        "fresh": 1218,
         "stale": 28,
         "metadata_stale": 10,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "fr": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1302,
-        "fresh": 1172,
+        "fresh": 1173,
         "stale": 42,
         "metadata_stale": 41,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       }
     },
@@ -207177,7 +207177,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/zheng-keshuang.md",
+          "translatedFrom": "History/鄭克塽.md",
+          "sourceCommitSha": "5b52c57639",
+          "sourceContentHash": "sha256:c52e676d7dc76fa1",
+          "sourceBodyHash": "sha256:c8a7d007886b7534",
+          "translatedAt": "2026-12-14T01:08:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 40149,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -232286,8 +232299,8 @@
           "sourceContentHash": "sha256:fdc4c371a8a08bc2",
           "sourceBodyHash": "sha256:46c9a187acdb6c49",
           "translatedAt": "2026-12-14T01:07:49+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "584be446",
+          "translationLastModified": "2026-12-14T06:04:54+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 45749,
@@ -248334,16 +248347,68 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Culture/pe-oe-ji.md",
+          "translatedFrom": "Culture/白話字.md",
+          "sourceCommitSha": "8fb9bce086",
+          "sourceContentHash": "sha256:1637980baa911283",
+          "sourceBodyHash": "sha256:9c2e3cb4b511c442",
+          "translatedAt": "2026-12-14T01:07:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 33902,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/pe-oe-ji.md",
+          "translatedFrom": "Culture/白話字.md",
+          "sourceCommitSha": "8fb9bce086",
+          "sourceContentHash": "sha256:1637980baa911283",
+          "sourceBodyHash": "sha256:9c2e3cb4b511c442",
+          "translatedAt": "2026-12-14T01:07:40+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 37769,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Culture/pe-oe-ji.md",
+          "translatedFrom": "Culture/白話字.md",
+          "sourceCommitSha": "8fb9bce086",
+          "sourceContentHash": "sha256:1637980baa911283",
+          "sourceBodyHash": "sha256:9c2e3cb4b511c442",
+          "translatedAt": "2026-12-14T01:07:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 32001,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Culture/pe-oe-ji.md",
+          "translatedFrom": "Culture/白話字.md",
+          "sourceCommitSha": "8fb9bce086",
+          "sourceContentHash": "sha256:1637980baa911283",
+          "sourceBodyHash": "sha256:9c2e3cb4b511c442",
+          "translatedAt": "2026-12-14T01:07:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 36553,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
