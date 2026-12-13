@@ -1,17 +1,17 @@
 ---
-title: 'Lin Shuangwen: The Emperor of the Landless Drifters Who Could Not Become King of Taiwan'
-description: 'After Zhu Yigui, this leader of the Heaven and Earth Society (Tiandihui) rose from Dali and in 1787 led an uprising that swept across much of Taiwan. A year later, division among the Zhangzhou, Quanzhou, and Hakka communities defeated him, and he was executed by slow slicing. The piece also covers what happened after his death.'
+title: 'Lin Shuang-wen: The Emperor of the *Luohanjiao*, but Never the King of Taiwan'
+description: 'Following Zhu Yi-gui, this Tiandihui leader rose from Dali to lead a massive 1787 rebellion that swept across Taiwan, only to be defeated by ethnic divisions and executed via death by a thousand cuts.'
 date: 2026-12-05
 updated: null
 category: 'People'
 tags:
   [
-    'Lin Shuangwen',
+    'Lin Shuang-wen',
     'Taiwan history',
-    'Qing period',
-    'popular uprising',
+    'Qing Dynasty rule',
+    'civil rebellion',
     'Dali',
-    'Lin Shuangwen Rebellion',
+    'Lin Shuang-wen Incident',
     'governance of Taiwan',
   ]
 subcategory: '歷史人物'
@@ -35,137 +35,139 @@ relatedDiary: null
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林爽文.md'
-sourceCommitSha: '35697babb9'
-sourceContentHash: 'sha256:75540e2637099df6'
-sourceBodyHash: 'sha256:8f50f19bc6275741'
-translatedAt: '2026-12-08T11:33:29+08:00'
+sourceCommitSha: '6d4e5104a0'
+sourceContentHash: 'sha256:d5944d4b7a8d5162'
+sourceBodyHash: 'sha256:ec0089e022e1cf75'
+translatedAt: '2026-12-13T09:10:01+08:00'
 ---
 
-# Lin Shuangwen: The Emperor of the Landless Drifters Who Could Not Become King of Taiwan
+# Lin Shuang-wen: The Emperor of the _Luohanjiao_, but Never the King of Taiwan
 
-> **30-second overview:** On Shuangwen Road in Dali, Taichung, lies the story of a man who led one of the largest popular uprisings of the Qing dynasty. In 1787 he led the secret Heaven and Earth Society (Tiandihui) in an uprising that spread from Changhua to Chiayi. But he was ultimately defeated by the "righteous militia" of rival ethnic groups. After his capture, he was taken to Beijing and executed by slow slicing.
+> **30-Second Overview:** Behind Shuang-wen Road in Dali, Taichung, lies a man who led one of the largest civil rebellions during the Qing Dynasty. In 1787, leading the secret Tiandihui (Heaven and Earth Society), he spearheaded an uprising that swept from Changhua to Chiayi. Ultimately, he was defeated by "Loyal Militia" (_Yimin_) forces composed of rival ethnic groups; after being captured, he was sent to Beijing to be executed by death by a thousand cuts (_lingchi_).
 
 ## A Road in Taichung
 
-Walk west from Taichung Station along Provincial Highway 3, cross a small stream, and you will find rows of buildings lining the road. Delivery trucks and scooters come and go, fashionable couples stroll the sidewalks, and mothers push strollers past the shops. The prosperity is much like the area around the station. Heading west on this road, you will notice a street with an intriguing name: "Shuangwen Road." Nearby stands a school called "Shuangwen Junior High School"——
+Walking down Provincial Highway 3 from the Taichung Railway Station and crossing a small stream, one easily notices the dense buildings surrounding this main road, bustling with delivery vehicles, fashionable couples shopping, and mothers pushing strollers. The prosperity is comparable to the area near Taichung Station. Heading west along this main road, you will encounter an interesting name: "Shuang-wen Road." There is even a school nearby called "Shuang-wen Junior High School"—
 
-No, this land is not urban. This is Dali District, once part of Taichung County and then known as Dali City. And no, this road has nothing to do with the TV drama; the road is called Shuangwen Road because of a man from Dali.
+No, this isn't the city center. This is Dali District, formerly part of Taichung County (then known as Dali City); and no, this road has nothing to do with "exciting stories" (_shuangju_). The reason it is named Shuang-wen Road is inextricably linked to a man from Dali.
 
-This Dali man was named Lin Shuangwen, the subject of this article.
+That man was Lin Shuang-wen (林爽文), the protagonist of this article.
 
-## A Life of Side Hustles and Smuggling
+## A Life of Smuggling and Slashing
 
-Let us return to this land more than two centuries ago. At that time, the area lay along a great river, with bamboo rafts tied to wooden stakes waiting to set off. People therefore called this place "Dali-yi" (Dali Stake), and "Dali" was the name given to it by the Indigenous peoples. The Qing court, which paid little attention to Taiwan, also forbade men from bringing their families to the island. Men either came without women or secretly brought them under the noses of officials. Our Lin Shuangwen, in 1773, secretly followed his parents from Zhangzhou in Fujian Province to Taiwan, eventually settling in Dali-yi.[^3]
+Let us travel back over two hundred years to this land. At that time, a large river flowed nearby, with bamboo rafts moored to wooden stakes waiting for passage. Thus, people called this area _Dali Kui_ (大里杙); "Dali" was the name used by indigenous peoples for this land. The Qing government of the time, which paid little attention to Taiwan, ordered that men could not bring their families to the island; consequently, men either traveled without women or smuggled them in under the noses of officials. Our Lin Shuang-wen secretly followed his parents from Zhangzhou, Fujian Province, to Taiwan in 1773, eventually settling in Dali Kui. [^3]
 
-He was seventeen years old at the time.[^3]
+He was only seventeen years old at the time. [^3]
 
-This boy farmed land, herded oxen, and served as a constable, the equivalent of today's police. Here he also found a home in the Heaven and Earth Society. He then led a mass uprising that can be compared with the great popular rebellions of Zhu Yigui and Dai Chaochun. He was eventually captured and executed in Beijing.[^3]
+This youth worked the fields, drove oxen, and served as a _bu-kuai_ (constable)—the equivalent of today's police—before finding a sense of belonging in a secret society called the Tiandihui. He eventually led a mass uprising comparable to those of Zhu Yi-gui and Dai Chao-chun. Ultimately, he failed, was captured, and was executed in Beijing. [^3]
 
-## Friends from Every Walk of Life
+## A Fellowship of All Walks of Life
 
-What was this man's character? According to Taiwan's classical historical sources——[^1]
+What was his character like? According to ancient Taiwanese documents—[^1]
 
-> Shuangwen was born cunning and treacherous. When he grew up, he became a runner in the Changhua County yamen, and secretly bound together reckless young men. Whoever was jailed, Shuangwen always freed with his own money. In this way he moved the people of his hometown. —_Pingtai Jishi Benmo_ (Complete Account of the Pacification of Taiwan)
-> In his youth he served as a county constable, a cunning rogue who loved brawling, allied with corrupt clerks and yamen runners, with intentions hard to fathom. Later he left the constabulary and, with idle drifters and bandits, secretly plundered, becoming a lasting menace to the people. —_Haibin Dashi Ji_ (Chronicle of Major Events on the Coast)
+> "Shuang-wen was born with the cunning of a dark rogue. Upon reaching adulthood, he served as a constable in Changhua County, where he increasingly formed connections with local ruffians. He would empty his pockets to fund those imprisoned, thereby winning the devotion of his fellow townsmen." — _Pingtai Jishi Benmo_ (平臺紀事本末)
+> "As a young constable, he was crafty and violent, colluding with corrupt petty officials and harboring unpredictable intentions. Eventually leaving his post, he led roaming bandits in continuous looting, becoming a scourge to the people." — _Haibin Dashiji_ (海濱大事記)
 
-> **📝 Curator's note**
-> Of course, these are not flattering. Lin Shuangwen, who stirred a great upheaval, was hated by the Qing court, which wanted to kill him a thousand times over, and later historians were no kinder. But from these passages we can see that Lin Shuangwen was a man who used money to rescue those jailed, got along well with officials, and won the affection of the landless drifters (_lohan-kha_). After he joined the Heaven and Earth Society, he was also quite popular there, and he eventually became a driving force that shook the Qing court.
+> **📝 Curator's Note**
+> Naturally, these descriptions are unflattering. Having incited massive unrest, the Qing government wished nothing more than to execute Lin Shuang-wen by a thousand cuts, and historians after his death were equally merciless. However, we can see that Lin was someone who used money to rescue those in prison, maintained good relations with officials, and won the affection of the _luohanjiao_ (street toughs). After joining the Tiandihui, he became quite popular, eventually becoming a driving force that challenged the Qing government.
 
-## Gunpowder Kegs by the Sea
+## A Powder Keg on the Sea
 
-Wait, who are the _lohan-kha_? What is the Heaven and Earth Society? What was this great upheaval?
+Wait, who are the _luohanjiao_? What is the Tiandihui? And what was this "massive unrest"?
 
-Let us pause his life story and look at what Taiwan was like at that time. This means returning to the men who came without women. Those men arrived in Taiwan without families, without work skills, and with no land, since there were too many of them. Most had smuggled themselves across, and they had no sense of obeying the law. So once they arrived in Taiwan, they idled about, gambled, and then fought. Fought with whom? Many people: among the Han, the Zhangzhou, Quanzhou, and Hakka communities fought each other within their own networks and against outsiders, and they also fought the Indigenous peoples. To fight, you needed a group to win, so the Qing period saw many sworn brotherhoods (_baiba jie hui_). These men were what later generations called _lohan-kha_.[^1]
+Let us pause his life for a moment to look at what Taiwan was like back then. This brings us back to those men traveling without women—men who arrived in Taiwan without families, professional skills, or land due to overpopulation. Most of these men were illegal immigrants and thus had no concept of lawfulness. Upon arrival, they lived idle lives, gambling and fighting. Who did they fight? Everyone. Among the Han Chinese, Zhangzhou, Quanzhou, and Hakka groups fought amongst themselves, while also clashing with indigenous peoples. To win a fight, one needed to form a gang, which led to many sworn brotherhood societies during the Qing Dynasty. These people were what later generations called _luohanjiao_ (street toughs/ruffians). [^1]
 
-Did the Qing court not intervene? No, it did not. The court only hoped the land would not descend into chaos. As a result, Taiwan was full of corrupt officials who even extorted commoners. Even when the government forbade forming groups, people organized them anyway. Lin Shuangwen himself was once a constable.[^1]
+Did the Qing government do anything? Yes, they did nothing—the Qing only cared that the land remained stable. Consequently, Taiwan was rife with corrupt officials who even extorted commoners. Even if the government forbade gang formation, people formed them regardless. Even Lin Shuang-wen had once been a constable. [^1]
 
-> **📝 Curator's note**
-> So what kind of place was Taiwan at that time? In today's language, it was a place full of single men, fond of forming gangs, very keen on wordplay like "17 is 8 plus 9," and with officials who had no sense of rule of law and cared only about making a fortune. In today's Dali District, people can vent their anger through the ballot box, the media, or protest marches. But in Dali-yi back then, people could only organize armed feuds.
+> **📝 Curator's Note**
+> So, what kind of place was Taiwan back then? Using modern terms, it was a place full of bachelors who loved forming gangs and were highly "gangster-coded" (_8+9_), overseen by corrupt officials with no concept of the rule of law who only cared about making a quick buck. In today's Dali District, people can vent their anger through votes, media, or protests; but in the Dali Kui of that era, people could only resort to armed clan warfare.
 
-Next, let us turn to the Heaven and Earth Society. It was a secret organization that originated in Sichuan, spread to Guangdong and Zhao'an, was eventually introduced to Taiwan, and flourished in various places. The Qing court certainly disliked people forming groups in Taiwan, but no one cared. In a society full of armed feuds and without support, Lin Shuangwen needed an organization that could help him, and the Heaven and Earth Society, which would come to one another's aid in hard times, met his needs. On the other hand, Lin Shuangwen, with his taste for the rivers and lakes, was also very well received within the Society, and he naturally became its leader.[^1]
+Next, let us discuss the Tiandihui. This was a secret organization famous in the Zhangzhou and Quanzhou areas of Fujian, which followed immigrants to Taiwan and flourished across the island. [^3] The Qing government naturally disliked organized groups, but no one cared—in a society defined by clan warfare and lack of support, Lin Shuang-wen needed an organization that could help him, and the Tiandihui, with its ethos of mutual aid in times of trouble, met his needs. On the other hand, the street-smart Lin was very well-received within the Tiandihui, eventually becoming its leader. [^1]
 
-## Conflict by the River
+## Conflicts by the River
 
-The story begins in 1786, with a minor clash in what is now Douliu in Yunlin.
+The trouble began with a small conflict in 1786 in what is now Douliu, Yunlin.
 
-Two brothers began to quarrel over dividing their family property and over which of them their father favored. The quarrel escalated until they started forming groups in preparation for armed fighting. When word of this reached the Qing court, the brothers were naturally arrested. Many people were taken into custody, and some broke them out of jail and killed officials. Most of those who broke out were recaptured, but some fled to Dali-yi and joined Lin Shuangwen's Heaven and Earth Society. The court decided to arrest these people and take the opportunity to crush the Society. This family-property feud in Yunlin thus became entangled with the Heaven and Earth Society.[^1][^2]
+Two brothers began to clash over the division of family property and competition for their father's affection. This resentment escalated until they formed a society to prepare for armed combat. When this news reached the Qing government, arrests were inevitable. As a result, many were captured, while others raided prisons and killed officials. Most of the fugitives who raided prisons were caught, but some fled to Dali Kui to seek refuge with Lin Shuang-wen's Tiandihui. The Qing government decided to arrest these individuals and use the opportunity to suppress the Tiandihui. Thus, this family property dispute in Yunlin became linked to the Tiandihui. [^1][^2]
 
-A storm was gathering.
+A storm of conflict was brewing.
 
-The Heaven and Earth Society had never intended to rise against the authorities. Lin Shuangwen even fled to what is now Wufeng to take refuge. The problem was that as soon as officials caught Society members, they beat them to death, burned houses along the way, and extorted bribes. Wherever the soldiers came, residents suffered. Pressure mounted on Dali-yi.[^1][^2]
+Originally, Lin Shuang-wen and the Tiandihui had no intention of rebelling against the authorities. According to his confession after his arrest, his elders once hid him in the mountains to prevent him from coming out. [^6] The problem was that whenever officials captured Tiandihui members, they would beat them to death, burn houses along the way, and extort bribes. Wherever the soldiers went, the residents suffered immensely. Consequently, pressure in Dali Kui continued to mount. [^1][^2]
 
-Things finally erupted in November 1787. Angry villagers and Society members killed the soldiers and, having no turning back, captured what is now Changhua. Excited Society members in Changhua then asked their leader, Lin Shuangwen, to lead them. Lin therefore had no choice but to proclaim himself Grand Marshal in Changhua, establish the reign title "Shuntian," and dress in imperial robes, while the crowd below shouted "Long live the emperor!"[^1]
+The situation finally erupted in late November of the 51st year of the Qianlong Emperor's reign—January 1787. At this point, angry villagers and Tiandihui members killed government soldiers; having crossed the Rubicon, they proceeded to capture what is now Changhua. The excited Tiandihui members then requested their leader, Lin Shuang-wen, to lead them in Changhua. Thus, Lin Shuang-wen had no choice but to declare himself Grand Marshal in Changhua, establish the era name "Shuntian," and don imperial robes as the crowds below shouted "Long live the Emperor!" [^1][^4]
 
-> **📝 Curator's note**
-> As he sat in ceremonial robes and heard the _lohan-kha_ calling out to him, what did Lin Shuangwen think? Was he happy? Or was he afraid? No one knows, and no one ever will.
+> **📝 Curator's Note**
+> While wearing those ceremonial robes on stage and receiving the cries of the _luohanjiao_, what was Lin Shuang-wen thinking? Was he happy? Or was he terrified? No one knows, and no one ever will.
 
-## Fortresses Called Ethnic Groups
+## Fortresses Named Ethnicity
 
-After becoming marshal, Lin Shuangwen organized troops to attack Zhuqian City in the north and Zhuluo in the south. Soon, in central Taiwan, others began to imitate him, killing officials, seizing land, and paying homage to Lin Shuangwen as king. Lin Shuangwen at one point pushed as far as Zhuluo, but was halted at the prefectural seat. Zhuqian City is present-day Hsinchu, the prefectural seat is Tainan, but where is Zhuluo today?[^1]
+After becoming Grand Marshal, Lin Shuang-wen organized forces to attack the northern city of Zhùqiàn (modern-day Hsinchu) and the southern city of Zhūluó. Subsequently, central Taiwan began to see others imitating him—killing officials, seizing land, and hailing Lin Shuang-wen as king. Lin's forces reached Zhūluó but were stopped at the prefectural city. Zhùqiàn is modern Hsinchu, and the prefectural city is Tainan, but where exactly was Zhūluó? [^1]
 
-I'll leave that as a cliffhanger for now.
+Let us leave you in suspense for a moment.
 
-As noted earlier, Taiwan was a place where Zhangzhou, Quanzhou, Hakka, and Indigenous peoples all brawled together. Lin Shuangwen was from Zhangzhou, so the Quanzhou people hated him. Lukang was Quanzhou territory, so they organized a militia and drove back Lin's forces. In the north, the Hakka also formed units, joined government troops to defeat Lin's army, and recovered Zhuqian City. Elsewhere, Quanzhou militia allied with Hakka militia and at one point captured Changhua County seat. On the counterattack, they also hated the Zhangzhou people for the earlier feuds, so they killed any Zhangzhou person they saw and burned any Zhangzhou household. The Zhangzhou people, of course, began to join Lin Shuangwen's side. Changhua County thus shifted from a conflict between officials and people into a disguised ethnic feud. Militia in the south also began to counterattack and recovered Zhuluo.[^1][^2]
+As mentioned before, Taiwan was a place of intense struggle between Zhangzhou, Quanzhou, Hakka, and indigenous peoples. Lin Shuang-wen was from Zhangzhou, so the Quanzhou people detested him. Lukang being a Quanzhou stronghold, they organized "Loyal Militias" (_Yimin_) to repel Lin's army. In the north, the Hakka people teamed up with government troops to defeat Lin's forces and retake Zhùqiàn. On the other hand, Quanzhou militias allied with Hakka militias once captured Changhua County City. During their counterattack, they were so resentful of Zhangzhou people due to previous clan wars that they killed any Zhangzhou person they saw and burned Zhangzhou-style houses. Naturally, the Zhangzhou people began joining Lin Shuang-wen's camp. Thus, Changhua shifted from a conflict between officials and civilians into a de facto ethnic war. Militias in the south also began their counterattack to retake Zhūluó. [^1][^2]
 
-The Qing court was certainly happy to exploit Taiwan's ethnic conflicts, mobilizing large militia forces and relying on Indigenous peoples and others, in an effort to crush Lin Shuangwen.[^4]
+The Qing Dynasty was more than happy to exploit these ethnic conflicts, recruiting _Yimin_ militias and utilizing indigenous peoples to crush Lin Shuang-wen. [^4]
 
-## The Capital Responds
+## The Response from the Capital
 
-The Qianlong Emperor quickly took notice of Lin Shuangwen's "exploits." At first he dispatched Huang Shijian to counterattack, and Ren Chengen also volunteered to lead troops. But the two were too passive, hesitant and watching each other, which thoroughly angered the emperor. He therefore replaced them with Changqing, who came to Taiwan. Changqing achieved some results but ultimately failed to pacify Lin Shuangwen. The emperor then had to summon Fukang'an with elite troops to Taiwan. By this time, Zhuluo County seat had been surrounded by Lin's forces for half a year, and it was on the brink of collapse. Fukang'an finally used a stratagem to counterattack, rescued Zhuluo, and then, sweeping through like autumn wind driving away leaves, routed Lin Shuangwen's militia.[^1]
+Emperor Qianlong quickly noticed Lin Shuang-wen's "achievements." He initially sent Huang Shijian to counterattack, and Ren Cheng'en volunteered to lead troops, but both were too passive and hesitant, which infuriated Qianlong. He then sent Chang Qing to Taiwan. While Chang Qing achieved some success, he ultimately failed to pacify Lin Shuang-wen. Consequently, Qianlong requested Fu Kang'an to bring elite troops to Taiwan. By this time, the Zhūluó county city had been besieged by Lin's army for over half a year, and its survival was in doubt. Fu Kang'an eventually used a stratagem to counterattack, finally saving Zhūluó, and subsequently swept through Lin Shuang-wen's militia like an autumn wind. [^1]
 
-As Fukang'an led his army to Taiwan, the Qianlong Emperor took note of the loyalty shown by the people of Zhuluo City. He therefore issued an edict renaming Zhuluo as Chiayi, to honor the local people for being "eager for righteousness, united as one, deserving of a fine name to glorify this town." This is the origin of the name "Chiayi." The Zhuluo of that time is today's Chiayi.[^1]
+When Fu Kang'an led his troops to Taiwan, Emperor Qianlong noted the heroic deeds in Zhūluó. He issued an edict renaming Zhūluó to "Chiayi" (嘉義) to commend the locals for being "eager to serve the public and uphold righteousness, with a collective will as strong as a fortress; they deserve this honorable name to honor this city." This is the origin of "Chiayi." The Zhūluó of that time is today's Chiayi. [^1]
 
-## The Last Horn
+## The Final Horn
 
-When Zhuluo became Chiayi and Fukang'an had crushed the militias, the rebel forces began to waver. Lin Shuangwen returned to Douliu in Yunlin to hold it, but Fukang'an was no pushover. After he took Yunlin, Lin Shuangwen had no choice but to flee back to Dali, then to Nantou. After Nantou fell, he wandered through the mountains of Taiwan. Finally, Lin Shuangwen was captured by militia in Miaoli. After repeated mop-up operations, the Lin Shuangwen Rebellion was finally pacified around March 1788.[^1]
+As Zhūluó became Chiayi and Fu Kang'an crushed the militia, the resisting rebels began to waver. Lin Shuang-wen returned to Yunlin Douliu to defend it, but Fu Kang'an was no pushover. After capturing Yunlin, Lin Shuang-wen was forced to flee back to Dali and then to Nantou. After Nantou fell, he wandered through the mountains of Taiwan. Finally, Lin Shuang-wen was captured in the Laoquqi area of modern-day Miaoli. After several mop-up operations, the Lin Shuang-wen Incident was finally suppressed around March 1788. [^1]
 
-After the pacification, Fukang'an and other officials received titles and rewards. Local militia who had resisted Lin Shuangwen received official ranks, insignia, and recognition for military merit, and in the end they secured a place for themselves in Taiwan.[^1]
+Following the suppression, officials like Fu Kang'an were granted titles and rewards. Local _Yimin_ who resisted Lin Shuang-wen received official titles, insignia, and military honors, eventually securing a place in Taiwan society. [^1]
 
-And Lin Shuangwen? He was taken to Beijing and sentenced to death by slow slicing, in which the body is cut piece by piece, so that the victim endures pain and dies of blood loss. The Qing court also executed his father and younger brother. Lin Shuangwen's ancestral graves in Zhangzhou were dug up. Some hundred or so Taiwanese boys were also taken to Beijing and castrated to become eunuchs. Officials who could not handle the situation were either demoted or executed.[^1][^5]
+And what of Lin Shuang-wen? He was taken to Beijing and executed by death by a thousand cuts—meaning his body was sliced piece by piece, forcing him to endure extreme pain and die from excessive blood loss. His relatives were also implicated; their ancestral graves in Zhangzhou were dug up. Male children under fifteen in the families of those involved were sent to Beijing to be castrated and serve as eunuchs. Officials who were unable to handle the situation were either demoted or executed. [^1][^5]
 
-> **📝 Curator's note**
-> In its effort to erase this man, the Qing court was exceptionally brutal.
+> **📝 Curator's Note**
+> To erase this man, the Qing government was utterly ruthless.
 
-Afterward, Fukang'an proposed numerous reforms to correct past abuses. Did these measures improve Taiwan's society? According to the thesis by Lo Jung-ming (羅榮明), some had little effect, but others had a major impact on Taiwanese society. For example, Taiwan's elite discovered that by helping suppress rebellions they could raise their own social standing. They therefore threw their full support behind bandit suppression in order to gain status through the imperial examinations. This shaped the image of Taiwan's local elite in the Qing period. Meanwhile, Ko Chih-ming (柯志明), a researcher at Academia Sinica, found that the Qing court, having tasted the benefits of dividing Taiwan's ethnic groups, skillfully exploited Taiwan's internal conflicts and carried out a policy of divide and rule.[^4]
+Following Fu Kang'an, many measures were proposed to eliminate such evils. Did these measures actually improve Taiwanese society? According to the thesis by Luo Rong-ming, while some had little effect, others had a massive impact on Taiwan—for example, the local elite discovered they could raise their social status by participating in suppressing rebellions. Consequently, they threw themselves into anti-bandit efforts to secure positions in the imperial examinations. This shaped the image of the local elite class in Qing-era Taiwan. [^1] On the other hand, researcher Ke Chih-ming from Academia Sinica found that having tasted the benefits of ethnic division, the Qing government also skillfully used Taiwan's internal contradictions to implement a "divide and rule" strategy. [^4]
 
-## Afterward
+## Aftermath
 
-Back in Taiwan, more than two centuries later. Provincial Highway 3, which runs from the Executive Yuan in Taipei to Dali in Taichung, continues south past Nantou, Yunlin, Chiayi, and Tainan, through Kaohsiung, and finally ends at a gas station in downtown Pingtung, where its journey concludes.
+Returning to Taiwan over two hundred years later. Provincial Highway 3, which runs from the Executive Yuan in Taipei to Dali, Taichung, continues south through Nantou, Yunlin, Chiayi, Tainan, and Kaohsiung, finally completing its journey at a gas station in Pingtung City.
 
-In Tainan's Chihkan Tower (Chikan Tower), a group of turtle-like creatures known as _bixi_ carry large stone steles on their backs, inscribed in Chinese and Manchu. These steles record the Qianlong Emperor's praise for Fukang'an's pacification of Lin Shuangwen. Meanwhile, in Dali, today's Shuangwen Road and Shuangwen Junior High School have also appeared.
+In the Chihkan Tower in Tainan, there is a group of turtle-like animals carrying large stone steles inscribed with Chinese and Manchu characters. These animals are called _Bìxì_ (贔屭). The steles describe Emperor Qianlong's commendation of Fu Kang'an for suppressing Lin Shuang-wen. On the other hand, in Dali, we see today's Shuang-wen Road and Shuang-wen Junior High School.
 
-Having looked back over this story, what do you think as you stand on a street in Dali? Is it that unusual Shuangwen Road? Or the school crest of Shuangwen Junior High, with its arrow pointing upward? Do you think of Yimin Road east of Provincial Highway 3? Or perhaps the Chiayi turkey rice restaurant along Provincial Highway 3?
+After reflecting on this story, what do you think about as you stand on the streets of Dali? Is it that peculiar Shuang-wen Road? Or the upward-pointing arrow on the school emblem of Shuang-wen Junior High? Do you think of Yimin Road to the east of Highway 3? Or perhaps the Chiayi chicken rice restaurants along the route?
 
-What comes to my mind instead is Guy Fawkes, far away in England. For the sake of his religion, he planned to blow up the heretic king in England. But he was caught after the plot failed and was likewise tortured to death. Yet before he died, Fawkes was spared the most agonizing part, and his face became the mask in _V for Vendetta_. Through the film, the Fawkes mask became one of the global symbols of rebellion. Fawkes's image, in a curious way, also fits the story of England itself.
+What I think of is Guy Fawkes in far-off England—who, for his religion, intended to blow up the "heretic" King in England, only to be captured and executed via torture. However, Fawkes escaped the most agonizing part before death, and his face became the mask in _V for Vendetta_; that mask, through the film, has become a global icon of resistance. Fawkes' image fits the British story perfectly.
 
-And Lin Shuangwen? What ideals did he hold? Who would be willing to write his story? Might he have had a chance to unite the divided ethnic groups and let Taiwan write a different history? After all, the road to ethnic harmony is extremely difficult, and there will always be people ready to take advantage of the void and profit from division.
+What about Lin Shuang-wen? Did he have ideals? Is there anyone willing to write his story? Would he have had the chance to unite those divided ethnic groups and let Taiwan write a different history? One must realize that the path to ethnic harmony is extremely difficult, and there will always be those who take advantage of such divisions for their own gain.
 
-Finally, let us close with a secret memorial from the Qing court:[^4]
+Finally, I conclude with an official secret memorial from the Qing government: [^4]
 
-> Taiwan's localities have traditionally been divided into three communities: Zhangzhou, Quanzhou, and Guangdong. These people cluster by kind and gather by group, so when incidents arise, they tend to check one another. ... The people of this place are not harmonious, and one can only let things take their natural course, ... The Circuit Intendant and Garrison Commander should keep this in their hearts, and must not let the Zhangzhou and Quanzhou people become aware of it, lest they be induced to band together in collusion. Should the three communities unite as one, it would be most unfavorable to hold this distant coastal territory.
+> "The local people in Taiwan are divided into three townships—Zhangzhou, Quanzhou, and Cantonese; they gather by group, and when trouble arises, they check and balance one another... The local sentiment is disharmonious, and we must simply let it be... This intention should be kept quietly in the minds of the local officials; do not let the Zhangzhou and Quanzhou people become aware, lest they unite to conspire for evil. If the three groups were to become one, it would not be appropriate for such a strategic overseas location."
 
-The gist of this passage is this: Taiwan's people are divided into Zhangzhou, Quanzhou, and Cantonese (Hakka) communities, gathering by kind, so that when trouble arises they check one another. The discord and disharmony among the local groups must be left to take their natural course. While governing, one must keep this in mind, but must never let the people become aware of it, lest they unite.
+The general meaning is: The people of Taiwan are divided into Zhangzhou, Quanzhou, and Cantonese (Hakka) groups; they gather by kinship, so when trouble occurs, they restrain each other. The state of ethnic division and disharmony must simply be allowed to persist—officials should keep this in mind while governing, but must not let the people know, lest they unite.
 
 ## References
 
-[^1]: [The Lin Shuangwen Incident and Changes in Taiwan Society](https://hdl.handle.net/11296/6r478z) — A detailed analysis of the Lin Shuangwen Incident
+[^1]: [The Lin Shuang-wen Incident and Social Change in Taiwan](https://hdl.handle.net/11296/6r478z) — A detailed analysis of the Lin Shuang-wen incident.
 
-[^2]: [【Taiwan General History】"Righteous Militia" and the Origin of "Chiayi": The Lin Shuangwen Incident That Alarmed the Qianlong Emperor](https://storystudio.tw/article/gushi/the-story-of-Lin-Shuangwen-rebellion) — See the original source for supplementary material
+[^2]: [【General History of Taiwan】 The Origin of "Yimin" and "Chiayi": The Lin Shuang-wen Incident that Shook Emperor Qianlong](https://storystudio.tw/article/gushi/the-story-of-Lin-Shuangwen-rebellion) — See original link for supplementary data.
 
-[^3]: [【Taiwan General History】Rebel or Hero? Lin Shuangwen, the Grassroots Chivalrous Figure Who Led Secret Society Members and Triggered the Largest Qing Popular Uprising](https://storystudio.tw/article/gushi/the-story-of-Lin-Shuangwen) — See the original source for supplementary material
+[^3]: [【General History of Taiwan】 Rebel or Hero? The Grassroots Hero Lin Shuang-wen, Leader of Secret Societies and Instigator of the Qing's Largest Civil Rebellion](https://storystudio.tw/article/gushi/the-story-of-Lin-Shuangwen) — See original link for supplementary data.
 
-[^4]: [Solving the Mystery of Tens of Thousands of Skeletons? The Qianlong Emperor's Calculated Governance of Taiwan and the Historical Truth: An Interview with Ko Chih-ming](https://reading.udn.com/read/story/7009/7633064) — See the original source for supplementary material
+[^4]: [Unlocking the Mystery of Tens of Thousands of Remains? Emperor Qianlong's Strategy in Governing Taiwan and the Historical Truth — Interview with Ke Chih-ming](https://web.archive.org/web/20260510144220/https://reading.udn.com/read/story/7009/7633064) — An interview with Ke Chih-ming from Academia Sinica's Institute of Sociology (original URL expired, archived via Wayback Machine). It notes the outbreak occurred in the 51st year of Qianlong (January 16, 1787) and cites Qing memorials explaining the use of Zhangzhou, Quanzhou, and Cantonese divisions to maintain control.
 
-[^5]: [The Death of a Taiwanese Eunuch: A Record of the Mass Castration of Qing Boys](https://books.google.com.tw/books?id=cy5eDgAAQBAJ) — See the original source for supplementary material
+[^5]: [The Death of a Taiwanese Eunuch: A Chronicle of Mass Castration of Boys in the Qing Dynasty](https://books.google.com.tw/books?id=cy5eDgAAQBAJ) — See original link for supplementary data.
 
-- [Seeing Dali-yi](https://www.dali.taichung.gov.tw/media/325621/843016193971.pdf)
-- [The Lin Shuangwen Incident: Impact of the Popular Uprising](https://curation.culture.tw/curation/public?id=1722)
-- [Remains and Relics of the Lin Shuangwen Incident](https://wwwacc.ntl.edu.tw/public/Attachment/871316485356.pdf)
-- [The Changhua Campaign of the Lin Shuangwen Incident: On Ethnic Antagonism and Official Strategies of Suppression and Appeasement](https://www.th.gov.tw/News_Content/128/4081/)
-- [Record of the Qianlong Emperor's Three Pacifications of Taiwan](https://taicool.ith.sinica.edu.tw/browse-ebook.html?id=EB0000000017)
-- [A Study of the Ten-Thousand-Person Grave of Lin Shuangwen's Soldiers and Civilians at Dongshilijiao](https://www.ios.sinica.edu.tw/people/personal/ka/%E8%80%83%E9%87%8B%E6%9D%B1%E5%8B%A2%E8%A7%92%E6%9E%97%E7%88%BD%E6%96%87%E8%BB%8D%E6%B0%91%E8%90%AC%E4%BA%BA%E5%A1%9A%EF%BC%88%E8%87%BA%E7%81%A3%E9%A2%A8%E7%89%A9%EF%BC%89.pdf)
+[^6]: [【Small History of Taiwan】 The "Immortal Lady" in the Lin Shuang-wen Incident — The Barbarian Woman Jin Niang](https://storystudio.tw/article/gushi/jin-niang-in-lin-shuang-wen-rebellion) — StoryStudio; records the confession after Lin's arrest, noting the raising of flags against officials in late 1786 (November, 51st year of Qianlong) and the capture of Changhua in January 1787.
 
-### Guy Fawkes Related
+- [Seeing Dali Kui](https://www.dali.taichung.gov.tw/media/325621/843016193971.pdf)
+- [Impact of the Lin Shuang-wen Incident Civil Rebellion](https://curation.culture.tw/curation/public?id=1722)
+- [Remnants of the Lin Shuang-wen Incident](https://wwwacc.ntl.edu.tw/public/Attachment/871316485356.pdf)
+- [The Battle of Changhua in the Lin Shuang-wen Incident: On Population Conflict and Official Suppression Strategies](https://www.th.gov.tw/News_Content/128/4081/)
+- [Records of Qianlong's Three Settlements of Taiwan](https://taicool.ith.sinica.edu.tw/browse-ebook.html?id=EB0000000017)
+- [Examination of the Mass Grave of 10,000 Soldiers and Civilians of Lin Shuang-wen in Dongshi Corner](https://www.ios.sinica.edu.tw/people/personal/ka/%E8%80%83%E9%87%8B%E6%9D%B1%E5%8B%A2%E8%A7%92%E6%9E%97%E7%88%BD%E6%96%87%E8%BB%8D%E6%B0%91%E8%90%AC%E4%BA%BA%E5%A1%9A%EF%BC%88%E8%87%BA%E7%81%A3%E9%A2%A8%E7%89%A9%EF%BC%89.pdf)
+
+### Related to Guy Fawkes
 
 - [Guy Fawkes mask - Wikipedia](https://en.wikipedia.org/wiki/Guy_Fawkes_mask)
 - [Viewpoint: V for Vendetta and the rise of Anonymous](https://www.bbc.co.uk/news/technology-16968689)
@@ -173,15 +175,15 @@ The gist of this passage is this: Taiwan's people are divided into Zhangzhou, Qu
 
 ## Further Reading
 
-### Other Notable Figures
+### Other Interesting Figures
 
-- [Wikipedia: Dai Chaochun](https://zh.wikipedia.org/wiki/%E6%88%B4%E6%BD%AE%E6%98%A5)
-- [Wikipedia: Zhuang Datian](https://zh.wikipedia.org/wiki/%E8%8E%8A%E5%A4%A7%E7%94%B0)
+- [Wikipedia: Dai Chao-chun](https://zh.wikipedia.org/wiki/%E6%88%B4%E6%BD%AE%E6%98%A5)
+- [Wikipedia: Zhuang Da-tian](https://zh.wikipedia.org/wiki/%E8%8E%8A%E5%A4%A7%E7%94%B0)
 - [Wikipedia: Jin Niang](https://zh.wikipedia.org/wiki/%E9%87%91%E5%A8%98)
-  - [【Little Taiwan History】The "Immortal Lady" of the Lin Shuangwen Incident: Jin Niang, the Indigenous Woman](https://storystudio.tw/article/gushi/jin-niang-in-lin-shuang-wen-rebellion/)
+  - [【Small History of Taiwan】 The "Immortal Lady" in the Lin Shuang-wen Incident — The Barbarian Woman Jin Niang](https://storystudio.tw/article/gushi/jin-niang-in-lin-shuang-wen-rebellion/)
 
 ### Related Topics
 
-- [Lin Shuangwen Incident](/en/history/lin-shuang-wen-rebellion) — A detailed account of the uprising Lin Shuangwen led
-- [Zhu Yigui](/en/people/chu-yi-kuei-qing-rebel) — The "Great King" who launched a popular uprising against the Qing before Lin Shuangwen
-- [Mona Rudao](/en/people/mona-rudao) — Like Lin Shuangwen, stood up against the powerful Japanese; the Seediq whose remains were displayed publicly
+- [Lin Shuang-wen Incident](/en/history/lin-shuang-wen-rebellion) — Detailed explanation of the incident led by Lin Shuang-wen.
+- [Zhu Yi-gui](/en/people/chu-yi-kuei-qing-rebel) — A great leader who, before Lin Shuang-wen, also launched a rebellion against the Qing.
+- [Mona Rudao](/en/people/mona-rudao) — A Seediq person who, like Lin Shuang-wen, stood up against powerful Japanese forces, only to have his remains publicly displayed.

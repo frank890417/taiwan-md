@@ -1,16 +1,16 @@
 ---
-title: 'Zoo and Performing Animal Ethics'
-description: "From Elephants in Iron Cages to Xpark's Jellyfish Wall — Taiwan Is Redefining the Relationship Between Humans and Displayed Animals"
+title: 'Zoos and the Ethics of Display Animals'
+description: "From elephants in cages to Xpark's jellyfish wall—Taiwan is redefining the relationship between humans and displayed animals."
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'Zoo',
-    'Performing Animals',
-    'Animal Welfare',
+    'display animals',
+    'animal welfare',
     'Xpark',
     'Taipei Zoo',
-    'Animal Ethics',
+    'animal ethics',
     'Hsinchu Zoo',
   ]
 subcategory: '動物與倫理'
@@ -22,185 +22,187 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/動物園與展演動物倫理.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:0ca0048f5fb189e0'
-sourceBodyHash: 'sha256:2b440f6d5e5bb010'
-translatedAt: '2026-09-26T10:22:45+08:00'
+sourceCommitSha: '6d4e5104a0'
+sourceContentHash: 'sha256:b076489bbe1ed9ab'
+sourceBodyHash: 'sha256:22cb1d3079c57386'
+translatedAt: '2026-12-13T09:10:01+08:00'
 ---
 
-# Zoo and Performing Animal Ethics
+# Zoos and the Ethics of Display Animals
 
-_From elephants in iron cages to Xpark's jellyfish wall, Taiwan is redefining the relationship between humans and displayed animals_
+_From elephants in cages to Xpark's jellyfish wall, Taiwan is redefining the relationship between humans and displayed animals._
 
 ## 30-Second Overview
 
-Taiwan's zoos are undergoing the greatest ideological revolution in a century. From the caged displays of Maruyama Zoo during the Japanese colonial era, to Hsinchu Zoo's groundbreaking "cage-free" transformation in 2019, to the animal welfare debate ignited by Xpark's opening in 2020 — these developments compel us to re-examine the very legitimacy of "keeping animals confined for human viewing."
+Taiwan's zoos are undergoing their greatest ideological revolution in a century. From the iron-cage displays of Yuanshan Zoo during the Japanese colonial period, to the groundbreaking "cage-free" renovation of Hsinchu Zoo in 2019, to the massive animal welfare debates ignited by the opening of Xpark in 2020, we are being forced to rethink the very legitimacy of "keeping animals locked up for human viewing."
 
-This transformation spans an entire society's value update. From the disappearance of fire-hoop-jumping tigers in circuses, to controversies over pet cafés on social media, people in Taiwan have begun to ask: "Who decides what makes an animal happy?"
+This transformation covers an entire update of societal values. From the disappearance of tigers jumping through hoops in circuses to the controversies surrounding pet cafes on social media, people in Taiwan are starting to ask: "Who gets to decide what makes an animal happy?"
 
-A series of institutional turning points — the 2016 enactment of the Regulations for the Management of Animal Exhibition and Performance, the 2026 expiration of cetacean performance permits — have grounded this debate from moral philosophy into concrete legal decisions.
+The enactment of the _Regulations Governing the Management of Animal Displays_ in 2016 and the upcoming expiration of cetacean display permits in 2026 represent a series of institutional turning points, moving this debate from moral philosophy into real legal decision-making.
 
 ## Why It Matters
 
-On an increasingly urbanized island, zoos may be the only place most people can encounter wild animals. But when conservation education conflicts with animal welfare, when commercial interests tug against ethical principles, how do we find balance between "letting people know animals" and "letting animals live good lives"?
+On an increasingly urbanized island, zoos may be the only place where most people can come into contact with wildlife. But when conservation education conflicts with animal welfare, and when commercial interests clash with ethical principles, how do we find a balance between "letting people know animals" and "letting animals live good lives"?
 
-There is no standard answer, but Taiwan's exploration reflects how a society redefines its relationship with animals — and in doing so, redefines itself.
+There is no standard answer to this question, but Taiwan's process of exploration reflects how a society redefines its relationship with animals—and in doing so, redefines itself.
 
-From regulation-making to social media controversies, the speed of Taiwan's shift in attitudes toward performing animals is relatively rare in the Asian region.
+From legislative formulation to social media controversies, the speed at which Taiwan's attitude toward display animals has shifted is relatively rare in Asia.
 
-## From Iron Cages to Forest: Taipei Zoo's Century of Evolution
+## From Cages to Forests: The Century-Long Evolution of Taipei Zoo
 
-In 1914, the Japanese colonial government established "Taipei Zoo" at Maruyama (圓山). The exhibition philosophy then was simple: lock rare and exotic beasts in cages for people to marvel at. Concrete floors, iron bars, cramped spaces — animals were exhibits, not living individuals.
+In 1914, a Japanese individual opened a private zoo in Yuanshan; the following year, it was acquired by the Taipei Administration and converted into a government-run facility. [^6] The display philosophy back then was simple: keep exotic beasts in cages to amaze people. With concrete floors, iron bars, and cramped spaces, animals were exhibits, not individual living beings.
 
-When the zoo relocated to Muzha (木柵) in 1986, space expanded and thinking began to shift. Environmental enrichment, behavioral training, conservation breeding — Taipei Zoo began trying to let animals live more like animals.
+When the zoo moved to Muzha in 1986, the space expanded, and so did the mindset. Through environmental enrichment, behavioral training, and conservation breeding, Taipei Zoo began attempting to let animals live more like animals.
 
-**The Yuan Zai Effect** changed everything. In 2013, giant panda cub Yuan Zai was born, triggering island-wide frenzy with tens of thousands flooding the zoo daily. But Yuan Zai's celebrity halo also brought reflection: do we love the animals themselves, or the entertainment they bring?
+The **Yuan Yuan Effect** changed everything. The birth of the giant panda cub Yuan Yuan in 2013 triggered a frenzy across Taiwan, with tens of thousands of people flocking to the zoo daily. But Yuan Yuan's celebrity status also brought reflection: Do we love the animal itself, or the entertainment they provide?
 
-The story of Tuan Tuan and Yuan Yuan is more complex. This pair of giant pandas were diplomatic gifts from China, laden with political symbolism. When Tuan Tuan died in 2022, Taiwan mourned an animal — and a chapter of history. Yet behind the warmth, a sharp question persists: is it justified to treat animals as diplomatic pawns?
+The story of Tuan Tuan and Yuan Yuan is even more complex. These giant pandas were diplomatic gifts from China to Taiwan, carrying heavy political symbolism. When Tuan Tuan passed away in 2022, Taiwanese people mourned not just an animal, but a piece of history. Yet, behind the heartwarming moments, a sharp question remained: Is it justifiable to use animals as diplomatic bargaining chips?
 
 ## The Cage-Free Revolution: Hsinchu Zoo's Transformation
 
-In December 2019, Hsinchu Zoo reopened, declaring itself a "zoo without cages." This transformation was philosophically profound.[^1]
+In December 2019, Hsinchu Zoo reopened, declaring itself a "zoo without cages." This renovation was equally profound on a philosophical level. [^1]
 
-Director Yang Chia-min's (楊家民) position is that animals should not be tools of entertainment. All design starts from animal needs: hippos have deep pools for diving, Malayan tapirs have mud for wallowing, Bengal tigers have woods for hiding.
+Director Yang Chia-min's stance is that animals should not be tools for entertainment. All designs stem from animal needs: hippos have deep pools for swimming, tapirs have mud to roll in, and Bengal tigers have forests to hide in.
 
-More radically, Hsinchu Zoo no longer pursues species diversity. It streamlined species, focused on native-species-friendly displays, keeping only those that can truly thrive in the existing environment.
+More radically, Hsinchu Zoo no longer pursues species diversity. By streamlining the number of species and focusing on friendly displays for local species, they only keep those that can truly live well in the existing environment.
 
-This transformation is not perfect. Critics say space is still too small, animals still imprisoned. But Hsinchu Zoo's significance lies in proving Taiwan has the capacity to break out of traditional frameworks and reimagine human-animal relationships.
+This transformation is not perfect. Critics argue the space is still too small and animals are still imprisoned. However, the significance of Hsinchu Zoo lies in its proof that Taiwan has the capacity to step outside traditional frameworks and reimagine the relationship between humans and animals.
 
-## The Xpark Storm: Urban Aquarium's Ethical Test
+## The Xpark Storm: An Ethical Test for Urban Aquariums
 
-In August 2020, the Japanese-style urban aquarium Xpark opened at Gloria Outlets (華泰名品城) in Taoyuan. Dazzling light and shadow, avant-garde design — opening sparked immediate animal welfare discussion. But behind the beauty lay an animal welfare black hole.
+In August 2020, the Japanese-style urban aquarium Xpark opened at Gloria Outlets in Taoyuan. With its dazzling lights and avant-garde design, it immediately sparked debates on animal welfare. But behind the beauty lay a black hole of animal welfare concerns.
 
-Within a year, problems erupted in succession:
+Less than a year after opening, problems erupted one after another:
 
-- **Stingrays developed wounds**, suspected from collisions due to insufficient space
-- **Penguins showed abnormal behavior**, swimming repetitively in cramped quarters
-- **Intense lighting** disrupted nocturnal animals' circadian rhythms
-- **Excessive noise**, marine animals enduring stress amid crowds
+- **Wounds appeared on stingrays**, suspected to be caused by impacts due to insufficient space.
+- **Abnormal behavior in penguins**, who were seen swimming repetitively in cramped spaces.
+- **Intense lighting** affecting the biological clocks of nocturnal animals.
+- **Excessive noise**, causing stress for marine animals amidst noisy crowds.
 
-WooWoo Media's (窩窩媒體) in-depth investigation detonated public debate.[^2] Supporters said Xpark brings conservation education; critics questioned whether this is "animal abuse packaged as entertainment."
+An in-depth investigation by _Wowo Media_ ignited public discussion. [^2] Supporters argued Xpark brought conservation education, while critics questioned if this was "animal abuse packaged as entertainment."
 
-The core of the Xpark controversy is: **does the urban aquarium's business model itself comply with animal welfare?** When entertainment value conflicts with animal welfare, which side do we choose?
+The core of the Xpark controversy is: **Does the business model of an urban aquarium itself comply with animal welfare?** When entertainment value conflicts with animal welfare, which side should we choose?
 
-This debate continues today, but it has already changed Taiwanese society's understanding of performing animals.
+This debate has not ended, but it has already changed Taiwanese society's perception of display animals.
 
-## The Vanishing Circus: Twilight of Animal Performance
+## The Vanishing Circus: The Twilight of Animal Performances
 
-Remember tigers jumping through fire hoops, monkeys riding unicycles, seals balancing balls? These were once classic scenes in Taiwanese circuses, now nearly extinct.
+Do you remember tigers jumping through hoops, monkeys riding unicycles, or seals balancing balls? These were once classic sights in Taiwanese circuses, but they have now almost entirely disappeared.
 
-In the 1990s, Mulam Circus (木蘭馬戲團) and Asia Circus (亞洲馬戲團) toured Taiwan, animal performances as headline acts. But as animal rights awareness rose, these performances faced increasing scrutiny: is training cruel? Do animals truly "enjoy" performing?
+In the 1990s, circuses like Mulan and Asia toured across Taiwan, with animal performances as their main attraction. But as awareness of animal rights rose, these performances faced increasing scrutiny: Was the training process cruel? Were the animals truly "happy" to perform?
 
-The key turning point was the 2018 amendment to the Animal Protection Act (動物保護法), strengthening regulations on performing animals. Though not a total ban, complex application procedures and strict inspection standards made it difficult for traditional circuses to continue.
+A key turning point was the 2018 amendment to the _Animal Protection Act_, which strengthened regulations on display animals. While not a total ban, the complex application procedures and strict inspection standards made it difficult for traditional circuses to survive.
 
-Replacing them are animal-free circuses. Cirque du Soleil, FOCA Formosa Circus Art (福爾摩沙馬戲團) use human bodies and creativity to replace animal acts. Taiwanese discovered circuses without animals are equally spectacular.
+They have been replaced by animal-free circuses. Groups like Sun Circus and FOCA Taipei use human physicality and creativity instead of animals. Taiwanese people discovered that a circus without animals can be just as spectacular.
 
-## Marine Parks' Predicament
+## The Dilemma of Marine Parks
 
-Taiwan's marine performance venues stand at a historical crossroads.
+Taiwan's marine display venues are standing at a historical crossroads.
 
-Taiwan currently has only two cetacean performance operators: Farglory Ocean Park (遠雄海洋公園) in Hualien (4 bottlenose dolphins + 1 spotted dolphin) and Yehliu Ocean World (野柳海洋世界) in New Taipei (10 bottlenose dolphins). Both performance permits **expire in 2026**. The countdown to "dolphin shows entering history" has begun.
+Currently, only two cetacean display operators remain in Taiwan: Flowerland Ocean Park in Hualien (4 bottlenose dolphins + 1 Atlantic spotted dolphin) and Yehliu Ocean World in New Taipei City (10 bottlenose dolphins). The display permits for both will **expire in 2026**. The countdown to "dolphin shows becoming history" has begun.
 
-In July 2024, the Ministry of Agriculture (農業部) announced the revised Regulations for the Management of Animal Exhibition and Performance, formally bringing cetacean performances under regulation.[^3] The Ocean Conservation Administration (海保署) also established a **"Cetacean Performance Transition Guidance Group"**, comprising scholars, civil groups, and local governments, with a clear core direction: gradually phase out entertainment performances, shift to educational display models.
+In July 2024, the Ministry of Agriculture announced the new _Regulations Governing the Management of Animal Displays_, officially bringing cetacean displays under management. [^3] The Marine Wildlife Conservation Station also established a "**Cetacean Display Transformation Guidance Group**," involving scholars, NGOs, and local governments. Their core direction is clear: gradually phase out entertainment-based shows and transition toward educational display models.
 
-Farglory's response is transitioning to a **"Dolphin Sanctuary Base"**: no more performances, but no release either (dolphins captive for years cannot return to the sea), instead using educational display to let the public understand dolphins. The park emphasizes: "Dolphins won't disappear; the public can still see them."
+Farlight Ocean Park's response is to transform into a "**Dolphin Sanctuary**": they will no longer perform, but they will not release the animals (as dolphins held in captivity for many years cannot return to the ocean); instead, they will use educational displays to help the public understand dolphins. The park emphasized: "The dolphins won't disappear; the public can still see them."
 
-But Yehliu exploded. In 2024, Yehliu Ocean World **bred a calf in captivity**, directly colliding with the social consensus of "phasing out." Animal protection groups' questioning is sharp: **in an era when society has begun opposing dolphin performances, continuing to let dolphins produce offspring in pools — isn't that condemning more dolphins to a life in cages from birth?**
+But things exploded at Yehliu. In 2024, Yehliu Ocean World **bred baby dolphins** within their captive environment, directly clashing with the social consensus of a "gradual exit." Animal rights groups raised sharp questions: **In an era where society has begun to oppose dolphin shows, isn't continuing to let dolphins give birth in pools simply ensuring that more dolphins are destined to live in cages from birth?**
 
-Because the calf's birth date exceeded the breeding permit period, the Ocean Conservation Administration fined Yehliu under the Wildlife Conservation Act (野生動物保育法), but the fine was only **NT$10,000**. This figure itself is an absurdity: the price of a life, ten thousand dollars.
+Because the birth date of the calves exceeded the breeding permit period, the Marine Wildlife Conservation Station fined Yehliu under the _Wildlife Conservation Act_, but the fine was only **NT$10,000**. This figure is an absurdity in itself: the price of a life is NT$10,000.
 
-Chou Chin-shan (周瑾珊), Deputy Executive Director of the Life Conservationist Association (關懷生命協會), said in the transition group: "They were supposed to live in the ocean, forcibly dragged onto land — shouldn't humans understand what these captive individuals have sacrificed for us?"
+Chou Chin-shan, Deputy Executive Director of the Compassion for Life Association, said during a meeting of the transformation group: "They were meant to live in the ocean; they were forcibly pulled onto land. For humans to understand these captive individuals, what kind of sacrifices have been made for us?"
 
-She also emphasized: **"They are living lives, not teaching tools for human viewing."**
+She also emphasized: "**They are living beings, not teaching tools for human viewing.**"
 
-This dolphin show's exit marks a pivotal moment when Taiwanese society redefines "the relationship between humans and marine animals."
+The exit of these dolphin shows marks a pivotal moment for Taiwanese society in redefining "the relationship between humans and marine animals."
 
-## Regulations and Reality: Challenges of the Animal Exhibition and Performance Management Regulations
+## Regulations vs. Reality: The Challenges of Animal Display Management
 
-The Regulations for the Management of Animal Exhibition and Performance were promulgated in 2016, giving Taiwan its first dedicated regulations for performing animals.[^4] Provisions include:
+With the enactment of the _Regulations Governing the Management of Animal Displays_ in 2016, Taiwan had its first specialized regulations for display animals. [^4] These include:
 
-- Exhibition/performance venues require permits
-- Minimum standards for animal husbandry environments
-- Professional veterinarians must be assigned
-- Regular animal welfare inspections
+- Display venues must have permits.
+- Minimum standards for animal living environments.
+- Requirement to station professional veterinarians.
+- Regular animal welfare inspections.
 
-But enforcement faces reality challenges. Taiwan has fewer than 20 animal welfare inspectors to oversee hundreds of exhibition/performance venues. Low inspection frequency, insufficient professional personnel, light penalties — reducing regulations to paper talk.
+However, enforcement faces practical challenges. There are fewer than 20 animal welfare inspectors in all of Taiwan to oversee hundreds of display venues. Low inspection frequency, insufficient professional staff, and light penalties have rendered the regulations somewhat toothless.
 
-A more fundamental problem: current regulations still take "management" as their starting point, not "animal rights." Animals remain "property" in law, not rights-holders. Until this positioning changes, no matter how strict the management regulations, they only treat symptoms, not root causes.
+A more fundamental issue is that current regulations are still based on "management" rather than "animal rights." In the eyes of the law, animals are still "objects," not subjects with rights. Until this positioning changes, even the strictest management regulations will only treat the symptoms, not the cause.
 
 ## New Challenges in the Social Media Era
 
-Instagram and TikTok have changed the performing animal ecosystem. Pet cafés, animal restaurants, capybara interaction experiences — these "lightweight" animal contact activities have become social media traffic magnets.
+Instagram and TikTok have changed the ecosystem of animal displays. Pet cafes, animal restaurants, and capybara interaction experiences have become "traffic codes" for social media.
 
-The **Bali Pet Restaurant Incident** (八里寵物餐廳事件) is the latest alarm bell. In early 2026, New Taipei City's Animal Protection Office inspected a Bali District restaurant featuring rabbit interaction, discovering mass rabbit deaths, multiple scabies infections, causes pointing to long-term improper husbandry, malnutrition, and lack of veterinary care for illness.[^5]
+The **Bali Pet Restaurant Incident** is the latest alarm bell. In early 2026, the New Taipei City Animal Protection Department inspected a restaurant in Bali that marketed rabbit interactions. They discovered mass deaths among the rabbits and multiple cases of mange; the cause of death pointed to long-term improper husbandry, malnutrition, and lack of medical care for illnesses. [^5]
 
-Social media algorithms favor "cute" and "fun," turning animals into traffic commodities. A video of a capybara soaking in a hot spring can garner millions of views, but no one cares whether it adapts to Taiwan's climate.
+Social media algorithms favor "cuteness" and "fun," turning animals into commodities for engagement. A video of a capybara soaking in a hot spring can garner millions of views, but no one cares if the animal is adapted to Taiwan's climate.
 
-These "micro performing animals" are scattered across Taiwan, yet skirt regulatory edges. Unlike zoos they lack strict oversight; unlike circuses they need no permits; yet they face the same animal welfare issues.
+These "micro-display animals" are scattered across Taiwan, operating on the fringes of regulation. They don't have the strict oversight of zoos, nor do they require the permits that circuses do, yet they face the same animal welfare issues.
 
-## Taiwan Society's Zoo Spectrum
+## The Spectrum of Zoos in Taiwanese Society
 
-Taiwanese society's evaluation of zoos has never been uniform; different generations, different educational backgrounds stand at starkly different positions.
+Evaluations of zoos in Taiwan are never uniform; people from different generations and educational backgrounds stand in vastly different positions.
 
-Taiwan's attitude toward "whether zoos should exist" shows clear generational and value differences:
+Attitudes toward "whether zoos should exist" show clear generational and value-based differences:
 
-**Traditional Supporters** believe zoos have educational functions, letting urban children know animals, cultivating conservation awareness. "Without zoos, how would my child know what an elephant looks like?"
+**Traditional Supporters** believe zoos serve an educational function, allowing urban children to recognize animals and cultivate conservation awareness. "If my child doesn't go to the zoo, how will they know what an elephant looks like?"
 
-**Modern Conservationists** support reformed zoos, emphasizing conservation breeding, reintroduction, environmental education. Zoos should be "animal shelters," not entertainment venues.
+**Modern Conservationists** support reformed zoos, emphasizing conservation breeding, rewilding, and environmental education. Zoos should be "animal sanctuaries" rather than entertainment venues.
 
-**Animal Rights Advocates** demand abolition of all forms of animal captivity, believing no environment can replace freedom. "Do animals have choice? Did they consent to being displayed?"
+**Animal Rights Advocates** argue for the abolition of all forms of animal captivity, believing that no environment can replace freedom. "Do animals have a right to choose? Did they consent to being displayed?"
 
-**Pragmatists** acknowledge realistic constraints, support gradual reform. "Perfect ideals are beautiful, but real animals need immediate improvement."
+**Pragmatists** acknowledge practical limitations and support incremental reform. "Perfect ideals are beautiful, but real-world animals need immediate improvement."
 
-This spectrum has no right or wrong, but reflects Taiwanese society's deep contemplation on human-animal relationships.
+This spectrum is not about right or wrong, but reflects the deep thinking within Taiwanese society regarding the relationship between humans and animals.
 
-## Stunning Facts
+## Surprising Facts
 
-Taipei Zoo, from its 1914 founding to today, spans over **110 years**, making it one of Asia's oldest zoos. Hsinchu Zoo's approach of streamlining species and focusing on native-species-friendly display has almost no precedent in the Asian zoo community. Taiwan's traditional circus animal performances nearly vanished after the 2010s, replaced by animal-free circuses.
+Taipei Zoo has operated for over **110 years** since its founding in 1914, making it one of the oldest zoos in Asia. Hsinchu Zoo's approach of streamlining species and focusing on local-species-friendly displays is nearly unprecedented among Asian zoos. Traditional circus animal performances in Taiwan have almost completely vanished since the 2010s, replaced by animal-free circuses.
 
-Taiwan has only two remaining cetacean performance operators, both permits expiring in **2026**. Yehliu's 2024 unauthorized breeding of a dolphin calf drew a mere NT$10,000 fine — the figure itself an absurdity. The Animal Exhibition and Performance Management Regulations were enacted in 2016, but enforcement manpower is severely lacking; Taiwan's animal welfare inspectors are few and far between.
+Only two cetacean display operators remain in Taiwan, and their permits all **expire in 2026**. The illegal breeding of baby dolphins in Yehliu in 2024 resulted in a fine of only NT$10,000—a figure that is an absurdity in itself. While the _Regulations Governing the Management of Animal Displays_ were established in 2016, enforcement manpower is severely lacking, with animal welfare inspectors in Taiwan being few and far between.
 
-- 🐰 Early 2026 Bali rabbit restaurant incident: rabbits **died in large numbers**, exposing the regulatory vacuum of "micro exhibitions"
-- 📱 The most popular animal interaction content on social media is often the **highest animal welfare risk** scenarios
-- 🌏 Taiwan is one of the few Asian regions with dedicated laws regulating performing animals, yet regulations still position animals as "property" rather than rights-holders
+- 🐰 Early 2026 Bali Rabbit Restaurant Incident: **Mass deaths** among rabbits exposed a regulatory vacuum in "micro-displays."
+- 📱 The most popular animal interaction content on social media often presents the **highest risk to animal welfare**.
+- 🌏 Taiwan is one of the few regions in Asia with specialized laws regulating display animals, yet the law still defines animals as "objects" rather than subjects with rights.
 
-Taiwan's performing animal regulations are advanced by Asian standards, but a significant gap remains between institutional design and actual enforcement.
+While Taiwan's animal display regulations are advanced for Asia, a significant gap remains between institutional design and actual enforcement.
 
-## Future: Redefining Human-Animal Relationships
+## The Future: Redefining the Relationship Between Humans and Animals
 
-Taiwan's zoo evolution is a microcosm of the entire society's moral progress. We are beginning to understand that animals have their own needs and rights, deserving respect.
+The evolution of Taiwan's zoos is a microcosm of the moral progress of society as a whole. We are beginning to understand that animals have their own needs and rights and deserve respect.
 
-**Over the next decade, Taiwan may see:**
+**In the next decade, Taiwan may see:**
 
-More zoos transforming into conservation centers or wildlife shelters, with "rewilding and release" becoming a core mission. Virtual reality technology may replace some live animal displays, letting conservation education no longer depend on animals' physical exhibition. Meanwhile, social media platforms and competent authorities both face pressure over whether to restrict performing animal content.
+More zoos transforming into conservation centers or wildlife sanctuaries, with "rewilding" potentially becoming a core mission. Virtual reality technology might replace some physical animal displays, ensuring conservation education no longer relies on the physical presence of animals. Meanwhile, social media platforms and regulatory authorities will face pressure regarding whether to restrict animal display content.
 
-But the most important change may be conceptual: shifting from "animals serve humans" to "humans coexist with animals."
+But the most important change may be conceptual: moving from "animals serving humans" toward "humans and animals coexisting."
 
-This road is still long. Every choice (which zoo to visit, which animal performance to support, whether to like or report on social media) is a vote for Taiwan's animal welfare.
+The road ahead is long. Every choice—which zoo to visit, which animal performance to support, or whether to like or report a post on social media—is a vote for animal welfare in Taiwan.
 
 **The future of zoos is our choice.**
 
-[^1]: Hsinchu Zoo, 〈Zoo Renovation Philosophy〉, https://zoo.hccg.gov.tw/
+[^1]: Hsinchu City Zoo, "Zoo Renovation Philosophy," https://zoo.hccg.gov.tw/
 
-[^2]: WooWoo Media, 〈In-Depth Investigation into Animal Welfare Controversy After Xpark Opening〉, https://wuo-wuo.com/
+[^2]: Wowo Media, "In-depth Investigation into Animal Welfare Controversies After Xpark Opening," https://wuo-wuo.com/
 
-[^3]: Ministry of Agriculture, 〈Announcement of Amendment to Regulations for the Management of Animal Exhibition and Performance〉 (July 2024), https://www.moa.gov.tw/
+[^3]: Ministry of Agriculture, "Announcement of Amendments to the Regulations Governing the Management of Animal Displays" (July 2024), https://www.moa.gov.tw/
 
-[^4]: [National Laws & Regulations Database: Regulations for the Management of Animal Exhibition and Performance](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=M0060090) — Full text and amendment history, promulgated 5 February 2016, full text amended 29 July 2024.
+[^4]: [National Law Database: Regulations Governing the Management of Animal Displays](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=M0060090) — Full text and history; enacted February 5, 2016, with full amendment on July 29, 2024.
 
-[^5]: [Bali Rabbit Restaurant Illegal Exhibition Causing Mass Deaths; Animal Protection Office: Maximum Fine NT$250,000 and Referred for Prosecution](https://udn.com/news/story/124490/9367910) — United Daily News 9 March 2026 report, New Taipei City Animal Protection Office January inspection and re-inspection results.
+[^5]: [Illegal Display at Bali Rabbit Restaurant Leads to Mass Deaths; Animal Protection Dept: Maximum Fine NT$250,000 and Criminal Referral](https://udn.com/news/story/124490/9367910) — United Daily News report, March 9, 2026, regarding the New Taipei City Animal Protection Department's January inspection and follow-up results.
+
+[^6]: [Taipei Zoo: Historical Evolution](https://www.zoo.gov.taipei/News_Content.aspx?n=5665649756190634&s=0EFB210467C71411) — Official website notes that in 1914, a Mr. Oh opened a place for viewing flowers and animals in Yuanshan; it was acquired by the Taipei Administration the following year to become government-run and officially began operations in 1916.
 
 ---
 
 **Further Reading**
 
-- [Taiwan Veterinary Drug Controversy](/en/society/taiwan-animal-drug-controversy) — From performing animal ethical disputes to legal gaps in pet medication, all are different facets of the same question: Taiwan's law still hasn't learned how to regard "those lives that are neither human nor property"
+- [Controversies over Animal Medication in Taiwan](/en/society/taiwan-animal-drug-controversy) — From the ethical controversies of display animals to the legal loopholes in pet medication, these are different facets of the same problem: Taiwanese law has not yet learned how to view these lives that are "neither human nor property."
 
 ---
 
 ## References
 
-- [WooWoo Media](https://wuo-wuo.com/) - Taiwan's most important independent media on animal issues
-- [Taiwan Animal Studies Association](https://www.east.org.tw/) — Long-term advocacy organization focused on performing animal issues
-- [Hsinchu Zoo](https://zoo.hccg.gov.tw/) — "Zoo Without Cages" practice
-- [Taipei Zoo](https://www.zoo.gov.taipei/) — Taiwan's oldest zoo
+- [Wowo Media](https://wuo-wuo.com/) - Taiwan's most important independent media outlet for animal issues.
+- [Taiwan Animal Social Research Society](https://www.east.org.tw/) — An advocacy organization with a long-term focus on display animal issues.
+- [Hsinchu City Zoo](https://zoo.hccg.gov.tw/) — Implementing the "zoo without cages."
+- [Taipei Zoo](https://www.zoo.gov.taipei/) — Taiwan's oldest zoo.
