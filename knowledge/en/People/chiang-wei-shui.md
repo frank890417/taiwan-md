@@ -69,7 +69,7 @@ In 1927, the Cultural Association split over ideological differences. Chiang Wei
 
 ### Legacy: Compatriots Must Unite; Unity is Truly Powerful
 
-Chiang Wei-shiu was arrested and scrutinized over ten times throughout his life, spending a total of 144 days in prison. Years of travel and imprisonment exhausted his physical strength. On August 5, 1931, he died of dysentery at Taipei Hospital at the age of only 40. Before his death, he left the testament: "Compatriots must unite; unity is truly powerful." His funeral attracted over five thousand attendees and was hailed as a "mass burial," becoming the largest political gathering in Taiwan during the Japanese colonial period.[^12][^13]
+Chiang Wei-shiu was arrested or detained more than ten times throughout his life, spending a total of 144 days in prison. Years of travel and imprisonment exhausted his physical strength. On August 5, 1931, he died of typhoid fever at Taipei Hospital at the age of only 40. Before his death, he left the testament: "Compatriots must unite; unity is truly powerful." His funeral attracted over five thousand attendees and was hailed as a "mass burial," becoming the largest political gathering in Taiwan during the Japanese colonial period.[^12][^13]
 
 **📝 Curator's Note:** Chiang Wei-shiu was called "Sun Yat-sen of Taiwan," but his greatest difference from Sun Yat-sen was that he always insisted on conducting "non-violent" resistance within the legal system. He diagnosed society with a physician's calmness and practiced ideals with a revolutionary's passion. In that dark colonial era, the "intellectual prescription" he issued has not yet expired.
 
