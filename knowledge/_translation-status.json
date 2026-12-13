@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T13:17:24+08:00",
-    "zhCommitHead": "c03cde16bb",
+    "lastUpdated": "2026-12-13T13:22:09+08:00",
+    "zhCommitHead": "730aa33c20",
     "totalZh": 1254,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1254,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 14,
         "metadata_stale": 5,
-        "missing": 9,
+        "missing": 8,
         "orphan": 0
       },
       "fr": {
@@ -105981,8 +105981,8 @@
           "sourceContentHash": "sha256:267489414d60086d",
           "sourceBodyHash": "sha256:47feed58c2dbb0a9",
           "translatedAt": "2026-12-13T09:10:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "730aa33c",
+          "translationLastModified": "2026-12-13T13:17:24+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 37503,
@@ -201148,8 +201148,8 @@
           "sourceContentHash": "sha256:bf115673c16a48d7",
           "sourceBodyHash": "sha256:bf822b082af3fdbb",
           "translatedAt": "2026-12-13T09:10:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "730aa33c",
+          "translationLastModified": "2026-12-13T13:17:24+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 36606,
@@ -203088,7 +203088,20 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/lin-family-massacre.md",
+          "translatedFrom": "History/林宅血案.md",
+          "sourceCommitSha": "95ac5c66af",
+          "sourceContentHash": "sha256:4b3e1da344dfdd72",
+          "sourceBodyHash": "sha256:193d31038ef7e7bf",
+          "translatedAt": "2026-12-13T09:10:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 35692,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
