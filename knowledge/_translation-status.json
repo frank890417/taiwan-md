@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T15:35:21+08:00",
-    "zhCommitHead": "928cf493fc",
+    "lastUpdated": "2026-12-13T16:14:17+08:00",
+    "zhCommitHead": "7b275480e1",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -22,8 +22,8 @@
         "total_zh": 1279,
         "fresh": 1219,
         "stale": 16,
-        "metadata_stale": 12,
-        "missing": 32,
+        "metadata_stale": 13,
+        "missing": 31,
         "orphan": 0
       },
       "ja": {
@@ -38,16 +38,16 @@
         "total_zh": 1279,
         "fresh": 1216,
         "stale": 20,
-        "metadata_stale": 11,
-        "missing": 32,
+        "metadata_stale": 12,
+        "missing": 31,
         "orphan": 0
       },
       "es": {
         "total_zh": 1279,
         "fresh": 1215,
         "stale": 23,
-        "metadata_stale": 10,
-        "missing": 31,
+        "metadata_stale": 11,
+        "missing": 30,
         "orphan": 0
       },
       "fr": {
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1279,
-        "fresh": 1207,
+        "fresh": 1208,
         "stale": 25,
         "metadata_stale": 7,
-        "missing": 40,
+        "missing": 39,
         "orphan": 0
       },
       "id": {
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1279,
-        "fresh": 1194,
+        "fresh": 1195,
         "stale": 28,
         "metadata_stale": 13,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       },
       "ar": {
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1279,
-        "fresh": 1212,
+        "fresh": 1213,
         "stale": 19,
         "metadata_stale": 8,
-        "missing": 40,
+        "missing": 39,
         "orphan": 0
       },
       "de": {
         "total_zh": 1279,
-        "fresh": 1167,
+        "fresh": 1168,
         "stale": 38,
         "metadata_stale": 41,
-        "missing": 33,
+        "missing": 32,
         "orphan": 0
       }
     },
@@ -106221,7 +106221,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Politics/recall-system.md",
+          "translatedFrom": "Politics/罷免制度.md",
+          "sourceCommitSha": "be1bd7bcc2",
+          "sourceContentHash": "sha256:267489414d60086d",
+          "sourceBodyHash": "sha256:47feed58c2dbb0a9",
+          "translatedAt": "2026-12-13T09:10:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 55045,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Politics/recall-system.md",
@@ -108302,8 +108315,8 @@
           "sourceContentHash": "sha256:ec35ec460c06d961",
           "sourceBodyHash": "sha256:743d45ab2ae95b22",
           "translatedAt": "2026-12-13T09:10:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7b275480",
+          "translationLastModified": "2026-12-13T15:35:22+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 23094,
@@ -108349,7 +108362,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Politics/2027-legislative-by-elections.md",
+          "translatedFrom": "Politics/2027立委補選.md",
+          "sourceCommitSha": "e94a5e6bc5",
+          "sourceContentHash": "sha256:ec35ec460c06d961",
+          "sourceBodyHash": "sha256:743d45ab2ae95b22",
+          "translatedAt": "2026-12-13T09:10:28+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 25160,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -156790,7 +156816,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/People/xie-xuehong.md",
+          "translatedFrom": "People/謝雪紅.md",
+          "sourceCommitSha": "0ae316cd5c",
+          "sourceContentHash": "sha256:cee2c42a4bd8f587",
+          "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
+          "translatedAt": "2026-12-13T09:10:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 70292,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/xie-xuehong.md",
@@ -204288,8 +204327,8 @@
           "sourceContentHash": "sha256:4b3e1da344dfdd72",
           "sourceBodyHash": "sha256:193d31038ef7e7bf",
           "translatedAt": "2026-12-13T09:10:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7b275480",
+          "translationLastModified": "2026-12-13T15:35:22+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 33205,
@@ -204330,7 +204369,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/lin-family-massacre.md",
+          "translatedFrom": "History/林宅血案.md",
+          "sourceCommitSha": "95ac5c66af",
+          "sourceContentHash": "sha256:4b3e1da344dfdd72",
+          "sourceBodyHash": "sha256:193d31038ef7e7bf",
+          "translatedAt": "2026-12-13T09:10:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 42174,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -205858,16 +205910,61 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/sinckan-manuscripts.md",
+          "translatedFrom": "History/新港文書.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:ec357434d2ab4833",
+          "sourceBodyHash": "sha256:9729ff78cf054225",
+          "translatedAt": "2026-12-13T09:10:01+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 22495,
+          "armorResidue": 0,
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ja": {
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/sinckan-manuscripts.md",
+          "translatedFrom": "History/新港文書.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:ec357434d2ab4833",
+          "sourceBodyHash": "sha256:9729ff78cf054225",
+          "translatedAt": "2026-12-13T09:10:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 21784,
+          "armorResidue": 0,
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/sinckan-manuscripts.md",
+          "translatedFrom": "History/新港文書.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:ec357434d2ab4833",
+          "sourceBodyHash": "sha256:9729ff78cf054225",
+          "translatedAt": "2026-12-13T09:10:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 25725,
+          "armorResidue": 0,
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "status": "missing"
