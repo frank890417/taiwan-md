@@ -23,15 +23,15 @@ featured: false
 lastVerified: 2026-12-01
 lastHumanReview: false
 researchReport: 'reports/research/2026-11/沈伯洋.md'
-image: /article-images/people/puma-shen-election-2024.webp
+image: '/article-images/people/puma-shen-election-2024.webp'
 imageAlt: 'Puma Shen during the 2024 legislative election, wearing a green jacket and a sash reading "Party vote 6 Democratic Progressive Party"'
-imageCredit: 曾成訓 / Flickr
-imageLicense: CC BY 2.0
-imageSource: https://commons.wikimedia.org/wiki/File:Puma_Shen_in_2024_Taiwan_general_election.jpg
+imageCredit: '曾成訓 / Flickr'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Puma_Shen_in_2024_Taiwan_general_election.jpg'
 rationale:
   why_this_hook: '開場用他自己在二〇一九年鏡週刊專訪裡講的少年監獄場景：大二上李茂生的犯罪學課，典獄長踩過少年正在拖的地，他繞過去，兩個少年向他鞠躬。一個人在一個時刻做一件事，引語全取原文；他當時留下的問題「為什麼我們對待人的態度，在不同的地方會有這麼大差別？」只引原話，不改寫成論點。全文依時序寫他的研究、民防、立委、北京的懲戒與二〇二六年的選戰。'
   whats_excluded: '女兒的具體細節與收養經過、母親過世（私人，不在範疇）；鏡週刊「退休港警」等單一來源細節（未驗證）；北京與官媒指控的內容本身（只記北京說了什麼）；央視畫面與衛星圖（不重製）；撞臉、迷因、選戰花絮、街訪、用 AI 模擬受訪者的民調、黨內民調（不在範疇）；Taiwan.md 無法逐項查到選罷法第五十三條八項法定事項的民調（不引述）；競總活動流水帳與造勢發言、學界與藝文界後援、第三方對選情的評論（篇幅，與〈蔣萬安〉同一把尺）；未開原文的口水（不在範疇）。'
-  where_it_hedges: '「通緝」標明是誰的用詞，北京文件用的是立案偵查與終身追責；衛星圖標出的住家，中央社記為標錯；節目裡的螺絲與起訴書的座墊下方分開寫；恐嚇信寫明警方查到 IP 在境外、查無犯嫌，不寫成是誰寄的；十二萬人是主辦單位數字，並列在野方公布的動員公文與蔣萬安的回應；傅崐萁案的記者會日期是沈伯洋在訴訟中的主張，判決理由是媒體轉述；辯論引語取自公視、中央社、ETtoday、聯合報與 Yahoo 新聞的文字稿，只有直播可查的話以時間點連結轉述、不加引號；民調區塊只列能逐項查到八項法定事項的三份，標明網路會員樣本與 AI 電話訪問、韜略的原始報告未取得，投票日前十日起依法撤下；事實查核中心不以題數評正確率。'
+  where_it_hedges: '「通緝」標明是誰的用詞，北京文件用的是立案偵查與終身追責；衛星圖標出的住家，中央社記為標錯；節目裡的螺絲與起訴書的座墊下方分開寫；恐嚇信寫明警方查到 IP 在境外、查無犯嫌，不寫成是誰寄的；十二萬人是主辦單位數字，並列在野方公布的動員公文與蔣萬安的回應；傅崐萁案的記者會日期是沈伯洋在訴訟中的主張，判決理由是媒體轉述；辯論引語取自公視、中央社、ETtoday、聯合報與 Yahoo 新聞的文字稿，只有直播可查的話以時間點連結轉述、不加引號；民調區塊只列能逐項查到八項法定事項的三份，標明網路會員樣本與 AI 電話訪問、韜略的原始報告未取得，投票日前十日起依法撤下；事實查核中心不以題數評正確率。開票結果取中選會計票查詢，蔣萬安的票數是台北市選委會 12 月 1 日更正後的數字。'
   whos_pushing_back: '支持者會說：文章把北京的威脅與他的研究寫得太保留，攻防寫得太多。批評者會說：大罷免、毒品減害、類殖民、外國資金寫得太輕，把他寫成受害者。'
   which_framing: '立體群像：從他自己的問題出發，依時序寫一位犯罪學者研究中共資訊戰、被北京懲戒，再走進市長選舉；成果與爭議份量相當；批評一律具名，同段給他一方的說法。各節不加敘事者收束句，不替他下動機或人格評語。與〈蔣萬安〉共用同一張查核表、同一個民調區塊、同一組七件攻防事件的事實與原話；黨內與盟友背書兩則以內，不收造勢發言。'
 lifeTree:
@@ -44,259 +44,259 @@ lifeTree:
     commitDate: '2026-04-28'
     extractedBy: 'Taiwan.md (Semiont) θ'
     extractedAt: '2026-04-28 ~15:00 +0800'
-    note: 'Extracted from the original article''s footnote chain. On 2026-11-02, corrected the degree years, the institute directorship term, the China Index, the Kuma legal-entity timeline and Beijing''s wording (opening an investigation and lifelong accountability) against the new research report and fact-checking; removed the counterfactual "road not taken" speculation, evaluative sentences and campaign slogans, keeping only sourced fact nodes.'
-  intro: "Puma Shen was born in Taipei in 1982. As a college student he visited a juvenile prison, where two boys mopping the floor bowed and thanked him. He went on to earn a doctorate in criminology and return to Taiwan to teach, studied the CCP's information warfare against Taiwan, founded Doublethink Lab, co-founded Kuma Academy, and became a legislator in 2024. From 2024 Beijing repeatedly sanctioned him and his family's companies, and in 2025 Chongqing public security opened an investigation into him. In 2026 he ran for Taipei mayor."
+    note: '從原文 footnote chain 抽取。2026-11-02 依新研究報告與查證校正學歷年份、所長任期、China Index、黑熊法人時序、北京用語（立案偵查與終身追責），刪去「沒走的路」的反事實推演、評價句與競選口號，只留有出處的事實節點。'
+  intro: '沈伯洋一九八二年生於台北，大學時參觀少年監獄，兩個拖地的少年向他鞠躬道謝。他後來拿到犯罪學博士、回台任教，研究中共對台灣的資訊戰，創辦台灣民主實驗室、共同創辦黑熊學院，二〇二四年成為立委。二〇二四年起北京一再懲戒他與家人的公司，二〇二五年重慶公安對他立案偵查。二〇二六年他參選台北市長。'
   themes:
-    - id: scholar-public
-      label: 'Scholarship and public action'
+    - id: 'scholar-public'
+      label: '學術與公共行動'
       color: '#3B82F6'
-    - id: legal-criminology
-      label: 'Law and criminology'
+    - id: 'legal-criminology'
+      label: '法律與犯罪學'
       color: '#8B5CF6'
-    - id: target-defender
-      label: "Beijing's sanctions"
+    - id: 'target-defender'
+      label: '北京的懲戒'
       color: '#EF4444'
-    - id: private-public
-      label: 'Personal and family'
+    - id: 'private-public'
+      label: '個人與家庭'
       color: '#10B981'
   nodes:
-    - id: birth
+    - id: 'birth'
       year: 1982
       age: 0
-      type: given
-      theme: legal-criminology
-      label: 'Born in Taipei'
-      scene: 'He grew up in Wufenpu, where his great-grandmother farmed more than a hundred years ago. His father, Shen Tu-cheng, trades in Ecuador, South America; the company of which Puma Shen is the responsible person was sanctioned by Beijing twice, in 2025 and 2026.'
+      type: 'given'
+      theme: 'legal-criminology'
+      label: '出生於台北'
+      scene: '在五分埔長大，曾祖母一百多年前在五分埔種田。父親沈土城在南美洲厄瓜多做貿易，他擔任負責人的公司在 2025 與 2026 年兩度被北京懲戒。'
       sources: ['^7', '^1', '^49', '^111']
-    - id: jianzhong-track
+    - id: 'jianzhong-track'
       year: 1997
       age: 15
-      type: choice
-      theme: legal-criminology
-      scene: 'He attended Fuxing-system schools from kindergarten on, then got into Chien Kuo High School.'
+      type: 'choice'
+      theme: 'legal-criminology'
+      scene: '從幼兒園起一路念復興體系的學校，高中考上建中'
       chose:
-        label: 'From the Fuxing system into Chien Kuo'
-        consequence: 'On the difference between the two sets of classmates, he said: "Fuxing classmates discuss the newly opened Japanese restaurant or going out to a pub. Chien Kuo classmates eat pork-chop bento; they eat brown-sugar ice, the plain kind with only sugar syrup."'
+        label: '從復興體系考進建中'
+        consequence: '他說兩邊同學的差別：「復興的同學討論新開的日本料理店、或去pub玩。建中同學吃排骨便當，他們吃黑糖冰，是點只加糖水的白冰。」'
       sources: ['^1', '^8']
-    - id: juvenile-prison
+    - id: 'juvenile-prison'
       year: 2001
       age: 19
-      type: event
-      theme: legal-criminology
-      label: 'First visit to a juvenile prison'
-      scene: 'In Lee Mao-sheng''s criminology course in the first semester of his sophomore year at National Taiwan University College of Law, he toured prisons and correctional schools. The warden stepped over the floor the boys were mopping and everyone followed; he walked around it, and two boys bowed and said thank you. He said he felt mixed emotions: "Why is the way we treat people so different from place to place?"'
+      type: 'event'
+      theme: 'legal-criminology'
+      label: '第一次參觀少年監獄'
+      scene: '台大法律系大二上李茂生的犯罪學課，跟著參觀監獄與矯正學校。典獄長踩過少年正在拖的地，大家跟著踩過去，他繞了過去，兩個少年向他鞠躬說謝謝。他說那時心裡五味雜陳：「為什麼我們對待人的態度，在不同的地方會有這麼大差別？」'
       sources: ['^1']
-    - id: pumashen-juku
+    - id: 'pumashen-juku'
       year: 2004
       age: 22
-      type: choice
-      theme: scholar-public
-      scene: 'He passed the bar exam in his senior year, entered the NTU law graduate institute at the top of the list, and the same year began teaching criminal law at a cram school under a stage name.'
+      type: 'choice'
+      theme: 'scholar-public'
+      scene: '大學畢業應屆考上律師，以榜首考進台大法律研究所，同年以藝名在補習班教刑法'
       chose:
-        label: 'Taking the stage name "Puma"'
-        consequence: 'His "Criminal Law: General Provisions" and "Criminal Law: Specific Provisions" were popular reference books for the judicial officer exam; CommonWealth Magazine wrote in 2019 that he had taught criminal law at the cram school for six years. His Threads account is @pumashen.'
+        label: '取藝名「撲馬」（Puma）'
+        consequence: '寫的《刑法總則》《刑法分則》是司法官考試的熱門參考書；今周刊 2019 年寫他在補習班教了六年刑法。他的 Threads 帳號叫 @pumashen。'
       sources: ['^10', '^1', '^11', '^12']
-    - id: legal-to-criminology
+    - id: 'legal-to-criminology'
       year: 2009
       age: 27
-      type: choice
-      theme: legal-criminology
-      scene: 'In 2007 he earned a master''s from the NTU law institute and an LL.M. from the University of Pennsylvania, and in 2009 he won a Ministry of Education scholarship for study abroad. He said a senior colleague took a case for a hypermarket operator suing a fruit farmer: "The farmer was terrified and agreed to settle, but the amount was huge. Basically it destroyed a family."'
+      type: 'choice'
+      theme: 'legal-criminology'
+      scene: '2007 年取得台大法研所碩士與美國賓州大學法學碩士，2009 年考取教育部公費留學。他說學長接了量販業者的案子告一名果農，「果農被嚇到，答應和解，但金額很高，基本上一個家庭就毀了」'
       chose:
-        label: 'Going abroad to study criminology'
-        consequence: 'He said: "Study law long enough and you really can become the person you never wanted to be." In 2011 he went to the University of California, Irvine, for a doctorate in criminology, law and society.'
+        label: '出國念犯罪學'
+        consequence: '他說：「法律念久了，真的可能變成自己本來不想成為的人。」2011 年他赴加州大學爾灣分校攻讀犯罪、法律與社會學博士。'
       sources: ['^1', '^13', '^9']
-    - id: uci-social-ecology
+    - id: 'uci-social-ecology'
       year: 2017
       age: 35
-      type: choice
-      theme: scholar-public
-      scene: 'He earned a doctorate in criminology, law and society at UC Irvine, with a dissertation comparing how the United States and China punish white-collar crime. Just after the degree he won a faculty position at North Carolina State University. His five dissertation committee professors told him: "You care so much about Taiwan; why not go back?"'
+      type: 'choice'
+      theme: 'scholar-public'
+      scene: '加州大學爾灣分校犯罪、法律與社會學博士，論文比較美國與中國怎麼懲罰白領犯罪。剛拿到博士就獲得北卡羅萊納州立大學的教職。五位口試教授對他說：「你那麼關心台灣，為什麼不回去。」'
       chose:
-        label: 'Giving up a U.S. faculty post and returning to Taiwan'
-        consequence: 'He thought it over for three months: "The air was bad anyway, I grew up in the pollution, and I''ve eaten the plasticizers too. It''s your own home." In 2017 he joined the Graduate Institute of Criminology at National Taipei University.'
+        label: '放棄美國教職、回台灣'
+        consequence: '他想了三個月：「空氣不好反正從小汙染過了，塑化劑也都吃過了。就自己的家嘛。」2017 年進國立臺北大學犯罪學研究所任教。'
       sources: ['^14', '^1', '^9']
-    - id: research-pivot-2018
+    - id: 'research-pivot-2018'
       year: 2018
       age: 36
-      type: choice
-      theme: scholar-public
-      scene: "In his second year back teaching, he began researching the CCP's cognitive warfare and on-the-ground infiltration against Taiwan."
+      type: 'choice'
+      theme: 'scholar-public'
+      scene: '回台任教的第二年，開始研究中共對台的認知作戰與地面滲透'
       chose:
-        label: "Researching the CCP's information warfare against Taiwan"
-        consequence: "In a 2019 CommonWealth Magazine interview, he broke this information warfare into five channels: the Ministry of State Security, the United Front Work Department, the Taiwan Affairs Office, the People's Liberation Army, and the Communist Youth League."
+        label: '研究中共對台資訊戰'
+        consequence: '2019 年接受今周刊訪問時，他把這場資訊戰拆成五條線路：國家安全部、中央統戰部、國台辦、解放軍、共青團。'
       sources: ['^19', '^11']
-    - id: doublethink-2019
+    - id: 'doublethink-2019'
       year: 2019
       age: 37
-      type: choice
-      theme: scholar-public
-      scene: 'With Wu Ming-hsuan and others, he founded Doublethink Lab and served as its unpaid chairman.'
+      type: 'choice'
+      theme: 'scholar-public'
+      scene: '與吳銘軒等人創辦台灣民主實驗室（Doublethink Lab），擔任不支薪的理事長'
       chose:
-        label: 'Turning research into an NGO and an international index'
-        consequence: 'In April 2022 it released the China Index, whose first edition covered 36 countries with 99 indicators across nine dimensions; in December it expanded to 82 countries and territories, and the 2024 edition covered 101. In March 2023 he testified at a hearing of the U.S.-China Economic and Security Review Commission (USCC), created by the U.S. Congress, and in November he resigned as chairman to run for office.'
+        label: '把研究做成 NGO 與國際指數'
+        consequence: '2022 年 4 月發布 China Index，第一版涵蓋 36 國、九個面向共 99 項指標，12 月擴大到 82 個國家與地區，2024 年版涵蓋 101 國。2023 年 3 月他到美國國會設立的 USCC 聽證會作證，11 月為參選辭去理事長。'
       sources: ['^21', '^22', '^23', '^25']
-    - id: kuma-academy
+    - id: 'kuma-academy'
       year: 2021
       age: 39
-      type: choice
-      theme: scholar-public
-      scene: 'He co-founded Kuma Academy with Ho Cheng-hui.'
+      type: 'choice'
+      theme: 'scholar-public'
+      scene: '與何澄輝共同創辦黑熊學院（Kuma Academy）'
       chose:
-        label: 'Running civil defense education'
-        consequence: 'In September 2022 Robert Tsao announced a NT$1 billion commitment to launch two action plans, NT$600 million of which funded Kuma Academy. The Kuma Civil Defense Education Association was registered as an association in September 2023 with him as its first chairman, and in January 2024 the registration was amended and Liu Wen took over. The 2025 Chongqing public security case notice named him as having initiated and established Kuma Academy.'
+        label: '辦民防教育'
+        consequence: '2022 年 9 月曹興誠宣布投入十億元啟動兩個行動計畫，其中六億元資助黑熊學院。2023 年 9 月社團法人黑熊民防教育協會登記，他是第一屆理事長，2024 年 1 月變更登記、由劉文接任。2025 年重慶公安的立案通報，點名他發起、建立黑熊學院。'
       sources: ['^3', '^31', '^32', '^35', '^36', '^6']
-    - id: dpp-legislator-2024
+    - id: 'dpp-legislator-2024'
       year: 2024
       month: 2
       age: 41
-      type: choice
-      theme: scholar-public
-      scene: 'In November 2023 the DPP announced its 2024 at-large legislator list, with Puma Shen second. He took office as a member of the 11th Legislative Yuan on February 1, 2024, having stepped down the day before as director of the Graduate Institute of Criminology at National Taipei University.'
+      type: 'choice'
+      theme: 'scholar-public'
+      scene: '2023 年 11 月民進黨公布 2024 不分區立委名單，沈伯洋排第二。2024 年 2 月 1 日就任第十一屆立委，前一天卸下台北大學犯罪學研究所所長'
       chose:
-        label: 'From scholar to legislator'
-        consequence: 'He joined the Foreign and National Defense Committee and took part in pushing national security amendments including the Cross-Strait Act, the National Security Act and the Anti-Infiltration Act; in the spring 2025 session he served as a convener.'
+        label: '從學者變立委'
+        consequence: '他進外交及國防委員會，參與推動兩岸條例、國安法、反滲透法等國安修法，2025 年春天的會期擔任召集委員。'
       sources: ['^38', '^17', '^40', '^41']
-    - id: gtao-listing-2024
+    - id: 'gtao-listing-2024'
       year: 2024
       month: 10
       day: 14
       age: 42
-      type: event
-      theme: target-defender
-      label: 'The Taiwan Affairs Office lists Puma Shen and Robert Tsao as "diehard Taiwan independence separatists" and sanctions Kuma Academy'
-      scene: 'It barred the two and their family members from entering mainland China, Hong Kong and Macao, and said it would "hold them accountable for life in accordance with the law."'
+      type: 'event'
+      theme: 'target-defender'
+      label: '國台辦把沈伯洋、曹興誠列入台獨頑固分子清單，並懲戒黑熊學院'
+      scene: '禁止兩人及家屬進入中國大陸與港澳，並稱「依法终身追责」。'
       sources: ['^42', '^5']
-    - id: pinhole-camera-2025
+    - id: 'pinhole-camera-2025'
       year: 2025
       month: 8
       age: 43
-      type: event
-      theme: private-public
-      label: 'Says on a TV program that a motorcycle outside his home had a pinhole camera'
-      scene: 'On Cheng Hung-yi''s program "Hua Shidai Renwu," he said that the "screw" on a motorcycle outside his front door was actually a pinhole camera, and that the motorcycle vanished in under an hour after he called the police. He also said he had received a threatening letter vowing to slit their daughter''s throat. Police said the IP address of the threatening email he reported in April was overseas and no suspect could be identified.'
+      type: 'event'
+      theme: 'private-public'
+      label: '在節目上說家門口的機車裝了針孔攝影機'
+      scene: '在鄭弘儀《話時代人物》節目上說，家門口一輛摩托車的「螺絲」其實是針孔攝影機，報警後不到一小時車就消失了。他也說收到過恐嚇信，揚言要對他們的女兒割喉。警方說他 4 月報案的網路恐嚇郵件 IP 在境外，查無犯嫌。'
       sources: ['^64', '^65']
-    - id: chongqing-prosecution-2025
+    - id: 'chongqing-prosecution-2025'
       year: 2025
       month: 10
       day: 28
       age: 43
-      type: event
-      theme: target-defender
-      label: 'Chongqing Municipal Public Security Bureau opens an investigation into Puma Shen on suspicion of splitting the country'
-      scene: 'The legal basis was China''s Criminal Law and the opinions on punishing "Taiwan independence" issued in June 2024 (popularly the "22 articles for punishing independence"), and the notice attached a tip-off email address and phone number. Human Rights Watch noted that he was the first known Taiwanese person to be placed under investigation under these opinions since their publication. He responded on Facebook: "The sixth time in one year, and this time it''s directly a public security case. The next step is probably a wanted notice and a trial in absentia. Whatever, Taiwanese aren''t afraid."'
+      type: 'event'
+      theme: 'target-defender'
+      label: '重慶市公安局以涉嫌分裂國家罪對沈伯洋立案偵查'
+      scene: '法源是中國《刑法》與 2024 年 6 月公布的懲治「台獨」意見（俗稱「懲獨22條」），通報附上舉報郵箱與電話。人權觀察指出，他是這套意見公布後已知第一位依此被立案偵查的台灣人。他在臉書回應：「一年內第6次，這次還直接由公安立案偵查，下一步大概就是通緝、缺席審判。無所謂，反正，台灣人沒在怕的」。'
       sources: ['^6', '^58', '^43']
-    - id: cctv-2025
+    - id: 'cctv-2025'
       year: 2025
       month: 11
       day: 9
       age: 43
-      type: event
-      theme: target-defender
-      label: 'CCTV airs the special "Exposing Taiwan Independence Figure Puma Shen"'
-      scene: 'He said it ran seven and a half minutes. The video ended with "Stop, or you are next." The "global arrest" claim in it was an inference by a Renmin University professor premised on a wanted notice being issued.'
+      type: 'event'
+      theme: 'target-defender'
+      label: '央視播出《起底台獨沈伯洋》專題'
+      scene: '他說片長七分半。影片以「收手吧，否則下一個就是你」收尾。片中「全球抓捕」的說法，是中國人民大學教授以發布通緝令為前提的推論。'
       sources: ['^52', '^45', '^53']
-    - id: hague-2025
+    - id: 'hague-2025'
       year: 2025
       month: 11
       day: 21
       age: 43
-      type: event
-      theme: target-defender
-      label: 'Nine days after testifying in the German Bundestag, attends the Liberal International executive committee in The Hague'
-      scene: 'He filmed a video in front of the International Criminal Court. The next day he told the Central News Agency: "China actually very much wants to stop me from doing this diplomacy, so it wants to impose sanctions on me to try to keep me from traveling abroad."'
+      type: 'event'
+      theme: 'target-defender'
+      label: '在德國聯邦議院作證九天後，到荷蘭海牙出席國際自由聯盟執委會'
+      scene: '他在國際刑事法院前拍了影片。隔天接受中央社訪問：「中國其實很想阻止我做這些外交，所以想要對我施加懲戒試圖禁止我出國。」'
       sources: ['^71', '^72', '^74', '^75']
-    - id: satellite-doxx-2026
+    - id: 'satellite-doxx-2026'
       year: 2026
       month: 1
       day: 1
       age: 43
-      type: event
-      theme: target-defender
-      label: 'A Weibo blogger uses commercial "Jilin-1" satellite imagery to mark Puma Shen''s workplace and residence'
-      scene: 'The blogger "Gu Yan Mu Chan" posted on New Year''s Day, and the next day Chinese state media accounts reposted it on Facebook. The Central News Agency reported that the map "marked his workplace and the wrong home." The Ministry of Foreign Affairs condemned "this despicable digital-authoritarian tactic of human-flesh searching." The Taiwan Affairs Office said it was the blogger''s spontaneous act.'
+      type: 'event'
+      theme: 'target-defender'
+      label: '微博部落客用商用衛星「吉林一號」影像標出沈伯洋的工作地點與住處'
+      scene: '部落客「孤煙暮蟬」元旦發文，隔天中國官方媒體帳號在臉書轉發。中央社報導圖上「標識他的工作地點及錯誤住家」。外交部譴責：「肉搜這種數位威權的卑劣手法」。國台辦說是部落客的自發行為。'
       sources: ['^76', '^78', '^79', '^82']
-    - id: arrow-target-2026
+    - id: 'arrow-target-2026'
       year: 2026
       month: 1
       day: 24
       age: 43
-      type: event
-      theme: target-defender
-      label: 'Writes in a long Facebook post, "My greatest function is probably still as a target"'
-      scene: "He broke the CCP's 2026 plan toward Taiwan into three axes: physical disarmament, spiritual and cognitive change, and resource monopoly in elections."
+      type: 'event'
+      theme: 'target-defender'
+      label: '臉書長文寫「我最大的功能應該還是『箭靶』」'
+      scene: '他把中共 2026 年的對台布局拆成三條軸線：物理上解除武裝、精神上認知改變、選舉上資源壟斷。'
       sources: ['^84']
-    - id: france-mission-2026
+    - id: 'france-mission-2026'
       year: 2026
       month: 2
       day: 7
       age: 43
-      type: choice
-      theme: target-defender
-      scene: "He flew to France for an eight-day diplomatic mission. He wrote on Facebook that France is home to Interpol's headquarters and also has an extradition agreement with China."
+      type: 'choice'
+      theme: 'target-defender'
+      scene: '飛往法國執行八天的外交任務。他在臉書寫，法國是國際刑警組織總部所在地，也與中國簽有引渡協議'
       chose:
-        label: 'Going as planned'
-        consequence: "Topics of exchange included the new edition of Taiwan's Ministry of National Defense whole-of-society defense handbook, cognitive warfare, social media, cyber warfare and national resilience. He spent Valentine's Day on the plane."
+        label: '照計畫成行'
+        consequence: '交流的題目包括台灣國防部新版全民國防手冊、認知戰、社群媒體、網路戰與國家韌性。情人節在飛機上度過。'
       sources: ['^85', '^86']
-    - id: mayor-nominated-2026
+    - id: 'mayor-nominated-2026'
       year: 2026
       month: 5
       day: 13
       age: 43
-      type: event
-      theme: scholar-public
-      label: 'The DPP nominates Puma Shen to run for Taipei mayor'
-      scene: 'On April 25 he attended the Songshan Ci Hui Temple Mother Goddess Culture Festival, which the United Daily News described as his first appearance at the same event as Chiang Wan-an. On May 13 the DPP Central Executive Committee approved the nomination and Lai Ching-te put the campaign sash on him. A week later the Taiwan Affairs Office said he was "punished according to law, accountable for life."'
+      type: 'event'
+      theme: 'scholar-public'
+      label: '民進黨徵召沈伯洋參選台北市長'
+      scene: '4 月 25 日他出席松山慈惠堂母娘文化季，聯合報說是他第一次與蔣萬安同場。5 月 13 日民進黨中執會通過徵召，賴清德替他繫上競選背帶。一週後國台辦說他「被依法惩治、终身追责」。'
       sources: ['^92', '^94', '^96']
-    - id: surveillance-indictment-2026
+    - id: 'surveillance-indictment-2026'
       year: 2026
       month: 10
       day: 7
       age: 44
-      type: event
-      theme: private-public
-      label: 'Taipei prosecutors indict the private investigators who tailed him'
-      scene: "Four private investigators were indicted and two Hong Kong residents were put on a wanted list. The prosecutors' press release said that in September 2024 the other side paid HK$99,950.09, and a miniature camera under a motorcycle seat pointed at his front door recorded from October 1 to November 8, 2024."
+      type: 'event'
+      theme: 'private-public'
+      label: '台北地檢署起訴跟監他的徵信業者'
+      scene: '起訴四名徵信業者、通緝兩名香港人士。檢方新聞稿寫，2024 年 9 月對方付了港幣 99,950.09 元，微型攝影機裝在機車座墊下方對準他家大門，2024 年 10 月 1 日拍到 11 月 8 日。'
       sources: ['^66', '^67']
-    - id: vway-sanction-2026
+    - id: 'vway-sanction-2026'
       year: 2026
       month: 10
       day: 14
       age: 44
-      type: event
-      theme: target-defender
-      label: "The Taiwan Affairs Office sanctions another company of his father's, VWAY"
-      scene: 'The day before, Hong Kong''s Ta Kung Pao and Wen Wei Po reported that the Shen family profits in China. Puma Shen replied: "Our family are Taiwanese businesspeople in Ecuador." The Mainland Affairs Council said this was interference in a democratic election during the campaign.'
+      type: 'event'
+      theme: 'target-defender'
+      label: '國台辦懲戒他父親的另一家公司 VWAY'
+      scene: '前一天香港《大公報》《文匯報》報導沈家在中國獲利。沈伯洋回應：「我們家是在厄瓜多的台商」。陸委會說這是在選戰期間干擾民主選舉。'
       sources: ['^111', '^115', '^113']
-    - id: ballot-number-2026
+    - id: 'ballot-number-2026'
       year: 2026
       month: 10
       day: 27
       age: 44
-      type: choice
-      theme: scholar-public
-      label: 'Draws number 3 in the Taipei mayoral race'
-      scene: 'He registered on September 2, and six people registered for the Taipei mayoral race; at the October 27 draw, Puma Shen got number 3 and Chiang Wan-an number 5.'
+      type: 'event'
+      theme: 'scholar-public'
+      label: '抽到台北市長選舉三號'
+      scene: '9 月 2 日登記參選，台北市長選舉共六人登記；10 月 27 日抽籤，沈伯洋三號、蔣萬安五號。'
       sources: ['^98', '^101']
-    - id: debate-2026
+    - id: 'debate-2026'
       year: 2026
       month: 10
       day: 31
       age: 44
-      type: event
-      theme: scholar-public
-      label: 'A two-hour televised debate with Chiang Wan-an'
-      scene: "Co-hosted by TVBS and SET, with each candidate asking the other four cross-examination questions. Afterward the Taiwan FactCheck Center published eleven fact-check reports on the two men's statements."
+      type: 'event'
+      theme: 'scholar-public'
+      label: '與蔣萬安電視辯論兩小時'
+      scene: 'TVBS 與三立合辦，交叉詰問兩人各問四題。台灣事實查核中心事後就兩人的發言發布十一份查核報告。'
       sources: ['^16', '^181']
-    - id: election-2026
+    - id: 'election-2026'
       year: 2026
       month: 11
       day: 28
       age: 44
-      type: event
-      theme: scholar-public
-      label: 'Defeat in the Taipei mayoral election'
-      scene: 'Puma Shen received 664,586 votes, 45.69%, and lost to Chiang Wan-an. At about 7:50 that evening he spoke at his campaign headquarters, conceded, and said he had called to congratulate his opponent.'
+      type: 'event'
+      theme: 'scholar-public'
+      label: '台北市長選舉敗選'
+      scene: '開票結果沈伯洋得 664,586 票、45.69%，輸給蔣萬安。晚間近 7 時 50 分他在競選總部發表談話宣布敗選，並表示已致電祝賀。'
       sources: ['^186', '^188']
 sporeLinks:
   - id: 47
@@ -307,13 +307,13 @@ sporeLinks:
     platform: 'x'
     date: '2026-04-28'
     url: 'https://x.com/taiwandotmd/status/2048970734253551638'
-curation: incubating
-curationReason: unverified
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/沈伯洋.md'
-sourceCommitSha: '50601a43'
-sourceContentHash: 'sha256:b43736aa4e6fcbc1'
-sourceBodyHash: 'sha256:1cc5266e5fcd69be'
-translatedAt: '2026-12-04T00:51:13+08:00'
+sourceCommitSha: '585ff6641f'
+sourceContentHash: 'sha256:283b97b86efabaa3'
+sourceBodyHash: 'sha256:25f016ca787ca059'
+translatedAt: '2026-12-13T01:11:09.661883+00:00'
 ---
 
 # Puma Shen: He studied China's cognitive warfare, then Chinese public security opened a case against him
@@ -652,26 +652,27 @@ Several other media outlets and institutions published Taipei mayoral polls in t
 
 <!-- poll-blackout:end -->
 
-## The same line, "Please let me become your mayor," 171 days apart
+## The same phrase, "Please let me be your mayor," spoken 171 days apart
 
-Back to the day at the juvenile prison. The warden stepped over the floor the boys were mopping, everyone followed, he walked around it, and two boys bowed to him and said thank you. More than twenty years later, the Chongqing Municipal Public Security Bureau opened an investigation into him, a camera was installed under a motorcycle seat outside his front door, and his workplace was marked on a satellite map.
+The day he returned to the juvenile detention center. The warden stepped over the floor that a youth was currently mopping; everyone else followed suit, but he stepped around it, and the two youths bowed to him and said thank you. More than twenty years later, the Chongqing Municipal Public Security Bureau opened an investigation into him, a camera was found planted under a scooter parked in front of his home, and his workplace was marked on satellite imagery.
 
-The question he raised that day at the juvenile prison was: "Why is the way we treat people so different from place to place?"[^1] In January 2026 he wrote in that long essay: "In any case, I will keep holding my position until they have smeared me to the extreme."[^84]
+Regarding the question from that day at the juvenile detention center, he asked: "Why is there such a huge difference in how we treat people depending on where we are?" [^1] In January 2026, he wrote in a long-form article: "In short, I will continue to hold my position until they smear me to the extreme." [^84]
 
-In the count, Puma Shen took 664,586 votes, 45.69 percent, losing to Chiang Wan-an's 781,665 votes, 53.74 percent.[^186] This is the second-highest vote total a DPP candidate has won in Taipei mayoral history, behind only Chen Shui-bian's 688,072 votes, 45.91 percent, in 1998.[^187]
+The election results showed Puma Shen securing 664,586 votes (45.69%), losing to Chiang Wan-an's 781,665 votes (53.74%). [^186] This was the second-highest vote count for the Democratic Progressive Party in Taipei mayoral election history, trailing only Chen Shui-bian's 688,072 votes (45.91%) in 1998. [^187]
 
-When he took the campaign sash on May 13, he said: "I have decided to run for Taipei mayor. Please let me become your mayor." At the end of the October 31 debate he said again: "I am Puma Shen. Please let me become your mayor."[^94][^122] The same closing line, said twice, 171 days apart.
+When he put on his campaign sash on May 13, he said: "I have decided to run for Mayor of Taipei; please let me be your mayor." At the end of the debate on October 31, he said again: "I am Puma Shen; please let me be your mayor." [^94][^122] The same closing phrase was spoken twice, separated by 171 days.
 
-At nearly 7:50 p.m. on November 28, at his campaign headquarters, he gave a speech conceding the election, saying "the result is out, and I lost," and that he had telephoned Chiang Wan-an to congratulate him; "this is not the end of the course, but the beginning of a new journey."[^188] The next day, thanking voters, he was asked whether he would run in the 2028 general election, and said he thought it "quite unlikely," and that "my current position (legislator) is the best position."[^189]
+At approximately 7:50 PM on November 28, he delivered a speech at his campaign headquarters announcing his defeat, saying, "The results are in; I lost," and noted that he had already called to congratulate Chiang Wan-an; "This is not the end of the flight path, but the beginning of a new journey." [^188] The following day, while thanking supporters, he was asked if he would run in the 2028 general election. He replied that he felt it was "unlikely," adding that "my current position (legislator) is the best position." [^189]
 
 ---
 
-**Further reading**:
+**Further Reading**:
 
-- [Kuma Academy](/en/society/kuma-academy-civil-defense-school) — the civilian civil defense education organization Puma Shen co-founded with Ho Cheng-hui, and a target named in the Chongqing public security case notice
-- [Cognitive warfare](/en/society/cognitive-warfare-against-taiwan) — the full framework of the CCP's information warfare against Taiwan, of which Puma Shen is one of the main researchers
-- [Bajiong](/en/people/pa-chiung-political-youtuber) — a Taiwanese YouTuber likewise targeted by Beijing, offered a reward by Chinese public security in November 2025
-- [The Invisible Nation](/en/art/invisible-nation) — a documentary that ends with Taiwanese attending civil defense classes; the kind of class shown at the end is one that Kuma Academy actually runs
+- [Ocean Currents](/politics/洋流) — The self-designations of supporters during the 2026 Taipei mayoral election: little water droplets, streamers, street sweepers, and an analysis of momentum.
+- [Black Bear Academy](/en/society/kuma-academy-civil-defense-school) — A grassroots civil defense education organization co-founded by Puma Shen and Ho Cheng-hui, which was also specifically named in a Chongqing Public Security Bureau notice.
+- [Cognitive Warfare](/en/society/cognitive-warfare-against-taiwan) — The complete framework of the CCP's information warfare against Taiwan; Puma Shen is one of the primary researchers.
+- [Ba Jiong](/en/people/pa-chiung-political-youtuber) — A Taiwanese YouTuber similarly targeted by Beijing, who was placed on a bounty by Chinese public security in November 2025.
+- [The Invisible State](/en/art/invisible-nation) — A documentary that concludes with Taiwanese people attending civil defense classes; the kind of civil defense class shown at the end is one actually offered in reality by Black Bear Academy.
 
 ## Image Sources
 
