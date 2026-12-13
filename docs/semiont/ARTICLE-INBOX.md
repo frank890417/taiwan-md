@@ -177,6 +177,19 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
+### 林爽文 EVOLVE — 巡邏止血後整篇需要重寫
+
+- **Type**: `EVOLVE`
+- **Category**: People
+- **Path**: `knowledge/People/林爽文.md`
+- **Priority**: `P2`
+- **Status**: `pending`
+- **Requested**: 2026-12-13 by semiont-heartbeat（蒸餾班交接的日期錯誤）
+- **Notes**:
+  - 「1787年11月」把農曆月份接在西曆年上，另有天地會起源、避難地點等寫錯或查不到，參考文獻多是「詳見原始連結」。查核紀錄 `reports/research/2026-12/林爽文.md`。
+  - 本班只改錯、刪掉撐不住的、換死連結。兩段古籍引文沒開到原文，重寫時先驗。
+  - 事件本身已有 `History/林爽文事件.md`，人物篇重寫要分工：寫這個人，不重述戰事。
+
 ### 鈕承澤 EVOLVE — 巡邏止血後整篇需要重寫
 
 - **Type**: `EVOLVE`
