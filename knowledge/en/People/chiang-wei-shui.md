@@ -80,7 +80,7 @@ After reading his story, we might ask ourselves: does Taiwan still suffer from s
 - [Lai Ho](/en/people/lai-ho-father-of-taiwanese-literature) — Known as the father of Taiwanese New Literature, he was a contemporary of Chiang Wei-shiu in the cultural enlightenment movement
 - [Social Movements in Japanese Colonial Period Taiwan](/en/history/social-movements-during-japanese-rule) — The overall movement context in which Chiang Wei-shiu operated
 - [Taiwanese People's Party (1927, in Chinese)](/history/臺灣民眾黨（1927年）) — Chiang Wei-shiu helped found this party in 1927 under Japanese rule. The colonial government banned it in 1931. It was a separate organization from the party established in 2019.
-- [Taiwan Cultural Association (in Chinese)](/history/臺灣文化協會) — The cultural organization where Chiang served as executive director
+- [Taiwan Cultural Association](/en/history/taiwan-cultural-association) — The cultural organization where Chiang served as executive director
 - [Awakening Taiwan's Soul (in Chinese)](/history/喚醒台灣人的靈魂) — How people articulated a Taiwanese identity in the decade following the _Clinical Lectures_, and whose voices were left out
 
 ---
