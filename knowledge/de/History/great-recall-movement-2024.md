@@ -34,10 +34,10 @@ relatedDiary: ['2026-07-16-171443-recall-workflow']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/大罷免.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:029c5b96b80df013'
-sourceBodyHash: 'sha256:695400871e5b12aa'
-translatedAt: '2026-11-02T03:33:11.915240+00:00'
+sourceCommitSha: '1320e282b2'
+sourceContentHash: 'sha256:1db55a2c28ebf482'
+sourceBodyHash: 'sha256:6b4cebae9f6d8862'
+translatedAt: '2026-12-13T15:40:51.811443+00:00'
 ---
 
 # Die Große Rückruf-Welle: Die größte Absetzungsbewegung der Geschichte, bei der alle 33 Fälle scheiterten, misst jede Nuance der taiwanischen Demokratie
@@ -224,25 +224,26 @@ Die dritte Seite widmet sich den Gesetzen, die noch nicht novelliert wurden: Die
 
 Die vierte Seite behandelt die externe Sichtweise; internationale Analysen konzentrieren sich meist auf den „Stillstand zwischen Regierung und Parlament“: Die Regierung bleibt auch vor und nach den Absetzungen gespalten. Templeman mahnte, dass „Taiwan sich weitere 30 Monate politischer Pattsituation nicht leisten kann“[^23]. Was die Reaktionen aus dem Ausland betrifft, müssen diese unabhängig betrachtet und klar eingeordnet werden – es handelt sich um Stellungnahmen ausländischer Regierungen zur Innenpolitik Taiwans, die nicht mit der internen Perspektive Taiwans gleichgesetzt werden dürfen. Ein Sprecher des chinesischen Büros für Taiwan-Angelegenheiten (Taiwan Affairs Office) bezeichnete die große Absetzungswelle seit dem 30. April mehrfach als Erzeugung von „grünem Terror“ innerhalb der Insel[^43]. Das Mainland Affairs Council wies dies am 23. Juli zurück und nannte es ein „nacktes, öffentliches Eingreifen ohne jede Maskierung“ durch Peking[^44]. Wenn man die letzte Seite des Berichts umblättert, bleiben noch einige Zahlen übrig, die sich nicht quantifizieren lassen.
 
-## Taiwan, das auf dem Film erscheint
+## Das auf dem Film entwickelten Taiwan
 
-Drei Wahlrunden, dreiunddreißig Fälle – kein einziger war erfolgreich.
+Drei Wellen von Abstimmungen, dreiunddreißig Fälle – kein einziger war erfolgreich.
 
-Was das Ergebnis betrifft, so ist diese größte Rückruf-Welle in der Geschichte Taiwans fast gänzlich leer ausgegangen. In der verfassungsrechtlichen Geschichte Taiwans gibt es bis heute nur einen einzigen Abgeordneten, dem ein erfolgreicher Rückruf gelungen ist – Chen Po-wei im Jahr 2021[^45]. Gemessen an der Frage „Wie viele Personen wurden abgesetzt?“, zeigt sich die Grenze dieses Instruments sehr deutlich.
+In Bezug auf das Wahlergebnis blieb diese, die größte Rückruf-Welle in der Geschichte Taiwans, fast ergebnislos. In der konstitutionellen Geschichte Taiwans gibt es bis heute nur einen einzigen erfolgreich zurückgerufenen Legislativabgeordneten: Chen Po-wei im Jahr 2021[^45]. Gemessen an der Frage „Wie viele Personen wurden abgesetzt?“, zeigt sich hier ganz deutlich die Grenze dieses Instruments.
 
-Doch auf demselben Film sind noch andere Dinge erschienen. Die Wahlbeteiligung von 55,83 % in der Nacht des 26. Juli markierte einen neuen Höchststand in der Geschichte der Rückrufverfahren. Beobachtungen des Taiwan Democracy Lab zeigten, dass die Initiatoren der Rückrufe bei der Mobilisierung allmählich feststellten, dass das Narrativ „Widerstand gegen China, Schutz Taiwans“ zu weit von der breiten Masse der Bevölkerung entfernt war. Daher verlagerte sich der Fokus des Dialogs auf Lebensfragen wie Mietbeihilfen, Langzeitpflege und Bildung, um proaktiv Kontakt zu Menschen unterschiedlicher politischer Lager aufzunehmen – ein Phänomen, das in vergangenen Wahlkämpfen nicht üblich war[^46]. Wohin sich diese ganze Generation von Bürgern bewegen wird, die gelernt hat, sich zu organisieren und mit Menschen anderer Standpunkte zu kommunizieren, nachdem die Bewegung abgeklungen ist, betrachtet das Nachrichtenmagazin _The Reporter_ bis heute als eine offene Beobachtungsfrage; niemand kann die Antwort für sie festlegen[^47].
+Doch auf demselben Film entwickelten sich noch andere Dinge. Die Wahlbeteiligung von 55,83 % in der Nacht des 26. Juli markierte einen neuen Rekord in der Geschichte der Rückrufverfahren. Beobachtungen des Taiwan Democracy Lab zeigten, dass die Mobilisierungsgruppen bei der Organisation allmählich feststellten, dass das Narrativ „gegen China und für Taiwan zu schützen“ (抗中保台) zu weit von der Lebensrealität der breiten Bevölkerung entfernt war. So verlagerte sich der Fokus des Dialogs auf Alltagsthemen wie Mietbeihilfen, Langzeitpflege und Bildung, um aktiv Menschen aus verschiedenen gesellschaftlichen Schichten zu erreichen – ein Phänomen, das in vergangenen Wahlkämpfen unüblich war[^46]. Wohin sich diese ganze Generation von Bürgern bewegen wird, die gelernt hat, sich zu organisieren und mit Menschen unterschiedlicher politischer Standpunkte zu kommunizieren, nachdem die Bewegung abgeklungen ist, betrachtet _Reporter_ bis heute als eine offene Beobachtungsfrage; niemand kann das Ergebnis vorwegnehmen[^47].
 
-Der Autor von _Taiwan Insight_ lieh sich einen über 170 Jahre alten Satz, um diese komplexe Stimmung zusammenzufassen. Im Jahr 1848 beschrieb der US-Präsident James K. Polk die territoriale Expansion nach dem Mexikanisch-Amerikanischen Krieg wie folgt: „Everyone was glad with it, but no one was proud of it.“ (Jeder war froh darüber, aber niemand war stolz darauf.) Der Autor schreibt, dass dieser Satz auch auf das heutige Taiwan zutrifft[^48].
+Der Autor von _Taiwan Insight_ lieh sich einen über 170 Jahre alten Ausspruch, um diese komplexe Stimmung zusammenzufassen. Im Jahr 1848 beschrieb der US-Präsident James K. Polk die territoriale Expansion nach dem Mexikanisch-Amerikanischen Krieg wie folgt: „Everyone was glad with it, but no one was proud of it.“ (Jeder war froh darüber, aber niemand war stolz darauf.) Der Autor schreibt, dass dieser Satz auch auf das heutige Taiwan zutrifft[^48].
 
-Auf den Bildschirmen der Stimmenauszählung spät in der Nacht leuchteten die drei Zeichen für „Nicht bestanden“ nacheinander auf. Am nächsten Tag wurden die Zelte der Unterzeichner eins nach dem anderen abgebaut. Was blieb, war die rekordverdächtige Zahl der Wahlbeteiligung und eine ganze Generation von Freiwilligen, die zum ersten Mal gelernt hatte, wie man Fremde organisiert. Dreiunddreißig Fälle, die nicht bestanden, sind das Ergebnis dieses Tests. Der wahre Wert des Tests liegt darin, dass er so vieles auf einmal gemessen hat – die Energie der Mobilisierung, die Höhe der Hürden und den Preis der Polarisierung. Was gemessen wurde, ist letztlich mehr als das, was abgesetzt wurde.
+Auf den Bildschirmen der Stimmenauszählung in der späten Nacht leuchteten die Worte „nicht bestanden“ nacheinander auf. Am nächsten Tag wurden die Zelte der Unterschriftensammler eins nach dem anderen abgebaut. Was blieb, war die rekordverdächtige Wahlbeteiligung und eine ganze Generation von Freiwilligen, die zum ersten Mal gelernt hatte, wie man Fremde organisiert. Die dreiunddreißig gescheiterten Versuche sind das Ergebnis dieses Tests. Der wahre Wert des Tests lag darin, dass er so vieles auf einmal messbar machte: die Energie der Mobilisierung, die Höhe der Hürden und den Preis der Polarisierung. Was gemessen wurde, war letztlich mehr als das, was abgesetzt wurde.
 
 **Weiterführende Literatur**:
 
-- [Wahlen in Taiwan und Parteienpolitik](/de/history/taiwan-elections-and-party-politics) — Von den Ereignissen in Zhongli bis zum Dreiparteiensystem: Die langfristige Entwicklung des taiwanischen Wahlsystems und der Wahlkultur
-- [Demokratisierung](/de/history/taiwan-democratization-history) — Der Weg einer Generation vom Kriegsrecht zur Direktwahl, bevor das Rückrufrecht Teil des verfassungsrechtlichen Alltags wurde
-- [Demokratischer Wandel in Taiwan](/de/history/taiwan-democratization) — Wie die Autorität Schritt für Schritt die Herrschaft an das Volk zurückgab
-- [Soziale Bewegungen und Bürgerbeteiligung](/de/society/social-movements-and-civic-participation) — Von der Sonnenblumenbewegung bis zu „Bluebird“: Die Mobilisierungsgeschichte der Straßengeneration
+- [Wahlen und Parteienpolitik in Taiwan](/de/history/taiwan-elections-and-party-politics) — Von den Ereignissen in Zhongli bis zum Dreiparteiensystem: Die langfristige Entwicklung des Wahlsystems und der Wahlkultur in Taiwan
+- [Demokratisierung](/de/history/taiwan-democratization-history) — Der Weg einer Generation vom Kriegsrecht zur Direktwahl, bevor das Rückrufrecht Teil des konstitutionellen Alltags wurde
+- [Demokratischer Wandel in Taiwan](/de/history/taiwan-democratization) — Wie die autoritäre Herrschaft Schritt für Schritt die Macht an das Volk zurückgab
+- [Soziale Bewegungen und Bürgerbeteiligung](/de/society/social-movements-and-civic-participation) — Von der Sonnenblumenbewegung bis zu Bluebird: Die Genealogie der Mobilisierung der Straßen-Generation
 - [Politisches Umfeld und Wahlsystem in Taiwan](/de/society/taiwan-political-landscape-and-electoral-system) — Die institutionelle Tiefe von Wahlgesetzen und Hürdenregelungen
+- [Das Rückrufsystem](/de/politics/recall-system) — Von den Ereignissen des 21. Februar bis hin zu Änderungen bei der Viertel-Hürde, nicht absetzbaren Ämtern und der Kopie des Personalausweises: Eine institutionelle Geschichte des Rückrufrechts
 
 ## Bildquellen
 
