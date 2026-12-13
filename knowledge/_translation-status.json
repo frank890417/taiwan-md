@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T04:26:58+08:00",
-    "zhCommitHead": "777a5b0551",
+    "lastUpdated": "2026-12-14T04:48:45+08:00",
+    "zhCommitHead": "5c23732b5a",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -20,96 +20,96 @@
     "summary": {
       "en": {
         "total_zh": 1302,
-        "fresh": 1224,
-        "stale": 19,
+        "fresh": 1221,
+        "stale": 22,
         "metadata_stale": 12,
         "missing": 47,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1302,
-        "fresh": 1221,
-        "stale": 18,
+        "fresh": 1219,
+        "stale": 21,
         "metadata_stale": 14,
-        "missing": 49,
+        "missing": 48,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1302,
-        "fresh": 1221,
-        "stale": 22,
+        "fresh": 1218,
+        "stale": 25,
         "metadata_stale": 11,
         "missing": 48,
         "orphan": 0
       },
       "es": {
         "total_zh": 1302,
-        "fresh": 1219,
-        "stale": 25,
+        "fresh": 1216,
+        "stale": 28,
         "metadata_stale": 10,
         "missing": 48,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1302,
-        "fresh": 1223,
-        "stale": 22,
+        "fresh": 1220,
+        "stale": 25,
         "metadata_stale": 11,
         "missing": 46,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1302,
-        "fresh": 1218,
-        "stale": 24,
+        "fresh": 1215,
+        "stale": 28,
         "metadata_stale": 6,
-        "missing": 54,
+        "missing": 53,
         "orphan": 0
       },
       "id": {
         "total_zh": 1302,
-        "fresh": 1215,
-        "stale": 21,
+        "fresh": 1212,
+        "stale": 24,
         "metadata_stale": 14,
         "missing": 52,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1302,
-        "fresh": 1224,
-        "stale": 19,
+        "fresh": 1221,
+        "stale": 23,
         "metadata_stale": 9,
-        "missing": 50,
+        "missing": 49,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1302,
-        "fresh": 1205,
-        "stale": 31,
+        "fresh": 1202,
+        "stale": 35,
         "metadata_stale": 13,
-        "missing": 53,
+        "missing": 52,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1302,
-        "fresh": 1222,
-        "stale": 21,
+        "fresh": 1219,
+        "stale": 25,
         "metadata_stale": 9,
-        "missing": 50,
+        "missing": 49,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1302,
-        "fresh": 1223,
-        "stale": 19,
+        "fresh": 1220,
+        "stale": 22,
         "metadata_stale": 8,
         "missing": 52,
         "orphan": 0
       },
       "de": {
         "total_zh": 1302,
-        "fresh": 1174,
-        "stale": 39,
+        "fresh": 1171,
+        "stale": 42,
         "metadata_stale": 41,
         "missing": 48,
         "orphan": 0
@@ -43465,10 +43465,10 @@
     },
     "Art/街頭塗鴉.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:7fbe751b3bbd79d7",
-        "bodyHash": "sha256:0539eab7900ae6ed"
+        "lastCommit": "dee2cd31",
+        "lastModified": "2026-12-14T02:49:58+08:00",
+        "contentHash": "sha256:1f8731fe208abaaa",
+        "bodyHash": "sha256:ffe347c4dce071ed"
       },
       "translations": {
         "en": {
@@ -43484,8 +43484,8 @@
           "footnoteDefs": 7,
           "bytes": 9587,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "ja": {
           "path": "ja/Art/graffiti-and-street-art-in-taiwan.md",
@@ -43500,8 +43500,8 @@
           "footnoteDefs": 7,
           "bytes": 10926,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "ko": {
           "path": "ko/Art/graffiti-and-street-art-in-taiwan.md",
@@ -43516,8 +43516,8 @@
           "footnoteDefs": 7,
           "bytes": 10267,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "es": {
           "path": "es/Art/graffiti-and-street-art-in-taiwan.md",
@@ -43532,8 +43532,8 @@
           "footnoteDefs": 7,
           "bytes": 10485,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "fr": {
           "path": "fr/Art/graffiti-and-street-art-in-taiwan.md",
@@ -43548,8 +43548,8 @@
           "footnoteDefs": 7,
           "bytes": 11070,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "vi": {
           "path": "vi/Art/graffiti-and-street-art-in-taiwan.md",
@@ -43564,8 +43564,8 @@
           "footnoteDefs": 7,
           "bytes": 12639,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "id": {
           "path": "id/Art/graffiti-and-street-art-in-taiwan.md",
@@ -43580,8 +43580,8 @@
           "footnoteDefs": 7,
           "bytes": 9045,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "pt": {
           "path": "pt/Art/graffiti-and-street-art-in-taiwan.md",
@@ -43596,8 +43596,8 @@
           "footnoteDefs": 7,
           "bytes": 9532,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "hi": {
           "path": "hi/Art/graffiti-and-street-art-in-taiwan.md",
@@ -43612,8 +43612,8 @@
           "footnoteDefs": 7,
           "bytes": 19915,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "ar": {
           "path": "ar/Art/graffiti-and-street-art-in-taiwan.md",
@@ -43628,8 +43628,8 @@
           "footnoteDefs": 7,
           "bytes": 13219,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "ru": {
           "path": "ru/Art/graffiti-and-street-art-in-taiwan.md",
@@ -43644,8 +43644,8 @@
           "footnoteDefs": 7,
           "bytes": 15248,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "de": {
           "path": "de/Art/graffiti-and-street-art-in-taiwan.md",
@@ -43660,8 +43660,8 @@
           "footnoteDefs": 7,
           "bytes": 9634,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         }
       }
     },
@@ -204186,11 +204186,11 @@
           "sourceContentHash": "sha256:348b425412c24d03",
           "sourceBodyHash": "sha256:d777d69bf43315f8",
           "translatedAt": "2026-12-14T01:07:56+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6cc0477b",
+          "translationLastModified": "2026-12-14T04:26:59+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 66563,
+          "bytes": 66565,
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
@@ -212404,11 +212404,11 @@
           "sourceContentHash": "sha256:7c2711681f529783",
           "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
           "translatedAt": "2026-12-14T01:07:56+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6cc0477b",
+          "translationLastModified": "2026-12-14T04:26:59+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 83262,
+          "bytes": 83266,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -222135,10 +222135,10 @@
     },
     "Geography/西門町.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:527d6f6d267c802a",
-        "bodyHash": "sha256:08db5a34a2ebbaab"
+        "lastCommit": "dee2cd31",
+        "lastModified": "2026-12-14T02:49:58+08:00",
+        "contentHash": "sha256:bb1bacc3d21bf1e0",
+        "bodyHash": "sha256:912be9845ed0e293"
       },
       "translations": {
         "en": {
@@ -222154,8 +222154,10 @@
           "footnoteDefs": 33,
           "bytes": 60256,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Geography/ximending.md",
@@ -222170,8 +222172,10 @@
           "footnoteDefs": 33,
           "bytes": 60090,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Geography/ximending.md",
@@ -222186,8 +222190,10 @@
           "footnoteDefs": 33,
           "bytes": 59050,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Geography/ximending.md",
@@ -222202,8 +222208,10 @@
           "footnoteDefs": 33,
           "bytes": 65262,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Geography/ximending.md",
@@ -222218,8 +222226,10 @@
           "footnoteDefs": 33,
           "bytes": 65615,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Geography/ximending.md",
@@ -222234,8 +222244,10 @@
           "footnoteDefs": 33,
           "bytes": 68354,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Geography/ximending.md",
@@ -222250,8 +222262,10 @@
           "footnoteDefs": 33,
           "bytes": 58991,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Geography/ximending.md",
@@ -222266,8 +222280,10 @@
           "footnoteDefs": 33,
           "bytes": 54950,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Geography/ximending.md",
@@ -222282,8 +222298,10 @@
           "footnoteDefs": 33,
           "bytes": 126735,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Geography/ximending.md",
@@ -222298,8 +222316,10 @@
           "footnoteDefs": 33,
           "bytes": 85101,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Geography/ximending.md",
@@ -222314,8 +222334,10 @@
           "footnoteDefs": 33,
           "bytes": 94304,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Geography/ximending.md",
@@ -222330,8 +222352,10 @@
           "footnoteDefs": 33,
           "bytes": 62317,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -232069,7 +232093,20 @@
           "diffSummary": "+1 -1"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/kanakanavu.md",
+          "translatedFrom": "Culture/卡那卡那富.md",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:b642f5cd3b0b85c3",
+          "sourceBodyHash": "sha256:4b090c21c12ce0a9",
+          "translatedAt": "2026-12-13T20:14:32.682604+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 40394,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Culture/kanakanavu.md",
@@ -232126,19 +232163,79 @@
           "diffSummary": "+1 -1"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Culture/kanakanavu.md",
+          "translatedFrom": "Culture/卡那卡那富.md",
+          "sourceCommitSha": "4c1d165bf1",
+          "sourceContentHash": "sha256:fdc4c371a8a08bc2",
+          "sourceBodyHash": "sha256:46c9a187acdb6c49",
+          "translatedAt": "2026-12-14T01:07:49+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 45749,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/kanakanavu.md",
+          "translatedFrom": "Culture/卡那卡那富.md",
+          "sourceCommitSha": "4c1d165bf1",
+          "sourceContentHash": "sha256:fdc4c371a8a08bc2",
+          "sourceBodyHash": "sha256:46c9a187acdb6c49",
+          "translatedAt": "2026-12-14T01:07:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 36723,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Culture/kanakanavu.md",
+          "translatedFrom": "Culture/卡那卡那富.md",
+          "sourceCommitSha": "4c1d165bf1",
+          "sourceContentHash": "sha256:fdc4c371a8a08bc2",
+          "sourceBodyHash": "sha256:46c9a187acdb6c49",
+          "translatedAt": "2026-12-14T01:07:56+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 64961,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Culture/kanakanavu.md",
+          "translatedFrom": "Culture/卡那卡那富.md",
+          "sourceCommitSha": "4c1d165bf1",
+          "sourceContentHash": "sha256:fdc4c371a8a08bc2",
+          "sourceBodyHash": "sha256:46c9a187acdb6c49",
+          "translatedAt": "2026-12-14T01:07:58+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 53779,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "status": "missing"
@@ -237540,10 +237637,10 @@
     },
     "Culture/台灣街頭藝術與塗鴉文化.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:88a622a67eb7ef93",
-        "bodyHash": "sha256:bdae339216a98cc2"
+        "lastCommit": "dee2cd31",
+        "lastModified": "2026-12-14T02:49:58+08:00",
+        "contentHash": "sha256:5867a6777eac5ba6",
+        "bodyHash": "sha256:0ba43d232ca8dafd"
       },
       "translations": {
         "en": {
@@ -237559,8 +237656,8 @@
           "footnoteDefs": 6,
           "bytes": 11682,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→6)"
         },
         "ja": {
           "path": "ja/Culture/taiwan-street-art-and-graffiti-culture.md",
@@ -237575,8 +237672,8 @@
           "footnoteDefs": 6,
           "bytes": 14078,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→6)"
         },
         "ko": {
           "path": "ko/Culture/taiwan-street-art-and-graffiti-culture.md",
@@ -237591,8 +237688,8 @@
           "footnoteDefs": 6,
           "bytes": 12923,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→6)"
         },
         "es": {
           "path": "es/Culture/taiwan-street-art-and-graffiti-culture.md",
@@ -237607,8 +237704,8 @@
           "footnoteDefs": 6,
           "bytes": 13524,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→6)"
         },
         "fr": {
           "path": "fr/Culture/taiwan-street-art-and-graffiti-culture.md",
@@ -237623,8 +237720,8 @@
           "footnoteDefs": 6,
           "bytes": 13719,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→6)"
         },
         "vi": {
           "path": "vi/Culture/taiwan-street-art-and-graffiti-culture.md",
@@ -237639,8 +237736,8 @@
           "footnoteDefs": 6,
           "bytes": 16891,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→6)"
         },
         "id": {
           "path": "id/Culture/taiwan-street-art-and-graffiti-culture.md",
@@ -237655,8 +237752,8 @@
           "footnoteDefs": 6,
           "bytes": 12114,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→6)"
         },
         "pt": {
           "path": "pt/Culture/taiwan-street-art-and-graffiti-culture.md",
@@ -237671,8 +237768,8 @@
           "footnoteDefs": 6,
           "bytes": 12737,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→6)"
         },
         "hi": {
           "path": "hi/Culture/taiwan-street-art-and-graffiti-culture.md",
@@ -237687,8 +237784,8 @@
           "footnoteDefs": 6,
           "bytes": 27574,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→6)"
         },
         "ar": {
           "path": "ar/Culture/taiwan-street-art-and-graffiti-culture.md",
@@ -237703,8 +237800,8 @@
           "footnoteDefs": 6,
           "bytes": 17600,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→6)"
         },
         "ru": {
           "path": "ru/Culture/taiwan-street-art-and-graffiti-culture.md",
@@ -237719,8 +237816,8 @@
           "footnoteDefs": 6,
           "bytes": 20708,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→6)"
         },
         "de": {
           "path": "de/Culture/taiwan-street-art-and-graffiti-culture.md",
@@ -237735,8 +237832,8 @@
           "footnoteDefs": 6,
           "bytes": 12407,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→6)"
         }
       }
     },
