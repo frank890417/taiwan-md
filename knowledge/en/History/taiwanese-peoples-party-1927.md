@@ -88,7 +88,7 @@ The Taiwan Farmers' Union, organized by Chien Chi in 1926, had at one point more
 
 The party's two best-known campaigns went beyond Taiwan. In 1930 it wrote to the League of Nations in Geneva to protest the Japanese government's continued licensing of opium use among Taiwanese people. The League later sent investigators to Taiwan. A party authorized by a colonial government had brought the government's profitable opium monopoly before an international body.[^1][^10]
 
-That December, after the Wushe Incident, the party sent a telegram of protest to the Imperial Diet and the prime minister in Tokyo. A _Taipei Times_ column also credits the public campaign with forcing Governor-General Ishizuka Eizō and three senior officials to resign. The Chinese article attributes that causal claim to the newspaper. The protest did show how the party could use the empire's own institutions to challenge colonial rule.[^1][^5]
+That December, after the Wushe Incident, the party sent a telegram of protest to the Imperial Diet and the prime minister in Tokyo. A _Taipei Times_ column also credits the public campaign with forcing Governor-General Ishizuka Eizō and three senior officials to resign. That causal account has only been found in the column. The protest did show how the party could use the empire's own institutions to challenge colonial rule.[^1][^5]
 
 The campaigns also illustrate how the party and the Cultural Association worked. The association organized lectures and newspaper reading groups. The party could issue statements, send telegrams, and lodge complaints with international organizations in its own name. Chiang was central to both groups, which helps explain why the authorities had singled him out in their conditions for recognizing the party.[^3][^8]
 
@@ -98,14 +98,16 @@ The factions disagreed from the start. Tsai Pei-huo represented a lawful nationa
 
 In October 1929, the third party congress declared it would unite with workers and colonized peoples around the world and join an international liberation front. The declaration formalized a shift to the left.[^1] The party also changed its flag. The three stars on a blue canton represented the platform's three principles, and the red field symbolized passion and sacrifice.[^11] As the party drew closer to the Federation of Labor, leaders from the landowning and propertied classes, including Lin Hsien-tang and Tsai Pei-huo, began leaving.[^1]
 
-On August 17, 1930, more than 200 people gathered at Taichung's Drunken Moon Restaurant to form the Taiwan Local Autonomy Alliance. Yang Chao-chia chaired the meeting, Lin and Tsai took part, and the new organization's sole aim was local autonomy. The party's central committee prohibited members from joining, gave those who had joined two weeks to withdraw, and on October 1 expelled Tsai and 16 others. Lin quit in protest. Citing research by Chien Chiung-jen, the _Taipei Times_ argues that the split substantially set back Chiang's plans for a working-class party.[^1][^5]
+On August 17, 1930, more than 200 people gathered at Taichung's Drunken Moon Restaurant to form the Taiwan Local Autonomy Alliance. Yang Chao-chia chaired the meeting, Lin and Tsai took part, and the new organization's sole aim was local autonomy. The party's central committee prohibited members from joining, gave those who had joined two weeks to withdraw, and on October 1 expelled Tsai and 16 others. Lin quit in protest. Citing research by Chien Chiung-jen, the _Taipei Times_ writes that the split had a major impact on Chiang's plans for a working-class party.[^1][^5]
 
 ```tw-versus
-Nationalist strategy | Tsai Pei-huo and Lin Hsien-tang | Sought autonomy within existing institutions; formed the Local Autonomy Alliance in 1930
-Class-based strategy | Chiang Wei-shiu | Worked with the Federation of Labor; the 1929 declaration committed the party to an international liberation front
-Colonial government | Governor-General's Office | Granted conditional permission in 1927 and banned the party on the spot in 1931
+Nationalist strategy | Class-based strategy
+Tsai Pei-huo and Lin Hsien-tang | Chiang Wei-shiu
+Sought autonomy within existing institutions and formed the Local Autonomy Alliance in 1930 | Worked with the Federation of Labor and committed the party to an international liberation front in its 1929 declaration
 來源：Chen Tsui-lien for the Legislative Yuan and the Academia Sinica Institute of Taiwan History Archives, consulted in 2026
 ```
+
+The Governor-General's Office granted the party conditional permission in 1927 and banned it on the spot in 1931.
 
 The Autonomy Alliance survived the mass arrests of 1931, unlike the other organizations discussed here, and dissolved on its own in 1937. Moderation let it operate longer, with goals confined to local autonomy. The more radical strategy stated its aims more openly and met with a ban. Taiwanese movements would return to that choice in later disputes.[^5]
 
@@ -159,7 +161,7 @@ The old headquarters at 45 Tianshui Road in Taipei's Datong District has been de
 
 In 2018, the Taiwan New Cultural Movement Memorial Museum opened in the former Taipei North Police Station.[^3] The building that housed the police who watched the movement now houses a museum that commemorates it.
 
-When the new party took the same name in 2019, the dispute briefly brought the historical party back into the news. The foundation said the name was part of a shared historical inheritance and asked Ko Wen-je to reconsider. The new party kept it.[^6][^7][^14] The two organizations share a name. The platform, factions, and suppression of the 1927 party belong to its own period.
+When the new party took the same name in 2019, the dispute briefly brought the historical party back into the news. The foundation said the historical party was part of the public's heritage and asked Ko Wen-je to reconsider. The new party kept the name.[^6][^7][^14] The two organizations share a name. The platform, factions, and suppression of the 1927 party belong to its own period.
 
 ```tw-note
 Two parties with the same name
