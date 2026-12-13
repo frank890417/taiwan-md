@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T20:03:10+08:00",
-    "zhCommitHead": "2d61103d13",
+    "lastUpdated": "2026-12-13T20:21:55+08:00",
+    "zhCommitHead": "1dbf098e3b",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -20,42 +20,42 @@
     "summary": {
       "en": {
         "total_zh": 1279,
-        "fresh": 1222,
-        "stale": 15,
+        "fresh": 1223,
+        "stale": 14,
         "metadata_stale": 13,
         "missing": 29,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1279,
-        "fresh": 1212,
-        "stale": 19,
+        "fresh": 1213,
+        "stale": 18,
         "metadata_stale": 16,
         "missing": 32,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1279,
-        "fresh": 1218,
-        "stale": 19,
+        "fresh": 1219,
+        "stale": 18,
         "metadata_stale": 12,
         "missing": 30,
         "orphan": 0
       },
       "es": {
         "total_zh": 1279,
-        "fresh": 1218,
-        "stale": 22,
+        "fresh": 1219,
+        "stale": 21,
         "metadata_stale": 11,
         "missing": 28,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1279,
-        "fresh": 1218,
-        "stale": 19,
+        "fresh": 1220,
+        "stale": 18,
         "metadata_stale": 12,
-        "missing": 30,
+        "missing": 29,
         "orphan": 0
       },
       "vi": {
@@ -68,26 +68,26 @@
       },
       "id": {
         "total_zh": 1279,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 24,
         "metadata_stale": 15,
-        "missing": 32,
+        "missing": 31,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1279,
-        "fresh": 1216,
+        "fresh": 1217,
         "stale": 20,
         "metadata_stale": 10,
-        "missing": 33,
+        "missing": 32,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1279,
-        "fresh": 1196,
+        "fresh": 1197,
         "stale": 31,
         "metadata_stale": 13,
-        "missing": 39,
+        "missing": 38,
         "orphan": 0
       },
       "ar": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1279,
-        "fresh": 1171,
+        "fresh": 1172,
         "stale": 37,
         "metadata_stale": 42,
-        "missing": 29,
+        "missing": 28,
         "orphan": 0
       }
     },
@@ -37919,7 +37919,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Technology/mariana-games.md",
+          "translatedFrom": "Technology/海溝遊戲.md",
+          "sourceCommitSha": "5325266541",
+          "sourceContentHash": "sha256:d2a0612cec9f0de6",
+          "sourceBodyHash": "sha256:c8dc31624107b8e6",
+          "translatedAt": "2026-12-13T09:10:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 13643,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -68123,7 +68136,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Society/taiwanese-chinese-id-cards.md",
+          "translatedFrom": "Society/換中國身分證.md",
+          "sourceCommitSha": "b2cad92df8",
+          "sourceContentHash": "sha256:40d974c188a6880a",
+          "sourceBodyHash": "sha256:36398cdf8bf0434e",
+          "translatedAt": "2026-12-13T09:10:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 62275,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Society/taiwanese-chinese-id-cards.md",
@@ -72200,8 +72226,8 @@
           "sourceContentHash": "sha256:b076489bbe1ed9ab",
           "sourceBodyHash": "sha256:22cb1d3079c57386",
           "translatedAt": "2026-12-13T09:10:08+08:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "1dbf098e",
+          "translationLastModified": "2026-12-13T20:03:11+08:00",
           "inferred": false,
           "footnoteDefs": 6,
           "bytes": 20039,
@@ -72212,18 +72238,18 @@
         "fr": {
           "path": "fr/Society/zoo-and-exhibition-animal-ethics.md",
           "translatedFrom": "Society/動物園與展演動物倫理.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:0ca0048f5fb189e0",
-          "sourceBodyHash": "sha256:2b440f6d5e5bb010",
-          "translatedAt": "2026-09-26T11:10:12+08:00",
+          "sourceCommitSha": "6d4e5104a0",
+          "sourceContentHash": "sha256:b076489bbe1ed9ab",
+          "sourceBodyHash": "sha256:22cb1d3079c57386",
+          "translatedAt": "2026-12-13T09:10:10+08:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 20941,
+          "footnoteDefs": 6,
+          "bytes": 20809,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (6→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Society/zoo-and-exhibition-animal-ethics.md",
@@ -105120,20 +105146,18 @@
         "en": {
           "path": "en/Politics/2026-taipei-mayoral-election.md",
           "translatedFrom": "Politics/2026 台北市長選舉.md",
-          "sourceCommitSha": "2f70fdfc99",
-          "sourceContentHash": "sha256:0a2e9d34ed77d047",
-          "sourceBodyHash": "sha256:638fdd68f8ea4f60",
-          "translatedAt": "2026-12-03T20:05:09+08:00",
+          "sourceCommitSha": "585ff6641f",
+          "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
+          "sourceBodyHash": "sha256:e251eb6f5210e07d",
+          "translatedAt": "2026-12-13T12:17:54.195429+00:00",
           "translationLastCommit": "c4e82a8f",
           "translationLastModified": "2026-12-04T02:34:17+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 11165,
+          "bytes": 11542,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Politics/2026-taipei-mayoral-election.md",
@@ -105156,38 +105180,34 @@
         "ko": {
           "path": "ko/Politics/2026-taipei-mayoral-election.md",
           "translatedFrom": "Politics/2026 台北市長選舉.md",
-          "sourceCommitSha": "2f70fdfc99",
-          "sourceContentHash": "sha256:0a2e9d34ed77d047",
-          "sourceBodyHash": "sha256:638fdd68f8ea4f60",
-          "translatedAt": "2026-12-04T11:02:10+08:00",
+          "sourceCommitSha": "585ff6641f",
+          "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
+          "sourceBodyHash": "sha256:e251eb6f5210e07d",
+          "translatedAt": "2026-12-13T12:19:41.043568+00:00",
           "translationLastCommit": "8ba0eeed",
           "translationLastModified": "2026-12-04T13:27:03+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 11494,
+          "bytes": 11915,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Politics/2026-taipei-mayoral-election.md",
           "translatedFrom": "Politics/2026 台北市長選舉.md",
-          "sourceCommitSha": "2f70fdfc99",
-          "sourceContentHash": "sha256:0a2e9d34ed77d047",
-          "sourceBodyHash": "sha256:638fdd68f8ea4f60",
-          "translatedAt": "2026-12-03T20:05:12+08:00",
+          "sourceCommitSha": "585ff6641f",
+          "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
+          "sourceBodyHash": "sha256:e251eb6f5210e07d",
+          "translatedAt": "2026-12-13T12:20:08.967688+00:00",
           "translationLastCommit": "83a70ae2",
           "translationLastModified": "2026-12-04T04:09:46+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 12308,
+          "bytes": 12716,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Politics/2026-taipei-mayoral-election.md",
@@ -108190,10 +108210,36 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Politics/han-kuo-yu-wave.md",
+          "translatedFrom": "Politics/韓流.md",
+          "sourceCommitSha": "5c9dd55807",
+          "sourceContentHash": "sha256:a2d069ec171ef464",
+          "sourceBodyHash": "sha256:627004db2abdcee3",
+          "translatedAt": "2026-12-13T09:10:14+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 24510,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Politics/han-kuo-yu-wave.md",
+          "translatedFrom": "Politics/韓流.md",
+          "sourceCommitSha": "5c9dd55807",
+          "sourceContentHash": "sha256:a2d069ec171ef464",
+          "sourceBodyHash": "sha256:627004db2abdcee3",
+          "translatedAt": "2026-12-13T09:10:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 22492,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -114053,12 +114099,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-12T02:14:39+08:00",
+          "translatedAt": "2026-12-13T09:10:21+08:00",
           "translationLastCommit": "c719df83",
           "translationLastModified": "2026-12-12T06:26:41+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 31544,
+          "bytes": 31146,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -114071,12 +114117,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-12T02:14:40+08:00",
+          "translatedAt": "2026-12-13T09:10:23+08:00",
           "translationLastCommit": "89018350",
           "translationLastModified": "2026-12-12T03:40:25+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 36120,
+          "bytes": 36707,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -137044,8 +137090,8 @@
           "sourceContentHash": "sha256:d5944d4b7a8d5162",
           "sourceBodyHash": "sha256:ec0089e022e1cf75",
           "translatedAt": "2026-12-13T09:10:08+08:00",
-          "translationLastCommit": "db95bfd2",
-          "translationLastModified": "2026-12-08T13:20:02+08:00",
+          "translationLastCommit": "1dbf098e",
+          "translationLastModified": "2026-12-13T20:03:11+08:00",
           "inferred": false,
           "footnoteDefs": 6,
           "bytes": 22144,
@@ -140132,8 +140178,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-13T09:10:08+08:00",
-          "translationLastCommit": "c2de9824",
-          "translationLastModified": "2026-12-12T04:28:56+08:00",
+          "translationLastCommit": "1dbf098e",
+          "translationLastModified": "2026-12-13T20:03:11+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 14081,
@@ -142944,20 +142990,18 @@
         "ja": {
           "path": "ja/People/han-kuo-yu.md",
           "translatedFrom": "People/韓國瑜.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:43806fa3b9658513",
-          "sourceBodyHash": "sha256:fe00573219684528",
-          "translatedAt": "2026-11-18T15:32:14.844299+00:00",
+          "sourceCommitSha": "585ff6641f",
+          "sourceContentHash": "sha256:fb78ab971b25b2b5",
+          "sourceBodyHash": "sha256:7ed306649a0d3c1b",
+          "translatedAt": "2026-12-13T12:19:08.172915+00:00",
           "translationLastCommit": "014759be",
           "translationLastModified": "2026-11-18T23:44:12+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 22214,
+          "bytes": 23633,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/han-kuo-yu.md",
@@ -170938,8 +170982,8 @@
           "sourceContentHash": "sha256:b04bd8bea8386b9a",
           "sourceBodyHash": "sha256:f4dbfb8cf2da8921",
           "translatedAt": "2026-12-13T09:10:08+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1dbf098e",
+          "translationLastModified": "2026-12-13T20:03:11+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 15991,
@@ -170969,7 +171013,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/liao-kuo-hsiang.md",
+          "translatedFrom": "People/廖國翔.md",
+          "sourceCommitSha": "d7f9bda00f",
+          "sourceContentHash": "sha256:b04bd8bea8386b9a",
+          "sourceBodyHash": "sha256:f4dbfb8cf2da8921",
+          "translatedAt": "2026-12-13T09:10:28+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 7,
+          "bytes": 15680,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
