@@ -38,7 +38,7 @@ Pada tahun 1946, Tsai Jui-yueh (蔡瑞月) yang berusia 25 tahun kembali ke Taiw
 
 [![Gerbang Sanggar Tari Tsai Jui-yueh, difoto pada tahun 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
-_Gambar 1: Gerbang Sanggar Tari Tsai Jui-yueh. Fotografi: lienyuan lee, dilisensikan di bawah CC BY 3.0. Tautan gambar asli: [Wikimedia Commons original file](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Penjelasan lisensi dan arsip: [Halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Tidak ada modifikasi._
+_Gambar 1: Gerbang Sanggar Tari Tsai Jui-yueh. Fotografi: lienyuan lee, dilisensikan di bawah CC BY 3.0. Tautan gambar asli: [Wikimedia Commons original file](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Penjelasan lisensi dan arsip: [Halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Ukuran foto diperkecil dan formatnya diubah menjadi WebP._
 
 Jalur hidup ini tidak menyerupai riwayat hidup seorang penari pada umumnya. Ia tidak memisahkan antara panggung, sel penjara, pengawasan, dan kebakaran, melainkan membiarkan semuanya bertumpuk berulang kali pada satu tubuh yang sama. Pertanyaan inti yang ditinggalkan Tsai Jui-yueh bukanlah "apakah ia adalah ibu tari modern Taiwan", melainkan: **ketika negara dapat membatasi mobilitas, pekerjaan, dan keluarga seseorang, mampukah tubuh tetap mempertahankan ritmenya sendiri?**
 
@@ -70,7 +70,7 @@ Nilai bangunan ini tidak hanya berasal dari siapa yang pernah tinggal di sana. D
 
 [![Eksterior bangunan Sanggar Tari Tsai Jui-yueh](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
-_Gambar 2: Eksterior bangunan Sanggar Tari Tsai Jui-yueh. Fotografi: Lin Kao-chih, dilisensikan di bawah CC BY-SA 4.0. Tautan gambar asli: [Wikimedia Commons original file](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Penjelasan lisensi dan arsip: Halaman berkas Wikimedia Commons. Tidak ada modifikasi._
+_Gambar 2: Eksterior bangunan Sanggar Tari Tsai Jui-yueh. Fotografi: Lin Kao-chih, dilisensikan di bawah CC BY-SA 4.0. Tautan gambar asli: [Wikimedia Commons original file](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Penjelasan lisensi dan arsip: Halaman berkas Wikimedia Commons. Ukuran foto diperkecil dan formatnya diubah menjadi WebP._
 
 [Halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 
@@ -160,9 +160,9 @@ Tsai Jui-yueh pernah berkata bahwa ia ingin menyebarkan benih tari ke seluruh Ta
 
 ## Data Lisensi Gambar
 
-[^12]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — Penulis lienyuan lee, dilisensikan di bawah CC BY 3.0. Artikel menggunakan foto aslinya tanpa modifikasi.
+[^12]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — Penulis lienyuan lee, dilisensikan di bawah CC BY 3.0. Ukuran foto diperkecil dan formatnya diubah menjadi WebP.
 
-[^13]: [Wikimedia Commons: Tsai Jui-yueh (Dance Institute) 0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — Penulis Lin Kao-chih, dilisensikan di bawah CC BY-SA 4.0. Artikel menggunakan foto aslinya tanpa modifikasi.
+[^13]: [Wikimedia Commons: Tsai Jui-yueh (Dance Institute) 0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — Penulis Lin Kao-chih, dilisensikan di bawah CC BY-SA 4.0. Ukuran foto diperkecil dan formatnya diubah menjadi WebP.
 
 [^14]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute plaque 20190706.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_plaque_20190706.jpg) — Penulis Solomon203, dilisensikan di bawah CC BY-SA 4.0. Artikel menggunakan foto aslinya tanpa modifikasi.
 

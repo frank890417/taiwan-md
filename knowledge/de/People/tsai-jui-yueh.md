@@ -38,7 +38,7 @@ Im Jahr 1946 kehrte die damals 25-jährige Tsai Jui-yueh mit dem Schiff aus Japa
 
 [![Eingang der Tsai Jui-yueh Dance Research Institute, aufgenommen im Jahr 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
-_Abb. 1: Eingang der Tsai Jui-yueh Dance Research Institute. Fotografie: lienyuan lee, lizenziert unter CC BY 3.0. Originalbild-URL: [Wikimedia Commons Originaldatei](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Lizenz- und Archivinformationen: [Wikimedia Commons Dateiseite](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Keine Änderungen vorgenommen._
+_Abb. 1: Eingang der Tsai Jui-yueh Dance Research Institute. Fotografie: lienyuan lee, lizenziert unter CC BY 3.0. Originalbild-URL: [Wikimedia Commons Originaldatei](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Lizenz- und Archivinformationen: [Wikimedia Commons Dateiseite](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Das Foto wurde verkleinert und in WebP umgewandelt._
 
 Dieser Lebensweg gleicht kaum der Biografie, die man von einer Tänzerin erwarten würde. Er trennt Bühne, Gefängniszelle, Überwachung und Brand nicht voneinander, sondern lässt sie immer wieder auf demselben Körper aufeinandertreffen. Die Kernfrage, die Tsai Jui-yueh hinterlässt, ist daher nicht „War sie die Mutter des modernen Tanzes in Taiwan?“, sondern: **Wenn der Staat die Bewegungsfreiheit, die Arbeit und die Familie eines Menschen einschränken kann, kann der Körper dann noch seinen eigenen Rhythmus bewahren?**
 
@@ -70,7 +70,7 @@ Der Wert dieses Gebäudes ergibt sich nicht allein daraus, wer dort einst wohnte
 
 [![Äußeres des Gebäudes der Tsai Jui-yueh Dance Research Society](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
-_Bild 2: Äußeres des Gebäudes der Tsai Jui-yueh Dance Research Society. Fotografie: Lin Gao-zhi, lizenziert unter CC BY-SA 4.0. Originalbild-URL: [Wikimedia Commons Originaldatei](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Lizenz- und Archivangaben: Wikimedia Commons Dateiseite. Keine Änderungen vorgenommen._
+_Bild 2: Äußeres des Gebäudes der Tsai Jui-yueh Dance Research Society. Fotografie: Lin Gao-zhi, lizenziert unter CC BY-SA 4.0. Originalbild-URL: [Wikimedia Commons Originaldatei](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Lizenz- und Archivangaben: Wikimedia Commons Dateiseite. Das Foto wurde verkleinert und in WebP umgewandelt._
 
 [Wikimedia Commons Dateiseite](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 
@@ -160,9 +160,9 @@ Tsai Jui-yueh sagte einst, sie wolle die Samen des Tanzes über Taiwan streuen. 
 
 ## Bildlizenzinformationen
 
-[^12]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — Autor lienyuan lee, lizenziert unter CC BY 3.0. Der Artikel verwendet das Originalfoto ohne Änderungen.
+[^12]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — Autor lienyuan lee, lizenziert unter CC BY 3.0. Das Foto wurde verkleinert und in WebP umgewandelt.
 
-[^13]: [Wikimedia Commons: Tsai Jui-yueh (Dance Institute) 0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — Autor 林高志, lizenziert unter CC BY-SA 4.0. Der Artikel verwendet das Originalfoto ohne Änderungen.
+[^13]: [Wikimedia Commons: Tsai Jui-yueh (Dance Institute) 0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — Autor 林高志, lizenziert unter CC BY-SA 4.0. Das Foto wurde verkleinert und in WebP umgewandelt.
 
 [^14]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute plaque 20190706.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_plaque_20190706.jpg) — Autor Solomon203, lizenziert unter CC BY-SA 4.0. Der Artikel verwendet das Originalfoto ohne Änderungen.
 

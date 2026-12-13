@@ -31,7 +31,7 @@ translatedAt: '2026-11-27T03:36:35.033345+00:00'
 
 [![차이쥐에위이 무용 연구소 정문, 2013년 촬영](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
-_그림 1: 차이쥐에위이 무용 연구소 정문. 사진: lienyuan lee, CC BY 3.0 라이선스. 원본 이미지 URL: [Wikimedia Commons 원본 파일](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). 라이선스 및 파일 설명: [Wikimedia Commons 파일 페이지](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). 수정 없음._
+_그림 1: 차이쥐에위이 무용 연구소 정문. 사진: lienyuan lee, CC BY 3.0 라이선스. 원본 이미지 URL: [Wikimedia Commons 원본 파일](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). 라이선스 및 파일 설명: [Wikimedia Commons 파일 페이지](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). 사진 크기를 줄이고 WebP로 변환했습니다._
 
 이 길은 무용가로서 흔히 볼 수 있는 이력과는 거리가 멀다. 무대와 감옥, 감시와 화재를 분리하지 않고, 그것들이 하나의 몸 위에 반복해서 겹쳐지게 만들었기 때문이다. 차이쥐에위이가 남긴 핵심 질문은 "그녀가 타이완 현대무용의 어머니인가"가 아니라, 바로 이것이다: **국가가 한 개인의 이동과 노동, 그리고 가정을 제한할 수 있을 때, 신체는 여전히 자신만의 리듬을 유지할 수 있는가?**
 
@@ -63,7 +63,7 @@ _그림 1: 차이쥐에위이 무용 연구소 정문. 사진: lienyuan lee, CC 
 
 [![차이쥐에위이 무용 연구사 건축물 외관](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
-_그림 2: 차이쥐에위이 무용 연구사 건축물 외관. 촬영: 임고지(林高志), CC BY-SA 4.0 라이선스. 원본 이미지 URL: [Wikimedia Commons 원본 파일](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). 라이선스 및 아카이브 설명: Wikimedia Commons 파일 페이지. 수정되지 않음._
+_그림 2: 차이쥐에위이 무용 연구사 건축물 외관. 촬영: 임고지(林高志), CC BY-SA 4.0 라이선스. 원본 이미지 URL: [Wikimedia Commons 원본 파일](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). 라이선스 및 아카이브 설명: Wikimedia Commons 파일 페이지. 사진 크기를 줄이고 WebP로 변환했습니다._
 
 [Wikimedia Commons 파일 페이지](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 
@@ -153,9 +153,9 @@ _그림 3: 차이쥐에위이 무용 연구사 해설판. 촬영: Solomon203, CC
 
 ## 이미지 라이선스 자료
 
-[^12]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — 작가 lienyuan lee, CC BY 3.0 라이선스. 기사는 원본 사진을 사용했으며, 수정하지 않았다.
+[^12]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — 작가 lienyuan lee, CC BY 3.0 라이선스. 사진 크기를 줄이고 WebP로 변환했습니다.
 
-[^13]: [Wikimedia Commons: 차이쥐에위이 (무용 연구사) 0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — 작가 린가오즈, CC BY-SA 4.0 라이선스. 기사는 원본 사진을 사용했으며, 수정하지 않았다.
+[^13]: [Wikimedia Commons: 차이쥐에위이 (무용 연구사) 0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — 작가 린가오즈, CC BY-SA 4.0 라이선스. 사진 크기를 줄이고 WebP로 변환했습니다.
 
 [^14]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute plaque 20190706.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_plaque_20190706.jpg) — 작가 Solomon203, CC BY-SA 4.0 라이선스. 기사는 원본 사진을 사용했으며, 수정하지 않았다.
 

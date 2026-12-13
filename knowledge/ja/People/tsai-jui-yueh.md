@@ -31,7 +31,7 @@ translatedAt: '2026-11-27T06:27:38.562169+00:00'
 
 [![蔡瑞月舞踊研究社の門、2013年撮影](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
-_図1：蔡瑞月舞踊研究社の門。撮影：lienyuan lee、ライセンス：CC BY 3.0。元画像URL：[Wikimedia Commons 原始ファイル](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)。ライセンスとファイル説明：[Wikimedia Commons ファイルページ](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg)。今回は未修正。_
+_図1：蔡瑞月舞踊研究社の門。撮影：lienyuan lee、ライセンス：CC BY 3.0。元画像URL：[Wikimedia Commons 原始ファイル](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)。ライセンスとファイル説明：[Wikimedia Commons ファイルページ](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg)。縮小して WebP に変換しました。_
 
 この道のりは、ある舞踊家の履歴としては異例です。舞台、独房、監視、火災を分けることなく、それらが繰り返し同じ身体の上に重ねられています。蔡瑞月が残した核心的な問いは、「彼女が台湾現代舞踊の母かどうか」ではなく、**「国家が個人の移動・仕事・家庭を制限できるとき、身体は自分のリズムを保ち続けられるか」**という点にあります。
 
@@ -63,7 +63,7 @@ _図1：蔡瑞月舞踊研究社の門。撮影：lienyuan lee、ライセンス
 
 [![蔡瑞月舞踊研究社建築外観](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
-_図 2：蔡瑞月舞踊研究社建築外観。撮影：林高志、ライセンス：CC BY-SA 4.0。原画像直リンク：[Wikimedia Commons 原始檔](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)。ライセンスとファイル説明：Wikimedia Commons ファイルページ。今回は未修正。_
+_図 2：蔡瑞月舞踊研究社建築外観。撮影：林高志、ライセンス：CC BY-SA 4.0。原画像直リンク：[Wikimedia Commons 原始檔](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)。ライセンスとファイル説明：Wikimedia Commons ファイルページ。縮小して WebP に変換しました。_
 
 [Wikimedia Commons ファイルページ](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 
@@ -153,9 +153,9 @@ _図 3：蔡瑞月舞踊研究社解説板。撮影：Solomon203、ライセン�
 
 ## 画像ライセンス資料
 
-[^12]: [Wikimedia Commons：Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — 作者 lienyuan lee、CC BY 3.0ライセンス。記事はそのオリジナル写真を使用し、修正なし。
+[^12]: [Wikimedia Commons：Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — 作者 lienyuan lee、CC BY 3.0ライセンス。縮小して WebP に変換しました。
 
-[^13]: [Wikimedia Commons：蔡瑞月（舞踊研究社）0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — 作者林高志、CC BY-SA 4.0ライセンス。記事はそのオリジナル写真を使用し、修正なし。
+[^13]: [Wikimedia Commons：蔡瑞月（舞踊研究社）0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — 作者林高志、CC BY-SA 4.0ライセンス。縮小して WebP に変換しました。
 
 [^14]: [Wikimedia Commons：Tsai Jui-yueh Dance Institute plaque 20190706.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_plaque_20190706.jpg) — 作者 Solomon203、CC BY-SA 4.0ライセンス。記事はそのオリジナル写真を使用し、修正なし。
 

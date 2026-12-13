@@ -38,7 +38,7 @@ translatedAt: '2026-11-27T06:47:39.797943+00:00'
 
 [![Вход в Танцевальное исследовательское сообщество Цай Жуй-юэ, снято в 2013 году](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
-_Рис. 1: Вход в Танцевальное исследовательское сообщество Цай Жуй-юэ. Фото: lienyuan lee, лицензия CC BY 3.0. Оригинальный URL изображения: [Wikimedia Commons оригинал](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Информация о лицензии и файле: [Страница файла Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Без изменений._
+_Рис. 1: Вход в Танцевальное исследовательское сообщество Цай Жуй-юэ. Фото: lienyuan lee, лицензия CC BY 3.0. Оригинальный URL изображения: [Wikimedia Commons оригинал](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Информация о лицензии и файле: [Страница файла Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Фотография уменьшена и преобразована в WebP._
 
 Этот жизненный путь не очень похож на биографию, подобающую танцовщице. Он не разделяет сцену, тюремную камеру, слежку и пожар, а заставляет их раз за разом накладываться на одно и то же тело. Поэтому ключевой вопрос, оставленный Цай Жуй-юэ, заключается не в том, «является ли она матерью тайваньского современного танца», а в следующем: **может ли тело сохранить свой собственный ритм, когда государство способно ограничить передвижение, работу и семейную жизнь человека?**
 
@@ -70,7 +70,7 @@ _Рис. 1: Вход в Танцевальное исследовательск�
 
 [![Внешний вид здания Танцевального исследовательского сообщества Цай Жуй-юэ](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
-_Рис. 2: Внешний вид здания Танцевального исследовательского сообщества Цай Жуй-юэ. Фото: Линь Гаочжи, лицензия CC BY-SA 4.0. Оригинальный URL изображения: [Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Информация о лицензии и архиве: страница файла Wikimedia Commons. Без изменений._
+_Рис. 2: Внешний вид здания Танцевального исследовательского сообщества Цай Жуй-юэ. Фото: Линь Гаочжи, лицензия CC BY-SA 4.0. Оригинальный URL изображения: [Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Информация о лицензии и архиве: страница файла Wikimedia Commons. Фотография уменьшена и преобразована в WebP._
 
 [Страница файла Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 
@@ -160,9 +160,9 @@ _Рис. 3: Информационный стенд Танцевального �
 
 ## Сведения о лицензиях изображений
 
-[^12]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — автор lienyuan lee, лицензия CC BY 3.0. Статья использует оригинальное фото без изменений.
+[^12]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — автор lienyuan lee, лицензия CC BY 3.0. Фотография уменьшена и преобразована в WebP.
 
-[^13]: [Wikimedia Commons: 蔡瑞月（舞蹈研究社）0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — автор Линь Гаочжи, лицензия CC BY-SA 4.0. Статья использует оригинальное фото без изменений.
+[^13]: [Wikimedia Commons: 蔡瑞月（舞蹈研究社）0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — автор Линь Гаочжи, лицензия CC BY-SA 4.0. Фотография уменьшена и преобразована в WebP.
 
 [^14]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute plaque 20190706.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_plaque_20190706.jpg) — автор Solomon203, лицензия CC BY-SA 4.0. Статья использует оригинальное фото без изменений.
 

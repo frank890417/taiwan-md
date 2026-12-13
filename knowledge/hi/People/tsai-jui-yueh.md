@@ -32,7 +32,7 @@ translatedAt: '2026-11-27T03:35:12.094789+00:00'
 
 [![त्साई जुई-युएह नृत्य शोध संस्थान का द्वार, 2013 का फोटो](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
-_चित्र 1: त्साई जुई-युएह नृत्य शोध संस्थान का द्वार। फोटोग्राफी: lienyuan lee, लाइसेंस CC BY 3.0। मूल छवि URL: [Wikimedia Commons मूल फ़ाइल](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)। लाइसेंस और फ़ाइल विवरण: [Wikimedia Commons फ़ाइल पृष्ठ](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg)। इस बार कोई संशोधन नहीं।_
+_चित्र 1: त्साई जुई-युएह नृत्य शोध संस्थान का द्वार। फोटोग्राफी: lienyuan lee, लाइसेंस CC BY 3.0। मूल छवि URL: [Wikimedia Commons मूल फ़ाइल](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)। लाइसेंस और फ़ाइल विवरण: [Wikimedia Commons फ़ाइल पृष्ठ](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg)। फ़ोटो का आकार घटाकर उसे WebP में बदला गया है।_
 
 यह राह किसी नर्तक की अपेक्षित जीवनी जैसी नहीं लगती। इसने मंच, कोठरी, निगरानी और आग को अलग नहीं किया, बल्कि उन्हें बार-बार एक ही शरीर पर आरोपित होने दिया। त्साई जुई-युएह द्वारा छोड़ा गया मूल प्रश्न इसलिए नहीं है कि "क्या वह ताइवान की आधुनिक नृत्य की जननी हैं", बल्कि यह है: **जब राज्य किसी व्यक्ति की गति, काम और परिवार को सीमित कर सकता है, तो क्या शरीर अपनी लय को बचाए रख सकता है?**
 
@@ -64,7 +64,7 @@ _चित्र 1: त्साई जुई-युएह नृत्य श�
 
 [![त्साई जुई-युएह नृत्य शोध संस्थान भवन बाहरी दृश्य](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
-_चित्र 2: त्साई जुई-युएह नृत्य शोध संस्थान भवन का बाहरी दृश्य। फोटोग्राफी: लिन गाओ-झी, लाइसेंस CC BY-SA 4.0। मूल छवि URL: [Wikimedia Commons मूल फ़ाइल](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)। लाइसेंस और फ़ाइल विवरण: Wikimedia Commons फ़ाइल पृष्ठ। इस बार कोई संशोधन नहीं।_
+_चित्र 2: त्साई जुई-युएह नृत्य शोध संस्थान भवन का बाहरी दृश्य। फोटोग्राफी: लिन गाओ-झी, लाइसेंस CC BY-SA 4.0। मूल छवि URL: [Wikimedia Commons मूल फ़ाइल](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)। लाइसेंस और फ़ाइल विवरण: Wikimedia Commons फ़ाइल पृष्ठ। फ़ोटो का आकार घटाकर उसे WebP में बदला गया है।_
 
 [Wikimedia Commons फ़ाइल पृष्ठ](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 
@@ -154,9 +154,9 @@ _चित्र 3：त्साई जुई-युएह नृत्य श�
 
 ## छवि लाइसेंस जानकारी
 
-[^12]: [Wikimedia Commons：Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — लेखक lienyuan lee, लाइसेंस CC BY 3.0। लेख में मूल फोटो उपयोग, असंपादित।
+[^12]: [Wikimedia Commons：Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — लेखक lienyuan lee, लाइसेंस CC BY 3.0। फ़ोटो का आकार घटाकर उसे WebP में बदला गया है।
 
-[^13]: [Wikimedia Commons：蔡瑞月（舞蹈研究社）0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — लेखक लिन गाओ-झी (林高志), लाइसेंस CC BY-SA 4.0। लेख में मूल फोटो उपयोग, असंपादित।
+[^13]: [Wikimedia Commons：蔡瑞月（舞蹈研究社）0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — लेखक लिन गाओ-झी (林高志), लाइसेंस CC BY-SA 4.0। फ़ोटो का आकार घटाकर उसे WebP में बदला गया है।
 
 [^14]: [Wikimedia Commons：Tsai Jui-yueh Dance Institute plaque 20190706.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_plaque_20190706.jpg) — लेखक Solomon203, लाइसेंस CC BY-SA 4.0। लेख में मूल फोटो उपयोग, असंपादित।
 

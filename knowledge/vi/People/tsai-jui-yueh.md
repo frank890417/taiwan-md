@@ -38,7 +38,7 @@ Năm 1946, Thái Thụy Nguyệt ở tuổi 25 đã đi tàu từ Nhật Bản t
 
 [![Cổng chính của Đoàn nghiên cứu múa Thái Thụy Nguyệt, chụp năm 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
-_Hình 1: Cổng chính của Đoàn nghiên cứu múa Thái Thụy Nguyệt. Nhiếp ảnh: lienyuan lee, bản quyền CC BY 3.0. Liên kết gốc của ảnh: [Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Thông tin bản quyền và tệp: [Trang tệp Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Không có chỉnh sửa trong bài này._
+_Hình 1: Cổng chính của Đoàn nghiên cứu múa Thái Thụy Nguyệt. Nhiếp ảnh: lienyuan lee, bản quyền CC BY 3.0. Liên kết gốc của ảnh: [Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Thông tin bản quyền và tệp: [Trang tệp Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Ảnh đã được thu nhỏ và chuyển sang WebP._
 
 Cuộc đời này dường như không giống với lý lịch mà một vũ công nên có. Nó không tách biệt sân khấu, phòng giam, sự giám sát và hỏa hoạn thành những phần riêng rẽ, mà để chúng chồng lấp lên nhau trên cùng một cơ thể. Câu hỏi cốt lõi mà Thái Thụy Nguyệt để lại vì thế không phải là "bà có phải là mẹ đẻ của múa đương đại Đài Loan hay không", mà là: **Khi quốc gia có thể hạn chế sự di chuyển, công việc và gia đình của một con người, liệu cơ thể còn có thể giữ được nhịp điệu của riêng mình?**
 
@@ -70,7 +70,7 @@ Giá trị của tòa nhà này không chỉ đến từ việc ai đã từng s
 
 [![Ngoại thất tòa nhà Đoàn nghiên cứu múa Thái Thụy Nguyệt](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
-_Hình 2: Ngoại thất tòa nhà Đoàn nghiên cứu múa Thái Thụy Nguyệt. Ảnh: Lâm Cao Chí (Lin Gao-zhi), được cấp phép theo CC BY-SA 4.0. Link ảnh gốc: [Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Chú thích bản quyền và tài liệu: Trang tệp Wikimedia Commons. Không có thay đổi trong lần này._
+_Hình 2: Ngoại thất tòa nhà Đoàn nghiên cứu múa Thái Thụy Nguyệt. Ảnh: Lâm Cao Chí (Lin Gao-zhi), được cấp phép theo CC BY-SA 4.0. Link ảnh gốc: [Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Chú thích bản quyền và tài liệu: Trang tệp Wikimedia Commons. Ảnh đã được thu nhỏ và chuyển sang WebP._
 
 [Trang tệp Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 
@@ -160,9 +160,9 @@ Thái Thụy Nguyệt từng nói bà muốn gieo hạt giống của múa khắ
 
 ## Tài liệu cấp phép hình ảnh
 
-[^12]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — Tác giả lienyuan lee, cấp phép CC BY 3.0. Bài viết sử dụng ảnh gốc của tác phẩm này mà không chỉnh sửa.
+[^12]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — Tác giả lienyuan lee, cấp phép CC BY 3.0. Ảnh đã được thu nhỏ và chuyển sang WebP.
 
-[^13]: [Wikimedia Commons: Thái Thụy Nguyệt (Đoàn nghiên cứu múa) 0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — Tác giả Lâm Cao Chí, cấp phép CC BY-SA 4.0. Bài viết sử dụng ảnh gốc của tác phẩm này mà không chỉnh sửa.
+[^13]: [Wikimedia Commons: Thái Thụy Nguyệt (Đoàn nghiên cứu múa) 0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — Tác giả Lâm Cao Chí, cấp phép CC BY-SA 4.0. Ảnh đã được thu nhỏ và chuyển sang WebP.
 
 [^14]: [Wikimedia Commons: Tsai Jui-yueh Dance Institute plaque 20190706.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_plaque_20190706.jpg) — Tác giả Solomon203, cấp phép CC BY-SA 4.0. Bài viết sử dụng ảnh gốc của tác phẩm này mà không chỉnh sửa.
 

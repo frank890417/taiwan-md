@@ -31,7 +31,7 @@ translatedAt: '2026-11-27T04:39:20.327210+00:00'
 
 [![البوابة الرئيسية لمعهد تساي جوي-يويه للرقص، التُقطت عام 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
-_الشكل 1: البوابة الرئيسية لمعهد تساي جوي-يويه للرقص. تصوير: lienyuan lee، مرخص بموجب CC BY 3.0. رابط الصورة الأصلي: [ملف ويكيميديا كومنز](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). تفاصيل الترخيص والأرشفة: [صفحة ملف ويكيميديا كومنز](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). لم يتم إجراء تعديلات في هذه النسخة._
+_الشكل 1: البوابة الرئيسية لمعهد تساي جوي-يويه للرقص. تصوير: lienyuan lee، مرخص بموجب CC BY 3.0. رابط الصورة الأصلي: [ملف ويكيميديا كومنز](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). تفاصيل الترخيص والأرشفة: [صفحة ملف ويكيميديا كومنز](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). تم تصغير الصورة وتحويلها إلى WebP._
 
 لا تبدو هذه المسيرة كالسيرة الذاتية التي يتوقعها المرء لراقصة؛ فهي لم تفصل بين المسرح، والزنزانة، والمراقبة، والحريق، بل جعلتها تتراكم مراراً وتكراراً على الجسد نفسه. لذا، فإن السؤال الجوهري الذي تركته تساي جوي-يويه ليس "هل هي أم الرقص الحديث في تايوان؟"، بل هو: **عندما تستطيع الدولة تقييد حركة الفرد وعمله وأسرته، هل يظل بإمكان الجسد الحفاظ على إيقاعه الخاص؟**
 
@@ -63,7 +63,7 @@ _الشكل 1: البوابة الرئيسية لمعهد تساي جوي-يوي
 
 [![المظهر الخارجي لمبنى نادي تساي جوي-يويه لدراسات الرقص](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
-_الشكل 2: المظهر الخارجي لمبنى نادي تساي جوي-يويه لدراسات الرقص. تصوير: لين غاو-تشي، مرخص بموجب CC BY-SA 4.0. رابط الصورة الأصلي: [ملف ويكيميديا كومنز](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). الترخيص ووصف الأرشيف: صفحة ملف ويكيميديا كومنز. لم يتم إجراء تعديلات في هذه النسخة._
+_الشكل 2: المظهر الخارجي لمبنى نادي تساي جوي-يويه لدراسات الرقص. تصوير: لين غاو-تشي، مرخص بموجب CC BY-SA 4.0. رابط الصورة الأصلي: [ملف ويكيميديا كومنز](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). الترخيص ووصف الأرشيف: صفحة ملف ويكيميديا كومنز. تم تصغير الصورة وتحويلها إلى WebP._
 
 [صفحة ملف ويكيميديا كومنز](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 
@@ -153,9 +153,9 @@ _الشكل 3: لوحة تفسيرية لمعهد تساي جوي-يويه لل�
 
 ## بيانات ترخيص الصور
 
-[^12]: [ويكيميديا كومنز: Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — المؤلف lienyuan lee، مرخص تحت CC BY 3.0. المقال يستخدم صورته الأصلية، دون تعديل.
+[^12]: [ويكيميديا كومنز: Tsai Jui-yueh Dance Institute 20130925.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg) — المؤلف lienyuan lee، مرخص تحت CC BY 3.0. تم تصغير الصورة وتحويلها إلى WebP.
 
-[^13]: [ويكيميديا كومنز: 蔡瑞月（舞蹈研究社）0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — المؤلف لين قاو تشي، مرخص تحت CC BY-SA 4.0. المقال يستخدم صورته الأصلية، دون تعديل.
+[^13]: [ويكيميديا كومنز: 蔡瑞月（舞蹈研究社）0432.jpg](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg) — المؤلف لين قاو تشي، مرخص تحت CC BY-SA 4.0. تم تصغير الصورة وتحويلها إلى WebP.
 
 [^14]: [ويكيميديا كومنز: Tsai Jui-yueh Dance Institute plaque 20190706.jpg](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_plaque_20190706.jpg) — المؤلف Solomon203، مرخص تحت CC BY-SA 4.0. المقال يستخدم صورته الأصلية، دون تعديل.
 
