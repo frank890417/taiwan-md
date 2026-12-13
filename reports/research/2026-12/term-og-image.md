@@ -2,7 +2,7 @@
 title: '用語頁分享預覽圖（og:image）怎麼產：現況、平台規格、三種產圖法實測'
 date: 2026-12-14
 session: term-og-research（總管 pr-chief 派工，哲宇 12-14 凌晨提問）
-status: research（哲宇拍板前不動站上程式）
+status: shipped（2026-12-14 上線：8b0b02dd50 用語去「兩岸」、02311579a4 逐詞預覽圖、00f4fb1c1d 首頁外語）
 related:
   - reports/og-tile-share-2026-12-06.md
   - scripts/core/generate-og-images.mjs
@@ -214,7 +214,7 @@ SVG 可以留在它擅長的位置：當**模板與中間產物**（satori 把�
 | 3 | 上線 | 「預覽圖 ok，完整處理完上線 main」：照建議做（build 時 satori＋resvg 批次、8-bit PNG、gitignore＋CI 快取、不做邊緣、不做十二語版） | 2026-12-14 01:52 |
 | 4 | 「兩岸」 | 「盡量不要用，字也是一種意識形態」；至少用語保存計畫與首頁不再一直講；資料散文那層放交接 | 2026-12-14 01:52–01:58 |
 
-## 十一、實作（2026-12-14 02:02，`4cf6e930ed`、`adfbfec70e`）
+## 十一、實作（2026-12-14 02:02，`8b0b02dd50`、`02311579a4`）
 
 - `scripts/core/generate-term-og.mjs`：R10 版面，分類來自 `terminology-wording.ts`（跟頁首同一套）。字型從 jsDelivr 抓 noto-cjk 固定版本（Serif2.003／Sans2.004）驗 sha256，快取在 `.cache/term-og-fonts/`，每次只取要畫的字做子集。缺字閘門擋在畫之前。指紋記在 `public/og-term/manifest.json`。全量 2,316 張本機 35 秒（4 執行緒），無變更 0.6 秒；平均 17.9 KB、最大 23.7 KB，全部 39.6 MB。
 - 首跑缺字閘門擋下一條：〈道瓊指數〉中國說法用 U+2024「․」，改成間隔號「·」。
