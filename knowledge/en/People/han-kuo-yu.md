@@ -33,10 +33,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/韓國瑜.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:43806fa3b9658513'
-sourceBodyHash: 'sha256:fe00573219684528'
-translatedAt: '2026-11-18T16:45:04.913455+00:00'
+sourceCommitSha: '585ff6641f'
+sourceContentHash: 'sha256:fb78ab971b25b2b5'
+sourceBodyHash: 'sha256:7ed306649a0d3c1b'
+translatedAt: '2026-12-13T09:18:15.424046+00:00'
 ---
 
 # Han Kuo-yu
@@ -152,39 +152,40 @@ On February 1, the first day of the new session, the KMT and TPP jointly nominat
 
 From recall to President of the Legislative Yuan: **3 years and 8 months**.
 
-## Epilogue: A Politician's Two Lives
+## Conclusion: Two Lives of a Politician
 
-There is a dimension of Han Kuo-yu's story that is rarely examined closely: **he is the first politician in Taiwan's democratic system to have experienced both recall and resurrection**.
+There is an aspect of Han Kuo-yu's story that is rarely examined closely: **he is the first politician in Taiwan's democratic system to simultaneously experience both recall and political resurrection.**
 
-The path from being recalled in June 2020 to assuming the presidency of the Legislative Yuan in February 2024 has no precedent in the four decades since Taiwan's democratization. Chen Shui-bian did not return after being indicted; Lien Chan retreated behind the scenes after losing the party chairmanship; James Soong rose and fell multiple times as PFP chairman but never returned to the central core. Han Kuo-yu is **the only person to have undergone a constitutional-level recall and then occupied the highest parliamentary position at the constitutional level**.
+From being recalled in June 2020 to taking the seat of President of the Legislative Yuan in February 2024, this trajectory has no precedent in the forty years since Taiwan's democratization. Chen Shui-bian did not undergo a political resurrection after being indicted; Lien Chan retreated from the spotlight after losing his chairmanship; and James Soong experienced many ups and downs as the chairman of the People First Party but never returned to the central core of power. Han Kuo-yu is **the only person to have experienced a constitutional-level recall and then ascended to the highest office in the nation's highest legislature.**
 
-The significance of this is not about him personally. It is about **what the recall system actually accomplishes in practice**.
+The significance of this lies not in him personally, but in **what the actual effect of the recall system is.**
 
-By design, recall is the people's ultimate sanction against a derelict official. But from Han Kuo-yu's example, recall in practice only means "losing a specific office" — it does not mean "losing a political life." Voters recalled him as mayor of Kaohsiung, but they could not recall him from serving as a legislator, a chairman, or any other position. He could wait — as long as a new opportunity appeared, he could come back.
+By design, a recall is the ultimate punishment by the people for an official who has failed in their duties. However, Han Kuo-yu's example shows that a recall is effectively just "losing a specific position," not "losing one's political life." The voters' decision to recall him as Mayor of Kaohsiung did not prevent him from serving as a legislator, a party chairman, or holding any other office. He can simply wait—as long as he waits for a new opportunity to arise, he can return.
 
-This is an interesting feature of Taiwan's constitutional system: **individual offices can be recalled, but individual politicians are not permanently banned**. There are sound reasons for this (avoiding political persecution, preserving the people's freedom to choose), but there is also a cost (failed politicians can keep coming back).
+This is an interesting feature of Taiwan's constitutional system: **individual offices can be recalled, but individual politicians are not banned for life.** This feature has its logic (to avoid political persecution and preserve the people's freedom of choice), but it also comes with a cost (failed politicians can continuously resurface).
 
-Han Kuo-yu's return in February 2024 brought this cost into the open. When the person whom 930,000 voters had kicked out of Kaohsiung City Hall walked into the Legislative Yuan chamber four years later and was sworn in as the highest official of the national legislature — what did those 930,000 votes from Kaohsiung mean?
+Han Kuo-yu's return in February 2024 brought this cost to the surface. When the man who was kicked out of Kaohsiung City Hall by 930,000 voters walked into the Legislative Yuan chamber four years later to take the oath for the highest parliamentary position in the country—what did those 930,000 votes from Kaohsiung citizens actually mean?
 
-One interpretation is: democracy does not hold grudges. A recall is a decision about the present, not an eternal verdict.
+One interpretation is: democratic systems do not hold grudges. A recall is a decision regarding the present, not an eternal sentence.
 
-Another interpretation is: recall is inherently limited by design. It guarantees the right to "remove a mayor" but does not guarantee the right to "never see this person again." Democracy is a procedure, not an emotion.
+Another interpretation is: recall is limited by design. It guarantees the right to "replace a mayor," but it does not guarantee the right to "never see this person again." Democracy is about procedure, not emotion.
 
-The truth probably lies somewhere in between. And Han Kuo-yu himself may be the quietest beneficiary of this procedural gap.
+The truth likely lies somewhere in between. And Han Kuo-yu himself may be the quietest beneficiary of this procedural loophole.
 
 ---
 
 **Further Reading**:
 
-- [2026 Zheng-Xi Meeting: Ten Minutes of Cross-Strait Leadership Reunion After a Decade](/en/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — The 2026 Legislative Yuan budget negotiations in April, presided over by Han Kuo-yu; the Zheng-Xi meeting and the Legislative Yuan's special budget bill fell in the same week
-- [Cheng Li-wen](/en/people/cheng-li-wun) — Two of the most important KMT figures in 2025–2026, one the party chairman and the other the Legislative Yuan President, representing different ecosystems within the party
-- [Hsiao Bi-khim](/en/people/hsiao-bi-khim) — A counterpoint: Hsiao Bi-khim spent six years in Hualien before winning a legislative seat; Han Kuo-yu was recalled after 528 days in Kaohsiung. Democracy has many kinds of time curves
-- [Taiwan's Political Environment and Electoral System](/en/society/taiwan-political-landscape-and-electoral-system) — How does the party-list legislator system allow "recalled politicians" like Han Kuo-yu to come back? The answer lies in the electoral rules themselves
-- [Ko Wen-je](/en/people/ko-wen-je) — Another figure who went from political outsider to mayor, from mayor to presidential candidate, from presidential candidate to the eye of the storm; the "meteoric rise and fall" structure is similar
-- [Lu Shiow-yen](/en/people/lu-hsiu-yan) — The other pole of the 2018 Han Wave, the Taichung mayor who flipped blue territory to blue the same year as Han Kuo-yu
-- [Hsin Chiao-hsin](/en/people/hsu-chiao-hsin) — The key proponent of the NT$80 billion military procurement version in the 2026 arms purchase controversy, and a critical presence in Han Kuo-yu's Legislative Yuan negotiations
-- [Chi Lin-lian](/en/people/ji-lin-lian) — The vice chairman who threatened at the April 29, 2026, Central Standing Committee meeting that "those who sell the party for personal glory should be expelled" — the real target of that statement was Han Kuo-yu
-- [Brian Tseng](/en/people/bernard-tseng) — In December 2019, Han Kuo-yu appeared on Season 3 of The Night Night Show with Brian Tseng; his one condition was "no jokes about my hairstyle," and Tseng called him "the most familiar stranger"
+- [2026 Cheng-Hsi Meeting: The Ten Minutes When KMT and CCP Leaders Met Again After a Decade](/en/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — During the Legislative Yuan budget negotiations in April 2026, Han Kuo-yu presided; the timing of the Cheng-Hsi meeting and the Legislative Yuan's special budget ordinance occurred within the same week.
+- [Cheng Li-wen](/en/people/cheng-li-wun) — Two of the most important KMT figures for 2025–2026: one is the party chairman, the other is the President of the Legislative Yuan, representing different ecosystems within the party.
+- [Hsiao Bi-khim](/en/people/hsiao-bi-khim) — Comparative reading: Hsiao Bi-khim took six years in Hualien to win a single legislative seat, while Han Kuo-yu was recalled in Kaohsiung after only 528 days. There are many different time curves in democracy.
+- [Taiwan's Political Environment and Electoral System](/en/society/taiwan-political-landscape-and-electoral-system) — Why does the party-list proportional representation system allow "recalled politicians" like Han Kuo-yu to resurface? The answer lies in the electoral rules themselves.
+- [Ko Wen-je](/en/people/ko-wen-je) — Another figure who went from amateur to mayor, from mayor to presidential candidate, and from presidential candidate to the center of a storm; both men share a similar structure of "sudden rise and sudden fall."
+- [_Han Liu_ (Han Wave)](/politics/韓流) — The political phenomenon centered around him from 2018 to 2020: slogans, _Han-fen_ (Han fans), spillover effects, and recall.
+- [Lu Show-ray](/en/people/lu-hsiu-yan) — The other pole of the 2018 _Han Liu_, who flipped Taichung from a "Blue" stronghold to a "Blue sky" as mayor in the same year as Han Kuo-yu.
+- [Hsü Chiao-hsin](/en/people/hsu-chiao-hsin) — A leading proponent of the NT$800 billion version of the 2026 arms procurement controversy, and a key participant in Han Kuo-yu's Legislative Yuan negotiations.
+- [Ji Lin-lien](/en/people/ji-lin-lian) — The Vice Chairman who threatened at the Central Standing Committee meeting on 2026-04-29 that "those seeking glory by selling out the party should be expelled from the party"; the true target of that statement was Han Kuo-yu.
+- [Tseng Po-en](/en/people/bernard-tseng) — When Han Kuo-yu appeared on the third season of _Po-en Night Show_ in December 2019, his only request was "don't make jokes about my hair"; Po-en called him "the most familiar stranger."
 
 ## References
 
