@@ -1,6 +1,6 @@
 ---
 title: "The Development of Taiwan's Audio Industry"
-description: 'Many Taiwanese audio firms began as contract manufacturers. Pioneer opened a joint-venture speaker plant in 1970. Merry Electronics started with a CB radio microphone, and USHER grew from a parts shop into a brand whose speakers won a Best of the Best Golden Ear award from The Absolute Sound in 2005. Concraft makes acoustic components.'
+description: 'Many Taiwanese audio firms began as contract manufacturers. Pioneer opened a joint-venture speaker plant in 1970. Merry Electronics started with a CB radio microphone, and USHER grew from a parts shop into a brand whose Dancer-series speaker won a Best of the Best Golden Ear award from The Absolute Sound in 2005. Concraft makes acoustic components.'
 date: 2026-03-19
 category: 'Technology'
 tags:
@@ -27,7 +27,7 @@ translatedAt: '2026-12-13T17:23:55+00:00'
 
 # The Development of Taiwan's Audio Industry
 
-> **30-second overview:** Many Taiwanese makers of speakers, amplifiers, and electroacoustic components started out manufacturing for foreign brands[^1]. Japan's Pioneer co-founded a speaker plant in Taiwan in 1970[^2]. Merry Electronics, based in Taichung, started with a two-way radio microphone. It later went public, and its main businesses include entertainment products, speakers, and batteries[^3][^4]. Also in Taichung, USHER started as a small shop selling imported audio parts and doing repairs. In 2005, its own floorstanding speakers won a Best of the Best Golden Ear award from the US audio magazine _The Absolute Sound_[^1].
+> **30-second overview:** Many Taiwanese makers of speakers, amplifiers, and electroacoustic components started out manufacturing for foreign brands[^1]. Japan's Pioneer co-founded a speaker plant in Taiwan in 1970[^2]. Merry Electronics, based in Taichung, started with a two-way radio microphone. It later went public, and its main businesses include entertainment products, speakers, and batteries[^3][^4]. Also in Taichung, USHER started as a small shop selling imported audio parts and doing repairs. In 2005, one of its floorstanding speakers won a Best of the Best Golden Ear award from the US audio magazine _The Absolute Sound_[^1].
 
 **Keywords:** Electroacoustic components, audio contract manufacturing, hi-fi speakers, in-house brands
 
@@ -41,7 +41,7 @@ In 2006, the government publication _Taiwan Today_ reported that most Taiwanese 
 
 Tsai Lien-shui founded USHER in Taichung in 1972[^6]. The shop sold imported audio parts and took on repairs. As the team gained experience, it began assembling products of its own[^1]. An English teacher in Taichung suggested the brand name, which draws on Tsai's nickname, A-shui[^7]. In an interview, a USHER assistant manager recalled a customer in the 1970s who praised the quality, then remarked that a product labeled “Made in Taiwan” was hardly suitable as a gift. Tsai resolved to make equipment that performed better than imports and cost less[^1].
 
-USHER went on investing in manufacturing and testing equipment. It brought in US speaker designer Joseph D'Appolito to work on crossovers and voicing. In 2005, its Dancer-series floorstanding speakers won a Best of the Best Golden Ear award, making them the first Asian product to receive the honor[^1]. In the same interview, the assistant manager recalled Tsai's view that another manufacturer could take over a contract, while a brand of your own stayed yours[^1].
+USHER went on investing in manufacturing and testing equipment. It brought in US speaker designer Joseph D'Appolito to work on crossovers and voicing. In 2005, a Dancer-series floorstanding speaker won a Best of the Best Golden Ear award, making it the first Asian product to receive the honor[^1]. In the same interview, the assistant manager recalled Tsai's view that another manufacturer could take over a contract, while a brand of your own stayed yours[^1].
 
 ## The companies that make the parts
 
