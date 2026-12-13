@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T15:18:40+08:00",
-    "zhCommitHead": "e6970fc54c",
+    "lastUpdated": "2026-12-13T15:26:53+08:00",
+    "zhCommitHead": "4f309a8e95",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -20,18 +20,18 @@
     "summary": {
       "en": {
         "total_zh": 1279,
-        "fresh": 1218,
+        "fresh": 1219,
         "stale": 16,
         "metadata_stale": 12,
-        "missing": 33,
+        "missing": 32,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1279,
-        "fresh": 1209,
+        "fresh": 1210,
         "stale": 16,
         "metadata_stale": 15,
-        "missing": 39,
+        "missing": 38,
         "orphan": 0
       },
       "ko": {
@@ -106938,8 +106938,8 @@
           "sourceContentHash": "sha256:33da7345fe861dcc",
           "sourceBodyHash": "sha256:dfe49c6553080825",
           "translatedAt": "2026-12-13T06:14:55.466769+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4f309a8e",
+          "translationLastModified": "2026-12-13T15:18:40+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 97844,
@@ -108264,7 +108264,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Politics/2027-legislative-by-elections.md",
+          "translatedFrom": "Politics/2027立委補選.md",
+          "sourceCommitSha": "e94a5e6bc5",
+          "sourceContentHash": "sha256:ec35ec460c06d961",
+          "sourceBodyHash": "sha256:743d45ab2ae95b22",
+          "translatedAt": "2026-12-13T09:10:01+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 24673,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -193145,8 +193158,8 @@
           "sourceContentHash": "sha256:336e60e3e9cd81ac",
           "sourceBodyHash": "sha256:1bbe020d316bf1ff",
           "translatedAt": "2026-12-13T09:10:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4f309a8e",
+          "translationLastModified": "2026-12-13T15:18:40+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 67594,
@@ -202062,7 +202075,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/white-shirt-army.md",
+          "translatedFrom": "History/白衫軍.md",
+          "sourceCommitSha": "e5f896661c",
+          "sourceContentHash": "sha256:bf115673c16a48d7",
+          "sourceBodyHash": "sha256:bf822b082af3fdbb",
+          "translatedAt": "2026-12-13T09:10:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 36293,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/History/white-shirt-army.md",
