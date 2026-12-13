@@ -1,14 +1,14 @@
 ---
-title: 'Han Kuo-yu'
-description: 'Presiden pertama yang pernah diturunkans (recall) dalam sejarah konstitusi Republik Tiongkok (Taiwan), lalu empat tahun kemudian terpilih sebagai Ketua DPR. Apa trajektori politiknya?'
+title: 'Han Kuo-yu (韓國瑜)'
+description: 'Walikota langsung pertama dalam sejarah yang diberhentikan melalui referendum, dan empat tahun kemudian menjabat sebagai Presiden Legislatif. Seperti apa lintasan politiknya?'
 date: 2026-04-11
 category: 'People'
 tags:
   [
-    'Tokoh politik',
-    'Partai Kuomintang',
-    'Ketua DPR',
-    '"Han wave"',
+    'Tokoh Politik',
+    'Kuomintang (KMT)',
+    'Presiden Legislatif',
+    'Han Liu',
     'Kaohsiung',
     '2018',
     '2020',
@@ -22,182 +22,187 @@ featured: true
 lastVerified: 2026-04-11
 lastHumanReview: false
 sporeLinks:
-  [
-    "{'id': 24, 'platform': 'threads', 'date': '2026-04-13', 'url': 'https://www.threads.com/@taiwandotmd/post/DXDpQqyETkf'}",
-    "{'id': 26, 'platform': 'x', 'date': '2026-04-13', 'url': 'https://x.com/taiwandotmd/status/2043538858886017091'}",
-  ]
+  - id: 24
+    platform: 'threads'
+    date: '2026-04-13'
+    url: 'https://www.threads.com/@taiwandotmd/post/DXDpQqyETkf'
+  - id: 26
+    platform: 'x'
+    date: '2026-04-13'
+    url: 'https://x.com/taiwandotmd/status/2043538858886017091'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/韓國瑜.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:43806fa3b9658513'
-sourceBodyHash: 'sha256:fe00573219684528'
-translatedAt: '2026-09-21T00:58:31+08:00'
+sourceCommitSha: '585ff6641f'
+sourceContentHash: 'sha256:fb78ab971b25b2b5'
+sourceBodyHash: 'sha256:7ed306649a0d3c1b'
+translatedAt: '2026-12-13T09:10:14+08:00'
 ---
 
-# Han Kuo-yu
+# Han Kuo-yu (韓國瑜)
 
-## Malam 6 Juni 2020
+## Malam tanggal 6 Juni 2020
 
-Pada pukul 19.25, 6 Juni 2020, Komisi Pemilihan Kota Kaohsiung mengumumkan hasil penghitungan suara. Suara yang mendukung pembuatan (recall) terhadap Han Kuo-yu: **939.090 suara**, hampir dua kali lipat ambang batas pembuatan (570.000 suara). Suara yang menolak hanya **25.051 suara**. Hasilnya sudah tidak diragukan meskipun penghitungan belum selesai.[^1]
+Pada tanggal 6 Juni 2020 pukul 19:25, Komisi Pemilihan Umum Kota Kaohsiung mengumumkan hasil penghitungan suara. Jumlah suara yang setuju untuk memberhentikan Han Kuo-yu adalah **939.090 suara**, hampir dua kali lipat dari ambang batas pemberhentian sebanyak 570.000 suara. Suara tidak setuju berjumlah 25.051. Penghitungan suara bahkan belum selesai, namun hasilnya sudah tidak lagi menjadi tanda tanya. [^1]
 
-Han Kuo-yu, yang berusia 62 tahun pada tahun itu, menjadi **orang pertama dalam sejarah konstitusi Republik Tiongkok (Taiwan) yang diturunkans (recall) dari jabatan sebagai gubernur kota (mayor kota besar)**. Masa jabatannya sebagai Walikota Kaohsiung hanya **528 hari**, rekor terpendek dalam sejarah untuk posisi ini.[^2]
+Han Kuo-yu, yang saat itu berusia 62 tahun, menjadi **walikota langsung pertama dalam sejarah konstitusi Republik Tiongkok (Taiwan) yang diberhentikan melalui referendum**. Masa jabatannya sebagai Walikota Kaohsiung hanya berlangsung selama **528 hari**, menjadikannya masa jabatan walikota langsung terpendek dalam sejarah. [^2]
 
-Pada saat itu, karier politiknya tampaknya berakhir. Dalam pemilihan presiden Januari 2020, ia kalah dengan selisih **2,65 juta suara** dari Tsai Ing-wen (8,17 juta suara vs 5,52 juta suara).[^3] Lima bulan kemudian, ia diturunkans. Dalam enam bulan sebelumnya, ia telah mengalami proses yang belum pernah dialami oleh tokoh politik mana pun sejak demokratisasi Taiwan — dari Calon Presiden → Kalah → Walikota yang diturunkans.
+Pada saat itu, karier politiknya tampak telah berakhir. Dalam pemilihan presiden Januari 2020, ia kalah dari Tsai Ing-wen yang memperoleh 8,17 juta suara dengan perolehan 5,52 juta suara, sebuah selisih sebesar 2,65 juta suara. [^3] Lima bulan kemudian, ia diberhentikan. Dalam rentang enam bulan, ia mengalami kecepatan transisi yang belum pernah dialami oleh tokoh politik mana pun sejak demokratisasi Taiwan ── Kandidat Presiden → Kalah Pemilu → Walikota Diberhentikan.
 
-Namun, kisahnya belum berakhir.
+Namun cerita tidak berakhir di sana.
 
-Empat tahun kemudian, pada 1 Februari 2024, Han Kuo-yu yang sama kembali, kali ini di gedung DPR, mengucapkan sumpah sebagai **Ketua DPR Sidra (11) (Ketua DPR periode ke-11)**. Posisi tertinggi dalam kongres Republik Tiongkok (Taiwan), dipegang oleh mantan Walikota yang diturunkans oleh 930.000 pemilih empat tahun sebelumnya.
+Empat tahun kemudian, pada 1 Februari 2024, Han Kuo-yu yang sama bersumpah untuk menjabat sebagai **Presiden Legislatif ke-11** di ruang sidang Legislatif. Posisi tertinggi dalam parlemen Republik Tiongkok (Taiwan) kini dijabat oleh seorang mantan walikota yang empat tahun lalu diberhentikan oleh 930.000 pemilih.
 
-Antara 2020 dan 2024, Han Kuo-yu tidak mengikuti pemilihan mana pun, tidak memenangkan debat politik apa pun. Yang ia lakukan hanyalah **menunggu** — menunggu Partai Demokrasi Progresif (DPP) kehilangan mayoritas absolut dalam pemilihan presiden 2024, menunggu Partai Kuomintang (KMT) menjadi partai terbesar di DPR, dan menunggu Zhu Lilun meletakkannya di posisi pertama daftar kandidat tidak terpilih (non-distrik). Lalu, ia kembali.
+Antara tahun 2020 hingga 2024, Han Kuo-yu tidak mengikuti pemilihan umum baru mana pun dan tidak memenangkan perdebatan politik baru apa pun. Ia hanya melakukan satu hal: **menunggu**. Menunggu Partai Progresif Demokratik (DPP) gagal mempertahankan mayoritas absolut dalam pemilu presiden 2024, menunggu Kuomintang (KMT) menjadi partai terbesar di Legislatif, dan menunggu Chu Li-luan menempatkannya di urutan pertama daftar anggota legislatif proporsional. Kemudian, ia kembali.
 
-Antara kepunahan politik dan kebangkitannya, hanya ada satu daftar kandidat tidak terpilih.
+Antara kehancuran politik dan kebangkitan politik, hanya terpisah oleh sebuah daftar anggota legislatif proporsional.
 
-> **Ringkasan 30 detik**: Han Kuo-yu, lahir 1957 di Pinglin, Taipei, berasal dari generasi kedua keluarga Tionghoa di pulau Taiwan. Lulusan Sekolah Kursus Militer Angkatan Darat, Fakultas Bahasa Inggris Universitas Soochow, dan Program Studi Asia Timur Universitas Nasional Taiwan (National Chengchi University). Anggota DPR masa ke-2 hingga ke-4, Wakil Walikota Zhonghe, kota Taipei County. Pada 2016, pindah menjadi Direktur Eksekutif Perusahaan Pemasaran Pertanian Taipei (Taipei Agricultural Marketing Co., Ltd.) dan menghilang dari pemandangan publik selama tiga tahun. Pada 2018, mewakili KMT mengikuti pemilihan Walikota Kaohsiung dengan kampanye "Kaohsiung Kaya" ("Kaohsiung Kaya"), "Pekerja migran di Taipei" ("North Drifters"), dan "Barang bisa diekspor, orang bisa masuk, Kaohsiung Kaya", berhasil menciptakan "gelombang Han", dan memenangkan lawan politiknya dengan selisih 150.000 suara. Setelah terpilih sebagai Walikota pada 2019, empat bulan kemudian mengumumkan diri sebagai calon presiden, kalah dalam pemilihan presiden Januari 2020 dengan selisih 2,65 juta suara, dan diturunkans pada 6 Juni 2020, menjadi Walikota pertama yang diturunkans dalam sejarah konstitusi Republik Tiongkok (Taiwan). Pada 2024, sebagai kandidat tidak terpilih pertama KMT, kembali ke DPR dan terpilih sebagai Ketua DPR Sidra (11) pada 1 Februari.
+> **Ringkasan 30 Detik**: Han Kuo-yu lahir pada tahun 1957 di Banqiao, Taipei, merupakan generasi kedua dari warga luar provinsi (Waishengren) dengan asal usul dari Shangqiu, Henan. Ia lulusan kelas khusus Akademi Militer Angkatan Darat, Departemen Sastra Inggris Universitas Soochow, dan Institut Studi Asia Timur Universitas Nasional Chengchi. Pernah menjabat sebagai anggota Legislatif periode ke-2 hingga ke-4, serta Wakil Walikota Kota Zhonghe, Kabupaten Taipei. Setelah menjabat sebagai Manajer Umum Taipei Agricultural Products Marketing Corporation (Beinong) pada tahun 2016, ia sempat tidak terdengar selama tiga tahun. Pada tahun 2018, ia mewakili KMT dalam pemilihan walikota Kaohsiung dan memicu fenomena "Han Liu" dengan slogan seperti "Kaohsiung akan menjadi kaya", "Pemuda yang merantau ke Utara (Beipiao)", serta "Barang bisa keluar, orang bisa masuk". Setelah terpilih sebagai walikota pada 2019, ia mengumumkan pencalonan presiden empat bulan kemudian. Ia kalah dalam pemilu presiden Januari 2020 dengan selisih 2,65 juta suara dan diberhentikan pada 6 Juni tahun yang sama, menjadi walikota langsung pertama dalam sejarah konstitusi yang diberhentikan melalui referendum. Pada tahun 2024, ia kembali ke Legislatif sebagai kandidat nomor satu KMT untuk kursi proporsional, dan terpilih sebagai Presiden Legislatif pada 1 Februari.
 
-## Dari Pinglin, Taipei ke Markas Kampanye di Kaohsiung
+## Dari Banqiao, Taipei menuju Kaohsiung
 
-Latar belakang keluarga Han Kuo-yu adalah "generasi kedua keluarga Tionghoa di Pinglin, Taipei". Ayahnya berasal dari Shangqiu, Henan, yang pindah ke Taiwan bersama pemerintah nasional (Republik Tiongkok) pada 1949. Ibunya juga berasal dari generasi kedua keluarga Tionghoa. Ia tumbuh besar di komplek hunian militer (military dependent's village) atau sekitarnya, seorang anak dari keluarga generasi pertama pasca-perang yang khas.
+Latar belakang keluarga Han Kuo-yu adalah "generasi kedua Waishengren dari Banqiao, Taipei". Ayahnya berasal dari Shangqiu, Henan, yang pindah ke Taiwan bersama pemerintah nasional pada tahun 1949. Ibunya juga berasal dari luar provinsi. Ia tumbuh besar di pemukiman militer (juancun) atau sekitarnya di Banqiao, Taipei, sebagai anak dari keluarga Waishengren generasi pertama pasca-perang yang tipikal. [^4]
 
-Jalur pendidikannya mencampur militer dan humaniora. Pada masa universitas, ia mengikuti kursus intensif Akademi Militer Angkatan Darat — ini adalah pelatihan militer jangka pendek, bukan program resmi empat tahun untuk perwira angkatan darat. Setelah lulus dari kursus intensif, ia melanjutkan studi ke Fakultas Bahasa Inggris Universitas Soochow untuk memperoleh gelar sarjana, kemudian pindah ke Program Studi Asia Timur Universitas Nasional Taiwan (National Chengchi University) untuk memperoleh gelar magister. Program Studi Asia Timur ini adalah lembaga akademik terkemuka di Taiwan untuk mengkaji isu Tiongkok, dan banyak lulusannya bekerja di sektor keamanan nasional, diplomasi, atau bidang studi silang selat.
+Jalur pendidikannya merupakan campuran antara militer dan ilmu humaniora. Universitasnya adalah kelas khusus Akademi Militer Angkatan Darat ── ini adalah pelatihan militer jangka pendek, bukan program sarjana empat tahun reguler di akademi militer. Setelah lulus dari kelas khusus tersebut, ia mengambil gelar sarjana di Departemen Sastra Inggris Universitas Soochow, kemudian meraih gelar magister di Institut Studi Asia Timur, Universitas Nasional Chengchi. Institut Studi Asia Timur adalah lembaga akademis paling terkenal di Taiwan untuk mempelajari masalah Tiongkok, dengan banyak lulusannya bekerja di sistem keamanan nasional, diplomasi, dan studi lintas selat.
 
-Tiga pengalaman pendidikan ini mencerminkan jalur tipikal "generasi kedua keluarga Tionghoa yang berprestasi": **latar belakang militer + gelar humaniora + keahlian studi silang selat**. Ini bukan kombinasi acak, melainkan resep standar yang dikembangkan oleh sistem KMT pada masa Perang Dingin untuk melatih generasi penerus. Bagi generasi kedua keluarga Tionghoa yang lahir antara 1950 hingga 1970, jika ingin masuk ke dunia politik, pola pendidikan serupa cukup umum.
+Tiga tahap pendidikan ini mencerminkan jalur tipikal "elit generasi kedua Waishengren": **latar belakang militer + gelar humaniora + spesialisasi studi lintas selat**. Ini bukanlah kombinasi acak, melainkan formula standar yang dikembangkan oleh sistem KMT pada era Perang Dingin untuk membina penerus mereka. Bagi generasi kedua Waishengren yang lahir antara tahun 1950-1970, jalur pendidikan serupa sangat umum jika ingin terjun ke dunia politik.
 
-Pada 1993, ia terpilih sebagai Anggota DPR masa ke-2, dan langsung terpilih kembali selama tiga kali berturut-turut (masa ke-2, ke-3, dan ke-4, dari 1993 hingga 2002). Selama sembilan tahun di DPR, ia dikenal dengan citra "peluncur senjata" — berani mengumpat, berani bertarung, dan berani menghadapi lawan politik secara langsung. Pada masa itu, KMT membutuhkan orang seperti ia, karena Anggota DPR dari Partai Demokrasi Progresif (DPP) juga menggunakan gaya yang serupa untuk bertarung.
+Pada tahun 1993, ia terpilih sebagai anggota Legislatif periode kedua dan berhasil menjabat selama tiga periode berturut-turut (periode ke-2, 3, dan 4, dari 1993 hingga 2002). Selama sembilan tahun di Legislatif, ia dikenal dengan citra "penembak" (paoshou) ── berani mengkritik, berani menyerang, dan berani berkonfrontasi langsung dengan lawan. KMT pada masa itu membutuhkan orang seperti ini, karena anggota legislatif dari DPP juga menggunakan gaya serupa dalam bertarung.
 
-Sejak 2002, Han Kuo-yu perlahan-lahan menghilang dari pemandangan publik. Ia pernah menjabat sebagai Wakil Walikota Zhonghe, kota Taipei County, tetapi posisi ini tidak cukup untuk menarik perhatian publik. Dari 2013 hingga 2017, ia menjabat sebagai Direktur Eksekutif Perusahaan Pemasaran Pertanian Taipei (Taipei Agricultural Marketing Co., Ltd.) — sebuah posisi yang mengelola pasar grosir sayuran, secara politis hampir setara dengan pengasingan.
+Setelah tahun 2002, Han Kuo-yu perlahan meredup di panggung politik. Ia pernah menjabat sebagai Wakil Walikota Kota Zhonghe, Kabupaten Taipei, namun jabatan tersebut tidak cukup untuk membawanya kembali ke sorotan kamera. Dari tahun 2013 hingga 2017, ia menjabat sebagai Manajer Umum **Taipei Agricultural Products Marketing Corporation** (Beinong) ── sebuah posisi yang mengelola pasar grosir sayur dan buah, yang secara politis dianggap mendekati pengasingan.
 
-Selama periode ini, ia hampir sepenuhnya menghilang dari pemandangan publik. Hingga akhirnya, pada 2018, sebuah kejadian tak terduga terjadi.
+Selama periode ini, ia hampir menghilang dari pandangan publik. Hingga terjadi peristiwa tak terduga pada tahun 2018.
 
-## "Kaohsiung Kaya": Bagaimana Slogan Mengubah Se Sebuah Kota
+## Kaohsiung Akan Menjadi Kaya: Bagaimana Sebuah Slogan Mengubah Kota
 
-Pada pemilihan "sembilan kota dalam satu hari" (nine-in-one elections) 2018, KMT mencari kandidat untuk Walikota Kaohsiung. Kaohsiung adalah basis kuat DPP sejak 1998, telah dikuasai selama dua puluh tahun berturut-turut. Tidak ada kandidat dari faksi mana pun KMT yang ingin "mengorbankan diri" (sacrifice) di sini.
+Dalam pemilihan lokal sembilan-dalam-satu (nine-in-one) Taiwan tahun 2018, KMT harus mencari kandidat di Kaohsiung. Kaohsiung adalah "basis hijau" yang telah dikuasai DPP selama dua puluh tahun berturut-turut sejak 1998, sehingga tokoh politik dari faksi mana pun di KMT tidak ingin mengambil risiko di sana.
 
-Han Kuo-yu akhirnya diusulkan. Pada saat itu, pertimbangan adalah: karena pasti akan kalah, cari seseorang yang memiliki suara kuat untuk "berlari sebagai pendamping" (pace car), menciptakan sorotan, dan membantu KMT menggalang dukungan di kota-kota lain. **Ia adalah kandidat pengorbanan.**
+Han Kuo-yu dicalonkan. Penilaian saat itu adalah: karena pasti kalah, carilah seseorang dengan suara lantang untuk "sekadar ikut bertanding" guna menciptakan popularitas, sekaligus membantu menarik suara bagi KMT di wilayah lain. **Ia adalah pengorbanan.**
 
-Lalu, "gelombang Han" muncul.
+Kemudian fenomena "Han Liu" terjadi.
 
-Bahasa kampanyenya memiliki kepadatan yang belum pernah ada dalam politik Taiwan:
+Bahasa kampanyenya memiliki kepadatan yang belum pernah muncul sebelumnya dalam politik Taiwan:
 
-- **“Satu botol air mineral, satu mangkuk nasi babi”** — menyatakan bahwa ia tidak bergantung pada dana besar, menggunakan bahan termurah untuk berkampanye
-- **“Pekerja migran di Taipei”** — memberi nama pada fenomena para pekerja muda Kaohsiung yang terpaksa pindah ke Taipei untuk bekerja
-- **“Barang bisa diekspor, orang bisa masuk, Kaohsiung Kaya”** — tiga kalimat yang menggabungkan krisis ekonomi dan harapan menjadi sebuah slogan[^5]
+- **"Satu botol air mineral, semangkuk nasi babi cincang (lu rou fan)"** ── menunjukkan bahwa ia tidak bergantung pada konglomerat dan menggunakan hal-hal paling murah untuk berkampanye.
+- **"Pemuda merantau ke Utara (Beipiao)"** ── memberi nama pada fenomena warga Kaohsiung yang terpaksa meninggalkan kampung halaman untuk bekerja di Taipei.
+- **"Barang bisa keluar, orang bisa masuk, Kaohsiung akan menjadi kaya"** ── tiga kalimat yang membungkus kesulitan ekonomi dan harapan menjadi sebuah slogan [^5].
 
-Ciri khas dari tiga slogan ini adalah: **sangat konkret, sangat kelas menengah, dan sangat emosional**. Mereka tidak membahas kebijakan rinci, tidak membahas filosofi pemerintahan, melainkan langsung menyentuh titik sakit paling dasar dari pemilih — pemuda tidak bisa tinggal, ekonomi tidak tumbuh, dan tidak ada harapan. Selain itu, mereka mudah direproduksi, tersebar, dan dibuat menjadi meme internet.
+Ciri khas dari slogan-slogan ini adalah: **sangat konkret, sangat merakyat, dan sangat emosional**. Slogan tersebut tidak berbicara tentang detail kebijakan atau filosofi tata kelola, melainkan langsung menyentuh titik sensitif paling mendasar bagi pemilih ── ketidakmampuan menahan kaum muda, ekonomi yang tidak tumbuh, dan hilangnya harapan. Selain itu, slogan-slogan ini mudah direplikasi, disebarkan, dan dijadikan meme internet.
 
-Analisis mendalam _Reporter_ pasca-pemilihan 2018 mengklasifikasikan "gelombang Han" sebagai fenomena pemilu yang **menentang narasi, menentang elit, dan dekat dengan rakyat**.[^6] Pada saat itu, narasi politik Taiwan dikendalikan oleh pemerintah DPP di bawah Tsai Ing-wen, dengan bahasa yang cenderung rasional, internasional, reformis, dan progresif. Bagi sekelompok pemilih tertentu — terutama mereka yang berusia 40 hingga 49 tahun, yang pernah menyaksikan kemakmuran ekonomi Kaohsiung lalu menyaksikannya menurun — bahasa ini tidak hanya tidak bisa dipahami, tetapi juga tidak bisa diterima.
+Analisis _The Reporter_ setelah pemilu 2018 mengklasifikasikan "Han Liu" sebagai fenomena pemilu yang bersifat **anti-narasi, anti-elit, dan membumi**. [^6] Saat itu, narasi politik Taiwan didominasi oleh pemerintahan Tsai Ing-wen dari DPP, dengan bahasa yang cenderung rasional, internasional, reformis, dan progresif. Bahasa-bahasa ini tidak dapat dimengerti atau diterima oleh sebagian pemilih ── terutama kelompok usia 40-49 tahun yang pernah mengalami masa kejayaan ekonomi Kaohsiung dan kemudian menyaksikan kemundurannya.
 
 Kehadiran Han Kuo-yu memberi mereka **suara untuk berbicara**.
 
-Pada November 2018, Han Kuo-yu mengalahkan lawan politiknya, Chen Qi-ming, dengan selisih **150.000 suara**, dan terpilih sebagai Walikota Kaohsiung. Langit hijau berubah menjadi langit biru. Ini adalah kekalahan pertama DPP di Kaohsiung sejak 1998.
+Pada November 2018, Han Kuo-yu menang telak atas lawannya Chen Chi-mai dengan selisih **150.000 suara**, dan terpilih sebagai Walikota Kaohsiung. Wilayah hijau berubah menjadi langit biru. Ini adalah pertama kalinya DPP kehilangan Kaohsiung sejak 1998.
 
-## Empat Bulan Kemudian, Ia Memutuskan Mengikuti Pemilihan Presiden
+## Empat Bulan Kemudian, Ia Memutuskan Mencalonkan Diri sebagai Presiden
 
 Masalah muncul setelahnya.
 
-Pada akhir Februari hingga awal Maret 2019, hanya empat bulan setelah terpilih sebagai Walikota Kaohsiung, Han Kuo-yu mulai memberi sinyal bahwa ia ingin mengikuti pemilihan presiden 2020. Ia berpendapat bahwa ia "terpaksa mengikuti" (reluctant candidate), menunggu agar KMT mengusulkan; namun, secara nyata, timnya mengadakan acara besar di seluruh negeri, yang setara dengan memulai kampanye presiden.
+Dari akhir Februari hingga awal Maret 2019, hanya empat bulan setelah terpilih sebagai Walikota Kaohsiung, Han Kuo-yu mulai menyebarkan rumor bahwa ia akan mencalonkan diri dalam pemilu presiden 2020. Ia sendiri menyebutnya sebagai "pencalonan pasif" sambil menunggu penunjukan dari KMT; namun kenyataannya, timnya mengadakan pertemuan massa di seluruh negeri, yang setara dengan memulai kampanye pemilihan presiden.
 
-Keputusan ini menjadi titik awal dari keruntuhan politiknya.
+Keputusan ini adalah titik awal keruntuhan politiknya.
 
-Pemilih Kaohsiung memilihnya karena berharap ia "memperbaiki ekonomi dan membuat Kaohsiung kaya" (Kaohsiung Kaya), bukan karena ingin ia menjadi "pelompuan presiden". Ketika ia terlibat dalam pemilihan presiden, urusan kota Kaohsiung secara efektif terhenti — Walikota kebanyakan tidak ada di Kaohsiung untuk bertugas, kabinet kehilangan inisiatif, proyek penting tertunda, dan negosiasi antar-kota terhenti. Chen Qi-ming kemudian berhasil dengan mudah dalam pemilihan khusus (by-election) Agustus 2020, dengan menggunakan strategi "ada Walikota yang bisa fokus bekerja".[^7]
+Pemilih Kaohsiung memilihnya dengan harapan ia akan "berjuang demi ekonomi dan membuat Kaohsiung kaya", bukan menjadikannya batu loncatan untuk menjadi presiden. Ketika ia terjun ke kontestasi presiden, pemerintahan kota Kaohsiung secara praktis mengalami stagnasi ── walikota menghabiskan sebagian besar waktunya tidak berada di kantor Kaohsiung, kabinet kekurangan kepemimpinan, proyek-proyek besar tertunda, dan negosiasi lintas wilayah terhambat. Chen Chi-mai kemudian menang dengan mudah dalam pemilihan ulang pada Agustus 2020, menggunakan jalur "memiliki walikota yang bisa fokus bekerja". [^7]
 
-Lebih buruk lagi, performanya dalam pemilihan presiden sangat buruk. Pada 11 Januari 2020:
+Yang lebih buruk adalah performa Han Kuo-yu dalam pemilihan presiden. Pada pemungutan suara 11 Januari 2020:
 
-- Tsai Ing-wen / Lai Qingde: **8.170.231 suara** (57.13%)
-- Han Kuo-yu / Zhang Shansheng: **5.522.119 suara** (38.61%)
-- Song Chu-yu / Yu Xiang: 1.050.600 suara (4.26%)
+- Tsai Ing-wen / Lai Ching-te: **8.170.231 suara** (57,13%)
+- Han Kuo-yu / Chang Shan-cheng: **5.522.119 suara** (38,61%)
+- James Soong / Yu Xiang: 1.050.600 suara (4,26%)
 
-**Han Kuo-yu kalah dengan selisih 2,65 juta suara**. Selisih ini adalah ketiga terbesar dalam sejarah pemilihan presiden langsung Taiwan, hanya di bawah selisih 2,21 juta suara antara Ma Ying-jeou dan Hsieh Chang-ting pada 2008, dan 3,08 juta suara antara Tsai Ing-wen dan Zhu Lijun pada 2016.
+**Han Kuo-yu kalah dengan selisih 2,65 juta suara**. Selisih perolehan suara ini adalah yang ketiga terbesar dalam sejarah pemilihan presiden langsung di Taiwan, setelah selisih 2,21 juta suara antara Ma Ying-jeou dan Frank Hsieh pada 2008, serta 3,08 juta suara antara Tsai Ing-wen dan Eric Chu pada 2016.
 
-Mitos "gelombang Han" 2018, dalam waktu 13 bulan, berubah menjadi kehancuran "gelombang Han" pada Januari 2020.
+Mitos "Han Liu" dari tahun 2018 berubah menjadi kehancuran "Han Liu" pada Januari 2020, hanya dalam waktu 13 bulan.
 
-## Recall: Hukuman dari Se Sebuah Kota
+## Pemberhentian: Hukuman bagi Sebuah Kota
 
-Dua minggu setelah pemilihan presiden berakhir, warga Kaohsiung memulai seruan untuk recall. Alasannya adalah: **Han Kuo-yu menggunakan Kaohsiung sebagai pelompuan presiden, melanggar janji kepada pemilih**.
+Dua minggu setelah pemilihan presiden berakhir, warga Kaohsiung memulai petisi pemberhentian (referendum). Alasannya adalah: **Han Kuo-yu menggunakan Kaohsiung sebagai batu loncatan untuk menjadi presiden, yang melanggar janji kepada pemilih**.
 
-Prosedur recall terdiri dari tiga tahap: proposal (1% seruan), seruan (10%), dan pemungutan suara (suara setuju melebihi 25% pemilih dan lebih banyak dari suara tolak). Seruan recall di Kaohsiung berjalan cepat — yang semula diperkirakan membutuhkan setidaknya empat bulan, hanya butuh dua bulan untuk mencapai target.[^8]
+Prosedur pemberhentian memiliki tiga tahap: usulan (1% petisi), pengumpulan tanda tangan (10%), dan pemungutan suara (suara setuju melebihi 25% pemilih dan lebih besar dari suara tidak setuju). Kecepatan pengumpulan tanda tangan di Kaohsiung memecahkan rekor ── pengumpulan yang awalnya diperkirakan membutuhkan setidaknya empat bulan, berhasil mencapai target dalam dua bulan saja. [^8]
 
-Pada 6 Juni 2020, dilakukan pemungutan suara. Partisipasi pemilih **42%**. Suara setuju untuk recall: **939.090 suara**. Suara tidak setuju: **25.051 suara**.[^1]
+Pemungutan suara dilakukan pada 6 Juni 2020. Tingkat partisipasi adalah **42%**. Setuju diberhentikan: **930.090 suara**. Tidak setuju: **25.051 suara**. [^1]
 
-Dua angka ini menjadi lebih jelas ketika diletakkan berdampingan: **939.000 vs 25.000**. Jumlah orang yang mendukung recall jauh lebih banyak — **37 kali lipat** — dari mereka yang menolak. Ini bukan hasil yang dekat — ini adalah penolakan total dari sebuah kota terhadap seseorang.
+Melihat kedua angka tersebut secara berdampingan memperjelas situasinya: **930 ribu vs 25 ribu**. Jumlah orang yang mendukung pemberhentian adalah **37 kali lipat** lebih banyak daripada mereka yang menentang. Ini bukanlah hasil yang tipis ── ini adalah penolakan total sebuah kota terhadap satu individu.
 
-Han Kuo-yu menjadi orang pertama dalam sejarah konstitusi Republik Tiongkok (Taiwan) yang **diturunkans (recall) dari jabatan Walikota**.[^2] Masa jabatannya selama 528 hari juga menjadi rekor terpendek dalam sejarah untuk posisi ini.
+Han Kuo-yu menjadi **walikota langsung pertama dalam sejarah konstitusi Republik Tiongkok (Taiwan) yang diberhentikan melalui referendum**. [^2] Masa jabatannya yang hanya 528 hari juga menjadi masa jabatan walikota langsung terpendek dalam sejarah.
 
-Pada malam itu, pernyataan Han Kuo-yu sangat singkat: "Saya menghormati keputusan warga Kaohsiung." Tidak ada kemarahan, tidak ada pembelaan diri, tidak ada teori konspirasi. Ini sebaliknya dengan semangat "Kaohsiung Kaya"nya pada 2018 — namun, mungkin inilah kepriaian sejatinya, seorang generasi kedua keluarga Tionghoa yang menggabungkan disiplin militer dan kalkulasi politik, tahu kapan harus merungguhkan diri.
+Pernyataan Han Kuo-yu malam itu sangat singkat: "Saya menghormati keputusan warga Kaohsiung." Tidak ada kemarahan, tidak ada pembelaan diri, tidak ada teori konspirasi. Hal ini berbanding terbalik dengan semangat "Kaohsiung akan menjadi kaya" pada tahun 2018 ── namun mungkin inilah kepribadian aslinya, seorang generasi kedua Waishengren yang memadukan disiplin militer dan perhitungan politik, yang tahu kapan harus menundukkan kepala.
 
-## Dari yang Diturunkans hingga Ketua DPR: Empat Tahun Menunggu
+## Dari Diberhentikan hingga Menjadi Presiden Legislatif: Penantian Empat Tahun
 
-Dari Juni 2020 hingga November 2023, Han Kuo-yu hampir menghilang dari pemandangan publik. Ia tidak mengikuti pemilihan untuk posisi mana pun, tidak mengisi posisi partai, tidak menjadi pembicaraan acara TV, dan tidak menulis buku. Ia kadang-kadang muncul di acara-acara internal KMT, tetapi tidak memimpin diskusi penting.
+Dari Juni 2020 hingga November 2023, Han Kuo-yu hampir menghilang dari pandangan publik. Ia tidak mencalonkan diri untuk jabatan lokal mana pun, tidak menjabat posisi partai, tidak membawakan acara televisi, dan tidak menerbitkan buku. Ia sesekali muncul dalam acara internal KMT, namun tidak memimpin debat penting apa pun.
 
-Tiga tahun ini adalah proses menunggu yang cermat.
+Tiga tahun ini adalah sebuah penantian yang direncanakan dengan matang.
 
-Pada Januari 2024, pemilihan presiden dan wakil presiden serta anggota DPR masa ke-11 dilaksanakan secara bersamaan. Hasilnya adalah DPP yang memenangkan presiden (Lai Qingde dan Hsiao Bi-khim dengan 40%) tetapi **kehilangan mayoritas absolut di DPR**. Distribusi kursi DPR:
+Pada Januari 2024, pemilihan Presiden dan Wakil Presiden ke-16 Taiwan serta anggota Legislatif ke-11 diadakan secara bersamaan. Hasilnya, DPP memenangkan kursi kepresidenan (Lai Ching-te dan Hsiao Bi-khim memperoleh 40%), namun **kehilangan mayoritas absolut di Legislatif**. Distribusi kursi Legislatif adalah:
 
-- KMT: **52 kursi** (terbesar)
-- DPP: 51 kursi
-- Partai Rakyat (TPP): 8 kursi
-- Tanpa partai: 2 kursi
+- Kuomintang (KMT): **52 kursi** (partai terbesar)
+- Partai Progresif Demokratik (DPP): 51 kursi
+- Partai Rakyat Taiwan (TPP): 8 kursi
+- Independen: 2 kursi
 
-KMT hanya unggul satu kursi, dan menurut konvensi konstitusional, dapat mengusulkan Ketua DPR.
+KMT menjadi partai terbesar di Legislatif dengan selisih hanya satu kursi, dan sesuai konvensi konstitusional, mereka dapat mencalonkan Presiden Legislatif.
 
-Zhu Lilun (ketua KMT) mengumumkan pada akhir November 2023 bahwa Han Kuo-yu adalah kandidat pertama KMT untuk anggota DPR tidak terpilih (non-distrik) 2024.[^9] Alasannya adalah: setelah diturunkans dari jabatan Walikota Kaohsiung, Han Kuo-yu secara rendah terlihat, membuktikan bahwa ia menghormati sistem demokrasi; kemampuannya dalam mobilisasi pemilih masih menjadi aset bagi KMT; sebagai calon Ketua DPR, ia memiliki pengalaman berdebat, daya tarik media, dan latar belakang untuk bernegosiasi antar partai.
+Chu Li-luan (Ketua KMT) mengumumkan pada akhir 2023 bahwa kandidat nomor satu KMT untuk anggota legislatif proporsional adalah Han Kuo-yu. [^9] Alasannya: sikap rendah hati Han Kuo-yu setelah diberhentikan sebagai Walikota Kaohsiung membuktikan penghormatannya terhadap sistem demokrasi; kemampuan mobilisasi pemilihnya tetap menjadi aset bagi KMT; dan sebagai kandidat Presiden Legislatif, ia memiliki pengalaman debat, daya tarik media, serta latar belakang negosiasi lintas faksi.
 
-Kandidat pertama daftar tidak terpilih setara dengan "terjamin terpilih". Pada 13 Januari 2024, setelah penghitungan suara, daftar tidak terpilih KMT dialokasikan berdasarkan persentase suara, dan Han Kuo-yu kembali ke DPR.
+Menjadi nomor satu dalam daftar proporsional sama dengan "jaminan terpilih". Pada 13 Januari 2024 saat penghitungan suara, berdasarkan persentase suara, Han Kuo-yu kembali ke Legislatif melalui daftar proporsional KMT.
 
-Pada 1 Februari, hari pertama sidang DPR, KMT dan Partai Rakyat (TPP) bekerja sama untuk mengusulkan Han Kuo-yu sebagai Ketua DPR. Hasilnya: Han Kuo-yu **54 suara** (KMT 52 + TPP 2), sementara kandidat DPP, You Xi-qiun, hanya mendapatkan 51 suara. Han Kuo-yu terpilih sebagai Ketua DPR.
+Pada hari pertama pembukaan sidang, 1 Februari, kerja sama antara partai Biru (KMT) dan Putih (TPP) mendorong Han Kuo-yu sebagai Presiden Legislatif. Hasil pemungutan suara: Han Kuo-yu memperoleh **54 suara** (52 Biru + 2 Putih), sementara You Si-kun yang dicalonkan DPP memperoleh 51 suara. Han Kuo-yu terpilih sebagai Presiden Legislatif.
 
-Dari diturunkans hingga menjadi Ketua DPR, butuh waktu **3 tahun dan 8 bulan**.
+Dari diberhentikan hingga menjadi Presiden Legislatif, dibutuhkan waktu **3 tahun 8 bulan**.
 
-## Penutup: Dua Kehidupan dari Seorang Tokoh Politik
+## Penutup: Dua Kehidupan Seorang Tokoh Politik
 
-Kisah Han Kuo-yu memiliki satu dimensi yang jarang diperhatikan: **ia adalah orang pertama di Taiwan yang mengalami pengalaman recall dan kebangkitan politik secara bersamaan**.
+Kisah Han Kuo-yu memiliki satu dimensi yang jarang diperhatikan secara mendalam: **ia adalah tokoh politik pertama dalam sistem demokrasi Taiwan yang mengalami pemberhentian sekaligus kebangkitan secara bersamaan**.
 
-Dari Juni 2020, ketika diturunkans, hingga Februari 2024, ketika ia duduk sebagai Ketua DPR, jalur ini tidak ada precedensinya dalam empat puluh tahun demokrasi Taiwan. Chen Shui-bian tidak pernah bangkit setelah dituntut, Lien Chan mundur ke balik layar setelah kehilangan posisi ketua partai, Song Chu-yu naik dan turun sebagai ketua Partai Pro-Taiwan (TPM) beberapa kali tetapi tidak kembali ke pusat kekuasaan. Han Kuo-yu adalah **satu-satunya orang yang pernah mengalami recall pada level konstitusional, kemudian duduk di posisi tertinggi lembaga legislatif konstitusional**.
+Dari diberhentikan pada Juni 2020 hingga duduk di kursi Presiden Legislatif pada Februari 2024, jalur ini tidak memiliki preseden dalam empat puluh tahun demokratisasi Taiwan. Chen Shui-bian tidak bangkit kembali setelah didakwa; Lien Chan mundur dari balik layar setelah kehilangan jabatan ketua partai; Song Chu-yu naik turun berkali-kali sebagai ketua Partai Perjuangan Rakyat namun tidak pernah kembali ke inti kekuasaan pusat. Han Kuo-yu adalah **satu-satunya orang yang mengalami pemberhentian di tingkat konstitusional, lalu kemudian menduduki posisi tertinggi dalam lembaga legislatif tingkat konstitusional**.
 
-Makna dari hal ini bukanlah tentang dirinya secara pribadi. Ia adalah tentang **bagaimana sebenarnya efek dari mekanisme recall**.
+Makna dari hal ini bukan terletak pada dirinya secara pribadi, melainkan pada **apa efek nyata dari sistem pemberhentian (referendum) tersebut**.
 
-Dari desainnya, recall adalah hukuman terakhir rakyat terhadap pejabat yang gagal. Namun, dari contoh Han Kuo-yu, recall hanyalah berarti "kehilangan satu posisi tertentu", bukan "kehilangan karier politik". Pemilih dapat menurunkan ia sebagai Walikota, tetapi tidak dapat menurunkan ia sebagai Anggota DPR, ketua partai, atau posisi lainnya. Ia bisa menunggu — selama ia menunggu hingga kesempatan baru muncul, ia bisa kembali.
+Secara desain, pemberhentian adalah hukuman terakhir rakyat terhadap pejabat yang lalai. Namun dari contoh Han Kuo-yu, pemberhentian sebenarnya hanyalah "kehilangan jabatan tertentu", bukan "kehilangan kehidupan politik". Pemilih memberhentikannya sebagai Walikota Kaohsiung tidak berarti memberhentikannya sebagai anggota legislatif, ketua partai, atau posisi lainnya. Ia bisa menunggu ── selama ada kesempatan baru, ia bisa kembali.
 
-Ini adalah ciri menarik dari sistem konstitusi Taiwan: **posisi individu dapat diturunkans, tetapi tokoh politik tidak akan dilarang selamanya**. Ciri ini memiliki logiknya (menghindari penindasan politik, melestarikan kebebas pilih rakyat), tetapi juga memiliki harganya (tokoh politik yang gagal dapat terus bangkit).
+Ini adalah fitur menarik dari sistem konstitusi Taiwan: **jabatan individu dapat diberhentikan, tetapi tokoh politik individu tidak akan dilarang seumur hidup**. Fitur ini memiliki alasannya (menghindari persekusi politik, menjaga kebebasan pilihan rakyat), namun juga memiliki harganya (tokoh politik yang gagal dapat terus bangkit kembali).
 
-Kembalinya Han Kuo-yu pada Februari 2024, membuat biaya ini muncul ke permukaan. Ketika orang yang diturunkans oleh 930.000 pemilih di Kaohsiung kembali empat tahun kemudian, masuk ke gedung DPR, dan mengucapkan sumpah sebagai Ketua DPR tertinggi di kongres nasional — apa artinya 930.000 suara itu?
+Kembalinya Han Kuo-yu pada Februari 2024 membuat harga tersebut menjadi nyata. Ketika orang yang diusir dari kantor walikota Kaohsiung oleh 930.000 pemilih, empat tahun kemudian melangkah ke ruang sidang Legislatif untuk bersumpah menjabat posisi tertinggi parlemen nasional ── apa arti dari 930.000 suara warga Kaohsiung tersebut?
 
-Satu penafsiran adalah: demokrasi tidak memegang grudges. Recall adalah keputusan untuk masa kini, bukan hukuman untuk selamanya.
+Satu interpretasi adalah: sistem demokrasi tidak menyimpan dendam. Pemberhentian adalah keputusan untuk saat ini, bukan vonis abadi.
 
-Penafsiran lain adalah: recall memang terbatas. Ia menjamin hak untuk "mengganti seorang Walikota", tetapi tidak menjamin hak untuk "tidak pernah melihat orang ini lagi". Demokrasi adalah prosedur, bukan emosi.
+Interpretasi lainnya adalah: pemberhentian secara desain memang terbatas. Ia menjamin hak untuk "mengganti seorang walikota", tetapi tidak menjamin hak untuk "tidak pernah melihat orang ini lagi". Sistem demokrasi adalah prosedur, bukan emosi.
 
-Kebenaran mungkin berada di antara keduanya. Dan Han Kuo-yu sendiri, mungkin, adalah penerima yang paling tenang dari celah prosedural ini.
+Kebenarannya mungkin berada di antara keduanya. Dan Han Kuo-yu sendiri, mungkin adalah penerima manfaat paling tenang dari celah prosedur ini.
 
 ---
 
-**Bacaan lanjutan**:
+**Bacaan Lanjutan**:
 
-- [Pertemuan Zheng Xie 2026: Sepuluh menit pertemuan dua pemimpin partai nasional setelah sepuluh tahun](/id/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — Negosiasi anggaran DPR pada April 2026, dipimpin oleh Han Kuo-yu; pertemuan Zheng Xie dan pengecualian anggaran khusus DPR, terjadi pada minggu yang sama
-- [Zheng Riwen](/id/people/cheng-li-wun) — Dua tokoh penting KMT pada 2025-2026, salah satu adalah ketua partai, satu lagi adalah Ketua DPR, mewakili ekosistem yang berbeda di dalam partai
-- [Hsiao Bi-khim](/id/people/hsiao-bi-khim) — Membaca paralel: Hsiao Bi-khim baru bisa memenangkan kursi DPR setelah enam tahun di Hualien, sementara Han Kuo-yu diturunkans setelah 528 hari di Kaohsiung. Kurva waktu dalam demokrasi bermacam-macam
-- [Lingkungan politik dan sistem pemilihan Taiwan](/id/society/taiwan-political-landscape-and-electoral-system) — Mengapa sistem anggota DPR tidak terpilih (non-distrik) dapat memungkinkan tokoh seperti Han Kuo-yu yang pernah diturunkans bangkit kembali? Jawabannya terletak pada aturan pemilihan itu sendiri
-- [Ko Wen-je](/id/people/ko-wen-je) — Tokoh lain yang pergi dari pemula ke Walikota, dari Walikota ke calon presiden, dari calon presiden ke pusat badai; struktur naik-turunnya mirip dengan Han Kuo-yu
-- [Lu Hsiu-yen](/id/people/lu-hsiu-yan) — Ekstrem lain dari "gelombang Han" 2018, bersama Han Kuo-yu, mengubah langit biru di Taichung pada tahun yang sama
-- [Xu Qixian](/id/people/hsu-chiao-hsin) — Pada 2026, pihak yang mendorong pengadaan senjata senilai 80 miliar yuan, salah satu pihak penting dalam perundingan yang dilakukan oleh Han Kuo-yu sebagai Ketua DPR
-- [Ji Lin-lian](/id/people/ji-lin-lian) — Pada 29 April 2026, wakil ketua partai mengumumkan "harus mengeluarkan anggota partai karena mengorbankan partai demi kebanggaan", dan orang yang benar-benar terkena dampaknya adalah Han Kuo-yu
-- [Ceng Boren](/id/people/bernard-tseng) — Pada Desember 2019, Han Kuo-yu tampil di "Boren Night Show" musim ketiga, satu-satunya permintaan adalah "jangan mengejekkan gaya rambutnya", Ceng menyebutnya sebagai "orang asing yang paling dikenal"
+- [Pertemuan Zheng-Xi 2026: Sepuluh menit pertemuan kembali pemimpin KMT dan RRT](/id/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — Negosiasi anggaran Legislatif pada April 2026 yang dipimpin oleh Han Kuo-yu; waktu pertemuan Zheng-Xi dan peraturan khusus anggaran Legislatif terjadi pada minggu yang sama.
+- [Cheng Li-wen (鄭麗文)](/id/people/cheng-li-wun) — Dua tokoh terpenting KMT pada tahun 2025-2026, satu sebagai ketua partai dan satu sebagai Presiden Legislatif, mewakili ekosistem politik yang berbeda di dalam partai.
+- [Hsiao Bi-khim (蕭美琴)](/id/people/hsiao-bi-khim) — Bacaan perbandingan: Hsiao Bi-khim membutuhkan enam tahun di Hualien untuk memenangkan kursi legislatif, sementara Han Kuo-yu diberhentikan hanya dalam 528 hari di Kaohsiung. Dalam demokrasi, kurva waktu memiliki banyak bentuk.
+- [Lingkungan Politik dan Sistem Pemilu Taiwan](/id/society/taiwan-political-landscape-and-electoral-system) — Mengapa sistem anggota legislatif proporsional memungkinkan tokoh seperti Han Kuo-yu yang "pernah diberhentikan" untuk bangkit kembali? Jawabannya ada pada aturan pemilu itu sendiri.
+- [Ko Wen-je (柯文哲)](/id/people/ko-wen-je) — Tokoh lain yang menempuh jalur dari orang biasa menjadi walikota, dari walikota menjadi kandidat presiden, dan dari kandidat presiden menjadi pusat badai; struktur "kenaikan dan kejatuhan yang drastis" keduanya serupa.
+- [Han Liu (韓流)](/politics/韓流) — Gelombang politik yang berpusat padanya antara 2018 hingga 2020: slogan, penggemar Han (Han-fen), limpahan pengaruh, dan pemberhentian.
+- [Lu Show-yen (盧秀燕)](/id/people/lu-hsiu-yan) — Kutub lain dari "Han Liu" 2018, walikota Taichung yang mengubah wilayah biru menjadi langit biru pada tahun yang sama dengan Han Kuo-yu.
+- [Hsu Chiao-hsin (徐巧芯)](/id/people/hsu-chiao-hsin) — Pendorong utama versi NT$800 miliar dari kontroversi pembelian senjata 2026, hadir sebagai tokoh kunci dalam negosiasi Presiden Legislatif Han Kuo-yu.
+- [Ji Lin-lien (季麟連)](/id/people/ji-lin-lian) — Wakil ketua yang dalam rapat sentral KMT pada 29-04-2026 mengancam "siapa pun yang menjual partai demi kehormatan pribadi harus dikeluarkan dari keanggotaan partai"; target sebenarnya dari pernyataan itu adalah Han Kuo-yu.
+- [Tseng Po-en (曾博恩)](/id/people/bernard-tseng) — Pada Desember 2019, Han Kuo-yu tampil di musim ketiga _Po-en Night Show_; satu-satunya permintaan adalah "jangan bercanda soal gaya rambut", dan Po-en menyebutnya sebagai "orang asing yang paling akrab".
 
 ## Referensi
 
-[^1]: [Han Kuo-yu menjadi Walikota pertama yang diturunkans 同意票破 93 萬 - Central News Agency](https://www.cna.com.tw/news/firstnews/202006065005.aspx) — Laporan real-time Central News Agency setelah penghitungan suara 6 Juni 2020, mencatat hasil akhir kasus recall Walikota Kaohsiung Han Kuo-yu: 939.090 suara setuju, 25.051 suara tidak setuju, partisipasi pemilih sekitar 42%, dan posisinya sebagai Walikota pertama yang diturunkans dalam sejarah konstitusi Republik Tiongkok (Taiwan).
+[^1]: [Han Kuo-yu menjadi walikota pertama dalam sejarah yang diberhentikan, suara setuju menembus 930 ribu - CNA](https://www.cna.com.tw/news/firstnews/202006065005.aspx) — Laporan langsung dari Central News Agency (CNA) setelah penghitungan suara pada 6 Juni 2020, mencatat hasil akhir referendum pemberhentian Walikota Kaohsiung Han Kuo-yu: setuju 939.090, tidak setuju 25.051, tingkat partisipasi sekitar 42%, serta posisi historis Han Kuo-yu sebagai walikota langsung pertama yang diberhentikan dalam sejarah konstitusi.
 
-[^2]: [【Rekam jejak recall】Taiwan pertama kali seorang pejabat lokal diturunkans - Reporter](https://www.twreporter.org/a/kaohsiung-han-kuo-yu-recall-result) — Laporan mendalam Reporter tentang kasus recall 2020, mencatat masa jabatannya selama 528 hari sebagai rekor terpendek Walikota, kecepatan seruan recall, dan distribusi partisipasi pemilih, sebagai dokumen sejarah pertama dari mekanisme recall dalam demokrasi Taiwan.
+[^2]: [【Catatan Pemberhentian Han】Pemimpin daerah pertama dalam sejarah Taiwan yang diberhentikan - The Reporter](https://www.twreporter.org/a/kaohsiung-han-kuo-yu-recall-result) — Laporan mendalam dari _The Reporter_ mengenai kasus pemberhentian Han pada tahun 2020, mencatat masa jabatan terpendeknya selama 528 hari, kecepatan pengumpulan petisi sebagai upaya pemberhentian, dan distribusi tingkat partisipasi pemungutan suara; merupakan arsip sejarah primer dalam sistem demokrasi Taiwan.
 
-[^3]: [Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — Wikipedia mencatat hasil lengkap pemilihan presiden 11 Januari 2020: Tsai Ing-wen dan Lai Qingde mendapatkan 8,17 juta suara, Han Kuo-yu dan Zhang Shansheng mendapatkan 5,52 juta suara, Song Chu-yu dan Yu Xiang mendapatkan 1,05 juta suara, dan selisih kekalahan Han Kuo-yu sebesar 2,65 juta suara.
+[^3]: [Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — Wikipedia mencatat hasil lengkap pemilihan presiden 11 Januari 2020: Tsai Ing-wen/Lai Ching-te 8,17 juta suara, Han Kuo-yu/Chang Shan-cheng 5,52 juta suara, James Soong/Yu Xiang 1,05 juta suara, serta selisih kekalahan Han Kuo-yu sebesar 2,65 juta suara.
 
-[^4]: [Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — Entri Wikipedia tentang Han Kuo-yu, mencatat ia lahir pada 17 Juni 1957 di Pinglin, Taipei, berasal dari generasi kedua keluarga Tionghoa dari Shangqiu, Henan, serta jalur pendidikannya: Sekolah Kursus Intensif Akademi Militer Angkatan Darat → Fakultas Bahasa Inggris Universitas Soochow → Program Studi Asia Timur Universitas Nasional Taiwan (National Chengchi University).
+[^4]: [Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — Entri Wikipedia Han Kuo-yu yang mencatat latar belakangnya sebagai generasi kedua Waishengren kelahiran 17 Juni 1957 di Banqiao, Taipei dengan asal usul dari Shangqiu, Henan, serta jalur pendidikannya: Kelas Khusus Akademi Militer Angkatan Darat → Departemen Sastra Inggris Universitas Soochow → Institut Studi Asia Timur Universitas Nasional Chengchi.
 
-[^5]: [Kaohsiung Kaya - Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E7%99%BC%E5%A4%A7%E8%B2%A1) — Entri Wikipedia khusus untuk "Kaohsiung Kaya", mengumpulkan lengkap kombinasi slogan kampanye Han Kuo-yu pada 2018 untuk Walikota Kaohsiung ("satu botol air mineral satu mangkuk nasi babi", "pekerja migran di Taipei", "barang bisa diekspor orang bisa masuk Kaohsiung Kaya"), dan bagaimana struktur bahasa ini menciptakan fenomena "gelombang Han".
+[^5]: [Kaohsiung Akan Menjadi Kaya - Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E7%99%BC%E5%A4%A7%E8%B2%A1) — Entri khusus Wikipedia mengenai "Kaohsiung akan menjadi kaya", merangkum kombinasi slogan inti kampanye Han Kuo-yu untuk walikota Kaohsiung tahun 2018 ("Satu botol air mineral, semangkuk nasi babi cincang", "Pemuda merantau ke Utara", "Barang bisa keluar, orang bisa masuk"), serta struktur bahasa bagaimana slogan-slogan tersebut membentuk fenomena "Han Liu".
 
-[^6]: [Mengapa "gelombang Han" bisa muncul? Analisis pasca-pemilihan 2018 - Reporter](https://www.twreporter.org/a/2018-election-kaohsiung-han-kuo-yu) — Analisis mendalam Reporter pasca-pemilihan "sembilan kota dalam satu hari" 2018, menempatkan "gelombang Han" sebagai fenomena pemilu yang menentang narasi, menentang elit, dan dekat dengan rakyat, serta menjelaskan mengapa kelompok usia 40 hingga 49 tahun di Kaohsiung menjadi basis dukungan paling solid untuk Han Kuo-yu.
+[^6]: [Anti-narasi, anti-elit, membumi: Bagaimana "Han Liu" bermula? - The Reporter](https://www.twreporter.org/a/2018-election-kaohsiung-han-kuo-yu) — Analisis mendalam _The Reporter_ setelah pemilu lokal 2018, menempatkan "Han Liu" sebagai fenomena pemilu yang bersifat anti-narasi, anti-elit, dan membumi, serta menjelaskan mengapa kelompok usia menengah di Kaohsiung (40-49 tahun) menjadi basis pendukung terkuat Han Kuo-yu.
 
-[^7]: [“Orang paling tidak disukai adalah orang asing yang bertanya apakah kamu sudah kaya” Bagaimana Han Kuo-yu diturunkans oleh warga Kaohsiung? - Majalah Tianxia](https://www.cw.com.tw/article/5100601) — Analisis khusus Majalah Tianxia tentang bagaimana urusan kota Kaohsiung terhenti ketika Han Kuo-yu terlibat dalam pemilihan presiden, dan sumber energi politik Chen Qi-ming yang berhasil dalam pemilihan khusus (by-election) Agustus 2020.
+[^7]: [「Orang yang paling membenci kota lain akan bertanya apakah Anda sudah kaya」Bagaimana Han Kuo-yu diberhentikan oleh warga Kaohsiung? - Commonwealth Magazine](https://www.cw.com.tw/article/5100601) — Artikel khusus _Commonwealth Magazine_ menganalisis bagaimana pemerintahan kota Kaohsiung mengalami stagnasi setelah ia terjun ke pemilihan presiden, serta sumber momentum politik kemenangan mudah Chen Chi-mai dalam pemilihan ulang Agustus 2020.
 
-[^8]: [Kasus recall Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C%E7%BD%B7%E5%85%8D%E6%A1%88) — Wikipedia mencatat lengkap prosedur hukum kasus recall, kecepatan seruan (dari perkiraan empat bulan disingkat menjadi dua bulan), partisipasi pemilih 42%, dan detail pemungutan suara di setiap wilayah administratif.
+[^8]: [Kasus Pemberhentian Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C%E7%BD%B7%E5%85%8D%E6%A1%88) — Wikipedia mencatat secara lengkap prosedur hukum kasus pemberhentian Han, kecepatan pengumpulan petisi (dari estimasi empat bulan menjadi dua bulan), tingkat partisipasi 42%, dan detail penghitungan suara di setiap distrik administratif.
 
-[^9]: [Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — Wikipedia mencatat latar belakang keputusan Zhu Lilun pada November 2023 untuk menempatkan Han Kuo-yu sebagai kandidat pertama KMT untuk anggota DPR tidak terpilih (non-distrik) 2024, serta proses pelantikan Han Kuo-yu sebagai Ketua DPR masa ke-11 pada 1 Februari 2024 dengan 54 suara.
+[^9]: [Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — Wikipedia mencatat latar belakang keputusan Chu Li-luan pada November 2023 untuk menempatkan Han Kuo-yu sebagai nomor satu dalam daftar anggota legislatif proporsional KMT tahun 2024, serta proses pelantikannya sebagai Presiden Legislatif ke-11 dengan 54 suara pada 1 Februari 2024.
