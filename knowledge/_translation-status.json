@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T19:26:06+08:00",
-    "zhCommitHead": "937cecf4ac",
+    "lastUpdated": "2026-12-13T19:33:58+08:00",
+    "zhCommitHead": "cbaf83e6ad",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -20,18 +20,18 @@
     "summary": {
       "en": {
         "total_zh": 1279,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 15,
         "metadata_stale": 13,
-        "missing": 30,
+        "missing": 29,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1279,
         "fresh": 1212,
         "stale": 19,
-        "metadata_stale": 15,
-        "missing": 33,
+        "metadata_stale": 16,
+        "missing": 32,
         "orphan": 0
       },
       "ko": {
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1279,
-        "fresh": 1217,
+        "fresh": 1218,
         "stale": 22,
         "metadata_stale": 11,
-        "missing": 29,
+        "missing": 28,
         "orphan": 0
       },
       "fr": {
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1279,
-        "fresh": 1213,
+        "fresh": 1214,
         "stale": 22,
         "metadata_stale": 8,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       },
       "de": {
@@ -108164,8 +108164,8 @@
           "sourceContentHash": "sha256:a2d069ec171ef464",
           "sourceBodyHash": "sha256:627004db2abdcee3",
           "translatedAt": "2026-12-13T09:10:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cbaf83e6",
+          "translationLastModified": "2026-12-13T19:26:06+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 23165,
@@ -137047,8 +137047,8 @@
           "sourceContentHash": "sha256:d5944d4b7a8d5162",
           "sourceBodyHash": "sha256:ec0089e022e1cf75",
           "translatedAt": "2026-12-13T09:10:10+08:00",
-          "translationLastCommit": "2725b2dd",
-          "translationLastModified": "2026-12-08T09:27:58+08:00",
+          "translationLastCommit": "cbaf83e6",
+          "translationLastModified": "2026-12-13T19:26:06+08:00",
           "inferred": false,
           "footnoteDefs": 6,
           "bytes": 23174,
@@ -142985,8 +142985,8 @@
           "sourceContentHash": "sha256:fb78ab971b25b2b5",
           "sourceBodyHash": "sha256:7ed306649a0d3c1b",
           "translatedAt": "2026-12-13T09:54:20.198779+00:00",
-          "translationLastCommit": "a05cc887",
-          "translationLastModified": "2026-11-19T00:25:12+08:00",
+          "translationLastCommit": "cbaf83e6",
+          "translationLastModified": "2026-12-13T19:26:06+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 22089,
@@ -170901,7 +170901,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/liao-kuo-hsiang.md",
+          "translatedFrom": "People/廖國翔.md",
+          "sourceCommitSha": "d7f9bda00f",
+          "sourceContentHash": "sha256:b04bd8bea8386b9a",
+          "sourceBodyHash": "sha256:f4dbfb8cf2da8921",
+          "translatedAt": "2026-12-13T09:10:01+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 7,
+          "bytes": 14459,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -170910,7 +170923,20 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/liao-kuo-hsiang.md",
+          "translatedFrom": "People/廖國翔.md",
+          "sourceCommitSha": "d7f9bda00f",
+          "sourceContentHash": "sha256:b04bd8bea8386b9a",
+          "sourceBodyHash": "sha256:f4dbfb8cf2da8921",
+          "translatedAt": "2026-12-13T09:10:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 7,
+          "bytes": 15991,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -206344,7 +206370,22 @@
           "diffSummary": "+1 -0"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/sinckan-manuscripts.md",
+          "translatedFrom": "History/新港文書.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:ec357434d2ab4833",
+          "sourceBodyHash": "sha256:9729ff78cf054225",
+          "translatedAt": "2026-12-13T09:10:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 25709,
+          "armorResidue": 0,
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ko": {
           "path": "ko/History/sinckan-manuscripts.md",
@@ -211175,7 +211216,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Geography/fengyuan.md",
+          "translatedFrom": "Geography/豐原.md",
+          "sourceCommitSha": "8722178ca3",
+          "sourceContentHash": "sha256:80177ec82367dde2",
+          "sourceBodyHash": "sha256:5ec63f852a1b4a68",
+          "translatedAt": "2026-12-13T09:10:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 38984,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Geography/fengyuan.md",
