@@ -2036,13 +2036,7 @@
   "three-views": {
     "gloss": "concepts / values",
     "glossHash": "7db0bc71e4a3",
-    "model": "gemma4:12b",
-    "notes": "Taiwanese people will understand the meaning of 「三觀崩塌」 (collapse of the three views), but they would not say it themselves; they would say 「毀掉我的世界觀」 (destroy my worldview) or 「觀念崩壞」 (collapse of values/notions).",
-    "origin": "In China, 「三觀」 (three views) is a collective term for 世界觀 (worldview), 人生觀 (outlook on life), and 價值觀 (values). Taiwan does not use this phrasing.",
-    "taiwan_path": "In Taiwan, people say 「觀念」 (notions/concepts), 「價值觀」 (values), or 「想法」 (ideas), and do not bundle the three into 「三觀」. The phrase 「三觀不正」 (incorrect three views) would sound strange in Taiwan.",
-    "china_path": "In China, 「三觀」 is a very high-frequency everyday term: 「毀三觀」 (destroying one's values), 「三觀不合」 (incompatible values), and 「三觀正」 (correct values). It serves as a common substitute for 「觀念」.",
-    "fork_cause": "The concept was produced by the Chinese political education system (Marxist philosophy) and has permeated into everyday spoken language.",
-    "textHash": "4c55a2d8c97a"
+    "model": "gemma4:12b"
   },
   "toilet_paper": {
     "gloss": "toilet paper",
@@ -8524,9 +8518,9 @@
     "gloss": "household registration office",
     "glossHash": "3114a546b66d",
     "model": "gemma4:12b",
-    "notes": "Source: caris-events/invade (CC0)",
-    "origin": "The term 民政局 (Civil Affairs Bureau) in Taiwan is mostly used to manage autonomous elections and religious group counseling, and its functions differ from the 民政局 (Civil Affairs Bureau) in China.",
-    "textHash": "3a67a8810270"
+    "textHash": "98f3f8c4a871",
+    "notes": "2026-12-13 Reported by Shiyu Haijun (issue #2297) regarding a child mentioning 「民政局」 (Civil Affairs Bureau) when talking about marriage registration. The original entry stated, 「The 「民政局」 (Civil Affairs Bureau) in Taiwan is mostly used to manage autonomous elections and religious group counseling, and its functions differ from the 「民政局」 (Civil Affairs Bureau) in China.\" After checking the regulations of Taipei City, it was corrected: The 「戶政事務所」 (Household Registration Offices) in various districts of Taipei City belong to the 「民政局」 (Civil Affairs Bureau). The difference lies in how each side describes the specific location for \"where to go to register a marriage.\" Integrity note: Only the organizational regulations of Taipei City were checked; the affiliations (whether to a 「民政局」 (Civil Affairs Bureau) or 「民政處」 (Civil Affairs Department)) of Household Registration Offices in other counties and cities were not individually confirmed.",
+    "origin": "The place where one goes to register a marriage. The marriage registration authority in China is the county-level people's government's civil affairs department (Article 2 of the \"Marriage Registration Regulations\"), so people colloquially say 「go to the 「民政局」 (Civil Affairs Bureau) to register a marriage.\" In Taiwan, both parties register with the household registration authority (Article 982 of the Civil Code), so people say 「go to the 「戶政事務所」 (Household Registration Office).「 Taiwan also has a 「民政局」 (Civil Affairs Bureau), which is a bureau or department of directly-controlled municipalities and county governments; the 「戶政事務所」 (Household Registration Offices) in various districts of Taipei City belong to the Taipei City Government's 「民政局」 (Civil Affairs Bureau), but the place where marriage registration is handled is the 「戶政事務所」 (Household Registration Office), and people do not typically say 「go to the 「民政局」 (Civil Affairs Bureau) to get married.\""
   },
   "民族誌": {
     "gloss": "ethnography",
@@ -8977,7 +8971,9 @@
   "營運": {
     "gloss": "operation",
     "glossHash": "c5d636afcfab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "The \"Dictionary of Commonly Used Terms in Taiwan and China\" includes both terms with the same definitions (putting transportation vehicles into service and operation; management and operation). The entry for 「運營」 (operation) includes a note: \"Taiwan uses 『營運』.「 The entry for 「營運」 (operation) includes a note: \"China also uses 『運營』.\" Companies and transportation units in Taiwan use 營運, and 「營運長」 (Chief Operating Officer) is also a title used in Taiwan (China calls it 首席運營官). The Ministry of Education's \"Simplified Edition of the National Language Dictionary\" appendix, \"Comparison Table of Commonly Used Terms in Taiwan and China,\" also lists this pair: the Taiwan term is 「營運」, and the China terms are 「營運／運營」, meaning China uses both while Taiwan only uses 營運. 2026-12-13 Branch Coast Guard (issue #2297) forwarded a Threads reader identifying a certain airline's public relations officer saying 「運營」; the original source of the PR's words could not be found, so it is not listed as a usage example. Integrity Note: No source was found regarding when or how the two terms were separated; the Japanese term 「運営」 follows the same order as China's, and it was not investigated this round whether they are related.",
+    "textHash": "867548c64998"
   },
   "營運長": {
     "gloss": "Chief Operating Officer",

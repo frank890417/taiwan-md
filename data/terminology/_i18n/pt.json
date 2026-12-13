@@ -8669,9 +8669,9 @@
     "gloss": "escritório de registro civil",
     "glossHash": "3114a546b66d",
     "model": "gemma4:12b",
-    "notes": "Fonte: caris-events/invade (CC0)",
-    "origin": "O 戶政事務所 (escritório de registro civil) em Taiwan é usado principalmente para gerir eleições autônomas e aconselhamento de grupos religiosos, e suas funções não são as mesmas do 民政局 (departamento de assuntos civis) da China.",
-    "textHash": "3a67a8810270"
+    "textHash": "98f3f8c4a871",
+    "notes": "2026-12-13 Zhuyuhai (issue #2297) relatou que uma criança disse 「民政局」 ao falar sobre o registro de casamento. O item original dizia: 「O 「民政局」 de Taiwan é usado principalmente para gerenciar eleições locais e aconselhamento de grupos religiosos, e suas funções são diferentes do 「民政局」 de China\". Após verificar as regulamentações de Taipei, foi corrigido: os 「戶政事務所」 de cada distrito em Taipei pertencem ao 「民政局」; a diferença está em como cada lado se refere ao local onde se realiza o registro de casamento. Nota de integridade: apenas os regulamentos organizacionais de Taipei foram verificados; a subordinação dos 「戶政事務所」 em outros condados e cidades (ao 「民政局」 ou 「民政處」) não foi confirmada individualmente.",
+    "origin": "O local onde se deve ir para registrar um casamento. A autoridade de registro de casamento em China é o departamento de assuntos civis do governo popular ao nível do condado (Artigo 2, das \"Regras de Registro de Casamento\"), por isso, na linguagem coloquial, diz-se 「ir ao 「民政局」 para registrar o casamento\". Em Taiwan, ambos os lados devem registrar no órgão de registro civil (Artigo 982 do Código Civil), e as pessoas dizem 「ir ao 「戶政事務所」「. Taiwan também possui um 「民政局」, que é um departamento do governo municipal ou do governo do condado; os 「戶政事務所」 de cada distrito em Taipei pertencem ao 「民政局」 do governo de Taipei, mas o local onde se processa o registro de casamento é o 「戶政事務所」, e no dia a dia não se diz 「ir ao 「民政局」 para casar\"."
   },
   "民族誌": {
     "gloss": "etnografia",
@@ -9122,7 +9122,9 @@
   "營運": {
     "gloss": "operação ou gestão",
     "glossHash": "c5d636afcfab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "O dicionário \"Dicionário de Termos Comuns entre Taiwan e China\" inclui ambos os termos com o mesmo significado (colocar veículos em operação e serviço; gerir e operar). A nota do termo 「運營」 indica \"Em Taiwan, usa-se 『營運』「, e a nota do termo 「營運」 indica \"Em China, também é usado 『運營』\". Empresas e unidades de transporte em Taiwan usam 營運, e \"Diretor de Operações\" (營運長) é o título usado em Taiwan (em China, o título é 首席運營官). O apêndice \"Tabela de Correspondência de Termos Comuns entre Taiwan e China\" do \"Dicionário de Mandarim Simplificado\" do Ministério da Educação também lista este par: o termo de Taiwan é 「營運」, e o termo de China é 「營運／運營」, ou seja, China usa ambos, enquanto Taiwan usa apenas 營運. 2026-12-13 Branch Coast Guard (issue #2297) encaminhou leitores do Threads que identificaram um relações públicas de uma companhia aérea usando 「運營」; a fala original do relações público não foi encontrada, portanto não foi incluída como exemplo de uso. Nota de integridade: não foi encontrada a fonte de quando ou como os dois termos foram separados; o termo japonês 「運営」 tem a mesma ordem que o de China, e não foi investigado nesta rodada se há relação.",
+    "textHash": "867548c64998"
   },
   "營運長": {
     "gloss": "Diretor de Operações",

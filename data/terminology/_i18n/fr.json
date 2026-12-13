@@ -8574,9 +8574,9 @@
     "gloss": "Bureau de l'enregistrement civil",
     "glossHash": "3114a546b66d",
     "model": "gemma4:12b",
-    "notes": "Source : caris-events/invade (CC0)",
-    "origin": "À Taïwan, le bureau de l'administration civile 「民政局」 est principalement utilisé pour gérer les élections locales et le conseil des groupes religieux, et ses fonctions diffèrent de celles du bureau de l'administration civile 「民政局」 en Chine.",
-    "textHash": "3a67a8810270"
+    "textHash": "98f3f8c4a871",
+    "notes": "2026-12-13 支語海巡（issue #2297） relayé un enfant disant «民政局» (Bureau des affaires civiles) en parlant de l'enregistrement du mariage. L'entrée originale indiquait : « Le 民政局 de Taïwan est principalement utilisé pour gérer les élections locales et le conseil des groupes religieux, et ses fonctions diffèrent de celles du 民政局 de la Chine ». Après vérification des règlements de la ville de Taipei, il a été corrigé : les 戶政事務所 (bureaux de l'enregistrement des résidents) de chaque district de la ville de Taipei dépendent du 民政局 (Bureau des affaires civiles). La différence réside dans la manière dont les deux côtés expriment « où aller pour enregistrer le mariage ». Note d'honnêteté : Seuls les règlements organisationnels de la ville de Taipei ont été vérifiés ; l'affiliation des 戶政事務所 (bureaux de l'enregistrement des résidents) dans les autres comtés et villes (au 民政局 ou au 民政處) n'a pas été vérifiée individuellement.",
+    "origin": "L'endroit où il faut se rendre pour enregistrer un mariage. L'organisme d'enregistrement du mariage en Chine est le département civil du gouvernement populaire au niveau du comté (Article 2 des « 婚姻登记条例 »), c'est pourquoi on dit oralement « aller au 民政局 pour enregistrer le mariage » ; à Taïwan, les deux parties s'enregistrent auprès de l'organe de l'enregistrement des résidents (Article 982 du Code civil), et les gens disent « aller au 戶政事務所 ». Taïwan possède également un 民政局, qui est un bureau ou une direction des municipalités et des gouvernements de comtés ; les 戶政事務所 de chaque district de la ville de Taipei dépendent du 民政局 du gouvernement de la ville de Taipei, mais le lieu où l'on enregistre le mariage est le 戶政事務所, et on ne dit pas couramment « aller au 民政局 pour se marier »."
   },
   "民族誌": {
     "gloss": "Ethnographie",
@@ -9023,7 +9023,9 @@
   "營運": {
     "gloss": "exploitation ou gestion opérationnelle",
     "glossHash": "c5d636afcfab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Le dictionnaire « Lexique des termes courants à Taïwan et en Chine » répertorie les deux termes avec la même définition (mettre des moyens de transport en service et en fonctionnement ; gérer et faire fonctionner). La note de l'entrée 「運營」 précise : « À Taïwan, on utilise 『營運』 », tandis que la note de l'entrée 「營運」 précise : « En Chine, on utilise aussi 『運營』 ». Les entreprises et les unités de transport à Taïwan utilisent 營運, et 「營運長」 est également un titre de poste à Taïwan (en Chine, on appelle cela 首席運營官). L'annexe « Tableau de correspondance des termes courants à Taïwan et en Chine » du dictionnaire abrégé du ministère de l'Éducation répertorie également ce groupe : le terme taïwanais est 「營運」, le terme continental est 「營運／運營」, ce qui signifie que la Chine utilise les deux, tandis que Taïwan n'utilise que 營運. 13-12-2026 - Le service de la garde des côtes de la langue (issue #2297) a relayé un lecteur de Threads signalant qu'un responsable des relations publiques d'une compagnie aérienne a utilisé le mot 「運營」 ; la source exacte des paroles originales du responsable n'a pas été trouvée et n'est pas incluse comme exemple d'usage. Note d'honnêteté : aucune source n'a été trouvée pour savoir quand et comment ces deux termes ont été séparés ; le terme japonais 「運営」 suit le même ordre que le terme en Chine, et il n'a pas été vérifié lors de ce tour si les deux sont liés.",
+    "textHash": "867548c64998"
   },
   "營運長": {
     "gloss": "Directeur des opérations",

@@ -2101,13 +2101,7 @@
   "three-views": {
     "gloss": "pandangan atau nilai hidup",
     "glossHash": "7db0bc71e4a3",
-    "model": "gemma4:12b",
-    "notes": "Orang Taiwan akan mengerti arti dari 「三觀崩塌」 tetapi tidak akan mengucapkannya sendiri; mereka akan mengatakan 「毀掉我的世界觀」 atau 「觀念崩壞」。",
-    "origin": "「三觀」 di Tiongkok merujuk pada gabungan dari 世界觀 (pandangan dunia), 人生觀 (pandangan hidup), dan 價值觀 (nilai-nilai), istilah ini tidak digunakan di Taiwan.",
-    "taiwan_path": "Di Taiwan, orang akan mengatakan 「觀念」, 「價值觀」, atau 「想法」, dan tidak akan menggabungkan ketiganya menjadi 「三觀」. Mengatakan 「三觀不正」 di Taiwan akan terasa aneh.",
-    "china_path": "Di Tiongkok, 「三觀」 adalah istilah sehari-hari dengan frekuensi sangat tinggi: 「毀三觀」, 「三觀不合」, 「三觀正」, yang hampir setara dengan kata pengganti umum untuk 「觀念」.",
-    "fork_cause": "Konsep yang dihasilkan oleh sistem pendidikan politik Tiongkok (filsafat Marxisme) meresap ke dalam bahasa lisan sehari-hari.",
-    "textHash": "4c55a2d8c97a"
+    "model": "gemma4:12b"
   },
   "toilet_paper": {
     "gloss": "Tisu toilet",
@@ -8626,9 +8620,9 @@
     "gloss": "Kantor urusan rumah tangga",
     "glossHash": "3114a546b66d",
     "model": "gemma4:12b",
-    "notes": "Sumber: caris-events/invade (CC0)",
-    "origin": "Di Taiwan, 「民政局」 lebih banyak digunakan untuk mengelola pemilihan mandiri dan bimbingan kelompok keagamaan, dan fungsinya berbeda dengan 「民政局」 di Tiongkok.",
-    "textHash": "3a67a8810270"
+    "textHash": "98f3f8c4a871",
+    "notes": "2026-12-13 Zhuyuhai (isu #2297) menyampaikan bahwa anak kecil menyebut 「民政局」 saat berbicara tentang pendaftaran pernikahan. Entri asli menulis 「「民政局」 di Taiwan lebih banyak digunakan untuk mengelola pemilihan mandiri dan bimbingan organisasi keagamaan, dan fungsinya berbeda dengan 「民政局」 di Tiongkok\". Setelah memeriksa peraturan hukum Kota Taipei, dilakukan koreksi: Kantor Urusan Rumah Tangga (戶政事務所) di setiap distrik di Kota Taipei berafiliasi dengan Biro Sipil (民政局). Perbedaannya terletak pada bagaimana kedua belah pihak menyebutkan \"di mana tempat untuk mendaftarkan pernikahan\". Catatan kejujuran: Hanya peraturan organisasi Kota Taipei yang diperiksa, afiliasi Kantor Urusan Rumah Tangga (戶政事務所) di kabupaten dan kota lain (apakah di bawah 民政局 atau 民政處) belum dikonfirmasi satu per satu.",
+    "origin": "Tempat untuk mendaftarkan pernikahan. Lembaga pendaftaran pernikahan di Tiongkok adalah departemen sipil pemerintah daerah tingkat kabupaten (Pasal 2 dari \"《婚姻登记条例》\"), sehingga dalam percakapan sehari-hari dikatakan 「pergi ke 「民政局」 untuk mendaftarkan pernikahan\"; di Taiwan, kedua belah pihak mendaftar ke lembaga urusan rumah tangga (Pasal 982 dari \"民法\"), sehingga orang-orang mengatakan 「pergi ke 「戶政事務所」「. Taiwan juga memiliki 「民政局」, yang merupakan biro atau departemen di bawah pemerintah kota langsung dan pemerintah kabupaten. Kantor Urusan Rumah Tangga (戶政事務所) di setiap distrik di Kota Taipei berafiliasi dengan 「民政局」 Pemerintah Kota Taipei, namun tempat untuk mendaftarkan pernikahan adalah 「戶政事務所」, dan dalam kehidupan sehari-hari tidak dikatakan 「pergi ke 「民政局」 untuk menikah\"."
   },
   "民族誌": {
     "gloss": "Etnografi",
@@ -9076,7 +9070,9 @@
   "營運": {
     "gloss": "pengoperasian",
     "glossHash": "c5d636afcfab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Dalam \"Kamus Istilah Umum Taiwan-Tiongkok\", kedua kata tersebut dicantumkan dengan makna yang sama (memasukkan alat transportasi ke dalam bisnis dan operasional; mengelola dan mengoperasikan). Catatan pada entri 「運營」 menyatakan \"Taiwan menggunakan 『營運』「, dan catatan pada entri 「營運」 menyatakan \"Tiongkok juga menggunakan 『運營』\". Perusahaan dan unit transportasi di Taiwan menggunakan 營運, dan \"營運長\" juga merupakan jabatan di Taiwan (Tiongkok menyebutnya 首席運營官). Lampiran \"Tabel Perbandingan Istilah Umum Taiwan-Tiongkok\" dalam \"Kamus Bahasa Nasional Edisi Ringkas\" dari Kementerian Pendidikan juga mencantumkan kelompok ini: istilah Taiwan 「營運」, istilah Tiongkok 「營運／運營」, yang berarti Tiongkok menggunakan keduanya, sedangkan Taiwan hanya menggunakan 營運. 2026-12-13 Zhuyu Haiquan (isu #2297) meneruskan pembaca Threads yang mengidentifikasi humas maskapai penerbangan tertentu menggunakan 「運營」, namun tidak ditemukan sumber asli dari kata asli humas tersebut, sehingga tidak dimasukkan sebagai contoh penggunaan. Catatan Kejujuran: Tidak ditemukan sumber mengenai kapan dan bagaimana kedua kata tersebut mulai dibedakan; kata bahasa Jepang 「運営」 memiliki urutan yang sama dengan Tiongkok, dan tidak ada pelacakan lebih lanjut mengenai keterkaitannya dalam putaran ini.",
+    "textHash": "867548c64998"
   },
   "營運長": {
     "gloss": "Direktur Operasional",

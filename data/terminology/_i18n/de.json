@@ -8564,9 +8564,9 @@
     "gloss": "Standesamt",
     "glossHash": "3114a546b66d",
     "model": "gemma4:12b",
-    "notes": "Quelle: caris-events/invade (CC0)",
-    "origin": "Die in Taiwan genutzte 民政局 wird hauptsächlich für die Verwaltung von Wahlen in Gebieten mit lokaler Selbstverwaltung und die Beratung von religiösen Gruppen verwendet und unterscheidet sich in ihren Aufgaben von der 民政局 in China.",
-    "textHash": "3a67a8810270"
+    "textHash": "98f3f8c4a871",
+    "notes": "2026-12-13 Zhuyuhai (Issue #2297) gab an, dass Kinder beim Sprechen über die Eheschließung den Begriff 「民政局」 verwenden. Der ursprüngliche Eintrag besagte: „Das taiwanische 「民政局」 wird meist für die Verwaltung von Wahlen in Gebieten mit Selbstverwaltung und die Beratung religiöser Gruppen verwendet und unterscheidet sich in den Aufgaben vom chinesischen 「民政局」“. Nach Prüfung der Verordnungen von Taipeh wurde korrigiert: Die 「戶政事務所」 in den verschiedenen Bezirken von Taipeh unterstehen dem 「民政局」. Der Unterschied liegt darin, wie die beiden Seiten die Frage „Wo wird die Eheschließung durchgeführt?“ ausdrücken. Hinweis zur Genauigkeit: Es wurden nur die Organisationsregeln von Taipeh geprüft; die Zugehörigkeit der 「戶政事務所」 in anderen Landkreisen und Städten (ob sie dem 「民政局」 oder 「民政處」 unterstehen) wurde nicht einzeln bestätigt.",
+    "origin": "Der Ort, an dem die Eheschließung durchgeführt wird. Die Behörde für die Registrierung von Ehen in China ist die Abteilung für öffentliche Angelegenheiten der Volksregierung auf Kreisebene (Artikel 2 der „Verordnung über die Registrierung von Ehen“), daher sagt man umgangssprachlich „zu dem 「民政局」 gehen, um die Ehe zu registrieren“. In Taiwan registrieren beide Parteien die Ehe bei der Behörde für Haushaltssachen (Artikel 982 des Zivilgesetzbuches), daher sagen die Leute „zu dem 「戶政事務所」 gehen「. Taiwan hat ebenfalls ein 「民政局」, welches eine Behörde auf der Ebene der direkt verwalteten Städte und Landkreise ist; die 「戶政事務所」 in den verschiedenen Bezirken von Taipeh unterstehen dem 「民政局」 der Regierung von Taipeh, aber der Ort, an dem die Eheschließung durchgeführt wird, ist das 「戶政事務所」, und im Alltag sagt man nicht „zum 「民政局」 gehen, um zu heiraten“."
   },
   "民族誌": {
     "gloss": "Ethnologie",
@@ -9014,7 +9014,9 @@
   "營運": {
     "gloss": "Betrieb oder Betriebsabläufe.",
     "glossHash": "c5d636afcfab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Das Wörterbuch „Häufig verwendete Begriffe in Taiwan und China“ führt beide Begriffe auf, die dieselbe Bedeutung haben (den Einsatz von Transportmitteln in den Betrieb und Betrieb; Management und Betrieb). Der Eintrag für 「運營」 enthält die Anmerkung „In Taiwan wird 『營運』 verwendet「, und der Eintrag für 「營運」 enthält die Anmerkung „In China wird auch 『運營』 verwendet“. Unternehmen und Verkehrsunternehmen in Taiwan verwenden 營運, und „營運長“ ist auch eine offizielle Bezeichnung in Taiwan (in China wird Chief Operating Officer genannt). Die Anlage „Tabelle zum Vergleich häufig verwendeter Begriffe in Taiwan und China“ im „Kurzhandbuch des Wörterbuchs der Nationalsprache“ des Bildungsministeriums listet ebenfalls diese Gruppe auf: Der Begriff in Taiwan ist 「營運」, der Begriff in China ist 「營運／運營“, was bedeutet, dass in China beide verwendet werden, während in Taiwan nur 營運 verwendet wird. 2026-12-13 Übermittelt von der Küstenwache der Sprache (Ausgabe #2297) von Threads-Lesern, die darauf hinwiesen, dass ein PR-Mitarbeiter einer Fluggesellschaft 「運營」 sagte; die Originalworte des PR-Mitarachers konnten nicht verifiziert werden und wurden nicht als Beispiel aufgenommen. Ehrlichkeitshinweis: Es konnte keine Quelle gefunden werden, wann und wie die beiden Begriffe getrennt wurden; das japanische „運営“ folgt derselben Reihenfolge wie in China, und es wurde in dieser Runde nicht geprüft, ob ein Zusammenhang besteht.",
+    "textHash": "867548c64998"
   },
   "營運長": {
     "gloss": "Betriebsleiter oder Chief Operating Officer",

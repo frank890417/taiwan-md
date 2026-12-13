@@ -8575,9 +8575,9 @@
     "gloss": "Văn phòng hộ tịch",
     "glossHash": "3114a546b66d",
     "model": "gemma4:12b",
-    "notes": "Nguồn: caris-events/invade (CC0)",
-    "origin": "Cơ quan dân chính tại Đài Loan thường được sử dụng để quản lý bầu cử tự trị, hướng dẫn các tổ chức tôn giáo, và các nghiệp vụ không giống với 民政局 (Cục Dân chính) của Trung Quốc.",
-    "textHash": "3a67a8810270"
+    "textHash": "98f3f8c4a871",
+    "notes": "2026-12-13 Chi Ngữ Hải Tuần (issue #2297) thuật lại việc trẻ em khi nói về đăng ký kết hôn có dùng từ 「民政局」. Mục gốc viết là \"Cơ quan dân chính của Đài Loan thường được dùng để quản lý bầu cử tự trị, hướng dẫn đoàn thể tôn giáo, nghiệp vụ không giống với 民政局 của Trung Quốc\", sau khi kiểm tra quy định của thành phố Đài Bắc đã sửa đổi: Các 戶政事務所 (Văn phòng hộ tịch) tại các quận của thành phố Đài Bắc trực thuộc 民政局 (Cục dân chính), sự khác biệt nằm ở việc hai bên nói như thế nào về việc \"đăng ký kết hôn làm ở đâu\". Ghi chú về tính trung thực: Chỉ kiểm tra quy định tổ chức của thành phố Đài Bắc, việc trực thuộc (là 民政局 hay 民政處) của các 戶政事務所 tại các huyện và thành phố khác chưa được xác nhận từng cái một.",
+    "origin": "Nơi để đi đăng ký kết hôn. Cơ quan đăng ký hôn nhân của Trung Quốc là bộ phận dân chính của chính quyền nhân dân cấp huyện (Điều 2 của \"Quy định đăng ký hôn nhân\"), nên trong khẩu ngữ nói là \"đến 民政局 để đăng ký kết hôn\"; tại Đài Loan là hai bên đăng ký tại cơ quan hộ tịch (Điều 982 của Luật Dân sự), mọi người nói là \"đến 戶政事務所\". Đài Loan cũng có 民政局, là các cục và sở của chính quyền thành phố trực thuộc trung ương và chính quyền huyện, các 戶政事務所 tại các quận của thành phố Đài Bắc trực thuộc 民政局 của chính quyền thành phố Đài Bắc, nhưng nơi làm thủ tục đăng ký kết hôn là 戶政事務所, đời thường không nói là \"đến 民政局 kết hôn\"."
   },
   "民族誌": {
     "gloss": "Tộc chí",
@@ -9028,7 +9028,9 @@
   "營運": {
     "gloss": "vận hành",
     "glossHash": "c5d636afcfab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Từ điển \"Từ vựng thông dụng tại hai bờ\" liệt kê cả hai từ, ý nghĩa giống nhau (đưa phương tiện giao thông vào kinh doanh và vận hành; quản lý và vận hành). Mục 「運營」 có chú thích \"Đài Loan dùng 『營運』「, mục 「營運」 có chú thích \"Trung Quốc cũng dùng 『運營』\". Các công ty và đơn vị giao thông tại Đài Loan sử dụng 營運, và \"營運長\" cũng là chức danh tại Đài Loan (Trung Quốc gọi là 首席運營官). Phụ lục \"Bảng đối chiếu từ ngữ thông dụng hai bờ\" trong cuốn \"Từ điển Quốc ngữ Bản rút gọn\" của Bộ Giáo dục cũng liệt kê nhóm này: từ ngữ Đài Loan là 「營運」, từ ngữ Trung Quốc là 「運營／運營」, nghĩa là Trung Quốc dùng cả hai loại, còn Đài Loan chỉ dùng 營運. 2026-12-13 Chi Ngữ Hải Tuần (issue #2297) chuyển từ người đọc Threads chỉ ra rằng đại diện quan hệ công chúng của một hãng hàng không đã nói 「運營」, nhưng không tìm thấy nguồn gốc câu nói gốc của đại diện đó, nên không liệt vào ví dụ sử dụng. Ghi chú trung thực: Không tìm thấy nguồn gốc về việc hai từ này được phân tách khi nào và như thế nào; từ 「運営」 trong tiếng Nhật có thứ tự giống với Trung Quốc, đợt này không truy cứu xem có liên quan hay không.",
+    "textHash": "867548c64998"
   },
   "營運長": {
     "gloss": "Giám đốc điều hành",
