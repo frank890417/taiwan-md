@@ -21,10 +21,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: '8bbc795791'
-sourceContentHash: 'sha256:e3a69cb47c1a8036'
-sourceBodyHash: 'sha256:9bc4997f79b02b1f'
-translatedAt: '2026-12-12T20:19:27+08:00'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:719a886d81b18943'
+sourceBodyHash: 'sha256:1e71abc48690e198'
+translatedAt: '2026-12-13T15:42:51.045992+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Năm 1874, với lý do thuyền dân Ryukyu bị hại, Nhật Bản đã cử Saigo Tsugumichi (Tây Hương Tòng Đạo) dẫn quân đổ bộ vào Đài Loan. Cuộc xung đột đạt đến đỉnh điểm tại chiến trường cổ Shimen, cuối cùng kết thúc bằng việc triều đình nhà Thanh phải chi trả 50 vạn lạng bạc trắng và thừa nhận "nghĩa cử bảo vệ dân" của Nhật Bản. Sự kiện này đã chấm dứt tình trạng trung thành kép của Ryukyu, thúc đẩy nhà Thanh thực hiện chính sách "Khai sơn phủ phiên" (mở núi bình định thổ dân), đưa Đài Loan chính thức bước lên võ đài quản trị cận đại hóa.
@@ -44,17 +44,17 @@ Ryukyu là phiên thuộc của nhà Thanh, Nhật Bản không có quyền can 
 Coi sự kiện là xung đột địa phương, muốn dập tắt để yên ổn | Coi sự kiện là cơ hội bành trướng đế quốc và xác lập lãnh thổ
 ```
 
-## Trận Shimen: Sự kháng cự cuối cùng của cha con Aluku
+## Trận Thạch Môn: Cuộc kháng cự cuối cùng của cha con Aluku
 
-Ngày 22 tháng 5 năm 1874, khói lửa bùng lên tại hẻm núi Shimen (macacukes). Địa hình nơi đây vô cùng hiểm trở với hai bên là vách đá dựng đứng, tạo thành một cửa ngõ tự nhiên. Thủ lĩnh bộ lạc Mudan là Aluku (A Lộc Cổ) cùng con trai là A-luk (A Lục) đã dẫn dắt tộc nhân, dựa vào ưu thế địa hình và súng hỏa mai để tiến hành cuộc huyết chiến với quân Nhật được trang bị vũ khí cận đại[^6]. Mặc dù thổ dân vô cùng dũng cảm và thiện chiến, nhưng trước pháo sơn của quân Nhật và ưu thế về số lượng, hẻm núi Shimen cuối cùng đã thất thủ, cha con Aluku đều tử trận[^6].
+Ngày 22 tháng 5 năm 1874, ngọn lửa chiến tranh đã bùng lên tại hẻm núi Thạch Môn (macacukes). Nơi đây có địa hình hiểm trở với những vách đá dựng đứng hai bên, tạo thành một cửa ngõ tự nhiên. Thủ lĩnh bộ lạc Mudan là Aluku cùng con trai A-luk (A-luk) đã dẫn dắt tộc nhân, tận dụng ưu thế địa hình và súng hỏa mai để tiến hành cuộc huyết chiến chống lại quân đội Nhật Bản vốn được trang bị vũ khí hiện đại[^6]. Mặc dù người bản địa vô cùng dũng mãnh và thiện chiến, nhưng trước sức mạnh của pháo núi và ưu thế về số lượng của quân Nhật, hẻm núi Thạch Môn cuối cùng đã thất thủ, cha con Aluku đều tử trận[^6].
 
-Dù giành chiến thắng về mặt quân sự, quân Nhật lại vấp phải một kẻ thù đáng sợ hơn trong cái nóng gay gắt và rừng rậm ở miền nam Đài Loan: bệnh sốt rét. Dữ liệu cho thấy, số binh sĩ Nhật Bản tử vong vì bệnh tật trong thời gian ở Đài Loan vượt xa thương vong do chiến đấu[^1][^10].
+Dù giành chiến thắng về mặt quân sự, nhưng quân đội Nhật Bản lại phải đối mặt với một kẻ thù đáng sợ hơn giữa cái nóng gay gắt và rừng rậm ở miền nam Đài Loan: bệnh sốt rét. Các số liệu cho thấy, số binh sĩ Nhật Bản tử vong do bệnh tật trong thời gian ở Đài Loan vượt xa số người thương vong do chiến đấu[^1][^10].
 
 ```tw-stat
-12 người | Số quân Nhật tử trận | Chỉ chiếm một số rất nhỏ
-561 người | Số quân Nhật chết vì bệnh | Nhiệt bệnh trở thành mối đe dọa lớn nhất đối với quân Nhật
+12 người | Số binh sĩ Nhật tử trận | Chỉ chiếm một số lượng rất nhỏ
+561 người | Số binh sĩ Nhật chết vì bệnh | Bệnh nhiệt đới trở thành mối đe dọa lớn nhất đối với quân Nhật
 Khoảng 20.000 lượt | Số lượt mắc bệnh | Trung bình mỗi người mắc bệnh 2-3 lần
-Nguồn: Số lượng tử trận và chết vì bệnh dựa trên thống kê của Cục Tu Sử thuộc Viện Chính Ngạch Nhật Bản (trích dẫn từ Wikipedia "Sự kiện Mudan"); số lượt mắc bệnh theo Thư viện Đại học Feng Chia, 2024
+Nguồn: Số lượng tử trận và tử vong do bệnh tật theo thống kê của Cục Tu sử thuộc Viện Chính viện Nhật Bản (trích dẫn từ Wikipedia 〈Sự kiện Mudan〉); số lượt mắc bệnh theo Thư viện Đại học Feng Chia, 2024
 ```
 
 ## Thương thuyết ngoại giao: "Nghĩa cử bảo vệ dân" đổi lấy 50 vạn lạng bạc trắng
@@ -97,9 +97,10 @@ Ngày nay bước vào chiến trường cổ Shimen, hẻm núi vẫn hiểm tr
 
 ## Đọc thêm
 
-- [Sự kiện tàu La Phát và Trác Kỳ Đốc](/vi/history/rover-incident-and-tauketok) — Một vụ tai nạn hàng hải và xung đột chủ quyền khác
-- [Thời kỳ Thanh trị](/vi/history/qing-dynasty-rule) — Bước ngoặt quản trị trước và sau chính sách Khai sơn phủ phiên
-- [Charles Le Gendre](/vi/people/charles-le-gendre) — Cố vấn người Mỹ đứng sau sự kiện
+- [Sự kiện tàu Lofa và Trác Khởi Đốc (Zhuo Qidu)](/vi/history/rover-incident-and-tauketok) — Một vụ đắm tàu và xung đột chủ quyền khác
+- [Thời kỳ nhà Thanh cai trị](/vi/history/qing-dynasty-rule) — Bước ngoặt quản lý trước và sau chính sách "Khai sơn phủ phiên"
+- [L. M. J. Shaw (Lý Tiên Đắc)](/vi/people/charles-le-gendre) — Cố vấn người Mỹ đứng sau sự kiện
+- [Chính sách Khai sơn phủ phiên](/history/開山撫番) — Phản ứng của các bộ lạc thổ dân trước việc triều đình nhà Thanh mở đường tiến vào vùng núi phía sau và bãi bỏ lệnh cấm vượt biển, lên núi sau sự kiện này
 
 ## Tài liệu tham khảo
 

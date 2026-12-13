@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/林義雄.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:41769610b3ca612a'
+sourceCommitSha: '44ca610c3e'
+sourceContentHash: 'sha256:e72c3fe832ee4079'
 sourceBodyHash: 'sha256:d277949bee5011bb'
-translatedAt: '2026-11-04T23:14:33.826786+00:00'
+translatedAt: '2026-12-13T16:16:46.167802+00:00'
 ---
 
 # Lâm Nghĩa Hùng: Từ Nghị viên tỉnh Đài Loan đến Biểu tượng đạo đức của phong trào phản hạt nhân
@@ -93,5 +93,6 @@ Lâm Nghĩa Hùng là một tín đồ sùng đạo của Hội Thánh Lão Lâm
 
 ## Đọc thêm
 
-- [Quỹ Giáo dục Từ Lâm](https://www.tzlin.org.tw/) — Trang web chính thức của tổ chức giáo dục công dân do Lâm Nghĩa Hùng sáng lập
-- [Thích Minh Đức](/vi/people/shih-ming-te) — Đồng bị cáo trong Sự kiện Bỉ Lệ Đảo, nhân vật quan trọng của phong trào ngoài đảng
+- [Quỹ Giáo dục Từ Lâm](https://www.tzlin.org.tw/) — Trang web chính thức của tổ chức giáo dục công dân do Lâm Nghĩa Hùng sáng lập.
+- [Thi Minh Đức (Shi Ming-te)](/vi/people/shih-ming-te) — Một nhân vật quan trọng trong phong trào Đảng Ngoại, cũng là bị cáo trong Sự kiện Mỹ Lệ Đảo.
+- [Vụ án máu tại nhà họ Lâm](/vi/history/lin-family-massacre) — Bài viết chuyên sâu về điều tra và hồ sơ vụ án sát hại người thân vào ngày 28 tháng 2 năm 1980.
