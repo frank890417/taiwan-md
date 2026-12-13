@@ -26,10 +26,10 @@ imageCredit: '佚名 / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Chiang_Wei-shui_photo.jpg'
 translatedFrom: 'People/蔣渭水.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:01b765cf1533e92c'
-sourceBodyHash: 'sha256:70dc8164d3983fc6'
-translatedAt: '2026-09-21T21:38:54+08:00'
+sourceCommitSha: 'c113a268a9'
+sourceContentHash: 'sha256:fe4a27768208a776'
+sourceBodyHash: 'sha256:27acf02a18588fce'
+translatedAt: '2026-12-13T17:22:30+00:00'
 ---
 
 > **30 Second Overview:**
@@ -77,9 +77,11 @@ After reading his story, we might ask ourselves: does Taiwan still suffer from s
 
 **Further Reading**
 
-- [Lai Hwa](賴和) — Father of New Literature in Taiwan during the same period, also a cultural enlightenment pioneer alongside Chiang Wei-shiu
+- [Lai Ho](/en/people/lai-ho-father-of-taiwanese-literature) — A pioneer of Taiwanese New Literature and a contemporary of Chiang Wei-shiu in the cultural enlightenment movement
 - [Social Movements in Japanese Colonial Period Taiwan](/en/history/social-movements-during-japanese-rule) — The overall movement context in which Chiang Wei-shiu operated
-- [Taiwan People's Party](台灣民眾黨) — The first legal political party founded by Chiang Wei-shiu
+- [Taiwanese People's Party (1927, in Chinese)](/history/臺灣民眾黨（1927年）) — Chiang Wei-shiu helped found this party in 1927 under Japanese rule. The colonial government banned it in 1931. It was a separate organization from the party established in 2019.
+- [Taiwan Cultural Association (in Chinese)](/history/臺灣文化協會) — The cultural organization where Chiang served as executive director
+- [Awakening Taiwan's Soul (in Chinese)](/history/喚醒台灣人的靈魂) — How people articulated a Taiwanese identity in the decade following the _Clinical Lectures_, and whose voices were left out
 
 ---
 
