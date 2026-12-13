@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T02:42:11+08:00",
-    "zhCommitHead": "c3e2f60f59",
+    "lastUpdated": "2026-12-14T02:48:37+08:00",
+    "zhCommitHead": "1850dc2d69",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1302,
-        "fresh": 1204,
+        "fresh": 1205,
         "stale": 30,
         "metadata_stale": 13,
-        "missing": 55,
+        "missing": 54,
         "orphan": 0
       },
       "ar": {
@@ -30832,8 +30832,8 @@
           "sourceContentHash": "sha256:712349c439e19c5e",
           "sourceBodyHash": "sha256:c9bd2279625f6cd9",
           "translatedAt": "2026-12-13T16:37:13.412980+00:00",
-          "translationLastCommit": "0aad99a7",
-          "translationLastModified": "2026-10-04T04:48:16+08:00",
+          "translationLastCommit": "1850dc2d",
+          "translationLastModified": "2026-12-14T02:42:11+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 59839,
@@ -108776,8 +108776,8 @@
           "sourceContentHash": "sha256:3056eaaa0d60e8a2",
           "sourceBodyHash": "sha256:5065f15ff3fa4b2b",
           "translatedAt": "2026-12-14T01:07:40+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1850dc2d",
+          "translationLastModified": "2026-12-14T02:42:11+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 38603,
@@ -212168,11 +212168,11 @@
           "sourceContentHash": "sha256:7c2711681f529783",
           "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
           "translatedAt": "2026-12-14T01:07:40+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1850dc2d",
+          "translationLastModified": "2026-12-14T02:42:11+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 46031,
+          "bytes": 46035,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -212248,7 +212248,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/taiwan-migration-ban.md",
+          "translatedFrom": "History/渡臺禁令.md",
+          "sourceCommitSha": "71385c8320",
+          "sourceContentHash": "sha256:7c2711681f529783",
+          "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
+          "translatedAt": "2026-12-14T01:07:56+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 83262,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
