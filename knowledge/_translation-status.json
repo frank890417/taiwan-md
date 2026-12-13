@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T06:47:38+08:00",
-    "zhCommitHead": "e3e95d43ba",
+    "lastUpdated": "2026-12-14T07:02:59+08:00",
+    "zhCommitHead": "2060cc463d",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1302,
-        "fresh": 1223,
+        "fresh": 1224,
         "stale": 22,
         "metadata_stale": 12,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       },
       "ja": {
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1302,
-        "fresh": 1220,
+        "fresh": 1221,
         "stale": 25,
         "metadata_stale": 11,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       },
       "es": {
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1302,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 23,
         "metadata_stale": 8,
-        "missing": 50,
+        "missing": 49,
         "orphan": 0
       },
       "de": {
         "total_zh": 1302,
-        "fresh": 1173,
+        "fresh": 1174,
         "stale": 42,
         "metadata_stale": 41,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       }
     },
@@ -127981,13 +127981,39 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/chen-chi-li.md",
+          "translatedFrom": "People/陳啟禮.md",
+          "sourceCommitSha": "030bfa189b",
+          "sourceContentHash": "sha256:7c472b2a166b2c56",
+          "sourceBodyHash": "sha256:a3fe8eaabe8c6a5b",
+          "translatedAt": "2026-12-14T01:07:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 31366,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/chen-chi-li.md",
+          "translatedFrom": "People/陳啟禮.md",
+          "sourceCommitSha": "030bfa189b",
+          "sourceContentHash": "sha256:7c472b2a166b2c56",
+          "sourceBodyHash": "sha256:a3fe8eaabe8c6a5b",
+          "translatedAt": "2026-12-14T01:07:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 35093,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -207081,8 +207107,8 @@
           "sourceContentHash": "sha256:c52e676d7dc76fa1",
           "sourceBodyHash": "sha256:c8a7d007886b7534",
           "translatedAt": "2026-12-14T01:07:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2060cc46",
+          "translationLastModified": "2026-12-14T06:47:38+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 42232,
@@ -248401,8 +248427,8 @@
           "sourceContentHash": "sha256:1637980baa911283",
           "sourceBodyHash": "sha256:9c2e3cb4b511c442",
           "translatedAt": "2026-12-14T01:07:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2060cc46",
+          "translationLastModified": "2026-12-14T06:47:38+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 36553,
@@ -248481,10 +248507,36 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Culture/pe-oe-ji.md",
+          "translatedFrom": "Culture/白話字.md",
+          "sourceCommitSha": "8fb9bce086",
+          "sourceContentHash": "sha256:1637980baa911283",
+          "sourceBodyHash": "sha256:9c2e3cb4b511c442",
+          "translatedAt": "2026-12-14T01:08:00+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 54675,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Culture/pe-oe-ji.md",
+          "translatedFrom": "Culture/白話字.md",
+          "sourceCommitSha": "8fb9bce086",
+          "sourceContentHash": "sha256:1637980baa911283",
+          "sourceBodyHash": "sha256:9c2e3cb4b511c442",
+          "translatedAt": "2026-12-14T01:08:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 37255,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
