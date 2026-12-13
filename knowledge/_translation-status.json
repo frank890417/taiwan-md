@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T21:21:06+08:00",
-    "zhCommitHead": "9599f545af",
+    "lastUpdated": "2026-12-13T21:29:37+08:00",
+    "zhCommitHead": "122f1bf590",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -52,26 +52,26 @@
       },
       "fr": {
         "total_zh": 1279,
-        "fresh": 1220,
-        "stale": 19,
+        "fresh": 1221,
+        "stale": 18,
         "metadata_stale": 12,
         "missing": 28,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1279,
-        "fresh": 1210,
+        "fresh": 1211,
         "stale": 28,
         "metadata_stale": 7,
-        "missing": 34,
+        "missing": 33,
         "orphan": 0
       },
       "id": {
         "total_zh": 1279,
-        "fresh": 1210,
+        "fresh": 1211,
         "stale": 23,
         "metadata_stale": 15,
-        "missing": 31,
+        "missing": 30,
         "orphan": 0
       },
       "pt": {
@@ -41495,8 +41495,8 @@
           "sourceContentHash": "sha256:7d9e3ed7bc5b3423",
           "sourceBodyHash": "sha256:6adfd64fad6e1f30",
           "translatedAt": "2026-12-13T09:10:21+08:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "122f1bf5",
+          "translationLastModified": "2026-12-13T21:21:06+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 31252,
@@ -105221,20 +105221,18 @@
         "fr": {
           "path": "fr/Politics/2026-taipei-mayoral-election.md",
           "translatedFrom": "Politics/2026 台北市長選舉.md",
-          "sourceCommitSha": "2f70fdfc99",
-          "sourceContentHash": "sha256:0a2e9d34ed77d047",
-          "sourceBodyHash": "sha256:638fdd68f8ea4f60",
-          "translatedAt": "2026-12-03T20:05:14+08:00",
+          "sourceCommitSha": "585ff6641f",
+          "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
+          "sourceBodyHash": "sha256:e251eb6f5210e07d",
+          "translatedAt": "2026-12-13T13:21:37.385523+00:00",
           "translationLastCommit": "88a699f1",
           "translationLastModified": "2026-12-04T04:10:02+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 13558,
+          "bytes": 13818,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Politics/2026-taipei-mayoral-election.md",
@@ -108284,8 +108282,8 @@
           "sourceContentHash": "sha256:a2d069ec171ef464",
           "sourceBodyHash": "sha256:627004db2abdcee3",
           "translatedAt": "2026-12-13T09:10:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "122f1bf5",
+          "translationLastModified": "2026-12-13T21:21:06+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 32237,
@@ -114172,8 +114170,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-13T09:10:21+08:00",
-          "translationLastCommit": "c719df83",
-          "translationLastModified": "2026-12-12T06:26:41+08:00",
+          "translationLastCommit": "122f1bf5",
+          "translationLastModified": "2026-12-13T21:21:06+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 31146,
@@ -143198,8 +143196,8 @@
           "sourceContentHash": "sha256:fb78ab971b25b2b5",
           "sourceBodyHash": "sha256:7ed306649a0d3c1b",
           "translatedAt": "2026-12-13T12:27:51.582740+00:00",
-          "translationLastCommit": "1bbf9a1d",
-          "translationLastModified": "2026-11-19T00:00:25+08:00",
+          "translationLastCommit": "122f1bf5",
+          "translationLastModified": "2026-12-13T21:21:06+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 32861,
@@ -171071,7 +171069,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/liao-kuo-hsiang.md",
+          "translatedFrom": "People/廖國翔.md",
+          "sourceCommitSha": "d7f9bda00f",
+          "sourceContentHash": "sha256:b04bd8bea8386b9a",
+          "sourceBodyHash": "sha256:f4dbfb8cf2da8921",
+          "translatedAt": "2026-12-13T09:10:14+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 7,
+          "bytes": 15943,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -206642,8 +206653,8 @@
           "sourceContentHash": "sha256:ec357434d2ab4833",
           "sourceBodyHash": "sha256:9729ff78cf054225",
           "translatedAt": "2026-12-13T09:10:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "122f1bf5",
+          "translationLastModified": "2026-12-13T21:21:06+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 32488,
@@ -216748,7 +216759,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Geography/wuri.md",
+          "translatedFrom": "Geography/烏日.md",
+          "sourceCommitSha": "f2c6202f1b",
+          "sourceContentHash": "sha256:67c8ac0f62b697cc",
+          "sourceBodyHash": "sha256:f6a636888c132b54",
+          "translatedAt": "2026-12-13T09:10:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 29087,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Geography/wuri.md",
