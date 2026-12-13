@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '所有得票與投票率以中選會計票頁與中央社引述的北市選委會統計為準；2022 年 67.7%、2018 年 65.97%、2014 年 70.46% 為中央社報導的比較值；12 個行政區的得票率採風傳媒依中選會資料的整理，未自行計算；沈伯洋「民進黨史上第二高票」與文山、內湖、中山等區的比較採中央社選後分析。'
   whos_pushing_back: '認為地方選舉不該用全國政治框架解讀的讀者；認為投票率上升必然代表某一方動員成功的讀者；以及認為行政區得票率分析會掩蓋里級差異的讀者。'
 translatedFrom: 'Politics/2026 台北市長選舉.md'
-sourceCommitSha: '2f70fdfc99'
-sourceContentHash: 'sha256:0a2e9d34ed77d047'
-sourceBodyHash: 'sha256:638fdd68f8ea4f60'
-translatedAt: '2026-12-03T20:05:12+08:00'
+sourceCommitSha: '585ff6641f'
+sourceContentHash: 'sha256:5ee08ef5ece0c6f2'
+sourceBodyHash: 'sha256:e251eb6f5210e07d'
+translatedAt: '2026-12-13T12:20:08.967688+00:00'
 ---
 
 El 28 de noviembre de 2026, la participación en las elecciones a la alcaldía de Taipéi fue del 72,14 %.[^2]
@@ -96,19 +96,20 @@ El referéndum nacional n.º 22 celebrado el mismo día en Taipéi tuvo un censo
 
 En cuanto a la elección de concejales, 61 escaños: Kuomintang (KMT) 28, DPP 23, Partido Popular de Taiwán (TPP) 6, independientes 2, Partido Socialdemócrata y Nuevo Partido 1 cada uno; participación en la elección de concejales: 72,12 %.[^2]
 
-## Cómo leer este resultado
+## Cómo interpretar este resultado
 
-La primera advertencia: porcentaje de votos y escaños son cosas distintas. La alcaldía tiene un solo escaño; la diferencia entre el 53,74 % y el 45,69 % se traduce a nivel de distrito en un 10 a 2; pero a nivel de barrio la distancia entre ambos puede ser de solo unas decenas de votos.[^3]
+La primera advertencia es que el porcentaje de votos y el número de escaños son dos cosas distintas. En la elección de la alcaldía solo hay un cargo; una diferencia entre el 53,74 % y el 45,69 % puede traducirse en una ventaja de 10 frente a 2 a nivel de distrito, pero a nivel de barrio (li), la diferencia entre ambos podría ser de apenas unas decenas de votos. [^3]
 
-Segunda advertencia: el significado de «segunda votación más alta». El 45,69 % no superó el 45,91 % de Chen Shui-bian en 1998, pero ya devuelve la votación del DPP en la alcaldía de Taipéi a ese rango.[^4]
+La segunda advertencia es el significado del «segundo voto más votado». El 45,69 % no superó el 45,91 % de Chen Shui-bian en 1998, pero ha vuelto a situar los votos del DPP en las elecciones a la alcaldía de Taipéi en ese mismo rango. [^4]
 
-Tercera advertencia: la participación. El 72,14 % es el máximo de las últimas cuatro convocatorias; de dónde salieron esos votos adicionales, si volverán a salir en la próxima cita, los datos actuales aún no lo responden.[^2]
+La tercera advertencia es la participación. El 72,14 % es la más alta de las últimas cuatro elecciones; los datos actuales aún no pueden responder de qué tipo de votantes provienen estos votos adicionales ni si volverán a acudir a las urnas la próxima vez. [^2]
 
 **Lecturas complementarias**:
 
-- [Chiang Wan-an](/es/people/chiang-wan-an) — El alcalde reelecto y su balance municipal de cuatro años
-- [Shen Po-yang](/es/people/puma-shen) — Investigador de la guerra cognitiva china, su 45,69 % en su primera elección local
-- [Elecciones nueve en uno 2026](/politics/2026 九合一選舉) — Panorama completo de estas elecciones locales
+- [Chiang Wan-an](/es/people/chiang-wan-an) — El alcalde reelecto y su lista de gestión municipal durante cuatro años
+- [Shen Po-yang](/es/people/puma-shen) — Académico que investiga la guerra cognitiva de China; un 45,69 % en su primera elección local
+- [Corriente oceánica (Yangliu)](/es/politics/puma-shen-wave) — El fenómeno electoral de los partidarios de Shen Po-yang: de ser una burla a convertirse en una marca, y la brecha entre el ruido mediático y los votos
+- [Elecciones locales 2026](/politics/2026 九合一選舉) — El panorama completo de estas elecciones locales
 
 ## Referencias
 

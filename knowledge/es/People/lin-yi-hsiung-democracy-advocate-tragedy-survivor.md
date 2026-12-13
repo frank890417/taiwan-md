@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/林義雄.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:41769610b3ca612a'
+sourceCommitSha: '44ca610c3e'
+sourceContentHash: 'sha256:e72c3fe832ee4079'
 sourceBodyHash: 'sha256:d277949bee5011bb'
-translatedAt: '2026-11-05T00:01:48.177877+00:00'
+translatedAt: '2026-12-13T12:35:38.662326+00:00'
 ---
 
 # Lin Yih-hsiung: De legislador provincial a símbolo moral contra el cuarto reactor nuclear
@@ -93,5 +93,6 @@ Las evaluaciones sobre su figura siguen divididas: sus partidarios lo ven como u
 
 ## Lecturas adicionales
 
-- [Fundación educativa Cilin](https://www.tzlin.org.tw/) — sitio oficial de la organización de educación cívica fundada por Lin Yih-hsiung
-- 施明德 (zh only) — también acusado en el incidente de Beautiful Island, figura importante del movimiento fuera del partido
+- [Fundación Educativa Cilin](https://www.tzlin.org.tw/) — Sitio web oficial de la organización de educación ciudadana fundada por Lin Yi-hsiung.
+- [Shi Ming-te](/es/people/shih-ming-te) — También acusado en el Incidente de Formosa y figura clave del movimiento _Dangwai_.
+- [Caso de la masacre en la residencia Lin](/es/history/lin-family-massacre) — Artículo especial con la investigación y los archivos sobre el asesinato de su familia el 28 de febrero de 1980.
