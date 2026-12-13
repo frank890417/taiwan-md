@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/林義雄.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:41769610b3ca612a'
+sourceCommitSha: '44ca610c3e'
+sourceContentHash: 'sha256:e72c3fe832ee4079'
 sourceBodyHash: 'sha256:d277949bee5011bb'
-translatedAt: '2026-11-19T09:48:48.346284+00:00'
+translatedAt: '2026-12-13T13:41:21.633298+00:00'
 ---
 
 # Lin Yi-hsiung : du conseiller provincial taïwanais au symbole moral du mouvement antinucléaire
@@ -91,7 +91,8 @@ Les jugements sur sa personne restent partagés : ses partisans le considèrent 
 
 [^7]: [Documents historiques sur le mouvement anti-nucléaire — Green Citizen Action League](https://gcaa.org.tw/) — Contexte historique du mouvement anti-nucléaire à Taïwan et enregistrement du rôle de Lin Yi-hsiung.
 
-## Pour aller plus loin
+## Lectures complémentaires
 
-- [Fondation Tzulin pour l'éducation civique](https://www.tzlin.org.tw/) — Site officiel de l'organisation d'éducation civique fondée par Lin Yi-hsiung
-- [Shi Ming-te](/fr/people/shih-ming-te/) — Codélinquent lors de l'incident de Kaohsiung, figure majeure du mouvement dissident
+- [Fondation éducative Ci-Lin](https://www.tzlin.org.tw/) — Site officiel de l'organisation d'éducation civique fondée par Lin Yi-hsiung
+- [Shih Ming-teh](/fr/people/shih-ming-te) — Également accusé dans l'affaire de Formose, figure importante du mouvement dangwai
+- [Affaire du meurtre de la résidence Lin](/fr/history/lin-family-massacre) — Enquête et article d'archives sur l'assassinat de sa famille le 28 février 1980

@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '所有得票與投票率以中選會計票頁與中央社引述的北市選委會統計為準；2022 年 67.7%、2018 年 65.97%、2014 年 70.46% 為中央社報導的比較值；12 個行政區的得票率採風傳媒依中選會資料的整理，未自行計算；沈伯洋「民進黨史上第二高票」與文山、內湖、中山等區的比較採中央社選後分析。'
   whos_pushing_back: '認為地方選舉不該用全國政治框架解讀的讀者；認為投票率上升必然代表某一方動員成功的讀者；以及認為行政區得票率分析會掩蓋里級差異的讀者。'
 translatedFrom: 'Politics/2026 台北市長選舉.md'
-sourceCommitSha: '2f70fdfc99'
-sourceContentHash: 'sha256:0a2e9d34ed77d047'
-sourceBodyHash: 'sha256:638fdd68f8ea4f60'
-translatedAt: '2026-12-03T20:05:14+08:00'
+sourceCommitSha: '585ff6641f'
+sourceContentHash: 'sha256:5ee08ef5ece0c6f2'
+sourceBodyHash: 'sha256:e251eb6f5210e07d'
+translatedAt: '2026-12-13T13:21:37.385523+00:00'
 ---
 
 Le 28 novembre 2026, le taux de participation à l'élection du maire de Taipei s'est élevé à 72,14 %. [^2]
@@ -98,17 +98,18 @@ Concernant l'élection des conseillers municipaux, sur 61 sièges à pourvoir, l
 
 ## Comment interpréter ces résultats
 
-Un premier rappel : le pourcentage de voix et le nombre de sièges sont deux choses distinctes. L'élection du maire ne comporte qu'un seul siège ; l'écart entre 53,74 % et 45,69 % se traduit par un score de 10 contre 2 au niveau des districts, mais au niveau des quartiers (_li_), l'écart entre les deux candidats n'est peut-être que de quelques dizaines de voix. [^3]
+Le premier rappel est que le taux de voix et le nombre de sièges sont deux choses distinctes. L'élection du maire ne comporte qu'un seul siège ; l'écart entre 53,74 % et 45,69 % se traduit par un score de 10 contre 2 au niveau des districts, mais au niveau des quartiers (_lǐ_), l'écart entre les deux candidats n'est peut-être que de quelques dizaines de voix. [^3]
 
-Un deuxième point concerne la signification du « deuxième score le plus élevé ». Bien que les 45,69 % n'aient pas battu les 45,91 % de Chen Shui-bian en 1998, ils ont permis au DPP de ramener son niveau de représentativité dans l'élection du maire de Taipei vers cette zone historique. [^4]
+Le deuxième rappel concerne la signification du « deuxième score le plus élevé ». Bien que les 45,69 % n'aient pas battu le record de 45,91 % établi par Chen Shui-bian en 1998, cela ramène le score du DPP (Parti démocratique progressiste) dans cette même fourchette lors des élections à la mairie de Taipei. [^4]
 
-Un troisième point concerne le taux de participation. Les 72,14 % sont les plus élevés des quatre derniers mandats ; les données actuelles ne permettent pas encore de savoir quels types d'électeurs ont constitué ce surplus de voix et s'ils reviendront voter lors du prochain scrutin. [^2]
+Le troisième rappel concerne le taux de participation. Avec 72,14 %, il s'agit du niveau le plus élevé des quatre derniers scrutins ; les données actuelles ne permettent pas encore de savoir quels types d'électeurs ont constitué ce surplus de votes, ni s'ils reviendront voter lors du prochain scrutin. [^2]
 
 **Lectures complémentaires** :
 
-- [Chiang Wan-an](/fr/people/chiang-wan-an) — Le maire réélu, et son bilan municipal de quatre ans
-- [Shen Po-yang](/fr/people/puma-shen) — Chercheur sur la guerre cognitive chinoise, 45,69 % lors de sa première élection locale
-- [Élections locales 2026](/politics/2026 九合一選舉) — Panorama complet de ces élections locales
+- [Chiang Wan-an](/fr/people/chiang-wan-an) — Le maire réélu, et la liste de ses quatre années de gestion municipale
+- [Shen Po-yang](/fr/people/puma-shen) — Chercheur sur la guerre cognitive chinoise, avec 45,69 % lors de sa première élection locale
+- [Courant océanique](/politics/洋流) — Le phénomène électoral des partisans de Shen Po-yang : d'une moquerie devenue une marque, entre influence médiatique et écart de voix
+- [Élections locales de 2026](/politics/2026 九合一選舉) — Vue d'ensemble de ces élections locales
 
 ## Références
 
