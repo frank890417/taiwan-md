@@ -123,7 +123,7 @@ About six months later, on August 5, 1931, Chiang died of typhoid fever[^1] at a
 
 ```tw-timeline
 1927-01 | Cultural Association splits | Former officers leave to form separate political organizations
-1927-05-29 | First party founded as 臺灣民黨 | Banned by the Governor-General's Office five days later
+1927-05-29 | Precursor party formed (臺灣民黨) | Banned by the Governor-General's Office five days later
 1927-07-10 | Taiwanese People's Party founded | 62 attend the meeting at Juyinglou, Taichung
 1928-02 | Taiwan Federation of Labor founded | 29 groups join; Peng Huaying resigns as party leader that year
 1929-10 | Third congress adopts a leftward declaration | The party calls for joining an international liberation front
