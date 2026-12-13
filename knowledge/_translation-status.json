@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T13:54:42+08:00",
-    "zhCommitHead": "06e3c143d7",
+    "lastUpdated": "2026-12-13T14:09:17+08:00",
+    "zhCommitHead": "ee096da405",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -28,18 +28,18 @@
       },
       "ja": {
         "total_zh": 1279,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 16,
         "metadata_stale": 15,
-        "missing": 40,
+        "missing": 39,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1279,
-        "fresh": 1214,
+        "fresh": 1215,
         "stale": 20,
         "metadata_stale": 11,
-        "missing": 34,
+        "missing": 33,
         "orphan": 0
       },
       "es": {
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1279,
-        "fresh": 1205,
+        "fresh": 1207,
         "stale": 22,
         "metadata_stale": 14,
-        "missing": 38,
+        "missing": 36,
         "orphan": 0
       },
       "pt": {
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1279,
-        "fresh": 1210,
+        "fresh": 1211,
         "stale": 19,
         "metadata_stale": 8,
-        "missing": 42,
+        "missing": 41,
         "orphan": 0
       },
       "de": {
         "total_zh": 1279,
-        "fresh": 1166,
+        "fresh": 1167,
         "stale": 38,
         "metadata_stale": 41,
-        "missing": 34,
+        "missing": 33,
         "orphan": 0
       }
     },
@@ -70965,7 +70965,20 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Society/taiwanese-in-china.md",
+          "translatedFrom": "Society/台灣人在中國.md",
+          "sourceCommitSha": "f9c71970d5",
+          "sourceContentHash": "sha256:2e5c2038e2e3158f",
+          "sourceBodyHash": "sha256:c0635438c8b90856",
+          "translatedAt": "2026-12-13T05:41:31.146244+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 36299,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Society/taiwanese-in-china.md",
@@ -156522,7 +156535,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/xie-xuehong.md",
+          "translatedFrom": "People/謝雪紅.md",
+          "sourceCommitSha": "0ae316cd5c",
+          "sourceContentHash": "sha256:cee2c42a4bd8f587",
+          "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
+          "translatedAt": "2026-12-13T09:10:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 33663,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/xie-xuehong.md",
@@ -156614,7 +156640,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/xie-xuehong.md",
+          "translatedFrom": "People/謝雪紅.md",
+          "sourceCommitSha": "0ae316cd5c",
+          "sourceContentHash": "sha256:cee2c42a4bd8f587",
+          "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
+          "translatedAt": "2026-12-13T09:10:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 55942,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/xie-xuehong.md",
@@ -201915,8 +201954,8 @@
           "sourceContentHash": "sha256:bf115673c16a48d7",
           "sourceBodyHash": "sha256:bf822b082af3fdbb",
           "translatedAt": "2026-12-13T09:10:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ee096da4",
+          "translationLastModified": "2026-12-13T13:54:42+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 34665,
@@ -201960,7 +201999,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/white-shirt-army.md",
+          "translatedFrom": "History/白衫軍.md",
+          "sourceCommitSha": "e5f896661c",
+          "sourceContentHash": "sha256:bf115673c16a48d7",
+          "sourceBodyHash": "sha256:bf822b082af3fdbb",
+          "translatedAt": "2026-12-13T09:10:14+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 36045,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -204022,7 +204074,20 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/lin-family-massacre.md",
+          "translatedFrom": "History/林宅血案.md",
+          "sourceCommitSha": "95ac5c66af",
+          "sourceContentHash": "sha256:4b3e1da344dfdd72",
+          "sourceBodyHash": "sha256:193d31038ef7e7bf",
+          "translatedAt": "2026-12-13T09:10:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 33205,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/History/lin-family-massacre.md",
@@ -204075,7 +204140,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/lin-family-massacre.md",
+          "translatedFrom": "History/林宅血案.md",
+          "sourceCommitSha": "95ac5c66af",
+          "sourceContentHash": "sha256:4b3e1da344dfdd72",
+          "sourceBodyHash": "sha256:193d31038ef7e7bf",
+          "translatedAt": "2026-12-13T09:10:28+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 34594,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
