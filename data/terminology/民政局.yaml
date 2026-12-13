@@ -6,8 +6,16 @@ display:
   taiwan: 戶政事務所
   china: 民政局
 etymology:
-  origin: 台灣的民政局多用以管理自治選舉、宗教團體輔導，與中國民政局的業務並不同。
-notes: 來源：caris-events/invade (CC0)
+  origin: 結婚登記要去的地方。中國的婚姻登記機關是縣級人民政府民政部門（《婚姻登记条例》第二條），所以口語說「去民政局登記結婚」；台灣是雙方向戶政機關登記（民法第 982 條），大家說「去戶政事務所」。台灣也有民政局，是直轄市與縣市政府的局處，臺北市的各區戶政事務所就隸屬臺北市政府民政局，但辦結婚登記的地方是戶政事務所，日常不說「去民政局結婚」。
+usage:
+  example: 我們下禮拜去戶政事務所登記結婚。
+notes: |
+  2026-12-13 支語海巡（issue #2297）轉述小孩談結婚登記時說「民政局」。原條目寫「台灣的民政局多用以管理自治選舉、宗教團體輔導，與中國民政局的業務並不同」，查臺北市法規後更正：臺北市各區戶政事務所隸屬民政局，差別在「結婚登記去哪裡辦」這件事兩邊怎麼說。
+  誠信標註：只查了臺北市的組織規程，其他縣市戶政事務所的隸屬（民政局或民政處）沒有逐一確認。
 sources:
   - https://github.com/caris-events/invade
+  - https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=982（民法第 982 條：向戶政機關為結婚之登記）
+  - https://www.gov.cn/zhengce/zhengceku/202504/content_7017752.htm（《婚姻登记条例》第二條：县级人民政府民政部门）
+  - https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL001738（臺北市各區戶政事務所組織規程：戶政事務所隸屬民政局）
 added: 2026-03-30
+updated: 2026-12-13
