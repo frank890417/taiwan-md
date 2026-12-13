@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/林義雄.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:41769610b3ca612a'
+sourceCommitSha: '44ca610c3e'
+sourceContentHash: 'sha256:e72c3fe832ee4079'
 sourceBodyHash: 'sha256:d277949bee5011bb'
-translatedAt: '2026-11-07T10:50:09.834246+00:00'
+translatedAt: '2026-12-13T15:39:01.545899+00:00'
 ---
 
 # Lin Yi-hsiung: Dari Anggota Dewan Provinsi Taiwan hingga Simbol Moral Anti-Nuklir
@@ -93,5 +93,6 @@ Penilaian terhadapnya hingga hari ini terpecah: pendukung melihatnya sebagai sim
 
 ## Bacaan Lanjutan
 
-- [Dana Pendidikan Tzu Lin](https://www.tzlin.org.tw/) — Situs web resmi organisasi pendidikan warga negara yang didirikan Lin Yi-hsiung
-- [Shih Ming-te](/id/people/shih-ming-te/) — Sesama terdakwa dalam Peristiwa Formosa, tokoh penting gerakan luar-partai
+- [Yayasan Pendidikan Cilin](https://www.tzlin.org.tw/) — Situs resmi organisasi pendidikan warga yang didirikan oleh Lin Yi-hsiung.
+- [Shih Ming-teh](/id/people/shih-ming-te) — Sesama terdakwa dalam Insiden Kaohsiung dan tokoh penting dalam gerakan Partai Luar (Dangwai).
+- [Kasus Pembunuhan Keluarga Lin](/history/林宅血案) — Artikel investigasi dan arsip mengenai kasus pembunuhan anggota keluarga pada 28 Februari 1980.

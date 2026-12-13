@@ -34,10 +34,10 @@ relatedDiary: ['2026-07-16-171443-recall-workflow']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/大罷免.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:029c5b96b80df013'
-sourceBodyHash: 'sha256:695400871e5b12aa'
-translatedAt: '2026-11-03T21:09:04.629102+00:00'
+sourceCommitSha: '1320e282b2'
+sourceContentHash: 'sha256:1db55a2c28ebf482'
+sourceBodyHash: 'sha256:6b4cebae9f6d8862'
+translatedAt: '2026-12-13T16:43:08.550755+00:00'
 ---
 
 # Recall Besar: Gelombang Recall Terbesar dalam Sejarah di Mana Ke-33 Kasus Semuanya Gagal, Mengukur Setiap Skala Demokrasi Taiwan
@@ -229,21 +229,22 @@ Halaman keempat adalah interpretasi dari luar, di mana sebagian besar analisis i
 
 Tiga gelombang pemungutan suara, tiga puluh tiga kasus, tidak ada satu pun yang lolos.
 
-Jika dilihat dari hasil akhirnya, gelombang pencabutan mandat (_recall_) terbesar dalam sejarah Taiwan ini hampir nihil. Dalam sejarah konstitusional Taiwan, anggota legislatif yang berhasil dicabut mandatnya hingga hari ini hanya satu orang—Chen Po-wei pada tahun 2021[^45]. Jika diukur dari "berapa banyak orang yang berhasil dicabut mandatnya", batas ekstrem dari instrumen ini terlihat dengan sangat jelas.
+Jika dilihat dari hasil pertempuran, gelombang pencabutan mandat (_recall_) terbesar dalam sejarah Taiwan ini hampir kosong. Dalam sejarah konstitusional Taiwan, anggota legislatif yang berhasil dicabut mandatnya hingga hari ini hanya satu orang—Chen Po-wei pada tahun 2021[^45]. Jika dihitung berdasarkan "berapa banyak orang yang berhasil dicabut mandatnya", batas ekstrem dari instrumen ini terlihat dengan sangat jelas.
 
-Namun, pada film negatif yang sama, hal lain juga ikut terungkap. Tingkat partisipasi pemilih sebesar 55,83% pada malam 26 Juli merupakan rekor tertinggi dalam sejarah pencabutan mandat. Observasi dari Taiwan Democracy Lab menemukan bahwa kelompok pendukung _recall_ secara bertahap menyadari bahwa narasi "melawan Tiongkok demi melindungi Taiwan" terlalu jauh dari masyarakat umum. Oleh karena itu, mereka mengalihkan fokus dialog ke isu-isu kehidupan sehari-hari seperti subsidi sewa rumah, perawatan jangka panjang (_long-term care_), dan pendidikan, serta secara proaktif menjangkau orang-orang dari berbagai spektrum politik—sesuatu yang tidak lazim dalam medan perang pemilu sebelumnya[^46]. Ke mana arah generasi warga negara yang telah belajar berorganisasi sekaligus belajar berbicara dengan orang-orang yang berbeda posisi politik ini setelah gerakan mereka berakhir, hingga hari ini masih menjadi pertanyaan terbuka bagi _The Reporter_, dan tidak ada yang bisa memastikan jawabannya[^47].
+Namun, pada film negatif yang sama, hal lain juga ikut terungkap. Tingkat partisipasi pemilih sebesar 55,83% pada malam 26 Juli merupakan rekor tertinggi dalam sejarah pencabutan mandat. Observasi dari Taiwan Democracy Lab menemukan bahwa saat melakukan mobilisasi, kelompok pendukung _recall_ perlahan menyadari bahwa narasi "melawan Tiongkok demi melindungi Taiwan" terlalu jauh dari masyarakat umum. Oleh karena itu, mereka mengalihkan fokus dialog ke isu-isu kehidupan seperti subsidi sewa rumah, perawatan jangka panjang (_long-term care_), dan pendidikan, serta secara proaktif menjangkau orang-orang dari berbagai spektrum politik—sesuatu yang tidak lazim dalam medan perang pemilihan di masa lalu[^46]. Ke mana generasi warga negara yang telah belajar berorganisasi sekaligus belajar berbicara dengan orang-orang yang berbeda pandangan ini akan melangkah setelah gerakan ini berakhir, hingga hari ini _The Reporter_ masih menjadikannya sebagai topik observasi terbuka; tidak ada yang bisa menentukan jawaban pasti bagi mereka[^47].
 
-Penulis Taiwan Insight meminjam sebuah pepatah lama dari seratus tujuh puluh tahun yang lalu untuk merangkum perasaan yang kompleks tersebut. Pada tahun 1848, Presiden Amerika Serikat James K. Polk mendeskripsikan ekspansi wilayah setelah Perang Meksiko-Amerika dengan kalimat: "Everyone was glad with it, but no one was proud of it." (Semua orang merasa lega, tetapi tidak ada yang merasa bangga akan hal itu.) Penulis mengatakan bahwa kalimat ini juga berlaku bagi Taiwan saat ini[^48].
+Penulis Taiwan Insight meminjam sebuah pepatah lama dari seratus tujuh puluh tahun yang lalu untuk merangkum perasaan yang kompleks tersebut. Pada tahun 1848, Presiden Amerika Serikat James K. Polk mendeskripsikan ekspansi wilayah setelah Perang Meksiko-Amerika dengan kalimat: "Everyone was glad with it, but no one was proud of it." (Semua orang merasa lega, tetapi tidak ada yang merasa bangga akan hal itu.) Penulis mengatakan bahwa kalimat ini juga berlaku untuk Taiwan saat ini[^48].
 
-Di layar penghitungan suara pada larut malam, kata "tidak lolos" menyala satu demi satu. Keesokan harinya, tenda-tenda pengumpul tanda tangan dibongkar satu per satu. Yang tersisa adalah angka tingkat partisipasi pemilih yang mencetak rekor, dan satu generasi relawan yang untuk pertama kalinya belajar cara mengorganisir orang asing. Tiga puluh tiga kasus yang tidak lolos adalah hasil dari pengujian ini. Nilai sebenarnya dari pengujian ini terletak pada kemampuannya untuk mengukur begitu banyak hal sekaligus—energi mobilisasi, tingginya ambang batas, dan harga dari polarisasi. Apa yang berhasil diukur, pada akhirnya jauh lebih banyak daripada jumlah orang yang berhasil dicabut mandatnya.
+Di layar penghitungan suara pada larut malam, kata "tidak lolos" menyala satu demi satu. Keesokan harinya, tenda-tenda pengumpul tanda tangan dibongkar satu per satu. Yang tersisa adalah angka tingkat partisipasi pemilih yang memecahkan rekor, dan satu generasi sukarelawan yang untuk pertama kalinya belajar bagaimana mengorganisir orang asing. Tiga puluh tiga kasus yang tidak lolos adalah hasil dari pengujian ini. Nilai sebenarnya dari pengujian ini terletak pada kemampuannya untuk mengukur begitu banyak hal sekaligus—energi mobilisasi, tingginya ambang batas, dan biaya dari polarisasi. Apa yang berhasil diukur, pada akhirnya jauh lebih banyak daripada jumlah orang yang berhasil dicabut mandatnya.
 
 **Bacaan Lanjutan**:
 
-- [Pemilihan Umum Taiwan dan Politik Partai](/id/history/taiwan-elections-and-party-politics) — Dari insiden Zhongli hingga persaingan tiga partai, evolusi jangka panjang sistem pemilihan dan budaya pemungutan suara di Taiwan
+- [Pemilihan di Taiwan dan Politik Partai](/id/history/taiwan-elections-and-party-politics) — Dari insiden Zhongli hingga persaingan tiga partai, evolusi jangka panjang sistem pemilihan dan budaya pemungutan suara di Taiwan
 - [Demokratisasi](/id/history/taiwan-democratization-history) — Sebelum hak pencabutan mandat masuk ke dalam rutinitas konstitusional, perjalanan generasi tersebut dari era darurat militer menuju pemilihan langsung
 - [Transformasi Demokrasi Taiwan](/id/history/taiwan-democratization) — Bagaimana otoritarianisme selangkah demi selangkah mengembalikan kekuasaan kepada rakyat
 - [Gerakan Sosial dan Partisipasi Warga](/id/society/social-movements-and-civic-participation) — Dari gerakan Sunflower hingga Bluebird, silsilah mobilisasi generasi jalanan
-- [Lingkungan Politik dan Sistem Pemilihan Taiwan](/id/society/taiwan-political-landscape-and-electoral-system) — Kedalaman institusional dari sistem pemilihan umum dan desain ambang batas
+- [Lingkungan Politik dan Sistem Pemilihan Taiwan](/id/society/taiwan-political-landscape-and-electoral-system) — Kedalaman institusional dari sistem pemilihan dan desain ambang batas
+- [Sistem Pencabutan Mandat](/id/politics/recall-system) — Dari peristiwa 221 hingga perubahan undang-undang mengenai seperempat suara, jabatan yang tidak dapat dicabut mandatnya, serta penggunaan fotokopi kartu identitas; sejarah institusional dari hak pencabutan mandat itu sendiri
 
 ## Sumber Gambar
 

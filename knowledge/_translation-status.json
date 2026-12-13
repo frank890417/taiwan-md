@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T01:12:38+08:00",
-    "zhCommitHead": "20061b98d9",
+    "lastUpdated": "2026-12-14T01:12:46+08:00",
+    "zhCommitHead": "4f8c0bcd45",
     "totalZh": 1299,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1299,
-        "fresh": 1224,
+        "fresh": 1225,
         "stale": 15,
         "metadata_stale": 12,
-        "missing": 48,
+        "missing": 47,
         "orphan": 0
       },
       "ja": {
@@ -108688,7 +108688,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Politics/dangwai.md",
+          "translatedFrom": "Politics/黨外.md",
+          "sourceCommitSha": "8e792d0afc",
+          "sourceContentHash": "sha256:3056eaaa0d60e8a2",
+          "sourceBodyHash": "sha256:5065f15ff3fa4b2b",
+          "translatedAt": "2026-12-14T01:07:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 40235,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
