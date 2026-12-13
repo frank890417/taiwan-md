@@ -190,6 +190,7 @@ bash scripts/tools/refresh-data.sh
 | **12** | **validate-spore-data.py** (5 checks)                                                                           | (SSOT consistency gate)                                                                            |
 | **13** | **sync-spore-links.py**                                                                                         | (regen knowledge/\*.md sporeLinks from SSOT)                                                       |
 | 14     | generate-reports-index.py                                                                                       | reports/INDEX.md                                                                                   |
+| 週日   | law-citation-check.py --fetch（OBSERVER-QUEUE #158 A，2026-12-14 接上）                                         | .cache/law-db/（gitignored 法規索引，不產生 commit）                                               |
 
 **Removed in Phase 6 (2026-05-08)**: Old Step 4 `extract-spore-metrics.py` — narrative→struct workaround for SPORE-LOG 成效追蹤 (which itself is now demolished). 47 historical D+N data points migrated to `batch-historical-2026-05-08-migration.md` as canonical SSOT.
 

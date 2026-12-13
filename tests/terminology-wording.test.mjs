@@ -149,7 +149,9 @@ test('E 正在分歧 / F 同詞不同語感：原句不動，佐證與否無關'
       f.faqAnswer,
       '「消息」兩岸都用，但語感不同；台灣這邊比較常說「訊息」。',
     );
-    assert.equal(f.heroSubtitle, '在台灣，「消息」要說「訊息」。');
+    assert.equal(f.heroSubtitle, '「消息」兩岸都用，台灣比較常說「訊息」。');
+    assert.equal(f.seoLead, '「消息」兩岸都用，台灣比較常說「訊息」。');
+    assert.ok(!f.heroSubtitle.includes('要說'), 'F 類頁首不寫「要說」（#156）');
   }
 });
 
@@ -371,4 +373,45 @@ test('來源欄：網址後接全形括號說明時，連結只取網址（2026-
     null,
   );
   assert.equal(termSourceLink('google-sheets-crowdsource'), null);
+});
+
+test('termSeo：F 類（兩岸都用）標題不寫成「台灣用語是」（OBSERVER-QUEUE #156 A）', () => {
+  const w = termWording({
+    ...base,
+    china: '關注',
+    taiwanPrimary: '追蹤',
+    forkKey: 'F',
+    evidenced: true,
+  });
+  const lookup = termSeo({
+    china: '關注',
+    taiwanPrimary: '追蹤',
+    gloss: { gloss: '', zhuyin: '' },
+    seoLead: w.seoLead,
+    forkBlurb: '',
+    bucket: w.bucket,
+  });
+  assert.equal(
+    lookup.title,
+    '「關注」台灣怎麼說？兩岸都用，台灣比較常說「追蹤」',
+  );
+  assert.ok(
+    lookup.description.startsWith('「關注」兩岸都用，台灣比較常說「追蹤」。'),
+  );
+  const meaning = termSeo({
+    china: '關注',
+    taiwanPrimary: '追蹤',
+    gloss: { gloss: '「關注」：留意、重視。', zhuyin: '' },
+    seoLead: w.seoLead,
+    forkBlurb: '',
+    bucket: w.bucket,
+  });
+  assert.equal(meaning.title, '「關注」是什麼意思？台灣比較常說「追蹤」');
+  for (const s of [
+    lookup.title,
+    lookup.description,
+    meaning.title,
+    meaning.description,
+  ])
+    assert.ok(!s.includes('要說'), s);
 });

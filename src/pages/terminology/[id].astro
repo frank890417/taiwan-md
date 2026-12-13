@@ -344,6 +344,7 @@ const seo = termSeo({
   }),
   seoLead: wording.seoLead,
   forkBlurb: showFork && forkBlurb ? forkBlurb : '',
+  bucket: wording.bucket,
 });
 const seoTitle = seo.title;
 const seoDesc = seo.description;
@@ -445,7 +446,11 @@ const faqLD = {
         <Fragment slot="eyebrow">用語保存計畫 ・ 兩岸用語對照</Fragment>
         <Fragment slot="title">
           <span class="block text-[0.6em] font-normal opacity-70">
-            中國說「{p.chinaRaw}」，台灣說
+            {
+              wording.bucket === 'same-word'
+                ? `「${p.chinaRaw}」兩岸都用，台灣比較常說`
+                : `中國說「${p.chinaRaw}」，台灣說`
+            }
           </span>
           {taiwanPrimary}
         </Fragment>

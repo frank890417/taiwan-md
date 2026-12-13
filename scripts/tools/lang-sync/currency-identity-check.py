@@ -28,6 +28,12 @@ yuan / юань / يوان 就是人民幣。同一個下午已經是第三次�
 用法：
     python3 currency-identity-check.py <譯文...>   # exit 1 = 有命中
     python3 currency-identity-check.py --all
+    python3 currency-identity-check.py --ko-report  # 韓文「위안」只報告、永遠 exit 0
+
+韓文（2026-12-14，OBSERVER-QUEUE #154 A）：ko 譯文把台幣寫成「위안」約千處，韓國讀者讀成
+人民幣。先只報告、不進上面兩種呼叫（產線閘門用的是檔案路徑與 --all，韓文不在 CURRENCY
+裡，所以不會擋任何東西）。--ko-report 把命中分兩桶：中文母稿通篇有「人民幣」的（可能本來
+就在講人民幣，要人看）與沒有的（疑似台幣寫錯），量完再決定擋不擋、存量怎麼清。
 """
 
 from __future__ import annotations
@@ -159,11 +165,48 @@ def scan(path: Path) -> list[str]:
     return hits
 
 
+# ── 韓文：只報告（#154 A）────────────────────────────────────────────────
+KO_MAG = r"(?:천|만|억|조)"
+KO_PAT = re.compile(rf"{NUM}\s?(?:{KO_MAG}\s?)*위안")
+KO_QUALIFIER = re.compile(r"대만|타이완|NT\$|TWD", re.I)
+
+
+def ko_report() -> int:
+    files = sorted((REPO / "knowledge" / "ko").rglob("*.md"))
+    buckets = {"suspect": [], "rmb-article": []}
+    for f in files:
+        text = f.read_text(encoding="utf-8")
+        zh = zh_source(text)
+        zh_rmb = bool(zh and zh.exists() and "人民幣" in zh.read_text(encoding="utf-8"))
+        n = 0
+        sample = ""
+        for m in KO_PAT.finditer(text):
+            window = text[max(0, m.start() - 45):m.end() + 45]
+            if KO_QUALIFIER.search(window):
+                continue
+            n += 1
+            sample = sample or f"{m.group()}   …{window.strip()[:70]}…".replace("\n", " ")
+        if n:
+            buckets["rmb-article" if zh_rmb else "suspect"].append((f, n, sample))
+    for key, label in (("suspect", "疑似台幣寫成위안（中文母稿沒有「人民幣」）"),
+                       ("rmb-article", "母稿有「人民幣」，可能本來就在講人民幣（要人看）")):
+        rows = sorted(buckets[key], key=lambda r: -r[1])
+        print(f"\n── {label}：{len(rows)} 檔，{sum(r[1] for r in rows)} 處 ──")
+        for f, n, sample in rows[:15]:
+            print(f"  {n:4d}  {f.relative_to(REPO)}   {sample}")
+        if len(rows) > 15:
+            print(f"  …另外 {len(rows) - 15} 檔")
+    print("\n只報告，不擋（OBSERVER-QUEUE #154 A）。正確寫法：대만 달러／신대만 달러（NT$）。")
+    return 0
+
+
 def main() -> int:
     args = sys.argv[1:]
     if not args:
         print(__doc__)
         return 2
+    if args[0] == "--ko-report":
+        return ko_report()
     files = (sorted(p for p in (REPO / "knowledge").rglob("*.md") if lang_of(p) in CURRENCY)
              if args[0] == "--all" else [Path(a) for a in args])
 
