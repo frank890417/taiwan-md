@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T05:34:01+08:00",
-    "zhCommitHead": "b179d9b68c",
+    "lastUpdated": "2026-12-14T06:04:53+08:00",
+    "zhCommitHead": "bc81340dc1",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1302,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 23,
         "metadata_stale": 9,
-        "missing": 49,
+        "missing": 48,
         "orphan": 0
       },
       "hi": {
@@ -92,18 +92,18 @@
       },
       "ar": {
         "total_zh": 1302,
-        "fresh": 1219,
+        "fresh": 1220,
         "stale": 25,
         "metadata_stale": 9,
-        "missing": 49,
+        "missing": 48,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1302,
-        "fresh": 1220,
+        "fresh": 1221,
         "stale": 23,
         "metadata_stale": 8,
-        "missing": 51,
+        "missing": 50,
         "orphan": 0
       },
       "de": {
@@ -204240,11 +204240,11 @@
           "sourceContentHash": "sha256:348b425412c24d03",
           "sourceBodyHash": "sha256:d777d69bf43315f8",
           "translatedAt": "2026-12-14T01:08:03+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a357c13e",
+          "translationLastModified": "2026-12-14T05:34:02+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 28617,
+          "bytes": 28619,
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
@@ -207126,16 +207126,55 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/zheng-keshuang.md",
+          "translatedFrom": "History/鄭克塽.md",
+          "sourceCommitSha": "5b52c57639",
+          "sourceContentHash": "sha256:c52e676d7dc76fa1",
+          "sourceBodyHash": "sha256:c8a7d007886b7534",
+          "translatedAt": "2026-12-14T01:07:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 38659,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/zheng-keshuang.md",
+          "translatedFrom": "History/鄭克塽.md",
+          "sourceCommitSha": "5b52c57639",
+          "sourceContentHash": "sha256:c52e676d7dc76fa1",
+          "sourceBodyHash": "sha256:c8a7d007886b7534",
+          "translatedAt": "2026-12-14T01:07:58+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 53604,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/zheng-keshuang.md",
+          "translatedFrom": "History/鄭克塽.md",
+          "sourceCommitSha": "5b52c57639",
+          "sourceContentHash": "sha256:c52e676d7dc76fa1",
+          "sourceBodyHash": "sha256:c8a7d007886b7534",
+          "translatedAt": "2026-12-14T01:08:00+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 60707,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -232353,8 +232392,8 @@
           "sourceContentHash": "sha256:b642f5cd3b0b85c3",
           "sourceBodyHash": "sha256:4b090c21c12ce0a9",
           "translatedAt": "2026-12-13T20:58:28.182780+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a357c13e",
+          "translationLastModified": "2026-12-14T05:34:02+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 41344,
