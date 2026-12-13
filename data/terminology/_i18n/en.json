@@ -251,8 +251,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "awesome / great",
-    "glossHash": "e2dc6ff2b5a5",
+    "gloss": "Awesome, great, or amazing",
+    "glossHash": "4a1fd9c58997",
     "model": "gemma4:12b",
     "notes": "China's 「贊」 = Taiwan's 「讚」 (meaning to praise/great). Taiwan uses the character 「讚」, while China simplified it to 「赞」; it reverts to 「贊」 in Traditional Chinese.",
     "textHash": "156fc8ba9723"
@@ -481,13 +481,7 @@
   "channel-pathway": {
     "gloss": "channel",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b",
-    "notes": "Taiwanese people feel that 「溝通渠道」 (communication channels) sounds like a term used in China. However, with increasing cross-strait exchanges, some Taiwanese media outlets have also begun to use 「渠道」 in abstract contexts.",
-    "origin": "Taiwan uses 「管道」 (communication channels, sales channels), while China uses 「渠道」 (communication channels, sales channels).",
-    "taiwan_path": "In Taiwan, 「管道」 refers to abstract paths or routes, such as 「透過管道聯繫」 (contacting via channels) or 「行銷管道」 (marketing channels). 「渠道」 in Taiwan refers only to physical waterways.",
-    "china_path": "In China, 「渠道」 is widely used for abstract meanings; 「銷售渠道」 (sales channels), 「信息渠道」 (information channels), and 「溝通渠道」 (communication channels) are all standard usages.",
-    "fork_cause": "The extent of semantic expansion for the term 「渠道」 differs between Taiwan and China. Taiwan retains the physical meaning, while China uses it extensively for abstract meanings.",
-    "textHash": "8abb877765ac"
+    "model": "gemma4:12b"
   },
   "chu-fang-jian": {
     "gloss": "medical prescription",
@@ -2036,13 +2030,7 @@
   "three-views": {
     "gloss": "concepts / values",
     "glossHash": "7db0bc71e4a3",
-    "model": "gemma4:12b",
-    "notes": "Taiwanese people will understand the meaning of 「三觀崩塌」 (collapse of the three views), but they would not say it themselves; they would say 「毀掉我的世界觀」 (destroy my worldview) or 「觀念崩壞」 (collapse of values/notions).",
-    "origin": "In China, 「三觀」 (three views) is a collective term for 世界觀 (worldview), 人生觀 (outlook on life), and 價值觀 (values). Taiwan does not use this phrasing.",
-    "taiwan_path": "In Taiwan, people say 「觀念」 (notions/concepts), 「價值觀」 (values), or 「想法」 (ideas), and do not bundle the three into 「三觀」. The phrase 「三觀不正」 (incorrect three views) would sound strange in Taiwan.",
-    "china_path": "In China, 「三觀」 is a very high-frequency everyday term: 「毀三觀」 (destroying one's values), 「三觀不合」 (incompatible values), and 「三觀正」 (correct values). It serves as a common substitute for 「觀念」.",
-    "fork_cause": "The concept was produced by the Chinese political education system (Marxist philosophy) and has permeated into everyday spoken language.",
-    "textHash": "4c55a2d8c97a"
+    "model": "gemma4:12b"
   },
   "toilet_paper": {
     "gloss": "toilet paper",
@@ -3073,6 +3061,11 @@
     "glossHash": "1f3072d307ce",
     "model": "gemma4:12b"
   },
+  "仲介": {
+    "gloss": "Real estate agent or intermediary",
+    "glossHash": "e78b0f195b51",
+    "model": "gemma4:12b"
+  },
   "任務欄": {
     "gloss": "taskbar",
     "glossHash": "2fe13c0704f0",
@@ -3525,11 +3518,7 @@
   "優酪乳": {
     "gloss": "yogurt",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b",
-    "notes": "Both terms refer to fermented milk products (yogurt); some people in Taiwan also use 「優格」 (referring to the thicker Greek-style variety).",
-    "taiwan_path": "Taiwan refers to fermented milk as 「優酪乳」, which is a localized naming derived from the Japanese ヨーグルト.",
-    "china_path": "China refers to fermented milk as 「酸奶」, which means sour-flavored milk.",
-    "textHash": "980428383bb4"
+    "model": "gemma4:12b"
   },
   "優養化": {
     "gloss": "eutrophication",
@@ -4972,6 +4961,11 @@
     "notes": "Source: caris-events/invade (CC0)",
     "origin": "Refers to obtaining money through legal but unethical means; it is also sometimes used to describe influencers exploiting the emotions of their fans for money.",
     "textHash": "f2d6e2226251"
+  },
+  "國中教育會考": {
+    "gloss": "Junior high school entrance examination",
+    "glossHash": "9c5a2d049802",
+    "model": "gemma4:12b"
   },
   "國企": {
     "gloss": "state-owned enterprise",
@@ -6440,6 +6434,11 @@
     "glossHash": "8295561dae1c",
     "model": "gemma4:12b"
   },
+  "廁所": {
+    "gloss": "Toilet or restroom",
+    "glossHash": "88f193f1f816",
+    "model": "gemma4:12b"
+  },
   "廣告區": {
     "gloss": "advertising area",
     "glossHash": "571f3d603f32",
@@ -6460,9 +6459,19 @@
     "glossHash": "e6d6de0f4d6f",
     "model": "gemma4:12b"
   },
+  "延長線": {
+    "gloss": "Extension cord",
+    "glossHash": "90cafe869060",
+    "model": "gemma4:12b"
+  },
   "建教合作": {
     "gloss": "school-enterprise cooperation",
     "glossHash": "508afc305efb",
+    "model": "gemma4:12b"
+  },
+  "建案": {
+    "gloss": "Construction project or real estate project",
+    "glossHash": "096928d923f9",
     "model": "gemma4:12b"
   },
   "建構函式": {
@@ -8520,13 +8529,18 @@
     "origin": "Refers to a type of glass material with a rough surface and opaque appearance, commonly used for partitions, windows, and other decorations.",
     "textHash": "8441e0b0546a"
   },
+  "毛胚屋": {
+    "gloss": "Unfinished apartment or shell unit",
+    "glossHash": "528c58d76bf8",
+    "model": "gemma4:12b"
+  },
   "民政局": {
     "gloss": "household registration office",
     "glossHash": "3114a546b66d",
     "model": "gemma4:12b",
-    "notes": "Source: caris-events/invade (CC0)",
-    "origin": "The term 民政局 (Civil Affairs Bureau) in Taiwan is mostly used to manage autonomous elections and religious group counseling, and its functions differ from the 民政局 (Civil Affairs Bureau) in China.",
-    "textHash": "3a67a8810270"
+    "textHash": "98f3f8c4a871",
+    "notes": "2026-12-13 Reported by Shiyu Haijun (issue #2297) regarding a child mentioning 「民政局」 (Civil Affairs Bureau) when talking about marriage registration. The original entry stated, 「The 「民政局」 (Civil Affairs Bureau) in Taiwan is mostly used to manage autonomous elections and religious group counseling, and its functions differ from the 「民政局」 (Civil Affairs Bureau) in China.\" After checking the regulations of Taipei City, it was corrected: The 「戶政事務所」 (Household Registration Offices) in various districts of Taipei City belong to the 「民政局」 (Civil Affairs Bureau). The difference lies in how each side describes the specific location for \"where to go to register a marriage.\" Integrity note: Only the organizational regulations of Taipei City were checked; the affiliations (whether to a 「民政局」 (Civil Affairs Bureau) or 「民政處」 (Civil Affairs Department)) of Household Registration Offices in other counties and cities were not individually confirmed.",
+    "origin": "The place where one goes to register a marriage. The marriage registration authority in China is the county-level people's government's civil affairs department (Article 2 of the \"Marriage Registration Regulations\"), so people colloquially say 「go to the 「民政局」 (Civil Affairs Bureau) to register a marriage.\" In Taiwan, both parties register with the household registration authority (Article 982 of the Civil Code), so people say 「go to the 「戶政事務所」 (Household Registration Office).「 Taiwan also has a 「民政局」 (Civil Affairs Bureau), which is a bureau or department of directly-controlled municipalities and county governments; the 「戶政事務所」 (Household Registration Offices) in various districts of Taipei City belong to the Taipei City Government's 「民政局」 (Civil Affairs Bureau), but the place where marriage registration is handled is the 「戶政事務所」 (Household Registration Office), and people do not typically say 「go to the 「民政局」 (Civil Affairs Bureau) to get married.\""
   },
   "民族誌": {
     "gloss": "ethnography",
@@ -8977,7 +8991,9 @@
   "營運": {
     "gloss": "operation",
     "glossHash": "c5d636afcfab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "The \"Dictionary of Commonly Used Terms in Taiwan and China\" includes both terms with the same definitions (putting transportation vehicles into service and operation; management and operation). The entry for 「運營」 (operation) includes a note: \"Taiwan uses 『營運』.「 The entry for 「營運」 (operation) includes a note: \"China also uses 『運營』.\" Companies and transportation units in Taiwan use 營運, and 「營運長」 (Chief Operating Officer) is also a title used in Taiwan (China calls it 首席運營官). The Ministry of Education's \"Simplified Edition of the National Language Dictionary\" appendix, \"Comparison Table of Commonly Used Terms in Taiwan and China,\" also lists this pair: the Taiwan term is 「營運」, and the China terms are 「營運／運營」, meaning China uses both while Taiwan only uses 營運. 2026-12-13 Branch Coast Guard (issue #2297) forwarded a Threads reader identifying a certain airline's public relations officer saying 「運營」; the original source of the PR's words could not be found, so it is not listed as a usage example. Integrity Note: No source was found regarding when or how the two terms were separated; the Japanese term 「運営」 follows the same order as China's, and it was not investigated this round whether they are related.",
+    "textHash": "867548c64998"
   },
   "營運長": {
     "gloss": "Chief Operating Officer",
@@ -9698,6 +9714,11 @@
     "taiwan_path": "Taiwan refers to residential communities as 「社區」 (community), which generally refers to a residential unit composed of housing and shared facilities.",
     "china_path": "China refers to gated residential areas as 「小區」 (residential compound), which typically features walls and security guards.",
     "textHash": "def1df3467be"
+  },
+  "社會保險": {
+    "gloss": "Social insurance (labor, health, and national)",
+    "glossHash": "5a067e7b734d",
+    "model": "gemma4:12b"
   },
   "社死": {
     "gloss": "social death (extremely embarrassing)",
@@ -10595,6 +10616,11 @@
   "考古題": {
     "gloss": "past exam questions",
     "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
+  "考研究所": {
+    "gloss": "Taking the graduate school entrance exam",
+    "glossHash": "e3825e75dbca",
     "model": "gemma4:12b"
   },
   "聖克里斯多福及尼維斯": {
@@ -12358,10 +12384,7 @@
   "躺平": {
     "gloss": "lie flat",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b",
-    "notes": "Source: caris-events/invade (CC0)",
-    "origin": "A 2021 Chinese buzzword used to describe giving up on competition and no longer striving to meet social expectations. It is the antonym of 「內卷」(involution). The Taiwanese equivalents are 「擺爛」 or 「我就爛」. This term reflects the passive resistance of China's younger generation toward the 996 work culture.",
-    "textHash": "81fea4aa22a5"
+    "model": "gemma4:12b"
   },
   "車掌": {
     "gloss": "train conductor",
@@ -13574,8 +13597,8 @@
     "textHash": "42f04de42fe4"
   },
   "電鍋": {
-    "gloss": "electric rice cooker",
-    "glossHash": "ce9940c00342",
+    "gloss": "Electric rice cooker",
+    "glossHash": "2c978b4e3679",
     "model": "gemma4:12b"
   },
   "震央": {

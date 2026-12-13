@@ -251,8 +251,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "super / génial",
-    "glossHash": "e2dc6ff2b5a5",
+    "gloss": "Impressionnant ou génial.",
+    "glossHash": "4a1fd9c58997",
     "model": "gemma4:12b",
     "notes": "Le terme chinois 「贊」 est équivalent au terme taïwanais 「讚」 (signifiant « bravo » ou « super »). Taïwan utilise le caractère 「讚」, tandis que la Chine l'a simplifié en 「赞」, qui redevient 「贊」 en caractères traditionnels.",
     "textHash": "156fc8ba9723"
@@ -505,13 +505,7 @@
   "channel-pathway": {
     "gloss": "Canal ou voie",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b",
-    "notes": "Les Taïwanais considèrent que 「溝通渠道」 est une expression utilisée en Chine. Cependant, avec les échanges entre les deux côtés, certains médias à Taïwan ont commencé à utiliser 「渠道」 dans un sens abstrait.",
-    "origin": "À Taïwan, on dit 「管道」 (canaux de communication, canaux de vente), tandis qu'en Chine, on dit 「渠道」 (溝通渠道、銷售渠道).",
-    "taiwan_path": "À Taïwan, 「管道」 désigne une voie ou un passage abstrait, comme dans 「透過管道聯繫」 ou 「行銷管道」. Le terme 「渠道」 à Taïwan ne désigne que des canaux d'eau physiques.",
-    "china_path": "En Chine, 「渠道」 est largement utilisé pour des sens abstraits ; 「銷售渠道」, 「信息渠道」 et 「溝通渠道」 sont tous des usages standards.",
-    "fork_cause": "Le degré d'extension sémantique du terme 「渠道」 diffère entre les deux côtés. Taïwan conserve le sens physique, tandis que la Chine l'utilise massivement pour des sens abstraits.",
-    "textHash": "8abb877765ac"
+    "model": "gemma4:12b"
   },
   "chu-fang-jian": {
     "gloss": "Une ordonnance médicale",
@@ -3095,6 +3089,11 @@
     "glossHash": "1f3072d307ce",
     "model": "gemma4:12b"
   },
+  "仲介": {
+    "gloss": "Agent immobilier ou intermédiaire.",
+    "glossHash": "e78b0f195b51",
+    "model": "gemma4:12b"
+  },
   "任務欄": {
     "gloss": "Taskbar (taskbar)",
     "glossHash": "2fe13c0704f0",
@@ -3549,11 +3548,7 @@
   "優酪乳": {
     "gloss": "yaourt",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b",
-    "notes": "Désigne le même produit laitier fermenté (yaourt). À Taïwan, certains utilisent aussi le terme 「優格」 (pour désigner une version plus épaisse de type grec).",
-    "taiwan_path": "À Taïwan, le produit laitier fermenté est appelé 「優酪乳」, une dénomination locale issue du terme japonais ヨーグルト.",
-    "china_path": "En Chine, le produit laitier fermenté est appelé 「酸奶」, ce qui signifie littéralement « lait acide ».",
-    "textHash": "980428383bb4"
+    "model": "gemma4:12b"
   },
   "優養化": {
     "gloss": "eutrophisation",
@@ -5002,6 +4997,11 @@
     "notes": "Source : caris-events/invade (CC0)",
     "origin": "Il désigne le fait d'obtenir de l'argent par des moyens légaux mais non éthiques ; il décrit parfois le fait que des influenceurs utilisent les sentiments de leurs fans pour de l'argent.",
     "textHash": "f2d6e2226251"
+  },
+  "國中教育會考": {
+    "gloss": "Examen d'entrée au lycée.",
+    "glossHash": "9c5a2d049802",
+    "model": "gemma4:12b"
   },
   "國企": {
     "gloss": "entreprise d'État",
@@ -6486,6 +6486,11 @@
     "glossHash": "8295561dae1c",
     "model": "gemma4:12b"
   },
+  "廁所": {
+    "gloss": "Toilettes ou sanitaires.",
+    "glossHash": "88f193f1f816",
+    "model": "gemma4:12b"
+  },
   "廣告區": {
     "gloss": "Zone publicitaire",
     "glossHash": "571f3d603f32",
@@ -6506,9 +6511,19 @@
     "glossHash": "e6d6de0f4d6f",
     "model": "gemma4:12b"
   },
+  "延長線": {
+    "gloss": "Multiprise ou rallonge électrique.",
+    "glossHash": "90cafe869060",
+    "model": "gemma4:12b"
+  },
   "建教合作": {
     "gloss": "Coopération entre écoles et entreprises",
     "glossHash": "508afc305efb",
+    "model": "gemma4:12b"
+  },
+  "建案": {
+    "gloss": "Projet de construction immobilière.",
+    "glossHash": "096928d923f9",
     "model": "gemma4:12b"
   },
   "建構函式": {
@@ -8570,13 +8585,18 @@
     "origin": "Désigne un type de verre à la surface rugueuse et opaque, couramment utilisé pour les cloisons, les fenêtres et d'autres éléments de décoration.",
     "textHash": "8441e0b0546a"
   },
+  "毛胚屋": {
+    "gloss": "Appartement non fini (brut).",
+    "glossHash": "528c58d76bf8",
+    "model": "gemma4:12b"
+  },
   "民政局": {
     "gloss": "Bureau de l'enregistrement civil",
     "glossHash": "3114a546b66d",
     "model": "gemma4:12b",
-    "notes": "Source : caris-events/invade (CC0)",
-    "origin": "À Taïwan, le bureau de l'administration civile 「民政局」 est principalement utilisé pour gérer les élections locales et le conseil des groupes religieux, et ses fonctions diffèrent de celles du bureau de l'administration civile 「民政局」 en Chine.",
-    "textHash": "3a67a8810270"
+    "textHash": "98f3f8c4a871",
+    "notes": "2026-12-13 支語海巡（issue #2297） relayé un enfant disant «民政局» (Bureau des affaires civiles) en parlant de l'enregistrement du mariage. L'entrée originale indiquait : « Le 民政局 de Taïwan est principalement utilisé pour gérer les élections locales et le conseil des groupes religieux, et ses fonctions diffèrent de celles du 民政局 de la Chine ». Après vérification des règlements de la ville de Taipei, il a été corrigé : les 戶政事務所 (bureaux de l'enregistrement des résidents) de chaque district de la ville de Taipei dépendent du 民政局 (Bureau des affaires civiles). La différence réside dans la manière dont les deux côtés expriment « où aller pour enregistrer le mariage ». Note d'honnêteté : Seuls les règlements organisationnels de la ville de Taipei ont été vérifiés ; l'affiliation des 戶政事務所 (bureaux de l'enregistrement des résidents) dans les autres comtés et villes (au 民政局 ou au 民政處) n'a pas été vérifiée individuellement.",
+    "origin": "L'endroit où il faut se rendre pour enregistrer un mariage. L'organisme d'enregistrement du mariage en Chine est le département civil du gouvernement populaire au niveau du comté (Article 2 des « 婚姻登记条例 »), c'est pourquoi on dit oralement « aller au 民政局 pour enregistrer le mariage » ; à Taïwan, les deux parties s'enregistrent auprès de l'organe de l'enregistrement des résidents (Article 982 du Code civil), et les gens disent « aller au 戶政事務所 ». Taïwan possède également un 民政局, qui est un bureau ou une direction des municipalités et des gouvernements de comtés ; les 戶政事務所 de chaque district de la ville de Taipei dépendent du 民政局 du gouvernement de la ville de Taipei, mais le lieu où l'on enregistre le mariage est le 戶政事務所, et on ne dit pas couramment « aller au 民政局 pour se marier »."
   },
   "民族誌": {
     "gloss": "Ethnographie",
@@ -9023,7 +9043,9 @@
   "營運": {
     "gloss": "exploitation ou gestion opérationnelle",
     "glossHash": "c5d636afcfab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Le dictionnaire « Lexique des termes courants à Taïwan et en Chine » répertorie les deux termes avec la même définition (mettre des moyens de transport en service et en fonctionnement ; gérer et faire fonctionner). La note de l'entrée 「運營」 précise : « À Taïwan, on utilise 『營運』 », tandis que la note de l'entrée 「營運」 précise : « En Chine, on utilise aussi 『運營』 ». Les entreprises et les unités de transport à Taïwan utilisent 營運, et 「營運長」 est également un titre de poste à Taïwan (en Chine, on appelle cela 首席運營官). L'annexe « Tableau de correspondance des termes courants à Taïwan et en Chine » du dictionnaire abrégé du ministère de l'Éducation répertorie également ce groupe : le terme taïwanais est 「營運」, le terme continental est 「營運／運營」, ce qui signifie que la Chine utilise les deux, tandis que Taïwan n'utilise que 營運. 13-12-2026 - Le service de la garde des côtes de la langue (issue #2297) a relayé un lecteur de Threads signalant qu'un responsable des relations publiques d'une compagnie aérienne a utilisé le mot 「運營」 ; la source exacte des paroles originales du responsable n'a pas été trouvée et n'est pas incluse comme exemple d'usage. Note d'honnêteté : aucune source n'a été trouvée pour savoir quand et comment ces deux termes ont été séparés ; le terme japonais 「運営」 suit le même ordre que le terme en Chine, et il n'a pas été vérifié lors de ce tour si les deux sont liés.",
+    "textHash": "867548c64998"
   },
   "營運長": {
     "gloss": "Directeur des opérations",
@@ -9741,6 +9763,11 @@
     "taiwan_path": "À Taïwan, les zones résidentielles sont appelées 「社區」, ce qui désigne de manière générale une unité d'habitation composée de logements et d'installations communes.",
     "china_path": "En Chine, les zones résidentielles fermées sont appelées 「小區」, qui possèdent généralement des murs d'enceinte et des gardiens.",
     "textHash": "def1df3467be"
+  },
+  "社會保險": {
+    "gloss": "Assurance sociale (retraite, santé, etc.).",
+    "glossHash": "5a067e7b734d",
+    "model": "gemma4:12b"
   },
   "社死": {
     "gloss": "Mort sociale (humiliation publique)",
@@ -10640,6 +10667,11 @@
   "考古題": {
     "gloss": "questions d'examens précédents",
     "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
+  "考研究所": {
+    "gloss": "Concours pour l'entrée en master.",
+    "glossHash": "e3825e75dbca",
     "model": "gemma4:12b"
   },
   "聖克里斯多福及尼維斯": {
@@ -12396,10 +12428,7 @@
   "躺平": {
     "gloss": "adopter une attitude passive ou de résignation",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b",
-    "notes": "Source : caris-events/invade (CC0)",
-    "origin": "Expression populaire en Chine depuis 2021, indiquant l'abandon de la compétition et le fait de ne plus chercher à répondre aux attentes de la société. C'est l'antonyme de 「內卷」 (involution). À Taïwan, les termes correspondants sont 「擺爛」 ou 「我就爛」. Ce terme reflète la résistance passive de la jeune génération en Chine face à la culture de travail « 996 ».",
-    "textHash": "81fea4aa22a5"
+    "model": "gemma4:12b"
   },
   "車掌": {
     "gloss": "conducteur de train",
@@ -13608,8 +13637,8 @@
     "textHash": "42f04de42fe4"
   },
   "電鍋": {
-    "gloss": "cuiseur à riz électrique",
-    "glossHash": "ce9940c00342",
+    "gloss": "Cuiseur à riz électrique.",
+    "glossHash": "2c978b4e3679",
     "model": "gemma4:12b"
   },
   "震央": {

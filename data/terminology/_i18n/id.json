@@ -258,8 +258,8 @@
     "textHash": "c60e4dd2654d"
   },
   "awesome": {
-    "gloss": "hebat atau luar biasa",
-    "glossHash": "4a1fd9c58997",
+    "gloss": "Hebat, bagus, atau luar biasa.",
+    "glossHash": "e2dc6ff2b5a5",
     "model": "gemma4:12b",
     "notes": "Tiongkok 「贊」= Taiwan 「讚」(berarti pujian/luar biasa). Taiwan menggunakan karakter 「讚」, Tiongkok menyederhanakannya menjadi 「赞」 dan kembali ke karakter tradisional menjadi 「贊」",
     "textHash": "156fc8ba9723"
@@ -512,13 +512,7 @@
   "channel-pathway": {
     "gloss": "saluran atau kanal",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b",
-    "notes": "Orang Taiwan akan merasa bahwa 「溝通渠道」 adalah istilah Tiongkok. Namun, seiring dengan pertukaran antara kedua sisi selat, beberapa media di Taiwan juga mulai menggunakan 「渠道」 dalam konteks abstrak.",
-    "origin": "Taiwan menggunakan 「管道」 (jalur komunikasi, saluran penjualan), Tiongkok menggunakan 「渠道」 (jalur komunikasi, saluran penjualan).",
-    "taiwan_path": "「管道」 di Taiwan merujuk pada rute atau jalur yang abstrak, seperti 「透過管道聯繫」 (menghubungi melalui saluran) atau 「行銷管道」 (saluran pemasaran). 「渠道」 di Taiwan hanya merujuk pada saluran air fisik.",
-    "china_path": "「渠道」 di Tiongkok digunakan secara luas untuk makna abstrak, seperti 「銷售渠道」 (saluran penjualan), 「信息渠道」 (saluran informasi), dan 「溝通渠道」 (saluran komunikasi) yang semuanya merupakan penggunaan standar.",
-    "fork_cause": "Perbedaan tingkat perluasan makna kata 「渠道」 antara kedua sisi selat. Taiwan mempertahankan makna fisik, sementara Tiongkok menggunakannya secara luas untuk makna abstrak.",
-    "textHash": "8abb877765ac"
+    "model": "gemma4:12b"
   },
   "chu-fang-jian": {
     "gloss": "resep medis",
@@ -2101,13 +2095,7 @@
   "three-views": {
     "gloss": "pandangan atau nilai hidup",
     "glossHash": "7db0bc71e4a3",
-    "model": "gemma4:12b",
-    "notes": "Orang Taiwan akan mengerti arti dari 「三觀崩塌」 tetapi tidak akan mengucapkannya sendiri; mereka akan mengatakan 「毀掉我的世界觀」 atau 「觀念崩壞」。",
-    "origin": "「三觀」 di Tiongkok merujuk pada gabungan dari 世界觀 (pandangan dunia), 人生觀 (pandangan hidup), dan 價值觀 (nilai-nilai), istilah ini tidak digunakan di Taiwan.",
-    "taiwan_path": "Di Taiwan, orang akan mengatakan 「觀念」, 「價值觀」, atau 「想法」, dan tidak akan menggabungkan ketiganya menjadi 「三觀」. Mengatakan 「三觀不正」 di Taiwan akan terasa aneh.",
-    "china_path": "Di Tiongkok, 「三觀」 adalah istilah sehari-hari dengan frekuensi sangat tinggi: 「毀三觀」, 「三觀不合」, 「三觀正」, yang hampir setara dengan kata pengganti umum untuk 「觀念」.",
-    "fork_cause": "Konsep yang dihasilkan oleh sistem pendidikan politik Tiongkok (filsafat Marxisme) meresap ke dalam bahasa lisan sehari-hari.",
-    "textHash": "4c55a2d8c97a"
+    "model": "gemma4:12b"
   },
   "toilet_paper": {
     "gloss": "Tisu toilet",
@@ -3154,6 +3142,11 @@
     "glossHash": "1f3072d307ce",
     "model": "gemma4:12b"
   },
+  "仲介": {
+    "gloss": "Agen perantara atau broker properti.",
+    "glossHash": "e78b0f195b51",
+    "model": "gemma4:12b"
+  },
   "任務欄": {
     "gloss": "taskbar",
     "glossHash": "2fe13c0704f0",
@@ -3608,11 +3601,7 @@
   "優酪乳": {
     "gloss": "minuman yogurt",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b",
-    "notes": "Keduanya merujuk pada produk susu fermentasi (yogurt), di Taiwan ada juga yang menyebut 「優格」(merujuk pada jenis yang lebih kental seperti gaya Yunani).",
-    "taiwan_path": "Taiwan menyebut susu fermentasi sebagai 「優酪乳」, yang merupakan penamaan lokal di Taiwan yang berasal dari bahasa Jepang ヨーグルト.",
-    "china_path": "Tiongkok menyebut susu fermentasi sebagai 「酸奶」, yang berarti susu dengan rasa asam.",
-    "textHash": "980428383bb4"
+    "model": "gemma4:12b"
   },
   "優養化": {
     "gloss": "eutrofikasi",
@@ -5061,6 +5050,11 @@
     "notes": "Sumber: caris-events/invade (CC0)",
     "origin": "Merujuk pada tindakan memperoleh uang melalui cara yang legal namun tidak etis, terkadang juga menggambarkan bagaimana selebritas internet memanfaatkan emosi penggemar demi uang.",
     "textHash": "f2d6e2226251"
+  },
+  "國中教育會考": {
+    "gloss": "Ujian masuk sekolah menengah di Taiwan.",
+    "glossHash": "9c5a2d049802",
+    "model": "gemma4:12b"
   },
   "國企": {
     "gloss": "perusahaan milik negara",
@@ -6545,6 +6539,11 @@
     "glossHash": "8295561dae1c",
     "model": "gemma4:12b"
   },
+  "廁所": {
+    "gloss": "Toilet atau kamar mandi.",
+    "glossHash": "88f193f1f816",
+    "model": "gemma4:12b"
+  },
   "廣告區": {
     "gloss": "area iklan",
     "glossHash": "571f3d603f32",
@@ -6565,9 +6564,19 @@
     "glossHash": "e6d6de0f4d6f",
     "model": "gemma4:12b"
   },
+  "延長線": {
+    "gloss": "Kabel perpanjangan atau kabel ekstensi.",
+    "glossHash": "90cafe869060",
+    "model": "gemma4:12b"
+  },
   "建教合作": {
     "gloss": "kerjasama pendidikan dan industri",
     "glossHash": "508afc305efb",
+    "model": "gemma4:12b"
+  },
+  "建案": {
+    "gloss": "Proyek pembangunan properti atau perumahan.",
+    "glossHash": "096928d923f9",
     "model": "gemma4:12b"
   },
   "建構函式": {
@@ -8622,13 +8631,18 @@
     "origin": "Merujuk pada jenis material kaca yang permukaannya kasar dan tidak tembus pandang, yang umum digunakan untuk dekorasi seperti sekat ruangan dan jendela.",
     "textHash": "8441e0b0546a"
   },
+  "毛胚屋": {
+    "gloss": "Rumah tanpa penyelesaian interior atau bahan mentah.",
+    "glossHash": "528c58d76bf8",
+    "model": "gemma4:12b"
+  },
   "民政局": {
     "gloss": "Kantor urusan rumah tangga",
     "glossHash": "3114a546b66d",
     "model": "gemma4:12b",
-    "notes": "Sumber: caris-events/invade (CC0)",
-    "origin": "Di Taiwan, 「民政局」 lebih banyak digunakan untuk mengelola pemilihan mandiri dan bimbingan kelompok keagamaan, dan fungsinya berbeda dengan 「民政局」 di Tiongkok.",
-    "textHash": "3a67a8810270"
+    "textHash": "98f3f8c4a871",
+    "notes": "2026-12-13 Zhuyuhai (isu #2297) menyampaikan bahwa anak kecil menyebut 「民政局」 saat berbicara tentang pendaftaran pernikahan. Entri asli menulis 「「民政局」 di Taiwan lebih banyak digunakan untuk mengelola pemilihan mandiri dan bimbingan organisasi keagamaan, dan fungsinya berbeda dengan 「民政局」 di Tiongkok\". Setelah memeriksa peraturan hukum Kota Taipei, dilakukan koreksi: Kantor Urusan Rumah Tangga (戶政事務所) di setiap distrik di Kota Taipei berafiliasi dengan Biro Sipil (民政局). Perbedaannya terletak pada bagaimana kedua belah pihak menyebutkan \"di mana tempat untuk mendaftarkan pernikahan\". Catatan kejujuran: Hanya peraturan organisasi Kota Taipei yang diperiksa, afiliasi Kantor Urusan Rumah Tangga (戶政事務所) di kabupaten dan kota lain (apakah di bawah 民政局 atau 民政處) belum dikonfirmasi satu per satu.",
+    "origin": "Tempat untuk mendaftarkan pernikahan. Lembaga pendaftaran pernikahan di Tiongkok adalah departemen sipil pemerintah daerah tingkat kabupaten (Pasal 2 dari \"《婚姻登记条例》\"), sehingga dalam percakapan sehari-hari dikatakan 「pergi ke 「民政局」 untuk mendaftarkan pernikahan\"; di Taiwan, kedua belah pihak mendaftar ke lembaga urusan rumah tangga (Pasal 982 dari \"民法\"), sehingga orang-orang mengatakan 「pergi ke 「戶政事務所」「. Taiwan juga memiliki 「民政局」, yang merupakan biro atau departemen di bawah pemerintah kota langsung dan pemerintah kabupaten. Kantor Urusan Rumah Tangga (戶政事務所) di setiap distrik di Kota Taipei berafiliasi dengan 「民政局」 Pemerintah Kota Taipei, namun tempat untuk mendaftarkan pernikahan adalah 「戶政事務所」, dan dalam kehidupan sehari-hari tidak dikatakan 「pergi ke 「民政局」 untuk menikah\"."
   },
   "民族誌": {
     "gloss": "Etnografi",
@@ -9076,7 +9090,9 @@
   "營運": {
     "gloss": "pengoperasian",
     "glossHash": "c5d636afcfab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Dalam \"Kamus Istilah Umum Taiwan-Tiongkok\", kedua kata tersebut dicantumkan dengan makna yang sama (memasukkan alat transportasi ke dalam bisnis dan operasional; mengelola dan mengoperasikan). Catatan pada entri 「運營」 menyatakan \"Taiwan menggunakan 『營運』「, dan catatan pada entri 「營運」 menyatakan \"Tiongkok juga menggunakan 『運營』\". Perusahaan dan unit transportasi di Taiwan menggunakan 營運, dan \"營運長\" juga merupakan jabatan di Taiwan (Tiongkok menyebutnya 首席運營官). Lampiran \"Tabel Perbandingan Istilah Umum Taiwan-Tiongkok\" dalam \"Kamus Bahasa Nasional Edisi Ringkas\" dari Kementerian Pendidikan juga mencantumkan kelompok ini: istilah Taiwan 「營運」, istilah Tiongkok 「營運／運營」, yang berarti Tiongkok menggunakan keduanya, sedangkan Taiwan hanya menggunakan 營運. 2026-12-13 Zhuyu Haiquan (isu #2297) meneruskan pembaca Threads yang mengidentifikasi humas maskapai penerbangan tertentu menggunakan 「運營」, namun tidak ditemukan sumber asli dari kata asli humas tersebut, sehingga tidak dimasukkan sebagai contoh penggunaan. Catatan Kejujuran: Tidak ditemukan sumber mengenai kapan dan bagaimana kedua kata tersebut mulai dibedakan; kata bahasa Jepang 「運営」 memiliki urutan yang sama dengan Tiongkok, dan tidak ada pelacakan lebih lanjut mengenai keterkaitannya dalam putaran ini.",
+    "textHash": "867548c64998"
   },
   "營運長": {
     "gloss": "Direktur Operasional",
@@ -9794,6 +9810,11 @@
     "taiwan_path": "Taiwan menyebut kawasan perumahan sebagai 「社區」 (komunitas), yang merujuk secara umum pada unit tempat tinggal yang terdiri dari hunian dan fasilitas bersama.",
     "china_path": "Tiongkok menyebut kawasan perumahan tertutup sebagai 「小區」 (kompleks perumahan), yang biasanya memiliki pagar dan penjaga keamanan.",
     "textHash": "def1df3467be"
+  },
+  "社會保險": {
+    "gloss": "Asuransi sosial (jaminan kerja, kesehatan, nasional).",
+    "glossHash": "5a067e7b734d",
+    "model": "gemma4:12b"
   },
   "社死": {
     "gloss": "malu luar biasa di depan umum",
@@ -10693,6 +10714,11 @@
   "考古題": {
     "gloss": "soal ujian tahun-tahun sebelumnya",
     "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
+  "考研究所": {
+    "gloss": "Ujian masuk program pascasarjana.",
+    "glossHash": "e3825e75dbca",
     "model": "gemma4:12b"
   },
   "聖克里斯多福及尼維斯": {
@@ -12451,10 +12477,7 @@
   "躺平": {
     "gloss": "Berhenti berusaha atau pasrah (擺爛 / 我就爛)",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b",
-    "notes": "Sumber: caris-events/invade (CC0)",
-    "origin": "Istilah populer di Tiongkok tahun 2021, yang menunjukkan sikap melepaskan persaingan dan tidak lagi berusaha mengejar ekspektasi masyarakat. Merupakan antonim dari 「內卷」 (nèijuǎn). Di Taiwan, istilah yang setara adalah 「擺爛」 atau 「我就爛」. Istilah ini mencerminkan perlawanan pasif generasi muda di Tiongkok terhadap budaya kerja 996.",
-    "textHash": "81fea4aa22a5"
+    "model": "gemma4:12b"
   },
   "車掌": {
     "gloss": "Petugas kereta (車掌)",
@@ -13661,8 +13684,8 @@
     "textHash": "42f04de42fe4"
   },
   "電鍋": {
-    "gloss": "electric rice cooker",
-    "glossHash": "ce9940c00342",
+    "gloss": "Panci listrik atau penanak nasi listrik.",
+    "glossHash": "2c978b4e3679",
     "model": "gemma4:12b"
   },
   "震央": {

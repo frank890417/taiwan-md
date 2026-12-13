@@ -251,8 +251,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "genial o excelente",
-    "glossHash": "e2dc6ff2b5a5",
+    "gloss": "Genial, increíble o excelente.",
+    "glossHash": "4a1fd9c58997",
     "model": "gemma4:12b",
     "notes": "El término chino 「贊」 es equivalente al término taiwanés 「讚」 (con el significado de elogiar/excelente). Taiwán utiliza el carácter 「讚」, mientras que China lo simplificó a 「赞」; al volver al chino tradicional, este se convierte en 「贊」.",
     "textHash": "156fc8ba9723"
@@ -493,13 +493,7 @@
   "channel-pathway": {
     "gloss": "Canal",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b",
-    "notes": "Los taiwaneses sienten que 「溝通渠道」 es una expresión utilizada en China. Sin embargo, debido al intercambio entre ambos lados, algunos medios en Taiwán también han comenzado a utilizar 「渠道」 en un sentido abstracto.",
-    "origin": "En Taiwán se dice 「管道」 (canales de comunicación, canales de venta), mientras que en China se dice 「渠道」 (canales de comunicación, canales de venta).",
-    "taiwan_path": "En Taiwán, 「管道」 se refiere a rutas o vías abstractas, como en 「透過管道聯繫」 (contactar a través de canales) o 「行銷管道」 (canales de marketing). 「渠道」 en Taiwán se refiere únicamente a canales de agua físicos.",
-    "china_path": "En China, 「渠道」 se utiliza ampliamente en sentidos abstractos; 「銷售渠道」 (canales de venta), 「信息渠道」 (canales de información) y 「溝通渠道」 (canales de comunicación) son todos usos estándar.",
-    "fork_cause": "La diferencia radica en el grado de expansión semántica de la palabra 「渠道」 entre ambos lados. Taiwán conserva el significado físico, mientras que China la utiliza ampliamente en sentidos abstractos.",
-    "textHash": "8abb877765ac"
+    "model": "gemma4:12b"
   },
   "chu-fang-jian": {
     "gloss": "receta médica",
@@ -3136,6 +3130,11 @@
     "glossHash": "1f3072d307ce",
     "model": "gemma4:12b"
   },
+  "仲介": {
+    "gloss": "Agente inmobiliario o intermediario.",
+    "glossHash": "e78b0f195b51",
+    "model": "gemma4:12b"
+  },
   "任務欄": {
     "gloss": "barra de tareas",
     "glossHash": "2fe13c0704f0",
@@ -3590,11 +3589,7 @@
   "優酪乳": {
     "gloss": "yogur",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b",
-    "notes": "Ambos términos se refieren a productos lácteos fermentados (yogur); en Taiwán, algunas personas también dicen 「優格」(refiriéndose a la variedad más espesa tipo griego).",
-    "taiwan_path": "En Taiwán, el producto lácteo fermentado se denomina 「優酪乳」, el cual es una denominación local de Taiwán derivada del término japonés ヨーグルト.",
-    "china_path": "En China, el producto lácteo fermentado se denomina 「酸奶」, que significa literalmente leche con sabor ácido.",
-    "textHash": "980428383bb4"
+    "model": "gemma4:12b"
   },
   "優養化": {
     "gloss": "Eutrofización.",
@@ -5040,6 +5035,11 @@
     "notes": "Fuente: caris-events/invade (CC0)",
     "origin": "Se refiere a obtener dinero a través de métodos legales pero poco éticos; a veces también describe cómo los influencers utilizan los sentimientos de sus seguidores para obtener dinero.",
     "textHash": "f2d6e2226251"
+  },
+  "國中教育會考": {
+    "gloss": "Examen de ingreso a la secundaria.",
+    "glossHash": "9c5a2d049802",
+    "model": "gemma4:12b"
   },
   "國企": {
     "gloss": "empresa estatal",
@@ -6527,6 +6527,11 @@
     "glossHash": "8295561dae1c",
     "model": "gemma4:12b"
   },
+  "廁所": {
+    "gloss": "Baño o sanitario.",
+    "glossHash": "88f193f1f816",
+    "model": "gemma4:12b"
+  },
   "廣告區": {
     "gloss": "área de publicidad",
     "glossHash": "571f3d603f32",
@@ -6547,9 +6552,19 @@
     "glossHash": "e6d6de0f4d6f",
     "model": "gemma4:12b"
   },
+  "延長線": {
+    "gloss": "Cable de extensión o regleta eléctrica.",
+    "glossHash": "90cafe869060",
+    "model": "gemma4:12b"
+  },
   "建教合作": {
     "gloss": "cooperación entre educación y enseñanza",
     "glossHash": "508afc305efb",
+    "model": "gemma4:12b"
+  },
+  "建案": {
+    "gloss": "Proyecto de construcción o desarrollo inmobiliario.",
+    "glossHash": "096928d923f9",
     "model": "gemma4:12b"
   },
   "建構函式": {
@@ -8617,13 +8632,18 @@
     "origin": "Se refiere a un tipo de material de vidrio con superficie rugosa y opaca, comúnmente utilizado en decoraciones como divisiones de ambientes y ventanas.",
     "textHash": "8441e0b0546a"
   },
+  "毛胚屋": {
+    "gloss": "Vivienda sin acabados ni decoración.",
+    "glossHash": "528c58d76bf8",
+    "model": "gemma4:12b"
+  },
   "民政局": {
     "gloss": "Oficina de registro civil",
     "glossHash": "3114a546b66d",
     "model": "gemma4:12b",
-    "notes": "Fuente: caris-events/invade (CC0)",
-    "origin": "La 戶政事務所 (Oficina de Registro Civil) en Taiwán se utiliza principalmente para gestionar elecciones locales y la asesoría de grupos religiosos, y sus funciones son diferentes a las de la 民政局 (Oficina de Asuntos Civiles) en China.",
-    "textHash": "3a67a8810270"
+    "textHash": "98f3f8c4a871",
+    "notes": "2026-12-13 支語海巡（issue #2297）relató que un niño dijo 「民政局」 al hablar sobre el registro de matrimonio. La entrada original decía: 「La 「民政局」 de Taiwán se utiliza principalmente para gestionar elecciones locales y la asesoría de grupos religiosos, y sus funciones son diferentes a las de la 「民政局」 de China\". Tras consultar las regulaciones de la ciudad de Taipé, se corrigió: las 「戶政事務所」 de cada distrito en la ciudad de Taipé pertenecen a la 「民政局」. La diferencia radica en cómo cada lado describe el asunto de \"dónde se realiza el registro de matrimonio\". Nota de honestidad: Solo se verificaron las normas organizativas de la ciudad de Taipé; la subordinación de las 「戶政事務所」 en otros condados y ciudades (ya sea a una 「民政局」 o a una 「民政處」) no se confirmó individualmente.",
+    "origin": "El lugar donde se debe ir para registrar un matrimonio. La institución de registro de matrimonio en China es el departamento de asuntos civiles del gobierno popular a nivel de condado (Artículo 2 de las \"《婚姻登记条例》\"), por lo que en el habla cotidiana se dice 「ir a la 「民政局」 a registrar el matrimonio\"; en Taiwán, ambas partes se registran ante la autoridad de registro de hogares (Artículo 982 del Código Civil), por lo que la gente dice 「ir a la 「戶政事務所」「. Taiwán también tiene una 「民政局」, que es una oficina de nivel municipal o de condado; las 「戶政事務所」 de cada distrito en la ciudad de Taipé pertenecen a la 「民政局」 del gobierno de la ciudad de Taipé, pero el lugar donde se tramita el registro de matrimonio es la 「戶政事務所」, y en la vida diaria no se dice 「ir a la 「民政局」 a casarse\"."
   },
   "民族誌": {
     "gloss": "Etnografía",
@@ -9074,7 +9094,9 @@
   "營運": {
     "gloss": "operación o gestión",
     "glossHash": "c5d636afcfab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "En el «Diccionario de términos comunes entre Taiwán y China», ambos términos están incluidos y tienen el mismo significado (poner vehículos de transporte en servicio y operación; gestionar y operar). La entrada para 「運營」 incluye una nota que dice «En Taiwán se usa 『營運』», y la entrada para 「營運」 incluye una nota que dice «En China también se usa 『運營』». Las empresas y unidades de transporte en Taiwán utilizan 營運, y 「營運長」 es también un cargo en Taiwán (en China se llama 首席運營官). El apéndice «Tabla de comparación de términos comunes entre Taiwán y China» del «Diccionario de la lengua nacional (edición abreviada)» del Ministerio de Educación también incluye este grupo: el término de Taiwán es 「營運」, y el término de China es 「營運／運營」, lo que significa que en China se usan ambos, mientras que en Taiwán solo se usa 營運. 2026-12-13 El usuario de Threads (issue #2297) mencionó que el departamento de relaciones públicas de una aerolínea usó 「運營」; no se encontró la fuente de las palabras originales del portavoz, por lo que no se incluye como caso de uso. Nota de integridad: No se encontró la fuente de cuándo ni cómo se separaron estos dos términos; el término japonés 「運営」 tiene el mismo orden que el de China, y en esta ronda no se investigó si existe alguna relación.",
+    "textHash": "867548c64998"
   },
   "營運長": {
     "gloss": "Director of Operations",
@@ -9795,6 +9817,11 @@
     "taiwan_path": "En Taiwán, las zonas residenciales se denominan 「社區」, lo que se refiere de forma general a una unidad de vivienda compuesta por residencias e instalaciones comunes.",
     "china_path": "En China, las zonas residenciales cerradas se denominan 「小區」, las cuales suelen contar con muros perimetrales y guardias de seguridad.",
     "textHash": "def1df3467be"
+  },
+  "社會保險": {
+    "gloss": "Seguro social (laboral, salud y nacional).",
+    "glossHash": "5a067e7b734d",
+    "model": "gemma4:12b"
   },
   "社死": {
     "gloss": "Muerte social (sentirse muy avergonzado)",
@@ -10701,6 +10728,11 @@
   "考古題": {
     "gloss": "preguntas de exámenes pasados",
     "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
+  "考研究所": {
+    "gloss": "Examen para ingresar a un posgrado.",
+    "glossHash": "e3825e75dbca",
     "model": "gemma4:12b"
   },
   "聖克里斯多福及尼維斯": {
@@ -12467,10 +12499,7 @@
   "躺平": {
     "gloss": "Lying flat or giving up on competition.",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b",
-    "notes": "Fuente: caris-events/invade (CC0)",
-    "origin": "Un término popular en China de 2021, que indica abandonar la competencia y dejar de esforzarse por cumplir con las expectativas sociales. Es el antónimo de 「內卷」 (invención/competencia excesiva). En Taiwán, el término equivalente es 「擺爛」 o 「我就爛」. Este término refleja la resistencia pasiva de la generación joven en China frente a la cultura laboral de 996.",
-    "textHash": "81fea4aa22a5"
+    "model": "gemma4:12b"
   },
   "車掌": {
     "gloss": "A train conductor.",
@@ -13679,8 +13708,8 @@
     "textHash": "42f04de42fe4"
   },
   "電鍋": {
-    "gloss": "Olla eléctrica",
-    "glossHash": "ce9940c00342",
+    "gloss": "Olla eléctrica para cocinar arroz.",
+    "glossHash": "2c978b4e3679",
     "model": "gemma4:12b"
   },
   "震央": {

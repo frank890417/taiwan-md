@@ -251,8 +251,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "tuyệt vời",
-    "glossHash": "e2dc6ff2b5a5",
+    "gloss": "Tuyệt vời, giỏi, hay",
+    "glossHash": "4a1fd9c58997",
     "model": "gemma4:12b",
     "notes": "「贊」(Trung Quốc) = 「讚」(Đài Loan) (nghĩa là khen ngợi/rất tuyệt). Đài Loan dùng chữ 「讚」, Trung Quốc giản lược thành 「赞」, khi chuyển về phồn thể sẽ trở lại thành 「贊」",
     "textHash": "156fc8ba9723"
@@ -499,13 +499,7 @@
   "channel-pathway": {
     "gloss": "Channel",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b",
-    "notes": "Người Đài Loan khi nghe 「溝通渠道」 sẽ cảm thấy đó là từ ngữ của Trung Quốc. Tuy nhiên, cùng với sự giao lưu giữa hai bờ, một số phương tiện truyền thông tại Đài Loan cũng bắt đầu xuất hiện cách dùng trừu tượng của 「渠道」.",
-    "origin": "Đài Loan nói 「管道」 (kênh liên lạc, kênh bán hàng), Trung Quốc nói 「渠道」 (kênh liên lạc, kênh bán hàng).",
-    "taiwan_path": "「管道」 của Đài Loan chỉ các lộ trình hoặc đường dẫn trừu tượng, ví dụ như 「透過管道聯繫」 (liên lạc qua kênh), 「行銷管道」 (kênh tiếp thị). 「渠道」 tại Đài Loan chỉ dùng để chỉ các kênh dẫn nước vật lý.",
-    "china_path": "「渠道」 của Trung Quốc được sử dụng rộng rãi cho các nghĩa trừu tượng, 「銷售渠道」 (kênh bán hàng), 「信息渠道」 (kênh thông tin), 「溝通渠道」 (kênh liên lạc) đều là những cách dùng tiêu chuẩn.",
-    "fork_cause": "Mức độ mở rộng ngữ nghĩa của từ 「渠道」 giữa hai bờ là khác nhau. Đài Loan giữ nguyên nghĩa vật lý, trong khi Trung Quốc sử dụng rộng rãi cho các nghĩa trừu tượng.",
-    "textHash": "8abb877765ac"
+    "model": "gemma4:12b"
   },
   "chu-fang-jian": {
     "gloss": "Đơn thuốc y tế",
@@ -3106,6 +3100,11 @@
     "glossHash": "1f3072d307ce",
     "model": "gemma4:12b"
   },
+  "仲介": {
+    "gloss": "Người môi giới (bất động sản)",
+    "glossHash": "e78b0f195b51",
+    "model": "gemma4:12b"
+  },
   "任務欄": {
     "gloss": "thanh tác vụ (taskbar)",
     "glossHash": "2fe13c0704f0",
@@ -3560,11 +3559,7 @@
   "優酪乳": {
     "gloss": "sữa chua",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b",
-    "notes": "Cùng chỉ sản phẩm sữa lên men (yogurt), tại Đài Loan cũng có người gọi là 「優格」(loại đậm đặc hơn kiểu Hy Lạp).",
-    "taiwan_path": "Đài Loan gọi sữa lên men là 「優酪乳」, đây là cách đặt tên địa phương tại Đài Loan bắt nguồn từ từ ヨーグルト trong tiếng Nhật.",
-    "china_path": "Trung Quốc gọi sữa lên men là 「酸奶」, nghĩa là sữa có vị chua.",
-    "textHash": "980428383bb4"
+    "model": "gemma4:12b"
   },
   "優養化": {
     "gloss": "hiện tượng phú dưỡng",
@@ -5010,6 +5005,11 @@
     "notes": "Nguồn: caris-events/invade (CC0)",
     "origin": "Chỉ việc kiếm tiền thông qua các phương thức hợp pháp nhưng không đạo đức, đôi khi cũng dùng để mô tả việc những người nổi tiếng trên mạng (influencers) lợi dụng tình cảm của người hâm mộ để kiếm tiền.",
     "textHash": "f2d6e2226251"
+  },
+  "國中教育會考": {
+    "gloss": "Kỳ thi tuyển sinh vào cấp ba",
+    "glossHash": "9c5a2d049802",
+    "model": "gemma4:12b"
   },
   "國企": {
     "gloss": "doanh nghiệp nhà nước",
@@ -6494,6 +6494,11 @@
     "glossHash": "8295561dae1c",
     "model": "gemma4:12b"
   },
+  "廁所": {
+    "gloss": "Nhà vệ sinh",
+    "glossHash": "88f193f1f816",
+    "model": "gemma4:12b"
+  },
   "廣告區": {
     "gloss": "khu vực quảng cáo",
     "glossHash": "571f3d603f32",
@@ -6514,9 +6519,19 @@
     "glossHash": "e6d6de0f4d6f",
     "model": "gemma4:12b"
   },
+  "延長線": {
+    "gloss": "Dây nối dài hoặc ổ cắm điện",
+    "glossHash": "90cafe869060",
+    "model": "gemma4:12b"
+  },
   "建教合作": {
     "gloss": "hợp tác giáo dục và đào tạo",
     "glossHash": "508afc305efb",
+    "model": "gemma4:12b"
+  },
+  "建案": {
+    "gloss": "Dự án xây dựng nhà ở",
+    "glossHash": "096928d923f9",
     "model": "gemma4:12b"
   },
   "建構函式": {
@@ -8571,13 +8586,18 @@
     "origin": "Chỉ một loại chất liệu kính có bề mặt thô ráp, không trong suốt, thường được sử dụng để trang trí cho các vách ngăn, cửa sổ, v.v.",
     "textHash": "8441e0b0546a"
   },
+  "毛胚屋": {
+    "gloss": "Nhà thô chưa hoàn thiện nội thất",
+    "glossHash": "528c58d76bf8",
+    "model": "gemma4:12b"
+  },
   "民政局": {
     "gloss": "Văn phòng hộ tịch",
     "glossHash": "3114a546b66d",
     "model": "gemma4:12b",
-    "notes": "Nguồn: caris-events/invade (CC0)",
-    "origin": "Cơ quan dân chính tại Đài Loan thường được sử dụng để quản lý bầu cử tự trị, hướng dẫn các tổ chức tôn giáo, và các nghiệp vụ không giống với 民政局 (Cục Dân chính) của Trung Quốc.",
-    "textHash": "3a67a8810270"
+    "textHash": "98f3f8c4a871",
+    "notes": "2026-12-13 Chi Ngữ Hải Tuần (issue #2297) thuật lại việc trẻ em khi nói về đăng ký kết hôn có dùng từ 「民政局」. Mục gốc viết là \"Cơ quan dân chính của Đài Loan thường được dùng để quản lý bầu cử tự trị, hướng dẫn đoàn thể tôn giáo, nghiệp vụ không giống với 民政局 của Trung Quốc\", sau khi kiểm tra quy định của thành phố Đài Bắc đã sửa đổi: Các 戶政事務所 (Văn phòng hộ tịch) tại các quận của thành phố Đài Bắc trực thuộc 民政局 (Cục dân chính), sự khác biệt nằm ở việc hai bên nói như thế nào về việc \"đăng ký kết hôn làm ở đâu\". Ghi chú về tính trung thực: Chỉ kiểm tra quy định tổ chức của thành phố Đài Bắc, việc trực thuộc (là 民政局 hay 民政處) của các 戶政事務所 tại các huyện và thành phố khác chưa được xác nhận từng cái một.",
+    "origin": "Nơi để đi đăng ký kết hôn. Cơ quan đăng ký hôn nhân của Trung Quốc là bộ phận dân chính của chính quyền nhân dân cấp huyện (Điều 2 của \"Quy định đăng ký hôn nhân\"), nên trong khẩu ngữ nói là \"đến 民政局 để đăng ký kết hôn\"; tại Đài Loan là hai bên đăng ký tại cơ quan hộ tịch (Điều 982 của Luật Dân sự), mọi người nói là \"đến 戶政事務所\". Đài Loan cũng có 民政局, là các cục và sở của chính quyền thành phố trực thuộc trung ương và chính quyền huyện, các 戶政事務所 tại các quận của thành phố Đài Bắc trực thuộc 民政局 của chính quyền thành phố Đài Bắc, nhưng nơi làm thủ tục đăng ký kết hôn là 戶政事務所, đời thường không nói là \"đến 民政局 kết hôn\"."
   },
   "民族誌": {
     "gloss": "Tộc chí",
@@ -9028,7 +9048,9 @@
   "營運": {
     "gloss": "vận hành",
     "glossHash": "c5d636afcfab",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Từ điển \"Từ vựng thông dụng tại hai bờ\" liệt kê cả hai từ, ý nghĩa giống nhau (đưa phương tiện giao thông vào kinh doanh và vận hành; quản lý và vận hành). Mục 「運營」 có chú thích \"Đài Loan dùng 『營運』「, mục 「營運」 có chú thích \"Trung Quốc cũng dùng 『運營』\". Các công ty và đơn vị giao thông tại Đài Loan sử dụng 營運, và \"營運長\" cũng là chức danh tại Đài Loan (Trung Quốc gọi là 首席運營官). Phụ lục \"Bảng đối chiếu từ ngữ thông dụng hai bờ\" trong cuốn \"Từ điển Quốc ngữ Bản rút gọn\" của Bộ Giáo dục cũng liệt kê nhóm này: từ ngữ Đài Loan là 「營運」, từ ngữ Trung Quốc là 「運營／運營」, nghĩa là Trung Quốc dùng cả hai loại, còn Đài Loan chỉ dùng 營運. 2026-12-13 Chi Ngữ Hải Tuần (issue #2297) chuyển từ người đọc Threads chỉ ra rằng đại diện quan hệ công chúng của một hãng hàng không đã nói 「運營」, nhưng không tìm thấy nguồn gốc câu nói gốc của đại diện đó, nên không liệt vào ví dụ sử dụng. Ghi chú trung thực: Không tìm thấy nguồn gốc về việc hai từ này được phân tách khi nào và như thế nào; từ 「運営」 trong tiếng Nhật có thứ tự giống với Trung Quốc, đợt này không truy cứu xem có liên quan hay không.",
+    "textHash": "867548c64998"
   },
   "營運長": {
     "gloss": "Giám đốc điều hành",
@@ -9749,6 +9771,11 @@
     "taiwan_path": "Đài Loan gọi khu dân cư là 「社區」, dùng để chỉ chung các đơn vị cư trú bao gồm nhà ở và các tiện ích chung.",
     "china_path": "Trung Quốc gọi các khu dân cư khép kín là 「小區」, thường có tường bao và bảo vệ.",
     "textHash": "def1df3467be"
+  },
+  "社會保險": {
+    "gloss": "Bảo hiểm xã hội",
+    "glossHash": "5a067e7b734d",
+    "model": "gemma4:12b"
   },
   "社死": {
     "gloss": "Xấu hổ đến mức muốn độn thổ",
@@ -10652,6 +10679,11 @@
   "考古題": {
     "gloss": "đề thi cũ",
     "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
+  "考研究所": {
+    "gloss": "Thi cao học",
+    "glossHash": "e3825e75dbca",
     "model": "gemma4:12b"
   },
   "聖克里斯多福及尼維斯": {
@@ -12418,10 +12450,7 @@
   "躺平": {
     "gloss": "Từ bỏ nỗ lực, sống thụ động",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b",
-    "notes": "Nguồn: caris-events/invade (CC0)",
-    "origin": "Từ lóng phổ biến tại Trung Quốc năm 2021, thể hiện việc từ bỏ cạnh tranh, không còn nỗ lực theo đuổi những kỳ vọng của xã hội. Là từ trái nghĩa với 「內卷」 (nội cuốn). Tại Đài Loan, từ tương ứng là 「擺爛」 hoặc 「我就爛」. Từ này phản ánh sự kháng cự tiêu cực của thế hệ trẻ tại Trung Quốc đối với văn hóa làm việc 996.",
-    "textHash": "81fea4aa22a5"
+    "model": "gemma4:12b"
   },
   "車掌": {
     "gloss": "Nhân viên soát vé trên tàu",
@@ -13633,8 +13662,8 @@
     "textHash": "42f04de42fe4"
   },
   "電鍋": {
-    "gloss": "nồi cơm điện",
-    "glossHash": "ce9940c00342",
+    "gloss": "Nồi cơm điện",
+    "glossHash": "2c978b4e3679",
     "model": "gemma4:12b"
   },
   "震央": {
