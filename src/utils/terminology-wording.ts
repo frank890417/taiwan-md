@@ -127,8 +127,9 @@ export function termWording(i: TermWordingInput): TermWording {
         bucket,
         lead: `「${c}」兩岸都在用，但語感與常用度不太一樣；台灣這邊比較常說「${t}」${alt}。`,
         faqAnswer: `「${c}」兩岸都用，但語感不同；台灣這邊比較常說「${t}」。`,
-        seoLead: `中國說「${c}」，台灣說「${t}」。`,
-        heroSubtitle: `在台灣，「${c}」要說「${t}」。`,
+        // OBSERVER-QUEUE #156 A（2026-12-13）：F 類是兩岸都用的詞，頁首與 meta 不說「要說」。
+        seoLead: `「${c}」兩岸都用，台灣比較常說「${t}」。`,
+        heroSubtitle: `「${c}」兩岸都用，台灣比較常說「${t}」。`,
       };
     case 'evidenced':
       return {
@@ -274,6 +275,8 @@ export interface TermSeoInput {
   seoLead: string;
   /** 分類說明句；只有 showFork 時才傳，否則 ''。 */
   forkBlurb: string;
+  /** termWording(...).bucket；'same-word'（F 類）標題不寫成「台灣用語是／台灣說」。 */
+  bucket?: TermWordingBucket;
 }
 
 export interface TermSeo {
@@ -295,16 +298,23 @@ export function termSeo(i: TermSeoInput): TermSeo {
     // 原句型，一字不動（2026-06-22 起）。
     return {
       kind: 'lookup',
-      title: `「${c}」台灣怎麼說？台灣用語是「${t}」`,
+      title:
+        i.bucket === 'same-word'
+          ? `「${c}」台灣怎麼說？兩岸都用，台灣比較常說「${t}」`
+          : `「${c}」台灣怎麼說？台灣用語是「${t}」`,
       description: i.seoLead + (i.forkBlurb || '') + tail,
     };
   }
 
   // 標題裡的台灣說法拿掉括號註記（「社畜（日源）」→「社畜」），描述照原樣。
   const tShort = t.replace(/（[^）]*）|\([^)]*\)/g, '').trim() || t;
+  const saysTw =
+    i.bucket === 'same-word'
+      ? `台灣比較常說「${tShort}」`
+      : `台灣說「${tShort}」`;
   const title = i.gloss.zhuyin
-    ? `「${c}」是什麼意思、注音怎麼念？台灣說「${tShort}」`
-    : `「${c}」是什麼意思？台灣說「${tShort}」`;
+    ? `「${c}」是什麼意思、注音怎麼念？${saysTw}`
+    : `「${c}」是什麼意思？${saysTw}`;
   // 字義句一定在、台灣說法一定在；注音接在字義後面，分類說明與結尾依序塞，
   // 塞不下就不放。
   const fits = (s: string) => s.length <= TERM_DESC_MAX;
