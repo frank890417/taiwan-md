@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T16:14:17+08:00",
-    "zhCommitHead": "7b275480e1",
+    "lastUpdated": "2026-12-13T16:17:30+08:00",
+    "zhCommitHead": "b55f05a13c",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1279,
-        "fresh": 1210,
+        "fresh": 1211,
         "stale": 16,
         "metadata_stale": 15,
-        "missing": 38,
+        "missing": 37,
         "orphan": 0
       },
       "ko": {
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1279,
-        "fresh": 1215,
+        "fresh": 1216,
         "stale": 19,
         "metadata_stale": 11,
-        "missing": 34,
+        "missing": 33,
         "orphan": 0
       },
       "vi": {
@@ -22550,8 +22550,8 @@
           "sourceContentHash": "sha256:0ec65a464dbd930b",
           "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
           "translatedAt": "2026-12-13T09:10:01+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b55f05a1",
+          "translationLastModified": "2026-12-13T16:14:17+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 28071,
@@ -106129,7 +106129,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Politics/recall-system.md",
+          "translatedFrom": "Politics/罷免制度.md",
+          "sourceCommitSha": "be1bd7bcc2",
+          "sourceContentHash": "sha256:267489414d60086d",
+          "sourceBodyHash": "sha256:47feed58c2dbb0a9",
+          "translatedAt": "2026-12-13T09:10:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 37199,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -108296,8 +108309,8 @@
           "sourceContentHash": "sha256:ec35ec460c06d961",
           "sourceBodyHash": "sha256:743d45ab2ae95b22",
           "translatedAt": "2026-12-13T09:10:01+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b55f05a1",
+          "translationLastModified": "2026-12-13T16:14:17+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 24673,
@@ -108341,7 +108354,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Politics/2027-legislative-by-elections.md",
+          "translatedFrom": "Politics/2027立委補選.md",
+          "sourceCommitSha": "e94a5e6bc5",
+          "sourceContentHash": "sha256:ec35ec460c06d961",
+          "sourceBodyHash": "sha256:743d45ab2ae95b22",
+          "translatedAt": "2026-12-13T09:10:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 27755,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -205916,8 +205942,8 @@
           "sourceContentHash": "sha256:ec357434d2ab4833",
           "sourceBodyHash": "sha256:9729ff78cf054225",
           "translatedAt": "2026-12-13T09:10:01+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b55f05a1",
+          "translationLastModified": "2026-12-13T16:14:17+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 22495,
