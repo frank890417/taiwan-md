@@ -1,6 +1,6 @@
 ---
 title: 'Chiang Wei-shiu: The Healer Who Diagnosed Colonial Pathologies Through "Clinical Lectures"'
-description: 'In 1921, physician Chiang Wei-shiu published the "Clinical Lectures," personifying Taiwan as an "intellectually malnourished child of world culture" and diagnosing its ailment as intellectual malnutrition. He founded the Taiwan Cultural Association and the first legal political party, the Taiwan People''s Party, spending over ten years in prison while weaving a network of awakening between Da''an Hospital and Chunfeng Dehui Building, leaving behind the legacy: "Compatriots must unite; unity is truly powerful."'
+description: 'In 1921, physician Chiang Wei-shiu published the "Clinical Lectures," personifying Taiwan as an "intellectually malnourished child of world culture" and diagnosing its ailment as intellectual malnutrition. He founded the Taiwan Cultural Association and the first legal political party, the Taiwan People''s Party, and was arrested or detained more than ten times, spending a total of 144 days in prison. He built a network of awakening between Da''an Hospital and Chunfeng Dehui Building, leaving behind the legacy: "Compatriots must unite; unity is truly powerful."'
 date: 2026-04-28
 category: 'People'
 tags:
