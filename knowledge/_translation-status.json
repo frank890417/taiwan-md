@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T04:54:33+08:00",
-    "zhCommitHead": "f5b19b48e1",
+    "lastUpdated": "2026-12-14T04:59:36+08:00",
+    "zhCommitHead": "c64ffd596b",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1302,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 22,
         "metadata_stale": 12,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "ja": {
@@ -204090,11 +204090,11 @@
           "sourceContentHash": "sha256:348b425412c24d03",
           "sourceBodyHash": "sha256:d777d69bf43315f8",
           "translatedAt": "2026-12-14T01:07:40+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c64ffd59",
+          "translationLastModified": "2026-12-14T04:54:34+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 45227,
+          "bytes": 45229,
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
@@ -207027,7 +207027,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/zheng-keshuang.md",
+          "translatedFrom": "History/鄭克塽.md",
+          "sourceCommitSha": "5b52c57639",
+          "sourceContentHash": "sha256:c52e676d7dc76fa1",
+          "sourceBodyHash": "sha256:c8a7d007886b7534",
+          "translatedAt": "2026-12-14T01:07:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 39887,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -232099,8 +232112,8 @@
           "sourceContentHash": "sha256:b642f5cd3b0b85c3",
           "sourceBodyHash": "sha256:4b090c21c12ce0a9",
           "translatedAt": "2026-12-13T20:14:32.682604+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c64ffd59",
+          "translationLastModified": "2026-12-14T04:54:34+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 40394,
