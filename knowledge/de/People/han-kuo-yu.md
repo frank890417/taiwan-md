@@ -33,10 +33,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/韓國瑜.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:43806fa3b9658513'
-sourceBodyHash: 'sha256:fe00573219684528'
-translatedAt: '2026-11-17T17:22:28.658014+00:00'
+sourceCommitSha: '585ff6641f'
+sourceContentHash: 'sha256:fb78ab971b25b2b5'
+sourceBodyHash: 'sha256:7ed306649a0d3c1b'
+translatedAt: '2026-12-13T09:46:30.392292+00:00'
 ---
 
 # Han Kuo-yu
@@ -152,39 +152,40 @@ Am ersten Tag der Sitzung am 1. Februar wurde Han Kuo-yu von den Fraktionen Blau
 
 Von der Amtsenthebung zum Parlamentspräsidenten dauerte **3 Jahre und 8 Monate**.
 
-## Schlusswort: Zwei Leben eines Politikers
+## Fazit: Zwei Leben eines Politikers
 
-Die Geschichte von Han Kuo-yu hat eine Dimension, die selten genau betrachtet wird: **Er ist der erste Politiker in Taiwans demokratischem System, der sowohl Absetzung als auch Wiederaufstieg erlebt hat.**
+Die Geschichte von Han Kuo-yu hat eine Ebene, die selten genau betrachtet wird: **Er ist der erste Politiker im demokratischen System Taiwans, der gleichzeitig eine Absetzung (Recall) und eine politische Wiederauferstehung erlebt hat.**
 
-Der Weg vom Abgang im Juni 2020 bis zum Amt des Parlamentspräsidenten im Februar 2024 hatte kein Präzedenzfall in den vier Jahrzehnten nach der Demokratisierung Taiwans. Chen Shui-bian kehrte nach seiner Anklage nicht wieder auf; Song Chu-yu wechselte mehrmals als Vorsitzender der TPP, kehrte aber nie ins Zentrum zurück. Han Kuo-yu ist **der Einzige, der eine Amtsenthebung auf parlamentarischer Ebene durchlief und dann ein höchstes Amt im nationalen Parlament bekleidete.**
+Vom Absetzen im Juni 2020 bis zum Amtsantritt als Präsident des Legislativ-Yuans im Februar 2024 – dieser Weg war in den vier Jahrzehnten nach der Demokratisierung Taiwans beispiellos. Chen Shui-bian erlebte nach seiner Anklage keine politische Wiederauferstehung; Lien Chan zog sich nach dem Verlust des Parteivorsitzes ins Hintertreffen zurück; So Chu-yu erlebte zwar Höhen und Tiefen als Vorsitzender der People First Party, kehrte jedoch nie in den zentralen Machtkern zurück. Han Kuo-yu ist die **einzige Person, die eine Absetzung auf verfassungsrechtlicher Ebene erlebt hat und anschließend ein Amt im höchsten Organ des Parlaments besetzt.**
 
-Die Bedeutung dieser Geschichte liegt nicht in seiner Person. Sie liegt darin, was die **tatsächliche Wirkung des Systems der Amtsenthebung** ist.
+Die Bedeutung dieser Tatsache liegt nicht in seiner Person. Sie liegt in der Frage: **Was ist die tatsächliche Wirkung des Instruments des Recall?**
 
-Aus Sicht des Designs ist die Amtsenthebung die letzte Bestrafung der Bürger für einen Amtsträger. Aber anhand von Han Kuo-yu zeigt sich, dass die Amtsenthebung lediglich „den Verlust eines bestimmten Amtes“ bedeutet und nicht „den Verlust des politischen Lebens“. Die Wähler konnten ihn als Bürgermeister absetzen, aber sie konnten ihn nicht als Abgeordneten, Vorsitzenden oder in irgendeiner anderen Funktion absetzen. Er konnte warten – bis eine neue Gelegenheit auftauchte, dann konnte er zurückkehren.
+Nach dem Design ist ein Recall die ultimative Strafe des Volkes für Amtspflichtverletzungen. Doch am Beispiel von Han Kuo-yu zeigt sich, dass ein Recall faktisch nur den „Verlust eines spezifischen Amtes“ bedeutet, nicht jedoch den „Verlust der politischen Existenz“. Dass die Wähler ihn als Bürgermeister von Kaohsiung absetzten, bedeutete nicht, dass sie ihn auch als Legislator, als Parteivorsitzenden oder in jedem anderen Amt absetzen konnten. Er konnte warten – sobald sich eine neue Chance bot, konnte er zurückkehren.
 
-Dies ist ein interessantes Merkmal des taiwanesischen politischen Systems: **Ein einzelnes Amt kann entzogen werden, aber ein einzelner Politiker nicht lebenslang verboten werden.** Dieses Merkmal hat seinen Sinn (Vermeidung politischer Verfolgung, Erhaltung der Wahlfreiheit), aber es hat auch seine Kosten (gescheiterte Politiker können immer wieder auferstehen).
+Dies ist ein interessantes Merkmal des verfassungsrechtlichen Systems Taiwans: **Einzelne Ämter können abgelegt werden, aber einzelne Politiker werden nicht lebenslang ausgeschlossen.** Dieses Merkmal hat seine Berechtigung (Vermeidung politischer Verfolgung, Wahrung der Wahlfreiheit des Volkes), aber es hat auch seinen Preis (gescheiterte Politiker können immer wieder zurückkehren).
 
-Die Rückkehr von Han Kuo-yu im Februar 2024 machte diesen Preis sichtbar. Was bedeutet die Unterschrift dieser 930.000 Wähler, deren Füße ihn vor vier Jahren aus dem Rathaus von Kaohsiung getreten hatten, als er vier Jahre später in den Parlamentssaal trat und das höchste Amt des nationalen Gesetzgebungsorganes antrat?
+Han Kuo-yus Rückkehr im Februar 2024 hat diesen Preis sichtbar gemacht. Wenn die Person, die von 930.000 Wählern aus dem Rathaus von Kaohsiung „hinausgetreten“ wurde, vier Jahre später in den Plenarsaal des Legislativ-Yuans tritt, um den höchsten parlamentarischen Posten des Landes zu vereidigen – was bedeuten dann diese 930.000 Stimmen der Bürger von Kaohsiung?
 
-Eine Interpretation lautet: Das demokratische System hält keinen Groll. Die Amtsenthebung ist eine Entscheidung für den Augenblick, keine ewige Verurteilung.
+Eine Interpretation lautet: Das demokratische System hegt keinen Groll. Ein Recall ist eine Entscheidung über die Gegenwart, kein ewiges Urteil.
 
-Eine andere Interpretation lautet: Die Amtsenthebung ist von Natur aus begrenzt. Sie garantiert das Recht, „einen Bürgermeister zu ersetzen“, aber nicht das Recht, „diese Person nie wieder zu sehen“. Das demokratische System ist ein Verfahren, keine Emotion.
+Eine andere Interpretation lautet: Ein Recall ist konstruktionsbedingt begrenzt. Er garantiert das Recht, „einen Bürgermeister auszutauschen“, aber er garantiert nicht das Recht, „diese Person niemals wiederzusehen“. Das demokratische System ist ein Verfahren, keine Emotion.
 
-Die Wahrheit liegt wahrscheinlich dazwischen. Und Han Kuo-yu selbst ist möglicherweise der stillste Nutznießer dieser prozeduralen Lücke.
+Die Wahrheit liegt möglicherweise dazwischen. Und Han Kuo-yu selbst ist womöglich der leiseste Profiteur dieser verfahrenstechnischen Lücke.
 
 ---
 
-**Weiterführende Lesestoffe**:
+**Weiterführende Literatur**:
 
-- [2026 Zheng-Shi Treffen: Zehn Jahre Wiedersehen von KMT und DPP in zehn Minuten](/de/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — Die Haushaltsverhandlungen des Parlaments im April 2026 werden von Han Kuo-yu geleitet; das Timing des Zheng-Shi Treffens mit dem Sondergesetz für den Haushalt ist dieselbe Woche.
-- [Cheng Li-wen (鄭麗文)](/de/people/cheng-li-wun) — Zwei der wichtigsten Figuren der KMT in den Jahren 2025–2026, eine als Parteivorsitzende und die andere als Parlamentspräsidentin, repräsentieren unterschiedliche Ökosysteme innerhalb der Partei.
-- [Hsiao Mi-ching (蕭美琴)](/de/people/hsiao-bi-khim) — Zum Vergleich: Hsiao Mi-ching gewann erst nach sechs Jahren in Hualien einmal ein Abgeordnetenmandat; Han Kuo-yu wurde in Kaohsiung in 528 Tagen abgesetzt. Die Zeitkurven der Demokratie sind vielfältig.
-- [Taiwanische politische Landschaft und Wahlsystem](/de/society/taiwan-political-landscape-and-electoral-system) — Warum ermöglicht das System der nicht gewählten Mandate die Wiederbelebung von „abgesetzten Politikern“ wie Han Kuo-yu? Die Antwort liegt in den Wahlregeln selbst.
-- [Ko Wen-je (柯文哲)](/de/people/ko-wen-je) — Eine weitere Figur, die von einem Laien zum Bürgermeister, vom Bürgermeister zum Präsidentschaftskandidaten und vom Präsidentschaftskandidaten zur Sturmschwerpunktfigur wurde; ihre Struktur des „Aufstiegs und Falls“ ähnelt der von Han Kuo-yu.
-- [Lu Hsiao-yan (盧秀燕)](/de/people/lu-hsiu-yan) — Der andere Pol der Han-Welle im Jahr 2018, die Bürgermeisterin von Taichung, die von einem blauen zu einem roten Gebiet wechselte, im selben Jahr wie Han Kuo-yu.
-- [Hsu Chao-xin (徐巧芯)](/de/people/hsu-chiao-hsin) — Die Hauptverfechterin der 800-Milliarden-Dollar-Waffenbeschaffungsstreitigkeiten von 2026 und eine Schlüsselbeteiligte bei den Verhandlungen des Parlamentspräsidenten Han Kuo-yu.
-- [Ji Lin-lian (季麟連)](/de/people/ji-lin-lian) — Der stellvertretende Vorsitzende, der am 29. April 2026 in der Plenarsitzung verkündete: „Wer sich durch den Verkauf der Partei Ruhm verschafft, sollte seinen Parteizugehörigkeit verlieren“; das eigentliche Ziel dieser Aussage war Han Kuo-yu.
-- [Cheng Bo-en (曾博恩)](/de/people/bernard-tseng) — Im Dezember 2019 trat Han Kuo-yu in die dritte Staffel von Boen Nightly Show ein, wobei er nur verlangte, „nicht über Frisuren zu scherzen“, und Boen bezeichnete ihn als „vertrauter Fremder“.
+- [2026 Zheng-Xi-Treffen: Die zehn Minuten, in denen sich die Führer von KMT und KPCh nach zehn Jahren wiedersehen](/de/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — Die Budgetverhandlungen im Legislativ-Yuans im April 2026 wurden von Han Kuo-yu geleitet; das Zheng-Xi-Treffen und der Sondergesetzentwurf für die Budgetverhandlungen des Legislativ-Yuans fanden in derselben Woche statt.
+- [Cheng Li-wen](/de/people/cheng-li-wun) — Zwei der wichtigsten Persönlichkeiten der KMT in den Jahren 2025–2026: eine als Parteivorsitzende, die andere als Präsidentin des Legislativ-Yuans, die unterschiedliche Ökosysteme innerhalb der Partei repräsentieren.
+- [Hsiao Bi-khim](/de/people/hsiao-bi-khim) — Zum Vergleich: Hsiao Bi-khim brauchte sechs Jahre in Hualien, um ein Mandat im Legislativ-Yuans zu gewinnen; Han Kuo-yu wurde in Kaohsiung bereits nach 528 Tagen abgesetzt. In der Demokratie gibt es viele verschiedene Zeitkurven.
+- [Politisches Umfeld und Wahlsystem in Taiwan](/de/society/taiwan-political-landscape-and-electoral-system) — Warum ermöglicht das System der Parteilisten-Abgeordneten die Wiederauferstehung von Politikern wie Han Kuo-yu? Die Antwort liegt in den Wahlregeln selbst.
+- [Ko Wen-je](/de/people/ko-wen-je) — Eine weitere Figur, deren Weg vom Laien zum Bürgermeister, vom Bürgermeister zum Präsidentschaftskandidaten und vom Präsidentschaftskandidaten zum Zentrum eines Sturms führte; die Struktur ihres „raschen Aufstiegs und Falls“ ähnelt der von Han.
+- [Han-Welle](/politics/韓流) — Die politische Strömung um ihn herum zwischen 2018 und 2020: Slogans, „Han-Fans“, Ausstrahlungseffekte und das Recall-Verfahren.
+- [Lu Show-ey](/de/people/lu-hsiu-yan) — Das andere Extrem der Han-Welle von 2018; sie wurde im selben Jahr wie Han als Bürgermeisterin von Taichung gewählt und wandelte die politische Landschaft um.
+- [Hsu Chiao-hsin](/de/people/hsu-chiao-hsin) — Eine treibende Kraft in der 800-Milliarden-NT$-Debatte über Rüstungskäufe im Jahr 2026 und eine Schlüsselperson bei den Verhandlungen unter Legislativ-Yuans-Präsident Han Kuo-yu.
+- [Ji Lin-lien](/de/people/ji-lin-lian) — Der Vizevorsitzende, der auf der Zentralkomitee-Sitzung am 29.04.2026 drohte, dass „wer die Partei für den eigenen Ruhm verkauft, die Parteimitgliedschaft verlieren sollte“; das eigentliche Ziel dieser Aussage war Han Kuo-yu.
+- [Tseng Po-en](/de/people/bernard-tseng) — Im Dezember 2019 war Han Kuo-yu Gast in der dritten Staffel von „Po-en Nightly Show“; seine einzige Forderung war: „Macht keine Witze über meine Frisur“. Po-en bezeichnete ihn als „den vertrautesten Fremden“.
 
 ## Quellenangaben
 
