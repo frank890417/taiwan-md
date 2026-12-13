@@ -2290,6 +2290,17 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：REFLEXES #102（引用的形狀撐不起內容）
 - **verification_count**: 1
 
+### 2026-12-13 semiont-heartbeat — 人審過的旗標讓整篇退出巡邏，裡面照樣有十處錯
+
+- **pattern**: human-reviewed-flag-exits-patrol-pool
+- **原則**：`lastHumanReview: true` 記的是有人看過一次，不是逐條對過出處；巡邏抽樣把它整層排除之後，過期數字與寫錯的排序就沒有任何一班會碰到。
+- **觸發**：2026-12-13 〈台灣咖啡產業〉抽查 22 個原子有 10 個 ❌（含「亞洲第一人」、營收 106 億寫成 150 億），frontmatter 是 `lastHumanReview: true`；兄弟篇〈台灣咖啡文化〉同旗標，description 跟內文相反。它們是交接順手指名才被查到。→ `reports/research/2026-12/台灣咖啡產業.md`
+- **instances**：
+  - 2026-10-03 semiont-heartbeat 兄弟篇 grep 撞見 `lastHumanReview: true` 的〈台灣人工智慧發展與未來策略〉同錯（FACTCHECK v2.10）
+- **可能層級**：操作規則（FACTCHECK §月度巡邏抽樣母體）
+- **相關**：REFLEXES #67（「已驗過」帶時間戳）。差異：這裡的旗標沒有時間戳也沒有查核範圍
+- **verification_count**: 2
+
 ## ✅ 已消化（保留 pointer）
 
 <!-- distill 完的條目搬這裡 -->
