@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T19:22:37+08:00",
-    "zhCommitHead": "d272343e8d",
+    "lastUpdated": "2026-12-13T19:25:39+08:00",
+    "zhCommitHead": "b65e919d2f",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1279,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 28,
         "metadata_stale": 7,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       },
       "id": {
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1279,
-        "fresh": 1169,
-        "stale": 38,
+        "fresh": 1170,
+        "stale": 37,
         "metadata_stale": 42,
         "missing": 30,
         "orphan": 0
@@ -72311,18 +72311,18 @@
         "de": {
           "path": "de/Society/zoo-and-exhibition-animal-ethics.md",
           "translatedFrom": "Society/動物園與展演動物倫理.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:0ca0048f5fb189e0",
-          "sourceBodyHash": "sha256:2b440f6d5e5bb010",
-          "translatedAt": "2026-09-26T10:22:57+08:00",
+          "sourceCommitSha": "6d4e5104a0",
+          "sourceContentHash": "sha256:b076489bbe1ed9ab",
+          "sourceBodyHash": "sha256:22cb1d3079c57386",
+          "translatedAt": "2026-12-13T09:10:28+08:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 19091,
+          "footnoteDefs": 6,
+          "bytes": 19421,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (6→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -106260,8 +106260,8 @@
           "sourceContentHash": "sha256:267489414d60086d",
           "sourceBodyHash": "sha256:47feed58c2dbb0a9",
           "translatedAt": "2026-12-13T09:41:31.984781+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b65e919d",
+          "translationLastModified": "2026-12-13T19:22:38+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 78494,
@@ -203608,8 +203608,8 @@
           "sourceContentHash": "sha256:0e3b7d81be6ff6b7",
           "sourceBodyHash": "sha256:fc81ea10752b3295",
           "translatedAt": "2026-12-13T09:10:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b65e919d",
+          "translationLastModified": "2026-12-13T19:22:38+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 71012,
@@ -206401,7 +206401,20 @@
           "diffSummary": "+1 -0"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/sinckan-manuscripts.md",
+          "translatedFrom": "History/新港文書.md",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:cdbc8bf555cf5534",
+          "sourceBodyHash": "sha256:9729ff78cf054225",
+          "translatedAt": "2026-12-13T11:10:45.978977+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 28016,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/sinckan-manuscripts.md",
@@ -219783,8 +219796,8 @@
           "sourceContentHash": "sha256:fb28ff1f1db9fb81",
           "sourceBodyHash": "sha256:39e9198e41b4609b",
           "translatedAt": "2026-12-13T09:10:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b65e919d",
+          "translationLastModified": "2026-12-13T19:22:38+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 70058,
