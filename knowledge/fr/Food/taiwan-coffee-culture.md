@@ -1,6 +1,6 @@
 ---
 title: 'La culture du café à Taïwan : une île où les supérettes vendent six cents millions de tasses par an'
-description: "Planté sous l'ère japonaise à Gukeng dans le comté de Yunlin, le premier caféier de Taïwan a donné naissance, un siècle plus tard, à un paysage urbain où un café apparaît tous les cinquante mètres. Louisa Coffee a ouvert quelque six cents enseignes, dépassant Starbucks. Le café d'Alishan s'est imposé dans les compétitions internationales. Le café à Taïwan n'a jamais été qu'une simple boisson."
+description: "Planté sous l'ère japonaise à Gukeng dans le comté de Yunlin, le premier caféier de Taïwan a donné naissance, un siècle plus tard, à un paysage urbain où un café apparaît tous les cinquante mètres. Louisa Coffee a un temps compté plus d’enseignes que Starbucks. Le café d'Alishan s'est imposé dans les compétitions internationales. Le café à Taïwan n'a jamais été qu'une simple boisson."
 date: 2026-04-06
 tags:
   [

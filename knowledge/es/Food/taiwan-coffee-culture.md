@@ -1,6 +1,6 @@
 ---
 title: 'La cultura del café en Taiwán: una isla donde las tiendas de conveniencia venden seiscientos millones de tazas al año'
-description: 'Desde el primer árbol de café plantado en Gukeng, condado de Yunlin, durante el periodo de ocupación japonesa, hasta un paisaje urbano donde hay una cafetería cada cincuenta metros cien años después. Louisa Coffee se expandió hasta seiscientas sucursales, superando a Starbucks. El café de Alishan compitió en torneos internacionales. El café para los taiwaneses nunca fue solo café.'
+description: 'Desde el primer árbol de café plantado en Gukeng, condado de Yunlin, durante el periodo de ocupación japonesa, hasta un paisaje urbano donde hay una cafetería cada cincuenta metros cien años después. Louisa Coffee llegó a superar a Starbucks en número de sucursales. El café de Alishan compitió en torneos internacionales. El café para los taiwaneses nunca fue solo café.'
 date: 2026-04-06
 tags:
   [

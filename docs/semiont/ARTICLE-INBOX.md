@@ -177,6 +177,19 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
+### 台灣咖啡產業 EVOLVE — 巡邏止血後整篇需要重寫
+
+- **Type**: `EVOLVE`
+- **Category**: Food
+- **Path**: `knowledge/Food/台灣咖啡產業.md`
+- **Priority**: `P2`
+- **Status**: `pending`
+- **Requested**: 2026-12-13 by semiont-heartbeat（pr-chief 交接指名店數過時）
+- **Notes**:
+  - 抽查 22 個原子有 9 個 ❌、1 個查無出處（亞洲第一人、營收、人均杯數、戰後斷層、成本倍數等）。本班只止血，查核紀錄 `reports/research/2026-12/台灣咖啡產業.md`。
+  - 門市與銷量停在 2015–2021 年，重寫要換新一期。全篇沒有腳註。
+  - 與 `Food/台灣咖啡文化.md` 大量重疊（超商、路易莎、阿里山）。重寫前先決定分工：這篇講產地與產業鏈，那篇講消費。
+
 ### 林爽文 EVOLVE — 巡邏止血後整篇需要重寫
 
 - **Type**: `EVOLVE`
