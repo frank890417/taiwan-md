@@ -34,10 +34,10 @@ relatedDiary: ['2026-07-16-171443-recall-workflow']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/大罷免.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:029c5b96b80df013'
-sourceBodyHash: 'sha256:695400871e5b12aa'
-translatedAt: '2026-11-19T06:39:10.210401+00:00'
+sourceCommitSha: '1320e282b2'
+sourceContentHash: 'sha256:1db55a2c28ebf482'
+sourceBodyHash: 'sha256:6b4cebae9f6d8862'
+translatedAt: '2026-12-13T14:59:00.369884+00:00'
 ---
 
 # Đại bãi miễn: Làn sóng bãi miễn lớn nhất lịch sử với 33 đề án đều không thông qua, đo lường từng thước đo của nền dân chủ Đài Loan
@@ -225,25 +225,26 @@ Trang thứ ba là những đạo luật chưa được sửa đổi: các đi�
 
 Trang thứ tư là cách nhìn nhận từ bên ngoài, các phân tích quốc tế đa phần tập trung vào "sự bế tắc giữa hành chính và lập pháp": Chính phủ vẫn bị chia rẽ tương tự như trước và sau cuộc bãi miễn; ông Templeman cảnh báo rằng "Đài Loan không thể chịu đựng thêm 30 tháng bế tắc chính trị nữa"[^23]. Về phản ứng từ bên ngoài, cần phải xem xét độc lập và chỉ rõ tính chất — đây là sự bày tỏ thái độ của chính quyền nước ngoài đối với nội chính Đài Loan, không nên đặt ngang hàng với góc nhìn nội bộ Đài Loan. Người phát ngôn của Văn phòng Công tác Đài Loan và Hồng Kông thuộc Trung Quốc đại lục đã nhiều lần tuyên bố kể từ ngày 30 tháng 4 rằng cuộc đại bãi miễn đang tạo ra "nỗi kinh hoàng xanh" (green terror) trong lòng đảo[^43]. Ủy ban Quan tâm Công việc Đại lục (Hội đồng Ủy viên lục - MAC) đã bác bỏ vào ngày 23 tháng 7, chỉ trích Bắc Kinh "can thiệp công khai một cách trần trụi, không hề che giấu"[^44]. Sau khi lật đến trang cuối cùng của bản báo cáo, vẫn còn lại một số thứ mà các con số không thể đo lường được.
 
-## Đài Loan hiện lên trên tấm phim âm bản
+## Đài Loan hiện hình trên tấm nền
 
-Ba đợt bỏ phiếu, ba mươi ba vụ việc, không một vụ nào được thông qua.
+Ba đợt bỏ phiếu, ba mươi ba trường hợp, không một trường hợp nào được thông qua.
 
-Xét về kết quả chiến đấu, làn sóng bãi miễn quy mô lớn nhất trong lịch sử Đài Loan này gần như là con số không. Trong lịch sử hiến chính Đài Loan, số lượng lập pháp viên bị bãi miễn thành công cho đến nay vẫn chỉ có duy nhất một người — Trần Bách Duy (Chen Po-wei)[^45] vào năm 2021. Nếu tính bằng "bãi miễn được bao nhiêu người", giới hạn của công cụ này đã được thể hiện rõ ràng.
+Luận kết quả, đợt bãi miễn lớn nhất trong lịch sử Đài Loan gần như trống rỗng. Trong lịch sử hiến chính Đài Loan, cho đến nay vẫn chỉ có một nghị sĩ bị bãi miễn thành công — Trần Bách Vĩ năm 2021[^45]. Nếu tính theo "bãi miễn được mấy người", giới hạn của công cụ này rõ rệt.
 
-Tuy nhiên, trên cùng một tấm phim âm bản đó, còn có những thứ khác hiện lên. Tỷ lệ cử tri đi bỏ phiếu đạt 55,83% vào đêm ngày 26/7 là mức cao kỷ lục trong lịch sử bãi miễn. Quan sát từ Taiwan Lab cho thấy, khi huy động lực lượng, các nhóm vận động bãi miễn dần nhận ra rằng luận điểm "kháng Trung bảo Đài" quá xa rời với người dân bình thường, vì vậy họ đã chuyển trọng tâm đối thoại sang các vấn đề đời sống như trợ cấp thuê nhà, chăm sóc dài hạn và giáo dục, chủ động tiếp cận những tầng lớp cử tri có quan điểm khác nhau — một điều không thường thấy trong các chiến dịch bầu cử trước đây[^46]. Thế hệ công dân đã học được cách tổ chức và cũng học được cách trò chuyện với những người có lập trường khác biệt này sẽ đi về đâu sau khi phong trào kết thúc, cho đến nay tờ _The Reporter_ vẫn coi đây là một đề tài quan sát mở, không ai có thể đưa ra một đáp án định sẵn cho họ[^47].
+Nhưng trên cùng một tấm nền, còn hiện hình những điều khác. Đêm 7/26 tỷ lệ cử tri đi bỏ phiếu 55,83% là mức cao mới trong lịch sử bãi miễn. Quan sát của Đài Loan Dân chủ Thí nghiệm Phòng phát hiện, các đoàn bãi miễn khi vận động dần thấy luận述 "kháng Trung bảo Đài" quá xa với người dân thường, nên chuyển trọng tâm đối thoại sang các vấn đề sinh hoạt như trợ cấp thuê nhà, chăm sóc dài hạn, giáo dục, chủ động tiếp cận những người ở các tầng lớp khác nhau, điều này không phổ biến trên chiến trường bầu cử trước đây[^46]. Toàn thế hệ này học được tổ chức, cũng học được nói chuyện với người khác lập trường, sau khi phong trào tan rã họ sẽ đi về đâu, các nhà báo đến hôm nay vẫn coi đó là một đề tài quan sát mở, không ai có thể viết sẵn câu trả lời cho họ[^47].
 
-Tác giả của _Taiwan Insight_ đã mượn một câu nói cũ từ hơn 170 năm trước để tóm gọn tâm trạng phức tạp đó. Năm 1848, Tổng thống Hoa Kỳ James K. Polk đã mô tả việc mở rộng lãnh thổ sau cuộc chiến tranh Mỹ-Mexico như sau: "Everyone was glad with it, but no one was proud of it" (Mọi người đều thở phào nhẹ nhõm, nhưng không ai cảm thấy tự hào về nó). Tác giả cho rằng câu nói này cũng hoàn toàn đúng với Đài Loan ngày nay[^48].
+Tác giả của Taiwan Insight mượn một câu nói cũ hơn trăm bảy mươi năm để tóm gọn tâm trạng phức tạp ấy. Năm 1848, Tổng thống Mỹ Pôn-ốc (James K. Polk) mô tả sự mở rộng lãnh thổ sau chiến tranh Mỹ - Mê-hi-cô: 「Everyone was glad with it, but no one was proud of it.」（Mọi người đều thoáng một hơi, nhưng không ai cảm thấy tự hào về nó.） Tác giả nói, câu này đặt vào Đài Loan ngày nay vẫn đúng[^48].
 
-Trên màn hình kiểm phiếu lúc đêm muộn, ba chữ "không thông qua" lần lượt sáng lên. Ngày hôm sau, những chiếc lều lấy chữ ký lần lượt được tháo dỡ. Thứ còn sót lại là con số tỷ lệ cử tri đi bỏ phiếu đã lập kỷ lục, và một thế hệ tình nguyện viên lần đầu tiên học được cách tổ chức những người xa lạ. Ba mươi ba vụ không thông qua chính là kết quả của cuộc thử nghiệm này. Giá trị thực sự của cuộc thử nghiệm nằm ở chỗ nó đã đo lường được quá nhiều thứ cùng một lúc — năng lượng huy động, độ cao của ngưỡng cửa pháp lý, và cái giá của sự cực đoan hóa. Những gì đo lường được, cuối cùng vẫn nhiều hơn so với số người bị bãi miễn.
+Trên màn hình khai phiếu đêm hôm đó, ba chữ 「Không thông qua」 lần lượt sáng lên. Hôm sau, các lều ký tên gỡ xuống một cái một. Còn lại con số tỷ lệ bỏ phiếu kỷ lục, và cả một thế hệ tình nguyện viên lần đầu học cách tổ chức những người lạ. Ba mươi ba 「không thông qua」 là kết quả của bài kiểm tra này. Giá trị thực của bài kiểm tra nằm ở chỗ nó một lần đo ra được nhiều thứ đến vậy — năng lượng vận động, độ cao ngưỡng cửa, giá cả của sự cực hóa. Những gì đo được, cuối cùng nhiều hơn những gì bãi miễn được.
 
-**Đọc thêm**:
+**Mở rộng đọc**：
 
-- [Bầu cử Đài Loan và chính trị đảng phái](/vi/history/taiwan-elections-and-party-politics) — Từ sự kiện Trung Lịch đến thế chân kiềng ba đảng, sự tiến hóa lâu dài của chế độ bầu cử và văn hóa bỏ phiếu tại Đài Loan
-- [Dân chủ hóa](/vi/history/taiwan-democratization-history) — Trước khi quyền bãi miễn được đưa vào đời sống hiến chính thường nhật, hành trình từ thời thiết quân luật đến bầu cử trực tiếp của thế hệ đó
-- [Chuyển đổi dân chủ Đài Loan](/vi/history/taiwan-democratization) — Cách thức chế độ uy quyền từng bước trao trả quyền cai trị lại cho nhân dân
-- [Phong trào xã hội và sự tham gia của công dân](/vi/society/social-movements-and-civic-participation) — Từ phong trào Hoa Hướng Dương đến phong trào Thanh Điểu, phả hệ huy động của thế hệ đường phố
-- [Môi trường chính trị và chế độ bầu cử Đài Loan](/vi/society/taiwan-political-landscape-and-electoral-system) — Chiều sâu thể chế của thiết kế ngưỡng cửa và chế độ bầu cử
+- [Bầu cử và chính đảng Đài Loan](/vi/history/taiwan-elections-and-party-politics) — Từ sự kiện Trùng Lịch đến ba đảng cân bằng, sự diễn biến dài hạn của chế độ bầu cử và văn hóa bỏ phiếu Đài Loan
+- [Dân chủ hóa](/vi/history/taiwan-democratization-history) — Trước khi quyền bãi miễn nhập vào nhịp sống hiến chính, hành trình từ cấm nghiêm đến bầu cử trực tiếp của thế hệ đó
+- [Chuyển型 dân chủ Đài Loan](/vi/history/taiwan-democratization) — Thể chế độc tài từng bước nhường quyền thống trị lại cho nhân dân
+- [Phong trào xã hội và tham gia công dân](/vi/society/social-movements-and-civic-participation) — Từ Hoa Hướng Dương đến Chim Xanh, hệ thống động viên của thế hệ đường phố
+- [Môi trường chính trị và chế độ bầu cử Đài Loan](/vi/society/taiwan-political-landscape-and-electoral-system) — Sâu sắc thể chế về chế độ bầu cử bãi miễn và thiết kế ngưỡng
+- [Chế độ bãi miễn](/vi/politics/recall-system) — Từ 2/21 đến 1/4, các chức vụ không áp dụng bãi miễn và sửa đổi quy định về bản sao CMND, lịch sử thể chế của chính quyền bãi miễn
 
 ## Nguồn ảnh
 
