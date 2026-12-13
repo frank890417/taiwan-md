@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T19:17:53+08:00",
-    "zhCommitHead": "fda44db803",
+    "lastUpdated": "2026-12-13T19:22:37+08:00",
+    "zhCommitHead": "d272343e8d",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1279,
-        "fresh": 1213,
+        "fresh": 1214,
         "stale": 23,
         "metadata_stale": 9,
-        "missing": 34,
+        "missing": 33,
         "orphan": 0
       },
       "ru": {
@@ -108198,8 +108198,8 @@
           "sourceContentHash": "sha256:a2d069ec171ef464",
           "sourceBodyHash": "sha256:627004db2abdcee3",
           "translatedAt": "2026-12-13T09:10:28+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d272343e",
+          "translationLastModified": "2026-12-13T19:17:53+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 24367,
@@ -108551,7 +108551,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Politics/2027-legislative-by-elections.md",
+          "translatedFrom": "Politics/2027立委補選.md",
+          "sourceCommitSha": "e94a5e6bc5",
+          "sourceContentHash": "sha256:ec35ec460c06d961",
+          "sourceBodyHash": "sha256:743d45ab2ae95b22",
+          "translatedAt": "2026-12-13T09:10:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 39053,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Politics/2027-legislative-by-elections.md",
@@ -137146,8 +137159,8 @@
           "sourceContentHash": "sha256:d5944d4b7a8d5162",
           "sourceBodyHash": "sha256:ec0089e022e1cf75",
           "translatedAt": "2026-12-13T09:10:28+08:00",
-          "translationLastCommit": "d2116c14",
-          "translationLastModified": "2026-12-08T08:33:09+08:00",
+          "translationLastCommit": "d272343e",
+          "translationLastModified": "2026-12-13T19:17:53+08:00",
           "inferred": false,
           "footnoteDefs": 6,
           "bytes": 23261,
@@ -143096,8 +143109,8 @@
           "sourceContentHash": "sha256:fb78ab971b25b2b5",
           "sourceBodyHash": "sha256:7ed306649a0d3c1b",
           "translatedAt": "2026-12-13T09:46:30.392292+00:00",
-          "translationLastCommit": "14c81397",
-          "translationLastModified": "2026-11-18T02:23:39+08:00",
+          "translationLastCommit": "d272343e",
+          "translationLastModified": "2026-12-13T19:17:53+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 25634,
