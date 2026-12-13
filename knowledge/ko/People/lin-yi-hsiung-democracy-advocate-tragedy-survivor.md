@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/林義雄.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:41769610b3ca612a'
+sourceCommitSha: '44ca610c3e'
+sourceContentHash: 'sha256:e72c3fe832ee4079'
 sourceBodyHash: 'sha256:d277949bee5011bb'
-translatedAt: '2026-11-05T00:00:25.924068+00:00'
+translatedAt: '2026-12-13T12:35:16.249724+00:00'
 ---
 
 # 린이숭: 대만성 의원에서 반핵4의 도덕적 상징까지
@@ -84,7 +84,8 @@ translatedAt: '2026-11-05T00:00:25.924068+00:00'
 
 [^7]: [반핵 운동 사료 — 녹색시민행동연맹](https://gcaa.org.tw/) — 대만 반핵 운동 역사적 맥락과 임의웅 역할 기록.
 
-## 연관 읽기
+## 연관 읽을거리
 
-- [자린교육재단](https://www.tzlin.org.tw/) — 린이숭이 설립한 시민 교육 조직 공식 웹사이트
-- [施明德](/ko/people/shih-ming-te) — 아름다운 섬 사건 피고인으로, 당외운동의 중요한 인물
+- [자림교육기금회](https://www.tzlin.org.tw/) — 린이슝(林義雄)이 설립한 시민 교육 조직 공식 홈페이지
+- [스밍더](/ko/people/shih-ming-te) — 미려도 사건의 피고인이자 야당 운동의 주요 인물
+- [린 씨 일가 살인사건](/ko/history/lin-family-massacre) — 1980년 2월 28일 가족들이 살해된 사건에 대한 조사 및 기록 전문
