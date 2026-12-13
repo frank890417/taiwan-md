@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T01:13:04+08:00",
-    "zhCommitHead": "4237eb4179",
-    "totalZh": 1299,
+    "lastUpdated": "2026-12-14T01:30:07+08:00",
+    "zhCommitHead": "2698d8d52e",
+    "totalZh": 1302,
     "activeLanguages": [
       "en",
       "ja",
@@ -19,99 +19,99 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1299,
-        "fresh": 1225,
-        "stale": 15,
+        "total_zh": 1302,
+        "fresh": 1223,
+        "stale": 17,
         "metadata_stale": 12,
-        "missing": 47,
+        "missing": 50,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1299,
-        "fresh": 1221,
-        "stale": 15,
-        "metadata_stale": 14,
-        "missing": 49,
-        "orphan": 0
-      },
-      "ko": {
-        "total_zh": 1299,
-        "fresh": 1221,
-        "stale": 18,
-        "metadata_stale": 11,
-        "missing": 49,
-        "orphan": 0
-      },
-      "es": {
-        "total_zh": 1299,
+        "total_zh": 1302,
         "fresh": 1220,
-        "stale": 21,
-        "metadata_stale": 10,
-        "missing": 48,
-        "orphan": 0
-      },
-      "fr": {
-        "total_zh": 1299,
-        "fresh": 1223,
-        "stale": 18,
-        "metadata_stale": 11,
-        "missing": 47,
-        "orphan": 0
-      },
-      "vi": {
-        "total_zh": 1299,
-        "fresh": 1218,
-        "stale": 23,
-        "metadata_stale": 6,
-        "missing": 52,
-        "orphan": 0
-      },
-      "id": {
-        "total_zh": 1299,
-        "fresh": 1215,
-        "stale": 20,
+        "stale": 17,
         "metadata_stale": 14,
-        "missing": 50,
-        "orphan": 0
-      },
-      "pt": {
-        "total_zh": 1299,
-        "fresh": 1224,
-        "stale": 16,
-        "metadata_stale": 9,
-        "missing": 50,
-        "orphan": 0
-      },
-      "hi": {
-        "total_zh": 1299,
-        "fresh": 1205,
-        "stale": 28,
-        "metadata_stale": 13,
-        "missing": 53,
-        "orphan": 0
-      },
-      "ar": {
-        "total_zh": 1299,
-        "fresh": 1223,
-        "stale": 18,
-        "metadata_stale": 9,
-        "missing": 49,
-        "orphan": 0
-      },
-      "ru": {
-        "total_zh": 1299,
-        "fresh": 1224,
-        "stale": 16,
-        "metadata_stale": 8,
         "missing": 51,
         "orphan": 0
       },
+      "ko": {
+        "total_zh": 1302,
+        "fresh": 1220,
+        "stale": 20,
+        "metadata_stale": 11,
+        "missing": 51,
+        "orphan": 0
+      },
+      "es": {
+        "total_zh": 1302,
+        "fresh": 1219,
+        "stale": 23,
+        "metadata_stale": 10,
+        "missing": 50,
+        "orphan": 0
+      },
+      "fr": {
+        "total_zh": 1302,
+        "fresh": 1222,
+        "stale": 20,
+        "metadata_stale": 11,
+        "missing": 49,
+        "orphan": 0
+      },
+      "vi": {
+        "total_zh": 1302,
+        "fresh": 1217,
+        "stale": 24,
+        "metadata_stale": 6,
+        "missing": 55,
+        "orphan": 0
+      },
+      "id": {
+        "total_zh": 1302,
+        "fresh": 1214,
+        "stale": 21,
+        "metadata_stale": 14,
+        "missing": 53,
+        "orphan": 0
+      },
+      "pt": {
+        "total_zh": 1302,
+        "fresh": 1222,
+        "stale": 18,
+        "metadata_stale": 9,
+        "missing": 53,
+        "orphan": 0
+      },
+      "hi": {
+        "total_zh": 1302,
+        "fresh": 1203,
+        "stale": 30,
+        "metadata_stale": 13,
+        "missing": 56,
+        "orphan": 0
+      },
+      "ar": {
+        "total_zh": 1302,
+        "fresh": 1221,
+        "stale": 20,
+        "metadata_stale": 9,
+        "missing": 52,
+        "orphan": 0
+      },
+      "ru": {
+        "total_zh": 1302,
+        "fresh": 1222,
+        "stale": 18,
+        "metadata_stale": 8,
+        "missing": 54,
+        "orphan": 0
+      },
       "de": {
-        "total_zh": 1299,
-        "fresh": 1174,
-        "stale": 36,
+        "total_zh": 1302,
+        "fresh": 1172,
+        "stale": 38,
         "metadata_stale": 41,
-        "missing": 48,
+        "missing": 51,
         "orphan": 0
       }
     },
@@ -30928,8 +30928,8 @@
           "sourceContentHash": "sha256:712349c439e19c5e",
           "sourceBodyHash": "sha256:c9bd2279625f6cd9",
           "translatedAt": "2026-12-13T16:29:40.263230+00:00",
-          "translationLastCommit": "081cfc2b",
-          "translationLastModified": "2026-10-04T06:02:33+08:00",
+          "translationLastCommit": "4237eb41",
+          "translationLastModified": "2026-12-14T01:12:56+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 55529,
@@ -37885,10 +37885,10 @@
     },
     "Technology/海溝遊戲.md": {
       "zh": {
-        "lastCommit": "53252665",
-        "lastModified": "2026-12-12T01:34:29+08:00",
-        "contentHash": "sha256:d2a0612cec9f0de6",
-        "bodyHash": "sha256:c8dc31624107b8e6"
+        "lastCommit": "46bf8883",
+        "lastModified": "2026-12-14T00:02:37+08:00",
+        "contentHash": "sha256:b69af98e77b8740c",
+        "bodyHash": "sha256:da607c686aae102c"
       },
       "translations": {
         "en": {
@@ -37904,8 +37904,10 @@
           "footnoteDefs": 10,
           "bytes": 13871,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ja": {
           "path": "ja/Technology/mariana-games.md",
@@ -37920,8 +37922,10 @@
           "footnoteDefs": 10,
           "bytes": 17195,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ko": {
           "path": "ko/Technology/mariana-games.md",
@@ -37936,8 +37940,10 @@
           "footnoteDefs": 10,
           "bytes": 15621,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "es": {
           "path": "es/Technology/mariana-games.md",
@@ -37952,8 +37958,10 @@
           "footnoteDefs": 10,
           "bytes": 14600,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "fr": {
           "path": "fr/Technology/mariana-games.md",
@@ -37968,8 +37976,10 @@
           "footnoteDefs": 10,
           "bytes": 13643,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "vi": {
           "status": "missing"
@@ -37990,8 +38000,10 @@
           "footnoteDefs": 10,
           "bytes": 14710,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "hi": {
           "path": "hi/Technology/mariana-games.md",
@@ -38006,8 +38018,10 @@
           "footnoteDefs": 10,
           "bytes": 27055,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ar": {
           "path": "ar/Technology/mariana-games.md",
@@ -38022,8 +38036,10 @@
           "footnoteDefs": 10,
           "bytes": 21311,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ru": {
           "path": "ru/Technology/mariana-games.md",
@@ -38038,8 +38054,10 @@
           "footnoteDefs": 10,
           "bytes": 22035,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "de": {
           "path": "de/Technology/mariana-games.md",
@@ -38054,8 +38072,10 @@
           "footnoteDefs": 10,
           "bytes": 15678,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         }
       }
     },
@@ -105332,8 +105352,8 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T15:39:29.503822+00:00",
-          "translationLastCommit": "e7edbdd2",
-          "translationLastModified": "2026-12-04T05:05:58+08:00",
+          "translationLastCommit": "4237eb41",
+          "translationLastModified": "2026-12-14T01:12:56+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 12996,
@@ -105817,6 +105837,52 @@
         "lastModified": "2026-12-14T00:10:32+08:00",
         "contentHash": "sha256:7b0e93194a21a263",
         "bodyHash": "sha256:a4102ec1cc45556f"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
+    "Politics/本土化.md": {
+      "zh": {
+        "lastCommit": "2150f2f4",
+        "lastModified": "2026-12-14T00:42:14+08:00",
+        "contentHash": "sha256:afadd8bd8e43376a",
+        "bodyHash": "sha256:ecd76791c3f1c072"
       },
       "translations": {
         "en": {
@@ -108704,16 +108770,68 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Politics/dangwai.md",
+          "translatedFrom": "Politics/黨外.md",
+          "sourceCommitSha": "8e792d0afc",
+          "sourceContentHash": "sha256:3056eaaa0d60e8a2",
+          "sourceBodyHash": "sha256:5065f15ff3fa4b2b",
+          "translatedAt": "2026-12-14T01:07:40+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 38603,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Politics/dangwai.md",
+          "translatedFrom": "Politics/黨外.md",
+          "sourceCommitSha": "8e792d0afc",
+          "sourceContentHash": "sha256:3056eaaa0d60e8a2",
+          "sourceBodyHash": "sha256:5065f15ff3fa4b2b",
+          "translatedAt": "2026-12-14T01:07:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 42220,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Politics/dangwai.md",
+          "translatedFrom": "Politics/黨外.md",
+          "sourceCommitSha": "8e792d0afc",
+          "sourceContentHash": "sha256:3056eaaa0d60e8a2",
+          "sourceBodyHash": "sha256:5065f15ff3fa4b2b",
+          "translatedAt": "2026-12-14T01:07:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 42040,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Politics/dangwai.md",
+          "translatedFrom": "Politics/黨外.md",
+          "sourceCommitSha": "8e792d0afc",
+          "sourceContentHash": "sha256:3056eaaa0d60e8a2",
+          "sourceBodyHash": "sha256:5065f15ff3fa4b2b",
+          "translatedAt": "2026-12-14T01:07:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 42784,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -111367,6 +111485,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "People/丘逢甲.md": {
+      "zh": {
+        "lastCommit": "162c4617",
+        "lastModified": "2026-12-14T00:32:49+08:00",
+        "contentHash": "sha256:5aaff0fc6083db5f",
+        "bodyHash": "sha256:2b9446d6dacbcd29"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -126015,6 +126179,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "People/胡適.md": {
+      "zh": {
+        "lastCommit": "4b075332",
+        "lastModified": "2026-12-14T00:32:53+08:00",
+        "contentHash": "sha256:7104ce64fc4c83c9",
+        "bodyHash": "sha256:06152c60d26a630d"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -161679,10 +161889,10 @@
     },
     "People/馬英九.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:0c07b090d737b0e5",
-        "bodyHash": "sha256:e2df2e775fda5f60"
+        "lastCommit": "eade0146",
+        "lastModified": "2026-12-14T00:42:32+08:00",
+        "contentHash": "sha256:8ecc4e36b7e81b96",
+        "bodyHash": "sha256:fcd56ff9dd3b6429"
       },
       "translations": {
         "en": {
@@ -161698,8 +161908,10 @@
           "footnoteDefs": 41,
           "bytes": 57573,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -161714,8 +161926,10 @@
           "footnoteDefs": 41,
           "bytes": 59589,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -161730,8 +161944,10 @@
           "footnoteDefs": 41,
           "bytes": 57333,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -161746,8 +161962,10 @@
           "footnoteDefs": 41,
           "bytes": 61768,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -161762,8 +161980,10 @@
           "footnoteDefs": 41,
           "bytes": 65137,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -161778,8 +161998,10 @@
           "footnoteDefs": 41,
           "bytes": 71835,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -161794,8 +162016,10 @@
           "footnoteDefs": 41,
           "bytes": 58511,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -161810,8 +162034,10 @@
           "footnoteDefs": 41,
           "bytes": 59903,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -161826,8 +162052,10 @@
           "footnoteDefs": 41,
           "bytes": 116745,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -161842,8 +162070,10 @@
           "footnoteDefs": 41,
           "bytes": 80821,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -161858,8 +162088,10 @@
           "footnoteDefs": 41,
           "bytes": 100021,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -161874,8 +162106,10 @@
           "footnoteDefs": 41,
           "bytes": 66395,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -162412,8 +162646,8 @@
           "sourceContentHash": "sha256:e72c3fe832ee4079",
           "sourceBodyHash": "sha256:d277949bee5011bb",
           "translatedAt": "2026-12-13T15:54:14.165656+00:00",
-          "translationLastCommit": "6b8bbfd5",
-          "translationLastModified": "2026-11-05T07:21:12+08:00",
+          "translationLastCommit": "4237eb41",
+          "translationLastModified": "2026-12-14T01:12:56+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 13122,
@@ -197929,10 +198163,10 @@
     },
     "History/西拉雅.md": {
       "zh": {
-        "lastCommit": "7f5c6212",
-        "lastModified": "2026-12-14T00:16:55+08:00",
-        "contentHash": "sha256:b2c7da28b835b513",
-        "bodyHash": "sha256:7200dec0babb182a"
+        "lastCommit": "dbb374f2",
+        "lastModified": "2026-12-14T00:36:33+08:00",
+        "contentHash": "sha256:5eac1442416be05c",
+        "bodyHash": "sha256:f564e694e0bcc468"
       },
       "translations": {
         "en": {
@@ -202034,8 +202268,8 @@
           "sourceContentHash": "sha256:1db55a2c28ebf482",
           "sourceBodyHash": "sha256:6b4cebae9f6d8862",
           "translatedAt": "2026-12-13T16:43:53.630030+00:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "4237eb41",
+          "translationLastModified": "2026-12-14T01:12:56+08:00",
           "inferred": false,
           "footnoteDefs": 53,
           "bytes": 61050,
@@ -202098,8 +202332,8 @@
           "sourceContentHash": "sha256:1db55a2c28ebf482",
           "sourceBodyHash": "sha256:6b4cebae9f6d8862",
           "translatedAt": "2026-12-13T15:40:51.811443+00:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translationLastCommit": "203a09df",
+          "translationLastModified": "2026-12-14T01:13:04+08:00",
           "inferred": false,
           "footnoteDefs": 53,
           "bytes": 64890,
@@ -203747,10 +203981,10 @@
     },
     "History/羅漢腳.md": {
       "zh": {
-        "lastCommit": "130affbd",
-        "lastModified": "2026-12-14T00:26:09+08:00",
-        "contentHash": "sha256:348b425412c24d03",
-        "bodyHash": "sha256:d777d69bf43315f8"
+        "lastCommit": "abb6be37",
+        "lastModified": "2026-12-14T00:57:30+08:00",
+        "contentHash": "sha256:1d845e1ea7b3dab8",
+        "bodyHash": "sha256:ebf68b03d110c8f2"
       },
       "translations": {
         "en": {
@@ -204935,10 +205169,10 @@
     },
     "History/三七五減租.md": {
       "zh": {
-        "lastCommit": "eac1e344",
-        "lastModified": "2026-12-13T23:57:23+08:00",
-        "contentHash": "sha256:15f7db5f6cb86647",
-        "bodyHash": "sha256:fb11f658c598253a"
+        "lastCommit": "c1912d43",
+        "lastModified": "2026-12-14T00:57:23+08:00",
+        "contentHash": "sha256:db79400482211c72",
+        "bodyHash": "sha256:c96fb5d59893732e"
       },
       "translations": {
         "en": {
@@ -231478,10 +231712,10 @@
     },
     "Culture/卡那卡那富.md": {
       "zh": {
-        "lastCommit": "4c1d165b",
-        "lastModified": "2026-12-14T00:26:15+08:00",
-        "contentHash": "sha256:fdc4c371a8a08bc2",
-        "bodyHash": "sha256:46c9a187acdb6c49"
+        "lastCommit": "dbb374f2",
+        "lastModified": "2026-12-14T00:36:33+08:00",
+        "contentHash": "sha256:b642f5cd3b0b85c3",
+        "bodyHash": "sha256:4b090c21c12ce0a9"
       },
       "translations": {
         "en": {
@@ -236418,10 +236652,10 @@
     },
     "Culture/祖靈.md": {
       "zh": {
-        "lastCommit": "095cc23f",
-        "lastModified": "2026-12-13T23:56:02+08:00",
-        "contentHash": "sha256:19b37a3fa993e3cc",
-        "bodyHash": "sha256:0acc83b759154651"
+        "lastCommit": "2458b9d6",
+        "lastModified": "2026-12-14T00:32:57+08:00",
+        "contentHash": "sha256:8393cb8a0e436635",
+        "bodyHash": "sha256:0f05546e222be139"
       },
       "translations": {
         "en": {
@@ -247400,10 +247634,10 @@
     },
     "Culture/卑南.md": {
       "zh": {
-        "lastCommit": "1cb4b387",
-        "lastModified": "2026-12-14T00:12:32+08:00",
-        "contentHash": "sha256:d28a04f43209efdc",
-        "bodyHash": "sha256:9144600ee2fe6668"
+        "lastCommit": "dbb374f2",
+        "lastModified": "2026-12-14T00:36:33+08:00",
+        "contentHash": "sha256:cd04e03c4e4b8491",
+        "bodyHash": "sha256:c390bb2758a96ae5"
       },
       "translations": {
         "en": {
