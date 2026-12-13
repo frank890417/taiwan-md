@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T15:06:35+08:00",
-    "zhCommitHead": "413b97ed09",
+    "lastUpdated": "2026-12-13T15:18:40+08:00",
+    "zhCommitHead": "e6970fc54c",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1279,
-        "fresh": 1211,
+        "fresh": 1212,
         "stale": 19,
         "metadata_stale": 8,
-        "missing": 41,
+        "missing": 40,
         "orphan": 0
       },
       "de": {
@@ -70994,8 +70994,8 @@
           "sourceContentHash": "sha256:2e5c2038e2e3158f",
           "sourceBodyHash": "sha256:c0635438c8b90856",
           "translatedAt": "2026-12-13T09:10:12+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e6970fc5",
+          "translationLastModified": "2026-12-13T15:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 47335,
@@ -106160,8 +106160,8 @@
           "sourceContentHash": "sha256:267489414d60086d",
           "sourceBodyHash": "sha256:47feed58c2dbb0a9",
           "translatedAt": "2026-12-13T09:10:12+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e6970fc5",
+          "translationLastModified": "2026-12-13T15:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 45346,
@@ -202154,7 +202154,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/white-shirt-army.md",
+          "translatedFrom": "History/白衫軍.md",
+          "sourceCommitSha": "e5f896661c",
+          "sourceContentHash": "sha256:bf115673c16a48d7",
+          "sourceBodyHash": "sha256:bf822b082af3fdbb",
+          "translatedAt": "2026-12-13T09:10:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 55088,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/white-shirt-army.md",
