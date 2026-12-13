@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T11:20:00+08:00",
-    "zhCommitHead": "bdb0fa44f1",
+    "lastUpdated": "2026-12-13T11:30:39+08:00",
+    "zhCommitHead": "2c775530a0",
     "totalZh": 1254,
     "activeLanguages": [
       "en",
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1254,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 10,
         "metadata_stale": 4,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "de": {
@@ -70891,8 +70891,8 @@
           "sourceContentHash": "sha256:2e5c2038e2e3158f",
           "sourceBodyHash": "sha256:c0635438c8b90856",
           "translatedAt": "2026-12-13T09:10:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2c775530",
+          "translationLastModified": "2026-12-13T11:20:01+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 38733,
@@ -106671,7 +106671,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Politics/puma-shen-wave.md",
+          "translatedFrom": "Politics/洋流.md",
+          "sourceCommitSha": "3b4352ab85",
+          "sourceContentHash": "sha256:33da7345fe861dcc",
+          "sourceBodyHash": "sha256:dfe49c6553080825",
+          "translatedAt": "2026-12-13T03:20:28.221973+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 31,
+          "bytes": 77668,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Politics/puma-shen-wave.md",
@@ -156260,8 +156273,8 @@
           "sourceContentHash": "sha256:cee2c42a4bd8f587",
           "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
           "translatedAt": "2026-12-13T09:10:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2c775530",
+          "translationLastModified": "2026-12-13T11:20:01+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 37277,
@@ -194354,8 +194367,8 @@
           "sourceContentHash": "sha256:ca581d97a73f60d8",
           "sourceBodyHash": "sha256:0664d221de689a30",
           "translatedAt": "2026-12-13T09:10:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2c775530",
+          "translationLastModified": "2026-12-13T11:20:01+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 41795,
