@@ -335,3 +335,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-13 | 211035-twmd-routine-audit-weekly | W50 自審 1,271 commit：launchd 宿主七天全記 ok，語意索引三班推送卡住、memory 沒寫；新開宿主帳 LESSONS，缺 memory 那條 vc 升 4 | 班自己寫的未完成要有收件人 | [→](memory/2026-12-13-211035-twmd-routine-audit-weekly.md) |
 | 2026-12-14 | 003801-twmd-babel-nightly | 續命班：merge 追平落後 76 個 commit，替 20 篇新母稿補 slug，三重巡檢全過，codex 與付費層仍缺席 | 背景產線在跑就用 merge 追平，不 rebase | [→](memory/2026-12-14-003801-twmd-babel-nightly.md) |
 | 2026-12-14 | 011708-twmd-supporters-weekly | 兩封 Portaly 信都是每月定額：新的匿名 NT$2,000 與續扣 NT$200，累積 NT$9,300→11,500；隱私閘門兩道過 | snippet 把定額寫成「贊助支持」，HG2 讀全文才分得出 | [→](memory/2026-12-14-011708-twmd-supporters-weekly.md) |
+| 2026-12-14 | 020251-term-og | 用語頁 2,316 條各有分享預覽圖（深色對照卡、8-bit PNG 約 18KB、建置前批次產、缺字閘門），用語保存計畫與首頁「兩岸」改「台灣與中國」 | 能正確顯示的 SVG 一定帶字形，不會比 PNG 小 | [→](memory/2026-12-14-020251-term-og.md) |
