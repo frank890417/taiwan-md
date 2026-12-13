@@ -23,15 +23,15 @@ featured: false
 lastVerified: 2026-12-01
 lastHumanReview: false
 researchReport: 'reports/research/2026-11/沈伯洋.md'
-image: /article-images/people/puma-shen-election-2024.webp
+image: '/article-images/people/puma-shen-election-2024.webp'
 imageAlt: '2024年の立法委員選挙期間中の沈伯洋。緑のジャケットを着て、「政党票 6 民主進歩党」と書かれたたすきを斜めにかけている'
-imageCredit: 曾成訓 / Flickr
-imageLicense: CC BY 2.0
-imageSource: https://commons.wikimedia.org/wiki/File:Puma_Shen_in_2024_Taiwan_general_election.jpg
+imageCredit: '曾成訓 / Flickr'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Puma_Shen_in_2024_Taiwan_general_election.jpg'
 rationale:
   why_this_hook: '開場用他自己在二〇一九年鏡週刊專訪裡講的少年監獄場景：大二上李茂生的犯罪學課，典獄長踩過少年正在拖的地，他繞過去，兩個少年向他鞠躬。一個人在一個時刻做一件事，引語全取原文；他當時留下的問題「為什麼我們對待人的態度，在不同的地方會有這麼大差別？」只引原話，不改寫成論點。全文依時序寫他的研究、民防、立委、北京的懲戒與二〇二六年的選戰。'
   whats_excluded: '女兒的具體細節與收養經過、母親過世（私人，不在範疇）；鏡週刊「退休港警」等單一來源細節（未驗證）；北京與官媒指控的內容本身（只記北京說了什麼）；央視畫面與衛星圖（不重製）；撞臉、迷因、選戰花絮、街訪、用 AI 模擬受訪者的民調、黨內民調（不在範疇）；Taiwan.md 無法逐項查到選罷法第五十三條八項法定事項的民調（不引述）；競總活動流水帳與造勢發言、學界與藝文界後援、第三方對選情的評論（篇幅，與〈蔣萬安〉同一把尺）；未開原文的口水（不在範疇）。'
-  where_it_hedges: '「通緝」標明是誰的用詞，北京文件用的是立案偵查與終身追責；衛星圖標出的住家，中央社記為標錯；節目裡的螺絲與起訴書的座墊下方分開寫；恐嚇信寫明警方查到 IP 在境外、查無犯嫌，不寫成是誰寄的；十二萬人是主辦單位數字，並列在野方公布的動員公文與蔣萬安的回應；傅崐萁案的記者會日期是沈伯洋在訴訟中的主張，判決理由是媒體轉述；辯論引語取自公視、中央社、ETtoday、聯合報與 Yahoo 新聞的文字稿，只有直播可查的話以時間點連結轉述、不加引號；民調區塊只列能逐項查到八項法定事項的三份，標明網路會員樣本與 AI 電話訪問、韜略的原始報告未取得，投票日前十日起依法撤下；事實查核中心不以題數評正確率。'
+  where_it_hedges: '「通緝」標明是誰的用詞，北京文件用的是立案偵查與終身追責；衛星圖標出的住家，中央社記為標錯；節目裡的螺絲與起訴書的座墊下方分開寫；恐嚇信寫明警方查到 IP 在境外、查無犯嫌，不寫成是誰寄的；十二萬人是主辦單位數字，並列在野方公布的動員公文與蔣萬安的回應；傅崐萁案的記者會日期是沈伯洋在訴訟中的主張，判決理由是媒體轉述；辯論引語取自公視、中央社、ETtoday、聯合報與 Yahoo 新聞的文字稿，只有直播可查的話以時間點連結轉述、不加引號；民調區塊只列能逐項查到八項法定事項的三份，標明網路會員樣本與 AI 電話訪問、韜略的原始報告未取得，投票日前十日起依法撤下；事實查核中心不以題數評正確率。開票結果取中選會計票查詢，蔣萬安的票數是台北市選委會 12 月 1 日更正後的數字。'
   whos_pushing_back: '支持者會說：文章把北京的威脅與他的研究寫得太保留，攻防寫得太多。批評者會說：大罷免、毒品減害、類殖民、外國資金寫得太輕，把他寫成受害者。'
   which_framing: '立體群像：從他自己的問題出發，依時序寫一位犯罪學者研究中共資訊戰、被北京懲戒，再走進市長選舉；成果與爭議份量相當；批評一律具名，同段給他一方的說法。各節不加敘事者收束句，不替他下動機或人格評語。與〈蔣萬安〉共用同一張查核表、同一個民調區塊、同一組七件攻防事件的事實與原話；黨內與盟友背書兩則以內，不收造勢發言。'
 lifeTree:
@@ -47,256 +47,256 @@ lifeTree:
     note: '從原文 footnote chain 抽取。2026-11-02 依新研究報告與查證校正學歷年份、所長任期、China Index、黑熊法人時序、北京用語（立案偵查與終身追責），刪去「沒走的路」的反事實推演、評價句與競選口號，只留有出處的事實節點。'
   intro: '沈伯洋一九八二年生於台北，大學時參觀少年監獄，兩個拖地的少年向他鞠躬道謝。他後來拿到犯罪學博士、回台任教，研究中共對台灣的資訊戰，創辦台灣民主實驗室、共同創辦黑熊學院，二〇二四年成為立委。二〇二四年起北京一再懲戒他與家人的公司，二〇二五年重慶公安對他立案偵查。二〇二六年他參選台北市長。'
   themes:
-    - id: scholar-public
+    - id: 'scholar-public'
       label: '學術與公共行動'
       color: '#3B82F6'
-    - id: legal-criminology
+    - id: 'legal-criminology'
       label: '法律與犯罪學'
       color: '#8B5CF6'
-    - id: target-defender
+    - id: 'target-defender'
       label: '北京的懲戒'
       color: '#EF4444'
-    - id: private-public
+    - id: 'private-public'
       label: '個人與家庭'
       color: '#10B981'
   nodes:
-    - id: birth
+    - id: 'birth'
       year: 1982
       age: 0
-      type: given
-      theme: legal-criminology
+      type: 'given'
+      theme: 'legal-criminology'
       label: '出生於台北'
       scene: '在五分埔長大，曾祖母一百多年前在五分埔種田。父親沈土城在南美洲厄瓜多做貿易，他擔任負責人的公司在 2025 與 2026 年兩度被北京懲戒。'
       sources: ['^7', '^1', '^49', '^111']
-    - id: jianzhong-track
+    - id: 'jianzhong-track'
       year: 1997
       age: 15
-      type: choice
-      theme: legal-criminology
+      type: 'choice'
+      theme: 'legal-criminology'
       scene: '從幼兒園起一路念復興體系的學校，高中考上建中'
       chose:
         label: '從復興體系考進建中'
         consequence: '他說兩邊同學的差別：「復興的同學討論新開的日本料理店、或去pub玩。建中同學吃排骨便當，他們吃黑糖冰，是點只加糖水的白冰。」'
       sources: ['^1', '^8']
-    - id: juvenile-prison
+    - id: 'juvenile-prison'
       year: 2001
       age: 19
-      type: event
-      theme: legal-criminology
+      type: 'event'
+      theme: 'legal-criminology'
       label: '第一次參觀少年監獄'
       scene: '台大法律系大二上李茂生的犯罪學課，跟著參觀監獄與矯正學校。典獄長踩過少年正在拖的地，大家跟著踩過去，他繞了過去，兩個少年向他鞠躬說謝謝。他說那時心裡五味雜陳：「為什麼我們對待人的態度，在不同的地方會有這麼大差別？」'
       sources: ['^1']
-    - id: pumashen-juku
+    - id: 'pumashen-juku'
       year: 2004
       age: 22
-      type: choice
-      theme: scholar-public
+      type: 'choice'
+      theme: 'scholar-public'
       scene: '大學畢業應屆考上律師，以榜首考進台大法律研究所，同年以藝名在補習班教刑法'
       chose:
         label: '取藝名「撲馬」（Puma）'
         consequence: '寫的《刑法總則》《刑法分則》是司法官考試的熱門參考書；今周刊 2019 年寫他在補習班教了六年刑法。他的 Threads 帳號叫 @pumashen。'
       sources: ['^10', '^1', '^11', '^12']
-    - id: legal-to-criminology
+    - id: 'legal-to-criminology'
       year: 2009
       age: 27
-      type: choice
-      theme: legal-criminology
+      type: 'choice'
+      theme: 'legal-criminology'
       scene: '2007 年取得台大法研所碩士與美國賓州大學法學碩士，2009 年考取教育部公費留學。他說學長接了量販業者的案子告一名果農，「果農被嚇到，答應和解，但金額很高，基本上一個家庭就毀了」'
       chose:
         label: '出國念犯罪學'
         consequence: '他說：「法律念久了，真的可能變成自己本來不想成為的人。」2011 年他赴加州大學爾灣分校攻讀犯罪、法律與社會學博士。'
       sources: ['^1', '^13', '^9']
-    - id: uci-social-ecology
+    - id: 'uci-social-ecology'
       year: 2017
       age: 35
-      type: choice
-      theme: scholar-public
+      type: 'choice'
+      theme: 'scholar-public'
       scene: '加州大學爾灣分校犯罪、法律與社會學博士，論文比較美國與中國怎麼懲罰白領犯罪。剛拿到博士就獲得北卡羅萊納州立大學的教職。五位口試教授對他說：「你那麼關心台灣，為什麼不回去。」'
       chose:
         label: '放棄美國教職、回台灣'
         consequence: '他想了三個月：「空氣不好反正從小汙染過了，塑化劑也都吃過了。就自己的家嘛。」2017 年進國立臺北大學犯罪學研究所任教。'
       sources: ['^14', '^1', '^9']
-    - id: research-pivot-2018
+    - id: 'research-pivot-2018'
       year: 2018
       age: 36
-      type: choice
-      theme: scholar-public
+      type: 'choice'
+      theme: 'scholar-public'
       scene: '回台任教的第二年，開始研究中共對台的認知作戰與地面滲透'
       chose:
         label: '研究中共對台資訊戰'
         consequence: '2019 年接受今周刊訪問時，他把這場資訊戰拆成五條線路：國家安全部、中央統戰部、國台辦、解放軍、共青團。'
       sources: ['^19', '^11']
-    - id: doublethink-2019
+    - id: 'doublethink-2019'
       year: 2019
       age: 37
-      type: choice
-      theme: scholar-public
+      type: 'choice'
+      theme: 'scholar-public'
       scene: '與吳銘軒等人創辦台灣民主實驗室（Doublethink Lab），擔任不支薪的理事長'
       chose:
         label: '把研究做成 NGO 與國際指數'
         consequence: '2022 年 4 月發布 China Index，第一版涵蓋 36 國、九個面向共 99 項指標，12 月擴大到 82 個國家與地區，2024 年版涵蓋 101 國。2023 年 3 月他到美國國會設立的 USCC 聽證會作證，11 月為參選辭去理事長。'
       sources: ['^21', '^22', '^23', '^25']
-    - id: kuma-academy
+    - id: 'kuma-academy'
       year: 2021
       age: 39
-      type: choice
-      theme: scholar-public
+      type: 'choice'
+      theme: 'scholar-public'
       scene: '與何澄輝共同創辦黑熊學院（Kuma Academy）'
       chose:
         label: '辦民防教育'
         consequence: '2022 年 9 月曹興誠宣布投入十億元啟動兩個行動計畫，其中六億元資助黑熊學院。2023 年 9 月社團法人黑熊民防教育協會登記，他是第一屆理事長，2024 年 1 月變更登記、由劉文接任。2025 年重慶公安的立案通報，點名他發起、建立黑熊學院。'
       sources: ['^3', '^31', '^32', '^35', '^36', '^6']
-    - id: dpp-legislator-2024
+    - id: 'dpp-legislator-2024'
       year: 2024
       month: 2
       age: 41
-      type: choice
-      theme: scholar-public
+      type: 'choice'
+      theme: 'scholar-public'
       scene: '2023 年 11 月民進黨公布 2024 不分區立委名單，沈伯洋排第二。2024 年 2 月 1 日就任第十一屆立委，前一天卸下台北大學犯罪學研究所所長'
       chose:
         label: '從學者變立委'
         consequence: '他進外交及國防委員會，參與推動兩岸條例、國安法、反滲透法等國安修法，2025 年春天的會期擔任召集委員。'
       sources: ['^38', '^17', '^40', '^41']
-    - id: gtao-listing-2024
+    - id: 'gtao-listing-2024'
       year: 2024
       month: 10
       day: 14
       age: 42
-      type: event
-      theme: target-defender
+      type: 'event'
+      theme: 'target-defender'
       label: '國台辦把沈伯洋、曹興誠列入台獨頑固分子清單，並懲戒黑熊學院'
       scene: '禁止兩人及家屬進入中國大陸與港澳，並稱「依法终身追责」。'
       sources: ['^42', '^5']
-    - id: pinhole-camera-2025
+    - id: 'pinhole-camera-2025'
       year: 2025
       month: 8
       age: 43
-      type: event
-      theme: private-public
+      type: 'event'
+      theme: 'private-public'
       label: '在節目上說家門口的機車裝了針孔攝影機'
       scene: '在鄭弘儀《話時代人物》節目上說，家門口一輛摩托車的「螺絲」其實是針孔攝影機，報警後不到一小時車就消失了。他也說收到過恐嚇信，揚言要對他們的女兒割喉。警方說他 4 月報案的網路恐嚇郵件 IP 在境外，查無犯嫌。'
       sources: ['^64', '^65']
-    - id: chongqing-prosecution-2025
+    - id: 'chongqing-prosecution-2025'
       year: 2025
       month: 10
       day: 28
       age: 43
-      type: event
-      theme: target-defender
+      type: 'event'
+      theme: 'target-defender'
       label: '重慶市公安局以涉嫌分裂國家罪對沈伯洋立案偵查'
       scene: '法源是中國《刑法》與 2024 年 6 月公布的懲治「台獨」意見（俗稱「懲獨22條」），通報附上舉報郵箱與電話。人權觀察指出，他是這套意見公布後已知第一位依此被立案偵查的台灣人。他在臉書回應：「一年內第6次，這次還直接由公安立案偵查，下一步大概就是通緝、缺席審判。無所謂，反正，台灣人沒在怕的」。'
       sources: ['^6', '^58', '^43']
-    - id: cctv-2025
+    - id: 'cctv-2025'
       year: 2025
       month: 11
       day: 9
       age: 43
-      type: event
-      theme: target-defender
+      type: 'event'
+      theme: 'target-defender'
       label: '央視播出《起底台獨沈伯洋》專題'
       scene: '他說片長七分半。影片以「收手吧，否則下一個就是你」收尾。片中「全球抓捕」的說法，是中國人民大學教授以發布通緝令為前提的推論。'
       sources: ['^52', '^45', '^53']
-    - id: hague-2025
+    - id: 'hague-2025'
       year: 2025
       month: 11
       day: 21
       age: 43
-      type: event
-      theme: target-defender
+      type: 'event'
+      theme: 'target-defender'
       label: '在德國聯邦議院作證九天後，到荷蘭海牙出席國際自由聯盟執委會'
       scene: '他在國際刑事法院前拍了影片。隔天接受中央社訪問：「中國其實很想阻止我做這些外交，所以想要對我施加懲戒試圖禁止我出國。」'
       sources: ['^71', '^72', '^74', '^75']
-    - id: satellite-doxx-2026
+    - id: 'satellite-doxx-2026'
       year: 2026
       month: 1
       day: 1
       age: 43
-      type: event
-      theme: target-defender
+      type: 'event'
+      theme: 'target-defender'
       label: '微博部落客用商用衛星「吉林一號」影像標出沈伯洋的工作地點與住處'
       scene: '部落客「孤煙暮蟬」元旦發文，隔天中國官方媒體帳號在臉書轉發。中央社報導圖上「標識他的工作地點及錯誤住家」。外交部譴責：「肉搜這種數位威權的卑劣手法」。國台辦說是部落客的自發行為。'
       sources: ['^76', '^78', '^79', '^82']
-    - id: arrow-target-2026
+    - id: 'arrow-target-2026'
       year: 2026
       month: 1
       day: 24
       age: 43
-      type: event
-      theme: target-defender
+      type: 'event'
+      theme: 'target-defender'
       label: '臉書長文寫「我最大的功能應該還是『箭靶』」'
       scene: '他把中共 2026 年的對台布局拆成三條軸線：物理上解除武裝、精神上認知改變、選舉上資源壟斷。'
       sources: ['^84']
-    - id: france-mission-2026
+    - id: 'france-mission-2026'
       year: 2026
       month: 2
       day: 7
       age: 43
-      type: choice
-      theme: target-defender
+      type: 'choice'
+      theme: 'target-defender'
       scene: '飛往法國執行八天的外交任務。他在臉書寫，法國是國際刑警組織總部所在地，也與中國簽有引渡協議'
       chose:
         label: '照計畫成行'
         consequence: '交流的題目包括台灣國防部新版全民國防手冊、認知戰、社群媒體、網路戰與國家韌性。情人節在飛機上度過。'
       sources: ['^85', '^86']
-    - id: mayor-nominated-2026
+    - id: 'mayor-nominated-2026'
       year: 2026
       month: 5
       day: 13
       age: 43
-      type: event
-      theme: scholar-public
+      type: 'event'
+      theme: 'scholar-public'
       label: '民進黨徵召沈伯洋參選台北市長'
       scene: '4 月 25 日他出席松山慈惠堂母娘文化季，聯合報說是他第一次與蔣萬安同場。5 月 13 日民進黨中執會通過徵召，賴清德替他繫上競選背帶。一週後國台辦說他「被依法惩治、终身追责」。'
       sources: ['^92', '^94', '^96']
-    - id: surveillance-indictment-2026
+    - id: 'surveillance-indictment-2026'
       year: 2026
       month: 10
       day: 7
       age: 44
-      type: event
-      theme: private-public
+      type: 'event'
+      theme: 'private-public'
       label: '台北地檢署起訴跟監他的徵信業者'
       scene: '起訴四名徵信業者、通緝兩名香港人士。檢方新聞稿寫，2024 年 9 月對方付了港幣 99,950.09 元，微型攝影機裝在機車座墊下方對準他家大門，2024 年 10 月 1 日拍到 11 月 8 日。'
       sources: ['^66', '^67']
-    - id: vway-sanction-2026
+    - id: 'vway-sanction-2026'
       year: 2026
       month: 10
       day: 14
       age: 44
-      type: event
-      theme: target-defender
+      type: 'event'
+      theme: 'target-defender'
       label: '國台辦懲戒他父親的另一家公司 VWAY'
       scene: '前一天香港《大公報》《文匯報》報導沈家在中國獲利。沈伯洋回應：「我們家是在厄瓜多的台商」。陸委會說這是在選戰期間干擾民主選舉。'
       sources: ['^111', '^115', '^113']
-    - id: ballot-number-2026
+    - id: 'ballot-number-2026'
       year: 2026
       month: 10
       day: 27
       age: 44
-      type: event
-      theme: scholar-public
+      type: 'event'
+      theme: 'scholar-public'
       label: '抽到台北市長選舉三號'
       scene: '9 月 2 日登記參選，台北市長選舉共六人登記；10 月 27 日抽籤，沈伯洋三號、蔣萬安五號。'
       sources: ['^98', '^101']
-    - id: debate-2026
+    - id: 'debate-2026'
       year: 2026
       month: 10
       day: 31
       age: 44
-      type: event
-      theme: scholar-public
+      type: 'event'
+      theme: 'scholar-public'
       label: '與蔣萬安電視辯論兩小時'
       scene: 'TVBS 與三立合辦，交叉詰問兩人各問四題。台灣事實查核中心事後就兩人的發言發布十一份查核報告。'
       sources: ['^16', '^181']
-    - id: election-2026
+    - id: 'election-2026'
       year: 2026
       month: 11
       day: 28
       age: 44
-      type: event
-      theme: scholar-public
-      label: '台北市長選挙で敗れる'
-      scene: '開票の結果、沈伯洋は66万4,586票、得票率45.69%で蔣萬安に敗れた。当夜7時50分ごろ、選挙対策本部で敗北を認める談話を発表し、相手に祝意の電話をかけたと述べた。'
+      type: 'event'
+      theme: 'scholar-public'
+      label: '台北市長選舉敗選'
+      scene: '開票結果沈伯洋得 664,586 票、45.69%，輸給蔣萬安。晚間近 7 時 50 分他在競選總部發表談話宣布敗選，並表示已致電祝賀。'
       sources: ['^186', '^188']
 sporeLinks:
   - id: 47
@@ -307,13 +307,13 @@ sporeLinks:
     platform: 'x'
     date: '2026-04-28'
     url: 'https://x.com/taiwandotmd/status/2048970734253551638'
-curation: incubating
-curationReason: unverified
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/沈伯洋.md'
-sourceCommitSha: '50601a43'
-sourceContentHash: 'sha256:b43736aa4e6fcbc1'
-sourceBodyHash: 'sha256:1cc5266e5fcd69be'
-translatedAt: '2026-12-04T01:03:01+08:00'
+sourceCommitSha: '585ff6641f'
+sourceContentHash: 'sha256:283b97b86efabaa3'
+sourceBodyHash: 'sha256:25f016ca787ca059'
+translatedAt: '2026-12-13T01:12:18.917692+00:00'
 ---
 
 # 沈伯洋：中国の認知戦を研究し、のちに中国の公安から立件捜査を受けた人物
@@ -652,26 +652,27 @@ _「主張」はファクトチェックセンターの報告タイトルを要�
 
 <!-- poll-blackout:end -->
 
-## 同じ「どうか私をあなたの市長にしてください」が、171日を隔てて
+## 同じ言葉「私をあなたの市長にしてください」、百七十日の間隔を置いて
 
-少年刑務所のあの日に戻る。刑務所長は少年が拭いている床を踏んで通り、みんなもついて踏んで通ったが、彼は迂回し、2人の少年が彼にお辞儀をして礼を言った。20年あまりのち、重慶市公安局が彼を立件捜査し、自宅の門口に停まっていたバイクのシートの下にはカメラが仕込まれ、彼の勤務先は衛星画像に印をつけられた。
+少年刑務所に戻ったあの日。所長が少年たちがモップがけをしていた床を踏み荒らして通り過ぎ、皆もそれに続いて踏み荒らしていったが、彼だけはそれを避けて通った。二人の少年が彼に向かってお辞儀をして「ありがとう」と言った。二十数年後、重慶市公安局が彼を立件捜査し、彼の自宅前のバイクのサドルの下にカメラが仕掛けられ、彼の職場が衛星写真上にマークされていた。
 
-少年刑務所のあの日の問いを、彼はこう語った。「なぜ私たちは、場所が違うだけで、人に対する態度がこれほど大きく変わるのだろう?」[^1] 2026年1月、彼はあの長文にこう書いた。「ともかく、私は引き続き自分の持ち場を守り続ける。彼らが私を、これ以上ないほど貶めるまで。」[^84]
+少年刑務所でのあの日の問いかけ、彼が言ったのは：「なぜ私たちの人への接し方が、場所によってこれほど大きく違うのか？」[^1] 2026年1月、彼はあの長文の中で書いた：「とにかく私は自分の持ち場を守り続けるだけだ。彼らが私を徹底的に泥塗りするまで。」[^84]
 
-開票の結果、沈伯洋は66万4,586票、得票率45.69%を獲得し、蔣萬安の78万1,665票、53.74%に敗れた。[^186] これは民進党にとって台北市長選挙史上2番目に高い得票で、1998年の陳水扁の68万8,072票、45.91%に次ぐ。[^187]
+開票結果、沈伯洋（シン・ハクヨウ／シェン・ボーヤン）は66万4,586票、45.69%を獲得し、78万1,665票、53.74%の蔣万安（ショウ・バンアン／ジャン・ワンアン）に敗れた。[^186] これは民進党の台北市長選史上2番目の得票数であり、1998年陳水扁（チン・スイビエン／チェン・シュイビエン）の68万8,072票、45.91%に次ぐものだった。[^187]
 
-5月13日に選挙用のたすきを受けた時、彼はこう言った。「私は台北市長選に出馬することを決めました。どうか私をあなたの市長にしてください」。10月31日の討論の結びで、彼はまたこう言った。「私は沈伯洋です。どうか私をあなたの市長にしてください」。[^94][^122] 同じ言葉で2度締めくくり、その間には171日があった。
+5月13日、選挙運動のたすきを掛けたとき、彼は言った：「私は台北市長選への立候補を決意しました。私をあなたの市長にしてください」。10月31日、討論会の締めくくりで、彼は再び言った：「私は沈伯洋です。私をあなたの市長にしてください」。[^94][^122] 同じ言葉で締めくくったのは2回、その間隔は百七十日だった。
 
-11月28日夜7時50分近く、彼は選挙事務所で談話を発表して敗北を宣言し、「結果はすでに出ました。私は負けました」と述べ、すでに蔣萬安に電話で祝意を伝えたと語った。「これは航路の終点ではなく、新しい旅の始まりです」。[^188] 翌日、支持者への謝意を述べる場で、2028年の総統選または立法委員選挙に出るのかと問われた彼は、自分では「どれもあまり可能性がない」と思うと答え、「いまの立場(立法委員)が、いちばん良い持ち場です」と述べた。[^189]
+11月28日夜、午後7時50分頃、彼は選挙本部で談話を発表し敗北を認め、「結果は出ました。私は負けました」と述べ、蔣万安に当選の電話を入れたことを明かした。「これは航路の終点ではなく、新たな旅の始まりです」。[^188] 翌日の落選の挨拶の際、2028年の総統選への出馬を問われると、「どちらも可能性は低いと思います」「今の立場（立法委員）が、一番良い立場です」と答えた。[^189]
 
 ---
 
 **関連記事**：
 
-- [黒熊学院](/ja/society/kuma-academy-civil-defense-school) — 沈伯洋と何澄輝が共同で創設した民間の民防教育組織で、重慶公安の立件通報で名指しされた対象でもある
-- [認知戦](/ja/society/cognitive-warfare-against-taiwan) — 中国共産党による対台湾情報戦の包括的な枠組み。沈伯洋はその主要な研究者の一人である
-- [八炯(パー・ジョン／Pa Chiung)](/ja/people/pa-chiung-political-youtuber) — 同じく北京に狙われている台湾のYouTuber。2025年11月に中国の公安から懸賞金をかけられた
-- [見えない国家](/ja/art/invisible-nation) — ドキュメンタリー映画は、台湾人が民防の授業を受ける場面で幕を閉じる。あの民防授業を現実に開いているのが、黒熊学院である
+- [洋流](/politics/洋流) — 2026年台北市長選における支持者の自称：小さな水滴、リボン、車掃き、そして声量分析
+- [黒熊学院](/ja/society/kuma-academy-civil-defense-school) — 沈伯洋と何澄輝（カ・チョウキ／ホー・チョンフイ）が共同設立した民間防衛教育組織であり、重慶公安の立件通報で名指しされた対象でもある
+- [認知作戦](/ja/society/cognitive-warfare-against-taiwan) — 中国共産党の対台情報戦の完全な枠組み、沈伯洋は主要研究者の一人
+- [八炯](/ja/people/pa-chiung-political-youtuber) — 同様に北京から標的とされている台湾のYouTuber、2025年11月に中国公安から懸賞金をかけられた
+- [見えない国家](/ja/art/invisible-nation) — ドキュメンタリー映画、台湾人の民防授業で締めくくられる。エンドロールのあの民防授業、現実で開講しているのが黒熊学院だ
 
 ## 画像出典
 
