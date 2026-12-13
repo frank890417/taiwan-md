@@ -444,6 +444,22 @@ else
 fi
 echo ""
 
+# ────────────────── 週日加跑 — 全國法規資料庫索引刷新 ──────────────────
+# 為什麼: law-citation-check（文章引用的法條存不存在）讀的是本機快取的法規索引，
+# 法律修正、廢止、改名都要重抓才看得到。OBSERVER-QUEUE #158 A（2026-12-13 拍板）：
+# 每週一次，排在週日的資料刷新。只更新 gitignored 快取 .cache/law-db/，不產生 commit。
+# 抓不到不擋心跳（下週再抓；檢查器自己會報「沒有資料＝沒有檢查」，不會印成通過）。
+if [ "$(date +%u)" = "7" ]; then
+  echo -e "${GRN}[週日]${RST} 全國法規資料庫索引刷新（law-citation-check --fetch）..."
+  if python3 scripts/tools/law-citation-check.py --fetch 2>&1 | tail -3; then
+    python3 scripts/tools/law-citation-check.py --status 2>&1 | tail -2
+    echo -e "${DIM}   ✓ 法規索引已刷新${RST}"
+  else
+    echo -e "${YEL}⚠️  法規索引刷新失敗 — 心跳繼續，下週日再抓${RST}"
+  fi
+  echo ""
+fi
+
 echo -e "${DIM}═══════════════════════════════════${RST}"
 echo -e "${GRN}🧬 資料更新 pipeline 完成${RST}"
 echo -e "${DIM}下一步：HEARTBEAT.md Beat 1 診斷${RST}"
