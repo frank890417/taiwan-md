@@ -127,11 +127,11 @@ test('E 正在分歧 / F 同詞不同語感：原句不動，佐證與否無關'
     assert.equal(e.bucket, 'diverging');
     assert.equal(
       e.lead,
-      '「估計」是兩岸正在分歧的詞，雙方大致都聽得懂；台灣這邊多半說「大概」。',
+      '「估計」是台灣與中國正在分歧的詞，雙方大致都聽得懂；台灣這邊多半說「大概」。',
     );
     assert.equal(
       e.faqAnswer,
-      '「估計」兩岸都在用、正在分歧，台灣這邊習慣說「大概」。',
+      '「估計」台灣與中國都在用、正在分歧，台灣這邊習慣說「大概」。',
     );
     const f = termWording({
       ...base,
@@ -143,14 +143,14 @@ test('E 正在分歧 / F 同詞不同語感：原句不動，佐證與否無關'
     assert.equal(f.bucket, 'same-word');
     assert.equal(
       f.lead,
-      '「消息」兩岸都在用，但語感與常用度不太一樣；台灣這邊比較常說「訊息」。',
+      '「消息」台灣與中國都在用，但語感與常用度不太一樣；台灣這邊比較常說「訊息」。',
     );
     assert.equal(
       f.faqAnswer,
-      '「消息」兩岸都用，但語感不同；台灣這邊比較常說「訊息」。',
+      '「消息」台灣與中國都用，但語感不同；台灣這邊比較常說「訊息」。',
     );
-    assert.equal(f.heroSubtitle, '「消息」兩岸都用，台灣比較常說「訊息」。');
-    assert.equal(f.seoLead, '「消息」兩岸都用，台灣比較常說「訊息」。');
+    assert.equal(f.heroSubtitle, '「消息」台灣與中國都用，台灣比較常說「訊息」。');
+    assert.equal(f.seoLead, '「消息」台灣與中國都用，台灣比較常說「訊息」。');
     assert.ok(!f.heroSubtitle.includes('要說'), 'F 類頁首不寫「要說」（#156）');
   }
 });
@@ -375,7 +375,7 @@ test('來源欄：網址後接全形括號說明時，連結只取網址（2026-
   assert.equal(termSourceLink('google-sheets-crowdsource'), null);
 });
 
-test('termSeo：F 類（兩岸都用）標題不寫成「台灣用語是」（OBSERVER-QUEUE #156 A）', () => {
+test('termSeo：F 類（台灣與中國都用）標題不寫成「台灣用語是」（OBSERVER-QUEUE #156 A）', () => {
   const w = termWording({
     ...base,
     china: '關注',
@@ -393,10 +393,10 @@ test('termSeo：F 類（兩岸都用）標題不寫成「台灣用語是」（OB
   });
   assert.equal(
     lookup.title,
-    '「關注」台灣怎麼說？兩岸都用，台灣比較常說「追蹤」',
+    '「關注」台灣怎麼說？台灣與中國都用，台灣比較常說「追蹤」',
   );
   assert.ok(
-    lookup.description.startsWith('「關注」兩岸都用，台灣比較常說「追蹤」。'),
+    lookup.description.startsWith('「關注」台灣與中國都用，台灣比較常說「追蹤」。'),
   );
   const meaning = termSeo({
     china: '關注',

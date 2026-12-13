@@ -3356,7 +3356,7 @@ export const homeUI = {
     'home.hall.res.timeline.desc': '從史前到今天，每個時期接著站上的文章。',
     'home.hall.res.terminology.name': '用語庫',
     'home.hall.res.terminology.desc':
-      '兩岸用語對照：中國說法、台灣說法、詞源與分歧的原因。',
+      '台灣與中國用語對照：中國說法、台灣說法、詞源與分歧的原因。',
     'home.hall.res.converter.name': '用語轉換器',
     'home.hall.res.converter.desc': '貼上一段文字，把中國用語換成台灣的說法。',
     'home.hall.res.lifetree.name': '生命樹',

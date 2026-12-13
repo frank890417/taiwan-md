@@ -96,7 +96,7 @@ const pageDesc = `${questions.length} 題日常用語，兩分鐘做完：滷肉
         >
       </Fragment>
       <Fragment slot="subtitle">
-        {questions.length} 題日常用語，兩分鐘做完。看你的說法在台灣南北哪邊常見，也看看哪些詞兩岸說法不一樣。
+        {questions.length} 題日常用語，兩分鐘做完。看你的說法在台灣南北哪邊常見，也看看哪些詞台灣和中國說法不一樣。
       </Fragment>
       <div class="mt-6 flex flex-wrap justify-center gap-2">
         <a
@@ -121,7 +121,7 @@ const pageDesc = `${questions.length} 題日常用語，兩分鐘做完：滷肉
             一共 {questions.length} 題：{islandCount} 題問台灣南北的不同說法，{
               crossCount
             }
-            題問兩岸說法不同的日常用語。
+            題問台灣與中國說法不同的日常用語。
           </li>
           <li>
             選你平常最直覺的說法，沒有對錯。兩種都會說就選「兩種都會說」。
@@ -185,7 +185,7 @@ const pageDesc = `${questions.length} 題日常用語，兩分鐘做完：滷肉
         </div>
 
         <div class="quiz-card">
-          <h2 class="quiz-h2">兩岸說法：這些詞兩邊怎麼說</h2>
+          <h2 class="quiz-h2">台灣與中國說法：這些詞兩邊怎麼說</h2>
           <p class="quiz-muted">
             語言彼此滲透是常態。這裡只說明兩邊各自的說法和來歷，點詞條可以看完整的詞源與出處。
           </p>
@@ -197,7 +197,7 @@ const pageDesc = `${questions.length} 題日常用語，兩分鐘做完：滷肉
       <section class="quiz-card quiz-about">
         <h2 class="quiz-h2">關於這份測驗</h2>
         <p>
-          這是 Taiwan.md 用語保存計畫的一部分。兩岸說法的題目從
+          這是 Taiwan.md 用語保存計畫的一部分。台灣與中國說法的題目從
           <a href="/terminology">用語詞庫</a>
           挑日常會遇到的詞，每題連回詞條；島內說法的題目，每個南北說法都附上讀過原文的出處。
         </p>
@@ -305,7 +305,7 @@ const pageDesc = `${questions.length} 題日常用語，兩分鐘做完：滷肉
         $('quiz-step').textContent =
           `第 ${idx + 1} 題／共 ${QUESTIONS.length} 題`;
         $('quiz-kind').textContent =
-          q.kind === 'island' ? '島內說法' : '兩岸說法';
+          q.kind === 'island' ? '島內說法' : '台灣與中國說法';
         $('quiz-bar').style.width = `${(idx / QUESTIONS.length) * 100}%`;
         $('quiz-prompt').textContent = q.prompt;
         const box = $('quiz-options');
