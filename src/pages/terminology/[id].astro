@@ -112,6 +112,8 @@ interface TermProps {
   related: { id: string; taiwan: string; china: string }[];
   /** 有值＝這一頁是英文別名（值是別名 slug），渲染跳轉殼，p 是正本詞條的 props */
   aliasOf?: string;
+  /** 逐詞分享圖（/og-term/{id}.png?v=指紋），沒有圖時是 ''，頁面退回全站預設圖 */
+  ogImage: string;
 }
 
 export async function getStaticPaths() {
@@ -126,6 +128,24 @@ export async function getStaticPaths() {
   );
   type Parsed = (typeof entries)[number];
   const fileOfId = new Map<string, string>(entries.map((e) => [e.id, e.file]));
+
+  // 逐詞分享圖（2026-12-14，reports/research/2026-12/term-og-image.md）：
+  // scripts/core/generate-term-og.mjs 在建置前產 public/og-term/{id}.png，指紋記在 manifest。
+  // 網址帶 ?v=指紋：Facebook 依圖片網址快取，換字後網址不變就永遠是舊圖。
+  // manifest 讀不到（本機沒跑產生器）就全部不發，SEO.astro 退回全站預設圖。
+  let ogHashes: Record<string, string> = {};
+  try {
+    const { readFile: readOg } = await import('fs/promises');
+    ogHashes =
+      JSON.parse(
+        await readOg(
+          resolve(process.cwd(), 'public/og-term/manifest.json'),
+          'utf-8',
+        ),
+      ).entries || {};
+  } catch {
+    ogHashes = {};
+  }
 
   // Build a category → sorted-member index ONCE for deterministic related-term
   // picking (no Math.random; nearest neighbours by zh-TW collation of taiwan).
@@ -178,6 +198,9 @@ export async function getStaticPaths() {
       sources: e.sources,
       updated: e.updated,
       related,
+      ogImage: ogHashes[e.id]
+        ? `/og-term/${encodeURIComponent(e.id)}.png?v=${ogHashes[e.id].slice(0, 8)}`
+        : '',
     };
     // 頁面輸入帳：自己的 yaml；同分類全部詞條是一個群組（相關詞條的挑法取決於同分類
     // 每一筆的 taiwan 與排序）；詞條清單（新增／刪除）看目錄清單。
@@ -246,6 +269,7 @@ recordPropDeps(Astro.props);
 if (p.aliasOf) {
   recordJsonKey('config/terminology-aliases.json', `terminology/${p.aliasOf}`);
 }
+if (p.ogImage) recordJsonKey('public/og-term/manifest.json', 'entries', p.id);
 // 分享列：送 ASCII 網址（有英文別名送別名），平台解碼一次拿到的仍是 ASCII。
 // 規則與理由：src/utils/share-url.ts、reports/share-copy-ux-2026-12-10.md。
 const shareUrl = termShareUrl(p.id);
@@ -355,7 +379,7 @@ const aliasStub = p.aliasOf
       from: `/terminology/${p.aliasOf}/`,
       title: seoTitle,
       description: seoDesc,
-      image: '/images/og/zh-TW.jpg',
+      image: p.ogImage || '/images/og/zh-TW.jpg',
       ogType: 'website' as const,
     }
   : undefined;
@@ -431,7 +455,12 @@ const faqLD = {
 ---
 
 <AliasGate alias={aliasStub}>
-  <Layout title={seoTitle} description={seoDesc} readerSettings={true}>
+  <Layout
+    title={seoTitle}
+    description={seoDesc}
+    image={p.ogImage || undefined}
+    readerSettings={true}
+  >
     <main class="term-detail-page flex min-h-screen flex-col bg-[#f8f8f8]">
       <!-- ── Hero: the {china} → {taiwan} answer, stated plainly ─────────────── -->
       <PageHero

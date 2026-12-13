@@ -224,6 +224,44 @@ jobs:
           path: public/og-images
           key: og-images-${{ hashFiles('scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-${{ github.run_id }}
 
+      # ── 用語頁分享預覽圖（2026-12-14，reports/research/2026-12/term-og-image.md）──
+      # 約 2,300 個 /terminology/{id}/ 各一張 1200×630 的 8-bit PNG（約 18KB）。
+      # 不需要瀏覽器：satori 排版、resvg 畫點陣、sharp 壓調色盤，所以不碰上面那段
+      # Playwright 安裝。增量靠 public/og-term/manifest.json 的指紋，沒變的詞條不重畫
+      # （無變更時整步約 1 秒）；字型從 jsDelivr 抓 noto-cjk 固定版本並驗 sha256，
+      # 跟圖一起快取。失敗或缺字不擋部署：那幾條在詞條頁讀不到指紋，退回全站預設圖。
+      - name: Restore terminology OG cache
+        uses: actions/cache/restore@v5
+        with:
+          path: |
+            public/og-term
+            .cache/term-og-fonts
+          key: term-og-${{ hashFiles('scripts/core/generate-term-og.mjs') }}-${{ github.run_id }}
+          restore-keys: |
+            term-og-${{ hashFiles('scripts/core/generate-term-og.mjs') }}-
+            term-og-
+      - name: Generate terminology OG images
+        id: term-og
+        timeout-minutes: 15
+        run: |
+          set -o pipefail
+          node scripts/core/generate-term-og.mjs | tee "$RUNNER_TEMP/term-og.log" || {
+            echo "⚠️  用語預覽圖有缺字或失敗（見上方清單），那幾條頁面退回預設分享圖"
+          }
+          if grep -q "要畫 0 條，刪除 0 條" "$RUNNER_TEMP/term-og.log"; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save terminology OG cache
+        if: steps.term-og.outputs.changed == 'true'
+        uses: actions/cache/save@v5
+        with:
+          path: |
+            public/og-term
+            .cache/term-og-fonts
+          key: term-og-${{ hashFiles('scripts/core/generate-term-og.mjs') }}-${{ github.run_id }}
+
       # ── 前置腳本的內容快取（2026-12-03，哲宇：「如果文章完全沒變，那就不用重算？」）──
       # 搜尋索引：每篇文章用路徑＋內容的指紋存解析結果，每個輸出檔用輸入的指紋存上次產物
       # （scripts/core/lib/content-manifest.mjs）。用內容當鍵，還原到哪一代都不會錯，
