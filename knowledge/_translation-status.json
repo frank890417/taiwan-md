@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T03:39:04+08:00",
-    "zhCommitHead": "5fb85e74c0",
+    "lastUpdated": "2026-12-14T04:11:20+08:00",
+    "zhCommitHead": "ea78412c7f",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -21,9 +21,9 @@
       "en": {
         "total_zh": 1302,
         "fresh": 1224,
-        "stale": 18,
+        "stale": 19,
         "metadata_stale": 12,
-        "missing": 48,
+        "missing": 47,
         "orphan": 0
       },
       "ja": {
@@ -37,9 +37,9 @@
       "ko": {
         "total_zh": 1302,
         "fresh": 1221,
-        "stale": 21,
+        "stale": 22,
         "metadata_stale": 11,
-        "missing": 49,
+        "missing": 48,
         "orphan": 0
       },
       "es": {
@@ -85,33 +85,33 @@
       "hi": {
         "total_zh": 1302,
         "fresh": 1205,
-        "stale": 30,
+        "stale": 31,
         "metadata_stale": 13,
-        "missing": 54,
+        "missing": 53,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1302,
         "fresh": 1222,
-        "stale": 20,
+        "stale": 21,
         "metadata_stale": 9,
-        "missing": 51,
+        "missing": 50,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1302,
         "fresh": 1223,
-        "stale": 18,
+        "stale": 19,
         "metadata_stale": 8,
-        "missing": 53,
+        "missing": 52,
         "orphan": 0
       },
       "de": {
         "total_zh": 1302,
         "fresh": 1174,
-        "stale": 38,
+        "stale": 39,
         "metadata_stale": 41,
-        "missing": 49,
+        "missing": 48,
         "orphan": 0
       }
     },
@@ -108923,8 +108923,8 @@
           "sourceContentHash": "sha256:3056eaaa0d60e8a2",
           "sourceBodyHash": "sha256:5065f15ff3fa4b2b",
           "translatedAt": "2026-12-14T01:08:03+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ea78412c",
+          "translationLastModified": "2026-12-14T03:39:04+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 41525,
@@ -204180,16 +204180,76 @@
           "diffSummary": "+1 -1"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/lohan-jiao.md",
+          "translatedFrom": "History/羅漢腳.md",
+          "sourceCommitSha": "130affbd13",
+          "sourceContentHash": "sha256:348b425412c24d03",
+          "sourceBodyHash": "sha256:d777d69bf43315f8",
+          "translatedAt": "2026-12-14T01:07:56+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 66563,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/lohan-jiao.md",
+          "translatedFrom": "History/羅漢腳.md",
+          "sourceCommitSha": "130affbd13",
+          "sourceContentHash": "sha256:348b425412c24d03",
+          "sourceBodyHash": "sha256:d777d69bf43315f8",
+          "translatedAt": "2026-12-14T01:07:58+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 56263,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/lohan-jiao.md",
+          "translatedFrom": "History/羅漢腳.md",
+          "sourceCommitSha": "130affbd13",
+          "sourceContentHash": "sha256:348b425412c24d03",
+          "sourceBodyHash": "sha256:d777d69bf43315f8",
+          "translatedAt": "2026-12-14T01:08:00+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 64856,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/lohan-jiao.md",
+          "translatedFrom": "History/羅漢腳.md",
+          "sourceCommitSha": "130affbd13",
+          "sourceContentHash": "sha256:348b425412c24d03",
+          "sourceBodyHash": "sha256:d777d69bf43315f8",
+          "translatedAt": "2026-12-14T01:08:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 28617,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -212366,11 +212426,11 @@
           "sourceContentHash": "sha256:7c2711681f529783",
           "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
           "translatedAt": "2026-12-14T01:08:03+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ea78412c",
+          "translationLastModified": "2026-12-14T03:39:04+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 42274,
+          "bytes": 42278,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -231991,13 +232051,43 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Culture/kanakanavu.md",
+          "translatedFrom": "Culture/卡那卡那富.md",
+          "sourceCommitSha": "4c1d165bf1",
+          "sourceContentHash": "sha256:fdc4c371a8a08bc2",
+          "sourceBodyHash": "sha256:46c9a187acdb6c49",
+          "translatedAt": "2026-12-14T01:07:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 36568,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Culture/kanakanavu.md",
+          "translatedFrom": "Culture/卡那卡那富.md",
+          "sourceCommitSha": "4c1d165bf1",
+          "sourceContentHash": "sha256:fdc4c371a8a08bc2",
+          "sourceBodyHash": "sha256:46c9a187acdb6c49",
+          "translatedAt": "2026-12-14T01:07:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 38225,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "status": "missing"
