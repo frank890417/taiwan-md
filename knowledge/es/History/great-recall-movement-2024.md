@@ -34,10 +34,10 @@ relatedDiary: ['2026-07-16-171443-recall-workflow']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/大罷免.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:029c5b96b80df013'
-sourceBodyHash: 'sha256:695400871e5b12aa'
-translatedAt: '2026-11-02T07:54:20.613220+00:00'
+sourceCommitSha: '1320e282b2'
+sourceContentHash: 'sha256:1db55a2c28ebf482'
+sourceBodyHash: 'sha256:6b4cebae9f6d8862'
+translatedAt: '2026-12-13T15:36:42.786563+00:00'
 ---
 
 # La Gran Revocación: la mayor ola de revocaciones de la historia, donde los 33 casos fracasaron y se midió cada escala de la democracia en Taiwán
@@ -229,21 +229,22 @@ La cuarta página presenta las interpretaciones externas; los análisis internac
 
 Tres oleadas de votación, treinta y tres casos, ninguno aprobado.
 
-En cuanto a los resultados, esta ola de revocaciones, la mayor en la historia de Taiwán, ha sido prácticamente un fracaso. En la historia constitucional de Taiwán, solo ha habido un legislador revocado con éxito hasta el día de hoy: Chen Po-wei en 2021[^45]. Si se mide por «cuántas personas se lograron revocar», el límite de esta herramienta queda claramente establecido.
+En términos de resultados electorales, esta ola de revocaciones, la mayor en la historia de Taiwán, ha sido casi un fracaso total. En la historia constitucional de Taiwán, solo ha habido un legislador revocado con éxito hasta el día de hoy: Chen Po-wei en 2021[^45]. Si se mide por «cuántas personas se han logrado revocar», el límite de esta herramienta queda claramente establecido.
 
-Sin embargo, en el mismo negativo, se han revelado otras cosas. La participación del 55,83 % la noche del 26 de julio es un nuevo récord en la historia de las revocaciones. Observaciones del Taiwan Democracy Lab indican que, durante la movilización, los grupos a favor de la revocación se dieron cuenta gradualmente de que el discurso de «defender Taiwán frente a China» estaba demasiado alejado del ciudadano común; por ello, desplazaron el foco del diálogo hacia temas cotidianos como las ayudas al alquiler, el cuidado a largo plazo y la educación, buscando activamente contactar con personas de diferentes estratos sociales, algo poco común en las batallas electorales del pasado[^46]. Hacia dónde se dirigirá esta generación de ciudadanos que ha aprendido tanto a organizarse como a dialogar con personas de posturas distintas una vez que el movimiento se retire es un tema de observación abierto que _The Reporter_ mantiene hasta hoy; nadie puede darles una respuesta definitiva[^47].
+Sin embargo, en el mismo negativo, se ha revelado algo más. La participación del 55,83 % la noche del 26 de julio es un nuevo récord en la historia de las revocaciones. Observaciones del Taiwan Democracy Lab indican que, durante la movilización, los grupos a favor de la revocación se dieron cuenta gradualmente de que el discurso de «defender Taiwán frente a China» estaba demasiado alejado del ciudadano común; por ello, desplazaron el foco del diálogo hacia temas cotidianos como las ayudas al alquiler, los cuidados de larga duración y la educación, buscando activamente contactar con personas de diferentes espectros ideológicos, algo poco común en las batallas electorales del pasado[^46]. Hacia dónde se dirigirá esta generación de ciudadanos que ha aprendido a organizarse y también a dialogar con quienes tienen posturas distintas una vez que el movimiento se retire, es un tema de observación abierto que _The Reporter_ mantiene hasta hoy; nadie puede darles una respuesta definitiva[^47].
 
 El autor de _Taiwan Insight_ tomó prestada una frase de hace más de ciento setenta años para resumir ese sentimiento tan complejo. En 1848, el presidente estadounidense James K. Polk describió la expansión territorial tras la guerra entre México y Estados Unidos diciendo: «Everyone was glad with it, but no one was proud of it» (Todos se alegraron de ello, pero nadie se sintió orgulloso). El autor afirma que esta frase también es aplicable al Taiwán actual[^48].
 
-En las pantallas del recuento de votos durante la madrugada, las palabras «no aprobado» se iluminaban una tras otra. Al día siguiente, las tiendas de campaña de los promotores de las firmas se iban desmontando una a una. Lo que quedó fue esa cifra récord de participación y toda una generación de voluntarios que aprendió por primera vez cómo organizar a desconocidos. Los treinta y tres casos no aprobados son el resultado de esta prueba. El verdadero valor de la prueba reside en que ha medido muchísimas cosas a la vez: la energía de movilización, la altura del umbral y el coste de la polarización. Lo que se ha medido es, al fin y al cabo, mucho más que lo que se ha logrado revocar.
+En las pantallas del recuento de votos durante la madrugada, las palabras «no aprobado» se iluminaban una tras otra. Al día siguiente, las tiendas de los promotores de las firmas se iban desmontando una a una. Lo que quedó fue esa cifra récord de participación y una generación entera de voluntarios que aprendió por primera vez cómo organizar a desconocidos. Los treinta y tres casos no aprobados son el resultado de esta prueba. El verdadero valor de la prueba reside en que ha medido muchísimas cosas a la vez: la energía de movilización, la altura del umbral y el coste de la polarización. Lo que se ha medido es, al fin y al cabo, mucho más que lo que se ha revocado.
 
 **Lecturas adicionales**:
 
 - [Elecciones en Taiwán y política de partidos](/es/history/taiwan-elections-and-party-politics) — Desde el incidente de Zhongli hasta el tripartidismo: la evolución a largo plazo del sistema electoral y la cultura de voto en Taiwán
 - [Democratización](/es/history/taiwan-democratization-history) — Antes de que el derecho de revocación se integrara en la cotidianidad constitucional, el proceso de esa generación desde la ley marcial hasta la elección directa
-- [Transición democrática de Taiwán](/es/history/taiwan-democratization) — Cómo el autoritarismo devolvió paso a paso el poder al pueblo
+- [Transición democrática en Taiwán](/es/history/taiwan-democratization) — Cómo el autoritarismo devolvió paso a paso el poder al pueblo
 - [Movimientos sociales y participación ciudadana](/es/society/social-movements-and-civic-participation) — Desde el Movimiento del Girasol hasta el Movimiento Bluebird: la genealogía de movilización de la generación de las calles
-- [Entorno político y sistema electoral de Taiwán](/es/society/taiwan-political-landscape-and-electoral-system) — La profundidad institucional del diseño de los sistemas electorales y sus umbrales
+- [Entorno político y sistema electoral en Taiwán](/es/society/taiwan-political-landscape-and-electoral-system) — La profundidad institucional del diseño de los sistemas electorales y sus umbrales
+- [Sistema de revocación](/es/politics/recall-system) — Desde el 221 hasta el cuarto de los votos, los cargos exentos de revocación y la reforma sobre las fotocopias de los documentos de identidad: historia institucional del derecho de revocación
 
 ## Fuentes de las imágenes
 
