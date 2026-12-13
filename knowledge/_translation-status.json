@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T15:26:53+08:00",
-    "zhCommitHead": "4f309a8e95",
+    "lastUpdated": "2026-12-13T15:30:37+08:00",
+    "zhCommitHead": "a380cae899",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -36,18 +36,18 @@
       },
       "ko": {
         "total_zh": 1279,
-        "fresh": 1215,
+        "fresh": 1216,
         "stale": 20,
         "metadata_stale": 11,
-        "missing": 33,
+        "missing": 32,
         "orphan": 0
       },
       "es": {
         "total_zh": 1279,
-        "fresh": 1214,
+        "fresh": 1215,
         "stale": 23,
         "metadata_stale": 10,
-        "missing": 32,
+        "missing": 31,
         "orphan": 0
       },
       "fr": {
@@ -71045,8 +71045,8 @@
           "sourceContentHash": "sha256:2e5c2038e2e3158f",
           "sourceBodyHash": "sha256:c0635438c8b90856",
           "translatedAt": "2026-12-13T09:10:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a380cae8",
+          "translationLastModified": "2026-12-13T15:26:54+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 53062,
@@ -108283,10 +108283,36 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Politics/2027-legislative-by-elections.md",
+          "translatedFrom": "Politics/2027立委補選.md",
+          "sourceCommitSha": "e94a5e6bc5",
+          "sourceContentHash": "sha256:ec35ec460c06d961",
+          "sourceBodyHash": "sha256:743d45ab2ae95b22",
+          "translatedAt": "2026-12-13T09:10:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 23094,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Politics/2027-legislative-by-elections.md",
+          "translatedFrom": "Politics/2027立委補選.md",
+          "sourceCommitSha": "e94a5e6bc5",
+          "sourceContentHash": "sha256:ec35ec460c06d961",
+          "sourceBodyHash": "sha256:743d45ab2ae95b22",
+          "translatedAt": "2026-12-13T09:10:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 25857,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -156760,8 +156786,8 @@
           "sourceContentHash": "sha256:cee2c42a4bd8f587",
           "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
           "translatedAt": "2026-12-13T09:10:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a380cae8",
+          "translationLastModified": "2026-12-13T15:26:54+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 48714,
@@ -214960,8 +214986,8 @@
           "sourceContentHash": "sha256:c26644051c724956",
           "sourceBodyHash": "sha256:4ea714b822bb2b36",
           "translatedAt": "2026-12-13T09:10:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a380cae8",
+          "translationLastModified": "2026-12-13T15:26:54+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 49946,
