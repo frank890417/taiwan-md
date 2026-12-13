@@ -33,10 +33,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/韓國瑜.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:43806fa3b9658513'
-sourceBodyHash: 'sha256:fe00573219684528'
-translatedAt: '2026-11-18T16:07:27.373722+00:00'
+sourceCommitSha: '585ff6641f'
+sourceContentHash: 'sha256:fb78ab971b25b2b5'
+sourceBodyHash: 'sha256:7ed306649a0d3c1b'
+translatedAt: '2026-12-13T09:20:08.472436+00:00'
 ---
 
 # Han Kuo-yu (韓國瑜)
@@ -152,39 +152,40 @@ El 1 de febrero, en el primer día de la sesión, los partidos Azul (KMT) y Blan
 
 Desde su destitución hasta la presidencia del Legislativo pasaron **3 años y 8 meses**.
 
-## Conclusión: las dos vidas de un político
+## Conclusión: Las dos vidas de un político
 
-La historia de Han Kuo-yu tiene una dimensión que rara vez se analiza con detalle: **es el primer político en el sistema democrático de Taiwán que ha experimentado simultáneamente la destitución y el renacimiento**.
+La historia de Han Kuo-yu tiene una dimensión que rara vez se analiza con detenimiento: **es el primer político en el sistema democrático de Taiwán que ha experimentado simultáneamente la destitución y el resurgimiento**.
 
-Desde su destitución en junio de 2020 hasta su llegada a la presidencia del Legislativo en febrero de 2024, no hay precedentes en los cuarenta años de democratización de Taiwán. Chen Shui-bian no resurgió tras ser procesado; Lien Chan se retiró tras perder la presidencia del partido; Sung Chang-hsin tuvo altibajos como líder del Partido Pueblo Primero pero nunca regresó al núcleo central del poder. Han Kuo-yu es **el único que ha pasado por una destitución a nivel constitucional y luego ha ocupado el cargo parlamentario más alto de la nación**.
+Desde su destitución en junio de 2020 hasta su llegada a la presidencia del Legislativo en febrero de 2024, este camino no tiene precedentes en los cuarenta años de democratización de Taiwán. Chen Shui-bian no resurgió tras ser procesado; Lien Chan se retiró tras perder la presidencia del partido; James Soong ha tenido altibajos como presidente del Partido del Pueblo, pero nunca regresó al núcleo central del poder. Han Kuo-yu es **la única persona que ha pasado por una destitución a nivel constitucional y, posteriormente, ha ocupado un cargo en el órgano legislativo más alto de la República de China (Taiwán)**.
 
-El significado de esto no reside en su persona, sino en **cuál es el efecto real del sistema de destitución**.
+El significado de este hecho no reside en su persona, sino en **cuál es el efecto real del sistema de destitución**.
 
-En teoría, la destitución es el castigo final de los ciudadanos para un funcionario que incumple sus deberes. Pero según el ejemplo de Han Kuo-yu, la destitución es en realidad solo "perder un cargo específico", no "perder la vida política". Que los votantes lo destituyeran como alcalde de Kaohsiung no le impedía ser legislador, presidente de un partido o cualquier otro cargo. Él pudo esperar; bastó con que apareciera una nueva oportunidad para regresar.
+Desde el punto de vista del diseño, la destitución es el castigo final del pueblo hacia un funcionario que ha incumplido sus deberes. Sin embargo, según el ejemplo de Han Kuo-yu, la destitución es en realidad solo "perder un cargo específico", no "perder la vida política". Que los votantes lo destituyeran como alcalde de Kaohsiung no le impidió ser legislador, presidente de un partido o desempeñar cualquier otro cargo. Él pudo esperar: siempre que surja una nueva oportunidad, puede volver.
 
-Esta es una característica interesante del sistema constitucional de Taiwán: **los cargos individuales pueden ser objeto de destitución, pero los individuos políticos no son expulsados de por vida**. Esta característica tiene su lógica (evitar la persecución política y preservar la libertad de elección del pueblo), pero también tiene un coste (los políticos fracasados pueden resurgir continuamente).
+Esta es una característica interesante del sistema constitucional de Taiwán: **se pueden destituir cargos individuales, pero no se prohíbe de por vida la actividad política de las personas**. Esta característica tiene su lógica (evitar la persecución política y preservar la libertad de elección del pueblo), pero también tiene un coste (los políticos que fracasan pueden resurgir continuamente).
 
-El regreso de Han Kuo-yu en febrero de 2024 puso este coste sobre la mesa. Cuando aquel hombre que fue expulsado de la alcaldía de Kaohsiung por 930.000 votantes entra cuatro años después en el pleno del Legislativo para jurar su cargo en la máxima autoridad parlamentaria del país... ¿qué significan esos 930.000 votos de los ciudadanos de Kaohsiung?
+El regreso de Han Kuo-yu en febrero de 2024 puso este coste de manifiesto. Cuando aquel hombre que fue expulsado de la alcaldía de Kaohsiung por 930.000 votantes entra, cuatro años después, en el pleno del Legislativo para jurar su cargo en la máxima posición del parlamento nacional... ¿qué significan entonces esos 930.000 votos de los ciudadanos de Kaohsiung?
 
 Una interpretación es que el sistema democrático no guarda rencor. La destitución es una decisión sobre el presente, no una sentencia eterna.
 
-Otra interpretación es que la destitución está diseñada para ser limitada. Garantiza el derecho a "cambiar a un alcalde", pero no garantiza el derecho a "no volver a ver nunca a esa persona". El sistema democrático es un procedimiento, no una emoción.
+Otra interpretación es que la destitución está diseñada para ser limitada. Garantiza el derecho a "cambiar a un alcalde", pero no garantiza el derecho a "no volver a ver nunca más a esa persona". El sistema democrático se basa en procedimientos, no en emociones.
 
-La verdad podría estar en algún punto intermedio. Y el propio Han Kuo-yu podría ser el beneficiario más silencioso de este vacío procedimental.
+La verdad podría estar en algún punto intermedio. Y el propio Han Kuo-yu es, posiblemente, el beneficiario más silencioso de este vacío procedimental.
 
 ---
 
 **Lecturas adicionales**:
 
-- [La reunión Cheng-Xi de 2026: diez minutos que marcan el reencuentro de los líderes del KMT y la RPC](/es/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — Las negociaciones presupuestarias del Legislativo en abril de 2026, presididas por Han Kuo-yu; el momento de la reunión Cheng-Xi y la ley especial de presupuesto del Legislativo ocurrieron en la misma semana.
-- [Cheng Li-wen (鄭麗文)](/es/people/cheng-li-wun) — Dos de las figuras más importantes del KMT entre 2025 y 2026: una es la presidenta del partido y la otra es la presidenta del Legislativo, representando diferentes ecosistemas dentro de la formación.
-- [Hsiao Bi-khim (蕭美琴)](/es/people/hsiao-bi-khim) — Lectura comparativa: Hsiao Bi-khim tardó seis años en ganar un escaño legislativo en Hualien, mientras que Han Kuo-yu fue destituido en solo 528 días en Kaohsiung. En la democracia existen muchas curvas temporales.
-- [Entorno político y sistema electoral de Taiwán](/es/society/taiwan-political-landscape-and-electoral-system) — ¿Por qué el sistema de legisladores por lista cerrada permite el resurgimiento de políticos como Han Kuo-yu? La respuesta reside en las propias reglas electorales.
-- [Ko Wen-je (柯文哲)](/es/people/ko-wen-je) — Otro personaje que pasó de ciudadano común a alcalde, de alcalde a candidato presidencial y de candidato presidencial al centro de una tormenta política; su estructura de "ascenso y caída meteórica" es similar.
-- [Lu Hsui-yen (盧秀燕)](/es/people/lu-hsiu-yan) — La otra cara de la "Han-liu" de 2018; alcaldesa de Taichung que, al igual año que Han Kuo-yu, logró transformar un bastión azul en uno de color celeste.
-- [Hsu Chiao-hsin (徐巧芯)](/es/people/hsu-chiao-hsin) — Principal promotora de la versión de 800.000 millones del conflicto de compras militares de 2026; figura clave en las negociaciones de Han Kuo-yu como presidente del Legislativo.
-- [Ji Lin-lien (季麟連)](/es/people/ji-lin-lian) — Vicepresidente que en la reunión del Comité Central el 29-04-2026 amenazó con "expulsar del partido a quien busque su propio beneficio sobre el del partido"; el objetivo real de esas palabras era Han Kuo-yu.
-- [Tseng Po-en (曾博恩)](/es/people/bernard-tseng) — En diciembre de 2019, Han Kuo-yu apareció en la tercera temporada de _Po-en Nightly Show_; su única exigencia fue "no bromear con mi peinado", y Po-en lo llamó "el extraño más familiar".
+- [2026 Reunión Cheng-Hsi: Los diez minutos del reencuentro de los líderes del KMT y el CPC tras una década](/es/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — La negociación presupuestaria del Legislativo en abril de 2026 fue presidida por Han Kuo-yu; la reunión Cheng-Hsi y la normativa especial para el presupuesto del Legislativo ocurrieron en la misma semana.
+- [Cheng Li-wen](/es/people/cheng-li-wun) — Dos de las figuras más importantes del KMT entre 2025 y 2026: una es la presidenta del partido y la otra es la presidenta del Legislativo, representando diferentes ecosistemas dentro de la formación.
+- [Hsiao Bi-khim](/es/people/hsiao-bi-khim) — Lectura comparativa: Hsiao Bi-khim tardó seis años en ganar una escaño legislativo en Hualien, mientras que Han Kuo-yu fue destituido en Kaohsiung tras solo 528 días. En democracia, las curvas temporales son muy diversas.
+- [Entorno político y sistema electoral de Taiwán](/es/society/taiwan-political-landscape-and-electoral-system) — ¿Por qué el sistema de legisladores por representación proporcional permite que resurgan políticos como Han Kuo-yu que han sido destituidos? La respuesta reside en las propias reglas electorales.
+- [Ko Wen-je](/es/people/ko-wen-je) — Otro personaje que pasó de ciudadano común a alcalde, de alcalde a candidato presidencial y de candidato presidencial al centro de una tormenta política; la estructura de su ascenso y caída es similar a la de Han Kuo-yu.
+- [Han-liu (Ola Han)](/politics/韓流) — La corriente política centrada en él entre 2018 y 2020: consignas, seguidores "Han-fen", expansión mediática y destitución.
+- [Lu Show-ey](/es/people/lu-hsiu-yan) — El otro polo de la "Ola Han" en 2018; la alcaldesa de Taichung que, al igual año que Han Kuo-yu, logró revertir el dominio del azul en su región.
+- [Hsü Chiao-hsin](/es/people/hsu-chiao-hsin) — Promotora principal de la versión de NT$800.000 millones de la controversia de compras militares de 2026 y figura clave durante las negociaciones de Han Kuo-yu como presidente del Legislativo.
+- [Ji Lin-lien](/es/people/ji-lin-lian) — Vicepresidente que en la reunión del Comité Central el 29 de abril de 2026 afirmó que "quien busque su propio beneficio vendiendo al partido debería ser expulsado"; el verdadero objetivo de esas palabras era Han Kuo-yu.
+- [Tseng Po-en](/es/people/bernard-tseng) — En diciembre de 2019, Han Kuo-yu participó en la tercera temporada de _Po-en Night Show_; su única exigencia fue "que no bromeen con su peinado". Tseng lo llamó "el extraño más familiar".
 
 ## Referencias
 

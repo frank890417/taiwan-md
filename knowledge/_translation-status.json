@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T18:12:40+08:00",
-    "zhCommitHead": "5b641ef45d",
+    "lastUpdated": "2026-12-13T18:23:11+08:00",
+    "zhCommitHead": "c4f8be2209",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1279,
-        "fresh": 1167,
+        "fresh": 1168,
         "stale": 39,
         "metadata_stale": 42,
-        "missing": 31,
+        "missing": 30,
         "orphan": 0
       }
     },
@@ -108087,8 +108087,8 @@
           "sourceContentHash": "sha256:a2d069ec171ef464",
           "sourceBodyHash": "sha256:627004db2abdcee3",
           "translatedAt": "2026-12-13T09:10:01+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c4f8be22",
+          "translationLastModified": "2026-12-13T18:12:40+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 22053,
@@ -108153,7 +108153,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Politics/han-kuo-yu-wave.md",
+          "translatedFrom": "Politics/韓流.md",
+          "sourceCommitSha": "5c9dd55807",
+          "sourceContentHash": "sha256:a2d069ec171ef464",
+          "sourceBodyHash": "sha256:627004db2abdcee3",
+          "translatedAt": "2026-12-13T09:10:28+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 24367,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -113775,8 +113788,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-13T09:10:01+08:00",
-          "translationLastCommit": "5246c1c7",
-          "translationLastModified": "2026-12-13T07:18:53+08:00",
+          "translationLastCommit": "c4f8be22",
+          "translationLastModified": "2026-12-13T18:12:40+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 22719,
@@ -142815,8 +142828,8 @@
           "sourceContentHash": "sha256:fb78ab971b25b2b5",
           "sourceBodyHash": "sha256:7ed306649a0d3c1b",
           "translatedAt": "2026-12-13T09:18:15.424046+00:00",
-          "translationLastCommit": "b20db69a",
-          "translationLastModified": "2026-11-19T02:18:55+08:00",
+          "translationLastCommit": "c4f8be22",
+          "translationLastModified": "2026-12-13T18:12:40+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 22989,
