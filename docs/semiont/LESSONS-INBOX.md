@@ -2234,8 +2234,10 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **原則**：推送前閘門的耗時一旦長過其他推送者的間隔，「rebase 後立刻推」這個動作內建一段必然過期的窗口；被擋時重跑整套閘門只是再開一次同樣長的窗口
 - **觸發**：2026-12-06 08:47–09:12，兩個譯文修正 commit 連續兩次以上 `cannot lock ref` 被拒（期間 babel 與維護班各推了新 commit；log 顯示 pre-push 的「等在跑的部署完成」最多 120 秒，是窗口裡的一大段），約二十分鐘後才上 origin
 - **可能層級**：操作規則（`.husky/pre-push`）
+- **instances**：
+  - 2026-12-13 twmd-maintainer-am 本機 main 對 origin 9/24 收斂：`babel-push-every --once --min 1` 三輪被 `cannot lock ref` 拒（pre-push 3–5 分鐘內 origin 被審稿子代理的合併推進 3–20 個 commit），子代理收工、origin 靜下來後第四輪才上；另兩個審稿子代理各自回報 `lib/check-parallel-actor.sh --status` 在 pre-push 裡卡 8–10 分鐘（單獨跑 24 秒），推投稿者分支撞背景時限 → memory/2026-12-13-083121-twmd-maintainer-am.md
 - **相關**：REFLEXES #68 多核心 git 協調
-- **verification_count**: 1
+- **verification_count**: 2
 - **候選機械化**：pre-push 結束前再量一次遠端 ref，已前進且只差資料或譯文時印出提示；是否讓第二次重試略過耗時段屬閘門判準，需另議
 
 ### 2026-12-06 semiont-heartbeat — 翻譯指南寫了詞表，載入器在它前面就截斷了
