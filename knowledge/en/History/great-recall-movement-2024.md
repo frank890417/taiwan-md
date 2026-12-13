@@ -34,10 +34,10 @@ relatedDiary: ['2026-07-16-171443-recall-workflow']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/大罷免.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:029c5b96b80df013'
-sourceBodyHash: 'sha256:695400871e5b12aa'
-translatedAt: '2026-11-02T09:54:40.884865+00:00'
+sourceCommitSha: '1320e282b2'
+sourceContentHash: 'sha256:1db55a2c28ebf482'
+sourceBodyHash: 'sha256:6b4cebae9f6d8862'
+translatedAt: '2026-12-13T15:35:26.221095+00:00'
 ---
 
 # The Great Recall: The Largest Recall Wave in History Where All 33 Cases Failed, Measuring Every Increment of Taiwan's Democracy
@@ -229,21 +229,22 @@ The fourth page covers external interpretations; most international analyses foc
 
 Three waves of voting, thirty-three cases, and not a single one passed.
 
-In terms of battle results, this largest wave of recalls in Taiwan's history was almost an empty victory. In the history of Taiwan's constitutional development, there has still only been one legislator successfully recalled to this day—Chen Po-wei in 2021[^45]. If measured by "how many people were removed," the limits of this tool are crystal clear.
+In terms of results, this largest wave of recalls in Taiwan's history was almost an empty victory. In the history of Taiwan's constitutional development, there has only ever been one successfully recalled legislator—Chen Po-wei in 2021[^45]. If measured by "how many people were actually removed," the limits of this tool are crystal clear.
 
-However, on that same piece of film, something else was developed. The 55.83% voter turnout on the night of July 26 set a new record in recall history. Observations from the Taiwan Lab found that as recall groups mobilized, they gradually realized that "protecting Taiwan against China" narratives were too far removed from the general public. Consequently, they shifted the focus of their dialogue toward livelihood issues such as rental subsidies, long-term care, and education, actively reaching out to people across different social strata—a phenomenon not commonly seen in past election battles[^46]. Where this entire generation of citizens, who have learned how to organize and how to speak with those holding different stances, will go after the movement exits the stage remains an open question for _The Reporter_ to this day; no one can write a definitive answer for them[^47].
+Yet, on that same piece of film, other things have also developed. The 55.83% voter turnout on the night of July 26 set a new record in recall history. Observations from Taiwan Lab found that as recall groups mobilized, they gradually realized that "defending Taiwan against China" narratives were too far removed from the concerns of ordinary citizens. Consequently, they shifted the focus of their dialogue toward livelihood issues such as rental subsidies, long-term care, and education, actively engaging with people across different social strata—a phenomenon not commonly seen in past election battles[^46]. Where this entire generation of citizens, who have learned how to organize and how to speak with those of differing stances, will go after the movement exits the stage remains an open question for _The Reporter_; no one can write a definitive answer for them[^47].
 
-An author from _Taiwan Insight_ borrowed an old saying from over 170 years ago to summarize that complex sentiment. In 1848, U.S. President James K. Polk described the territorial expansion following the Mexican-American War as: "Everyone was glad with it, but no one was proud of it." The author says this sentence holds equally true for Taiwan today[^48].
+An author from _Taiwan Insight_ borrowed an old saying from over 170 years ago to summarize that complex sentiment. In 1848, U.S. President James K. Polk described the territorial expansion following the Mexican-American War: "Everyone was glad with it, but no one was proud of it." The author suggests that this sentence holds equally true for Taiwan today[^48].
 
-On the late-night vote-counting screens, the words "Not Passed" lit up one after another. The next day, the petition tents were dismantled one by one. What remained was that record-breaking turnout figure and an entire generation of volunteers who had learned for the first time how to organize strangers. Thirty-three failures are the result of this test. The true value of the test lies in the fact that it measured so much all at once—the energy of mobilization, the height of the threshold, and the cost of polarization. In the end, what was measured far outweighed what was removed.
+On the late-night ballot counting screens, the words "Not Passed" lit up one after another. The next day, the petition tents were dismantled one by one. What remains is that record-breaking turnout figure and a whole generation of volunteers who have learned for the first time how to organize strangers. Thirty-three failures are the result of this test. The true value of the test lies in the fact that it measured so much at once—the energy of mobilization, the height of the threshold, and the cost of polarization. In the end, what was measured far outweighs what was removed.
 
 **Further Reading**:
 
-- [Taiwanese Elections and Party Politics](/en/history/taiwan-elections-and-party-politics) — From the Zhongli incident to the three-party standoff: the long-term evolution of Taiwan's electoral system and voting culture
-- [Democratization](/en/history/taiwan-democratization-history) — Before the right of recall was written into daily constitutional life: the journey of a generation from martial law to direct elections
-- [Taiwan's Democratic Transition](/en/history/taiwan-democratization) — How authoritarianism step by step returned governing power to the people
-- [Social Movements and Civic Participation](/en/society/social-movements-and-civic-participation) — From the Sunflower Movement to Bluebird: the genealogy of mobilization among the street generations
-- [Taiwan's Political Environment and Electoral System](/en/society/taiwan-political-landscape-and-electoral-system) — The institutional depth of election laws and threshold designs
+- [Taiwanese Elections and Party Politics](/en/history/taiwan-elections-and-party-politics) — From the Zhongli incident to the three-party standoff: The long-term evolution of Taiwan's electoral system and voting culture
+- [Democratization](/en/history/taiwan-democratization-history) — Before the right of recall was written into daily constitutional life: The journey of a generation from martial law to direct elections
+- [Taiwan's Democratic Transition](/en/history/taiwan-democratization) — How authoritarianism step-by-step returned governing power to the people
+- [Social Movements and Civic Participation](/en/society/social-movements-and-civic-participation) — From the Sunflower Movement to Bluebird: The lineage of mobilization for the street generation
+- [Taiwan's Political Environment and Electoral System](/en/society/taiwan-political-landscape-and-electoral-system) — The institutional depth of electoral systems and threshold designs
+- [The Recall System](/en/politics/recall-system) — From "February 21" to the one-quarter threshold, positions exempt from recall, and amendments regarding ID card copies: An institutional history of the right of recall
 
 ## Image Sources
 
