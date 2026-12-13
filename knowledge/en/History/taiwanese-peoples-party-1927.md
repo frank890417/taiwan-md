@@ -127,7 +127,7 @@ About six months later, on August 5, 1931, Chiang died of typhoid fever[^1] at a
 1927-07-10 | Taiwanese People's Party founded | 62 attend the meeting at Juyinglou, Taichung
 1928-02 | Taiwan Federation of Labor founded | 29 groups join; Peng Huaying resigns as party leader that year
 1929-10 | Third congress adopts a leftward declaration | The party calls for joining an international liberation front
-1930-08-17 | Local Autonomy Alliance founded | Lin Hsien-tang and Tsai Pei-huo leave the party
+1930-08-17 | Local Autonomy Alliance founded | Lin Hsien-tang and Tsai Pei-huo take part; their departure from the party follows
 1931-02-18 | Police ban the association at its congress | Chiang Wei-shiu and 15 others are arrested
 1931-08-05 | Chiang Wei-shiu dies | The party disintegrates
 來源：Legislative Yuan and Academia Sinica Institute of Taiwan History Archives, consulted in 2026
