@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T06:37:08+08:00",
-    "zhCommitHead": "4377e4f98b",
+    "lastUpdated": "2026-12-14T06:46:14+08:00",
+    "zhCommitHead": "94cbadc848",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1302,
-        "fresh": 1202,
+        "fresh": 1203,
         "stale": 35,
         "metadata_stale": 13,
-        "missing": 52,
+        "missing": 51,
         "orphan": 0
       },
       "ar": {
@@ -207049,8 +207049,8 @@
           "sourceContentHash": "sha256:c52e676d7dc76fa1",
           "sourceBodyHash": "sha256:c8a7d007886b7534",
           "translatedAt": "2026-12-14T01:07:40+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d15ee32b",
+          "translationLastModified": "2026-12-14T06:37:08+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 39285,
@@ -248369,8 +248369,8 @@
           "sourceContentHash": "sha256:1637980baa911283",
           "sourceBodyHash": "sha256:9c2e3cb4b511c442",
           "translatedAt": "2026-12-14T01:07:40+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d15ee32b",
+          "translationLastModified": "2026-12-14T06:37:08+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 37769,
@@ -248449,7 +248449,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Culture/pe-oe-ji.md",
+          "translatedFrom": "Culture/白話字.md",
+          "sourceCommitSha": "8fb9bce086",
+          "sourceContentHash": "sha256:1637980baa911283",
+          "sourceBodyHash": "sha256:9c2e3cb4b511c442",
+          "translatedAt": "2026-12-14T01:07:56+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 72759,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
