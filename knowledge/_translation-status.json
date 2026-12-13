@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T15:30:55+08:00",
-    "zhCommitHead": "b8a35d2681",
+    "lastUpdated": "2026-12-13T15:34:58+08:00",
+    "zhCommitHead": "5751ad9ca9",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1279,
-        "fresh": 1214,
+        "fresh": 1215,
         "stale": 19,
         "metadata_stale": 11,
-        "missing": 35,
+        "missing": 34,
         "orphan": 0
       },
       "vi": {
@@ -39413,7 +39413,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Technology/taide.md",
+          "translatedFrom": "Technology/TAIDE.md",
+          "sourceCommitSha": "335e1f28d6",
+          "sourceContentHash": "sha256:68ab6c709395c55e",
+          "sourceBodyHash": "sha256:04e1789e671b6987",
+          "translatedAt": "2026-12-13T09:10:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 26054,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -156802,8 +156815,8 @@
           "sourceContentHash": "sha256:cee2c42a4bd8f587",
           "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
           "translatedAt": "2026-12-13T09:10:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5751ad9c",
+          "translationLastModified": "2026-12-13T15:30:56+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 55942,
@@ -202212,8 +202225,8 @@
           "sourceContentHash": "sha256:bf115673c16a48d7",
           "sourceBodyHash": "sha256:bf822b082af3fdbb",
           "translatedAt": "2026-12-13T09:10:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5751ad9c",
+          "translationLastModified": "2026-12-13T15:30:56+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 55088,
