@@ -177,6 +177,19 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
+### 台灣音響產業發展 EVOLVE — 巡邏止血後只剩短篇，需要重寫
+
+- **Type**: `EVOLVE`
+- **Category**: Technology
+- **Path**: `knowledge/Technology/台灣音響產業發展.md`
+- **Priority**: `P2`
+- **Status**: `pending`
+- **Requested**: 2026-12-13 by semiont-heartbeat（月度巡邏抽樣第一名）
+- **Notes**:
+  - 原文廠商名單多處查錯或查無（豐達科寫成麥克風廠、鴻佰寫成車用音響代工、三家查無此公司），止血時整段刪除，現為約 800 字短篇。查核紀錄 `reports/research/2026-12/台灣音響產業發展.md`。
+  - 可用的實料：Taiwan Today 2006（代工轉品牌、USHER、Calix、Vincent Electronics 1972 三重起家）、美律大事記、經濟日報 2015 雅瑟兩篇、先鋒 1970 年台灣喇叭廠 Monetec。
+  - 缺媒體與近十年現況（真無線耳機代工版圖、車用聲學）。
+
 ### 台灣咖啡產業 EVOLVE — 巡邏止血後整篇需要重寫
 
 - **Type**: `EVOLVE`
