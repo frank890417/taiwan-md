@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T02:05:53+08:00",
-    "zhCommitHead": "c0cb259073",
+    "lastUpdated": "2026-12-14T02:41:52+08:00",
+    "zhCommitHead": "5d5402f2f3",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -20,26 +20,26 @@
     "summary": {
       "en": {
         "total_zh": 1302,
-        "fresh": 1223,
+        "fresh": 1224,
         "stale": 17,
         "metadata_stale": 12,
-        "missing": 50,
+        "missing": 49,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1302,
-        "fresh": 1220,
+        "fresh": 1221,
         "stale": 17,
         "metadata_stale": 14,
-        "missing": 51,
+        "missing": 50,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1302,
-        "fresh": 1220,
+        "fresh": 1221,
         "stale": 20,
         "metadata_stale": 11,
-        "missing": 51,
+        "missing": 50,
         "orphan": 0
       },
       "es": {
@@ -52,18 +52,18 @@
       },
       "fr": {
         "total_zh": 1302,
-        "fresh": 1222,
+        "fresh": 1223,
         "stale": 20,
         "metadata_stale": 11,
-        "missing": 49,
+        "missing": 48,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1302,
-        "fresh": 1217,
+        "fresh": 1218,
         "stale": 24,
         "metadata_stale": 6,
-        "missing": 55,
+        "missing": 54,
         "orphan": 0
       },
       "id": {
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1302,
-        "fresh": 1223,
+        "fresh": 1224,
         "stale": 18,
         "metadata_stale": 9,
-        "missing": 52,
+        "missing": 51,
         "orphan": 0
       },
       "hi": {
@@ -105368,8 +105368,8 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T16:33:12.323596+00:00",
-          "translationLastCommit": "069eba8e",
-          "translationLastModified": "2026-12-04T04:42:46+08:00",
+          "translationLastCommit": "5d5402f2",
+          "translationLastModified": "2026-12-14T02:05:53+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 24722,
@@ -108875,8 +108875,8 @@
           "sourceContentHash": "sha256:3056eaaa0d60e8a2",
           "sourceBodyHash": "sha256:5065f15ff3fa4b2b",
           "translatedAt": "2026-12-14T01:07:56+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5d5402f2",
+          "translationLastModified": "2026-12-14T02:05:53+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 92389,
@@ -162740,8 +162740,8 @@
           "sourceContentHash": "sha256:e72c3fe832ee4079",
           "sourceBodyHash": "sha256:d277949bee5011bb",
           "translatedAt": "2026-12-13T16:44:17.026446+00:00",
-          "translationLastCommit": "aee3713f",
-          "translationLastModified": "2026-11-05T07:21:49+08:00",
+          "translationLastCommit": "5d5402f2",
+          "translationLastModified": "2026-12-14T02:05:53+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 26697,
@@ -212146,28 +212146,106 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/taiwan-migration-ban.md",
+          "translatedFrom": "History/渡臺禁令.md",
+          "sourceCommitSha": "71385c8320",
+          "sourceContentHash": "sha256:7c2711681f529783",
+          "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
+          "translatedAt": "2026-12-14T01:07:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 41730,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/taiwan-migration-ban.md",
+          "translatedFrom": "History/渡臺禁令.md",
+          "sourceCommitSha": "71385c8320",
+          "sourceContentHash": "sha256:7c2711681f529783",
+          "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
+          "translatedAt": "2026-12-14T01:07:40+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 46031,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/taiwan-migration-ban.md",
+          "translatedFrom": "History/渡臺禁令.md",
+          "sourceCommitSha": "71385c8320",
+          "sourceContentHash": "sha256:7c2711681f529783",
+          "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
+          "translatedAt": "2026-12-14T01:07:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 44279,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/taiwan-migration-ban.md",
+          "translatedFrom": "History/渡臺禁令.md",
+          "sourceCommitSha": "71385c8320",
+          "sourceContentHash": "sha256:7c2711681f529783",
+          "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
+          "translatedAt": "2026-12-14T01:07:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 38527,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/taiwan-migration-ban.md",
+          "translatedFrom": "History/渡臺禁令.md",
+          "sourceCommitSha": "71385c8320",
+          "sourceContentHash": "sha256:7c2711681f529783",
+          "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
+          "translatedAt": "2026-12-14T01:07:49+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 54151,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/taiwan-migration-ban.md",
+          "translatedFrom": "History/渡臺禁令.md",
+          "sourceCommitSha": "71385c8320",
+          "sourceContentHash": "sha256:7c2711681f529783",
+          "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
+          "translatedAt": "2026-12-14T01:07:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 41026,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
