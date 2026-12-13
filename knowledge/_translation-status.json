@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T03:02:17+08:00",
-    "zhCommitHead": "9b1e895290",
+    "lastUpdated": "2026-12-14T03:09:00+08:00",
+    "zhCommitHead": "b8e931e70c",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1302,
-        "fresh": 1173,
+        "fresh": 1174,
         "stale": 38,
         "metadata_stale": 41,
-        "missing": 50,
+        "missing": 49,
         "orphan": 0
       }
     },
@@ -108824,8 +108824,8 @@
           "sourceContentHash": "sha256:3056eaaa0d60e8a2",
           "sourceBodyHash": "sha256:5065f15ff3fa4b2b",
           "translatedAt": "2026-12-14T01:07:47+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b8e931e7",
+          "translationLastModified": "2026-12-14T03:02:17+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 42784,
@@ -212203,11 +212203,11 @@
           "sourceContentHash": "sha256:7c2711681f529783",
           "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
           "translatedAt": "2026-12-14T01:07:47+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b8e931e7",
+          "translationLastModified": "2026-12-14T03:02:17+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 38527,
+          "bytes": 38531,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -212270,7 +212270,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/taiwan-migration-ban.md",
+          "translatedFrom": "History/渡臺禁令.md",
+          "sourceCommitSha": "71385c8320",
+          "sourceContentHash": "sha256:7c2711681f529783",
+          "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
+          "translatedAt": "2026-12-14T01:08:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 42274,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
