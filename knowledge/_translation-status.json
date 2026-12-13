@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T03:32:49+08:00",
-    "zhCommitHead": "509534d8d3",
+    "lastUpdated": "2026-12-14T03:39:04+08:00",
+    "zhCommitHead": "5fb85e74c0",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -77,9 +77,9 @@
       "pt": {
         "total_zh": 1302,
         "fresh": 1224,
-        "stale": 18,
+        "stale": 19,
         "metadata_stale": 9,
-        "missing": 51,
+        "missing": 50,
         "orphan": 0
       },
       "hi": {
@@ -108907,8 +108907,8 @@
           "sourceContentHash": "sha256:3056eaaa0d60e8a2",
           "sourceBodyHash": "sha256:5065f15ff3fa4b2b",
           "translatedAt": "2026-12-14T01:08:00+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5fb85e74",
+          "translationLastModified": "2026-12-14T03:32:50+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 67568,
@@ -204162,7 +204162,22 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/lohan-jiao.md",
+          "translatedFrom": "History/羅漢腳.md",
+          "sourceCommitSha": "130affbd13",
+          "sourceContentHash": "sha256:348b425412c24d03",
+          "sourceBodyHash": "sha256:d777d69bf43315f8",
+          "translatedAt": "2026-12-14T01:07:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 40741,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "status": "missing"
