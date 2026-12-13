@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T11:30:39+08:00",
-    "zhCommitHead": "2c775530a0",
+    "lastUpdated": "2026-12-13T11:36:02+08:00",
+    "zhCommitHead": "e6d9c306d4",
     "totalZh": 1254,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1254,
-        "fresh": 1228,
+        "fresh": 1229,
         "stale": 7,
         "metadata_stale": 7,
-        "missing": 12,
+        "missing": 11,
         "orphan": 0
       },
       "ja": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1254,
-        "fresh": 1174,
+        "fresh": 1175,
         "stale": 31,
         "metadata_stale": 37,
-        "missing": 12,
+        "missing": 11,
         "orphan": 0
       }
     },
@@ -70919,7 +70919,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Society/taiwanese-in-china.md",
+          "translatedFrom": "Society/台灣人在中國.md",
+          "sourceCommitSha": "f9c71970d5",
+          "sourceContentHash": "sha256:2e5c2038e2e3158f",
+          "sourceBodyHash": "sha256:c0635438c8b90856",
+          "translatedAt": "2026-12-13T09:10:28+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 39714,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -192441,8 +192454,8 @@
           "sourceContentHash": "sha256:336e60e3e9cd81ac",
           "sourceBodyHash": "sha256:1bbe020d316bf1ff",
           "translatedAt": "2026-12-13T09:10:12+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e6d9c306",
+          "translationLastModified": "2026-12-13T11:30:39+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 52723,
@@ -200911,7 +200924,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/white-shirt-army.md",
+          "translatedFrom": "History/白衫軍.md",
+          "sourceCommitSha": "e5f896661c",
+          "sourceContentHash": "sha256:bf115673c16a48d7",
+          "sourceBodyHash": "sha256:bf822b082af3fdbb",
+          "translatedAt": "2026-12-13T09:10:01+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 31789,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
