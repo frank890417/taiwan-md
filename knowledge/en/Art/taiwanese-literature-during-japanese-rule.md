@@ -162,7 +162,7 @@ Taiwanese literature of this period provided substantive accumulation for later 
 ## Further Reading
 
 - [Taiwan’s New Literature Movement (in Chinese)](/culture/台灣新文學運動) — The magazines, debates, and organizations that shaped the movement from 1920 to 1945, and the arguments over which language to write in
-- [Orphan of Asia (in Chinese)](/culture/亞細亞的孤兒) — Wu Zhuoliu’s Japanese-language novel, written in hiding late in the war, follows Hu Taiming as he finds himself an outsider in Taiwan, Japan, and China
+- [Orphan of Asia (in Chinese)](/culture/亞細亞的孤兒) — Wu Zhuoliu wrote this Japanese-language novel in secret late in the war and hid the manuscript. Its protagonist, Hu Taiming, finds himself an outsider in Taiwan, Japan, and China.
 
 - [The Taiwan Travelogue](/en/art/taiwan-travelogue) — Yang Shuang-zi’s 2020 pseudo-translated novel, turning a 1938-39 journey along Taiwan’s north-south railway during Japanese rule into a story of food and power between two women; internationally recognized by both the 2024 National Book Award and the 2026 International Booker Prize
 - [Postwar Taiwanese Literature](/en/art/postwar-taiwanese-literature) — How the Japanese-period line of Lai He, Lü Heruo, and Zhang Wenhuan continued after the linguistic rupture of 1945: Yeh Shih-tao’s blank page, modernism, the nativist literature debate, and women’s awakening
