@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T03:24:35+08:00",
-    "zhCommitHead": "7b0b332c8b",
+    "lastUpdated": "2026-12-14T03:32:49+08:00",
+    "zhCommitHead": "509534d8d3",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -45,17 +45,17 @@
       "es": {
         "total_zh": 1302,
         "fresh": 1219,
-        "stale": 23,
+        "stale": 24,
         "metadata_stale": 10,
-        "missing": 50,
+        "missing": 49,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1302,
         "fresh": 1223,
-        "stale": 20,
+        "stale": 21,
         "metadata_stale": 11,
-        "missing": 48,
+        "missing": 47,
         "orphan": 0
       },
       "vi": {
@@ -108891,8 +108891,8 @@
           "sourceContentHash": "sha256:3056eaaa0d60e8a2",
           "sourceBodyHash": "sha256:5065f15ff3fa4b2b",
           "translatedAt": "2026-12-14T01:07:58+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "509534d8",
+          "translationLastModified": "2026-12-14T03:24:35+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 55659,
@@ -204120,10 +204120,40 @@
           "diffSummary": "+1 -1"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/lohan-jiao.md",
+          "translatedFrom": "History/羅漢腳.md",
+          "sourceCommitSha": "130affbd13",
+          "sourceContentHash": "sha256:348b425412c24d03",
+          "sourceBodyHash": "sha256:d777d69bf43315f8",
+          "translatedAt": "2026-12-14T01:07:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 42061,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/lohan-jiao.md",
+          "translatedFrom": "History/羅漢腳.md",
+          "sourceCommitSha": "130affbd13",
+          "sourceContentHash": "sha256:348b425412c24d03",
+          "sourceBodyHash": "sha256:d777d69bf43315f8",
+          "translatedAt": "2026-12-14T01:07:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 46137,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "status": "missing"
