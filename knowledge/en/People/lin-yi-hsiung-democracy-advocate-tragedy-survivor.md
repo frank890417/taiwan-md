@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/林義雄.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:41769610b3ca612a'
+sourceCommitSha: '44ca610c3e'
+sourceContentHash: 'sha256:e72c3fe832ee4079'
 sourceBodyHash: 'sha256:d277949bee5011bb'
-translatedAt: '2026-11-05T01:50:43.697593+00:00'
+translatedAt: '2026-12-13T12:31:22.543084+00:00'
 ---
 
 # Lin Yixiong: From Taiwan Provincial Councilor to the Moral Symbol of the Anti–Nuclear Four Movement
@@ -93,5 +93,6 @@ Assessments of him remain divided to this day: supporters regard him as the mora
 
 ## Further Reading
 
-- [Tzulin Education Foundation](https://www.tzlin.org.tw/) — Official website of the civic education organization founded by Lin Yixiong
-- [Shih Ming-te](/en/people/shih-ming-te/) — Fellow defendant in the Kaohsiung Incident and major figure in the dangwai movement
+- [Cilin Educational Foundation](https://www.tzlin.org.tw/) — Official website of the civic education organization founded by Lin Yi-hsiung.
+- [Shi Ming-te](/en/people/shih-ming-te) — A fellow defendant in the Kaohsiung Incident and a key figure in the _dangwai_ movement.
+- [Lin Family Massacre](/en/history/lin-family-massacre) — An investigative feature and archive regarding the murder of the Lin family on February 28, 1980.
