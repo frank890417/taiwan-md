@@ -34,10 +34,10 @@ relatedDiary: ['2026-07-16-171443-recall-workflow']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/大罷免.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:029c5b96b80df013'
-sourceBodyHash: 'sha256:695400871e5b12aa'
-translatedAt: '2026-11-02T09:16:35.649554+00:00'
+sourceCommitSha: '1320e282b2'
+sourceContentHash: 'sha256:1db55a2c28ebf482'
+sourceBodyHash: 'sha256:6b4cebae9f6d8862'
+translatedAt: '2026-12-13T16:43:53.630030+00:00'
 ---
 
 # As Grandes Revogações: A maior onda de revogação da história, em que todos os 33 casos falharam, medindo cada escala da democracia em Taiwan
@@ -225,25 +225,26 @@ A terceira página trata das leis que ainda não foram reformadas: as cláusulas
 
 A quarta página apresenta as interpretações externas; as análises internacionais focam majoritariamente no "impasse entre o Executivo e o Legislativo": o governo permanece tão dividido antes quanto depois das revogações, e Templeman alerta que "Taiwan não pode suportar mais 30 meses de impasse político"[^23]. Quanto às reações externas, devem ser analisadas de forma independente e com sua natureza claramente identificada — tratam-se de posicionamentos de governos estrangeiros sobre os assuntos internos de Taiwan, e não de perspectivas internas do país. O porta-voz do Escritório de Assuntos de Taiwan e Hong Kong da China afirmou, repetidas vezes desde 30 de abril, que a grande revogação estava criando um "terror verde" dentro da ilha[^43]. O Ministério das Assuntos da China Continental (MAC) rebateu em 23 de julho, apontando que Pequim está realizando uma "intervenção pública e nua, sem qualquer disfarce"[^44]. Ao virar a última página do relatório, restam apenas alguns números que não podem ser quantificados.
 
-## O que se revela no negativo de Taiwan
+## O que a película revelou sobre Taiwan
 
 Três ondas de votação, trinta e três casos, nenhum aprovado.
 
-Em termos de resultados eleitorais, esta onda de revogações, a maior da história de Taiwan, foi quase um vazio. Na história constitucional de Taiwan, apenas um legislador foi revogado com sucesso até hoje — Chen Po-wei, em 2021[^45]. Se medirmos pelo número de "pessoas removidas", o limite desta ferramenta é cristalino.
+Em termos de resultados eleitorais, esta onda de revogações — a maior da história de Taiwan — foi quase um vazio. Na história constitucional de Taiwan, apenas um legislador foi revogado com sucesso até hoje: Chen Po-wei, em 2021[^45]. Se medirmos pelo critério de "quantas pessoas foram removidas", o limite desta ferramenta está claramente estabelecido.
 
-No entanto, no mesmo negativo, outras coisas foram reveladas. A taxa de participação de 55,83% na noite de 26 de julho atingiu um novo recorde na história das revogações. Observações do Taiwan Lambda (Taiwan Democracy Lab) descobriram que, ao mobilizarem-se, os grupos de revogação perceberam gradualmente que o discurso de "defender Taiwan contra a China" estava demasiado distante do cidadão comum; assim, mudaram o foco do diálogo para questões cotidianas, como subsídios para aluguel, cuidados de longa duração e educação, buscando ativamente o contato com diferentes estratos sociais — algo que não era comum em campos de batalha eleitorais no passado[^46]. Para onde irá esta geração de cidadãos que aprendeu a organizar-se e também a dialogar com pessoas de posições diferentes após o fim do movimento? O _The Reporter_ ainda considera isso um tema de observação aberto, pois ninguém pode definir uma resposta definitiva por eles[^47].
+No entanto, na mesma película, algo mais foi revelado. A taxa de participação de 55,83% na noite de 26 de julho atingiu um novo recorde na história das revogações. Observações do Taiwan Lab indicam que, ao mobilizarem-se, os grupos pró-revogação perceberam gradualmente que o discurso de "resistir à China e proteger Taiwan" estava muito distante do cidadão comum; por isso, mudaram o foco do diálogo para questões cotidianas, como subsídios para aluguel, cuidados de longa duração e educação, buscando ativamente o contato com diferentes espectros sociais — algo incomum em campos de batalha eleitorais anteriores[^46]. Para onde irá esta geração de cidadãos que aprendeu a se organizar e também a dialogar com pessoas de posições divergentes após o encerramento do movimento? O _Reporter_ ainda considera isso um tema de observação aberto; ninguém pode escrever uma resposta definitiva por eles[^47].
 
-O autor da _Taiwan Insight_ emprestou uma frase de mais de cento e setenta anos atrás para resumir esse sentimento complexo. Em 1848, o presidente dos EUA, James K. Polk, descreveu a expansão territorial após a guerra entre os EUA e o México: "Everyone was glad with it, but no one was proud of it" (Todos ficaram aliviados, mas ninguém se orgulhou disso). O autor afirma que esta frase também se aplica ao Taiwan de hoje[^48].
+O autor do _Taiwan Insight_ emprestou uma frase de mais de cento e setenta anos atrás para resumir esse sentimento complexo. Em 1848, o presidente dos EUA, James K. Polk, descreveu a expansão territorial após a Guerra Mexicano-Americana assim: “Everyone was glad with it, but no one was proud of it” (Todos ficaram aliviados, mas ninguém se orgulhou disso). O autor afirma que essa frase também se aplica ao Taiwan de hoje[^48].
 
-Nas telas de apuração de votos durante a madrugada, as palavras "não aprovado" acendiam uma após a outra. No dia seguinte, as tendas dos comitês de coleta de assinaturas eram desmontadas uma a uma. O que restou foi o número recorde da taxa de participação e uma geração inteira de voluntários que aprendeu, pela primeira vez, como organizar estranhos. Trinta e três casos não aprovados são o resultado deste teste. O verdadeiro valor do teste reside no fato de ele ter mensurado tanto de uma só vez — a energia da mobilização, a altura do limiar exigido e o custo da polarização. O que foi mensurado, afinal, é muito mais do que o número de pessoas removidas.
+Nas telas de apuração durante a madrugada, as palavras "não aprovado" acendiam uma após a outra. No dia seguinte, as tendas de coleta de assinaturas eram desmontadas uma a uma. O que restou foi o número recorde da taxa de participação e uma geração inteira de voluntários que aprendeu, pela primeira vez, como organizar estranhos. Os trinta e três casos não aprovados são o resultado deste teste. O verdadeiro valor do teste reside no fato de ele ter mensurado tanto de uma só vez: a energia da mobilização, a altura do limiar exigido e o custo da polarização. No fim das contas, o que foi medido superou em muito o que foi revogado.
 
 **Leituras complementares**:
 
 - [Eleições em Taiwan e Política Partidária](/pt/history/taiwan-elections-and-party-politics) — Do incidente de Zhongli ao equilíbrio entre três partidos: a evolução de longo prazo do sistema eleitoral e da cultura de votação em Taiwan
-- [Democratização](/pt/history/taiwan-democratization-history) — Antes do direito de revogação se tornar parte do cotidiano constitucional, o processo daquela geração da lei marcial até as eleições diretas
+- [Democratização](/pt/history/taiwan-democratization-history) — Antes do direito de revogação se tornar parte do cotidiano constitucional, a trajetória daquela geração da Lei Marcial até as eleições diretas
 - [Transição Democrática de Taiwan](/pt/history/taiwan-democratization) — Como o autoritarismo devolveu, passo a passo, o poder de governar ao povo
-- [Movimentos Sociais e Participação Cidadã](/pt/society/social-movements-and-civic-participation) — Do Movimento de Girassol ao Bluebird: a genealogia da mobilização da geração das ruas
-- [Ambiente Político e Sistema Eleitoral de Taiwan](/pt/society/taiwan-political-landscape-and-electoral-system) — A profundidade institucional do sistema eleitoral e do desenho dos limiares de votação
+- [Movimentos Sociais e Participação Cidadã](/pt/society/social-movements-and-civic-participation) — Do Movimento de Girassóis ao movimento Bluebird: a genealogia da mobilização das gerações de rua
+- [Ambiente Político e Sistema Eleitoral de Taiwan](/pt/society/taiwan-political-landscape-and-electoral-system) — A profundidade institucional do sistema eleitoral e do desenho dos limiares
+- [Sistema de Revogação](/pt/politics/recall-system) — Da reforma de 22/1 até as mudanças sobre o limiar de um quarto, cargos não sujeitos a revogação e cópias de documentos de identidade: a história institucional do direito de revogação
 
 ## Fontes das imagens
 

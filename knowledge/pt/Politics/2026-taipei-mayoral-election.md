@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '所有得票與投票率以中選會計票頁與中央社引述的北市選委會統計為準；2022 年 67.7%、2018 年 65.97%、2014 年 70.46% 為中央社報導的比較值；12 個行政區的得票率採風傳媒依中選會資料的整理，未自行計算；沈伯洋「民進黨史上第二高票」與文山、內湖、中山等區的比較採中央社選後分析。'
   whos_pushing_back: '認為地方選舉不該用全國政治框架解讀的讀者；認為投票率上升必然代表某一方動員成功的讀者；以及認為行政區得票率分析會掩蓋里級差異的讀者。'
 translatedFrom: 'Politics/2026 台北市長選舉.md'
-sourceCommitSha: '2f70fdfc99'
-sourceContentHash: 'sha256:0a2e9d34ed77d047'
-sourceBodyHash: 'sha256:638fdd68f8ea4f60'
-translatedAt: '2026-12-03T20:05:18+08:00'
+sourceCommitSha: '585ff6641f'
+sourceContentHash: 'sha256:5ee08ef5ece0c6f2'
+sourceBodyHash: 'sha256:e251eb6f5210e07d'
+translatedAt: '2026-12-13T15:39:29.503822+00:00'
 ---
 
 Em 28 de novembro de 2026, a taxa de comparecimento na eleição para prefeito de Taipé foi de 72,14%. [^2]
@@ -96,19 +96,20 @@ O referendo nacional nº 22 realizado simultaneamente em Taipé teve 2.072.492 e
 
 Quanto à eleição para vereadores: 61 vagas, KMT 28, DPP 23, TPP 6, independentes 2, SDP e Novo Partido 1 cada; comparecimento na eleição de vereadores: 72,12%. [^2]
 
-## Como ler este resultado
+## Como interpretar este resultado
 
-O primeiro alerta: taxa de votos e número de cadeiras são coisas diferentes. A eleição para prefeito tem apenas uma cadeira; a diferença entre 53,74% e 45,69% se traduz em 10 a 2 no nível distrital; mas no nível de vila, a diferença entre os dois pode ser de apenas algumas dezenas de votos. [^3]
+O primeiro lembrete é que a porcentagem de votos e o número de assentos são duas coisas distintas. Na eleição para prefeito, há apenas um cargo em disputa; uma diferença entre 53,74% e 45,69% pode ser traduzida como 10 contra 2 no nível do distrito, mas no nível da vizinhança (_li_), a diferença entre os dois candidatos pode ser de apenas algumas dezenas de votos. [^3]
 
-O segundo alerta: o significado do "segundo maior número de votos". Os 45,69% não superaram os 45,91% de Chen Shui-bian em 1998, mas já recolocaram a votação do DPP na eleição para prefeito de Taipé de volta àquele patamar. [^4]
+O segundo lembrete é o significado do "segundo maior percentual". Os 45,69% não quebraram o recorde de 45,91% de Chen Shui-bian em 1998, mas trouxeram novamente a votação do DPP nas eleições para prefeito de Taipé para essa faixa. [^4]
 
-O terceiro alerta: o comparecimento. 72,14% é o mais alto das últimas quatro legislaturas; de onde vieram esses votos adicionais, se esses eleitores voltarão a votar na próxima vez, os dados atuais ainda não respondem. [^2]
+O terceiro lembrete é a taxa de comparecimento. Os 72,14% são os mais altos das últimas quatro eleições; quais eleitores compuseram esse aumento de votos e se eles voltarão a votar na próxima vez são perguntas que os dados atuais ainda não podem responder. [^2]
 
 **Leitura complementar**:
 
-- [Chiang Wan-an](/pt/people/chiang-wan-an) — O prefeito reeleito e sua lista de realizações nos quatro anos
-- [Shen Po-yang](/pt/people/puma-shen) — Estudioso de operações cognitivas da China, 45,69% em sua estreia em eleições locais
-- [2026 nove em um](/politics/2026 九合一選舉) — O panorama completo destas eleições locais
+- [Chiang Wan-an](/pt/people/chiang-wan-an) — O prefeito reeleito, e sua lista de gestão municipal de quatro anos
+- [Shen Po-yang](/pt/people/puma-shen) — Acadêmico que estuda a guerra cognitiva da China, com 45,69% em sua primeira eleição local
+- [Ondas (Yangliu)](/pt/politics/puma-shen-wave) — O fenômeno eleitoral dos apoiadores de Shen Po-yang: de deboche a marca, e o descompasso entre engajamento digital e votos
+- [Eleições de 2026 para cargos públicos locais](/politics/2026 九合一選舉) — O panorama completo destas eleições locais
 
 ## Referências
 

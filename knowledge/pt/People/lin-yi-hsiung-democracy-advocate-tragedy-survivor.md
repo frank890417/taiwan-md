@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/林義雄.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:41769610b3ca612a'
+sourceCommitSha: '44ca610c3e'
+sourceContentHash: 'sha256:e72c3fe832ee4079'
 sourceBodyHash: 'sha256:d277949bee5011bb'
-translatedAt: '2026-11-05T05:49:44+08:00'
+translatedAt: '2026-12-13T15:54:14.165656+00:00'
 ---
 
 # Lin Yi-hsiung: de deputado provincial de Taiwan a símbolo moral da oposição à Quarta Central Nuclear
@@ -93,5 +93,6 @@ As avaliações sobre ele permanecem divididas: apoiadores veem-no como símbolo
 
 ## Leitura complementar
 
-- [Fundação Educacional Cilin](https://www.tzlin.org.tw/) — Site oficial da organização de educação cívica fundada por Lin Yi-hsiung
-- [Shih Ming-te](/pt/people/shih-ming-te) — Também réu no incidente de Formosa, figura importante do movimento tangwai
+- [Fundação Educacional Cilin](https://www.tzlin.org.tw/) — Site oficial da organização de educação cívica fundada por Lin Yi-hsiung.
+- [Shi Ming-te](/pt/people/shih-ming-te) — Também réu no Incidente de Formosa e figura importante do movimento _dangwai_.
+- [Massacre da família Lin](/history/林宅血案) — Artigo investigativo e arquivo sobre o assassinato de sua família em 28 de fevereiro de 1980.
