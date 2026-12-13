@@ -1,17 +1,17 @@
 ---
-title: 'Zoos et éthique des animaux en spectacle'
-description: "De l'éléphant en cage à la barrière de méduses de Xpark — Taïwan redéfinit les relations entre humains et animaux exposés"
+title: 'Zoos et éthique des animaux de spectacle'
+description: "Des éléphants en cage aux murs de méduses d'Xpark : Taïwan redéfinit la relation entre l'homme et les animaux exposés"
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'zoo',
-    'animaux en spectacle',
+    'animaux de spectacle',
     'bien-être animal',
     'Xpark',
-    'zoo de Taipei',
+    'Zoo de Taipei',
     'éthique animale',
-    'zoo de Hsinchu',
+    'Zoo de Hsinchu',
   ]
 subcategory: '動物與倫理'
 author: 'Taiwan.md Contributors'
@@ -22,185 +22,187 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/動物園與展演動物倫理.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:0ca0048f5fb189e0'
-sourceBodyHash: 'sha256:2b440f6d5e5bb010'
-translatedAt: '2026-09-26T11:10:12+08:00'
+sourceCommitSha: '6d4e5104a0'
+sourceContentHash: 'sha256:b076489bbe1ed9ab'
+sourceBodyHash: 'sha256:22cb1d3079c57386'
+translatedAt: '2026-12-13T09:10:10+08:00'
 ---
 
-# Zoos et éthique des animaux en spectacle
+# Zoos et éthique des animaux de spectacle
 
-_De l'éléphant en cage à la barrière de méduses de Xpark — Taïwan redéfinit les relations entre humains et animaux exposés_
+_Des éléphants en cage aux murs de méduses d'Xpark, Taïwan redéfinit la relation entre l'homme et les animaux exposés._
 
 ## Aperçu en 30 secondes
 
-Les zoos taïwanais traversent la plus grande révolution intellectuelle de leur histoire centenaire. De l'exposition en cage du zoo de Yuanshan à l'époque coloniale japonaise à la transformation révolutionnaire « sans cages » du zoo de Hsinchu en 2019, puis au grand débat sur le bien-être animal déclenché par l'ouverture de Xpark en 2020, Taïwan est amené à repenser la légitimité même de « mettre des animaux en captivité pour que les humains les regardent ».
+Les zoos de Taïwan traversent la plus grande révolution intellectuelle de leur histoire centenaire. De l'exposition en cages du Zoo de Yuanshan sous l'occupation japonaise à la transformation révolutionnaire « sans cage » du Zoo de Hsinchu en 2019, jusqu'au grand débat sur le bien-être animal déclenché par l'ouverture d'Xpark en 2020, nous sommes poussés à repenser la légitimité même de l'idée d'« enfermer des animaux pour les montrer aux gens ».
 
-Cette transformation englobe une mise à jour des valeurs de la société entière. De la disparition des tigres qui sautaient à travers des cerceaux enflammés dans les cirques aux controverses sur les cafés à animaux sur les réseaux sociaux, les Taïwanais commencent à se demander : « Qui décide du bonheur des animaux ? »
+Cette transition reflète une mise à jour des valeurs de toute la société. De la disparition des tigres sautant à travers des cerceaux de feu dans les cirques aux controverses sur les cafés à animaux sur les réseaux sociaux, les Taïwanais commencent à se demander : « Qui décide du bonheur des animaux ? »
 
-L'adoption du Règlement sur la gestion des spectacles d'animaux en 2016 et l'expiration en 2026 des autorisations de spectacle de cétacés — une série de tournants réglementaires a fait passer ce débat de la philosophie morale aux décisions juridiques concrètes.
+L'établissement des _Règlementments sur la gestion des animaux de spectacle_ en 2016 et l'expiration des permis d'exposition des cétacés en 2026 constituent une série de points de bascule institutionnels, faisant passer ce débat de la philosophie morale à la prise de décision juridique concrète.
 
-## Pourquoi c'est important
+## Pourquoi est-ce important ?
 
-Dans une île de plus en plus urbanisée, le zoo est peut-être le seul endroit où la majorité des gens peuvent entrer en contact avec des animaux sauvages. Mais lorsque l'éducation à la conservation entre en conflit avec le bien-être animal, lorsque les intérêts commerciaux tirent contre les principes éthiques, comment trouver l'équilibre entre « faire connaître les animaux aux gens » et « permettre aux animaux de bien vivre » ?
+Sur une île de plus en plus urbanisée, le zoo est peut-être le seul endroit où la majorité des gens peuvent entrer en contact avec la faune sauvage. Mais lorsque l'éducation à la conservation entre en conflit avec le bien-être animal, et que les intérêts commerciaux se heurtent aux principes éthiques, comment trouver l'équilibre entre « faire connaître les animaux aux humains » et « permettre aux animaux de vivre une vie de qualité » ?
 
-Il n'y a pas de réponse standard à cette question, mais le processus d'exploration de Taïwan reflète comment une société redéfinit sa relation avec les animaux et se redéfinit elle-même.
+Il n'y a pas de réponse standard à cette question, mais le processus d'exploration de Taïwan reflète la manière dont une société redéfinit sa relation avec l'animal, et se redéfinit elle-même.
 
-De l'élaboration de réglementations aux controverses sur les réseaux sociaux, la rapidité du changement d'attitude de Taïwan envers les animaux de spectacle est relativement rare en Asie.
+De l'élaboration des réglementations aux controverses sur les réseaux sociaux, la rapidité avec laquelle l'attitude de Taïwan envers les animaux de spectacle a changé est relativement rare en Asie.
 
-## Des cages à la forêt : l'évolution centenaire du zoo de Taipei
+## De la cage à la forêt : l'évolution centenaire du Zoo de Taipei
 
-En 1914, le gouvernement colonial japonais établit le « zoo de Taipei » à Yuanshan. La philosophie d'exposition de l'époque était simple : enfermer des animaux rares et exotiques dans des cages pour émerveiller le public. Sols en béton, barreaux en fer, espaces exigus — les animaux étaient des pièces d'exposition, pas des êtres vivants individuels.
+En 1914, un Japonais ouvrit un zoo privé à Yuanshan ; l'année suivante, il fut racheté par le bureau de Taipei pour devenir une institution publique. [^6] La philosophie d'exposition de l'époque était simple : enfermer des créatures exotiques dans des cages pour susciter l'émerveillement. Sols en béton, barreaux de fer, espaces restreints : l'animal était un objet d'exposition, pas un être vivant.
 
-En 1986, le zoo déménage à Mucha. L'espace s'agrandit et la mentalité commence à évoluer. Enrichissement environnemental, entraînement comportemental, reproduction pour la conservation — le zoo municipal de Taipei commence à essayer de faire vivre les animaux davantage comme des animaux.
+En 1986, le zoo fut transféré à Wuzhi ; l'espace s'agrandit et la pensée commença à évoluer. Enrichissement de l'environnement, entraînement comportemental, reproduction pour la conservation : le Zoo municipal de Taipei commença à tenter de permettre aux animaux de vivre davantage comme des animaux.
 
-**L'effet Yuanzai** a tout changé. En 2013, la naissance du bébé panda géant Yuanzai provoque un engouement national, avec des dizaines de milliers de visiteurs affluant chaque jour au zoo. Mais la célébrité de Yuanzai suscite aussi une réflexion : aimons-nous l'animal lui-même, ou le divertissement qu'il apporte ?
+L'« effet Yuan-yuan » a tout changé. En 2013, la naissance du bébé panda Yuan-yuan a provoqué une véritable folie à Taïwan, avec des dizaines de milliers de visiteurs quotidiens. Mais le statut de star de Yuan-yuan a aussi suscité une réflexion : aimons-nous l'animal lui-même, ou le divertissement qu'il procure ?
 
-L'histoire de Tuan Tuan et Yuan Yuan est encore plus complexe. Ce couple de pandas géants était un cadeau diplomatique de la Chine à Taïwan, porteur d'un symbolisme politique. Lorsque Tuan Tuan décède en 2022, les Taïwanais pleurent un animal, mais aussi une période de l'histoire. Mais derrière cette chaleur, une question demeure aiguë : est-il acceptable d'utiliser des animaux comme monnaie d'échange diplomatique ?
+L'histoire de Tuan-tuan et Yuan-yuan est plus complexe. Ces deux pandas étaient des cadeaux diplomatiques offerts par la Chine, porteurs d'une symbolique politique. Lorsque Tuan-tuan est décédé en 2022, les Taïwanais ont pleuré un animal, mais aussi une période de l'histoire. Pourtant, derrière cette émotion, une question tranchante demeure : est-il légitime d'utiliser des animaux comme monnaie d'échange diplomatique ?
 
-## La révolution sans cages : la transformation du zoo de Hsinchu
+## La révolution sans cage : la transformation du Zoo de Hsinchu
 
-En décembre 2019, le zoo de Hsinchu rouvre ses portes, se proclamant « le zoo sans cages ». Cette rénovation est tout aussi profonde sur le plan philosophique.[^1]
+En décembre 2019, le Zoo de Hsinchu a rouvert ses portes en se proclamant « zoo sans cage ». Cette transformation est tout aussi profonde sur le plan philosophique. [^1]
 
-Le directeur Yang Chia-min (楊家民) dit sans détour : les animaux ne doivent pas être des outils de divertissement. Toute la conception part des besoins des animaux : les hippopotames ont un bassin profond pour plonger, les tapirs de Malaisie ont de la boue pour s'y rouler, les tigres du Bengale ont des bois pour s'y cacher.
+La position du directeur Yang Chia-min est que les animaux ne doivent pas être des outils de divertissement. Tous les aménagements partent des besoins de l'animal : les hippopotames disposent de bassins profonds pour nager, les tapirs malais de boue pour se rouler dedans, et les tigres du Bengale de zones boisées pour se cacher.
 
-Plus radical encore, le zoo de Hsinchu ne recherche plus la diversité des espèces. Il réduit le nombre d'espèces, se concentre sur une exposition respectueuse des espèces locales, et ne garde que celles qui peuvent véritablement bien vivre dans l'environnement existant.
+Plus radical encore, le Zoo de Hsinchu ne cherche plus la diversité des espèces. Il réduit le nombre d'espèces pour se concentrer sur une exposition respectueuse des espèces locales, ne conservant que celles qui peuvent réellement s'épanouir dans l'environnement existant.
 
-Cette transformation n'est pas parfaite. Les critiques soulignent que les espaces restent trop petits, que les animaux restent emprisonnés. Mais la signification du zoo de Hsinchu réside dans le fait qu'il prouve que Taïwan est capable de sortir du cadre traditionnel et de réimaginer la relation entre humains et animaux.
+Cette transition n'est pas parfaite. Les critiques affirment que l'espace reste trop restreint et que les animaux sont toujours captifs. Mais la portée du Zoo de Hsinchu réside dans sa capacité à prouver que Taïwan peut sortir des cadres traditionnels pour réimaginer la relation homme-animal.
 
-## La tempête Xpark : le grand examen éthique de l'aquarium urbain
+## La tempête Xpark : l'épreuve éthique de l'aquarium urbain
 
-En août 2020, l'aquarium urbain japonais Xpark ouvre ses portes à Taoyuan Huatai Premium Outlets. Éblouissant de lumière, design avant-gardiste, il déclenche immédiatement un débat sur le bien-être animal dès son ouverture. Mais derrière la beauté se cachent des lacunes en matière de bien-être animal.
+En août 2020, l'aquarium urbain de style japonais Xpark a ouvert ses portes dans le Gloryout Mall à Taoyuan. Entre jeux de lumière et design avant-gardiste, son ouverture a immédiatement déclenché des débats sur le bien-être animal. Mais derrière la beauté se cache un gouffre éthique.
 
-Moins d'un an après l'ouverture, les problèmes s'enchaînent :
+Moins d'un an après l'ouverture, les problèmes se sont enchaînés :
 
-- **Des raies présentent des blessures**, probablement dues à des chocs causés par un espace trop restreint
-- **Des manchots présentent des comportements anormaux**, nageant en boucle dans un espace exigu
-- **Un éclairage intense** perturbe l'horloge biologique des animaux nocturnes
-- **Un bruit excessif** : les animaux marins subissent la pression de la foule
+- **Blessures sur les raies**, probablement causées par des chocs dus à un espace trop exigu.
+- **Comportements anormaux chez les manchots**, nageant de manière répétitive dans des espaces restreints.
+- **Éclairage intense** perturbant l'horloge biologique des animaux nocturnes.
+- **Niveau sonore excessif**, causant du stress aux animaux marins au milieu de la foule bruyante.
 
-Une enquête approfondie du média Wuo-Wuo déclenche un débat public.[^2] Les partisans affirment que Xpark apporte une éducation à la conservation ; les critiques dénoncent de la « maltraitance animale emballée en divertissement ».
+Une enquête approfondie menée par le média Wowo a déclenché un débat public massif. [^2] Les partisans affirment qu'Xpark apporte une éducation à la conservation, tandis que les critiques dénoncent « la maltraitance animale déguisée en divertissement ».
 
-Le cœur de la controverse Xpark est le suivant : **le modèle commercial des aquariums urbains est-il compatible avec le bien-être animal ?** Lorsque la valeur divertissante entre en conflit avec le bien-être animal, quel côté choisir ?
+Le cœur de la controverse d'Xpark est le suivant : **le modèle commercial d'un aquarium urbain est-il compatible avec le bien-être animal ?** Lorsque la valeur récréative entre en conflit avec le bien-être, quel côté devons-nous choisir ?
 
-Ce débat n'est toujours pas clos, mais il a déjà transformé la perception qu'a la société taïwanaise des animaux de spectacle.
+Ce débat n'est pas encore clos, mais il a déjà modifié la perception de la société taïwanaise vis-à-vis des animaux de spectacle.
 
-## La disparition des cirques : le crépuscule des spectacles d'animaux
+## La disparition du cirque : le crépuscule des spectacles animaliers
 
-Vous souvenez-vous des tigres sautant à travers des cerceaux enflammés, des singes faisant du monocycle, des otaries jonglant avec des balles ? Ces scènes autrefois classiques des cirques taïwanais ont aujourd'hui presque totalement disparu.
+Vous souvenez-vous des tigres sautant à travers des cerceaux de feu, des singes sur monocycle ou des phoques jonglant avec des balles ? Ces scènes classiques des cirques taïwanais ont presque totalement disparu.
 
-Dans les années 1990, le Cirque Mulan et le Cirque d'Asie parcouraient Taïwan, les spectacles d'animaux étant les attractions principales. Mais avec la montée de la conscience des droits des animaux, ces performances ont été de plus en plus remises en question : les méthodes d'entraînement sont-elles cruelles ? Les animaux sont-ils vraiment « heureux » de se produire ?
+Dans les années 1990, les cirques Mulan et Asia parcouraient Taïwan, faisant des spectacles d'animaux leur attraction principale. Mais avec la montée de la conscience des droits des animaux, ces performances ont été de plus en plus remises en question : l'entraînement est-il cruel ? Les animaux sont-ils réellement « heureux » de performer ?
 
-Le tournant décisif a été la révision de la Loi sur la protection des animaux en 2018, renforçant les réglementations sur les animaux de spectacle. Sans interdiction totale, les procédures de demande complexes et les normes d'inspection strictes ont rendu la survie des cirques traditionnels difficile.
+Le tournant décisif fut la modification de la _Loi sur la protection des animaux_ en 2018, renforçant les normes pour les animaux de spectacle. Bien qu'une interdiction totale n'ait pas été prononcée, la complexité des procédures de demande et la rigueur des contrôles ont rendu la survie des cirques traditionnels difficile.
 
-Ils ont été remplacés par des cirques sans animaux. Le Cirque du Soleil et le Cirque Formosa (FOCA) remplacent les spectacles d'animaux par la créativité et le corps humain. Les Taïwanais découvrent que les cirques sans animaux sont tout aussi captivants.
+Ils ont été remplacés par des cirques sans animaux. Des troupes comme le Cirque Soleil ou le Cirque Formose utilisent désormais l'agilité et la créativité humaine pour remplacer les performances animales. Les Taïwanais ont découvert qu'un cirque sans animaux peut être tout aussi spectaculaire.
 
 ## Le dilemme des parcs marins
 
-Les établissements de spectacle marin de Taïwan se trouvent à un carrefour historique.
+Les lieux d'exposition marine à Taïwan se trouvent à un carrefour historique.
 
-Taïwan ne compte actuellement que deux établissements de spectacle de cétacés : le parc marin Farglory à Hualien (4 grands dauphins + 1 dauphin tacheté) et le monde marin de Yehliu à Nouveau Taipei (10 grands dauphins). Les autorisations de spectacle des deux établissements **expireront en 2026**. Le compte à rebours vers la fin des « spectacles de dauphins » a commencé.
+Il ne reste actuellement que deux exploitants de spectacles de cétacés à Taïwan : le parc marin Formosa Fun Coast à Hualien (4 dauphins à nez bouteille + 1 dauphin à taches) et le Marineland de Yeliu à New Taipei (10 dauphins à nez bouteille). Les permis d'exposition des deux établissements **expireront en 2026**. Le compte à rebours pour la « fin des spectacles de dauphins » a commencé.
 
-En juillet 2024, le ministère de l'Agriculture a annoncé une nouvelle version du Règlement sur la gestion des spectacles d'animaux, incluant officiellement les spectacles de cétacés dans la réglementation.[^3] L'Administration de la conservation marine a également créé un « **groupe d'accompagnement à la transition des spectacles de cétacés** », composé de chercheurs, d'organisations civiles et de collectivités locales. La direction est claire : éliminer progressivement les spectacles à vocation divertissante pour se tourner vers un modèle d'exposition éducative.
+En juillet 2024, le ministère de l'Agriculture a publié une nouvelle version du _Règlement sur la gestion des animaux de spectacle_, intégrant officiellement les cétacés sous ce régime. [^3] L'Agence de conservation marine a également mis en place un « **groupe d'assistance à la transition des spectacles de cétacés** », composé d'universitaires, d'organisations civiles et de gouvernements locaux. La direction est claire : éliminer progressivement les spectacles récréatifs pour passer à un modèle d'exposition éducative.
 
-La réponse de Farglory est de se transformer en « **sanctuaire pour dauphins** » : plus de spectacles, mais pas de remise en liberté (les dauphins captifs depuis des années ne peuvent plus retourner en mer), mais une exposition éducative permettant au public de découvrir les dauphins. Le parc souligne : « Les dauphins ne disparaîtront pas, le public pourra toujours les voir. »
+La réponse de Formosa Fun Coast est de se transformer en « **base de sanctuaire pour dauphins** » : ils ne feront plus de spectacles, mais ne pratiqueront pas non plus la remise en liberté (les dauphins captifs depuis des années ne peuvent plus retourner en mer), préférant un mode d'exposition éducative. La direction souligne : « Les dauphins ne disparaîtront pas, le public pourra toujours les voir. »
 
-Mais la situation à Yehliu a explosé. En 2024, le monde marin de Yehliu a **fait naître un bébé dauphin** en captivité, entrant directement en collision avec le consensus social de « retrait progressif ». La question des associations de protection animale est aiguë : **à une époque où la société commence déjà à s'opposer aux spectacles de dauphins, continuer à faire naître des dauphins dans des bassins, n'est-ce pas condamner davantage de dauphins à naître en captivité ?**
+Mais à Yeliu, la situation a explosé. En 2024, le Marineland de Yeliu a vu **naître des petits dauphins** en captivité, ce qui entre directement en collision avec le consensus social d'un « retrait progressif ». Les organisations de protection animale ont posé une question cinglante : **à une époque où la société s'oppose déjà aux spectacles de dauphins, continuer à laisser des dauphins mettre au monde leur progéniture dans des bassins ne revient-il pas à condamner ces nouveau-nés à vivre en cage dès leur naissance ?**
 
-Comme la date de naissance du delphineau dépasse la période autorisée pour la reproduction, l'Administration de la conservation marine a infligé une amende à Yehliu en vertu de la Loi sur la conservation de la faune sauvage, mais le montant de l'amende n'était que de **dix mille dollars taïwanais**. Ce chiffre est en soi une absurdité : le prix d'une vie, dix mille dollars.
+Comme la date de naissance des petits dépassait la période autorisée par le permis de reproduction, l'Agence de conservation marine a infligé une amende à Yeliu en vertu de la _Loi sur la protection de la faune sauvage_, mais le montant n'était que de **NT$10 000**. Ce chiffre est en soi absurde : le prix d'une vie, NT$10 000.
 
-Chou Chin-san (周瑾珊), directrice adjointe de l'Association pour la protection de la vie (Life Conservationist Association), a déclaré au sein du groupe de transition : « Ils auraient dû vivre en mer, ils ont été arrachés de force à la terre, et les humains doivent comprendre le sacrifice que ces individus captifs ont fait pour les humains. »
+Chou Chin-shan, directrice adjointe de l'Association de protection de la vie, a déclaré lors du groupe de transition : « Ils auraient dû vivre dans l'océan ; on les a arrachés à leur milieu pour les amener sur terre. Pour que les humains puissent observer ces individus captifs, quels sacrifices ont-ils dû faire ? »
 
-Elle a également souligné : « **Ce sont des êtres vivants, pas des outils pédagogiques destinés à être regardés.** »
+Elle a également insisté : « **Ce sont des êtres vivants, pas des outils pédagogiques destinés à l'observation.** »
 
-Ce retrait des spectacles de dauphins marque un moment clé où la société taïwanaise redéfinit la « relation entre les humains et les animaux marins ».
+La fin de ces spectacles de dauphins marque un moment clé où la société taïwanaise redéfinit sa relation avec les animaux marins.
 
-## Réglementation et réalité : les défis du Règlement sur la gestion des spectacles d'animaux
+## Réglementation et réalité : les défis du règlement sur la gestion des animaux de spectacle
 
-Le Règlement sur la gestion des spectacles d'animaux est entré en vigueur en 2016, donnant pour la première fois à Taïwan une loi spécifique réglementant les animaux de spectacle.[^4] Les dispositions incluent :
+Avec la publication du _Règlement sur la gestion des animaux de spectacle_ en 2016, Taïwan s'est dotée pour la première fois d'une réglementation spécifique. [^4] Les dispositions incluent :
 
-- Les lieux de spectacle doivent obtenir une autorisation
-- Les conditions d'élevage des animaux doivent respecter des normes minimales
-- Un vétérinaire professionnel doit être affecté
-- Des inspections régulières du bien-être animal doivent être effectuées
+- L'obligation de permis pour les lieux d'exposition.
+- Des normes minimales pour l'environnement d'élevage.
+- La présence obligatoire de vétérinaires professionnels.
+- Des inspections régulières du bien-être animal.
 
-Mais l'application de la réglementation fait face à des défis réels. Taïwan ne compte qu'une vingtaine d'inspecteurs du bien-être animal pour superviser des centaines de lieux de spectacle. La fréquence d'inspection est faible, le personnel professionnel insuffisant, les sanctions trop légères — la réglementation reste lettre morte.
+Cependant, l'application de la loi se heurte à des défis réels. Il y a moins de 20 inspecteurs du bien-être animal pour tout Taïwan pour superviser des centaines de sites d'exposition. La faible fréquence des contrôles, le manque de personnel spécialisé et la légèreté des sanctions font que la réglementation reste souvent lettre morte.
 
-Le problème plus fondamental est que la réglementation actuelle part d'une logique de « gestion » et non de « droits des animaux ». Juridiquement, les animaux restent des « objets », pas des sujets de droits. Tant que ce statut ne changera pas, les réglementations les plus strictes ne seront que des solutions palliatives.
+Le problème plus fondamental est que la législation actuelle repose sur la notion de « gestion » plutôt que sur celle de « droits des animaux ». Juridiquement, l'animal demeure un « objet » et non un sujet de droit. Tant que ce statut ne change pas, même les mesures de gestion les plus strictes ne feront que traiter les symptômes sans s'attaquer à la cause.
 
 ## Les nouveaux défis de l'ère des réseaux sociaux
 
-Instagram et TikTok ont transformé l'écosystème des spectacles d'animaux. Cafés à animaux, restaurants avec animaux, expériences d'interaction avec des capybaras — ces activités de contact « léger » avec les animaux sont devenues des machines à trafic sur les réseaux sociaux.
+Instagram et TikTok ont transformé l'écosystème des animaux de spectacle. Les cafés à animaux, les restaurants thématiques ou les expériences d'interaction avec les capybaras sont devenus des moteurs de trafic sur les réseaux sociaux.
 
-**L'incident du restaurant pour animaux de Bali** est le dernier signal d'alarme. Début 2026, un restaurant promettant des « interactions avec des lapins » en guise d'attraction principale a été inspecté par le service de protection des animaux de Nouveau Taipei, révélant la mort de nombreux lapins et plusieurs malades d'gale, dus au surpeuplement chronique, à une nutrition insuffisante et à l'absence de soins vétérinaires.[^5] Les causes : un contact humain excessif et des conditions d'élevage inadaptées.
+L'incident du **restaurant pour animaux de Bali** est le dernier avertissement. Au début de l'année 2026, le département de protection animale de New Taipei a inspecté un restaurant à Bali dont l'attrait principal était l'interaction avec des lapins. Ils ont découvert une mortalité massive et plusieurs cas de gale ; les causes pointaient vers un élevage inapproprié sur le long terme, une malnutrition et une absence de soins médicaux. [^5]
 
-Les algorithmes des réseaux sociaux privilégient le « mignon » et l'« amusant », ce qui transforme les animaux en marchandises de trafic. Une vidéo de capybara prenant un bain chaud peut obtenir des millions de vues, mais personne ne se soucie de savoir s'il s'adapte au climat taïwanais.
+Les algorithmes des réseaux sociaux privilégient le « mignon » et l'« amusant », transformant l'animal en marchandise de trafic. Une vidéo d'un capybara se relaxant dans un bain chaud peut générer des millions de vues, mais personne ne se soucie de savoir si l'animal s'adapte au climat de Taïwan.
 
-Ces « micro-animaux de spectacle » sont présents partout à Taïwan, mais évoluent dans une zone grise réglementaire. Ils ne sont pas soumis à la surveillance stricte des zoos, n'ont pas besoin d'autorisation comme les cirques, mais font face aux mêmes problèmes de bien-être animal.
+Ces « micro-animaux de spectacle » sont partout à Taïwan, évoluant souvent à la limite de la légalité. Ils ne bénéficient pas de la surveillance stricte des zoos et n'ont pas besoin de permis comme les cirques, mais ils font face aux mêmes problèmes de bien-être animal.
 
 ## Le spectre des zoos dans la société taïwanaise
 
-L'évaluation des zoos par la société taïwanaise n'a jamais été uniforme. Les personnes de générations différentes, de formations différentes, se positionnent à des endroits très différents.
+L'évaluation des zoos par la société taïwanaise n'est jamais uniforme ; différentes générations et différents niveaux d'éducation occupent des positions radicalement distinctes.
 
-L'attitude de Taïwan envers la question « les zoos devraient-ils exister » présente des différences générationnelles et de valeurs marquées :
+L'attitude de Taïwan sur la question « les zoos devraient-ils exister ? » révèle des divergences générationnelles et de valeurs marquées :
 
-**Les partisans traditionnels** estiment que les zoos ont une fonction éducative, permettant aux enfants urbains de découvrir les animaux et de développer une conscience de la conservation. « Sans le zoo, comment mon enfant saurait à quoi ressemble un éléphant ? »
+Les **partisans traditionnels** estiment que les zoos ont une fonction éducative, permettant aux enfants citadins de découvrir les animaux et de développer une conscience de la conservation. « Sans zoo, comment mes enfants sauront-ils à quoi ressemble un éléphant ? »
 
-**Les conservationnistes modernes** soutiennent les zoos réformés, en mettant l'accent sur la reproduction pour la conservation, la réintroduction dans la nature et l'éducation environnementale. Le zoo devrait être un « refuge pour animaux », pas un lieu de divertissement.
+Les **conservateurs modernes** soutiennent la réforme des zoos, mettant l'accent sur la reproduction pour la conservation, la réintroduction dans la nature et l'éducation environnementale. Le zoo devrait être un « refuge pour animaux » plutôt qu'un lieu de divertissement.
 
-**Les défenseurs des droits des animaux** plaident pour l'abolition de toute forme de captivité animale, estimant qu'aucun environnement, aussi bon soit-il, ne peut remplacer la liberté. « Les animaux ont-ils le choix ? Ont-ils consenti à être exposés ? »
+Les **militants des droits des animaux** prônent l'abolition de toute forme de captivité animale, estimant qu'aucun environnement, aussi bon soit-il, ne peut remplacer la liberté. « Les animaux ont-ils un droit de choix ? Ont-ils consenti à être exposés ? »
 
-**Les pragmatiques** reconnaissent les contraintes de la réalité et soutiennent une réforme progressive. « L'idéal parfait est beau, mais les animaux dans la réalité ont besoin d'améliorations immédiates. »
+Les **pragmatiques** reconnaissent les limites de la réalité et soutiennent une réforme progressive. « L'idéal est magnifique, mais les animaux réels ont besoin d'améliorations immédiates. »
 
-Ce spectre n'a pas de bonne ou de mauvaise réponse, mais reflète la profonde réflexion de la société taïwanaise sur la relation entre humains et animaux.
+Ce spectre ne comporte ni tort ni raison, mais il reflète la réflexion profonde de la société taïwanaise sur la relation homme-animal.
 
 ## Faits marquants
 
-Le zoo municipal de Taipei, fondé en 1914, a plus de **110 ans** et est l'un des zoos les plus anciens d'Asie. L'approche du zoo de Hsinchu, qui réduit le nombre d'espèces et se concentre sur une exposition respectueuse des espèces locales, est quasiment sans précédent dans le monde zoologique asiatique. Les spectacles d'animaux dans les cirques traditionnels taïwanais ont presque totalement disparu après les années 2010, remplacés par des cirques sans animaux.
+Le Zoo municipal de Taipei existe depuis plus de **110 ans** (fondé en 1914), ce qui en fait l'un des plus anciens zoos d'Asie. L'approche du Zoo de Hsinchu, consistant à réduire la diversité des espèces pour se concentrer sur une exposition respectueuse des espèces locales, est presque sans précédent dans le monde des zoos asiatiques. Les spectacles de cirque traditionnels à Taïwan ont presque totalement disparu après les années 2010, remplacés par des cirques sans animaux.
 
-Il ne reste que deux établissements de spectacle de cétacés à Taïwan, dont les autorisations de spectacle **expireront en 2026**. Yehliu a enfreint la réglementation en 2024 en faisant naître un bébé dauphin, et l'amende n'a été que de dix mille dollars taïwanais — ce chiffre est en soi une absurdité. Le Règlement sur la gestion des spectacles d'animaux est entré en vigueur en 2016, mais les effectifs d'application sont gravement insuffisants, le nombre d'inspecteurs du bien-être animal à Taïwan se comptant sur les doigts de la main.
+Il ne reste que deux exploitants de spectacles de cétacés à Taïwan, et leurs permis expireront tous en **2026**. La reproduction illégale de petits dauphins à Yeliu en 2024 n'a entraîné qu'une amende de NT$10 000 — un chiffre qui souligne l'absurdité de la situation. Bien que le _Règlement sur la gestion des animaux de spectacle_ date de 2016, le manque de personnel pour l'appliquer est criant.
 
-- 🐰 Incident du restaurant pour animaux de Bali début 2026 : **nombreuses morts, plusieurs malades**, révélant le vide réglementaire des « micro-spectacles »
-- 📱 Les contenus d'interaction avec les animaux les plus populaires sur les réseaux sociaux sont souvent aussi les **scénarios présentant les risques les plus élevés** pour le bien-être animal
-- 🌏 Taïwan est l'une des rares régions d'Asie à disposer d'une réglementation spécifique pour les animaux de spectacle, mais la loi considère toujours les animaux comme des « objets » et non comme des sujets de droits
+- 🐰 Incident du restaurant de lapins à Bali (début 2026) : **mortalité massive**, révélant le vide juridique des « micro-expositions ».
+- 📱 Les contenus d'interaction animale les plus populaires sur les réseaux sociaux sont souvent ceux présentant les **risques les plus élevés pour le bien-être animal**.
+- 🌏 Taïwan est l'une des rares régions d'Asie disposant de lois spécifiques pour les animaux de spectacle, mais la loi continue de définir l'animal comme un « objet » et non comme un sujet de droit.
 
-Bien que la réglementation taïwanaise sur les spectacles d'animaux soit considérée comme avancée en Asie, il existe encore un écart significatif entre la conception du système et son application effective.
+Bien que la réglementation taïwanaise soit avancée en Asie, il existe un écart significatif entre la conception institutionnelle et l'application réelle sur le terrain.
 
-## L'avenir : redéfinir la relation entre humains et animaux
+## Futur : redéfinir la relation homme-animal
 
-L'évolution des zoos taïwanais est en réalité un microcosme du progrès moral de la société entière. Nous commençons à comprendre que les animaux ont leurs propres besoins et droits et méritent d'être respectés.
+L'évolution des zoos à Taïwan est en réalité le reflet du progrès moral de toute la société. Nous commençons à comprendre que les animaux ont leurs propres besoins et droits, et qu'ils méritent le respect.
 
-**Dans la prochaine décennie, Taïwan pourrait voir :**
+**Au cours de la prochaine décennie, Taïwan pourrait voir :**
 
-Davantage de zoos se transformer en centres de conservation ou en refuges pour animaux sauvages, et la « réintroduction dans la nature » pourrait devenir l'une des missions centrales des zoos. La technologie de réalité virtuelle pourrait remplacer certaines expositions d'animaux vivants, permettant l'éducation à la conservation sans dépendre de l'exposition physique des animaux. Parallèlement, les plateformes de réseaux sociaux et les autorités compétentes font pression pour savoir s'il faut restreindre les contenus de spectacles d'animaux.
+De nombreux zoos se transformer en centres de conservation ou en refuges pour la faune sauvage, la « réintroduction en milieu naturel » devenant l'une des missions centrales. La réalité virtuelle pourrait remplacer une partie des expositions physiques d'animaux, afin que l'éducation à la conservation ne dépende plus de la présence physique des corps animaux. Parallèlement, les plateformes de réseaux sociaux et les autorités de régulation feront face à une pression croissante pour limiter le contenu lié aux animaux de spectacle.
 
-Mais le changement le plus important est peut-être conceptuel : passer de « les animaux au service des humains » à « la coexistence entre humains et animaux ».
+Mais le changement le plus important sera peut-être conceptuel : passer de « l'animal au service de l'homme » à « la coexistence de l'homme et de l'animal ».
 
-Le chemin est encore long. Chaque choix (quel zoo visiter, quel spectacle animal soutenir, liker ou signaler sur les réseaux sociaux) est un vote pour le bien-être animal à Taïwan.
+Le chemin est encore long. Chaque choix (quel zoo visiter, quel spectacle animalier soutenir, liker ou signaler un contenu sur les réseaux sociaux) est un vote pour le bien-être animal à Taïwan.
 
-**L'avenir des zoos, c'est notre choix.**
+**L'avenir des zoos dépend de nos choix.**
 
-[^1]: Zoo municipal de Hsinchu, « Philosophie de la rénovation du zoo », https://zoo.hccg.gov.tw/
+[^1]: Zoo municipal de Hsinchu, 〈Concept de rénovation du zoo〉, https://zoo.hccg.gov.tw/
 
-[^2]: Wuo-Wuo Media, « Enquête approfondie sur les controverses de bien-être animal après l'ouverture de Xpark », https://wuo-wuo.com/
+[^2]: Média Wowo, 〈Enquête approfondie sur les controverses de bien-être animal après l'ouverture d'Xpark〉, https://wuo-wuo.com/
 
-[^3]: Ministère de l'Agriculture, « Annonce de révision du Règlement sur la gestion des spectacles d'animaux » (juillet 2024), https://www.moa.gov.tw/
+[^3]: Ministère de l'Agriculture, 〈Annonce de la modification du Règlement sur la gestion des animaux de spectacle〉 (juillet 2024), https://www.moa.gov.tw/
 
-[^4]: [Site d'information sur la protection animale du ministère de l'Agriculture : Règlement sur la gestion des spectacles d'animaux](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=M0060090) — Loi complète et historique des modifications, promulguée le 5 février 2016, modifiée en totalité le 29 juillet 2024.
+[^4]: [Base de données juridiques nationale : Règlement sur la gestion des animaux de spectacle](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=M0060090) — Texte intégral et historique, promulgué le 5 février 2016, modifié le 29 juillet 2024.
 
-[^5]: [Restaurant avec lapins à Bali : mort massive en captivité inappropriée, service de protection des animaux : amende maximale de 250 000 $ et renvoi à poursuites](https://udn.com/news/story/124490/9367910) — United Daily News, 9 mars 2026, inspection et inspection de suivi du service de protection des animaux de Nouveau Taipei en janvier.
+[^5]: [Exposition illégale de lapins à Bali entraînant une mortalité massive ; Département de protection animale : amende maximale de NT$250 000 et poursuites judiciaires](https://udn.com/news/story/124490/9367910) — Rapport du United Daily News, 9 mars 2026, résultats des inspections de janvier par le département de New Taipei.
+
+[^6]: [Zoo municipal de Taipei : Historique](https://www.zoo.gov.taipei/News_Content.aspx?n=5665649756190634&s=0EFB210467C71411) — Site officiel mentionnant qu'en 1914, la famille Oh ouvrit un lieu de promenade pour fleurs et animaux à Yuanshan ; l'année suivante, le bureau de Taipei le racheta pour en faire une institution publique, avec une exploitation officielle dès 1916.
 
 ---
 
-**Pour aller plus loin**
+**Lecture complémentaire**
 
-- [Controverse sur les médicaments vétérinaires à Taïwan](/fr/society/taiwan-animal-drug-controversy) — Des controverses éthiques sur les animaux de spectacle aux lacunes juridiques concernant les médicaments pour animaux de compagnie, c'est le même problème sous différents angles : le droit taïwanais n'a pas encore appris à considérer ces êtres vivants qui ne sont « ni humains ni propriété »
+- [Controverse sur les médicaments vétérinaires à Taïwan](/fr/society/taiwan-animal-drug-controversy) — Des débats éthiques sur les animaux de spectacle aux failles juridiques des médicaments pour animaux de compagnie, c'est le même problème sous différents angles : la loi taïwanaise n'a pas encore appris à considérer ces vies qui ne sont « ni humaines, ni purement des biens ».
 
 ---
 
 ## Références
 
-- [Wuo-Wuo Media](https://wuo-wuo.com/) — Le média indépendant le plus important sur les questions animales à Taïwan
-- [Société taïwanaise de recherche sur les animaux](https://www.east.org.tw/) — Organisation de plaidoyer suivant de près les questions des animaux de spectacle
-- [Zoo municipal de Hsinchu](https://zoo.hccg.gov.tw/) — Pratique du « zoo sans cages »
-- [Zoo municipal de Taipei](https://www.zoo.gov.taipei/) — Le zoo le plus ancien de Taïwan
+- [Média Wowo](https://wuo-wuo.com/) - Le média indépendant le plus important de Taïwan sur les questions animales.
+- [Société d'études sociales animales de Taïwan](https://www.east.org.tw/) — Organisation de plaidoyer attentive aux questions des animaux de spectacle.
+- [Zoo municipal de Hsinchu](https://zoo.hccg.gov.tw/) — Pratique du « zoo sans cage ».
+- [Zoo municipal de Taipei](https://www.zoo.gov.taipei/) — Le zoo le plus ancien de Taïwan.
