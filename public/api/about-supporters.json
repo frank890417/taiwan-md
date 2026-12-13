@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T22:08:18.821Z",
-  "last_fetched": "2026-11-22T17:15:55Z",
-  "supporter_count": 15,
+  "last_updated": "2026-12-13T17:15:54.111Z",
+  "last_fetched": "2026-12-13T17:15:54Z",
+  "supporter_count": 17,
   "tier_counts": {
     "canopy": 0,
-    "grove": 3,
-    "sprout": 12
+    "grove": 4,
+    "sprout": 13
   },
   "tier_config": [
     {
@@ -32,6 +32,27 @@
     }
   ],
   "supporters": [
+    {
+      "display_name": "匿名支持者",
+      "anonymous": true,
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-11",
+      "transaction_count": 1,
+      "active_monthly": true,
+      "messages": [
+        {
+          "date": "2026-12-11",
+          "text": "newest from wretch",
+          "type": "monthly"
+        }
+      ],
+      "tier": {
+        "id": "grove",
+        "emoji": "🌿",
+        "label": "小樹",
+        "label_en": "Grove"
+      }
+    },
     {
       "display_name": "沈宗杰",
       "anonymous": false,
@@ -118,6 +139,27 @@
         "emoji": "🌿",
         "label": "小樹",
         "label_en": "Grove"
+      }
+    },
+    {
+      "display_name": "匿名支持者",
+      "anonymous": true,
+      "first_date": "2026-12-13",
+      "last_date": "2026-12-13",
+      "transaction_count": 1,
+      "active_monthly": true,
+      "messages": [
+        {
+          "date": "2026-12-13",
+          "text": "無",
+          "type": "monthly"
+        }
+      ],
+      "tier": {
+        "id": "sprout",
+        "emoji": "🌱",
+        "label": "新芽",
+        "label_en": "Sprout"
       }
     },
     {

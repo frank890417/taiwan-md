@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_fetched": "2026-11-22T17:15:55Z",
+  "last_fetched": "2026-12-13T17:15:54Z",
   "notes": "Layer 1 SSOT — append-only 流水帳，每筆 transaction 為基本單位。id = Portaly 支持編號（stable dedupe key）。Derived views 由 scripts/core/generate-supporters-data.js 從本檔聚合。禁止手動編輯 id / gmail_message_id。privacy：絕不存 email / 付款方式 / 信用卡資訊。",
   "transactions": [
     {
@@ -317,6 +317,36 @@
       "subscription_id": null,
       "status": "received",
       "gmail_message_id": "1a1dc820b73e2267"
+    },
+    {
+      "id": "ien77woHvPyVdZewfzMw",
+      "source": "portaly",
+      "timestamp": "2026-12-11T15:23:53Z",
+      "date": "2026-12-11",
+      "name": "匿名",
+      "anonymous": true,
+      "amount": 2000,
+      "currency": "TWD",
+      "type": "monthly",
+      "message": "newest from wretch",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": "1a265b42c4b6f99b"
+    },
+    {
+      "id": "w89sWqvytAaSpouYD7Fk",
+      "source": "portaly",
+      "timestamp": "2026-12-13T00:00:58Z",
+      "date": "2026-12-13",
+      "name": "匿名",
+      "anonymous": true,
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "message": "無",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": "1a26cb3ef5f687ba"
     }
   ]
 }
