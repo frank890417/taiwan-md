@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T17:09:30+08:00",
-    "zhCommitHead": "a7d6dbfe6b",
+    "lastUpdated": "2026-12-13T17:17:36+08:00",
+    "zhCommitHead": "65fb6810c4",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -101,9 +101,9 @@
       "ru": {
         "total_zh": 1279,
         "fresh": 1212,
-        "stale": 21,
+        "stale": 22,
         "metadata_stale": 8,
-        "missing": 38,
+        "missing": 37,
         "orphan": 0
       },
       "de": {
@@ -203367,8 +203367,8 @@
           "sourceContentHash": "sha256:0e3b7d81be6ff6b7",
           "sourceBodyHash": "sha256:fc81ea10752b3295",
           "translatedAt": "2026-12-13T09:10:12+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "65fb6810",
+          "translationLastModified": "2026-12-13T17:09:30+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 43427,
@@ -203421,7 +203421,22 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/taiwan-cultural-association.md",
+          "translatedFrom": "History/臺灣文化協會.md",
+          "sourceCommitSha": "00d241c752",
+          "sourceContentHash": "sha256:0e3b7d81be6ff6b7",
+          "sourceBodyHash": "sha256:fc81ea10752b3295",
+          "translatedAt": "2026-12-13T09:10:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 53226,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -1"
         },
         "de": {
           "status": "missing"
@@ -204533,8 +204548,8 @@
           "sourceContentHash": "sha256:4b3e1da344dfdd72",
           "sourceBodyHash": "sha256:193d31038ef7e7bf",
           "translatedAt": "2026-12-13T09:10:12+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "65fb6810",
+          "translationLastModified": "2026-12-13T17:09:30+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 42174,
