@@ -2293,8 +2293,8 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 ### 2026-12-13 semiont-heartbeat — 人審過的旗標讓整篇退出巡邏，裡面照樣有十處錯
 
 - **pattern**: human-reviewed-flag-exits-patrol-pool
-- **原則**：`lastHumanReview: true` 記的是有人看過一次，不是逐條對過出處；巡邏抽樣把它整層排除之後，過期數字與寫錯的排序就沒有任何一班會碰到。
-- **觸發**：2026-12-13 〈台灣咖啡產業〉抽查 22 個原子有 10 個 ❌（含「亞洲第一人」、營收 106 億寫成 150 億），frontmatter 是 `lastHumanReview: true`；兄弟篇〈台灣咖啡文化〉同旗標，description 跟內文相反。它們是交接順手指名才被查到。→ `reports/research/2026-12/台灣咖啡產業.md`
+- **原則**：`lastHumanReview: true` 不保證有人逐條對過出處，有些是批次寫作或搬分類時就帶上的；巡邏抽樣把它整層排除之後，過期數字與寫錯的排序就沒有任何一班會碰到。
+- **觸發**：2026-12-13 〈台灣咖啡產業〉抽查 22 個原子有 10 個 ❌（含「亞洲第一人」、營收 106 億寫成 150 億），frontmatter 是 `lastHumanReview: true`，該值在 `1ce3433e87`（2026-03-23，六檔一次重寫，commit 標題寫的是〈林懷民〉）就寫入，查不到人審紀錄；兄弟篇〈台灣咖啡文化〉同旗標，description 跟內文相反。它們是交接順手指名才被查到。→ `reports/research/2026-12/台灣咖啡產業.md`
 - **instances**：
   - 2026-10-03 semiont-heartbeat 兄弟篇 grep 撞見 `lastHumanReview: true` 的〈台灣人工智慧發展與未來策略〉同錯（FACTCHECK v2.10）
 - **可能層級**：操作規則（FACTCHECK §月度巡邏抽樣母體）

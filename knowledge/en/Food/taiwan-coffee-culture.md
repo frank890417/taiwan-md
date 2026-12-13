@@ -1,6 +1,6 @@
 ---
 title: "Taiwan's Coffee Culture: The Island Where Convenience Stores Sell 600 Million Cups a Year"
-description: 'The first coffee trees planted in Gukeng, Yunlin during the Japanese colonial period grew, a century later, into a cityscape with a café every fifty meters. Louisa Coffee has opened more than 600 locations — surpassing Starbucks. Alishan coffee has made its way into international competitions. For Taiwanese people, coffee has never been just coffee.'
+description: 'The first coffee trees planted in Gukeng, Yunlin during the Japanese colonial period grew, a century later, into a cityscape with a café every fifty meters. Louisa Coffee once had more locations than Starbucks. Alishan coffee has made its way into international competitions. For Taiwanese people, coffee has never been just coffee.'
 date: 2026-04-06
 tags:
   [

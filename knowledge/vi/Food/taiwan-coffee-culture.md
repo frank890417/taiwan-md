@@ -1,6 +1,6 @@
 ---
 title: 'Văn hóa cà phê Đài Loan: Đảo quốc bán hơn sáu tỷ ly cà phê tại cửa hàng tiện lợi mỗi năm'
-description: 'Từ cây cà phê đầu tiên được trồng tại Cổ Keng, Vân Lâm thời kỳ Nhật trị, một trăm năm sau đã hình thành nên cảnh quan đô thị với một quán cà phê mỗi năm mươi mét. Louisa Coffee mở đến sáu trăm cửa hàng, vượt quá Starbucks. Cà phê A Li Sơn lọt vào các giải đấu quốc tế. Cà phê của người Đài Loan, từ trước đến nay không chỉ là cà phê.'
+description: 'Từ cây cà phê đầu tiên được trồng tại Cổ Keng, Vân Lâm thời kỳ Nhật trị, một trăm năm sau đã hình thành nên cảnh quan đô thị với một quán cà phê mỗi năm mươi mét. Louisa Coffee từng có số cửa hàng vượt Starbucks. Cà phê A Li Sơn lọt vào các giải đấu quốc tế. Cà phê của người Đài Loan, từ trước đến nay không chỉ là cà phê.'
 date: 2026-04-06
 category: 'Food'
 tags:

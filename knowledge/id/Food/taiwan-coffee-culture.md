@@ -1,6 +1,6 @@
 ---
 title: 'Budaya Kopi Taiwan: Pulau yang Menjual 600 Juta Cangkir Kopi di Convenience Store Setiap Tahun'
-description: 'Dari pohon kopi pertama yang ditanam di Gukeng, Yunlin pada era pendudukan Jepang, seratus tahun kemudian tumbuh menjadi pemandangan urban di mana ada kafe setiap 50 meter. Louisa Coffee membuka hingga 600 cabang, melebihi Starbucks. Kopi Alishan masuk kompetisi internasional. Kopi orang Taiwan tidak pernah hanya soal kopi.'
+description: 'Dari pohon kopi pertama yang ditanam di Gukeng, Yunlin pada era pendudukan Jepang, seratus tahun kemudian tumbuh menjadi pemandangan urban di mana ada kafe setiap 50 meter. Jumlah cabang Louisa Coffee sempat melampaui Starbucks. Kopi Alishan masuk kompetisi internasional. Kopi orang Taiwan tidak pernah hanya soal kopi.'
 date: 2026-04-06
 author: 'Taiwan.md Contributors'
 category: 'Food'

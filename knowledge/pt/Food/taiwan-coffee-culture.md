@@ -1,6 +1,6 @@
 ---
 title: 'Cultura do café em Taiwan: a ilha onde as lojas de conveniência vendem seiscentos milhões de xícaras por ano'
-description: 'Da primeira cafezeira plantada em Gukeng, Yunlin, durante o período colonial japonês, nasceu, cem anos depois, uma paisagem urbana com uma cafeteria a cada cinquenta metros. A Louisa Coffee chegou a seiscentas lojas, superando a Starbucks. O café de Alishan entrou nas competições internacionais. O café dos taiwaneses nunca foi apenas café.'
+description: 'Da primeira cafezeira plantada em Gukeng, Yunlin, durante o período colonial japonês, nasceu, cem anos depois, uma paisagem urbana com uma cafeteria a cada cinquenta metros. A Louisa Coffee chegou a superar a Starbucks em número de lojas. O café de Alishan entrou nas competições internacionais. O café dos taiwaneses nunca foi apenas café.'
 date: '2026-04-06'
 author: 'Taiwan.md Contributors'
 category: 'Food'
