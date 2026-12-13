@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T17:45:28+08:00",
-    "zhCommitHead": "e04ecb2b01",
+    "lastUpdated": "2026-12-13T17:47:06+08:00",
+    "zhCommitHead": "8e46ae4023",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1279,
-        "fresh": 1166,
-        "stale": 40,
+        "fresh": 1167,
+        "stale": 39,
         "metadata_stale": 42,
         "missing": 31,
         "orphan": 0
@@ -113733,8 +113733,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-13T09:10:06+08:00",
-          "translationLastCommit": "ed608cc9",
-          "translationLastModified": "2026-12-12T06:41:58+08:00",
+          "translationLastCommit": "8e46ae40",
+          "translationLastModified": "2026-12-13T17:45:28+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 25142,
@@ -142771,8 +142771,8 @@
           "sourceContentHash": "sha256:fb78ab971b25b2b5",
           "sourceBodyHash": "sha256:7ed306649a0d3c1b",
           "translatedAt": "2026-12-13T09:19:14.906150+00:00",
-          "translationLastCommit": "2a29de31",
-          "translationLastModified": "2026-11-19T01:09:27+08:00",
+          "translationLastCommit": "8e46ae40",
+          "translationLastModified": "2026-12-13T17:45:28+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 22370,
@@ -142925,20 +142925,18 @@
         "de": {
           "path": "de/People/han-kuo-yu.md",
           "translatedFrom": "People/韓國瑜.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:43806fa3b9658513",
-          "sourceBodyHash": "sha256:fe00573219684528",
-          "translatedAt": "2026-11-17T17:22:28.658014+00:00",
+          "sourceCommitSha": "585ff6641f",
+          "sourceContentHash": "sha256:fb78ab971b25b2b5",
+          "sourceBodyHash": "sha256:7ed306649a0d3c1b",
+          "translatedAt": "2026-12-13T09:46:30.392292+00:00",
           "translationLastCommit": "14c81397",
           "translationLastModified": "2026-11-18T02:23:39+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 25138,
+          "bytes": 25634,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -206160,8 +206158,8 @@
           "sourceContentHash": "sha256:ec357434d2ab4833",
           "sourceBodyHash": "sha256:9729ff78cf054225",
           "translatedAt": "2026-12-13T09:10:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8e46ae40",
+          "translationLastModified": "2026-12-13T17:45:28+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 21784,
