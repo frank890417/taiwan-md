@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T04:48:45+08:00",
-    "zhCommitHead": "5c23732b5a",
+    "lastUpdated": "2026-12-14T04:54:33+08:00",
+    "zhCommitHead": "f5b19b48e1",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1302,
-        "fresh": 1212,
+        "fresh": 1213,
         "stale": 24,
         "metadata_stale": 14,
-        "missing": 52,
+        "missing": 51,
         "orphan": 0
       },
       "pt": {
@@ -101,9 +101,9 @@
       "ru": {
         "total_zh": 1302,
         "fresh": 1220,
-        "stale": 22,
+        "stale": 23,
         "metadata_stale": 8,
-        "missing": 52,
+        "missing": 51,
         "orphan": 0
       },
       "de": {
@@ -204072,11 +204072,11 @@
           "sourceContentHash": "sha256:348b425412c24d03",
           "sourceBodyHash": "sha256:d777d69bf43315f8",
           "translatedAt": "2026-12-14T01:07:37+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f5b19b48",
+          "translationLastModified": "2026-12-14T04:48:45+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 39596,
+          "bytes": 39598,
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
@@ -232081,8 +232081,8 @@
           "sourceContentHash": "sha256:fdc4c371a8a08bc2",
           "sourceBodyHash": "sha256:46c9a187acdb6c49",
           "translatedAt": "2026-12-14T01:07:37+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f5b19b48",
+          "translationLastModified": "2026-12-14T04:48:45+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 36568,
@@ -232181,7 +232181,20 @@
           "diffSummary": "+1 -1"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Culture/kanakanavu.md",
+          "translatedFrom": "Culture/卡那卡那富.md",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:b642f5cd3b0b85c3",
+          "sourceBodyHash": "sha256:4b090c21c12ce0a9",
+          "translatedAt": "2026-12-13T20:35:43.187767+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 37997,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Culture/kanakanavu.md",
@@ -232238,7 +232251,22 @@
           "diffSummary": "+1 -1"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Culture/kanakanavu.md",
+          "translatedFrom": "Culture/卡那卡那富.md",
+          "sourceCommitSha": "4c1d165bf1",
+          "sourceContentHash": "sha256:fdc4c371a8a08bc2",
+          "sourceBodyHash": "sha256:46c9a187acdb6c49",
+          "translatedAt": "2026-12-14T01:08:00+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 55893,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "status": "missing"
