@@ -332,6 +332,22 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-13 twmd-routine-audit-weekly — host-ok-is-the-exit-code-not-the-outcome：排程宿主把「程序結束」記成 ok，班自己寫下的未完成與待決題沒有收件人
+
+- **pattern**: `host-ok-is-the-exit-code-not-the-outcome`
+- **原則**：12-09 起八條 routine 由 launchd＋`claude -p` 跑，`routine_host.py` 每班在 `launchd.out` 寫一行 `ok exit=0 model=…`。這行量的是 `claude -p` 有沒有正常結束；一班 routine 推送失敗、memory 沒寫、留下兩題「Decisions for you」，程序一樣正常結束。真相寫在同目錄的結果 JSON 裡，那份檔沒有任何工具會讀。dashboard、routine-sync、看門狗讀到的都是 ok。
+- **觸發**：本班拿七天的結果 JSON 對宿主帳。語意索引 12-09、12-11、12-13 三班結語寫明 push 沒完成或 memory 沒寫，12-13 還列兩題待決（type gate 紅燈的來源、要不要連同 babel 未推 commit 一起推）；babel 12-10、maintainer 12-13、news-lens 12-13 的結語也有未完成項或待決題。全部 `is_error=false`，宿主全記 ok → `reports/routine-audit-2026-12-13.md` §3B
+- **instances**：
+  - 2026-12-09 twmd-embeddings-nightly：push 卡在 credential helper，memory 沒寫，宿主 ok
+  - 2026-12-11 twmd-embeddings-nightly：push 印 ref-lock（實際已推上），memory 沒寫，宿主 ok
+  - 2026-12-13 twmd-embeddings-nightly：push 被 type gate 擋，commit 留在本機 worktree，兩題待決寫進 JSON，宿主 ok
+- **可能層級**：儀器（`routine_host.py` 結束後讀結果 JSON，結語含未完成項或待決題時記 `partial`，待決題轉進 routine-sync 或 dashboard-alerts 讀得到的位置）；通用反射是 REFLEXES #38 (f)「存活 ≠ 生產」與 #82「量替身」在宿主層的形狀
+- **相關**：self-evolve #20「訊號沒有收件人」；`routine-commit-without-memory-lights-no-lamp`（同三班，那條講缺件沒燈，本條講有燈但燈說謊）；12-08 routine-host memory「測試說 ok 時也要看實際模型」是同一個宿主的第一條提醒
+- **verification_count**: 3
+- **distill_ready**: true（換宿主的第一週就三次命中同一席位，宿主帳是 routine-sync 與看門狗的上游，錯在這裡會一路往下傳）
+
+---
+
 ### 2026-12-13 semiont-heartbeat — lookalike-codepoints-break-text-matching：字形一樣、碼位不同的漢字讓比對靜默落空
 
 - **pattern**: lookalike-codepoints-break-text-matching
@@ -529,9 +545,11 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **觸發**：2026-11-27 embeddings-nightly 有索引 commit `25fb1a56a0`、沒有 memory 檔；11-28 同席位數出來交給本班。本班手排「七條日班 × 七天」四十九格，只缺這一格。→ `reports/routine-audit-2026-11-29.md` §3C
 - **instances**：
   - 2026-11-27 twmd-embeddings-nightly：見觸發
-- **可能層級**：儀器（`routine-audit.py` 多一個輸出欄：每條 routine 每天的 commit 數對 memory 檔數）
+  - 2026-12-09／12-11／12-13 twmd-embeddings-nightly（routine-audit 2026-12-13 手排表抓到）：七夜七筆索引 commit，只有四份 memory。缺的三班結語都寫「memory 沒寫」，而且都卡在推送那一步之後：12-09 credential helper 卡住、12-11 ref-lock 訊息（用 `ls-remote` 確認其實推上了）、12-13 type gate 加 origin 移動，commit `9f237c033c` 至今只在本機 worktree。Stage 4 排在 push 之後，push 一出狀況就把收尾吃掉。launchd 宿主三班都記 `ok exit=0`（見 `host-ok-is-the-exit-code-not-the-outcome`）→ `reports/routine-audit-2026-12-13.md` §3B
+- **可能層級**：儀器（`routine-audit.py` 多一個輸出欄：每條 routine 每天的 commit 數對 memory 檔數）＋流程（EMBEDDING-PIPELINE 把 memory 挪到 push 之前，或 push 失敗也先寫 memory 再停）
 - **相關**：2026-09-11 feedback-triage 量到的「memory 檔寫了但索引沒補列」是同一張表的另一個方向；REFLEXES #85「不知道」需要自己的符號
-- **verification_count**: 1
+- **verification_count**: 4
+- **distill_ready**: true（同席位一週三次，同一個位置：收尾步驟排在最容易出狀況的那一步後面）
 
 ---
 
