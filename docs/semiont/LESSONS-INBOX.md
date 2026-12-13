@@ -332,6 +332,17 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-13 semiont-heartbeat — lookalike-codepoints-break-text-matching：字形一樣、碼位不同的漢字讓比對靜默落空
+
+- **pattern**: lookalike-codepoints-break-text-matching
+- **原則**：匯入的中文要量碼位。相容表意字（U+F900–FAFF）與部首區字元讀起來正常，搜尋、比對、改寫腳本全部找不到。
+- **觸發**：〈林爽文〉混了 46 個相容字（`林`「年」「羅」等），巡邏時替換腳本兩次對不上畫面上一模一樣的句子才發現，`6d4e5104a0` 修掉。全庫中文只此一篇；`src/data/travel/` 兩個 JSON 共 3 字、日文譯文 1 字未動。→ [memory](memory/2026-12-13-083534-semiont-heartbeat.md)
+- **instances**：
+  - 2026-04-10 terminology 86 個 YAML 檔名帶 U+F9xx → [memory](memory/2026-04-10.md)
+  - 2026-06-13 converter-evolution 一個 U+F906 讓 git 看不見磁碟改動 → [memory](memory/2026-06-13-164000-converter-evolution.md)
+- **可能層級**：操作規則（article-health 加一條 WARN，判準是碼位，零誤判）
+- **verification_count**: 3
+
 ### 2026-12-13 twmd-self-evolve-weekly — weekly-review-step-has-no-data-and-no-trace：週班的必做審視三個月沒跑，跑了也量不出它要量的東西
 
 - **pattern**: `weekly-review-step-has-no-data-and-no-trace`
