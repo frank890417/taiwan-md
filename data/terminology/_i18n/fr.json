@@ -251,8 +251,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "super / génial",
-    "glossHash": "e2dc6ff2b5a5",
+    "gloss": "Impressionnant ou génial.",
+    "glossHash": "4a1fd9c58997",
     "model": "gemma4:12b",
     "notes": "Le terme chinois 「贊」 est équivalent au terme taïwanais 「讚」 (signifiant « bravo » ou « super »). Taïwan utilise le caractère 「讚」, tandis que la Chine l'a simplifié en 「赞」, qui redevient 「贊」 en caractères traditionnels.",
     "textHash": "156fc8ba9723"
@@ -505,13 +505,7 @@
   "channel-pathway": {
     "gloss": "Canal ou voie",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b",
-    "notes": "Les Taïwanais considèrent que 「溝通渠道」 est une expression utilisée en Chine. Cependant, avec les échanges entre les deux côtés, certains médias à Taïwan ont commencé à utiliser 「渠道」 dans un sens abstrait.",
-    "origin": "À Taïwan, on dit 「管道」 (canaux de communication, canaux de vente), tandis qu'en Chine, on dit 「渠道」 (溝通渠道、銷售渠道).",
-    "taiwan_path": "À Taïwan, 「管道」 désigne une voie ou un passage abstrait, comme dans 「透過管道聯繫」 ou 「行銷管道」. Le terme 「渠道」 à Taïwan ne désigne que des canaux d'eau physiques.",
-    "china_path": "En Chine, 「渠道」 est largement utilisé pour des sens abstraits ; 「銷售渠道」, 「信息渠道」 et 「溝通渠道」 sont tous des usages standards.",
-    "fork_cause": "Le degré d'extension sémantique du terme 「渠道」 diffère entre les deux côtés. Taïwan conserve le sens physique, tandis que la Chine l'utilise massivement pour des sens abstraits.",
-    "textHash": "8abb877765ac"
+    "model": "gemma4:12b"
   },
   "chu-fang-jian": {
     "gloss": "Une ordonnance médicale",
@@ -3095,6 +3089,11 @@
     "glossHash": "1f3072d307ce",
     "model": "gemma4:12b"
   },
+  "仲介": {
+    "gloss": "Agent immobilier ou intermédiaire.",
+    "glossHash": "e78b0f195b51",
+    "model": "gemma4:12b"
+  },
   "任務欄": {
     "gloss": "Taskbar (taskbar)",
     "glossHash": "2fe13c0704f0",
@@ -3549,11 +3548,7 @@
   "優酪乳": {
     "gloss": "yaourt",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b",
-    "notes": "Désigne le même produit laitier fermenté (yaourt). À Taïwan, certains utilisent aussi le terme 「優格」 (pour désigner une version plus épaisse de type grec).",
-    "taiwan_path": "À Taïwan, le produit laitier fermenté est appelé 「優酪乳」, une dénomination locale issue du terme japonais ヨーグルト.",
-    "china_path": "En Chine, le produit laitier fermenté est appelé 「酸奶」, ce qui signifie littéralement « lait acide ».",
-    "textHash": "980428383bb4"
+    "model": "gemma4:12b"
   },
   "優養化": {
     "gloss": "eutrophisation",
@@ -5002,6 +4997,11 @@
     "notes": "Source : caris-events/invade (CC0)",
     "origin": "Il désigne le fait d'obtenir de l'argent par des moyens légaux mais non éthiques ; il décrit parfois le fait que des influenceurs utilisent les sentiments de leurs fans pour de l'argent.",
     "textHash": "f2d6e2226251"
+  },
+  "國中教育會考": {
+    "gloss": "Examen d'entrée au lycée.",
+    "glossHash": "9c5a2d049802",
+    "model": "gemma4:12b"
   },
   "國企": {
     "gloss": "entreprise d'État",
@@ -6486,6 +6486,11 @@
     "glossHash": "8295561dae1c",
     "model": "gemma4:12b"
   },
+  "廁所": {
+    "gloss": "Toilettes ou sanitaires.",
+    "glossHash": "88f193f1f816",
+    "model": "gemma4:12b"
+  },
   "廣告區": {
     "gloss": "Zone publicitaire",
     "glossHash": "571f3d603f32",
@@ -6506,9 +6511,19 @@
     "glossHash": "e6d6de0f4d6f",
     "model": "gemma4:12b"
   },
+  "延長線": {
+    "gloss": "Multiprise ou rallonge électrique.",
+    "glossHash": "90cafe869060",
+    "model": "gemma4:12b"
+  },
   "建教合作": {
     "gloss": "Coopération entre écoles et entreprises",
     "glossHash": "508afc305efb",
+    "model": "gemma4:12b"
+  },
+  "建案": {
+    "gloss": "Projet de construction immobilière.",
+    "glossHash": "096928d923f9",
     "model": "gemma4:12b"
   },
   "建構函式": {
@@ -8570,6 +8585,11 @@
     "origin": "Désigne un type de verre à la surface rugueuse et opaque, couramment utilisé pour les cloisons, les fenêtres et d'autres éléments de décoration.",
     "textHash": "8441e0b0546a"
   },
+  "毛胚屋": {
+    "gloss": "Appartement non fini (brut).",
+    "glossHash": "528c58d76bf8",
+    "model": "gemma4:12b"
+  },
   "民政局": {
     "gloss": "Bureau de l'enregistrement civil",
     "glossHash": "3114a546b66d",
@@ -9744,6 +9764,11 @@
     "china_path": "En Chine, les zones résidentielles fermées sont appelées 「小區」, qui possèdent généralement des murs d'enceinte et des gardiens.",
     "textHash": "def1df3467be"
   },
+  "社會保險": {
+    "gloss": "Assurance sociale (retraite, santé, etc.).",
+    "glossHash": "5a067e7b734d",
+    "model": "gemma4:12b"
+  },
   "社死": {
     "gloss": "Mort sociale (humiliation publique)",
     "glossHash": "8e18062ea803",
@@ -10642,6 +10667,11 @@
   "考古題": {
     "gloss": "questions d'examens précédents",
     "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
+  "考研究所": {
+    "gloss": "Concours pour l'entrée en master.",
+    "glossHash": "e3825e75dbca",
     "model": "gemma4:12b"
   },
   "聖克里斯多福及尼維斯": {
@@ -12398,10 +12428,7 @@
   "躺平": {
     "gloss": "adopter une attitude passive ou de résignation",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b",
-    "notes": "Source : caris-events/invade (CC0)",
-    "origin": "Expression populaire en Chine depuis 2021, indiquant l'abandon de la compétition et le fait de ne plus chercher à répondre aux attentes de la société. C'est l'antonyme de 「內卷」 (involution). À Taïwan, les termes correspondants sont 「擺爛」 ou 「我就爛」. Ce terme reflète la résistance passive de la jeune génération en Chine face à la culture de travail « 996 ».",
-    "textHash": "81fea4aa22a5"
+    "model": "gemma4:12b"
   },
   "車掌": {
     "gloss": "conducteur de train",
@@ -13610,8 +13637,8 @@
     "textHash": "42f04de42fe4"
   },
   "電鍋": {
-    "gloss": "cuiseur à riz électrique",
-    "glossHash": "ce9940c00342",
+    "gloss": "Cuiseur à riz électrique.",
+    "glossHash": "2c978b4e3679",
     "model": "gemma4:12b"
   },
   "震央": {

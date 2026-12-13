@@ -244,8 +244,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "Beeindruckend oder großartig",
-    "glossHash": "4a1fd9c58997",
+    "gloss": "Ausdruck für „toll“ oder „super“",
+    "glossHash": "e2dc6ff2b5a5",
     "model": "gemma4:12b",
     "notes": "China 「贊」= Taiwan 「讚」 (bedeutet Lobpreisung/großartig). Taiwan verwendet das Schriftzeichen 「讚」, während China es zu 「赞」 vereinfacht hat; in der traditionellen Schrift wird es wieder zu 「贊」.",
     "textHash": "156fc8ba9723"
@@ -485,13 +485,7 @@
   "channel-pathway": {
     "gloss": "Kanal oder Pfad",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b",
-    "notes": "Menschen in Taiwan empfinden den Begriff 「溝通渠道」 als eine Ausdrucksweise aus China. Doch aufgrund des zunehmenden Austauschs zwischen beiden Seiten haben auch einige Medien in Taiwan begonnen, 「渠道」 in einer abstrakten Bedeutung zu verwenden.",
-    "origin": "In Taiwan wird 「管道」 (Kommunikationswege, Vertriebswege) verwendet, während in China 「渠道」 (Kommunikationswege, Vertriebswege) verwendet wird.",
-    "taiwan_path": "Das Wort 「管道」 in Taiwan bezieht sich auf abstrakte Wege oder Kanäle, wie zum Beispiel „透過管道聯繫“ (Kontakt über Kanäle) oder „行銷管道“ (Marketingkanäle). 「渠道」 wird in Taiwan nur für physische Wassergräben verwendet.",
-    "china_path": "In China wird 「渠道」 häufig für abstrakte Bedeutungen verwendet; „銷售渠道“ (Vertriebskanäle), „信息渠道“ (Informationskanäle) und „溝通渠道“ (Kommunikationskanäle) sind dort Standardausdrücke.",
-    "fork_cause": "Der Grad der semantischen Erweiterung des Wortes 「渠道」 unterscheidet sich zwischen Taiwan und China. Taiwan behält die physische Bedeutung bei, während es in China massiv für abstrakte Bedeutungen verwendet wird.",
-    "textHash": "8abb877765ac"
+    "model": "gemma4:12b"
   },
   "chu-fang-jian": {
     "gloss": "Medizinisches Rezept; Taiwan: 處方箋, China: 处方笺",
@@ -3096,6 +3090,11 @@
     "glossHash": "1f3072d307ce",
     "model": "gemma4:12b"
   },
+  "仲介": {
+    "gloss": "Immobilienmakler oder Vermittler",
+    "glossHash": "e78b0f195b51",
+    "model": "gemma4:12b"
+  },
   "任務欄": {
     "gloss": "Taskleiste",
     "glossHash": "2fe13c0704f0",
@@ -3550,11 +3549,7 @@
   "優酪乳": {
     "gloss": "Joghurt",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b",
-    "notes": "Beides bezieht sich auf fermentierte Milchprodukte (Joghurt). In Taiwan wird auch „優格“ (bezieht sich auf die dickflüssigere griechische Variante) verwendet.",
-    "taiwan_path": "In Taiwan wird fermentierte Milch als „優酪乳“ bezeichnet, was eine lokalisierte Bezeichnung aus dem japanischen Wort ヨーグルト ist.",
-    "china_path": "In China wird fermentierte Milch als „酸奶“ bezeichnet, was „Milch mit saurem Geschmack“ bedeutet.",
-    "textHash": "980428383bb4"
+    "model": "gemma4:12b"
   },
   "優養化": {
     "gloss": "Eutrophierung von Gewässern",
@@ -5003,6 +4998,11 @@
     "notes": "Quelle: caris-events/invade (CC0)",
     "origin": "Bezieht sich auf das Erlangen von Geld durch legale, aber unethische Methoden; es beschreibt manchmal auch, wie Influencer die Gefühle ihrer Fans für Geld ausnutzen.",
     "textHash": "f2d6e2226251"
+  },
+  "國中教育會考": {
+    "gloss": "Zentrale Prüfung für den Übergang zur Oberstufe",
+    "glossHash": "9c5a2d049802",
+    "model": "gemma4:12b"
   },
   "國企": {
     "gloss": "Ein Staatsunternehmen (in Taiwan: 國營事業, in China: 國企).",
@@ -6484,6 +6484,11 @@
     "glossHash": "8295561dae1c",
     "model": "gemma4:12b"
   },
+  "廁所": {
+    "gloss": "Toilette oder Waschraum",
+    "glossHash": "88f193f1f816",
+    "model": "gemma4:12b"
+  },
   "廣告區": {
     "gloss": "Werbefläche",
     "glossHash": "571f3d603f32",
@@ -6504,9 +6509,19 @@
     "glossHash": "e6d6de0f4d6f",
     "model": "gemma4:12b"
   },
+  "延長線": {
+    "gloss": "Verlängerungskabel oder Mehrfachsteckdose",
+    "glossHash": "90cafe869060",
+    "model": "gemma4:12b"
+  },
   "建教合作": {
     "gloss": "Kooperation zwischen Bildung und Industrie",
     "glossHash": "508afc305efb",
+    "model": "gemma4:12b"
+  },
+  "建案": {
+    "gloss": "Bauprojekt oder Immobilienprojekt",
+    "glossHash": "096928d923f9",
     "model": "gemma4:12b"
   },
   "建構函式": {
@@ -7140,6 +7155,11 @@
     "model": "gemma4:12b",
     "notes": "In Taiwan und China gebräuchlich, die Aufzeichnung beibehält die Dokumentation ohne spezifische Divergenz (Zheyu 2026-09-05 Standard): 「托幼」 wird auch in Taiwan häufig verwendet (Tagesmütter-Einrichtungen, Kinderbetreuungszentren), es gibt keine exklusive Divergenz.",
     "textHash": "9ef3db129785"
+  },
+  "扮家家酒": {
+    "gloss": "Rollenspiel, bei dem Kinder „Haus spielen“",
+    "glossHash": "d7b61f4ffc99",
+    "model": "gemma4:12b"
   },
   "扯淡": {
     "gloss": "Unsinn oderer Quatsch.",
@@ -8560,6 +8580,11 @@
     "origin": "Bezieht sich auf eine Glasoberfläche, die rau und undurchsichtig ist, die häufig für Trennwände, Fenster und andere Dekorationen verwendet wird.",
     "textHash": "8441e0b0546a"
   },
+  "毛胚屋": {
+    "gloss": "Unfertige Wohnung ohne Innenausbau",
+    "glossHash": "528c58d76bf8",
+    "model": "gemma4:12b"
+  },
   "民政局": {
     "gloss": "Standesamt",
     "glossHash": "3114a546b66d",
@@ -9735,6 +9760,11 @@
     "china_path": "In China wird ein abgeschlossenes Wohngebiet als 「小區」 bezeichnet, das normalerweise über Umzäunungen und Wachpersonal verfügt.",
     "textHash": "def1df3467be"
   },
+  "社會保險": {
+    "gloss": "Sozialversicherung (Arbeits-, Kranken- und Nationalversicherung)",
+    "glossHash": "5a067e7b734d",
+    "model": "gemma4:12b"
+  },
   "社死": {
     "gloss": "Sozialer Tod",
     "glossHash": "8e18062ea803",
@@ -10637,6 +10667,11 @@
   "考古題": {
     "gloss": "Fragen aus vergangenen Prüfungen",
     "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
+  "考研究所": {
+    "gloss": "Prüfung für die Zulassung zum Masterstudium",
+    "glossHash": "e3825e75dbca",
     "model": "gemma4:12b"
   },
   "聖克里斯多福及尼維斯": {
@@ -12400,10 +12435,7 @@
   "躺平": {
     "gloss": "Passivität: Taiwan 「擺爛 / 我就爛」, China 「躺平」",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b",
-    "notes": "Quelle: caris-events/invade (CC0)",
-    "origin": "Ein chinesischer Trendbegriff aus dem Jahr 2021, der das Aufgeben des Wettbewerbs und das Aufhören, gesellschaftliche Erwartungen anzustreben, beschreibt. Er ist das Gegenteil von „內卷“ (Involvering/Überbewettbewerb). In Taiwan entspricht dies „擺爛“ oder „我就爛“. Dieser Begriff spiegelt den passiven Widerstand der jungen Generation in China gegen die 996-Arbeitskultur wider.",
-    "textHash": "81fea4aa22a5"
+    "model": "gemma4:12b"
   },
   "車掌": {
     "gloss": "Zugbegleiter: Taiwan 「車掌」, China 「列車員」",
@@ -13619,8 +13651,8 @@
     "textHash": "42f04de42fe4"
   },
   "電鍋": {
-    "gloss": "Reiskocher",
-    "glossHash": "ce9940c00342",
+    "gloss": "Reiskocher oder elektrischer Kochtopf",
+    "glossHash": "2c978b4e3679",
     "model": "gemma4:12b"
   },
   "震央": {

@@ -251,8 +251,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "incrível / legal",
-    "glossHash": "e2dc6ff2b5a5",
+    "gloss": "Incrível, excelente ou legal",
+    "glossHash": "4a1fd9c58997",
     "model": "gemma4:12b",
     "notes": "O termo chinês 「贊」 é equivalente ao termo taiwanês 「讚」 (com o sentido de elogiar/ser excelente). Taiwan utiliza o caractere 「讚」, enquanto na China ele foi simplificado para 「赞」 e revertido para 「贊」 na versão tradicional.",
     "textHash": "156fc8ba9723"
@@ -499,13 +499,7 @@
   "channel-pathway": {
     "gloss": "canal",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b",
-    "notes": "Os taiwaneses sentem que 「溝通渠道」 é um termo usado na China. No entanto, com o aumento das interações entre as duas partes, alguns meios de comunicação em Taiwan também começaram a usar 「渠道」 em sentidos abstratos.",
-    "origin": "Taiwan usa 「管道」 (canais de comunicação, canais de vendas), enquanto a China usa 「渠道」 (canais de comunicação, canais de vendas).",
-    "taiwan_path": "O termo 「管道」 em Taiwan refere-se a rotas ou caminhos abstratos, como 「透過管道聯繫」 (entrar em contato através de canais) ou 「行銷管道」 (canais de marketing). 「渠道」 em Taiwan refere-se apenas a canais de água físicos.",
-    "china_path": "O termo 「渠道」 na China é amplamente usado em sentidos abstratos; 「銷售渠道」 (canais de vendas), 「信息渠道」 (canais de informação) e 「溝通渠道」 (canais de comunicação) são todos usos padrão.",
-    "fork_cause": "A extensão semântica do termo 「渠道」 difere entre Taiwan e a China. Taiwan mantém o significado físico, enquanto a China o utiliza amplamente para significados abstratos.",
-    "textHash": "8abb877765ac"
+    "model": "gemma4:12b"
   },
   "chu-fang-jian": {
     "gloss": "receita médica",
@@ -3178,6 +3172,11 @@
     "glossHash": "1f3072d307ce",
     "model": "gemma4:12b"
   },
+  "仲介": {
+    "gloss": "Intermediário ou corretor de imóveis",
+    "glossHash": "e78b0f195b51",
+    "model": "gemma4:12b"
+  },
   "任務欄": {
     "gloss": "barra de tarefas",
     "glossHash": "2fe13c0704f0",
@@ -3632,11 +3631,7 @@
   "優酪乳": {
     "gloss": "iogurte",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b",
-    "notes": "Ambos se referem a produtos lácteos fermentados (iogurte); em Taiwan, algumas pessoas também dizem 「優格」 (referindo-se ao estilo grego, que é mais concentrado).",
-    "taiwan_path": "Em Taiwan, o leite fermentado é chamado de 「優酪乳」, um nome localizado em Taiwan derivado do termo japonês ヨーグルト.",
-    "china_path": "Na China, o leite fermentado é chamado de 「酸奶」, que significa leite com sabor ácido.",
-    "textHash": "980428383bb4"
+    "model": "gemma4:12b"
   },
   "優養化": {
     "gloss": "eutrofização",
@@ -5082,6 +5077,11 @@
     "notes": "Fonte: caris-events/invade (CC0)",
     "origin": "Refere-se a obter dinheiro por meios legais, mas imorais; às vezes também descreve influenciadores que exploram os sentimentos dos fãs em troca de dinheiro.",
     "textHash": "f2d6e2226251"
+  },
+  "國中教育會考": {
+    "gloss": "Exame de admissão para o ensino médio",
+    "glossHash": "9c5a2d049802",
+    "model": "gemma4:12b"
   },
   "國企": {
     "gloss": "empresa estatal",
@@ -6572,6 +6572,11 @@
     "glossHash": "8295561dae1c",
     "model": "gemma4:12b"
   },
+  "廁所": {
+    "gloss": "Banheiro ou sanitário",
+    "glossHash": "88f193f1f816",
+    "model": "gemma4:12b"
+  },
   "廣告區": {
     "gloss": "área de publicidade",
     "glossHash": "571f3d603f32",
@@ -6592,9 +6597,19 @@
     "glossHash": "e6d6de0f4d6f",
     "model": "gemma4:12b"
   },
+  "延長線": {
+    "gloss": "Fio de extensão ou régua de tomadas",
+    "glossHash": "90cafe869060",
+    "model": "gemma4:12b"
+  },
   "建教合作": {
     "gloss": "cooperação entre educação e indústria",
     "glossHash": "508afc305efb",
+    "model": "gemma4:12b"
+  },
+  "建案": {
+    "gloss": "Projeto de construção ou empreendimento imobiliário",
+    "glossHash": "096928d923f9",
     "model": "gemma4:12b"
   },
   "建構函式": {
@@ -8665,6 +8680,11 @@
     "origin": "Refere-se a um tipo de material de vidro com superfície áspera e opaca, comumente usado em divisórias, janelas e outros itens de decoração.",
     "textHash": "8441e0b0546a"
   },
+  "毛胚屋": {
+    "gloss": "Apartamento sem acabamento ou construção bruta",
+    "glossHash": "528c58d76bf8",
+    "model": "gemma4:12b"
+  },
   "民政局": {
     "gloss": "escritório de registro civil",
     "glossHash": "3114a546b66d",
@@ -9849,6 +9869,11 @@
     "china_path": "Na China, áreas residenciais fechadas são chamadas de 「小區」 (xiǎoqū), geralmente possuindo muros e seguranças.",
     "textHash": "def1df3467be"
   },
+  "社會保險": {
+    "gloss": "Seguro social (previdência, saúde e seguro nacional)",
+    "glossHash": "5a067e7b734d",
+    "model": "gemma4:12b"
+  },
   "社死": {
     "gloss": "morte social (vergonha extrema)",
     "glossHash": "8e18062ea803",
@@ -10754,6 +10779,11 @@
   "考古題": {
     "gloss": "questões de exames anteriores",
     "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
+  "考研究所": {
+    "gloss": "Exame para ingresso em pós-graduação",
+    "glossHash": "e3825e75dbca",
     "model": "gemma4:12b"
   },
   "聖克里斯多福及尼維斯": {
@@ -12520,10 +12550,7 @@
   "躺平": {
     "gloss": "Não fazer nada ou desistir de competir.",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b",
-    "notes": "Fonte: caris-events/invade (CC0)",
-    "origin": "Uma gíria popular de China de 2021, que indica desistir da competição e parar de se esforçar para alcançar as expectativas da sociedade. É o antônimo de 「內卷」 (nèijuǎn). Em Taiwan, o termo correspondente é 「擺爛」 ou 「我就爛」. Este termo reflete a resistência passiva da geração jovem em China contra a cultura de trabalho 996.",
-    "textHash": "81fea4aa22a5"
+    "model": "gemma4:12b"
   },
   "車掌": {
     "gloss": "Conduzidor de trem ou funcionário ferroviário.",
@@ -13739,8 +13766,8 @@
     "textHash": "42f04de42fe4"
   },
   "電鍋": {
-    "gloss": "panela elétrica",
-    "glossHash": "ce9940c00342",
+    "gloss": "Panela elétrica para arroz",
+    "glossHash": "2c978b4e3679",
     "model": "gemma4:12b"
   },
   "震央": {

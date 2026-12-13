@@ -251,8 +251,8 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "awesome / great",
-    "glossHash": "e2dc6ff2b5a5",
+    "gloss": "Awesome, great, or amazing",
+    "glossHash": "4a1fd9c58997",
     "model": "gemma4:12b",
     "notes": "China's 「贊」 = Taiwan's 「讚」 (meaning to praise/great). Taiwan uses the character 「讚」, while China simplified it to 「赞」; it reverts to 「贊」 in Traditional Chinese.",
     "textHash": "156fc8ba9723"
@@ -481,13 +481,7 @@
   "channel-pathway": {
     "gloss": "channel",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b",
-    "notes": "Taiwanese people feel that 「溝通渠道」 (communication channels) sounds like a term used in China. However, with increasing cross-strait exchanges, some Taiwanese media outlets have also begun to use 「渠道」 in abstract contexts.",
-    "origin": "Taiwan uses 「管道」 (communication channels, sales channels), while China uses 「渠道」 (communication channels, sales channels).",
-    "taiwan_path": "In Taiwan, 「管道」 refers to abstract paths or routes, such as 「透過管道聯繫」 (contacting via channels) or 「行銷管道」 (marketing channels). 「渠道」 in Taiwan refers only to physical waterways.",
-    "china_path": "In China, 「渠道」 is widely used for abstract meanings; 「銷售渠道」 (sales channels), 「信息渠道」 (information channels), and 「溝通渠道」 (communication channels) are all standard usages.",
-    "fork_cause": "The extent of semantic expansion for the term 「渠道」 differs between Taiwan and China. Taiwan retains the physical meaning, while China uses it extensively for abstract meanings.",
-    "textHash": "8abb877765ac"
+    "model": "gemma4:12b"
   },
   "chu-fang-jian": {
     "gloss": "medical prescription",
@@ -3067,6 +3061,11 @@
     "glossHash": "1f3072d307ce",
     "model": "gemma4:12b"
   },
+  "仲介": {
+    "gloss": "Real estate agent or intermediary",
+    "glossHash": "e78b0f195b51",
+    "model": "gemma4:12b"
+  },
   "任務欄": {
     "gloss": "taskbar",
     "glossHash": "2fe13c0704f0",
@@ -3519,11 +3518,7 @@
   "優酪乳": {
     "gloss": "yogurt",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b",
-    "notes": "Both terms refer to fermented milk products (yogurt); some people in Taiwan also use 「優格」 (referring to the thicker Greek-style variety).",
-    "taiwan_path": "Taiwan refers to fermented milk as 「優酪乳」, which is a localized naming derived from the Japanese ヨーグルト.",
-    "china_path": "China refers to fermented milk as 「酸奶」, which means sour-flavored milk.",
-    "textHash": "980428383bb4"
+    "model": "gemma4:12b"
   },
   "優養化": {
     "gloss": "eutrophication",
@@ -4966,6 +4961,11 @@
     "notes": "Source: caris-events/invade (CC0)",
     "origin": "Refers to obtaining money through legal but unethical means; it is also sometimes used to describe influencers exploiting the emotions of their fans for money.",
     "textHash": "f2d6e2226251"
+  },
+  "國中教育會考": {
+    "gloss": "Junior high school entrance examination",
+    "glossHash": "9c5a2d049802",
+    "model": "gemma4:12b"
   },
   "國企": {
     "gloss": "state-owned enterprise",
@@ -6434,6 +6434,11 @@
     "glossHash": "8295561dae1c",
     "model": "gemma4:12b"
   },
+  "廁所": {
+    "gloss": "Toilet or restroom",
+    "glossHash": "88f193f1f816",
+    "model": "gemma4:12b"
+  },
   "廣告區": {
     "gloss": "advertising area",
     "glossHash": "571f3d603f32",
@@ -6454,9 +6459,19 @@
     "glossHash": "e6d6de0f4d6f",
     "model": "gemma4:12b"
   },
+  "延長線": {
+    "gloss": "Extension cord",
+    "glossHash": "90cafe869060",
+    "model": "gemma4:12b"
+  },
   "建教合作": {
     "gloss": "school-enterprise cooperation",
     "glossHash": "508afc305efb",
+    "model": "gemma4:12b"
+  },
+  "建案": {
+    "gloss": "Construction project or real estate project",
+    "glossHash": "096928d923f9",
     "model": "gemma4:12b"
   },
   "建構函式": {
@@ -8514,6 +8529,11 @@
     "origin": "Refers to a type of glass material with a rough surface and opaque appearance, commonly used for partitions, windows, and other decorations.",
     "textHash": "8441e0b0546a"
   },
+  "毛胚屋": {
+    "gloss": "Unfinished apartment or shell unit",
+    "glossHash": "528c58d76bf8",
+    "model": "gemma4:12b"
+  },
   "民政局": {
     "gloss": "household registration office",
     "glossHash": "3114a546b66d",
@@ -9695,6 +9715,11 @@
     "china_path": "China refers to gated residential areas as 「小區」 (residential compound), which typically features walls and security guards.",
     "textHash": "def1df3467be"
   },
+  "社會保險": {
+    "gloss": "Social insurance (labor, health, and national)",
+    "glossHash": "5a067e7b734d",
+    "model": "gemma4:12b"
+  },
   "社死": {
     "gloss": "social death (extremely embarrassing)",
     "glossHash": "8e18062ea803",
@@ -10591,6 +10616,11 @@
   "考古題": {
     "gloss": "past exam questions",
     "glossHash": "709330e01f58",
+    "model": "gemma4:12b"
+  },
+  "考研究所": {
+    "gloss": "Taking the graduate school entrance exam",
+    "glossHash": "e3825e75dbca",
     "model": "gemma4:12b"
   },
   "聖克里斯多福及尼維斯": {
@@ -12354,10 +12384,7 @@
   "躺平": {
     "gloss": "lie flat",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b",
-    "notes": "Source: caris-events/invade (CC0)",
-    "origin": "A 2021 Chinese buzzword used to describe giving up on competition and no longer striving to meet social expectations. It is the antonym of 「內卷」(involution). The Taiwanese equivalents are 「擺爛」 or 「我就爛」. This term reflects the passive resistance of China's younger generation toward the 996 work culture.",
-    "textHash": "81fea4aa22a5"
+    "model": "gemma4:12b"
   },
   "車掌": {
     "gloss": "train conductor",
@@ -13570,8 +13597,8 @@
     "textHash": "42f04de42fe4"
   },
   "電鍋": {
-    "gloss": "electric rice cooker",
-    "glossHash": "ce9940c00342",
+    "gloss": "Electric rice cooker",
+    "glossHash": "2c978b4e3679",
     "model": "gemma4:12b"
   },
   "震央": {
