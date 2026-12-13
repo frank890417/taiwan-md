@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T15:00:31+08:00",
-    "zhCommitHead": "ebdd494ff1",
+    "lastUpdated": "2026-12-13T15:06:35+08:00",
+    "zhCommitHead": "413b97ed09",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1279,
-        "fresh": 1210,
+        "fresh": 1211,
         "stale": 20,
         "metadata_stale": 9,
-        "missing": 40,
+        "missing": 39,
         "orphan": 0
       },
       "ru": {
@@ -7082,8 +7082,8 @@
           "sourceContentHash": "sha256:36d4c7fa9627c9d9",
           "sourceBodyHash": "sha256:a5a74f34ed409b98",
           "translatedAt": "2026-12-13T09:10:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "413b97ed",
+          "translationLastModified": "2026-12-13T15:00:32+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 27665,
@@ -71039,7 +71039,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Society/taiwanese-in-china.md",
+          "translatedFrom": "Society/台灣人在中國.md",
+          "sourceCommitSha": "f9c71970d5",
+          "sourceContentHash": "sha256:2e5c2038e2e3158f",
+          "sourceBodyHash": "sha256:c0635438c8b90856",
+          "translatedAt": "2026-12-13T09:10:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 53062,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -204229,8 +204242,8 @@
           "sourceContentHash": "sha256:4b3e1da344dfdd72",
           "sourceBodyHash": "sha256:193d31038ef7e7bf",
           "translatedAt": "2026-12-13T09:10:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "413b97ed",
+          "translationLastModified": "2026-12-13T15:00:32+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 34100,
