@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T21:32:36+08:00",
-    "zhCommitHead": "dc302eda62",
+    "lastUpdated": "2026-12-13T21:44:43+08:00",
+    "zhCommitHead": "9d8a966b5e",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1279,
-        "fresh": 1215,
+        "fresh": 1216,
         "stale": 17,
         "metadata_stale": 16,
-        "missing": 31,
+        "missing": 30,
         "orphan": 0
       },
       "ko": {
@@ -52,9 +52,9 @@
       },
       "fr": {
         "total_zh": 1279,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 18,
-        "metadata_stale": 12,
+        "metadata_stale": 11,
         "missing": 28,
         "orphan": 0
       },
@@ -84,24 +84,24 @@
       },
       "hi": {
         "total_zh": 1279,
-        "fresh": 1198,
+        "fresh": 1199,
         "stale": 32,
         "metadata_stale": 13,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1279,
-        "fresh": 1216,
+        "fresh": 1217,
         "stale": 22,
         "metadata_stale": 10,
-        "missing": 31,
+        "missing": 30,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1279,
-        "fresh": 1215,
-        "stale": 22,
+        "fresh": 1216,
+        "stale": 21,
         "metadata_stale": 9,
         "missing": 33,
         "orphan": 0
@@ -26484,7 +26484,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Economy/mercuries-fried-chicken.md",
+          "translatedFrom": "Economy/三商炸雞.md",
+          "sourceCommitSha": "b1cc16eb87",
+          "sourceContentHash": "sha256:aea1a21e6056ca8a",
+          "sourceBodyHash": "sha256:2281cf4e1a282c74",
+          "translatedAt": "2026-12-13T09:10:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 52443,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Economy/mercuries-fried-chicken.md",
@@ -37897,7 +37910,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Technology/mariana-games.md",
+          "translatedFrom": "Technology/海溝遊戲.md",
+          "sourceCommitSha": "5325266541",
+          "sourceContentHash": "sha256:d2a0612cec9f0de6",
+          "sourceBodyHash": "sha256:c8dc31624107b8e6",
+          "translatedAt": "2026-12-13T09:10:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 17195,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Technology/mariana-games.md",
@@ -105193,8 +105219,8 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T12:19:41.043568+00:00",
-          "translationLastCommit": "8ba0eeed",
-          "translationLastModified": "2026-12-04T13:27:03+08:00",
+          "translationLastCommit": "9d8a966b",
+          "translationLastModified": "2026-12-13T21:32:36+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 11915,
@@ -137268,18 +137294,18 @@
         "ru": {
           "path": "ru/People/lin-shuang-wen.md",
           "translatedFrom": "People/林爽文.md",
-          "sourceCommitSha": "35697babb9",
-          "sourceContentHash": "sha256:75540e2637099df6",
-          "sourceBodyHash": "sha256:8f50f19bc6275741",
-          "translatedAt": "2026-12-07T22:41:43.763190+00:00",
+          "sourceCommitSha": "6d4e5104a0",
+          "sourceContentHash": "sha256:d5944d4b7a8d5162",
+          "sourceBodyHash": "sha256:ec0089e022e1cf75",
+          "translatedAt": "2026-12-13T09:10:23+08:00",
           "translationLastCommit": "719cee77",
           "translationLastModified": "2026-12-08T08:32:55+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 35706,
+          "footnoteDefs": 6,
+          "bytes": 33295,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (6→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/lin-shuang-wen.md",
@@ -140230,8 +140256,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-13T09:10:06+08:00",
-          "translationLastCommit": "307ca1a4",
-          "translationLastModified": "2026-12-12T04:28:16+08:00",
+          "translationLastCommit": "9d8a966b",
+          "translationLastModified": "2026-12-13T21:32:36+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 14523,
@@ -140301,12 +140327,12 @@
           "sourceCommitSha": "22286539e8",
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
-          "translatedAt": "2026-12-12T02:14:35+08:00",
+          "translatedAt": "2026-12-13T09:10:14+08:00",
           "translationLastCommit": "f7608a03",
           "translationLastModified": "2026-12-12T06:26:58+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 13366,
+          "bytes": 14955,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -148474,7 +148500,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/ho-hsin-chun.md",
+          "translatedFrom": "People/何欣純.md",
+          "sourceCommitSha": "b6a5732629",
+          "sourceContentHash": "sha256:8dbc4fa99f8eeb68",
+          "sourceBodyHash": "sha256:553709de720034eb",
+          "translatedAt": "2026-12-13T09:10:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 31908,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -161930,8 +161969,8 @@
           "sourceContentHash": "sha256:e72c3fe832ee4079",
           "sourceBodyHash": "sha256:d277949bee5011bb",
           "translatedAt": "2026-12-13T12:35:16.249724+00:00",
-          "translationLastCommit": "85c23d33",
-          "translationLastModified": "2026-11-05T08:00:54+08:00",
+          "translationLastCommit": "9d8a966b",
+          "translationLastModified": "2026-12-13T21:32:36+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 11741,
@@ -161958,20 +161997,18 @@
         "fr": {
           "path": "fr/People/lin-yi-hsiung-democracy-advocate-tragedy-survivor.md",
           "translatedFrom": "People/林義雄.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:41769610b3ca612a",
+          "sourceCommitSha": "44ca610c3e",
+          "sourceContentHash": "sha256:e72c3fe832ee4079",
           "sourceBodyHash": "sha256:d277949bee5011bb",
-          "translatedAt": "2026-11-19T09:48:48.346284+00:00",
+          "translatedAt": "2026-12-13T13:41:21.633298+00:00",
           "translationLastCommit": "bb42467d",
           "translationLastModified": "2026-11-19T18:50:29+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 13966,
+          "bytes": 14121,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/People/lin-yi-hsiung-democracy-advocate-tragedy-survivor.md",
