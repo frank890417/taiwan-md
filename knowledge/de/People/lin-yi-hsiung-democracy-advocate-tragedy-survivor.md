@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/林義雄.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:41769610b3ca612a'
+sourceCommitSha: '44ca610c3e'
+sourceContentHash: 'sha256:e72c3fe832ee4079'
 sourceBodyHash: 'sha256:d277949bee5011bb'
-translatedAt: '2026-11-04T20:33:01.717066+00:00'
+translatedAt: '2026-12-13T13:16:35.621510+00:00'
 ---
 
 # Lin Yi-hsiung: Vom taiwanesischen Provinzabgeordneten zum moralischen Symbol der Anti-Kernkraft-Bewegung
@@ -93,5 +93,6 @@ Die Bewertung seiner Rolle ist bis heute gespalten: Seine Anhänger sehen ihn al
 
 ## Weiterführende Literatur
 
-- [Stiftung für Zi-Lin-Bildung](https://www.tzlin.org.tw/) — Offizielle Website der Bildungsorganisation, gegründet von Lin Yi-hsiung
-- [Shih Ming-te](/de/people/shih-ming-te) — Ebenfalls Angeklagter im Beautiful-Island-Vorfall, wichtige Figur der parteipolitischen Bewegung
+- [Cilin Education Foundation](https://www.tzlin.org.tw/) — Offizielle Website der von Lin Yi-hsiung gegründeten Organisation für bürgerliche Bildung.
+- [Shi Ming-teh](/de/people/shih-ming-te) — Ebenfalls Angeklagter im Formosa-Zwischenfall und eine bedeutende Persönlichkeit der Tangwai-Bewegung.
+- [Mordfall im Hause Lin](/de/history/lin-family-massacre) — Ein investigativer Artikel über die Untersuchung und die Akten zum Mord an Familienmitgliedern am 28. Februar 1980.
