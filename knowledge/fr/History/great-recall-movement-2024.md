@@ -34,10 +34,10 @@ relatedDiary: ['2026-07-16-171443-recall-workflow']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/大罷免.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:029c5b96b80df013'
-sourceBodyHash: 'sha256:695400871e5b12aa'
-translatedAt: '2026-11-02T08:04:35.794664+00:00'
+sourceCommitSha: '1320e282b2'
+sourceContentHash: 'sha256:1db55a2c28ebf482'
+sourceBodyHash: 'sha256:6b4cebae9f6d8862'
+translatedAt: '2026-12-13T15:38:07.368738+00:00'
 ---
 
 # La grande vague de révocations : l'ampleur historique des 33 cas rejetés, mesurant chaque nuance de la démocratie à Taïwan
@@ -225,25 +225,26 @@ La troisième page concerne les lois non encore révisées : les clauses relativ
 
 La quatrième page présente les interprétations extérieures. La plupart des analyses internationales se concentrent sur « l'impasse entre le gouvernement et le Parlement » : le gouvernement reste divisé avant comme après les révocations, et Templeman rappelle que « Taïwan ne peut se permettre 30 mois supplémentaires d'impasse politique »[^23]. Quant aux réactions de l'étranger, elles doivent être examinées de manière indépendante et clairement identifiées : il s'agit de prises de position de gouvernements étrangers sur les affaires intérieures de Taïwan, et non de perspectives internes taïwanaises. Le porte-parole du Bureau des affaires de Taïwan et des affaires du Fujian (Guotai Ban) a affirmé à plusieurs reprises depuis le 30 avril que la grande vague de révocations créait une « terreur verte » sur l'île[^43]. Le Ministère des Affaires continentales a réfuté ces propos le 23 juillet, soulignant que Pékin pratiquait une « ingérence publique et flagrante, sans aucun déguisement »[^44]. Une fois la dernière page de ce rapport tournée, il reste encore quelques éléments que les chiffres ne peuvent quantifier.
 
-## Le Taïwan révélé sur la pellicule
+## Un Taïwan révélé sur la pellicule
 
 Trois vagues de votes, trente-trois cas, aucun n'a été adopté.
 
-En termes de résultats électoraux, cette vague de révocations, la plus importante de l'histoire de Taïwan, est presque un échec total. Dans l'histoire constitutionnelle de Taïwan, il n'y a eu jusqu'à présent qu'un seul député révoqué avec succès : Chen Po-wei en 2021[^45]. Si l'on se base sur le nombre de personnes évincées, les limites de cet outil sont désormais clairement tracées.
+En termes de résultats électoraux, cette vague de révocations, la plus importante de l'histoire de Taïwan, est presque un échec total. Dans l'histoire constitutionnelle de Taïwan, il n'y a eu jusqu'à présent qu'un seul député révoqué avec succès : Chen Po-wei en 2021[^45]. Si l'on juge par le « nombre de personnes révoquées », les limites de cet outil sont désormais parfaitement claires.
 
-Pourtant, sur la même pellicule, d'autres choses sont apparues. Le taux de participation de 55,83 % lors de la nuit du 26 juillet constitue un nouveau record dans l'histoire des révocations. Les observations du Taiwan Lab ont révélé que, lors de leur mobilisation, les groupes de soutien à la révocation ont progressivement réalisé que le discours « protéger Taïwan contre l'influence de la Chine » (_kang zhong bao tai_) était trop éloigné des préoccupations du grand public. Ils ont donc déplacé le centre de leurs discussions vers des enjeux de la vie quotidienne tels que les subventions au logement, les soins de longue durée ou l'éducation, cherchant activement à entrer en contact avec différentes strates de la population, ce qui est inhabituel dans les campagnes électorales passées[^46]. Où iront ces citoyens, cette génération qui a appris à s'organiser et à dialoguer avec des personnes ayant des positions divergentes, une fois le mouvement terminé ? L'organisation _The Reporter_ considère encore aujourd'hui cela comme une question d'observation ouverte, personne ne pouvant figer la réponse à leur place[^47].
+Pourtant, sur la même pellicule, d'autres choses se sont révélées. Le taux de participation de 55,83 % lors de la nuit du 26 juillet constitue un nouveau record dans l'histoire des révocations. Les observations du Taiwan Lab ont révélé que, lors de la mobilisation, les comités de révocation ont progressivement réalisé que le discours « protéger Taïwan contre l'influence de la Chine » était trop éloigné des préoccupations du grand public. Ils ont alors déplacé le centre du dialogue vers des questions de la vie quotidienne telles que les aides au logement, les soins de longue durée ou l'éducation, cherchant activement à entrer en contact avec différentes strates de la population, ce qui est inhabituel dans les campagnes électorales passées[^46]. Pour cette génération de citoyens qui a appris à s'organiser et à dialoguer avec des personnes ayant des positions divergentes, le média _Reporter_ considère encore aujourd'hui leur trajectoire post-mouvement comme une question d'observation ouverte ; personne ne peut figer la réponse à leur place[^47].
 
-L'auteur de _Taiwan Insight_ a emprunté une vieille expression datant de plus de cent soixante-dix ans pour résumer ce sentiment complexe. En 1848, le président américain James K. Polk décrivait l'expansion territoriale après la guerre américano-mexicaine ainsi : « _Everyone was glad with it, but no one was proud of it_ » (Tout le monde s'en réjouissait, mais personne n'en était fier). L'auteur affirme que cette phrase s'applique tout aussi bien au Taïwan d'aujourd'hui[^48].
+L'auteur de _Taiwan Insight_ a emprunté une vieille expression datant de plus de cent soixante-dix ans pour résumer ce sentiment complexe. En 1848, le président américain James K. Polk décrivait l'expansion territoriale après la guerre américano-mexicaine ainsi : « Everyone was glad with it, but no one was proud of it » (Tout le monde s'en réjouissait, mais personne n'en était fier). L'auteur affirme que cette phrase s'applique tout aussi bien au Taïwan d'aujourd'hui[^48].
 
-Sur les écrans de dépouillement tard dans la nuit, les mots « non adopté » se sont allumés les uns après les autres. Le lendemain, les tentes des pétitionnaires ont été démontées une à une. Ce qu'il reste, c'est ce chiffre record de participation et toute une génération de bénévoles qui a appris pour la première fois comment organiser des inconnus. Ces trente-trois échecs sont le résultat de ce test. La véritable valeur du test réside dans le fait qu'il a mesuré énormément de choses en une seule fois : l'énergie de mobilisation, la hauteur des seuils requis et le coût de la polarisation. Ce qui a été mesuré est, au final, bien plus important que ce qui a été révoqué.
+Sur les écrans de dépouillement tard dans la nuit, les mots « non adopté » se sont allumés les uns après les autres. Le lendemain, les tentes des pétitionnaires ont été démontées une à une. Ce qu'il reste, c'est ce chiffre record de participation et toute une génération de bénévoles qui a appris pour la première fois comment organiser des inconnus. Les trente-trois échecs sont le résultat de ce test. La véritable valeur du test réside dans sa capacité à mesurer autant de choses simultanément : l'énergie de mobilisation, la hauteur des seuils et le coût de la polarisation. Ce qui a été mesuré est, en fin de compte, bien plus important que ce qui a été révoqué.
 
-**Lectures complémentaires** :
+**Lectures complémentaires :**
 
-- [Élections et système de partis à Taïwan](/fr/history/taiwan-elections-and-party-politics) — De l'incident de Zhongli à la tripartition des partis, l'évolution à long terme du système électoral et de la culture de vote à Taïwan
-- [Démocratisation](/fr/history/taiwan-democratization-history) — Avant que le droit de révocation ne devienne une routine constitutionnelle, le parcours de cette génération de la loi martiale vers l'élection directe
+- [Élections et politique partisane à Taïwan](/fr/history/taiwan-elections-and-party-politics) — De l'incident de Zhongli à la tripartition des partis, l'évolution à long terme du système électoral et de la culture de vote à Taïwan
+- [Démocratisation](/fr/history/taiwan-democratization-history) — Avant que le droit de révocation ne s'inscrive dans le quotidien constitutionnel, le parcours de cette génération de la loi martiale vers l'élection directe
 - [Transition démocratique à Taïwan](/fr/history/taiwan-democratization) — Comment l'autoritarisme a progressivement rendu le pouvoir au peuple
-- [Mouvements sociaux et participation citoyenne](/fr/society/social-movements-and-civic-participation) — Du mouvement du Tournesol (_Sunflower Movement_) à celui de l'Oiseau bleu (_Bluebird Movement_), la généalogie de la mobilisation des générations de rue
+- [Mouvements sociaux et participation citoyenne](/fr/society/social-movements-and-civic-participation) — Du mouvement du Tournesol au mouvement Bluebird, la généalogie de la mobilisation des générations de la rue
 - [Environnement politique et système électoral à Taïwan](/fr/society/taiwan-political-landscape-and-electoral-system) — La profondeur institutionnelle de la conception des systèmes électoraux et des seuils
+- [Système de révocation](/fr/politics/recall-system) — Du 22 février aux réformes sur le quart des voix, les fonctions exemptées de révocation et l'usage des copies de cartes d'identité : l'histoire institutionnelle du droit de révocation lui-même
 
 ## Sources des images
 
