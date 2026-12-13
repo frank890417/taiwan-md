@@ -391,3 +391,56 @@ for (const t of [...pick, extra]) {
   writeFileSync(`refined/R3-${t.id}.png`, p8);
   console.log('R3', t.id, t.bucket, t.china, '→', t.taiwan, 'png8', p8.length);
 }
+
+// R4：R3 拿掉底部花磚條（哲宇 12-14 01:29「不用硬加花磚」），底部改一行安靜的出處，版面上下重新置中
+function R4(t) {
+  const el = R3(t);
+  const kids = el.props.children.slice(0, 2); // lockup + 詞組，丟掉 strip
+  kids[1] = d(
+    {
+      position: 'absolute',
+      left: 0,
+      top: 110,
+      width: W,
+      height: H - 110 - 90,
+      flexDirection: 'column',
+      alignItems: 'center',
+      justifyContent: 'center',
+    },
+    kids[1].props.children,
+  );
+  kids.push(
+    d(
+      {
+        position: 'absolute',
+        left: 0,
+        top: H - 74,
+        width: W,
+        justifyContent: 'center',
+      },
+      [label('用語保存計畫 ・ taiwan.md/terminology', C.ink3)],
+    ),
+  );
+  return d(
+    {
+      width: W,
+      height: H,
+      background: C.paper,
+      position: 'relative',
+      fontFamily: 'Sans, SC',
+    },
+    kids,
+  );
+}
+mkdirSync('r4', { recursive: true });
+for (const t of [...pick, extra]) {
+  const svg = await satori(R4(t), { width: W, height: H, fonts });
+  const png = new Resvg(svg, { font: { loadSystemFonts: false } })
+    .render()
+    .asPng();
+  const p8 = await sharp(png)
+    .png({ palette: true, colours: 128, compressionLevel: 9 })
+    .toBuffer();
+  writeFileSync(`r4/R4-${t.id}.png`, p8);
+  console.log('R4', t.id, 'png8', p8.length);
+}
