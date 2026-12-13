@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T07:12:36+08:00",
-    "zhCommitHead": "e09144f09b",
+    "lastUpdated": "2026-12-14T07:28:03+08:00",
+    "zhCommitHead": "fdf37a8dcc",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -76,26 +76,26 @@
       },
       "pt": {
         "total_zh": 1302,
-        "fresh": 1223,
+        "fresh": 1224,
         "stale": 23,
         "metadata_stale": 9,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1302,
-        "fresh": 1203,
+        "fresh": 1204,
         "stale": 35,
         "metadata_stale": 13,
-        "missing": 51,
+        "missing": 50,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1302,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 25,
         "metadata_stale": 9,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "ru": {
@@ -128067,13 +128067,52 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/chen-chi-li.md",
+          "translatedFrom": "People/陳啟禮.md",
+          "sourceCommitSha": "030bfa189b",
+          "sourceContentHash": "sha256:7c472b2a166b2c56",
+          "sourceBodyHash": "sha256:a3fe8eaabe8c6a5b",
+          "translatedAt": "2026-12-14T01:07:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 35339,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/People/chen-chi-li.md",
+          "translatedFrom": "People/陳啟禮.md",
+          "sourceCommitSha": "030bfa189b",
+          "sourceContentHash": "sha256:7c472b2a166b2c56",
+          "sourceBodyHash": "sha256:a3fe8eaabe8c6a5b",
+          "translatedAt": "2026-12-14T01:07:56+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 74212,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/chen-chi-li.md",
+          "translatedFrom": "People/陳啟禮.md",
+          "sourceCommitSha": "030bfa189b",
+          "sourceContentHash": "sha256:7c472b2a166b2c56",
+          "sourceBodyHash": "sha256:a3fe8eaabe8c6a5b",
+          "translatedAt": "2026-12-14T01:07:58+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 46803,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -207197,8 +207236,8 @@
           "sourceContentHash": "sha256:c52e676d7dc76fa1",
           "sourceBodyHash": "sha256:c8a7d007886b7534",
           "translatedAt": "2026-12-14T01:07:54+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fdf37a8d",
+          "translationLastModified": "2026-12-14T07:12:36+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 38659,
@@ -248504,8 +248543,8 @@
           "sourceContentHash": "sha256:1637980baa911283",
           "sourceBodyHash": "sha256:9c2e3cb4b511c442",
           "translatedAt": "2026-12-14T01:07:54+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fdf37a8d",
+          "translationLastModified": "2026-12-14T07:12:36+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 37098,
