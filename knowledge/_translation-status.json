@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T12:22:10+08:00",
-    "zhCommitHead": "23bf233e1d",
+    "lastUpdated": "2026-12-13T12:32:12+08:00",
+    "zhCommitHead": "30403006d8",
     "totalZh": 1254,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1254,
-        "fresh": 1225,
+        "fresh": 1226,
         "stale": 10,
         "metadata_stale": 6,
-        "missing": 13,
+        "missing": 12,
         "orphan": 0
       },
       "vi": {
@@ -105975,7 +105975,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Politics/recall-system.md",
+          "translatedFrom": "Politics/罷免制度.md",
+          "sourceCommitSha": "be1bd7bcc2",
+          "sourceContentHash": "sha256:267489414d60086d",
+          "sourceBodyHash": "sha256:47feed58c2dbb0a9",
+          "translatedAt": "2026-12-13T09:10:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 37503,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -106678,8 +106691,8 @@
           "sourceContentHash": "sha256:33da7345fe861dcc",
           "sourceBodyHash": "sha256:dfe49c6553080825",
           "translatedAt": "2026-12-13T02:39:51.955966+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "30403006",
+          "translationLastModified": "2026-12-13T12:22:10+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 45484,
@@ -194464,8 +194477,8 @@
           "sourceContentHash": "sha256:ca581d97a73f60d8",
           "sourceBodyHash": "sha256:0664d221de689a30",
           "translatedAt": "2026-12-13T09:10:14+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "30403006",
+          "translationLastModified": "2026-12-13T12:22:10+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 34654,
