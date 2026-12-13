@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T14:14:31+08:00",
-    "zhCommitHead": "b6be935f83",
+    "lastUpdated": "2026-12-13T15:00:31+08:00",
+    "zhCommitHead": "ebdd494ff1",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1279,
-        "fresh": 1217,
+        "fresh": 1218,
         "stale": 16,
         "metadata_stale": 12,
-        "missing": 34,
+        "missing": 33,
         "orphan": 0
       },
       "ja": {
@@ -44,58 +44,58 @@
       },
       "es": {
         "total_zh": 1279,
-        "fresh": 1213,
+        "fresh": 1214,
         "stale": 23,
         "metadata_stale": 10,
-        "missing": 33,
+        "missing": 32,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1279,
-        "fresh": 1213,
+        "fresh": 1214,
         "stale": 19,
         "metadata_stale": 11,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1279,
-        "fresh": 1206,
+        "fresh": 1207,
         "stale": 25,
         "metadata_stale": 7,
-        "missing": 41,
+        "missing": 40,
         "orphan": 0
       },
       "id": {
         "total_zh": 1279,
-        "fresh": 1207,
+        "fresh": 1208,
         "stale": 22,
         "metadata_stale": 14,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1279,
-        "fresh": 1215,
+        "fresh": 1216,
         "stale": 18,
         "metadata_stale": 9,
-        "missing": 37,
+        "missing": 36,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1279,
-        "fresh": 1193,
+        "fresh": 1194,
         "stale": 28,
         "metadata_stale": 13,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1279,
-        "fresh": 1209,
+        "fresh": 1210,
         "stale": 20,
         "metadata_stale": 9,
-        "missing": 41,
+        "missing": 40,
         "orphan": 0
       },
       "ru": {
@@ -7060,10 +7060,36 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Music/accusefive.md",
+          "translatedFrom": "Music/告五人.md",
+          "sourceCommitSha": "3817e688cc",
+          "sourceContentHash": "sha256:36d4c7fa9627c9d9",
+          "sourceBodyHash": "sha256:a5a74f34ed409b98",
+          "translatedAt": "2026-12-13T09:10:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 26136,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Music/accusefive.md",
+          "translatedFrom": "Music/告五人.md",
+          "sourceCommitSha": "3817e688cc",
+          "sourceContentHash": "sha256:36d4c7fa9627c9d9",
+          "sourceBodyHash": "sha256:a5a74f34ed409b98",
+          "translatedAt": "2026-12-13T09:10:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 27665,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Music/accusefive.md",
@@ -22518,7 +22544,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Economy/sanhua-cotton.md",
+          "translatedFrom": "Economy/三花棉業.md",
+          "sourceCommitSha": "5007e86be1",
+          "sourceContentHash": "sha256:0ec65a464dbd930b",
+          "sourceBodyHash": "sha256:aa6d2c32d37b3b26",
+          "translatedAt": "2026-12-13T09:10:01+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 28071,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Economy/sanhua-cotton.md",
@@ -70987,8 +71026,8 @@
           "sourceContentHash": "sha256:2e5c2038e2e3158f",
           "sourceBodyHash": "sha256:c0635438c8b90856",
           "translatedAt": "2026-12-13T09:10:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ebdd494f",
+          "translationLastModified": "2026-12-13T14:14:32+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 37795,
@@ -106102,13 +106141,52 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Politics/recall-system.md",
+          "translatedFrom": "Politics/罷免制度.md",
+          "sourceCommitSha": "be1bd7bcc2",
+          "sourceContentHash": "sha256:267489414d60086d",
+          "sourceBodyHash": "sha256:47feed58c2dbb0a9",
+          "translatedAt": "2026-12-13T09:10:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 45346,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Politics/recall-system.md",
+          "translatedFrom": "Politics/罷免制度.md",
+          "sourceCommitSha": "be1bd7bcc2",
+          "sourceContentHash": "sha256:267489414d60086d",
+          "sourceBodyHash": "sha256:47feed58c2dbb0a9",
+          "translatedAt": "2026-12-13T09:10:14+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 30296,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Politics/recall-system.md",
+          "translatedFrom": "Politics/罷免制度.md",
+          "sourceCommitSha": "be1bd7bcc2",
+          "sourceContentHash": "sha256:267489414d60086d",
+          "sourceBodyHash": "sha256:47feed58c2dbb0a9",
+          "translatedAt": "2026-12-13T09:10:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 34334,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -106841,7 +106919,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Politics/puma-shen-wave.md",
+          "translatedFrom": "Politics/洋流.md",
+          "sourceCommitSha": "3b4352ab85",
+          "sourceContentHash": "sha256:33da7345fe861dcc",
+          "sourceBodyHash": "sha256:dfe49c6553080825",
+          "translatedAt": "2026-12-13T06:14:55.466769+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 31,
+          "bytes": 97844,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Politics/puma-shen-wave.md",
@@ -156624,8 +156715,8 @@
           "sourceContentHash": "sha256:cee2c42a4bd8f587",
           "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
           "translatedAt": "2026-12-13T09:10:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ebdd494f",
+          "translationLastModified": "2026-12-13T14:14:32+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 35993,
@@ -156637,7 +156728,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/xie-xuehong.md",
+          "translatedFrom": "People/謝雪紅.md",
+          "sourceCommitSha": "0ae316cd5c",
+          "sourceContentHash": "sha256:cee2c42a4bd8f587",
+          "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
+          "translatedAt": "2026-12-13T09:10:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 48714,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/xie-xuehong.md",
@@ -202021,8 +202125,8 @@
           "sourceContentHash": "sha256:bf115673c16a48d7",
           "sourceBodyHash": "sha256:bf822b082af3fdbb",
           "translatedAt": "2026-12-13T09:10:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ebdd494f",
+          "translationLastModified": "2026-12-13T14:14:32+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 36259,
