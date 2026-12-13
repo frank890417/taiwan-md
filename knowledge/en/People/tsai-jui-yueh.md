@@ -36,9 +36,9 @@ translatedAt: '2026-12-12T14:38:15+08:00'
 
 In 1946, on the ship that carried her home from Japan to Taiwan, 25-year-old Tsai Jui-yueh choreographed _Song of India_. In 1949, the government arrested and deported her husband, Lei Shih-yu. A few months later, Tsai herself became a political prisoner and was sent to Green Island. After her release in 1953, she reopened her dance school. She eventually found a home for it in a wooden dormitory built during the Japanese colonial era on Taipei’s Zhongshan North Road.[^1] [^2] [^3]
 
-[![The entrance of the Tsai Jui-yueh Dance Institute, photographed in 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
+![The entrance of the Tsai Jui-yueh Dance Institute, photographed in 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
-_Image 1: The entrance of the Tsai Jui-yueh Dance Institute. Photo: lienyuan lee, licensed CC BY 3.0. Original source file: [Wikimedia Commons original](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). License and file description: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Resized and converted to WebP._
+_Image 1: The entrance of the Tsai Jui-yueh Dance Institute. Photo: lienyuan lee, licensed CC BY 3.0. Original source file: [Wikimedia Commons original](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). License and file description: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Resized and converted to WebP._ [Open image](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)
 
 This is not the résumé one expects of a dancer. It never separated the stage, the prison cell, the surveillance, and the fire; it let them settle, again and again, onto the same body. The core question Tsai Jui-yueh left behind is therefore not “was she the mother of Taiwanese modern dance,” but this: **when the state can restrict a person’s movement, work, and family, can the body still keep a rhythm of its own?**
 
@@ -68,9 +68,9 @@ In 1946, not long after returning to Tainan, Tsai Jui-yueh performed at Taipingj
 
 The value of this building does not come only from who once lived in it. Archives and site documentation note that the structure was originally a Japanese-era civil-servant dormitory, built around 1925 and later extended or remodeled for the needs of dance teaching. These not-quite-consistent traces of different periods are exactly what show that the studio was never a sealed display piece, but a working space continuously adjusted by the people who used it.[^8] [^9]
 
-[![The building of the Tsai Jui-yueh Dance Institute](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
+![The building of the Tsai Jui-yueh Dance Institute](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
-_Image 2: The building of the Tsai Jui-yueh Dance Institute. Photo: Lin Kao-chih, licensed CC BY-SA 4.0. Original image: [Wikimedia Commons original](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). License and file description: Wikimedia Commons file page. Resized and converted to WebP._
+_Image 2: The building of the Tsai Jui-yueh Dance Institute. Photo: Lin Kao-chih, licensed CC BY-SA 4.0. Original image: [Wikimedia Commons original](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). License and file description: Wikimedia Commons file page. Resized and converted to WebP._ [Open image](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)
 
 [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 

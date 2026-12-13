@@ -36,9 +36,9 @@ translatedAt: '2026-11-27T03:41:31.608074+00:00'
 
 Im Jahr 1946 kehrte die damals 25-jährige Tsai Jui-yueh mit dem Schiff aus Japan nach Taiwan zurück und choreografierte während der Überfahrt „Lied Indiens“. Im Jahr 1949 wurde ihr Ehemann Lei Shih-yu von der Regierung verhaftet und ausgewiesen. Wenige Monate später wurde auch sie zur politischen Gefangenen und nach Green Island deportiert. Nach ihrer Entlassung im Jahr 1953 eröffnete sie erneut eine Tanzschule und ließ ihre Unterrichtsräume schließlich in einem japanischen Holzgebäude in der Zhongshan North Road in Taipeh nieder. [^1] [^2] [^3]
 
-[![Eingang der Tsai Jui-yueh Dance Research Institute, aufgenommen im Jahr 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
+![Eingang der Tsai Jui-yueh Dance Research Institute, aufgenommen im Jahr 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
-_Abb. 1: Eingang der Tsai Jui-yueh Dance Research Institute. Fotografie: lienyuan lee, lizenziert unter CC BY 3.0. Originalbild-URL: [Wikimedia Commons Originaldatei](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Lizenz- und Archivinformationen: [Wikimedia Commons Dateiseite](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Das Foto wurde verkleinert und in WebP umgewandelt._
+_Abb. 1: Eingang der Tsai Jui-yueh Dance Research Institute. Fotografie: lienyuan lee, lizenziert unter CC BY 3.0. Originalbild-URL: [Wikimedia Commons Originaldatei](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Lizenz- und Archivinformationen: [Wikimedia Commons Dateiseite](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Das Foto wurde verkleinert und in WebP umgewandelt._ [Bild öffnen](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)
 
 Dieser Lebensweg gleicht kaum der Biografie, die man von einer Tänzerin erwarten würde. Er trennt Bühne, Gefängniszelle, Überwachung und Brand nicht voneinander, sondern lässt sie immer wieder auf demselben Körper aufeinandertreffen. Die Kernfrage, die Tsai Jui-yueh hinterlässt, ist daher nicht „War sie die Mutter des modernen Tanzes in Taiwan?“, sondern: **Wenn der Staat die Bewegungsfreiheit, die Arbeit und die Familie eines Menschen einschränken kann, kann der Körper dann noch seinen eigenen Rhythmus bewahren?**
 
@@ -68,9 +68,9 @@ Nach ihrer Rückkehr nach Tainan im Jahr 1946 trat Tsai Jui-yueh kurz darauf in 
 
 Der Wert dieses Gebäudes ergibt sich nicht allein daraus, wer dort einst wohnte. Archivunterlagen und Standortdaten weisen darauf hin, dass das Gebäude ursprünglich als Dienstwohnung für Beamte während der japanischen Kolonialzeit errichtet wurde (etwa um 1925) und später aufgrund des Bedarfs am Tanzunterricht erweitert oder umgebaut wurde. Diese nicht ganz einheitlichen Spuren verschiedener Epochen verdeutlichen vielmehr, dass die Tanzgruppe kein konserviertes Ausstellungsstück war, sondern ein Arbeitsraum, der sich stetig an die Bedürfnisse der Nutzer anpasste. [^8] [^9]
 
-[![Äußeres des Gebäudes der Tsai Jui-yueh Dance Research Society](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
+![Äußeres des Gebäudes der Tsai Jui-yueh Dance Research Society](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
-_Bild 2: Äußeres des Gebäudes der Tsai Jui-yueh Dance Research Society. Fotografie: Lin Gao-zhi, lizenziert unter CC BY-SA 4.0. Originalbild-URL: [Wikimedia Commons Originaldatei](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Lizenz- und Archivangaben: Wikimedia Commons Dateiseite. Das Foto wurde verkleinert und in WebP umgewandelt._
+_Bild 2: Äußeres des Gebäudes der Tsai Jui-yueh Dance Research Society. Fotografie: Lin Gao-zhi, lizenziert unter CC BY-SA 4.0. Originalbild-URL: [Wikimedia Commons Originaldatei](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Lizenz- und Archivangaben: Wikimedia Commons Dateiseite. Das Foto wurde verkleinert und in WebP umgewandelt._ [Bild öffnen](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)
 
 [Wikimedia Commons Dateiseite](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 

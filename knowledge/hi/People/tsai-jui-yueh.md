@@ -30,9 +30,9 @@ translatedAt: '2026-11-27T03:35:12.094789+00:00'
 
 1946 में, 25 वर्षीय त्साई जुई-युएह जहाज से जापान से ताइवान लौटीं, जहाज पर उन्होंने "इंडिया का गीत" की रचना की। 1949 में, उनके पति लेई शिह-यु को सरकार ने गिरफ्तार कर निर्वासित कर दिया, कुछ महीने बाद वे भी राजनीतिक बंदी बनीं, ग्रीन द्वीप भेज दी गईं। 1953 में रिहाई के बाद, उन्होंने फिर से नृत्य विद्यालय खोला, अंततः ताइपे के मध्यशान उत्तर रोड पर एक जापानी शैली के लकड़ी के छात्रावास में कक्षाएं लगाईं।[^1] [^2] [^3]
 
-[![त्साई जुई-युएह नृत्य शोध संस्थान का द्वार, 2013 का फोटो](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
+![त्साई जुई-युएह नृत्य शोध संस्थान का द्वार, 2013 का फोटो](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
-_चित्र 1: त्साई जुई-युएह नृत्य शोध संस्थान का द्वार। फोटोग्राफी: lienyuan lee, लाइसेंस CC BY 3.0। मूल छवि URL: [Wikimedia Commons मूल फ़ाइल](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)। लाइसेंस और फ़ाइल विवरण: [Wikimedia Commons फ़ाइल पृष्ठ](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg)। फ़ोटो का आकार घटाकर उसे WebP में बदला गया है।_
+_चित्र 1: त्साई जुई-युएह नृत्य शोध संस्थान का द्वार। फोटोग्राफी: lienyuan lee, लाइसेंस CC BY 3.0। मूल छवि URL: [Wikimedia Commons मूल फ़ाइल](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)। लाइसेंस और फ़ाइल विवरण: [Wikimedia Commons फ़ाइल पृष्ठ](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg)। फ़ोटो का आकार घटाकर उसे WebP में बदला गया है।_ [चित्र खोलें](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)
 
 यह राह किसी नर्तक की अपेक्षित जीवनी जैसी नहीं लगती। इसने मंच, कोठरी, निगरानी और आग को अलग नहीं किया, बल्कि उन्हें बार-बार एक ही शरीर पर आरोपित होने दिया। त्साई जुई-युएह द्वारा छोड़ा गया मूल प्रश्न इसलिए नहीं है कि "क्या वह ताइवान की आधुनिक नृत्य की जननी हैं", बल्कि यह है: **जब राज्य किसी व्यक्ति की गति, काम और परिवार को सीमित कर सकता है, तो क्या शरीर अपनी लय को बचाए रख सकता है?**
 
@@ -62,9 +62,9 @@ _चित्र 1: त्साई जुई-युएह नृत्य श�
 
 इस इमारत का मूल्य केवल इससे नहीं आता कि इसमें कौन रहा करता था। अभिलेख और स्थल डेटा बताते हैं कि भवन मूल रूप से जापानी औपनिवेशिक काल का एक सिविल सेवक छात्रावास था, जिसका निर्माण लगभग 1925 के आसपास हुआ था, और बाद में नृत्य शिक्षण की जरूरतों के लिए इसमें विस्तार या पुनर्निर्माण किया गया। समय की ये पूरी तरह मेल न खाने वाली निशानियाँ, उल्टे यह दर्शाती हैं कि नृत्य स्टूडियो कोई सीलबंद प्रदर्शनी नहीं, बल्कि अपने उपयोगकर्ताओं के साथ लगातार समायोजित होने वाला एक कार्यस्थल था।[^8] [^9]
 
-[![त्साई जुई-युएह नृत्य शोध संस्थान भवन बाहरी दृश्य](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
+![त्साई जुई-युएह नृत्य शोध संस्थान भवन बाहरी दृश्य](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
-_चित्र 2: त्साई जुई-युएह नृत्य शोध संस्थान भवन का बाहरी दृश्य। फोटोग्राफी: लिन गाओ-झी, लाइसेंस CC BY-SA 4.0। मूल छवि URL: [Wikimedia Commons मूल फ़ाइल](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)। लाइसेंस और फ़ाइल विवरण: Wikimedia Commons फ़ाइल पृष्ठ। फ़ोटो का आकार घटाकर उसे WebP में बदला गया है।_
+_चित्र 2: त्साई जुई-युएह नृत्य शोध संस्थान भवन का बाहरी दृश्य। फोटोग्राफी: लिन गाओ-झी, लाइसेंस CC BY-SA 4.0। मूल छवि URL: [Wikimedia Commons मूल फ़ाइल](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)। लाइसेंस और फ़ाइल विवरण: Wikimedia Commons फ़ाइल पृष्ठ। फ़ोटो का आकार घटाकर उसे WebP में बदला गया है।_ [चित्र खोलें](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)
 
 [Wikimedia Commons फ़ाइल पृष्ठ](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 

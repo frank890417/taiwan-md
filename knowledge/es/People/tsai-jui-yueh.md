@@ -36,9 +36,9 @@ translatedAt: '2026-09-14T05:41:07+08:00'
 
 En 1946, a los 25 años, Tsai Jui-yueh regresó a Taiwán en barco desde Japón, y durante la travesía coreografió _Canción de la India_. En 1949, su esposo, el poeta Lei Shih-yu, fue arrestado por el gobierno y deportado; unos meses después, ella también se convirtió en presa política y fue enviada a la isla Verde. Tras salir de prisión en 1953, volvió a abrir una escuela de danza, que finalmente instaló en un dormitorio de madera de estilo japonés en la calle Zhongshan Norte, en Taipéi.[^1] [^2] [^3]
 
-[![Entrada del Instituto de Danza Tsai Jui-yueh, fotografiada en 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
+![Entrada del Instituto de Danza Tsai Jui-yueh, fotografiada en 2013](/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)[^12]
 
-_Figura 1: Entrada del Instituto de Danza Tsai Jui-yueh. Fotografía: lienyuan lee, bajo licencia CC BY 3.0. Enlace directo a la imagen original: [archivo original en Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Licencia y ficha del archivo: [página del archivo en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Se redujo el tamaño y se convirtió a WebP._
+_Figura 1: Entrada del Instituto de Danza Tsai Jui-yueh. Fotografía: lienyuan lee, bajo licencia CC BY 3.0. Enlace directo a la imagen original: [archivo original en Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Licencia y ficha del archivo: [página del archivo en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsai_Jui-yueh_Dance_Institute_20130925.jpg). Se redujo el tamaño y se convirtió a WebP._ [Abrir imagen](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-gate-2013.webp)
 
 Este camino no se parece al currículum que se esperaría de una bailarina. No separa el escenario, la celda, la vigilancia y el incendio, sino que los superpone una y otra vez sobre el mismo cuerpo. Por eso, la pregunta central que deja Tsai Jui-yueh no es "¿fue ella la madre de la danza moderna taiwanesa?", sino: **cuando el Estado puede limitar el movimiento, el trabajo y la familia de una persona, ¿puede el cuerpo conservar su propio ritmo?**
 
@@ -68,9 +68,9 @@ En 1946, poco después de regresar a Tainan, Tsai Jui-yueh presentó una funció
 
 El valor de este edificio no proviene solo de quién vivió allí. Los archivos y los datos del sitio indican que la construcción fue originalmente un dormitorio de funcionarios de la era de dominación japonesa, edificado alrededor de 1925, y que más tarde fue ampliado o remodelado para las necesidades de la enseñanza de danza. Estas huellas de distintas épocas, que no coinciden del todo entre sí, en realidad demuestran que el estudio de danza no es una pieza de museo sellada, sino un espacio de trabajo que se ha ido ajustando junto con quienes lo usan.[^8] [^9]
 
-[![Fachada del edificio del Instituto de Danza Tsai Jui-yueh](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
+![Fachada del edificio del Instituto de Danza Tsai Jui-yueh](/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)[^13]
 
-_Figura 2: Fachada del edificio del Instituto de Danza Tsai Jui-yueh. Fotografía: Lin Kao-chih, bajo licencia CC BY-SA 4.0. Enlace directo a la imagen original: [archivo original en Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Licencia y ficha del archivo: página del archivo en Wikimedia Commons. Se redujo el tamaño y se convirtió a WebP._
+_Figura 2: Fachada del edificio del Instituto de Danza Tsai Jui-yueh. Fotografía: Lin Kao-chih, bajo licencia CC BY-SA 4.0. Enlace directo a la imagen original: [archivo original en Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Licencia y ficha del archivo: página del archivo en Wikimedia Commons. Se redujo el tamaño y se convirtió a WebP._ [Abrir imagen](https://taiwan.md/article-images/people/tsai-jui-yueh-dance-institute-exterior.webp)
 
 [Página del archivo en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 
