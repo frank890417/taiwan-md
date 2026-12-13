@@ -33,10 +33,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/韓國瑜.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:43806fa3b9658513'
-sourceBodyHash: 'sha256:fe00573219684528'
-translatedAt: '2026-11-18T16:00:31.342285+00:00'
+sourceCommitSha: '585ff6641f'
+sourceContentHash: 'sha256:fb78ab971b25b2b5'
+sourceBodyHash: 'sha256:7ed306649a0d3c1b'
+translatedAt: '2026-12-13T09:54:20.198779+00:00'
 ---
 
 # _Han Kuo-yu_
@@ -152,39 +152,40 @@ Le 1 février, première journée d’ouverture, les partis bleu et blanc s’
 
 Le délai entre la destitution et la présidence de la Chambre : **3 ans et 8 mois**.
 
-## Conclusion : deux vies politiques
+## Épilogue : les deux vies d'un homme politique
 
-L’histoire de _Han Kuo-yu_ révèle un aspect rarement analysé : **il est le premier politicien taïwanais à connaître à la fois la destitution et la résurrection** au sein du même système constitutionnel.
+L'histoire de **Han Kuo-yu** recoupe un aspect rarement examiné de près : **il est le premier personnage politique de la démocratie taïwanaise à avoir simultanément connu la destitution et la résurrection**.
 
-Depuis la démocratisation, aucun autre ne vit une telle trajectoire : Chen Shui‑bian a été poursuivi sans jamais revenir, Lien Chan a quitté la scène après avoir perdu la présidence du parti, James Soong a connu des hauts et des bas mais n’a jamais occupé un poste constitutionnel supérieur après une destitution. _Han Kuo-yu_ reste **l’unique à avoir été destitué d’un poste de haut niveau puis à occuper le plus haut poste législatif**.
+Du mois de juin 2020, où il est révoqué, à février 2024, où il s'installe au perchoir de l'Assemblée législative, ce parcours n'a aucun précédent dans les quarante ans de démocratisation de Taïwan. **Chen Shui-bian** n'a pas rebondi après sa mise en examen ; **Lien Chan** s'est retiré dans l'ombre après avoir perdu la présidence du parti ; **James Soong** a connu maints hauts et bas à la tête du Parti du peuple d'abord (PFP) sans jamais revenir au cœur du pouvoir central. Han Kuo-yu est **le seul à avoir subi une destitution de niveau constitutionnel, puis à accéder à la plus haute charge de l'assemblée nationale**.
 
-L’enjeu ne réside pas tant dans la personne que dans **l’effet réel de la destitution**.
+La portée de ce fait ne tient pas à l'individu. Elle réside dans **l'effet réel du mécanisme de destitution**.
 
-Conçue comme la sanction ultime du peuple contre un fonctionnaire défaillant, la destitution, dans le cas de _Han Kuo-yu_, n’a éliminé qu’un poste, pas la vie politique. Les électeurs ont pu le retirer de la mairie, mais pas de la Chambre. Tant qu’une nouvelle opportunité apparaît, il peut revenir.
+Sur le papier, la destitution est la sanction ultime que le peuple inflige à un fonctionnaire défaillant. Mais l'exemple de Han Kuo-yu montre qu'elle se borne, dans les faits, à « faire perdre un poste précis », non à « mettre fin à une vie politique ». Les électeurs l'ont révoqué de la mairie de Kaohsiung ; ils ne peuvent pas le révoquer de son mandat de député, de la présidence du parti, ni d'aucune autre fonction. Il lui suffit d'attendre — tant qu'une nouvelle opportunité se présente, il peut revenir.
 
-C’est une particularité du système constitutionnel taïwanais : **un poste peut être destitué, mais le politicien n’est pas exclu à vie**. Cette règle a du sens (éviter la persécution politique, préserver le droit de choisir), mais elle comporte un coût (les politiciens déchus peuvent ressusciter).
+C'est là une particularité intéressante du système constitutionnel taïwanais : **un poste donné peut être révoqué, mais un homme politique donné n'est jamais frappé d'une interdiction à vie**. Cette particularité a sa logique (éviter la persécution politique, préserver la liberté de choix des électeurs), mais aussi son prix (un homme politique échoué peut ressurgir indéfiniment).
 
-Le retour de _Han Kuo-yu_ en février 2024 met ce coût en lumière. Quand 930 000 électeurs ont expulsé le maire de Kaohsiung, quatre ans plus tard il a juré dans l’hémicycle, occupant le poste le plus élevé du parlement. Que signifient ces 930 000 votes ?
+Le retour de Han Kuo-yu en février 2024 met ce prix au jour. Lorsque la personne que 930 000 électeurs ont chassée de l'hôtel de ville de Kaohsiung prête serment, quatre ans plus tard, à la plus haute tribune du parlement national, que signifient ces 930 000 bulletins ?
 
-Une interprétation : la démocratie ne garde pas rancune. La destitution répond à une décision ponctuelle, pas à un jugement éternel.
+Une lecture veut que la démocratie ne garde pas rancune. La destitution sanctionne une décision présente, non un destin éternel.
 
-Une autre : la destitution est, par conception, limitée. Elle garantit le droit de « changer de maire », mais pas celui de « ne jamais voir cette personne ». La démocratie est un processus, pas une émotion.
+Une autre lecture veut que la destitution soit, par conception, limitée. Elle garantit le droit de « remplacer un maire », mais non celui de « ne plus jamais revoir cette personne ». La démocratie est une procédure, non un sentiment.
 
-La vérité se situe probablement entre les deux. Et _Han Kuo-yu_ lui‑même est peut‑être le bénéficiaire le plus discret de cette faille procédurale.
+La vérité se situe sans doute entre les deux. Et Han Kuo-yu lui-même est peut-être le bénéficiaire le plus silencieux de cette faille procédurale.
 
 ---
 
 **Lectures complémentaires** :
 
-- [2026 Zheng‑Xi Meeting : dix minutes pour la rencontre des dirigeants du PCC et du KMT](/fr/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — La négociation du budget législatif d’avril 2026, présidée par _Han Kuo-yu_.
-- [Zheng Li‑wen](/fr/people/cheng-li-wun) — Deux figures majeures du KMT 2025‑2026, le président du parti et le président de la Chambre.
-- [Hsiao Bi‑khim](/fr/people/hsiao-bi-khim) — Lecture comparative : Hsiao Bi‑khim a remporté une fois à Hualien en six ans, _Han Kuo-yu_ a été destitué en 528 jours.
-- [Environnement politique taïwanais et système électoral](/fr/society/taiwan-political-landscape-and-electoral-system) — Pourquoi le système des parlementaires non élus permet‑il à des politiciens « destitués » de revenir ?
-- [Ko Wen‑je](/fr/people/ko-wen-je) — Un autre parcours du citoyen au maire, puis au candidat présidentiel, puis au centre de la tempête.
-- [Lu Hsiu‑yan](/fr/people/lu-hsiu-yan) — L’autre extrême du « Han‑liu » : maire de Taichung, élue la même année.
-- [Hsu Chiao‑hsin](/fr/people/hsu-chiao-hsin) — Principale promotrice du projet d’achat d’armes de 8 000 milliards en 2026, acteur clé des négociations de _Han Kuo-yu_.
-- [Ji Lin‑lian](/fr/people/ji-lin-lian) — Vice‑président du parti en avril 2026, a menacé d’expulser les membres « vendus au parti », ciblant directement _Han Kuo-yu_.
-- [Zeng Bo‑en](/fr/people/bernard-tseng) — Invité du « Night Show » de Bo‑en en décembre 2019, a demandé « pas de blagues sur la coupe de cheveux », le qualifiant de « l’étranger le plus familier ».
+- [2026 鄭習會：國共領導人十年再會的十分鐘](/fr/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — Lors des négociations budgétaires de l'Assemblée législative en avril 2026, présidées par Han Kuo-yu ; la rencontre Zheng-Xi et la loi spéciale budgétaire de l'Assemblée législative interviennent la même semaine
+- [鄭麗文](/fr/people/cheng-li-wun) — Les deux figures majeures du KMT en 2025-2026, l'une présidente du parti, l'autre présidente de l'Assemblée législative, représentant des écosystèmes internes distincts
+- [蕭美琴](/fr/people/hsiao-bi-khim) — Lecture en miroir : Hsiao Bi-khim a mis six ans à Hualien pour gagner une élection de députée ; Han Kuo-yu a été révoqué au bout de 528 jours à Kaohsiung. La courbe du temps démocratique prend bien des formes
+- [台灣政治環境與選舉制度](/fr/society/taiwan-political-landscape-and-electoral-system) — Pourquoi le système de députés à la proportionnelle permet-il à des « hommes politiques ayant subi une destitution » comme Han Kuo-yu de renaître ? La réponse est dans les règles électorales elles-mêmes
+- [柯文哲](/fr/people/ko-wen-je) — Autre figure passée de citoyen lambda à maire, de maire à candidat à la présidentielle, de candidat au cœur de la tourmente ; la structure « ascension fulgurante — chute brutale » est similaire
+- [韓流](/politics/韓流) — La vague politique centrée sur lui de 2018 à 2020 : slogans, « fans de Han », effets de bord et destitution
+- [盧秀燕](/fr/people/lu-hsiu-yan) — L'autre pôle de la « vague Han » de 2018, devenue maire de Taichung la même année en faisant basculer un fief bleu
+- [徐巧芯](/fr/people/hsu-chiao-hsin) — Principale promotrice de la version à 800 milliards du contentieux sur les achats d'armes en 2026, actrice clé des négociations menées par Han Kuo-yu à la présidence de l'Assemblée
+- [季麟連](/fr/people/ji-lin-lian) — Vice-présidente du KMT qui menace lors du comité central du 29 avril 2026 d'exclure quiconque « vend le parti pour sa gloire personnelle » ; la vraie cible de cette phrase est Han Kuo-yu
+- [曾博恩](/fr/people/bernard-tseng) — En décembre 2019, Han Kuo-yu participe à la troisième saison de l'émission _Boen Night Night Show_ ; sa seule exigence : « pas de blagues sur ma coiffure » ; l'animateur le qualifie de « plus familier des inconnus »
 
 ## Références
 
