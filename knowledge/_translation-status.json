@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T13:22:09+08:00",
-    "zhCommitHead": "730aa33c20",
+    "lastUpdated": "2026-12-13T13:26:44+08:00",
+    "zhCommitHead": "427c9ce61a",
     "totalZh": 1254,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1254,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 10,
         "metadata_stale": 6,
-        "missing": 12,
+        "missing": 11,
         "orphan": 0
       },
       "vi": {
@@ -105965,8 +105965,8 @@
           "sourceContentHash": "sha256:267489414d60086d",
           "sourceBodyHash": "sha256:47feed58c2dbb0a9",
           "translatedAt": "2026-12-13T09:10:08+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "427c9ce6",
+          "translationLastModified": "2026-12-13T13:22:09+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 37276,
@@ -201132,8 +201132,8 @@
           "sourceContentHash": "sha256:bf115673c16a48d7",
           "sourceBodyHash": "sha256:bf822b082af3fdbb",
           "translatedAt": "2026-12-13T09:10:08+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "427c9ce6",
+          "translationLastModified": "2026-12-13T13:22:09+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 35900,
@@ -203094,8 +203094,8 @@
           "sourceContentHash": "sha256:4b3e1da344dfdd72",
           "sourceBodyHash": "sha256:193d31038ef7e7bf",
           "translatedAt": "2026-12-13T09:10:08+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "427c9ce6",
+          "translationLastModified": "2026-12-13T13:22:09+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 35692,
@@ -203104,7 +203104,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/lin-family-massacre.md",
+          "translatedFrom": "History/林宅血案.md",
+          "sourceCommitSha": "95ac5c66af",
+          "sourceContentHash": "sha256:4b3e1da344dfdd72",
+          "sourceBodyHash": "sha256:193d31038ef7e7bf",
+          "translatedAt": "2026-12-13T09:10:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 34100,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
