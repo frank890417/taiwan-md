@@ -1,6 +1,6 @@
 ---
 title: 'Tsai Jui-yueh: From a Green Island Cell to a Dance Studio That Could Not Be Burned Away'
-description: 'Born in Tainan in 1921, Tsai Jui-yueh left for Japan at sixteen to study dance, was imprisoned in 1949 after her husband Lei Shih-yu fell to political persecution, and kept teaching dance on Zhongshan North Road after her release. What she left behind was more than a set of steps: a studio that was rescued, burned, and still rehearses today, and the standing question of how Taiwan preserves the memory of the wounded.'
+description: 'On her voyage home from Japan in 1946, Taiwanese dancer Tsai Jui-yueh choreographed Song of India. After three years as a political prisoner, she returned to teaching. Artists saved her Taipei studio from demolition in 1994. In 1999, days after the city designated it a historic site, fire gutted the building. “It was as if I had lost a daughter,” she said.'
 date: 2026-08-19
 category: 'People'
 tags:
@@ -14,7 +14,7 @@ tags:
 subcategory: '藝術與設計'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-08-28
+lastVerified: 2026-08-19
 lastHumanReview: false
 rationale:
   why_this_hook: 'Frames the artistic and political life of Tsai Jui-yueh through the contrast between the studio, the cell, and the fire.'
@@ -24,17 +24,17 @@ rationale:
 readingTime: 9
 curation: incubating
 translatedFrom: 'People/蔡瑞月.md'
-sourceCommitSha: 'c462122e6'
-sourceContentHash: 'sha256:f91b55938ef411f1'
-sourceBodyHash: 'sha256:6b90253634145c2e'
-translatedAt: '2026-08-28T19:45:00+08:00'
+sourceCommitSha: 'e7e1bb57'
+sourceContentHash: 'sha256:2a7899aa5fbe66f0'
+sourceBodyHash: 'sha256:7f9bd688d1a76989'
+translatedAt: '2026-12-12T14:38:15+08:00'
 ---
 
 # Tsai Jui-yueh: From a Green Island Cell to a Dance Studio That Could Not Be Burned Away
 
-> **30-Second Overview:** Tsai Jui-yueh left Tainan for Japan to study dance, was imprisoned during the White Terror after returning to Taiwan, and went on teaching dance on Zhongshan North Road after her release. Her dance studio survived a demolition crisis and a fire; today it is both a venue for modern dance and a living site where Taiwan keeps the memory of political persecution.
+> **30-Second Overview:** Tsai Jui-yueh left Tainan to study dance in Japan. Back in Taiwan, she was imprisoned during the White Terror. After her release, she resumed teaching dance on Zhongshan North Road. Her studio survived the threat of demolition and, later, a fire. Today, the studio serves both as a home for modern dance and as a place to remember the victims of political persecution in Taiwan.
 
-In 1946, twenty-five-year-old Tsai Jui-yueh sailed back to Taiwan from Japan and choreographed _Song of India_ on board. In 1949, her husband Lei Shih-yu was arrested by the government and deported; a few months later she too became a political prisoner and was sent to Green Island. After her release in 1953, she opened a dance school again, and finally settled her classroom in a Japanese-era wooden dormitory on Zhongshan North Road in Taipei.[^1] [^2] [^3]
+In 1946, on the ship that carried her home from Japan to Taiwan, 25-year-old Tsai Jui-yueh choreographed _Song of India_. In 1949, the government arrested and deported her husband, Lei Shih-yu. A few months later, Tsai herself became a political prisoner and was sent to Green Island. After her release in 1953, she reopened her dance school. She eventually found a home for it in a wooden dormitory built during the Japanese colonial era on Taipei’s Zhongshan North Road.[^1] [^2] [^3]
 
 ![The entrance of the Tsai Jui-yueh Dance Institute, photographed in 2013](https://upload.wikimedia.org/wikipedia/commons/3/36/Tsai_Jui-yueh_Dance_Institute_20130925.jpg)[^12]
 
@@ -70,7 +70,7 @@ The value of this building does not come only from who once lived in it. Archive
 
 ![The building of the Tsai Jui-yueh Dance Institute](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)[^13]
 
-_Image 2: The building of the Tsai Jui-yueh Dance Institute. Photo: Lin Kao-chih, licensed CC BY-SA 4.0. License and file description: Wikimedia Commons file page. Unmodified._
+_Image 2: The building of the Tsai Jui-yueh Dance Institute. Photo: Lin Kao-chih, licensed CC BY-SA 4.0. Original image: [Wikimedia Commons original](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). License and file description: Wikimedia Commons file page. Unmodified._
 
 [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
 
