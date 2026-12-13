@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T16:17:30+08:00",
-    "zhCommitHead": "b55f05a13c",
+    "lastUpdated": "2026-12-13T16:24:45+08:00",
+    "zhCommitHead": "04dd3d65e3",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -61,25 +61,25 @@
       "vi": {
         "total_zh": 1279,
         "fresh": 1208,
-        "stale": 25,
+        "stale": 26,
         "metadata_stale": 7,
-        "missing": 39,
+        "missing": 38,
         "orphan": 0
       },
       "id": {
         "total_zh": 1279,
         "fresh": 1208,
-        "stale": 22,
+        "stale": 23,
         "metadata_stale": 14,
-        "missing": 35,
+        "missing": 34,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1279,
         "fresh": 1216,
-        "stale": 18,
+        "stale": 19,
         "metadata_stale": 9,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       },
       "hi": {
@@ -7066,8 +7066,8 @@
           "sourceContentHash": "sha256:36d4c7fa9627c9d9",
           "sourceBodyHash": "sha256:a5a74f34ed409b98",
           "translatedAt": "2026-12-13T09:10:08+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "04dd3d65",
+          "translationLastModified": "2026-12-13T16:17:30+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 26136,
@@ -108344,8 +108344,8 @@
           "sourceContentHash": "sha256:ec35ec460c06d961",
           "sourceBodyHash": "sha256:743d45ab2ae95b22",
           "translatedAt": "2026-12-13T09:10:08+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "04dd3d65",
+          "translationLastModified": "2026-12-13T16:17:30+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 25857,
@@ -203287,13 +203287,58 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/taiwan-cultural-association.md",
+          "translatedFrom": "History/臺灣文化協會.md",
+          "sourceCommitSha": "00d241c752",
+          "sourceContentHash": "sha256:0e3b7d81be6ff6b7",
+          "sourceBodyHash": "sha256:fc81ea10752b3295",
+          "translatedAt": "2026-12-13T09:10:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 43427,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -1"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/taiwan-cultural-association.md",
+          "translatedFrom": "History/臺灣文化協會.md",
+          "sourceCommitSha": "00d241c752",
+          "sourceContentHash": "sha256:0e3b7d81be6ff6b7",
+          "sourceBodyHash": "sha256:fc81ea10752b3295",
+          "translatedAt": "2026-12-13T09:10:14+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 29580,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -1"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/taiwan-cultural-association.md",
+          "translatedFrom": "History/臺灣文化協會.md",
+          "sourceCommitSha": "00d241c752",
+          "sourceContentHash": "sha256:0e3b7d81be6ff6b7",
+          "sourceBodyHash": "sha256:fc81ea10752b3295",
+          "translatedAt": "2026-12-13T09:10:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 33204,
+          "armorResidue": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -1"
         },
         "hi": {
           "status": "missing"
@@ -205981,8 +206026,8 @@
           "sourceContentHash": "sha256:ec357434d2ab4833",
           "sourceBodyHash": "sha256:9729ff78cf054225",
           "translatedAt": "2026-12-13T09:10:08+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "04dd3d65",
+          "translationLastModified": "2026-12-13T16:17:30+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 25725,
