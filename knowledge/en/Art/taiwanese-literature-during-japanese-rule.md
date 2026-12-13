@@ -23,10 +23,10 @@ imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A5%E8%8C%B6%E8%A1%8C%E5%85%A7%E5%B1%95%E7%A4%BA%E7%9A%84%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1.jpg'
 translatedFrom: 'Art/日治時期文學.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:ddd002a147d6d0f3'
-sourceBodyHash: 'sha256:e76df226350c4a5f'
-translatedAt: '2026-05-24T05:06:32+08:00'
+sourceCommitSha: '3514d2e772'
+sourceContentHash: 'sha256:8550a0e96ec63328'
+sourceBodyHash: 'sha256:cdac52d716f6cddc'
+translatedAt: '2026-12-13T17:41:13+00:00'
 ---
 
 # Taiwanese Literature during Japanese Rule
@@ -51,7 +51,7 @@ Yet many more literati chose to “move inland,” returning to the mainland. Th
 
 ### Zhang Wojun: Pioneer of the New Literature Movement
 
-In 1924, an article titled “A Letter to the Youth of Taiwan” was published in Taiwan Minpao. Its author was Zhang Wojun, who had just returned to Taiwan from Beijing. The article sharply criticized Taiwan’s traditional poetry and prose as “hopelessly stale” and advocated learning from the New Literature promoted by Hu Shih and others, using vernacular Chinese for literary creation.
+In 1924, an article titled “A Letter to the Youth of Taiwan” was published in Taiwan Minpao. Its author was Zhang Wojun, who was studying in Beijing at the time. The article sharply criticized Taiwan’s traditional poetry and prose as “hopelessly stale” and advocated learning from the New Literature promoted by Hu Shih and others, using vernacular Chinese for literary creation.
 
 Zhang Wojun’s views sparked intense debate. Traditional literati represented by Lian Ya-tang firmly opposed them, arguing that vernacular writing was “shallow and tasteless” and would damage the depth of Chinese culture. The New Literature faction led by Zhang Wojun, by contrast, believed that only vernacular writing could express the thoughts and feelings of modern people and allow literature truly to reach the public.
 
@@ -160,6 +160,9 @@ Taiwanese literature of this period provided substantive accumulation for later 
 ---
 
 ## Further Reading
+
+- [Taiwan’s New Literature Movement (in Chinese)](/culture/台灣新文學運動) — The magazines, debates, and organizations that shaped the movement from 1920 to 1945, and the arguments over which language to write in
+- [Orphan of Asia (in Chinese)](/culture/亞細亞的孤兒) — Wu Zhuoliu’s Japanese-language novel, written in hiding late in the war, follows Hu Taiming as he finds himself an outsider in Taiwan, Japan, and China
 
 - [The Taiwan Travelogue](/en/art/taiwan-travelogue) — Yang Shuang-zi’s 2020 pseudo-translated novel, turning a 1938-39 journey along Taiwan’s north-south railway during Japanese rule into a story of food and power between two women; internationally recognized by both the 2024 National Book Award and the 2026 International Booker Prize
 - [Postwar Taiwanese Literature](/en/art/postwar-taiwanese-literature) — How the Japanese-period line of Lai He, Lü Heruo, and Zhang Wenhuan continued after the linguistic rupture of 1945: Yeh Shih-tao’s blank page, modernism, the nativist literature debate, and women’s awakening
