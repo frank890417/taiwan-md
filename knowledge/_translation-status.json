@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T21:54:53+08:00",
-    "zhCommitHead": "6e280cfb11",
+    "lastUpdated": "2026-12-13T21:59:34+08:00",
+    "zhCommitHead": "12382e785c",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1279,
-        "fresh": 1216,
-        "stale": 21,
+        "fresh": 1217,
+        "stale": 20,
         "metadata_stale": 9,
         "missing": 33,
         "orphan": 0
@@ -72382,18 +72382,18 @@
         "ru": {
           "path": "ru/Society/zoo-and-exhibition-animal-ethics.md",
           "translatedFrom": "Society/動物園與展演動物倫理.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:0ca0048f5fb189e0",
-          "sourceBodyHash": "sha256:2b440f6d5e5bb010",
-          "translatedAt": "2026-09-26T10:22:56+08:00",
+          "sourceCommitSha": "6d4e5104a0",
+          "sourceContentHash": "sha256:b076489bbe1ed9ab",
+          "sourceBodyHash": "sha256:22cb1d3079c57386",
+          "translatedAt": "2026-12-13T09:10:23+08:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 31349,
+          "footnoteDefs": 6,
+          "bytes": 33189,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (6→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Society/zoo-and-exhibition-animal-ethics.md",
@@ -105248,8 +105248,8 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T12:20:08.967688+00:00",
-          "translationLastCommit": "83a70ae2",
-          "translationLastModified": "2026-12-04T04:09:46+08:00",
+          "translationLastCommit": "12382e78",
+          "translationLastModified": "2026-12-13T21:54:53+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 12716,
@@ -161998,8 +161998,8 @@
           "sourceContentHash": "sha256:e72c3fe832ee4079",
           "sourceBodyHash": "sha256:d277949bee5011bb",
           "translatedAt": "2026-12-13T12:35:38.662326+00:00",
-          "translationLastCommit": "cecb51a8",
-          "translationLastModified": "2026-11-05T09:18:44+08:00",
+          "translationLastCommit": "12382e78",
+          "translationLastModified": "2026-12-13T21:54:53+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 13632,
