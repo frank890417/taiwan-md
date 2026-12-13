@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T14:09:17+08:00",
-    "zhCommitHead": "ee096da405",
+    "lastUpdated": "2026-12-13T14:14:31+08:00",
+    "zhCommitHead": "b6be935f83",
     "totalZh": 1279,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1279,
-        "fresh": 1214,
+        "fresh": 1215,
         "stale": 18,
         "metadata_stale": 9,
-        "missing": 38,
+        "missing": 37,
         "orphan": 0
       },
       "hi": {
@@ -70971,8 +70971,8 @@
           "sourceContentHash": "sha256:2e5c2038e2e3158f",
           "sourceBodyHash": "sha256:c0635438c8b90856",
           "translatedAt": "2026-12-13T05:41:31.146244+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b6be935f",
+          "translationLastModified": "2026-12-13T14:09:17+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 36299,
@@ -156608,8 +156608,8 @@
           "sourceContentHash": "sha256:cee2c42a4bd8f587",
           "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
           "translatedAt": "2026-12-13T09:10:14+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b6be935f",
+          "translationLastModified": "2026-12-13T14:09:17+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 36816,
@@ -202005,8 +202005,8 @@
           "sourceContentHash": "sha256:bf115673c16a48d7",
           "sourceBodyHash": "sha256:bf822b082af3fdbb",
           "translatedAt": "2026-12-13T09:10:14+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b6be935f",
+          "translationLastModified": "2026-12-13T14:09:17+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 36045,
@@ -202015,7 +202015,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/white-shirt-army.md",
+          "translatedFrom": "History/白衫軍.md",
+          "sourceCommitSha": "e5f896661c",
+          "sourceContentHash": "sha256:bf115673c16a48d7",
+          "sourceBodyHash": "sha256:bf822b082af3fdbb",
+          "translatedAt": "2026-12-13T09:10:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 36259,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
