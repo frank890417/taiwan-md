@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T13:37:25+08:00",
-    "zhCommitHead": "e408d36ebf",
-    "totalZh": 1254,
+    "lastUpdated": "2026-12-13T13:54:42+08:00",
+    "zhCommitHead": "06e3c143d7",
+    "totalZh": 1279,
     "activeLanguages": [
       "en",
       "ja",
@@ -19,99 +19,99 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1254,
-        "fresh": 1231,
-        "stale": 7,
-        "metadata_stale": 7,
-        "missing": 9,
+        "total_zh": 1279,
+        "fresh": 1217,
+        "stale": 16,
+        "metadata_stale": 12,
+        "missing": 34,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1254,
-        "fresh": 1222,
-        "stale": 7,
-        "metadata_stale": 10,
-        "missing": 15,
+        "total_zh": 1279,
+        "fresh": 1208,
+        "stale": 16,
+        "metadata_stale": 15,
+        "missing": 40,
         "orphan": 0
       },
       "ko": {
-        "total_zh": 1254,
-        "fresh": 1228,
-        "stale": 11,
-        "metadata_stale": 6,
-        "missing": 9,
+        "total_zh": 1279,
+        "fresh": 1214,
+        "stale": 20,
+        "metadata_stale": 11,
+        "missing": 34,
         "orphan": 0
       },
       "es": {
-        "total_zh": 1254,
-        "fresh": 1227,
-        "stale": 14,
-        "metadata_stale": 5,
-        "missing": 8,
+        "total_zh": 1279,
+        "fresh": 1213,
+        "stale": 23,
+        "metadata_stale": 10,
+        "missing": 33,
         "orphan": 0
       },
       "fr": {
-        "total_zh": 1254,
-        "fresh": 1227,
-        "stale": 10,
-        "metadata_stale": 6,
-        "missing": 11,
+        "total_zh": 1279,
+        "fresh": 1213,
+        "stale": 19,
+        "metadata_stale": 11,
+        "missing": 36,
         "orphan": 0
       },
       "vi": {
-        "total_zh": 1254,
-        "fresh": 1219,
-        "stale": 16,
-        "metadata_stale": 3,
-        "missing": 16,
+        "total_zh": 1279,
+        "fresh": 1206,
+        "stale": 25,
+        "metadata_stale": 7,
+        "missing": 41,
         "orphan": 0
       },
       "id": {
-        "total_zh": 1254,
-        "fresh": 1219,
-        "stale": 13,
-        "metadata_stale": 9,
-        "missing": 13,
+        "total_zh": 1279,
+        "fresh": 1205,
+        "stale": 22,
+        "metadata_stale": 14,
+        "missing": 38,
         "orphan": 0
       },
       "pt": {
-        "total_zh": 1254,
-        "fresh": 1228,
-        "stale": 9,
-        "metadata_stale": 4,
-        "missing": 13,
+        "total_zh": 1279,
+        "fresh": 1214,
+        "stale": 18,
+        "metadata_stale": 9,
+        "missing": 38,
         "orphan": 0
       },
       "hi": {
-        "total_zh": 1254,
-        "fresh": 1206,
-        "stale": 19,
-        "metadata_stale": 8,
-        "missing": 21,
+        "total_zh": 1279,
+        "fresh": 1193,
+        "stale": 28,
+        "metadata_stale": 13,
+        "missing": 45,
         "orphan": 0
       },
       "ar": {
-        "total_zh": 1254,
-        "fresh": 1222,
-        "stale": 11,
-        "metadata_stale": 4,
-        "missing": 17,
+        "total_zh": 1279,
+        "fresh": 1209,
+        "stale": 20,
+        "metadata_stale": 9,
+        "missing": 41,
         "orphan": 0
       },
       "ru": {
-        "total_zh": 1254,
-        "fresh": 1223,
-        "stale": 10,
-        "metadata_stale": 4,
-        "missing": 17,
+        "total_zh": 1279,
+        "fresh": 1210,
+        "stale": 19,
+        "metadata_stale": 8,
+        "missing": 42,
         "orphan": 0
       },
       "de": {
-        "total_zh": 1254,
-        "fresh": 1177,
-        "stale": 31,
-        "metadata_stale": 37,
-        "missing": 9,
+        "total_zh": 1279,
+        "fresh": 1166,
+        "stale": 38,
+        "metadata_stale": 41,
+        "missing": 34,
         "orphan": 0
       }
     },
@@ -42437,10 +42437,10 @@
     },
     "Art/日治時期文學.md": {
       "zh": {
-        "lastCommit": "5b88d3fb",
-        "lastModified": "2026-12-08T20:49:24+08:00",
-        "contentHash": "sha256:ddd002a147d6d0f3",
-        "bodyHash": "sha256:e76df226350c4a5f"
+        "lastCommit": "3514d2e7",
+        "lastModified": "2026-12-13T11:36:28+08:00",
+        "contentHash": "sha256:8550a0e96ec63328",
+        "bodyHash": "sha256:cdac52d716f6cddc"
       },
       "translations": {
         "en": {
@@ -42456,8 +42456,10 @@
           "footnoteDefs": 6,
           "bytes": 20569,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -1"
         },
         "ja": {
           "path": "ja/Art/taiwanese-literature-during-japanese-rule.md",
@@ -42472,8 +42474,10 @@
           "footnoteDefs": 6,
           "bytes": 20639,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -1"
         },
         "ko": {
           "path": "ko/Art/taiwanese-literature-during-japanese-rule.md",
@@ -42488,8 +42492,10 @@
           "footnoteDefs": 6,
           "bytes": 20196,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -1"
         },
         "es": {
           "path": "es/Art/taiwanese-literature-during-japanese-rule.md",
@@ -42504,8 +42510,10 @@
           "footnoteDefs": 6,
           "bytes": 22947,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -1"
         },
         "fr": {
           "path": "fr/Art/taiwanese-literature-during-japanese-rule.md",
@@ -42520,8 +42528,10 @@
           "footnoteDefs": 6,
           "bytes": 23259,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -1"
         },
         "vi": {
           "path": "vi/Art/taiwanese-literature-during-japanese-rule.md",
@@ -42536,8 +42546,10 @@
           "footnoteDefs": 6,
           "bytes": 26373,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -1"
         },
         "id": {
           "path": "id/Art/taiwanese-literature-during-japanese-rule.md",
@@ -42552,8 +42564,10 @@
           "footnoteDefs": 6,
           "bytes": 20096,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -1"
         },
         "pt": {
           "path": "pt/Art/taiwanese-literature-during-japanese-rule.md",
@@ -42568,8 +42582,10 @@
           "footnoteDefs": 6,
           "bytes": 22051,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -1"
         },
         "hi": {
           "path": "hi/Art/taiwanese-literature-during-japanese-rule.md",
@@ -42584,8 +42600,10 @@
           "footnoteDefs": 6,
           "bytes": 45752,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -1"
         },
         "ar": {
           "path": "ar/Art/taiwanese-literature-during-japanese-rule.md",
@@ -42600,8 +42618,10 @@
           "footnoteDefs": 6,
           "bytes": 26631,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -1"
         },
         "ru": {
           "path": "ru/Art/taiwanese-literature-during-japanese-rule.md",
@@ -42616,8 +42636,10 @@
           "footnoteDefs": 6,
           "bytes": 35801,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -1"
         },
         "de": {
           "path": "de/Art/taiwanese-literature-during-japanese-rule.md",
@@ -42632,8 +42654,10 @@
           "footnoteDefs": 6,
           "bytes": 22721,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -1"
         }
       }
     },
@@ -48471,9 +48495,9 @@
     },
     "Art/台灣文學史.md": {
       "zh": {
-        "lastCommit": "b1a5fea0",
-        "lastModified": "2026-11-17T08:06:27+08:00",
-        "contentHash": "sha256:894f1af0d29b3b98",
+        "lastCommit": "bc7732be",
+        "lastModified": "2026-12-13T11:36:35+08:00",
+        "contentHash": "sha256:db5be520a5e05dc7",
         "bodyHash": "sha256:b3ce615995198c0c"
       },
       "translations": {
@@ -48490,8 +48514,10 @@
           "footnoteDefs": 0,
           "bytes": 20984,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ja": {
           "path": "ja/Art/history-of-taiwanese-literature.md",
@@ -48506,8 +48532,10 @@
           "footnoteDefs": 0,
           "bytes": 23611,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ko": {
           "path": "ko/Art/history-of-taiwanese-literature.md",
@@ -48522,8 +48550,10 @@
           "footnoteDefs": 0,
           "bytes": 22110,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "es": {
           "path": "es/Art/history-of-taiwanese-literature.md",
@@ -48538,8 +48568,10 @@
           "footnoteDefs": 0,
           "bytes": 24645,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "fr": {
           "path": "fr/Art/history-of-taiwanese-literature.md",
@@ -48554,8 +48586,10 @@
           "footnoteDefs": 0,
           "bytes": 25731,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "vi": {
           "path": "vi/Art/history-of-taiwanese-literature.md",
@@ -48570,8 +48604,10 @@
           "footnoteDefs": 0,
           "bytes": 30133,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "id": {
           "path": "id/Art/history-of-taiwanese-literature.md",
@@ -48586,8 +48622,10 @@
           "footnoteDefs": 0,
           "bytes": 22799,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "pt": {
           "path": "pt/Art/history-of-taiwanese-literature.md",
@@ -48602,8 +48640,10 @@
           "footnoteDefs": 0,
           "bytes": 24626,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "hi": {
           "path": "hi/Art/history-of-taiwanese-literature.md",
@@ -48618,8 +48658,10 @@
           "footnoteDefs": 0,
           "bytes": 44448,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ar": {
           "path": "ar/Art/history-of-taiwanese-literature.md",
@@ -48634,8 +48676,10 @@
           "footnoteDefs": 0,
           "bytes": 30568,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ru": {
           "path": "ru/Art/history-of-taiwanese-literature.md",
@@ -48650,8 +48694,10 @@
           "footnoteDefs": 0,
           "bytes": 38117,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "de": {
           "path": "de/Art/history-of-taiwanese-literature.md",
@@ -48666,8 +48712,10 @@
           "footnoteDefs": 0,
           "bytes": 25363,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         }
       }
     },
@@ -94814,10 +94862,10 @@
     },
     "About/看見台灣引言集.md": {
       "zh": {
-        "lastCommit": "890c5095",
-        "lastModified": "2026-10-15T02:09:04+08:00",
-        "contentHash": "sha256:4cbaa3c9a8d422dd",
-        "bodyHash": "sha256:0d8842cfba541dc2"
+        "lastCommit": "87af801a",
+        "lastModified": "2026-12-13T12:16:56+08:00",
+        "contentHash": "sha256:40b873b8795d62ec",
+        "bodyHash": "sha256:fa88e746c0d0d0a8"
       },
       "translations": {
         "en": {
@@ -94833,8 +94881,10 @@
           "footnoteDefs": 5,
           "bytes": 12300,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ja": {
           "path": "ja/About/seeing-taiwan-quotes.md",
@@ -94849,8 +94899,10 @@
           "footnoteDefs": 5,
           "bytes": 13697,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ko": {
           "path": "ko/About/seeing-taiwan-quotes.md",
@@ -94865,8 +94917,10 @@
           "footnoteDefs": 5,
           "bytes": 12827,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "es": {
           "path": "es/About/seeing-taiwan-quotes.md",
@@ -94881,8 +94935,10 @@
           "footnoteDefs": 5,
           "bytes": 14545,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "fr": {
           "path": "fr/About/seeing-taiwan-quotes.md",
@@ -94897,8 +94953,10 @@
           "footnoteDefs": 5,
           "bytes": 14521,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "vi": {
           "path": "vi/About/seeing-taiwan-quotes.md",
@@ -94913,8 +94971,10 @@
           "footnoteDefs": 5,
           "bytes": 16698,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "id": {
           "path": "id/About/seeing-taiwan-quotes.md",
@@ -94929,8 +94989,10 @@
           "footnoteDefs": 5,
           "bytes": 12729,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "pt": {
           "path": "pt/About/seeing-taiwan-quotes.md",
@@ -94945,8 +95007,10 @@
           "footnoteDefs": 5,
           "bytes": 13612,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "hi": {
           "path": "hi/About/seeing-taiwan-quotes.md",
@@ -94961,8 +95025,10 @@
           "footnoteDefs": 5,
           "bytes": 28070,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ar": {
           "path": "ar/About/seeing-taiwan-quotes.md",
@@ -94977,8 +95043,10 @@
           "footnoteDefs": 5,
           "bytes": 17576,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ru": {
           "path": "ru/About/seeing-taiwan-quotes.md",
@@ -94993,8 +95061,10 @@
           "footnoteDefs": 5,
           "bytes": 21304,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "de": {
           "path": "de/About/seeing-taiwan-quotes.md",
@@ -95009,8 +95079,10 @@
           "footnoteDefs": 5,
           "bytes": 14411,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         }
       }
     },
@@ -106765,8 +106837,8 @@
           "sourceContentHash": "sha256:33da7345fe861dcc",
           "sourceBodyHash": "sha256:dfe49c6553080825",
           "translatedAt": "2026-12-13T03:53:36.347529+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "867cd55e",
+          "translationLastModified": "2026-12-13T13:37:25+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 65013,
@@ -136684,10 +136756,10 @@
     },
     "People/莫那·魯道.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:e9fda10d17c79506",
-        "bodyHash": "sha256:cd0efff98eed1fd7"
+        "lastCommit": "e0ccd487",
+        "lastModified": "2026-12-13T12:17:09+08:00",
+        "contentHash": "sha256:cfdb67e4f6d79e4c",
+        "bodyHash": "sha256:f6cbd03eced491a2"
       },
       "translations": {
         "en": {
@@ -136703,8 +136775,10 @@
           "footnoteDefs": 74,
           "bytes": 76538,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ja": {
           "path": "ja/People/mona-rudao.md",
@@ -136719,8 +136793,10 @@
           "footnoteDefs": 74,
           "bytes": 85959,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ko": {
           "path": "ko/People/mona-rudao.md",
@@ -136735,8 +136811,10 @@
           "footnoteDefs": 74,
           "bytes": 78788,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
           "path": "es/People/mona-rudao.md",
@@ -136751,8 +136829,10 @@
           "footnoteDefs": 74,
           "bytes": 84789,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "path": "fr/People/mona-rudao.md",
@@ -136767,8 +136847,10 @@
           "footnoteDefs": 74,
           "bytes": 88860,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "vi": {
           "path": "vi/People/mona-rudao.md",
@@ -136783,8 +136865,10 @@
           "footnoteDefs": 74,
           "bytes": 102841,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "id": {
           "path": "id/People/mona-rudao.md",
@@ -136799,8 +136883,10 @@
           "footnoteDefs": 74,
           "bytes": 85365,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "pt": {
           "path": "pt/People/mona-rudao.md",
@@ -136815,8 +136901,10 @@
           "footnoteDefs": 74,
           "bytes": 85228,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "hi": {
           "path": "hi/People/mona-rudao.md",
@@ -136831,8 +136919,10 @@
           "footnoteDefs": 74,
           "bytes": 171157,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ar": {
           "path": "ar/People/mona-rudao.md",
@@ -136847,8 +136937,10 @@
           "footnoteDefs": 74,
           "bytes": 107765,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ru": {
           "path": "ru/People/mona-rudao.md",
@@ -136863,8 +136955,10 @@
           "footnoteDefs": 74,
           "bytes": 123005,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "de": {
           "path": "de/People/mona-rudao.md",
@@ -136881,8 +136975,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -1"
+          "commitsBehind": 3,
+          "diffSummary": "+5 -1"
         }
       }
     },
@@ -138306,10 +138400,10 @@
     },
     "People/魏德聖.md": {
       "zh": {
-        "lastCommit": "c7e3d69a",
-        "lastModified": "2026-11-26T14:25:35+08:00",
-        "contentHash": "sha256:c53d9ecd803bd8cd",
-        "bodyHash": "sha256:9fd756dd61905363"
+        "lastCommit": "e68f61c1",
+        "lastModified": "2026-12-13T12:17:06+08:00",
+        "contentHash": "sha256:b9fcebae450b7cc6",
+        "bodyHash": "sha256:8e85b124b5c4181a"
       },
       "translations": {
         "en": {
@@ -138325,8 +138419,10 @@
           "footnoteDefs": 6,
           "bytes": 12652,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -138341,8 +138437,10 @@
           "footnoteDefs": 6,
           "bytes": 14216,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -138357,8 +138455,10 @@
           "footnoteDefs": 6,
           "bytes": 13299,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -138373,8 +138473,10 @@
           "footnoteDefs": 6,
           "bytes": 14625,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -138389,8 +138491,10 @@
           "footnoteDefs": 6,
           "bytes": 14617,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -138405,8 +138509,10 @@
           "footnoteDefs": 6,
           "bytes": 16464,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -138421,8 +138527,10 @@
           "footnoteDefs": 6,
           "bytes": 12789,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -138437,8 +138545,10 @@
           "footnoteDefs": 6,
           "bytes": 13456,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -138453,8 +138563,10 @@
           "footnoteDefs": 6,
           "bytes": 28441,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -138469,8 +138581,10 @@
           "footnoteDefs": 6,
           "bytes": 16431,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -138485,8 +138599,10 @@
           "footnoteDefs": 6,
           "bytes": 21127,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -138501,10 +138617,10 @@
           "footnoteDefs": 6,
           "bytes": 12922,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 2,
+          "diffSummary": "+2 -2"
         }
       }
     },
@@ -147052,9 +147168,9 @@
     },
     "People/賴和.md": {
       "zh": {
-        "lastCommit": "5b88d3fb",
-        "lastModified": "2026-12-08T20:49:24+08:00",
-        "contentHash": "sha256:3c703a9a3c1bb21e",
+        "lastCommit": "43bbc8d0",
+        "lastModified": "2026-12-13T11:36:23+08:00",
+        "contentHash": "sha256:32068e9af2da13dc",
         "bodyHash": "sha256:12da8a5e75f1d767"
       },
       "translations": {
@@ -147071,8 +147187,10 @@
           "footnoteDefs": 17,
           "bytes": 13864,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -0"
         },
         "ja": {
           "path": "ja/People/lai-ho-father-of-taiwanese-literature.md",
@@ -147087,8 +147205,10 @@
           "footnoteDefs": 17,
           "bytes": 14253,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -0"
         },
         "ko": {
           "path": "ko/People/lai-ho-father-of-taiwanese-literature.md",
@@ -147103,8 +147223,10 @@
           "footnoteDefs": 17,
           "bytes": 13917,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -0"
         },
         "es": {
           "path": "es/People/lai-ho-father-of-taiwanese-literature.md",
@@ -147119,8 +147241,10 @@
           "footnoteDefs": 17,
           "bytes": 14916,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -0"
         },
         "fr": {
           "path": "fr/People/lai-ho-father-of-taiwanese-literature.md",
@@ -147135,8 +147259,10 @@
           "footnoteDefs": 17,
           "bytes": 15155,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -0"
         },
         "vi": {
           "path": "vi/People/lai-ho-father-of-taiwanese-literature.md",
@@ -147151,8 +147277,10 @@
           "footnoteDefs": 17,
           "bytes": 17544,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -0"
         },
         "id": {
           "path": "id/People/lai-ho-father-of-taiwanese-literature.md",
@@ -147167,8 +147295,10 @@
           "footnoteDefs": 17,
           "bytes": 13437,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -0"
         },
         "pt": {
           "path": "pt/People/lai-ho-father-of-taiwanese-literature.md",
@@ -147183,8 +147313,10 @@
           "footnoteDefs": 17,
           "bytes": 14434,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -0"
         },
         "hi": {
           "path": "hi/People/lai-ho-father-of-taiwanese-literature.md",
@@ -147199,8 +147331,10 @@
           "footnoteDefs": 17,
           "bytes": 28294,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -0"
         },
         "ar": {
           "path": "ar/People/lai-ho-father-of-taiwanese-literature.md",
@@ -147215,8 +147349,10 @@
           "footnoteDefs": 17,
           "bytes": 18530,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -0"
         },
         "ru": {
           "path": "ru/People/lai-ho-father-of-taiwanese-literature.md",
@@ -147231,8 +147367,10 @@
           "footnoteDefs": 17,
           "bytes": 22025,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -0"
         },
         "de": {
           "path": "de/People/lai-ho-father-of-taiwanese-literature.md",
@@ -147247,8 +147385,10 @@
           "footnoteDefs": 17,
           "bytes": 12537,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -0"
         }
       }
     },
@@ -148844,10 +148984,10 @@
     },
     "People/蔣渭水.md": {
       "zh": {
-        "lastCommit": "5b88d3fb",
-        "lastModified": "2026-12-08T20:49:24+08:00",
-        "contentHash": "sha256:01b765cf1533e92c",
-        "bodyHash": "sha256:70dc8164d3983fc6"
+        "lastCommit": "c113a268",
+        "lastModified": "2026-12-13T11:35:45+08:00",
+        "contentHash": "sha256:fe4a27768208a776",
+        "bodyHash": "sha256:27acf02a18588fce"
       },
       "translations": {
         "en": {
@@ -148863,8 +149003,10 @@
           "footnoteDefs": 13,
           "bytes": 12367,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -2"
         },
         "ja": {
           "path": "ja/People/chiang-wei-shui.md",
@@ -148879,8 +149021,10 @@
           "footnoteDefs": 13,
           "bytes": 12441,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -2"
         },
         "ko": {
           "path": "ko/People/chiang-wei-shui.md",
@@ -148895,8 +149039,10 @@
           "footnoteDefs": 13,
           "bytes": 11711,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -2"
         },
         "es": {
           "path": "es/People/chiang-wei-shui.md",
@@ -148911,8 +149057,10 @@
           "footnoteDefs": 13,
           "bytes": 13182,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -2"
         },
         "fr": {
           "path": "fr/People/chiang-wei-shui.md",
@@ -148927,8 +149075,10 @@
           "footnoteDefs": 13,
           "bytes": 13190,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -2"
         },
         "vi": {
           "path": "vi/People/chiang-wei-shui.md",
@@ -148943,8 +149093,10 @@
           "footnoteDefs": 13,
           "bytes": 15027,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -2"
         },
         "id": {
           "path": "id/People/chiang-wei-shui.md",
@@ -148959,8 +149111,10 @@
           "footnoteDefs": 13,
           "bytes": 12199,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -2"
         },
         "pt": {
           "path": "pt/People/chiang-wei-shui.md",
@@ -148975,8 +149129,10 @@
           "footnoteDefs": 13,
           "bytes": 12664,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -2"
         },
         "hi": {
           "path": "hi/People/chiang-wei-shui.md",
@@ -148991,8 +149147,10 @@
           "footnoteDefs": 13,
           "bytes": 26096,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -2"
         },
         "ar": {
           "path": "ar/People/chiang-wei-shui.md",
@@ -149007,8 +149165,10 @@
           "footnoteDefs": 13,
           "bytes": 16510,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -2"
         },
         "ru": {
           "path": "ru/People/chiang-wei-shui.md",
@@ -149023,8 +149183,10 @@
           "footnoteDefs": 13,
           "bytes": 19720,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -2"
         },
         "de": {
           "path": "de/People/chiang-wei-shui.md",
@@ -149039,8 +149201,10 @@
           "footnoteDefs": 13,
           "bytes": 13306,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -2"
         }
       }
     },
@@ -152486,10 +152650,10 @@
     },
     "People/齊柏林.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:efe5b480b7638fd0",
-        "bodyHash": "sha256:5b8e0366beca56d2"
+        "lastCommit": "d399baf4",
+        "lastModified": "2026-12-13T12:17:04+08:00",
+        "contentHash": "sha256:1341b7115d5589e3",
+        "bodyHash": "sha256:bd0e132f8badc4aa"
       },
       "translations": {
         "en": {
@@ -152505,8 +152669,10 @@
           "footnoteDefs": 41,
           "bytes": 62945,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ja": {
           "path": "ja/People/chi-po-lin.md",
@@ -152521,8 +152687,10 @@
           "footnoteDefs": 41,
           "bytes": 69609,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ko": {
           "path": "ko/People/chi-po-lin.md",
@@ -152537,8 +152705,10 @@
           "footnoteDefs": 41,
           "bytes": 65725,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
           "path": "es/People/chi-po-lin.md",
@@ -152553,8 +152723,10 @@
           "footnoteDefs": 41,
           "bytes": 69174,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "path": "fr/People/chi-po-lin.md",
@@ -152569,8 +152741,10 @@
           "footnoteDefs": 41,
           "bytes": 72234,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "vi": {
           "path": "vi/People/chi-po-lin.md",
@@ -152585,8 +152759,10 @@
           "footnoteDefs": 41,
           "bytes": 81340,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "id": {
           "path": "id/People/chi-po-lin.md",
@@ -152601,8 +152777,10 @@
           "footnoteDefs": 41,
           "bytes": 67380,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "pt": {
           "path": "pt/People/chi-po-lin.md",
@@ -152617,8 +152795,10 @@
           "footnoteDefs": 41,
           "bytes": 67223,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "hi": {
           "path": "hi/People/chi-po-lin.md",
@@ -152633,8 +152813,10 @@
           "footnoteDefs": 41,
           "bytes": 140031,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ar": {
           "path": "ar/People/chi-po-lin.md",
@@ -152649,8 +152831,10 @@
           "footnoteDefs": 41,
           "bytes": 90048,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ru": {
           "path": "ru/People/chi-po-lin.md",
@@ -152665,8 +152849,10 @@
           "footnoteDefs": 41,
           "bytes": 105698,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "de": {
           "path": "de/People/chi-po-lin.md",
@@ -189296,6 +189482,52 @@
         }
       }
     },
+    "History/喚醒台灣人的靈魂.md": {
+      "zh": {
+        "lastCommit": "fd1a14ac",
+        "lastModified": "2026-12-13T11:41:46+08:00",
+        "contentHash": "sha256:0367d27af918e31f",
+        "bodyHash": "sha256:064b95417ccd7113"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "History/源興牛與牛肉湯的歷史.md": {
       "zh": {
         "lastCommit": "22286539",
@@ -190710,6 +190942,52 @@
         }
       }
     },
+    "History/臺北大空襲.md": {
+      "zh": {
+        "lastCommit": "a4afdff4",
+        "lastModified": "2026-12-13T12:28:46+08:00",
+        "contentHash": "sha256:b957b5926300d4c5",
+        "bodyHash": "sha256:733a16949412b568"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "History/1935新竹臺中地震.md": {
       "zh": {
         "lastCommit": "13c7fbcd",
@@ -190909,6 +191187,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "History/陳文成事件.md": {
+      "zh": {
+        "lastCommit": "66c13613",
+        "lastModified": "2026-12-13T11:49:00+08:00",
+        "contentHash": "sha256:a3244aa590957bf2",
+        "bodyHash": "sha256:dafa85d23f1f25ff"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -192326,6 +192650,52 @@
         }
       }
     },
+    "History/二林事件.md": {
+      "zh": {
+        "lastCommit": "4674dc64",
+        "lastModified": "2026-12-13T12:23:55+08:00",
+        "contentHash": "sha256:1300273702db0652",
+        "bodyHash": "sha256:242bdd18cceb41e6"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "History/湖口營區與勝利路記憶.md": {
       "zh": {
         "lastCommit": "69b3afd9",
@@ -192613,7 +192983,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/dongfan-ji.md",
+          "translatedFrom": "History/東番記.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:336e60e3e9cd81ac",
+          "sourceBodyHash": "sha256:1bbe020d316bf1ff",
+          "translatedAt": "2026-12-13T09:10:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 67594,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -192825,6 +193208,190 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "History/紅衫軍與扁案.md": {
+      "zh": {
+        "lastCommit": "768bb398",
+        "lastModified": "2026-12-13T11:49:07+08:00",
+        "contentHash": "sha256:c4fdaa2d18f3ff36",
+        "bodyHash": "sha256:07db5244dc971700"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
+    "History/國語家庭.md": {
+      "zh": {
+        "lastCommit": "77532a7c",
+        "lastModified": "2026-12-13T12:32:30+08:00",
+        "contentHash": "sha256:ea77b0e4b561dd8a",
+        "bodyHash": "sha256:6840d03902d237e0"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
+    "History/第一輛蒸汽火車.md": {
+      "zh": {
+        "lastCommit": "d99c8156",
+        "lastModified": "2026-12-13T12:28:48+08:00",
+        "contentHash": "sha256:8087c0af2c269262",
+        "bodyHash": "sha256:048e640de7172daf"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
+    "History/馬關條約.md": {
+      "zh": {
+        "lastCommit": "e3a1c67a",
+        "lastModified": "2026-12-13T12:04:23+08:00",
+        "contentHash": "sha256:a69c852978403b55",
+        "bodyHash": "sha256:a00b9304ffb72c61"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -193431,6 +193998,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "History/番界與原住民.md": {
+      "zh": {
+        "lastCommit": "fd63d7b3",
+        "lastModified": "2026-12-13T12:04:21+08:00",
+        "contentHash": "sha256:d152870df30cd404",
+        "bodyHash": "sha256:0180ee7f0c9030c7"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -194577,8 +195190,8 @@
           "sourceContentHash": "sha256:ca581d97a73f60d8",
           "sourceBodyHash": "sha256:0664d221de689a30",
           "translatedAt": "2026-12-13T09:10:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "867cd55e",
+          "translationLastModified": "2026-12-13T13:37:25+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 47164,
@@ -195430,9 +196043,9 @@
     },
     "History/牡丹社事件.md": {
       "zh": {
-        "lastCommit": "f2e88253",
-        "lastModified": "2026-12-12T20:45:06+08:00",
-        "contentHash": "sha256:977021b4202a6bc2",
+        "lastCommit": "a2fcf4fb",
+        "lastModified": "2026-12-13T11:36:58+08:00",
+        "contentHash": "sha256:719a886d81b18943",
         "bodyHash": "sha256:1e71abc48690e198"
       },
       "translations": {
@@ -195449,8 +196062,10 @@
           "footnoteDefs": 10,
           "bytes": 11780,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ja": {
           "path": "ja/History/mudan-incident.md",
@@ -195465,8 +196080,10 @@
           "footnoteDefs": 10,
           "bytes": 13124,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ko": {
           "path": "ko/History/mudan-incident.md",
@@ -195481,8 +196098,10 @@
           "footnoteDefs": 10,
           "bytes": 12427,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
           "path": "es/History/mudan-incident.md",
@@ -195497,8 +196116,10 @@
           "footnoteDefs": 10,
           "bytes": 13906,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "path": "fr/History/mudan-incident.md",
@@ -195513,8 +196134,10 @@
           "footnoteDefs": 10,
           "bytes": 13653,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "vi": {
           "path": "vi/History/mudan-incident.md",
@@ -195531,8 +196154,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -5"
+          "commitsBehind": 2,
+          "diffSummary": "+3 -5"
         },
         "id": {
           "path": "id/History/mudan-incident.md",
@@ -195547,8 +196170,10 @@
           "footnoteDefs": 10,
           "bytes": 12315,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "pt": {
           "path": "pt/History/mudan-incident.md",
@@ -195563,8 +196188,10 @@
           "footnoteDefs": 10,
           "bytes": 13245,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "hi": {
           "path": "hi/History/mudan-incident.md",
@@ -195579,8 +196206,10 @@
           "footnoteDefs": 10,
           "bytes": 27690,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ar": {
           "path": "ar/History/mudan-incident.md",
@@ -195595,8 +196224,10 @@
           "footnoteDefs": 10,
           "bytes": 17017,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ru": {
           "path": "ru/History/mudan-incident.md",
@@ -195613,8 +196244,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -5"
+          "commitsBehind": 2,
+          "diffSummary": "+3 -5"
         },
         "de": {
           "path": "de/History/mudan-incident.md",
@@ -195629,8 +196260,10 @@
           "footnoteDefs": 10,
           "bytes": 13478,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         }
       }
     },
@@ -197654,6 +198287,52 @@
         }
       }
     },
+    "History/九年國民義務教育.md": {
+      "zh": {
+        "lastCommit": "e434cc3b",
+        "lastModified": "2026-12-13T11:43:23+08:00",
+        "contentHash": "sha256:4256b0db324237cc",
+        "bodyHash": "sha256:8cba30c8629a885a"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "History/圓山動物園.md": {
       "zh": {
         "lastCommit": "9c644e2c",
@@ -197858,9 +198537,9 @@
     },
     "History/19世紀的樟腦戰爭.md": {
       "zh": {
-        "lastCommit": "5b88d3fb",
-        "lastModified": "2026-12-08T20:49:24+08:00",
-        "contentHash": "sha256:04245348572d70d0",
+        "lastCommit": "a2fcf4fb",
+        "lastModified": "2026-12-13T11:36:58+08:00",
+        "contentHash": "sha256:1fb97352398fac5d",
         "bodyHash": "sha256:308ab8066ca9a9d0"
       },
       "translations": {
@@ -197877,8 +198556,10 @@
           "footnoteDefs": 18,
           "bytes": 22672,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ja": {
           "path": "ja/History/19th-century-camphor-wars.md",
@@ -197893,8 +198574,10 @@
           "footnoteDefs": 18,
           "bytes": 22224,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ko": {
           "path": "ko/History/19th-century-camphor-wars.md",
@@ -197909,8 +198592,10 @@
           "footnoteDefs": 18,
           "bytes": 23869,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
           "path": "es/History/19th-century-camphor-wars.md",
@@ -197925,8 +198610,10 @@
           "footnoteDefs": 18,
           "bytes": 24127,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "path": "fr/History/19th-century-camphor-wars.md",
@@ -197941,8 +198628,10 @@
           "footnoteDefs": 18,
           "bytes": 24487,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "vi": {
           "path": "vi/History/19th-century-camphor-wars.md",
@@ -197957,8 +198646,10 @@
           "footnoteDefs": 18,
           "bytes": 27577,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "id": {
           "path": "id/History/19th-century-camphor-wars.md",
@@ -197973,8 +198664,10 @@
           "footnoteDefs": 18,
           "bytes": 21846,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "pt": {
           "path": "pt/History/19th-century-camphor-wars.md",
@@ -197989,8 +198682,10 @@
           "footnoteDefs": 18,
           "bytes": 23579,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "hi": {
           "path": "hi/History/19th-century-camphor-wars.md",
@@ -198005,8 +198700,10 @@
           "footnoteDefs": 18,
           "bytes": 46076,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ar": {
           "path": "ar/History/19th-century-camphor-wars.md",
@@ -198021,8 +198718,10 @@
           "footnoteDefs": 18,
           "bytes": 30848,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ru": {
           "path": "ru/History/19th-century-camphor-wars.md",
@@ -198037,8 +198736,10 @@
           "footnoteDefs": 18,
           "bytes": 35376,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "de": {
           "path": "de/History/19th-century-camphor-wars.md",
@@ -198053,17 +198754,19 @@
           "footnoteDefs": 18,
           "bytes": 24188,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         }
       }
     },
     "History/乙未之役.md": {
       "zh": {
-        "lastCommit": "5b88d3fb",
-        "lastModified": "2026-12-08T20:49:24+08:00",
-        "contentHash": "sha256:fc7bac7e7a555233",
-        "bodyHash": "sha256:6abb82a8cf5a2a95"
+        "lastCommit": "a2fcf4fb",
+        "lastModified": "2026-12-13T11:36:58+08:00",
+        "contentHash": "sha256:6dd48b99c1028485",
+        "bodyHash": "sha256:9ecd68f2c12a8eef"
       },
       "translations": {
         "en": {
@@ -198079,8 +198782,10 @@
           "footnoteDefs": 23,
           "bytes": 19098,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ja": {
           "path": "ja/History/1895-taiwan-resistance-war.md",
@@ -198095,8 +198800,10 @@
           "footnoteDefs": 23,
           "bytes": 19339,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ko": {
           "path": "ko/History/1895-taiwan-resistance-war.md",
@@ -198111,8 +198818,10 @@
           "footnoteDefs": 23,
           "bytes": 18369,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
           "path": "es/History/1895-taiwan-resistance-war.md",
@@ -198127,8 +198836,10 @@
           "footnoteDefs": 23,
           "bytes": 19997,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "path": "fr/History/1895-taiwan-resistance-war.md",
@@ -198143,8 +198854,10 @@
           "footnoteDefs": 23,
           "bytes": 20386,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "vi": {
           "path": "vi/History/1895-taiwan-resistance-war.md",
@@ -198159,8 +198872,10 @@
           "footnoteDefs": 23,
           "bytes": 23658,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "id": {
           "path": "id/History/1895-taiwan-resistance-war.md",
@@ -198175,8 +198890,10 @@
           "footnoteDefs": 23,
           "bytes": 18255,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "pt": {
           "path": "pt/History/1895-taiwan-resistance-war.md",
@@ -198191,8 +198908,10 @@
           "footnoteDefs": 23,
           "bytes": 19863,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "hi": {
           "path": "hi/History/1895-taiwan-resistance-war.md",
@@ -198207,8 +198926,10 @@
           "footnoteDefs": 23,
           "bytes": 37671,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ar": {
           "path": "ar/History/1895-taiwan-resistance-war.md",
@@ -198223,8 +198944,10 @@
           "footnoteDefs": 23,
           "bytes": 25318,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ru": {
           "path": "ru/History/1895-taiwan-resistance-war.md",
@@ -198239,8 +198962,10 @@
           "footnoteDefs": 23,
           "bytes": 29655,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "de": {
           "path": "de/History/1895-taiwan-resistance-war.md",
@@ -198255,8 +198980,10 @@
           "footnoteDefs": 23,
           "bytes": 20621,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         }
       }
     },
@@ -200098,6 +200825,52 @@
         }
       }
     },
+    "History/和平封院.md": {
+      "zh": {
+        "lastCommit": "cd07dab9",
+        "lastModified": "2026-12-13T12:35:40+08:00",
+        "contentHash": "sha256:b0c333ab70bed898",
+        "bodyHash": "sha256:8a2547a99b2730bc"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "History/台灣轉型正義.md": {
       "zh": {
         "lastCommit": "5b88d3fb",
@@ -201623,6 +202396,98 @@
         }
       }
     },
+    "History/麻豆社戰役.md": {
+      "zh": {
+        "lastCommit": "c5cd240f",
+        "lastModified": "2026-12-13T12:04:26+08:00",
+        "contentHash": "sha256:0a43db932f959516",
+        "bodyHash": "sha256:d7f50d9942c67418"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
+    "History/開山撫番.md": {
+      "zh": {
+        "lastCommit": "86100606",
+        "lastModified": "2026-12-13T12:04:19+08:00",
+        "contentHash": "sha256:896a168b0b2dcfbb",
+        "bodyHash": "sha256:abedc638d5689039"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "History/美援.md": {
       "zh": {
         "lastCommit": "fd38b4f6",
@@ -202027,12 +202892,58 @@
         }
       }
     },
+    "History/制憲國民大會與臺灣代表.md": {
+      "zh": {
+        "lastCommit": "f7e02267",
+        "lastModified": "2026-12-13T11:43:08+08:00",
+        "contentHash": "sha256:b9e17fe874686bde",
+        "bodyHash": "sha256:87ed93c4613562e0"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "History/臺灣文化協會.md": {
       "zh": {
-        "lastCommit": "00d241c7",
-        "lastModified": "2026-12-13T09:00:55+08:00",
-        "contentHash": "sha256:0e3b7d81be6ff6b7",
-        "bodyHash": "sha256:fc81ea10752b3295"
+        "lastCommit": "c99ab425",
+        "lastModified": "2026-12-13T11:42:00+08:00",
+        "contentHash": "sha256:8869f7703822764e",
+        "bodyHash": "sha256:5d310177c603136c"
       },
       "translations": {
         "en": {
@@ -204382,9 +205293,9 @@
     },
     "History/清治時期.md": {
       "zh": {
-        "lastCommit": "5b88d3fb",
-        "lastModified": "2026-12-08T20:49:24+08:00",
-        "contentHash": "sha256:69c6b6d1e07b3c07",
+        "lastCommit": "a2fcf4fb",
+        "lastModified": "2026-12-13T11:36:58+08:00",
+        "contentHash": "sha256:7954938b66cfe804",
         "bodyHash": "sha256:77effd51e1ab1dde"
       },
       "translations": {
@@ -204401,8 +205312,10 @@
           "footnoteDefs": 5,
           "bytes": 13836,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -0"
         },
         "ja": {
           "path": "ja/History/qing-dynasty-rule.md",
@@ -204417,8 +205330,10 @@
           "footnoteDefs": 5,
           "bytes": 12854,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -0"
         },
         "ko": {
           "path": "ko/History/qing-dynasty-rule.md",
@@ -204433,8 +205348,10 @@
           "footnoteDefs": 5,
           "bytes": 13190,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -0"
         },
         "es": {
           "path": "es/History/qing-dynasty-rule.md",
@@ -204449,8 +205366,10 @@
           "footnoteDefs": 5,
           "bytes": 15599,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -0"
         },
         "fr": {
           "path": "fr/History/qing-dynasty-rule.md",
@@ -204465,8 +205384,10 @@
           "footnoteDefs": 5,
           "bytes": 16104,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -0"
         },
         "vi": {
           "path": "vi/History/qing-dynasty-rule.md",
@@ -204481,8 +205402,10 @@
           "footnoteDefs": 5,
           "bytes": 16358,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -0"
         },
         "id": {
           "path": "id/History/qing-dynasty-rule.md",
@@ -204497,8 +205420,10 @@
           "footnoteDefs": 5,
           "bytes": 13871,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -0"
         },
         "pt": {
           "path": "pt/History/qing-dynasty-rule.md",
@@ -204513,8 +205438,10 @@
           "footnoteDefs": 5,
           "bytes": 14086,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -0"
         },
         "hi": {
           "path": "hi/History/qing-dynasty-rule.md",
@@ -204529,8 +205456,10 @@
           "footnoteDefs": 5,
           "bytes": 29800,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -0"
         },
         "ar": {
           "path": "ar/History/qing-dynasty-rule.md",
@@ -204545,8 +205474,10 @@
           "footnoteDefs": 5,
           "bytes": 19768,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -0"
         },
         "ru": {
           "path": "ru/History/qing-dynasty-rule.md",
@@ -204561,8 +205492,10 @@
           "footnoteDefs": 5,
           "bytes": 23146,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -0"
         },
         "de": {
           "path": "de/History/qing-dynasty-rule.md",
@@ -204577,16 +205510,64 @@
           "footnoteDefs": 5,
           "bytes": 15154,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -0"
+        }
+      }
+    },
+    "History/江南案與十信風暴.md": {
+      "zh": {
+        "lastCommit": "15333221",
+        "lastModified": "2026-12-13T11:49:03+08:00",
+        "contentHash": "sha256:4d19e2faf1966466",
+        "bodyHash": "sha256:85ffdbf48343dcb7"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
     "History/新港文書.md": {
       "zh": {
-        "lastCommit": "a78bf6d6",
-        "lastModified": "2026-12-13T09:00:18+08:00",
-        "contentHash": "sha256:ec357434d2ab4833",
+        "lastCommit": "a2fcf4fb",
+        "lastModified": "2026-12-13T11:36:58+08:00",
+        "contentHash": "sha256:cdbc8bf555cf5534",
         "bodyHash": "sha256:9729ff78cf054225"
       },
       "translations": {
@@ -205837,6 +206818,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "History/三一九槍擊案.md": {
+      "zh": {
+        "lastCommit": "d4fb6922",
+        "lastModified": "2026-12-13T11:49:05+08:00",
+        "contentHash": "sha256:bdcaad388379df87",
+        "bodyHash": "sha256:5189afcd2a39810e"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -208452,6 +209479,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "History/臺灣民眾黨（1927年）.md": {
+      "zh": {
+        "lastCommit": "096faa64",
+        "lastModified": "2026-12-13T11:39:24+08:00",
+        "contentHash": "sha256:12330f51e22376f6",
+        "bodyHash": "sha256:7774074c47a08b47"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -213634,7 +214707,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Geography/tamsui-xinyi-line.md",
+          "translatedFrom": "Geography/淡水信義線.md",
+          "sourceCommitSha": "b4b9998149",
+          "sourceContentHash": "sha256:c26644051c724956",
+          "sourceBodyHash": "sha256:4ea714b822bb2b36",
+          "translatedAt": "2026-12-13T09:10:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 49946,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -217458,10 +218544,10 @@
     },
     "Geography/艋舺.md": {
       "zh": {
-        "lastCommit": "8be271e4",
-        "lastModified": "2026-12-04T19:30:08+08:00",
-        "contentHash": "sha256:2be6a02448305e7a",
-        "bodyHash": "sha256:da886e84510f3d63"
+        "lastCommit": "b5cb5e54",
+        "lastModified": "2026-12-13T12:17:02+08:00",
+        "contentHash": "sha256:e6cbdffe24ae0904",
+        "bodyHash": "sha256:c187ece7217d6f0a"
       },
       "translations": {
         "en": {
@@ -217477,8 +218563,10 @@
           "footnoteDefs": 32,
           "bytes": 60148,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ja": {
           "path": "ja/Geography/bangka.md",
@@ -217493,8 +218581,10 @@
           "footnoteDefs": 32,
           "bytes": 58444,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ko": {
           "path": "ko/Geography/bangka.md",
@@ -217509,8 +218599,10 @@
           "footnoteDefs": 32,
           "bytes": 56416,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
           "path": "es/Geography/bangka.md",
@@ -217525,8 +218617,10 @@
           "footnoteDefs": 32,
           "bytes": 65556,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "path": "fr/Geography/bangka.md",
@@ -217541,8 +218635,10 @@
           "footnoteDefs": 32,
           "bytes": 65560,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "vi": {
           "path": "vi/Geography/bangka.md",
@@ -217557,8 +218653,10 @@
           "footnoteDefs": 32,
           "bytes": 64323,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "id": {
           "path": "id/Geography/bangka.md",
@@ -217573,8 +218671,10 @@
           "footnoteDefs": 32,
           "bytes": 59148,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "pt": {
           "path": "pt/Geography/bangka.md",
@@ -217589,8 +218689,10 @@
           "footnoteDefs": 32,
           "bytes": 60247,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "hi": {
           "path": "hi/Geography/bangka.md",
@@ -217605,8 +218707,10 @@
           "footnoteDefs": 32,
           "bytes": 122491,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ar": {
           "path": "ar/Geography/bangka.md",
@@ -217621,8 +218725,10 @@
           "footnoteDefs": 32,
           "bytes": 75341,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ru": {
           "path": "ru/Geography/bangka.md",
@@ -217637,8 +218743,10 @@
           "footnoteDefs": 32,
           "bytes": 89069,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "de": {
           "path": "de/Geography/bangka.md",
@@ -217653,8 +218761,10 @@
           "footnoteDefs": 32,
           "bytes": 63646,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         }
       }
     },
@@ -227317,10 +228427,10 @@
     },
     "Culture/台灣宗教與寺廟文化.md": {
       "zh": {
-        "lastCommit": "a4273827",
-        "lastModified": "2026-12-12T16:37:31+08:00",
-        "contentHash": "sha256:c32769188e20a14b",
-        "bodyHash": "sha256:a513b963227b885c"
+        "lastCommit": "51ca3481",
+        "lastModified": "2026-12-13T12:16:59+08:00",
+        "contentHash": "sha256:01c4f0dc3dfa933b",
+        "bodyHash": "sha256:c1ede9465642c15f"
       },
       "translations": {
         "en": {
@@ -227336,8 +228446,10 @@
           "footnoteDefs": 46,
           "bytes": 47330,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ja": {
           "path": "ja/Culture/taiwan-religion-and-temple-culture.md",
@@ -227352,8 +228464,10 @@
           "footnoteDefs": 46,
           "bytes": 49892,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ko": {
           "path": "ko/Culture/taiwan-religion-and-temple-culture.md",
@@ -227368,8 +228482,10 @@
           "footnoteDefs": 46,
           "bytes": 47257,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
           "path": "es/Culture/taiwan-religion-and-temple-culture.md",
@@ -227384,8 +228500,10 @@
           "footnoteDefs": 46,
           "bytes": 51907,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "path": "fr/Culture/taiwan-religion-and-temple-culture.md",
@@ -227400,8 +228518,10 @@
           "footnoteDefs": 46,
           "bytes": 52620,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "vi": {
           "path": "vi/Culture/taiwan-religion-and-temple-culture.md",
@@ -227416,8 +228536,10 @@
           "footnoteDefs": 46,
           "bytes": 59715,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "id": {
           "path": "id/Culture/taiwan-religion-and-temple-culture.md",
@@ -227432,8 +228554,10 @@
           "footnoteDefs": 46,
           "bytes": 48963,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "pt": {
           "path": "pt/Culture/taiwan-religion-and-temple-culture.md",
@@ -227448,8 +228572,10 @@
           "footnoteDefs": 46,
           "bytes": 49915,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "hi": {
           "path": "hi/Culture/taiwan-religion-and-temple-culture.md",
@@ -227464,8 +228590,10 @@
           "footnoteDefs": 46,
           "bytes": 101576,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ar": {
           "path": "ar/Culture/taiwan-religion-and-temple-culture.md",
@@ -227480,8 +228608,10 @@
           "footnoteDefs": 46,
           "bytes": 70262,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ru": {
           "path": "ru/Culture/taiwan-religion-and-temple-culture.md",
@@ -227496,8 +228626,10 @@
           "footnoteDefs": 46,
           "bytes": 78460,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "de": {
           "path": "de/Culture/taiwan-religion-and-temple-culture.md",
@@ -227512,8 +228644,10 @@
           "footnoteDefs": 46,
           "bytes": 47819,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         }
       }
     },
@@ -233173,6 +234307,52 @@
         }
       }
     },
+    "Culture/賽德克巴萊.md": {
+      "zh": {
+        "lastCommit": "a82e50e3",
+        "lastModified": "2026-12-13T12:25:26+08:00",
+        "contentHash": "sha256:8a4626e3ff4143a0",
+        "bodyHash": "sha256:1d31799ba79b988a"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Culture/擲筊.md": {
       "zh": {
         "lastCommit": "69b3afd9",
@@ -233574,6 +234754,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Culture/看見台灣.md": {
+      "zh": {
+        "lastCommit": "de81defa",
+        "lastModified": "2026-12-13T12:22:52+08:00",
+        "contentHash": "sha256:9ed6ed34f4d7bfc1",
+        "bodyHash": "sha256:4028020233d16c36"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -234382,6 +235608,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Culture/艋舺龍山寺.md": {
+      "zh": {
+        "lastCommit": "42bc88bd",
+        "lastModified": "2026-12-13T12:27:22+08:00",
+        "contentHash": "sha256:5ee0275f2bb2fa89",
+        "bodyHash": "sha256:d989493925011e07"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -237011,6 +238283,52 @@
         }
       }
     },
+    "Culture/紅葉少棒與棒球狂熱.md": {
+      "zh": {
+        "lastCommit": "649e393c",
+        "lastModified": "2026-12-13T12:29:43+08:00",
+        "contentHash": "sha256:6b1eac0b83489c68",
+        "bodyHash": "sha256:60c38896de013e21"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Culture/客家文化與語言.md": {
       "zh": {
         "lastCommit": "be13f045",
@@ -238220,6 +239538,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Culture/亞細亞的孤兒.md": {
+      "zh": {
+        "lastCommit": "f58604e1",
+        "lastModified": "2026-12-13T11:48:26+08:00",
+        "contentHash": "sha256:6c9eb2dc2c49c521",
+        "bodyHash": "sha256:cdbf3200721cd5a7"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -245899,6 +247263,52 @@
         }
       }
     },
+    "Culture/臺灣認同.md": {
+      "zh": {
+        "lastCommit": "d8a91886",
+        "lastModified": "2026-12-13T11:43:21+08:00",
+        "contentHash": "sha256:037bcb95b5f3afea",
+        "bodyHash": "sha256:60c80b98cc2e9145"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Culture/群島思維.md": {
       "zh": {
         "lastCommit": "4412b8d6",
@@ -246300,6 +247710,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Culture/國語運動.md": {
+      "zh": {
+        "lastCommit": "77532a7c",
+        "lastModified": "2026-12-13T12:32:30+08:00",
+        "contentHash": "sha256:b2e708e39372a379",
+        "bodyHash": "sha256:ec0cbe545a2c1fae"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -247716,6 +249172,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Culture/台灣新文學運動.md": {
+      "zh": {
+        "lastCommit": "0ca34d3f",
+        "lastModified": "2026-12-13T11:46:32+08:00",
+        "contentHash": "sha256:01463e2b0cd502f4",
+        "bodyHash": "sha256:92d25868d8f18ae1"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
