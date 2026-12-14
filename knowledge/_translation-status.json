@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T00:08:54+08:00",
-    "zhCommitHead": "262d819cd6",
+    "lastUpdated": "2026-12-15T00:14:15+08:00",
+    "zhCommitHead": "13091a768b",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1248,
+        "fresh": 1249,
         "stale": 18,
         "metadata_stale": 9,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       },
       "hi": {
@@ -247815,8 +247815,8 @@
           "sourceContentHash": "sha256:056213a5b52fba9f",
           "sourceBodyHash": "sha256:522dfcb78a9bc7f1",
           "translatedAt": "2026-12-14T09:24:02+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "13091a76",
+          "translationLastModified": "2026-12-15T00:08:55+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 39555,
@@ -247905,7 +247905,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/taiwan-character-of-the-year.md",
+          "translatedFrom": "Culture/台灣年度代表字.md",
+          "sourceCommitSha": "f741864b43",
+          "sourceContentHash": "sha256:056213a5b52fba9f",
+          "sourceBodyHash": "sha256:522dfcb78a9bc7f1",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 35197,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
