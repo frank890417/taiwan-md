@@ -31,6 +31,8 @@ rationale:
 image: '/article-images/technology/ai-hardware-supply-chain-flow.svg'
 imageCredit: 'Taiwan.md Contributors'
 imageLicense: 'CC BY-SA 4.0'
+curation: 'incubating'
+curationReason: 'unverified'
 ---
 
 # AI 하드웨어 공급망: 대만이 클라우드를 기계로 바꾸는 곳
