@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T03:38:04+08:00",
-    "zhCommitHead": "e6f3390ae7",
+    "lastUpdated": "2026-12-15T04:03:23+08:00",
+    "zhCommitHead": "3e61a8a454",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -52,18 +52,18 @@
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1246,
+        "fresh": 1247,
         "stale": 20,
         "metadata_stale": 11,
-        "missing": 34,
+        "missing": 33,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1237,
+        "fresh": 1238,
         "stale": 25,
         "metadata_stale": 6,
-        "missing": 43,
+        "missing": 42,
         "orphan": 0
       },
       "id": {
@@ -76,26 +76,26 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1251,
+        "fresh": 1252,
         "stale": 18,
         "metadata_stale": 9,
-        "missing": 33,
+        "missing": 32,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1228,
+        "fresh": 1229,
         "stale": 30,
         "metadata_stale": 13,
-        "missing": 40,
+        "missing": 39,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1244,
+        "fresh": 1245,
         "stale": 21,
         "metadata_stale": 9,
-        "missing": 37,
+        "missing": 36,
         "orphan": 0
       },
       "ru": {
@@ -195533,8 +195533,8 @@
           "sourceContentHash": "sha256:1300273702db0652",
           "sourceBodyHash": "sha256:242bdd18cceb41e6",
           "translatedAt": "2026-12-14T09:24:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3e61a8a4",
+          "translationLastModified": "2026-12-15T03:38:05+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 37249,
@@ -197363,7 +197363,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/qing-indigenous-boundary.md",
+          "translatedFrom": "History/番界與原住民.md",
+          "sourceCommitSha": "fd63d7b34d",
+          "sourceContentHash": "sha256:d152870df30cd404",
+          "sourceBodyHash": "sha256:0180ee7f0c9030c7",
+          "translatedAt": "2026-12-14T09:24:13+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 38702,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/History/qing-indigenous-boundary.md",
@@ -197385,13 +197398,52 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/qing-indigenous-boundary.md",
+          "translatedFrom": "History/番界與原住民.md",
+          "sourceCommitSha": "fd63d7b34d",
+          "sourceContentHash": "sha256:d152870df30cd404",
+          "sourceBodyHash": "sha256:0180ee7f0c9030c7",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 35977,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/qing-indigenous-boundary.md",
+          "translatedFrom": "History/番界與原住民.md",
+          "sourceCommitSha": "fd63d7b34d",
+          "sourceContentHash": "sha256:d152870df30cd404",
+          "sourceBodyHash": "sha256:0180ee7f0c9030c7",
+          "translatedAt": "2026-12-14T09:24:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 80805,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/qing-indigenous-boundary.md",
+          "translatedFrom": "History/番界與原住民.md",
+          "sourceCommitSha": "fd63d7b34d",
+          "sourceContentHash": "sha256:d152870df30cd404",
+          "sourceBodyHash": "sha256:0180ee7f0c9030c7",
+          "translatedAt": "2026-12-14T09:24:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 48225,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -200207,8 +200259,8 @@
           "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
           "sourceBodyHash": "sha256:e95d7b03d39bd617",
           "translatedAt": "2026-12-14T09:24:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3e61a8a4",
+          "translationLastModified": "2026-12-15T03:38:05+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 39766,
@@ -254656,7 +254708,20 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Culture/mandarin-language-movement.md",
+          "translatedFrom": "Culture/國語運動.md",
+          "sourceCommitSha": "77532a7ce0",
+          "sourceContentHash": "sha256:b2e708e39372a379",
+          "sourceBodyHash": "sha256:ec0cbe545a2c1fae",
+          "translatedAt": "2026-12-14T09:24:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 44744,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/mandarin-language-movement.md",
