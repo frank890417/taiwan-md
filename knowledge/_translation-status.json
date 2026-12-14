@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T10:56:30+08:00",
-    "zhCommitHead": "8bd9cd9f77",
+    "lastUpdated": "2026-12-14T10:56:49+08:00",
+    "zhCommitHead": "2d6cb15f01",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1225,
+        "fresh": 1226,
         "stale": 27,
         "metadata_stale": 11,
-        "missing": 48,
+        "missing": 47,
         "orphan": 0
       },
       "es": {
@@ -195718,7 +195718,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/treaty-of-shimonoseki.md",
+          "translatedFrom": "History/馬關條約.md",
+          "sourceCommitSha": "e3a1c67ac9",
+          "sourceContentHash": "sha256:a69c852978403b55",
+          "sourceBodyHash": "sha256:a00b9304ffb72c61",
+          "translatedAt": "2026-12-14T09:24:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 32288,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/History/treaty-of-shimonoseki.md",
