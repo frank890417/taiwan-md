@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:82ff83a5974bef45'
-sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-28T21:12:29.959429+00:00'
+sourceCommitSha: '089ca3afe4'
+sourceContentHash: 'sha256:193071cbcf60cee1'
+sourceBodyHash: 'sha256:c1245d3578f85670'
+translatedAt: '2026-12-14T06:41:04.785580+00:00'
 ---
 
 > **30-second Overview:** On June 15, 1949, Taiwan exchanged 40,000 old New Taiwan dollars for one new New Taiwan dollar in an attempt to hit the stop button on runaway hyperinflation. Curiously, although this currency was used in daily life every single day, it did not officially become the currency of the Republic of China in legal regulations until the year 2000. The story of the New Taiwan dollar is therefore not just about exchanging banknotes, but also a history of how trust, legal nomenclature, and daily life gradually caught up with one another.
@@ -90,17 +90,17 @@ Currency is usually imagined as an item universally used nationwide, but the Kin
 
 ## Banknotes Begin to Depict an Island
 
-Early New Taiwan Dollar banknotes' images were mostly connected to political figures and government agencies. In the 1960s, horizontal banknotes gradually appeared, and scenery such as the Hsilo Bridge, Su-Au Highway, and Eluanbi Lighthouse were also placed into circulating paper money. At that time, a ten-dollar banknote did not only represent purchasing power; it also brought public engineering and transportation construction into everyone's wallet. [^2]
+In the early days, images on New Taiwan Dollar banknotes were largely associated with political figures and government institutions. In the 1960s, landscape-oriented banknotes gradually appeared, incorporating scenery such as the Xiluo Bridge, the Suhua Highway, and the Eluanbi Lighthouse into circulating paper money. At that time, a ten-dollar note represented more than just purchasing power; it brought public works and transportation infrastructure into everyone's wallet. [^2]
 
-In 1980, the Central Bank issued 500-dollar and 1,000-dollar banknotes for the first time. In 1988, the 100-dollar banknote was changed to red, and also added Braille, making it easier for the visually impaired to recognize denominations. The red color later connected with the folk custom of weddings where 100-dollar bills are arranged to form the character "Xi" (double happiness). [^2]
+In 1980, the Central Bank issued 500-dollar and 1,000-dollar high-denomination notes for the first time. In 1988, the 100-dollar note was changed to red and incorporated Braille to make it easier for the visually impaired to identify its denomination. The color red later became associated with the folk custom of arranging 100-dollar notes into the character 「囍」 (double happiness) at weddings. [^2]
 
-The 2000 new series changed the direction of the images. Data from the Central Bank shows that the denominations of current banknotes include 100, 200, 500, 1,000, and 2,000 dollars, using new anti-counterfeiting technology. The Jade Mountain on the 1,000-dollar bill, the Nanhu Mountain on the 2,000-dollar bill, and the Formosan Blue Magpie and Mount Dabajian on the 500-dollar bill made natural landscapes and species part of the national daily life. [^4] [^7]
+The new series introduced in 2000 changed the direction of the imagery. According to Central Bank data, current banknote denominations include NT$100, NT$200, NT$500, NT$1,000, and NT$2,000, all utilizing new anti-counterfeiting technologies. [^4] If you flip the last three notes over, the NT$500 note features Dabajian Mountain and the Formosan Sika Deer; the NT$1,000 note features Yushan (Jade Mountain) and the Formosan Azure Kingfisher; and the NT$2,000 note features Nanhu Mountain and the Formosan Landlocked Salmon. [^7] [^10]
 
-The Central Bank Currency Museum's explanation of banknote images also explained this change clearly: Banknotes can be like a miniature country, presenting what a place hopes to be remembered through historical architecture, native flora and fauna, and mountains. [^7]
+The Central Bank Currency Museum's explanation of banknote imagery clarifies this shift: a banknote can act like a miniature nation, presenting how a place wishes to be remembered through historical architecture, native flora and fauna, and mountains. [^7]
 
-This does not mean banknotes have detached from politics. The Presidential Office on the 200-dollar bill is still a political building, and the Jade Mountain on the 1,000-dollar bill is not simply a landscape photo. What is chosen to enter the wallet and what is left outside the banknote is inherently a cultural choice. But after 2000, this choice no longer only revolved around political figures; it also began to put ecology, land, and local landscapes on the same banknote. [^2] [^7]
+This does not mean that banknotes have detached from politics. The Presidential Office Building on the NT$200 note remains a political structure, and Yushan on the NT$1,000 note is more than just a landscape photograph. Choosing what enters the wallet and what remains off the banknote is, in itself, a cultural choice. It is simply that after 2000, these choices no longer revolved solely around political figures, but also began to place ecology, land, and local landscapes on the same note. [^2] [^7]
 
-📝 Curator's Note: The back of a banknote is not space. It secretly tells you which mountains, which buildings, and which people an era wants to put into everyone's hands.
+📝 Curator's Note: The reverse side of a banknote is not just space. It quietly tells you which mountains, which buildings, and which people an era wishes to place in everyone's hands.
 
 ## Trust Is Not a Fixed Denomination
 
@@ -132,20 +132,22 @@ The New Taiwan Dollar did not obtain its legal name until 2000, but was forced t
 
 ## References
 
-[^1]: [National Development Council Archives Administration: Forty Thousand to One Yuan: The Issuance and Circulation of the New Taiwan Dollar](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Based on archives from the Executive Yuan, Bank of Taiwan, and Central Bank, this explains the 1949 currency reform, the 40,000-to-1 exchange, issuance limits, hyperinflation, and the Kinmen-Matsu regional banknotes.
+[^1]: [National Development Council Archives Administration: Forty Thousand to One: The Issuance and Circulation of the New Taiwan Dollar](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Uses archives from the Executive Yuan, Bank of Taiwan, and Central Bank to explain the 1949 monetary reform, the 'forty thousand for one' exchange, issuance limits, hyperinflation, and the restricted-area banknotes used in Kinmen and Matsu.
 
-[^2]: [National Development Council Archives Administration: From Vertical to Horizontal: The Issuance and Evolution of New Taiwan Dollar Banknotes](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Using national archives to track horizontal-format banknotes, the Central Bank's resumption of operations, offshore regional issuance, the design of the 100-yuan note, and the institutional changes of direct issuance in 2000.
+[^2]: [National Development Council Archives Administration: From Vertical to Horizontal: The Issuance and Evolution of New Taiwan Dollar Banknotes](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Uses national archives to track the transition to horizontal banknotes, the resumption of operations by the Central Bank, regional issuance in offshore islands, the design of the 100-dollar note, and the institutional changes regarding direct issuance in 2000.
 
-[^3]: [Ministry of Finance Museum: Bank of Taiwan issues New Taiwan Dollar specimen note](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — The Ministry of Finance's English historical materials organize the issuance history of the Taiwan Dollar and New Taiwan Dollar, the reserve system, denomination changes, the Central Bank's takeover, and anti-counterfeiting printing technology.
+[^3]: [Ministry of Finance Museum: Bank of Taiwan issues New Taiwan Dollar specimen note](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — English historical materials from the Ministry of Finance summarizing the issuance history of the Old Taiwan Dollar and New Taiwan Dollar, reserve systems, denomination changes, the takeover by the Central Bank, and anti-counterfeiting printing technologies.
 
-[^4]: [Central Bank: New Taiwan Dollar Notes and Coins](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — The Central Bank explains the 2000 new series of banknotes and coins, denomination composition, coin types, and the proportion of each denomination's banknotes in total circulation value in 2014.
+[^4]: [Central Bank: New Taiwan Dollar Notes and Coins](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — The Central Bank explains the new series of notes and coins introduced in 2000, denomination composition, types of coins, and the proportion of each denomination's banknotes in total circulation as of 2014.
 
-[^5]: [Taipei Times: Taiwan in Time: How the New Taiwan dollar became the national currency](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — An English historical report outlines the New Taiwan Dollar's transition from local currency to legal tender, including naming disputes, the Central Bank's resumption of operations, and the 2000 legal definition.
+[^5]: [Taipei Times: Taiwan in Time: How the New Taiwan dollar became the national currency](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — An English historical report tracing the naming controversies of the New Taiwan Dollar from a local currency to legal tender, the resumption of operations by the Central Bank, and its legal status in 2000.
 
-[^6]: [G. E. Makinen: The Taiwanese Hyperinflation and Stabilization of 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — A RePEc-listed economics journal article detail page recording the bibliography and academic context of research on Taiwan's inflation and stabilization from 1945 to 1952.
+[^6]: [G. E. Makinen: The Taiwanese Hyperinflation and Stabilization of 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — A detail page from an economics journal indexed in RePEc, providing bibliographic details and academic context for research on Taiwan's hyperinflation and stabilization from 1945 to 1952.
 
-[^7]: [Central Bank Currency Museum: The Banknote and Its Design Tell a Story](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — The Central Bank Currency Museum explains the mountains, architecture, native species, and anti-counterfeiting images on current banknotes, and provides the specific background for each denomination's designs.
+[^7]: [Central Bank Currency Museum: The Banknote and Its Design Tell a Story](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — The Central Bank Currency Museum explains the mountains, architecture, native species, and security images on current banknotes, providing specific backgrounds for the patterns of each denomination.
 
-[^8]: [Academia Sinica Institute of Taiwan History: Taiwan's Postwar Hyperinflation (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — The academic bibliography page of the Academia Sinica Institute of Taiwan History provides the formal title, publication, and time range of Wu Tsung-min's research on postwar hyperinflation.
+[^8]: [Academia Sinica Institute of Taiwan History: Post-war Hyperinflation in Taiwan (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — An academic bibliographic page from the Institute of Taiwan History, Academia Sinica, providing the formal title, publication, and timeframe for Wu Tsung-min's research on post-war hyperinflation.
 
-[^9]: [Bank of Taiwan: Bank History](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — The Bank of Taiwan's English history page explains its institutional background in the Japanese colonial and postwar financial systems, the national treasury, and currency issuance operations.
+[^9]: [Bank of Taiwan: Bank History](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — The English history page of the Bank of Taiwan explaining its institutional background during the Japanese colonial period and post-war era regarding the financial system, national treasury, and currency issuance duties.
+
+[^10]: [Central Bank: <New Taiwan Dollar Banknotes>](https://www.cbc.gov.tw/public/data/issue/MONEY/a1/t02.html) — Lists the obverse and reverse patterns of each denomination, allowing for comparison of mountains and animals on the back of NT$500, NT$1,000, and NT$2,000 notes.
