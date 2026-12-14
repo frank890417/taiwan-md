@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T01:43:27+08:00",
-    "zhCommitHead": "b7aceee0d0",
+    "lastUpdated": "2026-12-15T01:48:47+08:00",
+    "zhCommitHead": "6ce13d408b",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1242,
+        "fresh": 1243,
         "stale": 23,
         "metadata_stale": 10,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       },
       "fr": {
@@ -195439,8 +195439,8 @@
           "sourceContentHash": "sha256:1300273702db0652",
           "sourceBodyHash": "sha256:242bdd18cceb41e6",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6ce13d40",
+          "translationLastModified": "2026-12-15T01:43:27+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 35525,
@@ -199968,7 +199968,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/taiwan-provincial-status.md",
+          "translatedFrom": "History/臺灣建省.md",
+          "sourceCommitSha": "745bbb106e",
+          "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
+          "sourceBodyHash": "sha256:e95d7b03d39bd617",
+          "translatedAt": "2026-12-14T09:24:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 38042,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -199996,8 +200009,8 @@
           "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
           "sourceBodyHash": "sha256:e95d7b03d39bd617",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6ce13d40",
+          "translationLastModified": "2026-12-15T01:43:27+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 40349,
