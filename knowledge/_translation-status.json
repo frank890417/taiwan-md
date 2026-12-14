@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T08:14:04+08:00",
-    "zhCommitHead": "07187f4ac3",
+    "lastUpdated": "2026-12-14T08:26:32+08:00",
+    "zhCommitHead": "467b594252",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -20,42 +20,42 @@
     "summary": {
       "en": {
         "total_zh": 1302,
-        "fresh": 1225,
+        "fresh": 1226,
         "stale": 22,
         "metadata_stale": 12,
-        "missing": 43,
+        "missing": 42,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1302,
-        "fresh": 1223,
+        "fresh": 1224,
         "stale": 21,
         "metadata_stale": 14,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1302,
-        "fresh": 1222,
+        "fresh": 1223,
         "stale": 25,
         "metadata_stale": 11,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       },
       "es": {
         "total_zh": 1302,
-        "fresh": 1220,
+        "fresh": 1221,
         "stale": 28,
         "metadata_stale": 10,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1302,
-        "fresh": 1222,
+        "fresh": 1223,
         "stale": 25,
         "metadata_stale": 11,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       },
       "vi": {
@@ -128089,8 +128089,8 @@
           "sourceContentHash": "sha256:7c472b2a166b2c56",
           "sourceBodyHash": "sha256:a3fe8eaabe8c6a5b",
           "translatedAt": "2026-12-14T01:07:56+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "467b5942",
+          "translationLastModified": "2026-12-14T08:14:04+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 74212,
@@ -144617,19 +144617,84 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/peng-ming-min.md",
+          "translatedFrom": "People/彭明敏.md",
+          "sourceCommitSha": "682ac0eca2",
+          "sourceContentHash": "sha256:f998e826e36ec9dc",
+          "sourceBodyHash": "sha256:aba637f2b1c36d4d",
+          "translatedAt": "2026-12-14T01:07:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 30517,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/peng-ming-min.md",
+          "translatedFrom": "People/彭明敏.md",
+          "sourceCommitSha": "682ac0eca2",
+          "sourceContentHash": "sha256:f998e826e36ec9dc",
+          "sourceBodyHash": "sha256:aba637f2b1c36d4d",
+          "translatedAt": "2026-12-14T01:07:40+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 30065,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/peng-ming-min.md",
+          "translatedFrom": "People/彭明敏.md",
+          "sourceCommitSha": "682ac0eca2",
+          "sourceContentHash": "sha256:f998e826e36ec9dc",
+          "sourceBodyHash": "sha256:aba637f2b1c36d4d",
+          "translatedAt": "2026-12-14T01:07:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 33080,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/peng-ming-min.md",
+          "translatedFrom": "People/彭明敏.md",
+          "sourceCommitSha": "682ac0eca2",
+          "sourceContentHash": "sha256:f998e826e36ec9dc",
+          "sourceBodyHash": "sha256:aba637f2b1c36d4d",
+          "translatedAt": "2026-12-14T01:07:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 33102,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/peng-ming-min.md",
+          "translatedFrom": "People/彭明敏.md",
+          "sourceCommitSha": "682ac0eca2",
+          "sourceContentHash": "sha256:f998e826e36ec9dc",
+          "sourceBodyHash": "sha256:aba637f2b1c36d4d",
+          "translatedAt": "2026-12-14T01:07:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 35740,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -169392,8 +169457,8 @@
           "sourceContentHash": "sha256:da4cd663f711b580",
           "sourceBodyHash": "sha256:86f491a769b721a2",
           "translatedAt": "2026-12-14T01:07:56+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "467b5942",
+          "translationLastModified": "2026-12-14T08:14:04+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 68927,
@@ -248702,8 +248767,8 @@
           "sourceContentHash": "sha256:1637980baa911283",
           "sourceBodyHash": "sha256:9c2e3cb4b511c442",
           "translatedAt": "2026-12-14T01:07:56+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "467b5942",
+          "translationLastModified": "2026-12-14T08:14:04+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 72759,
