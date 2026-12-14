@@ -113,15 +113,15 @@ Luego llegó 1984.
 
 «**En 1984, el puerto de Keelung alcanzó el séptimo lugar como puerto de contenedores más importante del mundo**»[^17]. Este fue el momento cumbre en la historia del puerto de Keelung. Un pequeño puerto con 3,000 mm de lluvia anual se convirtió en el séptimo nodo de la red marítima mundial.
 
-![Vista aérea del puerto de Keelung, 2017. La estructura del puerto establecida durante las cinco etapas de la construcción del puerto en la era japonesa perdura hasta hoy. Tras alcanzar su cumbre histórica como séptimo puerto de contenedores del mundo en 1984, ha estado en declive, cayendo al puesto 113 en 2018 y convirtiéndose en el cuarto puerto comercial de Taiwán.](/article-images/geography/keelung-03.webp)
+![Vista aérea del puerto de Keelung, 2017. La estructura del puerto establecida durante las cinco etapas de la construcción del puerto en la era japonesa perdura hasta hoy. Tras alcanzar su cumbre histórica como séptimo puerto de contenedores del mundo en 1984, ha estado en declive.](/article-images/geography/keelung-03.webp)
 
 ### Luego, tres cosas sucedieron al mismo tiempo
 
 A partir de finales de los años sesenta, el puerto de Kaohsiung, con su amplia base hinterland y la expansión del centro de contenedores, superó al puerto de Keelung, cuya base hinterland era limitada, a partir de 1969[^18]. En 1979, el Aeropuerto Internacional de Taoyuan (Aeropuerto de Taoyuan) se inauguró, y la entrada de pasajeros a Taiwán dejó de ser por el puerto de Keelung para trasladarse a Taoyuan. Nunca más nadie llegó a Taiwán en barco. En la década de 1980, las minas de carbón de Jinguashi, Jiufen y Ruifeng se colapsaron, y la principal industria de la base hinterland del puerto de Keelung desapareció.
 
-Estas tres cosas sucedieron simultáneamente, y el puerto de Keelung cayó del séptimo lugar al puesto 113 en 2018, convirtiéndose en el cuarto puerto comercial de Taiwán[^19]. «**De 2,090,000 TEU en 2005 a 1,450,000 TEU en 2015, una reducción del 30%**» (Informe de investigación _130 años de construcción del puerto de Keelung_[^17]).
+Estas tres cosas sucedieron a la vez, y el puerto de Keelung siguió descendiendo desde el séptimo lugar mundial. Cuando el puerto de Taipéi empezó a operar contenedores en 2009, el golpe fue directo: «**De 2,090,000 TEU en 2005 a 1,450,000 TEU en 2015, una reducción del 30%**» (Informe de investigación _130 años de construcción del puerto de Keelung_[^17]).
 
-> **✦** «**El desarrollo portuario es el motor de Keelung, lleno de vitalidad cuando se mueve, pero débil y desfibrilado cuando se detiene.**» (Cita del personal del puerto de Keelung, recogida por el informe[^17])
+> **✦** «**El desarrollo portuario es el motor de Keelung, lleno de vitalidad cuando se mueve, pero débil y desfibrilado cuando se detiene.**» (Tsao Yu-min, presidente de la agencia naviera Nanchang, nacida en Keelung, entrevistado por The Reporter en 2016[^17])
 
 ## El fuzhou al borde del caldero en el templo, y el pastel de mungos verdes de 1882
 
@@ -164,11 +164,11 @@ Esta es una ciudad pequeña de 360,000 habitantes. Pero entre esas 360,000 perso
 
 En abril de 2026, la población de Keelung era de 359,102 habitantes, ya por debajo de 360,000[^28].
 
-La tasa de desplazamiento interurbano interestatales es la más alta del país: 39.2%[^17]. La tasa de viviendas vacías es del 26%. El texto original del reportaje _Keelung construyendo 130 años_ lo dice claro: «**Keelung lidera dos primeros lugares nacionales: la tasa de desplazamiento interurbano interestatales del 39.2% y la tasa de viviendas vacías del 26%**»[^17]. En otra cobertura del caso de recall, el reportero citó a un ciudadano que repetía con frecuencia el agotamiento: «Hacerlo quien lo haga da lo mismo» (el concejal en funciones Hsieh Hsueh-li, en el caso de recall)[^27].
+La tasa de desplazamiento interurbano interestatales es la más alta del país: 39.2%[^17]. La tasa de viviendas vacías es del 26%. Son cifras del censo de población y vivienda de 2010; el reportaje que las recoge es de 2016. El texto original del reportaje _Keelung construyendo 130 años_ lo dice claro: «**Keelung lidera dos primeros lugares nacionales: la tasa de desplazamiento interurbano interestatales del 39.2% y la tasa de viviendas vacías del 26%**»[^17]. En otra cobertura del caso de recall, el reportero citó a un ciudadano que repetía con frecuencia el agotamiento: «Hacerlo quien lo haga da lo mismo» (el concejal en funciones Hsieh Hsueh-li, en el caso de recall)[^27].
 
 En 2025, el ayuntamiento de Keelung subió la ayuda por natalidad de 20,000 a 30,000, pero «sigue siendo insuficiente en comparación con Taipéi y Nueva Taipéi». Keelung no tiene metro; la terminal de autobuses de la compañía nacional de carreteras, la estación de Keelung, opera las 24 horas, y es el único vínculo físico entre esta ciudad y la capital.
 
-Un dato más profundo: «**La gente no confía mucho en esta ciudad; siente que decir que eres de Keelung da un poco de vergüenza**»[^17]. Esta frase proviene de un artículo del reportaje _Keelung construyendo 130 años_, donde un ciudadano de Keelung fue entrevistado. Una ciudad que en 1984 era la séptima mejor del mundo, y en 2026 sus residentes dicen que «tener la identidad de Keelung da un poco de vergüenza». Esa brecha recae sobre cada uno de los 39% de keelunguenses que viajan fuera de la ciudad para trabajar.
+Más hondo está el ánimo. En 2016, el entonces alcalde Lin Yu-chang describió así a sus vecinos ante The Reporter: «**Durante mucho tiempo la gente tuvo muy poca confianza en esta ciudad; sentía que decir que era de Keelung daba un poco de vergüenza**»[^17]. Quien lo decía era el propio alcalde. Una ciudad cuyo puerto fue el séptimo del mundo en 1984, y tres décadas después hasta su alcalde admitía ese sentimiento. Esa brecha recae sobre cada habitante de Keelung que cruza a otro condado para trabajar.
 
 Pero si hablas con alguien de Keelung descubrirás que **ellos mismos no creen mucho en esta narrativa**. Saben que Taipéi no los ve, pero no necesitan que Taipéi los vea. Tienen las pujas nocturnas del cerro Zhang, tienen las extrañas vistas del edificio Argenna junto a las casas de colores, tienen la celebración de los ancestros Zhang que se remonta a 1855, y tienen la tienda de bollería de judía verde de 1882. Estas cosas no necesitan que Taipéi las reconozca.
 
@@ -253,8 +253,6 @@ Licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 [^17]: [130 años de construcción del puerto de Keelung: la promesa de transformación de una ciudad periférica — Reporte de investigación](https://www.twreporter.org/a/keelung-port-130th-anniversary) — Artículo profundo de Reporte de investigación sobre Keelung, incluyendo 'el séptimo puerto de contenedores más grande del mundo en 1984', 'de 2,090,000 TEU en 2005 a 1,450,000 en 2015', y las citas clave de la política de transformación de Lin Youchang sobre la tasa de desempleo de desplazamiento interurbano del 39.2% y la tasa de viviendas vacías del 26%.
 
 [^18]: [Puerto de Kaohsiung — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%AB%98%E9%9B%84%E6%B8%AF) — Historia de la expansión del puerto de Kaohsiung, que comenzó con el centro de contenedores en la zona comercial de Nakashima en 1969 y gradualmente superó al puerto de Keelung desde la década de 1960.
-
-[^19]: En 2018, el puerto de Keelung ocupaba el puesto 113 en el ránking mundial de puertos, siendo el cuarto puerto comercial de Taiwán — extraído del mismo artículo de Reporte de investigación '130 años de construcción del puerto de Keelung'[^17], vinculado con los datos anteriores de la reducción del 30% en el volumen de contenedores.
 
 [^20]: [El hombre de sierra de la familia Wu a través de los años — Sonrisas de Taiwán](https://smiletaiwan.cw.com.tw/article/567) — Historia de tres generaciones de la familia Wu, fundada en 1919 en el mercado local, con el fundador Wu Xianfu (1903-1986), apodado 'Don de Sopa de Carne', que en la década de 1960 aceptó un puesto de comida local de Fuzhou, con el número de puesto 27-2.
 

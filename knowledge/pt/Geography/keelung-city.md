@@ -113,15 +113,15 @@ Em seguida, veio 1984.
 
 "**Em 1984, o (Porto de Keelung) alcançou o 7º maior porto de contentores do mundo**"[^17]. Este é o pico histórico de Keelung como um porto. Um pequeno porto com 3.000 mm de chuva foi, uma vez, o sétimo nó da rede de navegação mundial.
 
-![Vista aérea do Porto de Keelung, 2017. A estrutura do porto estabelecida pelas cinco fases de construção durante o domínio japonês se estende até hoje; após o pico histórico de 1984 como o sétimo maior porto de contentores do mundo, declinou anualmente, caindo para o 113º lugar mundial e 4º porto comercial de Taiwan em 2018.](/article-images/geography/keelung-03.webp)
+![Vista aérea do Porto de Keelung, 2017. A estrutura do porto estabelecida pelas cinco fases de construção durante o domínio japonês se estende até hoje; após o pico histórico de 1984 como o sétimo maior porto de contentores do mundo, declinou anualmente.](/article-images/geography/keelung-03.webp)
 
 ### Então, três eventos ocorreram simultaneamente
 
 A partir do final dos anos 1960, o Porto de Kaohsiung, aproveitando sua vasta área e expansão do centro de contentores, superou o Porto de Keelung, cuja área era limitada, a partir de 1969[^18]. Em 1979, o Aeroporto Internacional de Taoyuan (Zhongzheng) foi inaugurado, transferindo a porta de entrada de passageiros de Taiwan do Porto de Keelung para Taoyuan. Ninguém mais vinha a Taiwan de barco. Nos anos 1980, a região mineira de Jinguishi, Jiufen e Ruifang entrou em colapso, e a maior indústria de腹地 (hinterland) do Porto de Keelung desapareceu.
 
-Três eventos ocorreram simultaneamente, e o Porto de Keelung caiu do 7º lugar mundial para o 113º em 2018 e 4º porto comercial de Taiwan[^19]. "**Em 2005, 2,09 milhões de TEUs, caindo para 1,45 milhões de TEUs em 2015, uma redução de 30%**" (The Reporter, "130 Anos de Construção do Porto de Keelung"[^17]).
+Três eventos ocorreram ao mesmo tempo, e o Porto de Keelung foi descendo do 7º lugar mundial. Quando o Porto de Taipé começou a operar contentores em 2009, o golpe foi direto: "**Em 2005, 2,09 milhões de TEUs, caindo para 1,45 milhões de TEUs em 2015, uma redução de 30%**" (The Reporter, "130 Anos de Construção do Porto de Keelung"[^17]).
 
-> **✦** "**Os negócios portuários são o motor de Keelung; quando funcionam, a vitalidade é infinita; quando paralisados, é assim, moribundo.**" (Citação do The Reporter, citando trabalhadores do Porto de Keelung[^17])
+> **✦** "**Os negócios portuários são o motor de Keelung; quando funcionam, a vitalidade é infinita; quando paralisados, é assim, moribundo.**" (Tsao Yu-min, presidente da agência de navegação Nanchang, nascida em Keelung, entrevistado pelo The Reporter em 2016[^17])
 
 ## Guobian de Fuzhou no Mercado do Templo, Torta de Pasta de Feijão Verde de 1882
 
@@ -164,11 +164,11 @@ Esta é uma pequena cidade com 360 mil habitantes. Mas, entre esses 360 mil, alg
 
 Em abril de 2026, a população de Keelung era de 359.102, já abaixo de 360 mil[^28].
 
-A taxa de deslocamento intercounty é a primeira do país: 39,2%[^17]. A taxa de casas vazias é de 26%. O texto original do The Reporter, "130 Anos de Construção do Porto de Keelung", é direto: "**Keelung abriga duas primeiras nacionais: a taxa de deslocamento intercounty de pessoas acima de 15 anos é de 39,2% e a taxa de casas vazias é de 26%**"[^17]. De outra reportagem do The Reporter sobre o impeachment, a voz mais comum dos cidadãos entrevistados é o cansaço: "Quem quer que faça, é a mesma coisa" (Dai Xueli, chefe de vila no caso de impeachment)[^27].
+A taxa de deslocamento intercounty é a primeira do país: 39,2%[^17]. A taxa de casas vazias é de 26%. São números do censo da população e habitação de 2010; a reportagem que os cita é de 2016. O texto original do The Reporter, "130 Anos de Construção do Porto de Keelung", é direto: "**Keelung abriga duas primeiras nacionais: a taxa de deslocamento intercounty de pessoas acima de 15 anos é de 39,2% e a taxa de casas vazias é de 26%**"[^17]. De outra reportagem do The Reporter sobre o impeachment, a voz mais comum dos cidadãos entrevistados é o cansaço: "Quem quer que faça, é a mesma coisa" (Dai Xueli, chefe de vila no caso de impeachment)[^27].
 
 Em 2025, o governo municipal de Keelung aumentou o subsídio de natalidade de 20 mil para 30 mil, mas "ainda é insuficiente em comparação com Taipé e Nova Taipé". Keelung não tem metrô; o Terminal de Ônibus Guoguang de Keelung opera 24 horas por dia, sendo a conexão mais física desta cidade com a capital.
 
-O número mais profundo é este: "**As pessoas não têm confiança nesta cidade, sentem que é um pouco envergonhável dizer que são de Keelung.**"[^17] Esta frase vem de um cidadão de Keelung entrevistado no artigo do The Reporter, "130 Anos de Construção do Porto de Keelung". Uma cidade portuária que foi a 7ª do mundo em 1984, em 2026, os residentes "sentem que é um pouco envergonhável dizer que são de Keelung". Esta discrepância recai sobre cada um dos 39% que se deslocam intercounty.
+Mais fundo está o ânimo. Em 2016, o então prefeito Lin Yu-chang descreveu assim os seus cidadãos ao The Reporter: "**Durante muito tempo as pessoas tiveram muito pouca confiança nesta cidade, sentiam que era um pouco vergonhoso dizer que eram de Keelung.**"[^17] Quem o disse foi o próprio prefeito. Uma cidade cujo porto foi o 7º do mundo em 1984, e três décadas depois até o seu prefeito admitia esse sentimento. Esta distância recai sobre cada habitante de Keelung que atravessa o condado para trabalhar.
 
 Mas se você conversar realmente com os keelungenses, descobrirá que **eles próprios não acreditam muito nesta narrativa**. Eles sabem que Taipé não os vê, mas eles não precisam muito que Taipé os veja. Eles têm os gritos de leilão de meia-noite em Qinzaiding, a paisagem estranha de Argen e as Casas Coloridas lado a lado, o ritual de Zhongyuan de rotação de sobrenomes de 1855 até hoje, a loja de bolos de pasta de feijão verde de 1882. Estas coisas não precisam de Taipé para certificar.
 
@@ -253,8 +253,6 @@ Termos de licença: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.
 [^17]: [130 Anos de Construção do Porto de Keelung, a Promessa de Transformação de uma Cidade Marginal — The Reporter](https://www.twreporter.org/a/keelung-port-130th-anniversary) — Artigo longo profundo do The Reporter sobre Keelung, incluindo dados-chave como "7º maior porto de contentores do mundo em 1984", "2,09 milhões de TEUs em 2005 caindo para 1,45 milhões em 2015", "taxa de deslocamento intercounty de 39,2%, taxa de casas vazias de 26%", citações centrais da política de transformação de Lin Youchang.
 
 [^18]: [Porto de Kaohsiung — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%AB%98%E9%9B%84%E6%B8%AF) — Centro de Contentores I da Zona Portuária de Zhongdao ativado em 1969; expansão do Porto de Kaohsiung superando gradualmente o Porto de Keelung a partir dos anos 1960.
-
-[^19]: Keelung Port estava em 113º lugar mundial e 4º porto comercial de Taiwan em 2018 — Citado do mesmo artigo do The Reporter, "130 Anos de Construção do Porto de Keelung" [^17], conectado com os dados de redução de 30% no volume de contentores mencionados anteriormente.
 
 [^20]: [Centenária Wu Family Dingbianqie — Smile Taiwan](https://smiletaiwan.cw.com.tw/article/567) — Fundada no Mercado do Templo em 1919; fundador Wu Tianfu (1903-1986); apelidado de "Shun da Sopa de Carne"; assumiu banca de Fuzhou vizinha nos anos 1960; banca número 27-2, história de três gerações.
 

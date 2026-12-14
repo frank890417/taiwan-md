@@ -113,15 +113,15 @@ Dann kam 1984.
 
 „**1984 stellte Keelung Harbor auf den siebten Platz der weltweit größten Containerhäfen**“[^17]. Das ist der Höhepunkt der Geschichte des Hafens als Hafen. Ein kleiner Hafen mit 3.000 Millimeter Regfall pro Jahr war einmal der siebte Knotenpunkt des globalen Seeverkehrsnetzes.
 
-![Luftbild des Hafens von Keelung, 2017. Der Hafenrückgrat, das während der japanischen Kolonialherrschaft in fünf Phasen errichtet wurde, erstreckt sich bis heute. Nach dem historischen Höchststand 1984 als siebtgrößter Containerhafen der Welt, verzeichnete er jährlich Rückgänge und fiel 2018 auf den 113. Platz der Welt und auf den viertgrößten Seehafen Taiwans zurück.](/article-images/geography/keelung-03.webp)
+![Luftbild des Hafens von Keelung, 2017. Der Hafenrückgrat, das während der japanischen Kolonialherrschaft in fünf Phasen errichtet wurde, erstreckt sich bis heute. Nach dem historischen Höchststand 1984 als siebtgrößter Containerhafen der Welt, verzeichnete er jährlich Rückgänge.](/article-images/geography/keelung-03.webp)
 
 ### Dann geschah drei Dinge gleichzeitig
 
 Ab der zweiten Hälfte der 1960er Jahre, nutzte der Hafen von Kaohsiung seine Vorteile durch weite Hinterlassetzung und Erweiterung des Containerzentrums, und ab 1969 übertraf er den geographisch begrenzten Hafen von Keelung[^18]. 1979 eröffnete der internationale Flughafen Taoyuan–Chiang Kai-shek, und der Passagierverkehr Taiwans wanderte vom Hafen von Keelung zum Flughafen in Taoyuan aus. Niemand kam mehr mit dem Schiff nach Taiwan. In den 1980er Jahren zerbrach der Bergbau in Jinbu, Jiufen und Jioufen zusammen, und die wichtigste Industrie hinter dem Hafen von Keelung verschwand.
 
-Drei Dinge gleichzeitig, fiel der Hafen von Keelung von Platz sieben auf Platz 113 der Welt im Jahr 2018, und auf den viertgrößten Seehafen Taiwans[^19]. „**Von 2.09 Millionen TEU im Jahr 2005 auf 1.45 Millionen TEU im Jahr 2015, ein Rückgang von 30 %**“ (Bericht des Autors: „130 Jahre Hafen von Keelung“[^17]).
+Drei Dinge geschahen gleichzeitig, und der Hafen von Keelung rutschte vom siebten Platz der Welt immer weiter ab. Als der Hafen Taipeh 2009 den Containerbetrieb aufnahm, traf das Keelung unmittelbar: „**Von 2.09 Millionen TEU im Jahr 2005 auf 1.45 Millionen TEU im Jahr 2015, ein Rückgang von 30 %**“ (Bericht des Autors: „130 Jahre Hafen von Keelung“[^17]).
 
-> **✦** „**Ein Hafenprojekt ist wie ein Zug der Eisenbahn in Keelung — wenn er in Bewegung ist, ist er lebendig und energiegeladen; wenn er stillsteht, ist er genau so müde wie heute.**“ (Zitat des Autors, zitiert von einem Hafenarbeiter in Keelung[^17])
+> **✦** „**Ein Hafenprojekt ist wie ein Zug der Eisenbahn in Keelung — wenn er in Bewegung ist, ist er lebendig und energiegeladen; wenn er stillsteht, ist er genau so müde wie heute.**“ (Tsao Yu-min, Vorsitzender der aus Keelung stammenden Reederei-Agentur Nanchang, 2016 im Interview mit The Reporter[^17])
 
 ## Die Fischermarkt-Fronten von Mianxian, 1882er Grüner Bohnen-Kuchen
 
@@ -164,11 +164,11 @@ Das ist eine Stadt mit 360.000 Einwohnern. Aber unter diesen 360.000 Menschen ga
 
 Im April 2026 betrug die Bevölkerung von Keelung 359.102 Einwohner und war damit unter die 360.000-Marke gesunken[^28].
 
-Erster Platz im Land bei der übergreifenden Pendlerrate: 39,2 %[^17]. Die Leerstandsquote beträgt 26 %. Wie der Reporter in seinem Artikel _„Keelung baut 130 Jahre“_ prägnant formuliert: _„Keelung belegt zwei Spitzenreiterpositionen im Land: Mit 39,2 % übergreifender Pendlerquote ab 15 Jahren und einer Leerstandsquote von 26 %.“_[^17] Aus einem anderen Interview des Reporters während der Absetzungskampagne ist die Stimme der Stadtbewohner zu hören – und die häufigste Emotion ist Erschöpfung: _„Wer auch immer kommt, es ist immer dasselbe.“_ (Absetzungskampagne, Stadtrat Xie Xueqi[^27]).
+Erster Platz im Land bei der übergreifenden Pendlerrate: 39,2 %[^17]. Die Leerstandsquote beträgt 26 %. Diese Zahlen stammen aus der Volks- und Wohnungszählung von 2010; der Artikel, der sie nennt, erschien 2016. Wie der Reporter in seinem Artikel _„Keelung baut 130 Jahre“_ prägnant formuliert: _„Keelung belegt zwei Spitzenreiterpositionen im Land: Mit 39,2 % übergreifender Pendlerquote ab 15 Jahren und einer Leerstandsquote von 26 %.“_[^17] Aus einem anderen Interview des Reporters während der Absetzungskampagne ist die Stimme der Stadtbewohner zu hören – und die häufigste Emotion ist Erschöpfung: _„Wer auch immer kommt, es ist immer dasselbe.“_ (Absetzungskampagne, Stadtrat Xie Xueqi[^27]).
 
 Im Jahr 2025 erhöhte die Stadtregierung von Keelung die Kinderbetreuungszulage von 20.000 auf 30.000 Dollar – doch \*„im Vergleich zu Taipeh und New Taipei fehlt noch viel.“ Keelung verfügt über keine U-Bahn; der Busterminal der Kuo-Chung-Bus-Gesellschaft in Keelung ist 24 Stunden am Tag in Betrieb und stellt die physische Verbindung zwischen dieser Stadt und der Hauptstadt dar.
 
-Noch tiefergehend ist eine weitere Zahl: _„Die Menschen haben kein Vertrauen in diese Stadt, sie fühlen sich schämen, Keelunger zu sein.“_[^17] Dieser Zitat stammt aus dem Artikel _„Keelung baut 130 Jahre“_ des Reporters, in dem Bewohner von Keelung interviewt wurden. Eine Stadt, die 1984 als siebtgrößte Hafenstadt der Welt galt, fühlen sich 2026 ihre Einwohner _„schämen, Keelunger zu sein.“_ Dieses Gefälle trägt sich in den Schultern jedes der 39 % Pendler von Keelung aus.
+Tiefer liegt die Stimmung. 2016 beschrieb der damalige Bürgermeister Lin Yu-chang seine Mitbürger gegenüber The Reporter so: _„Lange Zeit hatten die Menschen kaum Vertrauen in diese Stadt; es fühlte sich ein wenig beschämend an zu sagen, man sei aus Keelung.“_[^17] Das sagte das Stadtoberhaupt selbst. Eine Stadt, deren Hafen 1984 der siebtgrößte der Welt war, und drei Jahrzehnte später räumt selbst ihr Bürgermeister ein, dass sich die Einwohner ein wenig schämen. Dieses Gefälle trägt jeder Keelunger, der über die Kreisgrenze pendelt.
 
 Doch wenn man mit echten Keelungern spricht, stellt man schnell fest, dass **sie dieser Erzählung nicht besonders starken Glauben schenken**. Sie wissen, dass Taipeh sie nicht sieht – doch sie brauchen Taipeh auch nicht, um zu sehen. Sie haben das nächtliche Klagelied vom Basar in Qianding, sie haben die skurrilen Landschaften von Arles und den farbenfrohen Häusern, sie haben das 1855 begrenzte Nachfahrenfest der Clan-Nachfahren und sie haben das 1882 gegründete Grüne-Bohnen-Tee-Haus. Diese Dinge brauchen keine Bestätigung von Taipeh.
 
@@ -253,8 +253,6 @@ Lizenzbedingungen: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0
 [^17]: [130 Jahre Hafenbau in Keelung – ein Versprechen der Stadttransformation – Reporter](https://www.twreporter.org/a/keelung-port-130th-anniversary) — Tiefgehender Langtext von Reporters Keelung, einschließlich '1984 als 7. größter Containerschiffshafen der Welt' '2005 mit 2,09 Millionen TEU sank auf 1,45 Millionen 2015' 'Pendlerquote 39,2%, Leerstandquote 26%' und weiteren Schlüsseldaten zur Transformationspolitik von Lin Yushuang.
 
 [^18]: [Hafen von Kaohsiung – Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%AB%98%E9%9B%84%E6%B8%AF) — 1969 eröffnetes erstes Containerzentrum auf der Insel Zhongdao, Geschichte der schrittweisen Überholung des Hafens von Keelung ab den 1960er Jahren.
-
-[^19]: Der Hafen von Keelung belegte 2018 den 113. Platz weltweit und war der vierte größte Seehafen Taiwans – zitiert aus dem Bericht '130 Jahre Hafenbau in Keelung'[^17], und steht im Zusammenhang mit der oben genannten 30%igen Abnahme der Containerzahlen.
 
 [^20]: [Hundertjährige Wu-Jia-Ding-Braten – Lächeln Taiwans](https://smiletaiwan.cw.com.tw/article/567) — 1919 in der Tempelgasse gegründet, Gründer Wu Xianfu (1903–1986), Spitzname 'Fleischbrei Xuan', Geschichte der drei Generationen, die in den 1960er Jahren von Fuzhou kleine Stände übernahm, Stand-Nr. 27–2.
 

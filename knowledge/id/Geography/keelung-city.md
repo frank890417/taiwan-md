@@ -113,15 +113,15 @@ Lalu datang 1984.
 
 "**1984 (Pelabuhan Keelung) bahkan menduduki peringkat ketujuh pelabuhan peti kemas dunia**"[^17]. Ini puncak sejarah Keelung sebagai pelabuhan. Sebuah pelabuhan kecil curah hujan 3.000 milimeter, pernah jadi simpul ketujuh jaringan pelayaran dunia.
 
-![Gambaran atas Pelabuhan Keelung, 2017. Kerangka pelabuhan lima tahap era Jepang berlanjut ke hari ini, setelah puncak sejarah 1984 pelabuhan peti kemas ketujuh dunia berkurang tiap tahun, 2018 turun jadi peringkat 113 dunia, pelabuhan komersial keempat Taiwan.](/article-images/geography/keelung-03.webp)
+![Gambaran atas Pelabuhan Keelung, 2017. Kerangka pelabuhan lima tahap era Jepang berlanjut ke hari ini, setelah puncak sejarah 1984 pelabuhan peti kemas ketujuh dunia berkurang tiap tahun.](/article-images/geography/keelung-03.webp)
 
 ### Lalu Tiga Hal Terjadi Bersamaan
 
 1960-an akhir mulai, Pelabuhan Kaohsiung berbekal腹地 luas dan perluasan pusat peti kemas, dari 1969 mulai mengungguli Pelabuhan Keelung yang腹地 terbatas[^18]. 1979 Bandara Internasional Chiang Kai-shek Taoyuan beroperasi, gerbang penumpang Taiwan ke luar negeri dari Pelabuhan Keelung pindah ke Taoyuan. Tidak ada lagi orang naik kapal ke Taiwan. 1980-an lingkaran pertambangan Jinguashi, Jiufen, Ruifang runtuh, industri腹地 terbesar Pelabuhan Keelung hilang.
 
-Tiga hal terjadi bersamaan, Pelabuhan Keelung dari dunia ketujuh turun jadi 2018 dunia 113, pelabuhan komersial keempat Taiwan[^19]. "**2005 2,09 juta TEU, menurun jadi 2015 1,45 juta TEU, penurunan 30%**" (Reporter "Pembangunan Pelabuhan Keelung 130 Tahun"[^17]).
+Tiga hal terjadi bersamaan, dan Pelabuhan Keelung terus merosot dari peringkat ketujuh dunia. Setelah Pelabuhan Taipei mulai menangani peti kemas pada 2009, pukulannya langsung terasa: "**2005 2,09 juta TEU, menurun jadi 2015 1,45 juta TEU, penurunan 30%**" (Reporter "Pembangunan Pelabuhan Keelung 130 Tahun"[^17]).
 
-> **✦** "**Bisnis pelabuhan adalah industri lokomotif Keelung, bergerak potensi tak terbatas, sekali berhenti, jadi seperti sekarang ini sekarat.**" (Kutipan Reporter, dikutip dari pekerja Pelabuhan Keelung[^17])
+> **✦** "**Bisnis pelabuhan adalah industri lokomotif Keelung, bergerak potensi tak terbatas, sekali berhenti, jadi seperti sekarang ini sekarat.**" (Tsao Yu-min, pimpinan agen pelayaran Nanchang yang berawal di Keelung, diwawancarai The Reporter pada 2016[^17])
 
 ## Dingbiancuo Fuzhou Warung Miaokou, Kue Kacang Hijau 1882
 
@@ -164,11 +164,11 @@ Ini adalah kota kecil dengan 360.000 penduduk. Tetapi dari 360.000 orang ini, ad
 
 April 2026, populasi Keelung 359.102 orang, sudah turun di bawah 360 ribu[^28].
 
-Tingkat bepergian kerja lintas kabupaten/kota nasional pertama: 39,2%[^17]. Tingkat rumah kosong 26%. Reporter "Pembangunan Pelabuhan Keelung 130 Tahun" tulis jujur: "**Keelung meraih dua peringkat pertama nasional, masing-masing tingkat bepergian kerja lintas kabupaten/kota usia 15+ 39,2%, tingkat rumah kosong 26%**"[^17]. Dari suara warga Reporter artikel lain kasus pemecatan wawancara, paling sering keluar kelelahan: "Siapa jadi sama aja" (Kepala Desa pro-pemecatan Dai Xueli)[^27].
+Tingkat bepergian kerja lintas kabupaten/kota nasional pertama: 39,2%[^17]. Tingkat rumah kosong 26%. Ini angka sensus penduduk dan perumahan 2010; laporan yang memuatnya terbit pada 2016. Reporter "Pembangunan Pelabuhan Keelung 130 Tahun" tulis jujur: "**Keelung meraih dua peringkat pertama nasional, masing-masing tingkat bepergian kerja lintas kabupaten/kota usia 15+ 39,2%, tingkat rumah kosong 26%**"[^17]. Dari suara warga Reporter artikel lain kasus pemecatan wawancara, paling sering keluar kelelahan: "Siapa jadi sama aja" (Kepala Desa pro-pemecatan Dai Xueli)[^27].
 
 2025 Pemerintah Kota Keelung naikkan subsidi kelahiran dari 20 ribu jadi 30 ribu, tapi "dibanding Taipei, New Taipei masih kurang". Keelung tidak punya MRT, Stasiun Kuo-kuang Keelung operasional 24 jam, hubungan fisik paling nyata kota ini dengan ibukota.
 
-Angka lebih dalam ini: "**Orang tidak percaya kota ini, rasanya bilang saya orang Keelung agak malu.**"[^17] Kalimat ini dari warga Keelung di artikel Reporter "Pembangunan Pelabuhan Keelung 130 Tahun". Sebuah kota pelabuhan dunia ketujuh 1984, 2026 warganya "bilang saya orang Keelung agak malu". Kesenjangan ini, menempel di setiap 39% bepergian kerja lintas kabupaten/kota orang Keelung.
+Lapisan yang lebih dalam adalah soal semangat warga. Pada 2016, wali kota saat itu, Lin Yu-chang, menggambarkan warganya kepada The Reporter: "**Lama sekali orang kurang percaya pada kota ini, rasanya agak malu mengaku orang Keelung.**"[^17] Yang mengatakannya adalah wali kota sendiri. Kota dengan pelabuhan ketujuh dunia pada 1984, dan tiga dekade kemudian wali kotanya pun mengakui rasa itu. Kesenjangan ini ditanggung setiap warga Keelung yang bekerja di luar daerahnya.
 
 Tapi Anda ngobrol sama orang Keelung nyata, temukan mereka **sendiri tidak terlalu percaya narasi ini**. Mereka tahu Taipei tak lihat mereka, tapi mereka tidak terlalu butuh Taipei lihat. Mereka punya suara lelang tengah malam Kanzi Ding, pemandangan aneh Argena dan rumah warna-warni berdampingan, festival Zhongyuan nama marga 1855 sampai sekarang, toko kue kacang hijau 1882. Barang ini tidak butuh Taipei validasi.
 
@@ -253,8 +253,6 @@ Ketentuan lisensi: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0
 [^17]: [Pembangunan Pelabuhan Keelung 130 Tahun, Janji Transformasi Kota Pinggiran — Reporter](https://www.twreporter.org/a/keelung-port-130th-anniversary) — Reporter artikel panjang Keelung, isi "1984 dunia ketujuh pelabuhan peti kemas", "2005 2,09 juta TEU turun 2015 1,45 juta", "tingkat bepergian kerja lintas kabupaten/kota 39,2%, tingkat rumah kosong 26%" kutipan inti kebijakan transformasi Lin Youchang data kunci.
 
 [^18]: [Pelabuhan Kaohsiung — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%AB%98%E9%9B%84%E6%B8%AF) — 1969 Kawasan Pelabuhan Komersial Zhongdao Pusat Peti Kemas Pertama beroperasi, 1960-an mulai bertahap mengungguli Pelabuhan Keelung sejarah perluasan Kaohsiung.
-
-[^19]: Pelabuhan Keelung 2018 peringkat dunia 113, pelabuhan komersial Taiwan keempat — dikutip Reporter "Pembangunan Pelabuhan Keelung 130 Tahun" artikel sama[^17], berkaitan data penurunan peti kemas 30%前述.
 
 [^20]: [Warung Dingbiancuo Keluarga Wu Ratusan Tahun — Senyum Taiwan](https://smiletaiwan.cw.com.tw/article/567) — 1919 Miaokou didirikan, pendiri Wu Tianfu 1903-1986, julukan "Sup Daging Lancar", 1960-an terima warung Fuzhou sebelah, nomor los 27-2 tiga generasi sejarah.
 
