@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T19:54:42+08:00",
-    "zhCommitHead": "7bb3a79354",
+    "lastUpdated": "2026-12-14T20:06:01+08:00",
+    "zhCommitHead": "9ca8377f7a",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1229,
+        "fresh": 1230,
         "stale": 26,
         "metadata_stale": 6,
-        "missing": 50,
+        "missing": 49,
         "orphan": 0
       },
       "id": {
@@ -193527,7 +193527,20 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/taipei-air-raid-1945.md",
+          "translatedFrom": "History/臺北大空襲.md",
+          "sourceCommitSha": "a4afdff4c9",
+          "sourceContentHash": "sha256:b957b5926300d4c5",
+          "sourceBodyHash": "sha256:733a16949412b568",
+          "translatedAt": "2026-12-14T09:24:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 50220,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -199622,8 +199635,8 @@
           "sourceContentHash": "sha256:5eac1442416be05c",
           "sourceBodyHash": "sha256:f564e694e0bcc468",
           "translatedAt": "2026-12-14T09:24:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9ca8377f",
+          "translationLastModified": "2026-12-14T19:54:42+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 56510,
@@ -205851,11 +205864,11 @@
           "sourceContentHash": "sha256:1d845e1ea7b3dab8",
           "sourceBodyHash": "sha256:ebf68b03d110c8f2",
           "translatedAt": "2026-12-14T10:54:29.783863+00:00",
-          "translationLastCommit": "95e53612",
-          "translationLastModified": "2026-12-14T05:26:26+08:00",
+          "translationLastCommit": "9ca8377f",
+          "translationLastModified": "2026-12-14T19:54:42+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 57516,
+          "bytes": 57518,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
