@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T12:54:24+08:00",
-    "zhCommitHead": "b895616e66",
+    "lastUpdated": "2026-12-14T12:59:59+08:00",
+    "zhCommitHead": "cb1bf2152d",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,18 +20,18 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1237,
+        "fresh": 1238,
         "stale": 19,
         "metadata_stale": 12,
-        "missing": 43,
+        "missing": 42,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1230,
+        "fresh": 1231,
         "stale": 22,
         "metadata_stale": 14,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       },
       "ko": {
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 27,
         "metadata_stale": 9,
-        "missing": 49,
+        "missing": 48,
         "orphan": 0
       },
       "ru": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1179,
+        "fresh": 1180,
         "stale": 44,
         "metadata_stale": 41,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       }
     },
@@ -168083,8 +168083,8 @@
           "sourceContentHash": "sha256:8c00eacb849372f3",
           "sourceBodyHash": "sha256:126459aa5d12ee63",
           "translatedAt": "2026-12-14T09:24:32+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cb1bf215",
+          "translationLastModified": "2026-12-14T12:54:25+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 51869,
@@ -203800,7 +203800,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/heping-hospital-sars-lockdown.md",
+          "translatedFrom": "History/和平封院.md",
+          "sourceCommitSha": "cd07dab98f",
+          "sourceContentHash": "sha256:b0c333ab70bed898",
+          "sourceBodyHash": "sha256:8a2547a99b2730bc",
+          "translatedAt": "2026-12-14T09:24:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 42884,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/History/heping-hospital-sars-lockdown.md",
@@ -203809,8 +203822,8 @@
           "sourceContentHash": "sha256:b0c333ab70bed898",
           "sourceBodyHash": "sha256:8a2547a99b2730bc",
           "translatedAt": "2026-12-14T09:24:32+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cb1bf215",
+          "translationLastModified": "2026-12-14T12:54:25+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 49077,
@@ -203819,7 +203832,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/heping-hospital-sars-lockdown.md",
+          "translatedFrom": "History/和平封院.md",
+          "sourceCommitSha": "cd07dab98f",
+          "sourceContentHash": "sha256:b0c333ab70bed898",
+          "sourceBodyHash": "sha256:8a2547a99b2730bc",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 31451,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -239689,8 +239715,8 @@
           "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
           "sourceBodyHash": "sha256:4028020233d16c36",
           "translatedAt": "2026-12-14T09:24:32+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cb1bf215",
+          "translationLastModified": "2026-12-14T12:54:25+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 46417,
@@ -243205,10 +243231,36 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Culture/hongye-little-league-baseball-fever.md",
+          "translatedFrom": "Culture/紅葉少棒與棒球狂熱.md",
+          "sourceCommitSha": "649e393c17",
+          "sourceContentHash": "sha256:6b1eac0b83489c68",
+          "sourceBodyHash": "sha256:60c38896de013e21",
+          "translatedAt": "2026-12-14T09:23:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 29510,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/hongye-little-league-baseball-fever.md",
+          "translatedFrom": "Culture/紅葉少棒與棒球狂熱.md",
+          "sourceCommitSha": "649e393c17",
+          "sourceContentHash": "sha256:6b1eac0b83489c68",
+          "sourceBodyHash": "sha256:60c38896de013e21",
+          "translatedAt": "2026-12-14T09:24:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 28261,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -243241,8 +243293,8 @@
           "sourceContentHash": "sha256:6b1eac0b83489c68",
           "sourceBodyHash": "sha256:60c38896de013e21",
           "translatedAt": "2026-12-14T09:24:32+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cb1bf215",
+          "translationLastModified": "2026-12-14T12:54:25+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 43785,
