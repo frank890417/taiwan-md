@@ -2254,9 +2254,10 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **可能層級**：操作規則（`.husky/pre-push`）
 - **instances**：
   - 2026-12-13 twmd-maintainer-am 本機 main 對 origin 9/24 收斂：`babel-push-every --once --min 1` 三輪被 `cannot lock ref` 拒（pre-push 3–5 分鐘內 origin 被審稿子代理的合併推進 3–20 個 commit），子代理收工、origin 靜下來後第四輪才上；另兩個審稿子代理各自回報 `lib/check-parallel-actor.sh --status` 在 pre-push 裡卡 8–10 分鐘（單獨跑 24 秒），推投稿者分支撞背景時限 → memory/2026-12-13-083121-twmd-maintainer-am.md
+  - 2026-12-14 twmd-maintainer-am：開推時已 12/64（本班 21 個 PR 合併推進 origin），`git push origin main` 的 pre-push 跑 `article-health.py --all --profile=ci-deploy` 約 8 分鐘（同時有 sync:build 在跑），跑完才回 non-fast-forward 拒推，hook 沒先 rebase，白跑一整套閘門。改走 §1.1b：凍結 nightly → `babel-push-every --once --min 1`，第一次被 embeddings-nightly 遺留未 commit 的 MEMORY.md 擋（would be overwritten by merge），補提交後一輪上，收 0/0 → memory/2026-12-14-090939-twmd-maintainer-am.md
 - **相關**：REFLEXES #68 多核心 git 協調
-- **verification_count**: 2
-- **候選機械化**：pre-push 結束前再量一次遠端 ref，已前進且只差資料或譯文時印出提示；是否讓第二次重試略過耗時段屬閘門判準，需另議
+- **verification_count**: 3
+- **候選機械化**：pre-push 結束前再量一次遠端 ref，已前進且只差資料或譯文時印出提示；是否讓第二次重試略過耗時段屬閘門判準，需另議。12-14 補：pre-push **開頭**先 fetch 量 behind，>0 就立刻拒並提示走 push-every（便宜的檢查放在昂貴的閘門前面）——屬閘門改動，vc=3 達 distill 閾值，交下次 distill
 
 ### 2026-12-06 semiont-heartbeat — 翻譯指南寫了詞表，載入器在它前面就截斷了
 
