@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T15:58:33+08:00",
-    "zhCommitHead": "183960248e",
+    "lastUpdated": "2026-12-14T16:02:40+08:00",
+    "zhCommitHead": "5581cbd084",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1245,
+        "fresh": 1246,
         "stale": 14,
         "metadata_stale": 12,
-        "missing": 40,
+        "missing": 39,
         "orphan": 0
       },
       "ja": {
@@ -37206,8 +37206,8 @@
           "sourceContentHash": "sha256:118ecb4a3e16ef86",
           "sourceBodyHash": "sha256:f60423948d02378a",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "dbff51c5",
-          "translationLastModified": "2026-11-19T05:05:32+08:00",
+          "translationLastCommit": "5581cbd0",
+          "translationLastModified": "2026-12-14T15:58:34+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 7357,
@@ -43565,8 +43565,8 @@
           "sourceContentHash": "sha256:1f8731fe208abaaa",
           "sourceBodyHash": "sha256:ffe347c4dce071ed",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "dbff51c5",
-          "translationLastModified": "2026-11-19T05:05:32+08:00",
+          "translationLastCommit": "5581cbd0",
+          "translationLastModified": "2026-12-14T15:58:34+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 9186,
@@ -179598,8 +179598,8 @@
           "sourceContentHash": "sha256:62e19be116816b0d",
           "sourceBodyHash": "sha256:4c6edcaca7eb6ea9",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "01bf696c",
-          "translationLastModified": "2026-07-25T08:39:49+08:00",
+          "translationLastCommit": "5581cbd0",
+          "translationLastModified": "2026-12-14T15:58:34+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 16321,
@@ -188106,8 +188106,8 @@
           "sourceContentHash": "sha256:c85026e28d80cf65",
           "sourceBodyHash": "sha256:03d08a9a7732fc3b",
           "translatedAt": "2026-12-14T07:01:55.949846+00:00",
-          "translationLastCommit": "2ce8b5e2",
-          "translationLastModified": "2026-12-13T14:56:51+08:00",
+          "translationLastCommit": "5581cbd0",
+          "translationLastModified": "2026-12-14T15:58:34+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 15243,
@@ -207091,7 +207091,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/375-rent-reduction.md",
+          "translatedFrom": "History/三七五減租.md",
+          "sourceCommitSha": "c1912d438d",
+          "sourceContentHash": "sha256:db79400482211c72",
+          "sourceBodyHash": "sha256:c96fb5d59893732e",
+          "translatedAt": "2026-12-14T09:23:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 42860,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -239952,8 +239965,8 @@
           "sourceContentHash": "sha256:5867a6777eac5ba6",
           "sourceBodyHash": "sha256:0ba43d232ca8dafd",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "1f17f879",
-          "translationLastModified": "2026-11-19T06:36:24+08:00",
+          "translationLastCommit": "5581cbd0",
+          "translationLastModified": "2026-12-14T15:58:34+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 7669,
@@ -240721,8 +240734,8 @@
           "sourceContentHash": "sha256:5ee0275f2bb2fa89",
           "sourceBodyHash": "sha256:d989493925011e07",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5581cbd0",
+          "translationLastModified": "2026-12-14T15:58:34+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 29110,
