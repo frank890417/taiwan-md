@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:82ff83a5974bef45'
-sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-28T21:13:56.024004+00:00'
+sourceCommitSha: '089ca3afe4'
+sourceContentHash: 'sha256:193071cbcf60cee1'
+sourceBodyHash: 'sha256:c1245d3578f85670'
+translatedAt: '2026-12-14T06:49:11.437353+00:00'
 ---
 
 **30 segundos de visão geral:** Em 15 de junho de 1949, Taiwan trocou 40.000 velhos dólares de Taiwan por 1 novo dólar de Taiwan, tentando frear uma hiperinflação já descontrolada. Curiosamente, essa moeda que de fato circulava no dia a dia só se tornou oficialmente a moeda da República da China (Taiwan) na legislação em 2000. A história do novo dólar de Taiwan, portanto, não se resume à troca de cédulas — é também um relato sobre como a confiança, o nome legal e a vida cotidiana correram uma atrás da outra.
@@ -90,17 +90,17 @@ A moeda costuma ser imaginada como algo de uso nacional, mas as cédulas de circ
 
 ## As cédulas começam a retratar uma ilha
 
-As imagens das cédulas iniciais do Novo Dólar de Taiwan estavam ligadas principalmente a figuras políticas e órgãos governamentais. Nos anos 1960, cédulas no formato horizontal surgiram gradualmente, e paisagens como a Ponte de Xiluo (西螺大橋), a Rodovia Suhua (蘇花公路) e o Farol de Eluanbi (鵝鑾鼻燈塔) também entraram nas cédulas em circulação. Naquele tempo, uma cédula de dez não representava só poder de compra, levava obras públicas e infraestrutura de transporte para a carteira de cada um. [^2]
+Nas primeiras versões do Novo Dólar de Taiwan, as imagens estavam fortemente ligadas a figuras políticas e órgãos governamentais. Na década de 1960, as cédulas em formato horizontal começaram a surgir gradualmente, e paisagens como a Ponte Xiluo, a Rodovia Suhua e o Farol de Eluanbi passaram a ser incluídas nas notas em circulação. Naquela época, uma nota de NT$10 não representava apenas poder de compra, mas também trazia obras públicas e infraestrutura de transporte para dentro da carteira de cada pessoa. [^2]
 
-Em 1980, o Banco Central emitiu pela primeira vez cédulas grandes de quinhentos e mil. Em 1988, a cédula de cem ficou vermelha, e ganhou braille, para que deficientes visuais identificassem mais facilmente o valor. O vermelho depois se ligou ao costume popular de dispor cédulas de cem formando o caractere "囍" (dupla felicidade) em casamentos. [^2]
+Em 1980, o Banco Central emitiu pela primeira vez as notas de NT$500 e NT$1.000. Em 1988, a nota de NT$100 mudou para a cor vermelha e passou a incluir braile, facilitando a identificação do valor por pessoas com deficiência visual. Posteriormente, o vermelho acabou sendo associado ao costume popular de organizar notas de NT$100 no formato do caractere 「囍」 (felicidade dupla) em casamentos. [^2]
 
-A nova série de 2000 mudou a direção das imagens. Dados do Banco Central mostram que as cédulas e moedas atuais têm valores de cem, duzentos, quinhentos, mil e dois mil, e usam nova tecnologia antifalsificação. Nelas, o Monte Jade (Yushan) (玉山) na cédula de mil, o Monte Nanhu (Nanhu Dashan) (南湖大山) na de dois mil, e o Monte Dabajian (Dabajian Shan) (大霸尖山) com o faisão-de-mikado (帝雉) na de quinhentos, fazem paisagens naturais e espécies parte do cotidiano nacional. [^4] [^7]
+A nova série de 2000 mudou a direção das imagens. Dados do Banco Central mostram que os valores das cédulas atuais incluem NT$100, NT$200, NT$500, NT$1.000 e NT$2.000, utilizando novas tecnologias de segurança contra falsificação. [^4] Ao virar as três últimas notas para o verso, vê-se que a nota de NT$500 apresenta o Monte Dabajian e um cervo-da-malásia; a de NT$1.000 traz o Monte Yushan e o cacatua-de-formosa; e a de NT$2.000 exibe as Montanhas Nanhu e o salmão-de-Taiwan. [^7] [^10]
 
-A explicação do Museu de Cédulas e Moedas do Banco Central (中央銀行券幣博物館) sobre as imagens das cédulas também deixa esta mudança clara: a cédula pode ser como um país em miniatura, mostrando através de edifícios históricos, fauna e flora nativas e montanhas como um lugar quer ser lembrado. [^7]
+A explicação do Museu de Cédulas e Moedas do Banco Central sobre as imagens das cédulas também deixa clara essa mudança: uma nota pode ser como um país em miniatura, apresentando a imagem que um lugar deseja que seja lembrado por meio de edifícios históricos, flora, fauna nativas e montanhas. [^7]
 
-Isso não significa que as cédulas tenham se desligado da política. O Palácio Presidencial (總統府) na cédula de duzentos continua sendo edifício político, o Monte Jade na de mil não é foto de paisagem pura. Escolher o que entra na carteira e o que fica fora da cédula sempre foi uma escolha cultural. Só que após 2000, esta escolha não gira mais só em torno de figuras políticas, e passa a colocar ecologia, terra e paisagens nativas na mesma cédula. [^2] [^7]
+Isso não significa que as cédulas tenham se desvinculado da política. A Presidência na nota de NT$200 ainda é um edifício político, e o Monte Yushan na nota de NT$1.000 não é apenas uma foto de paisagem. Escolher o que entra na carteira e o que fica fora das cédulas é, por natureza, uma escolha cultural. Apenas que, após o ano 2000, esse conjunto de escolhas deixou de girar exclusivamente em torno de figuras políticas e começou a colocar ecologia, território e paisagens locais na mesma nota. [^2] [^7]
 
-📝 Nota do curador: O verso da cédula não é espaço vazio. Ele conta sorrateiramente quais montanhas, quais edifícios e quais pessoas uma época quer colocar na mão de cada um.
+📝 Nota do curador: O verso de uma cédula não é apenas um espaço. Ele revela silenciosamente quais montanhas, quais edifícios e quais pessoas uma era deseja colocar nas mãos de cada cidadão.
 
 ## Confiança não é valor fixo
 
@@ -132,20 +132,22 @@ O Novo Dólar de Taiwan só obteve nome legal em 2000, mas já em 1949 foi forç
 
 ## Referências
 
-[^1]: [Administração de Arquivos do Conselho de Desenvolvimento Nacional (國家發展委員會檔案管理局): Quarenta mil por um: a emissão e circulação do Novo Dólar de Taiwan](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Com base nos arquivos do Yuan Executivo (行政院), Banco de Taiwan e Banco Central, explica a reforma monetária de 1949, quarenta mil por um, teto de emissão, hiperinflação e cédulas de circulação restrita de Kinmen (金門) e Matsu (馬祖).
+[^1]: [Administração de Arquivos do Conselho de Desenvolvimento Nacional: Quarenta mil para um: A emissão e circulação do Novo Dólar de Taiwan](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Utiliza arquivos do Executivo, do Bank of Taiwan e do Banco Central para explicar a reforma monetária de 1949, a conversão de 40.000 para NT$1, o limite de emissão, a hiperinflação e as cédulas restritas às áreas de Kinmen e Matsu.
 
-[^2]: [Administração de Arquivos do Conselho de Desenvolvimento Nacional (國家發展委員會檔案管理局): Do vertical para o horizontal: a emissão e evolução das cédulas do Novo Dólar de Taiwan](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Rastreia através de arquivos nacionais as cédulas horizontais, a retomada do Banco Central, a emissão por zonas das ilhas exteriores, o design da cédula de cem e a mudança institucional de emissão direta em 2000.
+[^2]: [Administração de Arquivos do Conselho de Desenvolvimento Nacional: De vertical para horizontal: A emissão e evolução das cédulas do Novo Dólar de Taiwan](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Rastreia, através de arquivos nacionais, a transição para cédulas em formato horizontal, o reinício das atividades do Banco Central, a emissão regional nas ilhas periféricas, o design da nota de NT$100 e as mudanças no sistema de emissão direta em 2000.
 
-[^3]: [Museu do Ministério das Finanças (財政部): Banco de Taiwan emite nota de amostra do Novo Dólar de Taiwan](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Materiais históricos em inglês do Ministério das Finanças organizam a história de emissão do dólar de Taiwan e do Novo Dólar de Taiwan, sistema de reservas, mudanças de valor, assumida gestão do Banco Central e tecnologia de impressão antifalsificação.
+[^3]: [Ministry of Finance Museum: Bank of Taiwan issues New Taiwan Dollar specimen note](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Materiais históricos em inglês do Ministério das Finanças que organizam a história da emissão do antigo dólar de Taiwan e do Novo Dólar de Taiwan, o sistema de reservas, as mudanças nos valores faciais, a assunção de controle pelo Banco Central e as tecnologias de impressão contra falsificação.
 
-[^4]: [Banco Central: Cédulas e Moedas do Novo Dólar de Taiwan](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — O Banco Central explica a nova série de cédulas e moedas de 2000, composição de valores, tipos de moedas e a proporção de cada valor de cédula no total em circulação em 2014.
+[^4]: [Central Bank: New Taiwan Dollar Notes and Coins](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — O Banco Central explica a nova série de cédulas e moedas de 2000, a composição dos valores faciais, os tipos de moedas e a proporção de cada valor facial no valor total em circulação em 2014.
 
-[^5]: [Taipei Times: Taiwan in Time: How the New Taiwan dollar became the national currency](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Reportagem histórica em inglês traça a controvérsia de nome do Novo Dólar de Taiwan de moeda local a moeda legal, a retomada do Banco Central e a definição legal de 2000.
+[^5]: [Taipei Times: Taiwan in Time: How the New Taiwan dollar became the national currency](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Uma reportagem histórica em inglês que analisa a controvérsia da nomenclatura do Novo Dólar de Taiwan, desde moeda local até moeda legal, o reinício das atividades do Banco Central e sua oficialização em 2000.
 
-[^6]: [G. E. Makinen: The Taiwanese Hyperinflation and Stabilization of 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Página de detalhes de artigo de periódico econômico indexado no RePEc, registra a bibliografia e o contexto acadêmico da pesquisa sobre inflação e estabilização em Taiwan de 1945 a 1952.
+[^6]: [G. E. Makinen: The Taiwanese Hyperinflation and Stabilization of 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Página de detalhes de um artigo de periódico econômico incluído no RePEc, registrando a bibliografia e o contexto acadêmico dos estudos sobre a inflação e estabilização em Taiwan entre 1945 e 1952.
 
-[^7]: [Museu de Cédulas e Moedas do Banco Central (中央銀行券幣博物館): A Cédula e Seu Design Contam uma História](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — O Museu de Cédulas e Moedas do Banco Central explica as montanhas, edifícios, espécies nativas e imagens antifalsificação nas cédulas atuais, e fornece o contexto específico de cada padrão por valor.
+[^7]: [Central Bank Currency Museum: The Banknote and Its Design Tell a Story](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — O Museu da Moeda do Banco Central explica as montanhas, edifícios, espécies nativas e imagens de segurança nas cédulas atuais, fornecendo o contexto específico dos padrões de cada valor facial.
 
-[^8]: [Instituto de História de Taiwan da Academia Sinica (中央研究院臺灣史研究所): A Hiperinflação de Preços em Taiwan Pós-Guerra (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Página bibliográfica acadêmica do Instituto de História de Taiwan da Academia Sinica, fornece o título formal, publicação e período da pesquisa de Wu Tsung-min (吳聰敏) sobre a hiperinflação de preços pós-guerra.
+[^8]: [Academia Sinica Institute of Taiwan History: Hiperinflação de preços no pós-guerra em Taiwan (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Página bibliográfica acadêmica do Instituto de História de Taiwan da Academia Sinica, fornecendo o título oficial, a publicação e o período de tempo da pesquisa de Wu Tsung-min sobre a hiperinflação no pós-guerra.
 
-[^9]: [Banco de Taiwan: História do Banco](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — Página de histórico em inglês do Banco de Taiwan explica seu papel no sistema financeiro colonial japonês e pós-guerra, tesouro nacional e negócios de emissão monetária.
+[^9]: [Bank of Taiwan: Bank History](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — Página de história em inglês do Bank of Taiwan que explica seu contexto institucional durante o período de domínio japonês e no pós-guerra, incluindo o sistema financeiro, tesouraria e operações de emissão monetária.
+
+[^10]: [Banco Central: 〈Cédulas do Novo Dólar de Taiwan〉](https://www.cbc.gov.tw/public/data/issue/MONEY/a1/t02.html) — Lista individualmente os padrões das faces anteriores e posteriores de cada valor facial, permitindo a comparação com as montanhas e animais no verso das notas de NT$500, NT$1.000 e NT$2.000.

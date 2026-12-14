@@ -1,14 +1,15 @@
 ---
-title: 'Mariana Games: Um jogo feito por três pessoas durante seis anos torna-se viral após uma noite jogada por Shen Po-yang'
-description: 'Na noite de 8 de dezembro de 2026, Shen Po-yang testou um jogo independente taiwanês em live, alcançando 140 mil espectadores simultâneos. O jogo "YARETA" foca em exploração e enigmas, fruto de seis anos de dedicação de uma equipe de três pessoas.'
+title: "Jogos de Trincheira: Três pessoas levaram seis anos para criar 'Yareta', e o número de jogadores dobrou após uma live"
+description: "Na noite de 8 de dezembro de 2026, Shen Boyang testou um jogo independente taiwanês em uma transmissão ao vivo, alcançando um pico de 140 mil espectadores simultâneos, o que fez o número de jogadores dobrar no dia seguinte. Este jogo chamado 'Yareta' não possui combate, apenas cordas, quebra-cabeças e uma terra antiga; por trás dele estão três pessoas que conceberam este 'jogo de trincheira' em 2020 e trabalharam nele por seis anos, alternando entre empregos paralelos, freelancers e viagens ao Japão três vezes por ano."
 date: 2026-12-11
 category: 'Technology'
 tags:
   [
-    'Mariana Games',
+    'Jogos de Trincheira',
+    'Yareta',
     'YARETA',
-    'jogo independente',
-    'Shen Po-yang',
+    'Jogo Independente',
+    'Shen Boyang',
     'Tokyo Game Show',
     'Steam',
   ]
@@ -25,21 +26,21 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Technology/海溝遊戲.md'
-sourceCommitSha: '5325266541'
-sourceContentHash: 'sha256:d2a0612cec9f0de6'
-sourceBodyHash: 'sha256:c8dc31624107b8e6'
-translatedAt: '2026-12-13T09:10:16+08:00'
+sourceCommitSha: '46bf88838e'
+sourceContentHash: 'sha256:b69af98e77b8740c'
+sourceBodyHash: 'sha256:da607c686aae102c'
+translatedAt: '2026-12-14T07:02:46.537048+00:00'
 ---
 
-# Mariana Games: Um jogo feito por três pessoas durante seis anos torna-se viral após uma noite jogada por Shen Po-yang
+# Trench Games: Três pessoas levaram seis anos para fazer 《YARETA》; número de jogadores dobrou após uma live
 
-> **Resumo em 30 segundos:** Na noite de 8 de dezembro de 2026, Shen Po-yang testou um jogo independente taiwanês em uma transmissão ao vivo, alcançando o pico de 140 mil espectadores simultâneos; no dia seguinte, o número de jogadores em teste dobrou. O jogo, chamado _YARETA_, não possui combate, apenas cordas, enigmas e uma terra ancestral. Por trás dele está o trabalho da Mariana Games (海溝遊戲), um projeto que três pessoas desenvolveram por seis anos — tempo em que trabalharam em empregos paralelos, fizeram freelancers, economizaram cada centavo e viajaram ao Japão três vezes por ano para trocar esse esforço por quatro prêmios, um prêmio de ouro e uma noite de fama repentina.
+> **Resumo em 30 segundos:** Na noite de 8 de dezembro de 2026, Shen Po-yang testou um jogo independente taiwanês em uma transmissão ao vivo, alcançando um pico de 140 mil espectadores simultâneos; no dia seguinte, o número de jogadores dobrou. O jogo, chamado 《YARETA》, não possui combate, apenas cordas, quebra-cabeças e uma terra antiga — o resultado de seis anos de trabalho da Trench Games, composta por apenas três pessoas. Durante esses seis anos, eles trabalharam em regime de meio período, fizeram freelancers, economizaram cada centavo e viajaram ao Japão três vezes por ano para conquistar quatro prêmios, incluindo um prêmio de ouro, e uma noite de fama repentina.
 
-Na noite de 8 de dezembro de 2026, o deputado do DPP Shen Po-yang (沈伯洋) lançou seu primeiro programa de transmissão ao vivo após as eleições no YouTube, intitulado _HAPPY ㄅ'S DAY_. Dez dias após sua derrota na disputa pela prefeitura de Taipé nas eleições municipais, a live começou com mais de 50 mil pessoas aguardando; o pico de espectadores simultâneos ultrapassou 140 mil e as doações superaram NT$2 milhões. [^3]
+Na noite de 8 de dezembro de 2026, o deputado do DPP Shen Po-yang lançou sua primeira transmissão ao vivo pós-eleição no YouTube, intitulada 《HAPPY ㄅ'S DAY》. A live começou apenas 10 dias após seu revés na tentativa de se tornar prefeito de Taipé nas eleições municipais de nove cidades; antes mesmo do início, mais de 50 mil pessoas já aguardavam, e o número de espectadores simultâneos atingiu um pico de 140 mil, com doações superando NT$2 milhões. [^3]
 
-No meio da transmissão, Shen Po-yang colocou os fones de ouvido e transformou-se em um streamer, testando o jogo independente taiwanês _YARETA_ (阿雷塔). Quando um NPC no jogo alertou que o protagonista estava sem energia e precisava trocar as baterias, ele começou a agitar desesperadamente um pedaço de grama; ao limpar o chão, surgiram símbolos de adição e subtração, exigindo que ele resolvesse cálculos matemáticos para passar de fase, o que fez o chat cair na gargalhea. [^2][^9]
+No meio da transmissão, Shen Po-yang colocou os fones de ouvido e transformou-se em um streamer, testando o jogo independente taiwanês 《YARETA》. Quando um NPC no jogo alertou que o protagonista estava sem energia e precisava trocar as baterias, ele começou a agitar grama para todos os lados; ao afastar a grama do chão, surgiram símbolos de adição e subtração, exigindo que ele resolvesse problemas matemáticos para passar de fase, o que fez o chat cair na gargalhada. [^2][^9]
 
-No dia seguinte, o número de jogadores em teste saltou de quatro ou cinco mil para quase dez mil, dobrando em apenas um dia. A equipe de desenvolvimento, Mariana Games (海溝遊戲), publicou um agradecimento no Facebook, dizendo que ficavam muito felizes por terem sido vistos graças à apresentação de PUMA e que ainda estavam em choque com o ocorrido. O criador Shen Chien-yu (沈建佑) relatou em entrevista que colegas de classe com quem não falava há anos entraram em contato para dizer: "Shen Po-yang jogou o seu jogo". [^1]
+No dia seguinte, o número de jogadores que testavam o título saltou dos quatro ou cinco mil acumulados anteriormente para quase dez mil, dobrando em apenas um dia. A equipe de desenvolvimento "Trench Games" publicou um agradecimento no Facebook, dizendo que são muito gratos pela apresentação de PUMA e que estão extremamente felizes por terem sido vistos, admitindo que ainda estão em choque. Em entrevista, o criador Shen Chien-yu disse que colegas de classe com quem não falava há anos entraram em contato para dizer que Shen Po-yang jogou o seu jogo. [^1]
 
 ## Três pessoas e um mundo
 
