@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T03:07:22+08:00",
-    "zhCommitHead": "684fa04df5",
+    "lastUpdated": "2026-12-15T03:17:50+08:00",
+    "zhCommitHead": "2e272c5028",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1243,
+        "fresh": 1244,
         "stale": 21,
         "metadata_stale": 9,
-        "missing": 38,
+        "missing": 37,
         "orphan": 0
       },
       "ru": {
@@ -195421,8 +195421,8 @@
           "sourceContentHash": "sha256:1300273702db0652",
           "sourceBodyHash": "sha256:242bdd18cceb41e6",
           "translatedAt": "2026-12-14T09:23:59+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2e272c50",
+          "translationLastModified": "2026-12-15T03:07:22+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 34092,
@@ -195559,7 +195559,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/erlin-incident.md",
+          "translatedFrom": "History/二林事件.md",
+          "sourceCommitSha": "4674dc644d",
+          "sourceContentHash": "sha256:1300273702db0652",
+          "sourceBodyHash": "sha256:242bdd18cceb41e6",
+          "translatedAt": "2026-12-14T09:24:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 45582,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -200056,8 +200069,8 @@
           "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
           "sourceBodyHash": "sha256:e95d7b03d39bd617",
           "translatedAt": "2026-12-14T09:23:59+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2e272c50",
+          "translationLastModified": "2026-12-15T03:07:22+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 38408,
