@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:82ff83a5974bef45'
-sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-28T21:10:05.300363+00:00'
+sourceCommitSha: '089ca3afe4'
+sourceContentHash: 'sha256:193071cbcf60cee1'
+sourceBodyHash: 'sha256:c1245d3578f85670'
+translatedAt: '2026-12-14T06:47:43.677033+00:00'
 ---
 
 > **30 secondes en bref :** Le 15 juin 1949, Taïwan échange 40 000 anciens dollars taïwanais contre 1 nouveau dollar taïwanais, tentant d'enrayer une hyperinflation déjà hors de contrôle. Étrangement, cette monnaie utilisée au quotidien n'est devenue officiellement la monnaie de la République de Chine dans la réglementation qu'en 2000. L'histoire du nouveau dollar taïwanais n'est donc pas seulement celle d'un changement de billets, mais aussi celle de la confiance, du nom légal et de la vie quotidienne qui finissent par se rejoindre.
@@ -90,17 +90,13 @@ La monnaie est généralement imaginée comme un objet utilisable dans tout le p
 
 ## Les billets commencent à dépeindre une île
 
-Les images des premiers billets du nouveau dollar taïwanais étaient principalement liées à des personnalités politiques et aux organes du gouvernement. Dans les années 1960, les billets horizontaux ont progressivement apparu, et des paysages tels que le pont de Hengluo, la route de Su-Hua et le phare d'Eluanbi ont été inclus dans les billets en circulation. À cette époque, un billet de 10 dollars ne représentait pas seulement le pouvoir d'achat, il introduisait également les projets publics et les infrastructures de transport dans le portefeuille de chacun. [^2]
+Les images sur les premiers billets du nouveau dollar taïwanais étaient pour la plupart liées à des figures politiques et à des institutions gouvernementales. Dans les années 1960, les billets au format horizontal font progressivement leur apparition, et des sites tels que le pont de Hsi-lo, la route Su-hua et le phare d'O-luan-pi y sont intégrés. À l'époque, un billet de NT$10 ne représentait pas seulement du pouvoir d'achat ; il glissait aussi les grands travaux publics et les infrastructures de transport dans le portefeuille de chacun.[^2]
 
-En 1980, la Banque centrale a émis pour la première fois les billets de 500 et 1 000 dollars. En 1988, le billet de 100 dollars est devenu rouge et a intégré le braille, permettant aux personnes malvoyantes de reconnaître plus facilement la dénomination. Le rouge a ensuite été lié à la coutume populaire des mariages consistant à disposer les billets de 100 dollars pour former le caractère « double bonheur » (囍). [^2]
+En 1980, la Banque centrale émet pour la première fois des billets de NT$500 et NT$1 000. En 1988, le billet de NT$100 passe au rouge et intègre le braille, afin que les personnes malvoyantes puissent plus aisément identifier la valeur faciale. Ce rouge se trouve ensuite associé à la coutume populaire consistant, lors des mariages, à disposer des billets de NT$100 pour former le caractère « 囍 » (double bonheur).[^2]
 
-La nouvelle série de 2000 a changé la direction des images. Selon les données de la Banque centrale, les dénomination des billets et pièces en vigueur comprennent 100, 200, 500, 1 000 et 2 000 dollars, et utilisent de nouvelles technologies de sécurité. Le mont Jade sur le billet de 1 000 dollars, le mont Nanhu sur le billet de 2 000 dollars, et le mont Dabajian et le faisan formosan sur le billet de 500 dollars font des paysages naturels et des espèces une partie du quotidien national. [^4] [^7]
+La nouvelle série de 2000 change l'orientation des images. Selon les données de la Banque centrale, les dénominations actuelles comprennent NT$100, NT$200, NT$500, NT$1 000 et NT$2 000, et font appel à de nouvelles techniques anti-contrefaçon.[^4] Si l'on retourne les trois derniers billets, on trouve sur le billet de NT$500 le mont Ta-pa Chien-shan et le cerf sika de Formose, sur le billet de NT$1 000 le mont Yü-shan et le faisan de Mikado, et sur le billet de NT$2 000 le mont Nan-hu Ta-shan et le saumon de Formose.[^7] [^10]
 
-La Banque centrale Currency Museum explique clairement ce changement dans la description des images des billets : les billets peuvent être comme un pays en miniature, présentant la façon dont un endroit souhaite être rappelé à travers les bâtiments historiques, la faune et la flore indigènes et les montagnes. [^7]
-
-Cela ne signifie pas que les billets se sont détachés de la politique. Le Palais présidentiel sur le billet de 200 dollars reste un bâtiment politique, et le mont Jade sur le billet de 1 000 dollars n'est pas une simple photo de paysage. Choisir ce qui entre dans le portefeuille et ce qui reste en dehors des billets est fondamentalement un choix culturel. Mais après 2000, ce choix ne tourne plus seulement autour des personnalités politiques, il commence également à mettre l'écologie, la terre et les paysages locaux sur le même billet. [^2] [^7]
-
-📝 Note du commissaire : Le verso d'un billet n'est pas un espace. Il vous dit subrepticement quelles montagnes, quels bâtiments et quelles personnes une époque veut mettre dans les mains de chacun.
+L'explication du Musée de la monnaie de la Banque centrale sur les images des billets
 
 ## La confiance n'est pas une dénomination fixe
 
@@ -132,20 +128,22 @@ Le nouveau dollar taïwanais n'a obtenu son nom légal qu'en 2000, mais il a ét
 
 ## Références
 
-[^1]: [Administration des archives du Conseil national du développement : 40 000 pour 1 NT$ : émission et circulation du nouveau dollar taïwanais](https://www.archives.gov.tw/tw/arctw/69-1989.html) — À partir des archives de l'Exécutif Yuan, de la Banque de Taiwan et de la Banque centrale, explique la réforme monétaire de 1949, la conversion 40 000 pour 1 NT$, le plafond d'émission, l'hyperinflation et les billets à circulation restreinte pour Kinmen et Matsu.
+[^1]: [Administration des archives du Conseil national du développement : Quarante mille pour un : l'émission et la circulation du nouveau dollar de Taïwan](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Basé sur les archives du Yuan exécutif, de la Banque de Taïwan et de la Banque centrale, explique la réforme monétaire de 1949, le taux de change de quarante mille pour un, le plafond d'émission, l'hyperinflation et les billets à circulation restreinte pour Kinmen et Matsu.
 
-[^2]: [Administration des archives du Conseil national du développement : Du format vertical au format horizontal : émission et évolution des billets du nouveau dollar taïwanais](https://www.archives.gov.tw/tw/arctw/69-1766.html) — À partir des archives nationales, suit les billets à format horizontal, la reprise d'activité de la Banque centrale, l'émission régionale pour les îles extérieures, la conception du billet de 100 dollars et les changements institutionnels de l'émission directe en 2000.
+[^2]: [Administration des archives du Conseil national du développement : Du vertical à l'horizontale : l'émission et l'évolution des billets du nouveau dollar de Taïwan](https://www.archives.gov.tw/tw/arctw/69-1766.html) — À partir des archives nationales, suit les billets horizontaux, la reprise d'activité de la Banque centrale, l'émission par zone pour les îles extérieures, la conception du billet de NT$100 et les changements institutionnels de l'émission directe en 2000.
 
-[^3]: [Musée du Ministère des Finances : La Banque de Taiwan émet un billet spécimen du nouveau dollar taïwanais](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Les documents historiques en anglais du Ministère des Finances 정리 l'historique d'émission du dollar taïwanais et du nouveau dollar taïwanais, le système de réserves, les changements de dénominations, la prise en charge par la Banque centrale et les technologies d'impression anti-contrefaçon.
+[^3]: [Musée du Ministère des Finances : La Banque de Taïwan émet un billet spécimen du nouveau dollar de Taïwan](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Les archives historiques en anglais du Ministère des Finances retracent l'historique d'émission du dollar de Taïwan et du nouveau dollar de Taïwan, le système de réserves, les variations de dénominations, la reprise par la Banque centrale et les techniques d'impression anti-contrefaçon.
 
-[^4]: [Banque centrale : Billets et pièces du nouveau dollar taïwanais](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — La Banque centrale explique la nouvelle série de billets et pièces de 2000, la composition des dénominations, les types de pièces et la proportion de chaque dénomination dans la valeur totale en circulation en 2014.
+[^4]: [Banque centrale : Billets et pièces du nouveau dollar de Taïwan](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — La Banque centrale explique la nouvelle série de billets et pièces de 2000, la composition des dénominations, les types de pièces et la proportion de chaque dénomination dans la valeur totale en circulation en 2014.
 
-[^5]: [Taipei Times : Taiwan in Time : Comment le nouveau dollar taïwanais est devenu la monnaie nationale](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Un reportage historique en anglais retrace la controverse sur le nom du nouveau dollar taïwanais, passant de monnaie locale à monnaie légale, la reprise d'activité de la Banque centrale et sa définition légale en 2000.
+[^5]: [Taipei Times : Taiwan in Time : Comment le nouveau dollar de Taïwan est devenu la monnaie nationale](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Un reportage historique en anglais retrace la controverse sur le nom du nouveau dollar de Taïwan, passant de monnaie locale à monnaie légale, la reprise d'activité de la Banque centrale et sa définition légale en 2000.
 
-[^6]: [G. E. Makinen : L'hyperinflation taïwanaise et la stabilisation de 1945-1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Page détaillée d'un article de revue économique indexé dans RePEc, recensant la bibliographie et le contexte académique des recherches sur l'inflation et la stabilisation à Taiwan de 1945 à 1952.
+[^6]: [G. E. Makinen : L'hyperinflation taïwanaise et la stabilisation de 1945-1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — La page détaillée de l'article de revue économique indexé dans RePEc, enregistrant la bibliographie et le contexte académique de la recherche sur l'inflation et la stabilisation à Taïwan de 1945 à 1952.
 
 [^7]: [Musée de la monnaie de la Banque centrale : Le billet et son design racontent une histoire](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — Le musée des billets et monnaies de la Banque centrale explique les montagnes, les bâtiments, les espèces endémiques et les images anti-contrefaçon sur les billets actuels, et fournit le contexte concret des motifs de chaque dénomination.
 
-[^8]: [Institut d'histoire de Taiwan de l'Academia Sinica : L'hyperinflation des prix à Taiwan d'après-guerre (1945-1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Page bibliographique académique de l'Institut d'histoire de Taiwan de l'Academia Sinica, fournissant le titre officiel, la publication et la période couverte par la recherche de Wu Tsung-min sur l'hyperinflation d'après-guerre.
+[^8]: [Institut d'histoire de Taïwan de l'Academia Sinica : L'hyperinflation des prix à Taïwan d'après-guerre (1945-1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — La page bibliographique académique de l'Institut d'histoire de Taïwan de l'Academia Sinica, fournissant le titre officiel, la publication et la période couverte par la recherche de Wu Tsung-min sur l'hyperinflation d'après-guerre.
 
-[^9]: [Banque de Taiwan : Histoire de la banque](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — La page d'historique en anglais de la Banque de Taiwan explique son rôle institutionnel dans le système financier sous la colonisation japonaise et d'après-guerre, au Trésor national et dans l'émission monétaire.
+[^9]: [Banque de Taïwan : Histoire de la banque](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — La page d'historique en anglais de la Banque de Taïwan explique son rôle institutionnel dans le système financier sous la colonisation japonaise et d'après-guerre, ainsi que dans les opérations du trésor et d'émission monétaire.
+
+[^10]: [Banque centrale : « Billets du nouveau dollar de Taïwan »](https://www.cbc.gov.tw/public/data/issue/MONEY/a1/t02.html) — Énumère un par un les motifs du recto et du verso de chaque dénomination, permettant de comparer les montagnes et les animaux au verso des billets de NT$500, NT$1 000 et NT$2 000.

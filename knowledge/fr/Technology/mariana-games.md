@@ -1,15 +1,15 @@
 ---
-title: 'Mariana Games : un jeu fait par trois personnes en six ans, Shen Bo-yang y joue une soirée et ça explose'
-description: "Le soir du 8 décembre 2026, Shen Bo-yang teste en direct un jeu indépendant taïwanais, culminant à 140 000 spectateurs simultanés ; le lendemain, le nombre de joueurs double. Ce jeu, « Yareta », sans combat, mise sur la corde, les énigmes et une terre ancienne, fruit de six ans de travail d'une équipe de trois personnes depuis 2020, entre jobs alimentaires, sous-traitance et trois voyages annuels au Japon."
+title: 'Jeu de fosse : trois personnes ont passé six ans sur « Yareta », le nombre de joueurs a doublé après un stream'
+description: "Le soir du 8 décembre 2026, Shen Boyang a testé un jeu indépendant taïwanais lors d'un direct, atteignant un pic de 140 000 spectateurs simultanés, ce qui a doublé le nombre de joueurs dès le lendemain. Ce jeu nommé « Yareta » ne comporte aucun combat, seulement des cordes, des énigmes et une terre ancienne. Derrière ce projet se cachent trois personnes qui ont conçu ce « jeu de fosse » pendant six ans depuis 2020, jonglant entre travail à temps partiel, sous-traitance et trois voyages par an au Japon."
 date: 2026-12-11
 category: 'Technology'
 tags:
   [
-    'Mariana Games',
+    'jeu de fosse',
     'Yareta',
     'YARETA',
     'jeu indépendant',
-    'Shen Bo-yang',
+    'Shen Boyang',
     'Tokyo Game Show',
     'Steam',
   ]
@@ -26,36 +26,21 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Technology/海溝遊戲.md'
-sourceCommitSha: '5325266541'
-sourceContentHash: 'sha256:d2a0612cec9f0de6'
-sourceBodyHash: 'sha256:c8dc31624107b8e6'
-translatedAt: '2026-12-13T09:10:10+08:00'
+sourceCommitSha: '46bf88838e'
+sourceContentHash: 'sha256:b69af98e77b8740c'
+sourceBodyHash: 'sha256:da607c686aae102c'
+translatedAt: '2026-12-14T07:00:36.242475+00:00'
 ---
 
-# Mariana Games : un jeu fait par trois personnes en six ans, Shen Bo-yang y joue une soirée et ça explose
+# Mariana Games : trois personnes ont passé six ans sur « Yareta », le nombre de testeurs a doublé après un live
 
-> **Aperçu en 30 secondes :** Le soir du 8 décembre 2026, Shen Bo-yang teste en direct un jeu indépendant
-> taïwanais, culminant à 140 000 spectateurs simultanés ; le lendemain, le nombre de joueurs double. Ce jeu,
-> « Yareta », sans combat, mise sur la corde, les énigmes et une terre ancienne, fruit de six ans de travail
-> d'une équipe de trois personnes. Six ans de jobs alimentaires, de sous-traitance, d'économies, de trois voyages
-> annuels au Japon, pour quatre prix, un prix d'or, et une soirée d'explosion médiatique.
+> **Résumé en 30 secondes :** Dans la soirée du 8 décembre 2026, Shen Bo-yang a testé un jeu indépendant taïwanais lors d'un direct, atteignant un pic de 140 000 spectateurs simultanés ; le nombre de joueurs ayant testé le jeu a doublé dès le lendemain. Ce jeu nommé « Yareta » ne comporte aucun combat, seulement des cordes, des énigmes et une terre antique ; il est le fruit de six années de travail de trois personnes chez Mariana Games. Durant ces six ans, ils ont cumulé emplois et sous-traitance, se sont privés et sont allés au Japon trois fois par an pour en arriver là : quatre prix, un prix d'or et une explosion de popularité en une seule soirée.
 
-Le soir du 8 décembre 2026, le député DPP Shen Bo-yang lance sur YouTube sa première émission en direct
-depuis l'élection, « HAPPY ㄅ'S DAY ». Dix jours après sa défaite à la mairie de Taipei, l'émission démarre
-avec plus de 50 000 personnes en attente, le pic de simultanéité franchit les 140 000, les dons
-(« dounai ») dépassent 2 millions NT$. [^3]
+Dans la soirée du 8 décembre 2026, le député du DPP Shen Bo-yang a lancé sur YouTube sa première émission en direct après l'élection, intitulée 《HAPPY ㄅ'S DAY》. Dix jours après son échec lors de la campagne pour la mairie de Taipei durant les élections locales des neuf municipalités, l'émission a débuté avec plus de 50 000 personnes en attente, atteignant un pic de 140 000 spectateurs simultanés et dépassant les 2 millions NT$ de dons. [^3]
 
-Au milieu de l'émission, Shen Bo-yang enfile son casque, se mue en streameur jeu vidéo, et teste le
-jeu indépendant taïwanais « Yareta » (阿雷塔). Un PNJ avertit le protagoniste que son énergie est
-faible, qu'il faut changer la batterie ; il brandit de l'herbe dans tous les sens, la balayant
-le sol révèle des signes plus/moins, et il faut résoudre des maths pour passer le niveau, le chat
-explose de rire. [^2][^9]
+Au milieu du direct, Shen Bo-yang a mis son casque et s'est transformé sur le champ en streamer pour tester le jeu indépendant taïwanais « Yareta ». Lorsqu'un PNJ (personnage non joueur) du jeu a averti le protagoniste que son énergie était insuffisante et qu'il devait changer de batterie, celui-ci a agité de l'herbe dans tous les sens ; une fois le sol écarté, des symboles d'addition et de soustraction sont apparus, obligeant à résoudre des calculs mathématiques pour passer le niveau, ce qui a provoqué l'hilarité dans le chat. [^2][^9]
 
-Le lendemain, les joueurs testeurs passent de 4 000-5 000 accumulés à près de 10 000, doublant en
-une journée. L'équipe de développement « Mariana Games » publie sur Facebook pour remercier, disant
-être très reconnaissants de l'introduction par PUMA, ravis d'être vus, encore sous le choc. Le
-créateur Shen Chien-yu (沈建佑) confie en interview que d'anciens camarades de classe perdus de vue
-depuis des années le recontactent : « Shen Bo-yang a joué à ton jeu. » [^1]
+Le lendemain, le nombre de joueurs testant le jeu est passé de quatre ou cinq mille personnes accumulées initialement à près de dix mille en un instant, doublant ainsi en une seule journée. L'équipe de développement « Mariana Games » a publié un message de remerciement sur Facebook, exprimant sa profonde gratitude pour la présentation faite par PUMA et affirmant qu'elle était très heureuse d'être vue par le public, tout en précisant qu'elle était encore sous le choc. Lors d'un entretien, le créateur Shen Chien-yu a confié que des camarades de classe avec qui il avait perdu contact depuis plusieurs années l'avaient recontacté pour lui dire : « Shen Bo-yang a joué à ton jeu ». [^1]
 
 ## Trois personnes et un univers
 
