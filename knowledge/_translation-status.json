@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T13:18:10+08:00",
-    "zhCommitHead": "ff0fce31d1",
+    "lastUpdated": "2026-12-14T13:34:58+08:00",
+    "zhCommitHead": "738bff3b4f",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1231,
+        "fresh": 1232,
         "stale": 22,
         "metadata_stale": 14,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       },
       "ko": {
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 30,
         "metadata_stale": 6,
-        "missing": 54,
+        "missing": 53,
         "orphan": 0
       },
       "id": {
@@ -92,26 +92,26 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1227,
+        "fresh": 1228,
         "stale": 27,
         "metadata_stale": 9,
-        "missing": 48,
+        "missing": 47,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1231,
+        "fresh": 1232,
         "stale": 25,
         "metadata_stale": 8,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1180,
+        "fresh": 1181,
         "stale": 44,
         "metadata_stale": 41,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       }
     },
@@ -105867,7 +105867,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Politics/eternal-parliament.md",
+          "translatedFrom": "Politics/萬年國會.md",
+          "sourceCommitSha": "cc01158a57",
+          "sourceContentHash": "sha256:7b0e93194a21a263",
+          "sourceBodyHash": "sha256:a4102ec1cc45556f",
+          "translatedAt": "2026-12-14T09:24:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 29904,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -105894,7 +105907,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Politics/eternal-parliament.md",
+          "translatedFrom": "Politics/萬年國會.md",
+          "sourceCommitSha": "cc01158a57",
+          "sourceContentHash": "sha256:7b0e93194a21a263",
+          "sourceBodyHash": "sha256:a4102ec1cc45556f",
+          "translatedAt": "2026-12-14T09:24:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 48915,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -168048,8 +168074,8 @@
           "sourceContentHash": "sha256:8c00eacb849372f3",
           "sourceBodyHash": "sha256:126459aa5d12ee63",
           "translatedAt": "2026-12-14T09:24:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "738bff3b",
+          "translationLastModified": "2026-12-14T13:18:10+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 33534,
@@ -203787,8 +203813,8 @@
           "sourceContentHash": "sha256:b0c333ab70bed898",
           "sourceBodyHash": "sha256:8a2547a99b2730bc",
           "translatedAt": "2026-12-14T09:24:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "738bff3b",
+          "translationLastModified": "2026-12-14T13:18:10+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 30725,
@@ -239667,8 +239693,8 @@
           "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
           "sourceBodyHash": "sha256:4028020233d16c36",
           "translatedAt": "2026-12-14T09:24:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "738bff3b",
+          "translationLastModified": "2026-12-14T13:18:10+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 28975,
@@ -243311,7 +243337,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Culture/hongye-little-league-baseball-fever.md",
+          "translatedFrom": "Culture/紅葉少棒與棒球狂熱.md",
+          "sourceCommitSha": "649e393c17",
+          "sourceContentHash": "sha256:6b1eac0b83489c68",
+          "sourceBodyHash": "sha256:60c38896de013e21",
+          "translatedAt": "2026-12-14T05:14:54.425272+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 37083,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/hongye-little-league-baseball-fever.md",
@@ -243336,8 +243375,8 @@
           "sourceContentHash": "sha256:6b1eac0b83489c68",
           "sourceBodyHash": "sha256:60c38896de013e21",
           "translatedAt": "2026-12-14T09:24:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "738bff3b",
+          "translationLastModified": "2026-12-14T13:18:10+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 30218,
@@ -243362,7 +243401,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Culture/hongye-little-league-baseball-fever.md",
+          "translatedFrom": "Culture/紅葉少棒與棒球狂熱.md",
+          "sourceCommitSha": "649e393c17",
+          "sourceContentHash": "sha256:6b1eac0b83489c68",
+          "sourceBodyHash": "sha256:60c38896de013e21",
+          "translatedAt": "2026-12-14T09:24:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 40693,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/hongye-little-league-baseball-fever.md",
@@ -243381,7 +243433,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Culture/hongye-little-league-baseball-fever.md",
+          "translatedFrom": "Culture/紅葉少棒與棒球狂熱.md",
+          "sourceCommitSha": "649e393c17",
+          "sourceContentHash": "sha256:6b1eac0b83489c68",
+          "sourceBodyHash": "sha256:60c38896de013e21",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 31030,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
