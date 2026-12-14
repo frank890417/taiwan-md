@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T05:02:46+08:00",
-    "zhCommitHead": "9fc9bb7eea",
+    "lastUpdated": "2026-12-15T05:09:38+08:00",
+    "zhCommitHead": "c21dc35c5d",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1239,
-        "stale": 25,
+        "fresh": 1240,
+        "stale": 24,
         "metadata_stale": 6,
         "missing": 41,
         "orphan": 0
@@ -197396,11 +197396,11 @@
           "sourceContentHash": "sha256:d152870df30cd404",
           "sourceBodyHash": "sha256:0180ee7f0c9030c7",
           "translatedAt": "2026-12-14T09:23:59+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c21dc35c",
+          "translationLastModified": "2026-12-15T05:02:46+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 36470,
+          "bytes": 36472,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -233539,20 +233539,18 @@
         "vi": {
           "path": "vi/Geography/keelung-city.md",
           "translatedFrom": "Geography/基隆市.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:2fb0e2b29a78f122",
-          "sourceBodyHash": "sha256:5db325d228abad28",
-          "translatedAt": "2026-09-18T07:35:28.003399+00:00",
+          "sourceCommitSha": "9d0bd348b8",
+          "sourceContentHash": "sha256:51577588233ecb21",
+          "sourceBodyHash": "sha256:d48fec0417033fe0",
+          "translatedAt": "2026-12-14T21:00:26.566935+00:00",
           "translationLastCommit": "9f9c94ca",
           "translationLastModified": "2026-12-14T15:04:13+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 49138,
+          "bytes": 58344,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+5 -7"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Geography/keelung-city.md",
@@ -254771,8 +254769,8 @@
           "sourceContentHash": "sha256:b2e708e39372a379",
           "sourceBodyHash": "sha256:ec0cbe545a2c1fae",
           "translatedAt": "2026-12-14T09:23:59+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c21dc35c",
+          "translationLastModified": "2026-12-15T05:02:46+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 33091,
