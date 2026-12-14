@@ -1,14 +1,15 @@
 ---
-title: 'Mariana Games: Ein Spiel, an dem drei Personen sechs Jahre arbeiteten, wurde durch eine einzige Live-Session von Shen Po-yang zum Hit'
-description: 'Am Abend des 8. Dezember 2026 testete Shen Po-yang in einem Livestream ein taiwanesisches Indie-Game; die Zuschauerzahlen stiegen auf 140.000 gleichzeitig online, am nächsten Tag verdoppelte sich die Testteilnehmerzahl. Das Spiel „YARETA“ verzichtet auf Kämpfe und setzt stattdessen auf Seile, Rätsel und eine uralte Erde – das Ergebnis von sechs Jahren Arbeit durch drei Personen, die nebenbei arbeiteten, Aufträge übernahmen und ein Jahr lang dreimal nach Japan reisten.'
+title: 'Trench Games: Drei Personen arbeiteten sechs Jahre an „Yareta“ – nach einem Livestream verdoppelte sich die Spielerzahl'
+description: 'Am Abend des 8. Dezember 2026 spielte Shen Boyang in einem Livestream ein taiwanesisches Indie-Game, das zeitweise 140.000 gleichzeitige Zuschauer erreichte; am nächsten Tag verdoppelte sich die Zahl der Testspieler. Das Spiel namens „Yareta“ verzichtet auf Kämpfe und setzt stattdessen auf Seile, Rätsel und eine uralte Erde. Dahinter steckt das Studio Trench Games, drei Personen, die seit 2020 an dem Projekt arbeiten – ein sechsjähriger Weg geprägt von Nebenjobs, Outsourcing und drei Reisen nach Japan pro Jahr.'
 date: 2026-12-11
 category: 'Technology'
 tags:
   [
-    'Mariana Games',
+    'Trench Games',
+    'Yareta',
     'YARETA',
     'Indie-Game',
-    'Shen Po-yang',
+    'Shen Boyang',
     'Tokyo Game Show',
     'Steam',
   ]
@@ -25,21 +26,21 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Technology/海溝遊戲.md'
-sourceCommitSha: '5325266541'
-sourceContentHash: 'sha256:d2a0612cec9f0de6'
-sourceBodyHash: 'sha256:c8dc31624107b8e6'
-translatedAt: '2026-12-13T09:10:28+08:00'
+sourceCommitSha: '46bf88838e'
+sourceContentHash: 'sha256:b69af98e77b8740c'
+sourceBodyHash: 'sha256:da607c686aae102c'
+translatedAt: '2026-12-14T07:20:46.396761+00:00'
 ---
 
-# Mariana Games: Ein Spiel, an dem drei Personen sechs Jahre arbeiteten, wurde durch eine einzige Live-Session von Shen Po-yang zum Hit
+# Trench Games: Drei Personen arbeiteten sechs Jahre an „YARETA“ – nach einem Livestream verdoppelte sich die Zahl der Testspieler
 
-> **30-Sekunden-Überblick:** Am Abend des 8. Dezember 2026 testete Shen Po-yang in einem Livestream ein taiwanesisches Indie-Game; die Zuschauerzahlen stiegen auf 140.000 gleichzeitig online, am nächsten Tag verdoppelte sich die Testteilnehmerzahl. Das Spiel „YARETA“ verzichtet auf Kämpfe und setzt stattdessen auf Seile, Rätsel und eine uralte Erde – das Ergebnis von sechs Jahren Arbeit durch drei Personen, die nebenbei arbeiteten, Aufträge übernahmen, extrem sparsam lebten und ein Jahr lang dreimal nach Japan reisten. Im Gegenzug erhielten sie vier Auszeichnungen, darunter einen Goldpreis, und einen über Nacht erlangten Ruhm.
+> **30-Sekunden-Überblick:** Am Abend des 8. Dezember 2026 spielte Shen Po-yang in einem Livestream ein taiwanesisches Indie-Game, das eine Spitzenzahl von 140.000 gleichzeitigen Zuschauern erreichte; am nächsten Tag verdoppelte sich die Zahl der Testspieler. Das Spiel namens „YARETA“ verzichtet auf Kämpfe und setzt stattdessen auf Seile, Rätsel und eine alte Welt – dahinter steht das Studio Trench Games, an dem drei Personen sechs Jahre lang gearbeitet haben. In diesen sechs Jahren arbeiteten sie nebenbei, nahmen Aufträge an, sparten extrem und reisten dreimal pro Jahr nach Japan, um im Gegenzug vier Auszeichnungen, einen Goldpreis und eine Nacht des plötzlichen Ruhms zu erlangen.
 
-Am Abend des 8. Dezember 2026 präsentierte der DPP-Abgeordnete Shen Po-yang (沈伯洋) in seinem YouTube-Livestream „HAPPY ㄅ'S DAY“ seine erste Sendung nach den Wahlen. Zehn Tage nach seinem gescheiterten Versuch, Bürgermeister von Taipeh bei den Kommunalwahlen zu werden, startete die Übertragung bereits mit über 50.000 wartenden Zuschauern; die Zahl der gleichzeitigen Zuschauer erreichte einen Höchststand von über 140.000, und die Spendensummen (Donations) überstiegen NT$2 Millionen. [^3]
+Am Abend des 8. Dezember 2026 präsentierte der DPP-Abgeordnete Shen Po-yang auf YouTube seine erste Livestream-Show nach den Wahlen mit dem Titel 《HAPPY ㄅ'S DAY》. Die Sendung startete zehn Tage nach seinem gescheiterten Versuch, bei den Lokalwahlen als Kandidat für das Bürgermeisteramt von Taipeh anzutreten. Bereits vor dem Start warteten über 50.000 Menschen, die Zahl der gleichzeitigen Zuschauer stieg auf über 140.000, und die Spendensumme überstieg NT$2 Millionen. [^3]
 
-Mitten im Stream setzte sich Shen Po-yang die Kopfhörer auf und schlüpfte in die Rolle des Gamers, um das taiwanesische Indie-Game „YARETA“ (阿雷塔) zu testen. Als ein NPC im Spiel den Protagonisten darauf hinweist, dass die Energie knapp wird und Batterien gewechselt werden müssen, fuchtelt er wild mit einem Grasbüschel herum. Nachdem er den Boden freigeschlagen hatte, erschienen Plus- und Minuszeichen, die gelöst werden mussten, um das Level zu bestehen – ein Moment, der den Chat zum Lachen brachte. [^2][^9]
+Mitten im Livestream setzte sich Shen Po-yang die Kopfhörer auf und verwandelte sich vor Ort in einen Gaming-Streamer, um das taiwanesische Indie-Game 《YARETA》 zu testen. Als ein NPC im Spiel den Protagonisten darauf hinwies, dass die Energie nicht ausreichte und Batterien gewechselt werden müssten, fuchtelte er mit dem Gras herum; nachdem er den Boden beiseite geschwenkt hatte, erschienen Plus- und Minuszeichen, und man musste mathematische Rätsel lösen, um das Level zu passieren – der Chat amüsierte sich köstlich. [^2][^9]
 
-Am nächsten Tag stieg die Zahl der Testspieler von ursprünglich etwa vier- bis fünftausend sprunghaft auf fast zehntausend an – eine Verdopplung innerhalb eines Tages. Das Entwicklerteam „Mariana Games“ (海溝遊戲) dankte auf Facebook für die Vorstellung durch PUMA und äußerte sich erfreut, aber auch noch immer sichtlich erschüttert über die plötzliche Aufmerksamkeit. Der Schöpfer Shen Chien-yu (沈建佑) sagte in einem Interview, dass sich sogar ehemalige Klassenkameraden, mit denen er jahrelang keinen Kontakt hatte, bei ihm meldeten, um zu sagen: „Shen Po-yang hat dein Spiel gespielt!“ [^1]
+Am nächsten Tag stieg die Zahl der Testspieler von ursprünglich etwa vier- bis fünftausend schlagartig auf fast zehntausend an – eine Verdopplung innerhalb eines einzigen Tages. Das Entwicklerteam „Trench Games“ veröffentlichte einen Dankespost auf Facebook und erklärte, dass sie sehr dankbar für die Vorstellung durch PUMA seien; es mache sie unglaublich glücklich, gesehen zu werden, und sie stünden immer noch unter Schock. Der Schöpfer Shen Chien-yu sagte in einem Interview, dass sich sogar ehemalige Klassenkameraden, mit denen er jahrelang den Kontakt verloren hatte, bei ihm gemeldet hätten, um zu sagen: „Shen Po-yang hat dein Spiel gespielt.“ [^1]
 
 ## Drei Personen und eine Weltanschauung
 

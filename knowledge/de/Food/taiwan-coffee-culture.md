@@ -1,6 +1,6 @@
 ---
-title: 'Die Kaffee-Kultur Taiwans: Die Insel, die jährlich 600 Millionen Tassen verkauft'
-description: 'Von der ersten Kaffeepflanze in den Kolonialzeiten bis zur modernen Stadtlandschaft mit Cafés alle fünfzig Meter: Der Geschmack von Taiwan ist mehr als nur Kaffee.'
+title: 'Taiwans Kaffeekultur: Eine Insel, auf der Convenience Stores jährlich 600 Millionen Tassen verkaufen'
+description: 'Vom ersten Kaffeebaum, der während der japanischen Kolonialzeit in Gukeng, Yunlin, gepflanzt wurde, bis hin zur heutigen Stadtlandschaft mit einem Café alle fünfzig Meter: Ein Jahrhundert voller Entwicklung. Die Anzahl der Louisa Coffee-Filialen übertraf zeitweise die von Starbucks. Alishan-Kaffee hat sich auf dem internationalen Markt etabliert. Für die Menschen in Taiwan ist Kaffee schon immer mehr als nur ein Getränk.'
 date: 2026-04-06
 category: 'Food'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Kaffee',
     'Louisa Coffee',
     'Alishan-Kaffee',
-    'Spezialitätenkaffee',
-    'Convenience Stores',
-    'Dritte Orte',
+    'Specialty Coffee',
+    'Convenience Store',
+    'Third Place',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastVerified: 2026-04-06
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Food/台灣咖啡文化.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:547ccdf1b16e61de'
-sourceBodyHash: 'sha256:a7a3d68abd8527fd'
-translatedAt: '2026-09-10T18:19:25+08:00'
+sourceCommitSha: '2ce8b5e2a9'
+sourceContentHash: 'sha256:c85026e28d80cf65'
+sourceBodyHash: 'sha256:03d08a9a7732fc3b'
+translatedAt: '2026-12-14T07:09:45.725933+00:00'
 ---
 
 # Die Kaffee-Kultur Taiwans: Die Insel, die jährlich 600 Millionen Tassen verkauft
@@ -52,21 +52,21 @@ Was den Kaffee wirklich in das Leben der gewöhnlichen Taiwanesen brachte, waren
 > **📝 Kuratoren-Notiz**
 > Der Erfolg von City Café ist nicht nur eine Preisstrategie. Er hat die „Szene“ des Kaffeetrinkens für die Taiwanesen verändert – von einer „sozialen Handlung beim Sitzen“ zu einem „persönlichen Ritual zum Mitnehmen“. Dieser Wandel hängt mit der Besonderheit der Convenience-Store-Kultur in Taiwan zusammen: Die Menschen in Taiwan gewöhnen sich ohnehin daran, alles im Convenience Store zu erledigen; ein Kaffee ist dabei nur eine logische Ergänzung. Im Jahr 2024 erreichte der Jahresumsatz von City Café über 400 Millionen Tassen (für 2024) mit einem Umsatz von über 18 Milliarden NT.
 
-## Louisa: Wie ein Taiwaneser Starbucks besiegt hat
+## Louisa Coffee: Wie ein Taiwaner gegen Starbucks gewann
 
-Im Jahr 2006 eröffnete Huang Ming-hsien (黃銘賢) das erste Louisa Coffee in der Minsheng Community in Taipeh[^6]. Seine Idee war simpel: Die Taiwanesen wurden von Starbucks gelehrt, Latte zu trinken, aber für viele war ein Getränk für 150 NT immer noch zu teuer. Was wäre, wenn man eine ähnliche Qualität zum halben Preis anbieten könnte?
+Im Jahr 2006 eröffnete Huang Ming-hsien die erste Filiale von Louisa Coffee [^6] im Minsheng Community in Taipeh. Seine Idee war damals simpel: Die Taiwaner hatten durch Starbucks bereits gelernt, Lattes zu trinken, aber ein Preis von 150 NT$ pro Tasse war für viele immer noch zu teuer. Was wäre, wenn man Kaffee von ähnlicher Qualität zum halben Preis anbieten könnte?
 
-Ein großer Latte bei Louisa kostete 65 NT. Das gleiche Getränk bei Starbucks kostete 150 NT.
+Ein großer Latte bei Louisa Coffee kostet 65 NT$. Das gleiche Getränk bei Starbucks kostet 150 NT$.
 
-Dieser Preisunterschied liegt nicht daran, dass der Kaffee von Louisa schlechter ist – sie verwenden selbst geröstete Spezialitätenbohnen. Der Unterschied liegt im Geschäftsmodell: Die Filialen von Louisa sind kleiner, die Dekorationskosten geringer, und sie streben keinen Markenaufschlag an wie Starbucks für das „globale einheitliche Erlebnis“[^7].
+Dieser Preisunterschied liegt nicht daran, dass die Kaffeebohnen von Louisa schlechter seien – das Unternehmen verwendet eigene geröstete Specialty-Bohnen. Der Unterschied liegt im Geschäftsmodell: Die Ladenflächen von Louisa sind kleiner, die Dekorationskosten geringer, und sie streben nicht nach dem Markenaufschlag für das „global einheitliche Erlebnis“, das Starbucks bietet [^7].
 
-Im Jahr 2019 übertraf Louisa mit der Anzahl ihrer Filialen kurzzeitig Starbucks und wurde zur Kette mit den meisten Filialen im ganzen Land. Bis Ende 2024 lag Starbucks jedoch mit etwa 570 Filialen leicht vor Louisa mit rund 550[^8]. Beide sind fast gleichauf – der wahre Sieg liegt nicht in der Anzahl der Filialen, sondern in der Zielgruppenansprache.
+Im Jahr 2019 übertraf die Anzahl der Filialen von Louisa Coffee zeitweise die von Starbucks, womit sie die Kaffeekette mit den meisten Standorten in ganz Taiwan wurde. Bis Ende 2023 holte Starbucks jedoch mit 564 Filialen wieder auf, während Louisa bei 546 lag [^8]. Beide Marken sind fast gleichauf – der eigentliche Wettbewerb findet nicht über die Anzahl der Filialen statt, sondern über die Zielgruppenpositionierung.
 
-Die Kundschaft von Louisa ist klar definiert: Studenten, junge Berufstätige und Freiberufler. Viele nutzen Louisa als „zweites Büro“ – ein Kaffee für 65 NT im Austausch gegen einen Arbeitsplatz mit Klimaanlage, WLAN und Steckdosen. Diese Kultur des „Büroarbeitens in Cafés“ ist in Taiwan besonders ausgeprägt, was durch hohe Immobilienpreise und kleine Wohnungen bedingt ist – viele junge Leute haben in ihren Apartments keinen Schreibtisch[^9].
+Die Zielgruppe von Louisa Coffee ist klar definiert: Studenten, preisbewusste Konsumenten und Freiberufler. Viele nutzen Louisa als „zweites Büro“ – für einen Kaffee für 65 NT$ erhält man einen Arbeitsraum mit Klimaanlage, WLAN und Steckdosen. Diese Kultur des „Arbeitens im Café“ ist in Taiwan besonders ausgeprägt, was vor dem Hintergrund hoher Immobilienpreise und kleiner Wohnflächen steht – in den Studio-Apartments vieler junger Menschen fehlt oft der Platz für einen Schreibtisch [^9].
 
-cama café geht einen anderen Weg. Sie konzentrieren sich auf das Konzept der „frisch gerösteten Bohnen“, wobei die Rösterei im Laden sichtbar ist. Neben dem Verkauf von Getränken verkaufen sie auch Kaffeebohnen und Zubehör und bieten „Kaffee-Bildung“ an – sie lehren die Verbraucher, Kaffee zu Hause selbst zuzubereiten[^10].
+cama café verfolgt einen anderen Weg. Das Konzept setzt auf „frisch geröstete Kaffeebohnen“, wobei die Röstereien direkt in den Filialen zu sehen sind. Neben Getränken werden auch Kaffeebohnen und Zubehör verkauft, um eine Art „Kaffee-Bildung“ zu betreiben – das Ziel ist es, den Konsumenten beizubringen, wie sie zu Hause selbst guten Kaffee aufbrühen können [^10].
 
-> **✦** „Starbucks lehrte Taiwan, sich hinzusetzen und Kaffee zu trinken. Louisa lehrte Taiwan, das Gleiche zum halben Preis zu tun. City Café lehrte Taiwan, im Stehen zu trinken.“
+> **✦** „Starbucks hat den Taiwanern beigebracht, sich hinzusetzen und Kaffee zu trinken. Louisa hat den Taiwanern beigebracht, dasselbe für den halben Preis zu tun. City Café hat den Taiwanern beigebracht, im Stehen Kaffee zu trinken.“
 
 ## Alishan-Kaffee: Die Geschmacksrevolution in 1000 Metern Höhe
 
@@ -120,38 +120,38 @@ Die Holztür von Fengda Coffee steht noch offen. Wenn man sie öffnet, trinkt ma
 - [Kultur des Eiskaffees (Bubble Tea) in Taiwan](/de/food/hand-shaken-drink-culture) — Die andere Seite des Kaffees: Taiwan erfand den Bubble Tea und eroberte die Welt damit
 - [Teekultur in Taiwan](/de/food/golden-age-echoes-taiwan-tea-culture) — Bevor es Kaffee gab, tranken die Taiwanesen seit vierhundert Jahren Tee
 
-## Quellenverzeichnis
+## Referenzen
 
-[^1]: [Fengda Coffee – Wikipedia](https://zh.wikipedia.org/wiki/%E8%9C%82%E5%A4%A7%E5%92%96%E5%95%A1) — Einer der ältesten Cafés in Ximending, Taipeh, gegründet 1956.
+[^1]: [Feng Da Coffee — Wikipedia](https://zh.wikipedia.org/wiki/%E8%9C%82%E5%A4%A7%E5%92%96%E5%95%A1) — Im Jahr 1956 in Ximending, Taipeh, gegründet; eines der ältesten noch existierenden Cafés in Taiwan
 
-[^2]: [Kaffee in Taiwan – Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%92%96%E5%95%A1) — Geschichte des Kaffeebaus in Taiwan während der japanischen Kolonialzeit.
+[^2]: [Kaffee in Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%92%96%E5%95%A1) — Geschichte des Kaffeeanbaus in Taiwan während der japanischen Kolonialzeit
 
-[^3]: Die Entwicklung der Café-Kultur in Taiwan nach dem Krieg ist in Studien zur taiwanesischen Esskultur und lokalen Zeitschriften zu finden.
+[^3]: Die Entwicklung der Café-Kultur im Taiwan der Nachkriegszeit ist in Studien zur taiwanischen Essenskultur und in Lokalchroniken dokumentiert
 
-[^4]: [Starbucks Taiwan – United Starbucks](https://www.starbucks.com.tw/) — Eintritt in den taiwanesischen Markt im Jahr 1998, vertrieben von der United Group.
+[^4]: [Starbucks Taiwan — Uni-President Starbucks](https://www.starbucks.com.tw/) — Markteintritt in Taiwan im Jahr 1998, vertreten durch die Uni-President Group
 
-[^5]: [City Café – Wikipedia](https://zh.wikipedia.org/wiki/CITY_CAFE) — Lanciert von FamilyMart (全家) im Jahr 2004; übertraf 2024 mit über 400 Millionen Tassen und einem Umsatz von mehr als 18 Milliarden NT.
+[^5]: [City Café — Wikipedia](https://zh.wikipedia.org/wiki/CITY_CAFE) — Im Jahr 2004 von der 7-Eleven Taiwan (Uni-President) eingeführt; der Jahresabsatz überstieg 2024 die Marke von 400 Millionen Tassen mit einem Umsatz von über NT$18 Milliarden
 
-[^6]: [Louisa Coffee – Wikipedia](https://zh.wikipedia.org/wiki/%E8%B7%AF%E6%98%93%E8%8E%8E%E5%92%96%E5%95%A1) — Gegründet 2006 von Huang Ming-hsien (黃銘賢) in der Minsheng Community, Taipeh.
+[^6]: [Louisa Coffee — Wikipedia](https://zh.wikipedia.org/wiki/%E8%B7%AF%E6%98%93%E8%8E%8E%E5%92%96%E5%95%A1) — Im Jahr 2006 von Huang Ming-hsien im Minsheng-Viertel in Taipeh gegründet
 
-[^7]: Analyse des Geschäftsmodells von Louisa: Eigenröstung, kleine Filialen, geringer Markenaufschlag. Siehe Berichte verschiedener Wirtschaftsmedien.
+[^7]: Analyse des Geschäftsmodells von Louisa Coffee: Eigener Röstbetrieb, kleine Ladenflächen, Strategie mit geringem Markenaufschlag. Siehe Berichte verschiedener Wirtschaftsmedien
 
-[^8]: [Digital Age Report](https://www.bnext.com.tw/article/56038/louisa-coffee-starbucks) — Die Anzahl der Louisa-Filialen beträgt etwa 546; Starbucks Taiwan hat etwa 564–571 (Ende 2024). Beide haben im Jahr 2019 einen Crossover erlebt (Louisa war kurzzeitig führend), derzeit ist Starbucks leicht voraus, siehe [Free Finance Comparison](https://ec.ltn.com.tw/article/paper/1649185).
+[^8]: [Bericht von Digital Age](https://www.bnext.com.tw/article/56038/louisa-coffee-starbucks) — Im Jahr 2019 kam es zum „Golden Cross“ der beiden Ketten, wobei Louisa Coffee mit 489 Filialen führte; Ende 2023 gab es 564 Starbucks-Filialen und 546 Louisa Coffee-Filialen, siehe [Liberty Finance](https://ec.ltn.com.tw/article/paper/1649185)
 
-[^9]: Die Beziehung zwischen der „Café-Arbeitskultur“ in Taiwan und hohen Immobilienpreisen/kleinen Wohnungen ist ein häufiges Thema in Studien zum städtischen Leben in Taiwan.
+[^9]: Der Zusammenhang zwischen der „Café-Arbeitskultur“ in Taiwan und den hohen Immobilienpreisen bzw. kleinen Wohnflächen ist ein häufiges Thema in der taiwanischen Stadtforschung
 
-[^10]: [cama café offizielle Website](https://www.camacafe.com/) — Fokus auf frisch geröstete Bohnen und Kaffee-Bildung.
+[^10]: [cama café offizielle Website](https://www.camacafe.com/) — Schwerpunkt auf frisch gerösteten Kaffeebohnen und Kaffee-Education
 
-[^11]: [Kaohsiung County Government: Alishan Coffee](https://www.cyhg.gov.tw/) — Informationen über die Geschmackscharakteristik von Alishan-Kaffee in Bezug auf Höhe/Klima und verschiedene Anbaugebiete.
+[^11]: [Landkreisregierung Chiayi: Alishan-Kaffee](https://www.cyhg.gov.tw/) — Zusammenhang zwischen den Geschmacksprofilen des Alishan-Kaffees und den Höhenlagen/klimatischen Bedingungen sowie Einführung der einzelnen Anbauregionen
 
-[^12]: Die Ergebnisse des Kaffees aus Taiwan bei internationalen Cupping-Wettbewerben, siehe CQI (Coffee Quality Institute) Bewertungsakten und Berichte der taiwanesischen Kaffeeindustrie.
+[^12]: Ergebnisse taiwanischer Kaffees in internationalen Cupping-Wettbewerben; siehe CQI (Coffee Quality Institute) Bewertungsberichte und Berichte über die taiwanische Kaffeeindustrie
 
-[^13]: Besonderheiten der verschiedenen Anbaugebiete in Taiwan (Gukeng/Dongshan/Guoxing/Pingtung), siehe Materialien des Taiwan Specialty Coffee Association und lokaler Regierungsbehörden.
+[^13]: Merkmale der verschiedenen Kaffeeregionen Taiwans (Gukeng, Dongshan, Guoxing, Pingtung); siehe Informationen der Specialty Coffee Association of Taiwan sowie landwirtschaftliche Werbematerialien der lokalen Regierungen
 
-[^14]: Das Ökosystem der unabhängigen Cafés in Taiwan ist ein häufiges Thema in der Stadtkulturforschung; die beschriebenen Merkmale sind allgemeine Beobachtungen.
+[^14]: Die Ökologie unabhängiger Cafés in Taiwan ist ein häufiges Thema der Stadtforschung; die entsprechenden Beschreibungen basieren auf allgemeinen Beobachtungen
 
-[^15]: Die internationalen Leistungen von taiwanesischen Röstern beim World Coffee Roasting Championship (WCRC), siehe offizielle Aufzeichnungen von World Coffee Events.
+[^15]: Internationale Erfolge taiwanischer Kaffeeröster bei der World Coffee Roasting Championship (WCRC); siehe offizielle Aufzeichnungen von World Coffee Events
 
-[^16]: [United News Agency Report](https://udn.com/news/story/7270/8796846) — Geschätzter Gesamtjahresumsatz der frisch zubereiteten Kaffees der vier großen Supermärkte in Taiwan beträgt über 600 Millionen Tassen (2024: City Café ca. 400 Mio. + FamilyMart Let's Cafe ca. 200 Mio.).
+[^16]: [Bericht von UDN](https://udn.com/news/story/7270/8796846) — Der geschätzte jährliche Absatz von frisch zubereitetem Kaffee der vier großen Convenience-Store-Ketten in Taiwan übersteigt insgesamt 600 Millionen Tassen (2024: ca. 400 Millionen Tassen City Café + ca. 200 Millionen Tassen FamilyMart Let's Cafe als zwei Hauptanteile)
 
-[^17]: Die Kultur des „Kaffee zu chinesischem Frühstück“ ist ein allgemeines Phänomen der lokalen Esskultur in Taiwan.
+[^17]: Die Kultur des „Kaffees kombiniert mit traditionellem chinesischem Frühstück“ ist ein verbreitetes Phänomen der lokalen kulinarischen Verschmelzung in Taiwan
