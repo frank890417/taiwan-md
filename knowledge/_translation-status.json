@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T22:43:35+08:00",
-    "zhCommitHead": "72cd7d6ac7",
+    "lastUpdated": "2026-12-14T22:48:30+08:00",
+    "zhCommitHead": "021f0977d7",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1240,
+        "fresh": 1241,
         "stale": 23,
         "metadata_stale": 10,
-        "missing": 38,
+        "missing": 37,
         "orphan": 0
       },
       "fr": {
@@ -193636,8 +193636,8 @@
           "sourceContentHash": "sha256:b957b5926300d4c5",
           "sourceBodyHash": "sha256:733a16949412b568",
           "translatedAt": "2026-12-14T09:24:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "021f0977",
+          "translationLastModified": "2026-12-14T22:43:36+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 53902,
@@ -196031,7 +196031,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/kokugo-katei-japanese-speaking-households.md",
+          "translatedFrom": "History/國語家庭.md",
+          "sourceCommitSha": "77532a7ce0",
+          "sourceContentHash": "sha256:ea77b0e4b561dd8a",
+          "sourceBodyHash": "sha256:6840d03902d237e0",
+          "translatedAt": "2026-12-14T09:24:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 36953,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -234669,8 +234682,8 @@
           "sourceContentHash": "sha256:b642f5cd3b0b85c3",
           "sourceBodyHash": "sha256:4b090c21c12ce0a9",
           "translatedAt": "2026-12-14T13:36:56.371263+00:00",
-          "translationLastCommit": "95e53612",
-          "translationLastModified": "2026-12-14T05:26:26+08:00",
+          "translationLastCommit": "021f0977",
+          "translationLastModified": "2026-12-14T22:43:36+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 54434,
