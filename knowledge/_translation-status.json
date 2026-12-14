@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T04:41:19+08:00",
-    "zhCommitHead": "2eb333e6ae",
+    "lastUpdated": "2026-12-15T04:46:48+08:00",
+    "zhCommitHead": "2e3de835f7",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1245,
+        "fresh": 1246,
         "stale": 21,
         "metadata_stale": 9,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       },
       "ru": {
@@ -195601,8 +195601,8 @@
           "sourceContentHash": "sha256:1300273702db0652",
           "sourceBodyHash": "sha256:242bdd18cceb41e6",
           "translatedAt": "2026-12-14T09:24:26+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2e3de835",
+          "translationLastModified": "2026-12-15T04:41:19+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 72415,
@@ -197472,11 +197472,11 @@
           "sourceContentHash": "sha256:d152870df30cd404",
           "sourceBodyHash": "sha256:0180ee7f0c9030c7",
           "translatedAt": "2026-12-14T09:24:26+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2e3de835",
+          "translationLastModified": "2026-12-15T04:41:19+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 80805,
+          "bytes": 80807,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -254863,7 +254863,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Culture/mandarin-language-movement.md",
+          "translatedFrom": "Culture/國語運動.md",
+          "sourceCommitSha": "77532a7ce0",
+          "sourceContentHash": "sha256:b2e708e39372a379",
+          "sourceBodyHash": "sha256:ec0cbe545a2c1fae",
+          "translatedAt": "2026-12-14T09:24:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 49186,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/mandarin-language-movement.md",
