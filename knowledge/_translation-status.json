@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T01:03:40+08:00",
-    "zhCommitHead": "57e99abe0d",
+    "lastUpdated": "2026-12-15T01:43:27+08:00",
+    "zhCommitHead": "b7aceee0d0",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,26 +20,26 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1253,
+        "fresh": 1254,
         "stale": 12,
         "metadata_stale": 12,
-        "missing": 34,
+        "missing": 33,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1248,
+        "fresh": 1249,
         "stale": 16,
         "metadata_stale": 14,
-        "missing": 33,
+        "missing": 32,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1245,
+        "fresh": 1246,
         "stale": 20,
         "metadata_stale": 11,
-        "missing": 35,
+        "missing": 34,
         "orphan": 0
       },
       "es": {
@@ -84,34 +84,34 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1225,
+        "fresh": 1226,
         "stale": 30,
         "metadata_stale": 13,
-        "missing": 43,
+        "missing": 42,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1242,
+        "fresh": 1243,
         "stale": 21,
         "metadata_stale": 9,
-        "missing": 39,
+        "missing": 38,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1246,
+        "fresh": 1247,
         "stale": 18,
         "metadata_stale": 8,
-        "missing": 39,
+        "missing": 38,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1197,
+        "fresh": 1198,
         "stale": 39,
         "metadata_stale": 41,
-        "missing": 34,
+        "missing": 33,
         "orphan": 0
       }
     },
@@ -126768,8 +126768,8 @@
           "sourceContentHash": "sha256:e41a183610da9c4e",
           "sourceBodyHash": "sha256:d0be44b6916cff4f",
           "translatedAt": "2026-12-14T09:23:59+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b7aceee0",
+          "translationLastModified": "2026-12-15T01:03:40+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 34023,
@@ -126812,10 +126812,36 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/People/william-campbell.md",
+          "translatedFrom": "People/甘為霖.md",
+          "sourceCommitSha": "f29bf2f5b6",
+          "sourceContentHash": "sha256:e41a183610da9c4e",
+          "sourceBodyHash": "sha256:d0be44b6916cff4f",
+          "translatedAt": "2026-12-14T09:24:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 62917,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/william-campbell.md",
+          "translatedFrom": "People/甘為霖.md",
+          "sourceCommitSha": "f29bf2f5b6",
+          "sourceContentHash": "sha256:e41a183610da9c4e",
+          "sourceBodyHash": "sha256:d0be44b6916cff4f",
+          "translatedAt": "2026-12-14T09:24:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 48405,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -195379,7 +195405,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/erlin-incident.md",
+          "translatedFrom": "History/二林事件.md",
+          "sourceCommitSha": "4674dc644d",
+          "sourceContentHash": "sha256:1300273702db0652",
+          "sourceBodyHash": "sha256:242bdd18cceb41e6",
+          "translatedAt": "2026-12-14T09:24:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 37944,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -195422,7 +195461,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/erlin-incident.md",
+          "translatedFrom": "History/二林事件.md",
+          "sourceCommitSha": "4674dc644d",
+          "sourceContentHash": "sha256:1300273702db0652",
+          "sourceBodyHash": "sha256:242bdd18cceb41e6",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 35823,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -199868,7 +199920,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/taiwan-provincial-status.md",
+          "translatedFrom": "History/臺灣建省.md",
+          "sourceCommitSha": "745bbb106e",
+          "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
+          "sourceBodyHash": "sha256:e95d7b03d39bd617",
+          "translatedAt": "2026-12-14T09:23:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 38408,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/taiwan-provincial-status.md",
@@ -199887,7 +199952,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/taiwan-provincial-status.md",
+          "translatedFrom": "History/臺灣建省.md",
+          "sourceCommitSha": "745bbb106e",
+          "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
+          "sourceBodyHash": "sha256:e95d7b03d39bd617",
+          "translatedAt": "2026-12-14T09:24:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 38017,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -199937,7 +200015,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/taiwan-provincial-status.md",
+          "translatedFrom": "History/臺灣建省.md",
+          "sourceCommitSha": "745bbb106e",
+          "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
+          "sourceBodyHash": "sha256:e95d7b03d39bd617",
+          "translatedAt": "2026-12-14T09:24:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 56892,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/taiwan-provincial-status.md",
@@ -247877,8 +247968,8 @@
           "sourceContentHash": "sha256:056213a5b52fba9f",
           "sourceBodyHash": "sha256:522dfcb78a9bc7f1",
           "translatedAt": "2026-12-14T09:23:59+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b7aceee0",
+          "translationLastModified": "2026-12-15T01:03:40+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 34806,
