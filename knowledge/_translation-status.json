@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T00:52:35+08:00",
-    "zhCommitHead": "e156453af6",
+    "lastUpdated": "2026-12-15T01:03:15+08:00",
+    "zhCommitHead": "08536dcbdc",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -60,18 +60,18 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1234,
+        "fresh": 1235,
         "stale": 25,
         "metadata_stale": 6,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1237,
+        "fresh": 1238,
         "stale": 21,
         "metadata_stale": 14,
-        "missing": 39,
+        "missing": 38,
         "orphan": 0
       },
       "pt": {
@@ -195394,7 +195394,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/erlin-incident.md",
+          "translatedFrom": "History/二林事件.md",
+          "sourceCommitSha": "4674dc644d",
+          "sourceContentHash": "sha256:1300273702db0652",
+          "sourceBodyHash": "sha256:242bdd18cceb41e6",
+          "translatedAt": "2026-12-14T09:24:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 35525,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -196143,8 +196156,8 @@
           "sourceContentHash": "sha256:ea77b0e4b561dd8a",
           "sourceBodyHash": "sha256:6840d03902d237e0",
           "translatedAt": "2026-12-14T09:24:26+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "08536dcb",
+          "translationLastModified": "2026-12-15T00:52:36+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 67739,
@@ -199883,7 +199896,20 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/taiwan-provincial-status.md",
+          "translatedFrom": "History/臺灣建省.md",
+          "sourceCommitSha": "745bbb106e",
+          "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
+          "sourceBodyHash": "sha256:e95d7b03d39bd617",
+          "translatedAt": "2026-12-14T09:24:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 47013,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/taiwan-provincial-status.md",
@@ -247979,8 +248005,8 @@
           "sourceContentHash": "sha256:056213a5b52fba9f",
           "sourceBodyHash": "sha256:522dfcb78a9bc7f1",
           "translatedAt": "2026-12-14T09:24:26+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "08536dcb",
+          "translationLastModified": "2026-12-15T00:52:36+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 82022,
