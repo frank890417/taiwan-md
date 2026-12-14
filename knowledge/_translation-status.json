@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T21:42:21+08:00",
-    "zhCommitHead": "97fb63e81d",
+    "lastUpdated": "2026-12-14T22:02:14+08:00",
+    "zhCommitHead": "302091ea59",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,26 +20,26 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1249,
+        "fresh": 1250,
         "stale": 12,
         "metadata_stale": 12,
-        "missing": 38,
+        "missing": 37,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1244,
+        "fresh": 1245,
         "stale": 16,
         "metadata_stale": 14,
-        "missing": 37,
+        "missing": 36,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1242,
+        "fresh": 1243,
         "stale": 20,
         "metadata_stale": 11,
-        "missing": 38,
+        "missing": 37,
         "orphan": 0
       },
       "es": {
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1245,
-        "stale": 19,
+        "fresh": 1246,
+        "stale": 18,
         "metadata_stale": 9,
         "missing": 38,
         "orphan": 0
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1194,
+        "fresh": 1195,
         "stale": 39,
         "metadata_stale": 41,
-        "missing": 37,
+        "missing": 36,
         "orphan": 0
       }
     },
@@ -193604,8 +193604,8 @@
           "sourceContentHash": "sha256:b957b5926300d4c5",
           "sourceBodyHash": "sha256:733a16949412b568",
           "translatedAt": "2026-12-14T09:24:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "302091ea",
+          "translationLastModified": "2026-12-14T21:42:21+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 38174,
@@ -195986,7 +195986,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/kokugo-katei-japanese-speaking-households.md",
+          "translatedFrom": "History/國語家庭.md",
+          "sourceCommitSha": "77532a7ce0",
+          "sourceContentHash": "sha256:ea77b0e4b561dd8a",
+          "sourceBodyHash": "sha256:6840d03902d237e0",
+          "translatedAt": "2026-12-14T09:24:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 32333,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -196029,7 +196042,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/kokugo-katei-japanese-speaking-households.md",
+          "translatedFrom": "History/國語家庭.md",
+          "sourceCommitSha": "77532a7ce0",
+          "sourceContentHash": "sha256:ea77b0e4b561dd8a",
+          "sourceBodyHash": "sha256:6840d03902d237e0",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 38999,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -196042,7 +196068,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/first-steam-locomotive-tengyun.md",
+          "translatedFrom": "History/第一輛蒸汽火車.md",
+          "sourceCommitSha": "d99c815691",
+          "sourceContentHash": "sha256:8087c0af2c269262",
+          "sourceBodyHash": "sha256:048e640de7172daf",
+          "translatedAt": "2026-12-14T09:23:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 35187,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/first-steam-locomotive-tengyun.md",
@@ -196061,7 +196100,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/first-steam-locomotive-tengyun.md",
+          "translatedFrom": "History/第一輛蒸汽火車.md",
+          "sourceCommitSha": "d99c815691",
+          "sourceContentHash": "sha256:8087c0af2c269262",
+          "sourceBodyHash": "sha256:048e640de7172daf",
+          "translatedAt": "2026-12-14T09:24:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 35632,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -234529,20 +234581,18 @@
         "pt": {
           "path": "pt/Culture/kanakanavu.md",
           "translatedFrom": "Culture/卡那卡那富.md",
-          "sourceCommitSha": "4c1d165bf1",
-          "sourceContentHash": "sha256:fdc4c371a8a08bc2",
-          "sourceBodyHash": "sha256:46c9a187acdb6c49",
-          "translatedAt": "2026-12-14T01:07:54+08:00",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:b642f5cd3b0b85c3",
+          "sourceBodyHash": "sha256:4b090c21c12ce0a9",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
           "translationLastCommit": "1bbaf907",
           "translationLastModified": "2026-12-14T05:11:18+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 36723,
+          "bytes": 38194,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Culture/kanakanavu.md",
@@ -239670,8 +239720,8 @@
           "sourceContentHash": "sha256:8393cb8a0e436635",
           "sourceBodyHash": "sha256:0f05546e222be139",
           "translatedAt": "2026-12-14T09:24:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "302091ea",
+          "translationLastModified": "2026-12-14T21:42:21+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 40319,
