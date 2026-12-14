@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T13:55:17+08:00",
-    "zhCommitHead": "4abc02be39",
+    "lastUpdated": "2026-12-14T14:26:42+08:00",
+    "zhCommitHead": "3b49e4049e",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,18 +20,18 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1239,
+        "fresh": 1240,
         "stale": 19,
         "metadata_stale": 12,
-        "missing": 41,
+        "missing": 40,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1232,
+        "fresh": 1233,
         "stale": 22,
         "metadata_stale": 14,
-        "missing": 43,
+        "missing": 42,
         "orphan": 0
       },
       "ko": {
@@ -60,26 +60,26 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1222,
+        "fresh": 1223,
         "stale": 30,
         "metadata_stale": 6,
-        "missing": 53,
+        "missing": 52,
         "orphan": 0
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1225,
+        "fresh": 1226,
         "stale": 26,
         "metadata_stale": 14,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1234,
+        "fresh": 1235,
         "stale": 25,
         "metadata_stale": 9,
-        "missing": 43,
+        "missing": 42,
         "orphan": 0
       },
       "hi": {
@@ -92,26 +92,26 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1228,
+        "fresh": 1229,
         "stale": 27,
         "metadata_stale": 9,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1232,
+        "fresh": 1233,
         "stale": 25,
         "metadata_stale": 8,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1181,
+        "fresh": 1182,
         "stale": 44,
         "metadata_stale": 41,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       }
     },
@@ -105985,8 +105985,8 @@
           "sourceContentHash": "sha256:7b0e93194a21a263",
           "sourceBodyHash": "sha256:a4102ec1cc45556f",
           "translatedAt": "2026-12-14T09:24:26+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3b49e404",
+          "translationLastModified": "2026-12-14T13:55:17+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 63478,
@@ -105995,7 +105995,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Politics/eternal-parliament.md",
+          "translatedFrom": "Politics/萬年國會.md",
+          "sourceCommitSha": "cc01158a57",
+          "sourceContentHash": "sha256:7b0e93194a21a263",
+          "sourceBodyHash": "sha256:a4102ec1cc45556f",
+          "translatedAt": "2026-12-14T09:24:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 40696,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Politics/eternal-parliament.md",
@@ -106014,7 +106027,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Politics/eternal-parliament.md",
+          "translatedFrom": "Politics/萬年國會.md",
+          "sourceCommitSha": "cc01158a57",
+          "sourceContentHash": "sha256:7b0e93194a21a263",
+          "sourceBodyHash": "sha256:a4102ec1cc45556f",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 31406,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -239800,8 +239826,8 @@
           "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
           "sourceBodyHash": "sha256:4028020233d16c36",
           "translatedAt": "2026-12-14T09:24:26+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3b49e404",
+          "translationLastModified": "2026-12-14T13:55:17+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 63819,
@@ -240676,10 +240702,36 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Culture/mengjia-longshan-temple.md",
+          "translatedFrom": "Culture/艋舺龍山寺.md",
+          "sourceCommitSha": "42bc88bd02",
+          "sourceContentHash": "sha256:5ee0275f2bb2fa89",
+          "sourceBodyHash": "sha256:d989493925011e07",
+          "translatedAt": "2026-12-14T09:23:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 27351,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/mengjia-longshan-temple.md",
+          "translatedFrom": "Culture/艋舺龍山寺.md",
+          "sourceCommitSha": "42bc88bd02",
+          "sourceContentHash": "sha256:5ee0275f2bb2fa89",
+          "sourceBodyHash": "sha256:d989493925011e07",
+          "translatedAt": "2026-12-14T09:24:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 23820,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -240691,13 +240743,52 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Culture/mengjia-longshan-temple.md",
+          "translatedFrom": "Culture/艋舺龍山寺.md",
+          "sourceCommitSha": "42bc88bd02",
+          "sourceContentHash": "sha256:5ee0275f2bb2fa89",
+          "sourceBodyHash": "sha256:d989493925011e07",
+          "translatedAt": "2026-12-14T09:24:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 33790,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Culture/mengjia-longshan-temple.md",
+          "translatedFrom": "Culture/艋舺龍山寺.md",
+          "sourceCommitSha": "42bc88bd02",
+          "sourceContentHash": "sha256:5ee0275f2bb2fa89",
+          "sourceBodyHash": "sha256:d989493925011e07",
+          "translatedAt": "2026-12-14T09:24:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 29110,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/mengjia-longshan-temple.md",
+          "translatedFrom": "Culture/艋舺龍山寺.md",
+          "sourceCommitSha": "42bc88bd02",
+          "sourceContentHash": "sha256:5ee0275f2bb2fa89",
+          "sourceBodyHash": "sha256:d989493925011e07",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 28647,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -240706,7 +240797,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Culture/mengjia-longshan-temple.md",
+          "translatedFrom": "Culture/艋舺龍山寺.md",
+          "sourceCommitSha": "42bc88bd02",
+          "sourceContentHash": "sha256:5ee0275f2bb2fa89",
+          "sourceBodyHash": "sha256:d989493925011e07",
+          "translatedAt": "2026-12-14T09:24:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 43393,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -243482,8 +243586,8 @@
           "sourceContentHash": "sha256:6b1eac0b83489c68",
           "sourceBodyHash": "sha256:60c38896de013e21",
           "translatedAt": "2026-12-14T09:24:26+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3b49e404",
+          "translationLastModified": "2026-12-14T13:55:17+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 61461,
