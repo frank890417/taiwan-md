@@ -12,7 +12,7 @@ etymology:
   taiwan_path: 台灣採「行程」，「行」有執行運行之意，早期作業系統教材確立此譯法
   china_path: 中國採「進程」，「進」強調程式進入執行狀態，「程」指執行流程
   fork_point: ~1990s
-  fork_cause: 兩岸作業系統教材翻譯各自發展；「行程」與「進程」均合理但已各成標準
+  fork_cause: 台灣與中國作業系統教材翻譯各自發展；「行程」與「進程」均合理但已各成標準
 usage:
   taiwan_formal: true
   taiwan_casual: true

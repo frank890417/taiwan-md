@@ -23,7 +23,7 @@ usage:
   exceptions: 台灣在談記憶體時偶用「棧記憶體」與「堆積記憶體」
 
 status: stable
-notes: call stack 台灣稱「呼叫堆疊」，中國稱「調用棧」。Stack Overflow 的中文翻譯在兩岸也不同。
+notes: call stack 台灣稱「呼叫堆疊」，中國稱「調用棧」。Stack Overflow 的中文翻譯在台灣與中國也不同。
 
 sources:
   - '《資料結構與演算法》（台灣旗標）'

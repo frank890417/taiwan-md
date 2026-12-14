@@ -1,7 +1,7 @@
 id: 文旦
 category: food
 fork_type: semantic
-auto_convert: false # 兩岸同形，收錄目的是保存誤判紀錄
+auto_convert: false # 台灣與中國同形，收錄目的是保存誤判紀錄
 display:
   taiwan: 文旦 / 柚子
   china: 文旦 / 柚子

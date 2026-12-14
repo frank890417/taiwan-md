@@ -1,19 +1,19 @@
-id: "yingmu"
+id: 'yingmu'
 category: tech
 subcategory: 硬體與裝置
 fork_type: B
 
 display:
-  taiwan: "螢幕"
+  taiwan: '螢幕'
   china: 屏幕
-  hongkong: "螢幕 / 屏幕"
-  southeast_asia: "屏幕 / 螢幕"
+  hongkong: '螢幕 / 屏幕'
+  southeast_asia: '屏幕 / 螢幕'
 
-english: "screen / display / monitor"
+english: 'screen / display / monitor'
 
 etymology:
   origin: >
-    電腦/電視顯示螢幕的譯詞兩岸分歧清晰。
+    電腦/電視顯示螢幕的譯詞在台灣與中國分歧清晰。
     台灣「螢幕」取「螢」（螢火蟲發光）比喻發光顯示的概念，
     加「幕」（布幕/銀幕）表示顯示界面。意象生動，且「幕」在台灣
     已有電影「銀幕」的用法基礎。
@@ -27,11 +27,11 @@ etymology:
     「屏幕」在中國廣泛用於電視、電腦、手機等所有顯示設備，
     「屏」甚至可單獨作詞（「大屏」「主屏」「副屏」）。
     2010年代智慧型手機普及後，「屏幕」在中國互聯網語境中使用頻率極高。
-  fork_point: "~1980s"
+  fork_point: '~1980s'
   fork_cause: >
     台灣取「螢」（螢光/發光）強調顯示功能的詩意比喻，
     中國取「屏」（屏風/平板）強調物理形態，
-    反映兩岸電腦術語制定的不同美學取向。
+    反映台灣與中國電腦術語制定的不同美學取向。
 
 usage:
   taiwan_formal: true
@@ -40,7 +40,7 @@ usage:
     「銀幕」特指電影院大銀幕，「螢幕」不用於此語境。
     台灣Apple產品中文介面使用「螢幕」，與台灣標準一致。
 
-status: "stable"
+status: 'stable'
 
 detection:
   severity: A
@@ -51,9 +51,9 @@ notes: >
   Apple Taiwan官方中文用語也是「螢幕」，進一步強化了台灣的標準。
 
 sources:
-  - "Apple Taiwan官方產品文案（繁體中文）"
-  - "教育部資訊與通訊科技詞彙"
-  - "T客邦科技媒體用語規範"
+  - 'Apple Taiwan官方產品文案（繁體中文）'
+  - '教育部資訊與通訊科技詞彙'
+  - 'T客邦科技媒體用語規範'
 
-added: "2026-03-29"
-updated: "2026-03-29"
+added: '2026-03-29'
+updated: '2026-03-29'

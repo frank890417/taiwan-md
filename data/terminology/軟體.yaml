@@ -11,27 +11,27 @@ english: software
 
 etymology:
   origin: 英語 software 的中文翻譯
-  taiwan_path: "「體」系列：軟體、硬體、韌體（以「體」字統一）"
-  china_path: "「件」系列：軟件、硬件（以「件」字統一）"
-  fork_point: "~1980s"
-  fork_cause: 兩岸分別建立電腦術語體系，翻譯策略不同
+  taiwan_path: '「體」系列：軟體、硬體、韌體（以「體」字統一）'
+  china_path: '「件」系列：軟件、硬件（以「件」字統一）'
+  fork_point: '~1980s'
+  fork_cause: 台灣與中國分別建立電腦術語體系，翻譯策略不同
 
 usage:
   taiwan_formal: true
   taiwan_casual: true
-  exceptions: ""
+  exceptions: ''
 
 status: stable
 
 detection:
   severity: A
 notes: |
-  台灣用「體」、中國用「件」，是兩岸電腦術語最系統性的分歧之一。
+  台灣用「體」、中國用「件」，是台灣與中國電腦術語最系統性的分歧之一。
   延伸：硬體/硬件、韌體/固件、程式/程序、檔案/文件。
 
 sources:
-  - "國家教育研究院雙語詞彙"
-  - "《大陸用語檢索手冊》（1997）：軟體 software / 軟件"
+  - '國家教育研究院雙語詞彙'
+  - '《大陸用語檢索手冊》（1997）：軟體 software / 軟件'
 
-added: "2026-03-29"
-updated: "2026-03-29"
+added: '2026-03-29'
+updated: '2026-03-29'

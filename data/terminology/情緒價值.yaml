@@ -1,7 +1,7 @@
 id: 情緒價值
 category: daily
 fork_type: E
-auto_convert: false # 兩岸通用，保留當紀錄不當分歧（哲宇 2026-09-05 判準）（2026-09-05 NOT_DISTINCT 128 條批次）
+auto_convert: false # 台灣與中國通用，保留當紀錄不當分歧（哲宇 2026-09-05 判準）（2026-09-05 NOT_DISTINCT 128 條批次）
 display:
   taiwan: 關愛 / 關心 / 反應 / 觸動人心
   china: 情緒價值

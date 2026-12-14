@@ -1,13 +1,13 @@
 id: 吐槽
 category: slang
 fork_type: semantic
-auto_convert: false # 兩岸同形同義，收錄目的是保存來源鑑定
+auto_convert: false # 台灣與中國同形同義，收錄目的是保存來源鑑定
 display:
   taiwan: 吐槽
   china: 吐槽
 etymology:
   origin: 揭人短處、當面拆台。教育部《臺灣台語常用詞辭典》收「黜臭 thuh-tshàu」，釋義「揭人家的瘡疤、短處」。劉建仁 2011 年在《臺灣話的語源與理據》主張「吐槽」是這個台語詞的國語近音寫法，文中列了五則同年《自由時報》用例，例如環保團體「吐槽」環保署長構想。中國網路後來也大量使用，中國媒體自己追溯時也指向閩南語與台灣。
-  fork_cause: 沒有分歧。台語詞被寫成國語字形後兩岸通用，容易被倒過來當成中國流行語。
+  fork_cause: 沒有分歧。台語詞被寫成國語字形後台灣與中國通用，容易被倒過來當成中國流行語。
 usage:
   taiwan_formal: false
   taiwan_casual: true

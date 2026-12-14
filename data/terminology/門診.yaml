@@ -9,7 +9,7 @@ display:
 english: outpatient clinic / outpatient visit
 
 etymology:
-  origin: 漢語固有詞，「門診」指在醫院或診所非住院的就診服務，兩岸用詞完全相同（繁簡字差異）。
+  origin: 漢語固有詞，「門診」指在醫院或診所非住院的就診服務，台灣與中國用詞完全相同（繁簡字差異）。
   taiwan_path: 台灣門診制度完善，在全民健保下，門診就醫費用由健保負擔大部分，「看門診」是台灣人最常見的就醫方式，大型醫院門診壅塞是常態。
   china_path: 中國門診制度類似，三甲醫院門診壅塞問題嚴重，號源緊張，「搶號」現象普遍。
   fork_point: '~1949'

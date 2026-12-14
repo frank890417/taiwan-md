@@ -1,15 +1,15 @@
-id: "jiyi-ti"
+id: 'jiyi-ti'
 category: tech
 subcategory: 軟體與程式開發
 fork_type: B
 
 display:
-  taiwan: "記憶體"
+  taiwan: '記憶體'
   china: 內存
-  hongkong: "記憶體 / 內存"
-  southeast_asia: "記憶體 / 內存"
+  hongkong: '記憶體 / 內存'
+  southeast_asia: '記憶體 / 內存'
 
-english: "RAM / memory"
+english: 'RAM / memory'
 
 etymology:
   origin: >
@@ -29,9 +29,9 @@ etymology:
     「內存」（内部存储器）成為RAM的官方簡稱，
     相對於「外存」（外部儲存：磁帶、磁碟等）。
     「內存條」指RAM模組，「內存不足」是常見錯誤提示。
-  fork_point: "~1980s"
+  fork_point: '~1980s'
   fork_cause: >
-    1980年代電腦進入兩岸，兩岸語言機構各自制定電腦術語標準，
+    1980年代電腦進入台灣與中國，兩地語言機構各自制定電腦術語標準，
     台灣選擇功能導向譯詞（記憶體），中國選擇位置導向術語（內存）。
 
 usage:
@@ -42,7 +42,7 @@ usage:
     「儲存空間」或「硬碟/SSD」指非揮發性儲存。
     「記憶體」偶爾也廣義指所有儲存元件，須依語境判斷。
 
-status: "stable"
+status: 'stable'
 
 detection:
   severity: A
@@ -54,9 +54,9 @@ notes: >
   明確指硬體元件，不會與心理學用語混淆。
 
 sources:
-  - "教育部資訊與通訊科技詞彙（ICT Glossary）"
-  - "國立台灣大學計算機科學系電腦術語標準"
-  - "台灣電腦公會術語標準手冊"
+  - '教育部資訊與通訊科技詞彙（ICT Glossary）'
+  - '國立台灣大學計算機科學系電腦術語標準'
+  - '台灣電腦公會術語標準手冊'
 
-added: "2026-03-29"
-updated: "2026-03-29"
+added: '2026-03-29'
+updated: '2026-03-29'

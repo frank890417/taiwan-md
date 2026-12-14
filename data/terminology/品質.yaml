@@ -14,30 +14,30 @@ etymology:
   origin: 日語「品質」（ひんしつ），明治時期從英語 quality 翻譯
   taiwan_path: 日治時期引入 → 戰後沿用至今（教科書、法規、日常）
   china_path: 1949 後改用「質量」，quality 與 mass（物理）共用同一詞
-  fork_point: "~1950s"
-  fork_cause: 日語遺產 + 兩岸語言政策分歧
+  fork_point: '~1950s'
+  fork_cause: 日語遺產 + 台灣與中國語言政策分歧
 
 usage:
   taiwan_formal: true
   taiwan_casual: true
-  exceptions: "物理學 mass → 台灣也用「質量」"
+  exceptions: '物理學 mass → 台灣也用「質量」'
 
 status: stable
 
 detection:
   severity: B
   false_positives:
-    - pattern: "質量單位"
-      note: "物理學術語（國際單位制的 mass）"
-    - pattern: "質量守恆"
-      note: "物理定律"
-    - pattern: "質量數"
-      note: "化學術語（atomic mass number）"
+    - pattern: '質量單位'
+      note: '物理學術語（國際單位制的 mass）'
+    - pattern: '質量守恆'
+      note: '物理定律'
+    - pattern: '質量數'
+      note: '化學術語（atomic mass number）'
 notes: 台灣的「品質」保留了日語漢字直譯傳統。中國「質量」一詞雙義常見混淆。
 
 sources:
-  - "教育部國語辭典：品質"
-  - "《大陸用語檢索手冊》（1997）：品質管制 / 質量管理"
+  - '教育部國語辭典：品質'
+  - '《大陸用語檢索手冊》（1997）：品質管制 / 質量管理'
 
-added: "2026-03-29"
-updated: "2026-03-29"
+added: '2026-03-29'
+updated: '2026-03-29'

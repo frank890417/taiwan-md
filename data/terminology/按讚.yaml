@@ -19,14 +19,13 @@ etymology:
     中國大陸的簡體中文Facebook介面（早期短暫開放期間）使用「讚」， 後微博、微信等平台統一使用「贊」（簡化字），點擊動作稱「點贊」。 「點贊」在中國互聯網語境中也延伸為「給予肯定/支持」的泛稱。
   fork_point: ~2009-2010
   fork_cause: |
-    兩岸繁簡字差異（讚 vs 贊）加上UI翻譯團隊各自決定， 形成「按讚」vs「點贊」的分歧。語法結構也略有不同： 台灣「按」（press/click）＋「讚」，中國「點」（tap/click）＋「贊」。
+    台灣與中國繁簡字差異（讚 vs 贊）加上UI翻譯團隊各自決定， 形成「按讚」vs「點贊」的分歧。語法結構也略有不同： 台灣「按」（press/click）＋「讚」，中國「點」（tap/click）＋「贊」。
 usage:
   taiwan_formal: false
   taiwan_casual: true
   exceptions: |
     正式文章中通常描述為「獲得正面回應」「獲得好評」， 「按讚」主要用於新媒體、廣告、輕鬆文體。
 status: stable
-
 detection:
   severity: A
 notes: |
