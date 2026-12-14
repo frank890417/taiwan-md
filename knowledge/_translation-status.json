@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T22:23:24+08:00",
-    "zhCommitHead": "61abfd9fae",
+    "lastUpdated": "2026-12-14T22:28:51+08:00",
+    "zhCommitHead": "2a31a2ac95",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1195,
+        "fresh": 1196,
         "stale": 39,
         "metadata_stale": 41,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       }
     },
@@ -193537,8 +193537,8 @@
           "sourceContentHash": "sha256:b957b5926300d4c5",
           "sourceBodyHash": "sha256:733a16949412b568",
           "translatedAt": "2026-12-14T09:24:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "61abfd9f",
+          "translationLastModified": "2026-12-14T22:23:17+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 39231,
@@ -193553,8 +193553,8 @@
           "sourceContentHash": "sha256:b957b5926300d4c5",
           "sourceBodyHash": "sha256:733a16949412b568",
           "translatedAt": "2026-12-14T09:24:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2a31a2ac",
+          "translationLastModified": "2026-12-14T22:23:24+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 40353,
@@ -196119,8 +196119,8 @@
           "sourceContentHash": "sha256:8087c0af2c269262",
           "sourceBodyHash": "sha256:048e640de7172daf",
           "translatedAt": "2026-12-14T09:24:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "61abfd9f",
+          "translationLastModified": "2026-12-14T22:23:17+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 35632,
@@ -234531,8 +234531,8 @@
           "sourceContentHash": "sha256:b642f5cd3b0b85c3",
           "sourceBodyHash": "sha256:4b090c21c12ce0a9",
           "translatedAt": "2026-12-14T13:23:29.630981+00:00",
-          "translationLastCommit": "3deeae4e",
-          "translationLastModified": "2026-12-14T04:59:36+08:00",
+          "translationLastCommit": "61abfd9f",
+          "translationLastModified": "2026-12-14T22:23:17+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 38533,
@@ -234547,8 +234547,8 @@
           "sourceContentHash": "sha256:b642f5cd3b0b85c3",
           "sourceBodyHash": "sha256:4b090c21c12ce0a9",
           "translatedAt": "2026-12-14T13:24:19.151943+00:00",
-          "translationLastCommit": "ceb97482",
-          "translationLastModified": "2026-12-14T04:59:55+08:00",
+          "translationLastCommit": "2a31a2ac",
+          "translationLastModified": "2026-12-14T22:23:24+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 39033,
@@ -247722,7 +247722,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Culture/taiwan-character-of-the-year.md",
+          "translatedFrom": "Culture/台灣年度代表字.md",
+          "sourceCommitSha": "f741864b43",
+          "sourceContentHash": "sha256:056213a5b52fba9f",
+          "sourceBodyHash": "sha256:522dfcb78a9bc7f1",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 32963,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
