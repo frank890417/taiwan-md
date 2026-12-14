@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T13:50:56+08:00",
-    "zhCommitHead": "6fc7948e7a",
+    "lastUpdated": "2026-12-14T13:55:17+08:00",
+    "zhCommitHead": "4abc02be39",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1210,
+        "fresh": 1211,
         "stale": 37,
         "metadata_stale": 13,
-        "missing": 51,
+        "missing": 50,
         "orphan": 0
       },
       "ar": {
@@ -105953,8 +105953,8 @@
           "sourceContentHash": "sha256:7b0e93194a21a263",
           "sourceBodyHash": "sha256:a4102ec1cc45556f",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4abc02be",
+          "translationLastModified": "2026-12-14T13:50:57+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 30186,
@@ -105979,7 +105979,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Politics/eternal-parliament.md",
+          "translatedFrom": "Politics/萬年國會.md",
+          "sourceCommitSha": "cc01158a57",
+          "sourceContentHash": "sha256:7b0e93194a21a263",
+          "sourceBodyHash": "sha256:a4102ec1cc45556f",
+          "translatedAt": "2026-12-14T09:24:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 63478,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -203875,8 +203888,8 @@
           "sourceContentHash": "sha256:b0c333ab70bed898",
           "sourceBodyHash": "sha256:8a2547a99b2730bc",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4abc02be",
+          "translationLastModified": "2026-12-14T13:50:57+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 30857,
@@ -239755,8 +239768,8 @@
           "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
           "sourceBodyHash": "sha256:4028020233d16c36",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4abc02be",
+          "translationLastModified": "2026-12-14T13:50:57+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 31396,
@@ -243437,8 +243450,8 @@
           "sourceContentHash": "sha256:6b1eac0b83489c68",
           "sourceBodyHash": "sha256:60c38896de013e21",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4abc02be",
+          "translationLastModified": "2026-12-14T13:50:57+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 30232,
