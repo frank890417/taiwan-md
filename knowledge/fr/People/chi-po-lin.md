@@ -39,10 +39,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/齊柏林.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:efe5b480b7638fd0'
-sourceBodyHash: 'sha256:5b8e0366beca56d2'
-translatedAt: '2026-11-04T09:03:53.735179+00:00'
+sourceCommitSha: 'd399baf40f'
+sourceContentHash: 'sha256:1341b7115d5589e3'
+sourceBodyHash: 'sha256:bd0e132f8badc4aa'
+translatedAt: '2026-12-14T22:17:48.149398+00:00'
 ---
 
 # Zeppelin : l'agent de l'État qui photographiait les autoroutes et qui mit sa maison en hypothèque pour réaliser « Seeing Taiwan »
@@ -207,20 +207,21 @@ Source : Exécutif Yuan, Haute Cour administrative, Centre d'information environ
 
 ## Des hélicoptères loués à la Bureau des autoroutes aux satellites à 561 kilomètres de distance
 
-Le 29 novembre 2025, à 2 h 44 du matin (heure de Taïwan), une fusée Falcon 9 de SpaceX a décollé de la base de la Space Force de Vandenberg en Californie, aux États-Unis, pour placer le premier satellite de la mission FORMOSAT-8 [du Centre spatial national](/fr/technology/tasa-taiwan-space-agency) sur une orbite héliosynchrone à 561 kilomètres d'altitude[^39][^40]. Ce satellite a été nommé « Zeppelin ». Le président Lai Ching-te a déclaré que ce nom a été choisi dans l'espoir que « l'esprit du réalisateur Chien Pei-lin puisse s'étendre jusqu'à l'espace, pour continuer à veiller sur Taïwan et à observer le monde »[^41].
+Le 29 novembre 2025, à 2 h 44 du matin (heure de Taïwan), une fusée Falcon 9 de SpaceX a décollé de la base de la Space Force Vandenberg en Californie, aux États-Unis, pour placer le premier satellite du programme FORMOSAT-8 du [Centre spatial national](/fr/technology/tasa-taiwan-space-agency) sur une orbite héliosynchrone à 561 kilomètres de la Terre[^39][^40]. Ce satellite a été nommé « Zeppelin ». Le président Lai Ching-te a déclaré que ce nom a été choisi dans l'espoir que « l'esprit du réalisateur Chien Pei-lin puisse s'étendre jusqu'à l'espace, pour continuer à veiller sur Taïwan et à observer le monde »[^41].
 
-Il y a plus de trente ans, le Bureau des autoroutes a commencé à louer des hélicoptères pour un jeune employé qui était initialement chargé des achats, afin qu'il puisse photographier les travaux des autoroutes depuis les airs ; le directeur voulait qu'il se concentre sur ce qu'il aimait faire. Ce qu'il aimait l'a ensuite conduit à survoler tout Taïwan, produisant un film dont les recettes à Taïwan ont dépassé les NT$ 200 millions[^1][^2][^10]. Tout au long de ce parcours, il a pu compter sur des pilotes d'hélicoptère, des assistants qui l'accompagnaient dans l'appareil, et Wu Nien-jen, qui avait enregistré la voix off sans demander de rémunération[^7]. Le jour du lancement du satellite, son fils Qi Ting-huan, qui à l'époque laissait des petits mots sur son bureau pour demander de l'argent pour ses frais de scolarité, a déclaré dans une vidéo que son père avait toujours souhaité que ce qu'il voyait soit également vu par tous, utilisant le pouvoir du « voir » pour créer et changer les choses[^39].
+Il y a plus de trente ans, le Bureau des autoroutes a commencé à louer un hélicoptère pour un jeune employé qui était initialement chargé des achats, afin de lui permettre de photographier les travaux des autoroutes depuis les airs ; le directeur voulait qu'il se consacre à ce qu'il aimait faire. Ce qu'il aimait faire l'a par la suite emmené survoler tout Taïwan, pour produire un film dont les recettes à Taïwan ont dépassé les NT$200 millions[^1][^2][^10], accompagné tout au long du chemin par des pilotes d'hélicoptère, des assistants et Wu Nien-jen, qui a enregistré la voix off bénévolement[^7]. Le jour du lancement du satellite, son fils Qi Ting-huan, qui à l'époque laissait des petits mots sur son bureau pour demander de l'argent pour ses frais de scolarité, a déclaré dans une vidéo que son père avait toujours souhaité que ce qu'il voyait soit vu par tous, utilisant le pouvoir du « voir » pour créer et changer les choses[^39].
 
-De son vivant, Chien Pei-lin disait souvent que la photographie aérienne ne pouvait être accomplie par une seule personne[^26]. Il en va de même pour le passage de la simple observation au changement. Il a lui-même apporté sa pierre à l'édifice en signant la pétition pour l'annulation de la prolongation des droits miniers et en transmettant les photographies aériennes aux groupes environnementaux[^11]. En 2017, Tian Chunchou se battait déjà depuis vingt ans contre Asia Cement pour « rendre la terre » ; quatre membres de la communauté autochtone vivant à proximité de la zone minière ont porté l'affaire devant la Cour administrative suprême pour contester cette prolongation[^32][^33]. Cette force du « voir » évoquée par Qi Ting-huan doit être recueillie par un tel groupe de personnes pour pouvoir se transformer en changement.
+De son vivant, Chien Pei-lin disait souvent que la photographie aérienne ne pouvait être accomplie par une seule personne[^26]. Il en va de même pour le passage de l'observation au changement. Il a lui-même apporté sa contribution en signant la pétition pour l'annulation de la prolongation des droits miniers et en transmettant les photographies aériennes aux groupes environnementaux[^11]. En 2017, Tian Chunchou se battait déjà depuis vingt ans contre Asia Cement pour « rendre la terre » ; quatre membres de la communauté autochtone vivant à proximité de la zone minière ont poursuivi l'affaire jusqu'à la Haute Cour administrative[^32][^33]. Cette force du « voir » évoquée par Qi Ting-huan doit être recueillie par un tel groupe de personnes pour pouvoir se transformer en changement.
 
 **Lectures complémentaires :**
 
-- [L'affaire de la mine de Xinchengshan d'Asia Cement](/fr/history/asia-cement-xincheng-mine) — Comment le jugement a été rédigé, pourquoi les droits miniers sont toujours considérés comme existants après le verdict, et les questions que la tribu continue de poser lors de la procédure d'évaluation de l'impact environnemental en 2026.
-- [Histoire du mouvement environnemental à Taïwan](/fr/nature/taiwan-environmental-movement-history) — Avant la sortie de 《Seeing Taiwan》, la lutte environnementale à Taïwan avait déjà parcouru un long chemin ; cet article retrace cette longue lignée.
-- [Falaise de Qingshui](/fr/geography/qingshui-cliff) — Le littoral où Chien Pei-lin s'est rendu en mai 2017 pour repérer des lieux afin de filmer les cétacés ; la zone minière de Taroko, qu'il a traversée sur le chemin du retour, se trouve à proximité.
-- [Centre spatial national](/fr/technology/tasa-taiwan-space-agency) — Le projet derrière le satellite FORMOSAT-8 « Zeppelin », et comment Taïwan a construit ses propres satellites étape par étape.
+- [Seeing Taiwan](/fr/culture/beyond-beauty-taiwan-from-above) — Le documentaire de 2013 lui-même : production, box-office, groupe de travail de l'Exécutif Yuan et échos dix ans plus tard.
+- [L'affaire de la mine de Xincheng d'Asia Cement](/fr/history/asia-cement-xincheng-mine) — Comment le jugement a été rédigé, pourquoi les droits miniers sont toujours considérés comme existants après le jugement, et les questions que les tribus continuent de poser lors de la procédure d'évaluation d'impact environnemental en 2026.
+- [Histoire du mouvement environnemental à Taïwan](/fr/nature/taiwan-environmental-movement-history) — Avant la sortie de 《Seeing Taiwan》, la lutte environnementale à Taïwan avait déjà parcouru un long chemin ; cet article détaille cette longue trajectoire.
+- [Falaise de Qingshui](/fr/geography/qingshui-cliff) — Le littoral que Chien Pei-lin a exploré en mai 2017 pour filmer des cétacés ; la zone minière de Taroko, qu'il a traversée sur le chemin du retour, se trouve à proximité.
+- [Centre spatial national](/fr/technology/tasa-taiwan-space-agency) — Le programme derrière le satellite FORMOSAT-8 « Zeppelin », et comment Taïwan a construit ses propres satellites étape par étape.
 - [Hou Hsiao-hsien](/fr/people/hou-hsiao-hsien) — Réalisateur emblématique du Nouveau Cinéma taïwanais, il a accepté d'être crédité comme producteur exécutif de 《Seeing Taiwan》 après n'avoir vu que six minutes du premier montage.
-- [Autoroutes](/fr/lifestyle/national-highway-system) — De la route Mai-shu en 1964 au réseau autoroutier actuel, ce que Chien Pei-lin filmait pour le Bureau des autoroutes était précisément la construction de ce réseau routier.
+- [Autoroutes](/fr/lifestyle/national-highway-system) — De la route Mai-shu en 1964 au réseau autoroutier actuel, ce que Chien Pei-lin a filmé pour le Bureau des autoroutes, c'est précisément la construction de ce réseau routier.
 
 ## Sources des images
 

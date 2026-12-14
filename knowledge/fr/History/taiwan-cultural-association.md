@@ -33,10 +33,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣文化協會.md'
-sourceCommitSha: '00d241c752'
-sourceContentHash: 'sha256:0e3b7d81be6ff6b7'
-sourceBodyHash: 'sha256:fc81ea10752b3295'
-translatedAt: '2026-12-13T09:10:10+08:00'
+sourceCommitSha: 'c99ab425ff'
+sourceContentHash: 'sha256:8869f7703822764e'
+sourceBodyHash: 'sha256:5d310177c603136c'
+translatedAt: '2026-12-14T23:25:17.471365+00:00'
 ---
 
 > **Aperçu en 30 secondes :** L'Association culturelle de Taïwan a été fondée le 17 octobre 1921 dans l'auditorium de l'école des filles Jingxiu à Dadaocheng, Taipei. Elle comptait 1032 membres, avec Lin Hsien-tang comme président et Chiang Wei-shui comme directeur exécutif. Par le biais de conférences culturelles, de clubs de lecture de journaux, d'écoles d'été, de théâtre culturel et du journal _Formose Daily_ (臺灣民報), elle a œuvré à l'éveil des consciences. Entre 1923 et 1926, elle a organisé 798 conférences, attirant officiellement près de 300 000 auditeurs. L'organisation s'est scindée vers 1927 : la droite a formé le Parti du peuple de Taïwan, tandis que la gauche, prenant le contrôle de la Nouvelle Association culturelle, s'est tournée vers les mouvements ouvriers et paysans. Elle s'est dissoute en 1931. En seulement dix ans, elle a transmis simultanément à la société taïwanaise les langages de l'autonomie et de la lutte des classes. [^1][^3]
@@ -60,13 +60,13 @@ Le moment de la fondation n'était pas fortuit. En janvier de la même année, l
 
 _Équipe de conférences de l'Association culturelle de Taïwan, prise en 1925 devant le point de vente du Formose Daily dans la branche de Hsinchu-shū. De la première ligne : Lin Cheng-lu, Lin Hsien-tang, Tsai Hui-ju, Yang Chao-chia. Auteur inconnu, domaine public, Wikimedia Commons._
 
-## Les notes cliniques décrivant Taïwan comme un patient
+## Les « notes cliniques » présentent Taïwan comme un patient
 
-Six semaines après sa création, le 28 novembre 1921, le premier numéro du _Bulletin de l'Association culturelle de Taïwan_ parut, incluant les « Notes cliniques » (臨床講義) de Chiang Wei-shui, datées du 30 novembre. Il décrivit Taïwan en utilisant le format d'un dossier médical : le diagnostic était celui d'un « enfant intellectuel handicapé du monde culturel », la cause étant une « malnutrition intellectuelle », et l'ordonnance préconisait l'éducation scolaire formelle, l'enseignement complémentaire, les jardins d'enfants, les bibliothèques et les clubs de lecture, le tout à dose maximale, pour une guérison complète en vingt ans. [^13]
+Six semaines après sa création, le 28 novembre 1921, le premier numéro du 《臺灣文化協會會報》 (_Bulletin de l'Association culturelle de Taïwan_) est publié, incluant les 〈臨床講義〉 (_Notes cliniques_) de Chiang Wei-shui, datées du 30 novembre à la fin du texte. Il décrit Taïwan en utilisant le format d'un dossier médical : le diagnostic est celui d'un « enfant intellectuel handicapé » au sein de la culture mondiale, la cause étant une malnutrition intellectuelle, et l'ordonnance prescrit un recours massif à l'éducation scolaire formelle, aux cours de soutien, aux jardins d'enfants, aux bibliothèques et aux agences de lecture (journaux), le tout administré à pleine dose pour une guérison complète en vingt ans. [^13]
 
-Ce dossier médical servit de plan d'action pour l'Association. Des clubs de lecture furent créés partout, offrant aux citoyens des journaux de Taïwan, du Japon et de Chine. Les séminaires s'enchaînaient : histoire générale de Taïwan, hygiène populaire, histoire occidentale et économie. La librairie _Bunka_ importait des ouvrages, tandis que le Club Central rassemblait les gens. En 1920, Chiang Wei-shui avait ouvert la société _Bunka_ pour importer des livres du Japon et de Chine ; l'Association transforma cette initiative commerciale en un réseau couvrant toute l'île. [^1][^3]
+Ce dossier médical constitue la feuille de route de l'Association. Des agences de lecture sont établies partout, proposant des journaux de l'île, du Japon et de Chine au public. Les conférences s'enchaînent sur des thèmes tels que l'histoire générale de Taïwan, l'hygiène populaire, l'histoire occidentale et l'économie. La librairie _Cultural Book Company_ importe des ouvrages, tandis que le _Central Club_ rassemble les gens. En 1920, Chiang Wei-shui avait d'abord ouvert une société culturelle pour importer des livres du Japon et de Chine ; l'Association a transformé cette initiative commerciale en un réseau s'étendant à toute l'île. [^1][^3]
 
-> 📝 **Note du commissaire d'exposition** : Dans les « Notes cliniques », le diagnostic est ce qui est le plus souvent cité, mais on remarque rarement que l'ordonnance consiste entièrement en des infrastructures éducatives. Dès le départ, l'Association n'était pas qu'un groupe de conférenciers ; elle voulait construire les infrastructures culturelles publiques que le gouvernement colonial refusait aux Taïwanais : bibliothèques, clubs de lecture, écoles. Les conférences n'étaient qu'un moyen d'attirer les gens.
+> 📝 **Note du commissaire** : Ce qui est le plus souvent cité dans les 〈Notes cliniques〉, c'est le diagnostic ; ce que l'on remarque le moins, c'est que l'ordonnance ne contient que des infrastructures éducatives. Dès le départ, l'Association n'était pas qu'un simple groupe de conférenciers : elle cherchait à bâtir les infrastructures culturelles publiques que le gouvernement colonial refusait aux Taïwanais, tels que les bibliothèques, les agences de lecture et les écoles. Les conférences n'étaient qu'un moyen d'attirer les gens.
 
 ## Huit cents conférences dans les temples et les cinémas
 
@@ -153,12 +153,12 @@ Un autre héritage de l'Association est sa méthode. Organiser des conférences,
 
 ## Lectures complémentaires
 
-- [Le mouvement de pétition pour la mise en place d'une assemblée taïwanaise](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%AB%8B%E9%A1%98%E9%81%8B%E5%8B%95/) — Le volet politique parallèle à l'Association
-- [Formose Daily](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1/) — L'histoire de la presse, organe officiel de l'Association
-- [Lin Hsien-tang](https://taiwan.md/people/%E6%9E%97%E7%8D%BB%E5%A0%82/) — La voie des notables du président de l'Association
-- [Éveiller l'âme des Taïwanais](/history/喚醒台灣人的靈魂) — Une autre perspective sur cette histoire : comment l'identité « taïwanaise » a été formulée, et qui a été oublié
-- [Parti du peuple de Taïwan (1927)](/history/臺灣民眾黨（1927年）) — Le parti formé par la droite après la scission ; sans lien avec le parti de 2019
-- [Le mouvement de la nouvelle littérature taïwanaise](/culture/台灣新文學運動) — La génération d'écrivains issue des tribunes de l'Association
+- [Le mouvement de pétition pour la mise en place d'une assemblée taïwanaise](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%AB%8B%E9%A1%98%E9%81%8B%E5%8B%95/) — Un volet politique parallèle à l'Association culturelle de Taïwan
+- [Le Formose Daily (Taiwan Minpao)](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1/) — L'histoire de la presse en tant qu'organe officiel de l'Association
+- [Lin Hsien-tang](https://taiwan.md/people/%E6%9E%97%E7%8D%BB%E5%A0%82/) — La voie des notables empruntée par le leader de l'Association
+- [Éveiller l'âme des Taïwanais](/fr/history/awakening-taiwanese-identity-1920s) — Une autre perspective sur la même période historique : comment l'identité « Taïwanais » a été formulée, et qui a été laissé de côté
+- [Le Parti du peuple de Taïwan (1927)](/history/臺灣民眾黨（1927年）) — Un parti formé par la droite après la scission de 1927 ; sans rapport avec le parti du même nom fondé en 2019
+- [Le mouvement de la nouvelle littérature taïwanaise](/culture/台灣新文學運動) — Cette génération d'écrivains qui a émergé au lendemain des discours politiques
 
 ## Sources des images
 
