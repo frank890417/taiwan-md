@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T02:51:55+08:00",
-    "zhCommitHead": "ec10aba9e9",
+    "lastUpdated": "2026-12-15T02:55:33+08:00",
+    "zhCommitHead": "abdc3b03a2",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1243,
+        "fresh": 1244,
         "stale": 23,
         "metadata_stale": 10,
-        "missing": 35,
+        "missing": 34,
         "orphan": 0
       },
       "fr": {
@@ -126847,8 +126847,8 @@
           "sourceContentHash": "sha256:e41a183610da9c4e",
           "sourceBodyHash": "sha256:d0be44b6916cff4f",
           "translatedAt": "2026-12-14T09:24:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "abdc3b03",
+          "translationLastModified": "2026-12-15T02:51:56+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 48405,
@@ -195463,7 +195463,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/erlin-incident.md",
+          "translatedFrom": "History/二林事件.md",
+          "sourceCommitSha": "4674dc644d",
+          "sourceContentHash": "sha256:1300273702db0652",
+          "sourceBodyHash": "sha256:242bdd18cceb41e6",
+          "translatedAt": "2026-12-14T09:24:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 38162,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/History/erlin-incident.md",
