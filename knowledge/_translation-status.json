@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T08:35:01+08:00",
-    "zhCommitHead": "b7ea4478f9",
+    "lastUpdated": "2026-12-14T08:37:58+08:00",
+    "zhCommitHead": "e364a85014",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1302,
-        "fresh": 1205,
+        "fresh": 1206,
         "stale": 35,
         "metadata_stale": 13,
-        "missing": 49,
+        "missing": 48,
         "orphan": 0
       },
       "ar": {
@@ -128003,8 +128003,8 @@
           "sourceContentHash": "sha256:7c472b2a166b2c56",
           "sourceBodyHash": "sha256:a3fe8eaabe8c6a5b",
           "translatedAt": "2026-12-14T01:07:40+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e364a850",
+          "translationLastModified": "2026-12-14T08:35:01+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 35960,
@@ -144639,8 +144639,8 @@
           "sourceContentHash": "sha256:f998e826e36ec9dc",
           "sourceBodyHash": "sha256:aba637f2b1c36d4d",
           "translatedAt": "2026-12-14T01:07:40+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e364a850",
+          "translationLastModified": "2026-12-14T08:35:01+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 30065,
@@ -144745,7 +144745,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/People/peng-ming-min.md",
+          "translatedFrom": "People/彭明敏.md",
+          "sourceCommitSha": "682ac0eca2",
+          "sourceContentHash": "sha256:f998e826e36ec9dc",
+          "sourceBodyHash": "sha256:aba637f2b1c36d4d",
+          "translatedAt": "2026-12-14T01:07:56+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 71408,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -169384,8 +169397,8 @@
           "sourceContentHash": "sha256:da4cd663f711b580",
           "sourceBodyHash": "sha256:86f491a769b721a2",
           "translatedAt": "2026-12-14T01:07:40+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e364a850",
+          "translationLastModified": "2026-12-14T08:35:01+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 34919,
