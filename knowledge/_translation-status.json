@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T13:06:13+08:00",
-    "zhCommitHead": "c1b0c3861e",
+    "lastUpdated": "2026-12-14T13:18:10+08:00",
+    "zhCommitHead": "ff0fce31d1",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1229,
+        "fresh": 1230,
         "stale": 27,
         "metadata_stale": 11,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       },
       "vi": {
@@ -68,26 +68,26 @@
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1223,
+        "fresh": 1224,
         "stale": 26,
         "metadata_stale": 14,
-        "missing": 48,
+        "missing": 47,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1232,
+        "fresh": 1233,
         "stale": 25,
         "metadata_stale": 9,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1209,
+        "fresh": 1210,
         "stale": 37,
         "metadata_stale": 13,
-        "missing": 52,
+        "missing": 51,
         "orphan": 0
       },
       "ar": {
@@ -168013,8 +168013,8 @@
           "sourceContentHash": "sha256:8c00eacb849372f3",
           "sourceBodyHash": "sha256:126459aa5d12ee63",
           "translatedAt": "2026-12-14T09:24:13+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ff0fce31",
+          "translationLastModified": "2026-12-14T13:06:14+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 34547,
@@ -203739,8 +203739,8 @@
           "sourceContentHash": "sha256:b0c333ab70bed898",
           "sourceBodyHash": "sha256:8a2547a99b2730bc",
           "translatedAt": "2026-12-14T09:24:13+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ff0fce31",
+          "translationLastModified": "2026-12-14T13:06:14+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 31811,
@@ -239619,8 +239619,8 @@
           "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
           "sourceBodyHash": "sha256:4028020233d16c36",
           "translatedAt": "2026-12-14T09:24:13+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ff0fce31",
+          "translationLastModified": "2026-12-14T13:06:14+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 31816,
@@ -243295,19 +243295,71 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Culture/hongye-little-league-baseball-fever.md",
+          "translatedFrom": "Culture/紅葉少棒與棒球狂熱.md",
+          "sourceCommitSha": "649e393c17",
+          "sourceContentHash": "sha256:6b1eac0b83489c68",
+          "sourceBodyHash": "sha256:60c38896de013e21",
+          "translatedAt": "2026-12-14T09:24:13+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 30702,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Culture/hongye-little-league-baseball-fever.md",
+          "translatedFrom": "Culture/紅葉少棒與棒球狂熱.md",
+          "sourceCommitSha": "649e393c17",
+          "sourceContentHash": "sha256:6b1eac0b83489c68",
+          "sourceBodyHash": "sha256:60c38896de013e21",
+          "translatedAt": "2026-12-14T09:24:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 30232,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/hongye-little-league-baseball-fever.md",
+          "translatedFrom": "Culture/紅葉少棒與棒球狂熱.md",
+          "sourceCommitSha": "649e393c17",
+          "sourceContentHash": "sha256:6b1eac0b83489c68",
+          "sourceBodyHash": "sha256:60c38896de013e21",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 30218,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Culture/hongye-little-league-baseball-fever.md",
+          "translatedFrom": "Culture/紅葉少棒與棒球狂熱.md",
+          "sourceCommitSha": "649e393c17",
+          "sourceContentHash": "sha256:6b1eac0b83489c68",
+          "sourceBodyHash": "sha256:60c38896de013e21",
+          "translatedAt": "2026-12-14T09:24:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 61461,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
