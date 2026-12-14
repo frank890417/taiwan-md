@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T11:17:12+08:00",
-    "zhCommitHead": "2c89ae8fb7",
+    "lastUpdated": "2026-12-14T11:48:53+08:00",
+    "zhCommitHead": "79ea4004cc",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,42 +20,42 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1234,
+        "fresh": 1235,
         "stale": 19,
         "metadata_stale": 12,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1227,
+        "fresh": 1228,
         "stale": 22,
         "metadata_stale": 14,
-        "missing": 48,
+        "missing": 47,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 27,
         "metadata_stale": 11,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1224,
+        "fresh": 1225,
         "stale": 30,
         "metadata_stale": 10,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 27,
         "metadata_stale": 11,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "vi": {
@@ -68,18 +68,18 @@
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1219,
+        "fresh": 1221,
         "stale": 26,
         "metadata_stale": 14,
-        "missing": 52,
+        "missing": 50,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1229,
+        "fresh": 1230,
         "stale": 25,
         "metadata_stale": 9,
-        "missing": 48,
+        "missing": 47,
         "orphan": 0
       },
       "hi": {
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1227,
+        "fresh": 1228,
         "stale": 25,
         "metadata_stale": 8,
-        "missing": 51,
+        "missing": 50,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1176,
+        "fresh": 1177,
         "stale": 44,
         "metadata_stale": 41,
-        "missing": 50,
+        "missing": 49,
         "orphan": 0
       }
     },
@@ -106455,8 +106455,8 @@
           "sourceContentHash": "sha256:8127360ad64043d9",
           "sourceBodyHash": "sha256:fed2b3a00e5a2173",
           "translatedAt": "2026-12-14T09:24:26+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "79ea4004",
+          "translationLastModified": "2026-12-14T11:17:13+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 65877,
@@ -167943,28 +167943,119 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/iso-eikichi.md",
+          "translatedFrom": "People/磯永吉.md",
+          "sourceCommitSha": "e6ae5b9522",
+          "sourceContentHash": "sha256:8c00eacb849372f3",
+          "sourceBodyHash": "sha256:126459aa5d12ee63",
+          "translatedAt": "2026-12-14T09:23:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 30392,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/iso-eikichi.md",
+          "translatedFrom": "People/磯永吉.md",
+          "sourceCommitSha": "e6ae5b9522",
+          "sourceContentHash": "sha256:8c00eacb849372f3",
+          "sourceBodyHash": "sha256:126459aa5d12ee63",
+          "translatedAt": "2026-12-14T09:24:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 32980,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/iso-eikichi.md",
+          "translatedFrom": "People/磯永吉.md",
+          "sourceCommitSha": "e6ae5b9522",
+          "sourceContentHash": "sha256:8c00eacb849372f3",
+          "sourceBodyHash": "sha256:126459aa5d12ee63",
+          "translatedAt": "2026-12-14T09:24:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 28608,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/iso-eikichi.md",
+          "translatedFrom": "People/磯永吉.md",
+          "sourceCommitSha": "e6ae5b9522",
+          "sourceContentHash": "sha256:8c00eacb849372f3",
+          "sourceBodyHash": "sha256:126459aa5d12ee63",
+          "translatedAt": "2026-12-14T09:24:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 35129,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/iso-eikichi.md",
+          "translatedFrom": "People/磯永吉.md",
+          "sourceCommitSha": "e6ae5b9522",
+          "sourceContentHash": "sha256:8c00eacb849372f3",
+          "sourceBodyHash": "sha256:126459aa5d12ee63",
+          "translatedAt": "2026-12-14T09:24:13+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 34547,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/iso-eikichi.md",
+          "translatedFrom": "People/磯永吉.md",
+          "sourceCommitSha": "e6ae5b9522",
+          "sourceContentHash": "sha256:8c00eacb849372f3",
+          "sourceBodyHash": "sha256:126459aa5d12ee63",
+          "translatedAt": "2026-12-14T09:24:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 33720,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/iso-eikichi.md",
+          "translatedFrom": "People/磯永吉.md",
+          "sourceCommitSha": "e6ae5b9522",
+          "sourceContentHash": "sha256:8c00eacb849372f3",
+          "sourceBodyHash": "sha256:126459aa5d12ee63",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 33534,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -167973,7 +168064,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/iso-eikichi.md",
+          "translatedFrom": "People/磯永吉.md",
+          "sourceCommitSha": "e6ae5b9522",
+          "sourceContentHash": "sha256:8c00eacb849372f3",
+          "sourceBodyHash": "sha256:126459aa5d12ee63",
+          "translatedAt": "2026-12-14T09:24:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 51869,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -195566,7 +195670,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/red-shirt-movement-and-chen-shui-bian-cases.md",
+          "translatedFrom": "History/紅衫軍與扁案.md",
+          "sourceCommitSha": "768bb398a9",
+          "sourceContentHash": "sha256:c4fdaa2d18f3ff36",
+          "sourceBodyHash": "sha256:07db5244dc971700",
+          "translatedAt": "2026-12-14T03:10:43.800644+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 32135,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -195581,7 +195698,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/red-shirt-movement-and-chen-shui-bian-cases.md",
+          "translatedFrom": "History/紅衫軍與扁案.md",
+          "sourceCommitSha": "768bb398a9",
+          "sourceContentHash": "sha256:c4fdaa2d18f3ff36",
+          "sourceBodyHash": "sha256:07db5244dc971700",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 34753,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -205499,8 +205629,8 @@
           "sourceContentHash": "sha256:0a43db932f959516",
           "sourceBodyHash": "sha256:d7f50d9942c67418",
           "translatedAt": "2026-12-14T09:24:26+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "79ea4004",
+          "translationLastModified": "2026-12-14T11:17:13+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 70954,
@@ -238758,8 +238888,8 @@
           "sourceContentHash": "sha256:8a4626e3ff4143a0",
           "sourceBodyHash": "sha256:1d31799ba79b988a",
           "translatedAt": "2026-12-14T09:24:26+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "79ea4004",
+          "translationLastModified": "2026-12-14T11:17:13+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 65082,
