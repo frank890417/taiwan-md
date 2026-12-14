@@ -1,12 +1,12 @@
 {
-  "totalArticles": 16346,
+  "totalArticles": 16640,
   "totalCategories": 15,
   "estimatedContributors": 85,
-  "totalTags": 9389,
+  "totalTags": 9386,
   "categories": [
     {
       "name": "people",
-      "count": 3993
+      "count": 4052
     },
     {
       "name": "society",
@@ -14,15 +14,15 @@
     },
     {
       "name": "culture",
-      "count": 1598
+      "count": 1686
     },
     {
       "name": "history",
-      "count": 1359
+      "count": 1482
     },
     {
       "name": "economy",
-      "count": 1246
+      "count": 1247
     },
     {
       "name": "food",
@@ -34,7 +34,7 @@
     },
     {
       "name": "technology",
-      "count": 965
+      "count": 964
     },
     {
       "name": "lifestyle",
@@ -50,11 +50,11 @@
     },
     {
       "name": "music",
-      "count": 492
+      "count": 493
     },
     {
       "name": "politics",
-      "count": 349
+      "count": 372
     },
     {
       "name": "about",
@@ -148,39 +148,39 @@
     }
   ],
   "languageDistribution": {
-    "es": 1255,
-    "hi": 1250,
-    "ko": 1255,
-    "en": 1256,
-    "pt": 1254,
-    "ja": 1255,
-    "vi": 1249,
-    "de": 1255,
-    "fr": 1257,
-    "ru": 1252,
-    "zh-TW": 1302,
-    "id": 1252,
-    "ar": 1254
+    "es": 1279,
+    "hi": 1273,
+    "ko": 1279,
+    "en": 1281,
+    "pt": 1280,
+    "ja": 1281,
+    "vi": 1270,
+    "de": 1281,
+    "fr": 1278,
+    "ru": 1275,
+    "zh-TW": 1311,
+    "id": 1276,
+    "ar": 1276
   },
-  "lastUpdated": "2026-12-13T22:05:58.697Z",
+  "lastUpdated": "2026-12-14T22:05:52.698Z",
   "stars": 1300,
-  "forks": 198,
-  "zhPages": 1300,
+  "forks": 199,
+  "zhPages": 1309,
   "languagePages": {
-    "zh-TW": 1300,
-    "en": 1256,
-    "ja": 1255,
-    "ko": 1255,
-    "es": 1255,
-    "fr": 1257,
-    "vi": 1249,
-    "id": 1252,
-    "pt": 1254,
-    "hi": 1250,
-    "ar": 1254,
-    "ru": 1252,
-    "de": 1256
+    "zh-TW": 1309,
+    "en": 1281,
+    "ja": 1281,
+    "ko": 1279,
+    "es": 1279,
+    "fr": 1278,
+    "vi": 1270,
+    "id": 1276,
+    "pt": 1280,
+    "hi": 1273,
+    "ar": 1276,
+    "ru": 1275,
+    "de": 1281
   },
-  "enPages": 1256,
-  "totalPages": 1300
+  "enPages": 1281,
+  "totalPages": 1309
 }

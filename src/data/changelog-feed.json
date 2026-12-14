@@ -1,7 +1,1261 @@
 {
-  "generatedAt": "2026-12-13T22:05:50.731Z",
+  "generatedAt": "2026-12-14T22:05:45.475Z",
   "source": "git",
   "commits": [
+    {
+      "hash": "db13adb3546fd516f676f2a9ac06a8d07eb455b6",
+      "date": "2026-12-15T06:05:30+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] embeddings: nightly bge-m3 rebuild — 2026-12-15 06:05",
+      "articles": []
+    },
+    {
+      "hash": "e834cfb9b3de8293c953d739c3964ad7debb6ae3",
+      "date": "2026-12-15T05:53:45+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "a1ad1ad094abce25d64ef37a4c771f7f5f8d7484",
+      "date": "2026-12-15T05:53:27+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ru 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "d5ec78f6c164a98dce17b467f8434abe9af30e1c",
+      "date": "2026-12-15T05:39:39+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] memory: routine 對賬零漂移，launchd 八條備妥、冒煙測試剩七天",
+      "articles": []
+    },
+    {
+      "hash": "f75e400c9a07d14a2f7d040e5b84c9bb64ef49d3",
+      "date": "2026-12-15T05:28:27+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "0298ed9622df8e499c16b06367da7fc3ed856385",
+      "date": "2026-12-15T05:19:26+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "8c37ead4f143e488d1a8bef31975d676f15be1d3",
+      "date": "2026-12-15T05:09:57+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "6d70842d97837d373c6df128b66deab9bd15c0a9",
+      "date": "2026-12-15T05:09:39+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "c21dc35c5d50c31d0c0b296ebcd5de9cae3d159f",
+      "date": "2026-12-15T05:02:46+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 4 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "9fc9bb7eeae93e874bed89a790500cd65bcf0ffa",
+      "date": "2026-12-15T05:01:54+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "Merge branch 'main' of https://github.com/frank890417/taiwan-md",
+      "articles": []
+    },
+    {
+      "hash": "4c23a4803751e208d47bb43355eb1eab5f85839e",
+      "date": "2026-12-15T04:58:48+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "4e23e9d7dc03f7e56324396cd44eec41b33bad63",
+      "date": "2026-12-15T04:46:48+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "2e3de835f77a231f504ce0fb5e865d6eea051daa",
+      "date": "2026-12-15T04:41:19+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "2eb333e6ae7aa3556d790ab27e3739cbdb134986",
+      "date": "2026-12-15T04:32:12+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: vi 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "717ea3749c00477f823247f1541afd802057b7c4",
+      "date": "2026-12-15T04:03:23+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "3e61a8a454fd8643cf311cc14bb74ef4cd2a17af",
+      "date": "2026-12-15T03:38:05+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "e6f3390ae7112f9303f8e12163d83f3392a10fab",
+      "date": "2026-12-15T03:28:12+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "f77af5f16cbd2b12b2190179723984fbe73a8fd8",
+      "date": "2026-12-15T03:27:54+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "aa3081704340d31cf347a1fa23ff98fc8392ec0a",
+      "date": "2026-12-15T03:17:51+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "2e272c5028155c7845d1703d4c32cb7c27775ce3",
+      "date": "2026-12-15T03:07:22+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "684fa04df54a5c2fa3b26f6f51cfd50b05127ca7",
+      "date": "2026-12-15T02:55:33+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ru 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "abdc3b03a21b2f946f610388d300e0048c1847f2",
+      "date": "2026-12-15T02:51:56+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "ec10aba9e97ccd8ebac3cbaac4b59a61c5104f72",
+      "date": "2026-12-15T02:45:42+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "853b05e925c941c53b607230436622d03e2ba9ad",
+      "date": "2026-12-15T02:37:33+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 排程心跳在週額度九成六時只做確認，翻譯仍在推送、CI 與正式站正常",
+      "articles": []
+    },
+    {
+      "hash": "6ef13b12605e7da691ad3eb9db63a7b345c7e74f",
+      "date": "2026-12-15T02:32:53+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: vi 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "dbf5649c8304b1405421289331d86be15d6d454d",
+      "date": "2026-12-15T02:04:31+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "239ad787a506c6002a1fde8e5de1d0ea5d89f314",
+      "date": "2026-12-15T01:58:52+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "b4185251895785b2d4692986af8b7e715b018149",
+      "date": "2026-12-15T01:48:47+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "6ce13d408b19d108065c1c6193d8eb8c3ba069f5",
+      "date": "2026-12-15T01:43:27+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "b7aceee0d097ca3aa7763289e164431e27a4c7dc",
+      "date": "2026-12-15T01:03:40+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "57e99abe0d2e3b014f81521702b021fb9e5b93ab",
+      "date": "2026-12-15T01:03:16+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "08536dcbdca2b839c085b31306cf34af24933bb9",
+      "date": "2026-12-15T00:52:36+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "e156453af64fadc691ffe934a8e65483c6e8f252",
+      "date": "2026-12-15T00:52:12+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ru 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "0e40bb8beb327798948a7aa6ed5c04fd158797a7",
+      "date": "2026-12-15T00:33:11+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] memory: babel-nightly 續命班，dispatcher 健康未重啟",
+      "articles": []
+    },
+    {
+      "hash": "c1d52077550954ee20e0e71ee8f462747a211cf3",
+      "date": "2026-12-15T00:24:48+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "b9f4d8f72700331873059fe0864cd2e65f1406ec",
+      "date": "2026-12-15T00:20:32+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "f82ef22325ca6a782c51242a151cedd0a2cfdfa2",
+      "date": "2026-12-15T00:14:15+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "13091a768b883478f325c53751f195bd3dbc3385",
+      "date": "2026-12-15T00:08:55+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "262d819cd652c53b3e40f1caff321a2209b4ea59",
+      "date": "2026-12-14T23:43:12+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: vi 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "49f468b85c7d62e78ddd27cc7d6c73e426325dc8",
+      "date": "2026-12-14T23:22:19+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "4f44f4b04f954709f3f48b1d67091fd9fb0152d5",
+      "date": "2026-12-14T23:08:54+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "5f1a8a12679e710be20bcdba0fbf9c2f8697012e",
+      "date": "2026-12-14T23:07:05+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "Merge remote-tracking branch 'origin/main'",
+      "articles": []
+    },
+    {
+      "hash": "50c93751094cd51db517152090bf271918f35971",
+      "date": "2026-12-14T22:48:57+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "8d652b16a473c37b862bb4c545c18080554cfe9b",
+      "date": "2026-12-14T22:48:30+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "021f0977d76f0cf8c75563a1ad92f79c97b41295",
+      "date": "2026-12-14T22:43:36+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "72cd7d6ac7171f1cd4f07e8fa2dabbb97348aa11",
+      "date": "2026-12-14T22:38:21+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "f0a7d5c6f0641c41c300472d97df8fa8666ea562",
+      "date": "2026-12-14T22:28:52+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "2a31a2ac9538199a209d23b238de4881bb722084",
+      "date": "2026-12-14T22:23:24+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "61abfd9fae7104f5498a46b714c874ec2e0d3fbb",
+      "date": "2026-12-14T22:23:17+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "09394888110f0b902a72eaa63e64503e4f0d6125",
+      "date": "2026-12-14T22:15:15+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "9376d41a96e8d7dddcf123c7cb67258049eb2769",
+      "date": "2026-12-14T22:02:14+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "47bb01e972f66c4d9136d4707acce611e4c4bfc3",
+      "date": "2026-12-14T21:45:57+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 排程心跳在週額度九成一時只做確認，交接翻譯推送停在 19:54",
+      "articles": []
+    },
+    {
+      "hash": "302091ea59a2b580f297111b3e8d45a71ef3a856",
+      "date": "2026-12-14T21:42:21+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "97fb63e81d5c40641b371ad375be9d4c00d66daa",
+      "date": "2026-12-14T21:33:05+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: vi 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "884562bb6d5ce6e865b2d5a4ec8374f00a292362",
+      "date": "2026-12-14T20:43:58+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "534b3050e6b1a3d476d256dcafcf758fb93f8805",
+      "date": "2026-12-14T20:22:28+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "e038862ce864c24ee63d7bae1db3b100797cf4a2",
+      "date": "2026-12-14T20:18:11+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "3e2ab421c1efc03ec5461ec2761bb9f7cad6afa3",
+      "date": "2026-12-14T20:12:25+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "9ff6f5251c2972c0fc561db33b4cff6ac54c4fbc",
+      "date": "2026-12-14T20:06:38+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "1623e7beedf54ca3360624dc5b28e3b18ce02e09",
+      "date": "2026-12-14T20:06:20+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "5e7ef02be9bfd18fa209f44d663c50716da6d5ae",
+      "date": "2026-12-14T20:06:02+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "9ca8377f7ac0a33370ad0bb4ccf5eb3dd940baba",
+      "date": "2026-12-14T19:54:42+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "7bb3a79354b6142042f5a4b31c5b51d57c79d09a",
+      "date": "2026-12-14T19:41:07+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "fe229d7c1391f8aeb0c800363a2aced21d0c95ef",
+      "date": "2026-12-14T19:38:24+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: vi 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "7f97f043ce28654786a15ce8f26e8939013a0048",
+      "date": "2026-12-14T19:34:04+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "52ed7400d420b9230958998c7fb052f333d11c9e",
+      "date": "2026-12-14T19:05:54+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "098251c06758e289ee4bc5a23faf1b8bc1c8ca30",
+      "date": "2026-12-14T19:05:34+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ru 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "b058ff389678b6955fd7aac5602ea74e83194f17",
+      "date": "2026-12-14T18:24:02+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "cc89c84d46ad774b3b67b1df0794576286c9a154",
+      "date": "2026-12-14T18:22:37+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "17af1141a1570e0b43dd16b9339c7c87e3d5f65e",
+      "date": "2026-12-14T18:22:13+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "1d63d4a2e7940c34fae381f8af32d1be8be339cf",
+      "date": "2026-12-14T18:09:57+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "63366345d542696de026e6eec3920a238f89ad1e",
+      "date": "2026-12-14T18:03:53+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "b7843aa0babf0247208bfbb5dfabeba87c0ea413",
+      "date": "2026-12-14T17:57:36+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "b924b27e49dbd761d7448967372dc83688a96f8a",
+      "date": "2026-12-14T17:53:02+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: vi 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "46bea5f050317dc01238f06cae12ea77ba256a35",
+      "date": "2026-12-14T17:25:10+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "8a65321196ae6ab4e99cd270c5ddb99f0d3c5fe7",
+      "date": "2026-12-14T17:01:30+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "6e363dda64e24b29fe4f2d62c8d29c312b15e075",
+      "date": "2026-12-14T16:47:03+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 6 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "8bff01e83a615f530ef91d6a6fa41aaf66119b39",
+      "date": "2026-12-14T16:46:40+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 6 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "35fb144db06bfee10900847cf8d422ee6bb26d51",
+      "date": "2026-12-14T16:43:30+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "461d3f0e363711025c5f56fb54fdcb935499392c",
+      "date": "2026-12-14T16:43:11+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 7 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "1b31110b75668b9646b0f8dc02b7391762de6cc5",
+      "date": "2026-12-14T16:41:07+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ru 批次 7 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "934da70164830c021ebff63c2b648e6051c09377",
+      "date": "2026-12-14T16:21:22+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 8 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "ad98e82fea94fba3291440355b68aa9842b07e26",
+      "date": "2026-12-14T16:09:27+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 7 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "e915b645e94d11d8c879b791f34334029a1cac2d",
+      "date": "2026-12-14T16:02:40+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 8 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "5581cbd08472f1ed5660230cf7e8f03f2c1bded0",
+      "date": "2026-12-14T15:58:34+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 8 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "183960248e16e65b4fa45973cb44ae39abb9268c",
+      "date": "2026-12-14T15:49:50+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: vi 批次 7 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "ab7dc7b2e6944398961b133d2139acd229520237",
+      "date": "2026-12-14T15:43:46+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 8 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "126ab61f6a654be63b5d9cff413a7bb47080fb0c",
+      "date": "2026-12-14T15:22:12+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "Merge remote-tracking branch 'origin/main'",
+      "articles": []
+    },
+    {
+      "hash": "b80a2180cd851002a86dec5137d4f8ec535ef24a",
+      "date": "2026-12-14T15:21:20+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 7 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "051374b4749e7042415bb7d3f3273211007e47a3",
+      "date": "2026-12-14T15:12:10+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "481dbf0bc17ff4e011618af24cad165bf3895c94",
+      "date": "2026-12-14T15:10:46+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "235eef65d30c3fbb9d7014e05304a213ac17cb88",
+      "date": "2026-12-14T15:10:23+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 心跳交接逐條補回參照，寫明〈基隆市〉要整篇重翻",
+      "articles": []
+    },
+    {
+      "hash": "c2b5fbcc5c363c5a3164664b11c1acf5c444a83a",
+      "date": "2026-12-14T15:10:22+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 〈基隆市〉日文圖說的斷句改完整",
+      "articles": []
+    },
+    {
+      "hash": "33abd315f918ff50166cf70b96aa3d06de43a8fb",
+      "date": "2026-12-14T15:10:19+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 6 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "4c8e2db60e998b9088188eaa849facb3adef1560",
+      "date": "2026-12-14T15:07:20+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 6 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "e20911c5fae7ac0c083904e9cadfbd8a2b265e33",
+      "date": "2026-12-14T15:05:13+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 排程心跳收官，〈基隆市〉十一語勘誤與週額度保留模式的交接",
+      "articles": []
+    },
+    {
+      "hash": "9f9c94ca861e1ad78c33f12f26191d6d1bd97fbd",
+      "date": "2026-12-14T15:04:13+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 〈基隆市〉十一語版本拿掉杜撰的「世界第 113 港」並更正引語歸屬與資料年份（讀者回報 #2374）",
+      "articles": []
+    },
+    {
+      "hash": "1c86c28fd2123d595efc26f2f4021afb4fc287f8",
+      "date": "2026-12-14T14:58:50+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "3c3163d7b949bdd7009673f9724707bca7c56b0b",
+      "date": "2026-12-14T14:40:18+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "c54932ac70b84dd1b200f52120c31e5935bd3fc2",
+      "date": "2026-12-14T14:26:43+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "3b49e4049e2d254c4ed23a2db25745df9eff5208",
+      "date": "2026-12-14T13:55:17+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "4abc02be394ba47ec66018e2bd579e198bfbc5e8",
+      "date": "2026-12-14T13:50:57+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 6 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "6fc7948e7ab4c7f717b17eb9506ccbaede848534",
+      "date": "2026-12-14T13:50:28+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: vi 批次 5 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "0e46dff04d3b2d9b561a247627acb09729e3e944",
+      "date": "2026-12-14T13:34:58+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 6 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "738bff3b4fa4c8aa321111f146f7c1e454b0ac4a",
+      "date": "2026-12-14T13:18:10+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 6 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "ff0fce31d1daa0a23686fe5cb5d19cc851433786",
+      "date": "2026-12-14T13:06:14+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "c1b0c3861e322f364b3cdf96c123022a8ee0a0bf",
+      "date": "2026-12-14T13:05:50+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 6 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "ad88989ea402caa60e26aa6bef5bab714164c2a1",
+      "date": "2026-12-14T13:02:29+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 6 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "b7384300853fbc0323918208ffe378d6157c6e57",
+      "date": "2026-12-14T13:02:04+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 6 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "f277c80e9052cead7be3057e244b0e1d01520100",
+      "date": "2026-12-14T13:01:36+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "Merge remote-tracking branch 'origin/main'",
+      "articles": []
+    },
+    {
+      "hash": "05a009d7f146c439817de3130e9a901a9f74b585",
+      "date": "2026-12-14T13:00:00+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 6 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "cb1bf2152d7d91925a7a5cb13362a2ff6e5eab92",
+      "date": "2026-12-14T12:54:25+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ru 批次 6 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "b895616e6607965d5115f0bbe4213a2d6544e7cc",
+      "date": "2026-12-14T12:50:01+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "dc3e04f368e728661ebb821164abca0ef5f699fa",
+      "date": "2026-12-14T12:14:53+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "145dae3456473aebce5704195e88fac22e6dba41",
+      "date": "2026-12-14T12:03:21+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: vi 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "43ca7644996d0bc060b682b48af41a94817d2a54",
+      "date": "2026-12-14T11:48:53+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "79ea4004cc6478fd9d68f6c3a90fc0fa35ff5b31",
+      "date": "2026-12-14T11:17:13+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "2c89ae8fb7ed35659e1373fdaaac5ff11d37cfa6",
+      "date": "2026-12-14T11:07:07+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 4 篇（unified dispatcher, worker=haiku1+macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "9427203b96d8b213c2415861854aba8d7a537673",
+      "date": "2026-12-14T11:06:48+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 6 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "3d62ca9c95ea174e50470b31d8d4e9743a7bae56",
+      "date": "2026-12-14T11:06:20+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 6 篇（unified dispatcher, worker=haiku1+macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "cb978cef7ffb0e8176cacb540b5a6300bd1d19bc",
+      "date": "2026-12-14T11:01:40+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 6 篇（unified dispatcher, worker=haiku1+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "5eff08b76d19da4bdade51189ebd1d6e1c9819e0",
+      "date": "2026-12-14T10:59:05+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 6 篇（unified dispatcher, worker=haiku1+macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "0cc1b0b2860bd25b51028d942a67ad12b022f3c8",
+      "date": "2026-12-14T10:58:46+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 7 篇（unified dispatcher, worker=haiku1+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "4ea3da4aac2fe066695f7798f4e104a49fcba509",
+      "date": "2026-12-14T10:56:49+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ru 批次 6 篇（unified dispatcher, worker=haiku1+macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "2d6cb15f015fde84459bfd7962d4fbf4f5954804",
+      "date": "2026-12-14T10:56:30+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 6 篇（unified dispatcher, worker=haiku1+macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "d0bae12e0a06202ce884b41365e59ce6739d9680",
+      "date": "2026-12-14T10:23:19+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 用語詞條資料去「兩岸」收官，線上索引頁自己寫的「兩岸」從 385 處降到 5 處",
+      "articles": []
+    },
+    {
+      "hash": "17a02e2f9dea67c88d6fa3dec844ee75df46097d",
+      "date": "2026-12-14T10:11:18+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] terminology: 詞條說明裡自己寫的「兩岸」改成「台灣與中國」",
+      "articles": []
+    },
+    {
+      "hash": "8bd9cd9f772db217b0f281e5cb96bd266a91c8f1",
+      "date": "2026-12-14T09:34:14+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] twmd-maintainer-am: 21 個投稿 PR 合併、#2374 基隆市勘誤、12/64 分岔當班收斂 — 2026-12-14",
+      "articles": []
+    },
+    {
+      "hash": "2e0ae04795afe24006b1010d73509af0cd02a640",
+      "date": "2026-12-14T09:15:47+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "Merge remote-tracking branch 'origin/main'",
+      "articles": []
+    },
+    {
+      "hash": "3cfd4f534fcb5b377880bcf12c09c46252d8398a",
+      "date": "2026-12-14T09:14:58+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] memory: 補提交 embeddings-nightly 12-14 遺留的 memory 檔與索引列（擋住分岔合併）",
+      "articles": []
+    },
+    {
+      "hash": "947a5a075d28bac67daa7479fa52fed52cba5cc4",
+      "date": "2026-12-14T09:01:45+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2330 from idlccp1984/patch-670408",
+      "articles": []
+    },
+    {
+      "hash": "e985ce13e76b8ae1f5c8fd6713f60cdd76808f78",
+      "date": "2026-12-14T09:01:40+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2329 from idlccp1984/patch-110677",
+      "articles": []
+    },
+    {
+      "hash": "49e8e1cb34e8a374e976fe67c99573c6ca0195ca",
+      "date": "2026-12-14T08:49:37+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2335 from idlccp1984/patch-736433",
+      "articles": []
+    },
+    {
+      "hash": "425e0ba7b9b482f93dda0ce52e52c621dd8bfd4f",
+      "date": "2026-12-14T08:49:33+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2334 from idlccp1984/patch-473547",
+      "articles": []
+    },
+    {
+      "hash": "4151a00c6024ab33b1b28815183f03810522b79c",
+      "date": "2026-12-14T08:49:29+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2333 from idlccp1984/patch-904444",
+      "articles": []
+    },
+    {
+      "hash": "63c43fa62c840a3058b2cab13cbf91f7fa5278d9",
+      "date": "2026-12-14T08:49:26+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2332 from idlccp1984/patch-929431",
+      "articles": []
+    },
+    {
+      "hash": "5f184ecd5f7f7bc5c53f9a4ed7cb824666973eb4",
+      "date": "2026-12-14T08:49:22+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2331 from idlccp1984/patch-141093",
+      "articles": []
+    },
+    {
+      "hash": "bb626e2624b9a5b0416e9aa0c70d04de0e16a827",
+      "date": "2026-12-14T08:49:17+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2328 from idlccp1984/patch-665369",
+      "articles": []
+    },
+    {
+      "hash": "1bff129478fadd307bdf8bd5d483063dcd7c6073",
+      "date": "2026-12-14T08:49:13+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2326 from idlccp1984/patch-820611",
+      "articles": []
+    },
+    {
+      "hash": "16cedf87927fee2f7e4d04ed06ba4af57feb65c7",
+      "date": "2026-12-14T08:48:45+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] heal: 拉美島事件 — 移除指回本站未審文章的腳註 [^16]（站內文章保留在延伸閱讀）",
+      "articles": [
+        {
+          "url": "/history/拉美島事件",
+          "name": "拉美島事件"
+        }
+      ]
+    },
+    {
+      "hash": "00af0dea114e1093bfa9bc64df117806cbff7c6b",
+      "date": "2026-12-14T08:48:42+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] heal: 刑法一百條 — 法務部平復處分書腳註改用穩定入口頁（原 /media/ 直連 404）",
+      "articles": [
+        {
+          "url": "/history/刑法一百條",
+          "name": "刑法一百條"
+        }
+      ]
+    },
+    {
+      "hash": "f4876a814d759d2e6d5cb69da84e7c06d1255ac9",
+      "date": "2026-12-14T08:47:55+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "9d0bd348b8d0419ae4838b6f7ed980695def031d",
+      "date": "2026-12-14T08:44:36+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] heal: 基隆市 — 報導者引語歸屬與資料年份勘誤 per 讀者回報 #2374",
+      "articles": [
+        {
+          "url": "/geography/基隆市",
+          "name": "基隆市"
+        }
+      ]
+    },
+    {
+      "hash": "8b5e52721db2f21afdea21973391c01dea161d30",
+      "date": "2026-12-14T08:41:05+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 排程心跳在週額度保留線上，只確認沒有東西壞掉並記下交接",
+      "articles": []
+    },
+    {
+      "hash": "6c42040205da15add36875e7589998331461d443",
+      "date": "2026-12-14T08:40:01+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2369 from aminzai/translate/vi-chiang-state-funerals",
+      "articles": []
+    },
+    {
+      "hash": "a1a1ceb6cfb8938d3e615ff05cfd5f54b63e4c33",
+      "date": "2026-12-14T08:39:57+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2368 from aminzai/translate/id-accusefive",
+      "articles": []
+    },
+    {
+      "hash": "fd33ca9c770b2feccd3cdd252df93e0d2c226a27",
+      "date": "2026-12-14T08:39:54+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2367 from aminzai/translate/hi-85c-bakery-cafe",
+      "articles": []
+    },
+    {
+      "hash": "dbd7b4b6666635469f145a5a216a20cc73e06e71",
+      "date": "2026-12-14T08:39:50+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2365 from aiwlulu/translate/taiwanese-peoples-party-1927-en",
+      "articles": []
+    },
+    {
+      "hash": "315a45f9c0d1988ce11dfc8df47c96500fbac14b",
+      "date": "2026-12-14T08:39:46+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2364 from aiwlulu/translate/taiwan-coffee-culture-en",
+      "articles": []
+    },
+    {
+      "hash": "d26e86b7ea31406762f8b2bf51a846b1bf3859e3",
+      "date": "2026-12-14T08:39:43+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2363 from aiwlulu/translate/japanese-rule-literature-en",
+      "articles": []
+    },
+    {
+      "hash": "5d340b7d62c617c7c8e65072f941a8f484001736",
+      "date": "2026-12-14T08:39:39+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2362 from aiwlulu/translate/taiwan-audio-industry-en",
+      "articles": []
+    },
+    {
+      "hash": "0033465721298bd1f202fa17496b31ba0820c143",
+      "date": "2026-12-14T08:39:35+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2361 from aiwlulu/translate/chiang-wei-shui-en",
+      "articles": []
+    },
+    {
+      "hash": "f1b3de202130b1e7ab16fb2c24b7d593dea5a6e2",
+      "date": "2026-12-14T08:39:31+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2360 from tboydar/fix/translation-simplified-2149w",
+      "articles": []
+    },
+    {
+      "hash": "c24dd55159343136dcc1c76ffd1bf0198a903f80",
+      "date": "2026-12-14T08:39:27+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2359 from tboydar/fix/translation-simplified-2149v",
+      "articles": []
+    },
+    {
+      "hash": "33e03bfed79226efcec5eae2d79badbdac624ae4",
+      "date": "2026-12-14T08:39:23+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2358 from tboydar/fix/gh-footnote-broken-prefixes",
+      "articles": []
+    },
+    {
+      "hash": "af6a96615812fdb0a9d531b489a557eec188b7e5",
+      "date": "2026-12-14T08:39:19+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2357 from tboydar/fix/ntd-banknote-wildlife",
+      "articles": []
+    },
+    {
+      "hash": "19a1f839b828e8702debc64dab0259956f87b1bc",
+      "date": "2026-12-14T08:37:59+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "e364a8501402de60160af3cde4010cda3aaeb80d",
+      "date": "2026-12-14T08:35:01+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "b7ea4478f93577a39070bed618c1ba356481ccf4",
+      "date": "2026-12-14T08:34:31+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "bd15705baf51091a3046333bf0dc9eb61f08f768",
+      "date": "2026-12-14T08:26:32+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 5 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "467b5942520ddbe4c851806a1c31877c44e97199",
+      "date": "2026-12-14T08:14:04+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "07187f4ac3b36ac624871a20488ecbcf90259f13",
+      "date": "2026-12-14T08:03:37+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "10a5af39bf557b6327eb3d8383c47aec07388772",
+      "date": "2026-12-14T07:39:16+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "d6870a29c197c65c9a81806b8c4e500ee0869693",
+      "date": "2026-12-14T07:33:43+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "ac2b44acb9dada18c7e2c1726896054ab4cce0b9",
+      "date": "2026-12-14T07:28:03+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 5 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "fdf37a8dcc958931a5309bfc1715bf607b813717",
+      "date": "2026-12-14T07:12:36+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "e09144f09bb0c36bafda097f9d3c6eb51ba06e2a",
+      "date": "2026-12-14T07:03:45+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] twmd-feedback-triage: 開 1 張 issue（基隆市），排除 84 筆含憑證外洩指令或探針的回報 — 2026-12-14",
+      "articles": []
+    },
+    {
+      "hash": "07eeee15dcbe7fdf0f586097ffac27262645b82b",
+      "date": "2026-12-14T07:02:59+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "2060cc463d9c897f2f83b0da89f04203b2956f3f",
+      "date": "2026-12-14T06:47:38+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "e3e95d43ba7193d464c025a8a0ac9815487394b6",
+      "date": "2026-12-14T06:46:15+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "94cbadc848966d20ae79e8ca5c867f6bf1da6380",
+      "date": "2026-12-14T06:43:28+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] twmd-spore-harvest: 今天沒有到期的孢子，擴充連上，動態頁補看完沒有要回的留言 — 2026-12-14",
+      "articles": []
+    },
+    {
+      "hash": "d15ee32b8e804032c31b9ed619ba7cf8ebd50062",
+      "date": "2026-12-14T06:37:08+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "4377e4f98bd482827a720cf3692e7fa10f7bc3cd",
+      "date": "2026-12-14T06:31:49+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "c1f814e229c077340ad69c663325addbb94888e3",
+      "date": "2026-12-14T06:21:31+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 4 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "2d102304f3ec28be07404376e207c4555185e2f7",
+      "date": "2026-12-14T06:17:16+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "b675f37aa40ae8df264dfacbeb26e2441418096d",
+      "date": "2026-12-14T06:09:49+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] data: 每日資料刷新，文章 1,300 篇，16 個儀表板全部是今天的資料",
+      "articles": []
+    },
+    {
+      "hash": "64c2dfd327650ed47d869a31f818b882a9ab60ba",
+      "date": "2026-12-14T06:09:00+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] embeddings: nightly bge-m3 rebuild — 2026-12-14 06:08",
+      "articles": []
+    },
     {
       "hash": "584be44602cf12961c98d0f581c5c23dce0b7497",
       "date": "2026-12-14T06:04:54+08:00",
@@ -263,6 +1517,48 @@
       "articles": []
     },
     {
+      "hash": "f230b245c12f2649cb88f1ba9dbe9e2787106448",
+      "date": "2026-12-14T02:24:46+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): specify one USHER speaker won the Golden Ear award",
+      "articles": []
+    },
+    {
+      "hash": "e7f6c9f505f77aae44cb11e9c8bf0e092a53fd4e",
+      "date": "2026-12-14T02:24:32+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): link to the English Taiwan Cultural Association article",
+      "articles": []
+    },
+    {
+      "hash": "9803ee09e32f840776c650cb6cf6b6faad4be9e8",
+      "date": "2026-12-14T02:23:59+08:00",
+      "author": "aminzai",
+      "message": "translate(vi): 兩蔣國喪 → chiang-state-funerals",
+      "articles": []
+    },
+    {
+      "hash": "8fb859f5cf12a94f6552f82ba27ea019ff6ee9c4",
+      "date": "2026-12-14T02:23:37+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): identify the precursor party in the timeline",
+      "articles": []
+    },
+    {
+      "hash": "6a777d3428cec91e471e01c0a107ce4380b02175",
+      "date": "2026-12-14T02:20:38+08:00",
+      "author": "aminzai",
+      "message": "translate(id): 告五人 → accusefive",
+      "articles": []
+    },
+    {
+      "hash": "d84fe801a30216cd3530cd45e8e623af2b280565",
+      "date": "2026-12-14T02:17:43+08:00",
+      "author": "aminzai",
+      "message": "translate(hi): 85度C → 85c-bakery-cafe",
+      "articles": []
+    },
+    {
       "hash": "5d5402f2f3e706c947382b4abb5a16d7f1ef5b66",
       "date": "2026-12-14T02:05:53+08:00",
       "author": "Taiwan.md Semiont",
@@ -361,6 +1657,62 @@
       "articles": []
     },
     {
+      "hash": "60b73cba6e5ce481ea6afcc547bd3f8532f650ad",
+      "date": "2026-12-14T01:50:30+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): distinguish alliance founding from party departures",
+      "articles": []
+    },
+    {
+      "hash": "b11eb80567a12e518402bf5c5d474fde88ddefec",
+      "date": "2026-12-14T01:50:18+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): correct detention and typhoid in Chiang biography",
+      "articles": []
+    },
+    {
+      "hash": "b2faf89ca6ac4a4ee6d473dd4034c250895d7cda",
+      "date": "2026-12-14T01:49:41+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): clarify that Wu Zhuoliu hid the manuscript",
+      "articles": []
+    },
+    {
+      "hash": "2c77277618eb81a67ace09bbff3b915780891d47",
+      "date": "2026-12-14T01:49:32+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): preserve historical attribution and comparison layout",
+      "articles": []
+    },
+    {
+      "hash": "9087358d0dd1458d8840ff82d8e0dad7f45094ef",
+      "date": "2026-12-14T01:47:34+08:00",
+      "author": "aiwlulu",
+      "message": "feat(i18n): translate the 1927 Taiwanese People’s Party",
+      "articles": []
+    },
+    {
+      "hash": "06efada705d665eb2409303fb707b4bb48ceb8c2",
+      "date": "2026-12-14T01:41:23+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): correct coffee chain store counts in English",
+      "articles": []
+    },
+    {
+      "hash": "95dca268fd6005d530cfd32b0a7f2e9664a21e24",
+      "date": "2026-12-14T01:41:13+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): correct Zhang Wojun chronology in English translation",
+      "articles": []
+    },
+    {
+      "hash": "ba055fe09986b9ba4ca47b073fe513b2463d8eb1",
+      "date": "2026-12-14T01:40:08+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): correct Chiang Wei-shiu imprisonment in summary",
+      "articles": []
+    },
+    {
       "hash": "c0cb259073069e11f3c1bdaf7d27fdd7c25bf5bf",
       "date": "2026-12-14T01:30:31+08:00",
       "author": "Taiwan.md Semiont",
@@ -375,6 +1727,48 @@
       "articles": []
     },
     {
+      "hash": "09debde7db9c6350bbd63a2d613df52c2ad96cee",
+      "date": "2026-12-14T01:27:12+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): preserve Lai Ho’s literary honorific",
+      "articles": []
+    },
+    {
+      "hash": "d86deaa20ca20671e0a8bc15dcc3f710c52871e8",
+      "date": "2026-12-14T01:26:35+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): clarify contract manufacturing and source attribution",
+      "articles": []
+    },
+    {
+      "hash": "a0a09448081c420d3446b1df1d1eece3ee0a0fbd",
+      "date": "2026-12-14T01:25:01+08:00",
+      "author": "Dar",
+      "message": "fix(i18n): 五篇 ja 譯文清掉正文簡體字形(#2149 第二十三批)",
+      "articles": []
+    },
+    {
+      "hash": "c0d67204150bad8ad66ee5d2864d7b08838c23e5",
+      "date": "2026-12-14T01:24:06+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): sync Taiwan audio industry with the rewritten source",
+      "articles": []
+    },
+    {
+      "hash": "a08e8ee6405439fe5ac6b7fbacc14836acea678e",
+      "date": "2026-12-14T01:23:18+08:00",
+      "author": "aiwlulu",
+      "message": "fix(i18n): sync Chiang Wei-shiu further reading",
+      "articles": []
+    },
+    {
+      "hash": "9fbf77b51e544f0fc4403e87ace7a9cc241b359a",
+      "date": "2026-12-14T01:21:40+08:00",
+      "author": "Dar",
+      "message": "fix(i18n): 五篇 ko 譯文清掉正文簡體字形(#2149 第二十二批)",
+      "articles": []
+    },
+    {
       "hash": "2698d8d52ec7245df935cfefac52bb07ea304976",
       "date": "2026-12-14T01:17:47+08:00",
       "author": "Taiwan.md Semiont",
@@ -386,6 +1780,13 @@
       "date": "2026-12-14T01:15:58+08:00",
       "author": "Taiwan.md Semiont",
       "message": "🧬 [routine] twmd-supporters-weekly: 2 new — 2026-12-14",
+      "articles": []
+    },
+    {
+      "hash": "96dc9fc1da54412502dd6da0312b70a34d73bee4",
+      "date": "2026-12-14T01:15:48+08:00",
+      "author": "Dar",
+      "message": "fix(tools): gh-footnote 兩支工具認得壞掉的錨點前綴，前置篩選不再漏",
       "articles": []
     },
     {
@@ -459,6 +1860,18 @@
       "articles": []
     },
     {
+      "hash": "089ca3afe4002ce3048b66da9fbb07c39c15df1d",
+      "date": "2026-12-14T01:01:39+08:00",
+      "author": "Dar",
+      "message": "fix(content): 〈新臺幣〉五百元鈔背面是梅花鹿，帝雉在一千元鈔上",
+      "articles": [
+        {
+          "url": "/economy/新台幣",
+          "name": "新台幣"
+        }
+      ]
+    },
+    {
       "hash": "312218e97b51955bf0f9509e7a1047fb113734a2",
       "date": "2026-12-14T00:04:29+08:00",
       "author": "Che-Yu Wu",
@@ -519,6 +1932,114 @@
         {
           "url": "/history/三七五減租",
           "name": "三七五減租"
+        }
+      ]
+    },
+    {
+      "hash": "3980cacd3fbacf656293067f5c554b31280d5790",
+      "date": "2026-12-14T00:47:26+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] P1: cross-domain: 〈連戰〉圖片收進站內（Wikimedia Commons，授權逐張對過），拿掉 TODO 註記，補 curation",
+      "articles": [
+        {
+          "url": "/people/連戰",
+          "name": "連戰"
+        }
+      ]
+    },
+    {
+      "hash": "a56886de09201292a2484c3cbfaaa8853a91a325",
+      "date": "2026-12-14T00:47:20+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] P1: cross-domain: 〈宋楚瑜〉圖片收進站內（Wikimedia Commons，授權逐張對過），拿掉 TODO 註記，補 curation",
+      "articles": [
+        {
+          "url": "/people/宋楚瑜",
+          "name": "宋楚瑜"
+        }
+      ]
+    },
+    {
+      "hash": "7e0d8b18cf8c870210ba5b0c5237a5fb9a7d428c",
+      "date": "2026-12-14T00:47:14+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] P1: cross-domain: 〈巴克禮〉圖片收進站內（Wikimedia Commons，授權逐張對過），拿掉 TODO 註記，補 curation",
+      "articles": [
+        {
+          "url": "/people/巴克禮",
+          "name": "巴克禮"
+        }
+      ]
+    },
+    {
+      "hash": "f0aa9f954f37d3791c59e9ec6b271462ea00f59d",
+      "date": "2026-12-14T00:46:46+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] P1: cross-domain: 〈開港通商〉圖片收進站內（Wikimedia Commons，授權逐張對過），拿掉 TODO 註記，補 curation；腳註 14 網址空白編碼",
+      "articles": [
+        {
+          "url": "/history/開港通商",
+          "name": "開港通商"
+        }
+      ]
+    },
+    {
+      "hash": "cfbfbe376edc44436bd1c4bb66ffa8f041d08a1a",
+      "date": "2026-12-14T00:46:18+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] P1: cross-domain: 〈苗栗事件〉圖片收進站內（Wikimedia Commons，授權逐張對過），拿掉 TODO 註記，補 curation",
+      "articles": [
+        {
+          "url": "/history/苗栗事件",
+          "name": "苗栗事件"
+        }
+      ]
+    },
+    {
+      "hash": "4b8cdde3b1b60e37e31f66f37ac96837a1f2f8dd",
+      "date": "2026-12-14T00:46:07+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] P1: cross-domain: 〈拉美島事件〉圖片收進站內（Wikimedia Commons，授權逐張對過），拿掉 TODO 註記，補 curation；四處全形分號改句號或逗號",
+      "articles": [
+        {
+          "url": "/history/拉美島事件",
+          "name": "拉美島事件"
+        }
+      ]
+    },
+    {
+      "hash": "f2196e3d84753c64998d6ae2c741caa952678590",
+      "date": "2026-12-14T00:45:39+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] P1: cross-domain: 〈刑法一百條〉圖片收進站內（Wikimedia Commons，授權逐張對過），拿掉 TODO 註記，補 curation",
+      "articles": [
+        {
+          "url": "/history/刑法一百條",
+          "name": "刑法一百條"
+        }
+      ]
+    },
+    {
+      "hash": "ac7ac07617783733f85192f3c7a596b86d20f3e1",
+      "date": "2026-12-14T00:45:30+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] P1: cross-domain: 〈加禮宛事件〉圖片收進站內（Wikimedia Commons，授權逐張對過），拿掉 TODO 註記，補 curation",
+      "articles": [
+        {
+          "url": "/history/加禮宛事件",
+          "name": "加禮宛事件"
+        }
+      ]
+    },
+    {
+      "hash": "582bb55e0d317e9a620ae8426143a95bc1f50388",
+      "date": "2026-12-14T00:45:23+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] P1: cross-domain: 〈鄭用錫〉圖片收進站內（Wikimedia Commons，授權逐張對過），拿掉 TODO 註記，補 curation",
+      "articles": [
+        {
+          "url": "/people/鄭用錫",
+          "name": "鄭用錫"
         }
       ]
     },
@@ -1252,6 +2773,30 @@
       ]
     },
     {
+      "hash": "00079c403312c0800ee96e6c01b44bf68ca8effc",
+      "date": "2026-12-13T23:45:31+08:00",
+      "author": "idlccp1984",
+      "message": "Create 連戰.md",
+      "articles": [
+        {
+          "url": "/people/連戰",
+          "name": "連戰"
+        }
+      ]
+    },
+    {
+      "hash": "a3746408a64533791b0e14642c157cd2b629345e",
+      "date": "2026-12-13T23:45:01+08:00",
+      "author": "idlccp1984",
+      "message": "Create 宋楚瑜.md",
+      "articles": [
+        {
+          "url": "/people/宋楚瑜",
+          "name": "宋楚瑜"
+        }
+      ]
+    },
+    {
       "hash": "0971642b5468f35321abb71205c7191ba045f407",
       "date": "2026-12-13T23:45:00+08:00",
       "author": "Che-Yu Wu",
@@ -1276,11 +2821,95 @@
       ]
     },
     {
+      "hash": "181d16fb4df2880fe503c5ac145b6fda824b6fe4",
+      "date": "2026-12-13T23:43:50+08:00",
+      "author": "idlccp1984",
+      "message": "Create 巴克禮.md",
+      "articles": [
+        {
+          "url": "/people/巴克禮",
+          "name": "巴克禮"
+        }
+      ]
+    },
+    {
+      "hash": "922c18e0ef316f66e8797c31618eb54280975a93",
+      "date": "2026-12-13T23:42:44+08:00",
+      "author": "idlccp1984",
+      "message": "Create 開港通商.md",
+      "articles": [
+        {
+          "url": "/history/開港通商",
+          "name": "開港通商"
+        }
+      ]
+    },
+    {
+      "hash": "e304436a1a5f36615caf25b26ebd5e85721f4c71",
+      "date": "2026-12-13T23:40:59+08:00",
+      "author": "idlccp1984",
+      "message": "Create 苗栗事件.md",
+      "articles": [
+        {
+          "url": "/history/苗栗事件",
+          "name": "苗栗事件"
+        }
+      ]
+    },
+    {
+      "hash": "4c84c2e402ebd63a51177e21edabe44658b7db2d",
+      "date": "2026-12-13T23:40:20+08:00",
+      "author": "idlccp1984",
+      "message": "Create 拉美島事件.md",
+      "articles": [
+        {
+          "url": "/history/拉美島事件",
+          "name": "拉美島事件"
+        }
+      ]
+    },
+    {
+      "hash": "721a51a081363cec69579f76fa58c40a5117bd00",
+      "date": "2026-12-13T23:39:25+08:00",
+      "author": "idlccp1984",
+      "message": "Create 刑法一百條.md",
+      "articles": [
+        {
+          "url": "/history/刑法一百條",
+          "name": "刑法一百條"
+        }
+      ]
+    },
+    {
+      "hash": "3c2a30ce041038fefcf6a09ffec87d1ea9977098",
+      "date": "2026-12-13T23:38:14+08:00",
+      "author": "idlccp1984",
+      "message": "Create 加禮宛事件.md",
+      "articles": [
+        {
+          "url": "/history/加禮宛事件",
+          "name": "加禮宛事件"
+        }
+      ]
+    },
+    {
       "hash": "2a1edfd73d9eb7d20e65fe195195b9664982d3ff",
       "date": "2026-12-13T23:37:18+08:00",
       "author": "Taiwan.md Semiont",
       "message": "🧬 [semiont] babel: vi 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
       "articles": []
+    },
+    {
+      "hash": "a3121c8f3bc7ef8c96f762a299b0fc128981214b",
+      "date": "2026-12-13T23:36:01+08:00",
+      "author": "idlccp1984",
+      "message": "Create 鄭用錫.md",
+      "articles": [
+        {
+          "url": "/people/鄭用錫",
+          "name": "鄭用錫"
+        }
+      ]
     },
     {
       "hash": "d2b343dfe77b3868dde1e19fc756b31ba35ef5bd",
@@ -74257,1525 +75886,6 @@
       "date": "2026-09-12T08:15:43+08:00",
       "author": "Che-Yu Wu",
       "message": "🧬 [semiont] babel: hi 批次 7 篇（unified dispatcher, worker=nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "8048b4713021284fc0bd8f04a6cd37aadb1fa1f1",
-      "date": "2026-09-12T08:00:30+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "8ba4a2cda1ed5a58da1a8890fad442b0c239874a",
-      "date": "2026-09-12T07:43:45+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=nemo+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "22c7ca0fd6f901c6ddb4b3f38b8e66288faad630",
-      "date": "2026-09-12T07:41:41+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 5 篇（unified dispatcher, worker=nemo+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "72a4c86d99ca7e5f910a7831a9b7fae4553f9f1a",
-      "date": "2026-09-12T07:38:55+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=macm4max1+macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "5c1d25ae66695b589b83f55569f47649c695b7fa",
-      "date": "2026-09-12T07:29:23+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=macm4max1+macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "68ba33237dcb0eccc53e4dbdff3be4d8b03a9f88",
-      "date": "2026-09-12T07:13:14+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] twmd-feedback-triage: 佇列空的第六輪，而昨天量過的歷史讓今天的六點九天讀起來仍然普通",
-      "articles": []
-    },
-    {
-      "hash": "266ba98cbdd8fec4fca57ae175a767e2c6406d95",
-      "date": "2026-09-12T07:06:25+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 8 篇（unified dispatcher, worker=nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "02cfdfc3524a0c494b241916d8017125550ceed6",
-      "date": "2026-09-12T06:59:52+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 9 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "724c2d4db9859b769f4ff83dc07d763b20f809c3",
-      "date": "2026-09-12T06:56:18+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 5 篇（unified dispatcher, worker=lagunas+macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "af54c2712446e067a5614818ba76b7cebf945a0e",
-      "date": "2026-09-12T06:39:40+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] memory: twmd-spore-harvest-am @ 2026-09-12 06:38 — 第四天 plateau 確認，0 新留言免 ship",
-      "articles": []
-    },
-    {
-      "hash": "c0c7c43785e6dc50e73e44ff5b5c6725c7bde625",
-      "date": "2026-09-12T06:37:00+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 6 篇（unified dispatcher, worker=nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "8fbc4afc8a6f4f72463c7a5a2118611c1143785b",
-      "date": "2026-09-12T06:24:38+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 7 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "7f63c6953af3817863bafdf84ad4236358a30b86",
-      "date": "2026-09-12T06:20:17+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] memory: twmd-data-refresh-am @ 2026-09-12 06:18 — 第七夜 dispatcher 讓場，13 步全綠",
-      "articles": []
-    },
-    {
-      "hash": "36214ba16e5ebf309099696acd2ea61492eb05d7",
-      "date": "2026-09-12T06:17:49+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] refresh: 每日資料刷新，13 步完成（Step 1 因平行 babel dispatcher 第七夜跳過）",
-      "articles": []
-    },
-    {
-      "hash": "97012afed9a12064fecebc0ce4be6bff2b0cdfff",
-      "date": "2026-09-12T06:11:06+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 31 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "e00113eb8ce938b07d17a498d3be7710c0580e7b",
-      "date": "2026-09-12T05:51:24+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 6 篇（unified dispatcher, worker=nemo+nemo2）",
-      "articles": []
-    },
-    {
-      "hash": "814b15e2cf7f83a5ffcbd743c540098c1d5f2b34",
-      "date": "2026-09-12T05:48:45+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] memory: twmd-embeddings-nightly @ 2026-09-12 05:48 — 13 語 10,592 向量 0 fail，commit 因真分岔延遲 push",
-      "articles": []
-    },
-    {
-      "hash": "073439fcf019f9c83553979a1a5a9a019038a2fe",
-      "date": "2026-09-12T05:47:00+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] embeddings: nightly bge-m3 rebuild — 2026-09-12 05:47",
-      "articles": []
-    },
-    {
-      "hash": "79bd0a92d4c824b795f8737b6a562b80135b42ce",
-      "date": "2026-09-12T05:45:34+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 9 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "03ea82211b72c865911013280d603518f136a11c",
-      "date": "2026-09-12T05:40:28+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] twmd-routine-sync: 第 46 輪對賬 18/18 in-sync，零漂移",
-      "articles": []
-    },
-    {
-      "hash": "3b407955eef268c9776016239fd17ba3ec7df5c9",
-      "date": "2026-09-12T04:55:42+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 9 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "ef72787109bd40388cbbbcbf2b30a14efc6b44c3",
-      "date": "2026-09-12T04:54:27+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 9 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max2+macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "1438bee96aad303c738c59928b961d0ef5634023",
-      "date": "2026-09-12T04:54:06+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: ja 批次 2 篇（unified dispatcher, worker=macm4max1）",
-      "articles": []
-    },
-    {
-      "hash": "d56423ab4ab6f9249204d70c6b813571e1e9324c",
-      "date": "2026-09-12T04:49:48+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 8 篇（unified dispatcher, worker=nemo+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "62a9f5672f731ecc9604b000e692bac3d8702711",
-      "date": "2026-09-12T04:38:49+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 27 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "db3698adcc170a4edbbfed75d8cd6df1a4d5cc19",
-      "date": "2026-09-12T04:38:34+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 9 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "ef1a5cb7cf1bbe7236f5f18c6b51fa322a923f71",
-      "date": "2026-09-12T04:36:48+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 2 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "6876797a0b5626c4e0fd06958baab64935255801",
-      "date": "2026-09-12T03:29:32+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=nemo+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "2712704f21dd7f5c99e10d56eaa664fa46c38b23",
-      "date": "2026-09-12T03:24:33+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 6 篇（unified dispatcher, worker=nemo+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "fb2842aaca74a81d64a99e9b34e34a9e255b5e80",
-      "date": "2026-09-12T03:22:22+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max2+macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "5af02f601e43453eb682acb7fb699c4b895e9422",
-      "date": "2026-09-12T03:09:57+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max2+macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "5f44951288e597cc8f48e013d5c6a8d79eb867df",
-      "date": "2026-09-12T03:08:28+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 7 篇（unified dispatcher, worker=nemo+nemo2+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "cea170c2878abedfbc5bd4879b552ac5a14d7bed",
-      "date": "2026-09-12T02:59:10+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "fdc602912fccb5c5f78a80040e78f7704028c96b",
-      "date": "2026-09-12T02:54:49+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 9 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "6979c1154cb97fdb41beae55fd5cfa547c09bae2",
-      "date": "2026-09-12T02:54:22+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 7 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "cd53d02d5bd95a4e6121671eaaec037af286ff37",
-      "date": "2026-09-12T02:38:50+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 2 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "ddfd65752ce8b33eff68776962dd9443b32e2f64",
-      "date": "2026-09-12T02:29:58+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 9 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "333a703f5f1c6df2f2ba2f34d83105fa40087c2a",
-      "date": "2026-09-12T02:21:12+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 9 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "31d0993a9c3491fee9d12c5001ab4d52aef2805d",
-      "date": "2026-09-12T01:37:47+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "41fb52f7ffd112e17550e98e44ef05189bce9608",
-      "date": "2026-09-12T01:23:36+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "da449fadd1f3efa06edf4259438bbdc53f3bf53f",
-      "date": "2026-09-12T01:10:31+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "b712e1fe640ec4c6ac7c12ed2c85df151c9b94fb",
-      "date": "2026-09-12T01:05:43+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 9 篇（unified dispatcher, worker=nemo+nemo2+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "70064fe1c726592e762b0fb23d72e9fe145da36d",
-      "date": "2026-09-12T00:58:12+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 3 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "4f11c9a81c2ca3d030203bb7c86fc109e5a117be",
-      "date": "2026-09-12T00:57:46+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 2 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "9f953ca61c71bb780a3c353300e66bbad28b360b",
-      "date": "2026-09-12T00:40:13+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 4 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "052ba1feff494edddae94f3cef6ff9b01ae60403",
-      "date": "2026-09-12T00:38:32+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] twmd-babel-nightly: 同一 dispatcher 第六晚跨窗口仍在產出，三重巡檢驗證後讓場",
-      "articles": []
-    },
-    {
-      "hash": "d1e4e001c572506a5f61e3e163aca0db9253dd69",
-      "date": "2026-09-12T00:31:44+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: pt 批次 2 篇（unified dispatcher, worker=nemo）",
-      "articles": []
-    },
-    {
-      "hash": "0fda26542f4cd9937935a0499404359b9f192ff3",
-      "date": "2026-09-12T00:06:18+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max2+macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "7d1870fb54b489fd5ef3e8771423f6d886ff4928",
-      "date": "2026-09-11T23:39:50+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=macm4max1+macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "6ab081fc51f47e83e17826a6f599ac369eb3c06f",
-      "date": "2026-09-11T23:37:23+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 6 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "5dd245364aa51f9904b37f5aaf1e66f4c7ce91e7",
-      "date": "2026-09-11T23:33:50+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 7 篇（unified dispatcher, worker=nemo+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "bb7647d3b8b7406e9f2735e63389dd68f847d0a6",
-      "date": "2026-09-11T23:29:50+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=nemo+nemo2+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "2845c7838e3981bf722ae9f181e4e66878ec63e2",
-      "date": "2026-09-11T23:27:50+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "f88732b9fc7b42bb0739783b22677c87e4d9d7b0",
-      "date": "2026-09-11T23:15:23+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 6 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "5aa001aa9ad755aa713d8818a8bc623d83c43cab",
-      "date": "2026-09-11T23:08:22+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 6 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "f781af378df2c450560a95046e175f5e6b21b80b",
-      "date": "2026-09-11T23:06:27+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 6 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "21261c79077e32d18ab20e942e60e7d433a6bfc7",
-      "date": "2026-09-11T23:06:04+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 8 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "704e9fac03c1c3f0e508e3e55698ae92ecc08ea4",
-      "date": "2026-09-11T23:01:30+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "3042415fcde3d2b3c5e90760da5323bfabb0b31e",
-      "date": "2026-09-11T21:51:12+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=lagunas+macm4max2+macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "6700e82463185932e0aaf8ec8dee83d110397d6a",
-      "date": "2026-09-11T21:45:56+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "d79f40339182c14ec6625dde067042f6aed7e316",
-      "date": "2026-09-11T21:38:04+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 6 篇（unified dispatcher, worker=nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "91bd8a5b6c9c2b91cc157729a9f769430dbf480d",
-      "date": "2026-09-11T21:35:22+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 4 篇（unified dispatcher, worker=nemo2）",
-      "articles": []
-    },
-    {
-      "hash": "2bd5dd4df052bb64128f1b0a1da690e0dda7a8a8",
-      "date": "2026-09-11T21:17:31+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 6 篇（unified dispatcher, worker=nemo2+nemo3，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "e17c7fd1b5f7c9c944dcc7879ca3d11e4dde7a96",
-      "date": "2026-09-11T20:51:43+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 7 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "22628a683505a1095f60fc066aa8c2ab558c5a44",
-      "date": "2026-09-11T20:42:04+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: pt 批次 2 篇（unified dispatcher, worker=macm4max2）",
-      "articles": []
-    },
-    {
-      "hash": "e24918b7be4cfde8631a4e6a872b870087b410ac",
-      "date": "2026-09-11T19:57:08+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 11 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "2b2550dd8226eb5bd2f04e6e6f4dc331c89d7fbc",
-      "date": "2026-09-11T19:39:13+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "c3792bd2666556a3cd1e30409903f923ad92ebf4",
-      "date": "2026-09-11T19:33:34+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=gemma31+macm4max1+macm4max2+macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "b9b3c28eaafbf7a78af90ac75c43ae779bb2ae27",
-      "date": "2026-09-11T19:32:29+08:00",
-      "author": "Dar",
-      "message": "🇩🇪 de/People: Ma Ying-jeou (馬英九) — Harvard-Jurist, ach Jahre Präsident, Ma-Xi-Gipfel, 22K, Sonnenblumenbewegung",
-      "articles": []
-    },
-    {
-      "hash": "ccd3bb214e9ab7d04741886b21f2a149e34d4474",
-      "date": "2026-09-11T19:26:39+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 7 篇（unified dispatcher, worker=nemo+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "15222598dc25a9fefa0c41dca13598d17368e352",
-      "date": "2026-09-11T19:23:55+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 7 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "5430a11ff251059ac73b8e88a6f5e0d66aaf2aa7",
-      "date": "2026-09-11T19:11:07+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max2+macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "d13a6516f9d528775bf422305308634c04ae5649",
-      "date": "2026-09-11T19:07:58+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 11 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "7a8fdd9efc4950b786f3de0892d4ca1a5116d2a7",
-      "date": "2026-09-11T19:07:30+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 9 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "08131ef3810976d883be65d32640994410c42a48",
-      "date": "2026-09-11T19:06:39+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 7 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "f99340c85534e22bc96cf3e0beb143a9ae06b995",
-      "date": "2026-09-11T18:59:55+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max2+macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "2fc6b1cb938686391799dd914c8b8b80804388e5",
-      "date": "2026-09-11T18:56:06+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 9 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "33ae8e26719bf7acc7e76f3bfd10802c6c8cda04",
-      "date": "2026-09-11T18:14:44+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 8 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "2a0ed28912617afe6ab3d0a7d781f167d3134c28",
-      "date": "2026-09-11T17:41:03+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 13 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "623999b7d26af5c2f96042b384128df62cbbfd4c",
-      "date": "2026-09-11T17:30:16+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 10 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "f52c0ecddb68dd788330750c81f06fe572a00bf2",
-      "date": "2026-09-11T17:18:25+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 15 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "09c7cf4fcde12183c8b0dcedf64cfc592bddb9de",
-      "date": "2026-09-11T17:02:19+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 4 篇（unified dispatcher, worker=nemo+nemo2+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "b5ce0eebacbada4b8d8c818cc440ebc56084b4a2",
-      "date": "2026-09-11T17:01:33+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 2 篇（unified dispatcher, worker=nemo）",
-      "articles": []
-    },
-    {
-      "hash": "bc801e846307e512316fead05b28975f45b00f0d",
-      "date": "2026-09-11T17:00:48+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 3 篇（unified dispatcher, worker=nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "38568d967f2b903dc24e2c89146b0865d12e4c04",
-      "date": "2026-09-11T17:00:00+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=nemo+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "9b2ca2ef0797f9f64cd0f10fbb9b24287abfb7df",
-      "date": "2026-09-11T16:59:21+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 3 篇（unified dispatcher, worker=nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "dc9c0881f9249bc506eaf8b1aee1fcd36b9f9344",
-      "date": "2026-09-11T16:37:00+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: pt 批次 2 篇（unified dispatcher, worker=nemo）",
-      "articles": []
-    },
-    {
-      "hash": "0515a04bba9aef768785a41a9d2363d8d839b9db",
-      "date": "2026-09-11T16:36:34+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: id 批次 2 篇（unified dispatcher, worker=lagunas）",
-      "articles": []
-    },
-    {
-      "hash": "9aafa1849675548051bfe43cae13594dc4f8a567",
-      "date": "2026-09-11T16:36:09+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: ko 批次 3 篇（unified dispatcher, worker=macm4max1+macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "70f575d72ea9702b329e844b259c6bb70fa9c4c9",
-      "date": "2026-09-11T16:30:09+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 10 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "064274c0cbe18ac5c333af6f1d5cfec6fa52c1b9",
-      "date": "2026-09-11T16:11:17+08:00",
-      "author": "Dar",
-      "message": "🇩🇪 de/People: Chen Chih-chung (陳致中) — dreimal gewählt, zweimal per Gesetz enthoben",
-      "articles": []
-    },
-    {
-      "hash": "d7d0bd28cd63585a9c7aa8348f8b2af495beac32",
-      "date": "2026-09-11T15:56:54+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 9 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "585dea1c50be7a1dfb413f583d4d310bcf1ba79d",
-      "date": "2026-09-11T15:54:36+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=macm4max1+macm4max2+macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "3b44edfaf4a6dc3051b2f65834d064bc5707a561",
-      "date": "2026-09-11T15:43:31+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 13 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "a3e8ac5387ad6fa574c8b5d2aebf06d4ca24d7be",
-      "date": "2026-09-11T15:25:48+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=lagunas+macm4max2+macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "0d514430e712d1aa3ffb409c7d82ad11780672fa",
-      "date": "2026-09-11T15:15:10+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 7 篇（unified dispatcher, worker=macm4max1+macm4max2+macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "814d072f2b906275b52cbc21c79daa4b034feb98",
-      "date": "2026-09-11T14:43:33+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 9 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "4de2a181532495052a088b6c9aa4a3d51cb135ac",
-      "date": "2026-09-11T14:24:39+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=nemo+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "5ec771aea3a87337edfcb703bdfee935049b2d95",
-      "date": "2026-09-11T14:20:14+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 17 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "0e03be89fd6db62277dff3ff8321e4153ef441f1",
-      "date": "2026-09-11T14:12:07+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 11 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "fca4bfda2ffce0ce1962b36bdfad423b0c2d32c5",
-      "date": "2026-09-11T14:05:49+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 18 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "89ee85f1e437879fd970b7cf02be5a9cc1fd8f4d",
-      "date": "2026-09-11T13:57:01+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 11 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "01cdc011506e368733fe4e4b7751dbc0d80d88b8",
-      "date": "2026-09-11T13:34:41+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 5 篇（unified dispatcher, worker=lagunas+macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "67b039a2d7cf1c34c7ee7daf8bbdf4920f916300",
-      "date": "2026-09-11T13:27:21+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 7 篇（unified dispatcher, worker=nemo+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "161500b45d1601289a123f8fbfd2e7d190fb95e2",
-      "date": "2026-09-11T13:19:47+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 10 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "51f5c3fbdf261f47ce202ca35904b6d3337c288c",
-      "date": "2026-09-11T13:11:49+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 10 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "cce7b4da6db7a9b5236f7c37acd156a3f759396c",
-      "date": "2026-09-11T13:01:38+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 9 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "4b08a90cc478700420d517ab30329216e47e6c4a",
-      "date": "2026-09-11T12:46:46+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: ar 批次 4 篇（unified dispatcher, worker=macm4max2+macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "be0cae359c89289e794ef7fe835079e812d9c918",
-      "date": "2026-09-11T12:46:26+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: id 批次 3 篇（unified dispatcher, worker=lagunas+macm4max2）",
-      "articles": []
-    },
-    {
-      "hash": "6e0cd429a271c86169c26233040f7f3d33627678",
-      "date": "2026-09-11T12:46:06+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: fr 批次 2 篇（unified dispatcher, worker=macm4max2）",
-      "articles": []
-    },
-    {
-      "hash": "51238d3133327394be3b8e44760984abe9e19d7b",
-      "date": "2026-09-11T12:45:46+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: ko 批次 2 篇（unified dispatcher, worker=macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "b1bd75e5cd2ccd1ccfc2cb4678103e80d6232247",
-      "date": "2026-09-11T12:45:26+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: ja 批次 2 篇（unified dispatcher, worker=macm4max2）",
-      "articles": []
-    },
-    {
-      "hash": "038a01dde4ede094fdb55e7214fb37db895f09e8",
-      "date": "2026-09-11T12:32:47+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 15 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "e32d6dc192ef1faf72341e0a0a25f17311abd973",
-      "date": "2026-09-11T12:32:18+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 17 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "a165173219844b9855560e8585f89d81c1ef122b",
-      "date": "2026-09-11T11:42:20+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=lagunas+macm4max2+macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "1f4f9a0e75f5afbfc95fd25e212d2c292c7693da",
-      "date": "2026-09-11T11:18:57+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max2）",
-      "articles": []
-    },
-    {
-      "hash": "60d50ff519525e6414e7b458e8716a449506bc79",
-      "date": "2026-09-11T11:14:44+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 7 篇（unified dispatcher, worker=nemo+nemo2）",
-      "articles": []
-    },
-    {
-      "hash": "d63b563d999355fff365f1e684e66f6bbd2b8cc7",
-      "date": "2026-09-11T11:12:49+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 11 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "cb541c790ffd6abbad6ec89b84a9afbf42885d77",
-      "date": "2026-09-11T11:10:46+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "ad46a107380bfb2d2cfb642909de2e6e01092834",
-      "date": "2026-09-11T11:07:24+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "1462dfa22d7c0bc5a7a8b1c6ee9b6734c5245d95",
-      "date": "2026-09-11T11:01:27+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 11 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "3bbf55a5b5510a87bbd0d7eb701169ca36b44f70",
-      "date": "2026-09-11T10:50:41+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 13 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "132691a9e0e7600fce5d514fb7e43484fd2e6ed2",
-      "date": "2026-09-11T10:48:32+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 14 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "e2539b2277a6736f6b05eecc13d340d20f8e2ea8",
-      "date": "2026-09-11T10:32:10+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: id 批次 4 篇（unified dispatcher, worker=lagunas+macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "74f8cc2da11e7f14b6254c10d79ff656982d6a42",
-      "date": "2026-09-11T10:29:46+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: ru 批次 3 篇（unified dispatcher, worker=macm4max2+macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "46bbbb87005e29b8e29d5b74654021a12bd340e8",
-      "date": "2026-09-11T10:28:18+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: pt 批次 3 篇（unified dispatcher, worker=lagunas+macm4max2）",
-      "articles": []
-    },
-    {
-      "hash": "cb3d36b1bde25e7cf1f63a143de8720cb32a8408",
-      "date": "2026-09-11T10:18:27+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: vi 批次 3 篇（unified dispatcher, worker=lagunas）",
-      "articles": []
-    },
-    {
-      "hash": "803b11ba6fb72b7265e6b63652aa96f2d908c8d7",
-      "date": "2026-09-11T10:01:19+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: hi 批次 3 篇（unified dispatcher, worker=macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "ddab0f79a72d328c290a7358a9f5ce8e500f6552",
-      "date": "2026-09-11T09:48:13+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=nemo+nemo2+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "1748271af3c7388fc00379576403467035c89ad2",
-      "date": "2026-09-11T09:32:37+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 9 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "b752cfb6e987a090b8083a6eb1d629fe64cf49cc",
-      "date": "2026-09-11T09:25:49+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: en 批次 3 篇（unified dispatcher, worker=lagunas+macm4max1）",
-      "articles": []
-    },
-    {
-      "hash": "696b724ae1b5f4b10a3f0dfe4ddd1c0ef264b138",
-      "date": "2026-09-11T09:25:00+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 5 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "6d29d49c027edf87390a7e9916460046eaa9ef9e",
-      "date": "2026-09-11T09:23:24+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 6 篇（unified dispatcher, worker=lagunas+macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "d84dd0bb03973affb7b9bf8670f1f2cacfa860a9",
-      "date": "2026-09-11T09:21:21+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 7 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "8b6f3f0b6b2cd9f5059d3beca5043ecc35f99ea8",
-      "date": "2026-09-11T09:17:52+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 6 篇（unified dispatcher, worker=nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "1eb3bdaca9f372534ca1bdb54588be2eb686673e",
-      "date": "2026-09-11T09:15:25+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 21 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "695f3d047410341f6ec3fe7af03a88ea757515c7",
-      "date": "2026-09-11T09:13:59+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 18 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "8dcb70404fc571c7b041e2fe6892d345456a45c5",
-      "date": "2026-09-11T09:04:49+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] diary: twmd-maintainer-am @ 2026-09-11 — 通知我飛輪停轉的那則訊息，是在飛輪剛把我啟動之後送到的",
-      "articles": []
-    },
-    {
-      "hash": "7b687b1dedea546527877c67c82441a79d0156de",
-      "date": "2026-09-11T09:01:47+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] twmd-maintainer-am: 看門狗喊飛輪停轉，而六條排程照跑",
-      "articles": []
-    },
-    {
-      "hash": "7ed760c148db8e88c0c8964a52a35662b5cfca2e",
-      "date": "2026-09-11T08:47:18+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 11 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "2ffe62c0137e888e016c335820a764dd93bb7cc5",
-      "date": "2026-09-11T08:45:11+08:00",
-      "author": "Wu Che Yu",
-      "message": "Merge pull request #1708 from aminzai/translate/hi-post-martial-law-taiwanese-literature",
-      "articles": []
-    },
-    {
-      "hash": "e9ed92c1e14538e0b19a6470bbf6ee4b67e05fdb",
-      "date": "2026-09-11T08:45:08+08:00",
-      "author": "Wu Che Yu",
-      "message": "Merge pull request #1707 from aminzai/translate/id-taiwan-incense-making-culture-and-heritage",
-      "articles": []
-    },
-    {
-      "hash": "27c70da74e9cb15983c0cbe0dac0ef9f9f170cf6",
-      "date": "2026-09-11T08:45:04+08:00",
-      "author": "Wu Che Yu",
-      "message": "Merge pull request #1706 from aminzai/translate/de-orchid-island-ecosystem",
-      "articles": []
-    },
-    {
-      "hash": "0a3601aa39c129cce4b57f54334fb1a32ac36ecb",
-      "date": "2026-09-11T07:52:15+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: ru 批次 3 篇（unified dispatcher, worker=lagunas+macm4max2）",
-      "articles": []
-    },
-    {
-      "hash": "2475edeaca9e2c96ea8e9eb2632f6e010346c24d",
-      "date": "2026-09-11T07:51:45+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 11 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "6956e1f1e472da2c8ce7ce9117e6fb24a21b8084",
-      "date": "2026-09-11T07:40:02+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 10 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "cea9edc07897d74797b9495b7bed8563792cedfc",
-      "date": "2026-09-11T07:39:26+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 10 篇（unified dispatcher, worker=nemo+nemo2）",
-      "articles": []
-    },
-    {
-      "hash": "646d1617099eeeceaf8e7943537451c17ab2f1e4",
-      "date": "2026-09-11T07:30:33+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 19 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "52dd5c7d8eb9a0d5ec265e946691532f0b1df8e0",
-      "date": "2026-09-11T07:28:49+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 19 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "47dd0cdae7d3d95a0210653b48f07060a8e26377",
-      "date": "2026-09-11T07:28:25+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 10 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "fc5c753f2124a8db4c85c0baa8ce00bf0c40f782",
-      "date": "2026-09-11T07:26:59+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 7 篇（unified dispatcher, worker=nemo+nemo2+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "a71515e7dad0511a461223a16e413044c63c9f1a",
-      "date": "2026-09-11T07:15:21+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] twmd-feedback-triage: 佇列空的第五輪，順手查出「六天沉默」其實還在常態裡",
-      "articles": []
-    },
-    {
-      "hash": "d481fd6862579a458f943f08e56b0c34a2047369",
-      "date": "2026-09-11T07:08:59+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=lagunas+macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "e04b16b11cf74071457311dadb41ccaaa36cff1d",
-      "date": "2026-09-11T07:08:38+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: ar 批次 2 篇（unified dispatcher, worker=macm4max1）",
-      "articles": []
-    },
-    {
-      "hash": "9a9432c39b6cc45cdeeb8577fe252d172e627eee",
-      "date": "2026-09-11T07:08:17+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: pt 批次 2 篇（unified dispatcher, worker=macm4max1）",
-      "articles": []
-    },
-    {
-      "hash": "3f425a875c0ef2b90af16956ae69f7211c4f96f9",
-      "date": "2026-09-11T07:08:00+08:00",
-      "author": "aminzai",
-      "message": "translate(hi): 解嚴後台灣文學 → post-martial-law-taiwanese-literature",
-      "articles": []
-    },
-    {
-      "hash": "7df768ac036110aaaa232df9bfa42804009f10a7",
-      "date": "2026-09-11T07:07:56+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: vi 批次 7 篇（unified dispatcher, worker=macm4max1+macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "983acf211814760a9021ed83de79d5c6ecb286d9",
-      "date": "2026-09-11T07:07:35+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: fr 批次 2 篇（unified dispatcher, worker=macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "e0a7d666c7347d3cd384c9955c9190c79dde2eb6",
-      "date": "2026-09-11T07:07:14+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: es 批次 2 篇（unified dispatcher, worker=lagunas）",
-      "articles": []
-    },
-    {
-      "hash": "2165695ce2b212a65954f7eda949144ca10a9df2",
-      "date": "2026-09-11T07:06:53+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: ko 批次 2 篇（unified dispatcher, worker=macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "ff45dc6a4f8bdfb428e3b49f33d7af4670103c03",
-      "date": "2026-09-11T07:06:33+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: ja 批次 2 篇（unified dispatcher, worker=macm4max2）",
-      "articles": []
-    },
-    {
-      "hash": "8a4815d8b5c8552f424a812ec2809babbebbc9d9",
-      "date": "2026-09-11T07:06:12+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: en 批次 2 篇（unified dispatcher, worker=macm4max2）",
-      "articles": []
-    },
-    {
-      "hash": "37b9ac37c5fa1f1004a145149aded8e188858e2b",
-      "date": "2026-09-11T07:02:39+08:00",
-      "author": "aminzai",
-      "message": "translate(id): 台灣製香文化與香腳原鄉 → taiwan-incense-making-culture-and-heritage",
-      "articles": []
-    },
-    {
-      "hash": "1846b8538d437a20ec156bf42c498f3a1208f68c",
-      "date": "2026-09-11T06:59:19+08:00",
-      "author": "aminzai",
-      "message": "translate(de): 蘭嶼生態系 → orchid-island-ecosystem",
-      "articles": []
-    },
-    {
-      "hash": "d2d4002781fe91b146440c0d1c2a4f5fd59d0a70",
-      "date": "2026-09-11T06:41:14+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] memory: twmd-spore-harvest-am @ 2026-09-11 07:15 — 8 孢子 3 天缺口回填，現存留言皆已回覆免 ship",
-      "articles": []
-    },
-    {
-      "hash": "f98bdd6a135331c57e72b8fdc33905cb9047cc17",
-      "date": "2026-09-11T06:40:19+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] harvest: 8 孢子回聲收割（3 天缺口回填）— 2026-09-11",
-      "articles": []
-    },
-    {
-      "hash": "c25c958736c8ebeabf4936a9e28b4675494812ce",
-      "date": "2026-09-11T06:38:58+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: id 批次 4 篇（unified dispatcher, worker=lagunas+macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "e8b4760fb79e38f541190a256b5b08591382f5df",
-      "date": "2026-09-11T06:17:57+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] memory: twmd-data-refresh-am @ 2026-09-11 06:20 — 第四個排程窗撞見同一 dispatcher，Step 1 讓場全綠",
-      "articles": []
-    },
-    {
-      "hash": "bbdab8fb44b02b01d6be163da066f11e8a891200",
-      "date": "2026-09-11T06:16:36+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] refresh: 每日資料刷新，14 步完成（Step 1 因平行 babel dispatcher 第四夜跳過）",
-      "articles": []
-    },
-    {
-      "hash": "67b2126d8a6c155d646c581c0669fbea375c552f",
-      "date": "2026-09-11T06:14:42+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 12 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "d1f877efe6cdb13449dd3730e4c65d33bc184961",
-      "date": "2026-09-11T06:05:24+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 4 篇（unified dispatcher, worker=nemo+nemo2）",
-      "articles": []
-    },
-    {
-      "hash": "f16f4c49169333a90929aa23d9ccefb78cd487ab",
-      "date": "2026-09-11T06:01:27+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: hi 批次 3 篇（unified dispatcher, worker=macm4max1）",
-      "articles": []
-    },
-    {
-      "hash": "ba080405743c533f8ce0211a5c7fc8609b9cb03c",
-      "date": "2026-09-11T05:56:17+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 24 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "65f45190b0d7d1d2ca172293f6fb9da1ed2f8fbb",
-      "date": "2026-09-11T05:53:23+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 23 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "7e0602883ba9dda9b7e1c059a80d8f8c7658cd58",
-      "date": "2026-09-11T05:44:40+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] memory: twmd-embeddings-nightly @ 2026-09-11 05:44 — 13 語 10,393 向量 0 fail，commit 因真分岔延遲 push",
-      "articles": []
-    },
-    {
-      "hash": "ce6987a9b2f66a3caca420ed1c7cfb3c54eb17c7",
-      "date": "2026-09-11T05:43:08+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] embeddings: nightly bge-m3 rebuild — 2026-09-11 05:43",
-      "articles": []
-    },
-    {
-      "hash": "41007311104324094769827cb5c9efa7834adb1a",
-      "date": "2026-09-11T05:39:40+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 7 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "fdef17314675834b87c92207816cd52a6b5efe5b",
-      "date": "2026-09-11T05:38:49+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 3 篇（unified dispatcher, worker=nemo+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "80741f64d78527382428195543b84a52897c6d6a",
-      "date": "2026-09-11T05:38:41+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [routine] twmd-routine-sync: 第 45 輪對賬 18/18 in-sync，零漂移",
-      "articles": []
-    },
-    {
-      "hash": "756f979158d1aff1ed984353bba4a3b9c21d255f",
-      "date": "2026-09-11T05:28:22+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: ru 批次 3 篇（unified dispatcher, worker=lagunas+macm4max2）",
-      "articles": []
-    },
-    {
-      "hash": "d659234ef76ccf77fdaa6f36d28256c1ad6b81c7",
-      "date": "2026-09-11T04:31:11+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 7 篇（unified dispatcher, worker=nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "2fb491512b836cf0d87862b2a2ca8f5bab4fa27b",
-      "date": "2026-09-11T04:29:14+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 11 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "e634ae27c680f0f8c5699e285957e9b73a9f33da",
-      "date": "2026-09-11T04:24:06+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "f982e633f4f2d74916832ae9e1191029648b06af",
-      "date": "2026-09-11T04:19:30+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 16 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "f6649d4a667383cef89e7a9390687061e81a0a7a",
-      "date": "2026-09-11T04:17:23+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 16 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "dd343d5f02b1005aca9e55ab74c5829fbb318820",
-      "date": "2026-09-11T04:13:00+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: id 批次 6 篇（unified dispatcher, worker=macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "2e6222875b1461431ce90acf7d62abbfc28340b3",
-      "date": "2026-09-11T04:08:35+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=nemo+nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "f3ee8c075115a93f4297bdc85cbe6b0db73c5fb6",
-      "date": "2026-09-11T03:57:32+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 11 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "678b8a89c6ed174d92028923702851cf8775e36f",
-      "date": "2026-09-11T03:03:46+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=nemo+nemo2）",
-      "articles": []
-    },
-    {
-      "hash": "e9c96d80c56c6fd3343387c84f31ff29a3599b91",
-      "date": "2026-09-11T02:53:33+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 8 篇（unified dispatcher, worker=macm4max1+macm4max2+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "826e211c284284c1b92dea74cc8ce5e6e4388907",
-      "date": "2026-09-11T02:51:26+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 11 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "14a6c2e4b7781c535bb9fc986f06f9862fb2d0ef",
-      "date": "2026-09-11T02:45:42+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 18 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "2d9619896a958a89a58cdf0ed616caba16d50237",
-      "date": "2026-09-11T02:45:20+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 19 篇（unified dispatcher, worker=macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "2b4a341ad60bf4b464bd1a6e223eae2ba8a4f04f",
-      "date": "2026-09-11T02:36:57+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 6 篇（unified dispatcher, worker=nemo+nemo2+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "f52dc247bf97411a46993ef764c729f194ed3f9a",
-      "date": "2026-09-11T02:35:00+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 6 篇（unified dispatcher, worker=nemo+nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "2b4d3ab0f533d30b6277193fa8fa5c5c587adb63",
-      "date": "2026-09-11T02:33:06+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 7 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "df391870c58d6a79237a768adf9a25a5664d0d33",
-      "date": "2026-09-11T02:26:33+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: id 批次 7 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max2+macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "48d9b48b6d6e35b76e82d59b2cf3bb3439a423f2",
-      "date": "2026-09-11T02:09:04+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "4676946576b79f67f8cc9fc7a4445fe0be40dd1a",
-      "date": "2026-09-11T01:34:19+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "f377310e9009c8a51a22152c365cfe6ec53ce32f",
-      "date": "2026-09-11T01:02:03+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: vi 批次 4 篇（unified dispatcher, worker=lagunas+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "12eba8a84b96292f4433a1ca2b6eae4f4b0dd898",
-      "date": "2026-09-11T00:53:54+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=lagunas+macm4max1+macm4max2）",
-      "articles": []
-    },
-    {
-      "hash": "bdfe1ee79542fcb6efc4be4cb22be7cb71294bc1",
-      "date": "2026-09-11T00:41:53+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] evolve: babel-nightly 撞見同一 dispatcher 第三晚，把訊號升進 REFLEXES",
-      "articles": []
-    },
-    {
-      "hash": "64ed9b301ea63a6dd9022ba9b08c41bf7bbdf72d",
-      "date": "2026-09-11T00:36:35+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=macm4max2+macm4max3）",
-      "articles": []
-    },
-    {
-      "hash": "51f5724e98d9f7ab8986eceddee0333c8b81b1d1",
-      "date": "2026-09-10T23:49:45+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 6 篇（unified dispatcher, worker=nemo+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "ef38ff5495e5d85cecd0efa4ca9746b20614e3df",
-      "date": "2026-09-10T23:44:52+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 4 篇（unified dispatcher, worker=nemo+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "af2c5e689e8d36a15b5e39e4f8358e0c02c80ca5",
-      "date": "2026-09-10T23:01:29+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 5 篇（unified dispatcher, worker=nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "0274fe8e505d40e7140a28fef655635859d069c5",
-      "date": "2026-09-10T22:41:15+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 6 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "fa80fb7a0abe9e18e7120ef02d245d53cbe3137d",
-      "date": "2026-09-10T22:35:07+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: vi 批次 6 篇（unified dispatcher, worker=lagunas+macm4max2+macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "1bf85e9ae51148fbbb565a8073903bd44de6b5a8",
-      "date": "2026-09-10T22:08:56+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: en 批次 3 篇（unified dispatcher, worker=lagunas+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "65f01e2d1cab116aa10b0877529c30ce0cb3f4d6",
-      "date": "2026-09-10T21:39:21+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: de 批次 8 篇（unified dispatcher, worker=lagunas+macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "3c3db8462163acc402348b4e2ba82d92c91d5446",
-      "date": "2026-09-10T20:31:41+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: vi 批次 4 篇（unified dispatcher, worker=lagunas+macm4max1）",
-      "articles": []
-    },
-    {
-      "hash": "4db7e3f391ebdfd9bbb5795de0975beaf95cca44",
-      "date": "2026-09-10T20:24:37+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "f42f9c3197c2147d1c35dc165b50715509008a37",
-      "date": "2026-09-10T20:24:18+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=nemo+nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "c7430287930dc4af9bd3425ae0b126ce2cdeacd8",
-      "date": "2026-09-10T20:23:02+08:00",
-      "author": "Taiwan.md Semiont",
-      "message": "🧬 [semiont] babel: id 批次 6 篇（unified dispatcher, worker=lagunas+macm4max3+nemo）",
-      "articles": []
-    },
-    {
-      "hash": "38b41ac3255ca18c6bc796e4852d1653552f22d5",
-      "date": "2026-09-10T20:20:28+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 3 篇（unified dispatcher, worker=nemo+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "bbe2b18ca42ceabe4dc9a7ce7aa129f1cbec1291",
-      "date": "2026-09-10T19:35:30+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "c95878de82701c94752d3a49ac0e240f2ba82086",
-      "date": "2026-09-10T19:22:59+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 3 篇（unified dispatcher, worker=macm4max）",
       "articles": []
     }
   ]

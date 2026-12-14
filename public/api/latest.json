@@ -1,8 +1,35 @@
 {
-  "_generated": "2026-12-13T22:06:09.261Z",
+  "_generated": "2026-12-14T22:06:01.141Z",
   "perLang": 30,
   "byLang": {
     "zh-TW": [
+      {
+        "title": "拉美島事件：洞口被封住八天，一千人的島被公司清空",
+        "desc": "1636年4月26日，荷蘭東印度公司與新港社、放索社聯軍在今小琉球找到拉美島人躲藏的大洞窟，封住洞口以煙燻逼出，5月4日洞內發現約二、三百具屍體，323人被送往大員。這座島原有約一千名南島語族居民，1645年最後十餘人也被捕走，島嶼被出租給漢人開墾，原住民族從自己的島上消失，只留下烏鬼洞的傳說。",
+        "category": "history",
+        "href": "/history/%E6%8B%89%E7%BE%8E%E5%B3%B6%E4%BA%8B%E4%BB%B6",
+        "date": "2026-12-14T08:48:45+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/lamey-wugui-cave-stele-2025.webp"
+      },
+      {
+        "title": "刑法一百條：陰謀二字關了台灣四十年，強暴脅迫四字才把言論放出來",
+        "desc": "1935年公布的刑法第100條，把預備或陰謀犯內亂罪寫進條文，1949年後又與懲治叛亂條例的唯一死刑相連。1991年5月9日獨台會案逮捕陳正然等五人，100行動聯盟隨後要求廢除惡法，1992年5月16日修正公布，加入以強暴或脅迫著手實行，刪除陰謀。這條法條的歷史，是台灣從思想入罪、言論叛亂，走向和平主張除罪化的一段路，也留下國家權力邊界的提醒。",
+        "category": "history",
+        "href": "/history/%E5%88%91%E6%B3%95%E4%B8%80%E7%99%BE%E6%A2%9D",
+        "date": "2026-12-14T08:48:42+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/criminal-code-article-100-legislative-yuan-2024.webp"
+      },
+      {
+        "title": "基隆市：離台北最近的港口，最被台北看不見",
+        "desc": "凌晨四點的崁仔頂魚市還在拍賣聲裡。糶手用閩南語喊價，幾秒鐘內一籃魚從花蓮、宜蘭、八斗子的漁船上換到台北東區的日本料理店。1626 年西班牙人在和平島插下旗子，1875 年沈葆楨把「雞籠」改成「基地昌隆」，1984 年這裡是世界第七大貨櫃港。然後三件事同時發生：高雄港超越、桃機啟用、礦業圈崩解。今天 36 萬人住這裡，39% 通勤到台北上班。台北看見的是衰退，海洋看見的是一座從沒離開過位置的港口。",
+        "category": "geography",
+        "href": "/geography/%E5%9F%BA%E9%9A%86%E5%B8%82",
+        "date": "2026-12-14T08:44:36+08:00",
+        "readingTime": 14,
+        "image": "/article-images/geography/keelung-hero.webp"
+      },
       {
         "title": "西門町：日本人 1896 蓋的娛樂街，130 年後還是台北最年輕的街",
         "desc": "1908 年 12 月，近藤十郎設計的西門紅樓開市，八卦堂 + 十字樓兩棟磚造市場是日本帝國送給台北的「淺草」。三十年後日本人走了，1961 年中華商場八棟順著縱貫鐵路長出來，1992 年連同鐵路一起被拆。1999 年徒步區劃定，板南線通車，西門町變成台北少年的露天客廳。從清領城外、日治娛樂特區、戰後電影街、戒嚴期 MTV、解嚴後嘻哈滑板、到 2026 年的 Cosplay 跟同志酒吧 — 同一個八卦堂下面，已經換了五代少年。",
@@ -31,6 +58,15 @@
         "image": "/article-images/art/street-graffiti-hero-2021.webp"
       },
       {
+        "title": "新臺幣：四萬換一元之後，直到 2000 年才成為國幣",
+        "desc": "1949 年 6 月 15 日，四萬張舊臺幣換成一元新臺幣。這張每天買早餐的鈔票，卻直到 2000 年才在法規上成為中華民國貨幣。它走過惡性通膨、金門限地鈔券與中央銀行接管，也把山林、總統府和一條島嶼的記憶放進錢包。新臺幣的歷史，是一場危機如何慢慢變成日常信任。",
+        "category": "economy",
+        "href": "/economy/%E6%96%B0%E5%8F%B0%E5%B9%A3",
+        "date": "2026-12-14T01:01:39+08:00",
+        "readingTime": 8,
+        "image": "/article-images/economy/central-bank-roc-main-building-2023.webp"
+      },
+      {
         "title": "羅漢腳：無田無妻睡在廟口，清代台灣把單身漢寫成治安問題",
         "desc": "1762年台南赤崁竹枝詞第一次寫下羅漢腳，1767年官府立碑嚴禁，1833年陳盛韶在問俗錄說大市不下數百人、小市村不下數十人。渡台禁令讓清初移民多為單身男性，1811年全台漢人約194萬，性別失衡與無田產把一群人推向廟口與路邊。他們挑擔、開墾、扛轎，也被官府寫成械鬥與民變的源頭，成為移民社會最難安放的一群人。",
         "category": "history",
@@ -47,6 +83,69 @@
         "date": "2026-12-14T00:57:23+08:00",
         "readingTime": 18,
         "image": "/article-images/history/375-rent-reduction-martial-law-1949.webp"
+      },
+      {
+        "title": "連戰：西安出生的台南子弟，兩度站在總統府門外又走進人民大會堂",
+        "desc": "1936年8月27日連戰生於西安，祖父連橫寫《台灣通史》，父親連震東曾任內政部長。他1993年任行政院長，1996年成為首位民選副總統，2000年總統大選只得292萬5513票居第三，2004年連宋配以2萬9518票之差落敗。2005年他以國民黨主席身分在北京與胡錦濤會面，建立國共定期溝通平台，兩岸評價至今分歧。他也是連勝文之父，連家四代都在台灣政治留名，支持者稱他破冰，批評者稱他繞過政府。",
+        "category": "people",
+        "href": "/people/%E9%80%A3%E6%88%B0",
+        "date": "2026-12-14T00:47:26+08:00",
+        "readingTime": 16,
+        "image": "/article-images/people/lien-chan-premier.webp"
+      },
+      {
+        "title": "宋楚瑜：唯一的民選省長，五次站在總統府門外",
+        "desc": "1994年12月3日，宋楚瑜以472萬6012票、56.22%當選台灣省長，成為台灣史上第一位也是唯一一位民選省長。四年後精省凍結省長選舉，他與李登輝決裂，1999年被國民黨開除黨籍，2000年以466萬4972票居第二，隨後創立親民黨。他從戒嚴時期新聞局長走到地方首長，再五度參與總統選舉都未勝出，評價始終兩極，支持者記得勤走鄉鎮的省長，批評者記得查禁雜誌的新聞局長。",
+        "category": "people",
+        "href": "/people/%E5%AE%8B%E6%A5%9A%E7%91%9C",
+        "date": "2026-12-14T00:47:20+08:00",
+        "readingTime": 16,
+        "image": "/article-images/people/song-chu-yu-2016.webp"
+      },
+      {
+        "title": "巴克禮：提著燈籠出小南門的人，把台語印成報紙與聖經",
+        "desc": "1895年10月20日晚，巴克禮與宋忠堅帶著21人與府城仕紳一百多人簽署的請願書出小南門，提著燈籠摸黑走向二層行溪對岸的日軍營地，隔天清晨日軍和平進入台南府城。他1849年生於格拉斯哥，1875年抵達打狗，在台灣住了60年，1876年創辦台南神學院，1885年印出台灣第一份報紙，晚年以84歲高齡完成白話字舊約聖經，1935年病逝台南。",
+        "category": "people",
+        "href": "/people/%E5%B7%B4%E5%85%8B%E7%A6%AE",
+        "date": "2026-12-14T00:47:14+08:00",
+        "readingTime": 16,
+        "image": "/article-images/people/thomas-barclay-portrait.webp"
+      },
+      {
+        "title": "開港通商：條約只寫兩口，四個港口把茶糖樟腦送進世界市場",
+        "desc": "1858年天津條約寫進台灣的其實只有台灣府與淡水兩口，1860年北京條約後換約落實，雞籠與打狗再以子口變外口，1862至1865年間四港先後開關徵稅。洋行、海關稅務司、買辦與郊商在港邊重新分工，1868至1895年茶、糖、樟腦合計占出口總值約94%，鴉片卻長期占進口大宗。開港讓台灣物產第一次有了世界價格，也把內山樟樹與原住民族的土地推向衝突前線。",
+        "category": "history",
+        "href": "/history/%E9%96%8B%E6%B8%AF%E9%80%9A%E5%95%86",
+        "date": "2026-12-14T00:46:46+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/tamsui-customs-wharf-2022.webp"
+      },
+      {
+        "title": "苗栗事件：五處起事還沒點火，臨時法庭先把名冊審完",
+        "desc": "1912年11月羅福星在苗栗組織同盟會台灣支部，串聯南投陳阿榮、大湖張火爐、關廟李阿齊與東勢角賴來，1913年9月大湖支廳37支槍失竊後組織逐一被破獲。1914年3月3日羅福星等人在台北被絞死，死刑人數有6人與20人兩種口徑，舊書甚至寫221人。起事大多未發，殖民政府卻在苗栗開臨時法庭集中審判，這場審判本身成了事件的名字。",
+        "category": "history",
+        "href": "/history/%E8%8B%97%E6%A0%97%E4%BA%8B%E4%BB%B6",
+        "date": "2026-12-14T00:46:18+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/miaoli-incident-dahu-river-2021.webp"
+      },
+      {
+        "title": "加禮宛事件：兩族埋石結盟鏖戰三個月，名字在阿美族部落裡藏了129年",
+        "desc": "1878年6月，奇萊平原的噶瑪蘭族加禮宛諸社截下清兵請糧文書，撒奇萊雅族達固湖灣隨後加入戰局，兩族與清軍鏖戰約三個月。9月清軍火攻達固湖灣、焚毀加禮宛大社，頭目古穆・巴力克夫婦被處死，餘眾被勒遷離散。噶瑪蘭族2002年復名，撒奇萊雅族隱身阿美族部落129年，2007年才重新成為官方認定的原住民族。",
+        "category": "history",
+        "href": "/history/%E5%8A%A0%E7%A6%AE%E5%AE%9B%E4%BA%8B%E4%BB%B6",
+        "date": "2026-12-14T00:45:30+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/kaliawan-plain-hualien.webp"
+      },
+      {
+        "title": "鄭用錫：1823 年考上進士的人，回家蓋學宮、築城牆、勸械鬥停火",
+        "desc": "1823 年，淡水廳竹塹的鄭用錫在北京殿試列三甲第 109 名，成為首位以臺字號保障名額取中的本土籍進士。他 1788 年生於後龍，1837 年辭官返鄉，建進士第與北郭園，主明志書院講席，1853 年漳泉械鬥蔓延時親赴各莊排解，寫下〈勸和論〉。他 1858 年逝世，兩年後淡水才開港，他的一生停在開港前的台灣，功名最後換成學宮、城牆、書院與一篇文章。",
+        "category": "people",
+        "href": "/people/%E9%84%AD%E7%94%A8%E9%8C%AB",
+        "date": "2026-12-14T00:45:23+08:00",
+        "readingTime": 16,
+        "image": "/article-images/people/zheng-yongxi-yingxi-gate-2005.webp"
       },
       {
         "title": "馬英九：哈佛法律博士進蔣經國辦公室當英文翻譯，做了八年以「清廉」形象立足的總統，留下兩岸、太陽花跟 22K",
@@ -173,114 +272,60 @@
         "date": "2026-12-14T00:26:13+08:00",
         "readingTime": 16,
         "image": "/article-images/people/chen-yi-surrender-ceremony-1945.webp"
-      },
+      }
+    ],
+    "en": [
       {
-        "title": "彭明敏：聯合國顧問寫下自救宣言，假護照把他送出監視的台北",
-        "desc": "1970年1月3日，被情治人員二十四小時監視的彭明敏蓄鬚易容，持貼上自己照片的日本護照從松山機場離境，隔天抵達斯德哥爾摩。他1923年生於大甲，1954年取得巴黎大學法學博士，38歲出任台大政治系主任兼聯合國代表團顧問。1964年他與謝聰敏、魏廷朝起草自救宣言，判刑8年後軟禁，流亡22年，1996年成為民進黨首位總統候選人。他一生只問一個問題：台灣人能不能自己決定台灣的命運。",
-        "category": "people",
-        "href": "/people/%E5%BD%AD%E6%98%8E%E6%95%8F",
-        "date": "2026-12-14T00:26:11+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/peng-ming-min-book-signing-2017.webp"
-      },
-      {
-        "title": "鄭克塽：十二歲被推上延平王位，兩年後剃髮降清結束東寧",
-        "desc": "1681年3月，鄭經病逝兩天後，監國鄭克臧被殺，虛歲十二的鄭克塽被岳父馮錫範擁立為延平王。1683年澎湖海戰劉國軒大敗，朝廷兩奉降表，鄭克塽剃髮易服，東寧二十一年政權結束，他遷居北京受封公爵，1707年病逝。亡國責任落在一個少年身上，權力卻從來不在他手裡，朝政由殺兄的岳父馮錫範與敗將劉國軒分掌，十三歲的他幾乎沒有留下發言紀錄。",
-        "category": "history",
-        "href": "/history/%E9%84%AD%E5%85%8B%E5%A1%BD",
-        "date": "2026-12-14T00:26:07+08:00",
-        "readingTime": 15,
-        "image": "/article-images/history/zheng-keshuang-portrait.webp"
-      },
-      {
-        "title": "臺灣建省：法國軍艦逼出一個省，省城蓋到一半巡撫先走了",
-        "desc": "1885年10月12日，清廷下詔改福建巡撫為臺灣巡撫，臺灣從福建的一個道升格為福建臺灣省，劉銘傳出任首任巡撫。六年之間，鐵路、電報、郵政、清賦與撫墾同時上路，田賦帳面增為原額的三倍多，福建每年協餉四十四萬兩。1888年彰化清丈激出施九緞事件，1891年劉銘傳去職，橋孜圖省城停工。這個省只活了十年，1895年割讓日本，未完成的省城留下一座北門樓與考棚。",
-        "category": "history",
-        "href": "/history/%E8%87%BA%E7%81%A3%E5%BB%BA%E7%9C%81",
-        "date": "2026-12-14T00:26:05+08:00",
-        "readingTime": 16,
-        "image": "/article-images/history/taiwan-province-wangyue-pavilion.webp"
-      },
-      {
-        "title": "萬年國會：1947年選出的一票，投到1991年才放下",
-        "desc": "1947年11月，國民大會代表選舉在中國各地投票，2961人當選，任期六年，台灣省也選出19名代表。1949年政府遷台後改選凍結，1954年釋字第31號讓第一屆代表繼續行使職權，1972年增額選舉只補新血不換舊人。這批代表從1948年起行使職權43年，選出八任總統，直到1990年野百合學運與釋字第261號定下期限，1991年12月31日全數退職，國會才第一次全面改選。",
-        "category": "politics",
-        "href": "/politics/%E8%90%AC%E5%B9%B4%E5%9C%8B%E6%9C%83",
-        "date": "2026-12-14T00:10:32+08:00",
-        "readingTime": 15,
-        "image": "/article-images/politics/eternal-parliament-wild-lily-1990.webp"
-      },
-      {
-        "title": "政黨輪替：選票三次把總統府換了主人，交接桌卻一張比一張安靜",
-        "desc": "2000 年 3 月 18 日，陳水扁以 39.30% 得票、4,977,697 票當選，國民黨在台灣執政 55 年後首度交出政權，他卻要在立法院 70 席的少數下組閣。2008 年馬英九以 58.45% 勝選，政權換回國民黨並同時握有國會 81 席。2016 年蔡英文以 56.12% 當選、民進黨國會 68 席過半，卻要等四個月看守期才就職。三次交接都和平完成，難題從能不能換、輸家認不認，變成換了之後如何治理、看守政府能做多少事。",
-        "category": "politics",
-        "href": "/politics/%E6%94%BF%E9%BB%A8%E8%BC%AA%E6%9B%BF",
-        "date": "2026-12-14T00:07:22+08:00",
+        "title": "Keelung City: The Port Closest to Taipei, the One Taipei Sees Least",
+        "desc": "At 4 a.m., the Kanzaiteng fish market is still alive with the sound of auctions. Auctioneers chant prices in Hokkien, and within seconds a crate of fish moves from fishing boats in Hualien, Yilang, and Badouzi to a Japanese restaurant in Taipei's Eastern District. In 1626, the Spaniards planted a flag on Heping Island. In 1875, Shen Baozhen changed the name from 'Keelung' (Chicken Coop) to 'Keelung' (Base of Prosperity). In 1984, this was the world's seventh-largest container port. Then three things happened at once: Kaohsiung Port overtook it, Taoyuan Airport opened, and the mining economy collapsed. Today 360,000 people live here, and 39% commute to work in Taipei. What Taipei sees is decline. What the ocean sees is a port that has never left its position.",
+        "category": "geography",
+        "href": "/en/geography/keelung-city",
+        "date": "2026-12-14T08:44:36+08:00",
         "readingTime": 14,
-        "image": "/article-images/politics/party-alternation-presidential-office.webp"
+        "image": "/article-images/geography/keelung-hero.webp"
       },
       {
-        "title": "海溝遊戲：三個人做了六年《阿雷塔》，一場直播後試玩人數翻倍",
-        "desc": "2026 年 12 月 8 日晚上，沈伯洋在直播裡試玩一款台灣獨立遊戲，最高 14 萬人同時在線，隔天試玩人數翻倍。這款叫《阿雷塔》的遊戲沒有戰鬥，只有繩索、解謎與一座古老的大地，背後是三個人從 2020 年發想、做了六年的海溝遊戲，六年裡兼職、外包、一年去日本三次。",
+        "title": "The Development of Taiwan's Audio Industry",
+        "desc": "Many Taiwanese audio firms began as contract manufacturers. Pioneer opened a joint-venture speaker plant in 1970. Merry Electronics started with a CB radio microphone, and USHER grew from a parts shop into a brand whose Dancer-series speaker won a Best of the Best Golden Ear award from The Absolute Sound in 2005. Concraft makes acoustic components.",
         "category": "technology",
-        "href": "/technology/%E6%B5%B7%E6%BA%9D%E9%81%8A%E6%88%B2",
-        "date": "2026-12-14T00:02:37+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
-        "title": "甘為霖：蘇格蘭牧師在台南教盲人讀書，一本字典讓白話字活到今天",
-        "desc": "1871年12月10日，30歲的蘇格蘭牧師甘為霖抵達打狗，在台灣一待46年。1891年他在台南租下洪公祠開辦盲人學校，十多名學生用點字讀聖經、學算術與手工。1913年他編的《廈門音新字典》收錄約一萬五千字，成為白話字最通行的工具書。他翻譯荷蘭史料、走遍平埔聚落與澎湖，也接受日本政府勳章，宣教、教育與殖民秩序在他身上從來分不開。",
-        "category": "people",
-        "href": "/people/%E7%94%98%E7%82%BA%E9%9C%96",
-        "date": "2026-12-13T23:55:31+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/william-campbell-portrait.webp"
-      },
-      {
-        "title": "磯永吉：1912年帶著鹽水選種法來台，45年後帶著終生蓬萊米返日",
-        "desc": "1912年，25歲的磯永吉從北海道來到台灣，面對日本稻在亞熱帶長不好的難題。他與末永仁分工十四年，1926年日本型稻在台灣有了蓬萊米的名字，1929年選出台中65號。1945年政權更替他沒有離開，1957年返日時，台灣省議會決議每年寄1200公斤蓬萊米給他，直到1972年辭世。被稱為蓬萊米之父的他，真正留下的是一套讓好種子被選出來的制度。",
-        "category": "people",
-        "href": "/people/%E7%A3%AF%E6%B0%B8%E5%90%89",
-        "date": "2026-12-13T23:47:16+08:00",
-        "readingTime": 15,
-        "image": "/article-images/people/iso-eikichi-house-ntu.webp"
-      },
-      {
-        "title": "台灣年度代表字：十九年選出十九個字，十二個在喊痛",
-        "desc": "2026年12月10日，聯合報揭曉台灣年度代表字，沈伯洋推薦的「洋」以4,906票險勝「毒」的4,342票。這項票選2008年從「亂」開始，十九年來歷經盼、假、黑、疫、缺、貪、罷，推薦人先出題、民眾再投票。依本文歸類，十九個字裡負面十二個、正面只有三個。從 2008 年的「亂」到 2026 年的「洋」，一年一個字，量到的究竟是社會情緒，還是出題與投票的人，這是十九屆票選留下的問題。",
-        "category": "culture",
-        "href": "/culture/%E5%8F%B0%E7%81%A3%E5%B9%B4%E5%BA%A6%E4%BB%A3%E8%A1%A8%E5%AD%97",
-        "date": "2026-12-13T23:44:40+08:00",
-        "readingTime": 15,
-        "image": "/article-images/culture/taiwan-annual-character-calligraphy.webp"
-      },
-      {
-        "title": "台灣音響產業發展",
-        "desc": "台灣的喇叭、擴大機與電聲元件廠，很多是從替外國品牌代工起家。日本先鋒1970年來台合資設喇叭廠，台中的美律從對講機麥克風做起，USHER從賣進口零件的小店走到自有品牌，2005年以落地喇叭拿下美國音響雜誌The Absolute Sound金耳獎的Best of the Best。另一端還有康控這類做聲學元件的零件廠。",
-        "category": "technology",
-        "href": "/technology/%E5%8F%B0%E7%81%A3%E9%9F%B3%E9%9F%BF%E7%94%A2%E6%A5%AD%E7%99%BC%E5%B1%95",
-        "date": "2026-12-13T20:49:44+08:00",
+        "href": "/en/technology/taiwan-audio-industry-development",
+        "date": "2026-12-14T02:24:46+08:00",
         "readingTime": null,
         "image": ""
       },
       {
-        "title": "台灣咖啡文化：便利商店一年賣六億杯的島嶼",
-        "desc": "日治時期從雲林古坑種下的第一棵咖啡樹，一百年後長成了每五十公尺一家咖啡廳的都市風景。路易莎的門市數一度超過星巴克。阿里山咖啡打進國際賽。台灣人的咖啡，從來不只是咖啡。",
-        "category": "food",
-        "href": "/food/%E5%8F%B0%E7%81%A3%E5%92%96%E5%95%A1%E6%96%87%E5%8C%96",
-        "date": "2026-12-13T14:56:51+08:00",
-        "readingTime": 12,
-        "image": ""
-      }
-    ],
-    "en": [
+        "title": "Chiang Wei-shiu: The Healer Who Diagnosed Colonial Pathologies Through \"Clinical Lectures\"",
+        "desc": "In 1921, physician Chiang Wei-shiu published the \"Clinical Lectures,\" personifying Taiwan as an \"intellectually malnourished child of world culture\" and diagnosing its ailment as intellectual malnutrition. He founded the Taiwan Cultural Association and the first legal political party, the Taiwan People's Party, and was arrested or detained more than ten times, spending a total of 144 days in prison. He built a network of awakening between Da'an Hospital and Chunfeng Dehui Building, leaving behind the legacy: \"Compatriots must unite; unity is truly powerful.\"",
+        "category": "people",
+        "href": "/en/people/chiang-wei-shui",
+        "date": "2026-12-14T02:24:32+08:00",
+        "readingTime": 15,
+        "image": "/article-images/people/chiang-wei-shui-portrait-1922.webp"
+      },
+      {
+        "title": "Taiwanese People's Party (1927–1931): From a Founding Meeting of 62 to a Police Ban",
+        "desc": "Sixty-two people gathered in Taichung in 1927 to found Taiwan's first legal political party. Born out of a split in the Taiwan Cultural Association, it built 15 branches, helped organize a labor federation, and took the opium issue to the League of Nations. Police banned it at its fourth congress in 1931. It had no organizational ties to the party founded in 2019.",
+        "category": "history",
+        "href": "/en/history/taiwanese-peoples-party-1927",
+        "date": "2026-12-14T02:23:37+08:00",
+        "readingTime": 15,
+        "image": "/article-images/history/taiwan-peoples-party-platform-1927.webp"
+      },
+      {
+        "title": "Taiwanese Literature during Japanese Rule",
+        "desc": "The development of Taiwanese literature during Japanese rule from 1895 to 1945, from classical Chinese prose to the New Literature movement, examining cultural identity and national awakening in a colonial context.",
+        "category": "art",
+        "href": "/en/art/taiwanese-literature-during-japanese-rule",
+        "date": "2026-12-14T01:49:41+08:00",
+        "readingTime": null,
+        "image": "/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp"
+      },
       {
         "title": "Taiwan's Coffee Culture: The Island Where Convenience Stores Sell 600 Million Cups a Year",
         "desc": "The first coffee trees planted in Gukeng, Yunlin during the Japanese colonial period grew, a century later, into a cityscape with a café every fifty meters. Louisa Coffee once had more locations than Starbucks. Alishan coffee has made its way into international competitions. For Taiwanese people, coffee has never been just coffee.",
         "category": "food",
         "href": "/en/food/taiwan-coffee-culture",
-        "date": "2026-12-13T14:56:51+08:00",
+        "date": "2026-12-14T01:41:23+08:00",
         "readingTime": 12,
         "image": ""
       },
@@ -499,57 +544,66 @@
         "date": "2026-12-07T01:09:47+08:00",
         "readingTime": 8,
         "image": "/article-images/food/classic-bubble-tea-2013.webp"
-      },
-      {
-        "title": "Taiwan's MRT Development History: An Urban Evolution Written in Blood and Money",
-        "desc": "A 209-metric-ton steel beam fell from the sky, claiming 4 lives, with NT$1.64 billion in compensation; even the Taipei MRT with the highest ridership cannot cover its operating costs with fare revenue alone — the true cost behind Taiwan's MRT systems",
-        "category": "lifestyle",
-        "href": "/en/lifestyle/history-of-taiwan-mrt-development",
-        "date": "2026-12-07T01:09:47+08:00",
-        "readingTime": 15,
-        "image": ""
-      },
-      {
-        "title": "Taiwan's Future Resolution: Two Characters, \"Currently,\" Held Up for Twenty-Seven Years",
-        "desc": "In 1999, Lin Cho-shui added the two characters \"currently\" before \"Republic of China,\" which displeased the Chen faction. These two characters simultaneously soothed hardliners and middle voters, opening the door for the first peaceful transfer of power in 2000. Twenty-seven years later, Taiwan's young people take it for granted that \"Taiwan has always been independent,\" unaware that this common sense comes from a document full of ambiguity.",
-        "category": "history",
-        "href": "/en/history/resolution-on-taiwans-future",
-        "date": "2026-12-06T02:50:48+08:00",
-        "readingTime": 10,
-        "image": "/article-images/history/lin-cho-shui-voa-2012.webp"
-      },
-      {
-        "title": "Golden Horse Awards: From Mandarin-only Films to Nationality-neutral, Keeping the Doors Open Even When Local Films Lose",
-        "desc": "In 1963, Hong Kong actress Ling Bo, famous for her cross-dressing role in Liang Shanbo, came to Taipei to receive an award. The judges couldn't decide between Best Actor and Best Actress, so they created a special award instead. This award, which in 1962 only accepted Mandarin films to \"align with national policy,\" has gradually loosened its eligibility criteria year after year: Mainland Chinese films were included in 1996, and since 2007, films not primarily in Chinese can also be nominated. Consequently, Taiwanese films often lose Best Feature Film at their own home awards, yet the doors have never been closed again; for the 63rd edition in 2026, Best Feature Film was awarded to the Hong Kong film \"The Good, the Bad, and the Ugly\".",
-        "category": "art",
-        "href": "/en/art/golden-horse-awards",
-        "date": "2026-12-05T15:05:00+08:00",
-        "readingTime": null,
-        "image": "/article-images/art/golden-horse-a-foggy-tale-best-film-2025.webp"
-      },
-      {
-        "title": "CHTHONIC: The Band Singing Taiwan's History into Black Metal",
-        "desc": "Formed in Taipei in 1995, they were described by the Taipei Times as Taiwan's first black metal band. Centering on black metal, the _erhu_, Taiwanese, mythology, and narratives of the deceased, they brought Lin-tou Jie, the Wushe Incident, the [228 Incident](/en/history/228-incident/), the Takasago Volunteers, the White Terror, and issues of Taiwan's sovereignty to the international metal stage. In 2003, they won Best Band at the 14th Golden Melody Awards with \"Eternal Doom.\" They are not merely a backdrop for vocalist Freddy Lim's political career, but a complete creative entity sustained by members such as Doris, Jesse, Dani, and CJ.",
-        "category": "music",
-        "href": "/en/music/chthonic",
-        "date": "2026-12-05T14:43:10+08:00",
-        "readingTime": null,
-        "image": "/article-images/music/chthonic-wacken-2019.webp"
-      },
-      {
-        "title": "What Zoos are in Taiwan: The Oldest isn't in Wuzhi, and the Largest is More Than Just a Zoo",
-        "desc": "From Yuan Zai to overnight stays at the Aquarium, Taiwan's zoos are not just a list of family attractions, but an island-wide route where urban life, tourism, and marine education grow together.",
-        "category": "society",
-        "href": "/en/society/taiwan-zoos",
-        "date": "2026-12-05T00:45:15+08:00",
-        "readingTime": 8,
-        "image": ""
       }
     ],
     "ja": [
       {
-        "title": "台湾のコーヒー文化：コンビニが年6億杯を売る島",
-        "desc": "日本統治時代に雲林・古坑に植えられた最初のコーヒーの木が、100年後には50メートルごとにカフェが立ち並ぶ都市風景を生み出した。ルイーザ（路易莎）は一時、店舗数でスターバックスを上回り、阿里山コーヒーは国際競技に名を刻む。台湾人のコーヒーは、単なる飲み物ではない。",
+        "title": "基隆市：台北から最も近い港、しかし台北から最も見えない存在",
+        "desc": "凌晨四時の崁仔頂魚市はまだ競りの声の中にあります。仲買人が台湾語で値を叫び、数秒のうちに一籠の魚が花蓮、宜蘭、八斗子の漁船から台北東区の日本料理店へと渡ります。1626年、スペイン人が和平島に旗を立て、1875年、沈葆楨が「雞籠」を「基地昌隆」と改め、1984年にはここが世界第7位のコンテナ港となりました。そして3つのことが同時に起きました：高雄港に追い抜かれ、桃園空港が開港し、鉱業圏が崩壊したのです。今日、36万人がここに暮らし、39%が台北へ通勤しています。台北が見ているのは衰退ですが、海が見ているのは、かつて一度もその場所を離れたことのない港です。",
+        "category": "geography",
+        "href": "/ja/geography/keelung-city",
+        "date": "2026-12-14T15:10:22+08:00",
+        "readingTime": 14,
+        "image": "/article-images/geography/keelung-hero.webp"
+      },
+      {
+        "title": "呉哲宇（Che-Yu Wu）：ピンボール台からヴェネツィアの白壁へ、0と1で魂に迫る時計職人",
+        "desc": "自称「古い時計職人」のニューメディアアーティスト。1995年、台北生まれ。陽明交通大学電機工学科卒業、ニューヨーク大学統合デジタルメディア修士。2021年、Art Blocksに参加した最初の台湾人アーティストの一人となり、26歳で資産が1億ニュー台湾ドルを超え『遠見』の表紙を飾る。2022年、FTXの崩壊で一夜にして資産がゼロになり、「実はあの出来事が起きてよかったと思っている」と語った。2023年、台北101で『万物公式』個展を開催。2024年、『魂の魚』を第60回ヴェネツィア・ビエンナーレのPersonal Structures部門に出展。2026年、オープンソース知識ベースTaiwan.mdを立ち上げ、AI時代の台湾の知識主権のためにSSOTを残した。",
+        "category": "people",
+        "href": "/ja/people/che-yu-wu",
+        "date": "2026-12-14T01:25:01+08:00",
+        "readingTime": 16,
+        "image": ""
+      },
+      {
+        "title": "Hello Nico：8年の沈黙の後、「舞台が恋しい」",
+        "desc": "2013年に台北で結成された4人組のインディーズバンドは、2014年に「花」でStreetVoiceの年間チャンピオンを獲得し、累計12万回以上の再生を記録。2015年にはファーストアルバム『熟悉的荒涼』が第27回金曲賞最優秀新人賞にノミネートされ、2017年にはSXSWのステージに出演した。「抑圧と自溺」をテーマにしたドリームポップのボーカルスタイルで知られるが、2016年以降約8年間沈黙。ボーカルの詹宇庭が創作への疲れと自身の声への疑いを吐露し、自己を励ましながら歌との健全な関係を再構築。2024年9月、EP『Plan B：もし戻ってきたら、一緒に海を見よう』を携えて再出発を果たした。",
+        "category": "people",
+        "href": "/ja/people/hello-nico-band",
+        "date": "2026-12-14T01:25:01+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "タイ・ツーインイン",
+        "desc": "台湾初のバドミントン世界ランキング1位。1994年、高雄市前鎮区に生まれる。7歳でラケットを握り、12歳で台湾史上最年少のバドミントンA級選手となった。2016年に初めて世界ランク1位に登り詰め、2022年には世界ランク1位の保持期間が累計214週に達し、女子シングルス史上最長記録を樹立した。キャリアを通じて世界ツアーで32回の優勝、全英オープンで3度の優勝を果たしている。2021年の東京オリンピックでは銀メダルを獲得。多彩なプレーと73%を超える勝率により、国際的なバドミントン界における台湾の地位を再定義した選手です。",
+        "category": "people",
+        "href": "/ja/people/tai-tzu-ying",
+        "date": "2026-12-14T01:25:01+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "台湾の流浪動物文化：『十二夜』から石虎の死まで、動保と野保のトロッコ問題",
+        "desc": "2013年『十二夜』が全島を泣かせ、2017年2月台湾が東アジア初の零殺処分国家に。8年後の2023年5月11日夕方6時、一匹の子石虎が遊蕩猫の牙の下で死ぬ。農業部2022年調査で全国遊蕩犬15万9697匹、台湾石虎保育協会の自動撮影カメラで石虎活動点の91%に犬が出現。動保と野保は対立ではなく、この島にまだ数百万匹の引き取り手のいない命があるという事実。この記事はどちらの側にも立たず、まだ答えの出ていない問いを語る。",
+        "category": "society",
+        "href": "/ja/society/stray-animal-culture",
+        "date": "2026-12-14T01:25:01+08:00",
+        "readingTime": 22,
+        "image": "/article-images/society/leopard-cat-specimen-2026.webp"
+      },
+      {
+        "title": "中国身分証への切り替え：福建での戸籍取得の勧誘、『台湾海峡両岸人民関係条例』、そして台湾身分が抹消された132人",
+        "desc": "2024年12月、八炯（パーチン）と陳柏源（チン・ボーユエン）のドキュメンタリーが、勧誘者の「台湾人が中国身分証を取得しても台湾の証明書を保持でき、現地銀行から融資を受けられる」との発言を捉えた。2026年12月、代行業者グループに約2年間潜入捜査したと自称するメイクアップアーティストの施芊妘（スー・チエンユー）が、申請人は約束手形に署名させられ、融資額の7割が手数料として徴収されると証言し、事件は現在捜査中である。大陸委員会が発表したところでは、2025年以降、中国居民身分証、定居証、または一次有効中国パスポートを保持していたとして、132人の台湾身分が抹消されている。",
+        "category": "society",
+        "href": "/ja/society/taiwanese-chinese-id-cards",
+        "date": "2026-12-14T01:25:01+08:00",
+        "readingTime": 14,
+        "image": ""
+      },
+      {
+        "title": "台湾のコーヒー文化：コンビニが年間6億杯を売る島",
+        "desc": "日本統治時代に雲林古坑で植えられた最初のコーヒーの木が、100年後には50メートルごとにカフェがある都市の風景へと成長しました。ルイサの店舗数が一時スターバックスを超えました。阿里山コーヒーが国際大会で入賞しました。台湾人のコーヒーは、決して単なるコーヒーではありません。",
         "category": "food",
         "href": "/ja/food/taiwan-coffee-culture",
         "date": "2026-12-13T14:56:51+08:00",
@@ -762,63 +816,63 @@
         "date": "2026-12-12T11:25:35+08:00",
         "readingTime": 12,
         "image": ""
-      },
-      {
-        "title": "許美華：反紫光から大規模罷免へ、ある匿名の市民コードネームの10年",
-        "desc": "意図的に匿名化された市民としてのコードネームであり、本名ではありません。2015年、彼女は「四騎士」の一人として、また自らを「掃地僧」と称して、中国紫光による台湾半導体封測大手3社への合計NT$9,000億規模の買収案を阻止する手助けをしました。2025年の大規模罷免においては「課金センター」へと変貌し、ファンから直接送金を受けてLED宣伝車を製作するなど、自身は一銭も手にすることなく2,000万台湾ドル以上を動かしました。31対0という全敗の結果に対し、彼女はこれを「最も成功した失敗の行動」と呼びます。その10年の軌跡には、テクノロジーの防衛線から民主主義の動員へと向かう台湾市民社会のスペクトラムが凝縮されています。",
-        "category": "people",
-        "href": "/ja/people/hsu-mei-hua-financial-commentator",
-        "date": "2026-12-12T01:22:45+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "笠詩社：日本語を忘れることを余儀なくされた人々が支えた、台湾で最も長寿な中国語詩刊",
-        "desc": "1958年、ある36歳の台籍日本兵が「桓夫」という筆名で戦後初の中国語詩を発表しました。それは彼が日本語での執筆を止めてから11年後のことでした。その6年後、彼は他の11人と共に台湾中部の居間で、この世代の失語体験を「笠」という詩社へと昇華させました。60年間休刊することなく、本土の詩学を辺境から中学校の教科書へと書き入れてきました。",
-        "category": "art",
-        "href": "/ja/art/li-poetry-society",
-        "date": "2026-12-12T01:22:15+08:00",
-        "readingTime": null,
-        "image": "/article-images/art/li-poetry-wu-sheng-2016.webp"
-      },
-      {
-        "title": "台湾の当代美術",
-        "desc": "北美館からベネチア双年展台湾館まで、台湾の当代美術がグローバルステージで占める独自の地位",
-        "category": "art",
-        "href": "/ja/art/contemporary-art",
-        "date": "2026-12-12T01:22:02+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "洪倪：芳苑の図書館から哈哈台の街角へ、3つの名前が共有する一本のペン",
-        "desc": "「ジェニー」として哈哈台で番組企画や街頭インタビューを行い、「洪倪」として母親のこと、北漂（台北への移住）生活、そしてパン職人の修行時代をエッセイに綴る——1996年彰化県芳苑生まれ。世新大学公共広報学科を卒業後、数年間テレビ番組の制作に携わったのち、インターネット映像の世界へ転身しました。エッセイ「西瓜甜不甜」で林栄三文学賞の小品文部門を受賞し、7年の歳月をかけて準備した「麵包超人」では散文部門の佳作に選ばれました。小学校時代の誤字からついたあだ名「洪媽倪」も、初の散文集『賣瓜的人』の中に記されています。",
-        "category": "people",
-        "href": "/ja/people/hung-chieh-ni",
-        "date": "2026-12-11T23:16:43+08:00",
-        "readingTime": 10,
-        "image": "/article-images/people/watermelons-still-life.webp"
-      },
-      {
-        "title": "賴聲川：表演ワークショップと烏鎮演劇祭の両岸劇場架橋者",
-        "desc": "賴聲川 1954/10/25 アメリカ・ワシントンD.C.にて出生。父・頼家球は外交官。UC Berkeley 演劇芸術博士（1983年取得）。1984年、妻・丁乃竺、李立群、李国修らとともに表演工作坊を共同設立。1986年『暗恋桃花源』初演、1992年映画化（林青霞主演）。2007年第11回国家文芸賞受賞（二度受賞）。2013年5月、陳向宏、黄磊、孟京輝とともに烏鎮演劇祭を共同設立。両岸で最も影響力のある華語演劇祭の一つ。2015年上海上劇場開館。BBCにより「現代最も優れた中国語劇作家」と評される。",
-        "category": "people",
-        "href": "/ja/people/stan-lai-theater-innovation-master",
-        "date": "2026-12-11T23:16:43+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "台湾地図の読み方：サツマイモから衛星までの四百年",
-        "desc": "1554年、一人のポルトガル製図師が八枚の羊皮紙に「I. Fremosa」と呼ばれる曖昧な島を描いた。彼は一度もその島に足を踏み入れていない。470年後、Google Mapsに表示される台湾の形は、あなたがどの国にいるかによって変わる。これは技術の問題ではなく、政治の問題である。",
-        "category": "geography",
-        "href": "/ja/geography/how-to-read-the-taiwan-map",
-        "date": "2026-12-11T23:08:18+08:00",
-        "readingTime": 10,
-        "image": ""
       }
     ],
     "ko": [
+      {
+        "title": "지룽시: 타이베이에서 가장 가까운 항구이자, 타이베이가 가장 보지 못하는 곳",
+        "desc": "새벽 4시의 칸자이딩 어시장에는 여전히 경매 소리가 울려 퍼진다. 중개인이 민남어를 사용해 가격을 부르면, 단 몇 초 만에 생선 한 바구니가 화롄, 이란, 파두즈의 어선에서 타이베이 동구의 일식집으로 옮겨간다. 1626년 스페인 사람들이 허핑다오에 깃발을 꽂았고, 1875년 선바오전이 '지룽(雞籠)'을 '기지창롱(基地昌隆)'으로 고쳤으며, 1984년 이곳은 세계 제7대 컨테이너 항구가 되었다. 그 후 세 가지 사건이 동시에 일어났다. 가오슝항의 추월, 타오위안 공항 개항, 그리고 광업권의 붕괴다. 오늘날 36만 명이 이곳에 거주하며, 39%가 타이베이로 출퇴근한다. 타이베이가 보는 것은 쇠퇴이지만, 바다가 보는 것은 한 번도 자리를 떠난 적 없는 항구이다.",
+        "category": "geography",
+        "href": "/ko/geography/keelung-city",
+        "date": "2026-12-14T15:04:13+08:00",
+        "readingTime": 14,
+        "image": "/article-images/geography/keelung-hero.webp"
+      },
+      {
+        "title": "제비: 1,000원 지폐 뒷면의 왕, 더 쉽게 만날수록 한 발 물러서야 하는 이유",
+        "desc": "1906년, 고필로는 쯔우족의 머리 장식에서 검은색과 흰색의 두 깃털을 발견해 제비를 확인했다. 이후 1,000원 지폐에 등재되어 대만 고산에서 가장 잘 알려진 고유종 조류가 되었다. 그러나 2024년 조류 적색목록의 '위기 없음' 평가는 법률상의 귀중 희귀 보호동물 지위와 모순되지 않는다. 대설산과 타타카가에서 진정으로 연습해야 할 것은, 그와 마주쳤을 때 한 발 물러서는 것이다.",
+        "category": "nature",
+        "href": "/ko/nature/mikado-pheasant",
+        "date": "2026-12-14T01:21:40+08:00",
+        "readingTime": 9,
+        "image": "/article-images/nature/mikado-pheasant-male-taiwan.webp"
+      },
+      {
+        "title": "타이완 섬의 자연사: 섬과 세계의 생명 대화",
+        "desc": "빙하 시대의 육교 이주부터 남방어족의 쿼시(구수) 유전자까지, 타이완은 생물의 피난처일 뿐만 아니라 진화의 교차로입니다. 자연학자의 시선을 통해 이 섬이 세계와 어떻게 생명 대화를 나누는지 재발견합니다.",
+        "category": "nature",
+        "href": "/ko/nature/taiwan-island-natural-history",
+        "date": "2026-12-14T01:21:40+08:00",
+        "readingTime": 8,
+        "image": "/article-images/nature/formosan-landlocked-salmon-cijiawan-2018.webp"
+      },
+      {
+        "title": "천원위: 씨앗 하나가 어떻게 대만 농업의 외교관이 되었나",
+        "desc": "대만 채소 잡종 육종의 선구자. 1925년 타이난 융캉의 농가에서 태어나 펑산 열대 원예 시험소에서 활동을 시작했다. 1962년 대만 최초의 씨 없는 수박인 '펑산 1호'를 육성했으며, 직접 윈린 얼룬으로 내려가 황폐한 모래밭에서 수박을 재배하는 법을 농민들에게 가르쳤다. 1968년 농우종묘를 설립하여 '먼저 농민이 돈을 벌게 한다'는 신념 아래 종묘와 기술을 해외로 전파했으며, 미얀마에는 농민 병원을 세웠다. 2012년 88세의 나이로 별세한 후 그의 생애는 국사에 기록되었으며, '씨앗 하나, 책임 하나'라는 약속을 남겼다.",
+        "category": "people",
+        "href": "/ko/people/chen-wen-yu-plant-breeder",
+        "date": "2026-12-14T01:21:40+08:00",
+        "readingTime": 8,
+        "image": "/article-images/people/chen-wen-yu-1.webp"
+      },
+      {
+        "title": "백치공주: 모자이크에서 프로듀서까지, 웃음이 그녀의 전부는 아니다",
+        "desc": "대만 예술대학교 방송텔레비전학과 출신의 성우 크리에이터로, 대학 시절의 성우 과제와 패러디 더빙 및 모자이크 영상으로 시작하여 저작권 제한으로 인해 오리지널 프로그램으로 방향을 전환하며 차근차근 카메라 앞으로 나아갔다. 기획부터 촬영, 편집까지 혼자서 도맡아 하던 그녀는 이후 팀을 구성해 지식 예능 프로그램 《다리다지(多理多知)》를 제작하고, 사즈다오에 카페를 오픈하며 영화 출연까지 영역을 넓혔다. 그녀는 '바보 같은 모습'과 전문성 사이에서 자신이 오랫동안 지속할 수 있는 위치를 끊임없이 찾고 있다.",
+        "category": "people",
+        "href": "/ko/people/idiot-princess-youtuber",
+        "date": "2026-12-14T01:21:40+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "전주와 변전반: 타이완이 현대 생활을 거리 모퉁이에 걸어두고 지역 기억을 그린다",
+        "desc": "1905년 수력 발전부터 현재의 지하화와 벽화 변전반까지, 전력 설비가 어떻게 도시 기반시설이자 재해 위험이며 지역 정체성이 되는지",
+        "category": "lifestyle",
+        "href": "/ko/lifestyle/utility-poles-and-transformer-boxes",
+        "date": "2026-12-14T01:21:40+08:00",
+        "readingTime": 13,
+        "image": ""
+      },
       {
         "title": "타이완 커피 문화: 편의점에서 연간 6억 잔이 팔리는 섬",
         "desc": "일제강점기 윈린(雲林) 구핑(古坑)에 심은 첫 번째 커피나무로부터 100년 후, 50미터마다 한 잔의 커피숍이 늘어선 도시 풍경이 되었다. 루이사(路易莎) 커피는 한때 매장 수에서 스타벅스를 추월했다. 알리산(阿里山) 커피는 국제 대회에 진출했다. 타이완 사람들의 커피는 결코 커피에 그치지 않는다.",
@@ -1034,63 +1088,18 @@
         "date": "2026-12-12T11:33:11+08:00",
         "readingTime": 13,
         "image": "/article-images/economy/stan-shih-2014.webp"
-      },
-      {
-        "title": "이란현: 두 번의 선택으로 운명을 결정짓고, 란양평원은 다시 돌아오지 않았다",
-        "desc": "1987년 12월 13일, 천딩난이 화시 스튜디오에서 왕융칭을 상대하며 육경(六輕)을 란양평원 밖으로 막아냈다. 19년 후인 2006년 6월 16일, 설산터널이 개통되면서 타이베이에서 이란까지의 이동 시간이 2시간에서 40분으로 단축되었다. 이후 10년 동안 이 곡창지대에 6,137동의 농가가 건설되었고, 평방미터당 토지 가격은 4,000위안에서 20,000위안으로 뛰었다. 2023년 이란현은 전 타이완 농가 건축 허가 중 35%를 차지하는 건수를 기록했다. 한 지역이 역사적 분기점에서 두 번의 선택을 했고, 란양평원은 대가와 선물을 함께 받아들였다.",
-        "category": "geography",
-        "href": "/ko/geography/yilan-county",
-        "date": "2026-12-12T11:25:33+08:00",
-        "readingTime": 15,
-        "image": "/article-images/geography/yilan-hero.webp"
-      },
-      {
-        "title": "흑백요리사, 타이완에서: 넷플릭스 한국 예능이 16개월 만에 7개 소비 산업의 미각 스트레스 테스트를 받다",
-        "desc": "2024년 9월, 넷플릭스 <흑백요리사: 요리 계급 대전>은 첫 방송 주간 타이완에서 시청률 1위를 차지했다. 이어진 16개월 동안 프로그램에 출연한 9명의 한국 셰프들은 콜라보레이션, 게스트, 광고 모델 등을 통해 타이완의 편의점 신선식품, 손차(타이완식 밀크티), 패스트푸드 체인, 5성급 호텔 뷔페, 배달 플랫폼, 체인 한식당, 심지어 갤럭시 Z 폴드 폰에 이르기까지 7개의 거의 무관해 보이는 소비 산업에触角을 뻗었다. 이 중 김태성이背书한 손차 브랜드 \"십성(十盛)\"은 20개월을 버티다가 2025년 12월 26일 폐업했다. 이는 타이완에서 \"한국 예능 셰프의背书(후원/인증)\"에 대한 역방향 검증이 이루어진 첫 사례이다.",
-        "category": "culture",
-        "href": "/ko/culture/culinary-class-wars-in-taiwan",
-        "date": "2026-12-12T11:25:33+08:00",
-        "readingTime": 14,
-        "image": ""
-      },
-      {
-        "title": "인디고 염색: 200년 후, 같은 마란을 다시 심다",
-        "desc": "1999년 8월, 천징린이 산샤 염색 공방을 지도하여 70여 년 만에 첫 번째 인디고 천을 염색했다. 청대 주요 수출 품목에서 1940년 10호로 줄어든 이 공예는 살아있는 균의 발효를 기다리는 기술이다. 현재 산샤, 먀오리, 타이핑, 칭라오에서 각기 다른 답을 찾고 있다: 부흥의 목적은 살아있는 색을 되찾는 것인가, 아니면 판매 가능한 브랜드를 만드는 것인가?",
-        "category": "culture",
-        "href": "/ko/culture/taiwan-indigo-dyeing",
-        "date": "2026-12-12T11:25:33+08:00",
-        "readingTime": null,
-        "image": "/article-images/culture/sanxia-indigo-tiedye-2020.webp"
-      },
-      {
-        "title": "타이완 전통 공예와 무형문화유산: 제도적 인정은 왔으나 제자(徒弟)는 사라졌다",
-        "desc": "2022년 12월, 문화부는 고령 87세 토수사부(土水司阜) 소청량(蘇清良)을 '인간국보'로 지정했으나, 반년 후 그는 사망했다. 타이완은 2005년 와서 '중요 전통 공예 보존자'를 문자법(文資法)에 명시했으며, 일본보다 50년, 한국보다 43년 늦었다. 제도가 자리 잡았을 때, 제자 제도는 이미 1970-80년대 산업화 과정에서 붕괴되었다. 600여 명 전통 장사 중 50세 미만은 '소수'에 불과하다. 명단은 길어지지만, 가르칠 수 있는 사람은 줄어든다.",
-        "category": "culture",
-        "href": "/ko/culture/traditional-crafts-intangible-cultural-heritage",
-        "date": "2026-12-12T11:25:33+08:00",
-        "readingTime": 14,
-        "image": "/article-images/culture/meinong-paper-umbrella-2013.webp"
-      },
-      {
-        "title": "타이완 힙합과 래핑의 발전: 중국어는 랩에 적합하지 않다, 대만어는 주류 무대에 오를 수 없다, 빈민굴도 아니다 — 그들은 세 가지 불리한 조건을 주권성 보이스프린트로 노래했다",
-        "desc": "2004년, 송월정은 이미 사망한 지 2년째였다. 어머니와 동생이 그를 대신해 금곡상 최우수 가사상을 수상했다. 그 곡 〈Life's a Struggle〉의 더블 라이밍은 '중국어는 랩에 적합하지 않다'는 편견을 한 걸음 앞서 밀어냈다. 지하 시대부터 수입 음반을 하나씩 독학하며 시작해, 레오왕과 핫도그가 차례로 래핑 그랑프리(가왕)를 차지하기까지, 타이완은 20년 만에 그 길을 걸었다. 하지만 이 섬에서 가장 감동적인 점은 미국과 얼마나 닮았는지가 아니라, 중국어의 성조, 대만어 사투리, 빈민굴 출신이 아닌 약자라는 세 가지 선천적 불리함을 오직 이곳에서만 부를 수 있는 다원적 주권성 보이스프린트로 풀어냈다는 사실이다.",
-        "category": "music",
-        "href": "/ko/music/taiwan-hip-hop-and-rap",
-        "date": "2026-12-12T11:25:33+08:00",
-        "readingTime": 24,
-        "image": "/article-images/music/nine-one-one-2016.webp"
-      },
-      {
-        "title": "대만 증시와 자본시장: 1990년 만점 붕괴에서 2026년 세계 6위, 44%의 재산을 한 종목에 집중하는 섬",
-        "desc": "2026년 4월 28일, 블룸버그가 '대만이 캐나다를 추월했다'는 제목을 띄웠다. 1990년 만점 붕괴로 16만 명의 퇴직금을 앗아간 섬이 36년 만에 세계 6대 증시에 올랐지만, 시가총액 4.47조 달러 중 절반에 가까운 금액이 한 반도체 기업에 쏠려 있다.",
-        "category": "economy",
-        "href": "/ko/economy/taiwan-stock-market",
-        "date": "2026-12-12T11:25:33+08:00",
-        "readingTime": 16,
-        "image": ""
       }
     ],
     "es": [
+      {
+        "title": "Keelung: El puerto más cercano a Taipéi, el que Taipéi no ve",
+        "desc": "A las cuatro de la mañana, el mercado de pescado de Jinanya aún resuena con pujas. Los pescadores gritan en minnan, y en cuestión de segundos un cesto de pescado viaja desde barcos de Hualien, Yilan y Badaocun hasta un restaurante japonés en el distrito este de Taipéi. En 1626, los españoles izaron la bandera en la isla de la paz. En 1875, Shen Baozhen cambió 'Jilong' a 'Ji-di-chang-long'. En 1984, este lugar era el séptimo puerto de contenedores del mundo. Luego ocurrieron tres cosas a la vez: el puerto de Kaohsiung lo superó, el aeropuerto de Taoyuan comenzó a operar y la industria minera se desplomó. Hoy viven 360,000 personas aquí, y el 39% se desplaza a trabajar a Taipéi. Lo que Taipéi ve es un declive, pero el océano ve un puerto que nunca ha dejado su lugar.",
+        "category": "geography",
+        "href": "/es/geography/keelung-city",
+        "date": "2026-12-14T15:04:13+08:00",
+        "readingTime": 14,
+        "image": "/article-images/geography/keelung-hero.webp"
+      },
       {
         "title": "La cultura del café en Taiwán: una isla donde las tiendas de conveniencia venden seiscientos millones de tazas al año",
         "desc": "Desde el primer árbol de café plantado en Gukeng, condado de Yunlin, durante el periodo de ocupación japonesa, hasta un paisaje urbano donde hay una cafetería cada cincuenta metros cien años después. Louisa Coffee llegó a superar a Starbucks en número de sucursales. El café de Alishan compitió en torneos internacionales. El café para los taiwaneses nunca fue solo café.",
@@ -1351,18 +1360,18 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 12,
         "image": "/article-images/food/oyster-omelette-liuhe-night-market-2015.webp"
-      },
-      {
-        "title": "La literatura taiwanesa durante el período colonial japonés",
-        "desc": "El desarrollo de la literatura taiwanesa entre 1895 y 1945, durante el período de dominio japonés, desde la literatura clásica en chino hasta el movimiento de la nueva literatura, explorando la identidad cultural y el despertar nacional en un contexto colonial.",
-        "category": "art",
-        "href": "/es/art/taiwanese-literature-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp"
       }
     ],
     "fr": [
+      {
+        "title": "Keelung : le port le plus proche de Taipei, celui que Taipei ne voit pas",
+        "desc": "À quatre heures du matin, le marché aux poissons de Kianziding résonne encore des cris de la vente aux enchères. Les courtiers crient les prix en hokkien, et en quelques secondes, un panier de poisson passe des bateaux de pêche de Hualien, Yilan et Badouzi aux restaurants japonais du quartier est de Taipei. En 1626, les Espagnols plantent leur drapeau sur l'île de Heping. En 1875, Shen Baozhen rebaptise « Keelung » en « Keelung ». En 1984, c'est le septième port à conteneurs du monde. Puis trois événements se produisent simultanément : le port de Kaohsiung le dépasse, l'aéroport de Taoyuan ouvre, le secteur minier s'effondre. Aujourd'hui, 360 000 personnes y vivent, 39 % font la navette vers Taipei pour travailler. Taipei voit le déclin, l'océan voit un port qui n'a jamais quitté sa place.",
+        "category": "geography",
+        "href": "/fr/geography/keelung-city",
+        "date": "2026-12-14T15:04:13+08:00",
+        "readingTime": 14,
+        "image": "/article-images/geography/keelung-hero.webp"
+      },
       {
         "title": "La culture du café à Taïwan : une île où les supérettes vendent six cents millions de tasses par an",
         "desc": "Planté sous l'ère japonaise à Gukeng dans le comté de Yunlin, le premier caféier de Taïwan a donné naissance, un siècle plus tard, à un paysage urbain où un café apparaît tous les cinquante mètres. Louisa Coffee a un temps compté plus d’enseignes que Starbucks. Le café d'Alishan s'est imposé dans les compétitions internationales. Le café à Taïwan n'a jamais été qu'une simple boisson.",
@@ -1623,18 +1632,18 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 12,
         "image": "/article-images/food/oyster-omelette-liuhe-night-market-2015.webp"
-      },
-      {
-        "title": "La littérature taïwanaise durant la période coloniale japonaise",
-        "desc": "L'évolution de la littérature taïwanaise entre 1895 et 1945, sous la domination japonaise : du chinois classique au mouvement de la nouvelle littérature, exploration de l'identité culturelle et de l'éveil national dans un contexte colonial.",
-        "category": "art",
-        "href": "/fr/art/taiwanese-literature-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp"
       }
     ],
     "vi": [
+      {
+        "title": "Thành phố Keelung: Cảng biển gần Đài Bắc nhất, nhưng cũng là nơi bị Đài Bắc ngó lơ nhất",
+        "desc": "Tại chợ cá Khán Tử Đỉnh vào lúc 4 giờ sáng, tiếng đấu giá vẫn vang lên không dứt. Những người thu mua hô giá bằng tiếng Phúc Kiến, chỉ trong vài giây, một giỏ cá đã được chuyển từ tàu đánh cá ở Hoa Liên, Nghi Lan hay Bát Đẩu Tử đến các nhà hàng Nhật Bản tại khu vực Đông khu của Đài Bắc. Năm 1626, người Tây Ban Nha cắm cờ lên đảo Hòa Bình; năm 1875, Thẩm Bảo Trinh đổi tên từ \"Kê Lung\" thành \"Cơ Địa Xương Long\"; năm 1984, nơi đây trở thành cảng container lớn thứ bảy thế giới. Sau đó, ba sự kiện đã xảy ra cùng lúc: Cảng Cao Hùng vượt mặt, sân bay Đào Viên đi vào hoạt động và vòng xoay ngành khai khoáng tan rã. Ngày nay, có 360.000 người sinh sống tại đây, với 39% trong số đó di chuyển đến Đài Bắc để làm việc. Điều mà Đài Bắc nhìn thấy là sự suy thoái, nhưng điều mà đại dương nhìn thấy là một thương cảng chưa bao giờ rời khỏi vị trí của mình.",
+        "category": "geography",
+        "href": "/vi/geography/keelung-city",
+        "date": "2026-12-14T15:04:13+08:00",
+        "readingTime": 14,
+        "image": "/article-images/geography/keelung-hero.webp"
+      },
       {
         "title": "Văn hóa cà phê Đài Loan: Đảo quốc bán hơn sáu tỷ ly cà phê tại cửa hàng tiện lợi mỗi năm",
         "desc": "Từ cây cà phê đầu tiên được trồng tại Cổ Keng, Vân Lâm thời kỳ Nhật trị, một trăm năm sau đã hình thành nên cảnh quan đô thị với một quán cà phê mỗi năm mươi mét. Louisa Coffee từng có số cửa hàng vượt Starbucks. Cà phê A Li Sơn lọt vào các giải đấu quốc tế. Cà phê của người Đài Loan, từ trước đến nay không chỉ là cà phê.",
@@ -1895,21 +1904,21 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": null,
         "image": "/article-images/history/formosans-dapper-1670.webp"
-      },
-      {
-        "title": "Fort Zeelandia: Bốn cái tên của một tòa thành",
-        "desc": "Năm 1624, người Hà Lan tái thiết một pháo đài tại Đại Viên, Đài Nam, ban đầu gọi là Fort Oranje, hai năm sau đổi tên thành Fort Zeelandia. Năm 1662, sau khi Trịnh Thành Công bao vây thành suốt chín tháng, thống đốc Hà Lan buộc phải bàn giao chìa khóa, nơi đây trở thành vương thành của nhà Minh Trịnh. Dưới thời nhà Thanh, tường thành bị dỡ bỏ để xây dựng Ức Tái Kim Thành; thời Nhật Bản, nội thành bị san phẳng; đến năm 2022, Bộ Văn hóa đã hợp nhất các di tích và đổi tên thành \"Di tích pháo đài Zeelandia\". Bốn cái tên, bốn giai đoạn cai trị.",
-        "category": "history",
-        "href": "/vi/history/fort-zeelandia",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 9,
-        "image": "/article-images/history/fort-zeelandia-vingboons-1635.webp"
       }
     ],
     "id": [
       {
-        "title": "Budaya Kopi Taiwan: Pulau yang Menjual 600 Juta Cangkir Kopi di Convenience Store Setiap Tahun",
-        "desc": "Dari pohon kopi pertama yang ditanam di Gukeng, Yunlin pada era pendudukan Jepang, seratus tahun kemudian tumbuh menjadi pemandangan urban di mana ada kafe setiap 50 meter. Jumlah cabang Louisa Coffee sempat melampaui Starbucks. Kopi Alishan masuk kompetisi internasional. Kopi orang Taiwan tidak pernah hanya soal kopi.",
+        "title": "Kota Keelung: Pelabuhan Terdekat dari Taipei, Paling Tak Terlihat oleh Taipei",
+        "desc": "Pasar ikan Kanzi Ding pada jam 4 pagi masih bergema dengan suara lelang. Pelelang ikan menawar dalam bahasa Hokkien, dalam hitungan detik sekentang ikan dari kapal nelayan Hualien, Yilan, Badouzi berpindah ke restoran Jepang di Taipei Timur. Tahun 1626 orang Spanyol menancapkan bendera di Pulau Heping, tahun 1875 Shen Baozhen mengubah \"Keelang\" menjadi \"Jichanglong\", tahun 1984 tempat ini menjadi pelabuhan kontainer ketujuh terbesar di dunia. Kemudian tiga hal terjadi bersamaan: Pelabuhan Kaohsiung melampaui, Bandara Taoyuan mulai beroperasi, dan industri pertambangan runtuh. Saat ini 360.000 orang tinggal di sini, 39% berangkat kerja ke Taipei. Taipei melihat kemunduran, lautan melihat sebuah pelabuhan yang tidak pernah meninggalkan posisinya.",
+        "category": "geography",
+        "href": "/id/geography/keelung-city",
+        "date": "2026-12-14T15:04:13+08:00",
+        "readingTime": 14,
+        "image": "/article-images/geography/keelung-hero.webp"
+      },
+      {
+        "title": "Budaya Kopi Taiwan: Pulau dengan Penjualan 600 Juta Cangkir per Tahun di Minimarket",
+        "desc": "Pohon kopi pertama yang ditanam di Gukeng, Yunlin pada masa pendudukan Jepang, telah tumbuh menjadi pemandangan kota dengan kedai kopi setiap lima puluh meter setelah seratus tahun. Jumlah gerai Louisa Coffee sempat melampaui Starbucks. Kopi Alishan pun berhasil menembus pasar internasional. Bagi orang Taiwan, kopi tidak pernah sekadar kopi.",
         "category": "food",
         "href": "/id/food/taiwan-coffee-culture",
         "date": "2026-12-13T14:56:51+08:00",
@@ -2167,18 +2176,18 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": null,
         "image": "/article-images/history/jingmei-first-court-exterior-2021.webp"
-      },
-      {
-        "title": "Pemilihan dan Politik Partai di Taiwan",
-        "desc": "Dari api peristiwa Zhongli hingga 8,17 juta suara, bagaimana Taiwan mengubah pemungutan suara dari alat sensor menjadi keyakinan publik dalam setengah abad",
-        "category": "history",
-        "href": "/id/history/taiwan-elections-and-party-politics",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 18,
-        "image": "/article-images/history/presidential-election-bulletin-2000.webp"
       }
     ],
     "pt": [
+      {
+        "title": "Cidade de Keelung: O porto mais próximo de Taipei, mas o mais invisível para ela",
+        "desc": "Às quatro da manhã, o mercado de peixes de Kanziding ainda ecoa com sons de leilão. Com lances em Hokkien, uma cesta de peixe passa dos barcos de Hualien, Yilan e Badouzi para um restaurante japonês no distrito de East Taipei em poucos segundos. Em 1626, os espanhóis fincaram sua bandeira na Ilha de Heping; em 1875, Shen Baozhen mudou o nome de 'Jilong' para 'Keelung'; e em 1984, este lugar tornou-se o sétimo maior porto de contêineres do mundo. Depois, três eventos ocorreram simultaneamente: a superação pelo Porto de Kaohsiung, a inauguração do Aeroporto de Taoyuan e o colapso do setor de mineração. Hoje, 360 mil pessoas vivem aqui, e 39% delas viajam diariamente para trabalhar em Taipei. O que Taipei vê é declínio; o que o oceano vê é um porto que nunca saiu do lugar.",
+        "category": "geography",
+        "href": "/pt/geography/keelung-city",
+        "date": "2026-12-14T15:04:13+08:00",
+        "readingTime": 14,
+        "image": "/article-images/geography/keelung-hero.webp"
+      },
       {
         "title": "Cultura do café em Taiwan: a ilha onde as lojas de conveniência vendem seiscentos milhões de xícaras por ano",
         "desc": "Da primeira cafezeira plantada em Gukeng, Yunlin, durante o período colonial japonês, nasceu, cem anos depois, uma paisagem urbana com uma cafeteria a cada cinquenta metros. A Louisa Coffee chegou a superar a Starbucks em número de lojas. O café de Alishan entrou nas competições internacionais. O café dos taiwaneses nunca foi apenas café.",
@@ -2439,18 +2448,18 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 18,
         "image": "/article-images/history/presidential-election-bulletin-2000.webp"
-      },
-      {
-        "title": "História do Comércio Marítimo de Taiwan",
-        "desc": "Durante a Era dos Descobrimentos nos séculos XVI e XVII, esta ilha não era um pequeno enclave na periferia da Ásia Oriental, mas sim um importante centro comercial que ligava a China, o Japão e o Sudeste Asiático. A Companhia Holandesa das Índias Orientais construiu Fort Zeelandia em Tainan, importando seda, porcelana e chá da China, prata do Japão e especiarias e madeira do Sudeste Asiático para transbordo, sendo aclamada como a Amsterdã da Ásia Oriental. A Dinastia Zheng estabeleceu sua hegemonia marítima, escrevendo uma história de ascensão e queda que transformou um centro comercial em um reino de piratas.",
-        "category": "history",
-        "href": "/pt/history/taiwan-maritime-trade-history",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 9,
-        "image": "/article-images/history/taijiang-dutch-port-de-vera.webp"
       }
     ],
     "hi": [
+      {
+        "title": "कीलुंग शहर: ताइपे के सबसे नज़दीक का बंदरगाह, जिसे ताइपे सबसे कम देख पाता है",
+        "desc": "भोर के चार बजे कांग्ज़ीडिंग मछली बाज़ार में अभी भी नीलामी की आवाज़ें गूँज रही हैं। नीलामकर्ता होक्किएन में बोली लगाते हैं, और चंद सेकंड में एक टोकरी मछली हुआलिएन, यीलान, बादौज़ी के मछली पकड़ने वाले जहाज़ों से ताइपे के पूर्वी ज़िले के जापानी रेस्तरां में पहुँच जाती है। 1626 में स्पेनिश लोगों ने मात्सू द्वीप पर झंडा गाड़ा, 1875 में शेन बाओझेन ने \"जिलॉन्ग\" को \"कीलुंग\" में बदला जिसका अर्थ \"आधार समृद्ध और फलता-फूलता\" है, 1984 में यह बंदरगाह दुनिया का सातवाँ सबसे बड़ा कंटेनर बंदरगाह था। फिर तीन चीज़ें एक साथ हुईं: काऊशुंग बंदरगाह ने इसे पीछे छोड़ दिया, ताओयुआन हवाई अड्डा चालू हो गया, और जिनगुआशिह खनन क्षेत्र ढह गया। आज यहाँ 3.6 लाख लोग रहते हैं, 39% ताइपे आने-जाने के लिए यात्रा करते हैं। ताइपे देखता है गिरावट, समुद्र देखता है एक ऐसा बंदरगाह जिसने कभी अपनी जगह नहीं छोड़ी।",
+        "category": "geography",
+        "href": "/hi/geography/keelung-city",
+        "date": "2026-12-14T15:04:13+08:00",
+        "readingTime": 14,
+        "image": "/article-images/geography/keelung-hero.webp"
+      },
       {
         "title": "ताइवान कॉफी संस्कृति: एक साल में छह अरब कप बेचने वाला द्वीप जहां कन्वेनिएंस स्टोर हैं",
         "desc": "जापानी शासन काल में युनलिन के गुकेंग में लगाए गए पहले कॉफी के पेड़ से, सौ साल बाद हर पचास मीटर पर एक कैफे वाला शहरी परिदृश्य उभरा। लुइसा की दुकानों की संख्या एक समय स्टारबक्स से आगे निकल गई थी। अलीशान कॉफी ने अंतरराष्ट्रीय प्रतियोगिताओं में प्रवेश किया। ताइवान के लोगों की कॉफी, कभी सिर्फ कॉफी नहीं रही।",
@@ -2711,18 +2720,18 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": "14min",
         "image": "/article-images/music/fire-ex-sam-yang-new-year-concert-2017.webp"
-      },
-      {
-        "title": "ताइवान का द्वीपसमूह प्राकृतिक इतिहास: द्वीपों और विश्व का जीवन संवाद",
-        "desc": "हिमयुग के स्थलसेतु प्रवास से लेकर दक्षिण द्वीप भाषा परिवार के कागज के पेड़ के जीन तक, ताइवान न केवल जीवों का शरणस्थल है, बल्कि विकास का चौराहा भी है। प्रकृतिविदों की नज़र से, पुनः खोजें कि यह द्वीप विश्व के साथ जीवन संवाद कैसे करता है।",
-        "category": "nature",
-        "href": "/hi/nature/taiwan-island-natural-history",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 8,
-        "image": "/article-images/nature/formosan-landlocked-salmon-cijiawan-2018.webp"
       }
     ],
     "ar": [
+      {
+        "title": "مدينة كيلونغ: الميناء الأقرب إلى تايبيه، والأكثر خفاءً عن أنظارها",
+        "desc": "في الساعة الرابعة فجراً، لا يزال سوق كانزايدينغ للأسماك يعج بأصوات المزاد. ينادي المزادون بالأسعار بلهجة المينان، وفي ثوانٍ معدودة تُنقل سلة سمك من قوارب الصيد القادمة من هوالين، ييلان، وبادوتزي إلى المطاعم اليابانية في المنطقة الشرقية لتايبيه. في عام 1626، رفع الإسبان علمهم في جزيرة هيبينغ، وفي عام 1875، غير شين باوتشن اسم \"كيلانغ\" إلى \"كيلونغ\"، وفي عام 1984، كان هنا سابع أكبر ميناء حاويات في العالم. ثم حدثت ثلاثة أشياء في وقت واحد: تجاوز ميناء كاوهسيونغ له، وافتتاح مطار تاويوان، وانهيار قطاع التعدين. اليوم، يسكن هنا 360 ألف شخص، و39% منهم يتنقلون إلى تايبيه للعمل. ترى تايبيه التراجع، بينما يرى المحيط ميناء لم يبرح مكانه قط.",
+        "category": "geography",
+        "href": "/ar/geography/keelung-city",
+        "date": "2026-12-14T15:04:13+08:00",
+        "readingTime": 14,
+        "image": "/article-images/geography/keelung-hero.webp"
+      },
       {
         "title": "ثقافة القهوة في تايوان: الجزيرة التي تبيع متاجر التجزئة فيها ستة مليارات كوب سنويًا",
         "desc": "من أول شجرة قهوة زُرعت في غوكون، يونلين خلال الحقبة اليابانية، نمت بعد مائة عام مناظر حضرية تضم مقهى كل خمسين مترًا. وتجاوزت \"لويسا\" ستاربكس في عدد الفروع في وقت من الأوقات. ودخلت قهوة آليشان المسابقات الدولية. قهوة التايوانيين لم تكن مجرد قهوة قط.",
@@ -2983,18 +2992,18 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 12,
         "image": "/article-images/history/north-link-railway-opening-train-1980.webp"
-      },
-      {
-        "title": "مملكة دونغنينغ: إحدى وعشرون سنة، سلالة كتبت اسم تايوان في اسمها الرسمي",
-        "desc": "في فبراير 1662، سلم الحاكم الهولندي كوي ي مفاتيح مدينة زيلانديا، وحوّل تشنغ تشنغ غونغ هذه الجزيرة إلى \"دونغنينغ\". على مدار إحدى وعشرين سنة تالية، أنشأت عائلة تشنغ نظامًا إداريًا من محافظة وولايتين وثلاث دوائر، ونشرت الجيش في الأراضي الزراعية، وعيّنت تشن تشين يونغ هوا لإدارة شؤون الدولة، كما مارست التجارة مع اليابان وشركة الهند الشرقية البريطانية. وفي يوليو 1683، سحق شي لانغ أسطول ليو غو تشوان في معركة بنغهو البحرية، وفي أكتوبر استسلم تشنغ كي تشانغ لأسرة تشينغ، لتنتهي حقبة دونغنينغ في التاريخ.",
-        "category": "history",
-        "href": "/ar/history/tungning-kingdom",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 11,
-        "image": "/article-images/history/tainan-confucius-temple-dacheng-hall-2017.webp"
       }
     ],
     "ru": [
+      {
+        "title": "Город Кэлун: порт, ближайший к Тайбею, который Тайбей не видит",
+        "desc": "В четыре ночи рыбный базар на Кэньдиань ещё полон криков. Рыбаки кричат на миньском диалекте, и за несколько секунд одна корзина рыбы переезжает с лодок из Хуалянь, Иланя и Бадужи на японский ресторан в восточном районе Тайбея. В 1626 году испанцы заложили флаг на острове Хуапинь, в 1875 году Шэнь Паочэн переименовал «Йчжоу» в «Кедунчжан», а в 1984 году здесь был седьмой по величине контейнерный порт в мире. Затем произошло три события одновременно: порт Гаосунь обогнул, запущен Тайбэньский аэропорт, и рудник закрылся. Сегодня здесь живут 360 тысяч человек, 39% ездят на работу в Тайбэй. Тайбэй видит упадок, океан видит порт, который никогда не менял места.",
+        "category": "geography",
+        "href": "/ru/geography/keelung-city",
+        "date": "2026-12-14T15:04:13+08:00",
+        "readingTime": 14,
+        "image": "/article-images/geography/keelung-hero.webp"
+      },
       {
         "title": "Культура кофе на Тайване: остров, где удобные магазины продают 600 миллионов чашек в год",
         "desc": "Первое кофейное дерево, посаженное в Гуцзянь (юньлинь) в период японского правления, через сто лет выросло в городской ландшафт с кофейней каждые 50 метров. «Лоуиса» одно время опережала «Старбакс» по числу точек. Кофе с Аришана вошёл в международные соревнования. Кофе тайваньцев — никогда не просто кофе.",
@@ -3255,18 +3264,18 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 15,
         "image": "/article-images/history/uss-independence-taiwan-strait-crisis-1996.webp"
-      },
-      {
-        "title": "Переходная справедливость на Тайване",
-        "desc": "Тайвань отменила почти шесть тысяч приговоров авторитарного периода, но практически ни один виновник не был привлечен к ответственности — этот разрыв сложнее для объяснения, чем сам Белый террор.",
-        "category": "history",
-        "href": "/ru/history/taiwan-transitional-justice",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/tsai-kun-lin-press-conference-2014.webp"
       }
     ],
     "de": [
+      {
+        "title": "Keelung: Der nächste Hafen für Taipeh, den Taipeh am weitesten nicht sieht",
+        "desc": "Um vier Uhr morgens hallt es im Fischmarkt am Knia-Hügel noch vom Zubieten. Die Händler rufen auf Minnan, und innerhalb weniger Sekunden wechselt ein Korb Fisch von den Fischerbooten aus Hualien, Yilan und Badouzi in ein japanisches Restaurant im östlichen Stadtteil von Taipeh. 1626 stellten die Spanier in der Friedensinsel eine Flagge, 1875 verwandelte Shen Baozhen den Namen „Jilong“ in „Ji-di-chang-long“, und 1984 war dieser Ort der siebtgrößte Containerhafen der Welt. Dann geschah drei Dinge gleichzeitig: Der Hafen Kaohsiung übertroff, der Flughafen Taoyuan eröffnet, und der Bergbau-Bereich zerbrach. Heute wohnen 360.000 Menschen hier, und 39 % pendeln nach Taipeh zur Arbeit. Was Taipeh sieht, ist der Niedergang; was der Ozean sieht, ist ein Hafen, der seinen Platz nie verlassen hat.",
+        "category": "geography",
+        "href": "/de/geography/keelung-city",
+        "date": "2026-12-14T15:04:13+08:00",
+        "readingTime": 14,
+        "image": "/article-images/geography/keelung-hero.webp"
+      },
       {
         "title": "Netzresilienz: Wer kann die Stadt nach einem Stromausfall zuerst wieder zum Leben erwecken?",
         "desc": "Die Großstromausfälle vom 15. August 2017 und 3. März 2022 zeigten, dass die Schwachstellen des taiwanesischen Netzes nicht nur in der Erzeugung liegen, sondern in zentralisierten Knotenpunkten, Betriebsabläufen und der lokalen Wiederherstellungskapazität.",
@@ -3527,15 +3536,6 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 7,
         "image": "/article-images/food/taiwan-breakfast-tainan-milkfish-congee.webp"
-      },
-      {
-        "title": "Austernomelett: Vom Arme-Leute-Essen zum nationalen Kultgericht – eine Geschmacksgeschichte",
-        "desc": "Wie ein taiwanesischer Snack, der aus Lebensmittelknappheit entstand, sich vom „Jian Chui“ der Koxinga-Ära zum heute international beliebten Nationalgericht entwickelte – mit den Geheimnissen von Stärkebrei und Sauce.",
-        "category": "food",
-        "href": "/de/food/oyster-omelet",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 12,
-        "image": "/article-images/food/oyster-omelette-liuhe-night-market-2015.webp"
       }
     ]
   }

@@ -23,7 +23,7 @@ Taiwan.md is an open-source, curated, AI-friendly knowledge base that helps the 
 
 ## ✨ Features
 
-- 📖 **1300 curated articles** (zh-TW SSOT) across 14 categories — projected to **13 languages** = 16,900 article-versions
+- 📖 **1309 curated articles** (zh-TW SSOT) across 14 categories — projected to **13 languages** = 17,017 article-versions
 - 🌐 **Multilingual** — 繁體中文 (SSOT) + English + 日本語 + 한국어 + Español + Français + Tiếng Việt + Bahasa Indonesia + Português + हिन्दी + العربية + Русский + Deutsch — 13 languages (2026-07-25 主權的巴別塔加入 ar/ru，站上首次 RTL；2026-09-05 de 出生)
 - 📱 **[iOS App](https://apps.apple.com/us/app/taiwan-md/id6829697941)** — every article on your iPhone, readable and searchable offline in 13 languages; free, no account, no tracking (App Store, since 2026-11-07 · [台灣區](https://apps.apple.com/tw/app/taiwan-md/id6829697941))
 - 🤖 **AI-native** — [`llms.txt`](https://taiwan.md/llms.txt), [`robots.txt`](https://taiwan.md/robots.txt), structured Markdown SSOT
@@ -96,28 +96,28 @@ a human — that boundary is the design, not a limitation. The full contract is
 
 | Metric                         | Count |
 | ------------------------------ | ----- |
-| 📄 Total articles (zh-TW SSOT) | 1300  |
-| 🇹🇼 Chinese (zh-TW)             | 1300  |
-| 🇺🇸 English (en)                | 1256  |
-| 🇯🇵 日本語 (ja)                 | 1255  |
-| 🇰🇷 한국어 (ko)                 | 1255  |
-| 🇪🇸 Español (es)                | 1255  |
-| 🇫🇷 Français (fr)               | 1257  |
-| 🇻🇳 Tiếng Việt (vi)             | 1249  |
-| 🇮🇩 Bahasa Indonesia (id)       | 1252  |
-| 🇵🇹 Português (pt)              | 1254  |
-| 🇮🇳 हिन्दी (hi)                 | 1250  |
-| 🇸🇦 العربية (ar)                | 1254  |
-| 🇷🇺 Русский (ru)                | 1252  |
-| 🌐 Deutsch (de)                | 1256  |
+| 📄 Total articles (zh-TW SSOT) | 1309  |
+| 🇹🇼 Chinese (zh-TW)             | 1309  |
+| 🇺🇸 English (en)                | 1281  |
+| 🇯🇵 日本語 (ja)                 | 1281  |
+| 🇰🇷 한국어 (ko)                 | 1279  |
+| 🇪🇸 Español (es)                | 1279  |
+| 🇫🇷 Français (fr)               | 1278  |
+| 🇻🇳 Tiếng Việt (vi)             | 1270  |
+| 🇮🇩 Bahasa Indonesia (id)       | 1276  |
+| 🇵🇹 Português (pt)              | 1280  |
+| 🇮🇳 हिन्दी (hi)                 | 1273  |
+| 🇸🇦 العربية (ar)                | 1276  |
+| 🇷🇺 Русский (ru)                | 1275  |
+| 🌐 Deutsch (de)                | 1281  |
 | 📂 Categories                  | 14    |
 | 🕸️ Knowledge graph nodes       | 220+  |
 | 🔗 Resource websites           | 146+  |
 | 👥 Contributors                | 85    |
 | ⭐ GitHub Stars                | 1300  |
-| 🍴 Forks                       | 198   |
-| 📅 Articles last 7 days        | 138   |
-| 📅 Articles last 30 days       | 410   |
+| 🍴 Forks                       | 199   |
+| 📅 Articles last 7 days        | 148   |
+| 📅 Articles last 30 days       | 421   |
 
 <!-- STATS:END -->
 
@@ -594,11 +594,12 @@ Thanks to these wonderful people ([emoji key](https://allcontributors.org/docs/e
     <td align="center"><a href="https://github.com/iigmir"><img src="https://avatars.githubusercontent.com/u/11061770?v=4" width="100px;" alt=""/><br /><sub><b>iigmir</b></sub></a><br />💻</td>
     <td align="center"><a href="https://github.com/ellenlee"><img src="https://avatars.githubusercontent.com/u/13810570?v=4" width="100px;" alt=""/><br /><sub><b>Ellen Lee</b></sub></a><br />💻 🖋️ 🌍</td>
     <td align="center"><a href="https://github.com/p3nchan"><img src="https://avatars.githubusercontent.com/u/5032148?v=4" width="100px;" alt=""/><br /><sub><b>Penchan</b></sub></a><br />🖋️ 🌍</td>
+    <td align="center"><a href="https://github.com/aiwlulu"><img src="https://avatars.githubusercontent.com/u/68764556?v=4" width="100px;" alt=""/><br /><sub><b>aiwlulu</b></sub></a><br />🌍</td>
     <td align="center"><a href="https://github.com/hansai-art"><img src="https://avatars.githubusercontent.com/u/132933660?v=4" width="100px;" alt=""/><br /><sub><b>hansai-art</b></sub></a><br />💻 🖋️ 🤔 🌍 👀</td>
     <td align="center"><a href="https://github.com/bugnimusic"><img src="https://avatars.githubusercontent.com/u/260387338?v=4" width="100px;" alt=""/><br /><sub><b>Bugni</b></sub></a><br />💻 🖋️ 🌍 🐛</td>
-    <td align="center"><a href="https://github.com/eryet"><img src="https://avatars.githubusercontent.com/u/48248414?v=4" width="100px;" alt=""/><br /><sub><b>EryetChen</b></sub></a><br />💻 🖋️ 🌍</td>
   </tr>
   <tr>
+    <td align="center"><a href="https://github.com/eryet"><img src="https://avatars.githubusercontent.com/u/48248414?v=4" width="100px;" alt=""/><br /><sub><b>EryetChen</b></sub></a><br />💻 🖋️ 🌍</td>
     <td align="center"><a href="https://github.com/AgendaLu"><img src="https://avatars.githubusercontent.com/u/43836432?v=4" width="100px;" alt=""/><br /><sub><b>YiChengLu</b></sub></a><br />💻 🖋️ 🌍</td>
     <td align="center"><a href="https://github.com/BrianHuang813"><img src="https://avatars.githubusercontent.com/u/66238110?v=4" width="100px;" alt=""/><br /><sub><b>Brian Huang</b></sub></a><br />💻 🤔 🌍</td>
     <td align="center"><a href="https://github.com/CKS40660"><img src="https://avatars.githubusercontent.com/u/118961951?v=4" width="100px;" alt=""/><br /><sub><b>CKS40660</b></sub></a><br />🖋️</td>
@@ -606,9 +607,9 @@ Thanks to these wonderful people ([emoji key](https://allcontributors.org/docs/e
     <td align="center"><a href="https://github.com/weilinlai719"><img src="https://avatars.githubusercontent.com/u/173038591?v=4" width="100px;" alt=""/><br /><sub><b>weilin lai</b></sub></a><br />💻 🐛</td>
     <td align="center"><a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?v=4" width="100px;" alt=""/><br /><sub><b>audreyt</b></sub></a><br />💻 🌍</td>
     <td align="center"><a href="https://github.com/trinity3c"><img src="https://avatars.githubusercontent.com/u/72737044?v=4" width="100px;" alt=""/><br /><sub><b>trinity3c</b></sub></a><br />🖋️ 🌍</td>
-    <td align="center"><a href="https://github.com/weiso"><img src="https://avatars.githubusercontent.com/u/19347412?v=4" width="100px;" alt=""/><br /><sub><b>weiso</b></sub></a><br />🖋️ 🌍</td>
   </tr>
   <tr>
+    <td align="center"><a href="https://github.com/weiso"><img src="https://avatars.githubusercontent.com/u/19347412?v=4" width="100px;" alt=""/><br /><sub><b>weiso</b></sub></a><br />🖋️ 🌍</td>
     <td align="center"><a href="https://github.com/ting-hong-shieh"><img src="https://avatars.githubusercontent.com/u/32212900?v=4" width="100px;" alt=""/><br /><sub><b>ting-hong-shieh</b></sub></a><br />💻</td>
     <td align="center"><a href="https://github.com/vaiskalivuan"><img src="https://avatars.githubusercontent.com/u/270533697?v=4" width="100px;" alt=""/><br /><sub><b>vaiskalivuan</b></sub></a><br />💻 🌍</td>
     <td align="center"><a href="https://github.com/ceruleanstring"><img src="https://avatars.githubusercontent.com/u/265435204?v=4" width="100px;" alt=""/><br /><sub><b>柒藍</b></sub></a><br />🌍</td>
@@ -616,14 +617,13 @@ Thanks to these wonderful people ([emoji key](https://allcontributors.org/docs/e
     <td align="center"><a href="https://github.com/r000tmnt"><img src="https://avatars.githubusercontent.com/u/62630285?v=4" width="100px;" alt=""/><br /><sub><b>ParkCorner</b></sub></a><br />💻 🖋️</td>
     <td align="center"><a href="https://github.com/NeilLee93"><img src="https://avatars.githubusercontent.com/u/97795790?v=4" width="100px;" alt=""/><br /><sub><b>NeilLee93</b></sub></a><br />💻</td>
     <td align="center"><a href="https://github.com/LucasFutures"><img src="https://avatars.githubusercontent.com/u/339159617?v=4" width="100px;" alt=""/><br /><sub><b>LucasFutures</b></sub></a><br />💻</td>
-    <td align="center"><a href="https://github.com/kafulai1111"><img src="https://avatars.githubusercontent.com/u/355646281?v=4" width="100px;" alt=""/><br /><sub><b>kafulai1111</b></sub></a><br />💻</td>
   </tr>
   <tr>
+    <td align="center"><a href="https://github.com/kafulai1111"><img src="https://avatars.githubusercontent.com/u/355646281?v=4" width="100px;" alt=""/><br /><sub><b>kafulai1111</b></sub></a><br />💻</td>
     <td align="center"><a href="https://github.com/wegoliao"><img src="https://avatars.githubusercontent.com/u/10190551?v=4" width="100px;" alt=""/><br /><sub><b>wegoliao</b></sub></a><br />🖋️</td>
     <td align="center"><a href="https://github.com/kwt-klure"><img src="https://avatars.githubusercontent.com/u/53093680?v=4" width="100px;" alt=""/><br /><sub><b>kwt-klure</b></sub></a><br />💻</td>
     <td align="center"><a href="https://github.com/jessejs0202"><img src="https://avatars.githubusercontent.com/u/247524286?v=4" width="100px;" alt=""/><br /><sub><b>jessejs0202</b></sub></a><br />💻 🌍</td>
     <td align="center"><a href="https://github.com/benben6515"><img src="https://avatars.githubusercontent.com/u/61361198?v=4" width="100px;" alt=""/><br /><sub><b>benben6515</b></sub></a><br />💻</td>
-    <td align="center"><a href="https://github.com/aiwlulu"><img src="https://avatars.githubusercontent.com/u/68764556?v=4" width="100px;" alt=""/><br /><sub><b>aiwlulu</b></sub></a><br />🌍</td>
     <td align="center"><a href="https://github.com/siansiansu"><img src="https://avatars.githubusercontent.com/u/33391637?v=4" width="100px;" alt=""/><br /><sub><b>siansiansu</b></sub></a><br />💻 🖋️</td>
     <td align="center"><a href="https://github.com/Lisa123wang"><img src="https://avatars.githubusercontent.com/u/103297468?v=4" width="100px;" alt=""/><br /><sub><b>Lisa</b></sub></a><br />🖋️ 🌍</td>
     <td align="center"><a href="https://github.com/Johnwang860424"><img src="https://avatars.githubusercontent.com/u/43649946?v=4" width="100px;" alt=""/><br /><sub><b>Johnwang</b></sub></a><br />💻 🖋️</td>

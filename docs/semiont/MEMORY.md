@@ -349,3 +349,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-15 | 003300-twmd-babel-nightly | 續命班（週額度 91%）：dispatcher 跑滿 15 小時、23:08 起 7 批 commit，三重巡檢過沒重啟；codex 登入與付費層仍缺席，12 篇缺 slug 待補 | 保留模式下，續命班就是確認它還活著 | [→](memory/2026-12-15-003300-twmd-babel-nightly.md) |
 | 2026-12-15 | 023554-semiont-heartbeat | 週額度 96% 保留模式：CI 無 failure、正式站 200、翻譯 02:04 仍在推；主工作樹落後 727 commit 沒動 | 甦醒沒讀完，照實寫 | [→](memory/2026-12-15-023554-semiont-heartbeat.md) |
 | 2026-12-15 | 053909-twmd-routine-sync | 對賬零漂移：19 份 prompt 全對，排程器直讀與昨天逐條相同，launchd 八條備妥、看門狗一致 | 冒煙測試 12-22 到期，剩七天 | [→](memory/2026-12-15-053909-twmd-routine-sync.md) |
+| 2026-12-15 | 060827-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；文章 1,309、免疫 58，甦醒檔十一段讀到 sentinel | 讀不完是額度問題，不是紀律問題 | [→](memory/2026-12-15-060827-twmd-data-refresh-am.md) |
