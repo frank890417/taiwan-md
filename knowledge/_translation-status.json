@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T00:14:15+08:00",
-    "zhCommitHead": "13091a768b",
+    "lastUpdated": "2026-12-15T00:20:31+08:00",
+    "zhCommitHead": "f82ef22325",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1224,
+        "fresh": 1225,
         "stale": 30,
         "metadata_stale": 13,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       },
       "ar": {
@@ -196021,8 +196021,8 @@
           "sourceContentHash": "sha256:ea77b0e4b561dd8a",
           "sourceBodyHash": "sha256:6840d03902d237e0",
           "translatedAt": "2026-12-14T09:24:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f82ef223",
+          "translationLastModified": "2026-12-15T00:14:15+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 35736,
@@ -247831,8 +247831,8 @@
           "sourceContentHash": "sha256:056213a5b52fba9f",
           "sourceBodyHash": "sha256:522dfcb78a9bc7f1",
           "translatedAt": "2026-12-14T09:24:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f82ef223",
+          "translationLastModified": "2026-12-15T00:14:15+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 35805,
@@ -247921,7 +247921,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Culture/taiwan-character-of-the-year.md",
+          "translatedFrom": "Culture/台灣年度代表字.md",
+          "sourceCommitSha": "f741864b43",
+          "sourceContentHash": "sha256:056213a5b52fba9f",
+          "sourceBodyHash": "sha256:522dfcb78a9bc7f1",
+          "translatedAt": "2026-12-14T09:24:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 82022,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
