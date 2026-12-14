@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T23:22:18+08:00",
-    "zhCommitHead": "4f44f4b04f",
+    "lastUpdated": "2026-12-14T23:43:12+08:00",
+    "zhCommitHead": "49f468b85c",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1251,
+        "fresh": 1252,
         "stale": 12,
         "metadata_stale": 12,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       },
       "ja": {
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1244,
+        "fresh": 1245,
         "stale": 20,
         "metadata_stale": 11,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       },
       "es": {
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1240,
+        "fresh": 1241,
         "stale": 21,
         "metadata_stale": 9,
-        "missing": 41,
+        "missing": 40,
         "orphan": 0
       },
       "ru": {
@@ -196101,8 +196101,8 @@
           "sourceContentHash": "sha256:ea77b0e4b561dd8a",
           "sourceBodyHash": "sha256:6840d03902d237e0",
           "translatedAt": "2026-12-14T09:24:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "49f468b8",
+          "translationLastModified": "2026-12-14T23:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 31875,
@@ -196127,7 +196127,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/kokugo-katei-japanese-speaking-households.md",
+          "translatedFrom": "History/國語家庭.md",
+          "sourceCommitSha": "77532a7ce0",
+          "sourceContentHash": "sha256:ea77b0e4b561dd8a",
+          "sourceBodyHash": "sha256:6840d03902d237e0",
+          "translatedAt": "2026-12-14T09:24:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 49506,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/History/kokugo-katei-japanese-speaking-households.md",
@@ -196251,8 +196264,8 @@
           "sourceContentHash": "sha256:8087c0af2c269262",
           "sourceBodyHash": "sha256:048e640de7172daf",
           "translatedAt": "2026-12-14T09:24:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "49f468b8",
+          "translationLastModified": "2026-12-14T23:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 35669,
@@ -234702,8 +234715,8 @@
           "sourceContentHash": "sha256:b642f5cd3b0b85c3",
           "sourceBodyHash": "sha256:4b090c21c12ce0a9",
           "translatedAt": "2026-12-14T09:24:22+08:00",
-          "translationLastCommit": "1bbaf907",
-          "translationLastModified": "2026-12-14T05:11:18+08:00",
+          "translationLastCommit": "49f468b8",
+          "translationLastModified": "2026-12-14T23:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 38194,
@@ -247767,7 +247780,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Culture/taiwan-character-of-the-year.md",
+          "translatedFrom": "Culture/台灣年度代表字.md",
+          "sourceCommitSha": "f741864b43",
+          "sourceContentHash": "sha256:056213a5b52fba9f",
+          "sourceBodyHash": "sha256:522dfcb78a9bc7f1",
+          "translatedAt": "2026-12-14T09:23:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 34806,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/taiwan-character-of-the-year.md",
@@ -247786,7 +247812,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Culture/taiwan-character-of-the-year.md",
+          "translatedFrom": "Culture/台灣年度代表字.md",
+          "sourceCommitSha": "f741864b43",
+          "sourceContentHash": "sha256:056213a5b52fba9f",
+          "sourceBodyHash": "sha256:522dfcb78a9bc7f1",
+          "translatedAt": "2026-12-14T09:24:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 35805,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
