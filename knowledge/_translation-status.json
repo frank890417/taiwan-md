@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T12:14:53+08:00",
-    "zhCommitHead": "145dae3456",
+    "lastUpdated": "2026-12-14T12:50:00+08:00",
+    "zhCommitHead": "dc3e04f368",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,98 +20,98 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1236,
+        "fresh": 1237,
         "stale": 19,
         "metadata_stale": 12,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1229,
+        "fresh": 1230,
         "stale": 22,
         "metadata_stale": 14,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1228,
+        "fresh": 1229,
         "stale": 27,
         "metadata_stale": 11,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 30,
         "metadata_stale": 10,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1228,
+        "fresh": 1229,
         "stale": 27,
         "metadata_stale": 11,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1219,
+        "fresh": 1220,
         "stale": 30,
         "metadata_stale": 6,
-        "missing": 56,
+        "missing": 55,
         "orphan": 0
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1221,
+        "fresh": 1223,
         "stale": 26,
         "metadata_stale": 14,
-        "missing": 50,
+        "missing": 48,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1230,
+        "fresh": 1232,
         "stale": 25,
         "metadata_stale": 9,
-        "missing": 47,
+        "missing": 45,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 37,
         "metadata_stale": 13,
-        "missing": 53,
+        "missing": 52,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1225,
+        "fresh": 1226,
         "stale": 27,
         "metadata_stale": 9,
-        "missing": 50,
+        "missing": 49,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1229,
+        "fresh": 1230,
         "stale": 25,
         "metadata_stale": 8,
-        "missing": 49,
+        "missing": 48,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1178,
+        "fresh": 1179,
         "stale": 44,
         "metadata_stale": 41,
-        "missing": 48,
+        "missing": 47,
         "orphan": 0
       }
     },
@@ -168032,8 +168032,8 @@
           "sourceContentHash": "sha256:8c00eacb849372f3",
           "sourceBodyHash": "sha256:126459aa5d12ee63",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dc3e04f3",
+          "translationLastModified": "2026-12-14T12:14:53+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 33720,
@@ -195702,8 +195702,8 @@
           "sourceContentHash": "sha256:c4fdaa2d18f3ff36",
           "sourceBodyHash": "sha256:07db5244dc971700",
           "translatedAt": "2026-12-14T03:10:43.800644+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dc3e04f3",
+          "translationLastModified": "2026-12-14T12:14:53+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 32135,
@@ -195944,8 +195944,8 @@
           "sourceContentHash": "sha256:a69c852978403b55",
           "sourceBodyHash": "sha256:a00b9304ffb72c61",
           "translatedAt": "2026-12-14T02:33:08.982383+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dc3e04f3",
+          "translationLastModified": "2026-12-14T12:14:53+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 33375,
@@ -203669,28 +203669,119 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/heping-hospital-sars-lockdown.md",
+          "translatedFrom": "History/和平封院.md",
+          "sourceCommitSha": "cd07dab98f",
+          "sourceContentHash": "sha256:b0c333ab70bed898",
+          "sourceBodyHash": "sha256:8a2547a99b2730bc",
+          "translatedAt": "2026-12-14T09:23:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 30286,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/heping-hospital-sars-lockdown.md",
+          "translatedFrom": "History/和平封院.md",
+          "sourceCommitSha": "cd07dab98f",
+          "sourceContentHash": "sha256:b0c333ab70bed898",
+          "sourceBodyHash": "sha256:8a2547a99b2730bc",
+          "translatedAt": "2026-12-14T09:24:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 27114,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/heping-hospital-sars-lockdown.md",
+          "translatedFrom": "History/和平封院.md",
+          "sourceCommitSha": "cd07dab98f",
+          "sourceContentHash": "sha256:b0c333ab70bed898",
+          "sourceBodyHash": "sha256:8a2547a99b2730bc",
+          "translatedAt": "2026-12-14T09:24:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 29738,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/heping-hospital-sars-lockdown.md",
+          "translatedFrom": "History/和平封院.md",
+          "sourceCommitSha": "cd07dab98f",
+          "sourceContentHash": "sha256:b0c333ab70bed898",
+          "sourceBodyHash": "sha256:8a2547a99b2730bc",
+          "translatedAt": "2026-12-14T09:24:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 29708,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/heping-hospital-sars-lockdown.md",
+          "translatedFrom": "History/和平封院.md",
+          "sourceCommitSha": "cd07dab98f",
+          "sourceContentHash": "sha256:b0c333ab70bed898",
+          "sourceBodyHash": "sha256:8a2547a99b2730bc",
+          "translatedAt": "2026-12-14T09:24:13+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 31811,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/heping-hospital-sars-lockdown.md",
+          "translatedFrom": "History/和平封院.md",
+          "sourceCommitSha": "cd07dab98f",
+          "sourceContentHash": "sha256:b0c333ab70bed898",
+          "sourceBodyHash": "sha256:8a2547a99b2730bc",
+          "translatedAt": "2026-12-14T09:24:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 30857,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/heping-hospital-sars-lockdown.md",
+          "translatedFrom": "History/和平封院.md",
+          "sourceCommitSha": "cd07dab98f",
+          "sourceContentHash": "sha256:b0c333ab70bed898",
+          "sourceBodyHash": "sha256:8a2547a99b2730bc",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 30725,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -203699,7 +203790,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/heping-hospital-sars-lockdown.md",
+          "translatedFrom": "History/和平封院.md",
+          "sourceCommitSha": "cd07dab98f",
+          "sourceContentHash": "sha256:b0c333ab70bed898",
+          "sourceBodyHash": "sha256:8a2547a99b2730bc",
+          "translatedAt": "2026-12-14T09:24:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 49077,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -239486,19 +239590,84 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Culture/beyond-beauty-taiwan-from-above.md",
+          "translatedFrom": "Culture/看見台灣.md",
+          "sourceCommitSha": "de81defaa6",
+          "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
+          "sourceBodyHash": "sha256:4028020233d16c36",
+          "translatedAt": "2026-12-14T09:24:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 32817,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Culture/beyond-beauty-taiwan-from-above.md",
+          "translatedFrom": "Culture/看見台灣.md",
+          "sourceCommitSha": "de81defaa6",
+          "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
+          "sourceBodyHash": "sha256:4028020233d16c36",
+          "translatedAt": "2026-12-14T09:24:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 31396,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/beyond-beauty-taiwan-from-above.md",
+          "translatedFrom": "Culture/看見台灣.md",
+          "sourceCommitSha": "de81defaa6",
+          "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
+          "sourceBodyHash": "sha256:4028020233d16c36",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 28975,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Culture/beyond-beauty-taiwan-from-above.md",
+          "translatedFrom": "Culture/看見台灣.md",
+          "sourceCommitSha": "de81defaa6",
+          "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
+          "sourceBodyHash": "sha256:4028020233d16c36",
+          "translatedAt": "2026-12-14T09:24:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 63819,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Culture/beyond-beauty-taiwan-from-above.md",
+          "translatedFrom": "Culture/看見台灣.md",
+          "sourceCommitSha": "de81defaa6",
+          "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
+          "sourceBodyHash": "sha256:4028020233d16c36",
+          "translatedAt": "2026-12-14T09:24:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 39043,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/beyond-beauty-taiwan-from-above.md",
@@ -239517,7 +239686,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Culture/beyond-beauty-taiwan-from-above.md",
+          "translatedFrom": "Culture/看見台灣.md",
+          "sourceCommitSha": "de81defaa6",
+          "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
+          "sourceBodyHash": "sha256:4028020233d16c36",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 29521,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
