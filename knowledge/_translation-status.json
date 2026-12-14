@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T22:02:14+08:00",
-    "zhCommitHead": "302091ea59",
+    "lastUpdated": "2026-12-14T22:15:15+08:00",
+    "zhCommitHead": "9376d41a96",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1232,
+        "fresh": 1233,
         "stale": 25,
         "metadata_stale": 6,
-        "missing": 48,
+        "missing": 47,
         "orphan": 0
       },
       "id": {
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1246,
+        "fresh": 1247,
         "stale": 18,
         "metadata_stale": 9,
-        "missing": 38,
+        "missing": 37,
         "orphan": 0
       },
       "hi": {
@@ -193652,8 +193652,8 @@
           "sourceContentHash": "sha256:b957b5926300d4c5",
           "sourceBodyHash": "sha256:733a16949412b568",
           "translatedAt": "2026-12-14T09:24:32+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9376d41a",
+          "translationLastModified": "2026-12-14T22:02:14+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 60039,
@@ -196011,7 +196011,20 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/kokugo-katei-japanese-speaking-households.md",
+          "translatedFrom": "History/國語家庭.md",
+          "sourceCommitSha": "77532a7ce0",
+          "sourceContentHash": "sha256:ea77b0e4b561dd8a",
+          "sourceBodyHash": "sha256:6840d03902d237e0",
+          "translatedAt": "2026-12-14T09:24:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 45319,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/kokugo-katei-japanese-speaking-households.md",
@@ -196141,7 +196154,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/first-steam-locomotive-tengyun.md",
+          "translatedFrom": "History/第一輛蒸汽火車.md",
+          "sourceCommitSha": "d99c815691",
+          "sourceContentHash": "sha256:8087c0af2c269262",
+          "sourceBodyHash": "sha256:048e640de7172daf",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 35669,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -196156,8 +196182,8 @@
           "sourceContentHash": "sha256:8087c0af2c269262",
           "sourceBodyHash": "sha256:048e640de7172daf",
           "translatedAt": "2026-12-14T09:24:32+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9376d41a",
+          "translationLastModified": "2026-12-14T22:02:14+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 52595,
@@ -234633,8 +234659,8 @@
           "sourceContentHash": "sha256:b642f5cd3b0b85c3",
           "sourceBodyHash": "sha256:4b090c21c12ce0a9",
           "translatedAt": "2026-12-14T13:12:16.602465+00:00",
-          "translationLastCommit": "b179d9b6",
-          "translationLastModified": "2026-12-14T05:33:33+08:00",
+          "translationLastCommit": "9376d41a",
+          "translationLastModified": "2026-12-14T22:02:14+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 56987,
