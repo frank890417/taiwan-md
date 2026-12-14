@@ -1,90 +1,77 @@
 ---
-title: 'Seni Jalanan dan Budaya Grafiti di Taiwan'
-description: 'Seni jalanan Taiwan masuk melalui budaya hip-hop pasca-pencabutan darurat; dari skena bawah tanah di Ximending hingga model "Desa Pelangi" oleh veteran Huang Yung-fu, hingga ruang kreatif legal seperti Pier-2 Kaohsiung.'
+title: 'Seni Jalanan dan Budaya Graffiti di Taiwan'
+description: 'Veteran Huang Yong-fu yang lahir pada 1924, mulai 2008 melukis di dinding permukiman yang akan dibongkar di Taichung, menciptakan Kampung Pelangi yang dikenal kemudian. Pada periode yang sama, di dinding-dinding kota ada kelompok lain: pelaku graffiti yang bergerak antara area graffiti legal di taman tepi sungai dan penyemprotan cat yang melanggar aturan. Artikel ini merangkum di mana boleh melukis, konsekuensi melukis di tempat salah, serta apa yang terjadi setelah Kampung Pelangi berhasil diselamatkan.'
 date: 2026-03-20
 category: 'Culture'
-tags: ['seni jalanan', 'grafiti', 'budaya urban', 'seni publik', 'subkultur']
+tags: ['seni jalanan', 'graffiti', 'budaya urban', 'seni publik', 'subbudaya']
 subcategory: '藝術園區'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-03-20
+lastVerified: 2026-12-14
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣街頭藝術與塗鴉文化.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:88a622a67eb7ef93'
-sourceBodyHash: 'sha256:bdae339216a98cc2'
-translatedAt: '2026-11-18T21:53:59.301760+00:00'
+sourceCommitSha: 'dee2cd3140'
+sourceContentHash: 'sha256:5867a6777eac5ba6'
+sourceBodyHash: 'sha256:0ba43d232ca8dafd'
+translatedAt: '2026-12-14T09:24:19+08:00'
 ---
 
-# Seni Jalanan dan Budaya Grafiti di Taiwan
+# Seni Jalanan dan Budaya Graffiti di Taiwan
 
-> **Ringkasan 30 Detik:** Seni jalanan Taiwan masuk melalui budaya hip-hop setelah pencabutan darurat pada tahun 1987, melewati fase inkubasi skena grafiti bawah tanah pada 1990-an, dan mulai beralih ke kreasi legal pada awal 2000-an. Pada tahun 2008, veteran Huang Yung-fu (黃永阜) mulai melukis dinding di pemukiman militer distrik Nantun, Taichung, yang memicu model "Desa Pelangi" yang banyak ditiru; ruang kreatif seperti Pier-2 Art Center di Kaohsiung secara bertahap menyediakan panggung legal, membawa seni jalanan Taiwan keluar dari dunia bawah tanah dan membentuk estetika lokal yang memadukan simbol budaya asli.
+> **Ringkasan 30 detik:** Di dinding-dinding jalanan Taiwan ada dua aliran. Satu adalah cat semprot pelaku graffiti, tempat yang boleh dilukis terbatas, melukis di tempat salah berarti menghadapi denda bahkan sanksi pidana. Yang lain adalah lukisan dinding komunitas, contoh paling terkenal adalah Kampung Pelangi di Taichung, yang dilukis stroke demi stroke oleh veteran Huang Yong-fu sejak 2008. Tentang tokoh dan konteks graffiti, lihat juga [Seni Jalanan Graffiti Taiwan](/id/art/graffiti-and-street-art-in-taiwan).
 
-Dari tanda semprotan cat di Ximending saat larut malam, hingga undangan pemerintah bagi para seniman untuk menempati kawasan kreatif, seni jalanan Taiwan telah melewati proses evolusi selama hampir tiga dekade, mencerminkan lintasan keterbukaan sosial dan redefinisi ruang kota pasca-pencabutan darurat.
+## Awal Mula Graffiti
 
-## Akar Subkultur Pasca-Pencabutan Darurat
+Kolom Cheng Chih-kai tahun 2016 menyebut Lu Hsueh-yuan sebagai pionir budaya graffiti Taiwan, berpendapat arus ini bermula dari tahun 1990-an saat ia mulai mencoba, lalu dikembangkan oleh pelaku graffiti CHEK、SAME、NOE、REACH、BOUNCE、ANO、Bbrother. [^1]
 
-Pencabutan darurat pada tahun 1987 membuka ruang bagi subkultur di Taiwan. Seiring dengan pelonggaran kontrol terhadap kebebasan berpendapat dan perluasan saluran media Barat, budaya hip-hop mulai memasuki pandangan generasi muda Taiwan pada awal 1990-an. Sebagai salah satu dari empat elemen utama hip-hop, grafiti bersama dengan rap, DJ, dan _breakdance_ membentuk komunitas subkultur bawah tanah di Taipei, yang berpusat di terowongan bawah tanah dan pagar konstruksi di sekitar Ximending dan Jalan Zhongxiao East.
+Di antaranya, REACH mulai graffiti pada 1995, dan pada 1999 menjadi pemimpin kelompok graffiti Kaohsiung, SoulSkool. [^2] Candy Bird lahir 1982, kuliah jurusan lukis minyak, pasca-militer bekerja sebagai desainer grafis, musim semi 2010 mulai melukis dengan cat semen di dinding terbengkalai, sejak itu menjadikan graffiti sebagai profesinya. [^3] Karyanya sering muncul di reruntuhan dan lokasi sengketa hak tanah, boneka kepala besar bergaris kuning-hitam dan mesin dengan senyum suram, digunakan untuk membicarakan alienasi dan tekanan kelas masyarakat modern. [^4] Da Chang Wang lulus dari University of North Texas, masa kuliah menderita sindrom usus iritabel, kemudian menjadikan usus besar sebagai tema kreasi. [^5]
 
-Pada tahap ini, para pelaku grafiti menghadapi hambatan ganda: secara hukum, menyemprotkan cat di ruang publik dianggap sebagai perusakan properti publik; secara estetika, mereka harus mencari cara bagaimana desain tipografi karakter Mandarin dapat berdiri tegak dalam kerangka grafiti Barat. Beberapa pionir mencoba memasukkan garis struktur kaligrafi Han dalam desain _tag_ (tanda tangan), yang meletakkan dasar awal bagi gaya grafiti bahasa Mandarin di kemudian hari.
+## Di Mana Boleh Melukis
 
-Lingkungan kreasi bawah tanah memaksa para seniman untuk menyelesaikannya dalam waktu terbatas, karena karya mereka bisa dihapus kapan saja. Ketidakpastian ini justru memperkuat kohesi komunitas—bertukar kaleng semprot, berbagi informasi lokasi, dan meninggalkan catatan sebelum karya dihapus, menjadi ritme harian budaya grafiti Taiwan pada 1990-an.
+Dinas Sumber Daya Air Kota Taipei menetapkan area graffiti di taman tepi sungai. Pengumuman 2019 mencantumkan 8 lokasi, total 8.110 meter persegi, dicat ulang setiap empat bulan, gratis digunakan, bahasa politik dan gambar/teks tidak pantas akan dihapus. [^6]
 
-## Gelombang Legalisasi dan Efek Desa Pelangi
+Melukis di luar area graffiti, Dinas Lingkungan Hidup Kota Taipei akan menilai sanksi berdasarkan Undang-Undang Pengelolaan Sampah Pasal 27 ayat 2 (mencemari dinding dan benda tetap lainnya di atas tanah) dan meminta pembersihan. [^6] Pasal 50 yang berlaku saat ini menetapkan denda NT$1.200 hingga NT$100.000. [^7] Jika cat semprot merusak atau membuat barang orang lain tidak dapat digunakan, berlaku pula Kitab Undang-Undang Hukum Pidana (KUHP) Pasal 354 tentang kejahatan penghancuran, ancaman pidana penjara paling lama dua tahun, kurungan, atau denda paling banyak NT$15.000. [^8]
 
-Pada awal 2000-an, beberapa kekuatan bergabung dan mengubah ekosistem seni jalanan Taiwan. Karya seniman Inggris Banksy memicu diskusi luas secara global, sementara tokoh seperti Takashi Murakami dari Jepang membuka jalur antara estetika jalanan dan pasar seni; seniman lokal Taiwan juga mulai muncul di kancah internasional, ditambah dengan dorongan kebijakan industri kreatif, yang membuat pemerintah daerah mulai memandang kreasi jalanan dengan perspektif berbeda.
+## Kampung Pelangi (Rainbow Village)
 
-Pada tahun 2008, komunitas militer Chun'an Li di distrik Nantun, Kota Taichung, menghadapi nasib pembongkaran. Veteran Huang Yung-fu mulai melukis dinding di dalam desa tersebut, menggunakan karya berwarna cerah dan bergaya kekanak-kanakan untuk meninggalkan memori bagi komunitas yang hampir menghilang ini. Lukisan tersebut menarik perhatian media, mahasiswa universitas terdekat memulai gerakan petisi untuk pelestarian, dan Desa Pelangi akhirnya berhasil dilestarikan, menjadi sinonim bagi pemukiman lukis di Taiwan yang menarik banyak wisatawan setiap tahunnya. [^1]
+Huang Yong-fu lahir 1924 di Taishan, Guangdong, pernah berpartisipasi dalam Pertempuran Guningtou dan Pertempuran Senjata 823. [^9] Permukimannya berada di Kelurahan Chunan, Kecamatan Nantun, Kota Taichung, terancam dibongkar karena pembagian ulang tanah kota. [^11] Sejak 2008 ia melukis di dinding-dinding. [^10] Tahun 2010, dosen dan mahasiswa Universitas Teknologi Ling Tung dan Universitas Teknologi Hungkuang memperhatikan lukisan-lukisan itu, menginisiasi aksi penyelamatan, dan permukiman akhirnya diselamatkan sebagai Taman Seni Pelangi. [^11]
 
-Efek Desa Pelangi memicu peniruan di seluruh Taiwan: Haomei di Chiayi, Dingxi di Yunlin, dan Shokunin-machi di Pingtung secara berturut-turut menggunakan lukisan komunitas sebagai sarana revitalisasi. Ruang kreatif seperti Huashan 1914 Creative Park, Songshan Cultural and Creative Park, dan Pier-2 Art Center di Kaohsiung juga mulai menyediakan panggung kreasi yang legal, sehingga seniman tidak lagi hanya bisa beraksi di tengah malam. [^2]
+Pengelolaan pasca-penyelamatan tidak damai. Juli 2022, pemerintah kota mempersiapkan proyek renovasi dinding dan meminta pengusaha pindah, pihak pengusaha menutupi lukisan dinding dengan cat sebagai protes, kawasan segera ditutup untuk perbaikan. [^11] Huang Yong-fu meninggal dunia pada 23 Januari 2024, berusia 101 tahun. [^9]
 
-## Seniman Representatif
+## Festival Graffiti Internasional
 
-Beberapa pionir dalam skena seni jalanan Taiwan telah membentuk bahasa visual lokal. **BBROTHER** dikenal dengan citra karakter kartun yang eksentrik; karyanya tersebar di banyak dinding di area kota Taipei, dan citra wajah bulat bermata besar yang ikonik telah menjadi simbol identitas skena grafiti Taipei. **ANO** membangun reputasi melalui gaya geometris abstrak dengan teknik semprotan berlapis, dan merupakan salah satu seniman Taiwan yang lebih awal memasuki lingkaran kurasi grafiti internasional. **Candy Bird** (糖果鳥) memiliki ciri khas ilustrasi garis yang halus dengan nada warna merah muda; karyanya tersebar luas di Instagram dan menjadi suara representatif perspektif perempuan dalam seni jalanan Taiwan. **ECB** (Hendrik Beikirch) adalah seniman Jerman yang terkenal dengan grafiti potret berukuran sangat besar, yang pernah diundang untuk meninggalkan banyak karya berskala besar di Taiwan. **Chang Yao-huang** (REACH/張耀煌) adalah penggerak penting komunitas grafiti awal di Taiwan, yang telah lama berkecimpung dalam kreasi gaya _writing_ di Taipei. [^4]
-
-## Zona Abu-abu Hukum dan Evolusi Institusional
-
-Di Taiwan, menyemprotkan cat tanpa izin pada bangunan orang lain atau fasilitas publik melibatkan tindak pidana perusakan berdasarkan Pasal 354 Kitab Undang-Undang Hukum Pidana, yang secara teori dapat dijatuhi hukкрыть penjara hingga dua tahun. Namun, ketegasan penegakan hukum bervariasi tergantung pada sikap pemerintah daerah; beberapa kabupaten dan kota secara proaktif menyediakan dinding grafiti legal untuk menyalurkan energi kreatif, sementara tempat lain menerapkan strategi penghapusan total. **Sistem Lisensi Seniman Jalanan** mulai diujicobakan oleh beberapa kota pada tahun 2010-an; Kota Taipei merencanakan ruang publik tertentu bagi seniman berlisensi untuk berkarya, mencoba membangun jalur legal bagi pertunjukan jalanan non-komersial dan kreasi visual, meskipun kritik mengenai proses pengajuan yang rumit tidak pernah berhenti.
-
-Selama **Gerakan Bunga Matahari 318 tahun 2014**, para pengunjuk rasa yang menduduki Legislatif meninggalkan banyak grafiti dan kreasi visual di dalam dan luar area gedung; dokumentasi gambar tersebut kemudian masuk ke dalam basis data sejarah seni dan studi gerakan sosial di berbagai universitas, menjadikannya peristiwa tunggal terbesar dalam dokumentasi seni politik Taiwan.
-
-**Insiden Stasiun Taipei tahun 2008** adalah titik lain yang memengaruhi arah kebijakan: serangan grafiti besar-besaran pada fasilitas di sekitar Stasiun Taipei memicu pembersihan terpusat terhadap skena grafiti bawah tanah oleh Kementerian Perhubungan dan kepolisian, yang secara tidak langsung mendorong lingkaran seni untuk mempercepat diskusi mengenai pendirian ruang kreasi legal. [^5]
-
-## Karakteristik Estetika Lokal Seni Jalanan Taiwan
-
-Dibandingkan dengan seni jalanan Eropa dan Amerika yang menekankan semangat pemberontakan konfrontatif, Taiwan mengembangkan estetika jalanan yang bersifat inklusif, di mana penggunaan elemen budaya lokal menjadi ciri khas yang menonjol. Garis-garis pilar naga di kuil, pola geometris ubin bunga, totem tradisional masyarakat adat, hingga palet warna baju biru Hakka, semuanya mendapatkan interpretasi ulang dalam konteks seni jalanan kontemporer, membentuk bahasa visual yang memadukan unsur lama dan baru.
-
-Mekanisme partisipasi komunitas juga merupakan ciri khas model Taiwan. Banyak proyek seni jalanan menggabungkan ide tema bersama dengan penduduk setempat; seniman bertanggung jawab atas eksekusi visual, sehingga karya akhir membawa nilai artistik sekaligus memori komunitas. Model kreasi bersama ini membuat karya lebih sulit dihapus secara sembarangan dan memperdalam hubungan antara seni jalanan dengan sentimen lokal.
-
-Setelah tahun 2010-an, isu lingkungan mulai mengambil porsi yang signifikan dalam seni jalanan Taiwan. Limbah laut, polusi udara, dan konservasi ekologi muncul di sudut-sudut kota melalui ekspresi visual; kompleks bangunan berwarna di Pelabuhan Zhengbin, Keelung, adalah contoh representatif yang menggabungkan revitalisasi wisata dengan penyampaian kesadaran lingkungan. [^3]
-
-## Skena Kontemporer dan Tantangan
-
-Popularitas platform sosial seperti Instagram telah mengubah logika penyebaran seni jalanan secara mendasar. Sebuah karya yang dirancang dengan baik dapat dibagikan secara luas dalam hitungan jam, menjangkau audiens potensial lebih efektif daripada iklan apa pun; sebaliknya, logika "titik foto populer" (_check-in spot_) juga mendorong homogenisasi gaya visual, yang menurut sebagian seniman, tekanan ini melemahkan dorongan orisinalitas dalam berkarya.
-
-Tekanan komersialisasi adalah isu jangka panjang lainnya. Ketika seni jalanan menjadi daya tarik wisata, model replikasi "Desa Lukis" di beberapa daerah cenderung menjadi sekadar formalitas dan kehilangan konteks lokalnya. Bagaimana cara mempertahankan kedalaman kreasi sambil mempromosikan popularitasnya adalah tantangan yang masih terus dicari solusinya oleh skena seni jalanan Taiwan.
-
-Teknologi digital juga membuka kemungkinan baru. Proyeksi dinamis pada dinding bangunan, lukisan interaktif yang digabungkan dengan fungsi AR ponsel, hingga penggunaan cetak digital sebagai pengganti semprotan manual, membuat definisi dan cakupan seni jalanan terus meluas dengan cepat, serta memungkinkan lebih banyak kreator dari latar belakang non-formal untuk memasuki bidang ini.
-
-**Pow! Wow! Taiwan**, yang diselenggarakan sejak tahun 2016, adalah festival seni jalanan internasional terbesar di Taiwan. Selama festival, seniman jalanan dari Hawaii, Asia, dan Eropa diundang untuk menyelesaikan mural besar secara legal di kota-kota seperti Taipei dan Taichung, mendorong koneksi antara kreator lokal dengan skena internasional, serta menyediakan konteks kurasi yang lebih tinggi bagi seni jalanan di luar sekadar topik pariwisata. [^6]
+Festival seni Pow! Wow! asal Hawaii pernah datang ke Taiwan. November 2015 saat pertama kali ke Tainan, lima seniman Taiwan dan lima seniman asing melukis di Tainan Cultural Creative Park, Jalan Hai'an, dan lain-lain. Sebelumnya, turné sudah mengunjungi Tokyo, Taipei, dan Taichung. [^12]
 
 ## Referensi
 
-[^1]: [Rainbow Village — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BD%A9%E8%99%B9%E7%9C%B7%E6%9D%91) — Catatan sejarah Rainbow Village di Distrik Nantun, Taichung, proses awal lukisan Huang Yung-fu, serta gerakan pelestariannya.
+[^1]: [Di Sudut Kota, Membuka Pintu untuk Graffiti — Digital Era, Kolom Cheng Chih-kai](https://www.bnext.com.tw/article/39693/BN-2016-05-25-160625-178) — Lu Hsueh-yuan dan daftar pelaku graffiti awal Taiwan, pendapat pribadi penulis.
 
-[^2]: [Pusat Seni Pier-2 — Wikipedia](https://zh.wikipedia.org/wiki/%E9%A7%812%E8%97%9D%E8%A1%93%E7%89%B9%E5%8D%80) — Sejarah perkembangan dan pengenalan ruang pameran di Pusat Seni Pier-2, Kaohsiung.
+[^2]: [Reach's Street Art — Neocha](https://neocha.com/magazine/reachs-street-art/) — Tahun mulai REACH dan SoulSkool.
 
-[^3]: [Pelabuhan Zhengbin — Wikipedia](https://zh.wikipedia.org/wiki/%E6%AD%A3%E6%BF%B1%E6%BC%81%E6%B8%AF) — Rencana revitalisasi Pelabuhan Zhengbin di Keelung dan latar belakang terbentuknya gugusan bangunan berwarna-warni.
+[^3]: [Hubungan Antara "Seni Graffiti" dan Simbol "Generasi Pesimis" (Bagian 1) — The Critical Review Network](https://www.thenewslens.com/article/151636) — Tahun lahir, pendidikan, dan proses memulai graffiti Candy Bird.
 
-[^4]: [Peta Seni Jalanan Taiwan — Street Art Taiwan](https://streetarttaiwan.com/) — Basis data yang mencatat lokasi karya seni jalanan dan informasi seniman di berbagai kota di Taiwan.
+[^4]: [Wawancara Pelaku Graffiti Candy Bird — Ulang Tayang Pusat Seni Zuncai](https://www.lianggallery.com/wp-content/uploads/2015/03/CANDY-BIRD_2012.11.pdf) — Lokasi munculnya karya, boneka kepala besar kuning-hitam, dan tema kreasi.
 
-[^5]: [Diskusi Peraturan Otonomi Pengelolaan Grafiti Kota Taipei — Pemerintah Kota Taipei](https://www.gov.taipei/) — Evolusi kebijakan pengelolaan grafiti jalanan di Kota Taipei.
+[^5]: ["Berkreasi Seperti Saya Buang Air Besar": Wawancara Khusus Seniman Graffiti Da Chang Wang — The Critical Review Network](https://www.thenewslens.com/article/58101) — Pendidikan dan sindrom usus iritabel Da Chang Wang.
 
-[^6]: [Situs Resmi Pow! Wow! Taiwan](https://powwowtaiwan.com/) — Catatan kegiatan tahunan Festival Seni Jalanan Internasional Taiwan.
+[^6]: [8 Lokasi Dinding Graffiti Tepi Sungai Kota Taipei Dibuka — Newtalk, 2019-09-05](https://newtalk.tw/news/view/2019-09-05/295072) — Skala, aturan area graffiti Dinas Sumber Daya Air, dan dasar pengambilan tindakan graffiti di luar area.
+
+[^7]: [Pasal 50 Undang-Undang Pengelolaan Sampah — Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050001&flno=50) — Besaran denda yang berlaku.
+
+[^8]: [Pasal 354 KUHP — Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=354) — Ancaman pidana kejahatan penghancuran.
+
+[^9]: [Kakek Pelangi Huang Yong-fu Meninggal Dunia Berusia 101 Tahun — Storm Media, 2024-01-23](https://www.storm.mg/article/4997774) — Tahun lahir, asal, pengalaman perang, dan tanggal meninggal.
+
+[^10]: ['Kakek Pelangi' Huang Meninggal Dunia Usia 101 Tahun — Taipei Times, 2024-01-24](https://www.taipeitimes.com/News/taiwan/archives/2024/01/24/2003812555) — Permukiman Nantun terancam dibongkar, melukis sejak 2008.
+
+[^11]: [Kampung Pelangi — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BD%A9%E8%99%B9%E7%9C%B7%E6%9D%91) — Aksi penyelamatan 2010, insiden penutupan cat 2022, dan penutupan kawasan.
+
+[^12]: [Seniman Graffiti Memperindah Tainan — Taipei Times, 2015-12-03](https://www.taipeitimes.com/News/lang/archives/2015/12/03/2003633867) — Babak Pow! Wow! Tainan dan kota-kota turné sebelumnya.
 
 ## Bacaan Lanjutan
 
-- [Seni Kontemporer Taiwan](/id/art/contemporary-art) — Persimpangan antara seni jalanan Taiwan dan ekosistem seni kontemporer
-- [Musik Elektronik dan Budaya Pesta di Taiwan](/id/music/taiwan-electronic-music-and-party-culture) — Skena musik elektronik yang berbagi akar subkultur dengan seni jalanan
+- [Seni Jalanan Graffiti Taiwan](/id/art/graffiti-and-street-art-in-taiwan) — Jalur Lu Hsueh-yuan, Da Chang Wang, REACH, dan Candy Bird
+- [Seni Publik Taiwan](/id/art/taiwan-public-art) — Jenis lain seni ruang publik yang melalui prosedur deliberasi
+- [Ximending](/id/geography/ximending) — Taman bertema film dan lokasi graffiti jalanan

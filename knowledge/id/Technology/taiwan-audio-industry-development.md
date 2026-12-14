@@ -1,6 +1,6 @@
 ---
 title: 'Perkembangan Industri Audio Taiwan'
-description: 'Dimulai dari manufaktur OEM untuk Jepang dan AS pada 1970-an, industri audio Taiwan telah mengakumulasi teknologi dari radio, pemutar kaset, hingga audio digital CD, dan kini beralih ke merek sendiri serta produk bernilai tinggi.'
+description: 'Banyak pabrik speaker, amplifier, dan komponen elektroakustik di Taiwan bermula dari manufaktur kontrak (OEM) untuk merek asing. Pioneer Jepang mendirikan pabrik speaker melalui usaha patungan di Taiwan pada 1970, Melody di Taichung memulai dari mikrofon walkie-talkie, USHER berkembang dari toko suku cadang impor menjadi merek mandiri yang memenangkan penghargaan "Best of the Best" dari majalah audio AS The Absolute Sound pada 2005, sementara ada pula pabrik komponen akustik seperti Kongtech.'
 date: 2026-03-19
 category: 'Technology'
 tags:
@@ -11,7 +11,7 @@ tags:
     'Hi-Fi',
     'Audio Profesional',
   ]
-subcategory: '音響產業'
+subcategory: '半導體與硬體'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-19
@@ -19,148 +19,53 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣音響產業發展.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:191d728a3d2dbffa'
-sourceBodyHash: 'sha256:ed41f6caa1b5d8ba'
-translatedAt: '2026-11-18T19:45:00.054092+00:00'
+sourceCommitSha: '301e4e5a4e'
+sourceContentHash: 'sha256:118ecb4a3e16ef86'
+sourceBodyHash: 'sha256:f60423948d02378a'
+translatedAt: '2026-12-14T09:24:19+08:00'
 ---
 
 # Perkembangan Industri Audio Taiwan
 
-## Ringkasan 30 Detik
+> **Ringkasan 30 Detik**: Banyak produsen speaker, amplifier, dan komponen elektroakustik di Taiwan memulai bisnis mereka dengan menjadi manufaktur kontrak (OEM) bagi merek asing[^1]. Perusahaan Pioneer dari Jepang telah mendirikan pabrik speaker melalui usaha patungan di Taiwan sejak tahun 1970[^2]. Melody (美律) yang berbasis di Taichung memulai usahanya dari mikrofon untuk walkie-talkie radio, yang kemudian melantai di bursa saham dan kini fokus pada produk hiburan, speaker, serta baterai[^3][^4]. USHER, yang juga berada di Taichung, awalnya adalah toko kecil yang menjual suku cadang audio impor sekaligus jasa perbaikan; pada tahun 2005, speaker lantai (floorstanding) buatannya berhasil meraih penghargaan "Best of the Best" dalam ajang Golden Ear Awards dari majalah audio Amerika, _The Absolute Sound_[^1].
 
-Industri audio Taiwan menggabungkan teknologi manufaktur elektronik presisi dengan keahlian teknik akustik. Dimulai dari OEM (Original Equipment Manufacturer) pada tahun 1970-an, industri ini berkembang menjadi rantai pasokan yang mencakup audio konsumen, audio profesional, hingga audio otomotif. Dengan didominasi oleh perusahaan kecil dan menengah (UKM), Taiwan memiliki posisi penting di pasar manufaktur audio global dan dalam beberapa tahun terakhir telah beralih ke pengembangan merek sendiri serta produk kelas atas.
+**Kata Kunci**: Komponen elektroakustik, manufaktur kontrak audio, speaker Hi-Fi, merek mandiri
 
-**Kata Kunci**: Teknologi akustik, manufaktur audio, audio Hi-Fi, audio profesional, komponen elektroakustik
+## Bermula dari Manufaktur Kontrak
 
-## Sejarah Perkembangan Industri
+Investasi asing telah menempatkan produksi speaker di Taiwan sejak lama. Kronologi resmi perusahaan Pioneer mencatat bahwa pada tahun 1970, mereka mendirikan pabrik manufaktur speaker Monetec Electronic di Taiwan melalui usaha patungan dengan kepemilikan saham setengah, dan mulai beroperasi pada Agustus tahun yang sama[^2].
 
-Enam puluh tahun sejarah industri audio Taiwan dapat dibagi menjadi tiga tahap utama: dimulai dari menerima pesanan manufaktur Jepang dan AS pada 1970-an, melonjak melalui teknologi digital pada 1990-an, hingga bertransformasi menuju merek sendiri dan peningkatan nilai tambah setelah tahun 2000-an. Setiap tahap menggunakan kemampuan manufaktur yang diakumulasi dari tahap sebelumnya sebagai batu loncatan untuk bergerak menuju nilai tambah yang lebih tinggi.
+Publikasi berbahasa Inggris milik pemerintah, _Taiwan Today_, dalam sebuah laporan tahun 2006 menuliskan bahwa mayoritas produsen speaker, amplifier, dan pemutar CD di Taiwan memulai langkah mereka dari manufaktur kontrak, memproduksi barang untuk merek asing selama bertahun-tahun, hingga akhirnya mengakumulasi kemampuan untuk membuat perangkat Hi-Fi (High Fidelity) berkualitas tinggi[^1]. Meskipun skala manufaktur kontraknya sangat besar, merek milik mereka sendiri jarang dikenal luas. Sun Liu, pendiri pabrik speaker Calix di Tainan, dalam sebuah wawancara menggambarkan bahwa skala manufaktur kontrak industri audio Taiwan adalah yang terbesar di dunia, namun hampir tidak terlihat di pasar kelas atas[^1].
 
-### Era Manufaktur OEM (1970-an–1980-an)
+## Menggunakan Nama Sendiri
 
-Pada 1970-an, merek seperti Pioneer dan Technics dari Jepang mendirikan pabrik di Taiwan, sementara Harman Kardon dan JBL dari Amerika Serikat mempercayakan manufaktur kepada perusahaan Taiwan. Produk utamanya adalah radio AM/FM dan pemutar kaset. Tahap ini meletakkan dasar teknis industri audio Taiwan: desain sirkuit dan teknologi manufaktur berpindah dari modal asing ke lokal, rantai pasokan komponen elektroakustik mulai terbentuk, dan generasi pertama talenta teknik audio dilatih langsung di lokasi pabrik.
+USHER didirikan oleh Tsai Lien-shui (蔡連水) di Taichung pada tahun 1972[^6]. Awalnya, perusahaan ini menjual suku cadang audio impor dan menerima jasa perbaikan; setelah mengumpulkan pengalaman, mereka mulai merakit produk sendiri[^1]. Nama merek tersebut berasal dari nama panggilan pemiliknya, "A-Shui", atas saran seorang guru bahasa Inggris di Taichung[^7]. Seorang manajer perusahaan mengenang dalam wawancara bahwa pada tahun 1970-an, ada seorang pelanggan yang memuji kualitas produknya, namun kemudian melontarkan komentar sinis: barang dengan label "Made in Taiwan" tidak cocok untuk dijadikan hadiah. Sejak saat itu, Tsai Lien-shui bertekad untuk menciptakan sesuatu yang lebih baik daripada barang impor dengan harga yang lebih rendah[^1].
 
-### Peningkatan Teknologi (1990-an–2000-an)
+Selanjutnya, USHER terus berinvestasi dalam peralatan manufaktur dan pengujian, serta bekerja sama dengan desainer speaker asal Amerika, Joseph D'Appolito, untuk menangani desain crossover dan penyetelan suara (_tuning_). Pada tahun 2005, seri speaker lantai Dancer miliknya memenangkan penghargaan "Best of the Best" di Golden Ear Awards, menjadikannya produk Asia pertama yang menerima kehormatan tersebut[^1]. Manajer tersebut dalam wawancara yang sama mengutip pandangan sang pemilik: bisnis manufaktur kontrak mungkin bisa digantikan oleh orang lain, tetapi merek sendiri tidak akan tergantikan[^1].
 
-Gelombang manufaktur pemutar CD pada 1990-an memungkinkan produsen Taiwan menguasai teknologi pemrosesan audio digital dan kemampuan pemesinan presisi. Pada awal 2000-an, popularitas komputer pribadi mendorong permintaan speaker multimedia, yang memicu kebangkitan cepat perusahaan seperti Creative Technology (創新) dan Juwei (巨微) melalui produk berukuran kecil dengan rasio harga-performa yang tinggi untuk pasar massal.
+## Sisi Produsen Komponen
 
-### Pengembangan Berbasis Merek (2000-an–Sekarang)
+Banyak suara yang kita dengar setiap hari berasal dari pabrik komponen yang mereknya tidak terlihat. Catatan sejarah perusahaan Melody menyebutkan bahwa Liao Lu-li (廖祿立) dan Wei Wen-chieh (魏文傑) mendirikan "Melody Electronics" pada tahun 1976 dengan modal NT$1,5 juta, di mana produk pertamanya adalah mikrofon untuk radio walkie-talkie frekuensi warga (_Citizen Band_/CB). Pada tahun 1980, perusahaan ini menjadi produsen pertama di Taiwan yang memproduksi speaker ultra-tipis secara massal[^3]. Saat ini, Melody utamanya bergerak di bidang produk hiburan, speaker, dan baterai[^4]; pada tahun 2008, mereka juga menyumbangkan peralatan untuk membantu pendirian laboratorium elektroakustik di Universitas Feng Chia[^3].
 
-Setelah tahun 2000, industri audio Taiwan berkembang menuju branding dan peningkatan nilai tambah. Merek Hi-Fi seperti USHER dan Xiangyun (響韻) membangun reputasi di pasar internasional; produsen audio profesional seperti Merry Electronics (美律) dan Kongkong (康控) memimpin dalam hal teknologi; sementara grup besar seperti Chimei (奇美) dan Hon Hai (鴻海/Foxconn) merambah ke pasar audio otomotif. Dari sisi teknis, produsen Taiwan telah melangkah dari sekadar manufaktur menjadi desain akustik mandiri, berinvestasi dalam riset pemrosesan sinyal digital (DSP), serta mengembangkan teknologi transmisi audio nirkabel sebagai fondasi kompetisi tahap berikutnya.
+Sementara itu, bisnis utama dari perusahaan publik Kongtech (康控) adalah konektor elektronik dan komponen akustik[^5].
 
-## Struktur Industri dan Produsen Utama
+**Bacaan Lanjutan**:
 
-Industri audio Taiwan membentuk sistem pembagian kerja vertikal mulai dari komponen hulu hingga produk jadi di hilir. Sektor hulu berfokus pada manufaktur komponen elektroakustik, sektor menengah bertanggung jawab atas desain sistem dan manufaktur, sedangkan sektor hilir terdiri dari produsen merek sendiri yang menghadapi pasar. UKM mendominasi di setiap tingkatan dengan tingkat spesialisasi yang tinggi.
-
-**Hulu: Komponen Kunci**
-
-- **Merry Electronics (美律實業)**: Salah satu pemasok komponen elektroakustik terbesar di dunia[^4]
-- **Kongkong Investment (康控投資)**: Spesialis dalam unit driver kelas atas
-- **Fengda Technology (豐達科技)**: Mikrofon dan speaker mikro
-
-**Menengah: Desain dan Manufaktur**
-
-- **Puyin Electronics (普音電子)**: Integrasi sistem audio profesional
-- **Hongbai Technology (鴻佰科技)**: Manufaktur audio otomotif
-- **Winbond Semiconductor (穩懋半導器)**: Chip penguat frekuensi tinggi (bisnis utamanya adalah chip GaAs untuk komunikasi nirkabel, namun juga memasok chip penguat frekuensi tinggi untuk audio; berperan sebagai pendukung dalam rantai pasokan audio)
-
-**Hilir: Pemasaran Merek**
-
-- **USHER**: Merek speaker Hi-Fi internasional
-- **Xiangyun (響韻)**: Spesialis amplifier tabung vakum
-- **Creative Technology Ltd. (創新科技)**: Pemimpin produsen audio multimedia (Catatan: Creative Technology adalah perusahaan Singapura yang juga memiliki bisnis di Taiwan, namun secara esensi merupakan perusahaan Singapura, bukan produsen Taiwan)
-
-### Segmentasi Pasar
-
-**Audio Konsumen**
-
-- Speaker Multimedia: Creative dan Juwei sebagai produsen utama
-- Speaker Bluetooth: Didominasi manufaktur OEM dengan tingkat branding yang lebih rendah
-- Audio Hi-Fi: Merek premium seperti USHER dan Xiangyun
-
-**Audio Profesional**
-
-- Audio Panggung: Merry Electronics dan Kongkong memasok merek besar internasional
-- Audio Penyiaran: Merek lokal memiliki daya saing di pasar Asia
-- Peralatan Rekaman: Fokus pada manufaktur OEM dan layanan teknis
-
-**Audio Otomotif**
-
-- Manufaktur Head Unit: Melibatkan pemain besar seperti Hon Hai dan Chimei
-- Audio Kelas Atas: Kerja sama teknologi dengan merek audio internasional
-- Audio Kendaraan Listrik (EV): Peluang pasar yang sedang berkembang
-
-## Pengembangan Teknologi dan Inovasi
-
-Daya saing teknis industri audio Taiwan berasal dari akumulasi jangka panjang dalam tiga dimensi: teknik akustik, pemrosesan sinyal digital, dan manufaktur presisi. Kombinasi ketiganya memungkinkan produsen melayani pelanggan Hi-Fi kelas atas sekaligus memenuhi persyaratan ketat manufaktur massal.
-
-### Kemampuan Teknologi Inti
-
-Industri audio Taiwan telah mengakumulasi tiga tingkat kemampuan inti: desain akustik (desain dan penyetunan unit driver, optimasi struktur kabinet, simulasi pengujian medan suara), pemrosesan sinyal digital (aplikasi chip DSP dan algoritma, desain crossover digital, teknologi peningkatan kualitas suara), serta manufaktur presisi (pemesinan presisi tinggi, pelapisan permukaan, lini produksi otomatis). Integrasi ketiga kemampuan ini memungkinkan produsen Taiwan melayani pasar Hi-Fi premium sekaligus kebutuhan manufaktur skala besar.
-
-### Kasus Inovasi Teknologi
-
-USHER Audio meraih apresiasi tinggi dari berbagai media audio internasional berkat teknologi unit tweeter berlian yang unik dan laboratorium pengujian speaker yang lengkap. Merry Electronics[^4] mengambil jalur produksi massal dengan mengembangkan unit driver berperforma tinggi berukuran mikro, berinvestasi dalam riset teknologi peredam kebisingan aktif (ANC), serta membangun pusat pengujian akustik global. Xiangyun Electronics mengambil pendekatan berbeda dengan menggabungkan estetika retro dan teknologi sirkuit modern untuk menciptakan amplifier tabung vakum, mengukuhkan posisi mereknya di pasar audio kelas atas Eropa dan Amerika.
-
-## Posisi Pasar Global
-
-Posisi Taiwan dalam rantai pasokan audio global didasarkan pada kekuatan manufaktur yang didukung oleh diferensiasi merek Hi-Fi kelas atas, membentuk strategi pasar dua jalur (dual-track). Sektor manufaktur memenangkan kepercayaan merek internasional melalui kualitas produksi dan manajemen waktu pengiriman, sementara sektor merek menembus pasar premium Eropa dan Amerika melalui kemampuan desain akustik.
-
-### Kekuatan Manufaktur
-
-Industri manufaktur audio Taiwan memiliki posisi yang tidak dapat diabaikan dalam rantai pasokan global (pangsa pasar spesifik menunggu konfirmasi laporan industri[^2]), terutama memimpin dalam pasar manufaktur speaker Hi-Fi kelas atas[^2], menjadikannya basis produksi penting bagi peralatan audio profesional dunia. Dalam hal standar teknis, produsen Taiwan mempertahankan hubungan kerja sama jangka panjang dengan klien merek internasional melalui kualitas manufaktur yang stabil, desain produk yang kuat serta kemampuan kustomisasi, dan manajemen rantai pasokan serta pengiriman yang akurat.
-
-### Keunggulan Kompetitif
-
-Keunggulan kompetitif industri audio Taiwan dibangun di atas tiga pilar: teknologi pemesinan presisi yang matang dan sistem manajemen kualitas yang lengkap (kekuatan manufaktur); integrasi rantai pasokan yang lengkap dari hulu ke hilir dengan ketersediaan komponen lokal dan respons cepat terhadap kebutuhan; serta sumber daya manusia yang mencakup talenta teknik akustik, dasar teknologi elektro-mekanikal, dan kemampuan integrasi lintas disiplin. Ketiganya saling memperkuat untuk membentuk keunggulan industri yang sulit ditiru.
-
-## Tantangan Industri dan Transformasi
-
-### Tantangan Utama
-
-Industri audio Taiwan menghadapi tekanan tiga arah: keunggulan biaya manufaktur dari Tiongkok daratan ditambah dengan persaingan biaya dari basis manufaktur baru di Asia Tenggara menekan margin laba OEM; teknologi analog tradisional perlu beralih ke digitalisasi dan kecerdasan (smart), sementara teknologi audio nirkabel berkembang sangat cepat yang memperpendek siklus pengembalian investasi teknologi; serta ledakan pasar musik streaming, earphone TWS (True Wireless Stereo), dan kebangkitan speaker pintar telah mendefinisikan ulang ekspektasi konsumen terhadap produk audio.
-
-### Strategi Transformasi
-
-Strategi transformasi mencakup tiga arah: peningkatan nilai melalui pengembangan produk kelas atas dan penguatan merek sendiri; inovasi teknologi yang berfokus pada pemrosesan audio berbasis AI, audio 3D, dan penyesuaian suara personal; serta pasar baru yang membidik audio otomotif (lingkungan senyap kendaraan listrik menciptakan kebutuhan baru), teknologi audio VR/AR, dan integrasi audio rumah pintar.
-
-## Tren Pengembangan Masa Depan
-
-Dalam lima hingga sepuluh tahun ke depan, tiga jalur teknologi—digitalisasi cerdas, teknologi audio nirkabel, dan efek suara imersif—akan maju secara bersamaan dan berintegrasi dengan tiga bidang aplikasi baru: kendaraan listrik, metaverse, dan medis, membuka ruang baru bagi industri audio Taiwan melampaui manufaktur tradisional.
-
-### Arah Pengembangan Teknologi
-
-Pengembangan teknologi berfokus pada tiga arah: digitalisasi dan kecerdasan (optimasi kualitas suara AI, penyesuaian akustik personal, integrasi kontrol suara), teknologi audio nirkabel (protokol transmisi berkualitas tinggi, sistem multi-ruangan, stereo nirkabel sejati), dan efek suara imersif (suara spasial 3D, surround virtual, penyesuaian efek suara berbasis biofeedback). Arah-arah ini memerlukan kemampuan teknologi komposit yang melintasi bidang akustik, elektronik, dan perangkat lunak, yang merupakan area di mana keunggulan integrasi lintas industri Taiwan dapat dimanfaatkan.
-
-### Bidang Aplikasi Baru
-
-Dalam hal aplikasi baru, lingkungan senyap pada kendaraan listrik menciptakan kebutuhan baru bagi hiburan audio dalam mobil dan teknologi peredam kebisingan aktif, yang merupakan bidang dengan keunggulan penetrasi tinggi bagi produsen Taiwan. Audio metaverse mencakup desain suara spasial VR/AR, audio kolaborasi jarak jauh, dan sistem efek suara konser virtual, di mana skala pasarnya masih dalam tahap pembentukan. Audio medis (perangkat alat bantu dengar, peralatan terapi musik, terapi audio kesehatan mental) merupakan tren jangka panjang yang akan berkembang seiring dengan kebutuhan masyarakat yang menua.
-
-## Dukungan Kebijakan dan Kolaborasi Industri
-
-Pemerintah dan asosiasi industri memberikan dukungan sistematis melalui tiga tingkat: bimbingan riset dan pengembangan (R&D), pelatihan talenta, dan koneksi internasional, guna melengkapi kekurangan struktural UKM dalam hal modal dan sumber daya.
-
-### Kebijakan Pemerintah
-
-Dukungan kebijakan pemerintah terutama berasal dari dua saluran: bimbingan peningkatan industri (Program Promosi Industri Mesin Cerdas Kementerian Ekonomi, bimbingan transformasi digital UKM, pengurangan pajak investasi R&D) dan pelatihan talenta (pembangunan departemen teknik akustik di perguruan tinggi, program kerja sama industri-akademisi, program perekrutan talenta luar negeri).
-
-### Kolaborasi Industri
-
-Dari sisi kolaborasi industri, Asosiasi Pengembangan Teknologi Industri Audio, Aliansi Teknologi Komponen Elektroakustik, dan Aliansi Industri Elektronik Otomotif bertanggung jawab mengintegrasikan sumber daya R&D; secara eksternal, koneksi internasional diperluas melalui kerja sama teknologi dengan merek audio Eropa dan Amerika, partisipasi dalam pameran audio internasional, serta pembangunan pusat teknologi di luar negeri.
-
-## Pandangan ke Depan dan Saran
-
-Industri audio Taiwan menghadapi tekanan tiga kali lipat dari persaingan biaya, transformasi teknologi, dan perubahan pasar. Inti dari transformasi adalah: membangun merek sendiri dan diferensiasi teknologi di atas fondasi manufaktur presisi. Jalur kuncinya meliputi investasi dalam teknologi digitalisasi dan kecerdasan, beralih dari OEM ke merek sendiri, melakukan penetrasi ke bidang aplikasi baru seperti kendaraan listrik dan metaverse, membina talenta integrasi lintas disiplin, serta membangun hubungan kerja sama teknologi yang lebih dalam dengan mitra internasional. Kemampuan untuk mengubah energi teknis yang diakumulasi dari manufaktur menjadi nilai tambah merek (brand premium) akan menentukan posisi jangka panjang industri audio Taiwan dalam rantai nilai global.
+- [Perusahaan Kecil Menengah Taiwan dan Juara Tersembunyi](/id/economy/taiwan-smes-and-hidden-champions) — Bagaimana pabrik skala menengah yang bermula dari manufaktur kontrak dapat memantapkan posisi dalam pembagian kerja internasional
+- [Computex](/id/technology/computex) — Pameran tahunan industri elektronik Taiwan kepada dunia
 
 ## Referensi
 
-[^1]: [Badan Pengembangan Industri Kementerian Ekonomi](https://www.ida.gov.tw/) — Dahulu Biro Industri, direorganisasi pada September 2023, otoritas kebijakan industri audio Taiwan
+[^1]: [The sweet sounds of success (Taiwan Today, 2006-08-11)](https://taiwantoday.tw/Economics/Top-News/8073/The-sweet-sounds-of-success%253B-World-switches-on-to-Taiwan%2527s-high-end-speakers%252C-amps-and-CD-players) — Laporan lapangan mengenai transisi pabrik audio Taiwan dari manufaktur kontrak ke merek mandiri, termasuk konten wawancara dengan USHER dan Calix
 
-[^2]: [Lembaga Internasional Teknologi Produk ITRI "Analisis Tren Industri Audio"](https://ieknet.iek.org.tw/) — Analisis skala industri audio Taiwan dan pasar OEM
+[^2]: [Kronologi Perusahaan Pioneer (sejak 1968)](https://global.pioneer/en/corp/info/history/chronology/archives/1968/) — Pendirian pabrik manufaktur speaker Monetec Electronic di Taiwan melalui usaha patungan pada tahun 1970
 
-[^3]: [Persatuan Industri Elektro-Elektronik Wilayah Taiwan (TEEMA)](https://www.teema.org.tw/) — "Buku Tahunan Industri Audio", statistik produsen dan nilai produksi industri audio Taiwan
+[^3]: [Tentang Melody: Catatan Sejarah Perusahaan](https://www.merry.com.tw/about) — Penjelasan mandiri Melody mengenai proses pendirian, produk awal, dan laboratorium elektroakustik
 
-[^4]: [Situs Web Resmi Merry Electronics](https://www.merry.com.tw/) — Produk komponen elektroakustik dan informasi perusahaan; Creative Technology Ltd. adalah perusahaan Singapura, bukan produsen Taiwan
+[^4]: [Data Dasar Perusahaan Melody (2439)](https://tw.stock.yahoo.com/quote/2439.TW/profile) — Tanggal pendirian terdaftar pada 24 Desember 1975, mencantumkan lini bisnis utama
 
-[^5]: [Dokumen Teknis Bagian Taiwan Audio Engineering Society (AES)](https://www.aes.org/) — Standar teknik akustik internasional dan hasil penelitian
+[^5]: [Data Dasar Perusahaan Kongtech-KY (4943)](https://tw.stock.yahoo.com/quote/4943.TW/profile) — Bisnis utama adalah konektor elektronik dan komponen akustik
+
+[^6]: [Usher Fokus pada Audio, Merambah Pasar Internasional dan Meraih Kemenangan (Economic Daily News, 2015-10-25)](https://sdgs.udn.com/sdgs/story/8874/1270451) — Pendirian USHER oleh Tsai Lien-shui di Taichung pada tahun 1972 dan perjalanan perusahaan
+
+[^7]: [Merek Mandiri Usher Diambil dari Nama "A-Shui" (Economic Daily News, 2015-10-25)](https://sdgs.udn.com/sdgs/story/8874/1270455) — Asal-usul nama merek
