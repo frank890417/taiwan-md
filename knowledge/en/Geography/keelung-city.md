@@ -113,15 +113,15 @@ Then came 1984.
 
 "**In 1984, (Keelung Port) rose to become the world's 7th largest container port**."[^17] This was the historical peak of Keelung as a port. A small port receiving 3,000 mm of rainfall was once the seventh node in the global shipping network.
 
-![Aerial view of Keelung Port, 2017. The port skeleton established during the five phases of Japanese-era construction continues to this day. After the historical peak of being the world's 7th largest container port in 1984, it declined year by year, falling to 113th in the world and 4th largest commercial port in Taiwan in 2018.](/article-images/geography/keelung-03.webp)
+![Aerial view of Keelung Port, 2017. The port skeleton established during the five phases of Japanese-era construction continues to this day. After the historical peak of being the world's 7th largest container port in 1984, it declined year by year.](/article-images/geography/keelung-03.webp)
 
 ### Then Three Things Happened at Once
 
 Starting in the late 1960s, Kaohsiung Port, leveraging its vast hinterland and container terminal expansion, overtook Keelung Port — constrained by its limited hinterland — beginning in 1969[^18]. In 1979, Taoyuan Chiang Kai-shek International Airport opened, and Taiwan's passenger gateway shifted from Keelung Port to Taoyuan. No one came to Taiwan by ship anymore. In the 1980s, the mining economy of Jinguashi, Jiufen, and Ruifang collapsed, and Keelung Port's largest hinterland industry vanished.
 
-Three things happened at once, and Keelung Port fell from seventh in the world to 113th in the world and the 4th largest commercial port in Taiwan in 2018[^19]. "**From 2.09 million TEU in 2005, it declined to 1.45 million TEU in 2015, a reduction of 30%**" (The Reporter, "130 Years of Keelung Port Construction"[^17]).
+Three things happened at once, and Keelung Port kept sliding down from seventh in the world. Once Taipei Port began handling containers in 2009, the blow was direct: "**From 2.09 million TEU in 2005, it declined to 1.45 million TEU in 2015, a reduction of 30%**" (The Reporter, "130 Years of Keelung Port Construction," 2016[^17]).
 
-> **✦** "**The port industry is Keelung's locomotive industry — when it moves, there is boundless vitality; once it stops, it is as listless as it is now.**" (The Reporter, quoting a Keelung port worker[^17])
+> **✦** "**The port industry is Keelung's locomotive industry — when it moves, there is boundless vitality; once it stops, it is as listless as it is now.**" (Tsao Yu-min, chairman of the Keelung-based Nanchang Shipping Agency, interviewed by The Reporter in 2016[^17])
 
 ## The Fuzhou Pot-Border Porridge of Miaokou, the Mung Bean Pastry of 1882
 
@@ -164,11 +164,11 @@ This is a small city of 360,000 people. But among these 360,000 people, some cam
 
 In April 2026, Keelung's population was 359,102, having fallen below 360,000[^28].
 
-Cross-county commuting rate: highest in the nation at 39.2%[^17]. Vacancy rate: 26%. The Reporter's "130 Years of Keelung Port Construction" wrote it plainly: "**Keelung claims two national number-ones: a cross-county commuting rate of 39.2% for those aged 15 and over, and a vacancy rate of 26%**"[^17]. From another The Reporter article on the recall vote, the most common sentiment from citizens interviewed was exhaustion: "It doesn't matter who's in charge" (village chief Dai Xueli, recall coverage)[^27].
+Cross-county commuting rate: highest in the nation at 39.2%[^17]. Vacancy rate: 26%. These are figures from the 2010 population and housing census; The Reporter's "130 Years of Keelung Port Construction" (2016) wrote it plainly: "**Keelung claims two national number-ones: a cross-county commuting rate of 39.2% for those aged 15 and over, and a vacancy rate of 26%**"[^17]. From another The Reporter article on the recall vote, the most common sentiment from citizens interviewed was exhaustion: "It doesn't matter who's in charge" (village chief Dai Xueli, recall coverage)[^27].
 
 In 2025, the Keelung City Government raised the childbirth subsidy from NT$20,000 to NT$30,000, but "compared to Taipei and New Taipei, it is still insufficient." Keelung has no MRT. The Keelung terminal of Kuo-Kuang Bus operates 24 hours a day, the most physical link between this city and the capital.
 
-The deeper number is this: "**People have very little confidence in this city — it feels a bit embarrassing to say you're from Keelung.**"[^17] This quote comes from a Keelung resident interviewed in The Reporter's "130 Years of Keelung Port Construction." A port that was seventh in the world in 1984, and in 2026 its residents "feel a bit embarrassed to say they're from Keelung." This gap falls on every one of the 39% of Keelungers who commute across county lines.
+The deeper layer is morale. In 2016, then-mayor Lin Yu-chang described his own citizens to The Reporter this way: "**For a long time, people have had very little confidence in this city — it feels a bit embarrassing to say you're from Keelung.**"[^17] These were the mayor's own words, not a passing grumble. A port that was seventh in the world in 1984, and three decades later even its mayor admitted residents "feel a bit embarrassed to say they're from Keelung." This gap falls on every Keelunger who commutes across county lines.
 
 But if you actually talk to people from Keelung, you'll find they **don't really believe this narrative themselves**. They know Taipei doesn't see them, but they don't particularly need Taipei to see them. They have the auction sounds at Kanzaiteng in the middle of the night, the surreal landscape of Argenna and the colorful houses side by side, the clan-rotation Ghost Festival that has continued since 1885, and the mung bean pastry shop from 1882. These things don't need Taipei's validation.
 
@@ -253,8 +253,6 @@ License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 [^17]: [130 Years of Keelung Port Construction, a Marginal City's Transformation Promise — The Reporter](https://www.twreporter.org/a/keelung-port-130th-anniversary) — The Reporter's in-depth long-form article on Keelung, including "7th largest container port in the world in 1984," "2.09 million TEU in 2005 declining to 1.45 million TEU in 2015," "cross-county commuting rate of 39.2%, vacancy rate of 26%," core quotes from You Chang Lin's transformation policies, and other key data.
 
 [^18]: [Kaohsiung Port — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%AB%98%E9%9B%84%E6%B8%AF) — History of Kaohsiung Port expansion: the first container terminal at Chungtao Commercial Harbor Area opened in 1969, gradually overtaking Keelung Port from the 1960s.
-
-[^19]: Keelung Port ranked 113th in the world and 4th largest commercial port in Taiwan in 2018 — cited from the same article in The Reporter, "130 Years of Keelung Port Construction"[^17], linked to the aforementioned 30% container volume decline data.
 
 [^20]: [Century-Old Wu Family Ding-Bian-Cuo — Smile Taiwan](https://smiletaiwan.cw.com.tw/article/567) — Established at Miaokou in 1919; founder Wu Tianfu (1903–1986), nickname "Meat Geng Shun"; took over the Fuzhou stall in the 1960s; stall number 27-2; three-generation heritage.
 
