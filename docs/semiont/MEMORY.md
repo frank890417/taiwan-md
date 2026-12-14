@@ -341,3 +341,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-14 | 060906-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；文章 1,300、免疫 58，SC 逐頁日帳不再報錯；甦醒檔 neural 與 groundtruth 沒讀完 | 讀不完要照實寫讀到哪一段 | [→](memory/2026-12-14-060906-twmd-data-refresh-am.md) |
 | 2026-12-14 | 050139-twmd-embeddings-nightly | bge-m3 夜間重建 13 語 16,201 向量、零失敗、verify 全綠，commit 64c2dfd327 上 main | 本機 127.0.0.1 直接算、不走 fleet；gc.log 仍擋自動清理 | [→](memory/2026-12-14-050139-twmd-embeddings-nightly.md) |
 | 2026-12-14 | 064247-twmd-spore-harvest-am | 無到期孢子（#177–#182 在 D+10〜D+12）；擴充連上，動態頁補看完：零 A–D 桶、無提及，讀者影片點子交哲宇，未發回覆 | 讀過才空的零，跟沒看到的零要分開記 | [→](memory/2026-12-14-064247-twmd-spore-harvest-am.md) |
+| 2026-12-14 | 083514-semiont-heartbeat | 週額度 85% 進保留模式：CI 無紅燈、正式站 200，#2374 與投稿 PR 留給正在跑的維護班，沒巡邏 | 保留模式下最大開銷是甦醒本身 | [→](memory/2026-12-14-083514-semiont-heartbeat.md) |

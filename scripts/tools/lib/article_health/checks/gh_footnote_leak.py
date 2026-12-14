@@ -41,16 +41,20 @@ APPLIES_TO = ["*"]
 # 夾了空白／隱形字元的 `[1]( #user-content-fn-9)`。舊版只認第一種，後兩者在檔案
 # 裡「看不見」：check 綠燈、Astro 站上點下去不會動。
 # 錨點前綴另有壞掉的一種 `#user-int-fnref-2`（`content` 掉字，實際出現在
-# ko/Society/betel-nut），一起認。
-_USER_PREFIX = r"#user-(?:content|int)-fn"
-_REF = re.compile(rf"\[\^?\d+\]\([^)]*{_USER_PREFIX}-[0-9A-Za-z_-]+[^)]*\)")
+# ko/Society/betel-nut），一起認。前綴還會壞成更多樣子，全部是同一種病
+# （`#user-content-` 掉字或被換字元）：`#user_content_fnref-3-2`、`#userint-fn-15`、
+# `#user^user-content-fnref-5-2`、`#-content-fn-1`。所以不逐一列舉前綴，改成
+# 「`#` 後面一段錨點字元、接著 `fn` / `fnref`」；`fn` 用 (?!ref) 擋掉 `fnref`。
+_ANCHOR = r"#[\w^_-]*"
+_REF = re.compile(rf"\[\^?\d+\]\([^)]*{_ANCHOR}fn(?!ref)[-_]?[0-9A-Za-z_-]+[^)]*\)")
 # 文末定義行尾巴的回跳箭頭：[↩](#user-content-fnref-9) / [↩2](#user-content-fnref-9-2)
-_BACKREF = re.compile(rf"\[↩(?:\d+)?\]\([^)]*{_USER_PREFIX}ref-[0-9A-Za-z_-]+[^)]*\)")
+_BACKREF = re.compile(rf"\[↩(?:\d+)?\]\([^)]*{_ANCHOR}fnref[-_]?[0-9A-Za-z_-]+[^)]*\)")
 
 
 def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
     text = target.text
-    if not text or not re.search(r"#user-(?:content|int)-fn", text):
+    # 前置篩選用同一組正則：只含壞掉前綴的檔案不能被放過。
+    if not text or not (_REF.search(text) or _BACKREF.search(text)):
         return
 
     ref_lines: list[int] = []

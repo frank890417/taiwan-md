@@ -119,6 +119,10 @@ def test_check_flags_all_variants():
         "[4](\u200a#user-content-fn-4)",
         "[↩](#user-content-fnref-5)",
         "[↩](#user-int-fnref-6)",
+        "[7](#-content-fn-7)",
+        "[8](#userint-fn-8)",
+        "[↩](#user_content_fnref-9-2)",
+        "[↩2](#user^user-content-fnref-10-2)",
     ]
     for v in variants:
         assert CHECK._REF.search(v) or CHECK._BACKREF.search(v), v
@@ -127,3 +131,66 @@ def test_check_flags_all_variants():
 def test_check_ignores_plain_footnote_syntax():
     assert not CHECK._REF.search("正文。[^1] 腳註")
     assert not CHECK._BACKREF.search("[^1]: 來源 — 說明")
+
+
+def _check_violations(text: str):
+    """跑真的 check()，不是只戳正則。
+
+    前置篩選放錯的話，正則再寬也掃不到——所以這層一定要測到。
+    """
+    types_mod = importlib.import_module(f"{_PKG}.types")
+    target = types_mod.FileTarget(path=Path("sample.md"), text=text)
+    return list(CHECK.check(target, {}))
+
+
+def test_check_reports_file_with_only_broken_prefix():
+    """檔案裡只有截斷前綴（`#-content-fn-1`）時也要報。
+
+    `tests/article-anchor-integrity.test.mjs` 把腳註錨點交給這條產線處理，
+    截斷形也在內；前置篩選若只認 `#user-(content|int)-fn` 就會直接 return，
+    同一件事在兩個儀器上都綠。
+    """
+    text = "正文。[7](#-content-fn-7)\n\n1. 來源敘述 [↩](#-content-fnref-7)\n"
+    violations = _check_violations(text)
+    assert len(violations) == 1
+    assert violations[0].check == "gh-footnote-leak"
+
+
+def test_check_ignores_file_without_github_anchors():
+    assert _check_violations("正文。[^1]\n\n[^1]: 來源 — 說明\n") == []
+
+
+def test_broken_prefix_ref_converts():
+    cases = {
+        "[7](#-content-fn-7)": "[^7]",
+        "[8](#userint-fn-8)": "[^8]",
+        "[9](#user_content_fn-9)": "[^9]",
+    }
+    for raw, want in cases.items():
+        out = _convert(f"正文。{raw}\n")
+        assert want in out
+        assert "#user" not in out
+        assert "#-content" not in out
+
+
+def test_broken_prefix_backref_converts():
+    cases = {
+        "正文[3](#user_content-fn-3)。\n\n1. 來源敘述 [↩](#user_content_fnref-3-2)\n": "[^3]: ",
+        "正文[5](#user^user-content-fn-5)。\n\n1. 來源敘述 [↩](#user^user-content-fnref-5-2)\n": "[^5]: ",
+    }
+    for raw, want in cases.items():
+        out = _convert(raw)
+        assert want in out
+        assert f"{want[:-2]}-2]" not in out
+        assert "#user" not in out
+        assert "#-content" not in out
+
+
+def test_main_does_not_skip_broken_prefix_only(tmp_path, capsys, monkeypatch):
+    target = tmp_path / "broken.md"
+    target.write_text("正文。[7](#-content-fn-7)\n", encoding="utf-8")
+    monkeypatch.setattr(sys, "argv", ["gh-footnote-convert.py", str(target)])
+    assert CONVERT.main() == 0
+    out = capsys.readouterr().out
+    assert "1 檔" in out
+    assert "1 處引用" in out

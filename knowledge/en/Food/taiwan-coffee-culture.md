@@ -19,15 +19,15 @@ featured: false
 lastVerified: 2026-04-06
 lastHumanReview: true
 translatedFrom: 'Food/台灣咖啡文化.md'
-sourceCommitSha: '4b6d28c5'
-sourceContentHash: 'sha256:547ccdf1b16e61de'
-sourceBodyHash: 'sha256:a7a3d68abd8527fd'
-translatedAt: '2026-04-30T22:50:13+08:00'
+sourceCommitSha: '2ce8b5e2a9'
+sourceContentHash: 'sha256:c85026e28d80cf65'
+sourceBodyHash: 'sha256:03d08a9a7732fc3b'
+translatedAt: '2026-12-13T17:41:23+00:00'
 ---
 
 # Taiwan's Coffee Culture: The Island Where Convenience Stores Sell 600 Million Cups a Year
 
-> **30-second overview:** Taiwan's 7-ELEVEN sells more than 400 million cups of freshly brewed coffee annually; combined with FamilyMart's more than 200 million, convenience store coffee annual sales exceed 600 million cups. Louisa Coffee has roughly 550 locations island-wide, nearly neck-and-neck with Starbucks's 570. Alishan coffee beans have received specialty-grade evaluations of 90 points or above in international cup competitions. This island's coffee history spans only a hundred years, yet its density and diversity have caught up with coffee-drinking Europe. From a convenience store Americano at NT$45 to a hand-pour single-origin at NT$200, Taiwan uses the breadth of its price range to accommodate everyone's coffee needs.
+> **30-second overview:** Taiwan's 7-ELEVEN sells more than 400 million cups of freshly brewed coffee annually; combined with FamilyMart's more than 200 million, convenience store coffee annual sales exceed 600 million cups. At the end of 2023, Louisa Coffee had 546 locations in Taiwan, close to Starbucks's 564[^8]. Alishan coffee beans have received specialty-grade evaluations of 90 points or above in international cup competitions. This island's coffee history spans only a hundred years, yet its density and diversity have caught up with coffee-drinking Europe. From a convenience store Americano at NT$45 to a hand-pour single-origin at NT$200, Taiwan uses the breadth of its price range to accommodate everyone's coffee needs.
 
 In 1956, Tsao Zhiguang opened a café on Chengdu Road in Taipei's Ximending and called it Feng Da Coffee[^1]. In that era, Taiwanese people drank black tea and rice milk — coffee was the beverage of American military personnel and diplomats. Feng Da Coffee's existence was almost an anachronism — a café selling coffee in a city that had no coffee culture yet.
 
@@ -60,7 +60,7 @@ A large latte at Louisa costs NT$65. The same drink at Starbucks runs NT$150.
 
 This price difference does not reflect worse coffee beans — Louisa uses its own roasted specialty-grade beans. The difference is in the business model: Louisa's locations are smaller, renovation costs lower, and the company does not pursue Starbucks's brand premium from its "globally consistent experience"[^7].
 
-Louisa surpassed Starbucks in store count in 2019, briefly becoming Taiwan's largest coffee chain by location count. But as of late 2024, Starbucks edged slightly ahead at roughly 570 locations versus Louisa's roughly 550[^8]. The two are nearly neck-and-neck — the real contest is not about store count but about customer positioning.
+Louisa surpassed Starbucks in store count in 2019, briefly becoming Taiwan's largest coffee chain by location count. But by the end of 2023, Starbucks had pulled ahead with 564 locations to Louisa's 546[^8]. The two are nearly neck-and-neck — the real contest is not about store count but about customer positioning.
 
 Louisa's customer base is clear: university students, young salaried workers, freelancers. Many people use Louisa as a "second office" — a cup of coffee at NT$65 in exchange for a workspace with air conditioning, WiFi, and power outlets. This "café working" culture is especially developed in Taiwan, against the backdrop of high housing costs and small living spaces — many young people's studio apartments simply have no room for a desk[^9].
 
@@ -136,7 +136,7 @@ Feng Da Coffee's wooden door is still open. Push it open and you drink not just 
 
 [^7]: Louisa Coffee business model analysis: own-roasted beans, small-footprint locations, low brand-premium strategy; see various financial media reporting
 
-[^8]: Louisa locations approximately 546, Starbucks Taiwan approximately 564–571 (late 2024). The two crossed in 2019 (Louisa briefly led); Starbucks currently edges ahead. See [bnext.com.tw reporting](https://www.bnext.com.tw/article/56038/louisa-coffee-starbucks) and [Liberty Finance comparison](https://ec.ltn.com.tw/article/paper/1649185)
+[^8]: [Business Next report](https://www.bnext.com.tw/article/56038/louisa-coffee-starbucks) — Louisa overtook Starbucks in 2019 with 489 locations. [Liberty Finance](https://ec.ltn.com.tw/article/paper/1649185) reports 564 Starbucks and 546 Louisa locations at the end of 2023.
 
 [^9]: The relationship between Taiwan's "café working" culture and high housing costs / small living spaces is a common topic in Taiwan urban life research
 

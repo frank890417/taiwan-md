@@ -1,6 +1,6 @@
 ---
 title: 'Chiang Wei-shiu: The Healer Who Diagnosed Colonial Pathologies Through "Clinical Lectures"'
-description: 'In 1921, physician Chiang Wei-shiu published the "Clinical Lectures," personifying Taiwan as an "intellectually malnourished child of world culture" and diagnosing its ailment as intellectual malnutrition. He founded the Taiwan Cultural Association and the first legal political party, the Taiwan People''s Party, spending over ten years in prison while weaving a network of awakening between Da''an Hospital and Chunfeng Dehui Building, leaving behind the legacy: "Compatriots must unite; unity is truly powerful."'
+description: 'In 1921, physician Chiang Wei-shiu published the "Clinical Lectures," personifying Taiwan as an "intellectually malnourished child of world culture" and diagnosing its ailment as intellectual malnutrition. He founded the Taiwan Cultural Association and the first legal political party, the Taiwan People''s Party, and was arrested or detained more than ten times, spending a total of 144 days in prison. He built a network of awakening between Da''an Hospital and Chunfeng Dehui Building, leaving behind the legacy: "Compatriots must unite; unity is truly powerful."'
 date: 2026-04-28
 category: 'People'
 tags:
@@ -26,10 +26,10 @@ imageCredit: '佚名 / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Chiang_Wei-shui_photo.jpg'
 translatedFrom: 'People/蔣渭水.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:01b765cf1533e92c'
-sourceBodyHash: 'sha256:70dc8164d3983fc6'
-translatedAt: '2026-09-21T21:38:54+08:00'
+sourceCommitSha: 'c113a268a9'
+sourceContentHash: 'sha256:fe4a27768208a776'
+sourceBodyHash: 'sha256:27acf02a18588fce'
+translatedAt: '2026-12-13T17:22:30+00:00'
 ---
 
 > **30 Second Overview:**
@@ -69,7 +69,7 @@ In 1927, the Cultural Association split over ideological differences. Chiang Wei
 
 ### Legacy: Compatriots Must Unite; Unity is Truly Powerful
 
-Chiang Wei-shiu was arrested and scrutinized over ten times throughout his life, spending a total of 144 days in prison. Years of travel and imprisonment exhausted his physical strength. On August 5, 1931, he died of dysentery at Taipei Hospital at the age of only 40. Before his death, he left the testament: "Compatriots must unite; unity is truly powerful." His funeral attracted over five thousand attendees and was hailed as a "mass burial," becoming the largest political gathering in Taiwan during the Japanese colonial period.[^12][^13]
+Chiang Wei-shiu was arrested or detained more than ten times throughout his life, spending a total of 144 days in prison. Years of travel and imprisonment exhausted his physical strength. On August 5, 1931, he died of typhoid fever at Taipei Hospital at the age of only 40. Before his death, he left the testament: "Compatriots must unite; unity is truly powerful." His funeral attracted over five thousand attendees and was hailed as a "mass burial," becoming the largest political gathering in Taiwan during the Japanese colonial period.[^12][^13]
 
 **📝 Curator's Note:** Chiang Wei-shiu was called "Sun Yat-sen of Taiwan," but his greatest difference from Sun Yat-sen was that he always insisted on conducting "non-violent" resistance within the legal system. He diagnosed society with a physician's calmness and practiced ideals with a revolutionary's passion. In that dark colonial era, the "intellectual prescription" he issued has not yet expired.
 
@@ -77,9 +77,11 @@ After reading his story, we might ask ourselves: does Taiwan still suffer from s
 
 **Further Reading**
 
-- [Lai Hwa](賴和) — Father of New Literature in Taiwan during the same period, also a cultural enlightenment pioneer alongside Chiang Wei-shiu
+- [Lai Ho](/en/people/lai-ho-father-of-taiwanese-literature) — Known as the father of Taiwanese New Literature, he was a contemporary of Chiang Wei-shiu in the cultural enlightenment movement
 - [Social Movements in Japanese Colonial Period Taiwan](/en/history/social-movements-during-japanese-rule) — The overall movement context in which Chiang Wei-shiu operated
-- [Taiwan People's Party](台灣民眾黨) — The first legal political party founded by Chiang Wei-shiu
+- [Taiwanese People's Party (1927, in Chinese)](/history/臺灣民眾黨（1927年）) — Chiang Wei-shiu helped found this party in 1927 under Japanese rule. The colonial government banned it in 1931. It was a separate organization from the party established in 2019.
+- [Taiwan Cultural Association](/en/history/taiwan-cultural-association) — The cultural organization where Chiang served as executive director
+- [Awakening Taiwan's Soul (in Chinese)](/history/喚醒台灣人的靈魂) — How people articulated a Taiwanese identity in the decade following the _Clinical Lectures_, and whose voices were left out
 
 ---
 
