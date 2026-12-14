@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T20:22:28+08:00",
-    "zhCommitHead": "e038862ce8",
+    "lastUpdated": "2026-12-14T20:43:58+08:00",
+    "zhCommitHead": "534b3050e6",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1242,
+        "fresh": 1243,
         "stale": 16,
         "metadata_stale": 14,
-        "missing": 39,
+        "missing": 38,
         "orphan": 0
       },
       "ko": {
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1241,
+        "fresh": 1242,
         "stale": 19,
         "metadata_stale": 8,
-        "missing": 43,
+        "missing": 42,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1192,
+        "fresh": 1193,
         "stale": 39,
         "metadata_stale": 41,
-        "missing": 39,
+        "missing": 38,
         "orphan": 0
       }
     },
@@ -193515,7 +193515,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/taipei-air-raid-1945.md",
+          "translatedFrom": "History/臺北大空襲.md",
+          "sourceCommitSha": "a4afdff4c9",
+          "sourceContentHash": "sha256:b957b5926300d4c5",
+          "sourceBodyHash": "sha256:733a16949412b568",
+          "translatedAt": "2026-12-14T09:24:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 40249,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -193555,10 +193568,36 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/taipei-air-raid-1945.md",
+          "translatedFrom": "History/臺北大空襲.md",
+          "sourceCommitSha": "a4afdff4c9",
+          "sourceContentHash": "sha256:b957b5926300d4c5",
+          "sourceBodyHash": "sha256:733a16949412b568",
+          "translatedAt": "2026-12-14T09:24:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 60039,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/taipei-air-raid-1945.md",
+          "translatedFrom": "History/臺北大空襲.md",
+          "sourceCommitSha": "a4afdff4c9",
+          "sourceContentHash": "sha256:b957b5926300d4c5",
+          "sourceBodyHash": "sha256:733a16949412b568",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 40152,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -239488,8 +239527,8 @@
           "sourceContentHash": "sha256:8393cb8a0e436635",
           "sourceBodyHash": "sha256:0f05546e222be139",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "534b3050",
+          "translationLastModified": "2026-12-14T20:22:28+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 42231,
