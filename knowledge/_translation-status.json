@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T07:39:16+08:00",
-    "zhCommitHead": "d6870a29c1",
+    "lastUpdated": "2026-12-14T08:03:36+08:00",
+    "zhCommitHead": "10a5af39bf",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -20,26 +20,26 @@
     "summary": {
       "en": {
         "total_zh": 1302,
-        "fresh": 1224,
+        "fresh": 1225,
         "stale": 22,
         "metadata_stale": 12,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1302,
-        "fresh": 1222,
+        "fresh": 1223,
         "stale": 21,
         "metadata_stale": 14,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1302,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 25,
         "metadata_stale": 11,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       },
       "es": {
@@ -52,34 +52,34 @@
       },
       "fr": {
         "total_zh": 1302,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 25,
         "metadata_stale": 11,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1302,
-        "fresh": 1215,
+        "fresh": 1216,
         "stale": 28,
         "metadata_stale": 6,
-        "missing": 53,
+        "missing": 52,
         "orphan": 0
       },
       "id": {
         "total_zh": 1302,
-        "fresh": 1216,
+        "fresh": 1217,
         "stale": 24,
         "metadata_stale": 14,
-        "missing": 48,
+        "missing": 47,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1302,
-        "fresh": 1224,
+        "fresh": 1225,
         "stale": 23,
         "metadata_stale": 9,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       },
       "hi": {
@@ -128137,8 +128137,8 @@
           "sourceContentHash": "sha256:7c472b2a166b2c56",
           "sourceBodyHash": "sha256:a3fe8eaabe8c6a5b",
           "translatedAt": "2026-12-14T01:08:03+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "10a5af39",
+          "translationLastModified": "2026-12-14T07:39:16+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 35870,
@@ -169258,28 +169258,119 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/chen-yi.md",
+          "translatedFrom": "People/陳儀.md",
+          "sourceCommitSha": "f6d15460f6",
+          "sourceContentHash": "sha256:da4cd663f711b580",
+          "sourceBodyHash": "sha256:86f491a769b721a2",
+          "translatedAt": "2026-12-14T01:07:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 34683,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/chen-yi.md",
+          "translatedFrom": "People/陳儀.md",
+          "sourceCommitSha": "f6d15460f6",
+          "sourceContentHash": "sha256:da4cd663f711b580",
+          "sourceBodyHash": "sha256:86f491a769b721a2",
+          "translatedAt": "2026-12-14T01:07:40+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 34919,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/chen-yi.md",
+          "translatedFrom": "People/陳儀.md",
+          "sourceCommitSha": "f6d15460f6",
+          "sourceContentHash": "sha256:da4cd663f711b580",
+          "sourceBodyHash": "sha256:86f491a769b721a2",
+          "translatedAt": "2026-12-14T01:07:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 32379,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/chen-yi.md",
+          "translatedFrom": "People/陳儀.md",
+          "sourceCommitSha": "f6d15460f6",
+          "sourceContentHash": "sha256:da4cd663f711b580",
+          "sourceBodyHash": "sha256:86f491a769b721a2",
+          "translatedAt": "2026-12-14T01:07:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 37635,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/People/chen-yi.md",
+          "translatedFrom": "People/陳儀.md",
+          "sourceCommitSha": "f6d15460f6",
+          "sourceContentHash": "sha256:da4cd663f711b580",
+          "sourceBodyHash": "sha256:86f491a769b721a2",
+          "translatedAt": "2026-12-14T01:07:49+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 44371,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/chen-yi.md",
+          "translatedFrom": "People/陳儀.md",
+          "sourceCommitSha": "f6d15460f6",
+          "sourceContentHash": "sha256:da4cd663f711b580",
+          "sourceBodyHash": "sha256:86f491a769b721a2",
+          "translatedAt": "2026-12-14T01:07:51+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 35763,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/chen-yi.md",
+          "translatedFrom": "People/陳儀.md",
+          "sourceCommitSha": "f6d15460f6",
+          "sourceContentHash": "sha256:da4cd663f711b580",
+          "sourceBodyHash": "sha256:86f491a769b721a2",
+          "translatedAt": "2026-12-14T01:07:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 36293,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -207313,8 +207404,8 @@
           "sourceContentHash": "sha256:c52e676d7dc76fa1",
           "sourceBodyHash": "sha256:c8a7d007886b7534",
           "translatedAt": "2026-12-14T01:08:03+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "10a5af39",
+          "translationLastModified": "2026-12-14T07:39:16+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 40149,
@@ -248633,8 +248724,8 @@
           "sourceContentHash": "sha256:1637980baa911283",
           "sourceBodyHash": "sha256:9c2e3cb4b511c442",
           "translatedAt": "2026-12-14T01:08:03+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "10a5af39",
+          "translationLastModified": "2026-12-14T07:39:16+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 37255,
