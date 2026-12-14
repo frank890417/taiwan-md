@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T18:03:52+08:00",
-    "zhCommitHead": "b7843aa0ba",
+    "lastUpdated": "2026-12-14T18:09:57+08:00",
+    "zhCommitHead": "63366345d5",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1228,
+        "fresh": 1229,
         "stale": 26,
         "metadata_stale": 6,
-        "missing": 51,
+        "missing": 50,
         "orphan": 0
       },
       "id": {
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1241,
+        "fresh": 1242,
         "stale": 20,
         "metadata_stale": 9,
-        "missing": 41,
+        "missing": 40,
         "orphan": 0
       },
       "hi": {
@@ -199565,13 +199565,39 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/siraya.md",
+          "translatedFrom": "History/西拉雅.md",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:5eac1442416be05c",
+          "sourceBodyHash": "sha256:f564e694e0bcc468",
+          "translatedAt": "2026-12-14T09:24:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 51392,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/siraya.md",
+          "translatedFrom": "History/西拉雅.md",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:5eac1442416be05c",
+          "sourceBodyHash": "sha256:f564e694e0bcc468",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 41467,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -207290,8 +207316,8 @@
           "sourceContentHash": "sha256:db79400482211c72",
           "sourceBodyHash": "sha256:c96fb5d59893732e",
           "translatedAt": "2026-12-14T09:24:26+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "63366345",
+          "translationLastModified": "2026-12-14T18:03:53+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 81590,
@@ -250899,8 +250925,8 @@
           "sourceContentHash": "sha256:cd04e03c4e4b8491",
           "sourceBodyHash": "sha256:c390bb2758a96ae5",
           "translatedAt": "2026-12-14T09:24:26+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "63366345",
+          "translationLastModified": "2026-12-14T18:03:53+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 74529,
