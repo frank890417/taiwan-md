@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T15:10:45+08:00",
-    "zhCommitHead": "33abd315f9",
+    "lastUpdated": "2026-12-14T15:12:10+08:00",
+    "zhCommitHead": "481dbf0bc1",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1242,
-        "stale": 17,
+        "fresh": 1243,
+        "stale": 16,
         "metadata_stale": 12,
         "missing": 40,
         "orphan": 0
@@ -21181,8 +21181,8 @@
           "sourceContentHash": "sha256:193071cbcf60cee1",
           "sourceBodyHash": "sha256:c1245d3578f85670",
           "translatedAt": "2026-12-14T06:42:16.358767+00:00",
-          "translationLastCommit": "f95c3f78",
-          "translationLastModified": "2026-11-29T05:11:02+08:00",
+          "translationLastCommit": "481dbf0b",
+          "translationLastModified": "2026-12-14T15:10:46+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 21517,
@@ -37920,20 +37920,18 @@
         "en": {
           "path": "en/Technology/mariana-games.md",
           "translatedFrom": "Technology/海溝遊戲.md",
-          "sourceCommitSha": "5325266541",
-          "sourceContentHash": "sha256:d2a0612cec9f0de6",
-          "sourceBodyHash": "sha256:c8dc31624107b8e6",
-          "translatedAt": "2026-12-13T05:30:26+08:00",
+          "sourceCommitSha": "46bf88838e",
+          "sourceContentHash": "sha256:b69af98e77b8740c",
+          "sourceBodyHash": "sha256:da607c686aae102c",
+          "translatedAt": "2026-12-14T07:11:33.475745+00:00",
           "translationLastCommit": "",
           "translationLastModified": "",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 13871,
+          "bytes": 14275,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/mariana-games.md",
@@ -105877,8 +105875,8 @@
           "sourceContentHash": "sha256:7b0e93194a21a263",
           "sourceBodyHash": "sha256:a4102ec1cc45556f",
           "translatedAt": "2026-12-14T09:24:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "481dbf0b",
+          "translationLastModified": "2026-12-14T15:10:46+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 29165,
