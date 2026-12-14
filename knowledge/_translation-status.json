@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T08:26:32+08:00",
-    "zhCommitHead": "467b594252",
+    "lastUpdated": "2026-12-14T08:34:31+08:00",
+    "zhCommitHead": "bd15705baf",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -60,26 +60,26 @@
       },
       "vi": {
         "total_zh": 1302,
-        "fresh": 1216,
+        "fresh": 1217,
         "stale": 28,
         "metadata_stale": 6,
-        "missing": 52,
+        "missing": 51,
         "orphan": 0
       },
       "id": {
         "total_zh": 1302,
-        "fresh": 1217,
+        "fresh": 1218,
         "stale": 24,
         "metadata_stale": 14,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1302,
-        "fresh": 1225,
+        "fresh": 1226,
         "stale": 23,
         "metadata_stale": 9,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       },
       "hi": {
@@ -127987,8 +127987,8 @@
           "sourceContentHash": "sha256:7c472b2a166b2c56",
           "sourceBodyHash": "sha256:a3fe8eaabe8c6a5b",
           "translatedAt": "2026-12-14T01:07:37+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "bd15705b",
+          "translationLastModified": "2026-12-14T08:26:32+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 31366,
@@ -144623,8 +144623,8 @@
           "sourceContentHash": "sha256:f998e826e36ec9dc",
           "sourceBodyHash": "sha256:aba637f2b1c36d4d",
           "translatedAt": "2026-12-14T01:07:37+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "bd15705b",
+          "translationLastModified": "2026-12-14T08:26:32+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 30517,
@@ -144697,13 +144697,52 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/People/peng-ming-min.md",
+          "translatedFrom": "People/彭明敏.md",
+          "sourceCommitSha": "682ac0eca2",
+          "sourceContentHash": "sha256:f998e826e36ec9dc",
+          "sourceBodyHash": "sha256:aba637f2b1c36d4d",
+          "translatedAt": "2026-12-14T01:07:49+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 41262,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/peng-ming-min.md",
+          "translatedFrom": "People/彭明敏.md",
+          "sourceCommitSha": "682ac0eca2",
+          "sourceContentHash": "sha256:f998e826e36ec9dc",
+          "sourceBodyHash": "sha256:aba637f2b1c36d4d",
+          "translatedAt": "2026-12-14T01:07:51+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 29464,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/peng-ming-min.md",
+          "translatedFrom": "People/彭明敏.md",
+          "sourceCommitSha": "682ac0eca2",
+          "sourceContentHash": "sha256:f998e826e36ec9dc",
+          "sourceBodyHash": "sha256:aba637f2b1c36d4d",
+          "translatedAt": "2026-12-14T01:07:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 30771,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -169329,8 +169368,8 @@
           "sourceContentHash": "sha256:da4cd663f711b580",
           "sourceBodyHash": "sha256:86f491a769b721a2",
           "translatedAt": "2026-12-14T01:07:37+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "bd15705b",
+          "translationLastModified": "2026-12-14T08:26:32+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 34683,
