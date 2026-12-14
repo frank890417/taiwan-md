@@ -113,15 +113,15 @@ Puis vient 1984.
 
 **« En 1984, le port de Keelung se classe au 7e rang mondial des ports à conteneurs »**[^17]. C'est le sommet historique de Keelung en tant que port. Un petit port recevant 3 000 mm de pluie par an a été le septième nœud du réseau maritime mondial.
 
-![Vue aérienne du port de Keelung, 2017. L'infrastructure portuaire établie par les cinq phases de construction de l'époque coloniale japonaise perdure jusqu'à aujourd'hui. Après le sommet historique de 1984 (septième port à conteneurs mondial), le déclin est progressif : en 2018, le port est tombé au 113e rang mondial et au 4e rang des ports commerciaux de Taïwan.](/article-images/geography/keelung-03.webp)
+![Vue aérienne du port de Keelung, 2017. L'infrastructure portuaire établie par les cinq phases de construction de l'époque coloniale japonaise perdure jusqu'à aujourd'hui. Après le sommet historique de 1984 (septième port à conteneurs mondial), le déclin est progressif.](/article-images/geography/keelung-03.webp)
 
 ### Puis trois choses se produisent simultanément
 
 À partir de la fin des années 1960, le port de Kaohsiung, bénéficiant d'un vaste arrière-pays et de l'extension de son centre de conteneurs, dépasse le port de Keelung, limité par son arrière-pays, à partir de 1969[^18]. En 1979, l'aéroport international de Taoyuan est inauguré, et la porte d'entrée des passagers internationaux de Taïwan passe du port de Keelung à Taoyuan. Plus personne ne vient à Taïwan en bateau. Dans les années 1980, le bassin minier de Jingoueshi, Jiufen et Ruifang s'effondre, et la plus grande industrie de l'arrière-pays du port de Keelung disparaît.
 
-Trois événements se produisent simultanément, et le port de Keelung passe du septième rang mondial au 113e rang mondial en 2018, et au 4e rang des ports commerciaux de Taïwan[^19]. **« 2,09 millions de TEU en 2005, en baisse à 1,45 million de TEU en 2015, soit une diminution de 30 % »** (The Reporter, « 130 ans de construction du port de Keelung »[^17]).
+Trois événements se produisent en même temps, et le port de Keelung ne cesse de reculer depuis son septième rang mondial. Quand le port de Taipei commence à traiter des conteneurs en 2009, le coup est direct : **« 2,09 millions de TEU en 2005, en baisse à 1,45 million de TEU en 2015, soit une diminution de 30 % »** (The Reporter, « 130 ans de construction du port de Keelung »[^17]).
 
-> **✦** **« L'activité portuaire est l'industrie locomotive de Keelung. Quand elle tourne, la vitalité est infinie ; quand elle s'arrête, c'est ce spectacle morne que nous voyons aujourd'hui. »** (Citation du Reporter, par un travailleur du port de Keelung[^17])
+> **✦** **« L'activité portuaire est l'industrie locomotive de Keelung. Quand elle tourne, la vitalité est infinie ; quand elle s'arrête, c'est ce spectacle morne que nous voyons aujourd'hui. »** (Tsao Yu-min, président de l'agence maritime Nanchang, née à Keelung, interrogé par The Reporter en 2016[^17])
 
 ## Le _dingbian cuo_ de Miaokou, la pâte de haricots verts de 1882
 
@@ -164,11 +164,11 @@ C'est une petite ville de 360 000 habitants. Mais parmi ces 360 000 personnes, c
 
 En avril 2026, la population de Keelung est de 359 102 habitants, tombant sous la barre des 360 000[^28].
 
-Le taux de navette inter-comtés est le plus élevé du pays : 39,2 %[^17]. Le taux de logements vacants est de 26 %. L'article du Reporter « 130 ans de construction du port de Keelung » le dit sans détour : **« Keelung détient deux records nationaux : le taux de navette inter-comtés pour les plus de 15 ans (39,2 %) et le taux de logements vacants (26 %) »**[^17]. Parmi les voix des citoyens recueillies dans un autre article du Reporter sur le référendum de révocation, la fatigue est le sentiment le plus fréquent : « C'est pareil qui que ce soit » (le chef de quartier Dai Xueli, lors du référendum de révocation)[^27].
+Le taux de navette inter-comtés est le plus élevé du pays : 39,2 %[^17]. Le taux de logements vacants est de 26 %. Ces chiffres proviennent du recensement de la population et du logement de 2010 ; l'article qui les cite date de 2016. L'article du Reporter « 130 ans de construction du port de Keelung » le dit sans détour : **« Keelung détient deux records nationaux : le taux de navette inter-comtés pour les plus de 15 ans (39,2 %) et le taux de logements vacants (26 %) »**[^17]. Parmi les voix des citoyens recueillies dans un autre article du Reporter sur le référendum de révocation, la fatigue est le sentiment le plus fréquent : « C'est pareil qui que ce soit » (le chef de quartier Dai Xueli, lors du référendum de révocation)[^27].
 
 En 2025, le gouvernement municipal de Keelung augmente les allocations de naissance de 20 000 à 30 000, mais « cela reste insuffisant par rapport à Taipei et Nouveau Taipei ». Keelung n'a pas de métro. La gare routière principale de Keelung, exploitée par Kuo-Kuang Motor Transport, fonctionne 24 heures sur 24, c'est le lien physique le plus concret entre cette ville et la capitale.
 
-Un chiffre plus profond est celui-ci : **« Les gens n'ont pas beaucoup confiance en cette ville, ils ont un peu honte de dire qu'ils sont de Keelung. »**[^17] Cette phrase vient d'un habitant de Keelung interrogé dans l'article du Reporter « 130 ans de construction du port de Keelung ». Un port qui était le septième du monde en 1984, et dont les habitants en 2026 ont « un peu honte de dire qu'ils sont de Keelung ». Cet écart pèse sur chacun des 39 % de navetteurs inter-comtés de Keelung.
+Plus profond encore, il y a le moral. En 2016, le maire de l'époque, Lin Yu-chang, décrivait ainsi ses administrés à The Reporter : **« Pendant très longtemps, les gens ont eu très peu confiance en cette ville, ils avaient un peu honte de dire qu'ils étaient de Keelung. »**[^17] C'est le maire lui-même qui parlait. Un port septième mondial en 1984, et trois décennies plus tard, son propre maire reconnaît cette gêne. Cet écart pèse sur chaque habitant de Keelung qui change de comté pour aller travailler.
 
 Mais si vous discutez réellement avec des habitants de Keelung, vous découvrirez qu'ils **ne croient pas vraiment à ce récit eux-mêmes**. Ils savent que Taipei ne les voit pas, mais ils n'ont pas tellement besoin que Taipei les voie. Ils ont les cris des enchères de Kanziding au milieu de la nuit, le paysage étrange des ruines d'Agena juxtaposées aux maisons colorées, le festival des fantômes des familles patrilinéaires qui se perpétue depuis 1855, et la pâtisserie de pâte de haricots verts de 1882. Ces choses n'ont pas besoin de la validation de Taipei.
 
@@ -253,8 +253,6 @@ Licence : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 [^17]: [130 ans de construction du port de Keelung, la promesse de transformation d'une ville périphérique — The Reporter](https://www.twreporter.org/a/keelung-port-130th-anniversary) — Reportage approfondi du Reporter sur Keelung, incluant les données clés : « 7e port à conteneurs mondial en 1984 », « 2,09 millions de TEU en 2005 tombant à 1,45 million en 2015 », « taux de navette inter-comtés 39,2 %, taux de logements vacants 26 % », citations clés de la politique de transformation de Lin You-chang.
 
 [^18]: [Port de Kaohsiung — Wikipédia](https://zh.wikipedia.org/zh-tw/%E9%AB%98%E9%9B%84%E6%B8%AF) — Histoire de l'extension du port de Kaohsiung : le premier centre de conteneurs de la zone commerciale de l'île centrale est inauguré en 1969, dépassant progressivement le port de Keelung à partir des années 1960.
-
-[^19]: Le port de Keelung est classé 113e port mondial et 4e port commercial de Taïwan en 2018 — Cité dans le même article du Reporter « 130 ans de construction du port de Keelung »[^17], en lien avec les données de diminution de 30 % du volume de conteneurs mentionnées ci-dessus.
 
 [^20]: [Le _dingbian cuo_ centenaire de la famille Wu — Smile Taiwan](https://smiletaiwan.cw.com.tw/article/567) — Fondé à Miaokou en 1919, fondateur Wu Tianfu (1903-1986), surnommé « Rougeng Shun », reprise de l'étal de Fuzhou dans les années 1960, numéro d'étal 27-2, histoire de la transmission sur trois générations.
 

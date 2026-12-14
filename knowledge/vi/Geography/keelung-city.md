@@ -111,15 +111,15 @@ Rồi tới năm 1984.
 
 "**Năm 1984 (Cảng Cơ Long) lên tới cảng chứa hàng container lớn thứ 7 thế giới**"[^17]. Đây là đỉnh cao lịch sử của Cơ Long như một bến cảng. Một cảng nhỏ lượng mưa 3.000 milimet, từng là nút thứ bảy trong mạng lưới hàng hải thế giới.
 
-![Cảng Cơ Long nhìn từ trên không, năm 2017. Khung sườn cảng từ năm lần xây dựng cảng thời Nhật trị được tiếp tục đến hôm nay, sau đỉnh cao lịch sử thế giới lớn thứ bảy cảng chứa hàng container năm 1984, từng năm suy tàn, năm 2018 rớt xuống hạng thứ 113 thế giới, cảng thương mại lớn thứ tư Đài Loan.](/article-images/geography/keelung-03.webp)
+![Cảng Cơ Long nhìn từ trên không, năm 2017. Khung sườn cảng từ năm lần xây dựng cảng thời Nhật trị được tiếp tục đến hôm nay, sau đỉnh cao lịch sử thế giới lớn thứ bảy cảng chứa hàng container năm 1984, từng năm suy tàn.](/article-images/geography/keelung-03.webp)
 
 ### Rồi Ba Sự Kiện Xảy Ra Cùng Lúc
 
 Từ cuối những năm 1960, cảng Cao Hùng nhờ địa hình rộng rãi và mở rộng trung tâm chứa hàng, từ 1969 trở đi vượt qua cảng Cơ Long giới hạn bởi địa hình[^18]. Năm 1979 sân bay Trung Chính Đào Viên khai thác, cửa ngõ khách hành quốc tế của Đài Loan từ cảng Cơ Long chuyển tới Đào Viên. Không ai đi tàu tới Đài Loan nữa. Những năm 1980 vòng khai khoáng ở Kim Quầu Thạch, Cửu Phần, Ruì Phương suy tàn, vùng hinterland lớn nhất của cảng Cơ Long biến mất.
 
-Ba sự kiện cùng xảy ra, cảng Cơ Long từ thế giới lớn thứ bảy rớt xuống năm 2018 là cảng thế giới thứ 113, cảng thương mại lớn thứ 4 Đài Loan[^19]. "**Từ 209 triệu TEU năm 2005, giảm xuống 145 triệu TEU năm 2015, mức giảm đạt 30%**" (Báo Cáo Viên "Cơ Long Xây Cảng 130 Năm"[^17]).
+Ba sự kiện cùng xảy ra, cảng Cơ Long liên tục tụt khỏi vị trí thứ bảy thế giới. Khi cảng Đài Bắc bắt đầu khai thác container năm 2009, cú đánh trở nên trực diện: "**Từ 2,09 triệu TEU năm 2005, giảm xuống 1,45 triệu TEU năm 2015, mức giảm đạt 30%**" (Báo Cáo Viên "Cơ Long Xây Cảng 130 Năm"[^17]).
 
-> **✦** "**Sự kinh doanh cảng biển là ngành công nghiệp đầu kéo của Cơ Long, khi hoạt động thì sức sống vô tận, một khi ngừng trệ, thế là hiện nay này hàng thèm thiu**." (Báo Cáo Viên dẫn lời các công nhân cảng Cơ Long[^17])
+> **✦** "**Sự kinh doanh cảng biển là ngành công nghiệp đầu kéo của Cơ Long, khi hoạt động thì sức sống vô tận, một khi ngừng trệ, thế là hiện nay này hàng thèm thiu**." (Tào Dục Dân (曹育民), chủ tịch đại lý hàng hải Nam Xương khởi nghiệp tại Cơ Long, trả lời The Reporter năm 2016[^17])
 
 ## Trong Chợ Miếu, Bánh Phồng Phô Châu, Bánh Xanh Đậu Năm 1882
 
@@ -162,11 +162,11 @@ Vụ bỏ phiếu bãi nhiệm không phải là trọng tâm của bài viết 
 
 Tháng 4 năm 2026, dân số Cơ Long 359.102 người, đã rớt dưới 360.000[^28].
 
-Tỷ lệ đi làm qua lại liên tỉnh toàn quốc thứ nhất: 39,2%[^17]. Tỷ lệ nhà trống 26%. Báo Cáo Viên "Cơ Long Xây Cảng 130 Năm" bản gốc viết thẳng: "**Cơ Long chiếm hai mục toàn quốc thứ nhất, tương ứng là tỷ lệ đi làm qua lại liên tỉnh 15 tuổi trở lên là 39,2%, tỷ lệ nhà trống 26%**"[^17]. Từ báo cáo Báo Cáo Viên một bài khác về vụ bãi miễn, tiếng cư dân được phỏng vấn, phổ biến nhất là mệt mỏi: "Ai làm cũng như thế" (chủ tịch tòa sơ cấp vụ bãi miễn Đái Học Lễ)[^27].
+Tỷ lệ đi làm qua lại liên tỉnh toàn quốc thứ nhất: 39,2%[^17]. Tỷ lệ nhà trống 26%. Đây là số liệu tổng điều tra dân số và nhà ở năm 2010; bài báo dẫn số liệu này đăng năm 2016. Báo Cáo Viên "Cơ Long Xây Cảng 130 Năm" bản gốc viết thẳng: "**Cơ Long chiếm hai mục toàn quốc thứ nhất, tương ứng là tỷ lệ đi làm qua lại liên tỉnh 15 tuổi trở lên là 39,2%, tỷ lệ nhà trống 26%**"[^17]. Từ báo cáo Báo Cáo Viên một bài khác về vụ bãi miễn, tiếng cư dân được phỏng vấn, phổ biến nhất là mệt mỏi: "Ai làm cũng như thế" (chủ tịch tòa sơ cấp vụ bãi miễn Đái Học Lễ)[^27].
 
 Năm 2025 chính phủ thành phố Cơ Long nâng hỗ trợ sinh đẻ từ 2 vạn lên 3 vạn, nhưng "so với Bắc, Tân Bắc vẫn chưa đủ". Cơ Long không có tàu điện ngầm, tổng trạm khách Grand Stage Cơ Long hoạt động ngày đêm 24 giờ, là kết nối vật lý nhất giữa thành phố này và thủ đô.
 
-Sâu hơn nữa, con số là cái này: "**Mọi người không tin tưởng thành phố này lắm, cảm thấy tự xưng mình là người Cơ Long có chút mất thể diện**."[^17] Câu nói này từ Báo Cáo Viên "Cơ Long Xây Cảng 130 Năm" trong bài báo được phỏng vấn của cư dân Cơ Long. Một cảng đô 1984 thế giới lớn thứ bảy, 2026 cư dân "tự xưng là người Cơ Long có chút mất thể diện". Khoảng cách này, rơi trên mỗi 39% đi làm qua lại liên tỉnh của người Cơ Long.
+Sâu hơn là chuyện lòng tin. Năm 2016, thị trưởng khi đó là Lâm Hữu Xương (林右昌) nói với The Reporter về cư dân thành phố: "**Suốt một thời gian dài, người ta rất ít tin tưởng thành phố này, cảm thấy nói mình là người Cơ Long có chút mất thể diện.**"[^17] Đó là lời của chính người đứng đầu thành phố. Một đô thị có cảng lớn thứ bảy thế giới năm 1984, ba mươi năm sau đến thị trưởng cũng thừa nhận cảm giác ấy. Khoảng cách này đè lên từng người Cơ Long phải sang tỉnh, thành khác đi làm.
 
 Nhưng khi bạn thực tế nói chuyện với người Cơ Long sẽ phát hiện họ **tự mình không quá tin vào ý tưởng này**. Họ biết Đài Bắc không thấy họ, nhưng họ không quá cần Đài Bắc thấy. Họ có tiếng đấu giá nửa đêm Kanaitei, có cảnh vật lạ lùng Argentina và nhà đầy màu sắc song hành, có lễ Trung Nguyên chữ tên thay phiên từ 1855 cho tới hiện nay, có hiệu bánh xanh đậu từ 1882. Những cái này không cần Đài Bắc để công nhân.
 
@@ -251,8 +251,6 @@ Giấy phép: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 [^17]: [Cơ Long Xây Cảng 130 Năm, Lời Hứa Chuyển Mình Của Một Thành Phố Lề Biên — Báo Cáo Viên](https://www.twreporter.org/a/keelung-port-130th-anniversary) — Báo Cáo Viên Cơ Long báo cáo sâu độ dài, chứa "năm 1984 thế giới cảng chứa hàng lớn thứ 7" "năm 2005 209 triệu TEU giảm năm 2015 145 triệu" "tỷ lệ đi làm qua lại liên tỉnh 39,2%, nhà trống 26%" Lâm Hữu Xương chính sách chuyển mình tiếng nói chính quyền chính lõi dữ liệu.
 
 [^18]: [Cảng Cao Hùng — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%AB%98%E9%9B%84%E6%B8%AF) — Năm 1969 khu cảng thứ nhất trung tâm chứa hàng từng bắt đầu, từ giai đoạn này trở đi dần vượt cảng Cơ Long giới hạn bởi địa hình lịch sử mở rộng cảng Cao Hùng.
-
-[^19]: Cảng Cơ Long 2018 thế giới xếp thứ 113, cảng thương mại Đài Loan thứ 4 — trích từ báo cáo Báo Cáo Viên "Cơ Long Xây Cảng 130 Năm" cùng bài báo[^17], liên động với dữ liệu khối lượng chứa hàng giảm 30% phía trước.
 
 [^20]: [Bánh Phồng Phô Châu Nhà Ngô Thế Kỷ — Nụ Cười Đài Loan](https://smiletaiwan.cw.com.tw/article/567) — Năm 1919 chợ Miếu thành lập, người sáng lập Ngô Thiêm Phúc 1903-1986, biệt danh "Canh Thịt Thuận", 1960 năm tiếp nhận quầy phô Châu nhỏ, quầy mã số 27-2 ba thế hệ truyền thừa lịch sử.
 
