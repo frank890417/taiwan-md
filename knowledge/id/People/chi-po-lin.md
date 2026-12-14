@@ -39,10 +39,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/齊柏林.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:efe5b480b7638fd0'
-sourceBodyHash: 'sha256:5b8e0366beca56d2'
-translatedAt: '2026-11-04T09:42:17.184848+00:00'
+sourceCommitSha: 'd399baf40f'
+sourceContentHash: 'sha256:1341b7115d5589e3'
+sourceBodyHash: 'sha256:bd0e132f8badc4aa'
+translatedAt: '2026-12-14T22:19:34.258938+00:00'
 ---
 
 # Chih Pei-lin: Mantan Pegawai Negeri yang Mengambil Foto Udara Jalan Nasional, Menjaminkan Rumah demi Memotret 《See Taiwan》
@@ -205,22 +205,23 @@ Daftar Eksekutif Yuan dan Gugatan Asia Cement
 Sumber: Eksekutif Yuan, Pengadilan Tinggi Administrasi, Pusat Informasi Lingkungan, Sing Tao
 ```
 
-## Dari Helikopter yang Disewa dari Bureau of National Highway Engineering, hingga Satelit di Jarak 561 Kilometer
+## Dari Helikopter yang Disewa dari Biro Jalan Raya Nasional, hingga Satelit di Jarak 561 Kilometer
 
-Pada tanggal 29 November 2025 pukul 02:44 dini hari waktu Taiwan, roket Falcon 9 milik SpaceX meluncur dari Pangkalan Angkatan Luar Angkasa Vandenberg di California, Amerika Serikat, untuk mengorbitkan satelit pertama dari seri Formosat-8 milik [Pusat Antariksa Nasional](/id/technology/tasa-taiwan-space-agency) ke orbit sinkron matahari pada ketinggian 561 kilometer dari permukaan bumi[^39][^40]. Satelit ini diberi nama "Zeppelin". Presiden Lai Ching-te menyatakan bahwa pemberian nama ini adalah dengan "harapan agar semangat sutradara Chih Pei-lin dapat diperluas hingga ke luar angkasa, untuk terus menjaga Taiwan dan mengamati dunia"[^41].
+Pada tanggal 29 November 2025 pukul 02:44 waktu Taiwan, roket Falcon 9 milik SpaceX meluncur dari Pangkalan Angkatan Luar Angkasa Vandenberg di California, Amerika Serikat, untuk mengirimkan satelit pertama dari [National Space Center](/id/technology/tasa-taiwan-space-agency) Formosat-8 ke orbit sinkron matahari pada ketinggian 561 kilometer dari permukaan bumi[^39][^40]. Satelit ini diberi nama "Zeppelin". Presiden Lai Ching-te menyatakan bahwa pemberian nama tersebut adalah dengan "harapan agar semangat Sutradara Chih Pei-lin dapat diperluas ke luar angkasa, untuk terus menjaga Taiwan dan mengamati dunia"[^41].
 
-Lebih dari tiga puluh tahun yang lalu, Bureau of National Highway Engineering mulai menyewakan helikopter bagi seorang staf muda yang awalnya bertugas di bagian pengadaan, agar ia dapat mengambil foto konstruksi jalan tol dari udara; direktur biro tersebut ingin dia fokus melakukan hal yang dia sukai. Hal yang dia sukai itu kemudian membawanya terbang melintasi langit Taiwan dan menghasilkan sebuah film dengan pendapatan box office di seluruh Taiwan yang melampaui NT$200 juta[^1][^2][^10]. Dalam perjalanannya, ia ditemani oleh pilot helikopter, asisten yang ikut naik pesawat, serta Wu Nien-jen yang mengisi narasi tanpa memungut biaya[^7]. Pada hari peluncuran satelit tersebut, putra Chih yang bernama Qi Ting-huan—yang dulu pernah meninggalkan catatan di meja menanyakan biaya sekolah—mengatakan dalam sebuah video bahwa ayahnya selalu berharap apa yang ia lihat dapat dilihat oleh semua orang, menggunakan kekuatan dari "melihat" untuk menciptakan dan mengubah sesuatu[^39].
+Lebih dari tiga puluh tahun yang lalu, Biro Jalan Raya Nasional mulai menyewakan helikopter bagi seorang staf muda yang awalnya bertugas di bagian pengadaan, agar ia dapat mengambil foto konstruksi jalan tol dari udara; sang direktur ingin dia fokus melakukan apa yang dia sukai. Hal yang dia sukai tersebut kemudian membawanya terbang melintasi langit Taiwan dan menghasilkan sebuah film dengan pendapatan box office di seluruh Taiwan melebihi NT$200 juta[^1][^2][^10]. Dalam perjalanannya, ada pilot helikopter, asisten yang ikut naik pesawat bersamanya, serta Wu Nien-jen yang mengisi narasi tanpa memungut biaya[^7]. Pada hari peluncuran satelit tersebut, putra Chih Pei-lin, Chih Ting-huan—yang dulu pernah meninggalkan catatan di meja menanyakan uang sekolah—mengatakan dalam sebuah video bahwa ayahnya selalu berharap agar apa yang dia lihat juga dapat dilihat oleh semua orang, menggunakan kekuatan dari "melihat" untuk menciptakan dan mengubah sesuatu[^39].
 
-Semasa hidupnya, Chih Pei-lin sering mengatakan bahwa fotografi udara tidak dapat diselesaikan oleh satu orang saja[^26]. Begitu pula dengan proses dari sekadar "melihat" menuju "perubahan". Ia sendiri telah memberikan kontribusinya dengan menandatangani petisi pembatalan perpanjangan izin dan menyerahkan foto-foto udara kepada kelompok lingkungan[^11]. Tian Chun-chou, pada tahun 2017 telah berjuang selama dua puluh tahun melawan Asia Cement demi slogan "Kembalikan Tanah Saya"; empat anggota suku yang tinggal di dekat area tambang telah mengajukan gugatan terkait perpanjangan izin hingga ke Pengadilan Tinggi Administrasi[^32][^33]. Kekuatan "melihat" yang dikatakan oleh Qi Ting-huan harus ditangkap oleh sekelompok orang seperti inilah agar dapat berubah menjadi sebuah perubahan nyata.
+Semasa hidupnya, Chih Pei-lin sering mengatakan bahwa fotografi udara tidak dapat diselesaikan oleh satu orang saja[^26]. Begitu pula dengan proses dari sekadar melihat menuju perubahan. Dia sendiri telah memberikan kontribusinya dengan menandatangani petisi pembatalan perpanjangan izin dan menyerahkan foto-foto udara kepada kelompok lingkungan[^11]. Hingga tahun 2017, Tian Chun-chou telah berjuang selama dua puluh tahun melawan Asia Cement demi "mengembalikan tanah saya"; empat anggota suku yang tinggal di dekat area pertambangan telah menggugat perpanjangan izin tersebut hingga ke Pengadilan Tinggi Administrasi[^32][^33]. Kekuatan "melihat" yang dikatakan oleh Chih Ting-huan harus ditangkap oleh sekelompok orang seperti ini agar dapat berubah menjadi sebuah perubahan nyata.
 
 **Bacaan Lanjutan**:
 
+- [See Taiwan](/id/culture/beyond-beauty-taiwan-from-above) — Dokumenter tahun 2013 itu sendiri: produksi, box office, tim tugas Eksekutif Yuan, dan gema sepuluh tahun kemudian.
 - [Insiden Tambang Xinchengshan Asia Cement](/id/history/asia-cement-xincheng-mine) — Bagaimana putusan ditulis, mengapa hak penambangan masih dianggap berlanjut setelah putusan, serta hal-hal yang masih dipertanyakan oleh suku setempat saat pengurusan ulang AMDAL pada tahun 2026.
-- [Sejarah Gerakan Lingkungan Taiwan](/id/nature/taiwan-environmental-movement-history) — Sebelum film 《See Taiwan》 ditayangkan, perjuangan lingkungan di Taiwan telah menempuh jalan yang sangat panjang; artikel ini menguraikan garis waktu panjang tersebut.
-- [Qingshui Cliff](/id/geography/qingshui-cliff) — Pesisir tempat Chih Pei-lin melakukan survei lokasi pada Mei 2017 untuk memotret paus dan lumba-lumba; area tambang Taroko yang dilewati saat perjalanan pulang berada di dekat sana.
-- [Pusat Antariksa Nasional](/id/technology/tasa-taiwan-space-agency) — Proyek di balik satelit Formosat-8 "Zeppelin", serta bagaimana Taiwan selangkah demi selangkah membangun satelitnya sendiri.
-- [Hou Hsiao-hsien](/id/people/hou-hsiao-hsien) — Sutradara representatif dari New Cinema Taiwan, yang setelah menonton potongan gambar awal selama enam menit langsung bersedia menjadi produser eksekutif untuk 《See Taiwan》.
-- [Jalan Tol](/id/lifestyle/national-highway-system) — Dari Jalan Mai Shu pada tahun 1964 hingga jaringan jalan tol nasional saat ini; apa yang difoto Chih Pei-lin di Bureau of National Highway Engineering adalah pembangunan jaringan jalan tersebut.
+- [Sejarah Gerakan Lingkungan Taiwan](/id/nature/taiwan-environmental-movement-history) — Sebelum penayangan 《See Taiwan》, perjuangan lingkungan di Taiwan telah menempuh jalan yang sangat panjang; artikel ini menguraikan garis waktu tersebut.
+- [Qingshui Cliff](/id/geography/qingshui-cliff) — Pesisir tempat Chih Pei-lin melakukan survei lokasi untuk memotret paus dan lumba-lumba pada Mei 2017; area tambang Taroko yang dilewati saat perjalanan pulang berada di dekat sana.
+- [National Space Center](/id/technology/tasa-taiwan-space-agency) — Proyek di balik satelit Formosat-8 "Zeppelin", serta bagaimana Taiwan selangkah demi selangkah membangun satelitnya sendiri.
+- [Hou Hsiao-hsien](/id/people/hou-hsiao-hsien) — Sutradara representatif dari New Wave Cinema Taiwan, yang bersedia menjadi produser eksekutif untuk 《See Taiwan》 setelah hanya menonton enam menit potongan gambar awal.
+- [Jalan Tol](/id/lifestyle/national-highway-system) — Dari Jalan Raya Mai-shu pada tahun 1964 hingga jaringan jalan tol hari ini; apa yang difoto Chih Pei-lin di Biro Jalan Raya Nasional adalah pembangunan jaringan jalan tersebut.
 
 ## Sumber Gambar
 

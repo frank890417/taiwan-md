@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T06:43:06+08:00",
-    "zhCommitHead": "6a58dc936c",
+    "lastUpdated": "2026-12-15T07:00:38+08:00",
+    "zhCommitHead": "3b6b67b53d",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,58 +20,58 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1258,
-        "stale": 11,
+        "fresh": 1259,
+        "stale": 10,
         "metadata_stale": 12,
         "missing": 30,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1252,
+        "fresh": 1253,
         "stale": 15,
         "metadata_stale": 14,
-        "missing": 30,
+        "missing": 29,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1250,
+        "fresh": 1251,
         "stale": 19,
         "metadata_stale": 11,
-        "missing": 31,
+        "missing": 30,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1248,
+        "fresh": 1249,
         "stale": 22,
         "metadata_stale": 10,
-        "missing": 31,
+        "missing": 30,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1249,
+        "fresh": 1250,
         "stale": 18,
         "metadata_stale": 11,
-        "missing": 33,
+        "missing": 32,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1241,
+        "fresh": 1242,
         "stale": 23,
         "metadata_stale": 6,
-        "missing": 41,
+        "missing": 40,
         "orphan": 0
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1243,
+        "fresh": 1244,
         "stale": 19,
         "metadata_stale": 14,
-        "missing": 35,
+        "missing": 34,
         "orphan": 0
       },
       "pt": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1201,
+        "fresh": 1202,
         "stale": 39,
         "metadata_stale": 41,
-        "missing": 30,
+        "missing": 29,
         "orphan": 0
       }
     },
@@ -154873,8 +154873,8 @@
           "sourceContentHash": "sha256:1341b7115d5589e3",
           "sourceBodyHash": "sha256:bd0e132f8badc4aa",
           "translatedAt": "2026-12-14T22:18:44.711020+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "3b6b67b5",
+          "translationLastModified": "2026-12-15T06:43:06+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 81586,
@@ -192195,10 +192195,36 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/awakening-taiwanese-identity-1920s.md",
+          "translatedFrom": "History/喚醒台灣人的靈魂.md",
+          "sourceCommitSha": "fd1a14ace8",
+          "sourceContentHash": "sha256:0367d27af918e31f",
+          "sourceBodyHash": "sha256:064b95417ccd7113",
+          "translatedAt": "2026-12-15T05:54:51+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 34069,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/awakening-taiwanese-identity-1920s.md",
+          "translatedFrom": "History/喚醒台灣人的靈魂.md",
+          "sourceCommitSha": "fd1a14ace8",
+          "sourceContentHash": "sha256:0367d27af918e31f",
+          "sourceBodyHash": "sha256:064b95417ccd7113",
+          "translatedAt": "2026-12-15T05:54:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 41809,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -196194,7 +196220,20 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/red-shirt-movement-and-chen-shui-bian-cases.md",
+          "translatedFrom": "History/紅衫軍與扁案.md",
+          "sourceCommitSha": "768bb398a9",
+          "sourceContentHash": "sha256:c4fdaa2d18f3ff36",
+          "sourceBodyHash": "sha256:07db5244dc971700",
+          "translatedAt": "2026-12-15T05:54:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 32968,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -206884,7 +206923,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/battle-of-mattau.md",
+          "translatedFrom": "History/麻豆社戰役.md",
+          "sourceCommitSha": "c5cd240f6b",
+          "sourceContentHash": "sha256:0a43db932f959516",
+          "sourceBodyHash": "sha256:d7f50d9942c67418",
+          "translatedAt": "2026-12-15T05:54:58+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 27572,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/History/battle-of-mattau.md",
@@ -206983,7 +207035,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/opening-the-mountains-pacifying-indigenous.md",
+          "translatedFrom": "History/開山撫番.md",
+          "sourceCommitSha": "8610060604",
+          "sourceContentHash": "sha256:896a168b0b2dcfbb",
+          "sourceBodyHash": "sha256:abedc638d5689039",
+          "translatedAt": "2026-12-15T05:54:44+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 33267,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -207501,20 +207566,18 @@
         "en": {
           "path": "en/History/taiwan-cultural-association.md",
           "translatedFrom": "History/臺灣文化協會.md",
-          "sourceCommitSha": "00d241c752",
-          "sourceContentHash": "sha256:0e3b7d81be6ff6b7",
-          "sourceBodyHash": "sha256:fc81ea10752b3295",
-          "translatedAt": "2026-12-13T09:10:01+08:00",
+          "sourceCommitSha": "c99ab425ff",
+          "sourceContentHash": "sha256:8869f7703822764e",
+          "sourceBodyHash": "sha256:5d310177c603136c",
+          "translatedAt": "2026-12-14T22:43:56.253628+00:00",
           "translationLastCommit": "c6dc7363",
           "translationLastModified": "2026-12-14T01:07:02+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 33221,
+          "bytes": 33355,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/taiwan-cultural-association.md",
@@ -208262,7 +208325,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/375-rent-reduction.md",
+          "translatedFrom": "History/三七五減租.md",
+          "sourceCommitSha": "c1912d438d",
+          "sourceContentHash": "sha256:db79400482211c72",
+          "sourceBodyHash": "sha256:c96fb5d59893732e",
+          "translatedAt": "2026-12-15T05:55:14+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 43476,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -233542,8 +233618,8 @@
           "sourceContentHash": "sha256:51577588233ecb21",
           "sourceBodyHash": "sha256:d48fec0417033fe0",
           "translatedAt": "2026-12-14T21:00:26.566935+00:00",
-          "translationLastCommit": "9f9c94ca",
-          "translationLastModified": "2026-12-14T15:04:13+08:00",
+          "translationLastCommit": "3b6b67b5",
+          "translationLastModified": "2026-12-15T06:43:06+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 58344,
@@ -246044,7 +246120,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/orphan-of-asia.md",
+          "translatedFrom": "Culture/亞細亞的孤兒.md",
+          "sourceCommitSha": "f58604e1a9",
+          "sourceContentHash": "sha256:6c9eb2dc2c49c521",
+          "sourceBodyHash": "sha256:cdbf3200721cd5a7",
+          "translatedAt": "2026-12-15T05:54:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 30490,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
