@@ -31,10 +31,10 @@ rationale:
   where_it_hedges: '人口數字依口徑分級：原民會 2025 年底統計登記 484 人、族人與文化部資料常說約 500 人、學術文獻 2021 年寫約 400 人，三者並列不取單一值。族語流利者人數各年調查不同，本文只寫個位數至十人上下的量級並具名年份。族源東來與西來兩說並列，不裁決。'
   whos_pushing_back: '把卡那卡那富長期歸入鄒族的行政分類慣性、認為正名會削弱鄒族整體力量的部分鄒族意見，以及把小族群正名看成只是多一個名詞的旁觀者，都在這段歷史裡各自出現。'
 translatedFrom: 'Culture/卡那卡那富.md'
-sourceCommitSha: '4c1d165bf1'
-sourceContentHash: 'sha256:fdc4c371a8a08bc2'
-sourceBodyHash: 'sha256:46c9a187acdb6c49'
-translatedAt: '2026-12-14T01:07:37+08:00'
+sourceCommitSha: 'dbb374f21d'
+sourceContentHash: 'sha256:b642f5cd3b0b85c3'
+sourceBodyHash: 'sha256:4b090c21c12ce0a9'
+translatedAt: '2026-12-14T13:17:42.703735+00:00'
 ---
 
 > **30-Second Overview:** The Kanakanavu people primarily reside in the Dakuanuoa and Maya villages of the Namasia District in Kaohsiung, living on the plateaus along both sides of the Nanzi River. Comprising 17 families with a registered population of over 400, they are one of Taiwan's least populous officially recognized Indigenous groups. As early as 1647, Dutch census records noted "Jianzai Wushe" with 37 households and 157 people; however, since the Japanese colonial period, they were classified as part of the Tsou people. It was not until June 26, 2014, that they were officially recognized alongside the Laaruk as the 16th Indigenous group. The _Mikongu_ (millet festival) involves hanging newly harvested millet on the main pillar of a house, while the _Pasika'arai_ (river festival) involves descending to the river before dawn to report to the river deity. While their name has returned, the number of fluent speakers is down to single digits. [^1][^2]
@@ -75,24 +75,24 @@ The internal structure of the settlement also differs from its neighbors. Accord
 
 Livelihood is primarily based on swidden agriculture, supplemented by hunting and fishing. Traditional crops include millet, drought-resistant rice, glutinous rice, sweet potatoes, taro, and corn. Hunting is mainly performed by men during the agricultural off-season from September to April of the following year; individual hunting provides food for the family, while group hunting is mostly for ritual needs. Fishing involves methods such as spears, nets, hooks, poison, and weirs. Millet and river fish are the primary offerings for the _Mikongu_ and River festivals; the ritual calendar is the livelihood calendar—one portion of the harvest and catch is first returned to the gods, and only the remainder belongs to humans. [^1]
 
-## A Century Written as Tsou: Even the Festival Names Were Different
+## A Century Written as Tsou: Even the Names of Festivals Differ
 
-Since the Japanese colonial period, the Kanakanavu, Laaruk, and Alishan Tsou have been collectively referred to as "Tsou." Earlier, they were called Alishan Pan, Alishan She, or the Cao people; on November 6, 1998, the name "Cao" was changed to "Tsou." Kong Yue-chung recalls that for the Kanakanavu and Laaruk, this renaming was the catalyst for their own rectification movement: if others' names could be changed, why couldn't they reclaim their own? Convenience in classification comes at a price; three linguistic groups that cannot communicate with each other were packed into the same category for nearly a century. [^3]
+Since the Japanese colonial period, the Kanakanavu, Laaruk, and Alishan Tsou have been collectively referred to as the Tsou people. Earlier, they were called Alishan "Bann," Alishan "She," or _Tsao_, before officially changing their name from _Tsao_ to Tsou on November 6, 1998. Kong Yue-chung recalls that this renaming served as the origin of the movement for name rectification for both the Kanakanavu and Laaruk: if others can change their names, why shouldn't we be able to take our own back? There is a price to pay for administrative convenience; three groups with mutually unintelligible languages were forced into the same category for nearly a hundred years. [^3]
 
-The differences are written into daily life. All three groups have male assembly halls: the Tsou call theirs _Kuba_, the Kanakanavu call theirs _Cakʉrʉ_, and the Laaruk call theirs _Tapuhlaihlia_. Rituals also differ: the Tsou have the _Mayasvi_ war ritual and _Homiyaya_ harvest festival; the Kanakanavu have the _Mikongu_ millet festival and _Pasika'arai_ river festival; the Laaruk have the _Miatungusu_ sacred shell festival. Kong Yue-chung also noted their traditional names for one another: the Kanakanavu call the Alishan Tsou _Tapangu_, the Tsou call the Kanakanavu _Taivuanu_, the Kanakanavu call the Laaruk _Na'aarua_, and the Laaruk call the Kanakanavu _Kanakanavu_. The neighbors always had their own names; they were simply missing from the state's forms. [^3]
+These differences are actually written into daily life. All three groups have male meeting houses: the Tsou call theirs _Kuba_, the Kanakanavu call theirs _Cakʉrʉ_, and the Laaruk call theirs _Tapuhlaihlia_—the names are entirely different. Their festivals also follow their own paths: the Tsou have the _Mayasvi_ war ritual and _Homiyaya_ harvest festival; the Kanakanavu have the _Mikongu_ festival and _Pasika'arai_ (River Festival); and the Laaruk have the _Miatungusu_ (Sacred Shell Festival). Kong Yue-chung also noted their traditional names for one another: the Kanakanavu call the Alishan Tsou _Tapangu_, the Tsou call the Kanakanavu _Taivuanu_, the Kanakanavu call the Laaruk _Na'aarua_, and the Laaruk call the Kanakanavu _Kanakanavu_. Neighbors have always had their own names; they were only missing from the state's forms. [^3]
 
-Rectification did not happen without resistance. Indigenous literature records that when the National Chengchi University Center for Indigenous Studies held public hearings, the Tsou side sought to persuade the Kanakanavu and Laaruk to drop their claims, even suggesting that leaders from two Alishan tribes travel south to Kaohsiung to lobby. The Kanakanavu and Laaruk felt it would be disrespectful to have Tsou people come to Kaohsiung and decided to go north to Alishan themselves to explain. On September 8, 2012, a public hearing was held at the Alishan Township Office to discuss the identification of North and South Tsou peoples, allowing the three groups to communicate face-to-face. The article was titled "Separation is a Reconnection of Emotion"—by recognizing them separately, their relationship could be renegotiated. [^4]
+Name rectification did not happen without resistance. According to Indigenous literature, when the Center for Indigenous Studies at National Chengchi University held public hearings, the Tsou side hoped to persuade the Kanakanavu and Laaruk to drop their claims for rectification. They even proposed that the chiefs of the two Alishan tribes lead their people south to Kaohsiung to lobby. However, the Kanakanavu and Laaruk felt it would be impolite to have the Tsou come to Kaohsiung and decided to travel north to Alishan themselves to explain their position. On September 8, 2012, a public hearing was held at the Alishan Township Office to discuss the process of identifying Northern and Southern Tsou ethnic groups, allowing the three groups to communicate face-to-face. The article's title is "Separation is a Reconnection of Emotion"—by recognizing them as separate, their relationship must instead be renegotiated. [^4]
 
-In August 2013, Kanakanavu people went to the Fengshan Administrative Center of the Kaohsiung City Government to declare their determination for rectification. Led by elders in prayer, Mayor Chen Chu expressed her support, noting that both the _Mikongu_ and River festivals are unique and that past administrations had unfairly categorized the Kanakanavu as Tsou for convenience. The reports cited a population of approximately 500, primarily distributed in Maya and Dakuanuoa. One year later, the Executive Yuan announced the rectification, making the Kanakanavu the 16th Indigenous group. [^12][^2]
+In August 2013, Kanakanavu people went to the Fengshan Administrative Center of the Kaohsiung City Government to declare their determination for name rectification, led by elders performing blessings. Mayor Chen Chu expressed her support, noting that both the _Mikongu_ festival and the River Festival have unique characteristics, and that past administrations had unfairly categorized the Kanakanavu as Tsou for the sake of convenience. According to reports, there are approximately 500 residents, primarily distributed in Maya and Dakannuawari. A year later, the Executive Yuan announced the name rectification, and the Kanakanavu became the 16th Indigenous group. [^12][^2]
 
 ```tw-timeline
 1647 | Jianzai Wushe appears in Dutch census | 37 households, 157 people
-1998 | Cao people renamed to Tsou | The catalyst for Kanakanavu rectification
-2009 | Morakot typhoon devastates Nanzi River | Several households relocated to Shanlin Da'ai Park
-2014 | Officially recognized as the 16th group | Announced on the same day as the Laaruk
-2021 | Pasika'arai tradition designated preserver | Taiwan Kanakanavu Development Association
-2022 | Mikongu festival registered as folklore | Kaohsiung City Government announcement
-Source: Council of Indigenous Peoples, Executive Yuan, 2014; Kaohsiung City Government, 2022
+1998 | Tsao renamed to Tsou | The origin of name rectification for Kanakanavu and Laaruk
+2009 | Morakot typhoon devastates Nanzi Xianxi | Several households relocated to Shanlin Da'ai Park
+2014 | Recognized as the 16th Indigenous group | Announced on the same day as the Laaruk
+2021 | River Festival recognized as a preservation site | Taiwan Kanakanavu Development Association
+2022 | Mikongu festival registered as folk custom | Kaohsiung City Government announcement
+Source: Council of Indigenous Peoples, Executive Yuan (2014); Kaohsiung City Government (2022)
 ```
 
 ## Hanging Millet on the Main Pillar: Returning a Year's Harvest to the Gods First
