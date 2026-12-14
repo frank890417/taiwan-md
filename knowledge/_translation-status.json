@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T12:03:21+08:00",
-    "zhCommitHead": "43ca764499",
+    "lastUpdated": "2026-12-14T12:14:53+08:00",
+    "zhCommitHead": "145dae3456",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,42 +20,42 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1235,
+        "fresh": 1236,
         "stale": 19,
         "metadata_stale": 12,
-        "missing": 45,
+        "missing": 44,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1228,
+        "fresh": 1229,
         "stale": 22,
         "metadata_stale": 14,
-        "missing": 47,
+        "missing": 46,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1227,
+        "fresh": 1228,
         "stale": 27,
         "metadata_stale": 11,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1225,
+        "fresh": 1226,
         "stale": 30,
         "metadata_stale": 10,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1227,
+        "fresh": 1228,
         "stale": 27,
         "metadata_stale": 11,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       },
       "vi": {
@@ -195928,8 +195928,8 @@
           "sourceContentHash": "sha256:a69c852978403b55",
           "sourceBodyHash": "sha256:a00b9304ffb72c61",
           "translatedAt": "2026-12-14T09:24:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "145dae34",
+          "translationLastModified": "2026-12-14T12:03:21+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 40279,
@@ -205744,8 +205744,8 @@
           "sourceContentHash": "sha256:896a168b0b2dcfbb",
           "sourceBodyHash": "sha256:abedc638d5689039",
           "translatedAt": "2026-12-14T09:24:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "145dae34",
+          "translationLastModified": "2026-12-14T12:03:21+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 44142,
@@ -239406,19 +239406,84 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Culture/beyond-beauty-taiwan-from-above.md",
+          "translatedFrom": "Culture/看見台灣.md",
+          "sourceCommitSha": "de81defaa6",
+          "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
+          "sourceBodyHash": "sha256:4028020233d16c36",
+          "translatedAt": "2026-12-14T09:23:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 29581,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/beyond-beauty-taiwan-from-above.md",
+          "translatedFrom": "Culture/看見台灣.md",
+          "sourceCommitSha": "de81defaa6",
+          "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
+          "sourceBodyHash": "sha256:4028020233d16c36",
+          "translatedAt": "2026-12-14T09:24:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 32971,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Culture/beyond-beauty-taiwan-from-above.md",
+          "translatedFrom": "Culture/看見台灣.md",
+          "sourceCommitSha": "de81defaa6",
+          "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
+          "sourceBodyHash": "sha256:4028020233d16c36",
+          "translatedAt": "2026-12-14T09:24:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 28241,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Culture/beyond-beauty-taiwan-from-above.md",
+          "translatedFrom": "Culture/看見台灣.md",
+          "sourceCommitSha": "de81defaa6",
+          "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
+          "sourceBodyHash": "sha256:4028020233d16c36",
+          "translatedAt": "2026-12-14T09:24:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 29654,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Culture/beyond-beauty-taiwan-from-above.md",
+          "translatedFrom": "Culture/看見台灣.md",
+          "sourceCommitSha": "de81defaa6",
+          "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
+          "sourceBodyHash": "sha256:4028020233d16c36",
+          "translatedAt": "2026-12-14T09:24:13+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 31816,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
