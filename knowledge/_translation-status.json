@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T11:01:39+08:00",
-    "zhCommitHead": "5eff08b76d",
+    "lastUpdated": "2026-12-14T11:06:19+08:00",
+    "zhCommitHead": "cb978cef7f",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1228,
+        "fresh": 1229,
         "stale": 25,
         "metadata_stale": 9,
-        "missing": 49,
+        "missing": 48,
         "orphan": 0
       },
       "hi": {
@@ -106401,8 +106401,8 @@
           "sourceContentHash": "sha256:8127360ad64043d9",
           "sourceBodyHash": "sha256:fed2b3a00e5a2173",
           "translatedAt": "2026-12-14T09:24:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cb978cef",
+          "translationLastModified": "2026-12-14T11:01:40+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 36987,
@@ -195740,8 +195740,8 @@
           "sourceContentHash": "sha256:a69c852978403b55",
           "sourceBodyHash": "sha256:a00b9304ffb72c61",
           "translatedAt": "2026-12-14T09:24:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cb978cef",
+          "translationLastModified": "2026-12-14T11:01:40+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 31111,
@@ -195798,7 +195798,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/treaty-of-shimonoseki.md",
+          "translatedFrom": "History/馬關條約.md",
+          "sourceCommitSha": "e3a1c67ac9",
+          "sourceContentHash": "sha256:a69c852978403b55",
+          "sourceBodyHash": "sha256:a00b9304ffb72c61",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 33254,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -205419,8 +205432,8 @@
           "sourceContentHash": "sha256:0a43db932f959516",
           "sourceBodyHash": "sha256:d7f50d9942c67418",
           "translatedAt": "2026-12-14T09:24:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cb978cef",
+          "translationLastModified": "2026-12-14T11:01:40+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 33650,
@@ -238678,8 +238691,8 @@
           "sourceContentHash": "sha256:8a4626e3ff4143a0",
           "sourceBodyHash": "sha256:1d31799ba79b988a",
           "translatedAt": "2026-12-14T09:24:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cb978cef",
+          "translationLastModified": "2026-12-14T11:01:40+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 33762,
