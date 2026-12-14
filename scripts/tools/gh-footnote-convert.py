@@ -38,15 +38,25 @@ from pathlib import Path
 # 錨點前綴另有壞掉的一種：`#user-int-fnref-2`（`content` 掉字，見 ko/Society/betel-nut
 # 的實例）。只認 `content` 的話那顆回跳箭頭會留在原地變成死連結，而且定義編號會
 # 被下一個回跳箭頭帶走（`fnref-2-2` → `[^2-2]`）。
-_USER_PREFIX = r"#user-(?:content|int)-fn"
+# 前綴還會壞成更多樣子，全部是同一種病（`#user-content-` 掉字或被換字元）：
+#   #user-content-fn-1            canonical
+#   #user-int-fnref-2             `content` 掉成 `int`
+#   #user_content_fnref-3-2       `-` 被換成 `_`
+#   #userint-fn-15                `-conte` 整段掉了（babel ko 批次產出過）
+#   #user^user-content-fnref-5-2  中間插了 `^`
+#   #-content-fn-1                `#user` 掉了（article-anchor-integrity 把它交給這條產線）
+# 所以不逐一列舉前綴，改成「`#` 後面一段錨點字元、接著 `fn` / `fnref`」。
+# `fn` 不會誤吃 `fnref`：後面用 (?!ref) 擋掉。id 維持原樣的寬字元集，
+# 因為腳註 label 可以不是數字（`[^note]` → `#user-content-fn-note`）。
+_ANCHOR = r"#[\w^_-]*"
 REF_RE = re.compile(
-    rf"\[(?:\^)?\d+\]\([^)]*{_USER_PREFIX}-([0-9A-Za-z_-]+)[^)]*\)"
+    rf"\[(?:\^)?\d+\]\([^)]*{_ANCHOR}fn(?!ref)[-_]?(?P<id>[0-9A-Za-z_-]+)[^)]*\)"
 )
 BACKREF_RE = re.compile(
-    rf"\s*\[↩(?:\d+)?\]\([^)]*{_USER_PREFIX}ref-[0-9A-Za-z_-]+[^)]*\)"
+    rf"\s*\[↩(?:\d+)?\]\([^)]*{_ANCHOR}fnref[-_]?[0-9A-Za-z_-]+[^)]*\)"
 )
 DEF_RE = re.compile(
-    rf"^\s*\d+\.\s+(?P<text>.*?)\s*(?P<backrefs>\[↩(?:\d+)?\]\([^)]*{_USER_PREFIX}ref-(?P<id>[0-9A-Za-z_-]+)[^)]*\).*)$"
+    rf"^\s*\d+\.\s+(?P<text>.*?)\s*(?P<backrefs>\[↩(?:\d+)?\]\([^)]*{_ANCHOR}fnref[-_]?(?P<id>[0-9A-Za-z_-]+)[^)]*\).*)$"
 )
 # 來源敘述慣用排法：作者 ，〈標題〉，《媒體》，日期。[URL](URL)
 SOURCE_RE = re.compile(
@@ -138,7 +148,8 @@ def main() -> int:
     total_refs = total_defs = touched = 0
     for path in args.files:
         original = path.read_text(encoding="utf-8")
-        if not re.search(r"#user-(?:content|int)-fn", original):
+        # 前置篩選用同一組正則：只含壞掉前綴（`#-content-fn-1`）的檔案也要進 convert。
+        if not (REF_RE.search(original) or BACKREF_RE.search(original)):
             continue
         converted, refs, defs = convert(original)
         if converted == original:
