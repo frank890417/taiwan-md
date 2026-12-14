@@ -1,6 +1,6 @@
 ---
 title: 'Street Art und Graffiti-Kultur in Taiwan'
-description: 'Seit der Aufhebung des Kriegsrechts hat sich die Street Art in Taiwan mit der Hip-Hop-Kultur entwickelt – von der Underground-Szene in Ximending bis hin zum „Regenbogen-Dorf“-Modell durch Huang Yong-fu.'
+description: 'Der 1924 geborene Veteran Huang Yong-fu begann 2008, die Wände einer zum Abriss bestimmten Siedlung in Taichung zu bemalen, woraus das Rainbow Village entstand. Parallel dazu gibt es eine andere Szene: Graffiti-Künstler bewegen sich zwischen legalen Zonen in Flussuferparks und illegalem Sprühen. Dieser Artikel beleuchtet erlaubte Flächen, rechtliche Folgen bei Verstößen sowie die Geschichte nach der Rettung des Rainbow Village.'
 date: 2026-03-20
 category: 'Culture'
 tags:
@@ -8,84 +8,71 @@ tags:
 subcategory: '藝術園區'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-03-20
+lastVerified: 2026-12-14
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣街頭藝術與塗鴉文化.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:88a622a67eb7ef93'
-sourceBodyHash: 'sha256:bdae339216a98cc2'
-translatedAt: '2026-11-18T22:56:23.586271+00:00'
+sourceCommitSha: 'dee2cd3140'
+sourceContentHash: 'sha256:5867a6777eac5ba6'
+sourceBodyHash: 'sha256:0ba43d232ca8dafd'
+translatedAt: '2026-12-14T09:24:38+08:00'
 ---
 
 # Street Art und Graffiti-Kultur in Taiwan
 
-> **30-Sekunden-Überblick:** Die Street Art in Taiwan kam nach der Aufhebung des Kriegsrechts 1987 mit der Hip-Hop-Kultur ins Land. Nach einer Phase der Underground-Graffiti-Szene in den 1990er Jahren begann Anfang der 2000er Jahre die Entwicklung hin zu legalen Kreationen. Der Veteran Huang Yong-fu (黃永阜) begann 2008 mit Wandmalereien in einem Militärwohnviertel im Bezirk Nantun, Taichung, was das weit kopierte „Regenbogen-Dorf“-Modell hervorbrachte. Durch die Bereitstellung legaler Bühnen durch Kreativparks wie das Pier-2 Art Center in Kaohsiung verließ die Street Art Taiwans die Untergrundszene und entwickelte eine lokale Ästhetik, die lokale kulturelle Symbole integriert.
+> **30-Sekunden-Überblick:** An Taiwans Stadtmauern lassen sich zwei Wege unterscheiden. Der eine ist das Sprühen von Graffiti-Künstlern, wobei die erlaubten Flächen begrenzt sind; wer an falscher Stelle malt, muss mit Bußgeldern oder sogar strafrechtlichen Konsequenzen rechnen. Der andere Weg sind Gemeinschaftsmalereien an Häuserwänden, das bekannteste Beispiel ist das Rainbow Village in Taichung, das der Veteran Huang Yong-fu ab 2008 Stück für Stück erschuf. Weitere Informationen zu Graffiti-Figuren und deren Kontext finden Sie unter [Taiwan Street Graffiti](/de/art/graffiti-and-street-art-in-taiwan).
 
-Von nächtlichen Graffiti-Markierungen in Ximending bis hin zur Einladung von Künstlern durch die Regierung in Kreativparks – die Street Art in Taiwan hat eine fast dreißigjährige Entwicklung durchlaufen, die den Weg der gesellschaftlichen Öffnung und der Neudefinition urbaner Räume nach dem Ende des Kriegsrechts widerspiegelt.
+## Die Anfänge des Graffitis
 
-## Subkulturelle Wurzeln nach dem Kriegsrecht
+In einer Kolumne aus dem Jahr 2016 bezeichnete Zheng Zhi-kai (鄭志凱) Lü Xue-yuan (呂學淵) als den Urvater der taiwanesischen Graffiti-Kultur. Er vertritt die Ansicht, dass diese Bewegung mit Lü's Versuchen in den 1990er Jahren begann und durch die Arbeit von Graffiti-Künstlern wie CHEK, SAME, NOE, REACH, BOUNCE, ANO und Bbrother stetig wuchs. [^1]
 
-Die Aufhebung des Kriegsrechts im Jahr 1987 eröffnete den Raum für Subkulturen in Taiwan. Mit der Lockerung der Zensur und der Ausweitung westlicher Medienkanäle gelangte die Hip-Hop-Kultur Anfang der 1990er Jahre in das Bewusstsein der taiwanesischen Jugend. Graffiti, eines der vier Elemente des Hip-Hop, bildete zusammen mit Rap, DJing und Breakdance eine Underground-Subkultur in Taipeh, die sich vor allem in den Unterführungen und an Baustellenabsperrungen in Ximending und der Zhongxiao East Road konzentrierte.
+REACH begann 1995 mit dem Graffitimalen und wurde 1999 zum Anführer der Kaohsiung-Graffiti-Gruppe SoulSkool. [^2] Candy Bird (糖果鳥), geboren 1982, studierte Ölmalerei und arbeitete nach dem Militärdienst als Grafikdesigner. Im Frühjahr 2010 begann er, eine verlassene Wand mit Zementfarbe zu bemalen, und machte Graffiti seither zu seinem Beruf. [^3] Seine Werke erscheinen häufig in Ruinen oder an Orten mit ungeklärten Landbesitzverhältnissen; seine gelb-schwarzen Großkopf-Puppen und grinsenden Maschinen dienen als Ausdruck für die Entfremdung des modernen Menschen und klassenbezogene Unterdrückung. [^4] Da-Chang-Wang (大腸王) absolvierte sein Studium an der University of North Texas in den USA; da er während des Studiums an einem Reizdarmsyndrom erkrankte, wurde dies zum zentralen Thema seiner künstlerischen Arbeit. [^5]
 
-Die Graffitikünstler dieser Phase sahen sich doppelten Hindernissen gegenüber: Rechtlich galt das Sprühen im öffentlichen Raum als Sachbeschädigung; ästhetisch musste erst erprobt werden, wie chinesische Schriftzeichen in den westlichen Graffiti-Rahmen passten. Einige Pioniere versuchten, die strukturellen Linien der chinesischen Kalligrafie in ihre „Tags“ zu integrieren, was die Grundlage für spätere chinesischsprachige Graffiti-Stile legte.
+## Wo man malen darf
 
-Das illegale Umfeld zwang die Künstler dazu, ihre Werke in kurzer Zeit fertigzustellen, da sie jederzeit entfernt werden konnten. Diese Instabilität stärkte paradoxerweise den Zusammenhalt der Gemeinschaft – der Austausch von Sprühdosen, das Teilen von Informationen über Orte und das Dokumentieren der Werke vor deren Entfernung prägten den Rhythmus der taiwanesischen Graffiti-Kultur der 1990er Jahre.
+Das Wasserwirtschaftsamt der Stadt Taipeh hat in Flussuferparks spezielle Graffiti-Zonen eingerichtet. Laut einer Bekanntmachung von 2019 umfasst dies acht Standorte mit einer Gesamtfläche von 8.110 Quadratmetern. Die Flächen können kostenlos genutzt werden, werden jedoch alle vier Monate neu gestrichen; politisch motivierte Sprache oder unanständige Darstellungen werden entfernt. [^6]
 
-## Die Welle der Legalisierung und der Regenbogen-Dorf-Effekt
+Wer außerhalb dieser Zonen malt, muss mit Bußgeldern durch das Umweltamt der Stadt Taipeh rechnen, basierend auf Artikel 27 Absatz 2 des Abfallbeseitigungsgesetzes (Verschmutzung von Wänden oder anderen festen Objekten), sowie mit der Aufforderung zur Reinigung. [^6] Die derzeitigen Bußgelder nach Artikel 50 liegen zwischen NT$1.200 und NT$100.000. [^7] Sollte das Sprühen fremdes Eigentum beschädigen oder unbrauchbar machen, greift zudem der Tatbestand der Sachbeschädigung gemäß Artikel 354 des Strafgesetzbuches, der mit einer Freiheitsstrafe von bis zu zwei Jahren, Haft oder einer Geldstrafe von bis zu NT$15.000 geahndet werden kann. [^8]
 
-Anfang der 2000er Jahre veränderten mehrere Faktoren das Ökosystem der Street Art in Taiwan. Die Werke des britischen Künstlers Banksy lösten weltweit Diskussionen aus, und japanische Künstler wie Takashi Murakami ebneten den Weg zwischen Street-Art-Ästhetik und dem Kunstmarkt. Auch taiwanesische Künstler begannen auf internationaler Bühne aufzutreten. Zusammen mit der Förderung der Kreativwirtschaft begannen lokale Regierungen, Straßenkunst mit anderen Augen zu sehen.
+## Das Rainbow Village
 
-Im Jahr 2008 drohte das Militärwohnviertel Chun'an-li im Bezirk Nantun, Taichung, abgerissen zu werden. Der Veteran Huang Yong-fu (黃永阜) begann, die Wände des Viertels mit farbenfrohen, kindlich anmutenden Motiven zu bemalen, um die Erinnerung an diese schwindende Gemeinschaft zu bewahren. Die Malereien erregten mediale Aufmerksamkeit, Studenten nahegelegener Universitäten starteten eine Petition zur Erhaltung, und das „Regenbogen-Dorf“ wurde schließlich gerettet. Es wurde zum Synonym für bemalte Siedlungen in Taiwan und zieht jährlich zahlreiche Touristen an. [^1]
+Huang Yong-fu wurde 1924 in Taishan, Guangdong, geboren und nahm an der Schlacht von Gu Ninh Tou sowie dem Konflikt um die Inselfestungen beim VIII/XXIII-Artillerieduell teil. [^9] Die Siedlung, in der er lebte, befindet sich im Viertel Chun'an, Bezirk Nantun, in Taichung, und war aufgrund von Stadtumgestaltungsplänen vom Abriss bedroht. [^11] Ab 2008 begann er, die Wände zu bemalen. [^10] Im Jahr 2010 wurden diese Malereien von Lehrern und Studenten der Ling Tung University und der Hungkuang University entdeckt, woraufhin eine Rettungsaktion eingeleitet wurde. Die Siedlung blieb schließlich in Form des Rainbow Arts Park erhalten. [^11]
 
-Der Regenbogen-Dorf-Effekt löste landesweit Nachahmungen aus: Orte wie Haomei-Dorf in Chiayi, Dingxi in Yunlin und die Shokunin-Machi in Pingtung nutzen Gemeinschaftsmalereien als Mittel zur Revitalisierung. Auch Kreativparks wie der Huashan 1914 Creative Park, der Songshan Cultural and Creative Park und das Pier-2 Art Center in Kaohsiung bieten zunehmend legale Bühnen, sodass Künstler nicht mehr nur im Schutz der Dunkelheit agieren müssen. [^2]
+Die Verwaltung nach der Rettung verlief jedoch nicht reibungslos. Im Juli 2022 bereitete die Stadtverwaltung Bauarbeiten an den Wänden vor und forderte die Betreiber zur Räumung auf. Als Protest übermalten die Betreiber die Wandmalereien mit Farbe, woraufhin der Park zur Sanierung geschlossen wurde. [^11] Huang Yong-fu verstarb am 23. Januar 2024 im Alter von 101 Jahren. [^9]
 
-## Repräsentative Künstler
+## Internationales Graffiti-Festival
 
-Einige Pioniere haben die visuelle Sprache der taiwanesischen Street-Art-Szene geprägt. **BBROTHER** ist bekannt für seine überzeichneten, cartoonartigen Figuren, die an vielen Wänden in Taipeh zu finden sind; sein markantes Design mit großen Augen und runden Gesichtern ist zu einem Erkennungsmerkmal der Szene geworden. **ANO** etablierte sich durch einen abstrakten, geometrischen Schicht-Stil und gehört zu den taiwanesischen Künstlern, die früh in den internationalen Graffiti-Kuratorenbereich vordrangen. **Candy Bird** zeichnet sich durch feine Linienillustrationen und Rosatöne aus; ihre Werke verbreiten sich weit auf Instagram und repräsentieren eine weibliche Perspektive in der Street Art Taiwans. **ECB** (Hendrik Beikirch) ist ein deutscher Künstler, der für seine monumentalen Porträt-Graffitis bekannt ist und mehrfach eingeladen wurde, großformatige Werke in Taiwan zu hinterlassen. **Chang Yao-huang** (REACH, 張耀煌) war ein wichtiger Wegbereiter der frühen Graffiti-Gemeinschaft in Taiwan und widmete sich in Taipeh langfristig dem „Writing“-Stil. [^4]
-
-## Rechtliche Grauzonen und institutionelle Entwicklung
-
-In Taiwan gilt das unbefugte Besprühen von fremden Gebäuden oder öffentlichen Einrichtungen als Sachbeschädigung gemäß Artikel 354 des Strafgesetzbuches, was theoretisch mit einer Freiheitsstrafe von bis zu zwei Jahren geahndet werden kann. Die Durchsetzung variiert jedoch je nach Haltung der lokalen Regierungen; einige Landkreise stellen aktiv legale Graffiti-Wände bereit, um kreative Energie zu kanalisieren, während andere eine Nulltoleranzstrategie verfolgen. In den 2010er Jahren führten einige Städte ein Lizenzsystem für Straßenkünstler ein. Taipeh plante spezifische öffentliche Räume für lizenzierte Künstler, um einen legalen Weg für nicht-kommerzielle Straßenperformance und visuelle Kunst zu schaffen, wobei die Kritik an bürokratischen Hürden nie ganz verstummte.
-
-Während der **Sunflower Student Movement im Jahr 2014** hinterließen Demonstranten im und um das Parlamentsgebäude zahlreiche Graffiti und visuelle Werke. Diese Bilddokumente sind heute Teil von Kunstgeschichts- und Sozialbewegungs-Datenbanken an vielen Universitäten und stellen das größte Einzelereignis in der politischen Kunstgeschichte Taiwans dar.
-
-Der **Vorfall am Bahnhof Taipeh im Jahr 2008** war ein weiterer Wendepunkt für die Politik: Großflächige Graffiti-Attacken auf Einrichtungen rund um den Bahnhof Taipeh führten zu Razzien des Verkehrsministeriums und der Polizei gegen die Underground-Szene, was indirekt die Diskussion über die Schaffung legaler Räume in der Kunstszene beschleunigte. [^5]
-
-## Lokale Besonderheiten der taiwanesischen Street-Ästhetik
-
-Im Gegensatz zur oft konfrontativen, rebellischen Geist der Street Art in Europa und den USA hat Taiwan eine inklusivere Ästhetik entwickelt, deren Hauptmerkmal die Einbindung lokaler kultureller Elemente ist. Die Linienführung von Drachensäulen in Tempeln, geometrische Muster von Fliesen, traditionelle Motive indigener Völker oder die Farbpaletten der Hakka-Blauhemden werden im Kontext zeitgenössischer Street Art neu interpretiert und bilden eine visuelle Sprache, die Alt und Neu verbindet.
-
-Auch Mechanismen der Gemeinschaftsbeteiligung sind typisch für das taiwanesische Modell. Viele Street-Art-Projekte beziehen Anwohner in die Themenfindung ein; die Künstler übernehmen die visuelle Umsetzung. Das fertige Werk trägt so sowohl künstlerischen Wert als auch kollektives Gedächtnis der Gemeinschaft.
-
-Seit den 2010er Jahren nehmen Umweltfragen einen deutlichen Stellenwert in der Street Art Taiwans ein. Meeresmüll, Luftverschmutzung und ökologischer Naturschutz werden durch visuelle Darstellungen in städtischen Ecken thematisiert. Die farbenfrohen Gebäude im Zhengbin Fishing Harbor in Keelung sind ein Paradebeispiel für die Verbindung von touristischer Revitalisierung und Umweltbewusstsein. [^3]
-
-## Zeitgenössische Szene und Herausforderungen
-
-Die Verbreitung von Social-Media-Plattformen wie Instagram hat die Logik der Verbreitung von Street Art grundlegend verändert. Ein gut gestaltetes Werk kann innerhalb weniger Stunden massenhaft geteilt werden und erreicht so mehr Menschen als jede Werbung. Umgekehrt führt die Logik von „Instagrammable Spots“ zu einer Homogenisierung des visuellen Stils, was einige Künstler als Druck empfinden, der die Originalität einschränkt.
-
-Der Kommerzialisierungsdruck ist ein weiteres Dauerthema. Wenn Street Art zum touristischen Verkaufsargument wird, droht das Modell der „bemalten Dörfer“ in manchen Regionen zur bloßen Form zu verkommen und den lokalen Kontext zu verlieren. Wie man die Popularität fördert, ohne die künstlerische Tiefe zu opfern, ist eine Aufgabe, an der die Szene in Taiwan noch arbeitet.
-
-Digitale Technologien eröffnen neue Möglichkeiten. Dynamische Projektionen auf Fassaden, interaktive Malereien mit Smartphone-AR-Funktionen oder digitaler Druck als Ersatz für manuelles Sprühen erweitern die Definition und den Umfang von Street Art rasant und ermöglichen es auch Kreativen ohne klassische Ausbildung, in dieses Feld einzutreten.
-
-**Pow! Wow! Taiwan**, das seit 2016 stattfindet, ist das größte internationale Street-Art-Festival Taiwans. Während des Festivals werden Künstler aus Hawaii, Asien und Europa eingeladen, in Städten wie Taipeh und Taichung legale großformatige Wandbilder zu gestalten. Dies stärkt die Verbindung zwischen lokalen Schöpfern und der internationalen Szene und bietet über den Tourismus hinaus einen hochkarätigen kuratorischen Rahmen für Street Art. [^6]
+Das aus Hawaii stammende Pow! Wow! Festival kam auch nach Taiwan. Als es im November 2015 zum ersten Mal nach Tainan kam, malten fünf taiwanesische und fünf internationale Künstler unter anderem im Tainan Cultural and Creative Industries Park und in der Haian Road. Zuvor war die Tournee bereits durch Tokio, Taipeh und Taichung gezogen. [^12]
 
 ## Referenzen
 
-[^1]: [Rainbow Village — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BD%A9%E8%99%B9%E7%9C%B7%E6%9D%91) — Geschichte des Rainbow Village im Bezirk Nantun, Taichung, sowie Aufzeichnungen über den Beginn der Bemalungen durch Huang Yung-fu und die Denkmalschutzbewegung.
+[^1]: [In den Ecken der Stadt eine Tür für Graffiti öffnen – Zheng Zhi-kai Kolumne im digitalen Zeitalter](https://www.bnext.com.tw/article/39693/BN-2016-05-25-160625-178) — Lü Xue-yuan und eine Liste früher taiwanesischer Graffiti-Künstler, stellt die persönliche Meinung des Autors dar.
 
-[^2]: [Pier-2 Art Center — Wikipedia](https://zh.wikipedia.org/wiki/%E9%A7%812%E8%97%9D%E8%A1%93%E7%89%B9%E5%8D%80) — Entwicklungsgeschichte und Einführung in die Ausstellungsflächen des Pier-2 Art Center in Kaohsiung.
+[^2]: [Reach's Street Art — Neocha](https://neocha.com/magazine/reachs-street-art/) — REACHs Beginn und SoulSkool.
 
-[^3]: [Zhengbin Fishing Port — Wikipedia](https://zh.wikipedia.org/wiki/%E6%AD%A3%E6%BF%B1%E6%BC%81%E6%B8%AF) — Revitalisierungsprojekt des Zhengbin Fishing Port in Keelung und der Hintergrund zur Entstehung der farbenfrohen Gebäudegruppen.
+[^3]: ["Die Beziehung zwischen 'Graffiti-Kunst' und Symbolen der 'Generation Z' (I)" — The News Net](https://www.thenewslens.com/article/151636) — Geburtsjahr, Bildungsweg und Beginn von Candy Birds Graffiti-Karriere.
 
-[^4]: [Street Art Taiwan — Karte der Street Art in Taiwan](https://streetarttaiwan.com/) — Datenbank zur Dokumentation von Standorten von Street-Art-Werken und Informationen zu Künstlern in verschiedenen Städten Taiwans.
+[^4]: [Interview mit dem Graffiti-Künstler Candy Bird — Übernommen vom Tsan Tsai Art Center](https://www.lianggallery.com/wp-content/uploads/2015/03/CANDY-BIRD_2012.11.pdf) — Orte der Werke, gelb-schwarze Großkopf-Puppen und künstlerische Themen.
 
-[^5]: [Diskussion über die Verordnung zur Verwaltung von Graffiti in Taipeh — Stadtverwaltung Taipeh](https://www.gov.taipei/) — Die Entwicklung der Managementpolitik der Stadt Taipeh in Bezug auf Street-Art und Graffiti.
+[^5]: ["'Das Erschaffen ist wie meine Ausscheidung': Interview mit dem Graffiti-Künstler Da-Chang-Wang" — The News Net](https://www.thenewslens.com/article/58101) — Bildungsweg und Reizdarmsyndrom von Da-Chang-Wang.
 
-[^6]: [Pow! Wow! Taiwan offizielle Website](https://powwowtaiwan.com/) — Archiv der Aktivitäten des internationalen Street-Art-Festivals Pow! Wow! Taiwan aus den vergangenen Jahren.
+[^6]: [8 Graffiti-Wände an Flussufern in Taipeh eröffnet — Chinatimes, 2019-09-05](https://newtalk.tw/news/view/2019-09-05/295072) — Größe der Graffiti-Zonen des Wasserwirtschaftsamtes, Regeln und rechtliche Grundlage für illegales Sprühen außerhalb der Zonen.
+
+[^7]: [Artikel 50 des Abfallbeseitigungsgesetzes — Nationale Rechtsdatenbank](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050001&flno=50) — Aktuelle Bußgeldhöhe.
+
+[^8]: [Artikel 354 des Strafgesetzbuches — Nationale Rechtsdatenbank](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=354) — Strafmaß für Sachbeschädigung.
+
+[^9]: ["Rainbow Grandpa Huang Yong-fu verstorben im Alter von 101 Jahren" — Fengmedia, 2024-01-23](https://www.storm.mg/article/4997774) — Geburtsjahr, Herkunft, Kriegserfahrung und Sterbedatum.
+
+[^10]: ['Rainbow Grandpa' Huang dies aged 101 — Taipei Times, 2024-01-24](https://www.taipeitimes.com/News/taiwan/archives/2024/01/24/2003812555) — Die Siedlung in Nantun vor dem Abriss, Beginn der Malereien ab 2008.
+
+[^11]: [Rainbow Village — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BD%A9%E8%99%B9%E7%9C%B7%E6%9D%91) — Rettungsaktion 2010, Vorfall des Übermalens 2022 und Schließung des Parks.
+
+[^12]: [Graffiti artists brighten up Tainan — Taipei Times, 2015-12-03](https://www.taipeitimes.com/News/lang/archives/2015/12/03/2003633867) — Pow! Wow! in Tainan und vorherige Tourstationen.
 
 ## Weiterführende Literatur
 
-- [Zeitgenössische Kunst in Taiwan](/de/art/contemporary-art) — Die Schnittstelle zwischen Street Art und dem Ökosystem zeitgenössischer Kunst in Taiwan
-- [Elektronische Musik und Partykultur in Taiwan](/de/music/taiwan-electronic-music-and-party-culture) — Die elektronische Musikszene, die mit der Street Art dieselben subkulturellen Wurzeln teilt
+- [Taiwan Street Graffiti](/de/art/graffiti-and-street-art-in-taiwan) — Die Wege von Lü Xue-yuan, Da-Chang-Wang, REACH und Candy Bird
+- [Öffentliche Kunst in Taiwan](/de/art/taiwan-public-art) — Eine andere Form der Kunst im öffentlichen Raum unter Beteiligung von Prüfungsprozessen
+- [Ximending](/de/geography/ximending) — Schauplatz des Film-Themenparks und der Street Art
