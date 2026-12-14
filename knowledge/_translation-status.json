@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T07:24:21+08:00",
-    "zhCommitHead": "6baf4307c1",
+    "lastUpdated": "2026-12-15T07:28:40+08:00",
+    "zhCommitHead": "a0c619f75a",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -52,8 +52,8 @@
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1250,
-        "stale": 18,
+        "fresh": 1251,
+        "stale": 17,
         "metadata_stale": 11,
         "missing": 32,
         "orphan": 0
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1230,
+        "fresh": 1231,
         "stale": 30,
         "metadata_stale": 13,
-        "missing": 38,
+        "missing": 37,
         "orphan": 0
       },
       "ar": {
@@ -154941,8 +154941,8 @@
           "sourceContentHash": "sha256:1341b7115d5589e3",
           "sourceBodyHash": "sha256:bd0e132f8badc4aa",
           "translatedAt": "2026-12-14T22:35:41.310248+00:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "a0c619f7",
+          "translationLastModified": "2026-12-15T07:24:21+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 89809,
@@ -207118,7 +207118,20 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/opening-the-mountains-pacifying-indigenous.md",
+          "translatedFrom": "History/開山撫番.md",
+          "sourceCommitSha": "8610060604",
+          "sourceContentHash": "sha256:896a168b0b2dcfbb",
+          "sourceBodyHash": "sha256:abedc638d5689039",
+          "translatedAt": "2026-12-14T23:15:18.432189+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 76391,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -207660,20 +207673,18 @@
         "fr": {
           "path": "fr/History/taiwan-cultural-association.md",
           "translatedFrom": "History/臺灣文化協會.md",
-          "sourceCommitSha": "00d241c752",
-          "sourceContentHash": "sha256:0e3b7d81be6ff6b7",
-          "sourceBodyHash": "sha256:fc81ea10752b3295",
-          "translatedAt": "2026-12-13T09:10:10+08:00",
+          "sourceCommitSha": "c99ab425ff",
+          "sourceContentHash": "sha256:8869f7703822764e",
+          "sourceBodyHash": "sha256:5d310177c603136c",
+          "translatedAt": "2026-12-14T23:25:17.471365+00:00",
           "translationLastCommit": "20061b98",
           "translationLastModified": "2026-12-14T01:12:20+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 35556,
+          "bytes": 35905,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/History/taiwan-cultural-association.md",
@@ -233749,8 +233760,8 @@
           "sourceContentHash": "sha256:51577588233ecb21",
           "sourceBodyHash": "sha256:d48fec0417033fe0",
           "translatedAt": "2026-12-14T21:29:59.352675+00:00",
-          "translationLastCommit": "9f9c94ca",
-          "translationLastModified": "2026-12-14T15:04:13+08:00",
+          "translationLastCommit": "a0c619f7",
+          "translationLastModified": "2026-12-15T07:24:21+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 61132,

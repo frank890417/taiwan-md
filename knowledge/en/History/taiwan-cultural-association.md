@@ -33,10 +33,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣文化協會.md'
-sourceCommitSha: '00d241c752'
-sourceContentHash: 'sha256:0e3b7d81be6ff6b7'
-sourceBodyHash: 'sha256:fc81ea10752b3295'
-translatedAt: '2026-12-13T09:10:01+08:00'
+sourceCommitSha: 'c99ab425ff'
+sourceContentHash: 'sha256:8869f7703822764e'
+sourceBodyHash: 'sha256:5d310177c603136c'
+translatedAt: '2026-12-14T22:43:56.253628+00:00'
 ---
 
 > **30-Second Overview:** The Taiwan Cultural Association was founded on October 17, 1921, at the Convent School in Dadaocheng, Taipei. It had 1,032 members, with Lin Hsin-tang serving as President and Chiang Wei-shui as Executive Director. Using cultural lectures, newspaper reading clubs, summer schools, cultural theater, and the _Taiwan Minpao_ (Taiwan People's Newspaper) for enlightenment, it held a total of 798 lectures between 1923 and 1926; official statistics record nearly 300,000 attendees. The organization split around 1927—with the right wing forming the Taiwan People's Party and the left wing taking control of the New Cultural Association to pursue worker-peasant movements—before dissolving in 1931. Though it lived for only ten years, it simultaneously delivered the languages of autonomy and class to Taiwanese society. [^1][^3]
@@ -60,13 +60,13 @@ The timing of its founding was no accident. In January of the same year, the Tai
 
 _The 1925 Taiwan Cultural Association lecture group photographed at the Hsinchu Prefecture branch of the Taiwan Minpao distributor; front row includes Lin Cheng-lu, Lin Hsin-tang, Tsai Hui-ju, and Yang Chao-chia. Unknown author, public domain, Wikimedia Commons._
 
-## Clinical Notes Writing Taiwan as a Patient
+## Clinical Notes Write Taiwan as a Patient
 
-Six weeks after its founding, on November 28, 1921, the first issue of the _Taiwan Cultural Association Bulletin_ was published, featuring Chiang Wei-shui's "Clinical Notes," dated November 30. He used a physician's medical record format to describe Taiwan, diagnosing it as a "mentally deficient child of world culture" due to "intellectual malnutrition." His prescription: formal schooling, supplementary education, kindergartens, libraries, and newspaper reading clubs—all in maximum quantity—to achieve a full cure within twenty years. [^13]
+Six weeks after its founding, on November 28, 1921, the first issue of the _Taiwan Cultural Association Bulletin_ was published, featuring Chiang Wei-shui's "Clinical Notes," which was dated November 30 at the end. Using a physician's medical record format, he wrote about Taiwan, diagnosing it as a "mental retardate" of world culture due to "intellectual malnutrition." His prescription: formal schooling, supplementary education, kindergartens, libraries, and reading clubs—all in maximum quantities—to ensure a complete cure within twenty years. [^13]
 
-This medical record served as the Association's blueprint. Newspaper reading clubs were established across various locations, providing residents with newspapers from Taiwan, Japan, and China. Lecture series followed one after another, covering Taiwanese general history, popular hygiene, Western history, and economics. The Cultural Bookstore introduced books, while the Central Club gathered people. In 1920, Chiang Wei-shui had first opened a cultural company to import Japanese and Chinese books; the Association expanded this from a single shop into an island-wide network. [^1][^3]
+This medical record served as the Association's blueprint for action. Reading clubs were established across various locations, providing newspapers and periodicals from Taiwan, Japan, and China for public consumption. Lectures followed one after another, covering topics such as general Taiwanese history, popular hygiene, Western history, and economics. The Cultural Bookstore introduced books, while the Central Club served as a gathering place for people. In 1920, Chiang Wei-shui had first opened a cultural company to import books from Japan and China; the Association expanded this endeavor from a single shop into an island-wide network. [^1][^3]
 
-> 📝 **Curator's Note**: The most frequently cited part of "Clinical Notes" is the diagnosis, but the least noticed is that the prescription consists entirely of educational infrastructure. From its inception, the Association was not merely a lecture group; it sought to build the public cultural infrastructure—libraries, reading clubs, schools—that the colonial government denied to the Taiwanese. Lectures were simply the method to bring people through the door.
+> 📝 **Curator's Note**: The most frequently cited part of "Clinical Notes" is the diagnosis, while the least noticed is that the prescription consists entirely of educational facilities. From its inception, the Association was not merely a lecture group; it sought to build the public cultural infrastructure—libraries, reading clubs, schools—that the colonial government denied to the people of Taiwan. Lectures were simply the method used to bring people through the door.
 
 ## Eight Hundred Lectures in Temples and Theaters
 
@@ -153,12 +153,12 @@ Another legacy left by the Association is its methodology. Organizing lectures, 
 
 ## Further Reading
 
-- [Taiwan Parliament Establishment Petition Movement](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%AB%8B%E9%A1%98%E9%81%8B%E5%8B%95/) — The political counterpart to the Association
-- [Taiwan Minpao](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1/) — A journalistic history of the Association's official organ
-- [Lin Hsin-tang](https://taiwan.md/people/%E6%9E%97%E7%8D%BB%E5%A0%82/) — The gentry path of the Association's President
-- [Awakening the Soul of the Taiwanese](/history/喚醒台灣人的靈魂) — The same history viewed through a different axis: how the identity of "Taiwanese" was articulated, and who was left out
-- [Taiwan People's Party (1927)](/history/臺灣民眾黨（1927年）) — The party formed by the right wing after the 1927 split; unrelated to the 2019 political party of the same name
-- [Taiwan New Literature Movement](/culture/台灣新文學運動) — The generation of writers that grew beside the lecture podiums
+- [The Taiwan Parliament Establishment Petition Movement](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%AB%8B%E9%A1%98%E9%81%8B%E5%8B%95/) — A parallel political cycle alongside the Association
+- [_Taiwan Minpao_](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1/) — The journalistic history of the Association's official organ
+- [Lin Hsien-tang](https://taiwan.md/people/%E6%9E%97%E7%8D%BB%E5%A0%82/) — The gentlemanly approach of the Association's leader
+- [Awakening the Souls of Taiwanese People](/history/喚醒台灣人的靈魂) — A different axis for the same period of history: How the identity of "Taiwanese" was articulated, and who was left out
+- [Taiwan People's Party (1927)](/en/history/taiwanese-peoples-party-1927) — A political party formed by the right wing after the 1927 split; unrelated to the party of the same name founded in 2019
+- [Taiwan New Literature Movement](/culture/台灣新文學運動) — The generation of writers who grew up alongside the lecture podiums
 
 ## Image Sources
 

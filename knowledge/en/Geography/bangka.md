@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: '8be271e4eb'
-sourceContentHash: 'sha256:2be6a02448305e7a'
-sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-12-05T10:14:26.510116+00:00'
+sourceCommitSha: 'b5cb5e54b8'
+sourceContentHash: 'sha256:e6cbdffe24ae0904'
+sourceBodyHash: 'sha256:c187ece7217d6f0a'
+translatedAt: '2026-12-14T21:56:10.139518+00:00'
 ---
 
 # Bangka: Qing-Era Taipei’s Busiest Place, Now the District with Taipei’s Oldest Average Age
@@ -213,35 +213,36 @@ Unhoused people, temple worshippers, and older people playing chess in the plaza
 
 > **📝 Curator’s note:** Wanhua’s narrative of “marginalization” is like a mirror. What it reflects is actually where Taipei’s other districts concentrate and dump the things they do not want. Social welfare resources, unhoused people’s placement, the tea rooms left after prostitution was abolished, the elderly population, low-income families: all of these are issues for Taipei City as a whole, but physically they are concentrated in Wanhua District. When 60% of unhoused people in Bangka Park refuse publicly run shelters, what they are really saying is, “**the existing form of help does not suit me**.” This plaza in front of a temple founded in 1738 now carries a role in 2026 that far exceeds the temple forecourt itself. It is Taipei City’s most honest exhibition space for the structure of social welfare.
 
-## Six in the Morning, He Worships from 1738 to 2026
+## 6:00 AM: Worshipping from 1738 to 2026
 
-Return to Longshan Temple at six in the morning.
+Back to Longshan Temple at 6:00 AM.
 
-The older person offering the first incense stick enters the Sanchuan Hall, crosses the threshold, and first worships Guanyin Bodhisattva. Guanyin Bodhisattva is the same deity whose spirit was divided from Anhai Longshan Temple in Jinjiang in 1738. On May 31, 1945, American bombing destroyed the entire main hall, but “**the main statue of Guanyin Bodhisattva, the principal deity, was not damaged**”: the same statue. In 1985, the Ministry of the Interior listed it as a Grade II historic site, and in 2018 the Ministry of Culture upgraded it to a national monument. The temple has gone through one renovation plan after another, but the statue in the center has not been replaced.
+The elderly person offering the first stick of incense walks into the Sanchuan Hall, steps over the threshold, and first bows to Guanyin Bodhisattva. This is the same Guanyin that was split from the Longshan Temple in Anhai, Jinjiang, back in 1738. On May 31, 1945, US bombing destroyed the entire main hall, but "**the primary statue of Guanyin Bodhisattva remained undamaged**"—it is the same one. In 1985, the Ministry of the Interior listed it as a second-grade historic site, and in 2018, the Ministry of Culture upgraded it to a national monument; while the temple management has gone through various renovation plans over the years, the central statue has never been replaced.
 
-After the older person finishes worshipping and comes back out, he circles past the Purifying-Heart Waterfall and walks to Guangzhou Street outside the temple forecourt. A few hours later, tourists from around the world will flood in, Liang Xi Hao next door will set out today’s first pot of squid thick soup, and Bopiliao’s red-brick arcades will be used as film locations and wedding-photo backgrounds.
+After finishing their prayers, the elderly person walks around the Jingxin Waterfall and heads out toward Guangzhou Street outside the temple courtyard. In just a few hours, tourists from all over the world will flood in; the nearby Liangxihao will serve its first pot of squid thick soup (_yóuyú gēng_) of the day, and the red-brick arcades of Bopiliao will be used as film sets and wedding backdrops.
 
-But at six in the morning, it has not reached that point yet.
+But it is not yet 6:00 AM.
 
-Two hundred eighty-eight years ago, in that fifth lunar month of 1738, on the day the first group of Sanyi people finished building the temple, someone also offered incense at this spot[^4]. On the day in 1853 when the Tong’an people carried Xiahai City God out of this street, they did not imagine as they left that they would build a new temple three kilometers away in Dadaocheng, much less that more than 100 years later Taipei would split into two cities: one being the Wanhua they left behind, the other the Dadaocheng where they settled[^15]. In 1884, during the Sino-French War, this temple became the command post for volunteer troops and “**received from the Guangxu Emperor the plaque ‘Cihui Yuanyin’**”[^4]. The Guanyin statue seated on its lotus throne in the rubble in 1945. The name “Wanhua District” officially replacing “Longshan District” and “Shuangyuan District” in 1990. Doze Niu’s film in 2010. The figure of 26.43% of the population aged 65 and above at the end of 2025.
+288 years ago, in the 5th lunar month of 1738, on the day the first group of Sanyi immigrants finished building this temple, someone was also offering incense at this very spot[^4]. In 1853, when the Tong'an immigrants carried the Xiahai City God out of this street, they did not imagine that they would build a new temple in Dadaocheng, just three kilometers away; nor could they have imagined that over 100 years later, Taipei would be split into two cities—the Wanhua they left behind, and the Dadaocheng where they settled[^15]. During the Sino-French War in 1884, this temple became a command center for the volunteer army, and "**was granted a plaque reading 'Ci Hui Yuan Yin' (Radiant Light and Distant Protection) by the Guangxu Emperor**" [^4]. The Guanyin sitting atop a lotus pedestal amidst the rubble in 1945. In 1990, the name "Wanhua District" officially replaced "Longshan District" and "Shuangyuan District." Niu Cheng-ze's film in 2010. The figure of 26.43% for the population aged 65 and over by the end of 2025.
 
-All of these things happened in the same place. The spot that was there in 1738 is still that spot in 2026.
+All these things happened at the same location. In 1738, it was this spot; in 2026, it is still this spot.
 
-To outsiders, Wanhua is a tourist night market, the gray zone after prostitution was abolished, and a 2010 film. But the Bangka lived by Bangka people is a district older than the city itself. It predates Taipei Prefecture, predates Taipei City, predates the Republic of China, and today, at 288 years old, its first incense stick is still burning.
+To others, Wanhua is a tourist night market, a gray zone following the abolition of licensed prostitution, or a film from 2010. But for the people of Bangka, Bangka is a neighborhood older than the city itself—it predates the Taipei Prefecture, predates Taipei City, and predates the Republic of China. Today, at 288 years old, the first stick of incense is still burning.
 
 ---
 
 **Further Reading**:
 
-- [Taipei City](/en/geography/taipei-city) — A basin-wide panorama across three moments: Longshan Temple in 1738, Dadaocheng in 1885, and Xinyi 101 in 2004
-- [Taiwanese Old-Street Culture and Commercial Districts](/en/culture/taiwan-historic-streets-and-commercial-districts) — A historical map of 10+ old streets across Taiwan, from Qing-era ports to Japanese-period Baroque
-- [Taiwanese Religion and Temple Culture](/en/culture/taiwan-religion-and-temple-culture) — The faith structure of 15,000 temples across the island, where Wangye, Mazu, Buddhism, and Daoism share the same roof
-- [Qing Rule Period](/en/history/qing-dynasty-rule) — Taiwanese society, classification armed conflicts, and migration networks from 1683 to 1895
-- [Sino-French War](/en/history/sino-french-war-in-taiwan) — The 1884-1885 French incursion into northern Taiwan, the mobilization of volunteer troops at Bangka Longshan Temple, and the victory at Tamsui
-- [Dadaocheng](/en/geography/dadaocheng) — The commercial port opened by the defeated Tong’an people who fled from Bangka’s Bajiazhuang after the 1853 Ding-Xia Jiao Conflict, another timeline branching out from Bangka
-- [Ximending](/en/geography/ximending) — A sibling in the same batch 1 historic-district series; the entertainment district planned by the Japanese west of Bangka in 1896, forming a Qing-era vs. Japanese-era contrast with Bangka’s main streets
-- [Dalongdong](/en/geography/dalongdong) — The first refuge for the Tong'an people who retreated from Bangka's Bajiazhuang after losing the 1853 Ding-Xia Jiao Conflict; Baoan Temple became the defensive center, before they relocated again to Dadaocheng
-- [Shilin](/en/geography/shilin) — The 1859 Zhang-Quan conflict and Bangka's 1853 Ding-Xia Jiao Conflict were two different armed clashes; together they form two ethnic-conflict landscapes in northern Taiwan under Qing rule
+- [Bangka Longshan Temple](/en/culture/mengjia-longshan-temple) — A Guanyin temple built by Sanyi immigrants in 1738; a command center for the _Ding-Xia Jiao_ conflict; upgraded to a national monument in 2018.
+- [Taipei City](/en/geography/taipei-city) — A panoramic view of the entire basin across three eras: Longshan Temple in 1738, Dadaocheng in 1885, and Taipei 101 in 2004.
+- [Taiwan's Old Street Culture and Commercial Districts](/en/culture/taiwan-historic-streets-and-commercial-districts) — Historical maps of over 10 old streets across Taiwan, from Qing dynasty ports to Japanese colonial Baroque.
+- [Taiwanese Religious and Temple Culture](/en/culture/taiwan-religion-and-temple-culture) — The belief structure of 15,000 temples across the island, where Kings, Mazu, and Buddhist/Taoist deities share the same roof.
+- [Qing Dynasty Rule](/en/history/qing-dynasty-rule) — Taiwanese society, clan conflicts (_jie-dou_), and immigrant networks during the period of 1683–1895.
+- [Sino-French War](/en/history/sino-french-war-in-taiwan) — The French invasion of northern Taiwan (1884–1885), the mobilization of volunteer armies at Bangka Longshan Temple, and the Battle of Tamsui.
+- [Dadaocheng](/en/geography/dadaocheng) — A commercial port established by Tong'an immigrants fleeing from Bajia Village in Bangka after their defeat in the _Ding-Xia Jiao_ conflict in 1853; a different timeline branching off from Bangka.
+- [Ximending](/en/geography/ximending) — A sibling historic district to Batch 1; an entertainment zone planned by the Japanese in 1896 west of Bangka, creating a contrast between Qing rule and Japanese colonial rule.
+- [Dalongdong](/en/geography/dalongdong) — The first settlement for Tong'an immigrants retreating from Bajia Village after their defeat in 1853; Baoan Temple served as the defensive center before they later moved to Dadaocheng.
+- [Shilin](/en/geography/shilin) — The Zhangzhou-Quanzhou clan conflict of 1859 and the Bangka _Ding-Xia Jiao_ conflict of 1853 were two different clan wars, representing the landscape of ethnic conflict in northern Taiwan under Qing rule.
 
 ## Image Sources
 
