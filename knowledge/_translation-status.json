@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T04:46:48+08:00",
-    "zhCommitHead": "2e3de835f7",
+    "lastUpdated": "2026-12-15T04:58:47+08:00",
+    "zhCommitHead": "4e23e9d7dc",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -36,16 +36,16 @@
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1248,
-        "stale": 20,
+        "fresh": 1249,
+        "stale": 19,
         "metadata_stale": 11,
         "missing": 32,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1246,
-        "stale": 23,
+        "fresh": 1247,
+        "stale": 22,
         "metadata_stale": 10,
         "missing": 32,
         "orphan": 0
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1248,
+        "fresh": 1249,
         "stale": 18,
         "metadata_stale": 8,
-        "missing": 37,
+        "missing": 36,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1200,
+        "fresh": 1201,
         "stale": 39,
         "metadata_stale": 41,
-        "missing": 31,
+        "missing": 30,
         "orphan": 0
       }
     },
@@ -106630,7 +106630,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Politics/party-alternation.md",
+          "translatedFrom": "Politics/政黨輪替.md",
+          "sourceCommitSha": "d9b061871c",
+          "sourceContentHash": "sha256:8127360ad64043d9",
+          "sourceBodyHash": "sha256:fed2b3a00e5a2173",
+          "translatedAt": "2026-12-14T09:24:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 55900,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Politics/party-alternation.md",
@@ -195617,8 +195630,8 @@
           "sourceContentHash": "sha256:1300273702db0652",
           "sourceBodyHash": "sha256:242bdd18cceb41e6",
           "translatedAt": "2026-12-14T09:24:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4e23e9d7",
+          "translationLastModified": "2026-12-15T04:46:48+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 45582,
@@ -197488,11 +197501,11 @@
           "sourceContentHash": "sha256:d152870df30cd404",
           "sourceBodyHash": "sha256:0180ee7f0c9030c7",
           "translatedAt": "2026-12-14T09:24:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4e23e9d7",
+          "translationLastModified": "2026-12-15T04:46:48+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 48225,
+          "bytes": 48227,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -225189,38 +225202,34 @@
         "ko": {
           "path": "ko/Geography/ximending.md",
           "translatedFrom": "Geography/西門町.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:527d6f6d267c802a",
-          "sourceBodyHash": "sha256:08db5a34a2ebbaab",
-          "translatedAt": "2026-07-14T16:44:17Z",
+          "sourceCommitSha": "dee2cd3140",
+          "sourceContentHash": "sha256:bb1bacc3d21bf1e0",
+          "sourceBodyHash": "sha256:912be9845ed0e293",
+          "translatedAt": "2026-12-14T20:57:14.962768+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 59050,
+          "bytes": 59520,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Geography/ximending.md",
           "translatedFrom": "Geography/西門町.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:527d6f6d267c802a",
-          "sourceBodyHash": "sha256:08db5a34a2ebbaab",
-          "translatedAt": "2026-07-14T16:44:38Z",
+          "sourceCommitSha": "dee2cd3140",
+          "sourceContentHash": "sha256:bb1bacc3d21bf1e0",
+          "sourceBodyHash": "sha256:912be9845ed0e293",
+          "translatedAt": "2026-12-14T20:58:26.658062+00:00",
           "translationLastCommit": "c535adc1",
           "translationLastModified": "2026-11-19T01:16:32+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 65262,
+          "bytes": 65323,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Geography/ximending.md",
@@ -240291,7 +240300,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Culture/seediq-bale.md",
+          "translatedFrom": "Culture/賽德克巴萊.md",
+          "sourceCommitSha": "a82e50e308",
+          "sourceContentHash": "sha256:8a4626e3ff4143a0",
+          "sourceBodyHash": "sha256:1d31799ba79b988a",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 32721,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -254869,8 +254891,8 @@
           "sourceContentHash": "sha256:b2e708e39372a379",
           "sourceBodyHash": "sha256:ec0cbe545a2c1fae",
           "translatedAt": "2026-12-14T09:24:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4e23e9d7",
+          "translationLastModified": "2026-12-15T04:46:48+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 49186,
