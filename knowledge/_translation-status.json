@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T21:33:05+08:00",
-    "zhCommitHead": "884562bb6d",
+    "lastUpdated": "2026-12-14T21:42:21+08:00",
+    "zhCommitHead": "97fb63e81d",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1234,
+        "fresh": 1235,
         "stale": 21,
         "metadata_stale": 14,
-        "missing": 42,
+        "missing": 41,
         "orphan": 0
       },
       "pt": {
@@ -84,26 +84,26 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1222,
-        "stale": 31,
+        "fresh": 1223,
+        "stale": 30,
         "metadata_stale": 13,
         "missing": 45,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1239,
-        "stale": 22,
+        "fresh": 1240,
+        "stale": 21,
         "metadata_stale": 9,
         "missing": 41,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1243,
+        "fresh": 1244,
         "stale": 18,
         "metadata_stale": 8,
-        "missing": 42,
+        "missing": 41,
         "orphan": 0
       },
       "de": {
@@ -193585,8 +193585,8 @@
           "sourceContentHash": "sha256:b957b5926300d4c5",
           "sourceBodyHash": "sha256:733a16949412b568",
           "translatedAt": "2026-12-14T09:24:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "97fb63e8",
+          "translationLastModified": "2026-12-14T21:33:05+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 50220,
@@ -196001,7 +196001,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/kokugo-katei-japanese-speaking-households.md",
+          "translatedFrom": "History/國語家庭.md",
+          "sourceCommitSha": "77532a7ce0",
+          "sourceContentHash": "sha256:ea77b0e4b561dd8a",
+          "sourceBodyHash": "sha256:6840d03902d237e0",
+          "translatedAt": "2026-12-14T09:24:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 38085,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -196063,8 +196076,8 @@
           "sourceContentHash": "sha256:8087c0af2c269262",
           "sourceBodyHash": "sha256:048e640de7172daf",
           "translatedAt": "2026-12-14T09:24:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "97fb63e8",
+          "translationLastModified": "2026-12-14T21:33:05+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 45008,
@@ -196085,7 +196098,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/first-steam-locomotive-tengyun.md",
+          "translatedFrom": "History/第一輛蒸汽火車.md",
+          "sourceCommitSha": "d99c815691",
+          "sourceContentHash": "sha256:8087c0af2c269262",
+          "sourceBodyHash": "sha256:048e640de7172daf",
+          "translatedAt": "2026-12-14T09:24:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 52595,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/first-steam-locomotive-tengyun.md",
@@ -234475,8 +234501,8 @@
           "sourceContentHash": "sha256:b642f5cd3b0b85c3",
           "sourceBodyHash": "sha256:4b090c21c12ce0a9",
           "translatedAt": "2026-12-14T12:52:48.624314+00:00",
-          "translationLastCommit": "584be446",
-          "translationLastModified": "2026-12-14T06:04:54+08:00",
+          "translationLastCommit": "97fb63e8",
+          "translationLastModified": "2026-12-14T21:33:05+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 45287,
@@ -234521,38 +234547,34 @@
         "hi": {
           "path": "hi/Culture/kanakanavu.md",
           "translatedFrom": "Culture/卡那卡那富.md",
-          "sourceCommitSha": "4c1d165bf1",
-          "sourceContentHash": "sha256:fdc4c371a8a08bc2",
-          "sourceBodyHash": "sha256:46c9a187acdb6c49",
-          "translatedAt": "2026-12-14T01:07:56+08:00",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:b642f5cd3b0b85c3",
+          "sourceBodyHash": "sha256:4b090c21c12ce0a9",
+          "translatedAt": "2026-12-14T13:36:00.749578+00:00",
           "translationLastCommit": "2d102304",
           "translationLastModified": "2026-12-14T06:17:16+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 64961,
+          "bytes": 66297,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Culture/kanakanavu.md",
           "translatedFrom": "Culture/卡那卡那富.md",
-          "sourceCommitSha": "4c1d165bf1",
-          "sourceContentHash": "sha256:fdc4c371a8a08bc2",
-          "sourceBodyHash": "sha256:46c9a187acdb6c49",
-          "translatedAt": "2026-12-14T01:07:58+08:00",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:b642f5cd3b0b85c3",
+          "sourceBodyHash": "sha256:4b090c21c12ce0a9",
+          "translatedAt": "2026-12-14T13:36:56.371263+00:00",
           "translationLastCommit": "95e53612",
           "translationLastModified": "2026-12-14T05:26:26+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 53779,
+          "bytes": 54434,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/kanakanavu.md",
