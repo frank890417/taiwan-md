@@ -2,9 +2,7 @@
 title: 'Ximending : le quartier de divertissement aménagé par les Japonais en 1896 reste, 130 ans plus tard, le plus jeune de Taipei'
 description: "En décembre 1908, le théâtre de la Maison rouge de Ximen, conçu par Jūrō Kondō, ouvrit comme marché : deux bâtiments de brique, une salle octogonale et un édifice en croix, devaient donner à Taipei son « Asakusa » impérial japonais. Trente ans plus tard, les Japonais partirent ; en 1961, les huit blocs du Marché Zhonghua poussèrent le long de la ligne ferroviaire longitudinale, puis furent démolis avec les rails en 1992. En 1999, la zone piétonne fut délimitée, la ligne Bannan du métro entra en service, et Ximending devint le salon à ciel ouvert des adolescents de Taipei. De l'extérieur de la ville sous les Qing au quartier de divertissement de l'époque japonaise, de la rue du cinéma d'après-guerre aux MTV de la période de loi martiale, du hip-hop et du skateboard après la levée de la loi martiale au cosplay et aux bars LGBTQ de 2026, cinq générations de jeunes se sont déjà succédé sous la même salle octogonale."
 date: 2026-05-21
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '歷史街區'
 tags:
   [
     'Ximending',
@@ -23,21 +21,25 @@ tags:
     'Période japonaise',
     'Culture adolescente',
   ]
-readingTime: 22
+subcategory: '歷史街區'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-21
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Geography/西門町.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:527d6f6d267c802a'
-sourceBodyHash: 'sha256:08db5a34a2ebbaab'
-translatedAt: '2026-07-14T16:44:57Z'
+readingTime: 22
+researchReport: 'reports/research/2026-05/ximending.md'
+series: '歷史街區系列 (P0-3)'
 image: '/article-images/geography/ximending-red-house-octagonal-2021.webp'
 imageCredit: 'Outlookxp'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E9%96%80%E7%B4%85%E6%A8%93%E5%85%AB%E8%A7%92%E6%A8%93.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Geography/西門町.md'
+sourceCommitSha: 'dee2cd3140'
+sourceContentHash: 'sha256:bb1bacc3d21bf1e0'
+sourceBodyHash: 'sha256:912be9845ed0e293'
+translatedAt: '2026-12-14T20:59:58.076211+00:00'
 ---
 
 # Ximending : le quartier de divertissement aménagé par les Japonais en 1896 reste, 130 ans plus tard, le plus jeune de Taipei
@@ -153,42 +155,39 @@ Dès lors, la structure physique de Ximending fut entièrement réorganisée : l
 
 Après les années 2010, la municipalité de Taipei renforça activement ce positionnement sous-culturel : depuis 2013, le « Ximen Fun Festival Cosplay Battle Ximending » se tient chaque année en septembre[^31] ; depuis 2007, la Maison rouge de Ximen accueille son marché créatif chaque week-end ; en 2016, les 16 ateliers du bâtiment en croix furent transformés en grand magasin de création de vie quotidienne[^14]. Après 2020, les flux touristiques de Ximending viennent surtout de Corée, du Japon, de Hong Kong et des diasporas chinoises. En 2024, le quartier attira 2,21 millions de visiteurs en un seul mois ; le cumul annuel atteignait déjà 20,21 millions de visites en août, soit plus du double de Taipei 101[^5]. Dans le classement des nationalités du Carrefour de Guilin, les voyageurs coréens l’emportent massivement ; ils mangent, achètent parapharmacie, prennent des photos et achètent des marques tendance à Ximending, coexistant avec les adolescents locaux de la zone piétonne[^32].
 
-## 130 ans de jeunes sur la même rue
+## 130 ans de jeunesse sur la même rue
 
-![La zone piétonne de Ximen une nuit de Noël : la foule traverse sous les enseignes néon et les décorations lumineuses, image contemporaine de cette même rue en 2026](/article-images/geography/ximending-christmas-lights-2022.webp)
-_La zone piétonne de Ximen une nuit de Noël en décembre 2022. Photo: 迷惘的人生 (KUO TUNG YU), 2022-12-14. [License via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_lights_at_Ximending_20221214.jpg) (CC BY-SA 2.0)._
+![La zone piétonne de Ximending un soir de Noël, avec la foule traversant les enseignes néon et les décorations lumineuses, représente la version contemporaine de cette même rue en 2026](/article-images/geography/ximending-christmas-lights-2022.webp)
+_La zone piétonne de Ximending un soir de Noël en décembre 2022. Photo : 迷惘的人生 (KUO TUNG YU), 14-12-2022. [License via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_lights_at_Ximending_20221214.jpg) (CC BY-SA 2.0)._
 
-Le 18 octobre 1908, premier jour d’ouverture du Marché de Ximen. Un adolescent minnanais local de 18 ans entre avec ses parents par la porte de la salle octogonale conçue par Jūrō Kondō et voit des commerçants japonais vendre des assaisonnements qu’il n’a jamais vus. Il ne sait pas que ce bâtiment de brique rouge restera ici pendant un siècle.
+Le 18 octobre 1908, premier jour d'ouverture du marché de Ximen. Un jeune homme local de 18 ans, issu de la communauté Hokkien, entre avec ses parents dans l'entrée du pavillon octogonal conçu par Kondo Jūrō, découvrant des étals japonais vendant des assaisonnements qu'il n'avait jamais vus auparavant. Il ignore que ce bâtiment en briques rouges restera debout ici pendant 100 ans.
 
-Un jour d’été 1972, Brigitte Lin, 17 ans, va récupérer avec des camarades un pantalon pattes d’éléphant commandé à Ximending. Un découvreur de talents nommé Yang Qi l’arrête dans la rue : cet après-midi-là, elle ne récupère pas son pantalon, mais décroche une audition pour _Outside the Window_. Le film sort le 24 août 1973, et elle devient le visage des films adaptés de Qiong Yao[^33].
+Par un été de 1972, Brigitte Lin (Lin Ching-hsia), alors âgée de 17 ans, se rend à Ximending avec ses camarades pour récupérer des pantalons pattes d'eph sur mesure, lorsqu'elle est arrêtée par un chasseur de têtes nommé Yang Qi — cet après-midi-là, elle ne récupère pas ses pantalons, mais décroche l'audition pour 《窗外》. Le film sort le 24 août 1973, et elle devient l'icône des films de Qiong Yao[^33].
 
-Un soir après les cours en 1985, un groupe de lycéens se glisse en secret dans une petite cabine de U2 avec un ticket à 100 TWD pour regarder un film de la Nouvelle Vague française que leurs parents ne les auraient jamais emmenés voir. Le monde du film est complètement différent du Taïwan de la loi martiale, mais cette porte que l’on peut fermer leur fait croire que d’autres possibilités existent[^27].
+Après les cours, un jour de 1985, un groupe de lycéens se glisse discrètement dans une petite salle du cinéma U2 avec un pass à 100 NT$ pour regarder un film de la Nouvelle Vague française que leurs parents ne leur auraient jamais autorisés. Le monde du film est totalement différent de celui du Taïwan sous la loi martiale, mais cette porte qui peut se fermer leur fait croire que le monde offre d'autres possibilités[^27].
 
-Le 24 décembre 1999, jour de l’ouverture de la ligne Bannan du métro, les adolescents sortis de la station Ximen foulent la zone piétonne délimitée depuis moins de trois mois et découvrent que la voie ferrée de Zhonghua Road a disparu : elle est devenue un boulevard arboré. Ils ne se souviennent pas de l’apparence du Marché Zhonghua, mais ils voient une rue sans voitures, où l’on peut se tenir au milieu de la chaussée[^4][^29].
+Le 24 décembre 1999, jour de l'inauguration de la ligne Ban Nan du métro (MRT), les jeunes qui déferlent de la station Ximen pénètrent dans une zone piétonne établie depuis moins de trois mois. Ils découvrent que la voie ferrée de Zhonghua Road a disparu, remplacée par une avenue bordée d'arbres. Ils ne se souviennent pas de l'apparence du complexe commercial Zhonghua, mais ils voient une rue sans voitures où l'on peut s'arrêter n'importe où au milieu de la chaussée[^4][^29].
 
-Un samedi après-midi de 2024, une jeune fille de 18 ans ajuste sa jupe bouffante Lolita sous le mur de brique rouge de la place sud de la Maison rouge de Ximen. Elle ne sait pas que ce bâtiment de brique rouge fut, il y a 130 ans, un marché construit par les Japonais pour imiter Asakusa à Tokyo ; elle ne sait pas qu’en face, les 1,1 km de Zhonghua Road étaient encore, il y a 30 ans, les huit blocs du Marché Zhonghua ; elle ignore aussi que le sol qu’elle foule était, il y a 50 ans, la rue du cinéma, et il y a 20 ans, un espace de fêtes électroniques.
+Un samedi après-midi de 2024, une jeune fille de 18 ans ajuste sa jupe à froufrous _Lolita_ contre le mur de briques rouges de la place sud du Ximen Red House. Elle ignore que ce bâtiment en briques rouges a été construit il y a 130 ans par les Japonais pour simuler un marché inspiré d'Asakusa à Tokyo ; elle ignore qu'à 1,1 km de là, sur l'axe de Zhonghua Road, se trouvaient les huit bâtiments du complexe commercial Zhonghua il y a 30 ans ; elle ignore que le sol sur lequel elle se tient était une rue dédiée au cinéma il y a 20 ans, et un lieu de fêtes électro il y a seulement 20 ans.
 
-Elle sait seulement ceci : ici, c’est Ximen. Le week-end, elle vient y prendre des photos avec ses amis.
+Elle sait seulement une chose : c'est Ximen. Le week-end, elle vient ici avec ses amis pour prendre des photos.
 
-> **✦** « Le nom de Ximending vient du quartier administratif nouvellement créé lors de l’établissement de la ville de Taipei en 1922, sous la domination japonaise : Ximending »[^9]. Un nom de quartier fixé en 1922 par l’Empire japonais reste, en 2026, le synonyme du lieu le plus familier pour tous les adolescents de Taipei de 18 ans. Les Japonais sont partis depuis 80 ans, mais les trois caractères 西門町 ne sont pas partis.
+> **✦** « Le nom de Ximending provient du quartier administratif créé lors de la fondation de la ville de Taipei en 1922, durant la période coloniale japonaise »[^9]. Ce nom de quartier fixé par l'Empire japonais en 1922 reste, en 2026, le dénominateur commun le plus familier pour tous les jeunes Taïwanais de 18 ans. Les Japonais sont partis il y a 80 ans, mais le nom de Ximending est resté.
 
-La contradiction centrale de Ximending est la suivante : ce terrain de divertissement planifié par l’Empire japonais en 1896 pour les siens est devenu, un siècle plus tard, l’espace sous-culturel le plus irremplaçable des adolescents taïwanais locaux. La formule matérielle d’origine, celle d’un « lieu de consommation de l’autre » fait de ruelles denses, de faible barrière d’accès, d’absence de jugement de classe, d’accessibilité piétonne et de proximité avec un nœud de transport, a permis par accident aux sous-cultures taïwanaises après les années 1990, cosplay, hip-hop, skateboard, tatouage, communautés LGBTQ, streetwear, de trouver ici un refuge.
+Le paradoxe central de Ximending est le suivant : ce lieu de divertissement, planifié par l'Empire japonais en 1896 pour ses propres ressortissants, est devenu un siècle plus tard l'espace de sous-culture irremplaçable de la jeunesse locale taïwanaise. La recette matérielle originelle — des ruelles denses, une faible barrière à l'entrée, une absence de jugement hiérarchique, une accessibilité piétonne et une proximité avec les nœuds de transport — a permis aux sous-cultures taïwanaises de l'après-1990 (Cosplay, hip-hop, skateboard, tatouage, communauté LGBTQ+, marques tendance) d'y trouver un refuge.
 
-Le secteur planifié de Xinyi est un quartier adulte conçu par le capital des années 2000 ; le quartier Est est un espace de classe moyenne formé par la circulation des boutiques de luxe dans les années 1990 ; Dadaocheng est un quartier historique soutenu par le commerce du thé des années 1860. Seul Ximending est le « terrain de divertissement jeune » laissé par les Japonais en 1896, et cet ADN n’a pas changé en 130 ans. Même cinq générations de jeunes ne l’effaceront pas.
+Si le quartier de Xinyi est une zone pour adultes planifiée par le capital dans les années 2000, et que le District Est est une zone bourgeoise façonnée par la circulation des produits de luxe dans les années 1990, et que Dadaocheng est un quartier historique porté par le commerce du thé depuis les années 1860, Ximending est la seule à être restée ce « terrain de divertissement pour jeunes » légué par les Japonais en 1896. En 130 ans, cet ADN n'a pas changé. Même cinq générations de jeunes ne pourraient le modifier.
 
-La prochaine fois que vous passerez devant la salle octogonale de la Maison rouge de Ximen, arrêtez-vous 30 secondes pour regarder ce bâtiment de brique rouge. Il y a 130 ans, le sol sous vos pieds était un marché construit par les Japonais pour les leurs ; aujourd’hui, une Taïwanaise de 18 ans y prend des photos de cosplay. Le même ciel, inchangé depuis 130 ans.
+**Lectures complémentaires :**
 
-**Pour aller plus loin** :
-
-- [La salle à fumer de Taipei : dans une ville sans tabac, la boîte de verre qui respire](/fr/society/taipei-smoking-room) — la première cabine à fumer extérieure à pression négative de Taïwan, installée dans la rue à la sortie du métro de Ximen
-
-- [Ville de Taipei : trois temporalités dans une même ville, le temple Longshan de 1738 regardant Taipei 101 de 2004](/fr/geography/taipei-city) — la place de Ximending parmi les 12 districts, mise en parallèle avec les trois lignes temporelles de Bangka, Dadaocheng et Xinyi
-- [Culture taïwanaise de l’animation et du manga](/fr/culture/taiwan-anime-culture) — pourquoi le cosplay se rassemble régulièrement le week-end devant la Maison rouge de Ximen, et son lien avec l’origine de Fancy Frontier en 1999
-- [Art de rue et culture du graffiti à Taïwan](/fr/culture/taiwan-street-art-and-graffiti-culture) — le contexte des graffitis du mur bleu du Cinema Theme Park de Ximending et de l’émergence de la culture de rue taïwanaise après la levée de la loi martiale
-- [Culture des vieilles rues et quartiers commerciaux de Taïwan](/fr/culture/taiwan-historic-streets-and-commercial-districts) — Ximending comme quartier de divertissement planifié sous la domination japonaise, et ses différences structurelles avec les vieilles rues des Qing comme Lukang, Bangka et Dadaocheng
-- [Bangka](/fr/geography/bangka) — sibling du même batch 1 des quartiers historiques : lorsque les Japonais planifièrent Ximending en 1896, Bangka, juste à côté, était le port le plus animé du nord de Taïwan sous les Qing
-- [Dadaocheng](/fr/geography/dadaocheng) — sibling du même batch 1 des quartiers historiques : rue commerciale du thé apparue après les affrontements Ding-Xia-Jiao de 1853, elle représente un autre « moment de formation de rue » que le quartier de divertissement japonais de Ximending
-- [Tiaotong de Zhongshan North Road](/fr/geography/zhongshan-north-road-tiaotong) — avenue arborée de l’époque japonaise aménagée en 1898 comme « route de l’envoyé impérial » vers le sanctuaire de Taïwan à Yuanshan, contemporaine de Ximending mais issue d’une expérience urbaine complètement différente
+- [Les fumoirs de Taipei : dans une ville sans tabac, cette boîte de verre qui respire](/fr/society/taipei-smoking-room) — La première salle de fumée à pression négative en plein air de Taïwan, située juste à la sortie du métro Ximen.
+- [Taipei : trois temporalités dans une même ville, le temple Longshan de 1738 observant le Taipei 101 de 2004](/fr/geography/taipei-city) — La place de Ximending parmi les 12 districts, mise en parallèle avec les chronologies de Manka, Dadaocheng et Xinyi.
+- [La culture manga et anime à Taïwan](/fr/culture/taiwan-anime-culture) — Pourquoi le Cosplay se rassemble-t-il systématiquement devant le Ximen Red House le week-end, et son lien avec l'origine de l'Anime Festival depuis 1999.
+- [L'art urbain et la culture du graffiti à Taïwan](/fr/culture/taiwan-street-art-and-graffiti-culture) — Où peut-on peindre des graffitis et que se passe-t-il si l'on se trompe d'endroit.
+- [Culture des vieilles rues et quartiers commerciaux de Taïwan](/fr/culture/taiwan-historic-streets-and-commercial-districts) — Ximending en tant que zone de divertissement planifiée sous l'ère japonaise, comparée à la structure des vieilles rues de l'époque Qing (Lukang, Manka, Dadaocheng).
+- [Manka](/fr/geography/bangka) — Un quartier historique frère du "batch 1" ; alors que les Japonais planifiaient Ximending en 1896, le Manka voisin était le port le plus animé du nord de Taïwan sous l'administration Qing.
+- [Dadaocheng](/fr/geography/dadaocheng) — Un quartier historique frère du "batch 1" ; une rue commerciale du thé émergente après 1853, dont la formation urbaine diffère radicalement de celle de la zone de divertissement japonaise de Ximending.
+- [Zhongshan North Road Tiaotong](/fr/geography/zhongshan-north-road-tiaotong) — L'avenue arborée de l'époque japonaise (1898), ancienne « rue impériale » menant au sanctuaire de Taiwan à Yuanshan, une expérience urbaine totalement différente de la planification de Ximending à la même époque.
 
 ## Sources des images
 
