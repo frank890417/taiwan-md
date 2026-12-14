@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T02:04:30+08:00",
-    "zhCommitHead": "239ad787a5",
+    "lastUpdated": "2026-12-15T02:32:53+08:00",
+    "zhCommitHead": "dbf5649c83",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 30,
         "metadata_stale": 13,
-        "missing": 42,
+        "missing": 41,
         "orphan": 0
       },
       "ar": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1198,
+        "fresh": 1199,
         "stale": 39,
         "metadata_stale": 41,
-        "missing": 33,
+        "missing": 32,
         "orphan": 0
       }
     },
@@ -195493,8 +195493,8 @@
           "sourceContentHash": "sha256:1300273702db0652",
           "sourceBodyHash": "sha256:242bdd18cceb41e6",
           "translatedAt": "2026-12-14T09:24:38+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dbf5649c",
+          "translationLastModified": "2026-12-15T02:04:31+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 35823,
@@ -197267,7 +197267,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/qing-indigenous-boundary.md",
+          "translatedFrom": "History/番界與原住民.md",
+          "sourceCommitSha": "fd63d7b34d",
+          "sourceContentHash": "sha256:d152870df30cd404",
+          "sourceBodyHash": "sha256:0180ee7f0c9030c7",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 34127,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -200074,7 +200087,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/taiwan-provincial-status.md",
+          "translatedFrom": "History/臺灣建省.md",
+          "sourceCommitSha": "745bbb106e",
+          "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
+          "sourceBodyHash": "sha256:e95d7b03d39bd617",
+          "translatedAt": "2026-12-14T09:24:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 77232,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -200102,8 +200128,8 @@
           "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
           "sourceBodyHash": "sha256:e95d7b03d39bd617",
           "translatedAt": "2026-12-14T09:24:38+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dbf5649c",
+          "translationLastModified": "2026-12-15T02:04:31+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 38282,
