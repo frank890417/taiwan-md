@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T08:37:58+08:00",
-    "zhCommitHead": "e364a85014",
+    "lastUpdated": "2026-12-14T08:47:54+08:00",
+    "zhCommitHead": "9d0bd348b8",
     "totalZh": 1302,
     "activeLanguages": [
       "en",
@@ -21,79 +21,79 @@
       "en": {
         "total_zh": 1302,
         "fresh": 1226,
-        "stale": 22,
+        "stale": 23,
         "metadata_stale": 12,
-        "missing": 42,
+        "missing": 41,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1302,
-        "fresh": 1224,
-        "stale": 21,
+        "fresh": 1223,
+        "stale": 22,
         "metadata_stale": 14,
         "missing": 43,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1302,
-        "fresh": 1223,
-        "stale": 25,
+        "fresh": 1222,
+        "stale": 26,
         "metadata_stale": 11,
         "missing": 43,
         "orphan": 0
       },
       "es": {
         "total_zh": 1302,
-        "fresh": 1221,
-        "stale": 28,
+        "fresh": 1220,
+        "stale": 29,
         "metadata_stale": 10,
         "missing": 43,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1302,
-        "fresh": 1223,
-        "stale": 25,
+        "fresh": 1222,
+        "stale": 26,
         "metadata_stale": 11,
         "missing": 43,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1302,
-        "fresh": 1217,
-        "stale": 28,
+        "fresh": 1216,
+        "stale": 29,
         "metadata_stale": 6,
         "missing": 51,
         "orphan": 0
       },
       "id": {
         "total_zh": 1302,
-        "fresh": 1218,
-        "stale": 24,
+        "fresh": 1217,
+        "stale": 25,
         "metadata_stale": 14,
         "missing": 46,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1302,
-        "fresh": 1226,
-        "stale": 23,
+        "fresh": 1225,
+        "stale": 24,
         "metadata_stale": 9,
         "missing": 44,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1302,
-        "fresh": 1206,
-        "stale": 35,
+        "fresh": 1205,
+        "stale": 36,
         "metadata_stale": 13,
         "missing": 48,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1302,
-        "fresh": 1222,
-        "stale": 25,
+        "fresh": 1221,
+        "stale": 26,
         "metadata_stale": 9,
         "missing": 46,
         "orphan": 0
@@ -101,17 +101,17 @@
       "ru": {
         "total_zh": 1302,
         "fresh": 1223,
-        "stale": 23,
+        "stale": 24,
         "metadata_stale": 8,
-        "missing": 48,
+        "missing": 47,
         "orphan": 0
       },
       "de": {
         "total_zh": 1302,
         "fresh": 1175,
-        "stale": 42,
+        "stale": 43,
         "metadata_stale": 41,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       }
     },
@@ -124201,7 +124201,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/koo-hsien-jung.md",
+          "translatedFrom": "People/辜顯榮.md",
+          "sourceCommitSha": "c7dac7659b",
+          "sourceContentHash": "sha256:363a4dd243927425",
+          "sourceBodyHash": "sha256:df8d244ccd5525f8",
+          "translatedAt": "2026-12-14T01:07:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 29000,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -128035,8 +128048,8 @@
           "sourceContentHash": "sha256:7c472b2a166b2c56",
           "sourceBodyHash": "sha256:a3fe8eaabe8c6a5b",
           "translatedAt": "2026-12-14T01:07:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "19a1f839",
+          "translationLastModified": "2026-12-14T08:37:59+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 36462,
@@ -144671,8 +144684,8 @@
           "sourceContentHash": "sha256:f998e826e36ec9dc",
           "sourceBodyHash": "sha256:aba637f2b1c36d4d",
           "translatedAt": "2026-12-14T01:07:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "19a1f839",
+          "translationLastModified": "2026-12-14T08:37:59+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 33102,
@@ -144764,10 +144777,36 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/peng-ming-min.md",
+          "translatedFrom": "People/彭明敏.md",
+          "sourceCommitSha": "682ac0eca2",
+          "sourceContentHash": "sha256:f998e826e36ec9dc",
+          "sourceBodyHash": "sha256:aba637f2b1c36d4d",
+          "translatedAt": "2026-12-14T01:08:00+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 50699,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/peng-ming-min.md",
+          "translatedFrom": "People/彭明敏.md",
+          "sourceCommitSha": "682ac0eca2",
+          "sourceContentHash": "sha256:f998e826e36ec9dc",
+          "sourceBodyHash": "sha256:aba637f2b1c36d4d",
+          "translatedAt": "2026-12-14T01:08:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 32469,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -169429,8 +169468,8 @@
           "sourceContentHash": "sha256:da4cd663f711b580",
           "sourceBodyHash": "sha256:86f491a769b721a2",
           "translatedAt": "2026-12-13T23:55:47.070802+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "19a1f839",
+          "translationLastModified": "2026-12-14T08:37:59+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 39743,
@@ -230922,10 +230961,10 @@
     },
     "Geography/基隆市.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:2fb0e2b29a78f122",
-        "bodyHash": "sha256:5db325d228abad28"
+        "lastCommit": "9d0bd348",
+        "lastModified": "2026-12-14T08:44:36+08:00",
+        "contentHash": "sha256:51577588233ecb21",
+        "bodyHash": "sha256:d48fec0417033fe0"
       },
       "translations": {
         "en": {
@@ -230935,14 +230974,16 @@
           "sourceContentHash": "sha256:2fb0e2b29a78f122",
           "sourceBodyHash": "sha256:5db325d228abad28",
           "translatedAt": "2026-09-18T14:57:14.790084+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "9d0bd348",
+          "translationLastModified": "2026-12-14T08:44:36+08:00",
           "inferred": false,
-          "footnoteDefs": 32,
-          "bytes": 41725,
+          "footnoteDefs": 31,
+          "bytes": 41595,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -7"
         },
         "ja": {
           "path": "ja/Geography/keelung-city.md",
@@ -230957,8 +230998,10 @@
           "footnoteDefs": 32,
           "bytes": 44293,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -7"
         },
         "ko": {
           "path": "ko/Geography/keelung-city.md",
@@ -230973,8 +231016,10 @@
           "footnoteDefs": 32,
           "bytes": 42649,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -7"
         },
         "es": {
           "path": "es/Geography/keelung-city.md",
@@ -230989,8 +231034,10 @@
           "footnoteDefs": 32,
           "bytes": 47399,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -7"
         },
         "fr": {
           "path": "fr/Geography/keelung-city.md",
@@ -231005,8 +231052,10 @@
           "footnoteDefs": 32,
           "bytes": 47222,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -7"
         },
         "vi": {
           "path": "vi/Geography/keelung-city.md",
@@ -231021,8 +231070,10 @@
           "footnoteDefs": 32,
           "bytes": 49214,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -7"
         },
         "id": {
           "path": "id/Geography/keelung-city.md",
@@ -231037,8 +231088,10 @@
           "footnoteDefs": 32,
           "bytes": 38886,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -7"
         },
         "pt": {
           "path": "pt/Geography/keelung-city.md",
@@ -231053,8 +231106,10 @@
           "footnoteDefs": 32,
           "bytes": 44294,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -7"
         },
         "hi": {
           "path": "hi/Geography/keelung-city.md",
@@ -231069,8 +231124,10 @@
           "footnoteDefs": 32,
           "bytes": 85719,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -7"
         },
         "ar": {
           "path": "ar/Geography/keelung-city.md",
@@ -231085,8 +231142,10 @@
           "footnoteDefs": 32,
           "bytes": 57385,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -7"
         },
         "ru": {
           "path": "ru/Geography/keelung-city.md",
@@ -231101,8 +231160,10 @@
           "footnoteDefs": 32,
           "bytes": 69283,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -7"
         },
         "de": {
           "path": "de/Geography/keelung-city.md",
@@ -231117,8 +231178,10 @@
           "footnoteDefs": 32,
           "bytes": 46226,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -7"
         }
       }
     },
