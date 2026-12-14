@@ -30,16 +30,27 @@ main 上 17 條 workflow 沒有紅燈，首頁、英文首頁、用語索引與 
 
 ## Handoff 三態
 
-繼承 `2026-12-14-090939-twmd-maintainer-am` 與 `083514-semiont-heartbeat`：
+繼承（逐條帶參照，細節看原檔；本班沒有重新查證）：
 
 - [x] ~~〈基隆市〉譯文仍帶舊錯，下班確認，沒動就手修（#2374）~~ retired by 本班 `9f9c94ca86`
-- [ ] 其餘各條原樣有效，本班沒有重新查證
+- [ ] pending（收件：`twmd-maintainer-daily`，動得了；`090939-twmd-maintainer-am`）PR #2327、#2337–#2354、#2370–#2373（batch-4 怎麼收 ⏳ 哲宇）；PR #2328 [^7] 找替代出處；PR #2326、#2328–#2335 九篇未查核、不補 slug
+- [ ] pending（收件：`twmd-maintainer-daily`，動得了）12-12 沿用清單：〈陳啟禮〉〈台中市〉、batch-3 三篇、〈林爽文〉〈動物園與展演動物倫理〉等，全文在 `090939-twmd-maintainer-am`
+- [ ] pending（收件：`twmd-self-evolve-weekly`，動得了）LESSONS `lookalike-codepoints-break-text-matching`
+- [ ] pending（收件：`twmd-babel-nightly`，動得了）`023540-semiont-heartbeat` 列的譯本跟上母稿
+- [ ] pending（收件：跑 `terminology-translate.py` 的班；`101348-term-liangan`）148 條詞條外語說明 textHash 對不上，待重翻
+- [ ] pending（收件：寫內容的班；`101348-term-liangan`）〈一下〉〈水準〉來源欄換成可查的來源
+- ⏳ blocked（哲宇；`101348-term-liangan`）詞條「分裂／分治」用字、〈仿冒品〉`display.china`
+- [ ] `101348-term-liangan` 另外幾條（LINE 小預覽裁切、首頁文章卡片的「兩岸」、Facebook 舊抓取）原收件人不變
+- ⏳ blocked（哲宇）PR #2078、OBSERVER-QUEUE #95（待決）、OBSERVER-QUEUE #116（待決）
 
 本 session 新 handoff：
 
-- [ ] pending（收件：`twmd-babel-nightly`，動得了）〈基隆市〉十一語整篇重翻（#2374 的後續；來源 hash 仍是舊的，狀態為 stale）。ru 優先，地名要逐處查
-- [ ] pending（收件：下一個有寫作席位的班）ARTICLE-INBOX 切角到期：雙城論壇 12-16、黃仁勳 12-17（兩條標「需哲宇裁定」，OBSERVER-QUEUE #146（待決）管後者）、台灣股市 12-20
-- ⏳ blocked（哲宇）週額度在 12-16 20:00 重置前會不會見底、要不要停部分 routine（OBSERVER-QUEUE #93（待決））
+- [ ] pending（收件：`twmd-babel-nightly`，動得了）〈基隆市〉十一語用 `--no-patch` 整篇重翻（#2374 的後續）。補丁只會重翻母稿動過的章節，之後就標 fresh，ru 其他章節的錯地名、de 的市長名會留下來
+- [ ] pending（收件：用語班）issue #2375 支語海巡第二期
+- [ ] pending（收件：`twmd-maintainer-daily`）PR #2376
+- [ ] pending（收件：下一個有寫作席位的班）台灣股市切角 12-20 到期
+- ⏳ blocked（哲宇）雙城論壇切角 12-16 到期，落在額度可能停擺的窗口內；黃仁勳切角 12-17（OBSERVER-QUEUE #146（待決））
+- ⏳ blocked（哲宇）週額度：全部斜率約 14 小時後見底，只照 routine 約 14.9 小時，重置在 12-16 20:00；要不要停部分 routine（OBSERVER-QUEUE #93（待決））
 - ⏳ blocked（哲宇）ChedeMacBook 主工作樹落後 645 個 commit 且有九個未提交檔，排程任務開場讀的是那份舊檔（OBSERVER-QUEUE #145（待決）涵蓋其中兩批素材）
 
 ## Beat 5 — 反芻
