@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T14:26:42+08:00",
-    "zhCommitHead": "3b49e4049e",
+    "lastUpdated": "2026-12-14T14:40:18+08:00",
+    "zhCommitHead": "c54932ac70",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -84,34 +84,34 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1211,
+        "fresh": 1212,
         "stale": 37,
         "metadata_stale": 13,
-        "missing": 50,
+        "missing": 49,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1229,
+        "fresh": 1230,
         "stale": 27,
         "metadata_stale": 9,
-        "missing": 46,
+        "missing": 45,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1233,
-        "stale": 25,
+        "fresh": 1234,
+        "stale": 24,
         "metadata_stale": 8,
         "missing": 45,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1182,
+        "fresh": 1183,
         "stale": 44,
         "metadata_stale": 41,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       }
     },
@@ -21305,18 +21305,18 @@
         "ru": {
           "path": "ru/Economy/new-taiwan-dollar.md",
           "translatedFrom": "Economy/新台幣.md",
-          "sourceCommitSha": "28abca0209",
-          "sourceContentHash": "sha256:82ff83a5974bef45",
-          "sourceBodyHash": "sha256:f0e09241a66b11bc",
-          "translatedAt": "2026-11-28T21:12:10.060559+00:00",
+          "sourceCommitSha": "089ca3afe4",
+          "sourceContentHash": "sha256:193071cbcf60cee1",
+          "sourceBodyHash": "sha256:c1245d3578f85670",
+          "translatedAt": "2026-12-14T06:35:44.323067+00:00",
           "translationLastCommit": "db86077c",
           "translationLastModified": "2026-11-29T06:02:58+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 33862,
+          "footnoteDefs": 10,
+          "bytes": 35796,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (10→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Economy/new-taiwan-dollar.md",
@@ -106001,8 +106001,8 @@
           "sourceContentHash": "sha256:7b0e93194a21a263",
           "sourceBodyHash": "sha256:a4102ec1cc45556f",
           "translatedAt": "2026-12-14T09:24:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c54932ac",
+          "translationLastModified": "2026-12-14T14:26:43+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 40696,
@@ -124701,7 +124701,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/koo-hsien-jung.md",
+          "translatedFrom": "People/辜顯榮.md",
+          "sourceCommitSha": "c7dac7659b",
+          "sourceContentHash": "sha256:363a4dd243927425",
+          "sourceBodyHash": "sha256:df8d244ccd5525f8",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 30768,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -203949,8 +203962,8 @@
           "sourceContentHash": "sha256:b0c333ab70bed898",
           "sourceBodyHash": "sha256:8a2547a99b2730bc",
           "translatedAt": "2026-12-14T09:24:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c54932ac",
+          "translationLastModified": "2026-12-14T14:26:43+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 42884,
@@ -240791,10 +240804,36 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Culture/mengjia-longshan-temple.md",
+          "translatedFrom": "Culture/艋舺龍山寺.md",
+          "sourceCommitSha": "42bc88bd02",
+          "sourceContentHash": "sha256:5ee0275f2bb2fa89",
+          "sourceBodyHash": "sha256:d989493925011e07",
+          "translatedAt": "2026-12-14T09:24:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 51304,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Culture/mengjia-longshan-temple.md",
+          "translatedFrom": "Culture/艋舺龍山寺.md",
+          "sourceCommitSha": "42bc88bd02",
+          "sourceContentHash": "sha256:5ee0275f2bb2fa89",
+          "sourceBodyHash": "sha256:d989493925011e07",
+          "translatedAt": "2026-12-14T09:24:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 38101,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/mengjia-longshan-temple.md",
@@ -243602,8 +243641,8 @@
           "sourceContentHash": "sha256:6b1eac0b83489c68",
           "sourceBodyHash": "sha256:60c38896de013e21",
           "translatedAt": "2026-12-14T09:24:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c54932ac",
+          "translationLastModified": "2026-12-14T14:26:43+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 40693,
