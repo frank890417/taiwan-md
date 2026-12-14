@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T01:58:52+08:00",
-    "zhCommitHead": "b418525189",
+    "lastUpdated": "2026-12-15T02:04:30+08:00",
+    "zhCommitHead": "239ad787a5",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1249,
+        "fresh": 1250,
         "stale": 18,
         "metadata_stale": 9,
-        "missing": 35,
+        "missing": 34,
         "orphan": 0
       },
       "hi": {
@@ -126784,8 +126784,8 @@
           "sourceContentHash": "sha256:e41a183610da9c4e",
           "sourceBodyHash": "sha256:d0be44b6916cff4f",
           "translatedAt": "2026-12-14T15:40:52.122238+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "239ad787",
+          "translationLastModified": "2026-12-15T01:58:52+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 37244,
@@ -195424,8 +195424,8 @@
           "sourceContentHash": "sha256:1300273702db0652",
           "sourceBodyHash": "sha256:242bdd18cceb41e6",
           "translatedAt": "2026-12-14T09:24:02+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "239ad787",
+          "translationLastModified": "2026-12-15T01:58:52+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 37944,
@@ -199968,8 +199968,8 @@
           "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
           "sourceBodyHash": "sha256:e95d7b03d39bd617",
           "translatedAt": "2026-12-14T09:24:02+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "239ad787",
+          "translationLastModified": "2026-12-15T01:58:52+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 38704,
@@ -200058,7 +200058,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/taiwan-provincial-status.md",
+          "translatedFrom": "History/臺灣建省.md",
+          "sourceCommitSha": "745bbb106e",
+          "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
+          "sourceBodyHash": "sha256:e95d7b03d39bd617",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 39766,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
