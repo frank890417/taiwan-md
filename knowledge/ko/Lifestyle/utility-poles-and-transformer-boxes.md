@@ -128,7 +128,7 @@ _그림: 제8회 개척 모형제 《기둥 위의 인생》은 타이완 전주
 
 ## 더 읽을거리
 
-**延伸阅读**: [타이완 전력공사 월간: 타이완 전력 산업 백년 연마——오늘을 돌이켜 과거를 말하다](https://service.taipower.com.tw/tpcjournal/article/2378), [타이완 전력공사: 배전 선로 지하화란 무엇인가](https://www.taipower.com.tw/2289/2512/2515/49900/2520/15186/normalPost), [국가문화기억고: 루자 커뮤니티 - 변전반, 전주](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=669016).
+**延伸閱讀**: [타이완 전력공사 월간: 타이완 전력 산업 백년 연마——오늘을 돌이켜 과거를 말하다](https://service.taipower.com.tw/tpcjournal/article/2378), [타이완 전력공사: 배전 선로 지하화란 무엇인가](https://www.taipower.com.tw/2289/2512/2515/49900/2520/15186/normalPost), [국가문화기억고: 루자 커뮤니티 - 변전반, 전주](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=669016).
 
 ## 참고 자료
 
