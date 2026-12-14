@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T10:59:05+08:00",
-    "zhCommitHead": "0cc1b0b286",
+    "lastUpdated": "2026-12-14T11:01:39+08:00",
+    "zhCommitHead": "5eff08b76d",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1218,
+        "fresh": 1219,
         "stale": 30,
         "metadata_stale": 6,
-        "missing": 57,
+        "missing": 56,
         "orphan": 0
       },
       "id": {
@@ -106385,8 +106385,8 @@
           "sourceContentHash": "sha256:8127360ad64043d9",
           "sourceBodyHash": "sha256:fed2b3a00e5a2173",
           "translatedAt": "2026-12-14T09:24:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5eff08b7",
+          "translationLastModified": "2026-12-14T10:59:05+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 32211,
@@ -195724,8 +195724,8 @@
           "sourceContentHash": "sha256:a69c852978403b55",
           "sourceBodyHash": "sha256:a00b9304ffb72c61",
           "translatedAt": "2026-12-14T09:24:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5eff08b7",
+          "translationLastModified": "2026-12-14T10:59:05+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 32288,
@@ -195766,7 +195766,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/treaty-of-shimonoseki.md",
+          "translatedFrom": "History/馬關條約.md",
+          "sourceCommitSha": "e3a1c67ac9",
+          "sourceContentHash": "sha256:a69c852978403b55",
+          "sourceBodyHash": "sha256:a00b9304ffb72c61",
+          "translatedAt": "2026-12-14T09:24:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 40279,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/treaty-of-shimonoseki.md",
@@ -205390,8 +205403,8 @@
           "sourceContentHash": "sha256:0a43db932f959516",
           "sourceBodyHash": "sha256:d7f50d9942c67418",
           "translatedAt": "2026-12-14T09:24:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5eff08b7",
+          "translationLastModified": "2026-12-14T10:59:05+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 33942,
@@ -238649,8 +238662,8 @@
           "sourceContentHash": "sha256:8a4626e3ff4143a0",
           "sourceBodyHash": "sha256:1d31799ba79b988a",
           "translatedAt": "2026-12-14T09:24:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5eff08b7",
+          "translationLastModified": "2026-12-14T10:59:05+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 33549,
