@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '人口數字依口徑分級：原民會 2025 年底統計登記 484 人、族人與文化部資料常說約 500 人、學術文獻 2021 年寫約 400 人，三者並列不取單一值。族語流利者人數各年調查不同，本文只寫個位數至十人上下的量級並具名年份。族源東來與西來兩說並列，不裁決。'
   whos_pushing_back: '把卡那卡那富長期歸入鄒族的行政分類慣性、認為正名會削弱鄒族整體力量的部分鄒族意見，以及把小族群正名看成只是多一個名詞的旁觀者，都在這段歷史裡各自出現。'
 translatedFrom: 'Culture/卡那卡那富.md'
-sourceCommitSha: '4c1d165bf1'
-sourceContentHash: 'sha256:fdc4c371a8a08bc2'
-sourceBodyHash: 'sha256:46c9a187acdb6c49'
-translatedAt: '2026-12-14T01:07:49+08:00'
+sourceCommitSha: 'dbb374f21d'
+sourceContentHash: 'sha256:b642f5cd3b0b85c3'
+sourceBodyHash: 'sha256:4b090c21c12ce0a9'
+translatedAt: '2026-12-14T12:52:48.624314+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Tộc người Kanakanavu (Kanakanavu) chủ yếu sinh sống tại các làng Daknuwa và Maya thuộc khu vực Namasia (那瑪夏), thành phố Cao Hùng, dựa vào các cao nguyên dọc hai bờ suối Nanzi. Tộc này gồm 17 gia tộc với hơn 400 người đăng ký, là một trong những dân tộc bản địa có dân số ít nhất tại Đài Loan. Sổ hộ khẩu của Hà Lan năm 1647 đã ghi nhận xã Jianzaiwu có 37 hộ và 157 người; từ thời Nhật thuộc, họ bị xếp vào tộc Tsou. Phải đến ngày 26/6/2014, họ mới được chính danh cùng với tộc La'arwu để trở thành tộc thứ 16. Lễ Mikongu (米貢祭) là nghi thức treo lúa kê mới thu hoạch lên cột chính của nhà, trong khi lễ Pasika'arai (河祭) được thực hiện dưới sông vào lúc tờ mờ sáng để báo cáo với thần sông. Dù tên tộc đã trở lại, nhưng số người có thể nói lưu loát tiếng mẹ đẻ chỉ còn tính bằng đơn vị. [^1][^2]
@@ -76,24 +76,24 @@ Cấu trúc nội bộ của khu định cư cũng khác với láng giềng. �
 
 Sinh kế chủ yếu dựa vào canh tác nương rẫy, kết hợp săn bắn và đánh cá; các cây trồng truyền thống gồm lúa kê, lúa cạn, lúa nếp, khoai lang, khoai môn và ngô. Săn bắn chủ yếu do nam giới đảm nhiệm vào mùa nông nhàn từ tháng 9 đến tháng 4 năm sau; săn bắn cá nhân để tìm thức ăn cho gia đình, còn săn bắn tập thể phần lớn phục vụ cho các nghi lễ. Đánh cá có nhiều phương thức như dùng chông, lưới, câu, dùng độc hoặc quây rào. Lúa kê và cá suối chính là nguồn cung cấp vật phẩm cho lễ Mikongu và lễ Pasika'arai; lịch trình của các lễ tế cũng chính là lịch trình sinh kế: sau khi thu hoạch và đánh bắt, một phần phải dâng lên thần linh trước, phần còn lại mới dành cho con người. [^1]
 
-## Bị viết nhầm thành tộc Tsou suốt một trăm năm, ngay cả tên lễ hội cũng khác biệt
+## Một trăm năm bị ghi là tộc Tsou, ngay cả tên lễ hội cũng khác nhau
 
-Từ thời Nhật thuộc, người Kanakanavu, La'arwu và người Tsou vùng Alishan đều bị gọi chung là tộc Tsou; trước đó còn gọi là người Alishan, xã Alishan hay tộc Tsao. Ngày 6/11/1998, tộc Tsao đã đổi tên thành tộc Tsou. Khổng Nhạc Trung nhớ lại rằng lần đổi tên đó chính là khởi nguồn cho ý niệm chính danh của tộc Kanakanavu và La'arwu: tên của người khác có thể đổi, vậy tại sao tên của mình lại không thể đòi lại? Sự tiện lợi trong phân loại đã phải trả giá đắt: ba nhóm dân tộc với ba ngôn ngữ không thông hiểu nhau đã bị nhét chung vào một cột hộ tịch suốt gần một thế kỷ. [^3]
+Từ thời kỳ Nhật trị, Kanakanavu, La'arwu và tộc Tsou A Li Sơn được gọi chung là tộc Tsou, trước đó gọi là A Li Sơn Phiên, A Li Sơn Xã, tộc Cao, ngày 6 tháng 11 năm 1998 đổi từ tộc Cao thành tộc Tsou. Khổng Nhạc Trung hồi ức, lần đổi tên đó đối với tộc Ka và tộc La là khởi đầu của ý niệm chính danh: tên của người khác có thể đổi, sao tên của mình không thể lấy lại được. Sự tiện lợi của phân loại có cái giá của nó, ba nhóm dân tộc ngôn ngữ không thông nhau, bị nhét vào cùng một ô gần một trăm năm.[^3]
 
-Sự khác biệt thực chất nằm trong đời sống thường nhật. Cả ba tộc đều có nhà cộng đồng cho nam giới, nhưng người Tsou gọi là _Kuba_, người Kanakanavu gọi là _Cakʉrʉ_, còn người La'arwu gọi là _Tapuhlaihlia_ — những cái tên hoàn toàn khác nhau. Các lễ hội cũng diễn ra riêng biệt: tộc Tsou có lễ chiến tế _Mayasvi_ và lễ thu hoạch _Homiyaya_; tộc Kanakanavu có lễ Mikongu và lễ Pasika'arai; người La'arwu có lễ tế vỏ ốc thánh _Miatungusu_. Khổng Nhạc Trung còn ghi lại cách gọi truyền thống của nhau: người Kanakanavu gọi người Tsou vùng Alishan là _Tapangu_, người Tsou gọi người Kanakanavu là _Taivuanu_, người Kanakanavu gọi người La'arwu là _Na'aarua_, và người La'arwu gọi người Kanakanavu là _Kanakanavu_. Những người láng giềng luôn có tên riêng của mình, chỉ có trong bảng biểu của quốc gia là không có. [^3]
+Khác biệt thực sự viết trong đời thường. Ba tộc đều có nhà hội nam giới, tộc Tsou gọi là Kuba, tộc Ka gọi là Cakʉrʉ, tộc La gọi là Tapuhlaihlia, tên gọi hoàn toàn khác nhau. Lễ hội cũng mỗi tộc một kiểu, tộc Tsou có Mayasvi lễ chiến và Homiyaya lễ thu hoạch, tộc Ka có Mikongu lễ cúng lúa kê và Pasika'arai lễ cúng sông, tộc La có Miatungusu lễ thánh bè. Khổng Nhạc Trung còn ghi lại cách gọi truyền thống lẫn nhau: tộc Ka gọi tộc Tsou A Li Sơn là Tapangu, tộc Tsou gọi tộc Ka là Taivuanu, tộc Ka gọi người La'arwu là Na'aarua, tộc La gọi tộc Ka là Kanakanavu. Láng giềng từ xưa đã có tên gọi riêng của nhau, chỉ có trong biểu mẫu của nhà nước thì không có.[^3]
 
-Việc chính danh không phải không có trở lực. Tài liệu về dân tộc bản địa ghi lại rằng khi Trung tâm Nghiên cứu Dân tộc Bản địa thuộc Đại học Chính trị tổ chức các buổi điều trần công khai, phía tộc Tsou đã hy vọng thuyết phục hai tộc Kanakanavu và La'arwu từ bỏ yêu cầu chính danh, thậm chí đề xuất để thủ lĩnh của hai bộ lạc vùng Alishan dẫn người xuống Cao Hùng để vận động. Tuy nhiên, hai tộc Kanakanavu và La'arwu cho rằng việc để người Tsou đến Cao Hùng là bất lịch sự, nên đã quyết định đích thân lên Alishan để giải thích. Ngày 8/9/2012, một buổi điều trần về quá trình xác định dân tộc Tsou ở phía Bắc và phía Nam đã được tổ chức tại văn phòng xã Alishan, nơi ba tộc đã đối thoại trực tiếp. Tiêu đề của bài báo lúc đó là "Chia tách là sự tái kết nối về tình cảm": khi được công nhận riêng biệt, các mối quan hệ mới cần được đàm phán lại. [^4]
+Chính danh không hề thiếu sự cản trở. Theo văn kiện dân tộc bản địa, khi Trung tâm Nghiên cứu Dân tộc Bản địa Chính trị Đại học (Chính Đại) tổ chức hội thảo công khai, phía tộc Tsou hy vọng thuyết phục cả hai tộc Ka và La từ bỏ yêu cầu chính danh, thậm chí đề nghị hai trưởng lão bộ lạc A Li Sơn dẫn dắt người tộc xuống Cao Hùng vận động, hai tộc Ka và La cho rằng để người tộc Tsou đến Cao Hùng là thiếu lễ, quyết định tự thân lên Bắc A Li Sơn giải trình, ngày 8 tháng 9 năm 2012 tại Văn phòng Huyện A Li Sơn舉行 hội thảo công khai研討 về quá trình nhận định dân tộc Nam-Bắc Tsou, ba tộc đối thoại trực tiếp. Tiêu đề bài viết là «Phân chia là sự tái kết nối về tình cảm», phân chia để nhận định, mối quan hệ ngược lại phải đàm phán lại.[^4]
 
-Tháng 8/2013, người Kanakanavu đã đến Trung tâm Hành chính Phượng Sơn của thành phố Cao Hùng để tuyên bố quyết tâm chính danh, với sự dẫn dắt cầu phúc của các trưởng lão. Thị trưởng Trần Cúc (Chen Chu) đã bày tỏ sự ủng hộ, chỉ ra rằng cả lễ Mikongu và lễ Pasika'arai đều có nét đặc sắc riêng, việc các nhà cầm quyền trước đây xếp tộc Kanakanavu vào tộc Tsou vì sự tiện lợi là rất không công bằng. Con số trong báo cáo lúc đó là khoảng 500 cư dân, chủ yếu phân bố tại Maya và Daknuwa. Một năm sau, Hành chính Viện tuyên bố chính danh, Kanakanavu trở thành tộc thứ 16. [^12][^2]
+Tháng 8 năm 2013, người tộc Ka đến Trung tâm Hành chính Phụng Sơn chính phủ thành phố Cao Hùng tuyên bố quyết tâm chính danh, do trưởng lão dẫn đầu cầu chúc, thị trưởng Trần Cúc bày tỏ ủng hộ, chỉ ra lễ Mikongu và lễ Pasika'arai đều có đặc sắc, cựu quyền lực vì tiện lợi đưa tộc Ka vào tộc Tsou, rất không công bằng. Số liệu trong báo cáo là dân số khoảng 500 người, chủ yếu phân bố tại Mã Nha Lý và Đạt Ka Nỗ Hoà Lý. Một năm sau, Hành chính Viện tuyên bố chính danh, Kanakanavu trở thành dân tộc thứ 16.[^12][^2]
 
 ```tw-timeline
-1647 | Xã Jianzaiwu xuất hiện trong sổ hộ khẩu Hà Lan | 37 hộ, 157 người
-1998 | Tộc Tsao đổi tên thành tộc Tsou | Khởi nguồn ý niệm chính danh của tộc Kanakanavu
-2009 | Bão Morakot tàn phá suối Nanzi | Một số hộ dân phải chuyển đến khu Đại Ái ở Sơn Lâm
-2014 | Được chính danh là tộc thứ 16 | Công bố cùng ngày với tộc La'arwu
-2021 | Hiệp hội phát triển Kanakanavu được công nhận bảo tồn lễ Pasika'arai |
-2022 | Lễ Mikongu được đăng ký là dân tục | Thông báo của thành phố Cao Hùng
-Nguồn: Ủy ban Dân tộc Bản địa, Hành chính Viện, 2014; Thành phố Cao Hùng, 2022
+1647 | Giản Tử Vụ Xã thấy trên bảng hộ khẩu Hà Lan | 37 hộ, 157 người
+1998 | Tộc Cao đổi tên thành tộc Tsou | Khởi đầu ý niệm chính danh của tộc Ka
+2009 | Bão Morakot tàn phá nặng nề Nam Trúc Tiên Khê | Vài hộ di cư đến Khu Đại Ái Thông Lâm
+2014 | Chính danh thành dân tộc thứ 16 | Cùng ngày công bố với tộc La'arwu
+2021 | Công nhận người bảo tồn lễ cúng sông | Hội Phát triển Dân tộc Kanakanavu Đài Loan
+2022 | Lễ Mikongu được đăng ký di sản dân gian | Công bố của Chính phủ thành phố Cao Hùng
+Nguồn: Ủy ban Dân tộc Bản địa, Hành chính Viện, năm 2014, Chính phủ thành phố Cao Hùng, năm 2022
 ```
 
 ## Treo lúa kê lên cột chính của nhà, là dâng một phần thu hoạch năm đó cho thần linh
