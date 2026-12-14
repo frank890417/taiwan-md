@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T04:58:47+08:00",
-    "zhCommitHead": "4e23e9d7dc",
+    "lastUpdated": "2026-12-15T05:02:46+08:00",
+    "zhCommitHead": "9fc9bb7eea",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -52,8 +52,8 @@
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1247,
-        "stale": 20,
+        "fresh": 1248,
+        "stale": 19,
         "metadata_stale": 11,
         "missing": 33,
         "orphan": 0
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1229,
+        "fresh": 1230,
         "stale": 30,
         "metadata_stale": 13,
-        "missing": 39,
+        "missing": 38,
         "orphan": 0
       },
       "ar": {
@@ -106572,8 +106572,8 @@
           "sourceContentHash": "sha256:8127360ad64043d9",
           "sourceBodyHash": "sha256:fed2b3a00e5a2173",
           "translatedAt": "2026-12-14T19:55:35.039082+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4c23a480",
+          "translationLastModified": "2026-12-15T04:58:48+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 33175,
@@ -225234,20 +225234,18 @@
         "fr": {
           "path": "fr/Geography/ximending.md",
           "translatedFrom": "Geography/西門町.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:527d6f6d267c802a",
-          "sourceBodyHash": "sha256:08db5a34a2ebbaab",
-          "translatedAt": "2026-07-14T16:44:57Z",
+          "sourceCommitSha": "dee2cd3140",
+          "sourceContentHash": "sha256:bb1bacc3d21bf1e0",
+          "sourceBodyHash": "sha256:912be9845ed0e293",
+          "translatedAt": "2026-12-14T20:59:58.076211+00:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 65615,
+          "bytes": 65290,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Geography/ximending.md",
@@ -240239,8 +240237,8 @@
           "sourceContentHash": "sha256:8a4626e3ff4143a0",
           "sourceBodyHash": "sha256:1d31799ba79b988a",
           "translatedAt": "2026-12-14T09:24:19+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4c23a480",
+          "translationLastModified": "2026-12-15T04:58:48+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 33028,
@@ -254856,8 +254854,8 @@
           "sourceContentHash": "sha256:b2e708e39372a379",
           "sourceBodyHash": "sha256:ec0cbe545a2c1fae",
           "translatedAt": "2026-12-14T19:06:47.999461+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4c23a480",
+          "translationLastModified": "2026-12-15T04:58:48+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 35103,
@@ -254882,7 +254880,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Culture/mandarin-language-movement.md",
+          "translatedFrom": "Culture/國語運動.md",
+          "sourceCommitSha": "77532a7ce0",
+          "sourceContentHash": "sha256:b2e708e39372a379",
+          "sourceBodyHash": "sha256:ec0cbe545a2c1fae",
+          "translatedAt": "2026-12-14T20:47:11.452458+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 73739,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Culture/mandarin-language-movement.md",
