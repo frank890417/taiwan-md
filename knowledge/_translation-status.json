@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T19:38:23+08:00",
-    "zhCommitHead": "7f97f043ce",
+    "lastUpdated": "2026-12-14T19:41:06+08:00",
+    "zhCommitHead": "fe229d7c13",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1241,
+        "fresh": 1242,
         "stale": 16,
         "metadata_stale": 14,
-        "missing": 40,
+        "missing": 39,
         "orphan": 0
       },
       "ko": {
@@ -199571,8 +199571,8 @@
           "sourceContentHash": "sha256:5eac1442416be05c",
           "sourceBodyHash": "sha256:f564e694e0bcc468",
           "translatedAt": "2026-12-14T09:24:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fe229d7c",
+          "translationLastModified": "2026-12-14T19:38:24+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 51392,
@@ -239428,7 +239428,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/ancestral-spirits.md",
+          "translatedFrom": "Culture/祖靈.md",
+          "sourceCommitSha": "2458b9d641",
+          "sourceContentHash": "sha256:8393cb8a0e436635",
+          "sourceBodyHash": "sha256:0f05546e222be139",
+          "translatedAt": "2026-12-14T09:24:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 38201,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
