@@ -24,7 +24,7 @@ usage:
   exceptions: '台灣說『應用程式』（app），與中國『應用程序』對應'
 
 status: stable
-notes: 「程式設計師」vs「程序員」是辨識兩岸資訊業背景的快速指標詞。台灣「程式」涵蓋 code、software、application 等概念。
+notes: 「程式設計師」vs「程序員」是辨識台灣或中國資訊業背景的快速指標詞。台灣「程式」涵蓋 code、software、application 等概念。
 
 sources:
   - '藍光濾波研究所 C2T 詞庫（1089 詞對）'

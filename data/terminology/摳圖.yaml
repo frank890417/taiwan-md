@@ -5,7 +5,7 @@ display:
   taiwan: 去背
   china: 摳圖
 etymology:
-  origin: 影像處理中將主體從背景分離。中國稱「摳圖」（摳出圖像），台灣稱「去背」（去除背景）。兩岸用語邏輯相反：中國描述「取出主體」，台灣描述「移除背景」。
+  origin: 影像處理中將主體從背景分離。中國稱「摳圖」（摳出圖像），台灣稱「去背」（去除背景）。台灣與中國用語邏輯相反：中國描述「取出主體」，台灣描述「移除背景」。
 notes: 來源：caris-events/invade (CC0)
 sources:
   - https://github.com/caris-events/invade

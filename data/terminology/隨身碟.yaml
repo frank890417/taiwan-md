@@ -12,7 +12,7 @@ etymology:
   taiwan_path: 2000年代初隨 USB 隨身碟普及，台灣命名強調「隨身攜帶的磁碟」
   china_path: 中國以「U盤」（U disk）命名，簡潔直接，已成大陸標準
   fork_point: ~2000s
-  fork_cause: 各地自行命名，缺乏兩岸統一機制
+  fork_cause: 各地自行命名，台灣與中國之間沒有統一機制
 usage:
   taiwan_formal: true
   taiwan_casual: true
@@ -21,7 +21,7 @@ status: stable
 
 detection:
   severity: A
-notes: 三地說法各異：台灣「隨身碟」、中國「U盤」、香港「USB手指」，是現代科技詞彙兩岸三地命名分歧的最佳範本。
+notes: 三地說法各異：台灣「隨身碟」、中國「U盤」、香港「USB手指」，是現代科技詞彙三地命名分歧的最佳範本。
 sources:
   - 藍光濾波研究所 C2T 詞庫
   - ThunderKO C2T 詞庫

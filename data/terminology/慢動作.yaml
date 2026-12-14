@@ -2,11 +2,11 @@ id: 慢動作
 category: daily
 subcategory: 交通
 fork_type: B
-auto_convert: false # 兩岸通用，保留當紀錄不當分歧（哲宇 2026-09-05 判準）（2026-09-05 NOT_DISTINCT 128 條批次）
+auto_convert: false # 台灣與中國通用，保留當紀錄不當分歧（哲宇 2026-09-05 判準）（2026-09-05 NOT_DISTINCT 128 條批次）
 display:
   taiwan: 慢動作
   china: 慢運動
-notes: '兩岸通用，保留當紀錄不當分歧（哲宇 2026-09-05 判準）：中國「慢動作」(slow motion) 用語與台灣相同；「慢運動」實指另一概念（緩和式運動），非本詞真正對應詞'
+notes: '台灣與中國通用，保留當紀錄不當分歧（哲宇 2026-09-05 判準）：中國「慢動作」(slow motion) 用語與台灣相同；「慢運動」實指另一概念（緩和式運動），非本詞真正對應詞'
 sources:
   - ThunderKO C2T / 《大陸用語檢索手冊》1997
 added: 2026-03-30

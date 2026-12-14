@@ -7,7 +7,7 @@ display:
   china: 觸摸屏
 english: touch (screen) / touchscreen
 etymology:
-  origin: 台灣以「觸控」（觸碰控制）描述touchscreen技術，中國以「觸摸屏」為主要用語，「觸控 vs 觸摸」是兩岸科技詞彙的典型差異。
+  origin: 台灣以「觸控」（觸碰控制）描述touchscreen技術，中國以「觸摸屏」為主要用語，「觸控 vs 觸摸」是台灣與中國科技詞彙的典型差異。
   taiwan_path: 台灣觸控技術在宸鴻光電（TPK）等廠商推動下曾是全球最大觸控面板供應地，「觸控螢幕」「觸控板」是台灣科技日常語彙。
   china_path: 中國「觸摸屏」是主流用語，「電容屏」「多點觸控」等技術術語與台灣類似但選字不同。
   fork_point: ~2007
@@ -15,7 +15,7 @@ etymology:
 usage:
   taiwan_formal: true
   taiwan_casual: true
-  exceptions: ""
+  exceptions: ''
 status: stable
 notes: |
   台灣觸控面板產業曾是全球供應鏈重要節點，宸鴻光電等台廠為iPhone供應觸控玻璃，是台灣科技業在智慧型手機時代的關鍵角色。

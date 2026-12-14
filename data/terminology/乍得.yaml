@@ -12,11 +12,11 @@ etymology:
   taiwan_path: 台灣採「乍得」（zhàdé），為台灣外交部官方譯名，中華民國與查德有邦交史
   china_path: 中國採「查德」（chádé），為中華人民共和國外交部標準音譯
   fork_point: ~1950s
-  fork_cause: 兩岸各自制定外交音譯規範，對同一外語音節選用不同漢字
+  fork_cause: 台灣與中國各自制定外交音譯規範，對同一外語音節選用不同漢字
 usage:
   taiwan_formal: true
   taiwan_casual: true
-  exceptions: ""
+  exceptions: ''
 status: stable
 notes: 台灣與乍得歷史上有邦交，台灣採用「乍得」為正式國名。中國「查德」為另一套音譯體系。
 sources:
