@@ -1,14 +1,14 @@
 ---
-title: 'Tranh tường Đài Loan: Từ kẻ ngoài vòng pháp luật giữa đêm đến ánh sáng thành phố ở Tây Môn Ngoạ'
-description: 'Năm 1989, Lỗ Học Uyên phun ra dòng kẻ đầu tiên trên đường Dân Sinh Đông, mở ra lịch sử ngầm của tranh tường Đài Loan. Từ truyền thuyết thành thị của Đại Tràng Vương đến lời chỉ trích xã hội của Candy Bird, cuộc chơi trốn tránh với cục quản lý môi trường suốt ba mươi năm này đang định nghĩa lại thẩm mỹ thành phố Đài Loan.'
+title: 'Graffiti đường phố Đài Loan: Từ những kẻ ngoài vòng pháp luật trong đêm đến ánh sáng đô thị tại Ximending'
+description: 'Năm 1989, Lữ Học Uyên (Lü Xueyuan) đã để lại những nét vẽ đầu tiên trên đường Minsheng East, mở ra lịch sử ngầm của nghệ thuật graffiti Đài Loan. Từ truyền thuyết đô thị về "Đại Tràng Vương" đến sự phê phán xã hội của Candy Bird, cuộc chơi rượt đuổi kéo dài ba thập kỷ với Cục Bảo vệ Môi trường đang định nghĩa lại thẩm mỹ đô thị của Đài Loan.'
 date: 2026-06-01
 category: 'Art'
 tags:
   [
-    'nghệ thuật đường phố',
+    'Nghệ thuật đường phố',
     'Đại Tràng Vương',
-    'văn hóa phụ',
-    'không gian thành phố',
+    'Văn hóa phụ',
+    'Không gian đô thị',
   ]
 subcategory: '視覺藝術'
 author: 'Taiwan.md Contributors'
@@ -23,73 +23,75 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Graffiti_at_Taipei_Cinema_
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/街頭塗鴉.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:7fbe751b3bbd79d7'
-sourceBodyHash: 'sha256:0539eab7900ae6ed'
-translatedAt: '2026-11-18T20:57:11.743201+00:00'
+sourceCommitSha: 'dee2cd3140'
+sourceContentHash: 'sha256:1f8731fe208abaaa'
+sourceBodyHash: 'sha256:ffe347c4dce071ed'
+translatedAt: '2026-12-14T09:24:16+08:00'
 ---
 
-> **Tổng quan 30 giây:**
-> Cuối những năm 1980, những sắc màu ngoài pháp luật bắt đầu xuất hiện trên đường phố Đài Loan. Từ hành động phá hoại bất hợp pháp ban đầu, cho đến sự tồn tại hợp pháp song song trong Công viên Chủ đề Điện ảnh Tây Môn Ngoạ và 8 công viên ven sông, tranh tường phản ánh sự nới lỏng quyền lực của đảo này. Đây không chỉ là tích tụ sơn phun, mà là một cuộc đấu tranh lâu dài về "ai sở hữu quyền giải thích đường phố", trong đó "Đại Tràng Vương" với hình ảnh xấu nhưng đáng yêu, đã thành công chuyển đổi nghệ thuật đường phố thành một huyền thoại thành phố rất mang đặc trưng Đài Loan.
+> **Tóm tắt trong 30 giây:**
+> Vào cuối thập niên 1980, những sắc màu không được pháp luật cho phép bắt đầu xuất hiện trên đường phố Đài Loan. Từ những hành vi phá hoại bất hợp pháp ban đầu, đến sự tồn tại song hành hợp pháp như tại Công viên Chủ đề Điện ảnh Ximending và 8 công viên ven sông hiện nay, graffiti phản ánh sự nới lỏng quyền lực trên đảo quốc này. Đây không chỉ là sự chồng chất của các lớp sơn xịt, mà là một cuộc đấu tranh lâu dài về câu hỏi "ai có quyền giải thích không gian đường phố", trong đó "Đại Tràng Vương" (Dàcháng Wáng) đã thành công biến nghệ thuật đường phố thành một truyền thuyết đô thị đậm chất Đài Loan thông qua những hình ảnh "xấu mà đáng yêu".
 
-Năm 1989 trên đường Dân Sinh Đông ở Đài Bắc, bên cạnh một nhà máy quân sự bỏ hoang xuất hiện một tác phẩm phun sơn khổng lồ dài hơn 60 mét, đây là dấu tích đầu tiên mà cha đẻ của tranh tường Đài Loan Lỗ Học Uyên để lại [^1]. Lúc đó Đài Loan mới chỉ bãi bỏ thiết quân luật được hai năm, xã hội tràn ngập sự bồn chồn và thử thách với thể chế, tranh tường trong thời kỳ đó là một vật ngoài pháp luật thuần túy. Ba mươi năm sau, chiếc lọ phun sơn tương tự xuất hiện trong danh sách mời tham gia triển lãm hợp pháp, nghệ sĩ tranh tường "Đại Tràng Vương" từ kẻ "phá hoại tài sản công" bị cục quản lý môi trường phạt, bỗng dưng trở thành người sáng tạo đại diện cho thành phố.
+Trên đường Minsheng East, Đài Bắc vào năm 1989, một tác phẩm sơn xịt khổng lồ dài hơn 60 mét đã xuất hiện cạnh một nhà máy quân sự bỏ hoang; đây chính là dấu vết đầu tiên do người khởi xướng graffiti Đài Loan - Lữ Học Uyên (Lü Xueyuan) để lại [^1]. Khi đó, Đài Loan vừa mới kết thúc thời kỳ thiết quân luật được hai năm, xã hội tràn đầy sự xao động và những thử nghiệm đối với thể chế; graffiti vào thời đại đó thuần túy là một thứ nằm ngoài vòng pháp luật. Hơn ba mươi năm sau, những bình sơn xịt tương tự lại xuất hiện trong danh sách mời tham gia các triển lãm hợp pháp; nghệ sĩ graffiti "Đại Tràng Vương" đã lột xác từ một "kẻ phá hoại tài sản công" bị Cục Bảo vệ Môi trường xử phạt trở thành một người sáng tạo đại diện cho thành phố.
 
-### Rối loạn đại tràng và huyền thoại thành thị: Thẩm mỹ "Xấu" của Đại Tràng Vương
+### Hội chứng ruột kích thích và truyền thuyết đô thị: Thẩm mỹ "xấu" của Đại Tràng Vương
 
-Trên đường phố Đài Bắc, trên các hộp biến áp, hàng rào công trường hoặc gốc ngõ, thường có thể nhìn thấy một biểu tượng với đường nét đơn giản, mái tóc QQ và nụ cười bí ẩn được gọi là "Đại Tràng Vương Bé Bé". Biểu tượng được gọi là một trong bốn huyền thoại đường phố lớn của Đài Bắc này, xuất phát từ cách mà người sáng tạo Đại Tràng Vương (CYH Jason) biến chứng "rối loạn đại tràng" của mình thành hài hước [^9]. Anh từng sang Mỹ học các môn liên quan đến nghệ thuật, nhưng sau khi trở về Đài Loan lại chọn con đường "phổ thông" nhất là đường phố làm sân khấu [^9].
+Tại các hộp biến áp, hàng rào thi công hay góc ngõ trên đường phố Đài Bắc, người ta thường bắt gặp hình ảnh "Em bé Đại Tràng Vương" với những nét vẽ đơn giản, mái tóc mái ngố và nụ cười bí ẩn. Biểu tượng được coi là một trong bốn truyền thuyết đường phố lớn của Đài Bắc này bắt nguồn từ sự chuyển hóa hài hước về "hội chứng ruột kích thích" của chính tác giả Đại Tràng Vương (CYH Jason) [^9]. Anh từng sang Mỹ theo học các ngành liên quan đến nghệ thuật, nhưng sau khi về nước lại chọn đường phố - nơi được coi là "thấp kém" nhất - làm sân khấu cho mình [^9].
 
-📝 Ghi chú từ người ghi chép: Thành công của Đại Tràng Vương nằm ở việc anh từ chối sự tinh tế, dùng một thứ gì đó "mềm nhũn, thật thà" là những "đặc trưng Đài Loan" để phá vỡ những bức tường cao của nghệ thuật.
+📝 Ghi chú của giám tuyển: Thành công của Đại Tràng Vương nằm ở việc anh từ chối sự tinh xảo, dùng một phong cách "vị Đài" (Taiwanese style) có phần lộn xộn và chân thực để phá bỏ bức tường cao ngất của nghệ thuật.
 
-Đại Tràng Vương từng nói rõ trong một cuộc phỏng vấn: "Nghệ thuật không có sự phân biệt cao thấp, chỉ cần có ý tưởng tốt, mới mẻ, tính sáng tạo và tưởng tượng, thì đó là một tác phẩm nghệ thuật tốt." [^3]. Anh cố ý theo đuổi một sự cân bằng giữa "xấu nhưng đáng yêu" (Kimokawaii), chuyển đổi những hình ảnh thực phẩm địa phương như bánh mì nội tạng, bánh nhân nội tạng thành một nhãn hiệu hình ảnh công khai "#Sản phẩm bản địa Đài Loan" [^3]. Thái độ chống tinh hoa này đã khiến tác phẩm của anh trên Instagram gây ra một cơn sốt của công chúng "bắt được" bé bé trên đường phố.
+Trong một cuộc phỏng vấn, Đại Tràng Vương đã thẳng thắn chia sẻ: "Nghệ thuật vốn dĩ không có phân biệt cao thấp, chỉ cần có ý tưởng tốt, mới mẻ, có tính nguyên bản và trí tưởng tượng thì đó chính là tác phẩm nghệ thuật tốt" [^3]. Anh cố tình theo đuổi sự cân bằng giữa cái "xấu và đáng yêu" (Kimokawaii), biến những hình ảnh ẩm thực địa phương như đại tràng mì sợi (dàcháng miànxiàn) hay bánh xúc xích lớn bọc xúc xích nhỏ (dàcháng bāo xiǎo cháng) thành một thương hiệu thị giác mang nhãn hiệu "#Đặc sản Đài Loan" [^3]. Thái độ phản đối chủ nghĩa tinh hoa này đã khiến các tác phẩm của anh tạo nên cơn sốt "săn tìm" em bé Đại Tràng Vương trên đường phố của người dân qua Instagram.
 
-![Ảnh chụp từ bên hông của một nghệ sĩ tranh tường Đài Loan đang thực hiện phun sơn tranh tường trên tường](/article-images/art/street-graffiti-02-2015.webp)
-_Một nghệ sĩ tranh tường Đài Loan đang thực hiện phun sơn trên tường, chụp ảnh vào tháng 6 năm 2015. Trò chơi mèo bắt chuột giữa đêm với cục quản lý môi trường, là nguồn sinh lực cốt lõi nhất của nền văn hóa này. Photo: streetallnight. [CC BY-SA 2.0 Taiwan via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Streetartintaiwan-01.jpg)._
+![Cận cảnh nghệ sĩ đường phố Đài Loan đang thực hiện tác phẩm graffiti trên tường](/article-images/art/street-graffiti-02-2015.webp)
+_Nghệ sĩ đường phố Đài Loan đang thực hiện sáng tạo bằng sơn xịt trên tường, chụp vào tháng 6 năm 2015. Cuộc chơi mèo vờn chuột giữa đêm khuya với Cục Bảo vệ Môi trường là nguồn sống cốt lõi của nền văn hóa này. Photo: streetallnight. [CC BY-SA 2.0 Taiwan via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Streetartintaiwan-01.jpg)._
 
-### Từ biên giới xã hội đến hộp trắng: Con đường của Reach và Candy Bird
+### Từ lề đường xã hội đến "Hộp trắng": Lộ trình của Reach và Candy Bird
 
-Nếu Đại Tràng Vương là nhà hài kịch của đường phố, thì Reach và Candy Bird đại diện cho hai cực đối lập khác của tranh tường Đài Loan. Reach, người bắt đầu tiếp xúc với tranh tường năm 1995, là người tiên phong trong sự kết hợp giữa tranh tường và thương mại Đài Loan, anh kết hợp những dòng kẻ "bàn chân mèo" cực giản về mặt hình ảnh với các thương hiệu như Nike, G-Shock, chứng minh rằng tranh tường có thể từ đường phố đi vào phòng trưng bày và trung tâm thương mại [^4].
+Nếu nói Đại Tràng Vương là một nhà hài hước đường phố, thì Reach và Candy Bird đại diện cho hai thái cực khác của graffiti Đài Loan. Tiếp xúc với graffiti từ năm 1995, Reach là người tiên phong kết hợp graffiti với thương mại tại Đài Loan; anh đã kết hợp những nét vẽ "bàn tay mèo" tối giản với các thương hiệu như Nike, G-Shock, chứng minh rằng graffiti có thể đi từ đường phố vào đến các phòng triển lãm và trung tâm thương mại [^4].
 
-Ngược lại, các tác phẩm của Candy Bird lại tràn đầy những lo lắng xã hội nặng nề. Kể từ năm 2010, anh đã sử dụng tranh tường để truyền đạt những quan điểm bị chủ dòng lờ đi, vẽ tác phẩm trên những khe hở ở biên giới thành phố, cố gắng thực hành cuộc đấu tranh xã hội trong những tòa nhà thép cốt xi măng [^5].
+Ngược lại, tác phẩm của Candy Bird lại tràn đầy sự quan tâm sâu sắc đến các vấn đề xã hội. Từ năm 2010, anh sử dụng graffiti để truyền tải những góc nhìn bị dòng chảy chủ lưu ngó lơ, vẽ tác phẩm vào những khe hở nơi rìa đô thị, cố gắng thực hiện sự phản kháng xã hội giữa những khối bê tông cốt thép [^5].
 
-![Bức tường bên ngoài tòa nhà quân sự bỏ hoang ở Wanhua, Đài Bắc, phủ kín những tranh tường đường phố](/article-images/art/street-graffiti-01-2021.webp)
-_Tường bên ngoài Văn phòng Cung cấp Quân đội Vĩnh Tiến ở Quận Wanhua, thành phố Đài Bắc, tràn ngập tranh tường, chụp ảnh vào tháng 4 năm 2021. Những khe hở của tòa nhà bỏ hoang, là nơi điển hình nhất cho tranh tường đường phố ở Đài Loan. Photo: Lokseng01. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Building_with_graffiti_near_Ximending_01.jpg)._
+![Bức tường ngoài của một kiến trúc quân sự bỏ hoang tại Wanhua, Đài Bắc được bao phủ bởi diện tích lớn graffiti đường phố](/article-images/art/street-graffiti-01-2021.webp)
+_Tường ngoài của trạm cung ứng văn hóa quân đội cũ tại quận Wanhua, thành phố Đài Bắc đầy rẫy các hình vẽ graffiti, chụp vào tháng 4 năm 2021. Những khe hở của các kiến trúc bỏ hoang là địa điểm điển hình nhất của graffiti đường phố Đài Loan. Photo: Lokseng01. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Building_with_graffiti_near_Ximending_01.jpg)._
 
-📝 Ghi chú từ người ghi chép: Tranh tường ở Đài Loan không chỉ là trang trí, nó là "bản ghi gần gũi" của các thế hệ khác nhau với hiện thực xã hội.
+📝 Ghi chú của giám tuyển: Graffiti ở Đài Loan không chỉ là trang trí, nó là bản ghi chép về sự "giáp lá cà" với thực tại xã hội của các thế hệ khác nhau.
 
-### Phạt tiền và khu vực hợp pháp: Sự cộng sinh và cuộc xung đột với thể chế
+### Biên lai phạt và khu vực hợp pháp: Sự cộng sinh và giằng co với thể chế
 
-Tranh tường ở Đài Loan luôn ở trong vùng xám pháp lý. Tranh tường vi phạm quy định vi phạm Điều 27 của Luật quản lý chất thải, theo Điều 50 của cùng một luật có thể bị phạt từ 1.200 đến 6.000 đô la Đài Loan [^6]. Đại Tràng Vương từng bị cục quản lý môi trường phạt hơn một vạn đô la vì tác phẩm xuất hiện trong những khu vực không mở cửa.
+Graffiti tại Đài Loan luôn nằm trong vùng xám của pháp luật. Việc vẽ graffiti trái phép vi phạm Điều 27 của 《Luật Quản lý Chất thải》, mức phạt hiện hành theo Điều 50 là từ NT$1,200 đến dưới NT$100,000 [^10]. Đại Tràng Vương cũng từng bị Cục Bảo vệ Môi trường phạt hàng chục nghìn Đài tệ vì tác phẩm xuất hiện tại khu vực không được phép.
 
-Để cân bằng giữa ngoại hình thành phố và quyền sáng tạo, chính quyền thành phố Đài Bắc hiện đã mở 8 công viên ven sông (chẳng hạn như Đón gió, Đẹp đẽ, Quan Sơn, v.v.) làm khu tranh tường hợp pháp [^6]. Ngoài ra, Công viên Chủ đề Điện ảnh "Đài Bắc" ở Tây Môn Ngoạ có bức tường tranh tường hợp pháp lớn nhất trong toàn bộ Đài Loan, bức tường này được những nghệ sĩ khác nhau sáng tạo lại mỗi năm [^8].
+Để cân bằng giữa mỹ quan đô thị và quyền sáng tạo, chính quyền thành phố Đài Bắc hiện đã mở cửa 8 công viên ven sông (như Yingfeng, Meidi, Guanshan, v.v.) làm khu vực graffiti hợp pháp [^6]. Ngoài ra, "Công viên Chủ đề Điện ảnh Thành phố Đài Bắc" tại Ximending cũng có bức tường graffiti hợp pháp lớn nhất Đài Loan, nơi các nghệ sĩ khác nhau sẽ thay phiên nhau sáng tạo mới mỗi năm [^8].
 
-### Kết thúc mâu thuẫn: Thành phố của ai?
+### Kết thúc đầy mâu thuẫn: Thành phố của ai?
 
-Khi tranh tường bị giam giữ trong khu vực hợp pháp, liệu nó có còn giữ lại tinh thần nổi loạn ban đầu của nó không? Đây là thách thức lớn nhất mà nghệ thuật đường phố Đài Loan phải đối mặt. Tranh tường Đài Loan hiện đang ở một giao lộ mâu thuẫn: một mặt, những nghệ sĩ đã được các thương hiệu quốc tế chú ý và được chính phủ mời gọi; mặt khác, những phun sơn "bất hợp pháp" phía ngoài giữa đêm chơi trò chơi mèo bắt chuột với cục quản lý môi trường, vẫn là nguồn sinh lực cốt lõi nhất của nền văn hóa này.
+Khi graffiti được "nuôi nhốt" trong các khu vực hợp pháp, liệu nó còn giữ được linh hồn phản kháng ban đầu? Đây là thách thức lớn nhất mà nghệ thuật đường phố Đài Loan đang phải đối mặt. Graffiti Đài Loan hiện đang đứng tại một điểm giao thoa đầy mâu thuẫn: một mặt, các nghệ sĩ nhận được sự săn đón từ các thương hiệu quốc tế và lời mời từ chính phủ; mặt khác, những bình sơn xịt "phi pháp" trong cuộc chơi mèo vờn chuột với Cục Bảo vệ Môi trường giữa đêm khuya vẫn là nguồn sống cốt lõi của nền văn hóa này.
 
-📝 Ghi chú từ người ghi chép: Tranh tường tốt nhất luôn xuất hiện ở những nơi nó không nên xuất hiện, đó là một cách tạm thời lấy lại chủ quyền không gian.
+📝 Ghi chú của giám tuyển: Những hình vẽ graffiti tuyệt vời nhất luôn xuất hiện ở những nơi không nên xuất hiện nhất, đó là một sự giành lại tạm thời quyền chủ quyền đối với không gian.
 
-Từ bức tường trên đường Dân Sinh Đông năm 1989 cho đến bây giờ, tranh tường Đài Loan đã từ một "tiếng ồn" trở thành một phần của thành phố. Nó không còn chỉ là sự nổi loạn tức giận, mà là một chiếc gương, phản ánh quá trình mà hòn đảo này không ngừng lơ lửng và thử thách giữa pháp luật, thẩm mỹ và tự do.
+Từ bức tường trên đường Minsheng East năm 1989 cho đến nay, graffiti Đài Loan đã chuyển mình từ một loại "tiếng ồn" trở thành một phần của đô thị. Nó không còn chỉ là sự giải tỏa cơn giận dữ, mà là một tấm gương phản chiếu quá trình dao động và thử nghiệm không ngừng giữa luật pháp, thẩm mỹ và tự do của hòn đảo này.
 
-## Nguồn hình ảnh
+## Nguồn ảnh
 
-Bài viết này sử dụng 3 hình ảnh được cấp phép CC, tất cả được lưu vào bộ nhớ cache trong `public/article-images/art/` để tránh yêu cầu liên kết nóng đến máy chủ nguồn:
+Bài viết sử dụng 3 hình ảnh có giấy phép CC, tất cả được lưu trữ tại `public/article-images/art/` để tránh việc truy cập trực tiếp vào máy chủ nguồn:
 
-- [Bức tường tranh tường của Công viên Chủ đề Điện ảnh Tây Môn Ngoạ](https://commons.wikimedia.org/wiki/File:Graffiti_at_Taipei_Cinema_Park.jpg) — Photo: Lokseng01, 2021, CC BY-SA 4.0
-- [Tranh tường tòa nhà quân sự bỏ hoang ở Wanhua](https://commons.wikimedia.org/wiki/File:Building_with_graffiti_near_Ximending_01.jpg) — Photo: Lokseng01, 2021, CC BY-SA 4.0
-- [Các nghệ sĩ tranh tường Đài Loan sáng tạo trực tiếp](https://commons.wikimedia.org/wiki/File:Streetartintaiwan-01.jpg) — Photo: streetallnight, 2015, CC BY-SA 2.0 Taiwan
+- [Bức tường graffiti tại Công viên Chủ đề Điện ảnh Ximending](https://commons.wikimedia.org/wiki/File:Graffiti_at_Taipei_Cinema_Park.jpg) — Photo: Lokseng01, 2021, CC BY-SA 4.0
+- [Graffiti trên kiến trúc quân sự bỏ hoang ở Wanhua](https://commons.wikimedia.org/wiki/File:Building_with_graffiti_near_Ximending_01.jpg) — Photo: Lokseng01, 2021, CC BY-SA 4.0
+- [Nghệ sĩ đường phố Đài Loan đang sáng tạo tại hiện trường](https://commons.wikimedia.org/wiki/File:Streetartintaiwan-01.jpg) — Photo: streetallnight, 2015, CC BY-SA 2.0 Taiwan
 
 ## Tài liệu tham khảo
 
-[^1]: [Sự phản công của nghệ sĩ graffiti Đài Loan Reach và Blake! Từ đường phố tiến tới phong cách sáng tạo đa dạng](https://www.wowlavie.com/article/ae1902012) — WowLavie (Xem chi tiết tại nguồn gốc được liên kết)
+[^1]: [Sự phản công của các nghệ sĩ graffiti Reach và Blake! Từ đường phố tiến tới phong cách sáng tạo đa dạng](https://www.wowlavie.com/article/ae1902012) — WowLavie (Xem chi tiết tại nguồn gốc được liên kết)
 
-[^3]: [Phỏng vấn nghệ sĩ graffiti Đại Tràng Vương: Bên trong đại tràng là phân, và nghệ thuật cũng vậy.](https://www.heavenraven.com/2021/02/18/taiwan-graffiti-artist-horumonbaby426-interview/) — Heaven Raven
+[^3]: [Phỏng vấn nghệ sĩ graffiti Đại Tràng Vương: Bên trong đại tràng là phân, nghệ thuật cũng vậy.](https://www.heavenraven.com/2021/02/18/taiwan-graffiti-artist-horumonbaby426-interview/) — Heaven Raven
 
-[^4]: [Văn hóa đường phố tiến tới thương mại hóa liệu có sai lầm? Reach - người tiên phong graffiti Đài Loan](https://www.beautimode.com/article/content/86906/) — BeautyMode
+[^4]: [Văn hóa đường phố tiến tới thương mại hóa có sai không? Tiên phong graffiti Đài Loan Reach](https://www.beautimode.com/article/content/86906/) — BeautyMode
 
-[^5]: [Candy Bird (Chim Kẹo)](https://tcaaarchive.org/Artist/Detail/69b3c7a50e2b30c545ccc22b) — Cơ sở dữ liệu Nghệ thuật Đương đại Đài Loan
+[^5]: [Candy Bird](https://tcaaarchive.org/Artist/Detail/69b3c7a50e2b30c545ccc22b) — Cơ sở dữ liệu Nghệ thuật Đương đại Đài Loan
 
-[^6]: [Vẽ bậy có thể bị phạt tới NT$6.000! Danh sách 14 bức tường graffiti hợp pháp tại thành phố Đài Bắc](https://newtalk.tw/news/view/2019-11-27/332344) — Cục Bảo vệ Môi trường Thành phố Đài Bắc
+[^6]: [Vẽ bậy có thể bị phạt tới 6,000 Đài tệ! Danh sách 14 bức tường graffiti hợp pháp tại Đài Bắc](https://newtalk.tw/news/view/2019-11-27/332344) — Cục Bảo vệ Môi trường Thành phố Đài Bắc
 
-[^8]: [Sự giao thoa giữa di tích lịch sử và nghệ thuật hậu hiện đại: "Nghệ du vị tận" đưa bạn dạo chơi Công viên Chủ đề Điện ảnh Thành phố Đài Bắc](https://www.tpedoit.gov.taipei/ct.asp?xItem=238721969&ctNode=13246&mp=112001) — Cục Du lịch và Truyền thông Thành phố Đài Bắc
+[^8]: [Sự giao thoa giữa di tích lịch sử và nghệ thuật hậu hiện đại: "Nghệ thuật du ngoạn không hồi kết" đưa bạn khám phá Công viên Chủ đề Điện ảnh Thành phố Đài Bắc](https://www.tpedoit.gov.taipei/ct.asp?xItem=238721969&ctNode=13246&mp=112001) — Cục Du lịch và Truyền thông Thành phố Đài Bắc
 
-[^9]: [Khai phá hương vị Đài Loan đậm đà trong những nếp gấp, người bạn nghệ sĩ của Hatsumimi - Đại Tràng Vương](https://hatsumimi-mag.com/2021/08/05/friendoftheartist011/) — Hatsumimi (Xem chi tiết tại nguồn gốc được liên kết)
+[^10]: [Điều 50 Luật Quản lý Chất thải — Cơ sở dữ liệu quy định toàn quốc](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050001&flno=50) — Mức phạt hiện hành.
+
+[^9]: [Khám phá hương vị Đài Loan đậm nét trong những nếp gấp, người bạn nghệ sĩ của Hatsumimi - Đại Tràng Vương](https://hatsumimi-mag.com/2021/08/05/friendoftheartist011/) — Hatsumimi (Xem chi tiết tại nguồn gốc được liên kết)

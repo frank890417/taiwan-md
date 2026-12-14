@@ -1,6 +1,6 @@
 ---
 title: 'Nghệ thuật đường phố và văn hóa Graffiti tại Đài Loan'
-description: 'Nghệ thuật đường phố Đài Loan du nhập theo văn hóa Hip-hop sau khi bãi bỏ thiết quân luật, phát triển từ các hoạt động vẽ sơn xịt ngầm tại Ximending đến mô hình "Làng Cầu Vồng" do cựu quân nhân Hoàng Vĩnh Phụ (Huang Yung-fu) khởi xướng, cùng sự hỗ trợ từ các không gian văn hóa sáng tạo như Pier-2 ở Cao Hùng.'
+description: 'Cựu binh Hoàng Vĩnh Phụ (Huang Yong-fu), sinh năm 1924, bắt đầu vẽ lên những bức tường của một khu dân cư sắp bị dỡ bỏ tại Đài Trung từ năm 2008, tạo nên Làng Cầu Vồng nổi tiếng. Song song đó là sự tồn tại của các nghệ sĩ Graffiti giữa ranh giới khu vực được phép và việc phun sơn trái phép tại các công viên ven sông. Bài viết này tổng hợp về những nơi có thể vẽ, hậu quả khi vẽ sai chỗ, cũng như những biến cố sau khi Làng Cầu Vồng được bảo tồn.'
 date: 2026-03-20
 category: 'Culture'
 tags:
@@ -9,89 +9,76 @@ tags:
     'Graffiti',
     'Văn hóa đô thị',
     'Nghệ thuật công cộng',
-    'Văn hóa phụ',
+    'Văn hóa phụ (Subculture)',
   ]
 subcategory: '藝術園區'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-03-20
+lastVerified: 2026-12-14
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣街頭藝術與塗鴉文化.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:88a622a67eb7ef93'
-sourceBodyHash: 'sha256:bdae339216a98cc2'
-translatedAt: '2026-11-19T00:47:45.882249+00:00'
+sourceCommitSha: 'dee2cd3140'
+sourceContentHash: 'sha256:5867a6777eac5ba6'
+sourceBodyHash: 'sha256:0ba43d232ca8dafd'
+translatedAt: '2026-12-14T09:24:16+08:00'
 ---
 
 # Nghệ thuật đường phố và văn hóa Graffiti tại Đài Loan
 
-> **Tóm tắt trong 30 giây:** Nghệ thuật đường phố Đài Loan du nhập theo văn hóa Hip-hop sau khi bãi bỏ thiết quân luật năm 1987, trải qua giai đoạn nuôi dưỡng của cộng đồng Graffiti ngầm vào thập niên 1990 và bắt đầu chuyển hướng sang sáng tạo hợp pháp từ đầu những năm 2000. Năm 2008, cựu quân nhân Hoàng Vĩnh Phụ (Huang Yung-fu) đã bắt đầu vẽ lên các bức tường tại khu quân đội ở quận Nam Đồn, Đài Trung, tạo ra mô hình "Làng Cầu Vồng" được nhiều nơi học tập; cùng với việc các không gian văn hóa sáng tạo như Đặc khu Nghệ thuật Pier-2 ở Cao Hùng liên tục cung cấp sân chơi hợp pháp, nghệ thuật đường phố Đài Loan đã bước ra khỏi bóng tối, hình thành nên một nền thẩm mỹ bản địa kết hợp với các biểu tượng văn hóa địa phương.
+> **Tóm tắt trong 30 giây:** Trên các bức tường đường phố tại Đài Loan tồn tại hai dòng chảy. Một là những vết sơn của các nghệ sĩ Graffiti với không gian vẽ hạn chế; nếu vẽ sai chỗ, họ phải đối mặt với các khoản phạt hành chính hoặc thậm chí là trách nhiệm hình sự. Dòng thứ hai là tranh tường cộng đồng, ví dụ điển hình nhất là Làng Cầu Vồng tại Đài Trung, được cựu binh Hoàng Vĩnh Phụ (Huang Yong-fu) tỉ mỉ vẽ nên từ năm 2008. Để tìm hiểu thêm về các nhân vật và bối cảnh của Graffiti, vui lòng xem [Graffiti đường phố Đài Loan](/vi/art/graffiti-and-street-art-in-taiwan).
 
-Từ những dấu vết sơn xịt trong đêm muộn tại Ximending đến việc chính phủ mời gọi các nghệ sĩ tiến vào các khu công viên văn hóa sáng tạo, nghệ thuật đường phố Đài Loan đã trải qua hành trình phát triển gần ba thập kỷ, phản ánh quỹ đạo mở cửa xã hội và sự tái định nghĩa không gian đô thị sau thời kỳ bãi bỏ thiết quân luật.
+## Sự khởi đầu của Graffiti
 
-## Nguồn gốc của văn hóa phụ sau thời kỳ bãi bỏ thiết quân luật
+Trong chuyên mục năm 2016, Trịnh Chí Khải (Zheng Zhikai) đã gọi Lữ Học Uyên (Lü Xueyuan) là tổ tiên của văn hóa Graffiti tại Đài Loan. Ông cho rằng phong trào này bắt đầu từ những thử nghiệm của Lữ vào thập niên 1990, sau đó được tích lũy và phát triển bởi các nghệ sĩ Graffiti như CHEK, SAME, NOE, REACH, BOUNCE, ANO, Bbrother, v.v. [^1]
 
-Việc bãi bỏ thiết quân luật năm 1987 đã mở ra không gian cho các nền văn hóa phụ tại Đài Loan. Cùng với việc nới lỏng kiểm soát ngôn luận và sự mở rộng của các kênh truyền thông phương Tây, văn hóa Hip-hop đã bước vào tầm mắt của giới trẻ Đài Loan vào đầu thập niên 1990. Là một trong bốn yếu tố chính của Hip-hop, Graffiti cùng với Rap, DJ và nhảy đường phố đã hình thành nên cộng đồng văn hóa phụ ngầm tại Đài Bắc, tập trung tại các hầm đi bộ và hàng rào công trình quanh khu vực Ximending và đường Trung Hiếu Đông (Zhongxiao East Road).
+Trong số đó, REACH bắt đầu vẽ Graffiti từ năm 1995 và trở thành người dẫn dắt nhóm Graffiti SoulSkool tại Cao Hùng vào năm 1999. [^2] Candy Bird (Đường Quả Điểu), sinh năm 1982, chuyên ngành tranh sơn dầu thời đại học, từng làm thiết kế đồ họa sau khi xuất ngũ. Vào mùa xuân năm 2010, anh bắt đầu vẽ bằng sơn xi măng lên một bức tường bỏ hoang và từ đó coi Graffiti là sự nghiệp của đời mình. [^3] Các tác phẩm của anh thường xuất hiện tại những khu phế tích hoặc nơi đang tranh chấp quyền sở hữu đất đai, với hình ảnh những nhân vật đầu to bằng nét vẽ đen vàng và những cỗ máy mang nụ cười cay đắng, nhằm thảo luận về sự tha hóa của con người hiện đại và áp bức giai cấp. [^4] Đại Tràng Vương (Da Chang Wang) tốt nghiệp Đại học Bắc Texas tại Hoa Kỳ; do mắc hội chứng ruột kích thích từ thời sinh viên, anh đã lấy "đại tràng" làm chủ đề sáng tác chính. [^5]
 
-Trong giai đoạn này, các nghệ sĩ Graffiti phải đối mặt với rào cản kép: về mặt pháp lý, việc xịt sơn vào không gian công cộng bị coi là hành vi phá hoại tài sản công; về mặt thẩm mỹ, việc làm thế nào để thiết kế chữ Hán đứng vững trong khuôn khổ của Graffiti phương Tây là một bài toán cần phải tìm tòi. Một số người tiên phong đã thử nghiệm đưa các đường nét cấu trúc của thư pháp Hán tự vào thiết kế Tag (chữ ký), đặt nền móng sơ khai cho phong cách Graffiti chữ Hán sau này.
+## Có thể vẽ ở đâu?
 
-Môi trường sáng tạo ngầm buộc các nghệ sĩ phải hoàn thành tác phẩm trong thời gian giới hạn vì chúng có thể bị xóa bỏ bất cứ lúc nào. Sự bấp bênh này trái lại đã tăng cường sự gắn kết của cộng đồng — việc trao đổi bình sơn, chia sẻ thông tin địa điểm và lưu lại tư liệu trước khi tác phẩm bị xóa đã tạo nên nhịp điệu thường nhật của văn hóa Graffiti Đài Loan thập niên 1990.
+Cục Thủy lợi Thành phố Đài Bắc đã thiết lập các khu vực dành riêng cho Graffiti tại các công viên ven sông. Theo thông báo năm 2019, có 8 khu vực với tổng diện tích 8.110 mét vuông, được sử dụng miễn phí và sơn lại sau mỗi bốn tháng; tuy nhiên, các nội dung mang tính chính trị hoặc hình ảnh không đứng đắn sẽ bị xóa bỏ. [^6]
 
-## Làn sóng hợp pháp hóa và hiệu ứng "Làng Cầu Vồng"
+Nếu vẽ ngoài các khu vực quy định, Cục Bảo vệ Môi trường Thành phố Đài Bắc sẽ xử phạt theo Khoản 2 Điều 27 của Luật Quản lý Chất thải (về việc làm ô nhiễm tường hoặc các vật thể cố định trên đất), đồng thời yêu cầu khôi phục nguyên trạng. [^6] Theo Điều 50 hiện hành, mức phạt dao động từ NT$1.200 đến dưới NT$100.000. [^7] Nếu việc phun sơn gây hư hỏng hoặc khiến tài sản của người khác không thể sử dụng được, đối tượng có thể bị truy cứu tội hủy hoại tài sản theo Điều 354 Bộ luật Hình sự, với hình phạt lên đến hai năm tù giam, cải tạo không giam giữ hoặc phạt tiền dưới NT$15.000. [^8]
 
-Vào đầu những năm 2000, sự hội tụ của nhiều luồng sức mạnh đã thay đổi hệ sinh thái nghệ thuật đường phố Đài Loan. Các tác phẩm của nghệ sĩ người Anh Banksy đã gây ra những cuộc thảo luận rộng rãi trên toàn cầu, trong khi các nghệ sĩ như Takashi Murakami từ Nhật Bản đã khai thông con đường kết nối giữa thẩm mỹ đường phố và thị trường nghệ thuật; các nghệ sĩ bản địa Đài Loan cũng bắt đầu xuất hiện tại các sự kiện quốc tế, cộng với việc thúc đẩy chính sách ngành công nghiệp văn hóa sáng tạo, chính quyền địa phương đã bắt đầu nhìn nhận các sáng tạo đường phố dưới một lăng kính khác.
+## Làng Cầu Vồng
 
-Năm 2008, cộng đồng quân nhân tại làng Chun'an (Xuân An), quận Nam Đồn, thành phố Đài Trung đứng trước nguy cơ bị dỡ bỏ. Cựu quân nhân Hoàng Vĩnh Phụ đã bắt đầu vẽ lên các bức tường trong làng, dùng những tác phẩm màu sắc rực rỡ và hình dáng ngây thơ để lưu giữ ký ức cho cộng đồng sắp biến mất này. Việc vẽ tranh liên tục thu hút sự chú ý của truyền thông, sinh viên các trường đại học gần đó đã phát động phong trào lấy chữ ký nhằm bảo tồn làng, và cuối cùng Làng Cầu Vồng đã được giữ lại, trở thành danh từ thay thế cho mô hình làng vẽ tranh tại Đài Loan, thu hút lượng lớn du khách mỗi năm. [^1]
+Hoàng Vĩnh Phụ sinh năm 1924 tại Thái Sơn, Quảng Đông, từng tham gia Chiến dịch Cổ Ninh Đầu và trận pháo kích Bát Nhị Tam (8/23). [^9] Khu dân cư nơi ông sinh sống nằm tại thôn Xuân An, quận Nam Thuận, thành phố Đài Trung, vốn đứng trước nguy cơ bị dỡ bỏ do quy hoạch lại đất đai. [^11] Từ năm 2008, ông bắt đầu vẽ lên những bức tường tại đây. [^10] Vào năm 2010, giảng viên và sinh viên từ Đại học Khoa học Kỹ thuật Lĩnh Đông và Đại học Khoa học Kỹ thuật Hoằng Quang đã chú ý đến những bức họa này và phát động chiến dịch cứu vãn, giúp khu dân cư được bảo tồn dưới hình thức Công viên Nghệ thuật Cầu Vồng. [^11]
 
-Hiệu ứng Làng Cầu Vồng đã gây ra làn sóng bắt chước khắp Đài Loan: các địa phương như Hảo Mỹ Lý (Haomei) ở Gia Nghĩa (Chiayi), Đỉnh Khê (Dingxi) ở Vân Lâm, hay Shokunin-machi ở Bình Đông lần lượt sử dụng vẽ tranh cộng đồng như một phương thức hồi sinh địa phương. Các không gian văn hóa sáng tạo như Công viên Văn hóa Sáng tạo Hoa Sơn 1914, Công viên Văn hóa Sáng tạo Tùng Sơn (Songshan) và Đặc khu Nghệ thuật Pier-2 ở Cao Hùng cũng liên tục cung cấp sân chơi sáng tạo hợp pháp, giúp các nghệ sĩ không còn phải chỉ hoạt động trong đêm tối. [^2]
+Quá trình quản lý sau khi được bảo tồn không hề yên ả. Vào tháng 7 năm 2022, chính quyền thành phố chuẩn bị thực hiện công trình sửa chữa tường và yêu cầu đơn vị kinh doanh di dời; phía đơn vị này đã phản đối bằng cách dùng sơn phủ lên các bức họa trên tường, khiến khu vực này ngay lập tức bị đóng cửa để tu sửa. [^11] Ông Hoàng Vĩnh Phụ qua đời vào ngày 23 tháng 1 năm 2024, hưởng thọ 101 tuổi. [^9]
 
-## Các nghệ sĩ tiêu biểu
+## Lễ hội Graffiti Quốc tế
 
-Trong bối cảnh nghệ thuật đường phố Đài Loan, có một số người tiên phong đã định hình nên ngôn ngữ thị giác bản địa. **BBROTHER** nổi tiếng với những hình tượng nhân vật hoạt hình cường điệu, tác phẩm của họ xuất hiện trên nhiều bức tường tại khu vực thành phố Đài Bắc, với hình ảnh khuôn mặt tròn mắt lớn trở thành biểu tượng nhận diện của giới Graffiti Đài Bắc. **ANO** khẳng định vị thế bằng phong cách hình học trừu tượng với các lớp sơn phun chồng lên nhau, là một trong những nghệ sĩ Đài Loan sớm tiếp cận được vòng tròn giám tuyển Graffiti quốc tế. **Candy Bird** (Đường Quả Điểu) đặc trưng bởi những nét vẽ minh họa tinh tế và tông màu hồng, tác phẩm của cô lan truyền rộng rãi trên Instagram, trở thành tiếng nói đại diện cho góc nhìn nữ giới trong nghệ thuật đường phố Đài Loan. **ECB** (Hendrik Beikirch) là một nghệ sĩ người Đức, nổi tiếng với các bức vẽ chân dung siêu lớn, từng được mời để lại nhiều tác phẩm khổ lớn tại Đài Loan. **Trương Diệu Hoàng** (REACH) là nhân tố quan trọng thúc đẩy cộng đồng Graffiti thời kỳ đầu của Đài Loan, người đã dành thời gian dài thực hiện các sáng tạo phun sơn theo phong cách Writing (viết chữ) tại Đài Bắc. [^4]
-
-## Vùng xám pháp lý và sự tiến hóa của thể chế
-
-Tại Đài Loan, việc tự ý phun sơn lên công trình của người khác hoặc cơ sở hạ tầng công cộng có liên quan đến tội hủy hoại tài sản theo Điều 354 Bộ luật Hình sự, về lý thuyết có thể bị phạt tù dưới hai năm. Tuy nhiên, mức độ thực thi pháp luật thay đổi tùy thuộc vào thái độ của chính quyền địa phương; một số huyện thành chủ động cung cấp các bức tường Graffiti hợp pháp để điều hướng năng lượng sáng tạo, trong khi những nơi khác lại áp dụng chiến lược xóa sạch. **Chế độ chứng chỉ nghệ sĩ đường phố** đã được thử nghiệm tại một số thành phố vào thập niên 2010, thành phố Đài Bắc đã quy hoạch các không gian công cộng cụ thể cho các nghệ sĩ có chứng chỉ sáng tác, nhằm cố gắng thiết lập con đường hợp pháp cho biểu diễn đường phố phi thương mại và sáng tạo thị giác, nhưng những chỉ trích về quy trình đăng ký rườm rà vẫn chưa bao giờ chấm dứt.
-
-Trong thời kỳ **Phong trào Hướng dương 318 năm 2014**, những người biểu tình chiếm đóng tòa nhà Lập pháp đã để lại lượng lớn các tác phẩm Graffiti và sáng tạo thị giác bên trong và bên ngoài khuôn viên; những hình ảnh lưu trữ này sau đó đã đi vào kho dữ liệu nghiên cứu lịch sử nghệ thuật và phong trào xã hội của nhiều trường đại học, trở thành sự kiện đơn lẻ có quy mô lớn nhất trong tư liệu nghệ thuật chính trị Đài Loan.
-
-**Sự cố Nhà ga Đài Bắc năm 2008** là một nút thắt khác ảnh hưởng đến hướng đi của chính sách: các vụ tấn công Graffiti quy mô lớn vào các cơ sở xung quanh nhà ga Đài Bắc đã dẫn đến các đợt truy quét tập trung của Bộ Giao thông và cảnh sát đối với cộng đồng Graffiti ngầm, đồng thời cũng gián tiếp thúc đẩy giới nghệ thuật đẩy nhanh thảo luận về việc thiết lập không gian sáng tạo hợp pháp. [^5]
-
-## Đặc sắc bản địa của thẩm mỹ đường phố Đài Loan
-
-So với nghệ thuật đường phố Âu Mỹ vốn nhấn mạnh tinh thần nổi loạn mang tính đối kháng, Đài Loan đã phát triển một nền thẩm mỹ đường phố mang tính bao hàm, với đặc trưng nổi bật là việc vận dụng các yếu tố văn hóa bản địa. Những đường nét của cột rồng trong đền miếu, hoa văn hình học của gạch bông, đồ án truyền thống của người dân tộc thiểu số, hay hệ màu sắc của áo xanh người Khách Gia (Hakka) đều được tái diễn giải trong ngữ cảnh nghệ thuật đường phố đương đại, tạo nên một ngôn ngữ thị giác kết nối giữa cũ và mới.
-
-Cơ chế tham gia cộng đồng cũng là một đặc điểm của mô hình Đài Loan. Nhiều dự án nghệ thuật đường phố kết hợp với cư dân để cùng lên ý tưởng về chủ đề, nghệ sĩ chịu trách nhiệm thực hiện phần thị giác, và tác phẩm cuối cùng vừa mang giá trị nghệ thuật vừa mang ký ức cộng đồng. Mô hình cùng tạo tác này khiến các tác phẩm khó bị xóa bỏ một cách tùy tiện, đồng thời làm sâu sắc thêm mối liên kết giữa nghệ thuật đường phố và tình cảm địa phương.
-
-Từ sau thập niên 2010, các vấn đề môi trường đã chiếm một vị trí đáng kể trong nghệ thuật đường phố Đài Loan. Rác thải đại dương, ô nhiễm không khí, bảo tồn sinh thái được thể hiện qua hình ảnh thị giác tại các góc phố; cụm kiến trúc màu sắc tại cảng cá Chính Bân (Zhengbin) ở Cơ Long là một ví dụ điển hình cho xu hướng kết hợp giữa hồi sinh du lịch và truyền tải ý thức môi trường. [^3]
-
-## Bối cảnh đương đại và thách thức
-
-Sự phổ biến của các nền tảng mạng xã hội như Instagram đã thay đổi căn bản logic lan truyền của nghệ thuật đường phố. Một tác phẩm được thiết kế tốt có thể được chia sẻ rộng rãi trong vài giờ, tiếp cận khán giả tiềm năng hiệu quả hơn bất kỳ quảng cáo nào; ngược lại, logic "điểm check-in" cũng thúc đẩy sự đồng nhất hóa về phong cách thị giác, khiến một số nghệ sĩ cho rằng áp lực này làm suy yếu động lực sáng tạo nguyên bản.
-
-Áp lực thương mại hóa là một vấn đề lâu dài khác. Khi nghệ thuật đường phố trở thành điểm bán du lịch, mô hình sao chép "Làng vẽ tranh" ở một số khu vực đã trở nên hình thức và mất đi bối cảnh địa phương. Làm thế nào để vừa quảng bá phổ biến vừa duy trì được chiều sâu sáng tạo là bài toán mà cộng đồng nghệ thuật đường phố Đài Loan vẫn đang tìm lời giải.
-
-Công nghệ kỹ thuật số cũng đang mở ra những khả năng mới. Từ trình chiếu động trên tường các tòa nhà, tranh vẽ tương tác kết hợp chức năng AR trên điện thoại, đến việc in kỹ thuật số thay thế cho phun sơn thủ công, định nghĩa và phạm vi của nghệ thuật đường phố đang không ngừng mở rộng, đồng thời đưa thêm nhiều người sáng tạo không có nền tảng chuyên nghiệp bước vào lĩnh vực này.
-
-**Pow! Wow! Taiwan**, được tổ chức từ năm 2016, là lễ hội nghệ thuật đường phố quốc tế quy mô lớn nhất Đài Loan. Trong thời gian lễ hội, các nghệ sĩ đường phố đến từ Hawaii, châu Á và châu Âu được mời để hoàn thành các bức bích họa khổ lớn một cách hợp pháp tại các thành phố như Đài Bắc, Đài Trung, giúp kết nối các nhà sáng tạo bản địa với bối cảnh quốc tế, đồng thời cung cấp một ngữ cảnh giám tuyển tiêu chuẩn cao cho nghệ thuật đường phố bên cạnh các chủ đề du lịch. [^6]
+Lễ hội nghệ thuật Pow! Wow! có nguồn gốc từ Hawaii đã từng đến Đài Loan. Khi lần đầu tiên tổ chức tại Tainan vào tháng 11 năm 2015, năm nghệ sĩ Đài Loan và năm nghệ sĩ nước ngoài đã cùng vẽ tranh tại Khu sáng tạo văn hóa Tainan, đường Hải An và các địa điểm khác. Trước đó, chuyến lưu diễn này đã đi qua Tokyo, Đài Bắc và Đài Trung. [^12]
 
 ## Tài liệu tham khảo
 
-[^1]: [Làng Rainbow — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BD%A9%E8%99%B9%E7%9C%B7%E6%9D%91) — Lịch sử Làng Rainbow tại quận Nam Đôn, Đài Trung, quá trình vẽ tranh của Hoàng Vĩnh Phúc và ghi chép phong trào bảo tồn.
+[^1]: [Tại những góc phố, mở ra một cánh cửa cho Graffiti — Chuyên mục của Trịnh Chí Khải trên Digital Age](https://www.bnext.com.tw/article/39693/BN-2016-05-25-160625-178) — Danh sách Lữ Học Uyên và các nghệ sĩ Graffiti đời đầu tại Đài Loan, đây là quan điểm cá nhân của tác giả.
 
-[^2]: [Khu Nghệ Thuật Đặc Khu Bố Nhị — Wikipedia](https://zh.wikipedia.org/wiki/%E9%A7%812%E8%97%9D%E8%A1%93%E7%89%B9%E5%8D%80) — Quá trình phát triển và giới thiệu không gian triển lãm của Khu Nghệ Thuật Đặc Khu Bố Nhị tại Cao Hùng.
+[^2]: [Reach's Street Art — Neocha](https://neocha.com/magazine/reachs-street-art/) — Năm bắt đầu của REACH và nhóm SoulSkool.
 
-[^3]: [Cảng Cá Chính Binh — Wikipedia](https://zh.wikipedia.org/wiki/%E6%AD%A3%E6%BF%B1%E6%BC%81%E6%B8%AF) — Kế hoạch hoạt hóa Cảng Cá Chính Binh tại Cơ Long và bối cảnh hình thành cụm kiến trúc màu sắc.
+[^3]: ["Mối quan hệ giữa 'Nghệ thuật Graffiti' và biểu tượng của 'Thế hệ Z' (Phần 1)" — The News Lens](https://www.thenewslens.com/article/151636) — Năm sinh, học vấn và quá trình bắt đầu vẽ Graffiti của Candy Bird.
 
-[^4]: [Bản Đồ Nghệ Thuật Đường Phố Đài Loan — Street Art Taiwan](https://streetarttaiwan.com/) — Ghi chép vị trí các tác phẩm nghệ thuật đường phố tại các thành phố Đài Loan và cơ sở dữ liệu nghệ sĩ.
+[^4]: [Phỏng vấn nghệ sĩ Graffiti Candy Bird — Chuyển tiếp từ Trung tâm Nghệ thuật Tôn Thái (Zontai)](https://www.lianggallery.com/wp-content/uploads/2015/03/CANDY-BIRD_2012.11.pdf) — Địa điểm xuất hiện tác phẩm, hình ảnh nhân vật đầu to đen vàng và chủ đề sáng tác.
 
-[^5]: [Thảo Luận Về Điều Lệ Tự Trị Quản Lý Vẽ Bậy Phun Màu Tại Thành Phố Đài Bắc — Chính Phủ Thành Phố Đài Bắc](https://www.gov.taipei/) — Quá trình chính sách quản lý vẽ bậy phun màu đường phố của Thành phố Đài Bắc.
+[^5]: ["'Sáng tác giống như việc tôi đang bài tiết': Phỏng vấn nghệ sĩ Graffiti Đại Tràng Vương" — The News Lens](https://www.thenewslens.com/article/58101) — Học vấn và hội chứng ruột kích thích của Đại Tràng Vương.
 
-[^6]: [Trang Chủ Pow! Wow! Taiwan](https://powwowtaiwan.com/) — Ghi chép hoạt động các năm của Lễ Hội Nghệ Thuật Đường Phố Quốc Tế Đài Loan.
+[^6]: [8 bức tường Graffiti ven sông tại Đài Bắc đã mở cửa — New Times, 05-09-2019](https://newtalk.tw/news/view/2019-09-05/295072) — Quy mô khu vực Graffiti của Cục Thủy lợi, quy định và căn cứ xử phạt vẽ ngoài khu vực.
+
+[^7]: [Điều 50 Luật Quản lý Chất thải — Cơ sở dữ liệu pháp luật toàn quốc](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050001&flno=50) — Mức phạt hiện hành.
+
+[^8]: [Điều 354 Bộ luật Hình sự — Cơ sở dữ liệu pháp luật toàn quốc](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=354) — Hình phạt cho tội hủy hoại tài sản.
+
+[^9]: ["Ông lão Cầu Vồng Hoàng Vĩnh Phụ qua đời, hưởng thọ 101 tuổi" — Fengmedia, 23-01-2024](https://www.storm.mg/article/4997774) — Năm sinh, quê quán, kinh nghiệm chiến đấu và ngày mất.
+
+[^10]: ['Rainbow Grandpa' Huang dies aged 101 — Taipei Times, 24-01-2024](https://www.taipeitimes.com/News/taiwan/archives/2024/01/24/2003812555) — Khu dân cư Nam Thuận đối mặt với việc dỡ bỏ, bắt đầu vẽ từ năm 2008.
+
+[^11]: [Làng Cầu Vồng — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BD%A9%E8%99%B9%E7%9C%B7%E6%9D%91) — Chiến dịch cứu vãn năm 2010, sự kiện sơn phủ năm 2022 và việc đóng cửa khu vực.
+
+[^12]: [Graffiti artists brighten up Tainan — Taipei Times, 03-12-2015](https://www.taipeitimes.com/News/lang/archives/2015/12/03/2003633867) — Sự kiện Pow! Wow! tại Tainan và các thành phố trong chuyến lưu diễn trước đó.
 
 ## Đọc thêm
 
-- [Nghệ thuật đương đại Đài Loan](/vi/art/contemporary-art) — Sự giao thoa giữa nghệ thuật đường phố và hệ sinh thái nghệ thuật đương đại tại Đài Loan
-- [Âm nhạc điện tử và văn hóa tiệc tùng tại Đài Loan](/vi/music/taiwan-electronic-music-and-party-culture) — Cảnh quan âm nhạc điện tử có cùng nguồn gốc văn hóa phụ với nghệ thuật đường phố
+- [Graffiti đường phố Đài Loan](/vi/art/graffiti-and-street-art-in-taiwan) — Hành trình của Lữ Học Uyên, Đại Tràng Vương, REACH và Candy Bird
+- [Nghệ thuật công cộng Đài Loan](/vi/art/taiwan-public-art) — Một loại hình nghệ thuật không gian công cộng thông qua quy trình thẩm định
+- [Ximending](/vi/geography/ximending) — Công viên chủ đề điện ảnh và bối cảnh Graffiti đường phố
