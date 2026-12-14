@@ -1,9 +1,9 @@
 ---
-title: 'Grafiti callejero en Taiwán: de forajidos nocturnos a luces urbanas de Ximending'
-description: 'En 1989, Lu Xueyuan trazó la primera línea con aerosol en Minsheng East Road, inaugurando la historia subterránea del grafiti en Taiwán. Desde la leyenda urbana de Horumon Baby hasta la crítica social de Candy Bird, este juego de persecución de treinta años con la Oficina de Protección Ambiental está redefiniendo la estética urbana taiwanesa.'
+title: 'Grafiti callejero en Taiwán: de los forajidos nocturnos a la luz urbana de Ximending'
+description: 'En 1989, Lü Hsueh-yuan trazó la primera línea en Min Sheng East Road, iniciando la historia clandestina del grafiti en Taiwán. Desde las leyendas urbanas de Da Chang Wang hasta la crítica social de Candy Bird, este juego de treinta años con la Oficina de Protección Ambiental está redefiniendo la estética urbana de Taiwán.'
 date: 2026-06-01
 category: 'Art'
-tags: ['arte callejero', 'Horumon Baby', 'subcultura', 'espacio urbano']
+tags: ['Arte callejero', 'Da Chang Wang', 'contracultura', 'espacio urbano']
 subcategory: '視覺藝術'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,73 +17,75 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Graffiti_at_Taipei_Cinema_
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/街頭塗鴉.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:7fbe751b3bbd79d7'
-sourceBodyHash: 'sha256:0539eab7900ae6ed'
-translatedAt: '2026-11-18T20:56:47.462416+00:00'
+sourceCommitSha: 'dee2cd3140'
+sourceContentHash: 'sha256:1f8731fe208abaaa'
+sourceBodyHash: 'sha256:ffe347c4dce071ed'
+translatedAt: '2026-12-14T09:24:10+08:00'
 ---
 
-> **Panorama en 30 segundos:**
-> A fines de la década de 1980, las calles de Taiwán comenzaron a mostrar colores no permitidos por la ley. Desde su origen como daño ilegal hasta la coexistencia legal actual en el Taipei Cinema Park de Ximending y en ocho parques ribereños, el grafiti refleja el aflojamiento del poder en la isla. No se trata solo de capas de pintura en aerosol, sino de una lucha prolongada sobre “quién posee el derecho de interpretar la calle”; en ella, “Horumon Baby”, con imágenes feas pero tiernas, logró transformar el arte callejero en una leyenda urbana de sabor marcadamente taiwanés.
+> **Resumen en 30 segundos:**
+> A finales de la década de 1980, comenzaron a aparecer colores no permitidos por la ley en las calles de Taiwán. Desde el vandalismo ilegal inicial hasta la coexistencia actual con zonas legales como el Parque Temático del Cine de Ximending y ocho parques ribereños, el grafiti refleja la relajación del poder en la isla. No es solo una acumulación de pintura en aerosol, sino una lucha prolongada sobre «quién tiene el derecho de interpretar la calle»; en ella, «Da Chang Wang» (大腸王) ha logrado transformar el arte callejero en una leyenda urbana con un fuerte sabor taiwanés mediante imágenes que mezclan lo grotesco con lo adorable.
 
-En 1989, junto a una fábrica militar abandonada en Minsheng East Road, Taipéi, apareció una enorme obra en aerosol de más de 60 metros de largo: fue la primera huella dejada por Lu Xueyuan, considerado el pionero del grafiti en Taiwán [^1]. En ese momento, Taiwán llevaba apenas dos años desde el levantamiento de la ley marcial; la sociedad estaba cargada de inquietud y de tanteos frente al sistema, y el grafiti era, en aquella época, algo puramente fuera de la ley. Más de treinta años después, las mismas latas de aerosol aparecen en listas de invitados para exhibiciones y presentaciones legales: el artista de grafiti “Horumon Baby” pasó de ser un “destructor de bienes públicos” multado por la Oficina de Protección Ambiental a convertirse en un creador representativo de la ciudad.
+En la calle Min Sheng East Road de Taipéi, en 1989, apareció una obra gigante de más de 60 metros junto a una antigua fábrica militar; esta fue la primera huella dejada por el pionero del grafiti taiwanés, Lü Hsueh-yuan (呂學淵) [^1]. En aquel entonces, Taiwán acababa de salir de la ley marcial hacía apenas dos años, y la sociedad estaba llena de agitación y de intentos de poner a prueba el sistema; el grafiti, en esa época, era algo puramente fuera de la ley. Más de treinta años después, las mismas latas de aerosol aparecen en listas de invitación para exhibiciones legales: el artista de grafiti «Da Chang Wang» ha pasado de ser un «vándalo» multado por la Oficina de Protección Ambiental a convertirse en un creador que representa a la ciudad.
 
-### Síndrome del intestino irritable y leyenda urbana: la estética de lo “feo” de Horumon Baby
+### El trastorno intestinal y la leyenda urbana: la estética de lo «feo» de Da Chang Wang
 
-En cajas eléctricas, vallas de construcción o esquinas de callejones de Taipéi, suele verse al “bebé Horumon Baby”, una figura de líneas simples, con flequillo QQ y una sonrisa misteriosa. Este símbolo, considerado una de las cuatro grandes leyendas callejeras de Taipéi, surgió de la transformación humorística que su creador, Horumon Baby (CYH Jason), hizo de su propio “síndrome del intestino irritable” [^9]. Estudió en Estados Unidos en un área vinculada al arte, pero al regresar a Taiwán eligió como escenario la calle, el espacio más “low” [^9].
+En las cajas de transformación eléctrica, vallas de obras o esquinas de callejones de Taipéi, es común ver al «Bebé Da Chang Wang», un personaje de líneas sencillas con un flequillo redondeado y una sonrisa misteriosa. Este símbolo, considerado uno de los cuatro grandes mitos callejeros de Taipéi, proviene de la transformación humorística que el creador Da Chang Wang (CYH Jason) hace de su propio «trastorno intestinal» [^9]. Estudió artes en Estados Unidos, pero al regresar a Taiwán eligió la calle, lo más «low», como su escenario [^9].
 
-📝 Nota curatorial: El éxito de Horumon Baby radica en su rechazo de lo refinado; con una forma blanda, desprolija y auténticamente “taiwanesa”, desmanteló los muros elevados del arte.
+📝 Nota del curador: El éxito de Da Chang Wang reside en su rechazo a lo refinado; utiliza una estética desordenada y auténtica con un «sabor taiwanés» para desmantelar los altos muros del arte.
 
-Horumon Baby declaró con franqueza en una entrevista: “El arte en sí no tiene jerarquías; mientras haya ideas buenas y nuevas, originalidad e imaginación, es una buena obra de arte” [^3]. Busca deliberadamente un equilibrio de “feo pero adorable” (kimokawaii), y transforma imágenes de alimentos locales como los fideos con intestino grueso o el intestino grueso envuelto en intestino delgado en una marca visual que reivindica “#productos locales de Taiwán” [^3]. Esta postura antielitista hizo que sus obras detonaran en Instagram una fiebre ciudadana por “capturar” bebés en la calle.
+En una entrevista, Da Chang Wang afirmó directamente: «El arte no tiene niveles de superioridad o inferioridad; mientras haya buena creatividad, originalidad e imaginación, es buen arte» [^3]. Busca deliberadamente un equilibrio entre lo feo y lo adorable (_kimokawaii_), transformando imágenes de comida local como el _da chang mian xian_ (intestino de cerdo con fideos) o el _da chang bao xiao chang_ (intestino grande envuelto en pequeño) en una marca visual que proclama ser «#ProductoLocalDeTaiwán» [^3]. Esta postura anti-élite ha provocado que sus obras generen una tendencia entre el público en Instagram para «capturar» a los bebés en las calles.
 
-![Primer plano lateral de un artista callejero taiwanés realizando una obra de grafiti con aerosol sobre una pared](/article-images/art/street-graffiti-02-2015.webp)
-_Un artista callejero taiwanés crea con aerosol sobre una pared, en junio de 2015. El juego del gato y el ratón con la Oficina de Protección Ambiental en plena noche es la fuente más central de vitalidad de esta cultura. Photo: streetallnight. [CC BY-SA 2.0 Taiwan via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Streetartintaiwan-01.jpg)._
+![Primer plano lateral de un artista callejero taiwanés realizando un grafiti con aerosol en una pared](/article-images/art/street-graffiti-02-2015.webp)
+_Un artista callejero taiwanés realiza un grafiti en una pared, fotografiado en junio de 2015. El juego del gato y el ratón nocturno con la Oficina de Protección Ambiental es la fuente principal de vitalidad de esta cultura. Photo: streetallnight. [CC BY-SA 2.0 Taiwan via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Streetartintaiwan-01.jpg)._
 
-### Del margen social al cubo blanco: los recorridos de Reach y Candy Bird
+### De los márgenes sociales a la «caja blanca»: las rutas de Reach y Candy Bird
 
-Si Horumon Baby es el humorista de la calle, Reach y Candy Bird representan otros dos extremos del grafiti taiwanés. Reach, que comenzó a acercarse al grafiti en 1995, fue pionero en vincular el grafiti taiwanés con el comercio: combinó sus líneas minimalistas de “mano de gato” con marcas como Nike y G-Shock, demostrando que el grafiti podía pasar de la calle a las galerías y los centros comerciales [^4].
+Si Da Chang Wang es el humorista de la calle, Reach y Candy Bird representan otros dos extremos del grafiti en Taiwán. Reach, que comenzó con el grafiti en 1995, es un pionero en la combinación del grafiti taiwanés con el sector comercial; integró líneas minimalistas de «manos de gato» con marcas como Nike o G-Shock, demostrando que el grafiti puede pasar de la calle a las galerías y centros comerciales [^4].
 
-En contraste, las obras de Candy Bird están cargadas de una densa preocupación social. Desde 2010 utiliza el grafiti para transmitir perspectivas ignoradas por la corriente dominante; pinta en las grietas de los márgenes urbanos con la intención de practicar la resistencia social entre el acero y el cemento [^5].
+Por el contrario, las obras de Candy Bird están cargadas de una pesada preocupación social. Desde 2010, utiliza el grafiti para transmitir perspectivas ignoradas por la corriente principal, pintando en los intersticios de los márgenes urbanos en un intento de practicar la resistencia social entre el hormigón y el acero [^5].
 
-![Muros exteriores de un edificio militar abandonado en Wanhua, Taipéi, cubiertos por una gran extensión de grafiti callejero](/article-images/art/street-graffiti-01-2021.webp)
-_Los muros exteriores del antiguo recinto de suministros militares Yongjin en el distrito de Wanhua, Taipéi, cubiertos de grafiti, abril de 2021. Las grietas de los edificios abandonados son el escenario más típico del grafiti callejero taiwanés. Photo: Lokseng01. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Building_with_graffiti_near_Ximending_01.jpg)._
+![Gran área de grafiti callejero cubriendo la pared exterior de un edificio militar abandonado en Wanhua, Taipéi](/article-images/art/street-graffiti-01-2021.webp)
+_La pared exterior de la antigua estación de suministros militares Yongjin en el distrito de Wanhua, Taipéi, está cubierta de grafitis, fotografiada en abril de 2021. Los intersticios de los edificios abandonados son el escenario más típico del grafiti callejero en Taiwán. Photo: Lokseng01. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Building_with_graffiti_near_Ximending_01.jpg)._
 
-📝 Nota curatorial: En Taiwán, el grafiti no es solo decoración; es un registro de “combate cuerpo a cuerpo” de distintas generaciones frente a la realidad social.
+📝 Nota del curador: El grafiti en Taiwán no es solo decoración; es un registro de la «lucha cuerpo a cuerpo» de diferentes generaciones con la realidad social.
 
-### Multas y zonas legales: coexistencia y forcejeo con el sistema
+### Multas y zonas legales: simbiosis y lucha con el sistema
 
-El grafiti en Taiwán siempre ha permanecido en una zona gris legal. El grafiti no autorizado infringe el artículo 27 de la Ley de Eliminación de Residuos y, según el artículo 50 de la misma ley, puede ser sancionado con multas de entre 1.200 y 6.000 nuevos dólares taiwaneses [^6]. Horumon Baby fue multado con decenas de miles de dólares por la Oficina de Protección Ambiental debido a obras aparecidas en zonas no habilitadas.
+El grafiti en Taiwán siempre ha estado en una zona gris legal. El grafiti no autorizado infringe el artículo 27 de la _Ley de Gestión de Residuos_; las multas actuales bajo el artículo 50 oscilan entre los NT$1,200 y los NT$100,000 [^10]. Da Chang Wang fue multado con decenas de miles de nuevos dólares taiwaneses debido a que sus obras aparecieron en zonas no permitidas.
 
-Para equilibrar el paisaje urbano y el derecho a crear, el Gobierno de la Ciudad de Taipéi abrió actualmente ocho parques ribereños, como Yingfeng, Meiti y Guanshan, como zonas legales para el grafiti [^6]. Además, el “Taipei Cinema Park” de Ximending cuenta con el muro legal de grafiti más grande de Taiwán, cuya superficie es recreada cada año por distintos artistas [^8].
+Para equilibrar la apariencia urbana y el derecho a la creación, el Ayuntamiento de Taipéi ha habilitado ocho parques ribereños (como Yingfeng, Meiti y Guanshan, entre otros) como zonas legales para el grafiti [^6]. Además, el «Parque Temático del Cine de la Ciudad de Taipéi» en Ximending cuenta con el muro de grafiti legal más grande de Taiwán, cuya superficie es renovada cada año por diferentes artistas [^8].
 
-### Un final contradictorio: ¿la ciudad de quién?
+### Un final contradictorio: ¿de quién es la ciudad?
 
-Cuando el grafiti queda domesticado dentro de zonas legales, ¿conserva todavía su alma rebelde original? Este es el mayor desafío que enfrenta el arte callejero taiwanés. El grafiti actual en Taiwán se encuentra en una intersección contradictoria: por un lado, los artistas reciben el favor de marcas internacionales y las invitaciones del gobierno; por otro, el aerosol “ilegal” que juega al gato y al ratón con la Oficina de Protección Ambiental en plena noche sigue siendo la fuente más central de vitalidad de esta cultura.
+Cuando el grafiti se confina en zonas legales, ¿conserva aún su alma rebelde original? Este es el mayor desafío que enfrenta el arte callejero en Taiwán. El grafiti taiwanés actual se encuentra en un punto de intersección contradictorio: por un lado, los artistas reciben el interés de marcas internacionales y las invitaciones del gobierno; por otro, el aerosol «ilegal» que juega al gato y al ratón con la Oficina de Protección Ambiental durante la noche sigue siendo la fuente de vitalidad más esencial de esta cultura.
 
-📝 Nota curatorial: El mejor grafiti siempre aparece donde menos debería aparecer; es una recuperación momentánea de la soberanía sobre el espacio.
+📝 Nota del curador: El mejor grafiti siempre aparece donde menos debería estar; es una recuperación momentánea de la soberanía sobre el espacio.
 
-Desde aquel muro de Minsheng East Road en 1989 hasta hoy, el grafiti taiwanés pasó de ser una forma de “ruido” a convertirse en parte de la ciudad. Ya no es solo una descarga de ira, sino un espejo que refleja el proceso mediante el cual esta isla oscila y tantea, una y otra vez, entre la ley, la estética y la libertad.
+Desde aquella pared en Min Sheng East Road en 1989 hasta hoy, el grafiti en Taiwán ha pasado de ser un «ruido» a formar parte de la ciudad. Ya no es solo una descarga de ira, sino un espejo que refleja el proceso de oscilación y tanteo de esta isla entre la ley, la estética y la libertad.
 
-## Fuentes de las imágenes
+## Fuentes de imágenes
 
-Este artículo utiliza 3 imágenes con licencia CC, todas almacenadas en `public/article-images/art/` para evitar el hot-linking al servidor de origen:
+Este artículo utiliza 3 imágenes con licencia CC, todas almacenadas en `public/article-images/art/` para evitar la sobrecarga de los servidores de origen:
 
-- [Muro de grafiti del Taipei Cinema Park de Ximending](https://commons.wikimedia.org/wiki/File:Graffiti_at_Taipei_Cinema_Park.jpg) — Photo: Lokseng01, 2021, CC BY-SA 4.0
-- [Grafiti en un edificio militar abandonado de Wanhua](https://commons.wikimedia.org/wiki/File:Building_with_graffiti_near_Ximending_01.jpg) — Photo: Lokseng01, 2021, CC BY-SA 4.0
-- [Artista callejero taiwanés creando en vivo](https://commons.wikimedia.org/wiki/File:Streetartintaiwan-01.jpg) — Photo: streetallnight, 2015, CC BY-SA 2.0 Taiwan
+- [Muro de grafiti del Parque Temático del Cine de Ximending](https://commons.wikimedia.org/wiki/File:Graffiti_at_Taipei_Cinema_Park.jpg) — Photo: Lokseng01, 2021, CC BY-SA 4.0
+- [Grafiti en edificio militar abandonado de Wanhua](https://commons.wikimedia.org/wiki/File:Building_with_graffiti_near_Ximending_01.jpg) — Photo: Lokseng01, 2021, CC BY-SA 4.0
+- [Artista callejero taiwanés creando en el lugar](https://commons.wikimedia.org/wiki/File:Streetartintaiwan-01.jpg) — Photo: streetallnight, 2015, CC BY-SA 2.0 Taiwan
 
 ## Referencias
 
-[^1]: [Artistas del graffiti taiwaneses Reach y Blake: ¡su contraataque! Desde la calle hacia un estilo de creación diversa](https://www.wowlavie.com/article/ae1902012) — WowLavie (Véase la fuente original enlazada)
+[^1]: [¡El contraataque de los artistas de grafiti Reach y Blake! Del estilo callejero a la creación diversa](https://www.wowlavie.com/article/ae1902012) — WowLavie (Véase la fuente original enlazada)
 
-[^3]: [Entrevista exclusiva al artista del graffiti Rey del Intestino Grueso: el interior del intestino grueso es mierda, el arte también.](https://www.heavenraven.com/2021/02/18/taiwan-graffiti-artist-horumonbaby426-interview/) — Heaven Raven
+[^3]: [Entrevista al artista de grafiti Da Chang Wang: El interior del intestino es excremento, y el arte también.](https://www.heavenraven.com/2021/02/18/taiwan-graffiti-artist-horumonbaby426-interview/) — Heaven Raven
 
-[^4]: [¿Está mal que la cultura callejera vaya hacia lo comercial? Reach, pionero del graffiti taiwanés](https://www.beautimode.com/article/content/86906/) — BeautyMode
+[^4]: [¿Se equivoca la cultura callejera al volverse comercial? Reach, pionero del grafiti en Taiwán](https://www.beautimode.com/article/content/86906/) — BeautyMode
 
-[^5]: [Pájaro Dulce Candy Bird](https://tcaaarchive.org/Artist/Detail/69b3c7a50e2b30c545ccc22b) — Base de datos de arte contemporáneo de Taiwán
+[^5]: [Candy Bird](https://tcaaarchive.org/Artist/Detail/69b3c7a50e2b30c545ccc22b) — Base de Datos de Arte Contemporáneo de Taiwán
 
-[^6]: [¡Multa de hasta NT$6,000 por graffiti ilegal! Lista de 14 muros legales para graffiti en Taipéi](https://newtalk.tw/news/view/2019-11-27/332344) — Departamento de Protección Ambiental del Gobierno de la Ciudad de Taipéi
+[^6]: [¡Multas de hasta 6,000 NT$ por grafiti descontrolado! Lista de las 14 zonas legales de grafitis en Taipéi](https://newtalk.tw/news/view/2019-11-27/332344) — Oficina de Protección Ambiental del Ayuntamiento de Taipéi
 
-[^8]: [Fusión de patrimonio histórico y arte posmoderno: «Arte y juego sin fin» te lleva a recorrer el parque temático de cine de la ciudad de Taipéi](https://www.tpedoit.gov.taipei/ct.asp?xItem=238721969&ctNode=13246&mp=112001) — Oficina de Turismo y Comunicación del Gobierno de la Ciudad de Taipéi
+[^8]: [La fusión entre monumentos históricos y arte postmoderno: "Arte sin fin" te lleva a recorrer el Parque Temático del Cine de la Ciudad de Taipéi](https://www.tpedoit.gov.taipei/ct.asp?xItem=238721969&ctNode=13246&mp=112001) — Dirección de Turismo y Comunicación del Ayuntamiento de Taipéi
 
-[^9]: [Sacando el fuerte sabor taiwanés de los pliegues, el amigo artista de Hatsumimi: Rey del Intestino Grueso](https://hatsumimi-mag.com/2021/08/05/friendoftheartist011/) — Hatsumimi (Véase la fuente original enlazada)
+[^10]: [Artículo 50 de la Ley de Gestión de Residuos — Base de Datos de Regulaciones Nacionales](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0050001&flno=50) — Monto de multa actual.
+
+[^9]: [Extrayendo el intenso sabor taiwanés de los pliegues: El amigo artista de Hatsumimi — Da Chang Wang](https://hatsumimi-mag.com/2021/08/05/friendoftheartist011/) — Hatsumimi (Véase la fuente original enlazada)
