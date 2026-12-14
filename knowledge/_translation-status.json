@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T06:36:16+08:00",
-    "zhCommitHead": "5b66424b0c",
+    "lastUpdated": "2026-12-15T06:43:06+08:00",
+    "zhCommitHead": "6a58dc936c",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1249,
-        "stale": 18,
+        "fresh": 1250,
+        "stale": 17,
         "metadata_stale": 8,
         "missing": 36,
         "orphan": 0
@@ -154953,20 +154953,18 @@
         "ru": {
           "path": "ru/People/chi-po-lin.md",
           "translatedFrom": "People/齊柏林.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:efe5b480b7638fd0",
-          "sourceBodyHash": "sha256:5b8e0366beca56d2",
-          "translatedAt": "2026-11-04T11:32:36.131295+00:00",
+          "sourceCommitSha": "d399baf40f",
+          "sourceContentHash": "sha256:1341b7115d5589e3",
+          "sourceBodyHash": "sha256:bd0e132f8badc4aa",
+          "translatedAt": "2026-12-14T22:38:44.388097+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 105698,
+          "bytes": 105818,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/chi-po-lin.md",
@@ -254890,8 +254888,8 @@
           "sourceContentHash": "sha256:b2e708e39372a379",
           "sourceBodyHash": "sha256:ec0cbe545a2c1fae",
           "translatedAt": "2026-12-14T20:47:11.452458+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f12ffba8",
+          "translationLastModified": "2026-12-15T06:36:16+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 73739,

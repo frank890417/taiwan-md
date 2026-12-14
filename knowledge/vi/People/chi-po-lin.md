@@ -39,10 +39,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/齊柏林.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:efe5b480b7638fd0'
-sourceBodyHash: 'sha256:5b8e0366beca56d2'
-translatedAt: '2026-11-04T09:19:36.694936+00:00'
+sourceCommitSha: 'd399baf40f'
+sourceContentHash: 'sha256:1341b7115d5589e3'
+sourceBodyHash: 'sha256:bd0e132f8badc4aa'
+translatedAt: '2026-12-14T22:18:44.711020+00:00'
 ---
 
 # Tề Bách Lâm: Từ công chức chụp ảnh từ trên cao cho đường quốc lộ, thế chấp nhà để thực hiện 《Nhìn thấy Đài Loan》
@@ -205,22 +205,23 @@ Danh sách của Hành chính viện và vụ kiện của Á-ní
 Nguồn: Hành chính viện, Tòa án Hành chính Tối cao, Trung tâm Thông tin Môi trường, New Times
 ```
 
-## Từ trực thăng thuê từ Cục Công trình Quốc gia đến vệ tinh cách xa 561 km
+## Từ việc thuê trực thăng của Cục Công trình Quốc gia đến vệ tinh cách xa 561 km
 
-Vào lúc 2 giờ 44 phút sáng giờ Đài Loan ngày 29 tháng 11 năm 2025, tên lửa Falcon 9 của SpaceX đã rời bệ phóng từ Căn cứ Không quân Vandenberg tại California, Hoa Kỳ, đưa vệ tinh đầu tiên thuộc chương trình vệ tinh thứ tám của [Trung tâm Vũ trụ Quốc gia](/vi/technology/tasa-taiwan-space-agency) lên quỹ đạo đồng bộ mặt trời ở độ cao 561 km so với mặt đất[^39][^40]. Vệ tinh này được đặt tên là "Zeppelin". Tổng thống Lại Thanh Đức (Lai Ching-te) cho biết, việc đặt tên này nhằm "hy vọng tinh thần của đạo diễn Zeppelin có thể vươn xa tới không gian, tiếp tục canh giữ Đài Loan và quan sát thế giới"[^41].
+Vào lúc 2 giờ 44 phút sáng giờ Đài Loan ngày 29 tháng 11 năm 2025, tên lửa Falcon 9 của SpaceX đã rời bệ phóng từ Căn cứ Không quân Vandenberg tại California, Hoa Kỳ, đưa vệ tinh đầu tiên của chương trình vệ tinh vệ tinh thứ 8 thuộc [Trung tâm Vũ trụ Quốc gia](/vi/technology/tasa-taiwan-space-agency) lên quỹ đạo đồng bộ mặt trời ở độ cao 561 km so với mặt đất[^39][^40]. Vệ tinh này được đặt tên là "Zeppelin". Tổng thống Lại Thanh Đức (Lai Ching-te) cho biết, việc đặt tên này mang theo "hy vọng tinh thần của đạo diễn Zeppelin có thể vươn xa tới không gian, tiếp tục canh giữ Đài Loan và quan sát thế giới"[^41].
 
-Hơn ba mươi năm trước, Cục Công trình Quốc gia bắt đầu thuê trực thăng cho một nhân viên trẻ vốn phụ trách mảng thu mua, để anh có thể chụp ảnh công trình các tuyến quốc lộ từ trên không; cục trưởng khi đó muốn anh tập trung làm điều mình yêu thích. Điều anh yêu thích sau này đã đưa anh bay khắp bầu trời Đài Loan, quay nên một bộ phim đạt doanh thu phòng vé hơn NT$200 triệu trên toàn đảo[^1][^2][^10], cùng với những người đồng hành như phi công lái trực thăng, trợ lý đi theo hỗ trợ, và cả nghệ sĩ Ngô Niệm Chân (Wu Nien-jen) đã lồng tiếng mà không nhận thù lao[^7]. Vào ngày vệ tinh phóng lên không trung, con trai ông là Tề Đình Hoàn (Chih Ting-huan) — người năm xưa từng để lại mẩu giấy hỏi về học phí trên bàn làm việc của cha — đã chia sẻ trong một đoạn video rằng: Cha luôn hy vọng những gì ông nhìn thấy cũng sẽ được mọi người cùng nhìn thấy, dùng sức mạnh của sự "nhìn thấy" để kiến tạo và thay đổi[^39].
+Hơn ba mươi năm trước, Cục Công trình Quốc gia đã bắt đầu thuê trực thăng cho một nhân viên trẻ vốn dĩ chỉ làm nhiệm vụ thu mua, để anh có thể chụp ảnh công trình các tuyến quốc lộ từ trên không; cục trưởng khi đó muốn anh hãy tập trung vào điều mình yêu thích. Điều mà anh yêu thích sau này đã đưa anh bay khắp bầu trời Đài Loan, quay nên một bộ phim đạt doanh thu phòng vé hơn NT$200 triệu trên toàn đảo[^1][^2][^10], cùng với những người đồng hành như phi công lái trực thăng, trợ lý đi theo hỗ trợ, và cả nghệ sĩ Ngô Niệm Chân (Wu Nien-jen) đã lồng tiếng mà không lấy thù lao[^7]. Vào ngày vệ tinh phóng lên không trung, Tề Đình Hoàn (Chih Ting-huan) — người con trai năm xưa từng để lại mẩu giấy hỏi về học phí trên bàn làm việc của cha — đã chia sẻ trong một đoạn video rằng: Cha luôn hy vọng những gì ông nhìn thấy cũng sẽ được tất cả mọi người nhìn thấy, dùng sức mạnh của sự "nhìn thấy" để kiến tạo và thay đổi[^39].
 
-Sinh thời, Tề Bách Lâm (Chih Pei-lin) thường nói rằng nhiếp ảnh trên không không phải là việc một người có thể hoàn thành[^26]. Hành trình từ "nhìn thấy" đến "thay đổi" cũng tương tự như vậy. Bản thân ông cũng đã góp một phần sức lực khi ký tên vào bản kiến nghị hủy bỏ việc gia hạn quyền khai thác, và gửi những bức ảnh chụp từ trên không cho các nhóm môi trường[^11]. Tính đến năm 2017, bà Điền Xuân Trù (Tian Chun-chou) đã đấu tranh với Á-ní (Asia Cement) suốt hai mươi năm để "đòi lại đất của tôi"; bốn thành viên trong bộ lạc sống cạnh khu mỏ đã kiện vụ gia hạn này lên tận Tòa án Hành chính Tối cao[^32][^33]. Sức mạnh của sự "nhìn thấy" mà Tề Đình Hoàn nhắc đến, cần phải được một nhóm người như vậy tiếp nhận thì mới có thể trở thành sự thay đổi.
+Khi còn sống, Tề Bách Lâm (Chih Pei-lin) thường nói rằng nhiếp ảnh trên không không phải là việc một người có thể hoàn thành[^26]. Hành trình từ "nhìn thấy" đến "thay đổi" cũng tương tự như vậy. Bản thân ông cũng đã góp một phần sức lực khi ký tên vào bản kiến nghị hủy bỏ việc gia hạn quyền khai thác và gửi các bức ảnh chụp từ trên không cho các nhóm môi trường[^11]. Tính đến năm 2017, bà Điền Xuân Trù (Tian Chun-chou) đã đấu tranh với Á-ní suốt 20 năm để "trả lại đất cho tôi"; bốn người dân tộc thiểu số sống cạnh khu mỏ đã kiện vụ gia hạn này lên tận Tòa án Hành chính Tối cao[^32][^33]. Sức mạnh của sự "nhìn thấy" mà Tề Đình Hoàn nhắc đến, cần phải được một nhóm người như vậy tiếp nhận thì mới có thể trở thành sự thay đổi.
 
 **Đọc thêm**:
 
-- [Sự kiện mỏ Tân Thành Sơn của Á-ní](/vi/history/asia-cement-xincheng-mine) — Nội dung phán quyết, lý do tại sao quyền khai thác khoáng sản vẫn được coi là tồn tại sau phán quyết, và những vấn đề mà bộ lạc vẫn đang truy vấn khi thực hiện đánh giá tác động môi trường bổ sung vào năm 2026.
-- [Lịch sử phong trào môi trường Đài Loan](/vi/nature/taiwan-environmental-movement-history) — Trước khi phim 《Nhìn thấy Đài Loan》 công chiếu, các cuộc đấu tranh vì môi trường tại Đài Loan đã đi được một chặng đường dài, bài viết này sẽ xâu chuỗi dòng lịch sử đó.
-- [Vách đá Qingshui](/vi/geography/qingshui-cliff) — Bờ biển mà Tề Bách Lâm đã đến khảo sát thực địa vào tháng 5 năm 2017 để quay cảnh cá voi và cá heo; khu mỏ Thái Lỗ Các (Taroko) nằm gần đó trên đường về.
-- [Trung tâm Vũ trụ Quốc gia](/vi/technology/tasa-taiwan-space-agency) — Dự án đứng sau vệ tinh "Zeppelin" thuộc chương trình vệ tinh thứ tám, và cách Đài Loan từng bước tự chế tạo vệ tinh của riêng mình.
-- [Hầu Hiếu Hiền (Hou Hsiao-hsien)](/vi/people/hou-hsiao-hsien) — Đạo diễn đại diện của Làn sóng mới điện ảnh Đài Loan, người đã đồng ý làm giám chế danh dự cho 《Nhìn thấy Đài Loan》 chỉ sau khi xem sáu phút bản dựng thô.
-- [Đường cao tốc](/vi/lifestyle/national-highway-system) — Từ đường cao tốc Mạch Soái năm 1964 phát triển thành mạng lưới quốc lộ như ngày nay, những gì Tề Bách Lâm chụp tại Cục Công trình Quốc gia chính là quá trình xây dựng hệ thống mạng lưới này.
+- [Nhìn thấy Đài Loan](/vi/culture/beyond-beauty-taiwan-from-above) — Bản thân bộ phim tài liệu năm 2013 này: Quá trình sản xuất, doanh thu phòng vé, tiểu ban chuyên án của Hành chính viện và những dư âm sau mười năm.
+- [Sự kiện mỏ Tân Thành Sơn của Á-ní](/vi/history/asia-cement-xincheng-mine) — Cách viết bản án, tại sao quyền khai thác mỏ vẫn được coi là tiếp tục tồn tại sau phán quyết, và những vấn đề mà các bộ lạc vẫn đang truy vấn khi thực hiện đánh giá tác động môi trường bổ sung vào năm 2026.
+- [Lịch sử phong trào môi trường Đài Loan](/vi/nature/taiwan-environmental-movement-history) — Trước khi 《Nhìn thấy Đài Loan》 công chiếu, các cuộc đấu tranh môi trường tại Đài Loan đã đi được một chặng đường dài; bài viết này sẽ xâu chuỗi dòng lịch sử đó.
+- [Vách đá Thanh Thủy](/vi/geography/qingshui-cliff) — Bờ biển nơi Tề Bách Lâm đến khảo sát địa điểm vào tháng 5 năm 2017 để quay cảnh cá voi và cá heo; khu mỏ Thái Lỗ Các nằm gần đó trên đường về.
+- [Trung tâm Vũ trụ Quốc gia](/vi/technology/tasa-taiwan-space-agency) — Dự án đứng sau vệ tinh "Zeppelin" thuộc chương trình vệ tinh thứ 8, và cách Đài Loan từng bước tự chế tạo vệ tinh của riêng mình.
+- [Hầu Hiếu Hiền (Hou Hsiao-hsien)](/vi/people/hou-hsiao-hsien) — Đạo diễn tiêu biểu của Làn sóng mới điện ảnh Đài Loan, người đã đồng ý làm giám chế danh dự cho 《Nhìn thấy Đài Loan》 chỉ sau khi xem sáu phút bản dựng thô.
+- [Đường cao tốc](/vi/lifestyle/national-highway-system) — Từ đường Mạch Soái năm 1964 phát triển thành mạng lưới quốc lộ như ngày nay; những gì Tề Bách Lâm chụp tại Cục Công trình Quốc gia chính là quá trình xây dựng mạng lưới giao thông này.
 
 ## Nguồn ảnh
 
