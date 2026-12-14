@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T11:48:53+08:00",
-    "zhCommitHead": "79ea4004cc",
+    "lastUpdated": "2026-12-14T12:03:21+08:00",
+    "zhCommitHead": "43ca764499",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -92,26 +92,26 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1224,
+        "fresh": 1225,
         "stale": 27,
         "metadata_stale": 9,
-        "missing": 51,
+        "missing": 50,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1228,
+        "fresh": 1229,
         "stale": 25,
         "metadata_stale": 8,
-        "missing": 50,
+        "missing": 49,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1177,
+        "fresh": 1178,
         "stale": 44,
         "metadata_stale": 41,
-        "missing": 49,
+        "missing": 48,
         "orphan": 0
       }
     },
@@ -168061,7 +168061,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/iso-eikichi.md",
+          "translatedFrom": "People/磯永吉.md",
+          "sourceCommitSha": "e6ae5b9522",
+          "sourceContentHash": "sha256:8c00eacb849372f3",
+          "sourceBodyHash": "sha256:126459aa5d12ee63",
+          "translatedAt": "2026-12-14T09:24:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 44866,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/iso-eikichi.md",
@@ -168080,7 +168093,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/iso-eikichi.md",
+          "translatedFrom": "People/磯永吉.md",
+          "sourceCommitSha": "e6ae5b9522",
+          "sourceContentHash": "sha256:8c00eacb849372f3",
+          "sourceBodyHash": "sha256:126459aa5d12ee63",
+          "translatedAt": "2026-12-14T09:24:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 33061,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -195704,8 +195730,8 @@
           "sourceContentHash": "sha256:c4fdaa2d18f3ff36",
           "sourceBodyHash": "sha256:07db5244dc971700",
           "translatedAt": "2026-12-14T09:24:38+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "43ca7644",
+          "translationLastModified": "2026-12-14T11:48:53+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 34753,
@@ -195985,8 +196011,8 @@
           "sourceContentHash": "sha256:a69c852978403b55",
           "sourceBodyHash": "sha256:a00b9304ffb72c61",
           "translatedAt": "2026-12-14T09:24:38+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "43ca7644",
+          "translationLastModified": "2026-12-14T11:48:53+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 33158,
@@ -205749,8 +205775,8 @@
           "sourceContentHash": "sha256:896a168b0b2dcfbb",
           "sourceBodyHash": "sha256:abedc638d5689039",
           "translatedAt": "2026-12-14T09:24:38+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "43ca7644",
+          "translationLastModified": "2026-12-14T11:48:53+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 33622,
@@ -239410,7 +239436,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Culture/beyond-beauty-taiwan-from-above.md",
+          "translatedFrom": "Culture/看見台灣.md",
+          "sourceCommitSha": "de81defaa6",
+          "sourceContentHash": "sha256:9ed6ed34f4d7bfc1",
+          "sourceBodyHash": "sha256:4028020233d16c36",
+          "translatedAt": "2026-12-14T09:24:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 46417,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
