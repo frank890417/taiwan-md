@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T16:47:03+08:00",
-    "zhCommitHead": "8bff01e83a",
+    "lastUpdated": "2026-12-14T17:01:30+08:00",
+    "zhCommitHead": "6e363dda64",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -36,18 +36,18 @@
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1236,
+        "fresh": 1237,
         "stale": 22,
         "metadata_stale": 11,
-        "missing": 42,
+        "missing": 41,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1235,
+        "fresh": 1236,
         "stale": 25,
         "metadata_stale": 10,
-        "missing": 41,
+        "missing": 40,
         "orphan": 0
       },
       "fr": {
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1232,
+        "fresh": 1233,
         "stale": 21,
         "metadata_stale": 14,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       },
       "pt": {
@@ -37158,8 +37158,8 @@
           "sourceContentHash": "sha256:118ecb4a3e16ef86",
           "sourceBodyHash": "sha256:f60423948d02378a",
           "translatedAt": "2026-12-14T09:24:10+08:00",
-          "translationLastCommit": "6ba8585f",
-          "translationLastModified": "2026-11-19T05:15:34+08:00",
+          "translationLastCommit": "6e363dda",
+          "translationLastModified": "2026-12-14T16:47:03+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 7153,
@@ -43517,8 +43517,8 @@
           "sourceContentHash": "sha256:1f8731fe208abaaa",
           "sourceBodyHash": "sha256:ffe347c4dce071ed",
           "translatedAt": "2026-12-14T09:24:10+08:00",
-          "translationLastCommit": "6ba8585f",
-          "translationLastModified": "2026-11-19T05:15:34+08:00",
+          "translationLastCommit": "6e363dda",
+          "translationLastModified": "2026-12-14T16:47:03+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 10627,
@@ -207132,8 +207132,8 @@
           "sourceContentHash": "sha256:db79400482211c72",
           "sourceBodyHash": "sha256:c96fb5d59893732e",
           "translatedAt": "2026-12-14T09:24:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6e363dda",
+          "translationLastModified": "2026-12-14T16:47:03+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 40403,
@@ -240021,8 +240021,8 @@
           "sourceContentHash": "sha256:5867a6777eac5ba6",
           "sourceBodyHash": "sha256:0ba43d232ca8dafd",
           "translatedAt": "2026-12-14T09:24:10+08:00",
-          "translationLastCommit": "1ad042b1",
-          "translationLastModified": "2026-11-19T11:49:20+08:00",
+          "translationLastCommit": "6e363dda",
+          "translationLastModified": "2026-12-14T16:47:03+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 8602,
@@ -250758,10 +250758,36 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Culture/puyuma.md",
+          "translatedFrom": "Culture/卑南.md",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:cd04e03c4e4b8491",
+          "sourceBodyHash": "sha256:c390bb2758a96ae5",
+          "translatedAt": "2026-12-14T09:24:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 43735,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Culture/puyuma.md",
+          "translatedFrom": "Culture/卑南.md",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:cd04e03c4e4b8491",
+          "sourceBodyHash": "sha256:c390bb2758a96ae5",
+          "translatedAt": "2026-12-14T09:24:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 45863,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -250770,7 +250796,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Culture/puyuma.md",
+          "translatedFrom": "Culture/卑南.md",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:cd04e03c4e4b8491",
+          "sourceBodyHash": "sha256:c390bb2758a96ae5",
+          "translatedAt": "2026-12-14T09:24:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 47059,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
