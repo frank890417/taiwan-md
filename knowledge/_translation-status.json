@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T20:06:38+08:00",
-    "zhCommitHead": "1623e7beed",
+    "lastUpdated": "2026-12-14T20:12:24+08:00",
+    "zhCommitHead": "9ff6f5251c",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1243,
+        "fresh": 1244,
         "stale": 19,
         "metadata_stale": 9,
-        "missing": 40,
+        "missing": 39,
         "orphan": 0
       },
       "hi": {
@@ -205778,11 +205778,11 @@
           "sourceContentHash": "sha256:1d845e1ea7b3dab8",
           "sourceBodyHash": "sha256:ebf68b03d110c8f2",
           "translatedAt": "2026-12-14T10:35:23.122622+00:00",
-          "translationLastCommit": "3deeae4e",
-          "translationLastModified": "2026-12-14T04:59:36+08:00",
+          "translationLastCommit": "9ff6f525",
+          "translationLastModified": "2026-12-14T20:06:38+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 37926,
+          "bytes": 37928,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -239463,8 +239463,8 @@
           "sourceContentHash": "sha256:8393cb8a0e436635",
           "sourceBodyHash": "sha256:0f05546e222be139",
           "translatedAt": "2026-12-14T09:24:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9ff6f525",
+          "translationLastModified": "2026-12-14T20:06:38+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 40381,
@@ -239498,7 +239498,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/ancestral-spirits.md",
+          "translatedFrom": "Culture/祖靈.md",
+          "sourceCommitSha": "2458b9d641",
+          "sourceContentHash": "sha256:8393cb8a0e436635",
+          "sourceBodyHash": "sha256:0f05546e222be139",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 40319,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
