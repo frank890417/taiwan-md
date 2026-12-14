@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T02:55:33+08:00",
-    "zhCommitHead": "abdc3b03a2",
+    "lastUpdated": "2026-12-15T03:07:22+08:00",
+    "zhCommitHead": "684fa04df5",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1236,
+        "fresh": 1237,
         "stale": 25,
         "metadata_stale": 6,
-        "missing": 44,
+        "missing": 43,
         "orphan": 0
       },
       "id": {
@@ -76,18 +76,18 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1250,
+        "fresh": 1251,
         "stale": 18,
         "metadata_stale": 9,
-        "missing": 34,
+        "missing": 33,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1227,
+        "fresh": 1228,
         "stale": 30,
         "metadata_stale": 13,
-        "missing": 41,
+        "missing": 40,
         "orphan": 0
       },
       "ar": {
@@ -195527,10 +195527,36 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/erlin-incident.md",
+          "translatedFrom": "History/二林事件.md",
+          "sourceCommitSha": "4674dc644d",
+          "sourceContentHash": "sha256:1300273702db0652",
+          "sourceBodyHash": "sha256:242bdd18cceb41e6",
+          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 37249,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/erlin-incident.md",
+          "translatedFrom": "History/二林事件.md",
+          "sourceCommitSha": "4674dc644d",
+          "sourceContentHash": "sha256:1300273702db0652",
+          "sourceBodyHash": "sha256:242bdd18cceb41e6",
+          "translatedAt": "2026-12-14T09:24:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 72415,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -197301,7 +197327,20 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/qing-indigenous-boundary.md",
+          "translatedFrom": "History/番界與原住民.md",
+          "sourceCommitSha": "fd63d7b34d",
+          "sourceContentHash": "sha256:d152870df30cd404",
+          "sourceBodyHash": "sha256:0180ee7f0c9030c7",
+          "translatedAt": "2026-12-14T09:24:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 46433,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -200164,8 +200203,8 @@
           "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
           "sourceBodyHash": "sha256:e95d7b03d39bd617",
           "translatedAt": "2026-12-14T09:24:32+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "684fa04d",
+          "translationLastModified": "2026-12-15T02:55:33+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 56892,
