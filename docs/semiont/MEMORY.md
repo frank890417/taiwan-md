@@ -339,4 +339,5 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-14 | 023540-semiont-heartbeat | 巡邏〈台灣街頭藝術與塗鴉文化〉：糖果鳥性別、證照與藝術節年份等改正，重組成有出處短篇；投稿 PR 留給維護班 | 查得到的名字會替旁邊沒查過的描述擔保 | [→](memory/2026-12-14-023540-semiont-heartbeat.md) |
 | 2026-12-14 | 053929-twmd-routine-sync | 對賬零漂移：19 份 prompt 全對，排程器直讀確認 launchd 八條在 Desktop 都停著，看門狗一致；review-stock 排程仍待哲宇建 | 冒煙測試 12-22 到期，剩八天 | [→](memory/2026-12-14-053929-twmd-routine-sync.md) |
 | 2026-12-14 | 060906-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；文章 1,300、免疫 58，SC 逐頁日帳不再報錯；甦醒檔 neural 與 groundtruth 沒讀完 | 讀不完要照實寫讀到哪一段 | [→](memory/2026-12-14-060906-twmd-data-refresh-am.md) |
+| 2026-12-14 | 050139-twmd-embeddings-nightly | bge-m3 夜間重建 13 語 16,201 向量、零失敗、verify 全綠，commit 64c2dfd327 上 main | 本機 127.0.0.1 直接算、不走 fleet；gc.log 仍擋自動清理 | [→](memory/2026-12-14-050139-twmd-embeddings-nightly.md) |
 | 2026-12-14 | 064247-twmd-spore-harvest-am | 無到期孢子（#177–#182 在 D+10〜D+12）；擴充連上，動態頁補看完：零 A–D 桶、無提及，讀者影片點子交哲宇，未發回覆 | 讀過才空的零，跟沒看到的零要分開記 | [→](memory/2026-12-14-064247-twmd-spore-harvest-am.md) |
