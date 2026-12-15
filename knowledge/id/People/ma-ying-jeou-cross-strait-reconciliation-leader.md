@@ -35,10 +35,10 @@ imageSource: 'https://www.flickr.com/photos/presidentialoffice/22472046408'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/馬英九.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:0c07b090d737b0e5'
-sourceBodyHash: 'sha256:e2df2e775fda5f60'
-translatedAt: '2026-09-26T20:08:18+08:00'
+sourceCommitSha: 'eade01461d'
+sourceContentHash: 'sha256:8ecc4e36b7e81b96'
+sourceBodyHash: 'sha256:fcd56ff9dd3b6429'
+translatedAt: '2026-12-15T21:39:27.643096+00:00'
 ---
 
 # Ma Ying-jeou: Doktor Hukum Harvard yang Masuk Kantor Chiang Ching-kuo sebagai Penerjemah Bahasa Inggris, Delapan Tahun Menjabat Presiden dengan Citra "Bersih", Meninggalkan Warisan Lintas Selat, Bunga Matahari, dan 22K
@@ -198,13 +198,13 @@ Konteks di balik peristiwa ini adalah tim investigasi tiga orang untuk kasus "di
 
 Berita ini belum berakhir, dan masyarakat Taiwan pun belum mencapai konsensus.
 
-## 80 Detik dan 16 Detik Itu, Pemuda yang Pulang ke Taipei Tahun 1981
+## 80 detik dan 16 detik itu, serta pemuda yang kembali ke Taipei pada tahun 1981
 
-Pada 10 April 2024 di Aula Timur Balai Agung Rakyat Beijing, ia salah ucap "bangsa Tionghoa" menjadi "Republik Tiongkok", dan langsung membetulkannya. Enam belas tahun sebelumnya, dalam pidato pelantikannya sebagai presiden ke-12, ia pernah menulis: "Ying-jeou yakin sepenuhnya bahwa kunci penyelesaian akhir masalah lintas selat bukan terletak pada sengketa kedaulatan, melainkan pada gaya hidup dan nilai-nilai inti."
+Pada 10 April 2024 di aula timur Great Hall of the People di Beijing, saat ia mengucapkan "bangsa Tionghoa", ia salah ucap menjadi "Republik Tiongkok (Taiwan)" dan segera meralatnya. Enam belas tahun yang lalu, dalam pidato pelantikannya sebagai presiden ke-12, ia pernah menulis: "Ying-jeou meyakini bahwa kunci penyelesaian akhir masalah lintas selat bukan terletak pada sengketa kedaulatan, melainkan pada gaya hidup dan nilai-nilai inti."
 
-Pada 22 Mei 2026, dalam sebuah video ia mengangkat tangan ke arah kamera dan berkata: "Pengacara, ini bisa membuktikan aku tidak pikun, kan?" Pemuda 31 tahun yang pada 1981 pulang ke Taipei membawa gelar SJD hukum kelautan dari Harvard, dan atas rekomendasi Frederick Chien masuk Kantor Kepresidenan sebagai penerjemah bahasa Inggris, kini berjarak empat puluh lima tahun dari kamera itu.
+Pada 22 Mei 2026, dalam sebuah video, ia mengangkat tangan ke arah kamera dan berkata: "Pengacara, apakah ini bisa membuktikan bahwa saya tidak pikun?" Pemuda berusia 31 tahun yang kembali ke Taipei pada tahun 1981 dengan gelar SJD Hukum Laut dari Harvard, lalu masuk ke Kantor Presiden sebagai penerjemah bahasa Inggris atas rekomendasi Chien Fu, kini telah berjarak empat puluh lima tahun dari kamera tersebut.
 
-Jabat tangan 80 detik di Shangri-La Singapura itu berlangsung 1 menit 20 detik. Yang di Balai Agung Rakyat Beijing berlangsung 16 detik. Orang yang sama, dua momen sejarah, dan masyarakat Taiwan hingga kini masih mengingatnya dengan cara yang berbeda-beda.
+80 detik di Singapura, 16 detik di Beijing; orang yang sama, dua momen bersejarah, dan masyarakat Taiwan hingga kini masih mengingatnya dengan berbagai cara yang berbeda.
 
 🧬
 
@@ -212,11 +212,11 @@ Jabat tangan 80 detik di Shangri-La Singapura itu berlangsung 1 menit 20 detik. 
 
 **Bacaan Lanjutan**:
 
-- [Gerakan Bunga Matahari](/id/society/sunflower-movement) — Pendudukan ruang sidang dari 18 Maret hingga 10 April 2014, bagaimana gerakan anti-CSSTA berubah menjadi upacara pendewasaan masyarakat sipil Taiwan
-- [Tsai Ing-wen](/id/people/tsai-ing-wen) — Penerus kekuasaan, lawan debat ECFA 2010, pemersatu kubu oposisi pasca-Bunga Matahari
-- [Chen Shui-bian](/id/people/chen-shui-bian-controversial-president) — Lawan dalam pilkada Wali Kota Taipei 1998, pemimpin pergantian kekuasaan partai 2000
-- [Meme Ma Ying-jeou](/id/society/ma-ying-jeou-meme) — Tanduk rusa muda, kotak bekal, rumah permanen bergaya Provence, genggaman maut: bagaimana 19 meme internet menjadi wajah lain citra publiknya
-- [Krisis Selat Taiwan dan Perkembangan Hubungan Lintas Selat](/id/history/taiwan-strait-crises-and-cross-strait-relations) — Posisi Pertemuan Ma-Xi dan ECFA dalam alur panjang hubungan Selat Taiwan
+- [Gerakan Sunflower](/id/society/sunflower-movement) — Pendudukan gedung parlemen dari 18 Maret hingga 10 April 2014; bagaimana gerakan anti-perjanjian perdagangan ini berubah menjadi ritual kedewasaan bagi masyarakat sipil Taiwan.
+- [Tsai Ing-wen](/id/people/tsai-ing-wen) — Pemegang kekuasaan berikutnya, lawan dalam debat ECFA tahun 2010, dan integrator kubu oposisi pasca-Gerakan Sunflower.
+- [Chen Shui-bian](/id/people/chen-shui-bian-controversial-president) — Lawan dalam pemilihan Wali Kota Taipei tahun 1998, dan pemimpin peralihan kekuasaan partai pada tahun 2000.
+- [Meme Ma Ying-jeou](/id/society/ma-ying-jeou-meme) — Tanduk rusa, kotak makan (bento), rumah permanen Provence, Death Grip; bagaimana 19 meme internet menjadi wajah lain dari citra publiknya.
+- [Krisis Selat Taiwan dan Perkembangan Hubungan Lintas Selat](/id/history/taiwan-strait-crises-and-cross-strait-relations) — Posisi pertemuan Ma-Xi dan ECFA dalam busur panjang hubungan di Selat Taiwan.
 
 ---
 

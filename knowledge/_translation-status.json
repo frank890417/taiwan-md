@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T06:16:45+08:00",
-    "zhCommitHead": "461d68be90",
+    "lastUpdated": "2026-12-16T06:38:46+08:00",
+    "zhCommitHead": "29fd28e8f6",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1285,
+        "fresh": 1286,
         "stale": 4,
         "metadata_stale": 6,
-        "missing": 16,
+        "missing": 15,
         "orphan": 0
       },
       "hi": {
@@ -92,17 +92,17 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1281,
-        "stale": 8,
+        "fresh": 1282,
+        "stale": 7,
         "metadata_stale": 6,
         "missing": 16,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1276,
+        "fresh": 1277,
         "stale": 7,
-        "metadata_stale": 4,
+        "metadata_stale": 3,
         "missing": 24,
         "orphan": 0
       },
@@ -7124,7 +7124,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Music/accusefive.md",
+          "translatedFrom": "Music/告五人.md",
+          "sourceCommitSha": "3817e688cc",
+          "sourceContentHash": "sha256:36d4c7fa9627c9d9",
+          "sourceBodyHash": "sha256:a5a74f34ed409b98",
+          "translatedAt": "2026-12-16T02:46:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 27795,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Music/accusefive.md",
@@ -30986,8 +30999,8 @@
           "sourceContentHash": "sha256:712349c439e19c5e",
           "sourceBodyHash": "sha256:c9bd2279625f6cd9",
           "translatedAt": "2026-12-15T21:40:32.176328+00:00",
-          "translationLastCommit": "61999e6d",
-          "translationLastModified": "2026-10-04T05:17:37+08:00",
+          "translationLastCommit": "ead4a8a3",
+          "translationLastModified": "2026-12-16T06:16:45+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 80265,
@@ -163188,8 +163201,8 @@
           "sourceContentHash": "sha256:8ecc4e36b7e81b96",
           "sourceBodyHash": "sha256:fcd56ff9dd3b6429",
           "translatedAt": "2026-12-15T21:08:26.387079+00:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "ead4a8a3",
+          "translationLastModified": "2026-12-16T06:16:45+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 86865,
@@ -211893,20 +211906,18 @@
         "ru": {
           "path": "ru/History/qing-dynasty-rule.md",
           "translatedFrom": "History/清治時期.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:69c6b6d1e07b3c07",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:7954938b66cfe804",
           "sourceBodyHash": "sha256:77effd51e1ab1dde",
-          "translatedAt": "2026-11-30T05:08:10.570594+00:00",
+          "translatedAt": "2026-12-15T22:33:11.716547+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 23146,
+          "bytes": 24007,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/qing-dynasty-rule.md",
@@ -235891,20 +235902,18 @@
         "ar": {
           "path": "ar/Culture/taiwan-religion-and-temple-culture.md",
           "translatedFrom": "Culture/台灣宗教與寺廟文化.md",
-          "sourceCommitSha": "a427382725",
-          "sourceContentHash": "sha256:c32769188e20a14b",
-          "sourceBodyHash": "sha256:a513b963227b885c",
-          "translatedAt": "2026-12-12T19:38:19.968276+00:00",
+          "sourceCommitSha": "51ca34811c",
+          "sourceContentHash": "sha256:01c4f0dc3dfa933b",
+          "sourceBodyHash": "sha256:c1ede9465642c15f",
+          "translatedAt": "2026-12-15T22:21:05.759875+00:00",
           "translationLastCommit": "a5a9614c",
           "translationLastModified": "2026-12-13T04:01:49+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 70262,
+          "bytes": 63976,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/taiwan-religion-and-temple-culture.md",
@@ -242906,8 +242915,8 @@
           "sourceContentHash": "sha256:5867a6777eac5ba6",
           "sourceBodyHash": "sha256:0ba43d232ca8dafd",
           "translatedAt": "2026-12-16T02:46:13+08:00",
-          "translationLastCommit": "16d3878a",
-          "translationLastModified": "2026-11-19T12:28:55+08:00",
+          "translationLastCommit": "ead4a8a3",
+          "translationLastModified": "2026-12-16T06:16:45+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 11493,

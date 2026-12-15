@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: '8be271e4eb'
-sourceContentHash: 'sha256:2be6a02448305e7a'
-sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-12-05T10:29:54.309161+00:00'
+sourceCommitSha: 'b5cb5e54b8'
+sourceContentHash: 'sha256:e6cbdffe24ae0904'
+sourceBodyHash: 'sha256:c187ece7217d6f0a'
+translatedAt: '2026-12-15T21:05:03.471616+00:00'
 ---
 
 # Wanhua: Tempat Paling Ramai di Taipei Era Qing, Kini Distrik dengan Usia Rata-rata Tertua di Taipei
@@ -213,35 +213,36 @@ Para pengemis, jemaat kuil, dan para lansia yang bermain catur di alun-alun berb
 
 > **📝 Catatan Kurator:** Narasi "terpinggirkan" di Wanhua berfungsi seperti cermin; apa yang terpantul sebenarnya adalah tempat sampah bagi hal-hal yang tidak diinginkan oleh distrik lain di Taipei. Sumber daya kesejahteraan sosial, penampungan pengemis, ruang teh peninggalan prostitusi, populasi lansia, dan keluarga berpenghasilan rendah—semua ini adalah isu kota Taipei secara keseluruhan, tetapi secara fisik mereka terkonsentrasi di Distrik Wanhua. Ketika 60% pengemis Taman Mongah menolak penampungan pemerintah, sebenarnya mereka mengatakan "cara bantuan yang ada tidak cocok untuk saya." Alun-alun di depan kuil yang berusia 1738 tahun ini, perannya pada tahun 2026 jauh melampaui halaman kuil itu sendiri; ia adalah ruang pameran paling jujur dari struktur kesejahteraan sosial kota Taipei.
 
-## Pukul Enam Pagi, dari Tahun 1738 hingga 2026
+## Pukul enam pagi, ia telah menyembah dari tahun 1738 hingga 2026
 
-Kembali ke Longshan Temple pada dini hari pukul enam.
+Kembali ke Longshan Temple pada pukul enam pagi.
 
-Orang tua yang menyalakan dupa pertama memasuki Aula Sanchuan, melewati ambang pintu, dan pertama-tama menyembah Bodhisanti Avalokiteshvara. Bodhisanti Avalokiteshvara ini adalah patung yang sama yang disebarkan dari Longshan Temple di Anhai, Jinjiang pada tahun 1738. Pada tanggal 31 Mei 1945, bom Amerika menghancurkan seluruh aula utama, tetapi "patung dewi utama tidak rusak"—yaitu patung yang sama. Pada tahun 1985, Kementerian Urusan Dalam Negeri mencatatnya sebagai situs bersejarah tingkat dua, dan pada tahun 2018, Kementerian Kebudayaan meningkatkannya menjadi Situs Bersejarah Nasional; meskipun pihak kuil telah mengganti rencana renovasi berkali-kali, patung di tengah tidak pernah diganti.
+Seorang lansia yang membakar dupa pertama melangkah masuk ke Aula Sanchuan, melewati ambang pintu, dan terlebih dahulu menyembah Guanyin Pusa. Guanyin Pusa ini adalah arca yang sama yang dibawa melalui proses pembagian energi (fenli) dari Longshan Temple di Anhai, Jinjiang pada tahun 1738. Pada 31 Mei 1945, pengeboman oleh tentara AS menghancurkan seluruh aula utama, namun "**arca utama Guanyin Pusa yang disembah tidak mengalami kerusakan**"—arca yang sama. Pada tahun 1985, Kementerian Dalam Negeri menetapkannya sebagai situs bersejarah tingkat dua, dan pada tahun 2018, Kementerian Kebudayaan menaikkan statusnya menjadi situs bersejarah nasional; pihak kuil telah mengganti rencana renovasi berkali-kali, tetapi arca dewa di tengah itu tidak pernah diganti.
 
-Setelah selesai berdoa, orang tua itu berjalan melewati Air Terjun Jingxin dan menuju Guangzhou Street di luar halaman kuil. Beberapa jam kemudian, wisatawan dari seluruh dunia akan berdatangan, dan gerai Liangxi di sebelahnya akan menyajikan yusukang pertama hari itu; koridor bata merah Bopiliao akan digunakan sebagai latar syuting film dan pemotretan pernikahan.
+Setelah selesai menyembah, lansia tersebut keluar, melewati air terjun Jingxin, dan berjalan menuju Jalan Guangzhou di luar halaman kuil. Beberapa jam lagi, wisatawan dari seluruh dunia akan membanjiri tempat ini; kedai Liangxihao di sampingnya akan menyajikan panci pertama sup sotong (youyu geng) hari ini, dan arkade bata merah di Bopiliao akan digunakan sebagai lokasi syuting film serta latar belakang foto pernikahan.
 
-Tetapi pada pukul enam pagi, hal itu belum terjadi.
+Namun, pukul enam pagi belum sampai pada tahap itu.
 
-Pada bulan Mei kalender lunar tahun 1738, 288 tahun lalu, ketika kelompok pertama dari Sanyi membangun kuil ini, seseorang juga telah menyalakan dupa di lokasi ini[^4]. Pada hari orang-orang Tong'an berangkat dari jalan ini pada tahun 1853 sambil membawa Dewa Kota Xi Hai, mereka tidak pernah membayangkan bahwa mereka akan mendirikan kuil baru di Datongcheng, tiga kilometer jauhnya, dan mereka juga tidak menyangka bahwa seratus tahun kemudian Taipei akan terbagi menjadi dua kota—satu adalah Wanhua yang mereka tinggalkan, dan satu lagi adalah Datongcheng tempat mereka menetap[^15]. Pada Perang Prancis-Tiongkok tahun 1884, kuil ini menjadi markas komando pasukan sukarelawan; "plakat 'Cihui Yuanyin' dianugerahkan oleh Kaisar Guangxu"[^4]. Patung Guanyin yang duduk di atas teratai di tumpukan puing pada tahun 1945. Nama "Distrik Wanhua" secara resmi menggantikan "Distrik Longshan" dan "Zona Shuangyuan" pada tahun 1990. Film karya Niu Chengzhe pada tahun 2010. Angka persentase penduduk berusia di atas 65 tahun sebesar 26,43% pada akhir tahun 2025.
+288 tahun yang lalu, pada bulan Mei penanggalan lunar tahun 1738, pada hari ketika gelombang pertama imigran Sanyi selesai membangun kuil ini, seseorang juga sedang membakar dupa di posisi ini[^4]. Pada tahun 1853, saat orang-orang Tong'an membawa dewa Xiahai Chenghuang keluar dari jalan ini, mereka tidak menyangka bahwa mereka akan membangun kuil baru di Dadaocheng yang berjarak tiga kilometer, apalagi membayangkan bahwa lebih dari 100 tahun kemudian Taipei akan terbagi menjadi dua kota—satu adalah Wanhua yang mereka tinggalkan, dan satu lagi adalah Dadaocheng tempat mereka menetap[^15]. Pada Perang Sino-Prancis tahun 1884, kuil ini menjadi markas komando pasukan sukarelawan, dan "**menerima plakat 'Ci Hui Yuan Yin' dari Kaisar Guangxu**"[^4]. Guanyin yang duduk tegak di atas singgasana teratai di tengah tumpukan puing pada tahun 1945. Pada tahun 1990, nama "Distrik Wanhua" secara resmi menggantikan "Distrik Longshan" dan "Distrik Shuangyuan". Film Niu Cheng-ze pada tahun 2010. Angka 26,43% populasi berusia di atas 65 tahun pada akhir tahun 2025.
 
-Semua peristiwa ini terjadi di satu lokasi yang sama. Lokasi dari tahun 1738, dan masih lokasi itu hingga tahun 2026.
+Semua hal ini terjadi di lokasi yang sama. Di posisi tahun 1738 itu, tahun 2026 masih berada di posisi yang sama.
 
-Bagi orang lain, Wanhua adalah pasar malam wisata, zona abu-abu setelah penghapusan prostitusi, atau sebuah film pada tahun 2010. Tetapi艋舺 (Monga) yang dihuni oleh orang Monga adalah distrik yang lebih tua daripada kota—ia mendahului Taipei Fu, mendahului Kota Taipei, dan mendahului Republik Tiongkok; hingga hari ini, setelah 288 tahun, dupa pertama masih dibakar.
+Di mata orang lain, Wanhua adalah pasar malam wisata, zona abu-abu pasca-penghapusan prostitusi, atau sebuah film dari tahun 2010. Namun, Monga yang ditinggali oleh orang Monga adalah sebuah kawasan yang lebih tua daripada kota itu sendiri—ia ada sebelum Prefektur Taipei, sebelum Kota Taipei, dan sebelum Republik Tiongkok (Taiwan); hingga hari ini, di usianya yang ke-288, dupa pertama masih terus menyala.
 
 ---
 
 **Bacaan Lanjutan**:
 
-- [Kota Taipei](/id/geography/taipei-city) — Pemandangan keseluruhan dari tiga waktu: Longshan Temple pada tahun 1738, Datongcheng pada tahun 1885, dan Xinyi 101 pada tahun 2004
-- [Budaya Jalan Tua dan Distrik Komersial Taiwan](/id/culture/taiwan-historic-streets-and-commercial-districts) — Peta sejarah dari lebih dari 10 jalan tua di seluruh Taiwan, dari pelabuhan era Qing hingga Barok pendudukan Jepang
-- [Agama dan Budaya Kuil Taiwan](/id/culture/taiwan-religion-and-temple-culture) — Struktur kepercayaan dengan 15.000 kuil di seluruh pulau, tempat tiga agama (Wangye, Mazu, Buddha) berbagi atap
-- [Periode Dinasti Qing](/id/history/qing-dynasty-rule) — Masyarakat Taiwan pada periode 1683–1895, konflik klan, jaringan migrasi
-- [Perang Prancis-Tiongkok](/id/history/sino-french-war-in-taiwan) — Invasi pasukan Prancis ke Taiwan Utara pada tahun 1884–1885, mobilisasi sukarelawan Longshan Temple Monga, Kemenangan Tamsui
-- [Datongcheng](/id/geography/dadaocheng) — Tempat dagang yang didirikan oleh orang Tong'an yang melarikan diri dari Bajiang Zhuang di Monga setelah kekalahan dalam pertempuran pinggiran atas dan bawah pada tahun 1853, merupakan garis waktu lain yang menyimpang dari Monga
-- [Ximen Town](/id/geography/ximending) — Saudara distrik bersejarah dari batch yang sama; zona hiburan yang direncanakan oleh Jepang di sebelah barat Monga pada tahun 1896, membentuk kontras antara era Qing dan pendudukan Jepang dengan jalan utama Monga
-- [Dalongtong](/id/geography/dalongdong) — Tempat pendaratan pertama bagi orang Tong'an yang melarikan diri dari Bajiang Zhuang di Monga setelah kekalahan dalam pertempuran pinggiran atas dan bawah pada tahun 1853, Bao'an Palace menjadi pusat pertahanan sebelum pindah ke Datongcheng
-- [Shilin](/id/geography/shilin) — Konflik klan Zhang-Chuan tahun 1859 dan konflik pinggiran atas dan bawah Monga tahun 1853 adalah dua pemandangan konflik klan yang berbeda di Taiwan Utara era Qing
+- [Longshan Temple, Monga](/id/culture/mengjia-longshan-temple) — Kuil Guanyin yang dibangun oleh imigran Sanyi pada tahun 1738, pusat komando Pertempuran Dingxiaojiao, naik status menjadi situs bersejarah nasional pada tahun 2018.
+- [Kota Taipei](/id/geography/taipei-city) — Pemandangan seluruh cekungan dalam tiga garis waktu: Longshan Temple tahun 1738, Dadaocheng tahun 1885, dan Taipei 101 di Xinyi tahun 2004.
+- [Budaya Jalan Tua dan Kawasan Komersial Taiwan](/id/culture/taiwan-historic-streets-and-commercial-districts) — Dari pelabuhan era Dinasti Qing hingga gaya Barok era penjajahan Jepang, peta sejarah lebih dari 10 jalan tua di seluruh Taiwan.
+- [Budaya Agama dan Kuil di Taiwan](/id/culture/taiwan-religion-and-temple-culture) — Struktur kepercayaan dari 15.000 kuil di seluruh pulau, di mana Dewa Raja (Wangye), Mazu, serta ajaran Buddha dan Tao berbagi atap yang sama.
+- [Era Dinasti Qing](/id/history/qing-dynasty-rule) — Masyarakat Taiwan, konflik antar-kelompok (xiedou), dan jaringan imigrasi selama periode 1683-1895.
+- [Perang Sino-Prancis](/id/history/sino-french-war-in-taiwan) — Invasi tentara Prancis ke Taiwan utara pada 1884-1885, mobilisasi pasukan sukarelawan Longshan Temple di Monga, dan Kemenangan Besar Tamsui.
+- [Dadaocheng](/id/geography/dadaocheng) — Kota perdagangan yang dibuka oleh orang-orang Tong'an yang kalah dalam Pertempuran Dingxiaojiao tahun 1853 setelah melarikan diri dari Bajia, Monga; merupakan garis waktu lain yang bercabang dari Monga.
+- [Ximending](/id/geography/ximending) — Saudara dari kawasan sejarah Batch 1, area hiburan yang direncanakan oleh Jepang di sisi barat Monga pada tahun 1896, menciptakan kontras antara era pemerintahan Qing vs era penjajahan Jepang dengan jalan utama Monga.
+- [Dalongdong](/id/geography/dalongdong) — Tempat menetap pertama bagi orang-orang Tong'an yang kalah dalam Pertempuran Dingxiaojiao tahun 1853 setelah mundur dari Bajia, Monga; Baoan Temple menjadi pusat pertahanan sebelum akhirnya pindah ke Dadaocheng.
+- [Shilin](/id/geography/shilin) — Konflik Zhangquan tahun 1859 dan Pertempuran Dingxiaojiao di Monga tahun 1853 adalah dua konflik berbeda, yang membentuk lanskap konflik antar-kelompok di Taiwan utara selama era pemerintahan Qing.
 
 ## Sumber Gambar
 
