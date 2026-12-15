@@ -14,10 +14,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: 'f2e8825356'
-sourceContentHash: 'sha256:977021b4202a6bc2'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:719a886d81b18943'
 sourceBodyHash: 'sha256:1e71abc48690e198'
-translatedAt: '2026-12-13T01:01:36+08:00'
+translatedAt: '2026-12-15T05:24:08.740687+00:00'
 ---
 
 > **30秒概覽：** 1874年、日本は琉球の船民が被害に遭ったことを理由に、西郷従道（さいごう・つぐみち）率いる軍隊を台湾へ派遣した。この衝突は石門の古戦場で頂点に達し、最終的に清朝が50万両の白銀を支払い、日本の「民を保護する義挙」を認める形で終結した。この事件は琉球の二重の忠誠関係を終わらせ、清朝に「開山撫番（かいざんぶばん）」を開始させ、台湾を近代的な統治の舞台へと正式に押し出すこととなった。
@@ -88,11 +88,12 @@ translatedAt: '2026-12-13T01:01:36+08:00'
 
 今日、石門の古戦場を訪れると、峡谷は依然として険しい姿を見せているが、当時の火薬の匂いは風と共に消え去った。牡丹社事件が残したのは、単に石門の山頂にある記念碑だけではない。それは、台湾が近代的な国家統治へと歩み出すための深い足跡であった。この事件は、台湾の運命が常に東アジア、さらには世界の地政学と密接に関連していることを私たちに思い出させる。「化外之地」から「戦略的門戸」へ。台湾はこの文明の衝突の中で、苦痛を伴いながらも必要な主権の覚醒を果たしたのである。
 
-## 延伸閱讀
+## 関連項目
 
-- [羅發号事件と卓杞篤（たく・きとく）](/ja/history/rover-incident-and-tauketok) — もう一つの海難と主権の衝突
-- [清治時期](/ja/history/qing-dynasty-rule) — 開山撫番前後の統治の転換点
-- [チャールズ・レンドル（李仙得）](/ja/people/charles-le-gendre) — 事件の背後にいたアメリカ人顧問
+- [羅発号事件と卓杞篤](/ja/history/rover-incident-and-tauketok) — もう一つの海難と主権の衝突
+- [清治時代](/ja/history/qing-dynasty-rule) — 開山撫番前後の統治の転換点
+- [李仙得](/ja/people/charles-le-gendre) — 事件の裏で活躍したアメリカ人顧問
+- [開山撫番](/ja/history/opening-the-mountains-pacifying-indigenous) — 事件後、清廷が山道を開き後山へ進出し、渡台・入山禁令を廃止、原住民族各社の反応
 
 ## 參考資料
 

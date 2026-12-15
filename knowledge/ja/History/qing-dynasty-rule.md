@@ -1,6 +1,6 @@
 ---
 title: '清治時代'
-description: '1683年から1895年にかけて清朝が台湾を統治した約212年間、消極的な統治から積極的な建設へと移り、現代台湾の行政区画と漢人社会の基礎が築かれました。'
+description: '1683年から1895年まで、清朝が台湾を統治した約212年間について。消極的な統治から積極的な建設へと変化し、現代台湾の行政区画と漢人社会の基礎を築きました。'
 date: 2026-03-17
 category: 'History'
 tags: ['歴史', '清朝', '開港通商', '牡丹社事件']
@@ -9,17 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
 imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-11-29T18:54:47.872876+00:00'
+translatedAt: '2026-12-15T05:13:43.071003+00:00'
 ---
 
 # 清治時代
@@ -88,7 +88,10 @@ translatedAt: '2026-11-29T18:54:47.872876+00:00'
 
 本稿では「**清治時期**」という用語を採用している。台湾史学界において、この時代を指す慣用呼称には見解の相違がある。「清治」は統治行為そのものに焦点を当てた比較的中立的な語感を持つ。「清領」（清朝の占領）は主権争いのニュアンスを含み、台湾主体性を強調する史観でよく用いられる。いずれの用法も学術的・教育的場面で使用されているが、本稿では中立的な記述を目指して「清治」を選んだものであり、政治的立場を前提とするものではない。
 
-## 関連記事
+## 延伸閱讀
 
-- [乙未之役](/ja/history/1895-taiwan-resistance-war) — 清治時代の終焉：1895年の下関条約による台湾割譲と台湾民主国の抵抗
-- [荷西明鄭時期](/ja/history/dutch-spanish-and-koxinga-era) — 清治以前の台湾の歴史
+- [乙未之役](/ja/history/1895-taiwan-resistance-war) — 清治時代の終焉：1895年の馬関条約による台湾割譲と台湾民主国の抵抗
+- [オランダ・鄭成功時代](/ja/history/dutch-spanish-and-koxinga-era) — 清治以前の台湾史
+- [番界と原住民](/history/番界與原住民) — 1722年以降の立石、土牛溝、そして繰り返される境界線の引き直し
+- [開山撫番](/ja/history/opening-the-mountains-pacifying-indigenous) — 1875年以降、清朝が後山へと道を切り拓いたことによる原住民族各社の抵抗
+- [馬関条約](/ja/history/treaty-of-shimonoseki) — 1895年に台湾を日本へ割譲した条約本文とそのその後
