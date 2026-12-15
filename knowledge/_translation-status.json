@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T14:54:28+08:00",
-    "zhCommitHead": "5a0a9d34aa",
+    "lastUpdated": "2026-12-15T15:47:17+08:00",
+    "zhCommitHead": "950836f525",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -36,82 +36,82 @@
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1266,
+        "fresh": 1267,
         "stale": 12,
         "metadata_stale": 10,
-        "missing": 23,
+        "missing": 22,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1262,
+        "fresh": 1263,
         "stale": 17,
         "metadata_stale": 5,
-        "missing": 27,
+        "missing": 26,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1264,
+        "fresh": 1265,
         "stale": 11,
         "metadata_stale": 9,
-        "missing": 27,
+        "missing": 26,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1254,
+        "fresh": 1255,
         "stale": 19,
-        "metadata_stale": 4,
+        "metadata_stale": 3,
         "missing": 34,
         "orphan": 0
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1259,
+        "fresh": 1261,
         "stale": 14,
         "metadata_stale": 10,
-        "missing": 28,
+        "missing": 26,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1268,
+        "fresh": 1270,
         "stale": 11,
         "metadata_stale": 6,
-        "missing": 26,
+        "missing": 24,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1242,
-        "stale": 28,
+        "fresh": 1244,
+        "stale": 26,
         "metadata_stale": 12,
         "missing": 29,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1262,
+        "fresh": 1263,
         "stale": 14,
-        "metadata_stale": 7,
+        "metadata_stale": 6,
         "missing": 28,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1260,
-        "stale": 14,
+        "fresh": 1261,
+        "stale": 13,
         "metadata_stale": 5,
         "missing": 32,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1215,
+        "fresh": 1216,
         "stale": 36,
         "metadata_stale": 37,
-        "missing": 23,
+        "missing": 22,
         "orphan": 0
       }
     },
@@ -95268,20 +95268,18 @@
         "hi": {
           "path": "hi/About/seeing-taiwan-quotes.md",
           "translatedFrom": "About/看見台灣引言集.md",
-          "sourceCommitSha": "890c5095e",
-          "sourceContentHash": "sha256:4cbaa3c9a8d422dd",
-          "sourceBodyHash": "sha256:0d8842cfba541dc2",
-          "translatedAt": "2026-10-15T14:34:28.189034+00:00",
+          "sourceCommitSha": "87af801a75",
+          "sourceContentHash": "sha256:40b873b8795d62ec",
+          "sourceBodyHash": "sha256:fa88e746c0d0d0a8",
+          "translatedAt": "2026-12-15T07:45:39.886845+00:00",
           "translationLastCommit": "fe53ebf8",
           "translationLastModified": "2026-10-15T23:18:40+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 28070,
+          "bytes": 28521,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/About/seeing-taiwan-quotes.md",
@@ -126925,7 +126923,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/william-campbell.md",
+          "translatedFrom": "People/甘為霖.md",
+          "sourceCommitSha": "f29bf2f5b6",
+          "sourceContentHash": "sha256:e41a183610da9c4e",
+          "sourceBodyHash": "sha256:d0be44b6916cff4f",
+          "translatedAt": "2026-12-15T08:55:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 35747,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/william-campbell.md",
@@ -188308,20 +188319,18 @@
         "hi": {
           "path": "hi/Food/taiwan-coffee-culture.md",
           "translatedFrom": "Food/台灣咖啡文化.md",
-          "sourceCommitSha": "4b6d28c54",
-          "sourceContentHash": "sha256:547ccdf1b16e61de",
-          "sourceBodyHash": "sha256:a7a3d68abd8527fd",
-          "translatedAt": "2026-07-25T02:52:58+08:00",
+          "sourceCommitSha": "2ce8b5e2a9",
+          "sourceContentHash": "sha256:c85026e28d80cf65",
+          "sourceBodyHash": "sha256:03d08a9a7732fc3b",
+          "translatedAt": "2026-12-15T06:59:03.160951+00:00",
           "translationLastCommit": "2ce8b5e2",
           "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 32156,
+          "bytes": 34168,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Food/taiwan-coffee-culture.md",
@@ -188342,20 +188351,18 @@
         "ru": {
           "path": "ru/Food/taiwan-coffee-culture.md",
           "translatedFrom": "Food/台灣咖啡文化.md",
-          "sourceCommitSha": "4b6d28c54",
-          "sourceContentHash": "sha256:547ccdf1b16e61de",
-          "sourceBodyHash": "sha256:a7a3d68abd8527fd",
-          "translatedAt": "2026-07-25T07:56:05+08:00",
+          "sourceCommitSha": "2ce8b5e2a9",
+          "sourceContentHash": "sha256:c85026e28d80cf65",
+          "sourceBodyHash": "sha256:03d08a9a7732fc3b",
+          "translatedAt": "2026-12-15T07:00:56.952220+00:00",
           "translationLastCommit": "2ce8b5e2",
           "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 24313,
+          "bytes": 25861,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Food/taiwan-coffee-culture.md",
@@ -199963,20 +199970,18 @@
         "ar": {
           "path": "ar/History/mudan-incident.md",
           "translatedFrom": "History/牡丹社事件.md",
-          "sourceCommitSha": "f2e8825356",
-          "sourceContentHash": "sha256:977021b4202a6bc2",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:719a886d81b18943",
           "sourceBodyHash": "sha256:1e71abc48690e198",
-          "translatedAt": "2026-12-13T01:01:49+08:00",
+          "translatedAt": "2026-12-15T06:59:27.869338+00:00",
           "translationLastCommit": "5d063dc5",
           "translationLastModified": "2026-12-13T05:27:36+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 17017,
+          "bytes": 17417,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/History/mudan-incident.md",
@@ -200710,7 +200715,20 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/siraya.md",
+          "translatedFrom": "History/西拉雅.md",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:5eac1442416be05c",
+          "sourceBodyHash": "sha256:f564e694e0bcc468",
+          "translatedAt": "2026-12-15T08:55:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 42655,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/History/siraya.md",
@@ -202452,7 +202470,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/nine-year-compulsory-education.md",
+          "translatedFrom": "History/九年國民義務教育.md",
+          "sourceCommitSha": "e434cc3b86",
+          "sourceContentHash": "sha256:4256b0db324237cc",
+          "sourceBodyHash": "sha256:8cba30c8629a885a",
+          "translatedAt": "2026-12-15T08:55:55+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 38442,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -203061,8 +203092,8 @@
           "sourceContentHash": "sha256:6dd48b99c1028485",
           "sourceBodyHash": "sha256:9ecd68f2c12a8eef",
           "translatedAt": "2026-12-15T06:20:52.881949+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "950836f5",
+          "translationLastModified": "2026-12-15T14:54:29+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 38435,
@@ -210857,20 +210888,18 @@
         "vi": {
           "path": "vi/History/qing-dynasty-rule.md",
           "translatedFrom": "History/清治時期.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:69c6b6d1e07b3c07",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:7954938b66cfe804",
           "sourceBodyHash": "sha256:77effd51e1ab1dde",
-          "translatedAt": "2026-11-29T19:33:06.831508+00:00",
+          "translatedAt": "2026-12-15T07:39:04.904533+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 16358,
+          "bytes": 17093,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/qing-dynasty-rule.md",
@@ -211373,8 +211402,8 @@
           "sourceContentHash": "sha256:cdbc8bf555cf5534",
           "sourceBodyHash": "sha256:9729ff78cf054225",
           "translatedAt": "2026-12-15T08:55:42+08:00",
-          "translationLastCommit": "15bb7e50",
-          "translationLastModified": "2026-12-13T23:34:29+08:00",
+          "translationLastCommit": "950836f5",
+          "translationLastModified": "2026-12-15T14:54:29+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 51075,
@@ -212690,7 +212719,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/march-19-shooting-incident.md",
+          "translatedFrom": "History/三一九槍擊案.md",
+          "sourceCommitSha": "d4fb69223f",
+          "sourceContentHash": "sha256:bdcaad388379df87",
+          "sourceBodyHash": "sha256:5189afcd2a39810e",
+          "translatedAt": "2026-12-15T08:55:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 40246,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -216070,7 +216112,20 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/taiwan-migration-ban.md",
+          "translatedFrom": "History/渡臺禁令.md",
+          "sourceCommitSha": "71385c8320",
+          "sourceContentHash": "sha256:7c2711681f529783",
+          "sourceBodyHash": "sha256:2cdf19f3a7b3360f",
+          "translatedAt": "2026-12-15T08:55:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 45145,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/History/taiwan-migration-ban.md",
@@ -252804,7 +252859,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Culture/puyuma.md",
+          "translatedFrom": "Culture/卑南.md",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:cd04e03c4e4b8491",
+          "sourceBodyHash": "sha256:c390bb2758a96ae5",
+          "translatedAt": "2026-12-15T08:55:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 43259,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -255118,7 +255186,20 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Culture/taiwanese-identity.md",
+          "translatedFrom": "Culture/臺灣認同.md",
+          "sourceCommitSha": "d8a9188620",
+          "sourceContentHash": "sha256:037bcb95b5f3afea",
+          "sourceBodyHash": "sha256:60c80b98cc2e9145",
+          "translatedAt": "2026-12-15T08:55:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 38244,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -255133,7 +255214,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/taiwanese-identity.md",
+          "translatedFrom": "Culture/臺灣認同.md",
+          "sourceCommitSha": "d8a9188620",
+          "sourceContentHash": "sha256:037bcb95b5f3afea",
+          "sourceBodyHash": "sha256:60c80b98cc2e9145",
+          "translatedAt": "2026-12-15T07:05:25.431896+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 41005,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"

@@ -21,10 +21,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: 'f2e8825356'
-sourceContentHash: 'sha256:977021b4202a6bc2'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:719a886d81b18943'
 sourceBodyHash: 'sha256:1e71abc48690e198'
-translatedAt: '2026-12-13T01:01:40+08:00'
+translatedAt: '2026-12-15T06:16:38.061962+00:00'
 ---
 
 > **Aperçu en 30 secondes :** En 1874, sous prétexte du préjudice subi par des marins de Ryūkyū, le Japon a envoyé Saigō Tsugumichi et ses troupes débarquer à Taïwan. Le conflit a atteint son paroxysme sur l'ancien champ de bataille de Shimen, se concluant par le paiement de 500 000 taels d'argent par la dynastie Qing et la reconnaissance de l'« acte de bienfaisance pour la protection des populations » par le Japon. Cet événement a mis fin à la double allégeance de Ryūkyū et a poussé la cour Qing à lancer la politique de « gestion des montagnes et pacification des autochtones » (_kāishān fǔfān_), propulsant officiellement Taïwan sur la scène de la gouvernance moderne.
@@ -97,9 +97,10 @@ Aujourd'hui, en parcourant l'ancien champ de bataille de Shimen, le canyon est t
 
 ## Lectures complémentaires
 
-- [L'incident du navire Luofa et Zhuo Qidou](/fr/history/rover-incident-and-tauketok) — Un autre naufrage et une collision de souverainetés
-- [Période Qing](/fr/history/qing-dynasty-rule) — Le tournant de la gouvernance avant et après la politique de pacification des autochtones
+- [L'incident du navire Loa-fa et Cho Ki-tou](/fr/history/rover-incident-and-tauketok) — Un autre naufrage et un conflit de souveraineté
+- [L'époque de l'administration Qing](/fr/history/qing-dynasty-rule) — Le tournant de la gouvernance avant et après la politique de « pacification des populations montagneuses » (_kāishān fǔfān_)
 - [Charles Le Gendre](/fr/people/charles-le-gendre) — Le conseiller américain dans l'ombre de l'incident
+- [Kāishān fǔfān (Pacification des populations montagneuses)](/fr/history/opening-the-mountains-pacifying-indigenous) — Les mesures prises par la cour Qing après l'incident pour ouvrir les zones montagneuses et l'abolition des interdictions de traverser vers Taïwan ou d'entrer dans les montagnes, ainsi que les réactions des différentes communautés autochtones
 
 ## Références
 
