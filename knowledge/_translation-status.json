@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T21:36:41+08:00",
-    "zhCommitHead": "6a9c5f81ed",
+    "lastUpdated": "2026-12-15T21:51:03+08:00",
+    "zhCommitHead": "f414aa2003",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1272,
+        "fresh": 1273,
         "stale": 12,
         "metadata_stale": 10,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       },
       "es": {
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1267,
+        "fresh": 1268,
         "stale": 14,
         "metadata_stale": 6,
-        "missing": 24,
+        "missing": 23,
         "orphan": 0
       },
       "ru": {
@@ -197872,11 +197872,11 @@
           "sourceContentHash": "sha256:d152870df30cd404",
           "sourceBodyHash": "sha256:0180ee7f0c9030c7",
           "translatedAt": "2026-12-15T08:55:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f414aa20",
+          "translationLastModified": "2026-12-15T21:36:41+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 35951,
+          "bytes": 35953,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -200813,7 +200813,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/taiwan-provincial-status.md",
+          "translatedFrom": "History/臺灣建省.md",
+          "sourceCommitSha": "745bbb106e",
+          "sourceContentHash": "sha256:12e2f78cd8a5e1f7",
+          "sourceBodyHash": "sha256:e95d7b03d39bd617",
+          "translatedAt": "2026-12-15T13:25:58.109129+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 55465,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/History/taiwan-provincial-status.md",
@@ -208134,7 +208147,20 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/constituent-assembly-taiwan-delegates.md",
+          "translatedFrom": "History/制憲國民大會與臺灣代表.md",
+          "sourceCommitSha": "f7e0226751",
+          "sourceContentHash": "sha256:b9e17fe874686bde",
+          "sourceBodyHash": "sha256:87ed93c4613562e0",
+          "translatedAt": "2026-12-15T08:55:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 32784,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -257833,8 +257859,8 @@
           "sourceContentHash": "sha256:01463e2b0cd502f4",
           "sourceBodyHash": "sha256:92d25868d8f18ae1",
           "translatedAt": "2026-12-15T08:55:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f414aa20",
+          "translationLastModified": "2026-12-15T21:36:41+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 34934,
