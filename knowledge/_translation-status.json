@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T00:24:00+08:00",
-    "zhCommitHead": "6a3008e6ab",
+    "lastUpdated": "2026-12-16T00:29:30+08:00",
+    "zhCommitHead": "3bd5d3d1a9",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1273,
+        "fresh": 1274,
         "stale": 17,
         "metadata_stale": 5,
-        "missing": 16,
+        "missing": 15,
         "orphan": 0
       },
       "fr": {
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1251,
+        "fresh": 1252,
         "stale": 25,
         "metadata_stale": 10,
-        "missing": 25,
+        "missing": 24,
         "orphan": 0
       },
       "ar": {
@@ -207843,7 +207843,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/opening-the-mountains-pacifying-indigenous.md",
+          "translatedFrom": "History/開山撫番.md",
+          "sourceCommitSha": "8610060604",
+          "sourceContentHash": "sha256:896a168b0b2dcfbb",
+          "sourceBodyHash": "sha256:abedc638d5689039",
+          "translatedAt": "2026-12-15T08:55:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 35250,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/History/opening-the-mountains-pacifying-indigenous.md",
@@ -207900,8 +207913,8 @@
           "sourceContentHash": "sha256:896a168b0b2dcfbb",
           "sourceBodyHash": "sha256:abedc638d5689039",
           "translatedAt": "2026-12-15T14:45:42.389552+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3bd5d3d1",
+          "translationLastModified": "2026-12-16T00:24:01+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 39004,
@@ -210018,8 +210031,8 @@
           "sourceContentHash": "sha256:4b3e1da344dfdd72",
           "sourceBodyHash": "sha256:193d31038ef7e7bf",
           "translatedAt": "2026-12-15T08:55:38+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3bd5d3d1",
+          "translationLastModified": "2026-12-16T00:24:01+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 34565,
@@ -211038,7 +211051,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/zheng-keshuang.md",
+          "translatedFrom": "History/鄭克塽.md",
+          "sourceCommitSha": "5b52c57639",
+          "sourceContentHash": "sha256:c52e676d7dc76fa1",
+          "sourceBodyHash": "sha256:c8a7d007886b7534",
+          "translatedAt": "2026-12-15T16:16:35.887337+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 86274,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/zheng-keshuang.md",
@@ -247695,8 +247721,8 @@
           "sourceContentHash": "sha256:6c9eb2dc2c49c521",
           "sourceBodyHash": "sha256:cdbf3200721cd5a7",
           "translatedAt": "2026-12-15T08:55:38+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3bd5d3d1",
+          "translationLastModified": "2026-12-16T00:24:01+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 30702,
