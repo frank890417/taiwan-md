@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T00:29:30+08:00",
-    "zhCommitHead": "3bd5d3d1a9",
+    "lastUpdated": "2026-12-16T00:33:38+08:00",
+    "zhCommitHead": "d2ca0275ee",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1270,
+        "fresh": 1271,
         "stale": 11,
         "metadata_stale": 9,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "vi": {
@@ -128734,7 +128734,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/chen-chi-li.md",
+          "translatedFrom": "People/陳啟禮.md",
+          "sourceCommitSha": "030bfa189b",
+          "sourceContentHash": "sha256:7c472b2a166b2c56",
+          "sourceBodyHash": "sha256:a3fe8eaabe8c6a5b",
+          "translatedAt": "2026-12-15T08:55:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 36619,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -202931,8 +202944,8 @@
           "sourceContentHash": "sha256:4256b0db324237cc",
           "sourceBodyHash": "sha256:8cba30c8629a885a",
           "translatedAt": "2026-12-15T15:58:59.194783+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d2ca0275",
+          "translationLastModified": "2026-12-16T00:29:31+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 43343,
@@ -211009,8 +211022,8 @@
           "sourceContentHash": "sha256:c52e676d7dc76fa1",
           "sourceBodyHash": "sha256:c8a7d007886b7534",
           "translatedAt": "2026-12-15T08:55:31+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d2ca0275",
+          "translationLastModified": "2026-12-16T00:29:31+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 47322,
