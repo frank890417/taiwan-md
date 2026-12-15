@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T12:44:48+08:00",
-    "zhCommitHead": "21b6f9b92c",
+    "lastUpdated": "2026-12-15T12:46:23+08:00",
+    "zhCommitHead": "704d62b98a",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,16 +20,16 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1269,
-        "stale": 8,
+        "fresh": 1270,
+        "stale": 7,
         "metadata_stale": 8,
         "missing": 26,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1261,
-        "stale": 12,
+        "fresh": 1262,
+        "stale": 11,
         "metadata_stale": 12,
         "missing": 26,
         "orphan": 0
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1239,
+        "fresh": 1240,
         "stale": 29,
         "metadata_stale": 13,
-        "missing": 30,
+        "missing": 29,
         "orphan": 0
       },
       "ar": {
@@ -108,9 +108,9 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1210,
+        "fresh": 1211,
         "stale": 36,
-        "metadata_stale": 39,
+        "metadata_stale": 38,
         "missing": 26,
         "orphan": 0
       }
@@ -37954,8 +37954,8 @@
           "sourceContentHash": "sha256:b69af98e77b8740c",
           "sourceBodyHash": "sha256:da607c686aae102c",
           "translatedAt": "2026-12-15T08:55:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "704d62b9",
+          "translationLastModified": "2026-12-15T12:44:48+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 15495,
@@ -140341,38 +140341,34 @@
         "en": {
           "path": "en/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
           "translatedFrom": "People/魏德聖.md",
-          "sourceCommitSha": "c7e3d69aad",
-          "sourceContentHash": "sha256:c53d9ecd803bd8cd",
-          "sourceBodyHash": "sha256:9fd756dd61905363",
-          "translatedAt": "2026-11-27T04:57:40.325203+00:00",
+          "sourceCommitSha": "e68f61c1ab",
+          "sourceContentHash": "sha256:b9fcebae450b7cc6",
+          "sourceBodyHash": "sha256:8e85b124b5c4181a",
+          "translatedAt": "2026-12-15T04:46:02.436301+00:00",
           "translationLastCommit": "0ee32ee5",
           "translationLastModified": "2026-11-27T14:20:47+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 12652,
+          "bytes": 12816,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
           "translatedFrom": "People/魏德聖.md",
-          "sourceCommitSha": "c7e3d69aad",
-          "sourceContentHash": "sha256:c53d9ecd803bd8cd",
-          "sourceBodyHash": "sha256:9fd756dd61905363",
-          "translatedAt": "2026-11-27T05:07:48.729802+00:00",
+          "sourceCommitSha": "e68f61c1ab",
+          "sourceContentHash": "sha256:b9fcebae450b7cc6",
+          "sourceBodyHash": "sha256:8e85b124b5c4181a",
+          "translatedAt": "2026-12-15T04:46:03.176739+00:00",
           "translationLastCommit": "56a28eab",
           "translationLastModified": "2026-12-12T11:40:31+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 14216,
+          "bytes": 14660,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -179724,8 +179720,8 @@
           "sourceContentHash": "sha256:62e19be116816b0d",
           "sourceBodyHash": "sha256:4c6edcaca7eb6ea9",
           "translatedAt": "2026-12-15T08:55:20+08:00",
-          "translationLastCommit": "2cce03d5",
-          "translationLastModified": "2026-10-10T23:40:51+08:00",
+          "translationLastCommit": "704d62b9",
+          "translationLastModified": "2026-12-15T12:44:48+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 20874,
@@ -188224,8 +188220,8 @@
           "sourceContentHash": "sha256:c85026e28d80cf65",
           "sourceBodyHash": "sha256:03d08a9a7732fc3b",
           "translatedAt": "2026-12-15T03:36:52.247689+00:00",
-          "translationLastCommit": "2ce8b5e2",
-          "translationLastModified": "2026-12-13T14:56:51+08:00",
+          "translationLastCommit": "704d62b9",
+          "translationLastModified": "2026-12-15T12:44:48+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 16751,
@@ -210948,20 +210944,18 @@
         "de": {
           "path": "de/History/qing-dynasty-rule.md",
           "translatedFrom": "History/清治時期.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:69c6b6d1e07b3c07",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:7954938b66cfe804",
           "sourceBodyHash": "sha256:77effd51e1ab1dde",
-          "translatedAt": "2026-11-29T19:34:27.976578+00:00",
+          "translatedAt": "2026-12-15T04:45:23.036461+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 15154,
+          "bytes": 15686,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -215450,7 +215444,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/taiwanese-peoples-party-1927.md",
+          "translatedFrom": "History/臺灣民眾黨（1927年）.md",
+          "sourceCommitSha": "096faa6410",
+          "sourceContentHash": "sha256:12330f51e22376f6",
+          "sourceBodyHash": "sha256:7774074c47a08b47",
+          "translatedAt": "2026-12-15T08:55:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 65563,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/taiwanese-peoples-party-1927.md",

@@ -21,16 +21,16 @@ featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
 image: '/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp'
-curation: 'incubating'
-curationReason: 'unverified'
 imageCredit: '林高志 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_Formosa_in_National_Taiwan_Museum_20180123.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/乙未之役.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:fc7bac7e7a555233'
-sourceBodyHash: 'sha256:6abb82a8cf5a2a95'
-translatedAt: '2026-11-19T01:12:13+08:00'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:6dd48b99c1028485'
+sourceBodyHash: 'sha256:9ecd68f2c12a8eef'
+translatedAt: '2026-12-15T03:34:54.277920+00:00'
 ---
 
 # La guerra de Yiwei: los 148 días de la República de Formosa
@@ -105,31 +105,32 @@ El 19 de octubre, el ejército japonés se acercaba a Tainan. Liu Yung-fu finalm
 
 El 21 de octubre, el ejército japonés entró en Tainan. La República de Formosa terminó formalmente. Del 25 de mayo al 21 de octubre, 148 días en total.
 
-## Una bandera, una pregunta
+## Una bandera, un problema
 
-Esa bandera de tigre amarillo sobre fondo azul se custodia hoy en el Museo Nacional de Taiwán[^20]. Es una de las banderas más famosas de la historia de Taiwán, representando a un país que existió 148 días.
+Esa bandera de fondo azul con el tigre amarillo se conserva actualmente en el Museo Nacional de Taiwán[^20]. Es una de las banderas más famosas de la historia de Taiwán, y representa a un país que existió durante 148 días.
 
-Chiu Feng-chia se estableció después en Cantón, fundó escuelas y se convirtió en reformador educativo de la dinastía Qing tardía. Tras la revolución de Xinhai de 1911, fue nombrado director del Departamento de Educación de Cantón. Nunca volvió a Taiwán[^21].
+Chiu Feng-chia se estableció más tarde en Guangdong, donde fundó escuelas y se convirtió en un reformador educativo al final de la dinastía Qing. Tras la Revolución de Xinhai en 1911, asumió el cargo de director de educación de Guangdong. Nunca volvió a Taiwán[^21].
 
-El cónsul estadounidense en Tamsui, James W. Davidson, vivió en persona el principio y fin de la República, y lo escribió en _The Island of Formosa, Past and Present_ (1903), el registro directo en inglés más completo de este periodo histórico[^22].
-
----
-
-El nombre de era de la República de Formosa era «Yung-ching». Una república que usó el nombre de un imperio. El presidente huyó, el poeta huyó, el general también huyó.
-
-Quedaron un joven hakka de diecinueve años y los cuatro versos que escribió en la cárcel.
-
-Esa bandera del tigre amarillo está en la vitrina del museo. Está muy quieta. La historia de 148 días cabe toda en ese trozo de tela. Nadie sabe si el final habría sido distinto si Tang Ching-sung no hubiera huido. Pero el hijo póstumo de Chiang Shao-tsu creció y se convirtió en líder local de Peipu durante la época colonial japonesa[^23]. Hay historias que no terminan cuando la guerra termina.
+James W. Davidson, cónsul estadounidense en Tamsui, presenció todo el proceso del país democrático y más tarde lo plasmó en 《The Island of Formosa, Past and Present》 (1903), que es el registro primario en inglés más completo de este periodo histórico[^22].
 
 ---
 
-**Lecturas complementarias**:
+La era de la República Democrática de Taiwán se denominó «Yongqing». Una república que utilizó un nombre imperial. El presidente huyó, el poeta huyó y el general también huyó.
 
-- [Tres extranjeros miran la guerra de Yiwei: el álbum del fotógrafo, las notas del periodista, el diario del pastor](/es/history/three-foreigners-witness-1895-taiwan) — Serie D-2. El fotógrafo japonés Endo Makoto, el periodista estadounidense Davidson, el pastor japonés Hosokawa Ryū — tres testimonios en lenguas extranjeras clave de la guerra de Yiwei, y los límites de perspectiva detrás de esos tres documentos
-- [Época Qing](/es/history/qing-dynasty-rule) — La guerra de Yiwei es el punto final de la época Qing; entender el contexto de doscientos años de administración de Taiwán
-- [Época colonial japonesa](/es/history/japanese-colonial-era) — Tras la desaparición de la República, el punto de partida de cincuenta años de dominio japonés en Taiwán
-- [Guerra franco-china](/es/history/sino-french-war-in-taiwan) — Diez años antes, los franceses atacaron Taiwán y Liu Ming-chuan defendió Keelung. Diez años después, la provincia que él construyó fue cedida
-- [Swinhoe](/es/people/robert-swinhoe-naturalist) — Treinta años antes, el cónsul británico registraba la historia natural en la misma isla; cuando llegó la guerra de Yiwei, ese mundo ya había terminado
+Lo que quedó fue un joven hakka de diecinueve años y los cuatro versos que escribió en prisión.
+
+Esa bandera del tigre amarillo está en la vitrina de cristal del museo. Está muy silenciosa. La historia de esos 148 días ha quedado contenida íntegramente en ese trozo de tela. Nadie sabe si el desenlace habría sido distinto si Tang Ching-sung no hubiera escapado. Sin embargo, el hijo nacido póstumamente de Chiang Shao-tsu creció y se convirtió en un líder local de Beipu durante el periodo de dominio japonés[^23]. Las historias de algunas personas no terminan porque la guerra haya acabado.
+
+---
+
+**Lecturas adicionales**:
+
+- [Tres extranjeros viendo Yiwei: el álbum de un fotógrafo, las notas de un periodista, el diario de un pastor](/es/history/three-foreigners-witness-1895-taiwan) — Serie D-2. El fotógrafo japonés Endo Makoto, el periodista estadounidense Davidson y el pastor japonés Hosokawa Ryu: tres de los testimonios más importantes en lenguas extranjeras sobre la batalla de Yiwei, así como las limitaciones de perspectiva tras estos tres documentos.
+- [Periodo de dominio Qing](/es/history/qing-dynasty-rule) — La batalla de Yiwei marcó el fin del periodo de dominio Qing; útil para comprender el contexto de los doscientos años de administración en Taiwán.
+- [Tratado de Shimonoseki](/es/history/treaty-of-shimonoseki) — Sobre la firma, la intervención de tres países para devolver Liaodong y las cláusulas de la cesión de Taiwán.
+- [Periodo de dominio japonés](/es/history/japanese-colonial-era) — Tras la desaparición de la República Democrática de Taiwán, el inicio de los cincuenta años de gobierno japonés en Taiwán.
+- [Guerra franco-china](/es/history/sino-french-war-in-taiwan) — Diez años antes, las tropas francesas atacaron Taiwán y Liu Ming-chuan defendió Keelung. Diez años después, la provincia que él construyó fue cedida.
+- [Sir Swinhoe](/es/people/robert-swinhoe-naturalist) — Hace treinta años, un cónsul británico registraba la historia natural en esta misma isla; cuando ocurrió la batalla de Yiwei, aquel mundo ya había terminado.
 
 ## Referencias
 

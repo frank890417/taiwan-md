@@ -20,10 +20,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/魏德聖.md'
-sourceCommitSha: 'c7e3d69aad'
-sourceContentHash: 'sha256:c53d9ecd803bd8cd'
-sourceBodyHash: 'sha256:9fd756dd61905363'
-translatedAt: '2026-11-27T05:02:55.969990+00:00'
+sourceCommitSha: 'e68f61c1ab'
+sourceContentHash: 'sha256:b9fcebae450b7cc6'
+sourceBodyHash: 'sha256:8e85b124b5c4181a'
+translatedAt: '2026-12-15T04:35:33.784485+00:00'
 ---
 
 # Wei Te-sheng: Yongkang 1969, el director de épicas taiwanesas del éxito de taquilla de "Cape No. 7" a la competencia principal de Venecia
@@ -72,21 +72,21 @@ El proyecto enfrenta enormes presiones financieras y desafíos de ejecución. We
 
 Toda la trayectoria de Wei Te-sheng puede resumirse en esta frase: "**¡Solo quienes creen, pueden ver el milagro!**"[^5] Desde el préstamo de 5 millones para "Cape No. 7", hasta el presupuesto de 700 millones para "Seediq Bale", y luego la concepción de 4.500 millones para la "Trilogía de Taiwán", cada paso ha sido más difícil que el anterior, y en cada uno ha seguido adelante.
 
-## Su lugar en la historia del cine taiwanés
+## Posición en la historia del cine taiwanés
 
-Antes de Wei Te-sheng, el cine local taiwanés estaba prácticamente ausente del mercado. La generación de la "Nueva Ola del Cine Taiwanés" —Hou Hsiao-hsien, Edward Yang— había logrado reconocimiento artístico internacional, pero la taquilla se mantenía deprimida durante mucho tiempo y las salas de cine cedían casi todo el espacio a Hollywood y al cine de Hong Kong.
+Antes de Wei Te-sheng, el cine local taiwanés estaba prácticamente ausente del mercado. Los logros artísticos cinematográficos de la generación de la "Nueva Ola Taiwanesa" como Hou Hsiao-hsien y Yang De-chang fueron reconocidos internacionalmente, pero la taquilla permaneció estancada durante mucho tiempo, y las salas de cine cedieron casi por completo el paso a las películas de Hollywood y Hong Kong.
 
-"Cape No. 7" no fue solo el éxito de una película: convenció al público taiwanés de que "las historias taiwanesas merecen ser vistas", y convenció a los inversores de que "el cine taiwanés se puede hacer". Este cambio estructural fue la premisa que permitió el surgimiento de una nueva generación de cine comercial taiwanés.
+"Cape No. 7" no fue solo el éxito de una película; convenció al público taiwanés de que "las historias de Taiwán merecen ser vistas", y también convenció a los inversores de que "el cine taiwanés se puede hacer". Este cambio estructural fue el requisito previo para que luego surgiera una oleada de películas comerciales taiwanesas.
 
-Desde esta perspectiva, la importancia de Wei Te-sheng en la historia del cine taiwanés tiene dos capas: una es la obra en sí misma (los logros artísticos y comerciales de "Cape No. 7" y "Seediq Bale"), y la otra es que transformó la imaginación tanto del público como de los inversores cinematográficos respecto al "cine local"; este es el impacto más duradero.[^5]
+Desde esta perspectiva, la importancia de Wei Te-sheng en la historia del cine taiwanés tiene dos capas: una es la de sus propias obras (los logros artísticos y comerciales de "Cape No. 7" y "Seediq Bale"), la otra es que cambió la imaginación del público taiwanés y de los inversores cinematográficos sobre el "cine local"; esta es la influencia más profunda y duradera.[^5]
 
-La narrativa habitual presenta sus películas como "milagros", como una confluencia fortuita de "circunstancias favorables, ubicación propicia y armonía humana". Una lectura alternativa es: detrás de esa aparente casualidad, hay una persona que recorrió durante veinte años el camino de "primero hacer un cortometraje → buscar financiación → fracasar → cambiar a un tema menor → usar un pequeño éxito para obtener gran financiación". El milagro suele ser el plan de respaldo más largo.
+La versión común dice que sus películas son "milagros", casualidades donde se alinearon "el momento oportuno, el lugar favorable y la armonía humana". Otra lectura es: detrás de esa casualidad hay una persona que recorrió durante veinte años enteros el camino de "primero rodar cortometrajes → buscar financiación → fracasar → cambiar a temas pequeños → usar el pequeño éxito para conseguir gran financiación". Los milagros suelen ser el plan de contingencia más largo.
 
-El camino del cine no tiene atajos. Desde la carrera de ingeniería eléctrica en el instituto técnico de Yongkang hasta la competencia principal de Venecia, el único método de Wei Te-sheng ha sido uno: seguir creyendo, seguir caminando.
+En el camino del cine no hay atajos. Desde el departamento de ingeniería eléctrica del instituto técnico de Yongkang hasta la competición principal de Venecia, el método de Wei Te-sheng fue solo uno: seguir creyendo, seguir caminando.
 
-Nació en 1969 en Yongkang, Tainan; en el año 2000 invirtió 500.000 en un cortometraje de 5 minutos y no encontró financiación; en 2008, 530 millones en taquilla; en 2011, competencia principal en Venecia. Esa línea es una acumulación de resistencia, no tiene nada que ver con el milagro.
+Nacido en 1969 en Yongkang, Tainan; en 2000 usó NT$500,000 para rodar 5 minutos sin encontrar financiación; en 2008 alcanzó NT$530 millones en taquilla; en 2011 compitió en la sección principal de Venecia; esta trayectoria es una acumulación de resistencia, nada que ver con milagros.
 
-**Lecturas complementarias:** [Mona Rudao: el héroe antijapón grabado en la moneda de veinte yuanes](/es/people/mona-rudao)（el prototipo del protagonista de "Seediq Bale" y cómo el cine remodela la memoria）｜ [Wei Te-sheng — Wikipedia](https://zh.wikipedia.org/zh-tw/魏德聖) ｜ [Base de datos del cine taiwanés: Wei Te-sheng](https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12549) ｜ [Sitio oficial de los Premios Golden Horse](https://www.goldenhorse.org.tw/)
+**Lecturas adicionales**: [Mona Rudao: el héroe antijaponés grabado en la moneda de veinte dólares](/es/people/mona-rudao) (prototipo del protagonista de "Seediq Bale" y cómo la película reconfigura la memoria) | [Seediq Bale](/es/culture/seediq-bale) (la producción, taquilla y controversias interpretativas de la propia película entre los miembros de la etnia) | [Wei Te-sheng — Wikipedia](https://zh.wikipedia.org/zh-tw/魏德聖) | [Base de datos del cine taiwanés: Wei Te-sheng](https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12549) | [Golden Horse Awards oficial](https://www.goldenhorse.org.tw/)
 
 ## Referencias
 
