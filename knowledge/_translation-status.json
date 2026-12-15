@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T19:32:08+08:00",
-    "zhCommitHead": "d9d62ca983",
+    "lastUpdated": "2026-12-15T19:36:48+08:00",
+    "zhCommitHead": "ea2a2e5746",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1266,
+        "fresh": 1267,
         "stale": 17,
         "metadata_stale": 5,
-        "missing": 23,
+        "missing": 22,
         "orphan": 0
       },
       "fr": {
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1273,
+        "fresh": 1274,
         "stale": 11,
         "metadata_stale": 6,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "hi": {
@@ -126915,8 +126915,8 @@
           "sourceContentHash": "sha256:e41a183610da9c4e",
           "sourceBodyHash": "sha256:d0be44b6916cff4f",
           "translatedAt": "2026-12-15T08:55:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ea2a2e57",
+          "translationLastModified": "2026-12-15T19:32:09+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 35865,
@@ -202622,7 +202622,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/nine-year-compulsory-education.md",
+          "translatedFrom": "History/九年國民義務教育.md",
+          "sourceCommitSha": "e434cc3b86",
+          "sourceContentHash": "sha256:4256b0db324237cc",
+          "sourceBodyHash": "sha256:8cba30c8629a885a",
+          "translatedAt": "2026-12-15T11:10:06.769891+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 41237,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -208021,7 +208034,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/constituent-assembly-taiwan-delegates.md",
+          "translatedFrom": "History/制憲國民大會與臺灣代表.md",
+          "sourceCommitSha": "f7e0226751",
+          "sourceContentHash": "sha256:b9e17fe874686bde",
+          "sourceBodyHash": "sha256:87ed93c4613562e0",
+          "translatedAt": "2026-12-15T08:55:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 34622,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
