@@ -33,10 +33,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/韓國瑜.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:43806fa3b9658513'
-sourceBodyHash: 'sha256:fe00573219684528'
-translatedAt: '2026-11-18T13:57:41.376958+00:00'
+sourceCommitSha: '585ff6641f'
+sourceContentHash: 'sha256:fb78ab971b25b2b5'
+sourceBodyHash: 'sha256:7ed306649a0d3c1b'
+translatedAt: '2026-12-15T19:26:01.338260+00:00'
 ---
 
 # Hần Quốc Du
@@ -163,39 +163,40 @@ Ngày 1 tháng 2 phiên họp đầu tiên, hai đảng Xanh-Trắng phối hợ
 
 Từ bị bãi miễn đến chủ tịch Viện Lập pháp, dùng **3 năm 8 tháng**.
 
-## Kết luận: Hai cuộc sống của một chính trị gia
+## Kết thúc: Hai cuộc đời của một chính trị gia
 
-Câu chuyện của Hần Quốc Du có một khía cạnh ít được xem xét kỹ lưỡng: **anh là chính trị gia đầu tiên trong chế độ dân chủ Đài Loan đồng thời trải qua cảbãi miễn lẫn phục hưng**.
+Câu chuyện của Hàn Quốc Du (Han Kuo-yu) có một khía cạnh ít khi được xem xét kỹ lưỡng: **ông là chính trị gia đầu tiên trong hệ thống dân chủ Đài Loan đồng thời trải qua cả việc bị bãi miễn và sự hồi sinh**.
 
-Từ ngày 6 tháng 6 năm 2020 bị bãi miễn đến ngày 1 tháng 2 năm 2024 ngồi vào vị trí chủ tịch Viện Lập pháp, con đường này không có tiền lệ nào trong bốn mươi năm dân chủ hoá Đài Loan. Trần Thủy Biển bị truy tố sau đó không có phục hưng, Liên Chiến mất chủ tịch rồi rút vào hậu trường, Tống Sở Du từng từ chức chủ tịch Đảng Thân Dân nhiều lần nhưng không quay lại trung tâm quyền lực. Hần Quốc Du là **người duy nhất trải quabãi miễn ở cấp hiến pháp, sau đó lại ngồi vào vị trí cao nhất của Viện Lập pháp cấp hiến pháp**.
+Từ việc bị bãi miễn vào tháng 6 năm 2020 cho đến khi ngồi vào vị trí Viện trưởng Viện Lập pháp vào tháng 2 năm 2024, lộ trình này chưa từng có tiền lệ trong suốt bốn thập kỷ dân chủ hóa của Đài Loan. Trần Thủy Biển (Chen Shui-bian) không hề hồi sinh sau khi bị truy tố; Liên Chiến (Lien Chan) sau khi mất chức Chủ tịch đã lui về hậu trường; Tống Sở Du (James Soong) dù thăng trầm nhiều lần với tư cách Chủ tịch Đảng Dân tiến nhưng chưa từng trở lại trung tâm quyền lực tại trung ương. Hàn Quốc Du là **người duy nhất trải qua việc bị bãi miễn ở cấp độ hiến pháp, sau đó lại ngồi vào vị trí cao nhất trong cơ quan lập pháp của quốc gia**.
 
-Ý nghĩa của chuyện này không nằm ở cá nhân anh. Nó nằm ở **hiệu ứng thực tế của chế độbãi miễn là gì**.
+Ý nghĩa của sự việc này không nằm ở cá nhân ông. Nó nằm ở chỗ **hiệu quả thực tế của chế độ bãi miễn là gì**.
 
-Nhìn từ góc độ thiết kế,bãi miễn là hình phạt tối hậu của nhân dân đối với một quan chức thất chức. Nhưng nhìn từ ví dụ của Hần Quốc Du,bãi miễn thực tế chỉ là "mất đi một chức vụ cụ thể", không phải "mất đi cuộc sống chính trị". Cử tribãi miễn anh khỏi chức thị trưởng Cao Hùng, nhưng không thểbãi miễn anh khỏi chức đại biểu Quốc hội, chủ tịch đảng, hoặc bất kỳ chức vụ nào khác. Anh có thể chờ đợi — chỉ cần chờ cho đến khi một cơ hội mới xuất hiện, anh sẽ quay lại.
+Xét về thiết kế, bãi miễn là hình phạt cuối cùng của người dân đối với những quan chức thiếu trách nhiệm. Nhưng từ ví dụ của Hàn Quốc Du, việc bãi miễn trên thực tế chỉ là "mất đi một chức vụ cụ thể", chứ không phải là "mất đi đời sống chính trị". Việc cử tri bãi miễn ông khỏi chức Thị trưởng Cao Hùng không thể bãi miễn ông khỏi tư cách Ủy viên Lập pháp, Chủ tịch đảng hay bất kỳ chức vụ nào khác. Ông có thể chờ đợi ── chỉ cần chờ đến khi một cơ hội mới xuất hiện, ông có thể trở lại.
 
-Đây là một đặc điểm thú vị của chế độ hiến pháp Đài Loan: **chức vụ riêng lẻ có thể bị bãi miễn, nhưng chính trị gia riêng lẻ không bao giờ bị cấm vĩnh viễn**. Đặc điểm này có ý nghĩa của nó (tránh bách hại chính trị, giữ lại quyền tự do lựa chọn của nhân dân), nhưng cũng có giá cả (chính trị gia thất bại có thể liên tục phục hưng).
+Đây là một đặc điểm thú vị trong chế độ hiến pháp của Đài Loan: **một chức vụ cá nhân có thể bị bãi miễn, nhưng một chính trị gia cá nhân sẽ không bị cấm đoán vĩnh viễn**. Đặc điểm này có lý lẽ riêng (tránh đàn áp chính trị, bảo lưu quyền tự do lựa chọn của người dân), nhưng cũng có cái giá của nó (những chính trị gia thất bại có thể liên tục hồi sinh).
 
-Sự quay lại của Hần Quốc Du vào tháng 2 năm 2024 đã đưa giá cả này lên bề mặt. Khi người bị 930.000 cử tri dùng phiếu bầu đuổi ra khỏi Phủ Thị trưởng, bốn năm sau bước vào Viện Lập pháp tuyên thệ nhậm chức chủ tịch Quốc hội quốc gia cao nhất — 930.000 phiếu bầu của cử tri Cao Hùng có nghĩa gì?
+Sự trở lại vào tháng 2 năm 2024 của Hàn Quốc Du đã đưa cái giá này ra ánh sáng. Khi người từng bị 930.000 cử tri "đá" khỏi chính quyền thành phố Cao Hùng, bốn năm sau lại bước vào hội trường Viện Lập pháp để tuyên thệ nhậm chức vị trí cao nhất của quốc hội toàn quốc ── thì 930.000 lá phiếu của người dân Cao Hùng khi đó có ý nghĩa gì?
 
-Một cách hiểu là: chế độ dân chủ không lưu giữ thù hận.bãi miễn là quyết định cho thời hiện tại, không phải bản án vĩnh viễn.
+Một cách giải thích là: Hệ thống dân chủ không ghi thù. Bãi miễn là quyết định cho thời điểm hiện tại, không phải là bản án vĩnh viễn.
 
-Một cách hiểu khác làbãi miễn trong thiết kế là có hạn chế. Nó bảo vệ quyền "thay đổi một thị trưởng", nhưng không bảo vệ quyền "không bao giờ nhìn thấy người này nữa". Chế độ dân chủ là quy trình, không phải cảm xúc.
+Một cách giải thích khác là: Về mặt thiết kế, bãi miễn có tính giới hạn. Nó bảo đảm quyền "thay thế một thị trưởng", nhưng không bảo đảm quyền "không bao giờ phải nhìn thấy người này nữa". Hệ thống dân chủ là quy trình, không phải cảm xúc.
 
-Sự thật có thể nằm giữa hai khía cạnh. Và chính Hần Quốc Du có lẽ là người được hưởng lợi một cách yên lặng nhất từ lỗ hổng quy trình này.
+Sự thật có lẽ nằm ở giữa cả hai. Và bản thân Hàn Quốc Du có thể là người hưởng lợi thầm lặng nhất từ lỗ hổng quy trình này.
 
 ---
 
 **Đọc thêm**:
 
-- [2026 Cuộc gặp gỡ Trịnh-Tập: Cuộc tái ngộ sau mười năm của các nhà lãnh đạo Quốc-Cộng](/vi/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — Cuộc thương thảo ngân sách Viện Lập pháp tháng 4 năm 2026, được Hần Quốc Du chủ trì; thời điểm cuộc gặp gỡ Trịnh-Tập và điều lệ bổ sung ngân sách Viện Lập pháp, là những sự kiện cùng một tuần
-- [Trịnh Lệ Văn](/vi/people/cheng-li-wun) — Hai nhân vật quan trọng nhất của Quốc Dân Đảng trong năm 2025–2026, một là chủ tịch đảng, một là chủ tịch Viện Lập pháp, đại diện cho các hệ sinh thái khác nhau trong đảng
-- [Tiêu Mỹ Cầm](/vi/people/hsiao-bi-khim) — Đối chiếu đọc: Tiêu Mỹ Cầm mất sáu năm ở Hoa Liên mới thắng một lần đại biểu, Hần Quốc Du chỉ 528 ngày là bị bãi miễn. Đường cong thời gian trong dân chủ có nhiều hình dạng
-- [Môi trường chính trị Đài Loan và hệ thống bầu cử](/vi/society/taiwan-political-landscape-and-electoral-system) — Tại sao chế độ đại biểu không phân khu vực lại cho phép những chính trị gia "bị bãi miễn trước đó" như Hần Quốc Du phục hưng? Câu trả lời nằm trong chính các quy tắc bầu cử
-- [Kha Văn Triết](/vi/people/ko-wen-je) — Một người khác từ người bình thường thành thị trưởng, từ thị trưởng thành ứng viên tổng thống, từ ứng viên tổng thống thành tâm điểm bão tố; cấu trúc "bùng nổ rồi sụp đổ" giữa hai người tương tự nhau
-- [Lữ Tú Yên](/vi/people/lu-hsiu-yan) — Đối cực khác của Hần lưu năm 2018, thị trưởng Đài Trung lật ngược từ đất xanh sang bầu trời xanh cùng năm
-- [Từ Bác Tâm](/vi/people/hsu-chiao-hsin) — Người thúc đẩy chính phiên bản 8.000 tỷ viện trợ quân sự 2026, là người đóng vai trò then chốt trong đàm phán của Hần Quốc Du làm chủ tịch Viện Lập pháp
-- [Kỳ Lân Liên](/vi/people/ji-lin-lian) — Phó chủ tịch 2026–04–29 lên tiếng tại cuộc họp Thường vụ Trung ương "người bán đảng vì danh lợi nên bị loại khỏi đảng", câu nói đó thực ra tác động trực tiếp đến Hần Quốc Du
-- [Tăng Bác Ân](/vi/people/bernard-tseng) — Tháng 12 năm 2019 Hần Quốc Du xuất hiện trên chương trình "Đêm Bác Ân mùa 3 của Thế hệ," điều kiện duy nhất là "không được nói đùa về kiểu tóc", Bác Ân gọi anh là "người quen thuộc nhất với con người lạ nhất"
+- [2026 Hội nghị Trịnh - Tập: 10 phút tái ngộ của các nhà lãnh đạo Quốc Dân Đảng và Cộng sản](/vi/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — Cuộc thương lượng ngân sách tại Viện Lập pháp vào tháng 4 năm 2026 do Hàn Quốc Du chủ trì; thời điểm diễn ra Hội nghị Trịnh - Tập và Điều lệ đặc biệt về ngân sách Viện Lập pháp là trong cùng một tuần.
+- [Trịnh Lệ Văn (Cheng Li-wen)](/vi/people/cheng-li-wun) — Hai nhân vật quan trọng nhất của Quốc Dân Đảng giai đoạn 2025-2026, một người là Chủ tịch đảng, một người là Viện trưởng Viện Lập pháp, đại diện cho các hệ sinh thái khác nhau trong nội bộ đảng.
+- [Tiêu Mỹ Khâm (Hsiao Bi-khim)](/vi/people/hsiao-bi-khim) — Đọc đối chiếu: Tiêu Mỹ Khâm phải mất sáu năm tại Hoa Liên mới thắng được một ghế Ủy viên Lập pháp, trong khi Hàn Quốc Du bị bãi miễn chỉ sau 528 ngày tại Cao Hùng. Đường cong thời gian trong dân chủ có rất nhiều biến số.
+- [Môi trường chính trị và chế độ bầu cử Đài Loan](/vi/society/taiwan-political-landscape-and-electoral-system) — Tại sao chế độ Ủy viên Lập pháp không phân khu lại có thể giúp những "chính trị gia từng bị bãi miễn" như Hàn Quốc Du hồi sinh? Câu trả lời nằm ở chính các quy tắc bầu cử.
+- [柯文哲 (Ko Wen-je)](/vi/people/ko-wen-je) — Một nhân vật khác đi từ người bình thường đến Thị trưởng, từ Thị trưởng đến ứng viên Tổng thống, và từ ứng viên Tổng thống trở thành tâm điểm của những cơn bão dư luận; cấu trúc "thăng trầm đột ngột" của hai người có sự tương đồng.
+- [Hàn lưu (Han Stream)](/vi/politics/han-kuo-yu-wave) — Làn sóng chính trị lấy ông làm trung tâm từ năm 2018 đến 2020: khẩu hiệu, người hâm mộ Hàn, sự lan tỏa và việc bãi miễn.
+- [Lư Tú Yến (Lu Show-ey)](/vi/people/lu-hsiu-yan) — Một cực khác của "Hàn lưu" năm 2018, người cùng năm với Hàn Quốc Du đã lật ngược thế cờ từ vùng đất xanh (Quốc Dân Đảng) sang bầu Thị trưởng Đài Trung.
+- [Từ Xảo Tâm (Hsu Chiao-hsin)](/vi/people/hsu-chiao-hsin) — Người thúc đẩy chính phiên bản 800 tỷ NT$ của tranh cãi mua sắm quân sự năm 2026, là nhân vật then chốt có mặt trong các cuộc thương lượng của Viện trưởng Viện Lập pháp Hàn Quốc Du.
+- [Quý Lân Liên (Ji Lin-lien)](/vi/people/ji-lin-lian) — Phó Chủ tịch tuyên bố tại cuộc họp Trung ương Đảng ngày 29/04/2026 rằng "kẻ bán đảng cầu vinh nên bị khai trừ đảng tịch", đối tượng thực sự mà câu nói đó nhắm tới chính là Hàn Quốc Du.
+- [Tăng Bác Ân (Tseng Po-en)](/vi/people/bernard-tseng) — Tháng 12 năm 2019, Hàn Quốc Du tham gia mùa thứ ba của chương trình "Bo En Nightly Show", yêu cầu duy nhất là "không được đem kiểu tóc ra làm trò đùa", Bo En đã gọi ông là "người lạ quen thuộc nhất".
 
 ## Tài liệu tham khảo
 

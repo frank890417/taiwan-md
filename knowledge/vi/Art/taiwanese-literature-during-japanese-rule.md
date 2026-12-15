@@ -16,17 +16,17 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp'
 imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A5%E8%8C%B6%E8%A1%8C%E5%85%A7%E5%B1%95%E7%A4%BA%E7%9A%84%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Art/日治時期文學.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:ddd002a147d6d0f3'
-sourceBodyHash: 'sha256:e76df226350c4a5f'
-translatedAt: '2026-08-09T11:16:34+08:00'
+sourceCommitSha: '3514d2e772'
+sourceContentHash: 'sha256:8550a0e96ec63328'
+sourceBodyHash: 'sha256:cdac52d716f6cddc'
+translatedAt: '2026-12-15T19:45:26.439595+00:00'
 ---
 
 # Văn học Đài Loan thời kỳ Nhật trị
@@ -47,21 +47,21 @@ Trong năm Ất Vị, ở Đài Loan xuất hiện một lượng lớn các tá
 
 Tuy nhiên, nhiều nhà văn học hơn đã chọn "nội độ" trở lại Trung Quốc đại lục. Sự mất mát nhân tài văn hóa quy mô lớn này đã gây ra một khoảng trống tạm thời trong phát triển văn học Đài Loan. Những nhà văn học ở lại Đài Loan, hoặc dần dần im lặng dưới chính sách văn hóa của Nhật Bản, hoặc đau đớn vật lộn giữa xung đột giữa truyền thống và hiện đại, bản địa và nước ngoài.
 
-## Cuộc tranh luận cũ-mới về văn học: Nước rửa hiện đại hóa
+## Tranh luận văn học mới và cũ: Sự tẩy lễ của tính hiện đại
 
-### Trương Ngã Quân: Tiên phong của phong trào văn học mới
+### Trương Ngã Quân: Người tiên phong của phong trào văn học mới
 
-Năm 1924, một bài viết có tiêu đề "Thư gửi thanh niên Đài Loan" được công bố trên "Đài Loan Dân Báo" (台灣民報), tác giả là Trương Ngã Quân (張我軍) vừa quay trở lại từ Bắc Kinh. Bài viết này kịch liệt chỉ trích những bài thơ và văn chương truyền thống của Đài Loan là "lỗi thời không thể chữa được", chủ trương học tập từ Hỗ Thích (胡適) và những người khác đang thúc đẩy văn học mới, sử dụng văn ngôn bạch thoại để sáng tác.
+Năm 1924, một bài viết mang tên 〈Thư gửi thanh niên Đài Loan〉 được đăng trên tờ 《Đài Loan Dân báo》 (Taiwan Minpao), tác giả là Trương Ngã Quân (Chang Wo-chun), khi đó đang theo học tại Bắc Kinh. Bài viết này đã chỉ trích dữ dội thơ văn truyền thống của Đài Loan là "cũ kỹ, không chịu nổi", đồng thời chủ trương học tập nền văn học mới do Hồ Thích (Hu Shih) và những người khác khởi xướng, sử dụng bạch thoại để sáng tác.
 
-Quan điểm của Trương Ngã Quân gây ra tranh luận kịch liệt. Các nhà văn học truyền thống do Liên Nhạp Đường đại diện quyết liệt phản đối, cho rằng bạch thoại "nông cạn vô vị", làm tổn hại chiều sâu của nền văn hóa Trung Hoa. Những nhà thơ văn học mới dẫn đầu bởi Trương Ngã Quân cho rằng, chỉ bằng cách sử dụng bạch thoại mới có thể bày tỏ tư tưởng cảm xúc của con người hiện đại, mới có thể để văn học thực sự thâm nhập vào dân gian.
+Quan điểm của Trương Ngã Quân đã gây ra những tranh luận gay gắt. Các văn nhân truyền thống, đại diện là Liên Nhã Đường (Lien Ya-tang), kiên quyết phản đối vì cho rằng bạch thoại "nông cạn vô vị", làm tổn hại đến chiều sâu của văn hóa Trung Hoa. Ngược lại, phái văn học mới do Trương Ngã Quân đứng đầu lại cho rằng, chỉ có sử dụng bạch thoại mới có thể diễn đạt được tư tưởng và tình cảm của con người hiện đại, mới có thể đưa văn học thực sự đi sâu vào đời sống nhân dân.
 
-Ý nghĩa của cuộc tranh luận này vượt xa văn học. Nó thực tế là một cuộc thảo luận cơ bản về hướng phát triển văn hóa Đài Loan: Đài Loan có nên bảo tồn truyền thống hay nên tôi luyện hiện đại? Nên duy trì văn hóa tinh hoa hay nên chuyển hướng sang văn hóa đại chúng? Nên kiên trì "Quốc ngữ" (tiếng Trung Hoa) hay nên chấp nhận "Quốc ngữ" (tiếng Nhật)?
+Ý nghĩa của cuộc tranh luận này vượt xa khỏi phạm vi bản thân văn học. Thực chất, đây là một cuộc thảo luận căn bản về hướng phát triển văn hóa của Đài Loan: Đài Loan nên thủ cựu truyền thống hay ôm lấy hiện đại? Nên duy trì văn hóa tinh hoa hay hướng tới văn hóa đại chúng? Nên kiên trì với "Quốc ngữ" (tiếng Trung) hay chấp nhận "Quốc ngữ" (tiếng Nhật)?
 
-### "Đài Loan Dân Báo": Nôi em của văn học mới
+### 《Đài Loan Dân báo》: Cái nôi của văn học mới
 
-"Đài Loan Dân Báo" được thành lập năm 1923 là khu căn cứ trung tâm của phong trào văn học mới. Tờ báo này không chỉ công bố sự kiện thời sự chính trị, mà còn cung cấp vườn cây để công bố văn học mới của Đài Loan. Nhiều tác phẩm đầu kỳ của những nhà văn sau này nổi tiếng đã được công bố trên tờ báo này.
+Tờ 《Đài Loan Dân báo》[^1] được sáng lập vào năm 1923 là trận địa cốt lõi của phong trào văn học mới. Tờ báo này không chỉ đăng tải các thời sự chính trị mà còn cung cấp diễn đàn để công bố nền văn học mới của Đài Loan. Nhiều tác phẩm thời kỳ đầu của các nhà văn nổi tiếng sau này đều được đăng trên tờ báo này.
 
-Các trang văn học của "Đài Loan Dân Báo" thể hiện các đặc điểm rõ ràng của thời đại: một mặt công bố những bài thơ mới, tiểu thuyết, và sản phẩm văn chương sử dụng bạch thoại; mặt khác cũng giữ lại những trang của thơ và từ truyền thống, thể hiện đặc tính chuyển tiếp của cái cũ và cái mới. Điều đáng chú ý là, tờ báo này bắt đầu quan tâm đến những sự thực xã hội địa phương của Đài Loan, paving the way cho văn học chủ nghĩa hiện thực.
+Các chuyên mục văn học của 《Đài Loan Dân báo》 thể hiện rõ nét đặc trưng của thời đại: một mặt đăng tải thơ mới, tiểu thuyết và tản văn sử dụng bạch thoại; mặt khác vẫn duy trì các chuyên mục dành cho thơ từ truyền thống, thể hiện đặc điểm chuyển giao giữa cái mới và cái cũ cùng tồn tại. Đáng chú ý là tờ báo này đã bắt đầu quan tâm đến thực tại xã hội bản địa của Đài Loan, dọn đường cho nền văn học chủ nghĩa hiện thực.
 
 ## Lại Hòa: Cha đẻ của văn học mới Đài Loan
 
@@ -161,14 +161,14 @@ Văn học Đài Loan thời kỳ này, cung cấp những tích lũy thực ch�
 
 ## Đọc thêm
 
-- [Cuộc du hành trên Đài Loan](/vi/art/taiwan-travelogue) — Bộ tiểu thuyết dịch giả của Dương Song Tử 2020, biến những chuyến đi trên đường sắt dọc Đài Loan từ 1938-39 thời kỳ Nhật trị thành những câu chuyện về thực phẩm và quyền lực của hai phụ nữ, nhận được sự xác nhận quốc tế từ NBA 2024 và Giải thưởng Booker Quốc tế 2026 kép
-- [Văn học Đài Loan sau chiến tranh](/vi/art/postwar-taiwanese-literature) — Sau khi khoảng cách ngôn ngữ năm 1945, bản dòng thời kỳ Nhật như Lại Hòa, Lữ Hách Nhược, Trương Văn Hoàn: Diệp Thạch Đào bạch giấy, chủ nghĩa hiện đại, tranh luận nông thôn, thức tỉnh phụ nữ
-- [Văn học Đài Loan sau khi giải tỏa thiết quân luật](/vi/art/post-martial-law-taiwanese-literature) — Nổ lên đa dạng sau khi thiết quân luật bãi bỏ năm 1987
-- [Văn học Đài Loan đương đại](/vi/art/contemporary-taiwanese-literature) — Quốc tế hóa thế kỷ 21, Ngô Minh Ích, văn học kỹ thuật số
-- [Lịch sử Văn học Đài Loan](/vi/art/history-of-taiwanese-literature) — Tổng thể bối cảnh từ Hà Lan, Minh Thanh, thời kỳ Nhật đến đương đại
-- [Lâm Lương](/vi/people/lin-liang-childrens-literature) — Nền tảng tác giả văn học thiếu nhi từ Hạ Môn du hành qua Đài Loan sau chiến tranh, tạo thành mối tương phản của vị trí chính sách ngôn ngữ trước/sau chiến tranh với văn học thời kỳ Nhật trị
-
----
+- [Phong trào Tân văn học Đài Loan](/culture/台灣新文學運動) — Bản thân phong trào diễn ra từ năm 1920 đến 1945: các tạp chí, những cuộc tranh luận, liên minh và việc sử dụng ngôn ngữ nào để viết về Đài Loan
+- [Đứa con mồ côi của Á Châu (亞細亞的孤兒)](/vi/culture/orphan-of-asia) — Tiểu thuyết dài tập bằng tiếng Nhật được Ngô Trác Lưu (Wu Zhuo-liu) viết từ bản thảo chôn giấu vào cuối thời chiến, kể về việc Hồ Thái Minh (Hu Tai-ming) trở thành người xa lạ ở cả Đài Loan, Nhật Bản và Trung Quốc
+- [Đài Loan Man du lục (臺灣漫遊錄)](/vi/art/taiwan-travelogue) — Tiểu thuyết giả dịch của Dương Song Tử (Yang Shuang-tzu) xuất bản năm 2020, tái hiện chuyến hành trình dọc theo tuyến đường sắt xuyên đảo Đài Loan thời kỳ Nhật thuộc năm 1938-39 thành câu chuyện về ẩm thực và quyền lực của hai người phụ nữ; tác phẩm nhận được sự công nhận quốc tế kép tại NBA 2024 và International Booker Prize 2026
+- [Văn học Đài Loan hậu chiến](/vi/art/postwar-taiwanese-literature) — Sự tiếp nối mạch văn học thời Nhật thuộc của Lại Hòa (Lai He), Lữ Hách Nhược (Lü He-ruo) và Trương Văn Hoàn (Zhang Wen-huan) sau sự đứt gãy ngôn ngữ năm 1945: Diệp Thạch Thao (Ye Shi-tao) với "tờ giấy trắng", chủ nghĩa hiện đại, các cuộc tranh luận về thuyết hương thổ và sự thức tỉnh của phụ nữ
+- [Văn học Đài Loan sau giải tỏa thiết quân luật](/vi/art/post-martial-law-taiwanese-literature) — Sự bùng nổ đa dạng sau khi lệnh thiết quân luật được bãi bỏ vào năm 1987
+- [Văn học Đài Loan đương đại](/vi/art/contemporary-taiwanese-literature) — Quốc tế hóa trong thế kỷ 21, Ngô Minh Ích (Wu Ming-yi), văn học kỹ thuật số
+- [Lịch sử văn học Đài Loan](/vi/art/history-of-taiwanese-literature) — Bối cảnh tổng thể từ thời Hà Lan thuộc, thời Minh - Thanh, thời Nhật thuộc cho đến đương đại
+- [Lâm Lương (Lin Liang)](/vi/people/lin-liang-childrens-literature) — Người đặt nền móng cho văn học thiếu nhi, vượt biển từ Hạ Môn đến Đài Loan sau chiến tranh; tạo nên sự đối chiếu về vị thế chính sách ngôn ngữ giữa tiền chiến và hậu chiến so với thời kỳ Nhật thuộc
 
 ## Tài liệu tham khảo
 
