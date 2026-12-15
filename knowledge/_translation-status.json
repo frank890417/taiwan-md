@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T22:42:56+08:00",
-    "zhCommitHead": "5a7a6e0650",
+    "lastUpdated": "2026-12-15T22:47:49+08:00",
+    "zhCommitHead": "37c110c2f7",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1270,
+        "fresh": 1271,
         "stale": 17,
         "metadata_stale": 5,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "fr": {
@@ -196991,8 +196991,8 @@
           "sourceContentHash": "sha256:8087c0af2c269262",
           "sourceBodyHash": "sha256:048e640de7172daf",
           "translatedAt": "2026-12-15T08:55:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "37c110c2",
+          "translationLastModified": "2026-12-15T22:42:56+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 37484,
@@ -208215,7 +208215,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/constituent-assembly-taiwan-delegates.md",
+          "translatedFrom": "History/制憲國民大會與臺灣代表.md",
+          "sourceCommitSha": "f7e0226751",
+          "sourceContentHash": "sha256:b9e17fe874686bde",
+          "sourceBodyHash": "sha256:87ed93c4613562e0",
+          "translatedAt": "2026-12-15T08:55:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 36631,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"

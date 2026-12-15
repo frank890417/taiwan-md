@@ -33,10 +33,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣文化協會.md'
-sourceCommitSha: '00d241c752'
-sourceContentHash: 'sha256:0e3b7d81be6ff6b7'
-sourceBodyHash: 'sha256:fc81ea10752b3295'
-translatedAt: '2026-12-13T09:10:16+08:00'
+sourceCommitSha: 'c99ab425ff'
+sourceContentHash: 'sha256:8869f7703822764e'
+sourceBodyHash: 'sha256:5d310177c603136c'
+translatedAt: '2026-12-15T13:13:01.048971+00:00'
 ---
 
 > **Resumo em 30 segundos:** A Associação Cultural de Taiwan foi fundada em 17 de outubro de 1921, no auditório da Escola de Convento em Daodaocheng, Taipé. Com 1.032 membros, teve Lin Hien-tang como presidente e Chiang Wei-shui como diretor executivo. A organização promoveu o esclarecimento através de palestras culturais, clubes de leitura de jornais, escolas de verão, teatro cultural e o jornal _Taiwan Minpao_. Entre 1923 e 1926, realizaram 798 palestras, com um público oficial de quase 300.000 pessoas. Por volta de 1927, a organização dividiu-se: a ala direita formou o Partido do Povo de Taiwan, enquanto a ala esquerda assumiu a Nova Associação Cultural, voltando-se para o movimento operário e camponês. A organização dissolveu-se em 1931. Em apenas dez anos, ela entregou à sociedade taiwanesa as linguagens da autonomia e da luta de classes simultaneamente. [^1][^3]
@@ -60,13 +60,13 @@ O momento da fundação não foi casual. Em janeiro do mesmo ano, o movimento de
 
 _Grupo de palestras da Associação Cultural de Taiwan fotografado em 1925 no posto de distribuição do Taiwan Minpao, ramo de Hsinchu. Na primeira fila estão Lin Cheng-lu, Lin Hien-tang, Tsai Hui-ju e Yang Chao-chia. Autor desconhecido, domínio público, Wikimedia Commons._
 
-## As "Notas Clínicas" que descreveram Taiwan como um paciente
+## As notas clínicas retratam Taiwan como um paciente
 
-Seis semanas após a fundação, em 28 de novembro de 1921, foi publicado o primeiro número do _Boletim da Associação Cultural de Taiwan_, trazendo as "Notas Clínicas" de Chiang Wei-shui. Ele utilizou o formato de um prontuário médico para descrever Taiwan: o diagnóstico era de que a cultura mundial de Taiwan era uma "criança com deficiência intelectual", causada por "desnutrição intelectual". A prescrição consistia em educação escolar formal, ensino complementar, jardins de infância, bibliotecas e clubes de leitura de jornais — tudo em quantidades máximas — para que o problema fosse curado em vinte anos. [^13]
+Seis semanas após sua fundação, em 28 de novembro de 1921, o primeiro número do 《臺灣文化協會會報》 foi publicado, trazendo as 〈Notas Clínicas〉 de Chiang Wei-shui, datadas de 30 de novembro ao final do texto. Ele utilizou o formato de um prontuário médico para descrever Taiwan: o diagnóstico era de uma criança com deficiência intelectual no contexto da cultura mundial, causada por desnutrição intelectual; a prescrição consistia em educação escolar formal, educação complementar, jardins de infância, bibliotecas e redações de jornais — tudo em quantidades máximas — para que pudesse ser curado em vinte anos. [^13]
 
-Este prontuário serviu como o plano de trabalho da Associação. Clubes de leitura foram estabelecidos em vários locais, oferecendo jornais de Taiwan, do Japão e da China para o público. Palestras ocorriam sucessivamente sobre história geral de Taiwan, higiene popular, história ocidental e economia. A Livraria Wenhua importava livros, e o Central Club reunia as pessoas. Chiang Wei-shui já havia fundado a Companhia Cultural em 1920 para importar livros do Japão e da China; a Associação expandiu essa iniciativa de uma única loja para uma rede em toda a ilha. [^1][^3]
+Este prontuário era o plano de trabalho da Associação Cultural de Taiwan. Redações de jornais foram estabelecidas em diversos locais, oferecendo periódicos de Taiwan, do Japão e da China para leitura do público. Palestras ocorriam uma após a outra, abordando temas como história geral de Taiwan, higiene popular, história ocidental e economia. A livraria Cultural introduzia livros, enquanto o Clube Central reunia pessoas. Em 1920, Chiang Wei-shui havia fundado primeiro uma empresa cultural para importar livros do Japão e da China; a Associação expandiu essa iniciativa de uma única loja para uma rede em toda a ilha. [^1][^3]
 
-> 📝 **Nota do Curador**: O que mais se cita nas "Notas Clínicas" é o diagnóstico, mas o que menos se nota é que a prescrição consistia inteiramente em infraestrutura educacional. A Associação não era apenas um grupo de palestrantes; ela pretendia construir a base cultural pública que o governo colonial negava aos taiwaneses: bibliotecas, clubes de leitura e escolas. As palestras eram apenas o método para atrair as pessoas.
+> 📝 **Nota do curador**: O que mais se cita nas 〈Notas Clínicas〉 é o diagnóstico; o que menos se nota é que a prescrição consiste inteiramente em infraestruturas educacionais. Desde o início, a Associação não era apenas um grupo de palestrantes; ela pretendia construir a infraestrutura cultural pública que o governo colonial negava aos taiwaneses: bibliotecas, redações de jornais e escolas. As palestras eram apenas o método para atrair as pessoas.
 
 ## Oito centenas de palestras em templos e cinemas
 
@@ -153,12 +153,12 @@ Outro legado da Associação foi o método. Palestras, clubes de leitura, escola
 
 ## Leitura Complementar
 
-- [Movimento de Petição para a Criação da Assembleia de Taiwan](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%AB%8B%E9%A1%98%E9%81%8B%E5%8B%95/) — A vertente política paralela à Associação
-- [Taiwan Minpao](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1/) — A história jornalística do órgão oficial da Associação
-- [Lin Hien-tang](https://taiwan.md/people/%E6%9E%97%E7%8D%BB%E5%A0%82/) — A linha dos cavalheiros liderada pelo presidente da Associação
-- [Despertando a alma dos taiwaneses](/history/喚醒台灣人的靈魂) — Uma perspectiva diferente: como a identidade "taiwanesa" foi construída e quem foi deixado de fora
-- [Partido do Povo de Taiwan (1927)](/history/臺灣民眾黨（1927年）) — O partido formado pela ala direita após a divisão; não tem relação com o partido de 2019
-- [Novo Movimento Cultural de Taiwan](/culture/台灣新文學運動) — A geração de escritores que floresceu ao lado das palestras
+- [O movimento de petição para a criação da Assembleia de Taiwan](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%AB%8B%E9%A1%98%E9%81%8B%E5%8B%95/) — O ciclo político que ocorreu paralelamente à Associação Cultural de Taiwan
+- [Taiwan Minpao](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1/) — A história editorial do jornal oficial da Associação Cultural de Taiwan
+- [Lin Hsien-tang](https://taiwan.md/people/%E6%9E%97%E7%8D%BB%E5%A0%82/) — A abordagem de um cavalheiro seguida pelo líder da Associação Cultural de Taiwan
+- [Despertando a alma dos taiwaneses](/pt/history/awakening-taiwanese-identity-1920s) — O mesmo período histórico sob outro ângulo: como a identidade "taiwanesa" foi formulada e quem ficou de fora
+- [Partido do Povo de Taiwan (1927)](/pt/history/taiwanese-peoples-party-1927) — Um partido formado pela ala direita após a cisão de 1927; não tem relação com o partido de mesmo nome fundado em 2019
+- [Movimento da Nova Literatura de Taiwan](/pt/culture/taiwan-new-literature-movement) — A geração de escritores que surgiu ao lado das tribunas de discurso
 
 ## Fontes das Imagens
 
