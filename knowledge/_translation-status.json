@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T15:54:45+08:00",
-    "zhCommitHead": "47705331f5",
+    "lastUpdated": "2026-12-15T15:59:12+08:00",
+    "zhCommitHead": "0ddd3a2f99",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1275,
+        "fresh": 1276,
         "stale": 6,
         "metadata_stale": 6,
-        "missing": 24,
+        "missing": 23,
         "orphan": 0
       },
       "ja": {
@@ -140513,8 +140513,8 @@
           "sourceContentHash": "sha256:b9fcebae450b7cc6",
           "sourceBodyHash": "sha256:8e85b124b5c4181a",
           "translatedAt": "2026-12-15T07:49:05.392093+00:00",
-          "translationLastCommit": "b47f54dd",
-          "translationLastModified": "2026-11-27T13:14:45+08:00",
+          "translationLastCommit": "0ddd3a2f",
+          "translationLastModified": "2026-12-15T15:54:45+08:00",
           "inferred": false,
           "footnoteDefs": 6,
           "bytes": 21580,
@@ -188353,8 +188353,8 @@
           "sourceContentHash": "sha256:c85026e28d80cf65",
           "sourceBodyHash": "sha256:03d08a9a7732fc3b",
           "translatedAt": "2026-12-15T07:00:56.952220+00:00",
-          "translationLastCommit": "2ce8b5e2",
-          "translationLastModified": "2026-12-13T14:56:51+08:00",
+          "translationLastCommit": "0ddd3a2f",
+          "translationLastModified": "2026-12-15T15:54:45+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 25861,
@@ -203135,8 +203135,8 @@
           "sourceContentHash": "sha256:6dd48b99c1028485",
           "sourceBodyHash": "sha256:9ecd68f2c12a8eef",
           "translatedAt": "2026-12-15T06:23:40.102766+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "0ddd3a2f",
+          "translationLastModified": "2026-12-15T15:54:45+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 30003,
@@ -212695,7 +212695,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/march-19-shooting-incident.md",
+          "translatedFrom": "History/三一九槍擊案.md",
+          "sourceCommitSha": "d4fb69223f",
+          "sourceContentHash": "sha256:bdcaad388379df87",
+          "sourceBodyHash": "sha256:5189afcd2a39810e",
+          "translatedAt": "2026-12-15T08:55:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 36687,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/march-19-shooting-incident.md",
