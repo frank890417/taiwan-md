@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T23:19:52+08:00",
-    "zhCommitHead": "cf8c024085",
+    "lastUpdated": "2026-12-15T23:21:50+08:00",
+    "zhCommitHead": "0fad94c31f",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1249,
+        "fresh": 1250,
         "stale": 25,
         "metadata_stale": 10,
-        "missing": 27,
+        "missing": 26,
         "orphan": 0
       },
       "ar": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 36,
         "metadata_stale": 37,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       }
     },
@@ -106757,8 +106757,8 @@
           "sourceContentHash": "sha256:267489414d60086d",
           "sourceBodyHash": "sha256:47feed58c2dbb0a9",
           "translatedAt": "2026-12-15T08:55:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "0fad94c3",
+          "translationLastModified": "2026-12-15T23:19:53+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 34309,
@@ -199200,7 +199200,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/kingdom-of-middag.md",
+          "translatedFrom": "History/大肚王國.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:ca581d97a73f60d8",
+          "sourceBodyHash": "sha256:0664d221de689a30",
+          "translatedAt": "2026-12-15T15:09:21.525873+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 84929,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/kingdom-of-middag.md",
@@ -208270,8 +208283,8 @@
           "sourceContentHash": "sha256:b9e17fe874686bde",
           "sourceBodyHash": "sha256:87ed93c4613562e0",
           "translatedAt": "2026-12-15T08:55:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "0fad94c3",
+          "translationLastModified": "2026-12-15T23:19:53+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 32784,
@@ -247562,7 +247575,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Culture/orphan-of-asia.md",
+          "translatedFrom": "Culture/亞細亞的孤兒.md",
+          "sourceCommitSha": "f58604e1a9",
+          "sourceContentHash": "sha256:6c9eb2dc2c49c521",
+          "sourceBodyHash": "sha256:cdbf3200721cd5a7",
+          "translatedAt": "2026-12-15T08:55:55+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 31854,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
