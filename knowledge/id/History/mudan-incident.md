@@ -21,10 +21,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: 'f2e8825356'
-sourceContentHash: 'sha256:977021b4202a6bc2'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:719a886d81b18943'
 sourceBodyHash: 'sha256:1e71abc48690e198'
-translatedAt: '2026-12-12T21:06:01.499880+00:00'
+translatedAt: '2026-12-15T06:17:37.434197+00:00'
 ---
 
 **Ringkasan 30 Detik:** Pada tahun 1874, Jepang dengan alasan kematian warga Ryukyu, mengirim Saigō Tsugumichi memimpin pasukan mendarat di Taiwan. Konflik ini mencapai puncaknya di Medan Perang Kuno Shimen, dan berakhir dengan Dinasti Qing membayar 500.000 tael perak serta mengakui "kewajiban melindungi rakyat" Jepang. Peristiwa ini mengakhiri loyalitas ganda Ryukyu, mendorong Dinasti Qing memulai kebijakan "Kaishan Fufan" (membuka gunung dan menenangkan orang asli), mendorong Taiwan ke panggung tata kelola modernisasi secara resmi.
@@ -97,9 +97,10 @@ Hari ini memasuki Medan Perang Kuno Shimen, lembah tetap curam, tapi bau bedak t
 
 ## Bacaan Lanjutan
 
-- [Peristiwa Rover dan Coqnif](/id/history/rover-incident-and-tauketok) — Kejadian tenggelam kapal lain dan benturan kedaulatan
-- [Era Pemerintahan Qing](/id/history/qing-dynasty-rule) — Titik balik pemerintahan sebelum dan sesudah Kai Shan Fu Fan
-- [Lee Sian-ti](/id/people/charles-le-gendre) — Konsultan Amerika di balik layar peristiwa
+- [Insiden Luo Fa-hao dan Cho Ki-to](/id/history/rover-incident-and-tauketok) — Kecelakaan laut lainnya dan benturan kedaulatan
+- [Era Pemerintahan Qing](/id/history/qing-dynasty-rule) — Perubahan tata kelola sebelum dan sesudah kebijakan Kaishan Fufan
+- [George Leslie Mackay](/id/people/charles-le-gendre) — Penasihat Amerika di balik peristiwa tersebut
+- [Kaishan Fufan](/id/history/opening-the-mountains-pacifying-indigenous) — Upaya Dinasti Qing membuka jalan ke wilayah pegunungan setelah peristiwa tersebut, serta penghapusan larangan menyeberang ke Taiwan dan memasuki gunung, beserta respons dari berbagai komunitas masyarakat asli
 
 ## Referensi
 
