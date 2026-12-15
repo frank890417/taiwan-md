@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T07:58:46+08:00",
-    "zhCommitHead": "daaed35369",
+    "lastUpdated": "2026-12-15T08:03:02+08:00",
+    "zhCommitHead": "6bfb2cdfd2",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1257,
+        "fresh": 1258,
         "stale": 16,
         "metadata_stale": 9,
-        "missing": 29,
+        "missing": 28,
         "orphan": 0
       },
       "hi": {
@@ -196303,8 +196303,8 @@
           "sourceContentHash": "sha256:c4fdaa2d18f3ff36",
           "sourceBodyHash": "sha256:07db5244dc971700",
           "translatedAt": "2026-12-15T05:55:01+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6bfb2cdf",
+          "translationLastModified": "2026-12-15T07:58:46+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 34125,
@@ -210903,8 +210903,8 @@
           "sourceContentHash": "sha256:4d19e2faf1966466",
           "sourceBodyHash": "sha256:85ffdbf48343dcb7",
           "translatedAt": "2026-12-15T05:55:01+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6bfb2cdf",
+          "translationLastModified": "2026-12-15T07:58:46+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 31167,
@@ -215105,7 +215105,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/taiwanese-peoples-party-1927.md",
+          "translatedFrom": "History/臺灣民眾黨（1927年）.md",
+          "sourceCommitSha": "096faa6410",
+          "sourceContentHash": "sha256:12330f51e22376f6",
+          "sourceBodyHash": "sha256:7774074c47a08b47",
+          "translatedAt": "2026-12-15T05:55:01+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 32040,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -234424,8 +234437,8 @@
           "sourceContentHash": "sha256:01c4f0dc3dfa933b",
           "sourceBodyHash": "sha256:c1ede9465642c15f",
           "translatedAt": "2026-12-14T22:20:01.494942+00:00",
-          "translationLastCommit": "c74740bd",
-          "translationLastModified": "2026-12-12T23:33:03+08:00",
+          "translationLastCommit": "6bfb2cdf",
+          "translationLastModified": "2026-12-15T07:58:46+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 50021,
