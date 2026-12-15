@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T18:06:32+08:00",
-    "zhCommitHead": "e56a7f8f16",
+    "lastUpdated": "2026-12-15T18:17:53+08:00",
+    "zhCommitHead": "d27d118061",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1256,
+        "fresh": 1257,
         "stale": 19,
         "metadata_stale": 3,
-        "missing": 33,
+        "missing": 32,
         "orphan": 0
       },
       "id": {
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1272,
+        "fresh": 1273,
         "stale": 11,
         "metadata_stale": 6,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "hi": {
@@ -95304,8 +95304,8 @@
           "sourceContentHash": "sha256:40b873b8795d62ec",
           "sourceBodyHash": "sha256:fa88e746c0d0d0a8",
           "translatedAt": "2026-12-15T08:34:22.126113+00:00",
-          "translationLastCommit": "23bc9345",
-          "translationLastModified": "2026-10-16T07:33:02+08:00",
+          "translationLastCommit": "d27d1180",
+          "translationLastModified": "2026-12-15T18:06:33+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 21906,
@@ -207096,7 +207096,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/lohan-jiao.md",
+          "translatedFrom": "History/羅漢腳.md",
+          "sourceCommitSha": "abb6be3713",
+          "sourceContentHash": "sha256:1d845e1ea7b3dab8",
+          "sourceBodyHash": "sha256:ebf68b03d110c8f2",
+          "translatedAt": "2026-12-15T08:55:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 52938,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/lohan-jiao.md",
@@ -257534,7 +257547,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/taiwan-new-literature-movement.md",
+          "translatedFrom": "Culture/台灣新文學運動.md",
+          "sourceCommitSha": "0ca34d3fee",
+          "sourceContentHash": "sha256:01463e2b0cd502f4",
+          "sourceBodyHash": "sha256:92d25868d8f18ae1",
+          "translatedAt": "2026-12-15T08:55:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 36156,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
