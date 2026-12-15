@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T21:03:51+08:00",
-    "zhCommitHead": "22fd7c163d",
+    "lastUpdated": "2026-12-15T21:11:42+08:00",
+    "zhCommitHead": "678d5b4780",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1264,
+        "fresh": 1265,
         "stale": 14,
         "metadata_stale": 10,
-        "missing": 23,
+        "missing": 22,
         "orphan": 0
       },
       "pt": {
@@ -196972,7 +196972,20 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/first-steam-locomotive-tengyun.md",
+          "translatedFrom": "History/第一輛蒸汽火車.md",
+          "sourceCommitSha": "d99c815691",
+          "sourceContentHash": "sha256:8087c0af2c269262",
+          "sourceBodyHash": "sha256:048e640de7172daf",
+          "translatedAt": "2026-12-15T08:55:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 37484,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/History/first-steam-locomotive-tengyun.md",
@@ -255688,8 +255701,8 @@
           "sourceContentHash": "sha256:037bcb95b5f3afea",
           "sourceBodyHash": "sha256:60c80b98cc2e9145",
           "translatedAt": "2026-12-15T08:55:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "678d5b47",
+          "translationLastModified": "2026-12-15T21:03:51+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 39857,
