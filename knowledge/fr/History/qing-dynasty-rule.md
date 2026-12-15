@@ -9,17 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
 imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-11-29T18:55:59.225190+00:00'
+translatedAt: '2026-12-15T20:31:38.989995+00:00'
 ---
 
 # L'époque de la domination Qing
@@ -88,7 +88,10 @@ Cette résistance est interprétée dans l'histoire taïwanaise ultérieure comm
 
 Cet article utilise le terme « **période de domination Qing** » (_Qing Zhi Shi Qi_). Dans le milieu historiographique taïwanais, la dénomination courante de cette période fait l'objet de divergences : « 清治 » (_Qing Zhi_, « gouvernance Qing ») met l'accent sur l'acte administratif et a une connotation plus neutre ; « 清領 » (_Qing Ling_, « occupation Qing ») porte une nuance de contestation souveraineté et est plus couramment utilisé dans les perspectives historiques mettant l'accent sur la subjectivité taïwanaise. Les deux termes sont utilisés dans les contextes académiques et éducatifs. Cet article choisit « 清治 » dans un souci de présentation neutre, sans présupposé de position politique.
 
-## Pour aller plus loin
+## Lectures complémentaires
 
-- [Campagne de Yiwei](/fr/history/1895-taiwan-resistance-war) — La fin de la période Qing : la cession de Taïwan par le traité de Shimonoseki en 1895 et la résistance de la République démocratique de Taïwan
-- [Période hollandaise, espagnole et des Zheng](/fr/history/dutch-spanish-and-koxinga-era) — L'histoire de Taïwan avant la domination Qing
+- [La bataille de l'乙未之役](/fr/history/1895-taiwan-resistance-war) — La fin de l'ère Qing : la cession de Taïwan par le traité de Shimonoseki en 1895 et la résistance du République de Taïwan (Taiwan Democratic State)
+- [L'époque hollandaise, espagnole et Koxinga](/fr/history/dutch-spanish-and-koxinga-era) — L'histoire de Taïwan avant l'administration Qing
+- [Les frontières des populations autochtones et les peuples indigènes](/fr/history/qing-indigenous-boundary) — Les bornes, les fossés de terre et les délimitations successives depuis 1722
+- [La politique de pacification des populations indigènes (開山撫番)](/fr/history/opening-the-mountains-pacifying-indigenous) — L'ouverture des routes vers l'arrière-pays par la cour Qing après 1875 et la résistance des différentes communautés autochtones
+- [Le traité de Shimonoseki](/fr/history/treaty-of-shimonoseki) — Le texte du traité cédant Taïwan au Japon en 1895 et ses suites

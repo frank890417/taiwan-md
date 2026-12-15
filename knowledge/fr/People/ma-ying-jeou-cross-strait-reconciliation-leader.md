@@ -28,17 +28,17 @@ sporeLinks:
     platform: 'x'
     date: '2026-05-23'
     url: 'https://x.com/taiwandotmd/status/2057861183848550878'
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'People/馬英九.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:0c07b090d737b0e5'
-sourceBodyHash: 'sha256:e2df2e775fda5f60'
-translatedAt: '2026-09-26T11:45:53+08:00'
 image: '/article-images/people/ma-xi-meeting-singapore-2015.webp'
 imageCredit: '總統府'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://www.flickr.com/photos/presidentialoffice/22472046408'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'People/馬英九.md'
+sourceCommitSha: 'eade01461d'
+sourceContentHash: 'sha256:8ecc4e36b7e81b96'
+sourceBodyHash: 'sha256:fcd56ff9dd3b6429'
+translatedAt: '2026-12-15T21:04:02.521542+00:00'
 ---
 
 # Ma Ying-jeou : docteur en droit de Harvard entré au bureau de Chiang Ching-kuo comme traducteur anglais, président pendant huit ans appuyé sur une image d'« intégrité », qui a laissé derrière lui les deux rives, les Tournesols et le 22K
@@ -198,25 +198,25 @@ Le contexte de cette affaire est celui de l'« affaire de discipline financière
 
 Cette actualité n'est pas encore terminée, et la société taïwanaise n'a pas non plus trouvé de consensus.
 
-## Ces 80 secondes et ces 16 secondes, ce jeune homme rentré à Taipei en 1981
+## Ces 80 secondes et ces 16 secondes : le jeune homme de 1981 revenu à Taipei
 
-Le 10 avril 2024, dans le hall Est du Grand Palais du Peuple à Pékin, un lapsus lui fait dire « République de Chine » au lieu de « nation chinoise », qu'il corrige aussitôt. Seize ans plus tôt, il avait écrit dans son discours d'investiture comme douzième président : « Ying-jeou est convaincu que la clé de la résolution finale des questions inter-détroit ne réside pas dans le litige de souveraineté, mais dans le mode de vie et les valeurs fondamentales. »
+Le 10 avril 2024, dans le grand hall du Grand Palais du Peuple à Pékin, il a commis un lapsus en disant « République de Chine » au lieu de « Nation chinoise », avant de se reprendre immédiatement. Seize ans plus tôt, dans son discours d'investiture en tant que 12e président, il avait écrit : « Ying-jeou est convaincu que la clé de la résolution finale de la question des deux rives du détroit ne réside pas dans les différends de souveraineté, mais dans les modes de vie et les valeurs fondamentales. »
 
-Le 22 mai 2026, il lève la main face à la caméra dans une vidéo et dit : « Maître, est-ce que ça prouve que je ne suis pas atteint de démence ? » Le jeune homme de 31 ans qui, en 1981, était rentré à Taipei avec un SJD de Harvard en droit maritime, entré au Bureau présidentiel comme traducteur anglais sur la recommandation de Fredrick Chien, se trouve, face à cette caméra, à quarante-cinq ans de distance.
+Le 22 mai 2026, dans une vidéo, il a levé la main face à la caméra en disant : « Maître, cela prouve-t-il que je n'ai pas de démence ? » Ce jeune homme de 31 ans qui, en 1981, était revenu à Taipei avec un doctorat (_SJD_) en droit de la mer de Harvard et avait été introduit à la Présidence comme traducteur d'anglais sur recommandation de Chien Fu, est désormais à quarante-cinq ans de cette caméra.
 
-La poignée de main de 80 secondes au Shangri-La de Singapour avait duré 1 minute 20 secondes. Celle du Grand Palais du Peuple à Pékin a duré 16 secondes. Un même homme, deux moments historiques : la société taïwanaise, aujourd'hui encore, continue de le retenir de manières différentes.
+Les 80 secondes à Singapour, les 16 secondes à Pékin : une seule et même personne, deux moments historiques, et la société taïwanaise qui continue, encore aujourd'hui, de s'en souvenir de différentes manières.
 
 🧬
 
 ---
 
-**Pour aller plus loin :**
+**Lectures complémentaires** :
 
-- [Mouvement des Tournesols](/fr/society/sunflower-movement) — l'occupation de l'hémicycle du 18 mars au 10 avril 2014, comment un mouvement anti-accord sur le commerce des services est devenu le rite de passage de la société civile taïwanaise
-- [Tsai Ing-wen](/fr/people/tsai-ing-wen) — sa successeure, adversaire du débat ECFA de 2010, rassembleuse du camp de l'opposition après les Tournesols
-- [Chen Shui-bian](/fr/people/chen-shui-bian-controversial-president) — son adversaire à l'élection de maire de Taipei de 1998, dirigeant de l'alternance politique de 2000
-- [Les mèmes de Ma Ying-jeou](/fr/society/ma-ying-jeou-meme) — bois de cerf, boîte-repas, logements permanents de style provençal, poignée de la mort : comment 19 mèmes Internet sont devenus l'autre visage de son image publique
-- [Crises du détroit de Taïwan et évolution des relations inter-détroit](/fr/history/taiwan-strait-crises-and-cross-strait-relations) — la place de la rencontre Ma-Xi et de l'ECFA dans le long arc des relations à travers le détroit
+- [Mouvement des fleurs de soleil](/fr/society/sunflower-movement) — L'occupation du Parlement du 18 mars au 10 avril 2014 : comment un mouvement contre l'accord de libre-échange est devenu le rite de passage de la société civile taïwanaise.
+- [Tsai Ing-wen](/fr/people/tsai-ing-wen) — Sa successeure à la présidence, adversaire lors du débat sur l'ECFA en 2010 et unificatrice de l'opposition après le mouvement des fleurs de soleil.
+- [Chen Shui-bian](/fr/people/chen-shui-bian-controversial-president) — Adversaire lors de l'élection du maire de Taipei en 1998 et leader de l'alternance politique en 2000.
+- [Mèmes de Ma Ying-jeou](/fr/society/ma-ying-jeou-meme) — Velours de cerf, bento, maison permanente de Provence, « poignée de la mort » : comment 19 mèmes Internet sont devenus un autre visage de son image publique.
+- [Crise du détroit et évolution des relations inter-détroit](/fr/history/taiwan-strait-crises-and-cross-strait-relations) — La place de la rencontre Ma-Xi et de l'ECFA dans la longue trajectoire des relations dans le détroit de Taïwan.
 
 ---
 
