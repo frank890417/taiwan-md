@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T11:04:18+08:00",
-    "zhCommitHead": "563db04e7a",
+    "lastUpdated": "2026-12-15T11:07:45+08:00",
+    "zhCommitHead": "c5583b9c45",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,9 +20,9 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1265,
+        "fresh": 1266,
         "stale": 9,
-        "metadata_stale": 11,
+        "metadata_stale": 10,
         "missing": 26,
         "orphan": 0
       },
@@ -108,9 +108,9 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1206,
+        "fresh": 1207,
         "stale": 39,
-        "metadata_stale": 40,
+        "metadata_stale": 39,
         "missing": 26,
         "orphan": 0
       }
@@ -39605,8 +39605,8 @@
           "sourceContentHash": "sha256:68ab6c709395c55e",
           "sourceBodyHash": "sha256:04e1789e671b6987",
           "translatedAt": "2026-12-15T08:55:55+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c5583b9c",
+          "translationLastModified": "2026-12-15T11:04:19+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 25256,
@@ -48924,20 +48924,18 @@
         "de": {
           "path": "de/Art/history-of-taiwanese-literature.md",
           "translatedFrom": "Art/台灣文學史.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:894f1af0d29b3b98",
+          "sourceCommitSha": "bc7732be27",
+          "sourceContentHash": "sha256:db5be520a5e05dc7",
           "sourceBodyHash": "sha256:b3ce615995198c0c",
-          "translatedAt": "2026-11-17T17:49:49.953423+00:00",
+          "translatedAt": "2026-12-15T03:04:52.902095+00:00",
           "translationLastCommit": "14c81397",
           "translationLastModified": "2026-11-18T02:23:39+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 25363,
+          "bytes": 25861,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -211142,20 +211140,18 @@
         "en": {
           "path": "en/History/sinckan-manuscripts.md",
           "translatedFrom": "History/新港文書.md",
-          "sourceCommitSha": "a78bf6d6ac",
-          "sourceContentHash": "sha256:ec357434d2ab4833",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:cdbc8bf555cf5534",
           "sourceBodyHash": "sha256:9729ff78cf054225",
-          "translatedAt": "2026-12-13T09:10:01+08:00",
+          "translatedAt": "2026-12-15T08:55:12+08:00",
           "translationLastCommit": "b55f05a1",
           "translationLastModified": "2026-12-13T16:14:17+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 22495,
+          "bytes": 23059,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/sinckan-manuscripts.md",
@@ -211340,8 +211336,8 @@
           "sourceContentHash": "sha256:cdbc8bf555cf5534",
           "sourceBodyHash": "sha256:9729ff78cf054225",
           "translatedAt": "2026-12-15T08:55:55+08:00",
-          "translationLastCommit": "fbbc62c7",
-          "translationLastModified": "2026-12-13T17:35:29+08:00",
+          "translationLastCommit": "c5583b9c",
+          "translationLastModified": "2026-12-15T11:04:19+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 25227,
