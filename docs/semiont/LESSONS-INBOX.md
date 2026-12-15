@@ -332,6 +332,20 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-15 twmd-maintainer-daily — 分岔偵測把設計內的推送延遲也算成真分岔
+
+- **pattern**: `divergence-detector-counts-designed-push-lag`
+- **原則**：`main...origin/main` 兩邊都大於零，只說明兩邊各有 commit，沒說明兩邊改到同一批檔。push-every 本來就最多延遲三小時才推，只要這段時間裡別台機器推一次，早班就會量到「真分岔」，然後照 §1.1b 凍結 babel、砍掉跑到一半的翻譯
+- **觸發**：12-15 開班量到 11/1。origin 那一個 commit 只動了三個回報分流檔，本機 11 個 commit 全是 babel 譯文，兩側交集 0 檔；resolve／dedupe／align 全是 0，verify 0 篇不合格。為了合併這兩邊，本班 `launchctl remove` 了 nightly，同時中止兩個正在翻 ja、ko 第二輪的 worker。同一時間 08:37 的心跳把「推送停在 06:43」記成要翻譯班查的異常，實際上 push-every 05:34 剛推過、三小時門檻還沒到
+- **可能層級**：MAINTAINER-PIPELINE §Step 1.1b 偵測段
+- **instances**：
+  - 2026-12-13 maintainer-am：9/24，最後由 push-every 收斂
+  - 2026-12-14 maintainer-am：12/64，零衝突，走 push-every 收斂（該班自記「沒走 12 步：無衝突、無同源雙檔」）
+  - 2026-12-15 maintainer-daily：11/1，零交集，照 12 步凍結後合併（`b38c5a4712`）
+- **相關**：`pre-push-gate-outlasts-peer-push-interval`；REFLEXES #68
+- **verification_count**: 3
+- **候選機械化**：§1.1b 偵測後先量 `git diff --name-only main...origin/main` 與 `origin/main...main` 的交集，交集 0 時先跑 `babel-push-every --once --min 1`（它本來就會合併 origin 再推），不凍結 dispatcher；交集大於 0 才走 12 步。屬 pipeline 判準改動，交 distill
+
 ### 2026-12-13 twmd-routine-audit-weekly — host-ok-is-the-exit-code-not-the-outcome：排程宿主把「程序結束」記成 ok，班自己寫下的未完成與待決題沒有收件人
 
 - **pattern**: `host-ok-is-the-exit-code-not-the-outcome`
