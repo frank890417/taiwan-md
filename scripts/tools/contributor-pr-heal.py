@@ -332,6 +332,13 @@ def main() -> int:
 
     files: list[Path] = [Path(f) for f in args.files]
     if args.from_pr:
+        # 安全（2026-12-15 威脅模型路徑 1）：PR 動到內容以外的路徑時，這支本身仍然安全
+        # （只用 gh api 抓檔案內容，不執行投稿者的程式），但後續任何「切到 PR 分支、
+        # 在那棵樹上跑工具或 commit」都不准。先把這件事印在最前面。
+        subprocess.run(
+            [sys.executable, str(REPO / "scripts/tools/pr-safety-check.py"), str(args.from_pr)],
+            cwd=REPO, check=False,
+        )
         pr_files = _files_from_pr(args.from_pr)
         if not args.no_checkout:
             for f in pr_files:
