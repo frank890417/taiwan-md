@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T04:21:31+08:00",
-    "zhCommitHead": "87d78cfcf2",
+    "lastUpdated": "2026-12-16T04:22:57+08:00",
+    "zhCommitHead": "09187c9af9",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1223,
-        "stale": 35,
+        "fresh": 1224,
+        "stale": 34,
         "metadata_stale": 37,
         "missing": 16,
         "orphan": 0
@@ -37280,18 +37280,18 @@
         "de": {
           "path": "de/Technology/taiwan-audio-industry-development.md",
           "translatedFrom": "Technology/台灣音響產業發展.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:191d728a3d2dbffa",
-          "sourceBodyHash": "sha256:ed41f6caa1b5d8ba",
-          "translatedAt": "2026-11-19T00:00:36.697248+00:00",
+          "sourceCommitSha": "301e4e5a4e",
+          "sourceContentHash": "sha256:118ecb4a3e16ef86",
+          "sourceBodyHash": "sha256:f60423948d02378a",
+          "translatedAt": "2026-12-16T02:46:19+08:00",
           "translationLastCommit": "4b84a5d3",
           "translationLastModified": "2026-11-19T09:42:04+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 16639,
+          "footnoteDefs": 7,
+          "bytes": 7194,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (7→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -138860,11 +138860,11 @@
           "sourceContentHash": "sha256:cfdb67e4f6d79e4c",
           "sourceBodyHash": "sha256:f6cbd03eced491a2",
           "translatedAt": "2026-12-15T18:48:57.591178+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "09187c9a",
+          "translationLastModified": "2026-12-16T04:21:32+08:00",
           "inferred": false,
           "footnoteDefs": 74,
-          "bytes": 84981,
+          "bytes": 84987,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -151241,8 +151241,8 @@
           "sourceContentHash": "sha256:fe4a27768208a776",
           "sourceBodyHash": "sha256:27acf02a18588fce",
           "translatedAt": "2026-12-16T02:45:55+08:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "09187c9a",
+          "translationLastModified": "2026-12-16T04:21:32+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 13920,
@@ -154935,8 +154935,8 @@
           "sourceContentHash": "sha256:1341b7115d5589e3",
           "sourceBodyHash": "sha256:bd0e132f8badc4aa",
           "translatedAt": "2026-12-15T19:42:16.244165+00:00",
-          "translationLastCommit": "210f1cdf",
-          "translationLastModified": "2026-11-18T13:05:05+08:00",
+          "translationLastCommit": "09187c9a",
+          "translationLastModified": "2026-12-16T04:21:32+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 69428,

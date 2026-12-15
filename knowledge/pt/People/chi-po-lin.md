@@ -39,10 +39,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/齊柏林.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:efe5b480b7638fd0'
-sourceBodyHash: 'sha256:5b8e0366beca56d2'
-translatedAt: '2026-11-18T03:52:42.451945+00:00'
+sourceCommitSha: 'd399baf40f'
+sourceContentHash: 'sha256:1341b7115d5589e3'
+sourceBodyHash: 'sha256:bd0e132f8badc4aa'
+translatedAt: '2026-12-15T20:14:53.152917+00:00'
 ---
 
 # Chih Pei-lin: O funcionário público que filmava rodovias e hipotecou a casa para filmar 《Seeing Taiwan》
@@ -205,22 +205,23 @@ A lista do Executivo Yuan e o processo da Asia Cement
 Fonte: Executivo Yuan, Tribunal Administrativo Supremo, Centro de Informações Ambientais, Sing Tao
 ```
 
-## Dos helicópteros alugados pela Administração de Engenharia de Rodovias ao satélite a 561 quilômetros de distância
+## Do helicóptero alugado da Autoridade de Engenharia Rodoviária ao satélite a 561 quilômetros de distância
 
-Às 2h44 da manhã do dia 29 de novembro de 2025, no horário de Taiwan, o foguete Falcon 9 da SpaceX decolou da Base da Força Espacial Vandenberg, na Califórnia, Estados Unidos, para colocar o primeiro satélite da série vệia-8 do [Centro Espacial Nacional](/pt/technology/tasa-taiwan-space-agency) em uma órbita heliosíncrona a 561 quilômetros de altitude[^39][^40]. O satélite foi batizado de "Zeppelin". O presidente Lai Ching-te afirmou que o nome foi escolhido com a "esperança de que o espírito do diretor Chih Pei-lin se estenda ao espaço, continuando a vigiar Taiwan e a observar o mundo"[^41].
+Às 2h44 da manhã do dia 29 de novembro de 2025, no horário de Taiwan, o foguete Falcon 9 da SpaceX decolou da Base da Força Espacial Vandenberg, na Califórnia, Estados Unidos, para colocar o primeiro satélite do FORMOSAT-8 [do Centro Espacial Nacional](/pt/technology/tasa-taiwan-space-agency) em uma órbita heliosíncrona a 561 quilômetros de altitude[^39][^40]. O satélite foi batizado de "Zeppelin"; o presidente Lai Ching-te afirmou que o nome foi escolhido na "esperança de que o espírito do diretor Chih Pei-lin possa se estender ao espaço, continuando a vigiar Taiwan e a observar o mundo"[^41].
 
-Há mais de trinta anos, a Administração de Engenharia de Rodovias começou a alugar helicópteros para um jovem funcionário que originalmente era responsável por compras, permitindo que ele tirasse fotos aéreas das obras das rodovias nacionais. O diretor da autarquia queria que ele se concentrasse no que gostava de fazer. O que ele amava acabou levando-o a voar sobre todo o céu de Taiwan, produzindo um filme cuja bilheteria em todo o país ultrapassou NT$ 200 milhões[^1][^2][^10]. Em sua jornada, estiveram presentes pilotos de helicóptero, assistentes que o acompanhavam nos voos e Wu Nien-jen, que gravou a narração sem cobrar nada[^7]. No dia do lançamento do satélite, Qi Ting-huan — o filho que, na época, deixava bilhetes na mesa perguntando sobre o valor das aulas — disse em um vídeo que seu pai sempre desejou que aquilo que ele via fosse visto por todos, usando o poder do "ver" para criar e transformar[^39].
+Há mais de trinta anos, a Autoridade de Engenharia Rodoviária começou a alugar helicópteros para um jovem funcionário que originalmente era responsável por compras, permitindo que ele tirasse fotos aéreas das obras das rodovias nacionais. O diretor da autarquia queria que ele se concentrasse no que gostava de fazer. O que ele amava acabou levando-o a voar sobre todo o céu de Taiwan, produzindo um filme cuja bilheteria em todo o país ultrapassou NT$ 200 milhões[^1][^2][^10] — uma jornada que contou com pilotos de helicóptero, assistentes que o acompanhavam nos voos e a narração gratuita de Wu Nien-jen[^7]. No dia do lançamento do satélite, Qi Ting-huan, o filho que outrora deixara um bilhete na mesa perguntando sobre o custo dos estudos, disse em um vídeo que seu pai sempre desejou que aquilo que ele via também fosse visto por todos, usando o poder do "ver" para criar e transformar[^39].
 
-Em vida, Chih Pei-lin costumava dizer que a fotografia aérea não era algo que uma única pessoa pudesse realizar[^26]. O caminho de "ver" até "mudar" segue a mesma lógica. Ele próprio deu sua contribuição, assinando petições para revogar prorrogações e enviando imagens aéreas para grupos ambientalistas[^11]. Até 2017, Tian Chun-chou já lutava contra a Asia Cement há vinte anos pelo lema "devolvam-me a terra"; quatro membros de uma tribo que viviam próximos à área de mineração levaram o processo de prorrogação até o Tribunal Administrativo Supremo[^32][^33]. Essa força do "ver" mencionada por Qi Ting-huan precisa ser acolhida por um grupo de pessoas como este para que se transforme em mudança.
+Em vida, Chih Pei-lin costumava dizer que a fotografia aérea não era algo que uma única pessoa pudesse realizar[^26]. O caminho de "ver" até "mudar" segue a mesma lógica. Ele também deu sua contribuição, assinando petições para o cancelamento da prorrogação dos direitos de mineração e entregando imagens aéreas a grupos ambientalistas[^11]. Até 2017, Tian Chun-chou já lutava contra a Asia Cement há vinte anos pelo lema "Devolvam-me a terra"; quatro membros de uma tribo que viviam próximos à área de mineração levaram o processo de prorrogação até o Tribunal Administrativo Supremo[^32][^33]. A força do "ver" mencionada por Qi Ting-huan precisa ser acolhida por um grupo de pessoas como essas para que se transforme em mudança.
 
-**Leituras complementares**:
+**Leitura complementar**:
 
-- [O incidente da mina de Xinchengshan da Asia Cement](/pt/history/asia-cement-xincheng-mine) — Como a sentença foi escrita, por que o direito de mineração ainda é considerado vigente após o julgamento e as questões que a tribo continua questionando durante a reavaliação do impacto ambiental em 2026.
-- [História do movimento ambiental em Taiwan](/pt/nature/taiwan-environmental-movement-history) — Antes da estreia de 《Beyond Beauty: Taiwan from Above》, as lutas ambientais em Taiwan já haviam percorrido um longo caminho; este artigo detalha essa trajetória.
-- [Desfiladeiro de Qingshui](/pt/geography/qingshui-cliff) — A costa que Chih Pei-lin visitou para reconhecimento de locação em maio de 2017 para filmar baleias e golfinhos; a área de mineração de Taroko, pela qual passou no caminho de volta, fica nas proximidades.
-- [Centro Espacial Nacional](/pt/technology/tasa-taiwan-space-agency) — O projeto por trás do satélite vệia-8 "Zeppelin" e como Taiwan construiu seus próprios satélites passo a passo.
-- [Hou Hsiao-hsien](/pt/people/hou-hsiao-hsien) — Diretor representativo do Novo Cinema de Taiwan, que aceitou o crédito de produtor executivo para 《Beyond Beauty: Taiwan from Above》 após assistir apenas seis minutos da versão preliminar.
-- [Rodovias](/pt/lifestyle/national-highway-system) — Desde a Rodovia Mai Shu em 1964 até a rede de rodovias nacionais de hoje; o que Chih Pei-lin filmava na Administração de Engenharia de Rodovias era justamente a construção dessa malha viária.
+- [Seeing Taiwan](/pt/culture/beyond-beauty-taiwan-from-above) — O documentário de 2013 em si: produção, bilheteria, o grupo de trabalho do Executivo Yuan e os ecos dez anos depois.
+- [O incidente da mina de Xinchengshan da Asia Cement](/pt/history/asia-cement-xincheng-mine) — Como a sentença foi escrita, por que os direitos de mineração ainda são considerados vigentes após o julgamento e as questões que a tribo continua questionando durante a reavaliação do impacto ambiental em 2026.
+- [História do movimento ambiental em Taiwan](/pt/nature/taiwan-environmental-movement-history) — Antes da estreia de 《Seeing Taiwan》, a luta ambiental em Taiwan já havia percorrido um longo caminho; este artigo detalha essa trajetória.
+- [Desfiladeiro de Qingshui](/pt/geography/qingshui-cliff) — A costa que Chih Pei-lin visitou em maio de 2017 para reconhecimento de local para filmar cetáceos; a área de mineração de Taroko, por onde passou no retorno, fica nas proximidades.
+- [Centro Espacial Nacional](/pt/technology/tasa-taiwan-space-agency) — O projeto por trás do satélite FORMOSAT-8 "Zeppelin" e como Taiwan construiu seus próprios satélites passo a passo.
+- [Hou Hsiao-hsien](/pt/people/hou-hsiao-hsien) — Diretor representativo do Novo Cinema de Taiwan, que aceitou o crédito de produtor executivo para 《Seeing Taiwan》 após assistir apenas seis minutos da versão preliminar.
+- [Rodovias](/pt/lifestyle/national-highway-system) — Da Estrada Mai Shu em 1964 até a atual rede de rodovias nacionais; o que Chih Pei-lin filmou na Autoridade de Engenharia Rodoviária foi justamente a construção dessa malha viária.
 
 ## Fontes das imagens
 
