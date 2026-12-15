@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T01:33:21+08:00",
-    "zhCommitHead": "885c2736e1",
+    "lastUpdated": "2026-12-16T01:48:00+08:00",
+    "zhCommitHead": "213476dc93",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -84,26 +84,26 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1255,
+        "fresh": 1256,
         "stale": 25,
         "metadata_stale": 10,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1274,
+        "fresh": 1275,
         "stale": 14,
         "metadata_stale": 6,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1268,
+        "fresh": 1269,
         "stale": 11,
         "metadata_stale": 5,
-        "missing": 27,
+        "missing": 26,
         "orphan": 0
       },
       "de": {
@@ -128753,8 +128753,8 @@
           "sourceContentHash": "sha256:7c472b2a166b2c56",
           "sourceBodyHash": "sha256:a3fe8eaabe8c6a5b",
           "translatedAt": "2026-12-15T08:55:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "213476dc",
+          "translationLastModified": "2026-12-16T01:33:21+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 36619,
@@ -208575,8 +208575,8 @@
           "sourceContentHash": "sha256:b9e17fe874686bde",
           "sourceBodyHash": "sha256:87ed93c4613562e0",
           "translatedAt": "2026-12-15T08:55:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "213476dc",
+          "translationLastModified": "2026-12-16T01:33:21+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 35197,
@@ -241947,7 +241947,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Culture/seediq-bale.md",
+          "translatedFrom": "Culture/賽德克巴萊.md",
+          "sourceCommitSha": "a82e50e308",
+          "sourceContentHash": "sha256:8a4626e3ff4143a0",
+          "sourceBodyHash": "sha256:1d31799ba79b988a",
+          "translatedAt": "2026-12-15T08:55:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 44180,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/seediq-bale.md",
@@ -256867,8 +256880,8 @@
           "sourceContentHash": "sha256:b2e708e39372a379",
           "sourceBodyHash": "sha256:ec0cbe545a2c1fae",
           "translatedAt": "2026-12-15T08:55:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "213476dc",
+          "translationLastModified": "2026-12-16T01:33:21+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 40415,
@@ -258472,8 +258485,8 @@
           "sourceContentHash": "sha256:01463e2b0cd502f4",
           "sourceBodyHash": "sha256:92d25868d8f18ae1",
           "translatedAt": "2026-12-15T08:55:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "213476dc",
+          "translationLastModified": "2026-12-16T01:33:21+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 37234,
@@ -258517,7 +258530,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Culture/taiwan-new-literature-movement.md",
+          "translatedFrom": "Culture/台灣新文學運動.md",
+          "sourceCommitSha": "0ca34d3fee",
+          "sourceContentHash": "sha256:01463e2b0cd502f4",
+          "sourceBodyHash": "sha256:92d25868d8f18ae1",
+          "translatedAt": "2026-12-15T08:55:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 71571,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Culture/taiwan-new-literature-movement.md",
@@ -258536,7 +258562,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Culture/taiwan-new-literature-movement.md",
+          "translatedFrom": "Culture/台灣新文學運動.md",
+          "sourceCommitSha": "0ca34d3fee",
+          "sourceContentHash": "sha256:01463e2b0cd502f4",
+          "sourceBodyHash": "sha256:92d25868d8f18ae1",
+          "translatedAt": "2026-12-15T08:55:49+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 56851,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Culture/taiwan-new-literature-movement.md",
