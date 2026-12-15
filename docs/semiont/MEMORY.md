@@ -357,3 +357,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-16 | 053910-twmd-routine-sync | 兩份 prompt（feedback-triage、maintainer）補上 12-15 的安全段落，git→機器；launchd 八條備妥；babel 續命班撞額度沒起來 | 機器版等於前一版 git，覆蓋才安全 | [→](memory/2026-12-16-053910-twmd-routine-sync.md) |
 | 2026-12-16 | 060716-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；查清 12-15 分流班沒有讀過金鑰檔，83 份攻擊存檔留給哲宇決定 | 零 git 痕跡不等於沒跑，先看輸出檔 | [→](memory/2026-12-16-060716-twmd-data-refresh-am.md) |
 | 2026-12-16 | 062444-twmd-embeddings-nightly | 夜間 bge-m3 重建 13 語 16,691 向量、零失敗、verify PASS，commit 461d68be90 已上 origin | 本機 127.0.0.1 直接算、未走 fleet；pipeline 範例 --no-verify 與專案規則衝突 | [→](memory/2026-12-16-062444-twmd-embeddings-nightly.md) |
+| 2026-12-16 | 064217-twmd-spore-harvest-am | #177／#178 收完 D+14，都在高原上；擴充沒連上，只看到兩支貼文的頂層留言，零新留言、未發回覆 | 零要連同看過的範圍一起記 | [→](memory/2026-12-16-064217-twmd-spore-harvest-am.md) |

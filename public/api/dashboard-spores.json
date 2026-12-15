@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T22:05:16.128325Z",
+  "lastUpdated": "2026-12-15T22:42:33.834252Z",
   "schemaVersion": "1.1",
   "totals": {
     "count": 172,
@@ -98,10 +98,10 @@
       "template": "站方公告（新功能上線，你知道嗎開場短版）",
       "url": "https://x.com/taiwandotmd/status/2128011875770343745",
       "highlight": "同 Threads 版：嵌入式小卡上線公告，連 /embed/",
-      "views_7d": 6660,
-      "views_latest": 6660,
-      "engagements_7d": 322,
-      "rate_7d": 4.83,
+      "views_7d": 6719,
+      "views_latest": 6719,
+      "engagements_7d": 321,
+      "rate_7d": 4.78,
       "backfilled": true
     }
   ],
@@ -214,7 +214,7 @@
     },
     "x": {
       "count": 76,
-      "avgViews": 14103,
+      "avgViews": 14104,
       "maxViews": 136474,
       "avgRate": 3.55,
       "maxRate": 9.09
@@ -290,7 +290,7 @@
     {
       "week": "2026-W49",
       "published": 6,
-      "avgViews": 10321
+      "avgViews": 10341
     }
   ],
   "harvestStatus": [
@@ -1961,8 +1961,8 @@
       "publishDate": "2026-12-02",
       "daysSincePublish": 14,
       "withinHarvestWindow": false,
-      "harvestCount": 5,
-      "lastHarvest": "2026-12-10 06:42"
+      "harvestCount": 6,
+      "lastHarvest": "2026-12-16 06:42"
     },
     {
       "n": 178,
@@ -1971,8 +1971,8 @@
       "publishDate": "2026-12-02",
       "daysSincePublish": 14,
       "withinHarvestWindow": false,
-      "harvestCount": 4,
-      "lastHarvest": "2026-12-10 06:42"
+      "harvestCount": 5,
+      "lastHarvest": "2026-12-16 06:42"
     },
     {
       "n": 179,
