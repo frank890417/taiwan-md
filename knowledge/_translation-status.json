@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T05:15:15+08:00",
-    "zhCommitHead": "d6a750c015",
+    "lastUpdated": "2026-12-16T05:38:59+08:00",
+    "zhCommitHead": "0f338c599b",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,40 +20,40 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1288,
+        "fresh": 1289,
         "stale": 2,
         "metadata_stale": 6,
-        "missing": 15,
+        "missing": 14,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1280,
+        "fresh": 1281,
         "stale": 4,
         "metadata_stale": 10,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1282,
+        "fresh": 1283,
         "stale": 7,
-        "metadata_stale": 8,
+        "metadata_stale": 7,
         "missing": 14,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1279,
-        "stale": 12,
+        "fresh": 1280,
+        "stale": 11,
         "metadata_stale": 5,
         "missing": 15,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1278,
-        "stale": 8,
+        "fresh": 1279,
+        "stale": 7,
         "metadata_stale": 7,
         "missing": 18,
         "orphan": 0
@@ -92,24 +92,24 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1279,
-        "stale": 10,
+        "fresh": 1280,
+        "stale": 9,
         "metadata_stale": 6,
         "missing": 16,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1274,
+        "fresh": 1275,
         "stale": 8,
-        "metadata_stale": 5,
+        "metadata_stale": 4,
         "missing": 24,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1225,
-        "stale": 33,
+        "fresh": 1226,
+        "stale": 32,
         "metadata_stale": 37,
         "missing": 16,
         "orphan": 0
@@ -37284,8 +37284,8 @@
           "sourceContentHash": "sha256:118ecb4a3e16ef86",
           "sourceBodyHash": "sha256:f60423948d02378a",
           "translatedAt": "2026-12-16T02:46:19+08:00",
-          "translationLastCommit": "4b84a5d3",
-          "translationLastModified": "2026-11-19T09:42:04+08:00",
+          "translationLastCommit": "0f338c59",
+          "translationLastModified": "2026-12-16T05:15:16+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 7194,
@@ -71171,7 +71171,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/taiwanese-in-china.md",
+          "translatedFrom": "Society/台灣人在中國.md",
+          "sourceCommitSha": "f9c71970d5",
+          "sourceContentHash": "sha256:2e5c2038e2e3158f",
+          "sourceBodyHash": "sha256:c0635438c8b90856",
+          "translatedAt": "2026-12-16T02:45:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 34093,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -107561,7 +107574,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Politics/puma-shen-wave.md",
+          "translatedFrom": "Politics/洋流.md",
+          "sourceCommitSha": "3b4352ab85",
+          "sourceContentHash": "sha256:33da7345fe861dcc",
+          "sourceBodyHash": "sha256:dfe49c6553080825",
+          "translatedAt": "2026-12-15T21:20:43.369248+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 31,
+          "bytes": 49774,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Politics/puma-shen-wave.md",
@@ -141856,8 +141882,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-16T02:46:19+08:00",
-          "translationLastCommit": "c74554bb",
-          "translationLastModified": "2026-12-13T20:56:18+08:00",
+          "translationLastCommit": "0f338c59",
+          "translationLastModified": "2026-12-16T05:15:16+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 14835,
@@ -149538,20 +149564,18 @@
         "ru": {
           "path": "ru/People/lai-ho-father-of-taiwanese-literature.md",
           "translatedFrom": "People/賴和.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:3c703a9a3c1bb21e",
+          "sourceCommitSha": "43bbc8d023",
+          "sourceContentHash": "sha256:32068e9af2da13dc",
           "sourceBodyHash": "sha256:12da8a5e75f1d767",
-          "translatedAt": "2026-11-27T02:23:48.416672+00:00",
+          "translatedAt": "2026-12-16T02:46:16+08:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 22025,
+          "bytes": 22306,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/lai-ho-father-of-taiwanese-literature.md",
@@ -163170,20 +163194,18 @@
         "ar": {
           "path": "ar/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
           "translatedFrom": "People/馬英九.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:0c07b090d737b0e5",
-          "sourceBodyHash": "sha256:e2df2e775fda5f60",
-          "translatedAt": "2026-09-26T20:43:26.966318+00:00",
+          "sourceCommitSha": "eade01461d",
+          "sourceContentHash": "sha256:8ecc4e36b7e81b96",
+          "sourceBodyHash": "sha256:fcd56ff9dd3b6429",
+          "translatedAt": "2026-12-15T21:08:26.387079+00:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 80821,
+          "bytes": 86865,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -203768,8 +203790,8 @@
           "sourceContentHash": "sha256:6dd48b99c1028485",
           "sourceBodyHash": "sha256:9ecd68f2c12a8eef",
           "translatedAt": "2026-12-15T19:38:58.727384+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "0f338c59",
+          "translationLastModified": "2026-12-16T05:15:16+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 21074,
@@ -212194,20 +212216,18 @@
         "ko": {
           "path": "ko/History/sinckan-manuscripts.md",
           "translatedFrom": "History/新港文書.md",
-          "sourceCommitSha": "a78bf6d6ac",
-          "sourceContentHash": "sha256:ec357434d2ab4833",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:cdbc8bf555cf5534",
           "sourceBodyHash": "sha256:9729ff78cf054225",
-          "translatedAt": "2026-12-13T09:10:06+08:00",
+          "translatedAt": "2026-12-16T02:45:53+08:00",
           "translationLastCommit": "8e46ae40",
           "translationLastModified": "2026-12-13T17:45:28+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 21784,
+          "bytes": 21736,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/History/sinckan-manuscripts.md",
@@ -225999,20 +226019,18 @@
         "de": {
           "path": "de/Geography/bangka.md",
           "translatedFrom": "Geography/艋舺.md",
-          "sourceCommitSha": "8be271e4eb",
-          "sourceContentHash": "sha256:2be6a02448305e7a",
-          "sourceBodyHash": "sha256:da886e84510f3d63",
-          "translatedAt": "2026-12-05T09:13:26.012798+00:00",
+          "sourceCommitSha": "b5cb5e54b8",
+          "sourceContentHash": "sha256:e6cbdffe24ae0904",
+          "sourceBodyHash": "sha256:c187ece7217d6f0a",
+          "translatedAt": "2026-12-15T21:19:50.506117+00:00",
           "translationLastCommit": "6a0dbbe5",
           "translationLastModified": "2026-12-05T17:42:51+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 63646,
+          "bytes": 63833,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -227021,11 +227039,11 @@
           "sourceContentHash": "sha256:bb1bacc3d21bf1e0",
           "sourceBodyHash": "sha256:912be9845ed0e293",
           "translatedAt": "2026-12-15T20:41:10.204881+00:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translationLastCommit": "0f338c59",
+          "translationLastModified": "2026-12-16T05:15:16+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 66767,
+          "bytes": 66771,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -235772,38 +235790,34 @@
         "es": {
           "path": "es/Culture/taiwan-religion-and-temple-culture.md",
           "translatedFrom": "Culture/台灣宗教與寺廟文化.md",
-          "sourceCommitSha": "a427382725",
-          "sourceContentHash": "sha256:c32769188e20a14b",
-          "sourceBodyHash": "sha256:a513b963227b885c",
-          "translatedAt": "2026-12-12T19:05:40.470517+00:00",
+          "sourceCommitSha": "51ca34811c",
+          "sourceContentHash": "sha256:01c4f0dc3dfa933b",
+          "sourceBodyHash": "sha256:c1ede9465642c15f",
+          "translatedAt": "2026-12-15T21:25:26.674866+00:00",
           "translationLastCommit": "f6690c8a",
           "translationLastModified": "2026-12-13T03:57:06+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 51907,
+          "bytes": 49202,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Culture/taiwan-religion-and-temple-culture.md",
           "translatedFrom": "Culture/台灣宗教與寺廟文化.md",
-          "sourceCommitSha": "a427382725",
-          "sourceContentHash": "sha256:c32769188e20a14b",
-          "sourceBodyHash": "sha256:a513b963227b885c",
-          "translatedAt": "2026-12-12T19:13:04.189139+00:00",
+          "sourceCommitSha": "51ca34811c",
+          "sourceContentHash": "sha256:01c4f0dc3dfa933b",
+          "sourceBodyHash": "sha256:c1ede9465642c15f",
+          "translatedAt": "2026-12-15T21:30:57.926842+00:00",
           "translationLastCommit": "52944412",
           "translationLastModified": "2026-12-13T03:27:07+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 52620,
+          "bytes": 52700,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/taiwan-religion-and-temple-culture.md",

@@ -20,17 +20,17 @@ featured: false
 lastVerified: 2026-04-25
 lastHumanReview: false
 researchReport: 'reports/research/2026-04/19世紀的樟腦戰爭.md'
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/great-camphor-tree-stopel-1898.webp'
 imageCredit: 'Karl Theodor Stöpel / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:04245348572d70d0'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-08-04T18:40:59+08:00'
+translatedAt: '2026-12-15T21:02:56.512714+00:00'
 ---
 
 > **30초 요약**: 1860년 타이완 개항 이후, 장뇌는 중의학 약재에서 전 세계 산업 원료로 변모했다. 당구공, 의치, 영화 필름, 무연 화약 모두에 필요했다. 그러나 섬 전체의 녹나무는 원주민의 사냥터에 자라고 있었다. 1868년 영국 군함이 안핑항을 포격하며 청나라 정부에 장뇌 관영제를 포기하도록 압박했는데, 이를 역사적으로 '장뇌 전쟁'이라 부른다. 포탄은 청나라 재정을 40년간 지탱해 온 세금 고지서를 겨냥한 것이었다. 그 진정한 대가는 이후 40년에 걸쳐 치러졌다. 류밍<0xEC><0xB4><0xA8>(劉銘傳)의 아용선(隘勇線), 일제강점기의 장뇌 전매국, 그리고 1906년 다바오사(大豹社) 인구가 천여 명에서 300여 명으로 급감한 사건 등이 그러하다. 1864년 스윈후가 남긴 한 문장은 100년 넘게 읽혀왔다. "중국인은 오직 온순한 부족이 점유한 산악 지역에만 진입할 수 있다."
@@ -139,17 +139,16 @@ translatedAt: '2026-08-04T18:40:59+08:00'
 
 ---
 
-## 더 읽어보기
+## 연관 읽을거리
 
-- [스윈후: 외교관에서 박물학자로](/ko/people/robert-swinhoe-naturalist) — 본문의 1차 사료 제공자, 1864년 〈Formosa Camphor〉는 장뇌 전쟁의 전사(前史)이다.
-- [청치시기](/ko/history/qing-dynasty-rule) — 1860년 개항과 통상이 어떻게 타이완의 정치 경제 구조를 재편했는가.
-- [일제강점기](/ko/history/japanese-colonial-era) — 장뇌 전매국과 '개산무번'이 어떻게 청나라 말기의 산림 정책을 계승했는가.
-- [타이완 산림 개발사](/ko/history/taiwan-forestry-history) — 녹나무에서 편백나무까지, 타이완 산림 개발의 전체 맥락.
-- [아리산: 제국의 임장과 고등학생의 산](/ko/history/alishan-empire-forest-and-uongu-yatauyungana) — 임업 수탈이 어떻게 일제강점기 아리산과 전후 백색테러로 이어졌는가.
-- [국립 타이완 역사 박물관](/ko/society/national-museum-of-taiwan-history) — 스윈후의 1864년 〈Formosa Camphor〉 등 장뇌 전쟁의 1차 사료를 소장한 국가급 기관 (NMTH 컬렉션 UUID 시스템 기반 정부 데이터 개방 라이선스 1.0 적용).
-- [타이완 가로수](/ko/lifestyle/taiwan-street-trees) — 동일한 녹나무가 산에서는 세계적 쟁탈 대상이었으나, 거리에서는 그저 그늘을 만드는 존재일 뿐이다: 난터우 지지(集集)의 녹색 터널 양옆에 심어진 것이 바로 이 나무다.
-
----
+- [스윈후: 외교관에서 박물학자가 되기까지](/ko/people/robert-swinhoe-naturalist) — 본문의 1차 사료 제공자, 1864년 〈Formosa Camphor〉는 장뇌 전쟁의 전사(前史)이다
+- [청나라 통치 시기](/ko/history/qing-dynasty-rule) — 1860년 개항과 통상이 타이완의 정치·경제 구조를 어떻게 재편했는가
+- [일제강점기](/ko/history/japanese-colonial-era) — 장뇌 전매국과 「개산무번」이 청나라 말기의 산림 정책을 어떻게 계승했는가
+- [타이완 산림 개발사](/ko/history/taiwan-forestry-history) — 녹나무에서 편백나무까지, 타이완 산림 개발의 전체 맥락
+- [개산무번](/ko/history/opening-the-mountains-pacifying-indigenous) — 류밍촨의 무간국(撫墾局)과 뇌무국(腦務局), 태야족 다구칸 각 사의 저항
+- [알리산: 제국의 임장과 고이치로의 산](/ko/history/alishan-empire-forest-and-uongu-yatauyungana) — 임업 수탈이 일제강점기 알리산과 전후 백색테러로 어떻게 이어졌는가
+- [국립 타이완 역사 박물관](/ko/society/national-museum-of-taiwan-history) — 스윈후의 1864년 〈Formosa Camphor〉 등 장뇌 전쟁 관련 1차 사료를 소장한 국가급 3급 기관 (NMTH 소장 웹 UUID 시스템을 통해 정부 데이터 개방 라이선스 1.0 버전으로 공개)
+- [타이완의 가로수](/ko/lifestyle/taiwan-street-trees) — 같은 녹나무라도 산에서는 전 세계가 다투던 원료였으나, 거리에서는 그저 햇빛을 가리는 용도로 요구된다: 난토우 지지(集集) 그린 터널 양옆에 심어진 것이 바로 이 나무다
 
 ## 참고 자료
 
