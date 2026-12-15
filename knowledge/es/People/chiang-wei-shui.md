@@ -1,112 +1,114 @@
 ---
-title: 'Chiang Wei-shiu: El médico que diagnosticó las patologías coloniales con sus "Conferencias Clínicas"'
-description: 'En 1921, el médico Chiang Wei-shiu publicó las "Conferencias Clínicas", personificando a Taiwán como un "niño con discapacidad cultural mundial" y diagnosticando la causa como desnutrición intelectual. Fundó la Asociación Cultural de Taiwán y el primer partido político legal, el Partido Popular de Taiwán; pasó más de diez veces por prisión, tejiendo una red de despertar entre el Hospital Dà''ān y el restaurante Chūn Fēng Déyì Lóu, dejando como legado "los compatriotas deben unirse, la unidad es verdaderamente poderosa".'
+title: 'Chiang Wei-shui: El médico que diagnosticó las patologías coloniales con sus «Apuntes Clínicos»'
+description: 'En 1921, el médico Chiang Wei-shui publicó sus «Apuntes Clínicos», personificando a Taiwán como un «retrasado mental de la cultura mundial» debido a su desnutrición intelectual. Fundó la Asociación Cultural de Taiwán y el primer partido legal, el Partido del Pueblo de Taiwán.'
 date: 2026-04-28
 category: 'People'
 tags:
   [
-    'Chiang Wei-shiu',
+    'Chiang Wei-shui',
     'Asociación Cultural de Taiwán',
-    'Partido Popular de Taiwán',
-    'Período japonés',
-    'Ilustración cultural',
-    "Hospital Dà'ān",
-    'Conferencias Clínicas',
+    'Partido del Pueblo de Taiwán',
+    'periodo de dominio japonés',
+    'iluminación cultural',
+    "Hospital Da'an",
+    'Apuntes Clínicos',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-28
 lastHumanReview: false
-readingTime: 15
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/people/chiang-wei-shui-portrait-1922.webp'
 imageCredit: '佚名 / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Chiang_Wei-shui_photo.jpg'
+readingTime: 15
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/蔣渭水.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:01b765cf1533e92c'
-sourceBodyHash: 'sha256:70dc8164d3983fc6'
-translatedAt: '2026-09-21T21:38:55+08:00'
+sourceCommitSha: 'c113a268a9'
+sourceContentHash: 'sha256:fe4a27768208a776'
+sourceBodyHash: 'sha256:27acf02a18588fce'
+translatedAt: '2026-12-16T02:45:55+08:00'
 ---
 
 > **Resumen en 30 segundos:**
-> Chiang Wei-shiu fue la figura espiritual del movimiento social taiwanés durante la década de 1920. Como médico, publicó las célebres "Conferencias Clínicas", diagnosticando que la sociedad taiwanesa padecía "desnutrición intelectual". No solo fundó la Asociación Cultural de Taiwán y el primer partido político legal, el Partido Popular de Taiwán; también convirtió el Hospital Dà'ān en una sala de tratamiento revolucionaria. Su vida transcurrió entre prisiones, hospitales y restaurantes, muriendo prematuramente a los 40 años, dejando como testamento "los compatriotas deben unirse, la unidad es verdaderamente poderosa", y sigue siendo un pilar fundamental del espíritu democrático taiwanés.
+> Chiang Wei-shui fue la figura central de los movimientos sociales en Taiwán durante la década de 1920. Como médico, redactó los famosos «Apuntes Clínicos», diagnosticando a la sociedad taiwanesa con «desnutrición intelectual». No solo fundó la Asociación Cultural de Taiwán y el primer partido político legal, el Partido del Pueblo de Taiwán, sino que convirtió el Hospital Da'an en un centro de diagnóstico revolucionario. Su vida transcurrió entre prisiones, hospitales y restaurantes, falleciendo prematuramente a los 40 años. Dejó como legado la frase «los compatriotas deben estar unidos; la unidad es verdaderamente poderosa», que sigue siendo un pilar del espíritu democrático de Taiwán.
 
-En julio de 1914, en el laboratorio de la Escuela Médica de la Gobernación General de Taipéi, varios estudiantes estaban cultivando secretamente cepas mortales de cólera. Esto no era para investigación académica, sino parte de un plan de asesinato secreto a través del mar. Tu Chung-ming, estudiante de cuarto año, fue responsable del cultivo de las bacterias, mientras que los planificadores y recaudadores de fondos detrás eran Chiang Wei-shiu, quien más tarde sería aclamado como el "Sun Yat-sen de Taiwán". Planeaban introducir la bacteria en la fuente de agua de Beijing para envenenar a Yuan Shikai, quien estaba preparando su coronación. Este "asesinato bacteriano", aunque finalmente infructuoso, marcó el comienzo de los veinte años posteriores de Chiang Wei-shiu como médico y nacionalista. [^1][^2]
+En julio de 1914, en el laboratorio de la Escuela de Medicina del Gobierno General de Taiwán en Taipéi, varios estudiantes cultivaban secretamente la letal bacteria _Vibrio cholerae_. No se trataba de una investigación académica, sino de un plan de asesinato transoceánico. El estudiante de cuarto año Tu Tsung-ming era el responsable de cultivar la cepa, mientras que el estratega y recaudador de fondos detrás del plan era precisamente Chiang Wei-shui, quien más tarde sería apodado el «Sun Yat-sen de Taiwán». Planeaban verter las bacterias en las fuentes de agua de Pekín para envenenar a Yuan Shikai, quien se preparaba para proclamarse emperador. Este «asesinato bacteriano», que finalmente no llegó a concretarse, marcó el inicio de los veinte años de carrera de este médico dedicados a la «medicina para el país». [^1][^2]
 
-### El gen rebelde durante la escuela médica
+### Genes rebeldes en la Escuela de Medicina
 
-Chiang Wei-shiu nació en Yilan en 1891; en su infancia sirvió como chamán, una experiencia que le proporcionó una profunda observación de las dolencias populares y los supersticios. En 1910, ingresó con excelentes calificaciones a la Escuela Médica de la Gobernación General de Taiwán. Durante sus estudios, fue tanto un estudiante brillante como un líder del movimiento estudiantil. Aunque el director de la escuela médica en ese momento, Takagi Tomoe, era riguroso en su enseñanza, Chiang Wei-shiu organizó repetidamente huelgas estudiantiles y protestas contra el trato injusto por parte de la administración, e incluso orquestó acciones de resistencia con conciencia nacional con el apoyo de personas como Shih Yan-han (posteriormente profesor de la Facultad de Medicina de la Universidad Nacional de Taipéi). [^3][^4]
+Chiang Wei-shui nació en Yilan en 1891. Durante su infancia trabajó como médium (乩童), una experiencia que le permitió observar profundamente el sufrimiento del pueblo y las supersticiones locales. En 1910, ingresó con calificaciones excelentes en la Escuela de Medicina del Gobierno General de Taiwán. Durante sus estudios, fue tanto un alumno brillante como un líder de los movimientos estudiantiles. Aunque el director de la escuela, Takagi Tomoeda, mantenía una disciplina rigurosa, Chiang Wei-shui organizó múltiples huelgas estudiantiles para protestar contra el trato injusto de la institución, llegando incluso a organizar acciones de resistencia con conciencia nacionalista con el apoyo de figuras como Shih Yen-han (quien más tarde sería profesor en la Facultad de Medicina de la Universidad Nacional de Taiwán). [^3][^4]
 
-Tras graduarse en 1915, Chiang Wei-shiu realizó una práctica clínica durante un año en el Hospital de Yilan y luego se trasladó a Dàodào, Taipéi, para establecer el Hospital Dà'ān. Sin embargo, lo que cargaba no eran solo los pacientes del consultorio, sino toda la isla de Taiwán, colonizada y espiritualmente empobrecida.
+Tras graduarse en 1915, Chiang Wei-shui realizó prácticas durante un año en el Hospital de Yilan y posteriormente se trasladó a Datongding, en Taipéi, para abrir el Hospital Da'an. Sin embargo, su preocupación no eran solo los pacientes en su consulta, sino toda la isla de Taiwán bajo el dominio colonial y con una vida espiritual empobrecida.
 
-### El Hospital Dà'ān: Sala de tratamiento del movimiento social
+### Hospital Da'an: El consultorio del movimiento social
 
-El Hospital Dà'ān (ubicado en el antiguo sitio de Yimei Food en Yanping North Road, Taipéi) pronto trascendió su función como institución médica. En el piso superior del hospital se encontraba la sede de la Asociación Cultural de Taiwán y el centro de distribución principal del _Taiwan Minbao_. Chiang Wei-shiu incluso regentó un restaurante llamado "Chūn Fēng Déyì Lóu" cerca, conectando con diversos héroes locales. Una vez lamentó estar ocupado con los negocios y su carrera, pero la preocupación política latente en su sangre le hizo darse cuenta de que solo al ilustrar a la gente se podía cambiar realmente la situación, pues "los conocidos llenan el mundo, ¿cuántos conocen el corazón?". [^5][^6]
+El Hospital Da'an (actualmente ubicado donde antes estaba la sede de alimentos Yimei en la calle Yanping North Road, Taipéi) pronto trascendió su función médica. En el piso superior se encontraba la oficina preparatoria de la Asociación Cultural de Taiwán y el centro de distribución principal del _Taiwan Minpao_ (Diario del Pueblo de Taiwán). Chiang Wei-shui incluso gestionaba el restaurante «Chun Feng De Yi Lou» en las cercanías, donde entablaba relaciones con diversas figuras influyentes. En ocasiones lamentaba estar absorto en los negocios y su carrera profesional, pero la preocupación política que corría por sus venas le hizo comprender que, aunque conociera a mucha gente, pocos eran verdaderos confidentes; solo mediante la iluminación de las masas podría cambiar la realidad. [^5][^6]
 
-**📝 Nota del curador:** Lo más fascinante de Chiang Wei-shiu es su identidad "multifuncional". Socializaba con los gentry en restaurantes, trataba a los pobres en hospitales y escribía críticas en periódicos. Sabía que para impulsar el movimiento no bastaban solo los lemas; se necesitaban bases físicas y financiación estable, y el Hospital Dà'ān era la "central de mando clandestina" más poderosa de esa época.
+**📝 Nota del curador:** Lo más fascinante de Chiang Wei-shui era su identidad polifacética. Socializaba con la élite en el restaurante, curaba a los pobres en el hospital y escribía críticas en el periódico. Sabía que para impulsar un movimiento no bastaban los eslóganes; se necesitaban bases físicas y fondos estables, y el Hospital Da'an fue el «cuartel general clandestino» más poderoso de aquella época.
 
-### Las "Conferencias Clínicas": El diagnóstico definitivo de Taiwán
+### «Apuntes Clínicos»: El diagnóstico definitivo para Taiwán
 
-El 30 de noviembre de 1921, Chiang Wei-shiu publicó las "Conferencias Clínicas", que conmocionaron a toda la isla. Siguiendo el formato de un informe médico, personificó a Taiwán:
+El 30 de noviembre de 1921, Chiang Wei-shui publicó en la revista de la Asociación Cultural de Taiwán los «Apuntes Clínicos», un texto que conmocionó a toda la isla. Siguiendo el formato de un informe médico, personificó a Taiwán:
 
-- **Paciente:** Isla de Taiwán
-- **Origen:** Provincia de Fujian, República de China (Taiwán)
-- **Residencia actual:** Gobernación General de Taiwán, Imperio Japonés
-- **Diagnóstico:** Niño con discapacidad cultural mundial
+- **Paciente:** La isla de Taiwán
+- **Origen:** Provincia de Taiwán, Prefectura de Hokkien, República de China
+- **Residencia actual:** Gobierno General de Taiwán, Imperio del Japón
+- **Nombre de la enfermedad:** Retrasado mental de la cultura mundial
 - **Causa:** Desnutrición intelectual
 
-En el informe, declaró sin rodeos que, aunque Taiwán tenía una apariencia notable, su vida espiritual estaba empobrecida debido a los venenos pasados. La receta que prescribió incluía: educación escolar regular (en la mayor cantidad), educación complementaria (en la mayor cantidad), jardines de infancia y clubes de lectura. Esta conferencia fue tanto una metáfora literaria como el plan de acción de la Asociación Cultural de Taiwán durante los siguientes diez años. [^7][^8]
+En su diagnóstico afirmó directamente que, aunque Taiwán tenía una apariencia notable, había sido envenenada por el pasado y su vida espiritual era precaria. Su receta incluía: educación escolar formal (en gran cantidad), educación complementaria (en gran cantidad), jardines de infancia y clubes de lectura de periódicos. Estos apuntes fueron tanto una metáfora literaria como la hoja de ruta para las acciones de la Asociación Cultural de Taiwán durante los siguientes diez años. [^7][^8]
 
-### De la ilustración cultural a la política partidista
+### De la iluminación cultural a la política de partidos
 
-El 17 de octubre de 1921, se fundó la Escuela de Mujeres de la Asociación Cultural de Taiwán. Chiang Wei-shiu, como director ejecutivo, promovió conferencias en toda la isla, escuelas de verano y actividades estéticas. En 1923, fue encarcelado junto con Tsai Peih-hòa debido al "Incidente del Control Policial" provocado por su participación en el "Movimiento de Petición para Establecer un Parlamento Taiwanes". En prisión, escribió _Memorias de la Cárcel_, mostrando un espíritu optimista incluso estando encarcelado. [^9]
+El 17 de octubre de 1921, la Asociación Cultural de Taiwán se fundó en la Escuela Secundaria para Mujeres Jingxiu. Como director ejecutivo, Chiang Wei-shui impulsó conferencias, escuelas de verano y actividades de educación estética en toda la isla. En 1923, debido a su participación en el «Movimiento de Petición para la Establecimiento del Parlamento de Taiwán», se vio involucrado en el «Incidente de la Policía de Control» (治警事件) y fue encarcelado junto a Tsai Pei-huo y otros. En prisión, escribió _Memorias de la Prisión_, demostrando un espíritu optimista que no flaqueaba ante el cautiverio. [^9]
 
-En 1927, la Asociación Cultural se dividió debido a diferencias ideológicas. Chiang Wei-shiu se dedicó entonces a promover la fundación del Partido Popular de Taiwán, el primer partido político moderno legal en la historia de Taiwán. Propuso tres principios: "establecer una política basada en el pueblo, construir una organización económica razonable y eliminar sistemas sociales irracionales". También intervino activamente en el movimiento obrero, fundando la "Alianza General de Trabajadores de Taiwán", intentando trasladar el foco del movimiento de la clase gentry a la gente común. [^10][^11]
+En 1927, la Asociación se dividió debido a diferencias ideológicas. Chiang Wei-shui pasó entonces a promover la creación del «Partido del Pueblo de Taiwán», el primer partido político moderno y legal en la historia de Taiwán. Propuso tres grandes programas: «establecer una política basada en el pueblo, construir organizaciones económicas razonables y eliminar los sistemas sociales irracionales». Se involucró activamente en el movimiento obrero, fundando la «Unión General de Trabajadores de Taiwán» para intentar trasladar el centro del movimiento de la clase de los terratenientes a las masas populares. [^10][^11]
 
-### Legado: Los compatriotas deben unirse, la unidad es verdaderamente poderosa
+### Legado: Los compatriotas deben estar unidos; la unidad es verdaderamente poderosa
 
-Chiang Wei-shiu fue arrestado y vigilado más de diez veces en su vida, acumulando 144 días en prisión. Sus años de viajes y encarcelamiento agotaron su fuerza física. El 5 de agosto de 1931, murió de una enfermedad intestinal en el Hospital Dà'ān a la edad de solo 40 años. Antes de morir, dejó como testamento: "los compatriotas deben unirse, la unidad es verdaderamente poderosa". Su funeral atrajo a más de cinco mil personas, y fue apodado el "funeral masivo", convirtiéndose en la reunión política más grande de Taiwán durante el período japonés. [^12][^13]
+A lo largo de su vida, Chiang Wei-shui fue arrestado y restringido en más de diez ocasiones, acumulando un total de 144 días en prisión. El agotamiento por sus constantes viajes y el tiempo en la cárcel mermaron su salud. El 5 de agosto de 1931, falleció en el Hospital de Taipéi a causa de una fiebre tifoidea, con solo 40 años. Antes de morir, dejó su última voluntad: «Los compatriotas deben estar unidos; la unidad es verdaderamente poderosa». Su funeral atrajo a más de cinco mil personas y fue calificado como un «funeral popular», convirtiéndose en la mayor reunión política de la era del dominio japonés en Taiwán. [^12][^13]
 
-**📝 Nota del curador:** Chiang Wei-shiu es llamado el "Sun Yat-sen de Taiwán", pero su mayor diferencia con Sun Yat-sen fue que siempre insistió en llevar a cabo una resistencia "no violenta" dentro del marco legal. Diagnosticó la sociedad con la calma de un médico y llevó a cabo ideales con el fervor de un revolucionario. En esa oscura época colonial, la "receta intelectual" que prescribió aún no ha caducado.
+**📝 Nota del curador:** A Chiang Wei-shui se le llama el «Sun Yat-sen de Taiwán», pero su gran diferencia con este último fue que siempre insistió en llevar a cabo la lucha de forma «no violenta» dentro del sistema legal. Utilizó el diagnóstico frío de un médico para analizar la sociedad y la pasión de un revolucionario para practicar sus ideales. En aquella oscura era colonial, su «receta intelectual» sigue vigente hoy en día.
 
-Después de leer su historia, podemos preguntarnos: ¿sufre Taiwán alguna forma de "desnutrición intelectual" en la era moderna, caracterizada por la explosión y fragmentación de la información? Las "Conferencias Clínicas" de Chiang Wei-shiu no son solo un documento histórico; son un espejo que refleja la lucha y el anhelo de cada generación de taiwaneses por lograr su propia autoconciencia.
+Tras leer su historia, cabe preguntarse: en esta era de información explosiva pero fragmentada, ¿padece Taiwán todavía alguna forma de «desnutrición intelectual»? Los «Apuntes Clínicos» de Chiang Wei-shui no son solo un documento histórico, sino un espejo que refleja la lucha y el deseo de despertar de cada generación de taiwaneses.
 
-**Lectura adicional**
+**Lecturas adicionales**
 
-- [Lai Hwa](賴和) — Padre de la nueva literatura taiwanés en esa época, compañero pionero de la ilustración cultural con Chiang Wei-shiu
-- [Movimiento social taiwanés durante el período japonés](/es/history/social-movements-during-japanese-rule) — El contexto general del movimiento en el que se desarrolló Chiang Wei-shiu
-- [Partido Popular de Taiwán](台灣民眾黨) — El primer partido político legal fundado por Chiang Wei-shiu
+- [Lai Ho](/es/people/lai-ho-father-of-taiwanese-literature) — Contemporáneo y padre de la nueva literatura taiwanesa; pionero de la iluminación cultural junto a Chiang Wei-shui.
+- [Movimientos sociales en Taiwán durante el periodo de dominio japonés](/es/history/social-movements-during-japanese-rule) — El contexto general de los movimientos en los que participó Chiang Wei-shui.
+- [Partido del Pueblo de Taiwán (1927)](/es/history/taiwanese-peoples-party-1927) — Partido fundado por Chiang Wei-shui en 1927 y prohibido por el Gobierno General en 1931; no tiene relación con el partido del mismo nombre de 2019.
+- [Asociación Cultural de Taiwán](/es/history/taiwan-cultural-association) — Organización de iluminación donde Chiang Wei-shui fue director ejecutivo.
+- [Despertando el alma de los taiwaneses](/es/history/awakening-taiwanese-identity-1920s) — Cómo se empezó a articular la identidad de «taiwaneses» tras los «Apuntes Clínicos» y quiénes quedaron fuera.
 
 ---
 
 **Fuentes de referencia**
 
-[^1]: [〈Asesinato〉 Jóvenes furiosos de Taiwán: Los estudiantes taiwaneses que asesinaron a Yuan Shikai](https://ohsir.tw/6437/) — Investigación del incidente del asesinato de Yuan Shikai con cepas de cólera por Du Chung-ming y Chiang Wei-shiu en 1914
+[^1]: [«Asesinato»: Los jóvenes activistas de Taiwán que intentaron asesinar a Yuan Shikai](https://ohsir.tw/6437/) — Investigación sobre el incidente del intento de asesinato de Yuan Shikai con _Vibrio cholerae_ por Tu Tsung-ming y Chiang Wei-shui en 1914.
 
-[^2]: [Asesinato de Yuan Shikai: La acción secreta de Du Chung-ming y Chiang Wei-shiu](https://www.facebook.com/NCHU.tw/posts/1400096042145468/) — Republicación histórica del Facebook oficial de la Universidad de Zhongxue
+[^2]: [Asesinato de Yuan Shikai: La operación secreta de Tu Tsung-ming y Chiang Wei-shui](https://www.facebook.com/NCHU.tw/posts/1400096042145468/) — Investigación histórica publicada en el Facebook oficial de la Universidad Chung Hsing.
 
-[^3]: [Entrada sobre Chiang Wei-shiu - Museo Nacional de Historia de Taiwán 〈Colección de la Historia de Taiwán〉](https://the.nmth.gov.tw/nmth/zh-TW/Item/Detail/293c1e0f-85fe-4d6a-8c6a-6dce4270eaf1) — Gen rebelde durante la escuela médica + patrimonio nacional sobre el enfrentamiento con la directora Takagi Tomoe
+[^3]: [Entrada sobre Chiang Wei-shui — Museo Nacional de Historia de Taiwán 〈Historia de Taiwán〉](https://the.nmth.gov.tw/nmth/zh-TW/Item/Detail/293c1e0f-85fe-4d6a-8c6a-6dce4270eaf1) — Archivo nacional sobre su etapa rebelde en la escuela de medicina y su confrontación con el director Takagi Tomoeda.
 
-[^4]: [Chiang Wei-shiu en la escuela médica - Base de datos cultural nacional](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=661082) — Material histórico del período de líder estudiantil (1910-1915)
+[^4]: [Chiang Wei-shui en la Escuela de Medicina — Memoria Cultural Nacional](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=661082) — Material histórico sobre su liderazgo estudiantil entre 1910 y 1915.
 
-[^5]: [La leyenda anti-japonesa de los tres hospitales Dà'ān - Fundación Cultural Chiang Wei-shiu](http://www.weishui.tw/p/blog-page_15.html) — Posicionamiento histórico del Hospital Dà'ān como sede de la Asociación Cultural y centro de distribución principal del _Minbao_
+[^5]: [La leyenda anti-japonesa del Hospital Da'an — Fundación Cultural Chiang Wei-shui](http://www.weishui.tw/p/blog-page_15.html) — El papel histórico del Hospital Da'an como sede preparatoria de la Asociación Cultural y centro de distribución del _Minpao_.
 
-[^6]: [Chūn Fēng Déyì Lóu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%98%A5%E9%A2%A8%E5%BE%97%E6%84%8F%E6%A8%93) — Contexto histórico en el que Chiang Wei-shiu regentaba un restaurante, un lugar sagrado de la democracia en Dàodào
+[^6]: [Chun Feng De Yi Lou — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%98%A5%E9%A2%A8%E5%BE%97%E6%84%8F%E6%A8%93) — Contexto de la gestión del restaurante por parte de Chiang Wei-shui como santuario democrático en Datongding.
 
-[^7]: [〈Conferencias Clínicas〉: El diagnóstico del paciente llamado Taiwán](https://gec.csu.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekUzTDNCMFlWODBNakEyWHpFME5EWTJPVEZmTVRZME1UTXVjR1Jt) — Texto original de Chiang Wei-shiu del 30/11/1921, versión digitalizada del Centro de Conocimiento General de la Universidad de Zhengxi
+[^7]: [«Apuntes Clínicos»: Diagnóstico para el paciente llamado Taiwán](https://gec.csu.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekUzTDNCMFlWODBNakEyWHpFME5EWTJPVEZmTVRZME1UTXVjR1Jt) — Texto original de Chiang Wei-shui del 30-11-1921, versión digitalizada del Centro de Estudios Generales de la Universidad de Ciencia y Tecnología de Changhua.
 
-[^8]: [Conferencias Clínicas: Texto completo del diagnóstico taiwanés - Sitio web Kyu-gyo](https://www.hi-on.org/article-single.php?At=58&An=193035) — Texto original completo del diagnóstico y receta de Chiang Wei-shiu
+[^8]: [Apuntes Clínicos: Texto completo del diagnóstico de Taiwán — Sitio Whale](https://www.hi-on.org/article-single.php?At=58&An=193035) — Texto íntegro de los «Apuntes Clínicos» (nombre de enfermedad, causa y receta).
 
-[^9]: [Memorias de la Cárcel / Viajes por el Norte de Chiang Wei-shiu](https://www.th.gov.tw/) — Material reproducido por el Archivo Histórico de Taiwán, evidencia del espíritu optimista durante el encarcelamiento en 1923
+[^9]: [Chiang Wei-shui: 《Memorias de la Prisión》 / 《Crónica de un viaje por el norte》](https://www.th.gov.tw/) — Material reproducido por el Archivo de Documentos de Taiwán; evidencia del espíritu optimista durante su encarcelamiento en 1923.
 
-[^10]: [Partido Popular de Taiwán 1927 - Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%B0%91%E7%9C%BE%E9%BB%A8_%281927%E5%B9%B4%29) — Historia y los tres principios del primer partido político legal taiwanés
+[^10]: [Partido del Pueblo de Taiwán 1927 — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%B0%91%E7%9C%BE%E9%BB%A8_%281927%E5%B9%B4%29) — Historia del primer partido legal de Taiwán y sus tres grandes programas.
 
-[^11]: [Estrella en la noche política: Chiang Wei-shiu, luchador nacional durante el período japonés - Revista Guanghua de Taiwán](https://www.taiwan-panorama.com/Articles/Details?Guid=e6f7635e-7b3e-494e-9e7f-1741aa541b37) — Contexto de la fundación de la Alianza General de Trabajadores de Taiwán y la línea del pueblo común
+[^11]: [Estrella en la noche política: El luchador nacionalista Chiang Wei-shui en la era colonial — Revista Taiwan Guanghua](https://www.taiwan-panorama.com/Articles/Details?Guid=e6f7635e-7b3e-494e-9e7f-1741aa541b37) — Contexto de la fundación de la Unión General de Trabajadores de Taiwán y su enfoque en las masas populares.
 
-[^12]: [Sitio web oficial de la Fundación Cultural Chiang Wei-shiu](http://www.weishui.tw/) — Biografía oficial sobre los 144 días en prisión de Chiang Wei-shiu y el funeral masivo con más de cinco mil asistentes
+[^12]: [Sitio web oficial de la Fundación Cultural Chiang Wei-shui](http://www.weishui.tw/) — Biografía oficial que detalla sus 144 días de prisión y el funeral popular con cinco mil asistentes.
 
-[^13]: [Colección completa del Sr. Chiang Wei-shiu, Archivo Nacional de Historia](https://www.drnh.gov.tw/) — Registro del testamento "los compatriotas deben unirse, la unidad es verdaderamente poderosa"
+[^13]: [Colección completa del Sr. Chiang Wei-shui, Archivo Nacional de Historia](https://www.drnh.gov.tw/) — Registro original de su última voluntad: «Los compatriotas deben estar unidos; la unidad es verdaderamente poderosa».

@@ -39,10 +39,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/齊柏林.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:efe5b480b7638fd0'
-sourceBodyHash: 'sha256:5b8e0366beca56d2'
-translatedAt: '2026-11-18T03:18:37.016008+00:00'
+sourceCommitSha: 'd399baf40f'
+sourceContentHash: 'sha256:1341b7115d5589e3'
+sourceBodyHash: 'sha256:bd0e132f8badc4aa'
+translatedAt: '2026-12-15T19:42:16.244165+00:00'
 ---
 
 # Chih Pei-lin: El funcionario que hacía fotos aéreas de las autopistas y que hipotecó su casa para rodar 《Ver Taiwán》
@@ -204,22 +204,23 @@ La lista del Ejecutivo Yuan y el juicio de Asia Cement
 Fuente: Ejecutivo Yuan, Tribunal Supremo Administrativo, Centro de Información Ambiental, Sing Tao
 ```
 
-## Del helicóptero alquilado a la Oficina de Ingeniería de Carreteras al satélite a 561 kilómetros de distancia
+## Desde el helicóptero alquilado a la Oficina de Construcción de Carreteras hasta el satélite a 561 kilómetros de distancia
 
-El 29 de noviembre de 2025, a las 2:44 a. m., hora de Taiwán, el cohete Falcon 9 de SpaceX despegó desde la Base de la Fuerza Espacial Vandenberg en California, Estados Unidos, para poner el primer satélite del FORMOSAT-8 [del Centro Nacional de Investigación Espacial](/es/technology/tasa-taiwan-space-agency) en una órbita solar sincrónica a 561 km de la Tierra[^39][^40]. El satélite ha sido bautizado como «Chih Pei-lin»; el presidente Lai Ching-te afirmó que este nombre se eligió con la «esperanza de que el espíritu del director Chih Pei-lin se extienda al espacio, para seguir custodiando Taiwán y observar el mundo»[^41].
+El 29 de noviembre de 2025, a las 2:44 a. m., hora de Taiwán, un cohete Falcon 9 de SpaceX despegó desde la Base de la Fuerza Espacial Vandenberg en California, Estados Unidos, para poner el primer satélite del FORMOSAT-8 del [Centro Nacional de Investigación Espacial](/es/technology/tasa-taiwan-space-agency) en una órbita solar sincrónica a 561 km de la Tierra[^39][^40]. El satélite fue bautizado como «Zeppelin»; el presidente Lai Ching-te afirmó que este nombre se eligió con la «esperanza de que el espíritu del director Chih Pei-lin se extienda al espacio, para seguir vigilando Taiwán y observando el mundo»[^41].
 
-Hace más de treinta años, la Oficina de Ingeniería de Carreteras comenzó a alquilarle un helicóptero a un joven empleado que originalmente se encargaba de las compras, permitiéndole tomar fotografías aéreas de las obras en las autopistas nacionales; el director quería que se concentrara en lo que le apasionaba. Esa pasión acabó llevándolo a volar por todo el cielo de Taiwán para filmar una película cuya taquilla en todo el país superó los NT$200 millones[^1][^2][^10]. En ese camino estuvieron los pilotos de helicóptero, sus asistentes y Wu Nien-jen, quien grabó la narración sin cobrar nada[^7]. El día del lanzamiento del satélite, su hijo Chih Ting-huan, quien en su infancia le dejaba notas sobre el escritorio preguntando por el coste de sus estudios, dijo en un vídeo que su padre siempre quiso que lo que él veía fuera visto por todos, utilizando el poder de «ver» para crear y cambiar[^39].
+Hace más de treinta años, la Oficina de Construcción de Carreteras comenzó a alquilarle un helicóptero a un joven empleado que originalmente se encargaba de las compras, permitiéndole tomar fotografías aéreas de las obras en las autopistas nacionales; su director le pidió que se concentrara en lo que le apasionaba. Esa pasión acabó llevándolo a volar por todo el cielo de Taiwán para rodar una película cuya taquilla en todo el país superó los NT$200 millones[^1][^2][^10], contando con pilotos de helicóptero, asistentes que lo acompañaban en cada vuelo y la voz de Wu Nien-jen, quien grabó la narración sin cobrar nada[^7]. El día del lanzamiento del satélite, su hijo Chih Ting-huan —quien en su infancia solía dejar notas sobre su escritorio preguntando por el coste de los estudios— dijo en un vídeo que su padre siempre quiso que aquello que él veía fuera visto por todos, utilizando el poder de «ver» para crear y cambiar las cosas[^39].
 
-En vida, Chih Pei-lin solía decir que la fotografía aérea no es algo que una sola persona pueda lograr[^26]. Lo mismo ocurre al pasar de «ver» a «cambiar». Él también aportó su granito de arena: firmó la petición para revocar la prórroga de los derechos mineros y entregó las imágenes aéreas a los grupos ecologistas[^11]. Para 2017, Tian Chun-chou ya llevaba veinte años luchando contra Asia Cement por la consigna «devuélvanme mi tierra», y cuatro miembros de una comunidad indígena que vivían junto a la zona minera llevaron el caso ante el Tribunal Supremo Administrativo[^32][^33]. Esa fuerza del «ver» de la que habla Chih Ting-huan necesita ser recogida por un grupo de personas como estas para transformarse en un cambio real.
+En vida, Chih Pei-lin solía decir que la fotografía aérea no es algo que una sola persona pueda lograr[^26]. Lo mismo ocurre al pasar del acto de ver al acto de cambiar. Él también aportó su granito de arena: firmó la petición para revocar las prórrogas y entregó las imágenes aéreas a los grupos ecologistas[^11]. Para 2017, Tian Chun-chou ya llevaba veinte años luchando contra Asia Cement por la consigna «devuélvanme mi tierra», y cuatro miembros de una comunidad indígena que vivían junto a la zona minera llevaron el caso de las prórrogas hasta el Tribunal Supremo Administrativo[^32][^33]. Esa fuerza del «ver» de la que habla Chih Ting-huan necesita ser recogida por un grupo de personas como estas para transformarse en un cambio real.
 
 **Lecturas adicionales**:
 
+- [Ver Taiwán](/es/culture/beyond-beauty-taiwan-from-above) — El documental de 2013 en sí: su producción, taquilla, el grupo de trabajo del Ejecutivo Yuan y su impacto diez años después.
 - [El incidente de la mina Xincheng de Asia Cement](/es/history/asia-cement-xincheng-mine) — Cómo se redactó la sentencia, por qué los derechos mineros se consideraron vigentes tras el fallo y las cuestiones que las comunidades indígenas siguen cuestionando ante la evaluación de impacto ambiental de 2026.
 - [Historia del movimiento ambientalista en Taiwán](/es/nature/taiwan-environmental-movement-history) — Antes del estreno de 《Ver Taiwán》, la lucha ambiental en Taiwán ya había recorrido un largo camino; este artículo analiza esa trayectoria histórica.
 - [Acantilado de Qingshui](/es/geography/qingshui-cliff) — La costa que Chih Pei-lin visitó en mayo de 2017 para reconocer el terreno con el fin de filmar cetáceos; la zona minera de Taroko, por la que pasó al regresar, se encuentra cerca.
-- [Centro Nacional de Investigación Espacial](/es/technology/tasa-taiwan-space-agency) — El proyecto detrás del satélite FORMOSAT-8 «Chih Pei-lin» y cómo Taiwán ha ido desarrollando sus propios satélites paso a paso.
-- [Hou Hsiao-hsien](/es/people/hou-hsiao-hsien) — Director representativo del Nuevo Cine de Taiwán, quien aceptó ser productor ejecutivo de 《Ver Taiwán》 tras ver solo seis minutos del montaje preliminar.
-- [Autopistas](/es/lifestyle/national-highway-system) — Desde la carretera Mai-shu en 1964 hasta la red de autopistas nacionales actual; lo que Chih Pei-lin filmó para la Oficina de Ingeniería de Carreteras fue precisamente la construcción de esta red vial.
+- [Centro Nacional de Investigación Espacial](/es/technology/tasa-taiwan-space-agency) — El proyecto detrás del satélite FORMOSAT-8 «Zeppelin» y cómo Taiwán ha ido desarrollando sus propios satélites paso a paso.
+- [Hou Hsiao-hsien](/es/people/hou-hsiao-hsien) — Director representativo del Nuevo Cine de Taiwán, quien aceptó ser productor ejecutivo de 《Ver Taiwán》 tras ver solo seis minutos del primer montaje.
+- [Autopistas](/es/lifestyle/national-highway-system) — Desde la carretera General Mai en 1964 hasta la red de autopistas nacionales actual; lo que Chih Pei-lin filmó para la Oficina de Construcción de Carreteras fue precisamente la construcción de esta red vial.
 
 ## Fuentes de las imágenes
 

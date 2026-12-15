@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-11-083358-莫那魯道']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/莫那·魯道.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e9fda10d17c79506'
-sourceBodyHash: 'sha256:cd0efff98eed1fd7'
-translatedAt: '2026-10-18T06:14:11.334684+00:00'
+sourceCommitSha: 'e0ccd4878c'
+sourceContentHash: 'sha256:cfdb67e4f6d79e4c'
+sourceBodyHash: 'sha256:f6cbd03eced491a2'
+translatedAt: '2026-12-15T18:48:57.591178+00:00'
 ---
 
 # Mona Rudao: el héroe antijaponés grabado en la moneda de NT$20, y ese mundo sin China ni Japón
@@ -251,30 +251,31 @@ Y la pregunta más punzante queda para el presente. En 2025, _Seediq Bale_ volvi
 
 Esta frase resume casi toda la clave del artículo. Mona Rudao es reivindicado por tres bandos con tres narrativas incompatibles: el nacionalismo han/taiwanés, el relato de la _nación china_ (zhonghua minzu) y el silencio de los descendientes de los «bárbaros aliados» (_mikata-ban_). Y la persona que una y otra vez es apropiada, nunca ha sido consultada[^72].
 
-## El verdadero ser humano
+## La verdadera persona
 
 Volvamos a la tribu Qingliu.
 
-Los descendientes de los supervivientes que fueron reubicados por la fuerza en Chuanchungdao aún viven aquí; el nombre del lugar es Gluban, administrativamente perteneciente al municipio de Ren'ai, condado de Nantou. Aquí se cultiva un arroz llamado «arroz Chuanchung» (variedad Taikeng 9), que durante la época colonial japonesa se ofrecía como tributo al emperador; los medios suelen decir que es «la tribu indígena con el nivel educativo más alto y la mayor densidad de funcionarios públicos», aunque esta afirmación no cuenta con respaldo estadístico oficial y solo puede considerarse un dicho común[^73]. En la aldea se alzan un monumento conmemorativo de los supervivientes y un museo conmemorativo. Los dorados campos de arroz maduran y se cosechan año tras año. Al final de _Los supervivientes_ de Tang Xiangzhu, los descendientes siguen buscando en la montaña ese lugar llamado Pusu Qhuni, el origen de los espíritus ancestrales[^74].
+Los descendientes de los sobrevivientes que fueron reubicados a la fuerza en la isla Chuanchung (川中島) todavía viven aquí; el lugar se llama Gluban y administrativamente pertenece al municipio de Ren'ai (仁愛鄉), condado de Nantou (南投縣). Aquí se cultiva una variedad de arroz llamada «arroz Chuanchung» (台梗 9 號), que durante la época colonial japonesa se ofrecía como tributo al emperador; los medios suelen decir que esta es «la tribu indígena con el nivel educativo más alto y la mayor densidad de funcionarios públicos», aunque esta afirmación no cuenta con estadísticas oficiales que la respalden y solo puede considerarse un dicho común[^73]. En la aldea hay un monumento y un museo conmemorativo de los sobrevivientes. Los campos de arroz dorados maduran y se cosechan año tras año. Al final de _Los sobrevivientes_ (餘生) de Tang Xiangzhu (湯湘竹), los descendientes siguen buscando en la montaña ese lugar llamado Pusu Qhuni, el origen de los espíritus ancestrales[^74].
 
-![Estatua de bronce conmemorativa de Mona Rudao en Wushe, municipio de Ren'ai, condado de Nantou; detrás se encuentra el monumento conmemorativo del levantamiento antijaponés de Wushe. Esta es la imagen que el Estado erigió para él, y entre ella y el «verdadero ser humano» que él quería ser, media toda una política de la memoria reescrita una y otra vez](/article-images/people/mona-rudao-statue-monument-2012.webp)
-_Estatua de bronce de Mona Rudao y monumento del levantamiento antijaponés de Wushe. Foto: Xu Fanglan (fanglan), 2012. [CC BY 2.0 vía Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Rudao_Statue_and_Wushe_Incident_Monument,taken_by_fanglan.jpg)._
+![Estatua conmemorativa de bronce de Mona Rudao en Wushe (霧社), municipio de Ren'ai, condado de Nantou; detrás está el monumento conmemorativo del levantamiento antijaponés de Wushe. Esta es la imagen que el Estado erigió para él, y entre ella y el «verdadero ser humano» que él quería ser, hay toda una política de la memoria reescrita repetidamente](/article-images/people/mona-rudao-statue-monument-2012.webp)
+_Estatua de bronce de Mona Rudao en Wushe y monumento conmemorativo del levantamiento antijaponés. Foto: Xu Fanglan (fanglan), 2012. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Rudao_Statue_and_Wushe_Incident_Monument,taken_by_fanglan.jpg)._
 
-Necesitamos héroes. Necesitamos una historia limpia que quepa en los libros de texto, una moneda que se pueda sostener en la palma de la mano, un rostro que se pueda colgar en la pared. Por eso grabamos a Mona Rudao en la moneda de NT$20, lo escribimos en la «resistencia antijaponesa de la nación china», lo filmamos como una epopeya heroica.
+Necesitamos héroes. Necesitamos una historia limpia que quepa en los libros de texto, una moneda que se pueda sostener en la palma de la mano, un rostro que se pueda colgar en la pared. Por eso grabamos a Mona Rudao en la moneda de NT$20, lo escribimos en la «resistencia antijaponesa de la nación china» (中華民族抗日), lo filmamos como una epopeya heroica.
 
-Pero lo que Mona Rudao quería ser nunca fue un héroe. Quería ser un Seediq Bale —un verdadero ser humano. Alguien con tatuajes faciales, que cumple el Gaya, y que tras la muerte puede cruzar el Puente del Arcoíris. En ese mundo no existe China, tampoco Japón, solo los espíritus ancestrales, los terrenos de caza, ese puente, y el espíritu del cangrejo a la cabecera del puente que examina tus manos.
+Pero lo que Mona Rudao quería ser nunca fue un héroe. Quería ser un Seediq Bale —una verdadera persona. Alguien con tatuajes faciales, que cumple el Gaya, y que tras la muerte puede cruzar el Puente del Arcoíris. En ese mundo no hay China, tampoco Japón, solo espíritus ancestrales, terrenos de caza, ese puente, y el espíritu del cangrejo en la cabecera del puente que examina tus manos.
 
-El rostro de esa moneda, sacado de una revista japonesa. Esos restos, que sirvieron de espécimen durante unos cuarenta años, al final fueron enterrados con ritos han, y ni siquiera el regreso a casa fue por su propio Puente del Arcoíris. Le dimos todo, salvo una cosa: tratarlo como una persona, no como un monumento.
+El rostro en esa moneda fue tomado de una revista japonesa. Esos restos fueron espécimen durante unos cuarenta años, y al final fueron enterrados con ritos han, ni siquiera el camino a casa fue por su propio Puente del Arcoíris. Le dimos todo, excepto una cosa —tratarlo como una persona, no como un monumento.
 
-Quizá el primer paso para conocer verdaderamente a Mona Rudao no sea recordar cuántos japoneses mató, sino comprender el mundo que defendió con su vida, un mundo que nunca nos necesitó para tomar partido.
+Quizá el primer paso para conocer verdaderamente a Mona Rudao no sea recordar cuántos japoneses mató, sino comprender ese mundo que defendió con su vida, que nunca nos necesitó para elegir bando.
 
 ---
 
-**Lecturas complementarias**:
+**Lecturas adicionales**:
 
-- [Wei Te-sheng](/es/people/wei-te-sheng-taiwanese-epic-filmmaker) — Director de _Seediq Bale_, la película que llevó a Mona Rudao a la pantalla grande, y la otra cara de «cómo el cine reconfigura la memoria» en este artículo
-- [Historia y movimiento de rectificación de nombres de los pueblos indígenas de Taiwán](/es/history/indigenous-peoples-history-and-naming-movement) — Cómo el pueblo Seediq se independizó del pueblo Atayal en 2008, convirtiéndose en el 14.º pueblo reconocido de Taiwán
-- [Época colonial japonesa](/es/history/japanese-colonial-era) — La política de «pacificación de aborígenes» y los cincuenta años de colonización de Taiwán, el contexto histórico del incidente de Wushe
+- [Seediq Bale](/es/culture/seediq-bale) — La propia película de 2011: producción, taquilla, y las distintas lecturas de los miembros del pueblo y los académicos
+- [Wei Te-sheng](/es/people/wei-te-sheng-taiwanese-epic-filmmaker) — Director de _Seediq Bale_ que llevó a Mona Rudao a la pantalla grande, y el otro lado de «cómo el cine reconfigura la memoria» en este artículo
+- [Historia y movimiento de rectificación de nombres de los pueblos indígenas de Taiwán](/es/history/indigenous-peoples-history-and-naming-movement) — Cómo el pueblo Seediq se independizó del pueblo Atayal en 2008, convirtiéndose en el 14.º pueblo de Taiwán
+- [Época colonial japonesa](/es/history/japanese-colonial-era) — Política de «pacificación de aborígenes» y los cincuenta años de colonización de Taiwán, contexto histórico del incidente de Wushe
 - [Justicia territorial y dominios tradicionales de los pueblos indígenas de Taiwán](/es/society/indigenous-land-justice-and-traditional-territories) — Los terrenos de caza que defendió Mona, extendidos hasta la disputa actual sobre la delimitación de dominios tradicionales
 
 ## Fuentes de imágenes y videos
