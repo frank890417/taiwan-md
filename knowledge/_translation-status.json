@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T16:39:36+08:00",
-    "zhCommitHead": "dca5842dda",
+    "lastUpdated": "2026-12-15T16:53:46+08:00",
+    "zhCommitHead": "dba6e03b8f",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,34 +20,34 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1276,
+        "fresh": 1277,
         "stale": 6,
         "metadata_stale": 6,
-        "missing": 23,
+        "missing": 22,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1268,
+        "fresh": 1269,
         "stale": 10,
         "metadata_stale": 10,
-        "missing": 23,
+        "missing": 22,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1268,
+        "fresh": 1269,
         "stale": 12,
         "metadata_stale": 10,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1264,
+        "fresh": 1265,
         "stale": 17,
         "metadata_stale": 5,
-        "missing": 25,
+        "missing": 24,
         "orphan": 0
       },
       "fr": {
@@ -194154,8 +194154,8 @@
           "sourceContentHash": "sha256:a3244aa590957bf2",
           "sourceBodyHash": "sha256:dafa85d23f1f25ff",
           "translatedAt": "2026-12-15T08:55:55+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dba6e03b",
+          "translationLastModified": "2026-12-15T16:39:36+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 35614,
@@ -196796,7 +196796,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/first-steam-locomotive-tengyun.md",
+          "translatedFrom": "History/第一輛蒸汽火車.md",
+          "sourceCommitSha": "d99c815691",
+          "sourceContentHash": "sha256:8087c0af2c269262",
+          "sourceBodyHash": "sha256:048e640de7172daf",
+          "translatedAt": "2026-12-15T08:55:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 36302,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -198856,7 +198869,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/kingdom-of-middag.md",
+          "translatedFrom": "History/大肚王國.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:ca581d97a73f60d8",
+          "sourceBodyHash": "sha256:0664d221de689a30",
+          "translatedAt": "2026-12-15T08:55:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 41659,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/History/kingdom-of-middag.md",
@@ -202491,7 +202517,20 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/nine-year-compulsory-education.md",
+          "translatedFrom": "History/九年國民義務教育.md",
+          "sourceCommitSha": "e434cc3b86",
+          "sourceContentHash": "sha256:4256b0db324237cc",
+          "sourceBodyHash": "sha256:8cba30c8629a885a",
+          "translatedAt": "2026-12-15T08:55:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 31894,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -202537,8 +202576,8 @@
           "sourceContentHash": "sha256:4256b0db324237cc",
           "sourceBodyHash": "sha256:8cba30c8629a885a",
           "translatedAt": "2026-12-15T08:55:55+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dba6e03b",
+          "translationLastModified": "2026-12-15T16:39:36+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 38442,
@@ -255265,7 +255304,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Culture/taiwanese-identity.md",
+          "translatedFrom": "Culture/臺灣認同.md",
+          "sourceCommitSha": "d8a9188620",
+          "sourceContentHash": "sha256:037bcb95b5f3afea",
+          "sourceBodyHash": "sha256:60c80b98cc2e9145",
+          "translatedAt": "2026-12-15T08:55:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 37094,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/taiwanese-identity.md",
@@ -257411,8 +257463,8 @@
           "sourceContentHash": "sha256:01463e2b0cd502f4",
           "sourceBodyHash": "sha256:92d25868d8f18ae1",
           "translatedAt": "2026-12-15T08:55:55+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dba6e03b",
+          "translationLastModified": "2026-12-15T16:39:36+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 37135,
