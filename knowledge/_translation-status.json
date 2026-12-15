@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T23:22:07+08:00",
-    "zhCommitHead": "76c855607d",
+    "lastUpdated": "2026-12-15T23:27:26+08:00",
+    "zhCommitHead": "4b8b7f3f20",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,26 +20,26 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1281,
+        "fresh": 1282,
         "stale": 6,
         "metadata_stale": 6,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1273,
+        "fresh": 1274,
         "stale": 10,
         "metadata_stale": 10,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1274,
+        "fresh": 1275,
         "stale": 12,
         "metadata_stale": 10,
-        "missing": 15,
+        "missing": 14,
         "orphan": 0
       },
       "es": {
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1268,
+        "fresh": 1269,
         "stale": 11,
         "metadata_stale": 9,
-        "missing": 23,
+        "missing": 22,
         "orphan": 0
       },
       "vi": {
@@ -192304,10 +192304,36 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/awakening-taiwanese-identity-1920s.md",
+          "translatedFrom": "History/喚醒台灣人的靈魂.md",
+          "sourceCommitSha": "fd1a14ace8",
+          "sourceContentHash": "sha256:0367d27af918e31f",
+          "sourceBodyHash": "sha256:064b95417ccd7113",
+          "translatedAt": "2026-12-15T08:55:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 28960,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/awakening-taiwanese-identity-1920s.md",
+          "translatedFrom": "History/喚醒台灣人的靈魂.md",
+          "sourceCommitSha": "fd1a14ace8",
+          "sourceContentHash": "sha256:0367d27af918e31f",
+          "sourceBodyHash": "sha256:064b95417ccd7113",
+          "translatedAt": "2026-12-15T08:55:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 29399,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -208258,7 +208284,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/constituent-assembly-taiwan-delegates.md",
+          "translatedFrom": "History/制憲國民大會與臺灣代表.md",
+          "sourceCommitSha": "f7e0226751",
+          "sourceContentHash": "sha256:b9e17fe874686bde",
+          "sourceBodyHash": "sha256:87ed93c4613562e0",
+          "translatedAt": "2026-12-15T08:55:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 34614,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/constituent-assembly-taiwan-delegates.md",
@@ -208299,8 +208338,8 @@
           "sourceContentHash": "sha256:b9e17fe874686bde",
           "sourceBodyHash": "sha256:87ed93c4613562e0",
           "translatedAt": "2026-12-15T08:55:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4b8b7f3f",
+          "translationLastModified": "2026-12-15T23:22:07+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 36631,
@@ -253725,7 +253764,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Culture/pe-oe-ji.md",
+          "translatedFrom": "Culture/白話字.md",
+          "sourceCommitSha": "8fb9bce086",
+          "sourceContentHash": "sha256:1637980baa911283",
+          "sourceBodyHash": "sha256:9c2e3cb4b511c442",
+          "translatedAt": "2026-12-15T08:55:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 36700,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -258083,8 +258135,8 @@
           "sourceContentHash": "sha256:01463e2b0cd502f4",
           "sourceBodyHash": "sha256:92d25868d8f18ae1",
           "translatedAt": "2026-12-15T08:55:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4b8b7f3f",
+          "translationLastModified": "2026-12-15T23:22:07+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 36596,
