@@ -20,17 +20,17 @@ featured: false
 lastVerified: 2026-04-25
 lastHumanReview: false
 researchReport: 'reports/research/2026-04/19世紀的樟腦戰爭.md'
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/great-camphor-tree-stopel-1898.webp'
 imageCredit: 'Karl Theodor Stöpel / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:04245348572d70d0'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-08-04T20:19:12+08:00'
+translatedAt: '2026-12-15T01:45:40.503481+00:00'
 ---
 
 > **Resumo em 30 segundos**: Após a abertura dos portos de Taiwan em 1860, a cânfora passou de ingrediente de medicina chinesa a matéria-prima industrial global: bolas de bilhar, dentaduras, película cinematográfica, pólvora sem fumo — tudo precisava dela. Mas as cânforas de toda a ilha cresciam nos territórios de caça dos povos indígenas. Em 1868, navios de guerra britânicos bombardearam o porto de Anping, forçando a corte Qing a abandonar o monopólio estatal da cânfora — o que ficou conhecido como a Guerra da Cânfora. Os canhões atingiram uma única folha de impostos que sustentava as finanças Qing quarenta anos. O verdadeiro preço foi pago nos quarenta anos seguintes: a linha de fortes e guardas de Liu Ming-chuan, o Monopólio da Cânfora do Governo-Geral japonês, a população da comunidade Dabao (大豹社) caindo de mais de mil para pouco mais de trezentos em 1906. Uma frase que Swinhoe escreveu em 1864 foi lida por mais de cem anos: «Os chineses só conseguem penetrar nas áreas montanhosas ocupadas pelas tribos mais dóceis, adjacentes ao território chinês.»
@@ -139,15 +139,16 @@ A conta não está fechada.
 
 ---
 
-## Leitura complementar
+## Leitura Complementar
 
-- [Swinhoe: Quando o Diplomata Virou Naturalista](/pt/people/robert-swinhoe-naturalist) — Fornecedor das fontes primárias deste artigo, o 〈Formosa Camphor〉 de 1864 é a pré-história da Guerra da Cânfora
-- [Período Qing](/pt/history/qing-dynasty-rule) — Como a abertura dos portos e o comércio em 1860 reestruturaram a política e a economia de Taiwan
-- [Período japonês](/pt/history/japanese-colonial-era) — Como o Monopólio da Cânfora e a «abertura das montanhas e pacificação dos aborígenes» prolongaram a política florestal do final do período Qing
-- [História do Desenvolvimento Florestal de Taiwan](/pt/history/taiwan-forestry-history) — Da cânfora ao hinoki, o percurso completo da exploração das montanhas de Taiwan
-- [Alishan: A Floresta Imperial e a Montanha de Kao Yi-sheng](/pt/history/alishan-empire-forest-and-uongu-yatauyungana) — Como a pilhagem florestal se estendeu ao Alishan do período japonês e ao Terror Branco do pós-guerra
-- [Museu Nacional de História de Taiwan](/pt/society/national-museum-of-taiwan-history) — Instituição nacional de terceiro nível que guarda o 〈Formosa Camphor〉 de Swinhoe de 1864 e outras fontes primárias da Guerra da Cânfora (sistema UUID do catálogo NMTH, licença de dados abertos do governo versão 1.0)
-- [Árvores de Rua de Taiwan](/pt/lifestyle/taiwan-street-trees) — A mesma cânfora, na montanha foi matéria-prima disputada globalmente, na rua só lhe pedem que faça sombra: as duas fileiras do Túnel Verde de Jiji, Nantou, são precisamente ela
+- [Swinhoe: Quando o diplomata se tornou um naturalista](/pt/people/robert-swinhoe-naturalist) — O provedor das fontes primárias deste artigo; 〈Formosa Camphor〉 de 1864 é a pré-história da Guerra da Cânfora.
+- [Período de governo Qing](/pt/history/qing-dynasty-rule) — Como a abertura de portos para o comércio em 1860 reorganizou a estrutura política e econômica de Taiwan.
+- [Período de governo japonês](/pt/history/japanese-colonial-era) — Como o Monopólio da Cânfora e a política de 「開山撫番」 (pacificação e exploração das montanhas) deram continuidade às políticas florestais do final da era Qing.
+- [História do desenvolvimento florestal de Taiwan](/pt/history/taiwan-forestry-history) — Do cânfora ao cipreste, o contexto completo do desenvolvimento das florestas de Taiwan.
+- [開山撫番 (Kaishan Fuban)](/history/開山撫番) — O Departamento de Pacificação e Exploração e o Departamento de Cânfora de Liu Ming-chuan, e a resistência das comunidades Atayal em Daikukan.
+- [Alishan: As florestas do império e as montanhas dos estudantes](/pt/history/alishan-empire-forest-and-uongu-yatauyungana) — Como a exploração florestal se estendeu até Alishan durante o período japonês e ao Terror Branco no pós-guerra.
+- [Museu Nacional de História de Taiwan](/pt/society/national-museum-of-taiwan-history) — Instituição nacional de terceiro nível que preserva fontes primárias da Guerra da Cânfora, como 〈Formosa Camphor〉 de Swinhoe (1864) (os dados do sistema UUID do acervo do NMTH são disponibilizados sob a Licença de Dados Abertos do Governo 1.0).
+- [Árvores de calçada em Taiwan](/pt/lifestyle/taiwan-street-trees) — A mesma árvore de cânfora que outrora foi uma matéria-prima disputada globalmente nas montanhas, hoje é usada nas ruas apenas para fornecer sombra: é exatamente esta a espécie plantada nos dois lados do túnel verde de Jiji, em Nantou.
 
 ---
 
