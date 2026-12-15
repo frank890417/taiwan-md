@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T00:51:47+08:00",
-    "zhCommitHead": "8e3d2d16ed",
+    "lastUpdated": "2026-12-16T00:57:30+08:00",
+    "zhCommitHead": "3dd13f145f",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1271,
+        "fresh": 1272,
         "stale": 11,
         "metadata_stale": 9,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       },
       "vi": {
@@ -197166,8 +197166,8 @@
           "sourceContentHash": "sha256:8087c0af2c269262",
           "sourceBodyHash": "sha256:048e640de7172daf",
           "translatedAt": "2026-12-15T15:41:34.237026+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3dd13f14",
+          "translationLastModified": "2026-12-16T00:51:47+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 76673,
@@ -199336,8 +199336,8 @@
           "sourceContentHash": "sha256:ca581d97a73f60d8",
           "sourceBodyHash": "sha256:0664d221de689a30",
           "translatedAt": "2026-12-15T15:09:21.525873+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3dd13f14",
+          "translationLastModified": "2026-12-16T00:51:47+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 84929,
@@ -203018,8 +203018,8 @@
           "sourceContentHash": "sha256:4256b0db324237cc",
           "sourceBodyHash": "sha256:8cba30c8629a885a",
           "translatedAt": "2026-12-15T08:55:42+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3dd13f14",
+          "translationLastModified": "2026-12-16T00:51:47+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 82178,
@@ -211109,8 +211109,8 @@
           "sourceContentHash": "sha256:c52e676d7dc76fa1",
           "sourceBodyHash": "sha256:c8a7d007886b7534",
           "translatedAt": "2026-12-15T16:16:35.887337+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3dd13f14",
+          "translationLastModified": "2026-12-16T00:51:47+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 86274,
@@ -256757,7 +256757,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Culture/mandarin-language-movement.md",
+          "translatedFrom": "Culture/國語運動.md",
+          "sourceCommitSha": "77532a7ce0",
+          "sourceContentHash": "sha256:b2e708e39372a379",
+          "sourceBodyHash": "sha256:ec0cbe545a2c1fae",
+          "translatedAt": "2026-12-15T08:55:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 40415,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/mandarin-language-movement.md",
