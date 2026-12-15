@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T19:47:40+08:00",
-    "zhCommitHead": "c379e8e54a",
+    "lastUpdated": "2026-12-15T20:17:15+08:00",
+    "zhCommitHead": "f03884d80e",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1278,
+        "fresh": 1279,
         "stale": 6,
         "metadata_stale": 6,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "ja": {
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1270,
+        "fresh": 1271,
         "stale": 12,
         "metadata_stale": 10,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "es": {
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1258,
+        "fresh": 1259,
         "stale": 19,
         "metadata_stale": 3,
-        "missing": 31,
+        "missing": 30,
         "orphan": 0
       },
       "id": {
@@ -158678,7 +158678,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/xie-xuehong.md",
+          "translatedFrom": "People/謝雪紅.md",
+          "sourceCommitSha": "0ae316cd5c",
+          "sourceContentHash": "sha256:cee2c42a4bd8f587",
+          "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
+          "translatedAt": "2026-12-15T08:55:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 35022,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/xie-xuehong.md",
@@ -207152,11 +207165,11 @@
           "sourceContentHash": "sha256:1d845e1ea7b3dab8",
           "sourceBodyHash": "sha256:ebf68b03d110c8f2",
           "translatedAt": "2026-12-15T08:55:31+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f03884d8",
+          "translationLastModified": "2026-12-15T19:47:40+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 52938,
+          "bytes": 52940,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -213014,7 +213027,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/march-19-shooting-incident.md",
+          "translatedFrom": "History/三一九槍擊案.md",
+          "sourceCommitSha": "d4fb69223f",
+          "sourceContentHash": "sha256:bdcaad388379df87",
+          "sourceBodyHash": "sha256:5189afcd2a39810e",
+          "translatedAt": "2026-12-15T08:55:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 50895,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -241369,8 +241395,8 @@
           "sourceContentHash": "sha256:8393cb8a0e436635",
           "sourceBodyHash": "sha256:0f05546e222be139",
           "translatedAt": "2026-12-15T08:55:31+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f03884d8",
+          "translationLastModified": "2026-12-15T19:47:40+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 49299,
@@ -257660,7 +257686,20 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Culture/taiwan-new-literature-movement.md",
+          "translatedFrom": "Culture/台灣新文學運動.md",
+          "sourceCommitSha": "0ca34d3fee",
+          "sourceContentHash": "sha256:01463e2b0cd502f4",
+          "sourceBodyHash": "sha256:92d25868d8f18ae1",
+          "translatedAt": "2026-12-15T08:55:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 34934,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
