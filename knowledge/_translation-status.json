@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T14:19:24+08:00",
-    "zhCommitHead": "326c73f7fd",
+    "lastUpdated": "2026-12-15T14:44:25+08:00",
+    "zhCommitHead": "bd9ca2df66",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1274,
+        "fresh": 1275,
         "stale": 6,
         "metadata_stale": 6,
-        "missing": 25,
+        "missing": 24,
         "orphan": 0
       },
       "ja": {
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1265,
+        "fresh": 1266,
         "stale": 12,
         "metadata_stale": 10,
-        "missing": 24,
+        "missing": 23,
         "orphan": 0
       },
       "es": {
@@ -76,32 +76,32 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1267,
+        "fresh": 1268,
         "stale": 11,
         "metadata_stale": 6,
-        "missing": 27,
+        "missing": 26,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1241,
-        "stale": 29,
+        "fresh": 1242,
+        "stale": 28,
         "metadata_stale": 12,
         "missing": 29,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1261,
+        "fresh": 1262,
         "stale": 14,
-        "metadata_stale": 8,
+        "metadata_stale": 7,
         "missing": 28,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1259,
-        "stale": 15,
+        "fresh": 1260,
+        "stale": 14,
         "metadata_stale": 5,
         "missing": 32,
         "orphan": 0
@@ -95190,8 +95190,8 @@
           "sourceContentHash": "sha256:40b873b8795d62ec",
           "sourceBodyHash": "sha256:fa88e746c0d0d0a8",
           "translatedAt": "2026-12-15T04:47:37.997283+00:00",
-          "translationLastCommit": "0ba623f9",
-          "translationLastModified": "2026-10-16T07:35:48+08:00",
+          "translationLastCommit": "bd9ca2df",
+          "translationLastModified": "2026-12-15T14:19:24+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 14638,
@@ -195952,7 +195952,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/dongfan-ji.md",
+          "translatedFrom": "History/東番記.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:336e60e3e9cd81ac",
+          "sourceBodyHash": "sha256:1bbe020d316bf1ff",
+          "translatedAt": "2026-12-15T08:55:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 41390,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/dongfan-ji.md",
@@ -195993,8 +196006,8 @@
           "sourceContentHash": "sha256:336e60e3e9cd81ac",
           "sourceBodyHash": "sha256:1bbe020d316bf1ff",
           "translatedAt": "2026-12-15T08:55:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "bd9ca2df",
+          "translationLastModified": "2026-12-15T14:19:24+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 43547,
@@ -199858,8 +199871,8 @@
           "sourceContentHash": "sha256:719a886d81b18943",
           "sourceBodyHash": "sha256:1e71abc48690e198",
           "translatedAt": "2026-12-15T05:14:31.489158+00:00",
-          "translationLastCommit": "140f5651",
-          "translationLastModified": "2026-12-13T05:28:27+08:00",
+          "translationLastCommit": "bd9ca2df",
+          "translationLastModified": "2026-12-15T14:19:24+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 14242,
@@ -203046,20 +203059,18 @@
         "hi": {
           "path": "hi/History/1895-taiwan-resistance-war.md",
           "translatedFrom": "History/乙未之役.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:fc7bac7e7a555233",
-          "sourceBodyHash": "sha256:6abb82a8cf5a2a95",
-          "translatedAt": "2026-11-18T15:45:47.293517+00:00",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:6dd48b99c1028485",
+          "sourceBodyHash": "sha256:9ecd68f2c12a8eef",
+          "translatedAt": "2026-12-15T06:20:52.881949+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 23,
-          "bytes": 37671,
+          "bytes": 38435,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/1895-taiwan-resistance-war.md",
@@ -203080,20 +203091,18 @@
         "ru": {
           "path": "ru/History/1895-taiwan-resistance-war.md",
           "translatedFrom": "History/乙未之役.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:fc7bac7e7a555233",
-          "sourceBodyHash": "sha256:6abb82a8cf5a2a95",
-          "translatedAt": "2026-11-18T17:09:58.753882+00:00",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:6dd48b99c1028485",
+          "sourceBodyHash": "sha256:9ecd68f2c12a8eef",
+          "translatedAt": "2026-12-15T06:23:40.102766+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 23,
-          "bytes": 29655,
+          "bytes": 30003,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/1895-taiwan-resistance-war.md",
@@ -210820,8 +210829,8 @@
           "sourceContentHash": "sha256:7954938b66cfe804",
           "sourceBodyHash": "sha256:77effd51e1ab1dde",
           "translatedAt": "2026-12-15T05:04:21.509787+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "bd9ca2df",
+          "translationLastModified": "2026-12-15T14:19:24+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 16169,
@@ -210920,20 +210929,18 @@
         "ar": {
           "path": "ar/History/qing-dynasty-rule.md",
           "translatedFrom": "History/清治時期.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:69c6b6d1e07b3c07",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:7954938b66cfe804",
           "sourceBodyHash": "sha256:77effd51e1ab1dde",
-          "translatedAt": "2026-11-29T19:34:00.507323+00:00",
+          "translatedAt": "2026-12-15T06:22:16.031420+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 19768,
+          "bytes": 20534,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/History/qing-dynasty-rule.md",
@@ -212656,7 +212663,20 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/march-19-shooting-incident.md",
+          "translatedFrom": "History/三一九槍擊案.md",
+          "sourceCommitSha": "d4fb69223f",
+          "sourceContentHash": "sha256:bdcaad388379df87",
+          "sourceBodyHash": "sha256:5189afcd2a39810e",
+          "translatedAt": "2026-12-15T08:55:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 39897,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -212671,7 +212691,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/march-19-shooting-incident.md",
+          "translatedFrom": "History/三一九槍擊案.md",
+          "sourceCommitSha": "d4fb69223f",
+          "sourceContentHash": "sha256:bdcaad388379df87",
+          "sourceBodyHash": "sha256:5189afcd2a39810e",
+          "translatedAt": "2026-12-15T08:55:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 40528,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"

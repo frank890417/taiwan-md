@@ -15,17 +15,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
 imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-11-29T19:33:30.566973+00:00'
+translatedAt: '2026-12-15T05:07:13.753071+00:00'
 ---
 
 # Período de domínio Qing
@@ -94,7 +94,10 @@ Esta resistência é interpretada na historiografia taiwanesa posterior como a p
 
 Este artigo adota o termo "**Período Qing**" (清治時期). Na historiografia taiwanesa existem divergências quanto à designação habitual deste período histórico: "Qing-zhi" (清治) enfatiza o ato de governar, com tom mais neutro; "Qing-ling" (清領, "ocupação Qing") carrega matiz de disputa de soberania, sendo mais usado em perspectivas que enfatizam a subjetividade taiwanesa. Ambas as designações aparecem em contextos académicos e educacionais; este artigo escolhe "Qing-zhi" visando uma apresentação neutra, sem pré-supostos políticos.
 
-## Leitura complementar
+## Leitura adicional
 
-- [Guerra de Yiwei](/pt/history/1895-taiwan-resistance-war) — O ponto final do período Qing: o Tratado de Shimonoseki de 1895 cede Taiwan e a resistência da República Democrática de Taiwan
-- [Período Holandês-Espanhol-Chenggong](/pt/history/dutch-spanish-and-koxinga-era) — História de Taiwan antes do período Qing
+- [Guerra de Yiwu](/pt/history/1895-taiwan-resistance-war) — O fim do período Qing: o Tratado de Shimonoseki de 1895 cede Taiwan e a resistência da República de Taiwan
+- [Período Holandês, Espanhol e de Koxinga](/pt/history/dutch-spanish-and-koxinga-era) — História de Taiwan antes do período Qing
+- [A Linha de Demarcação e os Povos Indígenas](/pt/history/qing-indigenous-boundary) — As linhas de demarcação a partir de 1722: pedras marcadoras, valas de terra e fronteiras repetidamente redesenhadas
+- [Abertura das Montanhas e Pacificação dos Indígenas](/history/開山撫番) — Após 1875, a corte Qing abre estradas para as montanhas interiores, a resistência das comunidades indígenas
+- [Tratado de Shimonoseki](/pt/history/treaty-of-shimonoseki) — O texto do tratado de 1895 que cede Taiwan ao Japão e seus desdobramentos

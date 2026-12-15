@@ -21,10 +21,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: 'f2e8825356'
-sourceContentHash: 'sha256:977021b4202a6bc2'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:719a886d81b18943'
 sourceBodyHash: 'sha256:1e71abc48690e198'
-translatedAt: '2026-12-13T01:01:45+08:00'
+translatedAt: '2026-12-15T05:16:51.730717+00:00'
 ---
 
 > **Resumo em 30 segundos:** Em 1874, sob o pretexto de que tripulantes de Ryukyu foram mortos, o Japão enviou Saigo Tsugumichi para liderar uma incursão militar em Taiwan. O conflito atingiu seu ápice no antigo campo de batalha de Shimen e terminou com a Dinastia Qing pagando 500.000 taéis de prata e reconhecendo o "ato de proteção aos cidadãos" do Japão. Este evento encerrou a lealdade dupla de Ryukyu e impulsionou a política de "abertura das montanhas e pacificação dos indígenas" (kaishan fufan) da Dinastia Qing, lançando Taiwan formalmente no cenário da governança moderna.
@@ -95,11 +95,12 @@ Além disso, Shen Baozhen estabeleceu o condado de Hengchun e elevou o status ad
 
 Ao visitar o antigo campo de batalha de Shimen hoje, o desfiladeiro permanece íngreme, mas o cheiro de pólvora daquela época dissipou-se com o vento. O que o Incidente de Mudan deixou não são apenas monumentos no topo da montanha de Shimen, mas as pegadas profundas de Taiwan em direção à governança estatal moderna. Ele nos lembra que o destino de Taiwan está permanentemente ligado à geopolítica do Leste Asiático e do mundo. De "terra fora da civilização" a "porta estratégica", Taiwan completou, neste choque de civilizações, um despertar de soberania doloroso, porém necessário.
 
-## Leitura Adicional
+## Leitura Complementar
 
-- [O Incidente do Navio Luofa e Zhuo Qidou](/pt/history/rover-incident-and-tauketok) — Outro naufrágio e choque de soberania
-- [Período de Domínio Qing](/pt/history/qing-dynasty-rule) — A transição de governança antes e depois da política de abertura das montanhas
+- [O Incidente do navio Lafa e Zhuo Qidou](/pt/history/rover-incident-and-tauketok) — Outro naufrágio e choque de soberania
+- [Período de governo Qing](/pt/history/qing-dynasty-rule) — A transição na governança antes e depois da política de "abertura das montanhas e pacificação dos indígenas"
 - [Charles Le Gendre](/pt/people/charles-le-gendre) — O consultor americano por trás do incidente
+- [Abertura das montanhas e pacificação dos indígenas](/history/開山撫番) — As ações da corte Qing após o incidente para abrir caminho para as áreas montanhosas e revogar as proibições de travessia para Taiwan e entrada nas montanhas, bem como a resposta das comunidades indígenas
 
 ## Referências
 
