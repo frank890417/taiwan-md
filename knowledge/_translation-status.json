@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T00:33:38+08:00",
-    "zhCommitHead": "d2ca0275ee",
+    "lastUpdated": "2026-12-16T00:51:24+08:00",
+    "zhCommitHead": "81fddbed6e",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1268,
+        "fresh": 1269,
         "stale": 14,
         "metadata_stale": 10,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "pt": {
@@ -84,18 +84,18 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1252,
+        "fresh": 1253,
         "stale": 25,
         "metadata_stale": 10,
-        "missing": 24,
+        "missing": 23,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1271,
+        "fresh": 1272,
         "stale": 14,
         "metadata_stale": 6,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       },
       "ru": {
@@ -170468,7 +170468,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/chen-yi.md",
+          "translatedFrom": "People/陳儀.md",
+          "sourceCommitSha": "f6d15460f6",
+          "sourceContentHash": "sha256:da4cd663f711b580",
+          "sourceBodyHash": "sha256:86f491a769b721a2",
+          "translatedAt": "2026-12-15T08:55:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 47745,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -194358,8 +194371,8 @@
           "sourceContentHash": "sha256:a3244aa590957bf2",
           "sourceBodyHash": "sha256:dafa85d23f1f25ff",
           "translatedAt": "2026-12-15T08:55:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "81fddbed",
+          "translationLastModified": "2026-12-16T00:33:39+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 33960,
@@ -198086,7 +198099,20 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/qing-indigenous-boundary.md",
+          "translatedFrom": "History/番界與原住民.md",
+          "sourceCommitSha": "fd63d7b34d",
+          "sourceContentHash": "sha256:d152870df30cd404",
+          "sourceBodyHash": "sha256:0180ee7f0c9030c7",
+          "translatedAt": "2026-12-15T08:55:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 38899,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/History/qing-indigenous-boundary.md",
@@ -202960,8 +202986,8 @@
           "sourceContentHash": "sha256:4256b0db324237cc",
           "sourceBodyHash": "sha256:8cba30c8629a885a",
           "translatedAt": "2026-12-15T14:57:19.345751+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "81fddbed",
+          "translationLastModified": "2026-12-16T00:33:39+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 35466,
@@ -202986,7 +203012,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/nine-year-compulsory-education.md",
+          "translatedFrom": "History/九年國民義務教育.md",
+          "sourceCommitSha": "e434cc3b86",
+          "sourceContentHash": "sha256:4256b0db324237cc",
+          "sourceBodyHash": "sha256:8cba30c8629a885a",
+          "translatedAt": "2026-12-15T08:55:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 82178,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/nine-year-compulsory-education.md",
@@ -258335,8 +258374,8 @@
           "sourceContentHash": "sha256:01463e2b0cd502f4",
           "sourceBodyHash": "sha256:92d25868d8f18ae1",
           "translatedAt": "2026-12-15T08:55:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "81fddbed",
+          "translationLastModified": "2026-12-16T00:33:39+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 35303,
