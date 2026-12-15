@@ -1,6 +1,6 @@
 ---
 title: 'Seeing Taiwan — Historical Impressions of Taiwan'
-description: 'From the Age of Exploration to the present day, various ethnic groups have gazed upon this island in different ways: the Atayal believe ancestral spirits left marks on the land, that mountains and rivers are the bodies of ancestors, calling themselves children of the earth; the Amis use the imagery of taking root to express their connection to the land. This collection of quotations compiles legends and island memories passed down through generations, weaving together multiple perspectives of seeing.'
+description: 'From the Age of Discovery to the contemporary era, various ethnic groups have gazed upon this island in different ways: the Atayal believe ancestral spirits leave marks on the land, and that mountains and rivers are the bodies of their ancestors, calling themselves children of the earth; the Amis express their connection to the land through imagery of rooting. This collection of introductions gathers legends passed down through generations and island memories, weaving together multiple perspectives of sight.'
 date: 2026-03-17
 tags: ['quotes', 'history', 'literature', 'culture']
 author: 'Taiwan.md Contributors'
@@ -9,10 +9,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'About/看見台灣引言集.md'
-sourceCommitSha: '890c5095e'
-sourceContentHash: 'sha256:4cbaa3c9a8d422dd'
-sourceBodyHash: 'sha256:0d8842cfba541dc2'
-translatedAt: '2026-10-15T21:32:17.877350+00:00'
+sourceCommitSha: '87af801a75'
+sourceContentHash: 'sha256:40b873b8795d62ec'
+sourceBodyHash: 'sha256:fa88e746c0d0d0a8'
+translatedAt: '2026-12-15T05:03:24.591929+00:00'
 ---
 
 # Seeing Taiwan — Historical Impressions of the Island
@@ -160,40 +160,42 @@ translatedAt: '2026-10-15T21:32:17.877350+00:00'
 
 ## Contemporary Voices of Taiwan
 
-### Chi Po-lin's "Beyond Beauty — Taiwan from Above" (2013)
+### Chi Po-lin, 《Seeing Taiwan》 (2013)
 
-> "Mountains are like the starting point of all things, the source of rivers, nurturing all kinds of life, the starting point of my original dreams, and the inspiration for my beginning in aerial photography."
+> "The mountains are the starting point of all things; they are the source of rivers, nurturing all forms of life. They were the starting point of my original dreams and the inspiration that led me to begin my journey in aerial photography."
 > — Chi Po-lin[^5]
 >
-> _(Background: Taiwan's first aerial photographer, reinterpreting Taiwan's beauty from a bird's-eye view, awakening environmental awareness)_
+> _(Background: Taiwan's first aerial photographer, who reinterpreted the beauty of Taiwan through a bird's-eye view to awaken environmental awareness)_
 
-### Wu Ming-yi's "The Magician on the Skybridge" (2011)
+For details on the production, box office, and reception of the documentary, see [〈Seeing Taiwan〉](/en/culture/beyond-beauty-taiwan-from-above).
 
-> "Memory can deceive, but feelings cannot."
-> — Wu Ming-yi, "The Magician on the Skybridge"
+### Wu Ming-yi, 《The Magician on the Overpass》 (2011)
+
+> "Memory can be deceptive, but emotions cannot."
+> — Wu Ming-yi, 《The Magician on the Overpass》
 >
-> _(Background: Set in the Zhonghua Market, describing the disappearance and reconstruction of Taipei's urban memory, exploring loss in the process of modernization)_
+> _(Background: Using the Zhonghua Department Store as a stage, this work describes the disappearance and reconstruction of Taipei's urban memory, exploring the sense of loss during the process of modernization)_
 
-### Wu Ming-yi's "The Man with the Compound Eyes" (2011)
+### Wu Ming-yi, 《Compound Eyes》 (2011)
 
 > "We are all islands, but the ocean connects us."
-> — Wu Ming-yi, "The Man with the Compound Eyes"
+> — Wu Ming-yi, 《Compound Eyes》
 >
-> _(Background: Through environmental literature, reflecting on the relationship between humans and nature, and ecological crises in the age of globalization)_
+> _(Background: Through environmental literature, this work reflects on the relationship between humans and nature, as well as the ecological crises of the era of globalization)_
 
-### Syaman Rapongan (1957-) — Tao Writer
+### Hsia Man-Lanboan (1957–) — Tao Writer
 
-> "The ocean is our refrigerator, our homeland, our everything."
-> — Syaman Rapongan
+> "The ocean is our refrigerator, our homeland, and our everything."
+> — Hsia Man-Lanboan
 >
-> _(Background: Representative of Tao maritime literature, emphasizing indigenous oceanic culture and ecological wisdom)_
+> _(Background: A representative of Tao maritime literature, emphasizing the marine culture and ecological wisdom of Indigenous peoples)_
 
-### Badai (1962-) — Puyuma Writer
+### Pa-tai (1962–) — Puyuma Writer
 
-> "Tribal memory is hidden in elders' wrinkles, hidden in the breath of mountains and forests."
-> — Badai
+> "The memory of the tribe is hidden in the wrinkles of the elders and in the scent of the mountains and forests."
+> — Pa-tai
 >
-> _(Background: Reviving Puyuma cultural memory through novels, connecting traditional and modern indigenous identity)_
+> _(Background: Revitalizing Puyuma cultural memory through fiction, connecting traditional and modern Indigenous identities)_
 
 ---
 

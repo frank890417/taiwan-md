@@ -21,10 +21,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: 'f2e8825356'
-sourceContentHash: 'sha256:977021b4202a6bc2'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:719a886d81b18943'
 sourceBodyHash: 'sha256:1e71abc48690e198'
-translatedAt: '2026-12-13T01:01:35+08:00'
+translatedAt: '2026-12-15T05:23:44.344753+00:00'
 ---
 
 > **30-second overview:** In November 1871, a tribute ship from Miyako Island was wrecked in Bayao Bay, Pingtung. After 66 crew members came ashore, 54 were killed by Indigenous people of the Kuskus (Gaoshifo) and Mudan (Mudan) communities due to language barriers and cultural misunderstandings[^1]. This tragedy, known as the "Bayao Bay Incident," became the perfect pretext for the Meiji government's outward expansion three years later. In May 1874, disregarding opposition from Britain, the United States, and other nations, Japan dispatched Army Lieutenant General Saigō Tsugumichi with over 3,000 soldiers to land at Langqiao (modern-day Hengchun). This was not only Japan's first overseas military deployment since the Meiji Restoration, but also a meticulously planned operation carried out in the name of "civilization" while actually pursuing territorial acquisition[^2].
@@ -95,9 +95,10 @@ Today, walking into the Shimen Ancient Battlefield, the gorge remains treacherou
 
 ## Further Reading
 
-- [The Rover Incident and Charles Le Gendre](/en/history/rover-incident-and-tauketok) — Another shipwreck and sovereign collision
+- [The Rover Incident and Charles Le Gendre](/en/history/rover-incident-and-tauketok) — Another maritime disaster and sovereignty collision
 - [Qing Rule Period](/en/history/qing-dynasty-rule) — Governance turning point before and after "Opening Mountains and Pacifying Savages"
-- [Charles Le Gendre](/en/people/charles-le-gendre) — The American advisor behind the scenes
+- [Charles Le Gendre](/en/people/charles-le-gendre) — The American advisor behind the incident
+- [Opening Mountains and Pacifying Savages](/en/history/opening-the-mountains-pacifying-indigenous) — After the incident, the Qing court opened roads into the hinterland, abolished the Taiwan passage ban and mountain entry prohibitions, and the responses of Indigenous communities
 
 ## References
 

@@ -20,10 +20,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/魏德聖.md'
-sourceCommitSha: 'c7e3d69aad'
-sourceContentHash: 'sha256:c53d9ecd803bd8cd'
-sourceBodyHash: 'sha256:9fd756dd61905363'
-translatedAt: '2026-11-27T04:57:40.325203+00:00'
+sourceCommitSha: 'e68f61c1ab'
+sourceContentHash: 'sha256:b9fcebae450b7cc6'
+sourceBodyHash: 'sha256:8e85b124b5c4181a'
+translatedAt: '2026-12-15T04:46:02.436301+00:00'
 ---
 
 # Wei Te-sheng: Yongkang 1969, the Taiwanese Epic Filmmaker from Cape No. 7's Record-Breaking Box Office to the Venice Main Competition
@@ -72,21 +72,21 @@ The project faces enormous funding pressure and execution challenges. Wei Te-she
 
 Wei Te-sheng's entire journey can be summarized in this line: "**Only those who believe can see the miracle!**"[^5] From the NT$5 million loan for Cape No. 7, to the NT$700 million budget for Seediq Bala, to the NT$4.5 billion vision of the Taiwan Trilogy—each step has been harder than the last, and he has kept walking every time.
 
-## His Place in Taiwanese Cinema History
+## Wei Te-sheng's Place in Taiwan Film History
 
-Before Wei Te-sheng, locally produced Taiwanese films had virtually disappeared from the market. The artistic achievements of the "Taiwan New Wave" generation—directors like Hou Hsiao-hsien and Edward Yang—were internationally recognized, but box office returns remained chronically low, with theater screens almost entirely ceded to Hollywood and Hong Kong films.
+Before Wei Te-sheng, Taiwan's domestic films were virtually absent from the market. The artistic achievements of the "Taiwan New Wave" generation — Hou Hsiao-hsien, Edward Yang, and others — were internationally recognized, but their box office returns remained sluggish for years, with theaters ceding ground almost entirely to Hollywood and Hong Kong films.
 
-Cape No. 7 was not just the success of a single film. It convinced Taiwanese audiences that "Taiwanese stories are worth watching" and convinced investors that "Taiwanese films can be made." This structural shift was the precondition for a subsequent wave of commercially viable Taiwanese films.
+_Cape No. 7_ was not merely a single film's success; it convinced Taiwan audiences that "Taiwan stories are worth watching," and it convinced investors that "Taiwan films can be made." This structural shift became the prerequisite for a subsequent wave of Taiwan commercial films.
 
-Seen this way, Wei Te-sheng's significance in Taiwanese cinema history operates on two levels: one is the works themselves (the artistic and commercial achievements of Cape No. 7 and Seediq Bala), and the other is how he changed the imagination of both Taiwanese audiences and film investors regarding "local cinema"—a more far-reaching impact.[5]
+From this perspective, Wei's significance in Taiwan film history has two layers: one is the works themselves (the artistic and commercial achievements of _Cape No. 7_ and _Seediq Bale_); the other is that he changed how Taiwan audiences and film investors imagined "domestic films" — a longer-lasting impact.[^5]
 
-The conventional narrative is that his films were "miracles," the product of "the right time, the right place, the right people" converging by chance. An alternative reading is that behind that chance was a person who spent twenty years walking the path of "make a short film → seek funding → fail → pivot to a smaller project → trade a small success for bigger funding." Miracles are often the longest backup plan.
+The conventional narrative calls his films "miracles," the product of happenstance where "heaven's timing, earth's advantage, and human harmony" converged. Another reading: behind that happenstance lay one man walking the path of "shoot a short film → seek funding → fail → pivot to a smaller subject → use a small success to secure larger funding" for a full twenty years. Miracles are often just the longest contingency plan.
 
-There are no shortcuts in filmmaking. From an electrical engineering program in Yongkang to the Venice main competition, Wei Te-sheng has used only one method: keep believing, keep walking.
+There are no shortcuts on this filmmaking road. From the electrical engineering department of a vocational high school in Yongkang to the Venice main competition, Wei Te-sheng had only one method: keep believing, keep walking.
 
-Born in Yongkang, Tainan, in 1969; in 2000, spent NT$500,000 on a five-minute film and couldn't find funding; in 2008, NT$530 million at the box office; in 2011, the Venice main competition—this trajectory is an accumulation of endurance, nothing to do with miracles.
+Born in Yongkang, Tainan in 1969; in 2000, spending NT$500,000 to shoot a five-minute short and finding no funding; in 2008, NT$530 million at the box office; in 2011, the Venice main competition — this trajectory is an accumulation of endurance, not a miracle.
 
-**Further reading:** [Mona Rudao](/en/people/mona-rudao) (the historical protagonist behind Seediq Bala, and how the film reshaped his memory) ｜ [Wei Te-sheng — Wikipedia](https://zh.wikipedia.org/zh-tw/魏德聖) ｜ [Taiwan Cinema Database: Wei Te-sheng](https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12549) ｜ [Golden Horse Awards Official Site](https://www.goldenhorse.org.tw/)
+**Further Reading**: [Mona Rudao: The Anti-Japanese Hero Engraved on the NT$20 Coin](/en/people/mona-rudao) (the prototype for _Seediq Bale_'s protagonist, and how the film reshaped memory) | [Seediq Bale](/culture/賽德克巴萊) (the film's production, box office, and interpretive controversies among the Seediq people) | [Wei Te-sheng — Wikipedia](https://zh.wikipedia.org/zh-tw/魏德聖) | [Taiwan Cinema Database: Wei Te-sheng](https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12549) | [Golden Horse Awards Official](https://www.goldenhorse.org.tw/)
 
 ## References
 

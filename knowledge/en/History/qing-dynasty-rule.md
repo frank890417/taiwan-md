@@ -10,17 +10,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
 imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-11-29T19:32:13.648409+00:00'
+translatedAt: '2026-12-15T05:13:06.184598+00:00'
 ---
 
 # Qing Rule
@@ -91,5 +91,8 @@ This article uses the term "**Qing Dynasty Rule**" (_Qing zhi shiqi_). In Taiwan
 
 ## Further Reading
 
-- [Japanese invasion of Taiwan (1895)](/en/history/1895-taiwan-resistance-war) — The end of Qing rule: the 1895 Treaty of Shimonoseki cession of Taiwan and the Republic of Formosa's resistance
-- [Dutch, Spanish, and Tungning Period](/en/history/dutch-spanish-and-koxinga-era) — Taiwan's history before Qing rule
+- [Yiwei War](/en/history/1895-taiwan-resistance-war) — The end of the Qing rule: The Treaty of Shimonoseki (1895) ceding Taiwan and the resistance of the Republic of Formosa
+- [Dutch and Ming-Zheng Periods](/en/history/dutch-spanish-and-koxinga-era) — Taiwan's history before Qing rule
+- [Indigenous Boundaries and Aboriginal Peoples](/en/history/qing-indigenous-boundary) — Standing stones, _tuniugou_ (earthwork trenches), and repeatedly redrawn borders since 1722
+- [Pacification of the Mountain Tribes](/en/history/opening-the-mountains-pacifying-indigenous) — The Qing government's expansion into the hinterlands after 1875 and the resistance from various indigenous communities
+- [Treaty of Shimonoseki](/en/history/treaty-of-shimonoseki) — The treaty text ceding Taiwan to Japan in 1895 and its aftermath
