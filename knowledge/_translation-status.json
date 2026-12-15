@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T23:27:26+08:00",
-    "zhCommitHead": "4b8b7f3f20",
+    "lastUpdated": "2026-12-16T00:06:08+08:00",
+    "zhCommitHead": "369ce22be0",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,42 +20,42 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1282,
+        "fresh": 1283,
         "stale": 6,
         "metadata_stale": 6,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1274,
-        "stale": 10,
+        "fresh": 1275,
+        "stale": 9,
         "metadata_stale": 10,
         "missing": 17,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1275,
-        "stale": 12,
+        "fresh": 1276,
+        "stale": 11,
         "metadata_stale": 10,
         "missing": 14,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1271,
+        "fresh": 1273,
         "stale": 17,
         "metadata_stale": 5,
-        "missing": 18,
+        "missing": 16,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1269,
+        "fresh": 1270,
         "stale": 11,
         "metadata_stale": 9,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "vi": {
@@ -68,26 +68,26 @@
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1266,
+        "fresh": 1268,
         "stale": 14,
         "metadata_stale": 10,
-        "missing": 21,
+        "missing": 19,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1278,
+        "fresh": 1279,
         "stale": 10,
         "metadata_stale": 6,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1250,
+        "fresh": 1251,
         "stale": 25,
         "metadata_stale": 10,
-        "missing": 26,
+        "missing": 25,
         "orphan": 0
       },
       "ar": {
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1266,
+        "fresh": 1267,
         "stale": 11,
         "metadata_stale": 5,
-        "missing": 29,
+        "missing": 28,
         "orphan": 0
       },
       "de": {
@@ -192301,7 +192301,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/awakening-taiwanese-identity-1920s.md",
+          "translatedFrom": "History/喚醒台灣人的靈魂.md",
+          "sourceCommitSha": "fd1a14ace8",
+          "sourceContentHash": "sha256:0367d27af918e31f",
+          "sourceBodyHash": "sha256:064b95417ccd7113",
+          "translatedAt": "2026-12-15T08:55:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 32550,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/awakening-taiwanese-identity-1920s.md",
@@ -192336,7 +192349,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/awakening-taiwanese-identity-1920s.md",
+          "translatedFrom": "History/喚醒台灣人的靈魂.md",
+          "sourceCommitSha": "fd1a14ace8",
+          "sourceContentHash": "sha256:0367d27af918e31f",
+          "sourceBodyHash": "sha256:064b95417ccd7113",
+          "translatedAt": "2026-12-15T08:55:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 33876,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/History/awakening-taiwanese-identity-1920s.md",
@@ -194300,8 +194326,8 @@
           "sourceContentHash": "sha256:a3244aa590957bf2",
           "sourceBodyHash": "sha256:dafa85d23f1f25ff",
           "translatedAt": "2026-12-15T08:55:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "369ce22b",
+          "translationLastModified": "2026-12-15T23:27:26+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 38881,
@@ -194313,7 +194339,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/chen-wen-chen-incident.md",
+          "translatedFrom": "History/陳文成事件.md",
+          "sourceCommitSha": "66c136136f",
+          "sourceContentHash": "sha256:a3244aa590957bf2",
+          "sourceBodyHash": "sha256:dafa85d23f1f25ff",
+          "translatedAt": "2026-12-15T08:55:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 33960,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/History/chen-wen-chen-incident.md",
@@ -197082,7 +197121,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/first-steam-locomotive-tengyun.md",
+          "translatedFrom": "History/第一輛蒸汽火車.md",
+          "sourceCommitSha": "d99c815691",
+          "sourceContentHash": "sha256:8087c0af2c269262",
+          "sourceBodyHash": "sha256:048e640de7172daf",
+          "translatedAt": "2026-12-15T15:41:34.237026+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 76673,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -202850,8 +202902,8 @@
           "sourceContentHash": "sha256:4256b0db324237cc",
           "sourceBodyHash": "sha256:8cba30c8629a885a",
           "translatedAt": "2026-12-15T08:55:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "369ce22b",
+          "translationLastModified": "2026-12-15T23:27:26+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 38471,
@@ -202914,7 +202966,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/nine-year-compulsory-education.md",
+          "translatedFrom": "History/九年國民義務教育.md",
+          "sourceCommitSha": "e434cc3b86",
+          "sourceContentHash": "sha256:4256b0db324237cc",
+          "sourceBodyHash": "sha256:8cba30c8629a885a",
+          "translatedAt": "2026-12-15T08:55:49+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 65084,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/nine-year-compulsory-education.md",
@@ -208426,41 +208491,50 @@
         "ja": {
           "path": "ja/History/taiwan-cultural-association.md",
           "translatedFrom": "History/臺灣文化協會.md",
-          "sourceCommitSha": "00d241c752",
-          "sourceContentHash": "sha256:0e3b7d81be6ff6b7",
-          "sourceBodyHash": "sha256:fc81ea10752b3295",
-          "translatedAt": "2026-12-13T09:10:03+08:00",
+          "sourceCommitSha": "c99ab425ff",
+          "sourceContentHash": "sha256:8869f7703822764e",
+          "sourceBodyHash": "sha256:5d310177c603136c",
+          "translatedAt": "2026-12-15T15:51:04.893426+00:00",
           "translationLastCommit": "7e01ef32",
           "translationLastModified": "2026-12-13T17:47:06+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 30597,
+          "bytes": 30743,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/History/taiwan-cultural-association.md",
           "translatedFrom": "History/臺灣文化協會.md",
-          "sourceCommitSha": "00d241c752",
-          "sourceContentHash": "sha256:0e3b7d81be6ff6b7",
-          "sourceBodyHash": "sha256:fc81ea10752b3295",
-          "translatedAt": "2026-12-13T09:10:06+08:00",
+          "sourceCommitSha": "c99ab425ff",
+          "sourceContentHash": "sha256:8869f7703822764e",
+          "sourceBodyHash": "sha256:5d310177c603136c",
+          "translatedAt": "2026-12-15T15:51:47.909163+00:00",
           "translationLastCommit": "c3e2f60f",
           "translationLastModified": "2026-12-14T02:41:53+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 33562,
+          "bytes": 33417,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/taiwan-cultural-association.md",
+          "translatedFrom": "History/臺灣文化協會.md",
+          "sourceCommitSha": "c99ab425ff",
+          "sourceContentHash": "sha256:8869f7703822764e",
+          "sourceBodyHash": "sha256:5d310177c603136c",
+          "translatedAt": "2026-12-15T08:55:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 33524,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/History/taiwan-cultural-association.md",
@@ -247576,7 +247650,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/orphan-of-asia.md",
+          "translatedFrom": "Culture/亞細亞的孤兒.md",
+          "sourceCommitSha": "f58604e1a9",
+          "sourceContentHash": "sha256:6c9eb2dc2c49c521",
+          "sourceBodyHash": "sha256:cdbf3200721cd5a7",
+          "translatedAt": "2026-12-15T08:55:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 30702,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Culture/orphan-of-asia.md",
@@ -253770,8 +253857,8 @@
           "sourceContentHash": "sha256:1637980baa911283",
           "sourceBodyHash": "sha256:9c2e3cb4b511c442",
           "translatedAt": "2026-12-15T08:55:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "369ce22b",
+          "translationLastModified": "2026-12-15T23:27:26+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 36700,
@@ -258145,13 +258232,39 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Culture/taiwan-new-literature-movement.md",
+          "translatedFrom": "Culture/台灣新文學運動.md",
+          "sourceCommitSha": "0ca34d3fee",
+          "sourceContentHash": "sha256:01463e2b0cd502f4",
+          "sourceBodyHash": "sha256:92d25868d8f18ae1",
+          "translatedAt": "2026-12-15T08:55:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 37234,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Culture/taiwan-new-literature-movement.md",
+          "translatedFrom": "Culture/台灣新文學運動.md",
+          "sourceCommitSha": "0ca34d3fee",
+          "sourceContentHash": "sha256:01463e2b0cd502f4",
+          "sourceBodyHash": "sha256:92d25868d8f18ae1",
+          "translatedAt": "2026-12-15T08:55:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 35303,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Culture/taiwan-new-literature-movement.md",
