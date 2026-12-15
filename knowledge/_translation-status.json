@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T17:08:35+08:00",
-    "zhCommitHead": "fe3374bcb1",
+    "lastUpdated": "2026-12-15T17:46:15+08:00",
+    "zhCommitHead": "26ab51641a",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -68,34 +68,34 @@
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1262,
+        "fresh": 1263,
         "stale": 14,
         "metadata_stale": 10,
-        "missing": 25,
+        "missing": 24,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1271,
+        "fresh": 1272,
         "stale": 11,
         "metadata_stale": 6,
-        "missing": 23,
+        "missing": 22,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1245,
+        "fresh": 1246,
         "stale": 26,
-        "metadata_stale": 11,
+        "metadata_stale": 10,
         "missing": 29,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1264,
+        "fresh": 1265,
         "stale": 14,
         "metadata_stale": 6,
-        "missing": 27,
+        "missing": 26,
         "orphan": 0
       },
       "ru": {
@@ -194136,7 +194136,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/chen-wen-chen-incident.md",
+          "translatedFrom": "History/陳文成事件.md",
+          "sourceCommitSha": "66c136136f",
+          "sourceContentHash": "sha256:a3244aa590957bf2",
+          "sourceBodyHash": "sha256:dafa85d23f1f25ff",
+          "translatedAt": "2026-12-15T08:55:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 37207,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -196802,8 +196815,8 @@
           "sourceContentHash": "sha256:8087c0af2c269262",
           "sourceBodyHash": "sha256:048e640de7172daf",
           "translatedAt": "2026-12-15T08:55:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e1e35f4e",
+          "translationLastModified": "2026-12-15T17:08:36+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 36302,
@@ -200026,20 +200039,18 @@
         "hi": {
           "path": "hi/History/mudan-incident.md",
           "translatedFrom": "History/牡丹社事件.md",
-          "sourceCommitSha": "f2e8825356",
-          "sourceContentHash": "sha256:977021b4202a6bc2",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:719a886d81b18943",
           "sourceBodyHash": "sha256:1e71abc48690e198",
-          "translatedAt": "2026-12-13T01:01:47+08:00",
+          "translatedAt": "2026-12-15T09:19:26.690381+00:00",
           "translationLastCommit": "131beafb",
           "translationLastModified": "2026-12-13T05:08:33+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 27690,
+          "bytes": 28520,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/mudan-incident.md",
@@ -207049,7 +207060,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/lohan-jiao.md",
+          "translatedFrom": "History/羅漢腳.md",
+          "sourceCommitSha": "abb6be3713",
+          "sourceContentHash": "sha256:1d845e1ea7b3dab8",
+          "sourceBodyHash": "sha256:ebf68b03d110c8f2",
+          "translatedAt": "2026-12-15T08:55:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 44994,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/History/lohan-jiao.md",
@@ -212836,8 +212860,8 @@
           "sourceContentHash": "sha256:bdcaad388379df87",
           "sourceBodyHash": "sha256:5189afcd2a39810e",
           "translatedAt": "2026-12-15T08:55:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e1e35f4e",
+          "translationLastModified": "2026-12-15T17:08:36+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 40246,
@@ -241223,7 +241247,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Culture/ancestral-spirits.md",
+          "translatedFrom": "Culture/祖靈.md",
+          "sourceCommitSha": "2458b9d641",
+          "sourceContentHash": "sha256:8393cb8a0e436635",
+          "sourceBodyHash": "sha256:0f05546e222be139",
+          "translatedAt": "2026-12-15T08:55:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 51691,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -255358,8 +255395,8 @@
           "sourceContentHash": "sha256:037bcb95b5f3afea",
           "sourceBodyHash": "sha256:60c80b98cc2e9145",
           "translatedAt": "2026-12-15T08:55:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e1e35f4e",
+          "translationLastModified": "2026-12-15T17:08:36+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 39882,
