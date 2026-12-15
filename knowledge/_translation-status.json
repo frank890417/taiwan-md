@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T11:53:32+08:00",
-    "zhCommitHead": "3e81517e95",
+    "lastUpdated": "2026-12-15T12:13:00+08:00",
+    "zhCommitHead": "dffcc24a43",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,32 +20,32 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1267,
-        "stale": 9,
+        "fresh": 1268,
+        "stale": 8,
         "metadata_stale": 9,
         "missing": 26,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1259,
-        "stale": 14,
+        "fresh": 1260,
+        "stale": 13,
         "metadata_stale": 12,
         "missing": 26,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1259,
+        "fresh": 1260,
         "stale": 16,
         "metadata_stale": 11,
-        "missing": 25,
+        "missing": 24,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1256,
-        "stale": 20,
+        "fresh": 1257,
+        "stale": 19,
         "metadata_stale": 7,
         "missing": 28,
         "orphan": 0
@@ -60,17 +60,17 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1247,
+        "fresh": 1248,
         "stale": 22,
         "metadata_stale": 6,
-        "missing": 36,
+        "missing": 35,
         "orphan": 0
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1253,
+        "fresh": 1254,
         "stale": 18,
-        "metadata_stale": 12,
+        "metadata_stale": 11,
         "missing": 28,
         "orphan": 0
       },
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1254,
+        "fresh": 1255,
         "stale": 15,
         "metadata_stale": 8,
-        "missing": 34,
+        "missing": 33,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1208,
-        "stale": 38,
+        "fresh": 1209,
+        "stale": 37,
         "metadata_stale": 39,
         "missing": 26,
         "orphan": 0
@@ -37948,7 +37948,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Technology/mariana-games.md",
+          "translatedFrom": "Technology/海溝遊戲.md",
+          "sourceCommitSha": "46bf88838e",
+          "sourceContentHash": "sha256:b69af98e77b8740c",
+          "sourceBodyHash": "sha256:da607c686aae102c",
+          "translatedAt": "2026-12-15T08:55:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 15495,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Technology/mariana-games.md",
@@ -42675,20 +42688,18 @@
         "ja": {
           "path": "ja/Art/taiwanese-literature-during-japanese-rule.md",
           "translatedFrom": "Art/日治時期文學.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:ddd002a147d6d0f3",
-          "sourceBodyHash": "sha256:e76df226350c4a5f",
-          "translatedAt": "2026-05-24T05:06:32+08:00",
+          "sourceCommitSha": "3514d2e772",
+          "sourceContentHash": "sha256:8550a0e96ec63328",
+          "sourceBodyHash": "sha256:cdac52d716f6cddc",
+          "translatedAt": "2026-12-15T04:00:10.543476+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 20639,
+          "bytes": 21734,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Art/taiwanese-literature-during-japanese-rule.md",
@@ -48826,20 +48837,18 @@
         "id": {
           "path": "id/Art/history-of-taiwanese-literature.md",
           "translatedFrom": "Art/台灣文學史.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:894f1af0d29b3b98",
+          "sourceCommitSha": "bc7732be27",
+          "sourceContentHash": "sha256:db5be520a5e05dc7",
           "sourceBodyHash": "sha256:b3ce615995198c0c",
-          "translatedAt": "2026-11-17T17:53:10.454135+00:00",
+          "translatedAt": "2026-12-15T04:12:40.090615+00:00",
           "translationLastCommit": "98affc07",
           "translationLastModified": "2026-11-18T02:30:28+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 22799,
+          "bytes": 23361,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Art/history-of-taiwanese-literature.md",
@@ -95318,20 +95327,18 @@
         "de": {
           "path": "de/About/seeing-taiwan-quotes.md",
           "translatedFrom": "About/看見台灣引言集.md",
-          "sourceCommitSha": "890c5095e",
-          "sourceContentHash": "sha256:4cbaa3c9a8d422dd",
-          "sourceBodyHash": "sha256:0d8842cfba541dc2",
-          "translatedAt": "2026-10-15T20:18:07+08:00",
+          "sourceCommitSha": "87af801a75",
+          "sourceContentHash": "sha256:40b873b8795d62ec",
+          "sourceBodyHash": "sha256:fa88e746c0d0d0a8",
+          "translatedAt": "2026-12-15T03:58:32.153933+00:00",
           "translationLastCommit": "8d942e27",
           "translationLastModified": "2026-10-15T23:28:08+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 14411,
+          "bytes": 14520,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -188237,20 +188244,18 @@
         "es": {
           "path": "es/Food/taiwan-coffee-culture.md",
           "translatedFrom": "Food/台灣咖啡文化.md",
-          "sourceCommitSha": "4b6d28c5",
-          "sourceContentHash": "sha256:547ccdf1b16e61de",
-          "sourceBodyHash": "sha256:a7a3d68abd8527fd",
-          "translatedAt": "2026-05-01T22:19:10+08:00",
+          "sourceCommitSha": "2ce8b5e2a9",
+          "sourceContentHash": "sha256:c85026e28d80cf65",
+          "sourceBodyHash": "sha256:03d08a9a7732fc3b",
+          "translatedAt": "2026-12-15T04:03:40.173621+00:00",
           "translationLastCommit": "2ce8b5e2",
           "translationLastModified": "2026-12-13T14:56:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 18372,
+          "bytes": 18305,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Food/taiwan-coffee-culture.md",
@@ -196368,8 +196373,8 @@
           "sourceContentHash": "sha256:c4fdaa2d18f3ff36",
           "sourceBodyHash": "sha256:07db5244dc971700",
           "translatedAt": "2026-12-15T08:55:31+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dffcc24a",
+          "translationLastModified": "2026-12-15T11:53:32+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 38503,
@@ -202916,20 +202921,18 @@
         "en": {
           "path": "en/History/1895-taiwan-resistance-war.md",
           "translatedFrom": "History/乙未之役.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:fc7bac7e7a555233",
-          "sourceBodyHash": "sha256:6abb82a8cf5a2a95",
-          "translatedAt": "2026-05-01T01:46:13+08:00",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:6dd48b99c1028485",
+          "sourceBodyHash": "sha256:9ecd68f2c12a8eef",
+          "translatedAt": "2026-12-15T03:59:05.009211+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 23,
-          "bytes": 19098,
+          "bytes": 19430,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/1895-taiwan-resistance-war.md",
@@ -207869,8 +207872,8 @@
           "sourceContentHash": "sha256:8869f7703822764e",
           "sourceBodyHash": "sha256:5d310177c603136c",
           "translatedAt": "2026-12-15T02:22:46.549906+00:00",
-          "translationLastCommit": "65fb6810",
-          "translationLastModified": "2026-12-13T17:09:30+08:00",
+          "translationLastCommit": "dffcc24a",
+          "translationLastModified": "2026-12-15T11:53:32+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 43802,
@@ -211102,7 +211105,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/henry-liu-case-and-taipei-tenth-credit-crisis.md",
+          "translatedFrom": "History/江南案與十信風暴.md",
+          "sourceCommitSha": "15333221ab",
+          "sourceContentHash": "sha256:4d19e2faf1966466",
+          "sourceBodyHash": "sha256:85ffdbf48343dcb7",
+          "translatedAt": "2026-12-15T08:55:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 40261,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/henry-liu-case-and-taipei-tenth-credit-crisis.md",
@@ -211169,7 +211185,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/henry-liu-case-and-taipei-tenth-credit-crisis.md",
+          "translatedFrom": "History/江南案與十信風暴.md",
+          "sourceCommitSha": "15333221ab",
+          "sourceContentHash": "sha256:4d19e2faf1966466",
+          "sourceBodyHash": "sha256:85ffdbf48343dcb7",
+          "translatedAt": "2026-12-15T08:55:49+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 48281,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/henry-liu-case-and-taipei-tenth-credit-crisis.md",
@@ -246685,8 +246714,8 @@
           "sourceContentHash": "sha256:6c9eb2dc2c49c521",
           "sourceBodyHash": "sha256:cdbf3200721cd5a7",
           "translatedAt": "2026-12-15T08:55:31+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dffcc24a",
+          "translationLastModified": "2026-12-15T11:53:32+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 41141,

@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:894f1af0d29b3b98'
+sourceCommitSha: 'bc7732be27'
+sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-11-17T17:56:47.432589+00:00'
+translatedAt: '2026-12-15T03:33:43.488913+00:00'
 ---
 
 # A History of Taiwanese Literature
@@ -187,13 +187,14 @@ As poet Yu Guangzhong said: "Taiwan's most beautiful aspect is human sentiment" 
 
 ## Further Reading
 
-- [Japanese Colonial Period Literature](/en/art/taiwanese-literature-during-japanese-rule) — 1895-1945: Lai He, Yang Kui, Lu Heruo, and Zhang Wenxiang's Japanese-language era
-- [Postwar Taiwan Literature](/en/art/postwar-taiwanese-literature) — 1945-1987: forty-two years of martial law, from voicelessness to modernism to nativist debate to feminist awakening
-- [Post-Martial Law Taiwan Literature](/en/art/post-martial-law-taiwanese-literature) — 1987-2000: the transitional generation where politics, gender, and mother-tongue plurality explosively diversified
-- [Contemporary Taiwan Literature](/en/art/contemporary-taiwanese-literature) — 21st century: internationalization, Lin Yi-han, digital literature
-- [Lin Liang](/en/people/lin-liang-childrens-literature) — the founding figure of postwar Taiwan children's literature; from 1948 to 2019 he used "the art of simple language" to define writing for children as serious work
-
----
+- [Taiwan Wanderings](/en/art/taiwan-travelogue) — A pseudo-translation novel by Yang Shuang-tzu; the first work of Taiwanese literature to win both the 2024 US NBA and the 2026 International Booker Prize, embodying the "century-long inquiry into Taiwanese literature" mentioned in Yang's speech.
+- [Literature during the Japanese Colonial Period](/en/art/taiwanese-literature-during-japanese-rule) — The era of Japanese language usage for Lai He, Yang Kui, Lü Heruo, and Chang Wen-huan from 1895 to 1945.
+- [Taiwan New Literature Movement](/culture/台灣新文學運動) — The linguistic struggle between vernacular Chinese, Taiwanese, and Japanese from 1920 to 1945.
+- [Orphans of Asia](/en/culture/orphan-of-asia) — A novel completed by Wu Tsu-liu in 1945; the term "orphan" later became a metaphor for Taiwan's predicament regarding identity.
+- [Post-war Taiwanese Literature](/en/art/postwar-taiwanese-literature) — The 42 years from 1945 to 1987 during the martial law period, spanning from silence and modernism to the Nativist literature debate and female awakening.
+- [Taiwanese Literature after Democratization](/en/art/post-martial-law-taiwanese-literature) — The transitional generation from 1987 to 2000, characterized by an explosion of diversity in politics, gender, and mother tongues.
+- [Contemporary Taiwanese Literature](/en/art/contemporary-taiwanese-literature) — 21st-century internationalization, Lin Yih-han, and digital literature.
+- [Lin Liang](/en/people/lin-liang-childrens-literature) — A pioneer of post-war Taiwanese children's literature (1948–2019), who defined "writing for children" as serious work through the "art of simple language."
 
 ## References
 

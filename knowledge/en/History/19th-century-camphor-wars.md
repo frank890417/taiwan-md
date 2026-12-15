@@ -20,17 +20,17 @@ featured: false
 lastVerified: 2026-04-25
 lastHumanReview: false
 researchReport: 'reports/research/2026-04/19世紀的樟腦戰爭.md'
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/great-camphor-tree-stopel-1898.webp'
 imageCredit: 'Karl Theodor Stöpel / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:04245348572d70d0'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-08-04T18:40:58+08:00'
+translatedAt: '2026-12-15T02:42:22.900530+00:00'
 ---
 
 > **30-Second Overview**: After the opening of Taiwan's ports in 1860, camphor transformed from a traditional Chinese medicinal ingredient into a global industrial raw material: billiard balls, dentures, motion picture film, and smokeless gunpowder all required it. However, the island's camphor trees grew within Indigenous hunting grounds. In 1868, British warships bombarded Anping Port, forcing the Qing government to abandon its state monopoly on camphor—an event historically known as the Camphor War. The cannonballs targeted a tax bill that had sustained Qing finances for forty years. The true cost was paid in the following four decades: Liu Ming-chuan's _aoyong_ (frontier militia) lines, the Japanese colonial Camphor Monopoly Bureau, and the 1906 decline of the Da-pao tribe's population from over a thousand to just over three hundred. A single line written by Swinton in 1864 has been read for over a century: "The Chinese can only enter the mountainous areas occupied by more docile tribes."
@@ -141,15 +141,14 @@ The account remains unsettled.
 
 ## Further Reading
 
-- [Swinton: When a Diplomat Becomes a Naturalist](/en/people/robert-swinhoe-naturalist) — The provider of primary sources for this article; Swinton's 1864 "Formosa Camphor" is the preamble to the Camphor War.
-- [Qing Dynasty Rule](/en/history/qing-dynasty-rule) — How the opening of ports in 1860 restructured Taiwan's political and economic framework.
-- [Japanese Colonial Period](/en/history/japanese-colonial-era) — How the Camphor Monopoly Bureau and "opening the mountains and pacifying the aborigines" continued the forest policies of the late Qing era.
-- [History of Forest Development in Taiwan](/en/history/taiwan-forestry-history) — From camphor trees to cypress: the complete context of Taiwan's forest exploitation.
-- [Alishan: The Empire's Timberland and the High Schooler's Mountain](/en/history/alishan-empire-forest-and-uongu-yatauyungana)— How forestry exploitation extended to Alishan during the Japanese period and the post-war White Terror.
-- [National Taiwan Museum of History](/en/society/national-museum-of-taiwan-history) — A national-level third-tier institution that holds primary sources like Swinton's 1864 "Formosa Camphor" (NMTH collection).
-- [Taiwan Street Trees](/en/lifestyle/taiwan-street-trees) — The same camphor trees that were once globally contested raw materials in the mountains are now only required to provide shade on the streets: specifically, those lining the green tunnel in Jiji, Nantou.
-
----
+- [Swinton: When a Diplomat Becomes a Naturalist](/en/people/robert-swinhoe-naturalist) — The provider of the primary historical sources for this article; his 1864 "Formosa Camphor" serves as a prehistory to the Camphor War.
+- [Qing Dynasty Rule](/en/history/qing-dynasty-rule) — How the opening of ports and trade in 1860 restructured Taiwan's political and economic landscape.
+- [Japanese Colonial Period](/en/history/japanese-colonial-era) — How the Camphor Monopoly Bureau and the _kaishan fufan_ (opening mountains and pacifying aborigines) policy continued the forest policies of the late Qing era.
+- [History of Forest Development in Taiwan](/en/history/taiwan-forestry-history) — The complete context of how Taiwan's forests were developed, from camphor trees to cypress.
+- [_Kaishan fufan_ (Opening Mountains and Pacifying Aborigines)](/en/history/opening-the-mountains-pacifying-indigenous) — Liu Ming-chuan's Bureau for Land Reclamation and the Camphor Bureau, and the resistance of the Atayal communities in Daguquan.
+- [Alishan: The Empire's Timberland and the Mountain of High Schoolers](/en/history/alishan-empire-forest-and-uongu-yatauyungana) — How forestry exploitation extended from Alishan during the Japanese colonial period to the White Terror era after the war.
+- [National Taiwan Museum of History](/en/society/national-museum-of-taiwan-history) — A national third-tier institution that houses primary historical sources regarding the Camphor War, including Swinton's 1864 "Formosa Camphor" (NMTH digital collection UUID system released under the Government Open Data License 1.0).
+- [Taiwan's Street Trees](/en/lifestyle/taiwan-street-trees) — The same camphor tree that was once a globally contested raw material in the mountains is now merely required to provide shade on the streets: this is exactly what is planted along both sides of the Jiji Green Tunnel in Nantou.
 
 ## References
 

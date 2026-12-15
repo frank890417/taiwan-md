@@ -2,33 +2,35 @@
 title: 'The 1895 Taiwan Resistance War: 148 Days of the Republic of Formosa'
 description: "In 1895, the Qing court ceded Taiwan to Japan. Officials on the island declared the establishment of Asia's first republic, but the president fled within ten days and the poet within four. Those who truly stayed to fight were a 19-year-old Hakka youth who scattered his family fortune to raise militia fighters. 148 days later, the republic vanished and Japanese rule began."
 date: 2026-04-12
-category: History
-subcategory: 殖民與帝國
+category: 'History'
 tags:
-  - '1895 Taiwan Resistance War'
-  - 'Republic of Formosa'
-  - 'Treaty of Shimonoseki'
-  - 'Japanese colonial era'
-  - 'Hakka'
-  - '1895'
-  - 'Liu Yung-fu'
-  - 'Tang Ching-sung'
-  - 'Chiu Feng-chia'
-image: '/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp'
+  [
+    '1895 Taiwan Resistance War',
+    'Republic of Formosa',
+    'Treaty of Shimonoseki',
+    'Japanese colonial era',
+    'Hakka',
+    '1895',
+    'Liu Yung-fu',
+    'Tang Ching-sung',
+    'Chiu Feng-chia',
+  ]
+subcategory: '殖民與帝國'
+author: 'Taiwan.md'
 featured: true
-author: Taiwan.md
 lastVerified: 2026-04-12
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
+image: '/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp'
 imageCredit: '林高志 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_Formosa_in_National_Taiwan_Museum_20180123.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/乙未之役.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:fc7bac7e7a555233'
-sourceBodyHash: 'sha256:6abb82a8cf5a2a95'
-translatedAt: '2026-05-01T01:46:13+08:00'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:6dd48b99c1028485'
+sourceBodyHash: 'sha256:9ecd68f2c12a8eef'
+translatedAt: '2026-12-15T03:59:05.009211+00:00'
 ---
 
 # The 1895 Taiwan Resistance War: 148 Days of the Republic of Formosa
@@ -103,31 +105,32 @@ On October 19, Japanese forces closed in on Tainan. Liu Yung-fu ultimately fled 
 
 On October 21, Japanese forces entered Tainan. The Republic of Formosa formally came to an end. From May 25 to October 21: 148 days.
 
-## A Flag, and a Question
+## One Flag, One Question
 
-That blue-field yellow tiger flag is now housed in the National Taiwan Museum.[^20] It is one of the most famous flags in Taiwan's history, representing a nation that existed for 148 days.
+That blue flag with the yellow tiger is now held in the collection of the National Taiwan Museum.[^20] It is one of the most famous flags in Taiwan's history, representing a nation that existed for only 148 days.
 
-Chiu Feng-chia later settled in Guangdong, founded schools, and became an educational reformer in the late Qing. After the 1911 Xinhai Revolution he served as Director of Guangdong Education. He never returned to Taiwan.[^21]
+Chiu Feng-chia later settled in Guangdong, where he founded schools and became an educational reformer during the late Qing dynasty. Following the Xinhai Revolution in 1911, he served as the Director of Education for Guangdong. He never returned to Taiwan.[^21]
 
-US Consul at Tamsui James W. Davidson witnessed the Republic of Formosa's entire trajectory firsthand, later writing _The Island of Formosa, Past and Present_ (1903) — the most complete English firsthand account of this period in history.[^22]
-
----
-
-The reign title of the Republic of Formosa was "Eternal Qing." A republic that used an empire's name. The president ran, the poet ran, and the general ran too.
-
-What remained was a nineteen-year-old Hakka youth, and the four-line poem he wrote in prison.
-
-The yellow tiger flag sits in a glass case in the museum. It is very quiet. All 148 days of the story are folded into that cloth. Nobody knows whether the outcome would have been different if Tang Ching-sung had not fled. But Chiang Shao-tsu's posthumous son grew up and became a local leader in Beipu during the Japanese colonial era.[^23] Some people's stories do not end when the war ends.
+James W. Davidson, the American Consul in Tamsui, witnessed the entire rise and fall of this democratic state. He later wrote _The Island of Formosa, Past and Present_ (1903), which remains the most complete primary English account of this period of history.[^22]
 
 ---
 
-**Further Reading:**
+The era name of the Taiwan Democratic State was "Yongqing." A republic that used an imperial name. The president fled, the poet fled, and the general fled as well.
 
-- [Three Foreigners Witness 1895: A Photographer's Album, a Reporter's Notes, a Pastor's Diary](/en/history/three-foreigners-witness-1895-taiwan) — Series D-2. Japanese photographer Endo Makoto, American reporter Davidson, Japanese pastor Hosokawa Nagashi — three of the most important foreign-language eyewitness documents from the 1895 Resistance War, and the perspective limitations behind each.
-- [Qing Dynasty Rule of Taiwan](/en/history/qing-dynasty-rule) — The 1895 Resistance War was the endpoint of the Qing period; understanding two hundred years of governance context.
-- [Japanese Colonial Era](/en/history/japanese-colonial-era) — After the republic disappeared, the starting point of fifty years of Japanese rule over Taiwan.
-- [Sino-French War](/en/history/sino-french-war-in-taiwan) — Ten years earlier, French forces attacked Taiwan; Liu Ming-chuan held Keelung. Ten years later, the province he built was ceded.
-- [Robert Swinhoe](/en/people/robert-swinhoe-naturalist) — Thirty years earlier a British consul recorded natural history on the same island; by the time of the 1895 Resistance War that world had ended.
+What remained was a nineteen-year-old Hakka youth and the four lines of poetry he wrote while in prison.
+
+That yellow tiger flag sits inside a glass display case in the museum. It is very quiet. The entire 148-day story is contained within that piece of cloth. No one knows if the ending would have been different had Tang Ching-sung not fled. But Chiang Shao-tsu's posthumous son grew up to become a local leader in Beipu during the Japanese colonial period.[^23] Some people's stories do not end simply because a war does.
+
+---
+
+**Further Reading**:
+
+- [Three Foreigners Witnessing the 1895 War: A Photographer's Album, A Journalist's Notes, and A Pastor's Diary](/en/history/three-foreigners-witness-1895-taiwan) — Series D-2. Japanese photographer Makoto Endo, American journalist Davidson, and Japanese pastor Ryu Hosokawa—the three most important foreign-language eyewitness accounts of the 1895 war, and the limitations of perspective behind these documents.
+- [Qing Dynasty Rule](/en/history/qing-dynasty-rule) — The 1895 war marked the end of Qing rule; understand the context of two centuries of administration in Taiwan.
+- [Treaty of Shimonoseki](/en/history/treaty-of-shimonoseki) — The signing, the Triple Intervention, and the specific terms regarding the cession of Taiwan.
+- [Japanese Colonial Period](/en/history/japanese-colonial-era) — After the disappearance of the Democratic State, the beginning of fifty years of Japanese rule in Taiwan.
+- [Sino-French War](/en/history/sino-french-war-in-taiwan) — Ten years prior, French forces attacked Taiwan, and Liu Ming-chuan defended Keelung. Ten years later, the province he helped build was ceded.
+- [Sir Thomas Wade](/en/people/robert-swinhoe-naturalist) — Thirty years ago, a British consul recorded natural history on this same island; by the time of the 1895 war, that world had already ended.
 
 ## References
 
