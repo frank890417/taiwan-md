@@ -33,10 +33,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣文化協會.md'
-sourceCommitSha: '00d241c752'
-sourceContentHash: 'sha256:0e3b7d81be6ff6b7'
-sourceBodyHash: 'sha256:fc81ea10752b3295'
-translatedAt: '2026-12-13T09:10:12+08:00'
+sourceCommitSha: 'c99ab425ff'
+sourceContentHash: 'sha256:8869f7703822764e'
+sourceBodyHash: 'sha256:5d310177c603136c'
+translatedAt: '2026-12-15T02:22:46.549906+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Hiệp hội Văn hóa Đài Loan được thành lập vào ngày 17 tháng 10 năm 1921 tại hội trường trường nữ sinh Tĩnh Tu (Jingxiu), khu Đại Đạo Đình, Đài Bắc, với 1.032 thành viên; Lâm Hiến Đường (Lin Xian-tang) giữ chức Tổng lý và Tưởng Vị Thủy (Chiang Wei-shui) giữ chức Chuyên vụ Lý sự. Tổ chức này thực hiện công cuộc khai sáng thông qua diễn thuyết văn hóa, câu lạc bộ đọc báo, trường học mùa hè, kịch nghệ văn hóa và tờ _Đài Loan Dân báo_. Từ năm 1923 đến 1926, hiệp hội đã tổ chức tổng cộng 798 buổi diễn thuyết với số lượng thính giả theo thống kê chính thức đạt gần 300.000 lượt người. Khoảng năm 1927, hiệp hội bị chia rẽ: phe hữu thành lập Đảng Dân chúng Đài Loan, trong khi phe tả nắm quyền tại Tân Văn Hiệp hội và hướng tới phong trào công nông; tổ chức chính thức tan rã vào năm 1931. Dù chỉ tồn tại mười năm, hiệp hội đã trao gửi đồng thời hai ngôn ngữ "tự trị" và "giai cấp" cho xã hội Đài Loan. [^1][^3]
@@ -60,13 +60,13 @@ Thời điểm thành lập không phải là ngẫu nhiên. Vào tháng 1 cùng
 
 _Đoàn diễn thuyết Hiệp hội Văn hóa Đài Loan chụp tại chi nhánh Tân Trúc của đại lý phân phối Đài Loan Dân báo năm 1925, hàng trước gồm Lâm Trình Lộc, Lâm Hiến Đường, Thái Huệ Như, Dương Triệu Gia. Tác giả không xác định, thuộc phạm vi công cộng, Wikimedia Commons._
 
-## "Giảng nghĩa lâm sàng" viết về Đài Loan như một bệnh nhân
+## "Bài giảng lâm sàng" mô tả Đài Loan như một bệnh nhân
 
-Sáu tuần sau khi thành lập, vào ngày 28 tháng 11 năm 1921, số đầu tiên của _Hội báo Hiệp hội Văn hóa Đài Loan_ được phát hành, đăng tải bài 〈Giảng nghĩa lâm sàng〉 (Clinical Lecture) của Tưởng Vị Thủy, ký ngày 30 tháng 11. Ông dùng định dạng bệnh án của bác sĩ để viết về Đài Loan: chẩn đoán là "đứa trẻ kém cỏi của văn hóa thế giới", nguyên nhân là do "suy dinh dưỡng tri thức", và đơn thuốc là "giáo dục trường học chính quy, giáo dục bổ túc, mẫu giáo, thư viện, câu lạc bộ đọc báo" — tất cả phải được thực hiện với số lượng tối đa để có thể chữa dứt điểm trong vòng hai mươi năm. [^13]
+Sáu tuần sau khi thành lập, vào ngày 28 tháng 11 năm 1921, số đầu tiên của tờ 《Báo cáo Hiệp hội Văn hóa Đài Loan》 (Taiwan Cultural Association Report) đã được phát hành, đăng tải bài 〈Bài giảng lâm sàng〉 (Clinical Lecture) của Tưởng Vị Thủy (Chiang Wei-shui), với ngày ký ở cuối bài là 30 tháng 11. Ông đã sử dụng định dạng bệnh án của một bác sĩ để viết về Đài Loan: chẩn đoán là "đứa trẻ khuyết tật trí tuệ của văn hóa thế giới", nguyên nhân là do "suy dinh dưỡng tri thức", và đơn thuốc bao gồm giáo dục trường học chính quy, giáo dục bổ túc, trường mầm non, thư viện và các tòa soạn báo — tất cả phải được thực hiện với số lượng tối đa, có thể chữa dứt điểm trong vòng hai mươi năm. [^13]
 
-Bản bệnh án này chính là bản thiết kế hoạt động của Hiệp hội Văn hóa. Các câu lạc bộ đọc báo được thành lập khắp nơi, cung cấp báo chí từ trong đảo, Nhật Bản và Trung Quốc cho người dân đọc. Các buổi tập huấn diễn ra liên tục về lịch sử tổng quát Đài Loan, vệ sinh phổ thông, lịch sử Tây phương và kinh tế học. Nhà sách Văn Hóa nhập khẩu sách, Câu lạc bộ Trung Ương là nơi tụ họp mọi người. Năm 1920, Tưởng Vị Thủy đã mở Công ty Văn Hóa để nhập khẩu sách từ Nhật Bản và Trung Quốc; Hiệp hội Văn hóa đã mở rộng việc này từ một cửa hàng thành một mạng lưới toàn đảo. [^1][^3]
+Bản bệnh án này chính là bản thiết kế hoạt động của Hiệp hội Văn hóa. Các tòa soạn báo được thành lập khắp nơi, cung cấp báo chí từ trong đảo, Nhật Bản và Trung Quốc cho người dân đọc. Các buổi chuyên đề diễn ra liên tiếp với các chủ đề như tổng sử Đài Loan, vệ sinh phổ thông, lịch sử phương Tây và kinh tế học. Nhà sách Văn hóa (Cultural Bookshop) nhập khẩu sách, Câu lạc bộ Trung ương (Central Club) là nơi tụ họp mọi người. Năm 1920, Tưởng Vị Thủy đã mở Công ty Văn hóa để nhập khẩu sách từ Nhật Bản và Trung Quốc, sau đó Hiệp hội Văn hóa đã mở rộng việc này từ một cửa hàng đơn lẻ thành một mạng lưới trên toàn đảo. [^1][^3]
 
-> 📝 **Ghi chú của người giám tuyển**: Phần thường được trích dẫn nhất trong 〈Giảng nghĩa lâm sàng〉 là phần chẩn đoán, nhưng ít người chú ý rằng "đơn thuốc" đều là các cơ sở giáo dục. Ngay từ đầu, Hiệp hội Văn hóa không chỉ đơn thuần là một đoàn diễn thuyết; họ muốn xây dựng những hạ tầng văn hóa công cộng mà chính quyền thực dân không cung cấp cho người Đài Loan: thư viện, câu lạc bộ đọc báo, trường học. Diễn thuyết chỉ là phương pháp để đưa mọi người đến với tổ chức.
+> 📝 **Ghi chú của giám tuyển**: Phần được trích dẫn nhiều nhất trong 〈Bài giảng lâm sàng〉 là phần chẩn đoán, nhưng phần ít được chú ý nhất lại chính là đơn thuốc — vốn toàn là các cơ sở giáo dục. Ngay từ đầu, Hiệp hội Văn hóa không chỉ đơn thuần là một đoàn diễn thuyết; mục tiêu của họ là xây dựng những hạ tầng văn hóa công cộng mà chính quyền thực dân đã không cung cấp cho người Đài Loan, như thư viện, tòa soạn báo và trường học. Diễn thuyết chỉ là phương thức để thu hút mọi người tìm đến với tổ chức.
 
 ## 800 buổi diễn thuyết tại cửa miếu và rạp hát
 
@@ -153,12 +153,12 @@ Một di sản khác mà Hiệp hội Văn hóa để lại là phương pháp. 
 
 ## Đọc thêm
 
-- [Phong trào kiến nghị thiết lập Nghị hội Đài Loan](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%AB%8B%E9%A1%98%E9%81%8B%E5%8B%95/) — Bánh xe chính trị song hành cùng Hiệp hội Văn hóa
-- [Đài Loan Dân báo](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1/) — Lịch sử báo chí của cơ quan ngôn luận Hiệp hội Văn hóa
-- [Lâm Hiến Đường](https://taiwan.md/people/%E6%9E%97%E7%8D%BB%E5%A0%82/) — Con đường sĩ phu của Tổng lý Hiệp hội Văn hóa
-- [Đánh thức linh hồn người Đài Loan](/history/喚醒台灣人的靈魂) — Cùng một dòng lịch sử nhưng viết theo một trục khác: Bản sắc "người Đài Loan" được định nghĩa như thế nào, và ai đã bị bỏ lại phía sau
-- [Đảng Dân chúng Đài Loan (1927)](/history/臺灣民眾黨（1927年）) — Đảng do phe hữu thành lập sau khi chia rẽ năm 1927, không liên quan đến đảng cùng tên năm 2019
-- [Phong trào Tân văn học Đài Loan](/culture/台灣新文學運動) — Thế hệ nhà văn nảy nở bên cạnh bục diễn thuyết
+- [Phong trào kiến nghị thiết lập Nghị hội Đài Loan](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%AB%8B%E9%A1%98%E9%81%8B%E5%8B%95/) — Một vòng xoáy chính trị song hành cùng Hiệp hội Văn hóa
+- [Đài Loan Dân báo](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1/) — Lịch sử báo chí của cơ quan ngôn luận thuộc Hiệp hội Văn hóa
+- [Lâm Hiến Đường (Lin Hsien-tang)](https://taiwan.md/people/%E6%9E%97%E7%8D%BB%E5%A0%82/) — Con đường sĩ phu của vị tổng lý Hiệp hội Văn hóa
+- [Đánh thức linh hồn người Đài Loan](/vi/history/awakening-taiwanese-identity-1920s) — Viết về cùng một giai đoạn lịch sử dưới một góc nhìn khác: Bản sắc "người Đài Loan" đã được định hình như thế nào, và ai đã bị bỏ lại phía sau
+- [Đảng Dân tộc Đài Loan (năm 1927)](/history/臺灣民眾黨（1927年）) — Đảng phái do phe cánh hữu thành lập sau sự chia rẽ năm 1927, không liên quan đến đảng cùng tên được thành lập vào năm 2019
+- [Phong trào Văn học mới Đài Loan](/culture/台灣新文學運動) — Thế hệ nhà văn trưởng thành từ chính những diễn đàn diễn thuyết đó
 
 ## Nguồn ảnh
 
