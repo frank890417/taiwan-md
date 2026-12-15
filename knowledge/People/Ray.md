@@ -1,6 +1,6 @@
 ---
 title: 'Ray(YouTuber)'
-description: '2005年出生的台灣高中生許宸睿，在日本修學旅行時一句「My name is Ray, I''m from Taiwan」爆紅。目前Twitch超過270萬追隨者、YouTube 143萬訂閱，他把台灣護照、牛肉麵、珍奶帶進美國GQ熱門影片，還簽約Adidas推出個人品牌RUEI，後來宣布退休轉投資牙醫診所，讓世界看見台灣年輕人的可能性。'
+description: '台灣素人實況主，本名許宸睿，2005 年生。2023 年 7 月在日本修學旅行時，一句「My name is Ray, I''m from Taiwan」讓這位淡江高中生瞬間爆紅，加入美國實況團體 AMP，Twitch 追隨者超過 270 萬、YouTube 訂閱 143 萬。2025 年他在 GQ 影片秀出中華民國護照、維力炸醬麵與珍奶，簽約 Adidas 推出個人品牌 RUEI，成為首位獲 The Streamer Awards「最佳實境實況主」的台灣創作者，被網友封為「最強外交官」。2025 年 10 月他宣布退出實況圈，轉投資亞特蘭大牙醫診所，證明台灣年輕人自己就能走出去、被世界看見。'
 date: 2026-03-23
 category: 'People'
 tags:
