@@ -9,17 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
 imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-11-29T19:34:27.976578+00:00'
+translatedAt: '2026-12-15T04:45:23.036461+00:00'
 ---
 
 # Die Qing-Herrschaft
@@ -88,7 +88,10 @@ Dieser Widerstand wird in der späteren taiwanesischen Geschichte als der erste 
 
 Dieser Text verwendet den Begriff „**Qing-Regierungszeit**“ (清治時期). In der taiwanesischen Geschichtswissenschaft gibt es unterschiedliche Bezeichnungen für diese Periode: „Qing-Regierungszeit“ betont die regierende Verwaltungshandlung und ist neutraler; „Qing-Besatzung“ (清領) trägt einen konnotativen Ton des Souveränitätsstreits und wird in historischen Sichtweisen, die die Eigenständigkeit Taiwans betonen, häufiger verwendet. Beide Begriffe tauchen in akademischen und Bildungskreisen auf. Dieser Text wählt „Qing-Regierungszeit“, um eine neutrale Darstellung zu gewährleisten, ohne politische Prämissen vorzugeben.
 
-## Weiterführende Lektüre
+## Weiterführende Literatur
 
-- [Yiwei-Krieg](/de/history/1895-taiwan-resistance-war) – Das Ende der Qing-Zeit: Der Vertrag von Mastulang im Jahr 1895 und der Widerstand der Republik Taiwan
-- [Hollandisch/Westlich/Ming-Cheng-Periode](/de/history/dutch-spanish-and-koxinga-era) – Die Geschichte Taiwans vor der Qing-Regierungszeit
+- [Yiwei-Krieg](/de/history/1895-taiwan-resistance-war) — Ende der Qing-Herrschaft: 1895 Abtretung Taiwans durch den Vertrag von Shimonoseki und der Widerstand der Republik Formosa
+- [Niederländisch-spanisch-Zheng-Zeit](/de/history/dutch-spanish-and-koxinga-era) — Geschichte Taiwans vor der Qing-Herrschaft
+- [Die „Fan-Grenze“ und die Ureinwohner](/de/history/qing-indigenous-boundary) — Ab 1722: Steinmarkierungen, Erdgräben und immer wieder neu gezogene Grenzlinien
+- [Erschließung der Berge und Befriedung der Ureinwohner](/de/history/opening-the-mountains-pacifying-indigenous) — Nach 1875: Die Qing-Regierung baut Straßen in die Hinterländer, Widerstand der indigenen Gemeinden
+- [Vertrag von Shimonoseki](/de/history/treaty-of-shimonoseki) — 1895: Vertragstext zur Abtretung Taiwans an Japan und die Folgen

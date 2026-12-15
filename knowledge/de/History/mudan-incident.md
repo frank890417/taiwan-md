@@ -21,10 +21,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: 'f2e8825356'
-sourceContentHash: 'sha256:977021b4202a6bc2'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:719a886d81b18943'
 sourceBodyHash: 'sha256:1e71abc48690e198'
-translatedAt: '2026-12-12T21:07:17.125725+00:00'
+translatedAt: '2026-12-15T05:03:11.958976+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Im Jahr 1874 landete Japan unter dem Vorwand der Ermordung von Ryukyu-Seefahrern auf Taiwan. Der Konflikt erreichte seinen Höhepunkt im alten Schlachtfeld von Steinhöhlen und endete mit der Zahlung von 500.000 Taels Silber durch die Qing-Regierung, welche Japans „humanitäres Eingreifen“ anerkannte. Dieses Ereignis beendete die doppelte Loyalität Ryukyus und zwang die Qing-Regierung zur Eröffnung der „Bergwanderung und Beruhigung der Stämme“, wodurch Taiwan offiziell auf die Bühne einer modernen Verwaltung gestellt wurde.
@@ -95,11 +95,12 @@ Darüber hinaus gründete Shen Baozhen den Landkreis Hengchun und hob den Status
 
 Wenn man heute durch das alte Schlachtfeld von Steinhöhlen geht, ist das Tal zwar immer noch steil, aber der Schießpullduft ist verweht. Was der Mudan-Sha-Vorfall hinterließ, war nicht nur ein Denkmal auf dem Gipfel des Berges Steinhöhlen, sondern auch ein tiefer Fußabdruck für Taiwans Weg zur modernen Staatsverwaltung. Er erinnert uns daran, dass das Schicksal Taiwans immer eng mit der Geopolitik Ostasiens und der Welt verbunden ist. Von einem „Gebiet außerhalb der Zivilisation“ zu einem „strategischen Tor“ vollendete Taiwan in diesem zivilisatorischen Zusammenprall ein schmerzhaft notwendiges Souveränitätsbewusstsein.
 
-## Weiterführende Lektüre
+## Weiterführende Literatur
 
-- [Der Luo-Fa-Vorfall und Zhuo Qidu] /de/history/rover-incident-and-tauketok — Ein weiterer Seemannskatastrophe und Souveränitätskonflikt
-- [Die Qing-Regierungszeit] /de/history/qing-dynasty-rule — Der Verwaltungsübergang vor und nach der Bergwanderung und Beruhigung der Stämme
-- [Charles Le Gendre] /de/people/charles-le-gendre — Der amerikanische Berater hinter dem Vorfall
+- [Der Rover-Vorfall und Charles Le Gendre](/de/history/rover-incident-and-tauketok) — Ein weiterer Schiffbruch und Souveränitätskonflikt
+- [Die Qing-Zeit](/de/history/qing-dynasty-rule) — Der verwaltungspolitische Wendepunkt vor und nach „Kaishan Fuban“
+- [Li Hsien-te](/de/people/charles-le-gendre) — Der amerikanische Berater hinter den Kulissen des Vorfalls
+- [Kaishan Fuban](/de/history/opening-the-mountains-pacifying-indigenous) — Nach dem Ereignis öffnete die Qing-Regierung Wege ins Hinterland, hob das Überfahrts- und Betretungsverbot für Taiwan auf; die Reaktionen der indigenen Gemeinden
 
 ## Referenzen
 
