@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:894f1af0d29b3b98'
+sourceCommitSha: 'bc7732be27'
+sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-11-17T17:53:10.454135+00:00'
+translatedAt: '2026-12-15T04:12:40.090615+00:00'
 ---
 
 # Sejarah Sastra Taiwan
@@ -187,12 +187,14 @@ Seperti yang dikatakan penyair Yu Kwang-chung: 「台灣最美的是人情」, d
 
 ## Bacaan Lanjutan
 
-- [Taiwan Travelogue](/id/art/taiwan-travelogue) — Novel pseudo-terjemahan karya Yang Shuang-zi, karya sastra Taiwan pertama yang meraih National Book Award AS 2024 dan International Booker Prize 2026, mengandung "Seruan Seabad Sastra Taiwan" sebagaimana diucapkan Yang Shuang-zi dalam pidatonya
-- [Sastra Masa Pendudukan Jepang](/id/art/taiwanese-literature-during-japanese-rule) — 1895-1945 era bahasa Jepang milik Lai Ho, Yang Kui, Lu Ho-jo, Chang Wen-huan
-- [Sastra Taiwan Pasca-Perang](/id/art/postwar-taiwanese-literature) — 1945-1987 42 tahun masa hukum darurat dari kehilangan suara, modernisme, perdebatan nativis, hingga kebangkitan perempuan
-- [Sastra Taiwan Pasca-Hukum Darurat](/id/art/post-martial-law-taiwanese-literature) — 1987-2000 generasi peralihan dengan ledakan politik, gender, dan keberagaman bahasa ibu
-- [Sastra Taiwan Kontemporer](/id/art/contemporary-taiwanese-literature) — Abad ke-21 internasionalisasi, Lin Yi-han, sastra digital
-- [Lin Liang](/id/people/lin-liang-childrens-literature) — Pendiri sastra anak Taiwan pasca-perang, 1948-2019 mendefinisikan "Menulis untuk Anak-Anak" sebagai pekerjaan serius melalui "Seni Bahasa Sederhana"
+- [Taiwan Manlu Lu](/id/art/taiwan-travelogue) — Novel fiksi terjemahan karya Yang Shuang-tzu, karya sastra Taiwan pertama yang meraih penghargaan NBA Amerika Serikat 2024 dan International Booker Prize 2026, yang membawa semangat "eksplorasi seratus tahun sastra Taiwan" sebagaimana disebutkan dalam pidato Yang Shuang-tzu.
+- [Sastra Era Penjajahan Jepang](/id/art/taiwanese-literature-during-japanese-rule) — Era bahasa Jepang bagi Lai Ho, Yang Kui, Lü Her-jwo, dan Chang Wen-huan antara tahun 1895–1945.
+- [Gerakan Sastra Baru Taiwan](/culture/台灣新文學運動) — Perdebatan tiga bahasa antara bahasa vernakular (Baihuawen), bahasa Taiwan, dan bahasa Jepang dari tahun 1920 hingga 1945.
+- [Orphan of Asia](/id/culture/orphan-of-asia) — Novel panjang karya Wu Tsu-liu yang diselesaikan pada tahun 1945; istilah "anak yatim" kemudian menjadi metafora bagi Taiwan dalam membicarakan kondisi identitasnya.
+- [Sastra Taiwan Pasca-Perang](/id/art/postwar-taiwanese-literature) — Masa darurat militer selama 42 tahun (1945–1987), mulai dari fase kehilangan suara, modernisme, perdebatan teori tanah air (Xiangtu), hingga kebangkitan perempuan.
+- [Sastra Taiwan Pasca-Pencabutan Darurat Militer](/id/art/post-martial-law-taiwanese-literature) — Generasi transisi antara tahun 1987–2000 yang menyaksikan ledakan keberagaman politik, gender, dan bahasa ibu.
+- [Sastra Taiwan Kontemporer](/id/art/contemporary-taiwanese-literature) — Internasionalisasi abad ke-21, Lin Yih-han, dan sastra digital.
+- [Lin Liang](/id/people/lin-liang-childrens-literature) — Peletak dasar sastra anak Taiwan pasca-perang (1948–2019), yang mendefinisikan "menulis untuk anak-anak" sebagai pekerjaan serius melalui "seni bahasa sederhana".
 
 ## Referensi
 

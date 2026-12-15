@@ -20,17 +20,17 @@ featured: false
 lastVerified: 2026-04-25
 lastHumanReview: false
 researchReport: 'reports/research/2026-04/19世紀的樟腦戰爭.md'
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/great-camphor-tree-stopel-1898.webp'
 imageCredit: 'Karl Theodor Stöpel / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:04245348572d70d0'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-08-04T20:19:11+08:00'
+translatedAt: '2026-12-15T03:20:31.490553+00:00'
 ---
 
 > **Ringkasan 30 detik**: Setelah Taiwan dibuka pelabuhannya pada 1860, kapur barus berubah dari bahan obat tradisional Tiongkok menjadi bahan baku industri global: bola billiard, gigi palsu, film sinema, bedak mesiu tanpa asap semuanya membutuhkannya. Tetapi seluruh pohon kapur barus di pulau ini tumbuh di hutan buru suku asli. Pada 1868, kapal perang Inggris menembak pelabuhan Anping, memaksa pemerintahan Qing menyerahkan monopoli kapur barus, peristiwa yang dikenal sebagai Perang Kapur Barus. Peluru menembak sebuah surat pajak yang menopang keuangan Qing selama empat puluh tahun. Harga sebenarnya dibayar dalam empat puluh tahun berikutnya: garis benteng Liu Ming-chuan, Kantor Monopoli Kapur Barus era Jepang, populasi Topa yang pada 1906 anjlok dari lebih dari seribu menjadi tiga ratusan. Sebuah kalimat yang ditulis Swinhoe pada 1864, dibaca selama lebih dari seratus tahun: "Orang Tionghoa hanya bisa masuk ke daerah gunung yang didiami oleh suku-suku yang relatif jinak."
@@ -141,15 +141,14 @@ Hutang belum lunas.
 
 ## Bacaan Lanjutan
 
-- [Swinhoe: Ketika Diplomat Menjadi Naturalis](/id/people/robert-swinhoe-naturalist) — Penyedia sumber primer artikel ini, 〈Formosa Camphor〉 1864 adalah pra-sejarah Perang Kapur Barus
-- [Era Qing](/id/history/qing-dynasty-rule) — Bagaimana pembukaan pelabuhan perdagangan 1860 mereorganisasi struktur politik-ekonomi Taiwan
-- [Era Jepang](/id/history/japanese-colonial-era) — Bagaimana Kantor Monopoli Kapur Barus dan "membuka gunung menenangkan suku asli" melanjutkan kebijakan gunung akhir era Qing
-- [Sejarah Pengembangan Hutan Taiwan](/id/history/taiwan-forestry-history) — Dari pohon kapur barus ke kayu hinoki, alur lengkap pengembangan hutan Taiwan
-- [Alishan: Ladang Hutan Kekaisaran dan Gunung Gao Yisheng](/id/history/alishan-empire-forest-and-uongu-yatauyungana) — Bagaimana rampasan kehutanan meluas ke Alishan era Jepang dan Terreur Blanche pasca-perang
-- [Museum Sejarah Nasional Taiwan](/id/society/national-museum-of-taiwan-history) — Lembaga tingkat negara tiga bintang yang menyimpan 〈Formosa Camphor〉 Swinhoe 1864 dan sumber primer Perang Kapur Barus lainnya (sistem UUID koleksi NMTH merilis data pemerintah di bawah Lisensi Data Terbuka Pemerintah Versi 1.0)
-- [Pohon Jalan Taiwan](/id/lifestyle/taiwan-street-trees) — Jenis pohon kapur barus yang sama, di gunung pernah jadi bahan baku global yang diperburu, di jalan hanya diminta menahan matahari: Terowong Hijau Jiji Nantou di kedua sisi tanamannya persis dia
-
----
+- [Swinhoe: Ketika Diplomat Menjadi Ahli Biologi](/id/people/robert-swinhoe-naturalist) — Penyedia sumber primer artikel ini, 〈Formosa Camphor〉 1864 adalah pra-sejarah Perang Kapur Barus
+- [Era Kolonial Qing](/id/history/qing-dynasty-rule) — Bagaimana pembukaan pelabuhan dan perdagangan tahun 1860 mereorganisasi struktur politik-ekonomi Taiwan
+- [Era Kolonial Jepang](/id/history/japanese-colonial-era) — Bagaimana Kantor Monopoli Kapur Barus dan kebijakan "Kai-shan Fu-fan" melanjutkan kebijakan hutan akhir era Qing
+- [Sejarah Pengembangan Hutan Taiwan](/id/history/taiwan-forestry-history) — Dari pohon kamper hingga kayu hinoki, alur lengkap pengembangan hutan Taiwan
+- [Kai-shan Fu-fan](/id/history/opening-the-mountains-pacifying-indigenous) — Kantor Penenenan dan Pembukaan (Fu-ken-kyoku) dan Kantor Urusan Kapur Barus (Nao-mu-kyoku) milik Liu Ming-chuan, serta perlawanan berbagai komunitas suku Tayal di Dakekan
+- [Alishan: Ladang Kayu Kekaisaran dan Gunung Kao I-sheng](/id/history/alishan-empire-forest-and-uongu-yatauyungana) — Bagaimana rampasan kehutanan meluas ke Alishan era kolonial Jepang dan Terreur Blanche pasca-perang
+- [Museum Sejarah Nasional Taiwan](/id/society/national-museum-of-taiwan-history) — Institusi tingkat nasional tingkatan tiga yang menyimpan sumber primer Perang Kapur Barus seperti 〈Formosa Camphor〉 1864 karya Swinhoe (sistem UUID Jaringan Koleksi NMTH dirilis di bawah Lisensi Data Terbuka Pemerintah Versi 1.0)
+- [Pohon Jalanan Taiwan](/id/lifestyle/taiwan-street-trees) — Pohon kamper yang sama, di gunung pernah menjadi bahan baku yang diperburuk global, di jalan hanya diminta menahan terik matahari: yang ditanam di kedua sisi Terowong Hijau Jiji Nantou adalah pohon itu
 
 ## Referensi
 
