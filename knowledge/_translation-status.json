@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T20:22:53+08:00",
-    "zhCommitHead": "25f4fdddd5",
+    "lastUpdated": "2026-12-15T20:37:41+08:00",
+    "zhCommitHead": "a6a1865bff",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1274,
+        "fresh": 1275,
         "stale": 11,
         "metadata_stale": 6,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       },
       "hi": {
@@ -192309,7 +192309,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/awakening-taiwanese-identity-1920s.md",
+          "translatedFrom": "History/喚醒台灣人的靈魂.md",
+          "sourceCommitSha": "fd1a14ace8",
+          "sourceContentHash": "sha256:0367d27af918e31f",
+          "sourceBodyHash": "sha256:064b95417ccd7113",
+          "translatedAt": "2026-12-15T08:55:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 32814,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -196195,8 +196208,8 @@
           "sourceContentHash": "sha256:336e60e3e9cd81ac",
           "sourceBodyHash": "sha256:1bbe020d316bf1ff",
           "translatedAt": "2026-12-15T08:55:49+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a6a1865b",
+          "translationLastModified": "2026-12-15T20:22:54+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 65096,
