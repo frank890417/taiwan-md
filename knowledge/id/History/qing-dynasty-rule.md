@@ -15,17 +15,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
 imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-11-29T19:26:20.551767+00:00'
+translatedAt: '2026-12-15T19:45:50.190268+00:00'
 ---
 
 # Era Pemerintahan Qing
@@ -90,8 +90,11 @@ Artikel ini menggunakan istilah "**Masa Pemerintahan Qing**". Kalangan sarjana s
 
 ## Bacaan Lanjutan
 
-- [Perang Yiwei](/id/history/1895-taiwan-resistance-war) — Titik akhir Masa Pemerintahan Qing: 1895 Perjanjian Shimonoseki pencekikan Taiwan dan perlawanan Republik Demokratik Taiwan
-- [Masa Belanda-Spanyol-Koxinga](/id/history/dutch-spanish-and-koxinga-era) — Sejarah Taiwan sebelum Masa Pemerintahan Qing
+- [Perang Yiwei](/id/history/1895-taiwan-resistance-war) — Akhir dari periode pemerintahan Qing: Penyerahan Taiwan melalui Perjanjian Shimonoseki tahun 1895 dan perlawanan Republik Taiwan (Taiwan Democratic State)
+- [Era Spanyol, Belanda, dan Zheng Chenggong](/id/history/dutch-spanish-and-koxinga-era) — Sejarah Taiwan sebelum pemerintahan Qing
+- [Wilayah Penduduk Asli dan Masyarakat Adat](/id/history/qing-indigenous-boundary) — Batu batas, parit tanah, dan garis perbatasan yang berulang kali diubah sejak tahun 1722
+- [Kaishan Fufan (Pembukaan Jalan dan Penjinakan Penduduk Asli)](/id/history/opening-the-mountains-pacifying-indigenous) — Upaya pemerintah Qing membuka jalan ke wilayah pegunungan setelah tahun 1875 dan perlawanan dari berbagai suku masyarakat adat
+- [Perjanjian Shimonoseki](/id/history/treaty-of-shimonoseki) — Teks perjanjian yang menyerahkan Taiwan kepada Jepang pada tahun 1895 dan konsekuensi selanjutnya
 
 [^1]: [Periode Pemerintahan Qing di Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%B8%85%E6%B2%BB%E6%99%82%E6%9C%9F) — Gambaran umum Periode Pemerintahan Qing di Taiwan, mencakup sistem pemerintahan, kronologi peristiwa utama, dan kebijakan setiap tahap.
 

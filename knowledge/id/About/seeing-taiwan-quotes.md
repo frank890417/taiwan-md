@@ -9,10 +9,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'About/看見台灣引言集.md'
-sourceCommitSha: '890c5095e'
-sourceContentHash: 'sha256:4cbaa3c9a8d422dd'
-sourceBodyHash: 'sha256:0d8842cfba541dc2'
-translatedAt: '2026-10-15T23:22:26.570581+00:00'
+sourceCommitSha: '87af801a75'
+sourceContentHash: 'sha256:40b873b8795d62ec'
+sourceBodyHash: 'sha256:fa88e746c0d0d0a8'
+translatedAt: '2026-12-15T19:26:36.388274+00:00'
 ---
 
 # Melihat Taiwan — Kesan Taiwan dalam Sejarah
@@ -160,40 +160,42 @@ translatedAt: '2026-10-15T23:22:26.570581+00:00'
 
 ## Suara Taiwan Kontemporer
 
-### Chi Po-lin《Melihat Taiwan》（2013）
+### Tsai Pei-lin 《Melihat Taiwan》 (2013)
 
-> 「Gunung adalah titik awal segala sesuatu, adalah sumber sungai, melahirkan berbagai makhluk hidup, adalah titik awal mimpi asli saya, juga inspirasi awal saya masuk bidang fotografi udara.」
-> — Chi Po-lin[^5]
+> 「Gunung adalah titik awal dari segala sesuatu, merupakan hulu sungai yang melahirkan berbagai makhluk hidup, titik awal dari impian purba saya, dan juga inspirasi awal saat saya terjun ke bidang fotografi udara.」
+> — Tsai Pei-lin[^5]
 >
-> _（Latar belakang: Pertama fotografer udara Taiwan, dengan perspektif burung menafsirkan ulang keindahan Taiwan, membangkitkan kesadaran perlindungan lingkungan）_
+> _（Latar belakang: Fotografer udara pertama di Taiwan, menafsirkan kembali keindahan Taiwan melalui perspektif mata burung untuk membangkitkan kesadaran perlindungan lingkungan）_
 
-### Wu Ming-yi《Penyihir di Atas Jembatan Tanah》（2011）
+Untuk produksi, pendapatan box office, dan dampak dari dokumenter ini, lihat [〈Melihat Taiwan〉](/id/culture/beyond-beauty-taiwan-from-above).
 
-> 「Kenangan bisa menipu, tapi perasaan tidak.」
-> — Wu Ming-yi《Penyihir di Atas Jembatan Tanah》
+### Wu Ming-yi 《Pesulap di Atas Jembatan Penyeberangan》 (2011)
+
+> 「Ingatan bisa menipu, tetapi perasaan tidak.」
+> — Wu Ming-yi 《Pesulap di Atas Jembatan Penyeberangan》
 >
-> _（Latar belakang: Berlatar Pusat Perbelanjaan Zhonghua, menggambarkan hilang dan pembentukan ulang kenangan kota Taipei, mengeksplorasi kehilangan dalam proses modernisasi）_
+> _（Latar belakang: Menggunakan pusat perbelanjaan Zhonghua sebagai panggung untuk menggambarkan hilangnya dan rekonstruksi memori kota Taipei, serta mengeksplorasi kehilangan dalam proses modernisasi）_
 
-### Wu Ming-yi《Manusia Mata Komposit》（2011）
+### Wu Ming-yi 《Manusia Mata Majemuk》 (2011)
 
-> 「Kita semuanya pulau, tapi lautan menghubungkan kita.」
-> — Wu Ming-yi《Manusia Mata Komposit》
+> 「Kita semua adalah pulau, tetapi lautanlah yang menghubungkan kita.」
+> — Wu Ming-yi 《Manusia Mata Majemuk》
 >
-> _（Latar belakang: Melalui penulisan sastra lingkungan, merenungkan hubungan manusia dan alam, serta krisis ekologi era globalisasi）_
+> _（Latar belakang: Melalui penulisan sastra lingkungan, merefleksikan hubungan antara manusia dan alam, serta krisis ekologi di era globalisasi）_
 
-### Syaman Rapongan (1957-) — Penulis Suku Tao
+### Hsia Man-Lan-Puan (1957–) — Penulis suku Tao
 
-> 「Lautan adalah kulkas kami, adalah kampung halaman kami, adalah segalanya bagi kami.」
-> — Syaman Rapongan
+> 「Laut adalah lemari es kami, adalah tanah air kami, dan merupakan segalanya bagi kami.」
+> — Hsia Man-Lan-Puan
 >
-> _（Latar belakang: Perwakilan sastra laut suku Tao, menegaskan budaya laut dan kearifan ekologi orang asli）_
+> _（Latar belakang: Representasi sastra laut suku Tao, menekankan budaya maritim dan kearifan ekologi masyarakat adat）_
 
-### Badai (1962-) — Penulis Suku Puyuma
+### Pa Tai (1962–) — Penulis suku Puyuma
 
-> 「Kenangan kampung tersembunyi di keriput orang tua, tersembunyi di aroma hutan gunung.」
-> — Badai
+> 「Memori suku tersembunyi di dalam kerutan wajah para tetua, tersembunyi di dalam aroma hutan pegunungan.」
+> — Pa Tai
 >
-> _（Latar belakang: Melalui novel menghidupkan kembali kenangan budaya suku Puyuma, menghubungkan tradisi dan identitas orang asli modern）_
+> _（Latar belakang: Melalui novel, membangkitkan kembali memori budaya suku Puyuma serta menghubungkan identitas masyarakat adat antara tradisi dan modernitas）_
 
 ---
 

@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-11-083358-莫那魯道']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/莫那·魯道.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e9fda10d17c79506'
-sourceBodyHash: 'sha256:cd0efff98eed1fd7'
-translatedAt: '2026-10-14T17:28:15.010517+00:00'
+sourceCommitSha: 'e0ccd4878c'
+sourceContentHash: 'sha256:cfdb67e4f6d79e4c'
+sourceBodyHash: 'sha256:f6cbd03eced491a2'
+translatedAt: '2026-12-15T20:14:04.549662+00:00'
 ---
 
 # Mona Rudao: Pahlawan Anti-Jepang yang Terukir di Koin NT$20, dan Dunia Tanpa Tiongkok maupun Jepang
@@ -255,27 +255,28 @@ Kalimat ini hampir bisa dianggap sebagai kunci bagi seluruh artikel ini. Mona Ru
 
 Kembali ke suku Qingliu.
 
-Keturunan dari para penyintas yang saat itu dipaksa pindah ke Kawachinajima masih tinggal di sini hingga hari ini; tempat ini secara geografis bernama Gluban, dan secara administratif termasuk dalam wilayah Desa Ren'ai, Kabupaten Nantou. Di sini ditanam sejenis padi bernama "Beras Kawachinajima" (Tai-Keng No. 9), yang pada masa pendudukan Jepang pernah digunakan sebagai upeti untuk Kaisar. Media sering menyebut tempat ini sebagai "suku penduduk asli dengan tingkat pendidikan tertinggi dan konsentrasi pegawai negeri terbanyak", meskipun pernyataan tersebut tidak didukung oleh statistik resmi dan hanya dapat dianggap sebagai anggapan umum[^73]. Di desa ini berdiri monumen dan museum peringatan para penyintas. Sawah-sawah yang berwarna emas menguning dan dipanen tahun demi tahun. Di bagian akhir buku 《餘生》 (Sisa Kehidupan) karya Tang Xiang-chu, para keturunannya masih terus mencari tanah leluhur bernama Pusu Qhuni di dalam pegunungan[^74].
+Keturunan dari para penyintas yang dahulu dipaksa pindah ke Chuanchung-jima masih tinggal di sini hingga saat ini; tempat ini bernama Gluban secara lokal, dan secara administratif termasuk dalam wilayah Desa Ren'ai, Kabupaten Nantou. Di sini ditanam sejenis padi bernama "Beras Chuanchung" (Tai-Keng No. 9), yang pada masa penjajahan Jepang pernah digunakan sebagai upeti untuk Kaisar. Media sering menyebut tempat ini sebagai "suku pribumi dengan tingkat pendidikan tertinggi dan konsentrasi pegawai negeri terbanyak", meskipun pernyataan tersebut tidak didukung oleh statistik resmi dan hanya dapat dianggap sebagai anggapan umum[^73]. Di desa ini berdiri monumen dan museum peringatan para penyintas. Sawah-sawah yang keemasan matang dan dipanen dari tahun ke tahun. Di bagian akhir buku 《餘生》 (Sisa Kehidupan) karya Tang Xiang-chu, para keturunan masih terus mencari tanah leluhur bernama Pusu Qhuni di dalam pegunungan[^74].
 
-![Patung perunggu Mona Rudao di Wushe, Desa Ren'ai, Kabupaten Nantou, dengan Monumen Perlawanan Wushe di belakangnya. Ini adalah citra yang dibangun oleh negara untuknya; terdapat jurang pemisah antara citra ini dengan sosok "manusia sejati" yang ia cita-citakan sendiri, sebuah jarak yang dipisahkan oleh seluruh rangkaian politik memori yang terus ditulis ulang](/article-images/people/mona-rudao-statue-monument-2012.webp)
-_Patung perunggu Mona Rudao di Wushe dan Monumen Perlawanan. Photo: Xu Fang-lan (fanglan), 2012. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Rudao_Statue_and_Wushe_Incident_Monument,taken_by_fanglan.jpg)._
+![Patung perunggu peringatan Mona Rudao di Wushe, Desa Ren'ai, Kabupaten Nantau, dengan Monumen Perlawanan Wushe di latar belakang. Ini adalah citra yang dibangun oleh negara untuknya; terdapat jurang pemisah antara citra ini dengan sosok "manusia sejati" yang ingin ia capai sendiri, sebuah jurang yang dibentuk oleh keseluruhan politik memori yang terus-menerus ditulis ulang](/article-images/people/mona-rudao-statue-monument-2012.webp)
+_Patung perunggu Mona Rudao dan Monumen Perlawanan Wushe. Photo: Xu Fang-lan (fanglan), 2012. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Rudao_Statue_and_Wushe_Incident_Monument,taken_by_fanglan.jpg)._
 
-Kita membutuhkan pahlawan. Kita membutuhkan cerita bersih yang bisa dimasukkan ke dalam buku teks, koin yang bisa digenggam di telapak tangan, dan wajah yang bisa dipajang di dinding. Oleh karena itu, kita mengukir sosok Mona Rudao pada koin dua puluh yuan, memasukkannya ke dalam narasi "perlawanan bangsa Tionghoa terhadap Jepang", dan menjadikannya sebuah epik sejarah yang megah.
+Kita membutuhkan pahlawan. Kita membutuhkan cerita bersih yang bisa dimasukkan ke dalam buku teks, koin yang bisa digenggam di telapak tangan, dan wajah yang bisa dipajang di dinding. Oleh karena itu, kita mengukir wajah Mona Rudao pada koin dua puluh yuan, memasukkannya ke dalam narasi "perlawanan bangsa Tionghoa terhadap Jepang", dan menjadikannya sebuah epik sejarah yang heroik.
 
-Namun, apa yang ingin dicapai oleh Mona Rudao bukanlah menjadi seorang pahlawan. Yang ia inginkan adalah menjadi _Seediq Bale_—manusia yang sejati. Seseorang dengan tato wajah, seseorang yang mampu memegang teguh _Gaya_, dan seseorang yang dapat melewati Jembatan Pelangi setelah kematiannya. Di dunia itu, tidak ada Tiongkok, tidak ada pula Jepang; yang ada hanyalah roh leluhur, wilayah perburuan, jembatan tersebut, dan roh kepiting di ujung jembatan yang akan memeriksa kedua tanganmu.
+Namun, apa yang ingin dicapai oleh Mona Rudao bukanlah menjadi pahlawan. Yang ia inginkan adalah Seediq Bale—manusia yang sejati. Seseorang dengan tato wajah, seseorang yang mampu memegang teguh _Gaya_, dan seseorang yang dapat melewati Jembatan Pelangi setelah kematiannya. Di dunia itu, tidak ada Tiongkok, tidak ada pula Jepang; yang ada hanyalah roh leluhur, tanah perburuan, jembatan tersebut, dan roh kepiting di ujung jembatan yang akan memeriksa kedua tanganmu.
 
-Wajah pada koin tersebut diambil dari majalah Jepang. Sisa-sisa jenazahnya menjadi spesimen selama sekitar empat puluh tahun, sebelum akhirnya dimakamkan dengan ritual etnis Han; bahkan saat ia "pulang ke rumah", ia tidak melewati Jembatan Pelangi miliknya sendiri. Kita telah memberikan segalanya kepadanya, kecuali satu hal—memperlakukan dia sebagai seorang manusia, bukan sebagai sebuah monumen.
+Wajah pada koin tersebut diambil dari majalah Jepang. Sisa-sisa jenazahnya telah menjadi spesimen selama sekitar empat puluh tahun, sebelum akhirnya dimakamkan dengan ritual etnis Han; bahkan jalan pulang baginya bukanlah melalui Jembatan Pelangi miliknya sendiri. Kita telah memberikannya segalanya, kecuali satu hal—memperlakukan dia sebagai seorang manusia, bukan sebagai sebuah monumen.
 
-Mungkin langkah pertama untuk benar-benar mengenal Mona Rudao bukanlah dengan mengingat berapa banyak orang Jepang yang ia bunuh, melainkan dengan memahami bahwa dunia yang ia pertahankan dengan nyawanya itu, pada dasarnya tidak membutuhkan kita untuk memilih pihak baginya.
+Mungkin langkah pertama untuk benar-benar mengenal Mona Rudao bukanlah dengan mengingat berapa banyak orang Jepang yang ia bunuh, melainkan dengan memahami bahwa dunia yang ia pertahankan dengan nyawanya itu, pada dasarnya tidak membutuhkan kita untuk memilih pihak.
 
 ---
 
 **Bacaan Lanjutan**:
 
-- [Wei Te-sheng](/id/people/wei-te-sheng-taiwanese-epic-filmmaker) — Sutradara film 《賽德克·巴萊》 (Seediq Bale) yang membawa Mona Rudao ke layar lebar, sekaligus merupakan sisi lain dari "bagaimana film membentuk ulang memori" dalam artikel ini.
-- [Sejarah Penduduk Asli Taiwan dan Gerakan Penamaan Resmi](/id/history/indigenous-peoples-history-and-naming-movement) — Bagaimana suku Seediq memisahkan diri dari suku Atayal pada tahun 2008 untuk menjadi suku ke-14 di Taiwan.
-- [Masa Pendudukan Jepang](/id/history/japanese-colonial-era) — Kebijakan pengelolaan penduduk asli (_Ri-fan_) dan lima puluh tahun kolonisasi di Taiwan, yang merupakan latar belakang zaman Insiden Wushe.
-- [Keadilan Tanah Penduduk Asli Taiwan dan Wilayah Tradisional](/id/society/indigenous-land-justice-and-traditional-territories) — Wilayah perburuan yang dijaga oleh Mona, yang kini meluas menjadi perdebatan penetapan wilayah tradisional saat ini.
+- [Seediq Bale](/id/culture/seediq-bale) — Film tahun 2011 ini sendiri: produksi, pendapatan box office, serta berbagai interpretasi dari anggota suku dan akademisi
+- [Wei Te-sheng](/id/people/wei-te-sheng-taiwanese-epic-filmmaker) — Sutradara 《Seediq Bale》 yang membawa Mona Rudao ke layar lebar, sekaligus merupakan sisi lain dari "bagaimana film membentuk ulang memori" dalam artikel ini
+- [Sejarah Masyarakat Pribumi Taiwan dan Gerakan Penamaan Resmi](/id/history/indigenous-peoples-history-and-naming-movement) — Bagaimana suku Seediq memisahkan diri dari suku Atayal pada tahun 2008 untuk menjadi suku ke-14 di Taiwan
+- [Masa Penjajahan Jepang](/id/history/japanese-colonial-era) — Kebijakan pengelolaan penduduk asli dan lima puluh tahun kolonisasi di Taiwan, latar belakang zaman Insiden Wushe
+- [Keadilan Tanah Masyarakat Pribumi Taiwan dan Wilayah Tradisional](/id/society/indigenous-land-justice-and-traditional-territories) — Tanah perburuan yang dijaga oleh Mona, yang meluas hingga perdebatan penetapan wilayah tradisional saat ini
 
 ## Sumber Gambar dan Video
 
