@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T00:09:34+08:00",
-    "zhCommitHead": "b1474b3e3e",
+    "lastUpdated": "2026-12-16T00:24:00+08:00",
+    "zhCommitHead": "6a3008e6ab",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1283,
+        "fresh": 1284,
         "stale": 6,
         "metadata_stale": 6,
-        "missing": 16,
+        "missing": 15,
         "orphan": 0
       },
       "ja": {
@@ -92,18 +92,18 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1270,
+        "fresh": 1271,
         "stale": 14,
         "metadata_stale": 6,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1267,
+        "fresh": 1268,
         "stale": 11,
         "metadata_stale": 5,
-        "missing": 28,
+        "missing": 27,
         "orphan": 0
       },
       "de": {
@@ -192323,8 +192323,8 @@
           "sourceContentHash": "sha256:0367d27af918e31f",
           "sourceBodyHash": "sha256:064b95417ccd7113",
           "translatedAt": "2026-12-15T08:55:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6a3008e6",
+          "translationLastModified": "2026-12-16T00:09:34+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 28960,
@@ -194390,7 +194390,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/chen-wen-chen-incident.md",
+          "translatedFrom": "History/陳文成事件.md",
+          "sourceCommitSha": "66c136136f",
+          "sourceContentHash": "sha256:a3244aa590957bf2",
+          "sourceBodyHash": "sha256:dafa85d23f1f25ff",
+          "translatedAt": "2026-12-15T08:55:49+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 55993,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/chen-wen-chen-incident.md",
@@ -208384,8 +208397,8 @@
           "sourceContentHash": "sha256:b9e17fe874686bde",
           "sourceBodyHash": "sha256:87ed93c4613562e0",
           "translatedAt": "2026-12-15T08:55:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6a3008e6",
+          "translationLastModified": "2026-12-16T00:09:34+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 35338,
@@ -208508,8 +208521,8 @@
           "sourceContentHash": "sha256:8869f7703822764e",
           "sourceBodyHash": "sha256:5d310177c603136c",
           "translatedAt": "2026-12-15T15:51:04.893426+00:00",
-          "translationLastCommit": "7e01ef32",
-          "translationLastModified": "2026-12-13T17:47:06+08:00",
+          "translationLastCommit": "6a3008e6",
+          "translationLastModified": "2026-12-16T00:09:34+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 30743,
@@ -241608,7 +241621,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Culture/seediq-bale.md",
+          "translatedFrom": "Culture/賽德克巴萊.md",
+          "sourceCommitSha": "a82e50e308",
+          "sourceContentHash": "sha256:8a4626e3ff4143a0",
+          "sourceBodyHash": "sha256:1d31799ba79b988a",
+          "translatedAt": "2026-12-15T08:55:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 31376,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/seediq-bale.md",
@@ -258299,7 +258325,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Culture/taiwan-new-literature-movement.md",
+          "translatedFrom": "Culture/台灣新文學運動.md",
+          "sourceCommitSha": "0ca34d3fee",
+          "sourceContentHash": "sha256:01463e2b0cd502f4",
+          "sourceBodyHash": "sha256:92d25868d8f18ae1",
+          "translatedAt": "2026-12-15T08:55:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 48074,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
