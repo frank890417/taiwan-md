@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: '8be271e4eb'
-sourceContentHash: 'sha256:2be6a02448305e7a'
-sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-12-08T17:15:28.592319+00:00'
+sourceCommitSha: 'b5cb5e54b8'
+sourceContentHash: 'sha256:e6cbdffe24ae0904'
+sourceBodyHash: 'sha256:c187ece7217d6f0a'
+translatedAt: '2026-12-15T20:31:12.566585+00:00'
 ---
 
 # Mengjia: el lugar más bullicioso de Taipéi durante la época Qing, ahora el distrito con la edad promedio más alta de Taipéi
@@ -227,35 +227,36 @@ Los turistas van y vienen, pero ellos siguen ahí.
 
 > **📝 Nota de la persona curadora:** La narrativa de la «marginalización» de Wanhua es como un espejo que refleja dónde los otros distritos de Taipéi concentran y desechan lo que no quieren. Recursos de bienestar social, alojamiento para personas sin hogar, salones de té heredados de la abolición de la prostitución reglamentada, población envejecida, hogares de bajos ingresos: todos son problemas de toda la ciudad de Taipéi, pero físicamente se concentran en el distrito Wanhua. Cuando el 60 % de las personas sin hogar del Parque Mengjia rechazan los albergues públicos, en realidad están diciendo: «**_La forma actual de ayuda no me sirve_**». Esta plaza frente al templo, que data de 1738, en 2026 asume un papel que va mucho más allá del atrio del templo: es el espacio de exhibición más honesto de la estructura de bienestar social de Taipéi.
 
-## A las seis de la mañana, él rinde homenaje desde 1738 hasta 2026
+## A las seis de la mañana, desde 1738 hasta 2026
 
-Volvamos a las seis de la mañana en el Templo Longshan.
+Regresemos al Templo Longshan a las seis de la mañana.
 
-El anciano del primer incienso entra en el Salón Sanchuan, cruza el umbral y primero rinde homenaje a Guanyin Bodhisattva. El Bodhisattva Guanyin es la misma imagen que fue traída mediante división de espíritu en 1738 desde el Templo Longshan de Anhai, Jinjiang. El 31 de mayo de 1945, los bombardeos estadounidenses destruyeron el salón principal, pero «la imagen principal del Bodhisattva Guanyin no sufrió daños» — la misma imagen. En 1985, el Ministerio del Interior lo clasificó como monumento histórico de segundo grado; en 2018, el Ministerio de Cultura lo elevó a monumento histórico nacional. El templo ha pasado por múltiples planes de restauración, pero la imagen central no se ha cambiado.
+La persona mayor que enciende el primer incienso entra en el Salón Sanchuan, cruza el umbral y se postra primero ante Guanyin. Es la misma efigie que fue trasladada desde el Templo Longshan de Anhai, en Jinjiang, en 1738. El 31 de mayo de 1945, los bombardeos del ejército estadounidense destruyeron todo el salón principal, pero «**la imagen principal de Guanyin, la deidad principal de culto, no sufrió daños**»; es la misma. En 1985, el Ministerio del Interior la catalogó como monumento histórico de segundo nivel y en 2018, el Ministerio de Cultura la elevó a monumento histórico nacional; el templo ha cambiado sus planes de restauración una y otra vez, pero esa imagen divina no ha sido sustituida.
 
-El anciano termina de rezar, rodea la Cascada Purificadora y sale a la Calle Guangzhou frente a la explanada del templo. En unas horas, turistas de todo el mundo acudirán en masa; al lado, Liangxihao servirá la primera olla de sopa de calamar del día, y las arcadas de ladrillo rojo de Bopiliao se convertirán en escenario de películas y fondo para fotos de boda.
+Tras terminar su oración, la persona mayor sale, rodea la cascada de purificación Jiexin y camina hacia la calle Guangzhou, fuera de la plaza del templo. En unas pocas horas, los turistas de todo el mundo inundarán el lugar; la tienda Liangxihao de al lado servirá su primera olla de sopa de calamar del día, y los soportales de ladrillo rojo de Bopiliao se utilizarán como escenarios de cine y fondos para sesiones de fotos de bodas.
 
 Pero a las seis de la mañana aún no ha llegado ese momento.
 
-Hace 288 años, en el quinto mes lunar de 1738, el día en que la primera oleada de personas de los Tres Condados terminó de construir el templo, también había gente quemando incienso en este mismo lugar[^4]. El día de 1853 en que la gente de Tong'an salió de esta calle llevando al Dios de la Ciudad de Xihai, no imaginaron que construirían un nuevo templo a tres kilómetros en Dadaocheng, y mucho menos que más de 100 años después Taipéi se dividiría en dos ciudades: una es Wanhua, que dejaron atrás, y la otra es Dadaocheng, donde se establecieron[^15]. En 1884, durante la Guerra Franco-China, este templo se convirtió en el cuartel general de los voluntarios, «recibió la placa 'Cihui Yuanyin' otorgada por el Emperador Guangxu»[^4]. El Guanyin sentado en el trono de loto entre los escombros de 1945. En 1990, el nombre «Distrito Wanhua» reemplazó oficialmente a «Distrito Longshan» y «Distrito Shuangyuan». La película de Doze Niu en 2010. La cifra del 26,43 % de población mayor de 65 años a finales de 2025.
+Hace 288 años, en aquel mayo del calendario lunar de 1738, el día en que el primer grupo de inmigrantes de las Tres Ciudades terminó de construir el templo, también hubo alguien encendiendo incienso en este mismo lugar[^4]. En 1853, el día en que los habitantes de Tong'an salieron por esta calle portando al Dios de la Ciudad de Xiahai, no imaginaron que construirían un nuevo templo en Dadaocheng, a tres kilómetros de distancia; mucho menos imaginaron que, más de 100 años después, Taipéi se dividiría en dos ciudades: una era Wanhua, la que ellos dejaron atrás, y la otra era Dadaocheng, donde se establecieron[^15]. En 1884, durante la guerra franco-china, este templo se convirtió en el cuartel general del ejército voluntario, «**recibiendo de manos del emperador Guangxu la placa con la inscripción “Cihui Yuanyin” (Luz benevolente y sombra protectora)”**[^4]. La imagen de Guanyin sentada sobre un loto entre los escombros en 1945. En 1990, el nombre «Distrito Wanhua» sustituyó oficialmente a los de «Distrito Longshan» y «Distrito Shuangyuan». El cine de Niu Cheng-ze en 2010. La cifra del 26,43 % de la población mayor de 65 años a finales de 2025.
 
-Todos estos eventos ocurrieron en el mismo lugar. La posición de 1738, en 2026 sigue siendo esa posición.
+Todos estos sucesos ocurren en el mismo lugar. En la posición de 1738, en 2026 sigue siendo la misma posición.
 
-Para los demás, Wanhua es un mercado nocturno turístico, una zona gris tras la abolición de la prostitución, una película de 2010. Pero el Mengjia que viven los habitantes de Mengjia es un barrio más viejo que la ciudad — anterior a la Prefectura de Taipéi, anterior a la Ciudad de Taipéi, anterior a la República de China (Taiwán); hoy, a sus 288 años, el primer incienso sigue ardiendo.
+Para otros, Wanhua es un mercado nocturno turístico, una zona gris tras la abolición de la prostitución o una película de 2010. Pero el Mengjia en el que viven los habitantes de Mengjia es un barrio más antiguo que la propia ciudad: existió antes que la Prefectura de Taipéi, antes que la Ciudad de Taipéi y antes que la República de China (Taiwán). Hoy, con 288 años de historia, el primer incienso todavía se está quemando.
 
 ---
 
-**Lecturas complementarias**:
+**Lecturas adicionales**:
 
-- [Taipéi](/es/geography/taipei-city) — Panorama de toda la cuenca en tres tiempos: 1738 Templo Longshan, 1885 Dadaocheng, 2004 Xinyi 101
-- [Cultura de las calles antiguas y distritos comerciales de Taiwán](/es/culture/taiwan-historic-streets-and-commercial-districts) — Mapa histórico de más de 10 calles antiguas en toda la isla, desde puertos de la era Qing hasta el barroco de la época japonesa
-- [Religión y cultura de templos en Taiwán](/es/culture/taiwan-religion-and-temple-culture) — 15 000 templos en toda la isla, estructura de fe donde Wangye, Mazu y las tres enseñanzas budista, taoísta y confuciana comparten techo
-- [Período Qing](/es/history/qing-dynasty-rule) — Sociedad taiwanesa 1683-1895, conflictos armados categorizados, redes migratorias
-- [Guerra Franco-China](/es/history/sino-french-war-in-taiwan) — 1884-1885 invasión francesa al norte de Taiwán, movilización de voluntarios en el Templo Longshan de Mengjia, gran victoria en Tamsui
-- [Dadaocheng](/es/geography/dadaocheng) — Puerto comercial abierto por la gente de Tong'an, derrotada en el conflicto de Dingxiaojiao de 1853, que huyó desde el 庄 Bajia de Mengjia; otra línea temporal bifurcada desde Mengjia
-- [Ximending](/es/geography/ximending) — Mismo lote 1, barrio histórico hermano; zona de entretenimiento planificada por los japoneses en 1896 al oeste de Mengjia, formando un contraste Qing vs. época japonesa con la calle principal de Mengjia
-- [Dalongdong](/es/geography/dalongdong) — Primer refugio al que retrocedió la gente de Tong'an, derrotada en el conflicto de Dingxiaojiao de 1853, desde el 庄 Bajia de Mengjia; el Templo Baoan se convirtió en centro defensivo, para luego trasladarse a Dadaocheng
-- [Shilin](/es/geography/shilin) — El conflicto Zhang-Quan de 1859 y el conflicto de Dingxiaojiao de Mengjia de 1853 son dos enfrentamientos armados distintos; son el paisaje de dos conflictos étnicos en el norte de Taiwán durante la era Qing
+- [Templo Longshan de Mengjia](/culture/艋舺龍山寺) — Templo de Guanyin construido por inmigrantes de las Tres Ciudades en 1738; centro de mando durante el conflicto Dingxiaojiao, elevado a monumento histórico nacional en 2018.
+- [Ciudad de Taipéi](/es/geography/taipei-city) — Una vista panorámica de toda la cuenca que abarca tres tiempos: el Templo Longshan de 1738, Dadaocheng de 1885 y Taipei 101 de 2004.
+- [Cultura de las calles antiguas y distritos comerciales de Taiwán](/es/culture/taiwan-historic-streets-and-commercial-districts) — Desde los puertos de la dinastía Qing hasta el estilo barroco del periodo de ocupación japonesa; mapa histórico de más de 10 calles antiguas en toda Taiwán.
+- [Religión y cultura de templos en Taiwán](/es/culture/taiwan-religion-and-temple-culture) — La estructura de fe de las 15.000 templos de la isla, donde reyes, Mazu y budas comparten el mismo techo bajo las tres religiones.
+- [Periodo de la dinastía Qing](/es/history/qing-dynasty-rule) — Sociedad taiwanesa entre 1683 y 1895, conflictos armados locales (jie-dou) y redes de inmigración.
+- [Guerra franco-china](/es/history/sino-french-war-in-taiwan) — La invasión de las tropas francesas en el norte de Taiwán (1884-1885), la movilización del ejército voluntario del Templo Longshan de Mengjia y la victoria de Tamsui.
+- [Dadaocheng](/es/geography/dadaocheng) — El puerto comercial fundado por los habitantes de Tong'an que, tras perder el conflicto Dingxiaojiao en 1853, huyeron desde Bajia, Mengjia; es otra línea temporal que se bifurca de Mengjia.
+- [Ximending](/es/geography/ximending) — Un distrito de entretenimiento planificado por los japoneses en 1896 al oeste de Mengjia, hermano de los distritos históricos del primer lote, creando un contraste entre el periodo Qing y el periodo japonés frente a la calle principal de Mengjia.
+- [Dalongdong](/es/geography/dalongdong) — El primer lugar de asentamiento para los habitantes de Tong'an que se retiraron desde Bajia, Mengjia, tras perder en el conflicto Dingxiaojiao de 1853; el Templo Bao'an se convirtió en centro de defensa antes de trasladarse a Dadaocheng.
+- [Shilin](/es/geography/shilin) — Los conflictos armados entre grupos de Zhangzhou y Quanzhou en 1859 y el conflicto Dingxiaojiao de Mengjia en 1853 fueron dos enfrentamientos distintos; representan el paisaje de conflictos entre dos grupos en el norte de Taiwán bajo el dominio Qing.
 
 ## Fuentes de las imágenes
 

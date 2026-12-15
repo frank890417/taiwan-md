@@ -35,10 +35,10 @@ imageSource: 'https://www.flickr.com/photos/presidentialoffice/22472046408'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/馬英九.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:0c07b090d737b0e5'
-sourceBodyHash: 'sha256:e2df2e775fda5f60'
-translatedAt: '2026-09-25T16:55:17.199829+00:00'
+sourceCommitSha: 'eade01461d'
+sourceContentHash: 'sha256:8ecc4e36b7e81b96'
+sourceBodyHash: 'sha256:fcd56ff9dd3b6429'
+translatedAt: '2026-12-15T21:03:29.466942+00:00'
 ---
 
 # Ma Ying-jeou: del Dr. en Derecho de Harvard al despacho de Chiang Ching-kuo como traductor inglés, presidente con una imagen de "integridad", dejando a ambos lados del estrecho, las Flores de Taiwán y el 22K
@@ -198,25 +198,27 @@ El contexto detrás de este incidente es que el grupo de investigación de 3 per
 
 Esta noticia aún no ha terminado y la sociedad taiwanesa todavía no ha llegado a un consenso.
 
-## Esos 80 segundos y esos 16 segundos, el joven que regresó a Taipéi en 1981
+## Esos 80 segundos y 16 segundos, y aquel joven que regresó a Taipéi en 1981
 
-El 10 de abril de 2024, en el Gran Salón del Congreso Nacional del Pueblo de Beijing, dijo "nación china" por error en lugar de "República de China", y rápidamente corrigió. Dieciséis años antes, en su discurso de investidura como duodécimo presidente, había escrito: "Ing-wen cree firmemente que la clave para resolver el problema a ambos lados del estrecho no reside en la disputa por la soberanía, sino en los estilos de vida y los valores fundamentales".
+El 10 de abril de 2024, en el Gran Salón del Pueblo de Beijing, al decir «nación china» cometió el error de decir «República de China (Taiwán)», pero se corrigió de inmediato. Dieciséis años atrás, en su discurso de investidura como duodécimo presidente, escribió: «Ma Ying-jeou tiene la firme convicción de que la clave para la resolución final del problema a ambos lados del estrecho no reside en las disputas de soberanía, sino en los estilos de vida y los valores fundamentales».
 
-El 22 de mayo de 2026, levantó las manos hacia la cámara en un video diciendo: "¿Con esto puedo demostrar que no estoy dememado?". Cuarenta y cinco años habían pasado desde que ese joven de 31 años, quien regresó a Taipéi con un título SJD en derecho del mar de Harvard en 1981 y fue recomendado por Chen Fu para ser traductor en la Casa Presidencial, apareció ante esa cámara.
+El 22 de mayo de 2026, en un vídeo, levantó la mano hacia la cámara y dijo: «Abogado, ¿con esto queda demostrado que no tengo demencia?». Aquel joven de 31 años que regresó a Taipéi en 1981 tras obtener su doctorio SJD en Derecho del Mar en Harvard, y que entró en la Presidencia por recomendación de Chien Fu para trabajar como traductor de inglés, ha pasado ya cuarenta y cinco años desde aquel momento frente a la cámara.
 
-El apretón de manos de 80 segundos en Singapur Shangri-La duró 1 minuto y 20 segundos. El evento en el Gran Salón del Congreso Nacional del Pueblo de Beijing fue de 16 segundos. La misma persona, dos momentos históricos, todavía son recordados por la sociedad taiwanesa de diferentes maneras.
+Los 80 segundos en Singapur, los 16 segundos en Beijing; la misma persona, dos momentos históricos, y la sociedad taiwanesa que, hasta el día de hoy, sigue recordándolo de diversas maneras.
 
 🧬
 
 ---
 
-**Lecturas relacionadas**:
+**Lecturas adicionales**:
 
-- [Movimiento de las Flores de Taiwán](/es/society/sunflower-movement) — El asedio del recinto del 18 de marzo al 10 de abril de 2014, cómo pasó de ser un movimiento anti-Fúbào a una ceremonia de madurez para la sociedad civil taiwanesa
-- [Tsai Ing-wen](/es/people/tsai-ing-wen) — La sucesora, la adversaria en el debate ECFA de 2010, integradora del campamento opositor después de las Flores
-- [Chen Shui-bian](/es/people/chen-shui-bian-controversial-president) — El rival en las elecciones municipales de Taipéi en 1998, líder de la rotación partidista en 2000
-- [Memes de Ma Ying-jeou](/es/society/ma-ying-jeou-meme) — Cuernos de cervatillo, almuerzos, casas permanentes de Provenza, el apretón de muerte: cómo 19 memes se convirtieron en otra cara de su imagen pública
-- [Crisis del Estrecho y desarrollo de las relaciones a ambos lados del estrecho](/es/history/taiwan-strait-crises-and-cross-strait-relations) — El papel de Ma-Xi y el ECFA en la larga trayectoria de las relaciones del Estrecho
+- [Movimiento de las Flores de Taiwán](/es/society/sunflower-movement) — La ocupación del parlamento del 18 de marzo al 10 de abril de 2014: cómo pasó de ser un movimiento contra el acuerdo comercial a convertirse en el rito de iniciación de la sociedad civil taiwanesa.
+- [Tsai Ing-wen](/es/people/tsai-ing-wen) — Su sucesora en el gobierno, oponente en el debate del ECFA de 2010 e integradora de la oposición tras el Movimiento de las Flores de Taiwán.
+- [Chen Shui-bian](/es/people/chen-shui-bian-controversial-president) — Oponente en la campaña para la alcaldía de Taipéi en 1998 y líder de la alternancia política en el año 2000.
+- [Memes de Ma Ying-jeou](/es/society/ma-ying-jeou-meme) — Astas de ciervo, fiambreras, la casa permanente de Provenza, el apretón de manos de la muerte: cómo 19 memes de internet se convirtieron en otra cara de su imagen pública.
+- [La crisis del estrecho y la evolución de las relaciones a ambos lados del estrecho](/es/history/taiwan-strait-crises-and-cross-strait-relations) — El lugar que ocupan la reunión Ma-Xi y el ECFA en el largo arco de las relaciones en el estrecho de Taiwán.
+
+---
 
 ## Fuente de las imágenes
 
