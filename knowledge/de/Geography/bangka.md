@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: '8be271e4eb'
-sourceContentHash: 'sha256:2be6a02448305e7a'
-sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-12-05T09:13:26.012798+00:00'
+sourceCommitSha: 'b5cb5e54b8'
+sourceContentHash: 'sha256:e6cbdffe24ae0904'
+sourceBodyHash: 'sha256:c187ece7217d6f0a'
+translatedAt: '2026-12-15T21:19:50.506117+00:00'
 ---
 
 # Manka: Das lebhafteste Viertel unter der Qing-Dynastie, heute das Viertel mit dem höchsten Durchschnittsalter in Taipeh
@@ -227,35 +227,36 @@ Obdachlose, Tempelgläubige und die älteren Menschen, die auf dem Platz Schach 
 
 > **📝 Anmerkungen der Kuratorin:** Die „Randgeschichte“ von Wanhua spiegelt so etwas wie ein Spiegel, der zeigt, wo die anderen Bezirke von Taipeh die Dinge hinschmeißen, die sie nicht mehr wollen. Sozialhilfsressourcen, Unterbringung für Obdachlose, Teehäuser, die nach der Schließung des Rotlichtviertags zurückgeblieben sind, eine alternde Bevölkerung und einkommensschwache Familien – das sind alle Themen, die die gesamte Stadt Taipeh betreffen, aber physisch im Bezirk Wanhua konzentriert sind. Wenn 60 % der Obdachlosen in Manka-Park ein staatliches Obdachlosenheim ablehnen, sagen sie eigentlich: **„Die bestehende Art der Hilfe passt nicht zu mir“**. Der Platz vor dem 1738 gegründeten Tempel trägt 2026 eine Rolle, die weit über den Tempelplatz selbst hinausgeht; er ist der ehrlichste Raum, um die soziale Wohlfahrtstruktur von Taipeh zu präsentieren.
 
-## Um 6 Uhr morgens, von 1738 bis 2026
+## Um sechs Uhr morgens betet er von 1738 bis 2026
 
-Zurück zu den 6 Uhr morgens am Longshan-Tempel.
+Zurück zum Longshan-Tempel um sechs Uhr morgens.
 
-Der alte Herr, der den ersten Räucherstäbchenentzündung vornahm, trat in den Drei-Flüsse-Halle ein, überschritt die Schwelle und betete zuerst zum Guanyin-Buddha. Guanyin-Buddha ist derselbe, der 1738 von der Longshan-Temple in Anhai, Fujian, hierher gebracht wurde. Am 31. Mai 1945 wurde der ganze Haupttempel durch einen amerikanischen Bombenangriff zerstört, doch „**der Guanyin-Buddha, der dort thronte, blieb unversehrt**“ — derselbe. 1985 wurde das Gebäude vom Innenministerium als zweite Kategorie Denkmal ausgewiesen, 2018 wurde es vom Kultusministerium zum nationalen Denkmal heraufgestuft. Die Tempelverwaltung wechselte immer wieder Reparaturpläne, doch jene eine Buddhastatue blieb unberührt.
+Der alte Mann des ersten Räucherstäbchens betritt die Sanchuan-Halle, steigt über die Schwelle und betet zuerst Guanyin Bodhisattva an. Der Guanyin Bodhisattva ist dieselbe Statue, die 1738 vom Longshan-Tempel in Anhai, Jinjiang, durch Geisterteilung (Fenling) hierher gebracht wurde. Am 31. Mai 1945 zerstörten US-Luftangriffe den gesamten Hauptsaal, aber „die Hauptgottheit, die Guanyin-Statue, blieb unversehrt“ – dieselbe Statue. 1985 vom Innenministerium als Denkmal zweiter Klasse eingestuft, 2018 vom Kulturministerium zum Nationaldenkmal erhoben, hat der Tempel mehrere Restaurierungspläne durchlaufen, aber die mittlere Gottheitsstatue wurde nie ausgetauscht.
 
-Der alte Herr verließ den Tempel, ging am klaren Wasserfall entlang und kam zur Guangzhou-Straße vor dem Tempelplatz heraus. Noch ein paar Stunden, dann strömen die Besucher von überall her hereingeflossen, der Lieferwagen „Liangxi“ stellte heute die erste Schüssel des Tintenfischbreiens auf, und die roten Backsteingänge von Peel Street würden als Film- und Hochzeitsfotografie-Hintergrund genutzt.
+Nachdem der alte Mann sein Gebet beendet hat, geht er am Jingxin-Wasserfall vorbei hinaus auf den Vorplatz des Tempels zur Guangzhou-Straße. In ein paar Stunden werden Touristen aus aller Welt hereinströmen, daneben wird das Liangxi-Hao seinen ersten Topf Tintenfischsuppe des Tages aufstellen, und die roten Backsteinarkaden von Bopiliao werden als Filmkulisse und Hochzeitsfoto-Hintergrund dienen.
 
-Aber es war noch nicht 6 Uhr morgens.
+Aber um sechs Uhr morgens ist es noch nicht so weit.
 
-Vor 288 Jahren, im Mai des chinesischen Kalenders 1738, als die ersten Menschen aus den drei Sippen den Tempel bauten, gab es auch jemanden, der an genau dieser Stelle räucherte [^4]. 1853, als die Menschen aus Xi'an aus dieser Straße den Shenkong-City trugen, dachten sie nicht, dass sie drei Kilometer weiter in Dadaocheng einen neuen Tempel bauen würden, noch weniger, dass Taiepeh vor mehr als hundert Jahren in zwei Städte spaltet — eines, das sie zurückließen, Wanfang, und eines, das sie besiedelten, Dadaocheng [^15]. 1884, während des Sino-Französischen Krieges, wurde dieser Tempel zur Kommandozentrale der Freiwilligen, „**und erhielt vom Kaiser Guangxu die Inschrift ‚Sanftmut, die weit verbreitet ist‘**“ [^4]. 1945, jene eine Buddhastatue, die im Trümmerhaufen auf dem Lotus-Thron thronte. 1990, als der Name „Wanfang-Distrikt“ offiziell die Namen „Longshan-Distrikt“ und „Shuangyuan-Distrikt“ ersetzte. 2010, Niú Chengzes Film. Ende 2025, die Zahl, dass 26,43 % der Bevölkerung über 65 Jahre alt sind.
+Vor 288 Jahren, im fünften Mondmonat des Jahres 1738, als die erste Gruppe von Sanyi-Einwanderern (aus den drei Landkreisen Jinjiang, Nan’an, Hui’an) den Tempel fertiggestellt hatte, räucherte auch jemand an diesem Ort[^4]. An dem Tag 1853, als die Tong’an-Einwanderer den Xiahai-Chenghuang diese Straße hinaustrugen, ahnten sie beim Gehen nicht, dass sie drei Kilometer entfernt in Dadaocheng einen neuen Tempel bauen würden, noch weniger, dass Taipei über hundert Jahre später in zwei Städte geteilt wäre – eine ist das von ihnen zurückgebliebene Wanhua, die andere das Dadaocheng, wo sie sich niederließen[^15]. Im Sino-Französischen Krieg 1884 wurde dieser Tempel zum Hauptquartier der Yijun (Freiwilligenarmee), „erhielt die vom Kaiser Guangxu verliehene Tafel ‚Cihui Yuanyin‘“[^4]. 1945 jene Guanyin, die im Schutthaufen auf dem Lotussockel saß. 1990 ersetzte der Name „Wanhua-Bezirk“ offiziell „Longshan-Bezirk“ und „Shuangyuan-Bezirk“. 2010 der Film von Doze Niu. Die Zahl von 26,43 % der Bevölkerung über 65 Jahren Ende 2025.
 
-Alle diese Ereignisse geschah an einem einzigen Ort. Die Stelle von 1738 ist noch die Stelle von 2026.
+All diese Dinge ereigneten sich am selben Ort. Die Position von 1738 ist 2026 immer noch dieselbe Position.
 
-Was andere Menschen in Wanfang sehen — ein Urlaubsnachtmarkt, ein ehemals graues Viertel nach der Schließung der Prostituierten, ein Film von 2010 —, das ist nicht das, was die Menschen, die in Manka leben, erleben. Manka ist ein Viertel, das älter ist als die Stadt Taipeh, älter als die Stadt Taipeh, älter als die Republik China. Heute feiert es seinen 288. Geburtstag, und der erste Räucherstäbchenentzündung wird weiterhin angezündet.
+In den Augen anderer ist Wanhua ein Touristen-Nachtmarkt, ein Graubereich nach der Abschaffung der Prostitution, ein Film aus dem Jahr 2010. Aber das Manka, in dem die Manka-Menschen leben, ist ein Viertel, das älter ist als die Stadt – es existierte vor der Taipei-Präfektur, vor der Stadt Taipei, vor der Republik China, und heute, mit 288 Jahren, brennt das erste Räucherstäbchen noch immer.
 
 ---
 
 **Weiterführende Literatur**:
 
-- [Taipeh-Stadt](/de/geography/taipei-city) — Panorama der gesamten Beckenlandschaft bei 1738 Longshan-Tempel, 1885 Dadaocheng und 2004 Xinbeitou 101
-- [Taiwanische Altstadt-Kultur und Geschäftsviertel](/de/culture/taiwan-historic-streets-and-commercial-districts) — Historische Karte von mehr als 10 Altstraßen von der Qing-Dynastie bis zum japanischen Barock
-- [Taiwanische Religions- und Tempelkultur](/de/culture/taiwan-religion-and-temple-culture) — Glaubensstruktur der 15.000 Tempel, wo Wangye, Mazu und Buddha auf einem Dach zusammenleben
-- [Qing-Dynastie](/de/history/qing-dynasty-rule) — Taiwans Gesellschaft, Kategorisierung und Kampf zwisachen 1683 und 1895
-- [Sino-Französischer Krieg](/de/history/sino-french-war-in-taiwan) — Der französische Militärangriff auf Nord-Taiwan 1884–1885, die Freiwilligenbewegung am Longshan-Tempel in Manka, der große Sieg in Tamsui
-- [Dadaocheng](/de/geography/dadaocheng) — Die Handelsstadt, die die Menschen aus Xi'an nach dem Sieg in Dajia aus Manka fünf Kilometer entfernt gründeten — eine andere Zeitleiste, in die Manka auslief.
-- [Westend](/de/geography/ximending) — Das Geschwisterstück dieser historischen Altstadt aus Batch 1, das die Japaner 1896 in Manka westlich planten und als Unterhaltungsviertel nutzten — ein Kontrast zwischen Qing-Dynastie und japanischer Herrschaft
-- [Dalongdong](/de/geography/dalongdong) — Der erste Sitz der Menschen aus Xi'an, die nach dem Sieg in Dajia aus Manka fünf Kilometer entfernt flohen; der Tian Tan Miao wurde zur Verteidigungszentrale und später nach Dadaocheng verlegt
-- [Shilin](/de/geography/shilin) — Der Kampf zwischen Hokkien und Hakka 1859 ist ein anderes Schlachtfeld als der Kampf in Manka 1853 — zwei verschiedene Szenarien kultureller Konflikte im Norden Taiwans zur Qing-Zeit
+- [Manka Longshan-Tempel](/de/culture/mengjia-longshan-temple) — 1738 von Sanyi-Einwanderern erbauter Guanyin-Tempel, Kommandozentrum des Dingxia-Jiao-Pin, 2018 zum Nationaldenkmal erhoben
+- [Taipeh](/de/geography/taipei-city) — Panorama des gesamten Beckens in drei Zeiten: 1738 Longshan-Tempel, 1885 Dadaocheng, 2004 Xinyi 101
+- [Taiwans Altstadt-Kultur und Geschäftsstraßen](/de/culture/taiwan-historic-streets-and-commercial-districts) — Vom Qing-Hafen zum japanischen Barock, historische Karte von 10+ Altstraßen der ganzen Insel
+- [Taiwans Religion und Tempelkultur](/de/culture/taiwan-religion-and-temple-culture) — 15.000 Tempel auf der ganzen Insel, Glaubensstruktur, in der Wangye, Mazu, Buddhismus und Daoismus sich ein Dach teilen
+- [Qing-Zeit](/de/history/qing-dynasty-rule) — Taiwans Gesellschaft 1683–1895, klassifizierte Xiedou (bewaffnete Konflikte), Einwanderernetzwerke
+- [Sino-Französischer Krieg](/de/history/sino-french-war-in-taiwan) — 1884–1885 französischer Einfall in Nordtaiwan, Mobilisierung der Yijun im Manka Longshan-Tempel, großer Sieg von Danshui
+- [Dadaocheng](/de/geography/dadaocheng) — 1853 nach der Niederlage im Dingxia-Jiao-Pin flohen Tong’an-Leute aus Mankas Bazhuang und gründeten diesen Handelshafen, eine weitere Zeitlinie, die sich von Manka abzweigt
+- [Ximending](/de/geography/ximending) — Gleicher Batch-1-Historischer-Stadtbezirk-Geschwister, 1896 von Japanern westlich von Manka geplantes Vergnügungsviertel, bildet mit der Manka-Hauptstraße den Kontrast Qing-Herrschaft vs. japanische Kolonialzeit
+- [Dalongdong](/de/geography/dalongdong) — 1853 nach der Niederlage im Dingxia-Jiao-Pin erster Zufluchtsort, zu dem sich Tong’an-Leute aus Mankas Bazhuang zurückzogen, Baoan-Tempel wurde Verteidigungszentrum, später Verlegung nach Dadaocheng
+- [Shilin](/de/geography/shilin) — Der Zhang-Quan-Xiedou von 1859 und der Manka Dingxia-Jiao-Pin von 1853 sind zwei verschiedene Xiedou, sie bilden die Landschaft zweier ethnischer Gruppen-Xiedou im nordtaiwanesischen Qing-Gebiet
 
 ## Bildquellen
 

@@ -35,10 +35,10 @@ imageSource: 'https://www.flickr.com/photos/presidentialoffice/22472046408'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/馬英九.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:0c07b090d737b0e5'
-sourceBodyHash: 'sha256:e2df2e775fda5f60'
-translatedAt: '2026-09-27T00:57:32+08:00'
+sourceCommitSha: 'eade01461d'
+sourceContentHash: 'sha256:8ecc4e36b7e81b96'
+sourceBodyHash: 'sha256:fcd56ff9dd3b6429'
+translatedAt: '2026-12-15T21:51:14.245981+00:00'
 ---
 
 # Ma Ying-jeou: Harvard-Jurastudium ins Büro von Chiang Ching-kuo als Englischübersetzer – acht Jahre Präsident mit dem Image der „Sauberkeit“, hinterließ die Beziehungen über die Taiwanstraße, die Sonnenblumenbewegung und 22K
@@ -200,25 +200,23 @@ Diese Geschichte ist noch nicht zu Ende erzählt, und die taiwanesische Gesellsc
 
 ## Jene 80 Sekunden und jene 16 Sekunden, jener junge Mann, der 1981 nach Taipeh zurückkehrte
 
-Am 10. April 2024, im Osthallensaal der Großen Halle des Volkes in Peking, versprach er sich und sagte statt „chinesische Nation“ „Republik China“, korrigierte sich aber sofort. Sechzehn Jahre zuvor hatte er in seiner Antrittsrede als zwölfter Präsident geschrieben: „Ying-jeou ist fest davon überzeugt, dass der Schlüssel zur endgültigen Lösung der Frage zwischen beiden Seiten der Taiwanstraße nicht im Souveränitätsstreit liegt, sondern in der Lebensweise und den Grundwerten.“
+Am 10. April 2024 in der Osthalle der Großen Halle des Volkes in Peking sprach er versehentlich „Republik China“ statt „chinesische Nation“ und korrigierte sich sofort. Sechzehn Jahre zuvor hatte er in seiner Amtseinführungsrede als zwölfter Präsident geschrieben: „Ying-jiu ist fest davon überzeugt, dass der Schlüssel zur endgültigen Lösung der Fragen zwischen beiden Seiten der Taiwanstraße nicht im Souveränitätsstreit liegt, sondern in der Lebensweise und den Kernwerten.“
 
-Am 22. Mai 2026 hob er in einem Video die Hand vor der Kamera und sagte: „Anwalt, damit ist doch bewiesen, dass ich nicht dement bin, oder?“ Jener 31-jährige junge Mann, der 1981 mit einem SJD-Abschluss im Seerecht von Harvard nach Taipeh zurückkehrte und auf Empfehlung von Chien Fu ins Präsidialamt kam, um dort Englischübersetzer zu werden, ist von diesem Kameramoment inzwischen fünfundvierzig Jahre entfernt.
+Am 22. Mai 2026 hob er in einem Video die Hand zur Kamera und sagte: „Anwalt, beweist das nicht, dass ich nicht dement bin?“ Jener 31-jährige junge Mann, der 1981 mit einem SJD-Abschluss in Seerecht von Harvard nach Taipeh zurückkehrte und auf Empfehlung von Chien Fu als Englischübersetzer ins Präsidentenamt eintrat, war von jener Kamera nun fünfundvierzig Jahre entfernt.
 
-Der Händedruck im Shangri-La-Hotel in Singapur, jene 80 Sekunden, dauerte 1 Minute 20 Sekunden. Jener in der Großen Halle des Volkes in Peking dauerte 16 Sekunden. Ein und derselbe Mensch, zwei historische Momente – die taiwanesische Gesellschaft erinnert sich bis heute auf unterschiedliche Weise an ihn.
+Die 80 Sekunden in Singapur, die 16 Sekunden in Peking – ein und dieselbe Person, zwei historische Momente, und die taiwanesische Gesellschaft erinnert sich bis heute auf unterschiedliche Weise an ihn.
 
 🧬
 
 ---
 
-**Weiterführende Lektüre**:
+**Weiterführende Literatur**:
 
-- [Die Sonnenblumenbewegung](/de/society/sunflower-movement) — Die Besetzung des Plenarsaals vom 18. März bis 10. April 2014: wie aus einer Protestbewegung gegen das Dienstleistungshandelsabkommen ein Reiferitus der taiwanesischen Zivilgesellschaft wurde
-- [Tsai Ing-wen](/de/people/tsai-ing-wen) — seine Nachfolgerin im Amt, Gegnerin in der ECFA-Debatte 2010, Integrationsfigur des Oppositionslagers nach der Sonnenblumenbewegung
-- [Chen Shui-bian](/de/people/chen-shui-bian-controversial-president) — sein Gegner im Bürgermeisterwahlkampf von Taipeh 1998, Anführer des Regierungswechsels von 2000
-- [Ma-Ying-jeou-Meme](/de/society/ma-ying-jeou-meme) — Hirschgeweih, Bento-Boxen, die Fertighäuser der „Provence“, der „Todesgriff“: wie 19 Internet-Memes zur anderen Seite seines öffentlichen Images wurden
-- [Die Taiwankrisen und die Entwicklung der Beziehungen über die Taiwanstraße](/de/history/taiwan-strait-crises-and-cross-strait-relations) — die Stellung des Ma-Xi-Treffens und des ECFA im langen Bogen der Beziehungen über die Taiwanstraße
-
----
+- [Sonnenblumen-Bewegung](/de/society/sunflower-movement) — die Parlamentsbesetzung vom 18. März bis 10. April 2014, wie sie sich vom Protest gegen das Dienstleistungsabkommen zur Volljährigkeitsfeier der taiwanesischen Zivilgesellschaft wandelte
+- [Tsai Ing-wen](/de/people/tsai-ing-wen) — die nachfolgende Amtsinhaberin, Gegnerin in der ECFA-Debatte 2010, Integratorin des Oppositionslagers nach der Sonnenblumen-Bewegung
+- [Chen Shui-bian](/de/people/chen-shui-bian-controversial-president) — Gegner im Wahlkampf um das Amt des Bürgermeisters von Taipeh 1998, Anführer des ersten Parteiwechsels 2000
+- [Ma-Ying-jeou-Memes](/de/society/ma-ying-jeou-meme) — Hirschgeweih, Lunchbox, Haus in der Provence, „Todesgriff“ – wie 19 Internet-Memes zu einem zweiten Gesicht seines öffentlichen Images wurden
+- [Taiwanstraßen-Krise und Entwicklung der Beziehungen zwischen beiden Seiten der Taiwanstraße](/de/history/taiwan-strait-crises-and-cross-strait-relations) — die Position des Ma-Xi-Treffens und des ECFA im langen Bogen der Beziehungen in der Taiwanstraße
 
 ## Bildquellen
 

@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T06:39:03+08:00",
-    "zhCommitHead": "2ffb5b3524",
+    "lastUpdated": "2026-12-16T07:00:00+08:00",
+    "zhCommitHead": "6e29757516",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1280,
+        "fresh": 1281,
         "stale": 7,
         "metadata_stale": 7,
-        "missing": 17,
+        "missing": 16,
         "orphan": 0
       },
       "vi": {
@@ -84,8 +84,8 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1261,
-        "stale": 23,
+        "fresh": 1262,
+        "stale": 22,
         "metadata_stale": 9,
         "missing": 18,
         "orphan": 0
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1277,
-        "stale": 7,
+        "fresh": 1278,
+        "stale": 6,
         "metadata_stale": 3,
         "missing": 24,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1227,
-        "stale": 31,
+        "fresh": 1228,
+        "stale": 30,
         "metadata_stale": 37,
         "missing": 16,
         "orphan": 0
@@ -141696,12 +141696,12 @@
           "sourceCommitSha": "22286539e8",
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
-          "translatedAt": "2026-12-13T09:10:01+08:00",
+          "translatedAt": "2026-12-16T02:45:48+08:00",
           "translationLastCommit": "e185e353",
           "translationLastModified": "2026-12-13T19:58:00+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 14132,
+          "bytes": 13465,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -151356,8 +151356,8 @@
           "sourceContentHash": "sha256:fe4a27768208a776",
           "sourceBodyHash": "sha256:27acf02a18588fce",
           "translatedAt": "2026-12-16T02:46:10+08:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "8318fa7f",
+          "translationLastModified": "2026-12-16T06:39:03+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 26970,
@@ -225981,20 +225981,18 @@
         "hi": {
           "path": "hi/Geography/bangka.md",
           "translatedFrom": "Geography/艋舺.md",
-          "sourceCommitSha": "8be271e4eb",
-          "sourceContentHash": "sha256:2be6a02448305e7a",
-          "sourceBodyHash": "sha256:da886e84510f3d63",
-          "translatedAt": "2026-12-05T08:48:02.046208+00:00",
+          "sourceCommitSha": "b5cb5e54b8",
+          "sourceContentHash": "sha256:e6cbdffe24ae0904",
+          "sourceBodyHash": "sha256:c187ece7217d6f0a",
+          "translatedAt": "2026-12-15T22:47:59.550386+00:00",
           "translationLastCommit": "fdf2c33e",
           "translationLastModified": "2026-12-05T18:18:49+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 122491,
+          "bytes": 124191,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Geography/bangka.md",
@@ -227029,20 +227027,18 @@
         "ru": {
           "path": "ru/Geography/ximending.md",
           "translatedFrom": "Geography/西門町.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:527d6f6d267c802a",
-          "sourceBodyHash": "sha256:08db5a34a2ebbaab",
-          "translatedAt": "2026-08-06T00:45:51.066931+00:00",
+          "sourceCommitSha": "dee2cd3140",
+          "sourceContentHash": "sha256:bb1bacc3d21bf1e0",
+          "sourceBodyHash": "sha256:912be9845ed0e293",
+          "translatedAt": "2026-12-15T22:48:25.574209+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 94304,
+          "bytes": 102904,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Geography/ximending.md",
@@ -235936,20 +235932,18 @@
         "de": {
           "path": "de/Culture/taiwan-religion-and-temple-culture.md",
           "translatedFrom": "Culture/台灣宗教與寺廟文化.md",
-          "sourceCommitSha": "a427382725",
-          "sourceContentHash": "sha256:c32769188e20a14b",
-          "sourceBodyHash": "sha256:a513b963227b885c",
-          "translatedAt": "2026-12-12T20:20:31.286177+00:00",
+          "sourceCommitSha": "51ca34811c",
+          "sourceContentHash": "sha256:01c4f0dc3dfa933b",
+          "sourceBodyHash": "sha256:c1ede9465642c15f",
+          "translatedAt": "2026-12-15T22:33:38.637366+00:00",
           "translationLastCommit": "2049899e",
           "translationLastModified": "2026-12-13T04:35:02+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 47819,
+          "bytes": 51877,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -242060,7 +242054,20 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Culture/ancestral-spirits.md",
+          "translatedFrom": "Culture/祖靈.md",
+          "sourceCommitSha": "2458b9d641",
+          "sourceContentHash": "sha256:8393cb8a0e436635",
+          "sourceBodyHash": "sha256:0f05546e222be139",
+          "translatedAt": "2026-12-16T02:45:58+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 41555,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/ancestral-spirits.md",
