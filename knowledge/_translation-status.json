@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T21:18:38+08:00",
-    "zhCommitHead": "916d12271b",
+    "lastUpdated": "2026-12-15T21:36:41+08:00",
+    "zhCommitHead": "6a9c5f81ed",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1264,
+        "fresh": 1265,
         "stale": 11,
         "metadata_stale": 5,
-        "missing": 31,
+        "missing": 30,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1220,
+        "fresh": 1221,
         "stale": 36,
         "metadata_stale": 37,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       }
     },
@@ -192366,8 +192366,8 @@
           "sourceContentHash": "sha256:0367d27af918e31f",
           "sourceBodyHash": "sha256:064b95417ccd7113",
           "translatedAt": "2026-12-15T08:55:55+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6a9c5f81",
+          "translationLastModified": "2026-12-15T21:18:38+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 34920,
@@ -207535,7 +207535,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/battle-of-mattau.md",
+          "translatedFrom": "History/麻豆社戰役.md",
+          "sourceCommitSha": "c5cd240f6b",
+          "sourceContentHash": "sha256:0a43db932f959516",
+          "sourceBodyHash": "sha256:d7f50d9942c67418",
+          "translatedAt": "2026-12-15T08:55:55+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 36542,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -208167,8 +208180,8 @@
           "sourceContentHash": "sha256:b9e17fe874686bde",
           "sourceBodyHash": "sha256:87ed93c4613562e0",
           "translatedAt": "2026-12-15T08:55:55+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6a9c5f81",
+          "translationLastModified": "2026-12-15T21:18:38+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 36338,
@@ -255757,7 +255770,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Culture/taiwanese-identity.md",
+          "translatedFrom": "Culture/臺灣認同.md",
+          "sourceCommitSha": "d8a9188620",
+          "sourceContentHash": "sha256:037bcb95b5f3afea",
+          "sourceBodyHash": "sha256:60c80b98cc2e9145",
+          "translatedAt": "2026-12-15T08:55:49+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 60584,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Culture/taiwanese-identity.md",
