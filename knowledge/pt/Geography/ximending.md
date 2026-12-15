@@ -36,10 +36,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E9%96%80%E7%B4%8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/西門町.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:527d6f6d267c802a'
-sourceBodyHash: 'sha256:08db5a34a2ebbaab'
-translatedAt: '2026-08-01T23:08:39+08:00'
+sourceCommitSha: 'dee2cd3140'
+sourceContentHash: 'sha256:bb1bacc3d21bf1e0'
+sourceBodyHash: 'sha256:912be9845ed0e293'
+translatedAt: '2026-12-15T20:35:41.195050+00:00'
 ---
 
 # Ximending: a rua de entretenimento que os japoneses construíram em 1896, 130 anos depois ainda é a rua mais jovem de Taipé
@@ -155,42 +155,42 @@ Finais dos anos 1990 cultura de rua americana começou fincar raízes no Ximendi
 
 Anos 2010 depois prefeitura de Taipé ativamente reforçou posicionamento subcultura — 2013 em diante faz "Festival Ximending Cosplay Batalha Final Ximending" todo setembro[^31], Red House 2007 em diante fim de semana feira criativa, 2016 Edifício em Cruz 16 Ateliês virou department store de design de vida[^14]. Anos 2020 depois fluxo turístico do Ximending principalmente Coreia, Japão, Hong Kong, chineses no exterior — 2024 mês único 2,21 milhões, ano até agosto acumulado 20,21 milhões, duas vezes mais que Taipé 101[^5]. Ranking de nacionalidades do Carrefour loja Guilin coreanos esmagadora vitória, eles no Ximending comem, compram cosméticos, fotografam, compram streetwear, coexistem com a zona pedonal dos jovens locais[^32].
 
-## 130 anos na mesma rua dos jovens
+## Jovens na mesma rua ao longo de 130 anos
 
-![Noite de Natal na zona pedonal de Ximending, multidão atravessando sob letreiros de néon e luzes decorativas, é a apresentação contemporânea de 2026 da mesma rua](/article-images/geography/ximending-christmas-lights-2022.webp)
-_Noite de Natal de 2022 na zona pedonal de Ximending. Foto: 迷惘的人生 (KUO TUNG YU), 2022-12-14. [Licença via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_lights_at_Ximending_20221214.jpg) (CC BY-SA 2.0)._
+![A zona pedonal de Ximending em uma noite de Natal, com multidões atravessando sob letreiros de neon e decorações luminosas, é a representação contemporânea da mesma rua em 2026](/article-images/geography/ximending-christmas-lights-2022.webp)
+_A zona pedonal de Ximending em uma noite de Natal, dezembro de 2022. Photo: 迷惘的人生 (KUO TUNG YU), 14-12-2022. [License via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_lights_at_Ximending_20221214.jpg) (CC BY-SA 2.0)._
 
-18 de outubro de 1908, primeiro dia de abertura do Mercado do Portão Oeste. Um jovem minnan local de 18 anos acompanha os pais entra pela porta do salão octogonal desenhado por Kondo Juro, vê comerciantes japoneses vendendo temperos que ele nunca viu. Ele não sabe que este prédio de tijolo vermelho vai ficar aqui 100 anos.
+Em 18 de outubro de 1908, no primeiro dia de funcionamento do Mercado de Ximen. Um jovem local de origem Minnan, de 18 anos, seguiu seus pais para dentro da entrada do Salão Octogonal projetado por Kondo Juro e viu comerciantes japoneses vendendo temperos que ele nunca tinha visto antes. Ele não sabia que aquele edifício de tijolos vermelhos permaneceria ali por 100 anos.
 
-Verão de 1972, Lin Qingxia de 17 anos no Ximending com colegas buscar calças boca de sino sob medida, interceptada por um caçador de talentos chamado Yang Qi — aquela tarde não levou as calças, mas levou teste de _The Outside Window_, 24 agosto 1973 filme estreou, virou sinônimo de filmes de Qiong Yao[^33].
+Em algum verão de 1972, Brigitte Lin, aos 17 anos, estava em Ximending com colegas para buscar calças boca de sino encomendadas, quando foi abordada por um caça-talentos chamado Yang Qi — naquela tarde ela não conseguiu as calças, mas conseguiu um teste para 《窗外》; o filme estreou em 24 de agosto de 1973, e ela se tornou o símbolo dos filmes de Qiong Yao[^33].
 
-Final de tarde de 1985, grupo de estudantes usa combo de 100 NT$ entra escondido na cabine pequena do U2, assiste um filme de nova vaga francesa que pais nunca levariam. Mundo no filme totalmente diferente da Taiwan da lei marcial, mas aquela porta que pode fechar fez eles acreditarem, o mundo tem outras possibilidades[^27].
+Em algum momento após a aula em 1985, um grupo de estudantes do ensino médio entrou escondido em uma pequena sala privativa do U2 usando um passe de NT$100 para assistir a um filme da Nouvelle Vague francesa que seus pais jamais permitiriam que vissem. O mundo no filme era completamente diferente da Taiwan sob lei marcial, mas aquela porta que podia ser fechada os fez acreditar que o mundo possuía outras possibilidades[^27].
 
-24 dezembro 1999, dia da abertura da linha Bannan do metrô, jovens saindo da estação Ximending pisam na zona pedonal delimitada há menos de três meses, descobrem que a ferrovia da rua Zhonghua já sumiu — virou avenida arborizada. Eles não lembram como era o Zhonghua Shopping Mall, mas veem uma rua sem carro, onde podem ficar parados no meio da pista à vontade[^4][^29].
+Em 24 de dezembro de 1999, no dia da inauguração da linha Banan do metrô, os jovens que saíam da estação Ximen pisaram na zona pedonal recém-estabelecida há menos de três meses e descobriram que a ferrovia na Rua Zhonghua havia desaparecido — tornando-se uma avenida arborizada. Eles não se lembravam de como era o Zhonghua Shopping Mall, mas viram uma rua sem carros, onde podiam simplesmente ficar parados no meio do caminho[^4][^29].
 
-Tarde de sábado de 2024, uma garota de 18 anos na praça sul do Ximending Red House sob a parede de tijolo vermelho ajeita sua saia rodada Lolita. Ela não sabe que o prédio de tijolo ao lado 130 anos atrás era mercado que japoneses construíram para imitar Asakusa de Tóquio, não sabe que do outro lado 1,1 km da rua Zhonghua 30 anos atrás era shopping Zhonghua de oito blocos, não sabe que o chão que pisa 50 anos atrás era rua do cinema, 20 anos atrás era local de rave.
+Em uma tarde de sábado de 2024, uma jovem de 18 anos arruma sua saia rodada Lolita sob a parede de tijolos vermelhos da praça sul do Ximending Red House. Ela não sabe que aquele edifício de tijolos vermelhos ao seu lado foi construído por japoneses há 130 anos como um mercado para imitar o Asakusa de Tóquio; ela não sabe que a Rua Zhonghua, a 1,1 km de distância em frente, era composta pelos oito edifícios do Zhonghua Shopping Mall há 30 anos; e ela também não sabe que o chão onde pisa foi uma rua de cinema há 50 anos e um local de festas de música eletrônica há 20 anos.
 
-Ela só sabe — aqui é Ximending. Fim de semana ela e amigas vêm aqui fotografar.
+Ela só sabe que — este lugar é Ximen. Nos fins de semana, ela vem aqui com os amigos para tirar fotos.
 
-> **✦** "O nome Ximending vem do período colonial japonês 1922 estabelecimento de Taipé nova divisão administrativa — Ximending"[^9]. Um nome de bairro que o Império Japonês fixou em 1922, em 2026 continua sendo o sinônimo de lugar mais familiar para todos os jovens de 18 anos de Taipé. Japoneses partiram há 80 anos, mas os três caracteres Ximending não partiram.
+> **✦** 「O nome Ximending provém do distrito administrativo criado em 1922, quando a Cidade de Taipé foi estabelecida durante o período de ocupação japonesa」[^9]. Um nome de bairro definido pelo Império do Japão em 1922 continua, em 2026, sendo o termo mais familiar para todos os jovens de 18 anos em Taipé. Os japoneses partiram há 80 anos, mas as palavras "Ximending" permaneceram.
 
-A contradição central do Ximending é esta: aquele terreno de entretenimento que o Império Japonês em 1896 planejou para os seus, 100 anos depois virou o mais insubstituível espaço de subcultura dos jovens locais de Taiwan. A receita material originalmente de "domínio de consumo do outro" — becos densos, limiar baixo, sem julgamento de classe, acessível a pé, perto de hub de transporte — deu inesperadamente refúgio à subcultura taiwanesa pós-anos 1990 (Cosplay, hip-hop, skate, tatuagem, LGBTQ+, streetwear).
+A contradição central de Ximending é esta: este espaço de entretenimento planejado pelo Império do Japão em 1896 para seus próprios cidadãos tornou-se, 100 anos depois, o espaço de subcultura insubstituível para os jovens locais de Taiwan. A fórmula material original — ruelas densas, baixa barreira de entrada, ausência de julgamento de classe, acessibilidade a pé e proximidade com centros de transporte — permitiu inesperadamente que as subculturas de Taiwan após a década de 1990 (Cosplay, Hip Hop, Skate, Tatuagem, LGBTQ+, marcas de streetwear) encontrassem um lar aqui.
 
-Plano Xinyi é zona de adultos planejada pelo capital nos anos 2000, distrito Leste é zona de classe média fluída pelo boutique nos anos 1990, Dadaocheng é bairro histórico sustentado por comércio de chá nos anos 1860. Só Ximending — é aquele "terreno de entretenimento jovem" que japoneses deixaram em 1896, 130 anos não apaga este DNA. Trocar cinco gerações de jovens não apaga.
+O distrito de Xinyi é uma zona para adultos planejada pelo capital nos anos 2000; o Distrito Leste é uma zona de classe média impulsionada pelo fluxo de artigos de luxo nos anos 1990; e Dadaocheng é um bairro histórico sustentado pelo comércio de chá na década de 1860. Apenas Ximending — como a "zona de entretenimento jovem" deixada pelos japoneses em 1896 — não consegue mudar esse DNA após 130 anos. Nem mesmo cinco gerações de jovens mudariam isso.
 
-Se da próxima vez você passar pelo salão octogonal do Ximending Red House, pare 30 segundos olhe aquele prédio de tijolo vermelho. Debaixo dos seus pés esta terra 130 anos atrás era mercado que japoneses construíram para os seus, hoje garota taiwanesa de 18 anos fotografa Cosplay aqui. Mesmo pedaço de céu, 130 anos não trocou.
+Se você passar pelo Salão Octogonal do Ximending Red House da próxima vez, pare por 30 segundos e observe aquele edifício de tijolos vermelhos. O chão sob seus pés era um mercado construído pelos japoneses para seu próprio povo há 130 anos; hoje, uma jovem taiwanesa de 18 anos faz Cosplay aqui. Sob o mesmo céu, que não mudou em 130 anos.
 
-**Leitura complementar**:
+**Leituras complementares**:
 
-- [Sala de fumadores de Taipé: na cidade sem fumo, aquela caixa de vidro que respira](/pt/society/taipei-smoking-room) — primeira sala de fumadores ao ar livre com pressão negativa de Taiwan, fica bem na saída do metrô Ximending
+- [Salas de fumantes em Taipé: Em uma cidade sem fumo, aquela caixa de vidro que respira](/pt/society/taipei-smoking-room) — A primeira sala de fumantes com pressão negativa ao ar livre de Taiwan, localizada na rua junto à saída do metrô Ximending.
 
-- [Taipé: três tempos numa cidade, 1738 Longshan Temple olhando 2004 101](/pt/geography/taipei-city) — posição do Ximending nos 12 distritos, junto com Mengjia, Dadaocheng, Xinyi três linhas do tempo paralelas
-- [Cultura ACG de Taiwan](/pt/culture/taiwan-anime-culture) — por que Cosplay fixo fins de semana junta em frente ao Red House, relação com origem do Festival de Anime 1999
-- [Arte de rua e cultura graffiti de Taiwan](/pt/culture/taiwan-street-art-and-graffiti-culture) — graffiti da parede azul do parque temático de cinema de Ximending e linhagem da cultura de rua taiwanesa pós-fim da lei marcial
-- [Cultura de ruas antigas e distritos comerciais de Taiwan](/pt/culture/taiwan-historic-streets-and-commercial-districts) — Ximending como distrito de entretenimento planejado colonial, diferença estrutural com ruas antigas Qing (Lukang, Mengjia, Dadaocheng)
-- [Mengjia](/pt/geography/bangka) — sibling mesmo lote 1 bairro histórico, quando japoneses 1896 planejaram Ximending, ao lado Mengjia era porto mais agitado de norte de Taiwan na era Qing
-- [Dadaocheng](/pt/geography/dadaocheng) — sibling mesmo lote 1 bairro histórico, 1853 após conflito Top-Down Post nova rua comercial de chá, com distrito de entretenimento colonial de Ximending são dois "momentos de formação de rua"
-- [Boulevard Zhongshan Norte](/pt/geography/zhongshan-north-road-tiaotong) — 1898 colonial "Estrada do Enviado Imperial" em direção ao Santuário de Taiwan em Yuanshan, avenida arborizada, mesmo período planejamento colonial que Ximending mas experimento urbano completamente diferente
+- [Cidade de Taipé: Três tempos em uma cidade, o Templo Longshan de 1738 observando o Taipei 101 de 2004](/pt/geography/taipei-city) — A posição de Ximending entre os 12 distritos, alinhada com as três linhas temporais de Manka, Dadaocheng e Xinyi.
+- [Cultura de Anime e Mangá em Taiwan](/pt/culture/taiwan-anime-culture) — Por que o Cosplay se reúne fixamente em frente ao Ximending Red House nos fins de semana, e sua relação com a origem do Anime Festival em 1999.
+- [Arte de rua e cultura de graffiti em Taiwan](/pt/culture/taiwan-street-art-and-graffiti-culture) — Onde é permitido pintar spray na rua e o que acontece se pintar no lugar errado.
+- [Cultura de ruas antigas e distritos comerciais de Taiwan](/pt/culture/taiwan-historic-streets-and-commercial-districts) — Ximending como uma zona de entretenimento planejada durante a ocupação japonesa, em contraste estrutural com as ruas antigas do período Qing (Lukang, Manka, Dadaocheng).
+- [Manka](/pt/geography/bangka) — Um "irmão" dos bairros históricos do lote 1; quando os japoneses planejaram Ximending em 1896, a vizinha Manka era o porto mais movimentado do norte de Taiwan sob o domínio Qing.
+- [Dadaocheng](/pt/geography/dadaocheng) — Um "irmão" dos bairros históricos do lote 1; uma rua comercial de chá emergente após 1853, que possui um "momento de formação urbana" diferente da zona de entretenimento japonesa de Ximending.
+- [Zhongshan North Road Tiaotong](/pt/geography/zhongshan-north-road-tiaotong) — A "Rua Imperial" de 1898, uma avenida arborizada em direção ao Santuário de Taiwan em Yuanshan; um experimento urbano contemporâneo a Ximending, mas com um planejamento japonês completamente diferente.
 
 ## Fontes das imagens
 

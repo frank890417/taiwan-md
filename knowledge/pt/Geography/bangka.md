@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: '8be271e4eb'
-sourceContentHash: 'sha256:2be6a02448305e7a'
-sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-12-06T00:37:52.378563+00:00'
+sourceCommitSha: 'b5cb5e54b8'
+sourceContentHash: 'sha256:e6cbdffe24ae0904'
+sourceBodyHash: 'sha256:c187ece7217d6f0a'
+translatedAt: '2026-12-15T21:06:05.365846+00:00'
 ---
 
 # Wanhua: O lugar mais movimentado de Taipé durante o período Qing, agora é o distrito com a população mais velha de Taipé
@@ -213,35 +213,36 @@ Moradores de rua, fiéis do templo e idosos que jogam xadrez na praça compartil
 
 > **📝 Nota do Curador:** A narrativa da "marginalização" em Wanhua é um espelho que reflete onde os outros distritos de Taipé jogam fora o que não querem. Recursos de bem-estar social, realocação de moradores de rua, cafés deixados após a prostituição, população idosa e famílias de baixa renda — todos são temas da cidade de Taipé, mas fisicamente estão concentrados em Wanhua. Quando 60% dos moradores de rua do Parque Mongah rejeitam abrigos públicos, eles estão dizendo: "**as formas de ajuda existentes não me servem**". Esta praça em frente ao templo, datada de 1738, transcendeu o próprio pátio há muito tempo; ela é o espaço mais honesto da estrutura de bem-estar social da cidade de Taipé.
 
-## Às seis da manhã, ele de 1738 até 2026
+## Às seis da manhã, ele reza desde 1738 até 2026
 
 De volta ao Templo Longshan às seis da manhã.
 
-O idoso que acendeu o primeiro incenso entrou no Salão das Três Águas, cruzou o limiar e rezou para a Bodhisatva Avalokiteshvara. Esta é a mesma estátua que foi transferida de Longshan Temple em Anhai, Jinjiang, em 1738. Em 31 de maio de 1945, os bombardeios americanos destruíram todo o salão principal, mas "a imagem da Bodhisatva Avalokiteshvara venerada não sofreu danos" — a mesma estátua. Designado um monumento antigo de nível dois pelo Ministério do Interior em 1985 e elevado a monumento nacional em 2018 pelo Ministério da Cultura, o templo passou por inúmeros planos de restauração, mas a estátua central nunca foi trocada.
+O idoso que acende o primeiro incenso entra no Salão Sanchuan, atravessa o limiar e, primeiro, saúda a Guanyin (Bodhisattva Avalokitesvara). Esta é a mesma estátua de Guanyin trazida do Templo Longshan em Anhai, Jinjiang, em 1738. Em 31 de maio de 1945, o bombardeio das forças americanas destruiu todo o salão principal, mas "**a imagem principal da divindade cultuada, Guanyin, não sofreu danos**" — é a mesma estátua. Em 1985, o Ministério do Interior classificou-o como monumento de segundo nível e, em 2018, o Ministério da Cultura elevou-o à categoria de Monumento Nacional; o templo passou por diversos planos de restauração ao longo dos anos, mas a imagem divina no centro nunca foi trocada.
 
-Após rezar, o idoso saiu, desviou da Cachoeira Jingxin e caminhou para a Rua Guangzhou do lado de fora do pátio do templo. Algumas horas depois, turistas de todo o mundo chegariam, preparando o primeiro _yúgēng_ (sopa de lula) do dia no local vizinho; os arcos de tijolos vermelhos de Baopiliang seriam usados como cenário para filmes e fotos de casamento.
+Após terminar suas preces, o idoso sai, contorna a Cascata Jingxin e caminha até a Rua Guangzhou, do lado de fora da praça do templo. Em poucas horas, turistas de todo o mundo inundarão o local; ao lado, a loja Liangxihao servirá a primeira panela de sopa de lula do dia, e as arcadas de tijolos vermelhos de Bopiliao servirão de cenário para filmes e ensaios de casamento.
 
-Mas às seis da manhã, isso ainda não havia acontecido.
+Mas às seis da manhã, ainda não chegou a esse ponto.
 
-Naquele mês de maio do calendário lunar de 1738, 288 anos antes, quando o primeiro grupo de pessoas das Três Cidades construiu o templo, alguém também acendeu incenso neste local[^4]. No dia em que as pessoas de Tong'an saíram desta rua carregando o Senhor da Cidade de Xihai em 1853, elas não imaginavam que construiriam um novo templo a três quilômetros dali, nem que Taipé se dividiria em duas cidades mais de cem anos depois — uma seria Wanhua, onde permaneceram, e a outra, Dadaocheng[^15]. Em 1884, durante a Guerra Sino-Francesa, este templo serviu como quartel-general das forças leais; ele recebeu a placa "Sombra Benevolente" do Imperador Guangxu[^4]. A Bodhisatva Avalokiteshvara sentada em um estrado entre os escombros em 1945. O nome "Distrito Wanhua" substituiu oficialmente "Distrito Longshan" em 1990. O filme de Niuchangze em 2010. A estatística de 26,43% da população com mais de 65 anos no final de 2025.
+Há 288 anos, em maio do calendário lunar de 1738, no dia em que o primeiro grupo de imigrantes de Sanyi terminou de construir o templo, também havia alguém acendendo incenso neste exato lugar[^4]. Em 1853, no dia em que os habitantes de Tong'an saíram por esta rua carregando a divindade Xiahai Chenghuang, eles não imaginavam que construiriam um novo templo em Dadaocheng, a três quilômetros dali; muito menos imaginavam que, mais de 100 anos depois, Taipé seria dividida em duas cidades — uma era Wanhua, que eles deixaram para trás, e a outra era Dadaocheng, onde se estabeleceram[^15]. Em 1884, durante a Guerra Sino-Francesa, este templo tornou-se o quartel-general das forças voluntárias, "**recebendo do Imperador Guangxu a placa honorária 『Cihui Yuanyin』 (Luz Benevolente e Proteção Distante)**" [^4]. A Guanyin sentada sobre o lótus em meio aos escombros de 1945. O nome "Distrito de Wanhua" substituindo oficialmente os nomes "Distrito de Longshan" e "Distrito de Shuangyuan" em 1990. O filme de Niu Cheng-ze em 2010. A estatística de que, ao final de 2025, a população com mais de 65 anos atingirá 26,43%.
 
-Todas essas coisas aconteceram no mesmo lugar. O local de 1738 é o mesmo local em 2026.
+Todos esses eventos ocorreram no mesmo local. Na posição de 1738, o lugar continua sendo o mesmo em 2026.
 
-Para os outros, Wanhua é um mercado noturno turístico, uma área cinzenta após o fechamento das prostitutas e um filme de 2010. Mas o povo de Mongah vive um Mongah que é mais antigo que a cidade — ele antecede a Prefeitura de Taipé, precede a Cidade de Taipé e a República da China; hoje, com 288 anos, o primeiro incenso ainda está sendo queimado.
+Para outros, Wanhua é um mercado noturno turístico, uma zona cinzenta após o fim da prostituição ou um filme de 2010. Mas para os moradores de Monga, Monga é um bairro mais antigo que a própria cidade — ele existia antes do Governo de Taipé, antes da Cidade de Taipé e antes da República da China (Taiwan). Hoje, com 288 anos, o primeiro incenso ainda está sendo queimado.
 
 ---
 
-**Leitura Complementar**:
+**Leitura Adicional**:
 
-- [Cidade de Taipé](/pt/geography/taipei-city) — Panorama completo do bacia de 1738 Templo Longshan, 1885 Dadaocheng e 2004 Xinyi 101
-- [Cultura das Ruas Antigas e Bairros Comerciais de Taiwan](/pt/culture/taiwan-historic-streets-and-commercial-districts) — Mapa histórico das mais de 10 ruas antigas em toda Taiwan, da era Qing ao Barroco japonês
-- [Religião e Cultura dos Templos de Taiwan](/pt/culture/taiwan-religion-and-temple-culture) — Estrutura de crença onde os três cultos (Wangye, Mazu e Budismo) compartilham telhados em 15.000 templos na ilha
-- [Período Qing](/pt/history/qing-dynasty-rule) — Sociedade, conflitos armados e redes de imigração em Taiwan entre 1683 e 1895
-- [Guerra Sino-Francesa](/pt/history/sino-french-war-in-taiwan) — Invasão do norte de Taiwan pelo exército francês em 1884-1885; mobilização das forças leais de Mongah Longshan; Grande Vitória de Tamsui
-- [Dadaocheng](/pt/geography/dadaocheng) — Um porto comercial estabelecido pelas pessoas de Tong'an que fugiram de Ba Jia Zhuang, Mongah, após a derrota na guerra do norte e sul em 1853, representando outra linha temporal separada de Mongah
-- [Ximen Town](/pt/geography/ximending) — Irmão histórico da mesma leva; uma área de entretenimento planejada pelos japoneses ao oeste de Mongah em 1896, formando um contraste entre o domínio Qing e o japonês com a rua original de Mongah
-- [Dalongtong](/pt/geography/dalongdong) — O primeiro local onde as pessoas de Tong'an que fugiram da guerra do norte e sul em 1853 se refugiaram de Ba Jia Zhuang, Mongah; o Templo Bao'an tornou-se um centro defensivo antes de serem realocados para Dadaocheng
-- [Shilin](/pt/geography/shilin) — Os conflitos armados de Zhang e Quan em 1859 e a guerra do norte e sul de Mongah em 1853 são dois cenários de conflito armado diferentes entre grupos étnicos no norte de Taiwan sob domínio Qing
+- [Templo Longshan em Monga](/pt/culture/mengjia-longshan-temple) — Templo de Guanyin construído por imigrantes de Sanyi em 1738, centro de comando da Batalha de Dingxiaojiao, elevado a Monumento Nacional em 2018.
+- [Cidade de Taipé](/pt/geography/taipei-city) — Uma visão panorâmica da bacia inteira abrangendo três tempos: o Templo Longshan em 1738, Dadaocheng em 1885 e o Taipei 101 em Xinyi em 2004.
+- [Cultura de Ruas Antigas e Bairros Comerciais de Taiwan](/pt/culture/taiwan-historic-streets-and-commercial-districts) — De portos da Dinastia Qing ao estilo Barroco do período colonial japonês, um mapa histórico de mais de 10 ruas antigas em Taiwan.
+- [Religião e Cultura de Templos em Taiwan](/pt/culture/taiwan-religion-and-temple-culture) — A estrutura de fé de 15.000 templos na ilha, onde as tradições de Reis, Mazu, Budismo e Taoísmo compartilham o mesmo teto.
+- [Período Qing](/pt/history/qing-dynasty-rule) — A sociedade de Taiwan entre 1683 e 1895, os conflitos entre clãs (械鬥) e as redes de imigração.
+- [Guerra Sino-Francesa](/pt/history/sino-french-war-in-taiwan) — A invasão das forças francesas ao norte de Taiwan em 1884-1885, a mobilização das forças voluntárias no Templo Longshan em Monga e a Vitória de Tamsui.
+- [Dadaocheng](/pt/geography/dadaocheng) — O porto comercial fundado por habitantes de Tong'an que fugiram de Bajia, em Monga, após a derrota na Batalha de Dingxiaojiao em 1853; é uma linha temporal paralela que se ramificou de Monga.
+- [Ximending](/pt/geography/ximending) — Um bairro irmão histórico da mesma época; área de entretenimento planejada pelos japoneses em 1896 ao oeste de Monga, criando um contraste entre o período de administração Qing e o período colonial japonês em relação à Monga original.
+- [Dalongdong](/pt/geography/dalongdong) — O primeiro local de assentamento para os habitantes de Tong'an que recuaram de Bajia, em Monga, após a derrota na Batalha de Dingxiaojiao em 1853; o Templo Bao'an tornou-se o centro de defesa antes de se mudarem para Dadaocheng.
+- [Shilin](/pt/geography/shilin) — Os conflitos entre clãs de Zhangzhou e Quanzhou em 1859 e a Batalha de Dingxiaojiao em Monga em 1853 foram dois confrontos distintos, representando as paisagens de conflito entre dois grupos no norte de Taiwan sob administração Qing.
 
 ## Fontes das Imagens
 

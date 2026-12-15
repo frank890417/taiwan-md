@@ -35,10 +35,10 @@ imageSource: 'https://www.flickr.com/photos/presidentialoffice/22472046408'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/馬英九.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:0c07b090d737b0e5'
-sourceBodyHash: 'sha256:e2df2e775fda5f60'
-translatedAt: '2026-09-24T02:57:58.184283+00:00'
+sourceCommitSha: 'eade01461d'
+sourceContentHash: 'sha256:8ecc4e36b7e81b96'
+sourceBodyHash: 'sha256:fcd56ff9dd3b6429'
+translatedAt: '2026-12-15T21:40:07.106802+00:00'
 ---
 
 # Ma Ying-jeou: doutor em Direito por Harvard entra no gabinete de Chiang Ching-kuo como tradutor de inglês, oito anos como presidente com imagem de "integridade", deixa legado cross-strait, Movimento Girassol e 22K
@@ -198,25 +198,27 @@ O pano de fundo é a investigação do «caso de disciplina fiscal» da Fundaç�
 
 Esta notícia ainda não terminou, e a sociedade taiwanesa tampouco formou consenso.
 
-## Aqueles 80 segundos e 16 segundos, aquele jovem que regressou a Taipé em 1981
+## Aqueles 80 segundos e 16 segundos, e o jovem que voltou para Taipé em 1981
 
-Em 10 de abril de 2024, no Salão Leste do Grande Salão do Povo em Pequim, ele disse «nação chinesa» (中華民族) mas por engano disse «República da China» (中華民國), corrigindo-se imediatamente. Dezesseis anos antes, em seu discurso de posse como 12º presidente, escrevera: «Ing-jiu acredita firmemente que a chave para a resolução final da questão dos dois lados do estreito não reside na disputa de soberania, mas no estilo de vida e nos valores fundamentais.»
+No Grande Salão do Grande Auditório do Povo, em Pequim, em 10 de abril de 2024, ele disse "Nação Chinesa", mas cometeu um erro de fala e disse "República da China (Taiwan)", corrigindo-se imediatamente. Dezesseis anos atrás, em seu discurso de posse como 12º presidente, ele escreveu: 「Ma Ying-jeou está convencido de que a chave para a resolução final da questão entre os dois lados do estreito não reside na disputa de soberania, mas sim nos estilos de vida e nos valores fundamentais.」
 
-Em 22 de maio de 2026, em um vídeo, ele ergueu a mão para a câmara e disse: «Advogado, isso prova que não tenho demência, não é?» Aquele jovem de 31 anos que, em 1981, regressou a Taipé vindo de Harvard com um doutorado (SJD) em Direito do Mar, e entrou no Palácio Presidencial como tradutor de inglês por recomendação de Chien Fu, está agora a quarenta e cinco anos daquela câmara.
+Em 22 de maio de 2026, em um vídeo, ele levantou a mão para a câmera e disse: 「Advogado, isso prova que eu não estou com demência, certo?」 Aquele jovem de 31 anos que, em 1981, voltou para Taipé com um título de SJD em Direito do Mar pela Harvard e foi recomendado por Chien Fu para trabalhar como tradutor de inglês na Presidência, está a quarenta e cinco anos de distância daquela câmera.
 
-Os 80 segundos do aperto de mão no Shangri-La de Cingapura duraram 1 minuto e 20 segundos. O do Grande Salão do Povo em Pequim durou 16 segundos. A mesma pessoa, dois momentos históricos, a sociedade de Taiwan até hoje ainda o recorda de maneiras diferentes.
+Os 80 segundos em Singapura, os 16 segundos em Pequim; a mesma pessoa, dois momentos históricos, e a sociedade de Taiwan ainda o recorda de diferentes maneiras até hoje.
 
 🧬
 
 ---
 
-**Leitura complementar**:
+**Leituras complementares**:
 
-- [Movimento Estudantil Girassol](/pt/society/sunflower-movement) — A ocupação do plenário de 18 de março a 10 de abril de 2014, como um movimento contra o Acordo de Comércio de Serviços se tornou o rito de passagem da sociedade civil de Taiwan
-- [Tsai Ing-wen](/pt/people/tsai-ing-wen) — A sucessora no governo, oponente no debate sobre o ECFA de 2010, integradora do campo da oposição após o Girassol
-- [Chen Shui-bian](/pt/people/chen-shui-bian-controversial-president) — Oponente na eleição para prefeito de Taipé em 1998, líder da alternância partidária de 2000
-- [Memes de Ma Ying-jeou](/pt/society/ma-ying-jeou-meme) — Chifre de veado, marmita, casa em Provence, aperto da morte, como 19 memes da internet se tornaram outra face de sua imagem pública
-- [Crise no Estreito de Taiwan e Desenvolvimento das Relações entre os Dois Lados do Estreito](/pt/history/taiwan-strait-crises-and-cross-strait-relations) — A posição do encontro Ma-Xi e do ECFA no longo arco das relações entre os dois lados do estreito
+- [Movimento Girassol](/pt/society/sunflower-movement) — A ocupação do parlamento de 18 de março a 10 de abril de 2014: como um movimento contra o acordo comercial se tornou o rito de passagem da sociedade civil de Taiwan
+- [Tsai Ing-wen](/pt/people/tsai-ing-wen) — A sucessora no governo, adversária no debate do ECFA em 2010 e a integradora da oposição após o Movimento Girassol
+- [Chen Shui-bian](/pt/people/chen-shui-bian-controversial-president) — Adversário na eleição para prefeito de Taipé em 1998 e líder da alternância de poder em 2000
+- [Memes de Ma Ying-jeou](/pt/society/ma-ying-jeou-meme) — Galhadas de cervo, marmita, a casa permanente de Provence, o aperto de mão da morte: como 19 memes da internet se tornaram outra face de sua imagem pública
+- [Crise no Estreito de Taiwan e o desenvolvimento das relações entre os dois lados do estreito](/pt/history/taiwan-strait-crises-and-cross-strait-relations) — O lugar do encontro Ma-Xi e do ECFA na longa trajetória das relações no Estreito de Taiwan
+
+---
 
 ## Fontes das imagens
 
