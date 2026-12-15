@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T07:17:55+08:00",
-    "zhCommitHead": "d21de43c12",
+    "lastUpdated": "2026-12-16T07:28:23+08:00",
+    "zhCommitHead": "f530cbf11b",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1284,
-        "stale": 6,
+        "fresh": 1285,
+        "stale": 5,
         "metadata_stale": 7,
         "missing": 14,
         "orphan": 0
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1271,
-        "stale": 14,
+        "fresh": 1272,
+        "stale": 13,
         "metadata_stale": 2,
         "missing": 24,
         "orphan": 0
@@ -84,24 +84,24 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1262,
-        "stale": 22,
+        "fresh": 1263,
+        "stale": 21,
         "metadata_stale": 9,
         "missing": 18,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1282,
+        "fresh": 1283,
         "stale": 7,
         "metadata_stale": 6,
-        "missing": 16,
+        "missing": 15,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1278,
-        "stale": 6,
+        "fresh": 1279,
+        "stale": 5,
         "metadata_stale": 3,
         "missing": 24,
         "orphan": 0
@@ -149504,8 +149504,8 @@
           "sourceContentHash": "sha256:32068e9af2da13dc",
           "sourceBodyHash": "sha256:12da8a5e75f1d767",
           "translatedAt": "2026-12-15T21:41:23.904702+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "f530cbf1",
+          "translationLastModified": "2026-12-16T07:17:55+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 17012,
@@ -151319,8 +151319,8 @@
           "sourceContentHash": "sha256:fe4a27768208a776",
           "sourceBodyHash": "sha256:27acf02a18588fce",
           "translatedAt": "2026-12-16T02:46:02+08:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "f530cbf1",
+          "translationLastModified": "2026-12-16T07:17:55+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 16381,
@@ -163140,20 +163140,18 @@
         "vi": {
           "path": "vi/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
           "translatedFrom": "People/馬英九.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:0c07b090d737b0e5",
-          "sourceBodyHash": "sha256:e2df2e775fda5f60",
-          "translatedAt": "2026-09-21T02:02:50.250194+00:00",
+          "sourceCommitSha": "eade01461d",
+          "sourceContentHash": "sha256:8ecc4e36b7e81b96",
+          "sourceBodyHash": "sha256:fcd56ff9dd3b6429",
+          "translatedAt": "2026-12-15T23:12:04.102571+00:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 71835,
+          "bytes": 77834,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -163190,20 +163188,18 @@
         "hi": {
           "path": "hi/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
           "translatedFrom": "People/馬英九.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:0c07b090d737b0e5",
-          "sourceBodyHash": "sha256:e2df2e775fda5f60",
-          "translatedAt": "2026-09-27T00:57:33+08:00",
+          "sourceCommitSha": "eade01461d",
+          "sourceContentHash": "sha256:8ecc4e36b7e81b96",
+          "sourceBodyHash": "sha256:fcd56ff9dd3b6429",
+          "translatedAt": "2026-12-15T23:19:35.431961+00:00",
           "translationLastCommit": "2077c41c",
           "translationLastModified": "2026-11-19T01:18:05+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 116745,
+          "bytes": 116535,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -163224,20 +163220,18 @@
         "ru": {
           "path": "ru/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
           "translatedFrom": "People/馬英九.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:0c07b090d737b0e5",
-          "sourceBodyHash": "sha256:e2df2e775fda5f60",
-          "translatedAt": "2026-09-20T15:34:12.238563+00:00",
+          "sourceCommitSha": "eade01461d",
+          "sourceContentHash": "sha256:8ecc4e36b7e81b96",
+          "sourceBodyHash": "sha256:fcd56ff9dd3b6429",
+          "translatedAt": "2026-12-15T23:23:40.254529+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 100021,
+          "bytes": 100092,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/ma-ying-jeou-cross-strait-reconciliation-leader.md",
@@ -197250,7 +197244,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/first-steam-locomotive-tengyun.md",
+          "translatedFrom": "History/第一輛蒸汽火車.md",
+          "sourceCommitSha": "d99c815691",
+          "sourceContentHash": "sha256:8087c0af2c269262",
+          "sourceBodyHash": "sha256:048e640de7172daf",
+          "translatedAt": "2026-12-16T02:46:13+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 47932,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/History/first-steam-locomotive-tengyun.md",
@@ -203663,20 +203670,18 @@
         "ko": {
           "path": "ko/History/1895-taiwan-resistance-war.md",
           "translatedFrom": "History/乙未之役.md",
-          "sourceCommitSha": "5b88d3fbff",
-          "sourceContentHash": "sha256:fc7bac7e7a555233",
-          "sourceBodyHash": "sha256:6abb82a8cf5a2a95",
-          "translatedAt": "2026-12-09T06:29:20+08:00",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:6dd48b99c1028485",
+          "sourceBodyHash": "sha256:9ecd68f2c12a8eef",
+          "translatedAt": "2026-12-15T23:24:20.560283+00:00",
           "translationLastCommit": "fb30d5a8",
           "translationLastModified": "2026-12-09T08:10:46+08:00",
           "inferred": false,
           "footnoteDefs": 23,
-          "bytes": 18369,
+          "bytes": 18738,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/History/1895-taiwan-resistance-war.md",
