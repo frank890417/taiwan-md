@@ -1,17 +1,17 @@
 ---
-title: 'Documentos de Xingang: 150 anos após a partida dos holandeses, os Siraya ainda usavam o alfabeto romano para assinar contratos'
-description: 'Em 1636, missionários holandeses abriram uma escola em Xingangshe, em Tainan, ensinando o povo Siraya a escrever sua língua com caracteres romanos. Mesmo após a partida dos holandeses em 1662, os documentos mais antigos datam de 1683 e os mais recentes de 1813 — um intervalo de 151 anos. 170 documentos de terras e empréstimos provam que o alfabeto criado pelos colonizadores foi adotado pelos povos de origem indígena (Pingpu) para proteger suas terras, heranças matrilinear e identidade étnica, registrando caracteres chineses, letras romanas e as marcas de três regimes diferentes no papel.'
+title: 'Documentos de Sinckan: cento e cinquenta anos após a partida dos holandeses, os Siraya ainda assinavam contratos com o alfabeto latino'
+description: 'Em 1636, missionários holandeses abriram uma escola na comunidade de Sinckan em Tainan, ensinando o povo a escrever a língua siraya com o alfabeto latino. Os holandeses partiram em 1662, mas os contratos mais antigos preservados datam de 1683 e os mais recentes de 1813, abrangendo cento e cinquenta e um anos. Cento e setenta contratos de terra e empréstimos provam que o sistema de escrita criado pelos colonizadores para a missão foi apropriado pelos povos Pingpu, tornando-se uma ferramenta para proteger a terra, a herança matrilinear e a identidade étnica, deixando no papel vestígios simultâneos de caracteres chineses, alfabeto latino e três regimes políticos.'
 date: 2026-12-13
 category: 'History'
 tags:
   [
-    'Documentos de Xingang',
-    'Siraya',
-    'Povos Pingpu',
-    'Período Holandês',
-    'Alfabeto Romano',
-    'Contratos de Terra',
-    'Li Ren-gui',
+    'Documentos de Sinckan',
+    'povo Siraya',
+    'povos Pingpu',
+    'período holandês',
+    'alfabeto latino',
+    'contratos de terra',
+    'Li Jen-kuei',
   ]
 subcategory: '史前與原住民'
 author: 'Taiwan.md Contributors'
@@ -31,158 +31,158 @@ rationale:
   whos_pushing_back: '把新港文書講成荷蘭遺產的通俗敘事、把平埔族群寫成被動漢化者的史觀，以及對西拉雅身分認定與語言復振成效的質疑聲音。'
 curation: 'incubating'
 translatedFrom: 'History/新港文書.md'
-sourceCommitSha: 'a78bf6d6ac'
-sourceContentHash: 'sha256:ec357434d2ab4833'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:cdbc8bf555cf5534'
 sourceBodyHash: 'sha256:9729ff78cf054225'
-translatedAt: '2026-12-13T09:10:16+08:00'
+translatedAt: '2026-12-16T02:46:08+08:00'
 ---
 
-> **Resumo em 30 segundos:** Os Documentos de Xingang são contratos de arrendamento, compra e venda e empréstimo de terras escritos com o alfabeto romano por povos Pingpu, como os Siraya, na planície de [Tainan](/pt/geography/tainan-city/). Embora as letras tenham sido ensinadas por missionários holandeses no século XVII, a maioria dos documentos existentes foi escrita após a partida dos holandeses, entre 1683 e 1813. A equipe de Li Ren-gui organizou e interpretou palavra por palavra 170 desses documentos. A ferramenta de escrita deixada pelos colonizadores foi mantida pelos povos indígenas por mais de 150 anos. [^1][^9]
+> **Visão geral em 30 segundos:** Os Documentos de Sinckan são contratos de arrendamento, compra e venda de terras e empréstimos escritos com o alfabeto latino pelos povos Siraya e outros grupos Pingpu da planície de [Tainan](/pt/geography/tainan-city/). O alfabeto foi ensinado por missionários holandeses do século XVII, mas os documentos preservados foram escritos em sua maioria após a partida dos holandeses, o mais antigo em 1683 e o mais recente em 1813. A equipe de Li Jen-kuei organizou 170 peças, interpretando-as palavra por palavra. A ferramenta de escrita deixada pelos colonizadores foi assumida pelos povos indígenas por cento e cinquenta anos. [^1][^9]
 
 ```tw-stat
-170 documentos | Organizados e interpretados pela equipe de Li Ren-gui | Publicado em 2010
-1683 | Contrato mais antigo existente | Documentos de Madoushe
-1813 | Contrato mais recente existente | 151 anos após a partida dos holandeses
-Fonte: Li Ren-gui, "Estudo sobre os Documentos de Xingang", Instituto de Linguística da Academia Sinica, 2010
+170 peças | Equipe de Li Jen-kuei organizou e interpretou | Publicado em 2010
+1683 | Contrato mais antigo preservado | Documentos da comunidade de Mattau
+1813 | Contrato mais recente preservado | 151 anos após a partida dos holandeses
+Fonte: Li Jen-kuei, "Pesquisa sobre os Documentos de Sinckan", Instituto de Linguística da Academia Sinica, 2010
 ```
 
-No início do século XIX, ainda havia pessoas na planície de Tainan usando o alfabeto romano para transcrever a língua Siraya em contratos. O documento mais recente dos Documentos de Xingang foi escrito em 1813 (o arquivo do Instituto de História de Taiwan da Academia Sinica registra como 1818), época em que os holandeses já haviam deixado Taiwan há 150 anos e os missionários que ensinaram o alfabeto já não estavam presentes, mas as pessoas que assinavam os contratos ainda usavam esse sistema para tratar de suas terras. [^3][^9]
+No início do século XIX, ainda havia pessoas na planície de Tainan que usavam o alfabeto latino para escrever contratos em siraya. O documento de Sinckan mais recente preservado data de 1813; o Arquivo do Instituto de História de Taiwan da Academia Sinica registra 1818. Nessa época, os holandeses já haviam deixado Taiwan havia cento e cinquenta anos, e os missionários que ensinaram o alfabeto há muito não estavam mais lá; ainda assim, os redatores dos contratos continuavam a usar esse sistema de escrita para tratar de suas terras. [^3][^9]
 
-Este conjunto de documentos é conhecido como Documentos de Xingang; popularmente, eram chamados de _fan-zai-qi_ (番仔契), onde "_fan_" era um termo pejorativo usado por chineses para se referir aos povos indígenas. Este artigo mantém o termo apenas para explicar a nomenclatura dos registros históricos. O nome deriva do primeiro local de missão, Xingangshe, na atual área de Xinshi, em Tainan. Eles representam a escrita romana mais sistemática da ilha de Taiwan e são registros raros de como os povos Pingpu usaram sua própria língua para deixar evidências legais.
+Esses documentos ficaram conhecidos como Documentos de Sinckan, popularmente chamados de "contratos de fān-á" — "fān" era um termo depreciativo usado pelos chineses Han para se referir aos povos indígenas; este texto mantém o termo apenas para explicar a nomenclatura histórica. O nome vem do local missionário original, a comunidade de Sinckan, na atual região de Xinshi em Tainan. Eles são a mais antiga escrita sistemática com alfabeto latino na ilha de Taiwan e um raro registro de povos Pingpu deixando evidências legais em sua própria língua.
 
-## Georgius Candidius ensinando a própria língua aos nativos em Xingangshe
+## Candidius ensina o povo de Sinckan a escrever sua própria língua
 
-Em 1624, a Companhia Holandesa das Índias Orientais ocupou o sul de Taiwan. Os governantes logo perceberam que administrar dezenas de comunidades indígenas exigia ferramentas de comunicação; tanto a missão quanto a administração precisavam de uma língua. Em 1627, o pastor da Igreja Reformada Holandesa, Georgius Candidius (甘治士), chegou à ilha, viveu com os nativos em Xingangshe, aprendeu a língua e realizou missões. Xingangshe tornou-se uma das primeiras comunidades entre os Siraya a aceitar o cristianismo. [^3][^4]
+Em 1624, a Companhia Holandesa das Índias Orientais ocupou o sul de Taiwan. Os governantes logo perceberam que gerenciar dezenas de comunidades indígenas exigia ferramentas de comunicação; tanto a missão quanto a administração precisavam de língua. Em 1627, o pastor Georgius Candidius (甘治士) da Igreja Reformada Holandesa chegou a Taiwan, viveu com o povo de Sinckan, aprendeu a língua e pregou; Sinckan tornou-se a primeira comunidade siraya a aceitar o cristianismo. [^3][^4]
 
-Em 1636, os holandeses abriram a primeira escola de Taiwan em Xingangshe para ensinar escrita e doutrina cristã. Os missionários usaram o alfabeto latino para transcrever a fala de Xingangshe, criando catecismos e orações como material didático. A partir do aprendizado dessa grafia, os nativos começaram a conhecer o cristianismo. [^3][^4][^9]
+Em 1636, os holandeses abriram a primeira escola de Taiwan em Sinckan, ensinando escrita e doutrina cristã. Os missionários usaram o alfabeto latino para registrar a língua falada de Sinckan, compondo catecismos e textos de oração como material didático; o povo começou a conhecer o cristianismo ao aprender esse sistema de escrita. [^3][^4][^9]
 
-Os missionários também compilaram dicionários e traduziram escrituras. Em 1661, Daniel Gravius (丹尼爾・葛拉維斯) publicou o Evangelho de Mateus em uma versão comparativa entre o holandês e a língua de Xingang, deixando um registro completo da tradução da língua Siraya. Esta tradução tornou-se, posteriormente, um material essencial para que estudiosos decifrassem os documentos. [^5][^9]
+Os missionários também compilaram dicionários e traduziram escrituras; em 1661, Daniel Gravius publicou o Evangelho segundo Mateus em paralelo holandês e língua de Sinckan, deixando ao siraya uma tradução completa das escrituras, que mais tarde se tornou material de referência essencial para os estudiosos decifrarem os documentos. [^5][^9]
 
-![Evangelho de Mateus em holandês e língua de Xingang](/article-images/history/sinckan-gospel-matthew-1661.webp)
+![Evangelho segundo Mateus em holandês e língua de Sinckan](/article-images/history/sinckan-gospel-matthew-1661.webp)
 
-_O Evangelho de Mateus com o holandês e a língua de Xingang lado a lado, tradução de Gravius de 1661. A imagem é um escaneamento da reedição de 1888 por Kan Weilin (甘為霖), página superior cortada. Domínio público, Wikimedia Commons, [página do arquivo](https://commons.wikimedia.org/wiki/File:Gospel_of_St._Matthew_in_Formosan.jpg)._
+_Evangelho segundo Mateus em paralelo holandês e língua de Sinckan, tradução de Gravius de 1661, imagem mostra a digitalização da reimpressão de 1888 por William Campbell (甘為霖) (corte da metade superior da primeira página). Domínio público, Wikimedia Commons, [página do arquivo](https://commons.wikimedia.org/wiki/File:Gospel_of_St._Matthew_in_Formosan.jpg)._
 
-> 📝 **Nota do Curador**: Os Documentos de Xingang são frequentemente descritos como um legado holandês, mas a cronologia não coincide. Quase todos os contratos existentes foram escritos após a partida dos holandeses; os autores eram povos Pingpu e o conteúdo tratava de terras e dívidas. A origem das letras é colonial, mas os donos dos documentos são indígenas — essas duas coisas devem ser vistas separadamente.
+> 📝 **Nota do curador**: Os Documentos de Sinckan são frequentemente descritos como um legado holandês, mas a cronologia não bate. Os contratos preservados foram quase todos escritos após a partida dos holandeses; os autores são povos Pingpu, e o conteúdo trata de terras e dívidas. A origem do alfabeto é colonial; os donos dos documentos são indígenas — essas duas coisas devem ser vistas separadamente.
 
-## Após a partida dos holandeses, os nativos continuaram assinando contratos com o alfabeto romano
+## Após a partida dos holandeses, o povo continuou a assinar contratos com o alfabeto latino
 
-Em 1662, [Koxinga](/pt/people/koxinga/) conquistou Fort Zeelandia e os holandeses se retiraram, fazendo com que a igreja e a escola desaparecessem. Teoricamente, a escrita de Xingang deveria ter terminado junto com o domínio colonial. No entanto, o que aconteceu foi o oposto: o contrato mais antigo existente é de 1683, vinte e um anos após a partida dos holandeses; o mais recente é de 1813 (registrado como 1818 pelo arquivo da Academia Sinica), 151 anos após a retirada. [^1][^3]
+Em 1662, [Koxinga](/pt/people/koxinga/) tomou o Forte Zeelandia e os holandeses se retiraram; a igreja e a escola desapareceram. Esperava-se que a escrita de Sinckan terminasse junto com o domínio colonial. O que aconteceu foi o oposto: o contrato mais antigo preservado data de 1683, já vinte e um anos após a partida dos holandeses; o mais recente data de 1813, e o Arquivo da Academia Sinica registra 1818, cento e cinquenta e um anos após a retirada. [^1][^3]
 
-O conteúdo dos documentos é cotidiano: arrendamento, compra, penhor e empréstimo de terras. O formato varia entre termos puramente em alfabeto romano e contratos bilíngues comparando o chinês com o romano. A versão bilíngue não era uma tradução literal palavra por palavra; o Instituto de História de Taiwan da Academia Sinica cita um contrato bilíngue do período Qianlong em Shanhua como exemplo, onde os preços e as datas de assinatura diferem entre as duas línguas, indicando que cada escrita era destinada a leitores diferentes. [^3]
+O conteúdo dos documentos é cotidiano: arrendamento, compra e venda, penhor, empréstimos. Há formas em alfabeto latino puro e formas bilíngues com texto chinês e latino lado a lado. O bilíngue não é tradução literal; o Instituto de História de Taiwan da Academia Sinica cita como exemplo um contrato bilíngue da era Qianlong em Shanhua: os preços e as datas do contrato diferem nos dois lados, cada escrita dirigida a um público diferente. [^3]
 
-![Contrato dos Documentos de Xingang com chinês e língua de Xingang lado a lado](/article-images/history/sinckan-contract-bilingual.webp)
+![Contrato de Documento de Sinckan com chinês e escrita de Sinckan lado a lado](/article-images/history/sinckan-contract-bilingual.webp)
 
-_Documento de Xingang com chinês e língua de Xingang lado a lado. Data exata desconhecida; o arquivo do Commons indica entre a segunda metade do século XVII e a primeira metade do século XIX. Autor desconhecido, domínio público, Wikimedia Commons, [página do arquivo](https://commons.wikimedia.org/wiki/File:Xingang_Writing.jpg)._
+_Contrato de Documento de Sinckan com chinês e escrita de Sinckan lado a lado, data exata incerta, página do Commons indica final do século XVII a primeira metade do século XIX. Autor desconhecido, domínio público, Wikimedia Commons, [página do arquivo](https://commons.wikimedia.org/wiki/File:Xingang_Writing.jpg)._
 
 ```tw-timeline
-1627 | Candidius chega a Taiwan | Xingangshe torna-se o ponto de partida da missão
-1636 | Escola aberta em Xingangshe | Ensino de escrita na língua de Xingang
+1627 | Candidius chega a Taiwan | Sinckan torna-se ponto de partida da missão
+1636 | Escola aberta em Sinckan | Ensino de escrita em língua de Sinckan
 1662 | Holandeses se retiram de Taiwan | Igreja e escola desaparecem
-1683 | Contrato mais antigo existente | Documentos de Madoushe
-1813 | Contrato mais recente existente | Uso do alfabeto romano por mais de 150 anos
-Fonte: Li Ren-gui, "Estudo sobre os Documentos de Xingang", 2010; Murakami Naojirō, "Documentos de Xingang", 1933
+1683 | Contrato mais antigo preservado | Documentos da comunidade de Mattau
+1813 | Contrato mais recente preservado | Uso do alfabeto latino por mais de cento e cinquenta anos
+Fonte: Li Jen-kuei, "Pesquisa sobre os Documentos de Sinckan", 2010; Murakami Naojirō, ed., "Documentos de Sinckan", 1933
 ```
 
-## O contrato de Wang Lan-mo registra evidências de herança matrilinear
+## O contrato de penhor de Wang Lan-mo registra a evidência da herança matrilinear
 
-Em janeiro de 1809, mulheres de Xingangshe, incluindo Wang Lan-mo (王覽莫), estabeleceram um contrato de penhor. Este documento contém o texto em chinês, a língua de Xingang e um anexo do governo japonês do ano 35 da era Meiji (1902). Designado como importante antiguidade em 2008, encontra-se atualmente no Museu Histórico Municipal de Kaohsiung. A explicação do Departamento de Patrimônio Cultural do Ministério da Cultura indica que o documento reflete a tradição de herança matrilinear de terras ainda existente em Xingangshe durante o período Qianlong da dinastia Qing. [^7][^11]
+Em janeiro de 1809, mulheres de Sinckan, incluindo Wang Lan-mo (王覽莫), firmaram um contrato de penhor. Este documento contém simultaneamente texto chinês, escrita de Sinckan e um apêndice do governo japonês do 35º ano de Meiji (1902); foi designado como antiguidade importante em 2008 e está guardado no Museu de História da Cidade de Kaohsiung. A explicação do Bureau de Patrimônio Cultural do Ministério da Cultura aponta que ele reflete a tradição de herança matrilinear de terras ainda existente em Sinckan durante o período Jiaqing da dinastia Qing. [^7][^11]
 
-Um único título de terra preserva as marcas de três regimes. A relação de terras entre os chineses e os povos Pingpu da era Qing está no corpo do contrato; o anexo do governo japonês da era Meiji foi carimbado posteriormente; e a língua indígena escrita em alfabeto romano está intercalada entre eles. Quem possui a terra, quem pode herdá-la e quem pode provar isso — tudo está escrito no mesmo papel.
+Um único contrato de terra preserva vestígios de três regimes. As relações de terra entre chineses Han e povos Pingpu no período Qing estão no corpo do contrato; o apêndice do governo japonês do 35º ano de Meiji está aposto no final; a língua indígena escrita com alfabeto latino fica no meio. Quem possui a terra, quem pode herdar, quem serve de prova — tudo escrito no mesmo papel.
 
-Este é também o aspecto mais precioso dos Documentos de Xingang. Eles preservam não apenas vocabulário, mas os sistemas de parentesco, herança e posse de terra da sociedade Pingpu. Em meio à história de sinização e perda de terras, esses contratos são testemunhos deixados pelos próprios nativos.
+É aqui que reside o maior valor dos Documentos de Sinckan. Eles preservam não apenas vocabulário, mas também os sistemas de parentela, herança e terra da sociedade Pingpu. Na história de sinicização e perda de terras, esses contratos são o testemunho deixado pelo próprio povo.
 
-## Murakami Naojirō compilou os contratos dispersos em um livro
+## Murakami Naojirō reúne os contratos dispersos em um livro
 
-Durante o período de domínio japonês, Murakami Naojirō (村上直次郎), da Universidade Imperial de Taipei, editou e publicou os contratos em alfabeto romano coletados, em 1933, sob o título _Documentos de Xingang_. A maioria desses documentos provém da área de Xingangshe, daí o nome. Murakami incluiu 101 itens, sendo 87 de Xingangshe e o restante de outras comunidades como Madou. [^3][^9]
+Durante o período de domínio japonês, Murakami Naojirō (村上直次郎) da Universidade Imperial de Taipei organizou e publicou com anotações os contratos em alfabeto latino que havia coletado; a obra saiu em 1933 com o título "Documentos de Sinckan". A maioria desses documentos provém da região de Sinckan, daí o nome "Documentos de Sinckan". Murakami incluiu 101 peças, das quais 87 de Sinckan, as demais de Mattau e outras comunidades. [^3][^9]
 
-Os documentos foram difíceis de decifrar por um tempo, pois a língua estava silenciada e os glossários perdidos; durante décadas após a guerra, apenas alguns poucos haviam sido compreendidos. A virada veio com duas "chaves": primeiro, o manuscrito de Utrecht que preservava mais de mil e setenta vocábulos da língua de Xingang; segundo, os 250 vocábulos incluídos no _Gazetteer de Zhuluo_ (諸羅縣志) de 1717. Somando isso à comparação com a tradução do Evangelho de Mateus e com os contratos bilíngues, os pesquisadores puderam realizar o cotejamento palavra por palavra para calibração. [^6]
+Os documentos foram por muito tempo difíceis de decifrar; a linguagem havia silenciado, os vocabulários se perderam, e nas décadas pós-guerra apenas poucas peças foram lidas por completo. A virada veio de duas chaves: o manuscrito de Utrecht preserva mais de 1.070 vocábulos de Sinckan; o "Anais do Condado de Zhuluo" (諸羅縣志) de 1717 registra 250 vocábulos; somados à tradução do Evangelho segundo Mateus e à comparação mútua dos contratos bilíngues, os pesquisadores puderam cotejar palavra por palavra, calibrando ida e volta. [^6]
 
-Em 2010, o acadêmico da Academia Sinica, Li Ren-gui, publicou _Estudo sobre os Documentos de Xingang_, um livro de 792 páginas que organizou 170 documentos, transcrevendo e traduzindo cada palavra e frase. Enquanto Murakami coletou 101 itens na época, a equipe de Li Ren-gui adicionou mais 69, transformando uma língua silenciada novamente em material ensinável e pesquisável. Outros estudos apresentam números totais variando de 141 a pouco mais de cem, devido a diferentes critérios de inclusão e novas descobertas; ao citar números, deve-se indicar a fonte. [^1][^9]
+Em 2010, o acadêmico da Academia Sinica Li Jen-kuei publicou "Pesquisa sobre os Documentos de Sinckan", 792 páginas, organizando 170 documentos com transcrição e tradução palavra por palavra, frase por frase. Murakami havia coletado 101 peças; a equipe de Li Jen-kuei adicionou 69, transformando uma língua silenciada em material novamente ensinável e pesquisável. Outras pesquisas citam totais variando de 141 a mais de cem peças; a diferença vem de critérios de inclusão e novas descobertas; ao citar números, deve-se indicar a fonte. [^1][^9]
 
 ```tw-versus
-Alfabeto dos colonizadores | Documentos dos nativos
-Escrita projetada para missão e administração | Usada pelos nativos para contratos de terra e empréstimos
+Alfabeto dos colonizadores | Documentos do povo
+Missionários criaram a escrita para missão e administração | Povo a usou para assinar contratos de terra e empréstimos
 Escola e igreja desapareceram em 1662 | Contratos escritos até 1813
-Tradução do Evangelho como ferramenta de missão | Contrato de penhor preserva evidência de herança matrilinear
-Fonte: Li Ren-gui, "Estudo sobre os Documentos de Xingang", 2010; Anúncio de Designação de Antiguidades Importantes da Academia Executiva, 2008
+Tradução do Evangelho era ferramenta missionária | Contratos de penhor preservam evidência de herança matrilinear
+Fonte: Li Jen-kuei, "Pesquisa sobre os Documentos de Sinckan", 2010; Diário Oficial do Yuan Executivo, anúncio de designação de antiguidade importante, 2008
 ```
 
-## A revitalização da língua Siraya recupera vocabulário através dos contratos
+## A revitalização da língua siraya recupera vocabulário dos contratos
 
-Após o declínio dos Documentos de Xingang, a próxima onda de movimento do alfabeto romano em Taiwan ocorreria apenas no final do século XIX com o _Pe̍h-ōe-jī_ da Igreja Presbiteriana. Há um intervalo de duzentos anos entre ambos, mas a lógica é a mesma: usar letras para escrever sua própria língua, fazendo com que a alfabetização deixasse de ser um monopólio da elite letrada em caracteres chineses. O estudo do acadêmico Chiang Wei-wen (蔣為文) classifica o texto de Xingang como a primeira era da escrita romana em Taiwan. [^9]
+Após o declínio dos Documentos de Sinckan, a próxima onda de escrita com alfabeto latino em Taiwan só veio na segunda metade do século XIX com o Pe̍h-ōe-jī (白話字) da Igreja Presbiteriana. Separados por duzentos anos, a lógica é a mesma: usar o alfabeto para escrever a própria língua, tornando a alfabetização não mais monopólio da elite letrada em caracteres chineses. A pesquisa do estudioso Chiang Wei-wen (蔣為文) classifica os Documentos de Sinckan como a primeira era do alfabeto latino em Taiwan. [^9]
 
-A partir da década de 1990, o povo Siraya iniciou um movimento de revitalização cultural e de reconhecimento de identidade. Wan Shu-chuan (萬淑娟) e seu marido Wan Yi-chia (萬益嘉), baseando-se no Evangelho de Mateus, nos Documentos de Xingang e em canções coletadas, colaboraram com linguistas australianos para organizar mais de três mil vocábulos Siraya, criando um dicionário que se tornou material didático. Em 30 de julho de 2026, o Conselho Executivo anunciou o povo Siraya como o 17º povo indígena de Taiwan. A língua escrita nos papéis dos contratos há quatrocentos anos tornou-se parte da cadeia de evidências para o reconhecimento e a revitalização de hoje. [^8][^10]
+A partir dos anos 1990, os Siraya iniciaram movimentos de revitalização cultural e de reconhecimento oficial; Wan Shu-chuan (萬淑娟) e seu marido Wan Yi-chia (萬益嘉), baseando-se no Evangelho segundo Mateus, nos Documentos de Sinckan e em canções coletadas, colaboraram com linguistas australianos para compilar mais de três mil vocábulos siraya, publicando um vocabulário e depois desenvolvendo materiais didáticos. Em 30 de julho de 2026, o Yuan Executivo anunciou os Siraya como o 17º povo indígena de Taiwan. A língua escrita em contratos quatrocentos anos atrás tornou-se um elo na cadeia de evidências do reconhecimento e da revitalização de hoje. [^8][^10]
 
-> 📝 **Nota do Curador**: O valor dos Documentos de Xingang não reside na nostalgia. Os contratos de terra provam que os povos Pingpu exerceram atos jurídicos em sua própria língua; herança matrilinear, fronteiras comunitárias e partes envolvidas em transações estão todos registrados no papel. A revitalização linguística e a luta pelo reconhecimento da identidade são, na verdade, a mesma coisa: quem tem o direito de ser registrado pela história.
+> 📝 **Nota do curador**: O valor dos Documentos de Sinckan não está na nostalgia. Os contratos de terra provam que os povos Pingpu outrora exerceram atos jurídicos em sua própria língua; herança matrilinear, fronteiras comunitárias e contrapartes de transação estão todos no papel. A revitalização da língua e o reconhecimento da identidade são, na verdade, a mesma luta: quem tem o direito de ser registrado pela história.
 
-Dos salões de aula de Xingangshe em 1636 ao último contrato em 1813, chegando ao livro de interpretação de 792 páginas de 2010, este alfabeto viveu quase quatrocentos anos. Primeiro foi usado para a missão, depois para proteger as terras e, finalmente, para recuperar o nome de um povo.
+Da sala de aula de Sinckan em 1636 ao último contrato de 1813, até o volume de interpretação de 792 páginas de 2010, esse alfabeto viveu por quase quatrocentos anos. Primeiro foi usado para a missão, depois para proteger a terra, por fim para recuperar o nome de um povo.
 
 ```tw-note
-Explicação
-O número de documentos varia conforme a fonte: Murakami Naojirō incluiu 101 em 1933; Li Ren-gui organizou 170 em 2010; o artigo acadêmico em inglês de Chiang Wei-wen cita 141. As diferenças derivam do escopo de inclusão e novas descobertas; este texto utiliza os números da equipe de Li Ren-gui, indicando a fonte. Para o ano mais recente, existem duas versões: 1813 e 1818.
+Nota
+O número de documentos varia segundo as fontes: Murakami Naojirō incluiu 101 peças em 1933; Li Jen-kuei organizou 170 peças em 2010; o artigo em inglês de Chiang Wei-wen conta 141 peças. A diferença vem do escopo de inclusão e de novas descobertas; este texto adota os números da equipe de Li Jen-kuei e indica a fonte. A data mais recente também tem duas versões: 1813 e 1818.
 ```
 
-## O alfabeto romano nos contratos escreve o cotidiano dos nativos
+## O alfabeto latino nos contratos soletra o cotidiano do próprio povo
 
-Ao abrir um Documento de Xingang, o que se vê geralmente não são grandes eventos históricos. Quem emprestou quanto de prata a quem, qual terra foi arrendada para cultivo, por quantos anos e como seria resgatada — esses arranjos cotidianos compõem a maior parte dos documentos. Justamente por serem cotidianos, eles preservam o que os registros oficiais formais não escrevem: como os nativos chamavam seus parentes, como calculavam o tempo e valores, e como transformavam seus direitos em palavras escritas diante de proprietários chineses e autoridades. [^1][^3]
+Ao abrir um Documento de Sinckan, o que se vê primeiro geralmente não são grandes eventos. Quem emprestou quanto a quem, que terra foi arrendada a quem para cultivo, por quantos anos durou o penhor, como resgatar ao vencimento — esses arranjos cotidianos ocupam a maior parte dos documentos. Justamente por serem cotidianos, eles preservam o que as fontes oficiais não registram: como o povo chamava seus parentes, como calculava tempo e valores, como punha por escrito seus direitos diante de senhores de terra Han e do governo. [^1][^3]
 
-A língua de Xingang pertence à família austronésia, mas os valores nos documentos usam algarismos arábicos acompanhados de unidades emprestadas do chinês, como _20 niuo_ para 20 taéis. Os escritores viviam em um ambiente bilíngue: escreviam o contrato na língua indígena enquanto utilizavam termos comerciais da sociedade chinesa. Esses contratos eram a interface de interação entre os nativos e o mundo chinês. [^6]
+A língua de Sinckan pertence à família austronésia, mas os valores nos documentos usam algarismos arábicos combinados com unidades emprestadas do chinês; por exemplo, 20 taéis escreve-se "20 niuo". Os redatores viviam em ambiente bilíngue: de um lado, escreviam contratos em sua língua; de outro, tomavam emprestado o vocabulário comercial da sociedade Han; esses contratos são a interface de intercâmbio entre o povo e o mundo Han. [^6]
 
-As discrepâncias entre as duas partes dos contratos bilíngues são, por si só, fontes históricas. A parte em chinês era escrita para as autoridades e parceiros comerciais chineses; a parte em alfabeto romano preservava a compreensão própria dos nativos. Por isso, o Instituto de História de Taiwan da Academia Sinica considera os documentos bilíngues de Xingang como a melhor documentação para analisar a interação étnica: como uma mesma transação era compreendida em duas culturas jurídicas diferentes fica registrado na lacuna entre as duas colunas. [^6]
+Os pontos em que as duas colunas do contrato bilíngue não coincidem são, por si mesmos, matéria histórica. A parte em chinês é escrita para o governo e para a contraparte Han; a parte em alfabeto latino preserva a compreensão do próprio povo; por isso o Instituto de História de Taiwan da Academia Sinica considera os Documentos de Sinckan bilíngues a melhor fonte para analisar a interação entre grupos étnicos: como uma mesma transação era entendida em duas culturas jurídicas está escrito na discrepância entre as duas colunas. [^6]
 
-## A distribuição dos documentos desenha o mapa comunitário da planície de Tainan
+## A distribuição dos documentos por comunidade desenha o mapa comunitário da planície de Tainan
 
-A maioria dos documentos coletados por Murakami Naojirō provém de Xingangshe, com o restante vindo de Madou e outras comunidades, situando-se aproximadamente na área da planície de Tainan que foi coberta pela rede de igrejas e escolas durante o período holandês. O caminho de propagação do alfabeto seguiu as estações de missão e os intercâmbios entre as comunidades. [^3]
+Os documentos coletados por Murakami Naojirō são em maior número de Sinckan; os demais provêm de Mattau e outras comunidades, situados grosso modo na planície de Tainan onde a rede de igrejas e escolas do período holandês se estendia. O caminho de difusão do alfabeto seguiu as estações missionárias e também a circulação entre as comunidades. [^3]
 
-O documento mais antigo existente provém de Madoushe, datado de 1683. Assim, os Documentos de Xingang representam a cultura de escrita de toda uma região; Xingangshe é apenas a origem do nome. [^3]
+A peça mais antiga preservada provém de Mattau, datada de 1683. Os Documentos de Sinckan são, portanto, uma cultura de escrita de toda uma região; Sinckan é apenas a origem do nome. [^3]
 
-O contexto da perda de terras também está escrito nos contratos. Com o aumento dos imigrantes chineses durante a dinastia Qing, as terras dos povos Pingpu passaram gradualmente de mãos através de arrendamentos, penhores e vendas, com um aumento visível no número de contratos no século XVIII. Cada documento é tanto uma prova de direitos quanto um registro das mudanças nas relações de terra; para proteger ou perder a terra, usava-se o mesmo tipo de papel. [^1][^7]
+O processo de perda de terras também está escrito nos contratos. Com o aumento da imigração Han no período Qing, as terras dos povos Pingpu mudaram de mãos gradualmente através de arrendamento, penhor e compra e venda; a quantidade de contratos aumenta visivelmente no século XVIII. Cada documento é ao mesmo tempo prova de direitos e registro da mudança nas relações de terra; proteger a terra e perdê-la usam o mesmo papel. [^1][^7]
 
-## Por que estes documentos ocupam uma posição especial na história de Taiwan
+## Por que estes documentos ocupam lugar especial na história de Taiwan
 
-Muitos grupos em Taiwan deixaram registros escritos, mas poucos podiam escrever documentos legais em sua própria língua. A singularidade dos Documentos de Xingang reside na identidade dos autores: quem escrevia eram os povos Pingpu, sobre suas próprias terras e dívidas, usando um alfabeto vindo da missão colonial, mas com conteúdo inteiramente sobre a vida dos nativos. Essa combinação é rara no Leste Asiático entre os séculos XVII e XIX. [^2][^3]
+Muitos grupos étnicos deixaram registros escritos na ilha de Taiwan, mas poucos puderam escrever documentos jurídicos em sua própria língua. A particularidade dos Documentos de Sinckan reside na identidade dos autores: quem escreve os contratos são povos Pingpu; o que escrevem são suas próprias terras e dívidas; o alfabeto vem da missão colonial, mas o conteúdo é inteiramente a vida do povo. Essa combinação é rara no Leste Asiático dos séculos XVII a XIX. [^2][^3]
 
-Eles também corrigem uma percepção histórica comum de que os povos indígenas eram apenas sujeitos da escrita, e não agentes escritores diante da sociedade baseada em caracteres chineses. Os Documentos de Xingang provam que, pelo menos na planície de Tainan, os nativos dominaram um sistema de escrita por 150 anos, usando-o para negociar, transacionar e deixar rastros de litígios com a sociedade chinesa. A narrativa de uma sinização passiva não se sustenta diante desses contratos. [^1][^6]
+Ela também corrige uma imaginação histórica comum, segundo a qual os povos indígenas diante da sociedade de caracteres chineses só podiam ser escritos, não escrever. Os Documentos de Sinckan provam que, pelo menos na planície de Tainan, o povo chegou a dominar uma ferramenta de escrita por cento e cinquenta anos, usando-a para negociar, transacionar e deixar rastros de litígios com a sociedade Han. A narrativa de sinicização passiva não se sustenta diante desses contratos. [^1][^6]
 
-Para a linguística, os documentos preservam as camadas históricas das línguas austronésias na planície de Taiwan. A distribuição de vocabulário, gramática e empréstimos permite que pesquisadores reconstruam a história de contato entre a língua Siraya e as línguas vizinhas. Para a historiografia, são evidências primárias dos sistemas de terra e parentesco. Para os Siraya de hoje, são palavras escritas pelas próprias mãos de seus ancestrais — três valores sobrepostos no mesmo papel. [^5][^8]
+Para a linguística, os documentos preservam as camadas históricas das línguas austronésias na planície de Taiwan. A distribuição de vocabulário, gramática e empréstimos linguísticos permite aos pesquisadores reconstruir a história de contato do siraya com as línguas vizinhas. Para a história, são evidências de primeira mão dos sistemas de terra e de parentela. Para os Siraya de hoje, são as palavras escritas à mão pelos ancestrais; esses três valores se sobrepõem no mesmo conjunto de papéis. [^5][^8]
 
-Ainda há lacunas na preservação. Os documentos estão dispersos em diferentes instituições e mãos privadas, o que causa variações nas estatísticas; a digitalização e o acesso público também são desiguais. Reunir esses contratos dispersos em um banco de dados consultável é a tarefa para os próximos cem anos destes documentos. [^3][^6]
+A condição de preservação ainda tem lacunas. Os documentos estão dispersos em diferentes instituições e mãos privadas, por isso a contagem varia; o nível de digitalização e acesso público também é desigual. Reunir os contratos dispersos em uma base de dados consultável é a tarefa dos próximos cem anos para estes documentos. [^3][^6]
 
-## Leitura Complementar
+## Leitura complementar
 
-- [Tainan City](https://taiwan.md/geography/%E5%8F%B0%E5%8D%97%E5%B8%82/) — A cidade onde se localiza Xingangshe e suas camadas de quatrocentos anos de história
-- [Formosa](https://taiwan.md/history/%E7%A6%8F%E7%88%BE%E6%91%A9%E6%B2%99/) — O contraste entre como os ocidentais escreviam sobre Taiwan e os povos indígenas da ilha
-- [Reino de Tungning](https://taiwan.md/history/%E6%9D%B1%E5%AF%A7%E7%8E%8B%E5%9C%8B/) — A sucessão de regimes após a retirada dos holandeses
-- [Dongfan Ji](https://taiwan.md/history/東番記/) — Chen Di observando as populações ao redor de Tayouan em 1603, uma geração antes dos Documentos de Xingang
-- [Povos Pingpu](https://taiwan.md/history/平埔族/) — O contexto geral e o reconhecimento dos Siraya e outros povos Pingpu
-- [Período Holandês, Espanhol e de Zheng Chenggong](https://taiwan.md/history/荷西明鄭時期/) — O domínio holandês por trás dos missionários e escolas
-- [Batalha de Madoushe](https://taiwan.md/history/麻豆社戰役/) — A hostilidade entre as comunidades de Xingang e Madou, e como os holandeses a utilizaram
+- [Tainan](https://taiwan.md/geography/%E5%8F%B0%E5%8D%97%E5%B8%82/) — A cidade onde se localiza Sinckan e suas quatrocentas camadas de história
+- [Formosa](https://taiwan.md/history/%E7%A6%8F%E7%88%BE%E6%91%A9%E6%B2%99/) — Como os ocidentais escreveram Taiwan e o contraponto dos povos indígenas da ilha
+- [Reino de Tungning](https://taiwan.md/history/%E6%9D%B1%E5%AF%A7%E7%8E%8B%E5%9C%8B/) — A alternância de poder após a retirada dos holandeses
+- [Dongfanji](https://taiwan.md/history/東番記/) — Em 1603, Chen Di observa de fora os grupos humanos ao redor de Tayouan, uma geração antes dos Documentos de Sinckan
+- [Povos Pingpu](https://taiwan.md/history/平埔族/) — O contexto geral e o reconhecimento dos Siraya e de outros povos Pingpu
+- [Período Holandês-Espanhol-Koxinga](https://taiwan.md/history/荷西明鄭時期/) — O domínio holandês por trás dos missionários e escolas
+- [Batalha de Mattau](https://taiwan.md/history/麻豆社戰役/) — A hostilidade entre as comunidades de Sinckan e Mattau, e como os holandeses a aproveitaram
 
-## Fontes das Imagens
+## Fontes das imagens
 
 - [William Campbell (1888) / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gospel_of_St._Matthew_in_Formosan.jpg) — Domínio público
 - [Autor desconhecido / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xingang_Writing.jpg) — Domínio público
 
 ## Referências
 
-[^1]: [Estudo sobre os Documentos de Xingang](https://www.sanmin.com.tw/product/index/001385715/?from=relation) — Introdução ao livro da Academia Sinica por Li Ren-gui, organizando e traduzindo 170 documentos palavra por palavra
+[^1]: [Pesquisa sobre os Documentos de Sinckan](https://www.sanmin.com.tw/product/index/001385715/?from=relation) — Apresentação do volume de Li Jen-kuei pela Academia Sinica, organiza 170 documentos com interpretação e tradução palavra por palavra, frase por frase
 
-[^2]: [The Sinckan Script](https://isleoftime.com/en/volumes/sinckan-script) — Artigo em inglês da Isle of Time descrevendo a trajetória do texto de Xingang de ferramenta de missão para escrita de contratos nativos
+[^2]: [The Sinckan Script](https://isleoftime.com/en/volumes/sinckan-script) — Artigo em inglês do Isle of Time narrando a trajetória da escrita de Sinckan de ferramenta missionária a escrita contratual do povo
 
-[^3]: [Perguntas e Respostas sobre os Resultados da Pesquisa](https://archives.ith.sinica.edu.tw/collections_con.php?no=1) — Explicação do arquivo do Instituto de História de Taiwan da Academia Sinica sobre a origem, uso e quantidade dos documentos de Xingang
+[^3]: [Perguntas e respostas sobre resultados de pesquisa](https://archives.ith.sinica.edu.tw/collections_con.php?no=1) — Arquivo do Instituto de História de Taiwan da Academia Sinica explica a origem, período de uso e quantidade dos Documentos de Sinckan
 
-[^4]: [Reconhecimento do povo Siraya bem-sucedido; esforço para reconstruir a primeira igreja e escola holandesa de 400 anos atrás](https://udn.com/news/story/7326/9659679) — Reportagem do United Daily News de 30 de julho de 2026, registrando a chegada de Candidius em Xingangshe em 1627 e a fundação da primeira escola de Taiwan em 1636
+[^4]: [Siraya obtém reconhecimento oficial; agora busca reconstruir a primeira igreja e escola holandesas de 400 anos atrás](https://udn.com/news/story/7326/9659679) — United Daily News, 30 de julho de 2026, registra a chegada de Candidius a Sinckan em 1627 para aprender a língua e pregar, e a fundação da primeira escola de Taiwan em 1636
 
-[^5]: [Romanization and Language Planning in Taiwan](https://ctlt.twl.ncku.edu.tw/uibun/chuliau/lunsoat/english/romantw/roman-tw-v.pdf) — Artigo acadêmico de Chiang Wei-wen de 2001 (The Linguistic Association of Korea Journal 9(1)), indicando que o texto de Xingang foi o primeiro sistema de escrita romana introduzido por missionários holandeses em Taiwan
+[^5]: [Romanization and Language Planning in Taiwan](https://ctlt.twl.ncku.edu.tw/uibun/chuliau/lunsoat/english/romantw/roman-tw-v.pdf) — Artigo em inglês de Chiang Wei-wen, 2001 (The Linguistic Association of Korea Journal 9(1)), aponta que os Documentos de Sinckan são o primeiro sistema de escrita com alfabeto latino introduzido em Taiwan por missionários holandeses
 
-[^6]: [Perguntas e Respostas sobre os Resultados da Pesquisa](https://archives.ith.sinica.edu.tw/collections_con.php?no=1) — Explicação do arquivo do Instituto de História de Taiwan da Academia Sinica sobre glossários, documentos bilíngues e métodos de decodificação
+[^6]: [Perguntas e respostas sobre resultados de pesquisa](https://archives.ith.sinica.edu.tw/collections_con.php?no=1) — Arquivo do Instituto de História de Taiwan da Academia Sinica explica os vocabulários, documentos bilíngues e métodos de decifração
 
-[^7]: [Anúncio de Designação de Antiguidades Importantes da Academia Executiva](https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014250/ch05/type3/gov46/num12/OEg.pdf) — Anúncio de 2008 designando o contrato de Wang Lan-mo como antiguidade importante e explicando a tradição de herança matrilinear de terras
+[^7]: [Anúncio de designação de antiguidade importante no Diário Oficial do Yuan Executivo](https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014250/ch05/type3/gov46/num12/OEg.pdf) — Anúncio de 2008 designando o contrato de penhor de Wang Lan-mo como antiguidade importante e explicando a tradição de herança matrilinear de terras
 
-[^11]: [Contrato de penhor estabelecido pela mulher indígena Wang Lan-mo e outros em Xingangshe (Documentos de Xingang)](https://twh.boch.gov.tw/world-memory/tw_detail.aspx?id=331) — Página de recursos da Memória de Taiwan do Departamento de Patrimônio Cultural, registrando o início do contrato em 1809 e o fim em 1902, contendo chinês, língua de Xingang e japonês, refletindo a tradição de herança matrilinear de terras em Xingangshe
+[^11]: [Contrato de penhor firmado por Wang Lan-mo e outras mulheres indígenas de Sinckan no período Qing (Documento de Sinckan)](https://twh.boch.gov.tw/world-memory/tw_detail.aspx?id=331) — Página de recursos Taiwan Memory do Bureau de Patrimônio Cultural do Ministério da Cultura; registra cabeçalho de 1809, apêndice de 1902, com chinês, escrita de Sinckan e japonês, refletindo a tradição de herança matrilinear de terras em Sinckan
 
-[^8]: [O povo Siraya reconhecido com sucesso](https://www.thenewslens.com/article/181411) — Artigo de um antropólogo no The News Lens sobre a relação entre a revitalização da língua Siraya e os textos dos Documentos de Xingang
+[^8]: [Os Siraya que obtiveram reconhecimento com sucesso](https://www.thenewslens.com/article/181411) — Artigo de antropólogo no The News Lens narrando a relação entre a revitalização da língua siraya e os textos dos Documentos de Sinckan
 
-[^9]: [Peh-oe-ji, Childish Writing](https://ctlt.twl.ncku.edu.tw/uibun/chuliau/lunsoat/english/pehoeji/pehoeji-v.pdf) — Artigo de Chiang Wei-wen comparando o contexto histórico das duas ondas de movimentos do alfabeto romano: o texto de Xingang e o _Pe̍h-ōe-jī_ do século XIX
+[^9]: [Peh-oe-ji, Childish Writing](https://ctlt.twl.ncku.edu.tw/uibun/chuliau/lunsoat/english/pehoeji/pehoeji-v.pdf) — Artigo de Chiang Wei-wen comparando o contexto histórico das duas ondas de movimento com alfabeto latino: Documentos de Sinckan e Pe̍h-ōe-jī do século XIX
 
-[^10]: [Povo Siraya reconhecido como o 17º povo indígena de Taiwan](https://www.ey.gov.tw/Page/9277F759E41CCD91/0da66491-0ab1-42d7-8ecf-35340732f2dc) — O Conselho Executivo anunciou oficialmente em 30 de julho de 2026 a designação do povo Siraya como povo indígena de Taiwan
+[^10]: [Siraya reconhecido como 17º povo indígena de Taiwan](https://www.ey.gov.tw/Page/9277F759E41CCD91/0da66491-0ab1-42d7-8ecf-35340732f2dc) — Yuan Executivo anuncia oficialmente em 30 de julho de 2026 o reconhecimento dos Siraya como povo indígena de Taiwan
