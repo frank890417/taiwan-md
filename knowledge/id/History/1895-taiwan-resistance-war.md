@@ -21,16 +21,16 @@ featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
 image: '/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp'
-curation: 'incubating'
-curationReason: 'unverified'
 imageCredit: '林高志 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_Formosa_in_National_Taiwan_Museum_20180123.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/乙未之役.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:fc7bac7e7a555233'
-sourceBodyHash: 'sha256:6abb82a8cf5a2a95'
-translatedAt: '2026-11-18T13:54:33.244504+00:00'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:6dd48b99c1028485'
+sourceBodyHash: 'sha256:9ecd68f2c12a8eef'
+translatedAt: '2026-12-15T04:50:17.345973+00:00'
 ---
 
 # Perang Tahun Acar: 148 Hari Republik Demokratik Taiwan
@@ -105,31 +105,32 @@ Dia bersumpah terbuka "Hidup Mati Bersama Taiwan". Tapi diam-diam, dia berulang 
 
 21 Oktober, tentara Jepang masuk Tainan. Republik Demokratik Taiwan resmi berakhir. Dari 25 Mei sampai 21 Oktober, total 148 hari.
 
-## Satu Bendera, Satu Pertanyaan
+## Sebendera, Satu Pertanyaan
 
-Bendera latar biru macan kuning itu sekarang disimpan di Museum Nasional Taiwan[^20]. Ia salah satu bendera paling terkenal sejarah Taiwan, mewakili negara yang ada 148 hari.
+Bendera macan kuning berlatarkan biru itu kini disimpan di Museum Nasional Taiwan[^20]. Ini adalah salah satu bendera paling terkenal dalam sejarah Taiwan, mewakili sebuah negara yang berdiri selama 148 hari.
 
-Chiu Feng-chia nanti menetap di Kwangtung, mendirikan sekolah, jadi reformis pendidikan akhir Qing. 1911 Revolusi Xinhai lalu jadi Kepala Dinas Pendidikan Kwangtung. Dia tidak pernah kembali ke Taiwan[^21].
+Chiu Feng-chia kemudian bermukim di Guangdong, mendirikan sekolah, dan menjadi reformis pendidikan akhir Dinasti Qing. Setelah Revolusi Xinhai 1911, ia menjabat Kepala Dinas Pendidikan Guangdong. Ia tidak pernah kembali ke Taiwan[^21].
 
-Konsul AS di Tamsui James W. Davidson menyaksikan awal akhir Republik Demokratik, nanti tulis jadi _The Island of Formosa, Past and Present_ (1903), catatan tangan pertama bahasa Inggris paling lengkap segmen sejarah ini[^22].
-
----
-
-Tahunannya Republik Demokratik Taiwan "Yung Ching". Sebuah republik, pakai nama kekaisaran. Presiden lari, penyair lari, jenderal juga lari.
-
-Yang tinggal adalah seorang remaja Hakka sembilan belas tahun, dan empat baris puisi dia tulis di penjara.
-
-Bendera macan kuning itu di kotak kaca museum. Dia diam. Cerita 148 hari semuanya terkumpul di kain itu. Tidak ada yang tahu kalau Tang Ching-sung tidak lari, akhir cerita beda atau tidak. Tapi anak posthumous Chiang Shao-tsu besar, di Masa Pendudukan Jepang jadi pemimpin lokal Peipu[^23]. Cerita orang-orang, tidak berakhir karena perang berakhir.
+Konsul AS di Tamsui, James W. Davidson, menyaksikan langsung awal dan akhir Negara Demokratik, dan kemudian menuliskannya dalam buku _The Island of Formosa, Past and Present_ (1903), catatan pertama bahasa Inggris paling lengkap tentang sejarah ini[^22].
 
 ---
 
-**Baca Lebih Lanjut**:
+Tahun kekuasaan Negara Demokratik Taiwan disebut "Yongqing". Sebuah republik, menggunakan nama kekaisaran. Presiden lari, penyair lari, jenderal pun lari.
 
-- [Tiga Orang Asing Lihat Perang Tahun Acar: Album Fotografer, Catatan Jurnalis, Harian Pendeta](/id/history/three-foreigners-witness-1895-taiwan) — Seri D-2. Fotografer Jepang Endo Makoto, jurnalis AS Davidson, pendeta Jepang Hosokawa Nagare——tiga dokumen saksi mata bahasa asing paling penting Perang Tahun Acar, serta keterbatasan perspektif di balik ketiga dokumen itu
-- [Masa Pemerintahan Qing (清治時期)](/id/history/qing-dynasty-rule) — Perang Tahun Acar adalah titik akhir Masa Pemerintahan Qing, memahami alur dua ratus tahun pemerintahan Taiwan
-- [Masa Pendudukan Jepang (日治時期)](/id/history/japanese-colonial-era) — Republik Demokratik lenyap, titik awal Jepang memerintah Taiwan lima puluh tahun
-- [Perang Qing-Prancis (清法戰爭)](/id/history/sino-french-war-in-taiwan) — Sepuluh tahun lalu tentara Prancis menyerang Taiwan, Liu Ming-chuan pertahankan Keelung. Sepuluh tahun lalu, provinsi yang dia bangun diserahkan
-- [Robert Swinhoe (史溫侯)](/id/people/robert-swinhoe-naturalist) — Tiga puluh tahun lalu konsul Inggris di pulau yang sama mencatat sejarah alam, saat Perang Tahun Acar dunia itu sudah berakhir
+Yang tersisa adalah seorang pemuda Hakka berusia sembilan belas tahun, dan empat baris puisi yang ia tulis di penjara.
+
+Bendera macan kuning itu ada di dalam kotak kaca museum. Ia sangat tenang. Seluruh kisah 148 hari terkandung dalam selembar kain itu. Tidak ada yang tahu apakah akhirnya akan berbeda jika Tang Ching-sung tidak melarikan diri. Tetapi anak poshumous Chiang Shao-tsu tumbuh dewasa, dan menjadi pemimpin lokal di Beipu pada masa penjajahan Jepang[^23]. Beberapa kisah orang, tidak berakhir hanya karena perang berakhir.
+
+---
+
+**Bacaan Lanjutan**:
+
+- [Tiga Orang Asing Melihat Acar: Album Fotografer, Catatan Jurnalis, Harian Pendeta](/id/history/three-foreigners-witness-1895-taiwan) — Seri D-2. Fotografer Jepang Endo Makoto, jurnalis AS Davidson, pendeta Jepang Hosokawa Nagare — tiga dokumen saksi mata bahasa asing terpenting tentang Perang Acar, serta keterbatasan perspektif di balik ketiga dokumen itu
+- [Masa Pemerintahan Qing](/id/history/qing-dynasty-rule) — Perang Acar adalah titik akhir masa pemerintahan Qing, memahami alur dua ratus tahun penguasaan Taiwan
+- [Perjanjian Shimonoseki](/id/history/treaty-of-shimonoseki) — Penandatanganan, intervensi tiga negara pengembalian Liaodong, dan pasal-pasal pengcessian Taiwan
+- [Masa Penjajahan Jepang](/id/history/japanese-colonial-era) — Titik awal lima puluh tahun pemerintahan Jepang atas Taiwan setelah Negara Demokratik lenyap
+- [Perang Qing-Prancis](/id/history/sino-french-war-in-taiwan) — Sepuluh tahun lalu pasukan Prancis menyerang Taiwan, Liu Ming-chuan mempertahankan Keelung. Sepuluh tahun kemudian, provinsi yang ia bangun diserahkan
+- [Swinhoe](/id/people/robert-swinhoe-naturalist) — Tiga puluh tahun lalu konsul Inggris mencatat sejarah alam di pulau yang sama, saat Perang Acar dunia itu sudah berakhir
 
 ## Referensi
 

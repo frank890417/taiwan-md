@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:82ff83a5974bef45'
-sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-28T22:15:05.185571+00:00'
+sourceCommitSha: '089ca3afe4'
+sourceContentHash: 'sha256:193071cbcf60cee1'
+sourceBodyHash: 'sha256:c1245d3578f85670'
+translatedAt: '2026-12-15T04:39:52.937111+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada 15 Juni 1949, Taiwan menukar 40.000 Dolar Lama Taiwan menjadi 1 NT$ Dolar Baru Taiwan, berusaha menghentikan gelombang hiperinflasi yang sudah tak terkendali. Anehnya, mata uang yang sebenarnya dipakai setiap hari ini, baru secara resmi menjadi mata uang Republik Tiongkok (Taiwan) dalam peraturan perundang-undangan pada tahun 2000. Kisah Dolar Baru Taiwan oleh karena itu bukan sekadar mengganti uang kertas, melainkan juga sejarah tentang bagaimana kepercayaan, nama hukum, dan kehidupan sehari-hari saling mengejar.
@@ -90,17 +90,17 @@ Mata uang biasanya dibayangkan sebagai benda yang berlaku secara nasional, namun
 
 ## Uang Kertas Mulai Menggambarkan Sebuah Pulau
 
-Gambar pada uang kertas NT$ awal sebagian besar terkait dengan tokoh politik dan lembaga pemerintah. Pada tahun 1960-an, uang kertas format horizontal mulai muncul, dengan pemandangan seperti Jembatan Xiluo, Jalan Raya Suhua, dan Mercusuar Eluanbi turut dimasukkan ke dalam uang yang beredar. Saat itu, selembar uang sepuluh dolar tidak hanya mewakili daya beli, tetapi juga membawa proyek publik dan pembangunan transportasi ke dalam dompet setiap orang. [^2]
+Gambar pada uang kertas NT$ awal banyak terkait dengan tokoh politik dan lembaga pemerintah. Pada 1960-an, uang kertas format horizontal mulai muncul, dan pemandangan seperti Jembatan Xiluo, Jalan Raya Suhua, dan Mercusuar Eluanbi pun dicetak pada uang kertas yang beredar. Saat itu selembar uang kertas sepuluh dolar tidak hanya mewakili daya beli, tetapi juga membawa proyek infrastruktur dan pembangunan transportasi ke dalam dompet setiap orang. [^2]
 
-Pada tahun 1980, Bank Sentral untuk pertama kalinya menerbitkan pecahan besar 500 dan 1.000 dolar. Pada tahun 1988, uang kertas seratus dolar berubah warna menjadi merah dan ditambahkan sistem Braille agar penyandang disabilitas visual lebih mudah mengenali nominalnya. Warna merah ini kemudian dikaitkan dengan adat masyarakat yang menyusun uang seratus dolar membentuk karakter "囍" (kebahagiaan) dalam pernikahan. [^2]
+Tahun 1980, Bank Sentral pertama kali menerbitkan uang kertas besar lima ratus dan seribu dolar. Tahun 1988, uang kertas seratus dolar diubah menjadi warna merah, dan juga ditambahkan braille, agar penyandang disabilitas visual lebih mudah mengenali nominalnya. Warna merah kemudian pun terkait dengan kebiasaan rakyat di pernikahan yang menyusun uang kertas seratus dolar membentuk karakter 「囍」 (gembira ganda). [^2]
 
-Seri baru tahun 2000 mengubah arah penggambaran. Data Bank Sentral menunjukkan bahwa pecahan yang beredar saat ini meliputi 100, 200, 500, 1.000, dan 2.000 dolar, dengan menggunakan teknologi anti-pemalsuan baru. Di antaranya, Gunung Yushan pada uang 1.000 dolar, Gunung Nanhu pada uang 2.000 dolar, serta Gunung Dabajian dan Burung Formosan Sambar (帝雉) pada uang 500 dolar, menjadikan lanskap alam dan spesies endemik sebagai bagian dari keseharian negara. [^4] [^7]
+Seri baru tahun 2000 kemudian mengubah arah gambar. Data Bank Sentral menunjukkan, nominal uang kertas berlaku saat ini mencakup seratus, dua ratus, lima ratus, seribu, dan dua ribu dolar, dan menggunakan teknologi anti-pemalsuan baru. [^4] Balikkan ketiga uang kertas terakhir ke sisi belakang, pada uang kertas lima ratus dolar terdapat Gunung Dabajian dan rusa Formosa, pada uang kertas seribu dolar terdapat Gunung Yushan dan burung mikado, pada uang kertas dua ribu dolar terdapat Gunung Nanhu dan ikan salmon masu. [^7] [^10]
 
-Penjelasan Museum Mata Uang Bank Sentral mengenai gambar pada uang kertas juga menjelaskan perubahan ini dengan sangat jelas: uang kertas dapat berfungsi seperti miniatur negara, yang melalui bangunan bersejarah, flora-fauna asli, dan pegunungan, menyajikan citra tentang bagaimana suatu tempat ingin diingat. [^7]
+Penjelasan Museum Uang Bank Sentral tentang gambar uang kertas juga menjelaskan perubahan ini dengan jelas: uang kertas bisa seperti sebuah negara miniatur, melalui bangunan sejarah, flora dan fauna asli, serta gunung-gunung untuk menampilkan wujud sebuah tempat yang ingin diingat. [^7]
 
-Ini tidak berarti uang kertas telah lepas dari politik. Gedung Kepresidenan pada uang 200 dolar tetaplah bangunan politik, dan Gunung Yushan pada uang 1.000 dolar bukanlah sekadar foto pemandangan biasa. Memilih apa yang masuk ke dalam dompet dan apa yang tetap di luar uang kertas adalah sebuah pilihan budaya. Hanya saja setelah tahun 2000, pilihan ini tidak lagi hanya berputar di sekitar tokoh politik, tetapi juga mulai menempatkan ekologi, tanah, dan lanskap lokal pada lembaran uang yang sama. [^2] [^7]
+Ini tidak berarti uang kertas sudah terlepas dari politik. Istana Presiden pada uang kertas dua ratus dolar tetap merupakan bangunan politik, Gunung Yushan pada uang kertas seribu dolar juga bukan sekadar foto pemandangan. Memilih apa yang masuk ke dompet dan apa yang tertinggal di luar uang kertas, memang merupakan sebuah pilihan budaya. Hanya saja setelah 2000, pilihan ini tidak lagi hanya berpusat pada tokoh politik, tetapi mulai menempatkan ekologi, tanah, dan lanskap lokal di atas uang kertas yang sama. [^2] [^7]
 
-📝 Catatan Kurator: Bagian belakang uang kertas bukanlah sekadar ruang kosong. Ia akan membisikkan kepadamu tentang gunung mana, bangunan mana, dan orang mana yang ingin dibawa oleh sebuah era ke dalam genggaman setiap orang.
+📝 Catatan Kurator: Belakang uang kertas bukan ruang kosong. Ia akan diam-diam memberitahu Anda, gunung mana, bangunan mana, dan orang mana yang sebuah era ingin masukkan ke tangan setiap orang.
 
 ## Kepercayaan Bukanlah Nominal Tetap
 
@@ -132,20 +132,22 @@ Meskipun NT$ baru mendapatkan nama hukumnya pada tahun 2000, ia telah dipaksa un
 
 ## Referensi
 
-[^1]: [Arsip Administrasi, Dewan Pengembangan Nasional: 40.000 ditukar menjadi 1: Penerbitan dan Peredaran NT$](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Menjelaskan reformasi moneter tahun 1949, rasio 40.000 banding 1, batas penerbitan, hiperinflasi, dan uang kertas terbatas Kinmen-Matsu berdasarkan arsip Eksekutif, Bank of Taiwan, dan Bank Sentral.
+[^1]: [Arsip Nasional Komite Pembangunan Negara: 40.000 ke 1: Penerbitan dan Peredaran New Taiwan Dollar](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Menggunakan arsip Dewan Kabinet, Bank Taiwan, dan Bank Sentral untuk menjelaskan reformasi mata uang 1949, konversi 40.000 Taiwan Dollar lama ke 1 New Taiwan Dollar, batas penerbitan, hiperinflasi, dan uang khusus wilayah Kinmen-Matsu.
 
-[^2]: [Arsip Administrasi, Dewan Pengembangan Nasional: Dari Vertikal ke Horizontal: Penerbitan dan Evolusi Uang Kertas NT$](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Melacak uang kertas format horizontal, pengoperasian kembali Bank Sentral, penerbitan terpisah di pulau luar, desain uang seratus dolar, dan perubahan sistem penerbitan langsung tahun 2000 melalui arsip negara.
+[^2]: [Arsip Nasional Komite Pembangunan Negara: Dari Vertikal ke Horizontal: Penerbitan dan Evolusi Uang Kertas New Taiwan Dollar](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Melacak uang kertas horizontal, pembukaan kembali Bank Sentral, penerbitan wilayah pulau terpencil, desain uang NT$100, dan perubahan sistem penerbitan langsung tahun 2000 melalui arsip nasional.
 
-[^3]: [Ministry of Finance Museum: Bank of Taiwan issues New Taiwan Dollar specimen note](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Dokumentasi sejarah bahasa Inggris dari Kementerian Keuangan mengenai sejarah penerbitan Dolar Taiwan dan NT$, sistem cadangan, perubahan nominal, pengambilalihan oleh Bank Sentral, dan teknologi cetak anti-pemalsuan.
+[^3]: [Museum Kementerian Keuangan: Bank Taiwan Menerbitkan Uang Kertas Contoh New Taiwan Dollar](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Sejarah bahasa Inggris Kementerian Keuangan menyusun sejarah penerbitan Taiwan Dollar dan New Taiwan Dollar, sistem cadangan, perubahan denominasi, pengambilalihan Bank Sentral, dan teknologi pencetakan anti-pemalsuan.
 
-[^4]: [Central Bank: New Taiwan Dollar Notes and Coins](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — Penjelasan Bank Sentral mengenai seri uang kertas dan koin baru tahun 2000, komposisi nominal, jenis koin, dan proporsi nilai peredaran berbagai pecahan pada tahun 2014.
+[^4]: [Bank Sentral: Uang Kertas dan Koin New Taiwan Dollar](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — Bank Sentral menjelaskan seri baru uang kertas dan koin 2000, komposisi denominasi, jenis koin, dan proporsi setiap denominasi uang kertas dalam total nilai peredaran 2014.
 
-[^5]: [Taipei Times: Taiwan in Time: How the New Taiwan dollar became the national currency](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Laporan sejarah berbahasa Inggris yang merangkum kontroversi penamaan NT$ dari mata uang lokal menjadi mata uang sah, pengoperasian kembali Bank Sentral, dan penetapan hukum tahun 2000.
+[^5]: [Taipei Times: Taiwan in Time: Bagaimana New Taiwan Dollar Menjadi Mata Uang Nasional](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Laporan sejarah bahasa Inggris menguraikan kontroversi nama New Taiwan Dollar dari mata uang lokal menjadi mata uang sah, pembukaan kembali Bank Sentral, dan penetapan hukum 2000.
 
-[^6]: [G. E. Makinen: The Taiwanese Hyperinflation and Stabilization of 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Halaman detail artikel jurnal ekonomi yang terindeks di RePEc, mencatat bibliografi dan konteks akademis penelitian inflasi dan stabilisasi Taiwan tahun 1945–1952.
+[^6]: [G. E. Makinen: Hiperinflasi Taiwan dan Stabilisasi 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Halaman detail artikel jurnal ekonomi yang terindeks RePEc, mencatat bibliografi dan konteks akademis penelitian inflasi dan stabilisasi Taiwan 1945–1952.
 
-[^7]: [Central Bank Currency Museum: The Banknote and Its Design Tell a Story](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — Museum Mata Uang Bank Sentral menjelaskan gunung, bangunan, spesies asli, dan gambar anti-pemalsuan pada uang kertas saat ini, serta menyediakan latar belakang spesifik untuk setiap desain nominal.
+[^7]: [Museum Uang Bank Sentral: Uang Kertas dan Desainnya Menceritakan Kisah](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — Museum Uang Bank Sentral menjelaskan gunung, bangunan, spesies asli, dan gambar anti-pemalsuan pada uang kertas saat ini, serta memberikan latar belakang spesifik pola setiap denominasi.
 
-[^8]: [Academia Sinica Institute of Taiwan History: Hiperinflasi Pasca-Perang di Taiwan (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Halaman bibliografi akademis dari Institut Sejarah Taiwan, Academia Sinica, menyediakan judul resmi, publikasi, dan rentang waktu penelitian Wu Tsung-min mengenai hiperinflasi pasca-perang.
+[^8]: [Institut Sejarah Taiwan Akademia Sinica: Hiperinflasi Harga Pasca-Perang Taiwan (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Halaman bibliografi akademis Institut Sejarah Taiwan Akademia Sinica, menyediakan judul resmi, publikasi, dan rentang waktu penelitian Wu Cong-min tentang hiperinflasi harga pasca-perang.
 
-[^9]: [Bank of Taiwan: Bank History](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — Halaman sejarah bahasa Inggris Bank of Taiwan yang menjelaskan latar belakang institusi dalam sistem keuangan masa penjajahan Jepang dan pasca-perang, kas negara, serta bisnis penerbitan mata uang.
+[^9]: [Bank Taiwan: Sejarah Bank](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — Halaman sejarah bahasa Inggris Bank Taiwan menjelaskan latar belakang institusionalnya dalam sistem keuangan masa kolonial Jepang dan pasca-perang, perbendaharaan, dan urusan penerbitan mata uang.
+
+[^10]: [Bank Sentral: <Uang Kertas New Taiwan Dollar>](https://www.cbc.gov.tw/public/data/issue/MONEY/a1/t02.html) — Mencantumkan pola depan dan belakang setiap denominasi uang kertas, dapat dibandingkan dengan gunung dan hewan di belakang uang NT$500, NT$1.000, dan NT$2.000.

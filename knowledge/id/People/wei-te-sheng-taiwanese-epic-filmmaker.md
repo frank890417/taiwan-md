@@ -20,10 +20,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/魏德聖.md'
-sourceCommitSha: 'c7e3d69aad'
-sourceContentHash: 'sha256:c53d9ecd803bd8cd'
-sourceBodyHash: 'sha256:9fd756dd61905363'
-translatedAt: '2026-11-27T12:14:52+08:00'
+sourceCommitSha: 'e68f61c1ab'
+sourceContentHash: 'sha256:b9fcebae450b7cc6'
+sourceBodyHash: 'sha256:8e85b124b5c4181a'
+translatedAt: '2026-12-15T05:16:25.982090+00:00'
 ---
 
 # Wei Te-sheng: Sutradara Epik Taiwan dari Yongkang 1969, dari Kesuksesan Box Office "Cape No. 7" hingga Kompetisi Utama Venesia
@@ -74,19 +74,19 @@ Seluruh perjalanan Wei Te-sheng dapat dirangkum dalam kalimat ini: "**Hanya mere
 
 ## Posisi dalam Sejarah Film Taiwan
 
-Sebelum era Wei Te-sheng, film lokal Taiwan hampir punah di pasar. Pencapaian artistik generasi "New Wave Taiwan" seperti Hou Hsiao-hsien dan Yang De-chang telah diakui secara internasional, tetapi box office mereka dalam jangka panjang tetap lesu, dan bioskop hampir sepenuhnya didominasi oleh film Hollywood dan Hong Kong.
+Sebelum Wei Te-sheng, film lokal Taiwan hampir punah dari pasar. Meskipun pencapaian artistik generasi "New Wave Taiwan" seperti Hou Hsiao-hsien dan Edward Yang telah diakui secara internasional, pendapatan box office mereka terus merosot dalam jangka panjang, dan bioskop hampir sepenuhnya menyerahkan tempat kepada film Hollywood dan Hong Kong.
 
-"Cape No. 7" bukan sekadar kesuksesan satu film; ia meyakinkan penonton Taiwan bahwa "kisah Taiwan layak ditonton", dan juga meyakinkan investor bahwa "film Taiwan bisa diproduksi". Perubahan struktural ini menjadi prasyarat bagi munculnya gelombang film komersial Taiwan berikutnya.
+《Cape No. 7》 bukan sekadar kesuksesan sebuah film; ia meyakinkan penonton Taiwan bahwa "cerita Taiwan layak untuk ditonton", sekaligus meyakinkan para investor bahwa "film Taiwan bisa diproduksi". Perubahan struktural ini menjadi prasyarat bagi berdirinya gelombang film komersial Taiwan berikutnya.
 
-Dari sudut pandang ini, signifikansi Wei Te-sheng dalam sejarah film Taiwan memiliki dua lapisan: pertama adalah karyanya sendiri (pencapaian artistik dan komersial dari "Cape No. 7" dan "Seediq Bale"), dan kedua adalah ia telah mengubah imajinasi penonton serta investor film di Taiwan terhadap apa yang disebut sebagai "film lokal"; ini adalah dampak jangka panjangnya.[^5]
+Dari sudut pandang ini, signifikansi Wei Te-sheng dalam sejarah film Taiwan memiliki dua lapisan: pertama adalah karyanya itu sendiri (pencapaian artistik dan komersial dari 《Cape No. 7》 dan 《Seediq Bale》), dan yang kedua adalah bagaimana ia mengubah imajinasi penonton serta investor film di Taiwan terhadap "film lokal"; inilah dampak jangka panjangnya. [^5]
 
-Pandangan umum menyebut film-filmnya sebagai "keajaiban", sebuah kebetulan dari pertemuan waktu, tempat, dan orang yang tepat. Namun, cara baca lainnya adalah: di balik kebetulan itu, ada seseorang yang telah menjalani jalur "membuat film pendek $\rightarrow$ mencari modal $\rightarrow$ gagal $\rightarrow$ beralih ke tema kecil $\rightarrow$ menggunakan kesuksesan kecil untuk mendapatkan modal besar" selama dua puluh tahun penuh. Keajaiban sering kali merupakan rencana cadangan yang paling panjang.
+Pandangan umum menyebut film-filmnya sebagai sebuah "keajaiban", sebuah kebetulan di mana faktor waktu, tempat, dan orang bertemu secara bersamaan. Namun, ada cara pandang lain: di balik kebetulan tersebut, terdapat seorang pria yang telah menempuh jalur "membuat film pendek → mencari pendanaan → gagal → beralih ke materi skala kecil → menggunakan kesuksesan kecil untuk mendapatkan pendanaan besar" selama dua puluh tahun penuh. Keajaiban sering kali merupakan rencana cadangan yang paling panjang.
 
-Tidak ada jalan pintas dalam dunia film. Dari jurusan teknik elektro di Yongkang hingga Kompetisi Utama Venesia, Wei Te-sheng hanya menggunakan satu metode: terus percaya, dan terus melangkah.
+Tidak ada jalan pintas dalam dunia film. Dari jurusan teknik elektro di politeknik Yongkang hingga kompetisi utama di Venesia, Wei Te-sheng hanya menggunakan satu metode: terus percaya, dan terus melangkah.
 
-Lahir di Yongkang, Tainan pada tahun 1969; menggunakan NT$500.000 untuk membuat film 5 menit yang gagal mendapat dana pada tahun 2000; meraih box office NT$530 juta pada tahun 2008; dan masuk Kompetisi Utama Venesia pada tahun 2011; garis waktu ini adalah akumulasi ketahanan, bukan sekadar keajaiban.
+Lahir di Yongkang, Tainan pada tahun 1969; pada tahun 2000 ia menggunakan NT$500.000 untuk membuat film berdurasi 5 menit namun tidak mendapatkan pendanaan; pada tahun 2008 mencapai box office NT$530 juta; dan pada tahun 2011 masuk ke kompetisi utama Venesia; garis waktu ini adalah akumulasi dari ketahanan, dan tidak ada hubungannya dengan keajaiban.
 
-**Bacaan Lanjutan**: [Mona Rudao: Pahlawan Anti-Jepang yang Terukir di Koin Dua Puluh Yuan](/id/people/mona-rudao) (Prototipe karakter utama dalam _Seediq Bale_, tentang bagaimana film membentuk kembali ingatan) | [Wei Te-sheng — Wikipedia](https://zh.wikipedia.org/zh-tw/魏德聖) | [Taiwan Film Database: Wei Te-sheng](https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12549) | [Golden Horse Awards Resmi](https://www.goldenhorse.org.tw/)
+**Bacaan Lanjutan**: [Mona Rudao: Pahlawan Anti-Jepang yang Terukir di Koin Dua Puluh Yuan](/id/people/mona-rudao) (Prototipe karakter utama 《Seediq Bale》, dan bagaimana film membentuk kembali ingatan) | [Seediq Bale](/id/culture/seediq-bale) (Produksi film itu sendiri, box office, dan kontroversi interpretasi di antara anggota suku) | [Wei Te-sheng — Wikipedia](https://zh.wikipedia.org/zh-tw/魏德聖) | [Taiwan Film Database: Wei Te-sheng](https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12549) | [Situs Resmi Golden Horse Awards](https://www.goldenhorse.org.tw/)
 
 ## Referensi
 
