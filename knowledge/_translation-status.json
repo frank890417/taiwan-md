@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T00:59:34+08:00",
-    "zhCommitHead": "ee319a6f86",
+    "lastUpdated": "2026-12-16T01:33:21+08:00",
+    "zhCommitHead": "885c2736e1",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -52,26 +52,26 @@
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1272,
+        "fresh": 1273,
         "stale": 11,
         "metadata_stale": 9,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1261,
+        "fresh": 1262,
         "stale": 19,
         "metadata_stale": 3,
-        "missing": 28,
+        "missing": 27,
         "orphan": 0
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1269,
+        "fresh": 1271,
         "stale": 14,
         "metadata_stale": 10,
-        "missing": 18,
+        "missing": 16,
         "orphan": 0
       },
       "pt": {
@@ -84,18 +84,18 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1253,
+        "fresh": 1255,
         "stale": 25,
         "metadata_stale": 10,
-        "missing": 23,
+        "missing": 21,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1272,
+        "fresh": 1274,
         "stale": 14,
         "metadata_stale": 6,
-        "missing": 19,
+        "missing": 17,
         "orphan": 0
       },
       "ru": {
@@ -71253,7 +71253,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Society/taiwanese-in-china.md",
+          "translatedFrom": "Society/台灣人在中國.md",
+          "sourceCommitSha": "f9c71970d5",
+          "sourceContentHash": "sha256:2e5c2038e2e3158f",
+          "sourceBodyHash": "sha256:c0635438c8b90856",
+          "translatedAt": "2026-12-15T08:55:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 83934,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Society/taiwanese-in-china.md",
@@ -192381,8 +192394,8 @@
           "sourceContentHash": "sha256:0367d27af918e31f",
           "sourceBodyHash": "sha256:064b95417ccd7113",
           "translatedAt": "2026-12-15T08:55:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "885c2736",
+          "translationLastModified": "2026-12-16T00:59:34+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 33876,
@@ -192423,7 +192436,20 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/awakening-taiwanese-identity-1920s.md",
+          "translatedFrom": "History/喚醒台灣人的靈魂.md",
+          "sourceCommitSha": "fd1a14ace8",
+          "sourceContentHash": "sha256:0367d27af918e31f",
+          "sourceBodyHash": "sha256:064b95417ccd7113",
+          "translatedAt": "2026-12-15T08:55:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 29865,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/History/awakening-taiwanese-identity-1920s.md",
@@ -192445,7 +192471,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/awakening-taiwanese-identity-1920s.md",
+          "translatedFrom": "History/喚醒台灣人的靈魂.md",
+          "sourceCommitSha": "fd1a14ace8",
+          "sourceContentHash": "sha256:0367d27af918e31f",
+          "sourceBodyHash": "sha256:064b95417ccd7113",
+          "translatedAt": "2026-12-15T08:55:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 40741,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/History/awakening-taiwanese-identity-1920s.md",
@@ -194397,7 +194436,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/chen-wen-chen-incident.md",
+          "translatedFrom": "History/陳文成事件.md",
+          "sourceCommitSha": "66c136136f",
+          "sourceContentHash": "sha256:a3244aa590957bf2",
+          "sourceBodyHash": "sha256:dafa85d23f1f25ff",
+          "translatedAt": "2026-12-15T08:55:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 71568,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/chen-wen-chen-incident.md",
@@ -206910,7 +206962,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/white-shirt-army.md",
+          "translatedFrom": "History/白衫軍.md",
+          "sourceCommitSha": "e5f896661c",
+          "sourceContentHash": "sha256:bf115673c16a48d7",
+          "sourceBodyHash": "sha256:bf822b082af3fdbb",
+          "translatedAt": "2026-12-15T08:55:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 44036,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/white-shirt-army.md",
@@ -207901,8 +207966,8 @@
           "sourceContentHash": "sha256:896a168b0b2dcfbb",
           "sourceBodyHash": "sha256:abedc638d5689039",
           "translatedAt": "2026-12-15T08:55:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "885c2736",
+          "translationLastModified": "2026-12-16T00:59:34+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 35250,
@@ -208504,13 +208569,39 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/constituent-assembly-taiwan-delegates.md",
+          "translatedFrom": "History/制憲國民大會與臺灣代表.md",
+          "sourceCommitSha": "f7e0226751",
+          "sourceContentHash": "sha256:b9e17fe874686bde",
+          "sourceBodyHash": "sha256:87ed93c4613562e0",
+          "translatedAt": "2026-12-15T08:55:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 35197,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/constituent-assembly-taiwan-delegates.md",
+          "translatedFrom": "History/制憲國民大會與臺灣代表.md",
+          "sourceCommitSha": "f7e0226751",
+          "sourceContentHash": "sha256:b9e17fe874686bde",
+          "sourceBodyHash": "sha256:87ed93c4613562e0",
+          "translatedAt": "2026-12-15T08:55:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 33975,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/History/constituent-assembly-taiwan-delegates.md",
@@ -208532,7 +208623,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/constituent-assembly-taiwan-delegates.md",
+          "translatedFrom": "History/制憲國民大會與臺灣代表.md",
+          "sourceCommitSha": "f7e0226751",
+          "sourceContentHash": "sha256:b9e17fe874686bde",
+          "sourceBodyHash": "sha256:87ed93c4613562e0",
+          "translatedAt": "2026-12-15T08:55:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 47783,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -208618,8 +208722,8 @@
           "sourceContentHash": "sha256:8869f7703822764e",
           "sourceBodyHash": "sha256:5d310177c603136c",
           "translatedAt": "2026-12-15T08:55:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "885c2736",
+          "translationLastModified": "2026-12-16T00:59:34+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 33524,
