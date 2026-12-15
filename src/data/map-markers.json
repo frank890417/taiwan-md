@@ -10494,6 +10494,17 @@
     "city": "台北"
   },
   {
+    "title": "تأسيس مقاطعة تايوان: أجبرت السفن الحربية الفرنسية على إنشاء مقاطعة، عاصمة المقاطعة نصف مبنية وغادر الحاكم أولاً",
+    "lat": 24.153811,
+    "lng": 120.677053,
+    "category": "history",
+    "region": "central",
+    "link": "/history/taiwan-provincial-status",
+    "lang": "zh-TW",
+    "desc": "في 12 أكتوبر 1885، أصدرت محكمة تشينغ مرسوماً بتغيير حاكم فوجيان إلى حاكم تايوان، وتمت ترقية تايوان من دائرة في فوجيان إلى مقاطعة فوجيان-تايوان، وتولى ليو مينغ تشوان منصب أول حاكم. في ست سنوات، بدأت السكك الحديدية، التلغراف، الخدمة البريدية، إصلاح ضريبة الأراضي، واستصلاح الأراضي في وقت واحد، وزادت ضريبة الأراضي على الورق إلى أكثر من ثلاثة أضعاف المبلغ الأصلي، وقدمت فوجيان 440,000 تيل سنوياً كرواتب عسكرية. أثار مسح أراضي تشانغهوا عام 1888 حادثة شي جيودوان، واستقال ليو مينغ تشوان عام 1891، وتوقف بناء عاصمة المقاطعة في تشيتو. عاشت هذه المقاطعة عشر سنوات فقط، وتنازلت لليابان عام 1895، تاركةً عاصمة المقاطعة غير المكتملة برج بوابة شمالية وقاعات امتحان.",
+    "city": "台中"
+  },
+  {
     "title": "صناعة الملح في تايوان: ثلاثمائة وثمانية وثلاثون عامًا من التبخير الشمسي، كيف غيّرت وجودها بعد التصنيع",
     "lat": 23.004527,
     "lng": 120.221756,
@@ -11328,6 +11339,17 @@
     "lang": "en",
     "desc": "A 1.2-kilometer street in Taipei, named Sakuma-chō during the 1922 town name reform, and only receiving its current name in 1947 by borrowing \"Guling\" from Mount Lu in Jiangxi. In 1945 the Japanese were repatriated; books they couldn''t take were sold cheaply along the street, and Songlin Bookstore opened the same year, making this Taiwan''s first used-book street, with over 200 shops at its peak. In 1961, 16-year-old Mao Wu stabbed 15-year-old Liu Min to death on the street; 30 years later Edward Yang made it into a 237-minute film. The bookstalls moved to Guanghua Market starting in 1974, while the palace-style museum complex and the 1921 lotus pond remain in place.",
     "city": "台北"
+  },
+  {
+    "title": "Keelung City: The Closest Port to Taipei, Yet the Most Overlooked by It",
+    "lat": 25.120297,
+    "lng": 121.745975,
+    "category": "geography",
+    "region": "north",
+    "link": "/en/geography/keelung-city",
+    "lang": "en",
+    "desc": "At four in the morning, the Kan-a-ding Fish Market is still filled with the sounds of auctions. Wholesalers shout prices in Hokkien, and within seconds, a basket of fish travels from fishing boats in Hualien, Yilan, or Badouzi to a Japanese restaurant in Taipei's Eastern District. In 1626, Spaniards planted their flag on Heping Island; in 1875, Shen Baozhen changed the name from 'Ji-long' (Chicken Cage) to 'Ji-di Chang-long'; and by 1984, it had become the world's seventh-largest container port. Then, three things happened simultaneously: Kaohsiung Port surpassed it, Taoyuan Airport opened, and the mining industry collapsed. Today, 360,000 people live here, with 39% commuting to Taipei for work. What Taipei sees is decline; what the ocean sees is a port that has never left its place.",
+    "city": "基隆"
   },
   {
     "title": "Lin An-Tai Old House: You Can Dismantle a House, but Not a Piece of Taipei",
@@ -12353,6 +12375,17 @@
     "city": "高雄"
   },
   {
+    "title": "Pinuyumayan : à treize ans, les jeunes entrent au foyer communautaire ; huit sociétés et dix tribus préservent les rites annuels de la plaine de Taïdong",
+    "lat": 22.695377,
+    "lng": 121.028625,
+    "category": "culture",
+    "region": "east",
+    "link": "/culture/puyuma",
+    "lang": "zh-TW",
+    "desc": "Fin 2025, on dénombrait 16 472 personnes enregistrées comme Pinuyumayan, vivant principalement à Taïdong et dans le canton de Beinan. À environ 13 ans, les garçons intègrent un foyer communautaire pour suivre une formation par classes d'âge, progressant lors du Grand Festival de Chasse fin décembre. De l'époque Qing avec le chef Pinadray vers 1788 jusqu'à la défense menée par Chen Tada en 1896, cette société matrilinéaire a su préserver son autonomie décisionnelle face aux pouvoirs extérieurs, des maisons des ancêtres aux enjeux contemporains de Zhiben.",
+    "city": "台東"
+  },
+  {
     "title": "Les lanternes célestes : signal de paix en 1820, 326 kilogrammes de déchets forestiers en 2019, les mêmes habitants de Pingxi portant deux identités",
     "lat": 25.024539,
     "lng": 121.740853,
@@ -13255,6 +13288,17 @@
     "city": "台南"
   },
   {
+    "title": "डाडू साम्राज्य: डच लोग उन्हें मध्याह्न का राजा कहते थे, बाहर निकलते समय केवल एक या दो अनुचर साथ होते थे",
+    "lat": 24.142047,
+    "lng": 120.675764,
+    "category": "history",
+    "region": "central",
+    "link": "/history/kingdom-of-middag",
+    "lang": "zh-TW",
+    "desc": "1638 में, डच ईस्ट इंडिया कंपनी को चीनी व्यापारियों से पता चला कि ताइवान के मध्य भाग में एक सरदार 18 गांवों पर शासन करता था। चीनी उसे डाडू वांग (बड़े पेट का राजा) कहते थे, डच लोग उसे केइज़र वैन मिडैग (मध्याह्न का राजा) लिखते थे। वह डाडू नदी के मुहाने पर स्थित डाडू दक्षिणी गांव में रहता था, उसके अधीन पापोरा, बाबुजा, बाजे, होंग्या चार भाषा समूह थे। बाहर निकलने पर भी उसके साथ केवल एक या दो अनुचर होते थे, और उसके पास अधीनस्थों के जीवन-मरण का निर्णय लेने का अधिकार भी नहीं था। बाहरी लोगों द्वारा साम्राज्य कहे जाने वाले इस अंतर-कबायली गठबंधन ने बाद में क्रमशः डच, झेंग शासन और चिंग साम्राज्य का सामना किया, और अंततः समुदाय के लोग पुली चले गए।",
+    "city": "台中"
+  },
+  {
     "title": "ताइचुंग बंदरगाह: एक पत्थर ने कैसे वूची को समुद्र की ओर धकेला, और तट रेखा को फिर से लिख दिया",
     "lat": 24.150516,
     "lng": 120.667475,
@@ -13308,6 +13352,17 @@
     "lang": "zh-TW",
     "desc": "1684 में किंग राजवंश ने ताइवान प्रांत की स्थापना की, जिसके बाद सौ से अधिक वर्षों तक समुद्र पार करने पर नियंत्रण रखा गया। बाद में इसे तीन मुख्य प्रतिबंधों के रूप में व्यवस्थित किया गया: परमिट लेना अनिवार्य है, परिवार साथ लाने की अनुमति नहीं है, और ग्वांगडोंग (Guangdong) के लोगों पर रोक है। परिवार लाने के प्रतिबंध को 'पाँच प्रतिबंध और चार ढील' के रूप में जाना जाता है, जो 1732, 1746 और 1760 में तीन बार अस्थायी रूप से हटाए गए थे। 1788 में फु कांग-आन (Fu Kang-an) ने इसे समाप्त करने का प्रस्ताव दिया और 1790 के बाद ही यह स्थिर हुआ। प्रतिबंध अवैध तस्करी को नहीं रोक सके; 1811 तक ताइवान में हान आबादी लगभग 1.94 मिलियन हो गई थी। इन प्रतिबंधों का सबसे गहरा प्रभाव जनसांख्यिकीय संरचना पर पड़ा, जिससे पुरुषों की संख्या महिलाओं से अधिक हो गई और सामाजिक संघर्ष बढ़े। 1875 में शेन बाओ-झेन (Shen Baozhen) द्वारा आदिवासी क्षेत्रों के प्रबंधन के साथ ही ये सभी प्रतिबंध पूरी तरह समाप्त हुए।",
     "city": "彰化"
+  },
+  {
+    "title": "झेंग केशुआंग: 12 वर्ष की आयु में यानपिंग वांग की गद्दी पर बिठाए गए, दो वर्ष बाद मुंडन कराकर किंग के सामने आत्मसमर्पण किया, जिससे तुंगनिंग का अंत हुआ।",
+    "lat": 23.571859,
+    "lng": 119.58328,
+    "category": "history",
+    "region": "islands",
+    "link": "/history/zheng-keshuang",
+    "lang": "zh-TW",
+    "desc": "मार्च 1681 में, झेंग जिंग के निधन के दो दिन बाद, रीजेंट झेंग केजांग की हत्या कर दी गई, और 12 वर्षीय (आभासी आयु) झेंग केशुआंग को उनके ससुर फेंग शिफान द्वारा यानपिंग वांग के रूप में प्रतिष्ठित किया गया। 1683 में पेंघु समुद्री युद्ध में ल्यू गुओशुआन बुरी तरह हार गए, अदालत ने दो बार आत्मसमर्पण पत्र प्रस्तुत किए, झेंग केशुआंग ने मुंडन कराकर किंग पोशाक धारण की, तुंगनिंग का 21 वर्षीय शासन समाप्त हुआ, वे बीजिंग चले गए और ड्यूक की उपाधि प्राप्त की, 1707 में उनका निधन हो गया। देश खोने की जिम्मेदारी एक किशोर पर आ पड़ी, लेकिन सत्ता कभी उनके हाथ में नहीं रही, शासन उनके भाई के हत्यारे ससुर फेंग शिफान और पराजित सेनापति ल्यू गुओशुआन के बीच विभाजित था, 13 वर्षीय उन्होंने शायद ही कोई बयान छोड़ा हो।",
+    "city": "澎湖"
   },
   {
     "title": "ई-डा वर्ल्ड: काऊशुंग की पहाड़ियों पर बसा एक शहर, थीम पार्क तो बस इसका प्रवेश द्वार है",
@@ -15114,6 +15169,17 @@
     "city": "台北"
   },
   {
+    "title": "アジアの孤児：原稿用紙を田舎に隠して警察を逃れ、胡太明は三つの場所でよそ者になった",
+    "lat": 24.801405,
+    "lng": 120.964094,
+    "category": "culture",
+    "region": "north",
+    "link": "/ja/culture/orphan-of-asia",
+    "lang": "ja",
+    "desc": "1943年、呉濁流は日本警察の監視下で日文長編小説を起稿し、書き上げた原稿用紙を田舎に分散して隠し、1945年に完成、1946年に『胡志明』の名で四篇を出版。主人公の胡太明は台湾で日本人に差別され、日本で中国人留学生に疑われ、南京で日本のスパイとして逮捕される。1956年東京版で『アジアの孤児』と改題され、この五文字は後に台湾人がアイデンティティの境遇を語る際に最もよく引用される比喩となった。",
+    "city": "新竹"
+  },
+  {
     "title": "排灣族のガラスビーズ（qata）：一つのビーズが継承する部族の責任",
     "lat": 22.689894,
     "lng": 120.482338,
@@ -15400,6 +15466,17 @@
     "city": "台北"
   },
   {
+    "title": "台湾新文学運動：東京の留学生による雑誌創刊と、彰化の医師が綴った「秤（はかり）」の物語",
+    "lat": 24.075766,
+    "lng": 120.533893,
+    "category": "culture",
+    "region": "central",
+    "link": "/ja/culture/taiwan-new-literature-movement",
+    "lang": "ja",
+    "desc": "1920年7月16日、東京の台湾人留学生が『台湾青年』を創刊し、陳炘（チェン・シン）が創刊号で文学と職務について論じた。1924年には張我軍（ジャン・ウォージェン）が『台湾民報』に二つの論文を連載し、新旧文学論争に火をつけた。1926年には頼和（ライ・ホー）が〈一桿稱仔〉を執筆。1930年には黄石輝（ファン・シーフイ）と郭秋生（グオ・チュウシェン）が台湾語による文学論争を再燃させ、1934年には台湾文芸聯盟が設立され、楊逵（ヤン・クイ）の〈送報伕〉が同年、東京の文壇に認められた。1937年に漢文欄が廃止されると、運動は日本語という「衣」を纏うことを余儀なくされ、言語はこの運動を通じて一貫して戦場となった。",
+    "city": "彰化"
+  },
+  {
     "title": "紙傘：雨具から芸術へ、台湾客家文化の百年の栄光を支える",
     "lat": 22.631812,
     "lng": 120.294294,
@@ -15422,14 +15499,14 @@
     "city": "金門"
   },
   {
-    "title": "台湾の宗教信仰：恐怖の中から成長した信仰の帝国",
+    "title": "台湾の宗教信仰：恐怖の中から成長した信仰帝国",
     "lat": 25.026355,
     "lng": 121.557435,
     "category": "culture",
     "region": "north",
     "link": "/ja/culture/taiwan-religion-and-temple-culture",
     "lang": "ja",
-    "desc": "世界で最も寺院密度が高く、宗教の自由度でアジア第2位を誇るこの島では、民間信仰の二大勢力である「王爺」と「媽祖」の歴史的起源がいずれも疫病や死に関連しています。17世紀に軍事移民が神像と共に黒水溝（台湾海峡）を渡った時代から、2025年の自由度報告における94点というスコアまで。1953年に一貫道が禁止され、1987年の解厳後に初めて合法化された経緯や、四大仏教宗派と長老派教会が政教関係においてそれぞれ異なる道を歩んできた歴史。台湾の信仰は経典の中ではなく、街角に漂う線香の煙の中にあります。",
+    "desc": "世界で最も寺院密度が高く、宗教の自由度ランキングでアジア第2位を誇るこの島では、民間で称される二大信仰である「王爺」と「媽祖」の歴史的起源がいずれも疫病や死に関連しています。17世紀に軍事移民が神像と共に黒水溝（台湾海峡）を渡った時代から、2025年の自由度報告における94点というスコアまで。1953年に一貫道が禁止され、1987年の解厳後に初めて合法化された経緯や、四大仏教宗派と長老派教会が政教関係において異なる道を歩んできた歴史など、台湾の信仰は経典の中ではなく、街角に漂う線香の煙の中にあります。",
     "city": "台北"
   },
   {
@@ -15541,6 +15618,17 @@
     "lang": "ja",
     "desc": "エレベーターのボタンが3階から直接5階へ飛び、ウェイターが4人の客を「3+1人」と言うのは、「四（シー）」と「死（シー）」の発音が似ているため、社会全体が集団的に避けているからです。桃園龜山にある林口長庚醫院が地名を借用し、ナンバープレート「AMG-8888」が2017年にNT$889,000で競売されました。結婚の祝儀は偶数を重んじ、「4」と「8」を避けます。北部の人々の「四」への敏感さは南部ほど強くなく、商業施設では最大公約数的に統一して避けています。階層、メニュー、祝儀の金額に至るまで、数字は単なる数字ではなく、希望と恐怖の担い手なのです。",
     "city": "桃園"
+  },
+  {
+    "title": "台湾アイデンティティ：1992年は17.6%が「台湾人」と回答、2026年上半期には63.1%に到達",
+    "lat": 25.027899,
+    "lng": 121.570649,
+    "category": "culture",
+    "region": "north",
+    "link": "/ja/culture/taiwanese-identity",
+    "lang": "ja",
+    "desc": "1992年6月、政大選挙研究センターが初めて国民に「台湾人」「中国人」「両方」のいずれかを尋ねた際、「台湾人」と答えたのはわずか17.6%、「両方」が46.4%、「中国人」が25.5%だった。34年後の2026年上半期の統合データでは、「台湾人」63.1%、「両方」30.7%、「中国人」2.5%とほぼ逆転。この曲線の裏には、1920年代に知識人が「台湾人」を語り、戦後学校で「中国人」を教え、民主化後に選挙と危機が答えを押し戻し、先住民族と新住民が「台湾人」という名が単一の血統ではないことを思い出させた、百年にわたるアイデンティティの書き換えがある。",
+    "city": "台北"
   },
   {
     "title": "台湾の婚喪喜慶と人生礼俗",
@@ -17138,14 +17226,14 @@
     "city": "新北"
   },
   {
-    "title": "艋舺：清領時代の台北で最も賑わった場所、現在は台北で平均年齢が最も高い区",
+    "title": "艋舺：清国統治下の台北で最も賑わった場所、現在は台北で平均年齢が最も高い区",
     "lat": 25.032324,
     "lng": 121.559162,
     "category": "geography",
     "region": "north",
     "link": "/ja/geography/bangka",
     "lang": "ja",
-    "desc": "艋舺はケタガラン語で「丸木舟」を意味する音訳です。1738年、泉州三邑の人々が共同出資で龍山寺を建立しました。これは清廷が台北府を設置するより137年早いことでした。1853年、頂下郊拼という大規模な械闘が起こり、敗れた同安人を大稻埕へと追いやり、北台湾における二世紀にわたる分岐の種を蒔きました。日本統治時代の1920年、萬華と改名され、1990年に万華区が設置されました。2010年には鈕承澤監督が映画『艋舺』を撮影し、現在では高齢化指数320.78%で市内最高となっていますが、しかし、午前6時の廟前広場で最初の線香が今も燃え続けています。この台北最古の街は、すでに288年の歳月を刻んでいます。",
+    "desc": "艋舺はケタガラン語で「丸木舟」を意味する音訳であり、1738年、泉州の三邑の人々が共同で龍山寺を建立しました。これは清廷が台北府を設置するより137年早いことです。1853年には頂下郊拼（てんかこうはん）という械闘が起こり、敗れた同安人を大稻埕（だいとうてい）へと追いやり、北台湾における二世紀にわたる分岐の種を蒔きました。日本統治時代の1920年、萬華（ばんか）と改名し、1990年に万華区が設置されました。2010年には鈕承澤（ニウ・チェンツェ）監督が映画『艋舺』を撮影し、現在では高齢化指数320.78%で市内最高となっていますが、しかし、午前6時の廟前広場で最初の線香が今も燃え続けており、この台北最古の街は288年の歳月を刻んできました。",
     "city": "台北"
   },
   {
@@ -17424,14 +17512,14 @@
     "city": "高雄"
   },
   {
-    "title": "基隆市：台北から最も近い港、しかし台北から最も見えない存在",
+    "title": "基隆市：台北に最も近い港でありながら、最も見過ごされている場所",
     "lat": 25.135545,
     "lng": 121.739565,
     "category": "geography",
     "region": "north",
     "link": "/ja/geography/keelung-city",
     "lang": "ja",
-    "desc": "凌晨四時の崁仔頂魚市はまだ競りの声の中にあります。仲買人が台湾語で値を叫び、数秒のうちに一籠の魚が花蓮、宜蘭、八斗子の漁船から台北東区の日本料理店へと渡ります。1626年、スペイン人が和平島に旗を立て、1875年、沈葆楨が「雞籠」を「基地昌隆」と改め、1984年にはここが世界第7位のコンテナ港となりました。そして3つのことが同時に起きました：高雄港に追い抜かれ、桃園空港が開港し、鉱業圏が崩壊したのです。今日、36万人がここに暮らし、39%が台北へ通勤しています。台北が見ているのは衰退ですが、海が見ているのは、かつて一度もその場所を離れたことのない港です。",
+    "desc": "午前4時の崁仔頂魚市場は、まだ競り声に包まれています。仲買人が台湾語で値を叫び、わずか数秒のうちに一籠の魚が花蓮、宜蘭、八斗子の漁船から台北東区の日本料理店へと運ばれていきます。1626年にスペイン人が和平島に旗を立て、1875年に沈葆楨が「雞籠」を「基地昌隆」へと改称し、1984年には世界第7位のコンテナ港となりました。その後、高雄港の追い上げ、桃園国際空港の開港、そして鉱業圏の崩壊という3つの出来事が同時に起こりました。現在、36万人がここに居住しており、その39%が台北へ通勤しています。台北が見ているのは衰退ですが、海が見ているのは、一度もその場所を離れることのない一つの港です。",
     "city": "基隆"
   },
   {
@@ -18150,6 +18238,17 @@
     "city": "台南"
   },
   {
+    "title": "三七五減租：収穫の37.5%に賃料を抑え込んだ契約、77年経ってもなお残る制度",
+    "lat": 25.032987,
+    "lng": 121.564619,
+    "category": "history",
+    "region": "north",
+    "link": "/ja/history/375-rent-reduction",
+    "lang": "ja",
+    "desc": "1949年4月14日、台湾省政府は「私有耕地租用辦法」を公布し、小作料の上限を主要作物の年間収穫量の37.5%に制限しました。3ヶ月以内に296,043戸が新契約に切り替え、契約面積は256,557ヘクタールに及びました。1951年には減租が条例として明文化され、6年の賃貸期間や書面登記も法制化されました。これにより小作農の収穫を守る一方、地主からは賃料改定や立ち退きを求める自由を奪いました。この論争は今日まで続く2万件以上の旧契約へと繋がり、小作農を保護する制度は、農地の流動化において説明を要する歴史的負担となっています。",
+    "city": "台北"
+  },
+  {
     "title": "八二三砲戦：44日間の砲火、20年間の金門の日常を残す",
     "lat": 24.445733,
     "lng": 118.37474,
@@ -18181,6 +18280,17 @@
     "lang": "ja",
     "desc": "1957年に採掘権を取得し、1974年から開採が始まった花蓮新城山の鉱場は、2017年に20年間の再開削が許可されましたが、先住民との協議同意が完了していなかったため、2021年に最高行政裁判所によって期限付きの許可が取り消されました。この判決は手続きを変えましたが、爆破を直ちに停止させるものではありませんでした。2026年の環境影響評価（環評）補完作業においても、安全確保、土地返還、操業中止計画については、部落側が引き続き追及しています。",
     "city": "花蓮"
+  },
+  {
+    "title": "台湾人の魂を呼び覚ます：医師が台湾を患者に見立て、廟口演説で自治を識字のない人々に語る",
+    "lat": 25.038965,
+    "lng": 121.567494,
+    "category": "history",
+    "region": "north",
+    "link": "/ja/history/awakening-taiwanese-identity-1920s",
+    "lang": "ja",
+    "desc": "1921年11月、蔣渭水（しょう・いすい／チャン・ウェイシュイ）が『台湾文化協会会報』創刊号に〈臨床講義〉を発表し、台湾を27歳の患者として診断、世界文化の低能児とし、病因を知識栄養失調、処方を教育・図書館・読報社の全力投入とした。その後10年間、文化演説が廟口へ入り、議会請願が15度東京へ届けられ、治警事件で18人が法廷に立った。台湾人が初めて自らの言葉で自分たちは誰かを議論した。この覚醒の輪郭もまた明確だ：語られた台湾人とは、主に漢人男性知識人が想像した台湾人である。",
+    "city": "台北"
   },
   {
     "title": "麻豆社戦役：六十三名のオランダ兵が溪に倒れ、六年後に村社全体が焼き払われた",
@@ -18216,6 +18326,17 @@
     "city": "新竹"
   },
   {
+    "title": "陳文成事件：警備総部に連行・聴取された翌日に台大で遺体発見、死因は四十年以上経っても司法的結論なし",
+    "lat": 25.025071,
+    "lng": 121.571834,
+    "category": "history",
+    "region": "north",
+    "link": "/ja/history/chen-wen-chen-incident",
+    "lang": "ja",
+    "desc": "1981年7月2日朝、アメリカ・カーネギーメロン大学統計学科助教授の陳文成（ちん・ぶんせい／チェン・ウェンチェン）が警備総部職員により台北の自宅から連行・聴取され、その理由の一つは『美麗島雑誌』への寄付支援だった。翌朝、彼の遺体が台大大学院図書館脇の芝生で発見される。警備総部報道官は早々に畏罪自殺と推測したが、遺族とアメリカ法医学者ウェンデル・ウェイクリー（Wendell Wiechert）は他殺と判断。2020年、促進転型正義委員会（促転会）の調査で他殺の可能性が自殺や事故より高く、警備総部に嫌疑ありと認定されたが、死因はいまだ司法的定論を得ていない。",
+    "city": "台北"
+  },
+  {
     "title": "嘉南大圳：水が足りないからこそ、三年輪灌が生まれた",
     "lat": 22.994782,
     "lng": 120.229241,
@@ -18246,6 +18367,17 @@
     "link": "/ja/history/chiang-state-funerals",
     "lang": "ja",
     "desc": "1975年4月5日、蔣介石が死去し、厳家淦が継任して21名の大員を治喪に派遣、軍公教は喪章を1か月佩用、娯楽施設は休業、テレビは白黒放送に切り替わった。1988年1月、蔣経国が死去し、行政院が国葬30日を発表、テレビが再び白黒に。二度の国葬では、路傍で跪迎を強いられた学生もいれば、自発的に跪き慟哭した市民もいた。二つの霊柩はともに桃園大渓に仮安置され、五指山に建設された墓園は今日まで使用されていない。",
+    "city": "台北"
+  },
+  {
+    "title": "制憲国民大会と台湾代表：南京へ送られた18の名前、憲法には台湾のための特別条項はなかった",
+    "lat": 25.036266,
+    "lng": 121.563951,
+    "category": "history",
+    "region": "north",
+    "link": "/ja/history/constituent-assembly-taiwan-delegates",
+    "lang": "ja",
+    "desc": "1946年10月、台湾から18名の制憲国民大会代表が選出された。地域、女性、原住民族の代表は省参議会臨時大会を通じて間接的に選ばれ、他にも職業団体や華僑代表が存在した。謝娥（シャ・オ／シエ・オー）は唯一の女性であり、南志信（ナン・ジーシン／ナン・ジシン）は唯一の原住民族代表であった。11月15日に南京で大会が開幕したが、法定代表2,050人のうち台湾代表は1%にも満たなかった。彼らは即時の憲法施行を求める連署を行ったが、女性枠に関する主張は原則的な記述に留められた。憲法には台湾に関する特別条項はなく、半年以内に2名の代表が二二八事件で命を落とした。",
     "city": "台北"
   },
   {
@@ -18348,6 +18480,17 @@
     "city": "新竹"
   },
   {
+    "title": "江南案と十信騒動：1984年情報局が竹聯幇を米国に派遣し作家を殺害、1985年台北十信で取り付け騒ぎ発生",
+    "lat": 25.029809,
+    "lng": 121.566169,
+    "category": "history",
+    "region": "north",
+    "link": "/ja/history/henry-liu-case-and-taipei-tenth-credit-crisis",
+    "lang": "ja",
+    "desc": "1984年10月15日、在米作家の劉宜良がカリフォルニア州の自宅ガレージで銃殺された。実行犯は竹聯幇の構成員で、背後には国防部情報局があった。それから4か月足らず後の1985年2月、台北市第十信用合作社が違法な超過融資により取り付け騒ぎを起こし、2月12日までに累計61.8億元が引き出された。一件は海外で、もう一件は国内で起きたが、同じ冬に相次いで露見し、蔣経国の晩年に直撃した。情治システムによる暗殺と合作社の違法融資が同時に陽の目を見ることになった。",
+    "city": "台北"
+  },
+  {
     "title": "平和封院：正午に鉄の扉が下ろされ、ウイルスがすでに内部にあった病院に千人以上が閉じ込められた",
     "lat": 25.032221,
     "lng": 121.563398,
@@ -18414,6 +18557,17 @@
     "city": "高雄"
   },
   {
+    "title": "大肚王国：オランダ人が「中昼の王」と呼んだ、外出時にはわずか一、二人の従者のみを連れた統治者",
+    "lat": 24.14744,
+    "lng": 120.67351,
+    "category": "history",
+    "region": "central",
+    "link": "/ja/history/kingdom-of-middag",
+    "lang": "ja",
+    "desc": "1638年、オランダ東インド会社は漢人商人から、台湾中部を18の村社が統治する領主がいることを知る。漢人は彼を「大肚王」、オランダ人は「Keizer van Middag（中昼の王）」と記した。彼は大肚渓河口の大肚南社に住み、パパウラ、パブサ、パザイ、ホンヤの4つの語族を束ねていたが、外出時には従者は一、二人のみで、属民の生死を決する権限も持たなかった。外来者に「王国」と呼ばれたこの部族連合は、後にオランダ、鄭氏政権、清朝と相次いで対峙し、最終的に人々は埔里へと移住した。",
+    "city": "台中"
+  },
+  {
     "title": "国語家庭：一枚の門札が家の門口にかけられると、食卓の言葉はまず申請して審査を受けなければならない",
     "lat": 25.026072,
     "lng": 121.558824,
@@ -18458,6 +18612,17 @@
     "city": "高雄"
   },
   {
+    "title": "319銃撃事件：投票前日に2発の銃弾が正副大統領をかすめ、銃撃犯の謎が20年以上残る",
+    "lat": 22.998837,
+    "lng": 120.23339,
+    "category": "history",
+    "region": "south",
+    "link": "/ja/history/march-19-shooting-incident",
+    "lang": "ja",
+    "desc": "2004年3月19日午後1時45分、大統領選挙前日、陳水扁と呂秀蓮が台南市金華路で遊説中に銃撃を受け、腹部と膝に軽傷を負った。翌日に29,518票差で再選された。検察は2005年、すでに死亡していた陳義雄の単独犯行と断定したが、真相調査特別委員会（真調会）は自作自演だと主張し、監察院が2009年に捜査に不備があったと指摘した。凶器の銃と遺書はいずれも行方不明となり、この事件の証拠レベルはいまだに公式な結論と国民の不信の間に留まっている。",
+    "city": "台南"
+  },
+  {
     "title": "森山松之助：三つの州庁舎と一つの裁判所で、台湾に官方の顔を描く",
     "lat": 25.034264,
     "lng": 121.562974,
@@ -18500,6 +18665,17 @@
     "lang": "ja",
     "desc": "1977年8月20日、余光中が『聯合報』副刊に「狼が来た」を発表し、毛沢東の延安講話を引用し、その中の若干の見解が国内の一部の「文芸批評」と「まさに暗合するところがある」と述べた。文壇内部の「郷土」論争は、これにより政治的色彩を帯びることとなった。1977年4月から1978年1月まで、9ヶ月余りの論争の中で、7月から11月だけで、公式と二大紙が合わせて58本の郷土文学を攻撃する記事を掲載した。高準の『詩潮』創刊号が発禁処分を受け、最後には国軍文芸大会で王昇が郷土の団結を呼びかけ、郷土への愛を国家への愛へと拡大させた。",
     "city": "台北"
+  },
+  {
+    "title": "9年間の国民義務教育：1968年9月9日、鐘の音が響き、12歳の子どもたちが試験なしで学校へ通えるように",
+    "lat": 24.454494,
+    "lng": 118.370813,
+    "category": "history",
+    "region": "islands",
+    "link": "/ja/history/nine-year-compulsory-education",
+    "lang": "ja",
+    "desc": "1968年9月9日午前9時、全国の国民中学校で一斉に開校式が挙行され、台湾の義務教育は6年間から9年間へと延長されました。小学校卒業生は学区に基づいて試験なしで入学できるようになりました。続学率は1年で約60%から77%へと急増し、140校以上の新しい中学校が新設され、生徒数は617,225人に達しました。この改革は、12歳の子どもたちを圧迫していた中学校統一入試を取り除き、農村や貧困家庭の子どもたちが教室に留まれるようにしましたが、一方で進学選別を15歳の高校入試へと押し上げ、国家が国民を形成する時間を3年延長することにもなりました。",
+    "city": "金門"
   },
   {
     "title": "蘭嶼の核廃棄物：2002年までに撤去すると約束したのに、四十年残された黄色いドラム缶",
@@ -18564,8 +18740,19 @@
     "region": "central",
     "link": "/ja/history/qing-dynasty-rule",
     "lang": "ja",
-    "desc": "1683年から1895年にかけて清朝が台湾を統治した約212年間、消極的な統治から積極的な建設へと移り、現代台湾の行政区画と漢人社会の基礎が築かれました。",
+    "desc": "1683年から1895年まで、清朝が台湾を統治した約212年間について。消極的な統治から積極的な建設へと変化し、現代台湾の行政区画と漢人社会の基礎を築きました。",
     "city": "彰化"
+  },
+  {
+    "title": "レッドシャツ軍と陳水扁（チェン・シュイビェン）事件：100元（NT$100）の寄付が総統府を包囲し、法廷は16年をかけて一案件ずつ判決を下した",
+    "lat": 25.025174,
+    "lng": 121.559135,
+    "category": "history",
+    "region": "north",
+    "link": "/ja/history/red-shirt-movement-and-chen-shui-bian-cases",
+    "lang": "ja",
+    "desc": "2006年8月、施明徳（シー・ミンデ）は一人100元の寄付を呼びかけ、10日間で1.1億元を超える資金を集めた。9月9日にはレッドシャツ軍が凱達格蘭大道に集結し、9月15日の包囲デモでは警察の推計で13万人、本部発表では50万人が参加した。同年11月、呉淑珍（ウー・シュージェン）氏が国務機要費問題で起訴され、陳水扁氏は退任後に勾留された。2009年の第一審で無期懲役の判決を受け、確定後の執行期間は20年とされたが、2015年に保外就医となった。街頭では即時の退陣が求められたが、法廷では汚職、マネーロンダリング、政治献金といった案件が一つずつ個別に審理され、国務機要費事件は2022年の法改正により免訴となった。",
+    "city": "台北"
   },
   {
     "title": "台湾の未来決議文：二文字「目前」が27年間支え続けたもの",
@@ -18601,14 +18788,14 @@
     "city": "桃園"
   },
   {
-    "title": "新港文書：オランダ人離脱から150年後も、シラヤ族はローマ字で契約を交わしていた",
+    "title": "新港文書：オランダ人離脱から150年後も、シラヤ族はローマ字で契約を結んでいた",
     "lat": 22.99152,
     "lng": 120.231103,
     "category": "history",
     "region": "south",
     "link": "/ja/history/sinckan-manuscripts",
     "lang": "ja",
-    "desc": "1636年にオランダ人宣教師が台南の新港社で学校を開き、民族言語をローマ字で綴るよう教えた。1662年のオランダ人離脱後も、現存する最古の契約は1683年、最新のものは1813年と、151年もの間使い続けられた。170件の土地・借用文書は、植民者が伝教用に設計した文字が平埔族（平地原住民）に引き継がれ、土地や母系継承、民族アイデンティティを守る道具となったことを証明している。",
+    "desc": "1636年にオランダ人宣教師が台南の新港社で学校を開き、族人にローマ字によるシラヤ語の綴り方を教えた。1662年のオランダ人離脱後も、現存する最古の契約は1683年、最新のものは1813年と、151年もの間使用が続いた。170件の土地・借用文書は、植民者が伝教のために設計した文字が平埔族（平地原住民）に引き継がれ、土地や母系継承、民族アイデンティティを守る道具となったことを証明している。",
     "city": "台南"
   },
   {
@@ -18940,6 +19127,17 @@
     "lang": "ja",
     "desc": "38年間の戒厳は、数千人の特務によるものではなく、全台湾の200万世帯が相互に保証し合わなければ就業、入学、結婚すらできなかった「連座保証」制度によって維持されていた。陳智雄（ちん・ヂーシウ／チェン・チーシウ）、施水環（し・シュイホアン／シー・シュイホアン）、高一生（こう・イーシャン／コー・イーシャン）、柏楊（パイヤン）――四つの名前、四つの逮捕理由、一つの共通のシステム。",
     "city": "嘉義"
+  },
+  {
+    "title": "台湾民衆党（1927–1931）：62人が聚英楼で結党、3年7か月後に警察が大会会場に入り込む",
+    "lat": 25.03499,
+    "lng": 121.563903,
+    "category": "history",
+    "region": "north",
+    "link": "/ja/history/taiwanese-peoples-party-1927",
+    "lang": "ja",
+    "desc": "1927年7月10日、台湾民衆党が台中聚英楼で設立され、62人が出席。台湾人初の合法政党であり、2019年同名政党とは無関係。文化協会の分裂から生まれ、民本政治・合理的経済・社会制度の欠陥改除を綱領とし、最盛期には15支部・党員1055人。工友総連盟結成を促し、阿片問題を国際連盟に提訴。1931年2月18日第4回大会で警察が結社禁止命令を朗読、蔣渭水ら16人を逮捕。3年7か月で合法政党の最初の実験が終わった。",
+    "city": "台北"
   },
   {
     "title": "淡江中学：一つのキャンパスに凝縮された台湾近代教育史",
@@ -20625,14 +20823,14 @@
     "city": "新北"
   },
   {
-    "title": "齊柏林：高速道路の空撮を担当した公務員、家を担保に撮影した『台湾を見つめて』",
+    "title": "齊柏林：国道の空撮を務めた公務員、自宅を担保に『台湾を観る』を制作",
     "lat": 23.756955,
     "lng": 120.681291,
     "category": "people",
     "region": "central",
     "link": "/ja/people/chi-po-lin",
     "lang": "ja",
-    "desc": "齊柏林（チー・バイリン）は、国土工程局で調達業務に携わった後、局が所有するヘリコプターに乗って高速道路の工事現場を空撮していました。定年退職まであと3年という時に公務員を辞め、母親と相談して家を担保に入れ、2013年に台湾全土で興行収入NT$2億元を突破した『台湾を見つめて』を撮影しました。2017年の続編のロケハン中に殉職しました。この映画は、台湾全土の人々に土地の傷跡を見せ、変化を起こすためには、会議、提訴、違法建築の撤去など、その変化を受け止める人々の存在が必要であることを示しました。ある人々は、彼が写真を撮る前からすでに山の麓で守り続けていたのです。",
+    "desc": "齊柏林は建設工務局で調達業務を担当していましたが、後に局が借りたヘリコプターに搭乗し、国道工事の空撮を行いました。退休まであと3年という時に公職を辞し、母親と相談して自宅を担保に入れ、2013年に台湾全土で興行収入NT$200 millionを突破した『台湾を観る』を制作しました。2017年、続編のロケハン中に遭難し、亡くなりました。この映画は台湾全土に土地の傷跡を見せ、変化を実現するにはそれを受け止める人々が必要だと示しました：会議を開き、訴訟を起こし、違法建築を撤去する。彼がカメラを向ける前から、山麓で見守り続けていた人々がいます。",
     "city": "南投"
   },
   {
@@ -20669,14 +20867,14 @@
     "city": "台北"
   },
   {
-    "title": "蔣渭水（しょう・いすい）：『臨床講義』で植民地病巣を診断した医師",
+    "title": "蔣渭水（ジャン・スイスイ）：〈臨床講義〉によって植民地の病巣を診断した医師",
     "lat": 25.026095,
     "lng": 121.560197,
     "category": "people",
     "region": "north",
     "link": "/ja/people/chiang-wei-shui",
     "lang": "ja",
-    "desc": "1921年、医師である蔣渭水は『臨床講義』を発表し、台湾を「世界の文化における低能児」と擬人化して、その病因を知識栄養失調であると診断しました。彼は台湾文化協会と最初の合法政党である台湾民衆党を創設し、生涯で十数回投獄しながら、大安病院と春風得意楼の間で覚醒のネットワークを築き、「同胞は団結すべきであり、団結こそが力強い」という実践的遺産を残しました。",
+    "desc": "1921年、医師の蔣渭水は〈臨床講義〉を発表し、台湾を「世界文化の低能児」と擬人化して、その原因を「知的な栄養不良」と診断しました。彼は台湾文化協会と初の合法政党である台湾民衆党を創設し、生涯で十数回投獄されながらも、大安医院と春風得意楼の間で覚醒のネットワークを築き、「同胞は団結すべきである、団結こそが真に力を持つ」という実践的な遺産を残しました。",
     "city": "台北"
   },
   {
@@ -22646,6 +22844,17 @@
     "link": "/ja/politics/nine-in-one-elections-explained",
     "lang": "ja",
     "desc": "九合一選挙は、9種類の地方公職が同日に投票されるものです：直轄市長、直轄市議員、県市長、県市議員、郷鎮市長、郷鎮市民代表、山地原住民区長、区民代表、村里長。任期はいずれも4年です。2026年の投票日は11月28日（土）、午前8時から開始され、投票時間は中央選挙委員会の公告に準じます。この体制が形作られたのは2014年で、台北・高雄の直轄市昇格、五都（五つの直轄市）、桃園の昇格、そして直轄市長の民選が30年かけて積み重ねられた結果です。",
+    "city": "台北"
+  },
+  {
+    "title": "潮流（洋流）：嘲笑からブランドへと変わった選挙用語と、その66万4586票の軌跡",
+    "lat": 25.037338,
+    "lng": 121.567352,
+    "category": "politics",
+    "region": "north",
+    "link": "/ja/politics/puma-shen-wave",
+    "lang": "ja",
+    "desc": "「洋流（ヤンリウ）」は、2026年台北市長選挙における沈伯洋支持者の自称であり、選挙ブランドです。この言葉は当初、嘲笑の意味を含んでいましたが、8月の寧夏夜市での街頭活動後、Threadsで爆発的な人気となりました。支持者は自らを「小さな水滴」と呼び、リボンや小物、車用ほうきなどを用いてネット上の熱狂を街へと持ち出しました。11月28日、沈伯洋は66万4586票（得票率45.69%）を獲得し、民進党の台北市長選挙史上2番目の高得票を記録しましたが、再選を果たした蔣萬安には11万7079票差で敗れました。この記事では、「洋流」がいかに形成されたか、藍緑両陣営がそれをどう解釈したか、そして選挙後のライブ配信による寄付が引き起こした政治献金法改正の議論についてまとめます。",
     "city": "台北"
   },
   {
@@ -25212,6 +25421,17 @@
     "city": "高雄"
   },
   {
+    "title": "Pinuyumayan: Aos de 13 anos, os jovens entram no clube social; oito comunidades e dez aldeias que protegem a planície de Taitung através do ritual anual",
+    "lat": 22.695116,
+    "lng": 121.027018,
+    "category": "culture",
+    "region": "east",
+    "link": "/culture/puyuma",
+    "lang": "zh-TW",
+    "desc": "No final de 2025, havia 16.472 pessoas registradas como Pinuyumayan, vivendo principalmente nas oito comunidades e dez aldeias de Taitung e de Pinuyun Xiang. Aos 13 anos, os jovens entram no clube social para treinamento por classes etárias, ascendendo de nível durante o Grande Festival de Caça em dezembro. Desde o líder Pinadray, que foi investido pelo governo Qing por volta de 1788, até a resistência liderada por Chen Da-da em 1896, esta sociedade matrilinear tem preservado sua autonomia decisória diante de poderes externos.",
+    "city": "台東"
+  },
+  {
     "title": "Lanternas do céu: o sinal de \"tudo bem\" de 1820, 326 kg de lixo florestal em 2019, a mesma gente de Pingxi carregando duas identidades",
     "lat": 25.019944,
     "lng": 121.740813,
@@ -25705,6 +25925,17 @@
     "lang": "zh-TW",
     "desc": "Em 2021, Shen Bo-yang cofundou o Black Bear Academy junto com o estudioso estratégico He Cheng-hui, contando com uma doação de NT$600 milhões de Cao Xing-cheng, com o objetivo de treinar três milhões de voluntários de defesa civil em três anos. Em fevereiro de 2024, ele ingressou no Parlamento como legislador do Partido Progressista Democrático (DPP) por lista de representação proporcional. Em 28 de outubro de 2025, tornou-se o primeiro político eleito em Taiwan a ser investigado pela China sob a acusação de \"crime de separatismo\", com a CCTV exibindo um especial de \"exposição\" que alertava: \"o próximo será você\". No dia 1º de janeiro de 2026, uma conta no Weibo da China utilizou imagens de satélite comercial para revelar as coordenadas de sua residência e local de trabalho em Taipei; ele passou o Dia dos Namorados em um voo rumo à França. Em 13 de maio, o DPP convocou oficialmente sua candidatura à prefeitura de Taipei, justamente a cidade cujas coordenadas foram marcadas pelo satélite.",
     "city": "台北"
+  },
+  {
+    "title": "William Campbell: o pastor escocês que ensinou cegos em Tainan, um dicionário que manteve o pe̍h-ōe-jī vivo até hoje",
+    "lat": 23.001036,
+    "lng": 120.224062,
+    "category": "people",
+    "region": "south",
+    "link": "/people/william-campbell",
+    "lang": "zh-TW",
+    "desc": "Em 10 de dezembro de 1871, o pastor escocês William Campbell, então com 30 anos, chegou a Takau (打狗) e permaneceu em Taiwan por 46 anos. Em 1891, alugou o Hong Gong Ci (洪公祠) em Tainan para fundar a primeira escola para cegos de Taiwan, onde mais de uma dezena de alunos aprendiam a ler a Bíblia, aritmética e ofícios manuais em braille. Em 1913, o seu \"Novo Dicionário do Dialeto de Amoy\" (廈門音新字典), com cerca de 15 000 entradas, tornou-se a obra de referência mais difundida do pe̍h-ōe-jī. Ele traduziu fontes históricas holandesas, percorreu aldeias plains indigenous (平埔) e as ilhas de Penghu (澎湖), e aceitou condecorações do governo japonês — as suas facetas de missionário, educador e agente da ordem colonial nunca se dissociaram.",
+    "city": "台南"
   },
   {
     "title": "2026 eleição para prefeito de Taipé: 72,14% de comparecimento, e os 53,74% de Chiang Wan-an",
@@ -26356,6 +26587,17 @@
     "city": "高雄"
   },
   {
+    "title": "Pinyu: Thiếu niên mười ba tuổi vào hội sở, tám xã mười bộ lạc giữ vững lễ tế năm của người Pinuyumayan tại đồng bằng Đài Đông",
+    "lat": 22.695241,
+    "lng": 121.033478,
+    "category": "culture",
+    "region": "east",
+    "link": "/culture/puyuma",
+    "lang": "zh-TW",
+    "desc": "Tính đến cuối năm 2025, có 16.472 người đăng ký hộ tịch là người tộc Pinuyumayan, sống chủ yếu tại thành phố Đài Đông và huyện Pinyu, phân bố tại tám xã mười bộ lạc. Thiếu niên khoảng 13 tuổi sẽ vào hội sở thiếu niên để huấn luyện theo cấp bậc tuổi tác, và thăng cấp trong Đại Lễ Tế năm vào cuối tháng 12. Từ thời nhà Thanh, thủ lĩnh xã Pinyu là Pinadray (比那賴) đã đến kinh đô thụ phong vào khoảng năm 1788, thế lực lan rộng khắp vùng Hậu Sơn; đến năm 1896, Trần Đạt Đạt (陳達達) đã dẫn đội trấn thủ. Từ nhà thờ tổ linh, thầy phù thủy cho đến việc hủy bỏ dự án điện quang Zhiben, xã hội mẫu hệ này luôn giữ vững phương thức tự quyết giữa các chính quyền ngoại lai.",
+    "city": "台東"
+  },
+  {
     "title": "Thân nhiệt lúc năm giờ sáng: Chuỗi cung ứng và độ tươi của canh bò Đài Nam",
     "lat": 23.000328,
     "lng": 120.22676,
@@ -26618,6 +26860,17 @@
     "lang": "zh-TW",
     "desc": "Vào lúc 10 giờ sáng ngày 31 tháng 5 năm 1945, hơn 100 máy bay ném bom B-24 thuộc Không quân số 5 Hoa Kỳ đã bay từ Philippines đến Đài Bắc, trút hàng loạt bom xuống khu vực hành chính nội thành nơi đặt Phủ Toàn quyền, Mạng Khả và Đại Đạo Đình trong vòng ba giờ. Các ghi chép phổ biến cho rằng có 117 máy bay, 3.800 quả bom và hơn 3.000 người tử vong, cùng hàng vạn người bị thương và mất nhà cửa; tuy nhiên, số lượng máy bay và bom đã được các nhà nghiên cứu đối chiếu với hồ sơ quân đội Hoa Kỳ để điều chỉnh, còn con số thương vong vẫn còn nhiều tranh cãi chưa có kết luận cuối cùng. Đây là cuộc không kích quy mô lớn nhất trong lịch sử Đài Bắc nhưng lại vắng bóng lâu dài trong sách giáo khoa sau chiến tranh.",
     "city": "台北"
+  },
+  {
+    "title": "Trịnh Khắc Tường: Lên ngôi Diên Bình Vương năm 12 tuổi, hai năm sau cạo tóc hàng Thanh kết thúc thời đại Đông Ninh",
+    "lat": 23.569612,
+    "lng": 119.582222,
+    "category": "history",
+    "region": "islands",
+    "link": "/history/zheng-keshuang",
+    "lang": "zh-TW",
+    "desc": "Tháng 3 năm 1681, hai ngày sau khi Trịnh Kinh qua đời, Giám quốc Trịnh Khắc Tạng bị sát hại, Trịnh Khắc Tường mới 12 tuổi được nhạc phụ Phùng Tích Phạm lập lên làm Diên Bình Vương. Sau thất bại trong trận hải chiến Bành Hồ năm 1683, Đông Ninh hai lần dâng biểu hàng, Trịnh Khắc Tường cạo tóc thay phục đầu hàng nhà Thanh, kết thúc 21 năm chính quyền Minh Trịnh, sau đó chuyển đến Bắc Kinh được phong công tước và qua đời năm 1707. Trách nhiệm mất nước đè nặng lên vai một thiếu niên, nhưng quyền lực chưa bao giờ nằm trong tay cậu.",
+    "city": "澎湖"
   },
   {
     "title": "E-Da World: Thành phố trên đỉnh núi ở Cao Hùng, nơi công viên chủ đề chỉ là cổng vào",

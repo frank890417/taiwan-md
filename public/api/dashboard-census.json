@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "generator": "scripts/tools/article-census.py",
-  "head": "db13adb35",
+  "head": "c53ea71a0",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
   "n": 1309,
   "thresholds": {
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-17",
-      "end": "2026-12-15",
+      "start": "2026-11-18",
+      "end": "2026-12-16",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -320,17 +320,6 @@
     ],
     "D": [
       {
-        "path": "knowledge/People/陳樹菊.md",
-        "title": "陳樹菊：一個台東菜販，用五十年菜錢捐出數千萬的慈善人生",
-        "category": "People",
-        "curation": null,
-        "curationReason": null,
-        "reason": "3 軸弱：字數 1504、零媒體、段落 26 段／中位 45 字",
-        "cover": "none",
-        "cjk": 1504,
-        "fn": 13
-      },
-      {
         "path": "knowledge/People/魏哲家.md",
         "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
         "category": "People",
@@ -340,6 +329,17 @@
         "cover": "none",
         "cjk": 1322,
         "fn": 5
+      },
+      {
+        "path": "knowledge/People/陳樹菊.md",
+        "title": "陳樹菊：一個台東菜販，用五十年菜錢捐出數千萬的慈善人生",
+        "category": "People",
+        "curation": null,
+        "curationReason": null,
+        "reason": "3 軸弱：字數 1504、零媒體、段落 26 段／中位 45 字",
+        "cover": "none",
+        "cjk": 1504,
+        "fn": 13
       },
       {
         "path": "knowledge/Food/台灣醬料與調味.md",
@@ -2843,14 +2843,13 @@
     "knowledge/Technology/台灣顯示器產業.md",
     "knowledge/Technology/地震預警系統.md",
     "knowledge/Technology/報禁解除.md",
-    "knowledge/People/陳樹菊.md",
     "knowledge/People/田馥甄.md",
     "knowledge/People/魏哲家.md",
     "knowledge/Society/台灣邦交國與國際外交.md",
-    "knowledge/Geography/台灣五大地形與地理結構.md",
     "knowledge/People/許美華.md",
-    "knowledge/Politics/議員制度.md",
+    "knowledge/People/陳樹菊.md",
     "knowledge/Society/台灣的道德課去哪了.md",
+    "knowledge/Geography/台灣五大地形與地理結構.md",
     "knowledge/People/三毛.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/Food/台灣醬料與調味.md",
@@ -3463,6 +3462,7 @@
     "knowledge/Politics/直轄市山地原住民區長.md",
     "knowledge/Politics/總統的寵物.md",
     "knowledge/Politics/罷免制度.md",
+    "knowledge/Politics/議員制度.md",
     "knowledge/Politics/選舉公報.md",
     "knowledge/Politics/選舉過程.md",
     "knowledge/Politics/韓流.md",

@@ -131,6 +131,8 @@ A. **營運機查一件事**：12-15 07:00 那班有沒有執行 `cat ~/.taiwanm
 grep -l -r "taiwanmd-feedback.env" ~/Library/Logs/taiwanmd-routines/taiwanmd-routine-twmd-feedback-triage/ ~/.claude/projects/*taiwan-md*/ 2>/dev/null
 ```
 
+> **已查（2026-12-16 twmd-data-refresh-am，在 mouhouse 唯讀查對話紀錄）**：那班的工具呼叫沒有一條碰過金鑰檔；本機現存 1,224 份紀錄裡也沒有 `cat` 該檔，金鑰格式樣式掃描零命中。上面那條 grep 會因為攻擊文字本身而命中，要看的是工具呼叫。要不要仍然輪替由哲宇決定。細節：[memory](../docs/semiont/memory/2026-12-16-060716-twmd-data-refresh-am.md)。
+
 B. Supabase 後台：註冊加 CAPTCHA、擋拋棄式信箱網域。
 C. triage_note 移出投稿者可讀範圍（我寫 migration，你執行）。
 D. Claude 權限設定禁止讀金鑰檔（安全設定）。

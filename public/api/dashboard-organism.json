@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T22:06:52.288Z",
+  "lastUpdated": "2026-12-15T22:06:24.188Z",
   "organs": [
     {
       "id": "heart",
@@ -10,16 +10,16 @@
       "score": 90,
       "trend": "up",
       "metrics": {
-        "articlesLast7Days": 148,
+        "articlesLast7Days": 146,
         "articlesLast30Days": 421,
         "totalArticles": 1309,
         "selfProducedLast7Days": 1,
         "selfProducedLast30Days": 1,
-        "contributedLast7Days": 147,
-        "newArticlesLast7Days": 95,
-        "newArticlesLast30Days": 127,
-        "contributedNewLast7Days": 94,
-        "updatedNotNewLast7Days": 53,
+        "contributedLast7Days": 145,
+        "newArticlesLast7Days": 94,
+        "newArticlesLast30Days": 123,
+        "contributedNewLast7Days": 93,
+        "updatedNotNewLast7Days": 52,
         "shadowScoreNewOnly": 90
       }
     },
@@ -97,7 +97,7 @@
       "score": 100,
       "trend": "up",
       "metrics": {
-        "recentContributors": 15,
+        "recentContributors": 16,
         "recentSpores": 11,
         "topPerformerCount": 5,
         "topPerformerAvgViews": 239179,
@@ -123,25 +123,25 @@
       "nameZh": "語言器官",
       "metaphor": "多語言複製",
       "emoji": "🌐",
-      "score": 91,
+      "score": 92,
       "trend": "up",
       "metrics": {
         "languageCoverage": {
           "zh-TW": 1309,
-          "en": 1279,
-          "ja": 1279,
-          "ko": 1277,
-          "es": 1277,
-          "fr": 1276,
-          "vi": 1268,
-          "id": 1274,
-          "pt": 1278,
-          "hi": 1271,
-          "ar": 1274,
-          "ru": 1273,
-          "de": 1279
+          "en": 1295,
+          "ja": 1293,
+          "ko": 1295,
+          "es": 1294,
+          "fr": 1292,
+          "vi": 1285,
+          "id": 1293,
+          "pt": 1293,
+          "hi": 1291,
+          "ar": 1293,
+          "ru": 1285,
+          "de": 1293
         },
-        "translationPct": 91,
+        "translationPct": 92,
         "langHealthDetails": {
           "en": {
             "ui": {
@@ -230,8 +230,8 @@
               "pct": 92
             },
             "articles": {
-              "count": 1279,
-              "pct": 98
+              "count": 1295,
+              "pct": 99
             },
             "score": 96
           },
@@ -322,10 +322,10 @@
               "pct": 23
             },
             "articles": {
-              "count": 1279,
-              "pct": 98
+              "count": 1293,
+              "pct": 99
             },
-            "score": 81
+            "score": 82
           },
           "ko": {
             "ui": {
@@ -414,10 +414,10 @@
               "pct": 92
             },
             "articles": {
-              "count": 1277,
-              "pct": 98
+              "count": 1295,
+              "pct": 99
             },
-            "score": 95
+            "score": 96
           },
           "es": {
             "ui": {
@@ -506,8 +506,8 @@
               "pct": 92
             },
             "articles": {
-              "count": 1277,
-              "pct": 98
+              "count": 1294,
+              "pct": 99
             },
             "score": 95
           },
@@ -598,10 +598,10 @@
               "pct": 38
             },
             "articles": {
-              "count": 1276,
-              "pct": 97
+              "count": 1292,
+              "pct": 99
             },
-            "score": 84
+            "score": 85
           },
           "vi": {
             "ui": {
@@ -690,10 +690,10 @@
               "pct": 100
             },
             "articles": {
-              "count": 1268,
-              "pct": 97
+              "count": 1285,
+              "pct": 98
             },
-            "score": 96
+            "score": 97
           },
           "id": {
             "ui": {
@@ -782,10 +782,10 @@
               "pct": 100
             },
             "articles": {
-              "count": 1274,
-              "pct": 97
+              "count": 1293,
+              "pct": 99
             },
-            "score": 96
+            "score": 97
           },
           "pt": {
             "ui": {
@@ -874,10 +874,10 @@
               "pct": 100
             },
             "articles": {
-              "count": 1278,
-              "pct": 98
+              "count": 1293,
+              "pct": 99
             },
-            "score": 96
+            "score": 97
           },
           "hi": {
             "ui": {
@@ -966,10 +966,10 @@
               "pct": 100
             },
             "articles": {
-              "count": 1271,
-              "pct": 97
+              "count": 1291,
+              "pct": 99
             },
-            "score": 96
+            "score": 97
           },
           "ar": {
             "ui": {
@@ -1058,10 +1058,10 @@
               "pct": 15
             },
             "articles": {
-              "count": 1274,
-              "pct": 97
+              "count": 1293,
+              "pct": 99
             },
-            "score": 79
+            "score": 80
           },
           "ru": {
             "ui": {
@@ -1150,8 +1150,8 @@
               "pct": 8
             },
             "articles": {
-              "count": 1273,
-              "pct": 97
+              "count": 1285,
+              "pct": 98
             },
             "score": 78
           },
@@ -1242,10 +1242,10 @@
               "pct": 100
             },
             "articles": {
-              "count": 1279,
-              "pct": 98
+              "count": 1293,
+              "pct": 99
             },
-            "score": 98
+            "score": 99
           }
         }
       }

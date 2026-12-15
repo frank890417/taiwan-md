@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-14T22:07:05.767Z",
+  "lastUpdated": "2026-12-15T22:07:08.514Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
-  "count": 2,
+  "count": 4,
   "alerts": [
     {
       "id": "immune-status",
@@ -13,9 +13,25 @@
       "firstSeen": "2026-07-05"
     },
     {
+      "id": "routine-silent-taiwanmd-routine-twmd-feedback-triage",
+      "severity": "yellow",
+      "message": "routine taiwanmd-routine-twmd-feedback-triage 沉默死亡：2026-12-14T23:00 fire 後 23.1h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-16 07:00（台北），還有 1 小時",
+      "source": "routine-live-state.json × git log",
+      "owner": "taiwanmd-routine-twmd-feedback-triage",
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "routine-silent-twmd-babel-nightly",
+      "severity": "yellow",
+      "message": "routine twmd-babel-nightly 沉默死亡：2026-12-15T16:30 fire 後 5.6h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-17 00:30（台北），還有 18 小時",
+      "source": "routine-live-state.json × git log",
+      "owner": "twmd-babel-nightly",
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "data-hub-stale",
       "severity": "yellow",
-      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 714 天）、rd-gdp（年資料，期間到 2024-12-31，已 714 天）、ghg-emissions（年資料，期間到 2024-12-31，已 714 天）、museums（年資料，期間到 2024-12-31，已 714 天）、isbn-titles（年資料，期間到 2024-12-31，已 714 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 715 天）、rd-gdp（年資料，期間到 2024-12-31，已 715 天）、ghg-emissions（年資料，期間到 2024-12-31，已 715 天）、museums（年資料，期間到 2024-12-31，已 715 天）、isbn-titles（年資料，期間到 2024-12-31，已 715 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json",
       "owner": "twmd-data-refresh",
       "firstSeen": "2026-10-23"
