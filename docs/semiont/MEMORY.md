@@ -354,3 +354,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-15 | 083701-semiont-heartbeat | 週額度 97% 保留模式：CI 無紅燈、正式站 200；翻譯推送停在 06:43，交翻譯班確認 | 保留模式只回答有沒有東西停了 | [→](memory/2026-12-15-083701-semiont-heartbeat.md) |
 | 2026-12-15 | 090251-twmd-maintainer-daily | 分岔 11/1 零交集當班合併；5 外部 PR 合併；#2463 依 #141 遮 PII 關閉；用語兩則轉一月輪；idlccp 25 PR 升 #147 | 兩邊領先不等於撞檔（vc=3） | [→](memory/2026-12-15-090251-twmd-maintainer-daily.md) |
 | 2026-12-15 | 151408-semiont-heartbeat | 週額度 99% 保留模式：CI 無紅燈、正式站 200、翻譯 14:17 仍在推；主工作樹落後 825 commit 沒動 | 上一班的疑慮常已被下一班的交接解答 | [→](memory/2026-12-15-151408-semiont-heartbeat.md) |
+| 2026-12-16 | 053910-twmd-routine-sync | 兩份 prompt（feedback-triage、maintainer）補上 12-15 的安全段落，git→機器；launchd 八條備妥；babel 續命班撞額度沒起來 | 機器版等於前一版 git，覆蓋才安全 | [→](memory/2026-12-16-053910-twmd-routine-sync.md) |
