@@ -9,17 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
 imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-11-29T18:55:34.267675+00:00'
+translatedAt: '2026-12-15T19:21:18.426378+00:00'
 ---
 
 # 청치 시기
@@ -88,7 +88,10 @@ translatedAt: '2026-11-29T18:55:34.267675+00:00'
 
 본문에서는 '**청치시기(清治時期)**'라는 용어를 채택했다. 대만 사학계에서 이 역사에 대한 통칭에는 이견이 존재한다: '청치'는 통치라는 지배 행위를 강조하며 어감이 비교적 중립적이다. '청령(清領, 청나라 점령)'은 주권 논쟁의 뉘앙스를 담고 있으며, 대만 주체성을 강조하는 사관에서 자주 사용된다. 두 용법 모두 학술 및 교육 현장에서 등장하며, 본문에서는 중립적 서술을 위해 '청치'를 선택했으며, 이는 어떠한 정치적 입장의 전제도 포함하지 않는다.
 
-## 더 읽기
+## 연관 읽기
 
-- [을미지역](/ko/history/1895-taiwan-resistance-war) — 청치시기의 종점: 1895년 마관조약에 의한 대만 할양과 대만민주국의 저항
-- [하서명정시기](/ko/history/dutch-spanish-and-koxinga-era) — 청치 이전의 대만 역사
+- [을미전쟁](/ko/history/1895-taiwan-resistance-war) — 청치 시기의 종점: 1895년 마관조약에 의한 타이완 할양과 타이완 민주국의 저항
+- [네덜란드 및 정성공 시기](/ko/history/dutch-spanish-and-koxinga-era) — 청치 이전의 타이완 역사
+- [번계와 원주민](/ko/history/qing-indigenous-boundary) — 1722년부터 시작된 입석, 토우구와 거듭된 경계 재획정
+- [개산무번](/ko/history/opening-the-mountains-pacifying-indigenous) — 1875년 이후 청 조정의 후산 개척과 원주민 각 부족의 저항
+- [마관조약](/ko/history/treaty-of-shimonoseki) — 1895년 타이완을 일본에 양도한 조약 본문과 그 후속 상황
