@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T16:04:35+08:00",
-    "zhCommitHead": "653a6e73d6",
+    "lastUpdated": "2026-12-15T16:26:12+08:00",
+    "zhCommitHead": "d47765095e",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1267,
+        "fresh": 1268,
         "stale": 10,
         "metadata_stale": 10,
-        "missing": 24,
+        "missing": 23,
         "orphan": 0
       },
       "ko": {
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1263,
+        "fresh": 1264,
         "stale": 17,
         "metadata_stale": 5,
-        "missing": 26,
+        "missing": 25,
         "orphan": 0
       },
       "fr": {
@@ -60,26 +60,26 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1255,
+        "fresh": 1256,
         "stale": 19,
         "metadata_stale": 3,
-        "missing": 34,
+        "missing": 33,
         "orphan": 0
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1261,
+        "fresh": 1262,
         "stale": 14,
         "metadata_stale": 10,
-        "missing": 26,
+        "missing": 25,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1270,
+        "fresh": 1271,
         "stale": 11,
         "metadata_stale": 6,
-        "missing": 24,
+        "missing": 23,
         "orphan": 0
       },
       "hi": {
@@ -126901,8 +126901,8 @@
           "sourceContentHash": "sha256:e41a183610da9c4e",
           "sourceBodyHash": "sha256:d0be44b6916cff4f",
           "translatedAt": "2026-12-15T08:55:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d4776509",
+          "translationLastModified": "2026-12-15T16:04:35+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 35807,
@@ -196064,7 +196064,20 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/dongfan-ji.md",
+          "translatedFrom": "History/東番記.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:336e60e3e9cd81ac",
+          "sourceBodyHash": "sha256:1bbe020d316bf1ff",
+          "translatedAt": "2026-12-15T08:55:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 45033,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/History/dongfan-ji.md",
@@ -202482,7 +202495,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/nine-year-compulsory-education.md",
+          "translatedFrom": "History/九年國民義務教育.md",
+          "sourceCommitSha": "e434cc3b86",
+          "sourceContentHash": "sha256:4256b0db324237cc",
+          "sourceBodyHash": "sha256:8cba30c8629a885a",
+          "translatedAt": "2026-12-15T08:55:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 38364,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -212746,8 +212772,8 @@
           "sourceContentHash": "sha256:bdcaad388379df87",
           "sourceBodyHash": "sha256:5189afcd2a39810e",
           "translatedAt": "2026-12-15T08:55:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d4776509",
+          "translationLastModified": "2026-12-15T16:04:35+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 39897,
@@ -252912,7 +252938,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Culture/puyuma.md",
+          "translatedFrom": "Culture/卑南.md",
+          "sourceCommitSha": "dbb374f21d",
+          "sourceContentHash": "sha256:cd04e03c4e4b8491",
+          "sourceBodyHash": "sha256:c390bb2758a96ae5",
+          "translatedAt": "2026-12-15T08:55:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 54120,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/puyuma.md",
@@ -255220,7 +255259,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/taiwanese-identity.md",
+          "translatedFrom": "Culture/臺灣認同.md",
+          "sourceCommitSha": "d8a9188620",
+          "sourceContentHash": "sha256:037bcb95b5f3afea",
+          "sourceBodyHash": "sha256:60c80b98cc2e9145",
+          "translatedAt": "2026-12-15T08:55:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 37769,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Culture/taiwanese-identity.md",
@@ -255229,8 +255281,8 @@
           "sourceContentHash": "sha256:037bcb95b5f3afea",
           "sourceBodyHash": "sha256:60c80b98cc2e9145",
           "translatedAt": "2026-12-15T08:55:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d4776509",
+          "translationLastModified": "2026-12-15T16:04:35+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 38244,
@@ -255239,7 +255291,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Culture/taiwanese-identity.md",
+          "translatedFrom": "Culture/臺灣認同.md",
+          "sourceCommitSha": "d8a9188620",
+          "sourceContentHash": "sha256:037bcb95b5f3afea",
+          "sourceBodyHash": "sha256:60c80b98cc2e9145",
+          "translatedAt": "2026-12-15T08:55:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 39882,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
