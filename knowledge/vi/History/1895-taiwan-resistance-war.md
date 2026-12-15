@@ -21,16 +21,16 @@ featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
 image: '/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp'
-curation: 'incubating'
-curationReason: 'unverified'
 imageCredit: '林高志 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_Formosa_in_National_Taiwan_Museum_20180123.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/乙未之役.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:fc7bac7e7a555233'
-sourceBodyHash: 'sha256:6abb82a8cf5a2a95'
-translatedAt: '2026-11-18T16:06:46.380385+00:00'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:6dd48b99c1028485'
+sourceBodyHash: 'sha256:9ecd68f2c12a8eef'
+translatedAt: '2026-12-15T05:15:51.444411+00:00'
 ---
 
 # Chiến tranh 乙未 (1895): 148 ngày của Đảo quốc Dân chủ Đài Loan
@@ -105,31 +105,32 @@ Ngày 19 tháng 10, quân Nhật tiến gần Đài Nam. Lưu Vĩnh Phúc cuối
 
 Ngày 21 tháng 10, quân Nhật bước vào Đài Nam. Đảo quốc Dân chủ Đài Loan chính thức kết thúc. Từ ngày 25 tháng 5 đến ngày 21 tháng 10, tổng cộng 148 ngày.
 
-## Một lá cờ, một câu hỏi
+## Một lá cờ, một vấn đề
 
-Lá cờ hổ vàng nền xanh hiện nay được bảo quản tại Bảo tàng Quốc gia Đài Loan[^20]. Nó là một trong những lá cờ nổi tiếng nhất trong lịch sử Đài Loan, tượng trưng cho một quốc gia tồn tại 148 ngày.
+Lá cờ hổ vàng trên nền xanh ấy hiện đang được lưu giữ tại Bảo tàng Quốc gia Đài Loan[^20]. Đây là một trong những lá cờ nổi tiếng nhất trong lịch sử Đài Loan, đại diện cho một quốc gia đã tồn tại trong vỏn vẹn 148 ngày.
 
-Khâu Phùng Giáp sau đó định cư ở Quảng Đông, thành lập các trường học, trở thành người cải cách giáo dục ở cuối nhà Thanh. Sau Cách mạng Tân Hợi năm 1911, anh ta giữ chức vụ Giám đốc Giáo dục Quảng Đông. Anh ta không bao giờ trở lại Đài Loan[^21].
+Khâu Phùng Giáp (Chiu Feng-chia) sau đó định cư tại Quảng Đông, thành lập trường học và trở thành nhà cải cách giáo dục cuối thời nhà Thanh. Sau Cách mạng Tân Hợi năm 1911, ông đảm nhiệm chức Giám đốc Sở Giáo dục Quảng Đông. Ông đã không bao giờ quay trở lại Đài Loan nữa[^21].
 
-James W. Davidson, lãnh sự Mỹ tại Đàm Thủy, đã chứng kiến sự ra đời và kết thúc của Đảo quốc Dân chủ, sau đó viết thành "Quá khứ và Hiện tại của Đảo Phúc Sơn" (1903), đây là hồ sơ toàn diện nhất bằng tiếng Anh về giai đoạn lịch sử này[^22].
+Lãnh sự Hoa Kỳ tại Tamsui (Đạm Thủy), James W. Davidson, đã trực tiếp chứng kiến toàn bộ quá trình hình thành và sụp đổ của quốc gia dân chủ này, sau đó ông đã viết thành cuốn 《Đảo Formosa, Quá khứ và Hiện tại》 (1903), đây là ghi chép sơ cấp bằng tiếng Anh đầy đủ nhất về giai đoạn lịch sử này[^22].
 
 ---
 
-Niên hiệu của Đảo quốc Dân chủ Đài Loan được gọi là "Vĩnh Thanh". Một nước cộng hòa, nhưng lại sử dụng tên của một đế chế. Tổng thống chạy rồi, nhà thơ chạy rồi, tướng quân cũng chạy rồi.
+Niên hiệu của Nền Cộng hòa Dân chủ Đài Loan là "Vĩnh Thanh". Một nền cộng hòa nhưng lại sử dụng danh xưng của đế chế. Tổng thống chạy mất, thi sĩ chạy mất, và tướng quân cũng chạy mất.
 
-Những người ở lại là một cậu bé khách gia mười chín tuổi, và bốn dòng thơ mà anh ta viết trong tù.
+Thứ còn sót lại là một thiếu niên người Khách Gia mười chín tuổi, cùng bốn dòng thơ mà cậu đã viết trong ngục tối.
 
-Lá cờ hổ vàng nằm trong tủ kính của bảo tàng. Nó rất yên tĩnh. Toàn bộ câu chuyện 148 ngày đã được chứa trong tấm vải đó. Không ai biết nếu Đường Cảnh Tuyển không chạy, kết cục có thể khác hay không. Nhưng con trai sau sinh của Tương Thiệu Tổ lớn lên, trở thành lãnh đạo địa phương ở Bắc Trúc thời kỳ Nhật trị[^23]. Có những câu chuyện của con người, sẽ không kết thúc vì chiến tranh kết thúc.
+Lá cờ hổ vàng ấy nằm trong tủ kính của bảo tàng. Nó thật tĩnh lặng. Toàn bộ câu chuyện về 148 ngày ấy đều được gói gọn trong mảnh vải đó. Không ai biết liệu nếu Đường Cảnh Tùng (Tang Ching-sung) không bỏ chạy, thì kết cục có khác đi hay không. Nhưng đứa con chưa chào đời của Khương Thiệu Tổ đã trưởng thành và trở thành một lãnh đạo địa phương tại Bắc Phố trong thời kỳ Nhật trị[^23]. Câu chuyện của một số người sẽ không kết thúc chỉ vì chiến tranh chấm dứt.
 
 ---
 
 **Đọc thêm**:
 
-- [Ba nước ngoài nhìn chiến tranh 乙未: album ảnh của thợ chụp, ghi chép của ký giả, nhật ký của linh mục](/history/ba-nuoc-ngoai-nhin-chien-tranh) — loạt D-2. Thợp chụp ảnh Nhật Bản Viễn Tây Thành Thực, ký giả Mỹ Davidson, linh mục Nhật Bản Tế Xương Lưu - ba tài liệu chứng kiến quan trọng nhất về chiến tranh 乙未 bằng tiếng ngoài, cũng như những hạn chế quan điểm đằng sau ba tài liệu này
-- [Thời kỳ Nhật trị](/vi/history/japanese-colonial-era) — Chiến tranh 乙未 là điểm cuối cùng của thời kỳ Thanh trị, giúp hiểu rõ bối cảnh hai trăm năm cai trị Đài Loan
-- [Thời kỳ Nhật trị](/vi/history/japanese-colonial-era) — Quốc gia dân chủ biến mất, sự cai trị Nhật Bản Đài Loan kéo dài năm mươi năm bắt đầu
-- [Chiến tranh Pháp-Tân](/history/sino-french-war) — Mười năm trước, quân Pháp tấn công Đài Loan, Lưu Minh Truyền giữ được Cơ Long. Mười năm sau, tỉnh mà anh ta xây dựng bị nhượng lệnh
-- [Sử Ôn Hầu](/vi/people/robert-swinhoe-naturalist) — Ba mươi năm trước, lãnh sự Anh ghi lại lịch sử tự nhiên trên cùng một hòn đảo, khi đó thế giới đó đã kết thúc
+- [Ba người nước ngoài nhìn về Ất Vị: Album ảnh của nhiếp ảnh gia, ghi chép của phóng viên, nhật ký của mục sư](/vi/history/three-foreigners-witness-1895-taiwan) — Series D-2. Nhiếp ảnh gia người Nhật Endo Makoto, phóng viên người Mỹ Davidson, và mục sư người Nhật Hosokawa Ryu — ba tài liệu chứng kiến bằng ngoại ngữ quan trọng nhất về Chiến tranh Ất Vị, cùng với những hạn chế về góc nhìn đằng sau ba tài liệu này.
+- [Thời kỳ nhà Thanh cai trị](/vi/history/qing-dynasty-rule) — Chiến tranh Ất Vị là điểm kết thúc của thời kỳ nhà Thanh cai trị, giúp hiểu rõ mạch lịch sử hai trăm năm quản lý Đài Loan.
+- [Điều ước Mã Quan](/vi/history/treaty-of-shimonoseki) — Việc ký kết, sự can thiệp của ba nước nhằm trả lại Liêu Đông và các điều khoản nhượng Đài.
+- [Thời kỳ Nhật trị](/vi/history/japanese-colonial-era) — Sau khi nền dân chủ biến mất, đây là điểm khởi đầu cho 50 năm cai trị Đài Loan của Nhật Bản.
+- [Chiến tranh Pháp - Thanh](/vi/history/sino-french-war-in-taiwan) — Mười năm trước, quân Pháp tấn công Đài Loan, Lưu Minh Truyền đã giữ vững được Cơ Long. Mười năm sau, tỉnh do ông xây dựng đã bị cắt nhượng.
+- [Swindlehurst](/vi/people/robert-swinhoe-naturalist) — Ba mươi năm trước, một lãnh sự Anh đã ghi chép về lịch sử tự nhiên trên cùng một hòn đảo này; khi Chiến tranh Ất Vị diễn ra, thế giới đó đã kết thúc.
 
 ## Tài liệu tham khảo
 

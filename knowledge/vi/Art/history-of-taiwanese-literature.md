@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:894f1af0d29b3b98'
+sourceCommitSha: 'bc7732be27'
+sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-11-17T17:56:33.448864+00:00'
+translatedAt: '2026-12-15T05:06:50.231028+00:00'
 ---
 
 # Lịch sử văn học Đài Loan
@@ -187,14 +187,14 @@ Như những gì người thơ Dư Quang Trung đã nói: "Những gì đẹp nh
 
 ## Đọc thêm
 
-- [Lục du Đài Loan](/vi/art/taiwan-travelogue) — Những tác phẩm tiểu thuyết giả dịch của Dương Song Tử, tác phẩm đầu tiên lấy được giải thưởng NBA 2024 Hoa Kỳ và giải thưởng Quốc tế Booker 2026 của văn học Đài Loan, mang theo những lời phát biểu của Dương Song Tử nói về "những câu hỏi văn học Đài Loan trăm năm"
-- [Văn học thời kỳ Nhật trị](/vi/art/taiwanese-literature-during-japanese-rule) — 1895-1945 Lại Hoà, Dương Quỳnh, Lữ Hộc Nhược, Trương Văn Hoàn những thời đại tiếng Nhật
-- [Văn học Đài Loan hậu chiến](/vi/art/postwar-taiwanese-literature) — 1945-1987 Từ mất tiếng nói, chủ nghĩa hiện đại, tranh luận đất đai cho đến sự thức tỉnh của phụ nữ, 42 năm trong thời kỳ thiết quân luật
-- [Văn học Đài Loan sau bãi bỏ thiết quân luật](/vi/art/post-martial-law-taiwanese-literature) — 1987-2000 Thế hệ trung gian của chính trị, giới tính, và sự nổ tung đa nền văn hóa
-- [Văn học Đài Loan đương đại](/vi/art/contemporary-taiwanese-literature) — Thế kỷ 21 Toàn cầu hóa, Lâm Dịch Hàm, văn học số
-- [Lâm Lương](/vi/people/lin-liang-childrens-literature) — Người xây dựng nền tảng của văn học dành cho trẻ em Đài Loan hậu chiến, 1948-2019 dùng "nghệ thuật của ngôn ngữ nông cạn" để định nghĩa "viết cho trẻ em" là một công việc nghiêm túc
-
----
+- [Du lịch Đài Loan](/vi/art/taiwan-travelogue) — tiểu thuyết giả dịch của Dương Song Tử, tác phẩm văn học Đài Loan đầu tiên giành Giải Sách Quốc gia Mỹ (National Book Award) năm 2024 và Giải Booker Quốc tế năm 2026, mang theo "trăm năm thám hỏi văn học Đài Loan" như Dương Song Tử từng nói trong lời phát biểu
+- [Văn học thời kỳ Nhật trị](/vi/art/taiwanese-literature-during-japanese-rule) — giai đoạn 1895-1945 của Lại Hòa, Dương Quý, Lữ Hách Nhược, Trương Văn Hoàn viết bằng tiếng Nhật
+- [Phong trào Văn học mới Đài Loan](/culture/台灣新文學運動) — ba cuộc tranh luận ngôn ngữ về văn thể bạch thoại, văn thể tiếng Đài và tiếng Nhật trong giai đoạn 1920-1945
+- [Á Châu Mồ Côi](/vi/culture/orphan-of-asia) — tiểu thuyết dài của Ngô Trọc Lưu hoàn thành năm 1945, "Mồ Côi" sau này trở thành ẩn dụ cho hoàn cảnh bản sắc của Đài Loan
+- [Văn học Đài Loan sau chiến tranh](/vi/art/postwar-taiwanese-literature) — 42 năm (1945-1987) thời kỳ cai cấm từ sự mất tiếng, chủ nghĩa hiện đại, tranh luận văn học quê hương đến sự thức tỉnh nữ quyền
+- [Văn học Đài Loan sau khi bỏ cai cấm](/vi/art/post-martial-law-taiwanese-literature) — thế hệ trung gian (1987-2000) bùng nổ về chính trị, giới tính, đa dạng ngôn ngữ mẹ đẻ
+- [Văn học Đài Loan đương đại](/vi/art/contemporary-taiwanese-literature) — thế kỷ 21: quốc tế hóa, Lâm Diệp Hàm, văn học số
+- [Lâm Lương](/vi/people/lin-liang-childrens-literature) — người đặt nền móng cho văn học thiếu nhi Đài Loan sau chiến tranh, 1948-2019 dùng "nghệ thuật của lời nói giản đơn" định nghĩa "viết cho trẻ em" là một công việc nghiêm túc
 
 ## Tài liệu tham khảo
 

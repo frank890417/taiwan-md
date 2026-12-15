@@ -19,18 +19,18 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-25
 lastHumanReview: false
-researchReport: reports/research/2026-04/19th-century-camphor-wars.md
-curation: 'incubating'
-curationReason: 'unverified'
+researchReport: 'reports/research/2026-04/19世紀的樟腦戰爭.md'
 image: '/article-images/history/great-camphor-tree-stopel-1898.webp'
 imageCredit: 'Karl Theodor Stöpel / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:04245348572d70d0'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-08-09T08:07:25+08:00'
+translatedAt: '2026-12-15T04:49:25.804829+00:00'
 ---
 
 > **Tóm tắt 30 giây**: Sau khi Đài Loan khai cảng năm 1860, camphor từ một loại dược liệu Trung Hoa trở thành nguyên liệu công nghiệp toàn cầu: bi-a, răng giả, phim, thuốc súng không khí cần nó. Nhưng toàn bộ cây camphor trên đảo mọc trong các vùng săn bắt của người bản địa. Năm 1868, tàu chiến Anh bắn phá cảng An Bình, buộc triều Thanh từ bỏ độc quyền camphor, được gọi là Chiến tranh camphor. Những viên đạn bắn phá là một tờ hóa đơn thuế hỗ trợ tài chính triều Thanh bốn mươi năm. Giá thực sự được thanh toán trong bốn mươi năm tiếp theo: đường bao vây quân của Lưu Minh Truyền, cục độc quyền camphor thời Nhật trị, dân số xã Đại Báo năm 1906 giảm từ hơn một ngàn xuống chỉ hơn ba trăm. Một câu viết năm 1864 bởi Sử Ôn Hầu đã được đọc trong hơn một trăm năm: "Người Trung Hoa chỉ có thể vào những vùng núi được chiếm bởi các bộ lạc hiền lành hơn".
@@ -141,15 +141,14 @@ Hóa đơn chưa kết.
 
 ## Đọc thêm
 
-- [Sử Ôn Hầu: Khi ngoại giao viên trở thành nhà tự nhiên học](/vi/people/robert-swinhoe-naturalist) — Những cung cấp tài liệu một tay của bài viết này, 〈Formosa Camphor〉 năm 1864 là tiền sử của chiến tranh camphor
-- [Thời kỳ Thanh trị](/vi/history/qing-dynasty-rule) — Khai cảng năm 1860 và thương mại tự do như thế nào tái tổ chức cấu trúc chính trị kinh tế Đài Loan
-- [Thời kỳ Nhật trị](/vi/history/japanese-colonial-era) — Cục độc quyền camphor và "khai phá núi ôn bộ tộc" như thế nào tiếp tục chính sách rừng núi cuối thời Thanh trị
-- [Lịch sử khai phá rừng Đài Loan](/vi/history/taiwan-forestry-history) — Từ camphor đến gỗ sồi, toàn bộ bối cảnh của sự khai thác rừng núi Đài Loan
-- [A Lý Sơn: Rừng của Đế chế và Cao Nhất Sinh của Đảo](/vi/history/alishan-empire-forest-and-uongu-yatauyungana) — Như thế nào sự cướp phá lâm nghiệp mở rộng tới A Lý Sơn thời Nhật trị và khủng bố Trắng sau chiến tranh
-- [Viện Lịch sử Đài Loan Quốc gia](/vi/society/national-museum-of-taiwan-history) — Lưu trữ 〈Formosa Camphor〉 năm 1864 của Sử Ôn Hầu và các tài liệu một tay khác của chiến tranh camphor của cơ quan quốc gia cấp ba (lập tức hệ thống UUID điều hành chính phủ dữ liệu mở bản quyền v1.0)
-- [Cây đưa Đài Loan](/vi/lifestyle/taiwan-street-trees) — Cùng một loại camphor, trên núi từng là nguyên liệu được cạnh tranh toàn cầu, trên đường phố chỉ bị yêu cầu chắn nắng: hai bên hẻm đường lục sắc xanh ở Tập Tập, Nam Đầu mới đó chính là nó
-
----
+- [Sử Ôn Hầu: Khi nhà ngoại giao trở thành nhà sử học tự nhiên](/vi/people/robert-swinhoe-naturalist) — Người cung cấp tư liệu gốc cho bài viết này, 〈Formosa Camphor〉 năm 1864 là tiền sử của Chiến tranh camphor
+- [Thời kỳ Thanh trị](/vi/history/qing-dynasty-rule) — Cách cảng khẩu thông thương năm 1860 tái cấu trúc chính trị - kinh tế Đài Loan như thế nào
+- [Thời kỳ Nhật trị](/vi/history/japanese-colonial-era) — Cục Camphor độc quyền và 「Khai sơn phu phiến」如何延續清治末期的山林政策
+- [Lịch sử khai thác rừng Đài Loan](/vi/history/taiwan-forestry-history) — Từ cây camphor đến gỗ thông, toàn bộ脉络rừng núi Đài Loan bị khai thác
+- [Khai sơn phu phiến](/vi/history/opening-the-mountains-pacifying-indigenous) — Cục Phu khẩn và Cục Camphor của Lữ Minh Truyền, sự kháng cự của các xã Thái Ya tại Đại Đô Khâm
+- [A Li Sơn: Lin trại của đế quốc và núi của Cao Nhất Sinh](/vi/history/alishan-empire-forest-and-uongu-yatauyungana) — Cách khai thác lâm nghiệp延伸到日治阿里山與戰後白色恐怖
+- [Bảo tàng Lịch sử Quốc gia Đài Loan](/vi/society/national-museum-of-taiwan-history) — Cơ quan cấp ba cấp quốc gia lưu trữ tư liệu gốc như 〈Formosa Camphor〉 năm 1864 của Sử Ôn Hầu về Chiến tranh camphor (hệ thống UUID của trang web典藏NMTH phát布政府資料開放授權條款 1.0 版)
+- [Cây xanh đường phố Đài Loan](/vi/lifestyle/taiwan-street-trees) — Cùng một loài cây camphor, từng là nguyên liệu tranh夺全 cầu trên núi, trên phố chỉ được yêu cầu che nắng: chính nó được trồng ở hai bên đường hầm xanh Tập Tập, Nam Đầu
 
 ## Tài liệu tham khảo
 
