@@ -49,7 +49,7 @@ The warships could not subdue them, and the government refused to act. Le Gendre
 
 The man who decided to walk into the jungle himself had an unusual backstory. He was born in 1830 in Oullins, near Lyon, France. His father was a painter and sculptor. After graduating from the University of Paris, he emigrated to America and joined the Union Army when the Civil War broke out in 1861.[^4]
 
-On May 9, 1864, at the Battle of the Wilderness, a bullet pierced his nose and left eye. He lost the contour of half his face and was promoted to colonel. After the war ended, he needed a job far from the battlefield. In 1866 he was appointed U.S. Consul at Amoy.[^5]
+On May 6, 1864, at the Battle of the Wilderness, a bullet pierced his nose and left eye. He lost the contour of half his face and was promoted to colonel. After the war ended, he needed a job far from the battlefield. In 1866 he was appointed U.S. Consul at Amoy.[^5]
 
 He could not know that this job would take him to an island, and that the island would define the rest of his life.
 
