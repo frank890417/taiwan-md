@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T17:46:15+08:00",
-    "zhCommitHead": "26ab51641a",
+    "lastUpdated": "2026-12-15T17:56:00+08:00",
+    "zhCommitHead": "2be0bb52d3",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -28,18 +28,18 @@
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1269,
+        "fresh": 1270,
         "stale": 10,
         "metadata_stale": 10,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1269,
+        "fresh": 1270,
         "stale": 12,
         "metadata_stale": 10,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       },
       "es": {
@@ -194121,7 +194121,20 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/chen-wen-chen-incident.md",
+          "translatedFrom": "History/陳文成事件.md",
+          "sourceCommitSha": "66c136136f",
+          "sourceContentHash": "sha256:a3244aa590957bf2",
+          "sourceBodyHash": "sha256:dafa85d23f1f25ff",
+          "translatedAt": "2026-12-15T08:55:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 35961,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -202525,7 +202538,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/nine-year-compulsory-education.md",
+          "translatedFrom": "History/九年國民義務教育.md",
+          "sourceCommitSha": "e434cc3b86",
+          "sourceContentHash": "sha256:4256b0db324237cc",
+          "sourceBodyHash": "sha256:8cba30c8629a885a",
+          "translatedAt": "2026-12-15T08:55:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 38227,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/History/nine-year-compulsory-education.md",
@@ -253029,8 +253055,8 @@
           "sourceContentHash": "sha256:cd04e03c4e4b8491",
           "sourceBodyHash": "sha256:c390bb2758a96ae5",
           "translatedAt": "2026-12-15T08:55:31+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2be0bb52",
+          "translationLastModified": "2026-12-15T17:46:16+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 54120,
