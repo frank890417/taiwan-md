@@ -15,7 +15,7 @@ tags:
     'new immigrants',
   ]
 subcategory: '族群文化'
-author: 'Taiwan.md Translation Team'
+author: 'Taiwan.md Contributors'
 difficulty: 3
 readingTime: 16
 featured: false
