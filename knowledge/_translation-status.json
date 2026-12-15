@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T14:12:05+08:00",
-    "zhCommitHead": "71d953e3e3",
+    "lastUpdated": "2026-12-15T14:16:12+08:00",
+    "zhCommitHead": "255f5d961d",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1265,
+        "fresh": 1266,
         "stale": 10,
         "metadata_stale": 10,
-        "missing": 26,
+        "missing": 25,
         "orphan": 0
       },
       "ko": {
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1261,
+        "fresh": 1262,
         "stale": 17,
         "metadata_stale": 5,
-        "missing": 28,
+        "missing": 27,
         "orphan": 0
       },
       "fr": {
@@ -21245,8 +21245,8 @@
           "sourceContentHash": "sha256:193071cbcf60cee1",
           "sourceBodyHash": "sha256:c1245d3578f85670",
           "translatedAt": "2026-12-15T04:39:52.937111+00:00",
-          "translationLastCommit": "4302dd03",
-          "translationLastModified": "2026-11-29T07:02:28+08:00",
+          "translationLastCommit": "255f5d96",
+          "translationLastModified": "2026-12-15T14:12:06+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 21206,
@@ -140438,8 +140438,8 @@
           "sourceContentHash": "sha256:b9fcebae450b7cc6",
           "sourceBodyHash": "sha256:8e85b124b5c4181a",
           "translatedAt": "2026-12-15T05:16:25.982090+00:00",
-          "translationLastCommit": "83a33715",
-          "translationLastModified": "2026-11-27T14:21:29+08:00",
+          "translationLastCommit": "255f5d96",
+          "translationLastModified": "2026-12-15T14:12:06+08:00",
           "inferred": false,
           "footnoteDefs": 6,
           "bytes": 13036,
@@ -151207,8 +151207,8 @@
           "sourceContentHash": "sha256:fe4a27768208a776",
           "sourceBodyHash": "sha256:27acf02a18588fce",
           "translatedAt": "2026-12-15T08:55:35+08:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "255f5d96",
+          "translationLastModified": "2026-12-15T14:12:06+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 13491,
@@ -195989,7 +195989,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/dongfan-ji.md",
+          "translatedFrom": "History/東番記.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:336e60e3e9cd81ac",
+          "sourceBodyHash": "sha256:1bbe020d316bf1ff",
+          "translatedAt": "2026-12-15T08:55:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 43547,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -203011,8 +203024,8 @@
           "sourceContentHash": "sha256:6dd48b99c1028485",
           "sourceBodyHash": "sha256:9ecd68f2c12a8eef",
           "translatedAt": "2026-12-15T04:50:17.345973+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "255f5d96",
+          "translationLastModified": "2026-12-15T14:12:06+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 18525,
@@ -208388,7 +208401,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/375-rent-reduction.md",
+          "translatedFrom": "History/三七五減租.md",
+          "sourceCommitSha": "c1912d438d",
+          "sourceContentHash": "sha256:db79400482211c72",
+          "sourceBodyHash": "sha256:c96fb5d59893732e",
+          "translatedAt": "2026-12-15T08:55:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 44985,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/History/375-rent-reduction.md",
