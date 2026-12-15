@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T10:54:15+08:00",
-    "zhCommitHead": "e413ef360a",
+    "lastUpdated": "2026-12-15T10:59:46+08:00",
+    "zhCommitHead": "430ff713cd",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1252,
+        "fresh": 1253,
         "stale": 17,
         "metadata_stale": 9,
-        "missing": 33,
+        "missing": 32,
         "orphan": 0
       },
       "ru": {
@@ -145392,8 +145392,8 @@
           "sourceContentHash": "sha256:f998e826e36ec9dc",
           "sourceBodyHash": "sha256:aba637f2b1c36d4d",
           "translatedAt": "2026-12-15T08:55:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "430ff713",
+          "translationLastModified": "2026-12-15T10:54:15+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 44178,
@@ -196401,7 +196401,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/red-shirt-movement-and-chen-shui-bian-cases.md",
+          "translatedFrom": "History/紅衫軍與扁案.md",
+          "sourceCommitSha": "768bb398a9",
+          "sourceContentHash": "sha256:c4fdaa2d18f3ff36",
+          "sourceBodyHash": "sha256:07db5244dc971700",
+          "translatedAt": "2026-12-15T08:55:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 45370,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -224748,11 +224761,11 @@
           "sourceContentHash": "sha256:e6cbdffe24ae0904",
           "sourceBodyHash": "sha256:c187ece7217d6f0a",
           "translatedAt": "2026-12-15T01:22:32.789148+00:00",
-          "translationLastCommit": "16149ba4",
-          "translationLastModified": "2026-12-05T16:09:02+08:00",
+          "translationLastCommit": "430ff713",
+          "translationLastModified": "2026-12-15T10:54:15+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 76211,
+          "bytes": 76219,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
