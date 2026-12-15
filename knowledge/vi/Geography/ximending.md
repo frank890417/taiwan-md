@@ -27,7 +27,7 @@ featured: false
 lastVerified: 2026-05-21
 lastHumanReview: false
 readingTime: 22
-researchReport: reports/research/2026-05/ximending.md
+researchReport: 'reports/research/2026-05/ximending.md'
 series: '歷史街區系列 (P0-3)'
 image: '/article-images/geography/ximending-red-house-octagonal-2021.webp'
 imageCredit: 'Outlookxp'
@@ -36,10 +36,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E9%96%80%E7%B4%8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/西門町.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:527d6f6d267c802a'
-sourceBodyHash: 'sha256:08db5a34a2ebbaab'
-translatedAt: '2026-08-09T09:26:48+08:00'
+sourceCommitSha: 'dee2cd3140'
+sourceContentHash: 'sha256:bb1bacc3d21bf1e0'
+sourceBodyHash: 'sha256:912be9845ed0e293'
+translatedAt: '2026-12-15T18:49:50.515047+00:00'
 ---
 
 # Ximending: Con phố giải trí mà người Nhật xây dựng năm 1896, 130 năm sau vẫn là khu phố trẻ nhất Đài Bắc
@@ -155,42 +155,42 @@ Những năm 1990 cuối văn hóa đường phố kiểu Mỹ bắt đầu rễ
 
 Từ những năm 2010 sau Chính quyền Đài Bắc chủ động tăng cường vị trí phong trào văn hóa phụ — từ năm 2013 tổ chức "Cosplay Quyết Chiến Ximending Lễ Hội Hoan Lạc Ximending" mỗi năm tháng 9"[^31], Nhà Đỏ Ximending từ năm 2007 từng tuần cuối tháng tạo thị trường sáng tạo, năm 2016 Tòa Thập Tự 16 Công Xưởng đổi thành bán lẻ văn hóa tạo tác sống[^14]. Những năm 2020 sau du lịch Ximending chủ yếu từ Hàn Quốc, Nhật Bản, Hồng Kông, Trung Hoa nước ngoài — năm 2024 tháng 8 2,21 triệu lượt khách, năm toàn bộ tích lũy tháng 8 20,21 triệu lượt khách, gấp đôi Đài Bắc 101[^5]. Cửa hàng Gia Lạc Phú Quế Lâm của gia tốc bán lượng quốc tịch sơn chiếu khách Hàn Quốc áp đảo, họ ăn cơm ở Ximending, mua dược, chụp ảnh, mua thời trang, cùng tồn tại với thanh niên ở địa phương của khu phố đi bộ[^32].
 
-## 130 năm trên cùng một con phố của thanh thiếu niên
+## 130 năm trên cùng một con phố của những thiếu niên
 
-![Buổi tối lễ Giáng sinh khu phố đi bộ Ximending, người dân đi qua dưới những bảng quảng cáo neon và trang trí ánh sáng, là sự thể hiện đương đại của con phố cùng một cơn gió](/article-images/geography/ximending-christmas-lights-2022.webp)
-_Buổi tối lễ Giáng sinh Ximending tháng 12 năm 2022, khu phố đi bộ Ximending. Photo: Quảng Tùng Dương (KUO TUNG YU), 2022-12-14. [License via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_lights_at_Ximending_20221214.jpg) (CC BY-SA 2.0)._
+![Khu phố đi bộ Ximending vào đêm Giáng sinh, dòng người qua lại dưới những biển hiệu neon và ánh đèn trang trí, là diện mạo đương đại của cùng con phố đó vào năm 2026](/article-images/geography/ximending-christmas-lights-2022.webp)
+_Khu phố đi bộ Ximending vào một đêm Giáng sinh năm 2022. Photo: 迷惘的人生 (KUO TUNG YU), 14-12-2022. [License via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_lights_at_Ximending_20221214.jpg) (CC BY-SA 2.0)._
 
-Ngày 18 tháng 10 năm 1908, thị trường Tây Môn mở cửa ngày đầu tiên. Một thanh niên Mân Nam bản địa 18 tuổi theo bố mẹ vào cửa hồi tám giác lòng vào do Kondō Jūrō thiết kế, thấy những tên thương nhân Nhật Bản bán gia vị anh ấy chưa bao giờ thấy. Anh ấy không biết tòa nhà gạch đỏ này sẽ đứng ở đây 100 năm.
+Ngày 18 tháng 10 năm 1908, ngày đầu tiên Chợ Ximending khai trương. Một thiếu niên người Mân Nam địa phương 18 tuổi theo cha mẹ bước vào cổng tòa nhà bát giác do Kondō Jūrō thiết kế, nhìn thấy những gian hàng của người Nhật đang bán các loại gia vị mà cậu chưa từng thấy bao giờ. Cậu không biết rằng tòa nhà gạch đỏ này sẽ đứng vững tại nơi đây suốt 100 năm.
 
-Những năm 1972 mùa hè nào đó, Lâm Thanh Hà 17 tuổi ở Ximending cùng bạn cùng lớp đi lấy quần jean ống loe được đặt hàng, bị một người chọn sao tên Dương Kỳ chặn lại — chiều hôm đó cô ấy không lấy được quần jean, nhưng lấy được cuộc thử vai cho "Cửa Sổ Bên Ngoài", ngày 24 tháng 8 năm 1973 phim được công chiếu, cô ấy trở thành từ đó trở đi bộ phim chuyển thể quyển truyện của Kinh Nghi[^33].
+Vào một mùa hè năm 1972, Lâm Thanh Hà (Brigitte Lin) khi đó 17 tuổi cùng bạn học đến Ximending để lấy chiếc quần ống loe đã đặt may, thì bị một người tìm kiếm tài năng tên là Dương Kỳ (Yang Qi) chặn lại — buổi chiều hôm đó cô không nhận được chiếc quần ống loe, nhưng lại nhận được lời mời thử vai cho bộ phim 《窗外》. Ngày 24 tháng 8 năm 1973, khi bộ phim công chiếu, cô đã trở thành biểu tượng của dòng phim Quỳnh Dao[^33].
 
-Năm 1985 lúc nào đó sau khi tan học, một nhóm học sinh trung học lặn vào phòng nhỏ của U2 với gói vé 100 tệ, xem một phim mà cha mẹ sẽ không dẫn họ xem là phim mới sóng Pháp. Thế giới trong phim hoàn toàn khác với Đài Loan thời thiết quân luật, nhưng cánh cửa có thể đóng lại cho họ tin rằng, có những khả năng khác trên thế giới[^27].
+Vào một buổi chiều sau giờ học năm 1985, một nhóm học sinh trung học đã lén lẻn vào phòng bao nhỏ của U2 bằng tấm vé combo giá 100 Đài tệ để xem một bộ phim thuộc làn sóng mới của Pháp mà cha mẹ sẽ không bao giờ cho phép họ xem. Thế giới trong phim hoàn toàn khác biệt với một Đài Loan đang trong thời kỳ thiết quân luật, nhưng cánh cửa có thể đóng kín ấy đã khiến họ tin rằng, thế giới luôn tồn tại những khả năng khác[^27].
 
-Ngày 24 tháng 12 năm 1999, ngày tuyến Bảng Nam thông xe, những thanh niên từ ga Ximending lên bước vào khu phố đi bộ được quy định chưa đầy ba tháng, phát hiện ra đường sắt Đường Trung Hóa đã biến mất — trở thành đại lộ liễu. Họ không nhớ Chợ Trung Hoa trông như thế nào, nhưng họ thấy một con phố không có xe, có thể xuyên qua đường một cách tự do[^4][^29].
+Ngày 24 tháng 12 năm 1999, vào ngày tuyến tàu điện ngầm Bàn Nam (Bannan Line) chính thức thông xe, những thiếu niên đổ ra từ ga Ximending đã bước chân lên khu phố đi bộ vừa mới được quy hoạch chưa đầy ba tháng, và nhận ra đường Trung Hoa không còn đường ray xe lửa nữa — mà đã trở thành một đại lộ rợp bóng cây. Họ không nhớ Trung Hoa Thương xá trông như thế nào, nhưng họ thấy một con phố không có xe cộ, nơi họ có thể tùy ý đứng giữa lòng đường[^4][^29].
 
-Chiều thứ bảy năm 2024 nào đó, một nữ sinh 18 tuổi dưới bức tường gạch đỏ Nhà Đỏ Ximending sắp xếp váy Lolita xòe của cô ấy. Cô ấy không biết bức tường gạch đỏ bên cạnh cô ấy 130 năm trước là một thị trường mà người Nhật xây dựng để bắt chước Asakusa ở Tokyo, cô ấy không biết dọc Đường Trung Hóa 1,1 km 30 năm trước là Chợ Trung Hoa tám tòa, cô ấy cũng không biết vùng đất được cô ấy đạp 50 năm trước là phố rạp phim, 20 năm trước là sân khấu pháo âm thanh điện tử.
+Vào một chiều thứ Bảy năm 2024, một thiếu nữ 18 tuổi đang chỉnh lại chiếc váy Lolita bồng bềnh dưới chân bức tường gạch đỏ tại quảng trường phía Nam của Nhà Đỏ Ximending. Cô không biết rằng tòa nhà gạch đỏ bên cạnh mình 130 năm trước là một khu chợ do người Nhật xây dựng nhằm mô phỏng vùng Asakusa ở Tokyo; cô không biết đường Trung Hoa cách đó 1,1 km về phía đối diện 30 năm trước từng là tám tòa nhà của Trung Hoa Thương xá; cô cũng không biết mảnh đất mình đang đứng 50 năm trước là phố điện ảnh, và 20 năm trước là địa điểm tổ chức các bữa tiệc nhạc điện tử.
 
-Cô ấy chỉ biết — đây là Ximending. Cuối tuần cô ấy sẽ tới đây với bạn chụp ảnh.
+Cô chỉ biết rằng — đây là Ximending. Vào cuối tuần, cô sẽ cùng bạn bè đến đây để chụp ảnh.
 
-> **✦** "Tên Ximending từ thời kỳ Nhật trị năm 1922 khi thành lập Đài Bắc với sự phân chia hành chính mới — Ximending"[^9]. Một cái tên Ximending do Đế quốc Nhật định hạ năm 1922, năm 2026 vẫn là từ tượng trưng địa điểm quen thuộc nhất của tất cả 18 tuổi thanh thiếu niên Đài Bắc. Người Nhật rời đi 80 năm, nhưng ba chữ Ximending không rời đi.
+> **✦** 「Cái tên Ximending bắt nguồn từ khu hành chính mới được phân chia khi thành lập Thành phố Đài Bắc vào năm 1922 dưới thời Nhật thuộc — Ximending」[^9]. Một cái tên phố do Đế quốc Nhật Bản định ra từ năm 1922, đến năm 2026 vẫn là danh từ đại diện cho địa điểm quen thuộc nhất đối với mọi thiếu niên 18 tuổi tại Đài Bắc. Người Nhật đã rời đi 80 năm, nhưng ba chữ Ximending thì không.
 
-Mâu thuẫn cốt lõi của Ximending như thế này: vùng đất giải trí của người nước ngoài do Đế quốc Nhật quy hoạch năm 1896, 100 năm sau trở thành không gian văn hóa phụ không thể thay thế quan trọng nhất của thanh niên bản địa Đài Loan. Công thức vật chất ban đầu là "vùng đất tiêu dùng của người nước ngoài" — hẻm dày đặc, không ngưỡng cửa thấp, không đánh giá bậc thang, có thể đi bộ đến, gần bộ phận giao thông — một cách tình cờ giúp phong trào văn hóa phụ (Cosplay, hip-hop, trượt ván, xăm, LGBTQ, thời trang) 1990 sau Đài Loan tìm được chỗ để ở.
+Mâu thuẫn cốt lõi của Ximending nằm ở chỗ: Khu giải trí mà Đế quốc Nhật Bản quy hoạch cho người của mình vào năm 1896, sau 100 năm đã trở thành không gian văn hóa phụ (subculture) không thể thay thế của thanh thiếu niên bản địa Đài Loan. Công thức vật chất vốn là "không gian tiêu dùng của kẻ khác" — bao gồm các ngõ hẻm dày đặc, rào cản gia nhập thấp, không phán xét giai cấp, có thể đi bộ tới nơi và gần các nút giao thông trọng điểm — đã vô tình giúp các nền văn hóa phụ của Đài Loan sau thập niên 1990 (Cosplay, Hip-hop, trượt ván, xăm mình, cộng đồng LGBTQ+, thương hiệu thời trang) tìm thấy nơi trú ngụ tại đây.
 
-Khu vực Tín Nghĩa được quy hoạch bởi vốn năm 2000 là khu vực dành cho người lớn, khu vực Đông là khu vực trung lưu được tạo bởi dòng hàng hiệu những năm 1990, Đại Đào Điền là khu phố lịch sử được kế tục thương mại trà từ những năm 1860. Chỉ có Ximending — là "vùng đất giải trí dành cho thanh niên" được quy hoạch bởi người Nhật năm 1896, 130 năm thay không được DNA này. Thay năm thế hệ thanh niên đều không được.
+Khu quy hoạch Xinyi là khu vực dành cho người trưởng thành được quy hoạch bởi tư bản vào những năm 2000; Khu Đông (East District) là khu vực trung lưu hình thành từ sự luân chuyển của hàng hiệu vào thập niên 1990; Đại Đạo Oanh (Dadaocheng) là khu phố lịch sử được nâng đỡ bởi thương mại trà vào những năm 1860. Chỉ có Ximending — là "đất giải trí dành cho giới trẻ" mà người Nhật để lại từ năm 1896, và sau 130 năm vẫn không thể thay đổi được DNA này. Dù có thay thế năm thế hệ thiếu niên đi chăng nữa cũng không thể.
 
-Nếu lần sau bạn đi qua Hồi Họp Tám Giác của Nhà Đỏ Ximending, dừng 30 giây để nhìn tòa gạch đỏ đó. Dưới chân bạn 130 năm trước là thị trường thành phố Nhật Bản xây dựng cho người Nhật, hôm nay nữ sinh 18 tuổi Đài Loan chụp ảnh Cosplay ở đây. Cùng một bầu trời, 130 năm không thay đổi.
+Nếu lần tới bạn đi ngang qua tòa nhà bát giác của Nhà Đỏ Ximending, hãy dừng lại 30 giây để quan sát tòa nhà gạch đỏ đó. Mảnh đất dưới chân bạn 130 năm trước là khu chợ người Nhật xây cho chính họ, còn hôm nay, một thiếu nữ Đài Loan 18 tuổi đang chụp ảnh Cosplay tại đây. Cùng một bầu trời, suốt 130 năm chưa hề thay đổi.
 
-**Đọc tiếp**:
+**Đọc thêm**:
 
-- [Phòng khum hút thuốc Đài Bắc: Chiếc hộp kính có thể thở ngoài không khí sạch trong thành phố, chính xác đứng tại lối ra ga tàu điện ngầm Ximending](/vi/society/taipei-smoking-room) — ga tàu điện ngầm Ximending lối ra được lắp phòng hút thuốc âm áp ngoài trời đầu tiên toàn thành phố
+- [Phòng hút thuốc tại Đài Bắc: Trong thành phố không khói thuốc, chiếc hộp kính biết thở đó](/vi/society/taipei-smoking-room) — Phòng hút thuốc áp suất âm ngoài trời đầu tiên tại Đài Loan, nằm ngay trên đường phố gần lối ra tàu điện ngầm Ximending.
 
-- [Thành phố Đài Bắc: Ba thời gian trong một thành phố, năm 1738 Chùa Long Sơn nhìn thấy năm 2004 của 101](/vi/geography/taipei-city) — vị trí của Ximending trong 12 quận, với Vạn Hóa, Đại Đào Điền, Tín Nghĩa ba dòng thời gian sắp xếp cạnh nhau
-- [Văn hóa Hoạt Hình Đài Loan](/vi/culture/taiwan-anime-culture) — tại sao Cosplay tập trung tuần cuối tháng ở trước Nhà Đỏ Ximending, liên quan tới nguồn gốc 1999 của lễ hội Khai Tác Hoạt Hình
-- [Văn hóa Nghệ Thuật Đường Phố và Vẽ Tranh Đài Loan](/vi/culture/taiwan-street-art-and-graffiti-culture) — bức tường xanh công viên chủ đề điện ảnh Ximending và mối liên hệ của phong trào văn hóa đường phố Đài Loan hậu giải nghĩa
-- [Văn hóa Phố Cổ Đài Loan và Khu Thương Mại Đường Phố](/vi/culture/taiwan-historic-streets-and-commercial-districts) — Ximending là khu giải trí thời Nhật trị, và sự khác biệt cấu trúc với phố cổ thời Thanh (Hộc Bộc, Vạn Hóa, Đại Đào Điền)
-- [Vạn Hóa](/vi/geography/bangka) — anh em batch 1 khu phố lịch sử cùng, khi người Nhật quy hoạch Ximending năm 1896, Vạn Hóa bên cạnh là cảng thương mại sôi động nhất Bắc Đài Loan thời Thanh
-- [Đại Đào Điền](/vi/geography/dadaocheng) — anh em batch 1 khu phố lịch sử cùng, là khu phố thương mại nông sản trà mới nổi sau xung đột Định Dưỡng Tôn 1853, trái ngược với khu giải trí Nhật trị của Ximending là hai loại "thành phố thế thành"
-- [Đường Sơn Bắc Điều Thông](/vi/geography/zhongshan-north-road-tiaotong) — "Sắc Sứ Thông Đạo" Nhật trị 1898 tới Viên Sơn Đài Loan Đạo Thánh Xã, và Ximending cùng kỳ Nhật trị quy hoạch nhưng một thí nghiệm thành phố hoàn toàn khác
+- [Thành phố Đài Bắc: Ba dòng thời gian trong một thành phố, chùa Long Sơn năm 1738 nhìn về tòa nhà 101 của năm 2004](/vi/geography/taipei-city) — Vị trí của Ximending trong 12 quận, nằm song hành cùng ba dòng thời gian của Măng Giáp (艋舺), Đại Đạo Oanh và Xinyi.
+- [Văn hóa Anime Đài Loan](/vi/culture/taiwan-anime-culture) — Tại sao Cosplay lại tập trung cố định vào cuối tuần trước Nhà Đỏ Ximending, và mối liên hệ với nguồn gốc của Lễ hội Anime khai thác từ năm 1999.
+- [Nghệ thuật đường phố và văn hóa Graffiti tại Đài Loan](/vi/culture/taiwan-street-art-and-graffiti-culture) — Có thể vẽ sơn xịt lên đâu trên đường phố, và điều gì sẽ xảy ra nếu vẽ sai chỗ.
+- [Văn hóa phố cổ và khu thương mại Đài Loan](/vi/culture/taiwan-historic-streets-and-commercial-districts) — Ximending với tư cách là khu giải trí được quy hoạch thời Nhật thuộc, có sự khác biệt về cấu trúc như thế nào so với các phố cổ thời nhà Thanh (Lộc Cảng, Măng Giáp, Đại Đạo Oanh).
+- [Măng Giáp (艋舺)](/vi/geography/bangka) — Một "người anh em" trong nhóm các khu phố lịch sử cùng đợt; khi người Nhật quy hoạch Ximending vào năm 1896, Măng Giáp bên cạnh là cảng sầm uất nhất miền Bắc Đài Loan thời nhà Thanh.
+- [Đại Đạo Oanh (大稻埕)](/vi/geography/dadaocheng) — Một "người anh em" trong nhóm các khu phố lịch sử cùng đợt; khu phố thương mại trà mới nổi sau sự kiện Đỉnh Hạ Kiêu Bính năm 1853, mang hai sắc thái "thời điểm hình thành phố xá" khác biệt so với khu giải trí thời Nhật thuộc của Ximending.
+- [Đường Zhongshan Bắc lộ Tia Thông (中山北路條通)](/vi/geography/zhongshan-north-road-tiaotong) — Đại lộ rợp bóng cây là "con đường sứ giả" thời Nhật thuộc năm 1898 hướng về Đền Đài Loan Viên Sơn, một thử nghiệm đô thị cùng thời kỳ quy hoạch với Ximending nhưng đi theo một hướng hoàn toàn khác.
 
 ## Nguồn Hình Ảnh
 
