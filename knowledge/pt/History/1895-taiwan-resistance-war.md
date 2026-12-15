@@ -21,16 +21,16 @@ featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
 image: '/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp'
-curation: 'incubating'
-curationReason: 'unverified'
 imageCredit: '林高志 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_Formosa_in_National_Taiwan_Museum_20180123.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/乙未之役.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:fc7bac7e7a555233'
-sourceBodyHash: 'sha256:6abb82a8cf5a2a95'
-translatedAt: '2026-11-19T01:12:18+08:00'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:6dd48b99c1028485'
+sourceBodyHash: 'sha256:9ecd68f2c12a8eef'
+translatedAt: '2026-12-15T03:21:57.715555+00:00'
 ---
 
 # A Guerra de Yìwèi: Os 148 dias da República Democrática de Taiwan
@@ -107,29 +107,30 @@ Em 21 de outubro, o exército japonês entrou em Tainan. A República Democráti
 
 ## Uma bandeira, uma questão
 
-A bandeira do tigre amarelo sobre fundo azul está hoje preservada no Museu Nacional de Taiwan[^20]. É uma das bandeiras mais famosas da história de Taiwan, representando um país que existiu por apenas 148 dias.
+Aquela bandeira do tigre amarelo sobre fundo azul está agora guardada no Museu Nacional de Taiwan[^20]. É uma das bandeiras mais famosas da história de Taiwan, representando um país que existiu por 148 dias.
 
-Qiu Feng-jia acabou estabelecendo-se em Guangdong, onde fundou escolas e tornou-se um reformador educacional no final da dinastia Qing. Após a Revolução de Xinhai em 1911, assumiu o cargo de diretor de educação de Guangdong. Ele nunca mais voltou a Taiwan[^21].
+Qiu Feng-jia mais tarde estabeleceu-se em Guangdong, fundou escolas e tornou-se um reformador da educação no final da dinastia Qing. Após a Revolução de Xinhai em 1911, serviu como Chefe do Departamento de Educação de Guangdong. Ele nunca mais voltou a Taiwan[^21].
 
-James W. Davidson, cônsul dos EUA em Tamsui, testemunhou o início e o fim da República Democrática e escreveu posteriormente _The Island of Formosa, Past and Present_ (1903), que é o registro primário em inglês mais completo deste período histórico[^22].
-
----
-
-A era oficial da República Democrática de Taiwan chamava-se "Yongqing". Uma república que usou o nome de um império. O presidente fugiu, o poeta partiu e o general também se foi.
-
-O que restou foi um jovem hakka de dezenove anos e os quatro versos que ele escreveu na prisão.
-
-Aquela bandeira do tigre amarelo está na vitrine de vidro do museu. Ela é silenciosa. Toda a história de 148 dias está contida naquele pedaço de pano. Ninguém sabe se o desfecho teria sido diferente se Tang Jing-song não tivesse fugido. Mas o filho de Jiang Shao-zu, nascido após sua morte, cresceu e tornou-se um líder local em Beipu durante o /pt/history/japanese-colonial-era/[^23]. As histórias de algumas pessoas não terminam com o fim da guerra.
+O cônsul dos EUA em Tamsui, James W. Davidson, testemunhou pessoalmente o início e o fim da República Democrática, e mais tarde escreveu _The Island of Formosa, Past and Present_ (1903), o registro mais completo em inglês desta história[^22].
 
 ---
 
-**Leitura Adicional**:
+O nome da era da República Democrática de Taiwan era "Yongqing". Uma república que usava o nome de um império. O presidente fugiu, o poeta fugiu, o general também fugiu.
 
-- [Três estrangeiros observando Yìwèi: O álbum do fotógrafo, as notas do jornalista e o diário do pastor](/pt/history/three-foreigners-witness-1895-taiwan) — Série D-2. O fotógrafo japonês Endo Makoto, o jornalista americano Davidson e o pastor japonês Hosokawa Ryu — os três documentos de testemunho em língua estrangeira mais importantes da Guerra de Yìwèi, bem como as limitações de perspectiva por trás deles.
-- [/pt/history/qing-dynasty-rule/](/pt/history/qing-dynasty-rule) — A Guerra de Yìwèi foi o fim do domínio Qing; essencial para entender o contexto de duzentos anos de governo em Taiwan.
-- [/pt/history/japanese-colonial-era/](/pt/history/japanese-colonial-era) — O ponto de partida dos cinquenta anos de domínio japonês após o desaparecimento da República Democrática.
-- [Guerra Sino-Francesa](/pt/history/sino-french-war-in-taiwan) — Dez anos antes, as forças francesas atacaram Taiwan e Liu Ming-chuan defendeu Keelung. Dez anos depois, a província que ele construiu foi cedida.
-- [Swaine Hou](/pt/people/robert-swinhoe-naturalist) — Trinta anos antes, um cônsul britânico registrou a história natural na mesma ilha; o mundo da Guerra de Yìwèi já era outro.
+Quem ficou foi um jovem hakka de dezenove anos, e o poema de quatro versos que escreveu na prisão.
+
+Aquela bandeira do tigre amarelo está na vitrine do museu. Ela está silenciosa. A história de 148 dias toda coube naquele pedaço de tecido. Ninguém sabe se o final teria sido diferente se Tang Jing-song não tivesse fugido. Mas o filho póstumo de Jiang Shao-zu cresceu e tornou-se líder local em Beipu durante o período de domínio japonês[^23]. Algumas histórias não terminam só porque a guerra acabou.
+
+---
+
+**Leitura complementar**:
+
+- [Três estrangeiros veem a Guerra de Yiwei: o álbum do fotógrafo, as anotações do jornalista, o diário do pastor](/pt/history/three-foreigners-witness-1895-taiwan) — Série D-2. O fotógrafo japonês Endo Makoto, o jornalista americano Davidson, o pastor japonês Hosokawa Ryō — três dos mais importantes testemunhos estrangeiros da Guerra de Yiwei, e as limitações de perspectiva por trás destes três documentos
+- [Período Qing](/pt/history/qing-dynasty-rule) — A Guerra de Yiwei foi o ponto final do período Qing, entender duzentos anos de governança de Taiwan
+- [Tratado de Shimonoseki](/pt/history/treaty-of-shimonoseki) — Assinatura, intervenção tripla para devolução de Liaodong e as próprias cláusulas de cessão de Taiwan
+- [Período de domínio japonês](/pt/history/japanese-colonial-era) — Após o desaparecimento da República Democrática, o ponto de partida de cinquenta anos de domínio japonês em Taiwan
+- [Guerra Sino-Francesa](/pt/history/sino-french-war-in-taiwan) — Dez anos antes, os franceses atacaram Taiwan, Liu Ming-chuan defendeu Keelung. Dez anos depois, a província que ele construiu foi cedida
+- [Robert Swinhoe](/pt/people/robert-swinhoe-naturalist) — Trinta anos antes, o cônsul britânico registrava a história natural na mesma ilha; quando eclodiu a Guerra de Yiwei, aquele mundo já tinha acabado
 
 ## Referências
 

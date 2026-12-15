@@ -9,10 +9,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'About/看見台灣引言集.md'
-sourceCommitSha: '890c5095e'
-sourceContentHash: 'sha256:4cbaa3c9a8d422dd'
-sourceBodyHash: 'sha256:0d8842cfba541dc2'
-translatedAt: '2026-10-15T22:00:15.083803+00:00'
+sourceCommitSha: '87af801a75'
+sourceContentHash: 'sha256:40b873b8795d62ec'
+sourceBodyHash: 'sha256:fa88e746c0d0d0a8'
+translatedAt: '2026-12-15T04:50:02.756666+00:00'
 ---
 
 # Ver Taiwan — Impressões Históricas de Taiwan
@@ -158,42 +158,44 @@ translatedAt: '2026-10-15T22:00:15.083803+00:00'
 
 ---
 
-## Vozes contemporâneas de Taiwan
+## Vozes de Taiwan Contemporâneo
 
-### Chi Po-lin (齊柏林) «Ver Taiwan» (看見台灣, 2013)
+### Chih Pai-lin, 《Kanjian Taiwan》 (2013)
 
-> «A montanha é o ponto de partida de tudo, a nascente dos rios, berço de várias formas de vida; é o ponto de partida do meu sonho original, e também a inspiração inicial que me levou à fotografia aérea.»
-> — Chi Po-lin[^5]
+> 「As montanhas são o ponto de partida de todas as coisas, a nascente dos rios que nutre todos os seres vivos; são o início dos meus sonhos primordiais e a inspiração que me levou a ingressar no campo da fotografia aérea.」
+> — Chih Pai-lin[^5]
 >
-> _（Contexto: Primeiro fotógrafo aéreo de Taiwan; com visão de pássaro reinterpretou a beleza de Taiwan, despertando consciência de proteção ambiental）_
+> _(Contexto: Primeiro fotógrafo de drones de Taiwan, utiliza uma perspectiva aérea para reinterpretar a beleza de Taiwan e despertar a consciência sobre a proteção ambiental)_
 
-### Wu Ming-yi (吳明益) «O Mago da Passarela» (天橋上的魔術師, 2011)
+Para detalhes sobre a produção, bilheteria e repercussão do documentário, veja [〈Kanjian Taiwan〉](/pt/culture/beyond-beauty-taiwan-from-above).
 
-> «A memória engana, mas o sentimento não.»
-> — Wu Ming-yi, «O Mago da Passarela»
+### Wu Ming-yi, 《The Magician on the Overpass》 (2011)
+
+> 「A memória pode nos enganar, mas os sentimentos não.」
+> — Wu Ming-yi, 《The Magician on the Overpass》
 >
-> _（Contexto: Ambientado no Centro Comercial Chunghwa, descreve o desaparecimento e a reconstrução da memória urbana de Taipei, explora a perda no processo de modernização）_
+> _(Contexto: Utiliza o Centro Comercial Zhonghua como cenário para descrever o desaparecimento e a reconstrução das memórias urbanas de Taipé, explorando as perdas durante o processo de modernização)_
 
-### Wu Ming-yi (吳明益) «O Homem de Olhos Compostos» (複眼人, 2011)
+### Wu Ming-yi, 《Compound Eyes》 (2011)
 
-> «Somos todos ilhas, mas o oceano conecta-nos.»
-> — Wu Ming-yi, «O Homem de Olhos Compostos»
+> 「Somos todos ilhas, mas é o oceano que nos conecta.」
+> — Wu Ming-yi, 《Compound Eyes》
 >
-> _（Contexto: Através da escrita de literatura ambiental, reflete sobre a relação entre humanos e natureza, e a crise ecológica na era da globalização）_
+> _(Contexto: Através da literatura ambiental, reflete sobre a relação entre o ser humano e a natureza, bem como a crise ecológica na era da globalização)_
 
-### Syaman Rapongan (夏曼·藍波安, 1957-) — Escritor Tao (Yami)
+### Hsia-man Lamboan (1957–) — Escritora Tao
 
-> «O oceano é o nosso frigorífico, é a nossa pátria, é o nosso tudo.»
-> — Syaman Rapongan
+> 「O oceano é a nossa geladeira, é a nossa pátria, é tudo o que somos.」
+> — Hsia-man Lamboan
 >
-> _（Contexto: Representante da literatura oceânica Tao; enfatiza a cultura oceânica e a sabedoria ecológica dos povos originários）_
+> _(Contexto: Representante da literatura oceânica do povo Tao, enfatiza a cultura marítima e a sabedoria ecológica dos povos indígenas)_
 
-### Badai (巴代, 1962-) — Escritor Puyuma
+### Pa Tai (1962–) — Escritora Puyuma
 
-> «A memória da aldeia esconde-se nas rugas dos velhos, esconde-se no aroma das montanhas e florestas.»
-> — Badai
+> 「A memória da tribo está escondida nas rugas dos anciãos e no aroma das montanhas e florestas.」
+> — Pa Tai
 >
-> _（Contexto: Através do romance revive a memória cultural Puyuma, ligando tradição e identidade originária moderna）_
+> _(Contexto: Através de seus romances, promove o renascimento da memória cultural Puyuma, conectando a identidade indígena tradicional à modernidade)_
 
 ---
 

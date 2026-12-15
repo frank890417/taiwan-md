@@ -20,10 +20,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/魏德聖.md'
-sourceCommitSha: 'c7e3d69aad'
-sourceContentHash: 'sha256:c53d9ecd803bd8cd'
-sourceBodyHash: 'sha256:9fd756dd61905363'
-translatedAt: '2026-11-27T05:03:19.769930+00:00'
+sourceCommitSha: 'e68f61c1ab'
+sourceContentHash: 'sha256:b9fcebae450b7cc6'
+sourceBodyHash: 'sha256:8e85b124b5c4181a'
+translatedAt: '2026-12-15T04:41:09.148876+00:00'
 ---
 
 # Wei Te-sheng: Yongkang 1969, de "Cape No. 7" bilheteria recorde à competição principal de Veneza, o diretor épico de Taiwan
@@ -72,21 +72,21 @@ O projeto enfrenta enorme pressão financeira e desafios de execução. Wei Te-s
 
 Toda a trajetória de Wei Te-sheng pode ser resumida nesta frase: "**Quem acredita vê o milagre!**"[^5] Dos 5 milhões emprestados de "Cape No. 7", aos 700 milhões de "Warriors of the Rainbow: Seediq Bale", aos 4,5 bilhões concebidos para a "Trilogia de Taiwan", cada passo é mais difícil que o anterior, e em cada passo ele continua a caminhar.
 
-## Seu lugar na história do cinema de Taiwan
+## Posição na história do cinema de Taiwan
 
-Antes de Wei Te-sheng, o cinema local taiwanês estava praticamente ausente do mercado. Os filmes da geração da "Nova Onda de Taiwan" (Taiwan New Cinema), como os de Hou Hsiao-hsien e Edward Yang, tiveram conquistas artísticas reconhecidas internacionalmente, mas a bilheteria permaneceu baixa por longo tempo, e as salas de exibição cederam espaço quase totalmente a Hollywood e ao cinema de Hong Kong.
+Antes de Wei Te-sheng, o cinema local de Taiwan estava praticamente ausente do mercado. As conquistas artísticas cinematográficas da geração da "Nova Onda de Taiwan", como Hou Hsiao-hsien e Yang Te-ch'ang, foram reconhecidas internacionalmente, mas a bilheteria permaneceu baixa por muito tempo, e as salas de cinema cederam espaço quase totalmente a filmes de Hollywood e de Hong Kong.
 
-"Cape No. 7" não foi apenas o sucesso de um filme; convenceu o público taiwanês de que "histórias de Taiwan valem a pena ser vistas", e convenceu investidores de que "cinema de Taiwan pode ser feito". Essa mudança estrutural é o pressuposto que permitiu o surgimento posterior de uma leva de filmes comerciais taiwaneses.
+"Cape No. 7" não foi apenas o sucesso de um filme; ele convenceu o público de Taiwan de que "histórias de Taiwan valem a pena ser vistas" e convenceu investidores de que "filmes de Taiwan podem ser feitos". Essa mudança estrutural foi o pressuposto que permitiu o surgimento de uma leva de filmes comerciais de Taiwan.
 
-Sob esse ângulo, o significado de Wei Te-sheng na história do cinema de Taiwan tem duas camadas: uma é a das próprias obras (as conquistas artísticas e comerciais de "Cape No. 7" e "Warriors of the Rainbow: Seediq Bale"); a outra é ter transformado a imaginação do público e dos investidores taiwaneses sobre o "cinema local" — esse é o impacto mais duradouro.[^5]
+Visto sob essa perspectiva, o significado de Wei Te-sheng na história do cinema de Taiwan tem duas camadas: uma é a das próprias obras (as conquistas artísticas e comerciais de "Cape No. 7" e "Warriors of the Rainbow: Seediq Bale"); a outra é ter transformado a imaginação do público de Taiwan e dos investidores de cinema sobre o "cinema local"; este é o impacto mais duradouro.[^5]
 
-A narrativa corrente diz que seus filmes são "milagres", "coincidências" de "tempo, lugar e pessoas" reunidos. Outra leitura é: por trás daquela coincidência, há uma pessoa que trilhou o caminho "filmou curta → buscou financiamento → falhou → virou tema menor → usou pequeno sucesso para trocar por grande financiamento" durante vinte anos inteiros. O milagre costuma ser o plano B mais longo.
+A versão corrente diz que seus filmes são "milagres", fruto da conjunção favorável de circunstâncias, tempo e pessoas. Outra leitura é: por trás desse acaso, há uma pessoa que percorreu durante vinte anos inteiros o caminho de "primeiro filmar curtas → buscar financiamento → fracassar → mudar para temas menores → usar o pequeno sucesso para obter grande financiamento". Milagres costumam ser o plano de contingência mais longo.
 
-Não há atalhos no caminho do cinema. Do curso técnico de Yongkang à competição principal de Veneza, Wei Te-sheng usou um único método: continuar acreditando, continuar caminhando.
+Não há atalhos nessa estrada do cinema. Do curso técnico de engenharia elétrica em colégio técnico industrial de Yongkang à competição principal de Veneza, Wei Te-sheng usou apenas um método: continuar acreditando, continuar caminhando.
 
-Nasceu em 1969 em Yongkang, Tainan; em 2000 usou 500 mil para filmar 5 minutos e não achou financiamento; em 2008, 530 milhões de bilheteria; em 2011, competição principal de Veneza; essa linha é acúmulo de resistência, nada a ver com milagre.
+Nasceu em Yongkang, Tainan, em 1969; em 2000, usou NT$500.000 para filmar 5 minutos e não encontrou financiamento; em 2008, alcançou NT$530 milhões de bilheteria; em 2011, a competição principal de Veneza; essa trajetória é acúmulo de resistência, nada tem a ver com milagre.
 
-**Leitura complementar**: [Mona Rudao: o herói antijaponês gravado na moeda de vinte dólares](/pt/people/mona-rudao) (protótipo do protagonista de "Warriors of the Rainbow: Seediq Bale", e como o filme reconfigura a memória) ｜ [Wei Te-sheng — Wikipédia](https://zh.wikipedia.org/zh-tw/魏德聖) ｜ [Base de Dados de Cinema de Taiwan: Wei Te-sheng](https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12549) ｜ [Golden Horse oficial](https://www.goldenhorse.org.tw/)
+**Leitura complementar**: [Mona Rudao: o herói antijaponês gravado na moeda de NT$20](/pt/people/mona-rudao) (protótipo do protagonista de "Warriors of the Rainbow: Seediq Bale" e como o filme reconfigura a memória) | [Warriors of the Rainbow: Seediq Bale](/pt/culture/seediq-bale) (a própria produção do filme, bilheteria e controvérsias de interpretação entre o povo Seediq) | [Wei Te-sheng — Wikipédia](https://zh.wikipedia.org/zh-tw/魏德聖) | [Base de Dados de Cinema de Taiwan: Wei Te-sheng](https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12549) | [Golden Horse oficial](https://www.goldenhorse.org.tw/)
 
 ## Referências
 
