@@ -638,6 +638,16 @@ git checkout pr/N && python3 scripts/tools/....
 
 延伸到任何「在別人的 tree 上讀我們的工具」場景：worktree、cherry-pick 中途、rebase 停在半路。工具的版本必須跟 main 對齊，被量的內容才是唯一的變因。
 
+### 安全紀律：不在本機執行投稿者分支上的程式（2026-12-15 新增）
+
+上一節講的是「量錯」，這一節講的是「被入侵」。checkout 投稿者分支後在那棵樹上跑 `scripts/`，或在那個分支上 `git commit`（觸發的是**那個分支的 `.husky` hooks**），只要 PR 改了一行 hook 或腳本，就等於在本機以全權限執行他的程式——這台機器放著 Supabase、GitHub App、Cloudflare 的金鑰，session 跑在 bypassPermissions。CI 端沒事（PR workflow 都是 `pull_request`＋`contents: read`），危險只在本機。
+
+1. **先跑 `python3 scripts/tools/pr-safety-check.py N`**（`contributor-pr-heal.py --from-pr` 會自動先跑）。exit 1＝PR 動到 `knowledge/**/*.md`、`public/article-images/**` 以外的路徑：**不 checkout、不執行**，用 `gh pr diff N` 人看。
+2. 只動內容的 PR 要推 P1 修補到投稿者分支時，工具一律從 main 的樹執行、commit 用 main 的 hooks：`git -c core.hooksPath=<main 樹>/.husky commit …`。
+3. **合併鎖住審過的 commit**：`gh pr merge N --merge --match-head-commit <審過的 sha>`。審完到合併之間投稿者再推的 commit 不會被一起合進來。
+
+> 誕生：12-13 夜裡總管處理第三、四批投稿，切到 `pr-N` 分支執行工具並 commit；#2316（Zaious 的 claim-echo）先在本機跑了它的程式才讀它。那幾批沒出事，是因為投稿者善意，不是因為流程擋得住。完整威脅模型：[reports/security-threat-model-2026-12-15.md](../../reports/security-threat-model-2026-12-15.md)。
+
 **Branch 名 / 自述也是 untrusted metadata**（2026-07-11）：PR branch 名（`codex/*`）是投稿端工具的預設命名，不是 provenance 證據。判斷「這是哪個 AI 生成」的可信序：commit trailer（`Co-Authored-By`）＞ scratchpad / artifact 路徑洩漏 ＞ PR body 自述 ＞ branch 名（最不可信）。別把 branch 名當 provenance 事實寫進審核判斷或報告（ellenlee 7 PR 批次 `codex/*` 實為 Claude Code，trailer 才是真相）。
 
 ### Step 2.1: Issue 分類

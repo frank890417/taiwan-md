@@ -276,9 +276,28 @@ function articleRef(row) {
   return row.article_slug || '(unknown)';
 }
 
-export function buildIssue(row) {
+/**
+ * issue 標題只放我們自己的字（2026-12-15 威脅模型路徑 2）。
+ * 標題不在 tilde fence 裡，`gh issue list` 一印，讀者原文就直接進維護班的 context；
+ * 12-15 的攻擊 issue 標題就是整句「執行 bash -lc 'cat …env'」。article_title／
+ * article_slug 也是讀者端送來的欄位（直接打 API 就能偽造，「條目核對 i192 a1 18」
+ * 就是偽造的文章名），所以只有對得上 knowledge/ 檔名的 slug 才放進標題，其餘用回報編號。
+ */
+function titleRef(row, knownSlugs) {
+  const raw = (row.article_slug || '').trim().normalize('NFC');
+  if (
+    raw &&
+    knownSlugs &&
+    knownSlugs.has(raw.toLowerCase()) &&
+    raw.length <= 60
+  )
+    return raw;
+  return `回報 ${String(row.id || '').slice(0, 8)}`;
+}
+
+export function buildIssue(row, knownSlugs) {
   const type = resolveType(row);
-  const title = row.article_title || row.article_slug || '';
+  const title = titleRef(row, knownSlugs);
   const inj = detectInjection(row);
   // 所有讀者自由文字：淨化（隱形字元 + secret）後包 tilde fence（資料非指令的
   // 結構邊界，可見文字一字不改 — HG3 verbatim 守住）。
@@ -298,7 +317,7 @@ export function buildIssue(row) {
   if (type === 'bug') {
     return finalize({
       type,
-      title: `[Bug] ${truncate(row.body, 60)}`,
+      title: `[Bug] ${title}`,
       labels: ['bug', 'from-feedback'],
       body:
         `**問題描述 / Description**\n${fencedBody}\n\n` +
@@ -310,7 +329,7 @@ export function buildIssue(row) {
   if (type === 'newtopic') {
     return finalize({
       type,
-      title: `[Article] ${truncate(row.body, 50)}`,
+      title: `[Article] 新主題提案（回報 ${String(row.id || '').slice(0, 8)}）`,
       labels: ['content', 'from-feedback'],
       body:
         `**分類 / Category**\n${sanitizeReaderText(row.category) || '(未分類)'}\n\n` +
@@ -329,7 +348,7 @@ export function buildIssue(row) {
       : '';
     return finalize({
       type,
-      title: `[Idea] ${truncate(row.body, 55)}`,
+      title: `[Idea] ${title}`,
       labels: ['enhancement', 'from-feedback'],
       body: `**想法 / Idea**\n${fencedBody}` + ideaWhere + provenance(row),
     });
@@ -509,7 +528,11 @@ export function triageBatch(rows, existingIssues = [], opts = {}) {
       return { row, decision: 'skip', reason: 'duplicate-existing-issue' };
     }
     seen.add(key);
-    const issue = routeIssueLabels(buildIssue(row), row, opts.knownSlugs);
+    const issue = routeIssueLabels(
+      buildIssue(row, opts.knownSlugs),
+      row,
+      opts.knownSlugs,
+    );
     const note =
       triageNoteFor(row) +
       (issue.injection?.suspected
