@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T02:12:54+08:00",
-    "zhCommitHead": "9eaca56a6e",
+    "lastUpdated": "2026-12-16T02:45:32+08:00",
+    "zhCommitHead": "f226be00f6",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1276,
-        "stale": 11,
+        "fresh": 1277,
+        "stale": 10,
         "metadata_stale": 10,
         "missing": 14,
         "orphan": 0
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1263,
+        "fresh": 1264,
         "stale": 19,
         "metadata_stale": 3,
-        "missing": 26,
+        "missing": 25,
         "orphan": 0
       },
       "id": {
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1257,
+        "fresh": 1258,
         "stale": 25,
         "metadata_stale": 10,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "ar": {
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1270,
+        "fresh": 1271,
         "stale": 11,
         "metadata_stale": 5,
-        "missing": 25,
+        "missing": 24,
         "orphan": 0
       },
       "de": {
@@ -154944,20 +154944,18 @@
         "ko": {
           "path": "ko/People/chi-po-lin.md",
           "translatedFrom": "People/齊柏林.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:efe5b480b7638fd0",
-          "sourceBodyHash": "sha256:5b8e0366beca56d2",
-          "translatedAt": "2026-11-04T08:52:08.599915+00:00",
+          "sourceCommitSha": "d399baf40f",
+          "sourceContentHash": "sha256:1341b7115d5589e3",
+          "sourceBodyHash": "sha256:bd0e132f8badc4aa",
+          "translatedAt": "2026-12-15T18:23:23.415288+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 65725,
+          "bytes": 65819,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/People/chi-po-lin.md",
@@ -192455,8 +192453,8 @@
           "sourceContentHash": "sha256:0367d27af918e31f",
           "sourceBodyHash": "sha256:064b95417ccd7113",
           "translatedAt": "2026-12-15T08:55:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f226be00",
+          "translationLastModified": "2026-12-16T02:12:54+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 29865,
@@ -192481,7 +192479,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/awakening-taiwanese-identity-1920s.md",
+          "translatedFrom": "History/喚醒台灣人的靈魂.md",
+          "sourceCommitSha": "fd1a14ace8",
+          "sourceContentHash": "sha256:0367d27af918e31f",
+          "sourceBodyHash": "sha256:064b95417ccd7113",
+          "translatedAt": "2026-12-15T08:55:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 68736,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/awakening-taiwanese-identity-1920s.md",
@@ -198170,11 +198181,11 @@
           "sourceContentHash": "sha256:d152870df30cd404",
           "sourceBodyHash": "sha256:0180ee7f0c9030c7",
           "translatedAt": "2026-12-15T08:55:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f226be00",
+          "translationLastModified": "2026-12-16T02:12:54+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 38899,
+          "bytes": 38901,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -208611,7 +208622,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/constituent-assembly-taiwan-delegates.md",
+          "translatedFrom": "History/制憲國民大會與臺灣代表.md",
+          "sourceCommitSha": "f7e0226751",
+          "sourceContentHash": "sha256:b9e17fe874686bde",
+          "sourceBodyHash": "sha256:87ed93c4613562e0",
+          "translatedAt": "2026-12-15T18:23:03.778706+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 39874,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/constituent-assembly-taiwan-delegates.md",
@@ -208620,8 +208644,8 @@
           "sourceContentHash": "sha256:b9e17fe874686bde",
           "sourceBodyHash": "sha256:87ed93c4613562e0",
           "translatedAt": "2026-12-15T08:55:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f226be00",
+          "translationLastModified": "2026-12-16T02:12:54+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 33975,
@@ -208678,7 +208702,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/constituent-assembly-taiwan-delegates.md",
+          "translatedFrom": "History/制憲國民大會與臺灣代表.md",
+          "sourceCommitSha": "f7e0226751",
+          "sourceContentHash": "sha256:b9e17fe874686bde",
+          "sourceBodyHash": "sha256:87ed93c4613562e0",
+          "translatedAt": "2026-12-15T08:55:49+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 55527,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/constituent-assembly-taiwan-delegates.md",
