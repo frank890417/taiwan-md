@@ -21,16 +21,16 @@ featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
 image: '/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp'
-curation: 'incubating'
-curationReason: 'unverified'
 imageCredit: '林高志 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_Formosa_in_National_Taiwan_Museum_20180123.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/乙未之役.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:fc7bac7e7a555233'
-sourceBodyHash: 'sha256:6abb82a8cf5a2a95'
-translatedAt: '2026-09-23T20:45:09+08:00'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:6dd48b99c1028485'
+sourceBodyHash: 'sha256:9ecd68f2c12a8eef'
+translatedAt: '2026-12-15T19:38:58.727384+00:00'
 ---
 
 # Der Kampf der Republik Formosa: 148 Tage einer demokratischen Republik
@@ -113,31 +113,32 @@ Am 19. Oktober drangen die Japaner auf Tainan vor. Liu Yongfu floh in der Nacht 
 
 Am 21. Oktober drangen die Japaner in Tainan ein. Die Republik China (Taiwan) war offiziell zu Ende. Vom 25. Mai bis zum 21. Oktober – insgesamt 148 Tage.
 
-## Eine Flagge, ein Problem
+## Eine Flagge, eine Frage
 
-Diese gelbe Tiger-Flagge ist heute im Nationalen Museum Taiwans ausgestellt[^20]. Sie ist eine der bekanntesten Flaggen der taiwanesischen Geschichte und symbolisiert ein Land, das 148 Tage existierte.
+Diese gelbe Tigerflagge auf blauem Grund wird heute im Nationalen Museum Taiwan[^20] aufbewahrt. Sie ist eine der berühmtesten Flaggen in der Geschichte Taiwans und repräsentiert einen Staat, der nur 148 Tage lang existierte.
 
-Qiu Fengjia lebte später in Guangdong, gründete eine Schule und wurde eine Bildungsreformer am Ende der Qing-Dynastie. Nach der Revolte von 1911 wurde er zum Leiter der Bildungsabteilung von Guangdong[^21]. Er kehrte nie wieder nach Taiwan zurück[^22].
+Qiu Fengjia ließ sich später in Guangdong nieder, gründete Schulen und wurde zu einem Reformer des Bildungswesens am Ende der Qing-Dynastie. Nach der Xinhai-Revolution im Jahr 1911 übernahm er das Amt des Bildungsdirektors von Guangdong. Er kehrte nie wieder nach Taiwan zurück[^21].
 
-James W. Davidson, der US-Konsul in Tamsui, war ein Augenzeuge der Entstehung und des Untergangs der Republik. Später veröffentlichte er das Buch _The Island of Formosa, Past and Present_ (1903), das wichtigste englischsprachige eye-Witness-Protokoll dieser Geschichte[^23].
-
----
-
-Die Republik China (Taiwan) nannte sich selbst „Yongqing“. Eine Republik, die einen kaiserlichen Namen trug. Der Präsident floh, der Dichter floh, der General floh.
-
-Übrig blieb ein 19-jähriger Hakka-Junge – und die vier Zeilen Gedicht, die er im Gefängnis schrieb.
-
-Die gelbe Tiger-Flagge steht nun hinter Glas im Museum. Sie ist still. Die 148 Tage Geschichte sind in diesem Stück Stoff verschwunden. Niemand weiß, ob die Geschichte anders ausgewesen wäre, wenn Tang Jing-song nicht geflohen wäre. Doch Jiang Shaoxus unehelicher Sohn wuchs auf und wurde während der japanischen Kolonialherrschaft ein lokaler Führer in Neichuang[^23]. Manche Menschen enden nicht mit dem Krieg.
+Der US-Konsul in Tamsui, James W. Davidson, erlebte den Aufstieg und Fall dieser demokratischen Republik hautnah mit und schrieb dies später in 《The Island of Formosa, Past and Present》 (1903) nieder – die umfassendste englischsprachige Primärquelle über diesen historischen Abschnitt[^22].
 
 ---
 
-**Weiterführende Literatur:**
+Die Ära der Demokratischen Republik Taiwan trug den Namen „Yongqing“. Eine Republik, die den Namen eines Kaiserreichs verwendete. Der Präsident floh, der Dichter floh und auch der General floh.
 
-- [Drei ausländische Perspektiven auf den Krieg von 1895: Fotografie, journalistische Notizen und Pfarrtagebücher](/de/history/three-foreigners-witness-1895-taiwan) — Serie D-2. Der japanische Fotograf Endo Makoto, der US-Journalist Davidson und der japanische Pastor Kiso Michio – drei der wichtigsten ausländischen Augenzeugenberichte über den Krieg von 1895 sowie die Perspektiven, die dahinterstehen
-- [Qing-Dynastie](/de/history/qing-dynasty-rule) — Der Krieg von 1895 markiert das Ende der Qing-Dynastie; verstehen Sie den Kontext der zweihundertjährigen Herrschaft
-- [Japanische Kolonialherrschaft](/de/history/japanese-colonial-era) — Der Beginn der fünfzigjährigen japanischen Herrschaft nach dem Verschwinden der Republik
-- [Französisch-Chinesischer Krieg](/de/history/sino-french-war-in-taiwan) — Vor zehn Jahren verteidigte Liu Mingchuan Keelung gegen die Franzosen. Zehn Jahre später wurde die Provinz, die er baute, abgetreten.
-- [James Wilson Davidson](/de/people/robert-swinhoe-naturalist) — Vor dreißig Jahren dokumentierte der britische Konsul dieselbe Insel in seiner Naturgeschichte. Die Welt, in der er dies tat, war während des Krieges von 1895 bereits vorbei.
+Was blieb, war ein neunzehnjähriger Hakka-Junge und das vierzeilige Gedicht, das er im Gefängnis schrieb.
+
+Die gelbe Tigerflagge befindet sich in einer Vitrine im Museum. Sie ist sehr still. Die gesamte Geschichte von 148 Tagen ist in diesem Stück Stoff eingeschlossen. Niemand weiß, ob das Ende anders verlaufen wäre, wenn Tang Jingsong nicht geflohen wäre. Doch der ungeborene Sohn von Jiang Shaozu wuchs auf und wurde während der japanischen Kolonialzeit zu einem lokalen Anführer in Beipu[^23]. Die Geschichten einiger Menschen enden nicht mit dem Ende eines Krieges.
+
+---
+
+**Weiterführende Literatur**:
+
+- [Drei Ausländer betrachten das Jahr 1895: Das Fotoalbum eines Fotografen, die Notizen eines Journalisten, das Tagebuch eines Pastors](/de/history/three-foreigners-witness-1895-taiwan) — Serie D-2. Der japanische Fotograf Makoto Endo, der US-Journalist Davidson und der japanische Pastor Ryū Hosokawa – drei der wichtigsten ausländischen Augenzeugenberichte über den Krieg von 1895 sowie die Perspektivabhängigkeit dieser Dokumente.
+- [Qing-Dynastie](/de/history/qing-dynasty-rule) — Der Krieg von 1895 markierte das Ende der Qing-Herrschaft; wichtig zum Verständnis des zweihundertjährigen Kontexts der Verwaltung Taiwans.
+- [Vertrag von Shimonoseki](/de/history/treaty-of-shimonoseki) — Die Unterzeichnung, die Intervention der drei Mächte zur Rückgabe von Liaodong und die Bestimmungen zur Abtretung Taiwans.
+- [Japanische Kolonialzeit](/de/history/japanese-colonial-era) — Der Beginn der fünfzigjährigen japanischen Herrschaft über Taiwan nach dem Verschwinden der Demokratischen Republik.
+- [Deutsch-Chinesischer Krieg](/de/history/sino-french-war-in-taiwan) — Zehn Jahre zuvor griffen französische Truppen Taiwan an, und Li Hongzhang konnte Keelung verteidigen. Zehn Jahre später wurde die von ihm geschaffene Provinz abgetreten.
+- [Sir Swinhoe](/de/people/robert-swinhoe-naturalist) — Vor dreißig Jahren dokumentierte der britische Konsul die Naturgeschichte auf derselben Insel; zur Zeit des Krieges von 1895 war jene Welt bereits untergegangen.
 
 ## Quellen
 
