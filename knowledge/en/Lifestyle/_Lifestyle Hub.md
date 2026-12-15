@@ -84,7 +84,7 @@ Technical education's completeness is Taiwan's hidden advantage. Smooth pathways
 
 Taiwan holds the world's highest religious density: 12,000 temples, averaging one per 2,000 residents. This isn't backwardness but living cultural tradition. Taiwan's religious culture fuses devotion with practicality, tradition with modernity, creating unique spiritual ecology.
 
-Dajia Mazu Pilgrimage is a world-class religious spectacle. The 340-kilometer walking pilgrimage with one million participants features along-route citizen generosity: business owners abandon work to cook noodles, students volunteer as guides, grandmas offer family-recipe braised pork rice to pilgrims. This "crowd relay" displays Taiwan society's warmest mutual assistance spirit, earning UNESCO recognition as one of the "world's three major religious activities."
+Dajia Mazu Pilgrimage is a world-class religious spectacle. The 340-kilometer walking pilgrimage with one million participants features along-route citizen generosity: business owners abandon work to cook noodles, students volunteer as guides, grandmas offer family-recipe braised pork rice to pilgrims. This "crowd relay" displays Taiwan society's warmest mutual assistance spirit.
 
 Lord Guan worship embodies Taiwan religion's pragmatism. From jewelry shops and pawn shops to modern enterprises, Lord Guan statues appear everywhere. Merchants worship for prosperity, students for exam success, police for safety. Lord Guan isn't merely deity but moral standard symbol, representing loyalty, integrity, courage core values. This faith-daily life integration helps traditional culture find survival space in modern society.
 
