@@ -9,17 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
 imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-11-29T19:34:00.507323+00:00'
+translatedAt: '2026-12-15T06:22:16.031420+00:00'
 ---
 
 # فترة حكم سلالة تشينغ
@@ -88,7 +88,10 @@ translatedAt: '2026-11-29T19:34:00.507323+00:00'
 
 يستخدم هذا المقال مصطلح "**عصر الحكم السلالي تشينغ**" (清治時期). هناك اختلاف في الأوساط التاريخية التايوانية حول التسمية المعتادة لهذه الحقبة: مصطلح "الحكم التشينغي" (清治) يركز على فعل الإدارة وهو محايد لغويًا؛ بينما يحمل مصطلح "الاحتلال التشينغي" (清領) دلالات تتعلق بالنزاع على السيادة، ويُستخدم بشكل أكبر في الرؤى التاريخية التي تؤكد على استقلالية تايوان. يُستخدم كلا المصطلحين في السياقات الأكاديمية والتعليمية، وقد اختار هذا المقال "عصر الحكم" لتقديم عرض محايد دون تبني موقف سياسي مسبق.
 
-## قراءة إضافية
+## قراءة موسعة
 
-- [معركة إي وي (乙未之役)](/ar/history/1895-taiwan-resistance-war) — نهاية عصر الحكم التشينغي: تنازل تايوان بموجب معاهدة شيمونوسيكي عام 1895 ومقاومة جمهورية تايوان الديمقراطية.
-- [عصر مينغ تشنغ الهولندي](/ar/history/dutch-spanish-and-koxinga-era) — تاريخ تايوان قبل حكم سلالة تشينغ.
+- [حرب إي وي](/ar/history/1895-taiwan-resistance-war) — نهاية عصر الحكم السلالي تشينغ: معاهدة شيمونوسيكي 1895 وتنازل تايوان ومقاومة جمهورية تايوان الديمقراطية
+- [فترة الهولنديين والإسبان ومملكة تونغنينغ](/ar/history/dutch-spanish-and-koxinga-era) — تاريخ تايوان قبل عصر الحكم السلالي تشينغ
+- [حدود السكان الأصليين](/ar/history/qing-indigenous-boundary) — خطوط الحدود المعاد ترسيمها مرارًا بدءًا من 1722: لي شيه (الحجارة القائمة)، وتو نيو قاو (خندق الثور الترابي)
+- [فتح الجبال وتهدئة السكان الأصليين](/ar/history/opening-the-mountains-pacifying-indigenous) — بعد 1875، مَدّ البلاط السلالي تشينغ الطرق إلى الجبال الخلفية، ومقاومة مجتمعات الشعوب الأصلية
+- [معاهدة شيمونوسيكي](/ar/history/treaty-of-shimonoseki) — نص المعاهدة التي سلمت تايوان لليابان عام 1895 وما تلاها

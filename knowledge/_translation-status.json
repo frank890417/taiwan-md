@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T15:49:37+08:00",
-    "zhCommitHead": "d2a25a6f22",
+    "lastUpdated": "2026-12-15T15:54:18+08:00",
+    "zhCommitHead": "8b76ef19ff",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1216,
+        "fresh": 1217,
         "stale": 36,
         "metadata_stale": 37,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       }
     },
@@ -95222,8 +95222,8 @@
           "sourceContentHash": "sha256:40b873b8795d62ec",
           "sourceBodyHash": "sha256:fa88e746c0d0d0a8",
           "translatedAt": "2026-12-15T06:46:09.640742+00:00",
-          "translationLastCommit": "461b7cd0",
-          "translationLastModified": "2026-10-21T00:45:43+08:00",
+          "translationLastCommit": "8b76ef19",
+          "translationLastModified": "2026-12-15T15:49:37+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 17174,
@@ -140429,8 +140429,8 @@
           "sourceContentHash": "sha256:b9fcebae450b7cc6",
           "sourceBodyHash": "sha256:8e85b124b5c4181a",
           "translatedAt": "2026-12-15T06:19:04.840585+00:00",
-          "translationLastCommit": "a6c1c088",
-          "translationLastModified": "2026-11-27T14:22:16+08:00",
+          "translationLastCommit": "8b76ef19",
+          "translationLastModified": "2026-12-15T15:49:37+08:00",
           "inferred": false,
           "footnoteDefs": 6,
           "bytes": 16327,
@@ -194137,7 +194137,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/chen-wen-chen-incident.md",
+          "translatedFrom": "History/陳文成事件.md",
+          "sourceCommitSha": "66c136136f",
+          "sourceContentHash": "sha256:a3244aa590957bf2",
+          "sourceBodyHash": "sha256:dafa85d23f1f25ff",
+          "translatedAt": "2026-12-15T08:55:55+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 35614,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -210890,8 +210903,8 @@
           "sourceContentHash": "sha256:7954938b66cfe804",
           "sourceBodyHash": "sha256:77effd51e1ab1dde",
           "translatedAt": "2026-12-15T07:39:04.904533+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "8b76ef19",
+          "translationLastModified": "2026-12-15T15:49:37+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 17093,
