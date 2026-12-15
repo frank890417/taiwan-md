@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:894f1af0d29b3b98'
+sourceCommitSha: 'bc7732be27'
+sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-11-17T17:56:29.477459+00:00'
+translatedAt: '2026-12-15T02:46:31.594306+00:00'
 ---
 
 # Historia de la literatura taiwanesa
@@ -185,13 +185,16 @@ Como dijo el poeta Yu Guangzhong: "Lo más hermoso de Taiwán es la calidez huma
 
 ---
 
-## Lecturas complementarias
+## Lecturas adicionales
 
-- [Literatura del período de dominio japonés](/es/art/taiwanese-literature-during-japanese-rule) — La era japonesa de 1895-1945: Lai He, Yang Kui, Lü Heruo, Zhang Wenhuan
-- [Literatura taiwanesa de posguerra](/es/art/postwar-taiwanese-literature) — 1945-1987: 42 años desde la afasia, el modernismo, el debate nativo hasta el despertar femenino
-- [Literatura taiwanesa tras el fin de la ley marcial](/es/art/post-martial-law-taiwanese-literature) — 1987-2000: La generación intermedia de explosión plural en política, género y lenguas locales
-- [Literatura taiwanesa contemporánea](/es/art/contemporary-taiwanese-literature) — Siglo XXI: internacionalización, Lin Yihan, literatura digital
-- [Lin Liang](/es/people/lin-liang-childrens-literature) — Fundador de la literatura infantil taiwanesa de posguerra, 1948-2019: definió con el "arte del lenguaje sencillo" que "escribir para niños" es un trabajo serio
+- [臺灣漫遊錄](/es/art/taiwan-travelogue) — La novela de ficción histórica de Yang Shuang-tzu, la primera obra literaria taiwanesa en ganar el premio NBA de Estados Unidos en 2024 y el International Booker Prize en 2026; encarna la «exploración de un siglo de literatura taiwanesa» mencionada en su discurso.
+- [Literatura durante el periodo de ocupación japonesa](/es/art/taiwanese-literature-during-japanese-rule) — La era del japonés (1895-1945) con autores como Lai Ho, Yang Kui, Lü Her-jwo y Chang Wen-huan.
+- [Movimiento de la Nueva Literatura de Taiwán](/culture/台灣新文學運動) — La disputa lingüística entre el chino vernáculo, el taiwanés y el japonés entre 1920 y 1945.
+- [亞細亞的孤兒 (El huérfano de Asia)](/es/culture/orphan-of-asia) — La novela de Wu Tsu-liu completada en 1945; el término «huérfano» se convirtió posteriormente en una metáfora para hablar de la situación de identidad en Taiwán.
+- [Literatura taiwanesa de posguerra](/es/art/postwar-taiwanese-literature) — Los 42 años del periodo de ley marcial (1945-1987), que abarcan desde la pérdida de la voz y el modernismo hasta el debate sobre el movimiento de la literatura local (_xiangtu_) y el despertar femenino.
+- [Literatura taiwanesa tras el fin de la ley marcial](/es/art/post-martial-law-taiwanese-literature) — La generación de transición (1987-2000), caracterizada por la explosión de la diversidad política, de género y de lenguas maternas.
+- [Literatura taiwanesa contemporánea](/es/art/contemporary-taiwanese-literature) — El siglo XXI: internacionalización, Lin Yi-han y literatura digital.
+- [Lin Liang](/es/people/lin-liang-childrens-literature) — Fundador de la literatura infantil en la Taiwán de posguerra (1948-2019), quien definió el «escribir para los niños» como un trabajo serio mediante el «arte del lenguaje sencillo».
 
 ---
 
