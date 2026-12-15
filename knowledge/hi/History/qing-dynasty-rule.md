@@ -9,17 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
 imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-11-29T19:35:59.804828+00:00'
+translatedAt: '2026-12-15T08:26:37.610407+00:00'
 ---
 
 # किंग शासन काल
@@ -90,5 +90,8 @@ translatedAt: '2026-11-29T19:35:59.804828+00:00'
 
 ## आगे पढ़ें
 
-- [यीवेई युद्ध (Battle of Yiwu)](/hi/history/1895-taiwan-resistance-war) — किंग शासन का अंत: 1895 की शिमोनोसेकी संधि और ताइवान लोकतांत्रिक गणराज्य का प्रतिरोध
-- [डच और झेंग काल](/hi/history/dutch-spanish-and-koxinga-era) — किंग शासन से पहले का ताइवान का इतिहास
+- [यीवेई युद्ध](/hi/history/1895-taiwan-resistance-war) — किंग शासन काल का अंत: 1895 में शिमोनोसेकी संधि के तहत ताइवान का समर्पण और ताइवान डेमोक्रेटिक स्टेट का प्रतिरोध
+- [डच और मिंग-चुआन काल](/hi/history/dutch-spanish-and-koxinga-era) — किंग शासन से पहले का ताइवान का इतिहास
+- [फैन界 (सीमावर्ती क्षेत्र) और स्वदेशी लोग](/hi/history/qing-indigenous-boundary) — 1722 के बाद से लीशी, तुन्युगांग और बार-बार पुनर्गठित की गई सीमाएँ
+- [काइशान फुआन (पहाड़ी क्षेत्रों का प्रबंधन)](/hi/history/opening-the-mountains-pacifying-indigenous) — 1875 के बाद किंग सरकार द्वारा पहाड़ी क्षेत्रों में मार्ग बनाना और विभिन्न स्वदेशी समुदायों का प्रतिरोध
+- [शिमोनोसेकी संधि](/history/馬關條約) — 1895 में ताइवान को जापान को सौंपने वाली संधि का पाठ और उसके परिणाम

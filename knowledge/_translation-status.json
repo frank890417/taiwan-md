@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T16:26:12+08:00",
-    "zhCommitHead": "d47765095e",
+    "lastUpdated": "2026-12-15T16:33:46+08:00",
+    "zhCommitHead": "2099efb7f0",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -84,18 +84,18 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1244,
+        "fresh": 1245,
         "stale": 26,
-        "metadata_stale": 12,
+        "metadata_stale": 11,
         "missing": 29,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1263,
+        "fresh": 1264,
         "stale": 14,
         "metadata_stale": 6,
-        "missing": 28,
+        "missing": 27,
         "orphan": 0
       },
       "ru": {
@@ -196112,7 +196112,20 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/dongfan-ji.md",
+          "translatedFrom": "History/東番記.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:336e60e3e9cd81ac",
+          "sourceBodyHash": "sha256:1bbe020d316bf1ff",
+          "translatedAt": "2026-12-15T08:55:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 58577,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -210988,20 +211001,18 @@
         "hi": {
           "path": "hi/History/qing-dynasty-rule.md",
           "translatedFrom": "History/清治時期.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:69c6b6d1e07b3c07",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:7954938b66cfe804",
           "sourceBodyHash": "sha256:77effd51e1ab1dde",
-          "translatedAt": "2026-11-29T19:35:59.804828+00:00",
+          "translatedAt": "2026-12-15T08:26:37.610407+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 29800,
+          "bytes": 30860,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/qing-dynasty-rule.md",
@@ -212756,8 +212767,8 @@
           "sourceContentHash": "sha256:bdcaad388379df87",
           "sourceBodyHash": "sha256:5189afcd2a39810e",
           "translatedAt": "2026-12-15T06:37:50.496789+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2099efb7",
+          "translationLastModified": "2026-12-15T16:26:12+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 42716,
@@ -255265,8 +255276,8 @@
           "sourceContentHash": "sha256:037bcb95b5f3afea",
           "sourceBodyHash": "sha256:60c80b98cc2e9145",
           "translatedAt": "2026-12-15T08:55:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2099efb7",
+          "translationLastModified": "2026-12-15T16:26:12+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 37769,
