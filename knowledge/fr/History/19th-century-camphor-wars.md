@@ -20,17 +20,17 @@ featured: false
 lastVerified: 2026-04-25
 lastHumanReview: false
 researchReport: 'reports/research/2026-04/19世紀的樟腦戰爭.md'
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/great-camphor-tree-stopel-1898.webp'
 imageCredit: 'Karl Theodor Stöpel / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:04245348572d70d0'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-08-04T18:40:59+08:00'
+translatedAt: '2026-12-15T04:37:31.700729+00:00'
 ---
 
 > **Aperçu en 30 secondes** : Après l'ouverture des ports de Taïwan en 1860, le camphre est passé de remède médicinal chinois à matière première industrielle mondiale : billards, prothèses dentaires, pellicules de cinéma et poudre sans fumée en avaient besoin. Cependant, les arbres à camphre de l'île poussaient sur les territoires de chasse des peuples autochtones. En 1868, le bombardement du port d'Anping par des navires britanniques, visant à contraindre la cour Qing à abandonner le monopole d'État sur le camphre, est resté célèbre sous le nom de « guerre du camphre ». Les obus visaient en réalité une facture fiscale qui soutenait les finances de la dynastie Qing depuis quarante ans. Le véritable prix fut payé durant les quatre décennies suivantes : la ligne de défense des milices (_ài-yǒng-xiàn_) de Liu Ming-chuan, le Bureau du monopole du camprob par l'administration japonaise, et la chute brutale de la population du village de Dàpào, passant de plus de mille à seulement trois cents en 1906. Une phrase écrite par Swinton en 1864 a été relue pendant plus d'un siècle : « Les Chinois ne peuvent pénétrer que dans les zones montagneuses occupées par des tribus plus dociles ».
@@ -141,15 +141,14 @@ Le compte n'est pas encore soldé.
 
 ## Lectures complémentaires
 
-- [Swinton : quand le diplomate devient naturaliste](/fr/people/robert-swinhoe-naturalist) — Fournisseur des sources primaires de cet article ; son ouvrage 〈Formosa Camphor〉 de 1864 est la préhistoire de la guerre du camphre.
-- [Période Qing](/fr/history/qing-dynasty-rule) — Comment l'ouverture des ports en 1860 a restructuré les structures politiques et économiques de Taïtan.
-- [Période japonaise](/fr/history/japanese-colonial-era) — Comment le Bureau du monopole du camphre et la politique de « pacification des montagnes » ont prolongé les politiques forestières de la fin de l'ère Qing.
-- [Histoire de l'exploitation forestière à Taïwan](/fr/history/taiwan-forestry-history) — De l'arbre à camphre au cyprès de Formose, le contexte complet de l'exploitation des forêts taïwanaises.
-- [Alishan : forêt impériale et montagne des lycéens](/fr/history/alishan-empire-forest-and-uongu-yatauyungana) — Comment le pillage forestier s'est étendu à Alishan sous l'ère japonaise et à la Terreur Blanche d'après-guerre.
-- [Musée National d'Histoire de Taïwan](/fr/society/national-museum-of-taiwan-history) — Institution nationale de troisième rang conservant les sources primaires de Swinton (1864) sur la guerre du camphre (système UUID du réseau NMTH).
-- [Arbres d'alignement à Taïwan](/fr/lifestyle/taiwan-street-trees)— Le même arbre, autrefois ressource mondiale convoitée en montagne, n'est plus sollicité en ville que pour son ombre : c'est celui qui borde le tunnel vert de Jiji à Nantou.
-
----
+- [Swinton : quand un diplomate devient naturaliste](/fr/people/robert-swinhoe-naturalist) — Fournisseur des sources primaires de cet article, le « Formosa Camphor » de 1864 est la préhistoire de la guerre du camphre
+- [Époque Qing](/fr/history/qing-dynasty-rule) — Comment l'ouverture des ports au commerce en 1860 a restructuré la structure politico-économique de Taïwan
+- [Époque japonaise](/fr/history/japanese-colonial-era) — Comment le Bureau du monopole du camphre et le _Kāishān fǔfān_ ont prolongé la politique forestière de la fin de l'époque Qing
+- [Histoire du développement forestier de Taïwan](/fr/history/taiwan-forestry-history) — Du camphrier au cyprès, le contexte complet de l'exploitation des forêts de montagne de Taïwan
+- [Kāishān fǔfān](/fr/history/opening-the-mountains-pacifying-indigenous) — Le Bureau de colonisation et le Bureau du camphre de Liu Ming-chuan, la résistance des communautés Atayal de Dakekan
+- [Alishan : la forêt impériale et la montagne de Kao I-sheng](/fr/history/alishan-empire-forest-and-uongu-yatauyungana) — Comment le pillage forestier s'est étendu à l'Alishan de l'époque japonaise et à la Terreur blanche d'après-guerre
+- [Musée national de l'histoire de Taïwan](/fr/society/national-museum-of-taiwan-history) — Institution nationale de niveau 3 conservant les sources primaires de la guerre du camphre dont le « Formosa Camphor » de Swinton de 1864 (système UUID du site des collections du NMTH publié sous licence gouvernementale d'ouverture des données 1.0)
+- [Arbres d'alignement de Taïwan](/fr/lifestyle/taiwan-street-trees) — Le même camphrier, qui fut en montagne une matière première disputée à l'échelle mondiale, n'est plus requis en ville que pour faire de l'ombre : ce sont précisément ceux qui bordent le tunnel vert de Jiji à Nantou
 
 ## Références
 

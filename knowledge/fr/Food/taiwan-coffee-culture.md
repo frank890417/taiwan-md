@@ -1,7 +1,8 @@
 ---
-title: 'La culture du café à Taïwan : une île où les supérettes vendent six cents millions de tasses par an'
-description: "Planté sous l'ère japonaise à Gukeng dans le comté de Yunlin, le premier caféier de Taïwan a donné naissance, un siècle plus tard, à un paysage urbain où un café apparaît tous les cinquante mètres. Louisa Coffee a un temps compté plus d’enseignes que Starbucks. Le café d'Alishan s'est imposé dans les compétitions internationales. Le café à Taïwan n'a jamais été qu'une simple boisson."
+title: "Culture du café à Taïwan : l'île où les supérettes vendent 600 millions de tasses par an"
+description: "Le premier café planté à Gukeng, Yunlin, durant la période coloniale japonaise a donné naissance, un siècle plus tard, à un paysage urbain où l'on trouve un café tous les cinquante mètres. Le nombre de points de vente de Louisa Coffee a même dépassé celui de Starbucks par le passé. Le café d'Alishan s'est imposé sur la scène internationale. Pour les Taïwanais, le café est bien plus qu'une simple boisson."
 date: 2026-04-06
+category: 'Food'
 tags:
   [
     'café',
@@ -11,18 +12,17 @@ tags:
     'supérette',
     'troisième lieu',
   ]
-category: Food
 subcategory: '飲品文化'
 author: 'Taiwan.md Contributors'
-readingTime: 12
 featured: false
 lastVerified: 2026-04-06
 lastHumanReview: true
-translatedFrom: Food/台灣咖啡文化.md
-sourceCommitSha: '4b6d28c5'
-sourceContentHash: 'sha256:547ccdf1b16e61de'
-sourceBodyHash: 'sha256:a7a3d68abd8527fd'
-translatedAt: 2026-05-01T20:54:17+08:00
+readingTime: 12
+translatedFrom: 'Food/台灣咖啡文化.md'
+sourceCommitSha: '2ce8b5e2a9'
+sourceContentHash: 'sha256:c85026e28d80cf65'
+sourceBodyHash: 'sha256:03d08a9a7732fc3b'
+translatedAt: '2026-12-15T05:05:47.390694+00:00'
 ---
 
 # La culture du café à Taïwan : une île où les supérettes vendent six cents millions de tasses par an
@@ -52,21 +52,21 @@ Ce sont deux événements qui ont véritablement introduit le café dans la vie 
 > **📝 Note du commissaire**
 > Le succès de City Café ne tient pas uniquement à une stratégie de prix. Il a transformé le « contexte » dans lequel les Taïwanais boivent du café — d'un « acte social que l'on fait assis » à une « habitude individuelle à emporter ». Ce changement est lié à la spécificité de la culture de la supérette à Taïwan : les Taïwanais avaient déjà l'habitude de tout résoudre en supérette, et y ajouter un café allait de soi. En 2024, les ventes annuelles de City Café ont dépassé 400 millions de tasses, pour un chiffre d'affaires supérieur à 18 milliards de NTD.
 
-## Louisa : comment un Taïwanais a battu Starbucks
+## Louisa : comment un Taïwanais a défié Starbucks
 
-En 2006, Huang Mingxian ouvrait le premier Louisa Coffee dans le quartier de Minsheng à Taipei[^6]. Son idée était simple : les Taïwanais avaient déjà été éduqués par Starbucks à boire des lattes, mais 150 NTD la tasse restaient trop cher pour beaucoup. Et si on pouvait offrir une qualité comparable à moitié prix ?
+En 2006, Huang Ming-hsien a ouvert la première boutique de Louisa Coffee [^6] dans le quartier de Minsheng, à Taipei. À l'époque, son idée était simple : les Taïwanais avaient appris à boire des lattes grâce à Starbucks, mais une tasse à 150 NT$ restait trop chère pour beaucoup d'entre eux. Et s'il était possible de proposer un café de qualité similaire pour la moitié du prix ?
 
-Un grand latte chez Louisa coûte 65 NTD. La même boisson chez Starbucks en coûte 150.
+Un grand latte chez Louisa coûte 65 NT$. La même boisson coûte 150 NT$ chez Starbucks.
 
-Cet écart de prix ne s'explique pas par une qualité inférieure des grains — Louisa utilise ses propres torréfactions de spécialité. La différence réside dans le modèle économique : des surfaces plus petites, des coûts d'aménagement inférieurs, et l'absence de la « prime de marque » liée à l'expérience uniformisée mondiale de Starbucks[^7].
+Cet écart de prix ne s'explique pas par une qualité de grain inférieure — Louisa utilise ses propres grains de spécialité torréfiés en interne. La différence réside dans le modèle commercial : les points de vente de Louisa sont plus petits, les coûts de décoration sont moins élevés, et la marque ne recherche pas la prime de valeur liée à l'« expérience mondiale uniforme » propre à Starbucks [^7].
 
-En 2019, le nombre d'enseignes de Louisa a brièvement dépassé celui de Starbucks, faisant de la chaîne la plus présente de l'île. Mais fin 2024, Starbucks a repris un léger avantage avec environ 570 points de vente contre environ 550 pour Louisa[^8]. Les deux enseignes se tiennent — le véritable enjeu n'est pas le nombre de magazines, mais le positionnement de la clientèle.
+En 2019, le nombre de points de vente de Louisa a brièvement dépassé celui de Starbucks, faisant de la marque la chaîne de café possédant le plus grand nombre de boutiques à Taïwan. Cependant, fin 2023, Starbucks a repris l'avantage avec 564 établissements contre 546 pour Louisa [^8]. Les deux acteurs sont désormais presque au coude-à-coude — la véritable distinction ne réside pas dans le nombre de boutiques, mais dans le positionnement de la clientèle.
 
-La clientèle de Louisa est claire : étudiants, jeunes actifs, travailleurs indépendants. Beaucoup font de leur Louisa un « second bureau » — 65 NTD pour un espace climatisé avec Wi-Fi et prises électriques. Cette culture du « travail au café » est particulièrement développée à Taïwan, dans un contexte de prix immobiliers élevés et de logements exigus — beaucoup de jeunes vivent dans des studios où il n'y a tout simplement pas la place pour un bureau[^9].
+La cible de Louisa est très claire : étudiants, travailleurs à budget limité et travailleurs indépendants. Beaucoup considèrent Louisa comme un « second bureau » — une tasse de café à 65 NT$ en échange d'un espace de travail climatisé, doté du Wi-Fi et de prises électriques. Cette culture du « travail en café » est particulièrement développée à Taïwan, en raison des prix immobiliers élevés et de la petite taille des logements — dans de nombreux studios occupés par des jeunes, il n'y a même pas de place pour un bureau [^9].
 
-cama café a choisi une autre voie. L'enseigne met en avant le concept de « grains fraîchement torréfiés », avec des torréfacteurs visibles en magasin. Au-delà des boissons, elle vend aussi des grains et du matériel, jouant un rôle d'« éducation au café » — apprendre aux consommateurs à préparer un bon café chez eux[^10].
+cama café a choisi une autre voie. La marque mise sur le concept du « grain fraîchement torréfié », avec des torréfacteurs visibles en magasin. En plus de vendre des boissons, elle vend également des grains et du matériel, s'inscrivant dans une démarche d'« éducation au café » pour apprendre aux consommateurs à préparer leur propre café chez eux [^10].
 
-> **✦** « Starbucks a appris aux Taïwanais à boire du café assis. Louisa leur a appris à faire la même chose à moitié prix. City Café leur a appris à boire debout. »
+> **✦** « Starbucks a appris aux Taïwanais à s'asseoir pour boire du café. Louisa a appris aux Taïwanais à faire la même chose pour moitié prix. City Café a appris aux Taïwanais à boire debout. »
 
 ## Le café d'Alishan : une révolution aromatique à mille mètres d'altitude
 
@@ -122,36 +122,36 @@ La porte en bois de Bee Da Coffee est toujours ouverte. En la poussant, on ne bo
 
 ## Références
 
-[^1]: [Bee Da Coffee — Wikipédia](https://zh.wikipedia.org/wiki/%E8%9C%82%E5%A4%A7%E5%92%96%E5%95%A1) — Fondé en 1956 à Ximending, Taipei, l'un des plus anciens cafés encore en activité à Taïwan
+[^1]: [Feng Da Coffee — Wikipédia](https://zh.wikipedia.org/wiki/%E8%9C%82%E5%A4%A7%E5%92%96%E5%95%A1) — Fondé en 1956 à Ximending, Taipei, c'est l'un des plus anciens cafés encore existants à Taïwan
 
-[^2]: Histoire de la culture du café à Taïwan sous l'ère japonaise, voir [Café taïwanais — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%92%96%E5%95%A1) — Le gouvernement japonais a promu la plantation dans les années 1910 à Gukeng et ailleurs
+[^2]: [Café à Taïwan — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%92%96%E5%95%A1) — Histoire de la culture du café à Taïwan pendant la période coloniale japonaise
 
-[^3]: L'évolution de la culture des cafés à Taïwan après-guerre est documentée dans les études sur la culture alimentaire taïwanaise et les chroniques locales
+[^3]: Le développement de la culture des cafés à Taïwan après la guerre est documenté dans diverses études sur la culture alimentaire taïwanaise et les chroniques locales
 
-[^4]: [Starbucks Taïwan — Uni-President Starbucks](https://www.starbucks.com.tw/) — Arrivée sur le marché taïwanais en 1998, exploité par le groupe Uni-President
+[^4]: [Starbucks Taïwan — Uni-President Starbucks](https://www.starbucks.com.tw/) — Entré sur le marché taïwanais en 1998, représenté par le groupe Uni-President
 
-[^5]: [City Café — Wikipédia](https://zh.wikipedia.org/wiki/CITY_CAFE) — Lancé par Uni-President en 2004, les ventes annuelles ont dépassé 400 millions de tasses en 2024, pour un chiffre d'affaires supérieur à 18 milliards de NTD
+[^5]: [City Café — Wikipédia](https://zh.wikipedia.org/wiki/CITY_CAFE) — Lancé par les magasins de proximité 7-Eleven en 2004, son volume annuel de ventes a dépassé 400 millions de tasses et son chiffre d'affaires a excédé NT$18 milliards en 2024
 
-[^6]: [Louisa Coffee — Wikipédia](https://zh.wikipedia.org/wiki/%E8%B7%AF%E6%98%93%E8%8E%8E%E5%92%96%E5%95%A1) — Fondé en 2006 par Huang Mingxian dans le quartier de Minsheng à Taipei
+[^6]: [Louisa Coffee — Wikipédia](https://zh.wikipedia.org/wiki/%E8%B7%AF%E6%98%93%E8%8E%8E%E5%92%96%E5%95%A1) — Fondée en 2006 par Huang Ming-hsien dans le quartier de Minsheng, Taipei
 
-[^7]: Analyse du modèle économique de Louisa : torréfaction maison, petites surfaces, stratégie de faible prime de marque. Voir les divers rapports des médias financiers
+[^7]: Analyse du modèle commercial de Louisa : torréfaction maison, boutiques de petite surface et stratégie de faible prime de marque. Voir les rapports des médias financiers
 
-[^8]: Louisa compte environ 546 enseignes, Starbucks Taïwan environ 564-571 (fin 2024). Les deux enseignes se sont croisées en 2019 (Louisa ayant brièvement pris l'avantage), Starbucks menant actuellement d'une courte tête. Voir [le reportage de Bnext](https://www.bnext.com.tw/article/56038/louisa-coffee-starbucks) et [la comparaison de Liberty Times](https://ec.ltn.com.tw/article/paper/1649185)
+[^8]: [Rapport de Digital Age](https://www.bnext.com.tw/article/56038/louisa-coffee-starbucks) — En 2019, les deux marques ont atteint un croisement doré, Louisa étant en avance avec 489 points de vente ; fin 2023, Starbucks comptait 564 points de vente contre 546 pour Louisa selon [Liberty Finance](https://ec.ltn.com.tw/article/paper/1649185)
 
-[^9]: La relation entre la culture du « travail au café » à Taïwan et les prix immobiliers élevés/logements exigus est un sujet récurrent des études sur la vie urbaine taïwanaise
+[^9]: La relation entre la culture du « travail au café » à Taïwan et les prix élevés de l'immobilier/logements de petite surface est un sujet courant dans les études sur la vie urbaine à Taïwan
 
-[^10]: [Site officiel de cama café](https://www.camacafe.com/) — Axé sur les grains fraîchement torréfiés et l'éducation au café
+[^10]: [Site officiel de cama café](https://www.camacafe.com/) — Spécialisé dans les grains de café fraîchement torréfiés et l'éducation au café
 
-[^11]: Les caractéristiques aromatiques du café d'Alishan et leur lien avec l'altitude et les conditions climatiques, voir [Gouvernement du comté de Chiayi : Café d'Alishan](https://www.cyhg.gov.tw/) et les présentations des diverses régions productrices
+[^11]: [Gouvernement du comté de Chiayi : Café d'Alishan](https://www.cyhg.gov.tw/) — Relation entre les caractéristiques gustatives du café d'Alishan et les conditions d'altitude/climat, ainsi que présentation des différentes zones de production
 
-[^12]: Résultats du café taïwanais dans les compétitions internationales de cupping, voir les évaluations du CQI (Coffee Quality Institute) et les reportages de l'industrie caféière taïwanaise
+[^12]: Performances du café taïwanais dans les compétitions internationales de dégustation (cupping), voir les registres d'évaluation du CQI (Coffee Quality Institute) et les rapports relatifs à l'industrie du café à Taïwan
 
-[^13]: Spécificités des différentes régions productrices de café à Taïwan (Gukeng/Dongshan/Guoxing/Pingtung), voir l'Association taïwanaise du café de spécialité et les documents de promotion agricole des gouvernements locaux
+[^13]: Caractéristiques des différentes zones de production de café à Taïwan (Gukeng, Dongshan, Guoxing, Pingtung), voir les données de l'Association du Café de Spécialité de Taïwan et les services de promotion agricole des gouvernements locaux
 
-[^14]: L'écosystème des cafés indépendants à Taïwan est un thème récurrent des études sur la culture urbaine ; les descriptions associées relèvent de l'observation générale
+[^14]: L'écosystème des cafés indépendants à Taïwan est un thème fréquent dans les études sur la culture urbaine ; les descriptions associées relèvent d'observations générales
 
-[^15]: Résultats internationaux des torréfacteurs taïwanais au World Coffee Roasting Championship (WCRC), voir les archives officielles de World Coffee Events
+[^15]: Résultats internationaux des torréfacteurs taïwanais lors du World Coffee Roasting Championship (WCRC), voir les registres officiels de World Coffee Events
 
-[^16]: Les ventes annuelles combinées de café fraîchement préparé des quatre grandes chaînes de supérettes à Taïwan sont estimées à plus de 600 millions de tasses (2024 : City Café environ 400 millions + FamilyMart Let's Cafe environ 200 millions en tant que deux principaux contributeurs). Voir [le reportage de United Daily News](https://udn.com/news/story/7270/8796846)
+[^16]: [Rapport de United News Agency](https://udn.com/news/story/7270/8796846) — Le volume annuel de ventes combiné de café fraîchement préparé des quatre grandes chaînes de supérettes à Taïwan est estimé à plus de 600 millions de tasses (en 2024 : environ 400 millions pour City Café + environ 200 millions pour Let's Cafe de FamilyMart, constituant les deux principaux segments)
 
-[^17]: La culture du « café au petit-déjeuner chinois » à Taïwan est un phénomène courant de fusion alimentaire locale
+[^17]: La culture taïwanaise du « café accompagné d'un petit-déjeuner traditionnel chinois » est un phénomène courant de fusion alimentaire locale

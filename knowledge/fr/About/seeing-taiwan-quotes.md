@@ -9,10 +9,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'About/看見台灣引言集.md'
-sourceCommitSha: '890c5095e'
-sourceContentHash: 'sha256:4cbaa3c9a8d422dd'
-sourceBodyHash: 'sha256:0d8842cfba541dc2'
-translatedAt: '2026-10-15T20:40:40.451054+00:00'
+sourceCommitSha: '87af801a75'
+sourceContentHash: 'sha256:40b873b8795d62ec'
+sourceBodyHash: 'sha256:fa88e746c0d0d0a8'
+translatedAt: '2026-12-15T05:27:25.720342+00:00'
 ---
 
 # Voir Taïwan — Les impressions historiques de Taïwan
@@ -158,42 +158,44 @@ translatedAt: '2026-10-15T20:40:40.451054+00:00'
 
 ---
 
-## Les voix de Taïwan aujourd'hui
+## Les voix de Taïwan contemporain
 
-### Chi Po-lin, _Voyez Taïwan_ (2013)
+### Chien-lin, 《看見台灣》 (2013)
 
-> « La montagne est le point de départ de toute chose, la source des rivières, le berceau de toutes les formes de vie. Elle est le point de départ de mon rêve originel et l'inspiration qui m'a poussé à me lancer dans la photographie aérienne. »
-> — Chi Po-lin[^5]
+> « La montagne est le point de départ de toute chose, la source des rivières qui nourrit toutes les formes de vie ; elle est le point de départ de mes rêves primordiaux et l'inspiration qui m'a poussé à me lancer dans le domaine de la photographie aérienne. »
+> — Chien-lin[^5]
 >
-> _(Contexte : premier photographe aérien de Taïwan, il a réinterprété la beauté de l'île depuis une perspective plongeante, éveillant la conscience environnementale.)_
+> _(Contexte : Premier photographe aérien de Taïwan, il réinterprète la beauté de Taïwan par une vue en plongée, éveillant ainsi la conscience de la protection de l'environnement.)_
 
-### Wu Ming-yi, _Le Magicien du passage aérien_ (2011)
+Pour plus d'informations sur la production, le box-office et l'accueil du documentaire, voir [〈看見台灣〉](/fr/culture/beyond-beauty-taiwan-from-above).
 
-> « La mémoire peut tromper, mais les sentiments, jamais. »
-> — Wu Ming-yi, _Le Magicien du passage aérien_
+### Wu Ming-yi, 《天橋上的魔術師》 (2011)
+
+> « La mémoire peut être trompeuse, mais les sentiments, eux, ne mentent pas. »
+> — Wu Ming-yi, 《天橋上的魔術師》
 >
-> _(Contexte : se déroulant au \_Zhonghua Shanchang_ (grand magasin Zhonghua), ce roman décrit la disparition et la reconstruction de la mémoire urbaine de Taipei, explorant les pertes engendrées par la modernisation.)\_
+> _(Contexte : Prenant pour scène le centre commercial Zhonghua, l'auteur décrit la disparition et la reconstruction de la mémoire urbaine de Taipei, explorant les pertes liées au processus de modernisation.)_
 
-### Wu Ming-yi, _L'Homme aux yeux multiples_ (2011)
+### Wu Ming-yi, 《複眼人》 (2011)
 
-> « Nous sommes tous des îles, mais l'océan nous relie. »
-> — Wu Ming-yi, _L'Homme aux yeux multiples_
+> « Nous sommes tous des îles, mais c'est l'océan qui nous relie. »
+> — Wu Ming-yi, 《複眼人》
 >
-> _(Contexte : à travers une écriture environnementale, ce roman interroge la relation entre l'humain et la nature, ainsi que la crise écologique à l'ère de la mondialisation.)_
+> _(Contexte : À travers une écriture de type littérature environnementale, il réfléchit à la relation entre l'homme et la nature, ainsi qu'à la crise écologique à l'ère de la mondialisation.)_
 
-### Syaman Rapongan (1957-) — Écrivain tao
+### Hsia Man-lan-p'o-an (1957-) — Écrivaine Tao (Yami)
 
-> « L'océan est notre réfrigérateur, notre patrie, tout ce que nous sommes. »
-> — Syaman Rapongan
+> « L'océan est notre réfrigérateur, c'est notre patrie, c'est tout ce que nous sommes. »
+> — Hsia Man-lan-p'o-an
 >
-> _(Contexte : figure de proue de la littérature maritime tao, il souligne la culture océanique et la sagesse écologique des peuples autochtones.)_
+> _(Contexte : Figure représentative de la littérature maritime du peuple Tao, elle met l'accent sur la culture maritime et la sagesse écologique des peuples autochtones.)_
 
-### Badai (1962-) — Écrivain puyuma
+### Pa Tai (1962-) — Écrivaine Puyuma
 
-> « La mémoire du village se cache dans les rides des anciens et dans l'odeur de la forêt. »
-> — Badai
+> « La mémoire de la tribu est cachée dans les rides des anciens, cachée dans le souffle des montagnes et des forêts. »
+> — Pa Tai
 >
-> _(Contexte : à travers ses romans, il fait revivre la mémoire culturelle puyuma, reliant tradition et modernité dans l'identité autochtone.)_
+> _(Contexte : À travers ses romans, elle revitalise la mémoire culturelle du peuple Puyuma, reliant l'identité autochtone entre tradition et modernité.)_
 
 ---
 

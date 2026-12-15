@@ -20,10 +20,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/魏德聖.md'
-sourceCommitSha: 'c7e3d69aad'
-sourceContentHash: 'sha256:c53d9ecd803bd8cd'
-sourceBodyHash: 'sha256:9fd756dd61905363'
-translatedAt: '2026-11-27T05:02:52.742561+00:00'
+sourceCommitSha: 'e68f61c1ab'
+sourceContentHash: 'sha256:b9fcebae450b7cc6'
+sourceBodyHash: 'sha256:8e85b124b5c4181a'
+translatedAt: '2026-12-15T05:15:07.936129+00:00'
 ---
 
 # Wei Te-sheng : né à Yongkang en 1969, du succès au box-office de _Cape No. 7_ à la compétition officienne de Venise
@@ -74,19 +74,19 @@ L'ensemble du parcours de Wei Te-sheng peut se résumer par cette phrase : « **
 
 ## Sa place dans l'histoire du cinéma taïwanais
 
-Avant Wei Te-sheng, le cinéma local taïwanais avait quasiment disparu des écrans. Les réalisations artistiques de la « Nouvelle Vague taïwanaise » — Hou Hsiao-hsien, Edward Yang — sont reconnues internationalement, mais leurs recettes au box-office restent durablement faibles, les salles cédant la place à Hollywood et au cinéma hongkongais.
+Avant Wei Te-sheng, le cinéma local taïwanais avait presque disparu du marché. Si les accomplissements artistiques de la génération de la « Nouvelle Vague taïwanaise », portée par des cinéastes tels que Hou Hsiao-hsien et Edward Yang, étaient reconnus à l'échelle internationale, les recettes au box-office restaient durablement faibles, les salles de cinéma cédant presque la place aux productions hollywoodiennes et hongkongaises.
 
-_Cape No. 7_ n'est pas seulement le succès d'un film : il convainc le public taïwanais que « les histoires taïwanaises valent la peine d'être vues », et convainc les investisseurs que « le cinéma taïwanais peut se faire ». Ce changement structurel est la condition préalable à l'émergence d'une nouvelle génération de films commerciaux taïwanais.
+Le succès de 《海角七號》 (_Cape No. 7_) ne fut pas seulement celui d'un film ; il a convaincu le public taïwanais que « les histoires taïwanaises méritent d'être vues », et a persuadé les investisseurs que « le cinéma taïwanais peut être produit ». Ce changement structurel a constitué le préalable à l'émergence de la vague de films commerciaux taïwanais qui a suivi.
 
-De ce point de vue, la signification de Wei Te-sheng dans l'histoire du cinéma taïwanais est double : d'une part, ses œuvres elles-mêmes (les réussites artistiques et commerciales de _Cape No. 7_ et _Seediq Bala_) ; d'autre part, la transformation de l'imagination collective — celle du public et des investisseurs — quant au « cinéma local ». C'est une influence de plus long terme.[^5]
+Sous cet angle, la signification de Wei Te-sheng dans l'histoire du cinéma taïwanais est double : d'une part, ses œuvres elles-mêmes (la réussite artistique et commerciale de 《海角七號》 et 《賽德克·巴萊》 [*Seediq Bala*]) ; d'autre part, le fait qu'il ait modifié l'imaginaire du public taïwanais et des investisseurs concernant le « cinéma local ». C'est là son influence la plus durable. [^5]
 
-La lecture courante veut que ses films soient des « miracles », le fruit d'un concours de circonstances — « le bon moment, le bon lieu, les bonnes personnes ». Une autre lecture est la suivante : derrière ce concours de circonstances, il y a un homme qui a parcouru pendant vingt ans le chemin suivant : « d'abord un court métrage → chercher des financements → échouer → se tourner vers un sujet plus modeste → utiliser un petit succès pour obtenir de grands financements ». Le miracle est souvent le plan B le plus long.
+L'explication courante est que ses films sont des « miracles », le fruit d'une coïncidence où « le temps, le lieu et les personnes » se sont alignés. Une autre lecture suggère que derrière cette coïncidence se cache un homme qui a passé vingt ans entiers à suivre ce chemin : « tourner des courts-métrages $\rightarrow$ chercher des financements $\rightarrow$ échouer $\rightarrow$ passer à des sujets plus modestes $\rightarrow$ utiliser de petits succès pour obtenir des capitaux plus importants ». Un miracle est souvent le plan de secours qui a duré le plus longtemps.
 
-Le chemin du cinéma n'a pas de raccourci. Du département de génie électrique d'un collège technique de Yongkang à la compétition officielle de Venise, la seule méthode de Wei Te-sheng est la suivante : continuer à croire, continuer à avancer.
+Il n'y a pas de raccourci dans le cinéma. De ses études en génie électrique dans un institut technique à Yongkang jusqu'à la compétition principale de la Mostra de Venise, la méthode de Wei Te-sheng est restée la même : continuer d'y croire, continuer d'avancer.
 
-Né en 1969 à Yongkang, Tainan ; en 2000, 500 000 dollars pour cinq minutes de film sans trouver de financement ; en 2008, 530 millions de recettes ; en 2011, la compétition de Venise. Cette trajectoire est une accumulation d'endurance, rien à voir avec un miracle.
+Né en 1969 à Yongkang, Tainan ; avoir utilisé 500 000 NT$ pour tourner un court-métrage de 5 minutes sans trouver de financement en 2000 ; atteindre 530 millions NT$ de recettes au box-office en 2008 ; être sélectionné à la compétition principale de Venise en 2011 ; cette trajectoire est une accumulation d'endurance, et n'a rien à voir avec un miracle.
 
-**Pour aller plus loin** : [Mona Rudao : le héros anti-japonais gravé sur la pièce de vingt yuans](/fr/people/mona-rudao) (le modèle du personnage principal de _Seediq Bala_, et comment le film a reconfiguré la mémoire) ｜ [Wei Te-sheng — Wikipédia](https://zh.wikipedia.org/zh-tw/魏德聖) ｜ [Base de données du cinéma taïwanais : Wei Te-sheng](https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12549) ｜ [Site officiel des Golden Horse Awards](https://www.goldenhorse.org.tw/)
+**Lectures complémentaires** : [Mona Rudao : le héros anti-japonais gravé sur la pièce de 20 NT$](/fr/people/mona-rudao) (le prototype du protagoniste de 《賽德克·巴萊》, et la manière dont le cinéma façonne la mémoire) | [《賽德克·巴萊》](/fr/culture/seediq-bale) (production du film, box-office et controverses d'interprétation au sein des communautés autochtones) | [魏德聖 — Wikipédia](https://zh.wikipedia.org/zh-tw/魏德聖) | [Taiwan Cinema : Wei Te-sheng](https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12549) | [Site officiel des Golden Horse Awards](https://www.goldenhorse.org.tw/)
 
 ## Références
 
