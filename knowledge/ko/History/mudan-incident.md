@@ -14,10 +14,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: 'f2e8825356'
-sourceContentHash: 'sha256:977021b4202a6bc2'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:719a886d81b18943'
 sourceBodyHash: 'sha256:1e71abc48690e198'
-translatedAt: '2026-12-13T01:01:38+08:00'
+translatedAt: '2026-12-15T05:14:06.509217+00:00'
 ---
 
 > **30초 요약:** 1874년, 일본은 류큐 선원들이 해를 입었다는 명분으로 사이고 다카미치(西鄉從道)가 이끄는 군대를 타이완에 상륙시켰다. 이 충돌은 석문 고전장에서 정점에 달했으며, 결국 청나라가 은 50만 냥을 지불하고 일본의 '보민의거(保民義舉, 백성을 보호하는 의로운 행동)'를 인정하며 종결되었다. 이 사건은 류큐의 이중 충성 관계를 끝냈으며, 청나라로 하여금 '개산무번(開山撫番, 산을 개척하고 원주민을 교화함)' 정책을 시작하게 하여 타이완을 본격적인 근대적 통치의 무대로 밀어 올렸다.
@@ -88,11 +88,12 @@ translatedAt: '2026-12-13T01:01:38+08:00'
 
 오늘날 석문 고전장을 찾아가면 협곡은 여전히 험준하지만, 당시의 화약 냄새는 바람과 함께 사라졌다. 모단사 사건이 남긴 것은 석문 산 정상의 기념비뿐만이 아니라, 타이완이 근대적 국가 통치로 나아가는 깊은 발자취이다. 이 사건은 타이완의 운명이 동아시아를 넘어 세계 지정학적 정세와 언제나 밀접하게 연결되어 있음을 상기시킨다. '화외지'에서 '전략적 관문'으로, 타이완은 이 문명 충돌 속에서 고통스럽지만 필연적인 주권 각성을 완수했다.
 
-## 더 읽어보기
+## 연관 읽을거리
 
 - [라파호 사건과 줘치두(卓杞篤)](/ko/history/rover-incident-and-tauketok) — 또 다른 해난 사고와 주권의 충돌
 - [청치 시기](/ko/history/qing-dynasty-rule) — 개산무번 전후의 통치 전환점
-- [찰스 르 젠드레](/ko/people/charles-le-gendre) — 사건 배후의 미국 고문
+- [윌리엄 래들로(William Parker)](/ko/people/charles-le-gendre) — 사건 배후의 미국인 고문
+- [개산무번(開山撫番)](/ko/history/opening-the-mountains-pacifying-indigenous) — 사건 이후 청 조정이 후산으로 진출하며 타이완 이주 및 입산 금지령을 폐지한 것에 대한 원주민 각 부족의 대응
 
 ## 참고 자료
 
