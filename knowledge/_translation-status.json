@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T17:56:00+08:00",
-    "zhCommitHead": "2be0bb52d3",
+    "lastUpdated": "2026-12-15T18:06:16+08:00",
+    "zhCommitHead": "8d51a7b28f",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -44,18 +44,18 @@
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1265,
+        "fresh": 1266,
         "stale": 17,
         "metadata_stale": 5,
-        "missing": 24,
+        "missing": 23,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1265,
+        "fresh": 1266,
         "stale": 11,
         "metadata_stale": 9,
-        "missing": 26,
+        "missing": 25,
         "orphan": 0
       },
       "vi": {
@@ -126909,7 +126909,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/william-campbell.md",
+          "translatedFrom": "People/甘為霖.md",
+          "sourceCommitSha": "f29bf2f5b6",
+          "sourceContentHash": "sha256:e41a183610da9c4e",
+          "sourceBodyHash": "sha256:d0be44b6916cff4f",
+          "translatedAt": "2026-12-15T08:55:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 35865,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/william-campbell.md",
@@ -196094,8 +196107,8 @@
           "sourceContentHash": "sha256:336e60e3e9cd81ac",
           "sourceBodyHash": "sha256:1bbe020d316bf1ff",
           "translatedAt": "2026-12-15T08:55:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8d51a7b2",
+          "translationLastModified": "2026-12-15T17:56:00+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 45033,
@@ -207092,11 +207105,11 @@
           "sourceContentHash": "sha256:1d845e1ea7b3dab8",
           "sourceBodyHash": "sha256:ebf68b03d110c8f2",
           "translatedAt": "2026-12-15T08:55:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8d51a7b2",
+          "translationLastModified": "2026-12-15T17:56:00+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 44994,
+          "bytes": 44996,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -212896,7 +212909,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/march-19-shooting-incident.md",
+          "translatedFrom": "History/三一九槍擊案.md",
+          "sourceCommitSha": "d4fb69223f",
+          "sourceContentHash": "sha256:bdcaad388379df87",
+          "sourceBodyHash": "sha256:5189afcd2a39810e",
+          "translatedAt": "2026-12-15T08:55:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 41319,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
