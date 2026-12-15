@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:894f1af0d29b3b98'
+sourceCommitSha: 'bc7732be27'
+sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-11-17T17:49:56.876620+00:00'
+translatedAt: '2026-12-15T03:34:17.686485+00:00'
 ---
 
 # 台湾文学史
@@ -185,15 +185,16 @@ translatedAt: '2026-11-17T17:49:56.876620+00:00'
 
 ---
 
-## 延伸読書
+## 延伸閱讀
 
-- [日本統治時代の文学](/ja/art/taiwanese-literature-during-japanese-rule) — 1895〜1945年、賴和・楊逵・呂赫若・張文環の日本語の時代
-- [戦後台湾文学](/ja/art/postwar-taiwanese-literature) — 1945〜1987年、戒厳期間中の失語・モダニズム・郷土論争・女性覚醒の42年
-- [戒厳解除後台湾文学](/ja/art/post-martial-law-taiwanese-literature) — 1987〜2000年、政治・ジェンダー・母語の多元的爆発の中間世代
-- [当代台湾文学](/ja/art/contemporary-taiwanese-literature) — 21世紀の国際化・林奕含・デジタル文学
-- [林良](/ja/people/lin-liang-childrens-literature) — 戦後台湾児童文学の礎を築いた人物、1948〜2019年に「浅語の芸術」で「子どものために書くこと」が真剣な仕事であることを定義した
-
----
+- [臺灣漫遊錄](/ja/art/taiwan-travelogue) — 楊双子（よう・そうし／ヤン・シュアンズ）による擬訳体小説。2024年の米国NBA賞、および2026年の国際ブッカー賞にノミネートされた台湾文学作品であり、楊双子の祝辞にある「台湾文学百年の探求」を象徴する一冊である。
+- [日本統治時代の文学](/ja/art/taiwanese-literature-during-japanese-rule) — 1895年から1945年にかけての、賴和（らい・わ／ライ・ホー）、楊逵（よう・き／ヤン・クイ）、呂赫若（りょ・かくじゃく／リュ・ホーJo）、張文環（ちょう・ぶんかん／ジャン・ウェンファン）らによる日本語を用いた文学の時代。
+- [台湾新文学運動](/culture/台灣新文學運動) — 1920年から1945年にかけて展開された、白話文、台湾語、そして日本語という三つの言語をめぐる論争。
+- [亞細亞的孤兒](/ja/culture/orphan-of-asia) — 吳濁流（ご・とくりゅう／ウー・ジュウリュウ）が1945年に完成させた長編小説。「孤児」という言葉は、後に台湾におけるアイデンティティの境遇を語る比喩となった。
+- [戦後台湾文学](/ja/art/postwar-taiwanese-literature) — 1945年から1987年の戒厳令下における、失語からモダニズム、郷土論争、そして女性の覚醒に至るまでの42年間。
+- [解厳後の台湾文学](/ja/art/post-martial-law-taiwanese-literature) — 1987年から2000年、政治、ジェンダー、母語の多様性が爆発した過渡期の世代。
+- [現代台湾文学](/ja/art/contemporary-taiwanese-literature) — 21世紀の国際化、林奕含（りん・えきがん／リン・イーハン）、デジタル文学。
+- [林良（りん・りょう／リン・リャン）](/ja/people/lin-liang-childrens-literature) — 戦後台湾児童文学の礎を築いた人物（1948–2019）。「浅い言葉の芸術」を用い、「子供のために書くこと」は厳粛な仕事であると定義した。
 
 ## 参考資料
 
