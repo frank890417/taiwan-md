@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T22:52:56+08:00",
-    "zhCommitHead": "75c3a5820b",
+    "lastUpdated": "2026-12-15T22:59:29+08:00",
+    "zhCommitHead": "cbb088736c",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1259,
+        "fresh": 1260,
         "stale": 19,
         "metadata_stale": 3,
-        "missing": 30,
+        "missing": 29,
         "orphan": 0
       },
       "id": {
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1276,
+        "fresh": 1277,
         "stale": 10,
         "metadata_stale": 6,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       },
       "hi": {
@@ -207725,7 +207725,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/opening-the-mountains-pacifying-indigenous.md",
+          "translatedFrom": "History/開山撫番.md",
+          "sourceCommitSha": "8610060604",
+          "sourceContentHash": "sha256:896a168b0b2dcfbb",
+          "sourceBodyHash": "sha256:abedc638d5689039",
+          "translatedAt": "2026-12-15T14:45:42.389552+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 39004,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/History/opening-the-mountains-pacifying-indigenous.md",
@@ -210773,7 +210786,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/zheng-keshuang.md",
+          "translatedFrom": "History/鄭克塽.md",
+          "sourceCommitSha": "5b52c57639",
+          "sourceContentHash": "sha256:c52e676d7dc76fa1",
+          "sourceBodyHash": "sha256:c8a7d007886b7534",
+          "translatedAt": "2026-12-15T08:55:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 47322,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/zheng-keshuang.md",
@@ -213274,8 +213300,8 @@
           "sourceContentHash": "sha256:bdcaad388379df87",
           "sourceBodyHash": "sha256:5189afcd2a39810e",
           "translatedAt": "2026-12-15T08:55:42+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cbb08873",
+          "translationLastModified": "2026-12-15T22:52:56+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 78802,
@@ -255861,8 +255887,8 @@
           "sourceContentHash": "sha256:037bcb95b5f3afea",
           "sourceBodyHash": "sha256:60c80b98cc2e9145",
           "translatedAt": "2026-12-15T08:55:42+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cbb08873",
+          "translationLastModified": "2026-12-15T22:52:56+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 53123,
