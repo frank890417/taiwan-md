@@ -9,10 +9,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'About/看見台灣引言集.md'
-sourceCommitSha: '890c5095e'
-sourceContentHash: 'sha256:4cbaa3c9a8d422dd'
-sourceBodyHash: 'sha256:0d8842cfba541dc2'
-translatedAt: '2026-10-15T20:18:07+08:00'
+sourceCommitSha: '87af801a75'
+sourceContentHash: 'sha256:40b873b8795d62ec'
+sourceBodyHash: 'sha256:fa88e746c0d0d0a8'
+translatedAt: '2026-12-15T03:58:32.153933+00:00'
 ---
 
 # Taiwan sehen – Historische Eindrücke von Taiwan
@@ -158,42 +158,44 @@ translatedAt: '2026-10-15T20:18:07+08:00'
 
 ---
 
-## Zeitgenössische Stimmen Taiwans
+## Zeitgenössische Stimmen aus Taiwan
 
-### Chih Pai-lin (齊柏林), „Taiwan sehen“ (2013)
+### Chih Pai-lin: 《看見台灣》 (2013)
 
-> „Die Berge sind der Ausgangspunkt aller Dinge, die Quelle der Flüsse, sie gebären alle Lebewesen. Sie sind der Beginn meiner ursprünglichen Träume und der Anstoß für mein Engagement in der Luftbildfotografie.“
+> „Die Berge sind der Ursprung aller Dinge, die Quelle der Flüsse; sie nähren alle Lebewesen. Sie sind der Ausgangspunkt meiner ursprünglichen Träume und die Inspiration für meinen Beginn im Bereich der Luftbildfotografie.“
 > — Chih Pai-lin[^5]
 >
-> _(Hintergrund: Taiwans erster Luftbildfotograf interpretiert die Schönheit Taiwans aus der Vogelperspektive neu und weckt das Bewusstsein für den Umweltschutz.)_
+> _(Hintergrund: Taiwans erster Luftbildfotograf, der die Schönheit Taiwans aus der Vogelperspektive neu interpretiert und das Bewusstsein für den Umweltschutz schärft.)_
 
-### Wu Ming-yi (吳明益), „Der Magier auf der Fußgängerbrücke“ (2011)
+Informationen zur Produktion, zu den Einspielergebnissen und zur Resonanz des Dokumentarfilms finden Sie unter [〈看見台灣〉](/de/culture/beyond-beauty-taiwan-from-above).
 
-> „Erinnerungen können lügen, aber Gefühle nicht.“
-> — Aus Wu Ming-yis „Der Magier auf der Fußgängerbrücke“
+### Wu Ming-yi: 《天橋上的魔術師》 (2011)
+
+> „Das Gedächtnis kann einen täuschen, aber die Gefühle nicht.“
+> — Wu Ming-yi, 《天橋上的魔術師》
 >
-> _(Hintergrund: Nutzt den Zhonghua-Einkaufsmarkt als Bühne, um das Verschwinden und die Rekonstruktion der urbanen Erinnerung Taipehs zu beschreiben und den Verlust im Prozess der Modernisierung zu untersuchen.)_
+> _(Hintergrund: Das Werk nutzt den Zhonghua Department Store als Bühne, um das Verschwinden und die Rekonstruktion der urbanen Erinnerung Taipeis zu beschreiben und den Verlust im Zuge der Modernisierung zu thematisieren.)_
 
-### Wu Ming-yi (吳明益), „Der Facettenaugen-Mensch“ (2011)
+### Wu Ming-yi: 《複眼人》 (2011)
 
-> „Wir sind alle Inseln, aber das Meer verbindet uns.“
-> — Aus Wu Ming-yis „Der Facettenaugen-Mensch“
+> „Wir alle sind Inseln, doch das Meer verbindet uns.“
+> — Wu Ming-yi, 《複眼人》
 >
-> _(Hintergrund: Durch ökologische Literatur reflektiert er über die Beziehung zwischen Mensch und Natur sowie über die ökologische Krise im Zeitalter der Globalisierung.)_
+> _(Hintergrund: Durch ökologische Literatur reflektiert der Autor über die Beziehung zwischen Mensch und Natur sowie über die ökologische Krise im Zeitalter der Globalisierung.)_
 
-### Hama Bandian (夏曼·藍波安, 1957–) – Autorin des Yami-Volkes (Tao)
+### Shaman Lamboan (1957–) — Tao-Schriftstellerin
 
 > „Das Meer ist unser Kühlschrank, unsere Heimat, unser Alles.“
-> — Hama Bandian
+> — Shaman Lamboan
 >
-> _(Hintergrund: Eine Vertreterin der maritimen Literatur des Yami-Volkes; sie betont die Meereskultur und das ökologische Wissen der indigenen Völker.)_
+> _(Hintergrund: Eine Vertreterin der Meeresliteratur der Tao; sie betont die Meereskultur und das ökologische Wissen der indigenen Völker.)_
 
-### Ba Dai (巴代, 1962–) – Autorin des Puyuma-Volkes
+### Pai-te (1962–) — Puyuma-Schriftsteller
 
-> „Die Erinnerung des Stammes liegt in den Falten der Alten, verborgen im Duft der Berge und Wälder.“
-> — Ba Dai
+> „Die Erinnerung des Stammes liegt in den Falten der Alten verborgen, im Duft der Berge und Wälder.“
+> — Pai-te
 >
-> _(Hintergrund: Revitalisiert durch Romane die kulturelle Erinnerung des Puyuma-Volkes und verbindet traditionelle mit modernen indigenen Identitäten.)_
+> _(Hintergrund: Durch seine Romane trägt er zur Wiederbelebung des kulturellen Gedächtnisses der Puyuma bei und verbindet traditionelle mit modernen indigenen Identitäten.)_
 
 ---
 

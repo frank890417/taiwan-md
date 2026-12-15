@@ -16,17 +16,17 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp'
 imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A5%E8%8C%B6%E8%A1%8C%E5%85%A7%E5%B1%95%E7%A4%BA%E7%9A%84%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Art/日治時期文學.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:ddd002a147d6d0f3'
-sourceBodyHash: 'sha256:e76df226350c4a5f'
-translatedAt: '2026-09-12T00:32:25+08:00'
+sourceCommitSha: '3514d2e772'
+sourceContentHash: 'sha256:8550a0e96ec63328'
+sourceBodyHash: 'sha256:cdac52d716f6cddc'
+translatedAt: '2026-12-15T03:33:45.932359+00:00'
 ---
 
 # Literatur in Taiwan während der japanischen Kolonialzeit
@@ -47,21 +47,21 @@ In den Jahren nach dem Ächt-Mi-Jahr entstanden zahlreiche anti-japanische liter
 
 Doch viele Intellektuelle entschieden sich für die „Inlandskreuzung“ (內渡) und kehrten auf dem Festland zurück. Dieser großflächige Verlust von kulturellem Kapital führte zu einer vorübergehenden Unterbrechung der literarischen Entwicklung Taiwans. Die Autoren, die in Taiwan blieben, waren entweder unter der Kulturpolitik Japans allmählich zum Schweigen gebracht oder kämpften schmerzhaft im Konflikt zwischen Tradition und Moderne, zwischen Lokalität und Fremdheit.
 
-## Der Streit zwischen Alt- und Neu-Literatur: Die Taufe der Moderne
+## Der Streit zwischen neuer und alter Literatur: Die Taufe der Moderne
 
-### Chang Woju (張我軍): Pionier der modernen literarischen Bewegung
+### Chang Wo-chun: Pionier der Neuen-Literatur-Bewegung
 
-Im Jahr 1924 wurde in der Zeitung _Taiwan Minbao_ (台灣民報) ein Artikel mit dem Titel „Ein Brief an die jungen Leute Taiwans“ veröffentlicht, dessen Autor Chang Woju war. Dieser Artikel kritisierte scharf die traditionelle Poesie und Prosa Taiwans als „veraltet und ungenügend“ und forderte die Übernahme der modernen Literatur, wie sie von Hu Shi (胡適) und anderen propagiert wurde, und die Schöpfung in Umgangssprache.
+1924 wurde in der _Taiwan Minpao_ ein Artikel mit dem Titel „Ein Brief an die Jugend Taiwans“ veröffentlicht, dessen Autor Chang Wo-chun war, der damals in Peking studierte. Dieser Artikel kritisierte Taiwans traditionelle Dichtung und Prosa heftig als „verfallen und wertlos“ und plädierte dafür, die von Hu Shih und anderen vertretene Neue Literatur zu erlernen und in Baihua (Umgangssprache) zu schreiben.
 
-Die Ansichten von Chang Woju lösten heftige Debatten aus. Die traditionellen Intellektuellen, mit Lian Yatang als Vertreter, lehnten dies entschieden ab und hielten die Umgangssprache für „flach und geschmacklos“, was der Tiefe der chinesischen Kultur schadete. Die moderne literarische Fraktion, angeführt von Chang Woju, argumentierte hingegen, dass nur durch die Umgangssprache die Gedanken und Gefühle des modernen Menschen ausgedrückt werden könnten und Literatur so wirklich in das Volk vordringen könnte.
+Chang Wo-chuns Ansichten lösten eine heftige Debatte aus. Traditionelle Literaten, vertreten durch Lien Ya-tang, lehnten entschieden ab und argumentierten, Baihua sei „seicht und geschmacklos“ und schade der Tiefe der chinesischen Kultur. Die von Chang Wo-chun angeführte Neue-Literatur-Fraktion hingegen war der Ansicht, dass nur durch Baihua die Gedanken und Gefühle moderner Menschen ausgedrückt werden könnten und dass Literatur erst so wahrhaft in die breite Masse vordringen könne.
 
-Die Bedeutung dieser Debatte ging weit über die Literatur selbst hinaus. Es war im Grunde eine grundlegende Diskussion über die Entwicklungsrichtung der taiwanesischen Kultur: Sollte Taiwan an der Tradition festhalten oder die Moderne umarmen? Sollte man die Elitekultur beibehalten oder sich dem Massenpublikum öffnen? Sollte man „Guoyu“ (Chinesisch) verteidigen oder das „Guoyu“ (Japanisch) akzeptieren?
+Die Bedeutung dieses Streits ging weit über die Literatur hinaus. Er war in Wirklichkeit eine grundlegende Diskussion über die Richtung der kulturellen Entwicklung Taiwans: Sollte Taiwan an der Tradition festhalten oder die Moderne umarmen? Sollte es die Elite-Kultur bewahren oder zur Massenkultur hinübergehen? Sollte es an „Guoyu“ (Chinesisch) festhalten oder „Guoyu“ (Japanisch) akzeptieren?
 
-### _Taiwan Minbao_: Die Wiege der modernen Literatur
+### _Taiwan Minpao_: Wiege der Neuen Literatur
 
-_Taiwan Minbao_, gegründet 1923 [^1], war ein zentraler Schauplatz der modernen literarischen Bewegung. Diese Zeitung veröffentlichte nicht nur politische Nachrichten, sondern bot auch einen Raum für die moderne Literatur Taiwans. Viele frühe Werke später bekannter Autoren wurden in dieser Zeitung publiziert.
+Die 1923 gegründete _Taiwan Minpao_ [^1] war der Kernstützpunkt der Neuen-Literatur-Bewegung. Diese Zeitung veröffentlichte nicht nur politische Zeitgeschehen, sondern bot auch ein Veröffentlichungsforum für Taiwans Neue Literatur. Viele spätere bekannte Schriftsteller publizierten ihre frühen Werke in dieser Zeitung.
 
-Die literarische Sektion von _Taiwan Minbao_ zeigte eine deutliche historische Eigenart: Einerseits wurden neue Gedichte, Romane und Essays in Umgangssprache veröffentlicht; andererseits wurde der Platz für traditionelle Poesie beibehalten, was die Übergangscharakteristik des Nebeneinanders von Alt und Neu widerspiegelte. Es ist erwähnenswert, dass diese Zeitung begann, sich mit den sozialen Realitäten Taiwans zu befassen und so den Weg für die realistische Literatur ebnete.
+Die Literaturseiten der _Taiwan Minpao_ wiesen deutliche Zeitmerkmale auf: Einerseits publizierten sie in Baihua verfasste neue Gedichte, Romane und Essays; andererseits behielten sie Rubriken für traditionelle Dichtung bei, was den Übergangscharakter des Nebeneinanders von Altem und Neuem verkörperte. Bemerkenswert ist, dass diese Zeitung begann, Taiwans lokale soziale Realität in den Blick zu nehmen und so den Weg für die realistische Literatur ebnete.
 
 ## Lai He (賴和): Der Vater der modernen taiwanesischen Literatur
 
@@ -159,16 +159,16 @@ Die Literatur dieser Epoche lieferte einen substanziellen Beitrag zur späteren 
 
 ---
 
-## Weiterführende Lektüre
+## Weiterführende Literatur
 
-- [Taiwan Wanderbuch](/de/art/taiwan-travelogue) — Ein fiktiver Roman von Yang Shuangzi aus dem Jahr 2020, der die Reise mit der Trans-Taiwan-Eisenbahn während der japanischen Kolonialzeit (1938–39) als Geschichte über das Essen und die Macht zweier Frauen darstellt; international anerkannt bei den NBA im Jahr 2024 und beim International Book Award 2026.
-- [Literatur in Taiwan nach dem Krieg](/de/art/postwar-taiwanese-literature) — Wie Lai He, Lü Hejue und Chang Wenhuan die japanische Ära fortsetzten, nachdem die Sprache 1945 gebrochen war: Ye Shitao's Blank Page, Modernismus, ländliche Debatte, weibliches Erwachen.
-- [Literatur in Taiwan nach der Aufhebung des Kriegsrechts](/de/art/post-martial-law-taiwanese-literature) — Die vielfältige Explosion nach der Aufhebung des Kriegsrechts im Jahr 1987.
-- [Zeitgenössische Literatur in Taiwan](/de/art/contemporary-taiwanese-literature) — Internationalisierung im 21. Jahrhundert, Wu Mingyi, digitale Literatur.
-- [Geschichte der taiwanesischen Literatur](/de/art/history-of-taiwanese-literature) — Der Gesamtkontext von der niederländischen bis zur modernen Ära.
-- [Lin Liang](/de/people/lin-liang-childrens-literature) — Ein Pionier der Kinderliteratur, der nach dem Krieg aus Xiamen nach Taiwan kam und einen Kontrast zu den sprachlichen Richtlinien während der japanischen Kolonialzeit bildet.
-
----
+- [Taiwanische Neuliteraturbewegung](/culture/台灣新文學運動) — die Bewegung selbst von 1920 bis 1945: Zeitschriften, Debatten, Allianzen und die Frage, in welcher Sprache man über Taiwan schreibt
+- [Asiens Waisen](/culture/亞細亞的孤兒) — der japanischsprachige Roman, den Wu Zhuoliu am Kriegsende verfasst und versteckt hielt; Hu Taiming wird in Taiwan, Japan und China zum Außenseiter
+- [Taiwan-Rundreise](/de/art/taiwan-travelogue) — Yang Shuang-zis 2020 erschienener Pseudo-Übersetzungsroman, der die 1938–39 stattfindende Reise auf der japanischen Kolonialzeitlichen Längsbahn Taiwans als Geschichte zweier Frauen über Essen und Macht erzählt; 2024 National Book Award, 2026 International Booker Prize doppelte internationale Anerkennung
+- [Nachkriegsliteratur Taiwans](/de/art/postwar-taiwanese-literature) — wie die japanische Kolonialzeit-Tradition von Lai He, Lü Heruo und Zhang Wenhuan nach dem Sprachbruch von 1945 fortgesetzt wurde: Ye Shitaos „Weißes Papier“, Modernismus, Nativismus-Debatte, weibliches Erwachen
+- [Taiwanesische Literatur nach Aufhebung des Kriegsrechts](/de/art/post-martial-law-taiwanese-literature) — die vielfältige Entfaltung nach der Aufhebung des Kriegsrechts 1987
+- [Gegenwärtige taiwanesische Literatur](/de/art/contemporary-taiwanese-literature) — Internationalisierung im 21. Jahrhundert, Wu Ming-yi, digitale Literatur
+- [Geschichte der taiwanesischen Literatur](/de/art/history-of-taiwanese-literature) — der Gesamtzusammenhang von der niederländischen, der Ming-Qing-, der japanischen Kolonialzeit bis zur Gegenwart
+- [Lin Liang](/de/people/lin-liang-childrens-literature) — Begründer der Kinderliteratur, der nach dem Krieg von Xiamen nach Taiwan übersetzte; bildet einen Kontrast zur Literatur der japanischen Kolonialzeit in Bezug auf die sprachpolitische Positionierung vor und nach dem Krieg
 
 ## Referenzen
 

@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:894f1af0d29b3b98'
+sourceCommitSha: 'bc7732be27'
+sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-11-17T17:49:49.953423+00:00'
+translatedAt: '2026-12-15T03:04:52.902095+00:00'
 ---
 
 # Die Literaturgeschichte Taiwans
@@ -185,16 +185,16 @@ Wie der Dichter Yu Guangzhong sagte: „Das Schönste an Taiwan ist das menschli
 
 ---
 
-## Weiterführende Lektüre
+## Weiterführende Literatur
 
-- [Taiwan Wanderbuch](/de/art/taiwan-travelogue) — Roman, dessen Übersetzung als Fälschung gilt; es ist eines der ersten taiwanesischen Werke, das beim NBA in den USA 2024 und dem International Book Prize 2026 ausgezeichnet wurde und die „hundertjährige Frage der taiwanesischen Literatur“ im Vorwort von Yang Shuangzi trägt.
-- [Literatur während der japanischen Herrschaft](/de/art/taiwanese-literature-during-japanese-rule) — Die Jahre 1895–1945 mit Lai He, Yang Kui, Lü He-ruo und Chang Wen-huan.
-- [Taiwanesische Literatur nach dem Krieg](/de/art/postwar-taiwanese-literature) — Die 42 Jahre von 1945 bis 1987: vom Sprachverlust über den Modernismus, die lokale Debatte bis zum weiblichen Erwachen.
-- [Taiwanesische Literatur nach der Lockerung](/de/art/post-martial-law-taiwanese-literature) — Die Übergangsgeneration von 1987 bis 2000 mit politischer, geschlechtlicher und muttersprachlicher Explosion.
-- [Zeitgenössische taiwanesische Literatur](/de/art/contemporary-taiwanese-literature) — Internationalisierung im 21. Jahrhundert, Lin Yi-han, digitale Literatur.
-- [Lin Liang](/de/people/lin-liang-childrens-literature) — Begründerin der Kinderliteratur nach dem Krieg; definierte die „Kunst der einfachen Sprache“ von 1948–2019 als ernste Arbeit beim Schreiben für Kinder.
-
----
+- [Taiwan Roaming](/de/art/taiwan-travelogue) — Ein Pseudotranslationsroman von Yang Shuang-zi. Das erste taiwanesische literarische Werk, das 2024 den US NBA und 2026 den International Booker Prize gewann; es verkörpert die in Yang Shuang-zis Rede erwähnte „hundertjährige Erkundung der taiwanesischen Literatur“.
+- [Literatur während der japanischen Kolonialzeit](/de/art/taiwanese-literature-during-japanese-rule) — Die Ära des Japanischen für Autoren wie Lai He, Yang Kui, Lü Heruo und Zhang Wen-huan (1895–1945).
+- [Die Neue Literatur-Bewegung Taiwans](/culture/台灣新文學運動) — Der sprachliche Kampf zwischen Schriftsprache (Baihua), Taiwanisch und Japanisch von 1920 bis 1945.
+- [Das Waisenkind von Asien](/culture/亞細亞的孤兒) — Ein 1945 vollendeter Roman von Wu Tsu-liu; der Begriff „Waisenkind“ wurde später zu einer Metapher für die Identitätssituation in Taiwan.
+- [Nachkriegsliteratur Taiwans](/de/art/postwar-taiwanese-literature) — Die 42 Jahre des Kriegsrechts (1945–1987), geprägt von Sprachlosigkeit, Modernismus, den Debatten über die Heimatliteratur (_Xiangtu_) bis hin zum Erwachen der Frauenbewegung.
+- [Literatur nach dem Ende des Kriegsrechts](/de/art/post-martial-law-taiwanese-literature) — Die Generation dazwischen (1987–2000), in der es zu einer Explosion der Vielfalt in den Bereichen Politik, Geschlecht und Muttersprache kam.
+- [Zeitgenössische taiwanesische Literatur](/de/art/contemporary-taiwanese-literature) — Internationalisierung im 21. Jahrhundert, Lin Yih-han und digitale Literatur.
+- [Lin Liang](/de/people/lin-liang-childrens-literature) — Wegbereiter der Kinderliteratur im Nachkriegstaiwan (1948–2019), der das „Schreiben für Kinder“ als ernste Arbeit durch die „Kunst der einfachen Sprache“ definierte.
 
 ## Referenzen
 

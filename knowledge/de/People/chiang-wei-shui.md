@@ -1,16 +1,16 @@
 ---
-title: 'Chiang Wei-shu: Der Mediziner, der mit „Klinischen Vorlesungen“ die koloniale Pathologie diagnostizierte'
-description: "Der Arzt Chiang Wei-shu veröffentlichte 1921 seine „Klinischen Vorlesungen“, in denen Taiwan als „geistig behindertes Kind der Weltkultur“ diagnostiziert wurde, dessen Krankheit Mangelernährung des Intellekts sei. Er gründete den Taiwan Cultural Association und die erste legale Partei, die Taiwan People's Party; er verbrachte über zehn Gefängnisaufenthalte und hinterließ das praktische Vermächtnis „Die Volksgenossen müssen sich vereinen, nur dann ist der Zusammenhalt stark“, ein wichtiger Grundstein des taiwanischen Demokratiegeistes."
+title: 'Chiang Wei-shui: Der Arzt, der mit seinen „Klinischen Vorlesungen“ koloniale Wunden diagnostizierte'
+description: "1921 veröffentlichte der Arzt Chiang Wei-shui seine „Klinischen Vorlesungen“, in denen er Taiwan personifizierte als einen „geistigen Minderjährigen der Weltkultur“ und intellektuelle Mangelernährung als Ursache diagnostizierte. Er gründete die Taiwan Cultural Association sowie die erste legale Partei, die Taiwan People's Party, wurde über zehnmal inhaftiert und schuf zwischen dem Daan-Hospital und dem Restaurant Chunfeng Deyi Lou ein Netzwerk des Erwachens mit dem Vermächtnis: „Das Volk muss sich vereinen; Einheit ist wahre Stärke“."
 date: 2026-04-28
 category: 'People'
 tags:
   [
-    'Chiang Wei-shu',
+    'Chiang Wei-shui',
     'Taiwan Cultural Association',
     "Taiwan People's Party",
     'japanische Kolonialzeit',
-    'kulturelle Erleuchtung',
-    "Da'an Hospital",
+    'kulturelle Aufklärung',
+    'Daan-Hospital',
     'Klinische Vorlesungen',
   ]
 subcategory: '歷史人物'
@@ -18,95 +18,97 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-28
 lastHumanReview: false
-readingTime: 15
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/people/chiang-wei-shui-portrait-1922.webp'
 imageCredit: '佚名 / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Chiang_Wei-shui_photo.jpg'
+readingTime: 15
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/蔣渭水.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:01b765cf1533e92c'
-sourceBodyHash: 'sha256:70dc8164d3983fc6'
-translatedAt: '2026-09-21T21:38:57+08:00'
+sourceCommitSha: 'c113a268a9'
+sourceContentHash: 'sha256:fe4a27768208a776'
+sourceBodyHash: 'sha256:27acf02a18588fce'
+translatedAt: '2026-12-15T08:55:55+08:00'
 ---
 
-> **30-Sekunden-Zusammenfassung:**
-> Chiang Wei-shu war die Seele der sozialen Bewegung in Taiwan in den 1920er Jahren. Als Arzt veröffentlichte er die berühmten „Klinischen Vorlesungen“, mit denen er die Gesellschaft Taiwans als „geistig mangelernährt“ diagnostizierte. Er gründete nicht nur die Taiwan Cultural Association und die erste legale Partei, die Taiwan People's Party, sondern machte das Da'an Hospital zu einem Ort revolutionärer Behandlung. Sein Leben war geprägt von Hin- und Herziehen zwischen Gefängnis, Krankenhaus und Gasthäusern; er starb jung im Alter von 40 Jahren und hinterließ das Testament „Die Volksgenossen müssen sich vereinen, nur dann ist der Zusammenhalt stark“, was bis heute ein wichtiger Grundstein des taiwanischen Demokratiegeistes ist.
+> **30-Sekunden-Überblick:**
+> Chiang Wei-shui war die Schlüsselfigur der taiwanesischen sozialen Bewegungen der 1920er Jahre. Als Arzt verfasste er die berühmten „Klinischen Vorlesungen“, in denen er die Gesellschaft Taiwans als an „intellektueller Mangelernährung“ leidend diagnostizierte. Er gründete nicht nur die Taiwan Cultural Association und die erste legale politische Partei, die Taiwan People's Party, sondern machte das Daan-Hospital auch zu einer „Behandlungszimmer der Revolution“. Sein Leben war geprägt von einem ständigen Wechsel zwischen Gefängnis, Krankenhaus und Gaststätten; er starb bereits im Alter von 40 Jahren und hinterließ das Vermächtnis: „Das Volk muss sich vereinen; Einheit ist wahre Stärke“ – ein bis heute zentraler Grundpfeiler des demokratischen Geistes Taiwans.
 
-Im Juli 1914 kultivierten einige Studenten in einem Labor der medizinischen Schule der Gouverneursverwaltung von Taipeh heimlich tödliche Cholera-Stämme. Dies geschah nicht für die wissenschaftliche Forschung, sondern als Teil eines geheimen Attentatplans über das Meer. Du Tsungming war verantwortlich für die Kultivierung des Keims, während Chiang Wei-shu – später als „Sun Yat-sen von Taiwan“ bekannt – der Drahtzieher und Geldgeber hinter dieser Aktion war. Sie planten, das Krankheitserregung in die Wasserversorgung Pekings einzubringen, um Yuan Shikai zu vergiften, der den Kaisertitel anstrebt. Dieses letztlich gescheiterte „bakterielle Attentat“ eröffnete die Bühne für die zwanzigjährige Karriere dieses Arztes im Dienst des Landes. [^1][^2]
+Im Juli 1914 kultivierten einige Studenten im Labor der Medizinischen Schule des Generalgouvernements in Taipeh heimlich tödliche Vibrio cholerae-Bakterien. Dies war keine akademische Forschung, sondern ein über das Meer geplanter Attentatsplan. Der Student im vierten Jahr, Tu Tsung-ming (杜聰明), war für die Kultivierung der Bakterien verantwortlich, während der Drahtzieher und Geldgeber hinter dem Plan der Mann war, der später als „Sun Yat-sen Taiwans“ gepriesen werden sollte: Chiang Wei-shui. Ihr Plan war es, die Erreger in die Wasserversorgung von Peking einzuschleusen, um den kurz vor der Kaiserkrönung stehenden Yuan Shikai zu vergiften. Dieses „bakterielle Attentat“, das letztlich scheiterte, markierte den Auftakt für die zwanzigjährige Karriere des Arztes, der fortan begann, sein „Land zu heilen“. [^1][^2]
 
-### Die rebellische DNA während der Medizinschule
+### Rebellen-Gene während der Medizinstudium-Zeit
 
-Chiang Wei-shu wurde 1891 in Yilan geboren und diente als Schamane in seiner Kindheit, was ihm tiefe Einblicke in das Leid und den Aberglauben der einfachen Leute verschaffte. Im Jahr 1910 schloss er die medizinische Schule der Gouverneursverwaltung von Taiwan mit hervorragenden Leistungen ab. Während seines Studiums war er nicht nur ein brillanter Student, sondern auch eine Führungspersönlichkeit in Studentenbewegungen. Obwohl der Schulleiter, Koki Tomoe, streng lehrte, initiierte Chiang Wei-shu wiederholt Streiks und protestierte gegen die Ungerechtigkeiten der Schule; mit Unterstützung von Personen wie Shi Yanhan (später Professor an der medizinischen Fakultät der National Taiwan University) organisierte er Widerstandsaktionen mit nationalem Bewusstsein. [^3][^4]
+Chiang Wei-shui wurde 1891 in Yilan geboren. In seiner Kindheit diente er als Medium (Jitong), eine Erfahrung, die ihm einen tiefen Einblick in das Leiden des Volkes und den Aberglauben ermöglichte. 1910 wurde er mit hervorragenden Leistungen an die Medizinische Schule des Generalgouvernements von Taiwan aufgenommen. Während seines Studiums war er sowohl ein exzellenter Student als auch ein Anführer der Studentenbewegung. Obwohl der damalige Schulleiter der Medizinischen Schule, Takagi Tomoeda (高木友枝), einen strengen akademischen Standard pflegte, organisierte Chiang Wei-shui mehrfach Streiks gegen die Ungerechtigkeiten der Verwaltung. Mit Unterstützung von Personen wie Shih Yen-han (石延漢, später Professor an der Medizinischen Fakultät der National Taiwan University) organisierte er Widerstandshandlungen mit nationalem Bewusstsein. [^3][^4]
 
-Nach seinem Abschluss im Jahr 1915 absolvierte Chiang Wei-shu ein Jahr Praktikum im Yilan Hospital, bevor er das Da'an Hospital in Taodai, Taipeh, eröffnete. Doch was er nicht nur in den Patienten des Behandlungszimmers sah, sondern auch auf der gesamten kolonial beherrschten und geistig armen Insel Taiwan.
+Nach seinem Abschluss im Jahr 1915 absolvierte Chiang Wei-shui ein einjähriges Praktikum im Krankenhaus von Yilan und eröffnete kurz darauf das Daan-Hospital in Dadaocheng, Taipeh. Doch in seinem Herzen beschäftigten ihn nicht nur die Patienten in seiner Praxis, sondern die gesamte kolonisierte und geistig verarmte Insel Taiwan.
 
-### Das Da'an Hospital: Ein Behandlungssaal für soziale Bewegungen
+### Daan-Hospital: Das Behandlungszimmer der sozialen Bewegung
 
-Das Da'an Hospital (ursprünglicher Standort von Yimei Food in Yanping North Road, Taipesi) entwickelte sich schnell über seine Funktion als medizinische Einrichtung hinaus. Im oberen Stockwerk des Krankenhauses befand sich das Vorbereitungskomitee der Taiwan Cultural Association und die Hauptverteilstelle der _Taiwan Minbao_. Chiang Wei-shu betrieb sogar ein Restaurant namens „Chunfeng Deyi Lou“ in der Nähe, um verschiedene Helden zu treffen. Er beklagte einst, dass er durch Handel und Karriere beschäftigt sei, doch das im Blut verborgene politische Bewusstsein ließ ihn erkennen: „Wer die ganze Welt kennt, wie viele Herzen sind ehrlich?“ Nur durch die Aufklärung der Massen könne sich die Realität wirklich ändern. [^5][^6]
+Das Daan-Hospital (heute am Standort des ehemaligen Lebensmittelunternehmens I-Mei in der Yanping North Road, Taipeh) entwickelte sich schnell über seine rein medizinische Funktion hinaus. Im Obergeschoss des Krankenhauses befand sich das Vorbereitungslokal der Taiwan Cultural Association sowie der Hauptvertrieb der „Taiwan Minpao“ (Taiwanese People's Newspaper). Chiang Wei-shui betrieb zudem in der Nähe das Restaurant Chunfeng Deyi Lou (春風得意樓), um Kontakte zu einflussreichen Persönlichkeiten zu knüpfen. Er beklagte einst, dass er zwar mit Handel und Geschäft beschäftigt sei, doch die in seinem Blut liegende politische Sorge ihn erkennen ließ: „Man kennt zwar viele Menschen auf der Welt, aber wie viele sind wahre Seelenverwandte?“ Nur durch die Aufklärung der Massen könne der Status quo wirklich verändert werden. [^5][^6]
 
-**📝 Notiz des Kurators:** Das faszinierendste an Chiang Wei-shu war seine „Multitasking“-Rolle. Er traf in Gasthäusern mit Gentry, heilte arme Leute im Krankenhaus und schrieb kritische Artikel für Zeitungen. Er wusste, dass eine Bewegung nicht nur durch Parolen vorangetrieben werden konnte; es brauchte physische Basen und stabile Finanzen, und das Da'an Hospital war die mächtigste „Untergrundzentrale“ dieser Ära.
+**📝 Kuratorische Notiz:** Das Faszinierende an Chiang Wei-shui war seine „Slash“-Identität. Er pflegte im Restaurant Kontakte zur Elite, behandelte im Krankenhaus die Armen und schrieb in der Zeitung kritische Artikel. Er wusste genau, dass eine Bewegung nicht nur auf Slogans basieren darf, sondern physische Stützpunkte und stabile Finanzen benötigt – das Daan-Hospital war das mächtigste „Untergrundkommando“ jener Ära.
 
-### Die „Klinischen Vorlesungen“: Die ultimative Diagnose für Taiwan
+### „Klinische Vorlesungen“: Die ultimative Diagnose für Taiwan
 
-Am 30. November 1921 veröffentlichte Chiang Wei-shu in der _Taiwan Cultural Association Newsletter_ die schockierenden „Klinischen Vorlesungen“, die die ganze Insel erschütterten. Er nannte Taiwan anthropomorph, indem er das Format einer ärztlichen Diagnose verwendete:
+Am 30. November 1921 veröffentlichte Chiang Wei-shui in der „Zeitschrift der Taiwan Cultural Association“ die landesweit erschütternden „Klinischen Vorlesungen“. In Anlehnung an ein ärztliches Diagnoseformular personifizierte er Taiwan:
 
 - **Patient:** Die Insel Taiwan
-- **Herkunft:** Taiwan Provinz Fujian, Republik China
-- **Aktueller Wohnsitz:** Gouverneursverwaltung Japan, Kaiserreich Japan
-- **Krankheit:** Geistig behindertes Kind der Weltkultur
-- **Ursache:** Mangelernährung des Intellekts
+- **Herkunft:** Taiwan-Präfektur, Provinz Fujian, Republik China
+- **Aktueller Wohnsitz:** Generalgouvernement des Japanischen Kaiserreiches in Taiwan
+- **Diagnose:** Geistiger Minderjähriger der Weltkultur
+- **Ursache:** Intellektuelle Mangelernährung
 
-In seiner Diagnose erklärte er offen, dass Taiwan trotz seines äußeren Erscheinungsbildes durch vergangene Gifte geistig arm sei. Sein Rezept umfasste: Schulbildung (in größtem Umfang), Nachhilfeunterricht (in größtem Umfang), Kindergärten und Lesegruppen. Diese Vorlesung war sowohl eine literarische Metapher als auch der Aktionsplan der Taiwan Cultural Association für die nächsten zehn Jahre. [^7][^8]
+In seiner Diagnose stellte er ungeschönt fest, dass Taiwan zwar äußerlich beeindruckend wirke, aber durch vergangene Vergiftungen ein geistig verarmtes Leben führe. Seine Verschreibung umfasste: reguläre Schulbildung (in größtem Maße), Nachhilfe (in größtem Maße), Kindergärten und das Lesen von Zeitungen. Diese Vorlesung war sowohl eine literarische Metapher als auch der Aktionsplan für die nächsten zehn Jahre der Taiwan Cultural Association. [^7][^8]
 
-### Von kultureller Erleuchtung zur Parteipolitik
+### Von der kulturellen Aufklärung zur Parteipolitik
 
-Am 17. Oktober 1921 wurde die Taiwan Cultural Association in einer Mädchenschule gegründet. Chiang Wei-shu, als leitender Direktor, förderte Vorträge, Sommerkurse und ästhetische Aktivitäten auf Inselweite. Im Jahr 1923 wurde er wegen der Beteiligung an der „Petition zur Gründung eines taiwanischen Parlaments“ beim „Polizeieinsatz“ verhaftet und mit Tsai Pei-hwo inhaftiert. Im Gefängnis schrieb er _Prison Diary_, wobei er seinen Optimismus bewies, selbst im Gefangenenstatus seine Ziele nicht aufzugeben. [^9]
+Am 17. Oktober 1921 wurde die Taiwan Cultural Association in der Jingxiu Girls' School gegründet. Als geschäftsführender Direktor trieb Chiang Wei-shui landesweite Vorträge, Sommer-Schulen und ästhetische Bildungsaktivitäten voran. 1923 geriet er im Zuge der „Petition für die Einrichtung eines taiwanesischen Parlaments“ in den sogenannten „Polizeiaffäre“-Vorfall (治警事件) und wurde zusammen mit Cai Peihuo (蔡培火) und anderen inhaftiert. Im Gefängnis schrieb er „Aufzeichnungen aus dem Gefängnis“ (_Yuzhong Ji_), die seinen optimistischen Geist zeigten, der selbst hinter Gittern nicht wankte. [^9]
 
-Im Jahr 1927 spaltete sich die Cultural Association aufgrund von Richtungsstreitigkeiten. Chiang Wei-shu gründete stattdessen die Taiwan People's Party – die erste moderne legale Partei in der Geschichte Taiwans. Er stellte drei Hauptprinzipien vor: „Etablierung einer volkszentrierten Politik, Aufbau einer vernünftigen Wirtschaftsstruktur und Abschaffung ungerechter Gesellschaftssysteme“. Er engagierte sich zudem aktiv im Arbeiterbewegung und gründete die Taiwan Labor Union, um den Schwerpunkt der Bewegung von der Gentry zur Basisbevölkerung zu verlagern. [^10][^11]
+1927 spaltete sich die Association aufgrund von Richtungsstreitigkeiten. Chiang Wei-shui wandte sich daraufhin der Gründung der „Taiwan People's Party“ zu – der ersten modernen legalen Partei in der Geschichte Taiwans. Er formulierte drei Hauptprogramme: „Etablierung einer Politik zum Wohle des Volkes, Aufbau rationaler Wirtschaftsorganisationen und Abschaffung unvernünftiger gesellschaftlicher Systeme“. Er engagierte sich zudem aktiv in der Arbeiterbewegung und gründete die „Taiwanese Workers' General Union“, um den Schwerpunkt der Bewegung von der Elite hin zur breiten Bevölkerung zu verlagern. [^10][^11]
 
-### Vermächtnis: Die Volksgenossen müssen sich vereinen, nur dann ist der Zusammenhalt stark
+### Vermächtnis: Das Volk muss sich vereinen; Einheit ist wahre Stärke
 
-Chiang Wei-shu wurde über zehnmal festgenommen und unterworfen; seine gesamte Haftzeit belief sich auf 144 Tage. Die jahrelange Reise und die Gefängnisjahre zehrten an seiner körperlichen Kraft. Am 5. August 1931 starb er in Taipesi Hospital an einer Typhusinfektion im Alter von nur 40 Jahren. Kurz vor seinem Tod hinterließ er das Testament: „Die Volksgenossen müssen sich vereinen, nur dann ist der Zusammenhalt stark“. Seine Beisetzung zog über fünftausend Teilnehmer an und wurde als „Massenbeerdigung“ bezeichnet – ein politisches Treffen von beispiellosem Ausmaß während der japanischen Kolonialzeit. [^12][^13]
+Chiang Wei-shui wurde zeitlebens über zehnmal festgenommen oder eingeschränkt und verbrachte insgesamt 144 Tage im Gefängnis. Die jahrelange Rastlosigkeit und die Haftperioden zehrten an seiner körperlichen Kraft. Am 5. August 1931 verstarb er an Typhus im Krankenhaus von Taipeh, im Alter von nur 40 Jahren. Vor seinem Tod sprach er die Worte: „Das Volk muss sich vereinen; Einheit ist wahre Stärke“. Seine Beerdigung zog über fünftausend Menschen an und wurde als „Volksbeerdigung“ bezeichnet – die größte politische Versammlung während der japanischen Kolonialzeit. [^12][^13]
 
-**📝 Notiz des Kurators:** Chiang Wei-shu wird als „Sun Yat-sen von Taiwan“ bezeichnet, aber sein größter Unterschied zu Sun Yat-sen bestand darin, dass er stets den „nicht-gewalttätigen“ Widerstand innerhalb des rechtlichen Systems beibehielt. Er diagnostizierte die Gesellschaft mit der Kühle eines Arztes und praktizierte seine Ideale mit dem Feuer eines Revolutionärs. Die „intellektuelle Diagnose“, die er in dieser dunklen Kolonialzeit stellte, ist bis heute nicht abgelaufen.
+**📝 Kuratorische Notiz:** Chiang Wei-shui wird oft als „der Sun Yat-sen Taiwans“ bezeichnet, doch sein entscheidender Unterschied zu Sun Yat-sen lag darin, dass er stets darauf bestand, den Widerstand innerhalb des rechtlichen Systems und durch „Gewaltlosigkeit“ zu führen. Er diagnostizierte die Gesellschaft mit der kühlen Präzision eines Arztes und setzte seine Ideale mit dem Blut eines Revolutionärs um. In jener dunklen Kolonialära blieb seine „intellektuelle Verschreibung“ bis heute gültig.
 
-Nachdem wir seine Geschichte gelesen haben, sollten wir uns fragen: Leidet Taiwan in der heutigen Zeit des Informationsüberflusses und der Fragmentierung noch unter einer Form von „geistiger Mangelernährung“? Die „Klinischen Vorlesungen“ von Chiang Wei-shu sind nicht nur historische Dokumente, sondern auch ein Spiegel, der den Kampf und das Streben jeder Generation Taiwans nach Selbstbewusstsein widerspiegelt.
+Nachdem wir seine Geschichte gelesen haben, sollten wir uns fragen: Leidet Taiwan in der heutigen Zeit der Informationsexplosion, die dennoch fragmentiert ist, immer noch unter einer Form von „intellektueller Mangelernährung“? Chiang Wei-shuis „Klinische Vorlesungen“ sind nicht nur ein historisches Dokument, sondern ein Spiegel, der das Ringen und das Verlangen jeder Generation von Taiwan nach Selbstverwirklichung und Erwachen reflektiert.
 
-**Weiterführende Lektüre**
+**Weiterführende Literatur**
 
-- [Lai Hwa](賴和) — Vater der modernen Literatur in Taiwan zur gleichen Zeit, ebenfalls Pionier der kulturellen Erleuchtung wie Chiang Wei-shu
-- [Soziale Bewegungen in Taiwan während der japanischen Kolonialzeit](/de/history/social-movements-during-japanese-rule) — Der Gesamtkontext der Bewegung, in dem Chiang Wei-shu agierte
-- [Taiwan People's Party](台灣民眾黨) — Die erste legale Partei in Taiwan, gegründet von Chiang Wei-shu
+- [Lai He](/de/people/lai-ho-father-of-taiwanese-literature) — Zeitgenössischer Vater der neuen taiwanesischen Literatur und Mitstreiter in der kulturellen Aufklärung.
+- [Soziale Bewegungen in Taiwan während der japanischen Kolonialzeit](/de/history/social-movements-during-japanese-rule) — Der breitere Kontext der Bewegungen, in denen Chiang Wei-shui wirkte.
+- [Taiwan People's Party (1927)](/de/history/taiwanese-peoples-party-1927) — Die 1927 von Chiang Wei-shui mitgegründete und 1931 vom Generalgouvernement verbotene Partei der Kolonialzeit (nicht zu verwechseln mit der Partei von 2019).
+- [Taiwan Cultural Association](/history/臺灣文化協會) — Die Aufklärungsorganisation, in der Chiang Wei-shui als geschäftsführender Direktor tätig war.
+- [Das Erwachen der taiwanesischen Seele](/history/喚醒台灣人的靈魂) — Wie die Identität als „Taiwaner“ zehn Jahre nach den „Klinischen Vorlesungen“ geformt wurde und wer dabei unberücksichtigt blieb.
 
 ---
 
-**Quellenangaben**
+**Quellen**
 
-[^1]: [〈Attentat〉 Wutige Jugend aus Taiwan: Die taiwanesischen Studenten, die Yuan Shikai ermordeten](https://ohsir.tw/6437/) — Historische Recherche zum Cholera-Keimattentat von Du Tsungming und Chiang Wei-shu gegen Yuan Shikai im Jahr 1914
+[^1]: [„Attentat“ – Die radikalen Jugendlichen Taiwans: Die taiwanesischen Studenten, die Yuan Shikai vergiften wollten](https://ohsir.tw/6437/) — Historische Untersuchung zum Cholera-Attentatsplan von Tu Tsung-ming und Chiang Wei-shui im Jahr 1914.
 
-[^2]: [Attentat auf Yuan Shikai: Die geheimen Aktionen von Du Tsungming und Chiang Wei-shu](https://www.facebook.com/NCHU.tw/posts/1400096042145468/) — Historische Recherche, geteilt vom Facebook-Konto der National Taiwan University
+[^2]: [Das Attentat auf Yuan Shikai: Die Geheimoperation von Tu Tsung-ming und Chiang Wei-shui](https://www.facebook.com/NCHU.tw/posts/1400096042145468/) — Historische Untersuchung, veröffentlicht vom offiziellen Facebook der Chung Hsing University.
 
-[^3]: [Chiang Wei-shu Eintrag – National Museum of Taiwan History 〈Sammlung Taiwans〉](https://the.nmth.gov.tw/nmth/zh-TW/Item/Detail/293c1e0f-85fe-4d6a-8c6a-6dce4270eaf1) — Die rebellische DNA während der Medizinschule und die Konfrontation mit dem Schulleiter Koki Tomoe in nationalen Archiven
+[^3]: [Eintrag zu Chiang Wei-shui — National Taiwan Museum „Sammlung der Taiwan-Geschichte“](https://the.nmth.gov.tw/nmth/zh-TW/Item/Detail/293c1e0f-85fe-4d6a-8c6a-6dce4270eaf1) — Staatliches Archiv über seine rebellische Phase während des Medizinstudiums und den Konflikt mit Schulleiter Takagi Tomoeda.
 
-[^4]: [Chiang Wei-shu während der Medizenschule – Nationales Kulturerbearchiv](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=661082) — Historisches Material aus der Zeit der Studentenbewegungen 1910–1915
+[^4]: [Chiang Wei-shui während des Medizinstudiums — National Digital Memory Bank](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=661082) — Historische Quellen zur Zeit seiner Führung in der Studentenbewegung (1910–1915).
 
-[^5]: [Die antijapanischen Legenden des Da'an Hospitals (drei Häuser) – Chiang Wei-shu Cultural Foundation](http://www.weishui.tw/p/blog-page_15.html) — Die historische Rolle des Da'an Hospitals als Vorbereitungskomitee für die Taiwan Cultural Association und Hauptverteilstelle der _Minbao_
+[^5]: [Die Legende des Widerstands des Daan-Hospital — Chiang Wei-shui Kulturstiftung](http://www.weishui.tw/p/blog-page_15.html) — Die historische Rolle des Daan-Hospital als Vorbereitungslokal der Association und Vertriebszentrum der Zeitung.
 
-[^6]: [Chunfeng Deyi Lou – Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%98%A5%E9%A2%A8%E5%BE%97%E6%84%8F%E6%A8%93) — Der historische Hintergrund, in dem Chiang Wei-shu sein Gasthaus betrieb, ein demokratischer Heiligtum in Taodai
+[^6]: [Chunfeng Deyi Lou — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%98%A5%E9%A2%A8%E5%BE%97%E6%84%8F%E6%A8%93) — Der historische Hintergrund des Restaurants als demokratisches Zentrum in Dadaocheng.
 
-[^7]: [〈Klinische Vorlesungen〉: Die Diagnose des Patienten namens Taiwan](https://gec.csu.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekUzTDNCMFlWODBNakEyWHpFME5EWTJPVEZmTVRZME1UTXVjR1Jt) — Originaltext von Chiang Wei-shu vom 30. November 1921, digitalisierte Version des Zentrum für allgemeines Wissen der National Taiwan University
+[^7]: [„Klinische Vorlesungen“: Die Diagnose für den Patienten namens Taiwan](https://gec.csu.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekUzTDNCMFlWODBNakEyWHpFME5EWTJPVEZmTVRZME1UTXVjR1Jt) — Originaltext von Chiang Wei-shui vom 30.11.1921, digitalisiert durch das Zentrum für allgemeine Bildung der Chang Shiu University.
 
-[^8]: [Klinische Vorlesungen: Der vollständige taiwanische Untersuchungsbericht – Wal-Website](https://www.hi-on.org/article-single.php?At=58&An=193035) — Vollständiger Originaltext von Chiang Wei-shu über die Krankheit/Ursache/das Rezept in den „Klinischen Vorlesungen“
+[^8]: [Klinische Vorlesungen: Vollständige Diagnose Taiwans — Whale Website](https://www.hi-on.org/article-single.php?At=58&An=193035) — Vollständiger Originaltext zu Diagnose, Ursache und Verschreibung.
 
-[^9]: [Chiang Wei-shus _Prison Diary_ / _Travelogue of the North Bureau_](https://www.th.gov.tw/) — Reproduzierte Materialien des Taiwan Archives, Beweis für den Optimismus während der Inhaftierung im Polizeieinsatz von 1923
+[^9]: [Chiang Wei-shuis „Aufzeichnungen aus dem Gefängnis“ / „Reiseberichte aus dem Norden“](https://www.th.gov.tw/) — Replika-Material des Taiwan Archives; Beleg für seinen Optimismus während der Inhaftierung im Jahr 1923.
 
-[^10]: [Taiwan People's Party 1927 – Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%B0%91%E7%9C%BE%E9%BB%A8_%281927%E5%B9%B4%29) — Geschichte und die drei Hauptprinzipien der ersten legalen Partei in Taiwan
+[^10]: [Taiwan People's Party 1927 — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%B0%91%E7%9C%BE%E9%BB%A8_%281927%E5%B9%B4%29) — Geschichte der ersten legalen Partei Taiwans und ihrer drei Hauptprogramme.
 
-[^11]: [Stern in der politischen Nacht: Chiang Wei-shu, ein nationaler Kämpfer während der japanischen Kolonialzeit – Taiwan Guanghua Magazine](https://www.taiwan-panorama.com/Articles/Details?Guid=e6f7635e-7b3e-494e-9e7f-1741aa541b37) — Der Hintergrund der Gründung der Taiwan Labor Union und die Basisbevölkerungsperspektive
+[^11]: [Ein Fixstern in der politischen Dunkelheit: Der Freiheitskämpfer Chiang Wei-shui in der japanischen Ära — Taiwan Guanghua Magazine](https://www.taiwan-panorama.com/Articles/Details?Guid=e6f7635e-7b3e-494e-9e7f-1741aa541b37) — Hintergrund zur Gründung der Taiwanese Workers' General Union und dem Fokus auf die Basisbewegung.
 
-[^12]: [Offizielle Website der Chiang Wei-shu Cultural Foundation](http://www.weishui.tw/) — Offizieller Lebensbericht von Chiang Wei-shu: 144 Tage Haft und die Beerdigung mit über fünftausend Teilnehmern
+[^12]: [Offizielle Website der Chiang Wei-shui Kulturstiftung](http://www.weishui.tw/) — Biografische Belege über seine 144 Tage Haft und die Volksbeerdigung mit 5.000 Teilnehmern.
 
-[^13]: [National Archives, _Complete Works of Mr. Chiang Wei-shu_](https://www.drnh.gov.tw/) — Originaltext des Testaments „Die Volksgenossen müssen sich vereinen, nur dann ist der Zusammenhalt stark“
+[^13]: [„Gesamtausgabe von Herrn Chiang Wei-shui“, Staatsarchiv](https://www.drnh.gov.tw/) — Originalaufzeichnung seines letzten Wortes: „Das Volk muss sich vereinen; Einheit ist wahre Stärke“.

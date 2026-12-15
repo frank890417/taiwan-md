@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T12:32:01+08:00",
-    "zhCommitHead": "8523e6f40a",
+    "lastUpdated": "2026-12-15T12:35:54+08:00",
+    "zhCommitHead": "21c97c8045",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,16 +20,16 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1268,
+        "fresh": 1269,
         "stale": 8,
-        "metadata_stale": 9,
+        "metadata_stale": 8,
         "missing": 26,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1260,
-        "stale": 13,
+        "fresh": 1261,
+        "stale": 12,
         "metadata_stale": 12,
         "missing": 26,
         "orphan": 0
@@ -44,8 +44,8 @@
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1257,
-        "stale": 19,
+        "fresh": 1258,
+        "stale": 18,
         "metadata_stale": 7,
         "missing": 28,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1209,
-        "stale": 37,
+        "fresh": 1210,
+        "stale": 36,
         "metadata_stale": 39,
         "missing": 26,
         "orphan": 0
@@ -140395,20 +140395,18 @@
         "es": {
           "path": "es/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
           "translatedFrom": "People/魏德聖.md",
-          "sourceCommitSha": "c7e3d69aad",
-          "sourceContentHash": "sha256:c53d9ecd803bd8cd",
-          "sourceBodyHash": "sha256:9fd756dd61905363",
-          "translatedAt": "2026-11-27T05:02:55.969990+00:00",
+          "sourceCommitSha": "e68f61c1ab",
+          "sourceContentHash": "sha256:b9fcebae450b7cc6",
+          "sourceBodyHash": "sha256:8e85b124b5c4181a",
+          "translatedAt": "2026-12-15T04:35:33.784485+00:00",
           "translationLastCommit": "c1fea952",
           "translationLastModified": "2026-11-27T13:19:26+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 14625,
+          "bytes": 14795,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/wei-te-sheng-taiwanese-epic-filmmaker.md",
@@ -149289,20 +149287,18 @@
         "en": {
           "path": "en/People/lai-ho-father-of-taiwanese-literature.md",
           "translatedFrom": "People/賴和.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:3c703a9a3c1bb21e",
+          "sourceCommitSha": "43bbc8d023",
+          "sourceContentHash": "sha256:32068e9af2da13dc",
           "sourceBodyHash": "sha256:12da8a5e75f1d767",
-          "translatedAt": "2026-11-27T02:21:40.844647+00:00",
+          "translatedAt": "2026-12-15T08:55:12+08:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 13864,
+          "bytes": 13694,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/lai-ho-father-of-taiwanese-literature.md",
@@ -151314,20 +151310,18 @@
         "de": {
           "path": "de/People/chiang-wei-shui.md",
           "translatedFrom": "People/蔣渭水.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:01b765cf1533e92c",
-          "sourceBodyHash": "sha256:70dc8164d3983fc6",
-          "translatedAt": "2026-09-21T21:38:57+08:00",
+          "sourceCommitSha": "c113a268a9",
+          "sourceContentHash": "sha256:fe4a27768208a776",
+          "sourceBodyHash": "sha256:27acf02a18588fce",
+          "translatedAt": "2026-12-15T08:55:55+08:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 13306,
+          "bytes": 14247,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -196435,8 +196429,8 @@
           "sourceContentHash": "sha256:c4fdaa2d18f3ff36",
           "sourceBodyHash": "sha256:07db5244dc971700",
           "translatedAt": "2026-12-15T08:55:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "21c97c80",
+          "translationLastModified": "2026-12-15T12:32:01+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 45370,
@@ -202859,8 +202853,8 @@
           "sourceContentHash": "sha256:1fb97352398fac5d",
           "sourceBodyHash": "sha256:308ab8066ca9a9d0",
           "translatedAt": "2026-12-15T08:55:45+08:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "21c97c80",
+          "translationLastModified": "2026-12-15T12:32:01+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 32467,
@@ -202933,20 +202927,18 @@
         "ja": {
           "path": "ja/History/1895-taiwan-resistance-war.md",
           "translatedFrom": "History/乙未之役.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:fc7bac7e7a555233",
-          "sourceBodyHash": "sha256:6abb82a8cf5a2a95",
-          "translatedAt": "2026-11-18T16:39:55.497100+00:00",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:6dd48b99c1028485",
+          "sourceBodyHash": "sha256:9ecd68f2c12a8eef",
+          "translatedAt": "2026-12-15T04:34:44.191530+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 23,
-          "bytes": 19339,
+          "bytes": 20165,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/History/1895-taiwan-resistance-war.md",
@@ -211184,8 +211176,8 @@
           "sourceContentHash": "sha256:4d19e2faf1966466",
           "sourceBodyHash": "sha256:85ffdbf48343dcb7",
           "translatedAt": "2026-12-15T08:55:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "21c97c80",
+          "translationLastModified": "2026-12-15T12:32:01+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 42066,
@@ -215460,11 +215452,11 @@
           "sourceContentHash": "sha256:12330f51e22376f6",
           "sourceBodyHash": "sha256:7774074c47a08b47",
           "translatedAt": "2026-12-15T08:55:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "21c97c80",
+          "translationLastModified": "2026-12-15T12:32:01+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 42524,
+          "bytes": 42526,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
