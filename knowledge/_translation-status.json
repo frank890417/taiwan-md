@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T08:25:44+08:00",
-    "zhCommitHead": "da85a810a4",
+    "lastUpdated": "2026-12-15T08:29:37+08:00",
+    "zhCommitHead": "f7681f07fc",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1260,
+        "fresh": 1261,
         "stale": 10,
         "metadata_stale": 12,
-        "missing": 29,
+        "missing": 28,
         "orphan": 0
       },
       "ja": {
@@ -196224,7 +196224,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/red-shirt-movement-and-chen-shui-bian-cases.md",
+          "translatedFrom": "History/紅衫軍與扁案.md",
+          "sourceCommitSha": "768bb398a9",
+          "sourceContentHash": "sha256:c4fdaa2d18f3ff36",
+          "sourceBodyHash": "sha256:07db5244dc971700",
+          "translatedAt": "2026-12-15T05:54:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 32710,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/red-shirt-movement-and-chen-shui-bian-cases.md",
@@ -196249,8 +196262,8 @@
           "sourceContentHash": "sha256:c4fdaa2d18f3ff36",
           "sourceBodyHash": "sha256:07db5244dc971700",
           "translatedAt": "2026-12-15T05:54:44+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f7681f07",
+          "translationLastModified": "2026-12-15T08:25:44+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 30896,
@@ -207093,8 +207106,8 @@
           "sourceContentHash": "sha256:896a168b0b2dcfbb",
           "sourceBodyHash": "sha256:abedc638d5689039",
           "translatedAt": "2026-12-15T05:54:44+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f7681f07",
+          "translationLastModified": "2026-12-15T08:25:44+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 33267,
@@ -246342,8 +246355,8 @@
           "sourceContentHash": "sha256:6c9eb2dc2c49c521",
           "sourceBodyHash": "sha256:cdbf3200721cd5a7",
           "translatedAt": "2026-12-15T05:54:44+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f7681f07",
+          "translationLastModified": "2026-12-15T08:25:44+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 32620,
