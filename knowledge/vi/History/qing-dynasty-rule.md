@@ -9,17 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
 imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-11-29T19:33:06.831508+00:00'
+translatedAt: '2026-12-15T07:39:04.904533+00:00'
 ---
 
 # Thời kỳ Thanh trị
@@ -90,5 +90,8 @@ Bài viết này sử dụng thuật ngữ "**Thời kỳ Thanh trị**". Trong 
 
 ## Đọc thêm
 
-- [乙未之役](/vi/history/1895-taiwan-resistance-war) — Điểm kết thúc của giai đoạn Thanh trị: Hiệp ước Mã Quan năm 1895 và sự kháng cự của Nước Dân chủ Đài Loan
-- [荷西明鄭時期](/vi/history/dutch-spanish-and-koxinga-era) — Lịch sử Đài Loan trước thời kỳ Thanh trị
+- [Ất Mùi chi dịch (Trận Ất Mùi)](/vi/history/1895-taiwan-resistance-war) — Điểm kết thúc của thời kỳ nhà Thanh cai trị: Hiệp ước Mã Quan năm 1895 cắt nhượng Đài Loan và sự kháng cự của quốc gia dân chủ Đài Loan
+- [Thời kỳ Hà Tây và Minh Chính](/vi/history/dutch-spanish-and-koxinga-era) — Lịch sử Đài Loan trước thời kỳ nhà Thanh cai trị
+- [Phiên giới và người bản địa](/vi/history/qing-indigenous-boundary) — Các cột mốc, rãnh bò đất (Thổ Ngưu Câu) và những đường biên giới được phân định lại nhiều lần từ năm 1722
+- [Khai sơn phủ phiên](/vi/history/opening-the-mountains-pacifying-indigenous) — Sau năm 1875, triều đình nhà Thanh mở đường tiến vào vùng hậu sơn, sự kháng cự của các bộ lạc người bản địa
+- [Hiệp ước Mã Quan](/vi/history/treaty-of-shimonoseki) — Văn bản hiệp ước nhượng Đài Loan cho Nhật Bản năm 1895 và những diễn biến sau đó

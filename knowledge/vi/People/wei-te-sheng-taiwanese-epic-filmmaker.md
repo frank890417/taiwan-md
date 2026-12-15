@@ -20,10 +20,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/魏德聖.md'
-sourceCommitSha: 'c7e3d69aad'
-sourceContentHash: 'sha256:c53d9ecd803bd8cd'
-sourceBodyHash: 'sha256:9fd756dd61905363'
-translatedAt: '2026-11-27T12:14:50+08:00'
+sourceCommitSha: 'e68f61c1ab'
+sourceContentHash: 'sha256:b9fcebae450b7cc6'
+sourceBodyHash: 'sha256:8e85b124b5c4181a'
+translatedAt: '2026-12-15T06:19:04.840585+00:00'
 ---
 
 # Ngụy Đức Thánh: Từ đạo diễn phim sử thi Đài Loan với "Biển Góc Số 7" doanh thu trăm triệu đến vòng tranh giải chính tại Venice, sinh năm 1969 tại Vĩnh Khang
@@ -72,21 +72,21 @@ Kế hoạch này đối mặt với áp lực tài chính và thách thức th�
 
 Toàn bộ hành trình của Ngụy Đức Thánh có thể tóm gọn trong một câu: "**Chỉ những người tin tưởng mới thấy được phép màu!**"[^5] Từ khoản vay 5 triệu Đài tệ cho "Biển Góc Số 7", đến kinh phí 700 triệu cho "Seediq Bale", và giờ là ý tưởng 4,5 tỷ cho "Tam bộ khúc Đài Loan", mỗi bước đi đều khó khăn hơn bước trước đó, nhưng ông vẫn tiếp tục tiến bước.
 
-## Vị thế trong lịch sử điện ảnh Đài Loan
+## Vị trí trong lịch sử điện ảnh Đài Loan
 
-Trước Ngụy Đức Thánh, điện ảnh bản địa Đài Loan gần như biến mất khỏi thị trường. Những thành tựu nghệ thuật của thế hệ "Làn sóng mới Đài Loan" như Hầu Hiếu Hiền (Hou Hsiao-hsien), Dương Đức Xương được quốc tế công nhận, nhưng doanh thu phòng vé luôn thấp, các rạp chiếu phim hầu như nhường chỗ cho điện ảnh Hollywood và Hồng Kông.
+Trước Ngụy Đức Thánh, điện ảnh bản địa Đài Loan gần như tuyệt tích trên thị trường. Thành tựu nghệ thuật điện ảnh của thế hệ "Làng sóng mới Đài Loan" như Hầu Hiếu Hiền, Dương Đức Xương được quốc tế công nhận, nhưng doanh thu vé lâu dài thấp thoáng, rạp chiếu hầu như nhường chỗ cho phim Hollywood và Hồng Kông.
 
-"Biển Góc Số 7" không chỉ là thành công của một bộ phim, nó đã thuyết phục khán giả Đài Loan rằng "câu chuyện Đài Loan đáng để xem", và cũng thuyết phục các nhà đầu tư rằng "điện ảnh Đài Loan có thể làm được". Sự chuyển đổi mang tính cấu trúc này chính là tiền đề cho sự hình thành của một thế hệ phim thương mại Đài Loan sau này.
+"Biển Góc Số 7" không chỉ là thành công của một bộ phim, nó đã thuyết phục khán giả Đài Loan rằng "câu chuyện Đài Loan đáng xem", cũng thuyết phục nhà đầu tư rằng "phim Đài Loan có thể làm". Chuyển biến cấu trúc này là tiền đề cho sự ra đời của một loạt phim thương mại Đài Loan sau này.
 
-Nhìn từ góc độ này, ý nghĩa của Ngụy Đức Thánh trong lịch sử điện ảnh Đài Loan có hai tầng: một là bản thân các tác phẩm (thành tựu nghệ thuật và thương mại của "Biển Góc Số 7" và "Seediq Bale"), hai là ông đã thay đổi trí tưởng tượng của khán giả và nhà đầu tư Đài Loan về "phim bản địa"; đây mới là tầm ảnh hưởng lâu dài hơn.[^5]
+Từ góc độ này, ý nghĩa của Ngụy Đức Thánh trong lịch sử điện ảnh Đài Loan có hai tầng: một là chính tác phẩm ("Biển Góc Số 7", "Seediq Bale" với thành tựu nghệ thuật và thương mại), hai là ông thay đổi tưởng tượng của khán giả và nhà đầu tư phim Đài Loan đối với "phim bản địa"; đó là ảnh hưởng dài hạn hơn.[^5]
 
-Cách nói phổ biến là phim của ông là một "phép màu", là sự ngẫu nhiên hội tụ đủ "thiên thời, địa lợi, nhân hòa". Nhưng có một cách đọc khác: đằng sau sự ngẫu nhiên đó là một con người đã đi trọn vẹn hai mươi năm trên lộ trình: "quay phim ngắn $\rightarrow$ tìm vốn $\rightarrow$ thất bại $\rightarrow$ chuyển sang đề tài nhỏ hơn $\rightarrow$ dùng thành công nhỏ để đổi lấy nguồn vốn lớn". Phép màu thường là phương án dự phòng dài hơi nhất.
+Quan điểm phổ biến cho rằng phim của ông là "kỳ tích", là sự ngẫu nhiên của "thiên thời, địa lợi, nhân hòa". Một cách đọc khác là: đằng sau sự ngẫu nhiên đó, là một người đã đi hết hai mươi năm con đường "quay phim ngắn trước → tìm vốn → thất bại → chuyển làm đề tài nhỏ → dùng thành công nhỏ đổi vốn lớn". Kỳ tích thường chính là phương án dự phòng dài nhất.
 
-Con đường điện ảnh không có lối tắt. Từ khoa Điện cơ tại Vĩnh Khang đến vòng tranh giải chính tại Venice, Ngụy Đức Thánh chỉ sử dụng một phương pháp duy nhất: tiếp tục tin tưởng, và tiếp tục bước đi.
+Con đường điện ảnh không có lối tắt. Từ khoa điện cơ chuyên nghiệp Vĩnh Khang, đến giải chính thức Venice, phương pháp của Ngụy Đức Thánh chỉ có một: tiếp tục tin tưởng, tiếp tục đi.
 
-Sinh năm 1969 tại Vĩnh Khang, Đài Nam; năm 2000 dùng 500.000 Đài tệ quay phim 5 phút nhưng không tìm được vốn; năm 2008 đạt doanh thu 530 triệu Đài tệ; năm 2011 lọt vào vòng tranh giải chính tại Venice; dòng thời gian này là sự tích lũy của lòng kiên trì, không liên quan gì đến phép màu.
+Sinh năm 1969 tại Vĩnh Khang, Đài Nam, năm 2000 dùng NT$500.000 quay 5 phút không tìm được vốn, năm 2008 đạt NT$530 triệu doanh thu vé, năm 2011 dự giải chính thức Venice; đường線 này là sự tích lũy của kiên nhẫn, không liên quan đến kỳ tích.
 
-**Đọc thêm**: [Mạc Na Lỗ Đạo: Anh hùng kháng Nhật được khắc trên đồng xu 20 tệ](/vi/people/mona-rudao) (Nguyên mẫu nhân vật chính trong "Seediq Bale", về cách điện ảnh tái tạo ký ức) | [Ngụy Đức Thánh — Wikipedia](https://zh.wikipedia.org/zh-tw/魏德聖) | [Cơ sở dữ liệu điện ảnh Đài Loan: Ngụy Đức Thánh](https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12549) | [Trang chủ Giải Kim Mã](https://www.goldenhorse.org.tw/)
+**Mở rộng đọc**: [Mona Rudao: Anh hùng kháng Nhật được đúc lên đồng xu hai mươi nguyên](/vi/people/mona-rudao) (Nguyên mẫu nhân vật chính "Seediq Bale", và cách phim định hình lại ký ức) | [Seediq Bale](/vi/culture/seediq-bale) (Quy trình sản xuất, doanh thu và tranh cãi giải thích giữa người cùng tộc) | [Ngụy Đức Thánh — Wikipedia](https://zh.wikipedia.org/zh-tw/魏德聖) | [Cơ sở dữ liệu điện ảnh Đài Loan: Ngụy Đức Thánh](https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12549) | [Giải Kim Mã chính thức](https://www.goldenhorse.org.tw/)
 
 ## Tài liệu tham khảo
 

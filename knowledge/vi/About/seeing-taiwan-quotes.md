@@ -9,10 +9,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'About/看見台灣引言集.md'
-sourceCommitSha: '890c5095e'
-sourceContentHash: 'sha256:4cbaa3c9a8d422dd'
-sourceBodyHash: 'sha256:0d8842cfba541dc2'
-translatedAt: '2026-10-15T17:24:22.092070+00:00'
+sourceCommitSha: '87af801a75'
+sourceContentHash: 'sha256:40b873b8795d62ec'
+sourceBodyHash: 'sha256:fa88e746c0d0d0a8'
+translatedAt: '2026-12-15T06:46:09.640742+00:00'
 ---
 
 # Nhìn thấy Đài Loan — Những ấn tượng lịch sử về hòn đảo
@@ -160,40 +160,42 @@ translatedAt: '2026-10-15T17:24:22.092070+00:00'
 
 ## Tiếng nói Đài Loan đương đại
 
-### Tề Bạch Lâm《Nhìn thấy Đài Loan》(2013)
+### Tề Bách Lâm (Chih Pai-lin) 《Nhìn thấy Đài Loan》(2013)
 
-> "Núi giống như điểm bắt đầu của tất cả mọi thứ, là nguồn gốc của các dòng sông, nuôi dưỡng các loài sinh vật, là điểm khởi đầu của ước mơ nguyên sơ của tôi, cũng là cảm hứng cho tôi bước vào lĩnh vực chụp ảnh từ không trung."
-> — Tề Bạch Lâm[^5]
+> 「Núi là điểm khởi đầu của vạn vật, là nguồn cội của những dòng sông, nuôi dưỡng muôn loài sinh linh; đó là nơi bắt đầu cho những giấc mơ nguyên sơ của tôi, cũng là nguồn cảm hứng khởi đầu khi tôi dấn thân vào lĩnh vực nhiếp ảnh từ trên không (aerial photography).」
+> — Tề Bách Lâm[^5]
 >
-> _(Bối cảnh: Nhà chụp ảnh không trung đầu tiên của Đài Loan, sử dụng góc nhìn từ trên cao để diễn giải lại vẻ đẹp Đài Loan, thức tỉnh ý thức bảo vệ môi trường)_
+> _(Bối cảnh: Nhiếp ảnh gia chụp ảnh từ trên không đầu tiên của Đài Loan, người đã tái diễn giải vẻ đẹp của Đài Loan qua góc nhìn chim bay, nhằm thức tỉnh ý thức bảo vệ môi trường)_
 
-### Ngô Minh Ích《Thuật Sư Trên Cầu Trời》(2011)
+Thông tin về quá trình sản xuất, doanh thu phòng vé và sự hưởng ứng của bộ phim tài liệu này có thể xem tại [〈Nhìn thấy Đài Loan〉](/vi/culture/beyond-beauty-taiwan-from-above).
 
-> "Ký ức sẽ lừa dối chúng ta, nhưng cảm xúc không bao giờ."
-> — Ngô Minh Ích《Thuật Sư Trên Cầu Trời》
+### Ngô Minh Ích (Wu Ming-yi) 《Ảo thuật gia trên cầu vượt》(2011)
+
+> 「Ký ức có thể lừa dối, nhưng tình cảm thì không.」
+> — Ngô Minh Ích, 《Ảo thuật gia trên cầu vượt》
 >
-> _(Bối cảnh: Dùng Trung Hoa Thương Chợ làm bối cảnh, mô tả sự mất mát và tái cấu trúc ký ức thành phố Đài Bắc, khám phá những gì bị mất trong quá trình hiện đại hóa)_
+> _(Bối cảnh: Lấy bối cảnh tại Trung Hoa Thương trường làm sân khấu, tác phẩm mô tả sự biến mất và tái cấu trúc ký ức đô thị của Đài Bắc, qua đó khám phá những mất mát trong quá trình hiện đại hóa)_
 
-### Ngô Minh Ích《Người Mắt Nhìn Kép》(2011)
+### Ngô Minh Ích (Wu Ming-yi) 《Người mắt kép》(2011)
 
-> "Chúng ta tất cả đều là những hòn đảo, nhưng Biển Đông kết nối chúng ta lại với nhau."
-> — Ngô Minh Ích《Người Mắt Nhìn Kép》
+> 「Tất cả chúng ta đều là những hòn đảo, nhưng chính đại dương đã kết nối chúng ta lại với nhau.」
+> — Ngô Minh Ích, 《Người mắt kép》
 >
-> _(Bối cảnh: Thông qua bút ký văn học môi trường, suy tư về mối quan hệ giữa con người và tự nhiên, cũng như những khủng hoảng sinh thái trong thời đại toàn cầu hóa)_
+> _(Bối cảnh: Thông qua lối viết văn học môi trường để phản tư về mối quan hệ giữa con người và thiên nhiên, cũng như cuộc khủng hoảng sinh thái trong kỷ nguyên toàn cầu hóa)_
 
-### Hạ Mạn Lam Ba An (1957-) — Nhà văn Đạo Dân Tộc
+### Hạ Mạn·Lam Ba An (Hia-man Lan-po-an) (1957–) — Nhà văn dân tộc Tao
 
-> "Biển là tủ lạnh của chúng ta, là quê hương của chúng ta, là tất cả của chúng ta."
-> — Hạ Mạn Lam Ba An
+> 「Đại dương là tủ lạnh của chúng tôi, là quê hương, và là tất cả mọi thứ của chúng tôi.」
+> — Hạ Mạn·Lam Ba An
 >
-> _(Bối cảnh: Đại diện của văn học biển Đạo Dân Tộc, nhấn mạnh văn hóa biển và trí tuệ sinh thái của dân tộc bản địa)_
+> _(Bối cảnh: Đại diện cho văn học biển cả của người Tao, nhấn mạnh vào văn hóa biển và trí tuệ sinh thái của các dân tộc bản địa)_
 
-### Ba Đại (1962-) — Nhà văn Bích Nam Tộc
+### Ba Đại (Pa Tai) (1962–) — Nhà văn dân tộc Puyuma
 
-> "Ký ức của bộ lạc ẩn nấp trong những nếp nhăn của người già, ẩn nấp trong hơi thở của núi rừng."
+> 「Ký ức của bộ lạc ẩn giấu trong những nếp nhăn của người già, ẩn giấu trong hơi thở của núi rừng.」
 > — Ba Đại
 >
-> _(Bối cảnh: Thông qua tiểu thuyết để phục hưng ký ức văn hóa Bích Nam Tộc, kết nối bản dân tộc bản địa truyền thống và hiện đại)_
+> _(Bối cảnh: Thông qua tiểu thuyết để phục hưng ký ức văn hóa dân tộc Puyuma, kết nối bản sắc bản địa giữa truyền thống và hiện đại)_
 
 ---
 
