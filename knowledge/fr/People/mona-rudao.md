@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-11-083358-莫那魯道']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/莫那·魯道.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e9fda10d17c79506'
-sourceBodyHash: 'sha256:cd0efff98eed1fd7'
-translatedAt: '2026-10-14T17:21:48.174938+00:00'
+sourceCommitSha: 'e0ccd4878c'
+sourceContentHash: 'sha256:cfdb67e4f6d79e4c'
+sourceBodyHash: 'sha256:f6cbd03eced491a2'
+translatedAt: '2026-12-15T18:48:34.865600+00:00'
 ---
 
 # Mona Rudaw : Le héros anti-japonais gravé sur la pièce de vingt dollars taïwanais, et ce monde sans ni la Chine ni le Japon
@@ -251,31 +251,32 @@ Et la question la plus acérée est réservée au présent. En 2025, _Seediq Bal
 
 Cette phrase peut presque servir de clé à l'ensemble de l'article. Mona Rudaw est revendiqué par trois parties : le nationalisme han / taïwanais, le récit de la nation chinoise, et le silence des descendants des _Weifangfan_ (alliés japonais). Trois parties, trois relations incompatibles pour une même personne. Et celui qui a été si souvent instrumentalisé n'a jamais été interrogé [^72].
 
-## L’humain authentique
+## L'être véritable
 
-Retour au village de Qingliu.
+Retour à la tribu de Qingliu.
 
-Les descendants des survivants qui avaient été déplacés de force vers Chuanzhongdao y habitent encore aujourd’hui ; le lieu s’appelle Gluban et relève administrativement du canton de Ren’ai, dans le comté de Nantou. On y cultive une variété de riz appelée « riz de Chuanzhong » (variété Taigeng 9), qui fut autrefois offerte en tribut à l’empereur à l’époque coloniale japonaise. Les médias qualifient souvent ce lieu de « village autochtone au niveau d’éducation le plus élevé et où la densité de fonctionnaires est la plus forte », bien que cette affirmation ne trouve aucun appui dans les statistiques officielles et ne relève que d’un lieu commun[^73]. Le village abrite le monument et le musée commémoratifs des survivants. Les rizières dorées mûrissent et se récoltent année après année. Dans le film _Yusheng_ de Tang Xiangzhu, les descendants continuent de chercher dans les montagnes le lieu sacré de leurs ancêtres appelé Pusu Qhuni[^74].
+Les descendants des survivants qui furent contraints de migrer vers Kawachinajima résident encore aujourd'hui dans cette région, dont le nom local est Gluban et qui dépend administrativement de la commune de Ren'ai, dans le comté de Nantou. On y cultive une variété de riz appelée « Riz de Kawachinajima » (Taigeng n° 9), qui fut autrefois offerte en tribut à l'Empereur durant l'époque coloniale japonaise ; les médias affirment souvent qu'il s'agit de la « tribu autochtone ayant le plus haut niveau d'éducation et la plus forte densité de fonctionnaires », bien que cette affirmation ne repose sur aucune statistique officielle et ne puisse être considérée que comme un lieu commun[^73]. Dans le village se dressent un monument aux survivants et un mémorial. Chaque année, les rizières dorées mûrissent et sont récoltées. À la fin de l'ouvrage 《餘生》 (_Yusheng_) de Tang Xiangzhu, les descendants cherchent encore dans les montagnes le lieu d'origine des esprits ancestraux appelé Pusu Qhuni[^74].
 
-![Statue en bronze de Mona Rudaw à Wushe, dans le canton de Ren’ai, comté de Nantou, avec le monument commémorant le soulèvement contre l’insurrection de Wushe en arrière-plan. Il s’agit de l’image nationale qui lui a été attribuée, qui sépare ce qu’il souhaitait devenir, « l’humain authentique », d’un ensemble de politiques mémorielles réécrites à répétition](/article-images/people/mona-rudao-statue-monument-2012.webp)
-_La statue en bronze de Mona Rudaw et le monument commémorant le soulèvement à Wushe. Photo : Xu Fanglan (fanglan), 2012. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Rudao_Statue_and_Wushe_Incident_Monument,taken_by_fanglan.jpg)._
+![Statue commémorative de Mona Rudaw à Wushe, commune de Ren'ai, comté de Nantou, avec en arrière-plan le monument de l'insurrection de Wushe. Il s'agit de l'image que l'État a construite pour lui ; entre cette image et l'« être véritable » qu'il souhaitait devenir, se dresse tout un système de politique de la mémoire constamment réécrit](/article-images/people/mona-rudao-statue-monument-2012.webp)
+_Statue de Mona Rudaw et monument de l'insurrection à Wushe. Photo : Hsu Fang-lan (fanglan), 2012. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Rudao_Statue_and_Wushe_Incident_Monument,taken_by_fanglan.jpg)._
 
-Nous avons besoin de héros. Nous avons besoin d’une histoire épurée à intégrer dans les manuels scolaires, d’une pièce de monnaie que l’on peut tenir dans la paume de la main, d’un visage à accrocher au mur. C’est pourquoi nous avons gravé le visage de Mona Rudaw sur une pièce de vingt dollars, l’avons inscrit dans le récit de la « résistance anti-japonaise du peuple chinois », et en avons fait un épopée héroïque.
+Nous avons besoin de héros. Nous avons besoin d'un récit épuré que l'on peut insérer dans les manuels scolaires, d'une pièce de monnaie que l'on peut tenir au creux de la main, d'un visage que l'on peut accrocher au mur. C'est pourquoi nous avons gravé Mona Rudaw sur une pièce de 20 dollars, nous l'avons inscrit dans le récit de la « résistance de la nation chinoise contre le Japon » et nous en avons fait une épopée héroïque au cinéma.
 
-Mais ce que Mona Rudaw a toujours voulu devenir, ce n’est pas un héros. Il voulait devenir un _Seediq Bale_ — un humain authentique. Un homme au visage tatoué, qui respecte le _Gaya_, et qui peut traverser le pont de l’arc-en-ciel après sa mort. Dans ce monde, il n’y a ni la Chine, ni le Japon, seulement les esprits ancestraux, les champs de chasse, ce pont et le crabe-esprit qui vérifie vos mains à l’entrée.
+Mais ce que Mona Rudaw a toujours voulu être, ce n'était pas un héros. Il voulait être un _Seediq Bale_ — un être véritable. Un homme au visage marqué par les tatouages faciaux, qui respecte la _Gaya_ et qui, après la mort, peut traverser le pont arc-en-ciel. Dans ce monde-là, il n'y avait ni Chine, ni Japon ; il n'y avait que les esprits ancestraux, les territoires de chasse, ce pont, et l'esprit crabe qui, à l'extrémité du pont, examine vos mains.
 
-Le visage sur cette pièce de monnaie a été extrait d’un magazine japonais. Ce cadavre a servi de spécimen pendant environ quarante ans, avant d’être inhumé selon des rituels han, sans même pouvoir rentrer chez lui en traversant son propre pont de l’arc-en-ciel. Nous lui avons tout donné, sauf une chose : le traiter comme un être humain, et non comme un monument commémoratif.
+Le visage sur cette pièce a été tiré d'un magazine japonais. Ses restes ont servi de spécimen pendant environ quarante ans, avant d'être finalement enterrés selon des rites chinois ; même son retour vers les siens ne s'est pas fait par son propre pont arc-en-ciel. Nous lui avons tout donné, sauf une chose : le traiter comme un homme, et non comme un monument.
 
-Peut-être que la première étape pour véritablement connaître Mona Rudaw n’est pas de retenir combien de Japonais il a tués, mais de comprendre que le monde qu’il a défendu de sa vie n’avait pas besoin que nous choisissions pour lui un camp.
+Peut-être que la première étape pour véritablement connaître Mona Rudaw n'est pas de se souvenir du nombre de Japonais qu'il a tués, mais de comprendre que le monde qu'il a défendu au péril de sa vie n'avait, à l'origine, nul besoin que nous choisissions un camp pour lui.
 
 ---
 
-**Pour aller plus loin** :
+**Lectures complémentaires :**
 
-- [Wei Te-sheng](/fr/people/wei-te-sheng-taiwanese-epic-filmmaker) — Le réalisateur de _Seediq Bale_, qui a porté Mona Rudaw à l’écran, incarne également la face « de la façon dont le cinéma reshape la mémoire » abordée dans cet article
-- [Histoire des peuples autochtones de Taïwan et mouvement de reconnaissance de leur nom](/fr/history/indigenous-peoples-history-and-naming-movement) — Comment les Sedek se sont séparés des Atayal en 2008 pour devenir la quatorzième ethnie de Taïwan
-- [Période de la colonisation japonaise](/fr/history/japanese-colonial-era) — La politique de pacification des tribus et les cinquante ans de colonisation de Taïwan, contexte de l’incident de Wushe
-- [Justice foncière des peuples autochtones de Taïwan et territoires traditionnels](/fr/society/indigenous-land-justice-and-traditional-territories) — Les champs de chasse que Mona défend s’étendent jusqu’aux controverses actuelles sur la délimitation des territoires traditionnels
+- [Seediq Bale](/fr/culture/seediq-bale) — Le film de 2011 lui-même : production, box-office, et les différentes interprétations des membres du clan et des universitaires.
+- [Wei Te-sheng](/fr/people/wei-te-sheng-taiwanese-epic-filmmaker) — Le réalisateur de 《賽德克·巴萊》 (_Seediq Bale_) qui a porté Mona Rudaw à l'écran, représentant l'autre versant de « la manière dont le cinéma remodèle la mémoire » dans cet article.
+- [Histoire des peuples autochtones de Taïwan et mouvement pour la reconnaissance des noms](/fr/history/indigenous-peoples-history-and-naming-movement) — Comment les Seediq se sont séparés des Atayal en 2008 pour devenir la 14e tribu de Taïwan.
+- [Époque coloniale japonaise](/fr/history/japanese-colonial-era) — La politique de pacification des tribus et les cinquante années de colonisation de Taïwan, contexte historique de l'incident de Wushe.
+- [Justice foncière et territoires traditionnels des peuples autochtones de Taïwan](/fr/society/indigenous-land-justice-and-traditional-territories) — Les territoires de chasse défendus par Mona, en lien avec les débats actuels sur la délimitation des territoires traditionnels.
 
 ## Sources des images et vidéos
 
