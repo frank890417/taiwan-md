@@ -9,10 +9,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'About/看見台灣引言集.md'
-sourceCommitSha: '890c5095e'
-sourceContentHash: 'sha256:4cbaa3c9a8d422dd'
-sourceBodyHash: 'sha256:0d8842cfba541dc2'
-translatedAt: '2026-10-15T22:04:53.359683+00:00'
+sourceCommitSha: '87af801a75'
+sourceContentHash: 'sha256:40b873b8795d62ec'
+sourceBodyHash: 'sha256:fa88e746c0d0d0a8'
+translatedAt: '2026-12-15T04:47:37.997283+00:00'
 ---
 
 # Ver Taiwán — Impresiones históricas de Taiwán
@@ -160,40 +160,42 @@ translatedAt: '2026-10-15T22:04:53.359683+00:00'
 
 ## Voces contemporáneas de Taiwán
 
-### Chi Po-lin, _Ver Taiwán_ (2013)
+### Chi Po-lin «Ver Taiwán» (2013)
 
-> «Las montañas son el origen de todas las cosas, la fuente de los ríos, el hogar de toda forma de vida. Son el punto de partida de mis sueños primigenios y la inspiración que me impulsó a dedicarme a la fotografía aérea.»
+> «La montaña es el punto de partida de todas las cosas, el origen de los ríos, que nutre a diversos seres vivos; es el punto de partida de mi sueño original, y también la inspiración inicial para adentrarme en el ámbito de la fotografía aérea.»
 > — Chi Po-lin[^5]
 >
-> _(Contexto: Primer fotógrafo aéreo de Taiwán, reinterpretó la belleza de la isla desde una perspectiva cenital y despertó la conciencia sobre la protección del medio ambiente.)_
+> _(Contexto: Primer fotógrafo aéreo de Taiwán, reinterpretó la belleza de Taiwán desde una perspectiva de vista de pájaro, despertando la conciencia sobre la protección ambiental)_
 
-### Wu Mingyi, _El mago del paso elevado_ (2011)
+La producción, taquilla y repercusión del documental, véase [«Ver Taiwán»](/es/culture/beyond-beauty-taiwan-from-above).
 
-> «La memoria engaña, pero los sentimientos no.»
-> — Wu Mingyi, _El mago del paso elevado_
+### Wu Ming-yi «El mago del paso elevado» (2011)
+
+> «La memoria miente, pero los sentimientos no.»
+> — Wu Ming-yi, «El mago del paso elevado»
 >
-> _(Contexto: Ambientada en el Centro Comercial Zhonghua, describe la desaparición y reconstrucción de la memoria urbana de Taipéi, explorando las pérdidas del proceso de modernización.)_
+> _(Contexto: Ambientada en el Hua Mall, describe la desaparición y reconstrucción de la memoria urbana de Taipéi, explorando la pérdida en el proceso de modernización)_
 
-### Wu Mingyi, _El hombre de los ojos compuestos_ (2011)
+### Wu Ming-yi «El hombre de ojos compuestos» (2011)
 
 > «Todos somos islas, pero el océano nos conecta.»
-> — Wu Mingyi, _El hombre de los ojos compuestos_
+> — Wu Ming-yi, «El hombre de ojos compuestos»
 >
-> _(Contexto: A través de la literatura ambiental, reflexiona sobre la relación entre el ser humano y la naturaleza, así como sobre la crisis ecológica en la era de la globalización.)_
+> _(Contexto: A través de la escritura de literatura ambiental, reflexiona sobre la relación entre humanos y naturaleza, y la crisis ecológica en la era de la globalización)_
 
-### Syaman Rapongan (1957-) — Escritor del pueblo Tao
+### Syaman Rapongan (1957-) — Escritor tao
 
-> «El océano es nuestro refrigerador, nuestro hogar, nuestro todo.»
+> «El océano es nuestro refrigerador, es nuestro hogar, es nuestro todo.»
 > — Syaman Rapongan
 >
-> _(Contexto: Representante de la literatura marítima del pueblo Tao (o Lanyu), enfatiza la cultura oceánica y la sabiduría ecológica de los pueblos indígenas.)_
+> _(Contexto: Representante de la literatura oceánica del pueblo tao, enfatiza la cultura oceánica y la sabiduría ecológica de los pueblos originarios)_
 
-### Badai (1962-) — Escritor del pueblo Puyuma
+### Badai (1962-) — Escritor puyuma
 
-> «La memoria de la tribu se esconde en las arrugas de los ancianos y en el aroma del bosque y la montaña.»
+> «La memoria de la tribu se esconde en las arrugas de los ancianos, se esconde en el aliento de las montañas y bosques.»
 > — Badai
 >
-> _(Contexto: A través de la novela, revive la memoria cultural del pueblo Puyuma, vinculando la identidad indígena tradicional con la contemporánea.)_
+> _(Contexto: A través de la novela revive la memoria cultural puyuma, vinculando la identidad originaria tradicional y moderna)_
 
 ---
 

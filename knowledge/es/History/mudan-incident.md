@@ -21,10 +21,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'History/牡丹社事件.md'
-sourceCommitSha: 'f2e8825356'
-sourceContentHash: 'sha256:977021b4202a6bc2'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:719a886d81b18943'
 sourceBodyHash: 'sha256:1e71abc48690e198'
-translatedAt: '2026-12-13T01:01:39+08:00'
+translatedAt: '2026-12-15T05:14:31.489158+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 1874, Japón, alegando el maltrato a marineros de Ryukyu, envió al general Saigō Tsugumichi a desembarcar tropas en Taiwán. El conflicto alcanzó su punto álgido en el antiguo campo de batalla de Shimen y concluyó con la dinastía Qing pagando 500.000 taeles de plata y reconociendo la «acción justa para proteger al pueblo» de Japón. Este incidente puso fin a la doble lealtad de Ryukyu e impulsó a la dinastía Qing a iniciar la política de «abrir las montañas y pacificar a los indígenas» (開山撫番), situando formalmente a Taiwán en la etapa de gobernanza moderna.
@@ -97,9 +97,10 @@ Al visitar hoy el antiguo campo de batalla de Shimen, el cañón sigue siendo es
 
 ## Lecturas adicionales
 
-- [El incidente de Luofa y Zhuo Qidou](/es/history/rover-incident-and-tauketok) — Otro naufragio y choque de soberanías
-- [Periodo de gobierno Qing](/es/history/qing-dynasty-rule) — El giro en la gobernanza antes y después de la política de pacificación indígena
-- [Charles Le Gendre](/es/people/charles-le-gendre) — El asesor estadounidense detrás del incidente
+- [El incidente del navío Lofa y Zhuo Qidú](/es/history/rover-incident-and-tauketok) — Otro naufragio y choque de soberanías
+- [Periodo de gobierno Qing](/es/history/qing-dynasty-rule) — El giro en la gobernanza tras las políticas de «apertura de montañas y pacificación de indígenas»
+- [Guido Le Gendre](/es/people/charles-le-gendre) — El asesor estadounidense detrás del incidente
+- [Apertura de montañas y pacificación de indígenas](/history/開山撫番) — La apertura de las zonas montañosas por parte de la corte Qing tras el incidente, la abolición de las prohibiciones de viajar a Taiwán y de entrar en las montañas, y la respuesta de las diversas comunidades indígenas
 
 ## Referencias
 

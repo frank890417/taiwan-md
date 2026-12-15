@@ -15,17 +15,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
 imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-11-29T19:32:38.775282+00:00'
+translatedAt: '2026-12-15T05:04:21.509787+00:00'
 ---
 
 # Período de la dinastía Qing
@@ -94,7 +94,10 @@ Esta resistencia ha sido interpretada en la historiografía taiwanesa posterior 
 
 Este artículo utiliza el término "**período de gobierno Qing**" (清治時期). En la historiografía taiwanesa existe divergencia sobre la denominación habitual de este período: "清治" enfatiza el acto de gobernar y tiene un matiz más neutro; "清領" (ocupación Qing) conlleva un tono de disputa soberana y se utiliza con mayor frecuencia en perspectivas historiográficas que enfatizan la subjetividad de Taiwán. Ambas denominaciones aparecen en contextos académicos y educativos. Este artículo adopta "清治" en busca de una presentación neutra, sin presuposición de postura política.
 
-## Lecturas complementarias
+## Lecturas adicionales
 
-- [La campaña de Yiwei](/es/history/1895-taiwan-resistance-war) — El final del período de gobierno Qing: la cesión de Taiwán por el Tratado de Shimonoseki en 1895 y la resistencia de la República Democrática de Taiwán
-- [Período holandés-español-Zheng](/es/history/dutch-spanish-and-koxinga-era) — La historia de Taiwán anterior al período de gobierno Qing
+- [La Guerra de Yiwai](/es/history/1895-taiwan-resistance-war) — El fin del período de la dinastía Qing: la cesión de Taiwán mediante el Tratado de Shimonoseki en 1895 y la resistencia de la República de Taiwán.
+- [Periodos holandés, español y Koxinga](/es/history/dutch-spanish-and-koxinga-era) — La historia de Taiwán antes del dominio de la dinastía Qing.
+- [Fronteras indígenas y pueblos originarios](/es/history/qing-indigenous-boundary) — Los hitos, las zanjas de tierra (Tuniu-gou) y las constantes redefiniciones de los límites desde 1722.
+- [Pacificación de las tribus de montaña](/history/開山撫番) — La apertura de caminos hacia las zonas montañosas por parte de la corte Qing después de 1875 y la resistencia de las diversas comunidades indígenas.
+- [Tratado de Shimonoseki](/es/history/treaty-of-shimonoseki) — El texto del tratado de 1895 que cedió Taiwán a Japón y sus consecuencias posteriores.
