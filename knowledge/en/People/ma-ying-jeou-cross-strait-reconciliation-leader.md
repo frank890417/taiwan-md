@@ -20,10 +20,14 @@ lastVerified: 2026-05-22
 lastHumanReview: false
 researchReport: 'reports/research/2026-05/馬英九.md'
 sporeLinks:
-  [
-    "{'id': 80, 'platform': 'threads', 'date': '2026-05-23', 'url': 'https://www.threads.com/@taiwandotmd/post/DYpdfODkxQU'}",
-    "{'id': 81, 'platform': 'x', 'date': '2026-05-23', 'url': 'https://x.com/taiwandotmd/status/2057861183848550878'}",
-  ]
+  - id: 80
+    platform: 'threads'
+    date: '2026-05-23'
+    url: 'https://www.threads.com/@taiwandotmd/post/DYpdfODkxQU'
+  - id: 81
+    platform: 'x'
+    date: '2026-05-23'
+    url: 'https://x.com/taiwandotmd/status/2057861183848550878'
 image: '/article-images/people/ma-xi-meeting-singapore-2015.webp'
 imageCredit: '總統府'
 imageLicense: 'CC BY 2.0'
@@ -31,10 +35,10 @@ imageSource: 'https://www.flickr.com/photos/presidentialoffice/22472046408'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/馬英九.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:0c07b090d737b0e5'
-sourceBodyHash: 'sha256:e2df2e775fda5f60'
-translatedAt: '2026-09-21T04:35:17.850215+00:00'
+sourceCommitSha: 'eade01461d'
+sourceContentHash: 'sha256:8ecc4e36b7e81b96'
+sourceBodyHash: 'sha256:fcd56ff9dd3b6429'
+translatedAt: '2026-12-15T19:39:31.812750+00:00'
 ---
 
 # Ma Ying-jeou: From Harvard Law PhD to Interpreter in Chiang Ching-kuo's Office, He Became a President Known for "Integrity," Leaving Behind Cross-Strait Relations, the Sunflower Movement, and 22K
@@ -194,13 +198,13 @@ The context behind the incident involves an investigation by a three-person inve
 
 This news story is far from over, and Taiwanese society has yet to reach a consensus.
 
-## Those 80 Seconds and 16 Seconds, The Young Man Who Returned to Taipei in 1981
+## Those 80 and 16 Seconds: The Young Man Who Returned to Taipei in 1981
 
-On April 10, 2024, at the Great Hall of the People in Beijing, he mistakenly said "Zhonghua Minzu" (Chinese nation) instead of "Zhonghua Minguo" (Republic of China), immediately correcting himself. Sixteen years earlier, in his inaugural address as the twelfth president, he wrote: "The key to resolving cross-strait issues ultimately lies not in sovereignty disputes, but in lifestyles and core values."
+On April 10, 2024, at the East Hall of the Great Hall of the People in Beijing, he said "Chinese nation" but misspoke as "Republic of China," immediately correcting himself. Sixteen years ago, in his inaugural address as the 12th President, he wrote: "Ying-jeou firmly believes that the key to the ultimate resolution of the cross-strait issue lies not in sovereignty disputes, but in lifestyles and core values."
 
-On May 22, 2026, he raised a hand toward the camera in a video, asking, "Lawyer, can this prove I am not senile?" Forty-five years had passed since that young man—who returned to Taipei from Harvard with an SJD in international law and was recommended by Chen Fu to work as an English interpreter at the Presidential Office—in 1981.
+On May 22, 2026, in a video, he raised his hand toward the camera and said: "Lawyer, does this prove I haven't lost my mind?" That 31-year-old young man—who returned to Taipei in 1981 after earning an SJD in Law of the Sea from Harvard and was recommended by Chien Fu to serve as an English translator in the Presidential Office—is now forty-five years removed from that camera.
 
-The handshake in Singapore's Shangri-La lasted 80 seconds; the event at the Great Hall of the People in Beijing lasted 16 seconds. The same person, two historical moments, and Taiwanese society still remembers him in different ways.
+The 80 seconds in Singapore, the 16 seconds in Beijing; the same person, two historical moments, and Taiwanese society continues to remember him in different ways to this day.
 
 🧬
 
@@ -208,11 +212,13 @@ The handshake in Singapore's Shangri-La lasted 80 seconds; the event at the Grea
 
 **Further Reading**:
 
-- [Sunflower Student Movement](/en/society/sunflower-movement) — The occupation of the legislative body from March 18 to April 10, 2014, how it transformed from an anti-FTT movement into a rite of passage for Taiwanese civil society
-- [Tsai Ing-wen](/en/people/tsai-ing-wen) — A successor in governance; the opponent in the 2010 ECFA debate; the unifier of the opposition camp after Sunflower
-- [Chen Shui-bian (controversial president)](/en/people/chen-shui-bian-controversial-president) — The opponent in the 1998 Taipei mayoral election; the leader of political turnover in 2000
-- [Ma Ying-jeou memes](/en/society/ma-ying-jeou-meme) — Deer antler, lunchbox set, Provence permanent house, death grip: how 19 internet memes became another face of his public image
-- [Taiwan Strait Crises and Cross-Strait Relations Development](/en/history/taiwan-strait-crises-and-cross-strait-relations) — The positions of the Ma Xi meetings and ECFA in the long arc of Taiwan Strait relations
+- [Sunflower Student Movement](/en/society/sunflower-movement) — The occupation of the legislative chamber from March 18 to April 10, 2014: how it evolved from an anti-CSSTA movement into a rite of passage for Taiwan's civil society.
+- [Tsai Ing-wen](/en/people/tsai-ing-wen) — His successor, his opponent in the 2010 ECFA debate, and the consolidator of the opposition camp after the Sunflower Movement.
+- [Chen Shui-bian](/en/people/chen-shui-bian-controversial-president) — His opponent in the 1998 Taipei mayoral election and the leader of the 2000 democratic transition.
+- [Ma Ying-jeou Memes](/en/society/ma-ying-jeou-meme) — Deer antler, bento boxes, Provence permanent houses, and the "death handshake": how 19 internet memes became another face of his public image.
+- [Taiwan Strait Crisis and Cross-Strait Relations Development](/en/history/taiwan-strait-crises-and-cross-strait-relations) — The position of the Ma-Xi Meeting and the ECFA within the long arc of Taiwan Strait relations.
+
+---
 
 ## Image Sources
 

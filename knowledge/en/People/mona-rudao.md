@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-11-083358-莫那魯道']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/莫那·魯道.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e9fda10d17c79506'
-sourceBodyHash: 'sha256:cd0efff98eed1fd7'
-translatedAt: '2026-10-14T17:08:41.348849+00:00'
+sourceCommitSha: 'e0ccd4878c'
+sourceContentHash: 'sha256:cfdb67e4f6d79e4c'
+sourceBodyHash: 'sha256:f6cbd03eced491a2'
+translatedAt: '2026-12-15T18:46:54.122709+00:00'
 ---
 
 # Mona Rudao: The Anti-Japanese Hero Engraved on a Twenty Cent Coin, and the World Without China or Japan
@@ -251,31 +251,32 @@ The sharpest question is left to the contemporary era. In 2025, _Seediq Bale_ wa
 
 This sentence can be considered the key to the entire article. Mona Rudao was claimed by three parties: Han Chinese/Taiwanese nationalism, the narrative of the Chinese nation, and the silence of the descendants of the Wais (味方蕃). These three parties held irreconcilable relationships with the same person. And that person who was repeatedly appropriated was never asked[^72].
 
-## The Real Person
+## Real People
 
-Returning to the Gluban village.
+Returning to the Gluban tribe.
 
-Descendants of those forcibly relocated to Chuanzhong Island back then still live here, in a place called Gluban, which administratively belongs to Ren'ai Township, Nantou County. A type of rice called "Chuanzhong Rice" (Taiwan Rice No. 9) is grown here; during the Japanese colonial period, it was sent as tribute to the Emperor. Media often refers to this as an "indigenous village with the highest level of education and the densest concentration of civil servants," although this description lacks official statistical support and can only be considered a common narrative[^73]. The village has a memorial and museum dedicated to Yu Sheng. The golden rice fields are harvested year after year. At the end of _Yu Sheng_ by Tang Xiangzhu, descendants are still searching in the mountains for the ancestral origin point called Pusu Qhuni[^74].
+The descendants of the survivors who were forcibly relocated to Kawanishima back then still live here today; the place is called Gluban, administratively part of Ren'ai Township, Nantou County. Here, they grow a type of rice called "Kawanishi Rice" (Tâi-káng No. 9), which was once sent as tribute to the Emperor during the Japanese colonial period; the media often describes this as "the indigenous tribe with the highest education level and the highest density of civil servants," though this claim lacks official statistical support and can only be considered a common narrative[^73]. In the village stand a memorial monument and a museum for the survivors. Golden rice fields ripen and are harvested year after year. At the end of Tang Xiang-chu's _Yusheng_ (Survivors), the descendants are still in the mountains searching for that ancestral origin place called Pusu Qhuni[^74].
 
-![A statue of Mona Rudao from Wushe, Ren'ai Township, Nantou County, with the Wushe Uprising Monument in the background. This is the image created by the state, separated from the "real person" he wished to be, by an entire set of rewritten memory politics](/article-images/people/mona-rudao-statue-monument-2012.webp)
-_The statue and uprising monument of Mona Rudao in Wushe. Photo: Xu Fanglan (fanglan), 2012. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Rudao_Statue_and_Wushe_Incident_Monument,taken_by_fanglan.jpg)._
+![The Mona Rudao memorial bronze statue in Wushe, Ren'ai Township, Nantou County, with the Wushe Incident Memorial Monument behind it. This is the image the state built for him; between this and the "real person" he wished to become lies an entire set of repeatedly rewritten memory politics](/article-images/people/mona-rudao-statue-monument-2012.webp)
+_The Mona Rudao bronze statue and the Wushe Incident Memorial Monument in Wushe. Photo: Hsu Fang-lan (fanglan), 2012. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Rudao_Statue_and_Wushe_Incident_Monument,taken_by_fanglan.jpg)._
 
-We need heroes. We need a clean story that can fit into textbooks, we need a coin that can be held in the palm of our hand, and we need a face to hang on the wall. So, we minted Mona Rudao onto a twenty-cent piece, wrote him into "the Chinese nation's resistance against Japan," and filmed him as a heroic epic.
+We need heroes. We need a clean story that can be put into textbooks, a coin that can be held in the palm of a hand, and a face that can be hung on a wall. So we engraved Mona Rudao onto the twenty-dollar coin, wrote him into the narrative of "the Chinese nation's resistance against Japan," and filmed him as a grand epic.
 
-But Mona Rudao never wanted to be a hero. What he wanted to be was a Seediq Bale—a real person. Someone with facial tattoos, who guarded _Gaya_, and who crossed the Rainbow Bridge after death. In that world, there was no China, no Japan; only ancestral spirits, the hunting grounds, that bridge, and the crab spirit checking your hands at the bridgehead.
+But what Mona Rudao wanted to be was never a hero. He wanted to be _Seediq Bale_—a real person. Someone with facial tattoos, someone who could uphold _Gaya_, and someone who could cross the Rainbow Bridge after death. In that world, there was no China and no Japan; there were only the ancestral spirits, the hunting grounds, that bridge, and the crab spirit at the foot of the bridge checking your hands.
 
-The face on the coin was taken from a Japanese magazine. The remains were specimens for nearly forty years before being buried with Han rituals, never crossing his own Rainbow Bridge to go home. We gave him everything except one thing—to treat him as a person, not a monument.
+The face on that coin was scooped from a Japanese magazine. Those remains served as specimens for about forty years before finally being buried with Han Chinese rituals—even returning home did not involve walking his own Rainbow Bridge. We gave him everything except one thing: treating him as a person, rather than a monument.
 
-Perhaps the first step in truly knowing Mona Rudao is not remembering how many Japanese he killed, but understanding the world he died defending, a world that did not need us to choose sides for it.
+Perhaps the first step to truly knowing Mona Rudao is not remembering how many Japanese people he killed, but understanding that the world he risked his life to protect never needed us to choose sides for it.
 
 ---
 
 **Further Reading**:
 
-- [Wei Te-sheng](/en/people/wei-te-sheng-taiwanese-epic-filmmaker) — The director of _Seediq Bale_, who brought Mona Rudao to the screen, and another aspect of "how film reshapes memory" in this article.
-- [Indigenous Peoples' History and Naming Movement in Taiwan](/en/history/indigenous-peoples-history-and-naming-movement) — How the Seediq people separated from the Atayal in 2008 to become the 14th tribe of Taiwan.
-- [Japanese Colonial Era](/en/history/japanese-colonial-era) — The Tivan policy and fifty years of Taiwan's colonization, the historical context of the Wushe Incident.
-- [Indigenous Land Justice and Traditional Territories in Taiwan](/en/society/indigenous-land-justice-and-traditional-territories) — Mona's hunting grounds, extending to today's disputes over traditional territory demarcation.
+- [Seediq Bale](/en/culture/seediq-bale) — The 2011 film itself: production, box office, and different interpretations by tribal members and scholars
+- [Wei Te-sheng](/en/people/wei-te-sheng-taiwanese-epic-filmmaker) — The director of _Seediq Bale_ who brought Mona Rudao to the silver screen, representing the other side of "how film reshapes memory" in this article
+- [Taiwan Indigenous History and the Movement for Official Recognition](/en/history/indigenous-peoples-history-and-naming-movement) — How the Seediq people became independent from the Atayal and were recognized as Taiwan's 14th indigenous group in 2008
+- [Japanese Colonial Period](/en/history/japanese-colonial-era) — The fifty years of colonization and "civilizing" policies in Taiwan; the historical background of the Wushe Incident
+- [Land Justice and Traditional Territories of Taiwan's Indigenous Peoples](/en/society/indigenous-land-justice-and-traditional-territories) — The hunting grounds Mona Rudao protected, extending to today's disputes over the demarcation of traditional territories
 
 ## Image and Video Sources
 

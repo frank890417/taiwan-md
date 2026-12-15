@@ -39,10 +39,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/齊柏林.md'
-sourceCommitSha: 'be13f04522'
-sourceContentHash: 'sha256:efe5b480b7638fd0'
-sourceBodyHash: 'sha256:5b8e0366beca56d2'
-translatedAt: '2026-11-20T09:31:53.993006+00:00'
+sourceCommitSha: 'd399baf40f'
+sourceContentHash: 'sha256:1341b7115d5589e3'
+sourceBodyHash: 'sha256:bd0e132f8badc4aa'
+translatedAt: '2026-12-15T19:19:07.359945+00:00'
 ---
 
 # Chih-pei-lin: The Civil Servant Who Photographed National Highways and Mortgaged His House to Film _Seeing Taiwan_
@@ -205,20 +205,21 @@ The Executive Yuan's list and the Asia Cement lawsuit
 Source: Executive Yuan, Supreme Administrative Court, Environmental Information Center, Sing Tao
 ```
 
-## From Helicopters Rented from the Bureau of National Highway to a Satellite 561 Kilometers Away
+## From Helicopters Rented from the Bureau to a Satellite 561 Kilometers Away
 
-At 2:44 AM Taiwan time on November 29, 2025, a SpaceX Falcon 9 rocket lifted off from Vandenberg Space Force Base in California, USA, delivering the first satellite of the [National Space Center](/en/technology/tasa-taiwan-space-agency) FORMOSAT-8 into a sun-synchronous orbit 561 kilometers above the Earth[^39][^40]. The satellite was named "Zeppelin." President Lai Ching-te stated that the name was chosen in the hope that "the spirit of Director Chih-pei-lin can extend into space, continuing to watch over Taiwan and observe the world"[^41].
+At 2:44 AM Taiwan time on November 29, 2025, a SpaceX Falcon 9 rocket lifted off from Vandenberg Space Force Base in California, USA, carrying the first satellite of the [National Space Center](/en/technology/tasa-taiwan-space-agency) FORMOSAT-8 into a sun-synchronous orbit 561 kilometers above the Earth[^39][^40]. The satellite was named "Zeppelin." President Lai Ching-te stated that the name was chosen in the hope that "the spirit of Director Chih-pei-lin can extend into space, continuing to watch over Taiwan and observe the world"[^41].
 
-More than thirty years ago, the Bureau of National Highway began renting helicopters for a young staff member who was originally in charge of procurement, allowing him to take aerial construction photos of national highways; the Director wanted him to focus on what he loved. What he loved eventually took him flying across the skies of Taiwan, resulting in a film with a nationwide box office exceeding NT$200 million[^1][^2][^10]. Along the way, there were helicopter pilots, assistants who flew with him, and Wu Nien-jen, who recorded the narration without charge[^7]. On the day the satellite launched, Chih's son, Chi Ting-huan—who once left a note on his father's desk asking about tuition fees—said in a video that his father always hoped to let everyone see what he saw, using the power of "seeing" to create and change[^39].
+More than thirty years ago, the Bureau of National Highway began renting helicopters for a young staff member who was originally in charge of procurement, allowing him to take aerial construction photos of national highways; the Director wanted him to focus on what he loved. That passion eventually led him to fly across the skies of Taiwan, capturing footage for a film that earned over NT$200 million at the box office across the country[^1][^2][^10]. Along the way, there were helicopter pilots, assistants who joined him on flights, and Wu Nien-jen, who recorded the narration free of charge[^7]. On the day the satellite launched, Chi Ting-huan—the son who once left notes on his father's desk asking about tuition—said in a video that his father always hoped to make what he saw visible to everyone, using the power of "seeing" to create and change[^39].
 
-Chih-pei-lin often said during his lifetime that aerial photography cannot be accomplished by one person alone[^26]. The journey from seeing to changing is the same. He contributed his own effort by signing petitions for the revocation of mining extensions and providing aerial photographs to environmental groups[^11]. By 2017, Tien Chun-chou had already been fighting Asia Cement for twenty years to "return my land," and four tribal members living near the mining area took the extension dispute all the way to the Supreme Administrative Court[^32][^33]. The power of "seeing" that Chi Ting-huan spoke of must be caught by a group of people like this to truly become change.
+Chih-pei-lin often said during his lifetime that aerial photography cannot be accomplished by one person alone[^26]. The journey from seeing to changing is the same. He contributed his own efforts by signing petitions for the revocation of mining extensions and providing aerial photographs to environmental groups[^11]. By 2017, Tien Chun-chou had already been fighting Asia Cement for twenty years to "return my land," and four tribal members living near the mining area took the extension dispute all the way to the Supreme Administrative Court[^32][^33]. The power of "seeing" that Chi Ting-huan spoke of must be caught by a group of people like this to truly become change.
 
 **Further Reading**:
 
-- [Asia Cement Xincheng Mine Incident](/en/history/asia-cement-xincheng-mine) — How the judgment was written, why mining rights were still considered to continue after the ruling, and the questions the tribe continues to pursue during the 2026 environmental impact assessment supplement.
-- [History of Taiwan's Environmental Movement](/en/nature/taiwan-environmental-movement-history) — Before the release of _Seeing Taiwan_, Taiwan's environmental struggles had already come a long way; this article lays out that long timeline.
+- [Seeing Taiwan](/en/culture/beyond-beauty-taiwan-from-above) — The 2013 documentary itself: its production, box office, the Executive Yuan task force, and its resonance ten years later.
+- [Asia Cement Xincheng Mining Incident](/en/history/asia-cement-xincheng-mine) — How the judgments were written, why mining rights were still considered to persist after the rulings, and the questions tribal members are still asking regarding the 2026 environmental impact assessment.
+- [History of Environmental Movements in Taiwan](/en/nature/taiwan-environmental-movement-history) — Before the release of _Seeing Taiwan_, Taiwan's environmental struggles had already come a long way; this article lays out that long timeline.
 - [Qingshui Cliff](/en/geography/qingshui-cliff) — The coastline Chih-pei-lin scouted in May 2017 to film whales and dolphins; the Taroko mining area he passed on his return journey is nearby.
-- [National Space Center](/en/technology/tasa-taiwan-space-agency) — The project behind the FORMOSAT-8 "Zeppelin" satellite, and how Taiwan has step-by-step developed its own satellites.
+- [National Space Center](/en/technology/tasa-taiwan-space-agency) — The program behind the FORMOSAT-8 "Zeppelin" satellite, and how Taiwan has step-by-step built its own satellites.
 - [Hou Hsiao-hsien](/en/people/hou-hsiao-hsien) — A representative director of the Taiwan New Cinema movement, who agreed to be credited as an executive producer for _Seeing Taiwan_ after watching only six minutes of the rough cut.
 - [Highways](/en/lifestyle/national-highway-system) — From the 1964 "General Mai" Highway to today's national highway network; what Chih-pei-lin filmed at the Bureau of National Highway was the construction of this very road network.
 
