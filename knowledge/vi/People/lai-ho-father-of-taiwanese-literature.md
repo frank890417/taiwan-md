@@ -1,13 +1,13 @@
 ---
-title: 'Lại Hòa: "Mẫu Tổ Chương Hóa" trong bộ áo bản đảo, cùng chiếc cân không bao giờ thỏa hiệp'
-description: 'Người cha của văn học mới Đài Loan, người dùng dao mổ cứu người và dùng ngòi bút phê phán bất công. Trong thời kỳ Nhật trị, ông luôn mặc trang phục bản đảo để đứng về phía tầng lớp nhân dân thấp kém, được người dân Chương Hóa tôn kính gọi là "Mẫu Tổ Chương Hóa". Mỗi dịp đêm giao thừa, ông đều đốt bỏ các hóa đơn nợ của những bệnh nhân nghèo khó. Từ sự kiện nông dân trồng mía Nhị Lâm, ông đã viết nên bài thơ mới đầu tiên mang tên 〈Một chiếc cân〉 để phê phán bạo lực pháp luật thực dân, và 〈Nam quốc ai ca〉 để tưởng niệm sự kiện Vụ án Wushe. Cả cuộc đời ông là chứng nhân cho nửa thế kỷ khổ đau dưới ách thống trị, và các tác phẩm của ông cho đến nay vẫn là biểu tượng văn hóa của Đài Loan trong việc chống lại bạo lực quyền lực.'
+title: 'Lại Hòa: Người mặc áo bản đảo của "Mazu Chương Hoà", và cây cân kiên định không bao giờ thỏa hiệp của ông'
+description: 'Cha đẻ của Văn học Mới Đài Loan, người cứu người bằng dao mổ và phán chế sự bất công bằng bút lông, trong thời kỳ Nhật trị đã lâu năm mặc áo bản đảo đứng về phía người dân cơ sở, được dân chúng Chương Hoà tôn kính như "Mazu Chương Hoà". Mỗi năm đêm Giao thừa, ông đốt hủy các hóa đơn nợ của bệnh nhân nghèo khó; từ sự kiện nông dân mía Nhị Lâm ông viết nên bài thơ mới đầu tiên, 《Một cây cân》 phán chế bạo lực pháp luật thực dân, 《Nam quốc ai ca》 tưởng niệm sự kiện Vô Xã, một đời chứng kiến nửa thế kỷ khổ đau thực dân, tác phẩm của ông cho đến nay vẫn là biểu tượng văn hóa của Đài Loan chống lại bạo lực quyền lực.'
 date: 2026-04-28
 category: 'People'
 tags:
   [
     'Lại Hòa',
     'Văn học Đài Loan',
-    'Chương Hóa',
+    'Chương Hoà',
     'Thời kỳ Nhật trị',
     'Lịch sử y tế',
     'Phong trào xã hội',
@@ -17,104 +17,110 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-28
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/people/lai-ho-public-order-police-law-incident-release.webp'
 imageCredit: '吳慶堂／旭周寫真館（賴和紀念館提供） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%85%A7.jpg'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/賴和.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:3c703a9a3c1bb21e'
+sourceCommitSha: '43bbc8d023'
+sourceContentHash: 'sha256:32068e9af2da13dc'
 sourceBodyHash: 'sha256:12da8a5e75f1d767'
-translatedAt: '2026-11-27T02:33:22.110159+00:00'
+translatedAt: '2026-12-15T21:41:23.904702+00:00'
 ---
 
-> **Tóm tắt trong 30 giây:** Lại Hòa (1894–1943) là bác sĩ kiêm nhà văn có tầm ảnh hưởng nhất thời kỳ Nhật trị. Một tay ông cầm dao mổ cứu giúp dân nghèo, được tôn kính là "Mẫu Thượng vùng Chương Hóa" và "Hòa Tử Tiên"; tay kia ông cầm bút khai phá nền văn học bạch thoại Đài Loan, phê phán sự bất công của chính quyền thực dân. Cuộc đời ông là hình ảnh thu nhỏ cho sự đấu tranh và lòng tự trọng của người dân Đài Loan dưới ách thống trị của Nhật Bản; đặc biệt là nghĩa cử cao đẹp đốt bỏ giấy nợ của bệnh nhân vào mỗi dịp giao thừa, cùng những dòng chữ viết trong ngục tối, cho đến nay vẫn là tấm gương sáng về y đức và tinh thần nhân văn của Đài Loan.
+> **Tóm tắt 30 giây:** Lại Hòa (1894-1943) là nhà văn y bác sĩ có ảnh hưởng nhất thời kỳ Nhật trị. Một tay cầm dao mổ cứu chữa cho dân nghèo, được tôn vinh là「Mazu Tràng Hoa」與「Hòa Tử Tiên」; tay kia cầm bút khai sinh văn học tiếng nói Đài Loan, phê phán sự bất công của thống trị thực dân. Cuộc đời ông là hình thu nhỏ của sự đấu tranh và phẩm giá người Đài Loan dưới sự cai trị của Nhật Bản, đặc biệt là việc hàng năm đêm giao thừa đốt đơn nợ của bệnh nhân nghèo, cũng như những văn bản viết trong tù, đến nay vẫn là khuôn mẫu của đạo đức y khoa và tinh thần nhân văn Đài Loan.
 
-"Thế gian chưa cho phép quyền lực tồn tại, dũng sĩ phải vì nghĩa mà đấu tranh." [^1]
+「Trần gian chưa cho quyền lực tồn tại, dũng sĩ nên vì công lý mà đấu tranh.」[^1]
 
-Ngày 8 tháng 12 năm 1941, ngay trong ngày sự kiện Trân Châu Cảng bùng nổ, một bác sĩ tại thành phố Chương Hóa với bộ ria mép chữ bát, mặc y phục bản đảo (trang phục truyền thống nhẹ nhàng của Đài Loan) đã bị cảnh sát hiến binh Nhật bắt đi mà không có bất kỳ lý do nào. Đây là lần thứ hai ông phải vào tù trong đời. Trong ngục, ông đã dùng những tờ giấy thô sơ để viết nên cuốn _Nhật ký trong ngục_ đầy rẫy những suy tư và sự kìm nén.
+Ngày 8 tháng 12 năm 1941, chính ngày sự kiện Trân Châu Cảng bùng nổ, một bác sĩ tại thị trấn Tràng Hoa, để râu cà phao, mặc áo bản đảo (trang phục truyền thống nhẹ nhàng của người Đài Loan), không vì lý do gì bị cảnh sát quân sự Nhật Bản bắt đi. Đây là lần thứ hai ông nhập tù. Trong ngục, ông dùng những tờ giấy thô ráp viết nhật ký tù ngục《Nhật ký tù ngục》chứa đựng sự ức chế và suy tư.
 
-Vị bác sĩ này tên là Lại Hòa (Lai He), nhưng danh tính được biết đến rộng rãi hơn của ông chính là "Cha đẻ của văn học mới Đài Loan".
+Vị bác sĩ này tên Lại Hòa, nhưng danh tính được biết đến rộng rãi hơn là「Cha đẻ của Văn học mới Đài Loan」.
 
-### "Mẫu Thượng" vùng Chương Hóa trong phòng khám: Sự thức tỉnh của người thầy thuốc từ Gia Nghĩa đến Hạ Môn
+### Trong phòng khám「Mazu Tràng Hoa」: Từ Gia Nghĩa đến Hạ Môn — Sự thức tỉnh của người thầy thuốc
 
-Năm 1914, sau khi tốt nghiệp Trường Y thuộc Phủ Tổng đốc Đài Loan, Lại Hòa bắt đầu thực tập tại Đài Bắc và làm việc tại Bệnh viện Gia Nghĩa thuộc Phủ Tổng đốc (tiền thân của Bệnh viện Gia Nghĩa thuộc Bộ Y tế và Phúc lợi hiện nay) trong giai đoạn 1914–1915. [^2] Năm 1918, ông đi xa đến làm bác sĩ tại Bệnh viện Bác Ái trên đảo Cổ Lãng Tự, Hạ Môn, trực tiếp trải nghiệm luồng tư tưởng của Phong trào Ngũ Tứ và thực tế xã hội Trung Quốc; sau khi trở về Đài Loan vào năm 1919, ông đã mở "Lại Hòa Y quán" tại Chương Hóa. [^3]
+Năm 1914, Lại Hòa tốt nghiệp Trường Y học Phủ thống đốc Đài Loan, trước đó thực tập tại Đài Bắc, và từ 1914 đến 1915 công tác tại Bệnh viện Gia Nghĩa Phủ thống đốc Đài Loan (tiền thân của Bệnh viện Gia Nghĩa Bộ Y tế phúc lợi ngày nay).[^2] Năm 1918, ông đi xa đến Bệnh viện Bác ái Cổ Lang Như Hạ Môn làm y nhân, trực tiếp trải qua tư潮 Phong trào 4/5 và thực tế xã hội Trung Quốc, năm 1919 về Đài Loan mở「Quán y Lại Hòa」tại Tràng Hoa.[^3]
 
-Trong thời đại thực dân với sự phân chia giai cấp nghiêm ngặt, Lại Hòa đã chọn cởi bỏ những bộ Âu phục để mặc y phục bản đảo trong suốt thời gian dài. Đây không chỉ là phong cách ăn mặc, mà còn là một thái độ chính trị: từ chối hệ thống quan liêu thực dân và đứng về phía tầng lớp nhân dân thấp kém. [^4]
+Trong thời kỳ thực dân giai cấp phân hóa rõ rệt, Lại Hòa chọn cởi bỏ vest, lâu dài mặc áo bản đảo, điều này không chỉ là phong cách ăn mặc, mà là một biểu thái chính trị: từ chối thể chế quan僚 thực dân, đứng về phía nhân dân cơ層.[^4]
 
-Người dân địa phương tôn kính gọi ông là "Mẫu Thượng vùng Chương Hóa", "Hòa Tử Tiên" hoặc "Hoa Đà tái thế". Điều cảm động nhất chính là thói quen của ông trước mỗi đêm giao thừa: đốt bỏ hóa đơn viện phí của những bệnh nhân nghèo để họ có thể "ăn Tết không nợ nần". Có bệnh nhân vội vàng đến trả tiền vào đêm giao thừa, ông chỉ cười nói: "Giấy nợ đã đốt rồi, không trả cũng không sao." [^5] Bên cạnh y quán là "Lân Bảo Quán" (nhà cho người ăn xin), nơi ông thường mời các nghệ sĩ hát rong già chơi đàn nguyệt và chép lại các bài dân ca như _Tân Dậu Nhất Ca Thi_ (về cuộc khởi nghĩa của Đới Vạn Sinh), kết hợp chặt chẽ giữa thực hành y tế và bảo tồn văn hóa. [^6]
+Hương dân địa phương tôn xưng ông là「Mazu Tràng Hoa」、「Hòa Tử Tiên」或「Hoa Tuế tái thế」. Động người nhất là thói quen hàng năm đêm giao thừa của ông: đốt một đống hóa đơn y tế của bệnh nhân nghèo, để họ「vui Tết không nợ nần」。Có bệnh nhân đêm giao thừa vội vã đến trả tiền, ông cười nói:「Đơn nợ đã đốt rồi, miễn trả cũng không sao。」[^5] Bên cạnh quán y là「Lính bảo quán」(nhà điều dưỡng khất sĩ), ông thường mời các già làng du ca viên kéo nguyệt cầm, chép lại các ca dao dân gian như〈Tân Dậu nhất ca thi〉(liên quan đến khởi nghĩa Đai Vạn Sinh), gắn kết chặt chẽ thực hành y khoa với bảo tồn văn hóa.[^6]
 
-### Chiếc cân bị gãy: Tiếng thét văn học sau sự kiện Nhị Lâm
+### Cái cân bị gãy: Tiếng gầm văn học sau sự kiện Nhị Lâm
 
-Văn chương của Lại Hòa luôn gắn liền với các sự kiện lịch sử cụ thể. Năm 1925, khi "Sự kiện nông dân trồng mía Nhị Lâm" bùng nổ — cuộc kháng chiến của nông dân chống lại sự bóc lột của công ty đường bị cảnh sát đàn áp — ông đã viết nên bài thơ mới đầu tiên mang tên _Sự hy sinh dưới sự giác ngộ_. [^7] Tác phẩm _Một chiếc cân_ (一桿「稱仔」) công bố vào tháng 2 năm 1926 chính là đại diện cho tinh thần đấu tranh này.
+Văn học của Lại Hòa luôn gắn liền chặt chẽ với các sự kiện lịch sử cụ thể. Năm 1925「Sự kiện mía Nhị Lâm」bùng nổ, nông dân phản kháng sự bóc lột của hội xã đường bị cảnh sát đàn áp, kích thích ông viết bài thơ mới đầu tiên〈Hy sinh dưới sự thức tỉnh〉.[^7] Bài〈Một cái「cân nhỏ」〉xuất bản tháng 2 năm 1926, là đại diện điển hình cho tinh thần chống cự này.
 
-Hình ảnh chiếc cân bị cảnh sát tuần tra bẻ gãy trong câu chuyện tượng trưng cho sự bạo lực của kẻ thực dân khi tùy ý thao túng luật pháp và quyền lực. [^8] Trong lời hậu ký, Lại Hòa có nhắc đến việc tác phẩm này chịu ảnh hưởng sâu sắc từ tác phẩm _Clagny_ của nhà văn Pháp Anatole France, nhưng ông đã chuyển hóa nó thành trải nghiệm bản địa của Đài Loan để thể hiện "sự kháng cự của kẻ yếu". [^9]
+Cái cân nhỏ trong truyện bị tuần tra gãy, tượng trưng cho sự bạo lực của quyền lực thực dân tùy tiện thao túng pháp luật.[^8] Lại Hòa trong hậu ký nhắc đến, tác phẩm này chịu ảnh hưởng sâu sắc từ〈Crainquebille〉của nhà văn Pháp Anatole France (Pháp Lăng Sĩ), nhưng ông đã chuyển hóa nó thành trải nghiệm bản địa Đài Loan, thể hiện「cuộc chống cự của người yếu thế」.[^9]
 
-Ngoài ra, bài trường thi _Nam quốc ai ca_ (Khúc bi ca phương Nam) đăng trên tờ _Đài Loan Tân Dân Báo_ dưới bút danh "An Đô Sinh" vào tháng 4 năm 1931, là một tác phẩm quan trọng nhằm tưởng niệm sự kiện Vũ Xã và tố cáo bạo lực thực dân. [^10]
+Ngoài ra, tháng 4 năm 1931 dưới bút danh「An Du Sinh」đăng trên《Báo Tân Dân Đài Loan》bài thơ dài〈Ai ca Nam quốc〉, là tác phẩm quan trọng 환 điếu sự kiện Vô Xá, tố cáo bạo lực thực dân thời kỳ Nhật trị.[^10]
 
-### 〈Tiến lên〉: Sự tỉnh táo trong bóng tối và nỗi lo về sự chia rẽ tả hữu
+### 〈Tiến về phía trước〉: Sự tỉnh táo trong bóng tối và lo ngại về sự phân chia tả hữu
 
-Năm 1927, Hiệp hội Văn hóa Đài Loan đối mặt với sự chia rẽ nghiêm trọng giữa phe tả và phe hữu. Với tư cách là lý sự của Hiệp hội, Lại Hòa vô cùng lo lắng trước sự tiêu hao nội bộ của phong trào. Trong bài tản văn _Tiến lên_, ông đã dùng bút pháp ngụ ngôn để viết:
+Năm 1927, Hội Văn hóa Đài Loan đối mặt với sự phân chia tả hữu nghiêm trọng. Làm lý事 của Hội, Lại Hòa cảm thấy lo lắng sâu sắc về sự tiêu hao nội bộ. Trong bài tùy bút〈Tiến về phía trước〉, ông dùng bút pháp ẩn dụ viết:
 
-"Trong bóng tối này, thậm chí không có khả năng nào là không tiến về phía trước. Chúng ta không biết lòng dũng cảm từ đâu đến, mà có thể khiến chúng ta tiến về con đường chưa biết kia mà không chút sợ hãi." [^11]
+「Trong bóng tối này, vẫn còn khả năng tiến về phía trước. Chúng ta không biết can đảm từ đâu mà đến, khiến chúng ta không hề e ngại, tiến về phía con đường chưa biết kia.」[^11]
 
-Kết thúc câu chuyện là cảnh hai người chia tay nhau, tượng trưng cho sự bất đồng trong lộ trình đấu tranh của giới trí thức. Ông kêu gọi sự đoàn kết để tránh việc tiêu hao sức mạnh hữu hạn vào những mâu thuẫn nội bộ. [^12] Sự quan tâm này cũng thể hiện qua việc ông nâng đỡ các nhà văn hậu bối như Dương Khuê (Yang Kui), Vương Thi Lang (Wang Shi-lang), Lữ Hách Nhược (Lu He-ruo), Ngô Trác Lưu (Wu Zhuo-liu), Diệp Thạch Thao (Yeh Shih-tao)... [^13]
+Cái kết truyện hai người chia tay nhau, tượng trưng cho sự phân歧 của trí thức trên con đường chống cự. Ông kêu gọi đoàn kết, tránh lãng phí sức lực hữu hạn trong nội đấu.[^12] Lo ngại này cũng thể hiện qua việc ông nâng đỡ các nhà văn hậu bối, Dương Quý, Vương Thi Lang, Lữ Hách Nhược, Ngô Trọc Lưu, Diệp Thạch Thao... đều từng nhận sự hướng dẫn và chăm sóc của ông.[^13]
 
-### Ngôn ngữ và bản sắc: Khâu vá tiếng Đài Loan giữa những đứt gãy
+### Ngôn ngữ và nhận diện bản sắc: Khâu vá tiếng Đài trong những đứt gãy
 
-Được đào tạo theo nền Hán học truyền thống, nhưng dưới sự huấn luyện y khoa hiện đại và bối cảnh thực dân, Lại Hòa luôn tìm tòi giữa "văn viết tiếng Đài" và văn bạch thoại Trung Quốc. Khi sáng tác, ông thường tư duy bằng Hán văn, viết bằng tiếng Bắc Kinh, sau đó cố ý lồng ghép các từ vựng tiếng Mân Nam (tiếng Đài) như "称仔" (chiếc cân), "贌" (cửa hàng), "刻虧" (lỗ vốn)... nhằm nỗ lực tiếp cận ngôn ngữ đời thường và trải nghiệm sống của người dân Đài Loan. [^14]
+Đã nhận giáo dục Hán học truyền thống, trong bối cảnh đào tạo y học phương Tây hiện đại và ngữ cảnh thực dân, Lại Hòa luôn khám phá giữa「Văn chương tiếng nói Đài Loan」và「Văn ngôn bạch thoại Trung Quốc」。Khi sáng tác, ông thường tư duy bằng Hán văn, viết thành Bắc Kinh thoại, sau đó cố ý dung nhập các từ vựng Nam Min (tiếng Đài) như「cheng-á (cân nhỏ)、bān (rẻ/tệ)、khiak-khui (bóc lột)」..., tìm cách xấp xỉ nhất với ngôn ngữ đời thường và trải nghiệm sống của đồng bào Đài Loan.[^14]
 
-| Tác phẩm quan trọng                | Ngày công bố | Chủ đề cốt lõi và liên hệ lịch sử                                                  |
-| :--------------------------------- | :----------- | :--------------------------------------------------------------------------------- |
-| 〈Đấu náo nhiệt〉                  | 01/1926      | Phê phán hủ tục phong kiến và sự lãng phí, mô tả thực trạng đời sống tầng lớp dưới |
-| 〈Một chiếc cân〉                  | 02/1926      | Phê phán bạo lực pháp luật, hưởng ứng sau sự kiện nông dân Nhị Lâm                 |
-| 〈Ngài Rắn〉                       | 01/1930      | Xung đột giữa y học hiện đại và tín ngưỡng dân gian, phê phán xã hội               |
-| 〈Nam quốc ai ca〉                 | 04/1931      | Tưởng niệm sự kiện Vũ Xã, bài trường thi phản kháng quan trọng thời Nhật trị       |
-| 〈Câu chuyện về người thiện kiện〉 | 12/1934      | Châm biếm hệ thống pháp luật thực dân bóc lột nhân dân                             |
+| Tác phẩm quan trọng                    | Ngày xuất bản | Chủ đề cốt lõi và liên quan lịch sử                                                     |
+| -------------------------------------- | ------------- | --------------------------------------------------------------------------------------- |
+| 〈Đấu náo nhiệt〉                      | 1926.01       | Phê phán tục lệ phong kiến và sự lãng phí, miêu tả diện mạo thực tại đời sống tầng dưới |
+| 〈Một cái「cân nhỏ」〉                 | 1926.02       | Phê phán bạo lực pháp luật, hồi ứng sau sự kiện mía Nhị Lâm                             |
+| 〈Ông Trùm Rắn〉                       | 1930.01       | Xung đột giữa y học hiện đại và tín ngưỡng dân gian, phê phán xã hội                    |
+| 〈Ai ca Nam quốc〉                     | 1931.04       | 환 điếu sự kiện Vô Xá, bài thơ dài phản kháng quan trọng thời kỳ Nhật trị               |
+| 〈Câu chuyện của người hay kiện tụng〉 | 1934.12       | Châm biếm thể chế pháp luật thực dân bóc lột nhân dân                                   |
 
-### Dư âm của dũng sĩ: Biểu tượng văn học được thờ tại Đền Trung Liệt
+### Dư âm của dũng sĩ: Được thờ phụng tại Trung liệt tự — Biểu tượng văn học
 
-Ngày 31 tháng 1 năm 1943, Lại Hòa qua đời vì bệnh tim ở tuổi 49 (tuổi mụ là 50). Ông sinh vào năm 1894 — năm Đài Loan bị nhượng cho Nhật Bản, và mất hai năm trước khi Nhật Bản thất bại — cả cuộc đời ông là chứng nhân trọn vẹn cho nửa thế kỷ khổ đau dưới ách thực dân. Trong di chúc, ông khiêm tốn nói rằng các tác phẩm của mình "chẳng có giá trị gì, đốt đi cũng không sao". [^15]
+Ngày 31 tháng 1 năm 1943, Lại Hòa qua đời vì bệnh tim, hưởng thọ 49 tuổi (tuổi hư 50). Ông sinh năm 1894 — năm Đài Loan bị nhường cho Nhật Bản, mất hai năm trước khi Nhật Bản đầu hàng, trọn đời chứng kiến nửa thế kỷ khổ đau thực dân. Di chúc ông khiêm tốn gọi tác phẩm của mình「không có giá trị gì, đốt đi cũng không sao」.[^15]
 
-Sau chiến tranh, năm 1951, Lại Hòa được đưa vào thờ tại Đền Trung Liệt; đến năm 1958, ông bị đưa ra khỏi đền vì các yếu tố chính trị, và sau khi được minh oan vào năm 1984, ông đã được tôn thờ trở lại. [^16] Ngày nay, "Tường thơ Lại Hòa" (được ghép từ hàng trăm tấm thép) dưới chân núi Bát Quái, Chương Hóa có khắc các tác phẩm của ông; hoạt động "Ngày Lại Hòa" hàng năm vẫn tiếp nối tinh thần của ông. [^17]
+Sau chiến tranh, năm 1951 Lại Hòa được nhập祀 Trung liệt tự, năm 1958 bị di chuyển ra vì yếu tố chính trị, năm 1984 bình phản sau lại được thờ phụng trở lại.[^16] Ngày nay dưới chân núi Bát Quái Tràng Hoa,「Tường thơ Lại Hòa」(gồm trăm tấm thép) khắc ghi tác phẩm của ông, hàng năm「Ngày Lại Hòa」vẫn có hoạt động kế thừa tinh thần ông.[^17]
 
-📝 **Ghi chú của giám tuyển**: Câu chuyện về Lại Hòa dạy chúng ta rằng, sự kháng cự mạnh mẽ nhất không phải là vũ khí, mà là lòng trắc ẩn đối với con người và khát vọng công lý không bao giờ tắt. Những dòng chữ và hình ảnh y phục bản đảo của ông đã trở thành DNA của văn học Đài Loan, giúp hậu thế vẫn giữ được lòng dũng cảm để tiến về phía trước ngay cả trong bóng tối.
+📝 **Ghi chú người biên soạn**: Câu chuyện của Lại Hòa nói cho chúng ta biết, hình thức chống cự mạnh mẽ nhất không phải là vũ khí, mà là lòng trắc ẩn đối với con người và khao khát công lý không bao giờ tắt. Văn chương của ông và hình ảnh áo bản đảo, đã trở thành DNA của văn học Đài Loan, để người sau trong bóng tối vẫn giữ can đảm tiến về phía trước.
+
+### Đọc thêm
+
+- [Văn học mới Đài Loan](/culture/台灣新文學運動) — Cuộc vận động Lại Hòa tham gia:《Thanh niên Đài Loan》、tranh luận Trương Ngã Quân、tranh luận tiếng nói Đài Loan đến khi bỏ chuyên mục Hán văn
+- [Văn học thời kỳ Nhật trị](/vi/art/taiwanese-literature-during-japanese-rule) — Toàn cảnh văn học Đài Loan năm 1895–1945
+- [Tưởng Vệ Thủy](/vi/people/chiang-wei-shui) — Nhà y khoa và vận động gia xã hội cùng thời, nhân vật cốt lõi khác của Hội Văn hóa
 
 ### Tài liệu tham khảo
 
-[^1]: [Lại Hòa 〈Ngô nhân〉 (Trang tác giả trên WikiSource)](https://zh.wikisource.org/zh-hant/Author:%E8%B3%B4%E5%92%8C) — Thất ngôn luật thi, câu "Thế gian chưa cho phép quyền lực tồn tại, dũng sĩ phải vì nghĩa mà đấu tranh" xuất phát từ đây. Năm xuất bản gốc và báo chí đăng tải cần được kiểm chứng: WikiSource chỉ liệt kê trong khoảng 1918–1943 mà không ghi ngày cụ thể; chú thích này trước đó viết "Tạp chí Dân báo Đài Loan 1925" nhưng liên kết đó không hỗ trợ năm ấy, đã loại bỏ vào 24/10/2026 (issue #1897). Để xác định năm chính xác, vui lòng tra cứu _Lại Hòa Toàn Tập_ hoặc Quỹ Văn hóa Giáo dục Lại Hòa.
+[^1]: [Lại Hòa: «Người chúng ta» (Trang tác giả Wikisource)](https://zh.wikisource.org/zh-hant/Author:%E8%B3%B4%E5%92%8C) — Thơ luật bảy chữ, câu «Thế gian vị hứa quyền tồn tại, dũng sĩ đẳng vi nghĩa đấu tranh» xuất tự thủ này. Nơi đăng báo gốc và năm phát biểu còn待考: Wikisource chỉ liệt kê nó trong khoảng 1918–1943, không ghi ngày, chú thích này trước viết «《Báo Dân báo Đài Loan》1925» nhưng liên kết đó không hỗ trợ năm đó, ngày 24-10-2026 đã gỡ bỏ (issue #1897). Muốn xác định năm xin tra «Toàn tập Lại Hòa» hoặc Quỹ Văn hóa Giáo dục Lại Hòa.
 
-[^8]: [Diệp Thạch Thao 《Lịch sử văn học Đài Loan》 (Nhà xuất bản Tiền Vệ, 1987)](https://search.worldcat.org/title/16894890) — Công trình nghiên cứu hệ thống đầu tiên về lịch sử văn học Đài Loan, mô tả 〈Một chiếc cân〉 là tác phẩm đại diện phê phán bạo lực pháp luật thực dân.
+[^8]: [Diệp Thạch Thao: «Sơ cương sử học Văn học Đài Loan» (Nhà xuất bản Tiền phong, 1987)](https://search.worldcat.org/title/16894890) — Tác phẩm hệ thống hóa đầu tiên về sử học văn học Đài Loan, mô tả «Một cây cân» là tác phẩm đại diện phê phán bạo lực pháp luật thực dân.
 
-[^9]: [Hậu ký tác phẩm 〈Một chiếc cân〉 của Lại Hòa, 1926](https://zh.wikisource.org/zh-hant/%E4%B8%80%E6%A1%BF%E2%80%9C%E7%A8%B1%E4%BB%94%E2%80%9D) — Lại Hòa tự thuật về sự ảnh hưởng của tác phẩm _Clagny_ (Anatole France) đối với tác phẩm này.
+[^9]: [Lại Hòa: Hậu ký cho «Một cây cân», 1926](https://zh.wikisource.org/zh-hant/%E4%B8%80%E6%A1%BF%E2%80%9C%E7%A8%B1%E4%BB%94%E2%80%9D) — Lại Hòa tự thuật tác phẩm «Khắc La Cát Bỉ» của Pháp Lăng Sĩ đã truyền cảm hứng cho tác phẩm này.
 
-[^17]: [Cục Văn hóa huyện Chương Hóa: Đường mòn văn học núi Bát Quái và Tường thơ Lại Hòa](https://www.bocach.gov.tw/) — Hàng trăm tấm thép khắc tác phẩm của Lại Hòa, "Ngày Lại Hòa" hàng năm tiếp nối tinh thần ông.
+[^17]: [Sở Văn hóa huyện Tràng Hoa: Con đường văn học Bát Quái Sơn và tường thơ Lại Hòa](https://www.bocach.gov.tw/) — Trăm tấm thép khắc tác phẩm Lại Hòa, hàng năm «Ngày Lại Hòa» tiếp nối tinh thần của ông.
 
-[^11]: [Tản văn 〈Tiến lên〉 của Lại Hòa, 《Đài Loan Dân báo》 1928](https://zh.wikisource.org/zh-hant/Author:%E8%B3%B4%E5%92%8C) — Dùng bút pháp ngụ ngôn viết về nỗi lo chia rẽ trong Hiệp hội Văn hóa, kêu gọi đoàn kết tránh tiêu hao sức mạnh.
+[^11]: [Lại Hòa: Tản văn «Tiến về phía trước», «Báo Taiwan Minbao» 1928](https://zh.wikisource.org/zh-hant/Author:%E8%B3%B4%E5%92%8C) — Dùng bút pháp ẩn dụ viết về lo ngại chia rẽ Hội Văn hóa, kêu gọi đoàn kết tránh hao hụt sức lực nội bộ.
 
-[^15]: [Lâm Thụy Minh 《Lại Hòa và Phong trào văn học mới Đài Loan》 (Nhà xuất bản Tiền Vệ)](https://search.worldcat.org/title/35884019) — Tác phẩm nghiên cứu kinh điển về Lại Hòa, bao gồm lời khiêm tốn trong di chúc "chẳng có giá trị gì, đốt đi cũng không sao".
+[^15]: [Lâm Thụy Minh: «Lại Hòa và phong trào Văn học mới Đài Loan» (Nhà xuất bản Tiền phong)](https://search.worldcat.org/title/35884019) — Tác phẩm kinh điển nghiên cứu Lại Hòa, chứa di chúc khiêm tốn «Không có giá trị gì, đốt đi cũng không sao».
 
-[^12]: [Soka Gakkai Đài Loan 〈Lại Hòa: Nhà nhân đạo hành động〉](https://www.twsgi.org.tw/index-author.php?author_id=129) — Chuyên mục phê bình văn học Lại Hòa: Xem chi tiết nội dung trong liên kết gốc.
+[^12]: [Hội Soka Gakkai Đài Loan: «Lại Hòa: Nhà nhân đạo hành động»](https://www.twsgi.org.tw/index-author.php?author_id=129) — Chuyên mục phê bình văn học Lại Hòa: xem chi tiết trong nội dung liên kết gốc.
 
-[^2]: [Lại Hòa — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%B3%B4%E5%92%8C) — Thông tin cơ bản về cuộc đời 1894-1943 + tốt nghiệp trường y + thực tập tại Bệnh viện Gia Nghĩa...
+[^2]: [Lại Hòa — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%B3%B4%E5%92%8C) — Tiểu sử 1894-1943 + tốt nghiệp trường Y + thực tập tại Bệnh viện Chiayi và các dữ liệu cơ bản khác.
 
-[^3]: [Ký ức Đài Loan — Thư viện Quốc gia](https://tm.ncl.edu.tw/) — + [Bộ sưu tập Lại Hòa tại Open Museum](https://openmuseum.tw/muse/digi_object/c1553216db10682602d4f7eb307f6917) — Hồ sơ làm việc tại Bệnh viện Bác Ái, Cổ Lãng Tự, Hạ Môn năm 1918.
+[^3]: [Ký ức Đài Loan — Thư viện Quốc gia](https://tm.ncl.edu.tw/) — + [Open Museum Bộ sưu tập Lại Hòa](https://openmuseum.tw/muse/digi_object/c1553216db10682602d4f7eb307f6917) — Hồ sơ làm việc năm 1918 tại Bệnh viện Bác ái Cổ Lang Nhựt, Hạ Môn.
 
-[^4]: [Trang web chính thức của Quỹ Văn hóa Giáo dục Lại Hòa](https://www.laiho.org.tw/) — Ghi chép về thái độ chính trị qua phong cách mặc y phục bản đảo.
+[^4]: [Trang web chính thức Quỹ Văn hóa Giáo dục Lại Hòa](https://www.laiho.org.tw/) — Bản ghi chép về biểu thái chính trị qua phong cách mặc áo bản đảo.
 
-[^5]: [Quỹ Văn hóa Giáo dục Lại Hòa: Lời kể về thói quen đốt hóa đơn](https://www.laiho.org.tw/) — "Mẫu Thượng vùng Chương Hóa", "Hòa Tử Tiên" đốt giấy nợ của bệnh nhân nghèo vào mỗi đêm giao thừa.
+[^5]: [Quỹ Văn hóa Giáo dục Lại Hòa: Thuyết truyền miệng về thói quen đốt đơn nợ](https://www.laiho.org.tw/) — «Mazu Tràng Hoa» và «Hòa Tử Tiên» hàng năm đêm giao thừa đốt đơn nợ của bệnh nhân nghèo khó.
 
-[^6]: [Quỹ Văn hóa Giáo dục Lại Hòa: Lân Bảo Quán và sự quan tâm xã hội](https://www.laiho.org.tw/) — "Lân Bảo Quán" cạnh y quán, nơi mời các nghệ sĩ hát rong già chép lại dân ca như 〈Tân Dậu Nhất Ca Thi〉.
+[^6]: [Quỹ Văn hóa Giáo dục Lại Hòa: Hội bảo láng giềng và quan tâm xã hội](https://www.laiho.org.tw/) — Bên cạnh y quán «Lính bảo quán» mời lão du ca sĩ chép lại dân ca như «Tân Dậu nhất ca thi».
 
-[^7]: [Bảo tàng Văn học Số Ngành Đường Đài Loan: Sự kiện Nhị Lâm và 〈Sự hy sinh dưới sự giác ngộ〉](https://jiayichinese.pixnet.net/blog/posts/8041877028) — Sự kiện nông dân trồng mía Nhị Lâm năm 1925 đã khơi nguồn cho bài thơ mới đầu tiên của Lại Hòa.
+[^7]: [Quán Văn học số Công nghiệp Đường Đài Loan: Sự kiện Erlin và «Hy sinh dưới sự thức tỉnh»](https://jiayichinese.pixnet.net/blog/posts/8041877028) — Sự kiện nông dân mía Erlin năm 1925 đã khơi gợi bài thơ mới đầu tiên của Lại Hòa.
 
-[^10]: [〈Nam quốc ai ca〉 — WikiSource](https://zh.wikisource.org/zh-hant/%E5%8D%97%E5%9C%8B%E5%93%80%E6%AD%8C) — Xuất bản ngày 25/04 hoặc 02/05/1931 trên tờ 《Đài Loan Tân Dân Báo》, bài trường thi tưởng niệm sự kiện Vũ Xã.
+[^10]: [«Ai ca Nam quốc» — Wikisource](https://zh.wikisource.org/zh-hant/%E5%8D%97%E5%9C%8B%E5%93%80%E6%AD%8C) — Ngày 25-04-1931 và 02-05-1931 đăng trên «Báo Tân Dân báo Đài Loan», bài thơ dài tưởng niệm sự kiện Vô Xã.
 
-[^13]: [Diệp Thạch Thao 《Lịch sử văn học Đài Loan》 — Ghi chép về việc nâng đỡ hậu bối](https://search.worldcat.org/title/16894890) — Ghi chép về việc Lại Hòa hỗ trợ các nhà văn hậu bối như Dương Khuê / Vương Thi Lang / Lữ Hách Nhược / Ngô Trác Lưu / Diệp Thạch Thao...
+[^13]: [Diệp Thạch Thao: «Sơ cương sử học Văn học Đài Loan» — Ghi chép về việc nâng đỡ hậu bối](https://search.worldcat.org/title/16894890) — Bản ghi chép Lại Hòa nâng đỡ các nhà văn hậu bối như Dương Khuê / Vương Thi Lang / Lữ Hách Nhược / Ngô Trọc Lưu / Diệp Thạch Thao.
 
-[^14]: [Nghiên cứu vận dụng ngôn ngữ trong Lại Hòa Toàn Tập — Biên soạn bởi Lâm Thụy Minh và cộng sự](https://www.laiho.org.tw/) — Sự khám phá "văn viết tiếng Đài" thông qua sự kết hợp ba tầng: Hán văn + tiếng Bắc Kinh + tiếng Mân Nam.
+[^14]: [Nghiên cứu vận dụng ngôn ngữ trong Toàn tập Lại Hòa — Biên soạn bởi Lâm Thụy Minh và cộng sự](https://www.laiho.org.tw/) — Khám phá "Đài Loan thoại văn" dung hợp ba tầng: Hán văn, Phổ thông thoại và Mân Nam ngữ
 
-[^16]: [Đền Trung Liệt (Đài Loan) — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%BF%A0%E7%83%88%E7%A5%A0_%28%E8%87%BA%E7%81%A3%29) — Hồ sơ Lại Hòa được thờ năm 1951 / bị đưa ra khỏi đền vì chính trị năm 1958 / được minh oan và thờ lại năm 1984.
+[^16]: [Trung Liệt Tự (Đài Loan) — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%BF%A0%E7%83%88%E7%A5%A0_%28%E8%87%BA%E7%81%A3%29) — Lại Hòa: 1951 được phong thờ tại Trung Liệt Tự / 1958 bị đưa ra vì lý do chính trị / 1984 được bình phản và phong thờ lại

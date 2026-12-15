@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T07:00:26+08:00",
-    "zhCommitHead": "ac0196e640",
+    "lastUpdated": "2026-12-16T07:17:55+08:00",
+    "zhCommitHead": "d21de43c12",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -28,16 +28,16 @@
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1281,
+        "fresh": 1282,
         "stale": 4,
         "metadata_stale": 10,
-        "missing": 16,
+        "missing": 15,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1283,
-        "stale": 7,
+        "fresh": 1284,
+        "stale": 6,
         "metadata_stale": 7,
         "missing": 14,
         "orphan": 0
@@ -76,9 +76,9 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1286,
+        "fresh": 1287,
         "stale": 4,
-        "metadata_stale": 6,
+        "metadata_stale": 5,
         "missing": 15,
         "orphan": 0
       },
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1228,
-        "stale": 30,
+        "fresh": 1229,
+        "stale": 29,
         "metadata_stale": 37,
         "missing": 16,
         "orphan": 0
@@ -42730,20 +42730,18 @@
         "ko": {
           "path": "ko/Art/taiwanese-literature-during-japanese-rule.md",
           "translatedFrom": "Art/日治時期文學.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:ddd002a147d6d0f3",
-          "sourceBodyHash": "sha256:e76df226350c4a5f",
-          "translatedAt": "2026-05-24T05:06:32+08:00",
+          "sourceCommitSha": "3514d2e772",
+          "sourceContentHash": "sha256:8550a0e96ec63328",
+          "sourceBodyHash": "sha256:cdac52d716f6cddc",
+          "translatedAt": "2026-12-15T23:11:38.523573+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 20196,
+          "bytes": 20862,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Art/taiwanese-literature-during-japanese-rule.md",
@@ -71190,8 +71188,8 @@
           "sourceContentHash": "sha256:2e5c2038e2e3158f",
           "sourceBodyHash": "sha256:c0635438c8b90856",
           "translatedAt": "2026-12-16T02:45:48+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "255279ec",
+          "translationLastModified": "2026-12-16T07:00:26+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 34093,
@@ -114868,8 +114866,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-16T02:45:48+08:00",
-          "translationLastCommit": "c4f8be22",
-          "translationLastModified": "2026-12-13T18:12:40+08:00",
+          "translationLastCommit": "255279ec",
+          "translationLastModified": "2026-12-16T07:00:26+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 21727,
@@ -124716,7 +124714,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/koo-hsien-jung.md",
+          "translatedFrom": "People/辜顯榮.md",
+          "sourceCommitSha": "c7dac7659b",
+          "sourceContentHash": "sha256:363a4dd243927425",
+          "sourceBodyHash": "sha256:df8d244ccd5525f8",
+          "translatedAt": "2026-12-16T02:45:50+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 29441,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/koo-hsien-jung.md",
@@ -141697,8 +141708,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-16T02:45:48+08:00",
-          "translationLastCommit": "e185e353",
-          "translationLastModified": "2026-12-13T19:58:00+08:00",
+          "translationLastCommit": "255279ec",
+          "translationLastModified": "2026-12-16T07:00:26+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 13465,
@@ -212310,20 +212321,18 @@
         "pt": {
           "path": "pt/History/sinckan-manuscripts.md",
           "translatedFrom": "History/新港文書.md",
-          "sourceCommitSha": "a78bf6d6ac",
-          "sourceContentHash": "sha256:ec357434d2ab4833",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:cdbc8bf555cf5534",
           "sourceBodyHash": "sha256:9729ff78cf054225",
-          "translatedAt": "2026-12-13T09:10:16+08:00",
+          "translatedAt": "2026-12-16T02:46:08+08:00",
           "translationLastCommit": "574e7d1f",
           "translationLastModified": "2026-12-13T19:34:25+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 24726,
+          "bytes": 24530,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/History/sinckan-manuscripts.md",
@@ -235316,20 +235325,18 @@
         "de": {
           "path": "de/Geography/keelung-city.md",
           "translatedFrom": "Geography/基隆市.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:2fb0e2b29a78f122",
-          "sourceBodyHash": "sha256:5db325d228abad28",
-          "translatedAt": "2026-09-23T03:34:00.183397+00:00",
+          "sourceCommitSha": "9d0bd348b8",
+          "sourceContentHash": "sha256:51577588233ecb21",
+          "sourceBodyHash": "sha256:d48fec0417033fe0",
+          "translatedAt": "2026-12-15T23:00:54.451697+00:00",
           "translationLastCommit": "9f9c94ca",
           "translationLastModified": "2026-12-14T15:04:13+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 46135,
+          "bytes": 50348,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+5 -7"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
