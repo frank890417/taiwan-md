@@ -23,6 +23,10 @@ lastVerified: 2026-12-13
 lastHumanReview: false
 curation: incubating
 translatedFrom: 'Culture/臺灣認同.md'
+sourceCommitSha: 'd8a9188620'
+sourceContentHash: 'sha256:037bcb95b5f3afea'
+sourceBodyHash: 'sha256:60c80b98cc2e9145'
+translatedAt: '2026-12-15T02:19:47+00:00'
 image: '/article-images/culture/taiwan-identity-sunflower-2014.webp'
 imageCredit: 'Artemas Liu / Wikimedia Commons'
 imageLicense: 'CC BY 2.0'
