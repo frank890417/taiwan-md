@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: '8be271e4eb'
-sourceContentHash: 'sha256:2be6a02448305e7a'
-sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-12-05T09:52:05.261819+00:00'
+sourceCommitSha: 'b5cb5e54b8'
+sourceContentHash: 'sha256:e6cbdffe24ae0904'
+sourceBodyHash: 'sha256:c187ece7217d6f0a'
+translatedAt: '2026-12-15T01:01:21.346665+00:00'
 ---
 
 # Bangka : le lieu le plus animé du Taipei sous les Qing est aujourd'hui le district dont l'âge moyen est le plus élevé à Taipei
@@ -215,33 +215,32 @@ Les sans-abri, les fidèles du temple, les personnes âgées qui jouent aux éch
 
 ## À six heures du matin, il prie de 1738 à 2026
 
-Revenons au temple Longshan à six heures du matin.
+Reprenons à six heures du matin au temple Longshan de Bangka.
 
-La personne âgée du premier bâton d'encens entre dans le hall Sanchuan, franchit le seuil et prie d'abord Guanyin Bodhisattva. Guanyin Bodhisattva est la même divinité dont la branche spirituelle est venue en 1738 du temple Longshan d'Anhai, à Jinjiang. Le 31 mai 1945, le bombardement américain détruisit tout le hall principal, mais « **la statue principale de Guanyin Bodhisattva, divinité principale du temple, ne fut pas endommagée** » : la même statue. En 1985, le ministère de l'Intérieur le classa monument historique de catégorie II ; en 2018, le ministère de la Culture le reclassa monument national. Le temple a changé encore et encore de plans de restauration, mais la statue au centre n'a pas été remplacée.
+La première personne âgée venue offrir l'_encens_ entre dans le _hall Sanchuan_, enjambe le seuil et salue d'abord Guanyin Bodhisattva. Guanyin Bodhisattva est la même statue qui a été transférée par _division d'esprit_ (分靈) depuis le temple Longshan d'Anhai à Jinjiang en 1738. Le 31 mai 1945, les bombardements américains ont détruit le hall principal, mais « la statue principale de Guanyin Bodhisattva, divinité principale, est restée intacte » — la même statue. En 1985, le ministère de l'Intérieur l'a classé monument historique de deuxième niveau ; en 2018, le ministère de la Culture l'a élevé au rang de monument national. Le temple a changé plusieurs fois de plan de restauration, mais la statue centrale n'a jamais été remplacée.
 
-Après avoir prié, la personne âgée sort, contourne la cascade Jingxin et marche jusqu'à Guangzhou Street, à l'extérieur du parvis. Quelques heures plus tard, les touristes venus du monde entier afflueront ; Liang Xi Hao, à côté, sortira sa première marmite de soupe épaisse au calmar ; les arcades en briques rouges de Bopiliao serviront de décor de cinéma et de fond pour photos de mariage.
+Après avoir prié, la personne âgée sort, contourne la _cascade Jingxin_ et arrive sur la rue Guangzhou devant le parvis du temple. Dans quelques heures, des touristes du monde entier afflueront. À côté, Liangxihao sortira sa première marmite de soupe de calmar de la journée, et les arcades en briques rouges de Bopiliao serviront de décor pour des tournages et des photos de mariage. Mais à six heures du matin, on n'en est pas encore là.
 
-Mais à six heures du matin, on n'en est pas encore là.
+Il y a 288 ans, au cinquième mois lunaire de 1738, le jour où le premier groupe d'immigrants des « trois comtés » (三邑) acheva la construction du temple, quelqu'un offrait déjà de l'encens à cet emplacement[^4]. En 1853, le jour où les gens de Tong'an quittèrent cette rue en portant le _dieu de la ville de Xiacheng_ (霞海城隍), ils ne s'imaginaient pas qu'ils construiraient un nouveau temple à trois kilomètres de là, à Dadaocheng, et encore moins que Taipei se diviserait en deux villes plus de cent ans plus tard — l'une étant Wanhua qu'ils laissaient derrière eux, l'autre Dadaocheng où ils s'établirent[^15]. En 1884, pendant la guerre franco-chinoise, ce temple devint le quartier général des troupes volontaires, et « reçut la plaque _Cihui Yuanyin_ (慈暉遠蔭) offerte par l'empereur Guangxu »[^4]. En 1945, cette Guanyin assise en méditation sur son trône de lotus au milieu des décombres. En 1990, le nom « district de Wanhua » remplaça officiellement ceux de « district de Longshan » et « district de Shuangyuan ». En 2010, le film de Doze Niu. Fin 2025, le chiffre de 26,43 % de la population âgée de 65 ans et plus.
 
-Il y a 288 ans, au cinquième mois lunaire de 1738, le jour où le premier groupe de gens des trois districts acheva de construire le temple, quelqu'un brûla aussi de l'encens à cet endroit[^4]. Le jour de 1853 où les gens de Tong'an quittèrent cette rue en portant le Chenghuang de Xiahai, ils n'imaginaient pas, en partant, qu'ils construiraient un nouveau temple trois kilomètres plus loin, à Dadaocheng ; ils imaginaient encore moins qu'un siècle plus tard, Taipei se diviserait en deux villes : l'une, Wanhua, qu'ils avaient laissée derrière eux ; l'autre, Dadaocheng, où ils avaient pris pied[^15]. En 1884, pendant la guerre franco-chinoise, ce temple devint le poste de commandement des volontaires, et « **reçut de l'empereur Guangxu une plaque portant les mots "Cihui yuanyin"** »[^4]. En 1945, Guanyin resta assise sur son trône de lotus au milieu des gravats. En 1990, le nom « district de Wanhua » remplaça officiellement les districts de Longshan et de Shuangyuan. En 2010 vint le film de Doze Niu. Fin 2025, le chiffre de 26,43 % de personnes de 65 ans et plus.
+Tous ces événements se sont produits au même endroit. La position de 1738 est encore celle de 2026.
 
-Toutes ces choses se sont produites au même endroit. La position de 1738 est encore celle de 2026.
-
-Aux yeux des autres, Wanhua est un marché de nuit touristique, une zone grise après l'abolition de la prostitution réglementée, un film de 2010. Mais le Bangka vécu par les gens de Bangka est un quartier plus vieux que la ville : il précède la préfecture de Taipei, précède la ville de Taipei, précède la République de Chine. Aujourd'hui âgé de 288 ans, son premier bâton d'encens brûle encore.
+Aux yeux des autres, Wanhua c'est le marché de nuit touristique, une zone grise post-abolition de la prostitution, un film de 2010. Mais le Bangka (艋舺) que vivent les gens de Bangka est un quartier plus vieux que la ville elle-même — il précède la préfecture de Taipei, la ville de Taipei, la République de Chine, et aujourd'hui, à 288 ans, le premier bâton d'encens brûle encore.
 
 ---
 
 **Lectures complémentaires** :
 
-- [Taipei](/fr/geography/taipei-city) — Panorama du bassin entier en trois dates : le temple Longshan en 1738, Dadaocheng en 1885, Xinyi 101 en 2004
-- [Culture des vieilles rues et des quartiers commerçants de Taïwan](/fr/culture/taiwan-historic-streets-and-commercial-districts) — Des ports des Qing au baroque japonais, carte historique de plus de 10 vieilles rues de Taïwan
-- [Religions et culture des temples à Taïwan](/fr/culture/taiwan-religion-and-temple-culture) — 15 000 temples dans toute l'île, structure religieuse où Wangye, Mazu, bouddhisme et taoïsme partagent le même toit
-- [Période Qing](/fr/history/qing-dynasty-rule) — Société taïwanaise, affrontements armés de classification et réseaux migratoires de 1683 à 1895
-- [Guerre franco-chinoise](/fr/history/sino-french-war-in-taiwan) — Offensive française dans le nord de Taïwan en 1884-1885, mobilisation des volontaires du temple Longshan de Bangka, grande victoire de Tamsui
-- [Dadaocheng](/fr/geography/dadaocheng) — Le quartier marchand ouvert par les gens de Tong'an vaincus lors du Dingxiajiaopin de 1853 et partis de Bajiazhuang à Bangka ; une autre chronologie issue de Bangka
-- [Ximending](/fr/geography/ximending) — Quartier historique sibling du même batch 1, zone de loisirs planifiée par les Japonais à l'ouest de Bangka en 1896, formant un contraste Qing / domination japonaise avec la rue originelle de Bangka
-- [Dalongdong](/fr/geography/dalongdong) — Premier lieu de repli des gens de Tong'an vaincus au Dingxiajiaopin de 1853 et partis de Bajiazhuang à Bangka ; le temple Bao'an y devint centre de défense, avant leur migration vers Dadaocheng
-- [Shilin](/fr/geography/shilin) — L'affrontement Zhang-Quan de 1859 et le Dingxiajiaopin de Bangka en 1853 sont deux conflits distincts, deux paysages d'affrontements entre groupes du nord de Taïwan sous les Qing
+- [Temple Longshan de Bangka](/culture/艋舺龍山寺) — Temple de Guanyin construit en 1738 par des immigrants des trois comtés, centre de commandement du conflit Dingxia, élevé au rang de monument national en 2018
+- [Taipei](/fr/geography/taipei-city) — 1738 temple Longshan, 1885 Dadaocheng, 2004 Xinyi 101 : panorama complet du bassin à trois époques
+- [Culture des vieilles rues et quartiers commerciaux de Taïwan](/fr/culture/taiwan-historic-streets-and-commercial-districts) — Du port de l'ère Qing au baroque de l'époque japonaise, carte historique de 10+ vieilles rues de l'île
+- [Religion et culture des temples à Taïwan](/fr/culture/taiwan-religion-and-temple-culture) — 15 000 temples sur l'île, structure de foi où seigneurs Wang, Mazu, bouddhisme et taoïsme partagent le même toit
+- [Époque Qing](/fr/history/qing-dynasty-rule) — Société taïwanaise de 1683 à 1895, conflits armés classifiés, réseaux migratoires
+- [Guerre franco-chinoise](/fr/history/sino-french-war-in-taiwan) — 1884-1885 offensive française dans le nord de Taïwan, mobilisation des volontaires au temple Longshan de Bangka, victoire de Tamsui
+- [Dadaocheng](/fr/geography/dadaocheng) — 1853 : les gens de Tong'an vaincus au conflit Dingxia fuient le village de Bajia à Bangka pour ouvrir un port commercial, l'autre ligne temporelle issue de Bangka
+- [Ximending](/fr/geography/ximending) — Frère jumeau _batch 1_ des quartiers historiques, zone de divertissement planifiée par les Japonais en 1896 à l'ouest de Bangka, formant le contraste Qing vs Japon avec la rue principale de Bangka
+- [Dalongdong](/fr/geography/dalongdong) — 1853 : premier refuge des gens de Tong'an vaincus au conflit Dingxia fuyant le village de Bajia à Bangka, le temple Baoan devient centre de défense, puis nouvelle migration vers Dadaocheng
+- [Shilin](/fr/geography/shilin) — Le conflit Zhang-Quan de 1859 et le conflit Dingxia de Bangka en 1853 sont deux affrontements distincts, deux paysages de luttes interethniques dans le nord de Taïwan sous les Qing
 
 ## Sources des images
 
