@@ -1,9 +1,9 @@
 ---
 translatedFrom: 'Technology/AI硬體供應鏈.md'
-sourceCommitSha: '8f5e81ee'
-sourceContentHash: 'sha256:96b285db19941653'
-sourceBodyHash: 'sha256:96ecb5a6142f55f7'
-translatedAt: '2026-07-23T19:00:00+08:00'
+sourceCommitSha: 'be13f0452'
+sourceContentHash: 'sha256:8e26b4c15a1d169a'
+sourceBodyHash: 'sha256:fb0ee951dd4978bf'
+translatedAt: '2026-12-14T00:00:00+08:00'
 lang: 'ko'
 title: 'AI 하드웨어 공급망: 대만이 클라우드를 기계로 바꾸는 곳'
 description: '생성형 AI는 클라우드 서비스처럼 보이지만, 실제로는 하나의 물리적인 도로를 통째로 필요로 한다. 칩을 설계하는 사람, 웨이퍼를 제조하는 사람, 패키징을 하는 사람, 메모리와 전력과 방열과 메인보드와 랙을 다루는 사람이 있다. 대만의 중요성은 TSMC에만 있는 것이 아니라, 이 도로 위의 여러 중요한 관문이 여기에 집중되어 있다는 데 있다. 이 공동의 이익은 실재하지만, 동시에 전력과 물, 탄소 배출, 소득 분배, 해외 공장 건설, 지정학적 위험을 동반하며, 추상적인 구호를 검증 가능한 공급망의 증거로 바꾸어 간다.'
@@ -31,6 +31,8 @@ rationale:
 image: '/article-images/technology/ai-hardware-supply-chain-flow.svg'
 imageCredit: 'Taiwan.md Contributors'
 imageLicense: 'CC BY-SA 4.0'
+curation: 'incubating'
+curationReason: 'unverified'
 ---
 
 # AI 하드웨어 공급망: 대만이 클라우드를 기계로 바꾸는 곳
@@ -177,6 +179,8 @@ AI 하드웨어의 공급망이 대만에 준 것은 외화와 수주 말고도,
 
 ## 더 읽을거리
 
+- [供應鏈地圖](/industry/supply-chain-map/) — 반도체, AI 서버, 텅스텐 세 개의 공급망을 한 고리씩 따라가며, 어느 기업이 대만에 있고 어느 고리가 해외에 의존하는지 살펴본다.
+- [台灣產業專題](/industry/) — 공식 통계로 그린 대만의 산업 구조: 70년간의 수출과 GDP, 과학단지, 시·현별 공장, 역대 시가총액 상위 10개 기업, 그리고 여섯 가지 공공 논쟁에 대한 각 측의 주장.
 - [台灣外貿與全球供應鏈](/ko/economy/taiwan-foreign-trade-and-global-supply-chain) — 수출 주도, 삼각 무역에서 미중의 공급망 재편까지의 거시적인 배경.
 - [NVIDIA 在台灣](/ko/technology/nvidia-in-taiwan) — NVIDIA가 어떻게 칩 제조, 패키징, 서버 조립을 대만에 깊이 맡기고 있는가.
 - [半導體產業](/ko/technology/taiwan-semiconductor-industry) — RCA로부터의 기술 이전, TSMC의 파운드리, 그리고 재료와 패키징의 전장까지의 긴 배경.
