@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T16:33:46+08:00",
-    "zhCommitHead": "2099efb7f0",
+    "lastUpdated": "2026-12-15T16:39:36+08:00",
+    "zhCommitHead": "dca5842dda",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1262,
-        "stale": 12,
+        "fresh": 1263,
+        "stale": 11,
         "metadata_stale": 5,
         "missing": 32,
         "orphan": 0
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1217,
+        "fresh": 1218,
         "stale": 36,
         "metadata_stale": 37,
-        "missing": 21,
+        "missing": 20,
         "orphan": 0
       }
     },
@@ -95272,8 +95272,8 @@
           "sourceContentHash": "sha256:40b873b8795d62ec",
           "sourceBodyHash": "sha256:fa88e746c0d0d0a8",
           "translatedAt": "2026-12-15T07:45:39.886845+00:00",
-          "translationLastCommit": "fe53ebf8",
-          "translationLastModified": "2026-10-15T23:18:40+08:00",
+          "translationLastCommit": "dca5842d",
+          "translationLastModified": "2026-12-15T16:33:46+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 28521,
@@ -95300,20 +95300,18 @@
         "ru": {
           "path": "ru/About/seeing-taiwan-quotes.md",
           "translatedFrom": "About/看見台灣引言集.md",
-          "sourceCommitSha": "890c5095e",
-          "sourceContentHash": "sha256:4cbaa3c9a8d422dd",
-          "sourceBodyHash": "sha256:0d8842cfba541dc2",
-          "translatedAt": "2026-10-15T23:07:33.725386+00:00",
+          "sourceCommitSha": "87af801a75",
+          "sourceContentHash": "sha256:40b873b8795d62ec",
+          "sourceBodyHash": "sha256:fa88e746c0d0d0a8",
+          "translatedAt": "2026-12-15T08:34:22.126113+00:00",
           "translationLastCommit": "23bc9345",
           "translationLastModified": "2026-10-16T07:33:02+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 21304,
+          "bytes": 21906,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/About/seeing-taiwan-quotes.md",
@@ -188334,8 +188332,8 @@
           "sourceContentHash": "sha256:c85026e28d80cf65",
           "sourceBodyHash": "sha256:03d08a9a7732fc3b",
           "translatedAt": "2026-12-15T06:59:03.160951+00:00",
-          "translationLastCommit": "2ce8b5e2",
-          "translationLastModified": "2026-12-13T14:56:51+08:00",
+          "translationLastCommit": "dca5842d",
+          "translationLastModified": "2026-12-15T16:33:46+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 34168,
@@ -211005,8 +211003,8 @@
           "sourceContentHash": "sha256:7954938b66cfe804",
           "sourceBodyHash": "sha256:77effd51e1ab1dde",
           "translatedAt": "2026-12-15T08:26:37.610407+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "dca5842d",
+          "translationLastModified": "2026-12-15T16:33:46+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 30860,
@@ -257407,7 +257405,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Culture/taiwan-new-literature-movement.md",
+          "translatedFrom": "Culture/台灣新文學運動.md",
+          "sourceCommitSha": "0ca34d3fee",
+          "sourceContentHash": "sha256:01463e2b0cd502f4",
+          "sourceBodyHash": "sha256:92d25868d8f18ae1",
+          "translatedAt": "2026-12-15T08:55:55+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 37135,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
