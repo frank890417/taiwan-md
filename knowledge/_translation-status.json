@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T20:37:57+08:00",
-    "zhCommitHead": "50781c198f",
+    "lastUpdated": "2026-12-15T21:03:34+08:00",
+    "zhCommitHead": "ed2f2e2314",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,34 +20,34 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1279,
+        "fresh": 1280,
         "stale": 6,
         "metadata_stale": 6,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1271,
+        "fresh": 1272,
         "stale": 10,
         "metadata_stale": 10,
-        "missing": 20,
+        "missing": 19,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1271,
+        "fresh": 1272,
         "stale": 12,
         "metadata_stale": 10,
-        "missing": 18,
+        "missing": 17,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1267,
+        "fresh": 1269,
         "stale": 17,
         "metadata_stale": 5,
-        "missing": 22,
+        "missing": 20,
         "orphan": 0
       },
       "fr": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1219,
+        "fresh": 1220,
         "stale": 36,
         "metadata_stale": 37,
-        "missing": 19,
+        "missing": 18,
         "orphan": 0
       }
     },
@@ -71173,7 +71173,20 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Society/taiwanese-in-china.md",
+          "translatedFrom": "Society/台灣人在中國.md",
+          "sourceCommitSha": "f9c71970d5",
+          "sourceContentHash": "sha256:2e5c2038e2e3158f",
+          "sourceBodyHash": "sha256:c0635438c8b90856",
+          "translatedAt": "2026-12-15T08:55:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 36665,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Society/taiwanese-in-china.md",
@@ -192347,7 +192360,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/awakening-taiwanese-identity-1920s.md",
+          "translatedFrom": "History/喚醒台灣人的靈魂.md",
+          "sourceCommitSha": "fd1a14ace8",
+          "sourceContentHash": "sha256:0367d27af918e31f",
+          "sourceBodyHash": "sha256:064b95417ccd7113",
+          "translatedAt": "2026-12-15T08:55:55+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 34920,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -194152,7 +194178,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/chen-wen-chen-incident.md",
+          "translatedFrom": "History/陳文成事件.md",
+          "sourceCommitSha": "66c136136f",
+          "sourceContentHash": "sha256:a3244aa590957bf2",
+          "sourceBodyHash": "sha256:dafa85d23f1f25ff",
+          "translatedAt": "2026-12-15T08:55:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 34391,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/chen-wen-chen-incident.md",
@@ -194161,8 +194200,8 @@
           "sourceContentHash": "sha256:a3244aa590957bf2",
           "sourceBodyHash": "sha256:dafa85d23f1f25ff",
           "translatedAt": "2026-12-15T08:55:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ed2f2e23",
+          "translationLastModified": "2026-12-15T20:37:58+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 30180,
@@ -194187,7 +194226,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/chen-wen-chen-incident.md",
+          "translatedFrom": "History/陳文成事件.md",
+          "sourceCommitSha": "66c136136f",
+          "sourceContentHash": "sha256:a3244aa590957bf2",
+          "sourceBodyHash": "sha256:dafa85d23f1f25ff",
+          "translatedAt": "2026-12-15T12:06:29.676911+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 41478,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -197801,7 +197853,20 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/History/qing-indigenous-boundary.md",
+          "translatedFrom": "History/番界與原住民.md",
+          "sourceCommitSha": "fd63d7b34d",
+          "sourceContentHash": "sha256:d152870df30cd404",
+          "sourceBodyHash": "sha256:0180ee7f0c9030c7",
+          "translatedAt": "2026-12-15T08:55:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 35951,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/History/qing-indigenous-boundary.md",
@@ -257696,7 +257761,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/taiwan-new-literature-movement.md",
+          "translatedFrom": "Culture/台灣新文學運動.md",
+          "sourceCommitSha": "0ca34d3fee",
+          "sourceContentHash": "sha256:01463e2b0cd502f4",
+          "sourceBodyHash": "sha256:92d25868d8f18ae1",
+          "translatedAt": "2026-12-15T08:55:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 36572,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Culture/taiwan-new-literature-movement.md",
