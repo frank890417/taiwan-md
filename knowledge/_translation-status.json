@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T22:47:49+08:00",
-    "zhCommitHead": "37c110c2f7",
+    "lastUpdated": "2026-12-15T22:52:56+08:00",
+    "zhCommitHead": "75c3a5820b",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1267,
+        "fresh": 1268,
         "stale": 11,
         "metadata_stale": 9,
-        "missing": 24,
+        "missing": 23,
         "orphan": 0
       },
       "vi": {
@@ -194255,7 +194255,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/chen-wen-chen-incident.md",
+          "translatedFrom": "History/陳文成事件.md",
+          "sourceCommitSha": "66c136136f",
+          "sourceContentHash": "sha256:a3244aa590957bf2",
+          "sourceBodyHash": "sha256:dafa85d23f1f25ff",
+          "translatedAt": "2026-12-15T08:55:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 38881,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -208400,8 +208413,8 @@
           "sourceContentHash": "sha256:8869f7703822764e",
           "sourceBodyHash": "sha256:5d310177c603136c",
           "translatedAt": "2026-12-15T13:13:01.048971+00:00",
-          "translationLastCommit": "87a2ab0d",
-          "translationLastModified": "2026-12-13T16:30:29+08:00",
+          "translationLastCommit": "75c3a582",
+          "translationLastModified": "2026-12-15T22:47:49+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 33467,
