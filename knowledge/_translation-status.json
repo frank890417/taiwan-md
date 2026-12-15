@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T18:39:30+08:00",
-    "zhCommitHead": "0ea7ea7482",
+    "lastUpdated": "2026-12-15T18:52:01+08:00",
+    "zhCommitHead": "162fd8ee79",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -92,18 +92,18 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1265,
+        "fresh": 1266,
         "stale": 14,
         "metadata_stale": 6,
-        "missing": 26,
+        "missing": 25,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1263,
+        "fresh": 1264,
         "stale": 11,
         "metadata_stale": 5,
-        "missing": 32,
+        "missing": 31,
         "orphan": 0
       },
       "de": {
@@ -196165,7 +196165,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/dongfan-ji.md",
+          "translatedFrom": "History/東番記.md",
+          "sourceCommitSha": "a78bf6d6ac",
+          "sourceContentHash": "sha256:336e60e3e9cd81ac",
+          "sourceBodyHash": "sha256:1bbe020d316bf1ff",
+          "translatedAt": "2026-12-15T08:55:49+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 65096,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/dongfan-ji.md",
@@ -198914,8 +198927,8 @@
           "sourceContentHash": "sha256:ca581d97a73f60d8",
           "sourceBodyHash": "sha256:0664d221de689a30",
           "translatedAt": "2026-12-15T08:55:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "162fd8ee",
+          "translationLastModified": "2026-12-15T18:39:30+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 41659,
@@ -202557,8 +202570,8 @@
           "sourceContentHash": "sha256:4256b0db324237cc",
           "sourceBodyHash": "sha256:8cba30c8629a885a",
           "translatedAt": "2026-12-15T08:55:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "162fd8ee",
+          "translationLastModified": "2026-12-15T18:39:30+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 38227,
@@ -212963,7 +212976,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/march-19-shooting-incident.md",
+          "translatedFrom": "History/三一九槍擊案.md",
+          "sourceCommitSha": "d4fb69223f",
+          "sourceContentHash": "sha256:bdcaad388379df87",
+          "sourceBodyHash": "sha256:5189afcd2a39810e",
+          "translatedAt": "2026-12-15T08:55:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 49918,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
