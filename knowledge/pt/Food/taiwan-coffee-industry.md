@@ -1,17 +1,17 @@
 ---
-title: 'A Indústria do Café em Taiwan'
-description: 'Das 100 mudas da Deji Trading em 1884 à primeira Cup of Excellence em 2024: como uma ilha construiu um reino do café com 43 mil toneladas de importação anual em 140 anos.'
+title: 'Indústria do café de Taiwan'
+description: 'Uma potência consumidora que quase não produz grãos de café, produz cerca de 800 toneladas métricas de grãos nacionais por ano, mas importa 43.000 toneladas métricas, representando apenas 1,8% do total. Desde a introdução de 100 mudas pela empresa alemã Tait & Co. em 1884, com a área plantada chegando a quase 1.000 hectares em 1942, até se tornar, em 2024, o 17º país no mundo a sediar o Cup of Excellence (Taça da Excelência), percorrendo 140 anos de evolução do paladar. Em 2016, Wu Tse-lin tornou-se o primeiro campeão taiwanês do World Coffee Championship; a Louisa Coffee superou a Starbucks em número de lojas em 2019; o City Cafe do 7-Eleven já vendia 280 milhões de xícaras por ano já em 2015; Taiwan inteiro consome 2,85 bilhões de xícaras por ano. O poder de consumo é poder de produção; o gosto é competitividade.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'café',
-    'café de Gukeng',
-    'café de Alishan',
+    'Café',
+    'Café de Gukeng',
+    'Café de Alishan',
     'Simple Kaffa',
-    'terceira onda do café',
+    'Terceira onda do café',
     'Cup of Excellence',
-    'café de conveniência',
+    'Café de conveniência',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Food/台灣咖啡產業.md'
-sourceCommitSha: '2ce8b5e2a9'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:62e19be116816b0d'
 sourceBodyHash: 'sha256:4c6edcaca7eb6ea9'
-translatedAt: '2026-12-15T08:55:38+08:00'
+translatedAt: '2026-12-16T15:59:35.540173+00:00'
 ---
 
 # A Indústria do Café em Taiwan
