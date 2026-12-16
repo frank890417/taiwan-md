@@ -1,15 +1,15 @@
 ---
-title: 'Việc cởi giày khi vào nhà ở Đài Loan: Dù không có phòng khách (genkan), vẫn tồn tại ranh giới của ngôi nhà'
-description: 'Từ kiến trúc thời Nhật Bản, đôi dép đi trong nhà cho đến các địa điểm văn hóa và trường học, người dân Đài Loan đã biến một lối vào không cố định thành một ranh giới nội ngoại có thể thương lượng.'
+title: 'Đài Loan: Vào nhà cởi giày – Không có genkan, vẫn có một đường ranh giới của nhà'
+description: 'Thói quen của người Đài Loan cởi giày khi vào nhà không phải từ xưa đã có: Nghiên cứu về nhà ở so sánh 29 trường hợp nhà ở hiện đại của Đài Loan và Nhật Bản chỉ ra rằng genkan và ranh giới công - tư khi mang/cởi giày chỉ được đưa vào Đài Loan trong thời kỳ Nhật trị qua các ngôi nhà kiểu Nhật. Cửa nhà Đài Loan thường không có sự chênh lệch cao thấp kiểu Nhật, ranh giới được vẽ ra bởi tủ giày, gạch men và dép trong nhà; Từ bảo tàng truyện, bảo tàng văn học, đường tĩnh tư đến phòng máy tính tiểu học, đều ghi lại lý do bảo tồn, trật tự và sự yên tĩnh cho cùng một hành động. Đài Loan giống hơn là “nửa cởi giày”, đường ranh giới của gia đình không dựa vào chênh lệch cao thấp kiến trúc, đôi khi chỉ dựa vào một câu nói của chủ nhà.'
 date: 2026-08-16
 category: 'Lifestyle'
 tags:
   [
-    'Thói quen sinh hoạt',
+    'Thói quen sống',
     'Nhà ở',
-    'Genkan (phòng khách)',
-    'Dép đi trong nhà',
-    'Kiến trúc thời Nhật Bản',
+    'Genkan',
+    'Dép trong nhà',
+    'Kiến trúc thời Nhật trị',
     'Khác biệt văn hóa',
   ]
 subcategory: '城市生活'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣進屋脫鞋.md'
-sourceCommitSha: '93e572f8d'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:4b052a359a9d9447'
 sourceBodyHash: 'sha256:3fe6546421aedaf5'
-translatedAt: '2026-09-14T00:53:30+08:00'
+translatedAt: '2026-12-16T07:26:25.816043+00:00'
 ---
 
 # Việc cởi giày khi vào nhà ở Đài Loan: Dù không có phòng khách (genkan), vẫn tồn tại ranh giới của ngôi nhà

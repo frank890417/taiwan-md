@@ -1,20 +1,20 @@
 ---
-title: 'Nghệ thuật đa phương tiện mới của Đài Loan'
-description: 'Từ những tiên phong video năm 1980 đến Giải thưởng VR tại Venice, bối cảnh hoàn chỉnh của 16 nghệ sĩ chính yếu và cuộc cách mạng nghệ thuật số 40 năm. Đài Loan sử dụng code để viết thơ như thế nào, khắc dấu tên mình lên bản đồ nghệ thuật toàn cầu.'
+title: 'Nghệ thuật truyền thông mới tại Đài Loan'
+description: 'Từ những thử nghiệm video đến kỷ nguyên metaverse, nghệ thuật truyền thông mới của Đài Loan đã tích lũy được một lộ trình độc đáo trong suốt 40 năm qua: Huang Hsin-chien (Hoàng Tâm Kiện) đã giành giải Trải nghiệm VR xuất sắc nhất tại kỳ đầu tiên của Liên hoan phim Venice năm 2017 với tác phẩm "Sand Room"; Yuan Kuang-ming (Viên Quảng Minh) góp mặt tại Nhà triển lãm Đài Loan ở Biennale năm 2024 với tác phẩm "Daily War"; tác phẩm "Luxuriously Kinetic" khiến 697 cánh hoa cơ khí nhịp nhàng theo âm thanh và ánh sáng; hay chuyến lưu diễn hơn 20 thành phố về sự giao thoa giữa người và máy trong "Huang Yi & KUKA" của Huang Yi (Hoàng Dực). Mặc dù thị trường sưu tầm còn mong manh và hệ sinh thái phụ thuộc vào trợ cấp từ khu vực công, hòn đảo với dân số 23 triệu người này vẫn làm được một điều hiếm thấy: thổi hồn vào máy móc.'
 date: 2026-03-28
 category: 'Art'
 tags:
   [
-    'Nghệ thuật đa phương tiện',
-    'Nghệ thuật số',
-    'Hoàng Tâm Kiện',
-    'Viên Quảng Minh',
-    'Hảo Hoa Lang Máy Công',
-    'Biennale Venice',
-    'Lễ hội Nghệ thuật số Đài Bắc',
+    'Nghệ thuật truyền thông mới',
+    'Nghệ thuật kỹ thuật số',
+    'Huang Hsin-chien',
+    'Yuan Kuang-ming',
+    'Luxuriously Kinetic',
+    'Venice Biennale',
+    'Lễ hội Nghệ thuật Kỹ thuật số Đài Bắc',
     'Nghệ thuật công nghệ',
     'Nghệ thuật VR',
-    'Nghệ thuật sinh thành',
+    'Nghệ thuật tạo sinh',
     'C-LAB',
   ]
 subcategory: '新媒體與數位藝術'
@@ -23,10 +23,10 @@ featured: true
 lastVerified: 2026-04-04
 lastHumanReview: true
 translatedFrom: 'Art/台灣新媒體藝術.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:322922074ebc6f22'
 sourceBodyHash: 'sha256:532e9b8210a860d0'
-translatedAt: '2026-11-02T14:53:32.357242+00:00'
+translatedAt: '2026-12-16T07:10:01.141672+00:00'
 ---
 
 # Nghệ thuật đa phương tiện mới của Đài Loan

@@ -1,13 +1,13 @@
 ---
 title: 'Bướm Atlas Taiwan'
-description: 'Sải cánh có thể đạt 25-30 cm, là một trong những loài bướm có sải cánh lớn nhất thế giới, cánh trải mở như một cuốn sách được mở ra — cả đời nó không ăn uống, chỉ để bay một lần.'
+description: 'Loài bướm lớn nhất tại Taiwan, đầu cánh trước nhô ra giống như đầu rắn, còn gọi là bướm đầu rắn, cánh dài có thể đạt 25 đến 30 cm, là một trong những loài bướm có cánh dài nhất thế giới. Bướm trưởng thành có bộ phận miệng thoái hóa, không thể ăn, sau khi trổ khỏi nhộng chỉ sống nhờ mỡ dự trữ từ giai đoạn sâu bò trong 1 đến 2 tuần, nhiệm vụ duy nhất là tìm bạn tình; những năm 1970, loài này từng được nuôi dưỡng thương mại số lượng lớn, nhộng được dùng làm ví tiền, nay trong tự nhiên đã hiếm gặp. Toàn bộ cuộc đời cược trên những chiếc lá sâu bò ăn — một rừng đồi thấp có cho phép chúng từ trứng đến trưởng thành hay không, tùy thuộc vào cây chỗ ở còn tồn tại, ánh đèn ban đêm có sáng đến đâu, vườn quả phun thuốc trừ sâu bao nhiêu.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
     'Bướm Atlas',
     'Bướm đầu rắn',
-    'Atlas Moth',
+    'Bướm Atlas',
     'Loài bướm',
     'Bảo tồn',
     'Côn trùng',
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣皇蛾.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:a407c4cd5d546815'
 sourceBodyHash: 'sha256:94480d54498a46b7'
-translatedAt: '2026-10-11T01:05:46+08:00'
+translatedAt: '2026-12-16T07:04:33.615283+00:00'
 ---
 
 # Bướm Atlas Taiwan: Một trong những loài bướm có sải cánh lớn nhất thế giới, huyền thoại cánh khổng lồ không ăn uống cả đời

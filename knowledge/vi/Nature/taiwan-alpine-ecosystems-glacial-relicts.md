@@ -1,16 +1,16 @@
 ---
-title: 'Hệ sinh thái sinh thái cao nguyên của Đài Loan và di sản vương mãn từ thời băng hạn'
-description: 'Khám phá hệ sinh thái độc đáo của môi trường cao nguyên trên 3.000 mét của Đài Loan, từ sợi Đài Loan, dương vọng Nguyên Sơn đến đa dạng sinh học hiếm có của các loài còn lại từ thời băng hạn'
+title: 'Hệ sinh thái núi cao Đài Loan và các loài sống sót từ kỷ băng hà'
+description: 'Nơi trú ẩn kỷ băng hà ở cận nhiệt đới, 268 đỉnh núi trên 3.000 m của Đài Loan nâng đỡ một hệ sinh thái dọc theo độ cao từ nhiệt đới đến cận cực; đường tuyết kỷ băng hà từng hạ xuống khoảng 1.500 m, sau khi ấm lên khoảng 200 loài thực vật sống sót chủ yếu phân bố trên 2.500 m, bao gồm cả Thông Đài Loan có thể cao 80 m, sống hơn 2.000 năm. Núi cao còn nuôi dưỡng nguồn nước như sông Trọc Thủy, và là nơi sinh sống của khoảng 30% loài thực vật đặc hữu toàn đảo, nhưng 50 năm qua nhiệt độ trung bình đã tăng khoảng 1,4°C, mùa hoa Rhododendron Ngọc Sơn nở sớm hơn; những sinh vật đã vượt qua kỷ băng hà, nay đang bị đẩy về đỉnh núi nơi không còn chỗ cao hơn để lui tới.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'sinh thái cao nguyên',
-    'di sản vương mãn từ thời băng hạn',
-    'sợi Đài Loan',
-    'thực vật cao nguyên',
-    'đa dạng sinh học',
-    'biến đổi khí hậu',
+    'Hệ sinh thái núi cao',
+    'Các loài sống sót kỷ băng hà',
+    'Thông Đài Loan',
+    'Thực vật núi cao',
+    'Đa dạng sinh học',
+    'Biến đổi khí hậu',
   ]
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣高山生態系與冰河孑遺.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f8dc834054c6b8b9'
 sourceBodyHash: 'sha256:3d618da70d40426c'
-translatedAt: '2026-11-04T19:38:40.137306+00:00'
+translatedAt: '2026-12-16T06:48:41.935836+00:00'
 ---
 
 # Hệ sinh thái sinh thái cao nguyên của Đài Loan và di sản vương mãn từ thời băng hạn

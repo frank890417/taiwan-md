@@ -1,16 +1,16 @@
 ---
-title: 'Hệ sinh thái khởi nghiệp: Hành trình từ thách thức ban đầu đến sự tăng tốc của các quỹ đầu tư và siêu sao'
-description: 'Quá trình phát triển hệ sinh thái khởi nghiệp Đài Loan, từ những khó khăn ban đầu cho đến môi trường tăng tốc, tài trợ vốn mạo hiểm và cuộc đua tìm kiếm các công ty "kỳ lân".'
+title: 'Hệ sinh thái khởi nghiệp'
+description: 'Hệ sinh thái khởi nghiệp của Đài Loan, từ khủng hoảng vốn sau bong bóng Internet, đã phát triển đến hệ thống trưởng thành mà AppWorks từ năm 2010 đã tích lũy hỗ trợ hơn 600 công ty khởi nghiệp, quản lý quỹ 386 triệu USD. Gogoro niêm yết trên Nasdaq nhờ hợp nhất ngược (SPAC) năm 2022, Appier niêm yết tại Tokyo năm 2021, 91APP là công ty khởi nghiệp SaaS thuần túy đầu tiên của Đài Loan niêm yết. Tuy nhiên, nhu cầu trong nước của 23 triệu người không đủ để mở rộng quy mô, khe hở vốn sau vòng C còn ép buộc các doanh nghiệp tiềm năng phải tái cấu trúc ở nước ngoài; lấy bán dẫn và cầu nối Đông Nam Á làm trụ cột, việc có thể nuôi dưỡng ra các doanh nghiệp cấp thế giới là bài toán cho thập kỷ tới.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
+    'Start-up',
     'Khởi nghiệp',
-    'Khởi sự',
-    'Đầu tư mạo hiểm',
-    'Tăng tốc',
+    'Vốn mạo hiểm',
+    'Chương trình촉진',
     'AppWorks',
-    'Kỳ lân',
+    'Unicorn',
   ]
 subcategory: '新創經濟'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: true
 difficulty: 'intermediate'
 readingTime: 9
 translatedFrom: 'Economy/新創生態系.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:1e8e1f58a3244dd0'
 sourceBodyHash: 'sha256:07a9caf907dd16bd'
-translatedAt: '2026-09-23T09:26:35+08:00'
+translatedAt: '2026-12-16T07:33:02.745205+00:00'
 ---
 
 # Hệ sinh thái khởi nghiệp

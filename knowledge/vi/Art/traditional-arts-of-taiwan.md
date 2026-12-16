@@ -1,16 +1,16 @@
 ---
 title: 'Nghệ thuật truyền thống Đài Loan'
-description: 'Kỳ tích kinh tế văn hóa lớn nhất thế kỷ 21: Đế chế thao tác búp bê Phệ Linh với doanh thu hàng tỷ đô, từ những vở kịch cảm tạ bé nhỏ thế nào trở thành sức mạnh mềm toàn cầu?'
+description: 'Khởi nguồn từ những vở kịch tạ thần trên sân khấu ngoài trời trước cửa miếu, nghệ thuật truyền thống Đài Loan đã có những bước tiến vượt bậc: năm 1970, tác phẩm "Vân Châu Đại Nho Hiệp" của Hoàng Tuấn Hùng đã lập kỷ lục tỷ lệ người xem đạt 97%; năm 1985, Pili Multimedia đã xây dựng một đế chế phát hành thông qua băng video với doanh thu vượt quá NT$6 tỷ vào năm 2023, thậm chí tác phẩm "Đông Ly Kiếm Du Kỷ" còn tiến quân vào thị trường anime Nhật Bản; vở kịch "Tán Hí" của Minh Hoa Viên đã khiến khán giả tại Liên hoan Nghệ thuật Avignon phải đứng dậy vỗ tay suốt 15 phút. Tuy nhiên, trong khi các nghệ nhân gốm Jiaozi tại Gia Nghĩa từ gần 200 người vào thập niên 1980 nay chỉ còn chưa đầy 30 người vào năm 2024, với 89 Bảo vật nhân văn sống đều đã ngoài 70 tuổi và có thâm niên hơn 60 năm. Nguy cơ thực sự không nằm ở việc thương mại hóa, mà là sự "bảo tàng hóa" — bởi sức sống mới chính là bản chất của nghệ thuật truyền thống.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'Nghệ thuật',
     'Nghệ thuật truyền thống',
-    'Thao tác búp bê',
-    'Hát xoanh',
-    'Gạch men Chiao Chi',
-    'Tài sản văn hóa vô hình',
+    'Múa rối bóng',
+    'Kịch Gezaixi',
+    'Gốm Jiaozi',
+    'Di sản văn hóa phi vật thể',
     'Bảo tồn văn hóa',
   ]
 subcategory: '表演藝術'
@@ -23,10 +23,10 @@ imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡�
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣傳統藝術.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:8199dcc4edeb2fce'
 sourceBodyHash: 'sha256:de7228ea44ad062e'
-translatedAt: '2026-11-17T18:24:03.969925+00:00'
+translatedAt: '2026-12-16T07:49:04.548322+00:00'
 ---
 
 # Nghệ thuật truyền thống Đài Loan: Từ vở kịch nhỏ ở thôn quê tới đế chế văn hóa—Kỳ tích lật ngược

@@ -1,9 +1,9 @@
 ---
-title: 'Khi động đất xảy ra, ai đang trực ban? Mã số hệ thống y tế thảm họa của Đài Loan'
-description: 'Từ động đất 921 tới trận động đất mạnh ở Hoa Liên, Đài Loan xây dựng mạng lưới y tế thảm họa với bộ phận cấp cứu làm lõi. Tinh tế của thiết kế chế độ không nằm ở thiết bị, mà ở "ai đang trực ban" một cách sáng tạo.'
+title: 'Khi động đất ập đến, ai là người trực chiến? Giải mã hệ thống y tế thảm họa của Đài Loan'
+description: 'Hệ thống y tế thảm họa Đài Loan được tái thiết từ đống đổ nát sau trận động đất 921 năm 1999, với các bác sĩ khoa cấp cứu trực 24/24 đóng vai trò là trung tâm chỉ huy: Luật Phòng chống Thảm họa được ban hành vào năm 2000, kết hợp giữa mô hình đội phản ứng nhanh của Nhật Bản và đội thiết lập quy mô lớn của Hoa Kỳ. Từ đại dịch SARS, bão số 8, vụ nổ khí gas tại Cao Hùng đến COVID-19, những lần thử thách áp lực liên tiếp đã giúp hệ thống này tiến hóa; trong trận động đất mạnh tại Hoa Liên năm 2024, đội tiền trạm DMAT đã có mặt tại hiện trường trong vòng 90 phút, bệnh viện Từ Tế huy động 168 nhân viên y tế, và lần đầu tiên sử dụng vệ tinh quỹ đạo thấp để kết nối thông tin tại vùng thiên tai. Cốt lõi của hệ thống không nằm ở thiết bị mà ở câu hỏi "ai đang trực" — tuy nhiên, việc thiếu hụt dưới 10 bác sĩ hành nghề tại 153 xã, thị trấn trên toàn Đài Loan vẫn là lỗ hổng đáng lo ngại nhất của mạng lưới này.'
 date: 2026-03-24
 category: 'Technology'
-tags: ['y tế thảm họa', 'y học cấp cứu', 'DMAT', 'y tế Đài Loan', 'y tế từ xa']
+tags: ['Y tế thảm họa', 'Y học cấp cứu', 'DMAT', 'Y tế Đài Loan', 'Y tế từ xa']
 subcategory: '醫療體系'
 author: 'Taiwan.md Contributors'
 readingTime: 12
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣災難醫療體系.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:496f4a9f790f5602'
 sourceBodyHash: 'sha256:c70ae774b0edc421'
-translatedAt: '2026-11-04T16:42:07.443324+00:00'
+translatedAt: '2026-12-16T06:58:15.192573+00:00'
 ---
 
 ## Mở đầu: một quyết định cứu sống trong 8 phút

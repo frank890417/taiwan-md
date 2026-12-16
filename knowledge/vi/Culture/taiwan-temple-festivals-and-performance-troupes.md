@@ -20,10 +20,10 @@ lastHumanReview: true
 difficulty: 'beginner'
 readingTime: 8
 translatedFrom: 'Culture/台灣廟會與陣頭文化.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:dd389bc47ee02430'
-sourceBodyHash: 'sha256:57fa9edbc965f758'
-translatedAt: '2026-08-09T12:06:28+08:00'
+sourceCommitSha: 'b0ffce623a'
+sourceContentHash: 'sha256:155b2d674d4a0701'
+sourceBodyHash: 'sha256:29fe81ed8c4b7009'
+translatedAt: '2026-12-16T06:53:29.946505+00:00'
 ---
 
 # Lễ hội miếu đường và văn hóa đội hình Đài Loan
@@ -66,28 +66,28 @@ Quần áo là sự kết hợp của truyền thống và hiện đại: kiểu
 
 Điện âm tam thái tử đã trở thành lá bài tây ba của văn hoá Đài Loan trên thế giới. Tại các lễ hội văn hoá Đài Loan trên khắp thế giới, người ta đều nhìn thấy bóng dáng của nó, khách du lịch nước ngoài đặc biệt yêu thích loại hình biểu diễn này kết hợp truyền thống và hiện đại, nhận định nó đại diện cho tinh thần sáng tạo của văn hoá Đài Loan.
 
-## Ngoạn hành Ma Tổ: Ký ức tập thể của đảo quốc
+## Rước kiệu Mazu: Ký ức tập thể của hòn đảo
 
-Ngoạn hành Ma Tổ tại Đại Giáp là hoạt động tôn giáo quy mô lớn nhất tại Đài Loan, được Tổ chức UNESCO liệt vào di sản văn hoá phi vật thể của thế giới. Năm 2012, số lượng người tham gia vượt quá 1,2 triệu, nếu tính trung bình mỗi người chi tiêu 2.000 Đài tệ, thì quy mô kinh tế đạt 2,4 tỉ Đài tệ, cộng thêm tiền đầu thánh, phím vàng hiến tặng, chi tiêu dọc đường, tổng giá trị sản xuất vượt quá 4 tỉ Đài tệ.
+Lễ rước kiệu Mazu Đại Giáp (Dajia Mazu Pilgrimage) là hoạt động tôn giáo có quy mô lớn nhất Đài Loan. Năm 2012, số lượng người tham gia đã vượt quá 1,2 triệu người; nếu tính mức chi tiêu trung bình mỗi người là NT$2.000, quy mô kinh tế đạt 2,4 tỷ Đài tệ. Cộng thêm tiền công đức, các khoản quyên góp vàng và chi tiêu dọc đường, tổng giá trị sản xuất vượt quá 4 tỷ Đài tệ.
 
-Tín ngưỡng Ma Tổ đối với Đài Loan có ý nghĩa đặc biệt. Từ thế kỷ 17 trở đi, Ma Tổ cùng với di dân Mân Nam phân linh vào Đài Loan, trở thành tín ngưỡng phổ biến. Hiện nay Đài Loan có hơn 870 miếu Ma Tổ, số tín đồ vượt quá 10 triệu người, chiếm gần nửa dân số.
+Tín ngưỡng Mazu có ý nghĩa đặc biệt đối với Đài Loan. Từ thế kỷ XVII, Mazu đã theo chân những người di dân từ vùng Mân Nam đến Đài Loan thông qua việc phân linh (chia tách thần linh), trở thành một tín ngưỡng phổ biến. Hiện nay Đài Loan có hơn 870 ngôi miếu thờ Mazu với hơn 10 triệu tín đồ, chiếm gần một nửa tổng dân số.
 
-Ngoạn hành Ma Tổ tại Đại Giáp khởi hành từ miếu Đại Giáp Trấn Lan, đi qua Chương Hóa, Vân Lâm, Chiayi, đến miếu Bái Thiên tại Tân Cảng sau đó quay về nguyên lộ. Toàn chuyến dài khoảng 340 km, chín ngày tám đêm, là một cuộc marathon tín ngưỡng thực sự.[^5] Đoàn ngoạn hành bao gồm kiệu thần, tám gia tướng, điện âm tam thái tử, lân dạo rồng dạo, đội chiêng chiến đấu và các đội hình khác, những người tham gia đến từ khắp nơi tại Đài Loan.
+Lễ rước kiệu Mazu Đại Giáp xuất phát từ miếu Trấn Lan Cung (Zhanlan Temple) ở trấn Đại Giáp, đi qua Chương Hóa, Vân Lâm, Gia Nghĩa, đến miếu Phụng Thiên Cung (Fengtian Temple) ở Tân Cảng rồi quay trở về theo lộ trình cũ. Toàn bộ hành trình dài khoảng 340 km trong chín ngày tám đêm, thực sự là một cuộc "marathon đức tin".[^5] Đoàn rước kiệu bao gồm kiệu thần, đội Bát Gia Tướng (Ba Jia Jiang), đội Điện âm Tam Thái tử (Electronic Music Three Prince), múa lân múa rồng, đội trống trận và các đội hình nghệ thuật khác, với những người tham gia đến từ khắp nơi trên toàn Đài Loan.
 
-**Ma Tổ tại Bạch Sơ Đôn: Lộ trình do Ma Tổ tự quyết định**
+**Mazu Bạch Sa Thuân: Lộ trình do Mazu quyết định**
 
-Khác với lộ trình cố định tại Đại Giáp, ngoạn hành Ma Tổ tại "Bạch Sơ Đôn" của miếu Cung Thiên ở Thông Tiêu, Miêu Lật lại được quyết định bởi kiệu thần của Ma Tổ "tự quyết định" — tín đồ theo kiệu đi, không công bố lộ trình trước, trong quá trình có thể bất cứ lúc nào quay lại, dừng lại hoặc tăng tốc, được những người theo dõi đặt biệt danh là "siêu xe hồng". Ngoạn hành Ma Tổ tại Bạch Sơ Đôn có mục đích đến miếu Triêu Thiên tại Tân Cảng, toàn chuyến đi bộ khoảng bốn ngày. Tính bất định này, tạo ra trải nghiệm ngoạn hành hoàn toàn khác với Ma Tổ tại Đại Giáp.[^6]
+Khác với lộ trình cố định của Mazu Đại Giáp, lộ trình rước kiệu của "Mazu Bạch Sa Thuân" thuộc miếu Củng Thiên Cung (Gongtian Temple) ở Thông Tiêu, Miêu Lịch được cho là do chính kiệu của Mazu "tự quyết định" — các tín đồ đi theo đội khiêng kiệu mà không có thông báo lộ trình trước. Trên đường đi, đoàn rước có thể chuyển hướng, dừng lại hoặc tăng tốc bất cứ lúc nào, nên được các tín đồ ưu ái gọi là "siêu xe màu hồng". Điểm đến của lễ rước Mazu Bạch Sa Thuân là miếu Triều Thiên Cung (Chaotian Temple) ở Bắc Cảng, với toàn bộ hành trình đi bộ kéo dài khoảng bốn ngày. Tính chất không thể dự đoán này đã tạo nên một trải nghiệm văn hóa rước kiệu hoàn toàn khác biệt so với Mazu Đại Giáp.[^6]
 
-**Bốn lễ hội lớn của Đài Loan**
+**Bốn lễ hội dân gian lớn của Đài Loan**
 
-| Lễ hội                        | Địa điểm                             | Đặc trưng                                                                       |
-| ----------------------------- | ------------------------------------ | ------------------------------------------------------------------------------- |
-| Ngoạn hành Ma Tổ tại Đại Giáp | Đài Trung Đại Giáp → Chiayi Tân Cảng | 1,2 triệu người, chín ngày tám đêm, toàn chuyến 340 km                          |
-| Lễ hội đón vua tại Đông Cảng  | Bình Đông Đông Cảng                  | Ba năm một lần, đốt tàu vua, "dân tục quan trọng" của Bộ Văn hoá                |
-| Pháo ong tại Mặn Thủy         | Đài Nam Mặn Thủy                     | Vạn quả pháo phát đồng loạt, đường biều gặp pháo, hàng năm ngày Tết Nguyên Tiêu |
-| Tranh nhân tại Đầu Thành      | Nghi Lan Đầu Thành                   | Truyền thống cúng Trung Nguyên, leo trèo cột dầu dằng nhặt lễ vật               |
+| Lễ hội                                        | Địa điểm                                              | Đặc sắc                                                                                              |
+| --------------------------------------------- | ----------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| Rước kiệu Mazu Đại Giáp                       | Đại Giáp, Đài Trung $\rightarrow$ Tân Cảng, Gia Nghĩa | 1,2 triệu người, chín ngày tám đêm, toàn trình 340 km                                                |
+| Lễ nghênh Vương Đông Cảng                     | Đông Cảng, Bình Đông                                  | Chu kỳ ba năm một lần (Tam niên nhất khoa), đốt thuyền vương, là "dân tục quan trọng" của Bộ Văn hóa |
+| Pháo lễ Diêm Thủy (Yanshui Beehive Fireworks) | Diêm Thủy, Đài Nam                                    | Vạn pháo cùng bắn, đội hình pháo nổ đi quanh kiệu, diễn ra vào mỗi dịp Nguyên tiêu                   |
+| Tranh đoạt đồ cúng Toucheng                   | Đầu Thành, Nghi Lan                                   | Truyền thống lễ Trung nguyên, leo cột dầu để giành lấy đồ cúng                                       |
 
-Trong kỳ ngoạn hành, mỗi làng xóm dọc đường đều trở thành địa điểm lễ hội. Cư dân dựng bàn hương để đón Ma Tổ, các cửa hàng tạm dừng kinh doanh để tham gia lễ hội, trường học nghỉ để xem, công ty tài trợ và cho phép nhân viên xin phép tham gia. Suốt chín ngày trong trung Đài Loan toàn bộ nằm dưới bầu không khí thiêng liêng của Ma Tổ.
+Trong thời gian rước kiệu, mỗi ngôi làng dọc tuyến đường đều biến thành một địa điểm lễ hội. Người dân lập bàn thờ đón tiếp Mazu, các cửa hàng tạm dừng kinh doanh để tham gia đại lễ, học sinh được nghỉ học để theo dõi, và các doanh nghiệp vừa tài trợ vừa cho nhân viên nghỉ phép để tham dự. Toàn bộ khu vực miền Trung Đài Loan trong chín ngày đều bao trùm trong bầu không khí thiêng liêng của Mazu.
 
 ## Chức năng xã hội của lễ hội miếu đường
 

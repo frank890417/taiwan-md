@@ -1,27 +1,27 @@
 ---
-title: 'Ngành công nghiệp hình ảnh kỹ thuật số và hoạt hình của Đài Loan'
-description: 'Từ vương quốc hoạt hình gia công toàn cầu lớn nhất đến lực lượng nội dung gốc mới, con đường thay đổi nửa thế kỷ của ngành công nghiệp hình ảnh kỹ thuật số Đài Loan'
+title: 'Ngành công nghiệp hình ảnh kỹ thuật số và hoạt hình Đài Loan'
+description: 'Khởi đầu từ một vương quốc gia công hoạt hình, ngành công nghiệp hình ảnh kỹ thuật số của Đài Loan đã có những bước tiến dài. Công ty hoạt hình Hung Guang được thành lập vào năm 1978 đã trở thành đối tác sản xuất nước ngoài của Disney, thời kỳ đỉnh cao sở hữu hơn 1.500 nhân viên và được mệnh danh là "Disney phương Đông". Năm 1998, tác phẩm "Magic Mamá" đã lọt vào đề cử Phim hoạt hình xuất sắc nhất tại giải Kim Mã; Xiqi Animation liên tiếp giành giải Daytime Emmy trong hai năm; Replay Image đã đoạt giải Hiệu ứng hình ảnh xuất sắc nhất tại giải Kim Mã lần thứ 56 với phim "Detention". Việc Hung Guang vẽ "Mulan" cho Disney nhưng không thể sở hữu nhân vật Mulan, làm thế nào để chuyển mình từ việc vẽ giấc mơ cho người khác sang tự tạo ra giấc mơ của chính mình, chính là lịch sử chuyển đổi trong suốt nửa thế kỷ qua của hòn đảo này.'
 date: 2026-03-20
 category: 'Technology'
 tags:
   [
-    'hình ảnh kỹ thuật số',
-    'hoạt hình',
-    'hiệu ứng hình ảnh',
-    'công nghiệp sáng tạo văn hóa',
-    'công nghiệp điện ảnh',
+    'Hình ảnh kỹ thuật số',
+    'Hoạt hình',
+    'Hiệu ứng hình ảnh',
+    'Ngành công nghiệp văn hóa sáng tạo',
+    'Công nghiệp điện ảnh và truyền hình',
   ]
 subcategory: '數位娛樂'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Technology/台灣數位影像與動畫產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:692543a60baf3299'
 sourceBodyHash: 'sha256:bb5064886298647d'
-translatedAt: '2026-08-09T08:07:25+08:00'
+translatedAt: '2026-12-16T07:05:56.977682+00:00'
 ---
 
 # Ngành công nghiệp hình ảnh kỹ thuật số và hoạt hình của Đài Loan
