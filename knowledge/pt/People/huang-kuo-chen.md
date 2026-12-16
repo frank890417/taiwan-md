@@ -1,16 +1,16 @@
 ---
 title: 'Huang Kuo-chen'
-description: 'Fundador da Pin Xue Tang, impulsiona a educação em literacia de leitura em Taiwan, dedicado a transformar o dilema educacional de "sabe fazer provas mas não sabe pensar"'
+description: 'Fundador do Pin Xue Tang e filho do escritor Huang Chun-ming. Em 2013, ele elaborou a revista acadêmica "Compreensão de Leitura", apontando que os estudantes taiwaneses conseguem "terminar a leitura", mas não conseguem "compreender o texto". O problema reside no sistema de exames, que treina apenas a busca por respostas em vez de ensinar a compreensão. A publicação já chegou a centenas de escolas primárias, secundárias e preparatórias em todo o país, tornando-se um dos materiais didáticos mais amplamente utilizados na educação para o letramento de leitura. Ele também oferece treinamento para professores, auxiliando na transição do "ensino de conteúdo" para o "ensino do pensamento", alinhando-se à abordagem baseada em competências do currículo de 2019. Duas gerações: um usa a literatura para escrever sobre a vitalidade da terra, e o outro usa a educação para cultivar a capacidade de compreender o mundo.'
 date: 2026-03-20
 category: 'People'
 tags:
   [
     'Educação',
-    'Literacia de Leitura',
+    'Letramento de leitura',
     'Pin Xue Tang',
-    'Compreensão de Leitura',
-    'Inovação Educacional',
-    'Educação por Competências',
+    'Compreensão de leitura',
+    'Inovação educacional',
+    'Educação baseada em competências',
   ]
 subcategory: '教育與社會'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 5
 curation: 'incubating'
 translatedFrom: 'People/黃國珍.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:4ca80675bb1a1122'
 sourceBodyHash: 'sha256:2b34fd0038a36214'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T11:46:43.725789+00:00'
 ---
 
 # Huang Kuo-chen: A ensinar às crianças de Taiwan a "compreender a leitura" e não apenas a "terminar a leitura"

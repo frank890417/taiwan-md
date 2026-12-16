@@ -1,14 +1,14 @@
 ---
-title: 'Lee Ju-yeon'
-description: 'Da febre de "deusa da IA" ao desenvolvimento integral em Taiwan, a sua trajetória reescreveu a imaginação sobre a permanência de cheerleaders coreanas na CPBL.'
+title: 'Lee Ju-eun'
+description: 'Membro sul-coreana de uma equipe de cheerleaders, integrante coreana dos Fubon Angels. Em 2025, assinou um contrato de agenciamento exclusivo com o Fubon, permanecendo em 2026 com o foco claro de sua carreira em Taiwan; ela ficou visivelmente emocionada ao saudar os fãs em chinês durante a coletiva de imprensa de abertura da temporada. Em vez de apenas fazer aparições passageiras no país, ela colocou Taiwan como o eixo principal de sua trajetória profissional. Seus movimentos são vistos como um indicador industrial para interpretar o ecossistema de talentos estrangeiros coreanos, impulsionando o modelo de trabalho de "viagens frequentes entre os dois países" para a "permanência de longo prazo em Taiwan" — o que provavelmente será uma das mudanças mais importantes na cultura pop esportiva de Taiwan no final da década de 2020.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Figuras populares',
-    'Lee Ju-yeon',
+    'Personalidade popular',
+    'Lee Ju-eun',
     'Coreia do Sul',
-    'cheerleaders',
+    'Cheerleaders',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'People/李珠珢.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:451da618ddccb297'
 sourceBodyHash: 'sha256:4b9c8f80e4d299c5'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T11:32:49.193402+00:00'
 ---
 
 > **Resumo de 30 segundos:** Lee Ju-yeon assinou um contrato de agenciamento completo com a Fubon em 2025 e, em 2026, colocou o foco do seu trabalho de forma mais clara em Taiwan. O seu significado não reside apenas no alto tráfego, mas em ter feito avançar o percurso das cheerleaders coreanas de «ida e volta bilateral» para «longa permanência em Taiwan».

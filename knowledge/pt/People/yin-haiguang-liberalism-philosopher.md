@@ -1,32 +1,33 @@
 ---
-title: 'Yin Haiguang: o filósofo que plantou o liberalismo na Taiwan na Viela 18 da Rua Wenzhou'
-description: "O jovem de Hubei Yin Fusheng, que voou de Nanjing para Taipé em 1949, tornou-se sob o pseudônimo Yin Haiguang editor-chefe da 'Free China' e professor do Departamento de Filosofia da Universidade Nacional de Taiwan. Ele usou o empirismo lógico para ensinar aos alunos 'imunidade intelectual', e com editoriais questionou o terceiro mandato consecutivo de Chiang Kai-shek, sendo colocado em prisão domiciliar na Rua Wenzhou, onde faleceu de câncer gástrico aos 49 anos em 1969, deixando o protótipo espiritual mais completo do liberalismo em Taiwan."
+title: 'Yin Haiguang: o filósofo que semeou o liberalismo em Taiwan no Beco 18 da Rua Wenzhou'
+description: "Filósofo liberal, redator-chefe da 'Free China', professor do Departamento de Filosofia da Universidade Nacional de Taiwan. Em 1949, mudou-se para Taiwan com o 'Central Daily News', transformando a revista anticomunista em um manual de liberalismo. Em 1960, escreveu 'O Grande Rio Flui para Leste e Não Pode Ser Detido'; três dias depois, Lei Chen foi preso, mas ele não foi encarcerado, apenas vigiado no Beco 18 da Rua Wenzhou, tendo seu espaço de fala pública sistematicamente privado. As reuniões em sua sala de estar revelaram Lin Yusheng, Zhang Hao e Li Ao; 'A Perspectiva da Cultura Chinesa' foi proibida em 1966, e ele faleceu de câncer gástrico em 1969, aos 49 anos. A sala de estar da Rua Wenzhou não foi fechada, apenas mudou de forma, esperando a próxima pessoa disposta a pagar o preço para reabri-la."
 date: 2026-05-02
-author: 'Taiwan.md Contributors'
 category: 'People'
-subcategory: '科學與學術'
 tags:
   [
     'Yin Haiguang',
-    'Free China',
-    'Caso Lei Zhen',
+    'China Livre',
+    'Caso Lei Chen',
     'Departamento de Filosofia da Universidade Nacional de Taiwan',
     'Liberalismo',
     'Terror Branco',
     'Rua Wenzhou',
-    'Perspectivas da Cultura Chinesa',
+    'A Perspectiva da Cultura Chinesa',
   ]
-readingTime: 14
+subcategory: '科學與學術'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
-featured: false
+researchReport: 'reports/research/2026-05/殷海光.md'
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/殷海光.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:0d8d9acd7b29d4d0'
 sourceBodyHash: 'sha256:51ae38d79a7cc954'
-translatedAt: '2026-07-25T09:23:09+08:00'
+translatedAt: '2026-12-16T11:53:29.609579+00:00'
 ---
 
 > **Visão geral em 30 segundos:**

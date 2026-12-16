@@ -1,14 +1,14 @@
 ---
-title: 'Li Hao-chen'
-description: 'Com alta assiduidade e alto reconhecimento, ela retorna ao Fubon, representando o processo pelo qual as cheerleaders coreanas em Taiwan passaram de "participações especiais" a "elenco fixo".'
+title: 'Lee Ho-jung'
+description: 'Membro sul-coreana de cheerleading que retornou ao Fubon Guardians em 2026 como parte das Fubon Angels. Com um longo histórico de apresentações no cenário de apoio coreano, ela rapidamente assumiu papéis de "alta disponibilidade e alta estabilidade" após chegar a Taiwan. No início de 2026, apresentou uma alta frequência de aparições, sendo uma das integrantes estrangeiras mais ativas, e descreveu seu retorno ao estádio principal de Xinzhuang como "voltar para casa" durante a coletiva de abertura da temporada. Seus pontos fortes são o controle de ritmo e a reação diante das câmeras; sua representatividade reside no fato de que seu "retorno continua sendo eficaz" — não apenas pela novidade, mas por uma consistência profissional que permite que o apoio coreano passe de uma promoção de curto prazo para um conteúdo recorrente ao longo da temporada.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Figuras populares',
-    'Li Hao-chen',
-    'Coreia',
-    'Cheerleaders',
+    'Personalidades Populares',
+    'Lee Ho-jung',
+    'Coreia do Sul',
+    'Cheerleading',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/李晧禎.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:fe236b66343104a0'
 sourceBodyHash: 'sha256:fa5aded8dae3b311'
-translatedAt: '2026-08-04T14:12:36+08:00'
+translatedAt: '2026-12-16T11:36:55.297536+00:00'
 ---
 
 > **Resumo em 30 segundos:** O retorno de Li Hao-chen ao Fubon em 2026 não é apenas um reforço de elenco, mas a volta de um ritmo familiar. Sua marca registrada é a alta assiduidade e a alta estabilidade, que permitiram que as recrutas coreanas em Taiwan deixassem de ser ações promocionais de curto prazo para se tornarem conteúdo programado ao longo de várias temporadas.

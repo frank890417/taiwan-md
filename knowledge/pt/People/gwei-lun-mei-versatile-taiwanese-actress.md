@@ -1,6 +1,6 @@
 ---
 title: 'Gwei Lun-mei'
-description: 'Nascida em 1983, graduada em Letras Francesas pela Universidade Tamkang, estreou em 2002 com "Blue Gate Crossing"; tornou-se amplamente conhecida em 2007 com "Secret" e, em 2012, venceu o prêmio de Melhor Atriz no Golden Horse Awards e no Asia Pacific Film Festival por "Girlfriend, Boyfriend", consolidando-se como uma atriz de filmes de arte representativa de Taiwan.'
+description: 'Atriz de filmes de arte, graduada em Letras Francesas pela Universidade Tamkang. Estreou em 2002 com o filme da Easyline "Blue Gate Crossing" e tornou-se amplamente conhecida em 2007 ao estrelar "Secret", de Jay Chou. Em 2012, venceu o prêmio de Melhor Atriz no 49º Golden Horse Awards e no 55º Asia Pacific Film Festival por "Girlfriend, Boyfriend". Ganhou projeção internacional em festivais de cinema com "Black Coal, Thin Ice", vencedor do Urso de Ouro no Festival de Berlim. Foi indicada consecutivamente ao prêmio de Melhor Atriz do Golden Horse por três anos, incluindo "Yang Hui-shan''s Record" e, em 2020, recebeu sua quarta indicação por "Leg". Fora das telas, é uma ativista presente em diversas causas, desde o movimento antinuclear até a defesa dos direitos dos sem-teto.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Gwei Lun-mei',
     'Atriz',
     'Secret',
-    'Festivais Internacionais',
+    'Festivais Internacionais de Cinema',
     'Atriz de Método',
   ]
 subcategory: '電影與戲劇'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/桂綸鎂.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:e251e2c4f0adef8b'
 sourceBodyHash: 'sha256:5d6fb52db605d429'
-translatedAt: '2026-10-22T18:31:59+08:00'
+translatedAt: '2026-12-16T11:30:33.031719+00:00'
 ---
 
 # Gwei Lun-mei: Uma estrela de método discreta e resiliente

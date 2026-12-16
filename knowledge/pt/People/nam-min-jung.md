@@ -1,14 +1,14 @@
 ---
 title: 'Nam Min-jeong'
-description: 'A representante coreana que permaneceu no sistema Fubon por várias temporadas, transformando "popularidade de curto prazo" em "presença previsível" como modelo de cheerleading profissional.'
+description: "Membro sul-coreana de cheerleading, formando junto com Lee Ah-young e Lee Ju-eun o núcleo de apoio coreano do Fubon Angels. Sua palavra-chave não é 'viralização', mas sim 'continuidade': em 2026, quando o Fubon manteve sua configuração central de talentos coreanos, ela ainda estava no elenco principal, indicando que sua função foi institucionalizada e não apenas um experimento de mercado de curto prazo; na coletiva de imprensa de abertura da temporada, vários membros coreanos saudaram o público em chinês, e ela se apresentou em taiwanês. Ela fez com que o conceito de 'apoio coreano' perdesse o caráter temporário e ganhasse uma rotina profissional — a primeira onda de talentos coreanos foi uma novidade, mas a dela é o novo normal, e o normal é a força que realmente altera estruturas culturais."
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Figuras populares',
+    'Personalidades Populares',
     'Nam Min-jeong',
     'Coreia do Sul',
-    'cheerleading',
+    'Cheerleading',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/南珉貞.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:6b588911c485c4d9'
 sourceBodyHash: 'sha256:3582a490ea4120f2'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T11:39:21.216650+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A palavra-chave de Nam Min-jeong não é "explosão de popularidade", é "continuidade". Ela ocupou continuamente posições de alta visibilidade no Fubon, fazendo com que as cheerleaders coreanas em Taiwan deixassem de ser um assunto pontual para se tornarem uma rotina profissional previsível.

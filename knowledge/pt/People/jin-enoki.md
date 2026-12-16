@@ -1,16 +1,16 @@
 ---
-title: 'Enoki (金針菇)'
-description: 'Com narrativas de vida em Taiwan, ela acumulou influência na casa dos milhões, transformando "coreanos em Taiwan" de manchete de jornal em tipo de conteúdo para acompanhar no dia a dia.'
+title: 'Jin Zhen Gu'
+description: 'YouTuber de nacionalidade sul-coreana residente em Taiwan, que gere o canal "Han Gou Ei Jin Zhen Gu". Sem depender de agências ou sistemas de gestão, utiliza o chinês para transformar língua, gastronomia e interações sociais em narrativas de vida, transformando a figura do "sul-coreano em Taiwan" de uma narrativa jornalística isolada num tipo de conteúdo em constante atualização. Em abril de 2026, lançou o single "Ah Jin Jia", incorporando situações de "pequeno colapso" no dia a dia em Taiwan, como semáforos vermelhos intermináveis ou perder o bilhete da lotaria, numa faixa de música dance. O jornal Liberty Times reportou sobre ela com o título "Guia de Sobrevivência em Taiwan", dando continuidade ao seu percurso de compreender Taiwan através das experiências quotidianas.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Figuras populares',
-    'Enoki',
+    'Personalidades Populares',
+    'Jin Zhen Gu',
     'Coreia do Sul',
     'YouTuber',
-    'coreanos em Taiwan',
-    'novos meios',
+    'Sul-coreanos em Taiwan',
+    'Novas Mídias',
     'Taiwan',
   ]
 subcategory: '流行人物'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/金針菇.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a4d0a0070adaa30d'
 sourceBodyHash: 'sha256:4b10f11517195560'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T11:34:33.745995+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Enoki (Jin) não é uma jogadora coreana importada nos gramados, mas uma criadora de longa distância nas plataformas. Ela usa o chinês para registrar a vida em Taiwan, transformando "coreanos em Taiwan" em um tipo de conteúdo sustentável para acompanhamento de longo prazo, com influência que ultrapassa um único vídeo ou evento.

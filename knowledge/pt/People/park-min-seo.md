@@ -1,16 +1,16 @@
 ---
 title: 'Park Min-seo'
-description: 'Sob o nome "Mingo", ingressou nas Wing Stars do TSG Hawks, assumindo no sistema de estádio local do sul o papel de diretora de performance e jogadora estrangeira coreana, apresentando outra via para a "institucionalização de jogadoras estrangeiras" nas cheerleaders da CPBL.'
+description: 'Cheerleader sul-coreana que se juntou ao time Wing Stars sob o nome de "Mingo". O clube anunciou sua entrada durante a coletiva de imprensa de fundação, com reportagens mencionando a estrutura da equipe e treinamentos na Coreia do Sul, demonstrando que o recrutamento de talentos estrangeiros não é apenas sobre exposição individual, mas sim um conjunto completo de infraestrutura de palco e processos de treinamento. Suas declarações foram descritas como uma declaração de estreia de alta confiança. Seu significado reside em integrar cheerleaders sul-coreanas na narrativa do campo de jogo no sul de Taiwan — sem copiar o modelo de popularidade do norte, mas reconstruindo a confiança e os pontos de memória do público em relação aos talentos estrangeiros em um ambiente de estádio diferente.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'figuras populares',
+    'Personalidades Populares',
     'Park Min-seo',
     'Mingo',
     'Coreia do Sul',
-    'cheerleading',
-    'TSG Hawks',
+    'Cheerleader',
+    'Wing Stars',
     'Wing Stars',
     'CPBL',
   ]
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴旻曙.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:9b7fc7c2dcfd2ba4'
 sourceBodyHash: 'sha256:88c017dc32e26447'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T11:44:32.445901+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A mídia e os materiais públicos do clube costumam apresentar esta integrante coreana como "Mingo / Park Min-seo". Ela surgiu no planejamento de jogadoras estrangeiras após a formação das cheerleaders Wing Stars do TSG Hawks, compondo, junto com An Chi-hyeon e outras, o forte elenco de performance voltado ao público.
