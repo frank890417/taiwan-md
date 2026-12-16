@@ -1,6 +1,6 @@
 ---
 title: '動物園と展示動物の倫理'
-description: '鉄格子の象からXparkのクラゲの壁まで——台湾は人間と展示される動物との関係を再定義している'
+description: '台湾における展示動物の問題は、ここ100年で最大の思想革命を迎えています。1914年の円山の鉄格子の展示から、2019年の新竹動物園による「檻のない」リニューアル、そして2020年のXpark開園に伴う福祉を巡る論争まで。現在、台湾には鯨豚の展示業者が2社しか残っておらず、許可は2026年に期限を迎えます。遠雄がイルカの保護基地へと転換を図る一方で、野柳では2024年に小イルカの繁殖が確認されながら、科された罰金はわずかNT$10,000でした。2016年の「動物展示管理辦法」制定から現在に至るまで、台湾全土の動物福祉検査員は20名にも満たず、法律上、動物は依然として「物」として扱われています。檻からの解放と共生へ向かうプロセスは、展示される生命に対して台湾がどのように向き合うかという試練となっています。'
 date: 2026-03-18
 category: 'Society'
 tags:
@@ -11,7 +11,7 @@ tags:
     'Xpark',
     '台北市立動物園',
     '動物倫理',
-    '新竹市立動物園',
+    '新竹動物園',
   ]
 subcategory: '動物與倫理'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/動物園與展演動物倫理.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b076489bbe1ed9ab'
 sourceBodyHash: 'sha256:22cb1d3079c57386'
-translatedAt: '2026-12-13T09:10:03+08:00'
+translatedAt: '2026-12-16T16:10:02.893840+00:00'
 ---
 
 # 動物園と展示動物の倫理
