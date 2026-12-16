@@ -1,6 +1,6 @@
 ---
-title: 'Contemporary Art in Taiwan'
-description: "From the Museum of Contemporary Art, Taipei to the Venice Biennale's Taiwan Pavilion, Taiwan's contemporary art holds a distinctive position on the global stage."
+title: 'Taiwanese Contemporary Art'
+description: 'An art ecosystem that flourished after the lifting of martial law. From the opening of the Taipei Fine Arts Museum in 1983 to the rise of alternative spaces, Taiwanese artists have expanded on political, ethnic, and gender issues through their experiences with colonialism, martial law, and democratization. Since 1995, Taiwan has continuously participated in the Venice Biennale, though it appeared as a parallel exhibition in 2003 due to Chinese intervention. Hsin-Chien Huang''s VR work "Samsara" won an honorable mention at the Prix Ars Electronica in 2022. Semiconductor technology nurtures new media creation, while Austronesian connections and decentralization trends loosen Taipei''s central status, allowing historical trauma to become a language for dialogue with the world.'
 date: 2026-03-17
 category: 'Art'
 tags: ['art', 'contemporary', 'culture', 'museums']
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3041eabbe02feebf'
 sourceBodyHash: 'sha256:71f7a0b38a49387b'
-translatedAt: '2026-09-19T11:59:01+08:00'
+translatedAt: '2026-12-16T05:35:33.471546+00:00'
 ---
 
 # Contemporary Art in Taiwan

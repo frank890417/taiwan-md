@@ -1,27 +1,27 @@
 ---
-title: Post-Martial-Law Taiwanese Literature
-category: Art
+title: 'Taiwanese Literature After Martial Law'
+description: 'Following the lifting of martial law, Taiwanese literature underwent a transformation. With the end of 38 years of martial law on July 15, 1987, taboos surrounding politics, gender, and native languages were loosened. Lan Po-jou''s "Song of the Wagon" traces the legacy of the White Terror, while Chu Tien-wen''s "Notes of a Stranger" won the first Taipei Times Literary Million Novel Award with its queer narratives; meanwhile, Indigenous writers began reinterpreting their own cultures through Chinese. The lifting of press censorship in 1988 expanded publication spaces, though market forces and literary awards also introduced pressures of commodification and standardization. This newfound freedom brought not immediate answers, but a long-term struggle over identity and artistic value.'
+date: 2026-03-18
+category: 'Art'
 tags:
   [
     'Literature',
-    'Martial Law',
-    'Nativism',
+    'Lifting of Martial Law',
+    'Localization',
     'Political Literature',
-    'Multicultural Literature',
+    'Diverse Literature',
   ]
 subcategory: '文學'
-date: 2026-03-18
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 readingTime: 8
-description: Thirty-eight years of repression lifted in a single night, and literature erupted — but freedom is not the same as liberation from constraint, and new challenges quietly arrived
-translatedFrom: Art/解嚴後台灣文學.md
-sourceCommitSha: '4d7fab8e'
+translatedFrom: 'Art/解嚴後台灣文學.md'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:b88e9dbdbb8fa20c'
 sourceBodyHash: 'sha256:c355aaf2378be217'
-translatedAt: '2026-05-16T21:50:00Z'
-author: 'Taiwan.md'
-featured: false
+translatedAt: '2026-12-16T05:15:24.910632+00:00'
 ---
 
 # Post-Martial-Law Taiwanese Literature

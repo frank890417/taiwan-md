@@ -1,9 +1,9 @@
 ---
-title: 'Taiwan Indigenous Mythology: Oral Epics from the Flood to the Creation'
-description: "Taiwan's indigenous mythology is not merely ancient story — it is a living fossil of ethnic memory and cultural transmission, carrying the wisdom and worldview of peoples living in harmony with nature."
+title: 'Taiwan Indigenous Mythology: Oral Epics from the Great Flood to Creation'
+description: "Oral epics of Taiwan's Indigenous peoples, ranging from the Atayal legend of ancestors born from a giant rock at a 'split cliff,' to the Amis Malan tribe's tale of sibling marriage and humans born from white stones after a flood, to the Bunun legends of a giant snake damming a river and Kaipisi shooting down the sun. These stories illustrate various tribes' understandings of creation, catastrophe, and natural order. The sun, once shot, transformed into the moon, teaching people to plant millet and perform rituals according to lunar phases, guiding humanity toward reconciliation with nature. Passed down through generations without fixed texts, these stories evolve alongside language and lifestyles, serving as living culture that maintains ethnic identity, social norms, and the relationship between humans and the land."
 date: 2026-04-17
 category: 'Culture'
-tags: ['indigenous peoples', 'mythology', 'oral literature', 'Taiwan culture']
+tags: ['Indigenous Peoples', 'Mythology', 'Oral Literature', 'Taiwan Culture']
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/原住民神話.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3ad9f28eb81ce704'
 sourceBodyHash: 'sha256:93356a93ce6ebf61'
-translatedAt: '2026-11-05T08:23:55.126145+00:00'
+translatedAt: '2026-12-16T05:31:48.818519+00:00'
 ---
 
 > **30-Second Overview:** Taiwan, an island of geographic diversity, is also a treasury of cultural mythology. From the Atayal's rock-splitting creation to the Bunun's legend of shooting the sun, from the Amis's great flood and sibling marriage to the Atayal's flood sacrifice — these oral epics not only shaped each ethnic group's cosmology but reflect their profound interactions with and adaptive wisdom toward the natural environment. These myths are indispensable keys to understanding Taiwan's indigenous cultures.

@@ -1,6 +1,6 @@
 ---
-title: 'Beida Special Zone: Thirty Years of Urban Planning and University Town Life Experiments'
-description: 'From the historic Longenpu battlefield in 1895 to the University City MRT station in 2026, this is an in-depth encyclopedia about land, aesthetics, and selective identity.'
+title: 'Baoding Special Zone: Thirty Years of Urban Planning and University Town Living Experiments'
+description: 'The Sanxia University Town and Baoding Special Zone span across Sanxia and Shulin in New Taipei City. From the Long''enpu Battlefield in 1895 to a rezoned area once jokingly called the "Baida Wasteland," development has followed the blueprint of Heidelberg, Germany, since 2000. Xueqin Road, approximately 1.2 km long and 76 meters wide, features an 18-meter building setback on both sides to create an Artistic Avenue. However, urban planning changes and floor area ratio transfers have allowed high-rises of over 20 stories to emerge in blocks originally limited to about 7 stories. As the population approaches 52,000 and the Sanxing Line prepares to open, this experiment in aesthetics and livability still faces challenges such as overcrowded school districts, gentrification, and selective identity.'
 date: 2026-04-29
 category: 'Geography'
 tags:
@@ -8,16 +8,16 @@ tags:
     'Sanxia',
     'Shulin',
     'National Taipei University',
-    'Art Avenue',
-    'Sanguang Line',
+    'Artistic Avenue',
+    'Sanxing Line',
     'Star School District',
     'Architectural Aesthetics',
-    'Rail Transit Economy',
+    'Transit-Oriented Economy',
     'Gentrification',
     'Selective Identity',
     'Ying Wang Gong',
-    'Religious Procession',
-    'Plumeria',
+    'Temple Procession',
+    'Plum Yew',
   ]
 subcategory: '城市與人文地理'
 author: 'idlccp1984'
@@ -28,10 +28,10 @@ readingTime: 18
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/北大特區.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d1c3a58bde03254b'
 sourceBodyHash: 'sha256:5edd055f43181f0e'
-translatedAt: '2026-11-19T02:33:28.924261+00:00'
+translatedAt: '2026-12-16T05:10:08.679291+00:00'
 ---
 
 > **30-Second Overview:**

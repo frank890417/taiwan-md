@@ -1,28 +1,28 @@
 ---
-translatedFrom: 'Culture/族群（閩南客家原住民外省新住民）.md'
-sourceCommitSha: '1febe45b'
-sourceContentHash: 'sha256:f2be686b40b1bfa3'
-sourceBodyHash: 'sha256:85fe560e3164601c'
-translatedAt: '2026-05-16T22:19:17Z'
-title: 'Ethnic Groups (Minnan, Hakka, Indigenous, Mainlanders, New Immigrants)'
-description: "An apology ceremony, a march of ten thousand, 570,000 new families — Taiwan's ethnic story is far more complicated than 'multicultural harmony' suggests."
+title: 'Ethnic Groups (Hoklo, Hakka, Indigenous, Waisheng, and New Immigrants)'
+description: 'Taiwan''s ethnic relations: the "four major ethnic groups" did not form naturally but were a political narrative framework proposed in 1993, dividing the population into Indigenous, Hoklo, Hakka, and Waisheng (Mainlanders). In 1994, "Mountain People" (Shanbao) were officially renamed "Indigenous Peoples," and in 2016, the President apologized to Indigenous peoples on behalf of the government. In 1988, over ten thousand people participated in the Hakka Mother Tongue Movement, and by 2024, the number of new immigrants has reached 570,000. While these classifications provide a shared language for self-description, they also omit groups such as the Plains Indigenous peoples; as languages continue to fade and intermarriage and multiple identities redraw boundaries, defining who counts as "us" remains a question that must be renegotiated by every generation.'
 date: 2026-03-30
+category: 'Culture'
 tags:
   [
-    'culture',
-    'ethnic groups',
-    'indigenous peoples',
+    'Culture',
+    'Ethnicity',
+    'Indigenous Peoples',
     'Hakka',
-    'Minnan',
-    'mainlanders',
-    'new immigrants',
+    'Hoklo',
+    'Waisheng',
+    'New Immigrants',
   ]
 subcategory: '族群文化'
-category: 'Culture'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-30
 lastHumanReview: true
+translatedFrom: 'Culture/族群（閩南客家原住民外省新住民）.md'
+sourceCommitSha: 'e70aa70f00'
+sourceContentHash: 'sha256:f2be686b40b1bfa3'
+sourceBodyHash: 'sha256:85fe560e3164601c'
+translatedAt: '2026-12-16T05:17:33.188034+00:00'
 ---
 
 # Taiwan's Ethnic Groups

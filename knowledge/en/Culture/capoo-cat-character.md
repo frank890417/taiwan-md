@@ -1,9 +1,10 @@
 ---
-title: "Kapo: How a Cat That Isn't Quite a Cat Became Taiwan's Chat Language"
-description: "From the original sticker launched in 2014 to comics, games, exhibitions, and Kapo House, how Yala made a character that is both cat and bug inhabit Taiwan's daily conversations."
+title: "Gabo: How a Cat That Doesn't Look Like a Cat Became Part of Taiwanese Chat Language"
+description: "Created by Yara, the 'Cat-Worm' published its first comic on Bahamut in 2014 and released its first set of original LINE stickers that same year. This blue character, which looks like both a cat and a worm, has six legs and is gluttonous, mischievous, and can even swallow its friends. In 2015, it won the short story category of the LINE Webtoon comic competition. Between 2015 and 2020, it serialized 524 episodes and expanded into games, books, exhibitions, collaborations, and the Gabo House. It evolved from an emotional reaction used in chats into a physical brand, proving that cuteness doesn't need to smooth over one's edge to help express those indescribable daily emotions."
 date: 2026-08-15
 category: 'Culture'
-tags: ['Kapo', 'Catbug', 'LINE Stickers', 'Taiwan Original Character', 'Yala']
+tags:
+  ['Gabo', 'Cat-Worm', 'LINE Stickers', 'Taiwanese Original Character', 'Yara']
 subcategory: '網路文化與原創角色'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +18,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TR_timetable_and_Bugcat_Capoo_suitcase_at_Platform_3,_Taipei_Station_20251026.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/咖波.md'
-sourceCommitSha: '6d762f5ac'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:00421195123cb8ed'
 sourceBodyHash: 'sha256:ce8848a5d2ba18da'
-translatedAt: '2026-09-11T16:52:20+08:00'
+translatedAt: '2026-12-16T05:13:26.830177+00:00'
 ---
 
 # Kapo: How a Cat That Isn't Quite a Cat Became Taiwan's Chat Language

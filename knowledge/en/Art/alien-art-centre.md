@@ -1,9 +1,9 @@
 ---
-title: 'The Golden Horse Hotel Contemporary Art Museum: From Farewell Station to Artistic Paradise'
-description: 'A Cold War military station that witnessed farewells and reunions, awakened after twenty years of slumber by a father and daughter, and is now a top recommendation from Lonely Planet in Kaohsiung.'
+title: 'Kinma Guest House Contemporary Art Museum'
+description: "A Cold War military station, the Kinma Guest House in Kaohsiung was opened in 1967 and served as a farewell point for soldiers heading to Kinmen and Matsu for 31 years. After retiring from service in 1998 and falling into disuse since 2012, it gradually became a ruin. Father and daughter Shao Yong-tian and Shao Ya-man used traditional craftsmanship to restore the pebble dash and terrazzo, transforming the enclosed military quarters into a light-filled, ventilated mouth-shaped corridor. In 2018, it was reborn as a private contemporary art museum. In 2020, Lonely Planet rated it as Kaohsiung's top art museum; from seeing off soldiers to hosting international exhibitions, the architecture itself is an exhibit of memory, forgetting, and rebirth."
 date: 2026-03-22
 category: 'Art'
-tags: ['Contemporary Art', 'Museum', 'Kaohsiung', 'Cultural Space']
+tags: ['Contemporary Art', 'Art Museum', 'Kaohsiung', 'Cultural Space']
 subcategory: '策展與教育'
 author: 'Taiwan.md'
 featured: false
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%A6%AC%E8%B3%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/金馬賓館當代美術館.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d009712e64112e84'
 sourceBodyHash: 'sha256:29bdbac4c38d6b83'
-translatedAt: '2026-11-04T17:49:19.281669+00:00'
+translatedAt: '2026-12-16T05:27:41.053632+00:00'
 ---
 
 # The Golden Horse Hotel Contemporary Art Museum — From Farewell Station to Artistic Paradise
