@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T23:25:20+08:00",
-    "zhCommitHead": "9d3e9daae5",
+    "lastUpdated": "2026-12-16T23:50:56+08:00",
+    "zhCommitHead": "3a5e76543c",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1250,
+        "fresh": 1251,
         "stale": 6,
         "metadata_stale": 41,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       },
       "vi": {
@@ -76,18 +76,18 @@
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1252,
+        "fresh": 1253,
         "stale": 4,
         "metadata_stale": 42,
-        "missing": 13,
+        "missing": 12,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1206,
+        "fresh": 1207,
         "stale": 24,
         "metadata_stale": 66,
-        "missing": 15,
+        "missing": 14,
         "orphan": 0
       },
       "ar": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1158,
+        "fresh": 1159,
         "stale": 29,
         "metadata_stale": 110,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       }
     },
@@ -38163,8 +38163,8 @@
           "sourceContentHash": "sha256:b69af98e77b8740c",
           "sourceBodyHash": "sha256:da607c686aae102c",
           "translatedAt": "2026-12-16T02:46:02+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3a5e7654",
+          "translationLastModified": "2026-12-16T23:25:20+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 15265,
@@ -224317,7 +224317,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Geography/wuri.md",
+          "translatedFrom": "Geography/烏日.md",
+          "sourceCommitSha": "f2c6202f1b",
+          "sourceContentHash": "sha256:67c8ac0f62b697cc",
+          "sourceBodyHash": "sha256:f6a636888c132b54",
+          "translatedAt": "2026-12-16T02:46:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 24251,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Geography/wuri.md",
@@ -243592,7 +243605,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Culture/ancestral-spirits.md",
+          "translatedFrom": "Culture/祖靈.md",
+          "sourceCommitSha": "2458b9d641",
+          "sourceContentHash": "sha256:8393cb8a0e436635",
+          "sourceBodyHash": "sha256:0f05546e222be139",
+          "translatedAt": "2026-12-16T15:42:06.862380+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 87950,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Culture/ancestral-spirits.md",
@@ -245111,7 +245137,20 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Culture/mengjia-longshan-temple.md",
+          "translatedFrom": "Culture/艋舺龍山寺.md",
+          "sourceCommitSha": "42bc88bd02",
+          "sourceContentHash": "sha256:5ee0275f2bb2fa89",
+          "sourceBodyHash": "sha256:d989493925011e07",
+          "translatedAt": "2026-12-16T02:45:58+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 32336,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/mengjia-longshan-temple.md",
@@ -258587,7 +258626,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Culture/mandarin-language-movement.md",
+          "translatedFrom": "Culture/國語運動.md",
+          "sourceCommitSha": "77532a7ce0",
+          "sourceContentHash": "sha256:b2e708e39372a379",
+          "sourceBodyHash": "sha256:ec0cbe545a2c1fae",
+          "translatedAt": "2026-12-16T02:46:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 36567,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
