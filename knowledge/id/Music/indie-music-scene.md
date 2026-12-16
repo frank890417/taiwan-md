@@ -1,16 +1,16 @@
 ---
-title: 'Musik Independen Taiwan: Bagaimana Sebuah Toko Rekaman yang Tidak Mampu Membayar Gaji Berhasil Membuka Telinga Seluruh Pulau'
-description: 'Dari petualangan menanggung utang NT$300.000 di Crystal Records, hingga sold out-nya rilisan pertama No Party For Cao Dong di kedai kopi; 35 tahun musik independen Taiwan bukanlah kisah kebangkitan, melainkan pertaruhan panjang sekelompok orang untuk memastikan "suara yang tak terlihat dapat didengar".'
+title: 'Musik Independen Taiwan: Bagaimana Sebuah Toko Rekaman yang Tak Mampu Membayar Gaji, Membuka Telinga Seluruh Pulau'
+description: 'Sebuah toko rekaman yang tidak mampu membayar gaji, namun menumbuhkan ekosistem musik seluruh pulau: Pada tahun 1986, Ren Jiang-da meminjam NT$300.000 untuk mengambil alih Crystal Records; hampir setiap album mengalami kerugian, namun berhasil melahirkan Wu Bai dan Shinlin; empat puluh tahun kemudian, toko ini membawa No Party For Cao Dong yang tadinya hanya konsinyasi di kafe dan toko buku independen menjadi Album Terbaik Tahun Ini di Golden Melody Awards, serta membawa Sunset Rollercoaster yang bernyanyi sepenuhnya dalam bahasa Inggris ke Coachella. Dunia bawah tanah telah berjalan selama 17 tahun, namun pendaftaran usahanya tertulis sebagai kedai minuman; baru pada tahun 2010 saat Golden Indie Music Awards didirikan, negara mulai memberikan penghargaan bagi arus non-mainstream. Estafet yang tidak pernah terputus ini bukan bergantung pada skala industri, melainkan pada upaya membuat suara-suara yang tak terlihat menjadi terdengar.'
 date: 2026-03-29
 category: 'Music'
 tags:
   [
-    'Musik Independen',
-    'Band Underground',
-    'Rock',
-    'Live House',
-    'Label Independen',
-    'Industri Musik',
+    'musik independen',
+    'band underground',
+    'musik rock',
+    'live house',
+    'label independen',
+    'industri musik',
   ]
 subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣獨立音樂.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:88bdd9265e767c1e'
 sourceBodyHash: 'sha256:b695b6de4e086708'
-translatedAt: '2026-11-23T08:46:42+08:00'
+translatedAt: '2026-12-16T20:43:53.056321+00:00'
 ---
 
 **Ringkasan 30 Detik: Pada tahun 1986, seorang pemuda blasteran Korea-Jepang bernama Ren Chiang-ta (任將達) meminjam NT$300.000 untuk mengambil alih sebuah toko rekaman yang hampir bangkrut, memulai misi mengimpor "musik yang tidak diinginkan orang" ke Taiwan. Empat puluh tahun kemudian, ekosistem yang tumbuh dari toko tersebut (live house, label independen, StreetVoice, Golden Indie Music Awards) telah membawa band yang dulunya menjual lagu di kedai kopi menuju penghargaan Album Terbaik di Golden Melody Awards, serta membawa band asal Taipei yang bernyanyi sepenuhnya dalam bahasa Inggris ke Coachella. Empat puluh tahun musik independen Taiwan adalah sebuah estafet tanpa garis finis: setiap pelari terengah-engah, setiap pelari merasa hampir tumbang, namun tongkat estafetnya tidak pernah jatuh.**

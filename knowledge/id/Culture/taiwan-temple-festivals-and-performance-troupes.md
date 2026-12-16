@@ -20,10 +20,10 @@ lastHumanReview: true
 difficulty: 'beginner'
 readingTime: 8
 translatedFrom: 'Culture/台灣廟會與陣頭文化.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:dd389bc47ee02430'
-sourceBodyHash: 'sha256:57fa9edbc965f758'
-translatedAt: '2026-09-15T19:45:29+08:00'
+sourceCommitSha: 'b0ffce623a'
+sourceContentHash: 'sha256:155b2d674d4a0701'
+sourceBodyHash: 'sha256:29fe81ed8c4b7009'
+translatedAt: '2026-12-16T19:49:38.836621+00:00'
 ---
 
 # Perayaan Kuil dan Budaya Barisan di Taiwan
@@ -63,28 +63,28 @@ Kostum adalah perpaduan antara tradisi dan modernitas: bentuk dasarnya mempertah
 
 Tiga Pangeran Elektronik telah menjadi kartu nama budaya Taiwan secara internasional. Mereka dapat ditemukan di festival budaya Taiwan di seluruh dunia; wisatawan asing sangat menyukai pertunjukan yang memadukan tradisi dan modernitas ini, menganggapnya sebagai semangat inovasi budaya Taiwan.
 
-## Prosesi Mazu: Memori Kolektif Pulau
+## Perayaan Keliling Mazu: Kenangan Kolektif Pulau
 
-Prosesi Mazu Dajia adalah kegiatan keagamaan terbesar di Taiwan dan telah ditetapkan oleh UNESCO sebagai warisan budaya takbenda dunia. Pada tahun 2012, jumlah peserta melebihi 1,2 juta orang; jika dihitung dengan konsumsi rata-rata 2.000 dolar Tiongkok daratan per orang, skala ekonominya mencapai 2,4 miliar dolar Tiongkok daratan, dan dengan uang dupa, donasi medali emas, serta konsumsi selama perjalanan, total nilai ekonomi melebihi 4 miliar dolar Tiongkok daratan.
+Perayaan Keliling Mazu Dajia adalah kegiatan keagamaan terbesar di Taiwan. Pada tahun 2012, jumlah peserta melebihi 1,2 juta; jika dihitung dengan rata-rata pengeluaran NT$2.000 per orang, skala ekonominya mencapai NT$2,4 miliar; ditambah uang bakti, donasi medali emas, dan pengeluaran di sepanjang rute, total nilai produksi melebihi NT$4 miliar.
 
-Kepercayaan Mazu memiliki makna khusus bagi Taiwan. Sejak abad ke-17, Mazu menyebar ke Taiwan bersama imigran Minnan dan menjadi kepercayaan yang umum. Saat ini terdapat lebih dari 870 kuil Mazu di Taiwan, dengan lebih dari 10 juta penganut, hampir setengah dari total populasi.
+Keyakinan Mazu memiliki arti khusus bagi Taiwan. Sejak abad ke-17, Mazu datang ke Taiwan bersama imigran Hoklo melalui pembagian roh, menjadi keyakinan yang meluas. Saat ini Taiwan memiliki lebih dari 870 kuil Mazu, dengan penganut melebihi 10 juta jiwa, hampir setengah dari total populasi.
 
-Prosesi Mazu Dajia berangkat dari Kuil Zhenlan Dajia, melewati Changhua, Yunlin, dan Chiayi, tiba di Kuil Fengtian Xinhang, dan kembali melalui rute yang sama. Seluruh perjalanan sekitar 340 kilometer, sembilan hari delapan malam, adalah maraton keagamaan sejati[^5]. Rombongan prosesi termasuk kereta kencana dewa, Bajiang, Tiga Pangeran Elektronik, tari naga dan singa, serta pasukan drum perang—semuanya merupakan barisan yang melibatkan peserta dari seluruh Taiwan.
+Perayaan Keliling Mazu Dajia berangkat dari Kuil Zhenlan Dajia, melewati Changhua, Yunlin, Chiayi, sampai ke Kuil Fengtian Xinggang, lalu kembali melalui rute yang sama. Total jarak sekitar 340 kilometer, sembilan hari delapan malam, benar-benar maraton kepercayaan.[^5] Barisan perayaan mencakup palanquin dewa, Bajiajiang, San Taizi Musik Elektronik, tari naga tari singa, barisan drum perang, dan lain-lain, dengan peserta berasal dari seluruh Taiwan.
 
-**Baishatun Ma: Rute Ditentukan oleh Mazu**
+**Mazu Baishatun: Rute Ditentukan oleh Mazu**
 
-Berbeda dengan rute tetap Mazu Dajia, prosesi "Baishatun Ma" di Kuil Gongtian Tongxiao, Miaoli, ditentukan oleh kereta kencana Mazu yang "menentukan sendiri"—penganut mengikuti rombongan, tanpa mengumumkan rute sebelumnya; mereka bisa berbelok, berhenti, atau mempercepat kapan saja selama perjalanan, sehingga dijuluki "Supercar Merah Muda" oleh penganut. Tujuan prosesi Baishatun Ma adalah Kuil Chaotian Beigang, dengan total berjalan kaki sekitar empat hari. Ketidakpastian ini menciptakan pengalaman prosesi yang sangat berbeda dari Mazu Dajia[^6].
+Berbeda dengan rute tetap Mazu Dajia, perayaan keliling "Mazu Baishatun" dari Kuil Gongtian Tongxiao Miaoli memiliki rute yang "ditetapkan sendiri" oleh palanquin suci Mazu — para penganut mengikuti barisan palanquin, tanpa pengumuman rute sebelumnya, di tengah jalan kapan saja bisa berbelok, berhenti, atau mempercepat, dinamai dengan akrab "supercar pink" oleh umat percaya. Tujuan perayaan keliling Mazu Baishatun adalah Kuil Chaotian Beigang, perjalanan kaki total sekitar empat hari. Ketidakpastian ini membentuk pengalaman budaya perayaan keliling yang sangat berbeda dengan Mazu Dajia.[^6]
 
-**Empat Festival Rakyat Utama Taiwan**
+**Empat Perayaan Rakyat Terbesar Taiwan**
 
-| Festival               | Lokasi                                        | Ciri Khas                                                                                            |
-| ---------------------- | --------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Prosesi Mazu Dajia     | Dajia, Taichung $\rightarrow$ Xinhang, Chiayi | 1,2 juta orang, sembilan hari delapan malam, total 340 km                                            |
-| Festival Raja Donggang | Donggang, Pingtung                            | Dilakukan setiap tiga tahun, pembakaran kapal raja, "Festival Rakyat Penting" Kementerian Kebudayaan |
-| Bongpo Yanshui         | Yanshui, Tainan                               | Ribuan kembang api sekaligus, pawai dengan petasan, setiap Tahun Baru Imlek                          |
-| Qian'gu Toucheng       | Toucheng, Yilan                               | Tradisi Pudu Zhongyuan, memanjat tiang yang dilumuri minyak untuk merebut persembahan                |
+| Perayaan                      | Lokasi                           | Ciri Khas                                                                                     |
+| ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------- |
+| Perayaan Keliling Mazu Dajia  | Taichung Dajia → Chiayi Xinggang | 1,2 juta orang, sembilan hari delapan malam, total 340 kilometer                              |
+| Festival Sambut Raja Donggang | Pingtung Donggang                | Setiap tiga tahun, pembakaran kapal raja, "Warisan Budaya Penting" Kementerian Kebudayaan     |
+| Meriam Petir Yanshui          | Tainan Yanshui                   | Ribuan meriam meledak serentak, barisan petasan membawakan palanquin, setiap Tahun Baru Imlek |
+| Perebutan Guling Toucheng     | Yilan Toucheng                   | Tradisi Pudu Zhongyuan, memanjat tiang berminyak merebut persembahan                          |
 
-Selama prosesi, setiap desa di sepanjang rute menjadi tempat festival. Penduduk menyiapkan altar dupa untuk menyambut Mazu, toko-toko sementara menghentikan bisnis mereka untuk berpartisipasi dalam acara besar, sekolah libur untuk menonton, dan perusahaan mensponsori serta meminta karyawan cuti untuk berpartisipasi. Seluruh Taiwan tengah diselimuti suasana sakral Mazu selama sembilan hari.
+Selama perayaan keliling, setiap desa di sepanjang rute berubah menjadi venue perayaan. Warga menyiapkan meja bakti menyambut Mazu, toko-toko sementara tutup usaha ikut merayakan, sekolah libur untuk menonton, perusahaan men sponsori dan mengizinkan karyawan cuti ikut serta. Seluruh Taiwan tengah selama sembilan hari terselubung dalam suasana suci Mazu.
 
 ## Fungsi Sosial Perayaan Kuil
 

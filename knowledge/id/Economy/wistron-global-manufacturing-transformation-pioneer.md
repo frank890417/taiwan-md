@@ -1,13 +1,13 @@
 ---
-title: 'Wistron - Pelopor Transformasi Manufaktur Global'
-description: 'Perusahaan manufaktur elektronik terkemuka dunia yang menonjol dari sektor Acer; pendapatan tahunan melampaui triliunan dolar Taiwan Baru; menurut laporan terbaru 2025 telah naik menjadi perusahaan EMS terbesar kedua di dunia, mitra manufaktur penting di balik iPhone dan komputer Dell'
+title: 'Wistron - Pionir Transformasi Manufaktur Kontrak Global'
+description: 'Raksasa manufaktur kontrak hasil pemisahan Acer, pada 2001 dipimpin Lin Hsien-ming memisahkan diri dari divisi manufaktur kontrak Acer; pendapatan 2024 mencapai NT$1.0049 triliun, pertama kali menembus angka triliunan, laba bersih NT$17.4 miliar mencatat tinggi baru 10 tahun, karyawan global sekitar 85 ribu orang. Berdasarkan laporan 2025 menjadi EMS terbesar kedua di dunia, hanya di bawah Foxconn; basis manufaktur tersebar di 7 negara termasuk Taiwan, China Daratan, dan India, sejak 2017 merakit iPhone di Chennai. Penyebaran lintas negara menjadi benteng pertahanan dalam reorganisasi rantai pasokan, namun Dell dan Apple bersama-sama menduduki sekitar 55% pendapatan, konsentrasi pelanggan tetap menjadi tantangan selanjutnya.'
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
     'Ekonomi',
     'Perusahaan',
-    'Manufaktur Elektronik',
+    'Manufaktur Kontrak Elektronik',
     'Industri Manufaktur',
     'ODM',
   ]
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：緯創資通.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:a7fa219e195d7594'
 sourceBodyHash: 'sha256:ea0e1cf2dc2589bd'
-translatedAt: '2026-09-09T15:32:33+08:00'
+translatedAt: '2026-12-16T19:19:01.397475+00:00'
 ---
 
 > **Tinjauan 30 detik**

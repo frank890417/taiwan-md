@@ -1,33 +1,33 @@
 ---
-title: "Taipei First Girls' High School: Bagaimana Sebuah Kampus Perempuan Menyimpan Pencapaian Akademik, Tubuh, dan Memori Publik"
-description: "Dari pemilihan kolonial tahun 1904 hingga seragam hijau pertahanan udara tahun 1952, Taipei First Girls' High School bukan hanya tempat lahirnya kepemimpinan perempuan Taiwan, tetapi juga museum miniatur dari politik ruang."
+title: "SMA Putri Pertama (Taipei First Girls' High School): Bagaimana Sebuah Sekolah Perempuan Melestarikan Memori Akademik, Tubuh, dan Publik"
+description: 'Sekolah perempuan berusia seabad di Taipei ini sebelumnya adalah Sekolah Tinggi Putri Ketiga dari Sekolah Bahasa Nasional yang didirikan pada tahun 1904. Awalnya menyediakan pendidikan menengah bagi perempuan Jepang di Taiwan, dengan proporsi siswa Taiwan yang tetap sangat rendah bahkan setelah sistem sekolah bersama Jepang-Taiwan diterapkan. Gedung Guangfu selesai dibangun pada tahun 1933; pada tahun 1952, Kepala Sekolah Jiang Xuezhu mengusulkan penggantian seragam gaun hitam baju putih dengan seragam hijau tua karena lokasi sekolah yang berdekatan dengan Istana Kepresidenan menjadikannya target utama serangan udara, sehingga siswa dapat menyamar saat bersembunyi di semak-semak. Dari penyaringan era kolonial hingga pendidikan sains era Perang Dingin, hingga penggunaan puisi oleh siswa untuk menyindir penghalang jalan, di balik reputasi sekolah ternama ini terdapat tarik-ulur antara tubuh perempuan, kekuasaan, dan memori publik.'
 category: 'History'
 date: 2026-08-26
 tags:
   [
     'Pendidikan',
     'Arsitektur',
-    'Sejarah perempuan',
+    'Sejarah Perempuan',
     'Taipei',
-    'Warisan bersejarah',
+    'Situs Bersejarah',
   ]
 subcategory: '社會與日常史'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-01-01
 lastHumanReview: false
-curation: incubating
+curation: 'incubating'
 image: '/article-images/history/taipei-first-girls-high-school-gate.webp'
 rationale:
-  why_this_hook: Mulai dari posisi ruang yang unik sebagai "tetangga Istana Presiden", mengungkap bahwa kampus tidak hanya mesin akademik, tetapi juga situs di mana kekuasaan dan memori saling terjerat.
-  whats_excluded: Sengaja menghindari daftar tokoh sederhana atau statistik akademik, sebaliknya fokus pada politik ruang, dampak pendidikan sains di era Perang Dingin, dan jejak material dari regulasi gender.
-  where_it_hedges: Untuk gelar "yang pertama", membedakan dengan ketat antara posisi institusional di era kolonial Jepang dan proses pembentukan reputasi sekolah terkemuka pasca-perang.
-  whos_pushing_back: Menantang narasi biner yang menyederhanakan pendidikan perempuan menjadi hanya "pencerahan" atau "penindasan", menghadirkan kemandirian yang dikembangkan siswa di celah-celah tatanan.
-translatedFrom: History/北一女.md
-sourceCommitSha: 773dc2597
-sourceContentHash: sha256:830fa0ab2a13f52b
-sourceBodyHash: sha256:5388a158faf7af57
-translatedAt: 2026-09-09T20:38:01+08:00
+  why_this_hook: '從「總統府的鄰居」這一獨特空間位置切入，揭示校園不只是升學機器，更是權力與記憶交織的場域。'
+  whats_excluded: '刻意排除單純的名人錄或升學數據，轉而關注空間政治、冷戰科學教育的體制影響，以及性別規訓的物質痕跡。'
+  where_it_hedges: '對於「第一」的頭銜，嚴格區分日治時期的制度定位與戰後名校聲望的形成過程。'
+  whos_pushing_back: '挑戰將女子教育簡化為單純「啟蒙」或「壓迫」的二元論，呈現學生在秩序縫隙中發展出的自主性。'
+translatedFrom: 'History/北一女.md'
+sourceCommitSha: 'aa1848d0b4'
+sourceContentHash: 'sha256:de11aad3f14ac9df'
+sourceBodyHash: 'sha256:64f1c0f569ea5a00'
+translatedAt: '2026-12-16T19:35:14.969387+00:00'
 ---
 
 > **Gambaran 30 detik:** Sejarah Taipei First Girls' High School bukan sekadar daftar nama sekolah terkemuka, tetapi sebuah sejarah mikro Taiwan modern. Dari tahun 1904 sebagai penyaring elit Jepang, hingga gedung Guangfu yang dibangun tahun 1933; dari "seragam hijau" tahun 1952 yang dirancang sebagai respons pertahanan udara Perang Dingin, hingga hari ini berstatus sebagai "tetangga Istana Presiden" dengan penghalang keamanan berlapis. Kampus ini menyimpan cara tubuh perempuan diatur, bagaimana pendidikan sains di era Perang Dingin berkembang, dan bagaimana siswa mengembangkan pandangan dunia unik mereka sendiri di tepi pusat kekuasaan. [^1] [^2]

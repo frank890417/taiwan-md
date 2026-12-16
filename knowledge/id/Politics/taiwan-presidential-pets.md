@@ -1,11 +1,11 @@
 ---
-title: 'Hewan Peliharaan Presiden Taiwan: Dari Anjing Penjaga Era Otoritarian hingga "Kucing Pertama" yang Beresonansi Sosial'
-description: 'Pada 1951, seekor anjing serigala memasuki Istana Shilin sebagai pengawal Chiang Kai-shek; tujuh puluh tahun kemudian, Tsai Ing-wen membawa kucing liar bernama "Hsiang-hsiang" memasuki istana. Dari anjing militer yang melambangkan pengawasan otoritarian hingga anjing liar dan kucing yang mewakili perhatian sosial, pergantian hewan peliharaan presiden Taiwan tanpa sengaja mencerminkan lintasan demokratisasi pulau dari politik otoritarian menuju keberagaman dan kesetaraan.'
+title: 'Hewan Peliharaan Presiden Taiwan: Dari Anjing Penjaga Otoriter di Kediaman Resmi hingga Resonansi Sosial "Kucing Pertama"'
+description: 'Potret hewan peliharaan para pemimpin, mulai dari anjing penjaga yang memasuki Kediaman Shilin sekitar tahun 1951, hingga Lee Teng-hui yang memelihara lebih dari tiga puluh ekor Golden Retriever, dan anjing Taiwan "Yong-ge" milik Chen Shui-bian; hewan peliharaan secara bertahap membawa gaya pribadi dan identitas lokal. Ma Hsiao-chiu terlibat dalam kontroversi biaya khusus yang memicu perdebatan hukum, Tsai Ing-wen merawat kucing jalanan serta mengadopsi anjing pemandu dan anjing penyelamat yang telah pensiun, sementara Lai Ching-te mendampingi anjing jalanan bernama Luke hingga wafat pada usia 18 tahun. Hewan-hewan ini tidak hanya menjadi simbol citra perlindungan hewan, tetapi juga terus membawa pertanyaan mengenai penggunaan sumber daya publik dan tanggung jawab kebijakan kembali ke kediaman resmi.'
 date: 2026-06-01
 category: 'Politics'
 tags:
   [
-    'Istana Resmi Presiden',
+    'Kediaman Presiden',
     'Politik Hewan Peliharaan',
     'Perlindungan Hewan',
     'Demokrasi Taiwan',
@@ -19,10 +19,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/總統的寵物.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:85d74441bcd20040'
 sourceBodyHash: 'sha256:a651681f805672fe'
-translatedAt: '2026-11-18T23:02:18.023971+00:00'
+translatedAt: '2026-12-16T19:58:18.738777+00:00'
 ---
 
 > **Tinjauan 30 detik:** Hewan peliharaan presiden Taiwan yang berturut-turut bukan hanya anggota keluarga di istana resmi, tetapi juga sering mencerminkan citra politik dan nilai-nilai sosial. Dari anjing serigala yang bergaya wibawa di era Chiang Kai-shek, gerombolan Golden Retriever milik Lee Teng-hui, anjing Taiwan bernama "Yong-ge" (勇哥) milik Chen Shui-bian, hingga Ma Xiao-jiu milik Ma Ying-jeou, kelompok kucing dan anjing milik Tsai Ing-wen, dan anjing liar Luke milik Lai Ching-te. Daftar ini mengilustrasikan bagaimana "hewan peliharaan pertama" berkembang dari hobi pribadi sederhana menjadi bahasa politik yang mendorong perlindungan hewan dan menampilkan kehangatan rakyat.
