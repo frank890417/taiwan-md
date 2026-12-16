@@ -1,18 +1,18 @@
 ---
-title: 'Estetika Republik Tiongkok (Taiwan): Dari Bendera Kabupaten/Kota hingga Papan Reklame Sudut Jalan, Bagaimana Sebuah Pulau Mengubah Kehidupan Menjadi Mozaik Visual'
-description: 'Dari pemandangan jalan, arsitektur, bendera kabupaten/kota, papan reklame, hingga desain sektor publik, menelusuri bagaimana estetika Republik Tiongkok (Taiwan) terbentuk, dan mengapa Taiwan tidak bisa dirangkum hanya dengan kata "jelek".'
+title: 'Estetika Republik Tiongkok: Dari Bendera Kota hingga Papan Nama Jalan, Bagaimana Sebuah Pulau Menyusun Kehidupan Menjadi Puzzle Visual'
+description: 'Label satir internet, "Estetika Republik Tiongkok", bukanlah klasifikasi resmi pemerintah, melainkan kerangka pandang yang terbentuk dari papan nama dengan saturasi tinggi, jeruji besi, bangunan tambahan di atap, kabel listrik yang padat, serta bendera kota dan kabupaten. Di baliknya terdapat kebutuhan perumahan pascaperang, persaingan komersial, otonomi daerah, dan sistem tender proyek; hal ini tidak bisa hanya dirangkum dengan kata "buruk". Setelah pembongkaran jalan layang Jundao Zhongxiao pada tahun 2016, kawasan Beimen melakukan renovasi papan nama melalui partisipasi komunitas; pada tahun 2024, kawasan bisnis Guohua Youai di Tainan memperbarui 41 papan nama, sementara proyek desain kampus telah didorong sejak 2019. Titik perdebatan pemandangan jalan adalah tentang siapa yang menentukan rupa sebuah kota, dan apakah aturan dapat membiarkan kearifan lokal terus bersuara.'
 date: 2026-08-20
 category: 'Geography'
 tags:
   [
     'pemandangan jalan',
     'desain perkotaan',
-    'bendera kabupaten/kota',
-    'papan reklame',
+    'bendera kota dan kabupaten',
+    'papan nama',
     'desain publik',
     'pendidikan estetika',
-    'Daerah Khusus Beida',
-    'estetika Republik Tiongkok (Taiwan)',
+    'distrik khusus Beida',
+    'estetika Republik Tiongkok',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/中華民國美學.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:d44f393287c030ea'
 sourceBodyHash: 'sha256:764a5128969f3793'
-translatedAt: '2026-11-05T05:49:18.576389+00:00'
+translatedAt: '2026-12-16T05:12:14.759768+00:00'
 ---
 
 15 Oktober 2024, Kementerian Ekonomi mengumumkan hasil revitalisasi papan reklame Komersial Guohua You'ai Tainan, total 41 papan reklame toko diganti baru.[^1] 2016, jalan akses Jembatan Zhongxiao dihapus, Pintu Utara akhirnya kelihatan kembali dari bawah jembatan layang, area sekitarnya pun mulai ditata ulang jalan dan papan reklamenya.[^2] 29 Februari 2024, Pemerintah Kota New Taipei menetapkan Tinjauan Menyeluruh Kedua Rencana Detail Daerah Khusus Komunitas Universitas Taipei.[^3]

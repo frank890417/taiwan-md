@@ -1,32 +1,32 @@
 ---
-title: 'LINE: “Infrastruktur Digital” Taiwan yang Lahir dari Bencana Gempa'
-description: 'Dengan tingkat penetrasi lebih dari 93% di Taiwan, LINE berkembang dari aplikasi komunikasi yang menggantikan MSN menjadi gerbang kehidupan yang memadukan pembayaran, keuangan, layanan pemerintahan, dan kartu ucapan bergambar ala generasi tua, serta menjadi infrastruktur digital inti masyarakat Taiwan.'
+title: 'LINE: Infrastruktur Digital Taiwan yang Lahir dari Bencana Gempa'
+description: 'Perangkat lunak komunikasi yang lahir dari bencana gempa, LINE hadir karena kebutuhan komunikasi pasca Gempa Besar Jepang Timur 2011, dan masuk ke Taiwan pada tahun yang sama. Pada 2013, saat MSN menghentikan layanan dan WhatsApp mulai berbayar, LINE menjadi utama berkat strategi gratis dan lokalisasi. Saat ini tingkat penetrasi di kalangan penduduk Taiwan usia 15–65 tahun mencapai 93%, dari stiker lucu untuk orang tua, grup pekerjaan, hingga LINE Pay dan LINE Bank, telah menjadi gerbang kehidupan; pada 2014, Marketplace Asli lebih mendorong ekonomi stiker. Namun, ketika perangkat lunak komersial memikul peran infrastruktur, berita palsu, pencurian akun, dan monopoli platform membuat keamanan dan ke publikannya menjadi tantangan yang tak terhindarkan bagi masyarakat.'
 date: 2026-04-30
-author: 'Taiwan.md Contributors'
 category: 'Lifestyle'
-subcategory: '城市生活'
 tags:
   [
-    'aplikasi komunikasi',
-    'kehidupan digital',
+    'Aplikasi Komunikasi',
+    'Kehidupan Digital',
     'LINE Pay',
     'LINE Bank',
-    'budaya Taiwan',
-    'monopoli',
-    'keamanan informasi',
-    'warisan digital',
+    'Budaya Taiwan',
+    'Monopoli',
+    'Keamanan Informasi',
+    'Warisan Digital',
   ]
-readingTime: 15
+subcategory: '城市生活'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-04-30
 lastHumanReview: false
-featured: false
+readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/LINE.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:e36f0dcb06bdb5d7'
 sourceBodyHash: 'sha256:45c225df72a18f73'
-translatedAt: '2026-07-18T18:46:19+08:00'
+translatedAt: '2026-12-16T05:18:50.318690+00:00'
 ---
 
 > **Ikhtisar 30 detik:** LINE adalah aplikasi komunikasi yang lahir di Jepang setelah Gempa Besar Jepang Timur 11 Maret 2011. Aplikasi ini masuk ke Taiwan pada tahun yang sama, lalu memanfaatkan momentum penghentian layanan MSN dan peralihan WhatsApp ke model berbayar pada 2013 untuk menggantikan penguasa pasar sebelumnya. Kini, tingkat penetrasi LINE di kalangan penduduk Taiwan berusia 15–65 tahun mencapai 93%. Mulai dari percakapan keluarga, budaya kartu ucapan bergambar ala generasi tua, dan grup urusan pemerintahan, hingga pembayaran seluler LINE Pay dan bank digital LINE Bank, LINE telah menjadi “infrastruktur digital” dalam arti sesungguhnya. Namun, ketergantungan yang tinggi juga disertai berbagai kontroversi, seperti disinformasi, pembajakan akun, banjir iklan, warisan digital, dan monopoli pasar, sehingga masyarakat harus meninjau kembali dimensi publik dari perangkat lunak komersial ini.

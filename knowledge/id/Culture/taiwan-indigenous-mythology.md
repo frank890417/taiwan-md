@@ -1,9 +1,9 @@
 ---
-title: 'Mitologi Suku Asli Taiwan: Dari Banjir Besar hingga Epik Lisan Penciptaan'
-description: 'Mitologi suku asli Taiwan bukan sekadar cerita kuno, melainkan fosil hidup kenangan etnis dan warisan budaya, yang memuat kebijaksanaan dan pandangan hidup berdampingan dengan alam.'
+title: 'Mitologi Penduduk Asli Taiwan: Epik Lisan dari Banjir hingga Penciptaan Dunia'
+description: "Epik lisan penduduk asli Taiwan, mulai dari kelahiran leluhur dari batu raksasa di 'tempat retakan batu' suku Atayal, pernikahan saudara laki-laki dan perempuan serta kelahiran manusia dari batu putih setelah banjir di suku Amis di desa Malan, hingga ular raksasa yang membendung sungai dan kisah Kaipisi memanah matahari dalam suku Bunun. Kisah-kisah ini menyajikan pemahaman berbagai suku tentang penciptaan, bencana, dan tatanan alam. Matahari yang terkena panah berubah menjadi bulan, yang kemudian mengajarkan cara menanam milet dan melakukan ritual berdasarkan fase bulan, membawa manusia menuju rekonsiliasi dengan alam setelah masa konflik. Cerita-cerita ini diwariskan secara lisan dari generasi ke generasi tanpa teks baku, berkembang melalui variasi bahasa dan gaya hidup, serta merupakan budaya hidup yang menjaga identitas etnis, norma sosial, dan hubungan antara manusia dengan tanahnya."
 date: 2026-04-17
 category: 'Culture'
-tags: ['suku asli', 'mitologi', 'sastra lisan', 'budaya Taiwan']
+tags: ['Penduduk Asli', 'Mitologi', 'Sastra Lisan', 'Budaya Taiwan']
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/原住民神話.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3ad9f28eb81ce704'
 sourceBodyHash: 'sha256:93356a93ce6ebf61'
-translatedAt: '2026-11-05T05:00:03.169655+00:00'
+translatedAt: '2026-12-16T05:00:56.784115+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pulau Taiwan ini tidak hanya beragam secara geografis, tetapi juga merupakan permata mitologi budaya. Mulai dari penciptaan dari batu pecah suku Atayal, hingga legenda menembak matahari suku Bunun, serta banjir besar dan pernikahan saudara suku Amis, epik lisan ini tidak hanya membentuk pandangan semesta setiap suku, tetapi juga mencerminkan interaksi mendalam dan kebijaksanaan adaptasi mereka dengan alam lingkungan. Mitologi ini adalah kunci tak tergantikan untuk memahami budaya suku asli Taiwan.

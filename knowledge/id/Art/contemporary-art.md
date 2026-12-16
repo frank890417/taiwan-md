@@ -1,6 +1,6 @@
 ---
 title: 'Seni Kontemporer Taiwan'
-description: 'Dari Museum Utara Amerika hingga Paviliun Taiwan di Biennale Venesia: Posisi Unik Seni Kontemporer Taiwan di Panggung Global'
+description: 'Ekosistem seni yang berkembang pesat setelah pencabutan darurat militer, mulai dari pembukaan Museum Seni Kontemporer Taiwan pada tahun 1983 hingga munculnya ruang alternatif. Seniman Taiwan memperluas isu politik, etnis, dan gender melalui pengalaman kolonialisme, darurat militer, dan demokratisasi. Sejak tahun 1995, mereka terus berpartisipasi dalam Venesia Biennale, namun pada tahun 2003 harus beralih ke pameran paralel karena intervensi Tiongkok; karya VR Huang Hsin-chien yang berjudul "Samsara" memenangkan penghargaan kehormatan di Linz Computer Animation pada tahun 2022. Teknologi semikonduktor menyuburkan kreasi media baru, sementara koneksi Austronesia dan tren desentralisasi mulai melonggarkan dominasi pusat Taipei, menjadikan trauma sejarah sebagai bahasa untuk berdialog dengan dunia.'
 date: 2026-03-17
 category: 'Art'
 tags: ['seni', 'kontemporer', 'budaya', 'museum']
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3041eabbe02feebf'
 sourceBodyHash: 'sha256:71f7a0b38a49387b'
-translatedAt: '2026-09-19T11:59:07+08:00'
+translatedAt: '2026-12-16T05:05:07.297172+00:00'
 ---
 
 # Seni Kontemporer Taiwan

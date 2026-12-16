@@ -1,14 +1,14 @@
 ---
-title: 'Khas Kota dan Budaya Wilayah'
-description: 'Dari metropolis internasional Taipei hingga nuansa kota tua Tainan, bagaimana kota-kota Taiwan membentuk identitas lokal yang unik'
+title: 'Karakteristik Kota dan Budaya Regional'
+description: 'Peta budaya kota, Taiwan membentuk enam kota metropolitan setelah restrukturisasi lima kota besar pada tahun 2010 dan peningkatan status Taoyuan menjadi kota metropolitan pada tahun 2014, di mana sekitar tujuh puluh persen populasi terkonsentrasi di sana. Taipei adalah pusat politik, ekonomi, dan budaya; Hsinchu menjadi pusat semikonduktor karena pendirian Science Park pada tahun 1980; Tainan, yang dibangun sejak berdirinya Fort Zeelandia pada tahun 1624, pernah menjadi pusat politik Taiwan selama lebih dari dua ratus tahun; sementara Kaohsiung bertransformasi dari kota pelabuhan industri berat menuju pariwisata kreatif. Populasi di wilayah Hualien dan Taitung berjumlah sekitar 520.000 jiwa, namun memiliki pemandangan gunung dan laut yang megah serta keragaman budaya masyarakat adat. Pembagian kerja antar kota membentuk ritme kehidupan yang berbeda, sekaligus menyisakan tantangan mengenai konsentrasi sumber daya, migrasi kaum muda, dan cara melestarikan karakteristik lokal.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
     'kota',
-    'budaya wilayah',
-    'khas lokal',
-    'perkembangan perkotaan',
+    'budaya regional',
+    'karakteristik lokal',
+    'pembangunan perkotaan',
     'geografi budaya',
   ]
 subcategory: '城市與人文地理'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/城市特色與區域文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:7dadbaf276fb07ab'
 sourceBodyHash: 'sha256:755b0e65ac133cb0'
-translatedAt: '2026-11-18T14:11:04.923969+00:00'
+translatedAt: '2026-12-16T05:16:15.070349+00:00'
 ---
 
 # Khas Kota dan Budaya Wilayah

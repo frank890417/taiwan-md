@@ -1,18 +1,18 @@
 ---
-title: 'Lagu Rakyat dan Lagu Populer Taiwan: Dicuri, Lalu Didengar Dunia'
-description: 'Pada pembukaan Olimpiade 1996 bergema nyanyian kuno seorang tetua Amis Taiwan, namun Guo Ying-nan baru mengetahui suaranya terdengar 65 juta orang lewat gugatan 1998. Kisah absurd ini membayangkan nasib lagu rakyat Taiwan — dari disensor hingga mendefinisikan ulang suaranya sendiri.'
+title: 'Folklor dan Lagu Rakyat Taiwan: Dari Pencurian Karya hingga Didengar Dunia'
+description: 'Sejarah seratus tahun lagu rakyat Taiwan: Pada tahun 1996, musik latar iklan Olimpiade menggunakan nyanyian suku Amis karya Guo Ying-nan tanpa izin, sementara ia sendiri tidak mengetahuinya, hingga akhirnya menuntut hak namanya pada tahun 1998. Mundur ke era emas lagu bahasa Hokkien tahun 1930-an, di mana lagu Chun Chun 〈Taohua Qi Xue Ji〉 terjual sebanyak 70.000 hingga 80.000 keping; lagu-lagu ini kemudian diadaptasi menjadi lagu militer melalui kebijakan Jepangisasi, dan setelah masa darurat, lagu seperti 〈Siyue Wangyu〉 dilarang, yang menyebabkan Deng Yu-xian meninggal dunia pada usia 37 tahun dan Chun Chun wafat di usia muda pada 29 tahun. Lagu suku Bunun 〈Doa Panen Millet〉 telah mengubah teori asal-usul musik melalui harmoni overtone alaminya. Folklor bukan sekadar musik, melainkan kisah tentang suara yang bertahan hidup dan mendefinisikan ulang dirinya di tengah pembungkaman dan pencurian karya.'
 date: 2026-03-23
 category: 'Music'
 tags:
   [
-    'musik',
-    'lagu rakyat',
-    'lagu populer',
-    'orang asli',
-    'bahasa Taiwan',
+    'Musik',
+    'Folklor',
+    'Lagu Rakyat',
+    'Penduduk Asli',
+    'Bahasa Hokkien',
     'Guo Ying-nan',
-    'Chun-chun',
-    'suku Bunun',
+    'Chun Chun',
+    'Suku Bunun',
   ]
 subcategory: '傳統音樂'
 author: 'Taiwan.md'
@@ -23,30 +23,30 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣民謠與歌謠.md'
-sourceCommitSha: 'b93c68757e'
-sourceContentHash: 'sha256:11a00f9eaecab146'
-sourceBodyHash: 'sha256:d2d458106329d932'
-translatedAt: '2026-11-23T08:46:42+08:00'
+sourceCommitSha: '370957d358'
+sourceContentHash: 'sha256:b1b6b85c52b70c6c'
+sourceBodyHash: 'sha256:3062923b7a61819d'
+translatedAt: '2026-12-16T04:55:54.845307+00:00'
 ---
 
-> **Ringkasan 30 Detik:** Pada pembukaan Olimpiade Atlanta 1996, seluruh dunia mendengar nyanyian kuno seorang tetua Amis Taiwan, tetapi Guo Ying-nan baru mengetahui suaranya telah didengar 65 juta orang melalui gugatan hak cipta internasional pada 1998. Kisah absurd "dicuri lalu didengar dunia" ini adalah metafora sempurna nasib lagu rakyat Taiwan selama seratus tahun — disensor berkali-kali di bawah kebijakan kolonial, namun selalu berbunyi kembali di tempat tak terduga, hingga akhirnya membiarkan dunia mendengar suara paling tua dan tangguh Taiwan.
+> **Ringkasan 30 Detik:** Dalam musik latar video promosi Olimpiade Atlanta tahun 1996, dunia mendengar nyanyian kuno dari seorang tetua suku Amis Taiwan, namun Guo Ying-nan sendiri baru mengetahui suaranya telah didengar oleh seluruh dunia melalui tuntutan hukum pada tahun 1998. Kisah absurd tentang "dicuri lalu didengar dunia" ini merupakan mikrokosmos dari nasib seratus tahun musik rakyat Taiwan—dari pencapaian luar biasa dengan penjualan 80.000 keping pada era 1930-an yang murni kreatif, hingga diadaptasi menjadi lagu militer, dan akhirnya menemukan kembali suaranya sendiri pada era 1990-an.
 
-Pada malam 19 Juli 1996, saat pembukaan Olimpiade Atlanta bergema lagu 〈Return to Innocence〉 karya grup Enigma, 65 juta penonton global mendengar suara seorang tetua Amis dari Desa Maran, Taitung — Guo Ying-nan. Namun Guo Ying-nan sendiri baru mengetahui dua tahun kemudian lewat gugatan hak cipta internasional, bahwa suaranya sudah bergema ke seluruh dunia.
+Pada malam tanggal 19 Juli 1996, ketika musik latar video promosi Olimpiade Atlanta menggunakan lagu 〈Return to Innocence〉 oleh grup Enigma, seluruh dunia mendengar nyanyian kuno dari seorang tetua suku Amis asal desa Malan, Taitung—Guo Ying-nan. Namun, Guo Ying-nan sendiri baru mengetahui bahwa suaranya telah bergema di seluruh dunia melalui tuntutan hak cipta internasional dua tahun kemudian.
 
-Kisah absurd "dicuri lalu didengar dunia" ini adalah metafora sempurna nasib lagu rakyat Taiwan selama seratus tahun — dalam tekanan kebijakan kolonial beberapa kali disensor, namun total bisa berbunyi kembali di tempat tak terduga, hingga akhirnya membiarkan dunia mendengar suara paling tua dan tangguh Taiwan.
+Kisah absurd tentang "dicuri lalu didengar dunia" ini merupakan metafora sempurna bagi nasib musik rakyat Taiwan selama seratus tahun terakhir—beberapa kali dibungkam di bawah tekanan kebijakan penjajah, namun selalu mampu bergema kembali di tempat-tempat yang tak terduga, hingga akhirnya membuat seluruh dunia mendengar suara tertua dan paling tangguh dari Taiwan.
 
-## Kasus Guo Ying-nan: Kemenangan Internasional Musik Orang Asli Taiwan
+## Kasus Kuo Ying-nan: Kemenangan Internasional Musik Pribumi Taiwan
 
-1988, Taiwan mengirim "Tim Musik dan Tari Tradisional Pegunungan Republik Tiongkok ke Eropa" ke Maison des Cultures du Monde Paris, tetua Amis berusia 67 tahun Guo Ying-nan menyanyikan lagu tradisional 〈Lagu Minum Gembira〉 (Lagu Minum Orang Tua) di panggung. Penerbit musik Prancis Maison des Cultures du Monde merekam dan menerbitkan pertunjukan itu, grup musik elektronik Jerman Enigma mengambil potongan suara Guo Ying-nan, memadukannya menjadi 〈Return to Innocence〉.
+Pada tahun 1988, Taiwan mengirimkan "Delegasi Seni Tari dan Musik Tradisional Pegunungan Republik Tiongkok (Taiwan) ke Eropa" menuju Maison des Cultures du Monde di Paris. Seorang tetua suku Amis berusia 67 tahun, Kuo Ying-nan, naik ke atas panggung dan menyanyikan lagu tradisional 〈Lagu Minum dengan Gembira〉 (Lagu Minum Orang Tua). Penerbit musik Prancis, Maison des Cultures du Monde, merekam pertunjukan tersebut untuk diterbitkan, dan grup musik elektronik Jerman, Enigma, mengambil cuplikan suara Kuo Ying-nan untuk diolah menjadi 〈Return to Innocence〉.
 
-Lagu ini dirilis 1993, dipilih sebagai lagu promosi Olimpiade Atlanta 1996, bergema global. Tetapi Guo Ying-nan sendiri sama sekali tidak tahu, hingga 1996 ada warga suku yang mendengar lagu ini di radio Taiwan, baru menemukan "Eh, ini suara tetua kami!"
+Lagu ini dirilis pada tahun 1993 dan terpilih sebagai lagu promosi Olimpiade Atlanta pada tahun 1996, hingga bergema di seluruh dunia. Namun, Kuo Ying-nan sendiri sama sekali tidak mengetahuinya, sampai pada tahun 1996 seorang anggota sukunya mendengar lagu tersebut di radio Taiwan dan menyadari, "Eh, ini kan suara tetua suku kita!"
 
 > **📝 Catatan Kurator**
-> Bagian paling absurd kasus ini: musik orang asli Taiwan pertama kali "menaklukkan dunia", pihak yang bersangkutan justru tidak tahu sama sekali. Guo Ying-nan baru sadar suaranya sudah didengar 65 juta orang saat mendengar radio memutarkan lagu itu.
+> Bagian paling absurd dari kasus ini adalah: saat musik pribumi Taiwan pertama kali "menaklukkan dunia", orang yang bersangkutan sama sekali tidak mengetahuinya. Kuo Ying-nan baru menyadari bahwa suaranya telah didengar oleh seluruh dunia setelah mendengar siaran radio.
 
-Maret 1998, dibantu Direktur Utama Rock Records Zhang Pei-ren, pasangan Guo Ying-nan mengajukan gugatan pelanggaran hak cipta terhadap Enigma dan label rekaman terkait. Setelah 3 tahun perjuangan, akhirnya damai di luar pengadilan, Enigma membayar ganti rugi dan royalti, EMI Records mengakui pasangan Guo Ying-nan sebagai penyanyi, dan mencantumkan nama mereka di rilis global lagu tersebut.
+Pada Maret 1998, dengan bantuan Manajer Umum Rock Records, Chang Pei-jen, pasangan suami istri Kuo Ying-nan mengajukan gugatan pelanggaran hak cipta terhadap Enigma dan label rekaman terkait lainnya. Setelah melalui perjuangan hukum selama tiga tahun, mereka akhirnya mencapai penyelesaian di luar pengadilan; Enigma membayar sejumlah kompensasi serta royalti, sementara EMI mengakui pasangan Kuo Ying-nan sebagai penyanyi asli dan mencantumkan nama mereka dalam lagu tersebut yang diedarkan secara global.
 
-Ini adalah kali pertama musik orang asli Taiwan memperoleh hak suara subjek di pengadilan internasional. Makna sebenarnya bukan pada kemenangan, melainkan dunia pertama kali mendengar suara orang asli Taiwan bukan dari "musik dunia" sebagai objek eksotisme budaya, melainkan karena memang memiliki nilai musik universal — suara yang menembus pagar budaya, menyentuh hati manusia.
+Ini adalah pertama kalinya musik pribumi Taiwan memperoleh hak suara atas subjektivitas mereka di pengadilan internasional. Makna sesungguhnya bukan terletak pada kemenangan hukumnya, melainkan pada fakta bahwa untuk pertama kalinya dunia mendengar suara pribumi Taiwan bukan sebagai eksotisme budaya dari genre "World Music", melainkan karena musik tersebut memang memiliki nilai musikal yang universal—sebuah suara yang menembus sekat-sekat budaya dan langsung menyentuh hati manusia.
 
 ## Keajaiban Suara Suku Bunun: Menulis Ulang Sejarah Asal Muzi
 

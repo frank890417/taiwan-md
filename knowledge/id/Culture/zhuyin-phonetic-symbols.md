@@ -1,28 +1,29 @@
 ---
-title: 'Simbol Fonetik Zhuyin: Kode Aksara yang Unik bagi Taiwan'
-description: 'Sistem transkripsi fonetik yang dalam kehidupan sehari-hari kini hanya digunakan di Taiwan—bagaimana Zhuyin berkembang dari rancangan penyederhanaan aksara kuno seabad lalu menjadi kode bersama bagi 23 juta orang'
-date: '2026-03-18'
-author: 'Taiwan.md'
+title: 'Zhuyin: Kode Teks Unik Taiwan'
+description: 'Sistem fonetik harian Taiwan, Zhuyin terbentuk pada Konferensi Penyatuan Pengucapan tahun 1913, diumumkan resmi pada 1918, dan berganti nama dari "Abjad Zhuyin" menjadi nama saat ini pada 1930. 37 simbol disusun sesuai struktur fonologi bahasa Tiongkok, berasal dari penyederhanaan karakter Tiongkok kuno; setelah Daratan Tiongkok menerapkan Hanyu Pinyin pada 1958, Taiwan menjadi satu-satunya wilayah di dunia yang masih menggunakannya secara masif dalam kehidupan sehari-hari. Ia menjadi pengenalan literasi bagi siswa kelas satu selama 10 minggu pertama sekolah; metode input Zhuyin juga merupakan cara input bahasa Tiongkok paling utama di Taiwan; dari bahasa gaul internet hingga desain kreatif budaya, ia berubah dari alat ejaan menjadi kode bersama yang membawa kenangan kolektif dan identitas budaya.'
+date: 2026-03-18
 category: 'Culture'
-subcategory: '語言與文字'
 tags:
   [
     'Zhuyin',
-    'bahasa',
-    'pendidikan',
-    'identitas budaya',
-    'metode input',
-    'ㄅㄆㄇ',
+    'Bahasa',
+    'Pendidikan',
+    'Identitas Budaya',
+    'Metode Input',
+    'Bopomofo',
   ]
+subcategory: '語言與文字'
+author: 'Taiwan.md'
+difficulty: 'beginner'
 readingTime: 12
-lastVerified: '2026-03-19'
-lastHumanReview: true
 featured: true
+lastVerified: 2026-03-19
+lastHumanReview: true
 translatedFrom: 'Culture/注音符號.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:60ed5696349fd181'
 sourceBodyHash: 'sha256:220255acfc6a8977'
-translatedAt: '2026-07-18T18:59:53+08:00'
+translatedAt: '2026-12-16T05:29:51.414182+00:00'
 ---
 
 # Simbol Fonetik Zhuyin: Kode Aksara yang Unik bagi Taiwan

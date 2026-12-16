@@ -1,10 +1,18 @@
 ---
 title: 'Bahamut'
-description: 'Kelahiran, kelangsungan hidup, dan alasan komunitas ACG terbesar Taiwan semakin berkembang di era di mana Facebook dan TikTok mendominasi segalanya.'
+description: 'Komunitas game dan anime Taiwan, didirikan pada 1996 oleh mahasiswa pascasarjana ilmu komputer Chen Jian-hong sebagai situs BBS, namanya diambil dari naga dalam "Final Fantasy". Pada hari pertama 247 orang mengakses, setelah wawancara TV pada 1997 melonjak menjadi lebih dari 3.000 orang per hari; pada 2000 mendirikan Wangpu Network, hingga November 2001 baru mencapai titik impas bulanan pertama kali. Saat ini anggota melebihi 6 juta, akhir 2024 SimilarWeb peringkat 5 situs seluruh Taiwan, kategori game peringkat 1, dan memperluas ke Anime Fever serta GNN yang mengumpulkan 300 ribu artikel berita. Platform terus berevolusi, kepercayaan dengan tidak mudah menghapus postingan dan semi-otonomi moderator, tetap memberikan ruang bagi pecinta subkultur untuk berbicara hanya dengan orang yang memahami.'
 date: 2026-04-05
 category: 'Culture'
 tags:
-  ['ACG', 'game', 'anime', 'komunitas', 'internet Taiwan', 'subkultur', 'forum']
+  [
+    'ACG',
+    'Game',
+    'Anime dan manga',
+    'Komunitas',
+    'Internet Taiwan',
+    'Subkultur',
+    'Forum',
+  ]
 subcategory: '網路與數位文化'
 author: 'Taiwan.md'
 featured: false
@@ -14,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/巴哈姆特.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:6af04295a71690eb'
 sourceBodyHash: 'sha256:01a8577cdb53218c'
-translatedAt: '2026-11-05T04:15:54.787601+00:00'
+translatedAt: '2026-12-16T05:07:57.466938+00:00'
 ---
 
 # Bahamut

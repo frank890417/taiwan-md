@@ -1,30 +1,30 @@
 ---
-title: 'Budaya Penguburan Taiwan dan Pandangan Terhadap Kehidupan serta Kematian'
-description: 'Dari air mata putri anak yang dikenal sebagai Putri Putih Qin hingga pemakaman dengan pohon di Taman Cinta — orang Taiwan menghabiskan lima puluh tahun berpindhan dari pemakaman tanah ke pemakaman api, lalu menghabiskan sepuluh tahun berpindah dari menara tulang ke bawah sebuah pohon.'
+title: 'Budaya Pemakaman dan Pandangan Hidup-Mati di Taiwan'
+description: 'Revolusi sunyi dalam praktik pemakaman di Taiwan, bertransformasi dari feng shui dan penguburan tanah, pengambilan tulang, serta tangisan Shirako si putri yang berbakti, menuju kremasi dan pemakaman alam yang ramah lingkungan. Pada tahun 1970-an, pemerintah mendorong kremasi demi kesehatan masyarakat dan keterbatasan lahan, hingga tingkat kremasi mencapai 98,7% pada tahun 2019. Pada tahun 2009, Master Sheng Yen memperkenalkan metode penanaman di bawah pohon tanpa pengumuman kematian, tanpa membangun makam, dan tanpa mendirikan nisan, yang membawa pemakaman ramah lingkungan ke arus utama; pada tahun 2017, jumlah pemakaman ramah lingkungan sebanyak 9.135 kasus untuk pertama kalinya melampaui penguburan tanah, dengan akumulasi lebih dari 140.000 orang pada akhir tahun 2023. Ketika kemegahan bukan lagi satu-satunya jawaban bagi bakti anak, hak pengambilan keputusan atas kematian pun bergeser dari keluarga ke individu, di mana upacara perpisahan perlahan berubah dari ajang pamer kepada orang yang hidup menjadi cara untuk membiarkan mendiang pergi dengan tenang.'
 date: 2026-04-08
 category: 'Culture'
-subcategory: 'Culture'
 tags:
   [
-    'Penguburan',
-    'Pemakaman Ramah Lingkungan',
-    'Upacara Pemakaman',
-    'Putri Putih Qin',
-    'Imlek',
-    'Pandangan Terhadap Kehidupan serta Kematian',
+    'pemakaman',
+    'pemakaman ramah lingkungan',
+    'upacara kematian',
+    'Shirako si putri yang berbakti',
+    'Festival Qingming',
+    'pandangan hidup-mati',
   ]
+subcategory: 'Culture'
 author: 'Taiwan.md'
-readingTime: 13
+featured: false
 lastVerified: 2026-04-08
 lastHumanReview: false
-featured: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣殯葬文化與生死觀.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:c4dd3375c0cfa0a5'
 sourceBodyHash: 'sha256:a20df4f3c36414b3'
-translatedAt: '2026-07-24T23:02:15+08:00'
+translatedAt: '2026-12-16T05:26:00.460714+00:00'
 ---
 
 > **30 detik ringkasan:** Pada tahun 2009, Bhi'wara Seng Yen (聖嚴法師) meninggal. Ia meninggalkan amanah yang sangat singkat: "Tidak mengumbarkan nama, tidak membangun makam, tidak menuliskan pembaca." Tulangnya ditanam di bawah sebuah pohon, tidak ada nama yang tertera. Pada tahun itu, tingkat pembakaran orang di Taiwan hampir mencapai sembilan puluh persen, dan pada tahun 2024, angka itu melonjak menjadi 98,7% — hampir tidak ada lagi yang memilih pemakaman tanah. Dari pasukan pengantaranan yang menari di atas pipa besi di limo elektronik, hingga anggota keluarga yang diam-diam menaburkan tulang di bawah pohon di Taman Cinta — cara orang Taiwan menghadapi kematian berubah secara dramatis dalam satu generasi.
