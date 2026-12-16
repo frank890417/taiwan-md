@@ -1,14 +1,14 @@
 ---
-title: 'Yanshui Beehive Fireworks: How a City of Fireworks Preserves the Memory of Plague on Yanshui Streets'
-description: 'Yanshui Beehive Fireworks are not merely a spectacular lantern festival display, but a folk tradition sustained by the worship of Guan Di, the craftsmanship of firework structures, local collaboration, and public safety protocols.'
+title: 'Yanshui Beehive Fireworks: How a Fortress of Fireworks Preserves Plague Memories on Yanshui Streets'
+description: 'A Tainan Lantern Festival folk custom, the Yanshui Beehive Fireworks is famous for the Guan Di (Lord Guan) patrol procession, the "plowing the beehive fireworks" ritual, and a fortress of fireworks where thousands of skyrockets launch simultaneously. Among four local origin stories, the 1885 account of welcoming Guan Di to drive away plague is the most widely accepted, though officials have not treated the legend as definitive; the current form took shape around 1936, the first "fireworks fortress" appeared in 1980, and it was registered as a folk custom in 2008. From household craftsmanship to professional fireworks crews, this fiery spectacle also faces challenges of skills transmission, crowd safety, and air pollution — tourists see the firepower, but residents guard the rules.'
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
     'Yanshui Beehive Fireworks',
     'Lantern Festival',
-    'Folk Tradition',
-    'Guan Di Worship',
+    'Folk Custom',
+    'Guan Di Belief',
     'Tainan',
   ]
 subcategory: '宗教與民俗'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/鹽水蜂炮.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:2cedbbfcbfc952b5'
 sourceBodyHash: 'sha256:d7c1a96e25224b11'
-translatedAt: '2026-09-11T02:57:49+08:00'
+translatedAt: '2026-12-16T19:42:26.327582+00:00'
 ---
 
 [Image: Yanshui Beehive Fireworks unfolding toward the crowd in the night, with participants wearing protective gear visible in the foreground. Embedded in the Markdown file]

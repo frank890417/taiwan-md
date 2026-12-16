@@ -1,6 +1,6 @@
 ---
 title: 'Human Rights and Gender Equality'
-description: "Taiwan's progression in guaranteeing human rights and gender equality, from human rights abuses under authoritarian regimes to becoming a pioneer of human rights in Asia."
+description: "Taiwan's human rights have undergone a transformation, moving past the martial law and White Terror era from 1949 to 1987. In 2009, the two international covenants were incorporated into domestic law, and in 2017, the legal framework for transitional justice was established. In 2019, Taiwan became the first country in Asia to legalize same-sex marriage; in 2020, the Constitutional Court declared the crime of adultery unconstitutional; and in 2023, same-sex couples were permitted to jointly adopt non-biological children. The #MeToo movement also prompted amendments to the three gender equality laws. However, issues such as gender recognition for transgender individuals, indigenous autonomy, and migrant worker rights remain controversial, as progress in liberal institutions is always accompanied by unfinished tasks in achieving equality."
 date: 2026-03-17
 category: 'Society'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Society',
     'Human Rights',
     'Gender Equality',
-    'Same-Sex Marriage',
+    'Same-sex Marriage',
     'Transitional Justice',
   ]
 subcategory: '人權與平等'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/人權與性別平等.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:154996399630e9d4'
 sourceBodyHash: 'sha256:2e750ef70b22356f'
-translatedAt: '2026-09-21T00:58:23+08:00'
+translatedAt: '2026-12-16T19:55:12.828906+00:00'
 ---
 
 # Human Rights and Gender Equality
