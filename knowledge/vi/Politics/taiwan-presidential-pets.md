@@ -1,11 +1,11 @@
 ---
-title: 'Thú cưng của các tổng thống Đài Loan: Từ chó chiến đấu thời độc tài đến "Mèo đầu tiên" của xã hội'
-description: 'Năm 1951, một con chó sói bước vào dinh thự Sĩ Lâm trở thành vệ sĩ của Tưởng Giới Thạch; bảy mươi năm sau, Thái Anh Văn mang theo mèo hoang "Tưởng Tưởng" nhập chủ dinh thự. Từ những chó quân sự biểu tượng sự cầm quyền độc tài đến những chó lạc và mèo đại diện cho lòng quan tâm xã hội, sự thay đổi trong các thú cưng của tổng thống Đài Loan vô tình vẽ nên quỹ đạo dân chủ của hòn đảo này từ chính trị nhân vật mạnh mẽ sang đa dạng và bình đẳng.'
+title: 'Thú cưng của Tổng thống Đài Loan: Từ những chú chó sói uy quyền tại phủ tổng thống đến sự đồng cảm xã hội từ "Đệ nhất Miêu"'
+description: 'Một bức chân dung về các thú cưng hàng đầu, từ những chú chó bảo vệ tiến vào Phủ Sĩ Lâm vào khoảng năm 1951, đến hơn 30 chú chó Golden Retriever của Lý Đăng Huy, hay chú chó Đài Loan mang tên "Dũng Ca" của Trần Thủy Biển; thú cưng dần trở thành nơi gửi gắm phong cách cá nhân và bản sắc bản địa. Ma Tiểu Cửu từng gây tranh cãi về chi phí đặc biệt dẫn đến các cuộc tranh luận pháp lý, Thái Anh Văn thu nhận mèo hoang cũng như nhận nuôi chó dẫn đường và chó cứu hộ đã nghỉ hưu, trong khi Lại Thanh Đức đã đồng hành cùng chú chó hoang Luke cho đến khi qua đời ở tuổi 18. Những động vật này vừa là biểu tượng của hình ảnh bảo vệ động vật, vừa liên tục đưa các câu hỏi về nguồn lực công và trách nhiệm chính sách trở lại phủ tổng thống.'
 date: 2026-06-01
 category: 'Politics'
 tags:
   [
-    'Dinh thự Tổng thống',
+    'Phủ Tổng thống',
     'Chính trị thú cưng',
     'Bảo vệ động vật',
     'Dân chủ Đài Loan',
@@ -19,10 +19,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/總統的寵物.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:85d74441bcd20040'
 sourceBodyHash: 'sha256:a651681f805672fe'
-translatedAt: '2026-11-18T21:48:48.029814+00:00'
+translatedAt: '2026-12-16T04:54:39.869151+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Các thú cưng của các tổng thống Đài Loan không chỉ là thành viên gia đình trong dinh thự chính thức, mà thường còn là tượng trưng của hình ảnh chính trị và giá trị xã hội. Từ chó sói uy nghi thời Tưởng Giới Thạch, đàn chó Retriever vàng của Lý Đăng Huy, chó Đài Loan tên Dũng Anh của Trần Thủy Biển, đến Mã Tiểu Cửu của Mã Anh Cửu, những chó mèo đa dạng của Thái Anh Văn, và chó hoang Luke của Lại Thanh Đức. Danh sách này vẽ nên cách "Thú cưng đầu tiên" từ từ thay đổi từ sở thích tư nhân đơn thuần thành ngôn ngữ chính trị để thúc đẩy bảo vệ động vật và thể hiện ấm áp dân sự.

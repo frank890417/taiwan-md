@@ -1,6 +1,6 @@
 ---
-title: 'Quy trình bầu cử: Từ thùng phiếu trống đến đêm kiểm phiếu, một nghi thức dân chủ với sự tham gia của toàn dân'
-description: 'Bầu cử tại Đài Loan nổi tiếng quốc tế với quy trình "kiểm phiếu thủ công" có độ minh bạch cực cao. Từ nghi thức trưng bày thùng phiếu trống trước khi bỏ phiếu, đến quá trình mỗi lá phiếu đều được giơ cao và xướng tên, đây không chỉ là việc bầu chọn lãnh đạo mà còn là nền tảng xây dựng niềm tin xã hội.'
+title: 'Quy trình bầu cử: Từ hòm phiếu trống đến việc kiểm phiếu đêm muộn, một nghi lễ dân chủ với sự tham gia của toàn dân'
+description: 'Một nghi lễ dân chủ mà toàn dân có thể chứng kiến, từ việc trưng bày hòm phiếu trống vào lúc 8 giờ sáng ngày bỏ phiếu, đến việc giơ cao từng lá phiếu và đọc tên ghi chép sau 4 giờ chiều, sau khi kết thúc lại một lần nữa trưng bày hòm phiếu trống. Tỷ lệ cử tri đi bầu trong cuộc bầu cử tổng thống trực tiếp đầu tiên năm 1996 đạt 76,04%, và năm 2024 vẫn ở mức 71,86%; lệnh cấm công bố hoặc trích dẫn các cuộc thăm dò ý kiến được áp dụng trong 10 ngày trước bầu cử, cơ quan hộ tịch sẽ tự động lập danh sách cử tri 20 ngày trước ngày bỏ phiếu. Các biểu mẫu báo cáo sau bầu cử do quản lý viên chính và giám sát viên ký tên, đóng dấu, niêm yết để tra cứu, các lá phiếu được niêm phong và hộ tống cẩn thận. Quy trình thủ công với công nghệ thấp nhưng độ minh bạch cao này giúp mỗi lá phiếu trở thành một bằng chứng vật chất có thể kiểm chứng công khai.'
 date: 2026-06-11
 category: 'Politics'
 tags:
@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Politics/選舉過程.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7a3a1a81bca2c17b'
 sourceBodyHash: 'sha256:c5c5b02c082e8e95'
-translatedAt: '2026-11-05T04:18:12+08:00'
+translatedAt: '2026-12-16T04:47:05.829828+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:**

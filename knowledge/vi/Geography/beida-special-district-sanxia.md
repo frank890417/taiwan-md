@@ -1,6 +1,6 @@
 ---
-title: 'Khu vực Đại học Bắc: Ba mươi năm quy hoạch đô thị và thử nghiệm cuộc sống thành phố đại học'
-description: 'Từ chiến trường cổ Sùng Ân Phủ năm 1895 đến thành phố đại học tàu điện ngầm năm 2026, đây là một bách khoa toàn thư sâu sắc về đất đai, mỹ học và nhận dạng lựa chọn.'
+title: 'Khu đặc khu Bắc Đại: Ba thập kỷ quy hoạch đô thị và thực nghiệm đời sống thành phố đại học'
+description: 'Thành phố đại học Tam Hiệp, khu đặc khu Bắc Đại trải dài từ Tam Hiệp (Tân Bắc) đến Thụ Lâm. Từ chiến trường Long Ân Phố năm 1895 đến khu tái quy hoạch từng bị gọi mỉa mai là "Bắc Đại Hoang", sau năm 2000, nơi đây được phát triển dựa trên bản thiết kế của Heidelberg, Đức. Đường Học Cần dài khoảng 1,2 km, rộng 76 mét, với các công trình hai bên lùi vào 18 mét để tạo nên Đại lộ Nghệ thuật; tuy nhiên, việc thay đổi quy hoạch đô thị và chuyển đổi hệ số sử dụng đất đã khiến các khu phố vốn bị giới hạn chiều cao khoảng 7 tầng nay xuất hiện những tòa nhà cao trên 20 tầng. Khi dân số tiến gần mốc 52.000 người và tuyến đường sắt Tam Anh sắp đi vào hoạt động, thực nghiệm về thẩm mỹ và khả năng đáng sống vẫn phải đối mặt với các vấn đề như quá tải trường học, chỉnh trang đô thị (gentrification) và sự đồng nhất hóa có chọn lọc.'
 date: 2026-04-29
 category: 'Geography'
 tags:
@@ -8,16 +8,16 @@ tags:
     'Tam Hiệp',
     'Thụ Lâm',
     'Đại học Đài Bắc',
-    'Đường Nghệ thuật Học Cần',
+    'Đại lộ Nghệ thuật',
     'Tuyến Tam Anh',
-    'Khu học sinh sáng',
-    'Mỹ học kiến trúc',
+    'Khu học chánh danh tiếng',
+    'Thẩm mỹ kiến trúc',
     'Kinh tế đường sắt',
-    'Sỹ tôn hóa',
-    'Nhận dạng lựa chọn',
-    'Tiếp đón Ông Cụ',
-    'Hành lễ vòng quanh',
-    'Lý Mai Thụ',
+    'Chỉnh trang đô thị',
+    'Sự đồng nhất hóa có chọn lọc',
+    'Nghênh Ngô Công',
+    'Rước kiệu',
+    'Cây Lý Mai',
   ]
 subcategory: '城市與人文地理'
 author: 'idlccp1984'
@@ -28,10 +28,10 @@ readingTime: 18
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/北大特區.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d1c3a58bde03254b'
 sourceBodyHash: 'sha256:5edd055f43181f0e'
-translatedAt: '2026-11-18T23:07:48.630160+00:00'
+translatedAt: '2026-12-16T05:12:00.244470+00:00'
 ---
 
 > **Tóm tắt 30 giây:**

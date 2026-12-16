@@ -1,27 +1,27 @@
 ---
-title: 'Văn học Đài Loan sau dỡ bỏ thiết quân luật'
-description: 'Ba mươi tám năm bị cấm đặt một đêm được bãi bỏ, sáng tác văn học bước vào thời kỳ bùng nổ — nhưng tự do không bằng vô hạn chế, thách thức mới đang âm thầm ập tới'
-author: 'Taiwan.md'
+title: 'Văn học Đài Loan sau khi bãi bỏ thiết quân luật'
+description: 'Sự chuyển mình của văn học sau khi bãi bỏ thiết quân luật: Ngày 15 tháng 7 năm 1987, sau 38 năm thiết quân luật kết thúc, các rào cản về chính trị, giới tính và ngôn ngữ mẹ đẻ cũng dần được nới lỏng. Tác phẩm "Bài ca xe ngựa" của Lam Bác Châu truy vấn về nỗi kinh hoàng trắng; "Ghi chép của người hoang dã" của Chu Thiên Văn giành giải Tiểu thuyết triệu đô của Giải thưởng Văn học Thời báo đầu tiên nhờ viết về cộng đồng LGBTQ+; trong khi các nhà văn bản địa dùng tiếng Trung để tái diễn giải văn hóa của chính mình. Việc mở cửa lệnh cấm báo chí năm 1988 đã mở rộng không gian xuất bản, song thị trường và các giải thưởng văn học cũng mang lại áp lực về thương mại hóa và khuôn mẫu hóa; sự tự do mở ra không phải là một đáp án có sẵn, mà là cuộc giằng co lâu dài giữa bản sắc và giá trị nghệ thuật.'
 date: 2026-03-18
 category: 'Art'
 tags:
   [
-    'văn học',
-    'bãi bỏ thiết quân luật',
-    'bản địa hóa',
-    'văn học chính trị',
-    'đa dạng văn học',
+    'Văn học',
+    'Bãi bỏ thiết quân luật',
+    'Bản địa hóa',
+    'Văn học chính trị',
+    'Văn học đa dạng',
   ]
 subcategory: '文學'
+author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Art/解嚴後台灣文學.md'
-sourceCommitSha: '4d7fab8ee'
-sourceContentHash: 'sha256:dbd30052b54262c80723fda0b71307e7a3edfce12fbcc395a9100a4196a41c6e'
-sourceBodyHash: 'sha256:4206d4a6ebcfbaf1f741ee5563e57ebb710a5e6a3c8b44f0dc627618c5edaf04'
-translatedAt: '2026-07-31T00:00:00Z'
+sourceCommitSha: 'e70aa70f00'
+sourceContentHash: 'sha256:b88e9dbdbb8fa20c'
+sourceBodyHash: 'sha256:c355aaf2378be217'
+translatedAt: '2026-12-16T04:40:32.113874+00:00'
 ---
 
 # Văn học Đài Loan sau dỡ bỏ thiết quân luật

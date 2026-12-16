@@ -1,9 +1,9 @@
 ---
-title: 'Cá lóc bay: Một con cá quyết định lịch mực, bữa ăn và lệnh cấm của người Đảo Hoa'
-description: 'Lễ hội cá lóc bay của người Đảo Hoa bao gồm khoảng mười một nghi lễ và ba hệ thống lệnh cấm: khi nào được đánh, ai được ăn, nấu thế nào, và khi nào phải dừng lại, tất cả đều do một con cá quyết định.'
+title: 'Cá chuồn: Loài cá định hình lịch trình, bàn ăn và những điều kiêng kỵ của người Lanyu'
+description: 'Văn hóa cá chuồn tại Lanyu lấy mùa di cư của loài cá này theo dòng hải lưu đen làm hạt nhân cho hệ thống lịch pháp của người Tao. Hàng năm, từ tháng 3 đến tháng 6, cá chuồn đi ngang qua bờ biển phía Đông, với khoảng 11 nghi lễ kéo dài từ Lễ chiêu cá vào tháng 2 cho đến Lễ kết thúc ăn cá sau Tết Trung thu. Ba loại cá chuồn có thứ bậc phân định rõ ràng; đặc biệt không được nướng khô cá chuồn vây đen. Từ việc đánh bắt, nấu trong nồi chuyên dụng, phơi khô, chia sẻ thực phẩm cho đến khi ngừng ăn đều có những điều kiêng kỵ nghiêm ngặt. Sau Lễ kết thúc ăn cá, việc ăn cá bị cấm hoàn toàn và chỉ được phép trở lại sau Lễ chiêu cá vào mùa xuân năm sau. Hệ thống lễ hội cá chuồn này đã được Bộ Nội vụ đăng ký là Di sản văn hóa phi vật thể. Một loài cá không chỉ nuôi sống cả hòn đảo mà còn thiết lập nên bản khế ước cùng tồn tại giữa con người và đại dương.'
 date: 2026-08-16
 category: 'Food'
-tags: ['Người Đảo Hoa', 'lễ hội cá lóc bay', 'Đảo Hoa']
+tags: ['Người Tao', 'Lễ hội cá chuồn', 'Lanyu']
 subcategory: '族群飲食'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Food/飛魚.md'
-sourceCommitSha: '05e6a5853'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:57f52a38fd360a40'
 sourceBodyHash: 'sha256:4f0ef8c28469111c'
-translatedAt: '2026-09-14T14:50:01+08:00'
+translatedAt: '2026-12-16T04:38:33.097496+00:00'
 ---
 
 > **30 giây tóm tắt**: Vào tháng Hai và Ba hàng năm, người Đảo Hoa đeo vương ngài bạc và cầm đèn torches ra biển, dùng nghi lễ để gọi cá lóc bay đang di chuyển theo triều đen. Lễ hội cá lóc bay bao gồm khoảng mười một nghi lễ, từ nghi lễ gọi cá đến nghi lễ ăn cuối cùng sau trăng Tết, trong thời gian này việc bắt, nấu nướng, chia sẻ và bảo quản cá lóc đều có những lệnh cấm nghiêm ngặt — hệ thống quy tắc dựa trên con cá này đã được Bộ Nội Vụ ghi nhận là di sản văn hóa phi vật thể.

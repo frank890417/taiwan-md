@@ -1,22 +1,17 @@
 ---
-translatedFrom: 'Culture/人間雜誌.md'
-sourceCommitSha: 'f712b7242'
-sourceContentHash: 'sha256:2ffcb35d7f3de902'
-sourceBodyHash: 'sha256:b931a657eacbce86'
-translatedAt: '2026-08-09T11:16:34+08:00'
 title: 'Tạp chí Nhân Gian'
-description: '47 kỳ, bốn năm, một cuộc cách mạng yên tĩnh bằng ảnh và chữ — Khởi đầu của báo cáo văn học Đài Loan'
+description: 'Tạp chí phóng sự do Trần Ánh Chân sáng lập, ra đời tại Đài Bắc vào tháng 11 năm 1985, sử dụng nhiếp ảnh và văn bản để ghi lại cuộc sống của nông dân, công nhân, người bản địa và những người bên lề đô thị, biến hình ảnh và câu chữ thành ngôn ngữ tự sự bình đẳng. Số thứ 15 xuất bản năm 1987 đã phỏng vấn Nhan Văn San, hé lộ một khía cạnh khác của Sự kiện Sân bay Đào Viên; các tác giả như Vương Tín, Quan Hiểu Vinh, Nguyễn Nghĩa Trung, Thái Minh Đức đã đặt nền móng cho truyền thống nhiếp ảnh phóng sự. Do áp lực tài chính, tạp chí ngừng xuất bản vào tháng 9 năm 1989, trong 4 năm chỉ phát hành được 47 số, nhưng đã bồi dưỡng nên cả một thế hệ sáng tạo như Lam Bác Châu, chứng minh rằng sức mạnh của việc ghi chép thầm lặng có thể tồn tại lâu hơn cả vòng đời của một tờ tạp chí.'
 date: 2026-03-19
 category: 'Culture'
 tags:
   [
     'Tạp chí Nhân Gian',
     'Trần Ánh Chân',
-    'Báo cáo văn học',
-    'Báo cáo ảnh',
+    'Văn học phóng sự',
+    'Nhiếp ảnh phóng sự',
     'Phong trào xã hội',
-    'Thập niên 1980',
-    'Dỡ bỏ thiết quân luật',
+    'Thập niên 80',
+    'Giải tỏa thiết quân luật',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -24,6 +19,11 @@ readingTime: 12
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
+translatedFrom: 'Culture/人間雜誌.md'
+sourceCommitSha: 'b5b5f55230'
+sourceContentHash: 'sha256:2ffcb35d7f3de902'
+sourceBodyHash: 'sha256:b931a657eacbce86'
+translatedAt: '2026-12-16T04:44:23.637362+00:00'
 ---
 
 # Tạp chí Nhân Gian

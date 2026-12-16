@@ -1,6 +1,6 @@
 ---
 title: 'Nghệ thuật đương đại Đài Loan'
-description: 'Từ nhà hát nghệ thuật Bắc Mỹ đến triển lãm song niên kỷ ở Venice, nghệ thuật đương đại Đài Loan chiếm vị trí độc đáo trên sân khấu toàn cầu'
+description: 'Hệ sinh thái nghệ thuật bùng nổ sau thời kỳ dỡ bỏ thiết quân luật, từ khi Bảo tàng Nghệ thuật Hiện đại Bắc Mỹ khai trương vào năm 1983 đến sự trỗi dậy của các không gian thay thế. Các nghệ sĩ Đài Loan đã mở rộng các vấn đề về chính trị, sắc tộc và giới tính thông qua trải nghiệm về thuộc địa, thiết quân luật và dân chủ hóa. Từ năm 1995, họ liên tục tham gia Triển lãm Venice Biennale, nhưng vào năm 2003, do sự can thiệp của Trung Quốc, các tác phẩm đã chuyển sang hình thức triển lãm song hành; tác phẩm VR "Luân hồi" của Huang Hsin-chien đã giành giải thưởng danh giá tại Annecy dành cho hoạt hình máy tính vào năm 2022. Công nghệ bán dẫn đã nuôi dưỡng sự sáng tạo truyền thông mới, trong khi các kết nối Nam Đảo và xu hướng phi tập trung đang làm lung lay vị thế trung tâm của Đài Bắc, biến những tổn thương lịch sử trở thành ngôn ngữ để đối thoại với thế giới.'
 date: 2026-03-17
 category: 'Art'
 tags: ['nghệ thuật', 'đương đại', 'văn hóa', 'bảo tàng']
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3041eabbe02feebf'
 sourceBodyHash: 'sha256:71f7a0b38a49387b'
-translatedAt: '2026-09-19T11:59:06+08:00'
+translatedAt: '2026-12-16T05:00:44.203155+00:00'
 ---
 
 # Nghệ thuật đương đại Đài Loan

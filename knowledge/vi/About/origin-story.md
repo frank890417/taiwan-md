@@ -1,18 +1,18 @@
 ---
-title: 'Câu chuyện khởi nguồn — Sự ra đời của Taiwan.md'
-description: 'Từ cảm hứng trong một chuyến đi dạo trên phố đến việc kiến tạo một cổng thông tin toàn diện về Đài Loan cho thế giới'
+title: 'Câu chuyện nguồn gốc — Sự ra đời của Taiwan.md'
+description: 'Kho kiến thức mã nguồn mở Taiwan.md bắt nguồn từ những ghi chép tản văn khi đi bộ của Triết Vũ (Zheyu) trên đường phố Đài Bắc vào ngày 11 tháng 3 năm 2026; ngày 17 tháng 3, dự án đã mua tên miền, thiết lập cấu trúc Astro cùng 12 danh mục chủ đề, đồng thời hoàn thành 5 bài viết về chợ đêm, thiết quân luật, dân chủ hóa, bán dẫn và sắc tộc. Ngày 18 tháng 3, dự án ghi nhận 6.777 lượt thích và 3.357 lượt chia sẻ, được Liberty Times và INSIDE đưa tin; đến ngày 27 tháng 9, dự án đã đạt mốc 1.124 bài viết tiếng Trung, bao phủ toàn diện 12 ngôn ngữ. Dự án sử dụng Markdown và tinh thần mã nguồn mở để lưu giữ những khoảnh khắc đang dần phai nhạt của Đài Loan, đồng thời tạo ra một bảo tàng nhân học kỹ thuật số dùng chung cho con người và AI.'
 date: 2026-03-17
-tags: ['về chúng tôi', 'nguồn gốc', 'taiwan-md']
+tags: ['giới thiệu', 'nguồn gốc', 'taiwan-md']
 author: 'Taiwan.md'
 readingTime: 4
 featured: true
 lastVerified: 2026-09-18
 lastHumanReview: false
 translatedFrom: 'About/緣起故事.md'
-sourceCommitSha: 'b1e3c195b7'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:516fe0ddcfa2111f'
 sourceBodyHash: 'sha256:79df44e228b1c2a6'
-translatedAt: '2026-12-12T20:19:27+08:00'
+translatedAt: '2026-12-16T05:07:21.331050+00:00'
 ---
 
 # Câu chuyện khởi nguồn của Taiwan.md
