@@ -1,17 +1,17 @@
 ---
-title: 'Zongzi'
-description: 'O zongzi de Taiwan não é apenas um alimento, mas a sobreposição de quatro memórias insulares: Minnan, Hakka, Waisheng e Indígena; cada mordida é uma viagem ao passado.'
+title: 'Zongzi (Bolinhos de Arroz)'
+description: 'O símbolo do Festival do Barco Dragão em Taiwan, um zongzi sobrepõe memórias de quatro grupos étnicos: a distinção entre os estilos do norte e do sul baseia-se no método de preparo — "cozidos ao sul e cozidos no vapor no norte" —, onde as preferências refletem identidades locais em vez de etnias; após 1949, os estilos de Huzhou e Guangdong chegaram com os militares e civis de províncias externas para as vilas de militares (Juancun); o zongzi de Tainan usa apenas arroz glutinoso, amendoim e água de folhas de curcuma; já alimentos envoltos em folhas como o cinavu do povo Paiwan não têm relação com o Festival do Barco Dragão. Em 2025, as vendas de zongzi no Mercado Agrícola do Norte superaram recordes de 190 mil unidades. A batalha anual entre os estilos do norte e do sul não é sobre qual é mais saboroso, mas sim sobre a versão da mãe na memória de cada um — essa disputa de sabores é, na verdade, um microcosmo da identidade.'
 date: 2026-04-05
 category: 'Food'
 tags:
   [
     'Festival do Barco Dragão',
-    'cultura gastronômica',
-    'Minnan',
+    'Cultura Alimentar',
+    'Hoklo',
     'Hakka',
-    'Waisheng',
-    'povos indígenas',
-    'comida festiva',
+    'Províncias Externas',
+    'Povos Indígenas',
+    'Comida Festiva',
   ]
 subcategory: '節慶飲食'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/粽子.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:417f55638e009ac3'
 sourceBodyHash: 'sha256:0a9c845f48a278d1'
-translatedAt: '2026-11-19T01:12:18+08:00'
+translatedAt: '2026-12-16T10:57:33.642652+00:00'
 ---
 
 # Zongzi

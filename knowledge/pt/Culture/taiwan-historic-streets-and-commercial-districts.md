@@ -1,12 +1,12 @@
 ---
-title: 'Cultura das ruas antigas e distritos comerciais de Taiwan'
-description: 'Dos portos prósperos da era Qing às mansões barrocas do período colonial japonês, as ruas antigas de Taiwan são uma história popular escrita em tijolos e telhas'
+title: 'Cultura das Ruas Antigas e Bairros Comerciais de Taiwan'
+description: 'Uma história popular escrita em tijolos e telhas, com mais de 30 ruas antigas bem preservadas em toda a ilha: o auge da era Qing com o lema "Primeiro Fu, Segundo Lu, Terceiro Mengjia" foi impulsionado pelos portos; as "reformas urbanas" do período colonial japonês permitiram que as casas de estilo Minnan ganhassem fachadas barrocas, criando o "Barroco Taiwanês"; a Rua Dihua começou a operar em 1851, mais de trinta anos antes da fundação de Taipei; e a decadente Jiufen renasceu após o filme "Cidade de Sadismo" vencer o Leão de Ouro em Veneza em 1989. O maior desafio é a homogeneização comercial — com salsichas e lulas grelhadas disponíveis em todos os lugares, as ruas antigas acabam se tornando mercados noturnos com uma casca histórica; a verdadeira preservação não consiste em congelar o tempo, mas em permitir que as pessoas continuem vivendo nos bairros.'
 date: 2026-03-20
 category: 'Culture'
 tags:
   [
     'ruas antigas',
-    'distritos históricos',
+    'bairros históricos',
     'preservação cultural',
     'turismo',
     'arquitetura',
@@ -17,10 +17,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Culture/台灣老街文化與商業街區.md'
-sourceCommitSha: 'fa2ca2e8e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fa410e59dc40cf80'
 sourceBodyHash: 'sha256:4c28ceadc8ee9c09'
-translatedAt: '2026-07-28T03:07:44+08:00'
+translatedAt: '2026-12-16T10:45:49.780263+00:00'
 ---
 
 # Cultura das ruas antigas e distritos comerciais de Taiwan

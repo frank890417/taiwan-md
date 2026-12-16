@@ -1,16 +1,16 @@
 ---
-title: 'A Cultura das Lojas de Conveniência em Taiwan'
-description: 'O reino das lojas de conveniência, com densidade líder global; a inovação local da 7-11 e FamilyMart redefine o estilo de vida moderno.'
+title: 'Cultura das lojas de conveniência em Taiwan'
+description: 'Com a segunda maior densidade de lojas de conveniência do mundo, há uma loja para cada 1.659 pessoas em média. Em 2025, o número total em Taiwan atingiu 14.236 lojas, sendo que Taipei registrou a maior densidade em 2019, com 6,27 lojas por quilômetro quadrado. Após a abertura da primeira 7-ELEVEN em 1980, que operou com prejuízo por muito tempo e só passou a funcionar 24 horas em 1983, a chegada da FamilyMart em 1988 estabeleceu uma rivalidade de gigantes. As lojas de conveniência evoluíram de simples locais de venda de lanches para centros de vida que oferecem pagamento de contas, retirada de encomendas e venda de ingressos; itens como onigiri e o odeng só chegaram às prateleiras em 1997. As luzes acesas tarde da noite não representam apenas negócios, mas a busca extrema dos taiwaneses pela "conveniência" e um reflexo da sociedade taiwanesa moderna.'
 date: 2026-03-19
 category: 'Lifestyle'
 tags:
   [
-    'Vida',
+    'estilo de vida',
     'loja de conveniência',
     '7-11',
     'FamilyMart',
-    'comida fresca',
-    'cultura de minimercado',
+    'alimentos frescos',
+    'cultura de conveniência',
     'vida moderna',
   ]
 subcategory: '城市生活'
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣便利商店文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:33d2f6cba1a3b0f2'
 sourceBodyHash: 'sha256:9a55ab468883045f'
-translatedAt: '2026-11-17T19:12:40.285583+00:00'
+translatedAt: '2026-12-16T10:54:13.351385+00:00'
 ---
 
 # A Cultura das Lojas de Conveniência em Taiwan

@@ -1,14 +1,14 @@
 ---
-title: 'Park Seung-eun'
-description: 'De convidada de intercâmbio a integrante oficial dos Fubon Angels, ela se destacou pela rápida adaptação e estabilidade no palco, tornando-se a representante da nova geração dos cinco pilares do reforço coreano.'
+title: 'Park Seong-eun'
+description: 'Cheerleader sul-coreana que se juntou oficialmente ao Fubon Angels em 2026, formando parte do grupo de cinco estrangeiras coreanas na abertura da temporada junto com Lee Ah-young, Lee Ju-geun, Nam Min-jeong e Lee Ho-jung. Antes de sua contratação oficial, ela já havia acumulado familiaridade por meio de atividades de intercâmbio; esse processo de "primeiro o intercâmbio, depois a oficialização" reduziu a sensação de estranheza em sua estreia formal. Na coletiva de imprensa de abertura da temporada, ela compareceu usando um tapa-olho no olho direito devido a um hordéolo (terçol); em sua primeira apresentação no jogo de abertura do estádio principal em Xinzhuang, em abril, ela admitiu que "estava tremendo em cada etapa". Seu significado não reside em uma popularidade repentina e sem contexto, mas sim no fato de ter sido vista primeiro para depois ser institucionalizada — um sinal de que o ecossistema de jogadores sul-coreanos na liga profissional de beisebol de Taiwan está passando de uma fase experimental para uma fase de normalidade.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Figuras populares',
-    'Park Seung-eun',
-    'Coreia',
-    'cheerleading',
+    'Personalidades',
+    'Park Seong-eun',
+    'Coreia do Sul',
+    'Cheerleader',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴星垠.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:887b51489bb209f2'
 sourceBodyHash: 'sha256:f656fc0bb3872e67'
-translatedAt: '2026-08-04T14:12:36+08:00'
+translatedAt: '2026-12-16T11:14:43.062227+00:00'
 ---
 
 > **Resumo em 30 segundos:** Park Seung-eun ingressou oficialmente nos Fubon Angels em 2026, tornando-se uma das cinco pilares do reforço coreano da Fubon. Sua trajetória segue uma linha clara: primeiro foi notada pelos torcedores taiwaneses, depois foi integrada oficialmente ao elenco principal da temporada. Um resumo biográfico também está disponível no verbete "Park Seung-eun" da Wikipédia.[^4]

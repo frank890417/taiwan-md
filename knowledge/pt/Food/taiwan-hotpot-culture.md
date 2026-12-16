@@ -1,9 +1,9 @@
 ---
-title: 'Hot pot de Taiwan: a história evolutiva do paladar insular numa só panela'
-description: 'Do símbolo de civilização do período colonial ao prato nacional de hoje, o hot pot de Taiwan não é apenas uma evolução do paladar, mas um microcosmo das mudanças sociais e da fusão étnica.'
+title: 'Hot Pot de Taiwan: A Evolução do Paladar da Ilha em uma Única Panela'
+description: 'Uma iguaria nacional que conquista a alma, com um valor de produção anual de dezenas de bilhões. Em 1926, Yu Shuishèng, de Gangshan, vendia carne de cordeiro usando um mastro de transporte, dando origem ao Daxin Lamb Hot Pot, um dos restaurantes de hot pot ao estilo taiwanês mais antigos que existem; durante o período de ocupação japonesa, o estilo sukiyaki tornou-se uma tendência e era visto como uma "comida civilizada"; após 1949, imigrantes de várias províncias introduziram o hot pot apimentado (mala guo) e o dabianlu, enquanto o molho satay de Chaoshan passou por um processo de "localização" para se tornar o molho essencial. Em 1979, Jiang Luning, chef pessoal de Chiang Kai-shek, abriu o primeiro restaurante de hot pot apimentado de Taiwan, o "Ning Ji"; em 1981, o Tianxi Mini Hot Pot deu início à era das porções individuais. A evolução do hot pot é um microcosmo das mudanças sociais e da fusão étnica desta ilha.'
 date: 2026-04-18
 category: 'Food'
-tags: ['hot pot', 'gastronomia de Taiwan', 'molho shacha', 'cultura alimentar']
+tags: ['Hot Pot', 'Gastronomia de Taiwan', 'Molho Satay', 'Cultura Alimentar']
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/台灣火鍋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:94b3cc7ad435a8c7'
 sourceBodyHash: 'sha256:e301e6416dd3bfb4'
-translatedAt: '2026-11-05T04:11:55.444965+00:00'
+translatedAt: '2026-12-16T11:01:47.686775+00:00'
 ---
 
 > **Visão geral em 30 segundos:** o mercado de hot pot de Taiwan atinge um valor anual de dezenas de bilhões, não sendo apenas o prato nacional que aquece o inverno, mas uma cultura alimentar adequada às quatro estações. Do «chúshāo» (鋤燒, sukiyaki) do período japonês às diversas panelas trazidas pelos imigrantes de várias províncias no pós-guerra, até aos atuais hot pots individuais e de alta gama, a história evolutiva do hot pot de Taiwan reflete as mudanças sociais e a fusão étnica desta ilha, cozinhando, por fim, o único e inconfundível «sabor de Taiwan».

@@ -1,14 +1,14 @@
 ---
-title: 'An Chi-hyun'
-description: 'Da cheerleading profissional coreana a integrante principal estrangeira do Wing Stars do TSG Hawks, ela traz experiência de atuação transnacional para o campo principal de Kaohsiung; a agenda de 2026 no Domo de Taipé também se torna ponto de observação pública para seu ajuste de lesão e papel à beira do campo.'
+title: 'Ahn Ji-hyun'
+description: 'Cheerleader de nacionalidade sul-coreana que se juntou ao Wing Stars quando o đội TSG Hawks ingressou na CPBL em 2023. Ela tem estado consistentemente na linha de frente do apoio, crescendo junto com as atividades de pré-temporada, a temporada regular e o sistema da equipe. A cobertura da coletiva de imprensa de formação descreveu seu papel de liderança com títulos como "Diretora de Apoio". Devido a uma luxação no ombro direito, durante a programação no Taipei Dome em maio de 2026, ela não pôde realizar as performances no formato habitual, ajustando sua atuação para apresentações nas laterais do campo e pós-jogo. Ela exemplifica o modelo de longo prazo para apoiadores coreanos em Taiwan — estádio fixo, marcas fixas e um ritmo de exposição constante, enfrentando custos físicos quando a densidade das partidas aumenta.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Figuras populares',
-    'An Chi-hyun',
+    'Personalidades Populares',
+    'Ahn Ji-hyun',
     'Coreia do Sul',
-    'cheerleading',
+    'Cheerleading',
     'TSG Hawks',
     'Wing Stars',
     'Kaohsiung',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/安芝儇.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:b13816d98f58f322'
 sourceBodyHash: 'sha256:56208a71719992d2'
-translatedAt: '2026-08-04T14:12:36+08:00'
+translatedAt: '2026-12-16T11:22:12.523827+00:00'
 ---
 
 > **Visão geral de 30 segundos:** Em 2023, o TSG entrou na CPBL, An Chi-hyun ingressou no sistema Wing Stars e permaneceu por longo tempo na fileira da frente. Durante maio de 2026, quando o TSG se transferiu para o Domo de Taipé, a mídia também noticiou sua narrativa de lesão de "luxação do ombro direito", cobrindo seus ajustes nas atuações à beira do campo e após os jogos, mostrando que auxiliares estrangeiros de alta popularidade também enfrentam riscos físicos e pressão de agenda.

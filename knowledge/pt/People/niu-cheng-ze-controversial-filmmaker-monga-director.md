@@ -1,9 +1,9 @@
 ---
-title: 'Niu Cheng-tse'
-description: 'Nascido em Taipé em 1966, Niu Cheng-tse estreou no entretenimento aos 9 anos. Após protagonizar filmes de sua juventude, tornou-se diretor, com o sucesso de "A Briga" (2010). Em 2018, foi acusado de agressão sexual contra uma funcionária da equipe; em 2021, recebeu uma sentença definitiva de 4 anos de prisão, sendo libertado sob condicional em janeiro de 2025.'
+title: 'Niu Cheng-ze'
+description: 'Diretor que começou como ator mirim, nasceu em Taipei em 1966 e iniciou sua carreira aos 9 anos. Em 1983, foi indicado ao prêmio de Melhor Ator Coadjuvante no Golden Horse com "A História de Xiao Bi", filme considerado uma das obras fundadoras do Novo Cinema de Taiwan; no mesmo ano, atuou em "The Sandwich Man" de Hou Hsiao-hsien. Posteriormente, tornou-se diretor, com o filme "Gangster" de 2010 arrecadando mais de NT$ 200 milhões na bilheteria e "Military Paradise" de 2014 abordando o tema dos bordéis militares. Em novembro de 2018, ele estuprou uma funcionária da equipe de filmagem de "Running Horse", sendo indiciado em 2019. Em 2021, sua sentença de 4 anos de prisão foi confirmada e ele foi encarcerado, saindo em liberdade condicional em janeiro de 2025. Com talento e controvérsia coexistindo, suas obras enfrentam uma reavaliação devido aos incidentes.'
 date: 2026-03-19
 category: 'People'
-tags: ['Niu Cheng-tse', 'diretor', 'ator', 'A Briga', 'controvérsia']
+tags: ['Niu Cheng-ze', 'Diretor', 'Ator', 'Gangster', 'Controvérsia']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/鈕承澤.md'
-sourceCommitSha: 'bf144af686'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:ed2e7615adf7bcad'
 sourceBodyHash: 'sha256:5f58e2f339079c25'
-translatedAt: '2026-12-13T05:11:39+08:00'
+translatedAt: '2026-12-16T11:25:25.217866+00:00'
 ---
 
 # Niu Cheng-tse: Um cineasta entre o talento e a controvérsia

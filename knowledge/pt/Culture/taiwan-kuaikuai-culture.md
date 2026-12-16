@@ -1,12 +1,12 @@
 ---
-title: 'Cultura Guai Guai de Taiwan: Como um Snack Verde se Tornou o Guardião da Indústria Tecnológica'
-description: 'Do computador do pós-graduando às máquinas da TSMC, por que os taiwaneses acreditam que o Guai Guai verde faz as máquinas funcionar "guai guai"?'
+title: 'A Cultura de GuaGua em Taiwan: Como o Lanche Verde se Tornou o Guardião da Indústria Tecnológica'
+description: "Um amuleto verde nas salas de servidores; de servidores a caixas eletrônicos, há sempre um pacote de GuaGua verde para pedir que as máquinas 'se comportem'. O costume remonta à Universidade de Ciência e Tecnologia antes de 1998, sendo registrado publicamente pelo China Times apenas em 2003. As regras são rigorosas: apenas o sabor coco com manteiga na embalagem verde é aceito; não pode estar vencido e é proibido comer. Em 2009, quando os computadores do Aeroporto de Taoyuan ficaram fora do ar por 36 horas, internautas culparam o fato de alguém ter comido o GuaGua da sala de máquinas. Em 2021, até a BBC fez uma reportagem especial sobre o tema. O credo dos engenheiros é: 'Mesmo que haja apenas uma chance em dez mil de funcionar, vale a tentativa' — enquanto houver falhas inexplicáveis em computadores, o Deus GuaGua continuará existindo."
 date: 2026-03-21
 category: 'Culture'
 tags:
   [
     'Cultura de Taiwan',
-    'Crenças Populares',
+    'Crenças Folclóricas',
     'Indústria Tecnológica',
     'Lendas Urbanas',
   ]
@@ -17,10 +17,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣乖乖文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:b95317cbf18e6ec7'
 sourceBodyHash: 'sha256:2856e1a6d3a978a3'
-translatedAt: '2026-08-04T20:19:12+08:00'
+translatedAt: '2026-12-16T11:10:17.829774+00:00'
 ---
 
 > **Resumo em 30 segundos**: Em Taiwan, desde instrumentos de precisão hospitalares até caixas eletrônicos bancários, onde há máquinas pode-se ver um pacote de Guai Guai verde. Essa cultura única surgiu no final dos anos 1990, quando engenheiros acreditaram que o trocadilho de "Guai Guai" faria os equipamentos "funcionarem comportadinhos" (guai guai), e hoje até a BBC dedica reportagens a esse fenômeno taiwanês.

@@ -1,14 +1,14 @@
 ---
-title: 'Byun Ha-ryul'
-description: 'Da representante de reforço coreano dos CTBC Brothers à renovação entre temporadas, além da alta popularidade, ela admitiu em entrevistas públicas como a saúde da família afeta seu humor, revelando a real pressão sobre trabalhadores de torcida organizada.'
+title: 'Bian Ha-ryul'
+description: 'Uma das principais integrantes sul-coreanas das Passion Sisters, do CTBC Brothers. Ela permaneceu na lista de titulares quando o novo elenco foi anunciado antes da temporada de 2026, sendo uma peça fixa na configuração entre as temporadas. Em uma coletiva de imprensa antes da temporada, ela mencionou o World Baseball Classic e disse que, após viver em Taiwan por um tempo, desenvolveu um profundo carinho por esta terra; também admitiu estar desanimada devido ao estado de saúde debilitado de seu avô, o que preocupa sua mãe. Enquanto o público espera que as cheerleaders sejam sempre positivas, ela explicou claramente quando "não estava bem", permitindo que os fãs vissem o custo emocional do trabalho de apoio sob constante escrutínio.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Figuras populares',
-    'Byun Ha-ryul',
-    'Coreia',
-    'torcida organizada',
+    'Personalidades',
+    'Bian Ha-ryul',
+    'Coreia do Sul',
+    'Cheerleaders',
     'CTBC Brothers',
     'Passion Sisters',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/邊荷律.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:860b8c0055b0c881'
 sourceBodyHash: 'sha256:34601056f655cc89'
-translatedAt: '2026-08-04T14:12:36+08:00'
+translatedAt: '2026-12-16T11:18:29.945396+00:00'
 ---
 
 > **Resumo em 30 segundos:** Byun Ha-ryul é uma das principais integrantes coreanas das Passion Sisters dos CTBC Brothers. Antes e depois da temporada de 2026, em entrevistas públicas, além de falar sobre o World Baseball Classic e seus sentimentos em Taiwan, ela explicou como a condição de saúde da família afeta suas emoções — o que estendeu a discussão do "charme de palco" para a "tensão entre trabalho e família".

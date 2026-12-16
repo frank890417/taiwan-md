@@ -1,15 +1,15 @@
 ---
 title: 'Huang Zhen-nan'
-description: 'Huang Zhen-nan é um trabalhador de história e cultura de Taiwan, bibliófilo e escritor, que através da página «Livros de Água Viva» partilha a história de Taiwan e a cultura de livros antigos, sendo autor de obras como «A História de Taiwan Mais Cheia de Memes da História de Taiwan».'
+description: 'Colecionador de livros e escritor de história e cultura de Taiwan. Nascido em 1980 em Liujiao, condado de Chiayi, formou com seu pai, Huang Zhe-yong, um modelo complementar conhecido como "Pai no Sul, Filho no Norte". Em 2009, fundou a página "Huo Shui Lai Books", promovendo a história de Taiwan e a cultura de livros antigos com um tom humorístico. Autor de obras como "A História de Taiwan Mais Divertida da História" e "A Casa dos Colecionadores de Livros"; em 2017, coautorou com Tsai Hui-pin "Vozes que Recusam o Esquecimento: Memórias Orais do Movimento Trabalhista da RCA", estendendo seus métodos históricos à história do trabalho. Sua coleção abrange desde livros de instrução da Dinastia Qing até edições luxuosas de Nishikawa Mitsuru, mantendo a política de "apenas intercâmbio, sem empréstimos". É especialista em traduzir documentos adormecidos em histórias de Taiwan acessíveis para todos.'
 date: 2026-03-20
 category: 'People'
 tags:
   [
-    'História e cultura de Taiwan',
-    'Bibliófilo',
+    'História e Cultura de Taiwan',
+    'Colecionador de Livros',
     'Huang Zhen-nan',
     'História de Taiwan',
-    'Livros de Água Viva',
+    'Huo Shui Lai Books',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/黃震南.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:97d6b82d28404593'
 sourceBodyHash: 'sha256:0c3024d2af149e55'
-translatedAt: '2026-11-04T21:13:30.823250+00:00'
+translatedAt: '2026-12-16T11:05:51.621947+00:00'
 ---
 
 # Huang Zhen-nan: Família de Tradição Literária e a Fonte Viva da História e Cultura de Taiwan
