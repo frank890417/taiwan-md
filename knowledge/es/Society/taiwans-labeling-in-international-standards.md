@@ -1,6 +1,6 @@
 ---
-title: 'El problema del etiquetado de Taiwán en los estándares internacionales'
-description: 'Desde los códigos ISO hasta el software de código abierto — cómo se escribe el nombre de Taiwán en la infraestructura digital global, por qué genera controversia y cómo se corrige'
+title: 'El problema de la designación de Taiwán en los estándares internacionales'
+description: 'Una lucha por la nomenclatura que se extiende desde la Resolución 2758 de las Naciones Unidas de 1971 hasta la infraestructura digital global. La primera edición de ISO 3166 en 1974 designó a Taiwán como "Taiwan, Province of China", y el código TW se ha mantenido hasta hoy; por otro lado, los informes en la interfaz de los servidores espejo de Ubuntu en 2013 han llevado a la comunidad de código abierto a luchar continuamente por una designación neutral mediante reportes de errores y pull requests. Taiwán asistió a la Asamblea Mundial de la Salud durante ocho sesiones entre 2009 y 2016 bajo el nombre de "Chinese Taipei" con estatus de observador, pero no ha sido invitado desde 2017; el nuevo pasaporte, emitido en enero de 2021, presenta el texto "TAIWAN" de forma más prominente. Los estándares técnicos reflejan la geopolítica, convirtiendo cada menú desplegable en un escenario donde se manifiesta cómo se percibe la soberanía.'
 date: 2026-03-18
 category: 'Society'
 tags:
@@ -10,7 +10,7 @@ tags:
     'software de código abierto',
     'g0v',
     'soberanía digital',
-    'etiquetado de Taiwán',
+    'designación de Taiwán',
   ]
 subcategory: '國際關係'
 author: 'Taiwan.md Contributors'
@@ -19,11 +19,11 @@ lastVerified: 2026-03-19
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Society/台灣在國際標準中的標示問題.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Society/台灣在國際標準中的標示問題.md'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:c6d4e2074d20efa4'
 sourceBodyHash: 'sha256:234ae4c6ee15c7e0'
-translatedAt: 2026-09-26T11:10:12+08:00
+translatedAt: '2026-12-16T16:10:31.308676+00:00'
 ---
 
 # El problema del etiquetado de Taiwán en los estándares internacionales

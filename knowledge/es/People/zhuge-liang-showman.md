@@ -1,9 +1,16 @@
 ---
 title: 'Chu Ke-liang'
-description: 'Chu Ke-liang (1946–2017, nombre original Xie Xin-da) nació en Zuoying, Kaohsiung. A los 14 años se unió a una compañía de teatro; a los 31, comenzó su carrera como presentador en el Sapphire Grand Show Hall. En la década de 1980, se hizo famoso en todo Taiwán con sus cintas de video "Chu Ke-liang Show Hall". Tras desaparecer diez años por deudas de juego, regresó en 2009 con la excusa de haber "ido al extranjero a perfeccionarse", ganando el año siguiente el premio Golden Bell como mejor presentador de programas de variedades.'
+description: 'Presentador de variedades en taiwanés originario de los grupos de teatro tradicional. A los 14 años dejó Zuoying, Kaohsiung, para unirse a un nuevo grupo teatral y debutó a los 31 años como presentador sustituto en el Sapphire Grand Ballroom. Junto con Chang Fei y Xing Feng, fue conocido como "el cerdo del sur, el Chang del norte y Xing Feng". En la década de 1980, se hizo famoso en todo Taiwán con sus cintas de video "Chu Ke-liang Show". Tras huir en 1993 debido a deudas de juego y permanecer en el anonimato durante diez años, regresó en 2009 bajo la excusa de "estudiar en el extranjero". Al año siguiente, ganó el premio al Mejor Presentador de Programas de Variedades en los Golden Bell Awards con "Chu Ke''s Company". En sus últimos años, sus películas de Año Nuevo superaron consecutivamente los cien millones de taels. Desde la era del video hasta los Golden Bell y el cine de Año Nuevo, su audiencia ha sido constante a través de tres eras.'
 date: 2026-03-19
 category: 'People'
-tags: ['Chu Ke-liang', 'espectáculos', 'comedia', 'variedades', 'taiwanés']
+tags:
+  [
+    'Chu Ke-liang',
+    'Espectáculos de variedades',
+    'Comedia',
+    'Variedades',
+    'Taiwanés',
+  ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/豬哥亮.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:207c26e5b764aafa'
 sourceBodyHash: 'sha256:e8b115a1f996f620'
-translatedAt: '2026-10-23T02:24:44+08:00'
+translatedAt: '2026-12-16T16:15:30.301934+00:00'
 ---
 
 # Chu Ke-liang: del escenario de los salones de canto al rey de las películas de Año Nuevo en taiwanés

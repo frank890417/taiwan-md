@@ -1,22 +1,29 @@
 ---
-title: 'C.C. Wei: 1953, de Electrónica en la NCTU a doctorado en Yale y presidente-director general de TSMC'
-description: 'Nacido en 1953. Licenciatura y maestría en Ingeniería Electrónica en la Universidad Nacional Chiao Tung (NCTU), doctorado en Ingeniería Eléctrica en la Universidad de Yale. Trayectoria: Texas Instruments → STMicroelectronics → Chartered Semiconductor Manufacturing (Singapur) → ingreso a TSMC en 1998. En 2012 fue nombrado codirector de operaciones (COO) de TSMC junto con Mark Liu. El 5 de junio de 2018 asumió como vicepresidente del consejo y director general. El 4 de junio de 2024, tras la jubilación de Mark Liu, fue nombrado presidente del consejo. Actualmente es presidente del consejo y director general de TSMC.'
+title: 'C.C. Wei: De la ingeniería electrónica en Chiao Tung en 1953 al doctorado en Yale y presidente de TSMC'
+description: 'Presidente de TSMC con formación de ingeniero de semiconductores, licenciado y máster en Ingeniería Electrónica por la Universidad Nacional Chiao Tung y doctor en Ingeniería Eléctrica por la Universidad de Yale. Tras trabajar en Texas Instruments, STMicroelectronics y Chartered Semiconductor en Singapur, se incorporó a TSMC en 1998, liderando el desarrollo de procesos desde los 90 nm hasta los 3 nm. En 2012 asumió el cargo de director operativo junto a Mark Liu; tras la jubilación de Morris Chang en junio de 2018, ocupó el puesto de vicepresidente y presidente, y en junio de 2024, tras la jubilación de Mark Liu, asumió la presidencia del consejo de administración y la presidencia ejecutiva. Tras 26 años de servicio, asume el relevo en un momento clave con la construcción simultánea de plantas en EE. UU., Japón y Alemania. Con una esencia de ingeniero, su estilo de liderazgo se caracteriza por una toma de decisiones técnica centrada internamente.'
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'People'
+tags:
+  [
+    'Tecnología y empresas',
+    'TSMC',
+    'Semiconductores',
+    'Fundición de semiconductores',
+    'Tecnología de procesos',
+  ]
 subcategory: '科技與企業'
-tags: ['科技與企業', '台積電', '半導體', '晶圓代工', '製程技術']
-readingTime: 7
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-08
 lastHumanReview: true
-featured: false
+readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
-translatedFrom: People/魏哲家.md
-sourceCommitSha: '22286539'
+translatedFrom: 'People/魏哲家.md'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:3d7fccce1bbb6e47'
 sourceBodyHash: 'sha256:501cc28a481912c5'
-translatedAt: 2026-05-26T21:07:27Z
+translatedAt: '2026-12-16T16:32:20.386312+00:00'
 ---
 
 # C.C. Wei: 1953, de Electrónica en la NCTU a doctorado en Yale y presidente-director general de TSMC

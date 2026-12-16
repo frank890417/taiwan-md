@@ -1,6 +1,6 @@
 ---
 title: 'Historia del desarrollo del metro de Taiwán: una evolución urbana escrita con sangre y dinero'
-description: '209 toneladas de viga de acero caen del cielo y se cobran 4 vidas, 1,64 mil millones en indemnizaciones; ni siquiera el metro de Taipéi, el de mayor afluencia, cubre sus costes operativos con la taquilla —el verdadero precio detrás de todos los metros de Taiwán'
+description: 'El metro de las áreas metropolitanas de Taiwán es una teoría de la evolución escrita con sangre y dinero: antes de la inauguración de la línea Muzha en 1996, se produjeron dos incendios en trenes; el litigio con la empresa francesa Matra se prolongó durante más de doce años; el gobierno de la ciudad de Taipéi perdió el juicio en 2005 y tuvo que indemnizar con NT$1,64 mil millones; en 2015, una viga de acero de 209 toneladas de la línea verde del metro de Taichung se desplomó en hora punta, cobrándose 4 vidas. Incluso el metro de Taipéi, el de mayor volumen de pasajeros, no pudo cubrir sus costos operativos de NT$18 mil millones con sus ingresos de taquilla de NT$16,74 mil millones en 2019, dependiendo de la publicidad y los alquileres para obtener ganancias. En toda la isla, las líneas ya en operación han costado más de NT$1 billón, y hay más de 20 líneas en construcción o evaluación, que requerirán otros NT$1,1 billones— Taiwán está apostando los ingresos fiscales de los próximos 30 años por una visión urbana incierta.'
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
@@ -13,7 +13,7 @@ tags:
     'Taoyuan',
     'Taichung',
     'desarrollo urbano',
-    'vida',
+    'vida cotidiana',
     'seguridad laboral',
     'finanzas',
   ]
@@ -26,10 +26,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:d899977bf03dba22'
 sourceBodyHash: 'sha256:f811f7974ab8aa39'
-translatedAt: '2026-12-02T11:18:48.480796+00:00'
+translatedAt: '2026-12-16T17:28:47.171155+00:00'
 ---
 
 # Historia del desarrollo del metro de Taiwán: una evolución urbana escrita con sangre y dinero

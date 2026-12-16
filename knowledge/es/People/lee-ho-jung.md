@@ -1,29 +1,30 @@
 ---
 title: 'Lee Ho-jung'
-description: 'Con su regreso a los Fubon Angels marcado por una alta asistencia y un alto nivel de reconocimiento, ella representa el proceso por el cual las animadoras coreanas en Taiwán pasaron de ser «invitadas» a convertirse en «plantilla fija».'
+description: 'Integrante de porristas de origen coreano que regresó a los Fubon Guardians en 2026 como parte de las Fubon Angels. Cuenta con una trayectoria prolongada en el ámbito de las animaciones en Corea y, tras su llegada a Taiwán, fue rápidamente asignada a roles de «alta disponibilidad y estabilidad». Durante el inicio de 2026, mostró una alta frecuencia de apariciones, siendo una de las integrantes coreanas más activas, y describió su regreso al estadio principal de Xinzhuang como «volver a casa» en la conferencia de prensa de apertura de temporada. Sus fortalezas son el control del ritmo y la reacción ante la cámara; su relevancia radica en que su «regreso sigue siendo efectivo», no solo por la novedad, sino por una consistencia profesional que permite que las animadoras coreanas pasen de ser promociones a corto plazo a elementos de contenido constantes durante toda la temporada.'
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '流行人物',
+    'Personalidades populares',
     'Lee Ho-jung',
-    'Corea del Sur',
-    'Animadoras',
+    'Corea',
+    'Porristas',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
   ]
-readingTime: 8
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
-translatedFrom: People/李晧禎.md
-sourceCommitSha: '69b3afd91'
+readingTime: 8
+curation: 'incubating'
+translatedFrom: 'People/李晧禎.md'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:fe236b66343104a0'
 sourceBodyHash: 'sha256:fa5aded8dae3b311'
-translatedAt: '2026-05-17T06:00:00Z'
-featured: false
+translatedAt: '2026-12-16T16:46:48.949538+00:00'
 ---
 
 > **Resumen en 30 segundos:** El regreso de Lee Ho-jung a los Fubon Angels en 2026 no es solo un refuerzo en la plantilla, sino la vuelta de un ritmo familiar. Su representatividad radica en su alta asistencia y estabilidad, lo que ha permitido que las animadoras coreanas en Taiwán pasen de apariciones promocionales a corto plazo a una configuración de contenido a lo largo de toda la temporada.
