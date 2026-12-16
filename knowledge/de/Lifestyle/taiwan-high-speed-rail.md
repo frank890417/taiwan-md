@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan High Speed Rail: Vom BOT-Finanzexperiment zum Alltag im westlichen Korridor'
-description: 'Die Taiwan High Speed Rail verkürzt nicht nur die Strecke Taipeh–Kaohsiung auf anderthalb Stunden, sondern ist auch ein institutionelles Experiment vom privaten BOT-Modell über Technologiewechsel bis zur öffentlichen Verantwortung; wie sie den westlichen Korridor verändert, hängt weiterhin von Finanzen, Anschlüssen und Bahnhofsarealen ab.'
+title: 'Taiwan High Speed Rail: Vom BOT-Finanzexperiment zum Alltag im Westkorridor'
+description: 'Als Verkehrsader im Westen nahm der Taiwan High Speed Rail (THSR) im Januar 2007 zunächst den Abschnitt von Banqiao nach Zuoying in Betrieb, bevor im März die gesamte Strecke eröffnet wurde. Die Strecke ist 345 km lang; zu Beginn der Betriebsphase dauerte die Fahrt von Taipeh nach Kaohsiung mit nur einem Zwischenstopp etwa 90 Minuten. Das Projekt war zudem ein groß angelegtes BOT-Experiment: Nach der Vertragsunterzeichnung im Jahr 1998 erhielt das Konsortium eine 35-jährige Konzession für Finanzierung, Bau und Betrieb. Da die ursprünglichen Fahrgastprognosen ungenau waren, entstand erheblicher finanzieller Druck. Im Jahr 2000 wurde der Hauptsystemlieferant von Eurotrain auf das Taiwan Shinkansen Consortium umgestellt, woraufhin der Zugtyp 700T an die lokalen Bedingungen angepasst wurde. Der THSR hat das tägliche Pendeln zwischen Städten ermöglicht, doch ob die Geschwindigkeit den Lebensstil wirklich bereichert, hängt weiterhin von der Anbindung, der Bahnhofsentwicklung und der Verbindung zu den Stadtzentren ab.'
 date: 2026-08-20
 category: 'Lifestyle'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Hochgeschwindigkeitsbahn',
     'BOT',
     'Verkehr',
-    'Tageslebenskreis',
+    'Tagespendler-Lebensraum',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
@@ -32,10 +32,10 @@ sporeLinks:
     date: '2026-04-19'
     url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-11-28T20:54:31.424935+00:00'
+translatedAt: '2026-12-16T04:27:21.159971+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Im Januar 2007 nahm die Taiwan High Speed Rail mit dem kommerziellen Betrieb zwischen Banqiao und Zuoying ihren Dienst auf; im März desselben Jahres folgte die volle Strecke Taipeh–Kaohsiung, wodurch der 345 Kilometer lange westliche Korridor zu einer täglichen Hin- und Rückreisemöglichkeit wurde. Ihre Kehrseite sind BOT, verfehlte Fahrgastprognosen und finanzieller Druck: Die Hochbahn verkürzte die Zeit zwischen den Städten, beseitigte aber nicht automatisch die Distanz zwischen Bahnhöfen und Stadtzentren; ob sich um die Stationen neues Leben entwickelt, hängt weiterhin von Anschlüssen, Land und der Verbindung ins Zentrum ab.[^1] [^2] [^3]

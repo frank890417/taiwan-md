@@ -1,9 +1,9 @@
 ---
-title: 'Der Vögel: Ein Fisch, der den Kalender, den Tisch und die Tabus der Bewohner von Lan Yu bestimmte'
-description: 'Das Delfinross-Fest (Vögeln-Fest) der Taa-U-Völker umfasst etwa elf Rituale und drei Tabussysteme: Wann gefangen werden darf, wer essen kann, wie gekocht wird und wann aufgehört werden muss – alles wird von einem Fisch bestimmt.'
+title: 'Fliegende Fische: Ein Fisch bestimmt den Kalender, den Speiseplan und die Tabus der Menschen von Lanyu'
+description: 'Die Fliegfisch-Kultur von Lanyu basiert auf dem Fischzug der Tao, die dem Kuroshio-Strom folgen, als Kern des Kalenders. Jedes Jahr von März bis Juni ziehen Fliegende Fische an der Ostküste vorbei, und etwa 11 Rituale reichen vom Fisch-Anlock-Fest im Februar bis zum Ess-Ende-Fest nach dem Mittsommerfest. Drei Arten von Fliegenden Fischen haben eine klare Hierarchie: getrockneter Schwarzflossen-Fliegfisch darf nicht gegrillt werden; Fang, Kochen in speziellen Töpfen, Trocknen, Verteilen und Essen bis zum Aufhören — alles ist von Tabus umgeben. Nach dem Ess-Ende-Fest ist der Verzehr verboten, erst nach dem Fisch-Anlock-Fest des folgenden Frühlings wird das Verbot aufgehoben. Diese Reihe von Fliegfisch-Ritualen wurde vom Innenministerium als immaterielles Kulturerbe registriert. Ein Fisch ernährt nicht nur die Insel, sondern schließt auch einen Vertrag des Zusammenlebens zwischen Mensch und Meer.'
 date: 2026-08-16
 category: 'Food'
-tags: ['Taa-U-Volk', 'Vögeln-Fest', 'Lan Yu']
+tags: ['Tao', 'Fliegfisch-Fest', 'Lanyu']
 subcategory: '族群飲食'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Food/飛魚.md'
-sourceCommitSha: '05e6a5853'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:57f52a38fd360a40'
 sourceBodyHash: 'sha256:4f0ef8c28469111c'
-translatedAt: '2026-09-14T14:50:08+08:00'
+translatedAt: '2026-12-16T04:42:56.866180+00:00'
 ---
 
 > **30 Sekunden Überblick**: Jeden Februar und März gehen die Männer der Taa-U-Völker auf Lan Yu mit silbernen Helmen und Fackeln aufs Meer hinaus, um durch ein Ritual die Delfinrosse anzulocken, die aus dem Schwarzen Ozean zurückkehren; das Vögeln-Fest umfasst etwa elf Rituale, beginnend beim Fangritual bis zum letzten Fest nach dem Midautumn Festival. Während dieser Zeit gibt es strenge Tabus bezüglich des Fangs, Kochens, Teilens und Aufbewahrens der Delfinrosse – dieses fischzentrierte Regulierungssystem ist vom Innenministerium als immaterielles Kulturerbe registriert.

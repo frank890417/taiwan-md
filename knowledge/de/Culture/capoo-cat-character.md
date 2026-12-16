@@ -1,16 +1,10 @@
 ---
-title: 'Kapabo: Ein Katzenähnliches Wesen, das nicht wie eine Katze ist – Wie es zur Sprache der taiwanesischen Kommunikation wurde'
-description: 'Von den ursprünglichen Sticker im Jahr 2014 bis zu Comics, Spielen, Ausstellungen und dem Kapabo-Laden: Wie La die Rolle eines Wesens, das wie eine Katze und gleichzeitig wie ein Insekt aussieht, in den Alltag der taiwanesischen Gespräche fand.'
+title: 'Gabo: Eine Katze, die nicht wie eine Katze aussieht – Wie sie zur Sprache der Taiwaner im Chat wurde'
+description: "Der von Yara kreierte 'Katzenwurm' veröffentlichte seinen ersten Comic 2014 auf Bahamut und brachte noch im selben Jahr seine ersten LINE-Original-Sticker heraus. Dieser blaue Charakter, der halb Katze, halb Wurm ist, hat sechs Beine, ist gierig, frech und verschlingt sogar seine Freunde. 2015 gewann er den Titel in der Kurzgeschichten-Kategorie des LINE Webtoon Comic-Wettbewerbs. Von 2015 bis 2020 wurden insgesamt 524 Episoden veröffentlicht, wobei die Marke auch in die Bereiche Spiele, Bücher, Ausstellungen, Kooperationsprodukte und das 'Gabo House' expandierte. Er entwickelte sich zuerst zu einer emotionalen Reaktion beim Chatten und wuchs dann zu einer physischen Marke heran, die beweist, dass Niedlichkeit nicht aggressiv sein muss, um die schwer fassbaren alltäglichen Emotionen der Menschen auszudrücken."
 date: 2026-08-15
 category: 'Culture'
 tags:
-  [
-    'Kapabo',
-    'Katzeninsekt',
-    'LINE-Sticker',
-    'taiwanesische ursprüngliche Figur',
-    'La',
-  ]
+  ['Gabo', 'Katzenwurm', 'LINE Sticker', 'Taiwan Original-Charakter', 'Yara']
 subcategory: '網路文化與原創角色'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -24,10 +18,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TR_timetable_and_Bugcat_Capoo_suitcase_at_Platform_3,_Taipei_Station_20251026.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/咖波.md'
-sourceCommitSha: '6d762f5ac'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:00421195123cb8ed'
 sourceBodyHash: 'sha256:ce8848a5d2ba18da'
-translatedAt: '2026-09-14T00:53:36+08:00'
+translatedAt: '2026-12-16T04:37:12.815468+00:00'
 ---
 
 # Kapabo: Ein Katzenähnliches Wesen, das nicht wie eine Katze ist – Wie es zur Sprache der taiwanesischen Kommunikation wurde

@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T13:11:42+08:00",
-    "zhCommitHead": "3607d4885b",
+    "lastUpdated": "2026-12-16T13:12:06+08:00",
+    "zhCommitHead": "a524fd32d0",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1101,
-        "stale": 33,
+        "fresh": 1102,
+        "stale": 32,
         "metadata_stale": 162,
         "missing": 15,
         "orphan": 0
@@ -2416,20 +2416,18 @@
         "de": {
           "path": "de/Music/taiwan-folk-music-and-songs.md",
           "translatedFrom": "Music/台灣民謠與歌謠.md",
-          "sourceCommitSha": "b93c68757e",
-          "sourceContentHash": "sha256:11a00f9eaecab146",
-          "sourceBodyHash": "sha256:d2d458106329d932",
-          "translatedAt": "2026-11-23T08:46:49+08:00",
+          "sourceCommitSha": "370957d358",
+          "sourceContentHash": "sha256:b1b6b85c52b70c6c",
+          "sourceBodyHash": "sha256:3062923b7a61819d",
+          "translatedAt": "2026-12-16T05:11:29.129804+00:00",
           "translationLastCommit": "b6e4f5c4",
           "translationLastModified": "2026-11-23T11:41:10+08:00",
           "inferred": false,
           "footnoteDefs": 1,
-          "bytes": 14562,
+          "bytes": 15387,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+4 -4"
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         }
       }
     },

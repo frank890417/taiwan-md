@@ -1,17 +1,17 @@
 ---
-title: 'Wahlprozess: Von der leeren Wahlurne bis zur nächtlichen Auszählung – ein demokratisches Ritual der Bürgerbeteiligung'
-description: 'Taiwans Wahlen sind international für ihre hochtransparente „manuelle Stimmauszählung“ bekannt. Vom rituellen Zeigen leerer Wahlurnen vor der Wahl bis hin zum Prozess, bei dem jede Stimme laut vorgelesen wird, schafft dies das Fundament für gesellschaftliches Vertrauen.'
+title: 'Der Wahlprozess: Von der leeren Wahlurne bis zur Auszählung spät in der Nacht – ein demokratisches Ritual unter Beteiligung der gesamten Bevölkerung'
+description: 'Ein für alle sichtbares demokratisches Ritual: Am Wahltag um 8:00 Uhr morgens wird die leere Wahlurne präsentiert, und nach 16:00 Uhr werden die Stimmzettel einzeln hochgehalten, vorgelesen und gezählt, bevor die leere Urne nach Abschluss der Auszählung erneut gezeigt wird. Bei der ersten direkten Präsidentschaftswahl im Jahr 1996 lag die Wahlbeteiligung bei 76,04 %, im Jahr 2024 betrug sie immer noch 71,86 %. Zehn Tage vor der Wahl ist die Veröffentlichung oder Zitierung von Umfragen untersagt, und das Einwohnermeldeamt erstellt automatisch die Wählerverzeichnisse 20 Tage vor der Wahl. Die Ergebnisprotokolle werden vom leitenden Wahlleiter und den Wahlbeobachtern unterzeichnet, ausgehängt und zur Einsichtnahme bereitgestellt, während die Stimmzettel versiegelt und sicher transportiert werden. Dieser technologisch einfache, aber hochtransparente manuelle Prozess stellt sicher, dass jede Stimme zu einem öffentlich überprüfbaren physischen Beweis wird.'
 date: 2026-06-11
 category: 'Politics'
 tags:
   [
     'Demokratie',
-    'Wahlen',
-    'Stimmauszählung',
+    'Wahl',
+    'Stimmenauszählung',
     'Bürgerbeteiligung',
     'Wahlkampfverbote',
-    'Rückkehr zur Heimat zum Wählen',
-    'Demokratie-Feiertag',
+    'Heimkehr zur Wahl',
+    'Demokratiefeiertag',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Politics/選舉過程.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7a3a1a81bca2c17b'
 sourceBodyHash: 'sha256:c5c5b02c082e8e95'
-translatedAt: '2026-11-05T01:49:09+08:00'
+translatedAt: '2026-12-16T05:02:56.727006+00:00'
 ---
 
 > **30-Sekunden-Überblick:**

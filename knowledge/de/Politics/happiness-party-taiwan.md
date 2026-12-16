@@ -1,17 +1,17 @@
 ---
-title: 'Die "Freude-unfähig"-Partei: Korianderkuchen, Grapefruit-Liste und ein politisches Experiment ohne abgeschlossene Unternehmensregistrierung'
-description: 'Im November 2019 brachten Qiu Wei-jie, YouTuber Zhang Zhiqi und Chen Zi-jian Korianderkuchen zu ihrer Parteitag in Taiwan und listeten Shiba-Inu-Grapefruits auf. Sie wollten die politische Schwelle durch Freude senken, schlossen aber ein Jahr nach der Einreichung keinen offiziellen Vereinsstatus ab.'
+title: 'Partei der Unmöglichkeit des Glücks: Korianderkuchen, die Liste von Yuzu und ein unvollendetes politisches Experiment der juristischen Registrierung'
+description: 'Ein Parteiexperiment von Internet-Content-Erstellern: Am 14. November 2019 feierten Chiu Wei-chieh, Chang Chih-chi und Chen Tzu-chien ihren Parteigründungskongress mit Korianderkuchen und einer Wahl des Parteivorsitzenden. Am 21. desselben Monats wurde der Shiba Inu Yuzu an die erste Stelle der Liste der 13 Nicht-Wahlkreis-Mandate gesetzt. Chiu Wei-chieh bezeichnete dies als eine „große Lektion in politischer Bildung“ ohne die Absicht, an den Wahlen 2020 teilzunehmen. Am 19. Februar 2021 strich das Innenministerium die Registrierung, da die juristische Anmeldung nicht innerhalb eines Jahres nach der Voranmeldung abgeschlossen wurde. Humor senkt zwar die politische Hemmschwelle, kann aber die Verantwortung für Organisation, Finanzen und Repräsentation nicht ersetzen, was die Frage offen lässt, wie man Menschen dazu bewegen kann, sich zu engagieren und gleichzeitig die Verantwortung für dieses Engagement zu übernehmen.'
 date: 2026-08-16
 category: 'Politics'
 tags:
   [
-    'FreudeunfähigPartei',
+    'Partei der Unmöglichkeit des Glücks',
     'Partei',
-    'Internetkreatoren',
-    'Bürgerbildung',
-    'Qiu Wei-jie',
-    'Zhang Zhiqi',
-    'Chen Zi-jian',
+    'Internet-Content-Ersteller',
+    'Politische Bildung',
+    'Chiu Wei-chieh',
+    'Chang Chih-chi',
+    'Chen Tzu-chien',
   ]
 subcategory: '政治文化'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Politics/歡樂無法黨.md'
-sourceCommitSha: '418bd3410'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:787b4dca478a7872'
 sourceBodyHash: 'sha256:871a0c07dcb1e28f'
-translatedAt: '2026-09-14T14:50:08+08:00'
+translatedAt: '2026-12-16T04:39:29.191648+00:00'
 ---
 
 Am 14. November 2019 veranstalteten der Stadtabgeordnete von Taipeh (Taiwan) Qiu Wei-jie, der YouTuber Zhang Zhiqi und der Moderator „Eye Center Television“ Chen Zi-jian einen Parteitag in Taiwan, der wenig wie eine Parteigründung aussah. Bei dem Event gab es ein Parteiprogramm, Wahlen des Parteivorsitzenden und auch Korianderkuchen. Letztendlich aß Chen Zi-jian, der am meisten „Schrauben“ (vermutlich einen Scherz beziehend) konsumierte und Koriander hasste, den Kuchen auf. [^1]

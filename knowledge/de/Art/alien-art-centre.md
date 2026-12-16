@@ -1,9 +1,9 @@
 ---
-title: 'Golden Horse Hotel Contemporary Art Museum – Vom Militärstützpunkt zum künstlerischen Paradies'
-description: 'Ein Militärstützpunkt, der Abschiede und Wiedersehen erlebte; nach zwanzig Jahren des Schlafens wurde es von einem Vater und einer Tochter geweckt und ist nun eines der vom Lonely Planet empfohlenen Museen in Kaohsiung.'
+title: 'Jinma-Pavillon Zeitgenössisches Kunstmuseum'
+description: 'Ein militärischer Posten aus dem Kalten Krieg: Der 1967 in Kaohsiung eröffnete Jinma-Pavillon diente 31 Jahre lang dazu, Soldaten auf ihren Weg nach Kinmen und Matsu zu verabschieden. Nach seinem Dienstende im Jahr 1998 und einer Phase der Vernachlässigung ab 2012 drohte das Gebäude zu einer Ruine zu werden. Das Vater-Tochter-Gespann Shao Yong-tian und Shao Ya-man restaurierte die Terrazzo- und Mosaikböden nach traditionellen Methoden und wandelte das geschlossene Militärgebäude durch einen lichtdurchfluteten, quadratischen Korridor in einen offenen Raum um. 2018 wurde es als privates zeitgenössisches Kunstmuseum wiedergeboren. Im Jahr 2020 von Lonely Planet als erstklassiges Kunstmuseum in Kaohsiung ausgezeichnet; von der Verabschiedung der Soldaten bis hin zu internationalen Kuratierungen – das Gebäude selbst ist ein Exponat aus Erinnerung, Vergessen und Wiedergeburt.'
 date: 2026-03-22
 category: 'Art'
-tags: ['Zeitgenössische Kunst', 'Museum', 'Kaohsiung', 'Kulturraum']
+tags: ['Zeitgenössische Kunst', 'Kunstmuseum', 'Kaohsiung', 'Kulturraum']
 subcategory: '策展與教育'
 author: 'Taiwan.md'
 featured: false
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%A6%AC%E8%B3%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/金馬賓館當代美術館.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d009712e64112e84'
 sourceBodyHash: 'sha256:29bdbac4c38d6b83'
-translatedAt: '2026-11-04T16:40:30.374789+00:00'
+translatedAt: '2026-12-16T05:06:00.744475+00:00'
 ---
 
 # Golden Horse Hotel Contemporary Art Museum – Vom Abschiedsstützpunkt zum künstlerischen Paradies

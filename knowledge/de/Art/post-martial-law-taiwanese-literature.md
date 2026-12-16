@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan-Literatur nach der Aufhebung des Kriegsrechts'
-description: 'Die Aufhebung der Einschränkungen am 15. Juli 1987 löste einen literarischen Boom aus – doch Freiheit bedeutet nicht grenzenlos; neue Herausforderungen zeichnen sich ab.'
+title: 'Taiwanische Literatur nach der Aufhebung der Kriegsrechtserklärung'
+description: 'Nach dem Ende des Kriegsrechts am 15. Juli 1987, das 38 Jahre lang Bestand hatte, vollzog sich ein literarischer Wandel, da politische, geschlechtsspezifische und sprachliche Tabus gelockert wurden. Lan Bo-chou sucht in „Das Lied des Planwagens“ nach der Aufarbeitung der Weißen Terror-Ära, während Chu Tien-wen mit „Notizen eines Fremden“ durch queere Erzählungen den ersten Million-Dollar-Romanpreis der Taipei Times gewann; indigene Autoren interpretieren ihre eigene Kultur auf Chinesisch neu. Die Aufhebung des Publikationsverbots im Jahr 1988 erweiterte den Raum für Veröffentlichungen, doch Marktbedingungen und Literaturpreise brachten auch Druck durch Kommerzialisierung und Standardisierung mit sich. Die gewonnene Freiheit bot keine fertigen Antworten, sondern löste einen langfristigen Ringen um Identität und künstlerische Werte aus.'
 date: 2026-03-18
 category: 'Art'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Aufhebung des Kriegsrechts',
     'Lokalisierung',
     'Politische Literatur',
-    'Diversität in der Literatur',
+    'Pluralistische Literatur',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ lastVerified: 2026-05-16
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Art/解嚴後台灣文學.md'
-sourceCommitSha: '4d7fab8ee'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:b88e9dbdbb8fa20c'
 sourceBodyHash: 'sha256:c355aaf2378be217'
-translatedAt: '2026-09-12T00:32:25+08:00'
+translatedAt: '2026-12-16T04:45:27.021746+00:00'
 ---
 
 # Taiwan-Literatur nach der Aufhebung des Kriegsrechts

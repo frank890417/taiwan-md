@@ -1,17 +1,17 @@
 ---
-title: 'Taiwanische Volkslieder und Balladen: Von der Aneignung bis zum weltweiten Gehör'
-description: 'Bei der Eröffnung der Olympischen Spiele 1996 erklang der alte Gesang eines Amis-Ältesten, doch erst durch einen Prozess erfuhr Kuo Ying-nan von seinem weltweiten Ruhm. Diese Geschichte spiegelt das Schicksal der taiwanischen Volksmusik wider.'
+title: 'Taiwanesische Volkslieder und Gesänge: Vom Missbrauch zur weltweiten Wahrnehmung'
+description: 'Die hundertjährige Geschichte taiwanesischer Volkslieder: Die Musik des olympischen Werbefilms 1996 verwendete den missbrauchten Amis-Gesang von Guo Ying-nan, ohne dass er selbst davon wusste; 1998 klagte er und erstritt die Nennung seines Namens. Zuvor lag in den 1930er-Jahren die Blütezeit der taiwanesischen Lieder: Chun Chuns „Tränen der Pfirsichblüten“ verkaufte 70.000 bis 80.000 Exemplare; diese Lieder wurden im Zuge der Japanisierung zu Militärmärschen umgearbeitet, nach Verhängung des Kriegsrechts wurde „Aprilregen“ auf die Verbotsliste gesetzt, Deng Yuxian verstarb mit 37 Jahren, Chun Chun starb mit 29 Jahren früh. Das Bunun-Lied „Gebet für eine reiche Hirseernte“ schrieb mit seinen natürlichen Obertönen die Lehre von den Ursprüngen der Musik neu. Volkslieder sind nicht nur Musik, sondern die Geschichte von Stimmen, die in Schweigen und Missbrauch überlebten und sich neu definierten.'
 date: 2026-03-23
 category: 'Music'
 tags:
   [
     'Musik',
-    'Volkslieder',
-    'Balladen',
-    'indigene Völker',
-    'Taiyu',
-    'Kuo Ying-nan',
-    'Chun-chun',
+    'Volkslied',
+    'Lied',
+    'Ureinwohner',
+    'Taiwanesisch',
+    'Guo Ying-nan',
+    'Chun Chun',
     'Bunun',
   ]
 subcategory: '傳統音樂'
@@ -23,30 +23,30 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣民謠與歌謠.md'
-sourceCommitSha: 'b93c68757e'
-sourceContentHash: 'sha256:11a00f9eaecab146'
-sourceBodyHash: 'sha256:d2d458106329d932'
-translatedAt: '2026-11-23T08:46:49+08:00'
+sourceCommitSha: '370957d358'
+sourceContentHash: 'sha256:b1b6b85c52b70c6c'
+sourceBodyHash: 'sha256:3062923b7a61819d'
+translatedAt: '2026-12-16T05:11:29.129804+00:00'
 ---
 
-> **30-Sekunden-Überblick:** Bei der Eröffnungsfeier der Olympischen Spiele 1996 in Atlanta hörte die Welt den alten Gesang eines Amis-Ältesten aus Taiwan. Doch erst im Jahr 1998 erfuhr Kuo Ying-nan durch einen Rechtsstreit, dass seine Stimme bereits von 65 Millionen Menschen gehört worden war. Diese absurde Geschichte des „Aneignens und anschließenden weltweiten Gehörtwerdens“ ist ein Sinnbild für das hundertjährige Schicksal der taiwanischen Volksmusik – vom Schweigen über die Umdeutung zu Militärliedern bis hin zur Rückgewinnung der eigenen Identität in den 1990er Jahren.
+**30-Sekunden-Überblick:** Bei der Eröffnungsfeier der Olympischen Spiele 1996 in Atlanta hörte die ganze Welt den alten Gesang eines Amis-Ältesten aus Taiwan, doch Kuo Ying-nan erfuhr erst 1998 durch einen internationalen Urheberrechtsprozess, dass seine Stimme rund um den Globus erklungen war. Diese absurde Geschichte vom „Gestohlenwerden und dann von der Welt Gehörtwerden“ ist das perfekte Gleichnis für das hundertjährige Schicksal taiwanesischer Volksmusik – von den 1930er-Jahren, als reines Schaffen ein Verkaufswunder von 80.000 Exemplaren hervorbrachte, über die Umdichtung zu Militärmärschen bis hin zur Wiederentdeckung der eigenen Stimme in den 1990er-Jahren.
 
-Am Abend des 19. Juli 1996, als bei der Eröffnungsfeier der Olympischen Spiele in Atlanta das Stück „Return to Innocence“ der Gruppe Enigma erklang, hörten 65 Millionen Zuschauer weltweit den alten Gesang von Kuo Ying-nan (郭英男), einem Ältesten des Amis-Volkes aus dem Malan-Stamm im Distrikt Taitung. Erst zwei Jahre später erfuhr Kuo selbst durch eine internationale Urheberrechtsklage, dass seine Stimme die ganze Welt erreicht hatte.
+Am Abend des 19. Juli 1996, als die Werbefilm-Musik der Atlanta-Olympiade den Titel „Return to Innocence“ der Gruppe Enigma verwendete, hörte die ganze Welt den alten Gesang eines Amis-Ältesten aus dem Malan-Dorf in Taitung – Kuo Ying-nan. Doch Kuo Ying-nan erfuhr erst zwei Jahre später durch einen internationalen Urheberrechtsstreit, dass seine Stimme bereits die ganze Welt erreicht hatte.
 
-Diese absurde Geschichte ist eine perfekte Metapher für das Schicksal der taiwanischen Volksmusik in den letzten hundert Jahren: Unter dem Druck kolonialer Politiken wurde sie mehrfach zum Schweigen gebracht, fand aber immer wieder an unerwarteten Orten Gehör und ließ schließlich die ältesten und widerstandsfähigsten Stimmen Taiwans weltweit erklingen.
+Diese absurde Geschichte vom „Gestohlenwerden und dann von der Welt Gehörtwerden“ ist das perfekte Gleichnis für das hundertjährige Schicksal taiwanesischer Volksmusik – unter der politischen Unterdrückung der Kolonisatoren mehrmals zum Schweigen gebracht, doch immer wieder an unerwarteten Orten neu erklingend, bis schließlich die ganze Welt Taiwans älteste und widerstandsfähigste Stimme hörte.
 
-## Der Fall Kuo Ying-nan: Ein internationaler Sieg für die indigene Musik Taiwans
+## Der Fall Kuo Ying-nan: Der internationale Rechtserfolg der indigenen Musik Taiwans
 
-1988 entsandte Taiwan eine „Traditionelle Musik- und Tanzgruppe der Bergvölker der Republik China (Taiwan)“ nach Paris zum Weltkulturbau. Der 67-jährige Amis-Älteste Kuo Ying-nan sang dort das traditionelle 〈Lied beim freudigen Trinken〉 (老人飲酒歌). Das französische Musikverlag Maison des Cultures du Monde nahm die Aufführung auf und veröffentlichte sie; die deutsche Electronic-Gruppe Enigma entnahm dieser Aufnahme Gesangsschnipsel von Kuo und mischte sie zu „Return to Innocence“ zusammen.
+1988 entsandte Taiwan die „Delegation für traditionelle Musik und Tanz der Bergvölker der Republik China (Taiwan)“ zum Maison des Cultures du Monde in Paris, wo der 67-jährige Amis-Älteste Kuo Ying-nan das traditionelle „Trinklied der Freude“ (Lied der alten Menschen beim Trinken) vortrug. Der französische Musikverlag Maison des Cultures du Monde nahm die Aufführung auf und veröffentlichte sie, und die deutsche Elektronikgruppe Enigma entnahm daraus Stimmfragmente von Kuo Ying-nan und mischte sie zu „Return to Innocence“.
 
-Das Lied wurde 1993 veröffentlicht und 1996 als Werbestück für die Olympischen Spiele in Atlanta ausgewählt, wodurch es weltweit bekannt wurde. Kuo Ying-nan selbst wusste jedoch nichts davon, bis Stammesmitglieder das Lied im taiwanischen Radio hörten und ausriefen: „Halt, das ist doch die Stimme unseres Ältesten!“
+1993 wurde der Song veröffentlicht, 1996 wurde er zum Werbesong der Olympischen Spiele in Atlanta gewählt und erklang weltweit. Kuo Ying-nan selbst wusste davon nichts, bis 1996 Stammesangehörige in Taiwan das Lied im Radio hörten und erkannten: „Hey, das ist die Stimme unseres Stammesältesten!“
 
-> **📝 Anmerkung der Kuratoren**
-> Das Absurde an diesem Fall ist: Die indigene Musik Taiwans „eroberte“ zum ersten Mal die Welt, während der Betroffene völlig ahnungslos war. Erst durch die Radiosendung erfuhr Kuo, dass seine Stimme bereits 65 Millionen Menschen erreicht hatte.
+> **📝 Kuratorische Anmerkung**
+> Das Absurdeste an diesem Fall ist: Die indigene Musik Taiwans „eroberte die Welt“ zum ersten Mal, doch die betroffene Person wusste davon nichts. Kuo Ying-nan erfuhr erst durch das Radio, dass seine Stimme bereits in der ganzen Welt gehört wurde.
 
-Im März 1998 reichten Kuo Ying-nan und seine Frau mit Unterstützung des General Managers von Magic Stone Records, Chang Pei-jen, eine Klage wegen Urheberrechtsverletzung gegen Enigma und die beteiligten Plattenfirmen ein. Nach einem dreijährigen Rechtsstreit einigte man sich außergerichtlich: Enigma zahlte eine Entschädigung sowie Tantiemen, und EMI erkannte das Ehepaar Kuo als Interpreten an, indem sie deren Namen in der weltweiten Veröffentlichung des Liedes vermerkt.
+Im März 1998 reichten Kuo Ying-nan und seine Frau mit Unterstützung von Rock Records-Geschäftsführer Chang Pei-jen Klage wegen Urheberrechtsverletzung gegen Enigma und die beteiligten Plattenfirmen ein. Nach dreijährigem Rechtsstreit einigten sich die Parteien außergerichtlich: Enigma zahlte Schadensersatz und Tantiemen, EMI Records erkannte Kuo Ying-nan und seine Frau als Interpreten an und führte ihre Namen in allen weltweiten Veröffentlichungen des Songs auf.
 
-Dies war das erste Mal, dass die indigene Musik Taiwans auf internationaler Ebene ein Recht auf subjektive Selbstbehauptung erhielt. Die wahre Bedeutung lag nicht im Sieg vor Gericht, sondern darin, dass die Welt zum ersten Mal die Stimmen der indigenen Völker Taiwans nicht als kulturelle Kuriosität der „World Music“ wahrnahm, sondern als Musik mit universellem Wert – eine Stimme, die kulturelle Barrieren durchbricht und direkt das Herz erreicht.
+Dies war das erste Mal, dass die indigene Musik Taiwans vor einem internationalen Gericht ihr Recht auf eigene Stimme durchsetzte. Die wahre Bedeutung liegt nicht im Sieg, sondern darin, dass die Welt zum ersten Mal hörte, dass die Stimmen der indigenen Völker Taiwans nicht aus der kulturellen Exotik der „Weltmusik“ stammen, sondern weil sie tatsächlich einen universellen musikalischen Wert besitzen – jene Art von Klang, der kulturelle Barrieren durchdringt und direkt das Herz erreicht.
 
 ## Das klangliche Wunder der Bunun: Eine Neudefinition der Musikwissenschaft
 

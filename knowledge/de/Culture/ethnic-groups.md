@@ -1,17 +1,17 @@
 ---
-title: 'Ethnien (Minnan, Hakka, indigene Völker, ausländische Provinznachbarn, neue Einwohner)'
-description: 'Eine Feier der Entschuldigung, eine Marschierung von zehntausend Menschen, 570.000 neue Familien – die Geschichte Taiwans als ethnisch ist weitaus komplexer als das Wort "Vielfalt und Zusammenhalt" vermuten lässt.'
+title: 'Ethnische Gruppen (Hoklo, Hakka, Ureinwohner, Festlandchinesen, Neueinwanderer)'
+description: 'Taiwans ethnische Beziehungen: Die „vier großen Volksgruppen“ sind nicht natürlich entstanden, sondern ein 1993 vorgeschlagenes politisches Narrativ, das die Bevölkerung in Ureinwohner, Hoklo, Hakka und Festlandchinesen unterteilt. 1994 wurde „Shanbao“ (Berglandsleute) offiziell in „Ureinwohner“ umbenannt, 2016 entschuldigte sich der Präsident im Namen der Regierung bei den indigenen Völkern; 1988 beteiligten sich über 10.000 Menschen an der Hakka-Bewegung „Gebt uns unsere Muttersprache zurück“, 2024 erreichte die Zahl der Neueinwanderer bereits 570.000. Die Kategorisierung bietet eine gemeinsame Sprache der Selbstbeschreibung, lässt aber Gruppen wie die Pingpu (Plains Indigenous) außen vor; solange Sprachen weiter verschwinden, Heiraten und mehrfache Identitäten Grenzen neu ziehen, bleibt die Frage, wer zu „uns“ gehört, eine Aufgabe, die jede Generation neu aushandeln muss.'
 date: 2026-03-30
 category: 'Culture'
 tags:
   [
     'Kultur',
-    'Ethnien',
-    'indigene Völker',
+    'Volksgruppen',
+    'Indigene Völker',
     'Hakka',
-    'Minnan',
-    'ausländische Provinznachbarn',
-    'neue Einwohner',
+    'Hoklo',
+    'Festlandchinesen',
+    'Neueinwanderer',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-30
 lastHumanReview: true
 translatedFrom: 'Culture/族群（閩南客家原住民外省新住民）.md'
-sourceCommitSha: '1febe45b7'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:f2be686b40b1bfa3'
 sourceBodyHash: 'sha256:85fe560e3164601c'
-translatedAt: '2026-09-12T12:53:10+08:00'
+translatedAt: '2026-12-16T04:50:10.781802+00:00'
 ---
 
 # Taiwans Ethnien
