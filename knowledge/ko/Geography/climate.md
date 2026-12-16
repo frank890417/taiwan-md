@@ -1,22 +1,21 @@
 ---
 title: '대만의 기후'
-description: '연간 강수량이 세계 평균의 2.5배인데도 세계 20대 물 부족 국가에 든다 — 대만의 기후는 당신의 예상과 다르다'
+description: '강수량은 많지만 물 부족을 겪는 섬인 대만의 연평균 강수량은 2,500mm로 세계 평균의 2.5배에 달하지만, 그중 80%가 5월에서 10월 사이에 집중됩니다. 지형이 가파르고 유속이 빨라 세계 20대 물 부족 국가 중 하나로 꼽힙니다. 매우(梅雨)는 연간 강수량의 15%~20%를 차지하고, 태풍 강수는 30%~40%를 차지하며, 이는 저수지의 용수를 보충하는 기제인 동시에 재해의 원인이 되기도 합니다. 2009년 모라크 태풍 당시 알리산에서는 24시간 동안 1,403mm의 강우량이 기록되었으며, 2021년에는 백 년 만의 대가뭄으로 증문 저수지의 저수율이 5% 미만으로 떨어지기도 했습니다. 이처럼 다우(多雨)와 가뭄이 교차하는 상황은 대만이 용수 배분을 재고하게 만들고 있습니다.'
 date: 2026-03-31
-tags: [지리, 기후, 태풍, 매우(梅雨), 기후변화]
-subcategory: '氣候與溫泉'
 category: 'Geography'
+tags: ['지리', '기후', '태풍', '매우', '기후 변화']
+subcategory: '氣候與溫泉'
+author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-03-31
 lastHumanReview: false
-author: 'Taiwan.md'
-readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/氣候.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:0275e27f1a1e4e68'
 sourceBodyHash: 'sha256:c3a7643c439033af'
-translatedAt: '2026-05-16T22:20:00Z'
+translatedAt: '2026-12-16T05:58:51.325738+00:00'
 ---
 
 # 대만의 기후

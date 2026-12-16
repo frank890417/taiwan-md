@@ -1,10 +1,10 @@
 ---
-title: '대만 해양 오염 관리 및 보전 과제'
-description: '해양 폐기물, 남획, 기후 변화에 직면하여 대만 해양 보전의 현황, 과제 및 혁신적 해결 방안을 탐구한다'
+title: '대만의 해양 오염 관리와 보존 과제'
+description: '사면이 바다로 둘러싸인 대만은 플라스틱 중심의 해양 폐기물 문제, 과도한 어획, 서식지 파괴 및 기후 변화가 상호 작용하며 생태계에 충격을 주고 있습니다. 2018년 해양위원회(Ocean Affairs Council)가 해양 사무를 총괄하게 되었으며, 《해양보존법》은 2024년 삼독을 통과하여 2025년부터 시행될 예정입니다. 연간 어획량은 1980년대 140만 톤에서 2020년대 80만 톤으로 감소하며 40년 사이 40% 이상 줄어들었습니다. 샤오리우치우(小琉球)는 지역 사회의 참여를 통해 바다거북 구조, 플라스틱 감축 및 생태 관광을 추진하고 있으나, 2020년 발생한 대규모 산호 백화 현상은 지역적 노력이 아무리 적극적이라 해도 지구 온난화를 홀로 막아낼 수는 없음을 보여주었습니다.'
 date: 2026-03-18
 category: 'Nature'
 tags:
-  ['해양 보전', '해양 오염', '해양 폐기물', '해양 위원회', '지속 가능한 어업']
+  ['해양 보존', '해양 오염', '해양 폐기물', '해양위원회', '지속 가능한 어업']
 subcategory: '保育與環境'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -15,10 +15,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋污染治理與保育挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f5827a0544e3df55'
 sourceBodyHash: 'sha256:c208c01efc93c70e'
-translatedAt: '2026-11-18T14:21:27.996235+00:00'
+translatedAt: '2026-12-16T06:23:27.131859+00:00'
 ---
 
 # 대만 해양 오염 관리 및 보전 과제

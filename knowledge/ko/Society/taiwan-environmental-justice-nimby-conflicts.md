@@ -1,31 +1,31 @@
 ---
-title: '타이완 환경정의와 님비 논쟁'
-description: '타이완의 환경 부담 분배 불균등 현상을 탐구하고, 소각장, 방사성 폐기물에서 석화산업에 이르는 님비 갈등을 분석하여 환경 불평등 문제와 사회 정의 의제를 다룬다'
+title: '대만의 환경 정의와 님비(NIMBY) 논쟁'
+description: "환경 위험의 배분 문제는 대만의 소각장, 핵폐기물, 석유화학 산업을 둘러싼 님비 갈등으로 이어집니다. 1990년대 '1개 현·시당 1개 소각장' 정책은 격렬한 저항을 불러일으켰습니다. 1982년 대만전력공사는 '통조림 공장'이라는 명목으로 란위섬에 저준위 방사성 폐기물 저장소를 설치했으며, 이에 대한 다오족(達悟族)의 투쟁은 40년이 지난 지금까지도 핵폐기물 이송 문제로 이어지고 있습니다. 또한, 6in1 석유화학 단지는 연간 생산 가치가 NT$2조를 상회하지만, 인근 주민들은 오염과 건강 위험을 감수해야 합니다. 문제는 시설의 위치뿐만 아니라, 누가 이익을 얻고 누가 비용을 부담하는지, 그리고 사회적 약자가 정보에 기반하여 의사결정에 참여할 수 있는지에 있습니다."
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Society'
-subcategory: '社會運動'
 tags:
   [
-    '환경정의',
+    '환경 정의',
     '님비 효과',
     '환경 불평등',
     '사회 정의',
     '소각장',
-    '방사성 폐기물',
-    '석화산업',
+    '핵폐기물',
+    '석유화학 산업',
   ]
-readingTime: 13
+subcategory: '社會運動'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-featured: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Society/台灣環境正義與鄰避爭議.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Society/台灣環境正義與鄰避爭議.md'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:fde226895a6b4ce1'
 sourceBodyHash: 'sha256:a1ad7c8705807524'
-translatedAt: 2026-07-15T00:49:47+08:00
+translatedAt: '2026-12-16T05:51:17.415454+00:00'
 ---
 
 # 타이완 환경정의와 님비 논쟁

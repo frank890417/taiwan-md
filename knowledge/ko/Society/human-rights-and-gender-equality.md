@@ -1,9 +1,9 @@
 ---
 title: '인권과 성평등'
-description: '타이완의 인권 보장 및 성평등 발전 과정: 권위주의 체제 하의 인권 침해에서 아시아 인권 선도국으로'
+description: '대만의 인권 전환은 1949년부터 1987년까지의 계엄령과 백색공포 시대를 지나, 2009년 두 국제 인권 공약의 국내법화를 이루고 2017년 이행기 정의를 위한 법제화를 확립했습니다. 2019년에는 아시아 최초로 동성혼을 합법화했으며, 2020년에는 간통죄가 위헌임을 선언했고, 2023년에는 동성 배우자의 비혈연 자녀 공동 입양을 허용했습니다. #MeToo 물결 또한 성평등 3법의 개정을 이끌어냈습니다. 하지만 트랜스젠더의 성별 정정, 원주민 자치 및 이주 노동자 권익 문제는 여전히 논쟁 중이며, 자유 제도의 진전은 언제나 미완의 평등 과제와 함께하고 있습니다.'
 date: 2026-03-17
 category: 'Society'
-tags: ['사회', '인권', '성평등', '동성결혼', '전환정의']
+tags: ['사회', '인권', '성평등', '동성혼', '이행기 정의']
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/人權與性別平等.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:154996399630e9d4'
 sourceBodyHash: 'sha256:2e750ef70b22356f'
-translatedAt: '2026-09-19T11:59:03+08:00'
+translatedAt: '2026-12-16T06:17:55.498474+00:00'
 ---
 
 # 인권과 성평등

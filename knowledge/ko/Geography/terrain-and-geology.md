@@ -1,22 +1,22 @@
 ---
-title: '대만의 지형과 지질'
-description: '600만 년의 섬 안에 2억 년의 기억이 잠들어 있다 — 세계에서 가장 젊은 조산대이자 가장 격렬한 판 충돌의 기적'
+title: '지형과 지질'
+description: '판의 충돌 최전선인 대만은 약 600만 년 된 젊은 섬이지만, 2억 년 이상의 고대 암석을 간직하고 있습니다. 필리핀해 판이 매년 북서쪽으로 8.2cm씩 이동함에 따라 중앙산맥은 매년 약 5~8mm씩 융기하며, 이는 5대 산맥, 36개의 활성 단층, 그리고 150개 이상의 천연 온천 구역을 만들어냈습니다. 대만 전역에서는 매년 약 4만 번의 지진이 발생하며, 그중 약 1,000번은 진동을 느낄 수 있는 수준입니다. 타로코 대리암부터 관쯔링 머드 온천에 이르기까지, 격렬한 지질 활동은 재해의 원인이기도 하지만 과학 연구, 관광, 그리고 지열 자원의 원천이 되기도 합니다. 대만 사람들은 끊임없이 높아지는 섬 위에서 지구와 공존하는 법을 배워나가고 있습니다.'
 date: 2026-03-23
-tags: [지리, 지질, 판 운동, 조산 운동, 지진, 온천]
-subcategory: '氣候與溫泉'
 category: 'Geography'
+tags: ['지리', '지질', '판 구조 운동', '조산 운동', '지진', '온천']
+subcategory: '氣候與溫泉'
 author: 'Taiwan.md'
+featured: false
+lastVerified: 2026-03-23
+lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/地形與地質.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:1c19912f3b7cdf1b'
 sourceBodyHash: 'sha256:ff4a4e3156ba7d86'
-translatedAt: '2026-04-14T19:23:57+08:00'
-featured: false
-lastVerified: 2026-03-23
-lastHumanReview: false
+translatedAt: '2026-12-16T06:04:09.227054+00:00'
 ---
 
 > **30초 요약:** 대만은 세계에서 가장 젊은 조산대 중 하나이지만, 동시에 2억 년이 넘은 고대 암석을 품고 있다. 필리핀해 판이 연간 8.2cm 속도로 충돌해, 대만은 세계에서 가장 빠른 조산 속도, 가장 조밀한 온천 분포, 연간 약 4만 회의 지진이라는 기록을 보유하고 있다. 36,197㎢의 이 섬은 지구상에서 가장 격렬한 지질 활동의 축소판이다.

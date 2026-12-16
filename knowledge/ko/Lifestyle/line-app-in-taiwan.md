@@ -1,10 +1,11 @@
 ---
-title: 'LINE: 지진 재해에서 탄생한 대만의 "디지털 인프라"'
-description: 'LINE은 대만에서 93% 이상의 침투율을 보유하며, MSN을 대체한 메신저에서 출발하여 결제, 금융, 공무, 장년층 이미지 공유가 결합된 생활 플랫폼으로 진화하여 대만 사회의 핵심 디지털 인프라가 되었다.'
-category: Lifestyle
+title: "LINE: 재해 속에서 탄생한 대만의 '디지털 인프라'"
+description: '재해로 인해 탄생한 통신 소프트웨어인 LINE은 2011년 동일본 대지진 이후 연락 수요로 인해 만들어졌으며, 같은 해 대만에 진출했습니다. 그리고 2013년 MSN 서비스 종료와 WhatsApp의 유료화 전환 시기에 무료 및 현지화 전략으로 주류가 되었습니다. 현재 대만 15세에서 65세 인구 침투율이 93%에 달하며, 어르신용 이미지, 공무 그룹부터 LINE Pay, LINE Bank까지 생활의 관문이 되었습니다. 2014년 오리지널 마켓은 스티커 경제를 더욱 촉진했습니다. 다만 상업 소프트웨어가 인프라 역할을 맡게 되면서 가짜 뉴스, 계정 도용, 플랫폼 독점 등이 그 안전성과 공공성을 사회가 피할 수 없는 과제로 만들었습니다.'
+date: 2026-04-30
+category: 'Lifestyle'
 tags:
   [
-    '메신저',
+    '통신 소프트웨어',
     '디지털 생활',
     'LINE Pay',
     'LINE Bank',
@@ -13,19 +14,19 @@ tags:
     '정보 보안',
     '디지털 유산',
   ]
+subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
-date: 2026-04-30
-readingTime: 15
+featured: false
 lastVerified: 2026-04-30
 lastHumanReview: false
+readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Lifestyle/LINE.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Lifestyle/LINE.md'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:e36f0dcb06bdb5d7'
 sourceBodyHash: 'sha256:45c225df72a18f73'
-translatedAt: '2026-05-01T22:19:01+08:00'
-featured: false
+translatedAt: '2026-12-16T05:54:00.919702+00:00'
 ---
 
 > **30초 개요:** LINE은 2011년 3·11 동일본 대지진 이후 일본에서 탄생한 메신저로, 같은 해 대만에 진출하여 MSN 서비스 종료와 WhatsApp 유료화가 이루어진 2013년에 기존 강자를 빠르게 대체했다. 현재 대만 15~65세 인구의 침투율은 93%에 달하며, 가족 간 대화, 장년층 이미지 공유 문화, 공무 단체 채팅방에서부터 LINE Pay 모바일 결제와 LINE Bank 인터넷 전문 은행에 이르기까지 명실상부한 "디지털 인프라"로 자리 잡았다. 그러나 높은 의존도는 허위 메시지, 계정 도용, 광고 범람, 디지털 유산 및 시장 독점 등의 논란을 수반하며, 대만 사회가 이 상업적 소프트웨어의 공공성을 재검토하도록 강제하고 있다.

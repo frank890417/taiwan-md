@@ -1,9 +1,9 @@
 ---
-title: '타이완 농업 지경과 산업 분포'
-description: "북에서 남으로의 농업 지경 변화, 타이완이 '타이완 곡창'에서 '정예 농업'으로 전환해 온 궤적을 조명하다"
+title: '대만의 농업 경관과 산업 분포'
+description: '산이 많은 농업의 섬인 대만은 3.6만 평방킬로미터에 걸쳐 북부의 차밭, 중부의 곡창지대, 남부의 열대 과수원, 그리고 화동 지역의 유기농장이 분포해 있습니다. 창화, 윈린, 자이지는 대만 전체 쌀 공급량의 약 30%를 담당하며, 1930년 완공된 가난대전(嘉南大圳)은 3년 윤작을 통해 약 15만 헥타르에 물을 공급합니다. 핑둥의 연우(Luanwu) 재배 면적은 대만 전체의 70% 이상을 차지하며, 타이둥의 시카(釈迦) 생산량은 대만 전체의 약 90%를 차지합니다. 경영자의 고령화, 농지 유실, 극한 기후 문제에 직면한 대만은 현재 생산량 추구에서 브랜드, 기술 및 품질 중심으로 전환하며 한정된 토지 위에서 식량 안보의 새로운 균형을 찾고 있습니다.'
 date: 2026-03-18
 category: 'Geography'
-tags: ['농업', '지경', '산업', '식량 안보', '지리']
+tags: ['농업', '경관', '산업', '식량 안보', '지리']
 subcategory: '城市與人文地理'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣農業地景與產業分布.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:88ba75169cfa45ae'
 sourceBodyHash: 'sha256:9f28d4872bf9c477'
-translatedAt: '2026-09-21T00:58:26+08:00'
+translatedAt: '2026-12-16T06:08:23.064025+00:00'
 ---
 
 # 타이완 농업 지경과 산업 분포

@@ -1,9 +1,9 @@
 ---
-title: '도시의 특성과 지역 문화'
-description: '타이베이의 국제 대도시부터 타이난의 고도(古都) 풍경까지, 타이완 각 도시가 어떻게 독특한 지역 정체성을 형성했는지 분석한다.'
+title: '도시 특색과 지역 문화'
+description: '도시 문화 지도. 대만은 2010년 5대 직할시 개편과 2014년 타오위안의 직할시 승격 이후 6대 직할시 체제를 형성하였으며, 전체 인구의 약 70%가 이곳에 집중되어 있습니다. 타이베이는 정치·경제·문화의 중심지이며, 신주는 1980년 과학단지 설립 이후 반도체 거점으로 성장했습니다. 타이난은 1624년 제란디아 성이 축조된 이래 200년 넘게 대만의 정치 중심지 역할을 했으며, 가오슝은 중공업 항구 도시에서 문화 창의 관광 도시로 변화하고 있습니다. 화둥 지역의 인구는 합계 약 52만 명에 불과하지만, 장엄한 산과 바다 그리고 다양한 원주민 문화를 보유하고 있습니다. 이러한 도시 간의 역할 분담은 서로 다른 생활 리듬을 만들어냈으며, 자원 집중, 청년 유출, 그리고 지역 특색의 지속 가능성이라는 과제를 남겼습니다.'
 date: 2026-03-18
 category: 'Geography'
-tags: ['도시', '지역문화', '지방특색', '도시발전', '문화지리']
+tags: ['도시', '지역 문화', '지역 특색', '도시 발전', '문화 지리']
 subcategory: '城市與人文地理'
 author: 'Taiwan.md'
 difficulty: 'beginner'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/城市特色與區域文化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:7dadbaf276fb07ab'
 sourceBodyHash: 'sha256:755b0e65ac133cb0'
-translatedAt: '2026-09-21T00:58:26+08:00'
+translatedAt: '2026-12-16T05:49:15.267654+00:00'
 ---
 
 # 도시의 특성과 지역 문화

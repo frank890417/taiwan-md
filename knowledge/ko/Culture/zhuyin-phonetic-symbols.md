@@ -1,21 +1,21 @@
 ---
-title: '주음부호: 대만만의 고유한 문자 암호'
-description: '전 세계에서 대만의 2,300만 명만이 일상적으로 사용하는 표기 체계——주음부호가 어떻게 백 년 전 고대 문자 간략화 방안에서 2,300만 명의 공통 암호가 되었는가'
+title: '주음부호: 대만 고유의 문자 코드'
+description: "대만의 일상 표음 체계인 주음부호는 1913년 독음통일회에서 형태를 갖추었고, 1918년 정식으로 공포되었으며, 1930년 '주음자모'에서 지금의 명칭으로 바뀌었다. 37개 부호는 중국어 음운 구조에 따라 구성되었으며 고대 한자 간체에서 유래했다. 1958년 중국 대륙이 한어병음을 추진한 뒤 대만은 전 세계에서 유일하게 일상적으로 대량 사용하는 지역이 되었다. 이는 초등학교 1학년 입학 후 첫 10주간의 문자 교육이며, 주음 입력법 또한 대만에서 가장 주류인 중국어 입력 방식이다. 인터넷 용어에서 문화 창작 디자인까지, 그것은 표음 도구에서 집단 기억과 문화적 정체성을 담아내는 공동의 암호로 변모했다."
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
+tags: ['주음', '언어', '교육', '문화 정체성', '입력법', '보포모']
 subcategory: '語言與文字'
-tags: ['주음', '언어', '교육', '문화적 정체성', '입력법', 'ㄅㄆㄇ']
+author: 'Taiwan.md'
+difficulty: 'beginner'
 readingTime: 12
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
 translatedFrom: 'Culture/注音符號.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:60ed5696349fd181'
 sourceBodyHash: 'sha256:220255acfc6a8977'
-translatedAt: '2026-05-20T05:08:30+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-16T06:11:52.704879+00:00'
 ---
 
 # 주음부호: 대만만의 고유한 문자 암호
