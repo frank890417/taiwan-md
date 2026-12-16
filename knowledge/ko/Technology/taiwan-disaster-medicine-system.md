@@ -1,9 +1,9 @@
 ---
-title: '지진이 덮쳤을 때, 누가 당직을 서는가? 대만 재난 의료 체계의 설계 비밀'
-description: '921 지진부터 화롄 강진까지, 대만은 어떻게 응급의학과를 핵심으로 한 재난 의료망을 구축했는가? 제도 설계의 핵심은 장비가 아닌 "누가 당직을 서느냐"는 발상에 있다.'
+title: '지진이 발생했을 때, 누가 당직을 서는가? 대만 재난 의료 체계의 제도적 비밀'
+description: "대만의 재난 의료 체계는 1999년 921 대지진 이후 폐허 속에서 재건되었으며, 24시간 당직을 서는 응급의학과 의사를 지휘 중심축으로 삼고 있습니다. 2000년 「재해방구법」 제정을 통해 일본식 신속 대응팀과 미국식 대규모 구축팀의 장점을 결합했습니다. SARS, 88 풍수해, 가오슝 가스 폭발 사고부터 COVID-19에 이르기까지 반복된 압박 테스트를 거치며 체계는 진화해 왔습니다. 2024년 화롄 강진 당시 DMAT 선발대는 90분 이내에 현장에 도착했으며, 자제 병원은 의료진 168명을 소집하고 저궤도 위성을 활용해 재난 지역의 통신을 처음으로 확보했습니다. 제도적 핵심은 장비가 아닌 '누가 당직을 서는가'에 있지만, 대만 전역 153개 향진구(鄉鎮區)의 개업 의사가 10명 미만이라는 점은 여전히 이 안전망이 가장 두려워하는 취약점입니다."
 date: 2026-03-24
 category: 'Technology'
-tags: ['재난 의료', '응급의학', 'DMAT', '대만 의료', '원격 의료']
+tags: ['재난 의료', '응급 의학', 'DMAT', '대만 의료', '원격 의료']
 subcategory: '醫療體系'
 author: 'Taiwan.md Contributors'
 readingTime: 12
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣災難醫療體系.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:496f4a9f790f5602'
 sourceBodyHash: 'sha256:c70ae774b0edc421'
-translatedAt: '2026-11-04T16:34:35.824613+00:00'
+translatedAt: '2026-12-16T07:56:48.982422+00:00'
 ---
 
 ## 시작: 8분 안에 내려진 생사의 결정

@@ -1,6 +1,6 @@
 ---
 title: 'AI 섬나라의 부상: 대만 인공지능 정책 프레임워크'
-description: "AlphaGo의 충격부터 생성형 AI 열풍까지, 대만이 어떻게 '작은 나라의 거대한 전략'으로 인공지능 분야에서 독보적인 위치를 찾아냈는가"
+description: "'AI 소국 대전략'으로 대응하는 이 섬나라는 2016년 알파고가 이세돌을 4대 1로 이긴 후, 2017년 국가급 계획을 제안하며 약 NT$160억 원을 투입할 예정이었습니다. 2018년에는 대만 인공지능 학교가 개교하고 대만대·칭화대·교통대가 4개의 AI 혁신 연구 센터를 설립했습니다. TSMC가 NVIDIA 등 AI 거물들의 칩을 위탁 생산하며 반도체 우위는 공급망의 대체 불가능한 핵심 역량으로 전환되었습니다. 'AI 행동 계획 2.0'은 2026년까지 그 효익과 생산 가치를 NT$2,500억 원 이상 증가시키는 것을 목표로 하며, 《인공지능기본법》은 2025년 12월에 삼독(최종 통과)될 예정입니다. 10년도 채 되지 않아 칩에서 응용 분야에 이르는 생태계를 구축했으나, 고급 인재 부족과 데이터 규제의 긴장 상태가 해결되지 않아 이 경로는 아직 불완전합니다."
 date: 2026-03-19
 category: 'Technology'
 tags: ['인공지능', 'AI 정책', '반도체', '기술 정책', '디지털 전환', '혁신']
@@ -13,10 +13,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: 'cb9b9dacff'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:a7c10594c7b6fcd2'
 sourceBodyHash: 'sha256:9bf66f1bef15c614'
-translatedAt: '2026-12-12T16:03:05.863060+00:00'
+translatedAt: '2026-12-16T08:18:46.898792+00:00'
 ---
 
 # AI 섬나라의 부상: 타이완 인공지능 정책 프레임워크

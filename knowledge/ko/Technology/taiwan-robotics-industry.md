@@ -1,10 +1,19 @@
 ---
 title: '대만 로봇 산업'
-description: '세계 1위 반도체 섬이 왜 로봇 시대에 "보충 학습"을 해야 하는가? 2026년 NCAIR 개소를 계기로 돌아보는 대만 정밀기계의 기적과 맹점'
+description: '부품은 강하지만 완제품 경쟁력은 약한 대만의 로봇 산업은 2026년 4월 10일 라이칭더 총통이 타이난 샤룬에서 국가 AI 로봇 센터(NCAIR)를 개소하며 새로운 국면을 맞이했습니다. 2026년부터 2029년까지 NT$200억 원이 투입되어 가정용 돌봄 서비스, 고위험 직군 등 4대 응용 분야에 집중할 예정입니다. 모건스탠리의 2025년 글로벌 휴머노이드 로봇 100대 기업 중 대만에서는 TSMC, 폭스콘(鴻海), 화다 공업(和大工業), 상인(上銀) 4개 사가 선정되었습니다. 하지만 세계 최고 수준의 휴머노이드 로봇 관절 부품의 80%는 일본의 하모닉 감속기가 차지하고 있습니다. NCAIR의 설립은 단순한 시작이 아니라 부족한 부분을 채우기 위한 과정입니다. 공급망 상·중류에서 시스템 통합업체로 업그레이드하는 것은 이 섬이 다시 걷는 법을 배우기 위해 반드시 거쳐야 할 과제입니다.'
 date: 2026-04-11
 category: 'Technology'
 tags:
-  ['로봇', '정밀기계', '반도체', 'AI', '산업전환', '하이윈', 'NCAIR', '2026']
+  [
+    '로봇',
+    '정밀 기계',
+    '반도체',
+    'AI',
+    '산업 전환',
+    '상인(上銀)',
+    'NCAIR',
+    '2026',
+  ]
 subcategory: '科技產業'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -15,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣機器人產業.md'
-sourceCommitSha: '072283df36'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:7d9e3ed7bc5b3423'
 sourceBodyHash: 'sha256:6adfd64fad6e1f30'
-translatedAt: '2026-12-12T15:52:21.162563+00:00'
+translatedAt: '2026-12-16T08:16:01.581250+00:00'
 ---
 
 # 대만 로봇 산업

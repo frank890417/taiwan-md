@@ -1,6 +1,6 @@
 ---
-title: '타이완 디스플레이 산업: TFT-LCD 한 장에서 Micro LED로의 전환'
-description: '타이완은 2002년 세계 제2위 패널 생산·공급지가 되었으며, 오늘날 디스플레이 산업은 규모 경쟁에 직면해 공정·소재·장비·현장 통합을 차세대 Micro LED의 새로운 노선으로 삼고 있다.'
+title: '대만 디스플레이 산업: TFT-LCD에서 Micro LED로의 전환'
+description: "대만 디스플레이 산업은 과거 규모의 경제를 통해 세계 2위 자리에 오른 바 있습니다. ITRI(공업기술연구원)가 1996년 대만 최초의 10.4인치 TFT-LCD 패널을 제작한 이후, 2002년에는 전 세계 시장 점유율 30% 이상을 차지하며 세계 2위의 패널 생산 및 공급지로 도약했습니다. 그러나 2020년 중국의 생산 능력이 전 세계의 절반을 넘어서며 LCD 규모 경쟁은 한계에 부딪혔고, 산업은 2016년에 설립된 Micro LED 연맹으로 방향을 틀었습니다. 2020년에는 PCB로의 대량 전사(Mass Transfer) 기술을 완성했고, 2022년에는 50개의 공급망 기업과 협력하여 풀컬러 모듈 개발에 나섰습니다. 이제 패널 제조사들은 단순한 '패널'이 아닌 투명 쇼윈도, 차량용 곡면 디스플레이, 의료 인터페이스와 같은 '사용 시나리오'를 판매하기 시작했습니다. 다만 대량 전사와 수율 문제는 여전히 표준화가 필요한 난제로 남아 있습니다."
 date: 2026-08-16
 category: 'Technology'
 tags:
@@ -9,10 +9,10 @@ tags:
     '패널',
     'TFT-LCD',
     'Micro LED',
-    '공업기술연구원',
+    'ITRI',
     'AUO',
-    '이노룩스',
-    '광전자',
+    'Innolux',
+    '광전',
   ]
 subcategory: '半導體與硬體'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Technology/台灣顯示器產業.md'
-sourceCommitSha: 'fc49bdeef'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:55fb6b319600e482'
 sourceBodyHash: 'sha256:f51b3f32440df15e'
-translatedAt: '2026-10-13T08:52:50+08:00'
+translatedAt: '2026-12-16T08:12:15.949061+00:00'
 ---
 
 # 타이완 디스플레이 산업: TFT-LCD 한 장에서 Micro LED로의 전환

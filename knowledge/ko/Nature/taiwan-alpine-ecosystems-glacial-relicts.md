@@ -1,10 +1,17 @@
 ---
-title: '대만 고산 생태계와 빙하기 유존종'
-description: '해발 3,000m 이상 대만 고산지대의 독특한 생태계, 대만삼나무·옥산진달래부터 빙하기 유존 생물까지 귀중한 생물다양성을 탐구한다.'
+title: '대만의 고산 생태계와 빙하 잔재 식물'
+description: '아열대의 빙하 피난처, 대만의 268개 3,000m 이상 고봉들은 열대에서 아한대까지 이어지는 수직 생태계를 지탱하고 있습니다. 빙하기 당시 설선은 약 1,500m까지 내려갔으나, 기온이 상승한 후 약 200종의 잔재 식물들은 주로 2,500m 이상의 고도에 분포하게 되었습니다. 여기에는 높이가 80m에 달하며 2,000년 이상 생존하는 대만삼(Taiwan Cypress)도 포함됩니다. 고산 지대는 탁수계(Zhuoshui River)와 같은 수원을 함양할 뿐만 아니라 대만 특산 식물의 약 30%가 서식하는 곳이기도 합니다. 하지만 지난 50년간 평균 기온이 약 1.4°C 상승하면서 우산진달래의 개화 시기가 앞당겨졌습니다. 빙하기를 견뎌낸 생명들이 이제는 더 이상 물러날 곳 없는 산 정상으로 내몰리고 있습니다.'
 date: 2026-03-20
 category: 'Nature'
 tags:
-  ['고산생태', '빙하유존종', '대만삼나무', '고산식물', '생물다양성', '기후변화']
+  [
+    '고산 생태',
+    '빙하 잔재 식물',
+    '대만삼',
+    '고산 식물',
+    '생물 다양성',
+    '기후 변화',
+  ]
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣高山生態系與冰河孑遺.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f8dc834054c6b8b9'
 sourceBodyHash: 'sha256:3d618da70d40426c'
-translatedAt: '2026-11-04T20:23:22.249750+00:00'
+translatedAt: '2026-12-16T07:40:23.857345+00:00'
 ---
 
 # 대만 고산 생태계와 빙하기 유존종

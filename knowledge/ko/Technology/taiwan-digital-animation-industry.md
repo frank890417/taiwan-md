@@ -1,16 +1,10 @@
 ---
-title: '타이완 디지털 영상 및 애니메이션 산업'
-description: '세계 최대의 애니메이션 OEM 왕국에서 오리지널 콘텐츠의 신흥 세력으로, 타이완 디지털 영상 산업 반세기의 변천사'
+title: '대만의 디지털 영상 및 애니메이션 산업'
+description: "애니메이션 외주 제작 강국으로 시작된 대만의 디지털 영상 산업은 1978년 설립된 홍광 애니메이션(Hung Guang Animation)이 디즈니의 해외 제작 파트너가 되며 성장했습니다. 전성기에는 직원이 1,500명을 넘어 '동양의 디즈니'라 불리기도 했습니다. 1998년에는 《마법 할머니》가 금마장 최우수 애니메이션 부문에 후보로 올랐고, 시기 애니메이션(Siki Animation)은 2년 연속 데이타임 에미상을 수상했으며, 재현 영상(Re-appearance Image)은 《반교》로 제56회 금마장 최우수 시각효과상을 거머쥐었습니다. 홍광이 디즈니를 위해 《뮬란》을 그렸으나 정작 뮬란의 주인은 될 수 없었던 것처럼, 타인의 꿈을 그려주던 단계에서 스스로 꿈을 만드는 단계로 나아가는 과정은 이 섬이 반세기 동안 써 내려온 전환의 역사입니다."
 date: 2026-03-20
 category: 'Technology'
 tags:
-  [
-    '디지털 영상',
-    '애니메이션',
-    '시각 특수효과(VFX)',
-    '문화 창조 산업',
-    '영상 산업',
-  ]
+  ['디지털 영상', '애니메이션', '시각 특수효과', '문화 창조 산업', '영상 산업']
 subcategory: '數位娛樂'
 author: 'Taiwan.md'
 featured: false
@@ -18,10 +12,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/台灣數位影像與動畫產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:692543a60baf3299'
 sourceBodyHash: 'sha256:bb5064886298647d'
-translatedAt: '2026-08-04T12:03:21+08:00'
+translatedAt: '2026-12-16T08:06:19.182223+00:00'
 ---
 
 # 타이완 디지털 영상 및 애니메이션 산업

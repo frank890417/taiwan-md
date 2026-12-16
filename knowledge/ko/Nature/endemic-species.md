@@ -1,10 +1,9 @@
 ---
-title: '특유종'
-description: '타이완의 풍부한 특유종 생물: 섬 지리학, 수직 기후대와 장기 격리 진화의 공동 산물이자 글로벌 생물 다양성 연구의 중요한 현장'
+title: '고유종'
+description: '수직적으로 압축된 진화의 실험장: 3만 6천 평방킬로미터에 달하는 이 섬은 해수면부터 3,952m의 위산(玉山)까지, 열대에서 한대에 이르는 기후대를 갖추고 있으며 해협으로 격리되어 29종의 고유 조류, 14종의 고유 포유류, 약 1,000종의 고유 관다발 식물을 길러냈습니다. 대만꿩(帝雉)은 천원권 지폐에 새겨져 있고, 벚꽃연어(櫻花鉤吻鮭)는 다자계(大甲溪) 상류에 고립되어 있으며, 넓은꼬리제비나비는 대만아카시아를 유일한 기주로 삼습니다. 멸종은 결코 되돌릴 수 없으며, 가장 시급한 위협은 서식지 파괴와 외래종의 침입입니다. 고유종을 보호하는 것은 단순히 스타 종을 지키는 것이 아니라, 섬의 생태계가 얼마나 온전한지를 검증하는 지표를 지키는 일입니다.'
 date: 2026-03-17
 category: 'Nature'
-tags:
-  ['자연', '특유종', '생물 다양성', '타이완 반달가슴곰', '벚꽃연어(櫻花鉤吻鮭)']
+tags: ['자연', '고유종', '생물 다양성', '대만흑곰', '벚꽃연어']
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -15,10 +14,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/特有種.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:3237c25d374e880d'
 sourceBodyHash: 'sha256:ba13604d49b26524'
-translatedAt: '2026-11-19T05:57:27+08:00'
+translatedAt: '2026-12-16T08:08:41.023569+00:00'
 ---
 
 # 특유종

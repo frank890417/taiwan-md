@@ -1,10 +1,9 @@
 ---
-title: '타이완 아틀라스나방: 날개 너비가 가장 긴 나방 중 하나이자 평생 먹지 않는 거대한 날개의 전설'
-description: '날개 너비가 25~30cm에 달해 세계에서 가장 큰 나방 중 하나로, 펼쳐진 날개가 마치 한 권의 책과 같다. 평생 아무것도 먹지 않고 오직 단 한 번의 비행을 위해 살아간다.'
+title: '대만왕나방'
+description: '대만에서 가장 큰 나방으로, 앞날개 끝이 뱀 머리처럼 돌출되어 있어 사두방(蛇頭蛾)이라고도 불립니다. 날개 너비는 25~30cm에 달하며 세계에서 날개 폭이 가장 긴 나방 중 하나입니다. 성충은 입이 퇴화하여 먹이를 먹을 수 없으며, 우화 후에는 유충 시절 저장해둔 지방에 의지해 1~2주 동안만 살아가며 오직 짝을 찾는 임무를 수행합니다. 1970년대에는 고치를 이용해 지갑을 만드는 등 상업적으로 대량 사육되기도 했으나, 현재 야생에서는 보기 어려워졌습니다. 이들의 일생은 유충 시절 먹었던 잎에 달려 있습니다. 즉, 한 조각의 얕은 산림이 알에서 우화까지의 과정을 가능하게 할지는 기주 식물의 존재 여부, 밤의 불빛 밝기, 과수원의 농약 살포량에 달려 있습니다.'
 date: 2026-03-19
 category: 'Nature'
-tags:
-  ['아틀라스나방', '뱀머리나방', 'Atlas Moth', '나방', '보전', '곤충', '생태']
+tags: ['대만왕나방', '사두방', 'Atlas Moth', '나방류', '보호', '곤충', '생태']
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
 readingTime: 10
@@ -14,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣皇蛾.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:a407c4cd5d546815'
 sourceBodyHash: 'sha256:94480d54498a46b7'
-translatedAt: '2026-10-11T01:05:42+08:00'
+translatedAt: '2026-12-16T08:00:39.086807+00:00'
 ---
 
 # 타이완 아틀라스나방: 날개 너비가 가장 긴 나방 중 하나이자 평생 먹지 않는 거대한 날개의 전설
