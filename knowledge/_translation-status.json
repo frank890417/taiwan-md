@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T09:38:01+08:00",
-    "zhCommitHead": "7081845d7e",
+    "lastUpdated": "2026-12-16T09:58:42+08:00",
+    "zhCommitHead": "42a004a759",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -52,18 +52,18 @@
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1130,
-        "stale": 12,
+        "fresh": 1131,
+        "stale": 11,
         "metadata_stale": 154,
         "missing": 15,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1125,
+        "fresh": 1128,
         "stale": 19,
         "metadata_stale": 148,
-        "missing": 19,
+        "missing": 16,
         "orphan": 0
       },
       "id": {
@@ -84,9 +84,9 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1112,
-        "stale": 27,
-        "metadata_stale": 155,
+        "fresh": 1114,
+        "stale": 26,
+        "metadata_stale": 154,
         "missing": 17,
         "orphan": 0
       },
@@ -109,8 +109,8 @@
       "de": {
         "total_zh": 1311,
         "fresh": 1083,
-        "stale": 35,
-        "metadata_stale": 178,
+        "stale": 34,
+        "metadata_stale": 179,
         "missing": 15,
         "orphan": 0
       }
@@ -21716,18 +21716,18 @@
         "hi": {
           "path": "hi/Economy/new-taiwan-dollar.md",
           "translatedFrom": "Economy/新台幣.md",
-          "sourceCommitSha": "28abca0209",
-          "sourceContentHash": "sha256:82ff83a5974bef45",
-          "sourceBodyHash": "sha256:f0e09241a66b11bc",
-          "translatedAt": "2026-11-28T23:11:07.721849+00:00",
+          "sourceCommitSha": "089ca3afe4",
+          "sourceContentHash": "sha256:193071cbcf60cee1",
+          "sourceBodyHash": "sha256:c1245d3578f85670",
+          "translatedAt": "2026-12-16T01:50:00.863988+00:00",
           "translationLastCommit": "8de6fcfc",
           "translationLastModified": "2026-11-29T08:33:13+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 44944,
+          "footnoteDefs": 10,
+          "bytes": 46696,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (10→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Economy/new-taiwan-dollar.md",
@@ -43595,8 +43595,8 @@
           "sourceContentHash": "sha256:8550a0e96ec63328",
           "sourceBodyHash": "sha256:cdac52d716f6cddc",
           "translatedAt": "2026-12-16T00:51:22.751543+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "42a004a7",
+          "translationLastModified": "2026-12-16T09:38:02+08:00",
           "inferred": false,
           "footnoteDefs": 6,
           "bytes": 22227,
@@ -49788,8 +49788,8 @@
           "sourceContentHash": "sha256:db5be520a5e05dc7",
           "sourceBodyHash": "sha256:b3ce615995198c0c",
           "translatedAt": "2026-12-16T00:07:12.954065+00:00",
-          "translationLastCommit": "4815429b",
-          "translationLastModified": "2026-11-18T02:07:03+08:00",
+          "translationLastCommit": "42a004a7",
+          "translationLastModified": "2026-12-16T09:38:02+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 25127,
@@ -49800,20 +49800,18 @@
         "hi": {
           "path": "hi/Art/history-of-taiwanese-literature.md",
           "translatedFrom": "Art/台灣文學史.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:894f1af0d29b3b98",
+          "sourceCommitSha": "bc7732be27",
+          "sourceContentHash": "sha256:db5be520a5e05dc7",
           "sourceBodyHash": "sha256:b3ce615995198c0c",
-          "translatedAt": "2026-11-17T17:22:18.079149+00:00",
+          "translatedAt": "2026-12-16T01:46:52.448566+00:00",
           "translationLastCommit": "9bc18543",
           "translationLastModified": "2026-11-18T02:18:20+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 44448,
+          "bytes": 45476,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Art/history-of-taiwanese-literature.md",
@@ -151858,8 +151856,8 @@
           "sourceContentHash": "sha256:32068e9af2da13dc",
           "sourceBodyHash": "sha256:12da8a5e75f1d767",
           "translatedAt": "2026-12-16T02:46:08+08:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "42a004a7",
+          "translationLastModified": "2026-12-16T09:38:02+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 13976,
@@ -161273,7 +161271,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/People/xie-xuehong.md",
+          "translatedFrom": "People/謝雪紅.md",
+          "sourceCommitSha": "0ae316cd5c",
+          "sourceContentHash": "sha256:cee2c42a4bd8f587",
+          "sourceBodyHash": "sha256:a4f532a33bfbb8c4",
+          "translatedAt": "2026-12-16T01:21:14.871594+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 41547,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/xie-xuehong.md",
@@ -170924,7 +170935,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/People/iso-eikichi.md",
+          "translatedFrom": "People/磯永吉.md",
+          "sourceCommitSha": "e6ae5b9522",
+          "sourceContentHash": "sha256:8c00eacb849372f3",
+          "sourceBodyHash": "sha256:126459aa5d12ee63",
+          "translatedAt": "2026-12-16T02:46:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 40531,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/iso-eikichi.md",
@@ -182701,20 +182725,20 @@
         "de": {
           "path": "de/Food/taiwan-coffee-industry.md",
           "translatedFrom": "Food/台灣咖啡產業.md",
-          "sourceCommitSha": "4b6d28c54",
-          "sourceContentHash": "sha256:bf3c7b57d2ee1eb5",
-          "sourceBodyHash": "sha256:9eb2ce39000f61fe",
-          "translatedAt": "2026-09-15T19:45:39+08:00",
+          "sourceCommitSha": "2ce8b5e2a9",
+          "sourceContentHash": "sha256:62e19be116816b0d",
+          "sourceBodyHash": "sha256:4c6edcaca7eb6ea9",
+          "translatedAt": "2026-12-16T02:46:19+08:00",
           "translationLastCommit": "7bd40785",
           "translationLastModified": "2026-09-16T11:03:52+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 20323,
+          "bytes": 21660,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+23 -22"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -206682,20 +206706,18 @@
         "fr": {
           "path": "fr/History/1895-taiwan-resistance-war.md",
           "translatedFrom": "History/乙未之役.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:fc7bac7e7a555233",
-          "sourceBodyHash": "sha256:6abb82a8cf5a2a95",
-          "translatedAt": "2026-11-19T01:12:14+08:00",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:6dd48b99c1028485",
+          "sourceBodyHash": "sha256:9ecd68f2c12a8eef",
+          "translatedAt": "2026-12-16T01:41:51.062272+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 23,
-          "bytes": 20386,
+          "bytes": 20765,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/History/1895-taiwan-resistance-war.md",
@@ -262295,7 +262317,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Culture/taiwan-new-literature-movement.md",
+          "translatedFrom": "Culture/台灣新文學運動.md",
+          "sourceCommitSha": "0ca34d3fee",
+          "sourceContentHash": "sha256:01463e2b0cd502f4",
+          "sourceBodyHash": "sha256:92d25868d8f18ae1",
+          "translatedAt": "2026-12-16T02:46:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 43419,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/taiwan-new-literature-movement.md",
