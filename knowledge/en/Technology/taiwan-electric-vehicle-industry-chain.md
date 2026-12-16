@@ -1,15 +1,15 @@
 ---
-title: "Development of Taiwan's Electric Vehicle Industry Chain"
-description: "From battery technology to charging infrastructure, exploring Taiwan's complete EV ecosystem and 2030 carbon neutrality transformation strategy"
+title: "Development of Taiwan's Electric Vehicle Supply Chain"
+description: "A key component for achieving net-zero goals, Taiwan's electric vehicle (EV) supply chain has formed its own ecosystem ranging from semiconductors to motor control. The transportation sector accounts for 14% of greenhouse gas emissions. The government is prioritizing public transport, setting targets for urban bus electrification, and aiming for a 30% market share for passenger cars and 35% for scooters by 2030, with full electrification by 2040. Hon Hai's MIH platform has attracted over 2,000 manufacturers, while Gogoro's battery swapping network spans more than 2,500 locations, and electric scooter fast-charging specifications have been incorporated into IEC international standards. However, battery cells remain the most significant gap compared to China, Japan, and South Korea. Whether Taiwan can firmly establish itself as an Asia-Pacific supply chain hub depends on the mass production of solid-state batteries and the speed of automotive chip development and charging infrastructure construction."
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
-    'electric vehicles',
-    'battery technology',
-    'charging infrastructure',
-    'carbon neutrality transformation',
-    'green transportation',
+    'Electric Vehicles',
+    'Battery Technology',
+    'Charging Infrastructure',
+    'Net-Zero Transition',
+    'Green Transportation',
   ]
 subcategory: '電動車與移動'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣電動車產業鏈發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:980bdc44c4cec7a3'
 sourceBodyHash: 'sha256:87a6d0a0e784adbe'
-translatedAt: '2026-11-18T12:46:53.887804+00:00'
+translatedAt: '2026-12-16T08:28:18.616976+00:00'
 ---
 
 # Development of Taiwan's Electric Vehicle Industry Chain

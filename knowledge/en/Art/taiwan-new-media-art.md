@@ -1,20 +1,20 @@
 ---
-title: 'Taiwan New Media Art'
-description: 'Sixteen key artists and forty years of digital art revolution — from 1980s video art pioneers to a Venice VR Grand Prize. How Taiwan wrote poetry in code and carved its name into the international art map.'
+title: 'Taiwanese New Media Art'
+description: 'From video experimentation to the metaverse, Taiwanese new media art has developed a unique trajectory over forty years: Hsin-Chien Huang won the first VR Best Experience award at the Venice Film Festival in 2017 with "Rooms in the Sand"; Guangming Yuan featured in the Taiwan Pavilion at the 2024 Biennale with "Everyday War"; the Luxury Kinetic Flower makes 697 mechanical petals breathe along with light and sound; and Huang Yi''s "Huang Yi & KUKA" human-machine dance tour has visited over twenty cities. Despite a fragile collector market and an ecosystem reliant on public subsidies, this island of 23 million people has achieved something rare: giving machines a soul.'
 date: 2026-03-28
 category: 'Art'
 tags:
   [
-    'new media art',
-    'digital art',
+    'New Media Art',
+    'Digital Art',
     'Hsin-Chien Huang',
-    'Yuan Goang-Ming',
-    'LuxuryLogico',
+    'Guangming Yuan',
+    'Luxury Kinetic Flower',
     'Venice Biennale',
     'Taipei Digital Art Festival',
-    'tech art',
-    'VR art',
-    'generative art',
+    'Tech Art',
+    'VR Art',
+    'Generative Art',
     'C-LAB',
   ]
 subcategory: '新媒體與數位藝術'
@@ -23,10 +23,10 @@ featured: true
 lastVerified: 2026-04-04
 lastHumanReview: true
 translatedFrom: 'Art/台灣新媒體藝術.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:322922074ebc6f22'
 sourceBodyHash: 'sha256:532e9b8210a860d0'
-translatedAt: '2026-11-02T15:25:13.522852+00:00'
+translatedAt: '2026-12-16T08:11:48.272674+00:00'
 ---
 
 # Taiwan New Media Art

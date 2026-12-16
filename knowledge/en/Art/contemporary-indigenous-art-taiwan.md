@@ -1,16 +1,16 @@
 ---
-title: 'Taiwan Indigenous Contemporary Art'
-description: 'From traditional crafts to contemporary creation, exploring how Taiwan Indigenous artists make their voices heard on the global art stage, redefining the dialogue between Indigenous identity and contemporary art'
+title: 'Contemporary Indigenous Art of Taiwan'
+description: 'Moving from tribal crafts to the contemporary stage, Taiwanese Indigenous art has developed its own unique vocabulary over the past 30 years: Saku became the first Indigenous artist to receive a National Award for Arts in the Fine Arts category in 2018, though his qualification was revoked following a final court ruling in 2026; An Sheng-hui was the only Indigenous artist invited to the five-year exhibition at the National Gallery of Canada in 2019; Lin Chieh-wen has twice won the first prize at the Pulima Art Awards; and Ran Er Shan Theater performed at the Edinburgh Festival Fringe in 2014. Beyond mere heritage, these works prove that Indigenous culture is a contemporary force capable of engaging in dialogue with the entire world.'
 date: 2026-03-20
 category: 'Art'
 tags:
   [
-    'Indigenous peoples',
-    'contemporary art',
-    'traditional crafts',
-    'identity',
-    'artists',
-    'cultural revitalization',
+    'Indigenous Peoples',
+    'Contemporary Art',
+    'Traditional Crafts',
+    'Identity',
+    'Artists',
+    'Cultural Revitalization',
   ]
 subcategory: '當代藝術'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣原住民當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:95cf1ca6d1302123'
 sourceBodyHash: 'sha256:a6d8e0ae74d03252'
-translatedAt: '2026-09-19T11:59:01+08:00'
+translatedAt: '2026-12-16T08:47:56.520936+00:00'
 ---
 
 # Taiwan Indigenous Contemporary Art

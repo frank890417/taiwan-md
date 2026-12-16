@@ -1,10 +1,9 @@
 ---
-title: "United Microelectronics Corporation (UMC) - Pioneer of Taiwan's Wafer Foundry Industry"
-description: "Taiwan's first wafer foundry, which for half a century has witnessed and advanced the remarkable journey of Taiwan's semiconductor industry from nothing to global prominence"
+title: "United Microelectronics Corporation (UMC) - The Pioneer of Taiwan's Foundry Industry"
+description: "Taiwan's first semiconductor company, UMC was spun off from the ITRI Electronics Research Institute in 1980, sowing the seeds of the industry seven years before TSMC. In 1985, it became the first semiconductor enterprise in the Chinese-speaking world to be listed on the stock exchange. Today, it holds approximately 7.4% market share, ranking third globally in wafer foundry services and second globally in mature processes above 28nm, with a 2025 revenue of NT$237.6 billion. Under the shadow of TSMC's advanced processes, UMC has chosen to focus deeply on mature processes and serve the long-tail market; this seemingly conservative path is a microcosm of how Taiwanese enterprises find their positioning and achieve excellence in global competition."
 date: 2026-03-20
 category: 'Economy'
-tags:
-  ['Economy', 'Enterprises', 'Semiconductors', 'Wafer Foundry', 'Technology']
+tags: ['Economy', 'Enterprise', 'Semiconductor', 'Wafer Foundry', 'Technology']
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 8
@@ -14,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：聯華電子.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:14c78e1ccf0bf096'
 sourceBodyHash: 'sha256:f3ad39fefc5166a6'
-translatedAt: '2026-11-18T19:48:42.493453+00:00'
+translatedAt: '2026-12-16T08:57:09.916486+00:00'
 ---
 
 > **30-Second Overview**

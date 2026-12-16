@@ -1,6 +1,6 @@
 ---
-title: 'China Steel: The Iron-Willed Minister and the Steel Backbone of the Ten Major Construction Projects'
-description: "From Zhao Yaodong's strategic negotiations in Europe and America to acquire technology, to the first wisp of white smoke rising from Kaohsiung's Xiaogang, China Steel spent 50 years building the backbone of Taiwan's heavy industry, becoming the most successful jewel of the Ten Major Construction Projects."
+title: 'China Steel: The Iron-Willed Leader and the Steel Backbone of the Ten Major Construction Projects'
+description: "A steel flagship nurtured by the Ten Major Construction Projects, established in 1971. After the first General Manager, Chao Yao-tung, found European bidding terms too restrictive, he turned to the United States, signing a technical cooperation agreement with McLouth Steel in 1972 to secure technological autonomy. In 1977, the first blast furnace in Siaogang, Kaohsiung, was ignited, marking the production start of Taiwan's first integrated steel mill; by 1983, steel products were being exported heavily to Japan. Today, it is the world's 22nd largest steelmaker, with a revenue of NT$360.5 billion in 2024. Since its privatization in 1995, it has become one of Taiwan's most successful examples of state-owned enterprise transformation. Moving from an import substitution tool to an export engine for foreign exchange, China Steel proves that Taiwan can compete in heavy industry with advanced nations."
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/台灣企業：中鋼.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:73098b4d90132614'
 sourceBodyHash: 'sha256:ec289a352e872076'
-translatedAt: '2026-11-04T16:59:05.851001+00:00'
+translatedAt: '2026-12-16T08:59:54.478089+00:00'
 ---
 
 > **30-Second Overview**

@@ -1,15 +1,15 @@
 ---
-title: 'Utility Poles and Substations: How Taiwan Hangs Modern Life on Street Corners and Paints Local Memory Onto Them'
-description: 'From hydropower in 1905 to today’s undergrounding and painted substations, how power infrastructure serves as urban foundation, disaster risk, and local identity.'
+title: 'Utility Poles and Transformer Boxes: How Taiwan Hangs Modern Life on Street Corners and Paints Local Memories Upon Them'
+description: "The background objects in Taiwan's streetscapes are the functional nodes of every neighborhood's operating system: since the first hydroelectric power plant opened in 1905, utility poles have brought electricity, telephones, and streetlights to the streets, while transformer boxes convert high-voltage electricity into household 110V or 220V. There are approximately 1.39 million transformer boxes across Taiwan, and in 2019, Taipower held its first exhibition dedicated to them. While undergrounding cables cleans up the skyline, the construction and maintenance costs are roughly 8 to 12 times higher than overhead lines, with over 170,000 kilometers of underground cabling. From Tainan's painted bookshelves and record players to Southern Taiwan Science Park's cows and Wuqi's marine life—concealment and beautification do not mean the power system has disappeared."
 date: 2026-08-27
 category: 'Lifestyle'
 tags:
   [
-    'Utility Poles',
-    'Substations',
-    'Underground Cabling',
-    'Taiwan Streetscapes',
-    'Public Infrastructure',
+    'utility poles',
+    'transformer boxes',
+    'cable undergrounding',
+    'Taiwan streetscapes',
+    'public utilities',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-27
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/電線桿與變電箱.md'
-sourceCommitSha: 'dd1ef85cd'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:3512b2f6ca0a3376'
 sourceBodyHash: 'sha256:b926dcc386105146'
-translatedAt: '2026-09-11T02:28:44+08:00'
+translatedAt: '2026-12-16T08:15:34.808038+00:00'
 ---
 
 > **30-Second Overview:** In 1905, Taiwan’s first hydropower plant opened, bringing electricity from a few facilities into cities and homes. Utility poles carry power, telephone, streetlights, and various communication lines onto the streets, while substations step down high-voltage distribution to the low voltage usable in homes. They may look like street furniture, but they are actually system nodes still operating in every neighborhood. As cable undergrounding cleans up the sky, power does not disappear; it simply moves to underground pipelines, ground-level boxes, and more complex maintenance tasks. Taipei has moved substations into exhibitions, Taichung has turned them into bookshelves, vegetable cabinets, and record players, the Nangang Science Park has painted cows and milk cartons on them, and Wuchi in Taichung has featured marine life and everyday appliances on their surfaces. This article is not about how cute substations have become, but about how Taiwan is rearranging an object originally meant to be ignored, balancing power safety, disaster prevention engineering, local culture, and streetscape aesthetics.

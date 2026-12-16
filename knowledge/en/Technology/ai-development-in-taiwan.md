@@ -1,13 +1,13 @@
 ---
 title: "The Rise of an AI Island Nation: Taiwan's Artificial Intelligence Policy Framework"
-description: "From the shock of AlphaGo to the generative AI wave, how Taiwan uses a 'small nation, big strategy' approach to find its unique positioning in the field of artificial intelligence"
+description: 'An island nation responding with an "AI Small Country, Big Strategy." Following AlphaGo''s 4-1 victory over Lee Sedol in 2016, the government proposed a national-level plan in 2017 with an expected investment of approximately NT$16 billion. By 2018, Taiwan''s AI school commenced operations, and the universities NTU, NTHU, and NCTU established four AI innovation research centers. As TSMC manufactures chips for AI giants like NVIDIA, Taiwan''s semiconductor advantage has transformed into irreplaceable supply chain importance. The AI Action Plan 2.0 aims to increase benefits and output value by over NT$250 billion by 2026, while the "Artificial Intelligence Basic Act" is expected to pass its third reading in December 2025. While an ecosystem ranging from chips to applications has been built in less than a decade, the path remains incomplete due to shortages of high-level talent and unresolved tensions in data regulations.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
     'Artificial Intelligence',
     'AI Policy',
-    'Semiconductors',
+    'Semiconductor',
     'Technology Policy',
     'Digital Transformation',
     'Innovation',
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: 'cb9b9dacff'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:a7c10594c7b6fcd2'
 sourceBodyHash: 'sha256:9bf66f1bef15c614'
-translatedAt: '2026-12-12T20:26:56.600078+00:00'
+translatedAt: '2026-12-16T08:44:11.342251+00:00'
 ---
 
 # The Rise of an AI Island Nation: Taiwan's Artificial Intelligence Policy Framework

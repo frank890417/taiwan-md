@@ -1,16 +1,16 @@
 ---
 title: "Taiwan's Robotics Industry"
-description: "The island that leads the world in semiconductors — why is it 'making up for lost time' in the robotics era? From the 2026 unveiling of NCAIR, looking back at the miracle and blind spots of Taiwan's precision machinery."
+description: "Characterized by strong components but weak complete machines, Taiwan's robotics industry saw President Lai Ching-te inaugurate the National AI Robotics Center (NCAIR) in Shaliun, Tainan on April 10, 2026. With an investment of NT$20 billion from 2026 to 2029, the center will focus on four major applications, including home elderly care and high-risk occupations. In Morgan Stanley's 2025 Global Top 100 Humanoid Robots list, four Taiwanese companies were selected: TSMC, Foxconn, Wah Lee Industrial, and Hiwin. However, 80% of the joints in the world's top humanoid robots use Japanese harmonic reducers. NCAIR is not a starting point but a way to make up for lost ground: upgrading from mid-to-upstream supply chain players to system integrators is a lesson this island must learn to walk again."
 date: 2026-04-11
 category: 'Technology'
 tags:
   [
-    'robotics',
-    'precision machinery',
-    'semiconductors',
+    'Robotics',
+    'Precision Machinery',
+    'Semiconductors',
     'AI',
-    'industrial transformation',
-    'HIWIN',
+    'Industrial Transformation',
+    'Hiwin',
     'NCAIR',
     '2026',
   ]
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣機器人產業.md'
-sourceCommitSha: '072283df36'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:7d9e3ed7bc5b3423'
 sourceBodyHash: 'sha256:6adfd64fad6e1f30'
-translatedAt: '2026-12-12T19:44:34.398999+00:00'
+translatedAt: '2026-12-16T08:34:25.082576+00:00'
 ---
 
 # Taiwan's Robotics Industry

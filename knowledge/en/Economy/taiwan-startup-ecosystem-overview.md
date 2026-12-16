@@ -1,16 +1,16 @@
 ---
-title: "Taiwan's Startup Ecosystem"
-description: "The evolution of Taiwan's startup ecosystem, from early challenges to today's accelerators, venture capital environment, and unicorn pursuits"
+title: 'Startup Ecosystem'
+description: "Taiwan's startup ecosystem has evolved from the post-dot-com bubble funding drought to a mature system, exemplified by AppWorks, which has mentored over 600 startups and managed US$386 million since 2010. Gogoro went public via a SPAC on Nasdaq in 2022, Appier listed in Tokyo in 2021, and 91APP became Taiwan's first pure SaaS startup to go public. However, the domestic market of 23 million people cannot support massive scaling, and the funding gap after Series C often forces potential companies to restructure overseas; whether world-class enterprises can emerge by leveraging semiconductors and serving as a bridge to Southeast Asia is the challenge for the next decade."
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
-    'Startups',
-    'Entrepreneurship',
-    'Venture Capital',
-    'Accelerators',
+    'startup',
+    'entrepreneurship',
+    'venture capital',
+    'accelerator',
     'AppWorks',
-    'Unicorns',
+    'unicorn',
   ]
 subcategory: '新創經濟'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: true
 difficulty: 'intermediate'
 readingTime: 9
 translatedFrom: 'Economy/新創生態系.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:1e8e1f58a3244dd0'
 sourceBodyHash: 'sha256:07a9caf907dd16bd'
-translatedAt: '2026-09-23T09:26:33+08:00'
+translatedAt: '2026-12-16T08:18:20.519173+00:00'
 ---
 
 # Taiwan's Startup Ecosystem
