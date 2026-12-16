@@ -1,15 +1,15 @@
 ---
 title: 'Huang Zhen-nan'
-description: "Huang Zhen-nan est un travailleur de l'histoire et de la culture taïwanaises, un bibliophile et un écrivain, qui partage l'histoire de Taïwan et la culture des livres anciens via sa page « Living Water Bookroom », et a écrit des ouvrages tels que « L'histoire de Taïwan la plus riche en mèmes de l'histoire de Taïwan »."
+description: "Collectionneur de livres et écrivain d'histoire et de culture taïwanais, né en 1980 dans le canton de Liujiao, comté de Chiayi. Il forme avec son père, Huang Zhe-yong, un duo complémentaire surnommé « le père au sud et le fils au nord ». En 2009, il a fondé la page « Huoshuilai Books » pour promouvoir l'histoire de Taïwan et la culture des livres anciens avec humour. Il est l'auteur de « L'histoire de Taïwan la plus amusante de tous les temps » et de « La maison du collectionneur ». En 2017, il a coécrit avec Tsai Hui-pin « Refuser d'être oublié : Mémoires orales des luttes ouvrières chez RCA », étendant ses méthodes historiques à l'histoire des travailleurs. Sa collection s'étend des livres d'initiation de la dynastie Qing aux ouvrages reliés de Nishikawa Mitsuru, tout en respectant le principe de « pur échange, sans prêt ». Il excelle dans la transposition de documents anciens et dormants en récits taïwanais accessibles à tous."
 date: 2026-03-20
 category: 'People'
 tags:
   [
-    'Histoire et culture taïwanaises',
-    'Bibliophile',
+    'Histoire et culture de Taïwan',
+    'Collectionneur de livres',
     'Huang Zhen-nan',
     'Histoire de Taïwan',
-    'Living Water Bookroom',
+    'Huoshuilai Books',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/黃震南.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:97d6b82d28404593'
 sourceBodyHash: 'sha256:0c3024d2af149e55'
-translatedAt: '2026-11-04T21:34:09.803445+00:00'
+translatedAt: '2026-12-16T11:27:48.277386+00:00'
 ---
 
 # Huang Zhen-nan : une famille de lettrés et la source vive de la culture taïwanaise

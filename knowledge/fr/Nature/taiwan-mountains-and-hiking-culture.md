@@ -1,17 +1,17 @@
 ---
-title: "Montagnes et culture de l'alpinisme à Taïwan"
-description: 'Avec 268 sommets dépassant les 3 000 mètres sur une seule île, les Taïwanais ont attendu un demi-siècle avant de pouvoir librement gravir leurs propres montagnes.'
+title: 'Montagnes de Taïwan et culture de la randonnée'
+description: "Avec l'une des densités de hautes montagnes les plus élevées au monde, Taïwan, dont la superficie est inférieure à 90 % de celle de la Suisse, abrite 268 sommets dépassant les 3 000 mètres. Le mont Yushan, culminant à 3 952 mètres, est le point culminant de l'Asie du Nord-Est. L'arpenteur Lin Wen-an a sélectionné les « Cent Pics de Taïwan », et la création du Club des Cent Pics en 1972 a fait de l'accomplissement de ces sommets l'objectif ultime des randonneurs. Les restrictions d'accès à la montagne, en vigueur depuis les années 1950, ont duré près de soixante-dix ans ; ce n'est qu'en 2019 que la politique « Hommage à la montagne » a ouvert les forêts, entraînant une explosion des accidents de montagne à 454 cas l'année suivante. Entre les explorations de Mori Shinosuke, les réformes du sauvetage après l'affaire Chang Po-wei et la capacité de charge du lac Chaming, cette île apprend encore progressivement à coexister avec ses montagnes."
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
-    'Montagnes',
-    "culture de l'alpinisme",
-    'Cent Sommets (Baiyue)',
-    'lac Jiaming',
+    'montagnes',
+    'culture de la randonnée',
+    'Cent Pics de Taïwan',
+    'lac Chaming',
     'accidents de montagne',
     'ouverture des forêts',
-    'Mori Chunosuke',
+    'Mori Shinosuke',
     'Lin Wen-an',
   ]
 subcategory: '山岳與登山'
@@ -20,10 +20,10 @@ featured: false
 lastVerified: 2026-07-25
 lastHumanReview: true
 translatedFrom: 'Nature/台灣山岳與登山文化.md'
-sourceCommitSha: '6d3808267'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:578491ed43f8d7d0'
 sourceBodyHash: 'sha256:be3b3f9150c7c64e'
-translatedAt: '2026-07-26T19:42:10+08:00'
+translatedAt: '2026-12-16T11:04:39.933600+00:00'
 ---
 
 # Montagnes et culture de l'alpinisme à Taïwan

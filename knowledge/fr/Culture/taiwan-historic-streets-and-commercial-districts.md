@@ -1,26 +1,26 @@
 ---
-title: 'La culture des rues historiques de Taïwan et ses quartiers commerciaux'
-description: "De la prospérité portuaise sous la dynastie Qing aux façades baroques de l'époque coloniale japonaise, les rues historiques de Taïwan sont une histoire populaire écrite en briques et en tuiles"
+title: 'Culture des vieilles rues et quartiers commerciaux de Taïwan'
+description: "Une histoire populaire écrite en briques et tuiles, avec plus de 30 vieilles rues bien préservées à travers l'île : l'essor de Tainan, Lukang et Bangka durant la dynastie Qing grâce aux ports ; les réformes urbaines de l'époque coloniale japonaise qui ont doté les maisons de style Minnan de façades baroques, créant le « baroque taïwanais » ; l'ouverture de la rue Dihua en 1851, soit plus de trente ans avant la fondation de Taipei ; et la renaissance de Jiufen, autrefois déclinante, après le Lion d'Or du film À la recherche de l'instant perdu au Festival de Venise en 1989. Le défi majeur reste l'homogénéisation commerciale — avec les mêmes stands de saucisses et de calmar grillé partout, transformant ces rues en marchés de nuit sous un vernis historique ; la véritable préservation ne consiste pas à figer le temps, mais à permettre aux quartiers de rester habités."
 date: 2026-03-20
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '老街與商圈'
 tags:
   [
-    'rues historiques',
+    'vieilles rues',
     'quartiers historiques',
     'préservation culturelle',
     'tourisme',
     'architecture',
   ]
+subcategory: '老街與商圈'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
-featured: false
 translatedFrom: 'Culture/台灣老街文化與商業街區.md'
-sourceCommitSha: 'fa2ca2e8'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fa410e59dc40cf80'
 sourceBodyHash: 'sha256:4c28ceadc8ee9c09'
-translatedAt: '2026-05-20T05:08:34+08:00'
+translatedAt: '2026-12-16T11:24:54.176596+00:00'
 ---
 
 # La culture des rues historiques de Taïwan et ses quartiers commerciaux

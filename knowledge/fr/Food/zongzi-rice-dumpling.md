@@ -1,17 +1,17 @@
 ---
-title: 'Les zongzi de Taïwan'
-description: "Les zongzi de Taïwan ne sont pas un seul aliment, mais quatre mémoires d'îles superposées : Minnan, Hakka, waisheng et peuples autochtones — chaque bouchée est un fragment du chemin parcouru."
+title: 'Zongzi (Boulettes de riz gluant)'
+description: "Symbole du festival de la Duanwu à Taïwan, une simple boulette de riz superpose les mémoires de quatre groupes ethniques : la distinction entre les zongzi du sud et du nord repose sur le mode de cuisson (« cuit au sud, cuit à la vapeur au nord »), une préférence liée à l'identité locale plutôt qu'ethnique ; après 1949, les zongzi de Huzhou et de Guangdong ont été introduits par les militaires et civils venus de Chine continentale dans les villages de militaires (juancun) ; les zongzi de Tainan utilisent uniquement du riz gluant, des cacahuètes et de l'eau de feuilles de curcuma pour la cuisson ; quant aux aliments enveloppés dans des feuilles comme le cinavu des Paiwan, ils n'ont aucun lien avec la fête de Duanwu. En 2025, les ventes de zongzi au marché de Beinong ont atteint un record de plus de 190 000 unités. La bataille annuelle entre les styles du nord et du sud ne porte pas sur le goût, mais sur la version de la mère gravée dans la mémoire — ce débat culinaire est en réalité un microcosme de l'identité."
 date: 2026-04-05
 category: 'Food'
 tags:
   [
-    'Fête des Bateaux-Dragons',
-    'culture culinaire',
-    'Minnan',
+    'Festival de Duanwu',
+    'Culture culinaire',
+    'Hoklo',
     'Hakka',
-    'waisheng',
-    'peuples autochtones',
-    'gastronomie festive',
+    'Mainlandais',
+    'Autochtones',
+    'Aliments festifs',
   ]
 subcategory: '節慶飲食'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/粽子.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:417f55638e009ac3'
 sourceBodyHash: 'sha256:0a9c845f48a278d1'
-translatedAt: '2026-11-18T17:09:37.460720+00:00'
+translatedAt: '2026-12-16T11:14:16.042335+00:00'
 ---
 
 # Les zongzi de Taïwan

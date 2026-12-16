@@ -1,30 +1,30 @@
 ---
-title: 'Culture et langue hakka'
-description: 'En 1988, des milliers de personnes ont défilé à Taipei avec une photo de Sun Yat-sen portant un masque — pour réclamer le droit de parler leur langue maternelle. Ils ont gagné, et pourtant la langue continue de disparaître.'
+title: 'Culture et langue Hakka'
+description: "Une expérience de survie de trois cents ans : en 1988, près de dix mille Hakka sont descendus dans la rue avec des photos de Sun Yat-sen portant un masque pour réclamer « le retour de notre langue maternelle ». Cinq ans plus tard, les restrictions sur les dialectes dans la loi sur la radiodiffusion et la télévision étaient supprimées, et trente ans après, le Hakka est devenu une langue nationale. Une enquête de 2021 montre que parmi les 4,669 millions de personnes s'identifiant comme Hakka, seuls 38,3 % parlent la langue, bien que la compréhension auditive des adolescents de 13 à 18 ans ait connu sa première hausse en 20 ans. De la démocratie temporaire de Liudui et de l'esprit « Hardneck » passant d'une insulte à une médaille politique, jusqu'à Lin Sheng-xiang transformant le Hakka en rock primé aux Golden Melody Awards, pour finalement poser une question que personne n'ose trancher : une culture Hakka sans sa langue est-elle encore une culture Hakka ?"
 date: 2026-03-24
+category: 'Culture'
 tags:
   [
-    hakka,
-    langue,
-    culture,
-    esprit têtu,
-    Liuhdui,
-    mouvement pour la langue maternelle,
+    'Hakka',
+    'langue',
+    'culture',
+    'esprit Hardneck',
+    'Liudui',
+    'mouvement pour le retour de la langue maternelle',
   ]
 subcategory: '族群文化'
-category: 'Culture'
 author: 'Taiwan.md'
-readingTime: 14
 featured: false
+lastVerified: 2026-04-05
+lastHumanReview: false
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/客家文化與語言.md'
-lastVerified: 2026-04-05
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b03d6ffbe269bd62'
 sourceBodyHash: 'sha256:b5324c6cea623600'
-translatedAt: '2026-07-06'
-lastHumanReview: false
+translatedAt: '2026-12-16T10:56:49.152595+00:00'
 ---
 
 # Culture et langue hakka

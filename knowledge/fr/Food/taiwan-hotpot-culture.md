@@ -1,9 +1,9 @@
 ---
-title: "La fondue taïwanaise : l'évolution gustative d'une île dans un seul chaudron"
-description: "De symbole de civilisation à l'époque coloniale à plat national d'aujourd'hui, la fondue taïwanaise n'est pas seulement une évolution du goût, mais aussi le reflet des mutations sociales et de la fusion des communautés."
+title: "La fondue taïwanaise : l'évolution des saveurs de l'île dans un seul pot"
+description: "Un plat national incontournable dont la valeur annuelle de production atteint des dizaines de milliards. En 1926, Yu Shuicheng d'Okayama vendait du mouton à l'aide d'une civière, ouvrant ainsi l'un des plus anciens restaurants de fondue taïwanaise, le Da Xin Mutton Hot Pot. À l'époque coloniale japonaise, le style 'sukiyaki' était très en vogue et considéré comme une « cuisine civilisée ». Après 1949, les immigrés de diverses provinces ont introduit la fondue épicée (mala) et le 'dabianlu', tandis que la sauce satay Teochew est devenue l'assaisonnement emblématique après avoir été « localisée ». En 1979, Jiang Luning, cuisinier personnel de Chiang Kai-shek, a ouvert le premier restaurant de fondue mala de Taïwan, « Ning Ji », et en 1981, Tianxi Mini Hot Pot a inauguré l'ère de la fondue individuelle. L'évolution de la fondue est un microcosme des changements sociaux et de la fusion ethnique de l'île."
 date: 2026-04-18
 category: 'Food'
-tags: ['Fondue', 'Gastronomie taïwanaise', 'Sauce saté', 'Culture culinaire']
+tags: ['fondue', 'gastronomie taïwanaise', 'sauce satay', 'culture culinaire']
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/台灣火鍋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:94b3cc7ad435a8c7'
 sourceBodyHash: 'sha256:e301e6416dd3bfb4'
-translatedAt: '2026-11-05T04:50:21.962458+00:00'
+translatedAt: '2026-12-16T11:18:05.190832+00:00'
 ---
 
 > **En 30 secondes :** Le marché de la fondue taïwanaise représente un chiffre d'affaires annuel de plusieurs dizaines de milliards de dollars. Bien plus qu'un plat national réchauffant en hiver, c'est une culture culinaire appréciée toute l'année. Du _sukiyaki_ de la période coloniale japonaise aux foyers diversifiés apportés par les immigrants d'après-guerre, en passant par les mini-fondues individuelles et les fondues haut de gamme d'aujourd'hui, l'histoire de la fondue taïwanaise reflète les mutations sociales et la fusion des communautés de cette île, pour finalement mijoter une saveur unique : le « goût taïwanais ».

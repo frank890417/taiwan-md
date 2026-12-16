@@ -1,17 +1,17 @@
 ---
-title: 'Sources chaudes et géothermie à Taïwan'
-description: "D'une centrale géothermique en échec il y a 30 ans à la hokutolite, seul minéral au monde nommé d'après Taïwan : comment une île transforme la chaleur des profondeurs en soin et en énergie verte"
+title: 'Sources thermales et géothermie à Taïwan'
+description: "Taïwan possède la plus forte densité de sources thermales au monde avec 128 sites sur l'ensemble de l'île, ainsi que la « pierre de Beitou », le seul minéral parmi les 4 000 types mondiaux à porter un nom topographique taïwanais. La centrale géothermique de Qingshui, construite en 1981, a fermé ses portes en 1993 en raison de l'entartrage des conduites ; après près de 30 ans de silence, elle a redémarré en 2021 pour devenir la plus grande centrale géothermique de Taïwan avec une capacité de 4,2 MW. La source thermale Asahi de l'île de Green est l'une des trois seules sources sous-marines au monde. Avec un potentiel géothermique d'environ 30 GW, moins de 1 % est actuellement exploité. De la sagesse curative des peuples autochtones aux espoirs de l'énergie verte à l'ère du zéro net, le dialogue séculaire entre cette île et le feu souterrain continue de s'écrire."
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'sources chaudes',
-    'géothermie',
-    'hokutolite',
-    'source marine de Green Island',
-    'centrale de Qingshui',
-    'géologie',
-    'culture des bains thermaux',
+    'sources thermales',
+    'énergie géothermique',
+    'pierre de Beitou',
+    "source thermale Asahi de l'île de Green",
+    'centrale géothermique de Qingshui',
+    'sciences géologiques',
+    'culture des sources thermales',
   ]
 subcategory: '地質與地熱'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣溫泉與地熱.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:5616eb944eda27e1'
 sourceBodyHash: 'sha256:9f12a58ad47b2325'
-translatedAt: '2026-12-02T13:04:45.096493+00:00'
+translatedAt: '2026-12-16T11:08:38.849561+00:00'
 ---
 
 # Sources chaudes et géothermie à Taïwan

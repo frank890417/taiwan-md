@@ -1,14 +1,14 @@
 ---
-title: "La culture du snack « Guai Guai » à Taïwan : comment une friandise verte est devenue la protectrice de l'industrie technologique"
-description: "Des ordinateurs d'étudiants aux machines de TSMC, pourquoi les Taïwanais croient-ils que le snack vert « Guai Guai » permet aux machines de fonctionner sans encombre ?"
+title: "La culture du snack « Guai Guai » à Taïwan : comment les snacks verts sont devenus les protecteurs de l'industrie technologique"
+description: "Véritables talismans verts dans les salles informatiques, des serveurs aux distributeurs automatiques, un paquet de Guai Guai vert est toujours là pour prier la machine de « fonctionner correctement ». Cette coutume remonte à l'Université de l'Information de l'époque (avant 1998), et n'a été documentée publiquement par le China Times qu'en 2003. Les règles sont strictes : seul l'emballage vert au goût noix de coco et beurre est accepté, il ne doit pas être périmé et il est formellement interdit de le manger. En 2009, lors d'une panne informatique de 36 heures à l'aéroport de Taoyuan, les internautes ont blâmé un fournisseur qui aurait mangé le Guai Guai de la salle des machines. En 2021, même la BBC a consacré un article spécial au sujet. Le credo des ingénieurs est : « Même si cela n'a qu'une chance sur dix mille de fonctionner, cela vaut la peine d'essayer » — tant que les pannes informatiques inexpliquées persistent, le dieu Guai Guai continuera d'exister."
 date: 2026-03-21
 category: 'Culture'
 tags:
   [
-    'Culture taïwanaise',
+    'culture taïwanaise',
     'croyances populaires',
     'industrie technologique',
-    'légendes urbaines',
+    'légende urbaine',
   ]
 subcategory: '庶民文化'
 author: 'Taiwan.md'
@@ -17,10 +17,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣乖乖文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:b95317cbf18e6ec7'
 sourceBodyHash: 'sha256:2856e1a6d3a978a3'
-translatedAt: '2026-08-04T17:47:31+08:00'
+translatedAt: '2026-12-16T11:21:45.596451+00:00'
 ---
 
 > **Résumé en 30 secondes** : À Taïwan, des instruments de précision des hôpitaux aux distributeurs automatiques (ATM) des banques, là où se trouvent des machines, il est possible de voir un paquet de « Guai Guai » à l'emballage vert. Cette culture unique a débuté à la fin des années 1990 ; les ingénieurs croient que le jeu de mots sur le nom « Guai Guai » (qui signifie être sage/obéissant) peut inciter les équipements à « fonctionner sagement ». Aujourd'hui, même la BBC a consacré un reportage à cette curiosité taïwanaise.
