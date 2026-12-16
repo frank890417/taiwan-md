@@ -1,13 +1,13 @@
 ---
-title: 'Typhon Morakot : Les maisons sont construites, mais quand les foyers pourront-ils revenir ?'
-description: 'Le typhon de 2009 a non seulement détruit les villages, mais a également contraint Taïwan à repenser les relations entre sécurité, relogement, terres et participation des peuples autochtones.'
+title: 'Catastrophe du typhon Morakot : les maisons sont reconstruites, mais quand pourront-elles rentrer chez elles ?'
+description: "Le typhon qui a durement frappé Taïwan, le 8 août 2009, le typhon Morakot a apporté des pluies extrêmes, déclenchant inondations, coulées de boue et effondrements dans les régions montagneuses du sud et de l'est ; le village de Xiaolin a compté 407 victimes. Après la catastrophe, la reconstruction a été menée sous une loi spéciale ; au mois d'avril 2021, on comptait 43 sites de relogement permanent et 3 583 ménages ; parmi les ménages autochtones relogés, 2 379 ont été déplacés loin de leur lieu de vie et de leur terre d'origine, soit 85 %. L'achèvement des logements n'a pas permis de rétablir automatiquement les moyens de subsistance, la culture et les liens tribaux, laissant une question fondamentale : qui définit la sécurité, et qui décide de ce qu'est le foyer ?"
 date: 2026-08-16
 category: 'History'
 subcategory: '社會與日常史'
 tags:
   [
-    'Typhon Morakot',
-    'Inondations du 8 août',
+    'Catastrophe du typhon Morakot',
+    'Inondation du 8 août',
     'Reconstruction post-catastrophe',
     'Peuples autochtones',
     'Village de Xiaolin',
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/莫拉克風災.md'
-sourceCommitSha: '67688b3a5'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:a825535e058db34c'
 sourceBodyHash: 'sha256:6d1c9d9b4f9dd53e'
-translatedAt: '2026-09-12T04:08:08+08:00'
+translatedAt: '2026-12-16T03:25:58.604708+00:00'
 ---
 
 Le 8 août 2009, le typhon Morakot a apporté des pluies extrêmes, provoquant une succession d'inondations, de glissements de terrain et d'effondrements dans les zones montagneuses du sud et de l'est. Le village de Xiaolin a été enseveli sous les terres et les roches effondrées du mont Xiandu ; le bulletin de reconstruction officiel conservé dans la base de données de reconstruction de l'Exécutif Yuan indique, selon les statistiques de l'administration du registre de la population, que 407 personnes ont péri à Xiaolin. [^1]

@@ -1,16 +1,16 @@
 ---
-title: 'Taïwan dans les normes internationales : le problème de la dénomination'
-description: 'Des codes ISO aux logiciels libres — comment le nom de Taïwan est écrit, contesté et corrigé dans les infrastructures numériques mondiales'
+title: 'La question de la désignation de Taïwan dans les normes internationales'
+description: "Un bras de fer sur la nomination, qui s'étend de la résolution 2758 des Nations unies de 1971 à l'infrastructure numérique mondiale. La première version de l'ISO 3166 en 1974 désignait Taïwan comme « Taiwan, Province of China », le code TW étant toujours utilisé aujourd'hui ; le signalement sur l'interface du site miroir d'Ubuntu en 2013 a quant à lui conduit la communauté open source à réclamer une désignation neutre via des rapports de bogues et des pull requests. Taïwan a siégé à l'Assemblée mondiale de la santé pendant huit sessions, de 2009 à 2016, sous le nom de « Chinese Taipei » et en tant qu'observateur, mais n'a plus été invité depuis 2017 ; le nouveau passeport, émis en janvier 2021, met en avant le mot « TAIWAN ». Les normes techniques reflètent le paysage politique, faisant de chaque menu déroulant un lieu où la souveraineté se joue."
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'ISO 3166',
-    'normes internationales',
-    'logiciels libres',
+    'Normes internationales',
+    'Logiciel open source',
     'g0v',
-    'souveraineté numérique',
-    'dénomination de Taïwan',
+    'Souveraineté numérique',
+    'Désignation de Taïwan',
   ]
 subcategory: '國際關係'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣在國際標準中的標示問題.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:c6d4e2074d20efa4'
 sourceBodyHash: 'sha256:234ae4c6ee15c7e0'
-translatedAt: '2026-09-26T11:10:12+08:00'
+translatedAt: '2026-12-16T03:44:29.675764+00:00'
 ---
 
 # Taïwan dans les normes internationales : le problème de la dénomination

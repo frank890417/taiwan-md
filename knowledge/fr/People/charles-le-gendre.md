@@ -23,15 +23,15 @@ image: ''
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李仙得.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:b35bf2bd112055a5'
-sourceBodyHash: 'sha256:bbb48d4bf913e4a0'
-translatedAt: '2026-11-19T00:11:21+08:00'
+sourceCommitSha: '3aca888b1e'
+sourceContentHash: 'sha256:719767338623462f'
+sourceBodyHash: 'sha256:101a885049806b0f'
+translatedAt: '2026-12-16T03:13:13.120539+00:00'
 ---
 
-# Le Gendre : l'homme qui fut à la fois signataire et traître
+# Charles Le Gendre : le contractant et le traître sont une seule et même personne
 
-> **Aperçu en 30 secondes :** Charles W. Le Gendre (1830-1899), diplomate américain d'origine française et vétéran de la guerre de Sécession, perdit l'œil gauche à Gettysburg. Consul des États-Unis à Xiamen entre 1866 et 1872, il visita Formose à huit reprises et signa l'« Alliance du Cap Sud » avec le chef Paiwan Tauketok. Après avoir quitté ses fonctions consulaires, il rejoignit le gouvernement japonais, utilisant sa connaissance de Taïwan pour aider le Japon à planifier l'expédition de l'incident de Mudan en 1874. Il laissa derrière lui 1 600 pages de manuscrits et 200 illustrations, mais ses « Notes de voyage à Formose » ne furent publiées que 137 ans après sa mort par le Musée national d'histoire de Taïwan.
+> **Résumé en 30 secondes :** Charles W. Le Gendre (1830-1899), diplomate américain d'origine française et vétéran de la guerre de Sécession, a perdu son œil gauche au combat. Consul des États-Unis à Xiamen entre 1866 et 1872, il s'est rendu huit fois à Formosa et a signé l'« Alliance du Cap Sud » avec le chef de la tribu Paiwan, Tchu-ki-tu. Après avoir quitté ses fonctions consulaires américaines, il est passé au service du gouvernement japonais, utilisant sa connaissance de Taïwan pour aider le Japon à planifier l'expédition militaire de 1874 lors de l'incident de Mudan. Il a laissé derrière lui 1 600 pages de manuscrits et 200 illustrations, mais ce « récit de voyage à Taïwan » n'a jamais été publié de son vivant ; il a fallu attendre 137 ans pour que le Musée national d'histoire de Taïwan en publie l'intégralité.
 
 ---
 
@@ -47,9 +47,9 @@ Face à l'impuissance des navires de guerre et au refus des autorités officiell
 
 ## Le diplomate borgne
 
-L'homme qui s'apprêtait à s'enfoncer dans la jungle possédait un passé singulier. Né en 1830 à Oullins, près de Lyon, en France, il était le fils d'un peintre et graveur. Après des études à l'Université de Paris, il émigra aux États-Unis et rejoignit l'Union lors du déclenchement de la guerre de Sécession en 1861[^4].
+L'homme qui prit la décision de s'enfoncer seul dans la jungle avait un passé hors du commun. Né en 1830 à Oullins, près de Lyon en France, il était le fils d'un peintre et graveur. Après avoir obtenu son diplôme de l'Université de Paris, il émigra aux États-Unis et rejoignit l'Armée de l'Union lors du déclenchement de la guerre de Sécession en 1861[^4].
 
-Le 9 mai 1864, lors de la bataille de la Wilderness, une balle lui transperça le nez et l'œil gauche. Bien qu'ayant perdu la structure d'une partie de son visage, il fut promu colonel. À la fin de la guerre, il chercha un poste loin des champs de bataille et fut nommé consul américain à Xiamen en 1866[^5].
+Le 6 mai 1864, lors de la bataille de la Wilderness (_Battle of the Wilderness_), une balle lui transperça le nez et l'œil gauche. Ayant perdu les contours de la moitié de son visage, il fut promu au grade de colonel. À la fin de la guerre, il avait besoin d'un emploi loin des champs de bataille. En 1866, il fut nommé consul des États-Unis à Xiamen[^5].
 
 Il ignorait que ce poste le mènerait sur une île qui allait définir la seconde moitié de sa vie.
 

@@ -1,10 +1,16 @@
 ---
-title: "Taïwan: Comment un campus féminin préserve la mémoire de l'ascension sociale, du corps et de l'espace public"
-description: "De la sélection coloniale de 1904 aux uniformes verts anti-aériens de 1952, le lycée féminin n° 1 de Taipei n'est pas seulement le berceau du leadership féminin à Taïwan, mais aussi un musée miniature de la politique spatiale."
+title: "Lycée des filles First Girls' High School : comment un établissement féminin préserve les souvenirs académiques, corporels et publics"
+description: "Un lycée de femmes centenaire à Taipei. À l'origine, il s'agissait de la troisième école secondaire supérieure pour filles fondée en 1904 sous le nom d'école nationale. Initialement destinée à l'éducation secondaire des filles japonaises à Taïwan, la proportion d'élèves taïwanaises est restée extrêmement faible même après l'introduction de l'enseignement mixte. Le bâtiment Guangfu a été achevé en 1933 ; en 1952, la directrice Jiang Xuezhu, craignant que l'école ne soit une cible prioritaire lors des raids aériens en raison de sa proximité avec la présidence, a proposé de remplacer les robes noires et chemisiers blancs par des uniformes vert foncé pour permettre aux élèves de se camoufler dans les buissons. De la sélection coloniale à l'éducation scientifique de la guerre froide, jusqu'aux poèmes satiriques des élèves contre les barrières, ce prestigieux établissement témoigne de la lutte entre le corps des femmes, le pouvoir et la mémoire publique."
 category: 'History'
 date: 2026-08-26
 tags:
-  ['Éducation', 'Architecture', 'Histoire des femmes', 'Taipei', 'Patrimoine']
+  [
+    'Éducation',
+    'Architecture',
+    'Histoire des femmes',
+    'Taipei',
+    'Monument historique',
+  ]
 subcategory: '社會與日常史'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -18,10 +24,10 @@ rationale:
   where_it_hedges: '對於「第一」的頭銜，嚴格區分日治時期的制度定位與戰後名校聲望的形成過程。'
   whos_pushing_back: '挑戰將女子教育簡化為單純「啟蒙」或「壓迫」的二元論，呈現學生在秩序縫隙中發展出的自主性。'
 translatedFrom: 'History/北一女.md'
-sourceCommitSha: '773dc2597'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:de11aad3f14ac9df'
 sourceBodyHash: 'sha256:64f1c0f569ea5a00'
-translatedAt: '2026-09-11T03:03:11+08:00'
+translatedAt: '2026-12-16T03:21:58.166666+00:00'
 ---
 
 > **Vue d'ensemble en 30 secondes :** L'histoire du lycée féminin n° 1 de Taipei (Lycée secondaire féminin n° 1 de la ville de Taipei) n'est pas une simple liste d'écoles prestigieuses, mais une micro-histoire de la Taïwan moderne. Du filtre pour l'élite japonaise de 1904 à l'édifice de la Libération de 1933 ; des « uniformes verts » nés des besoins de défense anti-aérienne pendant la Guerre froide en 1952, jusqu'au « campus aux barrières » voisin du Palais présidentiel aujourd'hui. Ce campus préserve la manière dont le corps féminin a été discipliné, comment l'éducation scientifique de la Guerre froide s'est déployée, et comment les élèves ont développé une vision du monde unique à la périphérie du cœur du pouvoir. [^1] [^2]

@@ -1,6 +1,6 @@
 ---
-title: "L'époque de la domination japonaise"
-description: "Les 50 années de contrôle japonais sur Taïwan (1895-1945) ont apporté une modernisation globale et une gestion institutionnalisée, tout en imposant des politiques d'assimilation qui ont profondément marqué le développement social."
+title: 'Période coloniale japonaise'
+description: "Histoire de la domination japonaise à Taïwan, pendant les 50 ans de 1895 à 1945, le Gouvernement général a établi un contrôle colonial grâce à la Loi n°63, la police et le système de baojia, tout en promouvant le chemin de fer longitudinal, le grand canal de Chianan et l'éducation dans les écoles publiques ; en 1908, la ligne de chemin de fer est entièrement ouverte, le grand canal de Chianan irrigue 150 000 hectares de terres agricoles, le taux de scolarisation des enfants d'âge scolaire passe de moins de 5 % au début à environ 71 % en 1944. La résistance comprend des pétitions parlementaires, l'illumination culturelle et la résistance armée antijaponaise de l'incident de Wushe ; après 1937, la mobilisation de la « japonisation » (kōminka) pénètre plus profondément la langue, les noms et les croyances. L'héritage de la modernisation et l'exploitation coloniale restent entrelacés, laissant également une tension complexe entre la génération japonophone et l'identité ethnique d'après-guerre."
 date: 2026-03-17
 category: 'History'
 tags:
@@ -15,17 +15,17 @@ author: 'Taiwan.md Contributors'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/government-general-building-taihoku.webp'
 imageCredit: '臺灣教育會（《臺灣寫真大觀》） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Government-General_Building_in_Taihoku.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:ab038fc6af555335'
 sourceBodyHash: 'sha256:c1f42478c12060a3'
-translatedAt: '2026-11-19T01:12:14+08:00'
+translatedAt: '2026-12-16T04:12:49.917026+00:00'
 ---
 
 # L'époque de la domination japonaise

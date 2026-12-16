@@ -1,13 +1,13 @@
 ---
-title: 'Liu Ming-chuan : allumer la première lampe électrique de Taïwan, un pionnier de la modernisation lancé entre pouvoir et controverses'
-description: "Du fils d'un contrebandier de sel au premier gouverneur de Taïwan, Liu Ming-chuan, durant ses six années sur l'île, ne se contenta pas de promouvoir le chemin de fer et la poste : il fit aussi briller, dans l'enceinte de Taipei, la première lampe électrique de l'Empire des Qing. Pourtant, sa décision stratégique de « quitter Keelung pour secourir Huwei » ainsi que ses politiques précipitées d'administration des peuples autochtones et de révision fiscale laissèrent aussi, dans le long cours de l'histoire, de profonds débats et des zones d'ombre."
+title: "Liu Ming-chuan : l'homme qui a allumé la première lampe de Taïwan, un pionnier de la modernisation entre pouvoir et controverses"
+description: "D'enfant de marchand de sel à premier gouverneur de Taïwan, Liu Ming-chuan a non seulement lancé les chemins de fer et la poste, mais a aussi allumé la première lampe électrique de l'Empire Qing à Taipei."
 date: 2026-06-16
 category: 'People'
 tags:
   [
     'Liu Ming-chuan',
     'histoire de Taïwan',
-    'ville fortifiée de Taipei',
+    'ville de Taipei',
     'modernisation',
     'guerre franco-chinoise',
     'infrastructures électriques',
@@ -18,76 +18,76 @@ featured: false
 readingTime: 14
 lastVerified: 2026-06-16
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'thin'
 image: '/article-images/people/liu-mingchuan-bust-daqian-pavilion-2024.webp'
 imageCredit: '阿道 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Bust_of_Liu_Mingchuan_in_Da_Qian_Pavilion_20240401.jpg'
+curation: 'incubating'
+curationReason: 'thin'
 translatedFrom: 'People/劉銘傳.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:b08d77d5c87852a1'
 sourceBodyHash: 'sha256:65e36904f67e17ed'
-translatedAt: '2026-11-04T21:23:51.015562+00:00'
+translatedAt: '2026-12-16T10:30:23+08:00'
 ---
 
-> **Aperçu en 30 secondes :** En 1884, les tirs de la guerre franco-chinoise placèrent Liu Ming-chuan à un tournant de l’histoire de Taïwan. Il parvint non seulement à résister à l’agression étrangère, mais, durant les six années où il exerça ensuite la fonction de gouverneur, il fit de Taipei l’une des villes les plus avancées de l’Empire des Qing : on y trouvait la première ligne ferroviaire de voyageurs, la première lampe électrique et l’une des premières écoles de type occidental. Pourtant, l’action de ce « premier modernisateur » ne fut pas sans heurts : sa décision de se replier sur le champ de bataille et ses politiques intérieures autoritaires demeurent, aujourd’hui encore, des points de débat persistants parmi les historiens.
+> **Résumé en 30 secondes :** Les combats de la guerre franco-chinoise de 1884 ont propulsé Liu Ming-chuan à un tournant de l'histoire de Taïwan. Non seulement il a réussi à repousser l'invasion étrangère, mais durant ses six années de gouverneur, il a transformé Taipei en l'une des villes les plus avancées de l'Empire Qing — dotée de la première ligne de chemin de fer passagers, de la première lampe électrique et des premières écoles de style occidental. Cependant, le règne de ce « premier homme de la modernisation » ne fut pas sans heurts ; ses décisions de retrait sur le champ de bataille et ses politiques intérieures coercitives font encore l'objet de vifs débats parmi les historiens.
 
-# Liu Ming-chuan : allumer la première lampe électrique de Taïwan, un pionnier de la modernisation lancé entre pouvoir et controverses
+# Liu Ming-chuan : l'homme qui a allumé la première lampe de Taïwan, un pionnier de la modernisation entre pouvoir et controverses
 
-## Le regard stratégique du fils d’un contrebandier de sel : de l’armée du Huai à la guerre franco-chinoise
+## La vision stratégique d'un fils de marchand de sel : des troupes Huai à la guerre franco-chinoise
 
-Né en 1836 à Hefei, dans l’Anhui, Liu Ming-chuan, de son nom de courtoisie Shengsan, présentait une origine sociale très atypique dans l’administration des Qing, où le prestige familial comptait fortement. Fils d’un contrebandier de sel, il abandonna dans sa jeunesse les examens impériaux, alla jusqu’à rejoindre les marges du monde des lettrés, puis intégra l’armée du Huai de Li Hongzhang pour combattre le royaume céleste des Taiping[^2]. Ce parcours « non typique » le libéra du poids des lettrés confucéens traditionnels et lui donna, au contraire, une intuition aiguë pour les technologies militaires occidentales et la gestion moderne[^1].
+Né en 1836 à Hefei, dans l'Anhui, Liu Ming-chuan (Liu Ming-chuan, 劉銘傳), dont le nom de courtoisie était Sheng-san, possédait un parcours atypique pour l'administration de la dynastie Qing, qui accordait une importance capitale aux lignées familiales. Fils d'un puissant marchand de sel, il renonça jeune aux examens impériaux pour s'engager dans des voies moins conventionnelles, rejoignant finalement les troupes _Huai_ de Li Hongzhang pour combattre la Rébellion des Taiping[^2]. Ce parcours « non traditionnel » lui a permis de se libérer du carcan des lettrés confucéens classiques, lui conférant une intuition aiguisée pour les technologies militaires occidentales et la gestion moderne[^1].
 
-📝 Note du commissaire : l’origine « hors des sentiers battus » de Liu Ming-chuan devint précisément le moteur le plus puissant de son action modernisatrice. Ce qu’il valorisait, c’était l’efficacité et la stratégie, non les anciens dogmes.
+📝 Note du commissaire : L'origine « autodidacte » de Liu Ming-chuan est devenue le moteur principal de sa modernisation. Il privilégiait l'efficacité et la stratégie plutôt que les vieux dogmes.
 
-En 1884, lorsque la guerre franco-chinoise éclata, les forces françaises cherchèrent à s’emparer des mines de charbon de Keelung afin d’alimenter en combustible leur flotte d’Extrême-Orient[^7]. Liu Ming-chuan fut nommé en urgence pour diriger les opérations à Taïwan en tant que gouverneur du Fujian. Sa décision la plus célèbre dans cette campagne fut sans doute le « retrait de Keelung pour secourir Huwei » : lorsque les Français menacèrent simultanément Keelung et Huwei, l’actuel Tamsui, Liu estima que Keelung possédait certes des mines de charbon, mais que si Huwei tombait, les troupes françaises pourraient marcher directement sur la capitale préfectorale de Taipei ; les équipements militaires et les vivres seraient alors perdus, et l’ensemble de la situation s’effondrerait[^7]. Bien que ce choix ait suscité à l’époque de virulentes critiques contre un « abandon de Keelung sans combat », allant jusqu’à provoquer son encerclement par une foule furieuse au temple Longshan[^10], le fait qu’il ait finalement réussi à préserver la ville de Taipei démontra aussi son sang-froid et sa détermination stratégiques[^7].
+Lors de l'éclatement de la guerre franco-chinoise en 1884, les forces françaises tentèrent de s'emparer des mines de charbon de Keelung pour ravitailler leur flotte en Extrême-Orient[^7]. Liu Ming-chuan fut chargé de la défense de Taïwan en tant que gouverneur de la province du Fujian. Sa décision la plus célèbre fut le « retrait de Keelung pour soutenir Hǔwěi » (撤基援滬) : alors que les Français menaçaient simultanément Keelung et Hǔwěi (l'actuelle Tamsui), Liu Ming-chuan jugea que si Hǔwěi tombait, les troupes françaises pourraient progresser directement vers la ville de Taipei, entraînant la perte des approvisionnements militaires et l'effondrement du front[^7]. Bien que cette décision ait suscité de violentes critiques pour avoir « abandonné Keelung sans combattre », allant jusqu'à ce qu'il soit encerclé par une foule en colère près du temple Longshan[^10], le fait d'avoir sauvé Taipei a prouvé son calme et sa détermination stratégique[^7].
 
-## Illuminer Taipei : la première lampe électrique de l’Empire des Qing
+## Illuminer la ville de Taipei : la première lampe électrique de l'Empire Qing
 
-Après la guerre franco-chinoise, Taïwan devint officiellement une province en 1885, et Liu Ming-chuan en fut le premier gouverneur. Ses projets pour Taïwan ne se limitaient pas au domaine militaire : ils révélaient aussi une conscience très précoce de l’urbanisme moderne. Il réorienta l’axe des murailles de Taipei, qui ne regardaient plus exactement vers le nord mais vers le mont Qixing, afin de satisfaire aux principes de géomancie _fengshui_, et établit entre Dadaocheng et la ville fortifiée de Taipei un centre administratif et commercial[^1][^9].
+Après la guerre franco-chinoise, Taïwan devint officiellement une province en 1885, et Liu Ming-chuan en fut le premier gouverneur. Ses projets pour Taïwan dépassaient le cadre militaire, témoignant d'une conscience précoce de l'urbanisme. Il réorienta l'alignement des remparts de Taipei vers le mont Qixing, conformément aux principes du _feng shui_, et établit un centre administratif et commercial entre Dadaocheng et la ville de Taipei[^1][^9].
 
-En 1888, Liu Ming-chuan réunit des commerçants afin de financer la fondation de la « Société pour la prospérité du marché ». Il fit venir un ingénieur danois pour installer un petit générateur à vapeur alimenté au charbon et alluma, dans la ville de Taipei, la première lampe électrique de Taïwan, mais aussi de l’Empire des Qing[^8]. Bien qu’il s’agît alors d’une lampe à arc coûteuse et peu adaptée aux usages domestiques, qui ne brilla que brièvement autour de la porte Nord, cette lumière symbolisa l’entrée officielle de Taïwan dans l’ère de l’électricité[^8][^11].
+En 1888, Liu Ming-chuan réunit des investisseurs pour fonder la « Compagnie Xingshi », fit appel à un ingénieur danois pour installer un petit générateur à vapeur alimenté au charbon, et alluma ainsi la première lampe électrique de Taïwan — et de l'Empire Qing — au sein de Taipei[^8]. Bien qu'il s'agissait alors de lampes à arc coûteuses et peu adaptées aux foyers, n'apparaissant que brièvement dans le quartier de la porte Nord, cette lumière symbolisait l'entrée officielle de Taïwan dans l'ère électrique[^8][^11].
 
-📝 Note du commissaire : alors que la Cité interdite de Pékin s’éclairait encore à la bougie, les rues de Taipei scintillaient déjà des feux de la civilisation moderne. Liu Ming-chuan fit de Taïwan le « laboratoire » de l’Empire des Qing.
+📝 Note du commissaire : Tandis que la Cité Interdite à Pékin fonctionnait encore à la bougie, les rues de Taipei scintillaient déjà des lueurs de la civilisation moderne. Liu Ming-chuan a fait de Taïwan le « laboratoire » de l'Empire Qing.
 
-Outre l’électricité, le programme de modernisation de Liu Ming-chuan comprenait aussi :
+Outre l'électricité, le plan de modernisation de Liu Ming-chuan comprenait :
 
-- **Écoles occidentales et formation des talents** : il ouvrit à Dadaocheng une « école d’études occidentales » dont le programme n’était plus centré sur la prose en huit parties des examens impériaux, mais sur l’anglais, le français, la géographie, les mathématiques et la topographie. Il créa même une école de télégraphie, avec pour objectif de former des techniciens capables de se connecter au monde international[^4][^2].
-- **Poste et chemin de fer** : il fonda un service postal moderne et, lorsque les billets de train ne purent pas être imprimés à temps, fit surcharger des « timbres dragon-cheval » avec des noms de lieux pour les utiliser comme titres de transport, ouvrant ainsi une nouvelle ère dans les transports à Taïwan[^3].
+- **Écoles occidentales et formation des talents** : Il ouvrit une école occidentale à Dadaocheng où les cours ne portaient plus sur les textes classiques (_baguwen_), mais sur l'anglais, le français, la géographie, les mathématiques et la cartographie. Il créa même une école de télégraphie pour former des techniciens capables de s'intégrer au niveau international[^4][^2].
+- **Poste et chemins de fer** : Il fonda un service postal moderne et, lorsque l'impression des billets de train ne pouvait suivre le rythme, il utilisa les timbres « Longma » surchargés du nom de lieu comme billets de transport, ouvrant une nouvelle ère pour les communications à Taïwan[^3].
 
-## L’ombre derrière les réformes : le coût de la révision fiscale et de l’administration des peuples autochtones
+## L'ombre derrière la réforme : le coût de l'impôt et de la politique des peuples autochtones
 
-Pourtant, la modernisation exigeait des financements considérables, et les moyens employés par Liu Ming-chuan pour trouver des ressources provoquèrent de fortes turbulences sociales. Afin d’accroître les recettes fiscales, il lança une « vérification cadastrale » destinée à repérer les terres dissimulées. Mais l’incompétence et la corruption des fonctionnaires chargés de l’exécution alimentèrent la révolte de Shi Jiuduan en 1888 : des notables de Changhua conduisirent la population à encercler la ville, révélant la résistance intense des couches populaires face à des réformes menées avec précipitation[^1].
+Cependant, ces infrastructures nécessitaient des fonds colossaux, et les méthodes de Liu Ming-chuan pour les lever provoquèrent d'importantes tensions sociales. Pour accroître les recettes fiscales, il lança un grand recensement foncier afin de débusquer les propriétés cachées. Mais sous l'effet de la corruption et de l'inefficacité des fonctionnaires, cela déclencha la « révolte de Shi Jiudan » en 1888, où des notables de Changhua assiégèrent la ville, reflétant la résistance de la société face à des réformes trop brusques[^1].
 
-Dans sa politique envers les peuples autochtones, Liu Ming-chuan mit en œuvre le _lifan_, l’« administration des peuples autochtones », créa un Bureau d’apaisement et de mise en culture, et combina incitations matérielles et usage de la force[^1]. Il tenta, par une politique de « sinisation », d’intégrer les peuples autochtones au système fiscal, mais ces méthodes coercitives entraînèrent la destruction de nombreux villages, forcèrent des communautés à migrer et laissèrent de lourdes blessures historiques[^1]. En outre, sa lutte de pouvoir avec Liu Ao, fonctionnaire du sud de Taïwan, aboutit finalement à l’exil et à la mort de celui-ci des suites de la maladie, ce qui valut aussi à Liu Ming-chuan de nombreuses critiques postérieures sur son incapacité à tolérer autrui[^1].
+Concernant les populations autochtones, Liu Ming-chuan promut la politique de « gestion des peuples sauvages » (_lǐfán_), créant un bureau de colonisation qui combinait incitations économiques et force militaire[^1]. Il tenta d'intégrer les autochtones au système fiscal par une politique de sinisation, mais ces méthodes coercitives causèrent la destruction de nombreux villages et le déplacement forcé de tribus, laissant des cicatrices historiques profondes[^1]. De plus, sa lutte de pouvoir avec l'officier du sud de Taïwan Liu Ao, qui finit par mourir en exil, a conduit les historiens à critiquer son caractère jugé intransigeant[^1].
 
-## Place dans l’histoire : un rêve inachevé et les fondations de la modernisation
+## Positionnement historique : un rêve inachevé et une pierre angulaire
 
-En 1891, Liu Ming-chuan démissionna sous la pression politique et dans la controverse, puis rentra dans sa région natale. La voie ferrée qu’il laissa derrière lui ne reliait encore que Keelung à Hsinchu, et les lampes électriques s’éteignirent peu après son départ en raison de problèmes financiers[^8]. Toutefois, les infrastructures et le cadre urbain qu’il avait établis posèrent des fondations indélébiles pour le développement ultérieur de Taïwan sous la domination japonaise.
+En 1891, sous la pression politique et les controverses, Liu Ming-chuan démissionna pour retourner dans sa région natale. Le chemin de fer qu'il avait lancé ne fut achevé que sur le tronçon Keelung-Hsinchu, et l'éclairage électrique s'éteignit peu après son départ faute de budget[^8]. Pourtant, les infrastructures et la structure urbaine qu'il a établies ont constitué le socle indispensable au développement ultérieur durant la période coloniale japonaise.
 
-Aujourd’hui, lorsque l’on marche dans les rues de Taipei ou que l’on prend le train pour circuler dans le nord de Taïwan, le nom de Liu Ming-chuan reste visible un peu partout. Il fut un homme qui courait dans le crépuscule d’un empire. Ses pas furent parfois précipités et impitoyables, mais il alluma bel et bien pour Taïwan cette lumière qui menait vers la société moderne.
+Aujourd'hui, lorsque nous marchons dans les rues de Taipei ou que nous prenons le train vers le nord de l'île, le nom de Liu Ming-chuan est encore omniprésent. Il fut un homme courant à l'heure du crépuscule d'un empire ; bien que son pas ait parfois semblé précipité et froid, il a véritablement allumé pour Taïwan la flamme menant vers la société moderne.
 
 ## Références
 
-[^1]: [https://storystudio.tw/article/gushi/liu-ming-chuan](https://storystudio.tw/article/gushi/liu-ming-chuan) — Tseng Yuan-chih. (2024, 6 juillet). 【Histoire générale de Taïwan】Un pionnier doté d’une grande vision ou un ambitieux semeur de chaos ? Les six années tumultueuses de Liu Ming-chuan à Taïwan. Gushi
+[^1]: [https://storystudio.tw/article/gushi/liu-ming-chuan](https://storystudio.tw/article/gushi/liu-ming-chuan) — Tseng Yuan-chih. (2024, 6 juillet). 【Histoire générale de Taïwan】 Pionnier visionnaire ou ambitieux semeur de chaos ? Les six années tumultueuses de Liu Ming-chuan à Taïwan. Story
 
-[^2]: [https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_People&id=259191](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_People&id=259191) — Huang Wei-ting. (s. d.). Liu Ming-chuan. Banque nationale de la mémoire culturelle
+[^2]: [https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_People&id=259191](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_People&id=259191) — Huang Wei-ting. (s.d.). Liu Ming-chuan. National Digital Memory
 
-[^3]: [https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=161&control_type=page&MCS_Id=10C23204-265C-4521-B8B3-E6689A2BCB63](https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=161&control_type=page&MCS_Id=10C23204-265C-4521-B8B3-E6689A2BCB63) — Musée postal. (s. d.). Timbres dragon-cheval
+[^3]: [https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=161&control_type=page&MCS_Id=10C23204-265C-4521-B8B3-E6689A2BCB63](https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=161&control_type=page&MCS_Id=10C23204-265C-4521-B8B3-E6689A2BCB63) — Musée de la Poste. (s.d.). Timbres Longma
 
-[^4]: [https://reading.udn.com/read/story/123401/7451846](https://reading.udn.com/read/story/123401/7451846) — Yike Jingxuan. (2023, 22 septembre). Le premier homme à avoir vraiment aimé Taïwan ! Liu Ming-chuan et son « grand rêve de l’oncle Liu ». Langlang Yuedu
+[^4]: [https://reading.udn.com/read/story/123401/7451846](https://reading.udn.com/read/story/123401/7451846) — Yi Ke Jing Xuan. (2023, 22 septembre). La première personne qui a sincèrement aimé Taïwan ! Liu Ming-chuan et son « grand rêve de Liu ». Langlang Yuedu
 
-[^5]: [https://podcasts.apple.com/us/podcast/ep58-%E5%8A%89%E9%8A%98%E5%82%B3-%E5%8F%B0%E7%81%A3%E7%8F%BE%E4%BB%A3%E5%8C%96%E7%AC%AC%E4%B8%80%E4%BA%BA/id1602484248?i=1000570743731](https://podcasts.apple.com/us/podcast/ep58-%E5%8A%89%E9%8A%98%E5%82%B3-%E5%8F%B0%E7%81%A3%E7%8F%BE%E4%BB%A3%E5%8C%96%E7%AC%AC%E4%B8%80%E4%BA%BA/id1602484248?i=1000570743731) — Podcasts. (2022, 21 juillet). EP58 Liu Ming-chuan — le premier modernisateur de Taïwan. Apple Podcasts
+[^5]: [https://podcasts.apple.com/us/podcast/ep58-%E5%8A%89%E9%8A%98%E5%82%B3-%E5%8F%B0%E7%81%A3%E7%8F%BE%E4%BB%A3%E5%8C%96%E7%AC%AC%E4%B8%80%E4%BA%BA/id1602484248?i=1000570743731](https://podcasts.apple.com/us/podcast/ep58-%E5%8A%89%E9%8A%98%E5%82%B3-%E5%8F%B0%E7%81%A3%E7%8F%BE%E4%BB%A3%E5%8C%96%E7%AC%AC%E4%B8%80%E4%BA%BA/id1602484248?i=1000570743731) — Podcasts. (2022, 21 juillet). EP58 Liu Ming-chuan — Le premier homme de la modernisation à Taïwan. Apple Podcasts
 
-[^6]: [https://www.epochtimes.com/b5/15/7/22/n4486583.htm](https://www.epochtimes.com/b5/15/7/22/n4486583.htm) — Le premier gouverneur de Taïwan, Liu Ming-chuan, posa les bases de la modernisation. (2015, 23 juillet). Epoch Times
+[^6]: [https://www.epochtimes.com/b5/15/7/22/n4486583.htm](https://www.epochtimes.com/b5/15/7/22/n4486583.htm) — Le premier gouverneur de Taïwan, Liu Ming-chuan, a jeté les bases de la modernisation. (2015, 23 juillet). Epoch Times
 
-[^7]: [https://www.tshs.ntpc.gov.tw/xmdoc/cont?xsmsid=0K255571641497878724&sid=0K258532447846655304](https://www.tshs.ntpc.gov.tw/xmdoc/cont?xsmsid=0K255571641497878724&sid=0K258532447846655304) — Li Yi. (2019, 30 septembre). 【Article de chronique】La guerre franco-chinoise, l’histoire rejouée, dossier spécial (VIII) : quitter Keelung pour secourir Huwei, Liu Ming-chuan préserve la ville de Taipei. Musée des monuments historiques de Tamsui, Nouveau Taipei
+[^7]: [https://www.tshs.ntpc.gov.tw/xmdoc/cont?xsmsid=0K255571641497878724&sid=0K258532447846655304](https://www.tshs.ntpc.gov.tw/xmdoc/cont?xsmsid=0K255571641497878724&sid=0K258532447846655304) — Li Yi. (2019, 30 septembre). 【Article de chronique】 La guerre franco-chinoise : reconstitution historique, série spéciale (VIII) — Retrait de Keelung pour soutenir Hǔwěi, Liu Ming-chuan sauve Taipei. Musée des sites historiques de Tamsui, ville de New Taipei
 
-[^8]: [https://service.taipower.com.tw/Collection/2009/2025/8310/blogPost](https://service.taipower.com.tw/Collection/2009/2025/8310/blogPost) — Taiwan Power Company. (2025, 25 août). Le plus ancien générateur électrique encore conservé à Taïwan se trouve dans cette école ! Musée des histoires de l’électricité
+[^8]: [https://service.taipower.com.tw/Collection/2009/2025/8310/blogPost](https://service.taipower.com.tw/Collection/2009/2025/8310/blogPost) — Taïwan Power Company. (2025, 25 août). Le plus ancien générateur encore existant à Taïwan se trouve dans cette école ! Musée de l'histoire de l'électricité
 
-[^9]: [https://www.ad.ntust.edu.tw/grad/think/2paper/subject/webpage/web.htm](https://www.ad.ntust.edu.tw/grad/think/2paper/subject/webpage/web.htm) — Les transformations de la ville de Taipei. (s. d.). Département d’architecture de l’Université nationale des sciences et technologies de Taïwan
+[^9]: [https://www.ad.ntust.edu.tw/grad/think/2paper/subject/webpage/web.htm](https://www.ad.ntust.edu.tw/grad/think/2paper/subject/webpage/web.htm) — L'évolution de la ville de Taipei. (s.d.). Département d'architecture, Université de science et technologie de Taïwan
 
-[^10]: [https://www.threads.com/@twobabydad/post/DSHs5oIkn2X/](https://www.threads.com/@twobabydad/post/DSHs5oIkn2X/) — La vérité absente des manuels d’histoire : ce n’est pas Liu Ming-chuan qui a repoussé l’armée française. (2025, 11 décembre). Threads
+[^10]: [https://www.threads.com/@twobabydad/post/DSHs5oIkn2X/](https://www.threads.com/@twobabydad/post/DSHs5oIkn2X/) — La vérité que les manuels d'histoire n'écrivent pas : ce n'est pas Liu Ming-chuan qui a repoussé les forces françaises. (2025, 11 décembre). Threads
 
-[^11]: [https://tmrc.tiec.tp.edu.tw/HTML/RSR20081123182639L94/TMRC/course10.htm](https://tmrc.tiec.tp.edu.tw/HTML/RSR20081123182639L94/TMRC/course10.htm) — Ligne de la ville de Taipei. (s. d.). Centre de formation des enseignants de la ville de Taipei
+[^11]: [https://tmrc.tiec.tp.edu.tw/HTML/RSR20081123182639L94/TMRC/course10.htm](https://tmrc.tiec.tp.edu.tw/HTML/RSR20081123182639L94/TMRC/course10.htm) — Ligne de la ville de Taipei. (s.d.). Centre de formation des enseignants de la ville de Taipei

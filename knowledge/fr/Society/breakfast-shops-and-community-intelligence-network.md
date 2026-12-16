@@ -1,11 +1,11 @@
 ---
-title: "Les tantes des petits-déjeuners et le réseau d'information communautaire"
-description: "Ce que j'ai cru : les tantes ne font qu'appeler les hommes beaux, mais voici comment la tante du petit-déjeuner est devenue le centre d'information de tout le quartier."
+title: "La tante de la boutique de petit-déjeuner et le réseau d'informations communautaire"
+description: "Un véritable pivot informationnel au cœur du quartier. Grâce à des interactions quotidiennes de trois minutes, peu contraignantes mais fréquentes, et une mémoire à long terme, la dame de la boutique de petit-déjeuner retient les goûts de chacun. Elle décode les changements de vie à travers les commandes et les expressions faciales, puis filtre et transmet des informations sur les travaux, les examens ou les licenciements aux personnes concernées. Depuis l'ouverture de la première boutique de petit-déjeuner de style occidental, Mei Er Mei, en 1981, manger dehors le matin est devenu une habitude quotidienne ; en juillet 2023, on comptait 18 919 boutiques de petit-déjeuner enregistrées à Taïwan, soit plus que les supérettes. Elles illustrent la théorie des « liens faibles » ; alors que la livraison et la chaîne se généralisent, être reconnu par ces femmes constitue une infrastructure humaine et sociale que les algorithmes peinent à remplacer, mais qui tend à disparaître."
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'petit-déjeuner',
+    'boutique de petit-déjeuner',
     'culture communautaire',
     'chaleur humaine',
     'supérette',
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/早餐店阿姨與社區情報網.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:832d6badc8369590'
 sourceBodyHash: 'sha256:1206ed6df571738a'
-translatedAt: '2026-10-02T00:52:48+08:00'
+translatedAt: '2026-12-16T03:29:19.030046+00:00'
 ---
 
 # Les tantes des petits-déjeuners et le réseau d'information communautaire
