@@ -1,9 +1,9 @@
 ---
 title: 'Peixe-voador: um peixe dita o calendário, a mesa e os tabus do povo de Lanyu'
-description: 'O Festival do Peixe-Voador do povo Tao abrange cerca de onze rituais e três sistemas de tabus: quando pescar, quem pode comer, como cozinhar, quando parar — tudo ditado por um único peixe.'
+description: 'A cultura do peixe-voador de Lanyu, tendo como núcleo do calendário a corrida dos peixes que seguem a Corrente Kuroshio segundo o povo Tao, ocorre de março a junho, quando os peixes-voadores passam pela costa leste; cerca de 11 rituais se estendem do festival de convocação dos peixes em fevereiro até o festival de término do consumo após o Festival do Meio Outono. As três categorias de peixe-voador têm hierarquia clara: o peixe-voador de barbatana preta seco não pode ser grelhado; da captura ao cozimento em panela exclusiva, à secagem, à partilha e à interrupção do consumo, tudo envolve tabus; após o festival de término do consumo, o consumo é proibido, sendo liberado apenas após o festival de convocação dos peixes na primavera seguinte. Este conjunto de festivais do peixe-voador foi registrado pelo Ministério do Interior como patrimônio cultural imaterial. Um único peixe não apenas alimenta a ilha, mas também estabelece um contrato de coexistência entre humanos e o oceano.'
 date: 2026-08-16
 category: 'Food'
-tags: ['Tao', 'Festival do Peixe-Voador', 'Lanyu']
+tags: ['Povo Tao', 'Festival do Peixe-Voador', 'Lanyu']
 subcategory: '族群飲食'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Food/飛魚.md'
-sourceCommitSha: '05e6a5853'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:57f52a38fd360a40'
 sourceBodyHash: 'sha256:4f0ef8c28469111c'
-translatedAt: '2026-09-13T05:56:50+08:00'
+translatedAt: '2026-12-16T18:12:13.272187+00:00'
 ---
 
 > **Visão geral em 30 segundos**: Todos os anos, em fevereiro e março, os homens Tao de Lanyu usam capacetes de prata e tochas para irem ao mar, invocando com rituais os peixes-voadores que migram com a Corrente Kuroshio; o Festival do Peixe-Voador abrange cerca de onze rituais, do Ritual de Invocação dos Peixes até o Ritual de Fim do Consumo após o Festival do Meio do Outono, e durante esse período a captura, o cozimento, a partilha e a conservação do peixe-voador obedecem a tabus estritos — esse sistema de regras centrado no peixe foi registrado pelo Ministério do Interior como patrimônio cultural imaterial.

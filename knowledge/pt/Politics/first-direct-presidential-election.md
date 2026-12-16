@@ -1,15 +1,15 @@
 ---
-title: 'A primeira eleição presidencial direta: quando mísseis se aproximavam, como o voto se tornou a instituição de Taiwan'
-description: 'Em 1996, Taiwan elegeu seu presidente pelo voto direto dos cidadãos pela primeira vez; a reforma institucional, o Movimento Estudantil Lírio Selvagem e a crise militar no Estreito de Taiwan convergiram na mesma cédula, fazendo a democracia entrar na vida institucional além do dia da votação.'
+title: 'A Primeira Eleição Direta para Presidente: Como o Voto se Tornou uma Instituição de Taiwan sob a Ameaça de Mísseis'
+description: 'Uma batalha crucial na transição democrática. Em 1994, uma reforma constitucional estabeleceu a eleição direta conjunta para presidente e vice-presidente com mandatos de quatro anos; em 23 de março de 1996, os cidadãos elegeram o líder nacional pela primeira vez. Com quatro grupos de candidatos em disputa, 10,88 milhões de pessoas votaram (taxa de participação de 76,04%), e Lee Teng-hui e Lien Chan competiram enquanto testes de mísseis e exercícios militares da China se aproximavam. As reivindicações do Movimento Wild Lily, a reeleição do Congresso e a eleição direta de chefes locais convergiram neste momento, deixando para trás não apenas um vencedor, mas um sistema de renovação de mandato a cada quatro anos que permite ao povo intervir periodicamente nas controvérsias.'
 date: 2026-08-15
 category: 'Politics'
 tags:
   [
-    'eleição presidencial direta',
-    'democratização',
-    'Li Teng-hui',
-    'crise no Estreito de Taiwan',
-    'eleição',
+    'Eleição Direta Presidencial',
+    'Democratização',
+    'Lee Teng-hui',
+    'Crise do Estreito de Taiwan',
+    'Eleições',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOffic
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-11-29T17:40:32.434593+00:00'
+translatedAt: '2026-12-16T17:44:42.393595+00:00'
 ---
 
 Em 23 de março de 1996, Taiwan elegeu seu presidente e vice-presidente diretamente pelos cidadãos pela primeira vez. Naquele dia, 10,88 milhões de pessoas votaram, com uma participação de 76,04%. Lee Teng-hui e Lien Chan conquistaram 54% dos votos. [^1][^13] No mesmo dia, as tropas estacionadas em Kinmen aumentavam o estado de alerta sob a pressão militar da China; urnas de votação e crises militares coexistiram na realidade de Taiwan naquela mesma manhã. [^2]
