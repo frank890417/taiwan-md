@@ -1,29 +1,30 @@
 ---
-title: 'Lee Ah-young'
-description: 'Una de las representantes del tipo «de larga estancia» entre las animadoras coreanas. Dentro del sistema Fubon, convirtió su alta visibilidad en alta estabilidad, convirtiéndose en un doble núcleo del contenido en el estadio y del contenido comercial.'
+title: 'Lee Ya-young'
+description: "Integrante de la porra de origen coreano que se unió a las Fubon Angels con experiencia en el ámbito profesional de Corea. Su permanencia entre temporadas y su alta frecuencia de apariciones la convierten en un caso de éxito de apoyo coreano en Taiwán, caracterizado por una presencia constante en lugar de una popularidad efímera. Para la temporada 2026, Fubon utilizó la estrategia de los 'cinco pilares coreanos' como narrativa de apertura; durante la conferencia de prensa de marzo, ella apareció junto a otros miembros de origen coreano, presentándose en chino y hablando sobre la división de roles en el 'grupo internacional'. Sus actuaciones son precisas, tiene una rápida respuesta ante las cámaras y mantiene una relación de acompañamiento a largo plazo con sus seguidores. Su valor no reside en un impacto momentáneo, sino en su estabilidad repetible: el apoyo coreano pasando de ser simplemente observado a estar institucionalizado."
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '流行人物',
-    'Lee Ah-young',
-    'Corea del Sur',
-    '啦啦隊',
-    '富邦悍將',
+    'Personalidades populares',
+    'Lee Ya-young',
+    'Corea',
+    'Porras',
+    'Fubon Guardians',
     'Fubon Angels',
-    '中華職棒',
+    'CPBL',
   ]
-readingTime: 9
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
+readingTime: 9
+curation: 'incubating'
 translatedFrom: 'People/李雅英.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:1893791073a1e549'
 sourceBodyHash: 'sha256:c10dde5e8f5a2f8e'
-translatedAt: '2026-05-17T06:00:00Z'
-featured: false
+translatedAt: '2026-12-16T12:17:36.343068+00:00'
 ---
 
 > **Resumen en 30 segundos:** Lee Ah-young en Taiwán no es un caso de «fama repentina», sino un caso de «siempre ha estado ahí». Su permanencia temporada tras temporada dentro del sistema Fubon, junto con su alta asistencia y su gran reconocimiento, transformó a las animadoras coreanas de figuras mediáticas en un pilar fijo del contenido en el estadio.

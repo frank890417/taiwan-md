@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T21:46:01+08:00",
-    "zhCommitHead": "d527195bd4",
+    "lastUpdated": "2026-12-16T21:49:27+08:00",
+    "zhCommitHead": "bb839d0118",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1253,
+        "fresh": 1254,
         "stale": 6,
         "metadata_stale": 39,
-        "missing": 13,
+        "missing": 12,
         "orphan": 0
       },
       "ja": {
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1233,
+        "fresh": 1234,
         "stale": 13,
         "metadata_stale": 51,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       },
       "id": {
@@ -38157,7 +38157,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Technology/mariana-games.md",
+          "translatedFrom": "Technology/海溝遊戲.md",
+          "sourceCommitSha": "46bf88838e",
+          "sourceContentHash": "sha256:b69af98e77b8740c",
+          "sourceBodyHash": "sha256:da607c686aae102c",
+          "translatedAt": "2026-12-16T02:46:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 15265,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Technology/mariana-games.md",
@@ -153112,8 +153125,8 @@
           "sourceContentHash": "sha256:398062ea81af2d60",
           "sourceBodyHash": "sha256:d5c1056d26e4744b",
           "translatedAt": "2026-12-16T12:13:06.962647+00:00",
-          "translationLastCommit": "3e368692",
-          "translationLastModified": "2026-11-23T10:58:21+08:00",
+          "translationLastCommit": "bb839d01",
+          "translationLastModified": "2026-12-16T21:46:01+08:00",
           "inferred": false,
           "footnoteDefs": 1,
           "bytes": 4754,
@@ -195026,7 +195039,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/taipei-air-raid-1945.md",
+          "translatedFrom": "History/臺北大空襲.md",
+          "sourceCommitSha": "a4afdff4c9",
+          "sourceContentHash": "sha256:b957b5926300d4c5",
+          "sourceBodyHash": "sha256:733a16949412b568",
+          "translatedAt": "2026-12-16T02:45:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 36147,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/taipei-air-raid-1945.md",

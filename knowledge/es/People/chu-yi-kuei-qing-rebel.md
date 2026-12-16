@@ -1,15 +1,15 @@
 ---
-title: 'El Rey Pato, Zhu Yigui: el primer líder insurgente que se proclamó rey en Taiwán'
-description: 'Explora los pormenores del incidente de Zhu Yigui en 1721, desde la trayectoria legendaria de un criador de patos hasta su coronación, y su profundo impacto en las políticas de gobierno de la dinastía Qing en Taiwán.'
+title: 'Zhu Yigui, el Rey de los Patos: El primer líder rebelde coronado en Taiwán'
+description: 'Un líder rebelde de origen criador de patos, originario de Zhangzhou, Fujian. Vivía en Neimen, Kaohsiung, criando patos y se decía que podía dirigir las bandadas, por lo que fue venerado como el "Rey de los Patos". En 1721, debido a la extorsión fiscal del prefecto Wang Zhen, se levantó en armas junto a Du Junying bajo el lema de la "Restauración de la Dinastía Ming". En solo 13 días capturó la ciudad de Taipeh y fue proclamado "Rey de la Restauración", estableciendo la era "Yonghe". Debido a los conflictos internos entre las facciones de Fujian y Guangdong, su poder se debilitó y el régimen solo duró 2 meses. El gobierno Qing envió a Lan Tingzhen y Shi Shibiao para la represión; tras ser derrotado y capturado, fue ejecutado mediante la muerte por mil cortes en Beijing a la edad de 32 años. Esta campaña representó la mayor crisis de gobernanza desde que la dinastía Qing tomó posesión de Taiwán, lo que dio lugar al desarrollo de defensas urbanas y sentó las bases para los futuros conflictos entre grupos de Fujian y Guangdong.'
 date: 2026-03-24
 category: 'People'
 tags:
   [
     'Historia de Taiwán',
-    'Periodo de dominio Qing',
-    'Revueltas populares',
+    'Periodo del dominio Qing',
+    'Rebeliones populares',
     'Zhu Yigui',
-    'Rey Pato',
+    'Rey de los Patos',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
@@ -17,16 +17,16 @@ readingTime: 6
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-curation: 'incubating'
 image: '/article-images/people/yamuliao-xingan-temple-neimen-2022.webp'
 imageCredit: 'Pbdragonwang / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%B4%A8%E6%AF%8D%E5%AF%AE%E8%88%88%E5%AE%89%E5%AE%AE_(cropped).jpg'
+curation: 'incubating'
 translatedFrom: 'People/朱一貴.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:59a6177c37cf5305'
 sourceBodyHash: 'sha256:731cd7121531d2ac'
-translatedAt: '2026-08-04T14:32:57+08:00'
+translatedAt: '2026-12-16T12:17:51.040203+00:00'
 ---
 
 # El Rey Pato, Zhu Yigui: el primer líder insurgente que se proclamó rey en Taiwán
