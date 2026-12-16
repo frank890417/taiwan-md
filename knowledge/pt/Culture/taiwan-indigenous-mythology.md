@@ -1,9 +1,9 @@
 ---
-title: 'Mitos dos Povos Indígenas de Taiwan: Do Dilúvio à Criação, uma Épica Oral'
-description: 'Os mitos dos povos indígenas de Taiwan não são apenas histórias antigas, mas fósseis vivos da memória étnica e da transmissão cultural, carregando a sabedoria e a visão de vida da coexistência com a natureza.'
+title: 'Mitologia dos povos indígenas de Taiwan: do dilúvio à criação, uma epopeia oral'
+description: 'A epopeia oral dos povos indígenas de Taiwan, desde o nascimento dos ancestrais a partir de uma rocha gigante no "Lugar da Rocha Fendida" dos Atayal, até o casamento entre irmãos e o nascimento de pessoas a partir de pedras brancas após o dilúvio na tribo Maran dos Amis, passando pela grande serpente que bloqueia o rio, o pássaro Kaipisi que traz o fogo e atira no sol, apresentando a compreensão de cada povo sobre a criação, desastres e a ordem natural. O sol atingido transforma-se na lua e ensina o plantio de painço e os rituais segundo as fases lunares, levando humanos e natureza do conflito à reconciliação. Essas histórias são transmitidas oralmente através de gerações, sem versão fixa, evoluindo com a linguagem e os modos de vida, constituindo uma cultura viva que sustenta a identidade étnica, as normas sociais e a relação entre pessoas e terra.'
 date: 2026-04-17
 category: 'Culture'
-tags: ['Povos Indígenas', 'Mitologia', 'Literatura Oral', 'Cultura de Taiwan']
+tags: ['Povos indígenas', 'Mitologia', 'Literatura oral', 'Cultura de Taiwan']
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/原住民神話.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3ad9f28eb81ce704'
 sourceBodyHash: 'sha256:93356a93ce6ebf61'
-translatedAt: '2026-11-05T07:17:54.948157+00:00'
+translatedAt: '2026-12-16T05:37:44.081369+00:00'
 ---
 
 > **Resumo em 30 segundos:** Taiwan, esta ilha, não é apenas diversa geograficamente, mas também um tesouro de mitos culturais. Da criação a partir da rocha rachada dos Atayal, à lenda de atirar no sol dos Bunun, passando pelo grande dilúvio e casamento entre irmãos dos Amis, estas épicas orais não apenas moldaram a cosmovisão de cada grupo étnico, mas também refletem sua profunda interação e sabedoria de adaptação com o ambiente natural. Estes mitos são chaves indispensáveis para compreender a cultura dos povos indígenas de Taiwan.

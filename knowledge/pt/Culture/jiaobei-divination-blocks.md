@@ -1,9 +1,14 @@
 ---
-title: 'Erguer os jiaobei: por trás dos 50% de probabilidade, ouvir a voz dos deuses'
-description: 'Da persistência do artesão de jiaobei de bambu Huang Yi-hsun em Chiayi à lenda dos 3 milhões e 20 jiaobei sagrados do Citiangong em Pingtung, exploramos a probabilidade e a temperatura da comunicação dos taiwaneses com o divino.'
+title: 'Lançar os blocos de madeira: por trás da probabilidade de 50%, ouvir a voz dos deuses'
+description: 'Ritual popular de comunicação entre humanos e deuses, um par de blocos de madeira em forma de meia-lua responde aos fiéis com blocos sagrados, blocos risonhos e blocos yin; o artesão de Chiayi Huang Yi-xun insiste em fabricar os blocos com a ponta do bambu espinhoso, da coleta, exposição ao sol, secagem à sombra até o corte, levando anos, incorporando o significado de "reter a virtude". O centro de gravidade dos blocos faz com que a face plana fique para cima com probabilidade ligeiramente maior, o bloco sagrado cai em cerca de 50% a 52%; o Grande Concurso de Lançamento de Blocos do Templo Citiangong de Guilai em Pingtung em 2026 desafia com prêmio de NT$3 milhões por 20 blocos sagrados consecutivos, até agora o máximo foi apenas 17 blocos. A ciência pode explicar a probabilidade e o bloqueio em pé, mas a fé acolhe a ansiedade das pessoas em decisões como mudança de casa, casamento, etc., fazendo o som nítido da queda tornar-se a afirmação para seguir em frente.'
 date: 2026-03-27
 category: 'Culture'
-tags: ['Crenças populares', 'Artesanato tradicional', 'Jiaobei']
+tags:
+  [
+    'Crença popular',
+    'Artesanato tradicional',
+    'Lançamento de blocos de madeira',
+  ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +17,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/擲筊.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:f8a1e86f13d5a657'
 sourceBodyHash: 'sha256:ef724755039c89a7'
-translatedAt: '2026-08-04T20:19:12+08:00'
+translatedAt: '2026-12-16T05:42:16.396581+00:00'
 ---
 
 > **Visão geral em 30 segundos:**

@@ -1,30 +1,30 @@
 ---
-title: 'Cultura funerária e visões sobre a morte em Taiwan'
-description: 'Dos choros das "filhas piedosas profissionais" ao enterro sob árvores no Jardim Yong''ai — os taiwaneses levaram cinquenta anos para passar do enterro em terra para a cremação, e mais dez anos para ir das torres de cinzas a uma única árvore.'
-date: '2026-04-08'
-author: 'Taiwan.md'
+title: 'Cultura funerária e a visão de vida e morte em Taiwan'
+description: 'A revolução silenciosa dos rituais funerários em Taiwan: do Feng Shui e sepultamentos tradicionais, da coleta de ossos e do choro de Shirako, à cremação e ao sepultamento ecológico natural. Na década de 1970, o governo promoveu a cremação devido a questões de saúde pública e escassez de terras, atingindo uma taxa de cremação de 98,7% em 2019. Em 2009, o Mestre Sheng Yen introduziu o plantio sob árvores — sem obituários, túmulos ou lápides —, trazendo o sepultamento ecológico para o foco principal; em 2017, os 9.135 casos de sepultamentos ecológicos superaram pela primeira vez os enterros tradicionais, acumulando mais de 140 mil pessoas até o final de 2023. Quando a ostentação deixa de ser a única prova de piedade filial, o poder de decisão sobre a morte desloca-se da família para o indivíduo, e a despedida deixa de ser um espetáculo para os vivos para se tornar uma partida silenciosa para o falecido.'
+date: 2026-04-08
 category: 'Culture'
-subcategory: 'Culture'
 tags:
   [
+    'serviços funerários',
+    'sepultamento ecológico',
     'funeral',
-    'enterro ecológico',
-    'ritos fúnebres',
-    'filha piedosa profissional',
+    'Shirako',
     'Festival Qingming',
-    'visão sobre a morte',
+    'visão de vida e morte',
   ]
-readingTime: '13'
-lastVerified: '2026-04-08'
-lastHumanReview: 'false'
+subcategory: 'Culture'
+author: 'Taiwan.md'
 featured: false
+lastVerified: 2026-04-08
+lastHumanReview: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣殯葬文化與生死觀.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:c4dd3375c0cfa0a5'
 sourceBodyHash: 'sha256:a20df4f3c36414b3'
-translatedAt: '2026-07-25T00:12:03+08:00'
+translatedAt: '2026-12-16T05:16:28.891273+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Em 2009, o Mestre Sheng Yen faleceu, deixando um testamento que dizia apenas: \"sem anúncio de falecimento, sem túmulo, sem lápide\". Suas cinzas foram plantadas sob uma árvore, sem nome. Naquele ano, a taxa de cremação em Taiwan já se aproximava de 90%, e em 2024 subiu para 98,7% — quase ninguém mais enterra em terra. Dos cortejos fúnebres com dança de poste em carros alegóricos eletrônicos, às famílias que silenciosamente espalham cinzas no Jardim Yong'ai — a forma como os taiwaneses enfrentam a morte está virando de cabeça para baixo na velocidade de uma geração.

@@ -1,28 +1,29 @@
 ---
-title: 'Símbolos fonéticos zhuyin: o código escrito exclusivo de Taiwan'
-description: 'O único sistema de transcrição fonética ainda usado cotidianamente no mundo apenas em Taiwan — como o zhuyin passou de um projeto centenário de simplificação de caracteres antigos a um código compartilhado por 23 milhões de pessoas'
+title: 'Bopomofo: o código de escrita único de Taiwan'
+description: 'O sistema de fonetização de uso diário em Taiwan, o Bopomofo tomou forma na Conferência de Unificação da Pronúncia de 1913, foi oficialmente promulgado em 1918 e, em 1930, passou de "alfabeto fonético" para o nome atual. Seus 37 símbolos são compostos segundo a estrutura fonológica do chinês, originando-se da simplificação de caracteres chineses antigos; após a China continental adotar o Hanyu Pinyin em 1958, Taiwan tornou-se a única região do mundo que ainda o utiliza amplamente no cotidiano. Ele serve como introdução à escrita nas primeiras 10 semanas do primeiro ano do ensino fundamental, e o método de entrada Bopomofo também é a forma mais comum de digitar chinês em Taiwan; da gíria da internet ao design cultural e criativo, ele passou de ferramenta de fonetização a um código compartilhado que carrega a memória coletiva e a identidade cultural.'
 date: 2026-03-18
-category: 'pt'
+category: 'Culture'
 tags:
   [
-    'zhuyin',
-    'língua',
-    'educação',
-    'identidade cultural',
-    'método de entrada',
+    'Bopomofo',
+    'Língua',
+    'Educação',
+    'Identidade cultural',
+    'Método de entrada',
     'ㄅㄆㄇ',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md'
+difficulty: 'beginner'
+readingTime: 12
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-readingTime: 12
 translatedFrom: 'Culture/注音符號.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:60ed5696349fd181'
 sourceBodyHash: 'sha256:220255acfc6a8977'
-translatedAt: '2026-07-18T18:57:47+08:00'
+translatedAt: '2026-12-16T05:31:13.486441+00:00'
 ---
 
 # Símbolos fonéticos zhuyin: o código escrito exclusivo de Taiwan

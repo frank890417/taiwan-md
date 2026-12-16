@@ -1,14 +1,14 @@
 ---
-title: 'Yanshui Beehive Fireworks: como uma cidade de canhões mantém a memória da peste nas ruas de Yanshui'
-description: 'O Yanshui Beehive Fireworks não é apenas um espetáculo pirotécnico da noite do Festival das Lanternas, mas um costume popular taiwanês sustentado pela fé no Imperador Guan, pela arte dos castelos de fogos, pela colaboração local e pela segurança pública.'
+title: 'Fogos de Artifício de Colmeia de Yanshui: uma fortaleza de canhões, como a memória da peste permanece nas ruas de Yanshui'
+description: 'Tradição do Festival das Lanternas de Tainan, os Fogos de Artifício de Colmeia de Yanshui são famosos pela procissão do Imperador Guan, pelo ritual de "arar os fogos de colmeia" e pela fortaleza de canhões onde milhares de foguetes disparam simultaneamente. Entre as quatro lendas de origem locais, a de 1885, que acolhe o Imperador Guan para expulsar a peste, é a mais aceita; as autoridades não consideram a lenda como definitiva; a forma atual surgiu por volta de 1936, a fortaleza de canhões apareceu em 1980 e foi registrada como patrimônio folclórico em 2008. Da artesania familiar às equipes profissionais, este espetáculo de fogo também enfrenta a transmissão de técnicas, segurança em aglomerações e poluição do ar; os turistas veem o poder de fogo, mas os moradores protegem as regras.'
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
-    'Yanshui Beehive Fireworks',
+    'Fogos de Artifício de Colmeia de Yanshui',
     'Festival das Lanternas',
-    'folclore',
-    'fé no Imperador Guan',
+    'Folclore',
+    'Crença no Imperador Guan',
     'Tainan',
   ]
 subcategory: '宗教與民俗'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/鹽水蜂炮.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:2cedbbfcbfc952b5'
 sourceBodyHash: 'sha256:d7c1a96e25224b11'
-translatedAt: '2026-09-11T05:40:15+08:00'
+translatedAt: '2026-12-16T05:19:18.029324+00:00'
 ---
 
 [Imagem: o Yanshui Beehive Fireworks disparando contra a multidão na noite, com participantes usando equipamento de proteção visíveis em primeiro plano. Já incorporado no arquivo Markdown.]

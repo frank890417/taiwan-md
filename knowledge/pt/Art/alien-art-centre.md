@@ -1,9 +1,9 @@
 ---
-title: 'Museu de Arte Contemporânea do Hotel Golden Horse — De Estação de Despedida a Paraíso Artístico'
-description: 'Uma antiga estação militar que testemunhou despedidas e reencontros durante a Guerra Fria, reativada após vinte anos por um pai e uma filha, tornando-se o museu preferido de Kaohsiung recomendado pela Lonely Planet.'
+title: 'Galeria de Arte Contemporânea Kinma Pavilion'
+description: 'Um antigo posto militar da Guerra Fria, o Kinma Pavilion em Kaohsiung foi inaugurado em 1967 e serviu durante 31 anos para a despedida de oficiais e soldados que partiam para Kinmen e Matsu. Após encerrar suas funções em 1998 e permanecer desocupado desde 2012, o local tornou-se gradualmente uma ruína. O pai e a filha, Shao Yong-tian e Shao Ya-man, utilizaram métodos tradicionais para restaurar as superfícies de pedra e granilite, transformando o antigo alojamento militar fechado em um corredor em formato de boca que acolhe a luz e o vento. Em 2018, o espaço renasceu como uma galeria de arte contemporânea privada. Em 2020, foi eleito pela Lonely Planet como o principal museu de arte de Kaohsiung; de um local de despedida de soldados a um centro de curadoria internacional, a própria arquitetura é uma exibição de memória, esquecimento e renascimento.'
 date: 2026-03-22
 category: 'Art'
-tags: ['Arte contemporânea', 'Museu', 'Kaohsiung', 'Espaço cultural']
+tags: ['arte contemporânea', 'museu', 'Kaohsiung', 'espaço cultural']
 subcategory: '策展與教育'
 author: 'Taiwan.md'
 featured: false
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%A6%AC%E8%B3%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/金馬賓館當代美術館.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d009712e64112e84'
 sourceBodyHash: 'sha256:29bdbac4c38d6b83'
-translatedAt: '2026-11-04T17:19:48.388841+00:00'
+translatedAt: '2026-12-16T05:26:22.603528+00:00'
 ---
 
 # Museu de Arte Contemporânea do Hotel Golden Horse — De Estação de Despedida a Paraíso Artístico

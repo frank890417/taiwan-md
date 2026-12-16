@@ -1,23 +1,23 @@
 ---
-title: 'Distrito Especial de Beida: Trinta Anos de Planeamento Urbano e Experimento de Vida em Cidade Universitária'
-description: 'Do antigo campo de batalha de Longenpu em 1895 à estação de metro Universidade em 2026, esta é uma enciclopédia profunda sobre terra, estética e identidade seletiva.'
+title: 'Zona Especial de Beida: trinta anos de planejamento urbano e experimento de vida em cidade universitária'
+description: 'A Cidade Universitária de Sanxia, a Zona Especial de Beida abrange Sanxia e Shulin em Nova Taipé, do campo de batalha de Longenpu em 1895 até a zona de replanejamento que já foi apelidada de "Grande Deserto do Norte", desenvolvida após 2000 com base no modelo de Heidelberg, na Alemanha. A Rua Xueqin tem cerca de 1,2 km de comprimento e 76 m de largura, com recuo de 18 m dos edifícios em ambos os lados, criando a Avenida das Artes; alterações no planejamento urbano e transferência de potencial construtivo, porém, permitiram que quarteirões originalmente limitados a cerca de 7 andares tivessem edifícios de mais de 20 andares. Quando a população se aproxima de 52 mil, com a iminente inauguração da Linha Sanying, o experimento de estética e habitabilidade ainda precisa enfrentar a superlotação de vagas escolares, a gentrificação e a identidade seletiva.'
 date: 2026-04-29
 category: 'Geography'
 tags:
   [
     'Sanxia',
     'Shulin',
-    'Universidade Nacional de Taipei',
+    'Universidade de Taipei',
     'Avenida das Artes',
-    'Linha Sanxia-Yingge',
-    'Distrito escolar de elite',
-    'Estética arquitetónica',
-    'Economia ferroviária',
+    'Linha Sanying',
+    'Distrito Escolar Estrela',
+    'Estética Arquitetônica',
+    'Economia Ferroviária',
     'Gentrificação',
-    'Identidade seletiva',
+    'Identidade Seletiva',
     'Yingwangong',
-    'Raojing',
-    'Li Mei-shu',
+    'Procissão Religiosa',
+    'Li Meishu',
   ]
 subcategory: '城市與人文地理'
 author: 'idlccp1984'
@@ -28,10 +28,10 @@ readingTime: 18
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/北大特區.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d1c3a58bde03254b'
 sourceBodyHash: 'sha256:5edd055f43181f0e'
-translatedAt: '2026-11-19T01:17:19.035219+00:00'
+translatedAt: '2026-12-16T05:13:23.861214+00:00'
 ---
 
 > **Visão geral em 30 segundos:**

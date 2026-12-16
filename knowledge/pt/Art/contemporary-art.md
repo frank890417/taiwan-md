@@ -1,9 +1,9 @@
 ---
-title: 'Arte contemporânea de Taiwan'
-description: 'Do Museu de Arte de Taipé ao Pavilhão de Taiwan na Bienal de Veneza, a arte contemporânea de Taiwan ocupa uma posição singular no cenário global.'
+title: 'Arte Contemporânea de Taiwan'
+description: 'O ecossistema artístico que floresceu após o fim da lei marcial, desde a abertura do Museu de Arte Contemporânea de Taipei em 1983 até a ascensão dos espaços alternativos. Artistas taiwaneses expandiram temas políticos, étnicos e de gênero através das experiências de colonização, lei marcial e democratização. Desde 1995, Taiwan tem participado continuamente da Bienal de Veneza, embora em 2003 tenha apresentado exposições paralelas devido à intervenção da China; a obra de VR de Hsin-Chien Huang, "Reencarnação", recebeu um prêmio honorário no Prix Ars Electronica em 2022. A tecnologia de semicondutores nutre as criações de novas mídias, enquanto as conexões austronésias e as tendências de descentralização enfraquecem o centralismo de Taipei, permitindo que os traumas históricos se tornem uma linguagem para dialogar com o mundo.'
 date: 2026-03-17
 category: 'Art'
-tags: ['arte', 'contemporâneo', 'cultura', 'museus']
+tags: ['arte', 'contemporânea', 'cultura', 'museus']
 subcategory: '當代藝術'
 author: 'Taiwan.md Contributors'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3041eabbe02feebf'
 sourceBodyHash: 'sha256:71f7a0b38a49387b'
-translatedAt: '2026-09-19T11:59:08+08:00'
+translatedAt: '2026-12-16T05:40:06.444096+00:00'
 ---
 
 # Arte contemporânea de Taiwan

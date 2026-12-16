@@ -1,15 +1,15 @@
 ---
-title: 'Trem de Alta Velocidade de Taiwan: Da Experimentação Financeira do BOT ao Cotidiano do Corredor Oeste'
-description: 'O trem de alta velocidade de Taiwan não é apenas a redução do tempo entre Taipé e Kaohsiung para uma hora e meia; é um experimento sistêmico que transita da concessão privada (BOT) à responsabilidade pública, cuja transformação do corredor oeste depende de finanças, conexões e áreas das estações.'
+title: 'Trem de Alta Velocidade de Taiwan: Do Experimento Financeiro BOT ao Cotidiano do Corredor Oeste'
+description: 'A artéria de transporte do oeste, o Trem de Alta Velocidade de Taiwan (THSR) iniciou operações entre Banqiao e Zuoying em janeiro de 2007, com a linha completa inaugurada em março. Com 345 km de extensão, no início das operações, a viagem de Taipei a Kaohsiung com uma parada levava cerca de 90 minutos. O projeto também foi um grande experimento BOT: assinado em 1998, concedeu a concessão de financiamento, construção e operação por 35 anos; previsões de volume de passageiros imprecisas no início trouxeram pressões financeiras. Em 2000, o fornecedor do sistema central mudou da Eurotrain para a aliança Taiwan Shinkansen, com os trens 700T sendo ajustados às condições locais. O THSR tornou as viagens de ida e volta no mesmo dia entre cidades algo cotidiano, mas se a velocidade realmente alcançará a qualidade de vida depende das conexões, do desenvolvimento das áreas das estações e da ligação com os centros urbanos.'
 date: 2026-08-20
 category: 'Lifestyle'
 tags:
   [
     'Trem de Alta Velocidade de Taiwan',
-    'Ferrovia de Alta Velocidade',
+    'Ferrovia de alta velocidade',
     'BOT',
     'Transporte',
-    'Círculo de Vida Diário',
+    'Círculo de vida diária',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
@@ -32,10 +32,10 @@ sporeLinks:
     date: '2026-04-19'
     url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-11-28T20:54:17.470735+00:00'
+translatedAt: '2026-12-16T05:14:30.884947+00:00'
 ---
 
 > **Resumo em 30 segundos:** Em janeiro de 2007, o Trem de Alta Velocidade (HSR) começou com serviço comercial entre Banqiao e Zuoying; em março do mesmo ano, a linha completa Taipé-Kaohsiung entrou em operação, transformando o corredor oeste de 345 km em uma viagem diária viável. O outro lado da moeda é o BOT, a imprecisão na previsão de demanda e a pressão financeira: embora o HSR tenha encurtado o tempo entre cidades, ele não eliminou automaticamente as distâncias entre estações e centros urbanos; se os arredores das estações podem gerar nova vida depende das conexões, do uso da terra e da ligação com o centro da cidade. [^1] [^2] [^3]
