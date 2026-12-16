@@ -1,15 +1,15 @@
 ---
-title: 'Taiwan 5G-Netzbau und digitale Transformation'
-description: 'Der Weg von Taiwan vom 4G-Vorreiter zur 5G-Infrastruktur: Eine Untersuchung der nationalen Strategie für die digitale Transformation und der intelligenten Anwendungen'
+title: 'Taiwanischer 5G-Netzausbau und digitale Transformation'
+description: 'Mit Investitionen von über NT$100 Milliarden in den 5G-Ausbau nahm Chunghwa Telecom am 30. Juni 2020 als Erster den Betrieb auf; bis Oktober waren alle fünf Anbieter online. Die Gebühren für die Auktionen der 3,5-GHz- und 28-GHz-Frequenzen beliefen sich insgesamt auf NT$142,191 Milliarden. Im ersten Quartal 2022 gab es 29.087 Basisstationen mit einer Funkabdeckung von 94,36 % der Bevölkerung. Die Regierung entwarf mit dem DIGI+-Programm eine Gesamtstrategie für die digitale Transformation, die im August 2022 durch das Ministerium für Digitale Entwicklung koordiniert wurde. Während der Ausbau der Basisstationen schnell voranschritt, blieb die Nutzerakzeptanz gering: Erst Ende 2022 überschritt die Durchdringungsrate die 25 %-Marke. Zudem konsolidierten sich die fünf Telekommunikationsanbieter bis Ende 2023 zu nur noch drei Unternehmen. Die Diskrepanz zwischen dem Ausbau der Infrastruktur und der Geschwindigkeit der Anwendungsadaption ist derzeit das Kernproblem der taiwanischen 5G-Politik.'
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
     '5G',
     'Digitale Transformation',
-    'Ministerium für digitale Entwicklung',
+    'Ministerium für Digitale Entwicklung',
     'Smart City',
-    'Telekommunikationsindustrie',
+    'Telekommunikationsbranche',
   ]
 subcategory: '數位與網路'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣5G網路建設與數位轉型.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:8ae63a433505bef3'
 sourceBodyHash: 'sha256:07f01705cabacd50'
-translatedAt: '2026-11-17T17:56:43.944997+00:00'
+translatedAt: '2026-12-16T05:58:26.003486+00:00'
 ---
 
 # Taiwan 5G-Netzbau und digitale Transformation

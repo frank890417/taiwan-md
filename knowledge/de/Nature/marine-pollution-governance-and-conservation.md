@@ -1,15 +1,15 @@
 ---
-title: 'Taiwan: Herausforderungen im Management und Schutz der Meeresumwelt'
-description: 'Angesichts von Meeresmüll, Überfischung und dem Klimawandel wird der aktuelle Zustand, die Herausforderungen und innovative Lösungen für den Meeresschutz in Taiwan untersucht.'
+title: 'Herausforderungen bei der Bekämpfung der Meeresverschmutzung und dem Schutz der Meere in Taiwan'
+description: 'Taiwan ist von Meeren umgeben, wobei Meeresabfälle hauptsächlich aus Kunststoff bestehen. Überfischung, Lebensraumzerstörung und der Klimawandel wirken zudem wechselseitig auf das Ökosystem ein. Im Jahr 2018 koordinierte die Ozeanische Kommission die Angelegenheiten der Meere; das „Gesetz zum Schutz der Meeresressourcen“ wurde 2024 in der dritten Lesung verabschiedet und tritt 2025 in Kraft. Der jährliche Fischereiertrag sank von 1,4 Millionen Tonnen in den 1980er Jahren auf 800.000 Tonnen in den 2020er Jahren, was einem Rückgang von über 40 % in 40 Jahren entspricht. Xiao Liuqiu fördert durch gemeinschaftliches Engagement die Rettung von Meeresschildkröten, die Reduzierung von Kunststoff und den Ökotourismus, doch die großflächige Korallenbleiche im Jahr 2020 verdeutlichte: Selbst das engagierteste lokale Handeln kann der globalen Erwärmung nicht allein entgegenwirken.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
     'Meeresschutz',
     'Meeresverschmutzung',
-    'Meeresmüll',
-    'Meereskommission',
-    'nachhaltige Fischerei',
+    'Meeresabfälle',
+    'Ozeanische Kommission',
+    'Nachhaltige Fischerei',
   ]
 subcategory: '保育與環境'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋污染治理與保育挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f5827a0544e3df55'
 sourceBodyHash: 'sha256:c208c01efc93c70e'
-translatedAt: '2026-11-18T10:19:06.288687+00:00'
+translatedAt: '2026-12-16T05:48:39.044802+00:00'
 ---
 
 # Herausforderungen im Management und Schutz der Meeresumwelt von Taiwan

@@ -1,14 +1,14 @@
 ---
-title: 'Zwischen Berg und Meer: Die Ökologie und Landschaften der Nationalparks Taiwans'
-description: 'Entdecken Sie die einzigartigen Ökosysteme und Schutzwerte der neun taiwanesischen Nationalparks – von der tropischen Küste bis zur Hochlagen-Schneegrenze'
+title: 'Gipfel zwischen Berg und Meer: Die Ökologie und Landschaft der taiwanesischen Nationalparks'
+description: 'Ein Schutznetz aus Bergen und Meeren: Taiwans 9 Nationalparks sowie der Shoushan National Nature Park bewahren die Natur vom Meeresspiegel bis zum 3.952 Meter hohen Gipfel des Yushan. Mit einer Landfläche von etwa 3.110 Quadratkilometern decken sie 8,7 % des Landes ab. Während Kenting 1984 als erste Verwaltungseinheit gegründet wurde, bewahrt das Xueshan-Gebirge die seltene Formosa-Bachforelle aus der Eiszeit; Taijiang schützt die Überwinterungsgebiete der Spatelschnabelstörche, von denen 2026 landesweit 4.719 Exemplare registriert wurden – etwa 60 % der weltweiten Population. Nach dem schweren Erdbeben in Hualien 2024, das Taroko schwer beschädigte, und dem durch den Klimawandel verursachten Druck auf die Hochgebirgsökosysteme steht dieses Schutznetz vor einer neuen Herausforderung: dem Gleichgewicht zwischen Naturschutz, Tourismus und der gemeinschaftlichen Verwaltung durch die indigenen Völker.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
     'Nationalpark',
-    'Ökologie-Schutz',
-    'natürliche Landschaft',
-    'biologische Vielfalt',
+    'Ökologischer Naturschutz',
+    'Naturlandschaft',
+    'Biodiversität',
     'Umweltschutz',
   ]
 subcategory: '國家公園與步道'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣國家公園.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:6b8c18165d43ed48'
 sourceBodyHash: 'sha256:90c0aa43021fbb5f'
-translatedAt: '2026-11-17T22:52:40.521459+00:00'
+translatedAt: '2026-12-16T06:13:39.250913+00:00'
 ---
 
 # Zwischen Berg und Meer: Die Ökologie und Landschaften der Nationalparks Taiwans

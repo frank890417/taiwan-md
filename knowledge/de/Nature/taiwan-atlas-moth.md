@@ -1,14 +1,14 @@
 ---
-title: 'Der Atlasfalter in Taiwan: Eine Legende der Giganten, die ihr Leben lang nicht fressen'
-description: 'Mit einer Flügelspannweite von bis zu 25–30 cm gehört er zu den größten Nachtfaltern der Welt – seine Flügel entfalten sich wie ein aufgeschlagenes Buch.'
+title: 'Taiwan-Atlas-Seidenspinner'
+description: 'Der größte Falter Taiwans, dessen Vorderflügelspitzen wie Schlangenköpfe hervorstehen, daher auch Schlangenkopf-Seidenspinner genannt; die Flügelspannweite erreicht 25 bis 30 Zentimeter, was ihn zu einer der Motten mit der größten Spannweite weltweit macht. Die adulten Tiere haben zurückgebildete Mundwerkzeuge und können nicht fressen; nach dem Schlupf leben sie nur 1 bis 2 Wochen von den im Larvenstadium gespeicherten Fettreserven, ihre einzige Aufgabe ist die Partnersuche. In den 1970er Jahren wurde er in großem Maßstab kommerziell gezüchtet, die Kokons dienten zur Herstellung von Geldbörsen; heute ist er in freier Wildbahn seltener geworden. Sein ganzes Leben hängt von den Blättern ab, die er als Larve gefressen hat – ob ein Stück Hügelland es ihm ermöglicht, vom Ei bis zum Schlupf zu gelangen, hängt davon ab, ob die Wirtspflanzen noch vorhanden sind, wie hell die nächtlichen Lichter sind und wie viel Pestizid in den Obstgärten versprüht wird.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
-    'Atlasfalter',
-    'Schlangenkopf-Nachtfalter',
-    'Attacus atlas',
-    'Nachtfalter',
+    'Atlas-Seidenspinner',
+    'Schlangenkopf-Seidenspinner',
+    'Atlas-Seidenspinner',
+    'Motten',
     'Naturschutz',
     'Insekten',
     'Ökologie',
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣皇蛾.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:a407c4cd5d546815'
 sourceBodyHash: 'sha256:94480d54498a46b7'
-translatedAt: '2026-10-11T01:05:52+08:00'
+translatedAt: '2026-12-16T06:11:16.667411+00:00'
 ---
 
 # Der Atlasfalter in Taiwan: Eine Legende der Giganten mit riesigen Flügeln, die ihr Leben lang nicht fressen

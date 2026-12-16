@@ -1,6 +1,6 @@
 ---
-title: 'Entwicklung der taiwanesischen Elektrofahrzeug-Industriekette'
-description: 'Von Batterietechnologie bis Ladeinfrastruktur: Erkundung des vollständigen Ökosystems der taiwanesischen EV-Industrie und der 2030-Netto-Null-Transformationsstrategie'
+title: 'Entwicklung der taiwanesischen Elektrofahrzeug-Lieferkette'
+description: 'Als entscheidender Bestandteil der Netto-Null-Ziele hat sich die taiwanesische Elektrofahrzeug-Lieferkette von Halbleitern bis hin zur Motorsteuerung zu einem eigenen Ökosystem entwickelt. Der Verkehrssektor ist für 14 % der Treibhausgasemissionen verantwortlich. Die Regierung setzt auf den Vorrang des öffentlichen Nahverkehrs und hat Ziele festgelegt: Bis 2030 sollen Stadtbusse elektrifiziert werden, während der Marktanteil von Elektro-PKWs und E-Motorrollern auf 30 % bzw. 35 % steigen soll, mit dem Ziel einer vollständigen Elektrifizierung bis 2040. Die MIH-Plattform von Hon Hai hat über 2.000 Unternehmen angezogen, das Batteriewechselnetz von Gogoro umfasst mehr als 2.500 Standorte, und die Schnellladestandards für E-Motorroller wurden in internationale IEC-Normen aufgenommen. Der deutlichste Abstand zu China, Japan und Südkorea besteht jedoch bei den Batteriezellen. Ob Taiwan sich als Drehkreuz der asiatisch-pazifischen Lieferkette etablieren kann, hängt von der Massenproduktion von Festkörperbatterien sowie der Geschwindigkeit beim Ausbau von Fahrzeugchips und der Ladeinfrastruktur ab.'
 date: 2026-03-18
 category: 'Technology'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Batterietechnologie',
     'Ladeinfrastruktur',
     'Netto-Null-Transformation',
-    'grüner Verkehr',
+    'Grüner Transport',
   ]
 subcategory: '電動車與移動'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣電動車產業鏈發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:980bdc44c4cec7a3'
 sourceBodyHash: 'sha256:87a6d0a0e784adbe'
-translatedAt: '2026-11-18T12:13:47.826259+00:00'
+translatedAt: '2026-12-16T05:50:39.277916+00:00'
 ---
 
 # Entwicklung der taiwanesischen Elektrofahrzeug-Industriekette

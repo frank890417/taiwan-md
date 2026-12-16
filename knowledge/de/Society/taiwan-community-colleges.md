@@ -1,9 +1,9 @@
 ---
-title: 'Taiwan Community Colleges: Vom Klassenzimmer zum öffentlichen Platz'
-description: 'Von der ersten Community College in Wenshan bis zur Systematisierung im ganzen Land – ein Blick darauf, wie Taiwan lebenslanges Lernen zu einem Übungsfeld für lokale Governance und bürgerschaftliches Engagement gemacht hat.'
+title: 'Taiwans Volkshochschulen: Klassenzimmer in öffentliche Plätze verwandeln'
+description: 'Außerhalb des formalen Bildungssystems angesiedelte Bürgerakademien. Das Konzept wurde 1994 von Huang Wu-hsiung entworfen, woraufhin 1998 die erste Volkshochschule Wenshan in der Wenshan Middle School den Betrieb aufnahm. Mit dem „Gesetz zur Entwicklung von Volkshochschulen“ im Jahr 2018 erhielten sie einen unabhängigen Rechtsstatus; mittlerweile gibt es landesweit 87 Einrichtungen. Die Kurse gehen über das Klassenzimmer hinaus und verwandeln ländliche Gebiete, Bewässerungskanäle, Flüsse und alte Häuser in lokales Wissen und öffentliches Handeln. Sie müssen sich auf öffentliche Ressourcen verlassen, um niedrige Studiengebühren zu gewährleisten, während sie gleichzeitig vermeiden müssen, durch Evaluierungen und staatliche Aufträge ihre Basisnähe zu verlieren. Was es wirklich zu bewahren gilt, ist nicht die Anzahl der Kurse, sondern die Fähigkeit der Bewohner, sich von Lernenden zu Akteuren vor Ort zu entwickeln.'
 date: 2026-08-18
 category: 'Society'
-tags: ['Community Colleges', 'lebenslanges Lernen', 'Zivilgesellschaft']
+tags: ['Volkshochschule', 'Lebenslanges Lernen', 'Zivilgesellschaft']
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/台灣社區大學.md'
-sourceCommitSha: '32ef726ca'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:26ade929698dbe6a'
 sourceBodyHash: 'sha256:c1ebe56158fbfca4'
-translatedAt: '2026-09-15T06:51:35+08:00'
+translatedAt: '2026-12-16T05:53:17.725417+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Die Idee der Community College wurde 1994 von Huang Wu-hsiung (黃武雄) eingebracht; die erste Community College in Wenshan eröffnete 1998; das „Community Colleges Development Act“ (社區大學發展條例) verlieh diesem zivilgesellschaftlichen Bildungsexperiment 2018 einen rechtlichen Status. [^1] [^3]

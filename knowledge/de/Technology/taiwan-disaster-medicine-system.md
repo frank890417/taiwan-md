@@ -1,6 +1,6 @@
 ---
-title: 'Wer ist im Einsatz, wenn das Erdbeben kommt? Der Systemcode des Katastrophenmedizin-Systems in Taiwan'
-description: 'Von dem Erdbeben 921 bis zum starken Beben in Hualien: Wie hat Taiwan ein katastrophenmedizinisches Netz aufgebaut, das auf der Notaufnahme basiert? Die Genialität des Systems liegt nicht in der Ausrüstung, sondern darin, wer "dient".'
+title: 'Wer ist im Einsatz, wenn ein Erdbeben zuschlägt? Die Systematik des taiwanesischen Katastrophenmedizin-Systems'
+description: 'Das taiwanesische Katastrophenmedizin-System wurde nach dem 921-Erdbeben im Jahr 1999 aus den Trümmern wiederaufgebaut. Die zentrale Schaltstelle bilden die rund um die Uhr im Dienst befindlichen Notärzte: Mit der Verabschiedung des Disaster Prevention and Protection Act im Jahr 2000 verschmolz das System japanische Schnelleinsatzteams mit US-amerikanischen Großaufbau-Einheiten. Von SARS über den Taifun Morakot und die Explosion in Kaohsiung bis hin zu COVID-19 – wiederholte Belastungstests haben das System kontinuierlich weiterentwickelt. Beim schweren Erdbeben in Hualien 2024 erreichte das DMAT-Vorauskommando den Einsatzort innerhalb von 90 Minuten, das Tzu Chi Hospital rief 168 medizinisches Personal zurück und nutzte erstmals Satelliten im niedrigen Erdorbit zur Kommunikation in der Katastrophenregion. Der Kern des Systems liegt nicht in der Ausrüstung, sondern in der Frage „Wer hat Dienst?“ – doch dass in 153 Gemeinden Taiwans weniger als zehn praktizierende Ärzte vorhanden sind, bleibt die größte Schwachstelle dieses Netzwerks.'
 date: 2026-03-24
 category: 'Technology'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Katastrophenmedizin',
     'Notfallmedizin',
     'DMAT',
-    'Taiwan-Medizin',
+    'Gesundheitswesen Taiwan',
     'Telemedizin',
   ]
 subcategory: '醫療體系'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣災難醫療體系.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:496f4a9f790f5602'
 sourceBodyHash: 'sha256:c70ae774b0edc421'
-translatedAt: '2026-11-04T16:07:03.725134+00:00'
+translatedAt: '2026-12-16T06:07:47.535137+00:00'
 ---
 
 ## Einleitung: Eine lebensrettende Entscheidung in 8 Minuten

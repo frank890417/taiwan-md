@@ -1,20 +1,20 @@
 ---
-title: 'Taiwan Marine Ökologie'
-description: 'Von den verbotenen Tabus der Atayal-Bewahrung des Meeres bis zur Blanchierung durch steigende Temperaturen und Unterwasserlärm: Wo tausendjährige ökologische Weisheit auf die moderne Meereskrise trifft'
+title: 'Taiwans Meeresökosystem'
+description: 'Ein mariner Hotspot, durch den der Kuroshio-Strom fließt: In den etwa 180.000 Quadratkilometern der taiwanischen Gewässer wurden über 3.000 Fischarten, 380 Korallenarten und 38 Wal- und Delphinarten dokumentiert. Doch im Juli 2024 erlebte die Region am Auslass des Kernkraftwerks Kenting eine Korallenbleiche von 80 %, wobei sich die Frequenz der Bleichereignisse von einmal pro Jahrzehnt auf weniger als alle fünf Jahre verkürzt hat. Während das Volk der Tao durch Tabus während der Fliegender-Fisch-Saison den Fischbestand an den Riffen regenerieren lässt, sind weniger als 60 Indische Buckel-Großdelphine an der Westküste dem Druck von Windkraftlärm und Erschließung ausgesetzt. Wenn alte Traditionen auf das Dilemma der grünen Energie treffen, liegt die Antwort nicht allein in der Technologie, sondern in einer Neudefinition der Beziehung zwischen Mensch und Meer.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Meeresökologie',
-    'Kuroshio-Strömung',
+    'Meeresökosystem',
+    'Kuroshio-Strom',
     'Korallenbleiche',
-    'Chinesischer Tintenfisch',
-    'Flugfisch-Saison',
-    'Atayal',
+    'Indischer Buckel-Großdelphin',
+    'Fliegender-Fisch-Saison',
+    'Tao-Volk',
     'Meeresschutz',
-    'Küstenwindkraft',
+    'Offshore-Windkraft',
     'Klimawandel',
-    'Meereswissenschaft',
+    'Meereswissenschaften',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:34ef5e8d367bee9d'
 sourceBodyHash: 'sha256:d270d18b5c4f802e'
-translatedAt: '2026-09-11T12:47:23+08:00'
+translatedAt: '2026-12-16T06:03:31.912752+00:00'
 ---
 
 # Taiwan Marine Ökologie

@@ -1,6 +1,6 @@
 ---
 title: 'Endemische Arten'
-description: 'Taiwans reiche endemische Arten: ein gemeinsames Produkt der Inselgeographie, vertikaler Klimazonen und langfristiger isolierter Evolution, und ein wichtiges Feldforschungsgebiet für die globale Biodiversitätsforschung.'
+description: 'Ein vertikal komprimiertes evolutionäres Experimentierfeld: Eine Insel von 36.000 Quadratkilometern, die sich vom Meeresspiegel bis zum 3.952 Meter hohen Berg Yushan erstreckt. Die Trennung durch die Meeresstraße schafft tropische bis gemäßigte Klimazonen und beherbergt 29 endemische Vogelarten, 14 endemische Säugetierarten und etwa 1.000 endemische Gefäßpflanzen. Der Mikado-Fasan ist auf der NT$1.000-Banknote abgebildet, die Formosa-Forelle ist in den Oberläufen des Dajia-Flusses isoliert, und der Schwalbenschwanz-Schmetterling nutzt den Taiwan-Alnus als einzigen Wirt. Aussterben bedeutet Unwiederbringlichkeit; die dringendsten Bedrohungen sind Lebensraumzerstörung und invasive Arten. Der Schutz endemischer Arten bedeutet nicht nur, „Schirmarten“ zu bewahren, sondern dient auch als Indikator für die Integrität des gesamten Insel-Ökosystems.'
 date: 2026-03-17
 category: 'Nature'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Endemische Arten',
     'Biodiversität',
     'Taiwan-Schwarzbär',
-    'Taiwan-Lachs',
+    'Formosa-Forelle',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/特有種.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:3237c25d374e880d'
 sourceBodyHash: 'sha256:ba13604d49b26524'
-translatedAt: '2026-11-19T05:01:12+08:00'
+translatedAt: '2026-12-16T06:21:17.360762+00:00'
 ---
 
 # Endemische Arten

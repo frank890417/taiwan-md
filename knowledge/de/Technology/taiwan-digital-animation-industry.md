@@ -1,11 +1,11 @@
 ---
 title: 'Taiwans digitale Bild- und Animationsindustrie'
-description: 'Vom weltgrößten Königreich der Animations-Auftragsproduktion zur neuen Kraft für Originalinhalte: der ein halbes Jahrhundert währende Wandel von Taiwans digitaler Bildindustrie.'
+description: 'Taiwans digitale Bildindustrie, die als Königreich der Animations-Auftragsfertigung begann: Das 1978 gegründete Wang Film Productions wurde zum ausländischen Produktionspartner von Disney. In seiner Blütezeit beschäftigte es über 1.500 Mitarbeiter und wurde als „Disney des Ostens“ bezeichnet. 1998 wurde „A-kuei“ für den Golden Horse Award für den besten Animationsfilm nominiert; CGCG gewann zwei Jahre in Folge den Daytime Emmy Award; und das Studio Reverie gewann mit „Detention“ den Preis für die besten visuellen Effekte bei den 56. Golden Horse Awards. Wang Film Productions zeichnete „Mulan“ für Disney, konnte aber die Rechte an Mulan nicht besitzen. Wie man vom Träumen für andere zum eigenen Träumen gelangt, ist die Transformationsgeschichte, die diese Insel seit einem halben Jahrhundert schreibt.'
 date: 2026-03-20
 category: 'Technology'
 tags:
   [
-    'Digitale Bildproduktion',
+    'Digital Imaging',
     'Animation',
     'Visuelle Effekte',
     'Kultur- und Kreativwirtschaft',
@@ -18,10 +18,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/台灣數位影像與動畫產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:692543a60baf3299'
-sourceBodyHash: 'sha256:9ce1c9f14bd5e6be'
-translatedAt: '2026-09-29T05:17:34+08:00'
+sourceBodyHash: 'sha256:bb5064886298647d'
+translatedAt: '2026-12-16T06:17:27.689488+00:00'
 ---
 
 # Taiwans digitale Bild- und Animationsindustrie
