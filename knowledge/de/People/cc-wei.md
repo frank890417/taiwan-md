@@ -1,6 +1,6 @@
 ---
-title: 'C. C. Wei: 1953, von Chiao-Tung-Elektronik zum Yale-Doktor zum TSMC-Vorsitzenden und CEO'
-description: 'Geboren 1953. Bachelor/Master in Elektronik an der Nationalen Chiao-Tung-Universität, Doktor in Elektrotechnik an der Yale University. Texas Instruments → STMicroelectronics → Chartered Semiconductor Manufacturing (Singapur) → Eintritt bei TSMC 1998. 2012 gemeinsam mit Mark Liu zum COO von TSMC ernannt. Am 5.6.2018 nach Morris Changs Ruhestand zum stellvertretenden Vorsitzenden und CEO ernannt. Am 4.6.2024 nach Mark Lius Ruhestand zum Vorsitzenden ernannt, derzeit TSMC-Vorsitzender und CEO.'
+title: 'C.C. Wei: Von der Elektroingenieurwissenschaft an der National Chiao Tung University 1953 über den Doktortitel an der Yale University bis zum Vorstandsvorsitzenden und CEO von TSMC'
+description: 'Der aus dem Halbleiter-Engineering stammende TSMC-Präsident hält einen Bachelor- und Masterabschluss in Elektrotechnik von der National Chiao Tung University sowie einen Doktortitel in Elektrotechnik von der Yale University. Nach Stationen bei Texas Instruments, STMicroelectronics und Chartered Semiconductor trat er 1998 in die TSMC ein und leitete die Entwicklung der Prozesse von 90 nm bis 3 nm. Im Jahr 2012 übernahm er gemeinsam mit K.C. Liu den Posten des Chief Operating Officer. Nach dem Rücktritt von Morris Chang im Juni 2018 folgte er als stellvertretender Vorstandsvorsitzender und CEO, und nach dem Ruhestand von K.C. Liu im Juni 2024 übernahm er das Amt des Vorstandsvorsitzenden und CEO. Er übernimmt den Stab nach 26 Dienstjahren genau in einer Phase, in der der Bau von Fabriken in den USA, Japan und Deutschland gleichzeitig vorangetrieben wird; sein Hintergrund ist der eines Ingenieurs, und sein Führungsstil ist durch eine interne, auf technische Entscheidungen ausgerichtete Arbeitsweise geprägt.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Technologie & Unternehmen',
     'TSMC',
     'Halbleiter',
-    'Wafer-Fertigung',
+    'Wafer-Auftragsfertigung',
     'Prozesstechnologie',
   ]
 subcategory: '科技與企業'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/魏哲家.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:3d7fccce1bbb6e47'
 sourceBodyHash: 'sha256:501cc28a481912c5'
-translatedAt: '2026-11-04T20:41:57.940431+00:00'
+translatedAt: '2026-12-16T09:21:18.020123+00:00'
 ---
 
 # C. C. Wei: 1953, von Chiao-Tung-Elektronik zum Yale-Doktor zum TSMC-Vorsitzenden und CEO

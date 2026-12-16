@@ -1,15 +1,15 @@
 ---
-title: 'Huang Zhennan: Ein lebendiger Quell der taiwanesischen Kulturgeschichte und Buchsammlung'
-description: 'Huang Zhennan ist ein Wissenschaftler, Sammler und Autor aus Taiwan, der auf seiner Seite „Huo Shui Lai Ce Fang“ die Geschichte und die alte Buchkultur Taiwans teilt. Er hat Bücher wie „Die witzigste Geschichte Taiwans“ verfasst.'
+title: 'Huang Zhen-nan'
+description: 'Taiwanischer Bibliophiler und Historiker. Er wurde 1980 im Township Liujiao, Landkreis Chiayi, geboren und bildet mit seinem Vater Huang Zhe-yong ein komplementäres „Süd-Vater-Nord-Sohn“-Modell. Im Jahr 2009 gründete er die Seite „Huo Shui Lai Books“, um die taiwanische Geschichte und die Kultur alter Bücher mit humorvollem Ton zu fördern. Er ist Autor von Werken wie „Die witzigste Geschichte Taiwans“ und „Das Haus der Bibliophilen“. Im Jahr 2017 veröffentlichte er gemeinsam mit Cai Hui-pin „Stimmen, die nicht vergessen werden dürfen: Mündliche Erinnerungen an den RCA-Arbeiterstreik“, womit er seine historischen Methoden auf die Arbeitergeschichte ausweitete. Seine Sammlung reicht von Aufklärungsbüchern der Qing-Dynastie bis hin zu Prachtausgaben von Nishikawa Mitsuru; dabei besteht er strikt auf dem Prinzip „reiner Austausch, keine Ausleihe“. Er versteht es meisterhaft, schlummernde Dokumente in taiwanische Geschichten zu übersetzen, die für jeden zugänglich sind.'
 date: 2026-03-20
 category: 'People'
 tags:
   [
-    'Taiwanische Kulturgeschichte',
-    'Buchsammler',
-    'Huang Zhennan',
+    'Taiwanische Geschichte und Kultur',
+    'Bibliophiler',
+    'Huang Zhen-nan',
     'Geschichte Taiwans',
-    'Huo Shui Lai Ce Fang',
+    'Huo Shui Lai Books',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/黃震南.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:97d6b82d28404593'
 sourceBodyHash: 'sha256:0c3024d2af149e55'
-translatedAt: '2026-11-04T19:19:35.183856+00:00'
+translatedAt: '2026-12-16T09:32:00.172560+00:00'
 ---
 
 # Huang Zhennan: Ein lebendiger Quell der taiwanesischen Kulturgeschichte und Buchsammlung

@@ -1,9 +1,10 @@
 ---
 title: 'Niu Cheng-ze'
-description: 'Der 1966 in Taipeh geborene Niu Cheng-ze begann im Alter von 9 Jahren seine Karriere als Kinderstar, spielte in Filmen wie „The Story of Ah-Bi“ mit und wurde später Regisseur. Sein Film „A Brighter Summer Day“ (Monga) war ein großer Erfolg. Nach einer Verurteilung wegen sexueller Nötigung gegenüber einer Mitarbeiterin im Jahr 2018 trat er 2021 seinen Strafvollzug an und wurde im Januar 2025 auf Bewährung entlassen.'
+description: "Ein ehemaliger Kinderstar und Regisseur, geboren 1966 in Taipeh. Er begann im Alter von 9 Jahren seine Karriere und wurde 1983 für seine Rolle in „The Story of Xiao Bi“ für den Goldenen Hahn als bester Nebendarsteller nominiert – ein Film, der als eines der Gründungs Werke des taiwanischen New Cinema gilt. Im selben Jahr trat er auch in Hou Hsiao-hsien's „The Sandwich Man“ auf. Später wechselte er zum Regisseur; sein Film „Gangster Keng“ aus dem Jahr 2010 spielte über NT$ 200 Millionen ein, und 2014 behandelte er mit „Military Paradise“ das Thema der Militärbordelle. Im November 2018 vergewaltigte er eine weibliche Crewmitarbeiterin des Films „Running Horse“, wurde 2019 angeklagt und trat nach einer rechtskräftigen Verurteilung zu vier Jahren Haft im Jahr 2021 das Gefängnis an. Nach seiner Entlassung auf Bewährung im Januar 2025 bleibt er eine Figur, bei der Talent und Kontroversen koexistieren, was dazu führt, dass seine Werke angesichts der Vorfälle neu bewertet werden."
 date: 2026-03-19
 category: 'People'
-tags: ['Niu Cheng-ze', 'Regisseur', 'Schauspieler', 'Monga', 'Kontroverse']
+tags:
+  ['Niu Cheng-ze', 'Regisseur', 'Schauspieler', 'Gangster Keng', 'Kontroverse']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/鈕承澤.md'
-sourceCommitSha: 'bf144af686'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:ed2e7615adf7bcad'
 sourceBodyHash: 'sha256:5f58e2f339079c25'
-translatedAt: '2026-12-13T05:11:43+08:00'
+translatedAt: '2026-12-16T09:26:52.227914+00:00'
 ---
 
 # Niu Cheng-ze: Ein Filmemacher zwischen Talent und Kontroversen

@@ -1,6 +1,6 @@
 ---
-title: 'Jam Hsiao (蕭敬騰)'
-description: 'Erlang in Folk-Song-Restaurants, durch „Super Star Avenue“ berühmt geworden, Gewinner des Golden Melody Award 2013.'
+title: 'Jam Hsiao'
+description: 'Ein aus Hualien stammender Sänger, der ab seinem 17. Lebensjahr in Folk-Restaurants auftrat. Er wurde 2007 durch die Gastauftritt-Sektion der Show „Super Star Avenue“ bekannt und wurde im darauffolgenden Jahr mit seinem Debütalbum für den Goldenen Preis als bester Newcomer nominiert. Im Jahr 2013 gewann er den Goldenen Preis in der Kategorie Bester Mandarin-Sänger mit dem Album „In the Name of Love“. Später wurde er mit seiner Band LION für die beste Band nominiert, gewann den Preis für den besten Newcomer beim Hong Kong Film Award für seine Hauptrolle in einem Film und hielt regelmäßig Konzerttourneen auf beiden Seiten der Taiwanstraße ab. Zwischen 2021 und 2024 äußerte er mehrfach Statements zur Identität im Verhältnis zu China, was Diskussionen auf beiden Seiten der Meerenge auslöste.'
 date: 2026-03-23
 category: 'People'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Popmusik',
     'Jazz',
     'Super Star Avenue',
-    'Golden Melody Awards',
-    'Rain God',
+    'Golden Preis',
+    'Regengott',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/蕭敬騰.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:355b524dbf4c0a8b'
 sourceBodyHash: 'sha256:ece7571131b43018'
-translatedAt: '2026-11-23T08:46:49+08:00'
+translatedAt: '2026-12-16T09:42:03.705319+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Jam Hsiao (蕭敬騰) wurde 1987 geboren. Er sang ab seinem 17. Lebensjahr in Folk-Song-Restaurants und erlangte 2007 durch die „Challenge“-Sektion der Show _Super Star Avenue_ große Bekanntheit. Im darauffolgenden Jahr unterzeichnete er einen Vertrag mit Warner Music und veröffentlichte sein Debütalbum. 2013 gewann er mit „In the Name of Love“ (以愛之名) den Golden Melody Award als bester männlicher Mandarin-Sänger. Später gründete er eine Band, spielte in Filmen mit, war Juror in Fernsehshows und tourte regelmäßig auf beiden Seiten der Taiwanstraße.
