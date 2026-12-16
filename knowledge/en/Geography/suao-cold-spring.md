@@ -1,6 +1,6 @@
 ---
 title: "Su'ao Cold Spring"
-description: 'With a constant temperature of approximately 22°C, its appeal lies not in the cold but in carbon dioxide bubbles, a century-old bathing culture, and marble-soda, which together reshape the daily memory of a port town.'
+description: "The cold spring beside Su'ao Train Station in Yilan has a year-round temperature of about 22°C. What makes it irreplaceable is not the low temperature, but the large amount of carbon dioxide in the water that causes continuous bubbling at the pool bottom, making soaking feel like a sugar-free soda bath. During the Japanese colonial period, it was already a daily part of life for residents for laundry and bathing. There was once 'Namune Soda' sealed with marble stoppers, and Su'ao yokan was also made with the cold spring water. In the 1980s and 1990s, it was redeveloped into Cold Spring Park and transformed into a tourist attraction. The discovery date has two versions: an official record from 1928 and a local memory from 1895 attributed to Takenaka Nobukage — this port town's water was daily life first, tourism later."
 date: 2026-08-25
 category: 'Geography'
 tags: ["Su'ao", 'Cold Spring', 'Geology', 'Yilan', 'Local Memory']
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/蘇澳冷泉.md'
-sourceCommitSha: '78d491c5d'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:eca62ab119321799'
 sourceBodyHash: 'sha256:6e4c77ec70105e99'
-translatedAt: '2026-09-11T02:28:44+08:00'
+translatedAt: '2026-12-16T18:17:48.920189+00:00'
 ---
 
 > **30-Second Overview:** Located in Su'ao Township, Yilan County, the Su'ao Cold Spring maintains a year-round temperature of approximately 22°C. The water contains abundant carbon dioxide, creating fine bubbles at the pool's bottom. It is both a geological phenomenon and a living facility for the port town: people once washed clothes, bathed, and made soda by the springs; today, the Cold Spring Park and Ali Shi Cold Spring continue this local memory. [↩︎](#references)

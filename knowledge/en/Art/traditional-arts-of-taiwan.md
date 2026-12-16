@@ -1,15 +1,15 @@
 ---
-title: 'Taiwanese Traditional Arts: A Miracle Counterattack from Local Theater to Cultural Empire'
-description: "Piexie's billion-dollar empire—how Taiwanese traditional arts transformed from local temple performances into global cultural soft power?"
+title: 'Traditional Arts of Taiwan'
+description: "Taiwan's traditional arts, which originated from small god-thanking performances on makeshift stages in front of temples, saw Huang Chun-hsiung's 'Yunzhou Grand Scholar Knight' achieve a 97% viewership rating in 1970. In 1985, Pili Multimedia built a distribution empire using videotapes, and by 2023 its revenue exceeded NT$6 billion. 'Thunderbolt Fantasy' even penetrated the Japanese anime market. Meanwhile, Ming Hwa Yuan's 'Sanxi' earned a 15-minute standing ovation at the Avignon Festival, while Chiayi's Koji pottery masters dwindled from nearly 200 in the 1980s to fewer than 30 in 2024, and over 60% of the 89 living national treasures are over seventy. The real danger is not commercialization but musealization—vitality is the essence of traditional arts."
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'Art',
     'Traditional Art',
-    'Papery Puppet Theater (Budai Xi)',
-    'Opera (Gezaixi)',
-    'Ceramic Sculpture (Jiaozi Tao)',
+    'Glove Puppetry',
+    'Taiwanese Opera',
+    'Koji Pottery',
     'Intangible Cultural Heritage',
     'Cultural Preservation',
   ]
@@ -23,10 +23,10 @@ imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡�
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣傳統藝術.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:8199dcc4edeb2fce'
 sourceBodyHash: 'sha256:de7228ea44ad062e'
-translatedAt: '2026-09-08T15:54:33+08:00'
+translatedAt: '2026-12-16T18:26:19.830996+00:00'
 ---
 
 # Taiwanese Traditional Arts: A Miracle Counterattack from Local Theater to Cultural Empire

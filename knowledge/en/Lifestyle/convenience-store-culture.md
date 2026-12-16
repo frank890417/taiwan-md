@@ -1,17 +1,17 @@
 ---
 title: "Taiwan's Convenience Store Culture"
-description: "A kingdom of convenience stores at the forefront of global density, where 7-Eleven and FamilyMart's localization innovations redefine modern lifestyles"
+description: 'With the second highest density of convenience stores in the world, there is an average of one store for every 1,659 people. By 2025, the total number of stores across Taiwan reached 14,236, with Taipei City recording the highest density at 6.27 stores per square kilometer in 2019. After the first 7-ELEVEN opened in 1980, it faced long-term losses and only began 24-hour operations in 1983. In 1988, FamilyMart arrived in Taiwan, creating a duopoly. Convenience stores have evolved from snack shops into all-in-one lifestyle centers offering bill payments, package pickups, and ticket sales; even items like rice balls and oden did not hit the shelves until 1997. The lights shining late at night represent more than just business—they embody the Taiwanese pursuit of ultimate convenience and serve as a microcosm of modern Taiwanese society.'
 date: 2026-03-19
 category: 'Lifestyle'
 tags:
   [
-    'lifestyle',
-    'convenience stores',
-    '7-Eleven',
+    'Lifestyle',
+    'Convenience Store',
+    '7-11',
     'FamilyMart',
-    'fresh food',
-    'convenience store culture',
-    'modern life',
+    'Fresh Food',
+    'Convenience Store Culture',
+    'Modern Life',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣便利商店文化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:33d2f6cba1a3b0f2'
 sourceBodyHash: 'sha256:9a55ab468883045f'
-translatedAt: '2026-10-03T03:14:53+08:00'
+translatedAt: '2026-12-16T18:56:59.408875+00:00'
 ---
 
 # Taiwan's Convenience Store Culture

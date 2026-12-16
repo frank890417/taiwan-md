@@ -1,16 +1,16 @@
 ---
-title: 'Evolution of Taiwanese Hokkien Songs: Identity Shift from "Uncle Songs" to Hipster Darlings'
-description: 'Tracing the evolution of Taiwanese Hokkien songs from the Nakashi, Hong Yi-feng, and Jody Chiang eras to new-generation bands like EggPlantEgg and Sorry Youth, exploring how Taiwanese music regained recognition among younger generations.'
+title: "The Evolution of Taiwanese Hokkien Songs: From 'Uncle Music' to Indie Darling Identity Flip"
+description: 'Taiwanese Hokkien pop music began with post-war Nakasi street performances; Hung Yi-feng brought street songs into the recording industry, and Wen Hsia left a legacy through her songwriting. In 1972, television stations were limited to one hour of Hokkien programming per day and only two Hokkien songs; in 1976, the ''Broadcasting and Television Act'' required dialects to be reduced year by year, yet temple fairs and street performances kept the genre alive. Jolin Chien became famous with "The Coast of Parting," and in 2005, she won her first Golden Melody Award for Hokkien Album with "Loving You." Today, bands like EggPlantEgg, Pa-Sia Boy, and Collage attract younger generations through rock, electronic music, and multilingual collage, transforming "Uncle Music" into a creative language of cultural identity.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
     'Taiwanese Hokkien songs',
-    'Nakashi',
-    'Hong Yi-feng',
-    'Jody Chiang',
+    'Nakasi',
+    'Hung Yi-feng',
+    'Jolin Chien',
     'EggPlantEgg',
-    'Sorry Youth',
+    'Pa-Sia Boy',
     'Collage',
     'Golden Melody Awards',
   ]
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣台語歌曲演進.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:d424949afdcc0ad2'
 sourceBodyHash: 'sha256:f3b6a62bd1b3e3fe'
-translatedAt: '2026-10-03T03:14:53+08:00'
+translatedAt: '2026-12-16T19:10:46.532480+00:00'
 ---
 
 # Evolution of Taiwanese Hokkien Songs: Identity Shift from "Uncle Songs" to Hipster Darlings

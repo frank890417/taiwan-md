@@ -1,16 +1,9 @@
 ---
-title: "Taiwan's Slash Generation — Survival and Choice in Multiple Jobs"
-description: "When a Master's Degree Only Buys Rent for a Taipei Studio, Being a Slash Worker Isn't a Choice — It's Survival Math"
+title: "Taiwan's Slash Generation — Survival and Choice in Holding Multiple Jobs"
+description: "Low-wage youth's survival arithmetic: food delivery and freelance gigs are not glamorous portfolio careers, but a buffer when full-time salaries fall short. In 2025, the median regular monthly salary for all employees was NT$38,319; the average monthly rent for a studio apartment in Taipei City was NT$14,400. A survey the same year showed 39% of salaried workers had a side job, rising to 57% for Gen Z, with the primary reason being to increase income. Delivery drivers grew from 45,000 in 2019 to 145,000 in 2022, yet have long lacked labor insurance, health insurance, and occupational injury protection. Slash work can temporarily plug the income-expenditure gap, but cannot keep pace with the scissors gap between housing prices and wages; individual effort should not be celebrated as the answer to structural problems."
 date: 2026-03-29
 category: 'Society'
-tags:
-  [
-    'slash generation',
-    'gig economy',
-    'wages',
-    'housing prices',
-    'youth employment',
-  ]
+tags: ['Slash', 'Gig Economy', 'Wages', 'Housing Prices', 'Youth Employment']
 subcategory: '世代與社會'
 author: 'p3nchan'
 featured: false
@@ -20,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣斜槓世代.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:627811afe042fd80'
 sourceBodyHash: 'sha256:1cd85dacd9f6f3a7'
-translatedAt: '2026-11-06T17:04:12+08:00'
+translatedAt: '2026-12-16T19:30:47.066665+00:00'
 ---
 
 > Taiwan's young adults aged 25–35 are living through an undeclared survival experiment. The median salary sits at NT$38,000, while a Taipei studio apartment starts at NT$14,000. One full-time job isn't enough, so they open delivery apps after work, take freelance gigs on weekends, edit videos late at night. This isn't a "slash trend" — it's a survival strategy forced by structural crisis.

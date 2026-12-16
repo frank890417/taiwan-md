@@ -1,16 +1,16 @@
 ---
-title: "Taiwan's Circular Economy and Resource Recycling"
-description: "Transitioning from a linear to a circular economy, exploring Taiwan's resource recycling, waste management, and sustainable development models"
+title: "Taiwan's Circular Economy and Resource Reutilization"
+description: "Driven by limited land and high population density, Taiwan has developed a circular system that has pushed general waste recycling rates from single digits in the 1990s to 58.55% in 2024 through extended producer responsibility and a four-in-one recycling system. The island's 28 incineration facilities process 6.81 million tons of waste annually, generating approximately 3.4 billion kWh of electricity. In 2023, the Environmental Protection Administration was upgraded to the Ministry of Environment with the establishment of the Resource Circulation Agency; the circular economy industry has an annual output value of approximately NT$168.8 billion and employs over 100,000 people. The core lesson from thirty years of experience is that institutional incentives are more effective than mere advocacy, and the next goal is to transform this accumulated expertise into a trillion-dollar exportable industry."
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
-    'Circular economy',
-    'resource recycling',
-    'waste management',
-    'sustainable development',
-    'environmental policy',
-    'resource reuse',
+    'Circular Economy',
+    'Resource Recycling',
+    'Waste Management',
+    'Sustainable Development',
+    'Environmental Policy',
+    'Resource Reutilization',
   ]
 subcategory: '能源與永續'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣循環經濟與資源再利用.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:b945d3a9f265b5de'
 sourceBodyHash: 'sha256:9cb708cf066e8c05'
-translatedAt: '2026-09-23T22:11:44+08:00'
+translatedAt: '2026-12-16T18:48:05.823990+00:00'
 ---
 
 # Taiwan's Circular Economy and Resource Recycling

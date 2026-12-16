@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan''s Election Campaign Culture and Stage Truck Aesthetics: A Sociological Observation from "Dong Suan" to Democratic Carnival'
-description: "During every election, Taiwan's streets transform into a massive democratic theater. From the Transformers-like aesthetics of stage trucks and the smoky aroma of democratic sausages to the legal boundary of the NT$30 lunchbox, this unique election campaign culture is not only a tool for political mobilization but also a profound reflection of the vitality of Taiwan's common people and social transformation."
+title: "Taiwanese Election Campaign Culture and Stage Truck Aesthetics: A Sociological Observation from 'Dong-Suan' to Democratic Carnivals"
+description: 'A democratic carnival on the streets, where hydraulic stage trucks evolved from temple fairs and wedding/funeral celebrations; Shen Chao-liang documents this grassroots aesthetic in his work "STAGE." In the 1980s, charcoal-grilled sausages that moved with protest crowds became known as "Democratic Sausages," while the fried rice noodle and meatball soup stalls used to treat villagers in central and southern Taiwan have been fragrant for over 30 years. The term "Dong-Suan" is a Hokkien homophone for "elected" used as a collective slogan. Furthermore, the 2001 Ministry of Justice interpretation regarding promotional items under NT$30 is not an absolute boundary for vote-buying. While internet memes are flourishing, the theatrical effect of physical campaign rallies remains irreplaceable.'
 date: 2026-08-20
 category: 'Politics'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Society',
     'Politics',
     'Culture',
-    'Election',
-    'Stage Truck',
+    'Elections',
+    'Stage Trucks',
     'Democratic Snacks',
   ]
 subcategory: '民主與政治'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-19
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Politics/選舉造勢.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:45c314ceb6ecba1a'
 sourceBodyHash: 'sha256:b2c8d53ba9aeeef9'
-translatedAt: '2026-11-20T15:45:03+08:00'
+translatedAt: '2026-12-16T18:08:09.192846+00:00'
 ---
 
 Every election eve, Taiwan's streets undergo a remarkable transformation. Deafening loudspeakers, multicolored campaign flags, and those "stage trucks" (Stage Truck) that can metamorphose from ordinary freight trucks into neon-flashing stages in mere minutes — together they construct Taiwan's globally unique "election campaign culture"[^1]. This is not merely a political contest for votes, but a "democratic carnival" fusing grassroots aesthetics, social psychology, and legal norms.
