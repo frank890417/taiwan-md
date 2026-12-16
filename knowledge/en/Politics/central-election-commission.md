@@ -1,209 +1,216 @@
 ---
-title: 'The CEC System: A Counterintuitive Design of Dual Executive-Legislative Checks'
-description: "The Central Election Commission's members are nominated by the Premier and confirmed by the Legislative Yuan. When the ruling party holds a minority in the legislature, nominations may be difficult to pass. This design, which forces the two political branches to check each other, is the last structural safeguard of electoral fairness in Taiwan — not a bug."
+title: 'Central Election Commission System: The Counter-Intuitive Design of Executive-Legislative Checks and Balances'
+description: "Taiwan's independent electoral body, established in 1980 with its current framework codified by the 2009 Central Election Commission Organization Act. Comprising 9 to 11 members nominated by the Premier, consented to by the Legislative Yuan, and appointed by the President, members serve single four-year terms and cannot be reappointed; no single party may hold more than one-third of seats."
 date: 2026-05-27
-author: 'Taiwan.md'
 category: 'Politics'
+tags:
+  [
+    'Central Election Commission',
+    'CEC',
+    'electoral system',
+    'independent agency',
+    '2026 elections',
+  ]
 subcategory: '選舉制度'
-tags: ['中選會', '中央選舉委員會', '選舉制度', '獨立機關', '2026選舉']
-readingTime: 12
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Politics/中選會制度.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Politics/中選會制度.md'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7e5f1972948a38bd'
 sourceBodyHash: 'sha256:a1bf64af5a7a6426'
-translatedAt: 2026-05-28T05:08:33+08:00
+translatedAt: '2026-12-17T00:05:04+08:00'
 ---
 
-Taiwan's elections nearly couldn't be held after the CEC went three months with vacant seats.
+With three vacancies among Central Election Commission (CEC) members, Taiwan's elections nearly ground to a halt.
 
-After the 2024 general election, Taiwan entered a period in which the ruling party held a minority in the legislature. The Legislative Yuan was unable to complete the confirmation process for new Central Election Commission members. Under law, the Premier nominates and the Legislative Yuan exercises its confirmation power — a cycle of nomination → rejection → renomination dragged on for months, and outside observers began to worry: if even the agency responsible for running elections can't be staffed, what happens to the 2026九合一選舉是什麼 (zh: 九合一選舉是什麼)?
+Following the 2024 general election, Taiwan entered a period of "split government" (where the opposition holds the majority in the legislature), and the Legislative Yuan has been slow to complete the consent process for new CEC members. As the Premier nominates according to law and the Legislative Yuan exercises its right of consent, the political tug-of-war—nomination $\rightarrow$ rejection $\rightarrow$ re-nomination—has lasted for months. Observers have begun to worry: if the very institution responsible for conducting elections cannot be formed, what will happen to the 2026 local elections (2026 九合一選舉)?
 
-Paradoxically, this impasse was not a system failure — it was the system operating exactly as it was designed.
+Paradoxically, this deadlock is not a failure of the system; rather, the system is operating exactly as it was designed.
 
-CEC members are nominated by the Premier and confirmed by the Legislative Yuan. This design, from the CEC's initial formation in 1980 through the formal passage of the _Central Election Commission Organization Act_ in 2009[^1], has been repeatedly criticized by scholars as "prone to gridlock" and "likely to delay elections" — yet it has never been replaced with a more "efficient" version.
+The method of selecting CEC members—nominated by the Premier and consented to by the Legislative Yuan—has been repeatedly criticized by academics since the CEC's inception in 1980 and the formal enactment of the _Central Election Commission Organization Act_ in 2009[^1] for being "prone to gridlock" and "likely to delay elections." Yet, it has never been changed to a more "efficient" version.
 
-Because it is the last structural safeguard of democratic quality. The entire framework of electoral fairness rests on a counterintuitive design in which dual executive-legislative checks prevent any single party from controlling the process alone — better to stall than to let any one political branch monopolize the institution that runs elections.
+This is because it serves as the final structural insurance for democratic quality. The entire fairness of an election is built upon this counter-intuitive design: a dual check by the executive and legislative branches to ensure no single party can unilaterally control the institution. It would rather face a stalemate than allow any single political branch to monopolize the body that conducts elections.
 
-## Legal Basis and Institutional Framework
+## Legal Basis and Institutional Framework of the CEC
 
-The Central Election Commission is an **independent agency** under the Executive Yuan[^2]. An independent agency means that although it sits within the Executive Yuan's organizational structure, it exercises its authority free from the Premier's direction and oversight — placing it in the same category as the National Communications Commission (NCC), the Fair Trade Commission, and the Taiwan Transportation Safety Board.
+The Central Election Commission is an **independent agency**[^2] under the Executive Yuan. Being an "independent agency" means that while it exists within the organizational system of the Executive Yuan, it does not exercise its powers under the command or supervision of the Premier—placing it in the same category as the National Communications Commission (NCC), the Fair Trade Commission, and the Aviation Safety Investigation Commission.
 
-The _Central Election Commission Organization Act_ was enacted in 2009[^3], consolidating CEC regulations that had previously been scattered across various executive orders into a single statute. The law stipulates:
+The _Central Election Commission Organization Act_ was enacted in 2009[^3], consolidating previous CEC regulations that were scattered across various executive orders into a formal law. The law stipulates:
 
-- **Number of members**: 9 to 11, including one chairperson and one vice chairperson
-- **Term**: 4 years, with **no possibility of reappointment after the term expires**
-- **Selection process**: Nominated by the Premier, appointed after Legislative Yuan confirmation
-- **Party proportion clause**: Members belonging to the same political party **may not exceed one-third of the total membership**
+- **Number of Members**: 9 to 11 members, including one Chairperson and one Vice Chairperson.
+- **Term of Office**: 4 years; members **cannot serve consecutive terms**.
+- **Selection Process**: Nominated by the Premier, appointed after consent from the Legislative Yuan.
+- **Party Proportion Clause**: Members belonging to the same political party **may not exceed one-third of the total number of members**.
 
-The "no reappointment" provision is worth noting. Most independent agency members are designed to serve "one renewable term" (e.g., NCC commissioners), but the CEC requires members to leave once their term ends. The reason is to prevent commissioners from currying favor with the ruling party in their final years in office in hopes of reappointment — Taiwan chose to accept the cost of "institutional experience loss" in order to eliminate this structural incentive.
+The "no consecutive terms" rule is particularly noteworthy. While most independent agency members are allowed to be reappointed once (such as NCC members), CEC members must step down after their term ends. The reason is to prevent members from catering to the ruling party late in their term to secure reappointment—the system chooses to pay the price of "loss of institutional experience" rather than allow the variable of "structural incentives" to exist.
 
-## The Member Selection Process: Mutual Checks Between Two Political Branches
+## Member Selection Process: Mutual Checks Between Two Political Branches
 
-The member selection process looks straightforward on paper:
+The selection process appears simple:
 
-1. The Premier nominates 9–11 candidates
-2. The Legislative Yuan exercises confirmation power (requiring a majority vote)
-3. Those confirmed are appointed by the President
-4. The four-year term begins
+1. The Premier nominates 9–11 candidates.
+2. The Legislative Yuan exercises its right of consent (requiring a majority).
+3. Those who pass consent are appointed by the President.
+4. The four-year term begins.
 
-In practice, the political tension embedded in this process is far denser than the text suggests.
+In practice, the political tension in this process is far more intense than the text suggests.
 
-**When the ruling party holds a large majority** (controlling both the Executive Yuan and the Legislative Yuan): Nominations pass easily, but the ruling party faces public scrutiny over whether it has nominated too many members of its own party — at this point, the "no more than one-third from the same party" clause becomes the key constraint. During the 2008 Ma Ying-jeou administration and the 2016 Tsai Ing-wen administration, both saw nomination lists challenged for "insufficient cross-party representation"[^4].
+**During periods of unified government** (when the ruling party controls both the Executive Yuan and the Legislative Yuan): Nominations pass easily, but the ruling party faces scrutiny over whether they are nominating too many members from their own party. At this time, the "no more than 1/3 from one party" rule becomes a critical constraint. Historically, during the Ma Ying-jeou administration in 2008 and the Tsai Ing-wen administration in 2016, nomination lists faced controversies regarding "insufficient cross-party representation"[^4].
 
-**When the ruling party holds a minority** (the Executive Yuan and the Legislative Yuan controlled by different parties): Nomination gridlock becomes the norm. The Premier nominates people the Legislative Yuan won't confirm; the Legislative Yuan wants people the Premier won't nominate. Cycles of nomination / rejection / renomination can stretch for months. The post-2024 period, in which the Legislative Yuan delayed confirming new CEC members, is a textbook case.
+**During periods of split government** (when the Executive Yuan and Legislative Yuan are led by different parties): Nomination deadlocks become the norm. The Premier nominates someone the legislature refuses, or the legislature wants someone the Premier will not nominate; the cycle of nomination / rejection / re-nomination can last months. Taiwan's post-2024 political landscape is a classic example of this.
 
-Outside observers are quick to frame CEC gridlock under a minority-ruling-party scenario as "Party A is boycotting, Party B is ramming through" — but from an institutional design perspective, the gridlock itself is part of the design. If the Premier alone could decide CEC membership and the Legislative Yuan could only rubber-stamp, the CEC would become a tool of the ruling party. Conversely, if the legislative majority could decide unilaterally, the CEC would become a tool of the parliamentary majority. Forcing the two branches to compromise on a list is the core of this design.
+It is easy for outsiders to describe a CEC deadlock under split government as "one party boycotting" or "another party forcing it through"—but from an institutional design perspective, the deadlock itself is part of the design. If the Premier could decide the CEC members alone and the legislature merely rubber-stamped them, the CEC would become a tool of the ruling party; conversely, if the legislative majority could decide unilaterally, it would become a tool of the parliamentary majority. Requiring both political branches to compromise on a list is the core of this design.
 
-The cost is "potential gridlock" — and Taiwan has chosen to bear that cost.
+The cost is "potential gridlock"—and Taiwan has chosen to bear that cost.
 
-## From 1980 to 2009: Three Decades of Institutional Evolution
+## From 1980 to 2009: Thirty Years of Institutional Evolution
 
-The CEC did not spring fully formed from stone in 1980. Its predecessor can be traced back to the "election committee" structure of the martial law era.
+The CEC did not appear out of thin air in 1980; its predecessors can be traced back to the "Election Committee" structures during the martial law era.
 
-**Before 1980**: Local elections (county magistrates, county councilors) were administered by local governments; national-level elections (supplementary Legislative Yuan and National Assembly seats) were overseen by the Ministry of the Interior. The entire election administration system was deeply intertwined with the party-state apparatus — the people running elections were people within the ruling party system, and there was no concept of "neutrality" because "neutrality" was defined by the party-state community.
+**Before 1980**: Local elections (mayors, county magistrates, and local councilors) were managed by local governments, while central-level elections (supplementary legislative seats, National Assembly) were overseen by the Ministry of the Interior. The entire electoral system was deeply intertwined with the party-state system—the people running the elections were part of the ruling party's apparatus. There was no issue of "neutrality" because "neutrality" was defined by the party-state community at that time.
 
-**1980**: The Central Election Commission was formally established, but it remained under the Ministry of the Interior, and most of its members were appointed through the ruling party system. This version of the CEC functioned more as an "election administration coordination body" than as an "independent election authority" in the modern sense.
+**1980**: The Central Election Commission was formally established, but it remained under the Ministry of the Interior, and most members were appointed from within the ruling party's system. This version of the CEC functioned more as an "electoral administration coordination body" rather than an "independent electoral agency" in the modern sense.
 
-**The 1990s**: A cascade of democratization milestones — the lifting of martial law (1987), constitutional reform (1991–2000), and the first direct presidential election (1996) — forced gradual adjustments to the CEC's structure[^5]. Starting in the 1990s, the member selection process began incorporating "cross-party" requirements, though it still lacked a clear statutory foundation.
+**The 1990s**: A series of democratization processes—including the lifting of martial law (1987), constitutional amendments (1991–2000), and the first direct presidential election (1996)—forced the gradual adjustment of the CEC's structure[^5]. Starting in the 1990s, cross-party requirements began to be introduced into the selection process, though they still lacked a clear legal foundation.
 
-**2009**: The _Central Election Commission Organization Act_ was enacted[^6]. The CEC was elevated from an "executive-order-level coordination body" to a "statutorily established independent agency" — members now require Legislative Yuan confirmation, a "no more than one-third from the same party" clause was added, and reappointment after a full term was prohibited. This is the CEC as we know it today.
+**2009**: The _Central Election Commission Organization Act_ was enacted[^6]. The CEC was elevated from a "coordination body at the executive order level" to an "independent agency established by law," with members requiring legislative consent, a "no more than 1/3 per party" clause, and a ban on consecutive terms. This is the CEC we recognize today.
 
-This evolution from party-state co-governance to dual checks took nearly three decades.
+This evolution from party-state co-governance to dual checks took nearly thirty years.
 
 ## What the CEC Does: 99% Technical, 1% Political
 
-The vast majority of the CEC's actual work is **technical** and **legal**, with only a tiny fraction involving political judgment. If you haven't heard what the CEC is busy with outside of election night, it's because its work isn't supposed to frequently make the news.
+The vast majority of the CEC's actual work is **technical** and **legal**; only a tiny fraction involves political judgment. If you haven't heard what the CEC has been doing outside of election night, it is because its work is not supposed to appear frequently in the news.
 
-Its primary functions include[^7]:
+Main powers include[^7]:
 
-- **Announcing election dates**: In accordance with the _Civil Servants Election and Recall Act_, the CEC issues election announcements a set number of days before each election
-- **Vetting candidate qualifications**: Reviewing whether registered candidates meet legal requirements (age, residency, education, whether their political rights have been stripped, etc.)
-- **Producing election bulletins** (選舉公報): Compiling candidate information and policy platforms, printing and mailing them to every household
-- **Polling station allocation**: Coordinating with local government civil affairs departments on polling station locations and ballot distribution
-- **Vote tabulation and winner announcements**: Compiling nationwide vote counts on election night and announcing the winners
-- **Referendum proposal review**: Following amendments to the _Referendum Act_ (2017, 2019, 2022), responsible for reviewing petition thresholds and setting referendum dates
-- **Recall case review**: Procedural review of recall proposals, petition stages, and voting dates
+- **Announcing Election Dates**: In accordance with the _Public Officials Election and Recall Act_, the CEC issues election notices a certain number of days before an election.
+- **Verifying Candidate Qualifications**: Reviewing whether registered candidates meet legal requirements (age, residency, education, absence of disenfranchisement, etc.).
+- **Producing Election Bulletins**: Compiling candidate information and platforms to be printed and mailed to every household.
+- **Polling Station Allocation**: Coordinating with local civil affairs bureaus regarding polling station locations and ballot distribution.
+- **Vote Counting and Announcement of Winners**: Consolidating national votes on election night and announcing the winning candidates.
+- **Referendum Proposal Review**: Following amendments to the _Referendum Act_ (2017, 2019, 2022), reviewing thresholds for proposal signatures and referendum dates.
+- **Recall Proposal Review**: Reviewing procedures for recall proposals, signatures, and voting days.
 
-Behind each of these tasks lies a thick layer of regulations and technical specifications, but none involve value judgments about "who would be better to win." To give a concrete example: the font size, line spacing, candidate photo dimensions, and character limits for policy platforms in an election bulletin are all specified in writing — the CEC's job is to enforce these rules so every candidate gets the same amount of space, not to judge whose platform is "better." Similarly, the distance between polling stations, the cap on ballots per station (typically 3,000), and the vote-counting process (callers, recorders, and monitors staffing each station) all have SOPs — the CEC's job is to make those SOPs work correctly across 17,000+ polling stations simultaneously, which is itself a massive coordination challenge.
+Every one of these tasks is backed by thick layers of regulations and technical standards, none of which involve value judgments on "who is better to win." For example: the font size, line spacing, candidate photo dimensions, and word limits for platforms in an election bulletin are all explicitly regulated. The CEC's job is to ensure these rules are applied so every candidate receives identical layout treatment, not to judge whose platform is "better." Similarly, polling station distances, ballot caps (usually 3,000 per station), and counting procedures (staffing for counters, recorders, and observers) all follow SOPs. The CEC's task is to ensure these SOPs function correctly across 17,000+ polling stations simultaneously—a massive coordination challenge in itself.
 
-## The CEC's Division of Labor With Other Agencies
+## Division of Labor with Other Agencies
 
-The CEC does not run elections alone. The entire election system is a cross-agency collaborative network[^8]:
+The CEC does not run elections alone. The entire electoral system is a cross-departmental collaborative network[^8]:
 
-- **Ministry of the Interior, Department of Household Registration**: Voter rolls (who can vote and where)
-- **Ministry of the Interior, National Police Agency**: Polling station security (election-day police deployment, election dispute prevention)
-- **Ministry of the Interior, Investigation Bureau**: Election fraud (vote-buying investigations, evidence for election litigation)
-- **Control Yuan**: Political donations (_Political Donations Act_ reporting and auditing)
-- **Local government civil affairs departments**: Polling station operations (station chiefs, administrators, and monitors at each location)
+- **Ministry of the Interior, Household Registration Administration**: Voter rolls (who can vote and where).
+- **National Police Agency**: Polling station security (police deployment on election day, handling disputes).
+- **Investigation Bureau, Ministry of Justice**: Electoral fraud (investigating bribery, evidence for election litigation).
+- **Control Yuan**: Political donations (reporting and auditing under the _Political Donations Act_).
+- **Local Civil Affairs Bureaus**: Polling station execution (station directors, managers, and observers).
 
-Within this network, the CEC plays the role of "rule-maker and referee": setting rules, vetting qualifications, and announcing results — but not directly administering elections. The people actually working at polling stations are civil servants and public school staff seconded by local civil affairs departments.
+The CEC plays the role of "rule-maker and referee" in this network: setting rules, verifying qualifications, and announcing results, but not directly executing the field operations. The people actually working at the polling stations are civil servants seconded from local civil affairs bureaus.
 
 ## Structural Controversies: Recurring Every Four Years
 
-The CEC's institutional design has several structural controversies that have recurred since its establishment:
+Several structural controversies regarding the CEC's design have recurred since its inception:
 
-**1. Is the party proportion clause (same party ≤ 1/3) effective?**
+**1. Is the Party Proportion Clause (Same party $\le$ 1/3) effective?**
 
-Although commissioners cannot exceed one-third from the same party, the political leanings of "independent" (no-party-affiliation) commissioners are difficult to quantify. Critics argue the clause is only cosmetic balance — the Premier can nominate candidates who are "formally independent but substantively aligned." Supporters counter that at least the law draws a line, which is better than no line at all.
+While members cannot exceed one-third from a single party, the political leanings of "independent" members are difficult to quantify. Critics argue this clause is merely a superficial balance—the Premier can nominate candidates who are "formally independent but substantively partisan." Supporters argue that at least a legal line has been drawn, which is better than no line at all.
 
-**2. Nomination gridlock under minority-ruling-party conditions**
+**2. Nomination Deadlocks under Split Government**
 
-The 2008 Ma Ying-jeou administration leaned toward pan-Blue dominance, the 2016 Tsai Ing-wen administration leaned toward pan-Green dominance, and the post-2024 period has seen nomination gridlock under a minority ruling party — this pattern is not an accident of any single term but evidence that the system itself is sensitive to political structure.
+The pattern of the Ma Ying-jeou administration leaning toward the Blue camp in 2008, the Tsai Ing-wen administration leaning toward the Green camp in 2016, and the current deadlock following the 2024 election is not a coincidence of a single term; it is evidence of the system's sensitivity to political structures.
 
-When gridlock occurs and vacancies exceed a certain proportion, the CEC can continue operating with its remaining members (the _Organization Act_ has a fallback minimum membership provision), but the legitimacy of its decisions will be questioned. In an extreme scenario, if gridlock persists until the date when an election announcement should be issued, it could theoretically affect the election calendar. Taiwan has not yet reached this extreme, but this tail risk has always existed.
+When a deadlock occurs and vacancies exceed a certain proportion, the CEC can continue to operate with the remaining members (the _Organization Act_ has a fallback provision for minimum membership), but the legitimacy of its resolutions may be questioned. In an extreme scenario, if a deadlock drags on until the deadline for announcing an election, it could theoretically affect the election timeline. Taiwan has not yet reached this extreme, but the tail risk remains.
 
 **3. Where is the boundary of the CEC's "proactivity"?**
 
-When election disputes arise (e.g., disinformation, AI deepfakes, foreign interference), should the CEC "proactively intervene" or "passively refer to the relevant agencies"? Current practice leans toward the latter — when the CEC identifies a problem, it refers it to prosecutors, the NCC, the Ministry of Justice, etc., rather than acting as a "truth arbiter" itself. This conservative approach reduces the risk of the CEC being politicized, but it also means response times to new forms of election interference may be slower than the public expects[^9].
+When electoral disputes arise (such as misinformation, AI deepfakes, or foreign interference), should the CEC "intervene proactively" or "passively refer to relevant agencies"? Current practice leans toward the latter—the CEC identifies problems and refers them to the prosecution, NCC, or Ministry of Justice, rather than acting as a "truth referee" itself. This conservative approach reduces the risk of the CEC being politicized, but it also means its response speed to new types of electoral interference may be slower than the public expects[^9].
 
-**4. No reappointment after a full term: the cost of institutional experience**
+**4. No Consecutive Terms: The Cost of Institutional Experience**
 
-"No reappointment after a full term" ensures that structural incentives are severed, but it comes at the cost of institutional experience loss. A CEC commissioner spends four years learning the ins and outs of referendum petition threshold calculations, cross-party candidate dispute resolution, and election-night vote tabulation workflows — then must leave at term's end — and the next cohort of incoming commissioners has to learn everything from scratch. This trade-off has long been debated in academia: would "one renewable term, but reappointment requires a cross-party majority vote" be a better alternative? No consensus has yet formed.
+The ban on consecutive terms ensures that structural incentives are severed, but it comes at the cost of losing institutional experience. A CEC member might spend four years mastering the nuances of referendum signature thresholds, cross-party candidate disputes, and election night counting procedures, only to be forced to leave—requiring the next batch of members to start learning from scratch. This trade-off is a subject of academic debate: would it be better to allow one reappointment contingent on majority consent from cross-party members? No consensus has yet been reached.
 
-## International Comparison: Taiwan's CEC in the Asian Context
+## International Comparison: Taiwan's CEC in Asia
 
-Viewing Taiwan's CEC in an international context reveals that its design is relatively sophisticated by Asian standards.
+Looking at the CEC within an international context, its design appears relatively sophisticated for Asia.
 
-**US FEC (Federal Election Commission)**: 6 commissioners, legally allocated 3 to each of the two major parties, nominated by the President and confirmed by the Senate. The problem is that the "3 each" design means major decisions require 4 votes → the commission frequently deadlocks 3-3, and has been criticized as "designed to be paralyzed"[^10]. Over the past decade-plus, the FEC has on multiple occasions been unable to rule on major election funding cases due to vacancies and unresolved gridlock — this is the consequence of a "symmetrical checks" design taken to its extreme. Taiwan's CEC chose the "executive nomination + legislative confirmation" asymmetric path precisely to avoid this kind of symmetrical paralysis.
+**U.S. FEC (Federal Election Commission)**: 6 members, with 3 from each major party by law, nominated by the President and consented to by the Senate. The problem is that the "3-3" design means major decisions require 4 votes $\rightarrow$ frequently resulting in 3-3 deadlocks, leading to criticism that it is "designed to be paralyzed"[^10]. Over the past decade, the FEC has often been unable to rule on major campaign finance cases due to vacancies or unresolved deadlocks—this is the extreme consequence of a "symmetric check" design. Taiwan's CEC chose an asymmetric path of "Executive Nomination + Legislative Consent" specifically to avoid this kind of symmetric deadlock.
 
-**Japan**: **No central election commission**. National elections are coordinated by the "Election Division" under the Ministry of Internal Affairs and Communications, while actual election administration is handled by prefectural election management committees (都道府県選挙管理委員会)[^11]. Japan's election committee members are elected by prefectural assemblies, making the system more decentralized than Taiwan's. The advantage is decentralization and reduced risk of a single agency being politicized; the disadvantage is difficulty in cross-prefecture coordination and low uniformity in national election standards, requiring the Ministry of Internal Affairs and Communications to do extensive horizontal coordination work during every national election.
+**Japan**: **Does not have a central election commission**. National elections are coordinated by the "Election Department" under the Ministry of Internal Affairs and Communications, while actual administration is handled by Prefectural Election Management Committees[^11]. Japanese members are elected by prefectural assemblies, making the system more decentralized than Taiwan's. The advantage is decentralization and lower risk of a single agency being politicized; the disadvantage is difficulty in cross-prefectural coordination and low uniformity in national election standards, requiring the Ministry to perform massive horizontal coordination during national elections.
 
-**South Korea**: The National Election Commission (중앙선거관리위원회) has 9 commissioners, with **the President, the Chief Justice of the Supreme Court, and the National Assembly each nominating 3**[^12]. This "one-third from each branch of government" design is more sophisticated in its checks and balances — executive, legislative, and judicial sources ensure that no single political branch can dominate alone. In practice, however, nominations from the judicial branch are also frequently questioned as to whether they are "truly politically neutral," since the Chief Justice is nominated by the President and confirmed by the legislature, making the judicial source indirectly subject to political influence.
+**South Korea**: The National Election Commission has 9 members, with **3 nominated by the President, 3 by the Chief Justice of the Supreme Court, and 3 by the National Assembly**[^12]. This "one-third from three powers" design is more sophisticated in its checks and balances—ensuring no single branch can dominate. However, in practice, the Supreme Court's nominations are often questioned regarding their true political neutrality, as the Chief Justice is himself nominated by the President and consented to by the Assembly, making him indirectly subject to political influence.
 
-**India**: The Election Commission of India is extremely independent, with autonomous budgeting and personnel authority to the point that "even the President cannot interfere with its day-to-day operations"[^13]. The Indian Election Commission gradually expanded its powers after the 1990s, even gaining the authority to order the suspension of cabinet ministers and the reassignment of civil servants during election periods, making it one of the most powerful election bodies in the world. The advantage is blocking political interference; the disadvantage is that excessive independence brings controversy over "the commission itself becoming too powerful and lacking accountability" — can you check a body that checks everyone?
+**India**: The Election Commission of India possesses extremely high independence, with autonomous budgets and personnel management so independent that "even the President cannot manage daily operations"[^13]. Since the 1990s, its powers have expanded; it can even order the suspension of departmental heads or move civil servants during elections, making it one of the most powerful electoral bodies in the world. The advantage is blocking political interference; the disadvantage is that extreme independence brings controversies regarding "excessive power and lack of accountability"—can you check an institution that can check everyone else?
 
-Taiwan's CEC — "executive nomination + legislative confirmation + party proportion clause + no reappointment" — represents a middle path between the US FEC's tendency toward gridlock and India's excessive independence. It is not perfect, but within Asian democratic systems, it is a design that has been repeatedly weighed — maintaining relative independence while leaving final personnel authority to be jointly determined by two democratically legitimate political branches.
+Taiwan's CEC—with its "Executive Nomination + Legislative Consent + Party Proportion Clause + No Consecutive Terms"—is a middle path between the deadlock-prone U.S. FEC and the overly independent Indian model. It is not perfect, but it is a design that has been repeatedly weighed within Asian democratic systems—maintaining relative independence while leaving final personnel authority to be decided jointly by two political branches with democratic legitimacy.
 
-## The 2026 Election: The CEC's Work Timeline
+## 2026 Elections: CEC Work Timeline
 
-The 2026九合一選舉是什麼 (zh: 九合一選舉是什麼) voting day is November 28, 2026. The CEC's work timeline is roughly as follows[^14]:
+The voting day for the 2026 local elections is November 28. The CEC's work timeline is roughly as follows[^14]:
 
-- **2026/08/20**: Election announcement issued
-- **2026/08/29–09/04**: Candidate registration period (with minor variations by office type)
-- **Before 2026/10/16**: Candidate list finalized
-- **2026/10/23**: Candidate ballot number lottery
-- **Early 2026/11**: Election bulletin printing and mailing
-- **2026/11/28**: Election day
-- **2026/11/28 evening**: Vote tabulation and winner announcements
-- **From 2026/12**: Election litigation accepted (the CEC does not adjudicate but handles administrative procedures)
+- **2026/08/20**: Issue election notice
+- **2026/08/29–09/04**: Candidate registration period (details vary by office type)
+- **Before 2026/10/16**: Finalize candidate list
+- **2026/10/23**: Drawing of candidate numbers
+- **Early 2026/11**: Printing and mailing of election bulletins
+- **2026/11/28**: Election Day
+- **Night of 2026/11/28**: Vote counting and announcement of winners
+- **From 2026/12**: Handling of election litigation (the CEC does not preside over trials but handles the administrative procedures)
 
-This timeline looks almost boringly routine — and that is precisely where the CEC's value lies. When an election schedule can be laid out months in advance, precise to the day; when every candidate knows what will happen next; when every voter receives the same bulletin and walks into a polling station built to the same specifications — the legitimacy of the election is upheld by what lies behind that boredom.
+This timeline looks boringly regular—and that is exactly where the CEC's value lies. When an election schedule can be set months in advance, precise to the day; when every candidate knows what comes next; and when every voter receives the same bulletin and enters a polling station of the same standard, the legitimacy of the election is upheld by this very "boringness."
 
-## The CEC in the Age of AI Deepfakes and Disinformation
+## The CEC in the Age of AI Deepfakes and Misinformation
 
-During the 2024 general election, AI-generated candidate deepfake videos became an election issue for the first time[^15]. The CEC's current response strategy remains primarily "referral to relevant agencies": deepfake content is reported to the NCC and prosecutors, foreign interference is reported to the Ministry of Justice Investigation Bureau, and the CEC itself does not conduct fact-checking or content removal.
+During the 2024 general election, AI-generated deepfake videos of candidates became an electoral issue for the first time[^15]. The CEC's response strategy currently remains focused on "referring to relevant agencies": reporting deepfakes to the NCC or prosecution, and reporting foreign interference to the Investigation Bureau, rather than performing direct fact-checking or content removal itself.
 
-This conservative approach has its institutional logic — once the CEC steps in to make judgments about "what is disinformation," it will be drawn into political attacks accusing it of "suppressing one party's speech on behalf of another." But the cost is slower response times and shifting the burden of judgment to other agencies.
+This conservative approach has its institutional logic—if the CEC enters the fray of deciding "what constitutes misinformation," it will be caught in political attacks claiming the "CEC is suppressing one party's speech on behalf of another." However, the cost is a slower response time and shifting the burden of judgment to other agencies.
 
-Finding a new balance between "maintaining neutrality" and "responding in real time to new forms of election interference" is the CEC's greatest institutional challenge in the coming years.
+Finding a new balance between "maintaining neutrality" and "responding immediately to new forms of electoral interference" will be the CEC's greatest institutional challenge in the coming years.
 
-## Conclusion: Better to Stall Than to Be Monopolized
+## Conclusion: Better to Stalemate Than Be Monopolized
 
-If you remember only one thing: the CEC's institutional design was never about "running elections as efficiently as possible" — it was about making it as difficult as possible for any single political force to monopolize the running of elections.
+If you remember only one thing: the CEC's institutional design was never intended to "conduct elections as efficiently as possible," but rather to "conduct elections in a way that is least likely to be monopolized by any single political force."
 
-Premier nominates, Legislative Yuan confirms, no more than one-third from the same party, no reappointment after a full term — these four provisions check each other, forcing any political force that wants to manipulate the CEC to pass through both the executive and legislative lines of defense simultaneously. This design has been controversial since the CEC's initial formation in 1980, yet it has never been changed.
+Executive nomination, legislative consent, no more than one-third per party, and no consecutive terms—these four clauses check each other, forcing any political power attempting to manipulate the CEC to pass through both executive and legislative lines of defense. This design has been controversial since its inception in 1980, yet it has never been changed.
 
-Because it is the last structural safeguard of democratic quality. In the post-2024 scenario of a minority ruling party and nomination gridlock, the cost of this safeguard is clearly visible: yes, there will be gridlock; yes, there will be political tug-of-war; yes, it is not efficient. But compared to letting the institution that runs elections be controlled by any single party, that cost is worth paying.
+Because it is the final structural insurance for democratic quality. In the context of the 2024 split government and nomination deadlock, the cost of this insurance is clearly visible: yes, there will be gridlock; yes, there will be political tug-of-war; yes, efficiency will be low. But compared to allowing the institution that conducts elections to be controlled by any single party, this cost is worth it.
 
-Electoral fairness is not an empty phrase — it is upheld by these counterintuitive, mutually checking, would-rather-stall institutional designs.
-
----
-
-[Politics Hub](/politics) · 2026 九合一選舉 (zh: 2026 九合一選舉) · 政治獻金透明度 (zh: 政治獻金透明度) · 九合一選舉是什麼 (zh: 九合一選舉是什麼) · 選舉公報 (zh: 選舉公報) · [Democratization](/en/history/taiwan-democratization-history/)
+Electoral fairness is not just an empty phrase; it is upheld by these counter-intuitive, mutually checking, and "stalemate-preferring" institutional designs.
 
 ---
 
-[^1]: [中央選舉委員會組織法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020055) — 全國法規資料庫，2009 立法版本
+[Politics Hub](/politics) · [2026 local elections (2026 九合一選舉)](/en/politics/2026-local-elections-taiwan/) · [Political donation transparency (政治獻金透明度)](/en/politics/political-donation-transparency/) · [What are local elections (九合一選舉是什麼)](/en/politics/nine-in-one-elections-explained/) · [Election bulletin (選舉公報)](/en/politics/election-bulletin-system/) · [Democratization (/en/history/taiwan-democratization-history/)](/en/history/taiwan-democratization-history/)
 
-[^2]: [中央選舉委員會官網](https://web.cec.gov.tw/) — 機關介紹頁，明示獨立機關屬性
+---
 
-[^3]: [立法院公報 第 98 卷第 30 期](https://lis.ly.gov.tw/) — 2009 年中央選舉委員會組織法立法紀錄
+[^1]: [Central Election Commission Organization Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020055) — National Law Database, 2009 enacted version
 
-[^4]: [維基百科：中央選舉委員會](<https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E9%81%B8%E8%88%89%E5%A7%94%E5%93%A1%E6%9C%83_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)>) — 歷屆委員名單與爭議整理
+[^2]: [CEC Official Website](https://web.cec.gov.tw/) — Agency introduction page, stating its status as an independent agency
 
-[^5]: 王業立（2016）《比較選舉制度》— 五南圖書，第六版，台灣選舉行政體系演化專章
+[^3]: [Legislative Yuan Gazette Vol. 98 No. 30](https://lis.ly.gov.tw/) — Legislative record of the 2009 Central Election Commission Organization Act
 
-[^6]: [立法院議事暨公報資訊網](https://ppg.ly.gov.tw/) — 中央選舉委員會組織法三讀通過紀錄
+[^4]: [Wikipedia: Central Election Commission](<https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E9%81%B8%E8%88%89%E5%A7%94%E5%93%A1%E6%9C%83_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)>) — Summary of past members and controversies
 
-[^7]: [中央選舉委員會 — 主要職掌](https://web.cec.gov.tw/central/cms/aboutus) — 官網職掌頁
+[^5]: Wang Ye-li (2016), _Comparative Electoral Systems_ — Wunan Books, 6th Edition, chapter on the evolution of Taiwan's electoral administration
 
-[^8]: [內政部選務作業流程](https://www.moi.gov.tw/) — 選舉作業跨部會分工說明
+[^6]: [Legislative Yuan Proceedings and Gazette Information Network](https://ppg.ly.gov.tw/) — Record of the third reading and passage of the Central Election Commission Organization Act
 
-[^9]: 蘇彥圖（2023）「民主防衛與選舉誠信」— 中研院法律所選舉制度研究
+[^7]: [Central Election Commission — Main Duties](https://web.cec.gov.tw/central/cms/aboutus) — Official website duties page
 
-[^10]: [Federal Election Commission](https://www.fec.gov/about/) — FEC 官網組成與運作說明
+[^8]: [Ministry of the Interior Electoral Procedures](https://www.moi.gov.tw/) — Explanation of cross-departmental division of labor in electoral operations
 
-[^11]: [総務省 選挙部](https://www.soumu.go.jp/senkyo/) — 日本總務省選舉部門
+[^9]: Su Yen-tu (2023), "Democratic Defense and Electoral Integrity" — Academia Sinica Institute of Law, research on electoral systems
 
-[^12]: [중앙선거관리위원회](https://www.nec.go.kr/) — 韓國中央選管會官網
+[^10]: [Federal Election Commission](https://www.fec.gov/about/) — FEC official website explanation of composition and operation
 
-[^13]: [Election Commission of India](https://www.eci.gov.in/) — 印度選舉委員會官網與獨立性說明
+[^11]: [Ministry of Internal Affairs, Election Department](https://www.soumu.go.jp/senkyo/) — Japan Ministry of Internal Affairs and Communications Election Department
 
-[^14]: [中選會 2026 年地方公職人員選舉專區](https://web.cec.gov.tw/) — 選舉時程公告（實際日期以中選會正式公告為準）
+[^12]: [National Election Commission (중앙선거관리위원회)](https://www.nec.go.kr/) — South Korea National Election Commission official website
 
-[^15]: 林佳龍、蘇彥圖等（2024）「AI 時代的選舉誠信」— 國家政策研究基金會選舉制度專題
+[^13]: [Election Commission of India](https://www.eci.gov.in/) — Election Commission of India official website and explanation of independence
+
+[^14]: [CEC 2026 Local Public Officials Election Zone](https://web.cec.gov.tw/) — Election timeline announcement (actual dates subject to official CEC announcements)
+
+[^15]: Lin Chia-lung, Su Yen-tu, et al. (2024), "Electoral Integrity in the AI Era" — National Policy Research Foundation special topic on electoral systems

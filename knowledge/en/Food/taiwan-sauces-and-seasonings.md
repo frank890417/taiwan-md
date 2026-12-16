@@ -1,11 +1,11 @@
 ---
-title: 'Taiwanese Condiments and Seasonings'
-description: "Taiwanese specialties such as soy sauce paste, satay sauce, sweet chili sauce, and fermented bean paste form the foundation of the island's distinctive flavors, reflecting a philosophy of seasoning shaped by multicultural fusion."
+title: 'Taiwanese Sauces and Seasonings'
+description: 'The soul of the Taiwanese kitchen lies in its sauces: Thick soy paste (jiangyougao) is a unique Taiwanese invention, sweet, salty, and viscous due to added sugar and starch; traditional soy sauce is mostly brewed from black beans and fermented for over six months. Shacha sauce, originating from Southeast Asia, is sweeter and milder in Taiwan with more peanut and sesame aroma, with Lee Kum Kee being a shared memory. Ai Zhi Wei sweet chili sauce is the standard accompaniment for snacks. Doubanjiang (broad bean paste), brought by mainland immigrants, has a Taiwanese version that is less salty and sweeter than the Sichuan variety. Hakka-style and Makau chili sauces showcase local terroir, while fermented tofu and preserved radish represent the slow craft of fermentation. Seasonings carry the encounters and fusion of cultures, reflecting the inclusive character of the island.'
 date: 2026-03-20
 category: 'Food'
 tags:
   [
-    'condiments',
+    'sauces',
     'seasonings',
     'food culture',
     'Taiwanese flavor',
@@ -21,10 +21,10 @@ readingTime: 7
 curation: 'incubating'
 imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（圖片是美國麻州家庭自製深盤披薩（加番茄糊與少許醬油），非台灣醬料/調味場景，主體錯誤）'
 translatedFrom: 'Food/台灣醬料與調味.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:80c0f5a5b4a4fc5f'
 sourceBodyHash: 'sha256:165e3d5c431f4c83'
-translatedAt: '2026-09-08T15:54:33+08:00'
+translatedAt: '2026-12-16T16:14:50.316353+00:00'
 ---
 
 # Taiwanese Condiments and Seasonings

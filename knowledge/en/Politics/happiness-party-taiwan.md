@@ -1,15 +1,15 @@
 ---
-title: 'The Joyful Impossible Party: Coriander Cake, the Yuzu List, and a Political Experiment That Never Completed Its Legal Registration'
-description: 'In November 2019, Chiu Wei-jie, Chang Chih-chi, and Chen Tzu-chien brought a coriander cake to their founding convention and listed a Shiba Inu named Yuzu on their proportional representation list. They claimed they wanted to lower the political threshold through humor, but the experiment stalled at the legal procedural stage when the party failed to complete its incorporation registration within one year of filing.'
+title: 'Party of No Law: Coriander Cake, Yuzu the Shiba Inu, and an Unfinished Political Experiment in Legal Registration'
+description: 'An experiment in party formation by internet creators. On November 14, 2019, Chiu Wei-chieh, Chang Chih-chi, and Chen Tzu-chien concluded their founding convention with coriander cake and a party chairperson election; on the 21st of the same month, they placed Yuzu the Shiba Inu at the top of their 13-seat proportional representation list. Chiu Wei-chieh described it as a "large-scale civic education project" with no intention of participating in the 2020 elections. On February 19, 2021, the Ministry of the Interior revoked their filing because legal registration was not completed within one year of the initial notification. While humor lowered the political threshold, it could not replace the responsibilities of organization, finance, and representation, leaving behind the question of how to encourage people to enter politics while ensuring they remain accountable for doing so.'
 date: 2026-08-16
 category: 'Politics'
 tags:
   [
-    'Joyful Impossible Party',
-    'Political Parties',
-    'Online Creators',
+    'Party of No Law',
+    'Political Party',
+    'Internet Creators',
     'Civic Education',
-    'Chiu Wei-jie',
+    'Chiu Wei-chieh',
     'Chang Chih-chi',
     'Chen Tzu-chien',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Politics/歡樂無法黨.md'
-sourceCommitSha: '418bd3410'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:787b4dca478a7872'
 sourceBodyHash: 'sha256:871a0c07dcb1e28f'
-translatedAt: '2026-09-11T11:41:12+08:00'
+translatedAt: '2026-12-16T16:31:54.904191+00:00'
 ---
 
 On November 14, 2019, Taipei City Councilor Chiu Wei-jie, YouTuber Chang Chih-chi, and "Eyeball Central Television" host Chen Tzu-chien held a party founding convention in Taiwan that looked less like a traditional party launch. The event featured a party platform and a chairperson election, as well as a coriander cake. In the end, because "eating screw" (a game mechanic) resulted in the highest score, Chen Tzu-chien, who hated coriander the most, had to eat it. [^1]

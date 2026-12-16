@@ -1,6 +1,6 @@
 ---
-title: 'Taiwanese Enterprise: Giant Manufacturing'
-description: 'From an abandoned OEM slave of a major US brand to an invisible empire setting global bicycle technical standards'
+title: 'Taiwan Enterprise: Giant Manufacturing'
+description: "One of Taiwan's bicycle duopoly giants, Giant Manufacturing was founded in 1972 by King Liu in Dajia, Taichung. In 1981, behind client Schwinn's back, it launched its own brand, Giant. In 1987, Schwinn terminated the contract and switched to a Chinese manufacturer; that same year, Giant's revenue from its own brand surpassed OEM revenue for the first time. That abandonment became the starting point for transforming from an OEM slave into a standard-setter. In 2003, it teamed up with rival Merida to form the A-Team, pushing Taiwan's average bicycle export unit price from US$200 to US$400. In 2024, Giant produced 6 million units annually; today, its own-brand revenue accounts for over 80%. When the world rides a Giant, it's riding a standard set by Taiwan."
 date: 2026-03-22
 category: 'Economy'
 tags:
@@ -12,7 +12,7 @@ tags:
     'Manufacturing',
     'Brand Transformation',
     'A-Team',
-    'E-bikes',
+    'Electric Bicycle',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：巨大機械.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:0512df5888e9b564'
 sourceBodyHash: 'sha256:354f2116c1f482fb'
-translatedAt: '2026-11-24T13:29:51+08:00'
+translatedAt: '2026-12-16T17:23:15.755893+00:00'
 ---
 
 # Taiwanese Enterprise: Giant Manufacturing

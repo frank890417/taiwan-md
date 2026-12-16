@@ -1,6 +1,6 @@
 ---
 title: 'Jam Hsiao'
-description: 'Started performing in folk song restaurants at age 17, rose to fame via Super Star Avenue in 2007, and released his debut album in 2008. Won Best Mandarin Male Singer at the Golden Melody Awards in 2013, later expanding into bands, film, and cross-Strait stages.'
+description: 'A singer from Hualien who began performing at folk song restaurants at age 17. He rose to fame in 2007 through the challenge segment of "Super Star Avenue." The following year, his debut album earned him a nomination for Best New Artist at the Golden Melody Awards. In 2013, he won Best Mandarin Male Singer at the 24th Golden Melody Awards for "In the Name of Love." He later formed the band LION, which was nominated for Best Band, and won Best New Performer at the Hong Kong Film Awards for his film roles. He has also held long-term concert tours across both sides of the Taiwan Strait; between 2021 and 2024, he made several statements regarding Chinese identity that sparked discussions across the strait.'
 date: 2026-03-23
 category: 'People'
 tags:
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/蕭敬騰.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:355b524dbf4c0a8b'
 sourceBodyHash: 'sha256:ece7571131b43018'
-translatedAt: '2026-11-23T08:46:36+08:00'
+translatedAt: '2026-12-16T16:25:28.014749+00:00'
 ---
 
 > **30-Second Overview:** Born in Hualien in 1987, Jam Hsiao (蕭敬騰) began performing in folk song restaurants at age 17. He rose to fame in 2007 through the "Challenger" segment of _Super Star Avenue_, signing with Warner Music and releasing his debut album the following year. In 2013, he won Best Mandarin Male Singer at the Golden Melody Awards for "In the Name of Love." Since then, he has formed bands, acted in films, served as a mentor on television shows, and held long-term concert tours across Taiwan and mainland China.
