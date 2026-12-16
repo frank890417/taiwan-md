@@ -1,6 +1,6 @@
 ---
-title: 'JJ Lin: Born in Singapore, 1981; From "Jiangnan" to the Mandopop King of JJ20'
-description: "Born in Singapore in 1981, he debuted via Hype Records' training program in 1999. His albums *Music Journey* (2003) and *Second Paradise* (2004) sold over 1.2 million and 1.8 million copies across Asia respectively; he is a Golden Melody Award winner for Best New Artist and two-time Best Mandarin Male Singer. The JJ20 World Tour performed 77 shows from 2022 to 2024."
+title: 'JJ Lin: Born in Singapore 1981, the Mandopop Creative King from "Jiangnan" to JJ20'
+description: 'A singer-songwriter from Singapore who stood out from H쫙 Music''s "Very Singer Training Class" in 1999 and officially debuted after completing military service. His first two albums, "Music Journey" and "Second Heaven," sold over 1.2 million and 1.8 million copies respectively across Asia. He has won Golden Melody Awards for Best New Artist and twice as Best Mandarin Male Singer, and also won Best Composer for "Not for Anyone." The JJ20 World Tour from 2022 to 2024 spanned 40 cities with 77 performances, mobilizing 2.6 million spectators; in 2024, he was diagnosed with a heart condition that requires daily medication.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -21,10 +21,10 @@ readingTime: 3
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林俊傑.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a01fa45bb35a9917'
 sourceBodyHash: 'sha256:405fd1941af460ea'
-translatedAt: '2026-10-24T08:46:13+08:00'
+translatedAt: '2026-12-16T11:42:56.405207+00:00'
 ---
 
 # JJ Lin: Born in Singapore, 1981; From "Jiangnan" to the Mandopop King of JJ20

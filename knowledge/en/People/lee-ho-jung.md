@@ -1,29 +1,30 @@
 ---
 title: 'Lee Ho-jung'
-description: "Returning to Fubon with high attendance and high recognition, she embodies Korean cheerleaders in Taiwan shifting from 'guest spot' to 'fixed roster.'"
+description: 'A South Korean cheerleader who returned to the Fubon Guardians as a member of the Fubon Angels in 2026. She has a long history of performing in the Korean cheering scene; after arriving in Taiwan, she was quickly assigned to roles requiring "high availability and high stability." In early 2026, her appearance frequency was relatively high among South Korean members, making her one of the most active. During the season opening press conference, she described returning to the Xinzhuang home stadium as "coming home." Her strengths lie in rhythm control and camera presence; her significance lies in proving that a "comeback can still be effective"—relying not just on novelty, but on consistent professional density that allows South Korean talent to transition from short-term promotional tools to long-term seasonal content assets.'
 date: 2026-05-13
+category: 'People'
 tags:
   [
-    'popular figure',
+    'Trending People',
     'Lee Ho-jung',
-    'Korea',
-    'cheerleader',
+    'South Korea',
+    'Cheerleaders',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
-readingTime: 8
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
-category: 'People'
+readingTime: 8
+curation: 'incubating'
 translatedFrom: 'People/李晧禎.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:fe236b66343104a0'
 sourceBodyHash: 'sha256:fa5aded8dae3b311'
-translatedAt: '2026-05-16T21:50:00Z'
-featured: false
+translatedAt: '2026-12-16T11:33:29.181459+00:00'
 ---
 
 > **30-second overview:** Lee Ho-jung's return to Fubon in 2026 was not merely roster reinforcement — it brought back a familiar rhythm. Her representativeness lies in high attendance and high stability, which moved Korean cheerleaders in Taiwan from short-term promotions to cross-season content deployment.

@@ -1,15 +1,15 @@
 ---
-title: 'Huang Zhen-nan'
-description: 'Huang Zhen-nan is a Taiwanese historical and cultural worker, book collector, and writer who shares Taiwanese history and old book culture through the "Living Water Bookroom" page, and has authored works such as "The Most Meme-worthy Taiwanese History in Taiwan''s History."'
+title: 'Huang Chen-nan'
+description: 'A Taiwanese book collector and historian. Born in Liujiao Township, Chiayi County in 1980, he forms a complementary "South Father, North Son" dynamic with his father, Huang Che-yung. In 2009, he founded the "Living Water Books" (Huoshuilai) page, promoting Taiwanese history and old book culture through a humorous tone. He is the author of "The Funniest History of Taiwan" and "A Collector''s Home." In 2017, he co-authored "Refusing to be Forgotten: Oral Memories of RCA Labor Struggles" with Tsai Hui-pin, extending his historical methodology into labor history. His collection ranges from Enlightenment books of the Qing Dynasty to hardcover editions by Nishikawa Mitsuru, and he adheres to a policy of "pure exchange, no lending." He excels at translating dormant documents into engaging stories about Taiwan that anyone can read.'
 date: 2026-03-20
 category: 'People'
 tags:
   [
-    'Taiwanese historical and cultural studies',
-    'book collector',
-    'Huang Zhen-nan',
-    'Taiwanese history',
-    'Living Water Bookroom',
+    'Taiwanese History',
+    'Book Collector',
+    'Huang Chen-nan',
+    'Taiwanese History',
+    'Living Water Books',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/黃震南.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:97d6b82d28404593'
 sourceBodyHash: 'sha256:0c3024d2af149e55'
-translatedAt: '2026-11-04T21:46:23.843710+00:00'
+translatedAt: '2026-12-16T11:27:06.038117+00:00'
 ---
 
 # Huang Zhen-nan: A Family of Bibliophiles and a Living Source of Taiwan's Cultural History

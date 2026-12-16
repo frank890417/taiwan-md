@@ -1,29 +1,30 @@
 ---
 title: 'Nam Min-jung'
-description: 'A Korean member who stayed seasons with Fubon—turning "short-term heat" into "predictable appearances" as professional cheer.'
+description: "A South Korean cheerleader who, along with Lee Ah-young and Lee Ju-geun, forms the core of the Fubon Angels' South Korean contingent. Her defining characteristic is not just sudden popularity, but longevity: as Fubon continues its strategy of utilizing a South Korean core in 2026, she remains part of the main lineup, indicating that her role has become institutionalized rather than a short-term market experiment. During the season opening press conference, several South Korean members greeted the crowd in Chinese, and she even introduced herself in Taiwanese. She has transformed the concept of 'South Korean imports' from something temporary into a professional routine—while the first wave was about novelty, her wave is about normalcy, and it is normalcy that truly possesses the power to change cultural structures."
 date: 2026-05-13
+category: 'People'
 tags:
   [
-    'pop culture',
+    'Trending People',
     'Nam Min-jung',
-    'Korea',
-    'cheerleading',
+    'South Korea',
+    'Cheerleading',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
-readingTime: 8
 featured: false
 lastVerified: 2026-05-13
+lastHumanReview: false
+readingTime: 8
+curation: 'incubating'
 translatedFrom: 'People/南珉貞.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:6b588911c485c4d9'
 sourceBodyHash: 'sha256:3582a490ea4120f2'
-translatedAt: '2026-05-16T21:50:00Z'
-category: People
-lastHumanReview: false
+translatedAt: '2026-12-16T11:35:09.952947+00:00'
 ---
 
 > **30-second overview:** Nam Min-jung's keyword is not "viral spike"—it is "stayed." She has held high-visibility slots with Fubon across seasons, turning Korean support in Taiwan from one-off buzz into predictable professional routine.

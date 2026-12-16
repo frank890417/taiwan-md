@@ -1,9 +1,9 @@
 ---
 title: "Taiwan's Guai Guai Culture: How Green Snacks Became the Guardian Deity of the Tech Industry"
-description: "From graduate students' computers to semiconductor manufacturing equipment, why do people in Taiwan believe green Guai Guai can keep machines running smoothly?"
+description: 'Green amulets in server rooms—from servers to ATMs, a bag of green Guai Guai is always placed there to pray for machines to "operate obediently." The custom can be traced back to National Chiao Tung University before 1998, and was first publicly recorded by China Times in 2003. The rules are strict: only the green packaging (Coconut flavor) is accepted, it must not be expired, and it is strictly forbidden to eat them; in 2009, when Taoyuan Airport''s immigration computers crashed for 36 hours, netizens blamed it on someone eating the Guai Guai in the server room. Even the BBC featured a dedicated report on this in 2021. An engineer''s creed is "even if there is only a one-in-ten-thousand chance of it working, it is worth a try"—as long as computers suffer inexplicable failures, the deity of Guai Guai will continue to exist.'
 date: 2026-03-21
 category: 'Culture'
-tags: ['Taiwan culture', 'Folk beliefs', 'Tech industry', 'Urban legends']
+tags: ['Taiwanese Culture', 'Folk Beliefs', 'Tech Industry', 'Urban Legends']
 subcategory: '庶民文化'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣乖乖文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:b95317cbf18e6ec7'
 sourceBodyHash: 'sha256:2856e1a6d3a978a3'
-translatedAt: '2026-08-04T17:47:30+08:00'
+translatedAt: '2026-12-16T11:29:28.315982+00:00'
 ---
 
 > **30-Second Overview**: In Taiwan, from precision medical instruments in hospitals to ATMs in banks, wherever there is machinery, you may see a pack of green Guai Guai. This unique culture began in the late 1990s; engineers believe the homophone of "Guai Guai" (meaning "well-behaved") can make equipment "behave" and run smoothly. Today, even the BBC has featured this Taiwanese phenomenon in a dedicated report.

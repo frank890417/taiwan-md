@@ -1,17 +1,17 @@
 ---
 title: 'Park Min-seo'
-description: 'Joining the Wing Stars under the name "Mingo," she serves as both performance director and a Korean foreign player within the TSG Hung-Ying home system, representing an alternative path toward the "institutionalization of foreign players" in CPBL cheerleading.'
+description: 'A South Korean cheerleader who joined the TSG Hawks as "Mingo," part of the team''s foreign talent strategy; media outlets also refer to her as "Park Min-seo." The team announced her joining during their formation press conference, with reports detailing team composition and overseas training in Korea, indicating that foreign talent is not just about individual exposure but a complete system of performance and training. Her statements were framed as a highly confident debut declaration. Her significance lies in integrating South Korean cheerleaders into the narrative of a home base in southern Taiwan—not by replicating the popular templates used in northern Taiwan, but by rebuilding audience trust and creating unique touchpoints for foreign talent within a different home environment.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Pop Culture',
+    'Trending People',
     'Park Min-seo',
     'Mingo',
     'South Korea',
     'Cheerleading',
+    'TSG Hawks',
     'Wing Stars',
-    'TSG Hung-Ying',
     'CPBL',
   ]
 subcategory: '流行人物'
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴旻曙.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:9b7fc7c2dcfd2ba4'
 sourceBodyHash: 'sha256:88c017dc32e26447'
-translatedAt: '2026-08-04T14:00:17+08:00'
+translatedAt: '2026-12-16T11:45:07.147198+00:00'
 ---
 
 > **30-Second Overview:** Media and team official records often introduce this Korean member as "Mingo / Park Min-seo." She entered the lineup as part of the Wing Stars' foreign player strategy following the cheer squad's formation, joining members like An Ji-hyeon to form the team's high-impact public performance roster.

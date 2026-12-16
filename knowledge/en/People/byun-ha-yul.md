@@ -1,29 +1,30 @@
 ---
-title: 'Byun Ha-yul'
-description: 'From a CTBC Brothers Korean cheer pillar to a cross-season regular—beyond high popularity, she has also spoken in public interviews about how family health affects her mood, showing the real pressure side of cheer work.'
+title: 'Byun Ha-ryul'
+description: 'One of the key South Korean members of the CTBC Brothers'' Passion Sisters. She remained on the main roster when the new lineup was announced before the 2026 season, serving as a core member of the cross-season rotation. During a pre-season press conference, she discussed the World Baseball Classic and shared that after developing in Taiwan for some time, she has developed deep feelings for this land. She also candidly admitted to feeling low due to her grandfather''s poor health and her mother''s concerns. While the public often expects cheerleaders to be perpetually positive, by being honest about her "not being in a good state," she allows fans to see the emotional cost of cheering work under high scrutiny.'
 date: 2026-05-13
+category: 'People'
 tags:
   [
-    'pop culture',
-    'Byun Ha-yul',
-    'Korea',
-    'cheerleading',
+    'Trending People',
+    'Byun Ha-ryul',
+    'South Korea',
+    'Cheerleaders',
     'CTBC Brothers',
     'Passion Sisters',
     'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
-readingTime: 9
 featured: false
 lastVerified: 2026-05-13
+lastHumanReview: false
+readingTime: 9
+curation: 'incubating'
 translatedFrom: 'People/邊荷律.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:860b8c0055b0c881'
 sourceBodyHash: 'sha256:34601056f655cc89'
-translatedAt: '2026-05-17T05:36:00Z'
-category: People
-lastHumanReview: false
+translatedAt: '2026-12-16T11:37:33.831627+00:00'
 ---
 
 > **30-second overview:** Byun Ha-yul is one of the Korean mainstays of the CTBC Brothers Passion Sisters. Around the 2026 season, in public interviews she discussed both the WBC and her feelings about Taiwan, and also explained how her family's health situation affects her mood—extending the conversation from "stage charisma" to "labor and family tension."

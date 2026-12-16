@@ -1,11 +1,11 @@
 ---
-title: 'Park Seong-eun (朴星垠)'
-description: 'From exchange guest to official Fubon Angels member, she has become a new generation representative of the "Five Korean Pillars" through rapid adaptation and stage stability.'
+title: 'Park Seong-eun'
+description: 'A South Korean cheerleader who officially joined the Fubon Angels in 2026, making her one of the five South Korean players at the start of the season alongside Lee Ah-young, Lee Ju-eun, Nam Min-jeong, and Lee Ho-jung. Having built familiarity through exchange activities prior to joining, her transition from "exchange player" to "official member" helped reduce the sense of novelty during her debut. She attended the season kickoff press conference wearing an eye patch due to a stye in her right eye, and during her first appearance at the Xinzhuang home opener in April, she admitted feeling nervous, saying, "I was shaking through every single step." Her significance lies not in sudden viral fame, but in being seen first and then institutionalized—a signal that the ecosystem of South Korean players in Taiwan''s professional baseball is moving from an experimental phase to a normalized one.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Pop Culture',
+    'Trending People',
     'Park Seong-eun',
     'South Korea',
     'Cheerleaders',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴星垠.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:887b51489bb209f2'
 sourceBodyHash: 'sha256:f656fc0bb3872e67'
-translatedAt: '2026-08-04T14:00:17+08:00'
+translatedAt: '2026-12-16T11:31:43.725966+00:00'
 ---
 
 > **30-Second Overview:** Park Seong-eun officially joined the Fubon Angels in 2026, becoming one of the "Five Korean Pillars" for the Fubon Guardians. Her career trajectory follows a clear path: first being recognized by Taiwanese fans through exchange activities, and subsequently being formally integrated into the team's primary roster. A biographical summary is also available on the Wikipedia entry for "Park Seong-eun."[^4]

@@ -1,16 +1,16 @@
 ---
-title: 'Zongzi'
-description: 'Taiwanese zongzi is not just one food, but four layers of island memory: Minnan, Hakka, Mainlander, and Indigenous. Every bite is a journey back home.'
+title: 'Zongzi (Sticky Rice Dumplings)'
+description: 'A symbol of the Dragon Boat Festival in Taiwan, a single zongzi layers four different ethnic memories: the distinction between Southern and Northern styles—defined by "Southern boiling and Northern steaming"—relates to regional identity rather than ethnicity; after 1949, Huzhou and Cantonese-style zongzi arrived with military and civilian settlers in military dependents'' villages; Tainan-style vegetable zongzi uses only glutinous rice, peanuts, and water boiled with shell ginger leaves; meanwhile, leaf-wrapped foods like the Paiwan people''s cinavu are entirely unrelated to the Dragon Boat Festival. In 2025, sales of Dragon Boat Festival zongzi at Taipei Agricultural Products Marketing Corporation hit a record high of over 190,000 pieces. The annual debate between Northern and Southern styles is not about which tastes better, but about the version of "mother" held in one''s memory—this battle of flavors is actually a microcosm of identity.'
 date: 2026-04-05
 category: 'Food'
 tags:
   [
     'Dragon Boat Festival',
     'Food Culture',
-    'Minnan',
+    'Hoklo',
     'Hakka',
     'Mainlander',
-    'Indigenous',
+    'Indigenous Peoples',
     'Festival Food',
   ]
 subcategory: '節慶飲食'
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/粽子.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:417f55638e009ac3'
 sourceBodyHash: 'sha256:0a9c845f48a278d1'
-translatedAt: '2026-11-19T01:12:09+08:00'
+translatedAt: '2026-12-16T11:24:03.156526+00:00'
 ---
 
 # Zongzi
