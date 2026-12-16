@@ -1,6 +1,6 @@
 ---
-title: 'Religious Beliefs in Taiwan: An Empire of Faith Grown from Fear'
-description: "An island with the highest temple density in the world and the second-highest religious freedom ranking in Asia, where the two major folk beliefs—Wangye and Mazu—both have historical origins tied to plagues and death. From 17th-century military immigrants carrying deities across the Black Ditch, to a score of 94 in the 2025 freedom report; from the banning of Yiguandao in 1953 and its first legalization after the lifting of martial law in 1987, to the distinct paths taken by the four major Buddhist sects and the Presbyterian Church regarding church-state relations—Taiwan's faith is not found in scriptures, but in the incense smoke at every street corner."
+title: "Taiwan's Religious Faith: An Empire of Faith Grown from Fear"
+description: "The island with the world's highest temple density and Asia's second-highest religious freedom ranking, the two major folk beliefs—Wangye and Mazu—both have historical origins tied to plague and death. From 17th-century military immigrants carrying deity statues across the Black Ditch, to the 94-point score in the 2025 Freedom Report; from the 1953 ban on Yiguandao to its 1987 legalization as the first after martial law was lifted, to the four major Buddhist mountains and the Presbyterian Church each taking their own path in church-state relations—Taiwan's faith is not in scriptures, but in the incense smoke at street corners."
 date: 2026-04-28
 category: 'Culture'
 tags:
@@ -22,7 +22,7 @@ featured: true
 lastVerified: 2026-04-28
 lastHumanReview: true
 image: '/article-images/culture/dalongdong-baoan-temple-sanchuan-hall-2017.webp'
-imageAlt: 'The Sanchuan Hall of Dalongdong Baoan Temple, featuring colorful cut-and-paste porcelain and Zhangzhou pottery along the roof ridges, with stone-carved dragon pillars under the eaves'
+imageAlt: 'The Sanchuan Hall of Dalongdong Baoan Temple, with colorful cut-and-paste ceramics and Koji pottery lining the roof ridge, and stone-carved dragon pillars under the eaves.'
 imageCredit: '林高志 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%BE%8D%E5%B3%92%E4%BF%9D%E5%AE%89%E5%AE%AE20171210_1_(2).jpg'
@@ -37,296 +37,296 @@ sporeLinks:
     date: '2026-04-06'
     url: 'https://x.com/taiwandotmd/status/2041042663613608298'
 translatedFrom: 'Culture/台灣宗教與寺廟文化.md'
-sourceCommitSha: '51ca34811c'
-sourceContentHash: 'sha256:01c4f0dc3dfa933b'
-sourceBodyHash: 'sha256:c1ede9465642c15f'
-translatedAt: '2026-12-15T00:56:21.298149+00:00'
+sourceCommitSha: '5fc39a4a33'
+sourceContentHash: 'sha256:3e355227117bb9f8'
+sourceBodyHash: 'sha256:18b0585085e6d5fb'
+translatedAt: '2026-12-16T15:54:04.154058+00:00'
 ---
 
-# Taiwan's Religious Beliefs: An Empire of Faith Grown from Fear
+# Taiwan's Religious Faith: An Empire of Belief Grown from Fear
 
-> **30-Second Overview:** There are approximately 15,000 registered religious buildings in Taiwan, more than the number of convenience stores across the island. Among registered temples, the deity with the highest frequency of worship is not Mazu (approx. 1,030 temples), as many assume, but _Wangye_ (approx. 1,530 temples)—a god of fear originating from "sending off plague boats" (_song wen wang chuan_) to combat epidemics. Within a single temple, you might find Guanyin (Buddhism), the Jade Emperor (Taoism), and _Tudigong_ (folk religion) sharing incense. Every year during the third lunar month, over a million people follow the Dajia Mazu Pilgrimage, walking 340 kilometers for nine days and eight nights. In 2014, Xingtian Temple, which hosts six million visitors annually, removed all its incense burners, becoming Taiwan's first major "incense-free" temple. The 2025 Freedom House report ranked Taiwan as the second freest country in Asia. In Taiwan, faith is never just an abstract concept—it is right at your doorstep, having begun the moment 17th-century military immigrants stepped off their boats.
+> **30-second overview:** Taiwan has roughly 15,000 registered religious buildings — more than all the convenience stores on the island combined. The most commonly enshrined primary deity in registered temples is not Mazu (about 1,030 temples), as most people assume, but Wangye (about 1,530 temples) — a fear-born deity originating from "plague-boat burning" rituals, specialized in combating epidemics. Inside a single temple you may find Buddhism's Guanyin, Daoism's Jade Emperor, and the folk deity Tudigong sharing incense. Every lunar March, over a million people follow Dajia Mazu on a nine-day, eight-night, 340-kilometer pilgrimage. In 2014, Longshan Temple, which drew six million visitors a year, removed all its incense burners, becoming Taiwan's first major "incense-free" temple. The 2025 Freedom House Global Freedom Report ranked Taiwan as Asia's second-freest country. In Taiwan, faith has never been a cloud-dwelling matter — it's right in your alleyway, beginning the moment seventeenth-century military immigrants stepped off their boats.
 
-In 1995, a man named Liao Wu-chih stood on the roof of Taipei's Dalongdong Bao'an Temple, watching master craftsmen embed pieces of colored glass back into their positions from two hundred years ago[^1]. Built in 1804, Bao'an Temple is a sanctuary where immigrants from Tong'an brought the worship of Baosheng Dadi. Having endured the Japanese colonial period, the post-war era, and urban expansion, it had fallen into disrepair by the 1990s. Although the Taiwan government designated it a second-grade historic site in 1985, no one repaired it after the designation.
+In 1995, a man named Liao Wu-chih stood on the roof of Taipei's Dalongdong Bao'an Temple, watching a _jiannian_ (cut-and-paste porcelain) master embed colored glass shards back into their two-hundred-year-old positions[^1]. Built in 1804, Bao'an Temple was a shrine brought by Tong'an immigrants venerating Baosheng Dadi. It had survived the Japanese colonial era, the postwar period, and urban expansion, but by the 1990s it was in ruins. The Taiwan government designated it a Grade 2 historic site in 1985, but designation brought no restoration.
 
-Liao Wu-chih decided to fund the restoration himself. For seven years, he refused a single cent of government funding, insisting on using original construction methods and materials[^2]. He recruited master craftsmen from across Taiwan specializing in _jiannian_ (cut-and-paste porcelain), stone carving, wood carving, and painting—some of whose techniques were nearly lost to time. "It is easy to use new materials to fix an old temple," he later said in an interview, "but then it isn't restoration; it's renovation."
+Liao Wu-chih decided to raise the funds himself. Seven years, not a single cent from the government, insisting on original techniques and original materials[^2]. He tracked down elderly masters of _jiannian_, stone carving, wood carving, and polychrome painting from across the island — some of their skills already on the verge of extinction. "Restoring an old temple with new materials is easy," he later told an interviewer, "but that's not restoration, it's renovation."
 
-In 2003, Bao'an Temple received a UNESCO Asia-Pacific Cultural Heritage Conservation Award, making it the first in Taiwan to do so[^3]. The jury described it as "A model for community-based restoration."
+In 2003, Bao'an Temple received the UNESCO Asia-Pacific Heritage Awards for Culture Heritage Conservation — the first in Taiwan[^3]. The citation read: "A model for community-based restoration."
 
-This story is a microcosm of the religious history of the entire island: when the government steps back, the people step up; when skills are on the verge of extinction, someone persists in passing them down; and a temple is not just a temple, but a vessel for urban memory. To understand why Taiwan has developed the highest density of temples in the world, one must go back over three hundred years to those who tied deity statues to their bodies and risked their lives crossing the "Black Ditch" (_Heishuigou_).
+This story is actually a microcosm of the island's entire religious history: the government steps back, the people step forward; skills nearly vanish, but someone insists on passing them down; a temple is not just a temple, it's a container of urban memory. To understand why Taiwan grew the world's highest density of temples, you have to go back over three hundred years: to those who strapped deity statues to their bodies and gambled their lives crossing the Black Ditch.
 
 ### Why Taiwan Has 15,000 Religious Buildings
 
-According to Ministry of the Interior statistics, by the end of 2025, there were 12,397 registered temples and 2,855 churches (halls) in Taiwan, totaling approximately 15,250 religious buildings[^4][^46]: more than the roughly 14,200 convenience stores across Taiwan[^5]. Nearly two-thirds of these are Taoist temples. Tainan is the city with the highest temple density in Taiwan, with 1,641 recorded in 2015[^6].
+According to Ministry of the Interior statistics, as of year-end 2025 Taiwan had 12,397 registered temples and 2,855 registered churches (halls), totaling roughly 15,250 religious buildings[^4][^46]: more than the approximately 14,200 convenience stores across Taiwan[^5]. Nearly two-thirds are Daoist temples. Tainan is the city with the highest temple density in Taiwan; the 2015 count already stood at 1,641[^6].
 
 ```tw-bars
-As of late 2025, there are 15,252 registered religious buildings; nearly two-thirds are Taoist temples.
-*Taoist Temples | 9,824
-Christian Churches (Halls) | 2,373
-Buddhist Temples | 2,277
-Catholic Churches (Halls) | 429
-I-Kuan Tao Temples | 243
-Other Religions | 106
-Source: Ministry of the Interior, Department of Statistics, "Overview of Temple Registrations" and "Overview of Church (Hall) Registrations," end of 2025.
+15,252 registered religious buildings at end of 2025, nearly two-thirds Daoist temples
+*Daoist temples | 9,824
+Christian churches (halls) | 2,373
+Buddhist temples | 2,277
+Catholic churches (halls) | 429
+Yiguandao temples | 243
+Other religions | 106
+Source: Ministry of the Interior Department of Statistics, "Temple Registration Overview" and "Church (Hall) Registration Overview," year-end 2025 (ROC year 114)
 ```
 
-However, beneath this number lies a contrast that most people overlook: **The largest group is not Mazu temples, but _Wangye_ temples.**
+But beneath this number lies a contrast most people don't realize: **the largest category isn't Mazu temples, it's Wangye temples**.
 
-The national temple registry from the Ministry of the Interior (December 2026 version) includes 12,433 registered temples. Looking at the primary deity worshipped in each, _Wangye_ appears in 1,533 temples, while Mazu appears in 1,031. There are nearly 50% more _Wangye_ temples than Mazu temples. The second most common is _Tudigong_, with 1,399 temples[^25].
+The Ministry of the Interior's National Temple Registry (December 2026 version) contains 12,433 registered temples. Examining the primary enshrined deity of each: Wangye leads with 1,533 temples, Mazu follows with 1,031 — Wangye temples outnumber Mazu temples by nearly 50%. In second place is Tudigong with 1,399[^25].
 
 ```tw-bars
-Primary deities of registered temples: Wangye outnumbers Mazu by nearly 50%.
+Primary deities of registered temples: Wangye outnumbers Mazu by nearly 50%
 *Wangye | 1,533
 Tudigong | 1,399
-Shakyamuni Buddha | 1,095
+Sakyamuni Buddha | 1,095
 *Mazu | 1,031
 Guanyin | 1,021
-Xuantian Shangdi | 770
-Guan Sheng Di Jun | 536
+Xuanti Shangdi | 770
+Guansheng Dijun | 536
 Baosheng Dadi | 271
-Source: Ministry of the Interior National Religious Information System Temple Registry, downloaded December 2026; total 12,433 temples.
+Source: Ministry of the Interior National Religious Information System Temple Registry, downloaded December 2026, 12,433 temples total
 ```
 
 ```tw-note
 Note
-The primary deity figures are calculated by the author using the Ministry of the Interior temple registry: only the first deity listed in the "Primary Deity" column is counted for each temple. Names containing "Qian-sui" or "Wangye" are counted as Wangye (excluding theatrical deities like Xi Qin Wangye or Tian Du Qian-sui); names containing "Fude" or "Tudi" are counted as Tudigong; names containing "Tian Shang Sheng Mu" or "Mazu" are counted as Mazu; Guanyin Bodhisattva, Guanyin Fo Zu, etc., are grouped as Guanyin; others are categorized by name. The registry only includes temples registered with the government; unregistered private altars and small shrines are not included. This ranking represents only registered temples.
+Primary deity counts are summed by this article from the Ministry of the Interior temple registry: only the first entry in the "Primary Enshrined Deity" field is taken per temple. Names containing "Qiansui" or "Wangye" are counted as Wangye (opera deity Xiqin Wangye, Tiandu Qiansui, etc. excluded); names containing "Fude" or "Tudi" counted as Tudigong; names containing "Tianshang Shengmu" or "Mazu" counted as Mazu; Guanshiyin Pusa, Guanyin Fozu, etc. combined as Guanyin; others grouped by name. The registry includes only government-registered temples; unregistered private altars and small shrines are not included, so this ranking represents only registered temples.
 ```
 
-"_Wangye_ worship is particularly prevalent in southern Taiwan, rivaling Mazu worship in central Taiwan. It is colloquially known as: 'South has _Wangye_, Central has Mazu,' or 'In March, people go crazy for Mazu; in April, the _Wangye_ is born.'"[^26]
+"Wangye belief is especially flourishing in southern Taiwan, paired with Mazu belief in central Taiwan, commonly called: 'South Wangye, Central Mazu,' also 'Third month Mazu madness, fourth month Wangye birthday.'"[^26]
 
-What kind of god is a _Wangye_? Their original function was that of a **plague god**. "_Wangye_ worship originated from the early Chinese southeast coastal tradition of sending off plague boats (_song wen wang chuan_), which drifted from the Xiamen and Quanzhou areas to various locations along the southwest coast of Taiwan."[^27] Coastal residents would personify the plague as a wooden boat filled with offerings and push it into the sea, hoping the epidemic would leave with the vessel. When these drifting plague boats reached Taiwan, locals picked them up and established temples to worship them; thus, the plague god transformed into a guardian deity.
+What kind of deity is Wangye? The original function was **plague god**. "Wangye belief originated from the plague-boat burning rituals of early southeastern coastal China, drifting from the Xiamen and Quanzhou areas to Taiwan's southwestern coasts."[^27] Coastal residents would personify the plague as a wooden boat laden with offerings, push it into the sea, and hope the plague would leave with the boat. Wangye boats that drifted to Taiwan were retrieved by locals, enshrined in temples, and the plague god thus became a guardian deity.
 
-![During the Song Wang ceremony of the Donggang King Festival, the entire Wang boat burns amidst piles of joss paper on a seaside beach](/article-images/culture/donggang-wangye-boat-burning-2015.webp)
-_The Song Wang (sending off the king) ceremony of the 2015 Pingtung Donggang King Festival, where the Wang boat is burned by the sea to carry away disease. Photo: Oliver515 / Wikimedia Commons, CC BY-SA 4.0_
+![During the Donggang Welcoming Wang Festival's sending-off ceremony, the entire king boat burns in a pile of joss paper on the beach, black smoke rising from its sails](/article-images/culture/donggang-wangye-boat-burning-2015.webp)
+_2015 Pingtung Donggang Welcoming Wang Peace Festival sending-off ritual, the king boat burned on the beach, sending the Qiansui lords away with the pestilence. Photo: Oliver515 / Wikimedia Commons, CC BY-SA 4.0_
 
-> **📝 Curator's Note:** The most prevalent deity on an island originated from a fear of plague. This was not a choice made out of compassion, but a survival reflex of an immigrant society with limited medical resources—handing over the uncontrollable to an imaginable persona. When disease later became controllable, the _Wangye_ did not disappear; their function simply shifted to exorcism, peace, and protection. Gods do not die; they just change jobs.
+> **📝 Curator's note:** An island's most numerous deity originates from fear of plague. This wasn't a compassionate choice — it was the survival reflex of a medically backward immigrant society, handing the uncontrollable to an imaginable persona. When disease later became controllable, Wangye didn't disappear; the function just shifted to exorcism, peace, and protection. Gods don't die, they just change jobs.
 
-Mazu follows a similar logic. Originally a sea goddess from Meizhou, Fujian, during the Song Dynasty, her role was to protect fishermen at sea. When 17th-century military immigrants crossed the Black Ditch (Taiwan Strait) to Taiwan, they tied Mazu statues to their masts. The ship arrived, and so did the goddess. However, her role on the island expanded rapidly: from a sea goddess to one who heals illnesses, exorcises evil, grants children, protects crops, aids in exams, and boosts business—she manages everything. A deity with a single function became an all-purpose island Mother Goddess.
+Mazu follows the same logic. Mazu was originally a Song-era sea goddess from Meizhou, Fujian, tasked with protecting fishermen at sea. Seventeenth-century military immigrants crossing the Black Ditch (Taiwan Strait) to Taiwan lashed Mazu statues to their masts. The ships arrived, and the gods arrived with them. But on the island Mazu's functions rapidly expanded: from sea goddess to healing, exorcism, granting children, protecting crops, helping with exams, boosting business — she managed everything. A single-function sea goddess became an all-function island mother goddess.
 
-_Tudigong_ followed the same path. Originally a field god of agricultural society, managing the harvest of a single plot of land, his role shifted to commerce following urbanization. Certain _Tudigong_ temples in Taipei's Xinyi District are believed to be "especially good at helping people make money," enjoying thriving worship[^28]. The functions of deities evolve alongside social structures.
+Tudigong walked the same path. Originally the field-head god of agrarian society, governing the harvest of one acre; after urbanization the function shifted to commerce. Some Tudigong temples in Taipei's Xinyi District are believed to be "especially good at helping people make money," and their incense burns bright[^28]. Deities' functions evolve with social structure.
 
 ### 340 Kilometers, Nine Days and Eight Nights
 
-Every year during the third lunar month, the entire island is taken over by a religious march.
+Every lunar March, the whole island is taken over by a religious march.
 
-The Dajia Zhenlan Temple Mazu Pilgrimage begins its procession at 10:45 PM on April 4, 2025, and returns on April 13. Over nine days and eight nights, it traverses twenty-one townships across the four counties of Taichung, Changhua, Yunlin, and Chiayi, visiting nearly a hundred temples for a total distance of 340 kilometers[^8]. Discovery Channel listed it as one of the world's three major religious events in 2004[^9]. In 2009, UNESCO inscribed "Mazu belief and customs", an element nominated by China, as an Intangible Cultural Heritage of Humanity; the inscription text concerns coastal China and Meizhou Island and does not mention Dajia Zhenlan Temple or Taiwan[^10].
+Dajia Zhenlan Temple's Mazu pilgrimage procession: in 2025 it departed at 10:45 p.m. on April 4 and returned on April 13 — nine days and eight nights, crossing Taichung, Changhua, Yunlin, and Chiayi, four counties/cities and twenty-one townships, visiting nearly a hundred temples, total route 340 kilometers[^8]. Discovery Channel listed it as one of the world's three major religious events in 2004[^9]. In 2009, UNESCO inscribed "Mazu Belief and Customs" nominated by China onto the Representative List of the Intangible Cultural Heritage of Humanity; the inscription description covers Chinese coastal and Meizhou Island customs and does not mention Dajia Zhenlan Temple or Taiwan[^10].
 
-There is something very special about the journey: **the roadside supply stations**. These are not organized by the temples, but spontaneously set up by local residents. Free rice noodles, sesame oil chicken, massages, painkillers, razors, sanitary pads, and sports drinks. "Mazu is walking; everyone helps out."[^11] An elderly grandmother might save money all year just to cook a pot of soup enough for a hundred people during these few days. She doesn't know these believers, and the believers don't know her, but Mazu knows them all.
+One thing is special about the journey: **the supply stations along the route**. Not arranged by the temple — spontaneously organized by residents along the way. Free rice noodles, sesame-oil chicken, massage, painkillers, razors, sanitary pads, sports drinks. "Mazu is walking, everyone helps."[^11] An old grandmother might save all year just to cook a pot of soup big enough for a hundred people during these few days. She doesn't know these pilgrims, they don't know her, but Mazu knows them all.
 
-Even more miraculous is the **tradition of the divine sedan chair turning on its own**. The sedan chair is not just carried by people; it is "people following Mazu"—when the sedan chair suddenly makes a sharp turn, sprints, or turns back, the bearers can only follow and cannot resist[^12]. This is the most physical moment of folk religion: God is not in the heavens; God is inside the wood, and the wood moves on its own.
+Even more remarkable is the **tradition of the palanquin turning on its own**. The palanquin isn't carried by people walking — it's "people following Mazu" — when the palanquin suddenly swerves, sprints, or reverses, the bearers can only follow, never resist[^12]. This is folk belief at its most physical: the god isn't in heaven, the god is in the wood, and the wood moves itself.
 
-![Crowds during the Dajia pilgrimage press around Mazu's divine sedan chair, with bearers in red hats pushing the poles forward](/article-images/culture/dajia-mazu-pilgrimage-palanquin-2021.webp)
-_The April 2021 Dajia Mazu Pilgrimage, where the divine sedan chair is surrounded by crowds in downtown Dajia. Photo: Mazubee / Wikimedia Commons, CC BY-SA 4.0_
+![Crowds on Dajia streets press around the Mazu palanquin, red-capped bearers gripping the poles pushing forward](/article-images/culture/dajia-mazu-pilgrimage-palanquin-2021.webp)
+_April 2021 Dajia Mazu pilgrimage, the palanquin surrounded by crowds in downtown Dajia. Photo: Mazubobee / Wikimedia Commons, CC BY-SA 4.0_
 
-In recent years, the pilgrimage has become increasingly complex. In 2016, "Mazu culture" was written into China's "13th Five-Year Plan" and the "Belt and Road Initiative"; in 2018, a Fujian delegation proposed establishing a national-level leadership body—composed of the United Front Work Department, the Taiwan Affairs Office, the Ministry of Culture, and the Fujian Provincial Committee—to promote Mazu culture[^13]. The CCP has packaged Mazu as a "Goddess of Peace across the Strait," sponsoring cross-strait pilgrimage groups. The issue is that most Mazu believers in Taiwan simply want to worship Mazu without being represented by anyone. There is no consensus within the pilgrimage procession on whether "Mazu is a United Front weapon."
+In recent years the pilgrimage has grown increasingly complex. In 2016, "Mazu culture" was written into China's "13th Five-Year Plan" and "Belt and Road Initiative"; in 2018 a Fujian delegation proposed establishing a national-level leadership body composed of the United Front Work Department, Taiwan Affairs Office, Ministry of Culture, and Fujian Provincial Committee to promote Mazu culture development[^13]. The CCP packages Mazu as the "Goddess of Peace Across the Strait" and sponsors cross-strait pilgrimage groups. The problem is, Taiwan's Mazu devotees mostly just want to worship Mazu, not be represented by anyone. "Is Mazu a united-front weapon?" — the pilgrimage procession has no consensus on this question.
 
-> **📝 Curator's Note:** In Taiwan, Mazu is simultaneously religion, culture, tourism, and politics. China wants to turn her into a symbol of "both sides belonging to one China," while Taiwanese believers use the annual million-person march to turn her into "the goddess of our own island." A deity can be several things at once; in Taiwan, this is not a contradiction, but a tacit understanding.
+> **📝 Curator's note:** In Taiwan Mazu is simultaneously religion, culture, tourism, and politics. China wants to make her a symbol of "both sides belong to one China"; Taiwan devotees use a million people walking every year to make her "our island's own god." A god can be several things at once — in Taiwan that's not a contradiction, it's a tacit understanding.
 
-### Three Religions Under One Roof
+### Three Teachings Sharing One Roof
 
-Walking into Taipei's Bangka Longshan Temple, you will encounter a scene that is difficult for outsiders to grasp: the main hall primarily worships Guanyin Bodhisattva (Buddhism), while one side of the rear hall is dedicated to Mazu (Taoism/folk religion), and the other to Wenchang Dijun (Taoism, god of examinations). The side halls also house Yuexia Laoren (folk religion, god of marriage), Zhusheng Niangniang (goddess of childbirth), and Guan Sheng Di Jun (god of wealth and martial prowess)[^21]. One temple, at least seven deities, belonging to three different religious systems. Taiwanese people do not find this conflicting.
+Step into Taipei's Mengjia Longshan Temple and you'll see a scene outsiders find hard to comprehend: the main hall enshrines Guanshiyin Bodhisattva (Buddhism), the rear hall has Tianshang Shengmu Mazu (Daoism/folk belief) on one side and Wenchang Dijun (Daoism, governing exam fortune) on the other, side halls also hold Yuexia Laoren (folk belief, governing marriage), Zhusheng Niangniang (granting children), Guansheng Dijun (martial wealth god)[^21]. One temple, at least seven deities, belonging to three religious systems. Taiwanese don't see a conflict.
 
-![The main hall of Bangka Longshan Temple lights up at dusk, with worshippers standing by the incense burner in front of the hall](/article-images/culture/mengjia-longshan-temple-main-hall-2022.webp)
-_The main hall of Bangka Longshan Temple at dusk in 2022; Guanyin Bodhisattva is the primary deity, while Mazu and Wenchang Dijun are worshipped in the rear hall. Photo: Yu tptw / Wikimedia Commons, CC BY-SA 4.0_
+![Evening lights illuminate the main hall of Mengjia Longshan Temple, worshippers standing by the incense burner](/article-images/culture/mengjia-longshan-temple-main-hall-2022.webp)
+_2022 evening at Mengjia Longshan Temple main hall, primary deity Guanshiyin Bodhisattva, rear hall further enshrining Mazu, Wenchang Dijun, etc. Photo: Yu tptw / Wikimedia Commons, CC BY-SA 4.0_
 
-This is the most unique aspect of Taiwanese faith: **"The Union of Three Teachings" is not a philosophy; it is a spatial arrangement.** Buddhists, Taoists, and folk religion practitioners enter the same temple and worship their respective gods without finding each other objectionable. A 2019 survey by Academia Sinica also reflected this hybridity: 49.3% of the population follows traditional folk religions, 14% follow Buddhism, 12.4% follow Taoism, 5.5% are Protestant, 2.1% are I-Kuan Tao, and 1.3% are Catholic[^29]. In practice, however, one person might simultaneously worship Mazu, seek blessings from Guanyin, and visit a _Tudigong_ temple during festivals; this is not apostasy, but daily life.
+This is the most distinctive feature of Taiwan's faith: **the unity of three teachings isn't philosophy, it's spatial arrangement**. Buddhists, Daoists, and folk believers enter the same temple, each worshipping their own deity, none looking askance at the others. A 2019 Academia Sinica survey reflects this mixture: 49.3% of the populace professes traditional folk religion, 14% Buddhism, 12.4% Daoism, 5.5% Protestantism, 2.1% Yiguandao, 1.3% Catholicism[^29]. But in practice, one person may simultaneously worship Mazu, pray to Guanyin, and visit Tudigong on holidays — this isn't apostasy, it's daily life.
 
-How did this mixture arise? Historically, after the 17th century, maritime immigrants brought gods from their respective ancestral homes. As island space was limited and it was impossible to build enough independent temples, deities were placed together. Over time, functional division of labor rather than sectarian distinction became the dominant logic: seek Wenchang for exams, Yuelaoren for marriage, Guan Gong for business, Mazu for peace, and Zhusheng Niangniang for children. Each god has a specialty, and believers worship according to their needs, regardless of sect.
+How did this mixture arise? Historical context: post-seventeenth-century immigrants brought their hometown deities across the sea; island space was limited, too many independent temples couldn't be built, so the deities were placed together. Over time, functional division rather than sectarian boundaries became the governing logic: exams → Wenchang, marriage → Yuexia, business → Guangong, peace → Mazu, children → Zhusheng Niangniang — each deity has a specialty, believers worship according to need, no sectarian talk.
 
-One post-war event made this mixture even more explicit. On May 31, 1945, US forces bombed Taipei; the main hall of Longshan Temple was destroyed, but the Guanyin Bodhisattva statue inside remained intact amidst the rubble[^30]. At the time, folk religion practitioners, Buddhists, and Taoists who had worshipped this Guanyin all viewed it as a miracle. The deity did not distinguish between religions, and neither did the miracle.
+One postwar event made this mixture even more explicit. On May 31, 1945, U.S. forces bombed Taipei; Longshan Temple's main hall was destroyed, but the Guanyin statue inside remained unscathed amid the rubble[^30]. At the time, folk believers, Buddhists, and Daoists who had worshipped this Guanyin all took it as a miracle. The statue didn't distinguish religions; the miracle didn't either.
 
-> **📝 Curator's Note:** Westerners often ask, "What religion do Taiwanese people actually believe in?" This question is flawed because it assumes the premise that "one person can only belong to one religion." But for Taiwanese people, "what you believe" and "what you worship" are two different things. You can claim to be a Buddhist your whole life, but still visit a _Tudigong_ temple during the Lunar New Year, go to Wenchang before an exam, or worship Guan Gong when doing business. This is not disloyalty; it is division of labor.
+> **📝 Curator's note:** Westerners often ask "what religion do Taiwanese actually believe in" — the question itself is wrong, because it presupposes "a person can only believe in one religion." But for Taiwanese, "what you believe" and "what you worship" are two different things. You can call yourself a Buddhist your whole life, yet still worship Tudigong on the second day of the New Year when visiting your maternal home, pray to Wenchang before exams, and worship Guangong for business. This isn't disloyalty, it's division of labor.
 
-### From Ban to Legality: I-Kuan Tao's 34-Year Journey
+### From Suppression to Legality: Yiguandao Walked 34 Years
 
-In 1953, the Kuomintang government ordered a ban on I-Kuan Tao, citing "involvement in superstition and disturbance of local public order"[^31]. This religion, which originated in Shandong, China, and integrates Confucianism, Buddhism, and Taoism, went underground in Taiwan, maintained through oral tradition. For thirty-four years, its number of followers only grew.
+In 1953, the Nationalist government ordered the suppression of Yiguandao on grounds of "involving superstition and undermining local public order"[^31]. This religion, originating in Shandong, China, and blending Confucianism, Buddhism, and Daoism, went underground in Taiwan, maintained by word of mouth — for thirty-four years its adherents only grew.
 
-In 1987—the same year Taiwan lifted martial law: forty legislators signed a petition calling on the government to legalize I-Kuan Tao. In March 1988, the "Chung Hua Ming Kuo I-Kuan Tao Association" was established[^32]. I-Kuan Tao became **the first religion in post-war Taiwan to transition from illegal to legal**: its lobbying efforts actually began months before the lifting of martial law (July 15, 1987). As of March 2018, there were approximately 800,000 recorded I-Kuan Tao followers in Taiwan[^33].
+1987: the same year Taiwan lifted martial law: forty legislators jointly petitioned the government to legalize Yiguandao. In March 1988, the "Republic of China Yiguandao General Association" was established[^32]. Yiguandao became **the first religion in postwar Taiwan to go from illegal to legal**: the lobbying began months before martial law was actually lifted (July 15, 1987). As of March 2018, Taiwan had roughly 800,000 recorded Yiguandao adherents[^33].
 
-The characteristics of I-Kuan Tao include strict vegetarianism, the union of the three teachings, and global expansion. It has dharma halls in over 80 countries[^34] and advocates a unique eschatology involving the "Three Eras" and the "Three Buddhas." For outsiders, its most recognizable feature is: the food at I-Kuan Tao centers is delicious, entirely vegetarian, free, and they will not force you to convert.
+Yiguandao's hallmarks are strict vegetarianism + unity of three teachings + global expansion. It has _daochang_ (halls) in over 80 countries[^34], advocating distinctive eschatological views like "Three Periods of the Final Kalpa" and "Three Buddhas Appearing in Succession." But to outsiders the most understandable trait is: Yiguandao halls serve excellent food, all vegetarian, free, and they don't pressure you to join.
 
-> **📝 Curator's Note:** The history of I-Kuan Tao is a microcosm of religious liberalization in Taiwan. A religion banned by the state for thirty-four years did not disappear; instead, it accumulated grassroots mobilization energy during its underground period. On the eve of martial law, it became a litmus test for political reform—whether "this underground religion can be legalized" became an indicator of the government's openness. Today, I-Kuan Tao is one of the mainstream religions, but what it taught Taiwan was more than just religion; it was that "political suppression cannot kill faith."
+> **📝 Curator's note:** Yiguandao's history is a microcosm of Taiwan's religious liberalization. A religion suppressed by the state for thirty-four years didn't disappear — it accumulated grassroots mobilization energy underground; on the eve of lifting martial law it became a test stone for political reform — "can this underground religion be legalized" became the gauge of government openness. Today Yiguandao is a mainstream religion, but what it taught Taiwan isn't just religion — it's that "political suppression cannot kill faith."
 
-### Post-War Emergence: The Four Great Buddhist Mountains
+### Postwar New Rise: The Four Great Buddhist Mountains
 
-If _Wangye_ and Mazu represent the fears of maritime immigrants, emerging Buddhism represents **another need in post-war Taiwanese society**: following urbanization, economic growth, and widespread education, people required more than just peace and wealth; they required meaning.
+If Wangye and Mazu represent the fears of cross-strait immigrants, the new Buddhist movements represent **another kind of need in postwar Taiwan society**: after urbanization, economic growth, and universal education, people needed not just peace and fortune, but meaning.
 
-The "Four Great Buddhist Mountains" rose within this context:
+Four great Buddhist mountains arose in this context:
 
-- **Tzu Chi Foundation** (est. 1966, Hualien): Master Cheng Yen started with thirty housewives saving "fifty cents a day"[^7]. Today, Tzu Chi has volunteers in 68 countries and provides aid in 136 countries[^35]. "For Buddhism, for sentient beings" is the core spirit of Tzu Chi.
-- **Fo Guang Shan** (est. 1967, Dadu, Kaohsiung): Master Hsing Yun began construction at Majuchuan in Dadu, advocating "Humanistic Buddhism"—that the Buddha's teachings are not in the mountains, but in the human world. The foundation has since established over 300 temples and 16 Buddhist colleges worldwide, as well as Nan Hua University, Fo Guang University, and the Buddha Museum[^36]. Master Hsing Yun passed away at Fo Guang Shan on February 5, 2023, at the age of 97[^37].
-- **Dharma Drum Mountain** (est. 1989, Jinshan): Founded by Master Sheng Yen. In 1990, he unveiled the mission to "enhance the quality of human life and build a Pure Land on earth"; in 1992, he proposed the concept of "spiritual environmentalism" (_xīnlíng huánbǎo_)[^38]: extending environmental protection from the material level to the spiritual level, which became an important cultural term in post-war Taiwan.
-- **Chung Tai Chan Monastery** (Puli): Master Wei Jue founded Lingquan Temple in 1987 based on the foundation of Wei Jue Chan Temple[^39]. Chung Tai Chan Monastery was officially completed on September 1, 2001: "Following three years of planning and seven years of construction starting from 1992"[^40], making it over thirty years later than the other three major groups. This generational gap also shaped its distinct Zen-centric approach. Master Wei Jue passed away on April 8, 2016, at the age of 90.
+- **Tzu Chi Foundation** (1966, Hualien): Master Cheng Yen started with thirty housewives "saving fifty cents a day"[^7]. Today Tzu Chi has volunteers in 68 countries and provides aid in 136 countries[^35]. "For Buddhism, for all beings" is Tzu Chi's core spirit.
+- **Fo Guang Shan** (1967, Dashu, Kaohsiung): Master Hsing Yun broke ground at Mazu Garden in Dashu, advocating "Humanistic Buddhism" — the Dharma isn't in the mountains, it's in the human world. Subsequently established over 300 temples and centers worldwide, 16 Buddhist colleges, founded Nan Hua University, Fo Guang University, and the Buddha Museum[^36]. Master Hsing Yun passed away at 5:00 p.m. on February 5, 2023, at the Chuan Deng Lou Kaishan Liao of Fo Guang Shan, aged 97[^37].
+- **Dharma Drum Mountain** (1989, Jinshan): Founded by Master Sheng Yen. 1990 unveiled "Uplifting the Character of Humanity, Building a Pure Land on Earth"; 1992 proposed the concept of "Spiritual Environmental Protection"[^38]: extending environmental protection from the material level to the spiritual level, one of the important cultural terms of postwar Taiwan.
+- **Chung Tai Chan Monastery** (Puli): Venerable Master Wei Jue founded Lingquan Temple in 1987 on the basis of Wei Jue Chan Temple[^39]. Chung Tai Chan Monastery was formally completed on September 1, 2001: "three years of planning from 1992, seven years of construction"[^40] — more than thirty years later than the other three mountains. This generational gap also shaped its very different Chan-meditation-focused approach compared to the first three. Venerable Master Wei Jue passed away on April 8, 2016, aged 90.
 
-The four groups employ different strategies regarding church-state relations: Tzu Chi "does not discuss politics, only charity"; the Presbyterian Church "actively participates in democratic transition"; and Fo Guang Shan "participates moderately while maintaining dialogue with both sides of the Strait." Even within religious groups, the spectrum is wide.
+The four mountains each have different religion-state relationship strategies: Tzu Chi "doesn't talk politics, only does charity"; the Presbyterian Church "actively participated in democratic transition"; Fo Guang Shan "moderate participation, maintaining dialogue with both sides of the strait." Same category of religious organizations, but the spectrum stretches wide.
 
 ### Dr. Maxwell's Medical Bag: 160 Years of Christianity in Taiwan
 
-On May 28, 1865, Dr. James Laidlaw Maxwell, a missionary from the Church of Scotland, landed in Takao (modern-day Kaohsiung) in southern Taiwan. On June 16, he began preaching and practicing medicine on Kashi Street, just outside the West Gate of the Taiwan Prefecture's walled city[^41]. This was the starting point of Protestantism in Taiwan.
+On May 28, 1865, Dr. James Laidlaw Maxwell, a missionary of the Presbyterian Church of Scotland, landed at Takow (now Kaohsiung) in southern Taiwan, and on June 16 began preaching and practicing medicine at Kansai Street outside the West Gate of Taiwan-fu[^41]. This was the starting point of Protestant Christianity in Taiwan.
 
-![Black and white portrait of James Laidlaw Maxwell, with white hair and beard, wearing round glasses and a dark suit with a bowtie](/article-images/culture/james-laidlaw-maxwell-portrait-undated.webp)
-_Portrait of James Laidlaw Maxwell (1836–1921), year of photograph unknown. Public domain, Wikimedia Commons_
+![James Laidlaw Maxwell black-and-white portrait, white hair and beard, round glasses, dark suit with bow tie](/article-images/culture/james-laidlaw-maxwell-portrait-undated.webp)
+_James Laidlaw Maxwell (1836–1921), portrait, date unknown. Public domain, Wikimedia Commons_
 
-Seven years later, on March 7, 1872, George Leslie Mackay of the Canadian Presbyterian Church landed in Tamsui, initiating northern missionary work[^42]. The Oxford College established by Mackay in Tamsui (1882) was one of the prototypes of modern education in Taiwan. Mackay Hospital, Chang Jung Christian College, Tamkang High School, and Truth University: these institutions still operating today were all built upon the foundations laid by the Presbyterian Church in the late 19th century.
+Seven years later, on March 7, 1872, George Leslie Mackay of the Canadian Presbyterian Mission landed in Tamsui, opening missionary work in the north[^42]. The Oxford College Mackay founded in Tamsui (1882) was one of the prototypes of modern education in Taiwan. Mackay Hospital, Chang Jung High School, Tamkang High School, Aletheia University — these institutions still operating today were all founded on groundwork laid by the Presbyterian Church in the late 19th century.
 
-What makes the Presbyterian Church very different from other religions is that **it directly intervenes in politics**. On August 16, 1977, the Presbyterian Church in Taiwan issued the "Declaration on Human Rights," publicly calling on the government to "take effective measures to make Taiwan a new and independent state"[^43]. At that time, Taiwan was still under martial law; advocating for independence publicly carried the risk of imprisonment. The Presbyterian Church became one of the few local civil society groups capable of speaking out publicly before the lifting of martial law.
+Where the Presbyterian Church differed from other religions was this: **it intervened directly in politics**. On August 16, 1977, the Presbyterian Church in Taiwan issued its _Human Rights Declaration_, publicly urging the government to "take effective measures to make Taiwan a new and independent country"[^43]. At the time Taiwan was still under martial law; advocating independence openly risked imprisonment. The Presbyterian Church became one of the few local civil society groups able to speak publicly before the lifting of martial law.
 
-Catholicism also left its mark: Fu Jen Catholic University, Mackay Hospital (through early cooperation), and the White Cloud Foreign Mission Society, which has long been dedicated to serving indigenous tribes in Taitung[^44]. While these institutions are not as large in scale as the "four major Buddhist mountains," their contributions to rural healthcare, education, and social welfare have been profound.
+The Catholic Church also left its mark: Fu Jen Catholic University, Mackay Hospital (early cooperation), and the Bethlehem Mission Society's long-term service in Indigenous communities in Taitung[^44]. These institutions are smaller in scale than the four major Buddhist organizations, but their contributions to rural healthcare, education, and social welfare are profound.
 
-> **📝 Curator's Note:** In its 160 years in Taiwan, Christianity has never been a majority (population ratio is approximately 5-6%), but its influence far exceeds its number of believers. It brought modern education, modern medicine, women's education, the transcription of indigenous languages, the vernacular movement, and human rights discourse—these are not matters for a temple hall; they are the infrastructure of an entire society. The influence of a religion lies not in how many people worship its gods, but in how much it does that this society did not originally have.
+> **📝 Curator's Note:** Christianity in Taiwan for 160 years has never been a majority (about 5–6% of the population), but its influence far exceeds its numbers. It brought modern education, modern medicine, women's education, Indigenous writing systems, the Pe̍h-ōe-jī movement, human rights discourse — none of these happened inside a main hall; they are the infrastructure of an entire society. A religion's influence lies not in how many worship its gods, but in how many things it did that the society previously lacked.
 
-### Xingtian Temple Bans Incense: When Piety Meets PM2.5
+### Xingtian Temple Removes Incense Burners: When Piety Meets PM2.5
 
-At 3:00 AM on August 26, 2014, workers from Xingtian Temple removed the two large incense burners in front of the main hall and fifteen offering tables[^14]. Taiwan's first major temple with six million annual visitors—dedicated to Guansheng Didi (Guan Yu)—announced a ban on burning incense. This was the largest reform of a temple in half a century[^15].
+At 3 a.m. on August 26, 2014, Xingtian Temple sent workers to remove the two large incense burners and fifteen offering tables in front of the main hall[^14]. Taiwan's first temple with six million annual visitors, primarily enshrining Lord Guan, announced an incense ban. This was the largest temple reform in half a century[^15].
 
-![Front view of Xingtian Temple Taipei Main Temple, featuring red doors and stone dragon pillars, with highly upturned roof ridges](/article-images/culture/xingtian-temple-taipei-facade-2016.webp)
-_The Taipei Main Temple of Xingtian Temple in 2016, the second year after the incense ban. Photo: Peter C in Toronto Canada / Wikimedia Commons, CC BY 2.0_
+![Xingtian Temple Taipei main hall facade, red gates and stone dragon columns, roof ridges curving upward](/article-images/culture/xingtian-temple-taipei-facade-2016.webp)
+_Xingtian Temple Taipei Main Hall in 2016, second year after the incense ban. Photo: Peter C in Toronto Canada / Wikimedia Commons, CC BY 2.0_
 
-The context behind the decision: The Environmental Protection Administration reported that 90,000 to 220,000 tons of joss paper are burned annually (the B-section source cites 240,000 metric tons); PM2.5 levels around temples can reach 45 $\mu$g/m³, three times the national standard[^17]. Dharma Drum Mountain took a more radical approach: replacing burning with large screens playing videos of joss paper being burned[^18].
+The background to the decision: the Environmental Protection Administration estimated 90,000–220,000 metric tons of joss paper burned annually (Source B writes 240,000 metric tons); PM2.5 around temples reached 45 μg/m³, three times the national standard[^17]. Dharma Drum Mountain went further: replacing burning with large-screen videos of joss paper combustion[^18].
 
-However, reactions were polarized[^16]. Traditionalists believed that "without incense, there is no efficacy," arguing that "if the gods cannot smell the incense, how will they know you have come to worship?" Younger believers and environmentalists, on the other hand, felt that "someone has finally changed things." The figures one year later were interesting: Xingtian Temple's **number of worshippers did not decrease; instead, it rose**—with more families bringing children, more non-smoking young people, and more middle-aged or elderly people with allergies.
+But reactions were polarized[^16]. Traditionalists argued "no incense means no efficacy" and "if the gods can't smell incense, how do they know you're here to worship." Younger believers and environmentalists felt "finally someone changed things." A year later the numbers were interesting: Xingtian Temple's **visitor numbers did not fall — they rose** — more families with children, more non-smoking young people, more allergy-prone middle-aged and elderly.
 
-This event revealed a fundamental issue: **the form and the essence of religious rituals can be separated**. Incense is not religion itself; it is its physical manifestation. The manifestation can change, but the gods remain. Once people accept this, there is room for temple reform.
+This episode revealed a fundamental issue: **the form and substance of religious ritual can be separated**. Incense is not religion itself; it is religion's physical manifestation. The manifestation can change; the gods remain. Once people accept this, space opens for temple reform.
 
-### Divination Slips, Temple Committees, and Democratic Practice on an Island
+### Fortune Sticks, Temple Management Committees, and an Island's Democratic Practice
 
-Finally, two things that receive less attention.
+Finally, two less-noticed matters.
 
-**First is the divination slips (_qian-shi_)**. The system of divination slips in Taiwan's temples is actually one of the world's earliest "free psychological counseling systems." A young person experiencing a breakup, a middle-aged person who is unemployed, or an elderly person who is ill can walk into a temple, shake the divination cylinder, draw a four-line poem, and chat with a volunteer to interpret it. The slip itself may be ambiguous, but the process of interpretation involves listening, being heard, and receiving advice. There are no registration fees and no appointments required[^19].
+**First, fortune sticks**. The fortune-stick system in Taiwan's temples is arguably one of the world's earliest "free psychological counseling systems." A heartbroken young person, an unemployed middle-aged person, an ailing elder can enter a temple, shake the cylinder, draw a four-line poem, and chat with a volunteer interpreter. The poem itself may be ambiguous, but the interpretation process is listening, being listened to, being advised. No registration fee, no appointment[^19].
 
-![The divination area at Beigang Chaotian Temple; a hand holds a pair of _jiaobei_ (moon blocks) toward a grid cabinet containing slips, with a cylinder full of wooden sticks in the foreground](/article-images/culture/beigang-chaotian-temple-fortune-sticks-2016.webp)
-_The divination area at Beigang Chaotian Temple in 2016; a hand holds a pair of \_jiaobei_, and behind it is a grid cabinet storing slips by number. Photo: Winston110063002 / Wikimedia Commons, CC BY-SA 4.0\_
+![Beigang Chaotian Temple fortune-stick area, a hand holding a pair of divination blocks toward cabinets holding poems, foreground cylinder filled with wooden sticks](/article-images/culture/beigang-chaotian-temple-fortune-sticks-2016.webp)
+_2016 Beigang Chaotian Temple fortune-stick area, hand holding divination blocks, rear cabinets storing poems by number. Photo: Winston110063002 / Wikimedia Commons, CC BY-SA 4.0_
 
-**Second is the temple management committee**. The system of temple management committees in Taiwan—where individuals vote to elect a chairperson, vice-chairperson, and general manager—is actually a practice of grassroots democracy that has existed in Taiwan since the Qing Dynasty[^22]. It predates parliaments, political parties, and even the household registration system. A small temple might manage NT$10 million in donations, a piece of land, and a group of believers, all of which must operate through democratic mechanisms. Of course, this also means temple politics can be quite "dark"—factional struggles, vote-buying, and links to local politics[^23]. But it at least leaves us with one fact: Taiwanese people did not start voting in 1996; they had been learning how to do it for hundreds of years in the small temples at their street corners.
+**Second, temple management committees**. Taiwan's temple management committee system — one person, one vote electing chair, vice chair, and secretary-general — is actually a grassroots democratic practice that existed in Qing-era Taiwan[^22]. Earlier than legislatures, earlier than political parties, earlier than household registration. A small temple may manage tens of millions in offering money, a plot of land, a community of believers — all operated through democratic mechanisms. Of course, this also means temple politics can be dirty — factional struggles, vote-buying, ties to local politics[^23]. But it at least leaves one fact: Taiwanese didn't start voting in 1996; they learned it centuries ago at the little temple on the lane corner.
 
 ### From Fear to Freedom
 
-Returning to the contrast mentioned at the beginning: an island with the highest temple density in the world and a religious freedom ranking second in Asia, yet the historical origins of its two most famous folk beliefs are both related to plague and death.
+Return to the opening contrast: the island with the world's highest temple density and Asia's second-highest religious freedom ranking — the two popularly paired faiths' historical origins both trace to plague and death.
 
-In the 2025 Freedom House report on global freedom, Taiwan ranked second in Asia with a score of 94 (second only to Japan)[^45]. This ranking includes multiple dimensions such as religious freedom, freedom of expression, and freedom of association. Contrast this with three hundred years ago—those military immigrants who tied deity statues to their boats and gambled with their lives to cross the sea could probably never have imagined that their descendants would live on an island like this: where one can freely believe in any religion, freely choose not to believe in any religion, or practice all religions or none at all.
+The 2025 Freedom House Global Freedom Report ranks Taiwan second in Asia (after Japan) with 94 points[^45]. This ranking covers religious freedom, freedom of speech, freedom of assembly, and other dimensions. Contrast with three hundred years ago — those military settlers who lashed deity statues to ships and risked their lives crossing the sea could hardly imagine their descendants living on such an island: free to believe any religion, free to believe none, free to worship all three teachings or none at all.
 
-The Bao'an Temple restored by Liao Wu-chih hosts the _Baosheng_ Cultural Festival every year, combining art exhibitions, concerts, and academic lectures[^24]. A temple built two hundred years ago by immigrants from Tong'an through the worship of _Baosheng Dadi_ (Great Emperor of Life Protection) has become one of Taipei's cultural centers today. The deity statue remains, but there is now a jazz band beside it.
+Bao'an Temple, restored by Liao Wu-chih, today hosts the annual Baosheng Cultural Festival, combining art exhibitions, concerts, and academic lectures[^24]. A temple built two centuries ago by Tong'an immigrants bringing the Baosheng Dadi faith has become one of Taipei's cultural centers. The statues remain, but now a jazz band plays beside them.
 
-Taiwan's history of faith began the moment the 17th-century military immigrants stepped off their boats and has traveled all the way to the incense-free temples, spiritual environmentalism, Humanistic Buddhism, and the second-place Freedom House ranking of 2025. There has been no break; every era has added something new onto the existing foundation. _Wangye_ (Plague Gods) transformed from gods of pestilence into gods of peace; _Mazu_ (the sea goddess) transformed from a sea goddess into an omnipotent deity; and _Tudigong_ (the Earth God) transformed from a field deity into a god of commerce. The gods do not die; they change jobs.
+Taiwan's faith history begins the moment 17th-century military settlers stepped ashore, running through 2025's incense-ban megatemple, spiritual environmentalism, Humanistic Buddhism, Freedom House #2. The thread never broke; each era added something new on the old foundation. Wangye transformed from plague god to peace god; Mazu from sea goddess to universal deity; Tudigong from field god to business god. Gods don't die; they change jobs.
 
-The fears of those who crossed the sea in the 17th century—fear of the "Black Water Ditch," fear of plague, fear of clan warfare, and fear of natural disasters—have not truly disappeared. They have been transformed into over 12,000 temples, one million people walking for nine days in pilgrimages, volunteers from the four major Buddhist sects spread across the world, the human rights declarations insisted upon by the Presbyterian Church, and the legalization of _I-Kuan Tao_ after thirty-four years in the underground.
+Those 17th-century seafaring fears — fear of the Black Water Ditch, fear of plague, fear of armed feuds, fear of natural disasters — never truly vanished. They were transformed into 12,000-plus temples, a million people walking nine days in pilgrimage processions, volunteers from the four major Buddhist organizations spanning the globe, the Presbyterian Church's persistent human rights declarations, Yiguandao's legalization after 34 years underground.
 
-Fear never disappears; it simply grows into the shape of faith.
+Fear never disappeared; it merely grew into the shape of faith.
 
-And this faith has ultimately set the island free.
+And that faith ultimately made the island free.
 
 **Further Reading**
 
-- [Bangka Longshan Temple](/en/culture/mengjia-longshan-temple) — A Guanyin temple for immigrants from the Three Districts; during the Qing Dynasty, it served as a regional headquarters; since 2020, worshippers no longer burn incense.
-- [Taiwanese Overseas Diaspora and Dispersed Communities](/en/society/taiwanese-overseas-and-diaspora) — How _Mazu_, _Wangye_, and _Tudigong_ followed immigrants across the seas to the entire world.
-- [Hakka Culture and Language](/en/culture/hakka-culture-and-language) — The worship of _Yimin Ye_ (Lord Yimin) is the most unique religious practice of the Hakka people in Taiwan.
-- [Social Movements in Taiwan during the Japanese Colonial Period](/en/history/social-movements-during-japanese-rule) — How the colonial government controlled religion, and how religion countered it.
-- [228 Incident](/en/history/228-incident) — The role of the religious community (especially the Presbyterian Church) in Taiwan's political transition after the war.
-- [Chiang Wei-shui](/en/people/chiang-wei-shui) — A physician and revolutionary; his dialogue with religious leaders of the same era.
-- [Taiwanese Sentiment: Do we need Koreans to "like" our posts before we dare say our old houses are beautiful?](/en/culture/taiwanese-sensibility) — One of the places where Taiwan's everyday aesthetics, such as _moshi-zi_ (terrazzo) and iron window lattices, are most frequently preserved is in temples.
+- [Mengjia Longshan Temple](/en/culture/mengjia-longshan-temple) — Sanyi immigrants' Guanyin temple, Qing-era circuit inspection headquarters, incense burning ended by worshippers in 2020
+- [Taiwan's Overseas Compatriots and Diaspora Communities](/en/society/taiwanese-overseas-and-diaspora) — How Mazu, Wangye, Tudigong sailed overseas again with migrants worldwide
+- [Hakka Culture and Language](/en/culture/hakka-culture-and-language) — Yimin Ye belief is the Hakka people's most distinctive religious practice in Taiwan
+- [Social Movements in Taiwan during the Japanese Colonial Period](/en/history/social-movements-during-japanese-rule) — How the colonial government regulated religion, and how religion pushed back
+- [February 28 Incident](/en/history/228-incident) — Post-war religious circles (especially the Presbyterian Church) in political transition
+- [Chiang Wei-shui](/en/people/chiang-wei-shui) — Physician revolutionary, dialogue with contemporary religious leaders
+- [Taiwan Sensibility: Do We Need Koreans to Like It First Before We Dare Say Our Old Houses Are Beautiful?](/en/culture/taiwanese-sensibility) — Terrazzo, wrought-iron window grilles — these everyday Taiwanese aesthetics survive most in temples
 
 ## Image Sources
 
-All seven images in this article are from Wikimedia Commons and have been saved as local files to avoid hotlinking to the source servers:
+The seven images in this article are all from Wikimedia Commons, saved as local files and not hotlinked from the source servers:
 
-- **Cover | Sanchuan Hall of Dalongdong Bao'an Temple (2017)**: Lin Kao-chih, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%BE%8D%E5%B3%92%E4%BF%9D%E5%AE%89%E5%AE%AE20171210_1_(2).jpg>
-- **Burning of the Wang Chuan (King Boat) during the Donggang迎王 (Wang Ye) Festival (2015)**: Oliver515, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Ong-tsun_Taiwan.jpg>
-- **Divine Palanquin for the Dajia Mazu Pilgrimage (2021)**: Mazubobee, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:2021%E5%A4%A7%E7%94%B2%E5%AA%BD%E7%A5%96%E9%81%B6%E5%A2%83_02.jpg>
-- **Main Hall of Bangka Longshan Temple (2022)**: Yu tptw, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Bangka_Lungshan_Temple_main_hall20220617.jpg>
-- **Portrait of George Leslie Mackay**: Photographer unknown, Public domain, cropped to remove original paper frame and inscriptions, <https://commons.wikimedia.org/wiki/File:%E8%8B%B1%E5%9C%8B%E9%95%B7%E8%80%81%E6%95%99%E6%9C%83%E7%AC%AC%E4%B8%80%E4%BD%8D%E9%A7%90%E8%87%BA%E7%81%A3%E5%AE%A3%E6%95%99%E5%B8%AB%E9%A6%AC%E9%9B%85%E5%90%84%E7%89%A7%E5%B8%AB%EF%BC%88James_Laidlaw_Maxwell,_MD).jpg>
+- **Cover｜Sanchuan Hall of Dalongdong Bao'an Temple (2017)**: Lin Kao-chih, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%BE%8D%E5%B3%92%E4%BF%9D%E5%AE%89%E5%AE%AE20171210_1_(2).jpg>
+- **Donggang King Boat Festival Burning the King Boat (2015)**: Oliver515, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Ong-tsun_Taiwan.jpg>
+- **Dajia Mazu Pilgrimage Divine Palanquin (2021)**: Mazubobee, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:2021%E5%A4%A7%E7%94%B2%E5%AA%BD%E7%A5%96%E9%81%B6%E5%A2%83_02.jpg>
+- **Main Hall of Mengjia Longshan Temple (2022)**: Yu tptw, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Bangka_Lungshan_Temple_main_hall20220617.jpg>
+- **Portrait of James Laidlaw Maxwell**: Photographer unknown, public domain, original paper frame and inscriptions cropped, <https://commons.wikimedia.org/wiki/File:%E8%8B%B1%E5%9C%8B%E9%95%B7%E8%80%81%E6%95%99%E6%9C%83%E7%AC%AC%E4%B8%80%E4%BD%8D%E9%A7%90%E8%87%BA%E7%81%A3%E5%AE%A3%E6%95%99%E5%B8%AB%E9%A6%AC%E9%9B%85%E5%90%84%E7%89%A7%E5%B8%AB%EF%BC%88James_Laidlaw_Maxwell,_MD).jpg>
 - **Xingtian Temple Taipei Main Temple (2016)**: Peter C in Toronto Canada, CC BY 2.0, <https://commons.wikimedia.org/wiki/File:2016-05-03_Xingtian_Temple,_Taipei_(cropped).jpg>
-- **Divination area of Beigang Chaotian Temple (2016)**: Winston110063002, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%B8%AF%E6%9C%9D%E5%A4%A9%E5%AE%AE%E9%9D%88%E7%B1%A4%E6%8A%BD%E7%B1%A4%E8%99%95.jpg>
+- **Fortune-Telling Area of Beigang Chaotian Temple (2016)**: Winston110063002, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%B8%AF%E6%9C%9D%E5%A4%A9%E5%AE%AE%E9%9D%88%E7%B1%A4%E6%8A%BD%E7%B1%A4%E8%99%95.jpg>
 
 ## References
 
-[^1]: [Dalongdong Bao'an Temple UNESCO Restoration Full Record](https://www.baoan.org.tw/unesco.php?lang=en) — The official complete record of the restoration process conducted by Liao Wu-chih's team from 1995 to 2002
+[^1]: [Dalongdong Bao'an Temple UNESCO Restoration Full Record](https://www.baoan.org.tw/unesco.php?lang=en) — Official complete record of the 1995-2002 restoration process by the Liao Wu-chih team.
 
-[^2]: [Taipei Times: Liao Wu-chih, Bao'an Temple savior](https://www.taipeitimes.com/News/taiwan/archives/2009/10/06/2003455293) — An interview with Liao Wu-chih regarding the decision-making process of self-raising funds for seven years of restoration without accepting government funding
+[^2]: [Taipei Times: Liao Wu-chih, Bao'an Temple savior](https://www.taipeitimes.com/News/taiwan/archives/2009/10/06/2003455293) — Interview with Liao Wu-chih, detailing the decision-making process of seven years of self-funded restoration without government funding.
 
-[^3]: [Dalongdong Bao'an Temple — Wikipedia](https://en.wikipedia.org/wiki/Dalongdong_Baoan_Temple) — The original source of the UNESCO Asia-Pacific Awards for Cultural Heritage Conservation jury report and the description of it as a 'community-based restoration model'
+[^3]: [Dalongdong Bao'an Temple — Wikipedia](https://en.wikipedia.org/wiki/Dalongdong_Baoan_Temple) — Original source for the UNESCO Asia-Pacific Cultural Heritage Conservation Award jury report and the 'community-based restoration model.'
 
-[^4]: [Overview of Temple Registrations (by region and religion), Ministry of the Interior Statistics Query Network](https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0210102&cycle=4&outmode=0&compmode=0&outkind=1&fldlst=111&codspc0=0,2,3,2,6,1,9,1,12,1,15,16,&codspc1=0,18,&ym=11400&ymt=11400) — As of the end of 2025, there were 12,397 registered temples: 9,824 Taoist, 2,277 Buddhist, 243 Yiguandao, and 53 from other religions combined; compared to 12,361 temples at the end of the previous year (2024)
+[^4]: [Temple Registration Overview (by Region and Religion), Ministry of the Interior Statistical Query Website](https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0210102&cycle=4&outmode=0&compmode=0&outkind=1&fldlst=111&codspc0=0,2,3,2,6,1,9,1,12,1,15,16,&codspc1=0,18,&ym=11400&ymt=11400) — As of the end of 2025 (ROC year 114), registered temples totaled 12,397: 9,824 Taoist, 2,277 Buddhist, 243 Yiguandao, and 53 other religions combined; the previous year (ROC year 113) had 12,361.
 
-[^5]: [Convenience Store Turnover in Taiwan Grows Steadily, Expected to Reach New Highs in 2025, Ministry of Economic Affairs Department of Statistics Industrial Economic Statistical Bulletin](https://www.moea.gov.tw/mns/dos/bulletin/Bulletin.aspx?kind=9&html=1&menu_id=18808&bull_id=16710) — Published on October 16, 2025; retail news statistics: as of August 2025, there were 14,236 convenience stores across Taiwan, a year-on-year increase of 3.0%
+[^5]: [Domestic Convenience Store Revenue Steady Growth, Expected to Hit New High in 2025, Ministry of Economic Affairs Statistics Department Industrial Economic Statistics Brief](https://www.moea.gov.tw/mns/dos/bulletin/Bulletin.aspx?kind=9&html=1&menu_id=18808&bull_id=16710) — Released on October 16, 2025, citing retail statistics: as of August 2025, there were 14,236 convenience stores nationwide, a 3.0% year-on-year increase.
 
-[^6]: [Tainan tops in temple density — Taipei Times](https://www.taipeitimes.com/News/taiwan/archives/2015/07/15/2003623092) — In 2015, Tainan had 1,641 temples, making it the city with the highest temple density in Taiwan
+[^6]: [Tainan tops in temple density — Taipei Times](https://www.taipeitimes.com/News/taiwan/archives/2015/07/15/2003623092) — In 2015, Tainan had 1,641 temples, the city with the highest temple density in Taiwan.
 
-[^7]: [Tzu Chi Foundation Official Website](https://www.tzuchi.org/) — The founding story of Master Cheng Yen in 1966, starting with 30 housewives 'saving 50 cents a day,' and the spirit of 'for Buddhism, for all living beings'
+[^7]: [Tzu Chi Foundation Official Website](https://www.tzuchi.org/) — The founding story of Master Cheng Yen in 1966 starting with 30 housewives 'saving 50 cents a day' and the spirit of 'for Buddhism, for all beings.'
 
-[^8]: [Ministry of the Interior Religious Landscapes: Dajia Mazu Pilgrimage](https://taiwangods.moi.gov.tw/html/landscape_en/1_0011.aspx?i=39) — Official data regarding the 9-day, 8-night event spanning 4 counties/cities, 21 townships, nearly 100 temples, and 340 kilometers
+[^8]: [Ministry of the Interior's 100 Religious Scenes: Dajia Mazu Pilgrimage](https://taiwangods.moi.gov.tw/html/landscape_en/1_0011.aspx?i=39) — Official data: 9 days and 8 nights, spanning 4 counties/cities and 21 townships, nearly 100 temples, 340 kilometers.
 
-[^9]: [Dajia Mazu Pilgrimage — Wikipedia](https://en.wikipedia.org/wiki/Dajia_Mazu_Pilgrimage) — History and scale statistics regarding its listing by Discovery in 2004 as one of the world's three major religious events
+[^9]: [Dajia Mazu Pilgrimage — Wikipedia](https://en.wikipedia.org/wiki/Dajia_Mazu_Pilgrimage) — History and scale statistics of being listed by Discovery in 2004 as one of the world's three major religious events.
 
-[^10]: [UNESCO Mazu Belief and Customs](https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227) — The official UNESCO page for its inscription on the List of Intangible Cultural Heritage of Humanity in 2009
+[^10]: [UNESCO Mazu Belief and Customs](https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227) — Official UNESCO page for the 2009 inscription of Mazu belief and customs on the Representative List of the Intangible Cultural Heritage of Humanity.
 
-[^11]: [Following Mazu through Taiwan — Taiwan Panorama](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=c895c6bd-8c94-4149-b640-90c28265ff62) — On-site documentation of the supply station culture: 'Mazu is moving, everyone please help'
+[^11]: [Following Mazu through Taiwan — Taiwan Panorama](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=c895c6bd-8c94-4149-b640-90c28265ff62) — On-site documentation of the supply station culture 'Mazu walks, everyone helps.'
 
-[^12]: [Mazu palanquin tradition — Taiwan Panorama](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=c895c6bd-8c94-4149-b640-90c28265ff62) — A record of the pilgrimage tradition where the divine sedan chair moves, turns sharply, and sprints according to Mazu's will
+[^12]: [Mazu palanquin tradition — Taiwan Panorama](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=c895c6bd-8c94-4149-b640-90c28265ff62) — Record of the pilgrimage tradition where the divine palanquin sways, turns sharply, and surges forward according to Mazu's will.
 
-[^13]: [In the Name of Mazu — Oxford Foreign Policy Analysis](https://academic.oup.com/fpa/article/20/3/orae009/7663822) — An academic paper documenting how the CCP incorporated Mazu culture into the '13th Five-Year Plan,' the 'Belt and Road Initiative,' and cross-strait United Front tactics
+[^13]: [In the Name of Mazu — Oxford Foreign Policy Analysis](https://academic.oup.com/fpa/article/20/3/orae009/7663822) — Academic paper documenting the CCP's incorporation of Mazu culture into the '13th Five-Year Plan,' 'Belt and Road Initiative,' and cross-strait united front work.
 
-[^14]: [Xingtian Temple bans incense — Taipei Times](https://www.taipeitimes.com/News/front/archives/2014/08/27/2003598362) — The decision to ban incense, which involved removing two large incense burners and fifteen offering tables at 3:00 AM on August 26, 2014
+[^14]: [Xingtian Temple bans incense — Taipei Times](https://www.taipeitimes.com/News/front/archives/2014/08/27/2003598362) — The incense-ban decision on August 26, 2014 at 3 a.m., removing two large incense burners and fifteen offering tables.
 
-[^15]: [Xingtian Temple — Wikipedia](https://en.wikipedia.org/wiki/Xingtian_Temple) — Mainly dedicated to Guan Sheng Di Jun, with approximately 6 million annual visitors; a record of the largest temple reform in Taiwan over the past half-century
+[^15]: [Xingtian Temple — Wikipedia](https://en.wikipedia.org/wiki/Xingtian_Temple) — Main deity: Guan Sheng Di Jun; annual visitors approx. 6 million; record of Taiwan's largest temple reform in half a century.
 
-[^16]: [Other temples react to Xingtian decision — Taipei Times](https://www.taipeitimes.com/News/taiwan/archives/2014/08/26/2003598308) — A comprehensive report on the polarized reactions of various temples regarding Xingtian Temple's ban on burning incense.
+[^16]: [Other temples react to Xingtian decision — Taipei Times](https://www.taipeitimes.com/News/taiwan/archives/2014/08/26/2003598308) — Comprehensive report on temples' polarized reactions to Xingtian Temple's incense ban.
 
-[^17]: [Temples and PM2.5 pollution — Taipei Times](https://www.taipeitimes.com/News/feat/archives/2022/01/12/2003771194) — EPA statistics show 90,000 to 220,000 tons of joss paper are burned annually; PM2.5 levels around temples reach 45 μg/m³.
+[^17]: [Temples and PM2.5 pollution — Taipei Times](https://www.taipeitimes.com/News/feat/archives/2022/01/12/2003771194) — EPA statistics: 90,000-220,000 tonnes of ghost money burned annually; PM2.5 around temples reaches 45 µg/m³.
 
-[^18]: [Low-carbon worship at Dharma Drum — Taiwan Panorama](https://www.taiwan-panorama.com/en/Articles/Details?Guid=cb3bb54b-9c08-47f7-beec-d93370649a79) — Dharma Drum Mountain's practice of low-carbon worship, replacing physical burning with large screens playing videos of joss paper burning.
+[^18]: [Low-carbon worship at Dharma Drum — Taiwan Panorama](https://www.taiwan-panorama.com/en/Articles/Details?Guid=cb3bb54b-9c08-47f7-beec-d93370649a79) — Dharma Drum Mountain's low-carbon worship practice: using large screens to play videos of burning ghost money instead of physical burning.
 
-[^19]: [Psychological Counseling Aspects of Temple Divination Slips in Taiwan — Folklore Studies Review](https://www.taiwanfolklore.com/) — A sociological analysis of the divination slip system as Taiwan's earliest form of free psychological counseling.
+[^19]: [Psychological Counseling Aspects of Temple Fortune Sticks in Taiwan — Folklore Review](https://www.taiwanfolklore.com/) — Sociological analysis of the fortune-stick system as Taiwan's earliest free psychological counseling system.
 
-[^20]: [Preservation of Temple Jian-Nian Craftsmanship in Taiwan — Bureau of Cultural Heritage](https://www.boch.gov.tw/) — Official records on how traditional Jian-Nian (cut-and-paste) and stone carving techniques were preserved on the island because the Cultural Revolution did not affect Taiwan.
+[^20]: [Preservation of Taiwan Temple Cut-and-Paste Craft — Bureau of Cultural Heritage](https://www.boch.gov.tw/) — Official record of the most complete preservation on the island of traditional cut-and-paste stone carving techniques, unaffected by the Cultural Revolution.
 
-[^21]: [Bangka Longshan Temple Official Website](https://www.lungshan.org.tw/) — Historical records of the May 31, 1945 US air raid, noting that the Guanyin Bodhisattva statue remained intact amidst the rubble.
+[^21]: [Mengjia Longshan Temple Official Website](https://www.lungshan.org.tw/) — Historical record of the May 31, 1945 US air raid, where the Guanyin statue remained intact amidst the rubble.
 
-[^22]: [Temple Management Committee System in Taiwan — Institute of Ethnology, Academia Sinica](https://www.ioe.sinica.edu.tw/) — Academic research on the Temple Management Committee system, which practices democracy through a one-person, one-vote system, and its existence in Taiwan since the Qing Dynasty.
+[^22]: [Taiwan Temple Management Committee System — Academia Sinica Institute of Ethnology](https://www.ioe.sinica.edu.tw/) — Academic research on the temple management committee system implementing one-person-one-vote democracy, which existed in Qing-era Taiwan.
 
-[^23]: [Temple Politics and Local Factions — The Reporter](https://www.twreporter.org/) — A collection of investigative reports on temple factional struggles, vote-buying, and their links to local politics.
+[^23]: [Temple Politics and Local Factions — The Reporter](https://www.twreporter.org/) — Collection of investigative reports on temple factional struggles, vote-buying, and ties to local politics.
 
-[^24]: [Dalongdong Baosheng Cultural Festival](https://www.baoan.org.tw/) — A representative case of temple cultural transformation, combining art exhibitions, concerts, and academic lectures.
+[^24]: [Dalongdong Baoan Cultural Festival](https://www.baoan.org.tw/) — Representative case of temple cultural transformation combining art exhibitions, concerts, and academic lectures.
 
-[^25]: [National Religious Information System Data: Temples, Government Open Data Platform](https://data.gov.tw/dataset/8203) — The registry of all registered temples from the Department of Religious Affairs and Rituals, Ministry of the Interior (including primary deities and religious denominations); 12,433 temples downloaded on December 12, 2026; this text aggregates totals based on the first deity listed in the primary deity column: Wangye 1,533, Tudigong 1,399, Shakyamuni Buddha 1,095, Mazu 1,031, Guanyin 1,021, Xuantian Shangdi 770, Guansheng Dijun 536, Baosheng Dadi 271.
+[^25]: [National Religious Information System Data: Temples, Government Open Data Platform](https://data.gov.tw/dataset/8203) — Ministry of the Interior Department of Civil Affairs' nationwide registered temple roster (including primary deity and religion fields), downloaded December 12, 2026, totaling 12,433 temples; this article takes the first deity listed for each temple and aggregates by name: Wangye 1,533, Tudigong 1,399, Sakyamuni Buddha 1,095, Mazu 1,031, Guanyin 1,021, Xuan Tian Shangdi 770, Guan Sheng Dijun 536, Baosheng Dadi 271.
 
-[^26]: [Wangye Qian-Sui — Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%8E%8B%E7%88%BA%E5%8D%83%E6%AD%B2) — The origin of the folk sayings 'Southern Wangye, Central Mazu' and 'Mazu's festival in March, Wangye's birthday in April'.
+[^26]: [Wangye Qiansui — Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%8E%8B%E7%88%BA%E5%8D%83%E6%AD%B2) — Source of the folk sayings 'Wangye in the south, Mazu in the center' and 'March madness for Mazu, April birthday for Wangye.'
 
-[^27]: [Academia Sinica Taiwan Temple Database: Origins of Wangye Worship](https://crgis.rchss.sinica.edu.tw/wangye) — Academic records regarding how early plague-sending ritual boats from the southeast coast of China drifted from Xiamen and Quanzhou to various locations along the southwest coast of Taiwan.
+[^27]: [Academia Sinica Taiwan Temple Database: Origins of Wangye Belief](https://crgis.rchss.sinica.edu.tw/wangye) — Academic records of early plague-expelling king ships drifting from Xiamen and Quanzhou on China's southeast coast to various locations on Taiwan's southwest coast.
 
-[^28]: [Evolution of Tudigong Worship in Taiwan — Folklore Field Research](https://www.folklore.tw/) — The functional evolution of Tudigong from an agricultural deity to a commercial deity, using temple incense popularity in Taipei's Xinyi District as a case study.
+[^28]: [Evolution of Taiwan's Tudigong Belief — Folklore Field Research](https://www.folklore.tw/) — Functional evolution of Tudigong from agricultural deity to commercial deity, with case studies of temples in Taipei's Xinyi District.
 
-[^29]: [Religion in Taiwan — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%AE%97%E6%95%99) — 2019 belief proportion survey by the Institute of Sociology, Academia Sinica (Folk Religion 49.3% / Buddhism 14% / Taoism 12.4% / Protestantism 5.5% / I-Kuan Tao 2.1% / Catholicism 1.3%).
+[^29]: [Religion in Taiwan — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%AE%97%E6%95%99) — Academia Sinica Institute of Sociology 2019 belief proportion survey (folk religion 49.3% / Buddhism 14% / Taoism 12.4% / Protestantism 5.5% / Yiguandao 2.1% / Catholicism 1.3%).
 
-[^30]: [Records of Wartime Damage to Longshan Temple — Bangka Longshan Temple Official Website](https://www.lungshan.org.tw/tw/05_2_history.php) — Temple historical records regarding the May 31, 1945 air raid, where the main hall was destroyed but the Guanyin statue remained intact amidst the rubble.
+[^30]: [Longshan Temple Wartime Damage Record — Mengjia Longshan Temple Official Website](https://www.lungshan.org.tw/tw/05_2_history.php) — Temple's historical record of the May 31, 1945 air raid: the main hall was destroyed but the Guanyin statue remained intact in the rubble.
 
-[^31]: [The Political Process of Ban and Lifting of Bans on I-Kuan Tao in Taiwan — Academia Sinica, Institute of Sociology](https://www.ios.sinica.edu.tw/people/personal/hyc/1996查禁與開禁一貫道的政治過程.pdf) — Full text of academic research regarding the 1953 ban by the Kuomintang government due to "involvement in superstition and disruption of local public order."
+[^31]: [The Political Process of the Ban and Lifting of the Ban on Yiguandao in Taiwan — Academia Sinica Institute of Sociology](https://www.ios.sinica.edu.tw/people/personal/hyc/1996查禁與開禁一貫道的政治過程.pdf) — Full text of an academic study on the 1953 ban by the Nationalist government for 'superstition and undermining local public order'
 
-[^32]: [I-Kuan Tao — Wikipedia](https://zh.wikipedia.org/zh-tw/%E4%B8%80%E8%B2%AB%E9%81%93) — Details on the petition signed by 40 legislators in 1987 and the establishment of the Chung Hua Ming Kuo I-Kuan Tao Association in March 1988, marking the first legalization of an illegal religion after the war.
+[^32]: [Yiguandao — Wikipedia](https://zh.wikipedia.org/zh-tw/%E4%B8%80%E8%B2%AB%E9%81%93) — 1987 joint petition by 40 legislators and the March 1988 founding of the Republic of China Yiguandao General Association, the first illegal religion to be legalized post-war
 
-[^33]: [Chung Hua Ming Kuo I-Kuan Tao Association — Wikipedia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E4%B8%80%E8%B2%AB%E9%81%93%E7%B8%BD%E6%9C%83) — Official statistics from the association stating there were approximately 800,000 I-Kuan Tao believers in Taiwan as of March 2018.
+[^33]: [Republic of China Yiguandao General Association — Wikipedia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E4%B8%80%E8%B2%AB%E9%81%93%E7%B8%BD%E6%9C%83) — Official statistics from the General Association showing approximately 800,000 Yiguandao followers in Taiwan as of March 2018
 
-[^34]: [Global Development of I-Kuan Tao — Official Website of I-Kuan Tao Association](https://www.iktw.org.tw/) — Official information regarding the overseas expansion of I-Kuan Tao, with temples located in over 80 countries.
+[^34]: [Global Development of Yiguandao — Yiguandao General Association Official Website](https://www.iktw.org.tw/) — Official information on overseas expansion, with Yiguandao temples in over 80 countries
 
-[^35]: [Tzu Chi Foundation Global Reach](https://www.tzuchi.org/) — English official website data stating that as of May 31, 2024, Tzu Chi has volunteers in 68 countries and has provided relief in 136 countries.
+[^35]: [Tzu Chi Foundation Global Reach](https://www.tzuchi.org/) — As of May 31, 2024, Tzu Chi has volunteers in 68 countries and has provided relief in 136 countries, according to the English official website
 
-[^36]: [Master Hsing Yun Profile — Official Website of Fo Guang Shan](https://www.fgs.org.tw/master/) — Founded Fo Guang Shan in 1967; established over 300 temples worldwide, 16 Buddhist colleges, and founded Nan Hua University, Fo Guang University, and the Buddha Museum.
+[^36]: [Master Hsing Yun's Page — Fo Guang Shan Official Website](https://www.fgs.org.tw/master/) — Founded Fo Guang Shan in 1967, established over 300 temples worldwide, 16 Buddhist colleges, and founded Nan Hua University / Fo Guang University / Buddha Memorial Hall
 
-[^37]: [Venerable Master Hsing Yun — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%87%8B%E6%98%9F%E9%9B%B2) — Passed away at the monastery in Chuan Deng Tower, Fo Guang Shan, at 5:00 PM on February 5, 2023, at the age of 97.
+[^37]: [Hsing Yun — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%87%8B%E6%98%9F%E9%9B%B2) — Passed away at 5:00 PM on February 5, 2023, at the Founder's Lodge of the Transmission Pagoda in Fo Guang Shan, at the age of 97
 
-[^38]: [Dharma Drum Mountain Founder Master Sheng Yen — Official Website of Dharma Drum Mountain](https://www.shengyen.org/bio.php) — History of founding Dharma Drum Mountain in 1989, the 1990 concept of "improving the quality of human life and building a pure land on earth," and the 1992 "spiritual environmental protection" philosophy.
+[^38]: [Founder of Dharma Drum Mountain, Master Sheng Yen — Dharma Drum Mountain Official Website](https://www.shengyen.org/bio.php) — Founded Dharma Drum Mountain in 1989; 1990 'Elevate human character, build a pure land on earth'; 1992 'spiritual environmentalism' concept history
 
-[^39]: [Chung Tai Chan Monastery: Master Wei Jue's Start at Lingquan Temple — Official Website of Chung Tai Chan](https://www.ctworld.org.tw/grandmaster/) — Record of Master Wei Jue building Lingquan Temple at age 60 in 1987 to begin his worldly propagation of the Dharma.
+[^39]: [Chung Tai Chan Monastery: Elder Master Wei Jue's Founding of Lingquan Temple — Chung Tai Official Website](https://www.ctworld.org.tw/grandmaster/) — Record of Elder Master Wei Jue, at age 60 in 1987, founding Lingquan Temple on the spot to engage in worldly Dharma propagation
 
-[^40]: [The Completion Process of Chung Tai Chan Monastery — Tourism Administration Temple Guide](https://www.taiwan.net.tw/) — A project involving 3 years of planning and 7 years of construction starting from 1992; completed and opened on September 1, 2001, as the largest Chan Buddhist monastery in Taiwan.
+[^40]: [Chung Tai Chan Monastery Completion History — Tourism Bureau Temple Guide](https://www.taiwan.net.tw/) — Three years of planning from 1992 plus seven years of construction, completed and opened on September 1, 2001; Taiwan's largest Chan Buddhist monastery
 
-[^41]: [馬雅各醫生 — 台灣基督長老教會總會](https://www.pct.org.tw/article_peop.aspx?strContentID=C2006041700011) — The starting point of Presbyterian mission work: landing at Takau (Kaohsiung) on May 28, 1865, and establishing a mission and medical practice near the West Street outside the Tainan City West Gate on June 16.
+[^41]: [Dr. James Laidlaw Maxwell — General Assembly of the Presbyterian Church in Taiwan](https://www.pct.org.tw/article_peop.aspx?strContentID=C2006041700011) — Landed at Takau (Kaohsiung) on May 28, 1865, and on June 16 began preaching and practicing medicine outside the west gate of the prefectural capital (Tainan), marking the starting point of the Presbyterian Church's mission in Taiwan
 
-[^42]: [Dr. George Leslie Mackay — Presbyterian Church in Taiwan](https://www.pct.org.tw/article_peop.aspx?strContentID=C2006041700011) — Records of starting northern missionary work from Tamsui on March 7, 1872, and the founding of Oxford College in 1882.
+[^42]: [Dr. George Leslie Mackay — General Assembly of the Presbyterian Church in Taiwan](https://www.pct.org.tw/article_peop.aspx?strContentID=C2006041700011) — Began northern Taiwan mission from Tamsui on March 7, 1872, and record of the founding of Oxford College in 1882
 
-[^43]: [Declaration of Human Rights 1977 — Wikipedia](https://zh.wikipedia.org/zh-tw/%E4%BA%BA%E6%AC%8A%E5%AE%A3%E8%A8%80_%281977%E5%B9%B4%29) — Full text of the "Declaration of Human Rights" published by the Presbyterian Church in Taiwan on August 16, 1977, advocating to "make Taiwan a new and independent nation."
+[^43]: [Human Rights Declaration 1977 — Wikipedia](https://zh.wikipedia.org/zh-tw/%E4%BA%BA%E6%AC%8A%E5%AE%A3%E8%A8%80_%281977%E5%B9%B4%29) — Full text of the Human Rights Declaration issued by the Presbyterian Church in Taiwan on August 16, 1977, advocating 'making Taiwan a new and independent country'
 
-[^44]: [Catholicism in Taiwan — Catholic Pastoral Council](https://www.catholic.org.tw/) — History of early cooperation between Fu Jen Catholic University and Mackay Memorial Hospital, and the long-term commitment of the White Fathers (Missionaries of Africa) to indigenous tribes in Taitung.
+[^44]: [Catholicism in Taiwan — Catholic Promotion Association](https://www.catholic.org.tw/) — History of Fu Jen Catholic University / early cooperation with Mackay Hospital / long-term service of the Paris Foreign Missions Society in indigenous tribes in Taitung
 
-[^45]: [Freedom House 2025: Taiwan ranks 2nd in Asia](https://hakkanews.tw/2025/02/26/183472/) — Kaktus News report stating that in the 2025 Global Freedom Report, Taiwan scored 94 points, ranking 2nd in Asia (second only to Japan).
+[^45]: [Freedom House 2025: Taiwan ranks 2nd in Asia](https://hakkanews.tw/2025/02/26/183472/) — News report on the 2025 Global Freedom Report: Taiwan scores 94, ranks 2nd in Asia (second only to Japan)
 
-[^46]: [Overview of Church (Chapel) Registrations, Ministry of the Interior Statistical Query Network](https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0210201&cycle=4&outmode=0&compmode=0&outkind=1&fldlst=111&codspc0=0,1,&codspc1=0,40,&ym=11400&ymt=11400) — At the end of 2025, there were 2,855 churches (chapels): 2,373 Christian, 429 Catholic, and a total of 53 from other religions such as Tiandiliism and Islam.
+[^46]: [Overview of Church (Temple) Registration, Ministry of the Interior Statistical Query Website](https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0210201&cycle=4&outmode=0&compmode=0&outkind=1&fldlst=111&codspc0=0,1,&codspc1=0,40,&ym=11400&ymt=11400) — As of the end of 2025 (Republic of China year 114), there were 2,855 churches (temples): 2,373 Protestant, 429 Catholic, and other religions including Tenrikyo and Islam totaling 53.

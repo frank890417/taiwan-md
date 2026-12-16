@@ -1,10 +1,9 @@
 ---
 title: 'Qing Rule Period'
-description: "From 1683 to 1895, the Qing Dynasty ruled Taiwan for about 212 years, transitioning from passive governance to active development, laying the foundation for modern Taiwan's administrative divisions and Han Chinese society."
+description: 'History of Qing rule over Taiwan: in 1683 Shi Lang captured Penghu, bringing Taiwan into the empire; over the next 212 years, from the "Three Prohibitions" policy and the passive control of the "earth-ox red line," it moved toward open ports for trade and provincial modernization. Han immigrants formed a social order through reclamation and categorized armed conflicts, while Plains Indigenous peoples faced land loss and cultural disappearance. The 1874 Mudan Incident prompted Shen Baozhen to promote "opening mountains and pacifying savages"; in 1885 Liu Mingchuan became the first governor, building railways, erecting telegraph lines, and establishing postal service. The 1895 Treaty of Shimonoseki ceded Taiwan; the Republic of Formosa collapsed in under two months, further exposing the society''s lack of unified mobilization capacity.'
 date: 2026-03-17
 category: 'History'
-tags:
-  ['History', 'Qing Dynasty', 'Opening of Ports for Trade', 'Mudan Incident']
+tags: ['History', 'Qing Dynasty', 'Open Port Trade', 'Mudan Incident']
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-12-15T05:13:06.184598+00:00'
+translatedAt: '2026-12-16T15:53:46.063977+00:00'
 ---
 
 # Qing Rule
