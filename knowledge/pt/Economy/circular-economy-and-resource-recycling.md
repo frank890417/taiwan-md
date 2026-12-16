@@ -1,13 +1,13 @@
 ---
 title: 'Economia Circular e Reutilização de Recursos em Taiwan'
-description: 'Da economia linear para a economia circular, explorando os modelos de reciclagem de recursos, gestão de resíduos e desenvolvimento sustentável de Taiwan'
+description: 'Um sistema circular impulsionado pela escassez de terras e alta densidade populacional. Desde a década de 1990, através da responsabilidade estendida do produtor e do sistema de reciclagem quadripolar, a taxa de reciclagem de resíduos comuns saltou de um dígito para 58,55% em 2024. As 28 instalações de incineração em todo o país processam anualmente 6,81 milhões de toneladas de lixo, gerando cerca de 3,4 bilhões de kWh de eletricidade. Em 2023, a Administração de Proteção Ambiental foi elevada ao status de Ministério do Meio Ambiente, com a criação da Agência de Economia Circular; o valor anual da indústria de economia circular é de aproximadamente NT$ 168,8 bilhões, empregando mais de 100.000 pessoas. A principal lição de três décadas é que incentivos sistêmicos são mais eficazes do que apenas campanhas de conscientização, e o próximo passo é transformar esse acúmulo em uma "indústria de trilhões de dólares" exportável.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
-    'Economia circular',
+    'economia circular',
     'reciclagem de recursos',
-    'gestão de resíduos',
+    'tratamento de resíduos',
     'desenvolvimento sustentável',
     'políticas ambientais',
     'reutilização de recursos',
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣循環經濟與資源再利用.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:b945d3a9f265b5de'
 sourceBodyHash: 'sha256:9cb708cf066e8c05'
-translatedAt: '2026-09-21T00:58:33+08:00'
+translatedAt: '2026-12-16T08:55:07.210276+00:00'
 ---
 
 # Economia Circular e Reutilização de Recursos em Taiwan

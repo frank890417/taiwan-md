@@ -1,15 +1,15 @@
 ---
-title: 'Sistema dos Parques Nacionais de Paisagens de Taiwan'
-description: 'Um experimento de prioridade turística sob a etiqueta "nacional": como 13 áreas paisagísticas equilibram conservação e desenvolvimento'
+title: 'Sistema de Áreas Paisagísticas Nacionais de Taiwan'
+description: 'Um sistema de áreas paisagísticas focado no desenvolvimento turístico, que começou no Canto Nordeste em 1984. Atualmente, as 13 áreas abrangem cerca de 700.000 hectares entre regiões terrestres e marítimas, sendo que 11 delas foram estabelecidas entre 1995 e 2005. Diferente dos Parques Nacionais, cujo foco é a conservação ecológica, estas áreas são geridas pela Administração de Turismo do Ministério dos Transportes e Comunicações, tendo o turismo como missão principal: Alishan atraiu 5,47 milhões de visitantes em 2023, gerando cerca de NT$ 11,8 bilhões em receitas turísticas; enquanto em Qingjing, das 134 pousadas existentes, apenas 34 são legais, com esgoto sendo despejado diretamente no rio Zhuoshui. Equilibrar o lucro e a proteção é o maior desafio de gestão do turismo em Taiwan nos últimos 40 anos.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'parques nacionais de paisagens',
-    'política turística',
-    'conservação ambiental',
-    'turismo sustentável',
-    'planejamento territorial',
+    'Áreas Paisagísticas Nacionais',
+    'Política Turística',
+    'Conservação Ambiental',
+    'Turismo Sustentável',
+    'Planejamento Territorial',
   ]
 subcategory: '生態地理'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣國家風景區系統.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:843b11dd2d549d80'
 sourceBodyHash: 'sha256:4e1aac3f956352d4'
-translatedAt: '2026-10-08T09:35:14+08:00'
+translatedAt: '2026-12-16T08:58:48.477235+00:00'
 ---
 
 # Sistema dos Parques Nacionais de Paisagens de Taiwan

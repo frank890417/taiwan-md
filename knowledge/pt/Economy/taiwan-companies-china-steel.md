@@ -1,15 +1,15 @@
 ---
-title: 'China Steel: O Ministro de Cabeça de Ferro e a Espinha Dorsal de Aço das Dez Grandes Construções'
-description: 'Desde Zhao Yao-dong negociar com a Europa e a América para obter tecnologia com sabedoria, até a primeira nesga de fumo branco subir em Xiaogang, Kaohsiung, a China Steel usou 50 anos para construir a espinha dorsal da indústria pesada de Taiwan, sendo a pérola mais bem-sucedida das Dez Grandes Construções.'
+title: 'CSC: O Gigante do Aço e a Espinha Dorsal das Dez Grandes Construções'
+description: 'Um ícone da indústria siderúrgica gerado pelas Dez Grandes Construções, fundado em 1971. O primeiro gerente geral, Zhao Yao-dong, recusou as condições excessivamente rígidas de licitação europeias e voltou-se para os Estados Unidos, assinando uma cooperação tecnológica com a McLouth Steel em 1972, o que garantiu autonomia tecnológica. Em 1977, o primeiro alto-forno foi acionado em Siaogang, Kaohsiung, marcando o início da produção da primeira siderúrgica de processo integrado de Taiwan; em 1983, o aço começou a ser exportado em massa para o Japão. Hoje, é a 22ª maior siderúrgica do mundo, com uma receita de NT$ 360,5 bilhões em 2024. Após sua privatização em 1995, tornou-se um dos casos mais bem-sucedidos de transição de empresas estatais em Taiwan. De uma ferramenta de substituição de importações a um motor de exportação de divisas, a CSC prova que Taiwan pode competir na indústria pesada com nações desenvolvidas.'
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
     'Economia',
     'Empresa',
-    'Indústria siderúrgica',
+    'Indústria Siderúrgica',
     'Dez Grandes Construções',
-    'Indústria pesada',
+    'Indústria Pesada',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/台灣企業：中鋼.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:73098b4d90132614'
 sourceBodyHash: 'sha256:ec289a352e872076'
-translatedAt: '2026-11-04T16:22:27.617106+00:00'
+translatedAt: '2026-12-16T09:01:42.615203+00:00'
 ---
 
 > **Visão geral em 30 segundos**

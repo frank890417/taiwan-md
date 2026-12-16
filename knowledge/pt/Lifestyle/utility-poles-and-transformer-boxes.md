@@ -1,15 +1,15 @@
 ---
-title: 'Postes e caixas transformadoras: Taiwan pendura a vida moderna nas esquinas e pinta a memória local nelas'
-description: 'Da energia hidrelétrica de 1905 à subterranização e caixas transformadoras pintadas de hoje, como os equipamentos elétricos se tornaram simultaneamente base urbana, risco de desastre e identificação local.'
+title: 'Postes de eletricidade e transformadores: Taiwan pendura a vida moderna nas esquinas e desenha memórias locais neles'
+description: 'Os objetos de fundo nas paisagens urbanas de Taiwan são nós de sistemas que continuam em operação em cada bairro: após a inauguração da primeira usina hidrelétrica em 1905, os postes levaram eletricidade, telefone e iluminação pública às ruas, enquanto os transformadores converteram a alta tensão para os 110 ou 220 volts domésticos. Existem cerca de 1,39 milhão de transformadores em toda Taiwan, e em 2019 a Taipower realizou sua primeira exposição sobre o tema. O enterramento da fiação deixa o céu mais limpo, mas os custos de engenharia e manutenção são cerca de 8 a 12 vezes maiores que as linhas aéreas, com mais de 170 mil quilômetros de cabos subterrâneos. Tainan desenha estantes e toca-discos, o Parque Científico do Sul desenha vacas leiteiras e Wuqi desenha criaturas marinhas — tornar invisível ou embelezar não significa que o sistema de fornecimento de energia desapareceu.'
 date: 2026-08-27
 category: 'Lifestyle'
 tags:
   [
-    'postes',
-    'caixas transformadoras',
-    'subterranização de cabos',
+    'postes de eletricidade',
+    'transformadores',
+    'enterramento de cabos',
     'paisagem urbana de Taiwan',
-    'equipamentos públicos',
+    'infraestrutura pública',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-27
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/電線桿與變電箱.md'
-sourceCommitSha: 'dd1ef85cd'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:3512b2f6ca0a3376'
 sourceBodyHash: 'sha256:b926dcc386105146'
-translatedAt: '2026-09-10T20:24:58+08:00'
+translatedAt: '2026-12-16T08:17:09.724760+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Em 1905, a primeira usina hidrelétrica de Taiwan entrou em operação, e a eletricidade começou a sair de poucas instalações para entrar nas cidades e nos lares. Os postes levaram energia, telefone, iluminação pública e várias linhas de comunicação para as ruas; as caixas transformadoras convertem a distribuição de alta tensão em baixa tensão utilizável nas casas. Parecem mobiliário urbano, mas são nós de sistema ainda em operação em cada quarteirão. Quando a subterranização limpa o céu, a energia não desaparece — apenas se desloca para dutos subterrâneos, caixas no nível do solo e manutenção mais complexa. Taipé levou caixas transformadoras para exposições, Tainan as transformou em estantes, armários de cozinha e vitrolas, o Parque Científico do Sul pintou vacas leiteiras e caixas de leite, e Wuchi, em Taichung, fez criaturas marinhas e eletrodomésticos aparecerem nas caixas. Este artigo não olha para o quão bonitinhas as caixas ficaram, mas como Taiwan rearranja, entre segurança no abastecimento, engenharia de prevenção de desastres, cultura local e estética de rua, um objeto que originalmente só queria ser ignorado.

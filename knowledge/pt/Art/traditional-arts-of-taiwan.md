@@ -1,15 +1,15 @@
 ---
-title: 'Arte Tradicional de Taiwan: O Milagre da Reversão, do Teatro Local ao Império Cultural'
-description: 'O maior milagre industrial cultural do século XXI: como o império de teatro Bunraku (Pielik) com faturamento bilionário transformou-se de um pequeno espetáculo religioso local em uma soft power global?'
+title: 'Artes Tradicionais de Taiwan'
+description: 'As artes tradicionais de Taiwan começaram com pequenas peças teatrais rituais em frente aos templos. Em 1970, a obra "Yunzhou Da Ru Xia" de Huang Jun-xiong alcançou um índice de audiência de 97%; em 1985, a Pili Multimedia estabeleceu um império de distribuição através de fitas de vídeo, atingindo uma receita superior a NT$ 6 bilhões em 2023, com "Dongli Jian You Ji" conquistando inclusive o mercado de anime no Japão. A peça "San Xi" do grupo Ming Hua Yuan rendeu ao público do Festival de Avignon 15 minutos de aplausos de pé. Por outro lado, os mestres de cerâmica Jiao Zhi de Chiayi, que eram quase 200 na década de 1980, reduziram-se a menos de 30 em 2024, sendo que 89 Tesouros Nacionais Vivos têm mais de 60 anos ou ultrapassam os 70. O verdadeiro perigo não é a comercialização, mas sim a musealização — a vitalidade é a essência das artes tradicionais.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'Arte',
-    'Arte Tradicional',
-    'Teatro Bunraku',
-    'Opera Cantada',
-    'Cerâmica Jiaozhi',
+    'Artes Tradicionais',
+    'Teatro de Marionetes (Potehi)',
+    'Ópera Taiwan (Gezaixi)',
+    'Cerâmica Jiao Zhi',
     'Patrimônio Cultural Imaterial',
     'Preservação Cultural',
   ]
@@ -23,10 +23,10 @@ imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡�
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣傳統藝術.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:8199dcc4edeb2fce'
 sourceBodyHash: 'sha256:de7228ea44ad062e'
-translatedAt: '2026-11-17T18:27:59.730290+00:00'
+translatedAt: '2026-12-16T08:46:49.559756+00:00'
 ---
 
 # Arte Tradicional de Taiwan: O Milagre da Reversão, do Espetáculo Local ao Império Cultural

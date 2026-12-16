@@ -1,16 +1,16 @@
 ---
-title: 'Arte Contemporânea Indígena de Taiwan'
-description: 'Do ofício tradicional à criação contemporânea, explorando como artistas indígenas de Taiwan encontram voz no palco artístico global, redefinindo o diálogo entre identidade indígena e arte contemporânea'
+title: 'Arte Contemporânea dos Povos Indígenas de Taiwan'
+description: 'A arte indígena de Taiwan, que evoluiu do artesanato tribal para o palco contemporâneo, desenvolveu seu próprio vocabulário nos últimos 30 anos: Sagaliou tornou-se em 2018 o primeiro artista indígena a receber o Prêmio Nacional de Artes na categoria de Belas Artes, embora sua qualificação tenha sido revogada após uma decisão judicial em 2026; An Sheng-hui foi a única artista indígena convidada para a exposição de cinco anos da National Gallery do Canadá em 2019; Lin Jie-wen venceu o primeiro prêmio do Pulima Art Award por duas vezes; e o Ran Er Shan Theatre apresentou-se no Festival Fringe de Edimburgo em 2014. Além do legado, estas obras provam que a cultura indígena é uma força contemporânea capaz de dialogar com o mundo inteiro.'
 date: 2026-03-20
 category: 'Art'
 tags:
   [
-    'povos indígenas',
-    'arte contemporânea',
-    'ofícios tradicionais',
-    'identidade',
-    'artistas',
-    'revitalização cultural',
+    'Povos Indígenas',
+    'Arte Contemporânea',
+    'Artesanato Tradicional',
+    'Identidade',
+    'Artistas',
+    'Revitalização Cultural',
   ]
 subcategory: '當代藝術'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣原住民當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:95cf1ca6d1302123'
 sourceBodyHash: 'sha256:a6d8e0ae74d03252'
-translatedAt: '2026-09-20T00:52:44+08:00'
+translatedAt: '2026-12-16T08:50:47.521497+00:00'
 ---
 
 # Arte Contemporânea Indígena de Taiwan

@@ -1,18 +1,18 @@
 ---
-title: 'Empresas de Taiwan: Giant Manufacturing'
-description: 'De escrava da manufatura para os EUA a império invisível que define os padrões globais de tecnologia de bicicletas'
+title: 'Empresa de Taiwan: Giant Manufacturing'
+description: "Uma das duas gigantes do setor de bicicletas em Taiwan, a Giant Manufacturing foi fundada por King Liu em Dajia, Taichung, em 1972. Em 1981, sem o conhecimento de seu cliente Schwinn, criou sua própria marca, Giant. Em 1987, após a Schwinn rescindir o contrato para colaborar com fabricantes chineses, a receita da Giant superou pela primeira vez a produção por encomenda; aquele abandono tornou-se o ponto de partida para a metamorfose de uma fabricante terceirizada em uma definidora de padrões globais. Em 2003, uniu-se à sua rival Merida para formar o 'A-Team', elevando o preço médio de exportação das bicicletas taiwanesas de US$ 200 para US$ 400. Em 2024, a Giant produz 6 milhões de unidades por ano, com a receita de sua marca própria representando mais de 80% do total; quando o mundo pedala com uma Giant, está utilizando os padrões estabelecidos por Taiwan."
 date: 2026-03-22
 category: 'Economy'
 tags:
   [
     'Economia',
-    'Empresas',
+    'Empresa',
     'Giant Manufacturing',
     'Giant',
-    'Indústria',
-    'Transformação de Marca',
+    'Indústria de manufatura',
+    'Transição de marca',
     'A-Team',
-    'Bicicletas Elétricas',
+    'Bicicleta elétrica',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：巨大機械.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:0512df5888e9b564'
 sourceBodyHash: 'sha256:354f2116c1f482fb'
-translatedAt: '2026-11-24T11:37:54+08:00'
+translatedAt: '2026-12-16T08:39:32.012436+00:00'
 ---
 
 # Empresas de Taiwan: Giant Manufacturing

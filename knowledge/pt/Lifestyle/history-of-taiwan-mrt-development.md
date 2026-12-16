@@ -1,21 +1,21 @@
 ---
-title: 'História do desenvolvimento do metro de Taiwan: uma evolução urbana escrita com sangue e dinheiro'
-description: 'Uma viga de aço de 209 toneladas caiu do céu ceifando 4 vidas, uma indenização de 16,4 bilhões, e nem o metro de Taipé, o de maior movimento, consegue cobrir seus custos operacionais só com a bilheteria — o verdadeiro preço por trás de todos os metros de Taiwan'
+title: 'História do Desenvolvimento do MRT em Taiwan: Uma Teoria da Evolução Urbana Escrita com Sangue e Dinheiro'
+description: 'O metrô das áreas metropolitanas de Taiwan é uma teoria da evolução escrita com sangue e dinheiro: antes da inauguração da Linha Wuzhi em 1996, dois trens pegaram fogo; a empresa francesa Matra enfrentou litígios por mais de doze anos, resultando na derrota do governo de Taipei em 2005 com uma indenização de NT$ 1,64 bilhão; em 2015, uma viga de aço de 209 toneladas da Linha Verde de Taichung caiu durante o horário de pico, tirando quatro vidas. Mesmo o MRT de Taipei, com a maior capacidade de transporte, não conseguiu cobrir seus custos operacionais de NT$ 18 bilhões com a receita de bilheteria de NT$ 16,74 bilhões em 2019, dependendo de publicidade e aluguéis para obter lucro. Com mais de NT$ 1 trilhão já investidos nas linhas em operação em todo o país, há mais de 20 rotas em construção ou avaliação que exigirão um novo investimento de NT$ 1,1 trilhão — Taiwan está apostando a arrecadação de impostos dos próximos 30 anos em uma visão urbana incerta.'
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
   [
-    'metro',
     'MRT',
-    'transporte',
-    'Taipé',
+    'Metrô',
+    'Transporte',
+    'Taipei',
     'Kaohsiung',
     'Taoyuan',
     'Taichung',
-    'desenvolvimento urbano',
-    'vida quotidiana',
-    'segurança no trabalho',
-    'finanças',
+    'Desenvolvimento Urbano',
+    'Vida',
+    'Segurança no Trabalho',
+    'Finanças',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md'
@@ -26,10 +26,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:d899977bf03dba22'
 sourceBodyHash: 'sha256:f811f7974ab8aa39'
-translatedAt: '2026-12-02T11:50:38.869360+00:00'
+translatedAt: '2026-12-16T08:13:54.271162+00:00'
 ---
 
 # História do desenvolvimento do metro de Taiwan: uma evolução urbana escrita com sangue e dinheiro

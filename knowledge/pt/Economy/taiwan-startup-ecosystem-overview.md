@@ -1,16 +1,16 @@
 ---
-title: 'Ecossistema de Inovação e Startups'
-description: 'Trajetória de desenvolvimento do ecossistema de startups de Taiwan, desde os desafios iniciais até os aceleradores, ambiente de venture capital e busca por unicórnios atuais'
+title: 'Ecossistema de Startups'
+description: 'O ecossistema de startups de Taiwan evoluiu da escassez de capital após a bolha das internet para um sistema maduro, exemplificado pelo AppWorks, que desde 2010 acumulou mentoria para mais de 600 startups e gerencia US$ 386 milhões. A Gogoro realizou um SPAC na Nasdaq em 2022, a Appier estreou na bolsa de Tóquio em 2021, e a 91APP foi a primeira startup puramente SaaS de Taiwan a abrir capital. No entanto, o mercado interno de 23 milhões de pessoas não sustenta a escalabilidade, e a lacuna de financiamento após a série C pressiona empresas promissoras a se reestruturarem no exterior; o desafio da próxima década será saber se, utilizando os semicondutores e a ponte para o Sudeste Asiático como eixos, o país conseguirá gerar empresas de classe mundial.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
-    'Inovação',
-    'Empreendedorismo',
-    'Capital de risco',
-    'Aceleradoras',
+    'startups',
+    'empreendedorismo',
+    'capital de risco',
+    'aceleradora',
     'AppWorks',
-    'Unicórnios',
+    'unicórnio',
   ]
 subcategory: '新創經濟'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: true
 difficulty: 'intermediate'
 readingTime: 9
 translatedFrom: 'Economy/新創生態系.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:1e8e1f58a3244dd0'
 sourceBodyHash: 'sha256:07a9caf907dd16bd'
-translatedAt: '2026-09-23T09:26:35+08:00'
+translatedAt: '2026-12-16T08:30:47.847938+00:00'
 ---
 
 # Ecossistema de Inovação e Startups

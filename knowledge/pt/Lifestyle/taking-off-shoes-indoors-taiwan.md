@@ -1,15 +1,15 @@
 ---
-title: 'Taiwan: tirar os sapatos ao entrar — sem genkan, ainda há uma linha que define a casa'
-description: 'Das residências da era colonial japonesa aos chinelos de interior, passando por escolas e espaços culturais: como os taiwaneses transformam uma entrada sem forma fixa numa fronteira negociável entre o interior e o exterior.'
+title: 'Tirar os sapatos ao entrar em casa em Taiwan: sem um genkan, ainda existe uma fronteira doméstica'
+description: 'O hábito cotidiano dos taiwaneses de tirar os sapatos ao entrar em casa não sempre foi assim: pesquisas residenciais comparando 29 casos de habitações modernas entre Taiwan e o Japão indicam que a divisão entre o público e o privado, representada pelo genkan e pelo ato de calçar ou descalçar sapatos, só foi introduzida em Taiwan com as residências de estilo japonês durante o período colonial. As entradas em Taiwan frequentemente não possuem o desnível típico do estilo japonês; em vez disso, a fronteira é definida por armários de sapatos, tipos de azulejos e chinelos de uso interno. De museus e centros literários a salas de meditação e laboratórios de informática de escolas primárias, esse mesmo gesto carrega razões de preservação, silêncio e ordem. Taiwan assemelha-se mais ao conceito de "meio descalçar", onde a fronteira do lar não depende da arquitetura, mas às vezes apenas de uma palavra do anfitrião.'
 date: 2026-08-16
 category: 'Lifestyle'
 tags:
   [
     'hábitos de vida',
-    'residência',
+    'habitação',
     'genkan',
-    'chinelos de interior',
-    'arquitetura da era colonial japonesa',
+    'chinelos de uso interno',
+    'arquitetura do período colonial japonês',
     'diferenças culturais',
   ]
 subcategory: '城市生活'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣進屋脫鞋.md'
-sourceCommitSha: '93e572f8d'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:4b052a359a9d9447'
 sourceBodyHash: 'sha256:3fe6546421aedaf5'
-translatedAt: '2026-09-12T19:57:16+08:00'
+translatedAt: '2026-12-16T08:26:18.233214+00:00'
 ---
 
 # Taiwan: tirar os sapatos ao entrar — sem genkan, ainda há uma linha que define a casa
