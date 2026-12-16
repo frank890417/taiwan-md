@@ -1,14 +1,14 @@
 ---
-title: 'La generación slash de Taiwán — La supervivencia y la elección de una persona, múltiples empleos'
-description: 'Cuando un máster solo alcanza para pagar el alquiler de un estudio en Taipéi, el trabajo múltiple no es una elección, es una ecuación matemática para sobrevivir'
+title: 'La generación slash de Taiwán: supervivencia y elección de una persona con múltiples empleos'
+description: 'El cálculo de supervivencia de los jóvenes con bajos salarios; los repartos y los trabajos por encargo no son carreras múltiples glamorosas, sino un colchón cuando el salario del empleo principal no es suficiente. En 2025, la mediana del salario regular de todos los empleados asalariados fue de NT$38,319; el alquiler mensual promedio de un estudio independiente en Taipéi fue de NT$14,400; una encuesta del mismo año mostró que el 39 % de los trabajadores de oficina tenía un trabajo secundario, cifra que subía al 57 % en la generación Z; la razón principal era aumentar los ingresos. Los repartidores pasaron de 45.000 en 2019 a 145.000 en 2022, pero durante años carecieron de seguro laboral y de salud y de cobertura de accidentes laborales. Los trabajos múltiples pueden cubrir temporalmente el déficit entre ingresos y gastos, pero no logran cerrar la brecha de tijera entre los precios de la vivienda y los salarios; el esfuerzo individual no debería ser alabado como la respuesta a los problemas estructurales.'
 date: 2026-03-29
 category: 'Society'
 tags:
   [
     'trabajo múltiple',
     'economía gig',
-    'salarios',
-    'precios de la vivienda',
+    'salario',
+    'precio de la vivienda',
     'empleo juvenil',
   ]
 subcategory: '世代與社會'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣斜槓世代.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:627811afe042fd80'
 sourceBodyHash: 'sha256:1cd85dacd9f6f3a7'
-translatedAt: '2026-11-06T21:22:38.440413+00:00'
+translatedAt: '2026-12-16T19:47:40.503842+00:00'
 ---
 
 > Los jóvenes de 25 a 35 años de Taiwán están viviendo un experimento de supervivencia que nadie anunció. El salario mediano se estanca en 38.000 dólares taiwaneses, pero el alquiler de un estudio en Taipéi empieza en 14.000. Un empleo a tiempo completo no basta, así que tras el turno encienden la app de reparto, los fines de semana aceptan encargos, a medianoche editan vídeos. Esto no es una «tendencia slash», es una estrategia de supervivencia forzada por un dilema estructural.

@@ -1,6 +1,6 @@
 ---
-title: 'Museo de Arte Contemporáneo del Hotel Jinsha — Del puesto de avituallaje al paraíso artístico'
-description: 'Una estación militar de la Guerra Fría que presenció despedidas y reencuentros, despertada tras veinte años de abandono por una pareja padre-hija, ahora recomendada por «El mundo en un viaje» como el museo de arte preferido de Kaohsiung.'
+title: 'Museo de Arte Contemporáneo Kinma Pavilion'
+description: "Una antigua estación militar de la Guerra Fría. El Pabellón Kinma de Kaohsiung, inaugurado en 1967, sirvió durante 31 años para despedir a los oficiales y soldados que partían hacia Kinmen y Matsu. Tras cumplir su misión en 1998 y quedar desocupado en 2012, el edificio se convirtió gradualmente en una ruina. El padre y la hija, Shao Yong-tian y Shao Ya-man, restauraron los suelos de piedra minada y terrazo utilizando técnicas tradicionales, transformando el cerrado cuartel militar en un corredor con forma de letra 'kou' que permite la entrada de luz y aire. En 2018, renació como un museo de arte contemporáneo privado. En 2020, fue calificado por Lonely Planet como el mejor museo de Kaohsiung; desde ser un lugar de despedida para militares hasta convertirse en un espacio de curaduría internacional, la arquitectura misma es una exhibición de memoria, olvido y renacimiento."
 date: 2026-03-22
 category: 'Art'
 tags: ['arte contemporáneo', 'museo', 'Kaohsiung', 'espacio cultural']
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%A6%AC%E8%B3%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/金馬賓館當代美術館.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d009712e64112e84'
 sourceBodyHash: 'sha256:29bdbac4c38d6b83'
-translatedAt: '2026-11-06T08:51:10.415353+00:00'
+translatedAt: '2026-12-16T19:57:38.088893+00:00'
 ---
 
 # Museo de Arte Contemporáneo del Hotel Jinsha — Del puesto de avituallaje al paraíso artístico

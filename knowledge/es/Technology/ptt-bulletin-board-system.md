@@ -1,6 +1,6 @@
 ---
-title: 'PTT: La plaza pública más obstinada de Taiwán'
-description: 'Un BBS fundado en un dormitorio en 1995 que, treinta años después, sigue operando con una interfaz de solo texto, moldeando profundamente el lenguaje digital, la política y la memoria colectiva de Taiwán.'
+title: 'PTT: la plaza pública más obstinada de Taiwán'
+description: 'Una plaza pública nacida en un dormitorio, Du Yijin en 1995 en el dormitorio masculino 8 montó PTT con una computadora 486, treinta años de autogestión estudiantil, sin fines de lucro, sin publicidad, acumulando más de 1,5 millones de cuentas registradas y 20.000 tableros, su sistema de votos identificados precedió al mecanismo de votación de Reddit, en 2014 se convirtió en el centro de información y movilización del Movimiento del Girasol. Términos como «vecinos» y «marcar la tendencia» se colaron en el lenguaje cotidiano de Taiwán, los periodistas lo usan como fuente de temas. En 2018, debido a que cuentas falsas se vieron involucradas en noticias falsas, se suspendió la revisión de nuevas cuentas, lo que equivalió a cerrar la puerta a la generación joven; tras el auge de Threads, la primera reacción para «ver la tendencia» ya ha cambiado de lugar.'
 date: 2026-03-21
 category: 'Technology'
 tags:
@@ -8,7 +8,7 @@ tags:
     'PTT',
     'BBS',
     'cultura de internet',
-    'xiangmin',
+    'vecinos',
     'democracia digital',
     'redes sociales',
   ]
@@ -20,10 +20,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Technology/PTT批踢踢.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:60611b82daa63ad0'
 sourceBodyHash: 'sha256:e00cdf61ff38750d'
-translatedAt: '2026-11-24T13:29:52+08:00'
+translatedAt: '2026-12-16T20:26:07.113862+00:00'
 ---
 
 # PTT PTT: La plaza pública más obstinada de Taiwán
