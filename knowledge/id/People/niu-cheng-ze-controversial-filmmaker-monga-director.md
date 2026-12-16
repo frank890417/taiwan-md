@@ -1,9 +1,9 @@
 ---
-title: 'Niu Cheng-tse'
-description: 'Lahir di Taipei pada tahun 1966, Niu Cheng-tse memulai karier aktingnya pada usia 9 tahun. Setelah memerankan peran utama dalam "The Story of Ah-Bi" dan "The Man from Feng-Kuei", ia beralih menjadi sutradara, dengan film "A Brighter Summer Day" (versi Mandarin: Mangkas) meraih box office lebih dari NT$200 juta pada tahun 2010. Pada tahun 2018, ia dituntut atas kasus pelecehan seksual terhadap staf perempuan di lokasi syuting; pada tahun 2021, ia dijatuhi hukuman 4 tahun penjara yang telah berkekuatan hukum tetap, dan dibebaskan melalui pembebasan bersyarat pada Januari 2025.'
+title: 'Niu Cheng-ze'
+description: 'Seorang sutradara yang memulai karier sebagai aktor cilik, lahir di Taipei pada tahun 1966. Ia mulai terjun ke dunia film pada usia 9 tahun dan masuk nominasi Aktor Pendukung Terbaik Golden Horse pada tahun 1983 melalui film "The Story of Xiao Bi", yang dianggap sebagai salah satu karya pembuka era New Cinema Taiwan. Pada tahun yang sama, ia juga tampil dalam film "The Terrorizers" karya Hou Hsiao-hsien sebelum akhirnya beralih profesi menjadi sutradara. Filmnya "Bangkok" (Monga) pada tahun 2010 meraup pendapatan box office lebih dari NT$200 juta, dan pada tahun 2014, "Military Camp" mengangkat tema rumah hiburan di lingkungan militer. Pada November 2018, ia melakukan pelecehan seksual terhadap staf perempuan dalam kru film "Running Horse", kemudian didakwa pada tahun 2019, dan dijatuhi hukuman 4 tahun penjara yang telah berkekuatan hukum tetap pada tahun 2021. Ia dibebaskan bersyarat pada Januari 2025. Sosoknya yang penuh bakat sekaligus kontroversi ini membuat karya-karyanya menghadapi penilaian ulang seiring dengan peristiwa tersebut.'
 date: 2026-03-19
 category: 'People'
-tags: ['Niu Cheng-tse', 'sutradara', 'aktor', 'Mangkas', 'kontroversi']
+tags: ['Niu Cheng-ze', 'Sutradara', 'Aktor', 'Monga', 'Kontroversi']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/鈕承澤.md'
-sourceCommitSha: 'bf144af686'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:ed2e7615adf7bcad'
 sourceBodyHash: 'sha256:5f58e2f339079c25'
-translatedAt: '2026-12-13T05:11:38+08:00'
+translatedAt: '2026-12-16T21:31:39.853673+00:00'
 ---
 
 # Niu Cheng-tse: Pembuat Film dengan Bakat dan Kontroversi yang Beriringan

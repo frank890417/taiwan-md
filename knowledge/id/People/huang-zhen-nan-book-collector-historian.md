@@ -1,13 +1,13 @@
 ---
-title: 'Huang Zhenan'
-description: 'Huang Zhenan adalah seorang peneliti sejarah dan budaya Taiwan, kolektor buku, dan penulis, yang melalui halaman "Huo Shui Lai Ce Fang" berbagi sejarah Taiwan dan budaya buku bekas, serta menulis buku seperti "Sejarah Taiwan Paling Lucu dalam Sejarah Taiwan" dan lain-lain.'
+title: 'Huang Zhen-nan'
+description: 'Kolektor buku dan penulis sejarah serta budaya Taiwan. Lahir pada tahun 1980 di Liujiao, Kabupaten Chiayi, ia membentuk pola komplementer "Ayah di Selatan, Anak di Utara" bersama ayahnya, Huang Zhe-yong. Pada tahun 2009, ia mendirikan halaman khusus "Huo Shui Lai Ce Fang" untuk mempromosikan sejarah Taiwan dan budaya buku lama dengan gaya bahasa yang humoris. Ia telah menulis buku seperti "Sejarah Taiwan Paling Menarik dalam Sejarah Taiwan" dan "Rumah Kolektor Buku". Pada tahun 2017, ia berkolaborasi dengan Tsai Hui-pin dalam buku "Menolak Suara yang Terlupakan: Memori Lisan Buruh RCA", memperluas metode sejarah dan budaya ke ranah sejarah buruh. Koleksinya berkisar dari buku-buku pencerahan Dinasti Qing hingga buku bersampul keras karya Nishikawa Mitsuru, dengan prinsip teguh "hanya untuk pertukaran, tidak dipinjamkan". Ia ahli dalam menerjemahkan dokumen kuno yang tertidur menjadi kisah Taiwan yang dapat dinikmati oleh semua orang.'
 date: 2026-03-20
 category: 'People'
 tags:
   [
     'Sejarah dan Budaya Taiwan',
     'Kolektor Buku',
-    'Huang Zhenan',
+    'Huang Zhen-nan',
     'Sejarah Taiwan',
     'Huo Shui Lai Ce Fang',
   ]
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/黃震南.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:97d6b82d28404593'
 sourceBodyHash: 'sha256:0c3024d2af149e55'
-translatedAt: '2026-11-05T15:00:11.174351+00:00'
+translatedAt: '2026-12-16T21:38:28.182209+00:00'
 ---
 
 # Huang Chen-nan: Keluarga Pencinta Buku dan Sumber Sejarah-Budaya Taiwan

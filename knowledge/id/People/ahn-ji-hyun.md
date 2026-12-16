@@ -1,14 +1,14 @@
 ---
-title: 'An Ji-hyun'
-description: 'Dari profesional cheerleading Korea ke utama asing Wing Stars TSG Hawks, ia membawa pengalaman penampilan lintas negara ke markas besar Kaohsiung; jadwal Taipei Dome 2026 pun menjadi titik pengamatan publik atas penyesuaian cedera dan peran di pinggir lapangannya.'
+title: 'An Ji-yeong'
+description: 'Pemandu sorak asal Korea Selatan yang bergabung dengan Wing Stars saat TSG Hawks memasuki CPBL pada tahun 2023. Ia telah lama berdiri di barisan depan dukungan, tumbuh bersama tim mulai dari kegiatan pramusim hingga pertandingan reguler; dalam laporan konferensi pers pembentukan tim, ia digambarkan memiliki peran seperti pemimpin dengan gelar "Direktur Dukungan". Pada jadwal Taipei Dome Mei 2026, karena dislokasi bahu kanan, ia tidak dapat melakukan dukungan dalam format yang telah ditentukan dan menyesuaikan penampilannya dengan tampil di pinggir lapangan serta konser setelah pertandingan. Ia menunjukkan model jangka panjang pemandu sorak asal Korea di Taiwan—stadion tetap, merek tetap, dan ritme eksposur tetap, namun menanggung beban fisik saat kepadatan pertandingan meningkat.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Tokoh populer',
-    'An Ji-hyun',
-    'Korea',
-    'cheerleader',
+    'Tokoh Populer',
+    'An Ji-yeong',
+    'Korea Selatan',
+    'Pemandu Sorak',
     'TSG Hawks',
     'Wing Stars',
     'Kaohsiung',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/安芝儇.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:b13816d98f58f322'
 sourceBodyHash: 'sha256:56208a71719992d2'
-translatedAt: '2026-08-05T00:31:24+08:00'
+translatedAt: '2026-12-16T21:48:10.566750+00:00'
 ---
 
 > **Ringkasan 30 detik:** 2023 TSG Hawks masuk CPBL, An Ji-hyun masuk sistem Wing Stars dan lama berdiri di barisan depan. Selama TSG Hawks pindah ke Taipei Dome pada Mei 2026, media juga melaporkan penyesuaian penampilannya di pinggir lapangan dan pasca-pertandingan dengan narasi cedera seperti «kebahuan bahu kanan», menunjukkan cheerleader asing berpopularitas tinggi juga menghadapi risiko fisik dan tekanan jadwal.

@@ -1,14 +1,14 @@
 ---
-title: 'Budaya dan Distrik Perdagangan Jalan Kuno di Taiwan'
-description: 'Dari kemakmuran pelabuhan masa Qing hingga gaya kolonial Barok Jepang, jalan kuno Taiwan adalah sejarah rakyat yang ditulis dengan bata dan genteng'
+title: 'Budaya Jalan Kuno dan Distrik Komersial Taiwan'
+description: 'Sejarah rakyat yang tertulis dalam batu bata dan genteng, dengan lebih dari 30 jalan kuno yang terpelihara dengan baik di seluruh Taiwan: Era Dinasti Qing mengenal istilah "Satu Fu, Dua Lu, Tiga Mengjia" yang berkembang karena pelabuhan; era pendudukan Jepang melalui "Perbaikan Perkotaan" membuat rumah-rumah bergaya Hokkien memiliki fasad Barok, menciptakan gaya "Barok khas Taiwan"; Jalan Dihua mulai beroperasi pada tahun 1851, lebih awal tiga puluh tahun dari pembangunan kota Taipei; Jiufen yang sempat meredup bangkit kembali setelah film "A City of Sadness" memenangkan Golden Lion di Venesia pada tahun 1989. Tantangan terbesarnya adalah homogenisasi komersial—sosis bakar dan cumi panggang dapat ditemukan di seluruh Taiwan, membuat jalan kuno berubah menjadi pasar malam dengan cangkang sejarah; pelestarian sejati bukanlah membekukan waktu, melainkan membiarkan distrik tersebut tetap menjadi tempat tinggal yang hidup.'
 date: 2026-03-20
 category: 'Culture'
 tags:
   [
     'jalan kuno',
-    'kuarter historis',
+    'distrik bersejarah',
     'pelestarian budaya',
-    'pariwisata',
+    'wisata',
     'arsitektur',
   ]
 subcategory: '老街與商圈'
@@ -17,10 +17,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Culture/台灣老街文化與商業街區.md'
-sourceCommitSha: 'fa2ca2e8e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fa410e59dc40cf80'
 sourceBodyHash: 'sha256:4c28ceadc8ee9c09'
-translatedAt: '2026-09-19T01:37:24+08:00'
+translatedAt: '2026-12-16T21:59:05.310976+00:00'
 ---
 
 # Budaya dan Distrik Perdagangan Jalan Kuno di Taiwan

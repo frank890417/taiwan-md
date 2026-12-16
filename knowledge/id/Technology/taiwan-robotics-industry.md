@@ -1,16 +1,16 @@
 ---
 title: 'Industri Robot Taiwan'
-description: 'Mengapa pulau dengan industri semikonduktor nomor satu di dunia perlu "mengejar ketertinggalan" di era robotika? Meninjau keajaiban dan titik buta mesin presisi Taiwan sejak peresmian NCAIR tahun 2026.'
+description: 'Dengan keunggulan pada komponen namun lemah dalam unit utuh, industri robot Taiwan mengalami perkembangan baru. Pada 10 April 2026, Lai Ching-te meresmikan National AI Robotics Center (NCAIR) di Shalu, Tainan. Dengan investasi sebesar NT$20 miliar dari tahun 2026 hingga 2029, fokus utama akan diarahkan pada empat aplikasi besar, termasuk perawatan lansia di rumah dan pekerjaan berisiko tinggi. Dalam daftar 100 robot humanoid global versi Morgan Stanley tahun 2025, empat perusahaan Taiwan terpilih: TSMC, Foxconn, Wah Da Industrial, dan Hiwin; namun, 80% sendi pada robot humanoid kelas dunia masih menggunakan harmonic drive dari Jepang. NCAIR bukanlah sebuah langkah awal, melainkan upaya untuk mengejar ketertinggalan: beralih dari pemasok rantai pasokan hulu ke integrator sistem adalah pelajaran penting bagi pulau ini untuk belajar berjalan kembali.'
 date: 2026-04-11
 category: 'Technology'
 tags:
   [
-    'Robot',
-    'Mesin Presisi',
-    'Semikonduktor',
+    'robot',
+    'mesin presisi',
+    'semikonduktor',
     'AI',
-    'Transformasi Industri',
-    'HIWIN',
+    'transformasi industri',
+    'Hiwin',
     'NCAIR',
     '2026',
   ]
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣機器人產業.md'
-sourceCommitSha: '072283df36'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:7d9e3ed7bc5b3423'
 sourceBodyHash: 'sha256:6adfd64fad6e1f30'
-translatedAt: '2026-12-12T20:19:29+08:00'
+translatedAt: '2026-12-16T22:03:50.624032+00:00'
 ---
 
 # Industri Robot Taiwan

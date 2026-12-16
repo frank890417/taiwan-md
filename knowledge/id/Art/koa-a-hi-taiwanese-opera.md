@@ -1,10 +1,10 @@
 ---
-title: 'Opera Kuda: Dari Alun-Alun Kuil I-Lan ke Televisi, Lalu Kembali ke Antara Manusia'
-description: 'Opera kuda yang bermula dari pertunjukan "luo-di-sao" di alun-alun kuil I-Lan akhir abad ke-19, bagaimana memasuki bioskop pada 1920-an, melewati masa Japanisasi dan era emas televis, hingga kembali ke teater, pelestarian digital, dan penonton generasi mendatang.'
+title: 'Opera Gezaixi: Dari Pelataran Kuil Yilan ke Televisi, Lalu Kembali ke Tengah Masyarakat'
+description: 'Seni drama yang lahir di pelataran kuil Yilan ini bermula pada akhir abad ke-19 sebagai pertunjukan jalanan tanpa panggung dan riasan. Pada tahun 1920-an, ia memasuki teater komersial, melewati era kebijakan Jepang (Kōminka) serta masa kejayaan teater lokal pasca-perang, hingga akhirnya bertransformasi melalui radio, film, dan televisi. Antara tahun 1966 hingga 1980, Yang Li-hua membintangi lebih dari seratus judul opera Gezaixi di televisi. Pada tahun 2012, Gezaixi lokal Yilan terdaftar sebagai seni pertunjukan tradisional yang penting, dan pada tahun 2024, Kota Taipei secara resmi mengumumkan Yang Li-hua sebagai pelestari seni tersebut. Strategi kelangsungan hidupnya yang paling tidak intuitif adalah dengan cara berubah untuk tetap lestari: yang dilestarikan bukan sekadar repertoar drama, melainkan teknik menyanyi, dialog, gerakan langkah kaki, serta kemampuan improvisasi interaktif dengan penonton.'
 date: 2026-08-20
 category: 'Art'
 tags:
-  ['Opera Kuda', 'Opera Kuda Lokal', 'I-Lan', 'Seni Pertunjukan Tradisional']
+  ['Opera Gezaixi', 'Gezaixi Lokal', 'Yilan', 'Seni Pertunjukan Tradisional']
 subcategory: '表演藝術'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +14,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/歌仔戲.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:2040ccc7373956b8'
 sourceBodyHash: 'sha256:d6f56dc6ecb9a820'
-translatedAt: '2026-11-06T02:40:28+08:00'
+translatedAt: '2026-12-16T22:23:59.989969+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Opera kuda tidak bermula dari sebuah teater, melainkan dari _luo-di-sao_ di alun-alun kuil I-Lan akhir abad ke-19. Ia memasuki teater komersial pada 1920-an, kemudian melewati radio, film, dan televisi, bertahan dengan terus berganti panggung. Hari ini melestarikannya bukan hanya menyimpan judul drama, tapi juga menyimpan nyanyian, dialog, gerak kaki dan tangan para pelaku, serta kemampuan merespons penonton secara langsung.

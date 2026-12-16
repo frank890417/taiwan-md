@@ -1,9 +1,9 @@
 ---
-title: 'Teh Rumput: Sebuah Apotek Rakyat Taiwan Tanpa Tanda Nama'
-description: 'Teh rumput bukan resep tetap, melainkan seperangkat pengetahuan hidup Taiwan yang merebus rumput liar, pasar lokal, hubungan manusia, dan kepercayaan kesehatan ke dalam kehidupan sehari-hari.'
+title: 'Teh Herbal (Qingcao Cha): Apotek Rakyat Taiwan Tanpa Papan Nama'
+description: 'Sebuah apotek rakyat Taiwan tanpa papan nama, teh herbal ini tidak memiliki resep tetap, namun rasanya tetap sama bagi beberapa generasi. Terdapat lebih dari 200 jenis tanaman obat yang dapat dijadikan teh, dengan sekitar seratus jenis yang umum digunakan. Gang Qingcao di Jalan Xichang, Wanhua, menyatukan bahan baku, pengetahuan, dan kepercayaan dalam satu kawasan, bahkan Toko Herbal Lao Ji''an telah bertransformasi menjadi bar teh herbal bergaya penyembuhan (healing style). Istilah "meredakan panas tubuh dan menyegarkan" adalah bahasa kehidupan, bukan jaminan medis; pada tahun 2023, proyek inspeksi FDA memeriksa 371 pelaku usaha minuman racikan langsung. Bahan utama dari secangkir teh ini bukanlah tanaman, melainkan memori tempat di mana "ada orang yang tahu cara meraciknya menjadi satu".'
 date: 2026-08-25
 category: 'Food'
-tags: ['teh rumput', 'pengetahuan rakyat', 'Wanhua']
+tags: ['Teh Herbal', 'Pengetahuan Rakyat', 'Wanhua']
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/青草茶.md'
-sourceCommitSha: 'bfdca09d9'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:f0c13327384ebe2e'
 sourceBodyHash: 'sha256:ff4f41549ee43a1c'
-translatedAt: '2026-09-10T20:24:57+08:00'
+translatedAt: '2026-12-16T22:08:42.334307+00:00'
 ---
 
 Musim panas di Wanhua Taipei, area sekitar Jalan Xichang masih menampilkan gumpalan daun yang digantung di pintu toko. Daun-daun ini bukan dekorasi pasar bunga, melainkan rak toko teh rumput. Di dalam toko, stoples, gunting, timbangan, dan panci besar membuat "minum teh" terasa seperti konsultasi medis. Hal paling aneh tentang teh rumput di Taiwan adalah tidak memiliki resep tetap, namun dikenali beberapa generasi sebagai rasa yang sama.[^1] [^2]

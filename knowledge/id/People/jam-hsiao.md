@@ -1,6 +1,6 @@
 ---
-title: 'Hsiao Ching-teng (蕭敬騰)'
-description: 'Mulai bernyanyi di restoran lagu rakyat sejak usia 17 tahun, ia menjadi populer lewat segmen tantangan di "Super Star Avenue" pada tahun 2007 dan merilis album pertamanya pada 2008. Pada 2013, ia memenangkan Penghargaan Golden Melody untuk Penyanyi Pria Mandarin Terbaik melalui lagu "In the Name of Love", kemudian mengembangkan kariernya dalam grup musik, film, serta panggung lintas selat.'
+title: 'Jam Hsiao'
+description: 'Penyanyi asal Hualien yang mulai bernyanyi di restoran musik folk sejak usia 17 tahun. Ia menjadi sangat populer pada tahun 2007 melalui segmen tantangan di acara "Super Star Avenue". Tahun berikutnya, ia merilis album pertamanya dan masuk nominasi Pendatang Baru Terbaik di Golden Melody Awards. Pada tahun 2013, ia memenangkan penghargaan Penyanyi Pria Mandarin Terbaik ke-24 di Golden Melody Awards melalui lagu "In the Name of Love". Setelah itu, ia membentuk band LION yang masuk nominasi Band Terbaik, membintangi film yang memenangkan Penghargaan Aktor Baru Terbaik di Hong Kong Film Awards, dan rutin mengadakan tur konser di kedua sisi selat. Antara tahun 2021 hingga 2024, ia beberapa kali mengeluarkan pernyataan terkait identitas Tiongkok yang memicu diskusi di kedua sisi selat.'
 date: 2026-03-23
 category: 'People'
 tags:
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/蕭敬騰.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:355b524dbf4c0a8b'
 sourceBodyHash: 'sha256:ece7571131b43018'
-translatedAt: '2026-11-23T08:46:42+08:00'
+translatedAt: '2026-12-16T21:43:48.009370+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Hsiao Ching-teng (蕭敬騰) lahir pada tahun 1987 di Hualien. Ia mulai bernyanyi di restoran lagu rakyat sejak usia 17 tahun, menjadi sangat populer melalui segmen tantangan di "Super Star Avenue" pada tahun 2007, dan setahun kemudian menandatangani kontrak dengan Warner Music untuk merilis album pertamanya. Pada tahun 2013, ia memenangkan penghargaan Penyanyi Pria Mandarin Terbaik di Golden Melody Awards lewat lagu "In the Name of Love". Setelah itu, ia membentuk grup musik, membintangi film, menjadi juri acara televisi, dan rutin mengadakan konser tur di lintas selat.
