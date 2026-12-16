@@ -67,7 +67,7 @@ Techno Prince Nezha has become an international calling card for Taiwanese cultu
 
 ## Mazu Pilgrimage: The Island's Collective Memory
 
-The Dajia Mazu pilgrimage is Taiwan's largest religious event and has been listed by UNESCO as world intangible cultural heritage. In 2012, participation exceeded 1.2 million. If each person spent an average of NT$2,000, the economic scale reached NT$2.4 billion; including incense money, gold-plaque donations, and spending along the route, total output exceeded NT$4 billion.
+The Dajia Mazu pilgrimage is Taiwan's largest religious event. In 2012, participation exceeded 1.2 million. If each person spent an average of NT$2,000, the economic scale reached NT$2.4 billion; including incense money, gold-plaque donations, and spending along the route, total output exceeded NT$4 billion.
 
 Mazu belief has special significance for Taiwan. Since the seventeenth century, Mazu has come to Taiwan through branch spirits brought by Minnan immigrants and has become a widespread belief. Taiwan currently has more than 870 Mazu temples and over 10 million devotees, accounting for nearly half the total population.
 

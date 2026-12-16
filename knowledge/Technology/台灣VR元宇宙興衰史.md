@@ -1,6 +1,6 @@
 ---
 title: '台灣 VR 十年：從王雪紅宣告元年到把團隊賣給 Google'
-description: '2016 年 HTC 在巴塞隆納發表 Vive，王雪紅說這是 VR 元年。九年後 HTC 以 2.5 億美元把 XR 團隊賣給 Google。中間發生的事，是一整座島嶼對「下一個大事」的集體押注與集體失溫。'
+description: '台灣 VR 十年興衰史，從王雪紅宣告元年到把團隊賣給 Google 的完整弧線。2016 年 HTC 在巴塞隆納發表 Vive，第一間 VR 網咖、VIVELAND 樂園與 TAVAR 協會同年誕生；九年後的 2025 年 1 月，HTC 卻以 2.5 億美元把 XR 研發團隊賣給 Google，市佔從三成五跌到不足兩趴。硬體潰敗，藝術卻活了下來——黃心健與陳芯宜兩度奪下威尼斯最佳 VR 體驗獎，高雄 VR FILM LAB 成為最頑強的生命線。這是一整座島嶼對「下一個大事」的押注與失溫。'
 date: 2026-04-23
 category: 'Technology'
 tags: ['VR', 'HTC Vive', 'TAVAR', '元宇宙', 'XR', 'XRSPACE', '高雄VR FILM LAB']
