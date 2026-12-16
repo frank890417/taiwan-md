@@ -1,16 +1,10 @@
 ---
-title: 'A geração "slash" de Taiwan — sobrevivência e escolhas de quem trabalha mais de um emprego'
-description: 'Quando um mestrado rende apenas o aluguel de um quarto em Taipé, a barra não é uma escolha, mas uma equação de sobrevivência'
+title: 'A Geração Slash de Taiwan: Sobrevivência e Escolhas de Múltiplos Empregos'
+description: "A aritmética da sobrevivência dos jovens com baixos salários: o delivery e os trabalhos freelance não são carreiras múltiplas glamorosas, mas sim um amortecedor quando o salário principal é insuficiente. Em 2025, a mediana do salário mensal regular de todos os empregados foi de NT$38.319, enquanto o aluguel médio mensal de um estúdio independente em Taipei foi de NT$14.400; pesquisas do mesmo ano mostram que 39% dos trabalhadores possuem um segundo emprego, número que chega a 57% na Geração Z, sendo o principal motivo o aumento da renda. O número de entregadores saltou de 45.000 em 2019 para 145.000 em 2022, mas eles carecem sistematicamente de seguro saúde, previdência e proteção contra acidentes de trabalho. O estilo de vida 'slash' pode compensar temporariamente o déficit entre receitas e despesas, mas não consegue acompanhar a disparidade entre os preços dos imóveis e os salários; o esforço individual não deve ser glorificado como a solução para problemas estruturais."
 date: 2026-03-29
 category: 'Society'
 tags:
-  [
-    'barra (slash)',
-    'economia de trabalho por encomenda',
-    'salário',
-    'preços de imóveis',
-    'empregabilidade jovem',
-  ]
+  ['Slash', 'Economia Gig', 'Salário', 'Preço de Imóveis', 'Emprego Juvenil']
 subcategory: '世代與社會'
 author: 'p3nchan'
 featured: false
@@ -20,10 +14,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣斜槓世代.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:627811afe042fd80'
 sourceBodyHash: 'sha256:1cd85dacd9f6f3a7'
-translatedAt: '2026-11-06T15:50:00.522754+00:00'
+translatedAt: '2026-12-16T19:48:00.673213+00:00'
 ---
 
 > Jovens taiwaneses de 25 a 35 anos estão vivenciando um experimento de sobrevivência sem data de início oficial. O salário mediano está em 38.000 NT$, mas o aluguel de um quarto em Taipé começa em 14.000 NT$. Um único emprego não basta, então após o expediente abrem o app de entregas, nos fins de semana pegam projetos freelance e à noite editam vídeos. Isso não é uma "ondinha da barra", mas uma estratégia de sobrevivência forçada pela estrutura.

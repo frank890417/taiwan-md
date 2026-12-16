@@ -1,16 +1,16 @@
 ---
-title: 'A cultura de voluntariado e a participação cívica em Taiwan: a bondade cotidiana de uma ilha'
-description: '30 donas de casa economizando cinquenta centavos por dia, 60 anos depois transformaram-se num império de caridade que abrange 128 países — a cultura de voluntariado de Taiwan não é um slogan, é um DNA coletivo escrito no cotidiano'
+title: 'Cultura de Voluntariado e Participação Filantrópica em Taiwan: A Bondade Cotidiana de uma Ilha'
+description: "A infraestrutura cívica de Taiwan começou em 1966, quando a fundadora Cheng Yen e 30 donas de casa economizavam cinco centavos por dia para fundar a Tzu Chi. Em 1999, a Lei do Voluntariado transformou o entusiasmo em um sistema com treinamento, certificação e seguro; em 2023, havia mais de 1,1 milhão de voluntários registrados em Taiwan, com mais de 120 milhões de horas de serviço anuais. Dos postos de proteção ambiental da Tzu Chi às 'Mães Contadoras de Histórias' e ao serviço de entrega de refeições para idosos, a bondade penetra nas escolas e comunidades, mas como os voluntores com mais de 45 anos já representam 70%, resta o desafio de saber se essa infraestrutura cívica poderá ser passada para a próxima geração."
 date: 2026-03-28
 category: 'Society'
 tags:
   [
     'serviço voluntário',
-    'organizações de utilidade pública',
+    'organizações filantrópicas',
     'Tzu Chi',
-    'OSCs',
-    'construção comunitária',
-    'mães contadoras de histórias',
+    'NPO',
+    'revitalização comunitária',
+    'Mães Contadoras de Histórias',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Society/台灣志工文化與公益參與.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:83e68a6262dbf058'
 sourceBodyHash: 'sha256:7149df720d9ca880'
-translatedAt: '2026-08-05T00:31:25+08:00'
+translatedAt: '2026-12-16T19:58:31.981922+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Taiwan possui mais de 1,1 milhão de voluntários registrados, que contribuem anualmente com mais de 120 milhões de horas de serviço não remunerado. Da Tzu Chi — iniciada por 30 donas de casa economizando cinquenta centavos por dia no Recanto de Jing Si, em Hualien — aos quase 9.000 postos de reciclagem ambiental espalhados pela ilha, às mães contadoras de histórias nas escolas, às equipes de entrega de refeições para idosos nas comunidades — o voluntariado não é uma "virtude" de Taiwan, é a "infraestrutura" de Taiwan.

@@ -1,16 +1,16 @@
 ---
-title: 'Processo eleitoral: da urna vazia à contagem noturna, um ritual democrático de participação de todos'
-description: 'As eleições de Taiwan são internacionalmente conhecidas pela sua extrema transparência na "contagem manual de votos". Desde o ritual de exibir a urna vazia antes da votação até ao processo de erguer e anunciar cada voto durante a apuração, isto não é apenas eleger líderes, mas o alicerce da confiança social.'
+title: 'O Processo Eleitoral: Da Urna Vazia à Apuração Noturna, um Ritual Democrático de Participação Popular'
+description: 'Um ritual democrático visível para todos: desde a exibição da urna vazia às 8h da manhã no dia da votação, até o levantamento individual dos votos e a leitura em voz alta após as 16h, finalizando com uma nova exibição da urna vazia. Na primeira eleição presidencial direta em 1996, a participação foi de 76,04%, e em 2024 manteve-se em 71,86%. É proibido publicar ou citar pesquisas de opinião nos 10 dias que antecedem o pleito, e as autoridades de registro civil elaboram automaticamente as listas de eleitores 20 dias antes da votação. Após a eleição, os relatórios são assinados pelo administrador principal e pelos fiscais, sendo afixados para consulta pública, enquanto os votos são selados e escoltados. Este processo manual de baixa tecnologia e alta transparência garante que cada voto se torne uma evidência física passível de verificação pública.'
 date: 2026-06-11
 category: 'Politics'
 tags:
   [
     'democracia',
-    'eleições',
-    'apuração',
-    'participação cívica',
+    'eleição',
+    'apuração de votos',
+    'participação cidadã',
     'proibição pré-eleitoral',
-    'voto de regresso a casa',
+    'voto de retorno à terra natal',
     'feriado democrático',
   ]
 subcategory: '選舉制度'
@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Politics/選舉過程.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7a3a1a81bca2c17b'
 sourceBodyHash: 'sha256:c5c5b02c082e8e95'
-translatedAt: '2026-11-19T18:15:03+08:00'
+translatedAt: '2026-12-16T19:35:29.107319+00:00'
 ---
 
 > **Visão geral em 30 segundos:**

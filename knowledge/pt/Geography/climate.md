@@ -1,9 +1,9 @@
 ---
 title: 'Clima de Taiwan'
-description: 'A precipitação anual é 2,5 vezes a média global, mas Taiwan figura entre os 20 países com maior escassez hídrica do mundo — o clima de Taiwan nunca é o que você imagina'
+description: 'Uma ilha de alta pluviosidade, porém com escassez hídrica, a pluviosidade média anual de Taiwan é de 2.500 mm, 2,5 vezes a média global, porém 80% concentra-se entre maio e outubro; com terreno íngreme e fluxo de água rápido, o país ainda figura entre os 20 com maior escassez hídrica do mundo. As chuvas de meiyu representam 15% a 20% da pluviosidade anual, as chuvas de tufão representam 30% a 40%, sendo tanto um mecanismo de recarga de reservatórios quanto uma fonte de desastres. Durante o tufão Morakot em 2009, o Monte Alishan registrou 1.403 mm de chuva em 24 horas; a seca centenária de 2021 fez com que o reservatório de Zengwen ficasse com menos de 5% de sua capacidade; a alternância entre chuvas abundantes e secas está forçando Taiwan a repensar a alocação de recursos hídricos.'
 date: 2026-03-31
 category: 'Geography'
-tags: ['Geografia', 'Clima', 'Tufões', 'Meiyu', 'Mudança Climática']
+tags: ['Geografia', 'Clima', 'Tufão', 'Meiyu', 'Mudanças climáticas']
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md'
 featured: true
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/氣候.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:0275e27f1a1e4e68'
 sourceBodyHash: 'sha256:c3a7643c439033af'
-translatedAt: '2026-07-31T09:04:21+08:00'
+translatedAt: '2026-12-16T19:19:56.263828+00:00'
 ---
 
 # Clima de Taiwan
