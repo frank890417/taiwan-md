@@ -1,15 +1,15 @@
 ---
-title: 'Taiwanese Wohnsiedlerküche (Juan-Cūn Cuisine)'
-description: 'Die Geschmacksbewahrung der verschiedenen Provinzen, die durch die große Migration von 1949 in Küchen hinter Bambuszäunen und nach dem Abbau der Wohnanlagen entstand.'
+title: "Taiwanese Military Dependents' Village-Küche"
+description: 'Ein Geschmack Taiwans, der hinter Bambuszäunen entstand: Um 1949 kamen etwa 1,2 Millionen Militärangehörige und Zivilisten nach Taiwan, von denen Hunderttausende in Wohnsiedlungen für Militärangehörige (Juancun) zogen. Dort trafen sich die kulinarischen Einflüsse aus Shandong, Sichuan und der Jangtse-Region, woraus eine einzigartige Küche entstand, die keiner einzelnen Provinz mehr allein zugeordnet werden kann. Die Sichuan-Art des geschmorten Rindfleisch-Nudelsuppen (Hongshao Niurou Mian) wurde durch Lu Yao-dong als in Taiwan entstanden identifiziert; das früheste belegbare Sichuan-Nudelrestaurant eröffnete 1962 in Gangshan, Kaohsiung. Durch die Gesetzesänderungen von 1996 verschwanden die physischen Siedlungen zunehmend, wodurch der Si Si Nan Cun zu einem kulinarischen Wahrzeichen wurde. Das vollständige Bild zeigt nicht nur ein Modell des „außerprovinziellen Geschmacks“, sondern zugleich die Nostalgie der Migranten, die Akzeptanz durch die lokale Gesellschaft und den Identitätswandel der zweiten Generation.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'Wohnsiedlerküche',
-    'Außereinwandererküche',
-    'Beef-Noodle-Soup',
-    'GroßeMigration',
-    'Bambuszaun',
+    'Juancun-Küche',
+    'Außerprovinzielle Küche',
+    'Rindfleisch-Nudelsuppe',
+    'Große Migration',
+    'Bambuszäune',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ imageNote: '原圖僅 GFDL 授權（非 CC BY／CC BY-SA／CC0／公有領域）
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣眷村菜.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:242e3935197cb573'
 sourceBodyHash: 'sha256:0350ac703fba6030'
-translatedAt: '2026-10-09T09:18:30+08:00'
+translatedAt: '2026-12-16T08:52:17.892190+00:00'
 ---
 
 # Taiwanese Wohnsiedlerküche (Juan-Cūn Cuisine)

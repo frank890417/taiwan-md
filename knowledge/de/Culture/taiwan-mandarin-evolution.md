@@ -1,15 +1,15 @@
 ---
-title: 'Die Entwicklung des Taiwan-Chinesischen: Die geologische Schichtung einer Sprache über vierhundert Jahre'
-description: 'Wie viele historische Epochen sind in einem Bento zu finden? Eine Reise durch die Sprachen, die auf dieser Insel natürlich gewachsen sind.'
+title: 'Die Evolution des Mandarin in Taiwan – Eine 400-jährige Sprachstratigraphie'
+description: 'Das Mandarin in Taiwan ist kein politisches Konstrukt, sondern eine sprachliche Schichtung aus 400 Jahren Inselgeschichte: austronesische Ortsnamen, Min- und Hakka-Vokabular sowie japanische Lehnwörter liegen übereinander. Begriffe wie „Bento“ (Lunchbox) oder „Obasan“ stammen aus der 50-jährigen japanischen Kolonialzeit von 1895 bis 1945; die Unterschiede zwischen „Bento“ und „He-fan“ (Lunchbox) oder „Pinzhi“ (Qualität) und „Zhiliang“ (Masse/Qualität) entstanden genau in diesen fünf Jahrzehnten. Die Verwendung des Wortes „you“ (haben) in Sätzen wie „Wo you chi fan le“ (Ich habe bereits gegessen) ist ein grammatikalischer Abdruck des taiwanischen Dialekts in der Basisschicht. Nach 1949 entwickelten sich die Lexika auf beiden Seiten der Meerenge auseinander, wobei es heute über 300 divergierende Einträge bei gebräuchlichen Begriffen gibt. Das Auftauchen von „Sprachpolizisten“ im Internetzeitalter zeigt, dass sich viele Taiwaner bewusst werden, woher ihre Sprache ursprünglich stammt.'
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'Taiwanisches Chinesisch',
-    'Sprachliche Entwicklung',
-    'japanische Lehnwörter',
-    'Begriffe zwischen den Küsten',
-    'sprachliche Identität',
+    'Mandarin in Taiwan',
+    'Sprachevolution',
+    'Japanische Lehnwörter',
+    'Terminologieunterschiede zwischen den beiden Seiten der Meerenge',
+    'Sprachidentität',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣華語的演化.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:2b37211d946c848c'
 sourceBodyHash: 'sha256:0b62bbb2f4c7cd6b'
-translatedAt: '2026-11-04T21:36:41.065495+00:00'
+translatedAt: '2026-12-16T08:59:43.167739+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Warum spricht man in Taiwan dieses Chinesisch? Es ist kein Ergebnis politischer Planung, sondern eine natürliche Sprachentwicklung, die sich über vierhundert Jahre auf dieser Insel abgelagert hat. Von den Ortsnamen der Holländer, der fünfzigjährigen Durchdringung durch japanische Lehnwörter, der Worttrennung von 1949 bis zum sprachlichen Ringen im Internetzeitalter – jede Schicht ist ein Spurenschatz des realen Lebens, nicht einer politischen Haltung.

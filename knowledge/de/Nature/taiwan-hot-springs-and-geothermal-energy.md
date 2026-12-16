@@ -1,15 +1,15 @@
 ---
-title: 'Taiwans Thermalquellen und Geothermie'
-description: 'Vom gescheiterten Geothermiekraftwerk vor 30 Jahren zum weltweit einzigen Beidoushi: Wie eine Insel das Feuer aus dem Erdinneren in Heilung und Grünstrom verwandelte'
+title: 'Taiwanische heiße Quellen und Geothermie'
+description: 'Taiwan besitzt eine der weltweit höchsten Dichten an heißen Quellen mit 128 Quellen auf der gesamten Insel. Zudem beherbergt das Land mit dem „Beitou-Stein“ das einzige Mineral unter mehr als 4.000 weltweiten Mineralien, das nach einem taiwanesischen Ortsnamen benannt ist. Das 1981 errichtete Qingshui-Geothermiekraftwerk musste 1993 aufgrund von Ablagerungen in den Leitungen schließen, wurde jedoch nach fast 30 Jahren Stillstand im Jahr 2021 wieder in Betrieb genommen und ist mit 4,2 MW das größte Geothermiekraftwerk Taiwans. Die Asahi-Thermalquelle auf Green Island gehört zu den weltweit nur drei existierenden Unterwasser-Thermalquellen. Das geothermische Potenzial wird auf etwa 30 GW geschätzt, wovon derzeit weniger als 1 % erschlossen sind. Von der Heilweisheit der indigenen Völker bis hin zur Hoffnung auf grüne Energie im Zeitalter der Netto-Null-Emissionen – der jahrhundertelange Dialog dieser Insel mit dem Feuer unter der Erde wird stetig fortgeschrieben.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Thermalquellen',
-    'Geothermie',
-    'Beidoushi',
-    'Asahi-Thermalquelle auf Lüdao',
-    'Geothermiekraftwerk Qingshui',
+    'Heiße Quellen',
+    'Geothermische Stromerzeugung',
+    'Beitou-Stein',
+    'Asahi-Thermalquelle Green Island',
+    'Qingshui-Geothermiekraftwerk',
     'Geowissenschaften',
     'Thermalquellenkultur',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣溫泉與地熱.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:5616eb944eda27e1'
 sourceBodyHash: 'sha256:9f12a58ad47b2325'
-translatedAt: '2026-12-02T11:52:01.506731+00:00'
+translatedAt: '2026-12-16T08:34:13.040305+00:00'
 ---
 
 # Taiwans Thermalquellen und Geothermie

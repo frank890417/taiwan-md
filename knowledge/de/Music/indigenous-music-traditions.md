@@ -1,15 +1,15 @@
 ---
 title: 'Traditionelle Musik der indigenen Völker Taiwans'
-description: 'Entdecken Sie die reiche Musikkultur der 16 indigenen Völker Taiwans, von alten Gesängen bis zu traditionellen Instrumenten – ein Zeugnis tausendjährigen kulturellen Erbes'
+description: 'Die Musik der indigenen Völker Taiwans wurde von 16 verschiedenen ethnischen Gruppen eigenständig entwickelt und basiert primär auf Volksliedern. Der Pasibutbut-Chor der Bunun erzeugt durch vierstimmigen Gesang acht Obertöne, was 1952 die internationale Gemeinschaft erschütterte, als der japanische Gelehrte Takao Kurosawa ihn bei der UNESCO einreichte. Bei den Paiwan ist das Doppelrohrblattinstrument nur dem Adel vorbehalten, während die Schopon-Pestelklänge (Chuyin) sich von einfachen Mörserliedern zu einer darstellenden Kunstform entwickelt haben. Trotz Urbanisierung und Sprachverlust findet heute eine Wiederbelebung statt; so gewann die Künstlerin A Bao mit ihrem elektronischen Album in der Sprache ihres gesamten Stammes, „kinakaian – Die Zunge der Mutter“, den Goldenen Hit Award 2020 für das Album des Jahres. Als Ursprungsort der austronesischen Sprachfamilie bedeutet das Verschwinden eines jeden alten Liedes ein verstummendes, einzigartiges Verständnis der Welt.'
 date: 2026-03-18
 category: 'Music'
 tags:
   [
-    'Indigenes Volk',
+    'Indigene Völker',
     'Traditionelle Musik',
     'Kulturerbe',
-    'Instrumente',
-    'Festivals',
+    'Musikinstrumente',
+    'Rituale',
   ]
 subcategory: '傳統音樂'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: true
 difficulty: 'intermediate'
 readingTime: 12
 translatedFrom: 'Music/台灣原住民音樂傳統.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:c9aa499e9c84c71a'
 sourceBodyHash: 'sha256:b2e261c439c4d6f4'
-translatedAt: '2026-09-11T20:42:42+08:00'
+translatedAt: '2026-12-16T08:18:10.525682+00:00'
 ---
 
 # Traditionelle Musik der indigenen Völker Taiwans

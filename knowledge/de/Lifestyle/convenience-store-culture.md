@@ -1,17 +1,17 @@
 ---
-title: 'Die Convenience-Store-Kultur Taiwans'
-description: 'Das Königreiche der Convenience Stores mit global führender Dichte: Lokalisierte Innovationen von 7-11 und FamilyMart definieren den modernen Lebensstil neu'
+title: 'Taiwans Convenience-Store-Kultur'
+description: 'Taiwan hat die weltweit zweithöchste Dichte an Convenience-Stores: im Durchschnitt eine Filiale pro 1.659 Einwohner. 2025 gab es landesweit 14.236 Filialen; in Taipeh erreichte man 2019 mit 6,27 Filialen pro Quadratkilometer den Höchstwert. Nach der Eröffnung des ersten 7-Eleven 1980 schrieb dieser lange Verluste; erst 1983 stellte er auf 24-Stunden-Betrieb um. 1988 kam FamilyMart nach Taiwan und bildete ein Duopol. Aus reinen Snack-Läden entwickelten sich die Convenience-Stores zu Lebenszentren, die Rechnungszahlung, Paketabholung und Ticketverkauf anbieten – sogar Reisbällchen (Onigiri) und Oden kamen erst 1997 ins Sortiment. Die nachts leuchtenden Lichter sind nicht nur Geschäft, sondern Ausdruck der taiwanesischen Suche nach ultimativer Bequemlichkeit und ein Spiegelbild der modernen taiwanesischen Gesellschaft.'
 date: 2026-03-19
 category: 'Lifestyle'
 tags:
   [
     'Leben',
-    'Convenience Store',
-    '7-11',
+    'Convenience-Store',
+    '7-Eleven',
     'FamilyMart',
-    'frische Lebensmittel',
-    'Supermarkt-Kultur',
-    'modernes Leben',
+    'Frischprodukte',
+    'Convenience-Store-Kultur',
+    'Modernes Leben',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣便利商店文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:33d2f6cba1a3b0f2'
 sourceBodyHash: 'sha256:9a55ab468883045f'
-translatedAt: '2026-11-17T18:36:25.231914+00:00'
+translatedAt: '2026-12-16T09:11:02.358743+00:00'
 ---
 
 # Die Convenience-Store-Kultur Taiwans

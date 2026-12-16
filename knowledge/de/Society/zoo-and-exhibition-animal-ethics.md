@@ -1,17 +1,17 @@
 ---
-title: 'Zoos und Ethik von Ausstellungs- und Vorführtiere in Taiwan'
-description: 'Vom Elefanten im Eisengitter bis zur Quallenwand im Xpark – Taiwan definiert das Verhältnis zwischen Mensch und zur Schau gestellten Tieren neu'
+title: 'Zoos und die Ethik der Ausstellung von Tieren'
+description: 'Die Debatte über die Ausstellung von Tieren in Taiwan durchläuft derzeit die größte geistige Revolution des letzten Jahrhunderts: Von den Käfigausstellungen im Yuanshan-Zoo im Jahr 1914 über die Umgestaltung des Hsinchu-Zoos zu einem „zoo ohne Käfig“ im Jahr 2019 bis hin zur Kontroverse um das Tierwohl nach der Eröffnung von Xpark im Jahr 2020. In ganz Taiwan gibt es nur noch zwei Betreiber von Wal- und Delphinshows, deren Genehmigungen 2026 auslaufen; während Farglory sich zu einem Schutzgebiet für Delfine wandelt, wurden in Yehliu im Jahr 2024 lediglich Strafen in Höhe von NT$10.000 verhängt, nachdem dort kleine Delfine gezüchtet wurden. Seit der Einführung der „Verordnung über die Verwaltung der Ausstellung von Tieren“ im Jahr 2016 gibt es in ganz Taiwan weniger als 20 Tierschutzbeauftragte, und Tiere gelten rechtlich immer noch als „Gegenstände“. Der Weg vom Käfig hin zum Zusammenleben stellt die Frage, wie Taiwan mit den zur Schau gestellten Lebewesen umgeht.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'Zoo',
-    'Ausstellungs- und Vorführtiere',
-    'Tierschutz',
+    'Ausstellung von Tieren',
+    'Tierwohl',
     'Xpark',
-    'Zoo Taipeh',
+    'Taipeh Zoo',
     'Tierethik',
-    'Zoo Hsinchu',
+    'Hsinchu Zoo',
   ]
 subcategory: '動物與倫理'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/動物園與展演動物倫理.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b076489bbe1ed9ab'
 sourceBodyHash: 'sha256:22cb1d3079c57386'
-translatedAt: '2026-12-13T09:10:28+08:00'
+translatedAt: '2026-12-16T08:28:07.852436+00:00'
 ---
 
 # Zoos und Ethik von Ausstellungs- und Vorführtiere in Taiwan

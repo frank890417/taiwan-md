@@ -1,16 +1,16 @@
 ---
-title: 'Sprachvielfalt und Muttersprachkultur: Wie Taiwan in einer mehrsprachigen Gesellschaft die Kulturen der Muttersprachen bewahrt und entwickelt'
-description: 'Von Taiwâ (Taiwanese), Hakka bis zu den indigenen Sprachen: Die Bewahrung und Entwicklung von Muttersprachkulturen in einem multilinguistischen Umfeld'
+title: 'Sprachliche Vielfalt und Muttersprachenkultur'
+description: 'Eine Insel, vier Sprachen nebeneinander: Etwa 72 % sprechen Taiwanesisch, etwa 12 % Hakka, etwa 13 % Mandarin, dazu kommen 42 austronesische indigene Sprachen von 16 verschiedenen ethnischen Gruppen. Nach dem Bruch durch die Ära der „Mandarin-Vorherrschaft“, in der Dialekte an Schulen verboten waren, gab es nach der Aufhebung des Kriegsrechts eine Wende zur Wiederbelebung: Im Jahr 2001 wurden lokale Sprachen in den Schulunterricht aufgenommen, und 2019 stellte das Gesetz zur Entwicklung der Nationalsprachen die Gleichberechtigung aller Muttersprachen mit dem Mandarin fest. Doch die Vitalität ist sehr unterschiedlich: Hakka nimmt deutlich ab, die meisten indigenen Sprachen sind ernsthaft vom Aussterben bedroht; Forscher schätzen, dass ohne Intervention einige Dialekte innerhalb von zwanzig Jahren verschwinden könnten. Vom Monolith zur Koexistenz – diese Insel experimentiert mit Antworten jenseits der einseitigen Assimilation.'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
     'Sprache',
     'Muttersprache',
-    'Taiwanese',
+    'Taiwanesisch',
     'Hakka',
-    'indigene Sprachen',
-    'vielfältige Kultur',
+    'Indigene Sprachen',
+    'Multikulturalismus',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Culture/語言多樣性與母語文化.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:0f2cf9fae60042d8'
 sourceBodyHash: 'sha256:62570a25d7db63f6'
-translatedAt: '2026-09-11T20:42:42+08:00'
+translatedAt: '2026-12-16T08:43:59.240075+00:00'
 ---
 
 # Sprachvielfalt und Muttersprachkultur

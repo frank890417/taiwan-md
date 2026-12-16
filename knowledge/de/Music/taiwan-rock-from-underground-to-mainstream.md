@@ -1,6 +1,6 @@
 ---
-title: 'Die Entwicklungsgeschichte des taiwanischen Rock: Dreißig Jahre vom Underground zum Mainstream'
-description: 'Wie der taiwanische Rock von den Underground-Bewegungen der 1980er bis zum Aufkommen der Bands in den 1990ern an den Rand gelangte und zu einer wichtigen Kraft im chinesischsprachigen Rock wurde.'
+title: 'Die Geschichte des taiwanischen Rock: Dreißig Jahre vom Underground zum Mainstream'
+description: 'Der taiwanische Rock begann im Underground und ebnete sich in drei Jahrzehnten den Weg über Independent-Labels: 1987 übernahm Ren Jiangda das Crystal Records und nutzte das Taipei New Music Festival als Bühne für Underground-Musik; 1989 brachte Blacklist Studio mit „Zhuakuang Ge“ den taiwanischen Rock auf die Hauptbühne und löste die Bewegung der neuen taiwanischen Lieder aus; Mayday, die 1999 debütierten, brachten Rock in den Mainstream-Markt, während No Party for Nothing im Jahr 2016 bereits ohne Major-Label die Golden Melody Awards als bester Newcomer und beste Band gewann. Der taiwanische Rock verbindet westliche Formen mit lokaler Sprache und sozialem Engagement; ihn zu hören bedeutet, die klanglichen Erinnerungen an den gesellschaftlichen Wandel Taiwans zu erleben.'
 date: 2026-03-18
 category: 'Music'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Rockmusik',
     'Musikgeschichte',
     'Underground-Musik',
-    'Band',
-    'taiwanische Musik',
+    'Bands',
+    'Taiwanische Musik',
   ]
 subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Music/台灣搖滾樂發展史.md'
-sourceCommitSha: 'da9ebaab4'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f7363f72c8db19f7'
 sourceBodyHash: 'sha256:a8ba2c74c0939b6b'
-translatedAt: '2026-09-12T09:12:49+08:00'
+translatedAt: '2026-12-16T08:47:46.002659+00:00'
 ---
 
 # Die Entwicklungsgeschichte des taiwanischen Rock: Dreißig Jahre vom Underground zum Mainstream
