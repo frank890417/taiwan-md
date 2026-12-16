@@ -1,15 +1,15 @@
 ---
-title: 'Zoológicos y ética de los animales de exhibición'
-description: 'De los elefantes en jaulas de hierro a la pared de medusas de Xpark: Taiwán está redefiniendo la relación entre humanos y animales exhibidos'
+title: 'Zoológicos y la ética de los animales en exhibición'
+description: 'La cuestión de los animales en exhibición en Taiwán atraviesa su mayor revolución ideológica en un siglo: desde las jaulas del Zoológico de Yuanshan en 1914 y la remodelación "sin jaulas" del Zoológico de Hsinchu en 2019, hasta la polémica sobre el bienestar animal tras la apertura de Xpark en 2020. Solo quedan dos empresas de exhibición de cetáceos en todo el país con permisos vigentes hasta 2026; mientras Farglory se transforma en una base de refugio para delfines, en Yehliu se reprodujeron pequeños delfines en 2024 y solo se impuso una multa de NT$10,000. Desde la implementación de las "Regulaciones para la Gestión de Exhibiciones de Animales" en 2016, hay menos de 20 inspectores de bienestar animal en toda Taiwán, y legalmente los animales siguen siendo considerados "objetos". El paso de las jaulas a la coexistencia pone a prueba cómo trata Taiwán a las vidas que se exhiben.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'zoológicos',
-    'animales de exhibición',
+    'animales en exhibición',
     'bienestar animal',
     'Xpark',
-    'Zoológico de Taipéi',
+    'Zoológico de Taipei',
     'ética animal',
     'Zoológico de Hsinchu',
   ]
@@ -22,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/動物園與展演動物倫理.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b076489bbe1ed9ab'
 sourceBodyHash: 'sha256:22cb1d3079c57386'
-translatedAt: '2026-12-13T09:10:08+08:00'
+translatedAt: '2026-12-16T10:44:11.114286+00:00'
 ---
 
 # Zoológicos y ética de los animales de exhibición

@@ -1,29 +1,29 @@
 ---
 title: 'Diversidad lingüística y cultura materna'
-description: 'Del taiwanés y el hakka a las lenguas indígenas, cómo Taiwán preserva y desarrolla la cultura de las lenguas maternas en una sociedad multilingüe'
+description: 'Una isla, cuatro lenguas coexistentes: aproximadamente el 72% son hablantes de taiwanés, un 12% de hakka, un 13% de mandarín, además de 42 lenguas de las 16 etnias de la familia lingüística austronesia. Tras una ruptura marcada por la política de "supremacía del mandarín" que prohibía los dialectos en las escuelas, el periodo posterior al levantamiento de la ley marcial ha girado hacia la revitalización: en 2001 se introdujeron las lenguas locales en las escuelas y en 2019 la Ley de Desarrollo de las Lenguas Nacionales estableció la igualdad de estatus entre las lenguas maternas y el mandarín. Sin embargo, existe una disparidad en su vitalidad: el hakka muestra un declive evidente y la mayoría de las lenguas indígenas están en grave peligro de extinción; los investigadores estiman que, sin intervención, algunos acentos podrían desaparecer en veinte años. De la supremacía a la coexistencia, esta isla está experimentando con respuestas más allá de la asimilación única.'
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '族群文化'
 tags:
   [
-    'lengua',
+    'lenguaje',
     'lengua materna',
     'taiwanés',
     'hakka',
     'lenguas indígenas',
     'multiculturalidad',
   ]
+subcategory: '族群文化'
+author: 'Taiwan.md'
+difficulty: 'intermediate'
 readingTime: 10
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
 translatedFrom: 'Culture/語言多樣性與母語文化.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:0f2cf9fae60042d8'
 sourceBodyHash: 'sha256:62570a25d7db63f6'
-translatedAt: '2026-05-17T05:34:54+08:00'
-difficulty: 'intermediate'
+translatedAt: '2026-12-16T10:53:16.544414+00:00'
 ---
 
 # Diversidad lingüística y cultura materna
@@ -274,8 +274,8 @@ Cabe señalar que los resultados de las políticas lingüísticas suelen tardar 
 
 [^2]: Consejo de Pueblos Indígenas, _Informe de la encuesta sobre el uso de las lenguas de los pueblos indígenas_, 2021, https://www.cip.gov.tw/zh-tw/news/data-list/C30C260FE2AC91E5/index.html; la población registrada del pueblo amis es de aproximadamente 210 000 personas, pero el número de hablantes fluidos de la lengua es muy inferior a esa cifra.
 
-[^3]: Huang Xuanfan, _Lengua, sociedad y conciencia étnica_, Sanmin Shuju. [《語言、社會與族群意識》](https://www.sanmin.com.tw/product/index/000219830)
+[^3]: [《語言、社會與族群意識》](https://www.sanmin.com.tw/product/index/000219830) — Huang Xuanfan, _Lengua, sociedad y conciencia étnica_, Sanmin Shuju
 
-[^4]: Li Rengui, _Pueblos austronesios de Taiwán: etnicidad y migración_. [《台灣南島民族的族群與遷徙》](https://www.books.com.tw/products/0010493437)
+[^4]: [《台灣南島民族的族群與遷徙》](https://www.books.com.tw/products/0010493437) — Li Rengui, _Pueblos austronesios de Taiwán: etnicidad y migración_
 
 [^5]: Ley de Desarrollo de Lenguas Nacionales (2019), https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170143 — establece el taiwanés, el hakka, las lenguas indígenas y otras lenguas como lenguas nacionales; publicaciones del Consejo Hakka (https://www.hakka.gov.tw/) y del Consejo de Pueblos Indígenas (https://www.apc.gov.tw/).

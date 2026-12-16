@@ -1,15 +1,15 @@
 ---
-title: 'Taiwán: música electrónica y cultura de fiesta: del rave underground al escenario internacional'
-description: 'Desde la cultura rave de los años 90 hasta el festival Road to Ultra, cómo la música electrónica taiwanesa pasó del underground a lo mainstream, gestando DJs internacionales y sellos independientes'
+title: 'Música electrónica y cultura de fiesta en Taiwán: desde el rave underground hasta los escenarios internacionales'
+description: 'La historia de la escena de la música electrónica en Taiwán es un proceso de tres décadas de transición desde lo subterráneo hacia los escenarios internacionales: en 1995 se celebró el primer rave al aire libre en el canal de Erzhong, y en 1998 surgió la emblemática discoteca TeXound, que terminó cerrando en 2003 debido a las intensas inspecciones policiales, lo que provocó la división entre los clubes underground y los comerciales. En 2017, Looptopia se convirtió en el primer festival de música electrónica local de varios días y escenarios en Taiwán, con una asistencia de 32,000 personas en su primera edición; DJs como Sonia Calico y RayRay se presentan en el extranjero y participan en competiciones, Meuko! Meuko! ha ganado atención internacional con su electrónica experimental, y el lenguaje local del "techno taiwanés" continúa evolucionando.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
     'música electrónica',
-    'rave',
+    'Rave',
     'cultura de fiesta',
     'DJ',
-    'festival electrónico',
+    'festival de música electrónica',
     'música underground',
   ]
 subcategory: '電子與實驗'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣電子音樂與派對文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f8d93a4a9320d691'
 sourceBodyHash: 'sha256:2195da25b78144be'
-translatedAt: '2026-11-17T23:18:51.635572+00:00'
+translatedAt: '2026-12-16T11:17:22.684751+00:00'
 ---
 
 # Taiwán: música electrónica y cultura de fiesta: del rave underground al escenario internacional

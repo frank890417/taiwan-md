@@ -1,15 +1,15 @@
 ---
-title: 'Cocina de los barrios de soldados de Taiwán'
-description: 'El sabor de las provincias del gran traslado de 1949, desde las cocinas de los barrotes de bambú hasta la preservación del gusto tras la demolición de los barrios'
+title: 'Cocina de los pueblos militares de Taiwán'
+description: 'El sabor taiwanés nacido tras las cercas de bambú. Alrededor de 1949, unos 1,2 millones de militares y civiles se trasladaron a Taiwán, y cientos de miles se asentaron en pueblos militares (juancun), donde los sabores de Shandong, Sichuan y Jiangzhe colisionaron en una misma comunidad para dar lugar a una cocina que no puede atribuirse a una sola provincia. Según las investigaciones de Lu Yao-dong, el origen del ramen de ternera al estilo Sichuan se encuentra en Taiwán, con la tienda de fideos más antigua registrada abriéndose en Gangshan, Kaohsiung, en 1962. Tras las reformas legales de 1996 que aceleraron la desaparición física de estos asentamientos, el Cuatro Cuatro Nan Village se convirtió en un hito sensorial. Esta imagen completa debe mostrar no solo la nostalgia de los militares y sus familias desplazados, sino también la aceptación de la sociedad local y la evolución de la identidad de las segundas generaciones, en lugar de presentarse como un modelo único de "sabor de fuera de la provincia".'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'cocina de barrios de soldados',
-    'comida de provincias exteriores',
-    'fideos de carne de res',
-    'gran traslado de 1949',
-    'barrotes de bambú',
+    'cocina de pueblos militares',
+    'cocina de fuera de la provincia',
+    'ramen de ternera',
+    'gran migración',
+    'cercas de bambú',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ imageNote: '原圖僅 GFDL 授權（非 CC BY／CC BY-SA／CC0／公有領域）
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣眷村菜.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:242e3935197cb573'
 sourceBodyHash: 'sha256:0350ac703fba6030'
-translatedAt: '2026-10-09T09:18:29+08:00'
+translatedAt: '2026-12-16T10:56:35.981489+00:00'
 ---
 
 # Cocina de los barrios de soldados de Taiwán

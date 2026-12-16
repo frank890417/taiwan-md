@@ -1,14 +1,14 @@
 ---
-title: 'La evolución del mandarín taiwanés: estratigrafía lingüística de cuatrocientos años'
-description: '¿Cuántas historias se esconden dentro de un bentō? Sigue el viaje de esta palabra y explora la lengua que creció naturalmente en esta isla a lo largo de cuatro siglos.'
+title: 'La evolución del chino en Taiwán: una estratigrafía lingüística de cuatrocientos años'
+description: 'El chino hablado en Taiwán no es un diseño político, sino un estrato lingüístico acumulado por cuatrocientos años de vida en la isla: nombres de lugares de origen austronesio, vocabulario min y hakka, y préstamos del japonés que se superponen capa tras capa. Términos como "biandao" (comida para llevar) o "obasan" (señora mayor) son penetraciones de los cincuenta años de ocupación japonesa entre 1895 y 1945; la divergencia entre "biandao" frente a "hefan" (caja de arroz), o entre "pinzhi" y "zhiliang" (calidad), se originó en esos cincuenta años. El uso de la partícula "you" en estructuras como "wo you chifan le" (ya he comido) es una huella gramatical del taiwanés que subyace en el sistema. Tras 1949, dos diccionarios tomaron caminos distintos, resultando en más de 300 discrepancias en términos de uso común. La aparición de los "policías del lenguaje" en la era de internet demuestra que muchos taiwaneses han comenzado a ser conscientes del origen de su propia forma de hablar.'
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'mandarín taiwanés',
+    'chino de Taiwán',
     'evolución lingüística',
     'préstamos del japonés',
-    'uso lingüístico entre ambas costas',
+    'terminología entre ambos lados del estrecho',
     'identidad lingüística',
   ]
 subcategory: '語言與文字'
@@ -21,10 +21,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣華語的演化.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:2b37211d946c848c'
 sourceBodyHash: 'sha256:0b62bbb2f4c7cd6b'
-translatedAt: '2026-11-05T07:30:33.616760+00:00'
+translatedAt: '2026-12-16T11:04:25.490273+00:00'
 ---
 
 > **Panorama en 30 segundos:** ¿Por qué el chino que se habla en Taiwán tiene esta forma? No es el resultado de un diseño político, sino una estratigrafía lingüística depositada naturalmente por cuatrocientos años de vida en la isla. Desde los topónimos dejados por los holandeses, la penetración de préstamos japoneses durante cincuenta años, la divergencia léxica de 1949, hasta la pugna lingüística de la era de internet: cada capa es una huella de la vida real, no una postura política.

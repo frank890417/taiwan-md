@@ -1,16 +1,16 @@
 ---
-title: 'El espíritu de código abierto de Taiwán — Los ingenieros que generan energía con amor'
-description: 'El proyecto de código abierto más influyente de Taiwán no es un software, sino un grupo de ingenieros que le dijeron al gobierno en un hackathon: «Haces un mal trabajo, nosotros lo haremos».'
+title: 'El espíritu del código abierto en Taiwán: ingenieros que trabajan por pasión'
+description: 'La cultura del código abierto en Taiwán se sostiene gracias a un grupo de ingenieros que trabajan por pura pasión: en 2012, tras ver un anuncio gubernamental de 40 segundos, Kao Chia-liang fundó g0v, lo que ha dado lugar a más de 70 hackatones; en 2020, tras el sistema de registro nominal para mascarillas, se creó un mapa de disponibilidad en solo 72 horas, generando más de 100 aplicaciones relacionadas y la participación de casi mil ingenieros en una semana. El entorno LXDE, escrito por el médico internista Hung Jen-yu, se ejecuta en máquinas Linux de todo el mundo, mientras que Huang Jing-qun imparte en la Universidad Nacional Cheng Kung la única asignatura universitaria en Taiwán dedicada al análisis sistemático del kernel de Linux más reciente. Aunque los talleres de software libre financiados por el gobierno han terminado, el ecosistema no ha colapsado: a Taiwán no le faltan hackers de fin de semana, lo que le faltan son puestos de trabajo que permitan dedicarse al código abierto a tiempo completo.'
 date: 2026-03-29
 category: 'Technology'
 tags:
   [
-    'Código abierto',
+    'código abierto',
     'g0v',
     'COSCUP',
     'GitHub',
-    'Tecnología cívica',
-    'Software libre',
+    'tecnología ciudadana',
+    'software libre',
   ]
 subcategory: '社群與數位文化'
 author: 'p3nchan'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣開源精神.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:8cc121a9cccbf90a'
 sourceBodyHash: 'sha256:98feb4bab36f053f'
-translatedAt: '2026-11-04T16:27:05.928986+00:00'
+translatedAt: '2026-12-16T11:08:24.960850+00:00'
 ---
 
 > La industria del software de Taiwán no está en la línea de punta mundial, pero en GitHub hay más de 44.000 usuarios que indican a Taiwán como su ubicación, se han celebrado más de 70 hackathons comunitarios y hay miles de contribuidores —casi todos desarrolladores individuales que invierten su propio dinero después de su jornada laboral. Este artículo no solo habla de g0v, sino que traza un mapa completo de la cultura de código abierto de Taiwán desde cuatro perspectivas: personas, comunidad, educación e industria.

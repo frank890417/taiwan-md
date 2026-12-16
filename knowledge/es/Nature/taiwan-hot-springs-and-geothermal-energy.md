@@ -1,17 +1,17 @@
 ---
-title: 'Aguas termales y energía geotérmica de Taiwán'
-description: 'De la fallida planta geotérmica de hace 30 años a la hokutolita, el único mineral del mundo nombrado en honor a Taiwán: cómo una isla transformó el fuego subterráneo en sanación y energía verde'
+title: 'Aguas termales y energía geotérmica en Taiwán'
+description: 'Taiwán posee la mayor densidad de aguas termales del mundo, con 128 fuentes en toda la isla, y cuenta con la «piedra de Beitou», el único mineral entre los más de 4,000 existentes en el mundo que lleva un nombre de un lugar en Taiwán. La central geotérmica de Qingshui, construida en 1981, cerró en 1993 debido a la acumulación de incrustaciones en sus tuberías; tras casi 30 años de inactividad, se reinauguró en 2021 con una capacidad de 4.2 MW, convirtiéndose en la mayor planta geotérmica de Taiwán. Por otro lado, las aguas termales Asahi en la isla de Green Island son una de las tres únicas fuentes termales submarinas en el mundo. Con un potencial geotérmico de aproximadamente 30 GW y menos del 1% desarrollado actualmente, este diálogo centenario entre la isla y el fuego subterráneo continúa escribiéndose, desde la sabiduría curativa de los pueblos indígenas hasta la esperanza de la energía verde en la era de cero emisiones netas.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
     'aguas termales',
-    'energía geotérmica',
-    'hokutolita',
-    'Aguas termales Zhaori de Lüdao',
-    'Planta geotérmica de Qingshui',
+    'generación de energía geotérmica',
+    'piedra de Beitou',
+    'aguas termales Asahi de Green Island',
+    'central geotérmica de Qingshui',
     'ciencias geológicas',
-    'cultura termal',
+    'cultura de las aguas termales',
   ]
 subcategory: '地質與地熱'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣溫泉與地熱.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:5616eb944eda27e1'
 sourceBodyHash: 'sha256:9f12a58ad47b2325'
-translatedAt: '2026-12-02T12:13:36.555442+00:00'
+translatedAt: '2026-12-16T10:50:12.176967+00:00'
 ---
 
 # Aguas termales y energía geotérmica de Taiwán

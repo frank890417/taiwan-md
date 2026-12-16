@@ -1,6 +1,6 @@
 ---
-title: 'La cultura YouBike de Taiwán y la revolución de la micromovilidad urbana'
-description: 'Del "último tramo" a la infraestructura cotidiana: cómo YouBike ha cambiado los hábitos de movilidad y la percepción del tiempo en las ciudades taiwanesas mediante tarifas mínimas, estaciones densas y despacho en tiempo real.'
+title: 'Cultura de YouBike en Taiwán y la revolución de la micromovilidad urbana'
+description: 'El sistema de bicicletas públicas de las ciudades de Taiwán ha pasado de ser un complemento para conectar la primera y última milla del metro a convertirse en la opción predeterminada para el transporte diario: en 2023, el volumen de alquileres en Taipéi alcanzó los 46 millones de veces, y en marzo de 2024 se registró un nuevo máximo de 207,000 usos en un solo día. Una tarifa inicial de NT$5 provocó que el volumen de alquileres bajara un 14% en días laborables y un 43% en fines de semana, reduciendo la tasa de rotación de 10.4 a 8.0 veces; tras restaurar la gratuidad de los primeros 30 minutos, las cifras diarias volvieron a acercarse o superar los 190,000 usos. Aunque la tasa de disponibilidad de bicicletas es de aproximadamente el 90%, los usuarios suelen tener dificultades para encontrarlas, ya que el promedio no logra cubrir la demanda durante esos 10 minutos críticos de las horas punta. Cuando la bicicleta se convierte en una infraestructura básica, lo que la ciudad debe redistribuir es ese minuto en el que cada persona la necesita.'
 date: 2026-04-14
 category: 'Lifestyle'
 tags: ['YouBike', 'transporte urbano', 'transporte verde', 'micromovilidad']
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Lifestyle/台灣YouBike文化與城市微交通革命.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:71377fcdfb99db3b'
 sourceBodyHash: 'sha256:b4c2bbb618fa4629'
-translatedAt: '2026-11-04T18:10:50.461486+00:00'
+translatedAt: '2026-12-16T10:40:35.699370+00:00'
 ---
 
 > **Panorama en 30 segundos:**

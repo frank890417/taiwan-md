@@ -1,18 +1,18 @@
 ---
-title: 'La cultura de la motocicleta en Taiwán'
-description: 'El país con mayor densidad de motocicletas del mundo no lo es porque les guste montar en moto, sino porque no tienen otra opción. Ahora, inesperadamente, se ha convertido en un laboratorio global para los vehículos eléctricos de dos ruedas.'
+title: 'Cultura de las motocicletas en Taiwán'
+description: 'La isla con la mayor densidad de motocicletas del mundo, donde 23 millones de personas conducen más de 14 millones de vehículos. No es por amor a la conducción, sino porque no hay otra opción ante la ausencia prolongada del transporte público. En 1961, SYM fabricó la primera motocicleta local bajo licencia de Honda; más tarde, Kymco alcanzó el quinto puesto mundial con una producción anual de 570,000 unidades. Lu Hsueh-sen, diseñador de Xbox, fundó Gogoro con la intención de convertir toda la isla en un campo de pruebas de vehículos eléctricos de dos ruedas mediante el intercambio de baterías en 6 segundos. Sin embargo, bajo el flujo constante de tráfico que parece una cascada en el puente de Taipei, se encuentran las aproximadamente 3,000 muertes por accidentes de tráfico anuales y el desafío de la transformación económica de los talleres mecánicos tradicionales.'
 date: 2026-03-25
 category: 'Lifestyle'
 tags:
   [
-    'vida cotidiana',
-    'motocicleta',
-    'moto',
+    'Vida cotidiana',
+    'Motocicleta',
+    'Moto',
     'Gogoro',
-    'KYMCO',
+    'Kymco',
     'SYM',
-    'motocicleta eléctrica',
-    'transporte',
+    'Motocicleta eléctrica',
+    'Tráfico',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:f94b3bf22acf8238'
-sourceBodyHash: 'sha256:6ed1f511fb4c93bd'
-translatedAt: '2026-11-17T20:04:51.986854+00:00'
+sourceCommitSha: '829e58e3a6'
+sourceContentHash: 'sha256:e1d91488820e4397'
+sourceBodyHash: 'sha256:886de6746d5357e2'
+translatedAt: '2026-12-16T11:00:55.915969+00:00'
 ---
 
 # La cultura de la motocicleta en Taiwán
@@ -96,15 +96,15 @@ Pero la historia dio un giro brusco en 2024. En septiembre, Horace Luke dimitió
 
 Este es el capítulo más inesperado de la revolución de la motocicleta eléctrica en Taiwán: una empresa nombrada por Fast Company como «la empresa más innovadora de Asia-Pacífico» y incluida por MIT Technology Review en su lista de observación de tecnología climática vio a su fundador partir justo cuando más se le necesitaba.
 
-## El campo de batalla más allá de las estaciones de intercambio
+## Un campo de batalla más allá de las estaciones de intercambio de baterías
 
-Gogoro no es la única opción de motocicleta eléctrica en Taiwán. Abrió su plataforma de intercambio de baterías a otros fabricantes —Yamaha lanzó la EC-05, Aether (宏佳騰) la serie Ai, PGO y eMOVING de China Motor Corporation también se sumaron—, pero KYMCO eligió otro camino.
+Gogoro no es la única opción de motocicletas eléctricas en Taiwán. La empresa ha abierto su plataforma de intercambio de baterías a otros fabricantes: Yamaha ha lanzado el EC-05, Kymco ha presentado la serie Ai, y modelos como el eMOVING de PGO y China Motor también se han sumado; sin embargo, Kymco ha optado por un camino diferente.
 
-KYMCO desarrolló su propio sistema de intercambio Ionex, sin unirse al ecosistema de Gogoro. SYM también se mantiene expectante. La postura de los dos gigantes locales es clara: la electrificación es inevitable, pero no necesariamente sobre la plataforma de otro.
+Kymco lanzó su propio sistema de intercambio Ionex en lugar de unirse al bando de Gogoro. SYM también se mantiene a la expectativa. La actitud de estos dos gigantes locales es clara: la electrificación es inevitable, pero no tiene por qué realizarse utilizando la plataforma de otros.
 
-El impulso gubernamental es fuerte: los subsidios para la compra de vehículos, sumando fondos centrales y locales, pueden alcanzar los 30 000 TWD; las motocicletas eléctricas están exentas del impuesto de matriculación y gozan de ventajas de estacionamiento. Sin embargo, el objetivo de prohibir completamente la venta de motocicletas de combustión en 2035, bajo la presión de la industria, ha pasado de «confirmado» a «dirección».
+El impulso del gobierno es considerable. Las subvenciones para la compra de vehículos, sumando los niveles central y local, pueden alcanzar hasta los NT$30,000; además, las motocicletas eléctricas están exentas del impuesto de matriculación y cuentan con beneficios en el estacionamiento. No obstante, el objetivo de prohibir totalmente la venta de motocicletas de combustión para 2035 ha pasado de ser algo «seguro» a ser simplemente una «dirección» debido a la presión de la industria.
 
-La realidad es que, de las 700 000 motocicletas nuevas registradas en 2025, la proporción de eléctricas sigue creciendo, pero sin ventaja aplastante. La infraestructura de carga (o intercambio) sigue siendo insuficiente fuera de las zonas urbanas. Los dueños de talleres de motocicletas en los pueblos están acostumbrados a reparar carburadores, no a conectar cables de diagnóstico. La transformación industrial no es solo un problema tecnológico: es un problema de sustento para los 140 000 talleres de motocicletas del país.
+La realidad es que, de las 700,000 motocicletas registradas en todo Taiwán en 2025, la proporción de vehículos eléctricos sigue creciendo, pero aún no tiene una ventaja abrumadora. La infraestructura de carga (o de intercambio de baterías) sigue siendo insuficiente fuera de las zonas urbanas. Los dueños de los talleres de motocicletas en los pueblos y ciudades pequeñas están acostumbrados a reparar carburadores, no a conectar cables de diagnóstico. La transformación de la industria no es solo un problema técnico, sino una cuestión de subsistencia para unos 20,000 talleres de motocicletas.
 
 ## El abuelo del taller de la esquina
 
@@ -138,12 +138,13 @@ En 1961, la primera motocicleta de aquella fábrica de Hukou, Hsinchu, salió a 
 
 ## Referencias
 
-- [Focus Taiwan: Yamaha Motor Taiwan becomes wholly owned by Japanese parent (2026-01-11)](https://focustaiwan.tw/business/202601110008)
-- [Focus Taiwan: Legislature approves stricter penalties for traffic violations (2025-12-23)](https://focustaiwan.tw/politics/202512230006)
-- [Wikipedia: Gogoro — founding, funding, GoStation network, Horace Luke resignation](https://en.wikipedia.org/wiki/Gogoro)
-- [Wikipedia: KYMCO — founding 1963, production volume, BMW partnership](https://en.wikipedia.org/wiki/KYMCO)
-- [Wikipedia: Sanyang Motor — founding 1954, Honda partnership, first motorcycle in Taiwan](https://en.wikipedia.org/wiki/SYM_Motors)
-- [Wikipedia: Horace Luke — Xbox, HTC, Gogoro founding](https://en.wikipedia.org/wiki/Horace_Luke)
-- [Gogoro official: About page — mission, awards (Fast Company #1 Asia Pacific, MIT Tech Review)](https://www.gogoro.com/about/)
-- [交通部統計查詢網 — 機車登記數](https://stat.motc.gov.tw/)
-- [台灣區車輛工業同業公會](http://www.ttvma.org.tw/)
+- [Focus Taiwan: Yamaha Motor Taiwan pasa a ser propiedad absoluta de su matriz japonesa (2026-01-11)](https://focustaiwan.tw/business/202601110008)
+- [Focus Taiwan: El Legislativo aprueba sanciones más estrictas para las infracciones de tráfico (2025-12-23)](https://focustaiwan.tw/politics/202512230006)
+- [Wikipedia: Gogoro — fundación, financiación, red GoStation, dimisión de Horace Luke](https://en.wikipedia.org/wiki/Gogoro)
+- [Wikipedia: KYMCO — fundación en 1963, volumen de producción, asociación con BMW](https://en.wikipedia.org/wiki/KYMCO)
+- [Wikipedia: Sanyang Motor — fundación en 1954, asociación con Honda, primera motocicleta en Taiwán](https://en.wikipedia.org/wiki/SYM_Motors)
+- [Wikipedia: Horace Luke — Xbox, HTC, fundación de Gogoro](https://en.wikipedia.org/wiki/Horace_Luke)
+- [Sitio oficial de Gogoro: Página "Acerca de" — misión, premios (Fast Company #1 Asia Pacífico, MIT Tech Review)](https://www.gogoro.com/about/)
+- [Portal de consulta estadística del Ministerio de Transporte — Número de motocicletas registradas](https://stat.motc.gov.tw/)
+- [Asociación de la Industria de Vehículos de Taiwán](http://www.ttvma.org.tw/)
+- [Centro de Consultoría Legislativa del Legislativo: El porcentaje de motocicletas eléctricas aumenta año tras año; se recomienda acelerar el trabajo de asesoramiento para la transformación y actualización de las tiendas de motocicletas tradicionales (citando datos de la Oficina de Industria de aproximadamente 20.100 establecimientos)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)
