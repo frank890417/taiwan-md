@@ -1,6 +1,6 @@
 ---
-title: '타이완 Game Jam 커뮤니티'
-description: 'Global Game Jam이 타이완에 상륙한 때부터 KUSO GAME JAM이 못난 작품을 철학으로 삼기까지—타이완 Game Jam 커뮤니티가 10년간 어떻게 인디 게임 생태계의 배양접이자 실험장이 되었는가'
+title: '대만 Game Jam 커뮤니티'
+description: "위안즈 대학교에서 시작된 대만 Game Jam 커뮤니티는 2012년 리자이(Faust Li)와 IGDSHARE가 공동 주최한 MIT Game Jam의 기록을 통해 그 역사를 확인할 수 있습니다. 이후 Global Game Jam 타이베이 행사가 정착되었으며, 48시간이라는 제한 시간 내에 결과물을 제출해야 하는 압박감은 많은 이들에게 '게임 한 편을 완성해 보는' 첫 경험을 선사했습니다. 2015년에 탄생한 KUSO GAME JAM은 또 다른 길을 걷습니다. 게임을 망쳐도 괜찮으며, 오히려 '망작'을 만드는 것 자체가 목표인 이 행사는 2026년까지 12회 연속 개최되었습니다. 제한된 조건 속에서 완수하는 법을 배우는 GGJ와 자신의 낮은 취향을 솔직하게 마주하는 연습을 하는 KUSO, 이 두 가지 문화가 공존하며 학생, 개발자, 업계를 잇는 비공식적인 네트워크를 형성하고 있습니다."
 date: 2026-04-27
 category: 'Technology'
 tags: ['게임', '인디 게임', 'Game Jam', '커뮤니티', 'KUSO', '창작']
@@ -13,10 +13,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:f932c57f5b497190'
 sourceBodyHash: 'sha256:09023ab1d3d01f3b'
-translatedAt: '2026-11-04T17:29:40.415476+00:00'
+translatedAt: '2026-12-16T08:53:34.655293+00:00'
 ---
 
 # 타이완 Game Jam 커뮤니티

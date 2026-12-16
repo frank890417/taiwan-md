@@ -1,9 +1,9 @@
 ---
-title: '유나이티드 마이크로일렉트로닉스(UMC) - 대만 웨이퍼 파운드리의 개척자'
-description: '대만 최초의 웨이퍼 파운드리로, 반세기 동안 대만 반도체 산업이 무에서 유를 창조한 기적적 여정을 목격하고 이끌어 온 기업'
+title: '연화전자(UMC) - 대만 파운드리의 개척자'
+description: '대만 최초의 반도체 기업으로, 1980년 공업기술연구원 전자연구소에서 분사 설립되어, TSMC보다 7년 앞서 씨를 뿌렸습니다. 1985년에는 중화권 최초의 주식 상장 반도체 기업이 되었습니다. 현재 약 7.4% 시장 점유율로 글로벌 파운드리 3위, 28nm 이상 성숙 공정 시장 점유율 세계 2위를 차지하며, 2025년 매출 NT$2,376억을 기록했습니다. TSMC의 첨단 공정 후광 속에서 UMC는 성숙 공정 심화와 롱테일 시장 서비스를 선택했으며, 이처럼 보수적으로 보이는 길이 바로 대만 기업이 글로벌 경쟁 속에서 입지를 찾아 극대화한 축소판입니다.'
 date: 2026-03-20
 category: 'Economy'
-tags: ['경제', '기업', '반도체', '웨이퍼 파운드리', '과학기술']
+tags: ['경제', '기업', '반도체', '파운드리', '기술']
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：聯華電子.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:14c78e1ccf0bf096'
 sourceBodyHash: 'sha256:f3ad39fefc5166a6'
-translatedAt: '2026-11-18T19:49:54.553739+00:00'
+translatedAt: '2026-12-16T08:58:19.156319+00:00'
 ---
 
 > **30초 개요**

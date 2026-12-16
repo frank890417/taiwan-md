@@ -1,9 +1,9 @@
 ---
-title: '타이완 원주민 현대 미술'
-description: '전통 공예에서 현대 창작에 이르기까지, 타이완 원주민 예술가들이 어떻게 세계 예술 무대에서 목소리를 내고 원주민 정체성과 현대 미술의 대화를 재정의하는지를 탐구한다.'
+title: '대만 원주민 현대 미술'
+description: '부족 공예에서 현대적 무대로 나아간 대만 원주민 예술은 지난 30년 동안 자신만의 언어를 구축해 왔습니다. 사구류(Sagalu)는 2018년 국가예술상을 미술 부문에서 수상한 최초의 원주민 예술가가 되었으나, 2026년 판결 확정 후 자격이 취소되었습니다. 안성혜(An Sheng-hui)는 2019년 캐나다 국립 미술관 5년 기획전에서 대만 유일의 초청 원주민 예술가로 선정되었으며, 임계문(Lin Jie-wen)은 Pulima 예술상을 두 차례나 수상했습니다. 또한 란이산 극장(Ran Er Shan Theatre)은 2014년 에든버러 프린지 페스티벌에 진출했습니다. 이러한 작품들은 원주민 문화가 단순히 유산에 머무는 것이 아니라, 전 세계와 소통할 수 있는 현대적인 힘을 지니고 있음을 증명합니다.'
 date: 2026-03-20
 category: 'Art'
-tags: ['원주민', '현대미술', '전통공예', '정체성인식', '예술가', '문화부흥']
+tags: ['원주민', '현대 미술', '전통 공예', '정체성', '예술가', '문화 부흥']
 subcategory: '當代藝術'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣原住民當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:95cf1ca6d1302123'
 sourceBodyHash: 'sha256:a6d8e0ae74d03252'
-translatedAt: '2026-09-19T11:59:03+08:00'
+translatedAt: '2026-12-16T08:44:38.697127+00:00'
 ---
 
 # 타이완 원주민 현대 미술

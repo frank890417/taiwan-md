@@ -1,9 +1,9 @@
 ---
-title: '타이완 5G 네트워크 구축과 디지털 전환'
-description: '타이완이 4G를 앞서며 5G를 레이아웃하는 과정, 디지털 전환 국가 전략과 지능형 응용 발전 과정을 탐색'
+title: '대만의 5G 네트워크 구축과 디지털 전환'
+description: '천억 대만 달러 이상의 낙찰가를 기록한 5G 구축 사업에서, 대만은 2020년 6월 30일 중화전신(Chunghwa Telecom)이 가장 먼저 서비스를 개시했으며, 10월까지 5개 통신사가 모두 서비스를 시작했습니다. 3.5GHz 및 28GHz 주파수 경매 낙찰가는 총 NT$142.191 billion에 달하며, 2022년 1분기 기준 기지국 수는 29,087개, 전파 인구 커버리지는 94.36%를 기록했습니다. 정부는 DIGI+ 방안을 통해 디지털 전환 총체적 전략을 수립하였고, 2022년 8월 디지털발전부가 설립되어 이를 총괄하게 되었습니다. 그러나 기지국 구축 속도에 비해 사용자 도입은 더디게 진행되어, 2022년 말 기준 보급률은 겨우 25%를 돌파했습니다. 또한 5개 통신사는 2023년 말에 3개사로 통합되었습니다. 인프라 구축과 응용 서비스 채택 속도 사이의 격차는 현재 대만 5G 정책의 가장 핵심적인 과제입니다.'
 date: 2026-03-18
 category: 'Technology'
-tags: ['5G', '디지털 전환', '디지털 발전부', '지능형 도시', '통신 산업']
+tags: ['5G', '디지털 전환', '디지털발전부', '스마트 시티', '통신 산업']
 subcategory: '數位與網路'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣5G網路建設與數位轉型.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:8ae63a433505bef3'
 sourceBodyHash: 'sha256:07f01705cabacd50'
-translatedAt: '2026-11-17T17:56:50.887680+00:00'
+translatedAt: '2026-12-16T08:29:39.869774+00:00'
 ---
 
 # 타이완 5G 네트워크 구축과 디지털 전환

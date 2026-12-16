@@ -1,17 +1,17 @@
 ---
-title: '대립광전: 장인 정신이 구조 혁신을 만났을 때'
-description: '글로벌 최강 플라스틱 렌즈 기술을 보유한 타이완의 히든 챔피언이 기술적으로 가장 앞서 있을 때 중국 경쟁자에게 아이폰 주문을 빼앗긴 이유는?'
+title: 'AGC Optoelectronics: 장인 정신과 구조적 혁신의 만남'
+description: '1987년 린야오잉이 타이중에서 설립한 세계 최대의 플라스틱 휴대폰 렌즈 제조업체입니다. 소아과 의사였던 린언핑은 2010년 의사 가운을 벗고 경영권을 승계했으며, 2017년에는 7P 렌즈 기술로 경쟁사보다 한 세대 앞서며 애플 iPhone 렌즈를 독점 공급하여 주가가 대만 증시 사상 최고치인 NT$6,075까지 치솟았습니다. 그러나 2021년 중국의 샤오위 광학(Sunny Optical)이 iPhone 13 광각 렌즈 공급망에 진입하며 독점 체제가 깨졌습니다. 2024년 매출은 NT$594.58억, 주당 순이익은 NT$194.17를 기록하며 기술력은 여전히 세계 시장보다 1~1.5세대 앞서 있지만, 시장 점유율은 지속적으로 하락하고 있습니다. 이는 기술이 기술에 패배한 것이 아니라, 부품 중심의 사고가 시스템 중심의 사고에 패배한 구조적 혁신에 관한 이야기입니다.'
 date: 2026-03-22
 category: 'Economy'
 tags:
   [
     '경제',
     '기업',
-    '대립광전',
+    'AGC Optoelectronics',
     '광학 산업',
     '정밀 제조',
     '애플 공급망',
-    '구조 혁신',
+    '구조적 혁신',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：大立光電.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:fa03907b86ce65da'
 sourceBodyHash: 'sha256:73c0ec0bf4cc33ed'
-translatedAt: '2026-12-02T14:53:14+08:00'
+translatedAt: '2026-12-16T09:24:25.019000+00:00'
 ---
 
 # 대립광전: 장인 정신이 구조 혁신을 만났을 때

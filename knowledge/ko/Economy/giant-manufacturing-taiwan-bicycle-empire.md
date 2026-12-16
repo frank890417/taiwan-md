@@ -1,18 +1,18 @@
 ---
-title: '타이완 기업: 자이언트 매뉴팩처링 (Giant Manufacturing)'
-description: '미국 대기업에 버림받은 하청 노예에서 글로벌 자전거 기술 표준을 정하는 보이지 않는 제국으로'
+title: '대만 기업: 자이언트 머시너리'
+description: '대만 자전거 양대 산맥 중 하나인 자이언트 머시너리는 1972년 류진뱌오(劉金標)가 타이중 다자(台中大甲)에서 창업했습니다. 1981년 고객 슈윈(Schwinn) 몰래 자체 브랜드 자이언트(Giant)를 만들었습니다. 1987년 슈윈이 계약을 파기하고 중국 업체와 협력하기로 하자, 같은 해 자이언트의 매출이 처음으로 주문자상표부착생산(OEM)을 넘어섰습니다. 그 버림이 하청 노예에서 표준 제정자로 탈바꿈하는 기점이 되었습니다. 2003년 경쟁사 메리다(Merida)와 손잡고 A-팀을 결성해 대만 자전거 수출 평균 단가를 200달러에서 400달러로 끌어올렸습니다. 2024년 자이언트는 연간 600만 대를 생산하며, 현재 자체 브랜드 매출 비중이 80%를 넘습니다. 전 세계가 자이언트를 탈 때, 그들은 대만이 정한 표준을 쓰고 있습니다.'
 date: 2026-03-22
 category: 'Economy'
 tags:
   [
     '경제',
     '기업',
-    '자이언트 매뉴팩처링',
+    '자이언트 머시너리',
     '자이언트',
     '제조업',
     '브랜드 전환',
     'A-팀',
-    '전기자전거',
+    '전기 자전거',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：巨大機械.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:0512df5888e9b564'
 sourceBodyHash: 'sha256:354f2116c1f482fb'
-translatedAt: '2026-11-24T11:37:40+08:00'
+translatedAt: '2026-12-16T09:28:27.855316+00:00'
 ---
 
 # 타이완 기업: 자이언트 매뉴팩처링
