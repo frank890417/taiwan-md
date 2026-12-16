@@ -1,22 +1,29 @@
 ---
-title: 'Wistron – Pioneer of Global Contract Manufacturing Transformation'
-description: "A manufacturing giant spun off from Acer, with annual revenue exceeding one trillion NTD; according to the 2025 latest report, it has risen to become the world's second-largest EMS, a key manufacturing partner behind iPhones and Dell computers"
+title: 'Wistron - A Pioneer in the Transformation of Global Manufacturing'
+description: "A manufacturing giant spun off from Acer, Wistron was established in 2001 by Lin Xian-ming after leading a team to separate from Acer's manufacturing division. In 2024, its revenue surpassed NT$1.0049 trillion for the first time, with a net profit of NT$17.4 billion reaching a 10-year high, employing approximately 85,000 people worldwide. According to 2025 reports, it is the world's second-largest EMS provider, trailing only Hon Hai (Foxconn). Its manufacturing bases span seven countries, including Taiwan, Mainland China, and India, with iPhone assembly in Chennai starting in 2017. While its multinational footprint serves as a moat amidst supply chain restructuring, customer concentration remains a challenge, with Dell and Apple together accounting for approximately 55% of revenue."
 date: 2026-03-20
-author: 'Taiwan.md'
 category: 'Economy'
+tags:
+  [
+    'Economy',
+    'Enterprise',
+    'Electronics Manufacturing',
+    'Manufacturing Industry',
+    'ODM',
+  ]
 subcategory: '企業列傳'
-tags: ['Economy', '企業', '電子代工', '製造業', 'ODM']
+author: 'Taiwan.md'
 readingTime: 8
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-featured: false
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Economy/台灣企業：緯創資通.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Economy/台灣企業：緯創資通.md'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:a7fa219e195d7594'
 sourceBodyHash: 'sha256:ea0e1cf2dc2589bd'
-translatedAt: '2026-07-06T16:37:25Z'
+translatedAt: '2026-12-16T06:46:44.994249+00:00'
 ---
 
 > **30-Second Overview**

@@ -1,21 +1,30 @@
 ---
 title: 'Topography and Geology'
-description: "A 6-million-year-old island hiding 200-million-year-old memories — the miracle of the world's youngest orogenic belt meeting the most violent plate collision"
+description: 'At the frontline of tectonic plate collision, Taiwan is a young island formed approximately 6 million years ago that preserves ancient rocks over 200 million years old. The Philippine Sea Plate moves northwest by 8.2 cm annually, while the Central Mountain Range rises about 5 to 8 mm per year, creating five major mountain ranges, 36 active faults, and over 150 natural hot spring areas. Taiwan experiences approximately 40,000 earthquakes annually, about 1,000 of which are felt. From the marble of Taroko Gorge to the Guanziling mud springs, this intense geological activity is both a source of disaster and a wealth of scientific research, tourism, and geothermal resources; Taiwanese people must learn to coexist with an island that continues to grow taller.'
 date: 2026-03-23
-tags: [geography, geology, plate-tectonics, orogeny, earthquakes, hot-springs]
 category: 'Geography'
-readingTime: 8
+tags:
+  [
+    'Geography',
+    'Geology',
+    'Plate Tectonics',
+    'Orogeny',
+    'Earthquake',
+    'Hot Springs',
+  ]
+subcategory: '氣候與溫泉'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/地形與地質.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:1c19912f3b7cdf1b'
 sourceBodyHash: 'sha256:ff4a4e3156ba7d86'
-translatedAt: '2026-04-14T12:25:09+08:00'
-author: 'Taiwan.md'
-featured: false
+translatedAt: '2026-12-16T06:49:19.539750+00:00'
 ---
 
 > **30-second overview:** Taiwan is one of the world's youngest orogenic belts, yet preserves rocks from over 200 million years ago.

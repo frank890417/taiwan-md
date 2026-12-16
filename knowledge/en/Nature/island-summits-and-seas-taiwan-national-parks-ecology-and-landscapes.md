@@ -1,6 +1,6 @@
 ---
-title: "The Apex of Island Seas and Mountains: The Ecology and Landscapes of Taiwan's National Parks"
-description: "Exploring the unique ecosystems and conservation values of Taiwan's nine national parks, from subtropical coasts to alpine snowlines."
+title: "Peaks of Mountains and Seas: The Ecology and Landscapes of Taiwan's National Parks"
+description: "An ecological safety net spanning mountains and seas, Taiwan's 9 national parks and Shoushan National Nature Park protect the land from sea level to the 3,952-meter summit of Yushan. Covering approximately 3,110 square kilometers, they account for 8.7% of the country's total area. Kenting was the first to establish a management office in 1984; Shei-Pa preserves the Formosan Landlocked Salmon, a glacial relic; and Taijiang protects the wintering grounds of the Black-faced Spoonbill, with 4,719 birds recorded across Taiwan in 2026—about 60% of the global population. Following the devastating 2024 Hualien earthquake in Taroko and the upward migration pressure on alpine ecosystems caused by climate change, the next challenge for this protective network lies in finding a balance between conservation, tourism, and co-management with Indigenous peoples."
 date: 2026-03-19
 category: 'Nature'
 tags:
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣國家公園.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:6b8c18165d43ed48'
 sourceBodyHash: 'sha256:90c0aa43021fbb5f'
-translatedAt: '2026-11-18T14:01:33.125305+00:00'
+translatedAt: '2026-12-16T07:00:32.970536+00:00'
 ---
 
 # The Apex of Island Seas and Mountains: The Ecology and Landscapes of Taiwan's National Parks

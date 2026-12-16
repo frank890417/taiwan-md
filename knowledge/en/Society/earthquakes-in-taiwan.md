@@ -1,10 +1,9 @@
 ---
-title: "Earthquakes in Taiwan: An Island's Memory of Dancing with the Earth Dragon"
-description: "Why are foreigners terrified while Taiwanese people only worry about whether their instant noodles have gone soggy? From the Qing-era legend of 'earth grows hair' to the 102 seconds of the 921 earthquake, see how this island has internalized disaster into daily life."
+title: 'Earthquakes: Island Memories of Dancing with the Earth Ox'
+description: 'As an island located at the junction of tectonic plates, Taiwan''s relationship with earthquakes has evolved from Qing Dynasty omens of "earthly disturbances" to legends of the "Earth Ox turning over," and finally to scientific observation following the installation of the first seismograph at the Taipei Meteorological Office in 1897. The 1935 Hsinchu-Taichung earthquake caused 3,276 deaths, while the 1999 921 Jiji earthquake shook the island for 102 seconds and claimed 2,415 lives, leading to a complete overhaul of disaster prevention and building regulations. From the "Drop, Cover, and Hold On" drills practiced in elementary schools to the nationwide mobile phone emergency alerts, the composure shown by Taiwanese people is not a lack of fear, but rather a state of survival preparedness coexisting with seismic activity.'
 date: 2026-04-17
 category: 'Society'
-tags:
-  ['Culture', 'Daily Life', 'History', 'Disaster Memory', 'Earth Dragon Legend']
+tags: ['Culture', 'Daily Life', 'History', 'Disaster Memory', 'Earth Ox Legend']
 subcategory: '社會韌性'
 author: 'Taiwan.md'
 featured: false
@@ -14,10 +13,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/地震.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:eb48495c8ad7ee41'
 sourceBodyHash: 'sha256:58b5b912b5042f24'
-translatedAt: '2026-11-04T18:56:01.299893+00:00'
+translatedAt: '2026-12-16T06:17:42.618101+00:00'
 ---
 
 > **30-second overview:** Taiwan sits at the intersection of tectonic plates; earthquakes are this island's destiny. This article begins with the locally-born legend of the "earth dragon turning over," spans from earthquake records of the Qing administration to the institutional turning point of the 921 earthquake, and explores how Taiwanese people have moved from fear toward "calmness" — and built world-class disaster resilience while the ground shook beneath them.

@@ -1,9 +1,9 @@
 ---
 title: "Taiwan's Climate"
-description: "Annual rainfall 2.5 times the global average, yet ranked among the world's top 20 water-stressed nations — Taiwan's climate is never what you expect"
+description: "A high-rainfall yet water-scarce island, Taiwan's average annual rainfall is 2,500 mm—2.5 times the global average—yet 80% of this falls between May and October. Due to steep terrain and rapid runoff, it remains among the world's top 20 water-stressed nations. The Meiyu (plum rain) season accounts for 15% to 20% of annual rainfall, while typhoons contribute 30% to 40%, serving as both a reservoir replenishment mechanism and a source of natural disasters. During Typhoon Morakot in 2009, Alishan recorded 1,403 mm of rain in 24 hours, and the centennial drought of 2021 left the Zengwen Reservoir with less than 5% capacity. The alternation between heavy rain and drought is forcing Taiwan to rethink its water resource allocation."
 date: 2026-03-31
 category: 'Geography'
-tags: ['geography', 'climate', 'typhoon', 'plum rain', 'climate change']
+tags: ['Geography', 'Climate', 'Typhoon', 'Meiyu', 'Climate Change']
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md'
 featured: true
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/氣候.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:0275e27f1a1e4e68'
 sourceBodyHash: 'sha256:c3a7643c439033af'
-translatedAt: '2026-05-17T06:10:00Z'
+translatedAt: '2026-12-16T06:41:59.999485+00:00'
 ---
 
 # Taiwan's Climate

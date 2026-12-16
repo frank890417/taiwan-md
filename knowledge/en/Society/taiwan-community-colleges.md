@@ -1,9 +1,9 @@
 ---
-title: "Taiwan's Community Universities: Turning Classrooms into Public Squares"
-description: "From Wenshan's first community university to nationwide institutionalization, understanding how Taiwan transforms lifelong learning into a training ground for local governance and civic action."
+title: 'Taiwan Community Colleges: Turning Classrooms into Public Squares'
+description: 'Non-formal civic classrooms, the concept was proposed by Huang Wu-hsiung in 1994. The first community college, Wenshan Community College, opened at Muzha Junior High School in 1998. Since the Community College Development Act granted them independent legal status in 2018, there are now 87 such institutions nationwide. Their curricula extend beyond the classroom, transforming rural areas, irrigation channels, rivers, and old houses into local knowledge and sites for public action. They must rely on public resources to maintain low tuition while avoiding being stripped of their grassroots nature by evaluations and government-commissioned projects; what truly needs to be preserved is not the number of courses, but whether residents can evolve from learners into local actors.'
 date: 2026-08-18
 category: 'Society'
-tags: ['Community Universities', 'Lifelong Learning', 'Civil Society']
+tags: ['Community College', 'Lifelong Learning', 'Civil Society']
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/台灣社區大學.md'
-sourceCommitSha: '32ef726ca'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:26ade929698dbe6a'
 sourceBodyHash: 'sha256:c1ebe56158fbfca4'
-translatedAt: '2026-09-11T05:08:02+08:00'
+translatedAt: '2026-12-16T06:35:20.995076+00:00'
 ---
 
 > **30-Second Overview:** In 1994, Huang Wu-hsiung proposed the concept of community universities; in 1998, Wenshan Community University opened its doors at Muzha Junior High School; in 2018, the _Community University Development Act_ granted this grassroots educational experiment a legal status. [^1] [^3]

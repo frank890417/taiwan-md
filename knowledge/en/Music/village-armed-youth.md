@@ -1,31 +1,34 @@
 ---
-title: 'Village Armed Youth'
-description: 'Chiang Yu-ta and his folk songs — singing at protest sites for ten years, then returning to his hometown of Changhua, where he lost his ability to write for two years. He says that was his most revolutionary moment.'
-category: Music
-tags:
-  - 'Village Armed Youth'
-  - 'Chiang Yu-ta'
-  - 'A-da'
-  - 'folk music'
-  - 'social movements'
-  - 'land rights'
-  - 'Losheng Sanatorium (樂生療養院)'
-  - 'Dapu Incident (大埔事件)'
-  - 'indie music'
-  - 'Golden Melody Awards'
+title: 'Rural Armed Youth'
+description: 'A land movement folk band, Rural Armed Youth was founded in 2007 by Jiang Yu-da, a native of Tianzhong, Changhua. From Losheng Sanatorium and the Sanying Tribe to Zhang Pharmacy in Dapu, Miaoli, they have sung for the cause. In 2014, "City of Lost Memory" won the Golden Indie Music Awards for Best Folk Single; after Ada returned to Ershui, Changhua in 2015, he could not write a single song for two years, until 2017 when "Root" was nominated for the Golden Melody Awards for Best Taiwanese Album and Album of the Year. For him, leaving the streets is not a retreat: preserving the disappearing sounds of the countryside in the fields is the same act as singing on Ketagalan Boulevard back then, and an even more focused revolution.'
 date: 2026-04-27
-readingTime: 8min
+category: 'Music'
+tags:
+  [
+    'Rural Armed Youth',
+    'Jiang Yu-da',
+    'Ada',
+    'Folk',
+    'Social Movement',
+    'Land Issues',
+    'Losheng Sanatorium',
+    'Dapu Incident',
+    'Independent Music',
+    'Golden Melody Awards',
+  ]
+subcategory: '獨立與搖滾'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-27
 lastHumanReview: false
+readingTime: '8min'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/農村武裝青年.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:eb6f1df3d28721d6'
 sourceBodyHash: 'sha256:a7bd89eaeb441ced'
-translatedAt: '2026-05-16T22:19:17Z'
-author: 'Taiwan.md'
-featured: false
+translatedAt: '2026-12-16T06:57:08.402378+00:00'
 ---
 
 # Village Armed Youth

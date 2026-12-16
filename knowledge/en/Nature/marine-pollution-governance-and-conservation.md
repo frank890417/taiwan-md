@@ -1,15 +1,15 @@
 ---
-title: "Taiwan's Marine Pollution Governance and Conservation Challenges"
-description: 'Examining the current state, challenges, and innovative solutions for marine conservation in Taiwan amid marine debris, overfishing, and climate change'
+title: 'Marine Pollution Control and Conservation Challenges in Taiwan'
+description: "Surrounded by sea on all sides, Taiwan's marine waste is primarily composed of plastics, while overfishing, habitat destruction, and climate change create interactive impacts on the ecosystem. In 2018, the Ocean Affairs Council was established to coordinate marine affairs; the Marine Conservation Act passed its third reading in 2024 and will be implemented in 2025. Annual fishery yields have dropped from 1.4 million tons in the 1980s to 800,000 tons in the 2020s, a decrease of over 40% in 40 years. While Xiaoliuqiu promotes sea turtle rescue, plastic reduction, and ecotourism through community participation, the large-scale coral bleaching in 2020 revealed that no matter how proactive local actions are, they cannot single-handedly withstand global warming."
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
-    'marine conservation',
-    'marine pollution',
-    'marine debris',
+    'Marine Conservation',
+    'Marine Pollution',
+    'Marine Debris',
     'Ocean Affairs Council',
-    'sustainable fisheries',
+    'Sustainable Fisheries',
   ]
 subcategory: '保育與環境'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋污染治理與保育挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f5827a0544e3df55'
 sourceBodyHash: 'sha256:c208c01efc93c70e'
-translatedAt: '2026-11-18T13:53:29.215936+00:00'
+translatedAt: '2026-12-16T06:22:59.917216+00:00'
 ---
 
 # Taiwan's Marine Pollution Governance and Conservation Challenges
