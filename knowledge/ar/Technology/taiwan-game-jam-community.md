@@ -1,9 +1,9 @@
 ---
 title: 'مجتمع Game Jam في تايوان'
-description: 'من هبوط Global Game Jam في تايوان، إلى KUSO GAME JAM بفلسفة "العمل الرديء" — كيف أصبح مجتمع Game Jam في تايوان خلال عشر سنوات حاضنة ومختبراً للنظام البيئي للألعاب المستقلة'
+description: 'انطلق مجتمع Game Jam في تايوان من جامعة Yuan Ze، حيث نظم لي جيا-يي (Faust Li) بالتعاون مع IGDSHARE أول نسخة عامة يمكن تتبعها من MIT Game Jam في عام 2012. تبع ذلك استقرار موقع Global Game Jam في تايبيه، حيث جعل ضغط تسليم المشاريع الإلزامي خلال 48 ساعة الكثيرين "يُنهون صنع لعبة" لأول مرة. أما KUSO GAME JAM التي ولدت في عام 2015، فقد سلكت مساراً مختلفاً: لا بأس بصنع ألعاب سيئة، فالمصنوعات العبثية هي الهدف بحد ذاته، وقد استمر تنظيمها لمدة 12 دورة متتالية حتى عام 2026. يوفر تدريب GGJ مهارة الإنجاز تحت القيود، بينما يتدرب KUSO على مواجهة الذوق السيئ بصدق؛ حيث يتعايش هذان المناخان ليشكلوا شبكة غير رسمية تربط بين الطلاب والمطورين والقطاع الصناعي.'
 date: 2026-04-27
 category: 'Technology'
-tags: ['الألعاب', 'الألعاب المستقلة', 'Game Jam', 'مجتمع', 'KUSO', 'الإبداع']
+tags: ['ألعاب', 'ألعاب مستقلة', 'Game Jam', 'مجتمع', 'KUSO', 'إبداع']
 subcategory: '遊戲產業'
 readingTime: 8
 author: 'tppr2046'
@@ -13,10 +13,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:f932c57f5b497190'
 sourceBodyHash: 'sha256:09023ab1d3d01f3b'
-translatedAt: '2026-11-04T17:29:11.348725+00:00'
+translatedAt: '2026-12-16T07:59:02.488766+00:00'
 ---
 
 # مجتمع Game Jam في تايوان
