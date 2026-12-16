@@ -1,9 +1,17 @@
 ---
-title: '台湾電子音楽とパーティー文化：地下のRaveから国際ステージへ'
-description: '1990年代のRaveパーティー文化からRoad to Ultra電音フェスまで、台湾電子音楽が地下からメインストリームへ、そして国際的なDJや独立電子レーベルを輩出するまでの道のり'
+title: '台湾の電子音楽とパーティーカルチャー：アンダーグラウンドなRaveから国際的なステージへ'
+description: '台湾における電子音楽シーンの歴史は、30年をかけてアンダーグラウンドから国際舞台へと歩んできた過程です。1995年に二重疏洪道で初の屋外Raveが開催され、1998年にはランドマーク的なダンスホール「TeXound」が台頭しましたが、2003年からの警察による集中的な取り締まりにより閉鎖に追い込まれ、アンダーグラウンドと商業的なナイトクラブは分断されました。2017年には台湾初のローカルなマルチデイ・マルチステージ電子音楽フェスティバル「Looptopia」が開催され、初年度には3万2千人が来場しました。Sonia CalicoやRayRayなどのDJが海外でのパフォーマンスやコンテストで活躍し、Meuko! Meuko!は実験的な電子音楽で国際的な注目を集めています。「台湾流エレクトロニック・ミュージック」という独自の語彙は、今もなお進化を続けています。'
 date: 2026-03-19
 category: 'Music'
-tags: ['電子音楽', 'Rave', 'パーティー文化', 'DJ', '電音フェス', '地下音楽']
+tags:
+  [
+    '電子音楽',
+    'Rave',
+    'パーティーカルチャー',
+    'DJ',
+    '音楽フェスティバル',
+    'アンダーグラウンド音楽',
+  ]
 subcategory: '電子與實驗'
 author: 'Taiwan.md Contributors'
 featured: true
@@ -12,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣電子音樂與派對文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f8d93a4a9320d691'
 sourceBodyHash: 'sha256:2195da25b78144be'
-translatedAt: '2026-11-17T23:13:27.610189+00:00'
+translatedAt: '2026-12-16T08:57:21.934714+00:00'
 ---
 
 # 台湾電子音楽とパーティー文化：地下のRaveから国際ステージへ

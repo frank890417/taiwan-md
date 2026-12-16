@@ -1,21 +1,21 @@
 ---
-title: '言語的多様性と母語文化'
-description: '台湾語、客家語から原住民語まで、台湾は多言語社会の中でどのように母語文化を保存し発展させているのか'
+title: '言語の多様性と母語文化'
+description: '一つの島に、四つの言語が共存しています。台湾語の使用者は約72％、客家語は約12％、国語（標準中国語）は約13％、さらに16の民族による42のオーストロネシア語族の先住民族言語が存在します。「国語至上主義」により学校で方言の使用が禁じられた断絶の時期を経て、解厳後は復興へと舵を切りました。2001年には郷土言語が学校教育に導入され、2019年には《国家語言発展法》によって各母語と国語の平等な地位が確立されました。しかし、その活力には大きな差があります。客家語は明らかに衰退しており、多くの先住民族言語は深刻な危機に瀕しています。研究者によれば、対策を講じなければ、一部のアクセントや言葉は20年以内に消滅する可能性があると推定されています。単一の同化政策ではない答えを求め、この島は「独尊」から「共存」への実験を続けています。'
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
+tags: ['言語', '母語', '台湾語', '客家語', '先住民族言語', '多文化主義']
 subcategory: '族群文化'
-tags: ['言語', '母語', '台湾語', '客家語', '原住民語', '多元文化']
+author: 'Taiwan.md'
+difficulty: 'intermediate'
 readingTime: 10
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
 translatedFrom: 'Culture/語言多樣性與母語文化.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:0f2cf9fae60042d8'
 sourceBodyHash: 'sha256:62570a25d7db63f6'
-translatedAt: '2026-05-17T05:34:50+08:00'
-difficulty: 'intermediate'
+translatedAt: '2026-12-16T08:15:47.675327+00:00'
 ---
 
 # 言語的多様性と母語文化
@@ -266,8 +266,8 @@ difficulty: 'intermediate'
 
 [^2]: 原住民族委員会、「原住民族語言使用状況調査報告」、2021年、https://www.cip.gov.tw/zh-tw/news/data-list/C30C260FE2AC91E5/index.html；アミ族の登録集団人口は約21万人だが、族語を流暢に使用する者はこの数字を大きく下回る
 
-[^3]: 黄宣範、[『言語、社会と族群意識』](https://www.sanmin.com.tw/product/index/000219830)、三民書局
+[^3]: [『言語、社会と族群意識』](https://www.sanmin.com.tw/product/index/000219830) — 詳細はリンク先の原文を参照、三民書局
 
-[^4]: 李壬癸、[『台湾南島民族の族群と遷徙』](https://www.books.com.tw/products/0010493437)
+[^4]: [『台湾南島民族の族群と遷徙』](https://www.books.com.tw/products/0010493437) — 詳細はリンク先の原文を参照
 
 [^5]: [国家言語發展法（2019年）](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170143) — 台湾語、客家語、原住民語などの言語を国家言語として確立、[客家委員会](https://www.hakka.gov.tw/)、[原住民族委員会](https://www.apc.gov.tw/)関連出版物
