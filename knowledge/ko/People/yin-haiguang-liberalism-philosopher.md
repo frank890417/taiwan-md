@@ -1,32 +1,33 @@
 ---
-title: '인하이꽝(殷海光)：원저우 거리 좁은 골목에서 타이완에 자유주의를 심은 철학자'
-description: '1949년 난징에서 타이베이로 날아온 후베이 청년 인푸성(殷福生)은 필명 인하이꽝으로 《자유중국》의 주필, 타이완대학 철학과 교수가 되었다. 논리실증주의로 학생들에게 사상의 면역력을 가르치고 사설로 장제스의 3선을 비판하며 연금을 당했다. 1969년 49세에 위암으로 세상을 떠났지만, 타이완 자유주의의 가장 완전한 정신적 원형을 남겼다.'
-category: People
-subcategory: 科學與學術
+title: '은해광: 원저우제 18번지에서 대만에 자유주의를 심은 철학자'
+description: '자유주의 철학자이자 《자유중국》의 주필, 국립대만대학교 철학과 교수. 1949년 《중앙일보》와 함께 대만으로 이주하여 반공 잡지를 자유주의 교과서로 탈바꿈시켰다. 1960년 그는 〈거대한 강물이 동쪽으로 흐르는 것을 막을 수 없다〉라는 글을 썼고, 사흘 뒤 레이전이 체포되었다. 그는 투옥되지는 않았으나 원저우제 18번지에서 감시를 받게 되었으며, 공적인 발언 공간을 체계적으로 박탈당했다. 그의 거실 토론은 임육생, 장호, 이오와 같은 인물들을 배출했다. 《중국문화의 전망》은 1966년 검열 및 금지되었고, 그는 1969년 위암으로 49세의 나이에 별세했다. 원저우제의 거실은 폐쇄되지 않았다. 다만 형태가 바뀌었을 뿐이며, 대가를 치를 준비가 된 다음 사람이 다시 문을 열기를 기다리고 있다.'
+date: 2026-05-02
+category: 'People'
 tags:
   [
-    '인하이꽝',
+    '은해광',
     '자유중국',
     '레이전 사건',
-    '타이완대학 철학과',
+    '대만대학교 철학과',
     '자유주의',
-    '백색테러',
-    '원저우 거리',
-    '중국 문화의 전망',
+    '백색공포',
+    '원저우제',
+    '중국문화의 전망',
   ]
+subcategory: '科學與學術'
 author: 'Taiwan.md Contributors'
-date: 2026-05-02
 featured: false
-readingTime: 14
 lastVerified: 2026-05-02
 lastHumanReview: false
+researchReport: 'reports/research/2026-05/殷海光.md'
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/殷海光.md'
-sourceCommitSha: 'be13f045'
-sourceBodyHash: 'sha256:51ae38d79a7cc954'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:0d8d9acd7b29d4d0'
-translatedAt: '2026-06-13T00:00:00Z'
+sourceBodyHash: 'sha256:51ae38d79a7cc954'
+translatedAt: '2026-12-16T12:09:32.624496+00:00'
 ---
 
 > **30초 개요：**

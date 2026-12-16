@@ -1,29 +1,30 @@
 ---
-title: '이아영: 푸방 시스템의 ‘장기 체류형’ 한국 치어 대표'
-description: '푸방 계열에서 높은 가시성을 장기적 안정성으로 바꾼 한국 치어 — 구장과 상업 콘텐츠의 이중 축으로 자리 잡았다.'
+title: '이아영'
+description: "한국인 치어리더로, 한국 프로 응원 경험을 바탕으로 푸방 가디언스(Fubon Angels)에 합류했다. 시즌을 넘어 지속적으로 활동하며 높은 출근율을 기록하는 그녀는 대만에서 '반짝 인기'가 아닌 '늘 그 자리에 있는' 한국인 치어리더의 사례다. 2026년 시즌 푸방은 '한국인 치어리더 5인 체제'를 개막 서사로 내세웠으며, 3월 개막 기자회견에서 그녀는 여러 한국인 멤버들과 함께 등장해 중국어로 자기소개를 하고 '국제팀'으로서의 역할 분담에 대해 언급했다. 깔끔한 퍼포먼스 리듬과 빠른 카메라 반응을 보여주며, 팬들과는 장기적인 동행 관계를 유지하고 있다. 그녀의 가치는 일회성 화제성이 아닌 반복 가능한 안정성에 있으며, 이는 한국인 치어리더가 단순히 '관찰되는 대상'에서 '제도화된 존재'로 나아가는 과정을 보여준다."
 date: 2026-05-13
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '팝 문화',
+    '유명인',
     '이아영',
     '한국',
-    '치어리딩',
+    '치어리더',
     '푸방 가디언스',
-    '푸방 엔젤스',
+    'Fubon Angels',
     'CPBL',
   ]
+subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-13
-translatedFrom: 'People/李雅英.md'
+lastHumanReview: false
 readingTime: 9
-sourceCommitSha: '69b3afd91'
+curation: 'incubating'
+translatedFrom: 'People/李雅英.md'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:1893791073a1e549'
 sourceBodyHash: 'sha256:c10dde5e8f5a2f8e'
-translatedAt: '2026-05-17T06:30:00Z'
-lastHumanReview: false
+translatedAt: '2026-12-16T12:14:39.954526+00:00'
 ---
 
 > **30초 요약:** 대만에서 이아영은 ‘한 번 뜨고 사라지는’ 이야기가 아니라 ‘항상 그 자리에 있는’ 이야기다. 푸방에서 시즌을 넘겨 활동하며 높은 출석과 인지도를 유지했고, 한국 치어 인재를 ‘화제’에서 구장 콘텐츠의 고정 축으로 바꿨다.

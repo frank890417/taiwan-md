@@ -1,29 +1,30 @@
 ---
-title: '이다혜: 한국 프로 치어에서 CPBL 대표 얼굴까지'
-description: '‘원정 관중 버즈’를 대만 장기 성장으로 바꾼 인물.'
+title: '이다혜'
+description: "한국 프로야구 치어리더 출신의 인기 높은 한국인 선수로, 대만 입국 전 이미 풍부한 응원 경험을 쌓았습니다. 2023년 롯데걸스(Rakuten Girls)에 합류하며 대만 프로야구 역사상 처음으로 한국인 치어리더를 국민적 화제의 중심으로 끌어올렸습니다. 2024년 웨이췬룡(Wei Chuan Dragons)의 드래곤 뷰티스(Dragon Beauties)로 이적하였으며, 2026년에는 소룡녀(小龍女) 캡틴직을 이어받았습니다. 또한 구단과 한국 프로야구 LG 트윈스의 응원 교류 테마데이를 위해 치파오 스타일의 새로운 유니폼을 디자인하기도 했습니다. 그녀는 대중이 기대하는 응원 무대의 완성도 기준을 높였으며, 더 많은 구단이 글로벌 응원 인재를 영입하도록 이끌었습니다. 한류가 콘서트장을 넘어 프로야구의 일상으로 스며들게 했으며, 한국인 치어리더가 단순히 '잠시 머무는 존재'에서 '정착하는 존재'로 변화하는 계기를 마련했습니다."
 date: 2026-05-13
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '팝 문화',
+    '트렌드 인물',
     '이다혜',
     '한국',
-    '치어리딩',
+    '치어리더',
     'CPBL',
-    '웨이취안 드래곤스',
-    '드래곤 뷰티스',
+    '웨이췬룡',
+    'Dragon Beauties',
   ]
+subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-13
-translatedFrom: 'People/李多慧.md'
+lastHumanReview: false
 readingTime: 10
-sourceCommitSha: '69b3afd91'
+curation: 'incubating'
+translatedFrom: 'People/李多慧.md'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:5948ff9d2aa67b97'
 sourceBodyHash: 'sha256:b16f2be3d2468ceb'
-translatedAt: '2026-05-17T06:30:00Z'
-lastHumanReview: false
+translatedAt: '2026-12-16T12:13:47.759217+00:00'
 ---
 
 > **30초 요약:** 2023년 그녀는 대만에서 정식 데뷔했고, 2024년 웨이취안 드래곤스로 이적했으며, 2026년에도 드래곤 뷰티스 캡틴으로 남았다. 이다혜는 고프로필 한국 멤버에 그치지 않는다——시대의 신호다: 대만 한국 치어는 ‘들렀다 가는 것’에서 ‘머무는 것’으로 옮겼다.

@@ -1,25 +1,25 @@
 ---
-title: '압모왕(鴨母王) 주이귀: 타이완 최초로 스스로 왕을 칭한 의기 지도자'
-description: '1721년 주이귀 사건의 전말을 탐구하며, 오리 농가에서 스스로 왕이 된 전설적인 여정과 이 사건이 청대 타이완 통치 정책에 미친 심오한 영향을 살펴본다.'
+title: '압모왕 주일귀: 대만 최초의 왕을 칭한 의병 지도자'
+description: "오리 농가 출신의 의병 지도자로, 복건성 장주 사람이다. 가오슝 네이먼에서 오리를 키우며 생계를 유지했으며, 전설에 따르면 오리 떼를 지휘할 수 있었다고 하여 '압모왕(오리 왕)'이라 존칭되었다. 1721년 지부 왕진의 가혹한 수탈에 맞서 두군영과 함께 '대명중흥'의 기치를 내걸고 봉기하였으며, 단 13일 만에 대만 부성을 함락시키고 '중흥왕'으로 추대되어 연호를 '영화'라 하였다. 그러나 민남과 민월 세력 간의 내분으로 전력이 약화되어 정권은 단 2개월간 유지되었다. 청나라가 남정진과 시세표를 파견해 진압하자 패배하여 포로가 되었고, 북경으로 압송되어 능지처참을 당하니 향년 32세였다. 이 사건은 청나라가 대만을 영유한 이후 발생한 가장 큰 통치 위기였으며, 도시 방어 체계의 구축을 불러오는 계기가 된 동시에 민남과 민월 간의 분파적 무력 충돌(계투)의 불씨를 남겼다."
 date: 2026-03-24
 category: 'People'
-tags: ['타이완 역사', '청대 통치기', '민변(民變)', '주이귀', '압모왕']
+tags: ['대만 역사', '청나라 통치 시기', '민란', '주일귀', '압모왕']
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
 readingTime: 6
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-curation: 'incubating'
 image: '/article-images/people/yamuliao-xingan-temple-neimen-2022.webp'
 imageCredit: 'Pbdragonwang / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%B4%A8%E6%AF%8D%E5%AF%AE%E8%88%88%E5%AE%89%E5%AE%AE_(cropped).jpg'
+curation: 'incubating'
 translatedFrom: 'People/朱一貴.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:59a6177c37cf5305'
 sourceBodyHash: 'sha256:731cd7121531d2ac'
-translatedAt: '2026-08-04T14:32:57+08:00'
+translatedAt: '2026-12-16T12:15:07.322573+00:00'
 ---
 
 # 압모왕(鴨母王) 주이arr: 타이완 최초로 스스로 왕을 칭한 의기 지도자
