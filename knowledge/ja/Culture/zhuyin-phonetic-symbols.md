@@ -1,21 +1,21 @@
 ---
-title: '注音符号：台湾独自の文字のパスワード'
-description: '世界で唯一、台湾が日常的に使い続けている拼音システム——注音符号は、百年前の古文字の簡略化案からどのようにして2300万人の共通のパスワードとなったのか'
+title: '注音符号：台湾独自の文字コード'
+description: '台湾で日常的に使われている表音システムである注音符号は、1913年の読音統一会議を経て形作られ、1918年に正式に公布されました。1930年には「注音字母」から現在の名称に変更されました。37個の符号は中国語の音声構造に基づいて構成されており、古漢字を簡略化したことに由来します。1958年に中国大陸で漢語ピンインが推進されて以降、台湾は世界で唯一、日常的に大量に使用し続けている地域となりました。小学校入学後の最初の10週間にわたる文字教育の基礎であり、注音入力法は台湾で最も主流な中国語入力方式でもあります。ネット用語から文化的なデザインに至るまで、それは単なる発音ツールを超え、集団的記憶と文化的アイデンティティを担う共通のコードとなっています。'
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
+tags: ['注音', '言語', '教育', '文化的アイデンティティ', '入力法', 'ㄅㄆㄇ']
 subcategory: '語言與文字'
-tags: ['注音', '語言', '教育', '文化認同', '輸入法', 'ㄅㄆㄇ']
+author: 'Taiwan.md'
+difficulty: 'beginner'
 readingTime: 12
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
-translatedFrom: Culture/注音符號.md
-sourceCommitSha: f712b7242
-sourceContentHash: sha256:60ed5696349fd181
-sourceBodyHash: sha256:220255acfc6a8977
-translatedAt: 2026-05-20T05:08:29+08:00
-difficulty: 'beginner'
+translatedFrom: 'Culture/注音符號.md'
+sourceCommitSha: 'e70aa70f00'
+sourceContentHash: 'sha256:60ed5696349fd181'
+sourceBodyHash: 'sha256:220255acfc6a8977'
+translatedAt: '2026-12-16T05:32:00.722551+00:00'
 ---
 
 # 注音符号：台湾独自の文字のパスワード

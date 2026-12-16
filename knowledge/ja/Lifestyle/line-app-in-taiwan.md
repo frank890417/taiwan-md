@@ -1,11 +1,12 @@
 ---
 title: 'LINE：震災から生まれた台湾の「デジタルインフラ」'
-description: 'LINEは台湾で93%を超える普及率を誇り、MSNの代替として通信を担った後、決済・金融・行政・シニア向けコンテンツまで一体化した生活のプラットフォームとなり、台湾社会の核心的なデジタルインフラになっている。'
+description: '震災をきっかけに生まれた通信アプリ、LINEは2011年の東日本大震災後の連絡ニーズから誕生し、同年台湾に進出。2013年にMSNがサービス終了、WhatsAppが有料化した際、無料かつローカライズ戦略で主流となった。現在、台湾の15〜65歳人口の浸透率は93%に達し、年配者向け画像、公務グループからLINE Pay、LINE Bankまで、生活の入り口となっている。2014年のクリエイターズマーケットはスタンプ経済を牽引した。しかし、商業ソフトがインフラの役割を担うようになると、偽情報、アカウント乗っ取り、プラットフォームの独占が、その安全性と公共性を社会が避けて通れない課題としている。'
+date: 2026-04-30
 category: 'Lifestyle'
 tags:
   [
     '通信アプリ',
-    'デジタル生活',
+    'デジタルライフ',
     'LINE Pay',
     'LINE Bank',
     '台湾文化',
@@ -13,19 +14,19 @@ tags:
     '情報セキュリティ',
     'デジタル遺産',
   ]
+subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
-date: 2026-04-30
+featured: false
+lastVerified: 2026-04-30
+lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/LINE.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:e36f0dcb06bdb5d7'
 sourceBodyHash: 'sha256:45c225df72a18f73'
-translatedAt: '2026-05-01T14:48:26+08:00'
-featured: false
-lastVerified: 2026-04-30
-lastHumanReview: false
+translatedAt: '2026-12-16T05:17:50.934736+00:00'
 ---
 
 > **30秒で把握：** LINEは2011年3月11日の東日本大震災後に日本で生まれた通信アプリで、同年台湾に進出した。MSNがサービスを終了し、WhatsAppが有料化に転換した2013年に、かつての王者の座に取って代わった。今日、台湾の15〜65歳の普及率は93%に達し、家族のトーク、シニア向け画像文化（長輩圖）、仕事用グループから、LINE Pay のモバイル決済とLINE Bankのネット専業銀行まで、文字通りの「デジタルインフラ」となっている。しかし高度な依存は、フェイクニュース、アカウント乗っ取り、広告の氾濫、デジタル遺産、市場独占などの問題を伴い、この商業アプリの公共性を社会が問い直すことを迫っている。

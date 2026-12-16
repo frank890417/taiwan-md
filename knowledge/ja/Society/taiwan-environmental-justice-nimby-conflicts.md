@@ -1,31 +1,31 @@
 ---
-title: '台湾の環境正義とニンビー問題'
-description: '台湾における環境負荷の分配不均等現象を、ごみ焼却炉、核廃棄物から石油化学産業に至るニンビー（NIMBY）紛争を通じて考察し、環境不平等の問題と社会的公正の課題を分析する'
+title: '台湾の環境正義とNIMBY問題'
+description: '環境リスクの分配は、台湾における焼却炉、核廃棄物、そして石油化学産業をめぐるNIMBY（Not In My Backyard）紛争へと繋がっています。1990年代の「一県市一焼却炉」政策は激しい抗議活動を引き起こしました。1982年には、台湾電力公社が「魚の缶詰工場」という名目で蘭嶼に低レベル放射性廃棄物貯蔵施設を設置し、タガロ族による40年にわたる抗争が続いていますが、核廃棄物の移転はいまだ実現していません。また、六軽（第六 naphtha cracker）は年間2兆元を超える生産価値を生み出していますが、近隣住民は汚染と健康リスクを背負っています。問題は施設の建設場所だけでなく、誰が利益を得て誰が負担するのか、そして社会的弱者が情報を得て意思決定に参加できるのかという点にあります。'
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Society'
-subcategory: '社會運動'
 tags:
   [
     '環境正義',
-    'ニンビー効果',
-    '環境不平等',
-    '社会的公正',
-    'ごみ焼却炉',
+    'NIMBY効果',
+    '環境的不平等',
+    '社会正義',
+    '焼却炉',
     '核廃棄物',
     '石油化学産業',
   ]
-readingTime: 13
+subcategory: '社會運動'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-featured: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣環境正義與鄰避爭議.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:fde226895a6b4ce1'
 sourceBodyHash: 'sha256:a1ad7c8705807524'
-translatedAt: '2026-07-14T16:49:11Z'
+translatedAt: '2026-12-16T05:15:37.346548+00:00'
 ---
 
 # 台湾の環境正義とニンビー問題

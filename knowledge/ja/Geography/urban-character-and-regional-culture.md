@@ -1,9 +1,9 @@
 ---
 title: '都市の特色と地域文化'
-description: '台北の国際都市から台南の古都の風情まで、台湾の各都市がいかにして独自の地域アイデンティティを形成しているか'
+description: '都市文化地図において、台湾は2010年の五都改制と2014年の桃園市昇格により六都が形成され、人口の約7割がこれらに集中しています。台北は政治・経済・文化の中心地であり、新竹は1980年の科学園区設置により半導体の拠点となりました。台南は1624年のゼーランディア城築城以来、200年以上にわたり台湾の政治中心でした。高雄は重工業港湾都市から文化創造・観光都市へと転換しました。花東（花蓮・台東）の人口は合わせて約52万人ですが、雄大な山海と多様な先住民族文化を有しています。都市分業が異なる生活リズムを形作る一方で、資源集中、若者の流出、地域特色の継承といった課題も残しています。'
 date: 2026-03-18
 category: 'Geography'
-tags: ['都市', '地域文化', '地方特性', '都市開発', '文化地理']
+tags: ['都市', '地域文化', '地方の特色', '都市発展', '文化地理']
 subcategory: '城市與人文地理'
 author: 'Taiwan.md'
 difficulty: 'beginner'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/城市特色與區域文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:7dadbaf276fb07ab'
 sourceBodyHash: 'sha256:755b0e65ac133cb0'
-translatedAt: '2026-11-19T01:12:10+08:00'
+translatedAt: '2026-12-16T05:13:51.475562+00:00'
 ---
 
 # 都市の特色と地域文化
