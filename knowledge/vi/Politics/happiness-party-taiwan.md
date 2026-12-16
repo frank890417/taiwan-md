@@ -1,15 +1,15 @@
 ---
-title: 'Đảng "Vui Vẻ Không Thể" (歡樂無法黨): Bánh mùi tây, danh sách dưa lưới và một thí nghiệm chính trị chưa hoàn tất đăng ký pháp nhân'
-description: 'Tháng 11 năm 2019, Khâu Duy Kiệt (邱威傑), Trương Chí Kỳ (張志祺) và Trần Tử Kiến (陳子見) đã mang bánh mùi tây vào đại hội thành lập đảng, đồng thời đưa dưa lưới chó Shiba vào danh sách ứng cử không khu vực. Họ nói muốn dùng sự vui vẻ để hạ thấp ngưỡng chính trị, nhưng một năm sau khi nộp hồ sơ thì chưa hoàn tất đăng ký pháp nhân, khiến thí nghiệm giáo dục công dân của giới sáng tạo mạng này dừng lại trước thủ tục pháp lý.'
+title: 'Đảng Vô Pháp Vui Vẻ: Bánh rau mùi, danh sách Yuzu và một cuộc thử nghiệm chính trị chưa hoàn tất đăng ký pháp nhân'
+description: 'Một cuộc thử nghiệm lập đảng của các nhà sáng tạo nội dung trực tuyến. Vào ngày 14 tháng 11 năm 2019, Khâu Uy Kiệt, Trương Chí Kỳ và Trần Tử Kiến đã hoàn tất đại hội thành lập đảng bằng bánh rau mùi và bầu cử chủ tịch đảng; đến ngày 21 cùng tháng, họ đã đưa chú chó Shiba Yuzu vào vị trí đầu tiên trong danh sách 13 ghế không phân chia khu vực. Khâu Uy Kiệt gọi đây là một "tiết học giáo dục công dân quy mô lớn" mà không có ý định tham gia cuộc bầu cử năm 2020; ngày 19 tháng 2 năm 2021, Bộ Nội vụ đã hủy bỏ hồ sơ đăng ký do không hoàn tất việc đăng ký pháp nhân trong vòng một năm kể từ khi nộp hồ sơ. Những trò đùa giúp hạ thấp rào cản chính trị, nhưng không thể thay thế trách nhiệm về tổ chức, tài chính và tính đại diện, để lại câu hỏi về cách làm thế nào để thu hút mọi người tham gia nhưng vẫn đảm bảo trách nhiệm đối với sự tham gia đó.'
 date: 2026-08-16
 category: 'Politics'
 tags:
   [
-    'Đảng Vui Vẻ Không Thể',
-    'đảng phái',
-    'người sáng tạo mạng',
-    'giáo dục công dân',
-    'Khâu Duy Kiệt',
+    'Đảng Vô Pháp Vui Vẻ',
+    'Chính đảng',
+    'Nhà sáng tạo nội dung trực tuyến',
+    'Giáo dục công dân',
+    'Khâu Uy Kiệt',
     'Trương Chí Kỳ',
     'Trần Tử Kiến',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Politics/歡樂無法黨.md'
-sourceCommitSha: '418bd3410'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:787b4dca478a7872'
 sourceBodyHash: 'sha256:871a0c07dcb1e28f'
-translatedAt: '2026-09-15T19:45:27+08:00'
+translatedAt: '2026-12-16T16:48:54.685576+00:00'
 ---
 
 Ngày 14 tháng 11 năm 2019, Nghị viên thành phố Đài Bắc Khâu Duy Kiệt (邱威傑), YouTuber Trương Chí Kỳ (張志祺) và phát thanh viên "Eye Central Television" Trần Tử Kiến (陳子見) đã tổ chức một đại hội thành lập đảng tại Đài Loan, nhưng nó không giống một cuộc họp chính trị thông thường. Tại sự kiện có cương lĩnh đảng, bầu chủ tịch, và cả một chiếc bánh mùi tây. Cuối cùng, vì ai ăn "ốc vít" nhiều nhất, Trần Tử Kiến, người ghét mùi tây nhất, đã phải ăn hết nó. [^1]

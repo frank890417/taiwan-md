@@ -1,15 +1,15 @@
 ---
-title: 'Vấn đề định danh Đài Loan trong các tiêu chuẩn quốc tế'
-description: 'Từ mã ISO đến phần mềm nguồn mở — Tên của Đài Loan được ghi chép, tranh cãi và chỉnh sửa như thế nào trong cơ sở hạ tầng kỹ thuật số toàn cầu'
+title: 'Vấn đề định danh của Đài Loan trong các tiêu chuẩn quốc tế'
+description: 'Một cuộc giằng co về cách đặt tên, kéo dài từ Nghị quyết số 2758 năm 1971 của Liên Hợp Quốc cho đến hạ tầng kỹ thuật số toàn cầu. Phiên bản đầu tiên của ISO 3166 năm 1974 đã ghi nhận Đài Loan là "Taiwan, Province of China", và mã TW vẫn được sử dụng cho đến nay; những phản hồi về giao diện máy chủ gương (mirror site) của Ubuntu vào năm 2013 đã khiến cộng đồng mã nguồn mở liên tục đấu tranh cho một cách định danh trung lập thông qua các báo cáo lỗi (bug report) và yêu cầu kéo (pull request). Đài Loan từng tham dự Đại hội đồng Y tế Thế giới với tư cách quan sát viên dưới danh nghĩa "Chinese Taipei" trong 8 kỳ từ năm 2009 đến 2016, nhưng không còn nhận được lời mời từ năm 2017; hộ chiếu phiên bản mới phát hành vào tháng 1 năm 2021 cũng đã làm nổi bật chữ "TAIWAN". Các tiêu chuẩn kỹ thuật bị dẫn chiếu bởi cục diện chính trị, khiến mỗi danh sách thả xuống (dropdown menu) đều trở thành một hiện trường cho thấy chủ quyền đang được nhìn nhận như thế nào.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'ISO 3166',
     'Tiêu chuẩn quốc tế',
-    'Phần mềm nguồn mở',
+    'Phần mềm mã nguồn mở',
     'g0v',
-    'Chủ quyền số',
+    'Chủ quyền kỹ thuật số',
     'Định danh Đài Loan',
   ]
 subcategory: '國際關係'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣在國際標準中的標示問題.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:c6d4e2074d20efa4'
 sourceBodyHash: 'sha256:234ae4c6ee15c7e0'
-translatedAt: '2026-09-26T19:13:15+08:00'
+translatedAt: '2026-12-16T16:27:52.607209+00:00'
 ---
 
 # Vấn đề định danh Đài Loan trong các tiêu chuẩn quốc tế

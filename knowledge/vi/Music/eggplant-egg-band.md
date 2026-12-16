@@ -1,16 +1,16 @@
 ---
-title: 'Nhãn dòng EggPlantEgg'
-description: 'Nhãn dòng EggPlantEgg với phong cách nhạc rock “lãng tử kiểu Đài Loan” và câu chuyện “người con đường” không chỉ đạt thành công lớn trên thị trường âm nhạc mà còn định nghĩa lại diện mạo hiện đại của nhạc pop tiếng Đài Loan, trở thành một phần quan trọng của biểu tượng văn hóa Đài Loan.'
+title: 'EggPlantEgg'
+description: 'Ban nhạc rock lãng mạn phong cách Đài Loan, EggPlantEgg được thành lập tại Đài Bắc vào năm 2012, đã mở ra thị trường thế hệ mới thông qua các ca khúc tiếng Đài và lối kể chuyện về những kẻ lãng tử. Năm 2017, album đầu tay "Cartoon Characters" (Nhân vật hoạt hình) đã giành giải Tân binh xuất sắc nhất và Album tiếng Đài hay nhất tại Giải thưởng Âm nhạc Golden Melody lần thứ 29; loạt MV thuộc bộ ba lãng tử đã biến hình ảnh kẻ lãng tử thành biểu tượng của nghĩa khí và sự thâm tình. Năm 2022, họ tiếp tục giành giải Bài hát của năm với ca khúc "Tình yêu lớn lao hơn tôi tưởng" (từ phim Khi đàn ông yêu), nhưng cùng năm đó ban nhạc phải tạm ngừng hoạt động do giọng ca chính bị tổn thương dây thanh quản. Họ đã chứng minh rằng nhạc tiếng Đài không chỉ có sự bi ai mà còn có thể rock và lãng mạn; tuy nhiên, hướng đi tiếp theo của ban nhạc vẫn chưa rõ ràng, liệu chương nhạc này có được viết tiếp hay không vẫn là một câu hỏi chưa có lời giải.'
 date: 2026-04-05
 category: 'Music'
 tags:
   [
-    'âm nhạc độc lập',
-    'giải thưởng Kim nhạc',
-    'nhạc pop tiếng Đài Loan',
-    'bộ ba “người con đường”',
-    'văn hóa Đài Loan',
-    'nhạc rock',
+    'Âm nhạc độc lập',
+    'Giải thưởng Golden Melody',
+    'Nhạc Pop tiếng Đài',
+    'Bộ ba lãng tử',
+    'Văn hóa Đài Loan',
+    'Nhạc Rock',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Music/茄子蛋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:1be7230ba8a26470'
 sourceBodyHash: 'sha256:448d367a49551ee8'
-translatedAt: '2026-11-06T04:30:05.936856+00:00'
+translatedAt: '2026-12-16T16:10:59.823810+00:00'
 ---
 
 # Nhãn dòng EggPlantEgg

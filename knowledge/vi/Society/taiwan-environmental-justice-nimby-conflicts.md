@@ -1,17 +1,17 @@
 ---
-title: 'Đài Loan và Vấn đề Bảo vệ môi trường công bằng'
-description: 'Khám phá hiện tượng không đều đặn của phân bố gánh nặng môi trường tại Đài Loan, từ tranh chấp di cư, chất thải hạt nhân đến công nghiệp hoá học, phân tích vấn đề không công bằng và đề tài công lý xã hội'
+title: 'Công lý môi trường và tranh chấp NIMBY tại Đài Loan'
+description: 'Sự phân bổ rủi ro môi trường là sợi dây liên kết các xung đột NIMBY (hội chứng không muốn hàng xóm) liên quan đến lò đốt rác, chất thải hạt nhân và ngành công nghiệp hóa dầu tại Đài Loan. Vào thập niên 1990, chính sách "mỗi huyện thành một lò đốt rác" đã làm dấy lên làn sóng phản kháng; năm 1982, Công ty Điện lực Đài Loan (Taipower) dưới danh nghĩa "nhà máy đóng hộp cá" đã thiết lập bãi lưu trữ chất thải phóng xạ thấp tại đảo Lanyu, khiến người dân tộc Tao phải đấu tranh suốt 40 năm trong khi chất thải hạt nhân vẫn chưa được di dời; dự án Formosa Plastics (Lục Thanh) có giá trị sản lượng hàng năm vượt quá NT$2 nghìn tỷ, nhưng cư dân lân cận lại phải gánh chịu ô nhiễm và rủi ro sức khỏe. Vấn đề không chỉ nằm ở việc xây dựng cơ sở hạ tầng ở đâu, mà còn là ai được hưởng lợi, ai phải gánh chịu, và liệu những nhóm yếu thế có được quyền biết thông tin và tham gia vào quá trình ra quyết định hay không.'
 date: 2026-03-20
 category: 'Society'
 tags:
   [
-    'Bảo vệ môi trường công bằng',
-    'Hiệu ứng di cư',
-    'Không đều đặn môi trường',
-    'Công lý xã hội',
-    'Trại hỏa rác',
+    'Công lý môi trường',
+    'Hiệu ứng NIMBY',
+    'Bất bình đẳng môi trường',
+    'Công bằng xã hội',
+    'Lò đốt rác',
     'Chất thải hạt nhân',
-    'Công nghiệp hoá học',
+    'Ngành công nghiệp hóa dầu',
   ]
 subcategory: '社會運動'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣環境正義與鄰避爭議.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:fde226895a6b4ce1'
 sourceBodyHash: 'sha256:a1ad7c8705807524'
-translatedAt: '2026-07-28T07:06:36+08:00'
+translatedAt: '2026-12-16T17:05:48.397328+00:00'
 ---
 
 # Đài Loan và Vấn đề Bảo vệ môi trường công bằng
