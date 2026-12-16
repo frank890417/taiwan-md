@@ -1,15 +1,15 @@
 ---
-title: 'City Character and Regional Culture'
-description: "From Taipei's international metropolis to Tainan's historic charm, how Taiwan's cities shape distinct local identities"
+title: 'Urban Characteristics and Regional Culture'
+description: "A cultural map of Taiwan's cities. Following the 2010 restructuring of the five major municipalities and Taoyuan's elevation to a special municipality in 2014, Taiwan formed six major cities that now concentrate approximately 70% of the population. Taipei serves as the political, economic, and cultural center; Hsinchu became a semiconductor powerhouse following the establishment of its Science Park in 1980; Tainan, with Fort Zeelandia built in 1624, served as Taiwan's political center for over two hundred years; and Kaohsiung has transitioned from a heavy-industry port city to a hub for creative industries and tourism. The combined population of Hualien and Taitung is about 520,000, yet they possess magnificent mountains, seas, and diverse indigenous cultures. Urban specialization shapes different rhythms of life, while also presenting challenges such as resource concentration, youth outflow, and the preservation of local identity."
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
-    'cities',
-    'regional culture',
-    'local characteristics',
-    'urban development',
-    'cultural geography',
+    'City',
+    'Regional Culture',
+    'Local Characteristics',
+    'Urban Development',
+    'Cultural Geography',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/城市特色與區域文化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:7dadbaf276fb07ab'
 sourceBodyHash: 'sha256:755b0e65ac133cb0'
-translatedAt: '2026-09-21T00:58:23+08:00'
+translatedAt: '2026-12-16T05:50:50.484247+00:00'
 ---
 
 # City Character and Regional Culture

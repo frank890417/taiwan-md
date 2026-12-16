@@ -1,27 +1,29 @@
 ---
-title: "Zhuyin Phonetic Symbols: Taiwan's Unique Textual Code"
-description: 'The only phonetic system still used daily worldwide—how Zhuyin evolved from a century-old ancient character simplification scheme into a shared code for 23 million people'
+title: "Bopomofo: Taiwan's Unique Written Code"
+description: 'Taiwan''s daily phonetic system, Bopomofo (Zhuyin Fuhao) was formed during the 1913 Unification of Pronunciation Conference, officially promulgated in 1918, and renamed from "Zhuyin Zimu" to its current name in 1930. Composed of 37 symbols based on Chinese phonetic structures derived from simplified ancient characters; after Mainland China implemented Hanyu Pinyin in 1958, Taiwan became the only region in the world where it is still extensively used in daily life. It serves as the primary literacy foundation during the first ten weeks of first grade, and Bopomofo input methods remain the most mainstream way to type Chinese in Taiwan; from internet slang to creative design, it has evolved from a mere phonetic tool into a shared code carrying collective memory and cultural identity.'
 date: 2026-03-18
 category: 'Culture'
 tags:
-  - 'Zhuyin'
-  - 'Language'
-  - 'Education'
-  - 'Cultural Identity'
-  - 'Input Method'
-  - 'BPMF'
+  [
+    'Bopomofo',
+    'Language',
+    'Education',
+    'Cultural Identity',
+    'Input Method',
+    'ㄅㄆㄇ',
+  ]
 subcategory: '語言與文字'
 author: 'Taiwan.md'
+difficulty: 'beginner'
 readingTime: 12
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Culture/注音符號.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:60ed5696349fd181'
 sourceBodyHash: 'sha256:220255acfc6a8977'
-translatedAt: '2026-05-20T05:08:27+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-16T06:11:16.158717+00:00'
 ---
 
 # Zhuyin Phonetic Symbols: Taiwan's Unique Textual Code

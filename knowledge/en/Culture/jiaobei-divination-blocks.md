@@ -1,9 +1,9 @@
 ---
-title: 'Bwa-Chiao: Hearing the Voice of the Gods Behind a 50% Probability'
-description: 'From the dedication of Chiayi''s *zhutou-chiao* (bamboo block) artisan Huang Yi-hsun to the 3-million-dollar legend of 20 consecutive "sacred" results at Pingtung''s Citian Temple, exploring the probability and warmth of communication between Taiwan and the divine.'
+title: 'Throwing Moon Blocks: Behind the 50% Probability, Hearing the Voice of the Gods'
+description: 'A folk ritual for communication between humans and gods, a pair of crescent-shaped moon blocks respond to devotees with holy blocks, laughing blocks, and yin blocks; Chiayi artisan Huang Yi-xun insists on using thorny bamboo tops to make the blocks, a process taking years from harvesting, sun-drying, shade-drying to cutting, embodying the meaning of "retaining virtue." The blocks'' center of gravity makes the probability of the flat side facing up slightly higher, with holy blocks occurring at about 50% to 52%; the 2026 Jiaobei Competition at Pingtung''s Guilai Citiangong offers a prize of NT$3 million for 20 consecutive holy blocks, but the highest record so far is only 17 blocks. Science can explain the probability and standing blocks, yet faith addresses people''s anxieties in decisions such as moving or marriage, letting the crisp sound of landing become an affirmation to carry on.'
 date: 2026-03-27
 category: 'Culture'
-tags: ['Folk Religion', 'Traditional Craft', 'Bwa-chiao']
+tags: ['Folk Belief', 'Traditional Craftsmanship', 'Throwing Moon Blocks']
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/擲筊.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:f8a1e86f13d5a657'
 sourceBodyHash: 'sha256:ef724755039c89a7'
-translatedAt: '2026-08-04T17:32:11+08:00'
+translatedAt: '2026-12-16T05:41:22.425892+00:00'
 ---
 
 > **30-Second Overview:**

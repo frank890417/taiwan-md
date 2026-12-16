@@ -1,18 +1,18 @@
 ---
-title: 'Republic of China Aesthetics: From County and City Flags to Street Signs, How an Island Turns Life into a Visual Puzzle'
-description: 'From streetscapes and architecture to county and city flags, signage, and public sector design, this article asks how Republic of China aesthetics formed and why Taiwan cannot be reduced to a single label of "ugliness."'
+title: 'Aesthetics of the Republic of China: From County Flags to Street Signs, How an Island Turns Life into a Visual Puzzle'
+description: 'An internet satirical label, "Aesthetics of the Republic of China" is not an official government classification, but rather a visual framework composed of high-saturation signs, iron window bars, rooftop additions, dense power lines, and municipal flags. It is driven by post-war housing needs, commercial competition, local autonomy, and public bidding systems; it cannot be summarized simply as "ugly." Following the removal of the Zhongxiao Bridge ramp in 2016, Beimen renovated its signage through community participation; in 2024, the Guohua and Youai business districts in Tainan replaced 41 signs, while campus design projects have been promoted since 2019. The core debate of streetscapes lies in who decides what a city looks like, and whether regulations allow local identities to continue speaking.'
 date: 2026-08-20
 category: 'Geography'
 tags:
   [
-    'Streetscapes',
-    'Urban Design',
-    'County and City Flags',
-    'Signage',
-    'Public Design',
-    'Aesthetic Education',
-    'Beida Special District',
-    'Republic of China Aesthetics',
+    'streetscape',
+    'urban design',
+    'municipal flags',
+    'signage',
+    'public design',
+    'aesthetic education',
+    'NTU Special Zone',
+    'Aesthetics of the Republic of China',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/中華民國美學.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:d44f393287c030ea'
 sourceBodyHash: 'sha256:764a5128969f3793'
-translatedAt: '2026-11-05T19:19:44.681189+00:00'
+translatedAt: '2026-12-16T05:45:54.083265+00:00'
 ---
 
 On October 15, 2024, the Ministry of Economic Affairs announced the results of the signage renovation in the Guohua-Youai Commercial District of Tainan, replacing a total of 41 shop signs. [^1] In 2016, the approach ramp of the Zhongxiao Bridge in Taipei was demolished, allowing the North Gate to finally re-emerge from beneath the overpass; the surrounding area subsequently began reorganizing the streets and signage. [^2] On February 29, 2024, the New Taipei Municipal Government approved the second comprehensive review of the detailed plan for the Taipei University Community Specific District. [^3]

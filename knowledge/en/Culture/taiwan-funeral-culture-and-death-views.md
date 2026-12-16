@@ -1,30 +1,30 @@
 ---
+title: 'Taiwanese Funeral Culture and Views on Life and Death'
+description: 'The quiet revolution of Taiwanese funerals: from Feng Shui-based burials, bone picking, and the wailing of filial daughters like Bai Qin, toward cremation and eco-friendly natural burials. In the 1970s, the government promoted cremation due to public health concerns and land shortages, with the cremation rate reaching 98.7% by 2019. In 2009, Master Sheng Yen introduced tree burials—without death notices, tombs, or steles—bringing eco-friendly burials into the mainstream; in 2017, eco-friendly burials (9,135 cases) surpassed traditional earth burials for the first time, with a cumulative total exceeding 140,000 people by the end of 2023. As grandiosity is no longer the sole measure of filial piety, the decision-making power over death has shifted from the family to the individual, and farewells are gradually moving away from being a spectacle for the living toward allowing the deceased to depart in peace.'
+date: 2026-04-08
+category: 'Culture'
+tags:
+  [
+    'funeral',
+    'eco-friendly burial',
+    'funeral rites',
+    'filial daughter Bai Qin',
+    'Qingming Festival',
+    'views on life and death',
+  ]
+subcategory: 'Culture'
+author: 'Taiwan.md'
+featured: false
+lastVerified: 2026-04-08
+lastHumanReview: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣殯葬文化與生死觀.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:c4dd3375c0cfa0a5'
 sourceBodyHash: 'sha256:a20df4f3c36414b3'
-translatedAt: '2026-06-16T17:19:04Z'
-title: "Taiwan's Funeral Culture and Views on Death"
-description: 'From the wailing of professional mourners to the garden of Yongli Cemetery — Taiwan spent fifty years moving from burial to cremation, then another ten moving from columbaria to a spot beneath a tree.'
-date: 2026-04-08
-tags:
-  [
-    'funerals',
-    'green burial',
-    'funeral rites',
-    'professional mourners',
-    'Qingming Festival',
-    'views on death',
-  ]
-subcategory: 'Culture'
-category: 'Culture'
-author: 'Taiwan.md'
-featured: false
-readingTime: 13
-lastVerified: 2026-04-08
-lastHumanReview: false
+translatedAt: '2026-12-16T06:03:44.884554+00:00'
 ---
 
 > **30-Second Overview:** In 2009, Master Shengyan passed away. His will said simply: "No death notices, no burial mound, no gravestone." His ashes were planted beneath a tree at Jinshan Environmental Life Park, without a name inscribed. That year, Taiwan's cremation rate was already approaching 90% — and by 2024 it had surged to 98.7%, with almost no one choosing burial anymore. From the pole-dancing atop electric flower cars in funeral processions to families quietly scattering ashes at Yongli Park — Taiwan's way of facing death is turning over at the pace of one generation.

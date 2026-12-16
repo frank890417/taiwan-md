@@ -1,6 +1,6 @@
 ---
-title: "Taiwan's Agricultural Landscapes and Industrial Distribution"
-description: 'The transformation path of Taiwan, from "Taiwan''s Granary" to "High-Value Agriculture," showcased through the agricultural landscapes from north to south.'
+title: "Taiwan's Agricultural Landscapes and Industry Distribution"
+description: "A mountainous agricultural island where 36,000 square kilometers are distributed with northern tea plantations, central granaries, southern tropical orchards, and organic farms in Hualien and Taitung. Changhua, Yunlin, and Chiayi supply approximately 30% of Taiwan's rice; after the completion of the Jianan Irrigation System in 1930, it has irrigated about 150,000 hectares through a three-year crop rotation. Pingtung accounts for over 70% of Taiwan's wax apple cultivation, while Taitung produces about 90% of the nation's custard apples. Facing an aging workforce, loss of farmland, and extreme weather, Taiwan is shifting from pursuing quantity to focusing on branding, technology, and quality, seeking a new balance for food security on limited land."
 date: 2026-03-18
 category: 'Geography'
 tags: ['Agriculture', 'Landscape', 'Industry', 'Food Security', 'Geography']
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣農業地景與產業分布.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:88ba75169cfa45ae'
 sourceBodyHash: 'sha256:9f28d4872bf9c477'
-translatedAt: '2026-09-21T00:58:23+08:00'
+translatedAt: '2026-12-16T06:07:58.069469+00:00'
 ---
 
 # Taiwan's Agricultural Landscapes and Industrial Distribution

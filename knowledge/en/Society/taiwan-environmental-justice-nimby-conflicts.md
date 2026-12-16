@@ -1,16 +1,18 @@
 ---
-title: 'Taiwan Environmental Justice and NIMBY Conflicts'
-description: 'Explores the uneven distribution of environmental burdens in Taiwan, from incinerators and nuclear waste to petrochemical industry NIMBY conflicts, analyzing environmental inequality and social justice issues.'
+title: 'Environmental Justice and NIMBY Controversies in Taiwan'
+description: 'The distribution of environmental risks links NIMBY (Not In My Backyard) conflicts involving incinerators, nuclear waste, and the petrochemical industry in Taiwan. The 1990s policy of "one incinerator per county/city" sparked widespread protests; in 1982, Taipower established a low-level radioactive waste storage facility on Lanyu under the guise of a "canned fish factory," leading to a 40-year struggle by the Tao people as nuclear waste awaits relocation; while CPC''s Sixth Naphtha Cracker has an annual output value exceeding NT$2 trillion, nearby residents bear the brunt of pollution and health risks. The issue is not just where facilities are built, but who benefits, who bears the burden, and whether marginalized groups can be informed and participate in decision-making.'
 date: 2026-03-20
 category: 'Society'
 tags:
-  - 'Environmental Justice'
-  - 'NIMBY Effect'
-  - 'Environmental Inequality'
-  - 'Social Justice'
-  - 'Incinerator'
-  - 'Nuclear Waste'
-  - 'Petrochemical Industry'
+  [
+    'Environmental Justice',
+    'NIMBY Effect',
+    'Environmental Inequality',
+    'Social Justice',
+    'Incinerator',
+    'Nuclear Waste',
+    'Petrochemical Industry',
+  ]
 subcategory: '社會運動'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -20,10 +22,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣環境正義與鄰避爭議.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:fde226895a6b4ce1'
 sourceBodyHash: 'sha256:a1ad7c8705807524'
-translatedAt: '2026-07-15T00:48:19+08:00'
+translatedAt: '2026-12-16T05:53:28.648848+00:00'
 ---
 
 # Taiwan Environmental Justice and NIMBY Conflicts
