@@ -1,6 +1,6 @@
 ---
-title: "L'histoire du métro de Taïwan : une théorie de l'évolution urbaine écrite avec le sang et l'argent"
-description: "Des poutres d'acier de 209 tonnes tombant tuant quatre personnes, une indemnisation de 1,64 milliard de NT$, même le MRT de Taipei, le plus fréquenté, ne peut pas couvrir ses coûts d'exploitation — le vrai prix derrière les métros de tout Taïwan"
+title: "Histoire du développement du métro à Taïwan : une théorie de l'évolution urbaine écrite avec le sang et l'argent"
+description: "Le métro des zones métropolitaines de Taïwan est une théorie de l'évolution écrite avec le sang et l'argent : avant l'ouverture de la ligne Wuzhi en 1996, deux incendies de rames ont eu lieu ; un litige avec la société française Matra a duré plus de douze ans, et la municipalité de Taipei a perdu le procès en 2005, devant verser NT$1,64 milliard d'indemnités ; en 2015, une poutre en acier de 209 tonnes de la ligne verte de Taichung est tombée pendant l'heure de pointe, coûtant la vie à 4 personnes. Même le métro de Taipei, qui possède la capacité de transport la plus élevée, n'a pas pu couvrir ses coûts d'exploitation de NT$18 milliards en 2019 avec des revenus de billetterie de NT$16,74 milliards, devant compter sur la publicité et les loyers pour être rentable. Avec plus de NT$1 billion déjà investi dans les lignes opérationnelles à travers l'île, et plus de 20 lignes en construction ou en cours d'évaluation nécessitant un nouvel investissement de NT$1,1 billion, Taïwan parie sur une vision urbaine incertaine en utilisant les recettes fiscales des 30 prochaines années."
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
@@ -14,7 +14,7 @@ tags:
     'Taichung',
     'développement urbain',
     'vie quotidienne',
-    'sécurité industrielle',
+    'sécurité au travail',
     'finances',
   ]
 subcategory: '交通與移動'
@@ -26,10 +26,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:d899977bf03dba22'
 sourceBodyHash: 'sha256:f811f7974ab8aa39'
-translatedAt: '2026-12-02T16:11:00.848830+00:00'
+translatedAt: '2026-12-16T17:41:04.126815+00:00'
 ---
 
 # L'histoire du métro de Taïwan : une théorie de l'évolution urbaine écrite avec le sang et l'argent

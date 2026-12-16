@@ -1,15 +1,15 @@
 ---
-title: "Droits de l'homme et égalité entre les sexes"
-description: "Le parcours de Taïwan dans le domaine des droits de l'homme et de l'égalité entre les sexes, des violations sous le régime autoritaire à la position de leader en matière de droits de l'homme en Asie"
+title: "Droits de l'homme et égalité des sexes"
+description: "La transition des droits de l'homme à Taïwan a traversé la période de la loi martiale et de la terreur blanche entre 1949 et 1987. En 2009, les deux pactes internationaux ont été intégrés dans le droit national, et en 2017, le cadre juridique de la justice transitionnelle a été établi. En 2019, Taïwan est devenu le premier pays d'Asie à légaliser le mariage homosexuel ; en 2020, les juges de la Cour constitutionnelle ont déclaré l'adultère inconstitutionnel ; et en 2023, l'adoption conjointe d'enfants sans lien biologique par des couples de même sexe a été autorisée. Le mouvement #MeToo a également favorisé l'amendement des trois lois sur l'égalité des sexes. Cependant, la modification des documents d'identité pour les personnes transgenres, l'autonomie des peuples autochtones et les droits des travailleurs migrants font toujours l'objet de débats ; le progrès vers une société libre s'accompagne toujours de défis inachevés en matière d'égalité."
 date: 2026-03-17
 category: 'Society'
 tags:
   [
     'Société',
-    "droits de l'homme",
-    'égalité entre les sexes',
-    'mariage pour tous',
-    'justice transitionnelle',
+    "Droits de l'homme",
+    'Égalité des sexes',
+    'Mariage homosexuel',
+    'Justice transitionnelle',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/人權與性別平等.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:154996399630e9d4'
 sourceBodyHash: 'sha256:2e750ef70b22356f'
-translatedAt: '2026-09-20T00:52:39+08:00'
+translatedAt: '2026-12-16T16:10:44.738765+00:00'
 ---
 
 # Droits de l'homme et égalité entre les sexes

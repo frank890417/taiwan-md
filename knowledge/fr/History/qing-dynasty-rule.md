@@ -1,9 +1,15 @@
 ---
-title: 'Période de domination Qing'
-description: "De 1683 à 1895, la dynastie Qing a gouverné Taïwan pendant environ 212 ans, passant d'une administration passive à une construction active, posant les bases de la division administrative moderne de Taïwan et de la société han."
+title: "L'époque de la dynastie Qing"
+description: "L'histoire du gouvernement de Taïwan sous la dynastie Qing. En 1683, Shi Lang conquit Penghu, intégrant ainsi Taïwan au territoire impérial. Au cours des 212 années suivantes, le contrôle est passé d'une gestion passive (politiques de trois interdictions et ligne rouge de bœuf) à une modernisation par l'ouverture des ports au commerce et la création d'une province. L'ordre social s'est formé à travers la colonisation et les conflits claniques entre immigrants Han, tandis que les populations autochtones de plaine ont fait face à la perte de leurs terres et à l'effacement de leur culture. En 1874, l'incident de Mudan a poussé Shen Baozhen à promouvoir la politique de pacification des tribus montagneuses. En 1885, Liu Mingchuan est devenu le premier gouverneur, introduisant les chemins de fer, le télégraphe et les services postaux. En 1895, le traité de Shimonoseki a cédé Taïwan ; la République de Taïwan s'est effondrée en moins de deux mois, révélant les limites d'une société manquant alors de capacité de mobilisation unifiée."
 date: 2026-03-17
 category: 'History'
-tags: ['History', 'Dynastie Qing', 'Ouverture commerciale', 'Incident de Mudan']
+tags:
+  [
+    'Histoire',
+    'Dynastie Qing',
+    'Ouverture des ports au commerce',
+    'Incident de Mudan',
+  ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -16,10 +22,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-12-15T20:31:38.989995+00:00'
+translatedAt: '2026-12-16T16:15:44.136792+00:00'
 ---
 
 # L'époque de la domination Qing

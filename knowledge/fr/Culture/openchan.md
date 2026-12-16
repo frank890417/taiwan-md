@@ -1,16 +1,16 @@
 ---
-title: 'OPEN petit général : un chien cosmique qui transforme le convenience store en scène de personnages'
-description: 'Apparue en 2005, OPEN petit général est passée des cadeaux de collecte de points et des emballages de pop-corn de 7-ELEVEN aux magasins thématiques, courses à pied, défilés de ballons géants, partenariats caritatifs et licences inter-marques. Lorsque la relation entre Xiao Tao et la lapine neigeuse Bobo a changé, cela a suscité des controverses chez les fans sur le style graphique, les proportions et la mémoire de marque. Cet article enquête sur les paramètres officiels, les événements publics et les reportages vérifiables, pour séparer les faits des observations des fans.'
+title: 'OPEN Junior : le chien cosmique qui a transformé les supérettes en scène de personnages'
+description: "Le chien cosmique de 7-ELEVEN, OPEN Junior, a commencé en 2005 avec des affiches promotionnelles, des cadeaux de fidélité et des emballages de pop-corn, avant de s'étendre progressivement aux magasins à thème, aux courses de rue, aux parades de ballons géants, aux jeux mobiles et au film OPEN! OPEN!. Entre 2010 et 2019, l'initiative OPEN!CARES a visité plus de 100 hôpitaux et apporté du réconfort à plus de 7 000 enfants malades. Depuis 2023, son compagnon principal est passé de Xiao Tao à la lapine Xue Ling Bobo, ce qui a suscité des débats parmi les fans sur les relations entre les personnages et le style artistique ; vingt ans d'expansion multiplateforme constituent un véritable test pour savoir comment se renouveler sans perdre son identité fondamentale."
 category: 'Culture'
 subcategory: '品牌與角色'
 tags:
   [
-    'OPEN petit général',
-    'OPEN général',
-    'OPEN sauce',
+    'OPEN Junior',
+    'OPEN Junior',
+    'OPEN-chan',
     '7-ELEVEN',
-    'IP de marque',
-    'convenience store',
+    'Propriété intellectuelle de marque',
+    'Supérette',
   ]
 author: 'Taiwan.md Contributors'
 featured: false
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/openchan.md'
-sourceCommitSha: 'b2dd345088'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:62f6fd495af53008'
 sourceBodyHash: 'sha256:c1b9c7e5ddcd77c5'
-translatedAt: '2026-12-09T15:57:04+08:00'
+translatedAt: '2026-12-16T17:27:49.646352+00:00'
 ---
 
 > **Aperçu en 30 secondes :** OPEN petit général n'est pas une simple mascotte imprimée sur des produits, mais un système de personnages que FamilyMart (統一超商) exploite sur le long terme depuis 2005 : un chien cosmique venu de la planète OPEN, capable d'utiliser la « magie OPEN » pour ouvrir n'importe quoi, entouré de sa sœur Please mademoiselle, de son rival LOCK, de la petite Xiao Tao rose qui l'aime en secret, ainsi que du chat code-barres, du petit chikuwa et du petit zongzi. Depuis les premiers cadeaux, emballages alimentaires et activités de collecte de points, la famille OPEN a progressivement investi les magasins thématiques, les courses à pied, les défilés de ballons géants, les partenariats caritatifs et les licences inter-marques. Lorsque la lapine neigeuse Bobo a rejoint les contenus principaux en co-présence, les fans se sont mis à se demander : jusqu'à quel point un personnage peut-il être mis à jour sans perdre l'apparence dont on se souvient ?
