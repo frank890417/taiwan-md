@@ -1,16 +1,16 @@
 ---
-title: 'O sistema de referendo em Taiwan: escrito na Constituição desde 1947, mas levou 56 anos para ter uma lei'
-description: 'O 22º referendo "Fim da era nuclear", votado junto com as eleições locais em 28 de novembro de 2026, foi aprovado conforme anunciado pela CEC em 4 de dezembro. Esta trajetória remonta à iniciativa e ao referendo previstos na Constituição de 1947, passa pela Lei do Referendo de 2003, a noite de espera com dez propostas vinculadas às eleições em 2018, o desvinculo em 2019 e o retorno desse vínculo em 2025.'
+title: 'Sistema de referendo de Taiwan: escrito na Constituição em 1947, esperou 56 anos até uma lei'
+description: 'Sistema de direitos civis diretos, a Constituição de 1947 já previa iniciativa e referendo, mas só em 2003 foi promulgada a "Lei de Referendo". Em 2004, na primeira votação, duas propostas obtiveram mais de 90% de votos a favor, mas a taxa de comparecimento de 45% não atingiu o limiar e não foram aprovadas. Em 2017, foram reduzidos os limiares de proposta, recolha de assinaturas e aprovação; em 2018, dez propostas atreladas à eleição geral fizeram com que pessoas ainda fizessem fila nos locais de votação após o horário de encerramento, e a contagem se estendeu até a madrugada; em 2019 houve desvinculação, e em 2025 nova emenda as reconectou à eleição geral. Em 2026, a "Eliminação do Lar Não Nuclear" foi aprovada com 37,17% dos eleitores a favor; o design oscilante busca continuamente equilíbrio entre mobilização da opinião pública, capacidade administrativa eleitoral e conveniência de voto.'
 date: 2026-10-17
 category: 'Politics'
 tags:
   [
-    'referendo',
-    'Lei do Referendo',
-    'CEC',
-    'sistema eleitoral',
-    'direitos democráticos diretos',
-    '2026 eleições locais',
+    'Referendo',
+    'Lei de Referendo',
+    'Comissão Eleitoral Central',
+    'Sistema Eleitoral',
+    'Direitos Civis Diretos',
+    '2026 Nove em Um',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '47bf890f8c'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:544dab997033189a'
 sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-05T01:50:46+08:00'
+translatedAt: '2026-12-16T04:41:03.350453+00:00'
 ---
 
 # O sistema de referendo em Taiwan: escrito na Constituição desde 1947, mas levou 56 anos para ter uma lei

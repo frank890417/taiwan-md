@@ -1,14 +1,14 @@
 ---
-title: 'Sistema da Comissão Central de Eleições: um desenho contra-intuitivo de dupla restrição administrativa e legislativa'
-description: 'A Comissão Central de Eleições é nomeada pelo Premier do Executivo Yuan e submetida à aprovação do Legislativo Yuan; em cenários de "executivo fraco e legislativo forte", a nomeação pode ser bloqueada. Este desenho, que faz os dois ramos políticos se frearem mutuamente, é o último seguro estrutural da imparcialidade eleitoral de Taiwan, e não um defeito do sistema.'
+title: 'Sistema da CEC: Um design contraintuitivo de dupla restrição entre Executivo e Legislativo'
+description: 'O órgão independente responsável pela gestão eleitoral em Taiwan, fundado em 1980, teve sua estrutura atual consolidada pela Lei de Organização da Comissão Central de Eleições em 2009. Entre 9 a 11 comissários são indicados pelo Presidente do Executivo, aprovados pelo Legislativo e nomeados pelo Presidente; o mandato é de 4 anos sem possibilidade de reeleição, e nenhum partido pode deter mais de um terço das cadeiras. Desde a verificação da elegibilidade dos candidatos até a divulgação das listas de eleitos, coordenando mais de 17.000 seções eleitorais, a execução prática das eleições é realizada por funcionários públicos designados pelas secretarias de assuntos civis locais. O sistema prefere enfrentar impasses de indicação em cenários de governo minoritário do que permitir que qualquer partido monopolize o controle eleitoral.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    'Comissão Central de Eleições',
+    'CEC',
     'Comissão Central de Eleições',
     'Sistema Eleitoral',
-    'Órgãos Independentes',
+    'Órgão Independente',
     'Eleições de 2026',
   ]
 subcategory: '選舉制度'
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/中選會制度.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7e5f1972948a38bd'
 sourceBodyHash: 'sha256:a1bf64af5a7a6426'
-translatedAt: '2026-07-26T21:33:24+08:00'
+translatedAt: '2026-12-16T04:38:45.232056+00:00'
 ---
 
 A Comissão Central de Eleições (中選會) tem três meses de vagas, e as eleições de Taiwan quase não puderam ser realizadas.

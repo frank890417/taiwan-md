@@ -1,15 +1,15 @@
 ---
-title: 'Kapo: um gato que não parece gato, como virou a linguagem do chat dos taiwaneses'
-description: 'Dos stickers originais de 2014 a quadrinhos, jogos, exposições e a Kapo House, como Yala fez um personagem que é gato e inseto morar nas conversas diárias dos taiwaneses.'
+title: 'Kapo: Um gato que não parece um gato, como se tornou uma linguagem de chat para os taiwaneses'
+description: "O personagem 'Gato-Inseto' criado por Yara. O primeiro quadrinho foi publicado no Bahamut em 2014, e o mesmo ano marcou o lançamento dos seus primeiros stickers originais do LINE. Este personagem azul, que parece tanto um gato quanto um inseto, tem seis patas, é guloso, travesso e consegue engolir até os próprios amigos. Em 2015, venceu a categoria de curta duração no concurso de quadrinhos da LINE Webtoon. Entre 2015 e 2020, publicou um total de 524 episódios e expandiu sua presença para jogos, livros, exposições, produtos licenciados e a Kapo House. Ele começou como uma reação emocional em chats e evoluiu para uma marca física, provando que a fofura não precisa eliminar a personalidade para expressar as emoções cotidianas difíceis de descrever."
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
     'Kapo',
-    'Gato-Bicho',
-    'stickers LINE',
-    'personagem original de Taiwan',
-    'Yala',
+    'Gato-Inseto',
+    'Stickers do LINE',
+    'Personagem Original de Taiwan',
+    'Yara',
   ]
 subcategory: '網路文化與原創角色'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TR_timetable_and_Bugcat_Capoo_suitcase_at_Platform_3,_Taipei_Station_20251026.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/咖波.md'
-sourceCommitSha: '6d762f5ac'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:00421195123cb8ed'
 sourceBodyHash: 'sha256:ce8848a5d2ba18da'
-translatedAt: '2026-09-13T05:56:50+08:00'
+translatedAt: '2026-12-16T04:26:24.881932+00:00'
 ---
 
 # Kapo: um gato que não parece gato, como virou a linguagem do chat dos taiwaneses

@@ -1,14 +1,14 @@
 ---
-title: 'Partido da Alegria Imbatível: bolo de coentro, lista do Pomelo, e um experimento político que não completou o registro como pessoa jurídica'
-description: 'Em novembro de 2019, Chiu Wei-chieh, Chang Chih-chi e Chen Tzu-chien levaram um bolo de coentro para a convenção de fundação do partido e incluíram o shiba inu Pomelo na lista não distrital. Disseram querer usar a alegria para baixar a barreira de entrada na política, mas, um ano após o registro, não completaram o registro como pessoa jurídica, fazendo com que este experimento de educação cívica de criadores de conteúdo da internet parasse antes do procedimento legal.'
+title: 'Partido da Alegria e do Caos: Bolo de Coentro, a Lista Yuzu e um Experimento Político com Registro Jurídico Incompleto'
+description: 'Um experimento de formação de partido por criadores de conteúdo online. Em 14 de novembro de 2019, Chiu Wei-chieh, Chang Chih-chi e Chen Tzu-chien realizaram a convenção de fundação com bolo de coentro e uma eleição para presidente do partido; no dia 21 do mesmo mês, o Shiba Inu Yuzu foi colocado como o primeiro nome da lista de 13 assentos proporcionais. Chiu Wei-chieh afirmou que se tratava de uma "grande aula de educação cívica" sem a intenção de participar das eleições de 2020; em 19 de fevereiro de 2021, o Ministério do Interior cancelou o registro devido à não conclusão do registro de pessoa jurídica dentro de um ano após a notificação. O humor reduziu as barreiras políticas, mas não pode substituir as responsabilidades de organização, finanças e representatividade, deixando a questão de como incentivar a participação mantendo a responsabilidade sobre ela.'
 date: 2026-08-16
 category: 'Politics'
 tags:
   [
-    'Partido da Alegria Imbatível',
-    'partido político',
-    'criadores de conteúdo da internet',
-    'educação cívica',
+    'Partido da Alegria e do Caos',
+    'Partido Político',
+    'Criadores de Conteúdo Online',
+    'Educação Cívica',
     'Chiu Wei-chieh',
     'Chang Chih-chi',
     'Chen Tzu-chien',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Politics/歡樂無法黨.md'
-sourceCommitSha: '418bd3410'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:787b4dca478a7872'
 sourceBodyHash: 'sha256:871a0c07dcb1e28f'
-translatedAt: '2026-09-12T11:18:08+08:00'
+translatedAt: '2026-12-16T04:35:37.818288+00:00'
 ---
 
 Em 14 de novembro de 2019, o vereador de Taipé Chiu Wei-chieh, o youtuber Chang Chih-chi e a apresentadora da "Retina TV" (眼球中央電視台) Chen Tzu-chien realizaram em Taiwan uma convenção de fundação de partido que pouco parecia uma convenção de fundação de partido. Havia plataforma partidária, eleição para presidente do partido, e também um bolo de coentro. No final, por ter "comido mais parafusos" (ter cometido mais erros), Chen Tzu-chien, que mais detestava coentro, teve de comê-lo. [^1]

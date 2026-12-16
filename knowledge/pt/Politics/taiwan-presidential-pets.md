@@ -1,11 +1,11 @@
 ---
-title: 'Os animais de estimação dos presidentes de Taiwan: de cães de guarda autoritários na residência oficial à ressonância social do «primeiro gato»'
-description: 'Em 1951, um cão lobo entrou no Palácio Shilin para servir como guarda de Chiang Kai-shek; setenta anos depois, Tsai Ing-wen levou o gato vadio «Xiangxiang» para residir na residência oficial. A transição de cães militares que simbolizavam a guarda autoritária para cães vadios e gatos que representam a preocupação social descreve, sem intenção, a trajetória democrática da ilha, que passou de uma política de figuras fortes para uma pluralidade e igualdade de direitos.'
+title: 'Os animais de estimação dos presidentes de Taiwan: dos cães-lobo de guarda autoritários no palácio oficial à ressonância social do "primeiro gato"'
+description: 'O retrato dos primeiros animais de estimação, desde os cães-lobo de guarda que entraram no Palácio Shilin por volta de 1951, até os mais de trinta golden retrievers criados por Lee Teng-hui, o cão de Taiwan "Yung-ko" de Chen Shui-bian, os animais passaram a carregar estilo pessoal e identidade local. O "Ma Hsiao-chiu" entrou na batalha do Estado de direito devido à controvérsia das verbas de representação; Tsai Ing-wen recolheu gatos de rua e também adotou cães-guia aposentados e cães de busca e resgate; Lai Ching-te acompanhou o cão de rua Luke até sua morte aos 18 anos. Esses animais são tanto vitrines da imagem de proteção animal, quanto trazem de volta ao palácio as cobranças sobre recursos públicos e responsabilidade política.'
 date: 2026-06-01
 category: 'Politics'
 tags:
   [
-    'Residência presidencial',
+    'Palácio Presidencial',
     'Política dos animais de estimação',
     'Proteção animal',
     'Democracia de Taiwan',
@@ -19,10 +19,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/總統的寵物.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:85d74441bcd20040'
 sourceBodyHash: 'sha256:a651681f805672fe'
-translatedAt: '2026-11-18T23:47:19.762322+00:00'
+translatedAt: '2026-12-16T05:01:20.636920+00:00'
 ---
 
 > **Resumo em 30 segundos:** Os animais de estimação dos presidentes de Taiwan, além de serem membros da família na residência oficial, muitas vezes funcionam como um espelho da imagem política e dos valores sociais. Desde os cães de guarda imponentes da era de Chiang Kai-shek, passando pela matilha de golden retrievers de Lee Teng-hui, o cão taiwanês Yong-ge de Chen Shui-bian, até Ma Xiao-jiu de Ma Ying-jeou, o grupo de gatos e cães de Tsai Ing-wen e o cão vadio Luke de Lai Ching-te. Esta lista descreve como o «primeiro animal de estimação» evoluiu de um simples hobby pessoal para uma linguagem política que promove a proteção animal e demonstra uma temperatura humana mais acessível.

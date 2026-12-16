@@ -1,29 +1,29 @@
 ---
-title: 'Revista Renjian'
-description: '47 edições, quatro anos, uma revolução silenciosa desencadeada pela fotografia e pela palavra — o ponto de partida da literatura de reportagem em Taiwan'
+title: 'Human Magazine (Renjian Zazhi)'
+description: 'Uma revista de reportagem fundada por Chen Ying-zhen, lançada em novembro de 1985 em Taipei. A publicação utilizava fotografia e texto para documentar a vida de agricultores, trabalhadores, povos indígenas e marginalizados urbanos, estabelecendo uma linguagem narrativa onde imagem e palavra possuíam igual importância. Na edição nº 15 de 1987, uma entrevista com Yan Wen-shuan revelou outra face do Incidente do Aeroporto de Taoyuan. Fotógrafos como Wang Xin, Guan Xiaorong, Ruan Yizhong e Cai Mingde consolidaram a tradição da fotografia documental. Devido a pressões financeiras, a revista encerrou as atividades em setembro de 1989, tendo publicado apenas 47 edições em 4 anos; no entanto, formou uma geração de criadores, como Lan Bo-zhou, provando que o poder do registro silencioso pode durar muito mais do que a vida útil de uma revista.'
 date: 2026-03-19
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '出版與媒體'
 tags:
   [
-    'Revista Renjian',
-    'Chen Ying-chen',
-    'literatura de reportagem',
-    'fotografia de reportagem',
-    'movimentos sociais',
-    'anos 80',
-    'fim da lei marcial',
+    'Human Magazine',
+    'Chen Ying-zhen',
+    'Literatura de Reportagem',
+    'Fotografia Documental',
+    'Movimentos Sociais',
+    'Década de 80',
+    'Levantamento da Lei Marcial',
   ]
+subcategory: '出版與媒體'
+author: 'Taiwan.md Contributors'
 readingTime: 12
+featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: false
 translatedFrom: 'Culture/人間雜誌.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:2ffcb35d7f3de902'
 sourceBodyHash: 'sha256:b931a657eacbce86'
-translatedAt: '2026-07-26T03:58:09+08:00'
+translatedAt: '2026-12-16T04:47:18.540813+00:00'
 ---
 
 # Revista Renjian

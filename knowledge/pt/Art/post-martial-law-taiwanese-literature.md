@@ -1,15 +1,15 @@
 ---
-title: 'Literatura de Taiwan após a Lei Marcial'
-description: 'Trinta e oito anos de confinamento foram desfeitos de uma vez; a criação literária conheceu um grande surto — mas liberdade não significa ausência de restrições, novos desafios surgiram silenciosamente'
+title: 'A Literatura de Taiwan após o Levantamento da Lei Marcial'
+description: 'Após o levantamento da lei marcial, a literatura passou por uma transformação. Com o fim dos 38 anos de regime marcial em 15 de julho de 1987, as restrições sobre política, gênero e línguas nativas foram relaxadas. Lan Bo-jou, em "Canção da Carroça", busca resgatar a memória do Terror Branco; Chu Tien-wen, com "Notas de um Estranho", utiliza a temática LGBTQIA+ para conquistar o primeiro prêmio de um milhão de dólares do Prêmio de Romance da Taipei Times; e escritores indígenas reinterpretam suas próprias culturas através do chinês. A abertura da censura de imprensa em 1988 expandiu os espaços de publicação, mas o mercado e os prêmios literários trouxeram pressões de comercialização e padronização. A liberdade aberta não trouxe respostas definitivas, mas sim um longo embate entre identidade e valor artístico.'
 date: 2026-03-18
 category: 'Art'
 tags:
   [
     'literatura',
-    'Lei Marcial',
-    'localismo',
+    'levantamento da lei marcial',
+    'localização',
     'literatura política',
-    'literatura pluralista',
+    'literatura plural',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ lastVerified: 2026-05-16
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Art/解嚴後台灣文學.md'
-sourceCommitSha: '4d7fab8ee'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:b88e9dbdbb8fa20c'
 sourceBodyHash: 'sha256:c355aaf2378be217'
-translatedAt: '2026-07-26T21:33:24+08:00'
+translatedAt: '2026-12-16T04:44:36.089424+00:00'
 ---
 
 # Literatura de Taiwan após a Lei Marcial
