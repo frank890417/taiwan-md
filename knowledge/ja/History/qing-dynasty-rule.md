@@ -1,6 +1,6 @@
 ---
 title: '清治時代'
-description: '1683年から1895年まで、清朝が台湾を統治した約212年間について。消極的な統治から積極的な建設へと変化し、現代台湾の行政区画と漢人社会の基礎を築きました。'
+description: '清朝の台湾統治史。1683年、施琅が澎湖を攻略し、台湾が版図に組み込まれた。その後212年間、三禁政策や土牛紅線による消極的な統制から、開港通商と建省による近代化へと向かった。漢人移民は開墾と分類械鬥の中で社会秩序を形成し、平埔族群は土地喪失と文化消滅に直面した。1874年の牡丹社事件をきっかけに沈葆楨が開山撫番を推進し、1885年には劉銘傳が初代巡撫に就任し、鉄道敷設、電信架設、郵政事業を行った。1895年の『下関条約』による割譲で、台湾民主国は2ヶ月足らずで瓦解し、当時の社会が統一動員能力を欠いていた限界が露見した。'
 date: 2026-03-17
 category: 'History'
 tags: ['歴史', '清朝', '開港通商', '牡丹社事件']
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-12-15T05:13:43.071003+00:00'
+translatedAt: '2026-12-16T15:51:58.608002+00:00'
 ---
 
 # 清治時代
