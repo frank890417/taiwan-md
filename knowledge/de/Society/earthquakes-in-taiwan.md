@@ -1,6 +1,6 @@
 ---
-title: 'Erdbeben: Die Insel, die mit dem Beben tanzt – Erinnerungen an eine Kultur der Erdbeben'
-description: 'Warum Anglizismen sofort in Panik geraten, während Taiwanesen nur darauf achten, ob ihr Nudelgericht verschüttet wurde – von den „Erdbeben-Buben“ (Shaking Cows) im Qing-Reich bis zu den 102 Sekunden des 921-Erdbebens. Wie eine Insel Katastrophen in Alltag verwandelt.'
+title: 'Erdbeben: Erinnerungen einer Insel im Tanz mit dem Erdbeist'
+description: 'Als Insel an der Schnittstelle tektonischer Platten reicht Taiwans Geschichte von den „Dìshēngmáo“-Phänomenen während der Qing-Herrschaft bis hin zur Legende vom „Umsturz des Erdbesties“. Mit der Installation des ersten Seismographen am meteorologischen Observatorium in Taipeh im Jahr 1897 begann die wissenschaftliche Beobachtung. Das schwere Erdbeben bei Hsinchu und Taichung im Jahr 1935 forderte 3.276 Todesopfer; das 921-Jiji-Erdbeben im Jahr 1999 erschütterte das Land 102 Sekunden lang und nahm 2.415 Menschenleben, was nach der Katastrophe zu einer grundlegenden Reform des Katastrophenschutzes und der Bauvorschriften führte. Von den „Duck, Cover and Hold“-Übungen in Grundschulen bis hin zu den landesweiten staatlichen Warnmeldungen auf Mobiltelefonen: Die Gelassenheit der Taiwaner entspringt nicht der Furchtlosigkeit, sondern einer existenziellen Vorbereitung auf das Zusammenleben mit dem Beben.'
 date: 2026-04-17
 category: 'Society'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Kultur',
     'Alltag',
     'Geschichte',
-    'Katastrophengedächtnis',
-    'Erdbeben-Mythos',
+    'Katastrophenerinnerung',
+    'Legende der Erdbestie',
   ]
 subcategory: '社會韌性'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/地震.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:eb48495c8ad7ee41'
 sourceBodyHash: 'sha256:58b5b912b5042f24'
-translatedAt: '2026-11-04T17:29:22.783431+00:00'
+translatedAt: '2026-12-16T05:44:02.821619+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Taiwan liegt an der Berührungstelle von Platten, und Erdbeben sind das Schicksal dieser Insel. Der Artikel beginnt mit dem einheimischen Mythos vom „drehenden Rind“ (Shaking Cow), schließt die merkwürdigen Phänomene der Qing-Zeit („Haar vom Boden“) und endet beim 921-Erdbeben als institutionelle Wende. Er erkundet, wie Taiwanesen Angst in Gelassenheit verwandelten und dabei eine weltweit führende Resilienz aufbauten.

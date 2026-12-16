@@ -1,18 +1,18 @@
 ---
-title: 'LINE: Die digitale Infrastruktur Taiwans, geboren aus der Katastrophe'
-description: 'LINE verfügt in Taiwan mit einer Durchdringungsrate von über 93 %, entwickelte sich vom Ersatz für MSN zu einem Lebensportal für Zahlungen, Finanzen, Verwaltung und Senior-Grafiken und ist langlebig zur digitalen Infrastruktur Taiwans geworden.'
+title: 'LINE: Taiwans „digitale Infrastruktur“, geboren aus Erdbebenkatastrophen'
+description: 'Die durch Erdbeben entstandene Messaging-App LINE wurde aufgrund des Kommunikationsbedarfs nach dem Großen Ostjapanischen Erdbeben 2011 entwickelt. Im selben Jahr kam sie nach Taiwan und etablierte sich als Marktführer, als MSN den Dienst einstellte und WhatsApp auf ein kostenpflichtiges Modell umstellte, indem sie auf eine kostenlose und lokalisierte Strategie setzte. Heute liegt die Durchdringungsrate in der Altersgruppe von 15 bis 65 Jahren in Taiwan bei 93 %. Von „Guten-Morgen-Bildern“ für Senioren über Behörden-Chatgruppen bis hin zu LINE Pay und LINE Bank ist sie zum Tor zum täglichen Leben geworden; zudem kurbelte der Original-Sticker-Markt im Jahr 2014 die Sticker-Ökonomie an. Da kommerzielle Software jedoch die Rolle einer Infrastruktur übernimmt, sind Desinformation, Kontenübernahmen und Plattformmonopole zu gesellschaftlichen Herausforderungen geworden, die Fragen der Sicherheit und des Gemeinwohls aufwerfen.'
 date: 2026-04-30
 category: 'Lifestyle'
 tags:
   [
-    'Kommunikationssoftware',
-    'digitales Leben',
+    'Messaging-Apps',
+    'Digitales Leben',
     'LINE Pay',
     'LINE Bank',
-    'taiwanesische Kultur',
+    'Taiwanische Kultur',
     'Monopol',
     'Informationssicherheit',
-    'digitales Erbe',
+    'Digitales Erbe',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/LINE.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:e36f0dcb06bdb5d7'
 sourceBodyHash: 'sha256:45c225df72a18f73'
-translatedAt: '2026-09-11T12:47:23+08:00'
+translatedAt: '2026-12-16T05:21:43.509047+00:00'
 ---
 
 > **30-Sekunden-Überblick:** LINE ist eine Kommunikations-App, die 2011 nach dem Großbrand im Osten Japans (311-Erdbeben) in Japan entstand und im selben Jahr in Taiwan eingeführt wurde. Mit dem Ende von MSN-Diensten und der Umstellung von WhatsApp auf kostenpflichtige Modelle 2013, nutzte LINE die Marktlücke und setzte sich durch. Heute erreicht LINE bei 15- bis 65-Jährigen in Taiwan eine Durchdringungsrate von 93 %, von Familiengesprächen, Senior-Grafiken, Verwaltungsgruppen bis hin zu LINE Pay Mobile-Payment und LINE Bank Digital-Banking – LINE ist in Tat und Pflicht eine digitale Infrastruktur. Doch diese starke Abhängigkeit bringt auch Kontroversen mit sich: Falschinformationen, Account-Übernahmen, Werbung, digitales Erbe und Marktmonopol, was die Gesellschaft zwingt, die öffentliche Rolle dieser kommerziellen Software neu zu bewerten.

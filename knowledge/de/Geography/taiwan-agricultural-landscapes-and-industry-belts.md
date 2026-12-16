@@ -1,6 +1,6 @@
 ---
-title: 'Landnutzung und Industrieverteilung in Taiwan'
-description: 'Die landschaftliche Entwicklung der Landwirtschaft von Norden nach Süden zeigt den Wandel Taiwans vom „Taiwanischen Kornkammer“ zur „feinwertigen Landwirtschaft“'
+title: 'Taiwans Agrarlandschaft und Branchenverteilung'
+description: 'Eine bergige Agrarinsel, auf deren 36.000 Quadratkilometern sich Teeplantagen im Norden, die Kornkammern in Zentraltaiwan, tropische Obstplantagen im Süden sowie Bio-Farmen in Hualien und Taitung verteilen. Changhua, Yunlin und Chiayi liefern etwa 30 % des Reis für ganz Taiwan; nach der Fertigstellung des Jianan-Bewässerungssystems im Jahr 1930 werden rund 150.000 Hektar durch dreijährige Fruchtfolgen bewässert. Über 70 % der Wämmen (Luanwu) in Taiwan werden in Pingtung kultiviert, während die Produktion von Shika-Früchten in Taitung etwa 90 % des Landes ausmacht. Angesichts einer alternden Landwirtschaft, dem Verlust von Agrarflächen und extremen Wetterbedingungen wandelt sich Taiwan von der reinen Ertragsmaximierung hin zu Markenbildung, Technologie und Qualität, um ein neues Gleichgewicht für die Ernährungssicherheit auf begrenztem Raum zu finden.'
 date: 2026-03-18
 category: 'Geography'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Landschaft',
     'Industrie',
     'Ernährungssicherheit',
-    'Geographie',
+    'Geografie',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣農業地景與產業分布.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:88ba75169cfa45ae'
 sourceBodyHash: 'sha256:9f28d4872bf9c477'
-translatedAt: '2026-09-21T00:58:38+08:00'
+translatedAt: '2026-12-16T05:38:09.557646+00:00'
 ---
 
 # Landnutzung und Industrieverteilung in Taiwan

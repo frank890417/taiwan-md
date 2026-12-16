@@ -1,14 +1,14 @@
 ---
-title: 'Wistron – Pionier des Wandels in der globalen Auftragsfertigung'
-description: 'Aus Acer ausgegliedert zum Fertigungsgiganten, Jahresumsatz über eine Billion; laut aktuellem Bericht 2025 weltweit zweitgrößter EMS-Dienstleister, wichtiger Fertigungspartner hinter iPhone und Dell-Computern'
+title: 'Wistron - Vorreiter des Wandels in der globalen Auftragsfertigung'
+description: 'Ein aus Acer ausgegliedertes Gigant der Auftragsfertigung. Das Unternehmen wurde 2001 von Lin Xian-ming aus der Fertigungsabteilung von Acer herausgeführt. Im Jahr 2024 erreichte der Umsatz erstmals die Marke von NT$1,0049 Billionen, während der Nettogewinn mit NT$17,4 Milliarden ein Zehnjahreshoch markierte. Das Unternehmen beschäftigt weltweit etwa 85.000 Mitarbeiter. Laut Berichten aus dem Jahr 2025 ist Wistron der zweitgrößte EMS-Anbieter weltweit nach Foxconn. Die Produktionsstandorte erstrecken sich über sieben Länder, darunter Taiwan, China Festland und Indien; seit 2017 erfolgt die iPhone-Montage in Chennai. Die globale Präsenz dient als Schutzwall bei der Umstrukturierung der Lieferketten, doch die starke Kundenkonzentration – Dell und Apple machen zusammen etwa 55 % des Umsatzes aus – bleibt eine Herausforderung.'
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
     'Wirtschaft',
     'Unternehmen',
-    'Elektronik-Auftragsfertigung',
-    'Fertigungsindustrie',
+    'Elektronikfertigung',
+    'Verarbeitendes Gewerbe',
     'ODM',
   ]
 subcategory: '企業列傳'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：緯創資通.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:a7fa219e195d7594'
 sourceBodyHash: 'sha256:ea0e1cf2dc2589bd'
-translatedAt: '2026-11-18T17:10:02.316146+00:00'
+translatedAt: '2026-12-16T05:31:37.879099+00:00'
 ---
 
 > **30-Sekunden-Überblick**

@@ -1,14 +1,14 @@
 ---
-title: 'Stadtcharakteristika und regionale Kultur'
-description: 'Wie die verschiedenen Städte Taiwans, von der internationalen Metropole Taipei bis zur historischen Stadt Tainan, eine einzigartige lokale Identität formen.'
+title: 'Städtische Merkmale und regionale Kultur'
+description: 'Eine kulturelle Landkarte der Städte: Nach der Umstrukturierung der fünf Metropolen im Jahr 2010 und der Aufwertung Taoyuan zur Sonderverwaltungsstadt im Jahr 2014 bildeten sich sechs Metropolregionen, in denen etwa 70 % der Bevölkerung konzentriert sind. Taipeh ist das politische, wirtschaftliche und kulturelle Zentrum, während Hsinchu durch die Gründung des Science Parks im Jahr 1980 zu einem bedeutenden Halbleiterstandort wurde. Tainan war seit dem Bau der Festung Zeelandan im Jahr 1624 über zweihundert Jahre lang das politische Zentrum Taiwans; Kaohsiung hingegen hat sich von einer schwerindustriellen Hafenstadt hin zu einem Zentrum für Kreativwirtschaft und Tourismus gewandelt. In der Region Hualien und Taitung leben insgesamt etwa 520.000 Menschen, die jedoch eine prächtige Berg- und Meereslandschaft sowie vielfältige indigene Kulturen bewahren. Die städtische Arbeitsteilung prägt unterschiedliche Lebensrhythmen und hinterlässt gleichzeitig Herausforderungen wie die Konzentration von Ressourcen, die Abwanderung junger Menschen und die Frage, wie lokale Besonderheiten erhalten werden können.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
     'Stadt',
-    'regionale Kultur',
-    'lokale Besonderheiten',
-    'städtische Entwicklung',
+    'Regionale Kultur',
+    'Lokale Besonderheiten',
+    'Stadtentwicklung',
     'Kulturgeographie',
   ]
 subcategory: '城市與人文地理'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/城市特色與區域文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:7dadbaf276fb07ab'
 sourceBodyHash: 'sha256:755b0e65ac133cb0'
-translatedAt: '2026-11-18T13:38:01.620172+00:00'
+translatedAt: '2026-12-16T05:15:14.008152+00:00'
 ---
 
 # Stadtcharakteristika und regionale Kultur

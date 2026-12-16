@@ -1,9 +1,9 @@
 ---
-title: 'Klima Taiwans'
-description: 'Die jährliche Niederschlagsmenge beträgt das 2,5-Fache des globalen Durchschnitts, und dennoch zählt Taiwan zu den 20 am stärksten von Wasserknappheit betroffenen Ländern – das Klima Taiwans ist nicht das, was man denkt'
+title: 'Das Klima Taiwans'
+description: 'Eine wasserarme Insel mit hohen Niederschlagsmengen: Die durchschnittliche jährliche Niederschlagsmenge in Taiwan beträgt 2.500 mm, was dem 2,5-fachen des weltweiten Durchschnitts entspricht. Dennoch konzentrieren sich 80 % der Niederschläge auf die Monate Mai bis Oktober. Aufgrund der steilen Topografie und der schnellen Abflussgeschwindigkeiten gehört das Land weiterhin zu den 20 wasserärmsten Ländern der Welt. Der Meiyu-Regen macht 15 % bis 20 % des jährlichen Niederschlags aus, während Taifunregen 30 % bis 40 % beisteuern – sie dienen sowohl als Mechanismus zur Auffüllung der Stauseen als auch als Quelle für Naturkatastrophen. Während des Morakot-Taifuns im Jahr 2009 wurden in Alishan innerhalb von 24 Stunden 1.403 mm Regen gemessen, und die Jahrhundertdürre im Jahr 2021 ließ die Kapazität des Zengwen-Stausees auf unter 5 % sinken. Der ständige Wechsel zwischen starken Regenfällen und Dürren zwingt Taiwan dazu, die Wasserverteilung neu zu überdenken.'
 date: 2026-03-31
 category: 'Geography'
-tags: ['Geografie', 'Klima', 'Taifun', 'Monsun', 'Klimawandel']
+tags: ['Geografie', 'Klima', 'Taifun', 'Meiyu-Regen', 'Klimawandel']
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md'
 featured: true
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/氣候.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:0275e27f1a1e4e68'
 sourceBodyHash: 'sha256:c3a7643c439033af'
-translatedAt: '2026-11-18T13:55:23.718596+00:00'
+translatedAt: '2026-12-16T05:27:29.974220+00:00'
 ---
 
 # Klima Taiwans

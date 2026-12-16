@@ -1,18 +1,18 @@
 ---
-title: 'Republik China (Taiwan) Ästhetik: Von Stadtoberflächen bis Straßenschildern – Wie eine Insel das Alltägliche zum visuellen Puzzle macht'
-description: 'Von Straßenbildern, Architektur, Stadflaggen und Schildern bis hin zu staatlichem Design – im Tageslicht, wie die Ästhetik der Republik China (Taiwan) entsteht und warum „hässlich“ allein nicht ausreicht, um die Insel zu beschreiben.'
+title: 'Ästhetik der Republik China: Von Stadtflaggen bis zu Straßenschildern – Wie eine Insel das Leben zu einem visuellen Puzzle macht'
+description: 'Das Internet-Satire-Label „Ästhetik der Republik China“ ist keine offizielle staatliche Klassifizierung, sondern ein Betrachtungsrahmen aus hochgesättigten Werbeschildern, Fenstergittern, Dachaufbauten, dichten Stromkabeln und Stadtflaggen. Dahinter stehen der Wohnungsbedarf der Nachkriegszeit, kommerzieller Wettbewerb, lokale Selbstverwaltung und das System öffentlicher Ausschreibungen; es lässt sich nicht allein mit „hässlich“ zusammenfassen. Nach dem Abriss der Zhongxiao-Brückenrampe im Jahr 2016 renovierte Beimen die Werbeschilder durch Bürgerbeteiligung; 2024 wurden im Guohua-Youai-Viertel in Tainan 41 Schilder erneuert, während Campus-Designprojekte seit 2019 vorangetrieben werden. Der Streitpunkt der Straßenbilder ist die Frage, wer über das Aussehen einer Stadt entscheidet und ob Regeln es den lokalen Gemeinschaften ermöglichen, weiterhin ihre eigene Sprache zu sprechen.'
 date: 2026-08-20
 category: 'Geography'
 tags:
   [
     'Straßenbild',
-    'Stadtdesign',
-    'Stadflaggen',
-    'Schilder',
-    'öffentliches Design',
-    'Ästhetikpädagogik',
-    'Norduniversität Sondergebiet',
-    'Republik China (Taiwan) Ästhetik',
+    'Stadtplanung',
+    'Stadtflaggen',
+    'Werbeschilder',
+    'Öffentliches Design',
+    'Ästhetische Bildung',
+    'Beidat-Sondergebiet',
+    'Ästhetik der Republik China',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/中華民國美學.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:d44f393287c030ea'
 sourceBodyHash: 'sha256:764a5128969f3793'
-translatedAt: '2026-11-04T23:53:12.672614+00:00'
+translatedAt: '2026-12-16T05:13:15.624987+00:00'
 ---
 
 Am 15. Oktober 2024 veröffentlichte das Ministerium für Wirtschaft die Ergebnisse der Schilderumgestaltung im Geschäftsviertel Tainan Nationhua You’ai, wobei insgesamt 41 Geschäftsschilder erneuert wurden.[^1] 2016 wurde die Chongxia-Brücke in Taipeh abgerissen, und der Nordtor-Bereich kam endlich wieder zum Vorschein, gefolgt von einer umfassenden Sanierung der Straße und der Schilder.[^2] Am 29. Februar 2024 genehmigte die Stadtregierung von New Taipeh den detaillierten Plan für das spezielle Stadtentwicklungsgebiet der Nationaluniversität von Taiwan (NTU) – eine Überprüfung der bestehenden Pläne.[^3]

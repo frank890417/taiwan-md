@@ -1,6 +1,6 @@
 ---
-title: 'Taiwans Umweltgerechtigkeit und NIMBY-Konflikte'
-description: 'Untersuchung der ungleichen Verteilung von Umweltlasten in Taiwan, von Müllverbrennungsanlagen und Atommüll bis zu petrochemischen Industriekonflikten, Analyse von Umweltungleichheit und sozialer Gerechtigkeit'
+title: 'Umweltgerechtigkeit und NIMBY-Konflikte in Taiwan'
+description: 'Die Verteilung von Umweltrisiken verbindet die NIMBY-Konflikte (Not In My Backyard) rund um Müllverbrennungsanlagen, Atommüll und die petrochemische Industrie in Taiwan. In den 1990er Jahren löste das Konzept „Ein Verbrennungsofen pro Landkreis“ Proteste aus; 1982 errichtete Taipower unter dem Vorwand einer „Fischkonservenfabrik“ ein Lager für schwach radioaktive Abfälle auf Lanyu, woraufhin die Tao einen 40-jährigen Kampf führten, während der Atommüll noch immer auf dessen Abtransport wartet; das Kazin-Petrochemieprojekt (Sixth Naphtha Cracker) erzielt einen jährlichen Produktionswert von über NT$2 Billionen, während die Anwohner in der Nähe die Verschmutzung und Gesundheitsrisiken tragen. Das Problem liegt nicht nur darin, wo Anlagen gebaut werden, sondern wer davon profitiert, wer die Last trägt und ob marginalisierte Gruppen das Recht auf Information und Mitbestimmung bei Entscheidungsprozessen haben.'
 date: 2026-03-20
 category: 'Society'
 tags:
@@ -8,10 +8,10 @@ tags:
     'Umweltgerechtigkeit',
     'NIMBY-Effekt',
     'Umweltungleichheit',
-    'soziale Gerechtigkeit',
+    'Soziale Gerechtigkeit',
     'Müllverbrennungsanlage',
     'Atommüll',
-    'petrochemische Industrie',
+    'Petrochemische Industrie',
   ]
 subcategory: '社會運動'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣環境正義與鄰避爭議.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:fde226895a6b4ce1'
 sourceBodyHash: 'sha256:a1ad7c8705807524'
-translatedAt: '2026-09-12T04:55:06+08:00'
+translatedAt: '2026-12-16T05:17:21.691168+00:00'
 ---
 
 # Taiwans Umweltgerechtigkeit und NIMBY-Konflikte
