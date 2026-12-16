@@ -1,25 +1,25 @@
 ---
 title: 'जापानी शासन काल'
-description: '1895-1945 में जापान ने ताइवान पर 50 वर्षों तक शासन किया, जिससे व्यापक आधुनिकीकरण और संस्थागत प्रबंधन आया, साथ ही आत्मसातीकरण नीतियां लागू की गईं, जिसने ताइवानी समाज के विकास को गहराई से प्रभावित किया।'
+description: "ताइवान पर जापान के शासन का इतिहास, 1895 से 1945 तक के 50 वर्षों के दौरान, गवर्नर-जनरल कार्यालय ने 'सिक्स-थ्री कानून' (63 Law), पुलिस और बाओजिया प्रणाली के माध्यम से औपनिवेशिक नियंत्रण स्थापित किया। साथ ही, उत्तर-दक्षिण रेलवे, जियानान मुख्य नहर और सार्वजनिक प्राथमिक शिक्षा को भी बढ़ावा दिया गया; 1908 में पूरी रेलवे लाइन चालू हुई, जियानान मुख्य नहर ने 150,000 हेक्टेयर कृषि भूमि की सिंचाई की, और स्कूली बच्चों का नामांकन दर शुरुआती 5% से कम से बढ़कर 1944 तक लगभग 71% हो गया। प्रतिरोध के रूप में संसदीय याचिकाएं, सांस्कृतिक प्रबोधन और वुशे घटना जैसी सशस्त्र एंटी-जापानी गतिविधियां हुईं। 1937 के बाद, 'कोमिनका' (जापानीकरण) आंदोलन ने भाषा, नाम और धार्मिक विश्वासों को और अधिक गहराई से प्रभावित किया। आधुनिकीकरण की विरासत और औपनिवेशिक शोषण हमेशा एक साथ जुड़े रहे, जिससे जापानी भाषी पीढ़ी और युद्ध के बाद की जातीय पहचान के बीच एक जटिल तनाव भी पैदा हुआ।"
 date: 2026-03-17
 category: 'History'
-tags: ['इतिहास', 'जापानी शासन', 'आधुनिकीकरण', 'कोमिंका आंदोलन']
+tags: ['इतिहास', 'जापानी शासन', 'आधुनिकीकरण', 'कोमिनका आंदोलन']
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/government-general-building-taihoku.webp'
 imageCredit: '臺灣教育會（《臺灣寫真大觀》） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Government-General_Building_in_Taihoku.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:ab038fc6af555335'
 sourceBodyHash: 'sha256:c1f42478c12060a3'
-translatedAt: '2026-11-18T14:48:49.975391+00:00'
+translatedAt: '2026-12-16T04:14:06.425999+00:00'
 ---
 
 # जापानी शासन काल
