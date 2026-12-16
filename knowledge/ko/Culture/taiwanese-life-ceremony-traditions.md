@@ -1,21 +1,29 @@
 ---
-title: '대만의 혼상제희와 인생예속'
-description: '약혼 십이례부터 반자오(辦桌) 문화까지, 대만의 인생예속이 전통과 현대 사이에서 어떻게 균형을 찾는지 탐구한다'
+title: '대만의 경조사와 인생 관습'
+description: '경조사 봉투 속에 담긴 대만의 인정(人情)은 의례를 통해 인생의 단계를 표시합니다. 돌잔치(抓周), 타이난의 16세 성인식, 약혼의 12례, 잔치 음식 문화(辦桌)와 장례 의례 등이 그 예입니다. 관습은 민남식 전통을 중심으로 객가, 원주민, 외성인의 전통이 융합되어 있습니다. 화장 비율은 이미 90%를 넘어섰으며, 사전연명의료의향서는 1990년대부터 유행했고, 잔치 음식 문화는 1970년대 경제 성장과 함께 보편화되었습니다. 축의금 액수 뒤에는 누구나 이해하는 관계의 계산이 숨어 있습니다. 이러한 의례들은 대만의 인간관계를 이해하는 입구입니다. 형식은 간소화될 수 있어도, 사람 사이의 도리와 정은 결코 변하지 않습니다.'
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
+tags:
+  [
+    '결혼식',
+    '장례식',
+    '인생 관습',
+    '잔치 음식 문화',
+    '전통 풍습',
+    '현대적 변화',
+  ]
 subcategory: '節慶與禮俗'
-tags: ['결혼식', '장례', '인생예속', '반자오 문화', '전통 습속', '현대적 전환']
+author: 'Taiwan.md'
+difficulty: 'beginner'
 readingTime: 14
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
-translatedFrom: Culture/台灣婚喪喜慶與人生禮俗.md
-sourceCommitSha: f712b7242
-sourceContentHash: sha256:23a33f282c63dd9f
-sourceBodyHash: sha256:b2520a23c500cf3f
-translatedAt: 2026-05-17T05:34:52+08:00
-difficulty: 'beginner'
+translatedFrom: 'Culture/台灣婚喪喜慶與人生禮俗.md'
+sourceCommitSha: 'bae7bf77dc'
+sourceContentHash: 'sha256:23a33f282c63dd9f'
+sourceBodyHash: 'sha256:b2520a23c500cf3f'
+translatedAt: '2026-12-16T10:43:57.480813+00:00'
 ---
 
 # 대만의 혼상제희와 인생예속

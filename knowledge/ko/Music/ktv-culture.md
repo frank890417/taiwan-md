@@ -1,29 +1,29 @@
 ---
-title: '타이완 KTV 문화: 홀리데이·캐시박스에서 방 문화의 시대 변천까지'
-description: '타이완 KTV 문화의 발전 과정을 탐구한다. 일본에서 도입된 카라오케에서 토착화된 방 문화까지, 홀리데이와 캐시박스의 경쟁 시대, 노래 차트가 어떻게 대중문화 지표가 되었는지, 그리고 팬데믹 이후 산업 전환의 도전'
+title: '대만의 KTV 문화: 홀리데이(Holiday)와 첸구이(Cashbox)를 통해 본 룸 소셜라이징 시대의 변천사'
+description: "대만 특유의 룸 소셜라이징 문화인 카라오케는 1980년대 일본에서 도입되었습니다. 첸구이는 1989년 린선베이루에서 시작되었고, 홀리데이는 1993년 체인형 룸과 시간제 요금 모델을 확립했습니다. 1990년대 말 대만 전역의 KTV 룸은 20만 개를 넘어섰으며 연간 매출액은 NT$500억을 상회했습니다. 당시 노래방 차트의 공신력은 음반 판매 순위를 넘어설 정도여서 레코드사의 제작 전략에도 영향을 미쳤습니다. 2019년 양대 강자가 합병을 발표했으나, 2020년 COVID-19 팬데믹으로 산업이 큰 타격을 입으면서 업체들은 복합 문화 공간 및 디지털화로 방향을 전환했습니다. 대만에서 KTV는 일종의 '사회적 완충제' 역할을 하며, 노래를 빌려 소통하고자 하는 욕구는 스트리밍 플랫폼에 의해 대체되지 않을 것입니다."
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'Music'
-subcategory: '音樂產業'
 tags:
   [
     'KTV 문화',
     '카라오케',
     '홀리데이',
-    '캐시박스',
-    '방 문화',
+    '첸구이',
+    '룸 문화',
     '대중음악',
-    '소셜 문화',
+    '사교 문화',
   ]
-readingTime: 12
+subcategory: '音樂產業'
+author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
+readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: 'db263367'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:ca4313d4abe8702e'
 sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-06-07T02:26:08+08:00'
+translatedAt: '2026-12-16T10:49:58.294251+00:00'
 ---
 
 # 타이완 KTV 문화: 홀리데이·캐시박스에서 방 문화의 시대 변천까지

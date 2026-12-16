@@ -1,6 +1,6 @@
 ---
-title: '동물원과 전시 동물의 윤리'
-description: '철창 속 코끼리부터 Xpark의 해파리 벽까지—타이완은 인간과 전시 동물의 관계를 재정의하고 있다'
+title: '동물원과 전시 동물 윤리'
+description: "대만의 전시 동물 이슈는 지난 100년 사이 가장 큰 사상적 혁명을 겪고 있습니다. 1914년 위안산 동물원의 철창 전시부터 2019년 신주 동물원의 '우리 없는' 개조, 그리고 2020년 Xpark 개장으로 촉발된 복지 논란까지 이어지고 있습니다. 대만 전역에 단 두 곳뿐인 고래·돌고래 전시 업체는 2026년에 허가가 만료될 예정입니다. 푸젠(遠雄)은 돌고래 보호 기지로 전환하고 있는 반면, 예류는 2024년 새끼 돌고래를 번식시켜 단 NT$10,000의 벌금형에 그쳤습니다. 2016년 《동물 전시 관리법》이 제정된 이후 지금까지 대만 전역의 동물 복지 검사관은 20명도 채 되지 않으며, 법적으로 동물은 여전히 '물건'으로 취급됩니다. 우리에서 공존으로 나아가는 과정은 대만이 전시되는 생명들을 어떻게 대우할 것인가에 대한 시험대입니다."
 date: 2026-03-18
 category: 'Society'
 tags:
@@ -22,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/動物園與展演動物倫理.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b076489bbe1ed9ab'
 sourceBodyHash: 'sha256:22cb1d3079c57386'
-translatedAt: '2026-12-13T09:10:06+08:00'
+translatedAt: '2026-12-16T10:56:22.140366+00:00'
 ---
 
 # 동물원과 전시 동물의 윤리

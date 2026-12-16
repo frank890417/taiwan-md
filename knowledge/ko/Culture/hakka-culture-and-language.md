@@ -1,22 +1,22 @@
 ---
-title: '하카 문화와 언어'
-description: '1988년 한 무리의 사람들이 쑨원의 사진에 마스크를 씌워 행진했다. 모국어로 말할 권리를 되찾기 위해서였다. 그들은 이겼지만, 언어는 여전히 사라지고 있다'
+title: '객가 문화와 언어'
+description: "300년간 이어온 생존 실험. 1988년 약 만 명의 객가인이 마스크를 쓴 쑨원의 사진을 들고 거리로 나와 '모국어를 돌려달라'고 외쳤고, 5년 후 방송법 내 방언 제한 조항이 삭제되었으며, 30년이 지난 지금 객어는 국가 언어가 되었다. 2021년 조사에 따르면 스스로를 객가인이라 여기는 466.9만 명 중 객어를 구사할 수 있는 사람은 38.3%에 불과하지만, 13~18세 청소년의 청해력은 20년 만에 처음으로 반등했다. 육퇴(六堆)의 임시 민주주의와 '경갱(硬頸) 정신'이 욕설에서 정치적 훈장으로 변모한 과정, 그리고 린성샹(林生祥)이 객어를 금곡장 록 음악으로 승화시킨 이야기까지. 마지막으로 아무도 감히 답하지 못할 질문을 던진다. 언어가 없는 객가 문화는 과연 객가 문화라고 할 수 있는가?"
 date: 2026-03-24
-tags: ['하카', '언어', '문화', '경목 정신', '육대', '모국어 되찾기 운동']
-subcategory: '族群文化'
 category: 'Culture'
+tags: ['객가', '언어', '문화', '경갱 정신', '육퇴', '모국어 회복 운동']
+subcategory: '族群文化'
 author: 'Taiwan.md'
 featured: false
-readingTime: 14
 lastVerified: 2026-04-05
+lastHumanReview: false
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/客家文化與語言.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b03d6ffbe269bd62'
 sourceBodyHash: 'sha256:b5324c6cea623600'
-translatedAt: '2026-07-06'
-lastHumanReview: false
+translatedAt: '2026-12-16T10:53:02.972734+00:00'
 ---
 
 # 하카 문화와 언어

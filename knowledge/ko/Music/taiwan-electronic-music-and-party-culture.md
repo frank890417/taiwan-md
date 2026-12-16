@@ -1,16 +1,16 @@
 ---
-title: '타이완의 전자음악과 파티 문화: 지하 레이브에서 국제 무대로'
-description: '1990년대 레이브 파티 문화부터 울트라(Ultra) 페스티벌에 이르기까지, 타이완 전자음악이 지하에서 주류로 발전하며 세계적인 DJ와 독립 전자 레이블을 배출한 과정'
+title: '대만의 일렉트로닉 음악과 파티 문화: 언더그라운드 레이브에서 국제 무대까지'
+description: "대만 일렉트로닉 음악 씬의 역사는 30년 동안 언더그라운드에서 국제 무대로 나아간 과정이다. 1995년 이중 소홍도(二重疏洪道)에서 첫 야외 레이브가 열렸고, 1998년에는 랜드마크 클럽인 TeXound이 부상했으나 2003년부터 시작된 경찰의 집중 단속으로 인해 폐업하며 언더그라운드와 상업용 클럽이 분리되기 시작했다. 2017년 Looptopia는 대만 최초의 로컬 멀티 데이·멀티 스테이지 전자음악 페스티벌로 등장하여 첫 회에 3만 2천 명의 인파를 불러모았다. Sonia Calico, RayRay 등의 DJ들이 해외 공연과 대회에서 활약하고 있으며, Meuko! Meuko!는 실험적인 일렉트로닉 음악으로 국제적인 주목을 받고 있다. 이와 함께 '대만식 일렉트로닉'이라는 현지만의 고유한 언어도 계속해서 성장하고 있다."
 date: 2026-03-19
 category: 'Music'
 tags:
   [
-    '전자음악',
-    '레이브',
-    '파티문화',
+    '일렉트로닉 음악',
+    'Rave',
+    '파티 문화',
     'DJ',
-    '전자음악페스티벌',
-    '언더그라운드음악',
+    '전자음악 페스티벌',
+    '언더그라운드 음악',
   ]
 subcategory: '電子與實驗'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣電子音樂與派對文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f8d93a4a9320d691'
 sourceBodyHash: 'sha256:2195da25b78144be'
-translatedAt: '2026-11-17T23:07:47.329317+00:00'
+translatedAt: '2026-12-16T10:31:13.964485+00:00'
 ---
 
 # 타이완의 전자음악과 파티 문화: 지하 레이브에서 국제 무대로

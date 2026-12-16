@@ -1,9 +1,9 @@
 ---
-title: '타이완 YouBike 문화와 도시 마이크로모빌리티 혁명'
-description: '「마지막 1마일」에서 일상 인프라까지, YouBike는 어떻게 소액 요금, 밀집 스테이션, 실시간 배차를 통해 타이완 도시의 이동 습관과 시간 감각을 바꾸었는가.'
+title: '대만 YouBike 문화와 도시 마이크로 모빌리티 혁명'
+description: "대만의 도시 공공 자전거 시스템은 MRT의 첫 번째와 마지막 일마일(first/last mile)을 잇는 보조적 역할에서 시작해, 이제는 일상적인 출퇴근의 기본 옵션으로 성장했습니다. 2023년 타이베이 연간 대여 횟수는 4,600만 회에 달했으며, 2024년 3월에는 일일 대여 횟수 20.7만 회라는 신기록을 세웠습니다. NT$5부터 시작된 대여료 인상으로 평일 대여량은 14%, 주말은 43% 감소했으며, 회전율 또한 10.4회에서 8.0회로 떨어졌습니다. 이후 30분 무료 이용을 재개하자 일일 이용객 수는 다시 19만 명에 육박하거나 이를 돌파했습니다. 자전거 가용률은 약 90%에 달하지만, 출퇴근자들은 정작 자전거를 빌리지 못하는 경우가 많으며 평균 수치로는 피크 시간대 10분의 공백을 메울 수 없습니다. 자전거가 기초 인프라가 된 지금, 도시가 재분배해야 할 것은 바로 사람들이 필요로 하는 그 '1분'입니다."
 date: 2026-04-14
 category: 'Lifestyle'
-tags: ['YouBike', '도시교통', '녹색교통', '마이크로모빌리티']
+tags: ['YouBike', '도시 교통', '친환경 운송', '마이크로 모빌리티']
 subcategory: '交通與移動'
 author: 'Wilson Chen'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Lifestyle/台灣YouBike文化與城市微交通革命.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:71377fcdfb99db3b'
 sourceBodyHash: 'sha256:b4c2bbb618fa4629'
-translatedAt: '2026-11-04T18:10:45.186407+00:00'
+translatedAt: '2026-12-16T10:40:22.803062+00:00'
 ---
 
 > **30초 개요:**

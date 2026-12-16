@@ -1,9 +1,9 @@
 ---
-title: '타이완의 판구조 운동과 지진 활동'
-description: '오아시아판과 필리핀해판 경계에 위치한 타이완의 지질적 특성과 잦은 지진 활동의 원인을 탐구한다.'
+title: '대만의 판 운동과 지진 활동'
+description: '두 거대 판의 압박을 받는 대만은 유라시아 판과 필리핀해 판의 경계에 위치하며, 매년 7~8cm씩 밀려 올라와 약 500만 년 전에서야 해수면 위로 솟아올랐습니다. 섬 전체에는 36개의 활성 단층이 존재하며, 서부 지진대는 진원이 얕고 인구의 약 80%가 거주하고 있는 반면, 동부 지진대는 빈도가 높고 깊이가 300km에 달합니다. 1999년 규모 7.3의 921 대지진으로 2,415명이 사망했으며, 처룽푸 단층의 수직 변위가 최대 8m에 달해 내진 설계 법규 개정을 이끌어냈습니다. 2024년 4월 3일 화롄 지진은 921 대지진 이후 가장 큰 규모였으며, 타이베이와 신베이 지역에 조기 경보가 전달되지 못했습니다. 세계적으로 지진 밀도가 매우 높은 대만은 정밀한 모니터링과 조기 경보 시스템을 통해 지진과 공존하는 법을 배우고 있습니다.'
 date: 2026-03-18
 category: 'Geography'
-tags: ['지질', '판구조운동', '지진', '활동단층', '자연재해']
+tags: ['지질', '판 운동', '지진', '활성 단층', '자연 재해']
 subcategory: '地形與地質'
 author: 'Taiwan.md'
 featured: true
@@ -13,10 +13,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣板塊運動與地震活動.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:e5a1373630fd1073'
 sourceBodyHash: 'sha256:6ce2095cf81ca454'
-translatedAt: '2026-09-19T11:59:03+08:00'
+translatedAt: '2026-12-16T10:26:06.201151+00:00'
 ---
 
 # 타이완의 판구조 운동과 지진 활동
