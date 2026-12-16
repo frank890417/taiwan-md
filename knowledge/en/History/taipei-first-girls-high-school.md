@@ -1,10 +1,10 @@
 ---
-title: "No. 1 Girls' High School: How a Women's Campus Preserves Academic, Bodily, and Public Memory"
-description: "From colonial screening in 1904 to the anti-aircraft green uniforms of 1952, No. 1 Girls' High School is not only the cradle of women's leadership in Taiwan but also a miniature museum of spatial politics."
+title: "Taipei First Girls' High School: How a Girls' School Preserves Academic, Bodily, and Public Memory"
+description: "A century-old girls' school in Taipei. Its predecessor was the Third Attached Higher Girls' School of the National Language School, established in 1904, which originally provided secondary education for Japanese and Taiwanese women; even after the integration of Japanese and Taiwanese students, the proportion of Taiwanese students remained extremely low. The Guangfu Building was completed in 1933. In 1952, Principal Chiang Hsueh-chu—recognizing that the school's proximity to the Presidential Office made it a primary target for air raids—proposed replacing white blouses and black skirts with dark green uniforms so students could camouflage themselves in bushes. From colonial selection and Cold War science education to students using poetry to satirize barricades, what is preserved under this prestigious halo is the tug-of-war between female bodies, power, and public memory."
 category: 'History'
 date: 2026-08-26
 tags:
-  ['Education', 'Architecture', "Women's History", 'Taipei', 'Heritage Sites']
+  ['Education', 'Architecture', "Women's History", 'Taipei', 'Historic Sites']
 subcategory: '社會與日常史'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -18,10 +18,10 @@ rationale:
   where_it_hedges: '對於「第一」的頭銜，嚴格區分日治時期的制度定位與戰後名校聲望的形成過程。'
   whos_pushing_back: '挑戰將女子教育簡化為單純「啟蒙」或「壓迫」的二元論，呈現學生在秩序縫隙中發展出的自主性。'
 translatedFrom: 'History/北一女.md'
-sourceCommitSha: '773dc2597'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:de11aad3f14ac9df'
 sourceBodyHash: 'sha256:64f1c0f569ea5a00'
-translatedAt: '2026-09-11T02:13:56+08:00'
+translatedAt: '2026-12-16T03:19:49.678486+00:00'
 ---
 
 > **30-Second Overview:** The history of No. 1 Girls' High School (Taipei Municipal First Girls' High School) is more than a list of prestigious schools; it is a microcosm of modern Taiwan's history. From its origins in 1904 as a filter for Japanese elites to the completion of the Guangfu Building in 1933; from the "green uniforms" born of Cold War air defense needs in 1952 to today's "barrier campus" next to the Presidential Office. This campus preserves how women's bodies were disciplined, how Cold War science education unfolded, and how students developed a unique worldview on the periphery of the center of power. [^1] [^2]

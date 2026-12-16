@@ -1,6 +1,6 @@
 ---
-title: 'The Breakfast Shop Auntie and the Community Intelligence Network'
-description: 'I thought the aunties at breakfast shops only called people handsome, but this article writes about how they became the intelligence center of the entire community.'
+title: 'Breakfast Shop Aunties and Community Information Networks'
+description: 'A community information hub: breakfast shop aunties use three minutes of high-frequency, low-pressure daily interaction and long-term memory to remember tastes. By reading changes in life through orders and expressions, they filter and pass on news about construction, exams, or layoffs to those who need it. Since the first Western-style breakfast shop, Meileimei, opened in 1981, eating breakfast out has gradually become a daily routine; as of July 2023, there are 18,919 registered breakfast shops across Taiwan, more than convenience stores. They embody the theory of "weak ties"; as food delivery and chain expansion grow, being remembered by an auntie represents a foundation of human connection that algorithms struggle to replace but is gradually being lost.'
 date: 2026-03-18
 category: 'Society'
 tags:
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/早餐店阿姨與社區情報網.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:832d6badc8369590'
 sourceBodyHash: 'sha256:1206ed6df571738a'
-translatedAt: '2026-10-02T00:52:48+08:00'
+translatedAt: '2026-12-16T03:27:19.309272+00:00'
 ---
 
 # The Breakfast Shop Auntie and the Community Intelligence Network

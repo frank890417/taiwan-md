@@ -1,14 +1,14 @@
 ---
-title: 'Morakot Typhoon: The Houses Were Built, But When Will Home Return?'
-description: 'The 2009 typhoon did more than destroy villages; it forced Taiwan to rethink the relationships between safety, resettlement, land, and Indigenous participation.'
+title: 'Typhoon Morakot: The Houses Are Built, But When Can We Go Home?'
+description: 'A devastating typhoon that struck Taiwan. On August 8, 2009, Typhoon Morakot brought extreme rainfall, triggering floods, debris flows, and landslides in the southern and eastern mountainous regions, resulting in 407 fatalities in Xiaolin Village. Post-disaster reconstruction was driven by special legislation; as of April 2021, there were 43 permanent housing sites serving 3,583 households. Among Indigenous peoples, 2,379 households relocated for permanent housing, meaning 85% were displaced from both their disaster area and their ancestral homelands. The completion of houses did not automatically restore livelihoods, culture, or tribal connections, leaving behind a core question: who defines safety, and who decides what home is?'
 date: 2026-08-16
 category: 'History'
 subcategory: '社會與日常史'
 tags:
   [
-    'Morakot Typhoon',
-    'Eight-Eight Flood',
-    'Post-Disaster Reconstruction',
+    'Typhoon Morakot',
+    '88 Flood',
+    'Post-disaster Reconstruction',
     'Indigenous Peoples',
     'Xiaolin Village',
   ]
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/莫拉克風災.md'
-sourceCommitSha: '67688b3a5'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:a825535e058db34c'
 sourceBodyHash: 'sha256:6d1c9d9b4f9dd53e'
-translatedAt: '2026-09-11T13:58:23+08:00'
+translatedAt: '2026-12-16T03:24:00.920024+00:00'
 ---
 
 On August 8, 2009, Typhoon Morakot brought extreme rainfall, triggering a cascade of floods, debris flows, and landslides in the southern and eastern mountainous regions. The village of Xiaolin was buried by earth and rockslides from Mount Xian-du; official reconstruction bulletins preserved in the Executive Yuan’s Reconstruction Database recorded, based on household registration statistics, that 407 people perished in Xiaolin. [^1]

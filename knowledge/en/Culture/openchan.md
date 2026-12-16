@@ -1,12 +1,12 @@
 ---
-title: 'OPEN Junior: The Cosmic Dog That Turned Convenience Stores into a Character Stage'
-description: 'Debuting in 2005, OPEN Junior evolved from 7-ELEVEN premiums and popcorn packaging into themed stores, road races, parades, and brand licensing. This article investigates official settings and public events to separate fact from fan observation regarding character changes.'
+title: 'OPENPLANO: The Cosmic Dog That Turned Convenience Stores into a Character Stage'
+description: '7-ELEVEN Taiwan''s cosmic dog, OPENPLANO, began in 2005 through promotional posters, stamp collection gifts, and popcorn packaging. It gradually expanded into themed stores, road races, hot air balloon parades, mobile games, and the movie "OPEN! OPEN!". Through the OPEN!CARES initiative between 2010 and 2019, it visited over 100 hospitals and showed care to more than 7,000 children in medical care. Since 2023, its primary companion has shifted from Tao Tao to the bunny Bobo, sparking fan debates regarding character relationships and art styles. This twenty-year transmedia expansion serves as a true test of how to evolve without losing core brand identity.'
 category: 'Culture'
 subcategory: '品牌與角色'
 tags:
   [
-    'OPEN Junior',
-    'OPEN-jiang',
+    'OPENPLANO',
+    'OPENPLANO mascot',
     'OPEN-chan',
     '7-ELEVEN',
     'Brand IP',
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/openchan.md'
-sourceCommitSha: 'b2dd345088'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:62f6fd495af53008'
 sourceBodyHash: 'sha256:c1b9c7e5ddcd77c5'
-translatedAt: '2026-12-09T08:55:10+08:00'
+translatedAt: '2026-12-16T02:31:41.697782+00:00'
 ---
 
 > **30-Second Overview:** OPEN Junior is not merely a mascot printed on products; he is part of a long-term character system managed by President Chain Store Corporation since 2005. He is a cosmic dog from Planet OPEN who can open anything with "OPEN Magic." His companions include his sister Please, his rival LOCK, the pink puppy Xiaotao (who has a crush on him), Barcode Cat, Chikuwa, and Meat Dumpling. From early premiums and food packaging to themed stores, road races, parades, charity collaborations, and cross-brand licensing, the OPEN family has steadily expanded. As Snowbell Rabbit Bobo joined the main cast, fans began questioning: how much can a character be updated before losing the original essence that made them memorable?
