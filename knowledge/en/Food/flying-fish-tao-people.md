@@ -1,9 +1,9 @@
 ---
-title: 'Flying Fish: How One Fish Dictates the Calendar, Table, and Taboos of Lanyu'
-description: "The Tao (Yami) people's flying fish festival encompasses approximately eleven rituals and three sets of taboos: when to catch, who can eat, how to cook, and when to stop—all dictated by a single fish."
+title: 'Flying Fish: A Single Species That Defines the Calendar, Table, and Taboos of Lanyu People'
+description: 'The flying fish culture of Lanyu centers its calendar on the migration patterns of the fish following the Kuroshio Current, as observed by the Tao people. Every year from March to June, flying fish pass by the eastern coast, with approximately 11 rituals extending from the Fish Calling Festival in February to the Final Eating Festival after the Mid-Autumn Festival. There is a clear hierarchy among the three types of flying fish; for instance, dried blackfin flying fish must never be grilled over fire. Taboos govern every stage: fishing, boiling in dedicated pots, sun-drying, communal sharing, and even the cessation of eating. After the Final Eating Festival, consumption is prohibited until the Fish Calling Festival the following spring. This series of flying fish rituals has been registered as an Intangible Cultural Heritage by the Ministry of the Interior. A single species does more than just feed the island; it establishes a contract for coexistence between humans and the ocean.'
 date: 2026-08-16
 category: 'Food'
-tags: ['Tao people', 'Flying Fish Festival', 'Lanyu (Orchid Island)']
+tags: ['Tao People', 'Flying Fish Festival', 'Lanyu']
 subcategory: '族群飲食'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Food/飛魚.md'
-sourceCommitSha: '05e6a5853'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:57f52a38fd360a40'
 sourceBodyHash: 'sha256:4f0ef8c28469111c'
-translatedAt: '2026-09-11T11:13:15+08:00'
+translatedAt: '2026-12-16T04:37:24.139124+00:00'
 ---
 
 > **30-Second Overview**: Every February and March, Tao men on Lanyu don silver helmets and carry torches to sea, using rituals to summon flying fish that migrate back along the Kuroshio Current. The flying fish festival comprises about eleven rituals, ranging from the Fish-Calling Ceremony to the Final Feast after the Mid-Autumn Festival. During this period, strict taboos govern the catching, cooking, sharing, and storing of flying fish. This fish-centric system of rules has been registered as an Intangible Cultural Asset by the Ministry of the Interior.

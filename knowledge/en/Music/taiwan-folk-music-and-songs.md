@@ -1,6 +1,6 @@
 ---
-title: 'Taiwanese Folk Songs and Ballads: From Appropriation to Being Heard by the World'
-description: 'In 1996, an ancient chant by an Amis elder echoed at the Olympic opening ceremony, but it was only through litigation that Kuo Ying-nan realized the world had heard him. This absurd story mirrors the fate of Taiwanese folk music—from being silenced to redefining its own voice.'
+title: 'Taiwanese Folk Songs and Ballads: From Appropriation to Global Recognition'
+description: 'A century of Taiwanese folk music history: In 1996, an Olympic promotional video used an Amis chant that had been misappropriated from Kuo Ying-nan, who was unaware of its use until he fought to reclaim his credit through litigation in 1998. Looking further back to the golden age of Hokkien songs in the 1930s, Chun-Chun''s "Peach Blossom Blood Lament" sold 70,000 to 80,000 copies; however, these songs were later adapted into military songs during the Kominka movement, and after the lifting of martial law, many were listed as banned songs by the April Rain list—leading to the tragic deaths of Deng Yu-hsien at age 37 and Chun-Chun at age 29. The Bunun people''s "Prayer for a Bountiful Millet Harvest" rewritten with natural overtone harmonies has even redefined the origins of musicology. Folk songs are more than just music; they are stories of sounds surviving and redefining themselves amidst erasure and appropriation.'
 date: 2026-03-23
 category: 'Music'
 tags:
@@ -9,9 +9,9 @@ tags:
     'Folk Songs',
     'Ballads',
     'Indigenous Peoples',
-    'Taiwanese',
+    'Hokkien',
     'Kuo Ying-nan',
-    'Chun-chun',
+    'Chun-Chun',
     'Bunun',
   ]
 subcategory: '傳統音樂'
@@ -23,30 +23,30 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣民謠與歌謠.md'
-sourceCommitSha: 'b93c68757e'
-sourceContentHash: 'sha256:11a00f9eaecab146'
-sourceBodyHash: 'sha256:d2d458106329d932'
-translatedAt: '2026-11-23T08:46:36+08:00'
+sourceCommitSha: '370957d358'
+sourceContentHash: 'sha256:b1b6b85c52b70c6c'
+sourceBodyHash: 'sha256:3062923b7a61819d'
+translatedAt: '2026-12-16T04:46:38.694020+00:00'
 ---
 
-> **30-Second Overview:** During the 1996 Atlanta Olympics opening ceremony, the world heard an ancient chant by an Amis elder from Taiwan, but it was not until 1998, through a lawsuit, that Kuo Ying-nan realized his voice had been heard by 65 million people. This absurd story of "being appropriated and then heard by the world" is a microcosm of the century-long fate of Taiwanese folk music—from the 1930s, when Chun-chun created a sales miracle of 80,000 copies, to being adapted into military songs, and finally reclaiming its own voice in the 1990s.
+> **30-second Overview:** In the soundtrack for a 1996 Atlanta Olympics promotional video, the world heard the ancient chanting of an Amis elder from Taiwan. However, it was not until 1998, through litigation, that Kuo Ying-nan himself realized his voice had been heard by the entire world. This absurd story of "being misappropriated and then being heard by the world" is a microcosm of the century-long fate of Taiwanese folk music—from the pure creativity of the 1930s that achieved a sales miracle of 80,000 copies, to being adapted into military songs, to finally reclaiming its own voice in the 1990s.
 
-On the evening of July 19, 1996, as Enigma's "Return to Innocence" played during the Atlanta Olympics opening ceremony, 65 million viewers worldwide heard an ancient chant by Kuo Ying-nan, an Amis elder from the Malan tribe in Taitung. However, it was not until two years later, through an international copyright lawsuit, that Kuo himself discovered his voice had resonated across the globe.
+On the evening of July 19, 1996, when the soundtrack for an Atlanta Olympics promotional video selected Enigma's "Return to Innocence," the world heard the ancient chanting of Kuo Ying-nan, an Amis elder from the Malan tribe in Taitung. However, it was not until two years later, through international copyright litigation, that Kuo Ying-nan himself learned his voice had already resonated across the globe.
 
-This absurd story of "being appropriated and then heard by the world" serves as a perfect metaphor for the fate of Taiwanese folk music over the past century—silenced several times under the pressure of colonial policies, yet always finding a way to ring out again in unexpected places, ultimately allowing the world to hear Taiwan's oldest and most resilient voices.
+This absurd story of "being misappropriated and then being heard by the world" serves as a perfect metaphor for the fate of Taiwanese folk music over the past century—silenced several times under the pressure of colonial policies, yet always finding a way to ring out again in unexpected places, ultimately allowing the world to hear Taiwan's oldest and most resilient voices.
 
-## The Kuo Ying-nan Case: An International Legal Victory for Taiwan's Indigenous Music
+## The Kuo Ying-nan Case: An International Legal Victory for Taiwan Indigenous Music
 
-In 1988, Taiwan sent the "Republic of China Mountainous Traditional Music and Dance Tour to Europe" to the Maison des Cultures du Monde in Paris. There, the 67-year-old Amis elder Kuo Ying-nan performed the traditional _huan-lo yin-jiu ge_ (Old Man's Drinking Song) on stage. The French music publisher Maison des Cultures du Monde recorded and released the performance; subsequently, the German electronic group Enigma sampled snippets of Kuo's voice to mix into "Return to Innocence."
+In 1988, Taiwan sent the "Republic of China Mountain Traditional Music and Dance Delegation to Europe" to the Maison des Cultures du Monde in Paris. On stage, 67-year-old Amis elder Kuo Ying-nan began singing the traditional 〈Huanle Yinjiu Ge〉 (Old Man's Drinking Song). The French music publisher Maison des Cultures du Monde recorded and released the performance; subsequently, the German electronic project Enigma sampled segments of Kuo Ying-nan's voice to mix into "Return to Innocence."
 
-The song was released in 1993 and selected as a promotional track for the Atlanta Olympics in 1996, spreading worldwide. Kuo Ying-nan was completely unaware of this until 1996, when tribesmen heard the song on a Taiwanese radio station and realized, "Hey, that's our elder's voice!"
+When the song was released in 1993, it became a global sensation, eventually being selected as a promotional track for the 1996 Atlanta Olympics. However, Kuo Ying-nan himself was completely unaware of this until 1996, when a tribesperson heard the song on a Taiwanese radio station and realized, "Hey, that's the voice of our tribal elder!"
 
 > **📝 Curator's Note**
-> The most absurd part of this case is that while Indigenous music from Taiwan "conquered the world" for the first time, the person involved had no idea. It was only when Kuo heard it on the radio that he discovered his voice had already been heard by 65 million people.
+> The most absurd part of this case is that while Taiwan's Indigenous music "conquered the world" for the first time, the person involved had no idea. It wasn't until Kuo Ying-nan heard it on the radio that he discovered his voice had already been heard by the entire world.
 
-In March 1998, with the assistance of Chang Pei-jen, General Manager of Magic Rock Records, Kuo Ying-nan and his wife filed an infringement lawsuit against Enigma and the relevant record companies. After three years of legal battles, they reached an out-of-court settlement. Enigma paid compensation and royalties, and EMI acknowledged Kuo and his wife as the performers, crediting their names in the globally released version of the song.
+In March 1998, with the assistance of Chang Pei-jen, General Manager of Magic Stone Entertainment, Kuo Ying-nan and his wife filed an infringement lawsuit against Enigma and other related record companies. After three years of legal battles, they finally reached an out-of-court settlement: Enigma paid compensation and royalties, while EMI acknowledged Kuo Ying-nan and his wife as the performers and credited their names in the globally released version of the song.
 
-This marked the first time Taiwan's Indigenous music gained the right to assert its own agency in an international court. The true significance lay not just in the legal victory, but in the fact that for the first time, the world heard Indigenous voices from Taiwan not as a "world music" cultural curiosity, but because they possessed genuine, universal musical value—a sound that pierces cultural barriers to reach the human heart.
+This marked the first time Taiwan's Indigenous music gained the right to assert its own agency in an international court. The true significance lies not just in the legal victory, but in the fact that for the first time, the world heard the voices of Taiwan's Indigenous peoples not as a piece of "world music" cultural exoticism, but because they possessed genuine universal musical value—a sound that pierces through cultural barriers to reach the human heart.
 
 ## The Sonic Miracle of the Bunun: Rewriting Musicology
 

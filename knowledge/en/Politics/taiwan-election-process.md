@@ -1,15 +1,15 @@
 ---
-title: 'The Election Process: From Empty Ballot Boxes to Late-Night Counting, a Democratic Ritual of Mass Participation'
-description: 'Taiwan''s elections are internationally renowned for their "manual counting" process and extreme transparency. From the ritualistic display of empty ballot boxes to the public reading of every single vote, this process serves as a cornerstone for building social trust.'
+title: 'Election Process: From Empty Ballot Boxes to Late-Night Vote Counting, a Democratic Ritual of Universal Participation'
+description: 'A democratic ritual visible to all citizens, from the display of empty ballot boxes at 8 a.m. on voting day, to the raising and reading aloud of each ballot after 4 p.m., followed by another display of empty boxes. The first direct presidential election in 1996 saw a turnout of 76.04%, and 2024 still recorded 71.86%; opinion polls are banned from publication or citation for 10 days before the election, and household registration offices automatically compile voter rolls 20 days before voting day. Post-election report forms are signed by the chief administrator and observers, posted for public inspection, and ballots are sealed and escorted. This low-tech, high-transparency manual process makes every vote a publicly verifiable piece of physical evidence.'
 date: 2026-06-11
 category: 'Politics'
 tags:
   [
     'Democracy',
-    'Elections',
+    'Election',
     'Vote Counting',
     'Civic Participation',
-    'Pre-election Bans',
+    'Pre-election Ban',
     'Returning Home to Vote',
     'Democracy Holiday',
   ]
@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Politics/選舉過程.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7a3a1a81bca2c17b'
 sourceBodyHash: 'sha256:c5c5b02c082e8e95'
-translatedAt: '2026-11-05T04:19:16+08:00'
+translatedAt: '2026-12-16T04:43:17.592309+00:00'
 ---
 
 > **30-Second Overview:**

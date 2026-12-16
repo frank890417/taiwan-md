@@ -1,6 +1,6 @@
 ---
-title: 'The Mysterious Visual Estimation and Calculation Skills of Buffet Aunties'
-description: "Taiwan's first buffet restaurant in 1962 lasted only two years, but the visual pricing techniques it left behind remain a human skill that is hardest for AI to replicate."
+title: "The Buffet Auntie's Mysterious Visual Estimation Actuarial Ability"
+description: 'The street-corner craft of visual pricing, turning a single plate of rice and dishes into real-time computation of experience, observation, and social judgment. In 1962, "Taipei''s First Fast-Food Restaurant" opened with marked prices and self-service trays, but closed in 1964 due to building reconstruction; a 2021 study used 6 AI models to recognize 22 dishes with 96.3% accuracy, taking only 0.108 seconds per image, yet still could not price them. The auntie examines the rice''s tightness, oil amount, visual proportion of meat, and serving technique, also considering the circumstances of regulars, students, and others. What technology struggles to replicate is not just estimation, but the human sentiment and bias within that 0.5 seconds.'
 date: 2026-03-22
 category: 'Society'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Daily Life',
     'Artificial Intelligence',
     'Fuzzy Logic',
-    'Taiwan Culture',
+    'Taiwanese Culture',
     'Food Culture',
     'Philosophy of Technology',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/自助餐阿姨的謎之目測精算能力.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:c40e9256e5031f97'
 sourceBodyHash: 'sha256:b933f7d83c83a92f'
-translatedAt: '2026-08-04T13:18:18+08:00'
+translatedAt: '2026-12-16T05:03:11.048919+00:00'
 ---
 
 # The Mysterious Visual Estimation and Calculation Skills of Buffet Aunties

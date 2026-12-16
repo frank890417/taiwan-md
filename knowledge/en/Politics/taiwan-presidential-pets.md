@@ -1,14 +1,14 @@
 ---
-title: 'Pets of Taiwan’s Presidents: From Authoritarian Wolfdogs in the Official Residence to the Social Resonance of the “First Cat”'
-description: 'In 1951, a wolfdog entered the Shilin Official Residence as Chiang Kai-shek’s guard; seventy years later, Tsai Ing-wen moved into the residence with her rescued cat, Think Think. From military dogs symbolizing authoritarian vigilance to rescued dogs and cats representing social concern, the changing pets of Taiwan’s presidents have, almost unintentionally, sketched the island’s democratic trajectory from strongman politics toward pluralism and equality.'
+title: "Presidential Pets of Taiwan: From Authoritarian Wolfdogs in the Official Residence to the Social Resonance of the 'First Cat'"
+description: "The parade of first pets — from the guard wolfdogs that entered the Shilin Official Residence around 1951, to Lee Teng-hui's breeding of over thirty Golden Retrievers, to Chen Shui-bian's Formosan Mountain Dog 'Yong-ge' — shows how pets gradually came to embody personal style and local identity. Ma Ying-jeou's 'Little Nine' was drawn into legal battles over the special allowance controversy; Tsai Ing-wen adopted stray cats as well as retired guide dogs and search-and-rescue dogs; Lai Ching-te accompanied the stray dog Luke until his death at age 18. These animals serve both as icons of animal-welfare imagery and as constant reminders that questions about public resources and policy accountability follow them back to the official residence."
 date: 2026-06-01
 category: 'Politics'
 tags:
   [
-    'Presidential Residence',
+    'Presidential Official Residence',
     'Pet Politics',
-    'Animal Protection',
-    'Taiwanese Democracy',
+    'Animal Welfare',
+    'Taiwan Democracy',
   ]
 subcategory: '政治文化'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/總統的寵物.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:85d74441bcd20040'
 sourceBodyHash: 'sha256:a651681f805672fe'
-translatedAt: '2026-11-18T23:45:22.895538+00:00'
+translatedAt: '2026-12-16T04:50:37.916192+00:00'
 ---
 
 > **30-second overview:** The pets of Taiwan’s presidents have been more than family members inside the official residence. They have often served as condensed images of political persona and social values. From the stern wolfdogs of the Chiang Kai-shek era, Lee Teng-hui’s pack of golden retrievers, Chen Shui-bian’s Taiwan dog Yong-ge, Ma Ying-jeou’s Ma Xiaojiu, Tsai Ing-wen’s cats and dogs, to Lai Ching-te’s rescued dog Luke, this list offers a side portrait of how “first pets” evolved from simple private preference into a political language for advancing animal protection and projecting everyday warmth.

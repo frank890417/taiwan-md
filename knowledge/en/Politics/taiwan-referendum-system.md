@@ -1,6 +1,6 @@
 ---
 title: "Taiwan's Referendum System: Written into the Constitution in 1947, but Took 56 Years to Get a Law"
-description: 'On November 28, 2026, Referendum Proposal No. 22, "Abolish the Non-Nuclear Homeland," was held alongside nine-in-one elections; the Central Election Commission announced its passage on December 4. This timeline traces back from the 1947 Constitution''s provisions for initiative and referendum, to the Referendum Act passed in 2003, the 2018 night of ten referendums tied to a general election, the 2019 decoupling, and the 2025 pendulum swing back toward integration.'
+description: "The system of direct democracy was established in the 1947 Constitution through initiatives and referendums, yet the Referendum Act was not enacted until 2003. In 2004, two major referendum proposals received over 90% approval, but failed to pass because the 45% turnout did not meet the threshold. In 2017, thresholds for proposals, signatures, and passage were lowered; in 2018, ten referendums tied to a general election caused long queues at polling stations even after closing times and delayed counting until late at night. Following a decoupling in 2019, further amendments in 2025 re-linked them to general elections. In 2026, the 'Abolish Non-Nuclear Homeland' proposal passed with 37.17% voter approval. This oscillating design constantly seeks a balance between public mobilization, electoral capacity, and voting convenience."
 date: 2026-10-17
 category: 'Politics'
 tags:
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '47bf890f8c'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:544dab997033189a'
 sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-05T01:49:56+08:00'
+translatedAt: '2026-12-16T04:39:41.242596+00:00'
 ---
 
 # Taiwan's Referendum System: Written into the Constitution in 1947, but Took 56 Years to Get a Law

@@ -1,6 +1,6 @@
 ---
-title: 'The First Direct Presidential Election: Missiles, Ballots, and the Institutionalization of Taiwan'
-description: 'In 1996, Taiwan held its first direct presidential election by popular vote. Institutional reform, the Wild Lily Student Movement, and the Taiwan Strait military crisis converged on a single ballot, embedding democracy into the daily life of institutions beyond voting day.'
+title: "The First Direct Presidential Election: How Ballots Became Taiwan's Institution Amidst Approaching Missiles"
+description: 'A pivotal battle in the democratic transition. The 1994 constitutional amendment established the joint election of the President and Vice President with four-year terms, leading to the first time citizens elected their national leaders on March 23, 1996. As four sets of candidates competed, 10.88 million people voted with a turnout of 76.04%, resulting in a victory for Lee Teng-hui and Lien Chan with 54%; meanwhile, Chinese missile tests and military exercises were simultaneously approaching. The Wild Lily student movement demands, legislative elections, and the direct election of local heads converged during this era, leaving behind not just a winner or loser, but an institution that re-authorizes power every four years and allows the people to periodically intervene in political disputes.'
 date: 2026-08-15
 category: 'Politics'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Democratization',
     'Lee Teng-hui',
     'Taiwan Strait Crisis',
-    'Elections',
+    'Election',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOffic
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-11-28T22:14:41.108147+00:00'
+translatedAt: '2026-12-16T04:24:54.260909+00:00'
 ---
 
 On March 23, 1996, Taiwan's citizens directly elected their president and vice president for the first time. That day, 10.88 million people voted, with a turnout of 76.04%. Lee Teng-hui and Lien Chan won 54% of the vote.[^1][^13] On the same day, the Kinmen garrison remained on high alert under Chinese military pressure; ballot boxes and a military crisis appeared simultaneously in Taiwan's reality that morning.[^2]

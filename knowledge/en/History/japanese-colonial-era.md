@@ -1,6 +1,6 @@
 ---
 title: 'Japanese Colonial Period'
-description: 'The 50 years of Japanese rule in Taiwan (1895–1945) brought comprehensive modernization and institutional management alongside assimilation policies that profoundly shaped Taiwanese society.'
+description: "The history of Japanese rule in Taiwan. During the 50 years from 1895 to 1945, the Governor-General's Office established colonial control through the Police Law and the Baojia system, while also promoting the North-South Trunk Railway, the Chianan Irrigation System, and public school education. By 1908, the entire railway line was operational; the Chianan Irrigation System irrigated 150,000 hectares of farmland; and the school enrollment rate for children rose from less than 5% in the early years to approximately 71% by 1944. Resistance movements included parliamentary petitions, cultural enlightenment efforts, and armed anti-Japanese resistance such as the Wushe Incident. After 1937, the Kominka movement (Japanization) led to deeper mobilization regarding language, names, and religious beliefs. The legacy of modernization and colonial exploitation remain intertwined, leaving behind a complex tension between the Japanese-speaking generation and post-war ethnic identity."
 date: 2026-03-17
 category: 'History'
 tags: ['History', 'Japanese Rule', 'Modernization', 'Kominka Movement']
@@ -9,17 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/government-general-building-taihoku.webp'
 imageCredit: '臺灣教育會（《臺灣寫真大觀》） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Government-General_Building_in_Taihoku.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:ab038fc6af555335'
 sourceBodyHash: 'sha256:c1f42478c12060a3'
-translatedAt: '2026-11-19T01:12:09+08:00'
+translatedAt: '2026-12-16T04:16:24.683663+00:00'
 ---
 
 # Japanese Colonial Period

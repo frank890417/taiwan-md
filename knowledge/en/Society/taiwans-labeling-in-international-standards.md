@@ -1,8 +1,8 @@
 ---
-title: Taiwan's Labeling in International Standards
-description: From ISO codes to open-source software — how Taiwan's name is written, disputed, and corrected in global digital infrastructure
+title: "The Issue of Taiwan's Designation in International Standards"
+description: 'A tug-of-war over naming that extends from the 1971 UN Resolution 2758 to global digital infrastructure. The first edition of ISO 3166 in 1974 labeled Taiwan as "Taiwan, Province of China," with the code TW still in use today; meanwhile, reports regarding Ubuntu mirror site interfaces in 2013 have led the open-source community to continue fighting for neutral designations through bug reports and pull requests. Taiwan attended the World Health Assembly eight times between 2009 and 2016 as an observer under the name "Chinese Taipei," but has not been invited since 2017. The new version of the passport, issued in January 2021, features a larger "TAIWAN" inscription. As technical standards invoke political landscapes, every dropdown menu becomes a site where sovereignty is perceived.'
 date: 2026-03-18
-category: Society
+category: 'Society'
 tags:
   [
     'ISO 3166',
@@ -10,20 +10,20 @@ tags:
     'Open Source Software',
     'g0v',
     'Digital Sovereignty',
-    'Taiwan Labeling',
+    'Taiwan Designation',
   ]
-subcategory: 國際關係
-author: Taiwan.md Contributors
+subcategory: '國際關係'
+author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Society/台灣在國際標準中的標示問題.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Society/台灣在國際標準中的標示問題.md'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:c6d4e2074d20efa4'
 sourceBodyHash: 'sha256:234ae4c6ee15c7e0'
-translatedAt: 2026-09-26T11:10:11+08:00
+translatedAt: '2026-12-16T04:58:45.667887+00:00'
 ---
 
 # Taiwan's Labeling in International Standards
