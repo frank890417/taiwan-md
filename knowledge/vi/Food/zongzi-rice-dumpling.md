@@ -1,6 +1,6 @@
 ---
-title: 'Bánh chưng (Zongzi)'
-description: 'Bánh chưng Đài Loan không chỉ là một món ăn, mà là sự giao thoa của bốn ký ức đảo quốc: Mân Nam, Khách Gia, Ngoại tỉnh và Thổ dân. Mỗi miếng cắn đều là hành trình tìm về nguồn cội.'
+title: 'Bánh ú'
+description: 'Biểu tượng của Tết Đoan Ngọ tại Đài Loan, một chiếc bánh ú chồng lên ký ức của bốn nhóm sắc tộc: sự phân chia giữa bánh ú miền Nam và miền Bắc qua cách thức "miền Nam luộc, miền Bắc hấp" phản ánh sự khác biệt về bản sắc địa phương thay vì sắc tộc; sau năm 1949, bánh ú Hồ Châu và bánh ú Quảng Đông theo chân quân dân ngoại tỉnh tiến vào các khu quân đội (quyển thôn); bánh ú rau Tainan chỉ sử dụng gạo nếp, đậu phộng và nước lá nguyệt đào để luộc; trong khi các loại thực phẩm gói lá như cinavu của người Paiwan hoàn toàn không liên quan đến Tết Đoan Ngọ. Năm 2025, doanh số bán bánh ú Đoan Ngọ tại Nông trường Bắc đạt kỷ lục mới với hơn 190.000 chiếc. Cuộc chiến giữa bánh ú miền Nam và miền Bắc diễn ra hàng năm không phải để tranh giành xem loại nào ngon hơn, mà là để tìm lại phiên bản của người mẹ trong ký ức — cuộc tranh luận về hương vị thực chất là hình ảnh thu nhỏ của sự định danh bản sắc.'
 date: 2026-04-05
 category: 'Food'
 tags:
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/粽子.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:417f55638e009ac3'
 sourceBodyHash: 'sha256:0a9c845f48a278d1'
-translatedAt: '2026-11-18T22:56:05+08:00'
+translatedAt: '2026-12-16T10:50:41.658326+00:00'
 ---
 
 # Bánh chưng (Zongzi)

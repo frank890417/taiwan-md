@@ -1,17 +1,17 @@
 ---
 title: 'Ngành công nghiệp cà phê Đài Loan'
-description: 'Từ 100 cây giống của thương xá Đức Ký năm 1884 đến giải Cup of Excellence đầu tiên năm 2024, hành trình 140 năm biến một hòn đảo thành vương quốc cà phê nhập khẩu 43.000 tấn mỗi năm.'
+description: 'Một cường quốc tiêu thụ hầu như không sản xuất hạt cà phê, với sản lượng hạt nội địa khoảng 800 tấn mỗi năm nhưng lượng nhập khẩu lên tới 43.000 tấn, chiếm tỷ lệ chỉ 1,8%. Từ việc Công ty Đức Ký (De Ji Yang Hang) du nhập 100 cây giống vào năm 1884, diện tích canh tác đạt gần 1.000 ha vào năm 1942, cho đến khi trở thành quốc gia thứ 17 trên thế giới đăng cai Cup of Excellence vào năm 2024, Đài Loan đã trải qua hành trình 140 năm tiến hóa về hương vị. Năm 2016, Ngô Tắc Lâm (Wu Ze-lin) đã trở thành nhà vô địch đầu tiên của Đài Loan tại Giải vô địch Barista thế giới; thương hiệu Louisa đạt số lượng cửa hàng vượt qua Starbucks vào năm 2019; và dòng City Cafe của 7-11 thậm chí đã đạt doanh số 280 triệu ly mỗi năm từ năm 2015. Toàn Đài Loan tiêu thụ 2,85 tỷ ly cà phê mỗi năm. Sức mua chính là năng lực sản xuất, và gu thưởng thức chính là năng lực cạnh tranh.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'Cà phê',
-    'Cà phê Cổ Khanh',
-    'Cà phê Alishan',
+    'cà phê',
+    'cà phê Cổ Khanh',
+    'cà phê Alishan',
     'Simple Kaffa',
-    'Làn sóng cà phê thứ ba',
+    'làn sóng cà phê thứ ba',
     'Cup of Excellence',
-    'Cà phê cửa hàng tiện lợi',
+    'cà phê cửa hàng tiện lợi',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Food/台灣咖啡產業.md'
-sourceCommitSha: '2ce8b5e2a9'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:62e19be116816b0d'
 sourceBodyHash: 'sha256:4c6edcaca7eb6ea9'
-translatedAt: '2026-12-14T09:24:16+08:00'
+translatedAt: '2026-12-16T10:45:23.601638+00:00'
 ---
 
 # Ngành công nghiệp cà phê Đài Loan

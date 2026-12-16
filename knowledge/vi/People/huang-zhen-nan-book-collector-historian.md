@@ -1,14 +1,14 @@
 ---
 title: 'Hoàng Chấn Nam'
-description: 'Hoàng Chấn Nam là nhà nghiên cứu lịch sử văn hóa Đài Loan, nhà sưu tập sách và tác giả, chia sẻ lịch sử Đài Loan và văn hóa sách cũ qua trang "Hoạt Thủy Lai Sách Phòng", tác giả các cuốn sách như "Lịch sử Đài Loan ngộ nghĩnh nhất".'
+description: 'Nhà sưu tầm sách và tác giả văn sử Đài Loan, sinh năm 1980 tại hương Lục Giác, huyện Gia Nghĩa. Ông cùng cha mình là Hoàng Triết Vĩnh đã tạo nên mô hình bổ trợ "Nam phụ Bắc tử". Năm 2009, ông thành lập chuyên trang "Hoạt Thủy Lai Sách Phòng", quảng bá lịch sử Đài Loan và văn hóa sách cũ bằng giọng văn hài hước. Ông là tác giả của các cuốn "Lịch sử Đài Loan thú vị nhất" và "Gia đình sưu tầm sách". Năm 2017, ông cùng Thái Huệ Bình đồng tác giả cuốn "Từ chối những âm thanh bị lãng quên: Ký ức truyền miệng về biến cố công xưởng RCA", mở rộng phương pháp nghiên cứu văn sử sang lịch sử lao động. Bộ sưu tập của ông trải dài từ sách khai sáng thời Thanh đến các bản sách bìa cứng của Tây Xuyên Mãn, với nguyên tắc kiên định "chỉ giao lưu, không cho mượn". Ông có sở trường chuyển ngữ những tư liệu ngủ yên thành những câu chuyện Đài Loan mà bất kỳ ai cũng có thể dễ dàng tiếp nhận.'
 date: 2026-03-20
 category: 'People'
 tags:
   [
-    'lịch sử văn hóa Đài Loan',
-    'nhà sưu tập sách',
+    'Văn sử Đài Loan',
+    'Nhà sưu tầm sách',
     'Hoàng Chấn Nam',
-    'lịch sử Đài Loan',
+    'Lịch sử Đài Loan',
     'Hoạt Thủy Lai Sách Phòng',
   ]
 subcategory: '文學'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/黃震南.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:97d6b82d28404593'
 sourceBodyHash: 'sha256:0c3024d2af149e55'
-translatedAt: '2026-11-04T21:33:39.780101+00:00'
+translatedAt: '2026-12-16T10:57:04.041290+00:00'
 ---
 
 # Hoàng Chấn Nam: Gia tộc sách vở và nguồn nước sống của lịch sử Đài Loan

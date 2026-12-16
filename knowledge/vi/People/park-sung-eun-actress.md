@@ -1,16 +1,17 @@
 ---
-title: 'Park Sung-eun'
-description: 'Từ khách mời giao lưu đến chính thức gia nhập Fubon Angels, cô ấy đã trở thành đại diện thế hệ mới của năm tinh linh Hàn Quốc nhờ tốc độ thích nghi và sự ổn định trên sân khấu.'
+title: 'Phác Tinh Ngân'
+description: 'Nữ cổ động viên người Hàn Quốc, chính thức gia nhập Fubon Angels của đội Fubon Guardians vào năm 2026, cùng với Lý Nhã Anh, Lý Châu Ngân, Nam Mân Trinh và Lý Hạo Trinh trở thành nhóm 5 cầu thủ Hàn Quốc mở màn mùa giải. Trước khi gia nhập, cô đã tích lũy được sự quen thuộc thông qua các hoạt động giao lưu; chiến lược "giao lưu trước, chính thức sau" đã giúp cô giảm bớt cảm giác xa lạ khi ra mắt chính thức. Tại buổi họp báo đầu mùa, cô phải đeo băng che mắt phải do bị lẹo mắt; trong trận khai mạc sân nhà tại Tân Trang vào tháng 4, cô lần đầu tiên đứng trên sân và thú nhận rằng "mọi công đoạn đều khiến tôi run rẩy". Ý nghĩa của cô không nằm ở việc nổi tiếng đột ngột, mà là được nhìn thấy trước, sau đó mới được hệ thống hóa — đây chính là tín hiệu cho thấy hệ sinh thái cầu thủ Hàn Quốc tại giải bóng chày chuyên nghiệp Đài Loan đang chuyển mình từ giai đoạn thử nghiệm sang giai đoạn bình thường hóa.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Nhân vật thời trang',
-    'Park Sung-eun',
+    'Nhân vật nổi tiếng',
+    'Phác Tinh Ngân',
     'Hàn Quốc',
-    'Đội hỗ lý',
+    'Đội cổ động',
+    'Fubon Guardians',
     'Fubon Angels',
-    'Chinese Taipei Professional Baseball League',
+    'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
@@ -20,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴星垠.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:887b51489bb209f2'
 sourceBodyHash: 'sha256:f656fc0bb3872e67'
-translatedAt: '2026-09-21T00:58:30+08:00'
+translatedAt: '2026-12-16T11:04:54.775941+00:00'
 ---
 
 > **30 giây tóm tắt:** Park Sung-eun chính thức gia nhập Fubon Angels vào năm 2026, trở thành một trong năm tinh linh Hàn Quốc của đội tinh nghịch. Câu chuyện của cô giống như một đường đời rõ ràng: trước tiên được người hâm mộ miền Nam phát hiện, sau đó được đưa vào đội hình chính thức của mùa giải. Tiể luật sự kiện cũng được ghi nhận tại Wikipedia dưới mục "Park Sung-eun".[^4]

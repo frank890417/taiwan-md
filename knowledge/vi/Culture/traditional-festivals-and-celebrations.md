@@ -1,16 +1,16 @@
 ---
-title: 'Khi sức bệnh tan biến, pháo hoa trở thành truyền thống: Sự phát triển bất ngờ của văn hóa lễ hội ở Đài Loan'
-description: 'Một lễ hội nhỏ chùa khử sức bệnh bằng pháo hoa, 140 năm sau trở thành một trong các lễ hội dân gian nguy hiểm nhất thế giới'
+title: 'Khi dịch bệnh tan biến, pháo hoa trở thành truyền thống: Sự tiến hóa bất ngờ của văn hóa lễ hội Đài Loan'
+description: 'Lịch sử tiến hóa đầy bất ngờ của các lễ hội tại Đài Loan: Yanshui Beehive Fireworks vốn bắt nguồn từ tiếng pháo chống lại dịch bệnh năm 1885, nhưng 140 năm sau đã được Discovery xếp vào danh sách mười lễ hội nguy hiểm nhất thế giới; lễ hội Mazu Đại Giáp do tuyến đường biển đến Mi Châu bị cắt đứt trong chiến tranh Mã Giáp nên đã chuyển hướng sang Tân Cảng, từ đó tạo nên hành trình hành hương kéo dài chín ngày tám đêm với 2 triệu lượt người tham gia mỗi năm; lễ hội hành hương Bạch Sa Truân thậm chí còn để Mazu tự quyết định lộ trình; nướng thịt Trung thu là một truyền thống mới được quảng cáo thúc đẩy vào thập niên 1980, hiện nay có tới 87% hộ gia đình duy trì. Các lễ hội Đài Loan tồn tại nhờ vào sự không ngừng viết lại chính mình.'
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
-    'Các lễ hội truyền thống',
-    'Dân gian',
-    'Lễ tụng Mẹ Bụt',
-    'Pháo hoa Nham Thủy',
+    'Lễ hội truyền thống',
+    'Phong tục dân gian',
+    'Rước thân Mazu',
+    'Pháo hoa Yanshui',
     'Tết Nguyên Đán',
-    'Thưởng Ngoại khắc thịt',
+    'Nướng thịt Trung thu',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/傳統節慶與慶典.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:3bac2c2faa70bd6e'
-sourceBodyHash: 'sha256:325c4509ad66d26d'
-translatedAt: '2026-11-18T17:10:22.709007+00:00'
+sourceCommitSha: '829e58e3a6'
+sourceContentHash: 'sha256:074571242e474e8e'
+sourceBodyHash: 'sha256:2cfcb161a2cf8b59'
+translatedAt: '2026-12-16T10:41:47.070208+00:00'
 ---
 
 # Khi sức bệnh tan biến, pháo hoa trở thành truyền thống: Sự phát triển bất ngờ của văn hóa lễ hội ở Đài Loan
@@ -67,33 +67,33 @@ Vào thập niên 1980, một số người bắt đầu lắp ráp hàng nghìn
 
 > **✦** "140 năm trước, những chiếc pháo hoa được bắt lửa để cứu mạng sống, ngày nay chúng trở thành trò chơi khơi dậy sự thách thức. Sợ hãi chết đã thành lễ vui sống mãi."
 
-## Con đường tụng bị chiến tranh thay đổi: 300 km đường tụng của Đài Loan
+## Cuộc hành hương bị thay đổi lộ trình bởi chiến tranh: Hành trình 300 km của lễ rước Mazu tại Đài Loan
 
-### Từ Mỹ Hòa đến Bắc Kinh: Sự phán đoán bất ngờ của chiến tranh
+### Từ Mê Châu đến Bắc Cảng: Bước ngoặt bất ngờ từ Chiến tranh Thanh-Mãnh
 
-Vào năm 1730, người dân Fuzhou đưa vật phẩm tín ngưỡng Mẹ Bụt đến Kinh Bằng, mỗi 12 năm một lần tập hợp để tụng tâng tại chùa Thiên Đế ở Mỹ Hòa. Truyền thống du xuân biển này kéo dài hơn 150 năm.
+Năm 1730, Lâm Vĩnh Hưng (Lin Yongxing), một người từ Mê Châu, Phúc Kiến, đã mang hương hỏa của Mẫu Tổ (Mazu) đến Đại Giáp, và cứ mỗi 12 năm lại tổ chức đoàn trở về Thiên Các ở Mê Châu để hành hương. Truyền thống hành hương xuyên biển này đã kéo dài hơn 150 năm.
 
-Đến năm 1895, chiến tranh Bắc Kinh.
+Cho đến cuộc Chiến tranh Thanh-Mãnh năm 1895.
 
-Sau khi Đài Loan bị xâu dây cho Nhật Bản, hai bên chia cắt lãnh thổ, cảng nội địa Kinh Bằng bị tàn phá, tuyến hàng không biển bị cắt đứt. Lễ tụng Mẹ Bụt tại Kinh Bằng buộc phải thay đổi hướng: từ du xuân bằng biển chuyển thành du xuân bằng đất liền, điểm đến từ Mỹ Hòa chuyển thành Bắc Kinh đến chùa Thiên Đế.
+Sau khi Đài Loan bị nhượng cho Nhật Bản, sự ngăn cách chính trị giữa hai bờ khiến cảng Đại An bị bỏ hoang, giao thông đường biển bị cắt đứt. Lễ hành hương Mẫu Tổ tại Đại Giáp buộc phải thay đổi lộ trình: từ hành hương xuyên biển chuyển sang đi đường bộ, và điểm đến cũng thay đổi từ Mê Châu, Phúc Kiến thành Miếu Triều Thiên ở Bắc Cảng, Vân Lâm.
 
-### Sự phán đoán bất ngờ của năm 1988: Từ Bắc Kinh đến Mới Cửa
+### Bước ngoặt tiếp theo vào năm 1988: Từ Bắc Cảng đến Tân Cảng
 
-Vào năm 1988, Kinh Bằng Tịnh Miếu bị xung đột về "tính xứng đáng" với chùa Thiên Đế ở Bắc Kinh, lại thay đổi hướng du xuân—từ Bắc Kinh chuyển thành Mới Cửa đến chùa Đê Tông. Lần này, sự thay đổi may mắn tạo ra đường tụng 300 km duy nhất của Đài Loan:
+Năm 1988, do "tranh chấp về tính chính thống" với Miếu Triều Thiên ở Bắc Cảng, Trấn Lan Cung tại Đại Giáp một lần nữa thay đổi lộ trình hành hương — từ Bắc Cảng chuyển sang Miếu Phụng Thiên ở Tân Cảng, Gia Nghĩa. Sự thay đổi này đã vô tình tạo ra "lộ trình hành hương 300 km" độc nhất vô nhị tại Đài Loan:
 
-**Lễ tụng Mẹ Bụt tại Kinh Bằng**: Kinh Trung → Chang Hua → Yunlin → Mới Cửa, chín ngày tám đêm, qua 4 tỉnh, 21 huyện, đi qua gần 100 chùa.
+**Lộ trình rước Mẫu Tổ Đại Giáp**: Từ Đại Giáp, Đài Trung $\rightarrow$ Chương Hóa $\rightarrow$ Vân Lâm $\rightarrow$ Tân Cảng, Gia Nghĩa; kéo dài chín ngày tám đêm, xuyên qua 21 xã trấn thuộc 4 huyện thành và đi qua gần một trăm ngôi đền.
 
-### Từ vài trăm người đến 2 triệu người: Sự bùng nổ của du xuân hiện đại
+### Từ 3.000 người đến 2 triệu người: Sự bùng nổ hiện đại của hành hương
 
-- **1730-1895 năm**: Du xuân bằng biển, quy mô vài trăm người
-- **1900-1988 năm**: Du xuân bằng đất liền đến Bắc Kinh, tham gia vài chục nghìn người
-- **Sau 1988 năm**: Đường tuyến Mới Cửa, thu hút 2 triệu người mỗi năm
+- **Giai đoạn 1730–1895**: Hành hương xuyên biển, quy mô vài trăm người.
+- **Giai đoạn 1900–1988**: Hành hương đường bộ đến Bắc Cảng, có hàng vạn người tham gia.
+- **Sau năm 1988**: Lộ trình Tân Cảng, thu hút 2 triệu lượt người mỗi năm.
 
-Năm 2009, Tổ chức Văn hóa Thiên nhiên và Di sản phi vật thể của Liên Hợp Quốc đã xếp hạng đây là "di sản phi vật thể văn hóa nhân loại thế giới". Discovery Channel gọi đây là "ba lễ hội tôn giáo lớn nhất thế giới" (cùng với lễ hội Giáng Sinh tại Vat Cẩu Sơn, lễ hội Hajj ở Saudi Arabia).
+Năm 2008, Bộ Nội vụ đã chỉ định lễ rước Mẫu Tổ Đại Giáp là Di sản Văn hóa Phi vật thể Quan trọng Quốc gia. Kênh Discovery Channel đã gọi đây là một trong "ba sự kiện tôn giáo lớn nhất thế giới" (đứng cùng hàng với Lễ vọng Giáng sinh tại Vatican và cuộc hành hương Mecca của Hồi giáo).
 
-> **💡 Bạn có biết không**
-> Lễ tụng Mẹ Bụt tại Trắ Sương còn kỳ diệu: không có lộ trình cố định, hoàn toàn tuân theo "chỉ dẫn của Mẹ Bụt" để xác định đường đi.
-> Loại "dẫn dắt bởi thần linh" này thu hút nhiều thanh thiếu niên tham gia, trong 20 năm tăng từ 3.000 người lên 100.000 người.
+> **💡 Bạn có biết**
+> Cuộc hành hương của Mẫu Tổ Bạch Sa Truân còn bí ẩn hơn: không có lộ trình cố định, hoàn toàn dựa vào "chỉ thị của Mẫu Tổ" để quyết định hướng đi.
+> Kiểu "điều hướng theo ý thần" này đã thu hút một lượng lớn người trẻ tham gia, tăng trưởng từ 3.000 người lên 100.000 lượt người chỉ trong vòng 20 năm.
 
 ## Ba lễ hội âm lịch đặc thù của Đài Loan
 

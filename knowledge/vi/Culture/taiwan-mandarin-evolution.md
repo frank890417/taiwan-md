@@ -1,14 +1,14 @@
 ---
-title: 'Sự tiến hoá của tiếng Quan Thoại Đài Loan——Địa chất ngữ học bốn trăm năm'
-description: 'Bao nhiêu lịch sử ẩn chứa trong một chiếc cơm trưa? Hãy theo dõi hành trình của từ này để khám phá những tầng lớp ngôn ngữ tích tụ trong bốn trăm năm trên đảo này'
+title: 'Sự tiến hóa của tiếng Hoa tại Đài Loan — Địa tầng học ngôn ngữ qua bốn thế kỷ'
+description: 'Tiếng Hoa tại Đài Loan không phải là kết quả của thiết kế chính sách, mà là một địa tầng ngôn ngữ được bồi đắp từ đời sống trên đảo suốt bốn trăm năm: sự chồng lấp giữa các địa danh tiếng Nam Đảo, từ vựng tiếng Mân và tiếng Khách, cùng các từ mượn tiếng Nhật. Những từ như "bento" (cơm hộp) hay "obasan" (bà cô/người phụ nữ trung niên) là sự thẩm thấu trong 50 năm Nhật trị từ 1895 đến 1945; sự khác biệt giữa "bento" với "hộp cơm", giữa "phẩm chất" với "chất lượng" chính là ngã rẽ từ 50 năm đó. Cấu trúc câu dùng chữ "có" (yǒu) như trong "tôi có ăn cơm rồi" là dấu ấn ngữ pháp của tiếng Đài được nâng đỡ từ tầng đáy. Sau năm 1949, hai cuốn từ điển bắt đầu đi theo hai hướng khác nhau, với hơn 300 mục từ vựng thông dụng có sự phân tách. Sự xuất hiện của các "cảnh sát ngôn ngữ" trong thời đại Internet cho thấy nhiều người Đài Loan đã bắt đầu ý thức được nguồn gốc lời nói của chính mình.'
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'tiếng Quan Thoại Đài Loan',
-    'sự tiến hoá ngôn ngữ',
-    'từ vay mượn Nhật',
-    'cách nói hai bờ eo biển',
+    'tiếng Hoa Đài Loan',
+    'sự tiến hóa ngôn ngữ',
+    'từ mượn tiếng Nhật',
+    'thuật ngữ hai bờ',
     'bản sắc ngôn ngữ',
   ]
 subcategory: '語言與文字'
@@ -21,10 +21,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣華語的演化.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:2b37211d946c848c'
 sourceBodyHash: 'sha256:0b62bbb2f4c7cd6b'
-translatedAt: '2026-11-05T07:01:59.114953+00:00'
+translatedAt: '2026-12-16T10:38:02.858281+00:00'
 ---
 
 > **30 giây tóm tắt:** Tại sao tiếng Trung Quốc mà người Đài Loan nói lại như thế này? Không phải kết quả của chính sách thiết kế, mà là kết quả tự nhiên của bốn trăm năm sống trên đảo tích tụ thành những tầng lớp ngôn ngữ. Từ những tên địa danh do người Hà Lan để lại, sự thấm lọc của từ vay mượn Nhật suốt năm mươi năm, sự phân hoá từ vựng năm 1949, cho tới cuộc kéo co ngôn ngữ thời kỳ internet——mỗi tầng lớp đều là dấu tích của cuộc sống thực tế, không phải lập trường chính trị.

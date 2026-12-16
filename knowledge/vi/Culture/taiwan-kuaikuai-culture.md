@@ -1,6 +1,6 @@
 ---
-title: 'Văn hóa "Quai Quai" của Đài Loan: Bánh kẹo xanh trở thành vị thần hộ mệnh ngành công nghệ'
-description: 'Từ máy tính sinh viên đến các thiết bị tại TSMC, tại sao người dân Đài Loan tin rằng bánh kẹo xanh có thể giúp máy móc hoạt động trơn tru?'
+title: 'Văn hóa Guai Guai tại Đài Loan: Tại sao snack màu xanh lá lại trở thành vị thần hộ mệnh của ngành công nghệ'
+description: 'Những gói bùa hộ mệnh màu xanh lá trong phòng máy chủ, từ máy chủ cho đến ATM, đều được đặt một gói Guai Guai màu xanh với mong cầu máy móc sẽ "chạy ngoan". Phong tục này có thể bắt nguồn từ Đại học Giao thông trước năm 1998, và phải đến năm 2003 tờ China Times mới có ghi chép công khai. Các quy tắc rất nghiêm ngặt: chỉ chấp nhận bao bì màu xanh lá vị dừa bơ, không được quá hạn và cấm ăn; vào năm 2009, khi hệ thống máy tính kiểm soát tại sân bay Đào Viên bị lỗi suốt 36 giờ, cư dân mạng đã đổ lỗi cho việc nhà thầu đã ăn mất gói Guai Guai trong phòng máy. Đến năm 2021, ngay cả BBC cũng có bài viết chuyên sâu về chủ đề này. Niềm tin của các kỹ sư là "dù chỉ có một phần vạn hy vọng thì cũng đáng để thử" — chừng nào máy tính còn gặp những lỗi không rõ nguyên nhân, vị thần Guai Guai vẫn sẽ tiếp tục tồn tại.'
 date: 2026-03-21
 category: 'Culture'
 tags:
@@ -17,10 +17,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣乖乖文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:b95317cbf18e6ec7'
 sourceBodyHash: 'sha256:2856e1a6d3a978a3'
-translatedAt: '2026-09-22T08:09:29+08:00'
+translatedAt: '2026-12-16T11:01:10.768733+00:00'
 ---
 
 > **Tóm tắt 30 giây**: Tại Đài Loan, từ các thiết bị y tế tinh vi đến máy ATM của ngân hàng, bất cứ nơi nào có máy móc đều có thể thấy một gói bánh kẹo xanh. Văn hóa độc đáo này bắt đầu từ cuối những năm 1990, khi các kỹ sư tin rằng cách phát âm của "Quai Quai" (乖乖) có thể giúp thiết bị "hoạt động ngoan ngoãn", và ngày nay ngay cả BBC cũng đã đưa tin về kỳ quan Đài Loan này.

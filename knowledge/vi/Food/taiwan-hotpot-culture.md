@@ -1,9 +1,9 @@
 ---
-title: 'Đài Loan: Lịch sử biến đổi vị giác của đảo này qua từng nồi'
-description: 'Từ phát triển thể hiện văn hóa thời kỳ thực dân đến bữa ăn nổi tiếng của quốc gia, nồi hấp không chỉ là sự biến đổi vị giác mà còn là phản ánh của sự thay đổi xã hội và giao nhập dân tộc.'
+title: 'Lẩu Đài Loan: Lịch sử tiến hóa vị giác của hòn đảo qua từng nồi lẩu'
+description: 'Món ăn quốc dân mang lại hương vị trọn vẹn trong một nồi lẩu, với giá trị sản lượng hàng năm lên tới hàng chục tỷ Đài tệ. Năm 1926, Du Thủy Thắng (Yu Shuishèng) tại Cao Hùng đã dùng đòn gánh rao bán thịt dê, mở ra Đại Tân Dương Nhục Lô (Daxin Lamb Hotpot) - một trong những tiệm lẩu kiểu Đài sớm nhất còn tồn tại; thời kỳ Nhật thuộc, hình thức nướng than (suoshao) trở thành trào lưu và được xem là "ẩm thực văn minh"; sau năm 1949, dòng người di cư từ các tỉnh mang theo lẩu cay và lẩu Đả Biên (dabian), trong khi sốt Sa trà Triều Châu qua quá trình "địa phương hóa" đã trở thành loại nước chấm linh hồn. Năm 1979, Tưởng Lục Ninh (Jiang Luning) - đầu bếp riêng của Tưởng Giới Thạch đã mở tiệm lẩu cay đầu tiên tại Đài Loan mang tên "Ninh Ký"; năm 1981, Thiên Hỷ (Tianxi) Mini Hotpot đã mở ra kỷ nguyên lẩu cá nhân. Sự tiến hóa của lẩu chính là hình ảnh thu nhỏ của sự biến đổi xã hội và sự giao thoa văn hóa sắc tộc trên hòn đảo này.'
 date: 2026-04-18
 category: 'Food'
-tags: ['Nồi hấp', 'Ẩm thực Đài Loan', 'Sốt sốt', 'Văn hóa ăn uống']
+tags: ['Lẩu', 'Ẩm thực Đài Loan', 'Sốt Sa trà', 'Văn hóa ẩm thực']
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/台灣火鍋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:94b3cc7ad435a8c7'
 sourceBodyHash: 'sha256:e301e6416dd3bfb4'
-translatedAt: '2026-11-05T04:15:51.608929+00:00'
+translatedAt: '2026-12-16T10:53:46.538131+00:00'
 ---
 
 > **30 giây tóm tắt:** Thị trường nồi hấp của Đài Loan có giá trị sản xuất hàng năm lên tới hàng chục tỷ Đài tệ, không chỉ là món ăn nổi bật vào mùa đông để ấm lòng, mà còn là văn hóa ăn uống phù hợp trong bốn mùa. Từ "cày nồi" thời kỳ nhật ảnh hưởng đến các loại nồi mang theo di sản di cư sau chiến tranh, đến ngày nay với nồi hấp cá nhân và nồi hấp sang trọng, lịch sử biến đổi của nồi hấp tại Đài Loan phản ánh sự thay đổi xã hội và giao nhập dân tộc của hòn đảo, cuối cùng đã nấu nướng nên hương vị độc đáo của "Đài Loan".

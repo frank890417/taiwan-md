@@ -1,15 +1,15 @@
 ---
 title: 'Suối nước nóng và địa nhiệt tại Đài Loan'
-description: 'Từ nhà máy điện địa nhiệt thất bại 30 năm trước đến khoáng vật Bắc Đầu duy nhất trên thế giới: Cách một hòn đảo biến ngọn lửa dưới lòng đất thành liệu pháp chữa lành và năng lượng xanh'
+description: 'Đài Loan sở hữu mật độ suối nước nóng đứng đầu thế giới với 128 điểm trên toàn đảo, đồng thời là nơi duy nhất trên thế giới có loại khoáng vật mang tên địa danh Đài Loan là "đá Beitou". Nhà máy điện địa nhiệt Qingshui được xây dựng vào năm 1981 đã phải đóng cửa vào năm 1993 do tình trạng đóng cặn đường ống, sau gần 30 năm im lìm đã tái khởi động vào năm 2021, trở thành nhà máy điện địa nhiệt lớn nhất Đài Loan với công suất 4,2MW. Suối nước nóng Asahi tại đảo Lục Đảo (Green Island) cũng là một trong ba suối nước nóng dưới đáy biển hiếm hoi trên toàn cầu. Với trữ lượng địa nhiệt khoảng 30GW nhưng hiện mới chỉ khai thác chưa đầy 1%, từ trí tuệ chữa lành của người bản địa đến hy vọng về năng lượng xanh trong kỷ nguyên Net Zero, cuộc đối thoại trăm năm giữa hòn đảo này và ngọn lửa dưới lòng đất vẫn đang tiếp diễn.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
     'suối nước nóng',
     'điện địa nhiệt',
-    'đá Bắc Đầu',
-    'suối nước nóng Asahi đảo Lục',
-    'nhà máy điện địa nhiệt Thanh Thủy',
+    'đá Beitou',
+    'suối nước nóng Asahi đảo Lục Đảo',
+    'nhà máy điện địa nhiệt Qingshui',
     'khoa học địa chất',
     'văn hóa suối nước nóng',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣溫泉與地熱.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:5616eb944eda27e1'
 sourceBodyHash: 'sha256:9f12a58ad47b2325'
-translatedAt: '2026-12-02T18:35:23+08:00'
+translatedAt: '2026-12-16T10:29:24.128973+00:00'
 ---
 
 # Suối nước nóng và địa nhiệt tại Đài Loan
