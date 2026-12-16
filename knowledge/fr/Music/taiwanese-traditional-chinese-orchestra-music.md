@@ -1,21 +1,22 @@
 ---
-title: "La musique nationale taïwanaise : des sons insulaires nés d'instruments chinois"
-description: "Le erhu et le pipa traversèrent la mer en 1949. Soixante-dix ans plus tard, ils interprètent à Taïwan les harmonies en huit parties des Bunun. Comment la musique nationale taïwanaise s'est transformée d'un symbole de légitimité politique en une espèce musicale résolument distincte de celle du continent."
+title: "Musique traditionnelle taïwanaise : les sons de l'île émanant des instruments chinois"
+description: "La musique traditionnelle, arrivée par la mer, est passée du statut de symbole de « l'orthodoxie culturelle chinoise » après 1949 à celui d'une voix propre à l'île. L'Orchestre traditionnel de Taipei a été fondé en 1979, faisant de l'interprétation de la musique traditionnelle une profession à plein temps pour la première fois ; quant à l'Orchestre traditionnel de Taïwan, il a mis 28 ans pour passer d'un ensemble expérimental universitaire en 1984 à sa dénomination officielle en 2012. Su Wen-ching a écrit sur Kinmen avec « La légende du Lion de vent » ; la commande de l'Orchestre traditionnel de Taïwan, « Traverser les montagnes », a instauré un dialogue entre la musique Bunun et l'instrumentation traditionnelle, tout en suscitant des débats sur l'appropriation culturelle. Si l'erhu et le pipa restent inchangés, le répertoire s'est déplacé des fleuves Jaune et Yangtsé vers les brises marines de Kinmen et la chaîne centrale des montagnes."
 date: 2026-04-03
+category: 'Music'
 tags:
   [
-    'musique nationale',
     'musique traditionnelle',
-    'Orchestre national de Taipei',
+    'musique classique chinoise',
+    'Orchestre traditionnel de Taipei',
     'ethnomusicologie',
-    'métissage culturel',
+    'fusion culturelle',
   ]
 subcategory: '傳統音樂'
-category: 'Music'
 author: 'Taiwan.md Contributors'
 readingTime: 15
 featured: false
 lastVerified: 2026-04-03
+lastHumanReview: true
 sporeLinks:
   - id: 4
     platform: 'threads'
@@ -26,11 +27,10 @@ sporeLinks:
     date: '2026-04-04'
     url: 'https://x.com/taiwandotmd/status/2040438911697379383'
 translatedFrom: 'Music/台灣國樂.md'
-sourceCommitSha: 'dd39065b'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:e1bc3aa8197e4184'
 sourceBodyHash: 'sha256:c0bd2cc77ca9d51c'
-translatedAt: '2026-04-15T17:36:15+08:00'
-lastHumanReview: true
+translatedAt: '2026-12-16T05:49:29.297210+00:00'
 ---
 
 # La musique nationale taïwanaise : des sons insulaires nés d'instruments chinois
@@ -190,13 +190,13 @@ La question « la nation du guoyue, c'est laquelle ? » n'a peut-être jamais eu
 
 [^1]: [Orchestre de musique nationale de Taipei – Site officiel](https://www.tco.gov.taipei/) — politique de localisation du répertoire sous la direction de Chung Yiu-kwong
 
-[^2]: La vision de Chung Yiu-kwong sur la localisation du guoyue — voir [Revue Chuanyi : L'innovation dans le guoyue moderne, incarner la vitalité taïwanaise](https://magazine.ncfta.gov.tw/News_Content2.aspx?n=1931&s=82130)
+[^2]: [Revue Chuanyi : L'innovation dans le guoyue moderne, incarner la vitalité taïwanaise](https://magazine.ncfta.gov.tw/News_Content2.aspx?n=1931&s=82130) — La vision de Chung Yiu-kwong sur la localisation du guoyue — voir
 
 [^3]: [Archives nationales : Documents historiques sur le Grand Retrait de 1949](https://www.drnh.gov.tw/) — Estimation de la population relocalisée à Taïwan : 1,2 à 2 millions de personnes
 
-[^4]: Liu Tianhua (1895-1932) a proposé le concept de la « Société pour l'amélioration de la musique nationale » — voir [Base de données des portraits de musiciens de Taïwan](https://musiciantw.ncfta.gov.tw/)
+[^4]: [Base de données des portraits de musiciens de Taïwan](https://musiciantw.ncfta.gov.tw/) — Liu Tianhua (1895-1932) a proposé le concept de la « Société pour l'amélioration de la musique nationale » — voir
 
-[^5]: Le développement de l'enseignement de la musique occidentale à Taïwan sous l'ère japonaise — voir [Base de données des portraits de musiciens de Taïwan : Éducation musicale à l'époque japonaise](https://musiciantw.ncfta.gov.tw/)
+[^5]: [Base de données des portraits de musiciens de Taïwan : Éducation musicale à l'époque japonaise](https://musiciantw.ncfta.gov.tw/) — Le développement de l'enseignement de la musique occidentale à Taïwan sous l'ère japonaise — voir
 
 [^6]: [Historique du Département de musique chinoise de l'Université nationale des arts de Taïwan](https://music.ntua.edu.tw/) — [Historique de l'Académie nationale des arts du spectacle de Taïwan](https://www.tcpa.edu.tw/) — Voir le lien original pour des informations supplémentaires
 
@@ -216,11 +216,11 @@ La question « la nation du guoyue, c'est laquelle ? » n'a peut-être jamais eu
 
 [^14]: [Su Wen-ching — Wikipédia](https://zh.wikipedia.org/wiki/%E8%98%87%E6%96%87%E6%85%B6) — article Wikipédia
 
-[^15]: Liste des œuvres principales de Su Wen-ching — voir [Su Wen-ching — Wikipédia](https://zh.wikipedia.org/wiki/%E8%98%87%E6%96%87%E6%85%B6)
+[^15]: [Su Wen-ching — Wikipédia](https://zh.wikipedia.org/wiki/%E8%98%87%E6%96%87%E6%85%B6) — Liste des œuvres principales de Su Wen-ching — voir
 
 [^16]: [Revue Chuanyi : L'innovation dans le guoyue moderne, incarner la vitalité taïwanaise](https://magazine.ncfta.gov.tw/News_Content2.aspx?n=1931&s=82130) — Voir le lien original pour des informations supplémentaires
 
-[^17]: La légende du Fengshiye de Su Wen-ching s'inspire de la culture des lions protecteurs de Kinmen — voir [Base de données des portraits de musiciens de Taïwan : Su Wen-ching](https://musiciantw.ncfta.gov.tw/)
+[^17]: [Base de données des portraits de musiciens de Taïwan : Su Wen-ching](https://musiciantw.ncfta.gov.tw/) — La légende du Fengshiye de Su Wen-ching s'inspire de la culture des lions protecteurs de Kinmen — voir
 
 [^18]: La Hirondelle est une pièce imposée courante dans les concours de guoyue à Taïwan — voir les annonces de pièces imposées dans les concours scolaires de musique nationaux par comté
 
@@ -228,15 +228,15 @@ La question « la nation du guoyue, c'est laquelle ? » n'a peut-être jamais eu
 
 [^20]: [Présentation de la formation de l'Orchestre de musique nationale de Taipei](https://www.tco.gov.taipei/) — environ 70 musiciens
 
-[^21]: Contexte du développement de l'orchestre national instrumental en Chine continentale — voir [Musique nationale de la République de Chine — Wikipédia](https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%9C%8B%E6%A8%82)
+[^21]: [Musique nationale de la République de Chine — Wikipédia](https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%9C%8B%E6%A8%82) — Contexte du développement de l'orchestre national instrumental en Chine continentale — voir
 
 [^22]: L'influence de la musique japonaise hogaku sur le guoyue taïwanais est évoquée dans plusieurs articles de revues musicologiques taïwanaises, mais les études systématiques restent à compléter
 
-[^23]: Répertoire récent de l'Orchestre national de musique nationale de Taïwan — voir [Informations sur les programmes du NCO](https://nco.ncfta.gov.tw/)
+[^23]: [Informations sur les programmes du NCO](https://nco.ncfta.gov.tw/) — Répertoire récent de l'Orchestre national de musique nationale de Taïwan — voir
 
-[^24]: Les différences de contexte politique entre les termes guoyue, minyue et zhongyue — voir [Musique nationale de la République de Chine — Wikipédia](https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%9C%8B%E6%A8%82)
+[^24]: [Musique nationale de la République de Chine — Wikipédia](https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%9C%8B%E6%A8%82) — Les différences de contexte politique entre les termes guoyue, minyue et zhongyue — voir
 
-[^25]: La technique vocale de partiels du pasibutbut bunun est considérée par la musicologie internationale comme une tradition polyphonique unique — voir [Enregistrements UNESCO correspondants](https://ich.unesco.org/)
+[^25]: [Enregistrements UNESCO correspondants](https://ich.unesco.org/) — La technique vocale de partiels du pasibutbut bunun est considérée par la musicologie internationale comme une tradition polyphonique unique — voir
 
 [^26]: [Orchestre national de musique nationale de Taïwan : Présentation de Traversée des crêtes et Où est Mauliyav ?](https://nco.ncfta.gov.tw/) — Voir le lien original pour les informations du programme complémentaire
 
@@ -254,7 +254,7 @@ La question « la nation du guoyue, c'est laquelle ? » n'a peut-être jamais eu
 
 [^33]: L'enseignement de la musique dans les établissements secondaires taïwanais est principalement fondé sur la théorie musicale occidentale ; l'éducation au guoyue est en grande partie assurée par des clubs parascolaires ou des cours privés
 
-[^34]: Les tentatives de représentations en ligne des orchestres de guoyue taïwanais pendant la pandémie — voir [Chaîne YouTube du TCO](https://www.youtube.com/@taborchestra)
+[^34]: [Chaîne YouTube du TCO](https://www.youtube.com/@taborchestra) — Les tentatives de représentations en ligne des orchestres de guoyue taïwanais pendant la pandémie — voir
 
 [^35]: Données de l'enquête du ministère de la Culture sur le public des arts du spectacle — les chiffres précis doivent être vérifiés sur les publications officielles du ministère. Les chiffres ici sont des estimations de tendance
 

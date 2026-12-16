@@ -1,10 +1,10 @@
 ---
-title: 'Le climat de Taïwan'
-description: "Les précipitations annuelles atteignent 2,5 fois la moyenne mondiale, et pourtant Taïwan figure parmi les vingt pays les plus touchés par le stress hydrique — le climat de l'île n'est pas ce que vous imaginez"
+title: 'Climat de Taïwan'
+description: "Une île à forte pluviométrie mais en situation de pénurie d'eau. Avec une moyenne annuelle de 2 500 mm, soit 2,5 fois la moyenne mondiale, 80 % de ces précipitations se concentrent entre mai et octobre. En raison d'un relief escarpé et de courants rapides, Taïwan figure parmi les 20 pays les plus touchés par le stress hydrique au monde. La saison des pluies de Meiyu représente 15 % à 20 % des précipitations annuelles, tandis que les typhons en constituent 30 % à 40 %, servant à la fois de mécanisme de remplissage des réservoirs et de source de catastrophes. Lors du typhon Morakot en 2009, Alishan a enregistré 1 403 mm de pluie en 24 heures, et la grande sécheresse centenaire de 2021 a réduit la capacité du réservoir de Zengwen à moins de 5 %. L'alternance entre pluies abondantes et sécheresses force Taïwan à repenser la répartition de ses ressources en eau."
 date: 2026-03-31
-tags: [géographie, climat, typhons, pluies de prune, changement climatique]
-subcategory: '氣候與溫泉'
 category: 'Geography'
+tags: ['Géographie', 'Climat', 'Typhon', 'Meiyu', 'Changement climatique']
+subcategory: '氣候與溫泉'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-03-31
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/氣候.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:0275e27f1a1e4e68'
 sourceBodyHash: 'sha256:c3a7643c439033af'
-translatedAt: 2026-05-16T22:23:45Z
+translatedAt: '2026-12-16T05:59:17.750494+00:00'
 ---
 
 # Le climat de Taïwan

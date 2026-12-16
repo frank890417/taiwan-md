@@ -1,6 +1,6 @@
 ---
-title: "La musique indépendante à Taïwan : comment un disquaire incapable de payer des salaires a ouvert les oreilles d'une île"
-description: "De l'aventure risquée de Crystal Records endetté de 300 000 NT$ au premier pressage de No Party for Cao Dong écoulé dans un café, 35 ans de musique indépendante à Taïwan ne racontent pas une revanche mais le pari tenace d'une poignée de gens pour que « les sons invisibles soient entendus »."
+title: "Musique indépendante à Taïwan : comment un magasin de disques incapable de payer ses salaires a ouvert les oreilles d'une île entière"
+description: "Un magasin de disques qui ne peut pas verser de salaires, mais qui a fait germer tout l'écosystème musical de l'île : en 1986, Ren Jiang-da a emprunté NT$300 000 pour reprendre Crystal Records ; presque chaque album était déficitaire, pourtant il a révélé Wu Bai et Shinlin. Quarante ans plus fois, il a propulsé No Party for Dongko, qui ne se vendait que dans les cafés et librairies indépendantes, au titre d'album de l'année aux Golden Melody Awards, et a porté Sunset Rollercoaster, un groupe chantant exclusivement en anglais, jusqu'à Coachella. La scène underground a existé pendant 17 ans alors que son enregistrement officiel indiquait une simple boutique de boissons ; ce n'est qu'en 2010, avec la création des Golden Indie Music Awards, que l'État a commencé à récompenser les courants non mainstream. Ce relais qui ne s'interrompt jamais ne repose pas sur la taille de l'industrie, mais sur la capacité à faire entendre des voix invisibles."
 date: 2026-03-29
 category: 'Music'
 tags:
@@ -9,7 +9,7 @@ tags:
     'groupes underground',
     'rock',
     'live house',
-    'labels indépendants',
+    'label indépendant',
     'industrie musicale',
   ]
 subcategory: '獨立與搖滾'
@@ -22,10 +22,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣獨立音樂.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:88bdd9265e767c1e'
 sourceBodyHash: 'sha256:b695b6de4e086708'
-translatedAt: '2026-11-23T08:46:41+08:00'
+translatedAt: '2026-12-16T06:24:50.712753+00:00'
 ---
 
 **Aperçu en 30 secondes : en 1986, le métis coréo-japonais Ren Chi-ta emprunte 300 000 NT$ pour reprendre un disquaire au bord de la faillite et commence à importer à Taïwan « la musique que personne ne veut écouter ». Quarante ans plus tard, l'écosystème né de ce disquaire (live houses, labels indépendants, StreetVoice, Golden Melody Awards for Independent Music) a propulsé un groupe vendant ses disques dans un café vers le Golden Melody Award du meilleur album de l'année, et un groupe taïpeïen chantant entièrement en anglais sur la scène de Coachella. Quarante ans de musique indépendante à Taïwan, c'est une course de relais sans ligne d'arrivée : chaque relayeur court à en perdre le souffle, chaque relayeur croit que tout va s'effondrer, mais le témoin ne tombe jamais.**

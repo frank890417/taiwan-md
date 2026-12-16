@@ -1,33 +1,34 @@
 ---
-title: 'Ruraux en armes'
-description: "« Jiang Yuda et sa musique folk ont chanté dix ans sur les lieux de contestation, puis sont retournés dans leur village natal de Changhua, où ils ont perdu toute capacité créative pendant deux ans — il dit que c'est à ce moment-là qu'il a été le plus révolutionnaire. »"
+title: 'Rural Armed Youth'
+description: "Un groupe de folk engagé dans les mouvements pour la terre. Rural Armed Youth a été fondé en 2007 par Jiang Yu-da, originaire de Tanaka à Changhua. Leurs chansons résonnent depuis l'asile de Lesheng et le village de San'ong jusqu'à la pharmacie Zhang de Dapu à Miaoli. En 2014, leur titre « La ville qui a perdu la mémoire » a remporté le prix de la meilleure chanson folk aux Golden Indie Music Awards. Après son retour à Ershui, Changhua en 2015, Ada n'a pas réussi à écrire une seule chanson pendant deux ans, jusqu'à ce que l'album « Racines » soit nommé Meilleur album en taïwanais et Album de l'année aux Golden Melody Awards en 2017. Pour lui, quitter la rue ne signifie pas se retirer : préserver les voix rurales qui disparaissent au cœur des champs est la même chose que chanter sur Ketagalan Boulevard autrefois ; c'est une forme de révolution plus concentrée."
 date: 2026-04-27
-category: Music
+category: 'Music'
 tags:
   [
-    'Ruraux en armes',
-    'Jiang Yuda',
+    'Rural Armed Youth',
+    'Jiang Yu-da',
     'Ada',
-    'musique folk',
-    'mouvement social',
-    'questions foncières',
-    'Léshēng (zh only)',
-    'Incident de Dàpǔ (zh only)',
-    'musique indépendante',
+    'Folk',
+    'Mouvements sociaux',
+    'Questions foncières',
+    'Asile de Lesheng',
+    'Incident de Dapu',
+    'Musique indépendante',
     'Golden Melody Awards',
   ]
-readingTime: 8min
-lastVerified: 2026-04-27
-lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: Music/農村武裝青年.md
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:eb6f1df3d28721d6'
-sourceBodyHash: 'sha256:a7bd89eaeb441ced'
-translatedAt: '2026-05-16T22:35:54Z'
+subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
 featured: false
+lastVerified: 2026-04-27
+lastHumanReview: false
+readingTime: '8min'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Music/農村武裝青年.md'
+sourceCommitSha: '1ae67afd34'
+sourceContentHash: 'sha256:eb6f1df3d28721d6'
+sourceBodyHash: 'sha256:a7bd89eaeb441ced'
+translatedAt: '2026-12-16T06:12:16.302890+00:00'
 ---
 
 # Ruraux en armes

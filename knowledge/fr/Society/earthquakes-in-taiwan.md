@@ -1,15 +1,15 @@
 ---
-title: "Séismes : la mémoire d'une île qui danse avec le Bœuf de Terre"
-description: 'Pourquoi les étrangers sont-ils terrifiés alors que les Taïwanais se demandent seulement si leur soupe instantanée a trop cuit ? Des « poils poussant du sol » sous la dynastie Qing aux 102 secondes du séisme du 21 septembre 1999, découvrez comment cette île a intégré la catastrophe dans son quotidien.'
+title: "Séismes : les souvenirs d'une île dansant avec le taureau de terre"
+description: "Située à la jonction des plaques tectoniques, Taïwan est passée des phénomènes étranges de l'époque coloniale Qing aux légendes du « retournement du taureau de terre », avant que la première station météorologique de Taipei n'introduise l'observation scientifique avec son premier sismographe en 1897. Le séisme de Hsinchu-Taichung en 1935 a causé 3 276 décès, tandis que le grand séisme de 921 en 1999 a secoué l'île pendant 102 secondes, coûtant la vie à 2 415 personnes et entraînant une refonte des réglementations sur la prévention des catastrophes et les normes de construction. Des exercices de protection « se baisser, s'abriter, s'agripper » pratiqués dès l'école primaire aux alertes nationales sur les téléphones portables, le calme des Taïwanais n'est pas de l'insouciance, mais une préparation à la survie pour coexister avec les secousses."
 date: 2026-04-17
 category: 'Society'
 tags:
   [
-    'culture',
-    'quotidien',
-    'histoire',
-    'mémoire des catastrophes',
-    'légende du Bœuf de Terre',
+    'Culture',
+    'Vie quotidienne',
+    'Histoire',
+    'Mémoire des catastrophes',
+    'Légende du taureau de terre',
   ]
 subcategory: '社會韌性'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/地震.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:eb48495c8ad7ee41'
 sourceBodyHash: 'sha256:58b5b912b5042f24'
-translatedAt: '2026-11-04T18:56:25.458957+00:00'
+translatedAt: '2026-12-16T06:15:03.163244+00:00'
 ---
 
 > **En 30 secondes :** Taïwan se situe à la frontière de plaques tectoniques : les séismes font partie du destin de cet archipel. Cet article part de la légende autochtone du « Bœuf de Terre qui se retourne », traverse les chroniques de phénomènes étranges sous la dynastie Qing jusqu'au tournant institutionnel du séisme du 21 septembre 1999, pour examiner comment les Taïwanais sont passés de la peur à la « sérénité » et ont bâti, dans les secousses, une résilience antisismique de classe mondiale.

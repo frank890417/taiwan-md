@@ -1,30 +1,30 @@
 ---
-title: 'Topographie et géologie de Taïwan'
-description: "Une île de 6 millions d'années qui renferme des mémoires vieilles de 200 millions d'années — le miracle d'une des chaînes de montagnes les plus jeunes et de la collision tectonique la plus violente du globe"
+title: 'Relief et géologie'
+description: "Frontière de collision des plaques tectoniques, Taïwan, cette île jeune d'environ 6 millions d'années, conserve des roches anciennes de plus de 200 millions d'années. La plaque de la mer des Philippines se déplace vers le nord-ouest de 8,2 cm par an, la chaîne centrale s'élève d'environ 5 à 8 mm par an, créant cinq grandes chaînes de montagnes, 36 failles actives et plus de 150 zones de sources thermales naturelles ; l'île entière enregistre environ 40 000 séismes par an, dont environ 1 000 sont ressentis. Du marbre de Taroko aux sources de boue de Guanziling, la géologie intense est à la fois source de catastrophes, mais aussi de recherche scientifique, de tourisme et de ressources géothermiques ; les Taïwanais ne peuvent qu'apprendre à cohabiter avec la Terre sur cette île qui ne cesse de grandir."
 date: 2026-03-23
+category: 'Geography'
 tags:
   [
-    géographie,
-    géologie,
-    tectonique des plaques,
-    orogénèse,
-    séismes,
-    sources thermales,
+    'Géographie',
+    'Géologie',
+    'Mouvement des plaques',
+    'Orogénèse',
+    'Séismes',
+    'Sources thermales',
   ]
 subcategory: '氣候與溫泉'
-category: 'Geography'
 author: 'Taiwan.md'
-readingTime: 8
+featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/地形與地質.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:1c19912f3b7cdf1b'
 sourceBodyHash: 'sha256:ff4a4e3156ba7d86'
-translatedAt: '2026-04-15T17:33:45+08:00'
-featured: false
+translatedAt: '2026-12-16T06:08:56.172462+00:00'
 ---
 
 > **Vue d'ensemble en 30 secondes :** Taïwan est l'une des chaînes de montagnes les plus jeunes du monde, et pourtant l'île conserve des roches vieilles de plus de 200 millions d'années.

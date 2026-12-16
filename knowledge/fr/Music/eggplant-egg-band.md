@@ -1,14 +1,14 @@
 ---
-title: 'EggPlantEgg — le groupe qui a réinventé la chanson taïwanaise'
-description: 'Avec leur rock « romantisme taïwanais » et leur récit du vagabond contemporain, les EggPlantEgg ont libéré la chanson en langue taïwanaise de ses clichés mélancoliques, lui insufflant une vitalité nouvelle et une identité culturelle forte. Leur succès redéfinit le visage actuel de la pop taïwanaise.'
+title: 'EggPlantEgg'
+description: "Groupe de rock romantique taïwanais, EggPlantEgg formé en 2012 à Taipei, a conquis le marché de la nouvelle génération avec des chansons en taïwanais et des récits de « bad boys ». En 2017, leur premier album « Cartoon Character » a remporté le prix du meilleur nouvel artiste et du meilleur album taïwanais lors de la 29e cérémonie des Golden Melody Awards ; la trilogie de clips « Bad Boy » a transformé le « bad boy » en symbole de loyauté et de passion. En 2022, ils ont de nouveau remporté le prix de la chanson de l'année avec le thème du film « When a Man Falls in Love », « Love Is Greater Than I Imagined », mais la même année, le groupe a fait une pause temporaire en raison de dommages aux cordes vocales du chanteur. Ils ont montré que les chansons taïwanaises ne sont pas seulement mélancoliques, mais peuvent aussi être rock et romantiques ; cependant, l'avenir du groupe reste incertain, et on ne sait pas si le prochain chapitre pourra être écrit."
 date: 2026-04-05
 category: 'Music'
 tags:
   [
     'musique indépendante',
     'Golden Melody Awards',
-    'pop taïwanaise',
-    'trilogie du flâneur',
+    'pop taïwanais',
+    'trilogie « Bad Boy »',
     'culture taïwanaise',
     'rock',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Music/茄子蛋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:1be7230ba8a26470'
 sourceBodyHash: 'sha256:448d367a49551ee8'
-translatedAt: '2026-11-04T16:07:09.544100+00:00'
+translatedAt: '2026-12-16T06:18:51.678682+00:00'
 ---
 
 # EggPlantEgg

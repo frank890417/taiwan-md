@@ -1,18 +1,18 @@
 ---
-title: 'L''évolution de la musique chanteée en taïwanais : du "chansons d''ouvriers" à la mode des "bourgeois branchés"'
-description: "Suivre l'évolution de la musique chanteée en taïwanais, des années Nakashi, Hong Yifeng, Jody Chiang, jusqu'aux groupes Eggplant Egg, Sorry Youth, et d'autres nouvelles générations, explorant comment la musique en taïwanais a retrouvé l'identité des jeunes générations"
+title: "L'évolution de la chanson taïwanaise en taïwanais : de la « chanson de papy » au nouveau favori des branchés, un renversement d'identité"
+description: "La musique populaire en taïwanais, née des chanteurs ambulants nakasi d'après-guerre ; Hong Yi-feng a introduit les chants de rue dans l'industrie du disque, Wen Xia a laissé des classiques par ses créations. En 1972, les programmes en taïwanais à la télévision étaient limités à une heure par jour par chaîne, les chansons en taïwanais à deux par jour ; en 1976, la « Loi sur la radiodiffusion et la télévision » exigea une réduction progressive des dialectes, mais les fêtes de temples et le chant ambulant ont pourtant perpétué la tradition. Jiang Hui s'est fait connaître avec « Le rivage de la séparation », et en 2005 a remporté le premier Golden Melody Award du meilleur album en taïwanais avec « Je t'aime » ; EggPlantEgg, Sorry Youth et Kivi ont ensuite attiré les jeunes avec le rock, l'électronique et le collage multilingue, transformant la « chanson de papy » en langage créatif d'identité culturelle."
 date: 2026-03-19
 category: 'Music'
 tags:
   [
-    'musique chanteée en taïwanais',
-    'Nakashi',
-    'Hong Yifeng',
-    'Jody Chiang',
-    'Eggplant Egg',
+    'Chansons en taïwanais',
+    'Nakasi',
+    'Hong Yi-feng',
+    'Jiang Hui',
+    'EggPlantEgg',
     'Sorry Youth',
-    'Collage',
-    'prix du disque national',
+    'Kivi',
+    'Golden Melody Awards',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣台語歌曲演進.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:d424949afdcc0ad2'
 sourceBodyHash: 'sha256:f3b6a62bd1b3e3fe'
-translatedAt: '2026-11-17T19:25:29.907512+00:00'
+translatedAt: '2026-12-16T05:54:53.755185+00:00'
 ---
 
 # L'évolution de la musique chanteée en taïwanais : du "chansons d'ouvriers" à la mode des "bourgeois branchés"

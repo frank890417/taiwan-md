@@ -1,29 +1,29 @@
 ---
-title: 'Wistron — Pionnier de la transformation de la sous-traitance mondiale'
-description: "Géant industriel né de la scission d'Acer, dont le chiffre d'affaires annuel dépasse le billion de dollars taïwanais ; selon le rapport le plus récent de 2025, il s'est hissé au rang de deuxième plus grand EMS mondial, et constitue un partenaire de fabrication essentiel derrière l'iPhone et les ordinateurs Dell"
+title: 'Wistron - Pionnier de la transformation de la fabrication mondiale'
+description: "Géant de la sous-traitance issu d'une scission d'Acer, Wistron a été fondé en 2001 par Lin Xian-ming après son détachement de la division de fabrication d'Acer. En 2024, son chiffre d'affaires a franchi la barre historique du billion pour atteindre NT$ 1,0049 billion, avec un bénéfice net de NT$ 17,4 milliards, soit un record sur 10 ans. L'entreprise emploie environ 85 000 personnes dans le monde. Selon les rapports de 2025, elle est le deuxième plus grand EMS mondial après Foxconn. Ses bases de production sont réparties dans 7 pays, dont Taïwan, la Chine continentale et l'Inde ; elle assemble des iPhone à Chennai depuis 2017. Son déploiement multinational constitue un rempart face à la restructuration des chaînes d'approvisionnement, bien que la concentration de ses clients, Dell et Apple représentant ensemble environ 55 % de son chiffre d'affaires, demeure un défi majeur."
 date: 2026-03-20
-author: 'Taiwan.md'
 category: 'Economy'
-subcategory: '企業列傳'
 tags:
   [
-    'Economy',
+    'Économie',
     'Entreprise',
     'Sous-traitance électronique',
     'Industrie manufacturière',
     'ODM',
   ]
+subcategory: '企業列傳'
+author: 'Taiwan.md'
 readingTime: 8
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：緯創資通.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:a7fa219e195d7594'
 sourceBodyHash: 'sha256:ea0e1cf2dc2589bd'
-translatedAt: '2026-07-06T16:37:48Z'
+translatedAt: '2026-12-16T06:04:22.118047+00:00'
 ---
 
 > **Aperçu en 30 secondes**
