@@ -1,28 +1,29 @@
 ---
-title: 'Tradisi Pernikahan, Pemakaman, Perayaan, dan Ritus Kehidupan di Taiwan'
-description: 'Dari dua belas hantaran pertunangan hingga budaya jamuan ban-doh, menelusuri cara ritus kehidupan Taiwan menemukan keseimbangan antara tradisi dan modernitas'
-date: '2026-03-18'
-author: 'Taiwan.md'
+title: 'Tradisi Pernikahan, Kematian, dan Perayaan Hidup di Taiwan'
+description: 'Sisi kemanusiaan Taiwan dalam amplop merah dan putih, menggunakan ritual untuk menandai tahapan kehidupan: upacara Zhuazhou saat usia satu tahun, perayaan Sweet Sixteen pada tanggal 7 bulan 7 kalender lunar di Tainan, dua belas tata cara pertunangan, budaya perjamuan Banzhuo, hingga prosesi pemakaman. Tradisi ini berakar pada budaya Hokkien dengan perpaduan tradisi Hakka, penduduk asli, dan pendatang dari Tiongkok daratan; tingkat kremasi kini telah melampaui 90%, surat wasiat hidup (living will) mulai populer sejak tahun 1990-an, sementara budaya Banzhuo menjadi umum pada tahun 1970-an seiring dengan pertumbuhan ekonomi. Di balik jumlah uang dalam amplop merah terdapat perhitungan relasi sosial yang dipahami semua orang. Ritual-ritual ini adalah pintu masuk untuk memahami dinamika hubungan antarmanusia di Taiwan: bentuknya dapat disederhanakan, namun nilai etika dan hubungan sosial akan selalu abadi.'
+date: 2026-03-18
 category: 'Culture'
-subcategory: '節慶與禮俗'
 tags:
   [
-    'pernikahan',
-    'pemakaman',
-    'ritus kehidupan',
-    'budaya jamuan ban-doh',
-    'adat tradisional',
-    'transformasi modern',
+    'Pernikahan',
+    'Pemakaman',
+    'Tradisi Kehidupan',
+    'Budaya Banzhuo',
+    'Adat Tradisional',
+    'Transformasi Modern',
   ]
-readingTime: '14'
-lastVerified: '2026-03-19'
-lastHumanReview: 'true'
+subcategory: '節慶與禮俗'
+author: 'Taiwan.md'
+difficulty: 'beginner'
+readingTime: 14
 featured: true
+lastVerified: 2026-03-19
+lastHumanReview: true
 translatedFrom: 'Culture/台灣婚喪喜慶與人生禮俗.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:23a33f282c63dd9f'
 sourceBodyHash: 'sha256:b2520a23c500cf3f'
-translatedAt: '2026-07-18T18:59:53+08:00'
+translatedAt: '2026-12-16T09:07:08.195586+00:00'
 ---
 
 # Tradisi Pernikahan, Pemakaman, Perayaan, dan Ritus Kehidupan di Taiwan

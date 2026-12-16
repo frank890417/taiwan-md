@@ -1,17 +1,17 @@
 ---
-title: 'Budaya KTV Taiwan: Dari Haoledi Qian Gui ke Era Perubahan Sosial Ruang Privat'
-description: 'Menjelajahi perkembangan budaya KTV Taiwan, dari karaoke yang diperkenalkan dari Jepang hingga budaya ruang privat yang dilokalkan, era persaingan Haoledi dan Qian Gui, bagaimana papan peringkat pemilihan lagu menjadi indikator budaya pop, serta tantangan transformasi industri pasca-pandemi'
+title: 'Budaya KTV Taiwan: Perubahan Era dari Holiday dan Cashbox hingga Era Sosialisasi Ruang Privat'
+description: 'Sosialisasi dalam ruang privat yang unik di Taiwan; karaoke diperkenalkan dari Jepang pada tahun 1980-an. Cashbox memulai bisnisnya di Linsen North Road pada tahun 1989, sementara Holiday menetapkan model rantai ruang privat dengan sistem tarif berbasis waktu pada tahun 1993. Pada akhir 1990-an, terdapat lebih dari 200.000 ruang privat di seluruh Taiwan dengan omzet tahunan melebihi NT$50 miliar; kredibilitas tangga lagu karaoke bahkan melampaui daftar penjualan rekaman, sehingga memengaruhi strategi produksi label rekaman. Pada tahun 2019, dua raksasa industri mengumumkan merger, dan pada tahun 2020 pandemi COVID-19 memberikan dampak besar bagi industri ini, mendorong pelaku usaha beralih ke model hibrida dan digitalisasi. Di Taiwan, KTV lebih berfungsi sebagai "penyangga sosial", di mana kebutuhan untuk membuka percakapan melalui lagu tidak akan tergantikan oleh platform streaming.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
     'Budaya KTV',
     'Karaoke',
-    'Haoledi',
-    'Qian Gui',
+    'Holiday',
+    'Cashbox',
     'Budaya Ruang Privat',
     'Musik Populer',
-    'Budaya Sosial',
+    'Budaya Sosialisasi',
   ]
 subcategory: '音樂產業'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: 'db2633671'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:ca4313d4abe8702e'
 sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-07-29T00:43:06+08:00'
+translatedAt: '2026-12-16T09:17:44.340829+00:00'
 ---
 
 # Budaya KTV Taiwan: Dari Haoledi Qian Gui ke Era Perubahan Sosial Ruang Privat

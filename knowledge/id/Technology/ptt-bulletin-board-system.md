@@ -1,16 +1,16 @@
 ---
-title: 'PTT: Alun-alun Publik Paling Gigih di Taiwan'
-description: 'Sebuah BBS yang didirikan di asrama pada tahun 1995, tiga puluh tahun kemudian masih beroperasi dengan antarmuka teks murni, namun telah membentuk bahasa internet, diskusi politik, dan memori kolektif Taiwan secara mendalam.'
+title: 'PTT PTT: Alun-alun Publik Taiwan yang Paling Gigih'
+description: 'Berawal dari alun-alun publik yang tumbuh di asrama, Du Yi-chin mendirikan PTT pada tahun 1995 menggunakan komputer 486 di asrama putra nomor delapan. Selama tiga puluh tahun, platform ini mempertahankan otonomi mahasiswa, bersifat nirlaba, dan tidak menjual iklan, serta telah mengakumulasi lebih dari 1,5 juta akun terdaftar dan dua puluh ribu papan buletin. PTT memperkenalkan sistem registrasi nama yang lebih awal daripada mekanisme pemungutan suara Reddit, dan pada tahun 2014 menjadi pusat informasi serta mobilisasi bagi Gerakan Sunflower. Istilah "Xiangmin" (warga net) dan "Dai Feng Xiang" (mengarahkan opini) telah meresap ke dalam bahasa sehari-hari di Taiwan, bahkan digunakan oleh jurnalis sebagai sumber berita. Pada tahun 2018, karena keterlibatan akun palsu dalam berita bohong, peninjauan akun baru sempat dihentikan, yang secara efektif menutup pintu bagi generasi muda; namun setelah bangkitnya Threads, reaksi pertama untuk "melihat arah opini" telah berubah.'
 date: 2026-03-21
 category: 'Technology'
 tags:
   [
     'PTT',
     'BBS',
-    'budaya internet',
-    'xiangmin',
-    'demokrasi digital',
-    'media sosial',
+    'Budaya Internet',
+    'Xiangmin',
+    'Demokrasi Digital',
+    'Media Sosial',
   ]
 subcategory: '社群與數位文化'
 author: 'p3nchan'
@@ -20,10 +20,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Technology/PTT批踢踢.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:60611b82daa63ad0'
 sourceBodyHash: 'sha256:e00cdf61ff38750d'
-translatedAt: '2026-11-24T11:37:51+08:00'
+translatedAt: '2026-12-16T08:58:35.675407+00:00'
 ---
 
 # PTT PTT: Alun-alun Publik Paling Gigih di Taiwan

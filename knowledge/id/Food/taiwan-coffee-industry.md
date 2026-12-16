@@ -1,17 +1,17 @@
 ---
 title: 'Industri Kopi Taiwan'
-description: 'Dari 100 bibit De-hwa Trading Company pada 1884 hingga Piala Keunggulan (CoE) pertama pada 2024, bagaimana sebuah pulau membangun kerajaan kopi dengan impor 43.000 ton per tahun dalam 140 tahun'
+description: 'Negara konsumen kuat yang hampir tidak memproduksi biji kopi, dengan produksi lokal sekitar 800 metrik ton per tahun, namun volume impor mencapai 43.000 metrik ton, di mana produksi lokal hanya mencakup 1,8%. Dari pengenalan 100 bibit pohon oleh Perusahaan Deji pada tahun 1884 dan luas penanaman hampir 1.000 hektar pada tahun 1942, hingga menjadi negara ke-17 di dunia yang menyelenggarakan Cup of Excellence pada tahun 2024, Taiwan telah menempuh perjalanan evolusi rasa selama 140 tahun. Pada tahun 2016, Wu Ze-lin menjadi juara pertama Taiwan dalam World Coffee Masters, jumlah gerai Louisa Coffee melampaui Starbucks pada tahun 2019, dan City Cafe dari 7-11 bahkan telah menjual 280 juta cangkir per tahun sejak 2015, dengan total konsumsi di seluruh Taiwan mencapai 2,85 miliar cangkir per tahun. Daya beli adalah produktivitas, dan selera adalah daya saing.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
     'kopi',
-    'kopi Gukeng',
-    'kopi Alishan',
+    'Kopi Gukeng',
+    'Kopi Alishan',
     'Simple Kaffa',
-    'kopi gelombang ketiga',
+    'Gelombang Ketiga Kopi',
     'Cup of Excellence',
-    'kopi minimarket',
+    'Kopi Minimarket',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Food/台灣咖啡產業.md'
-sourceCommitSha: '2ce8b5e2a9'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:62e19be116816b0d'
 sourceBodyHash: 'sha256:4c6edcaca7eb6ea9'
-translatedAt: '2026-12-14T09:24:19+08:00'
+translatedAt: '2026-12-16T09:28:21.447515+00:00'
 ---
 
 # Industri Kopi Taiwan

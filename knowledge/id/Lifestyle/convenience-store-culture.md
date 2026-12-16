@@ -1,17 +1,17 @@
 ---
-title: 'Budaya Toko Kelontong Taiwan'
-description: 'Kerajaan toko kelontong dengan kepadatan global terdepan, inovasi lokal 7-Eleven dan FamilyMart, mendefinisikan gaya hidup modern'
+title: 'Budaya Minimarket di Taiwan'
+description: 'Memiliki kepadatan minimarket tertinggi kedua di dunia dengan rata-rata satu toko per 1.659 orang, jumlahnya mencapai 14.236 gerai di seluruh Taiwan pada tahun 2025, dengan Taipei sebagai wilayah terpadat pada tahun 2019 yakni 6,27 toko per kilometer persegi. Setelah pembukaan 7-ELEVEN pertama pada tahun 1980 yang sempat mengalami kerugian jangka panjang dan baru beroperasi 24 jam pada tahun 1983, kehadiran FamilyMart di Taiwan pada tahun 1988 menciptakan persaingan dua kekuatan besar. Minimarket telah berkembang dari sekadar tempat menjual camilan menjadi pusat gaya hidup yang menyediakan berbagai layanan seperti pembayaran tagihan, pengambilan paket, hingga pembelian tiket; bahkan onigiri dan oden baru tersedia pada tahun 1997. Lampu yang menyala di tengah malam bukan sekadar simbol bisnis, melainkan pengejaran ekstrem masyarakat Taiwan terhadap "kenyamanan" sekaligus cerminan dari masyarakat Taiwan modern.'
 date: 2026-03-19
 category: 'Lifestyle'
 tags:
   [
-    'kehidupan',
-    'toko kelontong',
-    '7-Eleven',
+    'Kehidupan',
+    'Minimarket',
+    '7-11',
     'FamilyMart',
-    'makanan segar',
-    'budaya toko kelontong',
-    'kehidupan modern',
+    'Makanan Segar',
+    'Budaya Minimarket',
+    'Kehidupan Modern',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣便利商店文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:33d2f6cba1a3b0f2'
 sourceBodyHash: 'sha256:9a55ab468883045f'
-translatedAt: '2026-11-17T18:52:04.883668+00:00'
+translatedAt: '2026-12-16T09:35:57.905208+00:00'
 ---
 
 # Budaya Toko Kelontong Taiwan

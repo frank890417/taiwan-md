@@ -1,16 +1,16 @@
 ---
 title: 'Budaya Festival Musik Taiwan: Mengapa Sebuah Pulau Membutuhkan Begitu Banyak Pesta Luar Ruangan'
-description: 'Dari panggung yang didirikan dua orang Amerika di pantai Kenting pada 1995, hingga lebih dari 50 festival musik setiap tahunnya di seluruh pulau. Kepadatan festival musik di Taiwan mungkin yang tertinggi di dunia, dan pelopornya bukanlah orang Taiwan.'
+description: 'Dengan lebih dari 50 ritual kolektif setiap tahunnya, festival musik di Taiwan bermula dari Spring Scream yang diadakan oleh dua orang Amerika di Kenting pada tahun 1995, dilanjutkan oleh pemerintah dengan Ocean Music Festival di Fulong pada tahun 2000, dan pada tahun 2006 vokalis Shin Lin Chang-zo mendirikan Megaport Festival di Kaohsiung. Untuk pulau seluas 36.000 kilometer persegi, kepadatan seperti ini tergolong tidak lazim di seluruh dunia, yang didorong oleh energi budaya pasca-pencabutan darurat militer, identitas kota, dan ekosistem musik independen. Meskipun Spring Scream berakhir pada 2019, Awakening Music Festival yang dikelola siswa SMA mengalami kebangkrutan, dan Megaport Festival sempat terhenti, namun setelah pandemi justru muncul lebih banyak festival baru: dorongan untuk mengadakan festival bukanlah kalkulasi bisnis, melainkan cara anak muda memastikan bahwa mereka benar-benar hidup di luar ruangan.'
 date: 2026-03-29
 category: 'Music'
 tags:
   [
-    'Festival Musik',
+    'festival musik',
     'Spring Scream',
-    'Hohaiyan Rock Festival',
+    'Ocean Music Festival',
     'Megaport Festival',
-    'Musik Independen',
-    'Budaya Pemuda',
+    'musik independen',
+    'budaya pemuda',
   ]
 subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂祭文化.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fcba920b4b1dd60a'
 sourceBodyHash: 'sha256:196678b77f10940a'
-translatedAt: '2026-12-02T14:53:26+08:00'
+translatedAt: '2026-12-16T09:25:19.402153+00:00'
 ---
 
 **Budaya festival musik di Taiwan dimulai dari sebuah panggung sederhana yang didirikan oleh dua orang Amerika di Kenting pada tahun 1995. Dalam tiga dekade, hal ini telah berevolusi menjadi berbagai "spesies" yang sangat berbeda seperti Spring Scream, Hohaiyan Rock Festival, dan Megaport Festival. Memasuki era 2020-an, pulau dengan luas area yang lebih kecil dari Belanda ini menyelenggarakan lebih dari 50 festival musik setiap tahunnya. Skala ini tidak dapat dijelaskan hanya melalui permintaan pasar; ini lebih menyerupai sebuah ritual kolektif: cara satu generasi menemukan suara mereka di luar ruangan.**

@@ -1,9 +1,9 @@
 ---
-title: 'Hotpot Taiwan: Sejarah Evolusi Rasa Pulau yang Menyentuh Jiwa dalam Satu Panci'
-description: 'Dari simbol peradaban di masa kolonial hingga makanan khas nasional hari ini, hotpot Taiwan bukan hanya evolusi selera, melainkan cerminan perubahan sosial dan perpaduan etnis.'
+title: 'Hot Pot Taiwan: Sejarah Evolusi Cita Rasa Pulau dalam Satu Panci'
+description: "Kuliner nasional yang menyatukan rasa dalam satu panci, dengan nilai produksi tahunan mencapai puluhan miliar NT$. Pada tahun 1926, Yu Shuishèng dari Gangshan mulai menjajakan daging kambing dengan pikulan, membuka salah satu kedai hot pot gaya Taiwan tertua yang masih ada, Daxin Lamb Hot Pot. Selama masa penjajahan Jepang, metode memasak 'chushao' menjadi tren dan dianggap sebagai 'makanan beradab'. Setelah tahun 1949, imigran dari berbagai provinsi membawa masuk hot pot mala dan dabianlu, sementara saus satay Teochew mengalami 'lokalisasi ulang' hingga menjadi saus cocolan yang ikonik. Pada tahun 1979, Jiang Luning, koki pribadi Chiang Kai-shek, membuka kedai hot pot mala pertama di Taiwan bernama 'Ning Ji', dan pada tahun 1981, Tianxi Mini Hot Pot memulai era satu orang satu panci. Evolusi hot pot merupakan mikrokosmos dari perubahan sosial dan asimilasi etnis di pulau ini."
 date: 2026-04-18
 category: 'Food'
-tags: ['hotpot', 'kuliner Taiwan', 'saus sa-cha', 'budaya kuliner']
+tags: ['Hot Pot', 'Kuliner Taiwan', 'Saus Satay', 'Budaya Makan']
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/台灣火鍋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:94b3cc7ad435a8c7'
 sourceBodyHash: 'sha256:e301e6416dd3bfb4'
-translatedAt: '2026-11-05T00:30:45.164361+00:00'
+translatedAt: '2026-12-16T09:43:35.570879+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pasar hotpot Taiwan bernilai puluhan miliar per tahun, bukan hanya makanan nasional yang menghangatkan badan di musim dingin, melainkan budaya kuliner yang cocok untuk empat musim. Mulai dari "chúshāo" (sukiyaki) era pendudukan Jepang hingga beragam hotpot yang dibawa pengungsi pasca-perang, sampai hotpot personal dan hotpot premium masa kini, sejarah evolusi hotpot Taiwan memantulkan perubahan sosial dan perpaduan etnis pulau ini, akhirnya menghasilkan "rasa Taiwan" yang unik.

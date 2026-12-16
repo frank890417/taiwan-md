@@ -1,16 +1,16 @@
 ---
-title: 'Musik Elektronik dan Budaya Pesta di Taiwan: Dari Rave Bawah Tanah hingga Panggung Internasional'
-description: 'Bagaimana musik elektronik Taiwan berevolusi dari budaya rave tahun 1990-an menuju festival besar, melahirkan DJ kelas dunia dan label independen.'
+title: 'Musik Elektronik dan Budaya Pesta Taiwan: Dari Rave Bawah Tanah hingga Panggung Internasional'
+description: 'Sejarah skena musik elektronik Taiwan adalah proses tiga dekade dari gerakan bawah tanah menuju panggung internasional: pada tahun 1995, rave luar ruangan pertama muncul di Jalur Irigasi Erzhong; pada tahun 1998, klub ikonik TeXound bangkit, namun harus tutup pada tahun 2003 akibat inspeksi ketat oleh pihak kepolisian, yang memisahkan jalur antara skena bawah tanah dan klub malam komersial. Pada tahun 2017, Looptopia menjadi festival musik elektronik lokal multi-hari dan multi-panggung pertama di Taiwan dengan kehadiran 32.000 orang pada edisi pertamanya; DJ seperti Sonia Calico dan RayRay tampil di luar negeri serta mengikuti kompetisi, Meuko! Meuko! menarik perhatian internasional melalui musik elektronik eksperimental, sementara kosakata lokal dari "musik elektronik gaya Taiwan" terus berkembang.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
-    'musik elektronik',
-    'rave',
-    'budaya pesta',
+    'Musik Elektronik',
+    'Rave',
+    'Budaya Pesta',
     'DJ',
-    'festival musik elektronik',
-    'musik bawah tanah',
+    'Festival Musik Elektronik',
+    'Musik Bawah Tanah',
   ]
 subcategory: '電子與實驗'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣電子音樂與派對文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f8d93a4a9320d691'
 sourceBodyHash: 'sha256:2195da25b78144be'
-translatedAt: '2026-11-17T23:16:30.766283+00:00'
+translatedAt: '2026-12-16T08:54:54.612877+00:00'
 ---
 
 # Musik Elektronik dan Budaya Pesta di Taiwan: Dari Rave Bawah Tanah hingga Panggung Internasional

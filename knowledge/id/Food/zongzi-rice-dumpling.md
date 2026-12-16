@@ -1,17 +1,17 @@
 ---
-title: 'Zongzi'
-description: 'Zongzi Taiwan bukan sekadar satu jenis makanan, melainkan empat kenangan pulau yang berbeda bertumpuk: Hokkien, Hakka, Waisheng, dan Suku Asli Taiwan; setiap gigitan adalah jejak perjalanan leluhur.'
+title: 'Zongzi (Bakcang)'
+description: 'Simbol Festival Perahu Naga di Taiwan, sebutir zongzi menumpuk memori dari empat kelompok etnis: perbedaan antara zongzi utara dan selatan yang dibedakan melalui metode "selatan direbus, utara dikukus" berkaitan dengan identitas lokal, bukan etnis; setelah tahun 1949, zongzi Huzhou dan zongzi Guangdong masuk bersama warga militer dari provinsi luar ke desa-desa veteran (juancun); zongzi sayur Tainan hanya menggunakan ketan, kacang tanah, dan air daun yue tao; sementara makanan bungkus daun seperti cinavu suku Paiwan sama sekali tidak berhubungan dengan Festival Perahu Naga. Pada tahun 2025, penjualan zongzi di Pasar Pertanian Utara menembus rekor baru sebanyak 190.000 butir. Perdebatan tahunan antara zongzi utara dan selatan bukanlah tentang mana yang lebih enak, melainkan tentang versi ibu dalam ingatan masing-masing—perdebatan rasa ini sebenarnya adalah mikrokosmos dari identitas diri.'
 date: 2026-04-05
 category: 'Food'
 tags:
   [
-    'Festival Duanwu',
+    'Festival Perahu Naga',
     'Budaya Kuliner',
     'Hokkien',
     'Hakka',
-    'Waisheng',
-    'Suku Asli Taiwan',
-    'Makanan Perayaan',
+    'Waisheng (Provinsi Luar)',
+    'Penduduk Asli',
+    'Makanan Festival',
   ]
 subcategory: '節慶飲食'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/粽子.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:417f55638e009ac3'
 sourceBodyHash: 'sha256:0a9c845f48a278d1'
-translatedAt: '2026-11-18T13:23:22.358751+00:00'
+translatedAt: '2026-12-16T09:39:45.889181+00:00'
 ---
 
 # Zongzi

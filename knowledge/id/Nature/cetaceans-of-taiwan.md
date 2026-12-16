@@ -1,17 +1,17 @@
 ---
-title: 'Paus dan Lumba-lumba Taiwan'
-description: 'Habitat satu pertiga spesies paus dan lumba-lumba dunia—dari penangkapan paus di masa lalu hingga whale watching hari ini, bagaimana Taiwan bertransformasi menjadi pusat penelitian ekologi laut?'
+title: 'Paus dan Lumba-lumba di Taiwan'
+description: 'Taiwan yang dikelilingi laut telah mencatat 33 spesies paus dan lumba-lumba di perairan sekitarnya, yang mencakup sekitar sepertiga dari lebih 90 spesies di seluruh dunia: Arus Kuroshio di timur memberi nutrisi bagi paus sperma yang menyelam dalam, sementara paparan benua di barat merupakan rumah bagi lumba-lumba Tiongkok (Indo-Pacific humpback dolphin) yang sangat terancam punah dan dijuluki "Ikan Mazu", dengan perkiraan populasi hanya sekitar 45 hingga 50 ekor. Dari dimulainya perburuan paus komersial oleh Jepang pada tahun 1913, pelarangan di bawah tekanan internasional pada tahun 1981, penetapan paus dan lumba-lumba sebagai spesies yang dilindungi pada tahun 1990, hingga pelayaran perdana kapal pengamatan paus pertama "Haijing" pada tahun 1997, sikap pulau ini terhadap paus dan lumba-lumba sedang bertransformasi dari pemanfaatan laut menuju kedekatan dan perlindungan.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
     'Taiwan',
-    'paus dan lumba-lumba',
-    'laut',
-    'alam',
-    'konservasi',
-    'whale watching',
-    'lumba-lumba putih Tionghoa',
+    'Paus dan Lumba-lumba',
+    'Laut',
+    'Alam',
+    'Konservasi',
+    'Pengamatan Paus',
+    'Lumba-lumba Tiongkok',
     'Arus Kuroshio',
   ]
 subcategory: '野生動物'
@@ -23,10 +23,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/臺灣的鯨豚.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:25aeb2d906c8c30f'
 sourceBodyHash: 'sha256:de417ec564a13cee'
-translatedAt: '2026-10-21T12:32:45+08:00'
+translatedAt: '2026-12-16T09:01:29.458860+00:00'
 ---
 
 # Paus dan Lumba-lumba Taiwan
