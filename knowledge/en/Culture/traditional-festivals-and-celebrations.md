@@ -88,7 +88,7 @@ In 1988, due to "legitimacy disputes" between Dajia Zhenlan Temple and Beigang C
 - **1900-1988**: Overland Beigang incense journey, tens of thousands participating
 - **Post-1988**: Xingang route, attracting 2 million visitors annually
 
-In 2009, UNESCO listed it as "World Intangible Cultural Heritage." Discovery Channel called it one of the "World's Three Great Religious Events" (alongside Vatican Christmas Mass and Islamic Hajj to Mecca).
+In 2008, Taiwan's Ministry of the Interior designated the Dajia Mazu pilgrimage as a national-level Important Intangible Cultural Activity Asset. Discovery Channel called it one of the "World's Three Great Religious Events" (alongside Vatican Christmas Mass and Islamic Hajj to Mecca).
 
 > **💡 Did You Know**
 > Baishatun Mazu pilgrimage is more mysterious: no fixed route, completely following "Mazu's guidance."
