@@ -1,9 +1,9 @@
 ---
-title: '염수 봉포: 한 포성 도시, 어떻게 역병의 기억을 염수 거리 위에 남겼는가'
-description: '염수 봉포는 단순한 원소절 밤의 불꽃놀이 기적이 아니라, 관제 신앙, 포성 공예, 지역 협력 및 공공 안전이 함께 지탱하는 대만의 민속이다.'
+title: '옌수이 펑파오: 포성의 도시, 어떻게 역병의 기억을 옌수이 거리에 남겼나'
+description: "타이난의 원소절 민속인 옌수이 펑파오는 관제묘 순례, '리펑파오' 의식, 그리고 수천 발의 폭죽이 동시에 터지는 포성의 도시로 유명합니다. 지역의 네 가지 기원설 중 1885년 관제를 맞이하여 역병을 몰아냈다는 설이 가장 널리 받아들여지나, 당국은 이를 확정된 결론으로 보지는 않습니다. 현재의 형태는 약 1936년 이후 형성되었으며, 1980년에 포성의 모습이 나타났고 2008년에 민속으로 등록되었습니다. 가문의 수공업에서 전문 작업반에 이르기까지, 이 불꽃의 축제는 기술 전승, 군중 안전, 대기 오염 문제에 직면해 있습니다. 관광객들이 화력을 본다면, 주민들은 규칙을 지키고 있습니다."
 date: 2026-08-21
 category: 'Culture'
-tags: ['염수 봉포', '원소절', '민속', '관제 신앙', '타이난']
+tags: ['옌수이 펑파오', '원소절', '민속', '관제 신앙', '타이난']
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/鹽水蜂炮.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:2cedbbfcbfc952b5'
 sourceBodyHash: 'sha256:d7c1a96e25224b11'
-translatedAt: '2026-09-12T18:24:51+08:00'
+translatedAt: '2026-12-16T05:28:07.161571+00:00'
 ---
 
 [사진: 밤하늘을 배경으로 군중을 향해 발사되는 염수 봉포. 전경에는 방호 장비를 착용한 참여자의 모습이 보인다. Markdown 파일에 이미 임베드됨]

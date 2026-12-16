@@ -1,20 +1,20 @@
 ---
-title: '해금 이후 대만 문학'
-description: '삼십팔 년의 금기가 하루아침에 해제되자, 문학 창작은 대폭발을 맞이했다——그러나 자유가 곧 무제한을 의미하지는 않으며, 새로운 도전이 조용히 다가오고 있었다'
+title: '계엄 해제 이후의 대만 문학'
+description: '계엄 해제 이후 문학의 전환이 일어났다. 1987년 7월 15일, 38년간의 계엄령이 종료되면서 정치, 성별, 모국어에 대한 금기가 풀리기 시작했다. 란보저우(藍博洲)는 《황마차의 노래》를 통해 백색테러를 추적했고, 주톈원(朱天文)은 동성애를 다룬 《황인수기》로 제1회 시보문학 백만 소설상을 거머쥐었으며, 원주민 작가들은 중국어를 통해 자신들의 문화를 재해석했다. 1988년 신문 발행 금지 해제로 발표 공간이 확대되었으나, 시장과 문학상은 상품화와 정형화라는 압박을 가져왔다. 자유의 개방은 정답을 제시한 것이 아니라, 정체성과 예술적 가치 사이의 장기적인 갈등을 불러왔다.'
 date: 2026-03-18
-category: Art
+category: 'Art'
+tags: ['문학', '계엄 해제', '본토화', '정치 문학', '다원적 문학']
 subcategory: '文學'
-tags: ['문학', '해금', '토착화', '정치 문학', '다원 문학']
-readingTime: 8
-lastVerified: 2026-05-16
-lastHumanReview: true
-translatedFrom: Art/解嚴後台灣文學.md
-sourceCommitSha: '4d7fab8e'
-sourceContentHash: 'sha256:b88e9dbdbb8fa20c'
-sourceBodyHash: 'sha256:c355aaf2378be217'
-translatedAt: '2026-05-17T06:30:00Z'
 author: 'Taiwan.md'
 featured: false
+lastVerified: 2026-05-16
+lastHumanReview: true
+readingTime: 8
+translatedFrom: 'Art/解嚴後台灣文學.md'
+sourceCommitSha: 'e70aa70f00'
+sourceContentHash: 'sha256:b88e9dbdbb8fa20c'
+sourceBodyHash: 'sha256:c355aaf2378be217'
+translatedAt: '2026-12-16T05:13:39.069272+00:00'
 ---
 
 # 해금 이후 대만 문학

@@ -1,9 +1,9 @@
 ---
-title: '금마빈관 현대미술관: 배웅역사에서 예술의 도화지까지'
-description: '이별과 재회를 목격한 냉전 시대 군사 숙소였던 곳이 20년간 잠들었다가 부녀에 의해 깨어나 《혼자 지구(Lonely Planet)》 추천 고슝 대표 미술관으로 거듭나다.'
+title: '금마빈관 현대미술관'
+description: "냉전 시대의 군사 역참이었던 금마빈관은 1967년 가오슝에 개관하여 31년 동안 금문과 마조로 떠나는 군인들을 배웅하던 곳이었습니다. 1998년 임무를 마치고 물러난 뒤, 2012년부터는 방치되어 폐허가 되어갔습니다. 샤오융텐(邵永添)과 샤오야만(邵雅曼) 부녀는 전통 공법으로 민석자(抿石子)와 테라조(磨石子)를 복원하였고, 폐쇄적이었던 군사를 빛과 바람이 통하는 '口'자형 회랑으로 탈바꿈시켜 2018년 개인 현대미술관으로 재탄생시켰습니다. 2020년에는 <론리 플래닛>으로부터 가오슝 최고의 미술관으로 선정되기도 했습니다. 군인의 배웅 장소에서 국제적인 큐레이션 공간이 되기까지, 건축물 그 자체가 기억과 망각, 그리고 재생을 보여주는 전시물입니다."
 date: 2026-03-22
 category: 'Art'
-tags: ['현대미술', '미술관', '고슝', '문화공간']
+tags: ['현대 예술', '미술관', '가오슝', '문화 공간']
 subcategory: '策展與教育'
 author: 'Taiwan.md'
 featured: false
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%A6%AC%E8%B3%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/金馬賓館當代美術館.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d009712e64112e84'
 sourceBodyHash: 'sha256:29bdbac4c38d6b83'
-translatedAt: '2026-11-04T17:21:21.813952+00:00'
+translatedAt: '2026-12-16T05:32:13.942584+00:00'
 ---
 
 # 금마빈관 현대미술관 — 배웅역사에서 예술의 도화지까지

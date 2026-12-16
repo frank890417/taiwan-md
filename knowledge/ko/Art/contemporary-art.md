@@ -1,9 +1,9 @@
 ---
-title: '타이완 현대 미술'
-description: '북미박에서 베네치아 비엔날레 타이완관까지, 타이완 현대 미술이 글로벌 무대에서 차지하는 독특한 위치'
+title: '대만 현대 미술'
+description: '계엄 해제 이후 폭발적으로 성장한 예술 생태계는 1983년 북미관 개관부터 대안 공간의 부상에 이르기까지, 대만 예술가들이 식민 지배, 계엄, 민주화 경험을 바탕으로 정치, 민족, 성별 이슈를 확장해 온 과정을 담고 있습니다. 1995년부터 베니스 비엔날레에 지속적으로 참여해 왔으나, 2003년에는 중국의 개입으로 인해 병행 전시 형태로 등장하기도 했습니다. 황신젠(Huang Hsin-chien)의 VR 작품 <윤회>는 2022년 린츠 애니메이션 페스티벌에서 영예상을 수상했습니다. 반도체 기술은 뉴미디어 창작을 풍성하게 만들었으며, 남도(Austronesian) 연결성과 탈중심화 추세는 타이베이 중심주의를 완화하며 역사적 트라우마가 세계와 대화하는 언어가 되도록 이끌고 있습니다.'
 date: 2026-03-17
 category: 'Art'
-tags: ['미술', '현대', '문화', '박물관']
+tags: ['예술', '현대', '문화', '박물관']
 subcategory: '當代藝術'
 author: 'Taiwan.md Contributors'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3041eabbe02feebf'
 sourceBodyHash: 'sha256:71f7a0b38a49387b'
-translatedAt: '2026-09-19T11:59:03+08:00'
+translatedAt: '2026-12-16T05:39:29.415982+00:00'
 ---
 
 # 타이완 현대 미술

@@ -1,29 +1,21 @@
 ---
-title: '《인간》 잡지'
-description: '47호, 4년, 사진과 문자로 일으킨 조용한 혁명 — 타이완 르포르타주 문학의 출발점'
+title: '인간잡지(人間雜誌)'
+description: '천잉전(陳映真)이 창간한 보도 잡지로, 1985년 11월 타이베이에서 탄생했다. 사진과 글을 통해 농민, 노동자, 원주민 및 도시 소외 계층을 기록하며 영상과 문자가 평등한 서사 언어가 되도록 했다. 1987년 제15호에서는 옌원샨(顏文閂)을 인터뷰하여 타오위안 공항 사건의 이면을 폭로했으며, 왕신(王信), 관샤오룽(關曉榮), 루안이중(阮義忠), 차이밍더(蔡明德) 등이 보도 사진의 전통을 세웠다. 1989년 9월 재정적 압박으로 인해 폐간되었으며, 4년 동안 단 47호만을 발행했으나 란보저우(藍博洲)와 같은 한 세대의 창작자들을 양성하며 조용한 기록의 힘이 잡지의 수명보다 더 길 수 있음을 증명했다.'
 date: 2026-03-19
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '出版與媒體'
 tags:
-  [
-    '《인간》 잡지',
-    '천잉전',
-    '르포르타주 문학',
-    '보도사진',
-    '사회운동',
-    '1980년대',
-    '계엄 해제',
-  ]
+  ['인간잡지', '천잉전', '보도문학', '보도사진', '사회운동', '80년대', '해엄']
+subcategory: '出版與媒體'
+author: 'Taiwan.md Contributors'
 readingTime: 12
+featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: false
 translatedFrom: 'Culture/人間雜誌.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:2ffcb35d7f3de902'
 sourceBodyHash: 'sha256:b931a657eacbce86'
-translatedAt: '2026-05-20T05:08:30+08:00'
+translatedAt: '2026-12-16T05:17:45.930049+00:00'
 ---
 
 # 《인간》 잡지
