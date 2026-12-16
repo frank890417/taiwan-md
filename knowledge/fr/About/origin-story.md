@@ -1,18 +1,18 @@
 ---
-title: "L'histoire de Taiwan.md — La naissance de Taiwan.md"
-description: "De l'inspiration d'une promenade urbaine à la création d'un portail complet sur Taïwan pour le monde entier."
+title: "Histoire d'origine — La naissance de Taiwan.md"
+description: "La base de connaissances open source Taiwan.md trouve son origine dans les notes de promenade rédigées par Zheyu le 11 mars 2026 dans les rues de Taipei ; le 17 mars, il acquiert le domaine, met en place l'architecture Astro avec 12 catégories thématiques, et achève 5 articles sur les marchés de nuit, la loi martiale, la démocratisation, les semi-conducteurs et les groupes ethniques. Le 18 mars, il enregistre 6 777 likes et 3 357 partages, et fait l'objet de reportages dans le Liberty Times et INSIDE ; le 27 septembre, il atteint 1 124 articles en chinois et une couverture en 12 langues. Il utilise Markdown et l'esprit open source pour préserver les instants de Taiwan qui s'effacent, et permet aux humains et à l'IA de partager un musée d'anthropologie numérique."
 date: 2026-03-17
-tags: ['about', 'origin', 'taiwan-md']
+tags: ['à propos', 'origine', 'taiwan-md']
 author: 'Taiwan.md'
 readingTime: 4
 featured: true
 lastVerified: 2026-09-18
 lastHumanReview: false
 translatedFrom: 'About/緣起故事.md'
-sourceCommitSha: 'b1e3c195b7'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:516fe0ddcfa2111f'
 sourceBodyHash: 'sha256:79df44e228b1c2a6'
-translatedAt: '2026-12-13T01:01:40+08:00'
+translatedAt: '2026-12-16T05:07:19.514559+00:00'
 ---
 
 # L'histoire de Taiwan.md

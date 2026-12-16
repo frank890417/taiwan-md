@@ -1,20 +1,29 @@
 ---
-title: 'Le magazine Renjian'
-description: "47 numéros, quatre ans, une révolution discrète lancée par la photographie et l'écriture - le point de départ de la littérature de reportage à Taïwan"
+title: 'Human Magazine (Renjian Zazhi)'
+description: "Magazine de reportage fondé par Chen Ying-zhen, né à Taipei en novembre 1985. Il utilisait la photographie et l'écrit pour documenter la vie des agriculteurs, des travailleurs, des populations autochtones et des marginaux urbains, faisant de l'image et du texte des langages narratifs égaux. En 1987, le 15e numéro proposait un entretien exclusif avec Yan Wen-shuan, révélant une autre facette de l'incident de l'aéroport de Taoyuan. Des photographes tels que Wang Hsin, Guan Xiaorong, Ruan Yizhong et Tsai Ming-te ont instauré la tradition du photojournalisme. En raison de pressions financières, le magazine a cessé sa publication en septembre 1989, n'ayant publié que 47 numéros en 4 ans, mais il a formé toute une génération de créateurs, dont Lan Bo-zhou, prouvant que la force d'un témoignage silencieux peut durer bien plus longtemps que la vie d'une revue."
 date: 2026-03-19
-author: 'Taiwan.md Contributors'
 category: 'Culture'
+tags:
+  [
+    'Human Magazine',
+    'Chen Ying-zhen',
+    'Littérature de reportage',
+    'Photojournalisme',
+    'Mouvements sociaux',
+    'Années 80',
+    'Levée de la loi martiale',
+  ]
 subcategory: '出版與媒體'
-tags: ['magazine Renjian', 'Chen Yingzhen', 'littérature de reportage', 'photographie de reportage', 'mouvements sociaux', 'années 1980', 'levée de la loi martiale']
+author: 'Taiwan.md Contributors'
 readingTime: 12
+featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: false
 translatedFrom: 'Culture/人間雜誌.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:2ffcb35d7f3de902'
 sourceBodyHash: 'sha256:b931a657eacbce86'
-translatedAt: '2026-05-20T05:08:34+08:00'
+translatedAt: '2026-12-16T04:44:10.056424+00:00'
 ---
 
 # Le magazine Renjian
@@ -163,9 +172,13 @@ Le tirage n’était pas élevé, mais presque chaque numéro suscita l’attent
 ## Références
 
 [^1]: Wikipédia, entrée « Chen Yingzhen », https://zh.wikipedia.org/wiki/陳映真 (explication sur le lieu de naissance, Zhunan) ; Dictionnaire de la littérature taïwanaise, entrée Chen Yingzhen
+
 [^2]: Wikipédia, entrée « Chen Yingzhen », https://zh.wikipedia.org/wiki/陳映真 ; voir aussi Lan Bozhou, Terreur blanche (Taipei : Yang-Chih Book, 1993), sur l’affaire du groupe de lecture des années 1960 (livre épuisé, consultable dans les collections de la Bibliothèque nationale, https://www.ncl.edu.tw/)
+
 [^4]: Magazine 《Renjian》, numéros 1 à 47 (1985-1989), conservés dans les principales bibliothèques de Taïwan ; Réseau d’information sur les périodiques de la Bibliothèque nationale, https://tpl.ncl.edu.tw/NclService/JournalContent?id=AJ00000029
+
 [^5]: Chen Yingzhen, [Œuvres complètes de Chen Yingzhen](https://www.books.com.tw/products/0010775375) ; Lan Bozhou, [Le Chant du chariot bâché](https://www.books.com.tw/products/0010960287) ; Ruan Yizhong, [Les hommes et la terre](https://www.books.com.tw/products/0010712291)
+
 [^6]: Le Royaume invisible, réalisé par Huang Mingchuan (1985), à propos de Chen Yingzhen et de la littérature taïwanaise de gauche ; The Reporter, « Trente ans du magazine Renjian », https://www.twreporter.org/
 
 ---

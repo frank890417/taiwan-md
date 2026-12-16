@@ -1,16 +1,16 @@
 ---
-title: 'Le système de référendum à Taïwan : inscrit dans la Constitution dès 1947, une loi attendue pendant 56 ans'
-description: "Le 28 novembre 2026, le 22e référendum « Abolition du foyer non nucléaire », voté conjointement avec les élections locales, a été approuvé par la CEC le 4 décembre. Ce récit retrace l'évolution depuis la Constitution de 1947, la loi sur le référendum de 2003, le cumul des dix scrutins en 2018, la séparation en 2019, et le retour au couplage en 2025."
+title: 'Le système de référendum à Taïwan : inscrit dans la Constitution dès 1947, il a fallu 56 ans pour obtenir une loi'
+description: "Bien que le système de démocratie directe (initiative et référendum) ait été stipulé par la Constitution de 1947, la « Loi sur le référendum » n'a été promulguée qu'en 2003. En 2004, lors du premier référendum, deux propositions ont recueilli plus de 90 % de votes favorables, mais n'ont pas été adoptées car le taux de participation de 45 % était inférieur au seuil requis. En 2017, les seuils de proposition, de collecte de signatures et d'adoption ont été abaissés. En 2018, l'association de dix propositions aux élections générales a provoqué des files d'attente interminables dans les bureaux de vote après la clôture du scrutin et un dépouillement tard dans la nuit. Après une dissociation en 2019, une nouvelle réforme en 2025 prévoit de les réassocier aux élections générales. En 2026, la proposition « Abolir le concept de foyer sans nucléaire » a été adoptée avec l'accord de 37,17 % des électeurs. Ce système oscillant cherche constamment un équilibre entre la mobilisation de l'opinion publique, la capacité logistique électorale et la commodité du vote."
 date: 2026-10-17
 category: 'Politics'
 tags:
   [
     'référendum',
     'Loi sur le référendum',
-    'CEC',
+    'Commission électorale centrale',
     'système électoral',
     'démocratie directe',
-    'élections locales 2026',
+    '2026 élections locales',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '47bf890f8c'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:544dab997033189a'
 sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-05T01:50:25+08:00'
+translatedAt: '2026-12-16T04:38:19.187395+00:00'
 ---
 
 # Le système de référendum à Taïwan : inscrit dans la Constitution dès 1947, une loi attendue pendant 56 ans

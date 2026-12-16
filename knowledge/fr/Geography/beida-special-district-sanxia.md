@@ -1,23 +1,23 @@
 ---
-title: "Le secteur Beida : trente ans d'urbanisme et une expérience de vie universitaire"
-description: "Du champ de bataille historique de Longenpu en 1895 à la station de métro Daxuecheng en 2026, ceci est une encyclopédie approfondie sur la terre, l'esthétique et l'identité sélective."
+title: "Zone de l'Université Nationale de Taïwan (NTU) : Trente ans de planification urbaine et d'expérimentation de vie en campus universitaire"
+description: "Le campus universitaire de Sanxia, situé dans la zone de l'université s'étendant sur Sanxia et Shulin à New Taipei, a évolué depuis le champ de bataille de Long'enpu en 1895 jusqu'à ce secteur autrefois surnommé « terre délaissée ». Depuis l'an 2000, son développement s'inspire du modèle d'Heidelberg en Allemagne. L'avenue Xueqin, longue d'environ 1,2 km et large de 76 mètres, présente un retrait des bâtiments de 18 mètres de chaque côté pour créer une avenue artistique. Cependant, les changements de planification urbaine et les transferts de densité ont permis l'émergence d'immeubles de plus de 20 étages dans des quartiers initialement limités à environ 7 étages. Alors que la population approche les 52 000 habitants et que la ligne Sanxing est sur le point d'ouvrir, cette expérience esthétique et habitable doit encore faire face aux défis de la saturation des zones scolaires, de la gentrification et de l'identité sélective."
 date: 2026-04-29
 category: 'Geography'
 tags:
   [
     'Sanxia',
     'Shulin',
-    'Université de Taipei',
-    "Boulevard de l'Art",
-    'Ligne Sanying',
-    'District scolaire prestigieux',
+    'Université Nationale de Taïwan',
+    'Avenue Artistique',
+    'Ligne Sanxing',
+    "Zone scolaire d'élite",
     'Esthétique architecturale',
-    'Économie du rail',
+    'Économie ferroviaire',
     'Gentrification',
     'Identité sélective',
-    'Procession du Wanggong',
-    'Parade religieuse',
-    'Li Meishu',
+    'Ying Wang Gong',
+    'Procession religieuse',
+    'Prunier de Li',
   ]
 subcategory: '城市與人文地理'
 author: 'idlccp1984'
@@ -28,10 +28,10 @@ readingTime: 18
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/北大特區.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d1c3a58bde03254b'
 sourceBodyHash: 'sha256:5edd055f43181f0e'
-translatedAt: '2026-11-19T00:03:48.214685+00:00'
+translatedAt: '2026-12-16T05:11:06.794010+00:00'
 ---
 
 > **Aperçu en 30 secondes :**

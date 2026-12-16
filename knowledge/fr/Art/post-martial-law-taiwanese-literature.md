@@ -1,27 +1,27 @@
 ---
-title: 'La littérature taïwanaise après la levée de la loi martiale'
-description: "Trente-huit ans de répression levés en une nuit, la création littéraire connaît un essor fulgurant — mais la liberté ne signifie pas l'absence de contraintes, de nouveaux défis se profilent."
+title: "La littérature taïwanaise après la levée de l'état de siège"
+description: "Après la levée de l'état de siège, la littérature a entamé une transformation. Le 15 juillet 1987, la fin de 38 ans de loi martiale a entraîné l'assouplissement des tabous politiques, de genre et linguistiques. Lan Po-jou, avec « La chanson du chariot », explore les traumatismes de la Terreur blanche, tandis que Chu T'ien-wen remporte le premier prix du million de dollars pour son roman « Notes d'un étranger » traitant des thématiques LGBTQ+. Les écrivains autochtones réinterprètent leur propre culture à travers le chinois. L'ouverture de la presse en 1988 a élargi l'espace d'expression, mais le marché et les prix littéraires ont également exercé une pression vers la marchandisation et la standardisation. Cette liberté n'a pas apporté de réponses définitives, mais plutôt une tension de longue durée entre identité et valeurs artistiques."
 date: 2026-03-18
-category: Art
-subcategory: '文學'
+category: 'Art'
 tags:
   [
-    'Littérature',
-    'Levée de la loi martiale',
-    'Localisation',
-    'Littérature politique',
-    'Littérature plurielle',
+    'littérature',
+    "levée de l'état de siège",
+    'localisation',
+    'littérature politique',
+    'littérature plurielle',
   ]
-readingTime: 8
-lastVerified: 2026-05-16
-lastHumanReview: true
-translatedFrom: 'Art/解嚴後台灣文學.md'
-sourceCommitSha: '4d7fab8e'
-sourceContentHash: 'sha256:b88e9dbdbb8fa20c'
-sourceBodyHash: 'sha256:c355aaf2378be217'
-translatedAt: '2026-05-17T06:15:00Z'
+subcategory: '文學'
 author: 'Taiwan.md'
 featured: false
+lastVerified: 2026-05-16
+lastHumanReview: true
+readingTime: 8
+translatedFrom: 'Art/解嚴後台灣文學.md'
+sourceCommitSha: 'e70aa70f00'
+sourceContentHash: 'sha256:b88e9dbdbb8fa20c'
+sourceBodyHash: 'sha256:c355aaf2378be217'
+translatedAt: '2026-12-16T04:40:19.381432+00:00'
 ---
 
 # La littérature taïwanaise après la levée de la loi martiale

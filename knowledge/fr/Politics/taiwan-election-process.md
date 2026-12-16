@@ -1,17 +1,17 @@
 ---
-title: "Le processus électoral : de l'urne vide au dépouillement nocturne, un rituel démocratique citoyen"
-description: "Les élections à Taïwan sont mondialement connues pour leur « dépouillement manuel » d'une transparence extrême. Du rituel de présentation des urnes vides avant le vote jusqu'à la lecture publique de chaque bulletin, ce processus est le socle de la confiance sociale."
+title: "Le processus électoral : de l'urne vide au dépouillement nocturne, un rituel démocratique à participation nationale"
+description: "Un rituel démocratique visible de tous, depuis la présentation de l'urne vide à 8 heures le jour du vote, jusqu'au dépouillement après 16 heures où chaque bulletin est brandi, lu à haute voix et compté, suivi d'une nouvelle présentation de l'urne vide. En 1996, la première élection présidentielle au suffrage direct a atteint un taux de participation de 76,04 %, et en 2024, il était encore de 71,86 % ; pendant les 10 jours précédant le scrutin, la publication ou la citation de sondages est interdite, et les bureaux d'état civil établissent automatiquement les listes électorales 20 jours avant le vote. Les procès-verbaux post-électoraux sont signés par le président du bureau et les assesseurs, affichés pour consultation, et les bulletins sont scellés et escortés. Ce processus manuel, à faible technologie mais à haute transparence, fait de chaque bulletin une preuve physique publiquement vérifiable."
 date: 2026-06-11
 category: 'Politics'
 tags:
   [
-    'Démocratie',
-    'Élections',
-    'Dépouillement',
-    'Participation citoyenne',
-    'Interdiction pré-électorale',
-    'Retour au pays pour voter',
-    'Jour férié démocratique',
+    'démocratie',
+    'élection',
+    'dépouillement',
+    'participation citoyenne',
+    'interdiction préélectorale',
+    'vote de retour au pays',
+    'jour férié démocratique',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Politics/選舉過程.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7a3a1a81bca2c17b'
 sourceBodyHash: 'sha256:c5c5b02c082e8e95'
-translatedAt: '2026-11-05T04:18:09+08:00'
+translatedAt: '2026-12-16T04:47:02.359386+00:00'
 ---
 
 > **Aperçu en 30 secondes :**

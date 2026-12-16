@@ -1,6 +1,6 @@
 ---
-title: 'Les animaux de compagnie des présidents taïwanais : des chiens-loups autoritaires de la résidence officielle à la résonance sociale du « premier chat »'
-description: "En 1951, un chien-loup entra dans la résidence de Shilin pour devenir le gardien de Tchang Kaï-chek ; soixante-dix ans plus tard, Tsai Ing-wen s'installa dans la résidence avec « Think Think », une chatte errante. Du chien militaire symbolisant la garde autoritaire aux chiens errants et chats incarnant l'attention sociale, la succession des animaux de compagnie présidentiels à Taïwan esquisse incidemment la trajectoire démocratique de cette île, passée de la politique des hommes forts à une démocratie pluraliste et égalitaire."
+title: "Les animaux de compagnie des présidents de Taïwan : du chien de garde autoritaire à la résidence officielle à l'écho social du « premier chat »"
+description: "Un portrait de la première lignée d'animaux de compagnie, allant des chiens de garde entrés à la résidence de Shilin vers 1951 aux plus de trente Golden Retrievers de Lee Teng-hui, en passant par le chien taïwanais « Yong-ge » de Chen Shui-bian. Les animaux de compagnie ont progressivement porté l'expression du style personnel et de l'identité locale. Ma Xiao-jiou a suscité une controverse sur les dépenses publiques au cœur des débats juridiques ; Tsai Ing-wen a recueilli des chats errants ainsi que des chiens guides et de sauvetage retraités ; tandis que Lai Ching-te a accompagné le chien errant Luke jusqu'à son décès à l'âge de 18 ans. Ces animaux constituent non seulement une image de protection animale, mais ramènent également de manière constante les questions sur l'utilisation des ressources publiques et la responsabilité politique au sein de la résidence officielle."
 date: 2026-06-01
 category: 'Politics'
 tags:
@@ -19,10 +19,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/總統的寵物.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:85d74441bcd20040'
 sourceBodyHash: 'sha256:a651681f805672fe'
-translatedAt: '2026-11-18T23:37:21.977318+00:00'
+translatedAt: '2026-12-16T05:00:31.525948+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Les animaux de compagnie des présidents successifs de Taïwan ne sont pas seulement des membres de la famille au sein de la résidence officielle ; ils sont souvent aussi le condensé d’une image politique et de valeurs sociales. Du majestueux chien-loup de l’époque de Tchang Kaï-chek aux groupes de golden retrievers de Lee Teng-hui, du chien taïwanais Yong-ge de Chen Shui-bian à Ma Xiaojiu de Ma Ying-jeou, aux chats et chiens de Tsai Ing-wen, puis au chien errant Luke de Lai Ching-te, cette liste retrace la manière dont le « premier animal de compagnie » est progressivement passé d’un simple goût privé à un langage politique servant à promouvoir la protection animale et à manifester une chaleur ordinaire.

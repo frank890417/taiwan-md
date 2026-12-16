@@ -1,15 +1,15 @@
 ---
-title: "Kapo : Un chat qui n'est pas un chat, devenu langage de conversation taïwanais"
-description: "De l'autocollant original de 2014 à la bande dessinée, aux jeux, expositions et à la boutique Kapo, comment Yala a fait habiter un personnage mi-chat mi-insecte dans les conversations quotidiennes des Taïwanais."
+title: 'Gabbo : comment un chat qui ne ressemble pas à un chat est devenu un langage de discussion pour les Taïwanais'
+description: "Le Gabbo Worm, créé par Yara, a publié sa première bande dessinée sur Bahamut en 2014, année même du lancement de ses premiers stickers LINE originaux. Ce personnage bleu, qui ressemble à la fois à un chat et à un ver, possède six pattes ; il est gourmand, espiègle et capable d'avaler même ses amis. Lauréat du concours de bandes dessinées LINE Webtoon dans la catégorie création courte en 2015, il a publié 524 épisodes entre 2015 et 2020, s'étendant ensuite au domaine des jeux, des livres, des expositions, des produits dérivés et de la Maison Gabbo. D'abord utilisé comme expression émotionnelle lors des discussions, il est devenu une véritable marque physique, prouvant que la mignonnerie n'a pas besoin d'effacer l'agressivité pour exprimer les émotions quotidiennes parfois difficiles à verbaliser."
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Kapo',
-    'Chat-insecte',
-    'Autocollant LINE',
+    'Gabbo',
+    'Gabbo Worm',
+    'Stickers LINE',
     'Personnage original taïwanais',
-    'Yala',
+    'Yara',
   ]
 subcategory: '網路文化與原創角色'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TR_timetable_and_Bugcat_Capoo_suitcase_at_Platform_3,_Taipei_Station_20251026.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/咖波.md'
-sourceCommitSha: '6d762f5ac'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:00421195123cb8ed'
 sourceBodyHash: 'sha256:ce8848a5d2ba18da'
-translatedAt: '2026-09-12T05:33:12+08:00'
+translatedAt: '2026-12-16T04:25:44.286649+00:00'
 ---
 
 # Kapo : Un chat qui n'est pas un chat, devenu langage de conversation taïwanais

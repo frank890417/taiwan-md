@@ -1,17 +1,17 @@
 ---
-title: "Ballades et chansons de Taïwan : de l'appropriation à la reconnaissance mondiale"
-description: "En 1996, les chants ancestraux d'un ancien Amis résonnent aux JO, mais ce n'est que par un procès que Kuo Ying-nan découvre leur portée mondiale. Une métaphore du destin des ballades taïwanaises."
+title: "Chants folkloriques et chansons de Taiwan : de l'appropriation indue à la reconnaissance mondiale"
+description: "Cent ans d'histoire des chants folkloriques de Taiwan : la musique du film promotionnel des Jeux olympiques de 1996 a utilisé le chant amérindien (Amis) de Guo Ying-nan sans son consentement, lui-même l'ignorant totalement ; en 1998, il a intenté un procès pour récupérer son nom. Avant cela, les années 1930 marquent l'âge d'or de la chanson en taïwanais ; « Le récit des fleurs de pêcher pleurant du sang » de Chun-Chun s'est vendue à 70 000 ou 80 000 exemplaires ; ces chansons ont été réarrangées en chants militaires lors de la japonisation (kōminka) ; après la loi martiale, « Avril, l'attente de la pluie » a été interdite ; Deng Yuxian est mort à 37 ans, Chun-Chun est décédée prématurément à 29 ans. Le « Chant de prière pour une bonne récolte de millet » des Bunun réécrit l'origine de la musique grâce à ses harmoniques naturels. La musique folklorique n'est pas seulement de la musique, c'est l'histoire de voix qui survivent à l'effacement et au vol pour se redéfinir."
 date: 2026-03-23
 category: 'Music'
 tags:
   [
     'Musique',
-    'Ballades',
+    'Musique folklorique',
     'Chansons',
     'Autochtones',
     'Taïwanais',
-    'Kuo Ying-nan',
-    'Chun-chun',
+    'Guo Ying-nan',
+    'Chun-Chun',
     'Bunun',
   ]
 subcategory: '傳統音樂'
@@ -23,30 +23,30 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣民謠與歌謠.md'
-sourceCommitSha: 'b93c68757e'
-sourceContentHash: 'sha256:11a00f9eaecab146'
-sourceBodyHash: 'sha256:d2d458106329d932'
-translatedAt: '2026-11-23T08:46:41+08:00'
+sourceCommitSha: '370957d358'
+sourceContentHash: 'sha256:b1b6b85c52b70c6c'
+sourceBodyHash: 'sha256:3062923b7a61819d'
+translatedAt: '2026-12-16T04:55:14.533855+00:00'
 ---
 
-> **Aperçu en 30 secondes :** Lors de la cérémonie d'ouverture des Jeux olympiques d'Atlanta en 1996, le monde entier a entendu les chants ancestraux d'un ancien du peuple Amis de Taïwan. Pourtant, ce n'est qu'en 1998, à la suite d'un procès, que Kuo Ying-nan a appris que sa voix avait été entendue par 65 millions de personnes. Cette histoire absurde de « détournement puis reconnaissance mondiale » est le microcosme du destin des ballades taïwanaises sur un siècle : de l'exploit de vente de 80 000 disques de Chun-chun dans les années 1930, à leur réadaptation en chants militaires, jusqu'à la reconquête de leur propre identité sonore dans les années 1990.
+> **Aperçu en 30 secondes :** Dans la musique du film promotionnel des Jeux olympiques d'Atlanta 1996, le monde entier a entendu l'ancien chant d'un aîné du peuple Amis de Taïwan, mais Kuo Ying-nan lui-même n'a découvert que sa voix avait été entendue dans le monde entier qu'en 1998, grâce à un procès. Cette histoire absurde de « vol puis exposition au monde » est la parfaite métaphore du destin centenaire de la musique folklorique taïwanaise — des années 1930 où Pure Pure a créé le miracle de 80 000 ventes, en passant par son adaptation en chants militaires, jusqu'aux années 1990 où elle a retrouvé sa propre voix.
 
-Le soir du 19 juillet 1996, alors que le groupe Enigma interprétait _Return to Innocence_ lors de la cérémonie d'ouverture des JO d'Atlanta, 65 millions de téléspectateurs ont entendu les chants ancestraux de Kuo Ying-nan, un ancien Amis du village de Malan, à Taitung. Ce n'est que deux ans plus tard, par le biais d'un procès international sur les droits d'auteur, que Kuo Ying-nan a appris que sa voix résonnait à travers le globe.
+Le soir du 19 juillet 1996, lorsque la musique du film promotionnel des Jeux olympiques d'Atlanta a utilisé _Return to Innocence_ du groupe Enigma, le monde entier a entendu l'ancien chant de Kuo Ying-nan, un aîné du peuple Amis originaire du village de Malan à Taitung. Mais Kuo Ying-nan n'a su, deux ans plus tard, grâce à un procès international pour droits d'auteur, que sa voix avait déjà résonné à travers le monde.
 
-Cette histoire absurde — être utilisé puis entendu par le monde — est la métaphore parfaite du destin des ballades taïwanaises au cours du dernier siècle : étouffées à plusieurs reprises par les politiques coloniales, elles ont toujours su résonner là où on ne l'attendait pas, permettant finalement au monde d'entendre la voix la plus ancienne et la plus résiliente de Taïwan.
+Cette histoire absurde de « vol puis exposition au monde » est la parfaite métaphore du destin centenaire de la musique folklorique taïwanaise — réduite au silence à plusieurs reprises sous la pression des politiques coloniales, elle a pourtant toujours su renaître là où on ne l'attendait pas, pour finalement faire entendre au monde entier la voix la plus ancienne et la plus résiliente de Taïwan.
 
-## L'affaire Kuo Ying-nan : une victoire internationale pour la musique autochtone de Taïwan
+## L'affaire Kuo Ying-nan : la victoire internationale de la musique autochtone de Taïwan
 
-En 1988, Taïwan envoie la « Délégation de la République de Chine pour la musique et la danse traditionnelle des montagnes en Europe » au Palais de la découverte du monde à Paris. Sur scène, l'ancien Amis de 67 ans, Kuo Ying-nan, entonne le chant traditionnel _Huanle yinjiu ge_ (Chant de l'ivresse des anciens). L'éditeur français Maison des Cultures du Monde enregistre et publie la performance. Le groupe d'électro allemand Enigma extrait alors un fragment de la voix de Kuo Ying-nan pour l'intégrer à son titre _Return to Innocence_.
+En 1988, Taïwan envoie la « Troupe de musique et de danse traditionnelles des montagnes de la République de Chine » à la Maison des cultures du monde à Paris. Kuo Ying-nan, un aîné Amis âgé de 67 ans, y interprète le traditionnel « Chant de la joie de boire » (Chant de boire des anciens). La maison d'édition musicale française Maison des Cultures du Monde enregistre et publie la performance. Le groupe électronique allemand Enigma en extrait un fragment de la voix de Kuo Ying-nan pour le remixer en « Return to Innocence ».
 
-La chanson est publiée en 1993 et choisie en 1996 comme hymne promotionnel des JO d'Atlanta, se diffusant mondialement. Kuo Ying-nan ignore tout de la situation, jusqu'à ce qu'un membre de son clan l'entende à la radio taïwanaise : « Hé, c'est la voix de notre ancien ! »
+La chanson sort en 1993, est choisie comme chanson promotionnelle des Jeux olympiques d'Atlanta en 1996 et résonne dans le monde entier. Mais Kuo Ying-nan lui-même n'en sait rien, jusqu'à ce qu'en 1996 des membres de sa tribu l'entendent à la radio à Taïwan et s'exclament : « Eh, c'est la voix de l'aîné de notre tribu ! »
 
 > **📝 Note du commissaire**
-> L'aspect le plus absurde de cette affaire est que la musique autochtone de Taïwan a « conquis le monde » pour la première fois sans que l'intéressé ne soit au courant. Ce n'est qu'en entendant la radio que Kuo Ying-nan a réalisé que sa voix avait déjà été écoutée par 65 millions de personnes.
+> Le plus absurde dans cette affaire, c'est que la musique autochtone de Taïwan a pour la première fois « conquis le monde », mais les personnes concernées l'ignoraient totalement. Ce n'est qu'en entendant la diffusion à la radio que Kuo Ying-nan a découvert que sa voix avait déjà été entendue par le monde entier.
 
-En mars 1998, avec l'aide de Chang Pei-jen, directeur général de Magic Stone Records, M. et Mme Kuo intentent un procès pour violation de droits d'auteur contre Enigma et les maisons de disques concernées. Après trois ans de bataille juridique, un accord est trouvé hors tribunal : Enigma verse des indemnités et des royalties, et EMI reconnaît officiellement M. et Mme Kuo comme les interprètes, en inscrivant leurs noms sur la version mondiale du titre.
+En mars 1998, avec l'aide de Chang Pei-jen, directeur général de Rock Records, Kuo Ying-nan et son épouse intentent un procès pour violation de droits d'auteur contre Enigma et les maisons de disques concernées. Après trois ans de bataille juridique, un accord à l'amiable est conclu hors tribunal : Enigma verse une indemnité et paie des redevances, EMI reconnaît Kuo Ying-nan et son épouse comme interprètes et mentionne leurs noms sur toutes les éditions mondiales de la chanson.
 
-Ce fut la première fois que la musique autochtone de Taïwan obtenait le droit de s'exprimer en tant que sujet de droit sur la scène internationale. La véritable portée ne réside pas dans la victoire judiciaire, mais dans le fait que le monde a compris, pour la première fois, que la voix des autochtones de Taïwan n'était pas un simple objet de curiosité ethnographique relevant de la « World Music », mais une musique possédant une valeur universelle — une voix capable de traverser les barrières culturelles pour toucher directement l'âme.
+C'est la première fois que la musique autochtone de Taïwan obtient une reconnaissance de sa subjectivité et de son droit à la parole devant une juridiction internationale. La véritable portée de cette victoire ne réside pas dans le gain de cause, mais dans le fait que le monde a pour la première fois entendu que la voix des Autochtones de Taïwan ne relevait pas de la curiosité ethnographique pour « musiques du monde », mais possédait bel et bien une valeur musicale universelle — cette voix qui franchit les barrières culturelles pour aller droit au cœur.
 
 ## Le miracle sonore des Bunun : réécrire l'organologie musicale
 

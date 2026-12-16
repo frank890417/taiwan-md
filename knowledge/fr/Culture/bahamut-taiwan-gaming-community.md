@@ -1,17 +1,17 @@
 ---
-title: 'Bahamut : la plus grande communauté ACG de Taïwan'
-description: "Comment est née, a survécu et continue de prospérer la plus grande communauté ACG de Taïwan, à l'ère où Facebook et TikTok ont tout balayé sur leur passage."
+title: 'Bahamut'
+description: "Communauté taïwanaise de jeux vidéo et d'anime, fondée en 1996 par l'étudiant diplômé en informatique Chen Chien-hong qui a mis en place un site BBS. Le nom du site provient du dragon de « Final Fantasy ». Le premier jour, 247 personnes s'y sont connectées ; après une interview télévisée en 1997, le trafic quotidien a grimpé à plus de 3 000 personnes. En 2000, Wangpu Network a été créée, mais ce n'est qu'en novembre 2001 que l'équilibre mensuel a été atteint pour la première fois. Aujourd'hui, le site compte plus de 6 millions de membres ; fin 2024, SimilarWeb le classe 5e parmi les sites taïwanais et 1er dans la catégorie jeux. Il a également donné naissance à Anime Fever et à GNN, qui cumule 300 000 articles d'actualité. Malgré les évolutions constantes de la plateforme, la confiance instaurée par une modération peu encline à supprimer les messages et une semi-autonomie des modérateurs de forums permet encore aux amateurs de sous-culture d'avoir un espace où ne parler qu'avec ceux qui les comprennent."
 date: 2026-04-05
 category: 'Culture'
 tags:
   [
     'ACG',
-    'jeux-vidéo',
-    'anime',
-    'communauté',
-    'internet-taïwanais',
-    'sous-culture',
-    'forum',
+    'Jeux vidéo',
+    'Anime',
+    'Communauté',
+    'Internet taïwanais',
+    'Sous-culture',
+    'Forum',
   ]
 subcategory: '網路與數位文化'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/巴哈姆特.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:6af04295a71690eb'
 sourceBodyHash: 'sha256:01a8577cdb53218c'
-translatedAt: '2026-11-05T07:06:44.859492+00:00'
+translatedAt: '2026-12-16T05:04:42.408653+00:00'
 ---
 
 # Bahamut
