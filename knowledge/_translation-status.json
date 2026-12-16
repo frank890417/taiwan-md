@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T08:41:21+08:00",
-    "zhCommitHead": "ea0f5648b1",
+    "lastUpdated": "2026-12-16T08:44:38+08:00",
+    "zhCommitHead": "822befd581",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -92,9 +92,9 @@
       },
       "ar": {
         "total_zh": 1311,
-        "fresh": 1284,
+        "fresh": 1285,
         "stale": 7,
-        "metadata_stale": 6,
+        "metadata_stale": 5,
         "missing": 14,
         "orphan": 0
       },
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1229,
+        "fresh": 1230,
         "stale": 29,
         "metadata_stale": 37,
-        "missing": 16,
+        "missing": 15,
         "orphan": 0
       }
     },
@@ -208978,7 +208978,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/taiwan-cultural-association.md",
+          "translatedFrom": "History/臺灣文化協會.md",
+          "sourceCommitSha": "c99ab425ff",
+          "sourceContentHash": "sha256:8869f7703822764e",
+          "sourceBodyHash": "sha256:5d310177c603136c",
+          "translatedAt": "2026-12-16T02:46:19+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 33649,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -212417,20 +212430,18 @@
         "ar": {
           "path": "ar/History/sinckan-manuscripts.md",
           "translatedFrom": "History/新港文書.md",
-          "sourceCommitSha": "a78bf6d6ac",
-          "sourceContentHash": "sha256:ec357434d2ab4833",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:cdbc8bf555cf5534",
           "sourceBodyHash": "sha256:9729ff78cf054225",
-          "translatedAt": "2026-12-13T09:10:21+08:00",
+          "translatedAt": "2026-12-16T02:46:13+08:00",
           "translationLastCommit": "122f1bf5",
           "translationLastModified": "2026-12-13T21:21:06+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 32488,
+          "bytes": 32206,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/History/sinckan-manuscripts.md",
@@ -235393,8 +235404,8 @@
           "sourceContentHash": "sha256:51577588233ecb21",
           "sourceBodyHash": "sha256:d48fec0417033fe0",
           "translatedAt": "2026-12-15T23:00:54.451697+00:00",
-          "translationLastCommit": "9f9c94ca",
-          "translationLastModified": "2026-12-14T15:04:13+08:00",
+          "translationLastCommit": "822befd5",
+          "translationLastModified": "2026-12-16T08:41:22+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 50348,

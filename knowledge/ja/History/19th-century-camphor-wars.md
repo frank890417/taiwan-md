@@ -20,17 +20,17 @@ featured: false
 lastVerified: 2026-04-25
 lastHumanReview: false
 researchReport: 'reports/research/2026-04/19世紀的樟腦戰爭.md'
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/great-camphor-tree-stopel-1898.webp'
 imageCredit: 'Karl Theodor Stöpel / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:04245348572d70d0'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-08-05T06:07:21+08:00'
+translatedAt: '2026-12-15T23:55:56.145712+00:00'
 ---
 
 > **30秒概観**：1860年、台湾が開港すると、樟脳は漢方薬材から世界的工業原料へと変貌した。ビリヤード球、義歯、映画フィルム、無煙火薬——すべてが樟脳を必要とした。だが島中の樟樹は、先住民の狩場に生えていた。1868年、英国艦隊が安平港を砲撃し、清廷に樟脳官営の放棄を強いた。これが樟脳戦争と呼ばれる。砲弾が打ち砕いたのは、清廷の財政を40年間支えてきた一枚の税単だった。真の代償は、その後の40年間で支払われた：劉銘伝の隘勇線、日本統治時代の樟脳専売局、1906年、大豹社の人口が千人余りから300人余りへと激減した。1864年、スウィンホーが記した一文が、100年以上読み継がれている。「中国人は、中国領土に隣接し、比較的温和な部族が占める山地にしか入れない」。
@@ -139,17 +139,16 @@ translatedAt: '2026-08-05T06:07:21+08:00'
 
 ---
 
-## 延伸閱讀
+## 関連項目
 
-- [スウィンホー：外交官が博物学者になったとき](/ja/people/robert-swinhoe-naturalist) — 本文の一級史料提供者、1864年〈Formosa Camphor〉は樟脳戦争の前史
-- [清治時代](/ja/history/qing-dynasty-rule) — 1860年開港通商が如何に台湾の政治経済構造を再編したか
-- [日本統治時代](/ja/history/japanese-colonial-era) — 樟脳専売局と「開山撫番」が如何に清治末期の山林政策を継承したか
-- [台湾森林開発史](/ja/history/taiwan-forestry-history) — 樟樹から檜木へ、台湾山林が開発された完全な脈絡
-- [阿里山：帝国の林場と高一生の山](/ja/history/alishan-empire-forest-and-uongu-yatauyungana) — 林業収奪が如何に日本統治時代の阿里山と戦後白色テロへ延伸したか
-- [国立台湾歴史博物館](/ja/society/national-museum-of-taiwan-history) — スウィンホー1864年〈Formosa Camphor〉等、樟脳戦争一級史料を蔵する国家級三級機関（NMTH蔵網UUIDシステム、政府資料開放授権条項第1版にて公開）
-- [台湾行道樹](/ja/lifestyle/taiwan-street-trees) — 同じ樟樹、山ではかつて世界が争奪した原料、街路ではただ日陰を作るだけ：南投集集緑色トンネル両側に植えられているのもまたこれ
-
----
+- [スウィンホー：外交官が博物学者になったとき](/ja/people/robert-swinhoe-naturalist) — 本文の一級史料提供者、1864年『Formosa Camphor』は樟脳戦争の前史
+- [清治時代](/ja/history/qing-dynasty-rule) — 1860年の開港通商がいかに台湾の政治経済構造を再編したか
+- [日本統治時代](/ja/history/japanese-colonial-era) — 樟脳専売局と「開山撫番」がいかに清治末期の山林政策を継承したか
+- [台湾森林開発史](/ja/history/taiwan-forestry-history) — 樟から檜へ、台湾の山林が開発された全容
+- [開山撫番](/ja/history/opening-the-mountains-pacifying-indigenous) — 劉銘伝の撫墾局と脳務局、タイヤル族大嵙崁諸社の抵抗
+- [阿里山：帝国の林場と高一生の山](/ja/history/alishan-empire-forest-and-uongu-yatauyungana) — 林業略奪がいかに日本統治時代の阿里山と戦後白色テロへ延伸したか
+- [国立台湾歴史博物館](/ja/society/national-museum-of-taiwan-history) — スウィンホー1864年『Formosa Camphor』等樟脳戦争の一級史料を蔵する国家級三級機関（NMTH蔵品網UUIDシステム、政府データ開放ライセンス第1.0版で公開）
+- [台湾の街路樹](/ja/lifestyle/taiwan-street-trees) — 同じ樟樹が、山ではかつて世界が奪い合った原料であり、街ではただ日よけを求められるだけ：南投集集グリーン・トンネルの両脇に植えられているのもまさにそれ
 
 ## 参考資料
 
