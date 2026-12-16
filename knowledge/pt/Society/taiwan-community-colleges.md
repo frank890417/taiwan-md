@@ -1,13 +1,13 @@
 ---
-title: 'Universidades Comunitárias de Taiwan: Transformar a Sala de Aula em Praça Pública'
-description: 'Da primeira universidade comunitária de Wenshan à institucionalização em toda a ilha, compreender como Taiwan transformou a aprendizagem ao longo da vida num campo de prática para a governação local e a ação cívica.'
+title: 'Universidades Comunitárias de Taiwan: Transformando a Sala de Aula em uma Praça Pública'
+description: 'Uma sala de aula cidadã fora do sistema formal. O conceito foi proposto por Huang Wu-hsiung em 1994, e a primeira universidade comunitária, Wenshan, iniciou suas atividades na Escola Secundária de Wenshan em 1998. Em 2018, a Lei de Desenvolvimento das Universidades Comunitárias concedeu-lhes um status jurídico independente, totalizando 87 unidades em todo o país. Os cursos transcendem as salas de aula, transformando áreas rurais, canais de irrigação, rios e casas antigas em conhecimento local e ação pública. Elas precisam depender de recursos públicos para manter mensalidades baixas, ao mesmo tempo que devem evitar perder sua essência popular devido a avaliações e encomendas governamentais. O verdadeiro objetivo não é o número de cursos oferecidos, mas sim garantir que os residentes deixem de ser apenas aprendizes para se tornarem agentes de ação local.'
 date: 2026-08-18
 category: 'Society'
 tags:
   [
-    'universidades comunitárias',
-    'aprendizagem ao longo da vida',
-    'sociedade civil',
+    'Universidade Comunitária',
+    'Aprendizado ao Longo da Vida',
+    'Sociedade Civil',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -17,10 +17,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/台灣社區大學.md'
-sourceCommitSha: '32ef726ca'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:26ade929698dbe6a'
 sourceBodyHash: 'sha256:c1ebe56158fbfca4'
-translatedAt: '2026-09-11T17:03:15+08:00'
+translatedAt: '2026-12-16T06:41:05.613309+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Em 1994, Huang Wu-hsiung propôs o conceito de universidade comunitária; em 1998, a Universidade Comunitária de Wenshan abriu na Escola Secundária Muzha; em 2018, a _Lei de Desenvolvimento das Universidades Comunitárias_ conferiu estatuto legal a esta experiência de educação civil.[^1] [^3]

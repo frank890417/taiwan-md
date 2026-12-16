@@ -1,14 +1,14 @@
 ---
-title: 'Wistron (緯創資通) — pioneira da transformação no setor global de manufatura por contrato'
-description: 'Nascida da cisão da Acer, uma gigante da manufatura com receita anual superior a 1 trilhão; segundo relatório mais recente de 2025, saltou para segunda maior EMS global, parceira de manufatura crucial por trás do iPhone e dos computadores Dell'
+title: 'Wistron - Pioneira na Transformação da Fabricação Global'
+description: 'Um gigante da fabricação originado do spin-off da Acer. Fundada em 2001 por Lin Xian-ming a partir da divisão de manufatura da Acer, a empresa alcançou um faturamento de NT$ 1,0049 trilhão em 2024, ultrapassando a marca de um trilhão pela primeira vez, com lucro líquido de NT$ 17,4 bilhões, o maior em 10 anos. Possui cerca de 85.000 funcionários globalmente. De acordo com relatórios de 2025, é a segunda maior EMS do mundo, atrás apenas da Foxconn; suas bases de fabricação abrangem 7 países, incluindo Taiwan, China continental e Índia, tendo começado a montar iPhones em Chennai em 2017. Sua presença multinacional tornou-se uma barreira defensiva na reestruturação da cadeia de suprimentos, mas a concentração de clientes, com Dell e Apple representando juntas cerca de 55% da receita, continua sendo um desafio para o futuro.'
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
     'Economia',
     'Empresa',
-    'Manufatura por contrato eletrônica',
-    'Indústria de manufatura',
+    'Fabricação Eletrônica',
+    'Indústria de Manufatura',
     'ODM',
   ]
 subcategory: '企業列傳'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：緯創資通.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:a7fa219e195d7594'
 sourceBodyHash: 'sha256:ea0e1cf2dc2589bd'
-translatedAt: '2026-07-28T18:29:20+08:00'
+translatedAt: '2026-12-16T06:53:53.377939+00:00'
 ---
 
 > **Visão geral em 30 segundos**

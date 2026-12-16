@@ -2,9 +2,7 @@
 title: 'Festas de Templos e Cultura de Troupes de Performance em Taiwan: O Movimento de Dupla Via da Densidade de Fé e Inovação Local'
 description: "As 12.000 templos de Taiwan formam a maior densidade de fé do mundo. A procissão de nove dias e oito noites de Dajia Mazu percorre cerca de 340 km; a rota de Baishatun Mazu é decidida pela própria liteira sagrada; os Oito Generais foram impactados pela política de 'consolidação de templos' do movimento de japonização (a partir de 1937) no final do período colonial japonês, e reviveram-se após a guerra espalhando-se por toda a ilha; o Terceiro Príncipe da Música Eletrônica surgiu no início dos anos 2000 remodelando a imagem divina com música eletrônica moderna. A tensão da cultura de troupes: o sistema Guanjiangshou de Xinzhuang e o sistema Bajiajiang de Tainan coexistem, as quatro grandes tradições populares (Dajia Mazu / Baishatun Mazu / Festival do Barco Rei de Donggang / Fogos de Artifício de Yanshui / Disputa dos Órfãos de Toucheng / Festival do Meio do Ano de Keelung) cada uma com características locais próprias, a densidade de festas de templos não é apenas um fenómeno religioso, mas a forma mais concreta de expressão da identidade local de Taiwan."
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '宗教與民俗'
 tags:
   [
     'Festas de Templos',
@@ -14,16 +12,18 @@ tags:
     'Oito Generais',
     'Procissão de Mazu',
   ]
-readingTime: 8
+subcategory: '宗教與民俗'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
-featured: false
-translatedFrom: 'Culture/台灣廟會與陣頭文化.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:dd389bc47ee02430'
-sourceBodyHash: 'sha256:57fa9edbc965f758'
-translatedAt: '2026-07-26T00:16:55+08:00'
 difficulty: 'beginner'
+readingTime: 8
+translatedFrom: 'Culture/台灣廟會與陣頭文化.md'
+sourceCommitSha: 'b0ffce623a'
+sourceContentHash: 'sha256:155b2d674d4a0701'
+sourceBodyHash: 'sha256:29fe81ed8c4b7009'
+translatedAt: '2026-12-16T06:59:08.442523+00:00'
 ---
 
 # Festas de Templos e Cultura de Troupes de Performance em Taiwan
@@ -64,26 +64,26 @@ O Terceiro Príncipe da Música Eletrônica tornou-se um cartão de visita cultu
 
 ## Procissão de Mazu: A Memória Coletiva da Ilha
 
-A Procissão de Dajia Mazu é a maior atividade religiosa de Taiwan, inscrita pela UNESCO como Patrimônio Cultural Imaterial da Humanidade. Em 2012, os participantes ultrapassaram 1,2 milhão; calculando um consumo médio de 2.000 novos dólares taiwaneses por pessoa, a escala econômica atinge 2,4 bilhões, somando dinheiro de incenso, doações de medalhas de ouro, consumo ao longo do percurso, o valor de produção total supera 4 bilhões.
+A procissão de Mazu de Dajia é a maior atividade religiosa de Taiwan. Em 2012, o número de participantes ultrapassou 1,2 milhão; se calcularmos um gasto médio de NT$ 2.000 por pessoa, a escala econômica atinge NT$ 2,4 bilhões e, somando as doações para os templos, doações de placas douradas e o consumo ao longo do percurso, o valor total produzido excede NT$ 4 bilhões.
 
-A fé em Mazu tem significado especial para Taiwan. Desde o século XVII, Mazu acompanhou os migrantes do sul de Fujian na divisão de incenso para Taiwan, tornando-se fé universal. Taiwan conta hoje com mais de 870 templos de Mazu, fiéis superando 10 milhões, quase metade da população total.
+A fé em Mazu possui um significado especial para Taiwan. Desde o século XVII, Mazu chegou a Taiwan acompanhando as divisões de divindades trazidas pelos imigrantes de Minnan, tornando-se uma crença generalizada. Atualmente, Taiwan possui mais de 870 templos de Mazu, com mais de 10 milhões de fiéis, o que representa quase metade da população total.
 
-A procissão de Dajia Mazu parte do Templo Zhenlan de Dajia, passa por Changhua, Yunlin, Chiayi, chega ao Templo Fengtian de Xingang e retorna pelo mesmo caminho. Percurso total de cerca de 340 quilômetros, nove dias e oito noites, uma verdadeira maratona de fé.[^5] O cortejo inclui a liteira sagrada, Oito Generais, Terceiro Príncipe da Música Eletrônica, dança do dragão e do leão, tropas de tambores de guerra e outras troupes, com participantes vindos de toda a ilha.
+A procissão de Dajia parte do Templo Zhenlan, em Dajia, passa por Changhua, Yunlin e Chiayi, chega ao Templo Fengtian, em Xingang, e retorna pelo mesmo caminho. Com um percurso total de cerca de 340 quilômetros durante nove dias e oito noites, é uma verdadeira maratona de fé. [^5] As comitivas da procissão incluem palanquins sagrados, os _Ba Jia Jiang_, o _Electronic Music San Taizi_, danças do dragão e do leão, grupos de tambores de guerra e outras formações, com participantes vindos de todas as partes de Taiwan.
 
-**Baishatun Mazu: A Rota Decidida por Mazu**
+**Mazu de Baishatun: A rota é decidida pela própria divindade**
 
-Diferente da rota fixa de Dajia Mazu, a procissão do Templo Gongtian de Tongxiao, Miaoli — "Baishatun Mazu" — tem sua rota "decidida pela própria liteira sagrada" — os fiéis seguem a liteira, sem anúncio prévio do percurso, podendo esta virar, parar ou acelerar a qualquer momento, sendo carinhosamente apelidada de "supercarro rosa" pelos fiéis. O destino da procissão de Baishatun Mazu é o Templo Chaotian de Beigang, a pé todo o percurso dura cerca de quatro dias. Esta imprevisibilidade forma uma experiência de cultura de procissão radicalmente diferente da de Dajia Mazu.[^6]
+Diferente da rota fixa de Dajia, a rota da procissão de "Mazu de Baishatun", do Templo Gongtian em Tongxiao, Miaoli, é "decidida por ela mesma" através do palanquim de Mazu — os fiéis seguem o grupo do palanquim, pois a rota não é anunciada previamente; a qualquer momento, o trajeto pode mudar de direção, fazer uma parada ou acelerar, o que rendeu ao grupo o apelido carinhoso de "Supercarro Rosa" entre os devotos. O destino da procissão de Baishatun é o Templo Chaotian, em Beigang, e a caminhada completa leva cerca de quatro dias. Essa imprevisibilidade cria uma experiência cultural de procissão completamente diferente da de Dajia. [^6]
 
-**Quatro Grandes Festas Populares de Taiwan**
+**As Quatro Grandes Celebrações Folclóricas de Taiwan**
 
-| Festa                                  | Local                           | Características                                                                                                   |
-| -------------------------------------- | ------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| Procissão de Dajia Mazu                | Taichung Dajia → Chiayi Xingang | 1,2 milhão de pessoas, nove dias e oito noites, percurso total 340 km                                             |
-| Festival de Receção do Rei de Donggang | Pingtung Donggang               | Trienal, queima do barco rei, "Folclore Importante" do Ministério da Cultura                                      |
-| Fogos de Artifício de Yanshui          | Tainan Yanshui                  | Milhares de fogos disparados simultaneamente, liteira atravessa barreira de foguetes, todo Festival das Lanternas |
-| Disputa dos Órfãos de Toucheng         | Yilan Toucheng                  | Tradição de oferenda universal do Festival do Meio do Ano, escalada de pilares untados para disputar ofertas      |
+| Celebração                                     | Local                             | Características                                                                                                 |
+| ---------------------------------------------- | --------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Procissão de Mazu de Dajia                     | Dajia, Taichung → Xingang, Chiayi | 1,2 milhão de pessoas, nove dias e oito noites, 340 km de percurso                                              |
+| Festival de Boas-vindas ao Rei de Donggang     | Donggang, Pingtung                | Ciclo de três anos, queima do barco real, classificado como "Folklorismo Importante" pelo Ministério da Cultura |
+| Festival Yanshui Beehive Fireworks             | Yanshui, Tainan                   | Disparo massivo de fogos, procissão de fogos ao redor do palanquim, ocorre anualmente no Festival das Lanternas |
+| Competição de Captura de Oferendas de Toucheng | Toucheng, Yilan                   | Tradição do Festival de Zhongyuan, escalada de pilares untados com óleo para disputar oferendas                 |
 
-Durante a procissão, cada aldeia ao longo do percurso transforma-se em local de festa. Moradores preparam altares para receber Mazu, comércios suspendem temporariamente atividades para participar, escolas suspendem aulas para assistir, empresas patrocinam e dão folga a funcionários para participar. Todo o centro de Taiwan fica envolto na atmosfera sagrada de Mazu durante nove dias.
+Durante as procissões, cada aldeia ao longo do caminho se transforma em um local de celebração. Os residentes montam altares de incenso para receber Mazu, os comerciantes interrompem suas atividades para participar da festividade, as escolas suspendem as aulas para que os alunos assistam e as empresas patrocinam o evento, permitindo que seus funcionários tirem folga para participar. Durante nove dias, toda a região central de Taiwan é envolvida pela atmosfera sagrada de Mazu.
 
 ## Funções Sociais das Festas de Templos
 

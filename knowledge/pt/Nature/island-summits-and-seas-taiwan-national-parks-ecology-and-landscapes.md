@@ -1,15 +1,15 @@
 ---
-title: 'Cumes da ilha: ecologia e paisagens dos parques nacionais de Taiwan'
-description: 'Explore os ecossistemas únicos e valores de conservação dos nove parques nacionais de Taiwan, da costa subtropical às montanhas nevadas'
+title: 'O Cume das Montanhas e Mares da Ilha: A Ecologia e a Paisagem dos Parques Nacionais de Taiwan'
+description: 'A rede de proteção das montanhas e mares da ilha, os 9 parques nacionais de Taiwan e o Parque Natural Nacional de Shoushan, protegem desde o nível do mar até os 3.952 metros do pico principal de Yushan, com uma área terrestre de aproximadamente 3.110 km², ocupando 8,7% do país. Kenting foi o primeiro a estabelecer uma administração em 1984; Shei-Pa preserva o salmão-formosa (Oncorhynchus masou formosanus), relíquia da era glacial; Taijiang protege o local de invernada do colhereiro-de-face-preta, com 4.719 indivíduos registrados em todo Taiwan em 2026, cerca de 60% da população global. O terremoto de Hualien em 2024 devastou Taroko, e as mudanças climáticas pressionam os ecossistemas de alta montanha a se deslocarem para altitudes maiores; o próximo desafio desta rede de proteção é encontrar o equilíbrio entre conservação, turismo e co-gestão com os povos indígenas.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
-    'parques nacionais',
-    'conservação ecológica',
-    'paisagens naturais',
-    'biodiversidade',
-    'proteção ambiental',
+    'Parques Nacionais',
+    'Conservação Ecológica',
+    'Paisagem Natural',
+    'Biodiversidade',
+    'Proteção Ambiental',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣國家公園.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:6b8c18165d43ed48'
 sourceBodyHash: 'sha256:90c0aa43021fbb5f'
-translatedAt: '2026-11-18T13:57:48.180667+00:00'
+translatedAt: '2026-12-16T07:06:48.557017+00:00'
 ---
 
 # Cumes da ilha: ecologia e paisagens dos parques nacionais de Taiwan

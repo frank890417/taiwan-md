@@ -1,13 +1,13 @@
 ---
-title: 'Atlas Moth de Taiwan: a lenda das asas gigantes que não se alimenta por toda a vida'
-description: 'Com uma envergadura de até 25-30 cm, é uma das maiores mariposas do mundo; suas asas abertas parecem um livro — ela não come para poder voar.'
+title: 'Mariposa Atlas de Taiwan'
+description: 'A maior mariposa de Taiwan, com a ponta das asas anteriores projetada como uma cabeça de cobra, também conhecida como Mariposa Cabeça de Cobra. Sua envergadura pode chegar a 25 ou 30 centímetros, sendo uma das mariposas com a maior envergadura do mundo. Os adultos possuem peças bucais atrofiadas e não se alimentam; após a eclosão, sobrevivem apenas de 1 a 2 semanas dependendo da gordura acumulada durante a fase de lagarta, tendo como única missão encontrar um parceiro. Na década de 1970, foi amplamente criada comercialmente para o uso de seus casulos na fabricação de carteiras, mas hoje é menos comum na natureza. Toda a sua existência depende das folhas consumidas na fase de lagarta — se uma floresta de montanha rasa pode permitir que ela complete o ciclo do ovo à eclosão depende da presença das árvores hospedeiras, da intensidade das luzes noturnas e da quantidade de pesticidas aplicados em pomares.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
+    'Mariposa Atlas',
+    'Mariposa Cabeça de Cobra',
     'Atlas Moth',
-    'Mariposa-atlas',
-    'Mariposa-cabeça-de-serpente',
     'Mariposas',
     'Conservação',
     'Insetos',
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣皇蛾.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:a407c4cd5d546815'
 sourceBodyHash: 'sha256:94480d54498a46b7'
-translatedAt: '2026-10-11T01:05:48+08:00'
+translatedAt: '2026-12-16T07:04:14.802408+00:00'
 ---
 
 # Atlas Moth de Taiwan: uma das mariposas com maior envergadura e a lenda das asas gigantes que não se alimenta por toda a vida

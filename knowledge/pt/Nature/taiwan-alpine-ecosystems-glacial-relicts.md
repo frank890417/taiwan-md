@@ -1,16 +1,16 @@
 ---
-title: 'Ecossistemas Alpinos de Taiwan e Relictos Glaciais'
-description: 'Explora os ecossistemas únicos dos ambientes alpinos de Taiwan acima de 3.000 metros, desde a taiwania e a azaleia de Yushan até a preciosa biodiversidade de espécies relictas do período glacial'
+title: 'Ecossistemas de Alta Montanha em Taiwan e Relíquias Glaciais'
+description: 'Um refúgio glacial no subtrópico: os 268 picos de Taiwan com mais de 3.000 metros sustentam um ecossistema vertical que vai do tropical ao subártico. Durante as eras glaciais, a linha de neve desceu para cerca de 1.500 metros; com o aquecimento posterior, cerca de 200 espécies de plantas relíquias passaram a distribuir-se principalmente acima dos 2.500 metros, incluindo o Cedro de Taiwan, que pode atingir 80 metros de altura e viver por mais de 2.000 anos. As montanhas também preservam fontes de água como o Rio Zhuoshui e servem de habitat para cerca de 30% das plantas endêmicas de Taiwan. No entanto, a temperatura média subiu cerca de 1,4°C nos últimos 50 anos, antecipando a floração das azaleias de Yushan; as formas de vida que sobreviveram às eras glaciais estão agora sendo empurradas para os cumes, onde não há mais para onde recuar.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'ecologia alpina',
-    'relictos glaciais',
-    'taiwania',
-    'plantas alpinas',
+    'ecossistema de montanha',
+    'relíquias glaciais',
+    'Cedro de Taiwan',
+    'plantas de alta montanha',
     'biodiversidade',
-    'mudança climática',
+    'mudanças climáticas',
   ]
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣高山生態系與冰河孑遺.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f8dc834054c6b8b9'
 sourceBodyHash: 'sha256:3d618da70d40426c'
-translatedAt: '2026-11-04T19:38:50.757676+00:00'
+translatedAt: '2026-12-16T06:48:26.236611+00:00'
 ---
 
 # Ecossistemas Alpinos de Taiwan e Relictos Glaciais

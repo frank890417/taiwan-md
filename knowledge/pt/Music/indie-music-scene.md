@@ -1,6 +1,6 @@
 ---
-title: 'Música independente de Taiwan: como uma loja de discos que não pagava salários abriu os ouvidos de uma ilha'
-description: 'Da aventura de assumir a dívida de 300 mil da Crystal Records até o The Chairman esgotar a primeira prensagem numa cafetaria. 35 anos de música independente de Taiwan não são uma história de reviravolta, mas uma longa aposta de um grupo de pessoas que insistiu em fazer "os sons não vistos serem ouvidos"'
+title: 'Música Independente de Taiwan: Como uma loja de discos que não conseguia pagar salários abriu os ouvidos de uma ilha'
+description: 'Uma loja de discos incapaz de pagar salários que fez florescer todo o ecossistema musical da ilha: em 1986, Jiang Jiang-da pegou um empréstimo de NT$300.000 para assumir a Crystal Records; quase todos os álbuns davam prejuízo, mas a loja revelou artistas como Wu Bai e Sodagreen. Quarenta anos depois, ela levou No Party for Cao Dong — que antes só era vendida em cafés e livrarias independentes — ao prêmio de Álbum do Ano no Golden Melody Awards, e levou Sunset Rollercoaster, que canta inteiramente em inglês, ao Coachella. O submundo musical operou por 17 anos enquanto o registro comercial ainda constava como uma loja de bebidas; apenas com a criação do Golden Indie Music Awards em 2010 é que o Estado passou a premiar o mainstream alternativo. Esse bastão que nunca caiu não depende da escala da indústria, mas sim de permitir que vozes invisíveis sejam ouvidas.'
 date: 2026-03-29
 category: 'Music'
 tags:
@@ -9,7 +9,7 @@ tags:
     'bandas underground',
     'rock',
     'live house',
-    'selos independentes',
+    'selo independente',
     'indústria musical',
   ]
 subcategory: '獨立與搖滾'
@@ -22,10 +22,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣獨立音樂.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:88bdd9265e767c1e'
 sourceBodyHash: 'sha256:b695b6de4e086708'
-translatedAt: '2026-11-23T08:46:44+08:00'
+translatedAt: '2026-12-16T06:34:29.671033+00:00'
 ---
 
 **Visão geral de 30 segundos: em 1986, o mestiço coreano-japonês Jen Jong-ta emprestou 300 mil dólares taiwaneses para assumir uma loja de discos à beira da falência e começou a importar para Taiwan "música que ninguém queria ouvir". Quarenta anos depois, o ecossistema nascido dessa loja (live houses, selos independentes, StreetVoice, Golden Melody Awards for Independent Music) levou uma banda que vendia discos numa cafetaria ao prêmio de Álbum do Ano no Golden Melody Awards, e uma banda de Taipé que canta inteiramente em inglês ao palco do Coachella. Quarenta anos de música independente de Taiwan são uma corrida de revezamento sem linha de chegada: cada trecho é corrido com o fôlego no limite, cada trecho parece que vai desabar, mas o bastão nunca caiu.**

@@ -1,20 +1,20 @@
 ---
-title: 'Ecologia Marinha de Taiwan'
-description: 'Os mares protegidos pelos tabus do povo Tao, agora branqueando sob calor e ruído subaquático: quando a sabedoria ecológica de milhares de anos encontra a crise marinha moderna'
+title: 'Ecossistema Marinho de Taiwan'
+description: 'Um ponto crítico de biodiversidade marinha atravessado pela Corrente de Kuroshio, as águas de Taiwan abrangem cerca de 180.000 km² onde foram registradas mais de 3.000 espécies de peixes, 380 espécies de corais e 38 espécies de cetáceos. No entanto, em julho de 2024, a área próxima à saída da Usina Nuclear de Kenting enfrentou um branqueamento de 80% dos corais, com a frequência desse fenômeno reduzindo de uma vez por década para menos de cinco anos. Enquanto o povo Tao utiliza tabus durante a temporada de peixes-voadores para permitir a recuperação dos peixes recifais, menos de 60 golfinhos-de-bauhinia na costa oeste sofrem com o impacto combinado do ruído da energia eólica e do desenvolvimento costeiro; quando tradições ancestrais encontram os dilemas das energias renováveis, a resposta não é apenas tecnológica, mas sim redefinir a relação entre o ser humano e o mar.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Ecologia Marinha',
-    'Corrente Kuroshio',
-    'Branqueamento de Recifes de Coral',
-    'Golfinho-Branco-Chinês',
-    'Estação do Peixe-Voador',
-    'Povo Tao',
-    'Conservação Marinha',
-    'Energia Eólica Offshore',
-    'Mudanças Climáticas',
-    'Ciências Marinhas',
+    'ecossistema marinho',
+    'Corrente de Kuroshio',
+    'branqueamento de corais',
+    'golfinho-de-bauhinia',
+    'temporada de peixes-voadores',
+    'povo Tao',
+    'conservação marinha',
+    'energia eólica offshore',
+    'mudanças climáticas',
+    'ciência marinha',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:34ef5e8d367bee9d'
 sourceBodyHash: 'sha256:d270d18b5c4f802e'
-translatedAt: '2026-07-25T10:53:20+08:00'
+translatedAt: '2026-12-16T06:44:01.158885+00:00'
 ---
 
 # Ecologia Marinha de Taiwan

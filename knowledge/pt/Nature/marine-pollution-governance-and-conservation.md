@@ -1,15 +1,15 @@
 ---
-title: 'Desafios da Governança e da Conservação Marinha em Taiwan'
-description: 'Diante dos resíduos marinhos, da sobrepesca e das mudanças climáticas, explora-se o cenário atual, os desafios e as soluções inovadoras da conservação marinha em Taiwan.'
+title: 'Desafios da gestão da poluição marinha e da conservação em Taiwan'
+description: 'Taiwan, cercada pelo mar por todos os lados, tem resíduos marinhos compostos principalmente por plástico; a pesca excessiva, a destruição de habitats e as mudanças climáticas impactam interativamente a ecologia. Em 2018, o Conselho dos Oceanos coordenou os assuntos marinhos; a Lei de Conservação Marinha foi aprovada em terceira leitura em 2024 e entrou em vigor em 2025; a captura anual de peixes caiu de 1,4 milhão de toneladas na década de 1980 para 800 mil toneladas na década de 2020, uma redução de mais de 40% em 40 anos. Xiao Liuqiu, por meio da participação comunitária, promove o resgate de tartarugas marinhas, a redução de plástico e o ecoturismo, mas o branqueamento massivo de corais em 2020 revelou que, por mais ativas que sejam as ações locais, elas não podem, por si só, resistir ao aquecimento global.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
-    'conservação marinha',
-    'poluição marinha',
-    'resíduos marinhos',
-    'Comissão Marinha',
-    'pesca sustentável',
+    'Conservação marinha',
+    'Poluição marinha',
+    'Resíduos marinhos',
+    'Conselho dos Oceanos',
+    'Pesca sustentável',
   ]
 subcategory: '保育與環境'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋污染治理與保育挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f5827a0544e3df55'
 sourceBodyHash: 'sha256:c208c01efc93c70e'
-translatedAt: '2026-11-18T13:35:10.717805+00:00'
+translatedAt: '2026-12-16T06:38:42.397023+00:00'
 ---
 
 # Desafios da Governança e da Conservação Marinha em Taiwan
