@@ -1,6 +1,6 @@
 ---
 title: 'Sylvia Chang'
-description: 'Sylvia Chang (born 1953) began her career as a radio DJ at 16 and a singer-host at 17; she won three Golden Horse Awards for Best Actress (1981, 1986, 2022) and has directed sixteen works over fifty years.'
+description: 'A three-time Golden Horse Best Actress winner. She started as a radio DJ at 16 and a singer-host at 17. She won the Golden Horse Best Supporting Actress award for "Blue Sky" in 1976, and subsequently won Best Actress for "My Grandpa" (1981), her self-written, self-directed, and self-starred film "Love" (1986), and "The Last Lantern" (2022). Since directing her first work "One Day, One Month, One Year" in 1981, she has directed sixteen films. In 1992, she released "The Price of Love," with music and lyrics by Jonathan Lee. From 2014 to 2018, she served as the Chairperson of the Golden Horse Film Festival Executive Committee. In 2025, she was honored with a Lifetime Achievement Award at the Far East Film Festival and the Camellia Award at the Busan International Film Festival; her three Best Actress wins spanned forty-one years.'
 date: 2026-03-19
 category: 'People'
 tags: ['Film', 'Director', 'Actor', 'Singer', 'Screenwriter']
@@ -13,10 +13,10 @@ readingTime: 4
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張艾嘉.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:dbc2c1b2c29bf2f4'
 sourceBodyHash: 'sha256:5c090902060df973'
-translatedAt: '2026-10-23T06:08:43+08:00'
+translatedAt: '2026-12-16T11:54:28.353552+00:00'
 ---
 
 # Sylvia Chang: Three-time Golden Horse Best Actress and Director of Sixteen Works

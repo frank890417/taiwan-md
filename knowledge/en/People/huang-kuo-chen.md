@@ -1,6 +1,6 @@
 ---
 title: 'Huang Kuo-chen'
-description: 'Founder of Pin Xue Tang, promoting reading literacy education in Taiwan and dedicated to overcoming the educational dilemma of "being able to pass exams but unable to think"'
+description: 'Founder of Pin Xue Tang and son of writer Huang Chun-ming. In 2013, he compiled the "Reading Comprehension" journal, pointing out that while Taiwanese students can "finish reading," they do not "understand what they read." He identified the root cause as an examination system that trains students only to find answers rather than teaching comprehension. The journal has entered hundreds of elementary, junior high, and senior high schools across Taiwan, becoming one of the most widely used teaching materials for reading literacy education. He also provides training for teachers, helping them transition from "teaching content" to "teaching thinking," which aligns with the competency-based 108 Curriculum implemented in 2019. Across two generations, one father and son: one uses literature to write about the vitality of local life, while the other uses education to cultivate the ability to understand the world.'
 date: 2026-03-20
 category: 'People'
 tags:
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 5
 curation: 'incubating'
 translatedFrom: 'People/黃國珍.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:4ca80675bb1a1122'
 sourceBodyHash: 'sha256:2b34fd0038a36214'
-translatedAt: '2026-08-04T14:32:57+08:00'
+translatedAt: '2026-12-16T12:05:56.108110+00:00'
 ---
 
 # Huang Kuo-chen: Teaching Taiwan's Children to "Understand" Rather Than Just "Finish Reading"

@@ -1,6 +1,6 @@
 ---
-title: "Barbie Hsu: From Quirky Teenage Girl to the Fierce Queen of 'Two Deaths, One Critical Injury'"
-description: "Debuted in 1994 with S.O.S, rose to pan-Asian stardom in 2001 via Meteor Garden, established her beauty icon status with My Beauty Diary in 2005, passed away in February 2025 at age 48. She used the relentless pursuit of beauty to push back against a life that kept slipping out of control, and in the storm of her marriage left behind — through her declaration of 'two deaths and one critical injury' — the most incisive portrait of modern womanhood's predicament."
+title: 'Barbie Hsu: From Quirky Young Beauty to the Resilient Queen of "Two Deaths and One Serious Injury"'
+description: 'An actress who started as a variety show host, she debuted in 1994 with her younger sister Dee Hsu as S.O.S., took over "100% Entertainment" in 1997, and rose to fame across Asia in 2001 as "Shancai" in "Meteor Garden." In 2005, she published "Beauty Queen," which went through seven reprints in two weeks, selling over 800,000 copies, making her a beauty culture trendsetter. In 2010, she met Wang Xiaofei four times and had a whirlwind marriage after 20 days of dating. In 2024, she issued a statement on "ten years of marriage, two deaths and one serious injury," laying bare her two miscarriages and near-death childbirth before the public. She passed away in February 2025 from flu complicated by pneumonia at age 48.'
 date: 2026-04-28
 category: 'People'
 tags:
@@ -8,10 +8,10 @@ tags:
     'Barbie Hsu',
     'Big S',
     'Wang Xiaofei',
-    'Gu Jun-pyo',
+    'Koo Jun-yup',
     'Meteor Garden',
-    'My Beauty Diary',
-    'Variety 100%',
+    'Beauty Queen',
+    '100% Entertainment',
   ]
 subcategory: '電影與戲劇'
 author: 'idlccp1984'
@@ -22,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/徐熙媛.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:85fa468fad16ec09'
 sourceBodyHash: 'sha256:7ad4c339c52ad6fb'
-translatedAt: '2026-11-05T02:42:29.283789+00:00'
+translatedAt: '2026-12-16T11:57:26.384368+00:00'
 ---
 
 > **30-second overview:** Barbie Hsu (stage name Da S / Big S; Chinese: 徐熙媛), born 1976, Taiwanese actress, singer, and host. In 1994 she debuted alongside her younger sister Dee Hsu (小S) as the group S.O.S. Her role as "Shan Cai" in _Meteor Garden_ (2001) made her a household name across Asia. _My Beauty Diary_ (2005) set a beauty trend that shaped a generation. After two marriages, her 2024 statement of "ten years of marriage — two deaths, one critical injury" shocked the public. She passed away on February 2, 2025, from influenza complications leading to pneumonia, at 48.

@@ -1,13 +1,13 @@
 ---
-title: 'Lee Ju-eun (李珠珢)'
-description: 'From "AI Goddess" craze to a full-scale career in Taiwan, her path has redefined the vision of how Korean cheerleaders remain in the CPBL.'
+title: 'Lee Ju-eun'
+description: 'A South Korean cheerleader and foreign player for the Fubon Angels. After signing an exclusive management contract with Fubon in 2025, she decided to stay through 2026 with a clear focus on her career in Taiwan; she became visibly emotional when greeting fans in Chinese during the season kickoff press conference. Rather than taking a guest-appearance approach, she has made Taiwan the central pillar of her career. Her trajectory is seen as an industry benchmark for interpreting the ecosystem of foreign players in Taiwan, shifting the model from "frequent travel between countries" to "long-term residency in Taiwan"—likely one of the most significant shifts in Taiwan''s sports pop culture in the late 2020s.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Trending Figures',
+    'Pop Culture Figures',
     'Lee Ju-eun',
-    'Korea',
+    'South Korea',
     'Cheerleaders',
     'Fubon Guardians',
     'Fubon Angels',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'People/李珠珢.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:451da618ddccb297'
 sourceBodyHash: 'sha256:4b9c8f80e4d299c5'
-translatedAt: '2026-08-04T14:32:57+08:00'
+translatedAt: '2026-12-16T12:02:14.597178+00:00'
 ---
 
 > **30-Second Overview:** In 2025, Lee Ju-eun signed a full management contract with Fubon; by 2026, she clearly shifted her professional focus to Taiwan. Her significance lies not just in high traffic, but in how she transitioned the path of Korean talent from "bi-directional visits" to "long-term residency in Taiwan."

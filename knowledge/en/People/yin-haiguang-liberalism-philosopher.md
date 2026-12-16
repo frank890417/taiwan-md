@@ -1,31 +1,33 @@
 ---
-title: 'Yin Hai-Guang: The Philosopher Who Planted Liberalism in Taiwan from a House on Wenzhou Street Lane 18'
-description: "In 1949, a young man from Hubei named Yin Fu-Sheng arrived in Taipei from Nanjing, took the pen name Yin Hai-Guang, and became the sharpest editorial voice at Free China magazine and a philosophy professor at National Taiwan University. He used logical positivism to give students intellectual immunity, and used editorials to challenge Chiang Kai-shek's third-term bid. After being placed under house arrest on Wenzhou Street, he died of stomach cancer at 49 in 1969 — leaving behind the most complete spiritual prototype of Taiwanese liberalism."
+title: 'Yin Hai-kung: The Philosopher Who Planted Liberalism in Taiwan at Wenzhou Street, Lane 18'
+description: 'A liberal philosopher, editor-in-chief of "Free China," and professor in the Department of Philosophy at National Taiwan University. He moved to Taiwan with the Central Daily News in 1949, turning anti-communist magazines into textbooks for liberalism. In 1960, he wrote "The Great River Flowing East Cannot Be Stopped"; three days later, Lei Chen was arrested. Although Yin himself was not imprisoned, he was placed under surveillance at Wenzhou Street, Lane 18, and his public speaking spaces were systematically stripped away. His living room discussions brought forth figures like Lin Yusheng, Zhang Hao, and Li Ao. "Prospects of Chinese Culture" was banned in 1966, and he passed away from gastric cancer in 1969 at the age of 49. The living room on Wenzhou Street was never truly closed; it merely changed its form, waiting for the next person willing to pay the price to reopen it.'
 date: 2026-05-02
+category: 'People'
 tags:
   [
-    'Yin Hai-Guang',
+    'Yin Hai-kung',
     'Free China',
-    'Lei Zhen Incident',
-    'NTU Philosophy',
-    'liberalism',
+    'Lei Chen Incident',
+    'NTU Department of Philosophy',
+    'Liberalism',
     'White Terror',
     'Wenzhou Street',
-    'The Prospect of Chinese Culture',
+    'Prospects of Chinese Culture',
   ]
-category: People
+subcategory: '科學與學術'
 author: 'Taiwan.md Contributors'
 featured: false
-readingTime: 14
 lastVerified: 2026-05-02
 lastHumanReview: false
+researchReport: 'reports/research/2026-05/殷海光.md'
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/殷海光.md'
-sourceCommitSha: 'be13f045'
-sourceBodyHash: 'sha256:51ae38d79a7cc954'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:0d8d9acd7b29d4d0'
-translatedAt: '2026-06-12T16:39:07Z'
+sourceBodyHash: 'sha256:51ae38d79a7cc954'
+translatedAt: '2026-12-16T11:48:15.946600+00:00'
 ---
 
 > **30-second overview:**

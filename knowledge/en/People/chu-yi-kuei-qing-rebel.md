@@ -1,13 +1,13 @@
 ---
-title: "King Duck Zhu Yigui: Taiwan's First Insurgent Leader to Proclaim Himself King"
-description: 'An exploration of the 1721 Zhu Yigui Incident, tracing the legendary journey from a duck farmer to an independent king and its profound impact on Qing dynasty governance in Taiwan.'
+title: "King Duck Zhu Yigui: Taiwan's First Rebel Leader to Claim Kingship"
+description: 'A rebel leader of duck-farming origin, originally from Zhangzhou, Fujian, he made a living raising ducks in Neimen, Kaohsiung. Legend says he could command flocks of ducks, earning him the title "King Duck." In 1721, due to the excessive taxation imposed by Prefect Wang Zhen, he rose in rebellion alongside Du Junying under the banner of "Restoring the Great Ming." Within just 13 days, they captured the Taiwan Prefecture; he was proclaimed the "Restoration King" and established the era name "Yonghe." However, due to internal conflicts between Hokkien and Cantonese factions which weakened his forces, his regime lasted only two months. The Qing government dispatched Lan Tingzhen and Shi Shibiao across the sea to suppress the revolt. Zhu was eventually defeated, captured, and executed by slow slicing in Beijing at the age of 32. This uprising represented the greatest governance crisis since the Qing Dynasty took control of Taiwan, leading to the development of urban defenses and setting the stage for future factional conflicts between Hokkien and Cantonese groups.'
 date: 2026-03-24
 category: 'People'
 tags:
   [
     'Taiwan History',
     'Qing Dynasty Rule',
-    'Civil Uprisings',
+    'Civil Unrest',
     'Zhu Yigui',
     'King Duck',
   ]
@@ -17,16 +17,16 @@ readingTime: 6
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-curation: 'incubating'
 image: '/article-images/people/yamuliao-xingan-temple-neimen-2022.webp'
 imageCredit: 'Pbdragonwang / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%B4%A8%E6%AF%8D%E5%AF%AE%E8%88%88%E5%AE%89%E5%AE%AE_(cropped).jpg'
+curation: 'incubating'
 translatedFrom: 'People/朱一貴.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:59a6177c37cf5305'
 sourceBodyHash: 'sha256:731cd7121531d2ac'
-translatedAt: '2026-08-04T14:32:57+08:00'
+translatedAt: '2026-12-16T12:04:54.667823+00:00'
 ---
 
 # King Duck Zhu Yigui: Taiwan's First Insurgent Leader to Proclaim Himself King

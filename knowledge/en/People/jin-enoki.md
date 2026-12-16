@@ -1,12 +1,12 @@
 ---
-title: 'Jin (金針菇)'
-description: 'By narrating her life in Taiwan, she has built a million-scale influence, transforming "Koreans in Taiwan" from news headlines into a sustainable content genre.'
+title: 'Jin Zhen Gu'
+description: 'A South Korean YouTuber based in Taiwan who runs the channel "Han Gou Ei Jin Zhen Gu." Eschewing reliance on fan clubs or talent agencies, she has long used Chinese to weave language, food, and interpersonal interactions into life narratives, transforming the concept of "Koreans in Taiwan" from a singular news trope into a continuously updated content genre. In April 2026, she released the single "Ah Jin Jia," incorporating "micro-breakdown" moments of living in Taiwan—such as long red lights and losing lottery receipts—into dance music. Liberty Times reported on her under the title "Taiwan Survival Guide," continuing her path of understanding Taiwan through daily experiences.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Pop Culture',
-    'Jin',
+    'Pop Culture Figures',
+    'Jin Zhen Gu',
     'Korea',
     'YouTuber',
     'Koreans in Taiwan',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/金針菇.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a4d0a0070adaa30d'
 sourceBodyHash: 'sha256:4b10f11517195560'
-translatedAt: '2026-08-04T14:32:57+08:00'
+translatedAt: '2026-12-16T12:03:50.375451+00:00'
 ---
 
 > **30-Second Overview:** Jin (金針菇) is not a Korean reinforcement player on a baseball field, but a long-distance creator on digital platforms. By documenting her life in Taiwan in Chinese, she has turned "Koreans in Taiwan" into a sustainable content genre with influence that extends far beyond single videos or isolated events.

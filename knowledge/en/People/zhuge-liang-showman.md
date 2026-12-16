@@ -1,9 +1,9 @@
 ---
-title: 'Chu Ko-liang'
-description: 'Chu Ko-liang (1946–2017, birth name Hsieh Hsin-ta) was born in Kaohsiung''s Zuoying District, left home at 14 to join a theater troupe, took the hosting stage at the Blue Diamond Grand Cabaret at 31, and became a household name across Taiwan in the 1980s with his "Chu Ko-liang Cabaret Show" videotapes.'
+title: 'Chu Ke-liang'
+description: 'A Taiwanese variety show host who started in theater troupes. He left Zuoying, Kaohsiung at age 14 to join the Shin Theater Troupe and made his debut as a substitute host at the Sapphire Grand Ballroom at age 31. Alongside Chang Fei and Xing Feng, he was known as the "Southern Chu, Northern Chang, and Central Xing Feng." In the 1980s, he became a household name across Taiwan with his "Chu Ke-liang Cabaret Show" VHS tapes. After fleeing due to gambling debts in 1993 and spending ten years in seclusion, he made a comeback in 2009 claiming he had been "studying abroad." The following year, he won the Golden Bell Award for Best Variety Show Host for "Chu''s Company." In his later years, his Lunar New Year films consistently grossed over NT$100 million. From the era of VHS tapes to the Golden Bell Awards and Lunar New Year movies, he has remained a beloved figure across three different generations.'
 date: 2026-03-19
 category: 'People'
-tags: ['Chu Ko-liang', 'cabaret', 'comedy', 'variety show', 'Taiwanese']
+tags: ['Chu Ke-liang', 'Showbiz', 'Comedy', 'Variety Show', 'Taiwanese Hokkien']
 subcategory: '數位與媒體'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/豬哥亮.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:207c26e5b764aafa'
 sourceBodyHash: 'sha256:e8b115a1f996f620'
-translatedAt: '2026-10-23T02:24:41+08:00'
+translatedAt: '2026-12-16T11:52:28.582193+00:00'
 ---
 
 # Chu Ko-liang: From Cabaret Stage to Lunar New Year Films, the King of Taiwanese Entertainment
