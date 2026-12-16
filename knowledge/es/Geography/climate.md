@@ -1,21 +1,28 @@
 ---
-title: 'El clima de Taiwán'
-description: 'La precipitación anual es 2.5 veces el promedio mundial, sin embargo Taiwán figura entre los 20 países con mayor escasez de agua del planeta — el clima de Taiwán nunca es lo que uno imagina'
+title: 'Clima de Taiwán'
+description: 'Una isla con alta precipitación pero escasa en agua, Taiwán tiene una precipitación media anual de 2.500 mm, 2,5 veces el promedio mundial, sin embargo el 80 % se concentra entre mayo y octubre; su relieve escarpado y corrientes rápidas la sitúan aún entre los 20 países con mayor estrés hídrico del mundo. Las lluvias del frente mei-yu (plum rains) representan del 15 % al 20 % de la precipitación anual, y las lluvias de tifón del 30 % al 40 %; ambas son mecanismos de recarga de embalses y, a la vez, fuentes de desastre. En 2009, durante el tifón Morakot, Alishan registró 1.403 mm en 24 horas; en 2021, una sequía centenaria dejó el embalse de Zengwen con menos del 5 % de su capacidad; la alternancia entre lluvias abundantes y sequías está obligando a Taiwán a replantear la asignación de recursos hídricos.'
 date: 2026-03-31
-tags: [Geografía, Clima, Tifones, Lluvia de temporada, Cambio climático]
+category: 'Geography'
+tags:
+  [
+    'Geografía',
+    'Clima',
+    'Tifón',
+    'Lluvias de ciruelo (mei-yu)',
+    'Cambio climático',
+  ]
 subcategory: '氣候與溫泉'
+author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-03-31
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Geography/氣候.md
-sourceCommitSha: 'b1a5fea0'
+translatedFrom: 'Geography/氣候.md'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:0275e27f1a1e4e68'
 sourceBodyHash: 'sha256:c3a7643c439033af'
-translatedAt: '2026-05-16T22:20:03Z'
-category: Geography
-author: 'Taiwan.md'
+translatedAt: '2026-12-16T06:41:03.754014+00:00'
 ---
 
 # El clima de Taiwán

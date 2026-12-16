@@ -1,15 +1,15 @@
 ---
-title: 'Cumbres marinas y montañosas de la isla: la ecología y el paisaje de los parques nacionales de Taiwán'
-description: 'Explora los ecosistemas únicos y el valor de conservación de los nueve parques nacionales de Taiwán, desde la costa subtropical hasta la línea de nieve de las montañas'
+title: 'La cumbre de montaña y mar de la isla: la ecología y el paisaje de los parques nacionales de Taiwán'
+description: 'La red de protección de montaña y mar de la isla, los 9 parques nacionales de Taiwán y el Parque Natural Nacional de Shoushan, protegen desde el nivel del mar hasta la cima principal del Monte Jade a 3.952 metros, con una superficie terrestre de aproximadamente 3.110 kilómetros cuadrados, que representa el 8,7 % del territorio nacional. Kenting fue el primero en establecer una oficina de gestión en 1984; Shei-Pa conserva el salmón cerezo taiwanés, un relicto de la era glacial; Taijiang protege el sitio de invernada de la espátula de cara negra, con un registro de 4.719 individuos en toda Taiwán en 2026, aproximadamente el 60 % de la población mundial. El terremoto de Hualien de 2024 devastó Taroko, y el cambio climático somete a los ecosistemas de alta montaña a la presión de desplazarse hacia arriba; el próximo desafío de esta red de protección es encontrar el equilibrio entre la conservación, el turismo y la cogestión con los pueblos indígenas.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
     'Parques nacionales',
-    'conservación ecológica',
-    'paisaje natural',
-    'biodiversidad',
-    'protección ambiental',
+    'Conservación ecológica',
+    'Paisajes naturales',
+    'Biodiversidad',
+    'Protección ambiental',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣國家公園.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:6b8c18165d43ed48'
 sourceBodyHash: 'sha256:90c0aa43021fbb5f'
-translatedAt: '2026-11-18T14:03:17.585402+00:00'
+translatedAt: '2026-12-16T06:57:53.999094+00:00'
 ---
 
 # Cumbres marinas y montañosas de la isla: la ecología y el paisaje de los parques nacionales de Taiwán

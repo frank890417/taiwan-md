@@ -1,18 +1,18 @@
 ---
-title: 'Música nacional taiwanesa: el sonido isleño que creció sobre instrumentos chinos'
-description: "El erhu y la pipa que cruzaron el estrecho en 1949 interpretan, setenta años después, el canto polifónico bunun en Taiwán. Cómo la 'música nacional' (guoyue) pasó en Taiwán de símbolo de la ortodoxia política a una especie musical completamente distinta de la del continente."
+title: 'Música tradicional taiwanesa: los sonidos de una isla que brotan de los instrumentos chinos'
+description: 'La música tradicional que cruzó el mar evolucionó en Taiwán tras 1949; de ser un símbolo de la "ortodoxia cultural china", pasó a desarrollar su propia voz isleña. La Orquesta Nacional de Música Tradicional de Taipéi se fundó en 1979, convirtiendo por primera vez la interpretación de música tradicional en una profesión a tiempo completo. Por su parte, la Orquesta de Música Tradicional de Taiwán recorrió un camino de 28 años, desde ser un grupo experimental universitario en 1984 hasta recibir su nombre oficial en 2012. Su Wen-ching escribió sobre Kinmen con "La leyenda del Rey León"; mientras que "Cruzando la cordillera", una obra encargada a la Orquesta de Música Tradicional de Taiwán, entabló un diálogo entre la música de la etnia Bunun y la instrumentación tradicional, lo que también generó debates sobre la apropiación cultural. Aunque el erhu y el pipa no han cambiado, el repertorio ha pasado de centrarse en los ríos Amarillo y Yangtze a evocar la brisa marina de Kinmen y la cordillera Central.'
 date: 2026-04-03
+category: 'Music'
 tags:
   [
-    'Música nacional (guoyue)',
-    'Música tradicional',
-    'Taipei Chinese Orchestra',
-    'Etnomusicología',
-    'Fusión cultural',
+    'música tradicional',
+    'música clásica china',
+    'Orquesta Nacional de Música Tradicional de Taipéi',
+    'música étnica',
+    'fusión cultural',
   ]
 subcategory: '傳統音樂'
 author: 'Taiwan.md Contributors'
-category: 'Music'
 readingTime: 15
 featured: false
 lastVerified: 2026-04-03
@@ -27,10 +27,10 @@ sporeLinks:
     date: '2026-04-04'
     url: 'https://x.com/taiwandotmd/status/2040438911697379383'
 translatedFrom: 'Music/台灣國樂.md'
-sourceCommitSha: 'dd39065b'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:e1bc3aa8197e4184'
 sourceBodyHash: 'sha256:c0bd2cc77ca9d51c'
-translatedAt: '2026-05-02T08:50:00+08:00'
+translatedAt: '2026-12-16T06:24:36.001523+00:00'
 ---
 
 # Música nacional taiwanesa: el sonido isleño que creció sobre instrumentos chinos

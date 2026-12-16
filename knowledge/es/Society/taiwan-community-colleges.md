@@ -1,9 +1,9 @@
 ---
-title: 'Universidades comunitarias en Taiwán: convertir el aula en una plaza pública'
-description: 'Desde la primera universidad comunitaria en Wenshan hasta la institucionalización a nivel nacional, comprender cómo Taiwán transforma el aprendizaje permanente en un campo de práctica para la gobernanza local y la acción ciudadana.'
+title: 'Universidades Comunitarias de Taiwán: convertir las aulas en plazas públicas'
+description: 'Aulas ciudadanas fuera del sistema, concebidas en 1994 por Huang Wu-hsiung; la primera, la Universidad Comunitaria de Wenshan, abrió en 1998 en la Escuela Secundaria de Muzha. La Ley de Desarrollo de Universidades Comunitarias de 2018 les otorgó personalidad jurídica independiente; hoy hay 87 en todo el país. Los cursos salen del aula y convierten zonas rurales, canales de riego, ríos y casas antiguas en conocimiento local y acción pública. Deben depender de recursos públicos para mantener matrículas bajas, pero evitar que evaluaciones y encargos de gestión erosionen su carácter de base; lo que realmente hay que preservar no es la cantidad de cursos, sino que los residentes puedan pasar de ser aprendices a convertirse en actores de sus localidades.'
 date: 2026-08-18
 category: 'Society'
-tags: ['universidades comunitarias', 'aprendizaje permanente', 'sociedad civil']
+tags: ['Universidades comunitarias', 'Aprendizaje permanente', 'Sociedad civil']
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/台灣社區大學.md'
-sourceCommitSha: '32ef726ca'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:26ade929698dbe6a'
 sourceBodyHash: 'sha256:c1ebe56158fbfca4'
-translatedAt: '2026-09-11T05:16:14+08:00'
+translatedAt: '2026-12-16T06:36:01.696977+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 1994, Huang Wu-xiong propuso la concepción de las universidades comunitarias; en 1998, la Universidad Comunitaria de Wenshan abrió sus puertas en la Escuela Secundaria de Muzha; en 2018, la _Ley de Desarrollo de las Universidades Comunitarias_ otorgó a esta experiencia educativa civil un estatus jurídico formal. [^1] [^3]

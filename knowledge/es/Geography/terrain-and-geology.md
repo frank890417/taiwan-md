@@ -1,16 +1,16 @@
 ---
-title: 'Topografía y Geología'
-description: '6 millones de años de una isla que alberga memorias antiguas de 200 millones de años — el milagro de la cadena orogénica más joven del mundo y la colisión de placas tectónicas más intensa'
+title: 'Topografía y geología'
+description: 'En la línea de colisión de placas, esta joven isla de Taiwán, con unos 6 millones de años, conserva rocas antiguas de más de 200 millones de años. La placa del Mar de Filipinas se desplaza 8,2 cm hacia el noroeste cada año y la Cordillera Central se eleva entre 5 y 8 mm anualmente, creando cinco grandes cadenas montañosas, 36 fallas activas y más de 150 zonas de aguas termales naturales. En Taiwán ocurren unos 40,000 terremotos al año, de los cuales aproximadamente 1,000 son perceptibles. Desde el mármol de Taroko hasta las aguas termales de lodo de Guanziling, la intensa actividad geológica es tanto una fuente de desastres como de investigación científica, turismo y recursos geotérmicos; los taiwaneses deben aprender a coexistir con un planeta en constante crecimiento.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'Geografía',
-    'Geología',
-    'Tectónica de placas',
-    'Orogenia',
-    'Terremotos',
-    'Aguas termales',
+    'geografía',
+    'geología',
+    'movimiento de placas',
+    'orogénesis',
+    'terremotos',
+    'aguas termales',
   ]
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/地形與地質.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:1c19912f3b7cdf1b'
 sourceBodyHash: 'sha256:ff4a4e3156ba7d86'
-translatedAt: '2026-09-27T22:31:26+08:00'
+translatedAt: '2026-12-16T06:47:45.832301+00:00'
 ---
 
 > **Resumen en 30 segundos:** Taiwán es una de las cadenas orogénicas más jóvenes del mundo, pero al mismo tiempo conserva rocas antiguas de hace más de 200 millones de años. La placa del Mar de Filipinas colisiona a una velocidad de 8,2 centímetros por año, lo que otorga a Taiwán la velocidad de orogenia más rápida del mundo, las aguas termales más densas y casi 40.000 terremotos al año — esta isla de 36.197 kilómetros cuadrados es la encarnación de la actividad geológica más intensa de la Tierra.

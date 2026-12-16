@@ -1,6 +1,6 @@
 ---
 title: 'Características urbanas y cultura regional'
-description: 'Desde la metrópolis internacional de Taipéi hasta el encanto antiguo de Tainan, cómo las ciudades de Taiwán forjan identidades locales únicas'
+description: 'Mapa de la cultura urbana. Tras la reforma de las cinco grandes ciudades en 2010 y la elevación de Taoyuan a ciudad especial en 2014, Taiwán conformó seis metrópolis que concentran aproximadamente el 70% de la población. Taipéi es el centro político, económico y cultural; Hsinchu se convirtió en un bastión de semiconductores tras la creación del Parque Científico en 1980; Tainan fue el centro político de Taiwán durante más de doscientos años desde la construcción de Fort Zeelandia en 1624; y Kaohsiung ha pasado de ser una ciudad portuaria de industria pesada a un núcleo de cultura creativa y turismo. La población combinada de Hualien y Taitung es de unos 520,000 habitantes, pero poseen paisajes montañosos y marinos majestuosos y una rica cultura de diversas tribus indígenas. La división del trabajo urbano moldea diferentes ritmos de vida, planteando también desafíos sobre la concentración de recursos, la fuga de jóvenes y cómo preservar las características locales.'
 date: 2026-03-18
 category: 'Geography'
 tags:
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/城市特色與區域文化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:7dadbaf276fb07ab'
 sourceBodyHash: 'sha256:755b0e65ac133cb0'
-translatedAt: '2026-09-21T00:58:27+08:00'
+translatedAt: '2026-12-16T06:33:47.992594+00:00'
 ---
 
 # Características urbanas y cultura regional

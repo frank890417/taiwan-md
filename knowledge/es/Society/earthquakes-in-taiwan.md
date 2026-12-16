@@ -1,15 +1,15 @@
 ---
-title: 'Terremotos: la memoria de una isla que baila con el buey subterráneo'
-description: '¿Por qué los extraterrenos se aterrorizan mientras a los taiwaneses solo les importa si los fideos instantáneos se han pasado? Desde el fenómeno de "la tierra que brota pelo" en la era Qing hasta los 102 segundos del 921, esta isla ha interiorizado el desastre como parte de la vida cotidiana.'
+title: 'Terremotos: la memoria isleña de danzar con el buey terrestre'
+description: 'La isla en el límite de placas tectónicas, Taiwán, desde la anomalía «pelo creciendo en la tierra» durante el período Qing, surgió la leyenda del «buey terrestre volviéndose»; en 1897, el primer sismógrafo de la Estación Meteorológica de Taipéi inauguró la observación científica. El gran terremoto de Hsinchu-Taichung de 1935 causó 3.276 muertes; el terremoto de Jiji del 21 de septiembre de 1999 (921) sacudió durante 102 segundos y se cobró 2.415 vidas; tras el desastre, se transformaron la prevención de desastres y las normas de construcción. Desde los simulacros de prevención en la escuela primaria de «agacharse, cubrirse y sujetarse» hasta la alerta nacional en todos los teléfonos móviles de la isla, la calma de los taiwaneses no es ausencia de miedo, sino una preparación para la convivencia con los terremotos.'
 date: 2026-04-17
 category: 'Society'
 tags:
   [
-    'cultura',
-    'vida cotidiana',
-    'historia',
-    'memoria del desastre',
-    'leyenda del buey subterráneo',
+    'Cultura',
+    'Cotidiano',
+    'Historia',
+    'Memoria de desastres',
+    'Leyenda del buey terrestre',
   ]
 subcategory: '社會韌性'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/地震.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:eb48495c8ad7ee41'
 sourceBodyHash: 'sha256:58b5b912b5042f24'
-translatedAt: '2026-11-04T18:56:19.624607+00:00'
+translatedAt: '2026-12-16T06:15:11.494651+00:00'
 ---
 
 > **Resumen en 30 segundos:** Taiwán se encuentra en el límite entre placas tectónicas; los terremotos son el destino de esta isla. Este artículo parte de la leyenda autóctona del "buey subterráneo que se da la vuelta", recorre desde los registros de anomalías en la era Qing hasta el punto de inflexión institucional del gran terremoto del 921, y explora cómo los taiwaneses pasaron del miedo a la "serenidad", construyendo una resiliencia ante desastres de clase mundial en medio del temblor.

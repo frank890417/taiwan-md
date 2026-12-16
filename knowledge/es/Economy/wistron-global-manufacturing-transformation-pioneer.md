@@ -1,29 +1,29 @@
 ---
-title: 'Wistron: Pionera en la transformación de la manufactura global por contrato'
-description: 'Un gigante manufacturero nacido de la escisión de Acer, con ingresos anuales que superan el billón de dólares taiwaneses; según el informe más reciente de 2025, se ha convertido en el segundo mayor EMS del mundo, y es un socio manufacturero clave detrás del iPhone y las computadoras Dell'
+title: 'Wistron - Pionero de la transformación en la fabricación global'
+description: 'Un gigante de la fabricación que se escindió de Acer. Liderada por Lin Xian-ming tras independizarse del departamento de fabricación de Acer en 2001, su facturación en 2024 alcanzó los NT$1.0049 billones, superando por primera vez la barrera del billón, con un beneficio neto de NT$17.400 millones, el nivel más alto en 10 años, y una plantilla global de aproximadamente 85.000 empleados. Según los informes de 2025, es el segundo mayor EMS del mundo, solo por detrás de Foxconn; sus bases de fabricación se extienden por siete países, incluyendo Taiwán, China continental e India, habiendo comenzado el ensamblaje de iPhone en Chennai en 2017. Su despliegue multinacional se ha convertido en una ventaja competitiva ante la reestructuración de las cadenas de suministro, aunque la concentración de clientes, con Dell y Apple representando conjuntamente cerca del 55% de sus ingresos, sigue siendo su próximo desafío.'
 date: 2026-03-20
-author: 'Taiwan.md'
 category: 'Economy'
-subcategory: '企業列傳'
 tags:
   [
-    'Economy',
+    'Economía',
     'Empresa',
-    'Manufactura electrónica por contrato',
-    'Manufactura',
+    'Fabricación electrónica',
+    'Industria manufacturera',
     'ODM',
   ]
+subcategory: '企業列傳'
+author: 'Taiwan.md'
 readingTime: 8
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：緯創資通.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:a7fa219e195d7594'
 sourceBodyHash: 'sha256:ea0e1cf2dc2589bd'
-translatedAt: '2026-07-06T16:38:03Z'
+translatedAt: '2026-12-16T06:42:40.397132+00:00'
 ---
 
 > **Panorama en 30 segundos**
