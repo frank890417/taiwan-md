@@ -1,14 +1,14 @@
 ---
-title: 'Strommasten und Verteilerkästen: Taiwan hängt das moderne Leben an die Straßenecken und malt lokale Erinnerungen darauf'
-description: 'Vom ersten Wasserkraftwerk 1905 bis zur heutigen Verkabelung und bemalten Verteilerkästen: Wie Strominfrastruktur gleichzeitig städtisches Fundament, Katastrophenrisiko und lokale Identität wurde.'
+title: 'Strommasten und Transformatorenkästen: Taiwan hängt das moderne Leben an die Straßenecken und malt lokale Erinnerungen darauf'
+description: 'Die Hintergrundobjekte im taiwanesischen Straßenbild sind die noch funktionierenden Systemknoten jedes Stadtviertels: Nach der Inbetriebnahme des ersten Wasserkraftwerks 1905 brachten Strommasten Elektrizität, Telefon und Straßenbeleuchtung an die Straßen, Transformatorenkästen wandelten Hochspannung in die für Haushalte üblichen 110 oder 220 Volt um. In ganz Taiwan gibt es etwa 1,39 Millionen Transformatorenkästen, 2019 veranstaltete Taipower erstmals eine Ausstellung dafür. Die Verlegung unter die Erde macht den Himmel sauber, doch Bau- und Wartungskosten betragen etwa das 8- bis 12-Fache von Freileitungen, die unterirdischen Leitungen erstrecken sich über mehr als 170.000 Kilometer. In Tainan wurden Bücherregale und Plattenspieler darauf gemalt, im Südtaiwan-Wissenschaftspark Milchkühe, in Wuqi Meereslebewesen — Unsichtbarkeit und Verschönerung bedeuten nicht, dass das Stromversorgungssystem verschwindet.'
 date: 2026-08-27
 category: 'Lifestyle'
 tags:
   [
     'Strommasten',
-    'Verteilerkästen',
-    'Kabelverkabelung',
-    'taiwanisches Straßenbild',
+    'Transformatorenkästen',
+    'Erdkabelverlegung',
+    'taiwanesisches Straßenbild',
     'öffentliche Einrichtungen',
   ]
 subcategory: '城市生活'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-27
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/電線桿與變電箱.md'
-sourceCommitSha: 'dd1ef85cd'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:3512b2f6ca0a3376'
 sourceBodyHash: 'sha256:b926dcc386105146'
-translatedAt: '2026-09-18T00:53:15+08:00'
+translatedAt: '2026-12-16T22:01:01.932047+00:00'
 ---
 
 > **30-Sekunden-Überblick:** 1905 nahm Taiwans erstes Wasserkraftwerk den Betrieb auf, und Elektrizität begann, von wenigen Anlagen in Städte und Haushalte vorzudringen. Strommasten hängten Strom, Telefon, Straßenbeleuchtung und diverse Kommunikationsleitungen an die Straßen, Verteilerkästen wandelten Hochspannungsverteilung in für Haushalte nutzbare Niederspannung um. Sie sehen aus wie Straßenmöbel, sind aber tatsächlich die in jedem Viertel noch immer arbeitenden Systemknoten. Wenn die Verkabelung den Himmel vergleichsweise sauber macht, verschwindet der Strom nicht, er verlagert sich nur in unterirdische Rohre, oberirdische Kästen und komplexere Wartungsarbeiten. Taipeh bringt Verteilerkästen in Ausstellungen, Tainan macht sie zu Bücherregalen, Küchenschränken und Plattenspielern, der Southern Taiwan Science Park malt Milchkühe und Milchkartons darauf, und Taichungs Wuqi lässt Meereslebewesen und Haushaltsgeräte auf den Kästen erscheinen. Dieser Artikel schaut nicht darauf, wie niedlich Verteilerkästen geworden sind, sondern wie Taiwan zwischen Versorgungssicherheit, Katastrophenschutz, lokaler Kultur und Straßenästhetik ein Objekt neu ordnet, das ursprünglich nur übersehen werden wollte.

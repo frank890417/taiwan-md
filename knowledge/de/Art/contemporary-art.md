@@ -1,9 +1,9 @@
 ---
 title: 'Zeitgenössische Kunst in Taiwan'
-description: 'Von der North American Gallery bis zur Taiwanesischen Pavillon auf der Biennale Venedig: Die einzigartige Position der zeitgenössischen Kunst Taiwans auf der globalen Bühne'
+description: 'Die nach der Aufhebung der Kriegsgesetzgebung florierende Kunstszene: Vom Eröffnung des Taipei Fine Arts Museum im Jahr 1983 bis zum Aufstieg von Alternative Spaces haben taiwanische Künstler die Themen Politik, Ethnizität und Geschlecht durch Erfahrungen mit Kolonialismus, Martial Law und Demokratisierung erweitert. Seit 1995 nehmen sie kontinuierlich an der Biennale in Venedig teil, wobei sie 2003 aufgrund chinesischer Interventionen stattdessen mit Parallel-Ausstellungen präsent waren. Huang Hsin-kien erhielt 2022 für sein VR-Werk „Samsara“ einen Ehrenpreis beim Linz Animation Festival. Die Halbleitertechnologie fördert die Neumedienschöpfung, während austronesische Verbindungen und Dezentralisierungstrends das Zentrum in Taipeh lockern und historische Traumata zu einer Sprache machen, mit der Taiwan mit der Welt in Dialog tritt.'
 date: 2026-03-17
 category: 'Art'
-tags: ['Kunst', 'Gegenwartskunst', 'Kultur', 'Museen']
+tags: ['Kunst', 'Zeitgenössisch', 'Kultur', 'Museen']
 subcategory: '當代藝術'
 author: 'Taiwan.md Contributors'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3041eabbe02feebf'
 sourceBodyHash: 'sha256:71f7a0b38a49387b'
-translatedAt: '2026-09-19T11:59:12+08:00'
+translatedAt: '2026-12-16T21:37:00.129797+00:00'
 ---
 
 # Zeitgenössische Kunst in Taiwan

@@ -1,15 +1,15 @@
 ---
-title: 'Menschenrechte und Geschlechtergleichheit in Taiwan: Vom autoritären Regime zur Vorreiterrolle in Asien'
-description: 'Der Fortschritt Taiwans beim Schutz der Menschenrechte und der Gleichstellung der Geschlechter, von den Menschenrechtsverletzungen unter dem autoritären System bis zum Aufkommen als Menschenrechtsvorreiter in Asien.'
+title: 'Menschenrechte und Geschlechtergleichstellung'
+description: 'Taiwans Menschenrechtsentwicklung vollzog den Wandel von der Ära des Kriegsrechts und des Weißen Terrors (1949–1987) hin zur Umsetzung der beiden UN-Pakte in nationales Recht im Jahr 2009 sowie zur rechtlichen Verankerung der Übergangsjustiz im Jahr 2017. Im Jahr 2019 wurde Taiwan das erste Land in Asien, das die gleichgeschlechtliche Ehe legalisierte; 2020 erklärten die Verfassungsrichter das Gesetz zur Bestrafung von Ehebruch für verfassungswidrig, und 2023 wurde die gemeinsame Adoption nicht-blutsverwandter Kinder durch gleichgeschlechtliche Paare ermöglicht. Die #MeToo-Bewegung führte zudem zu Reformen der drei Gesetze zur Gleichstellung der Geschlechter. Dennoch bleiben Themen wie die Änderung des Geschlechtseintrags für Transgender-Personen, die Autonomie der indigenen Völker und die Rechte von Arbeitsmigranten umstritten; der Fortschritt der Freiheitsrechte ist stets mit ungelösten Aufgaben der Gleichberechtigung verbunden.'
 date: 2026-03-17
 category: 'Society'
 tags:
   [
     'Gesellschaft',
     'Menschenrechte',
-    'Geschlechtergleichheit',
-    'gleichgeschlechtliche Ehe',
-    'Justiztransformation',
+    'Geschlechtergleichstellung',
+    'Gleichgeschlechtliche Ehe',
+    'Übergangsjustiz',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/人權與性別平等.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:154996399630e9d4'
 sourceBodyHash: 'sha256:2e750ef70b22356f'
-translatedAt: '2026-09-19T11:59:12+08:00'
+translatedAt: '2026-12-16T21:29:43.228523+00:00'
 ---
 
 # Menschenrechte und Geschlechtergleichheit

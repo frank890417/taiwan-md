@@ -1,13 +1,13 @@
 ---
-title: 'Die Kultur und die Geschäftsstraßen alter Städte in Taiwan'
-description: 'Von der Blütezeit als Hafenstadt in der Qing-Dynastie bis zu den neoklassizistischen Gebäuden der japanischen Kolonialzeit: Die alten Straßen Taiwans sind eine Alltagshistorie, geschrieben mit Ziegeln.'
+title: 'Taiwanische Altstadtkultur und Geschäftsviertel'
+description: 'Eine Volksgeschichte aus Ziegeln und Dachpfannen: In ganz Taiwan gibt es über 30 gut erhaltene Altstädte. Während die Qing-Dynastie mit „Erstens Fu, zweitens Lu, drittens Monga“ durch den Hafen florierte, verlieh die japanische „Stadtumgestaltung“ den minnanischen Stadthäusern barocke Fassaden, was zum sogenannten „Taiwan-Barock“ führte. Die Dihua-Straße wurde bereits 1851 eröffnet, also mehr als dreißig Jahre vor der Gründung Taipeis. Das einst verfallene Jiufen erlebte durch den Gewinn des Goldenen Löwen in Venedien für den Film „A City of Sadness“ im Jahr 1989 eine Wiedergeburt. Die größte Herausforderung ist die kommerzielle Homogenisierung – mit gegrillten Würstchen und Tintenfisch über das ganze Land verteilt, verwandeln sich Altstädte oft in Nachtmärkte mit historischer Hülle. Echter Denkmalschutz bedeutet nicht, die Zeit einzufrieren, sondern die Viertel weiterhin lebendig zu halten.'
 date: 2026-03-20
 category: 'Culture'
 tags:
   [
-    'Alte Stadtviertel',
-    'historische Viertel',
-    'Kulturerbeerhaltung',
+    'Altstadt',
+    'Historisches Viertel',
+    'Kulturerhalt',
     'Tourismus',
     'Architektur',
   ]
@@ -17,10 +17,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Culture/台灣老街文化與商業街區.md'
-sourceCommitSha: 'fa2ca2e8e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fa410e59dc40cf80'
 sourceBodyHash: 'sha256:4c28ceadc8ee9c09'
-translatedAt: '2026-09-22T14:22:28+08:00'
+translatedAt: '2026-12-16T22:04:42.550421+00:00'
 ---
 
 # Kultur und Geschäftsstraßen alter Städte in Taiwan

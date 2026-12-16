@@ -1,6 +1,6 @@
 ---
-title: 'Taiwanische Traditionelle Künste: Vom Dorftheater zum kulturellen Imperium – Die Renaissance der Volkskunst'
-description: 'Wie das Pielik-Puppentheater, ein kulturelles Phänomen mit Milliardenumsatz, von einem lokalen Theater zu einer globalen Soft Power wurde.'
+title: 'Traditionelle taiwanische Kunst'
+description: 'Die traditionelle taiwanische Kunst, die mit kleinen religiösen Theateraufführungen vor Tempeln begann, erlebte 1970 einen Höhepunkt, als Huang Junxiongs „Yunzhou Daxia“ eine Einschaltquote von 97 % erreichte. 1985 baute Pili Multimedia durch Videokassetten ein Imperium auf, das 2023 einen Umsatz von über NT$6 Milliarden erzielte, wobei „Pili Unplanned“ sogar den japanischen Anime-Markt eroberte. Minghuayuan’s „Sanxi“ brachte das Publikum beim Avignon Festival zu 15-minütigen Standing Ovations, während die Zahl der traditionellen Jiaozhi-Keramikmeister in Chiayi von fast 200 in den 1980er Jahren auf weniger als 30 im Jahr 2024 gesunken ist – von denen 89 „Lebende Nationalschätze“ sind und über sechzig Jahre alt bzw. über siebzig. Die wahre Gefahr ist nicht die Kommerzialisierung, sondern die Musealisierung – Vitalität ist das eigentliche Wesen traditioneller Kunst.'
 date: 2026-03-24
 category: 'Art'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Kunst',
     'Traditionelle Kunst',
     'Puppentheater',
-    'Operette',
-    'Keramik',
+    'Gezaixi-Oper',
+    'Jiaozhi-Keramik',
     'Immaterielles Kulturerbe',
     'Kulturerhalt',
   ]
@@ -23,10 +23,10 @@ imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡�
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣傳統藝術.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:8199dcc4edeb2fce'
 sourceBodyHash: 'sha256:de7228ea44ad062e'
-translatedAt: '2026-09-08T15:54:57+08:00'
+translatedAt: '2026-12-16T22:27:57.029548+00:00'
 ---
 
 # Taiwanische Traditionelle Künste: Die Wunder-Wende vom Dorftheater zum Kulturimperium

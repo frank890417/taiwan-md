@@ -1,6 +1,6 @@
 ---
-title: 'Die Kaffeeindustrie Taiwans'
-description: 'Ein Konsumstarkes Land mit minimaler Eigenproduktion: Mit jährlich ca. 800 Tonnen heimischen Bohnen bei 43.000 Tonnen Importen (nur 1,8 % Anteil) hat Taiwan eine 140-jährige Erfolgsgeschichte der Geschmacksevolution geschrieben – vom ersten Setzling 1884 bis zum Cup of Excellence Gastgeber 2024.'
+title: 'Taiwanesische Kaffeeindustrie'
+description: 'Ein Konsumgroßmacht, die kaum Kaffeebohnen produziert, produziert jährlich etwa 800 Tonnen einheimische Bohnen, doch die Importmenge erreicht 43.000 Tonnen, was nur 1,8 % ausmacht. Von 1884, als die deutsche Firma Deji 100 Setzlinge einführte, und 1942, als die Anbaufläche fast 1.000 Hektar erreichte, bis 2024, als Taiwan das 17. Land weltweit wurde, das den Cup of Excellence ausrichtete, hat es in 140 Jahren einen Weg der Geschmacksevolution beschritten. 2016 wurde Wu Tse-lin Taiwans erster Weltmeister bei der World Barista Championship, 2019 übertraf die Filialzahl von Louisa die von Starbucks, und 7-Elevens City Cafe verkaufte bereits 2015 jährlich 280 Millionen Tassen; insgesamt trinkt Taiwan jährlich 2,85 Milliarden Tassen. Konsumkraft ist Produktivität, Geschmack ist Wettbewerbsfähigkeit.'
 date: 2026-03-23
 category: 'Food'
 tags:
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Food/台灣咖啡產業.md'
-sourceCommitSha: '2ce8b5e2a9'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:62e19be116816b0d'
 sourceBodyHash: 'sha256:4c6edcaca7eb6ea9'
-translatedAt: '2026-12-16T02:46:19+08:00'
+translatedAt: '2026-12-16T22:45:55.540365+00:00'
 ---
 
 # Die Kaffeeindustrie Taiwans

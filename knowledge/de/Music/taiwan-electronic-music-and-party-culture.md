@@ -1,15 +1,15 @@
 ---
-title: 'Taiwanische elektronische Musik und Partykultur: Vom Underground Rave zur internationalen Bühne'
-description: 'Wie die elektronische Musik in Taiwan von der Rave-Kultur der 1990er Jahre zu den großen Festivals wurde, wodurch internationale DJs und unabhängige Elektroniklabels entstanden.'
+title: 'Taiwans elektronische Musik- und Partykultur: Von Underground-Raves zur internationalen Bühne'
+description: 'Die Geschichte der elektronischen Musikszene in Taiwan ist ein dreißigjähriger Prozess vom Untergrund hin zur internationalen Bühne: 1995 fand am Erjertong-Sumpfgebiet das erste Outdoor-Rave statt, 1998 stieg der legendäre Club TeXound auf, musste jedoch ab 2003 aufgrund intensiver Polizeikontrollen schließen, woraufhin sich Underground- und kommerzielle Clubs trennten. 2017 wurde Looptopia das erste lokale mehrtägige Multi-Stage-Elektronikfestival Taiwans mit 32.000 Besuchern in der ersten Ausgabe; DJs wie Sonia Calico und RayRay treten international auf, Meuko! Meuko! erregt mit experimenteller Elektronik weltweites Aufsehen, während sich die lokale Ausdrucksweise des „Taiwanese Electronic Sound“ stetig weiterentwickelt.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
-    'elektronische Musik',
+    'Elektronische Musik',
     'Rave',
     'Partykultur',
     'DJ',
-    'Festival',
+    'Musikfestival',
     'Underground-Musik',
   ]
 subcategory: '電子與實驗'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣電子音樂與派對文化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f8d93a4a9320d691'
 sourceBodyHash: 'sha256:2195da25b78144be'
-translatedAt: '2026-10-03T04:11:36+08:00'
+translatedAt: '2026-12-16T21:42:01.338335+00:00'
 ---
 
 # Taiwanische elektronische Musik und Partykultur: Vom Underground Rave zur internationalen Bühne

@@ -1,10 +1,9 @@
 ---
-title: 'Die „Guai Guai“-Kultur Taiwans: Wie grüne Snacks zum Schutzheiligen der Technologieindustrie wurden'
-description: 'Vom Studentenrechner bis zur TSMC-Fabrik: Warum die Menschen in Taiwan glauben, dass grüne „Guai Guai“ Maschinen zum Laufen halten.'
+title: 'Taiwans Guai Guai-Kultur: Wie grüne Snacks zum Schutzgott der Tech-Branche wurden'
+description: 'Grüne Amulette in Serverräumen: Von Servern bis hin zu Geldautomaten steht überall eine Packung grünes Guai Guai, um die Maschinen dazu zu bringen, „brav zu funktionieren“. Der Brauch lässt sich bis zur National Chiao Tung University vor 1998 zurückverfolgen; erst 2003 wurde er in der China Times öffentlich dokumentiert. Die Regeln sind streng: Es darf nur die grüne Packung mit Butter-Kokos-Geschmack sein, sie darf nicht abgelaufen sein und sie darf nicht gegessen werden. Als 2009 das Computersystem am Flughafen Taoyuan für 36 Stunden ausfiel, machten Internetnutzer den Grund dafür geltend, dass ein Anbieter das Guai Guai im Serverraum aufgegessen habe. Selbst die BBC berichtete 2021 in einem Fachartikel darüber. Das Credo der Ingenieure lautet: „Selbst wenn es nur eine Chance von zehntausend zu eins hat, ist es einen Versuch wert“ – solange Computer unlösbare Fehlfunktionen aufweisen, wird der Gott Guai Guai weiter existieren.'
 date: 2026-03-21
 category: 'Culture'
-tags:
-  ['Taiwanische Kultur', 'Volksglaube', 'Technologiebranche', 'Stadtlegende']
+tags: ['Taiwan-Kultur', 'Volksglaube', 'Tech-Branche', 'Urbane Legenden']
 subcategory: '庶民文化'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +11,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣乖乖文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:b95317cbf18e6ec7'
 sourceBodyHash: 'sha256:2856e1a6d3a978a3'
-translatedAt: '2026-09-20T00:52:50+08:00'
+translatedAt: '2026-12-16T21:51:50.816686+00:00'
 ---
 
 > **30-Sekunden-Überblick**: In Taiwan findet man überall dort, wo es Maschinen gibt – von Präzisionsgeräten in Krankenhäusern bis zu Geldautomaten in Banken – eine Packung grünes „Guai Guai“. Diese einzigartige Kultur begann Ende der 1990er Jahre, als Ingenieure glaubten, dass die Klangähnlichkeit des Namens „Guai Guai“ die Geräte zum „korrekten Laufen“ bringen würde. Heute berichtet sogar die BBC über dieses taiwanische Phänomen.
