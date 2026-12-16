@@ -1,6 +1,6 @@
 ---
 title: '台灣 Game Jam 社群'
-description: '從 Global Game Jam 落地台灣，到 KUSO GAME JAM 以廢作為哲學——台灣 Game Jam 社群十年間如何成為獨立遊戲生態的孵化皿與試驗場'
+description: '從元智大學出發的台灣 Game Jam 社群，2012 年由李家屹（Faust Li）與 IGDSHARE 合辦了可查最早的公開 MIT Game Jam；Global Game Jam 台北場地其後落地，48 小時強制交件的壓力讓許多人第一次「做完一款遊戲」。2015 年誕生的 KUSO GAME JAM 走另一條路：做壞遊戲沒關係，廢作就是目標本身，到 2026 年已連續舉辦 12 屆。GGJ 訓練在限制下完成，KUSO 練習誠實面對壞品味，兩種氣候共存，構成連結學生、開發者與業界的非正式網路。'
 date: 2026-04-27
 category: 'Technology'
 tags: ['遊戲', '獨立遊戲', 'Game Jam', '社群', 'KUSO', '創作']
