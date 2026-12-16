@@ -1,22 +1,22 @@
 ---
 title: '客家文化と言語'
-description: '1988年、一群の人々が孫文の写真にマスクをかぶらせてデモ行進を行い、母語を話す権利を取り戻そうとした——彼らは勝ったが、言語は今も消えつつある'
+description: '300年にわたる生存の実験。1988年、1万人近い客家人がマスクをつけた孫文の写真を持って街へ繰り出し「母語を返せ」と訴えました。5年後には放送法における方言制限の条文が削除され、30年後には客家語が国家言語となりました。2021年の調査では、自らを客家人と認識する466.9万人のうち、客家語を話せる人はわずか38.3%にとどまりましたが、13歳から18歳の青少年の聴解力は20年ぶりに上昇に転じました。「六堆」に見られる暫定的な民主主義や、「硬頸精神（粘り強さ）」が罵倒の言葉から政治的な勲章へと変わった経緯、そして林生祥が客家語を金曲賞のロックへと昇華させた歩み。最後に、誰もが答えに窮する問いを投げかけます。「言語のない客家文化は、果たして客家文化と言えるのでしょうか？」'
 date: 2026-03-24
-author: 'Taiwan.md'
 category: 'Culture'
+tags: ['客家', '言語', '文化', '硬頸精神', '六堆', '母語を取り戻す運動']
 subcategory: '族群文化'
-tags: ['客家', '言語', '文化', '硬頸精神', '六堆', '還我母語運動']
-readingTime: 14
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-05
 lastHumanReview: false
-featured: false
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/客家文化與語言.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b03d6ffbe269bd62'
 sourceBodyHash: 'sha256:b5324c6cea623600'
-translatedAt: '2026-07-06'
+translatedAt: '2026-12-16T09:27:17.036160+00:00'
 ---
 
 # 客家文化と言語

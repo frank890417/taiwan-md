@@ -1,21 +1,22 @@
 ---
-title: '台湾の婚喪喜慶と人生礼俗'
-description: '婚約の十二礼からオーテン文化まで、台湾の人生礼俗が伝統と現代の間でいかにバランスを取っているかを探る'
+title: '台湾の冠婚葬祭と人生の儀礼習慣'
+description: '紅白の祝儀・香典に表れる台湾の人情味。一歳の抓周（つかみ取り）、台南の旧暦七月七日に行う十六歳の儀式、結納の十二礼、宴席（辦桌）、そして葬儀といった儀式を通じて人生の節目を刻みます。これらの習慣は閩南文化を主体としつつ、客家、原住民、外省人の伝統が融合しています。葬儀の火葬率は9割を超え、生前契約は1990年代から普及し、宴席（辦桌）は1970年代の経済発展とともに広まりました。祝儀袋に包む金額には、誰もが理解する人間関係の計算が隠されています。これらの儀式は台湾の対人関係を理解するための入り口であり、形式は簡略化されても、人情と義理の精神は決して色褪せることはありません。'
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
+tags:
+  ['結婚式', '葬儀', '人生の儀礼習慣', '宴席文化', '伝統習俗', '現代的な変化']
 subcategory: '節慶與禮俗'
-tags: ['婚礼', '葬儀', '人生礼俗', 'オーテン文化', '伝統習俗', '現代的変容']
+author: 'Taiwan.md'
+difficulty: 'beginner'
 readingTime: 14
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
 translatedFrom: 'Culture/台灣婚喪喜慶與人生禮俗.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:23a33f282c63dd9f'
 sourceBodyHash: 'sha256:b2520a23c500cf3f'
-translatedAt: '2026-05-17T05:34:50+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-16T09:05:06.141587+00:00'
 ---
 
 # 台湾の婚喪喜慶と人生礼俗
