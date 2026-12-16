@@ -1,16 +1,16 @@
 ---
-title: 'Moroak-Sturm: Das Haus steht, wann kehrt das Zuhause zurück?'
-description: 'Der Sturm von 2009 zerstörte nicht nur Dörfer, sondern zwang Taiwan, die Beziehungen zwischen Sicherheit, Wohnen, Land und der Beteiligung der indigenen Völker neu zu überdenken.'
+title: 'Morakot-Sturmkatastrophe: Die Häuser sind gebaut, aber wann kann man nach Hause zurückkehren?'
+description: 'Der schwere Sturm, der Taiwan verwüstete, brachte am 8. August 2009 durch Taifun Morakot extreme Regenfälle, die in den Bergregionen im Süden und Osten Überschwemmungen, Schlammlawinen und Erdrutsche auslösten. Im Dorf Xiaolin kamen 407 Menschen ums Leben. Nach der Katastrophe wurde der Wiederaufbau per Sondergesetz vorangetrieben; bis April 2021 gab es 43 Standorte für dauerhafte Wohnhäuser mit 3.583 Haushalten; 2.379 Haushalte indigener Völker, die in dauerhafte Wohnhäuser umgesiedelt wurden, waren sowohl von der Katastrophe als auch von ihrer Heimat entwurzelt, was 85 % ausmacht. Die Fertigstellung der Häuser brachte nicht automatisch die Wiederherstellung von Lebensgrundlagen, Kultur und Stammesbeziehungen zurück, und es bleibt die Kernfrage: Wer definiert Sicherheit, und wer entscheidet über das Zuhause?'
 date: 2026-08-16
 category: 'History'
 subcategory: '社會與日常史'
 tags:
   [
-    'Moroak-Sturm',
-    'Achtzig-Achtziger-Katastrophe',
-    'Wiederaufbau nach Katastrophe',
+    'Morakot-Sturmkatastrophe',
+    '8.8-Wasserkatastrophe',
+    'Wiederaufbau nach der Katastrophe',
     'indigene Völker',
-    'Dorf Shihlin',
+    'Xiaolin-Dorf',
   ]
 author: 'Taiwan.md Contributors'
 featured: false
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/莫拉克風災.md'
-sourceCommitSha: '67688b3a5'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:a825535e058db34c'
 sourceBodyHash: 'sha256:6d1c9d9b4f9dd53e'
-translatedAt: '2026-09-19T01:37:32+08:00'
+translatedAt: '2026-12-16T19:29:35.468974+00:00'
 ---
 
 Am 8. August 2009 brachte der Taifun Moroak extreme Regenfälle, gefolgt von Überschwemmungen, Steinschlag und Einstürzen in den Bergregionen von Süd- und Ostdeutschland. Das Dorf Shihlin wurde von einem Bergsturz begraben. Die offiziellen Wiederaufbau-Daten des Regierungsarchivs führen die statistischen Einträge auf, die angeben, dass 407 Menschen im Dorf Shihlin durch den Sturm getötet wurden. [^1]

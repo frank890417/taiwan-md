@@ -1,14 +1,14 @@
 ---
-title: 'Yanshi Fengpao: Eine Kanonenstadt, die das Gedächtnis der Pest auf den Straßen von Yanshi bewahrt'
-description: 'Yanshi Fengpao ist nicht nur ein Feuerwerk-Spektakel am Laternenfest, sondern ein taiwanesisches Volksbrauchtum, das durch die Verehrung des Guan Di, die Kanonenbaukunst, lokale Kooperation und öffentliche Sicherheit getragen wird.'
+title: 'Yanshui Beehive Fireworks: Wie eine Stadt der Feuerwerke die Erinnerung an Epidemien in den Straßen von Yanshui bewahrt'
+description: 'Ein Brauch zum Laternenfest in Tainan: Das Yanshui Beehive Fireworks ist bekannt als Stadt der Feuerwerke, geprägt durch die Prozession des Guandi-Kults, das „Li Beehive“ Ritual und das gleichzeitige Zünden tausender Raketen. Unter den vier lokalen Ursprungstheorien wird die am weitesten verbreitete Annahme die von 1885 anführen, als man Guandi empfing, um eine Epidemie zu vertreiben; die Behörden betrachten diese Legenden jedoch nicht als feststehende Fakten. Die heutige Form entwickelte sich etwa nach 1936, der Status als „Stadt der Feuerwerke“ etablierte sich 1980 und 2008 wurde das Ereignis als immaterielles Kulturerbe eingestuft. Von handwerklichen Traditionen in den Haushalten bis hin zu professionellen Teams steht dieses feurige Spektakel auch vor Herausforderungen wie dem Erhalt des Handwerks, der Sicherheit bei Massenveranstaltungen und der Luftverschmutzung – während Touristen die Feuerkraft bewundern, bewahren die Bewohner die Tradition und ihre Regeln.'
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
-    'Yanshi Fengpao',
+    'Yanshui Beehive Fireworks',
     'Laternenfest',
-    'Volkskultur',
-    'GuanDi-Verehrung',
+    'Brauchtum',
+    'Guandi-Kult',
     'Tainan',
   ]
 subcategory: '宗教與民俗'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/鹽水蜂炮.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:2cedbbfcbfc952b5'
 sourceBodyHash: 'sha256:d7c1a96e25224b11'
-translatedAt: '2026-09-18T00:53:15+08:00'
+translatedAt: '2026-12-16T19:10:33.007591+00:00'
 ---
 
 [Bild: Yanshi Fengpao entfaltet sich in der Nacht vor den Menschen; im Vordergrund sind Teilnehmer mit Schutzausrüstung zu sehen. Eingebettet in die Markdown-Datei]

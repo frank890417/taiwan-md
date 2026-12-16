@@ -1,16 +1,16 @@
 ---
 title: 'Taiwans Robotik-Industrie'
-description: 'Die Insel mit der weltweit führenden Halbleiterindustrie – warum muss sie in der Ära der Robotik „nachbessern“? Ein Rückblick auf das Wunder der taiwanesischen Präzisionsmechanik und ihre Schwachstellen, ausgelöst durch die Eröffnung des NCAIR im Jahr 2026.'
+description: 'Die taiwanische Robotik-Industrie zeichnet sich durch starke Komponenten, aber schwache Gesamtsysteme aus. Am 10. April 2026 weihte Lai Ching-te in Shalu, Tainan, das National Center for AI Robotics (NCAIR) ein. Für den Zeitraum von 2026 bis 2029 sind Investitionen in Höhe von NT$20 Milliarden vorgesehen, wobei der Fokus auf vier Hauptanwendungsgebieten liegt, darunter die häusliche Langzeitpflege und Hochrisikoberufe. In Morgan Stanleys Top 100 der weltweiten humanoiden Roboter für das Jahr 2025 wurden vier taiwanische Unternehmen gelistet: TSMC, Hon Hai, Wah Da Industrial und Hiwin. Dennoch werden 80 % der Gelenke weltweit führender humanoider Roboter mit japanischen Harmonic-Drive-Getrieben betrieben. Das NCAIR markiert keinen bloßen Neuanfang, sondern eine notwendige Nachbesserung: Der Aufstieg vom Upstream-Zulieferer zum Systemintegrator ist die Lektion, die diese Insel lernen muss, um wieder festen Boden unter den Füßen zu gewinnen.'
 date: 2026-04-11
 category: 'Technology'
 tags:
   [
     'Robotik',
-    'Präzisionsmechanik',
+    'Präzisionsmaschinenbau',
     'Halbleiter',
     'KI',
-    'industrielle Transformation',
-    'HIWIN',
+    'Industrielle Transformation',
+    'Hiwin',
     'NCAIR',
     '2026',
   ]
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣機器人產業.md'
-sourceCommitSha: '072283df36'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:7d9e3ed7bc5b3423'
 sourceBodyHash: 'sha256:6adfd64fad6e1f30'
-translatedAt: '2026-12-12T16:01:36.311675+00:00'
+translatedAt: '2026-12-16T18:07:56.983309+00:00'
 ---
 
 # Taiwans Robotik-Industrie

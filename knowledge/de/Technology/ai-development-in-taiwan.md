@@ -1,6 +1,6 @@
 ---
 title: 'Der Aufstieg der KI-Insel: Der politische Rahmen für Künstliche Intelligenz in Taiwan'
-description: 'Vom AlphaGo-Schock bis zur Welle der generativen KI – wie Taiwan durch eine „kleine Nation mit großer Strategie“ eine einzigartige Position im Bereich der Künstlichen Intelligenz findet'
+description: 'Ein Inselstaat, der mit der Strategie „Kleines Land, große KI-Strategie“ antwortet. Nachdem AlphaGo 2016 Lee Sedol mit 4:1 besiegt hatte, wurde 2017 ein nationales Programm mit einem geplanten Investitionsvolumen von etwa NT$16 Milliarden vorgestellt. 2018 begann der Betrieb der Taiwan AI School und die Universitäten NTU, NTHU und NCTU errichteten vier KI-Innovationsforschungszentren. Da TSMC Chips für KI-Giganten wie NVIDIA fertigt, hat sich der Halbleiter-Vorteil in eine Unverzichtbarkeit innerhalb der Lieferkette verwandelt. Der KI-Aktionsplan 2.0 zielt darauf ab, den Nutzen und die Wertschöpfung bis 2026 um über NT$250 Milliarden zu steigern; das „KI-Grundgesetz“ soll im Dezember 2025 die dritte Lesung erreichen. In weniger als zehn Jahren wurde ein Ökosystem von den Chips bis zur Anwendung aufgebaut, doch der Mangel an hochqualifizierten Fachkräften und die Spannungen bei den Datenregulierungen bleiben ungelöst – dieser Weg ist noch nicht vollendet.'
 date: 2026-03-19
 category: 'Technology'
 tags:
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: 'cb9b9dacff'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:a7c10594c7b6fcd2'
 sourceBodyHash: 'sha256:9bf66f1bef15c614'
-translatedAt: '2026-12-12T21:00:17.752488+00:00'
+translatedAt: '2026-12-16T18:16:06.234245+00:00'
 ---
 
 # Der Aufstieg einer KI-Inselnation: Der politische Rahmen für Künstliche Intelligenz in Taiwan

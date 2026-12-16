@@ -1,16 +1,16 @@
 ---
-title: 'Die Geschichte der Fernsehindustrie in Taiwan: Von TTV bis zum Zhi Theater – Eine sanfte Revolution'
-description: '54 Jahre taiwanisches Fernsehen, von der Gründung von TTV 1962 bis zum Zhi Theater 2016: Vom Monopol durch Partei, Regierung und Militär zur Etablierung öffentlicher Medien. Wie konnte eine Plattform ohne Werbung Geschichten erzählen, die jeder mochte?'
+title: 'Die Geschichte der taiwanesischen Fernsehindustrie: Von den „Drei Großen Sendern“ bis zur sanften Revolution des Plant Theater'
+description: 'Die 54-jährige Geschichte der taiwanesischen Fernsehindustrie ist eine Geschichte des Wandels darüber, „wer das Recht hat, Geschichten zu erzählen“: Mit dem Start von TTV im Jahr 1962 monopolisierten die staatlichen und parteigebundenen „Drei Großen Sender“ den Markt für 30 Jahre; 1998 startete PTS, Taiwans erstes nicht-kommerzielles öffentlich-rechtliches Medium, nach einer 18-jährigen Vorbereitungsphase; 2016 rief Wang Hsiao-ti gemeinsam mit acht Regisseuren das Plant Theater ins Leben, das zwar nur eine Einschaltquote von etwa 0,5 % erreichte, aber 2017 bei den Golden Bell Awards 24 Nominierungen und 5 Preise gewann und damit taiwanesische Dramen aus dem Rahmen von Idol-Dramen und Heimatdramen befreite. Die Branche durchlief die Abschaltung des Analogsignals im Jahr 2012 sowie den Einfluss von OTT-Diensten; 2021 belief sich der Gesamtumsatz auf NT$ 162,5 Milliarden – die Geschichtenerzähler haben sich in drei Zyklen gewandelt, doch die Bühne zu führen wird immer schwieriger.'
 date: 2026-03-31
 category: 'Technology'
 tags:
   [
     'Fernsehen',
-    'Öffentliches Fernsehen',
-    'Zhi Theater',
-    'TTV',
+    'PTS',
+    'Plant Theater',
+    'Die Drei Großen Sender',
     'Medienreform',
-    'Taiwan-Drama',
+    'Taiwanesische Dramen',
   ]
 subcategory: '影視與媒體'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ featured: true
 lastVerified: 2026-03-31
 lastHumanReview: true
 translatedFrom: 'Technology/台灣電視產業史.md'
-sourceCommitSha: '6b09bda3b'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:cb8e72badaad3e3c'
 sourceBodyHash: 'sha256:2f45cbda208db1c2'
-translatedAt: '2026-09-19T07:36:46.326895+00:00'
+translatedAt: '2026-12-16T18:56:46.613269+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** 1962 Start von TTV und Beginn des Fernsehzeitalters in Taiwan; 1998 Gründung von PTS (Public Television), dem ersten nicht-kommerziellen öffentlichen Medium; 2016 das Zhi Theater, das mit einem Marktanteil von 0,5 % die Rahmen der Idol- und Volksdramen durchbrach. Die 54 Jahre der taiwanesischen Fernsehindustrie – vom „Monopol aus Partei, Regierung und Militär“ zur „sanften Revolution“ – sind eine Geschichte darüber, wer das Recht hat, Geschichten zu erzählen.

@@ -1,14 +1,14 @@
 ---
-title: 'Die Hochgebiete Taiwans und die glazialen Relikte'
-description: 'Eine Untersuchung der einzigartigen Ökosysteme in den Höhenlagen über 3000 Metern in Taiwan, von den Taiwan-Tannen bis zu den reliktischen Arten aus der Eiszeit, welche die reiche Biodiversität darstellen.'
+title: 'Taiwans Hochgebirgsökosysteme und glaziale Reliktarten'
+description: 'Ein subtropisches Refugium der Eiszeit: Taiwans 268 Gipfel über 3.000 Metern bilden ein vertikales Ökosystem, das von den Tropen bis zur subarktischen Zone reicht. Während die Schneegrenze während der Eiszeiten auf etwa 1.500 Meter sank, verteilen sich nach der Erwärmung rund 200 Reliktpflanzen vor allem oberhalb von 2.500 Metern – darunter die Taiwan-Zeder, die bis zu 80 Meter hoch werden und über 2.000 Jahre alt werden kann. Die Hochgebirge bewahren zudem wichtige Wasserquellen wie den Zhuoshui-Fluss und sind Lebensraum für etwa 30 % der endemischen Pflanzen Taiwans. Doch in den letzten 50 Jahren ist die Durchschnittstemperatur um etwa 1,4 °C gestiegen, was dazu führt, dass die Blütezeit der Yushan-Azalee früher einsetzt. Das Leben, das die Eiszeiten überdauert hat, wird nun auf die Berggipfel zurückgedrängt, wo es keinen Ausweichraum mehr gibt.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'Hochgebirgsekosystem',
-    'glaziale Relikte',
-    'Taiwan-Tanne',
-    'Hochpflanzen',
+    'Hochgebirgsökologie',
+    'glaziale Reliktarten',
+    'Taiwan-Zeder',
+    'Hochgebirgspflanzen',
     'Biodiversität',
     'Klimawandel',
   ]
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣高山生態系與冰河孑遺.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f8dc834054c6b8b9'
 sourceBodyHash: 'sha256:3d618da70d40426c'
-translatedAt: '2026-11-05T05:51:21.532442+00:00'
+translatedAt: '2026-12-16T18:47:53.254748+00:00'
 ---
 
 # Die Hochgebiete Taiwans und die glazialen Relikte
