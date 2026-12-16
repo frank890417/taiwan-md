@@ -1,14 +1,14 @@
 ---
-title: 'Lee Ho-chen'
-description: 'Dengan kehadiran tinggi dan pengenalan tinggi kembali ke Fubon, dia mewakili proses cheerleader Korea di Taiwan dari "tamu" menuju "personel tetap".'
+title: 'Li Hao-zhen'
+description: 'Anggota pemandu sorak asal Korea Selatan yang kembali ke Fubon Guardians sebagai bagian dari Fubon Angels pada tahun 2026. Ia memiliki latar belakang performa jangka panjang di lingkungan pendukung (cheerleading) Korea, dan setelah datang ke Taiwan, ia segera ditempatkan dalam peran dengan "ketersediaan tinggi dan stabilitas tinggi". Pada awal tahun 2026, intensitas kehadirannya cukup tinggi, menjadikannya salah satu anggota asal Korea yang paling aktif, dan ia menggambarkan kembalinya ke stadion kandang Xinzhuang sebagai "kembali ke rumah" dalam konferensi pers pembukaan musim. Kekuatannya terletak pada kontrol ritme dan reaksi terhadap kamera; representasinya adalah bahwa "kembali tetap efektif" — bukan hanya mengandalkan rasa penasaran, melainkan melalui kepadatan profesional yang konsisten, yang mengubah peran pendukung Korea dari sekadar promosi jangka pendek menjadi bagian dari konten lintas musim.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Tokoh populer',
-    'Lee Ho-chen',
-    'Korea',
-    'cheerleader',
+    'Tokoh Populer',
+    'Li Hao-zhen',
+    'Korea Selatan',
+    'Pemandu Sorak',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/李晧禎.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:fe236b66343104a0'
 sourceBodyHash: 'sha256:fa5aded8dae3b311'
-translatedAt: '2026-08-04T14:12:35+08:00'
+translatedAt: '2026-12-16T09:53:45.006292+00:00'
 ---
 
 > **Ringkasan 30 detik:** Kembalinya Lee Ho-chen ke Fubon pada 2026 bukan sekadar pengisian nama, melainkan menghadirkan kembali ritme yang familiar. Representasinya terletak pada kehadiran tinggi dan stabilitas tinggi, yang membuat bantuan Korea di Taiwan beralih dari promosi jangka pendek menjadi konfigurasi lintas musim.

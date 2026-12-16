@@ -1,17 +1,17 @@
 ---
-title: 'Barbie Hsu: Dari Gadis Cantik Lucu ke "Ratu Tangguh" dengan "Dua Kematian Satu Luka Parah"'
-description: '1994 debut dengan S.O.S, 2001 meledak di Asia berkat "Meteor Garden", 2005 menetapkan label estetika dengan "Ratu Kecantikan", meninggal dunia pada Februari 2025 berusia 48 tahun. Ia menentang ketidakteraturan hidup dengan pengejaran kecantikan yang ekstrem, dan dalam badai pernikahan meninggalkan potret paling mendalam tentang dilem wanita kontemporer melalui pernyataan "dua kematian satu luka parah".'
+title: "Vivian Hsu: Dari Gadis Cerdik yang Menggemaskan Menjadi Ratu Tangguh dengan 'Dua Kematian dan Satu Luka Berat'"
+description: 'Seorang aktris yang berasal dari pembawa acara varietas, ia memulai debut bersama adiknya, Dee Hsu, dalam grup S.O.S pada tahun 1994. Pada tahun 1997, ia membawakan acara "Entertainment Weekly Plus", dan pada tahun 2001, ia menjadi populer di seluruh Asia melalui perannya sebagai "Shan Cai" dalam "Meteor Garden". Pada tahun 2005, ia menerbitkan buku "Beauty Queen" yang dicetak ulang tujuh kali dalam dua minggu dengan penjualan menembus 800.000 eksemplar, menjadikannya pelopor budaya kecantikan. Pada tahun 2010, setelah bertemu Wang Xiaofei sebanyak empat kali dan berpacaran selama 20 hari, ia menikah secara kilat. Pada tahun 2024, melalui pernyataan "sepuluh tahun pernikahan dengan dua kematian dan satu luka berat", ia mengungkap dua kali keguguran dan kondisi hampir meninggal saat melahirkan kepada publik; pada Februari 2025, ia wafat di usia 48 tahun akibat komplikasi pneumonia setelah terkena influenza.'
 date: 2026-04-28
 category: 'People'
 tags:
   [
-    'Barbie Hsu',
-    'Da S',
+    'Vivian Hsu',
+    'Big S',
     'Wang Xiaofei',
-    'Koo Jun-yup',
+    'DJ Koo',
     'Meteor Garden',
-    'Ratu Kecantikan',
-    'Entertainment 100%',
+    'Beauty Queen',
+    'Entertainment Weekly Plus',
   ]
 subcategory: '電影與戲劇'
 author: 'idlccp1984'
@@ -22,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/徐熙媛.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:85fa468fad16ec09'
 sourceBodyHash: 'sha256:7ad4c339c52ad6fb'
-translatedAt: '2026-11-04T22:30:47.602453+00:00'
+translatedAt: '2026-12-16T10:13:35.531152+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Barbie Hsu (nama panggung Da S), lahir 1976, aktris, penyanyi, pembawa acara Taiwan. 1994 debut bersama adiknya Hsu Hsi-ti (Hsiao S) sebagai duo S.O.S, 2001 meledak di Asia berkat peran \"Shan Cai\" di _Meteor Garden_, 2005 _Ratu Kecantikan_ memicu tren kecantikan. Setelah dua kali menikah, 2024 menggejutkan publik dengan pernyataan \"sepuluh tahun pernikahan: dua kematian, satu luka parah\", 2 Februari 2025 meninggal dunia akibat pneumonia pasca-flu berusia 48 tahun.

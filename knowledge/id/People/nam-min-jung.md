@@ -1,14 +1,14 @@
 ---
 title: 'Nam Min-jeong'
-description: 'Sebagai perwakilan Korea yang bertahan lintas musim dalam sistem Fubon, ia mengubah "kehangatan jangka pendek" menjadi "penampilan yang dapat diprediksi" sebagai contoh profesional dalam mendukung.'
+description: 'Anggota cheerleader berkebangsaan Korea Selatan, bersama Lee A-young dan Lee Ju-eun membentuk inti bantuan Korea Selatan dari Fubon Angels. Kata kuncinya bukan meledak-meledak populer, melainkan bertahan: pada 2026 Fubon melanjutkan konfigurasi inti bantuan Korea Selatan dan dia tetap ada di formasi utama, fungsinya telah diinstitusionalisasi bukan eksperimen pasar jangka pendek; pada konferensi pers pembukaan musim beberapa anggota Korea Selatan menyapa dalam bahasa Mandarin, dan dia memperkenalkan diri dalam bahasa Taiwan. Dia membuat "bantuan Korea Selatan" terasa kurang sementara, lebih rutinitas profesional — gelombang pertama bantuan Korea Selatan adalah kesegaran, gelombang ini adalah normalitas, dan normalitas itulah kekuatan yang benar-benar mengubah struktur budaya.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
     'Tokoh populer',
     'Nam Min-jeong',
-    'Korea',
-    'cheerleader',
+    'Korea Selatan',
+    'Cheerleader',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/南珉貞.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:6b588911c485c4d9'
 sourceBodyHash: 'sha256:3582a490ea4120f2'
-translatedAt: '2026-08-04T14:12:35+08:00'
+translatedAt: '2026-12-16T10:30:10.986401+00:00'
 ---
 
 > **Ringkasan 30 detik:** Kata kunci Nam Min-jeong bukan "meledak popularitas", melainkan "bertahan". Ia terus berdiri di posisi bervisibilitas tinggi di Fubon, membuat personel Korea di Taiwan berkembang dari topik sekali pakai menjadi hari-hari profesional yang dapat diprediksi.

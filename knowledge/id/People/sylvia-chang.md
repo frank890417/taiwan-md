@@ -1,9 +1,9 @@
 ---
-title: 'Sylvia Chang (張艾嘉)'
-description: 'Sylvia Chang (張艾嘉, lahir 1953), pada usia 16 tahun menjadi DJ radio, 17 tahun menyanyi dan menjadi presenter, 1972 memerankan film pertamanya, 1976 memperoleh Penghargaan Kuda Emas Pelakon Wanita Pendukung Terbaik untuk 《碧雲天》, 1981 dengan 《我的爺爺》, 1986 dengan 《最愛》, dan 2022 dengan 《燈火闌珊》 tiga kali memperoleh Penghargaan Kuda Emas Pelakon Wanita Utama Terbaik. 1981 menyutradarai 《某年某月某一天》, sejak itu menyutradarai enam belas karya, tiga jalur sebagai penyanyi, pelakon, dan sutradara berjalan beriringan selama lebih dari lima puluh tahun.'
+title: 'Sylvia Chang'
+description: 'Tiga kali Aktris Terbaik Festival Kuda Emas, pada usia 16 tahun menjadi DJ radio, 17 tahun menjadi host acara nyanyian, pada 1976 memenangkan Aktris Pendukung Terbaik Festival Kuda Emas untuk "Biyuntian", pada 1981 "My Grandfather", 1986 karya yang ditulis, disutradarai, dan dibintangi sendiri "Passion", 2022 "A Light Never Goes Out" semuanya memenangkan Aktris Utama Terbaik Festival Kuda Emas, sejak 1981 "Some Day" mulai menyutradarai enam belas karya, pada 1992 merilis "The Price of Love" ciptaan Jonathan Lee, 2014 hingga 2018 menjabat Ketua Komite Eksekutif Festival Film Kuda Emas Taipei, pada 2025 kembali menerima Penghargaan Prestasi Seumur Hidup Festival Film Far East dan Penghargaan Camellia Tahunan Busan; tiga trofi Aktris Terbaik terpisah oleh empat puluh satu tahun.'
 date: 2026-03-19
 category: 'People'
-tags: ['Film', 'Sutradara', 'Pelakon', 'Penyanyi', 'Penulis Skenario']
+tags: ['Film', 'Sutradara', 'Aktris', 'Penyanyi', 'Penulis skenario']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 4
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張艾嘉.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:dbc2c1b2c29bf2f4'
 sourceBodyHash: 'sha256:5c090902060df973'
-translatedAt: '2026-10-23T06:08:49+08:00'
+translatedAt: '2026-12-16T10:08:50.515412+00:00'
 ---
 
 # Sylvia Chang (張艾嘉): Tiga Kali Peraih Penghargaan Kuda Emas Pelakon Wanita Utama, Juga Sutradara Enam Belas Karya

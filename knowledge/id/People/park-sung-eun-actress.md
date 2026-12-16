@@ -1,14 +1,14 @@
 ---
-title: 'Park Seung-eun'
-description: 'Dari tamu pertukaran hingga bergabung resmi dengan Fubon, dengan adaptasi cepat dan kestabilan panggung, ia menjadi perwakilan generasi baru dari lima tiang utama cheerleader Korea.'
+title: 'Park Seong-eun'
+description: 'Pemandu sorak asal Korea Selatan yang secara resmi bergabung dengan Fubon Angels pada tahun 2026, bersama Lee Ah-young, Lee Ju-eun, Nam Min-jeong, dan Lee Ho-jung sebagai lima pemain asal Korea di awal musim. Sebelum bergabung secara resmi, ia telah membangun keakraban melalui berbagai kegiatan pertukaran budaya; pendekatan "pertukaran terlebih dahulu, baru menjadi anggota tetap" membuatnya terasa tidak asing saat debut resminya. Ia menghadiri konferensi pers pembukaan musim dengan penutup mata kanan karena masalah bintitan; pada pertandingan pembukaan di kandang Xinzhuang bulan April, ia tampil untuk pertama kalinya dan mengakui bahwa "setiap bagian dari prosesnya membuat saya gemetar". Maknanya bukan sekadar menjadi populer secara instan, melainkan tentang bagaimana seseorang dilihat terlebih dahulu sebelum kemudian terinstitusionalisasi—ini merupakan sinyal transisi ekosistem pemain asal Korea di bisbol profesional Taiwan dari fase eksperimental menuju fase normal.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
     'Tokoh Populer',
-    'Park Seung-eun',
-    'Korea',
-    'Cheerleader',
+    'Park Seong-eun',
+    'Korea Selatan',
+    'Pemandu Sorak',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴星垠.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:887b51489bb209f2'
 sourceBodyHash: 'sha256:f656fc0bb3872e67'
-translatedAt: '2026-08-04T14:12:35+08:00'
+translatedAt: '2026-12-16T09:47:32.064092+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Park Seung-eun secara resmi bergabung dengan Fubon Angels pada 2026, menjadi salah satu dari lima tiang utama cheerleader Korea Fubon. Kisahnya seperti garis karir yang jelas: pertama kali dilihat penggemar Taiwan, lalu secara resmi dimasukkan ke skuat utama musim oleh klub. Ringkasan biografi juga tersedia di entri Wikipedia "Park Seung-eun".[^4]

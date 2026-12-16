@@ -1,16 +1,16 @@
 ---
-title: 'Kim Jin-gu (金針菇)'
-description: 'Dengan narasi kehidupan di Taiwan, ia mengumpulkan pengaruh tingkat jutaan, mengubah "orang Korea di Taiwan" dari judul berita menjadi tipe konten yang bisa ditonton sehari-hari.'
+title: 'Jin Zhen Gu'
+description: 'YouTuber berkebangsaan Korea di Taiwan yang mengelola saluran "Han Gou Ei Jin Zhen Gu". Tanpa bergantung pada agensi atau sistem manajemen, ia telah lama menggunakan bahasa Mandarin untuk menyusun narasi kehidupan melalui bahasa, makanan, dan interaksi sosial, mengubah konsep "orang Korea di Taiwan" dari sekadar narasi berita tunggal menjadi jenis konten yang terus diperbarui. Pada April 2026, ia merilis singel berjudul <Ah Jin Jia>, yang memasukkan pengalaman "sedikit frustrasi" di Taiwan seperti lampu merah yang lama atau nasib sial terkait faktur ke dalam musik dansa. Liberty Times melaporkannya dengan judul "Panduan Bertahan Hidup di Taiwan", melanjutkan pendekatan untuk memahami Taiwan melalui pengalaman sehari-hari.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'tokoh populer',
-    'Kim Jin-gu',
+    'Tokoh Populer',
+    'Jin Zhen Gu',
     'Korea',
     'YouTuber',
-    'orang Korea di Taiwan',
-    'media baru',
+    'Orang Korea di Taiwan',
+    'Media Baru',
     'Taiwan',
   ]
 subcategory: '流行人物'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/金針菇.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a4d0a0070adaa30d'
 sourceBodyHash: 'sha256:4b10f11517195560'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T10:27:23.144376+00:00'
 ---
 
 > **Ringkasan 30 detik:** Kim Jin-gu (Jin) bukan pemain impor Korea di lapangan bisbol, melainkan kreator jangka panjang di platform. Ia menggunakan bahasa Mandarin untuk mencatat kehidupan di Taiwan, mengubah "orang Korea di Taiwan" menjadi tipe konten yang bisa diikuti jangka panjang, dengan pengaruh melampaui satu video atau satu peristiwa.

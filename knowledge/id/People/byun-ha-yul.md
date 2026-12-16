@@ -1,14 +1,14 @@
 ---
-title: 'Byeon Ha-ryul'
-description: 'Dari perwakilan impor Korea CTBC Brothers hingga bertahan lintas musim, di balik popularitas tinggi ia mengakui dalam wawancara terbuka bahwa isu kesehatan keluarga memengaruhi suasana hatinya, mengungkap tekanan nyata pekerja pendukung.'
+title: 'Byun Ha-ryul'
+description: 'Salah satu pemain utama asal Korea Selatan dari Passion Sisters milik CTBC Brothers. Ia tetap berada dalam daftar pemain inti saat pengumuman susunan pemain baru sebelum musim 2026, menjadikannya bagian tetap dari formasi lintas musim. Dalam konferensi pers pra-musim, ia membahas tentang World Baseball Classic dan menyatakan bahwa setelah berkarier di Taiwan selama beberapa waktu, ia telah memiliki ikatan emosional yang mendalam dengan tanah ini. Ia juga mengakui bahwa kondisi kesehatan kakeknya yang menurun membuat ibunya khawatir, sehingga membuatnya merasa sedih. Di saat dunia mengharapkan pemandu sorak selalu tampil positif, ia menjelaskan secara jujur ketika dirinya sedang "tidak dalam kondisi baik", agar penggemar dapat memahami beban emosional dari pekerjaan pemandu sorak di bawah pengawasan ketat.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'tokoh populer',
-    'Byeon Ha-ryul',
-    'Korea',
-    'cheerleader',
+    'Tokoh Populer',
+    'Byun Ha-ryul',
+    'Korea Selatan',
+    'Pemandu Sorak',
     'CTBC Brothers',
     'Passion Sisters',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/邊荷律.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:860b8c0055b0c881'
 sourceBodyHash: 'sha256:34601056f655cc89'
-translatedAt: '2026-08-04T14:12:35+08:00'
+translatedAt: '2026-12-16T09:57:53.130675+00:00'
 ---
 
 > **Ringkasan 30 detik:** Byeon Ha-ryul adalah salah satu andalan Korea Passion Sisters CTBC Brothers. Sepanjang musim 2026, selain membahas Classic Series dan perasaannya di Taiwan, ia juga menjelaskan bagaimana kondisi kesehatan keluarga memengaruhi emosinya — hal yang menggeser pembicaraan dari "daya tarik panggung" ke "tegangan kerja dan keluarga".

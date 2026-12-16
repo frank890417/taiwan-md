@@ -1,33 +1,33 @@
 ---
-title: 'Yin Haiguang: Filosofo yang Menanamkan Liberalisme di Taiwan dari Gang 18 Jalan Wenzhou'
-description: "Pemuda Hubei Yin Fusheng yang tiba di Taipei dari Nanjing pada 1949, menjadi penulis utama majalah 'Free China' dan profesor Departemen Filsafat Universitas Taiwan dengan nama pena Yin Haiguang. Ia mengajarkan 'kekebalan pemikiran' kepada mahasiswa menggunakan logika positivisme, menanyakan kelanjutan jabatan ketiga Chiang Kai-shek melalui artikel pendapat, dibebekukan di Jalan Wenzhou, dan meninggal dunia karena kanker lambung pada usia 49 tahun pada 1969, meninggalkan prototip spiritual paling lengkap liberalisme Taiwan."
+title: 'Yin Hai-kung: Filsuf yang Menanamkan Liberalisme di Taiwan melalui Gang 18 Jalan Wenzhou'
+description: 'Filsuf liberal, penulis utama majalah "Free China", dan profesor Departemen Filsafat Universitas Nasional Taiwan. Pada tahun 1949, ia pindah ke Taiwan bersama Central Daily News dan menjadikan majalah anti-komunis sebagai buku teks liberalisme. Pada tahun 1960, ia menulis esai "Arus Sungai Besar yang Tak Terbendung"; tiga hari kemudian Lei Chen ditangkap. Meskipun tidak dipenjara, ia diawasi di Gang 18 Jalan Wenzhou, dan ruang bicara publiknya dirampas secara sistematis. Diskusi di ruang tamunya melahirkan tokoh-tokoh seperti Lin Yuchang, Zhang Hao, dan Li Ao; karyanya "Perspektif Budaya Tiongkok" dilarang pada tahun 1966, dan ia wafat akibat kanker lambung pada tahun 1969 di usia 49 tahun. Ruang tamu di Jalan Wenzhou tidak pernah benar-benar ditutup, hanya berganti bentuk, menunggu orang berikutnya yang bersedia membayar harga untuk membukanya kembali.'
 date: 2026-05-02
 category: 'People'
 tags:
   [
-    'Yin Haiguang',
+    'Yin Hai-kung',
     'Free China',
-    'Kasus Lei Zhen',
-    'Departemen Filsafat Universitas Taiwan',
+    'Insiden Lei Chen',
+    'Departemen Filsafat NTU',
     'Liberalisme',
     'Teror Putih',
     'Jalan Wenzhou',
-    'Prospek Budaya Tionghoa',
+    'Perspektif Budaya Tiongkok',
   ]
 subcategory: '科學與學術'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
-researchReport: reports/research/2026-05/殷海光.md
+researchReport: 'reports/research/2026-05/殷海光.md'
 readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/殷海光.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:0d8d9acd7b29d4d0'
 sourceBodyHash: 'sha256:51ae38d79a7cc954'
-translatedAt: '2026-07-26T02:07:18+08:00'
+translatedAt: '2026-12-16T10:03:02.646821+00:00'
 ---
 
 > **Ringkasan 30 Detik:**

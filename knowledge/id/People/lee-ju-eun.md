@@ -1,14 +1,14 @@
 ---
-title: 'Lee Ju-yeon'
-description: 'Dari fenomena "dewi AI" hingga pengembangan penuh di Taiwan, jalannya menulis ulang imajinasi tentang cheerleader Korea yang bertahan di CPBL.'
+title: 'Lee Ju-eun'
+description: 'Anggota pemandu sorak asal Korea, pemain pendukung Korea untuk Fubon Angels. Pada tahun 2025, ia menandatangani kontrak manajemen eksklusif dengan Fubon, dan pada tahun 2026 memutuskan untuk tetap tinggal dengan memfokuskan kariernya di Taiwan. Ia tampak emosional saat menyapa penggemar dalam bahasa Mandarin pada konferensi pers pembukaan musim. Alih-alih hanya datang ke Taiwan untuk penampilan singkat, ia menjadikan Taiwan sebagai fokus utama kariernya. Pergerakannya dianggap sebagai indikator industri untuk memahami ekosistem pemain pendukung Korea, mendorong jalur mereka dari sekadar "perjalanan dua arah" menjadi "tinggal jangka panjang di Taiwan" — yang kemungkinan besar merupakan salah satu perubahan terpenting dalam budaya populer olahraga Taiwan pada akhir dekade 2020-an.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'tokoh populer',
-    'Lee Ju-yeon',
-    'Korea',
-    'cheerleader',
+    'Tokoh Populer',
+    'Lee Ju-eun',
+    'Korea Selatan',
+    'Pemandu Sorak',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'People/李珠珢.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:451da618ddccb297'
 sourceBodyHash: 'sha256:4b9c8f80e4d299c5'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T10:24:19.358624+00:00'
 ---
 
 > **Ringkasan 30 detik:** Lee Ju-yeon menandatangani kontrak manajemen penuh dengan Fubon pada 2025, dan pada 2026 menempatkan fokus kerjanya lebih jelas di Taiwan. Signifikansinya tidak hanya pada trafik tinggi, melainkan dia mendorong jalur bantuan Korea dari "bolak-balik dua pihak" ke "bertahan lama di Taiwan".

@@ -1,11 +1,11 @@
 ---
 title: 'Lee Da-hye'
-description: 'Dari cheerleader KBO hingga perwakilan aplikasi baris depan CPBL Taiwan, ia mengubah "popularitas tamu" menjadi "pengembangan jangka panjang lokal" sebagai template baru Hallyu.'
+description: "Lee Da-hye, cheerleader asal Liga Bisbol Profesional Korea (KBO) yang sangat populer, sudah memiliki pengalaman mendukung penuh sebelum datang ke Taiwan. Pada 2023, ia bergabung dengan Rakuten Girls, membuat liga bisbol profesional Taiwan (CPBL) pertama kali mendorong cheerleader asal Korea ke pusat perbincangan nasional. Pada 2024, ia pindah ke Wei Chuan Dragons Dragon Beauties, dan pada 2026 dilantik kembali sebagai Kapten Little Dragon Girl, serta mendesain seragam baru bergaya qipao untuk hari pertukaran dukungan antara tim dan LG Twins KBO. Ia meningkatkan standar kelengkapan panggung dukungan di mata publik, mendorong lebih banyak klub berinvestasi pada bakat dukungan lintas negara, membawa gelombang Korea (Hallyu) dari konser ke kehidupan sehari-hari bisbol profesional, dan membuat pemain asal Korea tidak lagi hanya 'datang sebentar' tapi 'bisa bertahan lama'."
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Tokoh populer',
+    'tokoh populer',
     'Lee Da-hye',
     'Korea Selatan',
     'cheerleader',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'People/李多慧.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:5948ff9d2aa67b97'
 sourceBodyHash: 'sha256:b16f2be3d2468ceb'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T10:19:11.959471+00:00'
 ---
 
 > **Ringkasan 30 detik:** 2023, ia debut resmi pertama kali di stadion Taiwan; 2024, ia pindah ke Wei Chuan Dragons; 2026, ia dilantik kembali sebagai Kapten Little Dragons. Lee Da-hye bukan sekadar cheerleader asal Korea berpopularitas tinggi, ia lebih seperti sinyal suatu era: cheerleader asal Korea di Taiwan, dari "singgah sebentar" menjadi "bertahan lama".
