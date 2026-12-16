@@ -1,17 +1,9 @@
 ---
-title: 'Die Taiwan Game Jam Community: Von Global Game Jam bis KUSO GAME JAM – Wie die Szene ein Inkubator und Testfeld für Indie-Spiele wurde'
-description: 'Eine zehnjährige Betrachtung der taiwanischen Game Jam Szene, von der Etablierung des Global Game Jams bis zur Philosophie des "Schlechten Geschmacks" bei KUSO GAME JAM.'
+title: 'Taiwan Game Jam Community'
+description: 'Die in der Yuan Ze University verwurzelte Taiwan Game Jam Community organisierte 2012 gemeinsam mit Faust Li und IGDSHARE den frühesten dokumentierten öffentlichen MIT Game Jam. In der Folge wurde auch die Taipei-Station des Global Game Jam etabliert, wobei der Druck der 48-Stunden-Deadline vielen Menschen ermöglichte, zum ersten Mal „ein Spiel fertigzustellen“. Der 2015 gegründete KUSO GAME JAM verfolgt einen anderen Ansatz: Es ist egal, wenn das Spiel schlecht ist – die Erstellung eines „Müllwerks“ ist selbst das Ziel; bis 2026 wurde er bereits 12 Mal in Folge durchgeführt. Während GGJ darauf trainiert, unter Einschränkungen zu liefern, übt KUSO das ehrliche Eingeständnis von schlechtem Geschmack. Diese zwei unterschiedlichen Philosophien existieren nebeneinander und bilden ein informelles Netzwerk, das Studierende, Entwickler und die Industrie miteinander verbindet.'
 date: 2026-04-27
 category: 'Technology'
-tags:
-  [
-    'Spiele',
-    'Independent Games',
-    'Game Jam',
-    'Community',
-    'KUSO',
-    'Kreativität',
-  ]
+tags: ['Spiele', 'Indie-Games', 'Game Jam', 'Community', 'KUSO', 'Kreation']
 subcategory: '遊戲產業'
 readingTime: 8
 author: 'tppr2046'
@@ -21,10 +13,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:f932c57f5b497190'
 sourceBodyHash: 'sha256:09023ab1d3d01f3b'
-translatedAt: '2026-11-04T16:47:03.652088+00:00'
+translatedAt: '2026-12-16T07:04:55.203918+00:00'
 ---
 
 # Die Taiwan Game Jam Community

@@ -1,16 +1,16 @@
 ---
-title: 'Das Startup-Ökosystem: Entwicklung, Herausforderungen und der Weg zu Unicorns in Taiwan'
-description: 'Die Entwicklungsgeschichte des taiwanesischen Startup-Ökosystems – von frühen Schwierigkeiten bis hin zu heutigen Acceleratoren, Venture Capital und dem Streben nach Unicorns.'
+title: 'Startup-Ökosystem'
+description: 'Das taiwanesische Startup-Ökosystem hat sich von der Kapitalknappheit nach dem Dotcom-Boom zu einem reifen System entwickelt, in dem AppWorks seit 2010 über 600 Startups betreut und ein verwaltetes Vermögen von 386 Millionen US-Dollar aufgebaut hat. Gogoro ging 2022 durch einen SPAC an die Nasdaq, Appier notierte 2021 in Tokio, und 91APP war das erste reine SaaS-Startup Taiwans, das an die Börse ging. Doch der Binnenmarkt von 23 Millionen Menschen reicht für eine Skalierung nicht aus, und die Finanzierungslücke nach der Serie-C-Runde zwingt potenzielle Unternehmen dazu, sich im Ausland neu zu strukturieren. Die Frage des nächsten Jahrzehnts wird sein, ob mit dem Fokus auf Halbleiter und als Brücke nach Südostasien Weltklasse-Unternehmen entstehen können.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
-    'Startup',
+    'Startups',
     'Unternehmertum',
-    'VentureCapital',
+    'Risikokapital',
     'Accelerator',
     'AppWorks',
-    'Unicorn',
+    'Einhorn',
   ]
 subcategory: '新創經濟'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: true
 difficulty: 'intermediate'
 readingTime: 9
 translatedFrom: 'Economy/新創生態系.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:1e8e1f58a3244dd0'
 sourceBodyHash: 'sha256:07a9caf907dd16bd'
-translatedAt: '2026-09-23T09:26:36+08:00'
+translatedAt: '2026-12-16T06:39:41.689843+00:00'
 ---
 
 # Das Startup-Ökosystem

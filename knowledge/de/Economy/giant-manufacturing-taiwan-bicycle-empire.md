@@ -1,6 +1,6 @@
 ---
-title: 'Taiwanesische Unternehmen: Giant Manufacturing'
-description: 'Vom verworfenen OEM-Sklaven eines US-Großkonzerns zum unsichtbaren Imperium, das globale Fahrradtechnikstandards setzt'
+title: 'Taiwanisches Unternehmen: Giant Manufacturing'
+description: 'Giant Manufacturing, einer der beiden Giganten der taiwanischen Fahrradindustrie, wurde 1972 von Liu Jing-biao in Dajia, Taichung, gegründet. 1981 gründete das Unternehmen heimlich die eigene Marke Giant, ohne den Kunden Schwinn zu informieren. Nachdem Schwinn 1987 den Vertrag kündigte und stattdessen mit chinesischen Herstellern zusammenarbeitete, übertraf der Umsatz von Giant im selben Jahr zum ersten Mal die reinen Auftragsfertigungswerte – dieser Bruch markierte den Wendepunkt von der Rolle des Lohnfertigers hin zum Standardsetzer. 2003 bildete Giant gemeinsam mit dem Konkurrenten Merida das „A-Team“, wodurch der durchschnittliche Exportpreis für taiwanische Fahrräder von 200 USD auf 400 USD gesteigert wurde. Im Jahr 2024 produzierte Giant jährlich 6 Millionen Fahrräder; heute macht der Umsatz mit Eigenmarken über 80 % aus. Wenn die Welt auf Giant fährt, nutzt sie die von Taiwan gesetzten Standards.'
 date: 2026-03-22
 category: 'Economy'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Unternehmen',
     'Giant Manufacturing',
     'Giant',
-    'Fertigungsindustrie',
-    'Markenwandel',
+    'Verarbeitendes Gewerbe',
+    'Markentransformation',
     'A-Team',
     'E-Bikes',
   ]
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：巨大機械.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:0512df5888e9b564'
 sourceBodyHash: 'sha256:354f2116c1f482fb'
-translatedAt: '2026-11-24T11:38:05+08:00'
+translatedAt: '2026-12-16T06:41:48.554196+00:00'
 ---
 
 # Taiwanesische Unternehmen: Giant Manufacturing

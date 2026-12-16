@@ -1,6 +1,6 @@
 ---
-title: 'Taiwanesische indigene zeitgenössische Kunst'
-description: 'Von traditionellem Handwerk bis zur zeitgenössischen Kreation: Erkundung, wie taiwanesische indigene Künstler auf der globalen Kunstbühne Gehör finden und den Dialog zwischen indigener Identität und zeitgenössischer Kunst neu definieren.'
+title: 'Zeitgenössische Kunst der indigenen Völker Taiwans'
+description: 'Von der Stammeskunst zur zeitgenössischen Bühne: Die indigene Kunst Taiwans hat in den letzten 30 Jahren ihre eigene Ausdrucksform entwickelt. Sagaliu war 2018 der erste indigene Künstler, der den Nationalen Kulturpreis in der Kategorie Bildende Kunst erhielt, bevor ihm die Qualifikation nach einem rechtskräftigen Urteil im Jahr 2026 entzogen wurde; An Sheng-hui war 2019 der einzige indigene Künstler, der zur fünfjährigen Ausstellung der National Gallery of Canada über Taiwan eingeladen wurde; Lin Jie-wen gewann zweimal den ersten Preis des Pulima Art Award; das Ran Er Shan Theater trat 2014 beim Edinburgh Festival Fringe auf. Über das kulturelle Erbe hinaus beweisen diese Werke, dass die indigene Kultur eine zeitgenössische Kraft ist, die mit der ganzen Welt in Dialog treten kann.'
 date: 2026-03-20
 category: 'Art'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Traditionelles Handwerk',
     'Identität',
     'Künstler',
-    'Kulturelle Revitalisierung',
+    'Kulturelle Wiederbelebung',
   ]
 subcategory: '當代藝術'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣原住民當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:95cf1ca6d1302123'
 sourceBodyHash: 'sha256:a6d8e0ae74d03252'
-translatedAt: '2026-09-19T11:59:12+08:00'
+translatedAt: '2026-12-16T06:49:08.480170+00:00'
 ---
 
 # Taiwanesische indigene zeitgenössische Kunst

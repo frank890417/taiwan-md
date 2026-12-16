@@ -1,16 +1,16 @@
 ---
-title: 'Flüsse Taiwans und ihre hydrologischen Besonderheiten: Kurz, heftig und von den Jahreszeiten geprägt'
-description: 'Entdecken Sie das einzigartige Flusssystem Taiwans – von der Zhusi-Fluss (Chuanxi) bis zum Gaoping-Fluss (Gaopingxi) – und wie das Inselrelief Taiwans hydrologische Muster prägt'
+title: 'Taiwans Flusssysteme und hydrologische Merkmale: Hydrogeographie kurzer, reißender Ströme und saisonaler Veränderungen'
+description: 'Die Flüsse Taiwans sind kurz und schnell fließend, wobei das Zentralgebirge als Wasserscheide zwischen Ost- und Westflüssen dient. Der Zhuoshui-Fluss ist mit 186,6 km der längste Fluss des Landes, das Einzugsgebiet des Gaoping-Flusses ist das größte, und der Tamsui-Fluss hat die Entwicklung des Beckens von Taipeh seit fast 400 Jahren begleitet. Die meisten Flüsse sind weniger als 50 km lang, weisen jedoch ein Gefälle von über 1/100 auf; die Niederschläge zwischen Mai und Oktober machen 78 % des Jahresniederschlags aus, wobei die Durchflussmengen bei Taifunen um das Hundertfache ansteigen können. Im Winter versiegen viele Flüsse in Zentral- und Südtaiwan häufig, was das Regulierungssystem der Stauseen wie Zengwen, Feitsui und Shimen erforderlich macht. Der Tamsui-Fluss hat sich vom berüchtigten „Schwarzen Drachenfluss“ zur ökologischen Renaturierung gewandelt. Die kurzen, reißenden Flüsse zu verstehen bedeutet, den doppelten Druck der Insel zwischen Wasserüberfluss und Wasserknappheit zu begreifen.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
-    'Geografie',
-    'Flüsse',
+    'Geographie',
+    'Fluss',
     'Hydrologie',
-    'Zhusi-Fluss',
+    'Zhuoshui-Fluss',
     'Gaoping-Fluss',
-    'Tanshui-Fluss',
+    'Tamsui-Fluss',
     'Wasserressourcen',
   ]
 subcategory: '水文與水資源'
@@ -22,10 +22,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣河川系統與水文特色.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:f2ac5aec701df4d2'
 sourceBodyHash: 'sha256:4cdc3e89f08b13d3'
-translatedAt: '2026-11-18T13:53:00.501887+00:00'
+translatedAt: '2026-12-16T07:20:39.022892+00:00'
 ---
 
 # Flüsse Taiwans und ihre hydrologischen Besonderheiten: Kurz, heftig und von den Jahreszeiten geprägt

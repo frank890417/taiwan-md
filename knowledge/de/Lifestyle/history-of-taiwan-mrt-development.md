@@ -1,12 +1,12 @@
 ---
-title: 'Taiwans MRT-Entwicklungsgeschichte: Eine Stadtentwicklung, geschrieben mit Blut und Geld'
-description: '209 Tonnen Stahlträger stürzten vom Himmel und rissen 4 Menschen in den Tod, 1,64 Milliarden Entschädigung – selbst die meistbefahrene Taipei-MRT deckt ihre Betriebskosten nicht einmal mit Fahrgeldeinnahmen: der wahre Preis hinter Taiwans gesamten MRT-Systemen.'
+title: 'Taiwans MRT-Entwicklungsgeschichte: Eine urbane Evolution, geschrieben mit Blut und Geld'
+description: 'Taiwans Metropolen-MRT ist eine in Blut und Geld geschriebene Evolution: Vor der Eröffnung der Muzha-Linie 1996 brannten zwei Züge, der Rechtsstreit mit dem französischen Unternehmen Matra zog sich über zwölf Jahre hin, die Stadtregierung Taipeh verlor 2005 den Prozess und musste NT$1,64 Milliarden Schadenersatz zahlen; 2015 stürzte ein 209 Tonnen schwerer Stahlträger der Taichung-Grünen Linie zur Hauptverkehrszeit ab und riss vier Menschen in den Tod. Selbst die Taipei-MRT mit dem höchsten Fahrgastaufkommen konnte 2019 mit Fahrgeldeinnahmen von NT$16,74 Milliarden die Betriebskosten von NT$18 Milliarden nicht decken und ist auf Werbe- und Mieteinnahmen angewiesen. Insgesamt wurden für die bereits in Betrieb befindlichen Linien landesweit mehr als NT$1 Billion ausgegeben, weitere über 20 Linien befinden sich im Bau oder in der Planung, wofür noch einmal NT$1,1 Billionen investiert werden sollen – Taiwan setzt damit die Steuereinnahmen der nächsten 30 Jahre auf eine unsichere städtische Vision.'
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
   [
+    'Metro',
     'MRT',
-    'U-Bahn',
     'Verkehr',
     'Taipeh',
     'Kaohsiung',
@@ -26,10 +26,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:d899977bf03dba22'
 sourceBodyHash: 'sha256:f811f7974ab8aa39'
-translatedAt: '2026-12-02T08:31:18.419630+00:00'
+translatedAt: '2026-12-16T06:33:04.621783+00:00'
 ---
 
 # Taiwans MRT-Entwicklungsgeschichte: Eine Stadtentwicklung, geschrieben mit Blut und Geld

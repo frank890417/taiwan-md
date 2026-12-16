@@ -1,10 +1,10 @@
 ---
-title: 'United Microelectronics Corporation (UMC) – Pionier der taiwanesischen Halbleiterfertigung'
-description: 'Der erste Waferhersteller Taiwans: Ein halbes Jahrhundert, das den Wandel der taiwanesischen Halbleiterindustrie vom Nullpunkt zur Moderne miterlebt und vorangetrieben hat.'
+title: 'United Microelectronics Corporation (UMC) – Pionier der taiwanischen Wafer-Fertigung'
+description: 'Taiwans erstes Halbleiterunternehmen, das 1980 aus dem Elektronikforschungsinstitut der ITRI hervorging. UMC legte bereits sieben Jahre vor TSMC den Grundstein und wurde 1985 als erstes börsennotiertes Halbleiterunternehmen der chinesischsprachigen Welt. Heute belegt das Unternehmen mit einem Marktanteil von etwa 7,4 % weltweit den dritten Platz in der Wafer-Fertigung und den zweiten Platz bei ausgereiften Prozessen über 28 nm, mit einem Umsatz von NT$ 237,6 Milliarden im Jahr 2025. Im Schatten der fortschrittlichen Prozesse von TSMC hat sich UMC entschieden, auf ausgereifte Prozesse zu setzen und den Long-Tail-Markt zu bedienen. Dieser scheinbar konservative Weg ist ein Sinnbild dafür, wie taiwanische Unternehmen ihre Position im globalen Wettbewerb finden und Perfektion erreichen.'
 date: 2026-03-20
 category: 'Economy'
 tags:
-  ['Wirtschaft', 'Unternehmen', 'Halbleiter', 'Waferfertigung', 'Technologie']
+  ['Wirtschaft', 'Unternehmen', 'Halbleiter', 'Wafer-Fertigung', 'Technologie']
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 8
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：聯華電子.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:14c78e1ccf0bf096'
 sourceBodyHash: 'sha256:f3ad39fefc5166a6'
-translatedAt: '2026-11-18T16:08:13.118733+00:00'
+translatedAt: '2026-12-16T07:07:15.850852+00:00'
 ---
 
 > **30-Sekunden-Überblick**

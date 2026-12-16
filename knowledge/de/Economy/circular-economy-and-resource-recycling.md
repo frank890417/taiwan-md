@@ -1,6 +1,6 @@
 ---
-title: 'Taiwanische Kreislaufwirtschaft und Ressourcenwiederverwendung'
-description: 'Übergang von der linearen zur Kreislaufwirtschaft; Erforschung von Recycling, Abfallbehandlung und nachhaltigen Entwicklungsmustern in Taiwan.'
+title: 'Kreislaufwirtschaft und Ressourcenwiederverwendung in Taiwan'
+description: 'Ein aus beengtem Raum und hoher Bevölkerungsdichte entstandenes Kreislaufsystem hob seit den 1990er-Jahren mit erweiterter Herstellerverantwortung und dem Vier-in-eins-Recyclingsystem die Recyclingquote von Siedlungsabfällen von einstelligen Werten auf 58,55 % im Jahr 2024. Die 28 Müllverbrennungsanlagen der Insel verarbeiten jährlich 6,81 Millionen Tonnen Abfall und erzeugen rund 3,4 Milliarden Kilowattstunden Strom. 2023 wurde die Umweltschutzbehörde zum Umweltministerium aufgewertet und die Ressourcenkreislaufbehörde eingerichtet. Die Kreislaufwirtschaftsbranche erzielt einen Jahresumsatz von rund NT$168,8 Milliarden und beschäftigt mehr als 100.000 Menschen. Die Kernlehre aus drei Jahrzehnten ist, dass institutionelle Anreize wirksamer sind als Appelle; die nächste Herausforderung besteht darin, die Errungenschaften in eine exportfähige „Billionen-NT$-Industrie“ umzuwandeln.'
 date: 2026-03-18
 category: 'Economy'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Abfallbehandlung',
     'Nachhaltige Entwicklung',
     'Umweltpolitik',
-    'Ressourcennutzung',
+    'Ressourcenwiederverwendung',
   ]
 subcategory: '能源與永續'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣循環經濟與資源再利用.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:b945d3a9f265b5de'
 sourceBodyHash: 'sha256:9cb708cf066e8c05'
-translatedAt: '2026-11-18T15:54:34.160202+00:00'
+translatedAt: '2026-12-16T06:56:32.233230+00:00'
 ---
 
 # Die Kreislaufwirtschaft und Ressourcenwiederverwendung in Taiwan

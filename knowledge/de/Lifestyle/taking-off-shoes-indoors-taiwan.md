@@ -1,16 +1,16 @@
 ---
-title: 'Taiwan: Schuhe ausziehen beim Betreten – ohne Genkan, aber mit einer Grenze zum Zuhause'
-description: 'Von japanischen Wohnhäusern der Kolonialzeit über Hausschuhe bis zu Schulen und Kulturstätten: Wie Taiwaner einen formlosen Eingangsbereich zu einer verhandelbaren Innen-Außen-Grenze machten.'
+title: 'Taiwan: Schuhe ausziehen beim Betreten – ohne Genkan, doch eine Grenze des Zuhauses bleibt'
+description: 'Der Alltag der Taiwaner, beim Betreten des Hauses zuerst die Schuhe auszuziehen, war nicht immer so: Eine Wohnforschungsstudie verglich 29 moderne Wohnfälle in Taiwan und Japan und zeigte, dass der Genkan und die öffentlich-private Grenze beim An- und Ausziehen der Schuhe erst in der japanischen Kolonialzeit durch japanische Wohnhäuser nach Taiwan gebracht wurde. Taiwanesische Hauseingänge haben oft keinen japanischen Höhendifferenz; die Grenze wird stattdessen durch Schuhschränke, Fliesen und Hausschuhe markiert; Geschichtenhäuser, Literaturmuseen, Meditationshallen bis hin zu Grundschul-Computerräumen geben demselben Akt Gründe der Bewahrung, Ruhe und Ordnung. Taiwan ähnelt eher einem „halben Ausziehen“; jene Grenze des Heims stützt sich nicht auf bauliche Höhendifferenzen, manchmal nur auf ein Wort des Gastgebers.'
 date: 2026-08-16
 category: 'Lifestyle'
 tags:
   [
     'Lebensgewohnheiten',
-    'Wohnen',
+    'Wohnhaus',
     'Genkan',
     'Hausschuhe',
-    'japanische Kolonialarchitektur',
-    'kulturelle Unterschiede',
+    'Architektur der japanischen Kolonialzeit',
+    'Kulturelle Unterschiede',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣進屋脫鞋.md'
-sourceCommitSha: '93e572f8d'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:4b052a359a9d9447'
 sourceBodyHash: 'sha256:3fe6546421aedaf5'
-translatedAt: '2026-09-14T00:53:36+08:00'
+translatedAt: '2026-12-16T06:35:41.355591+00:00'
 ---
 
 # Taiwan: Schuhe ausziehen beim Betreten – ohne Genkan, aber mit einer Grenze zum Zuhause

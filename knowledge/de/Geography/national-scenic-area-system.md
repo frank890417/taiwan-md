@@ -1,15 +1,15 @@
 ---
-title: 'Das System der Nationalen Landschaftsschutzgebiete in Taiwan'
-description: 'Ein touristisch geprägtes Experiment unter dem Label „National“: Wie 13 Gebiete zwischen Naturschutz und Entwicklung balancieren'
+title: 'System der Nationalen Landschaftsschutzgebiete Taiwans'
+description: 'Das System der Nationalen Landschaftsschutzgebiete konzentriert sich primär auf die touristische Erschließung. Es begann 1984 an der Nordostküste und umfasst heute rund 700.000 Hektar in 13 Gebieten an Land und See, von denen 11 zwischen 1995 und 2005 eingerichtet wurden. Im Gegensatz zu den Nationalparks, deren Schwerpunkt auf dem ökologischen Naturschutz liegt, werden diese Gebiete vom Tourismusamt des Verkehrsministeriums verwaltet, wobei der Tourismus die oberste Priorität hat: Der Alishan-Nationalpark zog 2023 insgesamt 5,47 Millionen Besucher an und generierte Einnahmen in Höhe von etwa NT$11,8 Milliarden. In Qingjing hingegen sind von 134 Pensionen nur 34 legal registriert, während Abwässer direkt in den Zhuoshui-Fluss geleitet werden. Die Balance zwischen Profitabilität und Umweltschutz stellt die größte Managementherausforderung für den taiwanesischen Tourismus der letzten 40 Jahre dar.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'Nationale Schutzgebiete',
+    'Nationale Landschaftsschutzgebiete',
     'Tourismuspolitik',
     'Umweltschutz',
-    'nachhaltiger Tourismus',
-    'Raumplanung',
+    'Nachhaltiger Tourismus',
+    'Landesplanung',
   ]
 subcategory: '生態地理'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣國家風景區系統.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:843b11dd2d549d80'
 sourceBodyHash: 'sha256:4e1aac3f956352d4'
-translatedAt: '2026-11-18T13:26:01.630367+00:00'
+translatedAt: '2026-12-16T07:00:20.353952+00:00'
 ---
 
 # Das System der Nationalen Landschaftsschutzgebiete in Taiwan
