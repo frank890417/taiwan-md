@@ -1,16 +1,16 @@
 ---
-title: "PTT: Taiwan's Most Stubborn Public Square"
-description: "A BBS set up in a dorm room in 1995, still running on a pure-text interface three decades later, yet profoundly shaping Taiwan's internet language, political discourse, and collective memory"
+title: "PTT Bulletin Board System: Taiwan's Most Stubborn Public Square"
+description: 'A public square that grew from a dormitory. In 1995, Du Yi-chin set up PTT using a single 486 computer in Male Dormitory No. 8. For thirty years, it has maintained student autonomy, non-profit status, and an ad-free environment, accumulating over 1.5 million registered accounts and 20,000 boards. It implemented a real-name system earlier than Reddit''s voting mechanism and became the information and mobilization hub for the 2014 Sunflower Student Movement. Terms like "Xiangmin" (netizens) and "Dai Feng Xiang" (steering public opinion) have seeped into Taiwan''s daily language, and journalists frequently use it as a source for news topics. In 2018, due to fake accounts being involved in fake news, the review of new accounts was suspended, effectively closing the door on the younger generation; with the rise of Threads, the first instinct for "checking the trends" has already shifted.'
 date: 2026-03-21
 category: 'Technology'
 tags:
   [
     'PTT',
     'BBS',
-    'internet culture',
-    'villagers',
-    'digital democracy',
-    'social media',
+    'Internet Culture',
+    'Xiangmin',
+    'Digital Democracy',
+    'Social Media',
   ]
 subcategory: '社群與數位文化'
 author: 'p3nchan'
@@ -20,10 +20,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Technology/PTT批踢踢.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:60611b82daa63ad0'
 sourceBodyHash: 'sha256:e00cdf61ff38750d'
-translatedAt: '2026-11-24T11:37:35+08:00'
+translatedAt: '2026-12-16T10:39:21.644112+00:00'
 ---
 
 # PTT: Taiwan's Most Stubborn Public Square

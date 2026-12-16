@@ -1,15 +1,15 @@
 ---
-title: 'Taiwanese Military Family Village Cuisine (眷村菜)'
-description: 'The flavors of various provinces brought by the 1949 migration, from kitchens within bamboo fences to the preservation of taste after military family villages were dismantled.'
+title: "Taiwanese Military Dependents' Village Cuisine"
+description: 'A unique Taiwanese flavor born within bamboo fences. Around 1.2 million military personnel and civilians migrated to Taiwan around 1949, with hundreds of thousands settling in military dependents'' villages. The culinary traditions of Shandong, Sichuan, and the Jiangnan region collided within these communities, giving rise to a cuisine that cannot be claimed by any single province. Lu Yao-dong''s research suggests that Sichuan-style braised beef noodles originated in Taiwan, with the earliest documented Sichuanese noodle shop opening in Gangshan, Kaohsiung, in 1962. As the 1996 restructuring regulations accelerated the physical disappearance of these villages, Si Si Nan Cun emerged as a culinary landmark. A complete picture requires seeing not just a single paradigm of "Mainlander flavor," but also the nostalgia of the migrant military families, the acceptance by local society, and the shifting identity of the second generation.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'Military Family Village Cuisine',
-    'Out-of-province Food',
-    'Beef Noodle Soup',
-    'Great Migration',
-    'Bamboo Fence',
+    "Military Dependents' Village Cuisine",
+    'Mainlander Cuisine',
+    'Beef Noodles',
+    'The Great Migration',
+    'Bamboo Fences',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ imageNote: '原圖僅 GFDL 授權（非 CC BY／CC BY-SA／CC0／公有領域）
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣眷村菜.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:242e3935197cb573'
 sourceBodyHash: 'sha256:0350ac703fba6030'
-translatedAt: '2026-10-09T09:18:28+08:00'
+translatedAt: '2026-12-16T10:25:38.723797+00:00'
 ---
 
 # Taiwanese Military Family Village Cuisine

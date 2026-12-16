@@ -1,6 +1,6 @@
 ---
-title: "Taiwan's Open Source Spirit: The Engineers Powered by Love"
-description: 'Taiwan''s most influential open source project isn''t software, but a group of engineers telling the government at hackathons: "If you can''t do it, we will."'
+title: "Taiwan's Open Source Spirit — Engineers Powered by Passion"
+description: "Taiwan's open source culture is sustained by a group of engineers powered by passion: in 2012, after watching a 40-second government ad, Chia-liang Kao launched g0v, which has held over 70 hackathons to date; in 2020, within 72 hours of the mask rationing system, a mask map emerged, and within a week over 100 related applications were created with nearly a thousand engineers participating. Internist Dr. Hung Jen-yu wrote LXDE, which runs on Linux machines worldwide; Huang Ching-chun teaches Taiwan's only university course systematically dissecting the latest Linux kernel at National Cheng Kung University. The government-funded Free Software Forge has ended, yet the ecosystem hasn't collapsed — Taiwan has no shortage of weekend hackers, but lacks full-time positions dedicated to open source."
 date: 2026-03-29
 category: 'Technology'
 tags: ['Open Source', 'g0v', 'COSCUP', 'GitHub', 'Civic Tech', 'Free Software']
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣開源精神.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:8cc121a9cccbf90a'
 sourceBodyHash: 'sha256:98feb4bab36f053f'
-translatedAt: '2026-11-05T01:16:53+08:00'
+translatedAt: '2026-12-16T10:31:40.958899+00:00'
 ---
 
 > Taiwan's software industry may not be globally top-tier in scale, but there are over 44,000 users on GitHub who tag themselves as "Taiwan," and community hackathons have totaled over 70 sessions with thousands of contributors—almost all of whom are individual developers working on their own dime after work. This article does not just discuss g0v; it pieces together a complete map of Taiwan's open source culture from four perspectives: people, community, education, and industry.

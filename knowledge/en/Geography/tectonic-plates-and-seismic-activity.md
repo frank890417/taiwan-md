@@ -1,6 +1,6 @@
 ---
-title: "Taiwan's Plate Tectonics and Seismic Activity"
-description: "An exploration of Taiwan's geological characteristics, situated at the intersection of the Eurasian and Philippine Sea plates, and the reasons for its frequent seismic activity."
+title: 'Tectonic Plate Movement and Seismic Activity in Taiwan'
+description: 'Caught between two major plates, Taiwan is located at the junction of the Eurasian Plate and the Philippine Sea Plate. Pushed by a rate of 7-8 cm annually, it only rose above sea level about 5 million years ago. The island features 36 active faults; the western seismic zone has shallow focal depths where approximately 80% of the population resides, while the eastern seismic zone is frequent with depths reaching up to 300 km. The 1999 Chi-Chi earthquake (921 Earthquake) had a magnitude of 7.3 and resulted in 2,415 fatalities, with the Chelungpu Fault showing a maximum vertical displacement of 8 meters, which led to revisions in seismic building codes. The April 3, 2024 Hualien earthquake was the largest since the 921 earthquake, though early warnings for the Taipei metropolitan area were missed. With one of the highest earthquake densities in the world, Taiwan has learned to coexist with earthquakes through intensive monitoring and early warning systems.'
 date: 2026-03-18
 category: 'Geography'
 tags:
@@ -20,10 +20,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣板塊運動與地震活動.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:e5a1373630fd1073'
 sourceBodyHash: 'sha256:6ce2095cf81ca454'
-translatedAt: '2026-09-19T11:59:01+08:00'
+translatedAt: '2026-12-16T10:28:17.414303+00:00'
 ---
 
 # Taiwan's Plate Tectonics and Seismic Activity

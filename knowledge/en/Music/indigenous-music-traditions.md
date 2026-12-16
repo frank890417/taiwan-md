@@ -1,21 +1,28 @@
 ---
-title: 'Indigenous Music Traditions of Taiwan'
-description: "Explore the rich musical culture of Taiwan's 16 indigenous groups, from ancient chants to traditional instruments, witnessing millennia of cultural heritage"
+title: "Traditional Music of Taiwan's Indigenous Peoples"
+description: "The music of Taiwan's Indigenous peoples has been developed independently by 16 different ethnic groups, primarily centered around folk songs. The Bunun people's Pasibutbut uses four-part harmony to produce eight-part overtones, which shocked the international community when submitted to UNESCO by Japanese scholar Takao Kurosawa in 1952; among the Paiwan people, only noblemen are permitted to play the double-pipe nose flute; and for the Tao people, pestle sounds have evolved from millet-pounding songs into a performing art. Despite undergoing urbanization and language loss, these traditions have been revitalized; artist A Bao won the 2020 Golden Melody Award for Album of the Year with her electronic album 《kinakaian: Mother's Tongue》, performed entirely in her native language. As the ancestral homeland of Austronesian peoples, the disappearance of every ancient song represents a silent loss of a unique way of perceiving the world."
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Music'
+tags:
+  [
+    'Indigenous Peoples',
+    'Traditional Music',
+    'Cultural Heritage',
+    'Musical Instruments',
+    'Festivals',
+  ]
 subcategory: '傳統音樂'
-tags: ['原住民', '傳統音樂', '文化傳承', '樂器', '祭典']
-readingTime: 12
+author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
-translatedFrom: Music/台灣原住民音樂傳統.md
-sourceCommitSha: '0f8fae0a'
+difficulty: 'intermediate'
+readingTime: 12
+translatedFrom: 'Music/台灣原住民音樂傳統.md'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:c9aa499e9c84c71a'
 sourceBodyHash: 'sha256:b2e261c439c4d6f4'
-translatedAt: '2026-05-25T21:06:51Z'
-difficulty: 'intermediate'
+translatedAt: '2026-12-16T10:09:57.789644+00:00'
 ---
 
 # Indigenous Music Traditions of Taiwan
@@ -282,12 +289,12 @@ The Shung Ye Museum of Formosan Aborigines in Taipei is an important venue for p
 - [Institute of Ethnology, Academia Sinica — Digital Archives](https://c.iis.sinica.edu.tw/)
 - [Taiwan Indigenous Peoples Resource Center](https://tiprc.apc.gov.tw/)
 
-[^1]: Lü Yu-hsiu, _A History of Music in Taiwan_, Wu-Nan Culture, 2003, pp. 42–43. In 1952, Kurosawa Takatomo submitted a recording of the Bunun Pasibutbut to UNESCO, sparking widespread discussion in the international ethnomusicology community. [Books.com.tw](https://www.books.com.tw/products/0010906148)
+[^1]: [Books.com.tw](https://www.books.com.tw/products/0010906148) — Lü Yu-hsiu, _A History of Music in Taiwan_, Wu-Nan Culture, 2003, pp. 42–43. In 1952, Kurosawa Takatomo submitted a recording of the Bunun Pasibutbut to UNESCO, sparking widespread discussion in the international ethnomusicology community
 
-[^2]: Ming Li-guo, _The Beauty of Taiwan's Indigenous Music_, Morning Star Publishing, 2006, pp. 88–91. Pasibutbut is in fact four vocal parts; through natural overtones, it presents the effect of eight parts on a spectrograph. [Author Introduction](https://par.npac-ntch.org/tw/article/author/2656)
+[^2]: [Author Introduction](https://par.npac-ntch.org/tw/article/author/2656) — Ming Li-guo, _The Beauty of Taiwan's Indigenous Music_, Morning Star Publishing, 2006, pp. 88–91. Pasibutbut is in fact four vocal parts; through natural overtones, it presents the effect of eight parts on a spectrograph
 
-[^3]: Ming Li-guo, _The Beauty of Taiwan's Indigenous Music_, p. 120. The Paiwan double-tube nose flute was traditionally restricted to noble-class men, closely tied to the group's hierarchical system. [Author Introduction](https://par.npac-ntch.org/tw/article/author/2656)
+[^3]: [Author Introduction](https://par.npac-ntch.org/tw/article/author/2656) — Ming Li-guo, _The Beauty of Taiwan's Indigenous Music_, p. 120. The Paiwan double-tube nose flute was traditionally restricted to noble-class men, closely tied to the group's hierarchical system
 
-[^4]: Hsü Chang-hui, _First Draft of a History of Music in Taiwan_, Whole Music Publishing, 1991, p. 157. The process by which Thao pestle music developed from agricultural work songs into a performing art is recorded here. [Sanmin Online Bookstore](https://www.sanmin.com.tw/product/index/000268139)
+[^4]: [Sanmin Online Bookstore](https://www.sanmin.com.tw/product/index/000268139) — Hsü Chang-hui, _First Draft of a History of Music in Taiwan_, Whole Music Publishing, 1991, p. 157. The process by which Thao pestle music developed from agricultural work songs into a performing art is recorded here
 
 [^5]: Council of Indigenous Peoples, _White Paper on Indigenous Cultural Revitalization Policy_, 2019. https://www.cip.gov.tw/

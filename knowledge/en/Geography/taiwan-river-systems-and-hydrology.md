@@ -1,6 +1,6 @@
 ---
-title: "Taiwan's River Systems and Hydrological Characteristics: A Hydrological Geography of Short, Rapid Flows and Seasonal Changes"
-description: "Exploring Taiwan's unique river systems, from the Chiuanan Irrigation Canal to the Gao-Ping River, to understand how island topography shapes its hydrological features."
+title: "Taiwan's River Systems and Hydrological Characteristics: The Hydrogeography of Short, Rapid Flows and Seasonal Variations"
+description: 'Taiwan''s rivers are short and fast-flowing, with the Central Mountain Range serving as the watershed dividing flows between the east and west. The Zhuoshui River is the longest in Taiwan at 186.6 km, the Gaoping River has the largest drainage basin, and the Tamsui River has connected the development of the Taipei Basin for nearly 400 years. Most rivers are less than 50 km long yet have a gradient exceeding 1/100; rainfall from May to October accounts for 78% of the annual total, with discharge increasing hundreds of times during typhoons. In winter, rivers in central and southern Taiwan often run dry, necessitating the regulatory systems of reservoirs such as Zengwen, Feicui, and Shimen. The Tamsui River has evolved from its notorious reputation as the "Black Dragon River" to a focus on ecological restoration. Understanding these short, rapid rivers is key to understanding how this island simultaneously faces the dual pressures of water abundance and water scarcity.'
 date: 2026-03-18
 category: 'Geography'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Geography',
     'Rivers',
     'Hydrology',
-    'Chiuanan River',
-    'Gao-Ping River',
+    'Zhuoshui River',
+    'Gaoping River',
     'Tamsui River',
     'Water Resources',
   ]
@@ -22,10 +22,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣河川系統與水文特色.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:f2ac5aec701df4d2'
 sourceBodyHash: 'sha256:4cdc3e89f08b13d3'
-translatedAt: '2026-09-21T00:58:23+08:00'
+translatedAt: '2026-12-16T10:00:48.902515+00:00'
 ---
 
 # Taiwan's River Systems and Hydrological Characteristics: A Hydrological Geography of Short, Rapid Flows and Seasonal Changes

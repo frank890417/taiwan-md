@@ -1,13 +1,13 @@
 ---
-title: 'The Wenhu Line: How a Metro System Turned Failure into Urban Routine'
-description: 'The Wenhu Line’s predecessor, the Muoshan Line, was surrounded by fire incidents, blowouts, beam cracks, and contract disputes, yet these challenges forced the development of Taiwan’s first metro operations and maintenance capabilities.'
+title: 'Wenhu Line: How a Metro Line Turned Failure into an Urban Routine'
+description: "Taiwan's first commercially operated metro line, the Muzha Line, spans 10.9 kilometers with 12 stations. Before its opening on March 28, 1996, it faced several setbacks, including fire tests in 1993, tire blowouts and beam cracks in 1995, and the sudden withdrawal of Matra two months after operation, which took maintenance manuals with them and forced the Taipei Metro to establish its own independent maintenance capabilities. After the Neihu Line joined in 2009, they were combined as the Wenhu Line. The value of this Brown Line lies not in its status as the 'first,' but in proving the reliability of public systems through knowledge that was not hidden after failure."
 date: 2026-08-21
 category: 'Geography'
 tags:
   [
     'Taipei Metro',
     'Wenhu Line',
-    'Muoshan Line',
+    'Muzha Line',
     'Public Works',
     'Urban Transportation',
     'Engineering Management',
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_tra
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-11-28T23:03:24.184106+00:00'
+translatedAt: '2026-12-16T10:04:12.586733+00:00'
 ---
 
 > **30-Second Overview:** The Wenhu Line is today a familiar brown line for Taipei residents, but its predecessor, the Muoshan Line, faced fire alarms, blowouts, beam cracks, and a crisis of trust before its opening. This article begins with the first metro line in 1996, tracing how a foreign system was re-understood and maintained by a Taiwanese team after the original manufacturer withdrew, eventually becoming the infrastructure that carries people through the city every day. The focus is not on the glorious label of “the first metro,” but on how a public system passed on the knowledge left by failures to the next train.

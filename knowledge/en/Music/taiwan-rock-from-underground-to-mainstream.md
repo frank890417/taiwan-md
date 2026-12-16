@@ -1,10 +1,8 @@
 ---
-title: 'A History of Taiwanese Rock: Thirty Years from the Underground to the Mainstream'
-description: 'From underground rock in the 1980s to the rise of bands in the 1990s, how Taiwanese rock moved from the margins into the mainstream and became a major force in Mandopop rock'
+title: 'History of Taiwan Rock Music: Thirty Years from Underground to Mainstream'
+description: 'Starting from the underground, Taiwanese rock has carved its path through independent labels over thirty years: In 1987, Ren Jiangda took over Crystal Records and used the Taipei New Music Festival to provide a stage for underground music; in 1989, Blacklist Studio''s "Crazy Songs" brought Hokkien rock to the main stage, sparking the New Hokkien Song movement; in 1999, Mayday debuted and pushed rock into the mainstream market, while in 2016, No Party For Cao Dong won Golden Melody Awards for Best New Artist and Best Band without ever signing to a major label. Taiwanese rock connects Western forms with local languages and social consciousness; listening to it is listening to the sonic memories of Taiwan''s social transformation.'
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Music'
-subcategory: '獨立與搖滾'
 tags:
   [
     'Rock Music',
@@ -13,15 +11,17 @@ tags:
     'Bands',
     'Taiwanese Music',
   ]
+subcategory: '獨立與搖滾'
+author: 'Taiwan.md'
 readingTime: 12
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
 translatedFrom: 'Music/台灣搖滾樂發展史.md'
-sourceCommitSha: 'da9ebaab'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f7363f72c8db19f7'
 sourceBodyHash: 'sha256:a8ba2c74c0939b6b'
-translatedAt: '2026-05-20T05:08:27+08:00'
+translatedAt: '2026-12-16T10:21:43.643148+00:00'
 ---
 
 # A History of Taiwanese Rock: Thirty Years from the Underground to the Mainstream
