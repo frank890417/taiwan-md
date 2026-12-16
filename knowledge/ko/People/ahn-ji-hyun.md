@@ -1,21 +1,30 @@
 ---
-title: '안지현: 한국 프로 치어에서 가오슝 생활까지'
-description: '한국 프로 치어에서 타이강 윙 스타즈의 주력 외국인 멤버로—국경을 넘는 공연 경험을 가오슝 홈구장에 가져오고, 2026년 타이베이 돔 일정 또한 부상 조정과 사이드 라인 역할을 관찰할 수 있는 공개적 분기점이 되고 있다.'
+title: '안지현'
+description: "한국인 치어리더로, 2023년 타이강 호크스가 CPBL에 진입할 때 Wing Stars에 합류하였다. 오랫동안 응원 최전방을 지키며 프리시즌 활동부터 정규 시즌 및 구단 시스템의 성장과 함께해 왔다. 창단 기자회견에서는 '응원 디렉터' 등의 직함으로 그녀의 리더형 역할을 묘사하기도 했다. 2026년 5월 타이베이 대巨蛋(대구돔) 일정 당시, 오른쪽 어깨 탈구로 인해 기존 방식대로 응원할 수 없게 되자 경기장 주변 및 경기 후 공연으로 방식을 변경하여 무대를 선보였다. 그녀는 한국인 응원단원이 대만에서 보여주는 장기적인 모델, 즉 고정된 구장, 고정된 브랜드, 그리고 고정된 노출 리듬을 보여주었으며, 경기 밀도가 높아짐에 따라 신체적 비용을 감수하고 있음을 나타냈다."
 date: 2026-05-13
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
-  ['팝 문화', '안지현', '한국', '치어리딩', 'TSG 호크스', '윙 스타즈', '가오슝']
+  [
+    '인물',
+    '안지현',
+    '한국',
+    '치어리더',
+    '타이강 호크스',
+    'Wing Stars',
+    '가오슝',
+  ]
+subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-13
-translatedFrom: 'People/安芝儇.md'
+lastHumanReview: false
 readingTime: 9
-sourceCommitSha: '69b3afd91'
+curation: 'incubating'
+translatedFrom: 'People/安芝儇.md'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:b13816d98f58f322'
 sourceBodyHash: 'sha256:56208a71719992d2'
-translatedAt: '2026-05-17T05:33:00Z'
-lastHumanReview: false
+translatedAt: '2026-12-16T11:45:53.522153+00:00'
 ---
 
 > **30초 요약:** 2023년 타이강이 CPBL에 들어왔을 때 안지현은 윙 스타즈 체계에 합류해 오랫동안 앞줄에 서 왔다. 2026년 5월 타이강이 타이베이 돔으로 무대를 옮긴 기간, 언론은 「오른쪽 어깨 탈구」 등 부상 서사로 그녀가 사이드 라인과 경기 후 공연을 어떻게 조정하는지를 보도했다. 인기 외국인 응원단도 신체적 위험과 일정 압박을 마주해야 함을 보여준다.

@@ -1,6 +1,6 @@
 ---
-title: '이주은(李珠珢)'
-description: "'AI 여신' 열풍부터 타이완 내 전력 활동까지, 한국인 치어리더가 CPBL(중화프로야구)에서 보여주는 새로운 정착 모델을 제시하다."
+title: '이주은'
+description: "한국인 치어리더로, 푸방 가디언스 Fubon Angels의 한국인 선수다. 2025년 푸방과 전속 매니지먼트 계약을 체결했으며, 2026년에도 잔류하며 활동 중심을 대만에 두기로 명확히 했다. 시즌 개막 기자회견에서 중국어로 팬들에게 인사를 건넬 때 감격스러운 모습을 보이기도 했다. 그녀는 단순히 대만에 잠시 들르는 행보를 보이는 것이 아니라, 대만을 커리어의 주축으로 삼고 있다. 이러한 움직임은 한국인 치어리더 생태계를 판단하는 산업 지표로 여겨지며, 한국인 치어리더의 경로를 '양국을 오가는 형태'에서 '대만 내 장기 체류'로 진전시켰다. 이는 2020년대 후반 대만 스포츠 대중문화에서 가장 중요한 변화 중 하나가 될 가능성이 높다."
 date: 2026-05-13
 category: 'People'
 tags:
@@ -11,7 +11,7 @@ tags:
     '치어리더',
     '푸방 가디언스',
     'Fubon Angels',
-    '중화프로야구',
+    'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'People/李珠珢.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:451da618ddccb297'
 sourceBodyHash: 'sha256:4b9c8f80e4d299c5'
-translatedAt: '2026-08-04T14:32:57+08:00'
+translatedAt: '2026-12-16T11:54:40.482131+00:00'
 ---
 
 > **30초 요약:** 이주은은 2025년 푸방(Fubon)과 전속 매니지먼트 계약을 체결하였으며, 2026년에는 업무의 중심을 타이완에 더욱 명확히 두기로 하였다. 그녀의 의의는 단순히 높은 트래픽에 있는 것이 아니라, 한국인 외인(치어리더)의 경로를 '양국 간 왕복'에서 '타이완 내 장기 체류'로 진전시켰다는 점에 있다.

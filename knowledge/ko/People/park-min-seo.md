@@ -1,18 +1,18 @@
 ---
 title: '박민서'
-description: "'Mingo'라는 이름으로 타이강 웅영(Wing Stars)에 합류한 그녀는, 남부 연고지의 홈 경기 시스템 내에서 퍼포먼스 디렉터이자 한국인 외원(外援) 역할을 수행하며, CPBL 치어리더단의 '외원 제도화'를 보여주는 또 다른 경로를 제시한다."
+description: '「Mingo」라는 이름으로 타이강 윙 스타즈(Wing Stars)의 외국인 선수 배치에 합류한 한국인 치어리더로, 언론에서는 「박민서」라고도 표기한다. 구단은 창단 기자회견에서 그녀의 합류를 발표했으며, 보도를 통해 팀 구성 및 한국 현지 훈련 등의 지원책을 언급하며 외국인 선수의 영입이 단순히 개인의 노출을 넘어 하나의 완성된 무대와 훈련 프로세스를 갖추고 있음을 보여주었다. 그녀의 발언은 매우 자신감 넘치는 데뷔 선언으로 기록되었다. 그녀가 갖는 의미는 한국인 치어리더를 대만 남부 홈구장의 서사에 편입시킨 것으로, 북부 지역의 인기 모델을 그대로 복제하는 것이 아니라 또 다른 홈구장 환경 속에서 외국인 선수에 대한 관객의 신뢰와 기억을 재구축하는 데 있다.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    '유명인',
+    '인물',
     '박민서',
     'Mingo',
     '한국',
     '치어리더',
-    '타이강 웅영',
+    '타이강 윙 스타즈',
     'Wing Stars',
-    '중화 프로야구',
+    'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴旻曙.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:9b7fc7c2dcfd2ba4'
 sourceBodyHash: 'sha256:88c017dc32e26447'
-translatedAt: '2026-08-04T14:00:18+08:00'
+translatedAt: '2026-12-16T12:05:07.246053+00:00'
 ---
 
 > **30초 요약:** 언론과 구단의 공개 자료에서는 이 한국인 멤버를 주로 'Mingo/박민서'로 소개한다. 그녀는 타이강 웅영의 치어리더단인 Wing Stars가 창단된 이후 진행된 외원 영입 전략의 일환으로 등장하였으며, 안지현 등과 함께 구단의 대외적인 강력한 퍼포먼스 라인업을 구성하고 있다.

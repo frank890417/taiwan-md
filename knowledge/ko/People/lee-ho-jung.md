@@ -1,29 +1,30 @@
 ---
-title: '이호정: 푸방 복귀와 높은 출석·인지도'
-description: '한국 치어를 대만에서 ‘게스트 자리’에서 ‘고정 로스터’로 옮기는 상징.'
+title: '이호정'
+description: "한국인 치어리더로, 2026년 Fubon Angels의 일원으로 푸방 가디언즈에 복귀했다. 한국 응원 문화에서 오랜 활동 경력을 쌓았으며, 대만 입국 후 빠르게 '높은 활용도와 높은 안정성'을 갖춘 역할로 배치되었다. 2026년 초반에는 출근 밀도가 상당히 높아 한국인 멤버 중에서도 상대적으로 활발하게 활동하고 있으며, 시즌 개막 기자회견에서는 신장 홈구장으로의 복귀를 '집으로 돌아온 것 같다'고 표현했다. 강점은 리듬 조절 능력과 카메라 반응력이다. 그녀의 대표적인 특징은 '복귀 후에도 여전한 영향력'에 있다. 단순히 신선함에 의존하는 것이 아니라, 반복 가능한 프로페셔널한 활동 밀도를 통해 한국인 치어리더가 단기 홍보를 넘어 시즌 전체를 아우르는 콘텐츠 구성 요소로 자리 잡을 수 있음을 보여준다."
 date: 2026-05-13
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '팝 문화',
+    '인물',
     '이호정',
     '한국',
-    '치어리딩',
-    '푸방 가디언스',
-    '푸방 엔젤스',
+    '치어리더',
+    '푸방 가디언즈',
+    'Fubon Angels',
     'CPBL',
   ]
+subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-13
-translatedFrom: 'People/李晧禎.md'
+lastHumanReview: false
 readingTime: 8
-sourceCommitSha: '69b3afd91'
+curation: 'incubating'
+translatedFrom: 'People/李晧禎.md'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:fe236b66343104a0'
 sourceBodyHash: 'sha256:fa5aded8dae3b311'
-translatedAt: '2026-05-17T06:30:00Z'
-lastHumanReview: false
+translatedAt: '2026-12-16T12:01:08.658777+00:00'
 ---
 
 > **30초 요약:** 이호정의 2026년 푸방 복귀는 로스터 깊이만이 아니다——익숙한 리듬을 되돌린다. 그녀의 표식은 높은 출석률과 안정성으로, 한국 서포트를 짧은 프로모 창에서 여러 시즌 콘텐츠 기획으로 옮긴다.
