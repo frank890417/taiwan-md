@@ -1,31 +1,33 @@
 ---
-title: 'イン・ハイクァン（殷海光）：温州街十八巷で台湾に自由主義の種を蒔いた哲学者'
-description: '1949年に南京から台北に飛んできた湖北出身の青年・殷福生は、筆名「殷海光（イン・ハイクァン）」として《自由中国》の主筆、台湾大学哲学科教授になった。論理実証論で学生に「思想の免疫」を与え、社説で蔣介石の第三期連続就任を問い質し、温州街に軟禁され、1969年に49歳で胃がんにより死去。台湾の自由主義の最も完全な精神的原型を残した。'
+title: '殷海光：温州街18巷に自由主義を植え付けた哲学者'
+description: '自由主義哲学者、『自由中国』主筆、台湾大学哲学系教授。1949年に『中央日報』と共に台湾へ渡り、反共雑誌を自由主義の教科書へと変えた。1960年に「大江東流は阻めず」を執筆した後、3日後に雷震が逮捕された。彼は投獄こそ免れたものの、温州街18巷で監視下に置かれ、公的な発言空間を組織的に奪われた。居間での対話は林毓生、張灝、李敖といった人物を生み出した。『中国文化の展望』は1966年に禁書となり、1969年に胃癌のため49歳で逝去した。温州街の居間は閉ざされたわけではなく、形を変えて、次に代償を払う覚悟のある者が再び開くのを待っている。'
 date: 2026-05-02
+category: 'People'
 tags:
   [
     '殷海光',
     '自由中国',
     '雷震事件',
-    '台湾大学哲学科',
+    '台湾大学哲学系',
     '自由主義',
     '白色テロ',
     '温州街',
-    '中国文化的展望',
+    '中国文化の展望',
   ]
-category: People
+subcategory: '科學與學術'
 author: 'Taiwan.md Contributors'
 featured: false
-readingTime: 14
 lastVerified: 2026-05-02
 lastHumanReview: false
+researchReport: 'reports/research/2026-05/殷海光.md'
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/殷海光.md'
-sourceCommitSha: 'be13f045'
-sourceBodyHash: 'sha256:51ae38d79a7cc954'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:0d8d9acd7b29d4d0'
-translatedAt: '2026-06-12T16:38:55Z'
+sourceBodyHash: 'sha256:51ae38d79a7cc954'
+translatedAt: '2026-12-16T10:43:43.715056+00:00'
 ---
 
 > **30秒概覧：**

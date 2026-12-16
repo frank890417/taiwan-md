@@ -1,29 +1,30 @@
 ---
-title: '李雅英'
-description: '韓援「長留型」の代表的存在の一人。富邦体制の中で高い注目度を高い安定性に変え、球場と商業コンテンツの両方の核となった。'
+title: 'イ・アヨン'
+description: '韓国人チアリーダー。韓国のプロリーグでの経験を携えてFubon Angelsに加入しました。シーズンをまたいでの残留と高い出場率を実現しており、台湾において「一過性のブーム」ではなく「常にそこにいる」存在となった韓国人チアリーダーの成功例です。2026年シーズン、富邦は「韓国人チアリーダー5本柱」を開幕のテーマとして掲げ、3月の開幕記者会見では複数の韓国籍メンバーと共に登場しました。彼女は中国語での自己紹介を行い、「国際組」としての役割分担についても言及しています。パフォーマンスのテンポが良く、カメラへの反応も素早いため、ファンとは長期的な伴走関係を築いています。彼女の価値は一時的な爆発力ではなく、継続的な安定性にあります。韓国人チアリーダーは「見られる存在」から「制度化された存在」へと進化しています。'
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
     '流行人物',
-    '李雅英',
-    '韓國',
-    '啦啦隊',
+    'イ・アヨン',
+    '韓国',
+    'チアリーダー',
     '富邦悍將',
     'Fubon Angels',
-    '中華職棒',
+    '中華プロ野球',
   ]
-readingTime: 9
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
+readingTime: 9
+curation: 'incubating'
 translatedFrom: 'People/李雅英.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:1893791073a1e549'
 sourceBodyHash: 'sha256:c10dde5e8f5a2f8e'
-translatedAt: '2026-05-17T06:35:00Z'
-featured: false
+translatedAt: '2026-12-16T11:06:57.522735+00:00'
 ---
 
 > **30 秒でわかる概要：** 李雅英が台湾で注目されたのは「一気にブレイクした」ケースではなく、「ずっとそこにいた」ケースです。富邦でシーズンを跨いで在籍し続け、高い出演率と高い認知度を維持したことで、韓援（韓国出身の応援団員）は一時的な話題の人物から、球場コンテンツの確かな柱へと変わりました。

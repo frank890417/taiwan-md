@@ -1,29 +1,30 @@
 ---
-title: '李多慧'
-description: '韓国プロ野球のチアリーディングから台湾プロ野球の第一線応援代表へ。「客場的人気」を「在地長期発展」へと変えた、韓流の新たなモデル。'
+title: 'イ・ダヘ'
+description: '韓国プロ野球のチアリーダー出身で高い人気を誇る韓国人選手です。台湾へ来る前にも豊富な応援経験があり、2023年に楽天ガールズに加入しました。これにより、台湾プロ野球において初めて韓国人チアリーダーが国民的な話題の中心となりました。2024年には味全ドラゴンズのDragon Beautiesへ移籍し、2026年には引き続き「小龍女」のキャプテンを務める予定です。また、球団と韓国プロ野球LGツインズとの応援交流テーマデーのために、チャイナドレス風の新制服をデザインしました。彼女は大衆のチアパフォーマンスに対する完成度の基準を引き上げ、より多くの球団が海外の応援人材の導入に意欲的になるきっかけを作りました。韓流はコンサート会場からプロ野球の日常へと広がり、韓国人チアリーダーは単なる「一時的な訪問者」から「定着する存在」へと変化しました。'
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
     '流行人物',
-    '李多慧',
+    'イ・ダヘ',
     '韓国',
-    'チアリーディング',
-    '台湾プロ野球',
-    '味全龍',
+    'チアリーダー',
+    '中華プロ野球',
+    '味全ドラゴンズ',
     'Dragon Beauties',
   ]
-readingTime: 10
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
+readingTime: 10
+curation: 'incubating'
 translatedFrom: 'People/李多慧.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:5948ff9d2aa67b97'
 sourceBodyHash: 'sha256:b16f2be3d2468ceb'
-translatedAt: '2026-05-17T05:33:00Z'
-featured: false
+translatedAt: '2026-12-16T10:58:47.286447+00:00'
 ---
 
 > **30秒概要：** 2023年、彼女は台湾の球場で初めて正式にデビューしました。2024年、味全龍に移籍しました。2026年、小龍女のキャプテンを続投することが発表されました。李多慧は単なる高人気の韓国出身チアリーダーではなく、時代の象徴でもあります。台湾における韓国出身チアリーダーが「一時的な登場」から「長期的な定着」へと変化していく流れを体現しているのです。

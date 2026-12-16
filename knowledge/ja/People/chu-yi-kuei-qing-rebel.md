@@ -1,25 +1,25 @@
 ---
-title: '鴨母王朱一貴：台湾で初めて王を称した蜂起の指導者'
-description: '1721年（康熙60年）の朱一貴事件の顛末を探る。一介の鴨飼いから自ら王を称するまでの伝説的な軌跡、そしてこの事件が清代の台湾統治政策に与えた深遠な影響。'
+title: '鴨母王・朱一貴：台湾で初めて王を称した義挙の指導者'
+description: '養鴨業出身の義挙指導者であり、福建漳州の出身です。高雄の内門で鴨を育てて生活しており、鴨の群れを指揮できるという伝説から「鴨母王」と尊称されました。1721年、知府の王珍による過酷な徴税に対し、杜君英と共に「大明重興」の旗印を掲げて蜂起しました。わずか13日間で台湾府城を陥落させ、「中興王」として推戴され、元号を「永和」と定めました。しかし、閩南・広東勢力の内部抗争により戦力が弱まり、政権はわずか2ヶ月間しか維持できませんでした。清朝が藍廷珍や施世驃を派遣して鎮圧を図った結果、敗北して捕らえられ、北京へ送られて凌遅刑に処されました。享年32歳です。この戦いは、清朝による台湾統治後で最大の統治危機となり、都市防衛体制の構築を促すとともに、後の閩南・広東勢力による分類械闘（集団抗争）の伏線となりました。'
 date: 2026-03-24
 category: 'People'
-tags: ['台湾歴史', '清領時代', '民変', '朱一貴', '鴨母王']
+tags: ['台湾の歴史', '清朝統治時代', '民変', '朱一貴', '鴨母王']
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
 readingTime: 6
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-curation: 'incubating'
 image: '/article-images/people/yamuliao-xingan-temple-neimen-2022.webp'
 imageCredit: 'Pbdragonwang / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%B4%A8%E6%AF%8D%E5%AF%AE%E8%88%88%E5%AE%89%E5%AE%AE_(cropped).jpg'
+curation: 'incubating'
 translatedFrom: 'People/朱一貴.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:59a6177c37cf5305'
 sourceBodyHash: 'sha256:731cd7121531d2ac'
-translatedAt: '2026-08-04T17:42:34+08:00'
+translatedAt: '2026-12-16T11:12:52.896403+00:00'
 ---
 
 # 鴨母王朱一貴：台湾で初めて王を称した蜂起の指導者
