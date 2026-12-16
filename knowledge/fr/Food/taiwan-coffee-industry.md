@@ -1,17 +1,17 @@
 ---
-title: "L'industrie du café à Taïwan"
-description: "De 100 plants de la maison Deji en 1884 à la première Cup of Excellence en 2024 : comment une île a bâti un royaume du café avec 43 000 tonnes d'importations annuelles en 140 ans."
+title: 'Industrie du café à Taiwan'
+description: "Pays consommateur majeur ne produisant presque pas de café, Taiwan récolte environ 800 tonnes de grains locaux par an, mais en importe 43 000 tonnes, soit seulement 1,8 % de sa consommation. Depuis l'introduction de 100 plants par la firme allemande Tē-kí en 1884, jusqu'à une surface cultivée de près de 1 000 hectares en 1942, en passant par l'organisation de la Cup of Excellence en 2024 — 17e pays hôte mondial —, l'île a parcouru 140 ans d'évolution gustative. En 2016, Wu Tse-lin devient le premier Taïwanais champion du World Barista Championship ; en 2019, le nombre de succursales de Louisa dépasse celui de Starbucks ; quant au City Cafe de 7-Eleven, il écoulait déjà 280 millions de tasses par an dès 2015, pour un total national de 2,85 milliards de tasses annuelles. La consommation est productrice, le goût est compétitif."
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'café',
-    'café de Gukeng',
-    "café d'Alishan",
+    'Café',
+    'Café de Gukeng',
+    "Café d'Alishan",
     'Simple Kaffa',
-    'troisième vague du café',
+    'Troisième vague du café',
     'Cup of Excellence',
-    'café de supérette',
+    'Café de supérette',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Food/台灣咖啡產業.md'
-sourceCommitSha: '2ce8b5e2a9'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:62e19be116816b0d'
 sourceBodyHash: 'sha256:4c6edcaca7eb6ea9'
-translatedAt: '2026-12-15T08:55:27+08:00'
+translatedAt: '2026-12-16T16:00:06.970465+00:00'
 ---
 
 # L'industrie du café à Taïwan
