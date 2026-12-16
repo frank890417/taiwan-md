@@ -1,15 +1,15 @@
 ---
-title: 'El Partido de la Diversión Imposible: Pastel de cilantro, lista de yuzu y un experimento político sin completar'
-description: 'En noviembre de 2019, Chiu Wei-jie, Chang Chih-chi y Chen Tzu-chien llevaron un pastel de cilantro a la asamblea fundacional y colocaron al perro Shiba Inu Yuzu en la lista de circunscripción nacional. Decían que querían bajar la barrera política mediante la diversión, pero un año después de su registro provisional no completaron el registro legal, deteniendo este experimento de educación ciudadana de creadores de contenido antes del umbral jurídico.'
+title: 'Partido de la Imposibilidad Alegre: Pastel de cilantro, la lista de Yuzu y un experimento político con registro legal incompleto'
+description: 'Un experimento de formación de partidos por parte de creadores de contenido. El 14 de noviembre de 2019, Chiu Wei-chieh, Chang Chih-chi y Chen Tzu-chien celebraron la asamblea fundacional con pasteles de cilantro y una elección de presidente del partido; el 21 del mismo mes, colocaron al Shiba Inu Yuzu como el primer nombre en la lista de 13 escaños de representación proporcional. Chiu Wei-chieh afirmó que se trataba de una «gran clase de educación ciudadana» sin intención de participar en las elecciones de 2020; el 19 de febrero de 2021, el Ministerio del Interior anuló el registro debido a que no se completó el registro legal dentro del año tras la notificación previa. Las bromas redujeron las barreras políticas, pero no pueden sustituir las responsabilidades de organización, finanzas y representatividad, dejando abierta la pregunta de cómo lograr que la gente quiera participar y, al mismo tiempo, sea responsable de dicha participación.'
 date: 2026-08-16
 category: 'Politics'
 tags:
   [
-    'Partido de la Diversión Imposible',
-    'partidos políticos',
+    'Partido de la Imposibilidad Alegre',
+    'partido político',
     'creadores de contenido',
     'educación ciudadana',
-    'Chiu Wei-jie',
+    'Chiu Wei-chieh',
     'Chang Chih-chi',
     'Chen Tzu-chien',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Politics/歡樂無法黨.md'
-sourceCommitSha: '418bd3410'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:787b4dca478a7872'
 sourceBodyHash: 'sha256:871a0c07dcb1e28f'
-translatedAt: '2026-09-11T12:05:20+08:00'
+translatedAt: '2026-12-16T18:08:49.227883+00:00'
 ---
 
 El 14 de noviembre de 2019, el legislador de Taipéi Chiu Wei-jie, el youtuber Chang Chih-chi y el presentador de "Eyes Central Television" Chen Tzu-chien celebraron en Taiwán una asamblea fundacional que poco se parecía a una asamblea fundacional de un partido político. Había plataforma política, elección de presidente del partido y un pastel de cilantro. Finalmente, como Chen Tzu-chien era el que más "comía tornillos" (hacía errores), el que más detestaba el cilantro tuvo que comérselo. [^1]

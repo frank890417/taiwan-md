@@ -1,9 +1,9 @@
 ---
-title: 'Suaixia fría'
-description: 'El agua a unos 22 °C todo el año no gana por su baja temperatura, sino por las burbujas de dióxido de carbono, los baños centenarios y el agua mineral con perlas, que transforman la memoria cotidiana de un pueblo portuario.'
+title: 'Manantiales Fríos de Suao'
+description: 'Situados junto a la estación de tren de Suao en Yilan, estos manantiales mantienen una temperatura constante de unos 22 °C durante todo el año. Lo más singular no es su baja temperatura, sino la gran cantidad de dióxido de carbono que hace burbujear el fondo, ofreciendo una experiencia similar a un baño de refresco sin azúcar. Durante la época del dominio japonés, ya eran parte de la vida cotidiana para lavar ropa y bañarse; incluso existió la refrescante bebida Namune con tapón de canica, y el dulce yogan de Suao se elaboraba utilizando esta agua fría. Entre las décadas de 1980 y 1990, el lugar fue reestructurado como un parque de manantiales fríos para fomentar el turismo. Existen dos versiones sobre su descubrimiento: los registros oficiales de 1928 y la memoria local de Takenaka Shinkei de 1895. El agua de este pueblo portuario fue primero una necesidad cotidiana antes que un destino turístico.'
 date: 2026-08-25
 category: 'Geography'
-tags: ['Suaixia', 'Aguas termales frías', 'Geología', 'Yilan', 'Memoria local']
+tags: ['Suao', 'Manantial frío', 'Geología', 'Yilan', 'Memoria local']
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/蘇澳冷泉.md'
-sourceCommitSha: '78d491c5d'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:eca62ab119321799'
 sourceBodyHash: 'sha256:6e4c77ec70105e99'
-translatedAt: '2026-09-11T02:28:45+08:00'
+translatedAt: '2026-12-16T18:52:23.854863+00:00'
 ---
 
 > **Resumen en 30 segundos:** Las aguas termales frías de Suaixia se encuentran en el pueblo de Suaixia, condado de Yilan. La temperatura del agua se mantiene alrededor de 22 °C durante todo el año, y el agua contiene una gran cantidad de dióxido de carbono, lo que forma burbujas finas en el fondo de la piscina. Es tanto un fenómeno geológico como una instalación de vida en el pueblo portuario: en el pasado, la gente lavaba ropa, se bañaba y preparaba bebidas gaseosas junto a las aguas; hoy, el Parque de Aguas Termales Frías y las Aguas Termales Frías de Lishi continúan esta memoria local. [↩︎](#referencias)

@@ -1,6 +1,6 @@
 ---
-title: 'Taiwán: economía circular y reutilización de recursos'
-description: 'Del económico lineal a la economía circular: explorando la reciclaje de recursos, gestión de residuos y modelos de desarrollo sostenible en Taiwán'
+title: 'Economía circular y reutilización de recursos en Taiwán'
+description: 'Un sistema circular impulsado por la escasez de territorio y la alta densidad de población. Desde la década de 1990, mediante la responsabilidad extendida del productor y un sistema de reciclaje integral, la tasa de reciclaje de residuos generales pasó de un solo dígito a un 58.55% en 2024. Las 28 instalaciones de incineración en todo el país procesan anualmente 6.81 millones de toneladas de basura y generan aproximadamente 3,400 millones de kWh de electricidad. En 2023, la Administración de Protección Ambiental fue elevada al rango de Ministerio de Medio Ambiente y se creó la Agencia de Economía Circular; el valor de producción anual de la industria de la economía circular es de aproximadamente NT$168,800 millones, con más de 100,000 personas empleadas. La lección principal de estos treinta años es que los incentivos institucionales son más efectivos que las campañas de concienciación; el siguiente paso es transformar este acumulado en una "industria de billones de dólares" exportable.'
 date: 2026-03-18
 category: 'Economy'
 tags:
@@ -9,7 +9,7 @@ tags:
     'reciclaje de recursos',
     'gestión de residuos',
     'desarrollo sostenible',
-    'políticas medioambientales',
+    'políticas ambientales',
     'reutilización de recursos',
   ]
 subcategory: '能源與永續'
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣循環經濟與資源再利用.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:b945d3a9f265b5de'
 sourceBodyHash: 'sha256:9cb708cf066e8c05'
-translatedAt: '2026-09-23T22:11:50+08:00'
+translatedAt: '2026-12-16T19:33:20.359398+00:00'
 ---
 
 # Taiwán: economía circular y reutilización de recursos

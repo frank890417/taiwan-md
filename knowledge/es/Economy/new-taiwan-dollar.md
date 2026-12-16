@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:82ff83a5974bef45'
-sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-28T23:12:03.070813+00:00'
+sourceCommitSha: '089ca3afe4'
+sourceContentHash: 'sha256:193071cbcf60cee1'
+sourceBodyHash: 'sha256:c1245d3578f85670'
+translatedAt: '2026-12-16T19:14:04.959461+00:00'
 ---
 
 **Resumen en 30 segundos:** El 15 de junio de 1949, Taiwán cambió 40 000 dólares taiwaneses antiguos por 1 nuevo dólar taiwanés, intentando poner freno a una hiperinflación ya descontrolada. Curiosamente, esta moneda que de hecho se usaba a diario no se convirtió oficialmente en la moneda de la República de China (Taiwán) hasta el año 2000. La historia del nuevo dólar taiwanés no trata, pues, solo de cambiar billetes, sino también de cómo la confianza, el nombre legal y la vida cotidiana se fueron alcanzando mutuamente.
@@ -88,19 +88,19 @@ No son curiosidades que solo noten los coleccionistas, sino una respuesta del si
 
 Por lo general, se imagina a la moneda como un objeto de uso nacional, pero los billetes de circulación limitada de Kinmen imprimieron en papel otra cosa: el ámbito de uso no se forma naturalmente, es decidido conjuntamente por el sistema, la guerra y el mercado. El nombre geográfico en el billete se convirtió así en una nota geográfica de la era de la Guerra Fría.
 
-## Los billetes comenzaron a dibujar una isla
+## Los billetes comienzan a retratar una isla
 
-Las imágenes de los primeros billetes del nuevo dólar taiwanés estaban principalmente conectadas con figuras políticas e instituciones gubernamentales. En la década de 1960, aparecieron gradualmente billetes horizontales; paisajes como el Gran Puente de Xiluo, la Carretera de Su-Hua y el Faro de Eluanbi también se incluyeron en los billetes en circulación. En ese entonces, un billete de 10 dólares no solo representaba poder adquisitivo, sino que también traía la ingeniería pública y la construcción de transporte a los bolsillos de cada persona. [^2]
+En los inicios, las imágenes de los billetes del Nuevo Dólar Taiwanés estaban muy vinculadas a figuras políticas y organismos gubernamentales. En la década de 1960, empezaron a aparecer gradualmente los billetes en formato horizontal, incorporando paisajes como el puente de Xiluo, la carretera Suhua y el faro de Eluanbi en los billetes de circulación. En aquel entonces, un billete de NT$10 no solo representaba poder adquisitivo, sino que también introducía las obras públicas y la infraestructura de transporte en la cartera de cada persona. [^2]
 
-En 1980, el Banco Central emitió por primera vez billetes de gran denominación de 500 y 1.000 dólares. En 1988, el billete de 100 dólares se volvió rojo y se añadió texto en braille, facilitando a los personas con discapacidad visual identificar la denominación. El color rojo se conectó posteriormente con la costumbre popular de organizar billetes de 100 dólares en la forma del carácter "Xi" (doble felicidad) en bodas. [^2]
+En 1980, el Banco Central emitió por primera vez los billetes de NT$500 y NT$1.000. En 1988, el billete de NT$100 cambió a color rojo y se le añadió braille para facilitar la identificación del valor por parte de las personas con discapacidad visual. Posteriormente, el color rojo se asoció con la costumbre popular de disponer los billetes de cien dólares en forma del carácter 「囍」 (doble felicidad) en las bodas. [^2]
 
-La nueva serie de 2000 cambió la dirección de las imágenes. Según los datos del Banco Central, las denominaciones de los billetes actuales incluyen 100, 200, 500, 1.000 y 2.000 dólares, utilizando nuevas tecnologías antifalsificación. En el billete de 1.000 dólares aparece el Monte Yushan, en el de 2.000 dólares el Monte Nanhu, y en el de 500 dólares el Monte Dabajian y el Pavo Real Imperial (Lophura nycthemera), haciendo que los paisajes naturales y las especies formen parte de la vida diaria del estado. [^4] [^7]
+La nueva serie de 2000 cambió la orientación de las imágenes. Según los datos del Banco Central, las denominaciones actuales incluyen NT$100, NT$200, NT$500, NT$1.000 y NT$2.000, utilizando nuevas tecnologías de seguridad. [^4] Si giras los tres últimos billetes para ver su reverso, en el de NT$500 aparece el monte Dabajian con un ciervo sika; en el de NT$1.000, el monte Yushan con un faisán de Formosa; y en el de NT$2.000, la gran montaña Nanhu con un salmón de Formosa (_Onychostoma brandtii_). [^7] [^10]
 
-La explicación de las imágenes de los billetes por parte del Museo de Billetes y Monedas del Banco Central aclara este cambio: los billetes pueden ser como un estado en miniatura, presentando cómo un lugar desea ser recordado a través de edificios históricos, flora y fauna nativas, y montañas. [^7]
+La explicación del Museo de la Moneda del Banco Central sobre las imágenes de los billetes también describe claramente este cambio: un billete puede ser como una versión en miniatura de un país, presentando la imagen que un lugar desea que se recuerde a través de sus edificios históricos, su flora y fauna autóctonas y sus montañas. [^7]
 
-Esto no significa que los billetes se hayan desvinculado de la política. El Palacio Presidencial en el billete de 200 dólares sigue siendo un edificio político; el Monte Yushan en el billete de 1.000 dólares tampoco es una simple fotografía de paisaje. Qué se incluye en la billetera y qué queda fuera del billete es, por naturaleza, una elección cultural. Pero después de 2000, esta selección ya no giraba solo en torno a figuras políticas, sino que comenzó a colocar la ecología, la tierra y los paisajes locales en el mismo billete. [^2] [^7]
+Esto no significa que los billetes hayan abandonado la política. La Presidencia en el billete de NT$200 sigue siendo un edificio político, y el monte Yushan en el billete de NT$1.000 no es una simple fotografía de paisaje. Decidir qué entra en la cartera y qué se queda fuera del billete es, en esencia, una elección cultural. Sin embargo, después del año 2000, esta elección dejó de girar exclusivamente en torno a figuras políticas para empezar a integrar la ecología, la tierra y el paisaje local en un mismo billete. [^2] [^7]
 
-📝 Nota del curador: El reverso de un billete no es solo espacio. Te dirá en secreto qué montañas, qué edificios y qué personas quiere poner una era en las manos de cada uno.
+📝 Nota del curador: El reverso de un billete no es solo espacio. Te cuenta discretamente qué montañas, qué edificios y qué personas desea una era poner en las manos de todo el mundo.
 
 ## La confianza no es una denominación fija
 
@@ -132,20 +132,22 @@ El nuevo dólar taiwanés no obtuvo su nombre legal hasta 2000, pero ya en 1949 
 
 ## Referencias
 
-[^1]: [Archivo Nacional de Desarrollo: Cuarenta mil por uno: Emisión y circulación del Nuevo Dólar Taiwanés](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Basado en archivos del Yuan Ejecutivo, Banco de Taiwán y Banco Central, explica la reforma monetaria de 1949, el cambio de cuarenta mil por uno, el límite de emisión, la hiperinflación y los billetes de circulación restringida en Kinmen y Matsu.
+[^1]: [Administración de Archivos del Consejo de Desarrollo Nacional: Cuarenta mil por uno: la emisión y circulación del Nuevo Dólar de Taiwán](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Utiliza archivos del Yuan Ejecutivo, el Bank of Taiwan y el Banco Central para explicar la reforma monetaria de 1949, el cambio de cuarenta mil por uno, los límites de emisión, la hiperinflación y los billetes de circulación limitada en Kinmen y Matsu.
 
-[^2]: [Archivo Nacional de Desarrollo: De vertical a horizontal: Emisión y evolución de los billetes del Nuevo Dólar Taiwanés](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Rastrea mediante archivos nacionales los billetes horizontales, la reanudación del Banco Central, la emisión por zonas en islas periféricas, el diseño del billete de cien yuanes y los cambios institucionales de la emisión directa en 2000.
+[^2]: [Administración de Archivos del Consejo de Desarrollo Nacional: De vertical a horizontal: la emisión y evolución de los billetes del Nuevo Dólar de Taiwán](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Utiliza archivos nacionales para rastrear el cambio a billetes en formato horizontal, la reanudación de operaciones del Banco Central, la emisión regional en las islas periféricas, el diseño del billete de cien dólares y los cambios en el sistema de emisión directa en el año 2000.
 
-[^3]: [Museo del Ministerio de Finanzas: Banco de Taiwán emite billete de muestra del Nuevo Dólar Taiwanés](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Los materiales históricos en inglés del Ministerio de Finanzas organizan la historia de emisión del dólar taiwanés y el nuevo dólar taiwanés, el sistema de reservas, los cambios de denominaciones, la toma de control por el Banco Central y la tecnología de impresión antifalsificación.
+[^3]: [Museo del Ministerio de Finanzas: El Bank of Taiwan emite un billete ejemplar del Nuevo Dólar de Taiwán](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Material histórico en inglés del Ministerio de Finanzas que recopila la evolución de la emisión del dólar antiguo y el Nuevo Dólar de Taiwán, el sistema de reservas, los cambios en las denominaciones, la toma de control por parte del Banco Central y las tecnologías de impresión contra falsificaciones.
 
-[^4]: [Banco Central: Billetes y monedas del Nuevo Dólar Taiwanés](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — El Banco Central explica la nueva serie de billetes y monedas de 2000, la composición de denominaciones, los tipos de monedas y la proporción de cada denominación en el valor total en circulación en 2014.
+[^4]: [Banco Central: Billetes y monedas del Nuevo Dólar de Taiwán](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — El Banco Central explica la nueva serie de billetes y monedas de 2000, la composición de las denominaciones, los tipos de monedas y la proporción de cada denominación en el valor total en circulación en 2014.
 
-[^5]: [Taipei Times: Taiwán en el tiempo: Cómo el Nuevo Dólar Taiwanés se convirtió en la moneda nacional](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Un reportaje histórico en inglés repasa la controversia sobre el nombre del Nuevo Dólar Taiwanés al pasar de moneda local a moneda de curso legal, la reanudación del Banco Central y su definición legal en 2000.
+[^5]: [Taipei Times: Taiwan in Time: Cómo el Nuevo Dólar de Taiwán se convirtió en la moneda nacional](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Un reportaje histórico en inglés que analiza las controversias sobre el nombre del Nuevo Dólar de Taiwán desde su etapa como moneda local hasta convertirse en moneda legal, la reanudación de operaciones del Banco Central y su estatus legal en el año 2000.
 
-[^6]: [G. E. Makinen: La hiperinflación taiwanesa y la estabilización de 1945-1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Página de detalles de un artículo de revista económica indexado en RePEc, que registra la bibliografía y el contexto académico de la investigación sobre la inflación y estabilización en Taiwán de 1945 a 1952.
+[^6]: [G. E. Makinen: La hiperinflación y estabilización de Taiwán de 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Página de detalles de un artículo de revista económica incluido en RePEc, que registra la bibliografía y el contexto académico de los estudios sobre la inflación y la estabilización en Taiwán entre 1945 y 1952.
 
-[^7]: [Museo de la Moneda del Banco Central: El billete y su diseño cuentan una historia](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — El Museo de la Moneda del Banco Central explica las montañas, edificios, especies nativas e imágenes antifalsificación en los billetes actuales, y proporciona el trasfondo concreto de los diseños de cada denominación.
+[^7]: [Museo de la Moneda del Banco Central: El billete y su diseño cuentan una historia](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — El Museo de la Moneda del Banco Central explica las montañas, edificios, especies nativas e imágenes de seguridad en los billetes actuales, proporcionando el contexto específico de los diseños de cada denominación.
 
-[^8]: [Instituto de Historia de Taiwán de la Academia Sinica: La hiperinflación de precios en la posguerra de Taiwán (1945-1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Página bibliográfica académica del Instituto de Historia de Taiwán de la Academia Sinica, que proporciona el título formal, la publicación y el rango temporal de la investigación de Wu Tsung-min sobre la hiperinflación de precios en la posguerra.
+[^8]: [Instituto de Historia de Taiwán de la Academia Sinica: La hiperinflación de precios de posguerra en Taiwán (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Página bibliográfica académica del Instituto de Historia de Taiwán de la Academia Sinica, que proporciona el título oficial, la publicación y el período de tiempo de la investigación de Wu Tsung-min sobre la hiperinflación de precios de posguerra.
 
-[^9]: [Banco de Taiwán: Historia del banco](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — La página de historia en inglés del Banco de Taiwán explica su contexto institucional en el sistema financiero durante la época colonial japonesa y la posguerra, el tesoro nacional y el negocio de emisión monetaria.
+[^9]: [Bank of Taiwan: Historia del banco](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — La página de historia en inglés del Bank of Taiwan explica su trasfondo institucional en los sistemas financieros durante el período de dominio japonés y la posguerra, así como sus funciones de tesorería y emisión monetaria.
+
+[^10]: [Banco Central: 〈Billetes del Nuevo Dólar de Taiwán〉](https://www.cbc.gov.tw/public/data/issue/MONEY/a1/t02.html) — Enumera individualmente los diseños de anverso y reverso de cada denominación, permitiendo comparar las montañas y animales en el reverso de los billetes de NT$500, NT$1,000 y NT$2,000.
