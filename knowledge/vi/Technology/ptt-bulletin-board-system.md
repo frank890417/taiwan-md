@@ -1,16 +1,16 @@
 ---
-title: 'PTT PiTiTi: Quảng trường công cộng ngoan cố nhất Đài Loan'
-description: 'Một hệ thống BBS được thiết lập tại ký túc xá vào năm 1995, sau ba mươi năm vẫn vận hành bằng giao diện văn bản thuần túy nhưng đã định hình sâu sắc ngôn ngữ mạng, thảo luận chính trị và ký ức tập thể của Đài Loan.'
+title: 'PTT Batititi: Quảng trường công cộng kiên định nhất Đài Loan'
+description: 'Khởi nguồn từ một quảng trường công cộng mọc lên từ ký túc xá, vào năm 1995, Đỗ Dịch Cẩn (Du Yijin) đã dùng một chiếc máy tính 486 tại ký túc xá nam số 8 để thiết lập nên PTT. Với ba mươi năm duy trì tinh thần tự quản của sinh viên, phi lợi nhuận và không quảng cáo, nền tảng này đã tích lũy được hơn 1,5 triệu tài khoản đăng ký cùng 20.000 bảng tin. PTT đã thúc đẩy chế độ định danh sớm hơn cả cơ chế bỏ phiếu của Reddit, và vào năm 2014, nơi đây đã trở thành trung tâm thông tin và huy động lực lượng cho phong trào Thái Dương Hoa. Các thuật ngữ như "hương dân" (người dùng mạng) hay "dẫn phong hướng" (dắt mũi dư luận) đã thấm sâu vào ngôn ngữ đời thường tại Đài Loan, và các phóng viên cũng coi đây là nguồn đề tài quan trọng. Năm 2018, do liên quan đến tin giả từ các tài khoản ảo, PTT đã tạm dừng xét duyệt tài khoản mới, điều này tương đương với việc đóng lại cánh cửa đối với thế hệ trẻ. Sau sự trỗi dậy của Threads, phản xạ đầu tiên khi muốn "xem xu hướng dư luận" đã có sự thay đổi.'
 date: 2026-03-21
 category: 'Technology'
 tags:
   [
     'PTT',
     'BBS',
-    'văn hóa mạng',
-    'hương dân',
-    'dân chủ kỹ thuật số',
-    'mạng xã hội',
+    'Văn hóa mạng',
+    'Hương dân',
+    'Dân chủ kỹ thuật số',
+    'Mạng xã hội',
   ]
 subcategory: '社群與數位文化'
 author: 'p3nchan'
@@ -20,10 +20,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Technology/PTT批踢踢.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:60611b82daa63ad0'
 sourceBodyHash: 'sha256:e00cdf61ff38750d'
-translatedAt: '2026-11-24T11:37:49+08:00'
+translatedAt: '2026-12-16T09:53:31.696772+00:00'
 ---
 
 # PTT PiTiTi: Quảng trường công cộng ngoan cố nhất Đài Loan

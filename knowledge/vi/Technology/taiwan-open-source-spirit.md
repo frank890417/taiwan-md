@@ -1,16 +1,16 @@
 ---
-title: 'Tinh thần mã nguồn mở của Đài Loan – Những kỹ sư "sạc điện bằng tình yêu"'
-description: 'Các dự án mã nguồn mở có ảnh hưởng nhất ở Đài Loan không phải là phần mềm, mà là một nhóm các kỹ sư đã nói với chính phủ trong các cuộc hackathon: "Các vị làm không tốt, chúng tôi sẽ làm."'
+title: 'Tinh thần mã nguồn mở của Đài Loan — Những kỹ sư làm việc bằng đam mê'
+description: 'Văn hóa mã nguồn mở tại Đài Loan được duy trì bởi một nhóm các kỹ sư làm việc bằng niềm đam mê: Năm 2012, sau khi xem quảng cáo 40 giây của chính phủ, Kao Chia-liang đã khởi xướng g0v, với hơn 70 cuộc thi hackathon đã được tổ chức; năm 2020, bản đồ khẩu trang được xây dựng chỉ trong 72 giờ sau khi triển khai hệ thống đăng ký tên thật mua khẩu trang, dẫn đến hơn 100 ứng dụng liên quan và gần 1.000 kỹ sư tham gia chỉ trong vòng một tuần. LXDE do bác sĩ nội khoa Hung Jen-yu viết đang chạy trên các máy tính Linux khắp thế giới, hay Huang Ching-chun đã mở khóa học đại học duy nhất tại Đài Loan chuyên về phân tích hệ thống nhân Linux mới nhất tại Đại học Thành Công. Các chương trình hỗ trợ phần mềm tự do của chính phủ đã kết thúc, nhưng hệ sinh thái vẫn không hề sụp đổ — Đài Loan không thiếu những hacker làm việc vào cuối tuần (weekend hacker), cái thiếu là những vị trí công việc cho phép họ cống hiến toàn thời gian cho mã nguồn mở.'
 date: 2026-03-29
 category: 'Technology'
 tags:
   [
-    'Mã nguồn mở',
+    'mã nguồn mở',
     'g0v',
     'COSCUP',
     'GitHub',
-    'Công nghệ công dân',
-    'Phần mềm tự do',
+    'công nghệ công dân',
+    'phần mềm tự do',
   ]
 subcategory: '社群與數位文化'
 author: 'p3nchan'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣開源精神.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:8cc121a9cccbf90a'
 sourceBodyHash: 'sha256:98feb4bab36f053f'
-translatedAt: '2026-11-04T16:28:02.657568+00:00'
+translatedAt: '2026-12-16T09:43:21.372103+00:00'
 ---
 
 > Quy mô ngành phần mềm của Đài Loan chưa phải là hàng đầu thế giới, nhưng số lượng người dùng gắn thẻ Taiwan trên GitHub vượt quá 44.000 người, với hơn 70 sự kiện hackathon cộng đồng và hàng nghìn người đóng góp—hầu hết đều là các nhà phát triển cá nhân tự bỏ tiền túi sau giờ làm việc. Bài viết này không chỉ nói về g0v mà còn phác họa bản đồ hoàn chỉnh của văn hóa mã nguồn mở Đài Loan từ bốn góc độ: con người, cộng đồng, giáo dục và ngành công nghiệp.

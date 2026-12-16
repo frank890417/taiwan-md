@@ -1,14 +1,14 @@
 ---
-title: 'Văn hóa lễ hội âm nhạc Đài Loan: Tại sao một hòn đảo lại cần nhiều buổi tiệc ngoài trời đến vậy'
-description: 'Từ sân khấu do hai người Mỹ dựng lên trên bãi cát Kenting năm 1995, đến hơn 50 lễ hội âm nhạc diễn ra khắp đảo mỗi năm. Mật độ lễ hội âm nhạc của Đài Loan có thể là cao nhất thế giới, mà người khai sinh lại không phải là người Đài Loan'
+title: 'Văn hóa lễ hội âm nhạc Đài Loan: Một hòn đảo tại sao lại cần nhiều tiệc ngoài trời đến như vậy'
+description: 'Mỗi năm hơn 50 buổi lễ tập thể, lễ hội âm nhạc Đài Loan bắt đầu năm 1995 khi hai người Mỹ tổ chức Spring Scream tại Kenting, năm 2000 chính phủ tiếp tay tổ chức Lễ hội Âm nhạc Hải Dương tại Phú Long, năm 2006 ca sĩ chính của Chthonic là Lâm Chưởng Tả (Freddy Lim) sáng lập Megaport Festival tại Cao Hsiung. Hòn đảo 36.000 km², mật độ này trên toàn thế giới đều được coi là bất thường, nhờ năng lượng văn hóa sau khi bãi cấm lệnh, nhận đồng thành phố và hệ sinh thái âm nhạc độc lập. Năm 2019 Spring Scream khép lại, lễ hội Âm nhạc Giác Ngộ do học sinh trung học tổ chức phá sản, Megaport ngừng tổ chức, sau đại dịch lễ hội mới lại càng nhiều hơn: động lực tổ chức lễ hội không phải là tính toán thương mại, mà là thanh niên ở ngoài trời xác nhận mình đang sống.'
 date: 2026-03-29
 category: 'Music'
 tags:
   [
     'Lễ hội âm nhạc',
     'Spring Scream',
-    'Lễ hội âm nhạc Biển',
-    'Lễ hội Megaport',
+    'Lễ hội Âm nhạc Hải Dương',
+    'Megaport Festival',
     'Âm nhạc độc lập',
     'Văn hóa thanh niên',
   ]
@@ -21,10 +21,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂祭文化.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fcba920b4b1dd60a'
 sourceBodyHash: 'sha256:196678b77f10940a'
-translatedAt: '2026-12-02T08:47:47.837721+00:00'
+translatedAt: '2026-12-16T10:14:34.857908+00:00'
 ---
 
 Văn hóa lễ hội âm nhạc của Đài Loan khởi đầu năm 1995 khi hai người Mỹ dựng lên một sân khấu thô sơ tại Cống Liêu, qua ba thập kỷ đã hình thành nên các dòng chảy hoàn toàn riêng biệt như Spring Scream, Lễ hội âm nhạc biển quốc tế Cống Liêu, Đại Cảng Khai Xướng. Đến thập niên 2020, hòn đảo có diện tích nhỏ hơn Hà Lan này hàng năm tổ chức hơn 50 lễ hội âm nhạc. Đó không phải quy mô có thể giải thích bằng nhu cầu thị trường, mà gần hơn với một nghi thức tập thể: cách một thế hệ tìm thấy tiếng nói riêng của mình dưới trời phe.

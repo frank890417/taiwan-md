@@ -1,16 +1,16 @@
 ---
-title: 'Âm nhạc điện tử và văn hóa tiệc tại Đài Loan: Từ rave đường phố đến sân khấu quốc tế'
-description: 'Từ văn hóa tiệc rave của những năm 1990 đến các buổi lễ âm nhạc điện tử Road to Ultra, âm nhạc điện tử tại Đài Loan đã chuyển đổi từ phong trào underground sang thị trường chính thống, nuôi dưỡng các DJ quốc tế và các thương hiệu điện tử độc lập'
+title: 'Âm nhạc điện tử và văn hóa tiệc tùng tại Đài Loan: Từ các buổi Rave ngầm đến sân khấu quốc tế'
+description: 'Lịch sử bối cảnh âm nhạc điện tử tại Đài Loan là một hành trình kéo dài ba thập kỷ từ thế giới ngầm tiến ra sân khấu quốc tế: Năm 1995, buổi rave ngoài trời đầu tiên xuất hiện tại kênh rạch Erzhong; năm 1998, hộp đêm biểu tượng TeXound trỗi dậy nhưng sau đó phải đóng cửa vào năm 2003 dưới các đợt kiểm tra gắt gao của cảnh sát, khiến phân khúc âm nhạc ngầm và hộp đêm thương mại từ đó tách rời nhau. Năm 2017, Looptopia trở thành lễ hội âm nhạc điện tử đa ngày, đa sân khấu nội địa đầu tiên tại Đài Loan với 32.000 người tham dự ngay trong kỳ đầu tiên; các DJ như Sonia Calico, RayRay đã biểu diễn và tham gia các cuộc thi tại nước ngoài, Meuko! Meuko! thu hút sự chú ý quốc tế với dòng nhạc điện tử thực nghiệm, và ngôn ngữ bản địa của "nhạc điện tử kiểu Đài" vẫn đang tiếp tục phát triển.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
-    'âm nhạc điện tử',
-    'rave',
-    'văn hóa tiệc',
+    'Âm nhạc điện tử',
+    'Rave',
+    'Văn hóa tiệc tùng',
     'DJ',
-    'lễ hội âm nhạc điện tử',
-    'âm nhạc underground',
+    'Lễ hội âm nhạc điện tử',
+    'Âm nhạc ngầm',
   ]
 subcategory: '電子與實驗'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣電子音樂與派對文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f8d93a4a9320d691'
 sourceBodyHash: 'sha256:2195da25b78144be'
-translatedAt: '2026-11-17T23:18:56.935363+00:00'
+translatedAt: '2026-12-16T09:47:18.816371+00:00'
 ---
 
 # Âm nhạc điện tử và văn hóa tiệc tại Đài Loan: Từ rave đường phố đến sân khấu quốc tế

@@ -1,16 +1,16 @@
 ---
-title: 'Đạo đức về vườn thú và động vật biểu diễn'
-description: 'Từ những chú voi trong lồng sắt đến bức tường sứa tại Xpark — Đài Loan đang định nghĩa lại mối quan hệ giữa con người và động vật được trưng bày'
+title: 'Vườn thú và đạo đức đối với động vật biểu diễn'
+description: 'Các vấn đề về động vật biểu diễn tại Đài Loan đang trải qua cuộc cách mạng tư tưởng lớn nhất trong vòng một thế kỷ: từ việc trưng bày trong lồng sắt tại Viên Sơn năm 1914, đến cuộc cải tổ "không lồng sắt" tại Vườn thú Tân Trúc năm 2019, và tranh cãi về phúc lợi bùng nổ khi Xpark khai trương vào năm 2020. Toàn Đài Loan chỉ còn lại hai đơn vị kinh doanh biểu diễn động vật có vú dưới nước, giấy phép sẽ hết hạn vào năm 2026; trong khi Farglory đang chuyển đổi thành căn cứ bảo tồn cá heo, thì Wildi (Dã Liễu) lại gây tranh cãi khi cho cá heo con sinh sản vào năm 2024 và chỉ bị phạt NT$10.000. Kể từ khi "Quy định Quản lý Biểu diễn Động vật" được ban hành vào năm 2016 đến nay, cả Đài Loan có chưa đầy 20 kiểm tra viên phúc lợi động vật, và về mặt pháp lý, động vật vẫn chỉ được coi là "vật phẩm" — từ sự giam cầm tiến tới sự chung sống, đây là thử thách đối với cách Đài Loan đối xử với những sinh mệnh đang được trưng bày.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'vườn thú',
-    'động vật biểu diễn',
-    'phúc lợi động vật',
+    'Vườn thú',
+    'Động vật biểu diễn',
+    'Phúc lợi động vật',
     'Xpark',
     'Vườn thú Đài Bắc',
-    'đạo đức động vật',
+    'Đạo đức động vật',
     'Vườn thú Tân Trúc',
   ]
 subcategory: '動物與倫理'
@@ -22,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/動物園與展演動物倫理.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b076489bbe1ed9ab'
 sourceBodyHash: 'sha256:22cb1d3079c57386'
-translatedAt: '2026-12-13T09:10:12+08:00'
+translatedAt: '2026-12-16T10:26:35.387918+00:00'
 ---
 
 # Đạo đức về vườn thú và động vật biểu diễn

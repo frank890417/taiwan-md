@@ -1,28 +1,29 @@
 ---
-title: 'Hôn lễ, tang lễ, lễ mừng và nghi thức vòng đời tại Đài Loan'
-description: 'Từ mười hai lễ vật đính hôn đến văn hóa biện trác, khám phá cách nghi thức vòng đời tại Đài Loan tìm kiếm sự cân bằng giữa truyền thống và hiện đại'
-date: '2026-03-18'
-author: 'Taiwan.md'
+title: 'Hôn nhân, tang lễ và các nghi thức lễ tiết trong đời người tại Đài Loan'
+description: 'Đài Loan hiện lên qua những phong bao đỏ và trắng của tình người, nơi các nghi thức đánh dấu từng giai đoạn của cuộc đời: lễ thôi nôi (bắt lấy đồ vật), lễ trưởng thành vào ngày mùng 7 tháng 7 âm lịch tại Tainan, mười hai lễ nghi đính hôn, văn hóa tiệc bàn (bàn tiệc) và tang lễ tiễn biệt. Các lễ tiết chủ yếu dựa trên nền tảng văn hóa Phúc Kiến, kết hợp với truyền thống của người Khách Gia, người bản địa và người ngoại tỉnh; tỷ lệ hỏa táng trong tang lễ đã vượt quá 90%, di chúc sinh tiền bắt đầu phổ biến từ thập niên 1990, còn văn hóa bàn tiệc trở nên rộng rãi vào thập niên 1970 cùng sự khởi sắc của kinh tế. Đằng sau số tiền trong phong bao lì xì là những tính toán về mối quan hệ mà ai cũng hiểu rõ. Những nghi thức này chính là cửa ngõ để thấu hiểu cách vận hành các mối quan hệ xã hội của người Đài Loan: hình thức có thể giản lược, nhưng nghĩa tình và lễ tiết sẽ mãi không lỗi thời.'
+date: 2026-03-18
 category: 'Culture'
-subcategory: '節慶與禮俗'
 tags:
   [
-    'hôn lễ',
-    'tang lễ',
-    'nghi thức vòng đời',
-    'văn hóa biện trác',
-    'phong tục truyền thống',
-    'chuyển đổi hiện đại',
+    'Hôn lễ',
+    'Tang lễ',
+    'Nghi thức đời người',
+    'Văn hóa bàn tiệc',
+    'Phong tục truyền thống',
+    'Sự chuyển biến hiện đại',
   ]
-readingTime: '14'
-lastVerified: '2026-03-19'
-lastHumanReview: 'true'
+subcategory: '節慶與禮俗'
+author: 'Taiwan.md'
+difficulty: 'beginner'
+readingTime: 14
 featured: true
+lastVerified: 2026-03-19
+lastHumanReview: true
 translatedFrom: 'Culture/台灣婚喪喜慶與人生禮俗.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:23a33f282c63dd9f'
 sourceBodyHash: 'sha256:b2520a23c500cf3f'
-translatedAt: '2026-07-18T18:59:51+08:00'
+translatedAt: '2026-12-16T10:02:47.894282+00:00'
 ---
 
 # Hôn lễ, tang lễ, lễ mừng và nghi thức vòng đời tại Đài Loan

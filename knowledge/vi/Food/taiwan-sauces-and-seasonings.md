@@ -1,15 +1,15 @@
 ---
-title: 'Các loại gia vị và cách nêm nếm của Đài Loan'
-description: 'Nước tương, tương sate, sốt ngọt cay, tương đậu... các loại gia vị đặc trưng của Đài Loan tạo nên nền tảng cho hương vị độc đáo của hòn đảo, phản ánh triết lý ẩm thực dung hợp đa văn hóa.'
+title: 'Gia vị và nước chấm Đài Loan'
+description: 'Nước chấm chính là linh hồn của bếp ăn Đài Loan: Tương xì dầu (Jiangyou Gao) là một phát minh độc đáo của Đài Loan, có độ ngọt mặn và đặc sánh nhờ thêm đường cùng tinh bột; các loại xì dầu truyền thống thường được ủ từ đậu đen và lên men trên nửa năm. Xốt Shacha có nguồn gốc từ Đông Nam Á nhưng khi đến Đài Loan đã trở nên ngọt và dịu hơn, mang hương thơm đậm đà của lạc và vừng, trong đó thương hiệu Ngưu Đầu Bài (Niutou Pai) là một ký ức chung của nhiều thế hệ. Tương xốt ngọt cay Ái Chi Vị (Aizhiwei) là món ăn kèm tiêu chuẩn cho các loại ẩm thực đường phố. Xốt đậu bản (Doubanjiang) theo chân những người di cư từ đại lục đến đây, nhưng phiên bản Đài Loan có độ mặn thấp hơn và độ ngọt cao hơn so với phiên bản Tứ Xuyên. Xốt ớt của người Khách Gia và ớt Magao thể hiện đặc trưng thổ nhưỡng địa phương; trong khi đậu phụ nhự và cải muối là những sản phẩm đòi hỏi sự tỉ mỉ của quá trình lên men chậm. Sự điều vị này mang theo sự giao thoa văn hóa, phản ánh tính cách bao dung của hòn đảo.'
 date: 2026-03-20
 category: 'Food'
 tags:
   [
+    'Nước chấm',
     'Gia vị',
-    'đồ nêm',
-    'văn hóa ẩm thực',
-    'hương vị Đài Loan',
-    'thực phẩm lên men',
+    'Văn hóa ẩm thực',
+    'Hương vị Đài Loan',
+    'Thực phẩm lên men',
   ]
 subcategory: '食材與調味'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 7
 curation: 'incubating'
 imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（圖片是美國麻州家庭自製深盤披薩（加番茄糊與少許醬油），非台灣醬料/調味場景，主體錯誤）'
 translatedFrom: 'Food/台灣醬料與調味.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:80c0f5a5b4a4fc5f'
 sourceBodyHash: 'sha256:165e3d5c431f4c83'
-translatedAt: '2026-09-08T00:42:51+08:00'
+translatedAt: '2026-12-16T09:57:40.973965+00:00'
 ---
 
 # Các loại gia vị và cách nêm nếm của Đài Loan

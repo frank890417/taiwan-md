@@ -1,17 +1,17 @@
 ---
-title: 'Văn hóa cửa hàng tiện lợi Đài Loan'
-description: 'Vương quốc các cửa hàng tiện lợi với mật độ dẫn đầu toàn cầu; sự đổi mới bản địa của 7-11 và FamilyMart định nghĩa lại lối sống hiện đại'
+title: 'Văn hóa cửa hàng tiện lợi tại Đài Loan'
+description: 'Mật độ cửa hàng tiện lợi đứng thứ hai toàn cầu, trung bình mỗi 1.659 người có một cửa hàng, năm 2025 toàn Đài Loan đạt 14.236 cửa hàng, thành phố Đài Bắc năm 2019 có 6,27 cửa hàng/km² mật độ cao nhất. Năm 1980 cửa hàng 7-ELEVEN đầu tiên khai trương nhưng lỗ lỗ dài hạn, đến năm 1983 mới hoạt động 24 giờ, năm 1988 FamilyMart vào Đài Loan hình thành hai ông lớn, siêu thị tiện lợi từ bán đồ ăn vặt phát triển thành trung tâm sống cung cấp đầy đủ dịch vụ thanh toán, lấy hàng, bán vé, ngay cả cơm nắm (onigiri) và ô-den (kanto-ni) cũng muộn đến năm 1997 mới bày bán. Những đèn sáng suốt đêm không chỉ là kinh doanh, mà là sự theo đuổi đến cực hạn của người Đài Loan đối với "sự tiện lợi", cũng là hình thu nhỏ của xã hội Đài Loan hiện đại.'
 date: 2026-03-19
 category: 'Lifestyle'
 tags:
   [
-    'Đời sống',
+    'Cuộc sống',
     'Cửa hàng tiện lợi',
     '7-11',
     'FamilyMart',
-    'Thực phẩm tươi sống',
-    'Văn hóa siêu thị',
-    'Đời sống hiện đại',
+    'Thực phẩm tươi',
+    'Văn hóa cửa hàng tiện lợi',
+    'Cuộc sống hiện đại',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣便利商店文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:33d2f6cba1a3b0f2'
 sourceBodyHash: 'sha256:9a55ab468883045f'
-translatedAt: '2026-11-17T18:54:50.517510+00:00'
+translatedAt: '2026-12-16T10:25:57.897183+00:00'
 ---
 
 # Văn hóa cửa hàng tiện lợi Đài Loan

@@ -1,16 +1,16 @@
 ---
-title: 'Văn hóa và ngôn ngữ Hakka'
-description: 'Một nhóm người đã đeo mặt nạ lên tấm ảnh Sun Yat-sen vào năm 1988 để yêu cầu quyền sử dụng ngôn ngữ máu mẹ — họ thắng, nhưng ngôn ngữ vẫn đang tàn phai'
+title: 'Văn hóa và ngôn ngữ người Hakka'
+description: 'Một cuộc thử nghiệm sinh tồn kéo dài ba thế kỷ: từ phong trào "Trả lại tiếng mẹ đẻ" năm 1988 đến khi tiếng Hakka trở thành ngôn ngữ quốc gia, giữa bối cảnh sự mai một của ngôn ngữ đang diễn ra mạnh mẽ.'
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
     'Hakka',
-    'ngôn ngữ',
-    'văn hóa',
-    'tinh thần cứng cánh',
-    'sáu đống',
-    'chiến dịch hồi ngôn ngữ mẫu',
+    'Ngôn ngữ',
+    'Văn hóa',
+    'Tinh thần Yìnggěng (Cứng cổ)',
+    'Lục Đống',
+    'Phong trào Trả lại tiếng mẹ đẻ',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md'
@@ -21,123 +21,123 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/客家文化與語言.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b03d6ffbe269bd62'
 sourceBodyHash: 'sha256:b5324c6cea623600'
-translatedAt: '2026-07-28T08:16:22+08:00'
+translatedAt: '2026-12-16T18:00:23+08:00'
 ---
 
-# Văn hóa và ngôn ngữ Hakka
+# Văn hóa và ngôn ngữ người Hakka
 
-> **Tóm tắt 30 giây:** Vào năm 1988, khoảng 10.000 người Hakka mang tấm ảnh "Sun Yat-sen đeo mặt nạ" lên đường Đài Bắc, protesta phá luật phát thanh và truyền hình cấm sử dụng ngôn ngữ địa phương. 38 năm sau, ngôn ngữ Hakka đã được công nhận là ngôn ngữ quốc gia, nhưng số người biết nói giảm sút đáng kể. Trong 4,669 nghìn người tự xưng là Hakka, chỉ có 38,3% còn biết nói. Bài viết này không chỉ nói về một nhóm dân tộc, mà là một thí nghiệm sinh tồn kéo dài 300 năm: một nhóm được gọi là "cứng cánh" (cố định), làm sao phát triển nên sức đều vững mạnh nhất của Đài Loan.
+> **Tóm tắt trong 30 giây:** Năm 1988, gần mười ngàn người Hakka đã xuống đường tại Đài Bắc với bức ảnh "Tôn Trung Sơn đeo khẩu trang" để phản đối việc Luật Phát thanh và Truyền hình cấm sử dụng phương ngôn. 38 năm sau, tiếng Hakka đã trở thành ngôn ngữ quốc gia, nhưng số người nói được lại ít đi. Trong số 4,669 triệu người tự nhận là người Hakka, chỉ có 38,3% còn có thể nói được tiếng Hakka. Bài viết này không chỉ nói về văn hóa của một tộc người, mà là một cuộc thử nghiệm sinh tồn kéo dài ba thế kỷ: làm thế nào một tộc người được gọi là "Yìnggěng" (硬頸 - cứng cổ/ngoan cố) lại có thể phát triển nên khả năng phục hồi văn hóa mạnh mẽ nhất Đài Loan trong suốt dòng chảy lịch sử đầy biến động.
 
-Ngày 28 tháng 12 năm 1988, giáo sư Đại học Đài Bắc, Triệu Văn Đông, đứng đầu đoàn, cầm tay một tấm ảnh đã được chỉnh sửa kỹ — Tổ chức Quốc gia Sun Yat-sen, mặt mũi đã bị đeo một chiếc khẩu trang trắng[^1]. Sun Yat-sen là người Hakka, nhưng vào thời điểm đó, nếu anh còn sống, anh cũng không được phép nói tiếng Hakka trên truyền hình. Điều khoản 20 của Luật Phát thanh và Truyền hình quy định rõ tỷ lệ phát sóng ngôn ngữ địa phương bị cấm, các chương trình tiếng Hakka gần như không xuất hiện.
+Chiều ngày 28 tháng 12 năm 1988, Giáo sư Khâu Vinh Cử (Chiu Jung-chu) của Đại học Quốc gia Đài Loan đã đi tiên phong trong đoàn diễu hành, tay cầm một bức ảnh đã được chỉnh sửa có chủ đích — hình ảnh Quốc phụ Tôn Trung Sơn với một chiếc khẩu trang trắng được ghép lên miệng[^1]. Tôn Trung Sơn là người Hakka, nhưng tại Đài Loan thời điểm đó, ngay cả khi ông còn sống, ông cũng không được phép nói tiếng Hakka trên truyền hình. Điều 20 của "Luật Phát thanh và Truyền hình" quy định rõ việc hạn chế tỷ lệ phát sóng các "phương ngôn", khiến các chương trình tiếng Hakka gần như bằng không.
 
-Đây không phải là một cuộc biểu tình thông thường. Đoàn đi từ Bảo tàng Hoàng gia Sun Yat-sen đến Nhà hội luật, trên đường đi có khoảng 10.000 người hô vang "Hồi ngôn ngữ mẫu"[^2]. Ban đầu, tên gọi của chiến dịch là "Chiến dịch Hồi tiếng Hakka", nhưng Triệu Văn Đông kiên quyết thay đổi thành "Hồi ngôn ngữ mẫu", không chỉ yêu cầu quyền lợi cho người Hakka mà còn khẳng định không gian cho các ngôn ngữ bị xóa. Quyết định này khiến cuộc di chuyển trở thành một tuyên bố về quyền con người về ngôn ngữ.
+Đây không phải là một cuộc diễu hành thông thường. Đoàn người xuất phát từ Nhà tưởng niệm Quốc phụ, đích đến là Viện Lập pháp, dọc đường gần mười ngàn người hô vang "Trả lại tiếng mẹ đẻ"[^2]. Ban đầu, những người khởi xướng đặt tên cho phong trào là "Phong trào trả lại tiếng Hakka", nhưng Giáo sư Khâu Vinh Cử đã kiên quyết đổi thành "Trả lại tiếng mẹ đẻ", không chỉ để đòi quyền lợi cho người Hakka mà còn để giành không gian cho tất cả các ngôn ngữ đang bị làm cho câm lặng. Quyết định đổi tên này đã biến phong trào từ việc huy động sắc tộc thành một lời tuyên cáo về quyền con người trong ngôn ngữ.
 
-Cả năm sau, điều khoản 20 của Luật Phát thanh và Truyền hình bị bãi bỏ. Hai năm sau, kênh Hakka phát sóng trên TV. Năm năm sau, ngôn ngữ Hakka chính thức trở thành ngôn ngữ quốc gia. Từ phố biển đến hội đình, mất 30 năm. Nhưng câu chuyện không dừng lại ở đây.
+Năm năm sau, Điều 20 của Luật Phát thanh và Truyền hình bị xóa bỏ. Mười năm sau đó, đài truyền hình Hakka ra đời. Mười lăm năm tiếp theo, tiếng Hakka chính thức trở thành ngôn ngữ quốc gia. Phải mất ba mươi năm để đi từ đường phố đến Quốc hội. Nhưng câu chuyện không kết thúc tại đây.
 
-## "Cứng cánh": Từ một từ bị chọn thành hiệu tượng nhóm
+## "Yìnggěng": Từ một lời mắng nhiếc trở thành huy hiệu tộc người
 
-Trong gia đình Hakka, nói một cậu bé là "cứng cánh" chắc chắn không phải là lời khen ngợi. "Cậu ấy là một đứa trẻ cứng cánh" — cậu ấy không biết vượt qua hoặc hòa nhập. Đây là lời thì thầm của người lớn giáo dục thế hệ trẻ, ngữ từ gần như "con này quá cứng đầu".
+Trong các gia đình người Hakka, gọi một đứa trẻ là "Yìnggěng" (硬頸 - cứng cổ) tuyệt đối không phải là một lời khen. "佢係當硬頸个細人" — Nó là một đứa trẻ bướng bỉnh, không biết biến thông. Đây là câu nói cửa miệng của bậc bề trên dùng để quở trách con cháu, với sắc thái gần giống như "sao con lại ngang ngạnh thế".
 
-Nhưng sau chiến dịch Hồi ngôn ngữ mẫu năm 1988, các nhà triết học Hakka bắt đầu đảo ngược ý nghĩa của từ này. Họ cho rằng "cứng cánh" không phải là cố định, mà là chọn chọn và không bị xâm phạm[^3]. Vào năm 2000, trong cuộc bầu cử Tổng thống, quan sát viên đẩy mạnh cách dùng này đến mức cực đoan. Ba ứng cử viên không đồng ý nhưng đều đến các khu dân cư Hakka, cố gắng dán nhãn "tinh thần cứng cánh" vào mình để thu hút phiếu. Một cụm từ bị chọn trong gia đình, trong vòng 12 năm, đã trở thành huy hiệu của các bối cảnh chính trị.
+Nhưng sau Phong trào Trả lại tiếng mẹ đẻ năm 1988, các trí thức người Hakka đã bắt đầu đảo ngược ý nghĩa của từ này. Họ nói rằng "Yìnggěng" không phải là ngoan cố, mà là sự kiên định với lẽ phải và không khuất phục trước cường quyền[^3]. Cuộc bầu cử Tổng thống năm 2000 đã đẩy sự chuyển đổi này lên đến đỉnh điểm. Ba nhóm ứng cử viên đã đồng loạt tìm đến các cộng đồng người Hakka, tranh nhau dùng cụm từ "tinh thần Yìnggěng" để vận động tranh cử. Một lời mắng nhiếc trong gia đình đã trở thành huy hiệu chính trị chỉ trong vòng mười hai năm.
 
-> Sự đảo ngược của ngữ nghĩa "cứng cánh" không chỉ là hiện tượng ngôn ngữ. Nó phản ánh cách một nhóm dân tộc bờ biển nổi lên để lấy lại quyền lực đặt tên cho chính mình trong quá trình đối ngoại dân chủ của Đài Loan.
+> Sự đảo ngược ý nghĩa của "Yìnggěng" không chỉ là một hiện tượng ngôn ngữ. Nó phản ánh quá trình dân chủ hóa tại Đài Loan, nơi một tộc người bên lề đã giành lại quyền được tự định danh chính mình.
 
-Nhà sử học không hoàn toàn đồng ý. Họ lo ngại việc xác định một nhóm dân tộc chỉ qua một đặc tính duy nhất là hạn chế, như một cách gọi người Hakka không phải gì cả ngoài "cứng đầu". Nhưng các phản ứng lại cho rằng trong xã hội đa dạng, một nhóm dân tộc cần một biểu tượng, và "cứng cánh" chính là điều đó. Vấn đề này chính là phản ánh của hoàn cảnh hiện đại của văn hóa Hakka: cần phải giảm thiểu bao nhiêu để được nhìn thấy, lại cần bao nhiêu để không bị hiểu lầm.
+Các nhà nhân học không hoàn toàn đồng tình với điều này. Họ lo ngại rằng việc dùng một đặc điểm duy nhất để định nghĩa cả một tộc người là sự thu hẹp hóa, như thể người Hakka chẳng còn gì khác ngoài sự "ngoan cố". Nhưng những người ủng hộ phản bác: Trong một xã hội đa sắc tộc, bạn cần một lá cờ, và "Yìnggěng" chính là lá cờ đó. Bản thân cuộc tranh luận này chính là hình ảnh thu nhỏ của vị thế văn hóa Hakka hiện đại: Bạn cần bao nhiêu sự đơn giản hóa để được nhìn thấy, và cần bao nhiêu sự kiên trì để không bị hiểu lầm?
 
-## Sáu đống: Một cuộc thiên vị chạy 300 năm
+## Lục Đống: Cuộc thử nghiệm dân chủ kéo dài ba trăm năm
 
-Để hiểu sức đều của người Hakka, cần đảo ngược thời gian 300 năm về cạn bến biển Phúc Đông.
+Để hiểu được sức bền của người Hakka đến từ đâu, phải quay ngược thời gian ba trăm năm về phía đồng bằng Bình Đông.
 
-Năm 1721, Triệu Nhất Khảu lên đường phản địa. Các người Hakka đang ở đó không chờ chính phủ đến cứu giúp, mà tự tổ chức một đội quân tự vệ, đó chính là nguồn gốc của "sáu đống"[^4]. Các "đống" được phân bố ở các vị trí hiện nay: Bến Xứ Mỹ Nông, Nội Phủ Phúc Đông, Vạn Lâu, Trúc Địa, Long Trị, Tân Phụ, gồm các tỉnh thành khác nhau, người từ Chương An, Huyện Tỉnh và Quảng Đông về cùng ngôn ngữ Hakka mà giao nhau. Ngôn ngữ trước sang thịt, văn hóa hơn địa phương. Mô hình này đã thành lập từ trước 300 năm.
+Năm 1721, Chu Nhất Quý (Zhu Yigui) khởi nghĩa chống nhà Thanh tại Đài Loan. Những người dân khai khẩn người Hakka ở đồng bằng Bình Đông đã không chờ đợi triều đình đến cứu, mà tự tổ chức các đội vũ trang tự vệ, đây chính là nguồn gốc của "Lục Đống" (六堆 - sáu đống/sáu cụm)[^4]. Sáu "đống" này phân bố tại khu vực gồm Mỹ Nao (Meinong) thuộc Cao Hùng ngày nay, cùng với Nội Phủ (Neipu), Vạn Loan (Wanluan), Trúc Điền (Zhutian), Trường Trị (Changzhi) và Tân Phỉ (Xinpi) thuộc Bình Đông. Các thành viên đến từ Triều Châu, Huệ Châu (Quảng Đông) và Đinh Châu (Phúc Kiến); tuy tổ quán khác nhau nhưng họ liên minh vì nói cùng một ngôn ngữ. Ngôn ngữ đi trước huyết thống, văn hóa lớn hơn địa lý. Mô hình nhận diện này đã hình thành từ ba trăm năm trước.
 
-Điểm đặc biệt của sáu đống không nằm ở quân sự, mà ở quản lý. Mỗi khi có khủng hoảng, các đống chọn Tổng thống phụ thứ cấp, dùng quyết định tập thể để đáp ứng. Từ cuộc xung đột Triệu Nhất Khảu năm 60 triều đại Kang Hòa đến chiến tranh Erbai năm 21 triều đại Lightou, sáu đống đã bầu chọn 10 đối tượng lãnh đạo, mỗi người đều là kết quả của khủng hoảng. Khi sự kiện kết thúc, người lãnh đạo lại về quê làm nông. Không có chế độ thành phần, không có thừa kế — điều này trong bối cảnh Đông Á thế kỷ 18, gần như không có ví dui nào khác.
+Điểm thực sự đặc biệt của Lục Đống không nằm ở quân sự, mà ở quản trị. Mỗi khi gặp khủng hoảng, các "đống" sẽ bầu ra Đại Tổng lý và Phó Tổng lý để ứng phó bằng chế độ quyết định tập thể. Từ cuộc loạn Chu Nhất Quý năm Khang Hy thứ 60 đến chiến tranh Ất Mùi năm Quang Tự thứ 21, Lục Đống đã bầu ra tổng cộng mười nhiệm kỳ lãnh đạo, mỗi nhiệm kỳ đều là một nền dân chủ tạm thời được thúc đẩy bởi khủng hoảng. Khi sự kiện kết thúc, các nhà lãnh đạo lại trở về làm ruộng. Không có chế độ trọn đời, không có cha truyền con nối — điều này gần như không tìm thấy ví dụ thứ hai ở Đông Á thế kỷ 18.
 
-Sau khi sự kiện Triệu Nhất Khảu được giải quyết, chính quyền quốc gia xây dựng Kinh Nghĩa Tích (sau đó đổi tên thành Kinh Nghĩa Tác) để kỷ niệm người Hakka hiệp sĩ[^5]. 300 năm sau, Kinh Nghĩa Tác vẫn là trung tâm tinh thần của người Hakka sáu đống. Mỗi năm vào thu, lễ hội Kinh Nghĩa Tác diễn ra, các thế hệ sáu đống từ khắp nơi trở về Phúc Đông, đứng trên nơi các tổ tiên từng nguyện thành với nhau, đọc lời cầu nguyện bằng tiếng Hakka. Đối với họ, đây không phải là hoạt động du lịch, mà là một nghi lễ xác nhận họ vẫn nhớ đến nguồn gốc.
+Sau khi sự kiện Chu Nhất Quý được bình định, triều đình nhà Thanh đã xây dựng Trung Nghĩa Đình (sau đổi tên thành Trung Nghĩa Từ) tại Trúc Điền để tưởng nhớ những nghĩa sĩ Hakka[^5]. Ba trăm năm sau, Trung Nghĩa Từ vẫn là trung tâm tinh thần của người Hakka Lục Đống. Vào lễ tế tại Trung Nghĩa Từ mỗi mùa thu, hậu duệ Lục Đống từ khắp nơi trên Đài Loan trở về Bình Đông, đứng tại nơi tổ tiên từng thề quyết chiến, dùng tiếng Hakka để đọc văn tế. Đối với họ, đây không phải là hoạt động du lịch, mà là nghi lễ để xác nhận rằng mình vẫn còn nhớ về cội nguồn.
 
-## Bốn vị trí, bảy âm điệu: Một bảo tàng ngôn ngữ
+## Bốn phương ngữ, bảy thanh điệu: Một bảo tàng ngôn ngữ
 
-Tiếng Hakka Đài Loan chia thành bốn vị trí chính, mỗi vị trí đều giữ lại dấu ấn của tiếng Hoa cổ đại. Bốn tỉnh vị trí chiếm 60% người dùng, ngữ điệu nhẹ nhàng, là ngôn ngữ chuẩn của kênh Hakka TV; vị trí biển và hải quân chiếm 30%, âm điệu cao vút, giữ lại bảy âm điệu, hơn Beijing tiếng Hoa nhiều ba âm điệu; vị trí đại phủ tập trung ở Đông Tĩnh Hakka, vị trí nhẹ nhàng tế báo tại Tây Ninh, hai vị trí này cộng lại dưới 10%, gần như đã tàn phai[^6].
+Tiếng Hakka tại Đài Loan được chia thành bốn phương ngữ chính, mỗi loại đều lưu giữ dấu vết của tiếng Hán cổ ở các thời kỳ khác nhau. Phương ngữ Tứ Huyện (Sìxiàn) chiếm 60% dân số sử dụng, âm điệu nhu hòa và là ngôn ngữ tiêu chuẩn của đài truyền hình Hakka; phương ngữ Hải Lục (Hǎilù) chiếm 30%, âm điệu cao vút, giữ được bảy thanh điệu, nhiều hơn tiếng Bắc Kinh ba thanh; phương ngữ Đại Phố (Dàpǔ) tập trung ở Đông Thế (Dongshi), Đài Trung; phương ngữ Nhiêu Bình (Ráopíng) rải rác ở Tân Vu (Xinwu), Đào Viên. Hai loại sau cộng lại chưa tới 10% và đang đứng trước nguy cơ biến mất[^6].
 
-Cùng một từ trong bốn vị trí và vị trí biển và hải quân có thể hoàn toàn khác nhau. Người Hakka thường nói chuyện: "Người bốn tỉnh và người biển và hải quân nói chuyện, như một người đang trèo dốc thì người kia đang xuống dốc." Sự đa dạng của âm điệu không chỉ là điều thú vị cho ngôn ngữ học, mà là nền tảng của nhịp điệu ca khúc núi Hakka. Bởi ngôn ngữ chính nó là nhạc cụ, nên các bài ca Hakka không chỉ gần gũi bằng lời mà còn bằng nhịp điệu, mỗi âm điệu quyết định trực tiếp góc âm.
+Cùng một chữ nhưng thanh điệu trong phương ngữ Tứ Huyện và Hải Lục có thể hoàn toàn trái ngược nhau. Người Hakka thường đùa rằng: "Người Tứ Huyện và người Hải Lục nói chuyện giống như một người đang lên dốc còn người kia đang xuống dốc vậy." Sự phong phú về thanh điệu này không chỉ là một điều thú vị về ngôn ngữ học, mà còn là nền tảng cho giai điệu của các bài sơn ca (hát núi) Hakka. Vì bản thân ngôn ngữ đã là âm nhạc, nên mối quan hệ giữa lời và nhạc trong sơn ca Hakka chặt chẽ hơn bất kỳ loại dân ca Hán ngữ nào khác; thanh điệu của mỗi chữ quyết định trực tiếp hướng đi của giai điệu.
 
-Nhưng bảy âm điệu đa dạng, không có người nói thì không phải là ngôn ngữ chết.
+Nhưng dù thanh điệu có phong phú đến đâu, nếu không có người nói thì đó sẽ là một ngôn ngữ chết.
 
-## Số liệu không nói dối: Một quá trình chậm chạp bị xóa
+## Những con số không biết nói dối: Một sự biến mất chậm rãi
 
-Vào năm 2021, Ủy ban Ngôn ngữ Hakka công bố khảo sát toàn quốc về dân số và ngôn ngữ Hakka, các con số lạnh lùng: 4,669 nghìn người tự xưng là Hakka (chiếm 19,8% tổng dân số), tăng 132 nghìn so với năm 2016, sự tự nhận đang tăng. Nhưng khả năng nghe tiếng Hakka giảm từ 64,3% xuống còn 56,4%, khả năng nói giảm từ 46,8% xuống còn 38,3%[^7]. Dịch thuyết: trong mỗi năm người tự xưng là Hakka, chỉ có dưới hai người còn biết nói.
+Cuộc khảo sát dân số và ngôn ngữ Hakka toàn quốc do Ủy ban Phát triển Văn hóa Hakka công bố năm 2021 đưa ra những con số lạnh lùng: 4,669 triệu người tự nhận là người Hakka (chiếm 19,8% dân số cả nước), tăng 132.000 người so với năm 2016, cho thấy sự đồng nhất về bản sắc đang tăng lên. Tuy nhiên, khả năng nghe tiếng Hakka giảm từ 64,3% xuống 56,4%, và khả năng nói giảm từ 46,8% xuống còn 38,3%[^7]. Nói một cách bình dân: cứ năm người tự nhận là người Hakka thì chưa đến hai người có thể mở miệng nói được tiếng Hakka.
 
-Hơn nữa, phân bố địa lý rất đáng buồn. Trong khu vực được chính phủ xác định là "khu phát triển văn hóa Hakka chính" (Mỹ Nông, Bắc Phủ, Đông Tĩnh những vị trí truyền thống), tỷ lệ sử dụng tiếng Hakka vẫn ổn định. Nhưng ở ngoài khu vực này (Đài Bắc, Bến Xứ, Đà Nẵng), khả năng nghe và nói giảm mạnh khoảng 15 điểm phần trăm. Đi đô thị hóa không chỉ khiến tiếng Hakka dần bị xóa, mà làm nó tan biến hoàn toàn.
+Khắc nghiệt hơn là sự phân bố địa lý. Tại các "Khu vực trọng điểm phát triển văn hóa Hakka" do chính quyền quy định (như Mỹ Nao, Bắc Phổ, Đông Thế — những ngôi làng Hakka truyền thống), tỷ lệ sử dụng tiếng Hakka vẫn khá ổn định. Nhưng ở những nơi ngoài khu vực trọng điểm (người Hakka tại các đô thị như Đài Bắc, Cao Hùng, Đài Trung), khả năng nghe nói đã sụt giảm mạnh khoảng 15 điểm phần trăm. Đô thị hóa không phải là làm loãng dần tiếng Hakka, mà là khiến nó bốc hơi hoàn toàn.
 
-Cơ chế tàn phai của ngôn ngữ rất đơn giản nhưng đầy hung tánh: bố mẹ ở nhà nói tiếng quốc gia thì tiện hơn, con sẽ không học tiếng Hakka; con không biết tiếng Hakka, năm nào cũng không thể dạy lại cho chính mình. Một thế hệ không truyền lại, thế hệ kế tiếp sẽ tan biến. Các nhà ngôn ngữ học ước tính tiếng Hakka đang tàn phai với tốc độ hơn 1% mỗi năm, trạng thái tổng thể đã đạt mức "nguy cấp".
+Cơ chế mất mát ngôn ngữ rất tàn nhẫn nhưng cũng rất đơn giản: Cha mẹ ở nhà nói tiếng Quan Thoại cho tiện, nên con cái sẽ không biết tiếng Hakka; con cái không biết tiếng Hakka, khi lớn lên lại càng không thể nói với con cháu mình. Một thế hệ không truyền lại, thế hệ tiếp theo sẽ đứt đoạn. Các nhà ngôn ngữ học ước tính tiếng Hakka đang mất đi người sử dụng với tốc độ hơn 1% mỗi năm, mức độ sức sống tổng thể đã chạm ngưỡng "nguy cấp nghiêm trọng".
 
-Nhưng khảo sát năm 2021 cũng che chứa một hạt giọt đảo ngược: trong độ tuổi 13 đến 18, khả năng nghe tiếng Hakka tăng từ 12,3% lên 18,6%[^8]. Đây là tín hiệu hồi phục lần đầu tiên trong thế hệ trẻ sau hai mươi năm triển khai giảng dạy ngôn ngữ mẫu. Không phải là quay ngược, chỉ là dừng chảy. Nhưng trên một đường chỉ số xuống dưới, bất kỳ điểm dương nào cũng xứng đáng được chú ý.
+Nhưng cuộc khảo sát năm 2021 đã ẩn chứa một hạt giống đảo ngược: Thanh thiếu niên từ 13 đến 18 tuổi có khả năng nghe tiếng Hakka tăng từ 12,3% lên 18,6%[^8]. Đây là tín hiệu phục hồi lần đầu tiên được thấy ở thế hệ trẻ sau hai mươi năm thực hiện chính sách dạy tiếng mẹ đẻ. Không phải là sự đảo ngược hoàn toàn, mà chỉ là cầm máu. Nhưng trên một đường cong đang liên tục đi xuống, bất kỳ điểm uốn nào hướng lên cũng đều đáng để lưu tâm.
 
-## Linh sinh học Wild 125: Khi tiếng Hakka trở thành rock
+## "Dã Lang 125" của Lâm Sinh Tường: Khi tiếng Hakka trở thành Rock
 
-Năm 1994, một thanh niên Mỹ Nông lái xe máy Wild 125, mang theo nhóm nhạc tự tạo "Rạp âm nhạc Linh sinh học" đề nghị quyên góp 100.000 đồng cho chiến dịch phản đối chương trình bảo tồn hồ thủy điện[^9]. Người học sinh sinh sống Linh sinh học sau đó tự ấn tượng: "Cậu ấy là một người trẻ có một loại nhiệt huyết và trách nhiệm nhất đối với quê hương của mình"[^9].
+Năm 1994, một thanh niên Mỹ Nao cưỡi chiếc xe máy Dã Lang 125 (Wild Wolf 125), mang theo 100.000 Đài tệ kiếm được từ ban nhạc tự lập "Quan Tử Nhạc Khúc Khan" (Guānzǐ Yuèqǔkēng) chạy đến trước cửa nhà Chung Vĩnh Phong (Zhōng Yǒngfēng) để nói rằng muốn quyên góp cho phong trào chống xây đập thủy điện. Chung Vĩnh Phong sau này nhớ lại: Điều đầu tiên ông thấy là một thanh niên "có sự nhiệt huyết và tinh thần trách nhiệm nhất định với quê hương mình"[^9].
 
-Người trẻ này tên là Linh Sinh Học. Bốn năm sau, cậu và nhà văn Linh Sinh Học chính thức hợp tác, viết album đầu tiên mang tên "Tôi chờ đợi để hát ca núi" với chủ đề phản đối chương trình bảo tồn hồ thủy điện tại Mỹ Nông, bất ngờ giành hai giải Nhạc sĩ quốc gia. Năm 2001, ban nhạc Công nghiệp hợp tác xã của "Đoàn kịch bản ca bước" dùng câu chuyện một người trẻ trở về quê hương "A Hành" để kể về thực tế nông thôn các năm 90 — đối tác ngoại quốc, sử dụng hoá chất nông nghiệp, mất đất, biến thể xã hội — được xã hội hóa thành thơ ca bằng tiếng Hakka[^10].
+Thanh niên đó tên là Lâm Sinh Tường (Lín Shēngxiáng). Bốn năm sau, ông cùng nhà thơ Chung Vĩnh Phong chính thức hợp tác, lấy chủ đề chống đập thủy điện tại Mỹ Nao để sáng tác album đầu tay _Chúng ta sẽ đến hát sơn ca_ (_Wǒ děng jiù lái chàng shāngē_), dùng tiếng Hakka hát lên sự phẫn nộ của nông thôn ngay trước Viện Lập pháp, và bất ngờ giành được hai giải Kim Khúc. Năm 2001, ca khúc _Cúc Hoa Dạ Hành Quân_ (_Júhuā yè xíngjūn_) của ban nhạc Giao Công (Jiāogōng) đã dùng câu chuyện về một thanh niên về quê tên "A Thành" để dệt nên một bản sử thi Rock Hakka về thực tế nông thôn thập niên 90 — thuốc trừ sâu, vợ ngoại quốc, mất đất đai[^10].
 
-Phương pháp của Linh Sinh Học viết lời rất đơn giản: "Viết lời như việc làm nông nghiệp, phải chuẩn bị đất, quan sát thời tiết và thị trường. Dựa vào cảm tính là cách tệ nhất." Câu nói này giải thích tại sao các bài hát của họ không phải là nhớ lũy, mà là quan sát thực. Mỗi từ được khoan thành từ thăm dò đồng bằng, không phải được ép thành từ hình ảnh trào ngâm.
+Cách viết lời của Chung Vĩnh Phong rất mộc mạc: "Viết lời cũng giống như làm ruộng, phải làm đất trước, quan sát thời tiết và thị trường. Dựa vào cảm hứng là cách kém cỏi nhất." Câu nói này giải thích tại sao các bài hát tiếng Hakka của họ không phải là sự hoài cổ, mà là tính thực tế. Mỗi chữ đều mọc lên từ những cuộc điều tra điền dã, chứ không phải được ép ra từ trí tưởng tượng lãng mạn.
 
-> Linh Sinh Học và Linh Sinh Học chứng tỏ một điều: tiếng Hakka không cần được "lưu giữ" trong bảo tàng, nó có thể là rock, là phản kháng, là ngôn ngữ nghệ thuật hiện đại. Ngôn ngữ địa phương không phải là quá khứ, mà là một dạng hiện tại khác.
+> Lâm Sinh Tường và Chung Vĩnh Phong đã chứng minh một điều: Tiếng Hakka không cần phải được "bảo tồn" trong bảo tàng, nó có thể là Rock, là sự phản kháng, là ngôn ngữ của nghệ thuật đương đại. Phương ngôn không phải là thì quá khứ, mà là một dạng khác của thì hiện tại.
 
-Năm 2007, giải thưởng Nhạc sĩ quốc gia thiết lập danh giải "Nhạc sĩ tiếng Hakka xuất sắc nhất", các nghệ sĩ như Lục Thị Nhung, Hoàng Liên Ngoại, Mỹ Sâm... liên tục dùng tiếng Hakka để tạo ra nhạc vượt qua ranh giới nhóm dân tộc. Các tác phẩm này thu hút không chỉ người Hakka, nhiều người nghe không hiểu tiếng Hakka nhưng bị nhịp điệu và cảm xúc thuyết phục. Con đường truyền thống qua sang thịt đã mở rộng thành truyền thống qua vẽ họa.
+Năm 2007, giải thưởng Ca sĩ Hakka xuất sắc nhất được thiết lập tại giải Kim Khúc, các nghệ sĩ như La Tư Dung (Luó Sīróng), Hoàng Liên Dục (Huáng Liányù), Misa... đã liên tục dùng tiếng Hakka để tạo ra âm nhạc vượt qua ranh giới tộc người. Những tác phẩm này không chỉ thu hút người Hakka, mà nhiều thính giả thậm chí không hiểu tiếng Hakka nhưng vẫn bị lay động bởi giai điệu và cảm xúc. Con đường kế thừa văn hóa đã mở rộng từ "kế thừa huyết thống" sang "lan tỏa thẩm mỹ".
 
-## Món ăn mặn nhớ, hương vị nhớ: Nhớ kỷ niệm được nhúng trong vị giác
+## Mặn, Béo, Thơm: Ký ức khắc sâu vào vị giác
 
-Cốt lõi của ẩm thực Hakka là ba từ: mặn, nhớ, hương vị. Đây không phải là sở thích vị trị, mà là chiến lược sinh tồn được ghi lại trong thực phẩm từ cuộc sống lao động núi. Các món ăn nhanh Hakka cần nhiều muối để bổ sung mặt sau khi lao động, món trụng củ hột là cách bảo quản khi không có tủ lạnh, trà đá là đồ uống năng lượng cao độ bằng cách mài yến mạch, hạt nhân, hạt dẻ. Trầm giã trong thùng đựng mẻ lên ba bốn phút, thường do người nữ giàu kinh nghiệm trong gia đình chịu trách nhiệm, lực lưỡi của tay trưởng quyết định vị giác tốt hay không.
+Logic cốt lõi của ẩm thực Hakka gói gọn trong ba chữ: Mặn (xián), Béo (féi), Thơm (xiāng). Đây không phải là sở thích khẩu vị, mà là chiến lược sinh tồn được viết vào thức ăn từ cuộc sống lao động nặng nhọc ở vùng núi. Vị mặn đậm của món _Khách gia tiểu xào_ giúp bổ sung muối sau khi đổ mồ hôi; kỹ thuật muối thịt trong món _Mai thái khấu nhục_ là cách bảo quản thực phẩm trong thời đại chưa có tủ lạnh; món trà lôi (lê trà) nghiền nát lá trà, vừng và đậu phộng thành một loại thức uống năng lượng cao. Thanh chày nghiền trong cối đá suốt ba bốn mươi phút thường do người phụ nữ kinh nghiệm nhất trong nhà đảm nhiệm, lực cổ tay quyết định độ ngon của món ăn.
 
-Phòng ẩm thực Hakka hiện đại đã cải tiến đáng kể các món ăn: giảm dầu mỡ, giảm muối, tăng cường bố trí. Một số người cho rằng đây là tiến bộ, một số người lại cho rằng đây là phản bội. Nhưng điều thú vị nhất trong ẩm thực Hakka không phải là tranh luận về vị trị, mà là cách nó trở thành mã số nhận dạng nhóm dân tộc. Khi bạn ăn một bát món ăn nhanh Hakka ở Đài Bắc, độ mặn đúng, bạn sẽ biết chủ nhà là người của chính mình. Vị giác khó bị đô thị hóa xóa bỏ hơn ngôn ngữ, vì vậy ẩm thực Hakka có lẽ dễ bảo tồn hơn chính ngôn ngữ.
+Các nhà hàng Hakka hiện đại đã cải tiến đáng kể các món ăn này: giảm dầu, giảm muối và chú trọng trình bày. Có người nói đây là sự thích nghi với thời đại, có người lại nói đó là sự phản bội. Nhưng điều thú vị nhất của ẩm thực Hakka không phải là tranh cãi về khẩu vị, mà là cách nó trở thành mật mã nhận diện tộc người. Khi bạn ăn một đĩa _Khách gia tiểu xào_ tại Đài Bắc, nếu độ mặn đúng chuẩn, bạn sẽ biết chủ quán là "người nhà". Vị giác khó bị pha loãng bởi đô thị hóa hơn ngôn ngữ, đây có lẽ là lý do vì sao văn hóa ẩm thực Hakka dễ tồn tại hơn chính bản thân tiếng Hakka.
 
-## Từ phòng ăn đến khu vực: Ẩm thực như một bí ẩn
+## Từ bếp ăn đến khu văn hóa: Ẩn dụ về không gian
 
-Nhà ẩm thực truyền thống Hakka "phòng ăn" là không gian khẳng định tính cộng đồng: phòng chính giữa trung tâm cúng tổ tiên, nhà ngang bên trái và phải là ngôi nhà người, sân chung. Ngôi nhà phòng ẩm thực của gia đình đến Bắc Nông được xây vào năm 1910, ba sâu ba ngang, cho đến nay vẫn có khoảng năm mươi người sinh sống bên trong. Nhà ẩm thực thời Minh có lỗ súng và lăng quan, tường dày như pháo binh — không phải vì người Hakka thích chiến đấu, mà vì họ luôn phải sinh sống trên bờ đất của người khác.
+Kiến trúc truyền thống của người Hakka — "Hỏa phòng ốc" (伙房屋 - nhà bếp/nhà ở tập thể) là một tuyên ngôn không gian của chủ nghĩa tập thể: sảnh chính ở giữa để thờ cúng tổ tiên, các dãy nhà phụ hai bên để ở, và sân trời dùng chung. Nhà họ Quách tại Bắc Phổ, Tân Trúc được xây dựng vào năm 1910, với cấu trúc ba tiến ba ngang, đến nay vẫn có hơn năm mươi người sinh sống bên trong. Các ngôi nhà thời Thanh còn có lỗ châu mai và đài quan sát, tường dày như pháo đài — không phải vì người Hakka hiếu chiến, mà vì họ luôn phải tìm cách sinh tồn trên địa bàn của người khác.
 
-Vào năm 2011, khu vực văn hóa Hakka sáu đống tại Phúc Đông được thiết kế bằng ngôn ngữ kiến trúc hiện đại, tái hiện lại không gian Hakka: mở, trong suốt, chào đón người ngoài vào. Từ phòng ẩm thực kín đáo đến khu vực mở rộng, con đường này chính là phản ánh của văn hóa Hakka 300 năm sinh tồn: từ phòng thủ chuyển sang trình diễn, từ cầu sống chuyển sang tự tin.
+Khu văn hóa Hakka Lục Đống tại Bình Đông khai trương năm 2011 đã dùng ngôn ngữ kiến trúc hiện đại để diễn giải lại không gian Hakka: mở, trong suốt và chào đón người ngoài. Từ một pháo đài khép kín đến một khu văn hóa mở, quỹ đạo này chính là hình ảnh thu nhỏ của vị thế văn hóa Hakka suốt ba trăm năm qua: từ phòng ngự chuyển sang trưng bày, từ sinh tồn chuyển sang tự tin.
 
-## Vấn đề đang sống
+## Câu hỏi về sự sống còn
 
-Vấn đề cốt lõi của văn hóa Hakka chỉ có một, nhưng không ai dám đưa ra câu trả lời: **Nếu không có ngôn ngữ, văn hóa Hakka còn là văn hóa Hakka không?**
+Vấn đề cốt lõi mà văn hóa Hakka đang đối mặt chỉ có một, nhưng chưa ai dám đưa ra câu trả lời: **Nếu không có ngôn ngữ, liệu văn hóa Hakka có còn được coi là văn hóa Hakka hay không?**
 
-Một số người nói rằng ngôn ngữ là linh hồn, mất ngôn ngữ thì mất mọi thứ. Một số người khác nói rằng cốt lõi của văn hóa nằm trong giá trị và cách sống, ngôn ngữ chỉ là một phương tiện truyền tải. Người Hakka tự trả lời một cách thực tiễn: Hai bên đều không từ bỏ, bao nhiêu cứu lại là bấy nhiêu.
+Có người nói ngôn ngữ là linh hồn, mất đi ngôn ngữ là mất đi tất cả. Có người lại nói cốt lõi của văn hóa nằm ở giá trị quan và lối sống, ngôn ngữ chỉ là một trong những vật mang. Câu trả lời thực tế nhất của chính người Hakka là: Không từ bỏ cả hai, cứu được bao nhiêu hay bấy nhiêu.
 
-Số liệu trong khảo sát năm 2021 về khả năng nghe tiếng Hakka của thanh thiếu niên tăng 6,3 điểm phần trăm, chính là bằng chứng cho "cứu lại bấy nhiêu". Không phải bằng cách kêu gọi, mà là qua vài buổi học ngôn ngữ mẫu mỗi tuần trong trường học, dạy lại từng ký tự. Tiến độ rất chậm. Nhưng 38 năm trước, trên phố Đài Bắc, với tấm ảnh người Hakka đeo mặt nạ Sun Yat-sen, người họ muốn gì thì không phải là một phép màu chỉ trong một đêm.
+Con số khả năng nghe của thanh thiếu niên 13-18 tuổi tăng 6,3 điểm phần trăm trong cuộc khảo sát năm 2021 chính là minh chứng cho tinh thần "cứu được bao nhiêu hay bấy nhiêu". Không phải bằng cách hô khẩu hiệu, mà bằng việc dạy tiếng mẹ đẻ vài tiết mỗi tuần ở trường, dạy lại từng chữ một. Tiến độ rất chậm. Nhưng nhóm người cầm bức ảnh Tôn Trung Sơn đeo khẩu trang trên đường phố ba mươi tám năm trước, thứ họ muốn vốn dĩ không phải là một phép màu chỉ sau một đêm.
 
-Họ muốn chỉ có ít nhất một thế hệ còn có cơ hội nói tiếng.
+Thứ họ muốn là thế hệ tiếp theo vẫn còn cơ hội để mở lời.
 
 ---
 
 **Đọc thêm**:
 
-- [Màu đỏ](/vi/culture/taiwan-indigo-dyeing) — Màu đỏ Hakka và nghệ thuật sơn xuất nhà Bến Nông, cùng phản biện về "màu đỏ có phải là quyền quyền của người Hakka không"
-- [Âm nhạc Hakka Đài Loan](/vi/music/taiwan-hakka-music-from-mountain-songs-to-rock) — Từ ca núi đến rock, tiếng Hakka nhưng âm nhạc như thế nào trở thành tuyến đường phục hồi nhóm dân tộc
-- [Văn hóa ẩm thực Hakka](/vi/food/hakka-food-culture) — Vị mặn nhớ hương vị đằng sau lịch sử lao động và địa lý
-- [Đa dạng ngôn ngữ và văn hóa ngôn ngữ mẫu](/vi/culture/linguistic-diversity-and-mother-tongue-culture) — Bản đồ toàn cảnh môi trường đa ngôn ngữ Đài Loan và hoàn cảnh ngôn ngữ mẫu của các nhóm dân tộc
-- [Nhóm dân tộc (Hakka, người gốc Nam Tài, người Mã, người mới đến từ nước ngoài)](/vi/culture/ethnic-groups) — Tương tác và chính trị dân tộc của năm nhóm dân tộc chính
-- [Chuyển đổi dân chủ Đài Loan](/vi/history/taiwan-democratization) — Bối cảnh chuyển đổi dân chủ của chiến dịch Hồi ngôn ngữ mẫu
+- [Nhuộm chàm](/vi/culture/taiwan-indigo-dyeing) — Sự tương đồng và khác biệt giữa áo xanh Hakka và nghề nhuộm chàm Mã Lam ở Tam Hiệp, miền Bắc Đài Loan, cùng những suy ngẫm đa tộc người về việc "liệu nhuộm chàm có phải là đặc quyền của người Hakka".
+- [Âm nhạc Hakka Đài Loan](/vi/music/taiwan-hakka-music-from-mountain-songs-to-rock) — Từ sơn ca đến Rock, âm nhạc tiếng Hakka đã trở thành tiền tuyến trong công cuộc phục hưng tộc người như thế nào.
+- [Văn hóa ẩm thực Hakka](/vi/food/hakka-food-culture) — Địa lý học và lịch sử lao động đằng sau phong cách Mặn, Béo, Thơm.
+- [Đa dạng ngôn ngữ và văn hóa tiếng mẹ đẻ](/vi/culture/linguistic-diversity-and-mother-tongue-culture) — Toàn cảnh môi trường đa ngôn ngữ tại Đài Loan và vị thế tiếng mẹ đẻ của các tộc người.
+- [Tộc người (Mân Nam, Hakka, Nguyên dân, Ngoại tỉnh, Tân cư dân)](/vi/culture/ethnic-groups) — Sự tương tác giữa năm nhóm tộc người lớn và chính trị tộc người đương đại.
+- [Chuyển đổi dân chủ Đài Loan](/vi/history/taiwan-democratization) — Toàn cảnh làn sóng dân chủ hóa nơi Phong trào Trả lại tiếng mẹ đẻ diễn ra.
 
 ## Tài liệu tham khảo
 
-[^1]: [Câu chuyện StoryStudio: Các nhóm dân tộc bị xóa — phản hồi 30 năm sau chiến dịch Hồi ngôn ngữ mẫu](https://storystudio.tw/article/gushi/van-ngo-mu-ngi-iun-tung) — Ghi chép chi tiết quá trình tổ chức cuộc di chuyển năm 1988, ý nghĩa biểu tượng của tấm ảnh người Hakka đeo mặt nạ Sun Yat-sen, tuyến đường từ Bảo tàng Hoàng gia đến Nhà hội luật, và tác động chính sách sau chiến dịch.
+[^1]: [StoryStudio: Tộc người bản địa mất tiếng nói — "Phong trào Trả lại tiếng mẹ đẻ" vang vọng hơn ba mươi năm](https://storystudio.tw/article/gushi/van-ngo-mu-ngi-iun-tung) — Ghi chép chi tiết về quá trình tổ chức cuộc diễu hành năm 1988, ý nghĩa biểu tượng của bức ảnh Tôn Trung Sơn đeo khẩu trang, lộ trình từ Nhà tưởng niệm Quốc phụ đến Viện Lập pháp và các tác động chính sách sau phong trào.
 
-[^2]: [Bộ Ngoại giao Cộng hòa Dân Quốc: Công dân — chiến dịch Hakka 30 năm](https://nspp.mofa.gov.tw/nspp/news.php?post=142137&unit=411) — Phân tích bối cảnh phát triển 30 năm của chiến dịch xã hội Hakka, từ việc xuất bản tạp chí "Hakka Tương lai" đến chiến dịch Hồi ngôn ngữ mẫu và luật hoá Hakka cơ bản.
+[^2]: [Bộ Ngoại giao Trung Hoa Dân Quốc (Đài Loan): Công dân dưới dòng chảy lịch sử — 30 năm phong trào Hakka](https://nspp.mofa.gov.tw/nspp/news.php?post=142137&unit=411) — Nhìn lại bối cảnh phát triển của các phong trào xã hội Hakka trong ba mươi năm, từ khi tạp chí "Phong vân Hakka" ra đời đến Phong trào Trả lại tiếng mẹ đẻ và quá trình lập pháp Luật Cơ bản về người Hakka.
 
-[^3]: [Báo Tin Học: Người Hakka tại sao luôn nhấn mạnh "cứng cánh"? Từ "không biết vượt qua" đến "chọn chọn và không bị xâm phạm"](https://reading.udn.com/read/story/7009/7541464) — Phân tích quá trình biến đổi ngữ nghĩa của từ "cứng cánh", từ cách dùng tiêu cực trong gia đình đến việc xây dựng lại trong các bối cảnh chính trị, cũng như quan điểm khác nhau của các nhà sử học về hiện tượng này.
+[^3]: [United Daily News: Tại sao người Hakka luôn nhấn mạnh tinh thần "Yìnggěng"? Từ "không biết biến thông" đến "kiên định với lẽ phải"](https://reading.udn.com/read/story/7009/7541464) — Phân tích sự tiến hóa ý nghĩa của từ "Yìnggěng", từ cách dùng mang nghĩa tiêu cực trong gia đình đến việc xây dựng hình ảnh tích cực trên chính trường, cũng như các quan điểm khác nhau của giới học thuật về hiện tượng dán nhãn này.
 
-[^4]: [Wikipedia: Sáu đống](https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%A0%86) — Ghi nhận lịch sử tổ chức sáu đống từ năm 1721 sự kiện Triệu Nhất Khảu đến chiến tranh Erbai năm 1895, bao gồm phân bố địa lý các đống, lịch sử bầu chọn 10 đối tượng lãnh đạo, và quá trình chuyển từ tổ chức quân sự sang biểu tượng văn hóa.
+[^4]: [Wikipedia: Lục Đống](https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%A0%86) — Lưu trữ lịch sử tổ chức đầy đủ của Lục Đống từ sự kiện Chu Nhất Quý năm 1721 đến chiến tranh Ất Mùi năm 1895, bao gồm phân bố địa lý các cụm, hồ sơ bầu chọn mười nhiệm kỳ lãnh đạo và quá trình chuyển đổi từ tổ chức quân sự sang biểu tượng văn hóa.
 
-[^5]: [Trần Hà Hoa: Từ Kinh Nghĩa Tích đến Kinh Nghĩa Tác — biến thể xã hội địa phương của người Hakka sáu đống](https://schina-publication.hkust.edu.hk/sites/default/files/pubs/Jour-06.1.A05.pdf) — Bài luận học thuật trong "Tạp chí Học thuật Đông Á", nghiên cứu vai trò lịch sử của Kinh Nghĩa Tích (sau đó đổi tên thành Kinh Nghĩa Tác) như một trung tâm tinh thần của người Hakka sáu đống, cũng như cách xã hội địa phương xây dựng ký ức nhóm dân tộc qua nghi lễ.
+[^5]: [Trần Lệ Hoa: Từ Trung Nghĩa Đình đến Trung Nghĩa Từ — Sự biến đổi của xã hội vùng miền Hakka Lục Đống tại Đài Loan](https://schina-publication.hkust.edu.hk/sites/default/files/pubs/Jour-06.1.A05.pdf) — Luận văn học thuật trên Tạp chí Nhân học Lịch sử, nghiên cứu vai trò lịch sử của Trung Nghĩa Đình (sau là Trung Nghĩa Từ) như một trung tâm nhận diện tập thể của người Hakka Lục Đống, và cách xã hội vùng miền xây dựng ký ức tộc người thông qua tế lễ.
 
-[^6]: [Wikipedia: Tiếng Hakka Đài Loan](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E5%AE%A2%E5%AE%B6%E8%AA%9E) — Bao gồm tỷ lệ phân bố bốn vị trí tiếng Hakka, sự khác biệt hệ thống âm điệu, đặc điểm ngữ điệu so sánh, và đánh giá trạng thái gần như tàn phai của các vị trí.
+[^6]: [Wikipedia: Tiếng Hakka tại Đài Loan](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E5%AE%A2%E5%AE%B6%E8%AA%9E) — Tổng hợp tỷ lệ phân bố bốn phương ngữ chính, sự khác biệt hệ thống thanh điệu, so sánh đặc điểm ngữ âm và đánh giá tình trạng nguy cấp của từng phương ngữ.
 
-[^7]: [Quỹ truyền thông công cộng Hakka: Báo cáo khảo sát toàn quốc về dân số và ngôn ngữ Hakka — chênh lệch 5 năm](https://www.hpcf.tw/2022/03/31/%E3%80%90%E5%AE%A2%E5%AE%B6%E8%AA%BF%E6%9F%A5%E7%B3%BB%E5%88%971%E3%80%91%E7%9D%BD%E9%81%955%E5%B9%B4%E3%80%8C%E5%85%A8%E5%9C%8B%E5%AE%A2%E5%AE%B6%E4%BA%BA%E5%8F%A3%E8%AA%9E%E8%A8%80%E8%AA%BF%E6%9F%A5/) — Phân tích đầy đủ dữ liệu khảo sát năm 2021 (năm 110), bao gồm dân số người Hakka 4,669 nghìn (19,8%), khả năng nghe tiếng Hakka giảm từ 64,3% xuống còn 56,4%, khả năng nói giảm từ 46,8% xuống còn 38,3%, và so sánh sự khác biệt giữa khu vực được xác định và không phải.
+[^7]: [Quỹ Truyền thông Công cộng Hakka: Sau 5 năm, "Khảo sát ngôn ngữ và dân số Hakka toàn quốc" đã công bố — Sự đồng nhất bản sắc tăng lên, khả năng nghe nói tiếp tục suy giảm](https://www.hpcf.tw/2022/03/31/%E3%80%90%E5%AE%A2%E5%AE%B6%E8%AA%BF%E6%9F%A5%E7%B3%BB%E5%88%971%E3%80%91%E7%9D%BD%E9%81%955%E5%B9%B4%E3%80%8C%E5%85%A8%E5%9C%8B%E5%AE%A2%E5%AE%B6%E4%BA%BA%E5%8F%A3%E8%AA%9E%E8%A8%80%E8%AA%BF%E6%9F%A5/) — Phân tích dữ liệu đầy đủ từ cuộc khảo sát toàn quốc năm 2021 (năm Dân Quốc thứ 110), bao gồm dân số Hakka 4,669 triệu người (19,8%), khả năng nghe giảm từ 64,3% xuống 56,4%, khả năng nói giảm từ 46,8% xuống 38,3%, và so sánh sự khác biệt giữa trong và ngoài khu vực trọng điểm phát triển văn hóa Hakka.
 
-[^8]: [Quỹ truyền thông công cộng Hakka: Khảo sát toàn quốc về dân số và ngôn ngữ Hakka (dữ liệu thanh thiếu niên)](https://www.hpcf.tw/2022/03/31/%E3%80%90%E5%AE%A2%E5%AE%B6%E8%AA%BF%E6%9F%A5%E7%B3%BB%E5%88%971%E3%80%91%E7%9D%BD%E9%81%955%E5%B9%B4%E3%80%8C%E5%85%A8%E5%9C%8B%E5%AE%A2%E5%AE%B6%E4%BA%BA%E5%8F%A3%E8%AA%9E%E8%A8%80%E8%AA%BF%E6%9F%A5/) — Cùng một khảo sát năm 2021, dữ liệu chi tiết về thanh thiếu niên: khả năng nghe tiếng Hakka của thanh thiếu niên tăng từ 12,3% lên 18,6%, là tín hiệu tích cực đầu tiên trong thế hệ trẻ sau hai mươi năm triển khai giảng dạy ngôn ngữ mẫu.
+[^8]: [Quỹ Truyền thông Công cộng Hakka: Khảo sát ngôn ngữ và dân số Hakka toàn quốc (Dữ liệu thanh thiếu niên)](https://www.hpcf.tw/2022/03/31/%E3%80%90%E5%AE%A2%E5%AE%B6%E8%AA%BF%E6%9F%A5%E7%B3%BB%E5%88%971%E3%80%91%E7%9D%BD%E9%81%955%E5%B9%B4%E3%80%8C%E5%85%A8%E5%9C%8B%E5%AE%A2%E5%AE%B6%E4%BA%BA%E5%8F%A3%E8%AA%9E%E8%A8%80%E8%AA%BF%E6%9F%A5/) — Dữ liệu phân tách cho thanh thiếu niên trong cùng cuộc khảo sát năm 2021: khả năng nghe tiếng Hakka của độ tuổi 13-18 tăng từ 12,3% lên 18,6%, là tín hiệu tích cực đầu tiên ở thế hệ trẻ sau hai mươi năm thực hiện chính sách dạy tiếng mẹ đẻ.
 
-[^9]: [Báo 500 lần: Từ bản ghi âm đến giải Nhạc sĩ quốc gia — nhóm nhạc "Linh sinh học" Linh Sinh Học × Linh Sinh Học, chế tác lời từ đồng bằng](https://500times.udn.com/wtimes/story/12670/6287749) — Phỏng vấn sâu Linh Sinh Học và Linh Sinh Học về nguồn gial hợp tác (năm 1994 đóng góp cho chiến dịch phản đối chương trình bảo tồn hồ thủy điện), triết lý sáng tác, và phương pháp của Linh Sinh Học viết lời như "giống như làm nông nghiệp".
+[^9]: [United Daily News Special Collection: Từ ghi âm dã chiến đến giải Kim Khúc — Lâm Sinh Tường × Chung Vĩnh Phong của "Ban nhạc Sinh Tường", mài giũa lời nhạc từ đất đai](https://500times.udn.com/wtimes/story/12670/6287749) — Phỏng vấn sâu về nguồn gốc hợp tác của Lâm Sinh Tường và Chung Vĩnh Phong (quyên góp cho phong trào chống đập thủy điện Mỹ Nao năm 1994), triết lý sáng tác, và phương pháp luận "viết lời như làm ruộng" của Chung Vĩnh Phong.
 
-[^10]: [Taiwan Beats: Kỷ niệm 15 năm album "Đoàn kịch bản ca bước"](https://zh.taiwanbeats.tw/archives/17508) — Ghi lại cách ban nhạc Công nghiệp hợp tác xã trong năm 2001 đã dùng câu chuyện một người trẻ trở về quê hương "A Hành" để kể về thực tế nông thôn các năm 90 — các vấn đề như đối tác ngoại quốc, sử dụng hoá chất nông nghiệp và mất đất — được xã hội hóa thành thơ ca bằng tiếng Hakka.
+[^10]: [Taiwan Beats: Kỷ niệm 15 năm album huyền thoại "Cúc Hoa Dạ Hành Quân"](https://zh.taiwanbeats.tw/archives/17508) — Ghi lại cách ban nhạc Giao Công vào năm 2001 đã dùng câu chuyện về thanh niên về quê A Thành để dệt nên bản sử thi Rock Hakka về các vấn đề thực tế của nông thôn thập niên 90 như vợ ngoại quốc và thuốc trừ sâu.
