@@ -1,11 +1,11 @@
 ---
-title: "Taiwan's Shoe-Off Rule: A Household Boundary Without a Genkan"
-description: 'From Japanese colonial residences to indoor slippers, schools, and cultural venues, how Taiwanese people turn a door with no fixed form into a negotiable boundary between indoors and outdoors.'
+title: "Taiwan's Indoor Shoe Removal: No Genkan, Yet Still a Boundary of Home"
+description: 'The daily habit of Taiwanese people removing shoes upon entering a home was not always this way: residential research comparing 29 modern housing cases in Taiwan and Japan points out that the genkan and the public-private boundary of shoe removal were only brought to Taiwan during the Japanese colonial period through Japanese-style residences. Taiwanese entryways often lack the Japanese-style level difference; the boundary is instead drawn by shoe cabinets, tiles, and indoor slippers. From story museums and literature halls to meditation halls and elementary school computer classrooms, the same act is given reasons of preservation, quiet, and order. Taiwan is more like "half shoe removal"; that line of home does not rely on architectural level differences, sometimes depending only on a word from the host.'
 date: 2026-08-16
 category: 'Lifestyle'
 tags:
   [
-    'Lifestyle',
+    'Lifestyle Habits',
     'Housing',
     'Genkan',
     'Indoor Slippers',
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣進屋脫鞋.md'
-sourceCommitSha: '93e572f8d'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:4b052a359a9d9447'
 sourceBodyHash: 'sha256:3fe6546421aedaf5'
-translatedAt: '2026-09-11T13:12:05+08:00'
+translatedAt: '2026-12-16T09:12:03.433558+00:00'
 ---
 
 # Taiwan's Shoe-Off Rule: A Household Boundary Without a Genkan

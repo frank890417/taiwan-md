@@ -1,20 +1,20 @@
 ---
-title: "Taiwan's MRT Development History: An Urban Evolution Written in Blood and Money"
-description: "A 209-metric-ton steel beam fell from the sky, claiming 4 lives, with NT$1.64 billion in compensation; even the Taipei MRT with the highest ridership cannot cover its operating costs with fare revenue alone — the true cost behind Taiwan's MRT systems"
+title: "History of Taiwan's MRT Development: An Urban Evolution Written in Blood and Money"
+description: "Taiwan's urban mass transit is an evolution written in blood and money: before the Wuzhi Line opened in 1996, two train fires occurred; a legal battle with French company Matra lasted over twelve years, resulting in the Taipei City Government losing the lawsuit and paying NT$1.64 billion in 2005; in 2015, a 209-ton steel beam for Taichung's Green Line fell during peak hours, claiming four lives. Even the Taipei MRT, with the highest ridership, could not cover its NT$18 billion operating costs with its NT$16.74 billion fare revenue in 2019, relying instead on advertising and rental income to turn a profit. With over NT$1 trillion already spent on completed lines across Taiwan, another 20+ routes are under construction or evaluation requiring an additional NT$1.1 trillion—Taiwan is betting the next 30 years of tax revenue on an uncertain urban vision."
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
   [
     'MRT',
-    'MRT',
+    'Mass Rapid Transit',
     'Transportation',
     'Taipei',
     'Kaohsiung',
     'Taoyuan',
     'Taichung',
     'Urban Development',
-    'Life',
-    'Occupational Safety',
+    'Lifestyle',
+    'Industrial Safety',
     'Finance',
   ]
 subcategory: '交通與移動'
@@ -26,10 +26,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:d899977bf03dba22'
 sourceBodyHash: 'sha256:f811f7974ab8aa39'
-translatedAt: '2026-12-02T11:37:02.452261+00:00'
+translatedAt: '2026-12-16T09:04:52.717761+00:00'
 ---
 
 # Taiwan's MRT Development History: An Urban Evolution Written in Blood and Money

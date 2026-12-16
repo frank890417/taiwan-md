@@ -1,17 +1,10 @@
 ---
 title: 'Night Market Economics: A Brandless Commercial Miracle'
-description: "Explore how Taiwan's night markets create an economic miracle with nearly NT$400 billion in annual output without brands, decor, or fixed locations."
+description: 'The economy of brandless roadside stalls is a phenomenon that defies traditional business theories yet serves as an official tourism calling card. In 2023, 233,000 stalls across Taiwan generated approximately NT$395.4 billion in revenue, supporting 470,000 families. A single example is Fengjia Night Market, which achieved NT$9.39 billion in revenue in 2017; furthermore, 7 out of the 37 Michelin Bib Gourmand recommendations in Taipei for 2025 are night market street foods. Through influencer videos, Google reviews, and queuing crowds, they have formed a zero-budget marketing ecosystem. However, between 2018 and 2023, the number of stalls across Taiwan decreased by nearly 100,000, as food safety concerns and an aging workforce drive a transformation toward a "quality over quantity" model. The commercial truth validated by night markets is old-fashioned: what makes customers line up is not a brand, but value.'
 date: 2026-03-21
 category: 'Economy'
 tags:
-  [
-    'Economics',
-    'Night Markets',
-    'Taiwan',
-    'Business Models',
-    'Tourism',
-    'Street Food',
-  ]
+  ['Economics', 'Night Market', 'Taiwan', 'Business Model', 'Tourism', 'Snacks']
 subcategory: '經濟發展'
 author: 'Taiwan.md'
 featured: false
@@ -35,10 +28,10 @@ datasets:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/夜市經濟學.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:da244b88fbe07468'
 sourceBodyHash: 'sha256:98c5fe7951ec5d9d'
-translatedAt: '2026-12-02T14:53:08+08:00'
+translatedAt: '2026-12-16T09:37:32.490354+00:00'
 ---
 
 > Every evening at six o'clock, 233,000 stalls across Taiwan light up simultaneously. There is no unified branding, no luxury decor, and not even fixed locations; yet these seemingly "unprofessional" little stalls generate nearly NT$400 billion in annual output and support 470,000 families. This is the strangest business model in the world, and Taiwan's most successful economic experiment.

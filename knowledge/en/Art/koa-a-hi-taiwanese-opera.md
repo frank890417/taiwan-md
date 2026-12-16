@@ -1,10 +1,9 @@
 ---
-title: 'Taiwanese Opera: From Yilan Temple Courtyards into Television, and Back to the People'
-description: 'How the luodi sao (ground-sweeping performances) in Yilan temple courtyards at the end of the 19th century entered commercial theaters in the 1920s, passed through the Kominka period and the television golden age, and finally returned to the theater, digital preservation, and the next generation of audiences.'
+title: 'Gezai Opera: From Yilan Temple Courtyards to Television, and Back to the People'
+description: 'Born in the temple courtyards of Yilan, this form of opera began in the late 19th century as a grassroots performance without stages or elaborate makeup. It entered commercial theaters in the 1920s, navigated through the era of Kominka and the post-war peak of Taiwanese opera, and was subsequently transformed by radio, film, and television. Between 1966 and 1980, Yang Li-hua performed in over a hundred television Gezai operas. Yilan Local Gezai was inscribed as an important traditional performing art in 2012, and Taipei City announced Yang Li-hua as a preservationist in 2024. Its most counterintuitive survival strategy is to preserve itself through change: what is preserved is not just the repertoire, but the singing, chanting, colloquial dialogue, footwork, hand gestures, and the ability to perform as a living art that responds instantly to the audience.'
 date: 2026-08-20
 category: 'Art'
-tags:
-  ['Taiwanese Opera', 'Local Gezaixi', 'Yilan', 'Traditional Performing Arts']
+tags: ['Gezai Opera', 'Local Gezai', 'Yilan', 'Traditional Performing Arts']
 subcategory: '表演藝術'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +13,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/歌仔戲.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:2040ccc7373956b8'
 sourceBodyHash: 'sha256:d6f56dc6ecb9a820'
-translatedAt: '2026-11-05T19:45:57+08:00'
+translatedAt: '2026-12-16T09:27:03.756761+00:00'
 ---
 
 > **30-Second Overview:** Taiwanese Opera did not begin in a theater, but with the luodi sao in Yilan temple courtyards at the end of the 19th century. It entered commercial theaters in the 1920s, then passed through radio, film, and television, surviving by constantly changing stages. Preserving it today cannot mean only preserving play titles; it must also preserve the performers' singing and recitation, spoken lines, footwork and hand gestures, and the ability to respond instantly to the audience below the stage.

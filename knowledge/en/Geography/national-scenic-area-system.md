@@ -1,11 +1,11 @@
 ---
-title: "Taiwan's National Scenic Area System"
-description: 'A "national-level" tourism-first experiment: how 13 scenic areas navigate between conservation and development'
+title: 'Taiwan National Scenic Area System'
+description: "A system of scenic areas centered on tourism development. Starting with the Northeast Coast in 1984, the system now covers approximately 700,000 hectares across 13 land and maritime scenic areas, 11 of which were established between 1995 and 2005. Unlike National Parks, which focus on ecological conservation, these scenic areas are managed by the Tourism Administration of the Ministry of Transportation and Communications, with tourism as their primary mission. For example, Alishan attracted 5.47 million visitors in 2023, generating approximately NT$11.8 billion in tourism revenue; meanwhile, in Cingjing, only 34 out of 134 homestays are legal, leading to sewage being discharged directly into the Zhuoshui River. Balancing profit with protection has been the greatest management challenge for Taiwan's tourism industry over the past 40 years."
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'National Scenic Areas',
+    'National Scenic Area',
     'Tourism Policy',
     'Environmental Conservation',
     'Sustainable Tourism',
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣國家風景區系統.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:843b11dd2d549d80'
 sourceBodyHash: 'sha256:4e1aac3f956352d4'
-translatedAt: '2026-10-08T09:35:13+08:00'
+translatedAt: '2026-12-16T09:42:14.513562+00:00'
 ---
 
 # Taiwan's National Scenic Area System

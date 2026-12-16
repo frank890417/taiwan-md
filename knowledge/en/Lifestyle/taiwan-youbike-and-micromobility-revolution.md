@@ -1,9 +1,9 @@
 ---
-title: 'Taiwan YouBike Culture and the Urban Micromobility Revolution'
-description: "From 'last mile' to daily infrastructure: how YouBike used small pricing, dense station networks, and real-time dispatch to reshape Taiwan's urban movement habits and relationship with time."
+title: "Taiwan's YouBike Culture and the Micro-mobility Revolution"
+description: "Taiwan's urban public bicycle system has evolved from a supporting role, bridging the first and last mile of the MRT, into a default option for daily commuting: in 2023, Taipei recorded 46 million rentals, and in March 2024, it reached a new single-day high of 207,000 trips. A minimum rental fee of NT$5 caused weekday usage to drop by 14% and weekend usage by 43%, with the turnover rate falling from 10.4 to 8.0; however, after restoring the first 30 minutes of free usage, daily trips once again approached or exceeded 190,000. While bike availability is around 90%, commuters often find they cannot rent one, as averages fail to solve the problem during those critical 10-minute peak windows. As bicycles become essential infrastructure, what cities must redistribute is that single minute everyone needs them."
 date: 2026-04-14
 category: 'Lifestyle'
-tags: ['YouBike', 'urban transport', 'green mobility', 'micromobility']
+tags: ['YouBike', 'Urban Transportation', 'Green Transit', 'Micro-mobility']
 subcategory: '交通與移動'
 author: 'Wilson Chen'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Lifestyle/台灣YouBike文化與城市微交通革命.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:71377fcdfb99db3b'
 sourceBodyHash: 'sha256:b4c2bbb618fa4629'
-translatedAt: '2026-11-04T18:10:33.846621+00:00'
+translatedAt: '2026-12-16T09:55:44.063716+00:00'
 ---
 
 > **30-second overview:**

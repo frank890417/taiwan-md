@@ -1,27 +1,28 @@
 ---
-title: Taiwan Theater and Performing Arts
-category: Art
+title: 'Taiwanese Theater and Performing Arts'
+description: "From Cloud Gate Dance Theatre to Weiwuying, Taiwan's theaters prove that this small island can create world-class art. In 1973, 26-year-old literature student Lin Hwai-min founded Cloud Gate Dance Theatre, the first contemporary dance company in the Chinese-speaking world, which has performed over 1,700 shows on more than 200 stages globally over the past 50 years; in 1986, Wu Hsing-kuo made Shakespeare speak Chinese through the Peking Opera 'The Kingdom of Desire,' leading Contemporary Legend Theatre to become the only Taiwanese group to enter the world's three major arts festivals; Lanling Theatre ignited the spark of small theaters before the lifting of martial law, while the National Theater & Concert Hall and Weiwuying completed the performance venue map across northern and southern Taiwan. Their success is not imitation, but integration."
+date: 2026-03-22
+category: 'Art'
 tags:
   [
-    theater,
-    performing arts,
-    dance,
-    Cloud Gate Dance Theatre,
-    Contemporary Legend Theatre,
+    'theater',
+    'performing arts',
+    'dance',
+    'Cloud Gate Dance Theatre',
+    'Contemporary Legend Theatre',
   ]
-description: How a 26-year-old literature student created the Chinese-speaking world's first contemporary dance company, and how Peking opera performers made Shakespeare speak Chinese
-date: 2026-03-22
+subcategory: '文學'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-22
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣劇場與表演藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:cddfbcb9ade43ff2'
 sourceBodyHash: 'sha256:0f8dee8662286dcf'
-translatedAt: '2026-06-16T17:10:15Z'
-author: 'Taiwan.md'
-featured: false
+translatedAt: '2026-12-16T09:46:16.531408+00:00'
 ---
 
 # Taiwan Theater and Performing Arts: How a Small Island Shook the World Stage

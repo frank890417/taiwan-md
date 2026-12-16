@@ -1,15 +1,15 @@
 ---
-title: "Taiwan's Urban Development and the Rural-Urban Divide"
-description: '70 years transformed Taiwan from agricultural island to urban island: The light and shadow of six special municipalities concentrating 70% of the population'
+title: "Taiwan's Urban Development and Urban-Rural Disparity"
+description: "Post-war, Taiwan transformed from an agricultural island into an urban island. Its urbanization rate rose from 24% in 1950 to 78% in 2020, completing the transition in 50 years at rocket speed. After the formation of the six special municipalities in 2010, 70% of the population crowded onto 30% of the land, contributing 72% of tax revenue; Taichung even surpassed Taipei in 2023 to become the second-largest city. However, Taipei's housing price-to-income ratio is 15.86 times; Yunlin lost 150,000 people over 30 years; and in 2023, 47 elementary schools across Taiwan had fewer than 50 students. The urban-rural gap is a necessity of development, not destiny; the key is to turn disparity into difference, allowing rural areas to find their own value positioning."
 date: 2026-03-21
 category: 'Geography'
 tags:
   [
-    'urban development',
-    'rural-urban divide',
-    'six municipalities',
-    'population migration',
-    'regional development',
+    'Urban Development',
+    'Urban-Rural Disparity',
+    'Six Special Municipalities',
+    'Population Migration',
+    'Regional Development',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣都市發展與城鄉差距.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:bfa78a33fd163a9a'
 sourceBodyHash: 'sha256:aa0440f383f174b1'
-translatedAt: '2026-11-05T05:44:49.665652+00:00'
+translatedAt: '2026-12-16T09:33:22.602521+00:00'
 ---
 
 # Taiwan's Urban Development and the Rural-Urban Divide
