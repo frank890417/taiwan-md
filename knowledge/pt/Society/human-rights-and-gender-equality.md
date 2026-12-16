@@ -1,15 +1,15 @@
 ---
-title: 'Direitos humanos e igualdade de gênero'
-description: 'O percurso taiwanês em direitos humanos e igualdade de gênero, da repressão autoritária ao papel de liderança asiática'
+title: 'Direitos Humanos e Igualdade de Gênero'
+description: 'A transição dos direitos humanos em Taiwan passou pelo período de lei marcial e terror branco entre 1949 e 1987; em 2009, os dois pactos internacionais foram incorporados ao direito interno e, em 2017, estabeleceu-se o sistema jurídico de justiça transicional. Em 2019, tornou-se o primeiro país da Ásia a legalizar o casamento entre pessoas do mesmo sexo; em 2020, os juízes do Tribunal Constitucional declararam o crime de adultério inconstitucional; e em 2023, permitiu-se que casais do mesmo sexo adotem conjuntamente filhos sem laços consanguíneos. O movimento #MeToo também impulsionou as reformas das três leis de igualdade de gênero; contudo, questões como a alteração de documentos para pessoas transgênero, a autonomia dos povos indígenas e os direitos dos trabalhadores migrantes ainda geram controvérsias, mostrando que o progresso das liberdades civis é sempre acompanhado por desafios de igualdade ainda não resolvidos.'
 date: 2026-03-17
 category: 'Society'
 tags:
   [
     'Sociedade',
-    'Direitos humanos',
-    'Igualdade de gênero',
-    'Casamento entre pessoas do mesmo sexo',
-    'Justiça transicional',
+    'Direitos Humanos',
+    'Igualdade de Gênero',
+    'Casamento Homoafetivo',
+    'Justiça Transicional',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/人權與性別平等.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:154996399630e9d4'
 sourceBodyHash: 'sha256:2e750ef70b22356f'
-translatedAt: '2026-09-19T11:59:08+08:00'
+translatedAt: '2026-12-16T06:15:31.911991+00:00'
 ---
 
 # Direitos humanos e igualdade de gênero

@@ -1,15 +1,15 @@
 ---
 title: 'EggPlantEgg'
-description: "EggPlantEgg, com seu 'romantismo taiwanês', conseguiu transformar a música popular em taiês, liberando-a das tradições melancólicas, para integrá-la à vida moderna e à identidade cultural de Taiwan. Seu sucesso nas mídias sociais e no cenário musical trouxe uma renovação contemporânea para a tradição, tornando-se um símbolo cultural importante da ilha."
+description: 'Banda de rock romântico estilo taiwanês, EggPlantEgg formada em 2012 em Taipei, abriu mercado para nova geração com canções em taiwanês e narrativas de playboy. Em 2017, o primeiro álbum "Cartoon Character" ganhou o 29º Golden Melody Award de Melhor Artista Novo e Melhor Álbum em Taiwanês; a trilogia de videoclipes "Playboy" transformou o playboy em símbolo de lealdade e profundo afeto. Em 2022, novamente com a música-tema do filme "When a Man Loves a Woman" "Love Is Greater Than I Imagined" ganhou Canção do Ano, mas no mesmo ano a banda entrou em hiato temporário devido a danos nas cordas vocais do vocalista. Eles fizeram com que canções em taiwanês não fossem apenas melancólicas, mas também pudessem ser rock e românticas; porém, o futuro da banda é incerto, não há resposta se o capítulo continuará.'
 date: 2026-04-05
 category: 'Music'
 tags:
   [
-    'Música Independente',
-    'Prêmios Golden Melody',
-    'Música Popular em Taiês',
-    'Trilogia do Bandido',
-    'Cultura de Taiwan',
+    'Música independente',
+    'Golden Melody Awards',
+    'Música pop em taiwanês',
+    'Trilogia do Playboy',
+    'Cultura taiwanesa',
     'Rock',
   ]
 subcategory: '流行音樂'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Music/茄子蛋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:1be7230ba8a26470'
 sourceBodyHash: 'sha256:448d367a49551ee8'
-translatedAt: '2026-11-04T16:03:33.206065+00:00'
+translatedAt: '2026-12-16T06:21:00.292993+00:00'
 ---
 
 # EggPlantEgg

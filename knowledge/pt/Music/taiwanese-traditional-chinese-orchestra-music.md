@@ -1,14 +1,14 @@
 ---
-title: 'Música Nacional da China (Guoyue) na Ilha: O Som da Ilha Crescido nos Instrumentos Chineses'
-description: 'O erhu e o pipa, que chegaram cruzando o mar em 1949, tocam o canto polifônico de oito vozes do povo Bunun setenta anos depois. Como a Guoyue de Taiwan evoluiu de símbolo da ortodoxia política para um gênero musical distinto daquele do outro lado do estreito.'
+title: 'Música Tradicional de Taiwan: O som da ilha que brotou dos instrumentos chineses'
+description: 'A música tradicional que atravessou o mar tornou-se, após 1949 em Taiwan, mais do que um símbolo da "ortodoxia cultural chinesa", desenvolvendo gradualmente sua própria voz insular. A Orquestra de Música Tradicional de Taipei foi fundada em 1979, tornando a performance de música tradicional uma profissão em tempo integral pela primeira vez; já a Orquestra de Música Tradicional de Taiwan levou 28 anos para se consolidar, desde sua origem como um grupo experimental universitário em 1984 até sua nomeação oficial em 2012. Su Wen-ching escreveu sobre Kinmen em "A Lenda do Rei Leão"; enquanto a obra encomendada pela Orquestra de Música Tradicional de Taiwan, "Atravessando as Montanhas", promoveu um diálogo entre a música do povo Bunun e a instrumentação tradicional, gerando também debates sobre apropriação cultural. O Erhu e o Pipa permanecem os mesmos, mas o repertório mudou das bacias dos rios Amarelo e Yangtzé para a brisa marinha de Kinmen e a Cordilheira Central.'
 date: 2026-04-03
 category: 'Music'
 tags:
   [
-    'Guoyue',
     'Música Tradicional',
-    'Orquestra Nacional de Taiwan de Taipei',
-    'Música Étnica',
+    'Música Tradicional Chinesa',
+    'Orquestra de Música Tradicional de Taipei',
+    'Etnomusicologia',
     'Fusão Cultural',
   ]
 subcategory: '傳統音樂'
@@ -18,15 +18,19 @@ featured: false
 lastVerified: 2026-04-03
 lastHumanReview: true
 sporeLinks:
-  [
-    "{'id': 4, 'platform': 'threads', 'date': '2026-04-04', 'url': 'https://www.threads.com/@taiwandotmd/post/DWtoAI1k8Xf'}",
-    "{'id': 5, 'platform': 'x', 'date': '2026-04-04', 'url': 'https://x.com/taiwandotmd/status/2040438911697379383'}",
-  ]
+  - id: 4
+    platform: 'threads'
+    date: '2026-04-04'
+    url: 'https://www.threads.com/@taiwandotmd/post/DWtoAI1k8Xf'
+  - id: 5
+    platform: 'x'
+    date: '2026-04-04'
+    url: 'https://x.com/taiwandotmd/status/2040438911697379383'
 translatedFrom: 'Music/台灣國樂.md'
-sourceCommitSha: 'dd39065b2'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:e1bc3aa8197e4184'
 sourceBodyHash: 'sha256:c0bd2cc77ca9d51c'
-translatedAt: '2026-07-26T23:43:20+08:00'
+translatedAt: '2026-12-16T05:47:56.984497+00:00'
 ---
 
 # Música Nacional da China (Guoyue) na Ilha: O Som da Ilha Crescido nos Instrumentos Chineses

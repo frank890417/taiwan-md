@@ -1,17 +1,17 @@
 ---
-title: 'Justiça Ambiental e Controvérsias NIMBY em Taiwan'
-description: 'Explora a distribuição desigual de encargos ambientais em Taiwan, desde incineradores e resíduos nucleares até a indústria petroquímica, analisando conflitos NIMBY, desigualdade ambiental e questões de justiça social.'
+title: 'Justiça ambiental e conflitos NIMBY em Taiwan'
+description: 'A distribuição de riscos ambientais conecta os conflitos NIMBY de Taiwan envolvendo incineradores, resíduos nucleares e a indústria petroquímica. Na década de 1990, a política de "um incinerador por condado/cidade" provocou protestos; em 1982, a Taipower estabeleceu um depósito de resíduos radioativos de baixo nível em Orchid Island (Lanyu) sob o pretexto de uma "fábrica de conservas de peixe", e o povo Tao (Yami) protesta há 40 anos, enquanto os resíduos nucleares ainda aguardam remoção; o Complexo Petroquímico de Mailiao (Sixth Naphtha Cracker) gera receita anual superior a NT$2 trilhões, mas os moradores vizinhos arcam com poluição e riscos à saúde. A questão não é apenas onde as instalações são construídas, mas quem se beneficia, quem arca com os ônus e se os grupos vulneráveis podem participar informadamente na tomada de decisões.'
 date: 2026-03-20
 category: 'Society'
 tags:
   [
-    'justiça ambiental',
-    'efeito NIMBY',
-    'desigualdade ambiental',
-    'justiça social',
-    'incineradores',
-    'resíduos nucleares',
-    'indústria petroquímica',
+    'Justiça ambiental',
+    'Efeito NIMBY',
+    'Desigualdade ambiental',
+    'Justiça social',
+    'Incinerador',
+    'Resíduos nucleares',
+    'Indústria petroquímica',
   ]
 subcategory: '社會運動'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣環境正義與鄰避爭議.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:fde226895a6b4ce1'
 sourceBodyHash: 'sha256:a1ad7c8705807524'
-translatedAt: '2026-07-28T06:15:59+08:00'
+translatedAt: '2026-12-16T05:52:20.889699+00:00'
 ---
 
 # Justiça Ambiental e Controvérsias NIMBY em Taiwan

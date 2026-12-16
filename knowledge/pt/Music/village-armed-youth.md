@@ -1,34 +1,34 @@
 ---
-title: 'Jovens Armados da Vila'
-description: 'Jiang Yu-ta e sua música folclórica cantaram por dez anos nas manifestações, depois voltaram para sua terra natal em Changhua, perdendo a capacidade criativa por dois anos — ele disse que foi isso que tornou sua revolução mais intensa.'
+title: 'Juventude Armada Rural'
+description: 'Banda de folk do movimento pela terra, a Juventude Armada Rural foi fundada em 2007 por Jiang Yuda, natural de Tianzhong, Changhua. Cantaram do Sanatório Losheng, pela tribo Sanying, até a farmácia Zhang em Dapu, Miaoli. Em 2014, "Cidade que Perdeu a Memória" ganhou o prêmio de melhor single folk no Golden Indie Music Awards; após Ahda retornar a Ershui, Changhua, em 2015, ele passou dois anos sem conseguir escrever uma única música, até que em 2017 "Raízes" foi indicado ao Golden Melody Award de melhor álbum em taiwanês e álbum do ano. Para ele, deixar as ruas não é sair de cena: manter no campo os sons do campo que estão desaparecendo, assim como cantar na Ketagalan Boulevard naquela época, é a mesma coisa, e também uma revolução mais focada.'
 date: 2026-04-27
 category: 'Music'
-subcategory: '獨立與搖滾'
 tags:
   [
-    'Jovens Armados da Vila',
-    'Jiang Yu-ta',
-    'A-dá',
-    'Folclore',
+    'Juventude Armada Rural',
+    'Jiang Yuda',
+    'Ahda',
+    'Folk',
     'Movimento Social',
-    'Questões Agrícolas',
-    'Instituto de Lazer de Saúde',
-    'Evento de Dapu',
+    'Questões Fundiárias',
+    'Sanatório Losheng',
+    'Incidente de Dapu',
     'Música Independente',
-    'Prêmio Golden Melody',
+    'Golden Melody Awards',
   ]
+subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-27
 lastHumanReview: false
-readingTime: 8min
+readingTime: '8min'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/農村武裝青年.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:eb6f1df3d28721d6'
 sourceBodyHash: 'sha256:a7bd89eaeb441ced'
-translatedAt: '2026-07-25T17:25:36+08:00'
+translatedAt: '2026-12-16T06:09:58.327639+00:00'
 ---
 
 # Jovens Armados da Vila

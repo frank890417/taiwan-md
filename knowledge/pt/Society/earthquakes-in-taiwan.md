@@ -1,15 +1,15 @@
 ---
-title: 'Terremotos: a memória insular de dançar com o boi da terra'
-description: "Por que os estrangeiros ficam apavorados, enquanto os taiwaneses só se importam se o macarrão instantâneo passou do ponto? Do 'pelo brotando da terra' da era Qing aos 102 segundos do 921, veja como esta ilha internalizou o desastre no cotidiano."
+title: 'Terremotos: Memórias de uma Ilha que Dança com o Touro da Terra'
+description: 'Situada na junção de placas tectônicas, Taiwan evoluiu de fenômenos estranhos durante o período colonial da Dinastia Qing para a lenda do "Touro da Terra se virando". Em 1897, o primeiro sismógrafo do Observatório de Taipei deu início à observação científica. O grande terremoto de Hsinchu-Taichung em 1935 causou 3.276 mortes; já o terremoto de Jiji (921) em 1999 sacudiu a ilha por 102 segundos, ceifando 2.415 vidas e transformando as normas de construção e prevenção de desastres. Dos exercícios escolares de "abaixar, cobrir e segurar" aos alertas nacionais via celular, a calma dos taiwaneses não é falta de medo, mas sim uma preparação para coexistir com os tremores.'
 date: 2026-04-17
 category: 'Society'
 tags:
   [
-    'cultura',
-    'cotidiano',
-    'história',
-    'memória de desastre',
-    'lenda do boi da terra',
+    'Cultura',
+    'Cotidiano',
+    'História',
+    'Memória de Desastres',
+    'Lenda do Touro da Terra',
   ]
 subcategory: '社會韌性'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/地震.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:eb48495c8ad7ee41'
 sourceBodyHash: 'sha256:58b5b912b5042f24'
-translatedAt: '2026-11-04T18:05:03.619110+00:00'
+translatedAt: '2026-12-16T06:12:41.060950+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Taiwan situa-se na fronteira de placas tectônicas, e terremotos são o destino desta ilha. Este artigo parte da lenda local do "boi da terra virando-se", atravessa os registros de anomalias da era Qing até a virada institucional do Grande Terremoto de 921, e explora como os taiwaneses passaram do medo à "calma", construindo no balanço uma resiliência防灾 de nível mundial.

@@ -1,30 +1,30 @@
 ---
-title: 'Relevo e Geologia'
-description: 'Uma ilha de 6 milhões de anos guarda memórias de 200 milhões de anos — o milagre da mais jovem cadeia orogênica do mundo e da mais intensa colisão de placas tectônicas'
-date: '2026-03-23'
-author: 'Taiwan.md'
+title: 'Topografia e Geologia'
+description: 'Na linha de frente da colisão de placas, esta ilha jovem de Taiwan, com cerca de 6 milhões de anos, preserva rochas antigas de mais de 200 milhões de anos. A Placa do Mar das Filipinas move-se 8,2 cm para noroeste todos os anos, enquanto a Cordilheira Central sobe cerca de 5 a 8 milímetros anualmente, criando cinco grandes cadeias montanhosas, 36 falhas ativas e mais de 150 áreas de fontes termais naturais. Taiwan registra cerca de 40.000 terremotos por ano, dos quais aproximadamente 1.000 são sentidos pela população. Do mármore de Taroko às fontes termais de lama de Guanziling, a geologia intensa é tanto uma fonte de desastres quanto de pesquisa científica, turismo e recursos geotérmicos; os taiwaneses devem aprender a coexistir com um planeta em constante elevação.'
+date: 2026-03-23
 category: 'Geography'
-subcategory: '氣候與溫泉'
 tags:
   [
     'Geografia',
     'Geologia',
     'Movimento de placas',
-    'Orogenia',
-    'Terremotos',
-    'Termas',
+    'Orogênese',
+    'Terremoto',
+    'Fontes termais',
   ]
-readingTime: '8'
-lastVerified: '2026-03-23'
-lastHumanReview: 'false'
+subcategory: '氣候與溫泉'
+author: 'Taiwan.md'
 featured: false
+lastVerified: 2026-03-23
+lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/地形與地質.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:1c19912f3b7cdf1b'
 sourceBodyHash: 'sha256:ff4a4e3156ba7d86'
-translatedAt: '2026-07-25T00:12:03+08:00'
+translatedAt: '2026-12-16T06:00:37.176224+00:00'
 ---
 
 > **Visão geral de 30 segundos:** Taiwan é uma das mais jovens cadeias orogênicas do mundo, mas preserva simultaneamente rochas antigas de mais de 200 milhões de anos.

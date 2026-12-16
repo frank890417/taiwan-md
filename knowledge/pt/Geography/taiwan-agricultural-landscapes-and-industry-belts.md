@@ -1,10 +1,10 @@
 ---
-title: 'Paisagens Agrícolas e Distribuição Industrial de Taiwan'
-description: 'A transformação da paisagem agrícola do norte ao sul, evidenciando a jornada de Taiwan de "celeiro taiwanês" para a "agricultura fina".'
+title: 'Paisagem agrícola e distribuição industrial de Taiwan'
+description: 'Uma ilha agrícola montanhosa, onde em 36.000 km² se distribuem plantações de chá no norte, celeiros no centro, pomares tropicais no sul e fazendas orgânicas em Hualien e Taitung. Changhua, Yunlin e Chiayi fornecem cerca de 30% do arroz de Taiwan; após a conclusão do Canal Chianan em 1930, a rotação de culturas trienal irrigou cerca de 150.000 hectares; a área de cultivo de jambu em Pingtung representa mais de 70% do total de Taiwan, e a produção de atemóia em Taitung corresponde a cerca de 90% do total de Taiwan. Diante do envelhecimento dos agricultores, da perda de terras agrícolas e de condições climáticas extremas, Taiwan está mudando da busca por volume para marcas, tecnologia e qualidade, buscando um novo equilíbrio para a segurança alimentar em terras limitadas.'
 date: 2026-03-18
 category: 'Geography'
 tags:
-  ['Agricultura', 'Paisagem', 'Indústria', 'Segurança Alimentar', 'Geografia']
+  ['Agricultura', 'Paisagem', 'Indústria', 'Segurança alimentar', 'Geografia']
 subcategory: '城市與人文地理'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -15,10 +15,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣農業地景與產業分布.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:88ba75169cfa45ae'
 sourceBodyHash: 'sha256:9f28d4872bf9c477'
-translatedAt: '2026-09-21T00:58:33+08:00'
+translatedAt: '2026-12-16T06:06:02.128448+00:00'
 ---
 
 # Paisagens Agrícolas e Distribuição Industrial de Taiwan
