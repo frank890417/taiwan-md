@@ -1,14 +1,14 @@
 ---
-title: 'Jiang Hui : chanteuse taïwanaise issue du nakashi de Beitou'
-description: "Jiang Hui (née Jiang Shu-hui en 1961 à Kaohsiung) déménage à 9 ans du jour au lendemain avec sa famille à Taipei, où elle se produit dans les nakashi de Beitou. En 1992, « La voix du cœur après l'alcool » s'écoule à 1,16 million d'exemplaires à Taïwan, devenant le seul album en taïwanais à franchir le million selon les records officiels. De 2000 à 2003, elle remporte quatre fois consécutives le Golden Melody Award de la meilleure chanteuse taïwanaise. Elle prend sa retraite en 2015, puis fait son retour en 2024 lors du gala de la fête nationale au Taipei Dome."
+title: 'Jody Chiang : la chanteuse de Hokkien issue du Nakasi de Beitou'
+description: "Chanteuse de musique Hokkien issue du Nakasi de Beitou, elle a commencé à chanter dans les rues avec sa famille dès l'âge de 9 ans lors d'un déménagement nocturne à Taipei. En 1992, son album « Les voix après l'ivresse » s'est vendu à 1,16 million d'exemplaires à Taïwan et plus de 3 millions dans le monde, ce qui en fait le seul album de musique Hokkien ayant dépassé le million d'exemplaires selon les registres officiels. Entre 2000 et 2003, elle a remporté quatre fois consécutives le prix de la meilleure interprète féminine de musique dialectale ou Hokkien aux Golden Melody Awards. Sa chanson « Après le retour à la maison » a été demandée plus de 7 millions de fois en KTV. Elle a pris sa retraite en 2015, scellant son micro dans un coffret en cristal, avant qu'il ne soit confirmé en 2024 qu'elle avait été diagnostiquée avec un cancer juste avant ses concerts. Elle fera son retour en octobre de la même année lors du gala de la fête nationale au Taipei Dome."
 date: 2026-03-28
 category: 'People'
 tags:
   [
-    'Jiang Hui',
-    'musique pop taïwanaise',
+    'Jody Chiang',
+    'musique pop Hokkien',
     'Golden Melody Awards',
-    'nakashi de Beitou',
+    'Nakasi de Beitou',
     'culture taïwanaise',
   ]
 subcategory: '音樂與表演'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 3
 curation: 'incubating'
 translatedFrom: 'People/江蕙.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:96851634cab2df15'
 sourceBodyHash: 'sha256:2198acf02b5a4cd9'
-translatedAt: '2026-11-02T02:24:44.554149+00:00'
+translatedAt: '2026-12-16T12:10:39.640416+00:00'
 ---
 
 # Jody Chiang : originaire des Nakasi de Beitou, l'interprète du seul album Hokkien au million d'exemplaires

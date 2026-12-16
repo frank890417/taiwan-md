@@ -1,14 +1,14 @@
 ---
 title: 'Jam Hsiao'
-description: "Il chante dans des restaurants folk depuis l'âge de 17 ans, perce en 2007 grâce à l'émission « Super Star », sort son premier album en 2008. En 2013, il remporte le Golden Melody Award du meilleur chanteur mandarin avec « 以愛之名 », puis développe sa carrière dans les groupes, le cinéma et sur les scènes des deux rives du détroit."
+description: "Chanteur originaire de Hualien, il a commencé à chanter dans des restaurants de folk dès l'âge de 17 ans. Il est devenu célèbre en 2007 lors d'une émission spéciale de l'émission « Super Star Avenue ». L'année suivante, son premier album lui a valu une nomination au Golden Melody Awards dans la catégorie Meilleur nouvel artiste. En 2013, il a remporté le prix du Meilleur chanteur de mandarin aux 24e Golden Melody Awards pour son titre « In the Name of Love ». Par la suite, il a formé le groupe LION, nommé dans la catégorie Meilleur groupe, et a remporté le prix du Meilleur nouvel acteur aux Hong Kong Film Awards pour un film dans lequel il jouait le rôle principal. Il organise régulièrement des tournées de concerts des deux côtés du détroit ; entre 2021 et 2024, ses multiples déclarations concernant son identité chinoise ont suscité des débats entre la Chine continentale et Taïwan."
 date: 2026-03-23
 category: 'People'
 tags:
   [
     'Musique',
-    'Pop',
+    'Musique pop',
     'Jazz',
-    'Super Star',
+    'Super Star Avenue',
     'Golden Melody Awards',
     'Dieu de la pluie',
   ]
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/蕭敬騰.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:355b524dbf4c0a8b'
 sourceBodyHash: 'sha256:ece7571131b43018'
-translatedAt: '2026-11-23T08:46:41+08:00'
+translatedAt: '2026-12-16T12:08:07.606674+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Jam Hsiao, né en 1987 à Hualien, chante dans des restaurants folk depuis l'âge de 17 ans. Il perce en 2007 grâce à l'émission « Super Star » (超級星光大道), signe l'année suivante avec Warner Music pour son premier album. En 2013, il remporte le Golden Melody Award du meilleur chanteur mandarin avec « 以愛之名 », puis forme un groupe, tourne dans des films, devient mentor d'émission, et se produit régulièrement en tournée sur les deux rives du détroit.

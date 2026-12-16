@@ -1,29 +1,30 @@
 ---
-title: 'Lee Ah-young'
-description: "L'une des représentantes du type « longue durée » parmi les cheerleaders coréennes, elle a transformé une forte visibilité en stabilité durable au sein du groupe Fubon, devenant un double pilier du terrain et du contenu commercial."
+title: 'Lee Ya-young'
+description: "Membre de la troupe de cheerleaders d'origine coréenne, elle a rejoint les Fubon Angels avec son expérience des ligues professionnelles en Corée. Grâce à sa présence constante au fil des saisons et un taux de participation élevé, elle est un exemple de support coréen qui « est toujours là » plutôt que de connaître une popularité éphémère à Taïwan. Pour la saison 2026, Fubon a mis en avant ses cinq piliers coréens comme récit d'ouverture ; lors de la conférence de presse de mars, elle s'est présentée aux côtés de plusieurs autres membres coréennes, se présentant en chinois et discutant de la répartition des rôles au sein du « groupe international ». Ses performances sont nettes, sa réactivité face à la caméra est rapide, et sa relation avec les fans repose sur un accompagnement à long terme. Sa valeur ne réside pas dans l'éclat d'un instant, mais dans une stabilité reproductible : le soutien coréen passe du statut d'objet de curiosité à celui d'élément institutionnalisé."
 date: 2026-05-13
+category: 'People'
 tags:
   [
-    'personnalités populaires',
-    'Lee Ah-young',
+    'Personnalités populaires',
+    'Lee Ya-young',
     'Corée du Sud',
-    'cheerleading',
+    'Cheerleaders',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
-readingTime: 9
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
-category: People
-translatedFrom: People/李雅英.md
-sourceCommitSha: '69b3afd91'
+readingTime: 9
+curation: 'incubating'
+translatedFrom: 'People/李雅英.md'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:1893791073a1e549'
 sourceBodyHash: 'sha256:c10dde5e8f5a2f8e'
-translatedAt: '2026-05-17T06:15:00Z'
-featured: false
+translatedAt: '2026-12-16T12:11:30.008982+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Lee Ah-young à Taïwan n'est pas le cas de quelqu'un qui « est devenu très populaire d'un coup », mais plutôt celui de quelqu'un qui « a toujours été là ». Son maintien saison après saison chez Fubon, avec une assiduité et une forte reconnaissance, a transformé les cheerleaders coréennes de sujets de conversation en éléments structurels du contenu sportif.

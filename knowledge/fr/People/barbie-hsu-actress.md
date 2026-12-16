@@ -1,17 +1,17 @@
 ---
-title: "Barbie Hsu : de l'espiègle adolescente à la reine inflexible du « deux morts, un blessé grave »"
-description: "Début en 1994 avec le groupe S.O.S, célébrité panasiatique en 2001 grâce à *Boys Over Flowers*, icône esthétique confirmée en 2005 avec *Beauty Queen*, décès en février 2025 à l'âge de 48 ans. Elle a opposé une quête obsessionnelle de la beauté au chaos de son existence, et dans la tourmente de son mariage, sa déclaration « deux morts, un blessé grave » est devenue l'un des témoignages les plus poignants des dilemmes auxquels font face les femmes contemporaines."
+title: 'Vivian Hsu : de la jeune fille espiègle à la reine résiliente marquée par « deux fausses couches et un accident grave »'
+description: "Actrice issue de l'animation télévisée, elle débute en 1994 avec sa sœur Dee Hsu au sein du groupe S.O.S. En 1997, elle rejoint l'émission « Entertainment Weekly ». En 2001, elle devient célèbre dans toute l'Asie pour son rôle de Shan Cai dans « Meteor Garden ». En 2005, elle publie « La Reine de la Beauté », qui est réédité sept fois en deux semaines avec plus de 800 000 exemplaires vendus, faisant d'elle une icône de la culture de la beauté. Après avoir rencontré Wang Xiaofei quatre fois et s'être mariée éclair en 20 jours, elle a, en 2024, révélé publiquement les traumatismes de son mariage en évoquant « deux fausses couches et un accident grave ». Elle est décédée en février 2025 à l'âge de 48 ans des suites d'une grippe compliquée par une pneumonie."
 date: 2026-04-28
 category: 'People'
 tags:
   [
-    'Barbie Hsu',
-    'Da S',
+    'Vivian Hsu',
+    'Big S',
     'Wang Xiaofei',
-    'Koo Jun-yup',
-    'Boys Over Flowers',
-    'Beauty Queen',
-    '100% Entertainment',
+    'DJ Koo',
+    'Meteor Garden',
+    'La Reine de la Beauté',
+    'Entertainment Weekly',
   ]
 subcategory: '電影與戲劇'
 author: 'idlccp1984'
@@ -22,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/徐熙媛.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:85fa468fad16ec09'
 sourceBodyHash: 'sha256:7ad4c339c52ad6fb'
-translatedAt: '2026-11-05T02:43:30.072752+00:00'
+translatedAt: '2026-12-16T11:57:25.223546+00:00'
 ---
 
 > **En 30 secondes :** Barbie Hsu (nom de scène Da S, « Grande S »), née en 1976, actrice, chanteuse et animatrice taïwanaise. En 1994, elle débute avec sa sœur Dee Hsu sous le nom de groupe S.O.S. En 2001, son rôle de « Shan Cai » dans _Boys Over Flowers_ la rend célèbre dans toute l'Asie. En 2005, son livre _Beauty Queen_ lance une tendance beauté. Après deux mariages, en 2024, sa déclaration « dix ans de mariage, deux morts, un blessé grave » choque le public. Le 2 février 2025, elle s'éteint à 48 ans d'une pneumonie compliquée par la grippe.

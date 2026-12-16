@@ -1,14 +1,14 @@
 ---
-title: 'Lee Ju-eun (李珠珢)'
-description: "De l'engouement pour la « déesse de l'IA » à son développement complet à Taïwan, son parcours redéfinit l'image des pom-pom girls coréennes dans la CPBL."
+title: 'Lee Ju-eun'
+description: "Membre de cheerleading d'origine coréenne, recrue sud-coréenne des Fubon Angels. Après avoir signé un contrat d'exclusivité avec Fubon en 2025, elle a choisi de rester en 2026 en concentrant pleinement sa carrière sur Taïwan. Lors de la conférence de presse de début de saison, elle a été visiblement émue en saluant les fans en chinois. Plutôt que de faire des apparitions éphémères à Taïwan, elle a intégré l'île au cœur de son parcours professionnel. Ses mouvements sont considérés comme un indicateur industriel pour comprendre l'écosystème des talents coréens, faisant évoluer leur modèle de « va-et-vient bilatéral » vers une « résidence prolongée à Taïwan » — ce qui pourrait être l'un des changements les plus importants de la culture populaire sportive taïwanaise de la fin des années 2020."
 date: 2026-05-13
 category: 'People'
 tags:
   [
     'Personnalités populaires',
-    'Lee Ju-eon',
+    'Lee Ju-eun',
     'Corée du Sud',
-    'Pom-pom girls',
+    'Cheerleading',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'People/李珠珢.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:451da618ddccb297'
 sourceBodyHash: 'sha256:4b9c8f80e4d299c5'
-translatedAt: '2026-08-04T14:32:57+08:00'
+translatedAt: '2026-12-16T12:02:46.958302+00:00'
 ---
 
 > **Aperçu en 30 secondes :** En 2025, Lee Ju-eun a signé un contrat d'agence complet avec les Fubon Guardians, et en 2026, elle a explicitement recentré ses activités professionnelles sur Taïwan. Son importance ne réside pas seulement dans son fort taux d'audience, mais dans le fait qu'elle fait passer le modèle des recrues coréennes d'un « va-et-vient bilatéral » à une « présence durable à Taïwan ».

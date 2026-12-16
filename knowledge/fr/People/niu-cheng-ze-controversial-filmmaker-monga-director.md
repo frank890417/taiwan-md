@@ -1,9 +1,9 @@
 ---
 title: 'Niu Cheng-ze'
-description: "Né à Taipei en 1966, Niu Cheng-ze commence sa carrière d'enfant acteur à 9 ans. Après avoir joué dans « L'Histoire de Xiao Bi », il devient réalisateur, marquant le succès de « Gangster » en 2010. En 2018, il est accusé de viol sur une collaboratrice ; condamné à 4 ans de prison en 2021, il est sorti en liberté conditionnelle en janvier 2025."
+description: "Réalisateur issu du cinéma pour enfants, né à Taipei en 1966, il a commencé sa carrière à l'âge de 9 ans. En 1983, il a été nommé au Golden Horse Award pour le meilleur acteur dans un second rôle pour « L'Histoire de Xiao Bi », un film considéré comme l'une des œuvres fondatrices du Nouveau Cinéma Taïwanais ; la même année, il a également joué dans « Les Gens de Feng-gui » d'Hou Hsiao-hsien. Il s'est ensuite reconverti en réalisateur, son film « Monga » de 2010 ayant dépassé les NT$ 200 millions au box-office, et « Military Paradise » en 2014 ayant abordé le sujet des maisons de plaisir dans l'armée. En novembre 2018, il a été accusé d'agression sexuelle sur une membre de l'équipe du film « Running Horse ». Poursuivi en justice en 2019, il a été condamné à 4 ans de prison ferme en 2021 et libéré en liberté conditionnelle en janvier 2025. Entre talent et controverse, ses œuvres font désormais l'objet d'une réévaluation suite à ces événements."
 date: 2026-03-19
 category: 'People'
-tags: ['Niu Cheng-ze', 'réalisateur', 'acteur', 'Gangster', 'controverse']
+tags: ['Niu Cheng-ze', 'Réalisateur', 'Acteur', 'Monga', 'Controverse']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/鈕承澤.md'
-sourceCommitSha: 'bf144af686'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:ed2e7615adf7bcad'
 sourceBodyHash: 'sha256:5f58e2f339079c25'
-translatedAt: '2026-12-13T05:11:36+08:00'
+translatedAt: '2026-12-16T11:55:07.692699+00:00'
 ---
 
 # Niu Cheng-ze : un cinéaste entre talent et controverse

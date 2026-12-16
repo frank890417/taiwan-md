@@ -1,15 +1,15 @@
 ---
-title: "C.C. Wei : de l'Université nationale Chiao Tung à Yale, puis à la présidence de TSMC"
-description: "Né en 1953. Licence et maîtrise en génie électronique de l'Université nationale Chiao Tung, doctorat en génie électrique de l'Université Yale. Texas Instruments → STMicroelectronics → Chartered Semiconductor Manufacturing (Singapour) → entrée chez TSMC en 1998. En 2012, nommé directeur général adjoint de TSMC conjointement avec Mark Liu. Le 5 juin 2018, succède à Morris Chang en tant que vice-président du conseil d'administration et directeur général. Le 4 juin 2024, prend la présidence du conseil d'administration après le départ à la retraite de Mark Liu ; actuellement président et directeur général de TSMC."
+title: "C.C. Wei : De l'électronique de l'Université de Chaoli en 1953 au doctorat de Yale, puis Président et PDG de TSMC"
+description: "Président de TSMC issu de l'ingénierie des semi-conducteurs, il est titulaire d'une licence et d'un master en génie électronique de l'Université de Chaoli et d'un doctorat en génie électrique de l'Université Yale. Après avoir travaillé chez Texas Instruments, STMicroelectronics et Chartered Semiconductor à Singapour, il rejoint TSMC en 1998 et dirige le développement des procédés de 90 nm à 3 nm. En 2012, il devient directeur de l'exploitation aux côtés de Mark Liu ; après le départ à la retraite de Morris Chang en juin 2018, il prend les fonctions de vice-président et de président. En juin 2024, suite au départ de Mark Liu, il devient Président du conseil d'administration et PDG. Il prend la relève après 26 ans de service, au moment où la construction d'usines progresse simultanément aux États-Unis, au Japon et en Allemagne. D'origine ingénieur, son style de leadership privilégie les décisions techniques internes."
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Technologie et entreprise',
+    'Technologie et entreprises',
     'TSMC',
     'Semi-conducteurs',
-    'Fonderie de wafers',
-    'Technologie de procédé',
+    'Fonderie de semi-conducteurs',
+    'Procédés technologiques',
   ]
 subcategory: '科技與企業'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/魏哲家.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:3d7fccce1bbb6e47'
 sourceBodyHash: 'sha256:501cc28a481912c5'
-translatedAt: '2026-11-04T23:40:24.244795+00:00'
+translatedAt: '2026-12-16T12:10:00.330157+00:00'
 ---
 
 # C.C. Wei : de l'Université nationale Chiao Tung à Yale, puis à la présidence de TSMC

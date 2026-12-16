@@ -1,15 +1,15 @@
 ---
-title: 'Guei Lun-mei'
-description: "Née en 1983, diplômée en études françaises de l'Université Tamkang, elle débute en 2002 avec *Blue Gate Crossing*. Elle se fait connaître du grand public en 2007 avec *Secret*, remporte l'actrice du meilleur film aux Golden Horse Awards et au Asia Pacific Film Festival en 2012 pour *Girlfriend Boyfriend*, et s'illustre dans les festivals internationaux avec des films tels que *Black Coal, Thin Ice*. Elle est une actrice emblématique du cinéma d'auteur à Taïwan."
+title: 'Gwei Lun-mei'
+description: "Actrice de films d'auteur, diplômée du département de français de l'Université Tamkang. Elle a débuté en 2002 avec le film d'Easyism « Blue Gate Crossing ». Elle s'est fait connaître mondialement en 2007 grâce à son rôle principal dans « Secret » de Jay Chou. En 2012, elle a remporté le prix de la meilleure actrice aux 49e Golden Horse Awards et aux 55e Asia Pacific Film Festival pour « Girlfriend, Boyfriend ». Elle s'est ensuite illustrée sur la scène internationale avec « Black Coal, Thin Ice », lauréat de l'Ours d'Or à la Berlinale. Elle a été nommée trois années consécutives pour le prix de la meilleure actrice aux Golden Horse Awards, et en 2020, elle a reçu sa quatrième nomination pour « Legs ». En dehors du cinéma, elle s'implique activement dans diverses causes, allant de l'opposition à l'énergie nucléaire à la défense des droits des sans-abri."
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Guei Lun-mei',
-    'actrice',
+    'Gwei Lun-mei',
+    'Actrice',
     'Secret',
-    'festivals internationaux',
-    'actrice de talent',
+    'Festivals internationaux',
+    'Actrice de talent',
   ]
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/桂綸鎂.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:e251e2c4f0adef8b'
 sourceBodyHash: 'sha256:5d6fb52db605d429'
-translatedAt: '2026-10-22T18:31:56+08:00'
+translatedAt: '2026-12-16T12:01:33.994709+00:00'
 ---
 
 # Guei Lun-mei : une actrice de talent, discrète et résiliente

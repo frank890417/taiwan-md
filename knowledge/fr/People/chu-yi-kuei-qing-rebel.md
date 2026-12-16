@@ -1,15 +1,15 @@
 ---
-title: "Le Roi Canard, Zhu Yigui : le premier chef de rébellion à s'être proclamé roi à Taïwan"
-description: "Exploration des origines et des conséquences de l'insurrection de Zhu Yigui en 1721, du parcours légendaire d'un éleveur de canards devenu roi à l'impact profond de cet événement sur la politique de gouvernance de Taïwan sous la dynastie Qing."
+title: 'Zhu Yigui, le Roi des Canards : le premier chef de rébellion couronné à Taïwan'
+description: "Un chef de rébellion issu de l'élevage de canards, originaire de Zhangzhou dans le Fujian. Il vivait de l'élevage de canards à Neimen, Kaohsiung, et la légende raconte qu'il pouvait commander les troupeaux de canards, ce qui lui valut le surnom de « Roi des Canards ». En 1721, en réaction aux prélèvements excessifs du préfet Wang Zhen, il s'est soulevé aux côtés de Du Junying sous le slogan de la « Restauration de la dynastie Ming ». En seulement 13 jours, il a pris la capitale de Taïwan et fut proclamé « Roi de la Restauration », instaurant l'ère « Yonghe ». En raison des conflits internes entre les factions du Fujian et du Guangdong qui ont affaibli ses forces, son régime n'a duré que deux mois. Les autorités Qing ont envoyé Lan Tingzhen et Shi Shibiao pour réprimer la révolte par voie maritime ; Zhu fut finalement vaincu, capturé et exécuté par le supplice de la mort lente à Pékin à l'âge de 32 ans. Cette bataille a représenté la plus grande crise de gouvernance depuis que la dynastie Qing a pris possession de Taïwan, entraînant la mise en place de défenses urbaines et semant les graines des futurs conflits ethniques entre les populations du Fujian et du Guangdong."
 date: 2026-03-24
 category: 'People'
 tags:
   [
     'Histoire de Taïwan',
-    'période de domination Qing',
-    'révoltes populaires',
+    'Période de domination Qing',
+    'Révolte populaire',
     'Zhu Yigui',
-    'Roi Canard',
+    'Roi des Canards',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
@@ -17,16 +17,16 @@ readingTime: 6
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-curation: 'incubating'
 image: '/article-images/people/yamuliao-xingan-temple-neimen-2022.webp'
 imageCredit: 'Pbdragonwang / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%B4%A8%E6%AF%8D%E5%AF%AE%E8%88%88%E5%AE%89%E5%AE%AE_(cropped).jpg'
+curation: 'incubating'
 translatedFrom: 'People/朱一貴.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:59a6177c37cf5305'
 sourceBodyHash: 'sha256:731cd7121531d2ac'
-translatedAt: '2026-08-04T14:32:57+08:00'
+translatedAt: '2026-12-16T12:05:32.848475+00:00'
 ---
 
 # Le Roi Canard, Zhu Yigui : le premier chef de rébellion à s'être proclamé roi à Taïwan

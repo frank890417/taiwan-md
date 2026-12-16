@@ -1,29 +1,30 @@
 ---
 title: 'Lee Da-hye'
-description: "De la pom-pom girls coréennes à l'une des figures de proue du cheerleading en Ligue professionnelle de baseball taïwanaise, elle a transformé la « popularité d'invitée » en un nouveau modèle de présence coréenne durable sur place."
+description: "An extrêmement populaire pom-pom girl d'origine coréenne issue de la KBO, elle possédait déjà une solide expérience de cheerleading avant son arrivée à Taïwan. En rejoignant les Rakuten Girls en 2023, elle a fait de l'intégration des pom-pom girls coréennes un sujet de conversation national dans le baseball taïwanais. En 2024, elle a rejoint les Dragon Beauties de Wei Chuan Dragons, et en 2026, elle a été reconduite en tant que capitaine (Captain) des Little Dragons, tout en concevant de nouveaux uniformes de style qipao pour les journées d'échange entre son équipe et l'équipe coréenne LG Twins. Elle a élevé les standards du public en matière de performance sur scène, incitant davantage de clubs à investir dans des talents internationaux. La vague Hallyu s'est ainsi déplacée des concerts vers le quotidien du baseball professionnel, transformant la présence des pom-pom girls coréennes d'un simple passage en une véritable installation durable."
 date: 2026-05-13
+category: 'People'
 tags:
   [
-    personnalités-populaires,
-    Lee Da-hye,
-    Corée,
-    pom-pom girls,
-    CPBL,
-    WeiChuan Dragons,
-    Dragon Beauties,
+    'Personnalités populaires',
+    'Lee Da-hye',
+    'Corée du Sud',
+    'Pom-pom girls',
+    'CPBL',
+    'Wei Chuan Dragons',
+    'Dragon Beauties',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
-readingTime: 10
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
-category: People
-translatedFrom: People/李多慧.md
-sourceCommitSha: '69b3afd91'
+readingTime: 10
+curation: 'incubating'
+translatedFrom: 'People/李多慧.md'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:5948ff9d2aa67b97'
 sourceBodyHash: 'sha256:b16f2be3d2468ceb'
-translatedAt: '2026-05-17T06:15:00Z'
-featured: false
+translatedAt: '2026-12-16T11:59:25.514519+00:00'
 ---
 
 > **En 30 secondes :** En 2023, elle fait ses débuts officiels dans les stades taïwanais ; en 2024, elle rejoint les WeiChuan Dragons ; en 2026, elle est reconduite comme capitaine des Dragon Beauties. Lee Da-hye n'est pas simplement une pom-pom girl coréenne très populaire : elle est le signe d'une époque où les pom-pom girls coréennes à Taïwan passent du « passage éphémère » à l'« implantation durable ».
