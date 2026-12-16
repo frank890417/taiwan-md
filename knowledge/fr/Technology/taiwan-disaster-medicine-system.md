@@ -1,12 +1,12 @@
 ---
-title: 'Quand le séisme frappe, qui est de garde ? Les codes institutionnels du système de médecine de catastrophe à Taïwan'
-description: 'Du séisme de 1999 au tremblement de terre de Hualien en 2024, découvrez comment Taïwan a construit un réseau de médecine de catastrophe centré sur les urgentistes. La clé du dispositif ne réside pas dans les équipements, mais dans une question toute simple : qui est de garde ?'
+title: 'Quand un séisme frappe, qui est de garde ? Les codes du système médical de catastrophe à Taïwan'
+description: "Le système médical de catastrophe de Taïwan s'est reconstruit sur les ruines du séisme du 21 septembre 1999, avec les médecins urgentistes de garde 24h/24 comme pivot du commandement. La législation de la « Loi sur la prévention et la gestion des catastrophes » en 2000 a fusionné le modèle japonais des équipes rapides et le modèle américain des grandes unités de déploiement. Des épidémies de SRAS au typhon Morakot, en passant par l'explosion de Kaohsiung et la COVID-19, chaque test de résistance a permis au système d'évoluer. Lors du puissant séisme de Hualien en 2024, les équipes avant-gardes du DMAT sont arrivées sur place en moins de 90 minutes, l'hôpital Tzu Chi a mobilisé 168 professionnels de santé et la communication dans la zone sinistrée a été rétablie pour la première fois via satellite à basse orbite. Le cœur du système ne réside pas dans l'équipement, mais dans le « qui est de garde » — pourtant, avec moins de 10 médecins en exercice dans 153 communes de Taïwan, ce manque reste la faille la plus redoutée de ce réseau."
 date: 2026-03-24
 category: 'Technology'
 tags:
   [
     'médecine de catastrophe',
-    'médecine d urgence',
+    "médecine d'urgence",
     'DMAT',
     'système de santé taïwanais',
     'télémédecine',
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣災難醫療體系.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:496f4a9f790f5602'
 sourceBodyHash: 'sha256:c70ae774b0edc421'
-translatedAt: '2026-11-04T16:37:33.567000+00:00'
+translatedAt: '2026-12-16T07:57:18.133087+00:00'
 ---
 
 ## Prologue : une décision de vie ou de mort en 8 minutes

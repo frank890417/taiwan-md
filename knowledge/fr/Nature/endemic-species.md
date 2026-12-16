@@ -1,6 +1,6 @@
 ---
 title: 'Espèces endémiques'
-description: "La riche biodiversité de Taïwan : produit de la géographie insulaire, des zones climatiques verticales et d'une évolution isolée de longue date."
+description: "Un laboratoire d'évolution en compression verticale : une île de 36 000 km², s'étendant du niveau de la mer au mont Jade à 3 952 mètres, avec des climats allant du tropical au tempéré froid isolés par le détroit. Ce milieu abrite 29 espèces d'oiseaux endémiques, 14 espèces de mammifères endémiques et environ 1 000 espèces de plantes vasculaires endémiques. Le faisan de Formose figure sur les billets de 1 000 NT$, le saumon de Formosa est confiné en amont de la rivière Dajia, et le papillon swallowtail à queue large dépend exclusivement du théier de Taiwan pour son cycle de vie. L'extinction est irréversible, et les menaces les plus pressantes sont la destruction de l'habitat et les espèces invasives. Protéger les espèces endémiques ne consiste pas seulement à préserver des espèces emblématiques, mais sert également d'indicateur de l'intégrité de l'écosystème de l'île."
 date: 2026-03-17
 category: 'Nature'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Nature',
     'Espèces endémiques',
     'Biodiversité',
-    'Ours noir de Taïwan',
-    'Saumon de Formose',
+    'Ours noir de Taiwan',
+    'Saumon de Formosa',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/特有種.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:3237c25d374e880d'
 sourceBodyHash: 'sha256:ba13604d49b26524'
-translatedAt: '2026-11-19T05:57:30+08:00'
+translatedAt: '2026-12-16T08:09:06.129899+00:00'
 ---
 
 # Espèces endémiques

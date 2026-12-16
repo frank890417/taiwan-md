@@ -1,16 +1,16 @@
 ---
-title: 'Histoire de la télévision taïwanaise : de la trinité des chaînes à la révolution douce de la Q-Series'
-description: "De l'ouverture de TTV en 1962 à la Q-Series en 2016, l'industrie télévisuelle de Taïwan a traversé 54 ans de transformation — du monopole du parti, de l'armée et de l'État vers l'essor d'un audiovisuel public. Comment une plateforme sans publicité a-t-elle réussi à raconter des histoires que tout le monde voulait entendre ?"
+title: "Histoire de l'industrie télévisuelle taïwanaise : de la génération des « Trois Grandes Chaînes » à la révolution douce de Fiction Studio"
+description: "L'histoire de 54 ans de l'industrie de la télévision taïwanaise est une chronique de l'évolution du pouvoir narratif : en 1962, le lancement de TTV marque le début d'un monopole de 30 ans par les « Trois Grandes Chaînes » (chaînes provinciales, partisanes et étatiques) ; en 1998, la création de PTS voit naître le premier média public non commercial de Taïwan après 18 ans de préparation ; en 2016, Wang Hsiao-ti s'associe à huit réalisateurs pour lancer Fiction Studio qui, malgré un taux d'audience d'environ 0,5 %, décroche 24 nominations et 5 prix aux Golden Bell Awards en 2017, permettant aux séries taïwanaises de s'affranchir des cadres des dramas d'idoles et des drames ruraux. L'industrie a traversé l'arrêt du signal analogique en 2012 et l'impact des plateformes OTT, atteignant un chiffre d'affaires total de NT$ 162,5 milliards en 2021 — les conteurs ont changé trois fois, mais la scène devient de plus en plus difficile à gérer."
 date: 2026-03-31
 category: 'Technology'
 tags:
   [
     'télévision',
-    'télévision publique',
-    'Q-Series',
-    'trilogie des chaînes',
+    'PTS',
+    'Fiction Studio',
+    'Trois Grandes Chaînes',
     'réforme des médias',
-    'drama taïwanais',
+    'dramas taïwanais',
   ]
 subcategory: '影視與媒體'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ featured: true
 lastVerified: 2026-03-31
 lastHumanReview: true
 translatedFrom: 'Technology/台灣電視產業史.md'
-sourceCommitSha: '6b09bda3b'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:cb8e72badaad3e3c'
 sourceBodyHash: 'sha256:2f45cbda208db1c2'
-translatedAt: '2026-09-19T07:33:39.129400+00:00'
+translatedAt: '2026-12-16T07:54:32.874849+00:00'
 ---
 
 > **En 30 secondes :** Lancée en 1962, la télévision taïwanaise a d'abord été verrouillée par le parti, l'armée et l'État pendant trente ans. En 1998, la création de PTS — première chaîne publique réellement indépendante — marque un tournant. En 2016, la Q-Series affiche seulement 0,5 % d'audience, mais elle libère le drama taïwanais du carcan des soap operas et des feuilletons ruraux. Ces 54 ans racontent, avant tout, la question de qui détient le droit de raconter des histoires.

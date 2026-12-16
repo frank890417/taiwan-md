@@ -1,19 +1,19 @@
 ---
-title: "L'art des nouveaux médias à Taïwan"
-description: "Des pionniers de la vidéo dans les années 1980 au prix VR de Venise, seize artistes clés et quarante ans de révolution numérique. Comment Taïwan écrit de la poésie avec du code et grave son nom sur la carte mondiale de l'art."
+title: 'Nouvel art médiatique à Taïwan'
+description: "De l'expérimentation vidéo au métavers, l'art médiatique taïwanais a tracé sa propre voie unique en quarante ans : Hsin-Chien Huang a remporté le premier prix de la meilleure expérience VR à la Mostra de Venise en 2017 avec « Sand Room » ; Guangming Yuan a représenté le pavillon de Taïwan à la Biennale en 2024 avec « Everyday War » ; l'œuvre de l'art cinétique de luxe fait respirer 697 pétales mécaniques au rythme du son et de la lumière ; et la tournée de la danse homme-machine de Huang Yi, intitulée « Huang Yi & KUKA », a parcouru plus de vingt villes. Malgré un marché de l'art fragile et un écosystème dépendant des subventions publiques, cette île de 23 millions d'habitants réussit une prouesse rare : insuffler une âme aux machines."
 date: 2026-03-28
 category: 'Art'
 tags:
   [
-    'art des nouveaux médias',
+    'nouvel art médiatique',
     'art numérique',
     'Hsin-Chien Huang',
-    'Kuang-Yu Yuan',
-    'LuxuryLogico',
+    'Guangming Yuan',
+    'art cinétique de luxe',
     'Biennale de Venise',
-    "Festival d'art numérique de Taipei",
+    'Taipei Digital Art Festival',
     'art technologique',
-    'art en VR',
+    'art VR',
     'art génératif',
     'C-LAB',
   ]
@@ -23,10 +23,10 @@ featured: true
 lastVerified: 2026-04-04
 lastHumanReview: true
 translatedFrom: 'Art/台灣新媒體藝術.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:322922074ebc6f22'
 sourceBodyHash: 'sha256:532e9b8210a860d0'
-translatedAt: '2026-11-02T14:26:03.948173+00:00'
+translatedAt: '2026-12-16T08:12:41.762031+00:00'
 ---
 
 # L'art des nouveaux médias à Taïwan

@@ -1,9 +1,10 @@
 ---
-title: 'La communauté Game Jam de Taïwan'
-description: "De l'implantation du Global Game Jam à Taïwan à la philosophie du « mauvais goût » du KUSO GAME JAM — comment la communauté Game Jam taïwanaise est devenue, en dix ans, un incubateur et un laboratoire pour l'écosystème du jeu indépendant"
+title: 'Communauté Game Jam de Taïwan'
+description: "Issue de l'université Yuan Ze, la communauté Game Jam de Taïwan a organisé en 2012 le premier MIT Game Jam public répertorié, conjointement avec IGDSHARE par Faust Li. Par la suite, le site de Taipei pour la Global Game Jam a été établi ; la pression de devoir soumettre un projet sous 48 heures a permis à de nombreuses personnes de « terminer un jeu » pour la première fois. Créée en 2015, la KUSO GAME JAM suit une approche différente : l'objectif est de créer des jeux ratés ou absurdes, et elle en est à sa 12e édition consécutive en 2026. L'entraînement de la GGJ consiste à achever un projet sous contrainte, tandis que la KUSO apprend à assumer honnêtement ses mauvais goûts ; ces deux approches coexistent pour former un réseau informel reliant étudiants, développeurs et professionnels du secteur."
 date: 2026-04-27
 category: 'Technology'
-tags: ['jeu', 'jeu indépendant', 'Game Jam', 'communauté', 'KUSO', 'création']
+tags:
+  ['jeu vidéo', 'jeu indépendant', 'Game Jam', 'communauté', 'KUSO', 'création']
 subcategory: '遊戲產業'
 readingTime: 8
 author: 'tppr2046'
@@ -13,10 +14,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:f932c57f5b497190'
 sourceBodyHash: 'sha256:09023ab1d3d01f3b'
-translatedAt: '2026-11-04T17:29:53.772364+00:00'
+translatedAt: '2026-12-16T08:06:43.509828+00:00'
 ---
 
 # La communauté Game Jam de Taïwan

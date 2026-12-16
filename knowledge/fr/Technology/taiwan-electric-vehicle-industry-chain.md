@@ -1,15 +1,15 @@
 ---
-title: "Développement de la chaîne de valeur de l'industrie taïwanaise des véhicules électriques"
-description: "De la technologie des batteries aux infrastructures de charge, explorez l'écosystème complet de l'industrie taïwanaise des véhicules électriques et les stratégies de transition vers la neutralité carbone d'ici 2030"
+title: 'Développement de la chaîne industrielle des véhicules électriques à Taïwan'
+description: "Un maillon clé de l'objectif zéro net, la chaîne industrielle des véhicules électriques de Taïwan, des semi-conducteurs au contrôle des moteurs, forme son propre écosystème ; le secteur des transports représente 14 % des émissions de gaz à effet de serre. Le gouvernement mise d'abord sur les transports publics, fixant pour 2030 l'électrification des bus urbains, une part de marché de 30 % pour les voitures particulières et de 35 % pour les motos, et une électrification complète d'ici 2040 ; la plateforme MIH de Foxconn attire plus de 2 000 entreprises, le réseau d'échange de batteries de Gogoro compte plus de 2 500 stations, et la norme de charge rapide pour motos électriques a été adoptée comme standard international par l'IEC. Cependant, les cellules de batteries restent l'écart le plus marqué avec la Chine, le Japon et la Corée du Sud ; la capacité de s'imposer comme un hub de la chaîne d'approvisionnement en Asie-Pacifique dépendra de la vitesse de la production de masse des batteries à état solide, des puces automobiles et de l'infrastructure de recharge."
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
-    'véhicules électriques',
-    'technologie des batteries',
-    'infrastructures de charge',
-    'transition vers la neutralité carbone',
-    'transports durables',
+    'Véhicule électrique',
+    'Technologie des batteries',
+    'Infrastructure de recharge',
+    'Transition vers le zéro net',
+    'Transport vert',
   ]
 subcategory: '電動車與移動'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣電動車產業鏈發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:980bdc44c4cec7a3'
 sourceBodyHash: 'sha256:87a6d0a0e784adbe'
-translatedAt: '2026-11-18T11:51:40.341230+00:00'
+translatedAt: '2026-12-16T07:25:43.872321+00:00'
 ---
 
 # Développement de la chaîne de valeur de l'industrie taïwanaise des véhicules électriques

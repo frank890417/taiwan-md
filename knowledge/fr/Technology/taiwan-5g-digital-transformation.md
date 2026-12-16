@@ -1,13 +1,13 @@
 ---
 title: 'Construction du réseau 5G et transformation numérique à Taïwan'
-description: 'De la domination de la 4G au déploiement de la 5G : exploration du parcours stratégique national et des applications intelligentes de la transformation numérique à Taïwan.'
+description: "Avec des investissements dépassant les 100 milliards de NT$, la construction de la 5G a débuté par Chunghwa Telecom le 30 juin 2020, les cinq opérateurs ayant tous lancé leurs services en octobre. Le montant total des enchères pour les bandes 3,5 GHz et 28 GHz s'est élevé à NT$ 142,191 milliards. Au premier trimestre 2022, le nombre de stations de base atteignait 29 087, avec une couverture de la population de 94,36 %. Le gouvernement a élaboré une stratégie globale de transformation numérique via le programme DIGI+. En août 2022, le ministère du Développement numérique a été créé pour coordonner ces efforts. Cependant, malgré un déploiement rapide des stations de base, l'adoption par les utilisateurs est lente : le taux de pénétration n'a dépassé les 25 % qu'à la fin de 2022, et les cinq opérateurs de télécommunications ont été consolidés en trois à la fin de 2023. L'écart entre la vitesse de construction des infrastructures et l'adoption des applications constitue le défi central actuel de la politique 5G à Taïwan."
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
     '5G',
     'transformation numérique',
-    'Ministère du développement numérique',
+    'ministère du Développement numérique',
     'ville intelligente',
     'industrie des télécommunications',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣5G網路建設與數位轉型.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:8ae63a433505bef3'
 sourceBodyHash: 'sha256:07f01705cabacd50'
-translatedAt: '2026-11-17T17:56:54.356122+00:00'
+translatedAt: '2026-12-16T07:48:48.535700+00:00'
 ---
 
 # Construction du réseau 5G et transformation numérique à Taïwan

@@ -1,16 +1,16 @@
 ---
-title: "L'essor de l'île de l'IA : Le cadre politique de l'intelligence artificielle à Taïwan"
-description: "De la stupéfaction causée par AlphaGo à la vague de l'IA générative, comment Taïwan utilise sa « petite nation, grande stratégie » pour trouver une position unique dans le domaine de l'intelligence artificielle"
+title: "L'essor de l'île de l'IA : le cadre politique de l'intelligence artificielle à Taïwan"
+description: "Une île qui répond par une « petite nation, grande stratégie de l'IA ». Après la défaite de Lee Sedol 4-1 par AlphaGo en 2016, un plan national a été proposé en 2017 avec un investissement prévu d'environ NT$16 milliards. En 2018, l'École taïwanaise d'intelligence artificielle a ouvert ses portes et les universités NTU, NCKU et NCTU ont établi quatre centres de recherche innovants en IA. TSMC fabrique les puces de géants de l'IA tels que NVIDIA, transformant l'avantage des semi-conducteurs en une indispensable irremplaçabilité au sein de la chaîne d'approvisionnement. Le Plan d'action pour l'IA 2.0 vise à augmenter les bénéfices et la valeur de production de plus de NT$250 milliards d'ici 2026, tandis que la « Loi fondamentale sur l'intelligence artificielle » passera en troisième lecture en décembre 2025. En moins de dix ans, un écosystème allant des puces aux applications a été construit, mais le chemin reste incomplet face à la pénurie de talents hautement qualifiés et aux tensions réglementaires sur les données."
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'Intelligence artificielle',
-    "Politique de l'IA",
-    'Semi-conducteurs',
-    'Politique technologique',
-    'Transformation numérique',
-    'Innovation',
+    'intelligence artificielle',
+    "politique de l'IA",
+    'semi-conducteurs',
+    'politique technologique',
+    'transformation numérique',
+    'innovation',
   ]
 subcategory: '人工智慧'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: 'cb9b9dacff'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:a7c10594c7b6fcd2'
 sourceBodyHash: 'sha256:9bf66f1bef15c614'
-translatedAt: '2026-12-12T16:14:50.262802+00:00'
+translatedAt: '2026-12-16T07:40:51.622269+00:00'
 ---
 
 # L'ascension d'une nation de l'IA : le cadre politique de l'intelligence artificielle à Taïwan
