@@ -1,14 +1,14 @@
 ---
-title: 'Die Insel, die den Müllwagen hinterherjagt: Taiwans Weg von der Müllkrise zum Recycling-Wunder'
-description: 'Ein Ort, der in den 1990er Jahren über 400 fast volle Deponien hatte und von internationalen Medien als „Müllinsel“ bezeichnet wurde, nutzt Beethovens Musik, um 23 Millionen Menschen täglich den Müllwagen hinterherjagen zu lassen – 30 Jahre später übertrifft die Recyclingquote die meisten europäischen Länder.'
+title: 'Die Insel, die den Müllwagen jagt: Taiwans Weg von der Müllkrise zum Recycling-Wunder'
+description: 'Der Aufstieg einer Müllinsel: 1993 lag die Recyclingquote in Taiwan nahe null und über 400 Deponien waren kurz vor der Sättigung. Durch wegweisende Maßnahmen wie das „Müllfreie Land“ in Taipeh (1996), das „Vier-in-Eins-Recycling-System“ (1997) und die Einführung der „Pay-As-You-Throw“-Gebühr in Taipeh (2000) wurden Mülltrennung und finanzielle Anreize fest im Alltag verankert. Beethovens „Für Elise“ wurde zum Signal für die Müllabfuhr. Im Jahr 2024 erreichte die Recyclingquote 55 %, und das EPI-Abfallrecycling-Ranking erzielte 96,7 Punkte, womit Taiwan gemeinsam mit Singapur den ersten Platz in Asien belegt. Dies ist nicht nur das Ergebnis einer einzelnen Politik, sondern eine Verhaltensänderung einer ganzen Generation; Diskussionen über die Anrechnung von Schlacke im Recycling und die Schwierigkeiten älterer Menschen beim Erreichen der Müllwagen erinnern jedoch daran, dass das Wunder noch nicht am Ziel ist.'
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
   [
-    'Müll nicht auf den Boden',
-    'Ressourcenrecycling',
-    'Vier-in-eins-Recycling',
-    'Müllwagenmusik',
+    'Müllfreie Stadt',
+    'Recycling',
+    'Vier-in-Eins-Recycling',
+    'Musik der Müllwagen',
     'Für Elise',
     'Umweltpolitik',
     'PAYT',
@@ -21,10 +21,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣回收與資源循環文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:692a1090832374e5'
 sourceBodyHash: 'sha256:258baccfb653bebb'
-translatedAt: '2026-09-12T16:22:12+08:00'
+translatedAt: '2026-12-16T04:04:48.285299+00:00'
 ---
 
 # Die Insel, die den Müllwagen hinterherjagt: Taiwans Weg von der Müllkrise zum Recycling-Wunder

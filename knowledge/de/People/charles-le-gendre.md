@@ -23,17 +23,15 @@ image: ''
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李仙得.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:b35bf2bd112055a5'
-sourceBodyHash: 'sha256:bbb48d4bf913e4a0'
-translatedAt: '2026-11-17T18:14:51.057807+00:00'
+sourceCommitSha: '3aca888b1e'
+sourceContentHash: 'sha256:719767338623462f'
+sourceBodyHash: 'sha256:101a885049806b0f'
+translatedAt: '2026-12-16T03:31:57.190995+00:00'
 ---
 
-# Charles W. Le Gendre: Vertragspartner und Verräter sind ein und dieselbe Person
+# Charles Le Gendre: Vertragspartner und Verräter sind ein und dieselbe Person
 
-> **30-Sekunden-Überblick:** Charles W. Le Gendre (1830–1899), französisch-amerikanischer Diplomat, Bürgerkriegsveteran, verlor sein linkes Auge bei Gettysburg. 1866–1872 US-Konsul in Xiamen, besuchte Formosa achtmal, schloss mit dem Paiwan-Anführer Tokitok das „Südkap-Bündnis“ (南岬之盟). Nach seinem Ausscheiden aus dem US-Konsulardienst wechselte er in japanische Dienste und nutzte seine Taiwan-Kenntnisse, um den japanischen Militäreinsatz beim Mudan-Vorfall 1874 zu planen. Er hinterließ 1.600 Seiten Manuskripte und 200 Abbildungen, doch diese „Taiwan-Reisen“ (臺灣紀行) wurden zu seinen Lebzeiten nie veröffentlicht; erst 137 Jahre später gab das Taiwan History Museum (臺史博) eine vollständige kommentierte Ausgabe heraus.
-
----
+> **30-Sekunden-Überblick:** Charles W. Le Gendre (1830–1899), französisch-amerikanischer Diplomat, Bürgerkriegsveteran, verlor im Krieg sein linkes Auge. 1866–1872 US-Konsul in Xiamen, besuchte Formosa acht Mal, schloss mit dem Paiwan-Anführer Tokitok den „Pakt von Südkap“. Nach seinem Ausscheiden aus dem US-Konsulatsdienst wechselte er in japanische Dienste und nutzte sein Taiwan-Wissen, um den japanischen Militäreinsatz beim Mudan-Vorfall 1874 zu planen. Er hinterließ 1.600 Seiten Manuskripte und 200 Abbildungen, doch diese „Taiwan-Reiseberichte“ wurden zu seinen Lebzeiten nie veröffentlicht, sondern erst 137 Jahre später vom Taiwan History Museum in einer vollständigen Ausgabe herausgegeben.
 
 ## Der Rover-Vorfall
 
@@ -47,11 +45,11 @@ Da Kriegsschiffe nichts ausrichteten und die Behörden nicht handeln wollten, be
 
 ## Der einäugige Diplomat
 
-Der Mann, der beschloss, selbst in den Dschungel zu gehen, hatte eine ungewöhnliche Vorgeschichte. 1830 wurde er in Oullins bei Lyon geboren. Sein Vater war Maler und Graveur. Nach seinem Studium an der Universität Paris wanderte er in die USA aus und schloss sich 1861, als der Bürgerkrieg ausbrach, der Unionsarmee an[^4].
+Dieser Mann, der beschloss, selbst in den Dschungel zu gehen, hatte eine ungewöhnliche Vorgeschichte. 1830 wurde er in Oullins bei Lyon in Frankreich geboren. Sein Vater war Maler und Graveur. Nach seinem Abschluss an der Universität Paris wanderte er in die USA aus und trat 1861, als der Bürgerkrieg ausbrach, der Nordstaatenarmee bei[^4].
 
-Am 9. Mai 1864, in der Schlacht im Wildnis (Battle of the Wilderness), durchschlug eine Kugel seine Nase und sein linkes Auge. Er verlor die Kontur einer Gesichtshälfte und wurde zum Oberst befördert. Nach Kriegsende brauchte er eine Arbeit fernab des Schlachtfelds. 1866 wurde er zum amerikanischen Konsul in Xiamen ernannt[^5].
+Am 6. Mai 1864, in der Schlacht im Wildnis (Battle of the Wilderness), durchschlug eine Kugel seine Nase und sein linkes Auge. Er verlor die Kontur einer Gesichtshälfte und wurde zum Oberst befördert. Nach Kriegsende brauchte er eine Arbeit fernab des Schlachtfelds. 1866 wurde er zum US-Konsul in Xiamen ernannt[^5].
 
-Er ahnte nicht, dass ihn dieser Posten auf eine Insel führen würde, die sein halbes Leben bestimmen sollte.
+Er ahnte nicht, dass ihn diese Stelle auf eine Insel führen würde, die sein restliches Leben definieren sollte.
 
 ## Südkap-Pakt
 

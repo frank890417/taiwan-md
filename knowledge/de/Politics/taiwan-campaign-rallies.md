@@ -1,16 +1,16 @@
 ---
-title: 'Taiwans Wahlkampfkultur und Bühnenwagen-Ästhetik: Vom „Aus“ zum demokratischen Karneval – eine soziologische Betrachtung'
-description: 'Bei jeder Wahl verwandeln sich Taiwans Straßen in ein riesiges demokratisches Theater. Von der Transformers-Ästhetik der Bühnenwagen über den Rauchgeschmack der Demokratie-Würstchen bis hin zur rechtlichen Grenze der NT$30-Lunchbox – diese einzigartige Wahlkampfkultur ist nicht nur ein Instrument der politischen Mobilisierung, sondern auch ein tiefgründiges Abbild der Lebenskraft der einfachen Taiwaner und des gesellschaftlichen Wandels.'
+title: 'Die Kultur der Wahlkampfveranstaltungen in Taiwan und die Ästhetik von Bühnenwagen: Eine soziologische Beobachtung vom „Dong-Suan“-Slogan bis zum demokratischen Karneval'
+description: 'Ein demokratischer Karneval auf den Straßen: Die hydraulischen Bühnenwagen haben sich aus Tempelfesten und Hochzeits- sowie Trauerfeiern entwickelt. Shen Chao-liang dokumentiert in seinem Werk „STAGE“ diese Volksästhetik. In den 1980er Jahren wurden die mit Holzkohle gegrillten Würstchen, die den Protestbewegungen folgten, zu den „Demokratie-Würstchen“. Auch die mit gebratenen Reisnudeln und Fleischbällchen-Suppe (Gongwan) bewirteten Stände in Zentral- und Südtaiwan verbreiten seit über 30 Jahren ihren Duft. Der Slogan „Dong-Suan“ ist ein lautmalerischer Ausdruck für „gewählt werden“ im Minnan-Dialekt, der als kollektiver Schlachtruf dient. Die Richtlinie des Justizministeriums aus dem Jahr 2001 bezüglich Werbematerialien unter 30 NT$ stellt zudem keine absolute Grenze zur Unterscheidung von Wahlbestechung dar. Während Internet-Memes immer populärer werden, bleibt der theatralische Effekt physischer Wahlkampfveranstaltungen unersetzlich.'
 date: 2026-08-20
 category: 'Politics'
 tags:
   [
-    'Gesellschaft',
+    'Soziologie',
     'Politik',
     'Kultur',
     'Wahlen',
     'Bühnenwagen',
-    'Demokratie-Snacks',
+    'Demokratisches Streetfood',
   ]
 subcategory: '民主與政治'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-19
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Politics/選舉造勢.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:45c314ceb6ecba1a'
 sourceBodyHash: 'sha256:b2c8d53ba9aeeef9'
-translatedAt: '2026-11-20T08:39:22.951245+00:00'
+translatedAt: '2026-12-16T03:23:50.470431+00:00'
 ---
 
 Jedes Mal vor einer großen Wahl durchlaufen Taiwans Straßen eine wundersame Verwandlung. Ohrenbetäubende Lautsprecher, bunte Wahlfahnen und jene „Bühnenwagen“, die sich in wenigen Minuten von gewöhnlichen Lastwagen in neonblitzende Bühnen „verwandeln“, bilden gemeinsam Taiwans weltweit einzigartige „Wahlkampfkultur“[^1]. Dies ist nicht nur ein politischer Machtkampf um Stimmen, sondern ein „demokratischer Karneval“, der Volksästhetik, Sozialpsychologie und rechtliche Vorschriften vereint.

@@ -1,14 +1,14 @@
 ---
-title: 'Die erste Direktwahl des Präsidenten: Wie die Stimmzettel zum System Taiwans wurden, als die Raketen näher kamen'
-description: '1996 wählte Taiwan erstmals den Präsidenten durch Bürgerdirektwahl; Institutionelle Reformen, die Wild-Lily-Studentenbewegung und die militärische Krise in der Taiwanstraße trafen auf derselben Stimmzettel.'
+title: 'Die erste Direktwahl des Präsidenten: Wie die Stimmzettel zu einem System für Taiwan wurden, während Raketen näher kamen'
+description: 'Ein entscheidender Kampf der demokratischen Transformation: Die Verfassungsreform von 1994 legte die gemeinsame Direktwahl des Präsidenten und Vizepräsidenten sowie eine Amtszeit von vier Jahren fest. Am 23. März 1996 wurden die Staatschefs erstmals direkt vom Volk gewählt. Vier Kandidaten traten gegeneinander an, 10,88 Millionen Menschen stimmten ab (Wahlbeteiligung 76,04 %), wobei Lee Teng-hui und Lien Chan mit 54 % siegten; zeitgleich fanden chinesische Raketentests und Militärübungen statt. Die Forderungen der Wild Lily Bewegung, die Neugestaltung des Parlaments und die Direktwahl lokaler Regierungschefs flossen hier zusammen. Zurück blieb nicht nur ein Sieg oder eine Niederlage, sondern ein System der alle vier Jahre neu verliehenen Legitimation, das es dem Volk ermöglicht, regelmäßig in politische Auseinandersetzungen einzugreifen.'
 date: 2026-08-15
 category: 'Politics'
 tags:
   [
-    'Präsidentendirektwahl',
+    'Präsidentenwahl',
     'Demokratisierung',
     'Lee Teng-hui',
-    'Taiwanstraßenkrise',
+    'Taiwan-Straße-Krise',
     'Wahlen',
   ]
 subcategory: '選舉制度'
@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOffic
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-11-28T22:16:07.421173+00:00'
+translatedAt: '2026-12-16T03:02:31.881512+00:00'
 ---
 
 Am 23. März 1996 wählten die Bürger Taiwans erstmals direkt ihren Präsidenten und Vizepräsidenten. An diesem Tag gaben 10,88 Millionen Menschen ihre Stimme ab, die Wahlbeteiligung betrug 76,04 %. Lee Teng-hui und Lien Chan erhielten 54 % der Stimmen.[^1][^13] Am selben Tag befand sich die Garnison von Kinmen unter chinesischem militärischem Druck weiterhin in erhöhter Alarmbereitschaft – Wahlurnen und Militärkrise erschienen gleichzeitig in der taiwanesischen Realität an einem einzigen Morgen.[^2]

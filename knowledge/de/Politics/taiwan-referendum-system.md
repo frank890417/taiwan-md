@@ -1,15 +1,15 @@
 ---
-title: 'Das taiwanesische Referendumssystem: Seit 1947 in der Verfassung verankert, 56 Jahre auf ein Gesetz gewartet'
-description: 'Das 22. Referendum „Abschaffung des nuklearen Heims“ wurde am 28. November 2026 zeitgleich mit den Kommunalwahlen abgehalten und am 4. Dezember von der CEC bestätigt. Die Geschichte reicht von der Verfassung von 1947 über das Gesetz von 2003 bis hin zum Pendelschlag zwischen Kopplung und Trennung von Wahlen.'
+title: 'Das taiwanesische Referendumssystem: Seit 1947 in der Verfassung verankert, aber erst nach 56 Jahren ein Gesetz erhalten'
+description: 'Das System der direkten Demokratie wurde bereits 1947 in der Verfassung durch die Bestimmungen zur Initiative und Abstimmung festgelegt, doch das Gesetz über Volksabstimmungen (Referendum Law) wurde erst im Jahr 2003 verabschiedet. Bei den ersten Referenden im Jahr 2004 stimmten über 90 % der Teilnehmer für zwei Vorlagen, doch aufgrund einer Wahlbeteiligung von nur 45 %, die unter der erforderlichen Hürde lag, wurden sie abgelehnt. Im Jahr 2017 wurden die Hürden für Vorschläge, Unterschriftensammlungen und die Annahme gesenkt. Im Jahr 2018 führte die Kopplung von zehn Referenden an die Wahlen dazu, dass nach Ende der Wahlzeit noch Menschen in den Wahllokalen Schlange standen und die Auszählung bis spät in die Nacht dauerte. Nach einer Entkopplung im Jahr 2019 wurde das Gesetz für 2025 erneut so geändert, dass Referenden wieder mit den Wahlen zusammenfallen. Im Jahr 2026 wurde der Vorschlag „Abschaffung des Nicht-Kernenergie-Heimatlandes“ mit einer Zustimmung von 37,17 % der Wahlberechtigten angenommen. Dieses schwankende System sucht ständig nach einem Gleichgewicht zwischen der Mobilisierung der öffentlichen Meinung, der Kapazität der Wahlverwaltung und der Bequemlichkeit der Stimmabgabe.'
 date: 2026-10-17
 category: 'Politics'
 tags:
   [
     'Referendum',
     'Gesetz über Volksabstimmungen',
-    'Zentrale Wahlkommission (CEC)',
+    'Zentrale Wahlkommission',
     'Wahlsystem',
-    'direkte Demokratie',
+    'Direkte Demokratie',
     '2026 Kommunalwahlen',
   ]
 subcategory: '選舉制度'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '47bf890f8c'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:544dab997033189a'
 sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-05T01:51:14+08:00'
+translatedAt: '2026-12-16T03:27:08.442936+00:00'
 ---
 
 # Das taiwanesische Referendumssystem: Seit 1947 in der Verfassung verankert, 56 Jahre auf ein Gesetz gewartet

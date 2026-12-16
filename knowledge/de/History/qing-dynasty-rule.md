@@ -1,9 +1,9 @@
 ---
-title: 'Die Qing-Regierungszeit: Von der passiven Kontrolle zur modernen Entwicklung (1683–1895)'
-description: 'In den 212 Jahren der Qing-Herrschaft in Taiwan, von 1683 bis 1895, entwickelte sich die Verwaltung von einer passiven Restriktion hin zu aktiver wirtschaftlicher Förderung und legte somit den Grundstein für die moderne administrative Struktur und die Han-Gesellschaft Taiwans.'
+title: 'Die Qing-Dynastie Ära'
+description: 'Die Geschichte der Verwaltung Taiwans durch die Qing-Dynastie begann 1683, als Shi Lang die Penghu-Inseln eroberte und Taiwan in das Reich eingliederte. In den folgenden 212 Jahren wandelte sich die Herrschaft von einer passiven Kontrolle durch drei Verbotsrichtlinien und die sogenannte Erdochsen-Linie hin zur Öffnung der Häfen für den Handel und der Modernisierung durch die Erhebung zur Provinz. Während Han-Chinesische Einwanderer durch Landwirtschaft und lokale bewaffnete Konflikte eine soziale Ordnung formten, sahen sich die indigenen Völker mit dem Verlust ihres Landes und dem Schwinden ihrer Kultur konfrontiert. Der Mudan-Vorfall im Jahr 1874 veranlasste Shen Baozhen dazu, die Politik der Erschließung der Berge und der Besänftigung der Ureinwohner voranzutreiben. Im Jahr 1885 wurde Liu Mingchuan zum ersten Gouverneur ernannt und trieb den Bau von Eisenbahnen, Telegrafenleitungen und das Postwesen voran. Mit dem Vertrag von Shimonoseki 1895 wurde Taiwan abgetreten; die Republik Taiwan zerfiel innerhalb weniger als zwei Monate, was die damalige begrenzte Fähigkeit der Gesellschaft zur einheitlichen Mobilisierung offenlegte.'
 date: 2026-03-17
 category: 'History'
-tags: ['Geschichte', 'Qing-Dynastie', 'Handel', 'Mudan-Sha-Ereignis']
+tags: ['Geschichte', 'Qing-Dynastie', 'Handelsöffnung', 'Mudan-Vorfall']
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-12-15T04:45:23.036461+00:00'
+translatedAt: '2026-12-16T04:22:58.096810+00:00'
 ---
 
 # Die Qing-Herrschaft

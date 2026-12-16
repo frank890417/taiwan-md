@@ -1,31 +1,31 @@
 ---
-title: 'Die japanische Kolonialherrschaft in Taiwan (1895–1945)'
-description: 'Von 1895 bis 1945 unterwarf Japan Taiwan für 50 Jahre und setzte eine umfassende Modernisierung sowie eine systematische Kulturassimilation durch, was tiefgreifende Auswirkungen auf die taiwanesische Gesellschaft hatte.'
+title: 'Japanische Kolonialzeit'
+description: 'Geschichte der japanischen Herrschaft über Taiwan, 50 Jahre von 1895 bis 1945: Das Generalgouvernement etablierte koloniale Kontrolle durch das Gesetz Nr. 63, Polizei und das Baojia-System, förderte aber auch die Längsbahn, den Chianan-Kanal und die Bildung an öffentlichen Schulen; 1908 wurde die Bahnstrecke vollständig eröffnet, der Chianan-Kanal bewässerte 150.000 Hektar Ackerland, die Einschulungsrate schulpflichtiger Kinder stieg von anfangs unter 5 % auf etwa 71 % im Jahr 1944. Widerstand gab es durch Petitionen an das Parlament, kulturelle Aufklärung und den bewaffneten Anti-Japan-Widerstand beim Musha-Zwischenfall; nach 1937 griff die Japanisierung (Kōminka) tiefer in Sprache, Namen und Glauben ein. Modernisierungsvermögen und koloniale Ausbeutung blieben stets verwoben und hinterließen die japanischsprachige Generation sowie komplexe Spannungen in der nachkriegszeitlichen ethnischen Identität.'
 date: 2026-03-17
 category: 'History'
 tags:
   [
     'Geschichte',
-    'japanische Kolonialherrschaft',
+    'Japanische Herrschaft',
     'Modernisierung',
-    'kaiserliche Assimilation',
+    'Japanisierung (Kōminka-Bewegung)',
   ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/government-general-building-taihoku.webp'
 imageCredit: '臺灣教育會（《臺灣寫真大觀》） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Government-General_Building_in_Taihoku.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:ab038fc6af555335'
 sourceBodyHash: 'sha256:c1f42478c12060a3'
-translatedAt: '2026-11-18T00:43:17.849987+00:00'
+translatedAt: '2026-12-16T04:16:40.854695+00:00'
 ---
 
 # Die japanische Kolonialherrschaft in Taiwan

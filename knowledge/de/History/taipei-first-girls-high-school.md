@@ -1,15 +1,15 @@
 ---
-title: "Taipei First Girls' High School: Wie ein Mädchenschulcampus Bildung, Körper und das öffentliche Gedächtnis bewahrt"
-description: "Von der kolonialen Selektion im Jahr 1904 bis zur grünen Uniform des Luftschutzjahres 1952 ist die Taipei First Girls' High School nicht nur eine Wiege weiblicher Führung in Taiwan, sondern auch ein Mikrokosmos politischer Geschichte."
+title: "Taipei First Girls' High School: Wie eine Mädchenschule Bildungs-, Körper- und öffentliche Erinnerungen bewahrt"
+description: 'Eine hundertjährige Mädchenschule in Taipeh. Ihr Vorläufer war die 1904 gegründete dritte staatliche höhere Mädchenschule für die Nationalsprache, die ursprünglich der Sekundarbildung für japanische Frauen in Taiwan diente; selbst nach der gemeinsamen Beschulung von Japanern und Taiwanern blieb der Anteil taiwanischer Schülerinnen extrem gering. 1933 wurde das Guangfu-Gebäude fertiggestellt. Im Jahr 1952 schlug die Schulleiterin Jiang Xuezhu vor, die weißen Blusen und schwarzen Röcke durch dunkelgrüne Uniformen zu ersetzen, da die Schule direkt neben dem Präsidialamt liegt und als primäres Luftangriffsziel galt; so konnten sich die Schülerinnen im Gebüsch tarnen. Von der kolonialen Selektion über die naturwissenschaftliche Bildung des Kalten Krieges bis hin zum Einsatz von Poesie durch Schülerinnen als Mittel gegen politische Ablehnung – unter dem Glanz einer Elite-Schule verbirgt sich ein Ringen um den weiblichen Körper, Macht und das öffentliche Gedächtnis.'
 category: 'History'
 date: 2026-08-26
 tags:
   [
     'Bildung',
     'Architektur',
-    'Geschichtsschreibung von Frauen',
+    'Frauengeschichte',
     'Taipeh',
-    'Kulturerbe',
+    'Historisches Denkmal',
   ]
 subcategory: '社會與日常史'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
   where_it_hedges: '對於「第一」的頭銜，嚴格區分日治時期的制度定位與戰後名校聲望的形成過程。'
   whos_pushing_back: '挑戰將女子教育簡化為單純「啟蒙」或「壓迫」的二元論，呈現學生在秩序縫隙中發展出的自主性。'
 translatedFrom: 'History/北一女.md'
-sourceCommitSha: '773dc2597'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:de11aad3f14ac9df'
 sourceBodyHash: 'sha256:64f1c0f569ea5a00'
-translatedAt: '2026-09-13T00:44:08+08:00'
+translatedAt: '2026-12-16T03:36:16.811139+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Die Geschichte der Taipei First Girls' High School (臺北市立第一女子高級中學) ist nicht nur eine Liste berühmter Absolventinnen, sondern eine Mikrokosmos der modernen taiwanesischen Geschichte. Von einem Selektionsinstrument für japanische Eliten im Jahr 1904 bis zum Guangfu-Gebäude, das 1933 fertiggestellt wurde; von der „grünen Uniform“, die als Reaktion auf den Kalten Krieg 1952 entstand, bis hin zu dem Campus, der heute neben dem Präsidentenamt liegt. Dieser Schulcampus bewahrt, wie weibliche Körper diszipliniert wurden, wie Wissenschaftsbildung im Kalten Krieg stattfand und welche einzigartige Weltanschauung die Schüler am Rande des Machtzentrums entwickelten.[^1] [^2]
