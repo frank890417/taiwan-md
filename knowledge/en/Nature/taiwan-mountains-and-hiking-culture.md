@@ -1,16 +1,16 @@
 ---
-title: "Taiwan's Mountains and Hiking Culture"
-description: '268 peaks above 3,000 meters are packed onto a single island, yet it took Taiwanese people half a century before they were allowed to freely climb their own mountains.'
+title: 'Taiwanese Mountains and Mountaineering Culture'
+description: 'Boasting one of the highest mountain densities in the world, Taiwan contains 268 peaks exceeding 3,000 meters despite being less than 90% the size of Switzerland. Yushan, at 3,952 meters, is the highest peak in Northeast Asia. Survey technician Lin Wen-an selected the "Baiyue" (Hundred Peaks), and with the founding of the Baiyue Club in 1972, completing all hundred peaks became the ultimate achievement for mountaineers. Mountain access restrictions that began in the 1950s lasted nearly seventy years; it wasn''t until the 2019 "Respecting the Mountains" policy that forest access was opened, though mountain accidents surged to 454 cases the following year. From the explorations of Mori Ushinosuke and search-and-rescue reforms following the Chang Po-wei case, to the carrying capacity of Lake Kameng, this island is still slowly learning how to coexist with its mountains.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
     'mountains',
-    'hiking culture',
-    'Hundred Peaks',
-    'Jiaming Lake',
+    'mountaineering culture',
+    'Baiyue',
+    'Lake Kameng',
     'mountain accidents',
-    'mountain opening',
+    'opening forest access',
     'Mori Ushinosuke',
     'Lin Wen-an',
   ]
@@ -20,10 +20,10 @@ featured: false
 lastVerified: 2026-07-25
 lastHumanReview: true
 translatedFrom: 'Nature/台灣山岳與登山文化.md'
-sourceCommitSha: '6d3808267'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:578491ed43f8d7d0'
 sourceBodyHash: 'sha256:be3b3f9150c7c64e'
-translatedAt: '2026-09-20T20:46:41.494208+00:00'
+translatedAt: '2026-12-16T22:20:19.868329+00:00'
 ---
 
 # Taiwan's Mountains and Hiking Culture

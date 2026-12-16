@@ -1,9 +1,9 @@
 ---
-title: 'Green Herbal Tea: A Taiwan Folk Pharmacy Without a Signboard'
-description: 'Green herbal tea is not a fixed recipe, but a body of Taiwanese everyday knowledge that brews wild herbs, local markets, human connections, and health beliefs into daily life.'
+title: 'Herbal Tea: A Taiwanese Folk Pharmacy Without a Signboard'
+description: 'Without a signboard, this Taiwanese folk pharmacy — herbal tea has no fixed formula, yet has been drunk by generations into the same taste. Over 200 medicinal plants can be used in the tea, with nearly a hundred commonly used. Wanhua''s Xichang Street''s Herbal Alley gathers ingredients, knowledge, and trust into a single block; the old Ji''an Herbal Shop has even transformed into a healing-style herbal tea bar. "Cooling down and relieving summer heat" is everyday language, not a medical guarantee. In 2023, the FDA''s inspection project audited 371 on-site beverage preparers. The true ingredient of this tea is not grass, but the local memory of "someone who knows how to put them together."'
 date: 2026-08-25
 category: 'Food'
-tags: ['Green herbal tea', 'Folk knowledge', 'Wanhua']
+tags: ['Herbal Tea', 'Folk Knowledge', 'Wanhua']
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/青草茶.md'
-sourceCommitSha: 'bfdca09d9'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:f0c13327384ebe2e'
 sourceBodyHash: 'sha256:ff4f41549ee43a1c'
-translatedAt: '2026-09-11T02:20:27+08:00'
+translatedAt: '2026-12-16T21:52:14.636601+00:00'
 ---
 
 In summer Wanhua, Taipei, you can still see bundles of leaves hanging at the entrances of shops along Xichang Street. These leaves are not decorations for a flower market, but the shelves of a green herbal tea shop. Jars, scissors, scales, and large pots inside the shop turn the act of "drinking tea" into something resembling a medical consultation. The strangest thing about green herbal tea in Taiwan is precisely that it has no fixed recipe, yet it has been recognized by generations as the same taste. [^1] [^2]

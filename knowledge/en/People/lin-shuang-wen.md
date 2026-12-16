@@ -1,18 +1,18 @@
 ---
-title: 'Lin Shuang-wen: The Emperor of the *Luohanjiao*, but Never the King of Taiwan'
-description: 'Following Zhu Yi-gui, this Tiandihui leader rose from Dali to lead a massive 1787 rebellion that swept across Taiwan, only to be defeated by ethnic divisions and executed via death by a thousand cuts.'
+title: 'Lin Shuang-wen: An Emperor of the Outcasts, but Never a King of Taiwan'
+description: 'A former constable turned leader of the Tiandihui, Lin Shuang-wen smuggled himself from Zhangzhou to Taiwan in 1773 and settled in Dali Kui. Under pressure from government suppression in 1787, he launched an uprising; after capturing Changhua, he declared himself Grand Marshal and established the "Shuntian" era. His forces pushed from Zhutuan to Zhuluo, making this one of the largest civilian uprisings during the Qing Dynasty. Unfortunately, his Zhangzhou origins led to a joint crackdown by Quanzhou locals, Hakka militia, and the Qing government. After Fu Kang''an arrived in Taiwan, the militia disbanded, and Lin was captured at Laoquqi in Miaoli. He was sent to Beijing for execution by death by a thousand cuts, and his relatives were implicated. Having tasted the advantage of ethnic division, the Qing court adopted a policy of "divide and rule" thereafter; meanwhile, Shuangwen Road in Dali still bears his name today.'
 date: 2026-12-05
 updated: null
 category: 'People'
 tags:
   [
     'Lin Shuang-wen',
-    'Taiwan history',
-    'Qing Dynasty rule',
-    'civil rebellion',
+    'Taiwan History',
+    'Qing Dynasty Rule',
+    'Civil Uprising',
     'Dali',
     'Lin Shuang-wen Incident',
-    'governance of Taiwan',
+    'Governance of Taiwan',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
@@ -35,10 +35,10 @@ relatedDiary: null
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林爽文.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:d5944d4b7a8d5162'
 sourceBodyHash: 'sha256:ec0089e022e1cf75'
-translatedAt: '2026-12-13T09:10:01+08:00'
+translatedAt: '2026-12-16T21:58:07.664318+00:00'
 ---
 
 # Lin Shuang-wen: The Emperor of the _Luohanjiao_, but Never the King of Taiwan

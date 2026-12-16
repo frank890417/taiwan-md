@@ -1,9 +1,9 @@
 ---
-title: 'Doze Niu'
-description: 'Born in Taipei in 1966, Doze Niu entered the entertainment industry at age 9, starring as a youth in "The Story of a Small Town" and "The Boys from Fengkuei," later transitioning to directing. His 2010 film "Monga" grossed over NT$200 million. In 2018 he was accused of sexually assaulting a female crew member, convicted in 2021 with a 4-year sentence upheld on appeal, began serving time, and was paroled in January 2025.'
+title: 'Niu Cheng-ze'
+description: 'A director who started as a child actor, born in Taipei in 1966. He entered the industry at age 9 and was nominated for Best Supporting Actor at the Golden Horse Awards in 1983 for "The Story of Chiu Pi," a film considered one of the foundational works of the Taiwan New Cinema movement. That same year, he also appeared in Hou Hsiao-hsien''s "The Sandwich Man." He later transitioned to directing; his 2010 film "Gangster" earned over NT$200 million at the box office, and his 2014 film "Military Camp" touched upon the subject of military comfort stations. In November 2018, he sexually assaulted a female crew member from the production of "Running Horse," was indicted in 2019, and received a final sentence of four years in prison in 2021. He was released on parole in January 2025. As a figure defined by both talent and controversy, his works face re-evaluation following these events.'
 date: 2026-03-19
 category: 'People'
-tags: ['Doze Niu', 'director', 'actor', 'Monga', 'controversy']
+tags: ['Niu Cheng-ze', 'Director', 'Actor', 'Gangster', 'Controversy']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/鈕承澤.md'
-sourceCommitSha: 'bf144af686'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:ed2e7615adf7bcad'
 sourceBodyHash: 'sha256:5f58e2f339079c25'
-translatedAt: '2026-12-13T05:11:32+08:00'
+translatedAt: '2026-12-16T21:42:16.554911+00:00'
 ---
 
 # Doze Niu: A Filmmaker of Talent and Controversy

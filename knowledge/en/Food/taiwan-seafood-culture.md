@@ -1,15 +1,15 @@
 ---
-title: "Taiwan's Seafood Culture"
-description: "From fresh catches at fishing ports to seafood restaurants and oyster omelets, exploring Taiwan's rich maritime culinary traditions."
+title: 'Taiwanese Seafood Culture'
+description: "On this island surrounded by sea on all sides, the dining table follows a short 'port-to-plate' supply chain—from the hand signals used in early morning fish market auctions to the oyster omelets sizzling on night market griddles. The western coast of Taiwan has farmed oysters for centuries, with Budai, Anping, and Taixi serving as major production areas; meanwhile, the Donggang Bluefin Tuna season runs from May to July, where a single fish weighing hundreds of kilograms can fetch NT$ hundreds of thousands. Seafood restaurants feature live tanks where dishes are prepared to order; small squid and translucent squid are affordable local favorites, while grouper farming is even exported to Hong Kong and Mainland China. This culinary philosophy centered on 'freshness' must now address the challenge of marine resource sustainability."
 date: 2026-03-20
 category: 'Food'
 tags:
   [
-    'Seafood',
-    'Fishing Ports',
-    'Island Culture',
-    'Oyster Omelet',
-    'Seafood Cuisine',
+    'seafood',
+    'fishing port',
+    'island culture',
+    'oyster omelet',
+    'seafood cuisine',
   ]
 subcategory: '食材與調味'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9F%BA%E9%9A%86%E5%B4%81%E4%BB%94%E9%A0%82%E8%A7%80%E5%85%89%E9%AD%9A%E5%B8%82_-_panoramio.jpg'
 translatedFrom: 'Food/台灣海鮮文化.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:259c74ed7072711c'
 sourceBodyHash: 'sha256:cd4714a5226da35e'
-translatedAt: '2026-11-23T08:46:36+08:00'
+translatedAt: '2026-12-16T21:37:14.052998+00:00'
 ---
 
 # Taiwan's Seafood Culture

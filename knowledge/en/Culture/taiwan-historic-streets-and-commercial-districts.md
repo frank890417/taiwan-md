@@ -1,6 +1,6 @@
 ---
-title: "Taiwan's Old Streets: Culture and Commercial Districts"
-description: "From Qing Dynasty port prosperity to Japanese colonial Baroque mansions, Taiwan's old streets are a commoner's history written in bricks and tiles."
+title: "Taiwan's Old Street Culture and Commercial Districts"
+description: 'A people''s history written in brick and tile, Taiwan has over 30 well-preserved old streets: the Qing-era "First Tainan, Second Lugang, Third Bangka" flourished because of their ports; during the Japanese colonial period, "urban corrections" gave Minnan shophouses Baroque facades, creating "Taiwanese Baroque"; Dihua Street opened for business in 1851, more than 30 years before Taipei''s city walls were built; the declining Jiufen was reborn after the 1989 film "A City of Sadness" won the Venice Golden Lion. The biggest challenge is commercial homogenization — sausages and grilled squid are everywhere across Taiwan, turning old streets into night markets with historical shells; true preservation lies not in freezing time, but in keeping the districts alive with residents.'
 date: 2026-03-20
 category: 'Culture'
 tags:
@@ -17,10 +17,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Culture/台灣老街文化與商業街區.md'
-sourceCommitSha: 'fa2ca2e8e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fa410e59dc40cf80'
 sourceBodyHash: 'sha256:4c28ceadc8ee9c09'
-translatedAt: '2026-09-19T01:37:15+08:00'
+translatedAt: '2026-12-16T21:47:07.133170+00:00'
 ---
 
 # Taiwan's Old Streets: Culture and Commercial Districts
