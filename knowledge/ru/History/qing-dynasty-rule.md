@@ -15,17 +15,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/taiwan-dili-tu-kangxi-map-section.webp'
 imageCredit: '佚名（清康熙年間） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-11-30T05:08:10.570594+00:00'
+translatedAt: '2026-12-15T22:33:11.716547+00:00'
 ---
 
 # Период правления династии Цин
@@ -96,5 +96,8 @@ translatedAt: '2026-11-30T05:08:10.570594+00:00'
 
 ## Дополнительное чтение
 
-- [Битва и-вэй](/ru/history/1895-taiwan-resistance-war) — конечная точка периода Циньчжи: уступка Тайваня по Магуанскому договору 1895 года и сопротивление Тайваньской демократической республики
-- [Период Голландии, Испании и Миньчжэнь](/ru/history/dutch-spanish-and-koxinga-era) — история Тайваня до периода Циньчжи
+- [Война Ивэй](/ru/history/1895-taiwan-resistance-war) — конец эпохи правления династии Цин: передача Тайваня Японии по Шимоносекискому договору 1895 года и сопротивление Тайваньской демократической республики
+- [Период испанского и правления Косинга](/ru/history/dutch-spanish-and-koxinga-era) — история Тайваня до правления династии Цин
+- [Границы коренных народов и аборигены](/ru/history/qing-indigenous-boundary) — Лиши, Тунюгоу и неоднократно пересматриваемые границы с 1722 года
+- [Кайшань фуфань (Умиротворение аборигенов)](/history/開山撫番) — после 1875 года правительство Цин прокладывало дороги в горные районы, что вызвало сопротивление различных общин коренных народов
+- [Шимоносекиский договор](/ru/history/treaty-of-shimonoseki) — текст договора 1895 года, по которому Тайвань был передан Японии, и его последствия
