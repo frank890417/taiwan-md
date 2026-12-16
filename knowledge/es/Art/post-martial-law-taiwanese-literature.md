@@ -1,27 +1,27 @@
 ---
-title: 'La literatura taiwanesa tras la ley marcial'
-description: 'Treinta y ocho años de represión se desvanecieron de la noche a la mañana, y la creación literaria experimentó un gran florecimiento, pero la libertad no significa ausencia de restricciones: nuevos desafíos surgieron silenciosamente'
+title: 'La literatura taiwanesa tras el fin de la ley marcial'
+description: 'Tras el levantamiento de la ley marcial, la literatura experimentó una transformación; con el fin de los 38 años de estado de sitio el 15 de julio de 1987, se relajaron las prohibiciones políticas, de género y de lenguas maternas. Lan Po-jou, en "Canción del carruaje", rastrea el terror blanco; Chu Tien-wen, con "Memorias de un extraño", gana el primer Gran Premio de Novela de un millón de dólares de los Literary Times mediante la escritura sobre la comunidad LGBTQ+; y los escritores indígenas reinterpretan su propia cultura a través del chino. La apertura de la censura de prensa en 1988 amplió los espacios de publicación, mientras que el mercado y los premios literarios introdujeron presiones de comercialización y estandarización. La libertad no trajo respuestas inmediatas, sino una larga lucha entre la identidad y el valor artístico.'
 date: 2026-03-18
-category: Art
-subcategory: '文學'
+category: 'Art'
 tags:
   [
-    'Literatura',
-    'Fin de la ley marcial',
-    'Localización',
-    'Literatura política',
-    'Literatura plural',
+    'literatura',
+    'fin de la ley marcial',
+    'localización',
+    'literatura política',
+    'literatura diversa',
   ]
-readingTime: 8
-lastVerified: 2026-05-16
-lastHumanReview: true
-translatedFrom: Art/解嚴後台灣文學.md
-sourceCommitSha: '4d7fab8e'
-sourceContentHash: 'sha256:b88e9dbdbb8fa20c'
-sourceBodyHash: 'sha256:c355aaf2378be217'
-translatedAt: '2026-05-17T06:00:00Z'
+subcategory: '文學'
 author: 'Taiwan.md'
 featured: false
+lastVerified: 2026-05-16
+lastHumanReview: true
+readingTime: 8
+translatedFrom: 'Art/解嚴後台灣文學.md'
+sourceCommitSha: 'e70aa70f00'
+sourceContentHash: 'sha256:b88e9dbdbb8fa20c'
+sourceBodyHash: 'sha256:c355aaf2378be217'
+translatedAt: '2026-12-16T05:15:49.725842+00:00'
 ---
 
 # La literatura taiwanesa tras la ley marcial

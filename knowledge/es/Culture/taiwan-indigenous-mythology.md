@@ -1,9 +1,9 @@
 ---
-title: 'Mitos de los pueblos indígenas de Taiwán: de la inundación a la epopeya oral de la creación'
-description: 'Los mitos de los pueblos indígenas de Taiwán no son solo historias antiguas, sino fósiles vivos de la memoria y la transmisión cultural de los grupos, que cargan la sabiduría y la visión de la vida en coexistencia con la naturaleza.'
+title: 'Mitología de los pueblos indígenas de Taiwán: epopeyas orales desde el diluvio hasta la creación'
+description: "Epopeyas orales de los pueblos indígenas de Taiwán que abarcan desde el nacimiento de los ancestros a partir de una roca gigante en la 'grieta de la piedra' del pueblo Atayal, pasando por el matrimonio entre hermanos y el nacimiento de humanos de piedras blancas tras el diluvio en la tribu Malan del pueblo Amis, hasta la gran serpiente que bloqueó el río y el mito de Kaipisi disparando al sol en el pueblo Bunun. Estas historias presentan la comprensión de cada grupo sobre la creación, los desastres y el orden natural. El sol alcanzado por la flecha se convirtió en la luna, transmitiendo conocimientos sobre la siembra de mijo y rituales según las fases lunares, permitiendo que la humanidad y la naturaleza pasaran del conflicto a la reconciliación. Estas historias se han transmitido oralmente de generación en generación sin un texto fijo, evolucionando con el lenguaje y los estilos de vida, constituyendo una cultura viva que mantiene la identidad étnica, las normas sociales y la relación entre el ser humano y la tierra."
 date: 2026-04-17
 category: 'Culture'
-tags: ['Indígenas', 'Mitos', 'Literatura oral', 'Cultura de Taiwán']
+tags: ['pueblos indígenas', 'mitología', 'literatura oral', 'cultura de Taiwán']
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/原住民神話.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3ad9f28eb81ce704'
 sourceBodyHash: 'sha256:93356a93ce6ebf61'
-translatedAt: '2026-11-05T07:15:54.588050+00:00'
+translatedAt: '2026-12-16T05:32:26.595334+00:00'
 ---
 
 > **Resumen de 30 segundos:** Taiwán no es solo una isla geográficamente diversa, sino también un tesoro de mitos culturales. Desde la creación de la grieta de piedra de los atayal, pasando por la leyenda del sol disparado de los bunong, hasta la gran inundación y el matrimonio entre hermanos de los amí, estas epopeyas orales no solo moldearon la cosmovisión de cada grupo, sino que también reflejaron su profunda interacción y sabiduría de adaptación al entorno natural. Estos mitos son la clave indispensable para comprender la cultura indígena de Taiwán.

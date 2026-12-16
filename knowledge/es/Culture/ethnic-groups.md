@@ -1,16 +1,16 @@
 ---
-title: 'Los grupos étnicos de Taiwán (minnan, hakka, indígenas, han continentales, nuevos residentes)'
-description: 'Una ceremonia de disculpas, una marcha de 10.000 personas, 570.000 nuevas familias: la historia de los grupos étnicos en Taiwán es mucho más compleja que las cuatro palabras de «inclusión diversa».'
+title: 'Grupos étnicos (Hoklo, Hakka, indígenas, waishengren y nuevos residentes)'
+description: 'Las relaciones étnicas en Taiwán: los "cuatro grandes grupos" no se formaron de manera natural, sino que son un marco narrativo político propuesto en 1993 que divide a la población en indígenas, Hoklo (Minnan), Hakka y waishengren. En 1994, el término "shanbao" fue renombrado como "indígenas", y en 2016, el presidente pidió disculpas en nombre del gobierno a los pueblos indígenas; en 1988, más de diez mil personas participaron en el movimiento para recuperar la lengua materna Hakka, y para 2024, el número de nuevos residentes ya alcanzó los 570,000. Aunque esta clasificación proporciona un lenguaje común de autodescripción, también omite a grupos como los pueblos Pingpu; mientras el idioma continúa perdiéndose y el matrimonio interétnico y las identidades múltiples redefinen las fronteras, quiénes forman parte de "nosotros" sigue siendo una cuestión que cada generación debe renegociar.'
 date: 2026-03-30
 category: 'Culture'
 tags:
   [
     'cultura',
-    'grupos étnicos',
+    'etnia',
     'pueblos indígenas',
-    'hakka',
-    'minnan',
-    'han continentales',
+    'Hakka',
+    'Hoklo',
+    'waishengren',
     'nuevos residentes',
   ]
 subcategory: '族群文化'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-30
 lastHumanReview: true
 translatedFrom: 'Culture/族群（閩南客家原住民外省新住民）.md'
-sourceCommitSha: '1febe45b7'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:f2be686b40b1bfa3'
 sourceBodyHash: 'sha256:85fe560e3164601c'
-translatedAt: '2026-07-26T13:23:37+08:00'
+translatedAt: '2026-12-16T05:17:59.098967+00:00'
 ---
 
 # Los grupos étnicos de Taiwán

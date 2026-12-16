@@ -1,14 +1,14 @@
 ---
-title: 'Yan Shui Feng Pao: Cómo una ciudad de fuegos artificiales conserva la memoria de la plaga en las calles de Yan Shui'
-description: 'El Feng Pao de Yan Shui no es solo un espectáculo de fuegos artificiales en la noche del Festival de los Linternas, sino una tradición popular taiwanesa sostenida por la fe en el Dios Guan, la artesanía de las "ciudades de cañones", la colaboración local y la seguridad pública.'
+title: 'Yanshui Beehive Fireworks: Cómo una ciudad de fuegos artificiales mantiene el recuerdo de la peste en las calles de Yanshui'
+description: "Tradición del Festival de las Linternas en Tainan, los fuegos artificiales de Yanshui son famosos por su procesión del Dios Guan, el ritual 'Li Beehive Fireworks' y el estallido simultáneo de miles de cohetes. Entre las cuatro teorías locales sobre su origen, la más aceptada es la de 1885, cuando se recibió al Dios Guan para expulsar una epidemia, aunque las autoridades no consideran las leyendas como hechos definitivos. La forma actual se consolidó tras 1936, el término 'ciudad de fuegos artificiales' surgió en 1980 y fue registrado como patrimonio folclórico en 2008. Desde la artesanía doméstica hasta los equipos profesionales, este espectáculo de fuego también enfrenta desafíos como la transmisión de técnicas, la seguridad de las multitudes y la contaminación del aire; mientras los turistas ven el poder de fuego, los residentes protegen sus tradiciones."
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
-    'Feng Pao de Yan Shui',
-    'Festival de los Linternas',
-    'Tradición popular',
-    'Fe en el Dios Guan',
+    'Fuegos artificiales de Yanshui',
+    'Festival de las Linternas',
+    'Folclore',
+    'Culto al Dios Guan',
     'Tainan',
   ]
 subcategory: '宗教與民俗'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/鹽水蜂炮.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:2cedbbfcbfc952b5'
 sourceBodyHash: 'sha256:d7c1a96e25224b11'
-translatedAt: '2026-09-11T02:57:50+08:00'
+translatedAt: '2026-12-16T05:28:19.971981+00:00'
 ---
 
 [Imagen: El Feng Pao de Yan Shui se despliega hacia la multitud en la oscuridad de la noche; en primer plano se observan participantes con equipo de protección. Incrustado en el archivo Markdown]

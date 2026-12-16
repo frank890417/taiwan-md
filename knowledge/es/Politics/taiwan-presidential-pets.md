@@ -1,11 +1,11 @@
 ---
-title: 'Las mascotas de los presidentes de Taiwán: del perro lobo autoritario de la residencia oficial a la resonancia social de la «primera gata»'
-description: 'En 1951, un perro lobo ingresó a la residencia oficial de Shilin como guardián de Chiang Kai-shek; setenta años después, Tsai Ing-wen llegó a la residencia con Think Think, una gata callejera. Del perro militar que simbolizaba la vigilancia autoritaria a los perros rescatados y gatos que representan la preocupación social, la sucesión de mascotas presidenciales en Taiwán traza, de manera involuntaria, la trayectoria democrática de esta isla: de la política de hombres fuertes hacia una democracia plural e igualitaria.'
+title: 'Las mascotas de los presidentes de Taiwán: desde los perros guardianes autoritarios en la residencia oficial hasta el eco social del "Primer Gato"'
+description: 'Un retrato de las primeras mascotas presidenciales, desde los perros guardianes que entraron en la Residencia de Shilin alrededor de 1951, pasando por los más de treinta Golden Retrievers criados por Lee Teng-hui o el perro taiwanés "Yong-ge" de Chen Shui-bian, hasta cómo las mascotas han ido reflejando el estilo personal y la identidad local. Ma Xiao-jiu se vio envuelto en controversias sobre gastos especiales dentro del debate jurídico; Tsai Ing-wen acogió gatos callejeros y adoptó perros guía y de rescate retirados; mientras que Lai Ching-te acompañó al perro callejero Luke hasta su fallecimiento a los 18 años. Estos animales no solo son emblemas de la imagen de protección animal, sino que también han traído constantemente el cuestionamiento sobre el uso de recursos públicos y la responsabilidad política a la residencia oficial.'
 date: 2026-06-01
 category: 'Politics'
 tags:
   [
-    'Residencia presidencial',
+    'Residencia Presidencial',
     'Política de mascotas',
     'Protección animal',
     'Democracia taiwanesa',
@@ -19,10 +19,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/總統的寵物.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:85d74441bcd20040'
 sourceBodyHash: 'sha256:a651681f805672fe'
-translatedAt: '2026-11-18T23:37:00.830482+00:00'
+translatedAt: '2026-12-16T05:00:18.633560+00:00'
 ---
 
 > **Panorama en 30 segundos:** Las mascotas de los sucesivos presidentes de Taiwán no solo han sido miembros de la familia dentro de la residencia oficial; a menudo también han condensado la imagen política y los valores sociales de cada época. Desde los imponentes perros lobo del periodo de Chiang Kai-shek, la manada de golden retrievers de Lee Teng-hui, Brave Brother, el perro taiwanés de Chen Shui-bian, hasta Ma Xiaojiu de Ma Ying-jeou, el grupo de gatos y perros de Tsai Ing-wen, y Luke, el perro rescatado de Lai Ching-te. Esta lista permite leer cómo la “primera mascota” pasó gradualmente de ser una afición privada a convertirse en un lenguaje político para promover la protección animal y mostrar cercanía popular.

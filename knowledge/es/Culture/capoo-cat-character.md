@@ -1,15 +1,15 @@
 ---
-title: 'Kapo: Un gato que no es un gato, cómo se convirtió en el lenguaje de chat de los taiwaneses'
-description: 'Desde los stickers originales de 2014 hasta cómics, juegos, exposiciones y la Casa Kapo, cómo Yala logró que un personaje entre gato y gusano se instalara en el diálogo cotidiano de los taiwaneses.'
+title: 'Gabo: Un gato que no parece un gato, cómo se convirtió en el lenguaje de chat de los taiwaneses'
+description: 'El personaje Gabo fue creado por Yara; su primer cómic se publicó en Bahamut en 2014 y ese mismo año lanzó sus primeros stickers originales para LINE. Este personaje azul, que parece tanto un gato como un gusano, tiene seis patas, es glotón, travieso e incluso puede tragarse a sus amigos. En 2015 ganó el primer lugar en la categoría de relatos cortos del concurso de cómics de LINE Webtoon, y entre 2015 y 2020 publicó un total de 524 episodios, expandiéndose hacia los videojuegos, libros, exposiciones, productos de colaboración y la Casa Gabo. Primero se convirtió en una expresión emocional para el chat y luego evolucionó hasta ser una marca física, demostrando que la ternura no tiene por qué perder su carácter y puede ayudar a expresar las emociones cotidianas difíciles de definir.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Kapo',
-    'Gato y Gusano',
+    'Gabo',
+    'Gatogusano',
     'Stickers de LINE',
-    'Personaje original taiwanés',
-    'Yala',
+    'Personaje original de Taiwán',
+    'Yara',
   ]
 subcategory: '網路文化與原創角色'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TR_timetable_and_Bugcat_Capoo_suitcase_at_Platform_3,_Taipei_Station_20251026.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/咖波.md'
-sourceCommitSha: '6d762f5ac'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:00421195123cb8ed'
 sourceBodyHash: 'sha256:ce8848a5d2ba18da'
-translatedAt: '2026-09-11T17:19:50+08:00'
+translatedAt: '2026-12-16T05:13:51.346463+00:00'
 ---
 
 # Kapo: Un gato que no es un gato, cómo se convirtió en el lenguaje de chat de los taiwaneses

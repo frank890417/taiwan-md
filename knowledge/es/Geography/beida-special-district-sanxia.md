@@ -1,23 +1,23 @@
 ---
-title: 'Distrito Especial de Beida: treinta años de planificación urbana y experimento de vida universitaria'
-description: 'Desde el antiguo campo de batalla de Longenpu en 1895 hasta la ciudad universitaria del metro en 2026, esta es una enciclopedia profunda sobre tierra, estética e identidad selectiva.'
+title: 'Zona Especial de la Universidad de Pekín: Treinta años de planificación urbana y experimentos de vida en una ciudad universitaria'
+description: "La ciudad universitaria de Sanxia, en la zona especial de la Universidad de Pekín, abarca Sanxia (Nueva Taipei) y Shulin. Desde el campo de batalla de Long'enpu en 1895 hasta la zona de rezonificación que alguna vez fue apodada irónicamente como «la tierra baldía de la Universidad de Pekín», su desarrollo tras el año 2000 se basó en el modelo de Heidelberg, Alemania. La calle Xueqin tiene aproximadamente 1.2 km de largo y 76 m de ancho, con un retroceso de los edificios de 18 m a ambos lados para crear la Avenida del Arte. Sin embargo, los cambios en la planificación urbana y la transferencia de derechos de edificabilidad han permitido que barrios originalmente limitados a unos 7 pisos ahora presenten edificios de más de 20 plantas. Con una población cercana a los 52,000 habitantes y la próxima apertura de la línea Sanxing, este experimento de estética y habitabilidad aún debe enfrentar desafíos como el exceso de demanda en las zonas escolares, la gentrificación y la identidad selectiva."
 date: 2026-04-29
 category: 'Geography'
 tags:
   [
     'Sanxia',
     'Shulin',
-    'Universidad Nacional de Taipéi',
+    'Universidad Nacional de Taiwán',
     'Avenida del Arte',
-    'Línea San-Ying',
-    'Zona escolar de prestigio',
+    'Línea Sanxing',
+    'Distrito escolar estrella',
     'Estética arquitectónica',
-    'Economía del transporte ferroviario',
+    'Economía ferroviaria',
     'Gentrificación',
     'Identidad selectiva',
-    'Recorrido del Señor Ying',
+    'Ying Wang Gong',
     'Procesión religiosa',
-    'Li Mei-shu',
+    'Árbol de Li Mei',
   ]
 subcategory: '城市與人文地理'
 author: 'idlccp1984'
@@ -28,10 +28,10 @@ readingTime: 18
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/北大特區.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d1c3a58bde03254b'
 sourceBodyHash: 'sha256:5edd055f43181f0e'
-translatedAt: '2026-11-19T00:55:07.118680+00:00'
+translatedAt: '2026-12-16T05:10:51.476604+00:00'
 ---
 
 > **Panorama en 30 segundos:**
