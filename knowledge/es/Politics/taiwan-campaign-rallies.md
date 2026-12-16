@@ -1,6 +1,6 @@
 ---
-title: 'La cultura de movilización electoral en Taiwán y la estética de los camiones-escenario: una observación sociológica desde el «dòng suàn» hasta el carnaval democrático'
-description: 'En cada elección, las calles de Taiwán se transforman en un enorme teatro democrático. Desde la estética «Transformers» de los camiones-escenario y el aroma ahumado de las salchichas democráticas, hasta el límite legal de los 30 NT$ para las fiambreras, esta singular cultura de movilización electoral no es solo una herramienta de movilización política, sino un profundo reflejo de la vitalidad popular y la transformación social de Taiwán.'
+title: 'Cultura de movilización electoral y estética de los camiones escénicos de Taiwán: del «dòng suàn» al carnaval democrático, una observación sociológica'
+description: 'El carnaval democrático en las calles, los camiones escénicos hidráulicos evolucionaron a partir de las procesiones de templos, bodas y funerales; Shen Zhao-liang documentó su estética popular en «STAGE»; las salchichas a la parrilla que seguían a las multitudes de protesta en los años 80 se convirtieron en «salchichas democráticas», los puestos de fideos de arroz salteados y sopa de albóndigas que en el centro y sur del país agasajan a los vecinos llevan más de 30 años perfumando el aire. «Dòng suàn», por su homofonía en minnan con «elegido», se grita como consigna colectiva; el principio del Ministerio de Justicia de 2001 que exime de valor a los artículos promocionales de menos de NT$30 no es una línea absoluta contra la compra de votos. Por muy populares que sean los memes en internet, el efecto teatral de los mítines presenciales sigue siendo insustituible.'
 date: 2026-08-20
 category: 'Politics'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Política',
     'Cultura',
     'Elecciones',
-    'Camiones-escenario',
-    'Tentempiés democráticos',
+    'Camiones escénicos',
+    'Snacks democráticos',
   ]
 subcategory: '民主與政治'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-19
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Politics/選舉造勢.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:45c314ceb6ecba1a'
 sourceBodyHash: 'sha256:b2c8d53ba9aeeef9'
-translatedAt: '2026-11-20T15:45:07+08:00'
+translatedAt: '2026-12-16T04:40:38.232379+00:00'
 ---
 
 Cada víspera de grandes elecciones, las calles de Taiwán experimentan una metamorfosis fascinante. Los ensordecedores altavoces, las banderas de campaña de mil colores y esos «camiones-escenario» (Stage Truck) capaces de transformarse en pocos minutos desde camiones de carga ordinarios en escenarios deslumbrantes de neón, construyen juntos la singular «cultura de movilización electoral» de Taiwán[^1]. No es solo un forcejeo político por los votos, sino un «carnaval democrático» que fusiona estética popular, psicología social y normativa legal.

@@ -1,17 +1,17 @@
 ---
-title: 'Proceso electoral: de la urna vacía al recuento nocturno, un ritual democrático de participación ciudadana'
-description: 'Las elecciones de Taiwán son conocidas internacionalmente por su "recuento manual" de extrema transparencia. Desde el ritual de mostrar la urna vacía antes de la votación, hasta el proceso de alzar y cantar cada papeleta durante el escrutinio, esto no solo elige líderes, sino que constituye el cimiento de la confianza social.'
+title: 'El proceso electoral: desde la urna vacía hasta el recuento nocturno, un ritual democrático de participación ciudadana'
+description: 'Un ritual democrático visible para todos: desde la exhibición de la urna vacía a las 8:00 a. m. del día de la votación, hasta el recuento después de las 4:00 p. m., donde se levanta cada papeleta, se lee el nombre y se registra el voto, mostrando nuevamente la urna vacía al finalizar. En la primera elección presidencial directa de 1996, la participación alcanzó el 76.04%, y en 2024 se mantuvo en un 71.86%. Se prohíbe publicar o citar encuestas durante los 10 días previos a la elección, y las oficinas de registro civil elaboran automáticamente los padrones electorales 20 días antes de la votación. Tras la elección, las actas de resultados son firmadas por el administrador principal y los supervisores, se publican para su consulta y las papeletas se sellan y custodian. Este proceso manual de baja tecnología y alta transparencia permite que cada voto sea una evidencia física verificable públicamente.'
 date: 2026-06-11
 category: 'Politics'
 tags:
   [
     'democracia',
     'elecciones',
-    'escrutinio',
+    'recuento de votos',
     'participación ciudadana',
-    'prohibición previa a elecciones',
-    'voto de retorno al hogar',
-    'día festivo democrático',
+    'prohibición preelectoral',
+    'voto de retorno',
+    'vacaciones democráticas',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Politics/選舉過程.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7a3a1a81bca2c17b'
 sourceBodyHash: 'sha256:c5c5b02c082e8e95'
-translatedAt: '2026-11-05T04:18:05+08:00'
+translatedAt: '2026-12-16T04:46:52.049198+00:00'
 ---
 
 > **Resumen en 30 segundos:**

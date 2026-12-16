@@ -1,9 +1,9 @@
 ---
-title: 'El pez volador: Un pez que dicta el calendario, la mesa y los tabúes de los lan-yu'
-description: 'El Festival del Pez Volador de los daux (yami) abarca unos once rituales y tres sistemas de tabúes: cuándo se puede pescar, quién puede comerlo, cómo cocinarlo y cuándo se debe dejar de hacerlo; todo queda bajo la autoridad de un solo pez.'
+title: 'Flying Fish: Un pez que define el calendario, la mesa y los tabúes de los habitantes de Lanyu'
+description: 'La cultura del pez volador en Lanyu utiliza las migraciones de estos peces siguiendo la corriente negra como núcleo de su calendario para el pueblo Tao. Cada año, de marzo a junio, los peces pasan por la costa este, y unos 11 rituales se extienden desde el Festival de Invitación de Peces en febrero hasta el Festival del Fin del Consumo después del Festival del Medio Otoño. Existen jerarquías claras entre tres tipos de peces voladores; por ejemplo, el pez de aleta negra seca no puede asarse al fuego. Hay tabúes que abarcan desde la captura y la cocción en ollas exclusivas hasta el secado, la distribución de la carne y el cese del consumo. Tras el Festival del Fin del Consumo se prohíbe su ingesta, levantándose la prohibición solo después del Festival de Invitación de Peces en la primavera siguiente. Este conjunto de rituales del pez volador ha sido registrado por el Ministerio del Interior como Patrimonio Cultural Inmaterial. Un solo pez no solo alimenta a la isla, sino que también establece un contrato para la coexistencia entre el ser humano y el océano.'
 date: 2026-08-16
 category: 'Food'
-tags: ['daux', 'Festival del Pez Volador', 'Lan-yu (Orchid Island)']
+tags: ['Pueblo Tao', 'Festival del Pez Volador', 'Lanyu']
 subcategory: '族群飲食'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Food/飛魚.md'
-sourceCommitSha: '05e6a5853'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:57f52a38fd360a40'
 sourceBodyHash: 'sha256:4f0ef8c28469111c'
-translatedAt: '2026-09-11T11:32:09+08:00'
+translatedAt: '2026-12-16T04:38:04.373190+00:00'
 ---
 
 > **Resumen en 30 segundos**: En febrero y marzo, los hombres daux de Lan-yu visten cascos de plata y portan antorchas para salir al mar, invocando mediante rituales al pez volador que migra de regreso siguiendo la Corriente Oscura; el Festival del Pez Volador abarca unos once rituales, desde la invocación hasta el ritual de la última comida después de la fiesta de la luna, durante los cuales la captura, cocción, distribución y almacenamiento del pez volador están sujetos a estrictos tabúes: este sistema de reglas centrado en el pez ha sido registrado por el Ministerio de Asuntos Civiles y Municipales como Patrimonio Cultural Inmaterial.

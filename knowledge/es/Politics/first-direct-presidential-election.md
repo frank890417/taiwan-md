@@ -1,15 +1,15 @@
 ---
-title: 'La primera elección presidencial directa: Cuando los misiles se acercaban, cómo el voto se convirtió en la institución de Taiwán'
-description: 'En 1996, Taiwán celebró por primera vez la elección directa del presidente por parte de los ciudadanos; la reforma institucional, la Revolución de los lirios de la blanca y la crisis militar del estrecho de Taiwán convergieron en una misma papeleta, haciendo que la democracia entrara en la vida institucional más allá del día de votación.'
+title: 'La primera elección presidencial directa: Cómo el voto se convirtió en la institución de Taiwán ante la amenaza de los misiles'
+description: 'Una batalla clave en la transición democrática. En 1994, una reforma constitucional estableció la elección directa conjunta del presidente y el vicepresidente con mandatos de cuatro años, y el 23 de marzo de 1996, los ciudadanos eligieron por primera vez a sus líderes nacionales. Cuatro grupos de candidatos compitieron en una jornada donde 10.88 millones de personas votaron (una participación del 76.04%), resultando en la victoria de Lee Teng-hui y Lien Chan con el 54%, mientras los ensayos de misiles y ejercicios militares de China se aproximaban simultáneamente. Las demandas del Movimiento de los Tulipanes Salvajes, las elecciones al parlamento y la elección directa de líderes locales convergieron en este momento, dejando no solo un resultado electoral, sino un sistema de reautorización cada cuatro años que permite a la gente intervenir periódicamente en las controversias.'
 date: 2026-08-15
 category: 'Politics'
 tags:
   [
-    'Elección presidencial directa',
-    'Democratización',
+    'elección presidencial directa',
+    'democratización',
     'Lee Teng-hui',
-    'Crisis del estrecho de Taiwán',
-    'Elecciones',
+    'crisis del estrecho de Taiwán',
+    'elecciones',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOffic
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-11-28T21:01:49.672462+00:00'
+translatedAt: '2026-12-16T04:25:31.524604+00:00'
 ---
 
 El 23 de marzo de 1996, Taiwán eligió por primera vez a su presidente y vicepresidente mediante votación directa de los ciudadanos. Ese día votaron 10,88 millones de personas, con una participación del 76,04 %. Lee Teng-hui y Lien Chan obtuvieron el 54 % de los votos.[^1][^13] Ese mismo día, la guarnición de Kinmen permanecía en alerta bajo presión militar de China; las urnas y la crisis militar coexistieron en la misma mañana en la realidad taiwanesa.[^2]

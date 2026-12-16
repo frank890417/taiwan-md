@@ -1,18 +1,18 @@
 ---
-title: 'Taiwán: folk music y canciones — de ser robadas a ser escuchadas por el mundo'
-description: 'En la ceremonia de apertura de los Juegos Olímpicos de 1996 resonó el canto ancestral de un anciano amis de Taiwán, pero Kuo Ying-nan solo se enteró mediante una demanda de que su voz había sido escuchada en todo el mundo. Esta historia absurda refleja el destino de la folk music taiwanesa: de ser silenciada a redefinir su propia voz.'
+title: 'Folclore y canciones populares de Taiwán: del plagio al reconocimiento mundial'
+description: 'La historia centenaria de la música folclórica de Taiwán: en 1996, la banda sonora de un anuncio para los Juegos Olímpicos utilizó un canto amisk que había sido plagiado a Guo Ying-nan, quien ni siquiera estaba al tanto hasta que recuperó su crédito mediante un litigio en 1998. Retrocediendo hacia la era dorada de las canciones en taiwanés de la década de 1930, el éxito de Chun Chun con La crónica de las flores de melocotón alcanzó las setenta u ochenta mil copias vendidas; estas canciones fueron adaptadas como himnos militares durante la política de japanización y, tras el inicio de la ley marcial, canciones como Esperando la lluvia de abril fueron prohibidas, lo que resultó en la muerte por enfermedad de Deng Yu-hsien a los 37 años y la prematura muerte de Chun Chun a los 29. El Canto de oración para la cosecha de mijo del pueblo Bunun reescribió el origen de la musicología mediante sus armonías de armónicos naturales. El folclore no es solo música, sino una historia de sonidos que sobreviven y se redefinen a sí mismos en medio de la censura y el plagio.'
 date: 2026-03-23
 category: 'Music'
 tags:
   [
     'música',
-    'folk',
-    'canciones',
+    'folclore',
+    'canciones populares',
     'indígenas',
     'taiwanés',
-    'Kuo Ying-nan',
-    'Chun-Chun',
-    'Bunun',
+    'Guo Ying-nan',
+    'Chun Chun',
+    'pueblo Bunun',
   ]
 subcategory: '傳統音樂'
 author: 'Taiwan.md'
@@ -23,26 +23,30 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣民謠與歌謠.md'
-sourceCommitSha: 'b93c68757e'
-sourceContentHash: 'sha256:11a00f9eaecab146'
-sourceBodyHash: 'sha256:d2d458106329d932'
-translatedAt: '2026-11-23T08:46:40+08:00'
+sourceCommitSha: '370957d358'
+sourceContentHash: 'sha256:b1b6b85c52b70c6c'
+sourceBodyHash: 'sha256:3062923b7a61819d'
+translatedAt: '2026-12-16T04:53:30.897418+00:00'
 ---
 
-> **Resumen en 30 segundos:** En la ceremonia de apertura de los Juegos Olímpicos de Atlanta de 1996, 65 millones de espectadores en todo el mundo escucharon un canto ancestral de un anciano de la tribu Amis de Taiwán —Kuo Ying-nan—, pero él solo se enteró dos años después, mediante una demanda internacional por derechos de autor, de que su voz había dado la vuelta al globo. Esta historia de «ser robada y luego ser escuchada por el mundo» es la metáfora perfecta del destino centenario de la folk music taiwanesa: silenciada repetidamente bajo políticas coloniales, pero capaz de resurgir en los lugares más inesperados, hasta hacer oír al mundo la voz más antigua y resistente de Taiwán.
+> **Resumen en 30 segundos:** En la banda sonora del vídeo promocional de los Juegos Olímpicos de Atlanta de 1996, el mundo entero escuchó el canto ancestral de un anciano del pueblo Amis de Taiwán; sin embargo, el propio Kuo Ying-nan no supo que su voz había sido escuchada por todo el planeta hasta 1998, tras un litigio. Esta absurda historia de «ser plagiado para luego ser escuchado por el mundo» es un microcosmos del destino de la música folclórica taiwanesa durante el último siglo: desde los años 30, cuando alcanzó el milagro de vender 80.000 copias puramente por su propia creación, pasando por ser adaptada como canción militar, hasta recuperar su propia voz en la década de 1990.
 
-## El caso Kuo Ying-nan: la primera victoria internacional de la música indígena taiwanesa
+La noche del 19 de julio de 1996, cuando la banda sonora del vídeo promocional de los Juegos Olímpicos de Atlanta eligió la canción 〈Return to Innocence〉 del grupo Enigma, el mundo entero escuchó el canto ancestral de un anciano del pueblo Amis de la tribu de Malan, en Taitung: Kuo Ying-nan. Pero el propio Kuo Ying-nan no supo que su voz ya resonaba por todo el globo hasta dos años después, a través de una demanda internacional por derechos de autor.
 
-En 1988, Taiwán envió la «Delegación de Música y Danza Tradicional de las Montañas de la República de China» al Museo de las Culturas del Mundo en París. El anciano Amis Kuo Ying-nan, de 67 años, interpretó en el escenario el tradicional «Canto de la Alegría al Beber» (Canto de los Ancianos Bebiendo). La editorial musical francesa Maison des Cultures du Monde grabó y publicó la actuación, y el grupo electrónico alemán Enigma extrajo un fragmento de la voz de Kuo Ying-nan, lo mezcló y creó «Return to Innocence».
+Esta absurda historia de «ser plagiado para luego ser escuchado por el mundo» es la metáfora perfecta del destino de la música folclórica taiwanesa durante el último siglo: silenciada en varias ocasiones bajo la opresión de las políticas coloniales, siempre logra volver a resonar en los lugares más inesperados, permitiendo que, finalmente, el mundo entero escuche la voz más antigua y resistente de Taiwán.
 
-La canción se lanzó en 1993, fue elegida como tema promocional de los Juegos Olímpicos de Atlanta en 1996 y sonó en todo el planeta. Pero Kuo Ying-nan no tenía ni idea, hasta que en 1996 unos paisanos suyos escucharon la canción en una emisora de radio en Taiwán y exclamaron: «¡Eh, esa es la voz de nuestro anciano de la tribu!»
+## El caso de Kuo Ying-nan: una victoria internacional para la música indígena de Taiwán
+
+En 1988, Taiwán envió a la «Delegación de Música y Danza Tradicional de las Montañas de la República de China en visita a Europa» al Maison des Cultures du Monde en París. Allí, Kuo Ying-nan, un anciano del pueblo Amis de 67 años, entonó el tradicional 〈Canto de bebida alegre〉 (Canto de bebida de los ancianos). La editorial musical francesa Maison des Cultures du Monde grabó y publicó la actuación; posteriormente, el grupo de música electrónica alemán Enigma tomó fragmentos de la voz de Kuo Ying-nan para mezclarlos en su tema 〈Return to Innocence〉.
+
+La canción se lanzó en 1993 y en 1996 fue elegida como tema promocional de los Juegos Olímpicos de Atlanta, resonando en todo el mundo. Sin embargo, el propio Kuo Ying-nan no tenía idea de nada hasta que, en 1996, miembros de su comunidad escucharon la canción en una emisora de radio en Taiwán y exclamaron: «¡Oye, esta es la voz del anciano de nuestra tribu!».
 
 > **📝 Nota del curador**
-> Lo más absurdo de este caso es que la música indígena taiwanesa «conquistó el mundo» por primera vez, pero el protagonista no se enteró. Kuo Ying-nan solo descubrió que su voz había sido escuchada por 65 millones de personas cuando la oyó en la radio.
+> Lo más absurdo de este caso es que, cuando la música indígena de Taiwán «conquistó el mundo» por primera vez, el protagonista no tenía ni idea. Kuo Ying-nan solo se enteró de que su voz ya era escuchada en todo el planeta cuando la oyó sonar en la radio.
 
-En marzo de 1998, con la ayuda del gerente general de Rock Records, Chang Pei-jen, Kuo Ying-nan y su esposa presentaron una demanda por infracción contra Enigma y las discográficas relacionadas. Tras tres años de litigio, llegaron a un acuerdo extrajudicial: Enigma pagó una indemnización y regalías, EMI Records reconoció a la pareja Kuo como intérpretes y consignó sus nombres en todas las ediciones globales de la canción.
+En marzo de 1998, con la ayuda de Chang Pei-jen, gerente general de Rock Records, Kuo Ying-nan y su esposa presentaron una demanda por infracción de derechos contra Enigma y otras discográficas relacionadas. Tras tres años de batalla legal, finalmente llegaron a un acuerdo extrajudicial: Enigma pagó una indemnización y regalías, mientras que EMI reconoció a los esposos Kuo como los intérpretes originales, incluyendo sus nombres en la versión de la canción distribuida globalmente.
 
-Fue la primera vez que la música indígena taiwanesa obtuvo en un tribunal internacional el derecho a hablar con voz propia. El verdadero significado no radica en la victoria judicial, sino en que el mundo escuchó por primera vez que la voz de los indígenas taiwaneses no era una curiosidad etnográfica de la «world music», sino que posee un valor musical universal —esa voz que trasciende barreras culturales y llega directo al corazón.
+Este fue el primer momento en que la música indígena de Taiwán obtuvo el derecho de voz y subjetividad ante un tribunal internacional. El verdadero significado no reside en la victoria legal, sino en que el mundo escuchó por primera vez que la voz de los pueblos indígenas de Taiwán no era una curiosidad cultural dentro del género «World Music», sino que poseía un valor musical universal: un sonido capaz de atravesar las barreras culturales para llegar directamente al corazón.
 
 ## El milagro sonoro de los Bunun: reescribir el origen de la música
 

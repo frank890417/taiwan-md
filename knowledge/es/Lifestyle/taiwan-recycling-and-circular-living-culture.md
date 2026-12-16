@@ -1,17 +1,17 @@
 ---
-title: 'La isla que persigue al camión de la basura: de la crisis de residuos al milagro del reciclaje en Taiwán'
-description: 'Un lugar que en los años 90 tenía 400 vertederos a punto de colapsar y era llamado «isla de la basura»; hoy, gracias a la música de Beethoven, 23 millones de personas reciclan con éxito.'
+title: 'La isla que persigue al camión de la basura: El paso de Taiwán de una crisis de residuos a un milagro del reciclaje'
+description: 'El renacimiento de la isla de la basura. En 1993, la tasa de reciclaje en Taiwán era casi nula y más de 400 vertederos estaban al límite de su capacidad. Desde entonces, mediante la política de «basura que no toca el suelo» en Taipéi (1996), el sistema de «reciclaje integral 4 en 1» (1997) y la implementación del pago por bolsa de basura en Taipéi (2000), se integraron la clasificación y los incentivos económicos en la vida cotidiana. La pieza «Para Elisa» de Beethoven se convirtió en la señal para sacar la basura; en 2024, la tasa de reciclaje alcanzó el 55% y el índice EPI de recuperación de residuos obtuvo 96,7 puntos, empatando con Singapur como el primero de Asia. Esto no es solo una política aislada, sino una reconfiguración del comportamiento generacional; sin embargo, controversias como la inclusión de cenizas en el reciclaje y las dificultades de las personas mayores para seguir al camión recuerdan que este milagro aún no ha llegado a su fin.'
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
   [
-    'Basura cero',
+    'basura que no toca el suelo',
     'reciclaje',
-    'sistema de cuatro pilares',
+    'reciclaje 4 en 1',
     'música del camión de la basura',
-    'Für Elise',
-    'políticas medioambientales',
-    'PAYT',
+    'Para Elisa',
+    'políticas ambientales',
+    'pago por generación (PAYT)',
   ]
 subcategory: '城市生活'
 author: 'p3nchan'
@@ -21,10 +21,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣回收與資源循環文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:692a1090832374e5'
 sourceBodyHash: 'sha256:258baccfb653bebb'
-translatedAt: '2026-08-04T12:41:09+08:00'
+translatedAt: '2026-12-16T03:44:07.340723+00:00'
 ---
 
 # La isla que persigue al camión de la basura: de la crisis de residuos al milagro del reciclaje en Taiwán

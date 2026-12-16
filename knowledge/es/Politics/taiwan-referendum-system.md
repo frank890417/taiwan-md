@@ -1,16 +1,16 @@
 ---
-title: 'El sistema de referéndum de Taiwán: escrito en la Constitución de 1947, esperó 56 años a una ley'
-description: 'El referéndum n.º 22 «Abolir el hogar no nuclear» votado el 28 de noviembre de 2026 junto con las elecciones unificadas, fue declarado aprobado por la Comisión Electoral Central el 4 de diciembre. Esta línea remonta a la iniciativa y referéndum consagrados en la Constitución de 1947, la Ley de Referéndum legislada recién en 2003, la noche de colas de los diez referéndums ligados a las elecciones de 2018, y el péndulo que en 2019 separó los referéndums de las elecciones y en 2025 los volvió a unir.'
+title: 'El sistema de referéndum de Taiwán: escrito en la Constitución en 1947, esperó 56 años para una ley'
+description: 'Sistema de derechos civiles directos, la Constitución de 1947 ya estipulaba la iniciativa y el referéndum, pero solo en 2003 se promulgó la «Ley de Referéndum». En 2004, la primera votación de dos casos obtuvo más del 90 % de votos a favor, pero la participación del 45 % no alcanzó el umbral y no se aprobó. En 2017 se redujeron los umbrales de propuesta, petición y aprobación; en 2018, diez casos vinculados a las elecciones generales provocaron colas en los colegios electorales después del cierre de la votación y el escrutinio se prolongó hasta la madrugada; en 2019 se desvincularon y en 2025 se reformó nuevamente para volver a vincularlos a las elecciones generales. En 2026, «Abolir el Hogar Libre de Nuclear» se aprobó con el 37,17 % de los votantes habilitados a favor; el diseño que oscila repetidamente siempre ha buscado el equilibrio entre la movilización de la opinión pública, la capacidad administrativa electoral y la comodidad para votar.'
 date: 2026-10-17
 category: 'Politics'
 tags:
   [
-    'referéndum',
+    'Referéndum',
     'Ley de Referéndum',
     'Comisión Electoral Central',
-    'sistema electoral',
-    'derechos políticos directos',
-    'elecciones unificadas 2026',
+    'Sistema electoral',
+    'Derechos civiles directos',
+    '2026 nueve en uno',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '47bf890f8c'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:544dab997033189a'
 sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-05T01:50:18+08:00'
+translatedAt: '2026-12-16T04:44:11.218233+00:00'
 ---
 
 # El sistema de referéndum de Taiwán: escrito en la Constitución de 1947, esperó 56 años a una ley

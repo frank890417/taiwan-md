@@ -1,25 +1,31 @@
 ---
-title: 'Período de dominio japonés'
-description: 'De 1895 a 1945, Japón gobernó Taiwán durante 50 años, trayendo consigo una modernización integral y una gestión institucionalizada, al mismo tiempo que implementaba políticas de asimilación que influyeron profundamente en el desarrollo de la sociedad taiwanesa.'
+title: 'Período de la ocupación japonesa'
+description: 'Historia de la dominación japonesa en Taiwán, durante los 50 años de 1895 a 1945, la Gobernación General estableció el control colonial mediante la Ley 63, la policía y el sistema de baojia; también impulsó el ferrocarril longitudinal, el canal de Chianan y la educación en escuelas públicas; en 1908 el ferrocarril se completó en toda su línea, el canal de Chianan regaba 150.000 hectáreas de tierras agrícolas, la tasa de escolarización de los niños en edad escolar pasó de menos del 5% al inicio a aproximadamente el 71% en 1944. La resistencia incluyó peticiones al parlamento, la ilustración cultural y la resistencia armada antijaponesa del incidente de Wushe; después de 1937 la movilización de la japonización (kōminka) penetró más profundamente en el idioma, los nombres y las creencias. El legado de la modernización y la explotación colonial siempre se entrelazaron, dejando también una compleja tensión entre la generación de habla japonesa y la identidad étnica de posguerra.'
 date: 2026-03-17
 category: 'History'
-tags: ['History', 'Dominio japonés', 'Modernización', 'Movimiento de Kominka']
+tags:
+  [
+    'Historia',
+    'Dominación japonesa',
+    'Modernización',
+    'Movimiento de japonización',
+  ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/government-general-building-taihoku.webp'
 imageCredit: '臺灣教育會（《臺灣寫真大觀》） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Government-General_Building_in_Taihoku.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:ab038fc6af555335'
 sourceBodyHash: 'sha256:c1f42478c12060a3'
-translatedAt: '2026-11-18T17:10:15.959401+00:00'
+translatedAt: '2026-12-16T04:17:13.627603+00:00'
 ---
 
 # Período de dominio japonés
