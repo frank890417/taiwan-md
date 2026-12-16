@@ -1,17 +1,17 @@
 ---
-title: 'Các dân tộc (Mân Nam, Khách Gia, người bản địa, người ngoại tỉnh, người nhập cư mới)'
-description: 'Một lễ lạc và một lễ xin lỗi, hàng chục ngàn người xuống đường, 57 vạn gia đình mới tới — câu chuyện các dân tộc ở Đài Loan phức tạp hơn bốn chữ "đa dạng giai cấp".'
+title: 'Các nhóm dân tộc (Phúc Lão, Khách Gia, Nguyên dân, Ngoại tỉnh, Tân cư dân)'
+description: 'Mối quan hệ các nhóm dân tộc tại Taiwan, khái niệm "tứ đại tộc nhóm" không phải hình thành tự nhiên, mà là khung cảnh chính trị được đề xuất năm 1993, chia con người thành nguyên dân, Phúc Lão, Khách Gia và Ngoại tỉnh. Năm 1994, "Sơn bào" được chính danh thành "Nguyên dân", năm 2016 Tổng thống thay mặt chính phủ xin lỗi các dân tộc nguyên dân; năm 1988 hơn vạn người tham gia phong trào Khách Gia "Trả lại tiếng mẹ đẻ", năm 2024 tân cư dân đã đạt 570.000 người. Phân loại cung cấp ngôn ngữ tự miêu tả chung, nhưng cũng bỏ sót các nhóm như Bình Phổ tộc; khi ngôn ngữ tiếp tục mất đi, hôn nhân liên nhóm và đa nhận diện viết lại ranh giới, ai được tính là "chúng ta" vẫn là vấn đề mỗi thế hệ phải đàm phán lại.'
 date: 2026-03-30
 category: 'Culture'
 tags:
   [
-    'văn hóa',
-    'dân tộc',
-    'người bản địa',
+    'Văn hóa',
+    'Nhóm dân tộc',
+    'Dân tộc nguyên dân',
     'Khách Gia',
-    'Mân Nam',
-    'người ngoại tỉnh',
-    'người nhập cư mới',
+    'Phúc Lão',
+    'Ngoại tỉnh',
+    'Tân cư dân',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-30
 lastHumanReview: true
 translatedFrom: 'Culture/族群（閩南客家原住民外省新住民）.md'
-sourceCommitSha: '1febe45b7'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:f2be686b40b1bfa3'
 sourceBodyHash: 'sha256:85fe560e3164601c'
-translatedAt: '2026-08-09T08:07:25+08:00'
+translatedAt: '2026-12-16T18:32:03.195768+00:00'
 ---
 
 # Các dân tộc Đài Loan

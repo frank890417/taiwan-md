@@ -1,16 +1,16 @@
 ---
-title: 'Chế độ trưng cầu dân ý Đài Loan: Đã ghi vào Hiến pháp năm 1947, phải đợi 56 năm mới có một bộ luật'
-description: 'Ngày 28 tháng 11 năm 2026, trùng với bầu cử chín hợp một, án trưng cầu dân ý thứ 22 «Xóa bỏ nhà không hạt nhân» được bỏ phiếu. Ủy ban Trung ương bầu cử công bố thông qua ngày 4 tháng 12. Dòng lịch sử này quay ngược về năm 1947 khi Hiến pháp đã ghi rõ quyền sáng lập và trưng cầu, đến năm 2003 mới thông qua Luật trưng cầu dân ý, đêm xếp hàng dài năm 2018 khi mười án gắn liền với đại tuyển, cũng như năm 2019 tách trưng cầu khỏi đại tuyển, rồi năm 2025 lại gắn trở lại như con lắc.'
+title: 'Chế độ trưng cầu dân ý tại Đài Loan: Được ghi vào Hiến pháp từ năm 1947, nhưng phải mất 56 năm mới có một đạo luật'
+description: 'Về chế độ dân quyền trực tiếp, Hiến pháp năm 1947 đã quy định rõ về quyền sáng lập và quyền quyết định, nhưng mãi đến năm 2003 mới ban hành được Luật Trưng cầu dân ý. Năm 2004, hai đề án trưng cầu đầu tiên có tỷ lệ phiếu đồng ý vượt quá 90%, nhưng do tỷ lệ cử tri đi bỏ phiếu chỉ đạt 45% không đủ ngưỡng quy định nên đã không được thông qua. Năm 2017, các đề xuất hạ thấp ngưỡng lấy chữ ký và ngưỡng thông qua đã được thực hiện; năm 2018, việc kết hợp 10 đề án với cuộc tổng tuyển cử đã khiến người dân vẫn phải xếp hàng tại điểm bỏ phiếu sau khi hết giờ và quá trình kiểm phiếu kéo dài đến tận đêm khuya. Năm 2019, trưng cầu dân ý được tách rời khỏi bầu cử, và năm 2025 lại sửa đổi luật để kết nối trở lại với các cuộc tổng tuyển cử. Năm 2026, đề án "bãi bỏ mục tiêu quê hương không điện hạt nhân" đã được thông qua với 37,17% số cử tri đồng ý. Những thiết kế đầy biến động này luôn nỗ lực tìm kiếm sự cân bằng giữa việc huy động ý chí dân chúng, năng lực quản lý bầu cử và sự thuận tiện khi bỏ phiếu.'
 date: 2026-10-17
 category: 'Politics'
 tags:
   [
     'Trưng cầu dân ý',
-    'Luật trưng cầu dân ý',
-    'Ủy ban Trung ương bầu cử',
+    'Luật Trưng cầu dân ý',
+    'Ủy ban Bầu cử Trung ương',
     'Chế độ bầu cử',
-    'Quyền dân chủ trực tiếp',
-    '2026 Chín hợp một',
+    'Dân quyền trực tiếp',
+    'Bầu cử địa phương 2026',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '47bf890f8c'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:544dab997033189a'
 sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-04T20:38:57.382934+00:00'
+translatedAt: '2026-12-16T18:20:03.353254+00:00'
 ---
 
 # Hệ thống công dân biểu quyết Đài Loan: 1947 đã ghi vào Hiến pháp, phải đợi 56 năm mới có một bộ luật

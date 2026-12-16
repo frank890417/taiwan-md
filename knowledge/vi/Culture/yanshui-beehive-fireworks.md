@@ -1,15 +1,15 @@
 ---
-title: 'Pháo hoa muối: Một thành pháo, làm sao lưu giữ ký ức dịch bệnh trên phố Hàm Thủy?'
-description: 'Văn hóa dân gian Hàm Thủy Pháo không chỉ là cảnh tượng pháo hoa đêm Nguyên Tiêu mà còn được củng cố bởi tín ngưỡng Quan Đế, kỹ thuật xây thành pháo, sự hợp tác địa phương và an toàn công cộng.'
+title: 'Yanshui Beehive Fireworks: Một thành phố pháo hoa, làm thế nào để lưu giữ ký ức về dịch bệnh trên những con phố Yanshui'
+description: 'Phong tục Tết Nguyên tiêu tại Tainan, lễ hội Pháo hoa Yanshui (Yanshui Beehive Fireworks) nổi tiếng với nghi thức rước Quan Đế, nghi lễ "Lê Phong Pháo" và hàng ngàn quả pháo bắn lên trời tạo nên một thành phố pháo hoa. Trong bốn thuyết về nguồn gốc địa phương, giả thuyết về việc đón Quan Đế để xua đuổi dịch bệnh vào năm 1885 là được chấp nhận rộng rãi nhất, tuy nhiên chính quyền không xem các truyền thuyết này là kết luận cuối cùng; hình thái lễ hội ngày nay được hình thành sau khoảng năm 1936, khái niệm "thành phố pháo hoa" xuất hiện vào năm 1980 và được đăng ký là di sản dân gian vào năm 2008. Từ nghề thủ công gia đình đến các đội thợ chuyên nghiệp, sự kiện rực lửa này cũng đang đối mặt với những thách thức về truyền dạy kỹ nghệ, an toàn đám đông và ô nhiễm không khí; trong khi du khách chiêm ngưỡng hỏa lực, người dân địa phương lại đang gìn giữ những quy tắc.'
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
-    'Hàm Thủy Pháo',
-    'Tết Nguyên Tiêu',
-    'Dân tục',
+    'Pháo hoa Yanshui',
+    'Tết Nguyên tiêu',
+    'Dân gian',
     'Tín ngưỡng Quan Đế',
-    'Đài Nam',
+    'Tainan',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/鹽水蜂炮.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:2cedbbfcbfc952b5'
 sourceBodyHash: 'sha256:d7c1a96e25224b11'
-translatedAt: '2026-09-16T11:57:32+08:00'
+translatedAt: '2026-12-16T18:52:53.904952+00:00'
 ---
 
 [Ảnh: Hàm Thủy Pháo bung nở trong màn đêm, tiền cảnh có thể thấy những người tham gia mặc đồ bảo hộ. Đã nhúng vào tệp Markdown]

@@ -1,16 +1,16 @@
 ---
-title: 'Dì bản tạp hóa và mạng lưới thông tin cộng đồng của cô bán đồ ăn sáng'
-description: 'Thật hay giả, tôi cứ nghĩ các cô này chỉ gọi người ta là "trai đẹp", bài viết về cách những cô chủ tiệm bánh mì trở thành trung tâm thông tin của cả khu phố.'
+title: 'Cô chủ quán ăn sáng và mạng lưới thông tin cộng đồng'
+description: 'Trung tâm thông tin cộng đồng, cô chủ quán ăn sáng nhờ những tiếp xúc ba phút mỗi ngày với tần suất cao, tương tác áp lực thấp và trí nhớ lâu dài, ghi nhớ khẩu vị, từ món gọi và thần thái đọc ra những thay đổi cuộc sống, sau đó lọc và chuyển đạt tin tức như thi công, thi cử, sa thải đến những người cần biết. Năm 1981, quán ăn sáng phương Tây đầu tiên Mỹ Nhĩ Mỹ khai trương, ăn sáng ngoài dần trở thành nhật thường; tính đến tháng 7 năm 2023, toàn Đài có 18.919 quán ăn sáng đăng ký kinh doanh, nhiều hơn cả cửa hàng tiện lợi. Chị các cô ấy đáp ứng lý thuyết "liên kết yếu"; khi giao hàng và chuỗi hóa mở rộng, được cô chủ nhớ đến chính là cơ sở hạ tầng nhân tình mà thuật toán khó thay thế, nhưng đang dần mất đi.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'Đồ ăn sáng',
-    'văn hóa cộng đồng',
-    'tình cảm con người',
-    'cửa hàng tiện lợi',
-    'đời sống thường nhật',
-    'mạng lưới cộng đồng',
+    'Quán ăn sáng',
+    'Văn hóa cộng đồng',
+    'Tình người',
+    'Cửa hàng tiện lợi',
+    'Cuộc sống hàng ngày',
+    'Mạng lưới cộng đồng',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/早餐店阿姨與社區情報網.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:832d6badc8369590'
 sourceBodyHash: 'sha256:1206ed6df571738a'
-translatedAt: '2026-10-02T01:55:33+08:00'
+translatedAt: '2026-12-16T18:59:49.460486+00:00'
 ---
 
 # Cô bán đồ ăn sáng và Mạng lưới thông tin cộng đồng

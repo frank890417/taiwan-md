@@ -1,6 +1,6 @@
 ---
 title: 'Trịnh Thành Công'
-description: 'Một con trai của hải tặc Sino-Nhật, sống 37 năm: 7 tuổi ở Nhật, 21 tuổi được vua ban tên "Trịnh", 30 tuổi chinh phục Đài Loan cho người Hán, rồi chết bất ngờ 5 tháng sau. Bốn chế độ tranh giành di sản của ông'
+description: 'Con trai của một hải tặc lai Nhật-Trung, dành 16 năm kháng Thanh, 9 tháng đánh chiếm Đài Loan và 5 tháng lập quốc trước khi đột tử ở tuổi 37 — cái tên của ông vẫn bị bốn chế độ tranh giành quyền sở hữu cho đến tận ngày nay.'
 date: 2026-03-27
 category: 'People'
 tags:
@@ -8,158 +8,160 @@ tags:
     'Trịnh Thành Công',
     'Minh Trịnh',
     'Công ty Đông Ấn Hà Lan',
-    'lịch sử Đài Loan',
-    'đế chế hải tặc',
-    'Thành Thánh Lan',
+    'Lịch sử Đài Loan',
+    'Đế quốc hàng hải',
+    'Thành Zeelandia',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-27
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/people/zeelandia-surrender-koxinga-tent-1675.webp'
 imageCredit: 'Jan van Baden / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Surrender_of_Zeelandia.jpg'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/鄭成功.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:29ee16f25cde68b4'
 sourceBodyHash: 'sha256:fa9994749dd8a224'
-translatedAt: '2026-11-06T13:03:36.309758+00:00'
+translatedAt: '2026-12-17T00:05:39+08:00'
 ---
 
-# Trịnh Thành Công: Sinh ở Nhật, lớn lên ở Trung Quốc, chết ở Đài Loan trong 37 năm
+# Trịnh Thành Công: 37 năm sinh tại Nhật Bản, lớn lên ở Trung Quốc và qua đời tại Đài Loan
 
-> **Tóm tắt 30 giây:** Trịnh Thành Công (1624-1662) là con trai của hải tặc, người Sino-Nhật, tướng lĩnh Nam Minh, người chinh phục Đài Loan—và chỉ sống được 37 năm. Trước 7 tuổi, ông sống ở Nhật với tên "Phúc Tông", 21 tuổi được hoàng đế ban tên "Trịnh", 30 tuổi chinh phục Thành Thánh Lan khỏi tay người Hà Lan, 5 tháng sau bất ngờ chết. Trong bốn trăm năm, nhà Thanh gọi ông là nước phản bội, Nhật gọi ông là anh hùng lai, chính phủ Quốc Dân Đảng gọi ông là "Vua Mở Đài", trong khi người bản địa dưới chân ông không bao giờ được nhắc tới.
+> **Tóm tắt trong 30 giây:** Trịnh Thành Công (1624-1662) là con trai của một hải tặc, mang dòng máu lai Nhật-Trung, một tướng lĩnh Nam Minh và là người chinh phục Đài Loan — ông chỉ sống được 37 năm. Trước năm 7 tuổi, ông có tên là Fukumatsu (福松) tại Nhật Bản; năm 21 tuổi được Hoàng đế ban họ "Chu" (朱); năm 37 tuổi đánh chiếm Đài Loan từ tay người Hà Lan và đột tử chỉ 5 tháng sau đó. Trong suốt 400 năm qua, triều đình nhà Thanh gọi ông là phản tặc, Nhật Bản gọi ông là anh hùng lai, Chính phủ Quốc dân gọi ông là "Khai Đài Thánh Vương" (Vị vua thánh khai phá Đài Loan), trong khi trên mảnh đất dưới chân ông từng có những cư dân bản địa không bao giờ được nhắc đến.
 
-Ngày 2 tháng 4 năm 1661, ở eo biển Đài Loan ngoài khơi Đài Nam xuất hiện 400 chiếc buồm.
+Ngày 2 tháng 4 năm 1661, bốn trăm con thuyền buồm xuất hiện ngoài khơi Lộc Nhĩ Môn (Lu'ermen), Tainan.
 
-Quan chức Công ty Đông Ấn Hà Lan tại Đài Loan là Khuê Nhất (Frederick Coyett) đứng trên tường Thành Thánh Lan, nhìn chiếc đảo mà ông bảo vệ được 5 năm sắp chuyển tay. Bên trong lâu đài chỉ có 905 lính, đối diện là 25.000 quân Minh Trịnh đã vượt eo biển từ Kim Môn. Khuê Nhất sau này trong hôi ký _Neglected Formosa_ viết rằng, những lính này mặc "áo giáp tới từng lớp, khom người nằm phía sau khiên, với lòng dũng cảm và não lực không kỳ tích, lao vào địch quân...liên tục tiến lên, giống như những con chó điên, thậm chí không quay đầu lại để xem đồng chí có theo kịp không." (Trích từ hôi ký _Neglected Formosa_ của Khuê Nhất)
+Frederick Coyett (揆一), quan cai trị của Công ty Đông Ấn Hà Lan tại Đài Loan, đứng trên tường thành Zeelandia (熱蘭遮城), nhìn hòn đảo mà ông đã trấn giữ suốt 5 năm sắp đổi chủ. Trong thành chỉ có 905 binh sĩ, đối diện là 25.000 quân đội Minh Trịnh vượt biển từ Kim Môn đến. Sau này, trong hồi ký _Neglected Formosa_ (Đài Loan bị bỏ rơi), Coyett đã viết rằng những binh sĩ này mặc giáp vảy sắt, "cúi đầu ẩn sau khiên, lao vào trận địa địch với lòng dũng cảm vô song và không biết sợ hãi... liên tục tiến lên như những con chó điên, thậm chí không thèm ngoái lại xem đồng đội có theo kịp hay không." (Trích hồi ký của Coyett _Neglected Formosa_)
 
-Người chỉ huy quân đoàn này, 7 tuổi trước vẫn còn nhặt vỏ sò ở bãi biển Nhật, tên là Phúc Tông.
+Người dẫn đầu quân đội này, trước năm 7 tuổi, vẫn còn nhặt vỏ sò bên bờ biển Nhật Bản với cái tên Fukumatsu.
 
-## Thời kỳ Nhật trị bên bãi biển—Con trai hải tặc
+## Đứa con của hải tặc trên bãi biển Senrihama
 
-Ngày 27 tháng 8 năm 1624, ở bãi cát Chii Ri, huyện Hirado, Kyushu, Nhật Bản, một phụ nữ Nhật tên là Tanaka sinh một cậu bé trên những tảng đá bãi biển. Truyền thuyết nói rằng cô đang nhặt vỏ sò thì bất chợt cảm thấy đau bụng, sinh con ngay tại chỗ: hòn đá ấy sau được gọi là "Đá sinh con", cho đến nay vẫn là điểm tham quan của Hirado.
+Ngày 27 tháng 8 năm 1624, tại bãi biển Senrihama, cảng Kawachi, đảo Hirado, tỉnh Kyushu, Nhật Bản, một người phụ nữ Nhật họ Tagawa đã hạ sinh một bé trai trên mỏm đá ven biển. Truyền thuyết kể rằng khi đang nhặt vỏ sò, bà đột nhiên thấy đau bụng và sinh con ngay tại chỗ: tảng đá đó sau này được gọi là "Đá Sinh Con" (兒誕石), đến nay vẫn là một điểm tham quan của Hirado.
 
-Cha của cậu bé là Trịnh Chi Long không có mặt. Vị người Trung Quốc này, đến từ Nam An, Phúc Kiến, đang bận rộn xây dựng đế chế hải tặc của mình: vừa nói là thương nhân, thực ra là một trong những lãnh đạo nhóm hải tặc lớn nhất Đông Á. Ông độc quyền các tuyến vận chuyển từ bờ biển Trung Quốc đến Nagasaki Nhật Bản, thậm chí Công ty Đông Ấn Hà Lan còn bị đánh bại trong chiến dịch Liệu La năm 1633 dưới tay ông.
+Cha của đứa trẻ, Trịnh Chi Long (鄭芝龍), không có mặt ở đó. Người đàn ông Trung Quốc đến từ Nam An, Phúc Kiến này lúc bấy giờ đang bận rộn điều hành đế quốc hàng hải của mình: nói là thương nhân, nhưng thực chất ông là một trong những thủ lĩnh của tập đoàn hải tặc lớn nhất Đông Á. Ông độc quyền các tuyến vận tải từ vùng duyên hải Trung Quốc đến Nagasaki, Nhật Bản; ngay cả Công ty Đông Ấn Hà Lan cũng từng thất bại thảm hại dưới tay ông trong [Trận hải chiến tại Vịnh Liêu La](/vi/history/taiwan-maritime-trade-history/) năm 1633.
 
-Phúc Tông độc lập sống 7 năm ở Hirado. Năm 1631, cha lấy ông về Hạ Môn, Phúc Kiến, đổi tên thành Trịnh Sâm. Một đứa trẻ lớn lên ở Nhật bất chợt lại bị đưa vào hệ thống khoa cử Trung Quốc: ông thích ứng rất tốt. Năm 1638 thi đậu cử nhân, năm 1644 vào học viện Quốc tử Nanjing, thụ ơn Tiền Khiêm Ích—một bậc hiền nhân Chiết Giang có danh tiếng. Tiền Khiêm Ích, để khuyến khích học sinh này, đặt cho tên biệt Đại Mộc.
+Fukumatsu đã trải qua 7 năm tuổi thơ vô lo tại Hirado. Năm 1631, cha đón ông về trấn An Bình, Phúc Kiến và đổi tên thành Trịnh Sâm (鄭森). Một đứa trẻ lớn lên ở Nhật Bản đột nhiên bị ném vào hệ thống khoa cử của Trung Quốc: thật bất ngờ là ông thích nghi rất tốt. Năm 1638, ông thi đỗ Tú tài; năm 1644, ông vào Quốc Tử Giám tại Nam Kinh và bái dưới trướng đại nho vùng Giang Triết là Tiền Khiêm Ích (錢謙益). Để khích lệ học trò, Tiền Khiêm Ích đã đặt tên tự cho ông là "Đại Mộc" (大木).
 
-Nếu nhà Minh không sụp đổ, Trịnh Sâm có thể trở thành một quan thơm lành, không để lại dấu vết nào trong lịch sử.
+Nếu nhà Minh không diệt vong, Trịnh Sâm có lẽ đã trở thành một văn quan và không để lại dấu vết nào trong lịch sử.
 
-## Từ nho sinh đến chiến sĩ: Một nước diệt vong
+## Từ nho sinh đến chiến binh: Một cuộc biến loạn quốc phá gia vong
 
-Năm 1644, tất cả sụp đổ. Lý Tự Thành tấn công Bắc Kinh, Sùng Trinh Đế tự treo cổ. Nam Minh thiết lập chính phủ lưu vong ở Phúc Châu, Lung Võ Đế đăng cơ: dựa vào sức quân sự và tài chính của Trịnh Chi Long.
+Năm 1644, mọi thứ sụp đổ. Lý Tự Thành đánh vào Bắc Kinh, vua Sùng Trinh tự vẫn. Nam Minh thiết lập chính quyền lưu vong tại Phúc Châu với sự lên ngôi của vua Long Vũ: dựa trên sức mạnh quân sự và tài lực của Trịnh Chi Long.
 
-Lung Võ Đế rất kính trọng Trịnh Sâm trẻ tuổi, ban cho ông quốc tính "Chu" và đổi tên thành "Thành Công". Từ đây, ông tự gọi mình bằng "Quốc Tính Thành Công", suốt đời không đổi: đây là nguồn gốc của danh hiệu "Quốc Tính Gia" (Koxinga). Thế giới Tây phương lấy cách phát âm Mân Nam Minh, viết thành Koxinga, trở thành tên gọi nổi tiếng nhất của ông trong các sử học quốc tế.
+Vua Long Vũ cực kỳ trọng dụng Trịnh Sâm trẻ tuổi, ban cho ông quốc tính "Chu" (朱) và đổi tên thành Thành Công (成功). Từ đó, ông tự xưng là "Quốc tính Thành Công" và giữ nguyên suốt đời: đây chính là nguồn gốc của danh hiệu "Koxinga" (Quốc tính gia). Thế giới phương Tây lấy âm đọc tiếng Mân Nam để phiên âm thành Koxinga, trở thành cái tên được biết đến rộng rãi nhất trong sử học quốc tế.
 
-Nhưng Trịnh Chi Long có kế hoạch khác. Năm 1646, quân Thanh tiến xuống Phúc Kiến, vị cha hái tặc gốc này chấp nhận lời hứa suông "Tổng Đốc Phúc Quảng" từ triều Thanh, dẫn quân hàng. Trịnh Thành Công không thuyết phục được, lao vào đền Khổng Miếu ở Nam An, đốt quần áo nho sĩ, quỳ trước bản thần chủ Khổng Tử, nước mắt rơi mà thề: "Lần xưa tôi là đứa trẻ, giờ là hách thần cô độc, sự lựa chọn cach nhau, mỗi thứ đều theo hướng của nó, tôi xin tôn trọng xin thầy mách bảo." (Trích từ _Tái Loan Ngoài Kỷ_)
+Nhưng Trịnh Chi Long lại có toan tính khác. Năm 1646, quân Thanh tiến xuống Phúc Kiến, người cha xuất thân hải tặc này đã chấp nhận lời hứa suông về chức "Mân Quảng Tổng đốc" của triều đình nhà Thanh và dẫn quân đầu hàng. Trịnh Thành Công khuyên ngăn không thành, ông bước vào Khổng Miếu tại Nam An, đốt bỏ áo nho, quỳ trước bài vị Khổng Tử mà khóc lóc thề rằng: "Xưa làm con trẻ, nay làm thần cô độc, hướng về hay rời đi tùy theo ý mỗi người, xin cáo biệt áo nho, cầu tiên sư chứng giám." (Trích _Đài Loan Ngoại Kỷ_)
 
-Bỏ bút theo quân, hai mươi lăm tuổi.
+Từ bỏ bút nghiên để cầm súng, năm 22 tuổi.
 
-Đòn tấn công tàn nhẫn khác nối tiếp ngay sau. Năm 1647 mùa xuân, quân Thanh tấn công vào quê hương gia tộc Trịnh ở An Bình. Mẹ của Trịnh Thành Công là Tanaka: người phụ nữ Nhật đã sinh ông trên tảng đá bãi cát Chii Ri: từ chối theo chồng hàng Thanh. Khi quân Thanh phá thành, bà tự sát.
+Những đòn giáng tàn khốc hơn liên tiếp ập đến. Mùa xuân năm 1647, quân Thanh đánh vào An Bình, quê hương nhà họ Trịnh. Mẹ của Trịnh Thành Công, bà Tagawa — người phụ nữ Nhật Bản đã sinh ông trên mỏm đá Senrihama — đã từ chối theo chồng đầu hàng nhà Thanh. Khi quân Thanh phá thành, bà đã tự sát.
 
-Chứng chỉ tâm lý này trở thành nguồn cung cấp lửa cho cuộc kháng Thanh kéo dài 16 năm của Trịnh Thành Công.
+Nỗi đau này đã trở thành nhiên liệu cốt lõi cho 16 năm kháng Thanh sau đó của Trịnh Thành Công.
 
-## Đế chế biển: Một máy chiến tranh có thủ đô là Hạ Môn
+## Đế quốc hàng hải: Cỗ máy chiến tranh với thủ đô là Hạ Môn
 
-Trịnh Thành Công thừa hưởng lực lượng biển mà cha để lại, nhưng bước đầu rất khó khăn. Kẻ thù đầu tiên mà ông phải đối mặt không phải quân Thanh, mà chính là bà con gia tộc. Ngày Tết Trung Thu 1650, ông kế hoạch đến thăm chú ruột Trịnh Liên ở Hạ Môn, lúc không để ý đã cắn lưỡi cái chết ông, chiếm được Hạ Môn và Kim Môn làm căn cứ. Người anh của Trịnh Liên là Trịnh Thái nghe tin nhưng không dám kháng cự, chính thức giao nộp quyền chỉ huy.
+Trịnh Thành Công kế thừa thế lực trên biển của cha, nhưng khởi đầu đầy gian nan. Kẻ thù đầu tiên ông phải đối mặt không phải quân Thanh, mà là chính tộc nhân của mình. Vào Tết Trung thu năm 1650, ông lập mưu đến thăm chú họ Trịnh Liên (鄭聯) tại Hạ Môn, thừa cơ ám sát để chiếm lấy Hạ Môn và Kim Môn làm căn cứ. Anh trai của Trịnh Liên là Trịnh Thái (鄭彩) sau khi nghe tin đã không dám kháng cự, ngoan ngoãn giao nộp binh quyền.
 
-Đế chế biển của gia tộc Trịnh không chỉ là sức mạnh quân sự: nó là một trong những mạng lưới buôn lậu lớn nhất Đông Á. Gia tộc Trịnh kiểm soát các tuyến vận chuyển từ bờ biển Phúc Kiến đến Nagasaki Nhật Bản, Đông Nam Á, thu tiền "thuế đường biển" từ các thương nhân qua lại, mỗi năm thu nhập khoảng hàng triệu. Công ty Đông Ấn Hà Lan tại Đài Loan đã nhiều lần báo cáo, quy mô hạm đội của quân Trịnh vượt xa toàn bộ lực lượng hải quân của VOC ở Châu Á. Cách thức này—dùng thương mại nuôi chiến tranh, dùng chiến tranh bảo vệ thương mại—cho phép Trịnh Thành Công duy trì một quân đội khồng lớ trong mười năm mà không cần lãnh thổ cố định.
+Đế quốc hàng hải của họ Trịnh không chỉ là sức mạnh quân sự: đó còn là một trong những mạng lưới buôn lậu lớn nhất Đông Á. Nhà họ Trịnh kiểm soát các tuyến vận tải từ duyên hải Phúc Kiến đến Nagasaki (Nhật Bản) và Đông Nam Á, thu "thuế đường biển" từ các tàu thương mại qua lại, với doanh thu hàng năm lên tới hàng triệu. Chi nhánh tại Đài Loan của Công ty Đông Ấn Hà Lan đã nhiều lần báo cáo rằng quy mô hạm đội của quân Trịnh vượt xa toàn bộ lực lượng hải quân của VOC tại châu Á. Mô hình "dùng thương mại nuôi chiến tranh, dùng chiến tranh bảo vệ thương mại" này đã giúp Trịnh Thành Công duy trì một đội quân khổng lồ trong suốt mười năm dù không có lãnh thổ cố định.
 
-Mười năm tiếp theo, ông lợi dụng ưu thế hải quân, liên tục vật lộn với quân Thanh dọc bờ Phúc Kiến. Năm 1651-1652, quân Trịnh liên tiếp chiến thắng ở Tứ Từng, Tiền Sơn, Tiểu Anh Lĩnh, Giang Đông Kiều. Trận Giang Đông Kiều, Trịnh Thành Công lợi dụng sự hiểu biết địa hình Mân Nam, phục kích ở cạnh cầu, đại bại tướng quân Thanh Trần Cẩm, sau đó bao vây Chương Châu hơn nửa năm. Cảnh tượng tồi tệ bên trong thành được Vương Ứng Viên, quan sát viên Thanh ở Phúc Kiến ghi lại: "Mỗi thước gạo giá đắt tới năm trăm năm mươi lượng, cỏ gốc gỗ lá chuột chim ngựa bị tìm kiếm hết sạch, tiếp theo là thịt người. Cha con ăn nhau, không khí lửa không phát hơn một tháng." (Trích từ tờ báo cáo của Vương Ứng Viên)
+Trong mười năm sau đó, ông tận dụng ưu thế hải quân để giằng co với quân Thanh dọc duyên hải Phúc Kiến. Giai đoạn 1651-1652, quân Trịnh giành thắng lợi liên tiếp tại Từ Tào (Cizao), Tiền Sơn (Qianshan), Tiểu Doanh Lĩnh (Xiaoyingling) và Giang Đông Kiều (Jiangdongqiao). Trong trận Giang Đông Kiều, nhờ sự am hiểu địa hình vùng Mân Nam, Trịnh Thành Công đã phục kích bên cầu, đánh bại chủ tướng quân Thanh là Trần Cẩm (陳錦), sau đó bao vây Chương Châu suốt nửa năm. Tình cảnh thảm khốc trong thành đã được quan tuần sát Phúc Kiến của nhà Thanh là Vương Ứng Nguyên (王應元) ghi lại: "Giá gạo mỗi thạch lên tới năm trăm năm mươi lạng, rễ cỏ lá cây, chuột chim trâu ngựa đều bị ăn sạch, sau đó là thịt người. Cha con ăn thịt lẫn nhau, bếp lửa không khói suốt hơn một tháng." (Trích tấu báo của Vương Ứng Nguyên)
 
-Nhưng chiến thắng không phải đường thẳng. Cuối năm 1652, tướng quân Thanh tên là Kim Lỷ dẫn muôn quân phản công, xâm thủng chiến thuật phục kích giống nhau của Trịnh Thành Công ở Giang Đông. Trong cuộc hỗn loạn, năm vị đô đốc, một tư tướng của quân Trịnh thiệt mạng. Năm 1653, trận Hải Tây, Trịnh Thành Công tự tới tuyến đầu hô hào, suýt bị bom trúng: cuối cùng, dựa trên sự phán đoán rằng lửa pháo quân Thanh đã hết, ông lợi dụng lúc họ vượt sông để phản kích bằng lửa, mới giữ được căn cứ.
+Nhưng thắng lợi không phải là một đường thẳng. Cuối năm 1652, danh tướng nhà Thanh là Kim Lệ (金礪) dẫn vạn quân phản công, nhìn thấu chiến thuật phục kích tại Giang Đông của Trịnh Thành Công. Trong cuộc hỗn chiến, năm đề đốc và trấn tướng của quân Trịnh đã tử trận. Tại trận Hải Trừng (Haicheng) năm 1653, Trịnh Thành Công đích thân ra tiền tuyến kêu gọi quân sĩ, suýt chút nữa bị pháo kích: cuối cùng nhờ nhận định được thuốc súng của quân Thanh đã cạn, ông đã dùng hỏa công phản công khi chúng đang vượt sông mới giữ vững được căn cứ.
 
-Hoàng Đế Thuận Trị hai lần cử phái viên phong ông là "Hải Tây Công", Trịnh Thành Công từ chối. Hai bên thương thuyết rồi lại vỡ.
+Vua Thuận Trị hai lần cử sứ giả phong ông làm "Hải Trừng Công", nhưng Trịnh Thành Công từ chối. Các cuộc đàm phán hòa bình giữa hai bên đều tan vỡ.
 
-### Trận Nanjing: Thời khắc gần nhất để đảo ngược lịch sử
+### Trận Nam Kinh: Khoảnh khắc cận kề sự xoay chuyển lịch sử nhất
 
-Trận Nanjing năm 1659 là thời khắc Trịnh Thành Công gần nhất tới việc viết lại lịch sử. Ông tập hợp tinh nhuệ hải quân, từ đường biển báo công trên sông Trường Giang, lần lượt chiếm được các thành phố ven biển như Chiên Giang, tiến thẳng tới Nanjing—kinh đô xưa của Nam Minh.
+Trận Nam Kinh năm 1659 là thời điểm Trịnh Thành Công tiến gần nhất đến việc viết lại lịch sử. Ông tập hợp tinh nhuệ hải quân, tấn công dọc sông Trường Giang từ đường biển, đánh chiếm các thành phố ven sông như Trấn Giang (Zhenjiang), áp sát cố đô Nam Kinh của Nam Minh.
 
-Kinh sợ lan tỏa qua triều đình Thanh. Một nhà truyền giáo Pháp viết năm 1671, các quý tộc Mãn Châu từng cân nhắc bỏ Bắc Kinh, di đô về Đông Bắc. Một quan chức Thanh ở Bắc Kinh viết thư cho gia đình ở Nanjing, nói rằng "tất cả thông tin và liên lạc từ Nanjing đã bị cắt đứt", những lời đồn đại về "đội quân sắt của Trịnh Thành Công vô địch", yêu cầu gia đình chuẩn bị tị nạn cùng quân Trịnh: ông cũng đang chuẩn bị nổi loạn. Quân Trịnh bắt được những bức thư này.
+Sự hoảng loạn lan rộng khắp thủ đô nhà Thanh. Một giáo sĩ Pháp ghi chép vào năm 1671 rằng giới quý tộc Mãn Châu đã từng cân nhắc việc bỏ Bắc Kinh để dời đô về vùng Đông Bắc. Một quan chức Bắc Kinh của nhà Thanh đã viết thư cho gia đình ở Nam Kinh, nói rằng "mọi tin tức và liên lạc từ Nam Kinh đều đã bị cắt đứt", và lời đồn về "đội quân sắt của Trịnh Thành Công vô địch thiên hạ" khiến người thân phải chuẩn bị chạy theo quân Trịnh: chính ông ta cũng đang chuẩn bị đào tẩu. Quân đội của Trịnh Thành Công đã đánh chặn được những bức thư này.
 
-Nhưng Trịnh Thành Công đã mắc sai lầm chiến lược hiểm nghèo. Ông muốn tái hiện sự vinh quang của cha ông ở Chiến dịch Lễ Luân Vịnh với một quyết chiến quy mô lớn, kiên quyết chờ đợi một trận quyết chiến quyết định, chứ không nhanh chóng tấn công thành phố trong cuộc hỗn loạn. Bao vây Nanjing gần ba tuần: bắt đầu từ ngày 24 tháng 8: nhưng quân Trịnh không hoàn thành vòng vây, quân Thanh có thể nhận được đạo tộc và viện chiến. Khi kỵ binh quân Thanh phát động tấn công từ trong thành, quân Trịnh thất trận, rút lui về tàu.
+Nhưng Trịnh Thành Công đã phạm một sai lầm chiến lược chết người. Ông muốn tái hiện lại sự huy hoàng như cha mình trong trận hải chiến Vịnh Liêu La — một trận đánh định đoạt cục diện — nên đã kiên trì chờ đợi một trận quyết chiến lớn thay vì tận dụng sự hỗn loạn để nhanh chóng công thành. Thành Nam Kinh bị bao vây gần ba tuần, bắt đầu từ ngày 24 tháng 8: nhưng quân Trịnh không thể hoàn tất vòng vây, giúp quân Thanh có thời gian nhận tiếp tế và viện binh. Khi kỵ binh nhà Thanh xuất kích từ trong thành, quân Trịnh đã tháo chạy về thuyền.
 
-Sau khi đọc những bức thư bị bắt, Trịnh Thành Công có thể đã bắt đầu hối tiếc sự chần chừ của mình. Nhưng quá muộn rồi.
+Sau khi đọc được những bức thư đánh chặn đó, có lẽ Trịnh Thành Công đã bắt đầu hối hận vì sự trì hoãn của mình. Nhưng đã quá muộn.
 
-Rút lui về Hạ Môn sau, triều Thanh phát hành lệnh di cư biên giới, bắt buộc toàn bộ cư dân trong ba chục dặm bờ biển phải di dời vào nội địa, đốt nhà cửa và tàu thuyền, hoàn toàn cắt đứt hỗ trợ cho quân Trịnh. Bờ biển Đông Nam hóa thành bỏng hoang. Trịnh Thành Công cần một căn cứ mới, nếu không đế chế biển của ông sẽ bị ngạt thở trong tình trạng phong tỏa.
+Sau khi rút về Hạ Môn, nhà Thanh ban bố "Lệnh di dời ven biển" (遷界令), cưỡng chế toàn bộ cư dân trong vòng 30 dặm ven biển phải di chuyển vào nội địa, đốt sạch nhà cửa và tàu thuyền để cắt đứt hoàn toàn nguồn tiếp tế cho quân Trịnh. Duyên hải Đông Nam trở thành vùng đất chết. Trịnh Thành Công cần một căn cứ mới, nếu không đế quốc hàng hải của ông sẽ bị bóp nghẹt trong vòng phong tỏa.
 
-## Chín tháng: Từ đổ bộ đến lập nước
+## Chín tháng: Từ đổ bộ đến lập quốc
 
-Năm 1659, một người tên là Hà Nhân từ tay người Hà Lan chạy tới Hạ Môn, mang theo bản đồ Đài Loan và một đề nghị: công thành Đài Loan.
+Năm 1659, một người tên là Hà Bân (何斌) đã trốn từ tay người Hà Lan về Hạ Môn, mang theo một bản đồ Đài Loan và một đề nghị: đánh chiếm Đài Loan.
 
-Động cơ của Trịnh Thành Công rất thực tế: vấn đề lương thực. Nhưng bản tối hậu thư mà ông viết cho người Hà Lan tràn đầy ngôn ngữ đế quốc: "Đài Loan tự cổ đã thuộc Trung Quốc, người Hà Lan không qua là được phép ở tạm thời. Giờ Trung Quốc cần địa này, những người lạ lùng đến từ bên ngoài nên nhường chỗ." (Trích từ tài liệu Hà Lan)
+Động cơ của Trịnh Thành Công rất thực tế: vấn đề lương thực. Nhưng tối hậu thư ông gửi cho người Hà Lan lại đầy rẫy ngôn ngữ đế quốc: "Đài Loan từ xưa đã thuộc về Trung Quốc, người Hà Lan chẳng qua chỉ được phép tạm trú. Nay Trung Quốc cần nơi này, những kẻ lạ mặt bên ngoài lẽ ra nên nhường đường." (Trích tài liệu tiếng Hà Lan)
 
-Ngày 23 tháng 3 năm 1661, quân Trịnh rời khỏi cửa sông Liệu La ở Kim Môn. Bốn trăm chiếc buồm chở khoảng 25.000 lính vượt eo biển Đài Loan, đi qua cửa ngõ Lộc Nhĩ mà người Hà Lan không biết, thẳng tới Đài Nam.
+Ngày 23 tháng 3 năm 1661, quân Trịnh xuất phát từ Vịnh Liêu La, Kim Môn. Bốn trăm con thuyền buồm chở khoảng 25.000 binh sĩ vượt eo biển Đài Loan, đi qua tuyến đường thủy nông mà người Hà Lan không hề hay biết tại Lộc Nhĩ Môn, tiến thẳng đến Tainan.
 
-Sự kháng cự của người Hà Lan khó khăn hơn dự tính. Ngày đổ bộ, sau khi quân Trịnh vượt qua cửa sông nước nông mà người Hà Lan không biết, ba tàu chiến Hà Lan phát động tấn công chặn đường: đánh chìm vài chiếc buồm, nhưng tàu chính Hector trong trận chiến vì lửa pháo làm nổ kho đạn dù chìm, quân Hà Lan mất quyền kiểm soát biển.
+[Sự kháng cự của người Hà Lan](/vi/history/dutch-spanish-and-koxinga-era/) mạnh mẽ hơn dự kiến nhiều. Vào ngày đổ bộ, sau khi quân Trịnh vượt qua tuyến đường thủy nông bí mật, ba chiến hạm Hà Lan đã xuất kích ngăn chặn: họ đánh chìm vài con thuyền buồm, nhưng soái hạm Hector đã bị nổ kho đạn và chìm trong trận chiến, khiến quân Hà Lan mất quyền kiểm soát biển.
 
-Thành Bình Dân Che (Tích Tham Lâu) chỉ có 140 người bảo vệ, bốn ngày sau hàng. Nhưng Thành Thánh Lan là chuyện khác: pháo đài thể loại Âu với nhiều tầng tường được 905 lính Hà Lan phòng thủ, trang bị pháo nhiều. Áo giáp sắt và vũ khí lạnh lùng của quân Trịnh trước pháo phí rất đắt. Vây thành kéo dài chín tháng nguyên.
+Quân thủ thành tại thành Phổ La Môn (Chihkan Tower/赤崁樓) chỉ có 140 người và đã đầu hàng trong vòng bốn ngày. Nhưng thành Zeelandia lại là chuyện khác: pháo đài kiểu Âu với nhiều lớp tường thành này được phòng thủ bởi 905 binh sĩ Hà Lan cùng lượng lớn đại bác. Giáp vảy sắt và vũ khí lạnh của quân Trịnh phải trả giá rất đắt trước hỏa lực pháo binh. Cuộc bao vây kéo dài suốt chín tháng ròng rã.
 
-Chín tháng đó, kẻ thù lớn nhất của quân Trịnh không phải người Hà Lan, mà là bệnh tật. Trong 25.000 lính, khoảng 12.500 người bị giảm số trong thời gian vây thành vì bệnh tật hoặc chạy trốn—tỷ lệ mất mát lên tới năm mươi phần trăm. Hà Lan gửi từ Bata Niu 12 tàu, 700 thủy thủ viện quân, nhưng cũng bị đánh bại trong chiến hải: 1 tàu chiến chìm, 2 tàu bị bỏ lại, 3 tàu bị bắt.
+Trong chín tháng đó, kẻ thù lớn nhất của quân Trịnh không phải người Hà Lan, mà là bệnh tật. Trong số 25.000 binh sĩ, khoảng 12.500 người đã giảm sút do bệnh tật hoặc đào ngũ — tỷ lệ tổn thất lên tới 50%. Hạm đội viện trợ gồm 12 tàu và 700 thủy thủ do Hà Lan cử từ Batavia đến cũng bị đánh tan trên biển: 1 chiến hạm chìm, 2 tàu bị bỏ lại, 3 tàu bị bắt.
 
-Ngày 1 tháng 2 năm 1662, Khuê Nhất cuối cùng ký kết hiệp ước hàng phục. Người Hà Lan kết thúc 38 năm cơi ngụ thực dân ở Đài Loan.
+Ngày 1 tháng 2 năm 1662, Coyett cuối cùng đã ký hiệp ước đầu hàng. Người Hà Lan kết thúc 38 năm cai trị thuộc địa tại Đài Loan.
 
-Trịnh Thành Công tuyên bố "mở nước lập gia tộc", thành lập Thừa Thiên Phủ, lấy Đại Viên (nay là Đài Nam) làm thủ đô, thành lập một phủ hai huyện (Thiên Hưng, Vạn Niên), thúc đẩy chế độ tấn điền—quân đội tại chỗ khai hoang, tự túc. Ông đưa vào hệ thống hành chính kiểu Trung Quốc, chế độ thu thuế và kỳ thi công chức, đồng thời duy trì mạng lưới thương mại biển.
+Trịnh Thành Công tuyên bố "khai quốc lập gia", thiết lập phủ Thừa Thiên (承天府), lấy Đại Viên (nay là Tainan) làm thủ đô, chia thành một phủ hai huyện (Thiên Hưng, Vạn Niên), thực hiện chế độ đồn điền — quân đội khai khẩn tại chỗ để tự cung tự cấp. Ông đưa vào hệ thống hành chính, chế độ thuế và khoa cử kiểu Trung Quốc, đồng thời duy trì mạng lưới thương mại hàng hải.
 
-Nhưng bản đồ "Vương quốc Đông Ninh" không chỉ Đài Loan. Theo nghiên cứu Bảo tàng Lịch sử Đài Loan, lãnh thổ gia tộc Trịnh lúc đầu lập nước còn bao gồm Kim Môn, Hạ Môn, Đồng Sơn, Nam Úc ở bờ biển Phúc Quảng, Đài Loan là mở rộng lãnh thổ chứ không phải toàn bộ. Về danh nghĩa vẫn tôn sùng năm hiệu Vĩnh Lịch của Nam Minh, tự in "Đại Minh Trung Hưng Vĩnh Lịch Đại Thống Lịch"—thêm chữ "Trung Hưng", nhấn mạnh tiếp tục danh cháy Minh và dự định phục hưng nhà Minh. Một bản Vĩnh Lịch Đại Thống Lịch năm 1677 cho đến nay được lưu giữ tại thư viện Bodleian của Đại học Oxford, chứng minh mối quan hệ thương mại thời đại Trịnh Kinh từng mời Công ty Đông Ấn Anh lập nhà hàng thương mại tại Đài.
+Tuy nhiên, lãnh thổ của "Vương quốc Đông Ninh" không chỉ có Đài Loan. Theo nghiên cứu của Đài Sử Bác (Taiwan History Museum), lãnh thổ nhà họ Trịnh khi mới thành lập còn bao gồm các đảo như Kim Môn, Hạ Môn, Đồng Sơn, Nam Áo dọc ven biển Mân Quảng; Đài Loan là sự mở rộng chứ không phải toàn bộ lãnh thổ vương quốc. Trên danh nghĩa, họ vẫn tôn sùng niên hiệu của vua Vĩnh Lịch thuộc Nam Minh, tự in ấn "Đại Minh Trung Hưng Vĩnh Lịch Đại Thống Lịch" — việc thêm hai chữ "Trung Hưng" nhằm nhấn mạnh ý chí tiếp nối chính thống nhà Minh và khôi phục vương triều. Một bản lịch năm 1677 hiện đang được lưu giữ tại thư viện Bodleian thuộc Đại học Oxford, Anh, minh chứng cho mối quan hệ thương mại khi Công ty Đông Ấn Anh từng được mời đến Đài Loan để lập thương quán dưới thời Trịnh Kinh.
 
-Chế độ biển này với Đài Loan là trung tâm, mở ra sự cai trị hai mươi mốt năm của ba thế hệ Minh Trịnh (Bảo tàng Lịch sử Đài Loan xác định là 21 năm), cho đến năm 1683 bị quân Thanh tiêu diệt.
+Chế độ chính trị lấy biển làm trung tâm này đã mở ra [ba đời nhà Minh Trịnh](/vi/history/dutch-spanish-and-koxinga-era/) với 21 năm cai trị (theo định nghĩa của Đài Sử Bác), cho đến khi bị quân Thanh đánh bại vào năm 1683.
 
-## Trang bị bỏ qua: Những người dưới chân
+## Trang sử bị bỏ qua: Những người dưới chân ông
 
-Trong tường thuật về "Vua Mở Đài", có một nhóm người gần như biến mất hoàn toàn.
+Trong dòng tự sự về "Khai Đài Thánh Vương", có một nhóm người gần như hoàn toàn biến mất.
 
-Khi quân Trịnh đổ bộ Đài Loan, trên hòn đảo này sống hàng chục vạn người bản địa. Chế độ tấn điền của Minh Trịnh, hàng loạt di dân người Hán chảy vào, đất đai của người bản địa bị thu hồi một cách có hệ thống. Theo ghi chép của Hà Lan và Thanh, trong thời kỳ Minh Trịnh, những người chết vì các cuộc chiến đấu với các bộ lạc bản địa khó có thể thống kê chính xác, nhưng chỉ trong giai đoạn vây thành có hơn 2.200 người bản địa chết trong xung đột.
+Khi quân Trịnh đổ bộ lên Đài Loan, hòn đảo này đang có hàng trăm nghìn [người bản địa](/vi/history/indigenous-peoples-history-and-naming-movement/) sinh sống. Chính quyền Minh Trịnh thực hiện chế độ đồn điền, khiến một lượng lớn người Hán di cư tràn vào, và đất đai của người bản địa bị trưng dụng một cách có hệ thống. Theo các ghi chép của Hà Lan và nhà Thanh, thương vong do việc chinh phạt các bộ lạc bản địa trong thời Minh Trịnh rất khó thống kê chính xác, nhưng chỉ riêng trong thời gian bao vây thành đã có hơn 2.200 người bản địa thiệt mạng trong các cuộc xung đột.
 
-Trịnh Thành Công được gọi là "mở Đài", nhưng đối với người bản địa, ông mở ra là đầu trang của một lịch sử lâu dài mất đất. Mâu thuẫn này cho đến nay vẫn chưa được thảo luận đầy đủ—Miếu Diên Bình Quân Vương ở Đài Nam cháy sáng hương khắp năm, toàn đảo 63 tòa miếu Vua Mở Đài năm năm lễ cúng, nhưng luận cứu về bạo lực thực dân của Minh Trịnh vẫn còn lề lối.
+Trịnh Thành Công được gọi là người "khai phá Đài Loan", nhưng đối với người bản địa, ông đã mở ra chương đầu của một lịch sử mất đất kéo dài. Sự mâu thuẫn này cho đến nay vẫn chưa được thảo luận đầy đủ — đền thờ Diên Bình Quận Vương tại Tainan nghi ngút khói hương, 63 ngôi đền Khai Đài Thánh Vương trên khắp Đài Loan tổ chức lễ hội hàng năm, nhưng các luận thuyết về bạo lực thuộc địa thời Minh Trịnh vẫn nằm bên lề.
 
-## Ba mươi bảy tuổi: Cái chết mà không có câu trả lời
+## Ba mươi bảy tuổi: Một cái chết không lời giải
 
-Năm tháng sau khi lập nước, ngày 23 tháng 6 năm 1662, Trịnh Thành Công bất ngờ chết ở An Bình. Lúc chết ba mươi bảy tuổi.
+Năm tháng sau khi lập quốc, ngày 23 tháng 6 năm 1662, Trịnh Thành Công đột tử tại An Bình. Ông qua đời ở tuổi 37.
 
-Nguyên nhân chết cho đến nay là ẩn số. Tài liệu chính thức nói là bệnh cấp. Truyền thuyết dân gian thì kịch tính hơn—theo cách kể, ông biết được rằng con trai Trịnh Kinh ở Hạ Môn quan hệ bất chính với người bảo mẫu, sinh con riêng, trong cơn giận dữ ông "đụng chân cào tay, cắn hết các ngón tay, gào khóc mà chết". Cũng có học giả nghi ngờ là sốt rét, hoặc suy sụp tinh thần.
+Nguyên nhân cái chết đến nay vẫn là một ẩn số. Ghi chép chính thức nói rằng ông mắc bệnh cấp tính. Truyền thuyết dân gian thì kịch tính hơn — kể rằng sau khi biết tin con trai Trịnh Kinh (鄭經) tư thông với vú em ở Hạ Môn và sinh con ngoài giá thú, ông đã nổi trận lôi đình, "giậm chân vò tay, cắn nát ngón tay, gào thét rồi qua đời". Cũng có học giả nghi ngờ ông chết vì sốt rét hoặc suy sụp tinh thần.
 
-Trước khi chết, ông đang lên kế hoạch một điều lớn lao: xâm chiếm hòn đảo Luzon thuộc địa của Tây Ban Nha, báo thù cho những người Hoa bị giết chết tại đó (sự kiện giết chết người Hoa lần thứ tư, năm 1662). Nếu ông sống thêm mười năm, lịch sử Đông Nam Á có thể hoàn toàn khác.
+Trước khi chết, ông đang lên kế hoạch cho một việc lớn hơn: xâm lược đảo Luzon thuộc Philippines dưới sự cai trị của Tây Ban Nha để trả thù cho người Hoa bị thảm sát tại đó (Sự kiện thảm sát người Hoa lần thứ tư, năm 1662). Nếu ông sống thêm mười năm nữa, lịch sử Đông Nam Á có lẽ đã hoàn toàn thay đổi.
 
-Nhưng ông không sống. Trịnh Kinh lên thay, dự chế độ Minh Trịnh lại nhịp hai mươi mốt năm nữa, cho đến năm 1683 bị Thí Lạp—lúc ấy Trịnh Thành Công giết cha và em trai—dẫn quân Thanh tiêu diệt.
+Nhưng ông đã không thể. Sau khi Trịnh Kinh kế vị, vương triều Minh Trịnh còn trụ vững thêm 21 năm, cho đến năm 1683 bị Thi Lãng (施琅) — người từng là tướng phản bội giết cha và em trai Trịnh Thành Công — dẫn quân Thanh đánh bại.
 
-## Bốn chế độ, bốn loại Trịnh Thành Công
+## Bốn chế độ, bốn diện mạo Trịnh Thành Công
 
-Điều đáng lưu ý nhất là vận mệnh của Trịnh Thành Công bị viết lại liên tục sau cái chết.
+Điều đáng suy ngẫm nhất chính là số phận của Trịnh Thành Công liên tục bị viết lại sau khi ông qua đời.
 
-Triều **Thanh** gọi ông là "Trịnh Thành Công"—bản thân tên gọi này là thao tác chính trị. Ông suốt đời tự gọi là "Chu Thành Công" (vua ban tên quốc tính), triều Thanh không công nhận danh cháy Nam Minh, cứng lại cái họ Trịnh của ông. Ông là nước phản bội, hải tặc.
+**Nhà Thanh** gọi ông là "Trịnh Thành Công" — bản thân cái tên này đã là một sự thao túng chính trị. Ông cả đời tự xưng là "Chu Thành Công" (theo quốc tính Hoàng đế ban), nhưng triều đình nhà Thanh không công nhận tính chính thống của Nam Minh, nên đã ép ông phải dùng lại họ gốc. Trong mắt họ, ông là phản tặc, là hải khấu.
 
-**Nhật Bản** sau Minh Trị Duy Tân tái khám phá vị "anh hùng lai máu" này. Tác phẩm kịch nhạc của Kijinmon Zayemon "Trận chiến Quốc Tính Gia" (năm 1715) cho đến nay vẫn diễn tại các rạp. Đá sinh con ở Hirado trở thành điểm tham quan du lịch. Đối với Nhật Bản, Trịnh Thành Công chứng minh sự tuyệt vời của máu Nhật.
+**Nhật Bản**, sau cuộc Duy Tân Minh Trị, đã tái khám phá "vị anh hùng lai" này. Vở kịch Kabuki _Kokusai-ye no Ikusa_ (Trận chiến Quốc tính gia, 1715) của Chikamatsu Monzaemon cho đến nay vẫn được trình diễn. Đá Sinh Con ở Hirado trở thành điểm du lịch. Đối với Nhật Bản, Trịnh Thành Công là minh chứng cho sự ưu việt của dòng máu Nhật Bản.
 
-**Chính phủ Quốc Dân Đảng** sau khi tới Đài Loan, biến Trịnh Thành Công thành tiên phong tinh thần "phản công Đại Lục"—một hình mẫu lịch sử rút lui từ Đại Lục tới Đài Loan, lấy đảo làm căn cứ để lập mưu phản công. Miếu Diên Bình Quân Vương năm 1963 được tái xây dựng thành kiến trúc Trung Quốc cung thất (lúc đó là phong cách Mân Nam), ngay cả kiến trúc cũng bị chính trị viết lại.
+**Chính phủ Quốc dân** sau khi đến Đài Loan đã xây dựng hình tượng Trịnh Thành Công như một người tiên phong tinh thần "phản công đại lục" — một hình mẫu lịch sử rút lui từ đại lục về Đài Loan, dùng đảo làm căn cứ để mưu cầu phản công. Đền Diên Bình Quận Vương vào năm 1963 đã được xây dựng lại theo kiến trúc cung điện Trung Hoa (vốn mang phong cách Mân Nam), ngay cả bản thân kiến trúc cũng bị viết lại vì mục đích chính trị.
 
-**Đài Loan hiện đại** đối mặt với tình huống phức tạp hơn: Trịnh Thành Công là điểm khởi đầu của lịch sử di dân người Hán, cũng là điểm khởi đầu của lịch sử mất đất người bản địa. Ông "mở Đài" hay "thực dân"? Hương khắp 63 tòa miếu Vua Mở Đài trên toàn đảo và yêu cầu công lý chuyển đổi người bản địa tồn tại cùng lúc. Sau năm 2016, "lịch sử đa chiều" dần dần vào sách giáo khoa, chương về Trịnh Thành Công trong sách giáo khoa không còn chỉ là tường thuật anh hùng, cũng bắt đầu nhắc tới việc chế độ Minh Trịnh thu hồi đất đai của các bộ lạc bình phục.
+**Đài Loan đương đại** đối mặt với một bối cảnh phức tạp hơn: Trịnh Thành Công vừa là điểm khởi đầu của lịch sử di dân người Hán, vừa là điểm khởi đầu của lịch sử mất đất của người bản địa. Ông là người "khai phá" hay là kẻ "thực dân"? Sự nghi ngút khói hương tại 63 ngôi đền Khai Đài Thánh Vương và những yêu cầu về công lý chuyển đổi của người bản địa đang cùng tồn tại trên một hòn đảo. Sau năm 2016, "quan điểm lịch sử đa nguyên" dần đi vào sách giáo khoa; các chương về Trịnh Thành Công không còn chỉ có lối kể chuyện anh hùng, mà đã bắt đầu đề cập đến việc chính quyền Minh Trịnh trưng dụng đất đai của các tộc người Bình Phổ (Pingpu).
 
-Các học giả lịch sử Đài Loan đã đề xuất đổi tên "Trịnh Thành Công" thành "Chu Thành Công"—sau cùng chính ông suốt đời sử dụng tên này, chưa bao giờ tự gọi mình bằng "Trịnh"—nhưng vì "Trịnh Thành Công" đã trở thành thông lệ, Ủy ban Tài liệu Đài Nam không chấp nhận.
+Các nhà sử học Đài Loan từng đề xuất đổi tên "Trịnh Thành Công" thành "Chu Thành Công" — xét cho cùng, bản thân ông cả đời dùng cái tên này và chưa bao giờ tự xưng là họ "Trịnh" — nhưng vì cái tên "Trịnh Thành Công" đã trở nên quá quen thuộc, Ủy ban Văn thư Thành phố Tainan đã không chấp nhận đề xuất này.
 
-Một người mà cả tên gọi cũng là kẻ thù quyết định, có lẽ chính xác phản ánh cái số mệnh của ông. Ông sinh ra ở Nhật nhưng không được xem là người Nhật, lớn lên ở Trung Quốc nhưng chọn con đường khác với cha, lập nước ở Đài Loan nhưng năm tháng sau lại chết đi. Ba mươi bảy năm, ba cái quốc gia, không cái nào hoàn toàn thuộc về ông.
+Một con người mà ngay cả cái tên cũng do kẻ thù quyết định, có lẽ chính là hình ảnh thu nhỏ chính xác nhất cho số phận của ông. Sinh ra ở Nhật nhưng không được coi là người Nhật, lớn lên ở Trung Quốc nhưng chọn một con đường ngược lại với cha mình, lập quốc tại Đài Loan nhưng chỉ sống được năm tháng. Ba mươi bảy năm, ba tổ quốc, không có nơi nào hoàn toàn thuộc về ông.
 
-Bốn trăm năm sau, ở Diên An ngoại ô Đài Nam, pho tượng Trịnh Thành Công trước miếu hướng tây—hướng tới Đại Lục mà ông suốt đời muốn chinh phục, nhưng chưa bao giờ đặt chân lên. Và hòn đảo dưới chân ông sau đó mọc lên những thứ ông không thể tưởng tượng được.
+Tại An Bình, Tainan của bốn trăm năm sau, bức tượng đồng Trịnh Thành Công trước đền Diên Bình Quận Vương hướng mặt về phía Tây — hướng về Trung Quốc đại lục, nơi mà cả đời ông muốn thu phục nhưng chưa bao giờ đặt chân tới. Và mảnh đất dưới chân ông, sau này đã mọc lên những điều mà ông không thể nào tưởng tượng nổi.
+
+---
 
 ## Tài liệu tham khảo
 
-1. [Wikipedia: Koxinga](https://en.wikipedia.org/wiki/Koxinga) — Tổng hợp nguồn học thuật tiếng Anh
-2. [Wikipedia: Siege of Fort Zeelandia](https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia) — Chi tiết quân sự vây thành
-3. [Wikipedia tiếng Trung: Trịnh Thành Công](https://zh.wikipedia.org/wiki/%E9%84%AD%E6%88%90%E5%8A%9F) — Trích dẫn tài liệu Trung Quốc
-4. [Kho Ký ức Văn hóa Quốc gia: Trịnh Thành Công và Đài Loan](https://memory.culture.tw/) — Bộ Văn hóa Đài Loan lưu trữ kỹ thuật số
-5. [Viện Nghiên cứu Lịch sử Đài Loan, Viện Hàn lâm Sinica](https://www.ith.sinica.edu.tw/) — Nghiên cứu học thuật lịch sử Đài Loan
-6. [Tonio Andrade, _Lost Colony: The Untold Story of China's First Great Victory over the West_](https://press.princeton.edu/books/paperback/9780691159577/lost-colony) — Nhà xuất bản Đại học Princeton, tác phẩm học thuật tiếng Anh chi tiết nhất về vây thành Thành Thánh Lan
-7. [Frederick Coyett, _Neglected Formosa_](https://en.wikipedia.org/wiki/Neglected_Formosa) — Hôi ký của Khuê Nhất, quan chức cuối cùng của Hà Lan, tài liệu chính
-8. [Kijinmon Zayemon _Trận chiến Quốc Tính Gia_](https://www.kabuki21.com/kokusenyakassen.php) — Tác phẩm kịch nhạc năm 1715, quan điểm của Nhật Bản về Trịnh Thành Công
-9. [Hiệp hội Du lịch Hirado: Địa điểm sinh ra Trịnh Thành Công](https://www.hirado-net.com/) — Đá sinh con và những di tích lịch sử liên quan ở Hirado
-10. [Miếu Diên Bình Quân Vương—Cục Văn hóa Thành phố Đài Nam](https://culture.tainan.gov.tw/) — Điểm thờ Trịnh Thành Công tiêu biểu nhất của Đài Loan
-11. [Wills, John E. Jr., "Maritime Asia, 1500-1800: The Interactive Emergence of European Domination"](https://www.jstor.org/) — Gia tộc Trịnh trong hệ thống thương mại biển Đông Á
-12. [_Tái Loan Ngoài Kỷ_](https://zh.wikisource.org/wiki/%E8%87%BA%E7%81%A3%E5%A4%96%E7%B4%80) — Tác phẩm của Giang Nhật Sinh, tài liệu gốc về lời thề đốt quần áo nho sĩ của Trịnh Thành Công
-13. [Bảo tàng Lịch sử Đài Loan "Làng mới lập thế giới Đài Loan 2-4 Vương quốc Đông Ninh—21 năm triều đại gia tộc Trịnh"](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-4) — Tài liệu giáo dục chính thức Bảo tàng Lịch sử Đài Loan
-14. [Đại Minh Vĩnh Lịch thứ ba mươi mốt năm Đại Thống Lịch (1677)](https://digital.bodleian.ox.ac.uk/objects/2d355165-8334-44e2-b51e-3c37245bea93) — Bộ sưu tập của thư viện Bodleian Đại học Oxford, chứng minh mối quan hệ thương mại giữa Công ty Đông Ấn Anh và Vương quốc Đông Ninh
+1. [Wikipedia: Koxinga](https://en.wikipedia.org/wiki/Koxinga) — Nguồn học thuật tiếng Anh tổng hợp
+2. [Wikipedia: Siege of Fort Zeelandia](https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia) — Chi tiết quân sự về cuộc bao vây thành
+3. [Wikipedia tiếng Trung: Trịnh Thành Công](https://zh.wikipedia.org/wiki/%E9%84%AD%E6%88%90%E5%8A%9F) — Trích dẫn sử liệu tiếng Trung
+4. [Kho lưu trữ ký ức văn hóa quốc gia: Trịnh Thành Công và Đài Loan](https://memory.culture.tw/) — Lưu trữ kỹ thuật số chính thức của Bộ Văn hóa
+5. [Viện Nghiên cứu Lịch sử Đài Loan, Academia Sinica](https://www.ith.sinica.edu.tw/) — Nghiên cứu học thuật về lịch sử Đài Loan
+6. [Tonio Andrade, _Lost Colony: The Untold Story of China's First Great Victory over the West_](https://press.princeton.edu/books/paperback/9780691159577/lost-colony) — Xuất bản bởi Đại học Princeton, tác phẩm học thuật tiếng Anh chi tiết nhất về cuộc bao vây thành Zeelandia
+7. [Frederick Coyett, _Neglected Formosa_](https://en.wikipedia.org/wiki/Neglected_Formosa) — Hồi ký của quan cai trị cuối cùng người Hà Lan, tài liệu sơ cấp
+8. [Chikamatsu Monzaemon, 《Kokusai-ye no Ikusa》](https://www.kabuki21.com/kokusenyakassen.php) — Vở kịch Kabuki năm 1715, góc nhìn của Nhật Bản về Trịnh Thành Công
+9. [Hiệp hội Du lịch thành phố Hirado: Nơi sinh của Trịnh Thành Công](https://www.hirado-net.com/) — Đá Sinh Con và các di tích liên quan đến Hirado
+10. [Đền Diên Bình Quận Vương — Cục Văn hóa Thành phố Tainan](https://culture.tainan.gov.tw/) — Địa điểm thờ cúng Trịnh Thành Công tiêu biểu nhất Đài Loan
+11. [Wills, John E. Jr., "Maritime Asia, 1500-1800: The Interactive Emergence of European Domination"](https://www.jstor.org/) — Gia tộc họ Trịnh trong hệ thống thương mại hàng hải Đông Á
+12. [《Đài Loan Ngoại Kỷ》](https://zh.wikisource.org/wiki/%E8%87%BA%E7%81%A3%E5%A4%96%E7%B4%80) — Tác giả Giang Nhật Thăng, văn kiện gốc về lời thề đốt áo của Trịnh Thành Công
+13. [Đài Sử Bác "Làng tân thủ lịch sử Đài Loan": 2-4 Vương quốc Đông Ninh — 21 năm vương triều họ Trịnh](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-4) — Tài nguyên giáo dục chính thức của Bảo tàng Lịch sử Quốc gia Đài Loan
+14. [Đại Minh Vĩnh Lịch năm thứ 31 (1677)](https://digital.bodleian.ox.ac.uk/objects/2d355165-8334-44e2-b51e-3c37245bea93) — Hiện vật lưu giữ tại thư viện Bodleian, Đại học Oxford, minh chứng cho quan hệ thương mại giữa Công ty Đông Ấn Anh và Vương quốc Đông Ninh

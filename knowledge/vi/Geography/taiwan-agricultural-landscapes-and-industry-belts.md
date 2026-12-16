@@ -1,9 +1,9 @@
 ---
-title: 'Địa cảnh nông nghiệp và phân bố ngành nông nghiệp Đài Loan'
-description: 'Sự thay đổi địa cảnh nông nghiệp từ Bắc vào Nam, phản ánh con đường chuyển đổi của Đài Loan từ "Lò gạo Đài Loan" sang "Nông nghiệp tinh vi"'
+title: 'Cảnh quan nông nghiệp và phân bố ngành sản xuất của Đài Loan'
+description: 'Một hòn đảo nông nghiệp nhiều núi, trên diện tích 36.000 km² phân bố các vườn trà ở phía Bắc, lúa mì ở miền Trung, vườn trái cây nhiệt đới ở miền Nam và các trang trại hữu cơ ở Hoa Đông. Chương Hoà, Vân Lâm, Gia Nghĩa cung cấp khoảng 30% gạo cho toàn Đài Loan, sau khi Kê Nam Đại Trấn hoàn thành năm 1930 tưới tiêu cho khoảng 150.000 ha theo mô hình ba vụ một năm; diện tích trồng roi ở Bính Đông chiếm trên 70% toàn Đài Loan, sản lượng na của Đài Đông chiếm khoảng 90% toàn Đài Loan. Đối mặt với sự già nua của người kinh doanh, mất đất nông nghiệp và thời tiết cực đoan, Đài Loan đang chuyển từ theo đuổi sản lượng sang xây dựng thương hiệu, công nghệ và chất lượng, tìm kiếm cân bằng mới cho an ninh lương thực trên diện tích đất hữu hạn.'
 date: 2026-03-18
 category: 'Geography'
-tags: ['Nông nghiệp', 'Địa cảnh', 'Ngành', 'An ninh lương thực', 'Địa lý']
+tags: ['Nông nghiệp', 'Cảnh quan', 'Sản nghiệp', 'An ninh lương thực', 'Địa lý']
 subcategory: '城市與人文地理'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣農業地景與產業分布.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:88ba75169cfa45ae'
 sourceBodyHash: 'sha256:9f28d4872bf9c477'
-translatedAt: '2026-09-23T22:11:54+08:00'
+translatedAt: '2026-12-16T19:16:38.192301+00:00'
 ---
 
 # Địa cảnh nông nghiệp và phân bố ngành nông nghiệp Đài Loan

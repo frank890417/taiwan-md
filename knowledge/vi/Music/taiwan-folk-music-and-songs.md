@@ -1,6 +1,6 @@
 ---
-title: 'Dân ca và ca khúc Đài Loan: Từ bị đánh cắp đến khi được thế giới lắng nghe'
-description: 'Năm 1996, tiếng hát cổ xưa của một trưởng lão người Amis đã vang lên tại lễ khai mạc Olympic, nhưng chính Guo Ying-nan (Quách Anh Nam) phải thông qua kiện tụng mới biết mình đã được cả thế giới lắng nghe. Câu chuyện trớ trêu này phản ánh số phận của dân ca Đài Loan — từ việc bị làm cho im lặng đến khi tự định nghĩa lại tiếng nói của chính mình.'
+title: 'Dân ca và ca khúc Đài Loan: Từ việc bị chiếm dụng đến khi được thế giới lắng nghe'
+description: 'Lịch sử trăm năm của dân ca Đài Loan: Năm 1996, nhạc nền cho phim quảng bá Olympic đã sử dụng tiếng hát của người Amis do Quách Anh Nam (Guo Ying-nan) trình bày mà không hề xin phép, trong khi chính ông hoàn toàn không hay biết; mãi đến năm 1998, ông mới khởi kiện để đòi lại danh dự. Ngược dòng thời gian về thập niên 1930, thời kỳ hoàng kim của nhạc tiếng Đài, ca khúc 〈Đào hoa khấp huyết ký〉 của Thuần Thuần (Chun-chun) đã bán được 70.000 đến 80.000 bản; những bài hát này sau đó bị cải biên thành quân ca theo chính sách Hoàng dân hóa, và sau thời kỳ thiết quân luật, 〈Tháng Tư mưa phùn〉 đã bị đưa vào danh sách cấm; Đặng Vũ Hiền (Deng Yu-xian) qua đời vì bệnh ở tuổi 37, còn Thuần Thuần cũng sớm mất khi mới 29 tuổi. Bài 〈Hát cầu nguyện mùa màng bội thu lúa mạch〉 của người Bunun đã viết lại các lý thuyết về nguồn gốc âm nhạc nhờ hòa thanh bồi âm tự nhiên. Dân ca không chỉ là âm nhạc, mà là câu chuyện về những âm thanh đã tồn tại và tự định nghĩa lại chính mình giữa sự im lặng cưỡng ép và việc bị chiếm dụng.'
 date: 2026-03-23
 category: 'Music'
 tags:
@@ -10,9 +10,9 @@ tags:
     'Ca khúc',
     'Thổ dân',
     'Tiếng Đài',
-    'Guo Ying-nan',
-    'Chun-chun',
-    'Tộc Bunun',
+    'Quách Anh Nam',
+    'Thuần Thuần',
+    'Người Bunun',
   ]
 subcategory: '傳統音樂'
 author: 'Taiwan.md'
@@ -23,30 +23,30 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣民謠與歌謠.md'
-sourceCommitSha: 'b93c68757e'
-sourceContentHash: 'sha256:11a00f9eaecab146'
-sourceBodyHash: 'sha256:d2d458106329d932'
-translatedAt: '2026-11-23T10:50:20+08:00'
+sourceCommitSha: '370957d358'
+sourceContentHash: 'sha256:b1b6b85c52b70c6c'
+sourceBodyHash: 'sha256:3062923b7a61819d'
+translatedAt: '2026-12-16T19:35:00.416523+00:00'
 ---
 
-> **Tóm tắt trong 30 giây:** Tại lễ khai mạc Olympic Atlanta năm 1996, cả thế giới đã được nghe tiếng hát cổ xưa của một trưởng lão người Amis (A Mỹ) tại Đài Loan, nhưng chính ông Guo Ying-nan (Quách Anh Nam) phải đến năm 1998, thông qua một vụ kiện, mới biết giọng hát của mình đã được 65 triệu người lắng nghe. Câu chuyện trớ trêu về việc "bị đánh cắp rồi sau đó mới được thế giới biết đến" này chính là hình ảnh thu nhỏ cho số phận trăm năm của dân ca Đài Loan — từ kỷ lục doanh số 80.000 bản của Chun-chun (Thuần Thuần) vào những năm 1930, đến việc bị cải biên thành quân ca, và rồi tìm lại tiếng nói của chính mình vào những năm 1990.
+> **Tóm tắt 30 giây:** Trong nhạc nền của đoạn phim quảng bá Olympic Atlanta năm 1996, cả thế giới đã được nghe tiếng hát cổ xưa của một trưởng lão người Amis từ Đài Loan. Tuy nhiên, phải đến năm 1998, thông qua một vụ kiện tụng, chính ông Guo Ying-nan (Quách Anh Nam) mới biết giọng hát của mình đã vang xa khắp toàn cầu. Câu chuyện phi lý về việc "bị đánh cắp rồi sau đó mới được thế giới lắng nghe" này chính là hình ảnh thu nhỏ cho vận mệnh trăm năm của dân ca Đài Loan — từ kỳ tích bán ra 80.000 bản nhạc vào những năm 1930 với Chun-chun (Thuần Thuần), đến việc bị cải biên thành quân ca, và rồi tìm lại được tiếng nói của chính mình vào những năm 1990.
 
-Tối ngày 19 tháng 7 năm 1996, khi bản nhạc 〈Return to Innocence〉 của nhóm Enigma vang lên tại lễ khai mạc Olympic Atlanta, 65 triệu khán giả trên toàn thế giới đã nghe thấy tiếng hát cổ xưa của một trưởng lão người Amis đến từ bộ lạc Malan, Đài Đông — ông Guo Ying-nan. Tuy nhiên, phải hai năm sau, thông qua vụ kiện bản quyền quốc tế, chính ông Guo mới biết giọng hát của mình đã vang vọng khắp toàn cầu.
+Vào tối ngày 19 tháng 7 năm 1996, khi nhạc nền cho đoạn phim quảng bá Olympic Atlanta lựa chọn ca khúc 〈Return to Innocence〉 của nhóm Enigma, cả thế giới đã được nghe tiếng hát cổ xưa của một trưởng lão người Amis đến từ bộ lạc Malan ở Đài Đông — ông Guo Ying-nan. Thế nhưng, phải hai năm sau đó, thông qua một vụ kiện bản quyền quốc tế, chính ông Guo Ying-nan mới biết rằng giọng hát của mình đã vang vọng khắp toàn cầu.
 
-Câu chuyện trớ trêu về việc "bị đánh cắp rồi sau đó mới được thế giới biết đến" này là một ẩn dụ hoàn hảo cho số phận của dân ca Đài Loan trong suốt trăm năm qua — dù nhiều lần bị làm cho im lặng dưới áp lực chính sách của những kẻ thực dân, nhưng tiếng hát ấy luôn có thể vang lên trở lại ở những nơi không ngờ tới, cuối cùng để cả thế giới được nghe thấy âm thanh cổ xưa và kiên cường nhất của Đài Loan.
+Câu chuyện phi lý về việc "bị đánh cắp rồi sau đó mới được thế giới lắng nghe" này chính là một ẩn dụ hoàn hảo cho vận mệnh của dân ca Đài Loan trong suốt trăm năm qua — dù nhiều lần bị làm cho im lặng dưới sự áp chế từ các chính sách thực dân, nhưng chúng luôn có thể vang lên trở lại ở những nơi không ai ngờ tới, để cuối cùng giúp cả thế giới được lắng nghe âm thanh cổ xưa và kiên cường nhất của Đài Loan.
 
-## Vụ án Guo Ying-nan: Thắng lợi quốc tế của âm nhạc thổ dân Đài Loan
+## Vụ án Guo Ying-nan: Chiến thắng quốc tế của âm nhạc bản địa Đài Loan
 
-Năm 1988, Đài Loan đã cử "Đoàn văn nghệ truyền thống núi rừng Trung Hoa Dân Quốc sang châu Âu" đến Nhà Văn hóa Thế giới tại Paris. Tại đây, trưởng lão người Amis 67 tuổi Guo Ying-nan đã hát bài 〈Khán lạc ẩm tửu ca〉 (Bài hát uống rượu của người già) truyền thống trên sân khấu. Nhà xuất bản âm nhạc Pháp Maison des Cultures du Monde đã ghi âm và phát hành buổi biểu diễn này; sau đó, nhóm nhạc điện tử Đức Enigma đã trích xuất một đoạn giọng hát của ông Guo để phối khí thành bản 〈Return to Innocence〉.
+Năm 1988, Đài Loan đã cử "Đoàn văn nghệ truyền thống núi rừng Trung Hoa Dân Quốc (Đài Loan) sang châu Âu" đến Nhà Văn hóa Thế giới tại Paris. Tại đây, trưởng lão người Amis (Á Mỹ) Guo Ying-nan (Quách Anh Nam), khi đó 67 tuổi, đã trình bày bài 〈Hát mừng uống rượu〉 (Bài hát uống rượu của người già) truyền thống trên sân khấu. Nhà xuất bản âm nhạc Pháp Maison des Cultures du Monde đã ghi âm và phát hành buổi biểu diễn này; sau đó, nhóm nhạc điện tử Đức Enigma đã trích xuất các đoạn âm thanh của Guo Ying-nan để phối khí thành ca khúc 〈Return to Innocence〉.
 
-Bài hát được phát hành vào năm 1993 và được chọn làm ca khúc quảng bá cho Olympic Atlanta năm 1996, vang danh khắp thế giới. Tuy nhiên, chính ông Guo hoàn toàn không hay biết gì, cho đến khi một người trong bộ lạc nghe thấy bài hát này trên đài phát thanh tại Đài Loan và thốt lên: "Ơ, đây là giọng của trưởng lão bộ lạc mình mà!"
+Ca khúc này được phát hành vào năm 1993 và được chọn làm bài hát quảng bá cho Thế vận hội Atlanta năm 1996, vang danh khắp toàn cầu. Tuy nhiên, bản thân ông Guo Ying-nan hoàn toàn không hay biết gì, cho đến tận năm 1996, khi một người trong bộ lạc nghe thấy bài hát này trên đài phát thanh tại Đài Loan và thốt lên: "Ơ, đây là giọng của trưởng lão trong bộ lạc chúng ta mà!"
 
 > **📝 Ghi chú của giám tuyển**
-> Điểm trớ trêu nhất của vụ án này là: Âm nhạc thổ dân Đài Loan lần đầu tiên "chinh phục thế giới" nhưng chính chủ nhân của nó lại hoàn toàn không biết. Phải đến khi nghe đài phát thanh, ông Guo mới nhận ra giọng hát của mình đã được 65 triệu người lắng nghe.
+> Điểm phi lý nhất của vụ án này là: lần đầu tiên âm nhạc bản địa Đài Loan "chinh phục thế giới", nhưng chính chủ thể lại hoàn toàn không hay biết. Phải đến khi nghe đài phát thanh, Guo Ying-nan mới nhận ra giọng hát của mình đã được cả thế giới lắng nghe.
 
-Tháng 3 năm 1998, với sự hỗ trợ của Tổng giám đốc hãng đĩa Magic Stone Trương Bồi Nhân (Zhang Peiren), vợ chồng ông Guo đã khởi kiện các công ty thu âm liên quan, bao gồm cả Enigma vì vi phạm bản quyền. Sau 3 năm theo đuổi pháp lý, cuối cùng hai bên đã hòa giải ngoài tòa án. Enigma đã bồi thường một khoản tiền và trả tiền bản quyền; hãng đĩa EMI cũng thừa nhận vợ chồng ông Guo là người thể hiện và ghi danh họ trong các phiên bản phát hành toàn cầu của ca khúc này.
+Tháng 3 năm 1998, với sự hỗ trợ của Tổng giám đốc hãng đĩa Magic Stone Trương Bồi Nhân (Chang Pei-jen), vợ chồng ông Guo Ying-nan đã đệ đơn kiện các công ty thu âm liên quan, bao gồm cả Enigma, vì vi phạm bản quyền. Sau 3 năm tranh tụng, hai bên cuối cùng đã đạt được thỏa thuận hòa giải ngoài tòa án. Enigma đã bồi thường một khoản tiền và trả tiền bản quyền; hãng đĩa EMI cũng phải thừa nhận vợ chồng ông Guo Ying-nan là người thể hiện, đồng thời ghi danh họ trong các phiên bản phát hành toàn cầu của ca khúc này.
 
-Đây là lần đầu tiên âm nhạc thổ dân Đài Loan giành được quyền lên tiếng với tư cách chủ thể trên tòa án quốc tế. Ý nghĩa thực sự không nằm ở việc thắng kiện, mà là lần đầu tiên thế giới nghe thấy rằng âm thanh của người thổ dân Đài Loan không phải đến từ sự hiếu kỳ văn hóa về "âm nhạc thế giới" (world music), mà bởi vì nó thực sự mang giá trị âm nhạc phổ quát — một thứ âm thanh xuyên thấu mọi rào cản văn hóa để chạm đến trái tim con người.
+Đây là lần đầu tiên âm nhạc bản địa Đài Loan giành được quyền lên tiếng về tính chủ thể tại tòa án quốc tế. Ý nghĩa thực sự không nằm ở việc thắng kiện, mà là lần đầu tiên thế giới nhận ra rằng âm thanh của người bản địa Đài Loan không phải đến từ sự hiếu kỳ văn hóa kiểu "âm nhạc thế giới" (world music), mà bởi nó thực sự sở hữu giá trị âm nhạc phổ quát — một thứ âm thanh xuyên thấu mọi rào cản văn hóa để chạm đến trái tim con người.
 
 ## Kỳ tích âm thanh của tộc Bunun: Viết lại lịch sử âm nhạc học
 
