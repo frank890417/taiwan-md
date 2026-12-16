@@ -1,13 +1,13 @@
 ---
-title: 'Huang Kuo-chen: Mengajarkan Anak-anak Taiwan "Memahami" Bukan Hanya "Menyelesaikan Membaca"'
-description: 'Pendiri Pin Hsueh Tang, mendorong pendidikan literasi membaca di Taiwan, berkomitmen mengubah dilema pendidikan "bisa ujian tapi tidak bisa berpikir"'
+title: 'Huang Guozhen'
+description: 'Pendiri Pin Xue Tang, anak penulis Huang Chun-ming, pada tahun 2013 menyusun majalah "Pemahaman Membaca", menyebutkan bahwa siswa Taiwan mampu "membaca selesai" tetapi tidak "memahami bacaan"; masalah utamanya terletak pada sistem ujian yang hanya melatih mencari jawaban tanpa mengajarkan pemahaman. Majalah tersebut telah masuk ke ratusan sekolah menengah pertama, sekolah dasar, dan sekolah menengah atas di seluruh Taiwan, menjadi salah satu bahan ajar paling banyak digunakan dalam pendidikan literasi membaca; ia juga menyediakan pelatihan bagi guru, membantu transisi dari "mengajar isi" ke "mengajar berpikir", selaras dengan Kurikulum 108 berorientasi literasi yang diluncurkan pada 2019. Dua generasi ayah-anak, satu menggunakan sastra menuliskan vitalitas kehidupan pedesaan, satu menggunakan pendidikan mengembangkan kemampuan memahami dunia melalui membaca.'
 date: 2026-03-20
 category: 'People'
 tags:
   [
     'Pendidikan',
     'Literasi Membaca',
-    'Pin Hsueh Tang',
+    'Pin Xue Tang',
     'Pemahaman Membaca',
     'Inovasi Pendidikan',
     'Pendidikan Literasi',
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 5
 curation: 'incubating'
 translatedFrom: 'People/黃國珍.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:4ca80675bb1a1122'
 sourceBodyHash: 'sha256:2b34fd0038a36214'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T10:41:45.374457+00:00'
 ---
 
 # Huang Kuo-chen: Mengajarkan Anak-anak Taiwan "Memahami" Bukan Hanya "Menyelesaikan Membaca"

@@ -1,6 +1,6 @@
 ---
 title: 'Jolin Tsai'
-description: '1998 meraih juara kategori nyanyian di "New Voice Singing Competition" (新聲卡位戰), kemudian menjadi ratu pop Mandarin melalui album dan tur; "Rose Boy" (玫瑰少年) membawanya meraih penghargaan Lagu Tahun Anugerah Musik Emas (金曲獎) untuk ketiga kalinya.'
+description: 'Penyanyi dengan nama asli Tsai Yi-ling, yang memenangkan juara kategori menyanyi dalam kompetisi New Singer Battle pada tahun 1998. Ia merilis album pertamanya berjudul 1019 pada tahun 1999. Sejak saat itu, melalui berbagai album mulai dari Watch Me 72 Changes, Dancer, hingga Pei, Ugly Beauty, dan Pleasure, ia telah menjalani karier album serta tur dunia selama lebih dari dua puluh tahun. Bahkan untuk hobi kesukaannya yaitu kue fondant, ia pernah mengikuti kompetisi dan memenangkan penghargaan. Sepanjang kariernya, ia telah meraih sembilan Golden Melody Awards: lagu Hari Ini Kamu Akan Menikahiku, Seniman Besar, dan Rose Boy telah tiga kali membawakannya penghargaan Lagu Terbaik Tahun Ini. Ia juga lima kali masuk nominasi Penyanyi Wanita Mandarin Terbaik dan dua kali memenangkannya—pertama pada tahun 2007 melalui Dancer, dan kembali meraih yang kedua pada tahun 2026 dengan Pleasure.'
 date: 2026-03-24
 category: 'People'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Industri Hiburan',
     'Hak LGBTQ+',
     'Musik Pop',
-    'Anugerah Musik Emas',
+    'Golden Melody Awards',
   ]
 subcategory: '音樂'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastVerified: 2026-10-23
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'People/蔡依林.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:398062ea81af2d60'
 sourceBodyHash: 'sha256:d5c1056d26e4744b'
-translatedAt: '2026-11-23T08:46:42+08:00'
+translatedAt: '2026-12-16T11:01:33.162581+00:00'
 ---
 
 > **Ringkasan 30 detik:** 1998 ia meraih juara kategori nyanyian di "New Voice Singing Competition", tahun berikutnya menandatangani kontrak dengan Universal Music, merilis album perdana `1019`. Selama lebih dari dua dekade berikutnya, albumnya berturut-turut dirilis, tur berlanjut dari `J1` hingga `Pleasure`. 2019, "Rose Boy" (玫瑰少年) membawanya meraih Anugerah Musik Emas Lagu Tahun untuk ketiga kalinya.

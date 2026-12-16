@@ -1,14 +1,14 @@
 ---
-title: 'Lee Ya-ying'
-description: 'Salah satu perwakilan "jenis bertahan lama" di antara import Korea, dia dalam sistem Fubon mengubah paparan tinggi menjadi stabilitas tinggi, menjadi inti ganda di lapangan dan konten komersial.'
+title: 'Lee Ya-young'
+description: 'Anggota pemandu sorak asal Korea Selatan yang bergabung dengan Fubon Angels membawa pengalaman profesional dari Korea. Dengan kontrak perpanjangan antar musim dan tingkat kehadiran yang tinggi, ia merupakan contoh pemain bantuan Korea yang "selalu ada" di Taiwan, bukan sekadar "populer dalam sekejap". Pada musim 2026, Fubon menjadikan lima pilar pemain bantuan Korea sebagai narasi pembuka musim; dalam konferensi pers pembukaan pada bulan Maret, ia tampil bersama beberapa anggota berkebangsaan Korea lainnya, memperkenalkan diri dalam bahasa Mandarin, dan membahas pembagian peran dalam "tim internasional". Ritme penampilannya bersih, responsif terhadap kamera, dan memiliki hubungan jangka panjang dengan penggemar. Nilainya tidak terletak pada ledakan popularitas sesaat, melainkan pada stabilitas yang dapat diulang: pemain bantuan Korea beralih dari sekadar tontonan menjadi bagian yang terinstitusi.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Tokoh populer',
-    'Lee Ya-ying',
+    'Tokoh Populer',
+    'Lee Ya-young',
     'Korea Selatan',
-    'cheerleader',
+    'Pemandu Sorak',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/李雅英.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:1893791073a1e549'
 sourceBodyHash: 'sha256:c10dde5e8f5a2f8e'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T10:53:59.570578+00:00'
 ---
 
 > **Ringkasan 30 detik:** Lee Ya-ying (李雅英) di Taiwan bukan kasus "sekali jadi viral", melainkan kasus "selalu hadir". Dia bertahan lintas musim di Fubon, mempertahankan kehadiran tinggi dan pengenalan tinggi, menjadikan import Korea dari tokoh pembicaraan menjadi kerangka tetap konten lapangan.

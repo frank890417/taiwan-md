@@ -1,14 +1,14 @@
 ---
-title: 'C.C. Wei: 1953, dari Teknik Elektronika Chiao Tung ke Doktor Yale ke Ketua Direksi dan Presiden TSMC'
-description: 'Lahir 1953. Sarjana/Magister Teknik Elektronika Universitas Chiao Tung, Doktor Teknik Elektro Universitas Yale. Texas Instruments → STMicroelectronics → Chartered Semiconductor Manufacturing → masuk TSMC 1998. 2012 bersama Mark Liu menjabat COO TSMC. 5 Juni 2018 menjabat Wakil Ketua Direksi dan Presiden. 4 Juni 2024 menggantikan Mark Liu pensiun menjabat Ketua Direksi, kini Ketua Direksi dan Presiden TSMC.'
+title: 'Will Wei: Dari Jurusan Teknik Elektro Chiao Tung 1953, ke Doktor Yale, hingga Menjadi Ketua sekaligus Presiden TSMC'
+description: 'Presiden TSMC yang berasal dari latar belakang insinyur semikonduktor; memegang gelar sarjana dan magister teknik elektro dari Chiao Tung, serta gelar doktor teknik elektro dari Universitas Yale. Setelah berpengalaman di Texas Instruments, STMicroelectronics, dan Chartered Semiconductor Singapore, ia bergabung dengan TSMC pada tahun 1998 dan memimpin pengembangan proses dari 90nm hingga 3nm. Pada tahun 2012, ia menjabat sebagai COO bersama Mark Liu; setelah Morris Chang pensiun pada Juni 2018, ia menjabat sebagai Wakil Ketua sekaligus Presiden, dan setelah Mark Liu pensiun pada Juni 2024, ia resmi menjabat sebagai Ketua sekaligus Presiden. Mengambil alih kepemimpinan setelah 26 tahun mengabdi, tepat saat pembangunan pabrik di Amerika Serikat, Jepang, dan Jerman sedang berjalan serentak; dengan latar belakang insinyur, gaya kepemimpinannya cenderung pada pengambilan keputusan teknis secara internal.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Teknologi dan Bisnis',
+    'Teknologi & Perusahaan',
     'TSMC',
     'Semikonduktor',
-    'Founri Semikonduktor',
+    'Foundry',
     'Teknologi Proses',
   ]
 subcategory: '科技與企業'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/魏哲家.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:3d7fccce1bbb6e47'
 sourceBodyHash: 'sha256:501cc28a481912c5'
-translatedAt: '2026-11-04T21:42:06.898690+00:00'
+translatedAt: '2026-12-16T10:45:36.407253+00:00'
 ---
 
 # C.C. Wei: 1953, dari Teknik Elektronika Chiao Tung ke Doktor Yale ke Ketua Direksi dan Presiden TSMC

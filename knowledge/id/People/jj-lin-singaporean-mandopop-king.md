@@ -1,12 +1,12 @@
 ---
-title: 'JJ Lin: Lahir di Singapura 1981, Raja Kreator Musik Mandarin dari "Jiangnan" hingga JJ20'
-description: 'Lahir di Singapura tahun 1981, memulai debut melalui kelas pelatihan Hay Music pada 1999. Album "Music Walker" (2003) dan "Second Paradise" (2004) masing-masing terjual lebih dari 1,2 juta dan 1,8 juta kopi di Asia; pemenang Best New Artist dan dua kali Best Mandarin Male Singer di Golden Melody Awards. Tur dunia JJ20 mencakup 77 pertunjukan dari 2022 hingga 2024.'
+title: 'JJ Lin: Lahir di Singapura 1981, Raja Kreativitas Mandarins dari Lagu Jiangnan hingga JJ20'
+description: 'Penyanyi sekaligus penulis lagu kelahiran Singapura yang menonjol melalui program pelatihan penyanyi Hype Record pada tahun 1999 dan resmi debut setelah menyelesaikan wajib militer. Dua album pertamanya, Music Journey dan Second Heaven, masing-masing terjual lebih dari 1,2 juta dan 1,8 juta kopi di seluruh Asia. Ia memenangkan penghargaan Pendatang Baru Terbaik serta dua kali Best Male Mandarin Singer di Golden Melody Awards, dan juga meraih penghargaan Komposer Terbaik melalui lagu Bu Wei Shei Er Zuo De Ge. Tur dunia JJ20 dari tahun 2022 hingga 2024 telah mengunjungi 40 kota dengan 77 pertunjukan dan menarik 2,6 juta penonton; pada tahun 2024 ia didiagnosis menderita masalah jantung yang memerlukan kontrol obat-obatan setiap hari.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Musik',
-    'Penyanyi Kreator',
+    'Penyanyi Penulis Lagu',
     'Pop Mandarin',
     'Singapura',
     'Musik Pop',
@@ -21,10 +21,10 @@ readingTime: 3
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林俊傑.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a01fa45bb35a9917'
 sourceBodyHash: 'sha256:405fd1941af460ea'
-translatedAt: '2026-10-24T08:46:19+08:00'
+translatedAt: '2026-12-16T10:32:36.639264+00:00'
 ---
 
 # JJ Lin: Lahir di Singapura 1981, Raja Kreator Musik Mandarin dari "Jiangnan" hingga JJ20

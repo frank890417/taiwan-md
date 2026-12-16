@@ -1,13 +1,13 @@
 ---
-title: 'Raja Bebek Zhu Yigui: Pemimpin Pemberontak Pertama Taiwan yang Mempenggal Gelar Raja'
-description: 'Mengulas perkembangan peristiwa Zhu Yigui tahun 1721, dari seorang peternak bebek hingga mendirikan diri sebagai raja, serta dampak jauh peristiwa tersebut terhadap kebijakan pengelolaan Taiwan di era Qing.'
+title: 'Raja Bebek Zhu Yigui: Pemimpin Pemberontakan Pertama yang Menyandang Gelar Raja di Taiwan'
+description: 'Seorang pemimpin pemberontakan yang berasal dari peternak bebek, penduduk Zhangzhou, Fujian. Ia mencari nafkah dengan beternak bebek di Neimen, Kaohsiung, dan konon mampu memimpin kawanan bebek, sehingga dijuluki "Raja Bebek"; Pada tahun 1721, karena tindakan pemerasan pajak oleh Prefek Wang Zhen, ia bersama Du Junying mengangkat pemberontakan dengan semboyan "Pemulihan Dinasti Ming". Hanya dalam 13 hari, mereka berhasil menaklukkan ibu kota prefektur Taiwan dan diangkat sebagai "Raja Zhongxing" dengan era pemerintahan "Yonghe"; Namun, karena konflik internal antara kelompok Min dan Yue yang melemahkan kekuatan tempur, kekuasaannya hanya bertahan selama 2 bulan. Pemerintah Dinasti Qing mengirim Lan Tingzhen dan Shi Shibiao menyeberangi laut untuk melakukan penumpasan; ia akhirnya kalah dalam pertempuran, ditangkap, dan dihukum mati dengan cara lingchi di Beijing pada usia 32 tahun. Pertempuran ini merupakan krisis pemerintahan terbesar setelah Dinasti Qing menguasai Taiwan, yang memicu dimulainya sistem pertahanan kota serta menjadi cikal bakal konflik antar kelompok Min dan Yue di kemudian hari.'
 date: 2026-03-24
 category: 'People'
 tags:
   [
     'Sejarah Taiwan',
-    'Era Qing',
-    'Pemberontak Rakyat',
+    'Era Pemerintahan Qing',
+    'Pemberontakan Rakyat',
     'Zhu Yigui',
     'Raja Bebek',
   ]
@@ -17,16 +17,16 @@ readingTime: 6
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-curation: 'incubating'
 image: '/article-images/people/yamuliao-xingan-temple-neimen-2022.webp'
 imageCredit: 'Pbdragonwang / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%B4%A8%E6%AF%8D%E5%AF%AE%E8%88%88%E5%AE%89%E5%AE%AE_(cropped).jpg'
+curation: 'incubating'
 translatedFrom: 'People/朱一貴.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:59a6177c37cf5305'
 sourceBodyHash: 'sha256:731cd7121531d2ac'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T10:57:19.144413+00:00'
 ---
 
 # Raja Bebek Zhu Yigui: Pemimpin Pemberontak Pertama Taiwan yang Mempenggal Gelar Raja

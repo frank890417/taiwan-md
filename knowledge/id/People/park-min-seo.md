@@ -1,6 +1,6 @@
 ---
-title: 'Park Min-seo (朴旻曙)'
-description: 'Bergabung dengan TSG Hawks Wing Stars sebagai "Mingo", ia memegang peran direktur pertunjukan dan cheerleader asing Korea dalam sistem kandang selatan, memperlihatkan jalan lain bagi institusionalisasi cheerleader asing CPBL.'
+title: 'Park Min-seo'
+description: 'Anggota pemandu sorak asal Korea Selatan yang bergabung dengan Wing Stars dengan nama "Mingo" sebagai bagian dari strategi pemain asing. Klub mengumumkan kehadirannya dalam konferensi pers pembentukan tim, di mana laporan tersebut juga menyebutkan komposisi tim dan pelatihan di Korea, menunjukkan bahwa pemain asing bukan sekadar eksposur individu, melainkan bagian dari rangkaian panggung dan proses pelatihan yang menyeluruh; pernyataannya ditulis sebagai deklarasi debut yang sangat percaya diri. Maknanya adalah menempatkan pemandu sorak asal Korea ke dalam narasi kandang di Taiwan Selatan—bukan sekadar menyalin model popularitas di wilayah utara, melainkan membangun kembali kepercayaan dan daya ingat penonton terhadap pemain asing dalam lingkungan kandang yang berbeda.'
 date: 2026-05-13
 category: 'People'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Park Min-seo',
     'Mingo',
     'Korea Selatan',
-    'Tim Cheerleader',
-    'TSG Hawks',
+    'Pemandu Sorak',
+    'Wing Stars',
     'Wing Stars',
     'CPBL',
   ]
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴旻曙.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:9b7fc7c2dcfd2ba4'
 sourceBodyHash: 'sha256:88c017dc32e26447'
-translatedAt: '2026-08-04T14:12:35+08:00'
+translatedAt: '2026-12-16T10:38:14.999308+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Media dan data publik klub sering memperkenalkan anggota Korea ini sebagai 'Mingo/Park Min-seo (朴珉曙)'. Ia muncul dalam susunan cheerleader asing TSG Hawks Wing Stars setelah pembentukan, bersama An Ji-hyun (安芝儇) dan lainnya membentuk barisan pertunjukan kuat klub.

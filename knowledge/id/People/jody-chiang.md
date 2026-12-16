@@ -1,6 +1,6 @@
 ---
-title: 'Jody Chiang: Penyanyi Hokkien dari Latar Belakang Nakasi Beitou'
-description: 'Jody Chiang (nama asli Jiang Shu-hui, lahir tahun 1961 di Kaohsiung) pindah ke Taipei bersama keluarganya pada usia 9 tahun dan mulai bernyanyi keliling di Nakasi Beitou. Pada tahun 1992, album "After Drinking" terjual sebanyak 1,16 juta kopi di Taiwan, menjadikannya satu-satunya album bahasa Hokkien yang melampaui angka satu juta dalam catatan resmi. Ia memenangkan penghargaan Penyanyi Wanita Terbaik Bahasa Hokkien di Golden Melody Awards selama empat periode berturut-turut dari tahun 2000 hingga 2003, memutuskan untuk pensiun pada tahun 2015, dan melakukan debut kembali pada perayaan Hari Nasional di Taipei Dome tahun 2024.'
+title: 'Jody Chiang: Penyanyi Hokkien Berasal dari Nakasi Beitou'
+description: 'Penyanyi lagu Hokkien yang berasal dari tradisi Nakasi Beitou, mulai berkeliling menyanyi bersama keluarganya ke Taipei sejak usia 9 tahun. Pada tahun 1992, album "Voices After Drinking" terjual sebanyak 1,16 juta kopi di Taiwan dan lebih dari 3 juta kopi di seluruh dunia, menjadikannya satu-satunya album Hokkien yang menembus angka jutaan dalam catatan resmi. Dari tahun 2000 hingga 2003, ia memenangkan penghargaan Penyanyi Wanita Dialek atau Hokkien Terbaik di Golden Melody Awards selama empat kali berturut-turut, dan lagu "Jia Hou" telah diputar lebih dari 7 juta kali di KTV. Ia memutuskan untuk berhenti bernyanyi pada tahun 2015 dengan menyimpan mikrofonnya di dalam kotak kristal, namun pada tahun 2024 baru terungkap bahwa ia telah didiagnosis menderita kanker menjelang konser, dan ia kembali tampil pada Oktober tahun yang sama di acara perayaan Hari Nasional di Taipei Dome.'
 date: 2026-03-28
 category: 'People'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 3
 curation: 'incubating'
 translatedFrom: 'People/江蕙.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:96851634cab2df15'
 sourceBodyHash: 'sha256:2198acf02b5a4cd9'
-translatedAt: '2026-11-02T03:32:05.049168+00:00'
+translatedAt: '2026-12-16T10:50:55.029535+00:00'
 ---
 
 # Jody Chiang: Berasal dari Nakasi Beitou, Menyanyikan Satu-satunya Album Lagu Taiwan dengan Penjualan Jutaan Kopi
