@@ -1,13 +1,13 @@
 ---
-title: 'La musique électronique et la culture des fêtes à Taïwan : du rave underground aux scènes internationales'
-description: 'De la culture rave des années 1990 au festival Road to Ultra, comment la musique électronique de Taïwan est passée du sous-sol au grand public, engendrant des DJ de calibre international et des labels indépendants.'
+title: 'Musique électronique et culture de la fête à Taïwan : des raves underground à la scène internationale'
+description: "L'histoire de la scène électronique taïwanaise est un processus de trente ans, passant de l'underground à la scène internationale : en 1995, la première rave en plein air a eu lieu au canal de Erzhong ; en 1998, le club emblématique TeXound a émergé avant de fermer ses portes en 2003 suite aux inspections policières intensives, séparant ainsi les clubs underground des établissements commerciaux. En 2017, Looptopia est devenu le premier festival de musique électronique local de plusieurs jours et plusieurs scènes à Taïwan, attirant 32 000 personnes lors de sa première édition ; des DJ tels que Sonia Calico et RayRay se produisent et participent à des compétitions à l'étranger, Meuko! Meuko! attire l'attention internationale avec l'électronique expérimentale, tandis que le lexique local de la « musique électronique taïwanaise » continue d'évoluer."
 date: 2026-03-19
 category: 'Music'
 tags:
   [
     'musique électronique',
     'Rave',
-    'culture des fêtes',
+    'culture de la fête',
     'DJ',
     'festival de musique électronique',
     'musique underground',
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣電子音樂與派對文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f8d93a4a9320d691'
 sourceBodyHash: 'sha256:2195da25b78144be'
-translatedAt: '2026-11-17T23:09:40.290499+00:00'
+translatedAt: '2026-12-16T10:37:47.277616+00:00'
 ---
 
 # La musique électronique et la culture des fêtes à Taïwan : du rave underground aux scènes internationales

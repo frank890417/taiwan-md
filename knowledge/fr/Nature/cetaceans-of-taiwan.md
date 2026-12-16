@@ -1,6 +1,6 @@
 ---
 title: 'Les cétacés de Taïwan'
-description: "Habitat d'un tiers des espèces de cétacés mondiales : de la chasse historique à l'observation moderne, comment Taïwan est devenue un centre majeur de recherche marine ?"
+description: "Entourée par les mers, Taïwan a enregistré 33 espèces de cétacés dans ses eaux environnantes, soit environ un tiers des quelque 90 espèces mondiales : le courant noir à l'est nourrit les cachalots qui plongent en profondeur, tandis que le plateau continental à l'ouest est l'habitat du « poisson Mazu », le dauphin blanc chinois, une espèce en danger critique d'extinction dont la population totale n'est estimée qu'à environ 45 ou 50 individus. Depuis le début de la chasse commerciale par les Japonais en 1913 et son interdiction sous la pression internationale en 1981, jusqu'à la classification des cétacés comme espèces protégées en 1990 et le premier voyage du « Sea Whale » en 1997, premier navire d'observation des baleines, l'attitude de cette île envers les cétacés passe de l'exploitation marine à la proximité et à la protection."
 date: 2026-03-19
 category: 'Nature'
 tags:
@@ -11,8 +11,8 @@ tags:
     'nature',
     'conservation',
     'observation des baleines',
-    'dauphin blanc de Chine',
-    'Kuroshio',
+    'dauphin blanc chinois',
+    'courant noir',
   ]
 subcategory: '野生動物'
 author: '海女'
@@ -23,10 +23,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/臺灣的鯨豚.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:25aeb2d906c8c30f'
 sourceBodyHash: 'sha256:de417ec564a13cee'
-translatedAt: '2026-10-21T12:32:43+08:00'
+translatedAt: '2026-12-16T10:40:48.201603+00:00'
 ---
 
 # Les cétacés de Taïwan

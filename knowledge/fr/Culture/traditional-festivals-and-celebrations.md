@@ -1,15 +1,15 @@
 ---
-title: "Quand l'épidémie s'éteint, les feux d'artifice deviennent tradition : l'évolution inattendue des fêtes à Taïwan"
-description: "Un rituel de village lancé pour combattre la peste en 1885 est devenu, 140 ans plus tard, l'une des fêtes populaires les plus dangereuses du monde"
+title: "Quand la peste s'est dissipée, les feux d'artifice sont devenus une tradition : l'évolution inattendue de la culture festive taïwanaise"
+description: "L'histoire de l'évolution inattendue des festivals à Taïwan : le Yanshui Beehive Fireworks tire son origine des pétards utilisés en 1885 pour lutter contre les épidémies, et 140 ans plus tard, Discovery l'a classé parmi les dix festivals les plus dangereux au monde. La procession de Mazu à Dajia, dont la route vers Meizhou fut coupée par la guerre sino-japonaise, a bifurqué vers Xingang pour créer un pèlerinage de neuf jours et huit nuits attirant 2 millions de personnes chaque année ; quant au pèlerinage de Baishatun, c'est Mazu elle-même qui décide de l'itinéraire. Le barbecue de la mi-automne est une nouvelle tradition née des publicités des années 1980, pratiquée aujourd'hui par 87 % des foyers. Les festivals taïwanais survivent grâce à cette capacité constante à se réinventer."
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
-    'fêtes traditionnelles',
+    'festivals traditionnels',
     'folklore',
-    'pèlerinage Mazu',
-    'fête des pétards de Yanshuei',
-    'Nouvel An chinois',
+    'procession de Mazu',
+    'Yanshui Beehive Fireworks',
+    'Nouvel An lunaire',
     'barbecue de la mi-automne',
   ]
 subcategory: '宗教與民俗'
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/傳統節慶與慶典.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:3bac2c2faa70bd6e'
-sourceBodyHash: 'sha256:325c4509ad66d26d'
-translatedAt: '2026-06-16T17:13:36Z'
+sourceCommitSha: '829e58e3a6'
+sourceContentHash: 'sha256:074571242e474e8e'
+sourceBodyHash: 'sha256:2cfcb161a2cf8b59'
+translatedAt: '2026-12-16T10:32:13.962947+00:00'
 ---
 
 # Quand l'épidémie s'éteint, les feux d'artifice deviennent tradition : l'évolution inattendue des fêtes à Taïwan
@@ -67,33 +67,33 @@ Dans les années 1980, certains commencent à assembler des milliers de ces fus�
 
 > **✦** « Les pétards qu'on allumait jadis pour survivre à la maladie sont devenus aujourd'hui une aventure qu'on cherche pour le frisson. La peur de la mort s'est transformée en célébration de la vie. »
 
-## Un pèlerinage dévié par la guerre : les 300 kilomètres du parcours de Mazu
+## Un pèlerinage détourné par la guerre : les 300 kilomètres du parcours de Mazu à Taïwan
 
-### De Meizhou à Beigang : le tournant inattendu de la guerre sino-japonaise
+### De Meizhou à Beigang : le tournant inattendu de la guerre de Jiawu
 
-En 1730, Lin Yongxing, originaire de Meizhou au Fujian, apporte à Dajia la flamme sacrée de Mazu. Tous les douze ans, les fidèles s'organisent pour retourner en pèlerinage au temple Chaotian de Meizhou. Cette tradition maritime dure plus de cent cinquante ans.
+En 1730, Lin Yongxing, originaire de Meizhou dans le Fujian, a introduit le culte de Mazu à Dajia. Tous les 12 ans, il organisait des expéditions pour retourner au temple Chaotian à Meizhou afin d'y porter l'encens. Cette tradition de pèlerinage transmarin s'est poursuivie pendant plus de 150 ans.
 
-Jusqu'en 1895 et la guerre sino-japonaise.
+Jusqu'à la guerre de Jiawu en 1895.
 
-Après la cession de Taïwan au Japon, les liaisons politiques entre les deux rives s'interrompent, le port de Daan ferme, et les voies maritimes sont coupées. Le pèlerinage de Mazu depuis Dajia doit emprunter la terre : la destination change de Meizhou, au Fujian, vers le temple Chaotian de Beigang, dans le Yunlin.
+Après la cession de Taïwan au Japon, les barrières politiques entre les deux rives du détroit ont entraîné l'abandon du port de Da'an et la rupture des communications maritimes. Le pèlerinage de Mazu à Dajia a été contraint de changer de trajectoire : passant d'un pèlerinage transmarin à un itinéraire terrestre, sa destination est passée de Meizhou (Fujian) au temple Chaotian de Beigang, dans le Yunlin.
 
-### 1988 : un nouveau détour, de Beigang à Xingang
+### Un nouveau tournant en 1988 : de Beigang à Xingang
 
-En 1988, le temple Zhenlangong de Dajia rompt avec Beigang à cause d'un différend sur la « légitimité » du culte, et change à nouveau d'itinéraire — cette fois vers le temple Fengtian de Xingang, dans le Chiayi. Ce changement crée par accident la route de pèlerinage unique à Taïwan qui existe aujourd'hui, sur 300 kilomètres :
+En 1988, en raison d'un « différend sur l'orthodoxie » avec le temple Chaotian de Beigang, le temple Zhenlan de Dajia a modifié à nouveau son itinéraire de pèlerinage — passant de Beigang au temple Fengtian de Xingang, dans le Chiayi. Ce changement a créé par accident l'unique « parcours de pèlerinage de 300 kilomètres » de Taïwan :
 
-**Parcours du pèlerinage de Mazu depuis Dajia** : Dajia (Taichung) → Changhua → Yunlin → Xingang (Chiayi), neuf jours et huit nuits, traversant 4 comtés, 21 districts, et près d'une centaine de temples.
+**L'itinéraire du pèlerinage de Mazu à Dajia** : de Dajia (Taichung) → Changhua → Yunlin → Xingang (Chiayi). Ce périple de neuf jours et huit nuits traverse 21 communes réparties dans 4 comtés et villes, passant par près de cent temples.
 
-### De 3 000 à 2 millions de pèlerins : l'explosion moderne
+### De 3 000 à 2 millions de personnes : l'explosion moderne du pèlerinage
 
-- **1730-1895** : pèlerinage maritime, quelques centaines de personnes
-- **1900-1988** : parcours terrestre vers Beigang, quelques dizaines de milliers de participants
-- **Depuis 1988** : route de Xingang, attirant chaque année 2 millions de personnes
+- **1730-1895** : Pèlerinage transmarin, échelle de quelques centaines de personnes.
+- **1900-1988** : Pèlerinage terrestre vers Beigang, participation de plusieurs dizaines de milliers de personnes.
+- **Après 1988** : Itinéraire de Xingang, attirant chaque année 2 millions de visiteurs.
 
-En 2009, l'UNESCO l'a inscrit au patrimoine culturel immatériel de l'humanité. Discovery Channel le classe parmi les « trois grandes célébrations religieuses du monde », aux côtés de la messe de Noël au Vatican et du hajj à La Mecque.
+En 2008, le ministère de l'Intérieur a désigné le pèlerinage de Mazu à Dajia comme un patrimoine culturel immatériel national important. La chaîne Discovery Channel l'a qualifié de « l'un des trois plus grands événements religieux au monde » (aux côtés de la messe de Noël au Vatican et du pèlerinage musulman à La Mecque).
 
 > **💡 Le saviez-vous ?**
-> Le pèlerinage de Mazu depuis Baisha Tun est encore plus mystérieux : il n'y a pas de route fixe, le trajet est entièrement déterminé par les « indications de Mazu ».
-> Cette « navigation divine » attire de nombreux jeunes ; en vingt ans, la participation est passée de 3 000 à 100 000 personnes.
+> Le pèlerinage de Mazu à Baishatun est encore plus mystérieux : il n'a pas d'itinéraire fixe, le chemin étant décidé entièrement selon les « instructions de Mazu ».
+> Cette « navigation par volonté divine » attire une foule de jeunes ; en 20 ans, la participation est passée de 3 000 à 100 000 personnes.
 
 ## Les trois grandes fêtes du calendrier lunaire revisitées par Taïwan
 

@@ -1,6 +1,6 @@
 ---
 title: 'Zoos et éthique des animaux de spectacle'
-description: "Des éléphants en cage aux murs de méduses d'Xpark : Taïwan redéfinit la relation entre l'homme et les animaux exposés"
+description: "La question des animaux de spectacle à Taïwan traverse la plus grande révolution intellectuelle de son histoire centenaire : de l'exposition en cage du zoo de Yuanshan en 1914 à la rénovation « sans cage » du zoo de Hsinchu en 2019, jusqu'aux controverses sur le bien-être animal suscitées par l'ouverture d'Xpark en 2020. Il ne reste que deux exploitants de spectacles de cétacés à Taïwan, dont les permis expirent en 2026 ; tandis que Farglory se transforme en base de refuge pour dauphins, Wild Wild (Yehliu) n'a reçu qu'une amende de NT$10 000 en 2024 après la reproduction de petits dauphins. Depuis l'établissement des « Mesures de gestion des spectacles d'animaux » en 2016, il y a moins de 20 inspecteurs du bien-être animal dans tout le pays, et les animaux sont toujours considérés juridiquement comme des « objets ». Passer de la captivité à la coexistence est un défi pour Taïwan sur la manière de traiter les vies exposées."
 date: 2026-03-18
 category: 'Society'
 tags:
@@ -22,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/動物園與展演動物倫理.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b076489bbe1ed9ab'
 sourceBodyHash: 'sha256:22cb1d3079c57386'
-translatedAt: '2026-12-13T09:10:10+08:00'
+translatedAt: '2026-12-16T10:05:02.681166+00:00'
 ---
 
 # Zoos et éthique des animaux de spectacle

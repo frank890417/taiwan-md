@@ -1,14 +1,14 @@
 ---
-title: "L'évolution du mandarin taïwanais — quatre siècles de stratigraphie linguistique"
-description: "Combien d'histoires se cachent dans un bento ? Suivez le voyage de ce mot pour explorer la langue qui a poussé naturellement sur cette île depuis quatre cents ans."
+title: "L'évolution du mandarin à Taïwan : une stratigraphie linguistique de quatre siècles"
+description: "Le mandarin de Taïwan n'est pas le fruit d'une conception politique, mais une strate linguistique accumulée par quatre cents ans de vie insulaire : les noms de lieux austronésiens, le vocabulaire hokkien et hakka, ainsi que les emprunts au japonais se superposent. Des termes comme « bento » ou « obasan » témoignent de l'influence de la période coloniale japonaise entre 1895 et 1945 ; la divergence entre « bento » et « hefan », ou entre « pinzhi » (qualité) et « zhiliang » (masse/qualité), s'est jouée durant ces cinquante années. La structure grammaticale utilisant le mot « yǒu » dans « wǒ yǒu chīfàn le » (j'ai déjà mangé) est une empreinte syntaxique du taïwanais ancrée dans la couche inférieure. Après 1949, les dictionnaires des deux côtés du détroit ont divergé, créant plus de 300 entrées de vocabulaire courant distinctes. L'émergence des « policiers de la langue » à l'ère d'Internet montre que de nombreux Taïwanais commencent à prendre conscience de l'origine de leur propre façon de parler."
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'mandarin taïwanais',
+    'mandarin de Taïwan',
     'évolution linguistique',
     'emprunts au japonais',
-    'terminologie des deux rives',
+    'terminologie transstrait',
     'identité linguistique',
   ]
 subcategory: '語言與文字'
@@ -21,10 +21,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣華語的演化.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:2b37211d946c848c'
 sourceBodyHash: 'sha256:0b62bbb2f4c7cd6b'
-translatedAt: '2026-11-05T15:28:55+08:00'
+translatedAt: '2026-12-16T10:26:20.499350+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Pourquoi le chinois parlé à Taïwan a-t-il cette allure ? Ce n'est pas le résultat d'une conception politique, mais le fruit de quatre cents ans de vie insulaire, naturellement sédimentés en strates linguistiques. Des toponymes laissés par les Néerlandais aux cinquante ans d'infiltration des emprunts japonais, en passant par la divergence lexicale de 1949 jusqu'au bras de fer linguistique de l'ère Internet — chaque strate porte la trace d'une vie réelle, non d'une posture politique.

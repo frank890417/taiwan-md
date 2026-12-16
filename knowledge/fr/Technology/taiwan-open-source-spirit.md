@@ -1,6 +1,6 @@
 ---
-title: "L'esprit open source à Taïwan — Ces ingénieurs qui codent par passion"
-description: "Le projet open source le plus influent de Taïwan n'est pas un logiciel, c'est un groupe d'ingénieurs qui, lors d'un hackathon, ont dit au gouvernement : « Tu ne sais pas le faire, on s'en charge. »"
+title: "L'esprit open source à Taïwan — Des ingénieurs qui travaillent par passion"
+description: "La culture de l'open source à Taïwan repose sur un groupe d'ingénieurs passionnés : en 2012, après avoir visionné une publicité gouvernementale de 40 secondes, Kao Chia-liang a lancé g0v, menant à plus de 70 hackathons ; en 2020, lors du système de réservation de masques, une carte des stocks de masques a été créée en 72 heures, générant plus de 100 applications connexes et impliquant près de mille ingénieurs en une semaine. L'environnement LXDE écrit par l'interniste Hung Jen-yu fonctionne sur des machines Linux partout dans le monde, tandis que Huang Ching-chun propose à l'Université Nationale de Cheng Kung le seul cours universitaire taïwanais dédié au décorticage systématique du dernier noyau Linux. Bien que les ateliers de fabrication de logiciels libres subventionnés par le gouvernement soient terminés, l'écosystème n'a pas périclité — Taïwan ne manque pas de hackers du week-end, mais de postes permettant de se consacrer pleinement à l'open source."
 date: 2026-03-29
 category: 'Technology'
 tags: ['open source', 'g0v', 'COSCUP', 'GitHub', 'civic tech', 'logiciel libre']
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣開源精神.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:8cc121a9cccbf90a'
 sourceBodyHash: 'sha256:98feb4bab36f053f'
-translatedAt: '2026-11-04T16:27:11.518275+00:00'
+translatedAt: '2026-12-16T10:29:10.741088+00:00'
 ---
 
 > L'industrie du logiciel taïwanaise n'est pas mondialement dominante, mais plus de 44 000 utilisateurs sur GitHub indiquent Taïwan comme localisation, les hackathons communautaires dépassent les 70 éditions avec des milliers de contributeurs — presque tous des développeurs individuels qui financent de leur poche leurs contributions en dehors des heures de travail. Cet article ne parle pas seulement de g0v, mais dresse une carte complète de la culture open source taïwanaise à travers quatre axes : les personnes, les communautés, l'éducation et l'industrie.

@@ -1,29 +1,29 @@
 ---
-title: 'Diversité linguistique et culture maternelle'
-description: 'Du taïwanais et du hakka aux langues autochtones, comment Taïwan préserve et développe les cultures maternelles dans une société multilingue'
+title: 'Diversité linguistique et culture des langues maternelles'
+description: "Une île, quatre langues coexistent : environ 72 % de locuteurs du taïwanais, 12 % du hakka, 13 % du mandarin, ainsi que 42 langues austronésiennes autochtones réparties parmi 16 peuples. Après la rupture imposée par le « mandarin unique » qui interdisait les dialectes à l'école, la levée de la loi martiale a ouvert la voie à la revitalisation : en 2001, les langues locales entrent à l'école, et la « Loi sur le développement des langues nationales » de 2019 consacre l'égalité de statut entre chaque langue maternelle et le mandarin. Mais la vitalité reste inégale : le hakka décline nettement, la plupart des langues autochtones sont gravement menacées, et les chercheurs estiment qu'en l'absence d'intervention, certains parlers pourraient disparaître dans les vingt ans. De l'unicité à la coexistence, cette île expérimente une réponse au-delà de l'assimilation unique."
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '族群文化'
 tags:
   [
-    'langue',
-    'langue maternelle',
-    'taïwanais',
-    'hakka',
-    'langues autochtones',
-    'multiculturalisme',
+    'Langue',
+    'Langue maternelle',
+    'Taïwanais',
+    'Hakka',
+    'Langue autochtone',
+    'Multiculturalisme',
   ]
+subcategory: '族群文化'
+author: 'Taiwan.md'
+difficulty: 'intermediate'
 readingTime: 10
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
-translatedFrom: Culture/語言多樣性與母語文化.md
-sourceCommitSha: f712b7242
-sourceContentHash: sha256:0f2cf9fae60042d8
-sourceBodyHash: sha256:62570a25d7db63f6
-translatedAt: 2026-05-17T05:34:56+08:00
-difficulty: 'intermediate'
+translatedFrom: 'Culture/語言多樣性與母語文化.md'
+sourceCommitSha: '2456494561'
+sourceContentHash: 'sha256:0f2cf9fae60042d8'
+sourceBodyHash: 'sha256:62570a25d7db63f6'
+translatedAt: '2026-12-16T10:12:06.301156+00:00'
 ---
 
 # Diversité linguistique et culture maternelle
@@ -274,8 +274,8 @@ Il est à noter que l'efficacité des politiques linguistiques met souvent des d
 
 [^2]: Conseil des peuples autochtones, _Rapport d'enquête sur l'usage des langues autochtones_, 2021, https://www.cip.gov.tw/zh-tw/news/data-list/C30C260FE2AC91E5/index.html ; la population enregistrée du groupe Amis est d'environ 210 000 personnes, mais le nombre de locuteurs courants de la langue est bien inférieur à ce chiffre
 
-[^3]: Huang Xuanfan, [_Langue, société et conscience ethnique_](https://www.sanmin.com.tw/product/index/000219830), Éditions Sanmin
+[^3]: [_Langue, société et conscience ethnique_](https://www.sanmin.com.tw/product/index/000219830) — Huang Xuanfan, Éditions Sanmin
 
-[^4]: Li Rengui, [_Les groupes ethniques austronésiens de Taïwan : identité et migration_](https://www.books.com.tw/products/0010493437)
+[^4]: [_Les groupes ethniques austronésiens de Taïwan : identité et migration_](https://www.books.com.tw/products/0010493437) — Li Rengui (Voir la source originale en lien)
 
 [^5]: [_Loi sur le développement des langues nationales_ (2019)](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170143) — établit le taïwanais, le hakka, les langues autochtones et d'autres langues comme langues nationales ; publications connexes du [Conseil des affaires hakka](https://www.hakka.gov.tw/) et du [Conseil des peuples autochtones](https://www.apc.gov.tw/)

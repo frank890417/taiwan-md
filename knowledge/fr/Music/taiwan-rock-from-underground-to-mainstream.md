@@ -1,27 +1,27 @@
 ---
-title: 'Histoire du rock taïwanais : trente ans de l’underground au mainstream'
-description: 'Du rock underground des années 1980 à l’essor des groupes dans les années 1990, comment le rock taïwanais est passé des marges au courant dominant pour devenir une force majeure du rock sinophone'
+title: "Histoire du rock taïwanais : trente ans de l'underground au mainstream"
+description: "Parti de la scène underground, le rock taïwanais a tracé son chemin grâce aux labels indépendants pendant trois décennies : en 1987, Ren Jiangda reprend Crystal Records et utilise le Taipei New Music Festival pour offrir une plateforme à la musique underground ; en 1989, le groupe Blacklist Studio avec « Crazy Songs » propulse le rock en langue taïwanaise sur le devant de la scène, lançant le mouvement des nouvelles chansons taïwanaises ; en 1999, Mayday fait entrer le rock dans le marché grand public, tandis qu'en 2016, No Party For Cao Dong remporte les prix de Meilleur nouvel artiste et Meilleur groupe aux Golden Melody Awards sans même être signé par un label majeur. Le rock taïwanais adapte les formes occidentales aux langues locales et aux préoccupations sociales ; l'écouter, c'est écouter la mémoire sonore des transformations de la société taïwanaise."
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Music'
-subcategory: '獨立與搖滾'
 tags:
   [
-    'rock',
-    'histoire de la musique',
-    'musique underground',
-    'groupes',
-    'musique taïwanaise',
+    'Rock',
+    'Histoire de la musique',
+    'Musique underground',
+    'Groupe de musique',
+    'Musique taïwanaise',
   ]
+subcategory: '獨立與搖滾'
+author: 'Taiwan.md'
 readingTime: 12
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
 translatedFrom: 'Music/台灣搖滾樂發展史.md'
-sourceCommitSha: 'da9ebaab'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f7363f72c8db19f7'
 sourceBodyHash: 'sha256:a8ba2c74c0939b6b'
-translatedAt: '2026-05-20T05:08:34+08:00'
+translatedAt: '2026-12-16T10:17:53.105875+00:00'
 ---
 
 # Histoire du rock taïwanais : trente ans de l’underground au mainstream

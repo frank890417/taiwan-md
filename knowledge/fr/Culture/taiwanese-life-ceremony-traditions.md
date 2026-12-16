@@ -1,29 +1,29 @@
 ---
-title: 'Les cérémonies de vie à Taiwan : mariages, funérailles et rites de passage'
-description: 'Des douze rites de fiançailles à la culture du *pantang* (banquet de rue), explorez comment les cérémonies de vie taïwanaises trouvent un équilibre entre tradition et modernité'
+title: 'Mariages, funérailles et rites de passage à Taïwan'
+description: "Le tissu social taïwanais se révèle à travers les enveloppes rouges et blanches, marquant les étapes de la vie par des rituels : le Zhaozhou pour le premier anniversaire, la cérémonie des seize ans à Tainan le septième jour du septième mois lunaire, les douze rites de l'engagement, les banquets de table (Yencho) et les funérailles. Ces coutumes sont principalement d'influence Hokkien, tout en intégrant les traditions Hakka, autochtones et des vétérans. Le taux de crémation dépasse désormais 90 %, les directives anticipées se sont généralisées depuis les années 1990, et les banquets de table se sont démocratisés dans les années 1970 avec l'essor économique. Le montant des enveloppes rouges cache un calcul relationnel que chacun comprend. Ces rituels constituent une porte d'entrée pour comprendre le fonctionnement des relations humaines à Taïwan : si les formes peuvent se simplifier, la valeur de la reconnaissance sociale et de la loyauté reste intemporelle."
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '節慶與禮俗'
 tags:
   [
     'Mariage',
     'Funérailles',
     'Rites de passage',
-    'Culture du banquet de rue',
-    'Traditions',
-    'Adaptation moderne',
+    'Culture du banquet de table',
+    'Coutumes traditionnelles',
+    'Évolution moderne',
   ]
+subcategory: '節慶與禮俗'
+author: 'Taiwan.md'
+difficulty: 'beginner'
 readingTime: 14
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
 translatedFrom: 'Culture/台灣婚喪喜慶與人生禮俗.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:23a33f282c63dd9f'
 sourceBodyHash: 'sha256:b2520a23c500cf3f'
-translatedAt: '2026-05-17T05:34:56+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-16T10:44:24.845315+00:00'
 ---
 
 # Les cérémonies de vie à Taiwan : mariages, funérailles et rites de passage
