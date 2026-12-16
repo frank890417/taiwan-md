@@ -1,19 +1,10 @@
 ---
 title: '台湾のロボット産業'
-description: '半導体で世界一を誇る島は、なぜロボット時代において「学び直し」が必要なのか？2026年のNCAIR開館を機に、台湾の精密機械における奇跡と盲点を振り返ります。'
+description: '部品には強みがあるものの、完成機の製造が課題となっている台湾のロボット産業。2026年4月10日、頼清徳により台南沙崙にて国家AIロボットセンター（NCAIR）が設立されました。2026年から2029年にかけてNT$200億が投入され、家庭介護や高リスク職業など4つの主要分野に注力します。モルガン・スタンレーの2025年版「世界のヒューマノイドロボット・トップ100」には、TSMC、鴻海（フォックスコン）、和大工業、上銀の4社が選出されました。しかし、世界トップクラスのヒューマノイドロボットの関節に使用されるハーモニックドライブの80%は日本製です。NCAIRの設立は単なるスタートではなく、補完のためのステップです。サプライチェーンの中上流からシステムインテグレーターへとアップグレードすることは、この島が再び歩き方を学び直すための重要な課題といえます。'
 date: 2026-04-11
 category: 'Technology'
 tags:
-  [
-    'ロボット',
-    '精密機械',
-    '半導体',
-    'AI',
-    '産業転換',
-    '華新科技',
-    'NCAIR',
-    '2026',
-  ]
+  ['ロボット', '精密機械', '半導体', 'AI', '産業転換', '上銀', 'NCAIR', '2026']
 subcategory: '科技產業'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -24,10 +15,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣機器人產業.md'
-sourceCommitSha: '072283df36'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:7d9e3ed7bc5b3423'
 sourceBodyHash: 'sha256:6adfd64fad6e1f30'
-translatedAt: '2026-12-12T15:22:18.937706+00:00'
+translatedAt: '2026-12-16T19:55:26.597069+00:00'
 ---
 
 # 台湾ロボット産業
