@@ -1,13 +1,13 @@
 ---
-title: 'Tufão Morakot: as casas estão prontas, mas quando se poderá voltar para casa?'
-description: 'O tufão de 2009 não apenas destruiu vilarejos, mas também forçou Taiwan a repensar a relação entre segurança, reassentamento, terra e a participação dos povos indígenas.'
+title: 'Furacão Morakot: As casas foram construídas, mas quando poderemos voltar para casa?'
+description: 'Um desastre que devastou Taiwan. Em 8 de agosto de 2009, o tufão Morakot trouxe chuvas extremas, causando inundações, fluxos de detritos e deslizamentos de terra nas áreas montanhosas do sul e leste, resultando na morte de 407 pessoas na vila de Xiaolin. A reconstrução foi impulsionada por uma lei especial; até abril de 2021, foram estabelecidos 43 locais para casas permanentes, totalizando 3.583 residências. Entre as famílias de povos indígenas reassentadas em casas permanentes, 2.379 (85%) perderam não apenas seus lares, mas também suas terras ancestrais. A conclusão das moradias não restaurou automaticamente os meios de subsistência, a cultura e os laços comunitários, deixando uma questão central: quem define a segurança e quem decide o que é um lar?'
 date: 2026-08-16
 category: 'History'
 subcategory: '社會與日常史'
 tags:
   [
-    'Tufão Morakot',
-    'Inundações de 8 de Agosto',
+    'Furacão Morakot',
+    'Inundações de 8 de agosto',
     'Reconstrução pós-desastre',
     'Povos indígenas',
     'Vila Xiaolin',
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/莫拉克風災.md'
-sourceCommitSha: '67688b3a5'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:a825535e058db34c'
 sourceBodyHash: 'sha256:6d1c9d9b4f9dd53e'
-translatedAt: '2026-09-12T19:57:16+08:00'
+translatedAt: '2026-12-16T03:26:39.231554+00:00'
 ---
 
 Em 8 de agosto de 2009, o tufão Morakot trouxe chuvas extremas, desencadeando inundações, fluxos de detritos e deslizamentos sucessivos nas áreas montanhosas do sul e do leste. A vila de Xiaolin foi soterrada pelos detritos do colapso do Monte Xiandushan; o boletim oficial de reconstrução preservado no banco de dados de reconstrução do Yuan Executivo registra, com base em estatísticas de registro civil, 407 vítimas fatais em Xiaolin.[^1]

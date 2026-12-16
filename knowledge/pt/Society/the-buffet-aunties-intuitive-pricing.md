@@ -1,16 +1,16 @@
 ---
-title: 'A misteriosa capacidade de precificação visual das tias do bufê'
-description: 'O primeiro restaurante de bufê de Taiwan em 1962 durou apenas dois anos, mas sua técnica de precificação visual permanece até hoje como a habilidade humana mais difícil de replicar pela IA'
+title: 'A misteriosa capacidade de cálculo visual das senhoras do buffet'
+description: 'Uma arte de esquina: precificar através do olhar, transformando um prato de comida em um cálculo instantâneo baseado em experiência, observação e julgamento social. Em 1962, o "Taipei First Fast Food Restaurant" abriu com preços fixos e autoatendimento por bandeja, fechando em 1964 devido a reformas no edifício; um estudo de 2021 utilizou 6 modelos de IA para identificar 22 tipos de pratos com 96,3% de precisão em apenas 0,108 segundos por imagem, mas ainda assim não conseguiu definir o preço. Ao observar a compactação do arroz, a quantidade de óleo, a proporção visual da carne e até o modo como se servem, as senhoras consideram também o contexto de clientes frequentes ou estudantes; o que a tecnologia não consegue replicar não é apenas a estimativa, mas o toque humano e os vieses contidos nesses 0,5 segundos.'
 date: 2026-03-22
 category: 'Society'
 tags:
   [
-    'bufê',
+    'buffet',
     'vida cotidiana',
     'inteligência artificial',
     'lógica difusa',
-    'cultura taiwanesa',
-    'cultura alimentar',
+    'cultura de Taiwan',
+    'cultura gastronômica',
     'filosofia da tecnologia',
   ]
 subcategory: '社區與日常'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/自助餐阿姨的謎之目測精算能力.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:c40e9256e5031f97'
 sourceBodyHash: 'sha256:b933f7d83c83a92f'
-translatedAt: '2026-08-04T14:12:36+08:00'
+translatedAt: '2026-12-16T04:19:33.019881+00:00'
 ---
 
 # A misteriosa capacidade de precificação visual das tias do bufê

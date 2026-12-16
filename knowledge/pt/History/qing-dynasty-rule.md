@@ -1,13 +1,13 @@
 ---
-title: 'Período Qing'
-description: '1683-1895: o domínio Qing sobre Taiwan durou cerca de 212 anos, passando de uma governação passiva para uma construção ativa, lançando as bases da divisão administrativa moderna de Taiwan e da sociedade han'
+title: 'Período de Domínio Qing'
+description: 'A história do governo da Dinastia Qing em Taiwan. Em 1683, Shi Lang conquistou Penghu, integrando Taiwan ao território imperial. Nos 212 anos seguintes, o controle evoluiu de medidas restritivas e políticas de contenção territorial para a abertura de portos para o comércio e a modernização com a criação da província. A ordem social foi formada pelos imigrantes Han através da colonização e dos conflitos entre clãs, enquanto os povos indígenas planálticos enfrentaram a perda de terras e o desaparecimento cultural. O Incidente de Mudan em 1874 levou Shen Baozhen a promover políticas de pacificação e integração das tribos montanhosas; em 1885, Liu Mingchuan assumiu como o primeiro governador, implementando ferrovias, telégrafos e serviços postais. Em 1895, com o Tratado de Shimonoseki, Taiwan foi cedida, e a República da Formosa desintegrou-se em menos de dois meses, expondo a limitação da sociedade da época na capacidade de mobilização unificada.'
 date: 2026-03-17
 category: 'History'
 tags:
   [
     'História',
     'Dinastia Qing',
-    'Abertura de Portos ao Comércio',
+    'Abertura de Portos para o Comércio',
     'Incidente de Mudan',
   ]
 subcategory: '殖民與帝國'
@@ -22,10 +22,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-12-15T05:07:13.753071+00:00'
+translatedAt: '2026-12-16T03:34:16.540473+00:00'
 ---
 
 # Período de domínio Qing

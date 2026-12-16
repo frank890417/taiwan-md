@@ -23,15 +23,15 @@ image: ''
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李仙得.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:b35bf2bd112055a5'
-sourceBodyHash: 'sha256:bbb48d4bf913e4a0'
-translatedAt: '2026-11-18T17:09:48.184150+00:00'
+sourceCommitSha: '3aca888b1e'
+sourceContentHash: 'sha256:719767338623462f'
+sourceBodyHash: 'sha256:101a885049806b0f'
+translatedAt: '2026-12-16T03:15:08.701354+00:00'
 ---
 
-# Charles Le Gendre: o signatário e o traidor são a mesma pessoa
+# Charles Le Gendre: O contratante e o traidor são a mesma pessoa
 
-> **Visão geral em 30 segundos:** Charles Le Gendre (Charles W. Le Gendre, 1830-1899), diplomata franco-americano, veterano da Guerra Civil, perdeu o olho esquerdo em Gettysburg. Serviu como cônsul americano em Xiamen entre 1866-1872, visitou Formosa oito vezes e assinou a "Aliança do Cabo Sul" com o líder Paiwan Tauketok. Após deixar o cargo de cônsul americano, juntou-se ao governo japonês, usando seu conhecimento sobre Taiwan para ajudar a planejar a expedição japonesa de 1874 (Incidente de Mudan). Deixou um manuscrito de 1.600 páginas e 200 ilustrações, mas esta "Crônica de Viagem a Formosa" nunca foi publicada em vida, saindo apenas 137 anos depois em edição completa pelo Museu Nacional de História de Taiwan.
+> **Resumo de 30 segundos:** Charles W. Le Gendre (1830-1899) foi um diplomata americano de ascendência francesa e veterano da Guerra Civil, que perdeu o olho esquerdo durante o conflito. Entre 1866 e 1872, atuou como cônsul dos Estados Unidos em Xiamen, visitando Formosa oito vezes e assinando a "Aliança do Cabo Sul" com o líder Paiwan, Tsok-ki-tu. Após deixar o cargo consular americano, mudou-se para o governo japonês, utilizando seu conhecimento sobre Taiwan para ajudar o Japão a planejar a expedição militar do Incidente de Mudan em 1874. Ele deixou 1.600 páginas de manuscritos e 200 ilustrações, mas este "Relato de Viagem a Formosa" nunca foi publicado em vida; apenas 137 anos depois, o Instituto de História de Taiwan publicou a obra completa.
 
 ---
 
@@ -45,13 +45,13 @@ A notícia chegou a Xiamen. O cônsul americano em Xiamen, Charles Le Gendre, fo
 
 Navios de guerra não conseguiam tomar a área, o governo não queria administrá-la. Le Gendre decidiu ir por conta própria.
 
-## O diplomata de um olho só
+## O Diplomata de um Olho Só
 
-Essa decisão de entrar sozinho na selva vinha de um passado incomum. Em 1830, nasceu perto de Lyon, em Oullins, França. O pai era pintor e escultor. Formou-se na Universidade de Paris e imigrou para os EUA; em 1861, com o estouro da Guerra Civil, alistou-se no Exército da União[^4].
+A pessoa que tomou a decisão de entrar na selva por conta própria tinha um passado incomum. Em 1830, ele nasceu em Oulens, perto de Lyon, na França. Seu pai era pintor e gravador. Após se formar na Universidade de Paris, imigrou para os Estados Unidos e, com o início da Guerra Civil em 1861, juntou-se ao Exército da União[^4].
 
-Em 9 de maio de 1864, na Batalha da Floresta (Battle of the Wilderness). Uma bala atravessou seu nariz e olho esquerdo. Perdeu o contorno de metade do rosto, foi promovido a tenente-coronel. Terminada a guerra, precisava de um trabalho longe do campo de batalha. Em 1866, foi nomeado cônsul americano em Xiamen[^5].
+Em 6 de maio de 1864, durante a Batalha da Wilderness (Battle of the Wilderness), uma bala atravessou seu nariz e seu olho esquerdo. Ele perdeu o contorno de metade do rosto e foi promovido a coronel. Com o fim da guerra, ele precisava de um trabalho longe dos campos de batalha. Em 1866, foi nomeado cônsul dos Estados Unidos em Xiamen[^5].
 
-Ele não sabia que esse emprego o levaria a uma ilha, e que essa ilha definiria o resto de sua vida.
+Ele não sabia que esse trabalho o levaria a uma ilha que definiria a segunda metade de sua vida.
 
 ## A Aliança do Cabo Sul
 

@@ -1,15 +1,15 @@
 ---
-title: "Taipei First Girls' High School: Como um Campus Feminino Preserva a Promoção Escolar, os Corpos e a Memória Pública"
-description: "Da triagem colonial de 1904 ao farda verde antiaérea de 1952, a Taipei First Girls' High School não é apenas o berço da liderança feminina de Taiwan, mas também um museu em miniatura de política espacial."
+title: 'Escola Secundária Feminina nº 1 de Taipei: como um campus feminino preserva o acesso ao ensino superior, o corpo e a memória pública'
+description: 'Escola feminina centenária de Taipei, cuja antecessora foi a Terceira Escola Secundária Feminina Anexada à Escola de Língua Nacional, criada em 1904, inicialmente oferecendo educação secundária para mulheres japonesas em Taiwan; mesmo após a implementação do ensino misto entre japoneses e taiwaneses, a proporção de alunas taiwanesas permaneceu extremamente baixa. Em 1933, o Edifício Guangfu foi concluído; em 1952, a diretora Jiang Xuezhu, pois a escola ficava próxima ao Palácio Presidencial e era considerada alvo prioritário de ataques aéreos, propôs substituir o uniforme branco e saia preta por um uniforme verde-escuro, para que as alunas pudessem se camuflar ao se esconderem entre as árvores. Da seleção colonial à educação científica da Guerra Fria, até as alunas usarem poesia para satirizar as barreiras de arame farpado, sob a aura de escola de elite preserva-se o cabo de guerra entre corpos femininos, poder e memória pública.'
 category: 'History'
 date: 2026-08-26
 tags:
   [
     'Educação',
     'Arquitetura',
-    'História das Mulheres',
-    'Taipé',
-    'Patrimônio Histórico',
+    'História das mulheres',
+    'Taipei',
+    'Patrimônio histórico',
   ]
 subcategory: '社會與日常史'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
   where_it_hedges: '對於「第一」的頭銜，嚴格區分日治時期的制度定位與戰後名校聲望的形成過程。'
   whos_pushing_back: '挑戰將女子教育簡化為單純「啟蒙」或「壓迫」的二元論，呈現學生在秩序縫隙中發展出的自主性。'
 translatedFrom: 'History/北一女.md'
-sourceCommitSha: '773dc2597'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:de11aad3f14ac9df'
 sourceBodyHash: 'sha256:64f1c0f569ea5a00'
-translatedAt: '2026-09-10T20:24:58+08:00'
+translatedAt: '2026-12-16T03:23:23.939267+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A história da Taipei First Girls' High School (Escola Secundária Feminina Municipal N.º 1 de Taipé) não é apenas uma lista de escolas de prestígio, mas uma história moderna de Taiwan em miniatura. Desde 1904, como filtro para a elite japonesa, até 1933, com a conclusão do Edifício Kuang-fu; desde 1952, quando o «farda verde» nasceu da necessidade de defesa antiaérea da Guerra Fria, até hoje, como um «campus de cavalos de frísia» vizinho do Palácio Presidencial. Este campus preserva como os corpos femininos foram disciplinados, como a educação científica da Guerra Fria se desenrolou e como os estudantes, na borda do núcleo do poder, desenvolveram uma visão de mundo única.[^1] [^2]

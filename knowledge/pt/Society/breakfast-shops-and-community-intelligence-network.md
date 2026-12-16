@@ -1,14 +1,14 @@
 ---
-title: 'A senhora do café da manhã e a rede de informações da comunidade'
-description: 'Eu jurava que a senhora só ia chamar os caras bonitos, mas acabei escrevendo sobre como a senhora do café da manhã se tornou o centro de informações de toda a comunidade'
+title: 'A tia da lanchonete de café da manhã e a rede de informações da comunidade'
+description: 'Centro de informações da comunidade, a tia da lanchonete de café da manhã conta com contatos diários de alta frequência de 3 minutos, interações de baixa pressão e memória de longo prazo para lembrar preferências, ler mudanças de vida a partir dos pedidos e expressões, e depois filtrar e repassar notícias como obras, exames, demissões para quem precisa. Em 1981, a primeira lanchonete de café da manhã ocidental, Mei-er-mei, abriu as portas, e comer fora no café da manhã gradualmente se tornou rotina; até julho de 2023, havia 18.919 lanchonetes de café da manhã registradas em toda Taiwan, mais do que lojas de conveniência. Elas ecoam a teoria dos "elos fracos"; quando a entrega e a expansão em cadeia crescem, ser lembrado pela tia é exatamente a infraestrutura humana que os algoritmos dificilmente substituem, mas que está gradualmente se perdendo.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'Café da manhã',
+    'Lanchonete de café da manhã',
     'Cultura comunitária',
-    'Calor humano',
-    'Lojas de conveniência',
+    'Toque humano',
+    'Loja de conveniência',
     'Vida cotidiana',
     'Rede comunitária',
   ]
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/早餐店阿姨與社區情報網.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:832d6badc8369590'
 sourceBodyHash: 'sha256:1206ed6df571738a'
-translatedAt: '2026-10-02T00:52:49+08:00'
+translatedAt: '2026-12-16T03:29:59.910924+00:00'
 ---
 
 # A senhora do café da manhã e a rede de informações da comunidade

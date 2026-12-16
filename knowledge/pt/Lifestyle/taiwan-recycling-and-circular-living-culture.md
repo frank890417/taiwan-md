@@ -1,16 +1,16 @@
 ---
-title: 'A ilha que persegue o caminhão de lixo: Taiwan da crise do lixo ao milagre da reciclagem'
-description: 'Um lugar que nos anos 1990 tinha 400 aterros sanitários quase cheios e foi chamado de "ilha do lixo" pela mídia internacional, usou a música de Beethoven para fazer 23 milhões de pessoas perseguirem o caminhão de lixo todos os dias, e 30 anos depois superou a maioria dos países europeus em taxa de reciclagem'
+title: 'A Ilha que Persegue o Caminhão de Lixo: De uma Crise de Resíduos ao Milagre da Reciclagem em Taiwan'
+description: 'A reviravolta da ilha do lixo: em 1993, a taxa de reciclagem de Taiwan aproximava-se de zero e mais de 400 aterros sanitários estavam prestes a atingir a saturação. Desde então, com o programa "Lixo Zero no Chão" de Taipei em 1996, o sistema "Reciclagem 4 em 1" em 1997 e a implementação da "Taxa por Saco de Lixo" em Taipei em 2000, a separação e os incentivos financeiros foram integrados ao cotidiano. A obra "Para Elise" de Beethoven tornou-se o sinal para o descarte do lixo; em 2024, a taxa de reciclagem atingiu 55%, e o item de reciclagem de resíduos do EPI obteve 96,7 pontos, empatando com Singapura como o primeiro da Ásia. Isso não é apenas uma política isolada, mas uma reformulação comportamental de uma geração; contudo, controvérsias sobre a inclusão de escória na reciclagem e as dificuldades dos idosos em perseguir os caminhões lembram que o milagre ainda não chegou ao fim.'
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
   [
-    'lixo não cai no chão',
-    'reciclagem de recursos',
-    'reciclagem quatro em um',
-    'música do caminhão de lixo',
-    'Para Elisa',
-    'política ambiental',
+    'Lixo Zero no Chão',
+    'Reciclagem',
+    'Reciclagem 4 em 1',
+    'Música do Caminhão de Lixo',
+    'Para Elise',
+    'Políticas Ambientais',
     'PAYT',
   ]
 subcategory: '城市生活'
@@ -21,10 +21,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣回收與資源循環文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:692a1090832374e5'
 sourceBodyHash: 'sha256:258baccfb653bebb'
-translatedAt: '2026-08-04T14:12:36+08:00'
+translatedAt: '2026-12-16T03:46:18.316495+00:00'
 ---
 
 # A ilha que persegue o caminhão de lixo: Taiwan da crise do lixo ao milagre da reciclagem
