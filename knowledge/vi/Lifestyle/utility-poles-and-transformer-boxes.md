@@ -1,15 +1,15 @@
 ---
-title: 'Cột điện và hộp biến áp: Đài Loan treo cuộc sống hiện đại vào góc phố, cũng vẽ ký ức địa phương lên đó'
-description: 'Từ nhà máy thủy điện đầu tiên năm 1905 đến hiện nay với hạ ngầm đường dây và hộp biến áp được tô màu, thiết bị điện lực đồng thời trở thành cơ sở hạ tầng thành phố, rủi ro thảm họa và dấu hiệu định danh địa phương.'
+title: 'Cột điện và trạm biến áp: Đài Loan treo cuộc sống hiện đại lên góc phố, cũng vẽ cả ký ức địa phương lên đó'
+description: 'Những vật thể nền trong cảnh quan đường phố Đài Loan chính là các nút thắt của hệ thống đang vận hành tại mỗi khu dân cư: Kể từ khi nhà máy thủy điện đầu tiên đi vào hoạt động năm 1905, cột điện đã mang điện năng, điện thoại và đèn đường lên khắp các nẻo phố, còn trạm biến áp giúp chuyển đổi điện cao thế thành dòng 110 hoặc 220 volt dùng cho gia đình. Toàn Đài Loan có khoảng 1,39 triệu trạm biến áp, và vào năm 2019, Công ty Điện lực Đài Loan (Taipower) đã lần đầu tiên tổ chức triển lãm về chúng. Việc ngầm hóa giúp bầu trời trở nên trong lành hơn, nhưng chi phí xây dựng và bảo trì lại cao gấp khoảng 8 đến 12 lần so với đường dây trên không, với tổng chiều dài đường dây ngầm vượt quá 170.000 km. Tại Đài Nam, người ta vẽ lên những kệ sách và máy hát đĩa; tại Khoa học Nam Đài (Nansha), là hình ảnh những chú bò sữa; còn tại Ngô Khê (Wuqi) là các sinh vật biển — sự ẩn mình hay thẩm mỹ hóa đều không đồng nghĩa với việc hệ thống cung cấp điện biến mất.'
 date: 2026-08-27
 category: 'Lifestyle'
 tags:
   [
-    'cột điện',
-    'hộp biến áp',
-    'hạ ngầm đường dây điện',
-    'cảnh phố Đài Loan',
-    'cơ sở hạ tầng công cộng',
+    'Cột điện',
+    'Trạm biến áp',
+    'Ngầm hóa cáp điện',
+    'Cảnh quan đường phố Đài Loan',
+    'Tiện ích công cộng',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
@@ -17,12 +17,12 @@ readingTime: 13
 featured: false
 lastVerified: 2026-08-27
 lastHumanReview: false
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Lifestyle/電線桿與變電箱.md'
-sourceCommitSha: 'dd1ef85cd'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:3512b2f6ca0a3376'
 sourceBodyHash: 'sha256:b926dcc386105146'
-translatedAt: '2026-09-09T15:01:50+08:00'
+translatedAt: '2026-12-16T21:52:56.878700+00:00'
 ---
 
 > **Tổng quan 30 giây:** Năm 1905, nhà máy thủy điện đầu tiên của Đài Loan được khánh thành, điện lực bắt đầu từ một số ít cơ sở đi vào các thành phố và gia đình. Cột điện treo dây điện, điện thoại, đèn đường và các loại dây thông tin lên đường phố, trong khi hộp biến áp chuyển đổi điện áp cao từ lưới phân phối thành điện áp thấp mà gia đình có thể sử dụng. Chúng trông như các đồ vật đô thị, nhưng thực tế là các nút hệ thống vẫn hoạt động trong mỗi khu phố. Khi hạ ngầm dây cáp làm bầu trời sạch hơn, điện không biến mất mà chỉ chuyển sang các đường ống dưới lòng đất, hộp trên mặt đất và công việc bảo trì phức tạp hơn. Đài Bắc đưa hộp biến áp vào triển lãm, Đài Nam biến chúng thành kệ sách, tủ rau và máy hát, Tây Nam viết lên ảnh bò sữa và hộp sữa, Đài Trung Vũ Khi để các sinh vật biển và đồ điện gia dụng hàng ngày xuất hiện trên thân hộp. Bài viết này không phải để xem hộp biến áp trở nên dễ thương như thế nào, mà là để xem Đài Loan làm thế nào để sắp xếp lại một vật thể ban đầu chỉ muốn bị bỏ qua, ở giữa an toàn cung cấp điện, kỹ thuật phòng chống thảm họa, văn hóa địa phương và thẩm mỹ cảnh phố.

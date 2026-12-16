@@ -1,14 +1,14 @@
 ---
-title: 'Ngụy Triết Gia: Từ kỹ sư điện tử Đại học Quốc gia, Tiến sĩ Yale đến Chủ tịch kiêm Tổng giám đốc TSMC'
-description: 'Sinh năm 1953. Tốt nghiệp Cử nhân/Thạc sĩ Kỹ thuật Điện tử tại Đại học Quốc gia; nhận bằng Tiến sĩ Kỹ thuật Điện từ Đại học Yale. Qua Texas Instruments → STMicroelectronics → Chartered Semiconductor Manufacturing, sau đó vào TSMC năm 1998. Năm 2012, ông cùng Mark Liu làm Giám đốc Vận hành TSMC. Ngày 5/6/2018, ông kế nhiệm Phó Chủ tịch kiêm Tổng giám đốc sau khi Trương Trung Mưu nghỉ hưu. Sau khi Mark Liu nghỉ hưu vào ngày 4/6/2024, ông chính thức trở thành Chủ tịch TSMC, hiện là Chủ tịch kiêm Tổng giám đốc của công ty.'
+title: 'Ngụy Triết Gia: Từ sinh viên Điện tử Đại học Giao thông năm 1953, Tiến sĩ Yale đến Chủ tịch kiêm Tổng giám đốc TSMC'
+description: 'Vị Tổng giám đốc TSMC xuất thân là kỹ sư bán dẫn, tốt nghiệp Cử nhân và Thạc sĩ Kỹ thuật Điện tử tại Đại học Giao thông, nhận bằng Tiến sĩ Kỹ thuật Điện tại Đại học Yale. Ông từng làm việc tại Texas Instruments, STMicroelectronics và Chartered Semiconductor Singapore trước khi gia nhập TSMC vào năm 1998, trực tiếp dẫn dắt quá trình phát triển quy trình từ 90nm đến 3nm. Năm 2012, ông cùng Lưu Đức Âm đảm nhiệm vị trí Giám đốc điều hành; sau khi Trương Trung Mưu nghỉ hưu vào tháng 6 năm 2018, ông tiếp quản vai trò Phó Chủ tịch kiêm Tổng giám đốc; và vào tháng 6 năm 2024, ông chính thức trở thành Chủ tịch kiêm Tổng giám đốc sau khi Lưu Đức Âm nghỉ hưu. Tiếp nhận trọng trách sau 26 năm cống hiến đúng vào thời điểm việc xây dựng nhà máy tại Mỹ, Nhật Bản và Đức đang được đẩy mạnh đồng bộ; với nền tảng là một kỹ sư, phong cách lãnh đạo của ông thiên về sự hội tụ nội bộ trong các quyết định kỹ thuật.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Khoa học công nghệ và doanh nghiệp',
+    'Công nghệ và Doanh nghiệp',
     'TSMC',
     'Bán dẫn',
-    'Gia công wafer',
+    'Đúc chip (Wafer Foundry)',
     'Công nghệ quy trình',
   ]
 subcategory: '科技與企業'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/魏哲家.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:3d7fccce1bbb6e47'
 sourceBodyHash: 'sha256:501cc28a481912c5'
-translatedAt: '2026-11-06T16:00:38.523490+00:00'
+translatedAt: '2026-12-16T21:31:21.407049+00:00'
 ---
 
 # Ngụy Triết Gia: Từ kỹ sư điện tử Đại học Quốc gia, Tiến sĩ Yale đến Chủ tịch kiêm Tổng giám đốc TSMC

@@ -1,6 +1,6 @@
 ---
-title: 'Ngành công nghiệp robot của Đài Loan'
-description: 'Tại sao hòn đảo đứng đầu thế giới về bán dẫn lại cần phải "học bù" trong kỷ nguyên robot? Từ sự kiện khánh thành NCAIR năm 2026, nhìn lại kỳ tích và những điểm mù của ngành máy móc chính xác Đài Loan.'
+title: 'Ngành công nghiệp robot Đài Loan'
+description: 'Với đặc thù thế mạnh về linh kiện nhưng yếu về máy móc hoàn chỉnh, ngành công nghiệp robot Đài Loan đã chứng kiến sự ra đời của Trung tâm Robot AI Quốc gia (NCAIR) do ông Lại Thanh Đức khánh thành tại Shulun, Tainan vào ngày 10 tháng 4 năm 2026. Giai đoạn 2026 - 2029 sẽ có khoản đầu tư NT$20 tỷ, tập trung vào bốn lĩnh vực ứng dụng chính bao gồm chăm sóc dài hạn tại gia và các nghề nghiệp có rủi ro cao. Trong danh sách 100 robot hình người hàng đầu thế giới năm 2025 của Morgan Stanley, Đài Loan có sự góp mặt của bốn cái tên: TSMC, Foxconn, HeWo Industrial và Hiwin. Tuy nhiên, 80% khớp nối của các dòng robot hình người đỉnh cao thế giới hiện đang sử dụng bộ giảm tốc sóng hài của Nhật Bản. NCAIR không phải là bước khởi đầu mà là một quá trình bù đắp kiến thức: việc nâng cấp từ thượng nguồn chuỗi cung ứng lên thành nhà tích hợp hệ thống chính là bài học để hòn đảo này học cách tự đứng vững trên đôi chân mình.'
 date: 2026-04-11
 category: 'Technology'
 tags:
@@ -10,7 +10,7 @@ tags:
     'bán dẫn',
     'AI',
     'chuyển đổi công nghiệp',
-    'HIWIN',
+    'Hiwin',
     'NCAIR',
     '2026',
   ]
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣機器人產業.md'
-sourceCommitSha: '072283df36'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:7d9e3ed7bc5b3423'
 sourceBodyHash: 'sha256:6adfd64fad6e1f30'
-translatedAt: '2026-12-13T12:38:32.072584+00:00'
+translatedAt: '2026-12-16T22:03:34.340047+00:00'
 ---
 
 # Ngành công nghiệp robot của Đài Loan

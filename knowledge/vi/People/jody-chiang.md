@@ -1,13 +1,13 @@
 ---
-title: 'Giang Huệ: Nữ ca sĩ nhạc Đài Loan xuất thân từ Nakasi Beitou'
-description: 'Giang Huệ (tên thật là Giang Thục Huệ, sinh năm 1961 tại Cao Hùng) đã cùng gia đình chuyển đến Đài Bắc vào ban đêm khi mới 9 tuổi và bắt đầu hát rong tại các quán Nakasi ở Beitou. Năm 1992, album "Tiếng lòng sau cơn say" đã bán được 1,16 triệu bản tại Đài Loan, là album nhạc Đài Loan duy nhất phá mốc triệu bản theo ghi chép chính thức. Bà đã liên tiếp giành giải Nữ ca sĩ xuất sắc nhất dòng nhạc Đài Loan tại Giải thưởng Âm nhạc Golden Melody trong bốn kỳ từ năm 2000 đến 2003. Sau khi ngừng hát vào năm 2015, bà đã tái xuất tại đêm hội Quốc khánh ở sân vận động Đại Cự Đàm vào năm 2024.'
+title: 'Giang Huệ: Ca sĩ nhạc Đài Loan xuất thân từ Nakasi Beitou'
+description: 'Nữ ca sĩ nhạc Đài Loan xuất thân từ dòng nhạc Nakasi tại Bắc Đầu, năm 9 tuổi đã cùng gia đình chuyển đến Đài Bắc để hát rong. Năm 1992, album "Tiếng lòng sau cơn say" đã bán được 1,16 triệu bản tại Đài Loan và hơn 3 triệu bản trên toàn thế giới, là album nhạc Đài Loan duy nhất phá mốc triệu bản theo các kỷ lục chính thức. Từ năm 2000 đến 2003, cô liên tiếp giành giải Nữ ca sĩ xuất sắc nhất dòng nhạc phương ngữ hoặc nhạc Đài Loan tại Giải thưởng Âm nhạc Kim Khúc bốn năm liền; ca khúc "Sau nhà" có lượt yêu cầu hát trên KTV vượt quá 7 triệu lần. Năm 2015, cô tuyên bố ngừng ca hát và phong ấn chiếc micro trong hộp pha lê. Đến năm 2024, cô mới xác nhận đã được chẩn đoán mắc ung thư ngay trước thềm buổi hòa nhạc, và sẽ tái xuất tại đêm hội Quốc khánh ở Đại Cự Đàm vào tháng 10 cùng năm.'
 date: 2026-03-28
 category: 'People'
 tags:
   [
     'Giang Huệ',
     'Nhạc Pop Đài Loan',
-    'Giải thưởng Golden Melody',
+    'Giải thưởng Kim Khúc',
     'Nakasi Beitou',
     'Văn hóa Đài Loan',
   ]
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 3
 curation: 'incubating'
 translatedFrom: 'People/江蕙.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:96851634cab2df15'
 sourceBodyHash: 'sha256:2198acf02b5a4cd9'
-translatedAt: '2026-11-02T03:31:51.663177+00:00'
+translatedAt: '2026-12-16T21:43:33.002746+00:00'
 ---
 
 # Giang Huệ: Xuất thân từ Nakasi, sở hữu album nhạc Đài ngữ duy nhất vượt mốc triệu bản

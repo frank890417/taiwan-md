@@ -1,15 +1,15 @@
 ---
 title: 'Quế Luân Mễ'
-description: 'Sinh năm 1983, tốt nghiệp hệ Pháp văn Đại học Tam Giang; năm 2002 ra mắt với phim "Cánh Cửa Xanh" của Đỗ Trí Ngôn; năm 2007 được công chúng biết đến rộng rãi nhờ "Bí Mật Không Thể Nói", năm 2012 giành giải Nữ diễn viên chính xuất sắc nhất tại Giải Mã Ngựa Vàng và Liên hoan phim Châu Á - Thái Bình Dương với "Nữ Bạn - Nam Bạn", và bước vào các liên hoan phim quốc tế nhờ các tác phẩm như "Pháo Hoa Ban Ngày", là nữ diễn viên đại diện cho dòng phim nghệ thuật của làng điện ảnh Đài Loan.'
+description: 'Nữ diễn viên phim nghệ thuật, tốt nghiệp khoa Ngôn ngữ và Văn học Pháp tại Đại học Tam Giang. Cô ra mắt vào năm 2002 với bộ phim "Blue Gate Crossing" của hãng Yi Chih Yen, trở nên nổi tiếng rộng rãi qua vai chính trong phim "Secret" của Châu Kiệt Luân vào năm 2007. Năm 2012, cô giành giải Nữ diễn viên chính xuất sắc nhất tại Giải Kim Mã lần thứ 49 và Giải Ảnh đế Á Châu - Thái Bình Dương lần thứ 55 với phim "Girlfriend, Boyfriend". Sau đó, cô tiến ra các liên hoan phim quốc tế qua tác phẩm "Black Coal, Thin Ice" từng đoạt giải Gấu Vàng tại Liên hoan phim Berlin. Cô cũng có ba năm liên tiếp được đề cử Nữ diễn viên chính xuất sắc nhất tại Giải Kim Mã và đến năm 2020 lại lần thứ tư nhận đề cử với phim "Legs". Ngoài đời thực, cô luôn tích cực tham gia các hoạt động từ phong trào phản đối hạt nhân đến bảo vệ quyền lợi cho người vô gia cư.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Quế Luân Mễ',
     'Diễn viên',
-    'Bí Mật Không Thể Nói',
+    'Secret',
     'Liên hoan phim quốc tế',
-    'Diễn viên thực lực',
+    'Diễn xuất thực lực',
   ]
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/桂綸鎂.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:e251e2c4f0adef8b'
 sourceBodyHash: 'sha256:5d6fb52db605d429'
-translatedAt: '2026-10-22T10:42:00.496636+00:00'
+translatedAt: '2026-12-16T21:38:12.106108+00:00'
 ---
 
 # Quý Luân Mặc: Nữ diễn viên diễn xuất kín đáo, kiên cường

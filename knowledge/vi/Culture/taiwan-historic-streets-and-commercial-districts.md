@@ -1,19 +1,20 @@
 ---
-title: 'Văn hóa phố cổ và các khu thương mại lịch sử của Đài Loan'
-description: 'Từ những cảng nhộn nhịp thời Thanh tới các toà nhà kiểu barroco thời Nhật trị, phố cổ Đài Loan là một bài viết về lịch sử khu dân cư được ghi lại bằng gạch vát'
+title: 'Văn hóa phố cổ và các khu thương mại tại Đài Loan'
+description: "Một cuốn sử dân gian được viết nên từ gạch ngói, với hơn 30 con phố cổ được bảo tồn tốt trên khắp Đài Loan: thời nhà Thanh, sự hưng thịnh của 'Nhất Phủ, Nhị Lộc, Tam Mông Giáp' gắn liền với các thương cảng; thời Nhật thuộc, các dự án 'Cải tạo đô thị' đã khiến những ngôi nhà phố Phúc Kiến khoác lên mình mặt tiền phong cách Baroque, tạo nên diện mạo 'Baroque kiểu Đài Loan'; phố Đệ Hóa bắt đầu giao thương từ năm 1851, sớm hơn việc xây dựng thành phố Đài Bắc hơn ba mươi năm; vùng Cửu Phần từng suy tàn đã hồi sinh nhờ bộ phim 'A City of Sadness' giành giải Sư tử vàng tại Venice năm 1989. Thách thức lớn nhất hiện nay là sự đồng nhất hóa thương mại — khi món xúc xích và mực nướng xuất hiện khắp nơi, khiến các phố cổ dần trở thành những khu chợ đêm mang lớp vỏ lịch sử; việc bảo tồn thực sự không nằm ở việc đóng băng thời gian, mà là để các khu phố tiếp tục duy trì nhịp sống của con người."
 date: 2026-03-20
 category: 'Culture'
-tags: ['phố cổ', 'khu lịch sử', 'bảo tồn văn hóa', 'du lịch', 'kiến trúc']
+tags:
+  ['phố cổ', 'khu di tích lịch sử', 'bảo tồn văn hóa', 'du lịch', 'kiến trúc']
 subcategory: '老街與商圈'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Culture/台灣老街文化與商業街區.md'
-sourceCommitSha: 'fa2ca2e8e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fa410e59dc40cf80'
 sourceBodyHash: 'sha256:4c28ceadc8ee9c09'
-translatedAt: '2026-08-09T09:26:48+08:00'
+translatedAt: '2026-12-16T21:58:49.163761+00:00'
 ---
 
 # Văn hóa phố cổ và các khu thương mại lịch sử của Đài Loan

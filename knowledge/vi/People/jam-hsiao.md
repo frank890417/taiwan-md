@@ -1,16 +1,16 @@
 ---
-title: 'Tiêu Kính Đằng (Jam Hsiao)'
-description: 'Bắt đầu hát tại các phòng trà từ năm 17 tuổi, trở nên nổi tiếng nhờ chương trình "Super Star Avenue" năm 2007 và phát hành album đầu tay vào năm 2008. Năm 2013, anh giành giải Nam ca sĩ nhạc Phổ thông xuất sắc nhất tại Giải Kim Khúc.'
+title: 'Tiêu Kính Đằng'
+description: 'Ca sĩ gốc Hualien, từ 17 tuổi bắt đầu hát thường xuyên tại các nhà hàng dân ca, năm 2007 nổ danh nhờ phần thi đấu thử thách trong chương trình "Siêu cấp Tinh thần Đại đạo", năm sau phát hành album đầu tay lọt vào đề cử Giải Quả Cầu Ca sĩ mới xuất sắc nhất, năm 2013 với album "Nhân danh tình yêu" giành Giải Quả Cầu lần thứ 24 Ca sĩ nam tiếng Hoa xuất sắc nhất. Sau đó thành lập ban nhạc LION được đề cử Ban nhạc xuất sắc nhất, đóng vai chính phim điện ảnh giành Giải Phim Kim Tượng Hong Kong Nam diễn viên mới xuất sắc nhất, và lâu dài tổ chức các tour diễn hai bờ; giai đoạn 2021-2024 nhiều lần phát biểu liên quan đến nhận diện Trung Quốc, gây tranh cãi tại hai bờ.'
 date: 2026-03-23
 category: 'People'
 tags:
   [
     'Âm nhạc',
-    'Nhạc Pop',
+    'Nhạc pop',
     'Nhạc Jazz',
-    'Super Star Avenue',
-    'Giải Kim Khúc',
-    'Vũ Thần',
+    'Siêu cấp Tinh thần Đại đạo',
+    'Giải Quả Cầu',
+    'Thần mưa',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/蕭敬騰.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:355b524dbf4c0a8b'
 sourceBodyHash: 'sha256:ece7571131b43018'
-translatedAt: '2026-11-23T10:50:20+08:00'
+translatedAt: '2026-12-16T21:48:18.955359+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Tiêu Kính Đằng (Jam Hsiao) sinh năm 1987 tại Hoa Liên, bắt đầu hát tại các phòng trà dân ca từ năm 17 tuổi. Anh trở nên nổi tiếng nhờ chuyên mục "Thách đấu" trong chương trình "Super Star Avenue" vào năm 2007, và ký hợp đồng với Warner Music để phát hành album đầu tay vào năm sau đó. Năm 2013, anh giành giải Nam ca sĩ nhạc Phổ thông xuất sắc nhất tại Giải Kim Khúc với ca khúc "Nhân danh tình yêu" (以愛之名). Sau đó, anh tiếp tục phát triển sự nghiệp với ban nhạc, điện ảnh, làm giám khảo truyền hình và tổ chức nhiều chuyến lưu diễn xuyên eo biển.
