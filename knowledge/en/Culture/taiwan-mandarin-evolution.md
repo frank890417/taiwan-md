@@ -1,15 +1,15 @@
 ---
-title: 'The Evolution of Taiwan Mandarin — Four Centuries of Linguistic Stratigraphy'
-description: "How many layers of history hide inside a single bento box? Follow this word's journey to explore the language that has grown naturally on this island over four hundred years."
+title: 'The Evolution of Taiwanese Mandarin: Four Centuries of Linguistic Stratigraphy'
+description: 'Taiwanese Mandarin is not a product of policy design, but rather a linguistic stratigraphy accumulated from four hundred years of island life: Austronesian place names, Hokkien and Hakka vocabulary, and Japanese loanwords are layered upon one another. Terms like "biandao" (bento) and "obasan" represent the infiltration during the fifty years of Japanese rule from 1895 to 1945; the divergence between "biandao" vs. "hefan" (boxed lunch) or "pinzhi" (quality) vs. "zhiliang" (mass/quality) occurred during those five decades. The use of the word "you" in sentence structures like "Wo you chifan le" (I have eaten) is a grammatical imprint left by Taiwanese Hokkien at the substratum level. After 1949, dictionaries from both sides of the Strait diverged, with over 300 common vocabulary entries now differing. The emergence of "language police" in the internet era shows that many Taiwanese people are beginning to realize where the language they speak actually comes from.'
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'Taiwan Mandarin',
-    'language evolution',
-    'Japanese loanwords',
-    'cross-Strait terminology',
-    'language identity',
+    'Taiwanese Mandarin',
+    'Linguistic Evolution',
+    'Japanese Loanwords',
+    'Cross-Strait Terminology',
+    'Linguistic Identity',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣華語的演化.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:2b37211d946c848c'
 sourceBodyHash: 'sha256:0b62bbb2f4c7cd6b'
-translatedAt: '2026-11-05T16:46:59+08:00'
+translatedAt: '2026-12-16T11:12:38.101569+00:00'
 ---
 
 > **30-second overview:** Why does the Chinese spoken in Taiwan sound the way it does? It is not the result of policy design, but the linguistic strata naturally deposited by four centuries of island life. From the place names left by the Dutch, through fifty years of Japanese loanword permeation, the 1949 vocabulary divergence, to the internet-era language tug-of-war — every layer is a trace of real life, not a political stance.

@@ -1,16 +1,16 @@
 ---
-title: 'Zoos and the Ethics of Display Animals'
-description: "From elephants in cages to Xpark's jellyfish wall—Taiwan is redefining the relationship between humans and displayed animals."
+title: 'Zoos and the Ethics of Performing Animals'
+description: 'Taiwan''s issues regarding performing animals are undergoing their greatest ideological revolution in a century: from the iron cage displays of Taipei Zoo in 1914 and Hsinchu Zoo''s "cage-free" renovation in 2019, to the welfare controversies ignited by Xpark''s opening in 2020. Only two cetacean performance operators remain in Taiwan, with permits expiring in 2026; while Farglory is transforming into a dolphin sanctuary, Yehliu bred small dolphins in 2024 and was fined only NT$10,000. Since the "Regulations Governing the Management of Animal Performances" were established in 2016, there have been fewer than 20 animal welfare inspectors in Taiwan, and animals remain legally classified as "objects." Moving from cages toward coexistence is a test of how Taiwan treats the lives on display.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'Zoo',
-    'display animals',
-    'animal welfare',
+    'Performing Animals',
+    'Animal Welfare',
     'Xpark',
     'Taipei Zoo',
-    'animal ethics',
+    'Animal Ethics',
     'Hsinchu Zoo',
   ]
 subcategory: '動物與倫理'
@@ -22,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/動物園與展演動物倫理.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b076489bbe1ed9ab'
 sourceBodyHash: 'sha256:22cb1d3079c57386'
-translatedAt: '2026-12-13T09:10:01+08:00'
+translatedAt: '2026-12-16T11:03:44.499987+00:00'
 ---
 
 # Zoos and the Ethics of Display Animals

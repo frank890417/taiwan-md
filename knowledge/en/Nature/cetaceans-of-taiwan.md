@@ -1,17 +1,17 @@
 ---
-title: "Taiwan's Cetaceans"
-description: 'Habitat for one-third of global cetacean species—how did Taiwan transform from whaling to whale-watching to become a hub for marine ecological research?'
+title: 'Cetaceans of Taiwan'
+description: "Surrounded by sea on all sides, 33 species of cetaceans have been recorded in the waters around Taiwan, accounting for about one-third of the world's 90+ species: the Kuroshio Current in the east nourishes deep-diving sperm whales, while the continental shelf in the west is home to the critically endangered Indo-Pacific humpback dolphin (locally known as 'Mazu fish'), with local estimates suggesting only about 45 to 50 individuals remain in the entire population. From the start of commercial whaling by the Japanese in 1913 and its prohibition under international pressure in 1981, to cetaceans being listed as protected species in 1990 and the maiden voyage of the first whale-watching boat 'Sea Whale' in 1997, this island's attitude toward cetaceans is shifting from exploiting the ocean to approaching and protecting it."
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
     'Taiwan',
-    'cetaceans',
-    'ocean',
-    'nature',
-    'conservation',
-    'whale-watching',
-    'Indo-Pacific humpback dolphin',
+    'Cetaceans',
+    'Ocean',
+    'Nature',
+    'Conservation',
+    'Whale Watching',
+    'Indo-Pacific Humpback Dolphin',
     'Kuroshio Current',
   ]
 subcategory: '野生動物'
@@ -23,10 +23,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/臺灣的鯨豚.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:25aeb2d906c8c30f'
 sourceBodyHash: 'sha256:de417ec564a13cee'
-translatedAt: '2026-10-21T12:32:39+08:00'
+translatedAt: '2026-12-16T11:16:09.907980+00:00'
 ---
 
 # Taiwan's Cetaceans

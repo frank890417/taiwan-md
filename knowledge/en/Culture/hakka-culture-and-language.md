@@ -1,30 +1,30 @@
 ---
 title: 'Hakka Culture and Language'
-description: 'In 1988, a group of people marched with a photo of Sun Yat-sen wearing a mask, fighting for the right to speak their mother tongue — they won, but the language is still disappearing'
+description: 'A three-hundred-year experiment in survival: in 1988, nearly ten thousand Hakka people took to the streets carrying photos of Sun Yat-sen wearing a mask to "return our mother tongue." Five years later, restrictions on dialects were removed from the Broadcasting and Television Act; thirty years later, Hakka became a national language. A 2021 survey showed that among the 4.669 million people who identify as Hakka, only 38.3% can speak the language, though listening comprehension among teenagers aged 13 to 18 has risen for the first time in 20 years. From the makeshift democracy of Liupeng and the transformation of "hard neck" (resilience) from an insult into a political badge of honor, to Lin Sheng-xiang turning Hakka into Golden Melody Award-winning rock, it ultimately poses a question no one dares to answer: Is Hakka culture still Hakka culture without its language?'
+date: 2026-03-24
 category: 'Culture'
 tags:
   [
     'Hakka',
-    'language',
-    'culture',
-    'hard-neck spirit',
-    'Liudui',
-    'Return Our Mother Tongue Movement',
+    'Language',
+    'Culture',
+    'Hard Neck Spirit',
+    'Liupeng',
+    'Return My Mother Tongue Movement',
   ]
 subcategory: '族群文化'
-date: 2026-03-24
 author: 'Taiwan.md'
 featured: false
-readingTime: 14
 lastVerified: 2026-04-05
 lastHumanReview: false
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/客家文化與語言.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b03d6ffbe269bd62'
 sourceBodyHash: 'sha256:b5324c6cea623600'
-translatedAt: '2026-07-06'
+translatedAt: '2026-12-16T10:55:55.297727+00:00'
 ---
 
 # Hakka Culture and Language

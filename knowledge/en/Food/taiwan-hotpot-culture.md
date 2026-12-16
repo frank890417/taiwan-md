@@ -1,9 +1,9 @@
 ---
-title: "Taiwan Hotpot: An Island Palate's Evolution History, One Pot at a Time"
-description: "From a symbol of civilization in the colonial era to today's national comfort food, Taiwan hotpot is not only a story of evolving taste buds — it is a reflection of social change and ethnic fusion."
+title: "Taiwanese Hot Pot: The Evolution of an Island's Soul in a Single Pot"
+description: 'A beloved national comfort food with an annual output value reaching tens of billions. In 1926, Yu Shuishèng from Gangshan began selling mutton using a shoulder pole, leading to the opening of Daxin Mutton Hot Pot, one of the oldest existing Taiwanese-style hot pot restaurants. During the Japanese colonial period, Sukiyaki became a widespread trend and was regarded as a "civilized food." After 1949, immigrants from various provinces introduced spicy hot pot and Dabianlu, while Teochew Shacha sauce underwent "localization" to become the soul of dipping sauces. In 1979, Chiang Lu-ning, the personal chef of Chiang Kai-shek, opened Ning Ji, Taiwan''s first spicy hot pot restaurant; in 1981, Tianxi Mini Hot Pot ushered in the era of individual servings. The evolution of hot pot is a microcosm of the island''s social changes and ethnic integration.'
 date: 2026-04-18
 category: 'Food'
-tags: ['hotpot', 'Taiwanese food', 'satay sauce', 'food culture']
+tags: ['hot pot', 'Taiwanese cuisine', 'shacha sauce', 'food culture']
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/台灣火鍋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:94b3cc7ad435a8c7'
 sourceBodyHash: 'sha256:e301e6416dd3bfb4'
-translatedAt: '2026-11-05T05:26:11.037500+00:00'
+translatedAt: '2026-12-16T11:19:22.357626+00:00'
 ---
 
 > **30-second overview:** Taiwan's hotpot market generates annual revenue in the tens of billions of NT dollars. It is not only a national comfort food for warming up in winter but also a dining culture suitable for all four seasons. From the "sukiyaki" of the Japanese colonial era to the diverse pot dishes that post-war immigrants brought from across China, to today's individual small hotpots and premium pot restaurants, the evolution of Taiwan hotpot reflects the island's social changes and ethnic fusion, ultimately simmering into a "Taiwanese flavor" unlike any other.

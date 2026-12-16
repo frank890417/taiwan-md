@@ -1,17 +1,17 @@
 ---
 title: "Taiwan's Coffee Industry"
-description: 'From 100 seedlings at Deji Trading in 1884 to the inaugural Cup of Excellence in 2024, how an island built a coffee kingdom importing 43,000 metric tons annually over 140 years.'
+description: "A consumption powerhouse that produces almost no coffee beans itself, with local production at approximately 800 metric tons per year while imports reach 43,000 metric tons, making local production only 1.8% of the total. From the introduction of 100 seedlings by Deji Trading Company in 1884 and a cultivation area of nearly 1,000 hectares in 1942, to becoming the 17th country globally to host the Cup of Excellence in 2024, Taiwan has walked a path of evolving taste over 140 years. In 2016, Wu Jen-lin became Taiwan's first World Coffee Masters champion; Louisa Coffee surpassed Starbucks in store count in 2019, and 7-11's City Cafe had already reached annual sales of 280 million cups as early as 2015. With an annual consumption of 2.85 billion cups across Taiwan, purchasing power drives productivity, and taste defines competitiveness."
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'Coffee',
-    'Gukeng Coffee',
-    'Alishan Coffee',
+    'coffee',
+    'Gukeng coffee',
+    'Alishan coffee',
     'Simple Kaffa',
-    'Third Wave Coffee',
+    'Third wave coffee',
     'Cup of Excellence',
-    'Convenience Store Coffee',
+    'Convenience store coffee',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Food/台灣咖啡產業.md'
-sourceCommitSha: '2ce8b5e2a9'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:62e19be116816b0d'
 sourceBodyHash: 'sha256:4c6edcaca7eb6ea9'
-translatedAt: '2026-12-14T09:23:59+08:00'
+translatedAt: '2026-12-16T10:58:34.145531+00:00'
 ---
 
 # Taiwan's Coffee Industry

@@ -1,15 +1,15 @@
 ---
-title: "Taiwan's Music Festival Culture: Why One Island Needs So Many Outdoor Parties"
-description: "From a stage set up by two Americans on Kenting Beach in 1995 to over 50 festivals across the island annually, Taiwan's festival density is among the highest in the world."
+title: "Taiwan's Music Festival Culture: Why an Island Needs So Many Outdoor Parties"
+description: "With over 50 collective rituals held annually, Taiwan's music festival scene began in 1995 with two Americans organizing Spring Scream in Kenting. In 2000, the government took the baton to host the Fulong Ocean Music Festival, and in 2006, Changco Lin, lead singer of Mayday, launched Megaport Festival in Kaohsiung. For an island of only 36,000 square kilometers, this density is extraordinary globally, driven by post-martial law cultural energy, urban identity, and an independent music ecosystem. While Spring Scream ended in 2019, the student-run Awakening Festival went bankrupt, and Megaport faced hiatuses, new festivals have emerged post-pandemic: the impulse to host these festivals isn't a commercial calculation, but young people confirming they are alive through outdoor experiences."
 date: 2026-03-29
 category: 'Music'
 tags:
   [
     'Music Festivals',
     'Spring Scream',
-    'Hohaiyan Rock Festival',
+    'Ocean Music Festival',
     'Megaport Festival',
-    'Indie Music',
+    'Independent Music',
     'Youth Culture',
   ]
 subcategory: '獨立與搖滾'
@@ -21,10 +21,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂祭文化.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fcba920b4b1dd60a'
 sourceBodyHash: 'sha256:196678b77f10940a'
-translatedAt: '2026-12-02T14:53:08+08:00'
+translatedAt: '2026-12-16T10:52:36.845904+00:00'
 ---
 
 **Taiwan's music festival culture began in 1995 with a makeshift stage erected by two Americans on Kenting Beach. Over thirty years, it has evolved into distinct "species" such as Spring Scream, Hohaiyan Rock Festival, and Megaport Festival. By the 2020s, this island—smaller than the Netherlands—hosts over 50 music festivals every year. This scale cannot be explained by market demand alone; it is closer to a collective ritual: a way for an entire generation to find their voice outdoors.**

@@ -1,27 +1,29 @@
 ---
-title: 'Taiwan KTV Culture: From Holiday and Cashbox to the Era of Private Room Socializing'
-description: "Explore the development of Taiwan's KTV culture, from the Japanese-imported karaoke to the localized private room culture, the competitive era of Holiday and Cashbox, how song request charts became indicators of popular culture, and the post‑pandemic challenges of industry transformation."
+title: 'Taiwanese KTV Culture: From Holiday and Cashbox to the Evolution of Private Room Socializing'
+description: 'Taiwan''s unique private room socializing began when karaoke was introduced from Japan in the 1980s. Cashbox started on Linsen North Road in 1989, while Holiday KTV established the chain model with private rooms and hourly billing in 1993. By the late 1990s, there were over 200,000 private rooms across Taiwan, with annual revenues exceeding NT$50 billion; the credibility of song charts even surpassed record sales charts, influencing the production strategies of record companies. In 2019, the two industry giants announced a merger, and in 2020, the COVID-19 pandemic dealt a heavy blow to the industry, forcing operators to pivot toward hybrid and digital models. In Taiwan, KTV acts more like a "social buffer," as the need to use songs as an icebreaker will not be replaced by streaming platforms.'
 date: 2026-03-19
 category: 'Music'
 tags:
-  - 'KTV Culture'
-  - 'Karaoke'
-  - 'Holiday'
-  - 'Cashbox'
-  - 'Private Room Culture'
-  - 'Pop Music'
-  - 'Social Culture'
+  [
+    'KTV culture',
+    'Karaoke',
+    'Holiday KTV',
+    'Cashbox KTV',
+    'Private room culture',
+    'Pop music',
+    'Social culture',
+  ]
 subcategory: '音樂產業'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
-translatedFrom: Music/台灣KTV文化.md
-sourceCommitSha: 'db263367'
+translatedFrom: 'Music/台灣KTV文化.md'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:ca4313d4abe8702e'
 sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: 2026-05-18T05:08:07+08:00
+translatedAt: '2026-12-16T10:49:29.412630+00:00'
 ---
 
 # Taiwan KTV Culture: From Holiday and Cashbox to the Era of Private Room Socializing

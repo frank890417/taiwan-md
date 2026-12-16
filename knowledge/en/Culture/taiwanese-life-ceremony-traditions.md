@@ -1,29 +1,29 @@
 ---
-title: 'Taiwanese Weddings, Funerals, and Life Ceremonies'
-description: 'From the Twelve Betrothal Gifts to the culture of outdoor banquet feasts, explore how Taiwanese life ceremonies find balance between tradition and modernity'
+title: 'Taiwanese Life Rituals: Weddings, Funerals, and Celebrations'
+description: "The social fabric of Taiwan is woven through red and white envelopes, using rituals to mark life's milestones: the first birthday 'Zhuazhou' ceremony, Tainan's traditional sixteenth birthday on the seventh day of the seventh lunar month, the twelve rites of engagement, banquet feasts (Ban-tō), and funeral send-offs. These customs are primarily Hoklo in nature, integrating Hakka, Indigenous, and Mainlander traditions. While cremation rates now exceed 90% and advance directives have become common since the 1990s, the Ban-tō feast became widespread during the economic boom of the 1970s. Behind the amounts in red envelopes lies a shared social calculus of relationships. These rituals serve as an entry point to understanding how interpersonal connections function in Taiwan: while forms may simplify, the principles of social obligation and righteousness remain timeless."
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '節慶與禮俗'
 tags:
   [
-    'Wedding',
-    'Funeral',
-    'Life Ceremonies',
-    'Outdoor Banquet Culture',
+    'Weddings',
+    'Funerals',
+    'Life Rituals',
+    'Ban-tō Culture',
     'Traditional Customs',
     'Modern Transformation',
   ]
+subcategory: '節慶與禮俗'
+author: 'Taiwan.md'
+difficulty: 'beginner'
 readingTime: 14
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
 translatedFrom: 'Culture/台灣婚喪喜慶與人生禮俗.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:23a33f282c63dd9f'
 sourceBodyHash: 'sha256:b2520a23c500cf3f'
-translatedAt: '2026-05-17T05:34:48+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-16T10:43:30.675452+00:00'
 ---
 
 # Taiwanese Weddings, Funerals, and Life Ceremonies

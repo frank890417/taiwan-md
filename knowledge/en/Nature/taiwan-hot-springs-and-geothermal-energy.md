@@ -1,17 +1,17 @@
 ---
-title: 'Taiwan Hot Springs and Geothermal Energy'
-description: "From a failed geothermal plant to the world's only Hokutolite mineral: How one island turned underground fire into healing and green electricity"
+title: "Taiwan's Hot Springs and Geothermal Energy"
+description: 'Taiwan boasts one of the highest densities of hot springs in the world, with 128 locations across the island. It is also home to "Beitou Stone," the only mineral among the world''s 4,000+ types named after a place in Taiwan. The Qingshui Geothermal Power Plant, built in 1981, closed in 1993 due to scaling in its pipelines; after nearly 30 years of silence, it restarted in 2021, becoming Taiwan''s largest geothermal plant with a capacity of 4.2MW. Meanwhile, Green Island''s Asahi Hot Spring is one of only three undersea hot springs in the world. With an estimated geothermal potential of approximately 30GW and less than 1% currently developed, this century-long dialogue between the island and its subterranean fire—ranging from indigenous healing wisdom to green energy hope in the net-zero era—is still being written.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'hot springs',
-    'geothermal energy',
-    'Hokutolite',
-    'Green Island Zhaori Hot Springs',
+    'Hot Springs',
+    'Geothermal Power Generation',
+    'Beitou Stone',
+    'Green Island Asahi Hot Spring',
     'Qingshui Geothermal Power Plant',
-    'geology',
-    'spa culture',
+    'Geological Science',
+    'Hot Spring Culture',
   ]
 subcategory: '地質與地熱'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣溫泉與地熱.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:5616eb944eda27e1'
 sourceBodyHash: 'sha256:9f12a58ad47b2325'
-translatedAt: '2026-12-02T12:19:32.517653+00:00'
+translatedAt: '2026-12-16T11:06:44.656292+00:00'
 ---
 
 # Taiwan Hot Springs and Geothermal Energy
