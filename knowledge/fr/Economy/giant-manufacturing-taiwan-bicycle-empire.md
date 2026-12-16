@@ -1,6 +1,6 @@
 ---
 title: 'Entreprise taïwanaise : Giant Manufacturing'
-description: "De l'esclave de la sous-traitance rejeté par les géants américains à l'empire invisible dictant les standards mondiaux du vélo."
+description: "L'un des deux géants du secteur du vélo à Taïwan, Giant Manufacturing a été fondée en 1972 par Liu Jing-biao à Dajia, Taichung. En 1981, l'entreprise a créé sa propre marque, Giant, sans en informer son client Schwinn. En 1987, suite à la rupture de contrat avec Schwinn qui s'est tournée vers des fabricants chinois, le chiffre d'affaires de Giant a dépassé pour la première fois celui de la sous-traitance ; cet abandon a marqué le début de sa métamorphose, passant du statut de simple sous-traitant à celui de créateur de normes. En 2003, en s'alliant avec son concurrent Merida pour former l'A-Team, Giant a fait grimper le prix unitaire moyen des exportations de vélos taïwanais de 200 USD à 400 USD. En 2024, Giant produit 6 millions de vélos par an et ses propres marques représentent désormais plus de 80 % de son chiffre d'affaires. Lorsque le monde entier roule en Giant, il utilise les standards établis par Taïwan."
 date: 2026-03-22
 category: 'Economy'
 tags:
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：巨大機械.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:0512df5888e9b564'
 sourceBodyHash: 'sha256:354f2116c1f482fb'
-translatedAt: '2026-11-24T11:37:46+08:00'
+translatedAt: '2026-12-16T09:24:52.175353+00:00'
 ---
 
 # Entreprise taïwanaise : Giant Manufacturing

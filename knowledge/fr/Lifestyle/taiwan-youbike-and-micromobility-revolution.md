@@ -1,9 +1,9 @@
 ---
-title: 'La culture YouBike à Taïwan et la révolution de la micromobilité urbaine'
-description: "Du « dernier kilomètre » à l'infrastructure du quotidien, comment YouBike a transformé les habitudes de déplacement et la perception du temps dans les villes taïwanaises grâce à des tarifs modiques, des stations denses et une redistribution en temps réel."
+title: 'La culture YouBike et la révolution de la micro-mobilité urbaine à Taïwan'
+description: "Le système de vélos en libre-service des villes taïwanaises est passé du rôle de simple complément pour assurer le dernier kilomètre du métro à celui d'option par défaut pour les trajets quotidiens : en 2023, Taipei a atteint 46 millions de locations, et en mars 2024, un nouveau record de 207 000 locations par jour a été établi. L'introduction d'un tarif débutant à NT$5 a entraîné une baisse de 14 % des locations en semaine et de 43 % le week-end, faisant chuter le taux de rotation de 10,4 à 8,0 ; après le rétablissement de la gratuité pour les 30 premières minutes, le nombre quotidien s'est de nouveau rapproché ou a dépassé les 190 000 utilisateurs. Bien que le taux de présence des vélos soit d'environ 90 %, les usagers ne parviennent souvent pas à en emprunter, la moyenne ne suffisant pas à couvrir les pics de demande de 10 minutes. Lorsque le vélo devient une infrastructure de base, ce que la ville doit redistribuer, c'est la minute dont chaque citoyen a besoin."
 date: 2026-04-14
 category: 'Lifestyle'
-tags: ['YouBike', 'transport urbain', 'mobilité douce', 'micromobilité']
+tags: ['YouBike', 'transport urbain', 'transport vert', 'micro-mobilité']
 subcategory: '交通與移動'
 author: 'Wilson Chen'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Lifestyle/台灣YouBike文化與城市微交通革命.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:71377fcdfb99db3b'
 sourceBodyHash: 'sha256:b4c2bbb618fa4629'
-translatedAt: '2026-11-04T18:10:57.960217+00:00'
+translatedAt: '2026-12-16T09:57:24.192056+00:00'
 ---
 
 > **Vue d''ensemble en 30 secondes :**

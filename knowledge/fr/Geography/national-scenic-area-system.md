@@ -1,15 +1,15 @@
 ---
-title: 'Le système des parcs nationaux de Taïwan'
-description: 'Une expérimentation prioritaire sous l’étiquette « national » : comment 13 sites de beauté traversent la corde entre protection et développement'
+title: 'Système des zones paysagères nationales de Taïwan'
+description: "Le système des zones paysagères nationales, axé principalement sur le développement touristique, a débuté en 1984 par le cap Nord-Est. Aujourd'hui, il couvre environ 700 000 hectares répartis sur 13 zones terrestres et maritimes, dont 11 ont été créées entre 1995 et 2005. Contrairement aux parcs nationaux qui privilégient la conservation écologique, ces zones sont gérées par l'Administration du Tourisme du Ministère des Transports et de la Communication, avec pour mission première le tourisme : en 2023, Alishan a attiré 5,47 millions de visiteurs, générant environ NT$ 11,8 milliards de revenus touristiques ; à Qingjing, sur 134 maisons d'hôtes, seules 34 sont légales, et les eaux usées sont directement rejetées dans la rivière Zhuoshui. Concilier rentabilité et protection est le plus grand défi de gestion du tourisme taïwanais depuis 40 ans."
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'parcs nationaux',
-    'politique touristique',
-    'protection de l’environnement',
-    'tourisme durable',
-    'aménagement du territoire',
+    'Zones paysagères nationales',
+    'Politique touristique',
+    "Conservation de l'environnement",
+    'Tourisme durable',
+    'Planification territoriale',
   ]
 subcategory: '生態地理'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣國家風景區系統.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:843b11dd2d549d80'
 sourceBodyHash: 'sha256:4e1aac3f956352d4'
-translatedAt: '2026-10-08T09:35:13+08:00'
+translatedAt: '2026-12-16T09:43:07.209352+00:00'
 ---
 
 # Le système des parcs nationaux de Taïwan

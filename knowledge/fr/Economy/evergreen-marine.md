@@ -1,21 +1,28 @@
 ---
 title: 'Entreprise taïwanaise : Evergreen Marine'
-description: "Un cargo d'occasion de 15 ans, un trône mondial décroché 17 ans plus tard — et un testament qui a déchiré un empire"
+description: "Une compagnie maritime fondée par le fils d'un charpentier. En 1968, Chang Yung-fa a débuté avec un cargo d'occasion âgé de 15 ans. En 1975, il a lancé la première ligne régulière de conteneurs de Taïwan, et en 1985, seulement 17 ans après sa création, l'entreprise est devenue le premier transporteur de conteneurs au monde. En 2021, l'Ever Given s'est échoué dans le canal de Suez pendant six jours, bloquant 422 navires ; la même année, les tarifs de fret records dus à la pandémie ont permis à Evergreen d'atteindre un bénéfice net après impôts de NT$ 239 milliards. Après le décès de Chang Yung-fa en 2016, son testament désignant son fils unique de son second mariage, Chang Kuo-wei, a déclenché huit ans de litiges, jusqu'à ce que la Cour suprême confirme la validité du testament en 2024. La flotte occupe aujourd'hui encore le septième rang mondial, mais après le départ du « roi de la mer », personne ne sait encore qui prendra les commandes."
 date: 2026-03-24
-tags:
-  [Economy, Entreprise, Transport maritime, Logistique, Commerce international]
-subcategory: '企業列傳'
 category: 'Economy'
+tags:
+  [
+    'Économie',
+    'Entreprise',
+    'Transport maritime',
+    'Logistique',
+    'Commerce international',
+  ]
+subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 9
 featured: false
 lastVerified: 2026-03-24
+lastHumanReview: false
+curation: 'incubating'
 translatedFrom: 'Economy/台灣企業：長榮海運.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:8bed402beaecae31'
 sourceBodyHash: 'sha256:97f9ec5722ee27b9'
-translatedAt: '2026-05-17T06:15:00Z'
-lastHumanReview: false
+translatedAt: '2026-12-16T09:53:16.708298+00:00'
 ---
 
 > **Vue d'ensemble en 30 secondes**

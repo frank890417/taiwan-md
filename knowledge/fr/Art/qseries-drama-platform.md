@@ -1,12 +1,12 @@
 ---
-title: "Q Series : comment un fabricant d'ordinateurs a planté les graines de la renaissance du drama taïwanais"
-description: 'En 2016, le patron technologique Tung Tzu-hsien a financé un projet hors du commun : confier à Wang Hsiao-ti et aux plus grands réalisateurs de Taïwan une mission anti-commerciale — ne pas tourner de blockbusters, mais former de nouveaux talents.'
+title: 'Plant Theater : Comment un homme avec un ordinateur portable a semé les graines de la renaissance des séries taïwanaises'
+description: 'Un programme de formation des talents pour les séries taïwanaises. En août 2016, huit œuvres ont été diffusées sur TTV, Star Chinese Movies et PTS : Wang Hsiao-ti a réuni sept réalisateurs chevronnés, dont Tsai Ming-liang, Chen Yu-hsun et Chu Yu-ning, pour accompagner 24 nouveaux talents sélectionnés parmi plus de 300 candidats, avec un financement provenant de Ting Tzu-hsien, président de Pegatron. Ces huit séries couvrent quatre genres pour un total de 52 épisodes, ayant récolté 39 nominations et 9 prix aux Golden Bell Awards. Dans « Havoc », Wu Kuang-chung a remporté le prix du meilleur acteur et du meilleur nouvel acteur ; des artistes comme Greg Hsu, Chen Yu et Liu Kuan-ting y ont également fait leurs débuts. Ce projet a laissé bien plus que de simples séries de qualité, il a apporté une réponse en pleine germination : les séries taïwanaises peuvent être autrement.'
 date: 2026-03-30
 category: 'Art'
 tags:
   [
-    'Q Series',
-    'drama taïwanais',
+    'Plant Theater',
+    'Séries télévisées taïwanaises',
     'Wang Hsiao-ti',
     'Greg Hsu',
     'Golden Bell Awards',
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/植劇場.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:fa35ce866d7f44e8'
 sourceBodyHash: 'sha256:449507a2e31a92cb'
-translatedAt: '2026-09-19T07:25:55.430536+00:00'
+translatedAt: '2026-12-16T09:27:54.584845+00:00'
 ---
 
 # Q Series : comment un fabricant d'ordinateurs a planté les graines de la renaissance du drama taïwanais

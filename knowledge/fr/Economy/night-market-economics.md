@@ -1,6 +1,6 @@
 ---
-title: 'Économie des marchés de nuit : un miracle commercial sans marque'
-description: 'Découvrez comment les marchés de nuit de Taïwan créent un miracle économique annuel de près de 400 milliards NT$ sans marque, sans décoration et sans emplacement fixe'
+title: "L'économie des marchés de nuit : un miracle commercial sans marque"
+description: "Une économie de stands de rue sans marques : en 2023, les 233 000 étals à travers Taïwan ont généré environ NT$ 395,4 milliards de chiffre d'affaires, faisant vivre 470 000 familles. Bien qu'ils contredisent les théories commerciales classiques, ils constituent la véritable carte de visite touristique officielle. À eux seuls, le marché de nuit de Fengjia a réalisé un chiffre d'affaires de NT$ 9,39 milliards en 2017 ; en 2025, sur les 37 recommandations Michelin Bib Gourmand à Taipei, 7 concernent de la nourriture de rue dans les marchés de nuit. Entre vidéos d'influenceurs, avis Google et files d'attente, ils forment un écosystème marketing à budget zéro. Cependant, entre 2018 et 2023, le nombre de vendeurs à Taïwan a diminué de près de 100 000 étals en cinq ans, la sécurité alimentaire et le vieillissement de la population poussant vers une transition vers le concept de « moins mais mieux ». La vérité commerciale validée par les marchés de nuit est traditionnelle : ce qui fait attendre les clients, ce n'est pas la marque, mais la valeur."
 date: 2026-03-21
 category: 'Economy'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Taïwan',
     'modèle commercial',
     'tourisme',
-    'petite restauration',
+    'cuisine locale',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md'
@@ -35,10 +35,10 @@ datasets:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/夜市經濟學.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:da244b88fbe07468'
 sourceBodyHash: 'sha256:98c5fe7951ec5d9d'
-translatedAt: '2026-12-02T14:53:20+08:00'
+translatedAt: '2026-12-16T09:38:27.587938+00:00'
 ---
 
 > Chaque soir à six heures, les 233 000 étals de Taïwan s'allument simultanément. Pas de marque unifiée, pas de décoration luxueuse, pas même d'emplacement fixe, mais ces petits stands en apparence « non professionnels » génèrent près de 400 milliards de revenus annuels et font vivre 470 000 familles. C'est le modèle commercial le plus étrange au monde, et l'expérience économique la plus réussie de Taïwan.

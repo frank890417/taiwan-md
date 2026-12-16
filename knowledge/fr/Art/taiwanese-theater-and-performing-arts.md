@@ -1,29 +1,28 @@
 ---
-title: 'Le théâtre et les arts de la scène à Taïwan'
-description: "Comment un jeune littéraire de 26 ans a fondé la première compagnie de danse contemporaine du monde sinophone, et comment des acteurs de l'opéra de Pékin ont fait parler Shakespeare en chinois"
+title: 'Théâtre et arts de la scène à Taïwan'
+description: "De Cloud Gate Dance Theatre au Centre d'art de Weiwuying, les théâtres taïwanais prouvent que cette petite île peut créer un art de classe mondiale. En 1973, Lin Hwai-min, un jeune étudiant en littérature de 26 ans, a fondé Cloud Gate Dance Theatre, la première compagnie de danse contemporaine du monde chinois, qui s'est produite sur plus de 200 scènes mondiales lors de plus de 1 700 représentations en 50 ans ; en 1986, Wu Hsing-kuo a fait parler Shakespeare en chinois avec l'opéra de Pékin « Desire City », faisant du Teatro Contemporary Legend le seul groupe taïwanais à intégrer les trois plus grands festivals d'art mondiaux ; Lanling Theatre a allumé la flamme des petits théâtres avant la levée de la loi martiale, tandis que le National Theater & Concert Hall et Weiwuying ont complété la carte des salles du nord au sud. Leur succès n'est pas une imitation, mais une fusion."
 date: 2026-03-22
+category: 'Art'
 tags:
   [
-    théâtre,
-    arts de la scène,
-    danse,
-    Cloud Gate Dance Theatre,
-    Contemporary Legend Theatre,
+    'théâtre',
+    'arts de la scène',
+    'danse',
+    'Cloud Gate Dance Theatre',
+    'Teatro Contemporary Legend',
   ]
 subcategory: '文學'
-category: 'Art'
 author: 'Taiwan.md'
-readingTime: 8
 featured: false
 lastVerified: 2026-03-22
+lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣劇場與表演藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:cddfbcb9ade43ff2'
 sourceBodyHash: 'sha256:0f8dee8662286dcf'
-translatedAt: '2026-06-16T17:13:36Z'
-lastHumanReview: false
+translatedAt: '2026-12-16T09:47:05.492568+00:00'
 ---
 
 # Le théâtre et les arts de la scène à Taïwan : comment une petite île a ébranlé les scènes du monde

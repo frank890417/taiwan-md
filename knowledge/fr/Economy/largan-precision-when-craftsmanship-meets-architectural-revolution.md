@@ -1,6 +1,6 @@
 ---
 title: "Largan Precision : quand l'esprit artisanal rencontre la révolution architecturale"
-description: "Le champion invisible taïwanais détenant la meilleure technologie mondiale d'objectifs en plastique pour smartphones a-t-il perdu les commandes iPhone au profit de rivaux chinois au moment où son avance technique était maximale ?"
+description: "Le plus grand fabricant mondial de lentilles pour smartphones en plastique, fondé en 1987 à Taichung par Lin Yao-ying ; le pédiatre Lin En-ping a quitté sa blouse blanche pour prendre la relève en 2010, et en 2017, grâce à ses lentilles 7P, il a devancé ses concurrents d'une génération et est devenu le fournisseur exclusif des lentilles d'iPhone d'Apple, faisant grimper le cours de l'action à NT$6 075, un record pour la bourse taïwanaise. En 2021, l'entreprise chinoise Sunny Optical a intégré la chaîne d'approvisionnement des lentilles grand-angle de l'iPhone 13, brisant le monopole ; en 2024, le chiffre d'affaires a atteint NT$59 458 millions, le bénéfice par action s'élevait à NT$194,17, la technologie conserve une avance de 1 à 1,5 générations sur le monde, mais la part de marché continue de s'éroder. Ce n'est pas une technologie qui perd face à une autre technologie, mais une pensée par composants qui perd face à une pensée systémique, une histoire d'innovation architecturale."
 date: 2026-03-22
 category: 'Economy'
 tags:
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：大立光電.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:fa03907b86ce65da'
 sourceBodyHash: 'sha256:73c0ec0bf4cc33ed'
-translatedAt: '2026-12-02T14:53:20+08:00'
+translatedAt: '2026-12-16T09:17:51.274736+00:00'
 ---
 
 # Largan Precision : quand l'esprit artisanal rencontre la révolution architecturale

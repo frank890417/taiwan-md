@@ -1,28 +1,28 @@
 ---
-title: 'Les traditions musicales des peuples autochtones de Taïwan'
-description: "Découvrez la riche culture musicale des 16 groupes autochtones de Taïwan, des chants anciens aux instruments traditionnels, témoins d'une transmission culturelle millénaire"
+title: 'Traditions musicales des peuples autochtones de Taïwan'
+description: "La musique des peuples autochtones de Taïwan s'est développée à travers 16 groupes distincts, centrée principalement sur le chant. Le Pasibutbut du peuple Bunun produit huit harmoniques par un chant choral à quatre voix, ce qui a stupéfié la communauté internationale lors de sa soumission à l'UNESCO par le chercheur japonais Takao Kurosawa en 1952. Chez les Paiwan, la flûte nasale à double tube était réservée exclusivement aux hommes de la noblesse, tandis que chez les Tao, le son des pilons est passé d'un chant lié au pilonnage du millet à un véritable art de la scène. Malgré l'urbanisation et la perte linguistique, ces traditions connaissent une renaissance ; l'artiste aPop a notamment remporté l'album de l'année aux Golden Melody Awards 2020 avec son album électronique intégralement en langue autochtone, « kinakaian : La langue de la mère ». En tant que berceau des langues austronésiennes, la disparition de chaque chant ancestral représente le silence d'une vision unique du monde."
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Music'
-subcategory: '傳統音樂'
 tags:
   [
     'autochtones',
     'musique traditionnelle',
     'transmission culturelle',
-    'instruments',
-    'rituels',
+    'instruments de musique',
+    'festivals rituels',
   ]
-readingTime: 12
+subcategory: '傳統音樂'
+author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
+difficulty: 'intermediate'
+readingTime: 12
 translatedFrom: 'Music/台灣原住民音樂傳統.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:c9aa499e9c84c71a'
 sourceBodyHash: 'sha256:b2e261c439c4d6f4'
-translatedAt: '2026-05-26T05:10:58+08:00'
-difficulty: 'intermediate'
+translatedAt: '2026-12-16T10:01:47.005224+00:00'
 ---
 
 # Les traditions musicales des peuples autochtones de Taïwan
@@ -289,12 +289,12 @@ Le Musée des peuples autochtones de Taïwan Shung Ye à Taipei est un lieu impo
 - [Archives numériques de l'Institut d'ethnologie de l'Académie sinique](https://c.iis.sinica.edu.tw/)
 - [Centre d'information et de documentation sur les peuples autochtones de Taïwan](https://tiprc.apc.gov.tw/)
 
-[^1]: Lü Yu-hsiu, _Histoire de la musique de Taïwan_, Wunan Culture, 2003, pp. 42–43. En 1952, Kurosawa Takatomo a soumis l'enregistrement du Pasibutbut bunun à l'UNESCO, suscitant un large débat au sein de la communauté internationale d'ethnomusicologie. [Books.com.tw](https://www.books.com.tw/products/0010906148)
+[^1]: [Books.com.tw](https://www.books.com.tw/products/0010906148) — Lü Yu-hsiu, _Histoire de la musique de Taïwan_, Wunan Culture, 2003, pp. 42–43. En 1952, Kurosawa Takatomo a soumis l'enregistrement du Pasibutbut bunun à l'UNESCO, suscitant un large débat au sein de la communauté internationale d'ethnomusicologie
 
-[^2]: Ming Li-kuo, _La beauté de la musique des peuples autochtones de Taïwan_, Éditions Chenxing, 2006, pp. 88–91. Le Pasibutbut comporte en réalité quatre voix, les harmoniques naturelles produisant l'effet de huit voix sur un analyseur de spectre. [Présentation de l'auteur](https://par.npac-ntch.org/tw/article/author/2656)
+[^2]: [Présentation de l'auteur](https://par.npac-ntch.org/tw/article/author/2656) — Ming Li-kuo, _La beauté de la musique des peuples autochtones de Taïwan_, Éditions Chenxing, 2006, pp. 88–91. Le Pasibutbut comporte en réalité quatre voix, les harmoniques naturelles produisant l'effet de huit voix sur un analyseur de spectre
 
-[^3]: Ming Li-kuo, _La beauté de la musique des peuples autochtones de Taïwan_, p. 120. La flûte nasale à double tube paiwan était traditionnellement réservée aux hommes de la noblesse, étroitement liée au système hiérarchique du peuple. [Présentation de l'auteur](https://par.npac-ntch.org/tw/article/author/2656)
+[^3]: [Présentation de l'auteur](https://par.npac-ntch.org/tw/article/author/2656) — Ming Li-kuo, _La beauté de la musique des peuples autochtones de Taïwan_, p. 120. La flûte nasale à double tube paiwan était traditionnellement réservée aux hommes de la noblesse, étroitement liée au système hiérarchique du peuple
 
-[^4]: Hsu Chang-hui, _Premier manuscrit d'une histoire de la musique de Taïwan_, Éditions Quan Yinfu, 1991, p. 157. Le processus par lequel le son des pilons des Thao est passé du chant de travail agricole à l'art du spectacle y est documenté. [Sanmin Online](https://www.sanmin.com.tw/product/index/000268139)
+[^4]: [Sanmin Online](https://www.sanmin.com.tw/product/index/000268139) — Hsu Chang-hui, _Premier manuscrit d'une histoire de la musique de Taïwan_, Éditions Quan Yinfu, 1991, p. 157. Le processus par lequel le son des pilons des Thao est passé du chant de travail agricole à l'art du spectacle y est documenté
 
 [^5]: Conseil des peuples autochtones, _Livre blanc sur la politique de revitalisation culturelle des peuples autochtones_, 2019. https://www.cip.gov.tw/

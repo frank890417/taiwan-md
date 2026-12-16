@@ -1,12 +1,12 @@
 ---
-title: 'Tectonique des plaques et activité sismique à Taïwan'
-description: 'Examen des caractéristiques géologiques de Taïwan, située à la jonction des plaques Eurasienne et Philippine, et des causes de son activité sismique fréquente.'
+title: 'Mouvements des plaques tectoniques et activité sismique à Taiwan'
+description: "Taiwan, coincée entre deux grandes plaques tectoniques, se situe à la frontière entre la plaque eurasienne et la plaque de la mer des Philippines, se comprimant de 7 à 8 cm par an, et n'a émergé de la mer qu'il y a environ 5 millions d'années. L'île compte 36 failles actives ; la zone sismique occidentale a des foyers peu profonds et concentre environ 80 % de la population, tandis que la zone sismique orientale est fréquente et atteint 300 km de profondeur. Le séisme du 21 septembre 1999 (magnitude 7,3) a fait 2 415 morts, la faille de Chelungpu ayant subi un déplacement vertical maximal de 8 mètres, ce qui a conduit à la révision des normes antisismiques ; le séisme de Hualien du 3 avril 2024 est le plus fort depuis 1999, et le système d'alerte précoce n'a pas émis d'alerte pour Taipei et New Taipei. Taiwan, dont la densité sismique figure parmi les plus élevées au monde, apprend à cohabiter avec les séismes grâce à une surveillance dense et à des systèmes d'alerte précoce."
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
     'Géologie',
-    'Tectonique des plaques',
+    'Mouvements des plaques tectoniques',
     'Séisme',
     'Faille active',
     'Catastrophe naturelle',
@@ -20,10 +20,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣板塊運動與地震活動.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:e5a1373630fd1073'
 sourceBodyHash: 'sha256:6ce2095cf81ca454'
-translatedAt: '2026-09-19T11:59:05+08:00'
+translatedAt: '2026-12-16T09:34:13.385118+00:00'
 ---
 
 # Tectonique des plaques et activité sismique à Taïwan
