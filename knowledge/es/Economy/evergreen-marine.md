@@ -1,6 +1,6 @@
 ---
 title: 'Empresa taiwanesa: Evergreen Marine'
-description: 'Un carguero de segunda mano con 15 años de antigüedad que se coronó como el número uno mundial 17 años después — y luego el testamento del fundador desgarró un imperio'
+description: 'Una compañía naviera fundada por el hijo de un carpintero. En 1968, Chang Yung-fa comenzó su trayectoria con un carguero de segunda mano de 15 años de antigüedad; en 1975, inauguró la primera ruta regular de contenedores de Taiwán y, para 1985, tras solo 17 años de emprendimiento, alcanzó la cima como la mayor empresa de transporte de contenedores del mundo. En 2021, el encallamiento del Ever Given en el Canal de Suez durante seis días dejó atrapados a 422 barcos; ese mismo año, los precios exorbitantes de los fletes debido a la pandemia permitieron que Evergreen alcanzara un beneficio neto tras impuestos de NT$239,000 millones. Tras el fallecimiento de Chang Yung-fa en 2016, su testamento, que designaba a su hijo único de su segundo matrimonio, Chang Kuo-wei, desencadenó ocho años de litigios, hasta que el Tribunal Supremo confirmó la validez del testamento en 2024. Su flota sigue ocupando actualmente el séptimo lugar mundial, pero tras la partida del rey del transporte marítimo, aún no hay respuesta sobre quién tomará el timón.'
 date: 2026-03-24
 category: 'Economy'
 tags:
@@ -17,12 +17,12 @@ readingTime: 9
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Economy/台灣企業：長榮海運.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:8bed402beaecae31'
 sourceBodyHash: 'sha256:97f9ec5722ee27b9'
-translatedAt: '2026-09-27T22:31:26+08:00'
+translatedAt: '2026-12-16T10:36:46.680314+00:00'
 ---
 
 > **Resumen en 30 segundos**

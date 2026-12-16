@@ -1,9 +1,8 @@
 ---
-title: 'Teatro y artes escénicas de Taiwán'
-description: 'Cómo un joven literario de 26 años creó la primera compañía de danza contemporánea del mundo sinófono, y cómo un grupo de actores de ópera de Pekín hizo que Shakespeare hablara chino'
+title: 'Teatros y artes escénicas de Taiwán'
+description: 'Desde Cloud Gate Dance Theatre hasta el Centro de Artes Escénicas Weiwuying, los teatros de Taiwán demuestran que una pequeña isla puede crear arte de clase mundial. En 1973, Lin Hwai-min, un joven amante de la literatura de 26 años, fundó Cloud Gate Dance Theatre, la primera compañía de danza contemporánea en el mundo de habla china, realizando más de 1,700 funciones en más de 200 escenarios globales durante 50 años; en 1986, Wu Hsing-kuo hizo que Shakespeare hablara chino con la ópera de Pekín "City of Desire", convirtiendo aóng Contemporary Legend Theatre en el único grupo taiwanés en participar en los tres festivales de artes más importantes del mundo; Lanling Theatre encendió la chispa del teatro independiente antes del levantamiento de la ley marcial, mientras que el Teatro Nacional de Taipei y Weiwuying completaron el mapa de recintos en el norte y sur. Su éxito no es imitación, sino fusión.'
 date: 2026-03-22
-category: Art
-subcategory: '文學'
+category: 'Art'
 tags:
   [
     'teatro',
@@ -12,17 +11,18 @@ tags:
     'Cloud Gate Dance Theatre',
     'Contemporary Legend Theatre',
   ]
+subcategory: '文學'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-22
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Art/台灣劇場與表演藝術.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Art/台灣劇場與表演藝術.md'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:cddfbcb9ade43ff2'
 sourceBodyHash: 'sha256:0f8dee8662286dcf'
-translatedAt: '2026-06-16T17:10:37Z'
-author: 'Taiwan.md'
-featured: false
+translatedAt: '2026-12-16T10:31:27.151515+00:00'
 ---
 
 # Teatro y artes escénicas de Taiwán: cómo una isla pequeña sacudió los escenarios del mundo

@@ -1,27 +1,27 @@
 ---
-title: 'Historia del desarrollo del rock taiwanés: treinta años de lo underground a la corriente principal'
-description: 'Desde el rock underground de la década de 1980 hasta el auge de las bandas en los años noventa, cómo el rock taiwanés pasó de los márgenes a la corriente principal y se convirtió en una fuerza importante del rock en lengua china'
+title: 'Historia del desarrollo del rock en Taiwán: treinta años de lo underground a lo mainstream'
+description: "El rock taiwanés, surgido de la escena underground, abrió camino durante treinta años gracias a sellos independientes: en 1987, Ren Chi-ta asumió Crystal Records y utilizó el Taipei New Music Festival como plataforma para la música underground; en 1989, el álbum 'Crazy Song' del Blacklist Studio llevó el rock en taiwanés al escenario principal, desatando el movimiento de la nueva canción en taiwanés; en 1999, el debut de Mayday impulsó el rock al mercado mainstream, y en 2016, No Party for Cao Dong ganó el Golden Melody Award a mejor nuevo artista y mejor banda sin haber firmado con un sello mainstream. El rock taiwanés fusiona formas occidentales con lenguas locales y preocupaciones sociales; escucharlo es escuchar la memoria sonora de la transformación social de Taiwán."
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Music'
-subcategory: '獨立與搖滾'
 tags:
   [
-    'rock',
-    'historia de la música',
-    'música underground',
-    'bandas',
-    'música taiwanesa',
+    'Rock',
+    'Historia de la música',
+    'Música underground',
+    'Bandas',
+    'Música de Taiwán',
   ]
+subcategory: '獨立與搖滾'
+author: 'Taiwan.md'
 readingTime: 12
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
 translatedFrom: 'Music/台灣搖滾樂發展史.md'
-sourceCommitSha: 'da9ebaab'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f7363f72c8db19f7'
 sourceBodyHash: 'sha256:a8ba2c74c0939b6b'
-translatedAt: '2026-05-20T05:08:32+08:00'
+translatedAt: '2026-12-16T10:23:18.763085+00:00'
 ---
 
 # Historia del desarrollo del rock taiwanés: treinta años de lo underground a la corriente principal

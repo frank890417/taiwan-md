@@ -1,16 +1,16 @@
 ---
-title: 'Economía de los mercados nocturnos: un milagro comercial sin marcas'
-description: 'Descubre cómo los mercados nocturnos de Taiwán crean un milagro económico de casi 400.000 millones de NT$ sin marcas, decoración ni ubicaciones fijas.'
+title: 'La economía de los mercados nocturnos: un milagro comercial sin marcas'
+description: 'La economía de los puestos callejeros sin marca es un fenómeno único: en 2023, los 233,000 puestos de todo Taiwán generaron aproximadamente NT$395,400 millones en ingresos, sustentando a 470,000 familias. Aunque desafía las teorías comerciales tradicionales, es la carta de presentación turística oficial del país. Tan solo el mercado nocturno de Fengjia generó NT$9,390 millones en 2017; y de las 37 recomendaciones Bib Gourmand de Michelin en Taipei para 2025, 7 corresponden a comida callejera de mercados nocturnos. Con influencers, reseñas de Google y largas filas de clientes, han creado su propio ecosistema de marketing de presupuesto cero. Sin embargo, entre 2018 y 2023, el número de puestos en Taiwán disminuyó en casi 100,000; la seguridad alimentaria y el envejecimiento poblacional están impulsando una transformación hacia un modelo de "menos pero mejor". La verdad comercial que validan los mercados nocturnos es clásica: lo que hace que los clientes hagan fila no es la marca, sino el valor.'
 date: 2026-03-21
 category: 'Economy'
 tags:
   [
-    'Economía',
-    'Mercados nocturnos',
+    'economía',
+    'mercado nocturno',
     'Taiwán',
-    'Modelo de negocio',
-    'Turismo',
-    'Comida callejera',
+    'modelo de negocio',
+    'turismo',
+    'comida callejera',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md'
@@ -35,10 +35,10 @@ datasets:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/夜市經濟學.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:da244b88fbe07468'
 sourceBodyHash: 'sha256:98c5fe7951ec5d9d'
-translatedAt: '2026-12-02T14:53:17+08:00'
+translatedAt: '2026-12-16T10:28:57.329057+00:00'
 ---
 
 > Cada noche, a las seis en punto, 233.000 puestos en Taiwán se iluminan al unísono. Sin una marca unificada, sin decoraciones lujosas e incluso sin ubicaciones fijas, estos pequeños puestos que parecen «poco profesionales» generan anualmente un valor de producción de casi 400.000 millones de NT$ y sustentan a 470.000 familias. Este es el modelo comercial más extraño del mundo y también el experimento económico más exitoso de Taiwán.

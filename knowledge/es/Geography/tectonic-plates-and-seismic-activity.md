@@ -1,15 +1,15 @@
 ---
-title: 'Movimiento de placas en Taiwán y actividad sísmica'
-description: 'Explora las características geológicas de Taiwán en la convergencia entre la placa euroasiática y la placa del mar de Filipinas, y las causas de su frecuente actividad sísmica'
+title: 'Movimiento de placas y actividad sísmica de Taiwán'
+description: 'Taiwán, atrapado entre dos grandes placas, se encuentra en el límite entre la placa euroasiática y la placa del Mar de Filipinas, siendo comprimida a 7-8 cm por año, y emergió del mar hace unos 5 millones de años. La isla cuenta con 36 fallas activas; la zona sísmica occidental tiene hipocentros someros y alberga aproximadamente el 80% de la población, mientras que la zona sísmica oriental es frecuente y alcanza profundidades de 300 km. El gran terremoto del 21 de septiembre de 1999 (921) tuvo una magnitud de 7.3 y causó 2,415 fallecidos; la falla de Chelungpu tuvo un desplazamiento vertical máximo de 8 metros, lo que llevó a la revisión de las normas antisísmicas; el terremoto de Hualien del 3 de abril de 2024 (0403) fue el de mayor magnitud desde el 921, y el sistema de alerta temprana no emitió la alerta para Taipei y Nuevo Taipei. Taiwán, con una de las mayores densidades sísmicas del mundo, aprende a convivir con los terremotos mediante una densa red de monitorización y alerta temprana.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
     'Geología',
-    'movimiento de placas',
-    'sismos',
-    'fallas activas',
-    'desastres naturales',
+    'Movimiento de placas',
+    'Terremotos',
+    'Fallas activas',
+    'Desastres naturales',
   ]
 subcategory: '地形與地質'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣板塊運動與地震活動.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:e5a1373630fd1073'
 sourceBodyHash: 'sha256:6ce2095cf81ca454'
-translatedAt: '2026-09-19T11:59:04+08:00'
+translatedAt: '2026-12-16T10:27:13.938144+00:00'
 ---
 
 # Movimiento de placas en Taiwán y actividad sísmica

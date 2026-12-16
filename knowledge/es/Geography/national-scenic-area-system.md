@@ -1,15 +1,15 @@
 ---
-title: 'Sistema de Áreas Naturales Protegidas de Taiwán'
-description: 'Una experimentación turística bajo la etiqueta "nacional": cómo 13 áreas naturales navegan entre la conservación y el desarrollo'
+title: 'Sistema de Escenarios Paisajísticos Nacionales de Taiwán'
+description: 'Un sistema de escenarios paisajísticos centrado en el desarrollo turístico que comenzó en el Noreste en 1984. Actualmente, sus 13 áreas cubren aproximadamente 700,000 hectáreas terrestres y marítimas, de las cuales 11 fueron establecidas entre 1995 y 2005. A diferencia de los Parques Nacionales, cuyo enfoque principal es la conservación ecológica, estos escenarios son gestionados por la Administración de Turismo del Ministerio de Transporte y Comunicaciones, con el turismo como prioridad: Alishan atrajo a 5.47 millones de visitantes en 2023, generando unos ingresos turísticos de NT$11,800 millones; mientras que en Qingjing, solo 34 de las 134 casas de huéspedes son legales, vertiendo aguas residuales directamente al río Zhuoshui. El equilibrio entre la rentabilidad y la protección ha sido el mayor desafío de gestión para el turismo en Taiwán durante sus 40 años de historia.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'Área natural protegida',
-    'política turística',
-    'conservación ambiental',
-    'turismo sostenible',
-    'planificación territorial',
+    'Escenarios paisajísticos nacionales',
+    'Política turística',
+    'Conservación ambiental',
+    'Turismo sostenible',
+    'Planificación territorial',
   ]
 subcategory: '生態地理'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣國家風景區系統.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:843b11dd2d549d80'
 sourceBodyHash: 'sha256:4e1aac3f956352d4'
-translatedAt: '2026-10-08T09:35:13+08:00'
+translatedAt: '2026-12-16T09:57:10.301301+00:00'
 ---
 
 # Sistema de Áreas Naturales Protegidas de Taiwán

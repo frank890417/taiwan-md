@@ -1,9 +1,10 @@
 ---
-title: 'Koa-á-hì (ópera taiwanesa): del patio del templo de Yilan a la televisión y de vuelta al público'
-description: 'Cómo el barrido de suelo del patio del templo de Yilan a finales del siglo XIX entró en los teatros en la década de 1920, atravesó el período de japonización y la edad de oro televisiva, para finalmente volver al teatro, la preservación digital y la próxima generación de espectadores.'
+title: 'Ópera Gézaixi: de los templos de Yilan a la televisión, y de vuelta al pueblo'
+description: 'Este género operístico nació en los patios de los templos de Yilan. A finales del siglo XIX, comenzó como una forma de teatro callejero sin escenarios ni maquillaje profesional; en la década de 1920, pasó a los teatros comerciales, atravesó el periodo de la política de asimilación japonesa y alcanzó su apogeo tras la guerra, siendo transformado sucesivamente por la radio, el cine y la televisión. Entre 1966 y 1980, Yang Li-hua protagonizó más de cien obras de ópera Gézaixi en televisión. En 2012, la variante local de Yilan fue registrada como un arte escénico tradicional importante, y en 2024, la ciudad de Taipei anunció a Yang Li-hua como guardiana del patrimonio. Su estrategia de supervivencia más contraintuitiva es preservarse mediante el cambio: lo que se preserva no son solo los repertorios, sino el canto, la declamación, los diálogos, los pasos de danza y la capacidad de ser un teatro vivo que responde en tiempo real al público.'
 date: 2026-08-20
 category: 'Art'
-tags: ['koa-á-hì', 'koa-á local', 'Yilan', 'artes escénicas tradicionales']
+tags:
+  ['Ópera Gézaixi', 'Gézaixi local', 'Yilan', 'Artes escénicas tradicionales']
 subcategory: '表演藝術'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +14,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/歌仔戲.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:2040ccc7373956b8'
 sourceBodyHash: 'sha256:d6f56dc6ecb9a820'
-translatedAt: '2026-11-05T19:46:09+08:00'
+translatedAt: '2026-12-16T10:17:40.166293+00:00'
 ---
 
 > **Resumen en 30 segundos:** El koa-á-hì no empezó en un teatro, sino en el barrido de suelo del patio del templo de Yilan a finales del siglo XIX. Entró en el teatro comercial en la década de 1920 y luego cruzó la radio, el cine y la televisión, sobreviviendo a fuerza de cambiar de escenario. Hoy preservarlo no basta con guardar los títulos de las obras; hay que preservar el canto y recitado de los actores, sus diálogos, su técnica de pies y manos, y su capacidad de responder al público en tiempo real.

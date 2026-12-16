@@ -1,16 +1,16 @@
 ---
-title: 'La línea Wenhu: cómo un sistema de metro transformó el fracaso en la rutina urbana'
-description: 'La línea Muzha, antecesora de la línea Wenhu, fue rodeada por incendios en los vagones, neumáticos reventados, grietas en las vigas de coronación y controversias contractuales, pero esto forzó el desarrollo de la primera capacidad de operación y mantenimiento de metro en Taiwán.'
+title: 'Línea Wenhu: Cómo un metro convirtió el fracaso en la cotidianidad de una ciudad'
+description: 'La línea Wuzhou, el primer metro con operación comercial en Taiwán, tiene una longitud de 10.9 km y 12 estaciones. Antes de su inauguración el 28 de marzo de 1996, enfrentó incendios durante las pruebas en 1993, neumáticos reventados y grietas en las vigas en 1995. Dos meses después de abrir, Matra se retiró sin previo aviso llevándose los manuales de mantenimiento, lo que obligó al Metro de Taipei a desarrollar su propia capacidad técnica. En 2009, tras la incorporación de la línea Neihu, ambas pasaron a llamarse Línea Wenhu. El valor de esta línea marrón no reside en el aura de ser la "primera", sino en demostrar la fiabilidad de los sistemas públicos mediante el conocimiento que no se ocultó tras los fracasos.'
 date: 2026-08-21
 category: 'Geography'
 tags:
   [
-    'Metro de Taipéi',
+    'Metro de Taipei',
     'Línea Wenhu',
-    'Línea Muzha',
-    'Ingeniería pública',
+    'Línea Wuzhou',
+    'Obras públicas',
     'Transporte urbano',
-    'Gestión de proyectos',
+    'Gestión de ingeniería',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_tra
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-11-28T22:14:45.021690+00:00'
+translatedAt: '2026-12-16T10:04:49.552868+00:00'
 ---
 
 > **Resumen en 30 segundos:** La línea Wenhu es hoy la conocida línea marrón para los habitantes de Taipéi, pero su antecesora, la línea Muzha, sufrió incendios, neumáticos reventados, grietas en las vigas de coronación y una crisis de confianza antes de su apertura. Este artículo comienza desde la primera línea de metro en 1996, rastreando cómo un sistema extranjero fue reentendido y mantenido por un equipo taiwanés después de que el fabricante se retirara, convirtiéndose finalmente en la infraestructura que transporta a las personas a través de la ciudad a diario. El punto clave no es la etiqueta gloriosa de "primera línea de metro", sino cómo un sistema público entregó el conocimiento dejado por el fracaso al siguiente tren.

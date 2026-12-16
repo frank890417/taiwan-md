@@ -1,17 +1,17 @@
 ---
-title: 'Sistemas fluviales y características hidrológicas de Taiwán: ríos cortos y caudalosos y cambios estacionales en la geografía hidrológica'
-description: 'Explora los sistemas fluviales únicos de Taiwán, desde el río Choshui hasta el río Kaoping, y comprende cómo la topografía insular moldea las características hidrológicas de Taiwán'
+title: 'Sistemas fluviales de Taiwán y características hidrológicas: Hidrografía de ríos cortos, rápidos y estacionales'
+description: 'Los ríos de Taiwán son cortos y de corriente rápida, con la Cordillera Central actuando como divisoria de aguas entre el este y el oeste. El río Zhuoshui es el más largo de la isla con 186,6 km, la cuenca del río Gaoping es la más extensa, y el río Tamsui ha estado vinculado al desarrollo de la cuenca de Taipéi durante casi 400 años. La mayoría de los ríos tienen menos de 50 km de longitud pero una pendiente superior a 1/100; las precipitaciones entre mayo y octubre representan el 78% del total anual, y el caudal aumenta cientos de veces durante los tifones. En invierno, los ríos del centro y sur suelen secarse, lo que obliga al uso de sistemas de regulación mediante embalses como Zengwen, Feitsui y Shimen. El río Tamsui ha pasado de su mala reputación como "Río Negro" a la restauración ecológica. Comprender estos ríos cortos y rápidos es comprender la doble presión de abundancia y escasez de agua que enfrenta esta isla.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
-    'geografía',
-    'ríos',
-    'hidrología',
-    'río Choshui',
-    'río Kaoping',
-    'río Tamsui',
-    'recursos hídricos',
+    'Geografía',
+    'Ríos',
+    'Hidrología',
+    'Río Zhuoshui',
+    'Río Gaoping',
+    'Río Tamsui',
+    'Recursos hídricos',
   ]
 subcategory: '水文與水資源'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣河川系統與水文特色.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:f2ac5aec701df4d2'
 sourceBodyHash: 'sha256:4cdc3e89f08b13d3'
-translatedAt: '2026-09-21T00:58:27+08:00'
+translatedAt: '2026-12-16T10:01:32.562274+00:00'
 ---
 
 # Sistemas fluviales y características hidrológicas de Taiwán: ríos cortos y caudalosos y cambios estacionales en la geografía hidrológica
