@@ -1,23 +1,23 @@
 ---
-title: '台湾VR10年：王雪紅が元年を宣言してからチームをGoogleに売却するまで'
-description: '2016年、HTCがバルセロナでViveを発表し、王雪紅はこれをVR元年と宣言した。9年後の2025年1月、HTCはXRチームを2億5000万ドルでGoogleに売却した。その間に起きたことは、一つの島全体が「次の大事件」に対して行った集体的な賭けと、集体的な熱冷めである。'
+title: '台湾 VR 十年：王雪紅が元年を宣言してからチームを Google に売却するまで'
+description: '台湾 VR の 10 年間の興亡史。王雪紅が元年を宣言してからチームを Google に売却するまでの完全な軌跡。2016 年、HTC がバルセロナで Vive を発表し、初の VR ネットカフェ、VIVELAND テーマパーク、TAVAR 協会が同年に誕生。9 年後の 2025 年 1 月、HTC は 2 億 5,000 万ドルで XR 研究開発チームを Google に売却し、シェアは 35% から 2% 未満まで低下。ハードウェアは敗北したが、アートは生き残った——黄心健と陳芯宜が 2 度ヴェネツィア最優秀 VR 体験賞を受賞し、高雄 VR FILM LAB が最も強靭な生命線となった。これは島全体が「次の大物」に賭け、冷めゆく物語。'
 date: 2026-04-23
+category: 'Technology'
 tags:
-  ['VR', 'HTC Vive', 'TAVAR', 'メタバース', 'XR', 'XRSPACE', '高雄VR FILM LAB']
+  ['VR', 'HTC Vive', 'TAVAR', 'メタバース', 'XR', 'XRSPACE', '高雄 VR FILM LAB']
 subcategory: '社群與數位文化'
 author: 'zaious'
-readingTime: 10
-category: 'Technology'
-lastVerified: 2026-04-23
 featured: false
+lastVerified: 2026-04-23
 lastHumanReview: false
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣VR元宇宙興衰史.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:59f706d4d55d0ff9'
 sourceBodyHash: 'sha256:e56340a36684b82b'
-translatedAt: '2026-05-01T18:02:56+08:00'
+translatedAt: '2026-12-16T22:01:50.283165+00:00'
 ---
 
 > 2016年、HTCはバルセロナのMWCでコンシューマ版Viveを発表し、王雪紅は「VR元年」を宣言した。同年、台湾初のVR/AR産業協会、初のVRネットカフェ、初のVRパークが次々と誕生した。9年後の2025年1月、HTCはXR研究開発チームを2億5000万ドルでGoogleに売却した。この期間、台湾の映画作家はヴェネツィア国際映画祭で2度にわたり最優秀VR体験賞を受賞したが、台湾のVRハードウェアの市場シェアは35パーセントから2パーセント未満にまで落ち込んだ。本記事が追いかけるのは、一つの島が「次の大事件」に対して行った賭け、膨張、そして失温の軌跡である。
