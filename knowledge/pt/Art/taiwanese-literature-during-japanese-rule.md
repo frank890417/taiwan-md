@@ -16,17 +16,17 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp'
 imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A5%E8%8C%B6%E8%A1%8C%E5%85%A7%E5%B1%95%E7%A4%BA%E7%9A%84%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Art/日治時期文學.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:ddd002a147d6d0f3'
-sourceBodyHash: 'sha256:e76df226350c4a5f'
-translatedAt: '2026-07-26T21:33:24+08:00'
+sourceCommitSha: '3514d2e772'
+sourceContentHash: 'sha256:8550a0e96ec63328'
+sourceBodyHash: 'sha256:cdac52d716f6cddc'
+translatedAt: '2026-12-16T00:51:22.751543+00:00'
 ---
 
 # Literatura de Taiwan durante o Período de Governabilidade Japonesa
@@ -47,21 +47,21 @@ Durante o ano Yiwu (1895), surgiram em Taiwan numerosas obras literárias antija
 
 No entanto, muitos outros intelectuais escolheram "cruzar para o continente" (neidu) retornando à China continental. Esta perda em massa de talentos culturais criou uma lacuna temporária no desenvolvimento da literatura de Taiwan. Os intelectuais que permaneceram em Taiwan ou silenciaram gradualmente sob as políticas culturais japonesas, ou lutaram dolorosamente entre a tradição e a modernidade, entre o local e o externo.
 
-## O Debate entre a Velha e a Nova Literatura: O Batismo da Modernidade
+## O Debate entre Nova e Velha Literatura: O Batismo da Modernidade
 
-### Zhang Wo-jun: O Pioneiro do Movimento da Nova Literatura
+### Chang Wo-chun: O Pioneiro do Movimento da Nova Literatura
 
-Em 1924, um artigo intitulado "Uma Carta aos Jovens de Taiwan" foi publicado no _Min Bao de Taiwan_ (Jornal Popular de Taiwan), escrito por Zhang Wo-jun, que acabara de retornar de Pequim. Este artigo criticava ferozmente a poesia e a prosa tradicionais de Taiwan por serem "insuportavelmente obsoletas", defendendo o estudo da Nova Literatura promovida por Hu Shi e outros, e a criação em língua vernácula.
+Em 1924, um artigo intitulado 〈Uma Carta aos Jovens de Taiwan〉 foi publicado no _Taiwan Min-pao_ [^1], escrito por Chang Wo-chun, que na época estudava em Pequim. Este artigo criticava severamente a poesia e a prosa tradicionais de Taiwan como "decadentes e insuportáveis", defendendo a aprendizagem da nova literatura advogada por Hu Shih e outros, utilizando o vernáculo para a criação literária.
 
-As ideias de Zhang Wo-jun provocaram um debate acalorado. Intelectuais tradicionais liderados por Lian Yatang opuseram-se firmemente, argumentando que a língua vernácula era "superficial e sem sabor", prejudicando a profundidade da cultura chinesa. Por outro lado, a facção da Nova Literatura, liderada por Zhang Wo-jun, acreditava que apenas a língua vernácula poderia expressar os pensamentos e sentimentos das pessoas modernas, permitindo que a literatura se aprofundasse verdadeiramente no povo.
+Os pontos de vista de Chang Wo-chun provocaram intensa controvérsia. Os literatos tradicionais representados por Lien Ya-tang opuseram-se firmemente, considerando o vernáculo "superficial e insípido", prejudicial à profundidade da cultura chinesa. Já a facção da nova literatura liderada por Chang Wo-chun acreditava que apenas o vernáculo podia expressar os pensamentos e sentimentos das pessoas modernas, permitindo que a literatura verdadeiramente penetrasse entre o povo.
 
-O significado deste debate ultrapassava a própria literatura. Era, na realidade, uma discussão fundamental sobre a direção do desenvolvimento cultural de Taiwan: Taiwan deveria preservar a tradição ou abraçar a modernidade? Deveria manter a cultura de elite ou caminhar em direção à cultura de massas? Deveria insistir no "idioma nacional" (chinês) ou aceitar o "idioma nacional" (japonês)?
+O significado deste debate ultrapassou em muito a própria literatura. Na verdade, tratava-se de uma discussão fundamental sobre a direção do desenvolvimento cultural de Taiwan: Taiwan deveria apegar-se à tradição ou abraçar a modernidade? Deveria manter a cultura de elite ou caminhar para a cultura de massas? Deveria insistir no "guóyǔ" (chinês) ou aceitar o "guóyǔ" (japonês)?
 
-### _Min Bao de Taiwan_: O Berço da Nova Literatura
+### _Taiwan Min-pao_: O Berço da Nova Literatura
 
-O _Min Bao de Taiwan_[^1], fundado em 1923, foi o campo central do movimento da Nova Literatura. Este jornal não apenas publicava notícias políticas e contemporâneas, mas também fornecia um espaço de publicação para a nova literatura de Taiwan. Muitas obras iniciais de escritores que se tornariam famosos foram publicadas neste jornal.
+Fundado em 1923, o _Taiwan Min-pao_ [^1] foi a base central do movimento da nova literatura. Este jornal não apenas publicava notícias políticas, mas também oferecia um espaço de publicação para a nova literatura de Taiwan. As obras iniciais de muitos escritores que se tornariam conhecidos foram publicadas neste jornal.
 
-A seção literária do _Min Bao de Taiwan_ apresentava características temporais evidentes: por um lado, publicava novos poemas, contos e ensaios escritos em língua vernácula; por outro, mantinha espaços para poesia e prosa tradicionais, refletindo a característica de transição onde o antigo e o novo coexistiam. É notável que este jornal começou a prestar atenção à realidade social local de Taiwan, pavimentando o caminho para a literatura realista.
+As páginas literárias do _Taiwan Min-pao_ apresentavam características evidentes da época: por um lado, publicavam nova poesia, romances e ensaios que utilizavam o vernáculo; por outro, mantinham secções de poesia e prosa tradicionais, refletindo a característica de transição entre o novo e o velho. Vale notar que este jornal começou a prestar atenção à realidade social local de Taiwan, pavimentando o caminho para a literatura realista.
 
 ## Lai Ho: O Pai da Nova Literatura de Taiwan
 
@@ -159,27 +159,27 @@ A literatura de Taiwan deste período forneceu acumulação substancial para o d
 
 ---
 
-## Leituras Recomendadas
+## Leituras complementares
 
-- [Taiwan Man-yu-luk (Registros de uma Viagem por Taiwan)](/pt/art/taiwan-travelogue) — O romance de tradução falsa de Yang Tan-su, 2020, que transforma a viagem pela Ferrovia Transversal de Taiwan durante o período de governabilidade japonesa (1938-39) na história de comida e poder de duas mulheres, reconhecida internacionalmente em 2024 com os prêmios NBA e Booker International.
-- [Literatura de Taiwan Pós-Guerra](/pt/art/postwar-taiwanese-literature) — Como a linhagem do período de governabilidade japonesa de Lai Ho, Lioh Hok-jiok e Chang Bun-huan foi continuada após a ruptura linguística de 1945: Ye Shih-tao, Modernismo, Debate da Literatura Local, Consciência Feminina.
-- [Literatura de Taiwan Pós-Libertação Marcial](/pt/art/post-martial-law-taiwanese-literature) — A explosão diversificada após a remoção da Lei Marcial em 1987.
-- [Literatura Contemporânea de Taiwan](/pt/art/contemporary-taiwanese-literature) — Internacionalização no século 21, Wu Ming-yi, Literatura Digital.
-- [História da Literatura de Taiwan](/pt/art/history-of-taiwanese-literature) — O contexto geral desde o período holandês, Ming/Qing, período de governabilidade japonesa até a contemporaneidade.
-- [Lin Liang](/pt/people/lin-liang-childrens-literature) — O fundador da literatura infantil que cruzou o mar de Xiamen para Taiwan após a guerra, formando um contraste de posição de política linguística pré-guerra/pós-guerra com a literatura do período de governabilidade japonesa.
-
----
+- [Movimento da Nova Literatura de Taiwan](/pt/culture/taiwan-new-literature-movement) — o próprio movimento de 1920 a 1945: revistas, debates, alianças e em que língua escrever Taiwan
+- [O Órfão da Ásia](/pt/culture/orphan-of-asia) — romance em japonês escrito por Wu Zhuoliu nos estágios finais da guerra, escondido; Hu Taiming torna-se um estrangeiro em Taiwan, Japão e China
+- [Crônicas de uma Viagem por Taiwan](/pt/art/taiwan-travelogue) — romance de pseudo-tradução de Yang Shuang-zi de 2020, que transforma uma viagem pela ferrovia longitudinal de Taiwan em 1938-39 na história de duas mulheres sobre comida e poder; reconhecimento internacional duplo: NBA 2024 e International Booker Prize 2026
+- [Literatura de Taiwan Pós-Guerra](/pt/art/postwar-taiwanese-literature) — como a linhagem da era japonesa de Lai Ho, Lü Heruo e Zhang Wenhuan continuou após a fratura linguística de 1945: a página em branco de Ye Shitao, modernismo, debate nativista, despertar feminino
+- [Literatura de Taiwan Pós-Lei Marcial](/pt/art/post-martial-law-taiwanese-literature) — a explosão de diversidade após a revogação da lei marcial em 1987
+- [Literatura Contemporânea de Taiwan](/pt/art/contemporary-taiwanese-literature) — internacionalização no século XXI, Wu Ming-yi, literatura digital
+- [História da Literatura de Taiwan](/pt/art/history-of-taiwanese-literature) — o panorama geral do período holandês, Ming-Qing, era japonesa até o contemporâneo
+- [Lin Liang](/pt/people/lin-liang-childrens-literature) — fundador da literatura infantil que cruzou de Xiamen para Taiwan após a guerra, formando um contraponto de posições de política linguística pré e pós-guerra com a literatura da era japonesa
 
 ## Referências
 
-[^1]: O _Min Bao de Taiwan_ foi fundado em 1923, inicialmente publicado em Tóquio, depois transferido para Taiwan para distribuição. Ver: Kawahara Isao, [O Desdobramento do Movimento da Nova Literatura de Taiwan](https://www.books.com.tw/products/0010268540) (Pequim: Qianwei, 1997).
+[^1]: [O Desdobramento do Movimento da Nova Literatura de Taiwan](https://www.books.com.tw/products/0010268540) — O _Min Bao de Taiwan_ foi fundado em 1923, inicialmente publicado em Tóquio, depois transferido para Taiwan para distribuição. Ver: Kawahara Isao(Pequim: Qianwei, 1997).
 
 [^2]: Yang Kiu, _Nova Literatura de Taiwan_ (1935-1937). Ver: Nakajima Toshirō (ed.), [Catálogo Geral das Revistas Literárias de Taiwan sob o Domínio Japonês e Índice de Nomes de Pessoas](https://www.books.com.tw/products/0010028221) (1995) e as coleções relevantes da [Biblioteca da Memória Cultural Nacional](https://catalog.digitalarchives.tw/).
 
-[^3]: Para dados biográficos relacionados a Lai Ho, ver: Ye Shih-tao, [Esboço da História da Literatura de Taiwan](https://books.google.com/books/about/%E5%8F%B0%E7%81%A3%E6%96%87%E5%AD%B8%E5%8F%B2%E7%B6%B1.html?id=8fURAAAAYAAJ) (Kaohsiung: Literatura e Sociedade, 1987).
+[^3]: [Esboço da História da Literatura de Taiwan](https://books.google.com/books/about/%E5%8F%B0%E7%81%A3%E6%96%87%E5%AD%B8%E5%8F%B2%E7%B6%B1.html?id=8fURAAAAYAAJ) — Para dados biográficos relacionados a Lai Ho, ver: Ye Shih-tao(Kaohsiung: Literatura e Sociedade, 1987).
 
-[^4]: Para estudos sobre Lioh Hok-jiok, ver: Chen Fang-ming, [Taiwan Colonial: Ensaios sobre o Movimento Político de Esquerda](https://www.books.com.tw/products/0010751439) (Pequim:麦田, 1998).
+[^4]: [Taiwan Colonial: Ensaios sobre o Movimento Político de Esquerda](https://www.books.com.tw/products/0010751439) — Para estudos sobre Lioh Hok-jiok, ver: Chen Fang-ming(Pequim:麦田, 1998).
 
 [^5]: A revista _Literatura de Taiwan_ (1941-1943) foi liderada por Chang Bun-huan, publicada em japonês. Ver: Nakajima Toshirō (ed.), [Catálogo Geral das Revistas Literárias de Taiwan sob o Domínio Japonês e Índice de Nomes de Pessoas](https://www.books.com.tw/products/0010028221) (1995) e as coleções relevantes da [Biblioteca da Memória Cultural Nacional](https://catalog.digitalarchives.tw/).
 
-[^6]: Ye Shih-tao, [Esboço da História da Literatura de Taiwan](https://books.google.com/books/about/%E5%8F%B0%E7%81%A3%E6%96%87%E5%AD%B8%E5%8F%B2%E7%B6%B1.html?id=8fURAAAAYAAJ) (Kaohsiung: Literatura e Sociedade, 1987), pp. 1-50.
+[^6]: [Esboço da História da Literatura de Taiwan](https://books.google.com/books/about/%E5%8F%B0%E7%81%A3%E6%96%87%E5%AD%B8%E5%8F%B2%E7%B6%B1.html?id=8fURAAAAYAAJ) — Ye Shih-tao(Kaohsiung: Literatura e Sociedade, 1987), pp. 1-50.

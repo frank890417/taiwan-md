@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:894f1af0d29b3b98'
+sourceCommitSha: 'bc7732be27'
+sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-11-17T17:47:26.298629+00:00'
+translatedAt: '2026-12-16T00:07:12.954065+00:00'
 ---
 
 # História da Literatura de Taiwan
@@ -187,12 +187,14 @@ Como disse o poeta Yu Guangzhong: "O mais belo de Taiwan são as pessoas", e est
 
 ## Leitura Complementar
 
-- [Taiwan Man You Lu (Taiwan Wanderings)](/pt/art/taiwan-travelogue) — O romance de tradução falsa de Yang Shuangzi, a primeira obra de literatura de Taiwan a vencer o Prêmio NBA dos EUA em 2024 e o Prêmio Booker Internacional em 2026, carregando a "investigação centenária da literatura de Taiwan" mencionada no discurso de Yang Shuangzi.
-- [Literatura do Período Colonial Japonês](/pt/art/taiwanese-literature-during-japanese-rule) — A era em japonês de Lai He, Yang Kui, Lü Hueruo e Zhang Wenhuan (1895-1945).
-- [Literatura de Taiwan Pós-Guerra](/pt/art/postwar-taiwanese-literature) — 42 anos de silêncio, modernismo, debate local e despertar feminino durante a lei marcial (1945-1987).
-- [Literatura de Taiwan Pós-Liberação](/pt/art/post-martial-law-taiwanese-literature) — A geração intermediária da explosão política, de gênero e da língua materna (1987-2000).
-- [Literatura Contemporânea de Taiwan](/pt/art/contemporary-taiwanese-literature) — Globalização, Lin Yihan e literatura digital no século XXI.
-- [Lin Liang](/pt/people/lin-liang-childrens-literature) — O fundador da literatura infantil de Taiwan pós-guerra, que definiu "escrever para crianças" como um trabalho sério através da "Arte da Linguagem Simples" (1948-2019).
+- [臺灣漫遊錄](/pt/art/taiwan-travelogue) — Um romance de "falsa tradução" de Yang Shuang-tzu; a primeira obra literária de Taiwan a conquistar o prêmio NBA dos EUA em 2024 e o International Booker Prize em 2026, carregando a "exploração de um século da literatura de Taiwan" mencionada no discurso de Yang.
+- [Literatura do Período de Domínio Japonês](/pt/art/taiwanese-literature-during-japanese-rule) — A era em língua japonesa (1895-1945) de autores como Lai Ho, Yang Kui, Lü Her-jwo e Chang Wen-huan.
+- [Movimento da Nova Literatura de Taiwan](/pt/culture/taiwan-new-literature-movement) — A disputa linguística entre o vernáculo, o taiwanês e o japonês entre 1920 e 1945.
+- [亞細亞的孤兒 (O Órfão da Ásia)](/pt/culture/orphan-of-asia) — Romance de Wu Tsu-liu concluído em 1945; o termo "órfão" tornou-se, posteriormente, uma metáfora para discutir a condição de identidade em Taiwan.
+- [Literatura de Taiwan no Pós-Guerra](/pt/art/postwar-taiwanese-literature) — Os 42 anos de lei marcial (1945-1987), passando pelo silenciamento, o modernismo e os debates sobre o regionalismo até o despertar feminino.
+- [Literatura de Taiwan após o Fim da Lei Marcial](/pt/art/post-martial-law-taiwanese-literature) — A geração de transição (1987-2000), marcada pela explosão da diversidade política, de gênero e das línguas maternas.
+- [Literatura Contemporânea de Taiwan](/pt/art/contemporary-taiwanese-literature) — A internacionalização no século XXI, Lin Yi-han e a literatura digital.
+- [Lin Liang](/pt/people/lin-liang-childrens-literature) — Fundador da literatura infantil de Taiwan no pós-guerra (1948-2019), que definiu "escrever para crianças" como um trabalho sério através da "arte da linguagem simples".
 
 ---
 
