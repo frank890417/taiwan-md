@@ -1,15 +1,15 @@
 ---
 title: 'Construção da Rede 5G e Transformação Digital em Taiwan'
-description: 'A jornada de Taiwan, da liderança no 4G ao planejamento do 5G, explorando a estratégia nacional de transformação digital e o desenvolvimento de aplicações inteligentes'
+description: 'Com investimentos que ultrapassam os NT$ 100 bilhões, a construção do 5G teve início em Taiwan com a Chunghwa Telecom liderando o lançamento em 30 de junho de 2020, sendo que as cinco operadoras completaram seus lançamentos até outubro. O valor total dos leilões para as frequências de 3,5 GHz e 28 GHz somou NT$ 142,191 bilhões; no primeiro trimestre de 2022, o número de estações rádio base atingiu 29.087, com uma cobertura populacional de 94,36%. O governo delineou a estratégia geral de transformação digital por meio do plano DIGI+. Em agosto de 2022, o Ministério do Desenvolvimento Digital foi estabelecido para coordenar essas iniciativas. No entanto, enquanto a infraestrutura avançou rapidamente, a adesão dos usuários foi lenta, com a taxa de penetração ultrapassando apenas 25% no final de 2022, e as cinco operadoras de telecomunicações consolidaram-se em três até o final de 2023. O descompasso entre a velocidade da construção da infraestrutura e a adoção das aplicações é o tema central das políticas de 5G em Taiwan na atualidade.'
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
     '5G',
-    'transformação digital',
+    'Transformação Digital',
     'Ministério do Desenvolvimento Digital',
-    'cidade inteligente',
-    'indústria de telecomunicações',
+    'Cidade Inteligente',
+    'Indústria de Telecomunicações',
   ]
 subcategory: '數位與網路'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣5G網路建設與數位轉型.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:8ae63a433505bef3'
 sourceBodyHash: 'sha256:07f01705cabacd50'
-translatedAt: '2026-11-17T18:05:33.530176+00:00'
+translatedAt: '2026-12-16T07:50:09.290687+00:00'
 ---
 
 # Construção da Rede 5G e Transformação Digital em Taiwan

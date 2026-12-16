@@ -1,15 +1,15 @@
 ---
-title: 'A Ascensão da Ilha de IA: A Estrutura de Políticas de Inteligência Artificial em Taiwan'
-description: "Do impacto do AlphaGo à onda da IA generativa, como Taiwan utiliza uma 'estratégia de pequena nação' para encontrar um posicionamento único no campo da inteligência artificial"
+title: 'A ascensão da nação-ilha de IA: a estrutura de políticas de inteligência artificial de Taiwan'
+description: 'Uma nação-ilha que responde com a "Estratégia de Grande Estratégia para Pequeno País de IA", após o AlphaGo derrotar Lee Sedol por 4 a 1 em 2016, apresentou em 2017 um plano de nível nacional com investimento previsto de cerca de NT$16 bilhões; em 2018, a Escola de Inteligência Artificial de Taiwan iniciou atividades e as universidades National Taiwan University, National Tsing Hua University, National Chiao Tung University e National Cheng Kung University estabeleceram quatro centros de pesquisa em inovação de IA; a TSMC fabrica chips para gigantes de IA como a NVIDIA, transformando a vantagem em semicondutores em indispensabilidade na cadeia de suprimentos. O Plano de Ação de IA 2.0 visa, até 2026, aumentar benefícios e valor de produção em mais de NT$250 bilhões; a "Lei Básica de Inteligência Artificial" foi aprovada em terceira leitura em dezembro de 2025. Em menos de dez anos, construiu-se um ecossistema do chip à aplicação, mas a escassez de talentos de alto nível e tensões regulatórias de dados permanecem sem solução, tornando este caminho incompleto.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'Inteligência Artificial',
+    'Inteligência artificial',
     'Políticas de IA',
     'Semicondutores',
-    'Políticas Tecnológicas',
-    'Transformação Digital',
+    'Políticas tecnológicas',
+    'Transformação digital',
     'Inovação',
   ]
 subcategory: '人工智慧'
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: 'cb9b9dacff'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:a7c10594c7b6fcd2'
 sourceBodyHash: 'sha256:9bf66f1bef15c614'
-translatedAt: '2026-12-12T16:18:26.135867+00:00'
+translatedAt: '2026-12-16T07:42:00.577525+00:00'
 ---
 
 # A Ascensão da Ilha da IA: O Arcabouço de Políticas de Inteligência Artificial de Taiwan

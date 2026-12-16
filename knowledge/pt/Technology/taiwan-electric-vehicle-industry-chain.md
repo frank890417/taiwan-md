@@ -1,15 +1,15 @@
 ---
-title: 'Desenvolvimento da cadeia de valor da indústria de veículos elétricos em Taiwan'
-description: 'Desde a tecnologia de baterias até a infraestrutura de carregamento, explora a ecologia completa da indústria de veículos elétricos em Taiwan e as estratégias de transformação para net-zero até 2030'
+title: 'Desenvolvimento da cadeia produtiva de veículos elétricos de Taiwan'
+description: 'Uma peça-chave da meta de zero líquido, a cadeia produtiva de veículos elétricos de Taiwan forma seu próprio ecossistema, desde semicondutores até controle de motores, com o setor de transporte respondendo por 14% das emissões de gases de efeito estufa. O governo prioriza o transporte público, estabelecendo metas para 2030: eletrificação de ônibus urbanos, participação de mercado de 30% para carros de passeio e 35% para motocicletas, e eletrificação total até 2040; a plataforma MIH da Foxconn atraiu mais de 2.000 fornecedores, a rede de troca de baterias da Gogoro conta com mais de 2.500 pontos, e a especificação de carregamento rápido para motocicletas elétricas foi incorporada aos padrões internacionais pela IEC. No entanto, as células de bateria representam a lacuna mais evidente em relação a China, Japão e Coreia; a capacidade de se firmar como hub da cadeia de suprimentos da Ásia-Pacífico depende da velocidade de produção em massa de baterias de estado sólido, chips automotivos e infraestrutura de carregamento.'
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
-    'veículos elétricos',
-    'tecnologia de baterias',
-    'infraestrutura de carregamento',
-    'transformação para net-zero',
-    'transporte verde',
+    'Veículos elétricos',
+    'Tecnologia de baterias',
+    'Infraestrutura de carregamento',
+    'Transição para zero líquido',
+    'Transporte verde',
   ]
 subcategory: '電動車與移動'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣電動車產業鏈發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:980bdc44c4cec7a3'
 sourceBodyHash: 'sha256:87a6d0a0e784adbe'
-translatedAt: '2026-11-18T12:24:09.909796+00:00'
+translatedAt: '2026-12-16T07:27:57.720921+00:00'
 ---
 
 # Desenvolvimento da cadeia de valor da indústria de veículos elétricos em Taiwan

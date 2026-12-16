@@ -1,15 +1,15 @@
 ---
 title: 'Indústria de Imagem Digital e Animação de Taiwan'
-description: 'Do maior reino de subcontratação de animação do mundo a nova força em conteúdo original: meio século de transformação da indústria de imagem digital de Taiwan'
+description: 'A indústria de imagem digital de Taiwan, que começou como um reino de terceirização de animação, viu a fundação da Hung Guang Animation em 1978 tornar-se uma parceira de produção externa da Disney; em seu auge, contava com mais de 1.500 funcionários e era apelidada de "Disney do Oriente". Em 1998, "Magic Boy" foi indicado ao prêmio de Melhor Animação do Golden Horse; a Saiki Animation conquistou o Daytime Emmy por dois anos consecutivos; e a Replay Vision venceu o prêmio de Melhores Efeitos Visuais na 56ª edição do Golden Horse com "Detention". O fato de a Hung Guang ter desenhado "Mulan" para a Disney, mas não poder ser dona da personagem, ilustra como a transição de apenas desenhar os sonhos alheios para criar seus próprios sonhos compõe a história de transformação desta ilha ao longo de meio século.'
 date: 2026-03-20
 category: 'Technology'
 tags:
   [
-    'Imagem digital',
-    'Animação',
-    'Efeitos visuais',
-    'Indústria cultural e criativa',
-    'Indústria audiovisual',
+    'imagem digital',
+    'animação',
+    'efeitos visuais',
+    'indústria criativa',
+    'indústria audiovisual',
   ]
 subcategory: '數位娛樂'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/台灣數位影像與動畫產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:692543a60baf3299'
 sourceBodyHash: 'sha256:bb5064886298647d'
-translatedAt: '2026-08-04T14:12:36+08:00'
+translatedAt: '2026-12-16T07:58:37.068668+00:00'
 ---
 
 # Indústria de Imagem Digital e Animação de Taiwan

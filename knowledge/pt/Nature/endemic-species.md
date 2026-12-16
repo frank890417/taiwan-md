@@ -1,15 +1,15 @@
 ---
 title: 'Espécies Endêmicas'
-description: 'A rica biodiversidade de Taiwan: fruto da geografia insular, zonas climáticas verticais e isolamento evolutivo de longo prazo.'
+description: 'Um laboratório de evolução em compressão vertical: uma ilha de 36.000 km², que vai do nível do mar ao Monte Jade (Yushan) a 3.952 metros, com climas que variam do tropical ao temperado frio e isolados pelo estreito, abriga 29 espécies endêmicas de aves, 14 de mamíferos e cerca de 1.000 de plantas vasculares. O faisão-de-Taiwan está estampado nas notas de NT$1.000, o salmão de nariz rosa sobrevive isolado no curso superior do rio Dajia, e a borboleta swallowtail de cauda larga tem a árvore de chá de Taiwan como seu único hospedeiro. A extinção é irreversível, e as ameaças mais urgentes são a destruição de habitats e espécies invasoras. Conservar espécies endêmicas não é apenas proteger espécies carismáticas, mas sim um indicador da integridade do ecossistema da ilha.'
 date: 2026-03-17
 category: 'Nature'
 tags:
   [
     'Natureza',
-    'Espécies endêmicas',
+    'Espécies Endêmicas',
     'Biodiversidade',
-    'Urso-negro-de-Taiwan',
-    'Salmão-de-Sakura',
+    'Urso Negro de Taiwan',
+    'Salmão de Nariz Rosa',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/特有種.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:3237c25d374e880d'
 sourceBodyHash: 'sha256:ba13604d49b26524'
-translatedAt: '2026-11-19T05:58:11+08:00'
+translatedAt: '2026-12-16T08:07:21.801831+00:00'
 ---
 
 # Espécies Endêmicas

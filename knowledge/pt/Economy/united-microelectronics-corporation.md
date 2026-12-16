@@ -1,10 +1,10 @@
 ---
-title: 'United Microelectronics (UMC) — O pioneiro da fundição de wafers de Taiwan'
-description: 'A primeira fundição de wafers de Taiwan, testemunhou e impulsionou a jornada milagrosa da indústria de semicondutores de Taiwan do nada ao longo de meio século'
+title: 'United Microelectronics Corporation (UMC) - A Pioneira da Fundição de Semicondutores em Taiwan'
+description: 'A primeira empresa de semicondutores de Taiwan, fundada em 1980 a partir do Instituto de Eletrónica da ITRI, plantou as sementes do setor sete anos antes da TSMC e tornou-se, em 1985, a primeira empresa de semicondutores a abrir capital no mundo de língua chinesa. Atualmente, ocupa o terceiro lugar global na fundição de wafers com cerca de 7,4% de participação de mercado e o segundo lugar mundial em processos maduros acima de 28nm, com uma receita de NT$ 237,6 bilhões em 2025. Sob a sombra dos processos avançados da TSMC, a UMC optou por se aprofundar nos processos maduros para atender ao mercado de cauda longa; este caminho, que parece conservador, é um microcosmo de como as empresas taiwanesas encontram seu posicionamento e alcançam a excelência na competição global.'
 date: 2026-03-20
 category: 'Economy'
 tags:
-  ['Economia', 'Empresas', 'Semicondutores', 'Fundição de Wafers', 'Tecnologia']
+  ['Economia', 'Empresa', 'Semicondutores', 'Fundição de wafers', 'Tecnologia']
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 8
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：聯華電子.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:14c78e1ccf0bf096'
 sourceBodyHash: 'sha256:f3ad39fefc5166a6'
-translatedAt: '2026-11-18T19:51:31.130944+00:00'
+translatedAt: '2026-12-16T08:09:45.168056+00:00'
 ---
 
 > **Visão geral em 30 segundos**

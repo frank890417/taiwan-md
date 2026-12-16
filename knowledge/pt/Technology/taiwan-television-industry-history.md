@@ -1,14 +1,14 @@
 ---
-title: 'História da Indústria Televisiva de Taiwan: Dos Três Canais Antigos à Revolução Suave do Q-Series'
-description: 'Da estreia da TTV em 1962 ao Q-Series em 2016, 54 anos da indústria televisiva de Taiwan, do "monopólio do partido-Estado-exército" à "ascensão da mídia pública". Como uma plataforma que não vende publicidade contou uma história que todos gostaram?'
+title: 'História da Indústria de Televisão em Taiwan: Da Era das Três Grandes Emissoras à Revolução Suave do Plant Theater'
+description: 'A história de 54 anos da indústria televisiva de Taiwan é uma crônica sobre a mudança de "quem tem o poder de contar histórias": em 1962, com o início das transmissões da TTV, as chamadas "Três Grandes Emissoras" (estatais e partidárias) monopolizaram o mercado por 30 anos; em 1998, surgiu a PTS, o primeiro meio de comunicação público não comercial de Taiwan após uma jornada de 18 anos; em 2016, Wang Hsiao-ti e outros oito diretores lançaram o Plant Theater que, apesar de uma audiência de apenas cerca de 0,5%, recebeu 24 indicações e venceu 5 prêmios no Golden Bell Awards de 2017, permitindo que os dramas taiwaneses rompessem as molduras das séries de ídolos e dos dramas rurais. A indústria passou pelo fim do sinal analógico em 2012 e pelo impacto do OTT, atingindo um faturamento total de NT$ 162,5 bilhões em 2021 — os contadores de histórias mudaram por três ciclos, mas o palco tornou-se cada vez mais difícil de gerir.'
 date: 2026-03-31
 category: 'Technology'
 tags:
   [
     'televisão',
     'PTS',
-    'Q-Series',
-    'Três Canais Antigos',
+    'Plant Theater',
+    'Três Grandes Emissoras',
     'reforma da mídia',
     'drama taiwanês',
   ]
@@ -18,10 +18,10 @@ featured: true
 lastVerified: 2026-03-31
 lastHumanReview: true
 translatedFrom: 'Technology/台灣電視產業史.md'
-sourceCommitSha: '6b09bda3b'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:cb8e72badaad3e3c'
 sourceBodyHash: 'sha256:2f45cbda208db1c2'
-translatedAt: '2026-09-19T23:22:57.487584+00:00'
+translatedAt: '2026-12-16T07:55:13.727351+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Em 1962, a TTV iniciou as transmissões e Taiwan entrou na era da televisão; em 1998, a PTS foi criada, nascendo a primeira mídia pública não comercial; em 2016, o Q-Series alcançou 0,5% de audiência, mas fez o drama taiwanês sair dos moldes de _idol drama_ e drama rural. Do "monopólio do partido-Estado-exército" à "revolução suave", os 54 anos da indústria televisiva de Taiwan são uma história sobre quem tem o poder de contar histórias.
