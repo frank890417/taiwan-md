@@ -1,6 +1,6 @@
 ---
-title: 'Economia dos Mercados Noturnos: Um milagre comercial sem marcas'
-description: 'Descubra como os mercados noturnos de Taiwan criam um milagre econômico de quase NT$ 400 bilhões sem marcas, decoração luxuosa ou locais fixos'
+title: 'A Economia dos Mercados Noturnos: Um Milagre Comercial Sem Marcas'
+description: "A economia das barracas de rua sem marcas gerou cerca de NT$ 395,4 bilhões em receita em 2023, com 233.000 barracas em toda Taiwan, sustentando 470.000 famílias; desafiando as teorias de negócios, tornaram-se o cartão de visita oficial do turismo. Somente o Mercado Noturno de Fengjia gerou NT$ 9,39 bilhões em receita em 2017; em 2025, 7 das 37 recomendações Bib Gourmand Michelin de Taipei são comidas de rua de mercados noturnos. Vídeos de influenciadores, avaliações no Google e filas de espera formam um ecossistema de marketing com custo zero. No entanto, entre 2018 e 2023, o número de barracas em Taiwan diminuiu em quase 100.000 nos últimos cinco anos, com a segurança alimentar e o envelhecimento populacional impulsionando uma transição para o modelo 'menos, mas melhor'. A verdade comercial validada pelos mercados noturnos é clássica: o que faz o cliente enfrentar filas não é a marca, mas o valor."
 date: 2026-03-21
 category: 'Economy'
 tags:
@@ -35,10 +35,10 @@ datasets:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/夜市經濟學.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:da244b88fbe07468'
 sourceBodyHash: 'sha256:98c5fe7951ec5d9d'
-translatedAt: '2026-12-02T14:53:29+08:00'
+translatedAt: '2026-12-16T09:44:22.779023+00:00'
 ---
 
 > Todas as noites, às seis horas, 233.000 barracas em Taiwan acendem suas luzes simultaneamente. Sem uma marca unificada, sem decorações luxuosas e nem mesmo locais fixos, essas pequenas barracas que parecem "não profissionais" geram quase NT$ 400 bilhões em valor de produção por ano e sustentam 470.000 famílias. Este é o modelo de negócio mais estranho do mundo e também o experimento econômico mais bem-sucedido de Taiwan.

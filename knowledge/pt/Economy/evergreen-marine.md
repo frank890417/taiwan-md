@@ -1,13 +1,13 @@
 ---
-title: 'Taiwan Enterprises: Evergreen Marine'
-description: 'Um cargueiro usado de 15 anos tornou-se, 17 anos depois, a maior empresa de transporte de contentores do mundo — depois, o testamento do fundador rasgou um império'
+title: 'Empresa de Taiwan: Evergreen Marine'
+description: 'Uma empresa de transporte marítimo fundada pelo filho de um carpinteiro. Em 1968, Chang Yung-fa começou com um navio cargueiro de segunda mão com 15 anos de uso; em 1975, estabeleceu a primeira rota regular de contêineres totalmente carregados de Taiwan e, em 1985, apenas 17 anos após o início do negócio, tornou-se a maior empresa de transporte de contêineres do mundo. Em 2021, o navio Ever Given encalhou no Canal de Suez por seis dias, deixando 422 navios retidos; naquele mesmo ano, os preços exorbitantes dos fretes devido à pandemia elevaram o lucro líquido após impostos da Evergreen para NT$ 239 bilhões. Com a morte de Chang Yung-fa em 2016, o testamento designando seu filho único do segundo casamento, Chang Kuo-wei, desencadeou oito anos de litígios, sendo que o Supremo Tribunal confirmou a validade do testamento em 2024. A frota ainda ocupa o sétimo lugar mundial, mas após a partida do rei do transporte marítimo, ainda não há resposta sobre quem assumirá o leme.'
 date: 2026-03-24
 category: 'Economy'
 tags:
   [
     'Economia',
-    'Empresas',
-    'Transporte Marítimo',
+    'Empresa',
+    'Setor Marítimo',
     'Logística',
     'Comércio Internacional',
   ]
@@ -19,10 +19,10 @@ lastVerified: 2026-03-24
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Economy/台灣企業：長榮海運.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:8bed402beaecae31'
 sourceBodyHash: 'sha256:97f9ec5722ee27b9'
-translatedAt: '2026-08-04T14:12:36+08:00'
+translatedAt: '2026-12-16T09:53:58.901502+00:00'
 ---
 
 > **Visão geral em 30 segundos**

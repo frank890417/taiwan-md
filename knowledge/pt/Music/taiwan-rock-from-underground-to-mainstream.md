@@ -1,14 +1,14 @@
 ---
-title: 'História do Rock em Taiwan: Trinta Anos do Underground ao Mainstream'
-description: 'Do rock underground dos anos 1980 à ascensão das bandas nos anos 1990, como o rock taiwanês saiu da margem para o mainstream, tornando-se uma força importante no rock em língua chinesa'
+title: 'História do Rock de Taiwan: Três Décadas do Underground ao Mainstream'
+description: 'O rock de Taiwan, nascido no underground, abriu caminhos através de selos independentes ao longo de trinta anos: em 1987, Ren Jiangda assumiu a Crystal Records e utilizou o Festival de Nova Música de Taipei para dar palco à música independente; em 1989, o coletivo Blacklist Studio lançou "Zhuakuang Ge", levando o rock em taiwanês ao palco principal e iniciando o movimento das novas canções em taiwanês; em 1999, a banda Mayday levou o rock ao mercado mainstream, e em 2016, No Party For Cao Dong conquistou os prêmios de Melhor Artista Revelação e Melhor Banda no Golden Melody Awards sem sequer ter um contrato com uma gravadora major. O rock de Taiwan fundiu formas ocidentais com a língua local e consciência social; ouvi-lo é ouvir as memórias sonoras da transformação da sociedade taiwanesa.'
 date: 2026-03-18
 category: 'Music'
 tags:
   [
     'Rock',
-    'História da música',
-    'Música underground',
-    'Bandas',
+    'História da Música',
+    'Música Underground',
+    'Banda',
     'Música de Taiwan',
   ]
 subcategory: '獨立與搖滾'
@@ -18,10 +18,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Music/台灣搖滾樂發展史.md'
-sourceCommitSha: 'da9ebaab4'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f7363f72c8db19f7'
 sourceBodyHash: 'sha256:a8ba2c74c0939b6b'
-translatedAt: '2026-07-27T02:56:17+08:00'
+translatedAt: '2026-12-16T09:36:11.885461+00:00'
 ---
 
 # História do Rock em Taiwan: Trinta Anos do Underground ao Mainstream

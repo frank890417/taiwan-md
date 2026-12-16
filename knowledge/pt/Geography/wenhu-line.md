@@ -1,16 +1,16 @@
 ---
-title: 'Linha Wenhu: como uma linha de metrô transformou falhas no cotidiano da cidade'
-description: 'A antecessora da Linha Wenhu, a Linha Muzha, foi cercada por incêndios em trens, estouros de pneus, fissuras nas vigas de coroamento e disputas contratuais — mas isso forçou o desenvolvimento da primeira capacidade de operação e manutenção de metrô de Taiwan.'
+title: 'Linha Wenhu: Como um metrô transformou o fracasso na rotina de uma cidade'
+description: 'A Linha Wuzhou foi a primeira linha de metrô comercialmente operada em Taiwan, com 10,9 km de extensão e 12 estações. Antes de sua inauguração em 28 de março de 1996, enfrentou testes de incêndio em 1993, pneus estourados e rachaduras em vigas em 1995. Dois meses após a abertura, a Matra retirou-se sem aviso prévio, levando consigo os manuais de manutenção, o que forçou o Taipei Metro a desenvolver sua própria capacidade de reparo; em 2009, com a adição da Linha Neihu, as duas passaram a ser chamadas de Linha Wenhu. O valor desta linha marrom não reside no título de "primeira linha", mas em provar a confiabilidade de sistemas públicos por meio do conhecimento que não foi ocultado após os fracassos.'
 date: 2026-08-21
 category: 'Geography'
 tags:
   [
     'Metrô de Taipei',
     'Linha Wenhu',
-    'Linha Muzha',
-    'obras públicas',
-    'transporte urbano',
-    'gestão de engenharia',
+    'Linha Wuzhou',
+    'Obras Públicas',
+    'Transporte Urbano',
+    'Gestão de Engenharia',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_tra
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-11-28T23:02:34.750624+00:00'
+translatedAt: '2026-12-16T09:07:21.076126+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A Linha Wenhu de hoje é a conhecida linha marrom dos moradores de Taipé, mas sua antecessora, a Linha Muzha, passou por incêndios, estouros de pneus, fissuras nas vigas de coroamento e uma crise de confiança antes de entrar em operação. Este artigo parte de 1996, ano da primeira linha de metrô, e acompanha como um sistema estrangeiro, após a retirada do fabricante original, foi reaprendido, mantido e acabou se tornando a infraestrutura que transporta pessoas pela cidade todos os dias. O foco não está no rótulo de glória da "primeira linha de metrô", mas em como um sistema público transformou o conhecimento deixado pelas falhas no legado para o próximo trem.

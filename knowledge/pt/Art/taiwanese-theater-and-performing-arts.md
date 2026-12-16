@@ -1,28 +1,28 @@
 ---
-title: 'Teatro e Artes Performativas de Taiwan'
-description: 'Como um jovem literário de 26 anos criou a primeira companhia de dança contemporânea do mundo sinófono, e como um grupo de atores de ópera de Pequim fez Shakespeare falar chinês'
+title: 'Teatros e Artes Performáticas de Taiwan'
+description: "Dos Cloud Gate Dance Theatre ao Centro de Artes de Weiwuying, os teatros de Taiwan provam que uma pequena ilha pode criar arte de nível mundial. Em 1973, aos 26 anos, o jovem entusiasta da literatura Lin Hwai-min fundou o Cloud Gate Dance Theatre, a primeira companhia de dança contemporânea do mundo de língua chinesa, com mais de 1.700 apresentações em mais de 200 palcos ao redor do globo nos últimos 50 anos; em 1986, Wu Hsing-kuo fez Shakespeare falar chinês através da ópera de Pequim 'The Peach Blossom Land', tornando o Avant-Garde Performance Studio o único grupo de Taiwan a integrar os três maiores festivais de artes do mundo; o Lanling Theatre acendeu a chama dos pequenos teatros antes do fim da lei marcial, enquanto o Teatro Nacional de Taiwan e o Weiwuying completaram o mapa cultural entre o norte e o sul. O sucesso deles não é imitação, mas sim fusão."
 date: 2026-03-22
-author: 'Taiwan.md'
 category: 'Art'
-subcategory: '文學'
 tags:
   [
-    'Teatro',
-    'Artes Performativas',
-    'Dança',
+    'teatro',
+    'artes performáticas',
+    'dança',
     'Cloud Gate Dance Theatre',
-    'Contemporary Legend Theatre',
+    'Avant-Garde Performance Studio',
   ]
+subcategory: '文學'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-22
 lastHumanReview: false
-featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣劇場與表演藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:cddfbcb9ade43ff2'
 sourceBodyHash: 'sha256:0f8dee8662286dcf'
-translatedAt: '2026-07-26T00:16:55+08:00'
+translatedAt: '2026-12-16T09:47:45.096061+00:00'
 ---
 
 # Teatro e Artes Performativas de Taiwan: como uma pequena ilha abalou os palcos do mundo

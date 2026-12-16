@@ -1,9 +1,9 @@
 ---
-title: "Su'ao Cold Spring"
-description: 'Água a cerca de 22 °C o ano todo não vence pelo frio, mas por bolhas de dióxido de carbono, banhos centenários e refrigerante de rolha de vidro, transformando a memória cotidiana de uma cidade portuária.'
+title: 'Fontes de Água Fria de Suao'
+description: 'Localizadas próximas à estação de trem de Suao, em Yilan, estas fontes mantêm uma temperatura constante de cerca de 22°C durante todo o ano. O seu diferencial não é apenas a baixa temperatura, mas a grande quantidade de dióxido de carbono na água que faz o fundo borbulhar continuamente, proporcionando uma sensação semelhante a um banho de refrigerante sem açúcar. Durante o período do domínio japonês, já era parte do cotidiano dos moradores para lavar roupas e tomar banho; na época, existia até o refrigerante "Namune", selado com bolas de gude, e o doce Yangkeng de Suao também é preparado com esta água. Entre as décadas de 1980 e 1990, a área foi revitalizada como um parque para promover o turismo. Existem duas versões sobre o ano de descoberta: o registro oficial de 1928 e a memória local de Nobukage Takenaka datada de 1895 — a água desta cidade portuária foi, antes de tudo, parte do cotidiano, para só depois se tornar um destino turístico.'
 date: 2026-08-25
 category: 'Geography'
-tags: ["Su'ao", 'cold spring', 'geologia', 'I-lan', 'memória local']
+tags: ['Suao', 'Fonte de Água Fria', 'Geologia', 'Yilan', 'Memória Local']
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/蘇澳冷泉.md'
-sourceCommitSha: '78d491c5d'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:eca62ab119321799'
 sourceBodyHash: 'sha256:6e4c77ec70105e99'
-translatedAt: '2026-09-10T20:24:58+08:00'
+translatedAt: '2026-12-16T09:25:33.208760+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A Su'ao Cold Spring fica no município de Su'ao, condado de I-lan, com temperatura da água em torno de 22 °C o ano todo; a água contém grande quantidade de dióxido de carbono, formando bolhas finas no fundo do tanque. Ela é tanto um fenômeno geológico quanto uma infraestrutura de vida da cidade portuária: antigamente as pessoas lavavam roupas, tomavam banho e fabricavam refrigerante à beira da nascente; hoje o Cold Spring Park e o Ali-shi Cold Spring dão continuidade a essa memória local.[↩︎](#referências)

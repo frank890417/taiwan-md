@@ -1,15 +1,15 @@
 ---
-title: 'Movimento das Placas Tectónicas e Atividade Sísmica em Taiwan'
-description: 'Explora as características geológicas de Taiwan na fronteira de convergência entre a Placa Eurasiática e a Placa do Mar das Filipinas, bem como as causas da sua frequente atividade sísmica'
+title: 'Movimentação de Placas e Atividade Sísmica em Taiwan'
+description: 'Pressionada por duas grandes placas, Taiwan está localizada na junção entre a Placa Euroasiática e a Placa do Mar das Filipinas, sendo empurrada cerca de 7 a 8 cm por ano e tendo emergido do mar há apenas cerca de 5 milhões de anos. A ilha possui 36 falhas ativas; a zona sísmica ocidental apresenta hipocentros rasos e abriga cerca de 80% da população, enquanto a zona oriental é frequente e atinge profundidades de até 300 km. O grande terremoto de 921 em 1999 teve magnitude 7,3 e causou 2.415 mortes, com o deslocamento vertical máximo de 8 metros na Falha de Chelungpu, o que impulsionou a revisão das normas antissísmicas; o terremoto de Hualien em 03/04/2024 foi o maior desde o evento de 921, mas houve falha no alerta precoce para a região de Taipei e Novo Taipei. Com uma densidade sísmica entre as maiores do mundo, Taiwan aprendeu a coexistir com os terremotos por meio de monitoramento intensivo e sistemas de alerta precoce.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
-    'Geologia',
-    'Movimento das placas tectónicas',
-    'Terremotos',
-    'Falhas ativas',
-    'Desastres naturais',
+    'geologia',
+    'movimentação de placas',
+    'terremoto',
+    'falha ativa',
+    'desastre natural',
   ]
 subcategory: '地形與地質'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣板塊運動與地震活動.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:e5a1373630fd1073'
 sourceBodyHash: 'sha256:6ce2095cf81ca454'
-translatedAt: '2026-09-20T00:52:44+08:00'
+translatedAt: '2026-12-16T09:40:00.091792+00:00'
 ---
 
 # Movimento das Placas Tectónicas e Atividade Sísmica em Taiwan

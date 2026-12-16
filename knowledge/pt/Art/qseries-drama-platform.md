@@ -1,15 +1,15 @@
 ---
-title: 'Q Series: Como um Homem de Notebooks Plantou as Sementes da Renascença dos Dramas de Taiwan'
-description: 'Em 2016, o magnata da tecnologia Tong Zixian financiou Wang Hsiao-ti para reunir os melhores diretores de Taiwan em um projeto que desafiava a lógica comercial: não fazer superproduções, apenas formar novos talentos.'
+title: 'Plant Theater: Como uma pessoa que fabricava laptops plantou a semente para o renascimento das séries taiwanesas'
+description: 'Um programa de capacitação de talentos para séries de Taiwan. Em agosto de 2016, oito obras estrearam na TTV, EBC e PTS: Wang Hsiao-ti convidou sete diretores veteranos, incluindo Tsai Ming-liang, Chen Yu-hsun e Chu Yu-ning, para orientar 24 novos talentos selecionados entre mais de 300 inscritos, com financiamento do presidente da Pegatron, Ting Tzu-hsien. As oito séries abrangem quatro gêneros, totalizando 52 episódios, acumulando 39 indicações e 9 prêmios no Golden Bell Awards em duas edições; em "Wave Makers", Wu Kuang-chung venceu como protagonista e revelação, enquanto nomes como Greg Hsu, Chen Yu e Liu Kuan-ting também iniciaram suas carreiras aqui. O que restou não foram apenas algumas boas produções, mas uma resposta que ainda está florescendo: as séries de Taiwan podem ser muito mais do que isso.'
 date: 2026-03-30
 category: 'Art'
 tags:
   [
-    'Q Series',
-    'dramas de televisão de Taiwan',
+    'Plant Theater',
+    'Séries de TV de Taiwan',
     'Wang Hsiao-ti',
-    'Hsu Kuang-han',
-    'Prémios Golden Bell',
+    'Greg Hsu',
+    'Golden Bell Awards',
   ]
 subcategory: '電影'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/植劇場.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:fa35ce866d7f44e8'
 sourceBodyHash: 'sha256:449507a2e31a92cb'
-translatedAt: '2026-09-20T21:54:08.875113+00:00'
+translatedAt: '2026-12-16T09:28:35.321085+00:00'
 ---
 
 # Q Series: Como um Homem de Notebooks Plantou as Sementes da Renascença dos Dramas de Taiwan
