@@ -1,31 +1,31 @@
 ---
-title: 'Justicia ambiental y conflictos NIMBY en Taiwán'
-description: 'Análisis del fenómeno de distribución desigual de la carga ambiental en Taiwán, desde los conflictos NIMBY asociados a incineradoras de residuos, desechos nucleares e industria petroquímica, hasta las cuestiones de desigualdad ambiental y justicia social.'
+title: 'Justicia ambiental y controversias NIMBY en Taiwán'
+description: 'La distribución de riesgos ambientales vincula los conflictos NIMBY de Taiwán en torno a incineradoras, residuos nucleares y la industria petroquímica. En la década de 1990, la política de «una incineradora por condado/ciudad» provocó protestas; en 1982, Taipower estableció en la isla Orchid (Lanyu) un depósito de residuos radiactivos de baja actividad bajo el pretexto de una «fábrica de conservas de pescado», y el pueblo tao (Yami) lleva 40 años protestando, mientras los residuos nucleares siguen pendientes de traslado; el complejo petroquímico de Mailiao (Sixth Naphtha Cracker) genera un valor de producción anual superior a NT$2 billones, pero los residentes cercanos asumen la contaminación y los riesgos para la salud. El problema no radica solo en dónde se ubican las instalaciones, sino en quién se beneficia, quién asume la carga y si los grupos vulnerables pueden informarse y participar en la toma de decisiones.'
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Society'
-subcategory: '社會運動'
 tags:
   [
-    'justicia ambiental',
-    'efecto NIMBY',
-    'desigualdad ambiental',
-    'justicia social',
-    'incineradoras de residuos',
-    'desechos nucleares',
-    'industria petroquímica',
+    'Justicia ambiental',
+    'Efecto NIMBY',
+    'Desigualdad ambiental',
+    'Justicia social',
+    'Incineradoras',
+    'Residuos nucleares',
+    'Industria petroquímica',
   ]
-readingTime: 13
+subcategory: '社會運動'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-featured: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣環境正義與鄰避爭議.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:fde226895a6b4ce1'
 sourceBodyHash: 'sha256:a1ad7c8705807524'
-translatedAt: '2026-07-14T16:50:05Z'
+translatedAt: '2026-12-16T05:51:46.900977+00:00'
 ---
 
 # Justicia ambiental y conflictos NIMBY en Taiwán

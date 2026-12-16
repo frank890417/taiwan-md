@@ -1,18 +1,18 @@
 ---
-title: 'Estética de la República de China: Desde banderas municipales hasta letreros de esquina, cómo una isla convierte la vida en un rompecabezas visual'
-description: 'Desde el paisaje urbano, la arquitectura, las banderas municipales, los letreros hasta el diseño del sector público, cuestionamos cómo se formó la estética de la República de China y por qué no se puede resumir a Taiwán simplemente como "feo".'
+title: 'Estética de la República de China: de las banderas de condados y ciudades a los letreros de las esquinas, cómo una isla transforma la vida en un rompecabezas visual'
+description: "Etiqueta irónica de internet, la «estética de la República de China» no es una clasificación oficial del gobierno, sino un marco de observación que combina letreros de alta saturación, ventanas con rejas, construcciones en azoteas, cables densos y banderas de condados y ciudades. Detrás de ella hay la demanda de vivienda de posguerra, la competencia comercial, la autonomía local y el sistema de licitaciones; no se puede resumir simplemente como «fea». Tras la demolición del viaducto del Puente Zhongxiao en 2016, la zona de Beimen transformó sus letreros mediante la participación comunitaria; en 2024, el distrito comercial Guohua You'ai en Tainan renovó 41 letreros, mientras que el plan de diseño de campus se ha promovido desde 2019. El punto de disputa del paisaje urbano es quién decide la apariencia de la ciudad y si las normas pueden permitir que lo local siga teniendo voz."
 date: 2026-08-20
 category: 'Geography'
 tags:
   [
-    'paisaje urbano',
-    'diseño urbano',
-    'banderas municipales',
-    'letreros',
-    'diseño público',
-    'educación estética',
-    'Distrito Beida',
-    'estética de la República de China',
+    'Paisaje urbano',
+    'Diseño urbano',
+    'Banderas de condados y ciudades',
+    'Letreros',
+    'Diseño público',
+    'Educación estética',
+    'Zona especial de Beida',
+    'Estética de la República de China',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/中華民國美學.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:d44f393287c030ea'
 sourceBodyHash: 'sha256:764a5128969f3793'
-translatedAt: '2026-11-05T15:24:03.769876+00:00'
+translatedAt: '2026-12-16T05:46:58.882340+00:00'
 ---
 
 El 15 de octubre de 2024, el Ministerio de Economía anunció los resultados de la renovación de letreros en el área comercial You'ai de Guohua en Tainan, renovando un total de 41 letreros comerciales. [^1] En 2016, se demolió el acceso al puente Zhongxiao en Taipéi, permitiendo que la Puerta Norte reapareciera finalmente bajo el puente elevado; los alrededores también comenzaron a reorganizar las calles y los letreros. [^2] El 29 de febrero de 2024, el Gobierno Municipal de Nueve Taipei aprobó la segunda revisión integral del plan detallado de la zona específica de la comunidad de la Universidad de Taipéi. [^3]

@@ -1,14 +1,9 @@
 ---
-title: 'Bao (Jiao): Escuchar la voz de las divinidades tras una probabilidad del 50%'
-description: 'Desde la perseverancia del artesano Huang Yi-xun en Zhutou Jiao (Chiayi), hasta la leyenda de los 3 millones de la Citen Temple (Pingtung) y sus 20 *shengjiao*: exploramos la probabilidad y el sentimiento en la comunicación entre los taiwaneses y lo divino.'
+title: 'Lanzar bloques de jiaobei: Escuchar la voz de los dioses tras una probabilidad del 50%'
+description: 'Un ritual popular para la comunicación entre humanos y divinidades, donde un par de bloques de madera en forma de media luna responden a los fieles con señales de aprobación (shengjiao), risa (xiaojiao) o rechazo (yinjiao). El artesano de Chiayi, Huang Yi-xun, se mantiene firme en la fabricación de estos bloques utilizando puntas de bambú espinoso; un proceso que desde la recolección, el secado al sol y el secado a la sombra hasta el corte puede tardar años, imbuido con el significado de «preservar la virtud». Debido al centro de gravedad del bloque, existe una probabilidad ligeramente mayor de que la cara plana quede hacia arriba, situando los bloques de aprobación entre el 50% y el 52%. El Templo Guilai Citian en Pingtung organizará en 2026 un gran concurso de lanzamientos de jiaobei, desafiando a los participantes con un premio de NT$3 millones por lograr 20 aprobaciones consecutivas; hasta la fecha, el récord es de solo 17. Aunque la ciencia puede explicar las probabilidades y el equilibrio de los bloques, la fe acoge la incertidumbre de las personas al tomar decisiones como mudanzas o matrimonios, convirtiendo el sonido nítido del golpe contra el suelo en una afirmación para seguir adelante.'
 date: 2026-03-27
 category: 'Culture'
-tags:
-  [
-    'Creencias populares',
-    'artesanía tradicional',
-    'jiao (lanzamiento de bloques)',
-  ]
+tags: ['creencias populares', 'artesanía tradicional', 'lanzamiento de jiaobei']
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/擲筊.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:f8a1e86f13d5a657'
 sourceBodyHash: 'sha256:ef724755039c89a7'
-translatedAt: '2026-08-04T17:32:12+08:00'
+translatedAt: '2026-12-16T05:41:23.406463+00:00'
 ---
 
 > **Resumen en 30 segundos:**

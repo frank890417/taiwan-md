@@ -1,30 +1,30 @@
 ---
-title: 'Cultura funeraria y visión de la muerte en Taiwán'
-description: 'Desde el llanto de la "hija piadosa Baiqin" hasta el entierro arbóreo del Jardín Yongai — los taiwaneses tardaron cincuenta años en pasar del entierro en tierra a la cremación, y otros diez en pasar de las torres de nichos a un árbol.'
+title: 'Cultura funeraria y concepción de la vida y la muerte en Taiwán'
+description: 'La revolución silenciosa de los funerales en Taiwán: desde el feng shui y los entierros tradicionales, la recolección de huesos y el llanto de las hijas piadosas como Shirako, hacia la cremación y los entierros ecológicos naturales. En la década de 1970, el gobierno promovió la cremación por razones de salud pública y escasez de tierras, alcanzando una tasa de incineración del 98.7% en 2019. En 2009, el maestro Sheng Yen introdujo la plantación bajo árboles (sin obituarios, tumbas ni lápidas), permitiendo que los entierros ecológicos entraran en el ojo público; en 2017, con 9,135 casos, estos superaron por primera vez a los entierros tradicionales, acumulando más de 140,000 personas para finales de 2023. Cuando la ostentación deja de ser la única respuesta a la piedad filial, el derecho a decidir sobre la muerte se desplaza de la familia al individuo, y la despedida pasa de ser un espectáculo para los vivos a permitir que el difunto parta en paz.'
 date: 2026-04-08
+category: 'Culture'
 tags:
   [
-    'funeraria',
+    'servicios funerarios',
     'entierro ecológico',
     'funeral',
-    'hija piadosa Baiqin',
-    'Festival de Qingming',
-    'visión de la vida y la muerte',
+    'Shirako la hija piadosa',
+    'Festival Qingming',
+    'concepción de la vida y la muerte',
   ]
 subcategory: 'Culture'
-category: 'Culture'
 author: 'Taiwan.md'
 featured: false
-readingTime: 13
 lastVerified: 2026-04-08
 lastHumanReview: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Culture/台灣殯葬文化與生死觀.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Culture/台灣殯葬文化與生死觀.md'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:c4dd3375c0cfa0a5'
 sourceBodyHash: 'sha256:a20df4f3c36414b3'
-translatedAt: '2026-06-16T17:19:04Z'
+translatedAt: '2026-12-16T05:59:05.328000+00:00'
 ---
 
 > **Panorama en 30 segundos:** En 2009, el maestro Shengyan falleció. Su testamento solo decía: "no publicar obituario, no construir tumba, no erigir estela". Sus cenizas fueron depositadas junto a un árbol, sin nombre. Ese año, la tasa de cremación en Taiwán ya se acercaba al 90 %, y en 2024 se disparó al 98,7 %, de modo que casi nadie practica ya el entierro en tierra. Desde los cortejos fúnebres con bailarinas sobre plataformas electrónicas hasta las familias que esparcen cenizas en silencio en el Jardín Yongai — la forma en que los taiwaneses enfrentan la muerte está cambiando a la velocidad de una generación.

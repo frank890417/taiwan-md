@@ -1,29 +1,29 @@
 ---
-title: 'Zhuyin: el código fonético exclusivo de Taiwán'
-description: 'El único sistema de romanización que aún se usa cotidianamente en Taiwán: cómo el zhuyin pasó de ser una propuesta de simplificación de caracteres antiguos hace un siglo a convertirse en el código compartido de 23 millones de personas'
+title: 'Símbolos Zhuyin: El código escrito exclusivo de Taiwán'
+description: 'El sistema de transcripción fonética de uso diario en Taiwán, los símbolos Zhuyin se consolidaron en la Conferencia de Unificación de Pronunciación de 1913, se publicaron oficialmente en 1918 y su nombre cambió de «letras Zhuyin» al actual en 1930. Los 37 símbolos están compuestos según la estructura fonética del chino y derivan de la simplificación de caracteres antiguos; tras la implementación del Pinyin en China continental en 1958, Taiwán se convirtió en la única región del mundo que todavía los utiliza masivamente en la vida cotidiana. Es la base de la alfabetización durante las primeras 10 semanas de primer grado de primaria, y el método de entrada Zhuyin es la forma más común de escribir en chino en Taiwán; desde el lenguaje de internet hasta el diseño creativo, ha pasado de ser una herramienta fonética a convertirse en un código compartido que porta la memoria colectiva y la identidad cultural.'
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '語言與文字'
 tags:
   [
-    'zhuyin',
-    'lenguaje',
-    'educación',
-    'identidad cultural',
-    'método de entrada',
-    'ㄅㄆㄇ',
+    'Zhuyin',
+    'Lenguaje',
+    'Educación',
+    'Identidad cultural',
+    'Método de entrada',
+    'Bopomofo',
   ]
+subcategory: '語言與文字'
+author: 'Taiwan.md'
+difficulty: 'beginner'
 readingTime: 12
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
-translatedFrom: Culture/注音符號.md
-sourceCommitSha: f712b7242
-sourceContentHash: sha256:60ed5696349fd181
-sourceBodyHash: sha256:220255acfc6a8977
-translatedAt: 2026-05-20T05:08:32+08:00
-difficulty: 'beginner'
+translatedFrom: 'Culture/注音符號.md'
+sourceCommitSha: 'e70aa70f00'
+sourceContentHash: 'sha256:60ed5696349fd181'
+sourceBodyHash: 'sha256:220255acfc6a8977'
+translatedAt: '2026-12-16T06:08:34.833972+00:00'
 ---
 
 # Zhuyin: el código fonético exclusivo de Taiwán

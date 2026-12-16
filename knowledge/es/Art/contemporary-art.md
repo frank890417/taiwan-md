@@ -1,6 +1,6 @@
 ---
 title: 'Arte contemporáneo de Taiwán'
-description: 'Desde el Museo Norteamericano hasta la sede taiwanesa en la Bienal de Venecia: la posición única del arte contemporáneo de Taiwán en el escenario global'
+description: 'El ecosistema artístico que floreció tras el levantamiento de la ley marcial; desde la apertura del Museo de Arte Contemporáneo de Taipei en 1983 hasta el auge de los espacios alternativos, los artistas taiwaneses han expandido temas políticos, étnicos y de género basados en sus experiencias de colonialismo, ley marcial y democratización. Desde 1995, participan continuamente en la Bienal de Venecia, aunque en 2003 debieron presentarse mediante exposiciones paralelas debido a la intervención de China; la obra de realidad virtual de Huang Hsin-chien, "Samsara", recibió un premio honorífico en el Festival de Animación de Linz en 2022. La tecnología de semiconductores ha nutrido la creación de nuevos medios, mientras que las conexiones austronesias y las tendencias de descentralización han debilitado el centralismo de Taipéi, permitiendo que los traumas históricos se conviertan en un lenguaje para dialogar con el mundo.'
 date: 2026-03-17
 category: 'Art'
 tags: ['arte', 'contemporáneo', 'cultura', 'museos']
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3041eabbe02feebf'
 sourceBodyHash: 'sha256:71f7a0b38a49387b'
-translatedAt: '2026-09-19T11:59:04+08:00'
+translatedAt: '2026-12-16T05:37:03.294701+00:00'
 ---
 
 # Arte contemporáneo de Taiwán

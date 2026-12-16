@@ -1,10 +1,10 @@
 ---
-title: 'Paisaje agrícola e industria de Taiwán'
-description: 'El cambio en el paisaje agrícola de norte a sur muestra la transformación de Taiwán de "granero de Taiwán" a "agricultura de calidad".'
+title: 'Paisaje agrícola y distribución industrial de Taiwán'
+description: 'Una isla agrícola montañosa, con 36.000 km² donde se distribuyen plantaciones de té en el norte, graneros en el centro, huertos tropicales en el sur y granjas orgánicas en Hualien y Taitung. Changhua, Yunlin y Chiayi suministran aproximadamente el 30 % del arroz de toda Taiwán; el Canal Chianan, completado en 1930, riega unas 150.000 hectáreas mediante rotación trienal; el área de cultivo de manzana de cera en Pingtung supera el 70 % del total de Taiwán, y la producción de anona en Taitung representa aproximadamente el 90 % del total de Taiwán. Ante el envejecimiento de los agricultores, la pérdida de tierras agrícolas y el clima extremo, Taiwán está pasando de buscar rendimiento a enfocarse en marca, tecnología y calidad, buscando un nuevo equilibrio de seguridad alimentaria en tierras limitadas.'
 date: 2026-03-18
 category: 'Geography'
 tags:
-  ['agricultura', 'paisaje', 'industria', 'seguridad alimentaria', 'geografía']
+  ['Agricultura', 'Paisaje', 'Industria', 'Seguridad alimentaria', 'Geografía']
 subcategory: '城市與人文地理'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -15,10 +15,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣農業地景與產業分布.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:88ba75169cfa45ae'
 sourceBodyHash: 'sha256:9f28d4872bf9c477'
-translatedAt: '2026-09-21T00:58:27+08:00'
+translatedAt: '2026-12-16T06:04:34.289498+00:00'
 ---
 
 # Paisaje agrícola e industria de Taiwán
