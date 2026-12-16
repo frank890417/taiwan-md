@@ -1,9 +1,9 @@
 ---
-title: '人権とジェンダー平等'
-description: '台湾における人権保障とジェンダー平等の進展の歩み、威権体制下の人権侵害からアジアの人権先導国へ'
+title: '人権と性別平等'
+description: '台湾の人権転型は、1949年から1987年までの戒厳と白色テロを経て、2009年に二つの国際規約を国内法化し、2017年に移行期正義の法制を確立しました。2019年にはアジアで初めて同性婚を合法化した国となり、2020年には大法官が姦通罪を違憲と宣告し、2023年には同性配偶者が血縁関係のない子どもを共同で養子縁組できるようになりました。#MeTooの波も性平三法の改正を促しました。しかし、トランスジェンダーの性別変更、先住民族の自治、移住労働者の権益については依然として議論があり、自由な制度の進展は常に未完の平権課題を伴っています。'
 date: 2026-03-17
 category: 'Society'
-tags: ['社会', '人権', 'ジェンダー平等', '同性婚姻', '転換期正義']
+tags: ['社会', '人権', '性別平等', '同性婚', '移行期正義']
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/人權與性別平等.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:154996399630e9d4'
 sourceBodyHash: 'sha256:2e750ef70b22356f'
-translatedAt: '2026-09-19T11:59:02+08:00'
+translatedAt: '2026-12-16T05:39:22.622736+00:00'
 ---
 
 # 人権とジェンダー平等

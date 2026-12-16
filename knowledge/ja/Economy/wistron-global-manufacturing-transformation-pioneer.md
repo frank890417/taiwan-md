@@ -1,22 +1,22 @@
 ---
-title: '緯創資通（Wistron）— 世界の変革を牽引するEMSリーダー'
-description: '宏碁から分社化された製造の巨擘で、年間売上高は1兆台湾ドルを突破。2025年の最新報告によると世界第2位のEMS企業に躍り出た。iPhoneおよびDellパソコンの重要な製造パートナー'
+title: 'Wistron (緯創資通) - グローバル受託製造の変革をリードする先駆者'
+description: 'Acerから分社化した受託製造の巨人。2001年に林憲銘氏がAcerの受託製造部門から独立。2024年の売上高はNT$1.0049兆に達し、初めて兆元を突破しました。純利益は174億台湾ドルを記録し、過去10年で最高となりました。全世界で約8.5万人の従業員を擁しています。2025年の報告によると、鴻海に次ぐ世界第2位のEMS企業です。製造拠点は台湾、中国大陸、インドなど7カ国に展開しており、2017年からはチェンナイでiPhoneの組み立てを行っています。グローバルな展開はサプライチェーン再編における強みとなっていますが、DellとAppleで売上高の約55%を占めており、顧客の集中度をどう管理するかが今後の課題です。'
 date: 2026-03-20
-author: 'Taiwan.md'
 category: 'Economy'
+tags: ['経済', '企業', '電子受託製造', '製造業', 'ODM']
 subcategory: '企業列傳'
-tags: ['Economy', '企業', '電子代工', '製造業', 'ODM']
+author: 'Taiwan.md'
 readingTime: 8
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：緯創資通.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:a7fa219e195d7594'
 sourceBodyHash: 'sha256:ea0e1cf2dc2589bd'
-translatedAt: '2026-07-06T16:37:12Z'
+translatedAt: '2026-12-16T06:03:56.880718+00:00'
 ---
 
 > **30秒でわかる概要**
